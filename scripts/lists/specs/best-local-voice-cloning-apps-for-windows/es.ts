@@ -79,7 +79,7 @@ export const copy: ListCopy = {
       role: 'Conversión de voz y modelos de voz propios',
       bestFor: 'Convertir una grabación en otra voz',
       why: '**Applio es una herramienta gratuita de conversión de voz con licencia MIT que convierte audio grabado en otra voz y permite entrenar tu propio modelo de voz a partir de un conjunto de datos.** [Su sitio web](https://applio.org) cita Windows, macOS y Linux, una app de escritorio independiente o una interfaz web, y un espacio de trabajo en tiempo real para cambiar tu voz mientras hablas; su [README](https://github.com/IAHispano/Applio) lo inicia en Windows con run-applio.bat.',
-      skip: 'Descártalo si solo quieres escribir texto y oírlo en una voz clonada a partir de un clip corto, porque Applio convierte audio. El README dice que los usuarios deben respetar los derechos de autor, la propiedad intelectual y la privacidad.',
+      skip: 'Descártalo si solo quieres escribir texto y oírlo en una voz clonada a partir de un clip corto, porque Applio convierte audio. El README dice que los usuarios deben respetar los derechos de autor, la propiedad intelectual y la privacidad. El README también remite a un [archivo de términos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) que conviene leer antes de un uso comercial.',
     },
     {
       slug: 'pandrator',

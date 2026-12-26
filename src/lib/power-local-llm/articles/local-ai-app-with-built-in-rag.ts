@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Jan](https://jan.ai)',
             'File types': 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            'Scanned PDFs': 'No OCR found',
+            'Scanned PDFs': 'No OCR (not supported yet, per Jan\'s parser)',
             License: 'Apache 2.0',
             'Usage data': 'Analytics opt-in',
           },
@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**File types:** the document parser handles PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown and other text files.',
           '**File size:** the default limit is 100 MB per document and can be raised to 200 MB.',
           '**Retrieval settings:** defaults are chunks of 512 characters, 64 characters overlap and Top-K 3. All three can be changed.',
-          '**Embedding model:** if none is set, Jan installs all-MiniLM-L6-v2.',
+          '**Embedding model:** if none is set, Jan falls back to all-MiniLM-L6-v2 and downloads it if it is missing.',
           '**Usage data:** according to Jan’s [privacy page](https://docs.jan.ai/desktop/privacy), nothing is collected until you agree.',
         ],
         callouts: [
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can these apps read scanned PDFs?',
-            a: 'AnythingLLM runs OCR automatically when a PDF contains no text. We found no OCR step documented for LM Studio or in Jan’s document parser, so add a text layer first with a tool such as OCRmyPDF.',
+            a: 'AnythingLLM runs OCR automatically when a PDF contains no text. We found no OCR step documented for LM Studio, and Jan’s document parser says OCR is not supported yet, so add a text layer first with a tool such as OCRmyPDF.',
           },
           {
             q: 'Does built-in RAG work offline?',
@@ -378,7 +378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I change the embedding model?',
-            a: 'In AnythingLLM yes, in the settings, followed by re-embedding your documents. Jan uses a local embedding model that it installs by default. LM Studio’s document chat page does not describe a way to choose one.',
+            a: 'In AnythingLLM yes, in the settings, followed by re-embedding your documents. Jan uses a local embedding model; if none is set, it falls back to all-MiniLM-L6-v2 and downloads it if it is missing. LM Studio’s document chat page does not describe a way to choose one.',
           },
           {
             q: 'Are these apps free?',
@@ -413,13 +413,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[file types in the AnythingLLM source code](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[AnythingLLM web page import in the source code](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[AnythingLLM OCR loader in the source code](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[AnythingLLM workspace defaults in the source code (number of snippets)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[AnythingLLM text splitter defaults in the source code (chunk size)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[AnythingLLM documentation on attaching and embedding documents](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[AnythingLLM README, including telemetry](https://github.com/Mintplex-Labs/anything-llm)',
           '[AnythingLLM storage locations](https://docs.anythingllm.com/installation-desktop/storage)',
           '[LM Studio documentation on chatting with documents](https://lmstudio.ai/docs/app/basics/rag)',
           '[LM Studio privacy policy](https://lmstudio.ai/app-privacy)',
+          '[LM Studio terms](https://lmstudio.ai/app-terms)',
           '[LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)',
           '[Jan document settings in the source code](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[Jan license file](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[Jan document parser in the source code](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[Jan llama.cpp extension in the source code (fallback embedding model)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[Jan privacy page](https://docs.jan.ai/desktop/privacy)',
           '[Jan releases](https://github.com/janhq/jan/releases)',
         ],
@@ -652,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Jan](https://jan.ai)',
             Dateiformate: 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            'Gescannte PDFs': 'Keine OCR gefunden',
+            'Gescannte PDFs': 'Keine OCR (laut Jan-Parser noch nicht unterstützt)',
             Lizenz: 'Apache 2.0',
             Nutzungsdaten: 'Analyse nur mit Zustimmung',
           },
@@ -758,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dateiformate:** Der Dokument-Parser verarbeitet PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown und weitere Textdateien.',
           '**Dateigröße:** Standardlimit 100 MB je Dokument, erhöhbar auf 200 MB.',
           '**Abruf-Einstellungen:** Voreingestellt sind 512 Zeichen je Chunk, 64 Zeichen Überlappung und Top-K 3. Alle drei Werte sind änderbar.',
-          '**Embedding-Modell:** Ist keines gewählt, installiert Jan all-MiniLM-L6-v2.',
+          '**Embedding-Modell:** Ist keines gewählt, greift Jan auf all-MiniLM-L6-v2 zurück und lädt es herunter, falls es fehlt.',
           '**Nutzungsdaten:** Laut Jans [Datenschutzseite](https://docs.jan.ai/desktop/privacy) wird nichts erfasst, bevor Sie zustimmen.',
         ],
         callouts: [
@@ -848,7 +856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Können diese Apps gescannte PDFs lesen?',
-            a: 'AnythingLLM führt automatisch eine OCR aus, wenn eine PDF keinen Text enthält. Für LM Studio und im Dokument-Parser von Jan haben wir keine OCR gefunden. Ergänzen Sie dort vorher eine Textebene, etwa mit OCRmyPDF.',
+            a: 'AnythingLLM führt automatisch eine OCR aus, wenn eine PDF keinen Text enthält. Für LM Studio haben wir keine dokumentierte OCR gefunden, und der Dokument-Parser von Jan meldet, dass OCR noch nicht unterstützt wird. Ergänzen Sie dort vorher eine Textebene, etwa mit OCRmyPDF.',
           },
           {
             q: 'Funktioniert integriertes RAG offline?',
@@ -876,7 +884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich das Embedding-Modell wechseln?',
-            a: 'In AnythingLLM ja, in den Einstellungen, danach müssen die Dokumente neu eingebettet werden. Jan nutzt ein lokales Embedding-Modell, das es standardmäßig installiert. Die LM-Studio-Seite zum Dokumenten-Chat beschreibt keine Auswahl.',
+            a: 'In AnythingLLM ja, in den Einstellungen, danach müssen die Dokumente neu eingebettet werden. Jan nutzt ein lokales Embedding-Modell; ist keines gewählt, greift es auf all-MiniLM-L6-v2 zurück und lädt es herunter, falls es fehlt. Die LM-Studio-Seite zum Dokumenten-Chat beschreibt keine Auswahl.',
           },
           {
             q: 'Sind die Apps kostenlos?',
@@ -919,13 +927,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[Dateiformate im Quellcode von AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[AnythingLLM: Webseiten-Import im Quellcode](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[AnythingLLM: OCR-Loader im Quellcode](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[AnythingLLM: Standardwerte des Workspace im Quellcode (Anzahl der Textausschnitte)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[AnythingLLM: Standardwerte des Text-Splitters im Quellcode (Chunk-Größe)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[AnythingLLM-Dokumentation zum Anhängen und Einbetten](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[AnythingLLM-README inklusive Telemetrie](https://github.com/Mintplex-Labs/anything-llm)',
           '[Speicherorte von AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)',
           '[LM-Studio-Dokumentation zum Chat mit Dokumenten](https://lmstudio.ai/docs/app/basics/rag)',
           '[Datenschutzerklärung von LM Studio](https://lmstudio.ai/app-privacy)',
+          '[Nutzungsbedingungen von LM Studio](https://lmstudio.ai/app-terms)',
           '[Änderungsprotokoll von LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[Dokument-Einstellungen im Quellcode von Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[Lizenzdatei von Jan](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[Dokument-Parser im Quellcode von Jan](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[llama.cpp-Erweiterung im Quellcode von Jan (Fallback-Embedding-Modell)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[Datenschutzseite von Jan](https://docs.jan.ai/desktop/privacy)',
           '[Jan-Releases](https://github.com/janhq/jan/releases)',
         ],
@@ -1158,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Application: '[Jan](https://jan.ai)',
             Formats: 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            'PDF scannés': 'Aucun OCR trouvé',
+            'PDF scannés': 'Pas d’OCR (pas encore géré, selon l’analyseur de Jan)',
             Licence: 'Apache 2.0',
             'Données d’usage': 'Analyse sur accord',
           },
@@ -1264,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Formats :** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown et autres fichiers texte.',
           '**Taille :** 100 MB par document par défaut, jusqu’à 200 MB.',
           '**Récupération :** par défaut des fragments de 512 caractères, 64 de chevauchement et Top-K 3, tous modifiables.',
-          '**Modèle d’embedding :** si aucun n’est défini, Jan installe all-MiniLM-L6-v2.',
+          '**Modèle d’embedding :** si aucun n’est défini, Jan se rabat sur all-MiniLM-L6-v2 et le télécharge s’il manque.',
           '**Données d’usage :** selon la [page de confidentialité](https://docs.jan.ai/desktop/privacy) de Jan, rien n’est collecté sans votre accord.',
         ],
         callouts: [
@@ -1354,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ces applications lisent-elles les PDF scannés ?',
-            a: 'AnythingLLM lance automatiquement un OCR quand un PDF ne contient pas de texte. Nous n’avons trouvé aucun OCR pour LM Studio ni dans l’analyseur de documents de Jan : ajoutez d’abord une couche de texte, par exemple avec OCRmyPDF.',
+            a: 'AnythingLLM lance automatiquement un OCR quand un PDF ne contient pas de texte. Nous n’avons trouvé aucun OCR documenté pour LM Studio, et l’analyseur de documents de Jan indique que l’OCR n’est pas encore pris en charge : ajoutez d’abord une couche de texte, par exemple avec OCRmyPDF.',
           },
           {
             q: 'Le RAG intégré fonctionne-t-il hors ligne ?',
@@ -1382,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je changer de modèle d’embedding ?',
-            a: 'Oui dans AnythingLLM, puis il faut réintégrer les documents. Jan utilise un modèle d’embedding local installé par défaut. La page de LM Studio sur les documents ne décrit pas ce choix.',
+            a: 'Oui dans AnythingLLM, puis il faut réintégrer les documents. Jan utilise un modèle d’embedding local ; si aucun n’est défini, il se rabat sur all-MiniLM-L6-v2 et le télécharge s’il manque. La page de LM Studio sur les documents ne décrit pas ce choix.',
           },
           {
             q: 'Ces applications sont-elles gratuites ?',
@@ -1417,13 +1433,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[formats dans le code source d’AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[import de pages web dans le code source d’AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[chargeur OCR dans le code source d’AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[valeurs par défaut des espaces de travail dans le code source d’AnythingLLM (nombre d’extraits)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[valeurs par défaut du découpage de texte dans le code source d’AnythingLLM (taille des fragments)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[documentation AnythingLLM sur les pièces jointes et l’intégration](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[README d’AnythingLLM, télémétrie comprise](https://github.com/Mintplex-Labs/anything-llm)',
           '[emplacements de stockage d’AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)',
           '[documentation LM Studio sur les documents](https://lmstudio.ai/docs/app/basics/rag)',
           '[politique de confidentialité de LM Studio](https://lmstudio.ai/app-privacy)',
+          '[conditions d’utilisation de LM Studio](https://lmstudio.ai/app-terms)',
           '[journal des modifications de LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[réglages documents dans le code source de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[fichier de licence de Jan](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[analyseur de documents dans le code source de Jan](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[extension llama.cpp dans le code source de Jan (modèle d’embedding de repli)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[page de confidentialité de Jan](https://docs.jan.ai/desktop/privacy)',
           '[versions de Jan](https://github.com/janhq/jan/releases)',
         ],
@@ -1656,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': '[Jan](https://jan.ai)',
             '対応形式': 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            'スキャンPDF': 'OCRは未確認',
+            'スキャンPDF': 'OCR未対応（Janのパーサーによる）',
             'ライセンス': 'Apache 2.0',
             '利用データ': '分析は同意制',
           },
@@ -1762,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**対応形式：** PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、Markdownなど。',
           '**サイズ上限：** 既定は1文書100 MB、最大200 MB。',
           '**検索設定：** 既定はチャンク512文字、重なり64文字、Top-K 3で、すべて変更できます。',
-          '**埋め込みモデル：** 未設定の場合、all-MiniLM-L6-v2がインストールされます。',
+          '**埋め込みモデル：** 未設定の場合、Janはall-MiniLM-L6-v2を代わりに使い、未取得ならダウンロードします。',
           '**利用データ：** [プライバシーページ](https://docs.jan.ai/desktop/privacy)によると、同意するまで何も収集されません。',
         ],
         callouts: [
@@ -1852,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'スキャンしたPDFは読めますか？',
-            a: 'AnythingLLMは文字がないPDFに自動でOCRを実行します。LM StudioとJanの文書解析にはOCRが見当たりませんでした。OCRmyPDFなどで先にテキスト層を追加してください。',
+            a: 'AnythingLLMは文字がないPDFに自動でOCRを実行します。LM StudioにはOCRの記載が見当たらず、Janの文書解析はOCRが未対応と表示します。OCRmyPDFなどで先にテキスト層を追加してください。',
           },
           {
             q: 'オフラインで使えますか？',
@@ -1880,7 +1904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '埋め込みモデルは変更できますか？',
-            a: 'AnythingLLMは変更できますが、文書の再埋め込みが必要です。Janは既定でインストールするローカルモデルを使います。LM Studioの文書チャットの説明には選択方法がありません。',
+            a: 'AnythingLLMは変更できますが、文書の再埋め込みが必要です。Janはローカルの埋め込みモデルを使い、未設定の場合はall-MiniLM-L6-v2を代わりに使って、未取得ならダウンロードします。LM Studioの文書チャットの説明には選択方法がありません。',
           },
           {
             q: '無料で使えますか？',
@@ -1915,13 +1939,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '出典',
         items: [
           '[AnythingLLMのソースコード（対応形式）](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[AnythingLLMのソースコード（Webページの取り込み）](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[AnythingLLMのソースコード（OCRローダー）](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[AnythingLLMのソースコード（ワークスペースの既定値・抜粋の件数）](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[AnythingLLMのソースコード（テキスト分割の既定値・チャンクサイズ）](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[AnythingLLMドキュメント：添付と埋め込み](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[AnythingLLMのREADME（テレメトリを含む）](https://github.com/Mintplex-Labs/anything-llm)',
           '[AnythingLLMの保存場所](https://docs.anythingllm.com/installation-desktop/storage)',
           '[LM Studioドキュメント：文書とのチャット](https://lmstudio.ai/docs/app/basics/rag)',
           '[LM Studioのプライバシーポリシー](https://lmstudio.ai/app-privacy)',
+          '[LM Studioの利用規約](https://lmstudio.ai/app-terms)',
           '[LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)',
           '[Janのソースコード（文書設定）](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[Janのライセンスファイル](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[Janのソースコード（文書パーサー）](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[Janのソースコード（llama.cpp拡張・予備の埋め込みモデル）](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[Janのプライバシーページ](https://docs.jan.ai/desktop/privacy)',
           '[Janのリリース](https://github.com/janhq/jan/releases)',
         ],
@@ -2161,7 +2193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': '[Jan](https://jan.ai)',
             '文件格式': 'PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、MD',
-            '扫描版PDF': '未发现OCR',
+            '扫描版PDF': '暂不支持OCR（据Jan解析器）',
             '许可证': 'Apache 2.0',
             '使用数据': '分析需同意',
           },
@@ -2267,7 +2299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**格式：** PDF、DOCX、PPTX、XLSX、CSV、HTML、TXT、Markdown及其他文本文件。',
           '**大小限制：** 默认单个文档100 MB，最高可调到200 MB。',
           '**检索参数：** 默认分块512字符、重叠64字符、Top-K 3，均可修改。',
-          '**嵌入模型：** 未设置时，Jan会安装all-MiniLM-L6-v2。',
+          '**嵌入模型：** 未设置时，Jan会改用all-MiniLM-L6-v2，若尚未下载则会下载。',
           '**使用数据：** 根据Jan的[隐私页面](https://docs.jan.ai/desktop/privacy)，未经同意不收集任何数据。',
         ],
         callouts: [
@@ -2357,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '能读取扫描版PDF吗？',
-            a: '当PDF没有文字时，AnythingLLM会自动执行OCR。我们未在LM Studio文档或Jan的解析代码中发现OCR，请先用OCRmyPDF等工具添加文字层。',
+            a: '当PDF没有文字时，AnythingLLM会自动执行OCR。我们未在LM Studio文档中发现OCR，Jan的解析代码则提示暂不支持OCR，请先用OCRmyPDF等工具添加文字层。',
           },
           {
             q: '可以离线使用吗？',
@@ -2385,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '能更换嵌入模型吗？',
-            a: 'AnythingLLM可以，之后需重新嵌入文档。Jan使用默认安装的本地嵌入模型。LM Studio的相关页面未说明如何选择。',
+            a: 'AnythingLLM可以，之后需重新嵌入文档。Jan使用本地嵌入模型；未设置时会改用all-MiniLM-L6-v2，若尚未下载则会下载。LM Studio的相关页面未说明如何选择。',
           },
           {
             q: '这些应用免费吗？',
@@ -2420,13 +2452,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '资料来源',
         items: [
           '[AnythingLLM源代码中的文件格式](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[AnythingLLM源代码中的网页导入](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[AnythingLLM源代码中的OCR加载器](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[AnythingLLM源代码中的工作区默认值（片段数量）](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[AnythingLLM源代码中的文本切分默认值（分块大小）](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[AnythingLLM文档：附加与嵌入](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[AnythingLLM README（含遥测说明）](https://github.com/Mintplex-Labs/anything-llm)',
           '[AnythingLLM存储位置](https://docs.anythingllm.com/installation-desktop/storage)',
           '[LM Studio文档：与文档对话](https://lmstudio.ai/docs/app/basics/rag)',
           '[LM Studio隐私政策](https://lmstudio.ai/app-privacy)',
+          '[LM Studio使用条款](https://lmstudio.ai/app-terms)',
           '[LM Studio更新日志](https://lmstudio.ai/changelog/lmstudio)',
           '[Jan源代码中的文档设置](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[Jan许可证文件](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[Jan源代码中的文档解析器](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[Jan源代码中的llama.cpp扩展（备用嵌入模型）](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[Jan隐私页面](https://docs.jan.ai/desktop/privacy)',
           '[Jan版本发布](https://github.com/janhq/jan/releases)',
         ],
@@ -2679,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Jan](https://jan.ai)',
             Formatos: 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            'PDFs escaneados': 'No hallamos OCR',
+            'PDFs escaneados': 'Sin OCR (aún no compatible, según el analizador de Jan)',
             Licencia: 'Apache 2.0',
             'Datos de uso': 'Analíticas opcionales',
           },
@@ -2785,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Formatos:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown y otros archivos de texto.',
           '**Tamaño:** 100 MB por documento por defecto, ampliable a 200 MB.',
           '**Recuperación:** por defecto fragmentos de 512 caracteres, 64 de solapamiento y Top-K 3, todos modificables.',
-          '**Modelo de embeddings:** si no hay ninguno, Jan instala all-MiniLM-L6-v2.',
+          '**Modelo de embeddings:** si no hay ninguno, Jan recurre a all-MiniLM-L6-v2 y lo descarga si falta.',
           '**Datos de uso:** según la [página de privacidad](https://docs.jan.ai/desktop/privacy) de Jan, no se recopila nada hasta que aceptes.',
         ],
         callouts: [
@@ -2875,7 +2915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden leer PDFs escaneados?',
-            a: 'AnythingLLM aplica OCR automáticamente cuando un PDF no tiene texto. No encontramos OCR en LM Studio ni en el analizador de documentos de Jan: añade antes una capa de texto, por ejemplo con OCRmyPDF.',
+            a: 'AnythingLLM aplica OCR automáticamente cuando un PDF no tiene texto. No encontramos OCR documentado en LM Studio, y el analizador de documentos de Jan indica que el OCR aún no es compatible: añade antes una capa de texto, por ejemplo con OCRmyPDF.',
           },
           {
             q: '¿Funciona sin conexión?',
@@ -2903,7 +2943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo cambiar el modelo de embeddings?',
-            a: 'En AnythingLLM sí, y después hay que volver a incrustar los documentos. Jan usa un modelo local que instala por defecto. La página de LM Studio sobre documentos no describe esa opción.',
+            a: 'En AnythingLLM sí, y después hay que volver a incrustar los documentos. Jan usa un modelo de embeddings local; si no hay ninguno, recurre a all-MiniLM-L6-v2 y lo descarga si falta. La página de LM Studio sobre documentos no describe esa opción.',
           },
           {
             q: '¿Son gratuitas?',
@@ -2938,13 +2978,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         items: [
           '[formatos en el código de AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[importación de páginas web en el código de AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[cargador de OCR en el código de AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[valores por defecto del espacio de trabajo en el código de AnythingLLM (número de fragmentos)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[valores por defecto del divisor de texto en el código de AnythingLLM (tamaño de fragmento)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[documentación de AnythingLLM sobre adjuntar e incrustar](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[README de AnythingLLM, con telemetría](https://github.com/Mintplex-Labs/anything-llm)',
           '[ubicaciones de almacenamiento de AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)',
           '[documentación de LM Studio sobre documentos](https://lmstudio.ai/docs/app/basics/rag)',
           '[política de privacidad de LM Studio](https://lmstudio.ai/app-privacy)',
+          '[términos de LM Studio](https://lmstudio.ai/app-terms)',
           '[registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[ajustes de documentos en el código de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[archivo de licencia de Jan](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[analizador de documentos en el código de Jan](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[extensión llama.cpp en el código de Jan (modelo de embeddings de respaldo)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[página de privacidad de Jan](https://docs.jan.ai/desktop/privacy)',
           '[versiones de Jan](https://github.com/janhq/jan/releases)',
         ],
@@ -3190,7 +3238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: '[Jan](https://jan.ai)',
             Formatos: 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            'PDFs digitalizados': 'Não achamos OCR',
+            'PDFs digitalizados': 'Sem OCR (ainda não suportado, segundo o leitor do Jan)',
             'Licença': 'Apache 2.0',
             'Dados de uso': 'Análise opcional',
           },
@@ -3296,7 +3344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Formatos:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown e outros arquivos de texto.',
           '**Tamanho:** 100 MB por documento por padrão, até 200 MB.',
           '**Recuperação:** por padrão trechos de 512 caracteres, 64 de sobreposição e Top-K 3, todos editáveis.',
-          '**Modelo de embeddings:** se nenhum estiver definido, o Jan instala all-MiniLM-L6-v2.',
+          '**Modelo de embeddings:** se nenhum estiver definido, o Jan recorre ao all-MiniLM-L6-v2 e o baixa se estiver ausente.',
           '**Dados de uso:** segundo a [página de privacidade](https://docs.jan.ai/desktop/privacy) do Jan, nada é coletado sem sua permissão.',
         ],
         callouts: [
@@ -3386,7 +3434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Eles leem PDFs digitalizados?',
-            a: 'O AnythingLLM aplica OCR automaticamente quando o PDF não tem texto. Não encontramos OCR no LM Studio nem no leitor de documentos do Jan: adicione antes uma camada de texto, por exemplo com OCRmyPDF.',
+            a: 'O AnythingLLM aplica OCR automaticamente quando o PDF não tem texto. Não encontramos OCR documentado no LM Studio, e o leitor de documentos do Jan indica que o OCR ainda não é suportado: adicione antes uma camada de texto, por exemplo com OCRmyPDF.',
           },
           {
             q: 'O RAG integrado funciona offline?',
@@ -3414,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso trocar o modelo de embeddings?',
-            a: 'No AnythingLLM sim, e depois é preciso reincorporar os documentos. O Jan usa um modelo local instalado por padrão. A página do LM Studio sobre documentos não descreve essa opção.',
+            a: 'No AnythingLLM sim, e depois é preciso reincorporar os documentos. O Jan usa um modelo de embeddings local; se nenhum estiver definido, recorre ao all-MiniLM-L6-v2 e o baixa se estiver ausente. A página do LM Studio sobre documentos não descreve essa opção.',
           },
           {
             q: 'Esses apps são gratuitos?',
@@ -3449,13 +3497,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[formatos no código do AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[importação de páginas web no código do AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[carregador de OCR no código do AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[padrões do workspace no código do AnythingLLM (número de trechos)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[padrões do divisor de texto no código do AnythingLLM (tamanho do trecho)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[documentação do AnythingLLM sobre anexar e incorporar](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[README do AnythingLLM, com telemetria](https://github.com/Mintplex-Labs/anything-llm)',
           '[locais de armazenamento do AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)',
           '[documentação do LM Studio sobre documentos](https://lmstudio.ai/docs/app/basics/rag)',
           '[política de privacidade do LM Studio](https://lmstudio.ai/app-privacy)',
+          '[termos do LM Studio](https://lmstudio.ai/app-terms)',
           '[histórico de versões do LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[ajustes de documentos no código do Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[arquivo de licença do Jan](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[leitor de documentos no código do Jan](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[extensão llama.cpp no código do Jan (modelo de embeddings reserva)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[página de privacidade do Jan](https://docs.jan.ai/desktop/privacy)',
           '[versões do Jan](https://github.com/janhq/jan/releases)',
         ],
@@ -3701,7 +3757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': '[Jan](https://jan.ai)',
             'صيغ الملفات': 'PDF وDOCX وPPTX وXLSX وCSV وHTML وTXT وMD',
-            'PDF ممسوح ضوئياً': 'لم نجد OCR',
+            'PDF ممسوح ضوئياً': 'لا OCR (غير مدعوم بعد وفق محلل Jan)',
             'الترخيص': 'Apache 2.0',
             'بيانات الاستخدام': 'التحليلات بالموافقة',
           },
@@ -3807,7 +3863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الصيغ:** PDF وDOCX وPPTX وXLSX وCSV وHTML وTXT وMarkdown وملفات نصية أخرى.',
           '**الحجم:** الحد الافتراضي 100 MB للمستند ويمكن رفعه إلى 200 MB.',
           '**الاسترجاع:** الافتراضي مقاطع من 512 حرفاً وتداخل 64 حرفاً وTop-K 3، وكلها قابلة للتغيير.',
-          '**نموذج التضمين:** إن لم يُحدَّد نموذج يثبّت Jan النموذج all-MiniLM-L6-v2.',
+          '**نموذج التضمين:** إن لم يُحدَّد نموذج، يلجأ Jan إلى all-MiniLM-L6-v2 ويُنزّله إذا لم يكن موجودًا.',
           '**بيانات الاستخدام:** وفق [صفحة الخصوصية](https://docs.jan.ai/desktop/privacy) لا يُجمع شيء قبل موافقتك.',
         ],
         callouts: [
@@ -3897,7 +3953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تقرأ ملفات PDF الممسوحة ضوئياً؟',
-            a: 'يشغّل AnythingLLM تلقائياً OCR عند خلو الملف من النص. لم نجد OCR في LM Studio ولا في محلل المستندات لدى Jan، فأضف طبقة نصية أولاً بأداة مثل OCRmyPDF.',
+            a: 'يشغّل AnythingLLM تلقائياً OCR عند خلو الملف من النص. لم نجد OCR موثقاً في LM Studio، ويذكر محلل المستندات لدى Jan أن OCR غير مدعوم بعد، فأضف طبقة نصية أولاً بأداة مثل OCRmyPDF.',
           },
           {
             q: 'هل يعمل RAG المدمج دون اتصال؟',
@@ -3925,7 +3981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني تغيير نموذج التضمين؟',
-            a: 'نعم في AnythingLLM، ثم يجب إعادة تضمين المستندات. ويستخدم Jan نموذجاً محلياً يثبته افتراضياً. ولا تصف صفحة LM Studio طريقة للاختيار.',
+            a: 'نعم في AnythingLLM، ثم يجب إعادة تضمين المستندات. ويستخدم Jan نموذج تضمين محليًا؛ وإن لم يُحدَّد نموذج يلجأ إلى all-MiniLM-L6-v2 ويُنزّله إذا لم يكن موجودًا. ولا تصف صفحة LM Studio طريقة للاختيار.',
           },
           {
             q: 'هل هذه التطبيقات مجانية؟',
@@ -3960,13 +4016,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         items: [
           '[صيغ الملفات في شيفرة AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[استيراد صفحات الويب في شيفرة AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[محمّل OCR في شيفرة AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[القيم الافتراضية لمساحة العمل في شيفرة AnythingLLM (عدد المقتطفات)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[القيم الافتراضية لمقسّم النص في شيفرة AnythingLLM (حجم المقطع)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[وثائق AnythingLLM حول الإرفاق والتضمين](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[ملف README لـAnythingLLM ويشمل القياس عن بُعد](https://github.com/Mintplex-Labs/anything-llm)',
           '[مواقع التخزين في AnythingLLM](https://docs.anythingllm.com/installation-desktop/storage)',
           '[وثائق LM Studio حول الدردشة مع المستندات](https://lmstudio.ai/docs/app/basics/rag)',
           '[سياسة خصوصية LM Studio](https://lmstudio.ai/app-privacy)',
+          '[شروط استخدام LM Studio](https://lmstudio.ai/app-terms)',
           '[سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[إعدادات المستندات في شيفرة Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[ملف ترخيص Jan](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[محلل المستندات في شيفرة Jan](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[امتداد llama.cpp في شيفرة Jan (نموذج التضمين الاحتياطي)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[صفحة خصوصية Jan](https://docs.jan.ai/desktop/privacy)',
           '[إصدارات Jan](https://github.com/janhq/jan/releases)',
         ],
@@ -4212,7 +4276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': '[Jan](https://jan.ai)',
             '지원 형식': 'PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, MD',
-            '스캔 PDF': 'OCR 확인 안 됨',
+            '스캔 PDF': 'OCR 미지원(Jan 파서 기준 아직 미지원)',
             '라이선스': 'Apache 2.0',
             '사용 데이터': '분석은 동의 시',
           },
@@ -4318,7 +4382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**지원 형식:** PDF, DOCX, PPTX, XLSX, CSV, HTML, TXT, Markdown 등.',
           '**파일 크기:** 기본 한도는 문서당 100 MB이며 200 MB까지 올릴 수 있습니다.',
           '**검색 설정:** 기본값은 청크 512자, 중첩 64자, Top-K 3이며 모두 변경할 수 있습니다.',
-          '**임베딩 모델:** 설정이 없으면 all-MiniLM-L6-v2를 설치합니다.',
+          '**임베딩 모델:** 설정이 없으면 Jan은 all-MiniLM-L6-v2를 대체로 사용하며, 없으면 내려받습니다.',
           '**사용 데이터:** Jan의 [개인정보 페이지](https://docs.jan.ai/desktop/privacy)에 따르면 동의하기 전에는 아무것도 수집하지 않습니다.',
         ],
         callouts: [
@@ -4408,7 +4472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '스캔 PDF를 읽을 수 있습니까?',
-            a: 'AnythingLLM은 PDF에 텍스트가 없으면 자동으로 OCR을 실행합니다. LM Studio와 Jan의 문서 파서에서는 OCR을 확인하지 못했으므로 OCRmyPDF 등으로 먼저 텍스트 레이어를 추가하십시오.',
+            a: 'AnythingLLM은 PDF에 텍스트가 없으면 자동으로 OCR을 실행합니다. LM Studio에서는 문서화된 OCR을 확인하지 못했고, Jan의 문서 파서는 OCR이 아직 지원되지 않는다고 표시하므로 OCRmyPDF 등으로 먼저 텍스트 레이어를 추가하십시오.',
           },
           {
             q: '오프라인에서 작동합니까?',
@@ -4436,7 +4500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '임베딩 모델을 바꿀 수 있습니까?',
-            a: 'AnythingLLM에서는 가능하며 이후 문서를 다시 임베딩해야 합니다. Jan은 기본으로 설치하는 로컬 모델을 사용합니다. LM Studio의 문서 채팅 안내에는 선택 방법이 없습니다.',
+            a: 'AnythingLLM에서는 가능하며 이후 문서를 다시 임베딩해야 합니다. Jan은 로컬 임베딩 모델을 사용하며, 설정이 없으면 all-MiniLM-L6-v2를 대체로 사용하고 없으면 내려받습니다. LM Studio의 문서 채팅 안내에는 선택 방법이 없습니다.',
           },
           {
             q: '무료입니까?',
@@ -4471,13 +4535,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         items: [
           '[AnythingLLM 소스 코드의 지원 형식](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js)',
+          '[AnythingLLM 소스 코드의 웹페이지 가져오기](https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/processLink/index.js)',
+          '[AnythingLLM 소스 코드의 OCR 로더](https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader)',
+          '[AnythingLLM 소스 코드의 워크스페이스 기본값(조각 수)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/models/workspace.js)',
+          '[AnythingLLM 소스 코드의 텍스트 분할 기본값(청크 크기)](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/TextSplitter/index.js)',
           '[AnythingLLM 문서: 첨부와 임베딩](https://docs.anythingllm.com/chatting-with-documents/introduction)',
           '[AnythingLLM README(텔레메트리 포함)](https://github.com/Mintplex-Labs/anything-llm)',
           '[AnythingLLM 저장 위치](https://docs.anythingllm.com/installation-desktop/storage)',
           '[LM Studio 문서: 문서와 채팅](https://lmstudio.ai/docs/app/basics/rag)',
           '[LM Studio 개인정보 처리방침](https://lmstudio.ai/app-privacy)',
+          '[LM Studio 이용 약관](https://lmstudio.ai/app-terms)',
           '[LM Studio 변경 기록](https://lmstudio.ai/changelog/lmstudio)',
           '[Jan 소스 코드의 문서 설정](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
+          '[Jan 라이선스 파일](https://github.com/janhq/jan/blob/main/LICENSE)',
+          '[Jan 소스 코드의 문서 파서](https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs)',
+          '[Jan 소스 코드의 llama.cpp 확장(대체 임베딩 모델)](https://github.com/janhq/jan/blob/main/extensions/llamacpp-extension/src/index.ts)',
           '[Jan 개인정보 페이지](https://docs.jan.ai/desktop/privacy)',
           '[Jan 릴리스](https://github.com/janhq/jan/releases)',
         ],

@@ -169,7 +169,7 @@ export const copy: ListCopy = {
       '[ローカルAIアプリ ディレクトリ](/directory)：すべてのローカルAIアプリを閲覧し、カテゴリで絞り込めます。',
       '[ローカルのナレッジ・検索ツール比較](/power-local-llm/local-llm-knowledge-retrieval-compared)：RAGツール、文書チャット、ベクトルデータベース、ノート、検索を並べて比べるガイドです。',
       '[ローカルAIでデータとチャット：アプリ比較](/power-local-llm/local-ai-chat-with-data-compared)：少数の文書とチャットするためのページです。',
-      '[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)：設定なしで自分のファイルとチャットできるアプリです。',
+      '[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)：ドキュメントとのチャットを内蔵したローカルAIアプリ：AnythingLLM、LM Studio、Janを比較します。',
       '[ローカルAIで個人用ナレッジベースを作る](/power-local-llm/local-llm-personal-knowledge-base)：ノートと文書のための構成ガイドです。',
       '[ローカルAI検索アプリ比較：種類・対応環境・ライセンスの違い](/power-local-llm/local-ai-search-apps-compared)：ローカルAI検索アプリの種類、対応環境、ライセンスを並べて比較するガイドです。',
       '[Mac向けローカルAI検索アプリおすすめ](/power-local-llm/best-local-ai-search-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',

@@ -16,9 +16,9 @@ export const copy: ListCopy = {
     answer: 'Das hängt von Chip, macOS-Version und Aufgabe ab. Shotcut und Kdenlive sind die kostenlosen Editoren mit Untertiteln per Spracherkennung, DaVinci Resolve Studio ist die kostenpflichtige Suite, die laut Hersteller für Apple Silicon optimiert ist, AutoClip erzeugt Kurzclips, und Topaz Video und VideoProc Converter AI verbessern Material.',
     bullets: [
       'Kostenloser Editor mit universellem macOS-Build: Shotcut. Kostenloser Editor mit getrennten Installern für Apple Silicon und Intel: Kdenlive.',
-      'Kostenpflichtige Suite mit Neural-Engine-Werkzeugen, die laut Hersteller für Apple Silicon optimiert ist: DaVinci Resolve Studio.',
+      'Kostenpflichtige Suite mit KI-Werkzeugen der DaVinci Neural Engine, die laut Hersteller für Apple Silicon optimiert ist: DaVinci Resolve Studio.',
       'Langes Video in Clips mit Untertiteln auf einem Mac mit Apple Silicon: AutoClip. Bildschirmaufnahmen mit lokalen Untertiteln: OpenScreen.',
-      'Ein Editor, den ein Coding-Agent bedient, nur für Apple Silicon: BaoCut.',
+      'Ein Editor, der mit einem Cloud-Coding-Agenten arbeitet, bei dem Sie sich selbst anmelden, mit lokalen Transkriptionsoptionen, nur für Apple Silicon: BaoCut.',
       'Hochskalieren und Bereinigen: Topaz Video oder VideoProc Converter AI, beide kostenpflichtig; für alle Betriebssysteme siehe die [übergeordnete Liste](/power-local-llm/best-local-ai-video-editing-apps).',
     ],
   },
@@ -29,7 +29,7 @@ export const copy: ListCopy = {
     items: [
       'Kostenlose Editoren mit Untertiteln per Spracherkennung: {app:shotcut} (universeller macOS-Build) und {app:kdenlive} (Installer für Apple Silicon und Intel).',
       'Kostenpflichtige Suite, die laut Hersteller für Apple Silicon optimiert ist: {app:davinci-resolve-studio}. Kostenpflichtige Verbesserer: {app:topaz-video} und {app:videoproc-converter-ai}.',
-      'Langes Video in Clips: {app:autoclip}. Bildschirmaufnahmen: {app:openscreen}. Ein von einem Agenten bedienter Editor: {app:baocut}.',
+      'Langes Video in Clips: {app:autoclip}. Bildschirmaufnahmen: {app:openscreen}. Ein Editor, der mit einem Cloud-Coding-Agenten arbeitet, bei dem Sie sich selbst anmelden: {app:baocut}.',
       'Prüfen Sie zuerst Ihren Chip: Die Desktop-App von AutoClip und die Pakete von BaoCut zielen auf Apple Silicon.',
       'Ein neues Video aus einem Text-Prompt zu erzeugen ist eine andere Aufgabe; siehe die Liste zur Videogenerierung unter „Weiterführende Artikel“.',
     ],
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**Eine laut Hersteller für Apple Silicon optimierte kostenpflichtige Suite für Farbe, Audio und KI-Werkzeuge:** {app:davinci-resolve-studio}.',
       '**Lange Aufnahmen in Clips mit Untertiteln auf einem Mac mit Apple Silicon:** {app:autoclip}.',
       '**Tutorials und Produktdemos, die Sie auf dem Mac aufnehmen:** {app:openscreen}.',
-      '**Ein Editor, den Claude Code oder Codex CLI für Sie bedient:** {app:baocut}.',
+      '**Ein Editor, der mit einem Cloud-Coding-Agenten (Claude Code oder Codex CLI) arbeitet, bei dem Sie sich selbst anmelden, mit lokalen Transkriptionsoptionen:** {app:baocut}.',
       '**Schärferes, größeres oder flüssigeres Material:** {app:topaz-video} oder {app:videoproc-converter-ai}, und {app:the-anime-scripter} für Anime-Material auf Apple Silicon.',
       '**Ein anderes Betriebssystem oder eine andere Bedingung:** die Videoschnitt-Listen für [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) und für [Open Source](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
@@ -66,7 +66,7 @@ export const copy: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: 'Kostenpflichtige Suite für Schnitt, Farbe und Audio',
       bestFor: 'Farbe, Audio und KI-Werkzeuge in einer Suite',
-      why: '**DaVinci Resolve Studio ist die kostenpflichtige Ausgabe der Schnitt-, Farb- und Audio-Suite von Blackmagic Design, und die [Studio-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/studio) sagt, sie sei auf einem Mac voll für Metal und die Unified-Memory-GPUs von Apple Silicon optimiert.** Die [KI-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/ai) führt Werkzeuge der Neural Engine auf, etwa Smart Reframing, Super Scale, Magic Mask und KI-Regionstracking, dazu Sprachisolierung und Tracking in den Audio-Werkzeugen von Fairlight.',
+      why: '**DaVinci Resolve Studio ist die kostenpflichtige Ausgabe der Schnitt-, Farb- und Audio-Suite von Blackmagic Design, und die [Studio-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/studio) sagt, sie sei auf einem Mac voll für Metal und die Unified-Memory-GPUs von Apple Silicon optimiert.** Die [KI-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/ai) führt KI-Werkzeuge der DaVinci Neural Engine auf, etwa Smart Reframing, Super Scale, Magic Mask und KI-Regionstracking, dazu Sprachisolierung und Tracking in den Audio-Werkzeugen von Fairlight.',
       skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose App wollen: Studio ist kostenpflichtig, und die KI-Seite ordnet mehrere Werkzeuge nur Studio zu. Die Spalte „Ausführung“ zeigt Hybrid; lesen Sie daher die Hinweise des Herstellers, wo jedes Werkzeug läuft, bevor Sie private Aufnahmen verarbeiten.',
     },
     {
@@ -74,7 +74,7 @@ export const copy: ListCopy = {
       role: 'Lange Videos in Clips mit Untertiteln, für Apple Silicon',
       bestFor: 'Kurzclips aus langen Aufnahmen',
       why: '**AutoClip ist eine kostenlose App unter MIT-Lizenz, die ein langes Video in kurze Clips mit Untertiteln zerlegt.** Die [README](https://github.com/zhouxiaoka/autoclip) nennt eine Desktop-App für Macs mit Apple Silicon, installiert per Homebrew oder von der Website des Herstellers, und sagt, der macOS-Build sei signiert und notarisiert. Laut README läuft sie offline mit Ollama oder LM Studio plus Whisper oder SenseVoice, und Schneiden und Rendern geschehen auf Ihrem Computer.',
-      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac haben oder auf einer Timeline schneiden wollen: Die README führt die Desktop-App nur für Apple Silicon auf und verweist Intel-Macs auf einen Docker-Weg. Außerdem sagt sie, die Cloud-Analyse schicke Transkripttext und die Cloud-Spracherkennung lade Audio hoch; lassen Sie bei privatem Material daher lokale Modelle gewählt.',
+      skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac haben oder auf einer Timeline schneiden wollen: Die README führt die Desktop-App nur für Apple Silicon auf und verweist Intel-Macs auf einen Docker-Weg. Außerdem sagt sie, die Cloud-Analyse schicke Transkripttext und die Cloud-Spracherkennung lade Audio hoch; lassen Sie bei privatem Material daher lokale Modelle gewählt. Die README sagt außerdem, dass sich Analyse- und Absturzberichte in den Einstellungen abschalten lassen.',
     },
     {
       slug: 'baocut',
@@ -88,7 +88,7 @@ export const copy: ListCopy = {
       role: 'Bildschirmrekorder mit lokalen Untertiteln für den Mac',
       bestFor: 'Bildschirmaufnahmen und Demos',
       why: '**OpenScreen ist ein kostenloser Bildschirmrekorder und Demo-Editor unter MIT-Lizenz, den [die Website des Herstellers](https://getopenscreen.com) als signiertes und notarisiertes DMG für den Mac anbietet.** Laut Website nutzt die Aufnahme ScreenCaptureKit, Cursor-Effekte brauchen Zugriff über die Bedienungshilfen, und Untertitel entstehen lokal mit whisper.cpp nach einem einmaligen Modell-Download. Die [Dokumentation zur KI-Bearbeitung](https://getopenscreen.com/docs/ai-editing/) sagt, der eingebaute Agent bleibe aus, bis Sie einen Anbieter verbinden.',
-      skip: 'Verzichten Sie darauf, wenn Sie vor allem Kameramaterial schneiden: Der Hersteller beschreibt die App als Bildschirmrekorder und Demo-Editor. Die Website nennt weder Mac-Chips noch macOS-Versionen; prüfen Sie daher die Download-Seite für Ihren Mac.',
+      skip: 'Verzichten Sie darauf, wenn Sie vor allem Kameramaterial schneiden: Der Hersteller beschreibt die App als Bildschirmrekorder und Demo-Editor. Die Installationsseite des Herstellers nennt macOS 13 (Ventura) oder neuer; prüfen Sie daher zuerst Ihre macOS-Version.',
     },
     {
       slug: 'topaz-video',

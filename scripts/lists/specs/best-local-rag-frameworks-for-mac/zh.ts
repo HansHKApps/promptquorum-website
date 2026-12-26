@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: '文件变化时让索引保持最新',
       bestFor: '跟上不断变化的文件的索引',
       why: '**CocoIndex 是 Apache-2.0 许可的 Python 框架，用于增量索引：它只重新处理发生变化的输入，因此你文档的索引能保持最新。**[安装页面](https://cocoindex.io/docs/getting_started/installation)列出 Python 3.11 到 3.13，以及 arm64 上 macOS 11.0 或更新版本、x86_64 上 macOS 10.12 或更新版本；[README](https://github.com/cocoindex-io/cocoindex) 展示了对 PDF 建立向量索引的检索流水线。',
-      skip: '如果你想要现成的问答工具，请跳过：它负责准备并更新索引，README 里的嵌入示例用的是 sentence-transformers，而不是自带的聊天模型。[主页](https://cocoindex.io)还提到在开源框架之外有付费的 Plus 服务，目录将其归为 freemium。',
+      skip: '如果你想要现成的问答工具，请跳过：它负责准备并更新索引，README 的示例列表包含一个从 PDF 生成 RAG 索引的流程和一个代码嵌入示例，后者使用的是 sentence-transformers，而不是自带的聊天模型。[主页](https://cocoindex.io)还提到在开源框架之外有付费的 Plus 服务，目录将其归为 freemium。',
     },
     {
       slug: 'vespa',

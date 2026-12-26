@@ -79,7 +79,7 @@ export const copy: ListCopy = {
       role: '声の変換と独自の声モデル',
       bestFor: '録音を別の声に変換したい人',
       why: '**Applioは、録音した音声を別の声に変換し、データセットから独自の声モデルを学習できる、MITライセンスの無料の音声変換ツールです。** [公式サイト](https://applio.org)には、Windows、macOS、Linux、単体のデスクトップアプリまたはWebインターフェース、話しながら声を変えるリアルタイムのワークスペースが書かれており、[README](https://github.com/IAHispano/Applio)ではWindowsでrun-applio.batから起動します。',
-      skip: '短いクリップからクローンした声でテキストを読み上げさせたいだけなら見送ってください。Applioは音声を変換するツールです。READMEには、ユーザーは著作権、知的財産、プライバシーの権利を尊重しなければならないと書かれています。',
+      skip: '短いクリップからクローンした声でテキストを読み上げさせたいだけなら見送ってください。Applioは音声を変換するツールです。READMEには、ユーザーは著作権、知的財産、プライバシーの権利を尊重しなければならないと書かれています。READMEは[利用規約（Terms of Use）のファイル](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)も案内しているので、商用利用の前に読んでください。',
     },
     {
       slug: 'pandrator',

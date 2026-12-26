@@ -64,7 +64,7 @@ export const copy: ListCopy = {
       slug: 'voicebox',
       role: '多引擎免费工作室，PC 上也能用',
       bestFor: '与 PC 共用工作室的 Apple silicon Mac',
-      why: '**Voicebox 是一款免费声音工作室，可用多种语音引擎从一小段样本克隆声音，在 Mac、Windows 和 Linux 上运行。** 其 [README](https://github.com/jamiepine/voicebox) 列出了在 Mac GPU 上使用 MLX 的 Apple silicon 版 DMG，以及带全局快捷键的听写模式，其自动粘贴已在 macOS 上验证。',
+      why: '**Voicebox 是一款免费声音工作室，可用多种语音引擎从一小段样本克隆声音，在 Mac、Windows 和 Linux 上运行。** 其 [README](https://github.com/jamiepine/voicebox) 列出了在 Mac GPU 上使用 MLX 的 Apple silicon 版 DMG，以及带全局快捷键的听写模式，其自动粘贴使用 macOS 的辅助功能权限。',
       skip: '如果你用 Intel Mac 就别选它：README 说 0.7 是最后一个带 Intel macOS 版本的发布，可选的 OmniVoice 引擎为非商用，且不支持 Intel Mac。README 还说源代码为 MIT，而桌面端二进制文件为 GPL-3.0。',
     },
     {
@@ -93,7 +93,7 @@ export const copy: ListCopy = {
       role: '声音转换和自定义声音模型',
       bestFor: '把录音转换成另一种声音',
       why: '**Applio 是一款免费的 MIT 许可证声音转换工具，能把已录制的音频转换成另一种声音，也可以用数据集训练你自己的声音模型。** [它的网站](https://applio.org)列出了 Windows、macOS 和 Linux，独立桌面应用或网页界面，以及一边说话一边改变声音的实时工作区。',
-      skip: '如果你只想输入文本并用一小段音频克隆出的声音听到它，就别选它，因为 Applio 转换的是音频。其 [README](https://github.com/IAHispano/Applio) 没有写明 Mac 芯片或 macOS 版本，并说用户必须尊重版权、知识产权和隐私权。',
+      skip: '如果你只想输入文本并用一小段音频克隆出的声音听到它，就别选它，因为 Applio 转换的是音频。其 [README](https://github.com/IAHispano/Applio) 没有写明 Mac 芯片或 macOS 版本，并说用户必须尊重版权、知识产权和隐私权。README 还指向一份[使用条款（Terms of Use）文件](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)，商业使用前应先阅读。',
     },
     {
       slug: 'ebook2audiobook',

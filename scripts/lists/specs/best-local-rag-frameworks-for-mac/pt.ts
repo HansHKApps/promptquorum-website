@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: 'Mantém o índice atualizado quando os seus arquivos mudam',
       bestFor: 'Índices que acompanham arquivos que mudam',
       why: '**O CocoIndex é um framework Python com licença Apache-2.0 para indexação incremental: ele reprocessa só as entradas que mudaram, e assim um índice dos seus documentos fica atualizado.** [A página de instalação](https://cocoindex.io/docs/getting_started/installation) indica Python 3.11 a 3.13 e macOS 11.0 ou mais recente em arm64, ou 10.12 ou mais recente em x86_64, e o [README](https://github.com/cocoindex-io/cocoindex) mostra um pipeline de recuperação sobre PDFs com um índice vetorial.',
-      skip: 'Descarte se você quer uma ferramenta pronta de perguntas e respostas: ele prepara e atualiza o índice, e o exemplo de embeddings do README usa sentence-transformers em vez de um modelo de chat embutido. [A página inicial](https://cocoindex.io) também menciona uma oferta Plus paga ao lado do framework de código aberto, e o diretório o classifica como freemium.',
+      skip: 'Descarte se você quer uma ferramenta pronta de perguntas e respostas: ele prepara e atualiza o índice, e a lista de exemplos do README inclui um pipeline de PDF para um índice RAG e um exemplo de embeddings de código que usa sentence-transformers em vez de um modelo de chat embutido. [A página inicial](https://cocoindex.io) também menciona uma oferta Plus paga ao lado do framework de código aberto, e o diretório o classifica como freemium.',
     },
     {
       slug: 'vespa',

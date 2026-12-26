@@ -173,7 +173,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "A quick local n8n and Ollama start"
+      "bestFor": "A ready-made local n8n and Ollama start"
     }
   ],
   "de": [
@@ -207,7 +207,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "Schneller lokaler Start mit n8n und Ollama"
+      "bestFor": "Fertiger lokaler Start mit n8n und Ollama"
     }
   ],
   "fr": [
@@ -241,7 +241,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "Un démarrage local rapide avec n8n et Ollama"
+      "bestFor": "Un démarrage local prêt à l’emploi avec n8n et Ollama"
     }
   ],
   "ja": [
@@ -275,7 +275,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "n8nとOllamaをすぐ試す"
+      "bestFor": "n8nとOllamaのセットで始める"
     }
   ],
   "zh": [
@@ -309,7 +309,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "快速本地上手 n8n 和 Ollama"
+      "bestFor": "现成的 n8n 和 Ollama 本地起步"
     }
   ],
   "es": [
@@ -343,7 +343,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "Un arranque local rápido con n8n y Ollama"
+      "bestFor": "Un arranque local ya preparado con n8n y Ollama"
     }
   ],
   "pt": [
@@ -377,7 +377,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "Um começo local rápido com n8n e Ollama"
+      "bestFor": "Um começo local pronto com n8n e Ollama"
     }
   ],
   "ar": [
@@ -411,7 +411,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "بداية محلية سريعة بـ n8n وOllama"
+      "bestFor": "بداية محلية جاهزة بـ n8n وOllama"
     }
   ],
   "ko": [
@@ -445,7 +445,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "self-hosted-ai-starter-kit",
-      "bestFor": "n8n과 Ollama를 빠르게 로컬에서 시작"
+      "bestFor": "n8n과 Ollama가 준비된 로컬 시작"
     }
   ]
 }
@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu is a workflow engine where you write workflows in YAML and watch them run in a web UI.** Its [README](https://github.com/dagucloud/dagu) says it runs on Linux, macOS and Windows, installs on a Mac with brew install dagu or a script, lists a beta desktop app and names GPL-3.0 or later as the licence, and its [Local Models page](https://docs.dagu.sh/step-types/llm/local-models) describes chat steps that default to an Ollama server on the same machine.`,
           `${factsLine('dagu', 'en', LABELS.en)}`,
-          `Skip it if you want to build with a drag-and-drop canvas: the README describes workflows as YAML files, and the docs say the web UI lets you inspect runs and edit the YAML. The same Local Models page warns that localhost means the machine or container that runs the step.`,
+          `Skip it if you want a builder with no YAML at all: the README describes workflows as YAML files, and although the [Web UI guide](https://docs.dagu.sh/overview/web-ui) says you can also edit steps on a canvas, the workflow is saved as a YAML file. The same Local Models page warns that localhost means the machine or container that runs the step.`,
         ],
       },
       pick_loors: {
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors is a desktop app and command line that draws AI workflows as a graph and can run local models through llama.cpp.** [The maker’s site](https://loors.dev) lists macOS on Apple silicon only, an install script you run in Terminal that installs under your home folder without root, and one-click llama.cpp setup with Metal, and it names Ollama and LM Studio as providers.`,
           `${factsLine('loors', 'en', LABELS.en)}`,
-          `Skip it if you need a mature tool or an open-source licence: the site labels it alpha, says the macOS build is unsigned so macOS may show a warning, and calls the licence source-available under FSL-1.1-MIT, which turns into MIT two years after each release. Skip it on an Intel Mac too.`,
+          `Skip it if you need a mature tool or an open-source licence: the site labels it alpha, says the macOS build is unsigned so macOS may show a warning and that macOS builds have not been tested on real hardware, and calls the licence source-available under FSL-1.1-MIT, which turns into MIT two years after each release. Skip it on an Intel Mac too.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -635,13 +635,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Plan the memory for Docker Desktop.** Dify’s guide asks for at least 8 GiB for the Docker Desktop virtual machine and Sim’s guide asks for at least 8 GiB too, before the model you run next to it takes its share.`,
           `**Decide where the model runs.** The AI Starter Kit’s README says Docker on a Mac cannot use the GPU and advises running Ollama on the Mac, which means pointing the container at host.docker.internal instead of localhost. The Runs column shows Local or Hybrid, and a Hybrid builder can also call hosted models and online services.`,
           `**Read the licence.** The picks range from MIT and Apache-2.0 to GPL-3.0 or later, AGPL-3.0, fair-code and source-available terms, and the terms can limit commercial use or hosting for others, so read them before you build a product on one.`,
-          `**Look at the update date and the maturity.** An app with no update for more than three months carries a warning on its directory tile and, for the picks, on this page; Loors calls itself alpha and the AI Starter Kit says it is not made for production.`,
+          `**Look at the update date and the maturity.** An app with no update for more than three months carries a warning on its directory tile and, for the picks, on this page; Loors calls itself alpha and the AI Starter Kit says it is not fully optimized for production environments.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `All ${N} Mac Workflow Builder Apps in the Directory`,
-        content: `This table lists every app with a PromptQuorum review that is tagged workflow and node builders and whose record lists Mac under platforms, plus ${reviewLink('langflow', 'en')}, ${reviewLink('dify', 'en')} and ${reviewLink('self-hosted-ai-starter-kit', 'en')}, whose makers describe a Mac install route although their records list other platforms. It also holds code-first engines such as ${reviewLink('windmill', 'en')} and ${reviewLink('kestra', 'en')}, ${reviewLink('archon', 'en')}, which runs coding agents through YAML workflows, and enterprise platforms such as ${reviewLink('bisheng', 'en')}, ${reviewLink('fastgpt', 'en')} and ${reviewLink('ruoyi-ai', 'en')}, so use the Platforms, Runs and Best-for columns to narrow it down. The records, not PromptQuorum tests, give platform and licence, and the table fills itself from the directory, so new apps appear without a manual edit.`,
+        content: `This table lists every app with a PromptQuorum review that is tagged workflow and node builders and whose record lists Mac under platforms, plus ${reviewLink('self-hosted-ai-starter-kit', 'en')}, whose maker describes a Mac install route although its record lists other platforms. It also holds code-first engines such as ${reviewLink('windmill', 'en')} and ${reviewLink('kestra', 'en')}, ${reviewLink('archon', 'en')}, which runs coding agents through YAML workflows, and enterprise platforms such as ${reviewLink('bisheng', 'en')}, ${reviewLink('fastgpt', 'en')} and ${reviewLink('ruoyi-ai', 'en')}, so use the Platforms, Runs and Best-for columns to narrow it down. The records, not PromptQuorum tests, give platform and licence, and the table fills itself from the directory, so new apps appear without a manual edit.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Sources`,
         items: [
           `Each app’s official website, README or documentation, linked from its pick and from its PromptQuorum review.`,
-          `Primary pages cited in the picks and mistakes: [NodeTool README](https://github.com/nodetool-ai/nodetool) and [installation guide](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [Sim README](https://github.com/simstudioai/sim), [Sim self-hosting guide](https://docs.sim.ai/self-hosting) and [Docker guide](https://docs.sim.ai/self-hosting/docker), [n8n README](https://github.com/n8n-io/n8n), [n8n Docker guide](https://docs.n8n.io/hosting/installation/docker/) and [npm guide](https://docs.n8n.io/hosting/installation/npm/), [Dify README](https://github.com/langgenius/dify), [Dify Docker Compose guide](https://docs.dify.ai/en/self-host/quick-start/docker-compose) and [Ollama plugin](https://marketplace.dify.ai/plugin/langgenius/ollama), [Langflow installation guide](https://docs.langflow.org/get-started-installation) and [Ollama documentation](https://docs.langflow.org/bundles-ollama), [Dagu README](https://github.com/dagucloud/dagu) and [Local Models page](https://docs.dagu.sh/step-types/llm/local-models), [Loors website](https://loors.dev) and [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `Primary pages cited in the picks and mistakes: [NodeTool README](https://github.com/nodetool-ai/nodetool) and [installation guide](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [Sim README](https://github.com/simstudioai/sim), [Sim self-hosting guide](https://docs.sim.ai/self-hosting) and [Docker guide](https://docs.sim.ai/self-hosting/docker), [n8n README](https://github.com/n8n-io/n8n), [n8n Docker guide](https://docs.n8n.io/hosting/installation/docker/) and [npm guide](https://docs.n8n.io/hosting/installation/npm/), [Dify README](https://github.com/langgenius/dify), [Dify Docker Compose guide](https://docs.dify.ai/en/self-host/quick-start/docker-compose) and [Ollama plugin](https://marketplace.dify.ai/plugin/langgenius/ollama), [Langflow installation guide](https://docs.langflow.org/get-started-installation) and [Ollama documentation](https://docs.langflow.org/bundles-ollama), [Dagu README](https://github.com/dagucloud/dagu), [Local Models page](https://docs.dagu.sh/step-types/llm/local-models) and [Web UI guide](https://docs.dagu.sh/overview/web-ui), [Loors website](https://loors.dev) and [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
         ],
       },
@@ -875,7 +875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu ist eine Workflow-Engine, in der Sie Workflows in YAML schreiben und in einer Web-Oberfläche beim Laufen beobachten.** Die [README](https://github.com/dagucloud/dagu) sagt, dass sie unter Linux, macOS und Windows läuft, auf dem Mac mit brew install dagu oder einem Skript installiert wird, eine Desktop-App in der Beta nennt und GPL-3.0 oder neuer als Lizenz angibt; die Seite [Local Models](https://docs.dagu.sh/step-types/llm/local-models) beschreibt Chat-Schritte, die standardmäßig einen Ollama-Server auf demselben Rechner ansprechen.`,
           `${factsLine('dagu', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie lieber auf einer Drag-and-drop-Fläche bauen: Die README beschreibt Workflows als YAML-Dateien, und laut Dokumentation können Sie in der Web-Oberfläche Läufe einsehen und das YAML bearbeiten. Dieselbe Seite Local Models warnt, dass localhost den Rechner oder Container meint, der den Schritt ausführt.`,
+          `Verzichten Sie darauf, wenn Sie ganz ohne YAML bauen möchten: Die README beschreibt Workflows als YAML-Dateien, und laut [Web-UI-Anleitung](https://docs.dagu.sh/overview/web-ui) lassen sich Schritte zwar auch auf einer Arbeitsfläche bearbeiten, gespeichert wird aber eine YAML-Datei. Dieselbe Seite Local Models warnt, dass localhost den Rechner oder Container meint, der den Schritt ausführt.`,
         ],
       },
       pick_loors: {
@@ -884,7 +884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors ist eine Desktop-App mit Kommandozeile, die KI-Workflows als Graph zeichnet und lokale Modelle über llama.cpp ausführen kann.** [Die Website des Herstellers](https://loors.dev) nennt macOS nur auf Apple Silicon, ein Installationsskript, das Sie im Terminal ausführen und das ohne Root-Rechte in Ihren Home-Ordner installiert, sowie die Einrichtung von llama.cpp mit Metal per Klick; Ollama und LM Studio nennt sie als Anbieter.`,
           `${factsLine('loors', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein ausgereiftes Werkzeug oder eine Open-Source-Lizenz brauchen: Die Website nennt die Software Alpha, sagt, dass der macOS-Build nicht signiert ist und macOS daher warnen kann, und bezeichnet die Lizenz als Source-available unter FSL-1.1-MIT, die zwei Jahre nach jeder Version zu MIT wird. Auf einem Intel-Mac verzichten Sie ebenfalls darauf.`,
+          `Verzichten Sie darauf, wenn Sie ein ausgereiftes Werkzeug oder eine Open-Source-Lizenz brauchen: Die Website nennt die Software Alpha, sagt, dass der macOS-Build nicht signiert ist, sodass macOS warnen kann, und dass macOS-Builds nicht auf echter Hardware getestet wurden, und bezeichnet die Lizenz als Source-available unter FSL-1.1-MIT, die zwei Jahre nach jeder Version zu MIT wird. Auf einem Intel-Mac verzichten Sie ebenfalls darauf.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -912,13 +912,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Planen Sie den Speicher für Docker Desktop ein.** Die Dify-Anleitung verlangt mindestens 8 GiB für die virtuelle Maschine von Docker Desktop, die Sim-Anleitung ebenfalls mindestens 8 GiB, noch bevor das Modell daneben seinen Anteil beansprucht.`,
           `**Legen Sie fest, wo das Modell läuft.** Die README des AI Starter Kits sagt, dass Docker auf dem Mac die GPU nicht nutzen kann, und rät, Ollama auf dem Mac auszuführen; der Container muss dann auf host.docker.internal statt auf localhost zeigen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Builder kann auch gehostete Modelle und Online-Dienste aufrufen.`,
           `**Lesen Sie die Lizenz.** Die Empfehlungen reichen von MIT und Apache-2.0 über GPL-3.0 oder neuer und AGPL-3.0 bis zu Fair-Code und Source-available-Bedingungen, und die Bedingungen können die kommerzielle Nutzung oder das Hosten für andere einschränken; lesen Sie sie, bevor Sie ein Produkt darauf aufbauen.`,
-          `**Achten Sie auf Update-Datum und Reife.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichniskachel und, bei den Empfehlungen, auf dieser Seite; Loors nennt sich Alpha, und das AI Starter Kit sagt, dass es nicht für den Produktivbetrieb gemacht ist.`,
+          `**Achten Sie auf Update-Datum und Reife.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichniskachel und, bei den Empfehlungen, auf dieser Seite; Loors nennt sich Alpha, und das AI Starter Kit sagt, dass es nicht vollständig für Produktivumgebungen optimiert ist.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `Alle ${N} Mac-Apps für Workflows im Verzeichnis`,
-        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die den Tag Workflow- und Node-Builder trägt und deren Eintrag Mac unter den Plattformen nennt, dazu ${reviewLink('langflow', 'de')}, ${reviewLink('dify', 'de')} und ${reviewLink('self-hosted-ai-starter-kit', 'de')}, deren Hersteller einen Installationsweg für den Mac beschreiben, obwohl ihre Einträge andere Plattformen nennen. Sie enthält außerdem codebasierte Engines wie ${reviewLink('windmill', 'de')} und ${reviewLink('kestra', 'de')}, ${reviewLink('archon', 'de')}, das Coding-Agenten über YAML-Workflows ausführt, und Enterprise-Plattformen wie ${reviewLink('bisheng', 'de')}, ${reviewLink('fastgpt', 'de')} und ${reviewLink('ruoyi-ai', 'de')}; nutzen Sie die Spalten Plattformen, Ausführung und „Am besten für“, um die Auswahl einzugrenzen. Die Einträge, nicht PromptQuorum-Tests, liefern Plattform und Lizenz, und die Tabelle füllt sich aus dem Verzeichnis, neue Apps erscheinen also ohne manuelle Änderung.`,
+        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die den Tag Workflow- und Node-Builder trägt und deren Eintrag Mac unter den Plattformen nennt, dazu ${reviewLink('self-hosted-ai-starter-kit', 'de')}, dessen Hersteller einen Installationsweg für den Mac beschreibt, obwohl sein Eintrag andere Plattformen nennt. Sie enthält außerdem codebasierte Engines wie ${reviewLink('windmill', 'de')} und ${reviewLink('kestra', 'de')}, ${reviewLink('archon', 'de')}, das Coding-Agenten über YAML-Workflows ausführt, und Enterprise-Plattformen wie ${reviewLink('bisheng', 'de')}, ${reviewLink('fastgpt', 'de')} und ${reviewLink('ruoyi-ai', 'de')}; nutzen Sie die Spalten Plattformen, Ausführung und „Am besten für“, um die Auswahl einzugrenzen. Die Einträge, nicht PromptQuorum-Tests, liefern Plattform und Lizenz, und die Tabelle füllt sich aus dem Verzeichnis, neue Apps erscheinen also ohne manuelle Änderung.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -961,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Quellen`,
         items: [
           `Website, README oder Dokumentation jeder App, verlinkt bei der Empfehlung und in der PromptQuorum-Rezension.`,
-          `In den Empfehlungen und Fehlern zitierte Primärseiten: [README von NodeTool](https://github.com/nodetool-ai/nodetool) und [Installationsanleitung](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README von Sim](https://github.com/simstudioai/sim), [Selbst-Hosting-Anleitung von Sim](https://docs.sim.ai/self-hosting) und [Docker-Anleitung](https://docs.sim.ai/self-hosting/docker), [README von n8n](https://github.com/n8n-io/n8n), [Docker-Anleitung von n8n](https://docs.n8n.io/hosting/installation/docker/) und [npm-Anleitung](https://docs.n8n.io/hosting/installation/npm/), [README von Dify](https://github.com/langgenius/dify), [Docker-Compose-Anleitung von Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) und [Ollama-Plugin](https://marketplace.dify.ai/plugin/langgenius/ollama), [Installationsanleitung von Langflow](https://docs.langflow.org/get-started-installation) und [Ollama-Dokumentation](https://docs.langflow.org/bundles-ollama), [README von Dagu](https://github.com/dagucloud/dagu) und [Seite Local Models](https://docs.dagu.sh/step-types/llm/local-models), [Website von Loors](https://loors.dev) und [README des Self-hosted AI Starter Kits](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `In den Empfehlungen und Fehlern zitierte Primärseiten: [README von NodeTool](https://github.com/nodetool-ai/nodetool) und [Installationsanleitung](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README von Sim](https://github.com/simstudioai/sim), [Selbst-Hosting-Anleitung von Sim](https://docs.sim.ai/self-hosting) und [Docker-Anleitung](https://docs.sim.ai/self-hosting/docker), [README von n8n](https://github.com/n8n-io/n8n), [Docker-Anleitung von n8n](https://docs.n8n.io/hosting/installation/docker/) und [npm-Anleitung](https://docs.n8n.io/hosting/installation/npm/), [README von Dify](https://github.com/langgenius/dify), [Docker-Compose-Anleitung von Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) und [Ollama-Plugin](https://marketplace.dify.ai/plugin/langgenius/ollama), [Installationsanleitung von Langflow](https://docs.langflow.org/get-started-installation) und [Ollama-Dokumentation](https://docs.langflow.org/bundles-ollama), [README von Dagu](https://github.com/dagucloud/dagu), [Seite Local Models](https://docs.dagu.sh/step-types/llm/local-models) und [Web-UI-Anleitung](https://docs.dagu.sh/overview/web-ui), [Website von Loors](https://loors.dev) und [README des Self-hosted AI Starter Kits](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
         ],
       },
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu est un moteur de workflows où vous écrivez les workflows en YAML et les suivez dans une interface web.** Son [README](https://github.com/dagucloud/dagu) indique qu’il fonctionne sous Linux, macOS et Windows, s’installe sur Mac avec brew install dagu ou un script, mentionne une appli de bureau en bêta et donne GPL-3.0 ou ultérieure comme licence ; sa page [Local Models](https://docs.dagu.sh/step-types/llm/local-models) décrit des étapes de chat qui visent par défaut un serveur Ollama sur la même machine.`,
           `${factsLine('dagu', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous préférez construire sur un canevas en glisser-déposer : le README décrit les workflows comme des fichiers YAML, et la documentation précise que l’interface web permet de consulter les exécutions et de modifier le YAML. La même page Local Models avertit que localhost désigne la machine ou le conteneur qui exécute l’étape.`,
+          `Passez votre chemin si vous voulez un outil sans aucun YAML : le README décrit les workflows comme des fichiers YAML, et même si le [guide de l’interface web](https://docs.dagu.sh/overview/web-ui) indique qu’on peut aussi modifier les étapes sur un canevas, le workflow est enregistré sous forme de fichier YAML. La même page Local Models avertit que localhost désigne la machine ou le conteneur qui exécute l’étape.`,
         ],
       },
       pick_loors: {
@@ -1161,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors est une appli de bureau avec ligne de commande qui dessine des workflows IA sous forme de graphe et peut exécuter des modèles locaux via llama.cpp.** [Le site du fabricant](https://loors.dev) indique macOS sur Apple silicon uniquement, un script d’installation à lancer dans le Terminal qui s’installe dans votre dossier personnel sans droits root, et une installation de llama.cpp avec Metal en un clic ; il cite aussi Ollama et LM Studio comme fournisseurs.`,
           `${factsLine('loors', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous avez besoin d’un outil mature ou d’une licence open source : le site le dit en alpha, précise que la version macOS n’est pas signée et que macOS peut donc afficher un avertissement, et décrit la licence comme code source disponible sous FSL-1.1-MIT, qui devient MIT deux ans après chaque version. Passez aussi votre chemin sur un Mac Intel.`,
+          `Passez votre chemin si vous avez besoin d’un outil mature ou d’une licence open source : le site le dit en alpha, précise que la version macOS n’est pas signée et que macOS peut donc afficher un avertissement, que les versions macOS n’ont pas été testées sur du matériel réel, et décrit la licence comme code source disponible sous FSL-1.1-MIT, qui devient MIT deux ans après chaque version. Passez aussi votre chemin sur un Mac Intel.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -1189,13 +1189,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Prévoyez la mémoire pour Docker Desktop.** Le guide de Dify demande au moins 8 Gio pour la machine virtuelle de Docker Desktop et celui de Sim aussi, avant que le modèle qui tourne à côté ne prenne sa part.`,
           `**Décidez où tourne le modèle.** Le README du AI Starter Kit précise que Docker sur Mac ne peut pas utiliser le GPU et conseille de lancer Ollama sur le Mac, ce qui revient à pointer le conteneur vers host.docker.internal plutôt que vers localhost. La colonne Exécution indique Local ou Hybride, et un outil hybride peut aussi appeler des modèles hébergés et des services en ligne.`,
           `**Lisez la licence.** Les choix vont de MIT et Apache-2.0 à GPL-3.0 ou ultérieure, AGPL-3.0, fair-code et code source disponible, et les conditions peuvent limiter l’usage commercial ou l’hébergement pour des tiers ; lisez-les avant de bâtir un produit dessus.`,
-          `**Regardez la date de mise à jour et la maturité.** Une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page ; Loors se dit en alpha et le AI Starter Kit précise qu’il n’est pas fait pour la production.`,
+          `**Regardez la date de mise à jour et la maturité.** Une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page ; Loors se dit en alpha et le AI Starter Kit précise qu’il n’est pas entièrement optimisé pour les environnements de production.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `Les ${N} applications de workflow pour Mac du répertoire`,
-        content: `Ce tableau liste chaque application disposant d’un avis PromptQuorum, classée dans workflows et constructeurs à nœuds, dont la fiche indique Mac parmi les plateformes, plus ${reviewLink('langflow', 'fr')}, ${reviewLink('dify', 'fr')} et ${reviewLink('self-hosted-ai-starter-kit', 'fr')}, dont les fabricants décrivent une installation sur Mac alors que leurs fiches indiquent d’autres plateformes. Il contient aussi des moteurs orientés code comme ${reviewLink('windmill', 'fr')} et ${reviewLink('kestra', 'fr')}, ${reviewLink('archon', 'fr')}, qui exécute des agents de code via des workflows YAML, et des plateformes d’entreprise comme ${reviewLink('bisheng', 'fr')}, ${reviewLink('fastgpt', 'fr')} et ${reviewLink('ruoyi-ai', 'fr')} ; servez-vous des colonnes Plateformes, Exécution et Idéale pour afin de resserrer le choix. Ce sont les fiches, et non des tests de PromptQuorum, qui donnent plateforme et licence, et le tableau se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.`,
+        content: `Ce tableau liste chaque application disposant d’un avis PromptQuorum, classée dans workflows et constructeurs à nœuds, dont la fiche indique Mac parmi les plateformes, plus ${reviewLink('self-hosted-ai-starter-kit', 'fr')}, dont le fabricant décrit une installation sur Mac alors que sa fiche indique d’autres plateformes. Il contient aussi des moteurs orientés code comme ${reviewLink('windmill', 'fr')} et ${reviewLink('kestra', 'fr')}, ${reviewLink('archon', 'fr')}, qui exécute des agents de code via des workflows YAML, et des plateformes d’entreprise comme ${reviewLink('bisheng', 'fr')}, ${reviewLink('fastgpt', 'fr')} et ${reviewLink('ruoyi-ai', 'fr')} ; servez-vous des colonnes Plateformes, Exécution et Idéale pour afin de resserrer le choix. Ce sont les fiches, et non des tests de PromptQuorum, qui donnent plateforme et licence, et le tableau se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Sources`,
         items: [
           `Le site officiel, le README ou la documentation de chaque application, liés depuis son choix et depuis son avis PromptQuorum.`,
-          `Pages primaires citées dans les choix et les erreurs : [README de NodeTool](https://github.com/nodetool-ai/nodetool) et [guide d’installation](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README de Sim](https://github.com/simstudioai/sim), [guide d’auto-hébergement de Sim](https://docs.sim.ai/self-hosting) et [guide Docker](https://docs.sim.ai/self-hosting/docker), [README de n8n](https://github.com/n8n-io/n8n), [guide Docker de n8n](https://docs.n8n.io/hosting/installation/docker/) et [guide npm](https://docs.n8n.io/hosting/installation/npm/), [README de Dify](https://github.com/langgenius/dify), [guide Docker Compose de Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) et [plugin Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama), [guide d’installation de Langflow](https://docs.langflow.org/get-started-installation) et [documentation Ollama](https://docs.langflow.org/bundles-ollama), [README de Dagu](https://github.com/dagucloud/dagu) et [page Local Models](https://docs.dagu.sh/step-types/llm/local-models), [site de Loors](https://loors.dev) et [README du Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `Pages primaires citées dans les choix et les erreurs : [README de NodeTool](https://github.com/nodetool-ai/nodetool) et [guide d’installation](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README de Sim](https://github.com/simstudioai/sim), [guide d’auto-hébergement de Sim](https://docs.sim.ai/self-hosting) et [guide Docker](https://docs.sim.ai/self-hosting/docker), [README de n8n](https://github.com/n8n-io/n8n), [guide Docker de n8n](https://docs.n8n.io/hosting/installation/docker/) et [guide npm](https://docs.n8n.io/hosting/installation/npm/), [README de Dify](https://github.com/langgenius/dify), [guide Docker Compose de Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) et [plugin Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama), [guide d’installation de Langflow](https://docs.langflow.org/get-started-installation) et [documentation Ollama](https://docs.langflow.org/bundles-ollama), [README de Dagu](https://github.com/dagucloud/dagu), [page Local Models](https://docs.dagu.sh/step-types/llm/local-models) et [guide de l’interface web](https://docs.dagu.sh/overview/web-ui), [site de Loors](https://loors.dev) et [README du Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que lit cette page.`,
         ],
       },
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Daguは、YAMLでワークフローを書き、Web UIで実行を確認できるワークフローエンジンです。**[README](https://github.com/dagucloud/dagu)は、Linux、macOS、Windowsで動き、Macではbrew install daguまたはスクリプトで入れられ、ベータ版のデスクトップアプリがあり、ライセンスはGPL-3.0以降だと述べています。[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)は、チャットステップが既定で同じマシン上のOllamaサーバーに向くと説明しています。`,
           `${factsLine('dagu', 'ja', LABELS.ja)}`,
-          `ドラッグ＆ドロップのキャンバスで作りたい場合は向きません。READMEはワークフローをYAMLファイルとして説明し、ドキュメントによるとWeb UIでは実行の確認とYAMLの編集ができます。同じLocal Modelsのページは、localhostがステップを実行するマシンまたはコンテナを指すと注意しています。`,
+          `YAMLをまったく書かずに作りたい場合は向きません。READMEはワークフローをYAMLファイルとして説明しており、[Web UIガイド](https://docs.dagu.sh/overview/web-ui)にはキャンバス上でステップを編集することもできると書かれているものの、ワークフローはYAMLファイルとして保存されます。同じLocal Modelsのページは、localhostがステップを実行するマシンまたはコンテナを指すと注意しています。`,
         ],
       },
       pick_loors: {
@@ -1438,7 +1438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loorsは、AIワークフローをグラフとして描き、llama.cpp経由でローカルモデルを動かせるデスクトップアプリ兼コマンドラインツールです。**[メーカーのサイト](https://loors.dev)は、macOSはApple siliconのみ、ターミナルで実行するインストールスクリプトはroot権限なしでホームフォルダに入れること、Metal対応のllama.cppをワンクリックで設定できることを挙げ、OllamaとLM Studioもプロバイダーとして挙げています。`,
           `${factsLine('loors', 'ja', LABELS.ja)}`,
-          `完成度の高いツールやオープンソースライセンスが必要な場合は向きません。サイトはアルファ版と明記し、macOS版は署名されておらず警告が出る場合があると述べ、ライセンスをFSL-1.1-MITのソース公開型とし、各バージョンは公開から2年後にMITになるとしています。IntelのMacにも向きません。`,
+          `完成度の高いツールやオープンソースライセンスが必要な場合は向きません。サイトはアルファ版と明記し、macOS版は署名されておらず警告が出る場合があること、macOS版は実機でテストされていないことを述べ、ライセンスをFSL-1.1-MITのソース公開型とし、各バージョンは公開から2年後にMITになるとしています。IntelのMacにも向きません。`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -1466,13 +1466,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Docker Desktopのメモリを見込みます。**Difyのガイドは、Docker Desktopの仮想マシンに少なくとも8 GiBを求めており、Simのガイドも少なくとも8 GiBを求めています。横で動かすモデルがその分を使う前の話です。`,
           `**モデルをどこで動かすか決めます。**AI Starter KitのREADMEは、MacのDockerではGPUが使えないためOllamaをMacで動かすよう勧めており、コンテナはlocalhostではなくhost.docker.internalに向けます。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのツールはホスト型モデルやオンラインサービスも呼び出せます。`,
           `**ライセンスを読みます。**MITやApache-2.0から、GPL-3.0以降、AGPL-3.0、fair-code、ソース公開型までさまざまで、条件によって商用利用や他者向けのホスティングが制限される場合があります。製品を作る前に読んでください。`,
-          `**更新日と成熟度を見ます。**3か月以上更新のないアプリには、ディレクトリのタイルと、このページの推奨欄に警告が付きます。Loorsはアルファ版と明記し、AI Starter Kitは本番向けではないと述べています。`,
+          `**更新日と成熟度を見ます。**3か月以上更新のないアプリには、ディレクトリのタイルと、このページの推奨欄に警告が付きます。Loorsはアルファ版と明記し、AI Starter Kitは本番環境向けに十分には最適化されていないと述べています。`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `ディレクトリにあるMac向けワークフローアプリ全${N}本`,
-        content: `この表は、ワークフロー／ノードビルダーのタグが付き、記録のプラットフォームにMacがあるPromptQuorumレビュー済みのアプリをすべて掲載しています。メーカーがMacでのインストール方法を説明している${reviewLink('langflow', 'ja')}、${reviewLink('dify', 'ja')}、${reviewLink('self-hosted-ai-starter-kit', 'ja')}も含みます（記録上のプラットフォームは別です）。${reviewLink('windmill', 'ja')}や${reviewLink('kestra', 'ja')}などのコード中心のエンジン、YAMLワークフローでコーディングエージェントを動かす${reviewLink('archon', 'ja')}、${reviewLink('bisheng', 'ja')}、${reviewLink('fastgpt', 'ja')}、${reviewLink('ruoyi-ai', 'ja')}などの企業向けプラットフォームも含まれるため、プラットフォーム、動作環境、向いている用途の列で絞り込んでください。プラットフォームとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で更新されるので、新しいアプリは手作業なしで追加されます。`,
+        content: `この表は、ワークフロー／ノードビルダーのタグが付き、記録のプラットフォームにMacがあるPromptQuorumレビュー済みのアプリをすべて掲載しています。メーカーがMacでのインストール方法を説明している${reviewLink('self-hosted-ai-starter-kit', 'ja')}も含みます（記録上のプラットフォームは別です）。${reviewLink('windmill', 'ja')}や${reviewLink('kestra', 'ja')}などのコード中心のエンジン、YAMLワークフローでコーディングエージェントを動かす${reviewLink('archon', 'ja')}、${reviewLink('bisheng', 'ja')}、${reviewLink('fastgpt', 'ja')}、${reviewLink('ruoyi-ai', 'ja')}などの企業向けプラットフォームも含まれるため、プラットフォーム、動作環境、向いている用途の列で絞り込んでください。プラットフォームとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で更新されるので、新しいアプリは手作業なしで追加されます。`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `情報源`,
         items: [
           `各アプリの公式サイト、README、ドキュメント（推奨欄とPromptQuorumのレビューからリンクしています）。`,
-          `推奨と間違いの項目で引用した一次ページ：[NodeTool README](https://github.com/nodetool-ai/nodetool)と[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[Sim README](https://github.com/simstudioai/sim)、[Simのセルフホストガイド](https://docs.sim.ai/self-hosting)と[Dockerガイド](https://docs.sim.ai/self-hosting/docker)、[n8n README](https://github.com/n8n-io/n8n)、[n8nのDockerガイド](https://docs.n8n.io/hosting/installation/docker/)と[npmガイド](https://docs.n8n.io/hosting/installation/npm/)、[Dify README](https://github.com/langgenius/dify)、[DifyのDocker Composeガイド](https://docs.dify.ai/en/self-host/quick-start/docker-compose)と[Ollamaプラグイン](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Langflowのインストールガイド](https://docs.langflow.org/get-started-installation)と[Ollamaのドキュメント](https://docs.langflow.org/bundles-ollama)、[Dagu README](https://github.com/dagucloud/dagu)と[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)、[Loorsのサイト](https://loors.dev)、[Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)。`,
+          `推奨と間違いの項目で引用した一次ページ：[NodeTool README](https://github.com/nodetool-ai/nodetool)と[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[Sim README](https://github.com/simstudioai/sim)、[Simのセルフホストガイド](https://docs.sim.ai/self-hosting)と[Dockerガイド](https://docs.sim.ai/self-hosting/docker)、[n8n README](https://github.com/n8n-io/n8n)、[n8nのDockerガイド](https://docs.n8n.io/hosting/installation/docker/)と[npmガイド](https://docs.n8n.io/hosting/installation/npm/)、[Dify README](https://github.com/langgenius/dify)、[DifyのDocker Composeガイド](https://docs.dify.ai/en/self-host/quick-start/docker-compose)と[Ollamaプラグイン](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Langflowのインストールガイド](https://docs.langflow.org/get-started-installation)と[Ollamaのドキュメント](https://docs.langflow.org/bundles-ollama)、[Dagu README](https://github.com/dagucloud/dagu)、[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)、[Web UIガイド](https://docs.dagu.sh/overview/web-ui)、[Loorsのサイト](https://loors.dev)、[Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み込む記録です。`,
         ],
       },
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu 是一个工作流引擎，用 YAML 编写工作流，并在网页界面里查看运行情况。**其 [README](https://github.com/dagucloud/dagu) 说它可在 Linux、macOS 和 Windows 上运行，在 Mac 上用 brew install dagu 或脚本安装，提到有 Beta 版桌面应用，许可证为 GPL-3.0 或更高版本；其 [Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)说明聊天步骤默认指向同一台机器上的 Ollama 服务器。`,
           `${factsLine('dagu', 'zh', LABELS.zh)}`,
-          `如果你想在拖放画布上搭建，就不适合：README 把工作流描述为 YAML 文件，文档说网页界面可查看运行并编辑 YAML。同一个 Local Models 页面还提醒，localhost 指的是运行该步骤的机器或容器。`,
+          `如果你想要完全不用 YAML 的搭建工具，就不适合：README 把工作流描述为 YAML 文件，虽然 [Web UI 指南](https://docs.dagu.sh/overview/web-ui)说也可以在画布上编辑步骤，但工作流是以 YAML 文件保存的。同一个 Local Models 页面还提醒，localhost 指的是运行该步骤的机器或容器。`,
         ],
       },
       pick_loors: {
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors 是带命令行的桌面应用，把 AI 工作流画成图，并可通过 llama.cpp 运行本地模型。**[厂商网站](https://loors.dev)列出 macOS 仅支持 Apple 芯片，安装脚本在终端运行、无需 root 权限、装在用户主目录下，并可一键配置带 Metal 的 llama.cpp；网站还把 Ollama 和 LM Studio 列为提供商。`,
           `${factsLine('loors', 'zh', LABELS.zh)}`,
-          `如果你需要成熟的工具或开源许可证，就不适合：网站称其为 Alpha 版，说 macOS 版本未签名，系统可能弹出警告，并称许可证为 FSL-1.1-MIT 源码可用，每个版本发布两年后转为 MIT。在 Intel Mac 上同样不适合。`,
+          `如果你需要成熟的工具或开源许可证，就不适合：网站称其为 Alpha 版，说 macOS 版本未签名，系统可能弹出警告，且 macOS 版本尚未在真实硬件上测试，并称许可证为 FSL-1.1-MIT 源码可用，每个版本发布两年后转为 MIT。在 Intel Mac 上同样不适合。`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -1743,13 +1743,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**为 Docker Desktop 预留内存。**Dify 的指南要求 Docker Desktop 虚拟机至少 8 GiB，Sim 的指南同样要求至少 8 GiB，这还没算旁边运行的模型要占用的部分。`,
           `**决定模型在哪里运行。**AI Starter Kit 的 README 说 Mac 上的 Docker 无法使用 GPU，建议在 Mac 上运行 Ollama，也就是让容器指向 host.docker.internal 而不是 localhost。“运行方式”一列显示本地或混合，混合型工具也能调用托管模型和在线服务。`,
           `**阅读许可证。**这些应用的许可证从 MIT、Apache-2.0 到 GPL-3.0 或更高版本、AGPL-3.0、fair-code 和源码可用不等，条款可能限制商业使用或为他人托管，在基于它做产品之前请先读条款。`,
-          `**看更新日期和成熟度。**超过三个月没有更新的应用，会在目录卡片上显示警告，入选的应用在本页也会显示；Loors 自称 Alpha，AI Starter Kit 说明它不适合生产环境。`,
+          `**看更新日期和成熟度。**超过三个月没有更新的应用，会在目录卡片上显示警告，入选的应用在本页也会显示；Loors 自称 Alpha，AI Starter Kit 说明它没有针对生产环境做充分优化。`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `目录中全部 ${N} 款 Mac 工作流应用`,
-        content: `此表列出所有带 PromptQuorum 评测、标有工作流和节点构建器标签且记录的平台包含 Mac 的应用，另加 ${reviewLink('langflow', 'zh')}、${reviewLink('dify', 'zh')} 和 ${reviewLink('self-hosted-ai-starter-kit', 'zh')}：它们的厂商描述了 Mac 上的安装方式，尽管记录里写的是其他平台。表中还有 ${reviewLink('windmill', 'zh')}、${reviewLink('kestra', 'zh')} 这类以代码为中心的引擎，用 YAML 工作流运行编程智能体的 ${reviewLink('archon', 'zh')}，以及 ${reviewLink('bisheng', 'zh')}、${reviewLink('fastgpt', 'zh')}、${reviewLink('ruoyi-ai', 'zh')} 这类企业平台，请用“平台”“运行方式”和“适合”几列缩小范围。平台和许可证来自记录而非 PromptQuorum 的测试，表格由目录自动生成，新应用无需手动编辑就会出现。`,
+        content: `此表列出所有带 PromptQuorum 评测、标有工作流和节点构建器标签且记录的平台包含 Mac 的应用，另加 ${reviewLink('self-hosted-ai-starter-kit', 'zh')}：它的厂商描述了 Mac 上的安装方式，尽管记录里写的是其他平台。表中还有 ${reviewLink('windmill', 'zh')}、${reviewLink('kestra', 'zh')} 这类以代码为中心的引擎，用 YAML 工作流运行编程智能体的 ${reviewLink('archon', 'zh')}，以及 ${reviewLink('bisheng', 'zh')}、${reviewLink('fastgpt', 'zh')}、${reviewLink('ruoyi-ai', 'zh')} 这类企业平台，请用“平台”“运行方式”和“适合”几列缩小范围。平台和许可证来自记录而非 PromptQuorum 的测试，表格由目录自动生成，新应用无需手动编辑就会出现。`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `来源`,
         items: [
           `各应用的官方网站、README 或文档，链接自其推荐和 PromptQuorum 评测。`,
-          `推荐和常见错误中引用的一手页面：[NodeTool README](https://github.com/nodetool-ai/nodetool) 和[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[Sim README](https://github.com/simstudioai/sim)、[Sim 自托管指南](https://docs.sim.ai/self-hosting)和 [Docker 指南](https://docs.sim.ai/self-hosting/docker)、[n8n README](https://github.com/n8n-io/n8n)、[n8n Docker 指南](https://docs.n8n.io/hosting/installation/docker/)和 [npm 指南](https://docs.n8n.io/hosting/installation/npm/)、[Dify README](https://github.com/langgenius/dify)、[Dify Docker Compose 指南](https://docs.dify.ai/en/self-host/quick-start/docker-compose)和 [Ollama 插件](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Langflow 安装指南](https://docs.langflow.org/get-started-installation)和 [Ollama 文档](https://docs.langflow.org/bundles-ollama)、[Dagu README](https://github.com/dagucloud/dagu) 和 [Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)、[Loors 网站](https://loors.dev)以及 [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)。`,
+          `推荐和常见错误中引用的一手页面：[NodeTool README](https://github.com/nodetool-ai/nodetool) 和[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[Sim README](https://github.com/simstudioai/sim)、[Sim 自托管指南](https://docs.sim.ai/self-hosting)和 [Docker 指南](https://docs.sim.ai/self-hosting/docker)、[n8n README](https://github.com/n8n-io/n8n)、[n8n Docker 指南](https://docs.n8n.io/hosting/installation/docker/)和 [npm 指南](https://docs.n8n.io/hosting/installation/npm/)、[Dify README](https://github.com/langgenius/dify)、[Dify Docker Compose 指南](https://docs.dify.ai/en/self-host/quick-start/docker-compose)和 [Ollama 插件](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Langflow 安装指南](https://docs.langflow.org/get-started-installation)和 [Ollama 文档](https://docs.langflow.org/bundles-ollama)、[Dagu README](https://github.com/dagucloud/dagu)、[Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models) 和 [Web UI 指南](https://docs.dagu.sh/overview/web-ui)、[Loors 网站](https://loors.dev)以及 [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页读取的记录。`,
         ],
       },
@@ -1983,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu es un motor de flujos donde escribes los flujos en YAML y los ves ejecutarse en una interfaz web.** Su [README](https://github.com/dagucloud/dagu) dice que funciona en Linux, macOS y Windows, que en un Mac se instala con brew install dagu o con un script, menciona una app de escritorio en beta y da GPL-3.0 o posterior como licencia; su página [Local Models](https://docs.dagu.sh/step-types/llm/local-models) describe pasos de chat que por defecto apuntan a un servidor de Ollama en la misma máquina.`,
           `${factsLine('dagu', 'es', LABELS.es)}`,
-          `Descártala si prefieres construir en un lienzo de arrastrar y soltar: el README describe los flujos como archivos YAML, y la documentación dice que la interfaz web permite revisar ejecuciones y editar el YAML. La misma página Local Models avisa de que localhost es la máquina o el contenedor que ejecuta el paso.`,
+          `Descártala si quieres un constructor sin nada de YAML: el README describe los flujos como archivos YAML y, aunque la [guía de la interfaz web](https://docs.dagu.sh/overview/web-ui) dice que también puedes editar los pasos en un lienzo, el flujo se guarda como un archivo YAML. La misma página Local Models avisa de que localhost es la máquina o el contenedor que ejecuta el paso.`,
         ],
       },
       pick_loors: {
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors es una app de escritorio con línea de comandos que dibuja flujos de IA como un grafo y puede ejecutar modelos locales con llama.cpp.** [El sitio del fabricante](https://loors.dev) indica macOS solo en Apple silicon, un script de instalación que ejecutas en la Terminal y que se instala en tu carpeta personal sin permisos de root, y la instalación de llama.cpp con Metal con un clic; también nombra Ollama y LM Studio como proveedores.`,
           `${factsLine('loors', 'es', LABELS.es)}`,
-          `Descártala si necesitas una herramienta madura o una licencia de código abierto: el sitio la llama alfa, dice que la versión de macOS no está firmada y que macOS puede mostrar una advertencia, y describe la licencia como código disponible bajo FSL-1.1-MIT, que pasa a MIT dos años después de cada versión. Descártala también en un Mac con Intel.`,
+          `Descártala si necesitas una herramienta madura o una licencia de código abierto: el sitio la llama alfa, dice que la versión de macOS no está firmada y que macOS puede mostrar una advertencia, que las versiones de macOS no se han probado en hardware real, y describe la licencia como código disponible bajo FSL-1.1-MIT, que pasa a MIT dos años después de cada versión. Descártala también en un Mac con Intel.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -2020,13 +2020,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Prevé la memoria para Docker Desktop.** La guía de Dify pide al menos 8 GiB para la máquina virtual de Docker Desktop y la de Sim también, antes de que el modelo que corre al lado tome su parte.`,
           `**Decide dónde se ejecuta el modelo.** El README del AI Starter Kit dice que Docker en un Mac no puede usar la GPU y aconseja ejecutar Ollama en el Mac, lo que implica apuntar el contenedor a host.docker.internal en lugar de a localhost. La columna Ejecución muestra Local o Híbrido, y una herramienta híbrida también puede llamar a modelos alojados y servicios en línea.`,
           `**Lee la licencia.** Las opciones van de MIT y Apache-2.0 a GPL-3.0 o posterior, AGPL-3.0, fair-code y código disponible, y las condiciones pueden limitar el uso comercial o el alojamiento para terceros; léelas antes de construir un producto encima.`,
-          `**Mira la fecha de actualización y la madurez.** Una app sin actualización desde hace más de tres meses lleva una advertencia en su ficha del directorio y, en las opciones, en esta página; Loors se declara en alfa y el AI Starter Kit dice que no está hecho para producción.`,
+          `**Mira la fecha de actualización y la madurez.** Una app sin actualización desde hace más de tres meses lleva una advertencia en su ficha del directorio y, en las opciones, en esta página; Loors se declara en alfa y el AI Starter Kit dice que no está plenamente optimizado para entornos de producción.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `Las ${N} apps de flujos de trabajo para Mac del directorio`,
-        content: `Esta tabla lista todas las apps con reseña de PromptQuorum que llevan la etiqueta de flujos de trabajo y constructores de nodos y cuyo registro indica Mac entre las plataformas, más ${reviewLink('langflow', 'es')}, ${reviewLink('dify', 'es')} y ${reviewLink('self-hosted-ai-starter-kit', 'es')}, cuyos fabricantes describen una instalación en Mac aunque sus registros indiquen otras plataformas. También incluye motores orientados a código como ${reviewLink('windmill', 'es')} y ${reviewLink('kestra', 'es')}, ${reviewLink('archon', 'es')}, que ejecuta agentes de programación mediante flujos en YAML, y plataformas empresariales como ${reviewLink('bisheng', 'es')}, ${reviewLink('fastgpt', 'es')} y ${reviewLink('ruoyi-ai', 'es')}; usa las columnas Plataformas, Ejecución e Ideal para para acotar la elección. Los registros, no pruebas de PromptQuorum, aportan plataforma y licencia, y la tabla se rellena sola desde el directorio, así que las apps nuevas aparecen sin edición manual.`,
+        content: `Esta tabla lista todas las apps con reseña de PromptQuorum que llevan la etiqueta de flujos de trabajo y constructores de nodos y cuyo registro indica Mac entre las plataformas, más ${reviewLink('self-hosted-ai-starter-kit', 'es')}, cuyo fabricante describe una instalación en Mac aunque su registro indique otras plataformas. También incluye motores orientados a código como ${reviewLink('windmill', 'es')} y ${reviewLink('kestra', 'es')}, ${reviewLink('archon', 'es')}, que ejecuta agentes de programación mediante flujos en YAML, y plataformas empresariales como ${reviewLink('bisheng', 'es')}, ${reviewLink('fastgpt', 'es')} y ${reviewLink('ruoyi-ai', 'es')}; usa las columnas Plataformas, Ejecución e Ideal para para acotar la elección. Los registros, no pruebas de PromptQuorum, aportan plataforma y licencia, y la tabla se rellena sola desde el directorio, así que las apps nuevas aparecen sin edición manual.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Fuentes`,
         items: [
           `El sitio web oficial, el README o la documentación de cada app, enlazados desde su opción y desde su reseña de PromptQuorum.`,
-          `Páginas primarias citadas en las opciones y los errores: [README de NodeTool](https://github.com/nodetool-ai/nodetool) y [guía de instalación](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README de Sim](https://github.com/simstudioai/sim), [guía de autoalojamiento de Sim](https://docs.sim.ai/self-hosting) y [guía de Docker](https://docs.sim.ai/self-hosting/docker), [README de n8n](https://github.com/n8n-io/n8n), [guía de Docker de n8n](https://docs.n8n.io/hosting/installation/docker/) y [guía de npm](https://docs.n8n.io/hosting/installation/npm/), [README de Dify](https://github.com/langgenius/dify), [guía de Docker Compose de Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) y [plugin de Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama), [guía de instalación de Langflow](https://docs.langflow.org/get-started-installation) y [documentación de Ollama](https://docs.langflow.org/bundles-ollama), [README de Dagu](https://github.com/dagucloud/dagu) y [página Local Models](https://docs.dagu.sh/step-types/llm/local-models), [sitio de Loors](https://loors.dev) y [README del Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `Páginas primarias citadas en las opciones y los errores: [README de NodeTool](https://github.com/nodetool-ai/nodetool) y [guía de instalación](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README de Sim](https://github.com/simstudioai/sim), [guía de autoalojamiento de Sim](https://docs.sim.ai/self-hosting) y [guía de Docker](https://docs.sim.ai/self-hosting/docker), [README de n8n](https://github.com/n8n-io/n8n), [guía de Docker de n8n](https://docs.n8n.io/hosting/installation/docker/) y [guía de npm](https://docs.n8n.io/hosting/installation/npm/), [README de Dify](https://github.com/langgenius/dify), [guía de Docker Compose de Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) y [plugin de Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama), [guía de instalación de Langflow](https://docs.langflow.org/get-started-installation) y [documentación de Ollama](https://docs.langflow.org/bundles-ollama), [README de Dagu](https://github.com/dagucloud/dagu), [página Local Models](https://docs.dagu.sh/step-types/llm/local-models) y [guía de la interfaz web](https://docs.dagu.sh/overview/web-ui), [sitio de Loors](https://loors.dev) y [README del Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
         ],
       },
@@ -2260,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Dagu é um motor de workflows em que você escreve os workflows em YAML e acompanha a execução em uma interface web.** O [README](https://github.com/dagucloud/dagu) diz que ele roda em Linux, macOS e Windows, instala no Mac com brew install dagu ou com um script, cita um app de desktop em beta e informa GPL-3.0 ou posterior como licença; a página [Local Models](https://docs.dagu.sh/step-types/llm/local-models) descreve etapas de chat que, por padrão, apontam para um servidor Ollama na mesma máquina.`,
           `${factsLine('dagu', 'pt', LABELS.pt)}`,
-          `Descarte se você prefere construir em uma tela de arrastar e soltar: o README descreve os workflows como arquivos YAML, e a documentação diz que a interface web permite ver as execuções e editar o YAML. A mesma página Local Models avisa que localhost é a máquina ou o contêiner que executa a etapa.`,
+          `Pule se você quer um construtor sem nenhum YAML: o README descreve os workflows como arquivos YAML e, embora o [guia da interface web](https://docs.dagu.sh/overview/web-ui) diga que também é possível editar as etapas em uma tela, o workflow é salvo como um arquivo YAML. A mesma página Local Models avisa que localhost é a máquina ou o contêiner que executa a etapa.`,
         ],
       },
       pick_loors: {
@@ -2269,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Loors é um app de desktop com linha de comando que desenha workflows de IA como um grafo e pode rodar modelos locais pelo llama.cpp.** [O site do fabricante](https://loors.dev) indica macOS apenas em Apple silicon, um script de instalação que você executa no Terminal e que instala na sua pasta pessoal sem permissão de root, e a configuração do llama.cpp com Metal em um clique; ele também cita Ollama e LM Studio como provedores.`,
           `${factsLine('loors', 'pt', LABELS.pt)}`,
-          `Descarte se você precisa de uma ferramenta madura ou de licença de código aberto: o site a chama de alfa, diz que a versão para macOS não é assinada e que o macOS pode exibir um aviso, e descreve a licença como código disponível sob FSL-1.1-MIT, que vira MIT dois anos após cada versão. Descarte também em um Mac com Intel.`,
+          `Descarte se você precisa de uma ferramenta madura ou de licença de código aberto: o site a chama de alfa, diz que a versão para macOS não é assinada e que o macOS pode exibir um aviso, que as versões para macOS não foram testadas em hardware real, e descreve a licença como código disponível sob FSL-1.1-MIT, que vira MIT dois anos após cada versão. Descarte também em um Mac com Intel.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -2297,13 +2297,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Planeje a memória do Docker Desktop.** O guia do Dify pede pelo menos 8 GiB para a máquina virtual do Docker Desktop e o do Sim também, antes de o modelo que roda ao lado ficar com a parte dele.`,
           `**Decida onde o modelo roda.** O README do AI Starter Kit diz que o Docker no Mac não consegue usar a GPU e aconselha rodar o Ollama no Mac, o que significa apontar o contêiner para host.docker.internal em vez de localhost. A coluna Execução mostra Local ou Híbrido, e uma ferramenta híbrida também pode chamar modelos hospedados e serviços online.`,
           `**Leia a licença.** As opções vão de MIT e Apache-2.0 a GPL-3.0 ou posterior, AGPL-3.0, fair-code e código disponível, e as condições podem limitar o uso comercial ou a hospedagem para terceiros; leia-as antes de construir um produto em cima.`,
-          `**Olhe a data de atualização e a maturidade.** Um app sem atualização há mais de três meses leva um aviso no cartão do diretório e, nas opções, nesta página; o Loors se declara em alfa e o AI Starter Kit diz que não foi feito para produção.`,
+          `**Olhe a data de atualização e a maturidade.** Um app sem atualização há mais de três meses leva um aviso no cartão do diretório e, nas opções, nesta página; o Loors se declara em alfa e o AI Starter Kit diz que não está totalmente otimizado para ambientes de produção.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `Os ${N} apps de workflow para Mac do diretório`,
-        content: `Esta tabela lista todo app com análise da PromptQuorum que tem a tag de workflows e construtores de nós e cujo registro cita Mac nas plataformas, mais ${reviewLink('langflow', 'pt')}, ${reviewLink('dify', 'pt')} e ${reviewLink('self-hosted-ai-starter-kit', 'pt')}, cujos fabricantes descrevem uma instalação no Mac embora os registros citem outras plataformas. Ela também inclui motores voltados a código, como ${reviewLink('windmill', 'pt')} e ${reviewLink('kestra', 'pt')}, o ${reviewLink('archon', 'pt')}, que executa agentes de programação por workflows em YAML, e plataformas empresariais como ${reviewLink('bisheng', 'pt')}, ${reviewLink('fastgpt', 'pt')} e ${reviewLink('ruoyi-ai', 'pt')}; use as colunas Plataformas, Execução e Ideal para para afunilar a escolha. Os registros, e não testes da PromptQuorum, informam plataforma e licença, e a tabela se preenche sozinha a partir do diretório, então apps novos aparecem sem edição manual.`,
+        content: `Esta tabela lista todo app com análise da PromptQuorum que tem a tag de workflows e construtores de nós e cujo registro cita Mac nas plataformas, mais ${reviewLink('self-hosted-ai-starter-kit', 'pt')}, cujo fabricante descreve uma instalação no Mac embora o registro cite outras plataformas. Ela também inclui motores voltados a código, como ${reviewLink('windmill', 'pt')} e ${reviewLink('kestra', 'pt')}, o ${reviewLink('archon', 'pt')}, que executa agentes de programação por workflows em YAML, e plataformas empresariais como ${reviewLink('bisheng', 'pt')}, ${reviewLink('fastgpt', 'pt')} e ${reviewLink('ruoyi-ai', 'pt')}; use as colunas Plataformas, Execução e Ideal para para afunilar a escolha. Os registros, e não testes da PromptQuorum, informam plataforma e licença, e a tabela se preenche sozinha a partir do diretório, então apps novos aparecem sem edição manual.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Fontes`,
         items: [
           `O site oficial, o README ou a documentação de cada app, linkados na opção e na análise da PromptQuorum.`,
-          `Páginas primárias citadas nas opções e nos erros: [README do NodeTool](https://github.com/nodetool-ai/nodetool) e [guia de instalação](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README do Sim](https://github.com/simstudioai/sim), [guia de auto-hospedagem do Sim](https://docs.sim.ai/self-hosting) e [guia do Docker](https://docs.sim.ai/self-hosting/docker), [README do n8n](https://github.com/n8n-io/n8n), [guia do Docker do n8n](https://docs.n8n.io/hosting/installation/docker/) e [guia do npm](https://docs.n8n.io/hosting/installation/npm/), [README do Dify](https://github.com/langgenius/dify), [guia do Docker Compose do Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) e [plugin do Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama), [guia de instalação do Langflow](https://docs.langflow.org/get-started-installation) e [documentação do Ollama](https://docs.langflow.org/bundles-ollama), [README do Dagu](https://github.com/dagucloud/dagu) e [página Local Models](https://docs.dagu.sh/step-types/llm/local-models), [site do Loors](https://loors.dev) e [README do Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `Páginas primárias citadas nas opções e nos erros: [README do NodeTool](https://github.com/nodetool-ai/nodetool) e [guia de instalação](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [README do Sim](https://github.com/simstudioai/sim), [guia de auto-hospedagem do Sim](https://docs.sim.ai/self-hosting) e [guia do Docker](https://docs.sim.ai/self-hosting/docker), [README do n8n](https://github.com/n8n-io/n8n), [guia do Docker do n8n](https://docs.n8n.io/hosting/installation/docker/) e [guia do npm](https://docs.n8n.io/hosting/installation/npm/), [README do Dify](https://github.com/langgenius/dify), [guia do Docker Compose do Dify](https://docs.dify.ai/en/self-host/quick-start/docker-compose) e [plugin do Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama), [guia de instalação do Langflow](https://docs.langflow.org/get-started-installation) e [documentação do Ollama](https://docs.langflow.org/bundles-ollama), [README do Dagu](https://github.com/dagucloud/dagu), [página Local Models](https://docs.dagu.sh/step-types/llm/local-models) e [guia da interface web](https://docs.dagu.sh/overview/web-ui), [site do Loors](https://loors.dev) e [README do Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
         ],
       },
@@ -2537,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu محرك سير عمل تكتب فيه الخطوات بصيغة YAML وتتابع التنفيذ في واجهة ويب.** يذكر [ملف README](https://github.com/dagucloud/dagu) أنه يعمل على Linux وmacOS وWindows، وأنه يُثبَّت على Mac بالأمر brew install dagu أو بسكربت، وأن له تطبيقًا مكتبيًا تجريبيًا، وأن رخصته GPL-3.0 أو أحدث. وتوضح [صفحة النماذج المحلية](https://docs.dagu.sh/step-types/llm/local-models) أن خطوة الدردشة تتجه افتراضيًا إلى خادم Ollama على الجهاز نفسه.`,
           `${factsLine('dagu', 'ar', LABELS.ar)}`,
-          `لا يناسب من يريد البناء بالسحب والإفلات على لوحة، فـ README يصف سير العمل بملفات YAML، ويذكر التوثيق أن واجهة الويب تعرض التنفيذ وتتيح تحرير YAML. وتحذّر صفحة النماذج المحلية نفسها من أن localhost يعني الجهاز أو الحاوية التي تنفّذ الخطوة.`,
+          `لا يناسب من يريد أداة بناء بلا YAML إطلاقًا، فـ README يصف سير العمل بملفات YAML، ومع أن [دليل واجهة الويب](https://docs.dagu.sh/overview/web-ui) يذكر إمكانية تحرير الخطوات على لوحة أيضًا، يُحفظ سير العمل كملف YAML. وتحذّر صفحة النماذج المحلية نفسها من أن localhost يعني الجهاز أو الحاوية التي تنفّذ الخطوة.`,
         ],
       },
       pick_loors: {
@@ -2546,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors تطبيق مكتبي وأداة سطر أوامر ترسم سير عمل الذكاء الاصطناعي على شكل رسم بياني وتشغّل نماذج محلية عبر llama.cpp.** يذكر [موقع الصانع](https://loors.dev) أن macOS مدعوم على Apple silicon فقط، وأن سكربت التثبيت في الطرفية يثبّت في المجلد الرئيسي دون صلاحيات root، وأن إعداد llama.cpp مع Metal يتم بنقرة واحدة، ويذكر Ollama وLM Studio كمزودَين أيضًا.`,
           `${factsLine('loors', 'ar', LABELS.ar)}`,
-          `لا يناسب من يحتاج أداة ناضجة أو رخصة مفتوحة المصدر. يذكر الموقع أن المنتج في مرحلة ألفا وأن إصدار macOS غير موقّع وقد تظهر تحذيرات، ويصف الرخصة بأنها FSL-1.1-MIT بمصدر متاح تتحول فيها كل نسخة إلى MIT بعد سنتين من صدورها. ولا يناسب أجهزة Mac بمعالج Intel.`,
+          `لا يناسب من يحتاج أداة ناضجة أو رخصة مفتوحة المصدر. يذكر الموقع أن المنتج في مرحلة ألفا وأن إصدار macOS غير موقّع وقد تظهر تحذيرات، وأن إصدارات macOS لم تُختبر على أجهزة فعلية، ويصف الرخصة بأنها FSL-1.1-MIT بمصدر متاح تتحول فيها كل نسخة إلى MIT بعد سنتين من صدورها. ولا يناسب أجهزة Mac بمعالج Intel.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -2574,13 +2574,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**خطّط لذاكرة Docker Desktop.** يطلب دليل Dify 8 GiB على الأقل للجهاز الافتراضي في Docker Desktop، ويطلب دليل Sim 8 GiB على الأقل أيضًا، وما يستهلكه النموذج الذي يعمل بجانبهما يُحسب بعد ذلك.`,
           `**حدد أين يعمل النموذج.** يذكر README الخاص بـ AI Starter Kit أن Docker على Mac لا يستطيع استخدام وحدة الرسوميات وينصح بتشغيل Ollama على Mac، ما يعني توجيه الحاوية إلى host.docker.internal بدل localhost. يعرض عمود «التشغيل» محليًا أو هجينًا، والأداة الهجينة قد تستدعي نماذج مستضافة وخدمات عبر الإنترنت أيضًا.`,
           `**اقرأ الرخصة.** تتراوح الخيارات بين MIT وApache-2.0 وGPL-3.0 أو أحدث وAGPL-3.0 وfair-code وشروط المصدر المتاح، وقد تقيّد بعض الشروط الاستخدام التجاري أو الاستضافة للآخرين، فاقرأها قبل بناء منتج.`,
-          `**انظر إلى تاريخ التحديث والنضج.** التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر يحمل تحذيرًا على بطاقته في الدليل، وعلى هذه الصفحة إن كان من الخيارات. ويذكر صانع Loors أنه في مرحلة ألفا، ويذكر AI Starter Kit أنه ليس للإنتاج.`,
+          `**انظر إلى تاريخ التحديث والنضج.** التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر يحمل تحذيرًا على بطاقته في الدليل، وعلى هذه الصفحة إن كان من الخيارات. ويذكر صانع Loors أنه في مرحلة ألفا، ويذكر AI Starter Kit أنه غير محسّن بالكامل لبيئات الإنتاج.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `جميع تطبيقات سير العمل لجهاز Mac في الدليل (${N})`,
-        content: `يضم هذا الجدول كل تطبيق له مراجعة في PromptQuorum ويحمل وسم أدوات بناء سير العمل والعقد وتذكر منصاته في السجل جهاز Mac، ويضيف ${reviewLink('langflow', 'ar')} و${reviewLink('dify', 'ar')} و${reviewLink('self-hosted-ai-starter-kit', 'ar')} لأن صانعيها يصفون طريقة تثبيت على Mac رغم اختلاف المنصات في السجل. ويشمل أيضًا محركات موجهة للبرمجة مثل ${reviewLink('windmill', 'ar')} و${reviewLink('kestra', 'ar')}، و${reviewLink('archon', 'ar')} الذي يشغّل وكلاء البرمجة بسير عمل YAML، ومنصات للمؤسسات مثل ${reviewLink('bisheng', 'ar')} و${reviewLink('fastgpt', 'ar')} و${reviewLink('ruoyi-ai', 'ar')}، فاستخدم أعمدة المنصات والتشغيل والأنسب لـ لتضييق الاختيار. المنصات والرخص من السجل لا من اختبارات PromptQuorum، ويمتلئ الجدول تلقائيًا من الدليل فتظهر التطبيقات الجديدة دون تعديل يدوي.`,
+        content: `يضم هذا الجدول كل تطبيق له مراجعة في PromptQuorum ويحمل وسم أدوات بناء سير العمل والعقد وتذكر منصاته في السجل جهاز Mac، ويضيف ${reviewLink('self-hosted-ai-starter-kit', 'ar')} لأن صانعه يصف طريقة تثبيت على Mac رغم اختلاف المنصات في السجل. ويشمل أيضًا محركات موجهة للبرمجة مثل ${reviewLink('windmill', 'ar')} و${reviewLink('kestra', 'ar')}، و${reviewLink('archon', 'ar')} الذي يشغّل وكلاء البرمجة بسير عمل YAML، ومنصات للمؤسسات مثل ${reviewLink('bisheng', 'ar')} و${reviewLink('fastgpt', 'ar')} و${reviewLink('ruoyi-ai', 'ar')}، فاستخدم أعمدة المنصات والتشغيل والأنسب لـ لتضييق الاختيار. المنصات والرخص من السجل لا من اختبارات PromptQuorum، ويمتلئ الجدول تلقائيًا من الدليل فتظهر التطبيقات الجديدة دون تعديل يدوي.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2623,7 +2623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `المصادر`,
         items: [
           `المواقع الرسمية للتطبيقات وملفات README والتوثيق (مرتبطة في كل اختيار وفي مراجعات PromptQuorum).`,
-          `الصفحات الأولية المقتبسة في الاختيارات والأخطاء: [README الخاص بـ NodeTool](https://github.com/nodetool-ai/nodetool) و[دليل التثبيت](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)، و[README الخاص بـ Sim](https://github.com/simstudioai/sim) و[دليل الاستضافة الذاتية](https://docs.sim.ai/self-hosting) و[دليل Docker](https://docs.sim.ai/self-hosting/docker)، و[README الخاص بـ n8n](https://github.com/n8n-io/n8n) و[دليل Docker](https://docs.n8n.io/hosting/installation/docker/) و[دليل npm](https://docs.n8n.io/hosting/installation/npm/)، و[README الخاص بـ Dify](https://github.com/langgenius/dify) و[دليل Docker Compose](https://docs.dify.ai/en/self-host/quick-start/docker-compose) و[مكوّن Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama)، و[دليل تثبيت Langflow](https://docs.langflow.org/get-started-installation) و[توثيق Ollama](https://docs.langflow.org/bundles-ollama)، و[README الخاص بـ Dagu](https://github.com/dagucloud/dagu) و[صفحة النماذج المحلية](https://docs.dagu.sh/step-types/llm/local-models)، و[موقع Loors](https://loors.dev)، و[README الخاص بـ Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `الصفحات الأولية المقتبسة في الاختيارات والأخطاء: [README الخاص بـ NodeTool](https://github.com/nodetool-ai/nodetool) و[دليل التثبيت](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)، و[README الخاص بـ Sim](https://github.com/simstudioai/sim) و[دليل الاستضافة الذاتية](https://docs.sim.ai/self-hosting) و[دليل Docker](https://docs.sim.ai/self-hosting/docker)، و[README الخاص بـ n8n](https://github.com/n8n-io/n8n) و[دليل Docker](https://docs.n8n.io/hosting/installation/docker/) و[دليل npm](https://docs.n8n.io/hosting/installation/npm/)، و[README الخاص بـ Dify](https://github.com/langgenius/dify) و[دليل Docker Compose](https://docs.dify.ai/en/self-host/quick-start/docker-compose) و[مكوّن Ollama](https://marketplace.dify.ai/plugin/langgenius/ollama)، و[دليل تثبيت Langflow](https://docs.langflow.org/get-started-installation) و[توثيق Ollama](https://docs.langflow.org/bundles-ollama)، و[README الخاص بـ Dagu](https://github.com/dagucloud/dagu)، [صفحة النماذج المحلية](https://docs.dagu.sh/step-types/llm/local-models) و[دليل واجهة الويب](https://docs.dagu.sh/overview/web-ui)، و[موقع Loors](https://loors.dev)، و[README الخاص بـ Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي من PromptQuorum](/ar/directory): السجلات التي تقرأ منها هذه الصفحة.`,
         ],
       },
@@ -2814,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Dagu는 YAML로 워크플로를 작성하고 웹 UI에서 실행을 확인하는 워크플로 엔진입니다.** [README](https://github.com/dagucloud/dagu)는 Linux, macOS, Windows에서 실행되고, Mac에서는 brew install dagu 또는 스크립트로 설치하며, 베타 데스크톱 앱이 있고, 라이선스가 GPL-3.0 이상이라고 밝힙니다. [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models)는 채팅 단계가 기본적으로 같은 기기의 Ollama 서버를 향한다고 설명합니다.`,
           `${factsLine('dagu', 'ko', LABELS.ko)}`,
-          `드래그 앤 드롭 캔버스로 만들고 싶다면 맞지 않습니다. README는 워크플로를 YAML 파일로 설명하고, 문서에 따르면 웹 UI에서 실행을 확인하고 YAML을 편집할 수 있습니다. 같은 Local Models 페이지는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고합니다.`,
+          `YAML을 전혀 쓰지 않는 도구를 원한다면 맞지 않습니다. README는 워크플로를 YAML 파일로 설명하고, [Web UI 가이드](https://docs.dagu.sh/overview/web-ui)는 캔버스에서 단계를 편집할 수도 있다고 하지만, 워크플로는 YAML 파일로 저장됩니다. 같은 Local Models 페이지는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고합니다.`,
         ],
       },
       pick_loors: {
@@ -2823,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Loors는 AI 워크플로를 그래프로 그리고 llama.cpp로 로컬 모델을 실행할 수 있는 데스크톱 앱 겸 명령줄 도구입니다.** [제작사 사이트](https://loors.dev)는 macOS는 Apple silicon만 지원하고, 터미널에서 실행하는 설치 스크립트가 root 권한 없이 홈 폴더에 설치하며, Metal을 쓰는 llama.cpp를 한 번의 클릭으로 설정할 수 있다고 밝히고, Ollama와 LM Studio도 제공자로 언급합니다.`,
           `${factsLine('loors', 'ko', LABELS.ko)}`,
-          `성숙한 도구나 오픈소스 라이선스가 필요하다면 맞지 않습니다. 사이트는 알파 단계라고 밝히고, macOS 빌드는 서명되지 않아 경고가 표시될 수 있다고 하며, 라이선스를 FSL-1.1-MIT 소스 공개형으로 설명하고 각 버전은 출시 2년 뒤 MIT가 된다고 합니다. Intel Mac에서도 맞지 않습니다.`,
+          `성숙한 도구나 오픈소스 라이선스가 필요하다면 맞지 않습니다. 사이트는 알파 단계라고 밝히고, macOS 빌드는 서명되지 않아 경고가 표시될 수 있고 macOS 빌드는 실제 하드웨어에서 테스트되지 않았다고 하며, 라이선스를 FSL-1.1-MIT 소스 공개형으로 설명하고 각 버전은 출시 2년 뒤 MIT가 된다고 합니다. Intel Mac에서도 맞지 않습니다.`,
         ],
       },
       pick_self_hosted_ai_starter_kit: {
@@ -2851,13 +2851,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Docker Desktop용 메모리를 계획하십시오.** Dify 가이드는 Docker Desktop 가상 머신에 최소 8 GiB를, Sim 가이드도 최소 8 GiB를 요구하며, 옆에서 실행되는 모델이 쓰는 몫은 그 외의 부분입니다.`,
           `**모델이 어디서 실행되는지 정하십시오.** AI Starter Kit의 README는 Mac의 Docker가 GPU를 쓸 수 없다고 밝히며 Ollama를 Mac에서 실행하라고 권하는데, 이는 컨테이너가 localhost 대신 host.docker.internal을 향하게 한다는 뜻입니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 빌더는 호스팅 모델과 온라인 서비스도 호출할 수 있습니다.`,
           `**라이선스를 읽으십시오.** 선택지는 MIT와 Apache-2.0부터 GPL-3.0 이상, AGPL-3.0, fair-code, 소스 공개형 조건까지 다양하며, 조건에 따라 상업적 사용이나 타인을 위한 호스팅이 제한될 수 있으므로 제품을 만들기 전에 읽으십시오.`,
-          `**업데이트 날짜와 성숙도를 보십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일과, 추천 앱의 경우 이 페이지에 경고가 표시됩니다. Loors는 알파 단계라고 밝히고 AI Starter Kit는 운영용이 아니라고 밝힙니다.`,
+          `**업데이트 날짜와 성숙도를 보십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일과, 추천 앱의 경우 이 페이지에 경고가 표시됩니다. Loors는 알파 단계라고 밝히고 AI Starter Kit는 운영 환경에 완전히 최적화되어 있지 않다고 밝힙니다.`,
         ],
       },
       allApps: {
         id: 'all-apps',
         title: `디렉터리의 Mac용 워크플로 앱 전체 ${N}개`,
-        content: `이 표는 워크플로 및 노드 빌더 태그가 붙고 기록의 플랫폼에 Mac이 있는 PromptQuorum 리뷰 앱을 모두 싣고, 제작사가 Mac 설치 방법을 설명하지만 기록의 플랫폼은 다른 ${reviewLink('langflow', 'ko')}, ${reviewLink('dify', 'ko')}, ${reviewLink('self-hosted-ai-starter-kit', 'ko')}도 더했습니다. ${reviewLink('windmill', 'ko')}, ${reviewLink('kestra', 'ko')} 같은 코드 중심 엔진, YAML 워크플로로 코딩 에이전트를 실행하는 ${reviewLink('archon', 'ko')}, ${reviewLink('bisheng', 'ko')}, ${reviewLink('fastgpt', 'ko')}, ${reviewLink('ruoyi-ai', 'ko')} 같은 엔터프라이즈 플랫폼도 포함되므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에 따르며, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 편집 없이 나타납니다.`,
+        content: `이 표는 워크플로 및 노드 빌더 태그가 붙고 기록의 플랫폼에 Mac이 있는 PromptQuorum 리뷰 앱을 모두 싣고, 제작사가 Mac 설치 방법을 설명하지만 기록의 플랫폼은 다른 ${reviewLink('self-hosted-ai-starter-kit', 'ko')}도 더했습니다. ${reviewLink('windmill', 'ko')}, ${reviewLink('kestra', 'ko')} 같은 코드 중심 엔진, YAML 워크플로로 코딩 에이전트를 실행하는 ${reviewLink('archon', 'ko')}, ${reviewLink('bisheng', 'ko')}, ${reviewLink('fastgpt', 'ko')}, ${reviewLink('ruoyi-ai', 'ko')} 같은 엔터프라이즈 플랫폼도 포함되므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에 따르며, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 편집 없이 나타납니다.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2900,7 +2900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `출처`,
         items: [
           `각 앱의 공식 웹사이트, README, 문서(추천 항목과 PromptQuorum 리뷰에서 링크).`,
-          `추천과 실수 항목에서 인용한 1차 페이지: [NodeTool README](https://github.com/nodetool-ai/nodetool)와 [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [Sim README](https://github.com/simstudioai/sim), [Sim 셀프호스팅 가이드](https://docs.sim.ai/self-hosting)와 [Docker 가이드](https://docs.sim.ai/self-hosting/docker), [n8n README](https://github.com/n8n-io/n8n), [n8n Docker 가이드](https://docs.n8n.io/hosting/installation/docker/)와 [npm 가이드](https://docs.n8n.io/hosting/installation/npm/), [Dify README](https://github.com/langgenius/dify), [Dify Docker Compose 가이드](https://docs.dify.ai/en/self-host/quick-start/docker-compose)와 [Ollama 플러그인](https://marketplace.dify.ai/plugin/langgenius/ollama), [Langflow 설치 가이드](https://docs.langflow.org/get-started-installation)와 [Ollama 문서](https://docs.langflow.org/bundles-ollama), [Dagu README](https://github.com/dagucloud/dagu)와 [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models), [Loors 사이트](https://loors.dev), [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
+          `추천과 실수 항목에서 인용한 1차 페이지: [NodeTool README](https://github.com/nodetool-ai/nodetool)와 [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [Sim README](https://github.com/simstudioai/sim), [Sim 셀프호스팅 가이드](https://docs.sim.ai/self-hosting)와 [Docker 가이드](https://docs.sim.ai/self-hosting/docker), [n8n README](https://github.com/n8n-io/n8n), [n8n Docker 가이드](https://docs.n8n.io/hosting/installation/docker/)와 [npm 가이드](https://docs.n8n.io/hosting/installation/npm/), [Dify README](https://github.com/langgenius/dify), [Dify Docker Compose 가이드](https://docs.dify.ai/en/self-host/quick-start/docker-compose)와 [Ollama 플러그인](https://marketplace.dify.ai/plugin/langgenius/ollama), [Langflow 설치 가이드](https://docs.langflow.org/get-started-installation)와 [Ollama 문서](https://docs.langflow.org/bundles-ollama), [Dagu README](https://github.com/dagucloud/dagu), [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models), [Web UI 가이드](https://docs.dagu.sh/overview/web-ui), [Loors 사이트](https://loors.dev), [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit).`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽는 기록.`,
         ],
       },

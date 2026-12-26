@@ -72,7 +72,7 @@ export const en: ListCopy = {
       role: 'Free Autocomplete That Works in Other Mac Apps',
       bestFor: 'Free autocomplete, macOS 14 or later',
       why: '**Cotabby is a free, open-source Mac app that suggests the next words as ghost text in the app you are typing in.** [The maker’s site](https://cotabby.app) names macOS 14 or later with Apple silicon recommended, a DMG or Homebrew install, Apple Intelligence on macOS 26 or a downloaded local model, and an AGPL-3.0 licence; the [README](https://github.com/FuJacob/cotabby) adds an optional OpenAI-compatible engine that you point at an endpoint such as a local Ollama.',
-      skip: 'Skip it if you want to proofread or rewrite finished text, because it completes what you are typing. [The maker’s site](https://cotabby.app) lists Accessibility, Input Monitoring and Screen Recording access and says Screen Recording reads a screenshot around the field for context. It also says Cotabby stays out of password fields and terminals.',
+      skip: 'Skip it if you want to proofread or rewrite finished text, because it completes what you are typing. [The maker’s site](https://cotabby.app) lists Accessibility, Input Monitoring and Screen Recording access and says Screen Recording reads a screenshot around the field for context. It also says Cotabby stays out of password fields and terminals. Skip it too if you want a stable release: every release on its [releases page](https://github.com/FuJacob/cotabby/releases) is tagged beta, and the newest is v0.7.0-beta.',
     },
     {
       slug: 'pretype',
@@ -114,7 +114,7 @@ export const en: ListCopy = {
       role: 'Free Novel-Writing App With Mac Installers for Both Chips',
       bestFor: 'Long novels in Chinese or English',
       why: '**Pagekin is a free desktop app for planning and drafting long novels chapter by chapter with a model you choose.** [The maker’s site](https://www.orz.md/ai-novel-writer) describes characters, outlines, chapter blueprints and drafts kept in a local project folder, and the [README](https://github.com/EthanYoQ/Pagekin) offers separate Mac DMGs for Apple silicon and Intel, names Ollama and cloud providers and a GPL-3.0 licence.',
-      skip: 'Skip it if you write in another language or want a tool for short texts: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Mac build is not notarized, so macOS Gatekeeper may block it.',
+      skip: 'Skip it if you write in another language: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Mac build is not notarized, so macOS Gatekeeper may block it.',
     },
   ],
   table: {
@@ -214,8 +214,8 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-ai-writing-apps',
-  // Table excludes proposed (reported to the orchestrator): dossier (job-search app, its desktop app has no Mac build), open-science-desktop (research workbench), loyal-ai (invite-only).
-  roundup: { cats: ['writing-email'], plat: 'mac', exclude: ['dossier', 'open-science-desktop', 'loyal-ai'] },
+  // Table excludes proposed (reported to the orchestrator): dossier (job-search app, its desktop app has no Mac build), open-science-desktop (research workbench), loyal-ai (invite-only), rowboat and gaia (personal assistants for mail and meetings), flymd (Markdown editor in the notes category) and text-generator (an Obsidian plugin, not a Mac app).
+  roundup: { cats: ['writing-email'], plat: 'mac', exclude: ['dossier', 'open-science-desktop', 'loyal-ai', 'text-generator', 'rowboat', 'gaia', 'flymd'] },
   guideSlug: 'local-ai-writing-document-apps-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

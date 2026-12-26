@@ -101,7 +101,7 @@ export const en: ListCopy = {
       role: 'Free Novel-Writing App With a Windows Installer',
       bestFor: 'Long novels in Chinese or English',
       why: '**Pagekin is a free desktop app for planning and drafting long novels chapter by chapter with a model you choose.** [The maker’s site](https://www.orz.md/ai-novel-writer) describes characters, outlines, chapter blueprints and drafts kept in a local project folder, and the [README](https://github.com/EthanYoQ/Pagekin) offers a Windows x64 setup file or a winget package, names Ollama and cloud providers and a GPL-3.0 licence.',
-      skip: 'Skip it if you write in another language or want a tool for short texts: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Windows installer is not code-signed and may show an unknown-publisher prompt.',
+      skip: 'Skip it if you write in another language: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Windows installer is not code-signed and may show an unknown-publisher prompt.',
     },
     {
       slug: 'dossier',
@@ -114,8 +114,8 @@ export const en: ListCopy = {
       slug: 'genoffice',
       role: 'Free Office Editor for Word-Format Files With an AI Assistant',
       bestFor: 'Word-format files, Windows 10 or later',
-      why: '**GenOffice is a free, open-source office suite that opens and saves Word, Excel and PowerPoint files and adds an AI assistant.** Its [README](https://github.com/genspark-ai/genoffice) lists installers for Windows 10 or later on x64 and Arm, Markdown chips such as Polish, Make more concise, Expand and Fix grammar, and tracked changes you can roll back.',
-      skip: 'Skip it if you need the AI part to work without a network: the README says AI features need a connection, and the assistant works through a Genspark sign-in or your own API key. It also says analytics are on by default and can be switched off.',
+      why: '**GenOffice is a free, open-source office suite that opens and saves Word, Excel and PowerPoint files and adds an AI assistant.** Its [README](https://github.com/genspark-ai/genoffice) lists installers for Windows 10 or later on x64 and Arm, Markdown chips such as Polish, Make more concise, Expand and Fix grammar, and tracked changes you can roll back. The README also lists a custom slot for any OpenAI-compatible endpoint, local model servers included, next to the Genspark sign-in and your own keys for named providers.',
+      skip: 'Skip it if you need the AI part to work without a network: the README says the AI features need a network connection, with either a Genspark sign-in or your own model API key, and PromptQuorum has not tried a local model with it. It also says analytics are on by default and can be switched off.',
     },
   ],
   table: {
@@ -215,8 +215,8 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-ai-writing-apps',
-  // Table excludes proposed (reported to the orchestrator): loyal-ai (invite-only, Windows in beta), open-science-desktop (research workbench), onlyoffice-docs (self-hosted document server, not a Windows writing app).
-  roundup: { cats: ['writing-email'], plat: 'win', exclude: ['loyal-ai', 'open-science-desktop', 'onlyoffice-docs'] },
+  // Table excludes proposed (reported to the orchestrator): loyal-ai (invite-only, Windows in beta), open-science-desktop (research workbench), onlyoffice-docs (self-hosted document server, not a Windows writing app), rowboat and gaia (personal assistants for mail and meetings), flymd (Markdown editor in the notes category), beetroot (clipboard manager) and text-generator (an Obsidian plugin, not a Windows app).
+  roundup: { cats: ['writing-email'], plat: 'win', exclude: ['loyal-ai', 'open-science-desktop', 'onlyoffice-docs', 'text-generator', 'rowboat', 'gaia', 'flymd', 'beetroot'] },
   guideSlug: 'local-ai-writing-document-apps-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

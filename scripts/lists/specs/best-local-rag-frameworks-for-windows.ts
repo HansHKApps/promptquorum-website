@@ -61,7 +61,7 @@ export const en: ListCopy = {
       slug: 'lilbee',
       role: 'One Executable With Retrieval Built In, Installed With Scoop or PowerShell',
       bestFor: 'Retrieval from one install',
-      why: '**lilbee is a free, MIT-licensed local search engine over your files that runs its own models and answers with citations from a single executable.** [The maker’s site](https://lilbee.sh) lists a Windows install with Scoop, a PowerShell install script and a direct download, says the default Windows build uses Vulkan, and says Scoop installs the CUDA build when an NVIDIA driver is present, which needs driver 551.61 or newer.',
+      why: '**lilbee is a free, MIT-licensed local search engine over your files that runs its own models and answers with citations from a single executable.** [The maker’s site](https://lilbee.sh) lists a Windows install with Scoop, a PowerShell install script and a direct download, says the default Windows build uses Vulkan, and says Scoop installs the CUDA build when an NVIDIA driver is present and that the older-CPU CUDA build (`lilbee-compat-cuda`) needs NVIDIA driver 551.61 or newer.',
       skip: 'Skip it if you need a code-signed installer, because [the maker’s site](https://lilbee.sh) says the Windows build is not code-signed and SmartScreen may warn the first time. The same site lists only x86_64 for Windows, offers separate compatibility builds for older CPUs, and says every release is a pre-release.',
     },
     {
@@ -76,7 +76,7 @@ export const en: ListCopy = {
       role: 'Docker-Based Document Answers Installed With PowerShell',
       bestFor: 'Docker server, cited answers',
       why: '**DocsGPT is an MIT-licensed, self-hosted tool for document answers with citations and agents.** Its [README](https://github.com/arc53/DocsGPT) gives a PowerShell install script for Windows that checks for Docker, adds a docsgpt command and starts it, then asks who should be able to reach it and which model to use; the README lists local models through Ollama, vLLM and other OpenAI-compatible servers.',
-      skip: 'Skip it if you do not want Docker, because [the maker’s homepage](https://www.docsgpt.cloud) says it requires Docker, and the README links to Docker’s engine install page rather than naming Docker Desktop. The homepage also lists paid cloud, managed and on-premises options next to the free self-hosted edition, and the directory lists DocsGPT as freemium.',
+      skip: 'Skip it if you do not want the Docker route: the one-command installer needs Docker (the [maker’s homepage](https://www.docsgpt.cloud) says “One command, Docker required”), while the [pip install page](https://docs.docsgpt.cloud/Deploying/Pip-Install) lists Python 3.12 or newer plus your own PostgreSQL and Redis instead. The README links to Docker’s engine install page rather than naming Docker Desktop. The homepage also lists paid cloud, managed and on-premises options next to the free self-hosted edition, and the directory lists DocsGPT as freemium.',
     },
     {
       slug: 'openrag',
@@ -97,7 +97,7 @@ export const en: ListCopy = {
       role: 'Keeps the Index Current as Your Files Change',
       bestFor: 'Indexes that follow changing files',
       why: '**CocoIndex is an Apache-2.0 Python framework for incremental indexing: it reprocesses only the inputs that changed, so an index of your documents stays current.** [The install page](https://cocoindex.io/docs/getting_started/installation) lists Python 3.11 to 3.13 and Windows 10 or newer on x86_64, and the [README](https://github.com/cocoindex-io/cocoindex) shows a retrieval pipeline over PDFs with a vector index.',
-      skip: 'Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s embedding example uses sentence-transformers rather than a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.',
+      skip: 'Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s example list includes a PDF-to-RAG-index pipeline and a code-embedding example that uses sentence-transformers, not a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.',
     },
     {
       slug: 'vespa',
@@ -122,10 +122,10 @@ export const en: ListCopy = {
     title: 'Choose by Install Route, WSL and Docker Needs, Python Version and Where the Model Runs',
     items: [
       '**Check how it installs on Windows first.** The [lilbee site](https://lilbee.sh) lists Scoop, a PowerShell script and a direct download, the [PrivateGPT README](https://github.com/zylon-ai/private-gpt) uses uv in PowerShell, the [DocsGPT README](https://github.com/arc53/DocsGPT) uses a PowerShell script that checks for Docker, and the [OpenRAG quickstart](https://docs.openr.ag/quickstart) requires WSL.',
-      '**Check whether you need Docker or WSL.** DocsGPT requires Docker, OpenRAG needs WSL 2 with Docker Desktop, and Vespa needs Docker Desktop or Podman Desktop with at least 4 GB of RAM; the install pages of lilbee, PrivateGPT, txtai, CocoIndex and Haystack list pip, uv, Scoop or a download instead.',
+      '**Check whether you need Docker or WSL.** DocsGPT’s one-command installer requires Docker (a pip install is also documented), OpenRAG needs WSL 2 with Docker Desktop, and Vespa needs Docker Desktop or Podman Desktop with at least 4 GB of RAM; the install pages of lilbee, PrivateGPT, txtai, CocoIndex and Haystack list pip, uv, Scoop or a download instead.',
       '**Check the Python version.** txtai and Haystack list Python 3.11 or newer, CocoIndex lists 3.11 to 3.13, PrivateGPT’s command passes Python 3.11 to uv and OpenRAG’s quickstart lists Python 3.13, so keep each project in its own virtual environment.',
       '**Decide where the model runs.** PrivateGPT needs a running OpenAI-compatible model server such as Ollama, DocsGPT lists local models through Ollama, vLLM and other OpenAI-compatible servers, OpenRAG’s quickstart uses an OpenAI key, and the Runs column shows Local or Hybrid.',
-      '**Plan for the extras an install page names.** txtai’s optional dependencies need the C++ Build Tools, and lilbee’s CUDA build needs NVIDIA driver 551.61 or newer, while its Windows build is not code-signed, so SmartScreen may warn the first time.',
+      '**Plan for the extras an install page names.** txtai’s optional dependencies need the C++ Build Tools, and lilbee’s older-CPU CUDA build needs NVIDIA driver 551.61 or newer, while its Windows build is not code-signed, so SmartScreen may warn the first time.',
       '**Test on your own files.** PromptQuorum did not run or benchmark these tools, so index a small folder first and compare the answers with the source passages.',
     ],
   },
@@ -157,7 +157,7 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best local RAG framework for Windows?', a: 'It depends on how you want to install it and how much you want to code. lilbee is the one-install pick, DocsGPT installs with a PowerShell script and runs in Docker, PrivateGPT installs with uv on top of a model server such as Ollama, and txtai, CocoIndex and Haystack are the Python libraries to build on. The picks above give the reason for each.' },
       { q: 'Do I need WSL on Windows for a RAG framework?', a: 'Of these eight picks, OpenRAG is the one whose maker says Windows requires WSL: its quickstart says so, and its Windows guide lists WSL 2 with Ubuntu and Docker Desktop. The maker pages of the other picks give Windows routes with Scoop, PowerShell, uv, pip or Docker instead.' },
-      { q: 'Do I need Docker on Windows for a RAG framework?', a: 'DocsGPT requires Docker, OpenRAG needs Docker Desktop with WSL integration, and Vespa needs Docker Desktop or Podman Desktop running with at least 4 GB of RAM. lilbee, PrivateGPT, txtai, CocoIndex and Haystack list non-container installs, and Haystack also describes Docker images as an option.' },
+      { q: 'Do I need Docker on Windows for a RAG framework?', a: 'DocsGPT’s one-command installer requires Docker, and a pip install is also documented (Python 3.12 or newer plus your own PostgreSQL and Redis). OpenRAG needs Docker Desktop with WSL integration, and Vespa needs Docker Desktop or Podman Desktop running with at least 4 GB of RAM. lilbee, PrivateGPT, txtai, CocoIndex and Haystack list non-container installs, and Haystack also describes Docker images as an option.' },
       { q: 'Which Python version do RAG libraries need on Windows?', a: 'txtai says 3.11+, Haystack lists 3.11 or newer on PyPI, CocoIndex lists 3.11 to 3.13, PrivateGPT’s README installs with Python 3.11, and OpenRAG’s quickstart lists 3.13. Use a separate virtual environment for each project so the versions do not clash.' },
       { q: 'What is the difference between a RAG framework and a vector database?', a: 'A framework loads files, splits them, creates embeddings, retrieves passages and calls a model, while a vector database stores the embeddings and finds the closest ones. [LangChain’s RAG page](https://docs.langchain.com/oss/python/langchain/rag) describes a vector store as the part that persists document chunks and their embeddings. Vespa sits between the two, and the [Best Local RAG Tools](/local-llms/best-local-rag-tools) guide compares vector databases.' },
       { q: 'Can these tools use local models on Windows?', a: 'Yes, in different ways. txtai’s README names llama.cpp, lilbee runs models itself and lists Vulkan and CUDA builds for Windows, PrivateGPT and DocsGPT connect to a model server such as Ollama, and OpenRAG’s quickstart uses an OpenAI key. The Runs column shows Local or Hybrid, and a Hybrid tool can also call online models.' },
@@ -208,7 +208,7 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-rag-tools',
-  roundup: { cats: ['rag-frameworks'], plat: 'win', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
+  roundup: { cats: ['rag-frameworks'], plat: 'win', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane', 'surfsense'] },
   guideSlug: 'local-llm-knowledge-retrieval-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

@@ -73,7 +73,7 @@ export const copy: ListCopy = {
       slug: 'yovoice',
       role: 'CPU、CUDA、Vulkanの各ビルドがある無料の声と音楽のスタジオ',
       bestFor: '声、音声、音楽を一つのアプリで',
-      why: '**YoVoiceは、お使いのパソコン上で音声生成、声のクローン、音楽生成ができる、Apache-2.0の無料デスクトップスタジオです。**[開発元のサイト](https://yovoice.leemysw.com)には、CPU、NVIDIA CUDA（12.4と13.3のビルド）、試験的なVulkan向けのWindows 10・11（x64）用インストーラーが掲載されています。ACE-Step 1.5、YuE2、Stable Audio 3などの音楽モデルを挙げ、生成はお使いのパソコン上で行われ、オフラインでも動くと述べています。',
+      why: '**YoVoiceは、お使いのパソコン上で音声生成、声のクローン、音楽生成ができる、Apache-2.0の無料デスクトップスタジオです。**[開発元のサイト](https://yovoice.leemysw.com/ja/)には、CPU、NVIDIA CUDA（12.4と13.3のビルド）、試験的なVulkan向けのWindows 10・11（x64）用インストーラーが掲載されています。ACE-Step 1.5、YuE2、Stable Audio 3などの音楽モデルを挙げ、生成はお使いのパソコン上で行われ、オフラインでも動くと述べています。',
       skip: '音楽だけが目的の場合や、小さなダウンロードを望む場合は見送ってください。サイトは曲全体の生成にビデオメモリ12GB以上を推奨し、YuE2など複数のモデルの重みを非商用としています。生成物の商用利用は、各モデルのライセンスと、参照音声、声、素材に対するあなたの権利によると述べています。',
     },
     {
@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       slug: 'neural-amp-modeler',
       role: 'VST3形式の無料ギターアンププラグイン',
       bestFor: 'ギターアンプとペダルのモデル',
-      why: '**Neural Amp Modelerは、ニューラルネットワークでギターアンプとペダルをモデル化する、無料のオープンソースのプラグインです。**[開発元のサイト](https://www.neuralampmodeler.com)は無料のオープンソースのアンプモデリングプラグインとしており、[プラグインのREADME](https://github.com/sdatkinson/NeuralAmpModelerPlugin)は64ビット版Windows 10向けのVST3プラグインをMITライセンスで掲載しています。',
+      why: '**Neural Amp Modelerは、ニューラルネットワークでギターアンプとペダルをモデル化する、無料のオープンソースのプラグインです。**[開発元のサイト](https://www.neuralampmodeler.com)は無料のオープンソースのアンプモデリングプラグインとしており、[プラグインのREADME](https://github.com/sdatkinson/NeuralAmpModelerPlugin)は64ビット版Windows 10以降向けのVST3プラグインをMITライセンスで掲載しています。',
       skip: '音楽ソフトがAAXを必要とする場合や、パソコンで楽器を演奏しない場合は見送ってください。READMEがWindowsで掲載しているのはVST3だけで、このプラグインは演奏したギターを処理するものであり、音楽は作りません。',
     },
     {
@@ -136,8 +136,8 @@ export const copy: ListCopy = {
   mistakes: {
     title: 'よくある間違い',
     items: [
-      '**無料アプリなら出力の権利も無料だと思い込む。**[RemiqoraのREADME](https://github.com/inikolax/remiqora)は、生成された曲は作ったモデルのライセンスの対象になるとし、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告を伝えています。[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルを収益による制限つきまたは非商用としており、[YoVoiceのサイト](https://yovoice.leemysw.com)は、商用利用は各モデルのライセンスと、参照音声や声に対するあなたの権利によると述べています。分離または補修する録音が他人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。',
-      '**実在の人物の声やアーティストの音を許可なく真似る。**[YoVoiceのサイト](https://yovoice.leemysw.com)は、商用利用の前に、参照音声、声、素材について必要な権利を持っていることを確認するよう述べています。声、名前、肖像に関する権利は国によって異なる場合があります。このリストのために読んだページはモデルのライセンスを説明するもので、PromptQuorumはどのモデルがどのデータで学習されたかは調べていません。RemiqoraのREADMEは、ステム分離に使うDemucsの重みのライセンスについて、学習データの一部が研究用途に限られていたため明確でないと述べています。これは一般的な情報であり、法的助言ではありません。',
+      '**無料アプリなら出力の権利も無料だと思い込む。**[RemiqoraのREADME](https://github.com/inikolax/remiqora)は、生成された曲は作ったモデルのライセンスの対象になるとし、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告を伝えています。[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルを収益による制限つきまたは非商用としており、[YoVoiceのサイト](https://yovoice.leemysw.com/ja/)は、商用利用は各モデルのライセンスと、参照音声や声に対するあなたの権利によると述べています。分離または補修する録音が他人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。',
+      '**実在の人物の声やアーティストの音を許可なく真似る。**[YoVoiceのサイト](https://yovoice.leemysw.com/ja/)は、商用利用の前に、参照音声、声、素材について必要な権利を持っていることを確認するよう述べています。声、名前、肖像に関する権利は国によって異なる場合があります。このリストのために読んだページはモデルのライセンスを説明するもので、PromptQuorumはどのモデルがどのデータで学習されたかは調べていません。RemiqoraのREADMEは、ステム分離に使うDemucsの重みのライセンスについて、学習データの一部が研究用途に限られていたため明確でないと述べています。これは一般的な情報であり、法的助言ではありません。',
       '**NVIDIA向けのビルドをほかのカードにインストールする。**[RemiqoraのREADME](https://github.com/inikolax/remiqora)はNVIDIA RTX 20シリーズ以降、[AudioGhostのREADME](https://github.com/0x0funky/audioghost-ai)はNVIDIAカードを掲載しています。まずタスクマネージャーの「パフォーマンス」でご自身のカードを確認してください。',
       '**インストーラーの警告を読み飛ばす。**[Remiqora](https://github.com/inikolax/remiqora)、[Mirli](https://github.com/mirli-ai/soundbox)、[AudioGhost](https://github.com/0x0funky/audioghost-ai)のREADMEは、Windows用インストーラーがまだ署名されていないため、WindowsがSmartScreenや「PCが保護されました」の警告を出すことがあるとしており、RemiqoraのREADMEはさらに、Windows 11のスマートアプリコントロールがエンジンの起動を止めると付け加えています。これらはWindowsのセキュリティ設定なので、開発元の注記を読み、ご自身で判断してから変更してください。',
       '**「ローカル」なら何も外に出ないと思い込む。**「動作環境」の列とアプリ自身の注記を確認してください。[Mirliのサイト](https://mirli.app)はオフにできる1日1回の更新確認に触れており、[AudioGhostのREADME](https://github.com/0x0funky/audioghost-ai)は開発元のGPU上でブラウザーから動く別のAudioGhost Cloudを説明しています。',

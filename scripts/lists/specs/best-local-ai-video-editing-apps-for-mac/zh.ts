@@ -16,9 +16,9 @@ export const copy: ListCopy = {
     answer: '取决于芯片、macOS 版本和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是厂商称针对 Apple silicon 优化的付费套件，AutoClip 用来做短片，Topaz Video 和 VideoProc Converter AI 用来提升画质。',
     bullets: [
       '带 macOS 通用版本的免费编辑器：Shotcut。为 Apple silicon 和 Intel 提供独立安装包的免费编辑器：Kdenlive。',
-      '带 Neural Engine 工具、厂商称针对 Apple silicon 优化的付费套件：DaVinci Resolve Studio。',
+      '带 DaVinci Neural Engine AI 工具、厂商称针对 Apple silicon 优化的付费套件：DaVinci Resolve Studio。',
       '在 Apple silicon 的 Mac 上把长视频切成带字幕的短片：AutoClip。带本地字幕的录屏：OpenScreen。',
-      '由编程智能体操作的编辑器，仅限 Apple silicon：BaoCut。',
+      '与你自行登录的云端编程智能体配合使用的编辑器，转写可选本地方案，仅限 Apple silicon：BaoCut。',
       '放大与修复画质：Topaz Video 或 VideoProc Converter AI，均为付费；所有系统见[上级榜单](/power-local-llm/best-local-ai-video-editing-apps)。',
     ],
   },
@@ -29,7 +29,7 @@ export const copy: ListCopy = {
     items: [
       '可用语音识别生成字幕的免费编辑器：{app:shotcut}（通用版本）和 {app:kdenlive}（Apple silicon 与 Intel 安装包）。',
       '厂商称针对 Apple silicon 优化的付费套件：{app:davinci-resolve-studio}。付费画质增强工具：{app:topaz-video} 和 {app:videoproc-converter-ai}。',
-      '长视频切短片：{app:autoclip}。录屏：{app:openscreen}。由智能体操作的编辑器：{app:baocut}。',
+      '长视频切短片：{app:autoclip}。录屏：{app:openscreen}。与你自行登录的云端编程智能体配合使用的编辑器：{app:baocut}。',
       '先确认你的芯片：AutoClip 的桌面应用和 BaoCut 的安装包面向 Apple silicon。',
       '根据文字提示生成全新视频是另一项任务，见“相关阅读”中的视频生成榜单。',
     ],
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**集调色、音频和 AI 工具于一体、厂商称针对 Apple silicon 优化的付费套件：**{app:davinci-resolve-studio}。',
       '**在 Apple silicon 的 Mac 上把长录像切成带字幕的短片：**{app:autoclip}。',
       '**在 Mac 上录制教程和产品演示：**{app:openscreen}。',
-      '**由 Claude Code 或 Codex CLI 替你操作的编辑器：**{app:baocut}。',
+      '**与你自行登录的云端编程智能体（Claude Code 或 Codex CLI）配合使用、转写可选本地方案的编辑器：**{app:baocut}。',
       '**更清晰、更大或更流畅的画面：**{app:topaz-video} 或 {app:videoproc-converter-ai}；在 Apple silicon 上处理动漫素材可看 {app:the-anime-scripter}。',
       '**其他系统或条件：**[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) 和[开源](/power-local-llm/best-local-ai-video-editing-apps-open-source)视频剪辑榜单。',
     ],
@@ -66,7 +66,7 @@ export const copy: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: '集剪辑、调色和音频于一体的付费套件',
       bestFor: '把调色、音频和 AI 工具放在一个套件里',
-      why: '**DaVinci Resolve Studio 是 Blackmagic Design 剪辑、调色和音频套件的付费版本，[厂商的 Studio 页面](https://www.blackmagicdesign.com/products/davinciresolve/studio)称它在 Mac 上针对 Metal 和 Apple silicon 统一内存 GPU 做了充分优化。**[厂商的 AI 页面](https://www.blackmagicdesign.com/products/davinciresolve/ai)列出了 Neural Engine 工具，如智能重构、Super Scale、魔法蒙版和 AI 区域跟踪，以及 Fairlight 音频工具中的人声隔离和跟踪。',
+      why: '**DaVinci Resolve Studio 是 Blackmagic Design 剪辑、调色和音频套件的付费版本，[厂商的 Studio 页面](https://www.blackmagicdesign.com/products/davinciresolve/studio)称它在 Mac 上针对 Metal 和 Apple silicon 统一内存 GPU 做了充分优化。**[厂商的 AI 页面](https://www.blackmagicdesign.com/products/davinciresolve/ai)列出了 DaVinci Neural Engine 的 AI 工具，如智能重构、Super Scale、魔法蒙版和 AI 区域跟踪，以及 Fairlight 音频工具中的人声隔离和跟踪。',
       skip: '如果你想要免费应用就不适合：Studio 是付费的，AI 页面把多项工具归在 Studio 专属之下。“运行方式”一列显示为混合，处理私密素材前，请先阅读厂商说明，了解各工具在哪里运行。',
     },
     {
@@ -74,7 +74,7 @@ export const copy: ListCopy = {
       role: '面向 Apple silicon，把长视频切成带字幕的短片',
       bestFor: '从长录像中切出短片',
       why: '**AutoClip 是一款采用 MIT 许可证的免费应用，能把长视频切成带字幕的短片。**其 [README](https://github.com/zhouxiaoka/autoclip) 列出了面向 Apple silicon Mac 的桌面应用，可用 Homebrew 或从厂商网站安装，并称 macOS 版本已签名并通过公证。README 还说明可配合 Ollama 或 LM Studio 加上 Whisper 或 SenseVoice 离线运行，剪切和渲染在你的电脑上完成。',
-      skip: '如果你用的是 Intel Mac，或想在时间线上剪辑，就不适合：README 只为 Apple silicon 列出桌面应用，并把 Intel Mac 引向 Docker 方式。它还说明云端分析会发送转写文本、云端语音识别会上传音频，处理私密素材时请保持选用本地模型。',
+      skip: '如果你用的是 Intel Mac，或想在时间线上剪辑，就不适合：README 只为 Apple silicon 列出桌面应用，并把 Intel Mac 引向 Docker 方式。它还说明云端分析会发送转写文本、云端语音识别会上传音频，处理私密素材时请保持选用本地模型。README 还说明，分析数据和崩溃报告可以在设置中关闭。',
     },
     {
       slug: 'baocut',
@@ -88,7 +88,7 @@ export const copy: ListCopy = {
       role: '带本地字幕的 Mac 录屏工具',
       bestFor: '录屏和演示视频',
       why: '**OpenScreen 是一款采用 MIT 许可证的免费录屏与演示编辑器，[厂商网站](https://getopenscreen.com)提供已签名并公证的 Mac 版 DMG。**网站称录制使用 ScreenCaptureKit，光标效果需要辅助功能权限，字幕在一次性下载模型后用 whisper.cpp 在本地生成。[AI 编辑文档](https://getopenscreen.com/docs/ai-editing/)说明内置智能体在你连接服务提供方之前保持关闭。',
-      skip: '如果你主要剪辑摄像机素材就不适合：厂商把它定位为录屏与演示编辑器。网站没有说明支持哪些 Mac 芯片或 macOS 版本，请先在下载页面核对你的 Mac。',
+      skip: '如果你主要剪辑摄像机素材就不适合：厂商把它定位为录屏与演示编辑器。厂商的安装页面列出 macOS 13（Ventura）或更高版本，请先确认你的 macOS 版本。',
     },
     {
       slug: 'topaz-video',

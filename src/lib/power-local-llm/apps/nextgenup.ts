@@ -31,8 +31,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux', 'android'],
   installEvidence: 'GitHub release v1.3.0 (2026-10-31) assets: Windows setup exe and msi, Mac AppleSilicon and Intel dmg, Linux AppImage and Fedora rpm; Android on Google Play. Checked 2026-12-25.',
-  lastUpstreamUpdate: '2026-10-31',
-  lastUpstreamUpdateSource: 'https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0',
+  lastUpstreamUpdate: '2026-12-26', // GitHub API read 2026-12-26: release v1.4.1 published 2026-12-26T02:55Z; last commit on main 2026-12-26T03:58Z
+  lastUpstreamUpdateSource: 'https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1',
   pqReview: { date: '2026-12-25', version: '1.3.0', versionSourceUrl: 'https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0' },
   tagline: {
     en: 'Free MIT upscaler and media toolbox for Windows, macOS, Linux and Android that the maker says runs on your device',

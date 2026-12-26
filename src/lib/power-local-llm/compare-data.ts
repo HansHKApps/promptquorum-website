@@ -8,6 +8,9 @@ import type { Language } from '@/lib/blog/blogContent'
 import featureReviewIndex from '@/generated/feature-review-index.json'
 import { compareStrings, fmt, groupLabel, type CompareStrings, type CompareUiKey } from './compare-i18n'
 import { LIST_ROUNDUP, isPlainOpenSourceLicense } from './list-roundups'
+import { getAppActivity } from '@/components/local-ai-directory/staleness'
+import { t as directoryT } from '@/components/local-ai-directory/directory-i18n'
+import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
 // Serializable comparison data for one category group. Built on the server from the tool records
 // (the single source of truth) and handed to client components as props, so the client bundle never
@@ -29,6 +32,11 @@ export interface CompareRow {
   /** Full https URL of the tool's own site, for the disclosed product-link button. */
   siteUrl: string | null
   cells: Record<string, string>
+  /**
+   * List-page tables only: the app's last update date as shown under its name ("App last updated: ..."), in the page language,
+   * plus a warning when the app has had no update for 3+ months (warn.dead: 6+ months). Absent = no recorded date, so no marker.
+   */
+  update?: { text: string; warn?: { dead: boolean; badge: string } }
 }
 
 export interface CompareSegmentData {
@@ -469,7 +477,28 @@ export function listRoundupTools(slug: string): ToolRecord[] {
     .sort((a, b) => a.name.localeCompare(b.name))
 }
 
-/** Self-filling "all apps on this list" table for a list page (undefined for every other slug). One tab, rows = listRoundupTools. */
+/**
+ * Last update line for a list-page table row. Every app with a recorded date shows it; an app with no update for 3+ months
+ * also carries the warning, with the same thresholds and the same localized wording as the directory tile and table
+ * (getAppActivity: more than 90 days = quiet, more than 180 = dead). No recorded date = no marker, never "no update".
+ * Date-based on purpose, like the picks' facts line in list-kit.ts (isQuiet): the owner's time-limited `staleWarningSnoozeUntil`
+ * that the tile honours (getToolActivity) is NOT applied here, so a list page never says less than the date shows.
+ * The date goes through formatDisplayDate in the page language.
+ */
+function updateMark(t: ToolRecord, lang: Language | string): CompareRow['update'] {
+  const l = lang as Language
+  const date = formatDisplayDate(t.lastUpstreamUpdate, l)
+  if (!date) return undefined
+  const text = `${directoryT('appLastUpdateLabel', l)}: ${date}`
+  const activity = getAppActivity(t.lastUpstreamUpdate)
+  if (activity !== 'quiet' && activity !== 'dead') return { text }
+  return { text, warn: { dead: activity === 'dead', badge: directoryT(activity === 'dead' ? 'appDeadBadge' : 'appQuietBadge', l) } }
+}
+
+/**
+ * Self-filling "all apps on this list" table for a list page (undefined for every other slug). One tab, rows = listRoundupTools.
+ * Each row shows the app's last update date under its name, with the tile's warning when the app is quiet or dead (CompareRow.update).
+ */
 export function buildListRoundupData(slug: string, lang: Language | string = 'en'): CategoryCompareData | undefined {
   const f = LIST_ROUNDUP[slug]
   if (!f) return undefined
@@ -479,7 +508,8 @@ export function buildListRoundupData(slug: string, lang: Language | string = 'en
   const rows: CompareRow[] = listRoundupTools(slug).map((t) => {
     const cells: Record<string, string> = {}
     for (const k of keys) cells[k] = commonCell(t, k, cs)
-    return { slug: t.slug, name: t.name, url: t.url, reviewPath: reviewPath(t), siteUrl: t.url ? `https://${t.url}` : null, cells }
+    const update = updateMark(t, lang)
+    return { slug: t.slug, name: t.name, url: t.url, reviewPath: reviewPath(t), siteUrl: t.url ? `https://${t.url}` : null, cells, ...(update ? { update } : {}) }
   })
   if (rows.length === 0) return undefined
   const group = CATEGORY_SUB_GROUP[listRoundupTools(slug)[0]!.categories[0]] ?? ('voice-audio' as CategoryGroupKey)

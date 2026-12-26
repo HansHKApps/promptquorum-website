@@ -58,7 +58,7 @@ export const copy: ListCopy = {
       role: 'MIT 라이선스의 음성 변환과 맞춤 음성 모델',
       bestFor: '녹음을 다른 목소리로 바꾸기',
       why: '**Applio는 녹음한 오디오를 다른 목소리로 바꾸고 데이터셋으로 나만의 음성 모델을 학습할 수 있는 무료 MIT 라이선스 음성 변환 도구입니다.** [LICENSE 파일](https://github.com/IAHispano/Applio/blob/main/LICENSE)은 MIT이고, [웹사이트](https://applio.org)는 Windows, macOS, Linux, 독립 실행형 데스크톱 앱 또는 웹 인터페이스, 말하는 동안 목소리를 바꾸는 실시간 작업 공간을 안내합니다.',
-      skip: '텍스트를 입력해 짧은 클립으로 복제한 목소리를 듣고 싶다면 건너뛰십시오. Applio는 오디오를 변환하는 도구입니다. [README](https://github.com/IAHispano/Applio)는 사용자가 저작권, 지적 재산권, 사생활 권리를 존중해야 한다고 밝힙니다.',
+      skip: '텍스트를 입력해 짧은 클립으로 복제한 목소리를 듣고 싶다면 건너뛰십시오. Applio는 오디오를 변환하는 도구입니다. [README](https://github.com/IAHispano/Applio)는 사용자가 저작권, 지적 재산권, 사생활 권리를 존중해야 한다고 밝힙니다. README는 [이용 약관(Terms of Use) 파일](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)도 안내하므로 상업적으로 사용하기 전에 읽어야 합니다.',
     },
     {
       slug: 'pandrator',

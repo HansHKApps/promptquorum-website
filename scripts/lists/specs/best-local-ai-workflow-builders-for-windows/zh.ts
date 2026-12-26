@@ -39,7 +39,7 @@ export const copy: ListCopy = {
       '**不需要 Docker 的 Windows 应用：**{app:nodetool}、Langflow Desktop（{app:langflow}）或 {app:loors}。',
       '**习惯命令行并想要 YAML 工作流：**用安装程序、PowerShell 或 Scoop 安装的 {app:dagu}，或 JAR 形式的 {app:kestra}。',
       '**能接受 WSL 2 上的 Docker Desktop，并想要业务应用之间的自动化：**{app:n8n}。**带文档和智能体的 AI 应用：**{app:dify}。**开源自动化：**{app:activepieces}。',
-      '**有 NVIDIA GPU，并想在应用内使用本地引擎：**{app:nodetool} 列出了需要 GPU 的引擎；其余推荐在 Ollama 这类独立服务器中运行模型。',
+      '**有 NVIDIA 显卡，并想在应用内生成图像或视频：**{app:nodetool} 的指南说明这项工作需要显卡；其余推荐在 Ollama 这类独立服务器中运行模型。',
       '**自己决定步骤的智能体：**[Windows 本地 AI 智能体清单](/power-local-llm/best-local-ai-agents-for-windows)。**为模型提供工具的服务器：**[Windows MCP 服务器清单](/power-local-llm/best-local-mcp-servers-for-windows)。',
     ],
   },
@@ -49,14 +49,14 @@ export const copy: ListCopy = {
       role: '带 Windows 安装程序的免费桌面工作室',
       bestFor: '不需要 Docker 的 Windows 应用',
       why: '**NodeTool 是用于节点式 AI 工作流的免费开源桌面应用，在 Windows 上用安装文件即可安装。**其 [README](https://github.com/nodetool-ai/nodetool) 提到 macOS、Windows 和 Linux 以及 AGPL-3.0 许可证，[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)列出了 Windows x64 的安装 .exe 和端口 7777 上的本地服务器。',
-      skip: '如果你期望每个本地引擎都能在任何电脑上运行，就不适合：指南说明部分引擎需要 NVIDIA GPU。如果主要任务是连接大量业务应用，也不适合，因为其 README 把它描述为带节点工作流、智能体和媒体编辑器的 AI 工作室。',
+      skip: '如果你期望每个本地引擎都能在任何电脑上运行，就不适合：[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)说明在自己的电脑上生成图像和视频需要显卡，[高级安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)在 Windows 上为 NVIDIA 显卡列出 CUDA 版本，为 AMD 显卡列出 CPU。如果主要任务是连接大量业务应用，也不适合，因为其 README 把它描述为带节点工作流、智能体和媒体编辑器的 AI 工作室。',
     },
     {
       slug: 'dagu',
       role: '用安装程序、PowerShell 或 Scoop 安装的单一程序',
       bestFor: '用安装程序或 Scoop 安装的 YAML 工作流',
       why: '**Dagu 是一个工作流引擎，你用 YAML 编写工作流，并在网页界面中查看运行情况。**其 [README](https://github.com/dagucloud/dagu) 说明可在 Linux、macOS 和 Windows 上运行，列出了 Windows 安装程序、PowerShell 脚本和 Scoop，提到测试版桌面应用，并将许可证写为 GPL-3.0 或更高版本。[Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)说明聊天步骤默认指向同一台机器上的 Ollama 服务器。',
-      skip: '如果你想在拖放画布上搭建，就不适合：README 把工作流描述为 YAML 文件，文档说网页界面可以查看运行情况并编辑 YAML。同一个 Local Models 页面还提醒，localhost 指的是执行该步骤的机器或容器。',
+      skip: '如果你想要完全不用 YAML 的搭建工具，就不适合：README 把工作流描述为 YAML 文件，虽然 [Web UI 指南](https://docs.dagu.sh/overview/web-ui)说也可以在画布上编辑步骤，但工作流是以 YAML 文件保存的。同一个 Local Models 页面还提醒，localhost 指的是执行该步骤的机器或容器。',
     },
     {
       slug: 'langflow',
@@ -90,7 +90,7 @@ export const copy: ListCopy = {
       slug: 'dify',
       role: 'WSL 2 上 Docker Desktop 中的 AI 应用与文档问答',
       bestFor: '聊天应用、智能体和文档',
-      why: '**Dify 是构建带工作流、智能体和文档问答（RAG）的 AI 应用的平台，在 Windows 上通过 Docker Compose 运行。**其 [Docker Compose 指南](https://docs.dify.ai/en/self-host/quick-start/docker-compose)提到使用 WSL 2 的 Docker Desktop for Windows，并要求给虚拟机至少分配 2 个虚拟 CPU 和 8 GiB 内存，其 [Ollama 插件](https://marketplace.dify.ai/plugin/langgenius/ollama)集成了 Ollama 的聊天和补全模型。',
+      why: '**Dify 是构建带工作流、智能体和文档问答（RAG）的 AI 应用的平台，在 Windows 上通过 Docker Compose 运行。**其 [Docker Compose 指南](https://docs.dify.ai/en/self-host/quick-start/docker-compose)提到使用 WSL 2 的 Docker Desktop for Windows，要求把源代码和容器数据放在 Linux 文件系统中，并列出至少 2 个 CPU 核心和 4 GiB 内存，其 [Ollama 插件](https://marketplace.dify.ai/plugin/langgenius/ollama)集成了 Ollama 的聊天和补全模型。',
       skip: '如果你只想要业务应用之间的定时自动化，或需要简单的开源许可证，就不适合：其 [README](https://github.com/langgenius/dify) 把许可证称为带附加条件的 Apache 2.0。',
     },
     {
@@ -110,7 +110,7 @@ export const copy: ListCopy = {
     items: [
       '**先看安装方式。**NodeTool、Langflow Desktop 和 Loors 作为 Windows 应用安装，Dagu 用安装程序、PowerShell 或 Scoop 安装，Kestra 以 JAR 或在 Docker 中运行，n8n、Dify 和 Activepieces 在 Docker 中运行，在 Windows 上通常指 Docker Desktop 或 WSL 2。',
       '**确认安装对电脑的要求。**各开发者自己说明了限制：Loors 写明 x64 的 Windows 10 和 11，Langflow Desktop 可能需要 Microsoft C++ Build Tools，Kestra 的 JAR 需要 Java 运行时，Activepieces 要求 WSL 2 内的 Docker Compose v2。',
-      '**为 Docker 规划内存。**Dify 的指南要求 Docker Desktop 虚拟机至少 8 GiB，Activepieces 要求至少 4 GB 内存，Kestra 的页面要求至少 2 个 vCPU 和 4 GiB，这还不包括旁边运行的模型所占的部分。',
+      '**为 Docker 规划内存。**Dify 的指南列出至少 4 GiB 内存，Activepieces 要求至少 4 GB 内存，Kestra 的页面要求至少 2 个 vCPU 和 4 GiB，这还不包括旁边运行的模型所占的部分。',
       '**决定模型在哪里运行。**n8n 和 Langflow 的 Ollama 页面给出的是 localhost 地址，而在 Docker 容器里 localhost 指容器本身，因此在 Docker 之外的 Windows 上运行的模型需要容器能够访问到的地址。“运行方式”一列显示本地或混合，混合式工具也可以调用托管模型和在线服务。',
       '**阅读许可证。**推荐项涵盖 MIT、Apache 2.0、GPL-3.0 或更高版本、AGPL-3.0、fair-code 和源码可用条款，这些条款可能限制商业使用或为他人托管，请在基于它们开发产品之前阅读。',
       '**看更新日期和成熟度。**超过三个月没有更新的应用，会在目录卡片上带有警告，推荐项在本页也会显示；Loors 自称处于 Alpha 阶段，Kestra 的指南把 server local 称为测试模式。',
@@ -118,7 +118,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: '目录中全部 {N} 款 Windows 工作流应用',
-    text: '此表列出所有带有工作流与节点构建工具标签、记录平台中含 Windows 且有 PromptQuorum 评测的应用，并加入了 {app:langflow}、{app:dify} 和 {app:activepieces}：它们的开发者说明了在 Windows 上的安装方式，尽管记录里的平台不同。表中还包括 {app:windmill} 这类以代码为中心的引擎、用 YAML 工作流运行编程智能体的 {app:archon}，以及 {app:bisheng}、{app:fastgpt}、{app:ruoyi-ai} 这类企业平台，请用平台、运行方式和适合三列缩小范围。平台和许可证来自记录，而不是 PromptQuorum 的测试；表格由目录自动填充，新应用无需手动编辑就会出现。',
+    text: '此表列出所有带有工作流与节点构建工具标签、记录平台中含 Windows 且有 PromptQuorum 评测的应用，并加入了 {app:activepieces}：它的开发者说明了在 Windows 上的安装方式，尽管记录里的平台不同。表中还包括 {app:windmill} 这类以代码为中心的引擎、用 YAML 工作流运行编程智能体的 {app:archon}，以及 {app:bisheng}、{app:fastgpt}、{app:ruoyi-ai} 这类企业平台，请用平台、运行方式和适合三列缩小范围。平台和许可证来自记录，而不是 PromptQuorum 的测试；表格由目录自动填充，新应用无需手动编辑就会出现。',
   },
   method: {
     title: '我们如何选择',
@@ -145,9 +145,9 @@ export const copy: ListCopy = {
       { q: 'Windows 上最好的本地 AI 工作流构建工具是什么？', a: '取决于你想要的安装方式。NodeTool 和 Langflow Desktop 是装在 Windows 上的应用，Dagu 可用安装程序、PowerShell 或 Scoop 安装，Kestra 以 Java JAR 或在 Docker 中运行，n8n、Dify 和 Activepieces 则在 Docker Desktop 或 WSL 2 中运行。上面的推荐给出了每一款的理由。' },
       { q: '在 Windows 上运行工作流构建工具需要 Docker 或 WSL 2 吗？', a: '并非全部需要。据开发者介绍，NodeTool、Langflow Desktop 和 Loors 作为 Windows 应用安装，Dagu 有安装程序、PowerShell 和 Scoop 方式，Kestra 提供独立 JAR；而 Dify 提到 WSL 2 上的 Docker Desktop，Activepieces 提到 WSL 2，n8n 则在 Docker 中运行。' },
       { q: 'Docker 里的工作流能用我电脑上运行的 Ollama 吗？', a: '只有容器能访问到这台电脑时才行。在容器里 localhost 是容器本身，所以像 n8n 默认的 http://localhost:11434 这样的地址并不指向 Windows 上的 Ollama；请使用容器能访问到的地址，并在所用工具的文档中查找对应设置。PromptQuorum 没有测试过这些连接。' },
-      { q: '这些工作流构建工具中哪些不需要 NVIDIA GPU？', a: '为这份清单阅读的页面没有给工作流构建工具本身列出 GPU 要求，只有 NodeTool 的指南说其部分引擎需要 NVIDIA GPU。模型运行速度取决于你连接的 Ollama 这类模型服务器，PromptQuorum 没有测量过。' },
+      { q: '这些工作流构建工具中哪些不需要 NVIDIA GPU？', a: '为这份清单阅读的页面没有给工作流构建工具本身列出 GPU 要求，只有 NodeTool 的指南说明在自己的电脑上生成图像和视频需要显卡，其 GPU 表在 Windows 上为 NVIDIA 显卡列出 CUDA 版本，为 AMD 显卡列出 CPU。模型运行速度取决于你连接的 Ollama 这类模型服务器，PromptQuorum 没有测量过。' },
       { q: '这些构建工具中哪些既免费又开源？', a: '按开发者的说明，许可证分别是 AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0 或更高版本（Dagu）、Apache 2.0（Kestra）、社区版为 MIT（Activepieces）、Sustainable Use License 下的 fair-code（n8n）、带附加条件的 Apache 2.0（Dify）和源码可用的 FSL-1.1-MIT（Loors）。NodeTool、Langflow 和 Loors 标为免费，其余五款标为免费增值；许可证的详细情况见[开源清单](/power-local-llm/best-local-ai-workflow-builders-open-source)。' },
-      { q: '在 Windows 上应该给 Docker 分配多少内存？', a: '按开发者的要求：Dify 的指南要求 Docker Desktop 虚拟机至少 2 个虚拟 CPU 和 8 GiB 内存，Activepieces 要求至少 2 个 vCPU 和 4 GB 内存。同一台电脑上由 Ollama 提供的模型需要自己的内存，具体多少取决于模型。' },
+      { q: '在 Windows 上应该给 Docker 分配多少内存？', a: '按开发者的要求：Dify 的指南列出至少 2 个 CPU 核心和 4 GiB 内存，Activepieces 要求至少 2 个 vCPU 和 4 GB 内存。同一台电脑上由 Ollama 提供的模型需要自己的内存，具体多少取决于模型。' },
       { q: 'n8n 有 Windows 安装程序吗？', a: '为这份清单阅读的页面把 n8n 在 Windows 上的使用描述为通过 Docker Desktop，npm 指南则说明 3.0 及以后的版本不发布到 npm。安装方式可能变化，请查看开发者的安装页面了解当前方式。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。' },
     ],
@@ -156,7 +156,7 @@ export const copy: ListCopy = {
     title: '来源',
     items: [
       '各应用的官方网站、README 或文档（在推荐项和 PromptQuorum 评测中附有链接）。',
-      '推荐和错误部分引用的一手页面：[NodeTool README](https://github.com/nodetool-ai/nodetool) 和[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[Dagu README](https://github.com/dagucloud/dagu) 和 [Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)、[Langflow 安装指南](https://docs.langflow.org/get-started-installation)和 [Ollama 文档](https://docs.langflow.org/bundles-ollama)、[Loors 网站](https://loors.dev)、[Kestra README](https://github.com/kestra-io/kestra) 和 [Windows 指南](https://kestra.io/docs/installation/windows)、[n8n README](https://github.com/n8n-io/n8n)、[n8n Docker 指南](https://docs.n8n.io/hosting/installation/docker/)、[npm 指南](https://docs.n8n.io/hosting/installation/npm/)和 [Ollama 凭据页面](https://docs.n8n.io/integrations/builtin/credentials/ollama/)、[Dify README](https://github.com/langgenius/dify)、[Dify Docker Compose 指南](https://docs.dify.ai/en/self-host/quick-start/docker-compose)和 [Ollama 插件](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Activepieces README](https://github.com/activepieces/activepieces)、[Docker Compose 指南](https://www.activepieces.com/docs/install/options/docker-compose)和 [AI 提供方指南](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)。',
+      '推荐和错误部分引用的一手页面：[NodeTool README](https://github.com/nodetool-ai/nodetool) 和[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[高级安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)、[Dagu README](https://github.com/dagucloud/dagu)、[Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models) 和 [Web UI 指南](https://docs.dagu.sh/overview/web-ui)、[Langflow 安装指南](https://docs.langflow.org/get-started-installation)和 [Ollama 文档](https://docs.langflow.org/bundles-ollama)、[Loors 网站](https://loors.dev)、[Kestra README](https://github.com/kestra-io/kestra) 和 [Windows 指南](https://kestra.io/docs/installation/windows)、[n8n README](https://github.com/n8n-io/n8n)、[n8n Docker 指南](https://docs.n8n.io/hosting/installation/docker/)、[npm 指南](https://docs.n8n.io/hosting/installation/npm/)和 [Ollama 凭据页面](https://docs.n8n.io/integrations/builtin/credentials/ollama/)、[Dify README](https://github.com/langgenius/dify)、[Dify Docker Compose 指南](https://docs.dify.ai/en/self-host/quick-start/docker-compose)和 [Ollama 插件](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Activepieces README](https://github.com/activepieces/activepieces)、[Docker Compose 指南](https://www.activepieces.com/docs/install/options/docker-compose)和 [AI 提供方指南](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
     ],
   },

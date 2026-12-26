@@ -14,7 +14,7 @@ export const app: ToolRecord = {
   categories: ['subtitles-dubbing', 'speech-to-text', 'translation'],
   interfaces: ['desktop'],
   locality: 'local',
-  platforms: ['win', 'mac'], // subtitle factory: Windows 10/11 only; the companion Transub Player also has an Apple silicon build
+  platforms: ['win'], // Transub itself (the subtitle workbench) is Windows 10/11 only (README read 2026-12-26); only the separate companion app Transub Player (dlsandy/Transub-Player) ships an Apple silicon DMG, so it is not a Mac build of Transub
   worksWith: ['Whisper', 'OpenAI-compatible endpoints', 'DeepL'],
   engine: 'both',
   license: 'MIT core; proprietary Pro modules',

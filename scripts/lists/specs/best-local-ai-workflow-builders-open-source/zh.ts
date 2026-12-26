@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '阅读约8分钟',
   primaryTerm: '开源本地 AI 工作流构建工具',
   targetKeywords: ['开源 ai 工作流构建工具', '开源工作流自动化 本地大模型', 'n8n 是开源的吗', 'n8n 开源替代', '自托管 工作流自动化 开源', 'mit 许可证 工作流自动化', 'apache 2.0 工作流自动化', 'n8n 替代 开源'],
-  leadAnswerBlock: '**想要宽松许可证，可先看 Langflow（MIT）、Kestra（Apache 2.0）或 Activepieces（社区版为 MIT）；接受著佐权许可证，则看 NodeTool（AGPL-3.0）、Dagu（GPL-3.0 或更高版本）或 Windmill（AGPLv3）。n8n 和 Dify 不在清单中，因为其开发方描述的是其他条款。**',
+  leadAnswerBlock: '**想要宽松许可证，可先看 Langflow（MIT）、Kestra（Apache 2.0）或 Activepieces（社区版为 MIT）；接受著佐权许可证，则看 NodeTool（AGPL-3.0）、Dagu（GPL-3.0 或更高版本）或 Windmill（AGPLv3，但转售需要商业许可）。n8n 和 Dify 不在清单中，因为其开发方描述的是其他条款。**',
   quickAnswer: {
     question: '最适合的开源本地 AI 工作流构建工具是哪一款？',
     answer: '取决于你需要的许可证。Langflow、Kestra、Activepieces（社区版）、Sim 和 Self-hosted AI Starter Kit 采用 MIT 或 Apache 2.0，NodeTool、Dagu 和 Windmill 则是 AGPL 或 GPL 的著佐权许可证。',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   tldr: {
     title: '核心要点',
     one: '8 款工作流构建工具的开发方都给出了开源许可证和使用自己运行的模型的方式，许可证类别、企业部分和价格取自开发方页面和应用记录。',
-    plain: '这里的开源遵循[开源定义（Open Source Definition）](https://opensource.org/osd)，其中要求自由再分发、提供源代码等标准。限制商业使用或托管的许可证，例如 fair-code 或源码可用条款，不计入。“本地”指你在自己的电脑上运行这个工具，并能把它的模型步骤指向同样在这台电脑上运行的模型；多数是混合式，也可以调用在线服务。',
+    plain: '这里的开源遵循[开源定义（Open Source Definition）](https://opensource.org/osd)，其中要求自由再分发、提供源代码等标准。限制商业使用或托管的许可证，例如 fair-code 或源码可用条款，不计入；Windmill 仍列入清单，因为其 README 为开源构建写明 AGPLv3，但限制转售或把 Community Edition 作为托管服务提供。“本地”指你在自己的电脑上运行这个工具，并能把它的模型步骤指向同样在这台电脑上运行的模型；多数是混合式，也可以调用在线服务。',
     items: [
       '宽松许可证（MIT、Apache 2.0）：{app:langflow}、{app:kestra}、{app:activepieces}、{app:sim} 和 {app:self-hosted-ai-starter-kit}。',
       '著佐权许可证（AGPL、GPL）：{app:nodetool}、{app:dagu} 和 {app:windmill}。',
-      '开放核心：{app:kestra}、{app:activepieces}、{app:sim} 和 {app:windmill} 还提到适用单独条款的企业版或企业功能。',
+      '开放核心：{app:kestra}、{app:activepieces}、{app:sim}、{app:dagu} 和 {app:windmill} 还提到适用单独条款的企业版、企业功能或自托管许可证。',
       '不在清单中：{app:n8n}（fair-code）、{app:dify}（附加条件的 Apache 2.0）和 {app:loors}（源码可用）；它们出现在 Mac 和 Windows 清单中。',
     ],
   },
@@ -70,7 +70,7 @@ export const copy: ListCopy = {
       role: '带安装程序的 AGPL-3.0 桌面工作室',
       bestFor: '带节点工作流的开源桌面应用',
       why: '**NodeTool 是采用 AGPL-3.0 许可证的免费开源桌面应用，用于基于节点的 AI 工作流。**其 [README](https://github.com/nodetool-ai/nodetool) 写明 macOS、Windows、Linux 和 AGPL-3.0，[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)列出了适用于 macOS 和 Windows 的安装程序，以及端口 7777 上的本地服务器。',
-      skip: '如果无法接受著佐权许可证，就不要选它：AGPL-3.0 对向他人提供修改版设定了条件，在基于它开发产品之前请先阅读条款。安装指南还称部分引擎需要 NVIDIA GPU。',
+      skip: '如果无法接受著佐权许可证，就不要选它：AGPL-3.0 对向他人提供修改版设定了条件，在基于它开发产品之前请先阅读条款。[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)还说明在自己的电脑上生成图像和视频需要显卡，[高级安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)在 Windows 上为 NVIDIA 显卡列出 CUDA 版本，为 AMD 显卡列出 CPU。',
     },
     {
       slug: 'sim',
@@ -84,13 +84,13 @@ export const copy: ListCopy = {
       role: '单个程序的 GPL-3.0 或更高版本工作流引擎',
       bestFor: '用单个程序运行的 YAML 工作流',
       why: '**Dagu 是工作流引擎，你用 YAML 编写工作流，并在网页界面里查看运行，许可证为 GPL-3.0 或更高版本。**其 [README](https://github.com/dagucloud/dagu) 写明 GPL-3.0 或更高版本，并列出 Linux、macOS 和 Windows；[Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)介绍了聊天步骤默认指向同一台机器上的 Ollama 服务器。',
-      skip: '如果想要拖放式画布，或无法接受著佐权许可证，就不适合：README 把工作流描述为 YAML 文件，而 GPL 对分发修改版设定了条件。Local Models 页面还提醒，localhost 指的是执行该步骤的机器或容器。',
+      skip: '如果想要完全不用 YAML 的搭建工具，或无法接受著佐权许可证，就不适合：README 把工作流描述为 YAML 文件，虽然 [Web UI 指南](https://docs.dagu.sh/overview/web-ui)说也可以在画布上编辑步骤，但工作流是以 YAML 文件保存的。GPL 对分发修改版设定了条件。Local Models 页面还提醒，localhost 指的是执行该步骤的机器或容器。',
     },
     {
       slug: 'windmill',
       role: '把脚本变成工作流的 AGPLv3 平台',
       bestFor: '在一个平台里处理脚本、工作流和内部应用',
-      why: '**Windmill 是可自托管的平台，能把脚本变成工作流、内部应用和 AI 步骤，其 README 称它在 AGPLv3 下完全开源。**其 [README](https://github.com/windmill-labs/windmill) 补充说，API 客户端和 OpenAPI 规范是 Apache 2.0，不带 enterprise 功能标志构建的二进制文件在 AGPLv3 下是开源的。[AI 文档](https://www.windmill.dev/docs/core_concepts/ai_generation)称，使用本地模型时选择 Custom AI 并填入你的 Ollama 服务器 URL。',
+      why: '**Windmill 是可自托管的平台，能把脚本变成工作流、内部应用和 AI 步骤，其 README 为开源构建写明 AGPLv3。**其 [README](https://github.com/windmill-labs/windmill) 补充说，API 客户端和 OpenAPI 规范是 Apache 2.0，不带 enterprise 功能标志构建的二进制文件在 AGPLv3 下是开源的。[AI 文档](https://www.windmill.dev/docs/core_concepts/ai_generation)称，使用本地模型时选择 Custom AI 并填入你的 Ollama 服务器 URL。',
       skip: '如果你运行的一切都必须是开源的，或打算转售它，就不适合：README 称转售 Community Edition 或把它作为托管服务提供需要商业许可证，并提到 Enterprise Edition 的许可证密钥。其目录记录还注明官方镜像含有专有代码，AI 文档称除非设置 ALLOW_PRIVATE_AI_BASE_URLS，否则私有或 localhost 的 URL 会被拒绝。',
     },
     {
@@ -109,16 +109,16 @@ export const copy: ListCopy = {
     title: '按许可证类别、企业部分、模型运行位置和成熟度选择',
     items: [
       '**先看许可证类别。**MIT 和 Apache 2.0 是只需很少条件就能复用代码的宽松许可证，而 GPL 和 AGPL 是对分发修改版设定条件的著佐权许可证，AGPL 还把这些条件扩展到通过网络提供修改版的情形。',
-      '**检查哪些部分不是开源的。**Kestra 的 README 提到 Enterprise Edition，Activepieces 的 README 把企业功能放在商业许可证下，Sim 的 README 把企业目录放在单独的许可证下，Windmill 的 README 提到 Enterprise Edition 的许可证密钥，所以开源只涵盖社区版构建。',
+      '**检查哪些部分不是开源的。**Kestra 的 README 提到 Enterprise Edition，Activepieces 的 README 把企业功能放在商业许可证下，Sim 的 README 把企业目录放在单独的许可证下，Dagu 的 README 描述了一种自托管许可证，它在 Dagu Console 中增加 SSO、RBAC、审计日志、事件 SaaS 集成和监控，Windmill 的 README 提到 Enterprise Edition 的许可证密钥，所以开源只涵盖社区版构建。',
       '**读一读某个工具为什么不在清单中。**n8n 的 README 把许可证称为 fair-code，Dify 的 README 称附加条件的 Apache 2.0，Loors 的网站称 FSL-1.1-MIT 的源码可用；本清单不把它们算作开源，它们出现在 [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac) 和 [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) 清单中。',
-      '**以开源定义为标尺。**[开源定义（Open Source Definition）](https://opensource.org/osd)列出了自由再分发、提供源代码以及不歧视使用领域等标准，所以限制商业使用的许可证不符合它；这是一般性信息，不是法律建议。',
+      '**以开源定义为标尺。**[开源定义（Open Source Definition）](https://opensource.org/osd)列出了自由再分发、提供源代码以及不歧视使用领域等标准，所以限制商业使用的许可证不符合它，Windmill 也只是部分符合：其 README 为不带 enterprise 标志构建的二进制文件写明 AGPLv3，但要求销售、转售或把 Community Edition 作为托管服务提供时取得商业许可证；这是一般性信息，不是法律建议。',
       '**决定模型在哪里运行。**许可证规定你能用代码做什么，而不是数据去哪里：“运行方式”一列显示本地或混合，调用在线服务的步骤会把数据发送到那里。',
       '**看更新日期和成熟度。**超过三个月没有更新的应用，其目录卡片上会带警告，推荐项在本页也会带警告；Starter Kit 的 README 称这个套件没有针对生产环境做完整优化。',
     ],
   },
   all: {
     title: '目录中全部 {N} 款开源工作流构建应用',
-    text: '这个表格列出了在工作流与节点构建工具类别中有 PromptQuorum 评测、记录显示价格为免费且许可证为普通开源许可证的应用，另加记录显示为免费增值价格或带企业附加部分的 {app:sim}、{app:dagu}、{app:kestra}、{app:activepieces} 和 {app:windmill}。其中还有通过 YAML 工作流运行编程智能体的 {app:archon}，请用“平台”“运行方式”和“适合”几列缩小范围。表中不含用于图像生成的节点编辑器 {app:comfyui}、会启动 n8n 的 {app:lonelynathan}，也不含记录显示附加条件、fair-code 或源码可用条款的应用，例如 {app:n8n}、{app:dify} 和 {app:loors}。平台和许可证来自记录，而不是 PromptQuorum 的测试；表格由目录自动填充，新应用无需手动修改就会出现。',
+    text: '这个表格列出了在工作流与节点构建工具类别中有 PromptQuorum 评测、记录显示价格为免费且许可证为普通开源许可证的应用，另加记录显示为免费增值价格或带企业附加部分的 {app:sim}、{app:dagu}、{app:kestra}、{app:activepieces} 和 {app:windmill}。其中还有通过 YAML 工作流运行编程智能体的 {app:archon}，请用“平台”“运行方式”和“适合”几列缩小范围。表中不含用于图像生成的节点编辑器 {app:comfyui}、会启动 n8n 的 {app:lonelynathan}，也不含记录显示附加条件、fair-code 或源码可用条款的应用，例如 {app:n8n}、{app:dify} 和 {app:loors}。表格收录记录显示免费价格且许可证标签为标准开源名称的应用，以及上文列出的补充项。平台和许可证来自记录，而不是 PromptQuorum 的测试；表格由目录自动填充，新应用无需手动修改就会出现。',
   },
   method: {
     title: '我们如何选择',
@@ -132,7 +132,7 @@ export const copy: ListCopy = {
     title: '常见错误',
     items: [
       '**把“源码可用”当成开源。**fair-code 和源码可用许可证让你可以阅读代码，但可能限制你如何使用或托管；n8n 的 [README](https://github.com/n8n-io/n8n) 把“Source Available”列入特点并称许可证为 fair-code，Loors 的[网站](https://loors.dev)称其许可证为源码可用。',
-      '**以为整个代码仓库都是开源的。**Kestra 的 [README](https://github.com/kestra-io/kestra) 提到 Enterprise Edition，Activepieces 的 [README](https://github.com/activepieces/activepieces) 把企业功能放在商业许可证下，Sim 的 [README](https://github.com/simstudioai/sim) 把企业目录放在单独的许可证下，Windmill 的 [README](https://github.com/windmill-labs/windmill) 提到 Enterprise Edition 的许可证密钥。',
+      '**以为整个代码仓库都是开源的。**Kestra 的 [README](https://github.com/kestra-io/kestra) 提到 Enterprise Edition，Activepieces 的 [README](https://github.com/activepieces/activepieces) 把企业功能放在商业许可证下，Sim 的 [README](https://github.com/simstudioai/sim) 把企业目录放在单独的许可证下，Dagu 的 [README](https://github.com/dagucloud/dagu) 描述了一种自托管许可证，它在 Dagu Console 中增加 SSO、RBAC、审计日志、事件 SaaS 集成和监控，Windmill 的 [README](https://github.com/windmill-labs/windmill) 提到 Enterprise Edition 的许可证密钥。',
       '**忽视著佐权。**NodeTool 是 AGPL-3.0，Dagu 是 GPL-3.0 或更高版本，Windmill 是 AGPLv3，Windmill 的 README 称转售 Community Edition 或把它作为托管服务提供需要商业许可证；如果你打算向他人提供修改版，请先读条款。',
       '**让容器指向 localhost。**在 Docker 里，localhost 是容器自己，不是你的电脑；Dagu 的 [Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)提醒 localhost 指执行该步骤的机器或容器，[Starter Kit 的 README](https://github.com/n8n-io/self-hosted-ai-starter-kit) 则告诉 Mac 用户把 OLLAMA_HOST 设为 host.docker.internal 的 11434 端口。',
       '**以为“本地”涵盖整个流程。**可能只有模型步骤在你的电脑上运行，任何调用在线服务（如邮件或聊天工具）的步骤都会把数据发送到那里；在指望流程留在本机之前，请检查每个步骤。',
@@ -156,7 +156,7 @@ export const copy: ListCopy = {
     title: '来源',
     items: [
       '每款应用的官方网站、README 或文档，从各推荐项和对应的 PromptQuorum 评测中链接。',
-      '推荐和常见错误中引用的一手页面：[Langflow 代码仓库](https://github.com/langflow-ai/langflow)、[安装指南](https://docs.langflow.org/get-started-installation)和 [Ollama 文档](https://docs.langflow.org/bundles-ollama)，[Kestra README](https://github.com/kestra-io/kestra) 和 [Windows 指南](https://kestra.io/docs/installation/windows)，[Activepieces README](https://github.com/activepieces/activepieces)、[Docker Compose 指南](https://www.activepieces.com/docs/install/options/docker-compose)和 [AI 提供方指南](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)，[NodeTool README](https://github.com/nodetool-ai/nodetool) 和[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)，[Sim README](https://github.com/simstudioai/sim)、[自托管指南](https://docs.sim.ai/self-hosting)和 [Docker 指南](https://docs.sim.ai/self-hosting/docker)，[Dagu README](https://github.com/dagucloud/dagu) 和 [Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models)，[Windmill README](https://github.com/windmill-labs/windmill) 和 [AI 文档](https://www.windmill.dev/docs/core_concepts/ai_generation)，[Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)，[n8n README](https://github.com/n8n-io/n8n)，[Loors 网站](https://loors.dev)。',
+      '推荐和常见错误中引用的一手页面：[Langflow 代码仓库](https://github.com/langflow-ai/langflow)、[安装指南](https://docs.langflow.org/get-started-installation)和 [Ollama 文档](https://docs.langflow.org/bundles-ollama)，[Kestra README](https://github.com/kestra-io/kestra) 和 [Windows 指南](https://kestra.io/docs/installation/windows)，[Activepieces README](https://github.com/activepieces/activepieces)、[Docker Compose 指南](https://www.activepieces.com/docs/install/options/docker-compose)和 [AI 提供方指南](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)，[NodeTool README](https://github.com/nodetool-ai/nodetool) 和[安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[高级安装指南](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)，[Sim README](https://github.com/simstudioai/sim)、[自托管指南](https://docs.sim.ai/self-hosting)和 [Docker 指南](https://docs.sim.ai/self-hosting/docker)，[Dagu README](https://github.com/dagucloud/dagu)、[Local Models 页面](https://docs.dagu.sh/step-types/llm/local-models) 和 [Web UI 指南](https://docs.dagu.sh/overview/web-ui)，[Windmill README](https://github.com/windmill-labs/windmill) 和 [AI 文档](https://www.windmill.dev/docs/core_concepts/ai_generation)，[Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)，[n8n README](https://github.com/n8n-io/n8n)，[Loors 网站](https://loors.dev)。',
       'Open Source Initiative 的[开源定义](https://opensource.org/osd)，即“如何选择”一节中提到的标尺。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
     ],

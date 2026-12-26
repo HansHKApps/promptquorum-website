@@ -45,6 +45,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.6.90b694', versionSourceUrl: 'https://github.com/tobocop2/lilbee/releases' },
   verdict: 'Best for terminal-comfortable users who want cited local answers over their own files and an MCP server for coding agents; it is beta software, so back up files and expect format changes.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-10',
-  lastUpstreamUpdateSource: 'https://github.com/tobocop2/lilbee/releases',
+  lastUpstreamUpdate: '2026-12-26', // GitHub API: latest release v0.6.90b694 2026-12-10, last push 2026-12-26, read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/tobocop2/lilbee',
 }

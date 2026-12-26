@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: 'ファイルが変わってもインデックスを最新に保つ',
       bestFor: '変わり続けるファイルに追従するインデックス',
       why: '**CocoIndexは、増分インデックス作成のためのApache-2.0ライセンスのPythonフレームワークで、変わった入力だけを再処理するため、ドキュメントのインデックスを最新に保てます。**[インストールのページ](https://cocoindex.io/docs/getting_started/installation)はPython 3.11〜3.13、arm64ではmacOS 11.0以降、x86_64ではmacOS 10.12以降を挙げ、[README](https://github.com/cocoindex-io/cocoindex)にはPDFを対象にしたベクトルインデックス付きの検索パイプラインの例があります。',
-      skip: '完成済みの質問応答ツールが欲しいなら見送ってください。これはインデックスを用意して更新するもので、READMEの埋め込みの例はチャットモデルではなくsentence-transformersを使っています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークとは別に有料のPlusの提供もあると書かれており、ディレクトリではフリーミアムに分類しています。',
+      skip: '完成済みの質問応答ツールが欲しいなら見送ってください。これはインデックスを用意して更新するもので、READMEの例の一覧にはPDFからRAG用インデックスを作るパイプラインと、チャットモデルではなくsentence-transformersを使うコード埋め込みの例が含まれています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークとは別に有料のPlusの提供もあると書かれており、ディレクトリではフリーミアムに分類しています。',
     },
     {
       slug: 'vespa',

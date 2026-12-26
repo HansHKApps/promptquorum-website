@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'yovoice',
       role: '采用 Apache-2.0 的免费语音与音乐工作室',
       bestFor: '列明模型条款的语音、语音合成与音乐',
-      why: '**YoVoice 是一款免费的桌面工作室，采用 Apache-2.0 许可证，用于语音、声音克隆和音乐生成。** [代码仓库](https://github.com/leemysw/yovoice)采用 Apache-2.0，[开发者的网站](https://yovoice.leemysw.com)列出了适用于 Windows 和 macOS 的桌面版本，并列出 ACE-Step 1.5、YuE2 和 Stable Audio 3 等音乐模型。',
+      why: '**YoVoice 是一款免费的桌面工作室，采用 Apache-2.0 许可证，用于语音、声音克隆和音乐生成。** [代码仓库](https://github.com/leemysw/yovoice)采用 Apache-2.0，[开发者的网站](https://yovoice.leemysw.com)列出了适用于 Windows、macOS 和 Linux（x64）的桌面版本，并列出 ACE-Step 1.5、YuE2 和 Stable Audio 3 等音乐模型。',
       skip: '如果每个模型都必须允许商用，请跳过：网站把若干模型权重列为非商用（OmniVoice、YuE2、Voxtral、Fish Audio S2 Pro、MuScriptor 和 Breeze TTS 2），并把 Stable Audio 3 归入 Stability 的社区许可证。网站说，输出内容能否商用取决于每个模型的许可证，以及你对参考音频、声音和素材所拥有的权利。',
     },
     {
@@ -94,8 +94,8 @@ export const copy: ListCopy = {
       slug: 'neural-amp-modeler',
       role: '采用 MIT 许可证的免费吉他音箱插件',
       bestFor: '吉他音箱和效果器模型',
-      why: '**Neural Amp Modeler 是一款免费插件，用神经网络为吉他音箱和效果器建模。** [开发者的网站](https://www.neuralampmodeler.com)称它是免费的开源音箱建模插件，[插件的代码仓库](https://github.com/sdatkinson/NeuralAmpModelerPlugin)采用 MIT 许可证，列出了适用于 Windows 10 的 VST3，以及适用于 macOS 的 VST3 和 AudioUnit。',
-      skip: '如果你想根据提示词生成音乐，请跳过：这款插件处理的是你弹奏的吉他。仓库的许可证适用于插件本身，所以分享从别人那里下载的音箱模型文件前，请先查看其条款。',
+      why: '**Neural Amp Modeler 是一款免费插件，用神经网络为吉他音箱和效果器建模。** [开发者的网站](https://www.neuralampmodeler.com)称它是免费的开源音箱建模插件，[插件的代码仓库](https://github.com/sdatkinson/NeuralAmpModelerPlugin)采用 MIT 许可证，列出了适用于 Windows 10 及更高版本的 VST3，以及适用于 macOS 的 VST3 和 AudioUnit。',
+      skip: '如果你想根据提示词生成音乐，请跳过：这款插件处理的是你弹奏的吉他。仓库的许可证适用于插件本身，所以分享从别人那里下载的音箱模型文件前，请先查看其条款。插件的 README 指向 Gateway（开发者网站上的一个分支）提供的预编译安装包；本页没有核查 Gateway 的许可证。',
     },
     {
       slug: 'openutau',

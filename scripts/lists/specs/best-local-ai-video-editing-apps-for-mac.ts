@@ -27,9 +27,9 @@ export const en: ListCopy = {
     answer: 'It depends on your chip, your macOS version and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite the maker says is optimized for Apple silicon, AutoClip makes short clips, and Topaz Video and VideoProc Converter AI enhance footage.',
     bullets: [
       'Free editor with a universal macOS build: Shotcut. Free editor with separate Apple silicon and Intel installers: Kdenlive.',
-      'Paid suite with Neural Engine tools that its maker describes as optimized for Apple silicon: DaVinci Resolve Studio.',
+      'Paid suite with DaVinci Neural Engine AI tools that its maker describes as optimized for Apple silicon: DaVinci Resolve Studio.',
       'Long video into captioned clips on an Apple silicon Mac: AutoClip. Screen recordings with local captions: OpenScreen.',
-      'An editor that a coding agent operates, Apple silicon only: BaoCut.',
+      'An editor that works with a cloud coding agent you sign in to yourself, with local transcription options, Apple silicon only: BaoCut.',
       'Upscaling and clean-up: Topaz Video or VideoProc Converter AI, both paid; for every operating system see the [parent list](/power-local-llm/best-local-ai-video-editing-apps).',
     ],
   },
@@ -40,7 +40,7 @@ export const en: ListCopy = {
     items: [
       'Free editors with speech-to-text subtitles: {app:shotcut} (universal macOS build) and {app:kdenlive} (Apple silicon and Intel installers).',
       'Paid suite its maker describes as optimized for Apple silicon: {app:davinci-resolve-studio}. Paid enhancers: {app:topaz-video} and {app:videoproc-converter-ai}.',
-      'Long video into clips: {app:autoclip}. Screen recordings: {app:openscreen}. An agent-operated editor: {app:baocut}.',
+      'Long video into clips: {app:autoclip}. Screen recordings: {app:openscreen}. An editor that works with a cloud coding agent you sign in to yourself: {app:baocut}.',
       'Check your chip first: AutoClip’s desktop app and BaoCut’s packages target Apple silicon.',
       'Making a new video from a text prompt is a different job; see the generation list under Related Reading.',
     ],
@@ -53,7 +53,7 @@ export const en: ListCopy = {
       '**A paid suite for colour, audio and AI tools, which its maker describes as optimized for Apple silicon:** {app:davinci-resolve-studio}.',
       '**Long recordings cut into captioned clips on an Apple silicon Mac:** {app:autoclip}.',
       '**Tutorials and product demos recorded on your Mac:** {app:openscreen}.',
-      '**An editor that Claude Code or Codex CLI operates for you:** {app:baocut}.',
+      '**An editor that works with a cloud coding agent you sign in to yourself (Claude Code or Codex CLI), with local transcription options:** {app:baocut}.',
       '**Sharper, larger or smoother footage:** {app:topaz-video} or {app:videoproc-converter-ai}, and {app:the-anime-scripter} for anime footage on Apple silicon.',
       '**Another operating system or condition:** the [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [open-source](/power-local-llm/best-local-ai-video-editing-apps-open-source) video editing lists.',
     ],
@@ -77,7 +77,7 @@ export const en: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: 'Paid Editing, Colour and Audio Suite',
       bestFor: 'Colour, audio and AI tools in one suite',
-      why: '**DaVinci Resolve Studio is the paid edition of Blackmagic Design’s editing, colour and audio suite, and [the maker’s Studio page](https://www.blackmagicdesign.com/products/davinciresolve/studio) says it is fully optimized for Metal and Apple silicon unified memory GPUs on a Mac.** [The maker’s AI page](https://www.blackmagicdesign.com/products/davinciresolve/ai) lists Neural Engine tools such as smart reframing, Super Scale, magic mask and AI region tracking, plus voice isolation and tracking in the Fairlight audio tools.',
+      why: '**DaVinci Resolve Studio is the paid edition of Blackmagic Design’s editing, colour and audio suite, and [the maker’s Studio page](https://www.blackmagicdesign.com/products/davinciresolve/studio) says it is fully optimized for Metal and Apple silicon unified memory GPUs on a Mac.** [The maker’s AI page](https://www.blackmagicdesign.com/products/davinciresolve/ai) lists DaVinci Neural Engine AI tools such as smart reframing, Super Scale, magic mask and AI region tracking, plus voice isolation and tracking in the Fairlight audio tools.',
       skip: 'Skip it if you want a free app: Studio is paid, and the AI page puts several tools under Studio only. The Runs column shows Hybrid, so read the maker’s notes on where each tool runs before you process private footage.',
     },
     {
@@ -85,7 +85,7 @@ export const en: ListCopy = {
       role: 'Long Videos Into Captioned Clips on Apple Silicon',
       bestFor: 'Short clips from long recordings',
       why: '**AutoClip is a free, MIT-licensed app that turns a long video into short captioned clips.** Its [README](https://github.com/zhouxiaoka/autoclip) lists a desktop app for Apple silicon Macs, installed with Homebrew or from the maker’s website, and says the macOS build is signed and notarized. The README says you can run it offline with Ollama or LM Studio plus Whisper or SenseVoice, and that cutting and rendering run on your computer.',
-      skip: 'Skip it if you have an Intel Mac or want a timeline editor: the README lists the desktop app for Apple silicon only and points Intel Macs to a Docker route. It also says cloud analysis sends transcript text and cloud speech recognition uploads audio, so keep local models selected for private footage.',
+      skip: 'Skip it if you have an Intel Mac or want a timeline editor: the README lists the desktop app for Apple silicon only and points Intel Macs to a Docker route. It also says cloud analysis sends transcript text and cloud speech recognition uploads audio, so keep local models selected for private footage. The README also says analytics and crash reports can be turned off in Settings.',
     },
     {
       slug: 'baocut',
@@ -99,7 +99,7 @@ export const en: ListCopy = {
       role: 'Screen Recorder With Local Captions for the Mac',
       bestFor: 'Screen recordings and demos',
       why: '**OpenScreen is a free, MIT-licensed screen recorder and demo editor that [the maker’s site](https://getopenscreen.com) offers as a signed and notarized DMG for the Mac.** The site says capture uses ScreenCaptureKit, cursor effects need Accessibility access, and captions are made locally with whisper.cpp after a one-time model download. The [AI editing documentation](https://getopenscreen.com/docs/ai-editing/) says the built-in agent stays off until you connect a provider.',
-      skip: 'Skip it if you mainly edit camera footage: the maker presents it as a screen recorder and demo editor. The site does not say which Mac chips or macOS versions it supports, so check the download page for your Mac first.',
+      skip: 'Skip it if you mainly edit camera footage: the maker presents it as a screen recorder and demo editor. The maker’s installation page lists macOS 13 (Ventura) or later, so check your macOS version first.',
     },
     {
       slug: 'topaz-video',
@@ -211,8 +211,8 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-ai-video-editing-apps',
-  // Table: reviewed video-editing apps whose record lists Mac, minus tools that do not edit footage (generators from a topic or prompt, an HTML render framework, a footage search library, Docker-hosted web services).
-  roundup: { cats: ['video-editing'], plat: 'mac', exclude: ['moneyprinterturbo', 'short-video-factory', 'hyperframes', 'orcah-studio', 'reelsaw'] },
+  // Table: reviewed video-editing apps whose record lists Mac, minus tools that do not edit footage (generators from a topic or prompt, an HTML render framework, a footage search library, Docker-hosted web services, and Exprism, a creator workspace for notes, transcription and publishing rather than a video editor).
+  roundup: { cats: ['video-editing'], plat: 'mac', exclude: ['moneyprinterturbo', 'short-video-factory', 'hyperframes', 'orcah-studio', 'reelsaw', 'exprism'] },
   guideSlug: 'local-ai-video-editing-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

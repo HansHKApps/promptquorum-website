@@ -394,7 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — for readers who want to evaluate alternatives before committing to AnythingLLM.',
           '[Best Embedding Models for Local RAG in 2026](/power-local-llm/best-embedding-models-local-rag) — for readers wanting better retrieval than nomic-embed-text.',
-          '[Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)](/power-local-llm/local-ai-app-with-built-in-rag) — for readers who realize they want even simpler than AnythingLLM.',
+          '[Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files](/power-local-llm/local-ai-app-with-built-in-rag) — for readers who realize they want even simpler than AnythingLLM.',
           '[RAG Explained: How to Ground AI Answers in Real Data (2026)](/prompt-engineering/rag-explained) — concept authority on what RAG is and why each component matters.',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — hardware sizing reference if you are choosing the laptop, not just the software.',
           '[Power Local LLM Hub](/power-local-llm) — full guide library for the cluster.',
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — für Leser, die Alternativen evaluieren wollen bevor sie sich auf AnythingLLM festlegen.',
           '[Best Embedding Models for Local RAG in 2026](/de/power-local-llm/best-embedding-models-local-rag) — für Leser, die besseren Abruf als nomic-embed-text wollen.',
-          '[Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)](/de/power-local-llm/local-ai-app-with-built-in-rag) — für Leser, die merken, dass sie noch einfacher als AnythingLLM wollen.',
+          '[Beste lokale KI-Apps mit integriertem RAG: 3 Empfehlungen zum Chatten mit Ihren Dateien](/de/power-local-llm/local-ai-app-with-built-in-rag) — für Leser, die merken, dass sie noch einfacher als AnythingLLM wollen.',
           '[RAG Explained: How to Ground AI Answers in Real Data (2026)](/de/prompt-engineering/rag-explained) — Konzept-Autorität auf was RAG ist und warum jede Komponente wichtig ist.',
           '[Local LLM Hardware Guide](/de/local-llms/local-llm-hardware-guide) — Hardware-Sizing-Referenz falls du den Laptop wählst, nicht nur die Software.',
           '[Power Local LLM Hub](/de/power-local-llm) — volle Guide-Bibliothek für den Cluster.',
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: Meilleur RAG local](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — pour lecteurs voulant évaluer alternatives avant de s\'engager à AnythingLLM.',
           '[Meilleurs modèles d\'embedding pour RAG local 2026](/fr/power-local-llm/best-embedding-models-local-rag) — pour lecteurs voulant meilleure récupération que nomic-embed-text.',
-          '[Apps IA locales avec RAG intégré: Discuter avec vos fichiers (zéro setup)](/fr/power-local-llm/local-ai-app-with-built-in-rag) — pour lecteurs réalisant ils veulent encore plus simple que AnythingLLM.',
+          '[Meilleures applications d’IA locale avec RAG intégré : 3 choix pour discuter avec vos fichiers](/fr/power-local-llm/local-ai-app-with-built-in-rag) — pour lecteurs réalisant ils veulent encore plus simple que AnythingLLM.',
           '[RAG expliqué: Fonder réponses IA sur données réelles (2026)](/fr/prompt-engineering/rag-explained) — autorité concept sur quoi est RAG et pourquoi chaque composant importe.',
           '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — référence hardware-sizing si vous choisissez l\'ordinateur portable, pas juste software.',
           '[Hub Power Local LLM](/fr/power-local-llm) — bibliothèque guide complète pour le cluster.',
@@ -1793,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: 最高のローカル RAG](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — AnythingLLM に commit する前に代替を評価したいリーダー向け。',
           '[2026 ローカル RAG の最高 Embedding モデル](/ja/power-local-llm/best-embedding-models-local-rag) — nomic-embed-text より優秀な取得を望むリーダー向け。',
-          '[Built-in RAG 付きローカル AI App: ファイルとチャット (ゼロセットアップ)](/ja/power-local-llm/local-ai-app-with-built-in-rag) — AnythingLLM より even simpler を実現したいリーダー向け。',
+          '[内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（ベクトルDB不要）](/ja/power-local-llm/local-ai-app-with-built-in-rag) — AnythingLLM より even simpler を実現したいリーダー向け。',
           '[RAG 説明: リアルデータに基づいた AI 回答 (2026)](/ja/prompt-engineering/rag-explained) — RAG とは何か、なぜ各 component が重要かの concept authority。',
           '[ローカル LLM ハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — ノートパソコンだけでなく hardware も選択中のリーダー向けの sizing reference。',
           '[Power Local LLM Hub](/ja/power-local-llm) — cluster 用の complete guide library。',
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI：最佳本地RAG对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 适合在确定使用 AnythingLLM 之前想评估其他选项的读者。',
           '[2026年本地RAG最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag) — 适合想获得比 nomic-embed-text 更好检索效果的读者。',
-          '[内置RAG的本地AI应用：无需配置即可对话文件](/zh/power-local-llm/local-ai-app-with-built-in-rag) — 适合意识到自己想要比 AnythingLLM 更简单方案的读者。',
+          '[内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需向量数据库）](/zh/power-local-llm/local-ai-app-with-built-in-rag) — 适合意识到自己想要比 AnythingLLM 更简单方案的读者。',
           '[RAG解析：如何让AI回答基于真实数据（2026）](/zh/prompt-engineering/rag-explained) — RAG概念权威解析，涵盖RAG是什么以及每个组件的作用。',
           '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — 硬件规格参考，适合还在选购笔记本而非只是选软件的读者。',
           '[Power Local LLM 资源中心](/zh/power-local-llm) — 本专题的完整指南库。',
@@ -2714,7 +2714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: Mejor RAG local](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — para lectores que quieren evaluar alternativas antes de comprometerse con AnythingLLM.',
           '[Mejores modelos de embedding para RAG local en 2026](/es/power-local-llm/best-embedding-models-local-rag) — para lectores que quieren mejor recuperación que nomic-embed-text.',
-          '[Apps de IA local con RAG integrado: chatea con tus archivos (sin configuración)](/es/power-local-llm/local-ai-app-with-built-in-rag) — para lectores que buscan algo todavía más sencillo que AnythingLLM.',
+          '[Mejores apps de IA local con RAG integrado: 3 opciones para chatear con tus archivos](/es/power-local-llm/local-ai-app-with-built-in-rag) — para lectores que buscan algo todavía más sencillo que AnythingLLM.',
           '[RAG explicado: cómo fundamentar las respuestas de IA en datos reales (2026)](/es/prompt-engineering/rag-explained) — autoridad conceptual sobre qué es RAG y por qué importa cada componente.',
           '[Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) — referencia de dimensionamiento de hardware si estás eligiendo el portátil, no solo el software.',
           '[Hub Power Local LLM](/es/power-local-llm) — biblioteca completa de guías del cluster.',
@@ -3173,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: 최고의 로컬 RAG](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — AnythingLLM을 선택하기 전에 대안을 평가하려는 독자를 위해.',
           '[2026년 로컬 RAG를 위한 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag) — nomic-embed-text보다 나은 검색을 원하는 독자를 위해.',
-          '[내장 RAG가 있는 로컬 AI 앱: 파일과 채팅하기 (설정 없음)](/ko/power-local-llm/local-ai-app-with-built-in-rag) — AnythingLLM보다 더 간단한 것을 찾는 독자를 위해.',
+          '[내장 RAG 로컬 AI 앱 추천 3선: 벡터 DB 없이 파일과 대화하기](/ko/power-local-llm/local-ai-app-with-built-in-rag) — AnythingLLM보다 더 간단한 것을 찾는 독자를 위해.',
           '[RAG 설명: 실제 데이터로 AI 응답 기반 세우기 (2026)](/ko/prompt-engineering/rag-explained) — RAG가 무엇인지, 왜 각 구성 요소가 중요한지에 대한 개념적 권위.',
           '[년 로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — 소프트웨어만이 아닌 노트북을 선택하는 경우를 위한 하드웨어 크기 조정 참조.',
           '[Power Local LLM 허브](/ko/power-local-llm) — 클러스터의 전체 가이드 라이브러리.',
@@ -3633,7 +3633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI: o melhor RAG local](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — para leitores que querem avaliar alternativas antes de se comprometer com o AnythingLLM.',
           '[Melhores modelos de embedding para RAG local em 2026](/pt/power-local-llm/best-embedding-models-local-rag) — para leitores que querem melhor recuperação que o nomic-embed-text.',
-          '[Apps de IA local com RAG integrado: converse com seus arquivos (sem configuração)](/pt/power-local-llm/local-ai-app-with-built-in-rag) — para leitores que buscam algo ainda mais simples que o AnythingLLM.',
+          '[Melhores apps de IA local com RAG integrado: 3 opções para conversar com seus arquivos](/pt/power-local-llm/local-ai-app-with-built-in-rag) — para leitores que buscam algo ainda mais simples que o AnythingLLM.',
           '[RAG explicado: como fundamentar as respostas de IA em dados reais (2026)](/pt/prompt-engineering/rag-explained) — autoridade conceitual sobre o que é RAG e por que cada componente importa.',
           '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — referência de dimensionamento de hardware se você está escolhendo o notebook, não só o software.',
           '[Hub Power Local LLM](/pt/power-local-llm) — biblioteca completa de guias do cluster.',
@@ -4092,7 +4092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI: أفضل RAG محلي](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — للقرّاء الذين يريدون تقييم البدائل قبل الالتزام بـ AnythingLLM.',
           '[أفضل نماذج التضمين لـ RAG المحلي في 2026](/ar/power-local-llm/best-embedding-models-local-rag) — للقرّاء الذين يريدون استرجاعًا أفضل من nomic-embed-text.',
-          '[تطبيقات ذكاء اصطناعي محلية بـ RAG مدمج: حاوِر ملفاتك (دون إعداد)](/ar/power-local-llm/local-ai-app-with-built-in-rag) — للقرّاء الباحثين عن شيء أبسط من AnythingLLM.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بلا Python)](/ar/power-local-llm/local-ai-app-with-built-in-rag) — للقرّاء الباحثين عن شيء أبسط من AnythingLLM.',
           '[شرح RAG: كيف تؤسّس إجابات الذكاء الاصطناعي على بيانات حقيقية (2026)](/ar/prompt-engineering/rag-explained) — مرجع مفاهيمي حول ما هو RAG ولماذا يهم كل مكوّن.',
           '[دليل الأجهزة لنماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) — مرجع تحديد حجم الأجهزة إذا كنت تختار الحاسوب المحمول، لا البرمجيات فقط.',
           '[مركز Power Local LLM](/ar/power-local-llm) — المكتبة الكاملة لأدلة المجموعة.',

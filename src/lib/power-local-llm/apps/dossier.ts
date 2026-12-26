@@ -11,7 +11,7 @@ export const app: ToolRecord = {
   categories: ['writing-email'],
   interfaces: ['desktop', 'web'],
   locality: 'hybrid',
-  platforms: ['mac', 'win', 'linux', 'selfhosted'],
+  platforms: ['win', 'linux', 'selfhosted'], // desktop app is Windows and Linux only (dossier.aien.me: "there's no version for macOS yet", read 2026-12-26); Mac users run it with Docker, covered by selfhosted
   worksWith: ['Ollama', 'LM Studio'],
   engine: 'external',
   license: 'AGPL-3.0',

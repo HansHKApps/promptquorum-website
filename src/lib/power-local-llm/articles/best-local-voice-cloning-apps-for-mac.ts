@@ -568,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: Free Studio With Several Engines, Also for a PC`,
         content: [
-          `**Voicebox is a free voice studio that clones a voice from a short sample with several speech engines and runs on Mac, Windows and Linux.** Its [README](https://github.com/jamiepine/voicebox) lists a DMG for Apple silicon that uses MLX on the Mac’s GPU, and a global-hotkey dictation mode whose auto-paste is verified on macOS.`,
+          `**Voicebox is a free voice studio that clones a voice from a short sample with several speech engines and runs on Mac, Windows and Linux.** Its [README](https://github.com/jamiepine/voicebox) lists a DMG for Apple silicon that uses MLX on the Mac’s GPU, and a global-hotkey dictation mode with auto-paste that uses the macOS accessibility permission.`,
           `${factsLine('voicebox', 'en', LABELS.en)}`,
           `Skip it if you have an Intel Mac: the README says version 0.7 is the last release with an Intel macOS build, and that the optional OmniVoice engine is non-commercial and not available on Intel Macs. It also says the source is MIT while the desktop binaries are GPL-3.0.`,
         ],
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio is a free, MIT-licensed voice conversion tool that turns recorded audio into another voice and lets you train your own voice model from a dataset.** [Its website](https://applio.org) lists Windows, macOS and Linux, a standalone desktop app or a web interface, and a realtime workspace for changing your voice as you speak.`,
           `${factsLine('applio', 'en', LABELS.en)}`,
-          `Skip it if you only want to type text and hear it in a voice cloned from a short clip, because Applio converts audio. Its [README](https://github.com/IAHispano/Applio) does not state Mac chips or macOS versions, and says users must respect copyright, intellectual property and privacy rights.`,
+          `Skip it if you only want to type text and hear it in a voice cloned from a short clip, because Applio converts audio. Its [README](https://github.com/IAHispano/Applio) does not state Mac chips or macOS versions, and says users must respect copyright, intellectual property and privacy rights. The README also points to a [Terms of Use file](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) that you should read before commercial use.`,
         ],
       },
       pick_ebook2audiobook: {
@@ -848,7 +848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: Kostenloses Studio mit mehreren Engines, auch für einen PC`,
         content: [
-          `**Voicebox ist ein kostenloses Stimmstudio, das mit mehreren Sprach-Engines eine Stimme aus einer kurzen Probe klont und auf Mac, Windows und Linux läuft.** Die [README](https://github.com/jamiepine/voicebox) nennt ein DMG für Apple Silicon, das MLX auf der GPU des Macs nutzt, und einen Diktiermodus mit globalem Tastenkürzel, dessen automatisches Einfügen unter macOS geprüft ist.`,
+          `**Voicebox ist ein kostenloses Stimmstudio, das mit mehreren Sprach-Engines eine Stimme aus einer kurzen Probe klont und auf Mac, Windows und Linux läuft.** Die [README](https://github.com/jamiepine/voicebox) nennt ein DMG für Apple Silicon, das MLX auf der GPU des Macs nutzt, und einen Diktiermodus mit globalem Tastenkürzel und automatischem Einfügen per Bedienungshilfen-Berechtigung von macOS.`,
           `${factsLine('voicebox', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie einen Intel-Mac haben: Laut README ist Version 0.7 die letzte Version mit einem Intel-macOS-Build, und die optionale Engine OmniVoice ist nicht kommerziell und auf Intel-Macs nicht verfügbar. Die README sagt außerdem, dass der Quellcode unter MIT steht, die Desktop-Programme jedoch unter GPL-3.0.`,
         ],
@@ -886,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio ist ein kostenloses Stimmumwandlungs-Werkzeug unter MIT-Lizenz, das aufgenommenes Audio in eine andere Stimme verwandelt und mit dem Sie aus einem Datensatz ein eigenes Stimmmodell trainieren können.** Die [Website](https://applio.org) nennt Windows, macOS und Linux, eine eigenständige Desktop-App oder eine Weboberfläche und einen Echtzeit-Arbeitsbereich, mit dem Sie Ihre Stimme beim Sprechen verändern.`,
           `${factsLine('applio', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die [README](https://github.com/IAHispano/Applio) nennt weder Mac-Chips noch macOS-Versionen und sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen.`,
+          `Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die [README](https://github.com/IAHispano/Applio) nennt weder Mac-Chips noch macOS-Versionen und sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen. Die README verweist außerdem auf eine [Datei mit Nutzungsbedingungen](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use), die Sie vor einer kommerziellen Nutzung lesen sollten.`,
         ],
       },
       pick_ebook2audiobook: {
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: Studio gratuit à plusieurs moteurs, aussi pour PC`,
         content: [
-          `**Voicebox est un studio vocal gratuit qui clone une voix à partir d’un court échantillon avec plusieurs moteurs vocaux et fonctionne sur Mac, Windows et Linux.** Son [README](https://github.com/jamiepine/voicebox) annonce un DMG pour Apple silicon qui utilise MLX sur le GPU du Mac, et une dictée par raccourci global dont le collage automatique est vérifié sous macOS.`,
+          `**Voicebox est un studio vocal gratuit qui clone une voix à partir d’un court échantillon avec plusieurs moteurs vocaux et fonctionne sur Mac, Windows et Linux.** Son [README](https://github.com/jamiepine/voicebox) annonce un DMG pour Apple silicon qui utilise MLX sur le GPU du Mac, et une dictée par raccourci global dont le collage automatique passe par l’autorisation d’accessibilité de macOS.`,
           `${factsLine('voicebox', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous avez un Mac Intel : le README indique que la version 0.7 est la dernière avec une version macOS pour Intel, et que le moteur optionnel OmniVoice est non commercial et indisponible sur Mac Intel. Il précise aussi que le code source est sous MIT, tandis que les binaires de bureau sont sous GPL-3.0.`,
         ],
@@ -1166,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio est un outil gratuit de conversion de voix sous licence MIT qui transforme un audio enregistré en une autre voix et permet d’entraîner votre propre modèle vocal à partir d’un jeu de données.** [Son site](https://applio.org) annonce Windows, macOS et Linux, une application de bureau autonome ou une interface web, et un espace temps réel pour modifier votre voix pendant que vous parlez.`,
           `${factsLine('applio', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez seulement saisir du texte et l’entendre dans une voix clonée à partir d’un court extrait, car Applio convertit de l’audio. Son [README](https://github.com/IAHispano/Applio) n’indique ni puces Mac ni versions de macOS, et précise que les utilisateurs doivent respecter le droit d’auteur, la propriété intellectuelle et la vie privée.`,
+          `Passez votre chemin si vous voulez seulement saisir du texte et l’entendre dans une voix clonée à partir d’un court extrait, car Applio convertit de l’audio. Son [README](https://github.com/IAHispano/Applio) n’indique ni puces Mac ni versions de macOS, et précise que les utilisateurs doivent respecter le droit d’auteur, la propriété intellectuelle et la vie privée. Le README renvoie aussi à un [fichier de conditions d’utilisation](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) à lire avant tout usage commercial.`,
         ],
       },
       pick_ebook2audiobook: {
@@ -1408,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: PCでも使える、複数エンジンの無料スタジオ`,
         content: [
-          `**Voiceboxは、複数の音声エンジンで短いサンプルから声をクローンする無料のボイススタジオで、Mac、Windows、Linuxで動きます。** [README](https://github.com/jamiepine/voicebox)には、MacのGPUでMLXを使うApple silicon向けDMGと、グローバルホットキーによる音声入力モード（自動貼り付けはmacOSで検証済み）が書かれています。`,
+          `**Voiceboxは、複数の音声エンジンで短いサンプルから声をクローンする無料のボイススタジオで、Mac、Windows、Linuxで動きます。** [README](https://github.com/jamiepine/voicebox)には、MacのGPUでMLXを使うApple silicon向けDMGと、グローバルホットキーによる音声入力モード（自動貼り付けにはmacOSのアクセシビリティの許可を使います）が書かれています。`,
           `${factsLine('voicebox', 'ja', LABELS.ja)}`,
           `Intel Macの人は見送ってください。READMEによると、バージョン0.7がIntel向けmacOSビルドの最後のリリースで、オプションのOmniVoiceエンジンは非商用でIntel Macでは使えません。ソースコードはMIT、デスクトップのバイナリはGPL-3.0だとも書かれています。`,
         ],
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applioは、録音した音声を別の声に変換し、データセットから自分の音声モデルを学習させることもできる、MITライセンスの無料の音声変換ツールです。** [公式サイト](https://applio.org)には、Windows、macOS、Linux、単体のデスクトップアプリまたはWebインターフェース、話しながら声を変えるリアルタイムの作業スペースが書かれています。`,
           `${factsLine('applio', 'ja', LABELS.ja)}`,
-          `テキストを入力して、短いクリップからクローンした声で聞きたいだけの人は見送ってください。Applioは音声を変換するツールです。[README](https://github.com/IAHispano/Applio)にはMacのチップやmacOSのバージョンは書かれておらず、利用者は著作権、知的財産、プライバシーの権利を尊重しなければならないとあります。`,
+          `テキストを入力して、短いクリップからクローンした声で聞きたいだけの人は見送ってください。Applioは音声を変換するツールです。[README](https://github.com/IAHispano/Applio)にはMacのチップやmacOSのバージョンは書かれておらず、利用者は著作権、知的財産、プライバシーの権利を尊重しなければならないとあります。READMEは[利用規約（Terms of Use）のファイル](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)も案内しているので、商用利用の前に読んでください。`,
         ],
       },
       pick_ebook2audiobook: {
@@ -1688,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: 多引擎免费工作室，PC 上也能用`,
         content: [
-          `**Voicebox 是一款免费声音工作室，可用多种语音引擎从一小段样本克隆声音，在 Mac、Windows 和 Linux 上运行。** 其 [README](https://github.com/jamiepine/voicebox) 列出了在 Mac GPU 上使用 MLX 的 Apple silicon 版 DMG，以及带全局快捷键的听写模式，其自动粘贴已在 macOS 上验证。`,
+          `**Voicebox 是一款免费声音工作室，可用多种语音引擎从一小段样本克隆声音，在 Mac、Windows 和 Linux 上运行。** 其 [README](https://github.com/jamiepine/voicebox) 列出了在 Mac GPU 上使用 MLX 的 Apple silicon 版 DMG，以及带全局快捷键的听写模式，其自动粘贴使用 macOS 的辅助功能权限。`,
           `${factsLine('voicebox', 'zh', LABELS.zh)}`,
           `如果你用 Intel Mac 就别选它：README 说 0.7 是最后一个带 Intel macOS 版本的发布，可选的 OmniVoice 引擎为非商用，且不支持 Intel Mac。README 还说源代码为 MIT，而桌面端二进制文件为 GPL-3.0。`,
         ],
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio 是一款免费的 MIT 许可证声音转换工具，能把已录制的音频转换成另一种声音，也可以用数据集训练你自己的声音模型。** [它的网站](https://applio.org)列出了 Windows、macOS 和 Linux，独立桌面应用或网页界面，以及一边说话一边改变声音的实时工作区。`,
           `${factsLine('applio', 'zh', LABELS.zh)}`,
-          `如果你只想输入文本并用一小段音频克隆出的声音听到它，就别选它，因为 Applio 转换的是音频。其 [README](https://github.com/IAHispano/Applio) 没有写明 Mac 芯片或 macOS 版本，并说用户必须尊重版权、知识产权和隐私权。`,
+          `如果你只想输入文本并用一小段音频克隆出的声音听到它，就别选它，因为 Applio 转换的是音频。其 [README](https://github.com/IAHispano/Applio) 没有写明 Mac 芯片或 macOS 版本，并说用户必须尊重版权、知识产权和隐私权。README 还指向一份[使用条款（Terms of Use）文件](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)，商业使用前应先阅读。`,
         ],
       },
       pick_ebook2audiobook: {
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: Estudio gratuito con varios motores, también para PC`,
         content: [
-          `**Voicebox es un estudio de voz gratuito que clona una voz a partir de una muestra corta con varios motores de voz y funciona en Mac, Windows y Linux.** Su [README](https://github.com/jamiepine/voicebox) indica un DMG para Apple silicon que usa MLX en la GPU del Mac, y un modo de dictado con atajo global cuyo pegado automático está verificado en macOS.`,
+          `**Voicebox es un estudio de voz gratuito que clona una voz a partir de una muestra corta con varios motores de voz y funciona en Mac, Windows y Linux.** Su [README](https://github.com/jamiepine/voicebox) indica un DMG para Apple silicon que usa MLX en la GPU del Mac, y un modo de dictado con atajo global cuyo pegado automático usa el permiso de accesibilidad de macOS.`,
           `${factsLine('voicebox', 'es', LABELS.es)}`,
           `Descártala si tienes un Mac Intel: el README dice que la versión 0.7 es la última con una compilación de macOS para Intel, y que el motor opcional OmniVoice es no comercial y no está disponible en Mac Intel. También dice que el código fuente es MIT, mientras que los binarios de escritorio son GPL-3.0.`,
         ],
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio es una herramienta gratuita de conversión de voz con licencia MIT que convierte audio grabado en otra voz y te permite entrenar tu propio modelo de voz a partir de un conjunto de datos.** [Su sitio web](https://applio.org) indica Windows, macOS y Linux, una app de escritorio independiente o una interfaz web, y un espacio en tiempo real para cambiar tu voz mientras hablas.`,
           `${factsLine('applio', 'es', LABELS.es)}`,
-          `Descártala si solo quieres escribir texto y oírlo en una voz clonada a partir de un clip corto, porque Applio convierte audio. Su [README](https://github.com/IAHispano/Applio) no indica chips de Mac ni versiones de macOS, y dice que los usuarios deben respetar los derechos de autor, la propiedad intelectual y la privacidad.`,
+          `Descártala si solo quieres escribir texto y oírlo en una voz clonada a partir de un clip corto, porque Applio convierte audio. Su [README](https://github.com/IAHispano/Applio) no indica chips de Mac ni versiones de macOS, y dice que los usuarios deben respetar los derechos de autor, la propiedad intelectual y la privacidad. El README también remite a un [archivo de términos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) que conviene leer antes de un uso comercial.`,
         ],
       },
       pick_ebook2audiobook: {
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: Estúdio gratuito com vários mecanismos, também para PC`,
         content: [
-          `**O Voicebox é um estúdio de voz gratuito que clona uma voz a partir de uma amostra curta com vários mecanismos de fala e roda em Mac, Windows e Linux.** O [README](https://github.com/jamiepine/voicebox) informa um DMG para Apple silicon que usa MLX na GPU do Mac e um modo de ditado com atalho global cujo colar automático é verificado no macOS.`,
+          `**O Voicebox é um estúdio de voz gratuito que clona uma voz a partir de uma amostra curta com vários mecanismos de fala e roda em Mac, Windows e Linux.** O [README](https://github.com/jamiepine/voicebox) informa um DMG para Apple silicon que usa MLX na GPU do Mac e um modo de ditado com atalho global cujo colar automático usa a permissão de acessibilidade do macOS.`,
           `${factsLine('voicebox', 'pt', LABELS.pt)}`,
           `Pule se você tem um Mac Intel: o README diz que a versão 0.7 é a última com uma versão de macOS para Intel e que o mecanismo opcional OmniVoice é não comercial e não está disponível em Macs Intel. Ele também diz que o código-fonte é MIT, enquanto os binários de desktop são GPL-3.0.`,
         ],
@@ -2286,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Applio é uma ferramenta gratuita de conversão de voz com licença MIT que transforma áudio gravado em outra voz e permite treinar o seu próprio modelo de voz a partir de um conjunto de dados.** [O site](https://applio.org) informa Windows, macOS e Linux, um app de desktop independente ou uma interface web e um espaço em tempo real para mudar a sua voz enquanto você fala.`,
           `${factsLine('applio', 'pt', LABELS.pt)}`,
-          `Pule se você só quer digitar um texto e ouvi-lo em uma voz clonada de um clipe curto, porque o Applio converte áudio. O [README](https://github.com/IAHispano/Applio) não informa chips de Mac nem versões do macOS e diz que os usuários devem respeitar direitos autorais, propriedade intelectual e privacidade.`,
+          `Pule se você só quer digitar um texto e ouvi-lo em uma voz clonada de um clipe curto, porque o Applio converte áudio. O [README](https://github.com/IAHispano/Applio) não informa chips de Mac nem versões do macOS e diz que os usuários devem respeitar direitos autorais, propriedade intelectual e privacidade. O README também aponta para um [arquivo de termos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) que você deve ler antes de um uso comercial.`,
         ],
       },
       pick_ebook2audiobook: {
@@ -2528,7 +2528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: استوديو مجاني بعدة محركات ويعمل أيضًا على الحاسوب الشخصي`,
         content: [
-          `**Voicebox استوديو صوتي مجاني يستنسخ صوتًا من عينة قصيرة بعدة محركات كلام، ويعمل على Mac وWindows وLinux.** يذكر [README](https://github.com/jamiepine/voicebox) ملف DMG لـ Apple silicon يستخدم MLX على وحدة معالجة الرسوميات في Mac، ووضع إملاء باختصار عام يُتحقَّق من لصقه التلقائي على macOS.`,
+          `**Voicebox استوديو صوتي مجاني يستنسخ صوتًا من عينة قصيرة بعدة محركات كلام، ويعمل على Mac وWindows وLinux.** يذكر [README](https://github.com/jamiepine/voicebox) ملف DMG لـ Apple silicon يستخدم MLX على وحدة معالجة الرسوميات في Mac، ووضع إملاء باختصار عام يستخدم لصقه التلقائي إذن تسهيلات الاستخدام في macOS.`,
           `${factsLine('voicebox', 'ar', LABELS.ar)}`,
           `تجاوزه إن كان لديك جهاز Mac بمعالج Intel: يذكر README أن الإصدار 0.7 هو آخر إصدار يضم نسخة macOS لـ Intel، وأن محرك OmniVoice الاختياري غير تجاري وغير متاح على أجهزة Mac بمعالج Intel. ويقول أيضًا إن الشيفرة المصدرية بترخيص MIT بينما الملفات التنفيذية لسطح المكتب بترخيص GPL-3.0.`,
         ],
@@ -2566,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio أداة مجانية لتحويل الصوت بترخيص MIT تحوّل الصوت المسجل إلى صوت آخر وتتيح لك تدريب نموذج صوت خاص بك من مجموعة بيانات.** يذكر [موقعه](https://applio.org) أنظمة Windows وmacOS وLinux، وتطبيق سطح مكتب مستقلًا أو واجهة ويب، ومساحة عمل فورية لتغيير صوتك أثناء حديثك.`,
           `${factsLine('applio', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت فقط كتابة نص وسماعه بصوت مستنسخ من مقطع قصير، فـ Applio يحوّل الصوت. ولا يذكر [README](https://github.com/IAHispano/Applio) شرائح Mac ولا إصدارات macOS، ويقول إن على المستخدمين احترام حقوق النشر والملكية الفكرية وحقوق الخصوصية.`,
+          `تجاوزه إن أردت فقط كتابة نص وسماعه بصوت مستنسخ من مقطع قصير، فـ Applio يحوّل الصوت. ولا يذكر [README](https://github.com/IAHispano/Applio) شرائح Mac ولا إصدارات macOS، ويقول إن على المستخدمين احترام حقوق النشر والملكية الفكرية وحقوق الخصوصية. ويشير README أيضًا إلى [ملف شروط الاستخدام](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) الذي ينبغي قراءته قبل الاستخدام التجاري.`,
         ],
       },
       pick_ebook2audiobook: {
@@ -2808,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-voicebox',
         title: `${toolOf('voicebox').name}: 여러 엔진을 갖춘, PC에서도 쓰는 무료 스튜디오`,
         content: [
-          `**Voicebox는 여러 음성 엔진으로 짧은 샘플에서 목소리를 복제하는 무료 음성 스튜디오로, Mac, Windows, Linux에서 실행됩니다.** [README](https://github.com/jamiepine/voicebox)에는 Mac의 GPU에서 MLX를 쓰는 Apple silicon용 DMG와, 전역 단축키 받아쓰기 모드(자동 붙여넣기는 macOS에서 검증됨)가 적혀 있습니다.`,
+          `**Voicebox는 여러 음성 엔진으로 짧은 샘플에서 목소리를 복제하는 무료 음성 스튜디오로, Mac, Windows, Linux에서 실행됩니다.** [README](https://github.com/jamiepine/voicebox)에는 Mac의 GPU에서 MLX를 쓰는 Apple silicon용 DMG와, 전역 단축키 받아쓰기 모드(자동 붙여넣기는 macOS의 손쉬운 사용 권한을 사용함)가 적혀 있습니다.`,
           `${factsLine('voicebox', 'ko', LABELS.ko)}`,
           `Intel Mac이라면 건너뛰십시오. README에 따르면 버전 0.7이 Intel용 macOS 빌드가 있는 마지막 릴리스이며, 선택 사항인 OmniVoice 엔진은 비상업용이고 Intel Mac에서는 쓸 수 없습니다. 소스 코드는 MIT, 데스크톱 바이너리는 GPL-3.0이라고도 합니다.`,
         ],
@@ -2846,7 +2846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio는 녹음된 오디오를 다른 목소리로 변환하고, 데이터셋으로 나만의 음성 모델을 학습시킬 수도 있는 MIT 라이선스의 무료 음성 변환 도구입니다.** [웹사이트](https://applio.org)에는 Windows, macOS, Linux, 독립형 데스크톱 앱 또는 웹 인터페이스, 말하는 동안 목소리를 바꾸는 실시간 작업 공간이 적혀 있습니다.`,
           `${factsLine('applio', 'ko', LABELS.ko)}`,
-          `텍스트를 입력해 짧은 클립에서 복제한 목소리로 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 오디오를 변환하는 도구입니다. [README](https://github.com/IAHispano/Applio)에는 Mac 칩이나 macOS 버전이 적혀 있지 않으며, 사용자는 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 밝힙니다.`,
+          `텍스트를 입력해 짧은 클립에서 복제한 목소리로 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 오디오를 변환하는 도구입니다. [README](https://github.com/IAHispano/Applio)에는 Mac 칩이나 macOS 버전이 적혀 있지 않으며, 사용자는 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 밝힙니다. README는 [이용 약관(Terms of Use) 파일](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)도 안내하므로 상업적으로 사용하기 전에 읽어야 합니다.`,
         ],
       },
       pick_ebook2audiobook: {

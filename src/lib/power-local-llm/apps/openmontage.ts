@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   // Comparison attributes: verified against the project's README on 2026-10-17; a missing key = not stated there, never false.
   compare: { videoGeneration: true },
   lastVerifiedDate: '2026-12-13',
-  lastUpstreamUpdate: '2026-12-11', // GitHub API: last push 2026-12-11 (no releases published), read 2026-12-13
+  lastUpstreamUpdate: '2026-12-24', // GitHub main: last commit 2026-12-24 (fix(schema) / fix(explainer)); no releases published; read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/OpenMontageInc/OpenMontage',
 }

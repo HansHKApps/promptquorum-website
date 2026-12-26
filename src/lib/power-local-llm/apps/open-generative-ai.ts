@@ -65,6 +65,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for creators who want one open-source studio over many hosted image and video models, with a one-click desktop installer and optional local engines; limited by dependence on the paid Muapi API for most models, an unsigned installer, a hardware floor that depends on the local engine, and no PromptQuorum testing of output quality, speed or content-filter claims.',
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-10', // merged code change (PR #443, GitHub API, 2026-12-12); latest release v2.1.0 published 2026-12-01
+  lastUpstreamUpdate: '2026-12-23', // GitHub main: last code change 2026-12-23 (fix(studio): label models by maker in the model picker); README-only commit 2026-12-25 not counted; latest release v2.1.0 published 2026-12-01; read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/Anil-matcha/Open-Generative-AI/commits/main',
 }

@@ -11,7 +11,7 @@ export const app: ToolRecord = {
   categories: ['workflow-node-builders', 'rag-frameworks', 'agent-frameworks'],
   interfaces: ['web'],
   locality: 'hybrid',
-  platforms: ['web', 'linux'],
+  platforms: ['web', 'linux', 'mac', 'win'], // self-hosted via Docker Compose: the guide names Docker Desktop for Mac, Docker Desktop for Windows with WSL 2 and Docker Engine on Linux (docs.dify.ai/en/self-host/quick-start/docker-compose, read 2026-12-26)
   worksWith: ['Ollama', 'LM Studio', 'llama.cpp', 'OpenAI API'],
   engine: 'external',
   license: 'Modified Apache 2.0',

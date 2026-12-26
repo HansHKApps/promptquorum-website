@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex is an Apache-2.0 Python framework for incremental indexing: it reprocesses only the inputs that changed, so an index of your documents stays current.** [The install page](https://cocoindex.io/docs/getting_started/installation) lists Python 3.11 to 3.13 and macOS 11.0 or newer on arm64 or 10.12 or newer on x86_64, and the [README](https://github.com/cocoindex-io/cocoindex) shows a retrieval pipeline over PDFs with a vector index.`,
           `${factsLine('cocoindex', 'en', LABELS.en)}`,
-          `Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s embedding example uses sentence-transformers rather than a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.`,
+          `Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s example list includes a PDF-to-RAG-index pipeline and a code-embedding example that uses sentence-transformers, not a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.`,
         ],
       },
       pick_vespa: {
@@ -873,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex ist ein Apache-2.0-lizenziertes Python-Framework für inkrementelles Indexieren: Es verarbeitet nur die geänderten Eingaben neu, sodass ein Index Ihrer Dokumente aktuell bleibt.** Die [Installationsseite](https://cocoindex.io/docs/getting_started/installation) nennt Python 3.11 bis 3.13 und macOS 11.0 oder neuer auf arm64 beziehungsweise 10.12 oder neuer auf x86_64, und die [README](https://github.com/cocoindex-io/cocoindex) zeigt eine Retrieval-Pipeline über PDFs mit einem Vektorindex.`,
           `${factsLine('cocoindex', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein fertiges Frage-Antwort-Werkzeug wollen: Es bereitet den Index vor und hält ihn aktuell, und das Embedding-Beispiel der README nutzt sentence-transformers statt eines mitgelieferten Chat-Modells. Die [Startseite](https://cocoindex.io) erwähnt neben dem quelloffenen Framework auch ein kostenpflichtiges Plus-Angebot, und das Verzeichnis führt es als Freemium.`,
+          `Verzichten Sie darauf, wenn Sie ein fertiges Frage-Antwort-Werkzeug wollen: Es bereitet den Index vor und hält ihn aktuell, und die Beispielliste der README enthält eine Pipeline von PDFs zu einem RAG-Index sowie ein Code-Embedding-Beispiel, das sentence-transformers nutzt statt eines mitgelieferten Chat-Modells. Die [Startseite](https://cocoindex.io) erwähnt neben dem quelloffenen Framework auch ein kostenpflichtiges Plus-Angebot, und das Verzeichnis führt es als Freemium.`,
         ],
       },
       pick_vespa: {
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex est un framework Python sous licence Apache-2.0 pour l’indexation incrémentale : il ne retraite que les entrées modifiées, si bien qu’un index de vos documents reste à jour.** [La page d’installation](https://cocoindex.io/docs/getting_started/installation) indique Python 3.11 à 3.13 et macOS 11.0 ou plus récent sur arm64, ou 10.12 ou plus récent sur x86_64, et le [README](https://github.com/cocoindex-io/cocoindex) montre un pipeline de recherche sur des PDF avec un index vectoriel.`,
           `${factsLine('cocoindex', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un outil de questions-réponses prêt à l’emploi : il prépare et met à jour l’index, et l’exemple d’embeddings du README utilise sentence-transformers plutôt qu’un modèle de chat fourni. [La page d’accueil](https://cocoindex.io) mentionne aussi une offre Plus payante à côté du framework open source, et le répertoire le classe en freemium.`,
+          `Passez votre chemin si vous voulez un outil de questions-réponses prêt à l’emploi : il prépare et met à jour l’index, et la liste d’exemples du README comprend un pipeline de PDF vers un index RAG et un exemple d’embeddings de code qui utilise sentence-transformers plutôt qu’un modèle de chat fourni. [La page d’accueil](https://cocoindex.io) mentionne aussi une offre Plus payante à côté du framework open source, et le répertoire le classe en freemium.`,
         ],
       },
       pick_vespa: {
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndexは、増分インデックス作成のためのApache-2.0ライセンスのPythonフレームワークで、変わった入力だけを再処理するため、ドキュメントのインデックスを最新に保てます。**[インストールのページ](https://cocoindex.io/docs/getting_started/installation)はPython 3.11〜3.13、arm64ではmacOS 11.0以降、x86_64ではmacOS 10.12以降を挙げ、[README](https://github.com/cocoindex-io/cocoindex)にはPDFを対象にしたベクトルインデックス付きの検索パイプラインの例があります。`,
           `${factsLine('cocoindex', 'ja', LABELS.ja)}`,
-          `完成済みの質問応答ツールが欲しいなら見送ってください。これはインデックスを用意して更新するもので、READMEの埋め込みの例はチャットモデルではなくsentence-transformersを使っています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークとは別に有料のPlusの提供もあると書かれており、ディレクトリではフリーミアムに分類しています。`,
+          `完成済みの質問応答ツールが欲しいなら見送ってください。これはインデックスを用意して更新するもので、READMEの例の一覧にはPDFからRAG用インデックスを作るパイプラインと、チャットモデルではなくsentence-transformersを使うコード埋め込みの例が含まれています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークとは別に有料のPlusの提供もあると書かれており、ディレクトリではフリーミアムに分類しています。`,
         ],
       },
       pick_vespa: {
@@ -1698,7 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex 是 Apache-2.0 许可的 Python 框架，用于增量索引：它只重新处理发生变化的输入，因此你文档的索引能保持最新。**[安装页面](https://cocoindex.io/docs/getting_started/installation)列出 Python 3.11 到 3.13，以及 arm64 上 macOS 11.0 或更新版本、x86_64 上 macOS 10.12 或更新版本；[README](https://github.com/cocoindex-io/cocoindex) 展示了对 PDF 建立向量索引的检索流水线。`,
           `${factsLine('cocoindex', 'zh', LABELS.zh)}`,
-          `如果你想要现成的问答工具，请跳过：它负责准备并更新索引，README 里的嵌入示例用的是 sentence-transformers，而不是自带的聊天模型。[主页](https://cocoindex.io)还提到在开源框架之外有付费的 Plus 服务，目录将其归为 freemium。`,
+          `如果你想要现成的问答工具，请跳过：它负责准备并更新索引，README 的示例列表包含一个从 PDF 生成 RAG 索引的流程和一个代码嵌入示例，后者使用的是 sentence-transformers，而不是自带的聊天模型。[主页](https://cocoindex.io)还提到在开源框架之外有付费的 Plus 服务，目录将其归为 freemium。`,
         ],
       },
       pick_vespa: {
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex es un framework de Python con licencia Apache-2.0 para indexación incremental: solo reprocesa las entradas que cambiaron, de modo que un índice de tus documentos se mantiene al día.** [La página de instalación](https://cocoindex.io/docs/getting_started/installation) indica Python 3.11 a 3.13 y macOS 11.0 o superior en arm64, o 10.12 o superior en x86_64, y el [README](https://github.com/cocoindex-io/cocoindex) muestra un pipeline de recuperación sobre PDF con un índice vectorial.`,
           `${factsLine('cocoindex', 'es', LABELS.es)}`,
-          `Descártalo si quieres una herramienta de preguntas y respuestas terminada: prepara y actualiza el índice, y el ejemplo de embeddings del README usa sentence-transformers en lugar de un modelo de chat incluido. [La página principal](https://cocoindex.io) también menciona una oferta Plus de pago junto al framework de código abierto, y el directorio lo clasifica como freemium.`,
+          `Descártalo si quieres una herramienta de preguntas y respuestas terminada: prepara y actualiza el índice, y la lista de ejemplos del README incluye un pipeline de PDF a un índice RAG y un ejemplo de embeddings de código que usa sentence-transformers en lugar de un modelo de chat incluido. [La página principal](https://cocoindex.io) también menciona una oferta Plus de pago junto al framework de código abierto, y el directorio lo clasifica como freemium.`,
         ],
       },
       pick_vespa: {
@@ -2248,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O CocoIndex é um framework Python com licença Apache-2.0 para indexação incremental: ele reprocessa só as entradas que mudaram, e assim um índice dos seus documentos fica atualizado.** [A página de instalação](https://cocoindex.io/docs/getting_started/installation) indica Python 3.11 a 3.13 e macOS 11.0 ou mais recente em arm64, ou 10.12 ou mais recente em x86_64, e o [README](https://github.com/cocoindex-io/cocoindex) mostra um pipeline de recuperação sobre PDFs com um índice vetorial.`,
           `${factsLine('cocoindex', 'pt', LABELS.pt)}`,
-          `Descarte se você quer uma ferramenta pronta de perguntas e respostas: ele prepara e atualiza o índice, e o exemplo de embeddings do README usa sentence-transformers em vez de um modelo de chat embutido. [A página inicial](https://cocoindex.io) também menciona uma oferta Plus paga ao lado do framework de código aberto, e o diretório o classifica como freemium.`,
+          `Descarte se você quer uma ferramenta pronta de perguntas e respostas: ele prepara e atualiza o índice, e a lista de exemplos do README inclui um pipeline de PDF para um índice RAG e um exemplo de embeddings de código que usa sentence-transformers em vez de um modelo de chat embutido. [A página inicial](https://cocoindex.io) também menciona uma oferta Plus paga ao lado do framework de código aberto, e o diretório o classifica como freemium.`,
         ],
       },
       pick_vespa: {
@@ -2523,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex إطار Python برخصة Apache-2.0 للفهرسة التزايدية: يعيد معالجة المدخلات التي تغيّرت فقط، فيبقى فهرس مستنداتك محدّثًا.** تذكر [صفحة التثبيت](https://cocoindex.io/docs/getting_started/installation) الإصدارات من 3.11 إلى 3.13 من Python وmacOS 11.0 أو أحدث على arm64 أو 10.12 أو أحدث على x86_64، ويعرض [README](https://github.com/cocoindex-io/cocoindex) خط استرجاع على ملفات PDF مع فهرس متجهي.`,
           `${factsLine('cocoindex', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تريد أداة جاهزة للأسئلة والأجوبة: فهو يجهّز الفهرس ويحدّثه، ومثال التضمين في README يستخدم sentence-transformers لا نموذج دردشة مرفقًا. ويذكر [الموقع الرئيسي](https://cocoindex.io) أيضًا عرض Plus مدفوعًا إلى جانب الإطار المفتوح المصدر، ويصنّفه الدليل freemium.`,
+          `تجاوزه إذا كنت تريد أداة جاهزة للأسئلة والأجوبة: فهو يجهّز الفهرس ويحدّثه، وتضم قائمة الأمثلة في README مسارًا من ملفات PDF إلى فهرس RAG ومثالًا لتضمين الشيفرة يستخدم sentence-transformers لا نموذج دردشة مرفقًا. ويذكر [الموقع الرئيسي](https://cocoindex.io) أيضًا عرض Plus مدفوعًا إلى جانب الإطار المفتوح المصدر، ويصنّفه الدليل freemium.`,
         ],
       },
       pick_vespa: {
@@ -2798,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**CocoIndex는 증분 인덱싱을 위한 Apache-2.0 라이선스의 Python 프레임워크로, 바뀐 입력만 다시 처리하므로 내 문서의 인덱스가 최신 상태로 유지됩니다.** [설치 페이지](https://cocoindex.io/docs/getting_started/installation)는 Python 3.11부터 3.13까지, arm64에서는 macOS 11.0 이상, x86_64에서는 macOS 10.12 이상을 명시하며, [README](https://github.com/cocoindex-io/cocoindex)는 PDF를 대상으로 벡터 인덱스를 만드는 검색 파이프라인 예시를 보여 줍니다.`,
           `${factsLine('cocoindex', 'ko', LABELS.ko)}`,
-          `완성된 질의응답 도구를 원한다면 건너뛰십시오. 인덱스를 준비하고 갱신하는 도구이며, README의 임베딩 예시는 내장 채팅 모델이 아니라 sentence-transformers를 씁니다. [홈페이지](https://cocoindex.io)는 오픈소스 프레임워크와 별도로 유료 Plus 제공이 있다고 언급하며, 디렉터리는 이를 프리미엄(freemium)으로 분류합니다.`,
+          `완성된 질의응답 도구를 원한다면 건너뛰십시오. 인덱스를 준비하고 갱신하는 도구이며, README의 예시 목록에는 PDF에서 RAG 인덱스를 만드는 파이프라인과, 내장 채팅 모델이 아니라 sentence-transformers를 쓰는 코드 임베딩 예시가 있습니다. [홈페이지](https://cocoindex.io)는 오픈소스 프레임워크와 별도로 유료 Plus 제공이 있다고 언급하며, 디렉터리는 이를 프리미엄(freemium)으로 분류합니다.`,
         ],
       },
       pick_vespa: {

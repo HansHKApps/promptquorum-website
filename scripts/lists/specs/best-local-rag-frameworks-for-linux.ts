@@ -11,7 +11,7 @@ import { copy as ko } from './best-local-rag-frameworks-for-linux/ko'
 // Sub-list of best-local-rag-tools (cluster local-llms, URL /local-llms/best-local-rag-tools): "which RAG framework should I install on Linux?"
 // RAG frameworks = libraries, engines and servers you build on or run yourself. Ready-made apps belong to the local AI apps for Linux list.
 // Picks chosen for Linux: CPU architecture, Docker and hardware needs, install route (AUR, Flatpak, Snap, Nix, uv, Docker Compose, install script); each checked on the maker's own page on 2026-12-26.
-// RAGFlow's review is a held page (src/data/seo-holdout.json): this page only links to it.
+// RAGFlow's review is in the EDIT group of src/data/seo-holdout.json (not a hold page); this page only links to it.
 export const en: ListCopy = {
   title: 'Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On',
   seoTitle: 'Best Local RAG Frameworks for Linux: 8 Picks to Install',
@@ -77,7 +77,7 @@ export const en: ListCopy = {
       role: 'Docker-Based Document Answers Installed With One Command',
       bestFor: 'Docker server, cited answers',
       why: '**DocsGPT is an MIT-licensed, self-hosted tool for document answers with citations and agents.** Its [README](https://github.com/arc53/DocsGPT) gives a one-line install script for macOS and Linux that checks for Docker, adds a docsgpt command and starts it, then asks who should be able to reach it and which model to use; the README lists local models through Ollama, vLLM and other OpenAI-compatible servers.',
-      skip: 'Skip it if you do not want Docker, because [the maker’s homepage](https://www.docsgpt.cloud) says it requires Docker, and the README links to Docker’s engine install page. The homepage also lists paid cloud, managed and on-premises options next to the free self-hosted edition, and the directory lists DocsGPT as freemium.',
+      skip: 'Skip it if you do not want the Docker route: the one-command installer needs Docker (the [maker’s homepage](https://www.docsgpt.cloud) says “One command, Docker required”), while the [pip install page](https://docs.docsgpt.cloud/Deploying/Pip-Install) lists Python 3.12 or newer plus your own PostgreSQL and Redis instead. The homepage also lists paid cloud, managed and on-premises options next to the free self-hosted edition, and the directory lists DocsGPT as freemium.',
     },
     {
       slug: 'ragflow',
@@ -104,7 +104,7 @@ export const en: ListCopy = {
       slug: 'onyx',
       role: 'Team Search and RAG Assistant With an Install Script',
       bestFor: 'Team search over connected apps',
-      why: '**Onyx is a self-hosted knowledge layer for teams, and its Community Edition is available under the MIT licence.** The [README](https://github.com/onyx-dot-app/onyx) shows a one-line install script, lists Docker and Kubernetes deployments, offers a Standard mode and a lighter Lite mode that needs under 1 GB of memory, and says it supports self-hosted model providers such as Ollama, LiteLLM and vLLM.',
+      why: '**Onyx is a self-hosted knowledge layer for teams, and its Community Edition is available under the MIT licence.** The [README](https://github.com/onyx-dot-app/onyx) shows a one-line install script, lists Docker and Kubernetes deployments, offers a Standard mode and a lighter Lite mode that needs under 1 GB of memory but, according to the README, cannot index documents, and says it supports self-hosted model providers such as Ollama, LiteLLM and vLLM.',
       skip: 'Skip it if you want only open-source features: the README describes an Enterprise Edition with extra features next to the MIT-licensed Community Edition. It gives no memory figure for Standard mode and names no operating system, and the directory lists Onyx as freemium.',
     },
     {
@@ -112,7 +112,7 @@ export const en: ListCopy = {
       role: 'Keeps the Index Current as Your Files Change',
       bestFor: 'Indexes that follow changing files',
       why: '**CocoIndex is an Apache-2.0 Python framework for incremental indexing: it reprocesses only the inputs that changed, so an index of your documents stays current.** [The install page](https://cocoindex.io/docs/getting_started/installation) lists Python 3.11 to 3.13 and Linux on x86_64 or arm64 with glibc 2.28 or newer, and the [README](https://github.com/cocoindex-io/cocoindex) shows a retrieval pipeline over PDFs with a vector index.',
-      skip: 'Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s embedding example uses sentence-transformers rather than a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.',
+      skip: 'Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s example list includes a PDF-to-RAG-index pipeline and a code-embedding example that uses sentence-transformers, not a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.',
     },
   ],
   table: {
@@ -123,7 +123,7 @@ export const en: ListCopy = {
     title: 'Choose by CPU Architecture, Docker and Hardware Needs, Install Route and Where the Model Runs',
     items: [
       '**Check the CPU architecture first.** The [lilbee site](https://lilbee.sh) lists Linux builds for x86_64 only, and the [CocoIndex install page](https://cocoindex.io/docs/getting_started/installation) lists x86_64 and arm64 with glibc 2.28 or newer; for the server-style picks, check the maker’s image or package list for your architecture.',
-      '**Check Docker and hardware.** The [RAGFlow README](https://github.com/infiniflow/ragflow) lists Docker 24.0.0 and Compose v2.26.1 or newer with a recommended 4 CPU cores, 16 GB of RAM and 50 GB of free disk, the [Dify README](https://github.com/langgenius/dify) lists 2 CPU cores, 4 GiB of RAM and Compose v2.35.0 or newer, and DocsGPT requires Docker.',
+      '**Check Docker and hardware.** The [RAGFlow README](https://github.com/infiniflow/ragflow) lists Docker 24.0.0 and Compose v2.26.1 or newer with a recommended 4 CPU cores, 16 GB of RAM and 50 GB of free disk, the [Dify README](https://github.com/langgenius/dify) lists 2 CPU cores, 4 GiB of RAM and Compose v2.35.0 or newer, and DocsGPT’s one-command installer requires Docker, while its pip install lists Python 3.12 or newer with your own PostgreSQL and Redis.',
       '**Pick the install route you will actually keep up.** lilbee lists the AUR, Flatpak, Snap, Nix, Docker, Homebrew, a script and a binary, PrivateGPT installs with uv, MaxKB with one docker run command, Onyx with an install script, and CocoIndex with pip.',
       '**Decide where the model runs.** PrivateGPT needs a running OpenAI-compatible model server such as Ollama, DocsGPT and Onyx list Ollama, vLLM and other servers, RAGFlow and Dify have you add model providers, and the Runs column shows Local or Hybrid.',
       '**Plan for the extras a maker’s page names.** RAGFlow’s README sets vm.max_map_count for Elasticsearch, lilbee’s ROCm pack needs the NUMA library, and lilbee downloads a CUDA engine pack when it finds a usable NVIDIA driver.',
@@ -158,8 +158,8 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best local RAG framework for Linux?', a: 'It depends on whether you want a program, a library or a server. lilbee is the one-install pick for x86_64, PrivateGPT installs with uv on top of a model server such as Ollama, DocsGPT runs in Docker, RAGFlow, Dify, MaxKB and Onyx are self-hosted servers, and CocoIndex is the Python library to build on. The picks above give the reason for each.' },
       { q: 'Do these frameworks run on arm64 Linux?', a: 'The makers answer differently. lilbee lists Linux builds for x86_64 only, and CocoIndex lists x86_64 or arm64 with glibc 2.28 or newer. For the server-style picks, check the maker’s image or package list for your architecture before you plan on it.' },
-      { q: 'Do I need Docker on Linux for a RAG framework?', a: 'DocsGPT requires Docker, RAGFlow lists Docker 24.0.0 or newer and Compose v2.26.1 or newer, Dify lists a running Docker daemon and Compose v2.35.0 or newer, MaxKB installs with a docker run command, and Onyx lists Docker and Kubernetes deployments. lilbee, PrivateGPT and CocoIndex list installs without a container, and lilbee also offers Docker images.' },
-      { q: 'How much hardware do these servers need?', a: 'RAGFlow’s README recommends a starting configuration of 4 CPU cores, 16 GB of RAM and 50 GB of free disk, Dify’s README lists at least 2 CPU cores and 4 GiB of RAM, and Onyx’s README says its Lite mode needs under 1 GB of memory. Local models need resources on top of that, as RAGFlow’s README notes.' },
+      { q: 'Do I need Docker on Linux for a RAG framework?', a: 'DocsGPT’s one-command installer requires Docker, and a pip install is also documented (Python 3.12 or newer plus your own PostgreSQL and Redis). RAGFlow lists Docker 24.0.0 or newer and Compose v2.26.1 or newer, Dify lists a running Docker daemon and Compose v2.35.0 or newer, MaxKB installs with a docker run command, and Onyx lists Docker and Kubernetes deployments. lilbee, PrivateGPT and CocoIndex list installs without a container, and lilbee also offers Docker images.' },
+      { q: 'How much hardware do these servers need?', a: 'RAGFlow’s README recommends a starting configuration of 4 CPU cores, 16 GB of RAM and 50 GB of free disk, Dify’s README lists at least 2 CPU cores and 4 GiB of RAM, and Onyx’s README says its Lite mode needs under 1 GB of memory but does not index documents. Local models need resources on top of that, as RAGFlow’s README notes.' },
       { q: 'What is the difference between a RAG framework and a vector database?', a: 'A framework loads files, splits them, creates embeddings, retrieves passages and calls a model, while a vector database stores the embeddings and finds the closest ones. [LangChain’s RAG page](https://docs.langchain.com/oss/python/langchain/rag) describes a vector store as the part that persists document chunks and their embeddings. The [Best Local RAG Tools](/local-llms/best-local-rag-tools) guide compares vector databases.' },
       { q: 'Can these tools use local models on Linux?', a: 'Yes, in different ways. lilbee runs models itself with CUDA or ROCm builds, PrivateGPT and DocsGPT connect to a model server such as Ollama, Onyx lists Ollama, LiteLLM and vLLM, and RAGFlow and Dify have you add model providers. The Runs column shows Local or Hybrid, and a Hybrid tool can also call online models.' },
       { q: 'Which of these RAG frameworks are free?', a: 'lilbee, PrivateGPT and RAGFlow are listed as free, and DocsGPT, Dify, MaxKB, Onyx and CocoIndex as freemium; DocsGPT, Onyx and CocoIndex mention paid or enterprise options on their own pages. A hosted model provider can charge for its own API, so check which model you connect.' },
@@ -208,7 +208,7 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-rag-tools',
-  roundup: { cats: ['rag-frameworks'], plat: 'linux', include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane'] },
+  roundup: { cats: ['rag-frameworks'], plat: 'linux', include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane', 'surfsense'] },
   guideSlug: 'local-llm-knowledge-retrieval-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

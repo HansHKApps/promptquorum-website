@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'yovoice',
       role: 'Apache-2.0인 무료 음성·음악 스튜디오',
       bestFor: '모델 조건이 명시된 음성, 말하기, 음악',
-      why: '**YoVoice는 음성, 목소리 복제, 음악 생성을 위한 Apache-2.0 라이선스의 무료 데스크톱 스튜디오입니다.** [저장소](https://github.com/leemysw/yovoice)는 Apache-2.0이며, [개발자 사이트](https://yovoice.leemysw.com)는 Windows와 macOS용 데스크톱 버전을 안내하고 ACE-Step 1.5, YuE2, Stable Audio 3 같은 음악 모델을 명시합니다.',
+      why: '**YoVoice는 음성, 목소리 복제, 음악 생성을 위한 Apache-2.0 라이선스의 무료 데스크톱 스튜디오입니다.** [저장소](https://github.com/leemysw/yovoice)는 Apache-2.0이며, [개발자 사이트](https://yovoice.leemysw.com/ko/)는 Windows, macOS, Linux(x64)용 데스크톱 버전을 안내하고 ACE-Step 1.5, YuE2, Stable Audio 3 같은 음악 모델을 명시합니다.',
       skip: '모든 모델이 상업적 이용을 허용해야 한다면 건너뛰십시오. 사이트는 여러 모델 가중치(OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor, Breeze TTS 2)를 비상업용으로 표시하고 Stable Audio 3를 Stability의 커뮤니티 라이선스로 분류합니다. 결과물의 상업적 이용은 각 모델의 라이선스와 참조 오디오, 목소리, 자료에 대한 사용자의 권리에 달려 있다고 밝힙니다.',
     },
     {
@@ -94,8 +94,8 @@ export const copy: ListCopy = {
       slug: 'neural-amp-modeler',
       role: 'MIT 라이선스의 무료 기타 앰프 플러그인',
       bestFor: '기타 앰프와 페달 모델',
-      why: '**Neural Amp Modeler는 신경망으로 기타 앰프와 페달을 모델링하는 무료 플러그인입니다.** [개발자 사이트](https://www.neuralampmodeler.com)는 무료 오픈소스 앰프 모델링 플러그인이라고 소개하고, [플러그인 저장소](https://github.com/sdatkinson/NeuralAmpModelerPlugin)는 MIT 라이선스이며 Windows 10용 VST3와 macOS용 VST3, AudioUnit을 안내합니다.',
-      skip: '프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 이 플러그인은 연주하는 기타 소리를 처리합니다. 저장소의 라이선스는 플러그인에 적용되므로, 다른 사람에게서 내려받은 앰프 모델 파일은 공유하기 전에 그 조건을 확인하십시오.',
+      why: '**Neural Amp Modeler는 신경망으로 기타 앰프와 페달을 모델링하는 무료 플러그인입니다.** [개발자 사이트](https://www.neuralampmodeler.com)는 무료 오픈소스 앰프 모델링 플러그인이라고 소개하고, [플러그인 저장소](https://github.com/sdatkinson/NeuralAmpModelerPlugin)는 MIT 라이선스이며 Windows 10 이상용 VST3와 macOS용 VST3, AudioUnit을 안내합니다.',
+      skip: '프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 이 플러그인은 연주하는 기타 소리를 처리합니다. 저장소의 라이선스는 플러그인에 적용되므로, 다른 사람에게서 내려받은 앰프 모델 파일은 공유하기 전에 그 조건을 확인하십시오. 플러그인 README는 개발자 사이트에 있는 포크인 Gateway의 설치 파일을 안내합니다. 이 페이지는 Gateway의 라이선스를 확인하지 않았습니다.',
     },
     {
       slug: 'openutau',
@@ -136,7 +136,7 @@ export const copy: ListCopy = {
     title: '흔한 실수',
     items: [
       '**오픈소스 라이선스가 모델까지 다룬다고 생각하는 것.** [Ultimate Vocal Remover의 LICENSE](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE)는 UVR 코드에만 적용되며 각 모델이 자체 라이선스를 유지한다고 밝히고, [Remiqora README](https://github.com/inikolax/remiqora)는 각 엔진의 라이선스를 나열하며, [NeuralNote README](https://github.com/DamRsn/NeuralNote)에 따르면 코드는 Apache-2.0이지만 MuScriptor 가중치는 CC BY-NC 4.0입니다.',
-      '**무료 앱이면 결과물의 권리도 자유롭다고 생각하는 것.** Remiqora README는 생성된 곡에 그 곡을 만든 모델의 라이선스가 적용된다고 하며 스타일 유사성으로 인한 의도치 않은 저작권 침해에 대한 ACE-Step 1.5 저자들의 경고를 전하고, [Mirli README](https://github.com/mirli-ai/soundbox)는 일부 모델이 매출에 따른 제한이 있거나 비상업용이라고 하며, [YoVoice 사이트](https://yovoice.leemysw.com)는 상업적 이용이 각 모델의 라이선스와 참조 오디오, 목소리에 대한 사용자의 권리에 달려 있다고 밝힙니다. 분리하는 녹음이 다른 사람의 것일 수도 있으므로, 공개하거나 판매하기 전에 둘 다 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+      '**무료 앱이면 결과물의 권리도 자유롭다고 생각하는 것.** Remiqora README는 생성된 곡에 그 곡을 만든 모델의 라이선스가 적용된다고 하며 스타일 유사성으로 인한 의도치 않은 저작권 침해에 대한 ACE-Step 1.5 저자들의 경고를 전하고, [Mirli README](https://github.com/mirli-ai/soundbox)는 일부 모델이 매출에 따른 제한이 있거나 비상업용이라고 하며, [YoVoice 사이트](https://yovoice.leemysw.com/ko/)는 상업적 이용이 각 모델의 라이선스와 참조 오디오, 목소리에 대한 사용자의 권리에 달려 있다고 밝힙니다. 분리하는 녹음이 다른 사람의 것일 수도 있으므로, 공개하거나 판매하기 전에 둘 다 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
       '**실존 인물의 목소리나 아티스트의 소리를 허락 없이 흉내 내는 것.** YoVoice 사이트는 상업적으로 이용하기 전에 참조 오디오, 목소리, 자료에 필요한 권리를 갖고 있는지 확인하라고 밝힙니다. 목소리, 이름, 초상에 관한 권리는 나라마다 다를 수 있습니다. 이 목록을 위해 읽은 페이지는 모델 라이선스를 설명하며, PromptQuorum은 어떤 모델이 어떤 데이터로 학습되었는지는 조사하지 않았습니다. Remiqora README는 스템 분리에 쓰는 Demucs 가중치의 라이선스가, 학습 데이터 일부가 연구용 전용이었기 때문에 불분명하다고 밝힙니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
       '**AGPL-3.0을 MIT처럼 취급하는 것.** [AudioSmith 저장소](https://github.com/hehehai/AudioSmith)는 카피레프트 라이선스인 AGPL-3.0이므로, 코드를 바탕으로 개발하기 전에 조건을 읽으십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
       '**「로컬」이면 인터넷에 아무것도 연결되지 않는다고 생각하는 것.** 「실행 방식」 열과 앱 자체 안내를 확인하십시오. Mirli 사이트와 AudioSmith README는 하루 한 번의 업데이트 확인을 언급하고, [AudioGhost README](https://github.com/0x0funky/audioghost-ai)는 개발자의 GPU에서 브라우저로 실행되는 별도의 AudioGhost Cloud를 설명합니다.',

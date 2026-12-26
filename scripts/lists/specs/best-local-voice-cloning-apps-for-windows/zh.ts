@@ -79,7 +79,7 @@ export const copy: ListCopy = {
       role: '声音转换和自定义声音模型',
       bestFor: '把录音转换成另一种声音',
       why: '**Applio 是一款 MIT 许可的免费声音转换工具，能把录制的音频转换成另一种声音，并可用数据集训练你自己的声音模型。** [官网](https://applio.org)列出了 Windows、macOS 和 Linux，独立桌面应用或网页界面，以及边说边变声的实时工作区；其 [README](https://github.com/IAHispano/Applio) 在 Windows 上用 run-applio.bat 启动它。',
-      skip: '如果你只想输入文本并用从短片段克隆的声音听到它，请略过，因为 Applio 转换的是音频。README 说用户必须尊重版权、知识产权和隐私权。',
+      skip: '如果你只想输入文本并用从短片段克隆的声音听到它，请略过，因为 Applio 转换的是音频。README 说用户必须尊重版权、知识产权和隐私权。README 还指向一份[使用条款（Terms of Use）文件](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)，商业使用前应先阅读。',
     },
     {
       slug: 'pandrator',

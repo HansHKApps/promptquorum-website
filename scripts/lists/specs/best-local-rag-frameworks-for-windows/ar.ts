@@ -50,7 +50,7 @@ export const copy: ListCopy = {
       slug: 'lilbee',
       role: 'ملف تنفيذي واحد باسترجاع مدمج، يُثبَّت بـ Scoop أو PowerShell',
       bestFor: 'استرجاع من تثبيت واحد',
-      why: '**lilbee محرك بحث محلي مجاني برخصة MIT يبحث في ملفاتك ويشغّل نماذجه بنفسه ويجيب بمراجع من ملف تنفيذي واحد.** يذكر [موقع المطوّر](https://lilbee.sh) تثبيتًا على Windows بـ Scoop وسكربت تثبيت PowerShell وتنزيلًا مباشرًا، ويقول إن البناء الافتراضي على Windows يستخدم Vulkan، وإن Scoop يثبّت إصدار CUDA عند وجود تعريف NVIDIA، وهو يتطلب الإصدار 551.61 أو أحدث.',
+      why: '**lilbee محرك بحث محلي مجاني برخصة MIT يبحث في ملفاتك ويشغّل نماذجه بنفسه ويجيب بمراجع من ملف تنفيذي واحد.** يذكر [موقع المطوّر](https://lilbee.sh) تثبيتًا على Windows بـ Scoop وسكربت تثبيت PowerShell وتنزيلًا مباشرًا، ويقول إن البناء الافتراضي على Windows يستخدم Vulkan، وإن Scoop يثبّت إصدار CUDA عند وجود تعريف NVIDIA، وإن إصدار CUDA للمعالجات القديمة (`lilbee-compat-cuda`) يتطلب تعريف NVIDIA بالإصدار 551.61 أو أحدث.',
       skip: 'تجاوزه إذا كنت تحتاج مثبّتًا موقّعًا، لأن [موقع المطوّر](https://lilbee.sh) يقول إن إصدار Windows غير موقّع برمجيًا وإن SmartScreen قد يحذّر في المرة الأولى. ويذكر الموقع نفسه x86_64 فقط لنظام Windows، ويوفّر إصدارات توافق منفصلة للمعالجات الأقدم، ويقول إن كل إصدار منشور هو إصدار تمهيدي.',
     },
     {
@@ -65,7 +65,7 @@ export const copy: ListCopy = {
       role: 'إجابات عن المستندات تعمل على Docker وتُثبَّت بـ PowerShell',
       bestFor: 'خادم Docker وإجابات بمراجع',
       why: '**DocsGPT أداة مستضافة ذاتيًا برخصة MIT لإجابات المستندات مع المراجع والوكلاء.** يعطي [README](https://github.com/arc53/DocsGPT) لنظام Windows سكربت تثبيت PowerShell يتحقق من وجود Docker ويضيف أمر docsgpt ويشغّله، ثم يسأل من يجب أن يصل إليه وأي نموذج يُستخدم؛ ويذكر README نماذج محلية عبر Ollama وvLLM وخوادم أخرى متوافقة مع OpenAI.',
-      skip: 'تجاوزه إذا كنت لا تريد Docker، لأن [الصفحة الرئيسية للمطوّر](https://www.docsgpt.cloud) تقول إنه يتطلب Docker، ويربط README بصفحة تثبيت Docker Engine بدل ذكر Docker Desktop. وتذكر الصفحة الرئيسية أيضًا خيارات مدفوعة سحابية ومُدارة ومحلية في المؤسسة إلى جانب الإصدار المجاني المستضاف ذاتيًا، ويصنّف الدليل DocsGPT بأنه مجاني جزئيًا.',
+      skip: 'تجاوزه إذا كنت لا تريد مسار Docker: فمثبّت الأمر الواحد يتطلب Docker (تقول [الصفحة الرئيسية للمطوّر](https://www.docsgpt.cloud) «One command, Docker required»)، بينما تذكر [صفحة التثبيت عبر pip](https://docs.docsgpt.cloud/Deploying/Pip-Install) بدلًا من ذلك Python 3.12 أو أحدث مع PostgreSQL وRedis خاصَّين بك. ويربط README بصفحة تثبيت Docker Engine بدل ذكر Docker Desktop. وتذكر الصفحة الرئيسية أيضًا خيارات مدفوعة سحابية ومُدارة ومحلية في المؤسسة إلى جانب الإصدار المجاني المستضاف ذاتيًا، ويصنّف الدليل DocsGPT بأنه مجاني جزئيًا.',
     },
     {
       slug: 'openrag',
@@ -86,7 +86,7 @@ export const copy: ListCopy = {
       role: 'يُبقي الفهرس محدّثًا عند تغيّر ملفاتك',
       bestFor: 'فهارس تواكب الملفات المتغيرة',
       why: '**CocoIndex إطار Python برخصة Apache-2.0 للفهرسة التزايدية: يعيد معالجة المدخلات التي تغيّرت فقط، فيبقى فهرس مستنداتك محدّثًا.** تذكر [صفحة التثبيت](https://cocoindex.io/docs/getting_started/installation) إصدارات Python من 3.11 إلى 3.13 ونظام Windows 10 أو أحدث على x86_64، ويعرض [README](https://github.com/cocoindex-io/cocoindex) خط استرجاع على ملفات PDF مع فهرس متجهي.',
-      skip: 'تجاوزه إذا كنت تريد أداة أسئلة وأجوبة جاهزة: فهو يُعدّ الفهرس ويحدّثه، ومثال التضمين في README يستخدم sentence-transformers بدل نموذج دردشة مرفق. وتذكر [الصفحة الرئيسية](https://cocoindex.io) أيضًا عرض Plus مدفوعًا إلى جانب الإطار مفتوح المصدر، ويصنّفه الدليل بأنه مجاني جزئيًا.',
+      skip: 'تجاوزه إذا كنت تريد أداة أسئلة وأجوبة جاهزة: فهو يُعدّ الفهرس ويحدّثه، وتضم قائمة الأمثلة في README مسارًا من ملفات PDF إلى فهرس RAG ومثالًا لتضمين الشيفرة يستخدم sentence-transformers بدل نموذج دردشة مرفق. وتذكر [الصفحة الرئيسية](https://cocoindex.io) أيضًا عرض Plus مدفوعًا إلى جانب الإطار مفتوح المصدر، ويصنّفه الدليل بأنه مجاني جزئيًا.',
     },
     {
       slug: 'vespa',
@@ -111,10 +111,10 @@ export const copy: ListCopy = {
     title: 'اختر حسب طريقة التثبيت والحاجة إلى WSL وDocker وإصدار Python ومكان تشغيل النموذج',
     items: [
       '**تحقق أولًا من طريقة التثبيت على Windows.** يذكر [موقع lilbee](https://lilbee.sh) أداة Scoop وسكربت PowerShell وتنزيلًا مباشرًا، ويستخدم [README الخاص بـ PrivateGPT](https://github.com/zylon-ai/private-gpt) أداة uv في PowerShell، ويستخدم [README الخاص بـ DocsGPT](https://github.com/arc53/DocsGPT) سكربت PowerShell يتحقق من وجود Docker، ويتطلب [البدء السريع في OpenRAG](https://docs.openr.ag/quickstart) نظام WSL.',
-      '**تحقق من حاجتك إلى Docker أو WSL.** يتطلب DocsGPT نظام Docker، ويحتاج OpenRAG إلى WSL 2 مع Docker Desktop، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop مع 4 غيغابايت على الأقل من الذاكرة؛ أما صفحات تثبيت lilbee وPrivateGPT وtxtai وCocoIndex وHaystack فتذكر pip أو uv أو Scoop أو تنزيلًا.',
+      '**تحقق من حاجتك إلى Docker أو WSL.** يتطلب مثبّت الأمر الواحد في DocsGPT نظام Docker (والتثبيت عبر pip موثّق أيضًا)، ويحتاج OpenRAG إلى WSL 2 مع Docker Desktop، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop مع 4 غيغابايت على الأقل من الذاكرة؛ أما صفحات تثبيت lilbee وPrivateGPT وtxtai وCocoIndex وHaystack فتذكر pip أو uv أو Scoop أو تنزيلًا.',
       '**تحقق من إصدار Python.** يذكر txtai وHaystack إصدار Python 3.11 أو أحدث، ويذكر CocoIndex الإصدارات من 3.11 إلى 3.13، ويمرّر أمر PrivateGPT إصدار Python 3.11 إلى uv، ويذكر البدء السريع في OpenRAG إصدار Python 3.13؛ لذا أبقِ كل مشروع في بيئة افتراضية خاصة به.',
       '**حدّد أين يعمل النموذج.** يحتاج PrivateGPT إلى خادم نماذج متوافق مع OpenAI قيد التشغيل مثل Ollama، ويذكر DocsGPT نماذج محلية عبر Ollama وvLLM وخوادم أخرى متوافقة مع OpenAI، ويستخدم البدء السريع في OpenRAG مفتاح OpenAI، ويعرض عمود التشغيل «محلي» أو «هجين».',
-      '**احسب حساب الإضافات التي تذكرها صفحة التثبيت.** تحتاج التبعيات الاختيارية في txtai إلى C++ Build Tools، ويتطلب إصدار CUDA في lilbee تعريف NVIDIA بالإصدار 551.61 أو أحدث، بينما إصدار Windows فيه غير موقّع برمجيًا، لذا قد يحذّر SmartScreen في المرة الأولى.',
+      '**احسب حساب الإضافات التي تذكرها صفحة التثبيت.** تحتاج التبعيات الاختيارية في txtai إلى C++ Build Tools، ويتطلب إصدار CUDA في lilbee للمعالجات القديمة تعريف NVIDIA بالإصدار 551.61 أو أحدث، بينما إصدار Windows فيه غير موقّع برمجيًا، لذا قد يحذّر SmartScreen في المرة الأولى.',
       '**جرّب على ملفاتك أنت.** لم تشغّل PromptQuorum هذه الأدوات ولم تقِسها؛ لذا فهرِس مجلدًا صغيرًا أولًا وقارن الإجابات بالمقاطع المصدرية.',
     ],
   },
@@ -146,7 +146,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ما أفضل إطار RAG محلي لنظام Windows؟', a: 'يعتمد ذلك على طريقة التثبيت التي تفضلها ومقدار ما تريد برمجته. lilbee هو خيار التثبيت الواحد، وDocsGPT يُثبَّت بسكربت PowerShell ويعمل على Docker، وPrivateGPT يُثبَّت بـ uv ويعتمد على خادم نماذج مثل Ollama، أما txtai وCocoIndex وHaystack فهي مكتبات Python التي تبني عليها. وتعطي الخيارات أعلاه سبب كل منها.' },
       { q: 'هل أحتاج إلى WSL على Windows لإطار RAG؟', a: 'من بين هذه الخيارات الثمانية، OpenRAG هو الذي يقول مطوّره إن Windows يتطلب WSL: يقول ذلك البدء السريع، ويذكر دليل Windows نظام WSL 2 مع Ubuntu وDocker Desktop. أما صفحات مطوّري الخيارات الأخرى فتعطي مسارات لنظام Windows بـ Scoop أو PowerShell أو uv أو pip أو Docker.' },
-      { q: 'هل أحتاج إلى Docker على Windows لإطار RAG؟', a: 'يتطلب DocsGPT نظام Docker، ويحتاج OpenRAG إلى Docker Desktop مع تكامل WSL، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop قيد التشغيل مع 4 غيغابايت على الأقل من الذاكرة. وتذكر lilbee وPrivateGPT وtxtai وCocoIndex وHaystack تثبيتًا دون حاويات، ويصف Haystack صور Docker خيارًا إضافيًا.' },
+      { q: 'هل أحتاج إلى Docker على Windows لإطار RAG؟', a: 'يتطلب مثبّت الأمر الواحد في DocsGPT نظام Docker، والتثبيت عبر pip موثّق أيضًا (Python 3.12 أو أحدث مع PostgreSQL وRedis خاصَّين بك). ويحتاج OpenRAG إلى Docker Desktop مع تكامل WSL، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop قيد التشغيل مع 4 غيغابايت على الأقل من الذاكرة. وتذكر lilbee وPrivateGPT وtxtai وCocoIndex وHaystack تثبيتًا دون حاويات، ويصف Haystack صور Docker خيارًا إضافيًا.' },
       { q: 'أي إصدار من Python تحتاجه مكتبات RAG على Windows؟', a: 'يقول txtai إنه 3.11+، ويذكر Haystack على PyPI الإصدار 3.11 أو أحدث، ويذكر CocoIndex الإصدارات من 3.11 إلى 3.13، ويثبّت README الخاص بـ PrivateGPT بإصدار Python 3.11، ويذكر البدء السريع في OpenRAG الإصدار 3.13. استخدم بيئة افتراضية منفصلة لكل مشروع حتى لا تتعارض الإصدارات.' },
       { q: 'ما الفرق بين إطار RAG وقاعدة بيانات متجهية؟', a: 'يحمّل الإطار الملفات ويقسّمها وينشئ التضمينات ويسترجع المقاطع ويستدعي نموذجًا، بينما تخزّن قاعدة البيانات المتجهية التضمينات وتجد الأقرب منها. تصف [صفحة RAG في LangChain](https://docs.langchain.com/oss/python/langchain/rag) المخزن المتجهي بأنه الجزء الذي يحفظ مقاطع المستندات وتضميناتها. ويقع Vespa بين الاثنين، ويقارن دليل [أفضل أدوات RAG المحلية](/local-llms/best-local-rag-tools) قواعد البيانات المتجهية.' },
       { q: 'هل تستطيع هذه الأدوات استخدام نماذج محلية على Windows؟', a: 'نعم، بطرق مختلفة. يذكر README الخاص بـ txtai أداة llama.cpp، ويشغّل lilbee النماذج بنفسه ويذكر إصدارات Vulkan وCUDA لنظام Windows، ويتصل PrivateGPT وDocsGPT بخادم نماذج مثل Ollama، ويستخدم البدء السريع في OpenRAG مفتاح OpenAI. ويعرض عمود التشغيل «محلي» أو «هجين»، ويمكن للأداة الهجينة أيضًا استدعاء نماذج عبر الإنترنت.' },

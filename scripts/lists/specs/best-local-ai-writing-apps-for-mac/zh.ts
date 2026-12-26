@@ -59,7 +59,7 @@ export const copy: ListCopy = {
       role: '能在其他 Mac 应用里使用的免费输入补全',
       bestFor: 'macOS 14 或更高的免费补全',
       why: '**Cotabby 是一款免费的开源 Mac 应用，在你输入的应用里以灰色幽灵文字提示后面的词。**[厂商网站](https://cotabby.app)写明：需要 macOS 14 或更高，推荐 Apple silicon，用 DMG 或 Homebrew 安装，macOS 26 上可用 Apple Intelligence 或下载的本地模型，许可证为 AGPL-3.0；[README](https://github.com/FuJacob/cotabby) 还提到一个可选的 OpenAI 兼容引擎，可指向本地 Ollama 之类的端点。',
-      skip: '想校对或改写已写好的文字就跳过它，因为它补全的是你正在输入的内容。[厂商网站](https://cotabby.app)列出了辅助功能、输入监控和屏幕录制权限，并说明屏幕录制会读取输入框周围的截图作为上下文。网站还说明 Cotabby 不会在密码框和终端里运行。',
+      skip: '想校对或改写已写好的文字就跳过它，因为它补全的是你正在输入的内容。[厂商网站](https://cotabby.app)列出了辅助功能、输入监控和屏幕录制权限，并说明屏幕录制会读取输入框周围的截图作为上下文。网站还说明 Cotabby 不会在密码框和终端里运行。 如果你想要稳定版，也请跳过：[发布页面](https://github.com/FuJacob/cotabby/releases)上的所有版本都标记为 beta，最新的是 v0.7.0-beta。',
     },
     {
       slug: 'pretype',
@@ -101,7 +101,7 @@ export const copy: ListCopy = {
       role: '有两种芯片 Mac 安装包的免费小说写作应用',
       bestFor: '中文或英文长篇小说',
       why: '**Pagekin 是一款免费桌面应用，用你选的模型逐章规划和起草长篇小说。**[厂商网站](https://www.orz.md/ai-novel-writer)介绍了保存在本地项目文件夹里的人物、大纲、章节蓝图和草稿；[README](https://github.com/EthanYoQ/Pagekin) 提供分别针对 Apple silicon 和 Intel 的 Mac DMG，提到 Ollama 和云端提供商，并写明 GPL-3.0 许可证。',
-      skip: '如果你用其他语言写作，或想要处理短文本的工具，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Mac 版未经公证，所以 macOS 的 Gatekeeper 可能会拦截。',
+      skip: '如果你用其他语言写作，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Mac 版未经公证，所以 macOS 的 Gatekeeper 可能会拦截。',
     },
   ],
   table: {

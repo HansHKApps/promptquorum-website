@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: 'Windows 설치 파일이 있는 무료 소설 집필 앱',
       bestFor: '중국어 또는 영어 장편 소설',
       why: '**Pagekin은 원하는 모델로 장편 소설을 챕터별로 구상하고 초안을 쓰는 무료 데스크톱 앱입니다.** [개발사 사이트](https://www.orz.md/ai-novel-writer)에는 인물, 개요, 챕터 설계, 초안을 로컬 프로젝트 폴더에 보관한다고 나옵니다. [README](https://github.com/EthanYoQ/Pagekin)에는 Windows x64 설치 파일 또는 winget 패키지, Ollama와 클라우드 제공업체, GPL-3.0 라이선스가 적혀 있습니다.',
-      skip: '다른 언어로 쓰거나 짧은 글용 도구가 필요하다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Windows 설치 파일이 코드 서명되지 않아 알 수 없는 게시자 안내가 표시될 수 있다고도 밝힙니다.',
+      skip: '다른 언어로 쓴다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Windows 설치 파일이 코드 서명되지 않아 알 수 없는 게시자 안내가 표시될 수 있다고도 밝힙니다.',
     },
     {
       slug: 'dossier',
@@ -100,8 +100,8 @@ export const copy: ListCopy = {
       slug: 'genoffice',
       role: 'AI 어시스턴트가 있는 Word 형식 파일용 무료 오피스 편집기',
       bestFor: 'Word 형식 파일, Windows 10 이상',
-      why: '**GenOffice는 Word, Excel, PowerPoint 파일을 열고 저장하며 AI 어시스턴트를 더한 무료 오픈소스 오피스 스위트입니다.** [README](https://github.com/genspark-ai/genoffice)에는 x64와 Arm용 Windows 10 이상 설치 파일, Polish·Make more concise·Expand·Fix grammar 같은 Markdown 칩, 되돌릴 수 있는 변경 추적이 나옵니다.',
-      skip: 'AI 기능을 네트워크 없이 써야 한다면 건너뛰십시오. README는 AI 기능에 네트워크 연결이 필요하고 어시스턴트가 Genspark 로그인 또는 본인 API 키로 동작한다고 밝힙니다. 또한 분석이 기본적으로 켜져 있으며 끌 수 있다고도 밝힙니다.',
+      why: '**GenOffice는 Word, Excel, PowerPoint 파일을 열고 저장하며 AI 어시스턴트를 더한 무료 오픈소스 오피스 스위트입니다.** [README](https://github.com/genspark-ai/genoffice)에는 x64와 Arm용 Windows 10 이상 설치 파일, Polish·Make more concise·Expand·Fix grammar 같은 Markdown 칩, 되돌릴 수 있는 변경 추적이 나옵니다. README는 Genspark 로그인, 명시된 제공업체용 본인 키와 함께, 로컬 모델 서버를 포함해 OpenAI 호환 엔드포인트를 지정하는 사용자 지정 칸도 나열합니다.',
+      skip: 'AI 기능을 네트워크 없이 써야 한다면 건너뛰십시오. README는 AI 기능에 네트워크 연결이 필요하며 Genspark 로그인 또는 본인의 모델 API 키 중 하나를 쓴다고 밝히고, PromptQuorum은 로컬 모델을 시험해 보지 않았습니다. 또한 분석이 기본적으로 켜져 있으며 끌 수 있다고도 밝힙니다.',
     },
   ],
   table: {

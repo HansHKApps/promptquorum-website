@@ -50,7 +50,7 @@ export const copy: ListCopy = {
       slug: 'lilbee',
       role: '内置检索的单一可执行文件，用 Scoop 或 PowerShell 安装',
       bestFor: '一次安装就用上检索',
-      why: '**lilbee 是一款免费、采用 MIT 许可证的本地搜索引擎，针对你的文件，自己运行模型，并从单个可执行文件给出带引用的回答。**[开发者的网站](https://lilbee.sh)列出了用 Scoop 安装、PowerShell 安装脚本和直接下载，称 Windows 上的默认构建使用 Vulkan，并称检测到 NVIDIA 驱动时 Scoop 会安装 CUDA 版本，该驱动需要 551.61 或更新的版本。',
+      why: '**lilbee 是一款免费、采用 MIT 许可证的本地搜索引擎，针对你的文件，自己运行模型，并从单个可执行文件给出带引用的回答。**[开发者的网站](https://lilbee.sh)列出了用 Scoop 安装、PowerShell 安装脚本和直接下载，称 Windows 上的默认构建使用 Vulkan，并称检测到 NVIDIA 驱动时 Scoop 会安装 CUDA 版本，面向旧 CPU 的 CUDA 版本（`lilbee-compat-cuda`）则需要 NVIDIA 驱动 551.61 或更新版本。',
       skip: '如果你需要带代码签名的安装程序，就先不要选它：[开发者的网站](https://lilbee.sh)称 Windows 版本没有代码签名，首次运行时 SmartScreen 可能会发出警告。同一网站对 Windows 只列出 x86_64，为较旧的 CPU 另外提供兼容构建，并称每个版本都是预发布版本。',
     },
     {
@@ -65,7 +65,7 @@ export const copy: ListCopy = {
       role: '基于 Docker 的文档问答，用 PowerShell 安装',
       bestFor: 'Docker 服务器、带引用的回答',
       why: '**DocsGPT 是一款采用 MIT 许可证的自托管工具，提供带引用的文档回答和智能体。**其 [README](https://github.com/arc53/DocsGPT) 为 Windows 提供了 PowerShell 安装脚本：检查是否有 Docker，添加 docsgpt 命令并启动，然后询问谁可以访问它以及使用哪个模型；README 列出了通过 Ollama、vLLM 和其他兼容 OpenAI 的服务器使用本地模型。',
-      skip: '如果你不想用 Docker，就先不要选它：[开发者的首页](https://www.docsgpt.cloud)称它需要 Docker，而 README 链接的是 Docker Engine 的安装页面，没有提到 Docker Desktop。首页还在免费的自托管版本之外列出了付费的云端、托管和本地部署选项，目录将 DocsGPT 列为免费增值。',
+      skip: '如果你不想走 Docker 这条路，就先不要选它：一键安装脚本需要 Docker（[开发者的首页](https://www.docsgpt.cloud)写的是“One command, Docker required”），而 [pip 安装页面](https://docs.docsgpt.cloud/Deploying/Pip-Install)列出的是 Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis。README 链接的是 Docker Engine 的安装页面，没有提到 Docker Desktop。首页还在免费的自托管版本之外列出了付费的云端、托管和本地部署选项，目录将 DocsGPT 列为免费增值。',
     },
     {
       slug: 'openrag',
@@ -86,7 +86,7 @@ export const copy: ListCopy = {
       role: '文件变化时让索引保持最新',
       bestFor: '随文件变化而更新的索引',
       why: '**CocoIndex 是一个采用 Apache-2.0 许可证的增量索引 Python 框架：它只重新处理发生变化的输入，所以你的文档索引能保持最新。**[安装页面](https://cocoindex.io/docs/getting_started/installation)列出 Python 3.11 到 3.13，以及 x86_64 上的 Windows 10 或更新版本，[README](https://github.com/cocoindex-io/cocoindex) 展示了针对 PDF 并带向量索引的检索流水线。',
-      skip: '如果你想要一个现成的问答工具，就先不要选它：它负责准备和更新索引，README 的嵌入示例用的是 sentence-transformers，而不是自带的对话模型。[首页](https://cocoindex.io)还在开源框架之外提到了付费的 Plus，目录将其列为免费增值。',
+      skip: '如果你想要一个现成的问答工具，就先不要选它：它负责准备和更新索引，README 的示例列表包含一个从 PDF 生成 RAG 索引的流程和一个代码嵌入示例，后者使用的是 sentence-transformers，而不是自带的对话模型。[首页](https://cocoindex.io)还在开源框架之外提到了付费的 Plus，目录将其列为免费增值。',
     },
     {
       slug: 'vespa',
@@ -111,10 +111,10 @@ export const copy: ListCopy = {
     title: '按安装方式、是否需要 WSL 和 Docker、Python 版本以及模型运行位置选择',
     items: [
       '**先确认它在 Windows 上怎么安装。**[lilbee 的网站](https://lilbee.sh)列出 Scoop、PowerShell 脚本和直接下载，[PrivateGPT 的 README](https://github.com/zylon-ai/private-gpt) 在 PowerShell 中使用 uv，[DocsGPT 的 README](https://github.com/arc53/DocsGPT) 使用会检查 Docker 的 PowerShell 脚本，[OpenRAG 的快速入门](https://docs.openr.ag/quickstart)则要求使用 WSL。',
-      '**确认是否需要 Docker 或 WSL。**DocsGPT 需要 Docker，OpenRAG 需要 WSL 2 加 Docker Desktop，Vespa 需要 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存；lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 的安装页面列出的则是 pip、uv、Scoop 或下载。',
+      '**确认是否需要 Docker 或 WSL。**DocsGPT 的一键安装脚本需要 Docker（文档中也有 pip 安装方式），OpenRAG 需要 WSL 2 加 Docker Desktop，Vespa 需要 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存；lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 的安装页面列出的则是 pip、uv、Scoop 或下载。',
       '**确认 Python 版本。**txtai 和 Haystack 列出 Python 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的命令把 Python 3.11 传给 uv，OpenRAG 的快速入门列出 Python 3.13；所以请让每个项目使用各自的虚拟环境。',
       '**决定模型在哪里运行。**PrivateGPT 需要 Ollama 之类正在运行的兼容 OpenAI 的模型服务器，DocsGPT 列出通过 Ollama、vLLM 和其他兼容 OpenAI 的服务器使用本地模型，OpenRAG 的快速入门使用 OpenAI 密钥，“运行方式”一列显示本地或混合。',
-      '**为安装页面提到的额外要求留出准备。**txtai 的可选依赖需要 C++ Build Tools，lilbee 的 CUDA 版本需要 NVIDIA 驱动 551.61 或更新版本，而它的 Windows 版本没有代码签名，所以首次运行时 SmartScreen 可能会发出警告。',
+      '**为安装页面提到的额外要求留出准备。**txtai 的可选依赖需要 C++ Build Tools，lilbee 面向旧 CPU 的 CUDA 版本需要 NVIDIA 驱动 551.61 或更新版本，而它的 Windows 版本没有代码签名，所以首次运行时 SmartScreen 可能会发出警告。',
       '**用你自己的文件测试。**PromptQuorum 没有运行或测量这些工具；请先索引一个小文件夹，再把回答和原文段落对照。',
     ],
   },
@@ -146,7 +146,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows 上最好的本地 RAG 框架是哪个？', a: '取决于你想怎么安装，以及想写多少代码。lilbee 是一次安装就能用的选择，DocsGPT 用 PowerShell 脚本安装并在 Docker 中运行，PrivateGPT 用 uv 安装并依托 Ollama 之类的模型服务器，txtai、CocoIndex 和 Haystack 则是可以在其上开发的 Python 库。上面各条推荐都写明了理由。' },
       { q: '在 Windows 上使用 RAG 框架需要 WSL 吗？', a: '在这八个推荐中，OpenRAG 的开发者称 Windows 需要 WSL：它的快速入门这样说，Windows 指南则列出了 WSL 2 加 Ubuntu 和 Docker Desktop。其他推荐的开发者页面给出的是用 Scoop、PowerShell、uv、pip 或 Docker 的 Windows 做法。' },
-      { q: '在 Windows 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 需要 Docker，OpenRAG 需要启用 WSL 集成的 Docker Desktop，Vespa 需要运行中的 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存。lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 列出的是不用容器的安装方式，Haystack 还把 Docker 镜像作为一种选项介绍。' },
+      { q: '在 Windows 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。OpenRAG 需要启用 WSL 集成的 Docker Desktop，Vespa 需要运行中的 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存。lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 列出的是不用容器的安装方式，Haystack 还把 Docker 镜像作为一种选项介绍。' },
       { q: '在 Windows 上，RAG 库需要哪个 Python 版本？', a: 'txtai 写的是 3.11+，Haystack 在 PyPI 上列出 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的 README 用 Python 3.11 安装，OpenRAG 的快速入门列出 3.13。请为每个项目使用单独的虚拟环境，避免版本冲突。' },
       { q: 'RAG 框架和向量数据库有什么区别？', a: '框架负责加载文件、切分、生成嵌入、检索段落并调用模型，向量数据库则负责存储嵌入并找出最接近的几条。[LangChain 的 RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)把向量存储描述为持久保存文档片段及其嵌入的部分。Vespa 介于两者之间，[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)中也比较了向量数据库。' },
       { q: '这些工具在 Windows 上能使用本地模型吗？', a: '可以，但方式各不相同。txtai 的 README 提到 llama.cpp，lilbee 自己运行模型并列出面向 Windows 的 Vulkan 和 CUDA 构建，PrivateGPT 和 DocsGPT 连接 Ollama 之类的模型服务器，OpenRAG 的快速入门使用 OpenAI 密钥。“运行方式”一列显示本地或混合，混合型工具也可以调用在线模型。' },

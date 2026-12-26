@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
+  lastUpstreamUpdate: '2026-12-26', // GitHub API: latest release v1.0.129 2026-12-18, last push 2026-12-26, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/github/copilot-cli',
   reviewSlug: 'github-copilot-cli-review', // dedicated PromptQuorum review — added 2026-09-12
 }

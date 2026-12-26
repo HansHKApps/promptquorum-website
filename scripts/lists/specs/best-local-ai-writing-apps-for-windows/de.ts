@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: 'Kostenlose Roman-Schreib-App mit Windows-Installer',
       bestFor: 'Lange Romane auf Chinesisch oder Englisch',
       why: '**Pagekin ist eine kostenlose Desktop-App, mit der Sie lange Romane Kapitel für Kapitel mit einem Modell Ihrer Wahl planen und entwerfen.** Die [Website des Herstellers](https://www.orz.md/ai-novel-writer) beschreibt Figuren, Gliederungen, Kapitelplanungen und Entwürfe in einem lokalen Projektordner, und die [README](https://github.com/EthanYoQ/Pagekin) bietet eine Setup-Datei für Windows x64 oder ein winget-Paket, nennt Ollama und Cloud-Anbieter sowie die Lizenz GPL-3.0.',
-      skip: 'Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben oder ein Werkzeug für kurze Texte suchen: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist der Windows-Installer außerdem nicht code-signiert und kann eine Meldung über einen unbekannten Herausgeber zeigen.',
+      skip: 'Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist der Windows-Installer außerdem nicht code-signiert und kann eine Meldung über einen unbekannten Herausgeber zeigen.',
     },
     {
       slug: 'dossier',
@@ -100,8 +100,8 @@ export const copy: ListCopy = {
       slug: 'genoffice',
       role: 'Kostenloser Office-Editor für Word-Formate mit KI-Assistent',
       bestFor: 'Word-Formate, Windows 10 oder neuer',
-      why: '**GenOffice ist eine kostenlose Open-Source-Office-Suite, die Word-, Excel- und PowerPoint-Dateien öffnet und speichert und einen KI-Assistenten ergänzt.** Die [README](https://github.com/genspark-ai/genoffice) nennt Installer für Windows 10 oder neuer auf x64 und Arm, Markdown-Chips wie Polish, Make more concise, Expand und Fix grammar sowie nachverfolgte Änderungen, die Sie zurücksetzen können.',
-      skip: 'Verzichten Sie darauf, wenn der KI-Teil ohne Netzwerk funktionieren soll: Laut README brauchen die KI-Funktionen eine Verbindung, und der Assistent arbeitet über eine Genspark-Anmeldung oder Ihren eigenen API-Schlüssel. Außerdem sagt sie, dass die Nutzungsanalyse standardmäßig eingeschaltet ist und sich abschalten lässt.',
+      why: '**GenOffice ist eine kostenlose Open-Source-Office-Suite, die Word-, Excel- und PowerPoint-Dateien öffnet und speichert und einen KI-Assistenten ergänzt.** Die [README](https://github.com/genspark-ai/genoffice) nennt Installer für Windows 10 oder neuer auf x64 und Arm, Markdown-Chips wie Polish, Make more concise, Expand und Fix grammar sowie nachverfolgte Änderungen, die Sie zurücksetzen können. Außerdem nennt die README einen frei wählbaren Eintrag für jeden OpenAI-kompatiblen Endpunkt, lokale Modellserver eingeschlossen, neben der Genspark-Anmeldung und eigenen Schlüsseln für genannte Anbieter.',
+      skip: 'Verzichten Sie darauf, wenn der KI-Teil ohne Netzwerk funktionieren soll: Laut README brauchen die KI-Funktionen eine Netzwerkverbindung, entweder mit einer Genspark-Anmeldung oder mit Ihrem eigenen Modell-API-Schlüssel, und PromptQuorum hat kein lokales Modell damit ausprobiert. Außerdem sagt sie, dass die Nutzungsanalyse standardmäßig eingeschaltet ist und sich abschalten lässt.',
     },
   ],
   table: {

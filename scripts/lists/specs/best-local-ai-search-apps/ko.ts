@@ -169,7 +169,7 @@ export const copy: ListCopy = {
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.',
       '[로컬 지식·검색 도구 비교](/power-local-llm/local-llm-knowledge-retrieval-compared): RAG 도구, 문서 채팅, 벡터 데이터베이스, 노트, 검색을 나란히 비교하는 가이드입니다.',
       '[로컬 AI로 내 데이터와 채팅: 앱 비교](/power-local-llm/local-ai-chat-with-data-compared): 소수의 문서와 대화하는 페이지입니다.',
-      '[RAG 내장 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag): 설정 없이 내 파일과 채팅하는 앱입니다.',
+      '[RAG 내장 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag): 문서 채팅을 내장한 로컬 AI 앱: AnythingLLM, LM Studio, Jan을 비교합니다.',
       '[로컬 AI로 개인 지식 베이스 만들기](/power-local-llm/local-llm-personal-knowledge-base): 노트와 문서를 위한 구성 가이드입니다.',
       '[로컬 AI 검색 앱 비교: 종류, 플랫폼, 라이선스](/power-local-llm/local-ai-search-apps-compared): 로컬 AI 검색 앱의 종류, 플랫폼, 라이선스를 나란히 비교한 가이드입니다.',
       '[Mac용 로컬 AI 검색 앱 추천](/power-local-llm/best-local-ai-search-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',

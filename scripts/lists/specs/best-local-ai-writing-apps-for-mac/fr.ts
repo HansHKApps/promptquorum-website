@@ -59,7 +59,7 @@ export const copy: ListCopy = {
       role: 'Saisie assistée gratuite qui fonctionne dans d’autres applications Mac',
       bestFor: 'Saisie assistée gratuite dès macOS 14',
       why: '**Cotabby est une application Mac gratuite et open source qui propose les mots suivants en texte fantôme dans l’application où vous tapez.** [Le site du fabricant](https://cotabby.app) indique macOS 14 ou plus avec Apple silicon recommandé, une installation par DMG ou Homebrew, Apple Intelligence sous macOS 26 ou un modèle local téléchargé, et la licence AGPL-3.0 ; le [README](https://github.com/FuJacob/cotabby) ajoute un moteur optionnel compatible OpenAI que vous dirigez vers un point d’accès comme un Ollama local.',
-      skip: 'Passez votre chemin si vous voulez corriger ou reformuler un texte déjà écrit, car elle complète ce que vous tapez. [Le site du fabricant](https://cotabby.app) liste les accès Accessibilité, Surveillance de l’entrée et Enregistrement de l’écran, et précise que l’enregistrement de l’écran lit une capture autour du champ pour le contexte. Il précise aussi que Cotabby ignore les champs de mot de passe et les terminaux.',
+      skip: 'Passez votre chemin si vous voulez corriger ou reformuler un texte déjà écrit, car elle complète ce que vous tapez. [Le site du fabricant](https://cotabby.app) liste les accès Accessibilité, Surveillance de l’entrée et Enregistrement de l’écran, et précise que l’enregistrement de l’écran lit une capture autour du champ pour le contexte. Il précise aussi que Cotabby ignore les champs de mot de passe et les terminaux. Passez aussi votre chemin si vous voulez une version stable : toutes les versions de sa [page des versions](https://github.com/FuJacob/cotabby/releases) sont étiquetées bêta, la plus récente étant v0.7.0-beta.',
     },
     {
       slug: 'pretype',
@@ -101,7 +101,7 @@ export const copy: ListCopy = {
       role: 'Application gratuite pour écrire des romans, avec des installeurs Mac pour les deux puces',
       bestFor: 'Longs romans en chinois ou en anglais',
       why: '**Pagekin est une application de bureau gratuite pour planifier et rédiger de longs romans chapitre par chapitre avec un modèle de votre choix.** [Le site du fabricant](https://www.orz.md/ai-novel-writer) décrit personnages, plans, fiches de chapitre et brouillons conservés dans un dossier de projet local, et le [README](https://github.com/EthanYoQ/Pagekin) propose des DMG Mac distincts pour Apple silicon et Intel, cite Ollama et des fournisseurs cloud, et indique la licence GPL-3.0.',
-      skip: 'Passez votre chemin si vous écrivez dans une autre langue ou cherchez un outil pour des textes courts : [la FAQ sur les données](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) indique qu’un livre peut être écrit en chinois ou en anglais. Le README précise aussi que la version Mac n’est pas notarisée, si bien que le Gatekeeper de macOS peut la bloquer.',
+      skip: 'Passez votre chemin si vous écrivez dans une autre langue : [la FAQ sur les données](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) indique qu’un livre peut être écrit en chinois ou en anglais. Le README précise aussi que la version Mac n’est pas notarisée, si bien que le Gatekeeper de macOS peut la bloquer.',
     },
   ],
   table: {

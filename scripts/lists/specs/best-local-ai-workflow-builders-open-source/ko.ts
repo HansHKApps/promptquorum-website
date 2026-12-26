@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8분 읽기',
   primaryTerm: '오픈소스 로컬 AI 워크플로 빌더',
   targetKeywords: ['오픈소스 ai 워크플로 빌더', '오픈소스 워크플로 자동화 로컬 llm', 'n8n 오픈소스', 'n8n 오픈소스 대안', '셀프호스팅 워크플로 자동화 오픈소스', 'mit 라이선스 워크플로 자동화', 'apache 2.0 워크플로 자동화', 'n8n 대안 오픈소스'],
-  leadAnswerBlock: '**허용적 라이선스를 원하면 Langflow(MIT), Kestra(Apache 2.0), Activepieces(커뮤니티 에디션은 MIT)로, 카피레프트도 괜찮다면 NodeTool(AGPL-3.0), Dagu(GPL-3.0 이상), Windmill(AGPLv3)로 시작하십시오. n8n과 Dify는 제작사가 다른 조건을 밝히고 있어 이 목록에 없습니다.**',
+  leadAnswerBlock: '**허용적 라이선스를 원하면 Langflow(MIT), Kestra(Apache 2.0), Activepieces(커뮤니티 에디션은 MIT)로, 카피레프트도 괜찮다면 NodeTool(AGPL-3.0), Dagu(GPL-3.0 이상), Windmill(AGPLv3, 단 재판매에는 상용 라이선스 필요)로 시작하십시오. n8n과 Dify는 제작사가 다른 조건을 밝히고 있어 이 목록에 없습니다.**',
   quickAnswer: {
     question: '가장 좋은 오픈소스 로컬 AI 워크플로 빌더는 무엇입니까?',
     answer: '필요한 라이선스에 따라 다릅니다. Langflow, Kestra, Activepieces(커뮤니티 에디션), Sim, Self-hosted AI Starter Kit은 MIT나 Apache 2.0이고, NodeTool, Dagu, Windmill은 AGPL이나 GPL의 카피레프트입니다.',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   tldr: {
     title: '핵심 내용',
     one: '제작사가 오픈소스 라이선스와 직접 실행하는 모델을 쓰는 방법을 밝힌 워크플로 빌더 8개를, 라이선스 종류와 엔터프라이즈 부분, 가격과 함께 제작사 페이지와 앱 기록에서 가져와 정리했습니다.',
-    plain: '여기서 오픈소스는 [오픈소스 정의(Open Source Definition)](https://opensource.org/osd)를 따릅니다. 이 정의는 자유로운 재배포와 소스 코드 포함 등을 요구합니다. 상업적 사용이나 호스팅을 제한하는 라이선스(fair-code나 소스 공개형 등)는 세지 않습니다. “로컬”은 빌더를 자신의 기기에서 실행하고, 모델 단계를 같은 기기에서 실행되는 모델로 향하게 할 수 있다는 뜻입니다. 대부분 하이브리드라서 온라인 서비스도 호출할 수 있습니다.',
+    plain: '여기서 오픈소스는 [오픈소스 정의(Open Source Definition)](https://opensource.org/osd)를 따릅니다. 이 정의는 자유로운 재배포와 소스 코드 포함 등을 요구합니다. 상업적 사용이나 호스팅을 제한하는 라이선스(fair-code나 소스 공개형 등)는 세지 않으며, Windmill은 README가 오픈소스 빌드에 AGPLv3를 명시하지만 Community Edition의 재판매나 관리형 서비스 제공을 제한하므로 그 점을 밝히고 목록에 남겼습니다. “로컬”은 빌더를 자신의 기기에서 실행하고, 모델 단계를 같은 기기에서 실행되는 모델로 향하게 할 수 있다는 뜻입니다. 대부분 하이브리드라서 온라인 서비스도 호출할 수 있습니다.',
     items: [
       '허용적 라이선스(MIT, Apache 2.0): {app:langflow}, {app:kestra}, {app:activepieces}, {app:sim}, {app:self-hosted-ai-starter-kit}.',
       '카피레프트 라이선스(AGPL, GPL): {app:nodetool}, {app:dagu}, {app:windmill}.',
-      '오픈코어: {app:kestra}, {app:activepieces}, {app:sim}, {app:windmill}은 별도 조건의 엔터프라이즈 에디션이나 엔터프라이즈 기능도 밝힙니다.',
+      '오픈코어: {app:kestra}, {app:activepieces}, {app:sim}, {app:dagu}, {app:windmill}은 별도 조건의 엔터프라이즈 에디션, 엔터프라이즈 기능 또는 셀프호스팅 라이선스도 밝힙니다.',
       '목록에 없는 것: {app:n8n}(fair-code), {app:dify}(추가 조건이 붙은 Apache 2.0), {app:loors}(소스 공개형). Mac용과 Windows용 목록에 있습니다.',
     ],
   },
@@ -70,7 +70,7 @@ export const copy: ListCopy = {
       role: '설치 프로그램이 있는 AGPL-3.0 데스크톱 스튜디오',
       bestFor: '노드 워크플로가 있는 오픈소스 데스크톱 앱',
       why: '**NodeTool은 노드 기반 AI 워크플로를 위한 무료 오픈소스 데스크톱 앱이며, 라이선스는 AGPL-3.0입니다.** [README](https://github.com/nodetool-ai/nodetool)는 macOS, Windows, Linux와 AGPL-3.0을 밝히고, [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)는 macOS와 Windows용 설치 프로그램과 7777번 포트의 로컬 서버를 소개합니다.',
-      skip: '카피레프트 라이선스를 받아들일 수 없다면 맞지 않습니다. AGPL-3.0은 수정본을 다른 사람에게 제공할 때의 조건을 정하므로, 제품을 만들기 전에 조건을 읽으십시오. 설치 가이드는 일부 엔진에 NVIDIA GPU가 필요하다고도 밝힙니다.',
+      skip: '카피레프트 라이선스를 받아들일 수 없다면 맞지 않습니다. AGPL-3.0은 수정본을 다른 사람에게 제공할 때의 조건을 정하므로, 제품을 만들기 전에 조건을 읽으십시오. [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)는 내 기기에서 이미지·영상을 생성하려면 그래픽 카드가 필요하다고도 밝히고, [고급 설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)는 Windows에서 NVIDIA 카드에는 CUDA 빌드를, AMD 카드에는 CPU를 제시합니다.',
     },
     {
       slug: 'sim',
@@ -84,13 +84,13 @@ export const copy: ListCopy = {
       role: '하나의 프로그램으로 쓰는 GPL-3.0 이상 워크플로 엔진',
       bestFor: '하나의 프로그램으로 실행하는 YAML 워크플로',
       why: '**Dagu는 YAML로 워크플로를 작성하고 웹 UI에서 실행을 확인하는 워크플로 엔진이며, 라이선스는 GPL-3.0 이상입니다.** [README](https://github.com/dagucloud/dagu)는 GPL-3.0 이상을 밝히고 Linux, macOS, Windows를 소개하며, [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models)는 채팅 단계가 기본적으로 같은 기기의 Ollama 서버를 향한다고 설명합니다.',
-      skip: '드래그 앤 드롭 캔버스를 원하거나 카피레프트 라이선스를 받아들일 수 없다면 맞지 않습니다. README는 워크플로를 YAML 파일로 설명하고, GPL은 수정본 배포에 조건을 정합니다. 같은 Local Models 페이지는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고합니다.',
+      skip: 'YAML을 전혀 쓰지 않는 도구를 원하거나 카피레프트 라이선스를 받아들일 수 없다면 맞지 않습니다. README는 워크플로를 YAML 파일로 설명하고, [Web UI 가이드](https://docs.dagu.sh/overview/web-ui)는 캔버스에서 단계를 편집할 수도 있다고 하지만, 워크플로는 YAML 파일로 저장됩니다. GPL은 수정본 배포에 조건을 정합니다. 같은 Local Models 페이지는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고합니다.',
     },
     {
       slug: 'windmill',
       role: '스크립트를 워크플로로 바꾸는 AGPLv3 플랫폼',
       bestFor: '스크립트, 워크플로, 사내 앱을 하나의 플랫폼에서',
-      why: '**Windmill은 스크립트를 워크플로, 사내 앱, AI 단계로 바꾸는 자체 호스팅 플랫폼이며, README는 AGPLv3로 완전한 오픈소스라고 밝힙니다.** [README](https://github.com/windmill-labs/windmill)는 API 클라이언트와 OpenAPI 명세가 Apache 2.0이고, enterprise 기능 플래그 없이 빌드한 바이너리는 AGPLv3의 오픈소스라고 덧붙입니다. [AI 문서](https://www.windmill.dev/docs/core_concepts/ai_generation)는 로컬 모델에는 Custom AI를 선택하고 Ollama 서버 URL을 입력하라고 밝힙니다.',
+      why: '**Windmill은 스크립트를 워크플로, 사내 앱, AI 단계로 바꾸는 자체 호스팅 플랫폼이며, README는 오픈소스 빌드에 AGPLv3를 명시합니다.** [README](https://github.com/windmill-labs/windmill)는 API 클라이언트와 OpenAPI 명세가 Apache 2.0이고, enterprise 기능 플래그 없이 빌드한 바이너리는 AGPLv3의 오픈소스라고 덧붙입니다. [AI 문서](https://www.windmill.dev/docs/core_concepts/ai_generation)는 로컬 모델에는 Custom AI를 선택하고 Ollama 서버 URL을 입력하라고 밝힙니다.',
       skip: '실행하는 모든 것이 오픈소스여야 하거나 재판매할 계획이라면 맞지 않습니다. README는 Community Edition을 재판매하거나 관리형 서비스로 제공하려면 상용 라이선스가 필요하다고 밝히고, Enterprise Edition용 라이선스 키를 언급합니다. 디렉터리 기록은 공식 이미지에 독점 코드가 포함된다고 적고 있으며, AI 문서는 ALLOW_PRIVATE_AI_BASE_URLS를 설정하지 않으면 비공개 URL이나 localhost URL이 거부된다고 밝힙니다.',
     },
     {
@@ -109,16 +109,16 @@ export const copy: ListCopy = {
     title: '라이선스 종류, 엔터프라이즈 부분, 모델 실행 위치, 성숙도로 고르십시오',
     items: [
       '**먼저 라이선스 종류를 보십시오.** MIT와 Apache 2.0은 적은 조건으로 코드를 재사용할 수 있는 허용적 라이선스이고, GPL과 AGPL은 수정본 배포에 조건을 정하는 카피레프트 라이선스이며, AGPL은 그 조건을 수정본을 네트워크로 제공하는 경우까지 넓힙니다.',
-      '**오픈소스가 아닌 부분을 확인하십시오.** Kestra의 README는 Enterprise Edition을 언급하고, Activepieces의 README는 엔터프라이즈 기능에 상용 라이선스를 적용하고, Sim의 README는 엔터프라이즈 폴더에 별도 라이선스를 적용하며, Windmill의 README는 Enterprise Edition용 라이선스 키를 언급합니다. 따라서 오픈소스는 커뮤니티 빌드에만 해당합니다.',
+      '**오픈소스가 아닌 부분을 확인하십시오.** Kestra의 README는 Enterprise Edition을 언급하고, Activepieces의 README는 엔터프라이즈 기능에 상용 라이선스를 적용하고, Sim의 README는 엔터프라이즈 폴더에 별도 라이선스를 적용하며, Dagu의 README는 Dagu Console에 SSO, RBAC, 감사 로그, 인시던트 SaaS 연동, 모니터링을 더하는 셀프호스팅 라이선스를 설명하며, Windmill의 README는 Enterprise Edition용 라이선스 키를 언급합니다. 따라서 오픈소스는 커뮤니티 빌드에만 해당합니다.',
       '**도구가 빠진 이유를 읽으십시오.** n8n의 README는 라이선스를 fair-code로 부르고, Dify의 README는 추가 조건이 붙은 Apache 2.0이라고 하며, Loors의 사이트는 소스 공개형 FSL-1.1-MIT라고 합니다. 이 목록은 이들을 오픈소스로 세지 않으며, [Mac용](/power-local-llm/best-local-ai-workflow-builders-for-mac)과 [Windows용](/power-local-llm/best-local-ai-workflow-builders-for-windows) 목록에 있습니다.',
-      '**오픈소스 정의를 기준으로 삼으십시오.** [오픈소스 정의(Open Source Definition)](https://opensource.org/osd)는 자유로운 재배포, 소스 코드 포함, 사용 분야에 대한 차별 금지 같은 기준을 제시합니다. 상업적 사용을 제한하는 라이선스는 여기에 맞지 않습니다. 일반적인 정보이며 법률 자문이 아닙니다.',
+      '**오픈소스 정의를 기준으로 삼으십시오.** [오픈소스 정의(Open Source Definition)](https://opensource.org/osd)는 자유로운 재배포, 소스 코드 포함, 사용 분야에 대한 차별 금지 같은 기준을 제시합니다. 상업적 사용을 제한하는 라이선스는 여기에 맞지 않으며, Windmill도 일부만 맞습니다. README는 enterprise 플래그 없이 빌드한 바이너리에 AGPLv3를 명시하지만, Community Edition을 판매·재판매하거나 관리형 서비스로 제공하려면 상용 라이선스가 필요하다고 밝힙니다. 일반적인 정보이며 법률 자문이 아닙니다.',
       '**모델이 어디서 실행되는지 정하십시오.** 라이선스는 코드로 무엇을 할 수 있는지를 정할 뿐 데이터가 어디로 가는지를 정하지 않습니다. “실행 방식” 열은 로컬 또는 하이브리드를 보여 주며, 온라인 서비스를 호출하는 단계는 그곳으로 데이터를 보냅니다.',
       '**업데이트 날짜와 성숙도를 보십시오.** 3개월 넘게 업데이트가 없는 앱은 디렉터리 타일에, 추천 앱의 경우 이 페이지에도 경고가 표시되며, Starter Kit의 README는 이 키트가 프로덕션 환경에는 완전히 최적화되어 있지 않다고 밝힙니다.',
     ],
   },
   all: {
     title: '디렉터리의 오픈소스 워크플로 빌더 앱 전체 {N}개',
-    text: '이 표에는 워크플로 및 노드 빌더 카테고리에서 PromptQuorum 리뷰가 있고 기록의 가격이 무료이며 라이선스가 단순한 오픈소스인 앱을 실었습니다. 여기에 기록이 프리미엄 가격이나 엔터프라이즈 추가 부분을 보여 주는 {app:sim}, {app:dagu}, {app:kestra}, {app:activepieces}, {app:windmill}을 더했습니다. YAML 워크플로로 코딩 에이전트를 실행하는 {app:archon}도 들어 있으므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 이미지 생성용 노드 편집기인 {app:comfyui}, n8n을 실행하는 {app:lonelynathan}, 기록이 추가 조건, fair-code, 소스 공개형을 밝히는 {app:n8n}, {app:dify}, {app:loors} 같은 앱은 제외했습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 수정 없이 나타납니다.',
+    text: '이 표에는 워크플로 및 노드 빌더 카테고리에서 PromptQuorum 리뷰가 있고 기록의 가격이 무료이며 라이선스가 단순한 오픈소스인 앱을 실었습니다. 여기에 기록이 프리미엄 가격이나 엔터프라이즈 추가 부분을 보여 주는 {app:sim}, {app:dagu}, {app:kestra}, {app:activepieces}, {app:windmill}을 더했습니다. YAML 워크플로로 코딩 에이전트를 실행하는 {app:archon}도 들어 있으므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 이미지 생성용 노드 편집기인 {app:comfyui}, n8n을 실행하는 {app:lonelynathan}, 기록이 추가 조건, fair-code, 소스 공개형을 밝히는 {app:n8n}, {app:dify}, {app:loors} 같은 앱은 제외했습니다. 표에는 기록이 무료 가격과 단순한 오픈소스 라이선스 표기를 보여 주는 앱과, 위에서 추가로 언급한 앱을 담았습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 수정 없이 나타납니다.',
   },
   method: {
     title: '선정 방법',
@@ -132,7 +132,7 @@ export const copy: ListCopy = {
     title: '흔한 실수',
     items: [
       '**“소스 공개형”을 오픈소스와 같게 보는 것.** fair-code와 소스 공개형 라이선스는 코드를 읽을 수 있게 해 주지만 사용이나 호스팅 방식을 제한할 수 있습니다. n8n의 [README](https://github.com/n8n-io/n8n)는 특징에 “Source Available”을 꼽고 라이선스를 fair-code로 부르며, Loors의 [사이트](https://loors.dev)는 라이선스를 소스 공개형으로 부릅니다.',
-      '**저장소 전체가 오픈소스라고 가정하는 것.** Kestra의 [README](https://github.com/kestra-io/kestra)는 Enterprise Edition을 언급하고, Activepieces의 [README](https://github.com/activepieces/activepieces)는 엔터프라이즈 기능에 상용 라이선스를 적용하고, Sim의 [README](https://github.com/simstudioai/sim)는 엔터프라이즈 폴더에 별도 라이선스를 적용하며, Windmill의 [README](https://github.com/windmill-labs/windmill)는 Enterprise Edition용 라이선스 키를 언급합니다.',
+      '**저장소 전체가 오픈소스라고 가정하는 것.** Kestra의 [README](https://github.com/kestra-io/kestra)는 Enterprise Edition을 언급하고, Activepieces의 [README](https://github.com/activepieces/activepieces)는 엔터프라이즈 기능에 상용 라이선스를 적용하고, Sim의 [README](https://github.com/simstudioai/sim)는 엔터프라이즈 폴더에 별도 라이선스를 적용하며, Dagu의 [README](https://github.com/dagucloud/dagu)는 Dagu Console에 SSO, RBAC, 감사 로그, 인시던트 SaaS 연동, 모니터링을 더하는 셀프호스팅 라이선스를 설명하며, Windmill의 [README](https://github.com/windmill-labs/windmill)는 Enterprise Edition용 라이선스 키를 언급합니다.',
       '**카피레프트를 간과하는 것.** NodeTool은 AGPL-3.0, Dagu는 GPL-3.0 이상, Windmill은 AGPLv3이며, Windmill의 README는 Community Edition을 재판매하거나 관리형 서비스로 제공하려면 상용 라이선스가 필요하다고 밝힙니다. 수정본을 다른 사람에게 제공할 계획이라면 먼저 조건을 읽으십시오.',
       '**컨테이너가 localhost를 가리키게 하는 것.** Docker 안에서 localhost는 컨테이너 자신이며 사용자의 컴퓨터가 아닙니다. Dagu의 [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models)는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고하고, [Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit)는 Mac 사용자에게 OLLAMA_HOST를 11434번 포트의 host.docker.internal로 설정하라고 안내합니다.',
       '**“로컬”이 플로 전체를 포괄한다고 가정하는 것.** 모델 단계만 사용자의 컴퓨터에서 실행될 수 있으며, 메일이나 채팅 도구 같은 온라인 서비스를 호출하는 단계는 그곳으로 데이터를 보냅니다. 플로가 기기 안에 머문다고 믿기 전에 각 단계를 확인하십시오.',
@@ -156,7 +156,7 @@ export const copy: ListCopy = {
     title: '출처',
     items: [
       '각 앱의 공식 웹사이트, README, 문서. 각 추천 항목과 PromptQuorum 리뷰에서 링크합니다.',
-      '추천과 실수 항목에서 인용한 1차 페이지: [Langflow 저장소](https://github.com/langflow-ai/langflow), [설치 가이드](https://docs.langflow.org/get-started-installation), [Ollama 문서](https://docs.langflow.org/bundles-ollama), [Kestra README](https://github.com/kestra-io/kestra), [Windows 가이드](https://kestra.io/docs/installation/windows), [Activepieces README](https://github.com/activepieces/activepieces), [Docker Compose 가이드](https://www.activepieces.com/docs/install/options/docker-compose), [AI 제공자 가이드](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers), [NodeTool README](https://github.com/nodetool-ai/nodetool), [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [Sim README](https://github.com/simstudioai/sim), [셀프호스팅 가이드](https://docs.sim.ai/self-hosting), [Docker 가이드](https://docs.sim.ai/self-hosting/docker), [Dagu README](https://github.com/dagucloud/dagu), [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models), [Windmill README](https://github.com/windmill-labs/windmill), [AI 문서](https://www.windmill.dev/docs/core_concepts/ai_generation), [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit), [n8n README](https://github.com/n8n-io/n8n), [Loors 웹사이트](https://loors.dev).',
+      '추천과 실수 항목에서 인용한 1차 페이지: [Langflow 저장소](https://github.com/langflow-ai/langflow), [설치 가이드](https://docs.langflow.org/get-started-installation), [Ollama 문서](https://docs.langflow.org/bundles-ollama), [Kestra README](https://github.com/kestra-io/kestra), [Windows 가이드](https://kestra.io/docs/installation/windows), [Activepieces README](https://github.com/activepieces/activepieces), [Docker Compose 가이드](https://www.activepieces.com/docs/install/options/docker-compose), [AI 제공자 가이드](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers), [NodeTool README](https://github.com/nodetool-ai/nodetool), [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [고급 설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md), [Sim README](https://github.com/simstudioai/sim), [셀프호스팅 가이드](https://docs.sim.ai/self-hosting), [Docker 가이드](https://docs.sim.ai/self-hosting/docker), [Dagu README](https://github.com/dagucloud/dagu), [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models), [Web UI 가이드](https://docs.dagu.sh/overview/web-ui), [Windmill README](https://github.com/windmill-labs/windmill), [AI 문서](https://www.windmill.dev/docs/core_concepts/ai_generation), [Self-hosted AI Starter Kit README](https://github.com/n8n-io/self-hosted-ai-starter-kit), [n8n README](https://github.com/n8n-io/n8n), [Loors 웹사이트](https://loors.dev).',
       'Open Source Initiative의 [오픈소스 정의](https://opensource.org/osd). 선정 방법 항목에서 기준으로 삼은 문서입니다.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록입니다.',
     ],

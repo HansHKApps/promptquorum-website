@@ -70,6 +70,6 @@ export const app: ToolRecord = {
   compare: { visualBuilder: false, localLlm: true, multiVector: true },
   verdict: 'Best for Python developers who already run RAG or agent pipelines over changing files and want to re-embed only the changed parts, with Ollama or sentence-transformers keeping embeddings on the machine; it is a framework for building pipelines, not a chat app or model runtime, the open-source core needs Python 3.11 to 3.13 and some code, and PromptQuorum has not tested it.',
   lastVerifiedDate: '2026-12-19',
-  lastUpstreamUpdate: '2026-12-17', // GitHub API: cocoindex-io/cocoindex pushed_at 2026-12-17T13:57Z (latest release v1.4.0 2026-12-08), read 2026-12-19
+  lastUpstreamUpdate: '2026-12-25', // GitHub API: latest release v1.4.1 2026-12-23, last push 2026-12-25, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/cocoindex-io/cocoindex',
 }

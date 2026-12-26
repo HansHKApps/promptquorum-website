@@ -39,7 +39,7 @@ export const copy: ListCopy = {
       '**Dockerなしで使えるWindowsアプリ：**{app:nodetool}、Langflow Desktop（{app:langflow}）、{app:loors}。',
       '**コマンドラインに慣れていてYAMLのワークフローを使いたいなら：**インストーラー、PowerShell、Scoopで入る{app:dagu}、またはJARの{app:kestra}。',
       '**WSL 2上のDocker Desktopで構わず、業務アプリ間の自動化が欲しいなら：**{app:n8n}。**ドキュメントとエージェントを持つAIアプリ：**{app:dify}。**オープンソースの自動化：**{app:activepieces}。',
-      '**NVIDIA GPUがあり、アプリ内でローカルエンジンを使いたいなら：**{app:nodetool}にはGPUを必要とするエンジンがあります。ほかの推奨ツールはOllamaなど別のサーバーでモデルを動かします。',
+      '**NVIDIAのグラフィックスカードがあり、アプリ内で画像や動画を生成したいなら：**{app:nodetool}は、ガイドがその作業にグラフィックスカードが必要だと述べています。ほかの推奨ツールはOllamaなど別のサーバーでモデルを動かします。',
       '**自分でステップを決めるエージェント：**[Windows向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-windows)。**モデルにツールを提供するサーバー：**[Windows向けMCPサーバーのリスト](/power-local-llm/best-local-mcp-servers-for-windows)。',
     ],
   },
@@ -49,14 +49,14 @@ export const copy: ListCopy = {
       role: 'Windowsインストーラーがある無料のデスクトップスタジオ',
       bestFor: 'Dockerなしで使えるWindowsアプリ',
       why: '**NodeToolはノードベースのAIワークフローを作る無料のオープンソースのデスクトップアプリで、Windowsではセットアップファイルで導入します。**[README](https://github.com/nodetool-ai/nodetool)はmacOS、Windows、LinuxとAGPL-3.0ライセンスを挙げ、[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)はWindows x64向けのセットアップ.exeと、ポート7777のローカルサーバーを記載しています。',
-      skip: 'どのローカルエンジンもあらゆるPCで動くと期待している場合は向きません。ガイドは、一部のエンジンにNVIDIA GPUが必要だと述べています。多くの業務アプリを連携させることが主な用途の場合も向きません。READMEは、ノードワークフロー、エージェント、メディアエディタを備えたAIスタジオと説明しています。',
+      skip: 'どのローカルエンジンもあらゆるPCで動くと期待している場合は向きません。[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)は、ご自身のマシンでの画像・動画生成にはグラフィックスカードが必要だと述べ、[詳細インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)はWindowsでNVIDIAカードにはCUDAビルド、AMDカードにはCPUを挙げています。多くの業務アプリを連携させることが主な用途の場合も向きません。READMEは、ノードワークフロー、エージェント、メディアエディタを備えたAIスタジオと説明しています。',
     },
     {
       slug: 'dagu',
       role: 'インストーラー、PowerShell、Scoopで入る単体プログラム',
       bestFor: 'インストーラーやScoopで入れるYAMLワークフロー',
       why: '**DaguはYAMLでワークフローを書き、実行の様子をWeb UIで確認できるワークフローエンジンです。**[README](https://github.com/dagucloud/dagu)はLinux、macOS、Windowsで動くと述べ、Windowsインストーラー、PowerShellスクリプト、Scoopを挙げ、ベータ版のデスクトップアプリに触れ、ライセンスをGPL-3.0以降としています。[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)は、チャットのステップが既定で同じマシン上のOllamaサーバーを向くと説明しています。',
-      skip: 'ドラッグ＆ドロップのキャンバスで組み立てたい場合は向きません。READMEはワークフローをYAMLファイルと説明し、ドキュメントによればWeb UIでは実行の確認とYAMLの編集ができます。同じLocal Modelsのページは、localhostがステップを実行するマシンまたはコンテナを指すと注意しています。',
+      skip: 'YAMLをまったく書かずに作りたい場合は向きません。READMEはワークフローをYAMLファイルとして説明しており、[Web UIガイド](https://docs.dagu.sh/overview/web-ui)にはキャンバス上でステップを編集することもできると書かれているものの、ワークフローはYAMLファイルとして保存されます。同じLocal Modelsのページは、localhostがステップを実行するマシンまたはコンテナを指すと注意しています。',
     },
     {
       slug: 'langflow',
@@ -90,7 +90,7 @@ export const copy: ListCopy = {
       slug: 'dify',
       role: 'WSL 2上のDocker Desktopで動かすAIアプリとドキュメントQ&A',
       bestFor: 'チャットアプリ、エージェント、ドキュメント',
-      why: '**Difyは、ワークフロー、エージェント、ドキュメントへの質問応答（RAG）を備えたAIアプリを作るプラットフォームで、WindowsではDocker Composeで動かします。**[Docker Composeガイド](https://docs.dify.ai/en/self-host/quick-start/docker-compose)はWSL 2を使うDocker Desktop for Windowsに触れ、仮想マシンに仮想CPU2つとメモリ8 GiB以上を割り当てるよう求めており、[Ollamaプラグイン](https://marketplace.dify.ai/plugin/langgenius/ollama)はOllamaのチャットモデルと補完モデルを統合します。',
+      why: '**Difyは、ワークフロー、エージェント、ドキュメントへの質問応答（RAG）を備えたAIアプリを作るプラットフォームで、WindowsではDocker Composeで動かします。**[Docker Composeガイド](https://docs.dify.ai/en/self-host/quick-start/docker-compose)はWSL 2を使うDocker Desktop for Windowsに触れ、ソースコードとコンテナーのデータをLinuxファイルシステムに置くよう求め、CPUは2コア以上、RAMは4 GiB以上と記載しており、[Ollamaプラグイン](https://marketplace.dify.ai/plugin/langgenius/ollama)はOllamaのチャットモデルと補完モデルを統合します。',
       skip: '業務アプリ間の定期実行の自動化だけが欲しい場合や、単純なオープンソースのライセンスが必要な場合は向きません。[README](https://github.com/langgenius/dify)はライセンスを追加条件付きのApache 2.0としています。',
     },
     {
@@ -110,7 +110,7 @@ export const copy: ListCopy = {
     items: [
       '**まず導入方法を見てください。**NodeTool、Langflow Desktop、LoorsはWindowsアプリとして、Daguはインストーラー、PowerShell、Scoopで導入し、KestraはJARまたはDockerで動き、n8n、Dify、ActivepiecesはDockerで動きます。Windowsでは通常、Docker DesktopかWSL 2を指します。',
       '**導入にPCが何を求めるかを確認してください。**制限は各開発元が自ら示しています。LoorsはWindows 10/11のx64、Langflow DesktopはMicrosoft C++ Build Toolsが必要になる場合があり、KestraのJARにはJavaランタイムが必要で、ActivepiecesはWSL 2内のDocker Compose v2を求めます。',
-      '**Docker用のメモリを見積もってください。**Difyのガイドは、Docker Desktopの仮想マシンに8 GiB以上、Activepiecesは4 GB以上のRAM、Kestraの各ページは2 vCPU以上と4 GiB以上を求めており、隣で動かすモデルの分はそれとは別です。',
+      '**Docker用のメモリを見積もってください。**Difyのガイドは4 GiB以上のRAM、Activepiecesは4 GB以上のRAM、Kestraの各ページは2 vCPU以上と4 GiB以上を求めており、隣で動かすモデルの分はそれとは別です。',
       '**モデルをどこで動かすかを決めてください。**n8nとLangflowのOllamaのページはlocalhostのアドレスを示しますが、Dockerコンテナの中のlocalhostはコンテナ自身です。Docker外のWindowsで動くモデルには、コンテナから届くアドレスが必要です。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのツールはホスト型モデルやオンラインサービスも呼び出せます。',
       '**ライセンスを読んでください。**選択肢はMITやApache 2.0から、GPL-3.0以降、AGPL-3.0、フェアコード、ソース公開型の条件まで幅広く、条件によっては商用利用や他者へのホスティングが制限される場合があります。製品を作る前に必ず読んでください。',
       '**更新日と成熟度を見てください。**3か月以上更新のないアプリには、ディレクトリのタイルと、推奨アプリの場合はこのページに警告が表示されます。Loorsはアルファ版と明記し、Kestraのガイドはserver localをテスト用モードと説明しています。',
@@ -118,7 +118,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'ディレクトリにあるWindows向けワークフローアプリ全{N}本',
-    text: 'この表は、ワークフロー／ノードビルダーのタグが付き、記録のプラットフォームにWindowsがあるPromptQuorumレビュー済みアプリをすべて載せ、開発元がWindowsでの導入方法を説明していても記録のプラットフォームが異なる{app:langflow}、{app:dify}、{app:activepieces}も加えています。{app:windmill}のようなコード中心のエンジン、YAMLのワークフローでコーディングエージェントを動かす{app:archon}、{app:bisheng}、{app:fastgpt}、{app:ruoyi-ai}のようなエンタープライズ向けプラットフォームも含まれるため、プラットフォーム、動作環境、向いている用途の列で絞り込んでください。プラットフォームとライセンスはPromptQuorumのテストではなく記録によるもので、表はディレクトリから自動で埋まるため、新しいアプリは手作業なしで追加されます。',
+    text: 'この表は、ワークフロー／ノードビルダーのタグが付き、記録のプラットフォームにWindowsがあるPromptQuorumレビュー済みアプリをすべて載せ、開発元がWindowsでの導入方法を説明していても記録のプラットフォームが異なる{app:activepieces}も加えています。{app:windmill}のようなコード中心のエンジン、YAMLのワークフローでコーディングエージェントを動かす{app:archon}、{app:bisheng}、{app:fastgpt}、{app:ruoyi-ai}のようなエンタープライズ向けプラットフォームも含まれるため、プラットフォーム、動作環境、向いている用途の列で絞り込んでください。プラットフォームとライセンスはPromptQuorumのテストではなく記録によるもので、表はディレクトリから自動で埋まるため、新しいアプリは手作業なしで追加されます。',
   },
   method: {
     title: '選定方法',
@@ -145,9 +145,9 @@ export const copy: ListCopy = {
       { q: 'Windowsで最も使いやすいローカルAIワークフロー作成ツールはどれですか。', a: '導入方法の好みで変わります。NodeToolとLangflow DesktopはWindowsに入れて使うアプリ、Daguはインストーラー、PowerShell、Scoopで導入でき、KestraはJava JARまたはDockerで動き、n8n、Dify、ActivepiecesはDocker DesktopまたはWSL 2上で動かします。それぞれの理由は上の推奨で説明しています。' },
       { q: 'Windowsでワークフロー作成ツールを動かすにはDockerやWSL 2が必要ですか。', a: 'すべてに必要なわけではありません。開発元によれば、NodeTool、Langflow Desktop、LoorsはWindowsアプリとして入り、Daguにはインストーラー、PowerShell、Scoopの方法があり、KestraにはスタンドアロンJARがあります。一方、DifyはWSL 2上のDocker Desktop、ActivepiecesはWSL 2を挙げ、n8nはDockerで動きます。' },
       { q: 'Docker内のワークフローから、自分のPCで動くOllamaを使えますか。', a: 'コンテナからPCに届く場合に限ります。コンテナの中でlocalhostはコンテナ自身なので、n8nの既定のhttp://localhost:11434のようなアドレスは、WindowsのOllamaを指しません。コンテナから届くアドレスを使い、ツールのドキュメントで設定を探してください。PromptQuorumはこれらの接続をテストしていません。' },
-      { q: 'NVIDIA GPUなしで動くのはどのツールですか。', a: 'このリストのために読んだページでは、ワークフロー作成ツール自体にGPU要件は示されていません。ただしNodeToolのガイドは、一部のエンジンにNVIDIA GPUが必要だと述べています。モデルの速度は接続するOllamaなどのモデルサーバーによって変わり、PromptQuorumは計測していません。' },
+      { q: 'NVIDIA GPUなしで動くのはどのツールですか。', a: 'このリストのために読んだページでは、ワークフロー作成ツール自体にGPU要件は示されていません。ただしNodeToolのガイドは、ご自身のマシンでの画像・動画生成にはグラフィックスカードが必要だと述べ、GPUの表はWindowsでNVIDIAカードにはCUDAビルド、AMDカードにはCPUを挙げています。モデルの速度は接続するOllamaなどのモデルサーバーによって変わり、PromptQuorumは計測していません。' },
       { q: 'このうち無料でオープンソースのものはどれですか。', a: '開発元が示すライセンスは、AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、Apache 2.0（Kestra）、コミュニティ版のMIT（Activepieces）、Sustainable Use Licenseのフェアコード（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loorsは無料、残りの5本はフリーミアムに分類されています。ライセンスの詳細は[オープンソース向けリスト](/power-local-llm/best-local-ai-workflow-builders-open-source)で扱います。' },
-      { q: 'WindowsでDockerにどのくらいメモリを割り当てるべきですか。', a: '開発元の案内に従ってください。Difyのガイドは、Docker Desktopの仮想マシンに仮想CPU2つとメモリ8 GiB以上を、Activepiecesは2 vCPU以上と4 GB以上のRAMを求めています。同じPCでOllamaが提供するモデルには別にメモリが必要で、必要量はモデルによります。' },
+      { q: 'WindowsでDockerにどのくらいメモリを割り当てるべきですか。', a: '開発元の案内に従ってください。Difyのガイドは、CPU2コア以上とRAM 4 GiB以上を、Activepiecesは2 vCPU以上と4 GB以上のRAMを求めています。同じPCでOllamaが提供するモデルには別にメモリが必要で、必要量はモデルによります。' },
       { q: 'n8nにWindows用のインストーラーはありますか。', a: 'このリストのために読んだページは、n8nのWindowsでの利用をDocker Desktop経由と説明しており、npmガイドは3.0以降がnpmで公開されないと述べています。方法は変わる場合があるため、開発元のインストールページで最新の手順を確認してください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリと提携関係になく、ここにあるリンクから手数料は発生しません。' },
     ],
@@ -156,7 +156,7 @@ export const copy: ListCopy = {
     title: '情報源',
     items: [
       '各アプリの公式サイト、README、ドキュメント（推奨とPromptQuorumのレビューからリンク）。',
-      '推奨と間違いの項目で引用した一次ページ：[NodeTool README](https://github.com/nodetool-ai/nodetool)と[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[Dagu README](https://github.com/dagucloud/dagu)と[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)、[Langflowのインストールガイド](https://docs.langflow.org/get-started-installation)と[Ollamaのドキュメント](https://docs.langflow.org/bundles-ollama)、[Loorsのサイト](https://loors.dev)、[Kestra README](https://github.com/kestra-io/kestra)と[Windows向けガイド](https://kestra.io/docs/installation/windows)、[n8n README](https://github.com/n8n-io/n8n)、[n8nのDockerガイド](https://docs.n8n.io/hosting/installation/docker/)、[npmガイド](https://docs.n8n.io/hosting/installation/npm/)、[Ollama認証情報のページ](https://docs.n8n.io/integrations/builtin/credentials/ollama/)、[Dify README](https://github.com/langgenius/dify)、[DifyのDocker Composeガイド](https://docs.dify.ai/en/self-host/quick-start/docker-compose)と[Ollamaプラグイン](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Activepieces README](https://github.com/activepieces/activepieces)、[Docker Composeガイド](https://www.activepieces.com/docs/install/options/docker-compose)、[AIプロバイダーのガイド](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)。',
+      '推奨と間違いの項目で引用した一次ページ：[NodeTool README](https://github.com/nodetool-ai/nodetool)と[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[詳細インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)、[Dagu README](https://github.com/dagucloud/dagu)、[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)、[Web UIガイド](https://docs.dagu.sh/overview/web-ui)、[Langflowのインストールガイド](https://docs.langflow.org/get-started-installation)と[Ollamaのドキュメント](https://docs.langflow.org/bundles-ollama)、[Loorsのサイト](https://loors.dev)、[Kestra README](https://github.com/kestra-io/kestra)と[Windows向けガイド](https://kestra.io/docs/installation/windows)、[n8n README](https://github.com/n8n-io/n8n)、[n8nのDockerガイド](https://docs.n8n.io/hosting/installation/docker/)、[npmガイド](https://docs.n8n.io/hosting/installation/npm/)、[Ollama認証情報のページ](https://docs.n8n.io/integrations/builtin/credentials/ollama/)、[Dify README](https://github.com/langgenius/dify)、[DifyのDocker Composeガイド](https://docs.dify.ai/en/self-host/quick-start/docker-compose)と[Ollamaプラグイン](https://marketplace.dify.ai/plugin/langgenius/ollama)、[Activepieces README](https://github.com/activepieces/activepieces)、[Docker Composeガイド](https://www.activepieces.com/docs/install/options/docker-compose)、[AIプロバイダーのガイド](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み込む記録。',
     ],
   },

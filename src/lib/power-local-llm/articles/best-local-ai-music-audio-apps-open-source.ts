@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Free Voice and Music Studio Under Apache-2.0`,
         content: [
-          `**YoVoice is a free desktop studio for speech, voice cloning and music generation under the Apache-2.0 licence.** Its [repository](https://github.com/leemysw/yovoice) carries Apache-2.0, and [the maker’s site](https://yovoice.leemysw.com) lists desktop builds for Windows and macOS and names music models such as ACE-Step 1.5, YuE2 and Stable Audio 3.`,
+          `**YoVoice is a free desktop studio for speech, voice cloning and music generation under the Apache-2.0 licence.** Its [repository](https://github.com/leemysw/yovoice) carries Apache-2.0, and [the maker’s site](https://yovoice.leemysw.com/en/) lists desktop builds for Windows, macOS and Linux (x64) and names music models such as ACE-Step 1.5, YuE2 and Stable Audio 3.`,
           `${factsLine('yovoice', 'en', LABELS.en)}`,
           `Skip it if every model has to allow commercial use: the site lists several model weights as non-commercial (OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor and Breeze TTS 2) and puts Stable Audio 3 under Stability’s community licence. It says commercial use of the output depends on each model’s licence and on your rights to the reference audio, voice and materials.`,
         ],
@@ -606,9 +606,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: Free Guitar Amp Plug-In Under an MIT Licence`,
         content: [
-          `**Neural Amp Modeler is a free plug-in that uses neural networks to model guitar amps and pedals.** [The maker’s site](https://www.neuralampmodeler.com) calls it a free and open-source amp modeling plugin, and the [plug-in repository](https://github.com/sdatkinson/NeuralAmpModelerPlugin) carries the MIT licence and lists VST3 for Windows 10 and VST3 and AudioUnit for macOS.`,
+          `**Neural Amp Modeler is a free plug-in that uses neural networks to model guitar amps and pedals.** [The maker’s site](https://www.neuralampmodeler.com) calls it a free and open-source amp modeling plugin, and the [plug-in repository](https://github.com/sdatkinson/NeuralAmpModelerPlugin) carries the MIT licence and lists VST3 for Windows 10 or later and VST3 and AudioUnit for macOS.`,
           `${factsLine('neural-amp-modeler', 'en', LABELS.en)}`,
-          `Skip it if you want music from a prompt: the plug-in processes a guitar you play. The repository licence covers the plug-in, so check the terms of any amp model file you download from someone else before you share it.`,
+          `Skip it if you want music from a prompt: the plug-in processes a guitar you play. The repository licence covers the plug-in, so check the terms of any amp model file you download from someone else before you share it. The plug-in README points to pre-built installers from Gateway, a fork on the maker’s site; this page did not check Gateway’s licence.`,
         ],
       },
       pick_openutau: {
@@ -659,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Common Mistakes`,
         items: [
           `**Assuming an open-source licence covers the models.** The [Ultimate Vocal Remover LICENSE](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE) says it covers the UVR code only and that each model keeps its own licence, the [Remiqora README](https://github.com/inikolax/remiqora) lists the licence of each engine, and the [NeuralNote README](https://github.com/DamRsn/NeuralNote) says its MuScriptor weights are CC BY-NC 4.0 although the code is Apache-2.0.`,
-          `**Assuming a free app means free rights to the result.** The Remiqora README says a generated track is covered by the licence of the model that made it and reports the ACE-Step 1.5 authors’ warning about unintentional copyright infringement through stylistic similarity, [Mirli’s README](https://github.com/mirli-ai/soundbox) marks some models as limited by revenue or non-commercial, and [YoVoice’s site](https://yovoice.leemysw.com) says commercial use depends on each model’s licence and on your rights to the reference audio and voice. A recording you split may also belong to someone else, so check both before you publish or sell anything. This is general information, not legal advice.`,
+          `**Assuming a free app means free rights to the result.** The Remiqora README says a generated track is covered by the licence of the model that made it and reports the ACE-Step 1.5 authors’ warning about unintentional copyright infringement through stylistic similarity, [Mirli’s README](https://github.com/mirli-ai/soundbox) marks some models as limited by revenue or non-commercial, and [YoVoice’s site](https://yovoice.leemysw.com/en/) says commercial use depends on each model’s licence and on your rights to the reference audio and voice. A recording you split may also belong to someone else, so check both before you publish or sell anything. This is general information, not legal advice.`,
           `**Copying a real person’s voice or an artist’s sound without permission.** YoVoice’s site says to make sure you hold the necessary rights to the reference audio, voice and materials before commercial use. Voice, name and likeness rights can differ by country. The pages read for this list describe model licences, and PromptQuorum did not look into what data any model was trained on; the Remiqora README says the licence of the Demucs weights it uses for stems is unclear because part of their training data was research-only. This is general information, not legal advice.`,
           `**Treating AGPL-3.0 like MIT.** [AudioSmith’s repository](https://github.com/hehehai/AudioSmith) carries the AGPL-3.0, a copyleft licence, so read its terms before you build on the code. This is general information, not legal advice.`,
           `**Assuming “local” means nothing goes online.** Check the Runs column and the app’s own notes: Mirli’s site and the AudioSmith README mention a daily update check, and the [AudioGhost README](https://github.com/0x0funky/audioghost-ai) describes a separate AudioGhost Cloud that runs in the browser on the maker’s GPUs.`,
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Kostenloses Stimm- und Musikstudio unter Apache-2.0`,
         content: [
-          `**YoVoice ist ein kostenloses Desktop-Studio für Sprache, Stimmklonen und Musikerzeugung unter der Apache-2.0-Lizenz.** Das [Repository](https://github.com/leemysw/yovoice) trägt Apache-2.0, und die [Website des Herstellers](https://yovoice.leemysw.com) nennt Desktop-Versionen für Windows und macOS und führt Musikmodelle wie ACE-Step 1.5, YuE2 und Stable Audio 3 auf.`,
+          `**YoVoice ist ein kostenloses Desktop-Studio für Sprache, Stimmklonen und Musikerzeugung unter der Apache-2.0-Lizenz.** Das [Repository](https://github.com/leemysw/yovoice) trägt Apache-2.0, und die [Website des Herstellers](https://yovoice.leemysw.com/de/) nennt Desktop-Versionen für Windows, macOS und Linux (x64) und führt Musikmodelle wie ACE-Step 1.5, YuE2 und Stable Audio 3 auf.`,
           `${factsLine('yovoice', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn jedes Modell kommerzielle Nutzung erlauben muss: Die Website führt mehrere Modellgewichte als nicht kommerziell auf (OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor und Breeze TTS 2) und stellt Stable Audio 3 unter Stabilitys Community-Lizenz. Sie sagt, dass die kommerzielle Nutzung der Ausgabe von der Lizenz des jeweiligen Modells und von Ihren Rechten an Referenzaudio, Stimme und Material abhängt.`,
         ],
@@ -880,9 +880,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: Kostenloses Gitarrenverstärker-Plug-in unter MIT-Lizenz`,
         content: [
-          `**Neural Amp Modeler ist ein kostenloses Plug-in, das mit neuronalen Netzen Gitarrenverstärker und Pedale nachbildet.** Die [Website des Herstellers](https://www.neuralampmodeler.com) nennt es ein kostenloses Open-Source-Plug-in für Verstärkermodelle, und das [Plug-in-Repository](https://github.com/sdatkinson/NeuralAmpModelerPlugin) trägt die MIT-Lizenz und nennt VST3 für Windows 10 sowie VST3 und AudioUnit für macOS.`,
+          `**Neural Amp Modeler ist ein kostenloses Plug-in, das mit neuronalen Netzen Gitarrenverstärker und Pedale nachbildet.** Die [Website des Herstellers](https://www.neuralampmodeler.com) nennt es ein kostenloses Open-Source-Plug-in für Verstärkermodelle, und das [Plug-in-Repository](https://github.com/sdatkinson/NeuralAmpModelerPlugin) trägt die MIT-Lizenz und nennt VST3 für Windows 10 oder neuer sowie VST3 und AudioUnit für macOS.`,
           `${factsLine('neural-amp-modeler', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Musik aus einem Prompt wollen: Das Plug-in verarbeitet eine Gitarre, die Sie spielen. Die Lizenz des Repositorys gilt für das Plug-in; prüfen Sie daher die Bedingungen jeder Verstärkermodell-Datei, die Sie von jemand anderem laden, bevor Sie sie weitergeben.`,
+          `Verzichten Sie darauf, wenn Sie Musik aus einem Prompt wollen: Das Plug-in verarbeitet eine Gitarre, die Sie spielen. Die Lizenz des Repositorys gilt für das Plug-in; prüfen Sie daher die Bedingungen jeder Verstärkermodell-Datei, die Sie von jemand anderem laden, bevor Sie sie weitergeben. Die README des Plug-ins verweist für fertige Installationspakete auf Gateway, einen Fork auf der Website des Herstellers; die Lizenz von Gateway hat diese Seite nicht geprüft.`,
         ],
       },
       pick_openutau: {
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufige Fehler`,
         items: [
           `**Annehmen, dass eine Open-Source-Lizenz die Modelle abdeckt.** Laut [LICENSE von Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE) deckt sie nur den UVR-Code ab, und jedes Modell behält seine eigene Lizenz, die [README von Remiqora](https://github.com/inikolax/remiqora) führt die Lizenz jeder Engine auf, und laut [README von NeuralNote](https://github.com/DamRsn/NeuralNote) stehen die MuScriptor-Gewichte unter CC BY-NC 4.0, obwohl der Code unter Apache-2.0 steht.`,
-          `**Annehmen, dass eine kostenlose App kostenlose Rechte am Ergebnis bedeutet.** Laut README von Remiqora steht ein erzeugter Titel unter der Lizenz des Modells, das ihn erzeugt hat, und sie gibt die Warnung der ACE-Step-1.5-Autoren vor unbeabsichtigten Urheberrechtsverletzungen durch stilistische Ähnlichkeit wieder, laut [README von Mirli](https://github.com/mirli-ai/soundbox) sind manche Modelle umsatzabhängig begrenzt oder nicht kommerziell, und laut [Website von YoVoice](https://yovoice.leemysw.com) hängt die kommerzielle Nutzung von der Lizenz des jeweiligen Modells und von Ihren Rechten an Referenzaudio und Stimme ab. Eine Aufnahme, die Sie trennen, kann außerdem jemand anderem gehören; prüfen Sie beides, bevor Sie etwas veröffentlichen oder verkaufen. Das sind allgemeine Informationen, keine Rechtsberatung.`,
+          `**Annehmen, dass eine kostenlose App kostenlose Rechte am Ergebnis bedeutet.** Laut README von Remiqora steht ein erzeugter Titel unter der Lizenz des Modells, das ihn erzeugt hat, und sie gibt die Warnung der ACE-Step-1.5-Autoren vor unbeabsichtigten Urheberrechtsverletzungen durch stilistische Ähnlichkeit wieder, laut [README von Mirli](https://github.com/mirli-ai/soundbox) sind manche Modelle umsatzabhängig begrenzt oder nicht kommerziell, und laut [Website von YoVoice](https://yovoice.leemysw.com/de/) hängt die kommerzielle Nutzung von der Lizenz des jeweiligen Modells und von Ihren Rechten an Referenzaudio und Stimme ab. Eine Aufnahme, die Sie trennen, kann außerdem jemand anderem gehören; prüfen Sie beides, bevor Sie etwas veröffentlichen oder verkaufen. Das sind allgemeine Informationen, keine Rechtsberatung.`,
           `**Die Stimme einer realen Person oder den Klang eines Künstlers ohne Erlaubnis nachbilden.** Laut Website von YoVoice sollen Sie vor kommerzieller Nutzung sicherstellen, dass Ihnen die nötigen Rechte an Referenzaudio, Stimme und Material zustehen. Rechte an Stimme, Namen und Abbild können sich je nach Land unterscheiden. Die für diese Liste gelesenen Seiten beschreiben Modelllizenzen, und PromptQuorum hat nicht geprüft, mit welchen Daten ein Modell trainiert wurde; laut README von Remiqora ist die Lizenz der Demucs-Gewichte, die es für Stems nutzt, unklar, weil ein Teil ihrer Trainingsdaten nur für die Forschung nutzbar war. Das sind allgemeine Informationen, keine Rechtsberatung.`,
           `**Die AGPL-3.0 wie MIT behandeln.** Das [Repository von AudioSmith](https://github.com/hehehai/AudioSmith) trägt die AGPL-3.0, eine Copyleft-Lizenz; lesen Sie daher ihre Bedingungen, bevor Sie auf dem Code aufbauen. Das sind allgemeine Informationen, keine Rechtsberatung.`,
           `**„Lokal“ mit „nichts geht ins Netz“ gleichsetzen.** Prüfen Sie die Spalte „Ausführung“ und die Hinweise der App: Die Website von Mirli und die README von AudioSmith erwähnen eine tägliche Update-Abfrage, und die [README von AudioGhost](https://github.com/0x0funky/audioghost-ai) beschreibt ein getrenntes AudioGhost Cloud, das im Browser auf den GPUs des Herstellers läuft.`,
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Studio de voix et de musique gratuit sous Apache-2.0`,
         content: [
-          `**YoVoice est un studio de bureau gratuit pour la parole, le clonage de voix et la création de musique sous licence Apache-2.0.** Son [dépôt](https://github.com/leemysw/yovoice) porte Apache-2.0, et le [site de l’auteur](https://yovoice.leemysw.com) indique des versions de bureau pour Windows et macOS et nomme des modèles de musique comme ACE-Step 1.5, YuE2 et Stable Audio 3.`,
+          `**YoVoice est un studio de bureau gratuit pour la parole, le clonage de voix et la création de musique sous licence Apache-2.0.** Son [dépôt](https://github.com/leemysw/yovoice) porte Apache-2.0, et le [site de l’auteur](https://yovoice.leemysw.com/fr/) indique des versions de bureau pour Windows, macOS et Linux (x64) et nomme des modèles de musique comme ACE-Step 1.5, YuE2 et Stable Audio 3.`,
           `${factsLine('yovoice', 'fr', LABELS.fr)}`,
           `Passez votre chemin si chaque modèle doit autoriser l’usage commercial : le site classe plusieurs poids de modèles comme non commerciaux (OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor et Breeze TTS 2) et place Stable Audio 3 sous la licence communautaire de Stability. Il dit que l’usage commercial du résultat dépend de la licence de chaque modèle et de vos droits sur l’audio de référence, la voix et les contenus.`,
         ],
@@ -1154,9 +1154,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: Plug-in d’ampli de guitare gratuit sous licence MIT`,
         content: [
-          `**Neural Amp Modeler est un plug-in gratuit qui modélise des amplis et des pédales de guitare avec des réseaux de neurones.** Le [site de l’auteur](https://www.neuralampmodeler.com) l’appelle un plug-in de modélisation d’amplis gratuit et open source, et le [dépôt du plug-in](https://github.com/sdatkinson/NeuralAmpModelerPlugin) porte la licence MIT et indique VST3 pour Windows 10 ainsi que VST3 et AudioUnit pour macOS.`,
+          `**Neural Amp Modeler est un plug-in gratuit qui modélise des amplis et des pédales de guitare avec des réseaux de neurones.** Le [site de l’auteur](https://www.neuralampmodeler.com) l’appelle un plug-in de modélisation d’amplis gratuit et open source, et le [dépôt du plug-in](https://github.com/sdatkinson/NeuralAmpModelerPlugin) porte la licence MIT et indique VST3 pour Windows 10 ou version ultérieure ainsi que VST3 et AudioUnit pour macOS.`,
           `${factsLine('neural-amp-modeler', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez de la musique à partir d’un prompt : le plug-in traite une guitare que vous jouez. La licence du dépôt couvre le plug-in ; vérifiez donc les conditions de tout fichier de modèle d’ampli téléchargé auprès de quelqu’un d’autre avant de le partager.`,
+          `Passez votre chemin si vous voulez de la musique à partir d’un prompt : le plug-in traite une guitare que vous jouez. La licence du dépôt couvre le plug-in ; vérifiez donc les conditions de tout fichier de modèle d’ampli téléchargé auprès de quelqu’un d’autre avant de le partager. Le README du plug-in renvoie vers des installateurs précompilés de Gateway, un fork hébergé sur le site de l’auteur ; cette page n’a pas vérifié la licence de Gateway.`,
         ],
       },
       pick_openutau: {
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erreurs fréquentes`,
         items: [
           `**Croire qu’une licence open source couvre les modèles.** Selon le [fichier LICENSE d’Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE), elle ne couvre que le code d’UVR et chaque modèle garde sa propre licence, le [README de Remiqora](https://github.com/inikolax/remiqora) indique la licence de chaque moteur, et selon le [README de NeuralNote](https://github.com/DamRsn/NeuralNote), les poids MuScriptor sont sous CC BY-NC 4.0 alors que le code est sous Apache-2.0.`,
-          `**Croire qu’une application gratuite donne des droits gratuits sur le résultat.** Le README de Remiqora dit qu’un morceau généré relève de la licence du modèle qui l’a produit et reprend l’avertissement des auteurs d’ACE-Step 1.5 sur une violation involontaire du droit d’auteur par ressemblance de style, le [README de Mirli](https://github.com/mirli-ai/soundbox) signale certains modèles comme limités selon le chiffre d’affaires ou non commerciaux, et le [site de YoVoice](https://yovoice.leemysw.com) dit que l’usage commercial dépend de la licence de chaque modèle et de vos droits sur l’audio de référence et la voix. Un enregistrement que vous séparez peut aussi appartenir à quelqu’un d’autre ; vérifiez les deux avant de publier ou de vendre quoi que ce soit. Ce sont des informations générales, pas un conseil juridique.`,
+          `**Croire qu’une application gratuite donne des droits gratuits sur le résultat.** Le README de Remiqora dit qu’un morceau généré relève de la licence du modèle qui l’a produit et reprend l’avertissement des auteurs d’ACE-Step 1.5 sur une violation involontaire du droit d’auteur par ressemblance de style, le [README de Mirli](https://github.com/mirli-ai/soundbox) signale certains modèles comme limités selon le chiffre d’affaires ou non commerciaux, et le [site de YoVoice](https://yovoice.leemysw.com/fr/) dit que l’usage commercial dépend de la licence de chaque modèle et de vos droits sur l’audio de référence et la voix. Un enregistrement que vous séparez peut aussi appartenir à quelqu’un d’autre ; vérifiez les deux avant de publier ou de vendre quoi que ce soit. Ce sont des informations générales, pas un conseil juridique.`,
           `**Copier la voix d’une personne réelle ou le son d’un artiste sans autorisation.** Le site de YoVoice dit de vous assurer que vous détenez les droits nécessaires sur l’audio de référence, la voix et les contenus avant un usage commercial. Les droits sur la voix, le nom et l’image peuvent différer selon les pays. Les pages lues pour cette liste décrivent des licences de modèles, et PromptQuorum n’a pas examiné les données d’entraînement d’un modèle ; selon le README de Remiqora, la licence des poids Demucs qu’il utilise pour les stems est peu claire parce qu’une partie de leurs données d’entraînement était réservée à la recherche. Ce sont des informations générales, pas un conseil juridique.`,
           `**Traiter l’AGPL-3.0 comme la MIT.** Le [dépôt d’AudioSmith](https://github.com/hehehai/AudioSmith) porte l’AGPL-3.0, une licence copyleft ; lisez donc ses conditions avant de vous appuyer sur le code. Ce sont des informations générales, pas un conseil juridique.`,
           `**Croire que « local » veut dire que rien ne va en ligne.** Consultez la colonne « Exécution » et les notes de l’appli : le site de Mirli et le README d’AudioSmith mentionnent une vérification quotidienne des mises à jour, et le [README d’AudioGhost](https://github.com/0x0funky/audioghost-ai) décrit un AudioGhost Cloud distinct, exécuté dans le navigateur sur les GPU de l’auteur.`,
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Apache-2.0の無料の音声・音楽スタジオ`,
         content: [
-          `**YoVoiceは、音声、声のクローン、音楽生成のためのApache-2.0ライセンスの無料デスクトップスタジオです。** [リポジトリ](https://github.com/leemysw/yovoice)はApache-2.0で、[開発者のサイト](https://yovoice.leemysw.com)はWindowsとmacOS向けのデスクトップ版を案内し、ACE-Step 1.5、YuE2、Stable Audio 3などの音楽モデルを挙げています。`,
+          `**YoVoiceは、音声、声のクローン、音楽生成のためのApache-2.0ライセンスの無料デスクトップスタジオです。** [リポジトリ](https://github.com/leemysw/yovoice)はApache-2.0で、[開発者のサイト](https://yovoice.leemysw.com/ja/)はWindows、macOS、Linux（x64）向けのデスクトップ版を案内し、ACE-Step 1.5、YuE2、Stable Audio 3などの音楽モデルを挙げています。`,
           `${factsLine('yovoice', 'ja', LABELS.ja)}`,
           `すべてのモデルで商用利用が許可される必要がある場合は見送ってください。サイトは複数のモデルの重み（OmniVoice、YuE2、Voxtral、Fish Audio S2 Pro、MuScriptor、Breeze TTS 2）を非商用とし、Stable Audio 3をStabilityのコミュニティライセンスに分類しています。出力の商用利用は各モデルのライセンスと、参照音声、声、素材に対するあなたの権利に左右されるとしています。`,
         ],
@@ -1428,9 +1428,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: MITライセンスの無料ギターアンプ・プラグイン`,
         content: [
-          `**Neural Amp Modelerは、ニューラルネットワークでギターアンプとペダルをモデリングする無料のプラグインです。** [開発者のサイト](https://www.neuralampmodeler.com)は無料のオープンソースのアンプモデリングプラグインと紹介し、[プラグインのリポジトリ](https://github.com/sdatkinson/NeuralAmpModelerPlugin)はMITライセンスで、Windows 10向けのVST3と、macOS向けのVST3とAudioUnitを案内しています。`,
+          `**Neural Amp Modelerは、ニューラルネットワークでギターアンプとペダルをモデリングする無料のプラグインです。** [開発者のサイト](https://www.neuralampmodeler.com)は無料のオープンソースのアンプモデリングプラグインと紹介し、[プラグインのリポジトリ](https://github.com/sdatkinson/NeuralAmpModelerPlugin)はMITライセンスで、Windows 10以降向けのVST3と、macOS向けのVST3とAudioUnitを案内しています。`,
           `${factsLine('neural-amp-modeler', 'ja', LABELS.ja)}`,
-          `プロンプトから音楽を作りたい場合は見送ってください。このプラグインは自分で弾くギターの音を処理します。リポジトリのライセンスはプラグインに適用されるため、他の人からダウンロードしたアンプモデルのファイルを共有する前に、その条件を確認してください。`,
+          `プロンプトから音楽を作りたい場合は見送ってください。このプラグインは自分で弾くギターの音を処理します。リポジトリのライセンスはプラグインに適用されるため、他の人からダウンロードしたアンプモデルのファイルを共有する前に、その条件を確認してください。プラグインのREADMEは、開発者のサイトにあるフォークのGatewayが提供するビルド済みインストーラーを案内しています。このページはGatewayのライセンスを確認していません。`,
         ],
       },
       pick_openutau: {
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある間違い`,
         items: [
           `**オープンソースのライセンスがモデルにも及ぶと考えること。**[Ultimate Vocal RemoverのLICENSE](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE)によると、それはUVRのコードのみに適用され、各モデルは別のライセンスを持ちます。[RemiqoraのREADME](https://github.com/inikolax/remiqora)は各エンジンのライセンスを載せ、[NeuralNoteのREADME](https://github.com/DamRsn/NeuralNote)によると、コードはApache-2.0でもMuScriptorの重みはCC BY-NC 4.0です。`,
-          `**無料のアプリなら出力の権利も自由だと考えること。**RemiqoraのREADMEは、生成された曲はそれを作ったモデルのライセンスに従うとし、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告を伝えています。[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルを売上による制限つきまたは非商用とし、[YoVoiceのサイト](https://yovoice.leemysw.com)は商用利用が各モデルのライセンスと、参照音声や声に対するあなたの権利に左右されるとしています。分離する録音がほかの人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。`,
+          `**無料のアプリなら出力の権利も自由だと考えること。**RemiqoraのREADMEは、生成された曲はそれを作ったモデルのライセンスに従うとし、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告を伝えています。[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルを売上による制限つきまたは非商用とし、[YoVoiceのサイト](https://yovoice.leemysw.com/ja/)は商用利用が各モデルのライセンスと、参照音声や声に対するあなたの権利に左右されるとしています。分離する録音がほかの人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。`,
           `**実在の人物の声やアーティストの音を許可なく真似ること。**YoVoiceのサイトは、商用利用の前に参照音声、声、素材に必要な権利を持っているか確認するよう述べています。声、名前、肖像に関する権利は国によって異なる場合があります。このリストのために読んだページはモデルのライセンスを説明するもので、PromptQuorumはモデルの学習データを調べていません。RemiqoraのREADMEは、ステム分離に使うDemucsの重みのライセンスは、学習データの一部が研究用に限られていたため明確でないと述べています。これは一般的な情報であり、法的助言ではありません。`,
           `**AGPL-3.0をMITと同じように扱うこと。**[AudioSmithのリポジトリ](https://github.com/hehehai/AudioSmith)はコピーレフトのライセンスであるAGPL-3.0なので、コードをもとに開発する前に条件をお読みください。これは一般的な情報であり、法的助言ではありません。`,
           `**「ローカル」なら何もオンラインに出ないと考えること。**「動作環境」列とアプリ自体の説明を確認してください。Mirliのサイトと、AudioSmithのREADMEは1日1回の更新確認に触れており、[AudioGhostのREADME](https://github.com/0x0funky/audioghost-ai)は、開発者のGPUでブラウザ上で動く別のAudioGhost Cloudを説明しています。`,
@@ -1684,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: 采用 Apache-2.0 的免费语音与音乐工作室`,
         content: [
-          `**YoVoice 是一款免费的桌面工作室，采用 Apache-2.0 许可证，用于语音、声音克隆和音乐生成。** [代码仓库](https://github.com/leemysw/yovoice)采用 Apache-2.0，[开发者的网站](https://yovoice.leemysw.com)列出了适用于 Windows 和 macOS 的桌面版本，并列出 ACE-Step 1.5、YuE2 和 Stable Audio 3 等音乐模型。`,
+          `**YoVoice 是一款免费的桌面工作室，采用 Apache-2.0 许可证，用于语音、声音克隆和音乐生成。** [代码仓库](https://github.com/leemysw/yovoice)采用 Apache-2.0，[开发者的网站](https://yovoice.leemysw.com)列出了适用于 Windows、macOS 和 Linux（x64）的桌面版本，并列出 ACE-Step 1.5、YuE2 和 Stable Audio 3 等音乐模型。`,
           `${factsLine('yovoice', 'zh', LABELS.zh)}`,
           `如果每个模型都必须允许商用，请跳过：网站把若干模型权重列为非商用（OmniVoice、YuE2、Voxtral、Fish Audio S2 Pro、MuScriptor 和 Breeze TTS 2），并把 Stable Audio 3 归入 Stability 的社区许可证。网站说，输出内容能否商用取决于每个模型的许可证，以及你对参考音频、声音和素材所拥有的权利。`,
         ],
@@ -1702,9 +1702,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: 采用 MIT 许可证的免费吉他音箱插件`,
         content: [
-          `**Neural Amp Modeler 是一款免费插件，用神经网络为吉他音箱和效果器建模。** [开发者的网站](https://www.neuralampmodeler.com)称它是免费的开源音箱建模插件，[插件的代码仓库](https://github.com/sdatkinson/NeuralAmpModelerPlugin)采用 MIT 许可证，列出了适用于 Windows 10 的 VST3，以及适用于 macOS 的 VST3 和 AudioUnit。`,
+          `**Neural Amp Modeler 是一款免费插件，用神经网络为吉他音箱和效果器建模。** [开发者的网站](https://www.neuralampmodeler.com)称它是免费的开源音箱建模插件，[插件的代码仓库](https://github.com/sdatkinson/NeuralAmpModelerPlugin)采用 MIT 许可证，列出了适用于 Windows 10 及更高版本的 VST3，以及适用于 macOS 的 VST3 和 AudioUnit。`,
           `${factsLine('neural-amp-modeler', 'zh', LABELS.zh)}`,
-          `如果你想根据提示词生成音乐，请跳过：这款插件处理的是你弹奏的吉他。仓库的许可证适用于插件本身，所以分享从别人那里下载的音箱模型文件前，请先查看其条款。`,
+          `如果你想根据提示词生成音乐，请跳过：这款插件处理的是你弹奏的吉他。仓库的许可证适用于插件本身，所以分享从别人那里下载的音箱模型文件前，请先查看其条款。插件的 README 指向 Gateway（开发者网站上的一个分支）提供的预编译安装包；本页没有核查 Gateway 的许可证。`,
         ],
       },
       pick_openutau: {
@@ -1958,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Estudio de voz y música gratis con Apache-2.0`,
         content: [
-          `**YoVoice es un estudio de escritorio gratuito para voz, clonación de voz y creación de música con licencia Apache-2.0.** Su [repositorio](https://github.com/leemysw/yovoice) lleva Apache-2.0, y el [sitio del autor](https://yovoice.leemysw.com) indica versiones de escritorio para Windows y macOS y nombra modelos de música como ACE-Step 1.5, YuE2 y Stable Audio 3.`,
+          `**YoVoice es un estudio de escritorio gratuito para voz, clonación de voz y creación de música con licencia Apache-2.0.** Su [repositorio](https://github.com/leemysw/yovoice) lleva Apache-2.0, y el [sitio del autor](https://yovoice.leemysw.com/es/) indica versiones de escritorio para Windows, macOS y Linux (x64) y nombra modelos de música como ACE-Step 1.5, YuE2 y Stable Audio 3.`,
           `${factsLine('yovoice', 'es', LABELS.es)}`,
           `Descártala si todos los modelos deben permitir el uso comercial: el sitio clasifica varios pesos de modelos como no comerciales (OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor y Breeze TTS 2) y sitúa Stable Audio 3 bajo la licencia comunitaria de Stability. Dice que el uso comercial del resultado depende de la licencia de cada modelo y de tus derechos sobre el audio de referencia, la voz y los materiales.`,
         ],
@@ -1976,9 +1976,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: Plug-in gratis de ampli de guitarra con licencia MIT`,
         content: [
-          `**Neural Amp Modeler es un plug-in gratuito que modela amplis y pedales de guitarra con redes neuronales.** El [sitio del autor](https://www.neuralampmodeler.com) lo llama un plug-in de modelado de amplis gratuito y de código abierto, y el [repositorio del plug-in](https://github.com/sdatkinson/NeuralAmpModelerPlugin) lleva la licencia MIT e indica VST3 para Windows 10 y VST3 y AudioUnit para macOS.`,
+          `**Neural Amp Modeler es un plug-in gratuito que modela amplis y pedales de guitarra con redes neuronales.** El [sitio del autor](https://www.neuralampmodeler.com) lo llama un plug-in de modelado de amplis gratuito y de código abierto, y el [repositorio del plug-in](https://github.com/sdatkinson/NeuralAmpModelerPlugin) lleva la licencia MIT e indica VST3 para Windows 10 o posterior y VST3 y AudioUnit para macOS.`,
           `${factsLine('neural-amp-modeler', 'es', LABELS.es)}`,
-          `Descártala si quieres música a partir de un prompt: el plug-in procesa una guitarra que tocas tú. La licencia del repositorio cubre el plug-in, así que revisa las condiciones de cualquier archivo de modelo de ampli que descargues de otra persona antes de compartirlo.`,
+          `Descártala si quieres música a partir de un prompt: el plug-in procesa una guitarra que tocas tú. La licencia del repositorio cubre el plug-in, así que revisa las condiciones de cualquier archivo de modelo de ampli que descargues de otra persona antes de compartirlo. El README del plug-in remite a instaladores precompilados de Gateway, un fork alojado en el sitio del autor; esta página no comprobó la licencia de Gateway.`,
         ],
       },
       pick_openutau: {
@@ -2029,7 +2029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Errores frecuentes`,
         items: [
           `**Creer que una licencia de código abierto cubre los modelos.** Según el [LICENSE de Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE), cubre solo el código de UVR y cada modelo conserva su propia licencia, el [README de Remiqora](https://github.com/inikolax/remiqora) enumera la licencia de cada motor, y según el [README de NeuralNote](https://github.com/DamRsn/NeuralNote), los pesos MuScriptor son CC BY-NC 4.0 aunque el código tenga Apache-2.0.`,
-          `**Creer que una app gratuita da derechos gratuitos sobre el resultado.** El README de Remiqora dice que una pista generada queda bajo la licencia del modelo que la produjo y recoge la advertencia de los autores de ACE-Step 1.5 sobre una infracción involuntaria de derechos de autor por similitud de estilo, el [README de Mirli](https://github.com/mirli-ai/soundbox) señala algunos modelos como limitados por ingresos o no comerciales, y el [sitio de YoVoice](https://yovoice.leemysw.com) dice que el uso comercial depende de la licencia de cada modelo y de tus derechos sobre el audio de referencia y la voz. Una grabación que separas también puede pertenecer a otra persona; revisa ambas cosas antes de publicar o vender nada. Esto es información general, no asesoramiento jurídico.`,
+          `**Creer que una app gratuita da derechos gratuitos sobre el resultado.** El README de Remiqora dice que una pista generada queda bajo la licencia del modelo que la produjo y recoge la advertencia de los autores de ACE-Step 1.5 sobre una infracción involuntaria de derechos de autor por similitud de estilo, el [README de Mirli](https://github.com/mirli-ai/soundbox) señala algunos modelos como limitados por ingresos o no comerciales, y el [sitio de YoVoice](https://yovoice.leemysw.com/es/) dice que el uso comercial depende de la licencia de cada modelo y de tus derechos sobre el audio de referencia y la voz. Una grabación que separas también puede pertenecer a otra persona; revisa ambas cosas antes de publicar o vender nada. Esto es información general, no asesoramiento jurídico.`,
           `**Copiar la voz de una persona real o el sonido de un artista sin permiso.** El sitio de YoVoice dice que te asegures de tener los derechos necesarios sobre el audio de referencia, la voz y los materiales antes del uso comercial. Los derechos sobre voz, nombre e imagen pueden variar según el país. Las páginas leídas para esta lista describen licencias de modelos, y PromptQuorum no investigó con qué datos se entrenó ningún modelo; según el README de Remiqora, la licencia de los pesos de Demucs que usa para los stems es poco clara porque parte de sus datos de entrenamiento era solo para investigación. Esto es información general, no asesoramiento jurídico.`,
           `**Tratar la AGPL-3.0 como la MIT.** El [repositorio de AudioSmith](https://github.com/hehehai/AudioSmith) lleva la AGPL-3.0, una licencia copyleft; lee, por tanto, sus condiciones antes de apoyarte en el código. Esto es información general, no asesoramiento jurídico.`,
           `**Creer que «local» significa que nada sale a internet.** Revisa la columna «Ejecución» y las notas de la propia app: el sitio de Mirli y el README de AudioSmith mencionan una comprobación diaria de actualizaciones, y el [README de AudioGhost](https://github.com/0x0funky/audioghost-ai) describe un AudioGhost Cloud aparte que se ejecuta en el navegador en las GPU del autor.`,
@@ -2232,7 +2232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Estúdio de voz e música grátis sob Apache-2.0`,
         content: [
-          `**O YoVoice é um estúdio de desktop gratuito para fala, clonagem de voz e criação de música sob a licença Apache-2.0.** O [repositório](https://github.com/leemysw/yovoice) tem Apache-2.0, e o [site do autor](https://yovoice.leemysw.com) indica versões de desktop para Windows e macOS e cita modelos de música como ACE-Step 1.5, YuE2 e Stable Audio 3.`,
+          `**O YoVoice é um estúdio de desktop gratuito para fala, clonagem de voz e criação de música sob a licença Apache-2.0.** O [repositório](https://github.com/leemysw/yovoice) tem Apache-2.0, e o [site do autor](https://yovoice.leemysw.com/pt-br/) indica versões de desktop para Windows, macOS e Linux (x64) e cita modelos de música como ACE-Step 1.5, YuE2 e Stable Audio 3.`,
           `${factsLine('yovoice', 'pt', LABELS.pt)}`,
           `Pule se todo modelo precisa permitir uso comercial: o site classifica vários pesos de modelos como não comerciais (OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor e Breeze TTS 2) e coloca o Stable Audio 3 sob a licença comunitária da Stability. Ele diz que o uso comercial do resultado depende da licença de cada modelo e dos seus direitos sobre o áudio de referência, a voz e os materiais.`,
         ],
@@ -2250,9 +2250,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: Plug-in grátis de amplificador de guitarra sob licença MIT`,
         content: [
-          `**O Neural Amp Modeler é um plug-in gratuito que modela amplificadores e pedais de guitarra com redes neurais.** O [site do autor](https://www.neuralampmodeler.com) o chama de plug-in gratuito e de código aberto para modelar amplificadores, e o [repositório do plug-in](https://github.com/sdatkinson/NeuralAmpModelerPlugin) tem a licença MIT e indica VST3 para Windows 10 e VST3 e AudioUnit para macOS.`,
+          `**O Neural Amp Modeler é um plug-in gratuito que modela amplificadores e pedais de guitarra com redes neurais.** O [site do autor](https://www.neuralampmodeler.com) o chama de plug-in gratuito e de código aberto para modelar amplificadores, e o [repositório do plug-in](https://github.com/sdatkinson/NeuralAmpModelerPlugin) tem a licença MIT e indica VST3 para Windows 10 ou posterior e VST3 e AudioUnit para macOS.`,
           `${factsLine('neural-amp-modeler', 'pt', LABELS.pt)}`,
-          `Pule se você quer música a partir de um prompt: o plug-in processa uma guitarra que você toca. A licença do repositório cobre o plug-in, então confira as condições de qualquer arquivo de modelo de amplificador que você baixar de outra pessoa antes de compartilhá-lo.`,
+          `Pule se você quer música a partir de um prompt: o plug-in processa uma guitarra que você toca. A licença do repositório cobre o plug-in, então confira as condições de qualquer arquivo de modelo de amplificador que você baixar de outra pessoa antes de compartilhá-lo. O README do plug-in aponta para instaladores prontos do Gateway, um fork no site do autor; esta página não verificou a licença do Gateway.`,
         ],
       },
       pick_openutau: {
@@ -2303,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erros comuns`,
         items: [
           `**Achar que uma licença de código aberto cobre os modelos.** Segundo o [LICENSE do Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE), ela cobre só o código do UVR e cada modelo mantém a sua própria licença, o [README do Remiqora](https://github.com/inikolax/remiqora) lista a licença de cada motor, e segundo o [README do NeuralNote](https://github.com/DamRsn/NeuralNote), os pesos MuScriptor são CC BY-NC 4.0 embora o código seja Apache-2.0.`,
-          `**Achar que um app gratuito dá direitos gratuitos sobre o resultado.** O README do Remiqora diz que uma faixa gerada fica sob a licença do modelo que a produziu e relata o aviso dos autores do ACE-Step 1.5 sobre infração involuntária de direitos autorais por semelhança de estilo, o [README do Mirli](https://github.com/mirli-ai/soundbox) sinaliza alguns modelos como limitados por receita ou não comerciais, e o [site do YoVoice](https://yovoice.leemysw.com) diz que o uso comercial depende da licença de cada modelo e dos seus direitos sobre o áudio de referência e a voz. Uma gravação que você separa também pode pertencer a outra pessoa; confira as duas coisas antes de publicar ou vender qualquer coisa. Isto é informação geral, não aconselhamento jurídico.`,
+          `**Achar que um app gratuito dá direitos gratuitos sobre o resultado.** O README do Remiqora diz que uma faixa gerada fica sob a licença do modelo que a produziu e relata o aviso dos autores do ACE-Step 1.5 sobre infração involuntária de direitos autorais por semelhança de estilo, o [README do Mirli](https://github.com/mirli-ai/soundbox) sinaliza alguns modelos como limitados por receita ou não comerciais, e o [site do YoVoice](https://yovoice.leemysw.com/pt-br/) diz que o uso comercial depende da licença de cada modelo e dos seus direitos sobre o áudio de referência e a voz. Uma gravação que você separa também pode pertencer a outra pessoa; confira as duas coisas antes de publicar ou vender qualquer coisa. Isto é informação geral, não aconselhamento jurídico.`,
           `**Copiar a voz de uma pessoa real ou o som de um artista sem permissão.** O site do YoVoice diz para garantir que você tem os direitos necessários sobre o áudio de referência, a voz e os materiais antes do uso comercial. Os direitos sobre voz, nome e imagem podem variar de país para país. As páginas lidas para esta lista descrevem licenças de modelos, e o PromptQuorum não investigou com quais dados qualquer modelo foi treinado; segundo o README do Remiqora, a licença dos pesos do Demucs que ele usa para stems é pouco clara porque parte dos dados de treinamento era só para pesquisa. Isto é informação geral, não aconselhamento jurídico.`,
           `**Tratar a AGPL-3.0 como a MIT.** O [repositório do AudioSmith](https://github.com/hehehai/AudioSmith) tem a AGPL-3.0, uma licença copyleft; leia, portanto, as condições dela antes de construir sobre o código. Isto é informação geral, não aconselhamento jurídico.`,
           `**Achar que «local» significa que nada vai para a internet.** Confira a coluna «Execução» e as notas do próprio app: o site do Mirli e o README do AudioSmith mencionam uma verificação diária de atualizações, e o [README do AudioGhost](https://github.com/0x0funky/audioghost-ai) descreve um AudioGhost Cloud separado, que roda no navegador nas GPUs do autor.`,
@@ -2506,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: استوديو مجاني للصوت والموسيقى بترخيص Apache-2.0`,
         content: [
-          `**YoVoice استوديو سطح مكتب مجاني بترخيص Apache-2.0 للكلام واستنساخ الصوت وإنشاء الموسيقى.** يحمل [المستودع](https://github.com/leemysw/yovoice) ترخيص Apache-2.0، ويذكر [موقع المطوّر](https://yovoice.leemysw.com) إصدارات سطح مكتب لنظامي Windows وmacOS ويسمّي نماذج موسيقى مثل ACE-Step 1.5 وYuE2 وStable Audio 3.`,
+          `**YoVoice استوديو سطح مكتب مجاني بترخيص Apache-2.0 للكلام واستنساخ الصوت وإنشاء الموسيقى.** يحمل [المستودع](https://github.com/leemysw/yovoice) ترخيص Apache-2.0، ويذكر [موقع المطوّر](https://yovoice.leemysw.com/en/) إصدارات سطح مكتب لأنظمة Windows وmacOS وLinux (x64) ويسمّي نماذج موسيقى مثل ACE-Step 1.5 وYuE2 وStable Audio 3.`,
           `${factsLine('yovoice', 'ar', LABELS.ar)}`,
           `تجاوزه إذا كان يجب أن يسمح كل نموذج بالاستخدام التجاري: يصنّف الموقع عدة أوزان نماذج على أنها غير تجارية (OmniVoice وYuE2 وVoxtral وFish Audio S2 Pro وMuScriptor وBreeze TTS 2) ويضع Stable Audio 3 تحت ترخيص Stability المجتمعي. ويقول إن الاستخدام التجاري للمخرجات يعتمد على ترخيص كل نموذج وعلى حقوقك في الصوت المرجعي والصوت والمواد.`,
         ],
@@ -2524,9 +2524,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: إضافة مجانية لمضخم الغيتار بترخيص MIT`,
         content: [
-          `**Neural Amp Modeler إضافة مجانية تستخدم الشبكات العصبية لمحاكاة مضخمات الغيتار والدواسات.** يصفه [موقع المطوّر](https://www.neuralampmodeler.com) بأنه إضافة مجانية ومفتوحة المصدر لمحاكاة المضخمات، ويحمل [مستودع الإضافة](https://github.com/sdatkinson/NeuralAmpModelerPlugin) ترخيص MIT ويذكر VST3 لنظام Windows 10 وVST3 وAudioUnit لنظام macOS.`,
+          `**Neural Amp Modeler إضافة مجانية تستخدم الشبكات العصبية لمحاكاة مضخمات الغيتار والدواسات.** يصفه [موقع المطوّر](https://www.neuralampmodeler.com) بأنه إضافة مجانية ومفتوحة المصدر لمحاكاة المضخمات، ويحمل [مستودع الإضافة](https://github.com/sdatkinson/NeuralAmpModelerPlugin) ترخيص MIT ويذكر VST3 لنظام Windows 10 أو أحدث وVST3 وAudioUnit لنظام macOS.`,
           `${factsLine('neural-amp-modeler', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت موسيقى من وصف نصي: تعالج الإضافة غيتارًا تعزفه. ويغطي ترخيص المستودع الإضافة نفسها، فتحقق من شروط أي ملف نموذج مضخم تنزّله من شخص آخر قبل أن تشاركه.`,
+          `تجاوزه إذا أردت موسيقى من وصف نصي: تعالج الإضافة غيتارًا تعزفه. ويغطي ترخيص المستودع الإضافة نفسها، فتحقق من شروط أي ملف نموذج مضخم تنزّله من شخص آخر قبل أن تشاركه. يشير README الإضافة إلى مثبّتات جاهزة من Gateway، وهو تفرّع (fork) على موقع المطوّر؛ ولم تتحقق هذه الصفحة من ترخيص Gateway.`,
         ],
       },
       pick_openutau: {
@@ -2577,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `أخطاء شائعة`,
         items: [
           `**افتراض أن الترخيص المفتوح المصدر يغطي النماذج.** يذكر [ملف LICENSE الخاص بـ Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE) أنه يغطي شيفرة UVR فقط وأن كل نموذج يحتفظ بترخيصه الخاص، ويسرد [README الخاص بـ Remiqora](https://github.com/inikolax/remiqora) ترخيص كل محرك، ويذكر [README الخاص بـ NeuralNote](https://github.com/DamRsn/NeuralNote) أن أوزان MuScriptor بترخيص CC BY-NC 4.0 مع أن الشيفرة بترخيص Apache-2.0.`,
-          `**افتراض أن التطبيق المجاني يعني حقوقًا مجانية في الناتج.** يقول README الخاص بـ Remiqora إن المقطوعة المُنشأة تخضع لترخيص النموذج الذي أنتجها وينقل تحذير مؤلفي ACE-Step 1.5 من انتهاك غير مقصود لحقوق المؤلف بسبب التشابه في الأسلوب، ويصنّف [README الخاص بـ Mirli](https://github.com/mirli-ai/soundbox) بعض النماذج على أنها محدودة بالإيرادات أو غير تجارية، ويقول [موقع YoVoice](https://yovoice.leemysw.com) إن الاستخدام التجاري يعتمد على ترخيص كل نموذج وعلى حقوقك في الصوت المرجعي والصوت. وقد يكون التسجيل الذي تفصله ملكًا لشخص آخر، فتحقق من الأمرين قبل أن تنشر أو تبيع أي شيء. هذه معلومات عامة وليست استشارة قانونية.`,
+          `**افتراض أن التطبيق المجاني يعني حقوقًا مجانية في الناتج.** يقول README الخاص بـ Remiqora إن المقطوعة المُنشأة تخضع لترخيص النموذج الذي أنتجها وينقل تحذير مؤلفي ACE-Step 1.5 من انتهاك غير مقصود لحقوق المؤلف بسبب التشابه في الأسلوب، ويصنّف [README الخاص بـ Mirli](https://github.com/mirli-ai/soundbox) بعض النماذج على أنها محدودة بالإيرادات أو غير تجارية، ويقول [موقع YoVoice](https://yovoice.leemysw.com/en/) إن الاستخدام التجاري يعتمد على ترخيص كل نموذج وعلى حقوقك في الصوت المرجعي والصوت. وقد يكون التسجيل الذي تفصله ملكًا لشخص آخر، فتحقق من الأمرين قبل أن تنشر أو تبيع أي شيء. هذه معلومات عامة وليست استشارة قانونية.`,
           `**نسخ صوت شخص حقيقي أو صوت فنان دون إذن.** يقول موقع YoVoice أن تتأكد من امتلاكك الحقوق اللازمة في الصوت المرجعي والصوت والمواد قبل الاستخدام التجاري. وقد تختلف حقوق الصوت والاسم والصورة من بلد إلى آخر. الصفحات التي قُرئت لهذه القائمة تصف تراخيص النماذج، ولم يبحث PromptQuorum في البيانات التي دُرّب عليها أي نموذج؛ ويقول README الخاص بـ Remiqora إن ترخيص أوزان Demucs التي يستخدمها لفصل المسارات غير واضح لأن جزءًا من بيانات تدريبها كان للبحث فقط. هذه معلومات عامة وليست استشارة قانونية.`,
           `**معاملة AGPL-3.0 كأنه MIT.** يحمل [مستودع AudioSmith](https://github.com/hehehai/AudioSmith) ترخيص AGPL-3.0 وهو ترخيص كوبي ليفت، فاقرأ شروطه قبل أن تبني على الشيفرة. هذه معلومات عامة وليست استشارة قانونية.`,
           `**افتراض أن «محلي» يعني ألا شيء يخرج إلى الإنترنت.** راجع عمود «التشغيل» وملاحظات التطبيق نفسه: يذكر موقع Mirli وREADME الخاص بـ AudioSmith تحققًا يوميًا من التحديثات، ويصف [README الخاص بـ AudioGhost](https://github.com/0x0funky/audioghost-ai) خدمة AudioGhost Cloud المنفصلة التي تعمل في المتصفح على وحدات GPU الخاصة بالمطوّر.`,
@@ -2780,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-yovoice',
         title: `${toolOf('yovoice').name}: Apache-2.0인 무료 음성·음악 스튜디오`,
         content: [
-          `**YoVoice는 음성, 목소리 복제, 음악 생성을 위한 Apache-2.0 라이선스의 무료 데스크톱 스튜디오입니다.** [저장소](https://github.com/leemysw/yovoice)는 Apache-2.0이며, [개발자 사이트](https://yovoice.leemysw.com)는 Windows와 macOS용 데스크톱 버전을 안내하고 ACE-Step 1.5, YuE2, Stable Audio 3 같은 음악 모델을 명시합니다.`,
+          `**YoVoice는 음성, 목소리 복제, 음악 생성을 위한 Apache-2.0 라이선스의 무료 데스크톱 스튜디오입니다.** [저장소](https://github.com/leemysw/yovoice)는 Apache-2.0이며, [개발자 사이트](https://yovoice.leemysw.com/ko/)는 Windows, macOS, Linux(x64)용 데스크톱 버전을 안내하고 ACE-Step 1.5, YuE2, Stable Audio 3 같은 음악 모델을 명시합니다.`,
           `${factsLine('yovoice', 'ko', LABELS.ko)}`,
           `모든 모델이 상업적 이용을 허용해야 한다면 건너뛰십시오. 사이트는 여러 모델 가중치(OmniVoice, YuE2, Voxtral, Fish Audio S2 Pro, MuScriptor, Breeze TTS 2)를 비상업용으로 표시하고 Stable Audio 3를 Stability의 커뮤니티 라이선스로 분류합니다. 결과물의 상업적 이용은 각 모델의 라이선스와 참조 오디오, 목소리, 자료에 대한 사용자의 권리에 달려 있다고 밝힙니다.`,
         ],
@@ -2798,9 +2798,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-neural-amp-modeler',
         title: `${toolOf('neural-amp-modeler').name}: MIT 라이선스의 무료 기타 앰프 플러그인`,
         content: [
-          `**Neural Amp Modeler는 신경망으로 기타 앰프와 페달을 모델링하는 무료 플러그인입니다.** [개발자 사이트](https://www.neuralampmodeler.com)는 무료 오픈소스 앰프 모델링 플러그인이라고 소개하고, [플러그인 저장소](https://github.com/sdatkinson/NeuralAmpModelerPlugin)는 MIT 라이선스이며 Windows 10용 VST3와 macOS용 VST3, AudioUnit을 안내합니다.`,
+          `**Neural Amp Modeler는 신경망으로 기타 앰프와 페달을 모델링하는 무료 플러그인입니다.** [개발자 사이트](https://www.neuralampmodeler.com)는 무료 오픈소스 앰프 모델링 플러그인이라고 소개하고, [플러그인 저장소](https://github.com/sdatkinson/NeuralAmpModelerPlugin)는 MIT 라이선스이며 Windows 10 이상용 VST3와 macOS용 VST3, AudioUnit을 안내합니다.`,
           `${factsLine('neural-amp-modeler', 'ko', LABELS.ko)}`,
-          `프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 이 플러그인은 연주하는 기타 소리를 처리합니다. 저장소의 라이선스는 플러그인에 적용되므로, 다른 사람에게서 내려받은 앰프 모델 파일은 공유하기 전에 그 조건을 확인하십시오.`,
+          `프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 이 플러그인은 연주하는 기타 소리를 처리합니다. 저장소의 라이선스는 플러그인에 적용되므로, 다른 사람에게서 내려받은 앰프 모델 파일은 공유하기 전에 그 조건을 확인하십시오. 플러그인 README는 개발자 사이트에 있는 포크인 Gateway의 설치 파일을 안내합니다. 이 페이지는 Gateway의 라이선스를 확인하지 않았습니다.`,
         ],
       },
       pick_openutau: {
@@ -2851,7 +2851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `흔한 실수`,
         items: [
           `**오픈소스 라이선스가 모델까지 다룬다고 생각하는 것.** [Ultimate Vocal Remover의 LICENSE](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE)는 UVR 코드에만 적용되며 각 모델이 자체 라이선스를 유지한다고 밝히고, [Remiqora README](https://github.com/inikolax/remiqora)는 각 엔진의 라이선스를 나열하며, [NeuralNote README](https://github.com/DamRsn/NeuralNote)에 따르면 코드는 Apache-2.0이지만 MuScriptor 가중치는 CC BY-NC 4.0입니다.`,
-          `**무료 앱이면 결과물의 권리도 자유롭다고 생각하는 것.** Remiqora README는 생성된 곡에 그 곡을 만든 모델의 라이선스가 적용된다고 하며 스타일 유사성으로 인한 의도치 않은 저작권 침해에 대한 ACE-Step 1.5 저자들의 경고를 전하고, [Mirli README](https://github.com/mirli-ai/soundbox)는 일부 모델이 매출에 따른 제한이 있거나 비상업용이라고 하며, [YoVoice 사이트](https://yovoice.leemysw.com)는 상업적 이용이 각 모델의 라이선스와 참조 오디오, 목소리에 대한 사용자의 권리에 달려 있다고 밝힙니다. 분리하는 녹음이 다른 사람의 것일 수도 있으므로, 공개하거나 판매하기 전에 둘 다 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.`,
+          `**무료 앱이면 결과물의 권리도 자유롭다고 생각하는 것.** Remiqora README는 생성된 곡에 그 곡을 만든 모델의 라이선스가 적용된다고 하며 스타일 유사성으로 인한 의도치 않은 저작권 침해에 대한 ACE-Step 1.5 저자들의 경고를 전하고, [Mirli README](https://github.com/mirli-ai/soundbox)는 일부 모델이 매출에 따른 제한이 있거나 비상업용이라고 하며, [YoVoice 사이트](https://yovoice.leemysw.com/ko/)는 상업적 이용이 각 모델의 라이선스와 참조 오디오, 목소리에 대한 사용자의 권리에 달려 있다고 밝힙니다. 분리하는 녹음이 다른 사람의 것일 수도 있으므로, 공개하거나 판매하기 전에 둘 다 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.`,
           `**실존 인물의 목소리나 아티스트의 소리를 허락 없이 흉내 내는 것.** YoVoice 사이트는 상업적으로 이용하기 전에 참조 오디오, 목소리, 자료에 필요한 권리를 갖고 있는지 확인하라고 밝힙니다. 목소리, 이름, 초상에 관한 권리는 나라마다 다를 수 있습니다. 이 목록을 위해 읽은 페이지는 모델 라이선스를 설명하며, PromptQuorum은 어떤 모델이 어떤 데이터로 학습되었는지는 조사하지 않았습니다. Remiqora README는 스템 분리에 쓰는 Demucs 가중치의 라이선스가, 학습 데이터 일부가 연구용 전용이었기 때문에 불분명하다고 밝힙니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.`,
           `**AGPL-3.0을 MIT처럼 취급하는 것.** [AudioSmith 저장소](https://github.com/hehehai/AudioSmith)는 카피레프트 라이선스인 AGPL-3.0이므로, 코드를 바탕으로 개발하기 전에 조건을 읽으십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.`,
           `**「로컬」이면 인터넷에 아무것도 연결되지 않는다고 생각하는 것.** 「실행 방식」 열과 앱 자체 안내를 확인하십시오. Mirli 사이트와 AudioSmith README는 하루 한 번의 업데이트 확인을 언급하고, [AudioGhost README](https://github.com/0x0funky/audioghost-ai)는 개발자의 GPU에서 브라우저로 실행되는 별도의 AudioGhost Cloud를 설명합니다.`,

@@ -73,7 +73,7 @@ export const copy: ListCopy = {
       slug: 'yovoice',
       role: 'CPU, CUDA, Vulkan 버전이 있는 무료 음성·음악 스튜디오',
       bestFor: '한 앱에서 음성, 목소리, 음악',
-      why: '**YoVoice는 내 컴퓨터에서 음성 합성, 목소리 복제, 음악 생성을 하는 Apache-2.0 라이선스의 무료 데스크톱 스튜디오입니다.** [개발자 사이트](https://yovoice.leemysw.com)는 프로세서, NVIDIA CUDA(12.4와 13.3 버전), 실험적 Vulkan 버전의 Windows 10, 11(x64) 설치 파일을 안내하고, ACE-Step 1.5, YuE2, Stable Audio 3 같은 음악 모델을 명시하며, 생성이 내 컴퓨터에서 이루어지고 오프라인으로 동작한다고 밝힙니다.',
+      why: '**YoVoice는 내 컴퓨터에서 음성 합성, 목소리 복제, 음악 생성을 하는 Apache-2.0 라이선스의 무료 데스크톱 스튜디오입니다.** [개발자 사이트](https://yovoice.leemysw.com/ko/)는 프로세서, NVIDIA CUDA(12.4와 13.3 버전), 실험적 Vulkan 버전의 Windows 10, 11(x64) 설치 파일을 안내하고, ACE-Step 1.5, YuE2, Stable Audio 3 같은 음악 모델을 명시하며, 생성이 내 컴퓨터에서 이루어지고 오프라인으로 동작한다고 밝힙니다.',
       skip: '음악만 필요하거나 작은 다운로드를 원한다면 건너뛰십시오. 사이트는 전곡 생성에 비디오 메모리 12 GB 이상을 권장하고, YuE2 같은 여러 모델 가중치를 비상업용으로 표시합니다. 또한 결과물의 상업적 이용은 각 모델의 라이선스와 참조 오디오, 목소리, 자료에 대한 사용자의 권리에 달려 있다고 밝힙니다.',
     },
     {
@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       slug: 'neural-amp-modeler',
       role: 'VST3 형식의 무료 기타 앰프 플러그인',
       bestFor: '기타 앰프와 페달 모델',
-      why: '**Neural Amp Modeler는 신경망으로 기타 앰프와 페달을 모델링하는 무료 오픈소스 플러그인입니다.** [개발자 사이트](https://www.neuralampmodeler.com)는 무료 오픈소스 앰프 모델링 플러그인이라고 소개하고, [플러그인 README](https://github.com/sdatkinson/NeuralAmpModelerPlugin)는 64비트 Windows 10용 VST3 플러그인이며 MIT 라이선스라고 설명합니다.',
+      why: '**Neural Amp Modeler는 신경망으로 기타 앰프와 페달을 모델링하는 무료 오픈소스 플러그인입니다.** [개발자 사이트](https://www.neuralampmodeler.com)는 무료 오픈소스 앰프 모델링 플러그인이라고 소개하고, [플러그인 README](https://github.com/sdatkinson/NeuralAmpModelerPlugin)는 64비트 Windows 10 이상용 VST3 플러그인이며 MIT 라이선스라고 설명합니다.',
       skip: '음악 소프트웨어에 AAX가 필요하거나 PC에 악기를 연결해 연주하지 않는다면 건너뛰십시오. README는 Windows에서 VST3만 안내하며, 이 플러그인은 기타 소리를 처리할 뿐 음악을 만들지는 않습니다.',
     },
     {
@@ -136,8 +136,8 @@ export const copy: ListCopy = {
   mistakes: {
     title: '흔한 실수',
     items: [
-      '**무료 앱이면 결과물의 권리도 자유롭다고 생각하는 것.** [Remiqora README](https://github.com/inikolax/remiqora)는 생성된 곡에 그 곡을 만든 모델의 라이선스가 적용된다고 하고, 스타일 유사성으로 인한 의도치 않은 저작권 침해에 대한 ACE-Step 1.5 저자들의 경고를 전하며, [Mirli README](https://github.com/mirli-ai/soundbox)는 일부 모델이 매출에 따른 제한이 있거나 비상업용이라고 하고, [YoVoice 사이트](https://yovoice.leemysw.com)는 상업적 이용이 각 모델의 라이선스와 참조 오디오, 목소리에 대한 사용자의 권리에 달려 있다고 밝힙니다. 분리하거나 복원하는 녹음이 다른 사람의 것일 수도 있으므로, 공개하거나 판매하기 전에 둘 다 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
-      '**실존 인물의 목소리나 아티스트의 소리를 허락 없이 흉내 내는 것.** [YoVoice 사이트](https://yovoice.leemysw.com)는 상업적으로 이용하기 전에 참조 오디오, 목소리, 자료에 필요한 권리를 갖고 있는지 확인하라고 밝힙니다. 목소리, 이름, 초상에 관한 권리는 나라마다 다를 수 있습니다. 이 목록을 위해 읽은 페이지는 모델 라이선스를 설명하며, PromptQuorum은 어떤 모델이 어떤 데이터로 학습되었는지는 조사하지 않았습니다. Remiqora README는 스템 분리에 쓰는 Demucs 가중치의 라이선스가, 학습 데이터 일부가 연구용 전용이었기 때문에 불분명하다고 밝힙니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+      '**무료 앱이면 결과물의 권리도 자유롭다고 생각하는 것.** [Remiqora README](https://github.com/inikolax/remiqora)는 생성된 곡에 그 곡을 만든 모델의 라이선스가 적용된다고 하고, 스타일 유사성으로 인한 의도치 않은 저작권 침해에 대한 ACE-Step 1.5 저자들의 경고를 전하며, [Mirli README](https://github.com/mirli-ai/soundbox)는 일부 모델이 매출에 따른 제한이 있거나 비상업용이라고 하고, [YoVoice 사이트](https://yovoice.leemysw.com/ko/)는 상업적 이용이 각 모델의 라이선스와 참조 오디오, 목소리에 대한 사용자의 권리에 달려 있다고 밝힙니다. 분리하거나 복원하는 녹음이 다른 사람의 것일 수도 있으므로, 공개하거나 판매하기 전에 둘 다 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+      '**실존 인물의 목소리나 아티스트의 소리를 허락 없이 흉내 내는 것.** [YoVoice 사이트](https://yovoice.leemysw.com/ko/)는 상업적으로 이용하기 전에 참조 오디오, 목소리, 자료에 필요한 권리를 갖고 있는지 확인하라고 밝힙니다. 목소리, 이름, 초상에 관한 권리는 나라마다 다를 수 있습니다. 이 목록을 위해 읽은 페이지는 모델 라이선스를 설명하며, PromptQuorum은 어떤 모델이 어떤 데이터로 학습되었는지는 조사하지 않았습니다. Remiqora README는 스템 분리에 쓰는 Demucs 가중치의 라이선스가, 학습 데이터 일부가 연구용 전용이었기 때문에 불분명하다고 밝힙니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
       '**NVIDIA용 버전을 다른 카드에 설치하는 것.** [Remiqora README](https://github.com/inikolax/remiqora)는 NVIDIA RTX 20 시리즈 이상을, [AudioGhost README](https://github.com/0x0funky/audioghost-ai)는 NVIDIA 카드를 명시하므로, 먼저 작업 관리자의 「성능」에서 카드를 확인하십시오.',
       '**설치 파일 경고를 무시하는 것.** [Remiqora](https://github.com/inikolax/remiqora), [Mirli](https://github.com/mirli-ai/soundbox), [AudioGhost](https://github.com/0x0funky/audioghost-ai)의 README는 Windows 설치 파일이 아직 서명되지 않아 Windows가 SmartScreen 또는 「Windows의 PC 보호」 경고를 표시할 수 있다고 하며, Remiqora README는 Windows 11의 스마트 앱 컨트롤이 엔진 시작을 막는다고 덧붙입니다. 이는 Windows 보안 설정이므로, 바꾸기 전에 각 개발자의 안내를 읽고 직접 판단하십시오.',
       '**「로컬」이면 인터넷에 아무것도 연결되지 않는다고 생각하는 것.** 「실행 방식」 열과 앱 자체 안내를 확인하십시오. [Mirli 사이트](https://mirli.app)는 끌 수 있는 하루 한 번의 업데이트 확인을 언급하고, [AudioGhost README](https://github.com/0x0funky/audioghost-ai)는 개발자의 GPU에서 브라우저로 실행되는 별도의 AudioGhost Cloud를 설명합니다.',

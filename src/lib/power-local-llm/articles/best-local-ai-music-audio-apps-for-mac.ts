@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith is a free, open-source studio built only for Apple silicon Macs that composes music with ACE-Step 1.5 and separates voices from music.** [The maker’s site](https://actnow.dev/audiosmith) lists macOS 15 or later on an M1 or newer and says every model runs on your Mac’s GPU and works offline once downloaded; the [README](https://github.com/hehehai/AudioSmith) names HTDemucs for the voice isolator and says releases are signed with a Developer ID and notarized.`,
           `${factsLine('audiosmith', 'en', LABELS.en)}`,
-          `Skip it if music is all you need, because speech, voice cloning, dubbing and transcription are also part of the app, or if your Mac is an Intel model or runs macOS 14 or older. The README says its AGPL-3.0 licence covers the app, that model weights keep their own licences (one is non-commercial) and that the app checks the maker’s site for updates once a day.`,
+          `Skip it if music is all you need, because speech, voice cloning, dubbing and transcription are also part of the app, or if your Mac is an Intel model or runs macOS 14 or older. The README says its AGPL-3.0 licence covers the app, that model weights keep their own licences (one is non-commercial) and that the app checks the maker’s site for updates once a day. The maker’s site asks for a free account to download; the GitHub release does not.`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -839,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith ist ein kostenloses Open-Source-Studio nur für Macs mit Apple Silicon, das Musik mit ACE-Step 1.5 komponiert und Stimmen von Musik trennt.** Die [Website des Herstellers](https://actnow.dev/audiosmith) nennt macOS 15 oder neuer auf einem M1 oder neuer und sagt, dass jedes Modell auf der GPU Ihres Macs läuft und nach dem Download offline funktioniert; die [README](https://github.com/hehehai/AudioSmith) nennt HTDemucs für die Stimmenisolierung und sagt, dass die Versionen mit einer Developer ID signiert und notarisiert sind.`,
           `${factsLine('audiosmith', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie nur Musik brauchen, denn Sprache, Stimmklonen, Synchronisation und Transkription gehören ebenfalls zur App, oder wenn Ihr Mac ein Intel-Modell ist oder macOS 14 oder älter nutzt. Laut README gilt die AGPL-3.0-Lizenz für die App, Modellgewichte behalten eigene Lizenzen (eine ist nicht kommerziell), und die App fragt einmal täglich bei der Website des Herstellers nach Updates.`,
+          `Verzichten Sie darauf, wenn Sie nur Musik brauchen, denn Sprache, Stimmklonen, Synchronisation und Transkription gehören ebenfalls zur App, oder wenn Ihr Mac ein Intel-Modell ist oder macOS 14 oder älter nutzt. Laut README gilt die AGPL-3.0-Lizenz für die App, Modellgewichte behalten eigene Lizenzen (eine ist nicht kommerziell), und die App fragt einmal täglich bei der Website des Herstellers nach Updates. Die Website des Herstellers verlangt für den Download ein kostenloses Konto, die GitHub-Version nicht.`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith est un studio gratuit et open source réservé aux Mac Apple silicon, qui compose de la musique avec ACE-Step 1.5 et sépare les voix de la musique.** [Le site de l’éditeur](https://actnow.dev/audiosmith) indique macOS 15 ou plus récent sur un M1 ou plus récent et dit que chaque modèle tourne sur le GPU de votre Mac et fonctionne hors ligne une fois téléchargé ; le [README](https://github.com/hehehai/AudioSmith) cite HTDemucs pour l’isolation de la voix et dit que les versions sont signées avec un Developer ID et notarisées.`,
           `${factsLine('audiosmith', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si la musique est tout ce qu’il vous faut, car la voix, le clonage de voix, le doublage et la transcription font aussi partie de l’application, ou si votre Mac est un modèle Intel ou tourne sous macOS 14 ou plus ancien. Selon le README, la licence AGPL-3.0 couvre l’application, les poids de modèles gardent leurs propres licences (l’une est non commerciale) et l’application consulte le site de l’éditeur une fois par jour pour les mises à jour.`,
+          `Passez votre chemin si la musique est tout ce qu’il vous faut, car la voix, le clonage de voix, le doublage et la transcription font aussi partie de l’application, ou si votre Mac est un modèle Intel ou tourne sous macOS 14 ou plus ancien. Selon le README, la licence AGPL-3.0 couvre l’application, les poids de modèles gardent leurs propres licences (l’une est non commerciale) et l’application consulte le site de l’éditeur une fois par jour pour les mises à jour. Le site de l’éditeur demande un compte gratuit pour télécharger ; la version GitHub n’en demande pas.`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmithは、Apple siliconのMac専用の無料オープンソーススタジオで、ACE-Step 1.5で作曲し、音楽から声を分けられます。**[開発元のサイト](https://actnow.dev/audiosmith)はM1以降のmacOS 15以降を掲載し、すべてのモデルがMacのGPUで動き、ダウンロード後はオフラインで使えると述べています。[README](https://github.com/hehehai/AudioSmith)は音声分離にHTDemucsを挙げ、リリースはDeveloper IDで署名され、公証も受けているとしています。`,
           `${factsLine('audiosmith', 'ja', LABELS.ja)}`,
-          `音楽だけが目的なら見送ってください。音声生成、声のクローン、吹き替え、文字起こしもアプリの機能です。MacがIntelモデルの場合やmacOS 14以前の場合も向きません。READMEによると、AGPL-3.0のライセンスはアプリ本体に適用され、モデルの重みはそれぞれ別のライセンスを持ち（1つは非商用）、アプリは1日1回、開発元のサイトに更新を確認します。`,
+          `音楽だけが目的なら見送ってください。音声生成、声のクローン、吹き替え、文字起こしもアプリの機能です。MacがIntelモデルの場合やmacOS 14以前の場合も向きません。READMEによると、AGPL-3.0のライセンスはアプリ本体に適用され、モデルの重みはそれぞれ別のライセンスを持ち（1つは非商用）、アプリは1日1回、開発元のサイトに更新を確認します。開発元のサイトからダウンロードするには無料アカウントが必要ですが、GitHubのリリースでは不要です。`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith 是一款只面向 Apple silicon Mac 的免费开源工作室，可用 ACE-Step 1.5 作曲，并把人声从音乐中分离出来。** [开发者网站](https://actnow.dev/audiosmith)列出 M1 或更新芯片上的 macOS 15 或更高版本，并说每个模型都在 Mac 的 GPU 上运行，下载后可离线使用；[README](https://github.com/hehehai/AudioSmith) 提到人声分离使用 HTDemucs，并说发布版使用 Developer ID 签名并经过公证。`,
           `${factsLine('audiosmith', 'zh', LABELS.zh)}`,
-          `如果你只需要音乐，请跳过，因为语音生成、声音克隆、配音和转写也是应用的一部分；如果你的 Mac 是 Intel 机型或运行 macOS 14 及更早版本，也请跳过。README 说明 AGPL-3.0 许可证适用于应用本身，模型权重保留各自的许可证（其中一个仅限非商业），应用每天会向开发者网站检查一次更新。`,
+          `如果你只需要音乐，请跳过，因为语音生成、声音克隆、配音和转写也是应用的一部分；如果你的 Mac 是 Intel 机型或运行 macOS 14 及更早版本，也请跳过。README 说明 AGPL-3.0 许可证适用于应用本身，模型权重保留各自的许可证（其中一个仅限非商业），应用每天会向开发者网站检查一次更新。开发者网站要求先注册免费账号才能下载，GitHub 发布页则不需要。`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith es un estudio gratuito y de código abierto solo para Macs con Apple silicon que compone música con ACE-Step 1.5 y separa las voces de la música.** [El sitio del desarrollador](https://actnow.dev/audiosmith) indica macOS 15 o posterior en un M1 o más reciente y dice que cada modelo se ejecuta en la GPU de tu Mac y funciona sin conexión una vez descargado; el [README](https://github.com/hehehai/AudioSmith) cita HTDemucs para el aislamiento de voz y dice que las versiones están firmadas con un Developer ID y notarizadas.`,
           `${factsLine('audiosmith', 'es', LABELS.es)}`,
-          `Descártala si solo necesitas música, porque la voz, la clonación de voz, el doblaje y la transcripción también forman parte de la app, o si tu Mac es un modelo Intel o usa macOS 14 o anterior. Según el README, la licencia AGPL-3.0 cubre la app, los pesos de los modelos conservan sus propias licencias (una es no comercial) y la app consulta el sitio del desarrollador una vez al día para buscar actualizaciones.`,
+          `Descártala si solo necesitas música, porque la voz, la clonación de voz, el doblaje y la transcripción también forman parte de la app, o si tu Mac es un modelo Intel o usa macOS 14 o anterior. Según el README, la licencia AGPL-3.0 cubre la app, los pesos de los modelos conservan sus propias licencias (una es no comercial) y la app consulta el sitio del desarrollador una vez al día para buscar actualizaciones. El sitio del desarrollador pide una cuenta gratuita para descargar; la versión de GitHub no.`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O AudioSmith é um estúdio gratuito e de código aberto só para Macs com Apple silicon, que compõe música com ACE-Step 1.5 e separa as vozes da música.** [O site do desenvolvedor](https://actnow.dev/audiosmith) indica macOS 15 ou mais recente em um M1 ou mais novo e diz que cada modelo roda na GPU do seu Mac e funciona off-line depois de baixado; o [README](https://github.com/hehehai/AudioSmith) cita o HTDemucs para o isolamento de voz e diz que as versões são assinadas com um Developer ID e notarizadas.`,
           `${factsLine('audiosmith', 'pt', LABELS.pt)}`,
-          `Pule se você só precisa de música, porque voz, clonagem de voz, dublagem e transcrição também fazem parte do app, ou se o seu Mac é um modelo Intel ou usa macOS 14 ou anterior. Segundo o README, a licença AGPL-3.0 cobre o app, os pesos dos modelos mantêm licenças próprias (uma é não comercial) e o app consulta o site do desenvolvedor uma vez por dia em busca de atualizações.`,
+          `Pule se você só precisa de música, porque voz, clonagem de voz, dublagem e transcrição também fazem parte do app, ou se o seu Mac é um modelo Intel ou usa macOS 14 ou anterior. Segundo o README, a licença AGPL-3.0 cobre o app, os pesos dos modelos mantêm licenças próprias (uma é não comercial) e o app consulta o site do desenvolvedor uma vez por dia em busca de atualizações. O site do desenvolvedor pede uma conta gratuita para baixar; a versão do GitHub não pede.`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -2495,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith استوديو مجاني مفتوح المصدر لأجهزة Mac بشريحة Apple silicon فقط، يؤلف الموسيقى بنموذج ACE-Step 1.5 ويفصل الأصوات عن الموسيقى.** يذكر [موقع المطوّر](https://actnow.dev/audiosmith) نظام macOS 15 أو أحدث على شريحة M1 أو أحدث، ويقول إن كل نموذج يعمل على معالج الرسوميات في جهازك ويعمل دون اتصال بعد تنزيله؛ ويذكر ملف [README](https://github.com/hehehai/AudioSmith) أن HTDemucs يُستخدم لعزل الصوت وأن الإصدارات موقّعة بمعرّف Developer ID وموثّقة.`,
           `${factsLine('audiosmith', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تحتاج الموسيقى فقط، لأن الكلام واستنساخ الصوت والدبلجة والتفريغ النصي جزء من التطبيق أيضًا، أو إذا كان جهازك بمعالج Intel أو بنظام macOS 14 أو أقدم. يذكر README أن ترخيص AGPL-3.0 يغطي التطبيق، وأن أوزان النماذج تحتفظ بتراخيصها الخاصة (أحدها غير تجاري)، وأن التطبيق يستعلم من موقع المطوّر مرة يوميًا عن التحديثات.`,
+          `تجاوزه إذا كنت تحتاج الموسيقى فقط، لأن الكلام واستنساخ الصوت والدبلجة والتفريغ النصي جزء من التطبيق أيضًا، أو إذا كان جهازك بمعالج Intel أو بنظام macOS 14 أو أقدم. يذكر README أن ترخيص AGPL-3.0 يغطي التطبيق، وأن أوزان النماذج تحتفظ بتراخيصها الخاصة (أحدها غير تجاري)، وأن التطبيق يستعلم من موقع المطوّر مرة يوميًا عن التحديثات. يطلب موقع المطوّر حسابًا مجانيًا للتنزيل، بينما لا يطلب إصدار GitHub ذلك.`,
         ],
       },
       pick_ultimate_vocal_remover: {
@@ -2771,7 +2771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith는 Apple silicon Mac 전용 무료 오픈소스 스튜디오로, ACE-Step 1.5로 작곡하고 음악에서 목소리를 분리합니다.** [개발자 사이트](https://actnow.dev/audiosmith)는 M1 이상에서 macOS 15 이상을 명시하고, 모든 모델이 Mac의 GPU에서 실행되며 내려받은 뒤에는 오프라인으로 동작한다고 밝힙니다. [README](https://github.com/hehehai/AudioSmith)는 목소리 분리에 HTDemucs를 쓰고, 릴리스는 Developer ID로 서명하고 공증을 받았다고 설명합니다.`,
           `${factsLine('audiosmith', 'ko', LABELS.ko)}`,
-          `음악만 필요하다면 건너뛰십시오. 음성 생성, 목소리 복제, 더빙, 받아쓰기 변환도 앱의 기능입니다. Mac이 Intel 모델이거나 macOS 14 이하인 경우에도 맞지 않습니다. README에 따르면 AGPL-3.0 라이선스는 앱에 적용되고, 모델 가중치는 각자의 라이선스를 유지하며(하나는 비상업용), 앱은 하루에 한 번 개발자 사이트에서 업데이트를 확인합니다.`,
+          `음악만 필요하다면 건너뛰십시오. 음성 생성, 목소리 복제, 더빙, 받아쓰기 변환도 앱의 기능입니다. Mac이 Intel 모델이거나 macOS 14 이하인 경우에도 맞지 않습니다. README에 따르면 AGPL-3.0 라이선스는 앱에 적용되고, 모델 가중치는 각자의 라이선스를 유지하며(하나는 비상업용), 앱은 하루에 한 번 개발자 사이트에서 업데이트를 확인합니다. 개발자 사이트에서 내려받으려면 무료 계정이 필요하며, GitHub 릴리스에서는 필요하지 않습니다.`,
         ],
       },
       pick_ultimate_vocal_remover: {

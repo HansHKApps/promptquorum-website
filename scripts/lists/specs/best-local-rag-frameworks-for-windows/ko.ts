@@ -50,7 +50,7 @@ export const copy: ListCopy = {
       slug: 'lilbee',
       role: 'Scoop 또는 PowerShell로 설치하는, 검색이 내장된 단일 실행 파일',
       bestFor: '한 번 설치로 검색까지',
-      why: '**lilbee는 내 파일을 대상으로 하는 무료 MIT 라이선스 로컬 검색 엔진으로, 자체 모델을 실행하고 단일 실행 파일에서 출처와 함께 답합니다.** [개발사 사이트](https://lilbee.sh)는 Scoop을 이용한 Windows 설치, PowerShell 설치 스크립트, 직접 내려받기를 안내하고, Windows의 기본 빌드가 Vulkan을 쓰며 NVIDIA 드라이버가 있으면 Scoop이 CUDA 빌드를 설치한다고 설명합니다. 이 드라이버는 551.61 이상이어야 합니다.',
+      why: '**lilbee는 내 파일을 대상으로 하는 무료 MIT 라이선스 로컬 검색 엔진으로, 자체 모델을 실행하고 단일 실행 파일에서 출처와 함께 답합니다.** [개발사 사이트](https://lilbee.sh)는 Scoop을 이용한 Windows 설치, PowerShell 설치 스크립트, 직접 내려받기를 안내하고, Windows의 기본 빌드가 Vulkan을 쓰며 NVIDIA 드라이버가 있으면 Scoop이 CUDA 빌드를 설치한다고 설명하고, 구형 CPU용 CUDA 빌드(`lilbee-compat-cuda`)에는 NVIDIA 드라이버 551.61 이상이 필요하다고 안내합니다.',
       skip: '코드 서명된 설치 프로그램이 필요하시면 건너뛰십시오. [개발사 사이트](https://lilbee.sh)는 Windows 빌드가 코드 서명되어 있지 않아 처음 실행할 때 SmartScreen이 경고할 수 있다고 설명합니다. 같은 사이트는 Windows에 대해 x86_64만 명시하고, 오래된 CPU용 호환 빌드를 따로 제공하며, 모든 릴리스가 프리릴리스라고 설명합니다.',
     },
     {
@@ -65,7 +65,7 @@ export const copy: ListCopy = {
       role: 'PowerShell로 설치하는 Docker 기반 문서 답변 도구',
       bestFor: 'Docker 서버, 출처가 있는 답변',
       why: '**DocsGPT는 출처가 있는 답변과 에이전트를 제공하는 MIT 라이선스 자체 호스팅 문서 답변 도구입니다.** [README](https://github.com/arc53/DocsGPT)는 Windows용으로 Docker 유무를 확인하고 docsgpt 명령을 추가해 실행하는 PowerShell 설치 스크립트를 안내하며, 실행 후 누가 접근할 수 있게 할지와 어떤 모델을 쓸지 묻습니다. README는 Ollama, vLLM 및 기타 OpenAI 호환 서버를 통한 로컬 모델을 명시합니다.',
-      skip: 'Docker를 쓰고 싶지 않으시면 건너뛰십시오. [개발사 첫 페이지](https://www.docsgpt.cloud)는 Docker가 필요하다고 설명하며, README는 Docker Desktop을 명시하는 대신 Docker Engine 설치 페이지를 링크합니다. 첫 페이지에는 무료 자체 호스팅 판 외에 유료 클라우드, 관리형, 온프레미스 옵션도 안내되어 있으며, 디렉터리는 DocsGPT를 프리미엄 모델(freemium)로 분류합니다.',
+      skip: 'Docker 방식을 쓰고 싶지 않으시면 건너뛰십시오. 원커맨드 설치 프로그램은 Docker가 필요하며([개발사 첫 페이지](https://www.docsgpt.cloud)에 “One command, Docker required”라고 적혀 있습니다), [pip 설치 페이지](https://docs.docsgpt.cloud/Deploying/Pip-Install)는 대신 Python 3.12 이상과 직접 준비한 PostgreSQL, Redis를 명시합니다. README는 Docker Desktop을 명시하는 대신 Docker Engine 설치 페이지를 링크합니다. 첫 페이지에는 무료 자체 호스팅 판 외에 유료 클라우드, 관리형, 온프레미스 옵션도 안내되어 있으며, 디렉터리는 DocsGPT를 프리미엄 모델(freemium)로 분류합니다.',
     },
     {
       slug: 'openrag',
@@ -86,7 +86,7 @@ export const copy: ListCopy = {
       role: '파일이 바뀌어도 색인을 최신으로 유지합니다',
       bestFor: '바뀌는 파일을 따라가는 색인',
       why: '**CocoIndex는 증분 색인을 위한 Apache-2.0 라이선스 Python 프레임워크로, 바뀐 입력만 다시 처리하므로 내 문서의 색인이 최신 상태로 유지됩니다.** [설치 페이지](https://cocoindex.io/docs/getting_started/installation)는 Python 3.11~3.13과 x86_64의 Windows 10 이상을 명시하고, [README](https://github.com/cocoindex-io/cocoindex)는 PDF에 대해 벡터 색인을 쓰는 검색 파이프라인을 보여 줍니다.',
-      skip: '완성된 질의응답 도구를 원하시면 건너뛰십시오. 이 도구는 색인을 준비하고 갱신하며, README의 임베딩 예시는 내장 채팅 모델이 아니라 sentence-transformers를 씁니다. [첫 페이지](https://cocoindex.io)는 오픈소스 프레임워크와 함께 유료 Plus 제품도 안내하며, 디렉터리는 이를 프리미엄 모델(freemium)로 분류합니다.',
+      skip: '완성된 질의응답 도구를 원하시면 건너뛰십시오. 이 도구는 색인을 준비하고 갱신하며, README의 예시 목록에는 PDF에서 RAG 인덱스를 만드는 파이프라인과, 내장 채팅 모델이 아니라 sentence-transformers를 쓰는 코드 임베딩 예시가 있습니다. [첫 페이지](https://cocoindex.io)는 오픈소스 프레임워크와 함께 유료 Plus 제품도 안내하며, 디렉터리는 이를 프리미엄 모델(freemium)로 분류합니다.',
     },
     {
       slug: 'vespa',
@@ -111,10 +111,10 @@ export const copy: ListCopy = {
     title: '설치 방법, WSL·Docker 필요 여부, Python 버전, 모델 실행 위치로 고르십시오',
     items: [
       '**먼저 Windows에서 어떻게 설치하는지 확인하십시오.** [lilbee 사이트](https://lilbee.sh)는 Scoop, PowerShell 스크립트, 직접 내려받기를 명시하고, [PrivateGPT README](https://github.com/zylon-ai/private-gpt)는 PowerShell에서 uv를 쓰며, [DocsGPT README](https://github.com/arc53/DocsGPT)는 Docker 유무를 확인하는 PowerShell 스크립트를 쓰고, [OpenRAG 빠른 시작](https://docs.openr.ag/quickstart)은 WSL을 요구합니다.',
-      '**Docker나 WSL이 필요한지 확인하십시오.** DocsGPT는 Docker가 필요하고, OpenRAG는 WSL 2와 Docker Desktop이 필요하며, Vespa는 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack의 설치 페이지는 pip, uv, Scoop 또는 내려받기를 명시합니다.',
+      '**Docker나 WSL이 필요한지 확인하십시오.** DocsGPT의 원커맨드 설치 프로그램은 Docker가 필요하고(pip 설치도 문서화되어 있습니다), OpenRAG는 WSL 2와 Docker Desktop이 필요하며, Vespa는 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack의 설치 페이지는 pip, uv, Scoop 또는 내려받기를 명시합니다.',
       '**Python 버전을 확인하십시오.** txtai와 Haystack은 Python 3.11 이상, CocoIndex는 3.11~3.13을 명시하고, PrivateGPT의 명령은 uv에 Python 3.11을 전달하며, OpenRAG의 빠른 시작은 Python 3.13을 명시합니다. 프로젝트마다 별도의 가상 환경을 쓰십시오.',
       '**모델을 어디서 실행할지 정하십시오.** PrivateGPT는 Ollama 같은 실행 중인 OpenAI 호환 모델 서버가 필요하고, DocsGPT는 Ollama, vLLM 및 기타 OpenAI 호환 서버를 통한 로컬 모델을 명시하며, OpenRAG의 빠른 시작은 OpenAI 키를 쓰고, "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다.',
-      '**설치 페이지가 명시한 추가 요건을 미리 준비하십시오.** txtai의 선택 의존성에는 C++ Build Tools가 필요하고, lilbee의 CUDA 빌드에는 NVIDIA 드라이버 551.61 이상이 필요하며, Windows 빌드는 코드 서명되어 있지 않아 처음 실행할 때 SmartScreen이 경고할 수 있습니다.',
+      '**설치 페이지가 명시한 추가 요건을 미리 준비하십시오.** txtai의 선택 의존성에는 C++ Build Tools가 필요하고, lilbee의 구형 CPU용 CUDA 빌드에는 NVIDIA 드라이버 551.61 이상이 필요하며, Windows 빌드는 코드 서명되어 있지 않아 처음 실행할 때 SmartScreen이 경고할 수 있습니다.',
       '**내 파일로 직접 시험하십시오.** PromptQuorum은 이 도구들을 실행하거나 측정하지 않았으므로, 먼저 작은 폴더를 색인하고 답변을 원문 대목과 비교하십시오.',
     ],
   },
@@ -146,7 +146,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows에서 가장 좋은 로컬 RAG 프레임워크는 무엇입니까?', a: '설치 방식과 작성할 코드의 양에 따라 다릅니다. lilbee는 한 번 설치로 끝나는 선택, DocsGPT는 PowerShell 스크립트로 설치해 Docker에서 실행하는 도구, PrivateGPT는 uv로 설치해 Ollama 같은 모델 서버 위에서 쓰는 도구이며, txtai, CocoIndex, Haystack은 위에 만들 수 있는 Python 라이브러리입니다. 각 이유는 위의 항목에 있습니다.' },
       { q: 'Windows에서 RAG 프레임워크를 쓰려면 WSL이 필요합니까?', a: '이 여덟 가지 중에서 Windows에 WSL이 필요하다고 개발사가 설명하는 것은 OpenRAG입니다. 빠른 시작이 그렇게 설명하고, Windows 가이드는 WSL 2와 Ubuntu, Docker Desktop을 명시합니다. 나머지 도구의 개발사 페이지는 Scoop, PowerShell, uv, pip, Docker를 쓰는 Windows용 방법을 안내합니다.' },
-      { q: 'Windows에서 RAG 프레임워크를 쓰려면 Docker가 필요합니까?', a: 'DocsGPT는 Docker가 필요하고, OpenRAG는 WSL 연동을 켠 Docker Desktop이 필요하며, Vespa는 실행 중인 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack은 컨테이너 없는 설치를 명시하며, Haystack은 Docker 이미지도 선택지로 설명합니다.' },
+      { q: 'Windows에서 RAG 프레임워크를 쓰려면 Docker가 필요합니까?', a: 'DocsGPT의 원커맨드 설치 프로그램은 Docker가 필요하고 pip 설치도 문서화되어 있습니다(Python 3.12 이상과 직접 준비한 PostgreSQL, Redis). OpenRAG는 WSL 연동을 켠 Docker Desktop이 필요하며, Vespa는 실행 중인 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack은 컨테이너 없는 설치를 명시하며, Haystack은 Docker 이미지도 선택지로 설명합니다.' },
       { q: 'Windows에서 RAG 라이브러리에는 어떤 Python 버전이 필요합니까?', a: 'txtai는 3.11+, Haystack은 PyPI에서 3.11 이상, CocoIndex는 3.11~3.13을 명시하고, PrivateGPT의 README는 Python 3.11로 설치하며, OpenRAG의 빠른 시작은 3.13을 명시합니다. 버전이 충돌하지 않도록 프로젝트마다 별도의 가상 환경을 쓰십시오.' },
       { q: 'RAG 프레임워크와 벡터 데이터베이스는 무엇이 다릅니까?', a: '프레임워크는 파일을 불러와 나누고, 임베딩을 만들고, 대목을 찾아 모델을 호출하며, 벡터 데이터베이스는 임베딩을 저장하고 가장 가까운 것을 찾습니다. [LangChain의 RAG 페이지](https://docs.langchain.com/oss/python/langchain/rag)는 벡터 저장소를 문서 조각과 그 임베딩을 보존하는 부분으로 설명합니다. Vespa는 둘 사이에 있으며, [로컬 RAG 도구 추천](/local-llms/best-local-rag-tools) 가이드는 벡터 데이터베이스를 비교합니다.' },
       { q: '이 도구들은 Windows에서 로컬 모델을 쓸 수 있습니까?', a: '쓸 수 있지만 방식은 다릅니다. txtai의 README는 llama.cpp를 명시하고, lilbee는 모델을 직접 실행하며 Windows용 Vulkan·CUDA 빌드를 명시하고, PrivateGPT와 DocsGPT는 Ollama 같은 모델 서버에 연결하며, OpenRAG의 빠른 시작은 OpenAI 키를 씁니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 도구는 온라인 모델도 호출할 수 있습니다.' },

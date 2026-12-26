@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio is a free, MIT-licensed voice conversion tool that turns recorded audio into another voice and lets you train your own voice model from a dataset.** [Its website](https://applio.org) lists Windows, macOS and Linux, a standalone desktop app or a web interface, and a realtime workspace for changing your voice as you speak; its [README](https://github.com/IAHispano/Applio) starts it on Windows with run-applio.bat.`,
           `${factsLine('applio', 'en', LABELS.en)}`,
-          `Skip it if you only want to type text and hear it in a voice cloned from a short clip, because Applio converts audio. The README says users must respect copyright, intellectual property and privacy rights.`,
+          `Skip it if you only want to type text and hear it in a voice cloned from a short clip, because Applio converts audio. The README says users must respect copyright, intellectual property and privacy rights. The README also points to a [Terms of Use file](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) that you should read before commercial use.`,
         ],
       },
       pick_pandrator: {
@@ -867,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio ist ein kostenloses Stimmumwandlungs-Werkzeug unter MIT-Lizenz, das aufgenommenes Audio in eine andere Stimme verwandelt und mit dem Sie aus einem Datensatz ein eigenes Stimmmodell trainieren können.** Die [Website](https://applio.org) nennt Windows, macOS und Linux, eine eigenständige Desktop-App oder eine Weboberfläche und einen Echtzeit-Arbeitsbereich, mit dem Sie Ihre Stimme beim Sprechen verändern; die [README](https://github.com/IAHispano/Applio) startet es unter Windows mit run-applio.bat.`,
           `${factsLine('applio', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die README sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen.`,
+          `Verzichten Sie darauf, wenn Sie nur Text tippen und ihn in einer aus einem kurzen Clip geklonten Stimme hören wollen, denn Applio wandelt Audio um. Die README sagt, dass Nutzer Urheberrecht, geistiges Eigentum und Persönlichkeitsrechte achten müssen. Die README verweist außerdem auf eine [Datei mit Nutzungsbedingungen](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use), die Sie vor einer kommerziellen Nutzung lesen sollten.`,
         ],
       },
       pick_pandrator: {
@@ -1146,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio est un outil gratuit de conversion de voix sous licence MIT qui transforme un audio enregistré en une autre voix et permet d’entraîner votre propre modèle de voix à partir d’un jeu de données.** [Son site](https://applio.org) cite Windows, macOS et Linux, une application de bureau autonome ou une interface web, et un espace de travail en temps réel pour changer votre voix pendant que vous parlez ; son [README](https://github.com/IAHispano/Applio) le lance sous Windows avec run-applio.bat.`,
           `${factsLine('applio', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez seulement saisir un texte et l’entendre dans une voix clonée à partir d’un court extrait, car Applio convertit de l’audio. Le README indique que les utilisateurs doivent respecter le droit d’auteur, la propriété intellectuelle et la vie privée.`,
+          `Passez votre chemin si vous voulez seulement saisir un texte et l’entendre dans une voix clonée à partir d’un court extrait, car Applio convertit de l’audio. Le README indique que les utilisateurs doivent respecter le droit d’auteur, la propriété intellectuelle et la vie privée. Le README renvoie aussi à un [fichier de conditions d’utilisation](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) à lire avant tout usage commercial.`,
         ],
       },
       pick_pandrator: {
@@ -1425,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applioは、録音した音声を別の声に変換し、データセットから独自の声モデルを学習できる、MITライセンスの無料の音声変換ツールです。** [公式サイト](https://applio.org)には、Windows、macOS、Linux、単体のデスクトップアプリまたはWebインターフェース、話しながら声を変えるリアルタイムのワークスペースが書かれており、[README](https://github.com/IAHispano/Applio)ではWindowsでrun-applio.batから起動します。`,
           `${factsLine('applio', 'ja', LABELS.ja)}`,
-          `短いクリップからクローンした声でテキストを読み上げさせたいだけなら見送ってください。Applioは音声を変換するツールです。READMEには、ユーザーは著作権、知的財産、プライバシーの権利を尊重しなければならないと書かれています。`,
+          `短いクリップからクローンした声でテキストを読み上げさせたいだけなら見送ってください。Applioは音声を変換するツールです。READMEには、ユーザーは著作権、知的財産、プライバシーの権利を尊重しなければならないと書かれています。READMEは[利用規約（Terms of Use）のファイル](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)も案内しているので、商用利用の前に読んでください。`,
         ],
       },
       pick_pandrator: {
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio 是一款 MIT 许可的免费声音转换工具，能把录制的音频转换成另一种声音，并可用数据集训练你自己的声音模型。** [官网](https://applio.org)列出了 Windows、macOS 和 Linux，独立桌面应用或网页界面，以及边说边变声的实时工作区；其 [README](https://github.com/IAHispano/Applio) 在 Windows 上用 run-applio.bat 启动它。`,
           `${factsLine('applio', 'zh', LABELS.zh)}`,
-          `如果你只想输入文本并用从短片段克隆的声音听到它，请略过，因为 Applio 转换的是音频。README 说用户必须尊重版权、知识产权和隐私权。`,
+          `如果你只想输入文本并用从短片段克隆的声音听到它，请略过，因为 Applio 转换的是音频。README 说用户必须尊重版权、知识产权和隐私权。README 还指向一份[使用条款（Terms of Use）文件](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)，商业使用前应先阅读。`,
         ],
       },
       pick_pandrator: {
@@ -1983,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio es una herramienta gratuita de conversión de voz con licencia MIT que convierte audio grabado en otra voz y permite entrenar tu propio modelo de voz a partir de un conjunto de datos.** [Su sitio web](https://applio.org) cita Windows, macOS y Linux, una app de escritorio independiente o una interfaz web, y un espacio de trabajo en tiempo real para cambiar tu voz mientras hablas; su [README](https://github.com/IAHispano/Applio) lo inicia en Windows con run-applio.bat.`,
           `${factsLine('applio', 'es', LABELS.es)}`,
-          `Descártalo si solo quieres escribir texto y oírlo en una voz clonada a partir de un clip corto, porque Applio convierte audio. El README dice que los usuarios deben respetar los derechos de autor, la propiedad intelectual y la privacidad.`,
+          `Descártalo si solo quieres escribir texto y oírlo en una voz clonada a partir de un clip corto, porque Applio convierte audio. El README dice que los usuarios deben respetar los derechos de autor, la propiedad intelectual y la privacidad. El README también remite a un [archivo de términos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) que conviene leer antes de un uso comercial.`,
         ],
       },
       pick_pandrator: {
@@ -2262,7 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Applio é uma ferramenta gratuita de conversão de voz com licença MIT que converte áudio gravado em outra voz e permite treinar o seu próprio modelo de voz a partir de um conjunto de dados.** [O site](https://applio.org) cita Windows, macOS e Linux, um app de desktop independente ou uma interface web, e um espaço de trabalho em tempo real para mudar a sua voz enquanto você fala; o [README](https://github.com/IAHispano/Applio) o inicia no Windows com run-applio.bat.`,
           `${factsLine('applio', 'pt', LABELS.pt)}`,
-          `Pule se só quer digitar um texto e ouvi-lo em uma voz clonada a partir de um clipe curto, porque o Applio converte áudio. O README diz que os usuários devem respeitar direitos autorais, propriedade intelectual e privacidade.`,
+          `Pule se só quer digitar um texto e ouvi-lo em uma voz clonada a partir de um clipe curto, porque o Applio converte áudio. O README diz que os usuários devem respeitar direitos autorais, propriedade intelectual e privacidade. O README também aponta para um [arquivo de termos de uso](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) que você deve ler antes de um uso comercial.`,
         ],
       },
       pick_pandrator: {
@@ -2541,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio أداة مجانية لتحويل الصوت بترخيص MIT تحوّل الصوت المسجل إلى صوت آخر وتتيح لك تدريب نموذج صوت خاص بك من مجموعة بيانات.** يذكر [موقعه](https://applio.org) أنظمة Windows وmacOS وLinux، وتطبيق سطح مكتب مستقلًا أو واجهة ويب، ومساحة عمل فورية لتغيير صوتك أثناء حديثك؛ ويشغّله [README](https://github.com/IAHispano/Applio) على Windows بالملف run-applio.bat.`,
           `${factsLine('applio', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت فقط كتابة نص وسماعه بصوت مستنسخ من مقطع قصير، فـ Applio يحوّل الصوت. ويقول README إن على المستخدمين احترام حقوق النشر والملكية الفكرية وحقوق الخصوصية.`,
+          `تجاوزه إن أردت فقط كتابة نص وسماعه بصوت مستنسخ من مقطع قصير، فـ Applio يحوّل الصوت. ويقول README إن على المستخدمين احترام حقوق النشر والملكية الفكرية وحقوق الخصوصية. ويشير README أيضًا إلى [ملف شروط الاستخدام](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md) (Terms of Use) الذي ينبغي قراءته قبل الاستخدام التجاري.`,
         ],
       },
       pick_pandrator: {
@@ -2820,7 +2820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Applio는 녹음한 음성을 다른 목소리로 바꾸고 데이터셋으로 자체 목소리 모델을 학습시킬 수 있는, MIT 라이선스의 무료 목소리 변환 도구입니다.** [웹사이트](https://applio.org)에는 Windows, macOS, Linux, 독립 실행형 데스크톱 앱 또는 웹 인터페이스, 말하는 동안 목소리를 바꾸는 실시간 작업 공간이 적혀 있고, [README](https://github.com/IAHispano/Applio)에서는 Windows에서 run-applio.bat로 실행합니다.`,
           `${factsLine('applio', 'ko', LABELS.ko)}`,
-          `짧은 클립에서 복제한 목소리로 입력한 텍스트를 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 음성을 변환하는 도구입니다. README는 사용자가 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 말합니다.`,
+          `짧은 클립에서 복제한 목소리로 입력한 텍스트를 듣고 싶을 뿐이라면 건너뛰십시오. Applio는 음성을 변환하는 도구입니다. README는 사용자가 저작권, 지식재산권, 개인정보 권리를 존중해야 한다고 말합니다. README는 [이용 약관(Terms of Use) 파일](https://github.com/IAHispano/Applio/blob/main/TERMS_OF_USE.md)도 안내하므로 상업적으로 사용하기 전에 읽어야 합니다.`,
         ],
       },
       pick_pandrator: {

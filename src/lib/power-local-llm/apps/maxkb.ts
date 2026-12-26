@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   // apiServer confirmed via the OpenAI-compatible per-application API key docs: https://docs.maxkb.pro/dev_manual/APIKey_chat/
   compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
   lastVerifiedDate: '2026-12-13',
-  lastUpstreamUpdate: '2026-12-11', // GitHub release v3.0.0 and last push, read 2026-12-13
+  lastUpstreamUpdate: '2026-12-25', // GitHub API: latest release v3.0.0 2026-12-11, last push 2026-12-25 (default branch v3), read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/1Panel-dev/MaxKB',
   reviewSlug: 'maxkb-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }
