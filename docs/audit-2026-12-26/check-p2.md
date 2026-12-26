@@ -77,3 +77,22 @@ T = src/lib/power-local-llm/articles/run-ai-on-tablet-ipad-android.ts
 - best-local-llms-2026.ts:1356 (de) "(~18 GB vs. ~5 GB)" against ~24 GB elsewhere.
 - hardware guide: M5 Max 70B ~12-15 tok/s against 9-11 on the M5 page.
 - src/generated/content-metadata.json still lists removed EN hero images (files exist; regenerates at build if the script runs).
+
+# Round 3 final check (commit 8eacd6688)
+
+**Result: PASS.** Open items 1-5 and the non-blocking items (FR CNIL, DE low-end PC, creative-writing contradiction, DE ~24 GB, M5 Max 9-11 tok/s) are closed in every language block that carries the sentence.
+
+- Item 5: en/es/ar/de/ko now say "record the Ollama tag and model digest"; ja is a general governance sentence; fr/pt/zh never carried it. No "12-15" figure left in the hardware guide or its deck.
+- The 6 changed .ts files parse with 0 errors; deck script passes node --check. No held or protected page in git diff origin/main...HEAD; merge with origin/main has no conflict. No testing claim added or removed.
+- content-metadata.json note from round 2 not rechecked (generated file).
+
+## Risk gate (risk-checker skill; EN and DE of each changed article and deck read in full, other languages changed passages)
+- best-local-llms-2026: `Risk gate: PASS`
+- best-local-llms-for-coding: `Risk gate: PASS`
+- local-llm-hardware-guide: `Risk gate: PASS`
+- local-llm-hardware-guide-2026-static.html: `Risk gate: PASS`
+- best-local-ai-app-low-end-pc: `Risk gate: PASS`
+- best-local-llm-creative-writing: `Risk gate: PASS`
+- run-ai-on-tablet-ipad-android: `Risk gate: PASS`
+Refresh integrity: N/A (audit-fix run). No CRITICAL or HIGH. Remaining MEDIUM/LOW are non-blocking wording that predates this commit (for example unsourced speed-up percentages in the deck, "sends no code" style absolutes in the coding FAQ).
+Pattern audit, not legal advice.
