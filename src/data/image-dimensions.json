@@ -644,11 +644,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/ai-coding-assistant-comparison-chart-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 1200,
-    "height": 600
-  },
   "/images/ai-cutoutwerk-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -35049,21 +35044,6 @@
     "width": 800,
     "height": 295
   },
-  "/images/local-ai-nontechnical-atomicchat-feature-matrix-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-atomicchat-install-flow-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-atomicchat-privacy-hub-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
   "/images/local-ai-nontechnical-gpt4all-install-steps-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -40348,51 +40328,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
   },
   "/images/local-voice-assistant-smart-home-architecture-en.svg": {
     "encodingFormat": "image/svg+xml",
