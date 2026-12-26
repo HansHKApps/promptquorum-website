@@ -1226,6 +1226,7 @@ const HUB_THEMES: Array<{
       'atlarix-review',
       't3-code-review',
       'local-llm-code-development-compared',
+      'local-ai-terminal-coding-agents-compared',
       'local-ai-computer-use-agents-compared',
       'best-local-ai-code-assistants-open-source',
       'best-local-ai-code-assistants-for-windows',
