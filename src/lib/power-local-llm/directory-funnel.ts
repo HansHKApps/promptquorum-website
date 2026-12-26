@@ -9,6 +9,8 @@
 import type { Language } from '@/lib/blog/blogContent'
 import { getLangDir } from '@/lib/i18n/constants'
 import featureReviewIndex from '@/generated/feature-review-index.json'
+import reviewBacklinks from '@/generated/review-backlinks.json'
+import seoHoldout from '@/data/seo-holdout.json'
 import { localAiApps } from './apps-barrel'
 import { CATEGORY_SUB_GROUP, CATEGORY_SUB_LABEL } from './apps/categories'
 import type { OSKey, ToolRecord } from './apps/types'
@@ -22,6 +24,14 @@ type FeatureReviewIndex = Record<string, { cluster: string; urlSlug: string; url
 const APP_SLUG_BY_REVIEW: ReadonlyMap<string, string> = new Map(
   Object.entries(featureReviewIndex as FeatureReviewIndex).map(([appSlug, v]) => [`${v.cluster}:${v.urlSlug}`, appSlug]),
 )
+
+// Locked control (HOLD) pages of the SEO hold-out test stay byte-identical until the read-out, so
+// they get no extra link block (see src/data/holdout-lock.json).
+const HOLDOUT_REVIEW_SLUGS: ReadonlySet<string> = new Set(
+  (seoHoldout as { pairs: { hold: string }[] }).pairs.map((p) => p.hold),
+)
+
+const BACKLINKS = reviewBacklinks as Record<string, string[]>
 
 const APP_BY_SLUG: ReadonlyMap<string, ToolRecord> = new Map(localAiApps.map((a) => [a.slug, a]))
 
@@ -161,6 +171,9 @@ export interface FunnelCard {
 export interface DirectoryFunnelData {
   dir: 'ltr' | 'rtl'
   heading: string
+  /** Reviews whose own comparison table names this tool (links to those reviews). Empty on held-out pages. */
+  alsoComparedLabel: string
+  alsoCompared: FunnelCard[]
   /** Absent when the review has no directory tile. */
   entry?: { label: string; href: string }
   similarLabel: string
@@ -208,6 +221,25 @@ export function buildDirectoryFunnel(
     href: directoryEntryHref(t.slug, lang),
   }))
 
+  // Reverse comparison links: reviews that name this tool in their competitor table. Never on locked
+  // hold-out pages; never repeats a card already shown under "similar tools".
+  const shown = new Set(similarTools.map((t) => t.slug))
+  const alsoCompared: FunnelCard[] =
+    app && !HOLDOUT_REVIEW_SLUGS.has(`/${cluster}/${urlSlug}`)
+      ? (BACKLINKS[app.slug] ?? [])
+          .map((slug) => APP_BY_SLUG.get(slug))
+          .filter((t): t is ToolRecord => !!t && !shown.has(t.slug) && !!(featureReviewIndex as FeatureReviewIndex)[t.slug])
+          .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0) || (b.addedDate ?? '').localeCompare(a.addedDate ?? '') || a.slug.localeCompare(b.slug))
+          .slice(0, 4)
+          .map((t) => ({
+            name: t.name,
+            platforms: '',
+            license: '',
+            licenseFull: '',
+            href: withLocale((featureReviewIndex as FeatureReviewIndex)[t.slug].url, lang),
+          }))
+      : []
+
   // End-of-page second line. Prefer the platform (one the app does not list) with the most tools in
   // the app's own category, so the filtered view is never empty; if there is none, link the category.
   let otherPlatform: DirectoryFunnelData['otherPlatform']
@@ -234,6 +266,8 @@ export function buildDirectoryFunnel(
   return {
     dir: getLangDir(lang),
     heading: funnelT('heading', lang),
+    alsoComparedLabel: funnelT('alsoComparedLabel', lang),
+    alsoCompared,
     entry: app ? { label: funnelT('viewEntry', lang, { app: app.name }), href: directoryEntryHref(app.slug, lang) } : undefined,
     similarLabel: funnelT('similarLabel', lang),
     similar,
