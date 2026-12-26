@@ -1,0 +1,67 @@
+# Packet 5 verdicts (F0257-F0318), ranks 42-51
+
+F0257 SKIPPED: held page until 2027-03-08
+F0258 SKIPPED: held page until 2027-03-08
+F0259 SKIPPED: held page until 2027-03-08
+F0260 FIXED
+F0261 FIXED
+F0262 FIXED
+F0263 FIXED
+F0264 FIXED
+F0265 FIXED
+F0266 FIXED
+F0267 FIXED
+F0268 FIXED
+F0269 FIXED
+F0270 FIXED
+F0271 FIXED
+F0272 FIXED
+F0273 FIXED
+F0274 FIXED
+F0275 FIXED
+F0276 FIXED
+F0277 FIXED
+F0278 FIXED
+F0279 FIXED
+F0280 FIXED
+F0281 FIXED
+F0282 FIXED
+F0283 FIXED
+F0284 FIXED
+F0285 FIXED
+F0286 FIXED
+F0287 FIXED
+F0288 FIXED
+F0289 FIXED
+F0290 FIXED
+F0291 FIXED
+F0292 FIXED
+F0293 FIXED
+F0294 FIXED
+F0295 FIXED
+F0296 FIXED
+F0297 FIXED
+F0298 FIXED
+F0299 FIXED
+F0300 FIXED
+F0301 FIXED
+F0302 FIXED
+F0303 FIXED
+F0304 SKIPPED: held page until 2027-03-08
+F0305 SKIPPED: held page until 2027-03-08
+F0306 SKIPPED: held page until 2027-03-08
+F0307 SKIPPED: held page until 2027-03-08
+F0308 FIXED
+F0309 FIXED
+F0310 FIXED
+F0311 FIXED
+F0312 SKIPPED: held page (only HIGH findings fixed)
+F0313 SKIPPED: held page (only HIGH findings fixed)
+F0314 SKIPPED: held page (only HIGH findings fixed)
+F0315 SKIPPED: held page (only HIGH findings fixed)
+F0316 SKIPPED: held page (only HIGH findings fixed)
+F0317 SKIPPED: held page (only HIGH findings fixed)
+F0318 SKIPPED: held page (only HIGH findings fixed)
+
+/power-local-llm/best-local-llm-ide-plugins-2026: page is dropped from the refresh test (HIGH findings F0308-F0311 were edited).
+dateModified was not moved on any page of this packet (check:claims not completed).
