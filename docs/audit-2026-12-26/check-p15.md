@@ -51,3 +51,14 @@ Risk gate: **PASS**, score 10/10, CRITICAL 0, HIGH 0, MEDIUM 0, LOW 0 for the ar
 - `dateModified` / `updatedDate` were not moved, although the translate-books page says it was checked on 26 December.
 - Translate-books version history goes from the 1.5.x line to 1.7.0 and leaves out 1.6.x.
 - MLX page: the snippet-block texts are in English in the non-English blocks. This predates the packet.
+
+## Round 2 (2026-12-26), commit ad1d808e2
+
+Verdict: **PASS**.
+
+- All four picture items are closed in all 9 languages: fooocus `heroImage` (9), qwen benchmark `heroImage` and section image (9 + 9), qwen overview section image (7, pt licence table kept), Korean `heroImage` (9).
+- The article diff removes only 27 `heroImage`, 16 `image` and 16 `imageCaption` lines; nothing added. 34 picture files deleted, none referenced outside docs/ (git grep by file name); their entries in image-dimensions.json and content-metadata.json are gone.
+- Parse check of the three articles: no diagnostics, all 9 language keys (imports stubbed; no tsc).
+- No text found that points at a removed picture (keyword search in the three files).
+- Risk-checker criteria: the change only removes pictures and their captions, so no new claim; CRITICAL 0, HIGH 0, MEDIUM 0, LOW 0 for the change.
+- Held pages (pairs[].hold) and control pages: none in the diff 5d0e047e4..HEAD.
