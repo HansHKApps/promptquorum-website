@@ -119,10 +119,6 @@
         {
           "url": "/images/how-to-install-ollama-linux-systemd-flow-hero-en.webp",
           "title": "Four-step flow for running Ollama as a systemd service on Linux: install with `curl -fsSL https://ollama.com/install.sh | sh`, check status with `systemctl status ollama`, control it with `start`/`stop`/`restart`, and tail logs with `journalctl -u ollama -f`."
-        },
-        {
-          "url": "/images/how-to-install-ollama-troubleshooting-table-hero-en.webp",
-          "title": "Reference table of 5 common Ollama installation errors -- service not running, stalled 2-47 GB downloads, out-of-memory errors, undetected GPUs, and prompts truncated at 4096 tokens -- each mapped to its fix command."
         }
       ]
     },
@@ -299,12 +295,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llm-security-privacy-checklist-checklist-overview-hero-en.webp",
-          "title": "Verify every item before working with sensitive or regulated data."
-        }
-      ]
+      "images": []
     },
     "local-llm-limitations": {
       "dateModified": "2026-12-13",
@@ -386,16 +377,8 @@
       ],
       "images": [
         {
-          "url": "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-en.webp",
-          "title": "Benchmark comparison: Qwen3.8-27B (61.7 SWE-bench Pro, reported by Qwen) is our coding pick and fits 24 GB at Q4. SWE-bench (real-world multi-file coding) is now more relevant than HumanEval for evaluating coding models. Llama 4 Scout uses a 16-expert MoE architecture (17B active / 109B total) but needs ~67 GB VRAM at Q4."
-        },
-        {
           "url": "/images/qwen-vs-llama-vs-mistral-multilingual-support-en.svg",
           "title": "Qwen3 multilingual support: 119 native languages (Chinese, Japanese, Korean, Arabic, German, French + more) versus Llama 3.x and Mistral as English-primary local LLMs."
-        },
-        {
-          "url": "/images/qwen-vs-llama-vs-mistral-overview-hero-en.webp",
-          "title": "Mistral Small 3.1 efficiency: 15 GB RAM at Q4_K_M versus about 43 GB for Llama 3.3 70B -- strong quality per GB of RAM. Plus: Devstral (agentic) and Codestral (IDE autocomplete)."
         },
         {
           "url": "/images/qwen-vs-llama-vs-mistral-task-winners-en.svg",
@@ -627,16 +610,8 @@
       ],
       "images": [
         {
-          "url": "/images/top-open-source-models-ollama-use-case-picks-hero-en.webp",
-          "title": "Ollama model selection by use case: pick qwen3.8:27b (best overall, 61.7 SWE-bench Pro) for chat and coding, kimi-k2.6 for frontier coding, gpt-oss:20b on 16 GB, deepseek-r1:7b for math."
-        },
-        {
           "url": "/images/ollama-vision-models-comparison-en.svg",
-          "title": "5 Ollama vision models for image input. Gemma 4 E4B (6 GB) now includes tool calling. Llama 3.2 Vision 11B (8 GB) for dedicated vision. All run locally."
-        },
-        {
-          "url": "/images/top-open-source-models-ollama-top-models-hero-en.webp",
-          "title": "Top Ollama models 2026: Qwen3.8-27B (best overall, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (agentic coding), gpt-oss:20b. Llama 4 Scout for 10M-token context (~55 GB)."
+          "title": "5 Ollama vision models for image input. Gemma 4 E4B (10–12 GB) now includes tool calling. Llama 3.2 Vision 11B (8 GB) for dedicated vision. All run locally."
         }
       ]
     },
@@ -1135,16 +1110,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llms-with-vscode-cursor-continue-setup-flow-en.svg",
-          "title": "Five-step setup flow for Continue.dev in VS Code, from installing the extension and running ollama serve to configuring qwen2.5-coder:7b and triggering completions with Tab."
-        },
-        {
-          "url": "/images/local-llms-with-vscode-cursor-best-coding-models-table-en.svg",
-          "title": "Comparison table of five local coding models -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small, and DeepSeek-Coder 6.7B -- showing HumanEval scores, VRAM requirements, and speed for use in VS Code and Cursor."
-        }
-      ]
+      "images": []
     },
     "headless-local-llms": {
       "dateModified": "2026-12-11",
@@ -2097,7 +2063,7 @@
       "images": []
     },
     "best-ai-coding-assistant-local-llm": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
@@ -3699,10 +3665,6 @@
         "ko"
       ],
       "images": [
-        {
-          "url": "/images/prompt-building-blocks-5-blocks-overview-hero-en.webp",
-          "title": "The 5 Building Blocks of a Prompt -- What each block does"
-        },
         {
           "url": "/images/prompt-building-blocks-quick-reference-hero-en.webp",
           "title": "5 Building Blocks: Quick Reference -- When to use what"
@@ -6862,10 +6824,6 @@
         {
           "url": "/images/local-whisper-stt-comparison-2026-model-sizes-hero-en.webp",
           "title": "Whisper model sizes shared by whisper.cpp and faster-whisper, from tiny to large-v3."
-        },
-        {
-          "url": "/images/local-whisper-stt-comparison-2026-platform-winner-hero-en.webp",
-          "title": "whisper.cpp and faster-whisper compared by platform: Apple Silicon, NVIDIA GPU and CPU."
         }
       ]
     },

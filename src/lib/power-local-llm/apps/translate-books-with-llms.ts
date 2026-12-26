@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // a translation pipeline app with a local web UI (localhost:5000) that calls out to Ollama or a cloud provider for the actual translation — no in-process inference, hardware floor depends on the connected model, verified 2026-09-18
-  stars: 2421, // verified via GitHub API 2026-09-18
+  stars: 2802, // verified via GitHub API 2026-12-26
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['docs', 'build'],
@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, localEngine: true, documents: true, subtitles: true },
-  lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-09', // GitHub newest activity (release v1.7.2 2026-11-27), read 2026-12-12
+  lastVerifiedDate: '2026-12-26',
+  lastUpstreamUpdate: '2026-12-24', // GitHub newest activity (release v1.8.6 2026-12-23), read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/hydropix/TranslateBooksWithLLMs',
 }

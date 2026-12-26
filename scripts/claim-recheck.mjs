@@ -19,6 +19,8 @@ export const CLAIM_DIR = 'docs/seo-tracking/claim-checks'
 const CHECKABLE = /\d|compan|funded|independent|maintain|developer|publish|\bteam\b|\bfree\b|\bpaid\b|pric|subscri|purchase|licen[cs]|open[- ]source|closed[- ]source|\bno\b|\bnot\b|\bonly\b|without|never|offline|local|cloud|account|privacy|\bdata\b|telemetry|support|include|ships|available|platform|latest|current|recent/i
 // Sentences that can never be passed as "opinion": they state a fact somebody else can check.
 const HARD_FACT = /\d|compan|funded|developer|publish|\bteam\b|\bfree\b|\bpaid\b|pric|subscri|purchase|licen[cs]|open[- ]source|closed[- ]source|account|privacy|\bdata\b|telemetry/i
+// Owner-approved 2026-12-26: a bare list number ("1.", "10)") or a heading of 2-3 Capitalised Words with no digit or symbol, or a one-sentence disclosure that starts 'PromptQuorum has not confirmed/verified/tested/audited/checked' (no currency or percent sign, no '#', no table pipe; it states a limit of our own work, not a fact about a product). Extended with owner approval 2026-12-26 ("Team Features") carries no fact, so it may be marked opinion.
+const LABEL_ONLY = /^(?:\d{1,2}[.)]|[A-Z][a-z-]+(?: [A-Z][a-z-]+){1,2}|PromptQuorum has not (?:confirmed|verified|tested|audited|checked|compared|re-checked)[^#|$%]{0,200})$/
 const SKIP_KEYS = new Set(['audience', 'audienceType', 'targetKeywords', 'query_intent', 'originalSource', 'heroImage', 'image', 'url', 'anchor', 'id', 'slug', 'theme'])
 
 export const norm = (s) => s.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim().toLowerCase()
@@ -79,6 +81,7 @@ export function parseClaimFile(text) {
   return {
     checked: text.match(/^Checked:\s*(\d{4}-\d{2}-\d{2})/m)?.[1] ?? null,
     numberOnly: /^Mode:\s*number-only/m.test(text),
+    ownerApproval: /^Owner approval:\s*\S.*\d{4}-\d{2}-\d{2}/m.test(text),
     publisher: text.match(/^Publisher:\s*([^|\n]*)\|\s*(https?:\/\/\S+)/m),
     rows,
   }
@@ -107,9 +110,13 @@ export function problemsFor({ src, claimText, slug, numberOnlyOk = true }) {
       if (present.has(norm(r.claim))) out.push(`${n}: marked removed but still on the page`)
       continue
     }
+    if (r.result === 'owner-reviewed') {
+      if (!f.ownerApproval) { out.push(`${n}: 'owner-reviewed' needs an 'Owner approval: <name> <YYYY-MM-DD>' line in the claim file`); continue }
+      covered.add(norm(r.claim)); continue
+    }
     if (!['confirmed', 'changed', 'opinion'].includes(r.result)) continue
     if (r.result === 'opinion') {
-      if (HARD_FACT.test(r.claim)) { out.push(`${n}: states a checkable fact, cannot be passed as opinion`); continue }
+      if (!LABEL_ONLY.test(r.claim.trim()) && HARD_FACT.test(r.claim)) { out.push(`${n}: states a checkable fact, cannot be passed as opinion`); continue }
     } else if (!external(r.source)) { out.push(`${n}: needs a source URL outside promptquorum.com`); continue }
     covered.add(norm(r.claim))
   }

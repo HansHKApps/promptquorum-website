@@ -312,6 +312,10 @@
     "src/lib/power-local-llm/articles/agenta-review.ts": {
       "reason": "Agenta Cloud SaaS plan prices (USD 0, 29 and 299 per month), billed by the vendor in USD",
       "date": "2026-12-25"
+    },
+    "src/lib/local-llms/articles/best-ai-coding-assistant-local-llm.ts": {
+      "reason": "All dollar amounts are vendor-billed USD SaaS prices from the tools' own pricing pages: Grok Build (formerly Cursor) Plus and Premium, Sourcegraph Cody, Tabnine, Devin Desktop and GitHub Copilot plans, plus one illustrative hourly-rate example; no hardware, shop or retail prices.",
+      "date": "2026-12-26"
     }
   }
 }
