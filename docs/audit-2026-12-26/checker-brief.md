@@ -15,3 +15,5 @@ Final report: PASS or FAIL for the unit, then only the open items with file:line
 PASS requires: no NOT FIXED/PARTLY, no new error, risk gate not BLOCK and no open HIGH risk finding.
 
 Commit messages: no AI attribution lines (CLAUDE.md "Do NOT").
+
+Do not run a full tsc (memory and disk); parse-check changed .ts files only.

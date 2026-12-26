@@ -22,7 +22,7 @@ Checklist, answer one line per item in your final report (done + evidence, or no
     completed honestly (every line re-checked with a source), do NOT move dateModified and say so.
 11. Run `npm run seo:log` only if its help shows it is needed for this change; report the command used.
 12. Held-out pages and frozen control pages in docs/tests/protected-pages.json (pairs[].hold in src/data/seo-holdout.json, including their pictures and decks): do not touch at all, HIGH findings included. Record them as "SKIPPED: held page".
-13. Type-check the files you changed (npx tsc --noEmit -p . 2>&1 | grep <file>) and report.
+13. Do NOT run a full tsc (it needs 8 GB and several in parallel fill the disk with swap). Parse-check changed .ts files with the typescript package; the main session runs one full type check at the end.
 14. Commit only the files you changed: git commit --only <paths>, message "fix(audit): <page(s)> (F-numbers)".
 15. Append one line per F-number to docs/audit-2026-12-26/status.md: "F0000 FIXED" or "F0000 SKIPPED: reason", and commit that too.
 16. Owner HARD rule: real testing claims are never changed, questioned or removed. A finding asking to remove or soften a
