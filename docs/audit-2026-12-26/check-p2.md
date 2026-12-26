@@ -1,0 +1,41 @@
+# Packet 2 check (F0058-F0171), diff bfcc3c839..HEAD -- src public
+
+**Result: FAIL.** 114 findings: 100 FIXED, 12 PARTLY, 2 SKIPPED WITH GOOD REASON (F0105 owner decision; F0108 no dated source).
+PARTLY: F0059 F0070 F0075 F0086 F0099 F0115 F0121 F0123 F0126 F0141 F0150 F0152. All other numbers in the range: FIXED.
+FIXED verdicts rest on the changed passages (all EN, DE mostly; other locales sampled) plus targeted 9-locale greps.
+
+## Open items (one fix round)
+
+Paths: src/lib/local-llms/articles/ and src/lib/power-local-llm/articles/.
+
+1. F0059 hero: what-are-local-llms.ts, all 9 heroImage show "15-40 tokens/sec". Remove heroImage (+ schema image naming it) in 9 blocks.
+2. F0075 hero: best-local-ai-app-low-end-pc.ts, all 9 heroImage say llama.cpp needs compiling (also "May 2026", no GPT4All warning). Remove in 9 blocks.
+3. F0115/F0121 hero: run-ai-on-tablet-ipad-android.ts, all 9 heroImage show remote "20-40 tok/s" and iPad Pro M5 "32-38". Remove in 9 blocks.
+4. F0070: best-local-llms-2026.ts:530 delete " (artículo 28)"; :1354 and :1362 delete " (Artikel 28)".
+5. F0086: best-local-llms-for-coding.ts:2325 (pt) "o Codestral 22B ou o Qwen3 8B" -> "o Codestral 22B ou o Qwen2.5-Coder 7B".
+6. F0099: best-local-llms-for-coding.ts:1154,1808,2930,3560,4199,4841,5502 raw `<a href>` -> markdown link (only en/pt done).
+7. F0123: run-ai-on-tablet-ipad-android.ts:1455,1904 (ja), 1960,2403 (zh), 3908 (ar) titles/headlines still name Galaxy Tab S10 and OnePlus Pad 2 -> "iPad Pro M5, iPad Air, Android" as in the other 6 locales.
+8. F0126: local-llm-hardware-guide.ts:5704 (fr headline) -> "Matériel pour LLM local : GPU et Mac comparés".
+9. F0141: local-llm-hardware-guide.ts:992,1984,2976,3968,4962,5955,6950,7942,8780 JSON-LD still "RTX 6000 Ada / A100 ... 48-80 GB"; table says "RTX PRO 6000 Blackwell / A100, 80-96 GB". Align. Same for server heading lines 598,1589,2581,3573,4567,5560,8538 (+ ja/zh) "Server (RTX 6000 Ada) ~$7,000, 48 GB": relabel as previous generation or align.
+10. F0152: local-llm-hardware-guide.ts:4740 (de) "1-TB-SSD" -> "2-TB-SSD"; :5733 (fr) "SSD de 1 To" -> "SSD de 2 To".
+11. F0150 / section E: best-amd-gpus-local-llm.ts lines 220,227,234,387 (+ same lines per locale: 637,644,651,804,1054,1061,1068,1221,1471,1478,1485,1638,1888,1895,1902,2055,2753,2760,2916,3178,3185,3192,3345,3619,3626,3633,3789) show used 4090 ~$2,250, used 3090 $1,000-1,400, 5090 $3,700-4,300; hardware guide/M5 page show $2,575-3,010, $1,500-1,725, $4,500-4,700. Use the dated InsiderLLM figures (recheck the "one-third to one-half" R9700 ratio: 1,299/4,500 is under one-third) and remove the AMD heroImage (all 9; shows the old prices).
+12. New error: public/images/run-ai-on-tablet-model-by-device-{en,de,es,fr,ja,zh}.svg:42 "(OnePlus Pad 2, Pad 2)" -> "(OnePlus Pad 2)".
+13. New error: public/images/run-ai-on-tablet-termux-setup-{de,fr,ja,ko,zh}.svg:48/60 give 15-25 tok/s for Snapdragon 8 Elite / Dimensity 9400+; article gives it for 8 Gen 3 / 9300. Delete the speed parenthesis.
+14. geo-translation R1/R2 (check:page-updater INCOMPLETE): no local price or fallback note: apple-silicon-m5 (de fr es ja pt ko), best-local-llms-2026 (pt ko), hardware-guide (de fr es ja ko), what-are (fr es ja pt ko), strata-review (de fr es ja pt ko). Add the canonical fallback note per block (or researched price / allowlist reason). USD text predates this fix.
+
+## Checks
+- Changed German: register (du on coding/hardware/creative pages) matches the pre-existing text. No added claim of own testing; no testing claim removed.
+- Titles: tablet (item 7), hardware (item 8), strata and AMD meta consistent in 9 locales.
+- Heroes viewed: EN for all 10 pages; de/es/fr/pt/ja/zh/ko/ar for hardware, what-are, low-end PC, tablet. Coding, strata, hardware, creative, apple EN show no conflict found.
+- Strata speed reports, RAM sizes, open-issue count 1,766: confirmed via GitHub API/repo docs 2026-12-26. Twinny: repo active (v4.0.20).
+- test:article-skin OK; validate-translations OK; validate-month-drift OK; tsc: no error in the 10 files.
+- check:refresh-integrity: "removed or replaced text" FAIL on all 10 (audit corrections); copy overlap not checked.
+- dateModified not moved on any of the 10; check:claims not run.
+
+## Risk gate
+risk-checker skill loaded; applied to changed passages plus scripts/risk-scan.mjs on EN+DE. The full EN/DE read was NOT done, so per the owner rule the gate is incomplete for all 10 files:
+`Risk gate: INCOMPLETE` (apple-silicon-m5, best-amd-gpus, best-local-llms-2026, best-local-llms-for-coding, hardware-guide, what-are-local-llms, low-end-pc, creative-writing, tablet, strata).
+In what was reviewed: no new CRITICAL/HIGH from the fixes; scanner HIGH hits are on wording that looks pre-existing or hedged.
+
+## Not verified
+AI Act Omnibus dates, Grok Build rename, MacBook/Studio prices, Qwen3.8-Flash-Next model card, ESU date (taken from finding/status sources).
