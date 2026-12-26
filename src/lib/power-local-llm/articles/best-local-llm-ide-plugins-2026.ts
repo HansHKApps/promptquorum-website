@@ -17,17 +17,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliatePage: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline (VS Code + JetBrains) is the best free IDE for local LLMs in 2026: it connects natively to Ollama and LM Studio (plus any OpenAI-compatible API), supports agentic file editing, terminal commands, and MCP tools, and runs entirely on your own hardware. Note: Continue.dev (previously ranked #1) was acquired by Cursor in June 2026 — v2.0.0-vscode is its final release and the repo is now read-only.**',
+    leadAnswerBlock: '**Cline (VS Code + JetBrains) is the best free IDE for local LLMs in 2026: it connects natively to Ollama and LM Studio (plus any OpenAI-compatible API), supports agentic file editing, terminal commands, and MCP tools, and runs entirely on your own hardware. Note: Continue.dev (previously ranked #1) was acquired by Grok Build (formerly Cursor) in June 2026 — v2.0.0-vscode is its final release and the repo is now read-only.**',
     quickAnswerTop: {
       question: 'What is the best IDE plugin for running local AI models while coding?',
-      answer: 'Cline (free, open-source, BYOK) is the best IDE plugin for Ollama, LM Studio, and local LLMs in 2026 — after Continue.dev was acquired by Cursor in June 2026 and its repo frozen at v2.0.0-vscode. Cline works in VS Code and across the whole JetBrains family (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), and supports agentic file editing and MCP tools. For fully offline/compliance use, Bodega One Code is the strongest option. For autocomplete-only, Tabby is the lightest. Aider works best in the terminal.',
+      answer: 'Cline (free, open-source, BYOK) is the best IDE plugin for Ollama, LM Studio, and local LLMs in 2026 — after Continue.dev was acquired by Grok Build (formerly Cursor) in June 2026 and its repo frozen at v2.0.0-vscode. Cline works in VS Code and across the whole JetBrains family (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), and supports agentic file editing and MCP tools. For fully offline/compliance use, Bodega One Code is the strongest option. For autocomplete-only, Tabby is the lightest. Aider works best in the terminal.',
       bullets: [
-        'Cline: best overall, actively maintained — reads/writes files, runs terminal commands, uses MCP tools, VS Code + full JetBrains family (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), free BYOK or $9.99+/mo ClinePass',
-        'Bodega One Code: free-for-personal-use, local-first standalone IDE (not a plugin) — built-in coding agent, bring-your-own-LLM, complete offline/air-gap support, one-time $39 for the commercial tier (not yet available for purchase)',
-        'Continue: still installs and runs but unmaintained (acquired by Cursor June 2026, v2.0.0-vscode final, cloud data deleted after July 15, 2026) — works with Ollama, no further development',
+        'Cline: best overall, actively maintained — reads/writes files, runs terminal commands, uses MCP tools, VS Code + full JetBrains family (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), free BYOK; the Cline team joined Replit on 16 December 2026',
+        'Bodega One Code: free, local-first standalone IDE (not a plugin) — built-in coding agent, bring-your-own-LLM, complete offline/air-gap support, commercial use included during the open beta',
+        'Continue: still installs and runs but unmaintained (acquired by Grok Build (formerly Cursor) June 2026, v2.0.0-vscode final, cloud data deleted after July 15, 2026) — works with Ollama, no further development',
         'Tabby: best self-hosted autocomplete — runs its own inference server, 1–3B models, ~33K GitHub stars',
         'Aider: best terminal-native — git-aware, multi-file edits, 44K+ GitHub stars',
-        'Cursor: best commercial option — free tier, plans from $8/mo (Plus, Grok only), Premium $30/mo adds Claude and GPT, local models via Ollama/LM Studio Custom API',
+        'Grok Build (formerly Cursor): best commercial option — free tier, plans from $8/mo (Plus, Grok only), Premium $30/mo adds Claude and GPT, local models via Ollama/LM Studio Custom API',
       ],
       updatedDate: '2026-08-25',
     },
@@ -35,13 +35,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev acquired by Cursor (June 2026) — v2.0.0-vscode is the final release, repo read-only, cloud data deleted after July 15, 2026; still runs locally with Ollama but no longer maintained',
+          'Continue.dev acquired by Grok Build (formerly Cursor) (June 2026) — v2.0.0-vscode is the final release, repo read-only, cloud data deleted after July 15, 2026; still runs locally with Ollama but no longer maintained',
           'Cline is now the best maintained free BYOK alternative: VS Code + the full JetBrains family (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), agentic file editing, MCP tools, 5M+ installs',
-          'Bodega One Code is a free-for-personal-use, local-first standalone IDE with a built-in coding agent and bring-your-own-LLM (BYOL) support — full offline/air-gap operation with no forced subscription',
+          'Bodega One Code is a free, local-first standalone IDE with a built-in coding agent and bring-your-own-LLM (BYOL) support — full offline/air-gap operation with no forced subscription',
           'Tabby runs its own inference server (1–3B models) — lowest latency autocomplete for teams, self-hosted under Apache 2.0',
           'Aider is the terminal-first option — git-commit-aware, multi-file rewrites, 44K+ GitHub stars',
-          'Cursor (free / $8 Plus / $30 Premium / $200 Ultra per month) acquired both Supermaven and Continue.dev; SpaceX completed its $60B acquisition of Cursor in August 2026',
-          'All tools work fully offline against a local backend (Ollama, LM Studio, or a self-hosted server); only Cursor requires a cloud-connected app even when using local models for inference',
+          'Grok Build (formerly Cursor) (free / $8 Plus / $30 Premium / $200 Ultra per month) acquired both Supermaven and Continue.dev; SpaceX completed its $60B acquisition of Grok Build in August 2026',
+          'All tools work fully offline against a local backend (Ollama, LM Studio, or a self-hosted server); only Grok Build (formerly Cursor) requires a cloud-connected app even when using local models for inference',
         ],
       },
       buyingTable: {
@@ -49,12 +49,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Every plugin here connects to a local model — the differences are what kind of coding you do and how much of a commercial ecosystem you want around it.',
         columns: ['Plugin', 'Best for', 'Local backend', 'Price', 'Get it'],
         rows: [
-          { 'Plugin': 'Cline', 'Best for': 'Most users / agentic tasks', 'Local backend': 'Ollama, LM Studio, 30+ APIs', 'Price': 'Free (BYOK) / $9.99+/mo', 'Get it': '[Install free →](https://github.com/cline/cline)' },
-          { 'Plugin': 'Bodega One Code', 'Best for': 'Offline / air-gapped / compliance', 'Local backend': 'Ollama, LM Studio, llama.cpp, 10+', 'Price': 'Free (personal) / $39 one-time', 'Get it': '[Try free →](https://bodegaone.ai)' },
+          { 'Plugin': 'Cline', 'Best for': 'Most users / agentic tasks', 'Local backend': 'Ollama, LM Studio, 30+ APIs', 'Price': 'Free (BYOK)', 'Get it': '[Install free →](https://github.com/cline/cline)' },
+          { 'Plugin': 'Bodega One Code', 'Best for': 'Offline / air-gapped / compliance', 'Local backend': 'Ollama, LM Studio, llama.cpp, 10+', 'Price': 'Free (open beta)', 'Get it': '[Try free →](https://bodegaone.ai)' },
           { 'Plugin': 'Continue (legacy)', 'Best for': 'Existing Continue users only', 'Local backend': 'Ollama, LM Studio, llama.cpp', 'Price': 'Free (unmaintained)', 'Get it': '[Continue.dev →](https://continue.dev)' },
           { 'Plugin': 'Tabby', 'Best for': 'Fastest self-hosted autocomplete', 'Local backend': 'Own inference server (1–3B)', 'Price': 'Free, open-source', 'Get it': '[Self-host free →](https://tabby.tabbyml.com)' },
           { 'Plugin': 'Aider', 'Best for': 'Terminal + git workflow', 'Local backend': 'Ollama, LM Studio, OpenAI-compat', 'Price': 'Free, open-source', 'Get it': '[Install free →](https://aider.chat)' },
-          { 'Plugin': 'Cursor', 'Best for': 'Polished IDE, cloud + local mix', 'Local backend': 'Ollama, LM Studio (Custom API)', 'Price': 'Free / $8–$200/mo', 'Get it': '[Start free →](https://cursor.com)' },
+          { 'Plugin': 'Grok Build (formerly Cursor)', 'Best for': 'Polished IDE, cloud + local mix', 'Local backend': 'Ollama, LM Studio (Custom API)', 'Price': 'Free / $8–$200/mo', 'Get it': '[Start free →](https://cursor.com)' },
         ],
         note: 'Skip all six if you have no local model running yet — pick hardware and a backend (Ollama or LM Studio) first, then come back to this table. Every link above is a plain product link with no current affiliate relationship — see the disclosure note at the top of this page.',
       },
@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Start With Cline: Install It in the Next 2 Minutes',
         content: 'Cline is the default recommendation on this page. Here is why, and how to get it installed right now.',
         items: [
-          '**Free and open-source** — bring your own key or point it at a local endpoint, no forced subscription (ClinePass at $9.99+/mo is optional, for managed routing without your own API key).',
+          '**Free and open-source** — bring your own key or point it at a local endpoint, no forced subscription (Replit acquired Cline on 16 December 2026; Cline accounts, credits and ClinePass end on 15 January 2027, while the open-source extension keeps working with your own provider or a local model ([Cline notice](https://docs.cline.bot/joining-replit))).',
           '**Works in VS Code and the full JetBrains family** — IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, and DataGrip.',
           '**Connects natively to Ollama and LM Studio** — plus 30+ other OpenAI-compatible providers, with no cloud dependency required.',
           '**Actually agentic** — reads/writes files, runs terminal commands, and uses MCP tools, not just inline autocomplete.',
@@ -81,8 +81,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fully offline, air-gapped, or under a compliance mandate** → [Bodega One Code](https://bodegaone.ai) — standalone IDE with no cloud component at all.',
           '**Fastest autocomplete for a team, self-hosted** → [Tabby](https://tabby.tabbyml.com) — its own inference server, sub-200ms completions.',
           '**Terminal-first, git-aware workflow** → [Aider](https://aider.chat) — multi-file edits, auto-commits.',
-          '**Want a polished commercial IDE with an occasional local option** → [Cursor](https://cursor.com) — cloud-first by design, local models via Ollama/LM Studio in its Custom API setting.',
-          '**Already using Continue** → it still installs and runs (Ollama, BYO-LLM), but the project has been unmaintained since the June 2026 Cursor acquisition — plan a move to Cline when convenient, not urgently.',
+          '**Want a polished commercial IDE with an occasional local option** → [Grok Build (formerly Cursor)](https://cursor.com) — cloud-first by design, local models via Ollama/LM Studio in its Custom API setting.',
+          '**Already using Continue** → it still installs and runs (Ollama, BYO-LLM), but the project has been unmaintained since the June 2026 Grok Build (formerly Cursor) acquisition — plan a move to Cline when convenient, not urgently.',
         ],
       },
       rankedList: {
@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline is the best IDE plugin for local LLMs in 2026 because it supports Ollama natively, works in both VS Code and JetBrains, and adds agentic file editing and MCP tools without any cloud dependency — Continue, the former #1 pick, was acquired by Cursor in June 2026 and is no longer actively developed.',
+            text: 'Cline is the best IDE plugin for local LLMs in 2026 because it supports Ollama natively, works in both VS Code and JetBrains, and adds agentic file editing and MCP tools without any cloud dependency — Continue, the former #1 pick, was acquired by Grok Build (formerly Cursor) in June 2026 and is no longer actively developed.',
           },
           {
             type: 'plain-terms',
@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — Best Overall (Free, Open-Source, Actively Maintained)',
-            content: 'Cline (formerly Claude Dev) is the best-maintained agentic coding plugin for local LLMs in 2026 — it took the top spot after Continue was acquired by Cursor in June 2026. It reads and writes files, runs terminal commands, browses the web (via browser tool), and uses MCP servers. With Ollama + Qwen2.5-Coder 32B, Cline can implement entire features from a prompt. Limitations: 32B models are required for reliable multi-step agentic tasks; 14B models work for simple tasks. Pricing: free (BYOK — bring your own API key from Anthropic, OpenAI, or 30+ providers); ClinePass at $9.99/month (intro $4.99 first month) for managed routing with no API key needed; Teams at $20/user/month (first 10 seats free). VS Code and the full JetBrains family: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, and DataGrip. Compatible backends: Ollama, LM Studio, LiteLLM proxy, and 30+ cloud providers. 5M+ installs across VS Code, JetBrains, and other editors.',
+            content: 'Cline (formerly Claude Dev) is the best-maintained agentic coding plugin for local LLMs in 2026 — it took the top spot after Continue was acquired by Grok Build (formerly Cursor) in June 2026. It reads and writes files, runs terminal commands, browses the web (via browser tool), and uses MCP servers. With Ollama + Qwen2.5-Coder 32B, Cline can implement entire features from a prompt. Limitations: 32B models are required for reliable multi-step agentic tasks; 14B models work for simple tasks. Pricing: free (BYOK: bring your own API key or point it at a local model). Replit acquired Cline on 16 December 2026; Cline accounts, credits and ClinePass end on 15 January 2027, while the open-source extension keeps working with your own provider or a local model ([Cline notice](https://docs.cline.bot/joining-replit)). VS Code and the full JetBrains family: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, and DataGrip. Compatible backends: Ollama, LM Studio, LiteLLM proxy, and 30+ cloud providers. 5M+ installs across VS Code, JetBrains, and other editors.',
             affiliateLinks: [
               { label: 'Cline on VS Code Marketplace (free)', url: 'https://github.com/cline/cline' },
             ],
@@ -109,15 +109,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — Best Free Local-First IDE With a Built-In Coding Agent',
-            content: 'Bodega One Code is a local-first AI IDE built around a coding agent from the ground up, rather than an assistant bolted onto an existing editor. It supports bring-your-own-LLM (BYOL) across 10+ backends, including Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All, and MLX for local models, plus direct cloud providers if you want them: point it at any backend and it runs the agent loop — planning, editing, and executing — entirely against that model, with no lock-in to a single provider. The entire application runs on your machine, including a full offline and air-gap mode that blocks outbound network connections so no telemetry or model calls leave the machine, so it works in network-isolated environments where cloud-connected tools like Cursor or GitHub Copilot cannot run at all. Pricing: free for personal use during the current open beta, including commercial-use rights for now; a paid one-time Pro tier (price still to be announced) is planned for full release, adding commercial-use rights, unlimited workspaces, and a second machine, but is not yet available for purchase. There is no subscription and no usage metering for local-model use. This makes it a strong fit for regulated industries, government and defense contractors, and any team whose security policy prohibits sending code to a third-party server — the same audience that reaches for local inference in the first place. Compared to Cline, which is a plugin layered onto VS Code, Bodega One Code is a standalone IDE designed around the agent from the start; teams already committed to VS Code will find Cline the easier drop-in, while teams starting fresh or needing guaranteed offline operation get a purpose-built environment with Bodega One Code.',
+            content: 'Bodega One Code is a local-first AI IDE built around a coding agent from the ground up, rather than an assistant bolted onto an existing editor. It supports bring-your-own-LLM (BYOL) across 10+ backends, including Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All, and MLX for local models, plus direct cloud providers if you want them: point it at any backend and it runs the agent loop — planning, editing, and executing — entirely against that model, with no lock-in to a single provider. The entire application runs on your machine, including a full offline and air-gap mode that blocks outbound network connections so no telemetry or model calls leave the machine, so it works in network-isolated environments where cloud-connected tools like Grok Build (formerly Cursor) or GitHub Copilot cannot run at all. Pricing: free during the current open beta, commercial use included, with no subscription ([Bodega One pricing](https://www.bodegaone.ai/pricing), checked 26 December 2026). This makes it a strong fit for regulated industries, government and defense contractors, and any team whose security policy prohibits sending code to a third-party server — the same audience that reaches for local inference in the first place. Compared to Cline, which is a plugin layered onto VS Code, Bodega One Code is a standalone IDE designed around the agent from the start; teams already committed to VS Code will find Cline the easier drop-in, while teams starting fresh or needing guaranteed offline operation get a purpose-built environment with Bodega One Code.',
             affiliateLinks: [
               { label: 'Bodega One Code (free, official site)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — Still Functional, No Longer Maintained [Acquired by Cursor, June 2026 — Final v2.0.0-vscode]',
-            content: 'Continue was the leading open-source AI coding assistant for local LLMs before its June 2026 acquisition by Cursor. It connects to Ollama, LM Studio, llama.cpp, and any OpenAI-compatible API. Features: inline chat (Cmd+L), autocomplete (Tab), model context protocol (MCP) tools, codebase indexing, and custom slash commands. VS Code extension has 2M+ installs. JetBrains plugin works in IntelliJ IDEA, PyCharm, GoLand, WebStorm, and Rider — it does not cover CLion or RustRover. Best local models: Qwen2.5-Coder 14B (coding), Llama 3.1 8B (chat). Setup: install extension, set provider to Ollama, choose model — done in 2 minutes. Note (June 2026): Continue was acquired by Cursor. Version 2.0.0-vscode, released June 19, 2026, is the final release; the GitHub repo is now read-only, and Continue-hosted cloud data was deleted after July 15, 2026. The extension still installs and runs fully offline with Ollama and BYO-LLM — but no further development from the original team. Community forks are active.',
+            title: 'Continue — Still Functional, No Longer Maintained [Acquired by Grok Build (formerly Cursor), June 2026 — Final v2.0.0-vscode]',
+            content: 'Continue was the leading open-source AI coding assistant for local LLMs before its June 2026 acquisition by Grok Build (formerly Cursor). It connects to Ollama, LM Studio, llama.cpp, and any OpenAI-compatible API. Features: inline chat (Cmd+L), autocomplete (Tab), model context protocol (MCP) tools, codebase indexing, and custom slash commands. VS Code extension has 2M+ installs. JetBrains plugin works in IntelliJ IDEA, PyCharm, GoLand, WebStorm, and Rider — it does not cover CLion or RustRover. Best local models: Qwen2.5-Coder 14B (coding), Llama 3.1 8B (chat). Setup: install extension, set provider to Ollama, choose model — done in 2 minutes. Note (June 2026): Continue was acquired by Grok Build. Version 2.0.0-vscode, released June 19, 2026, is the final release; the GitHub repo is now read-only, and Continue-hosted cloud data was deleted after July 15, 2026. The extension still installs and runs fully offline with Ollama and BYO-LLM — but no further development from the original team. Community forks are active.',
             affiliateLinks: [
               { label: 'Continue on VS Code Marketplace (free)', url: 'https://continue.dev' },
             ],
@@ -140,8 +140,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — Best Commercial Option with Local Model Support',
-            content: 'Cursor is a VS Code fork with AI features built in. Cursor supports local models via Ollama and LM Studio in its "Custom API" setting. However, Cursor\'s most powerful features (Agent mode with web search, full codebase awareness) require cloud models. The local model integration is functional for chat and simple completions but falls behind Cline for privacy-focused workflows, since Cursor itself remains a cloud-connected application even when inference runs locally. Pricing: free tier with limited usage, local model use included; since October 12, 2026 paid plans are Plus at $8/month (Grok models only), Premium at $30/month (4x Plus usage, adds Claude, GPT and Gemini at API list price from prepaid credit), Super at $100/month (15x) and Ultra at $200/month (50x); Teams at $30, $100 or $200 per seat/month. The $20/month Pro plan is legacy and closed to new customers. Note: Cursor acquired Supermaven (2024) and Continue.dev (June 2026). SpaceX completed its $60 billion acquisition of Cursor in August 2026, days after SpaceX\'s own IPO — Cursor\'s annualized revenue reportedly grew from around $100 million in early 2025 to more than $4 billion by June 2026. This consolidation makes Cursor the dominant commercial force in AI coding tools — but raises long-term questions about open-source alternatives.',
+            title: 'Grok Build (formerly Cursor) — Best Commercial Option with Local Model Support',
+            content: 'Grok Build (formerly Cursor) is a VS Code fork with AI features built in. Grok Build supports local models via Ollama and LM Studio in its "Custom API" setting. However, Grok Build\'s most powerful features (Agent mode with web search, full codebase awareness) require cloud models. The local model integration is functional for chat and simple completions but falls behind Cline for privacy-focused workflows, since Grok Build itself remains a cloud-connected application even when inference runs locally. Pricing: free tier with limited usage, local model use included; since October 12, 2026 paid plans are Plus at $8/month (Grok models only), Premium at $30/month (4x Plus usage, adds Claude, GPT and Gemini at API list price from prepaid credit), Super at $100/month (15x) and Ultra at $200/month (50x); Teams at $30, $100 or $200 per seat/month. The $20/month Pro plan is legacy and closed to new customers. Note: Grok Build acquired Supermaven (2024) and Continue.dev (June 2026). SpaceX completed its $60 billion acquisition of Grok Build in August 2026, days after SpaceX\'s own IPO — Grok Build\'s annualized revenue reportedly grew from around $100 million in early 2025 to more than $4 billion by June 2026. This consolidation makes Grok Build the dominant commercial force in AI coding tools — but raises long-term questions about open-source alternatives.',
             pros: [
               'Polished, familiar VS Code fork — near-zero learning curve for existing VS Code users',
               'Local models via Ollama or LM Studio through the Custom API setting',
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Now owned by SpaceX/xAI — a materially different vendor profile than an independent open-source tool',
             ],
             affiliateLinks: [
-              { label: 'Start free with Cursor', url: 'https://cursor.com' },
+              { label: 'Start free with Grok Build (formerly Cursor)', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Ready to install Cline? → [Install Cline free](https://github.com/cline/cline). Follow these steps to connect it to Ollama — the fastest way to start local LLM coding with the current #1 pick:',
         numberedItems: [
           'Install Ollama: `curl -fsSL https://ollama.com/install.sh | sh`',
-          'Pull a coding model: `ollama pull qwen2.5-coder:14b` (or `qwen3-coder:32b` for agentic tasks)',
+          'Pull a coding model: `ollama pull qwen2.5-coder:14b` (or `qwen3-coder:30b` for agentic tasks)',
           'In VS Code, install Cline from the Extensions marketplace',
           'Open the Cline sidebar and click the settings gear icon',
           'Set API Provider to "Ollama", Base URL to `http://localhost:11434`, and Model ID to your pulled model',
@@ -193,11 +193,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plugin': 'Continue (legacy)', 'Best Coding Model (Local)': 'Qwen2.5-Coder 14B Q8', 'Best Chat Model (Local)': 'Llama 3.1 8B Q4', 'Min VRAM': '16 GB' },
           { 'Plugin': 'Tabby', 'Best Coding Model (Local)': 'StarCoder2-7B (built-in)', 'Best Chat Model (Local)': 'N/A (code only)', 'Min VRAM': '8 GB' },
           { 'Plugin': 'Aider', 'Best Coding Model (Local)': 'Qwen2.5-Coder 14B (editor)', 'Best Chat Model (Local)': 'Qwen2.5-Coder 32B (architect)', 'Min VRAM': '16–24 GB' },
-          { 'Plugin': 'Cursor', 'Best Coding Model (Local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Best Chat Model (Local)': 'Qwen3 14B', 'Min VRAM': '16 GB' },
+          { 'Plugin': 'Grok Build (formerly Cursor)', 'Best Coding Model (Local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Best Chat Model (Local)': 'Qwen3 14B', 'Min VRAM': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-en.webp',
         imageCaption: 'Best Local Models by IDE Plugin -- Coding model and minimum VRAM',
-        note: 'Need hardware for these models? 8 GB VRAM covers Tabby\'s small completion models; 16 GB handles most 14B coding models (Continue, Aider editor mode, Cursor\'s local option); 24 GB+ is the realistic minimum for reliable 32B agentic work with Cline or Aider\'s architect mode. See [Best GPUs for Local LLMs](/local-llms/best-gpus-for-local-llms) for the full picks, or [Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm) if you\'re starting under 16 GB.',
+        note: 'Need hardware for these models? 8 GB VRAM covers Tabby\'s small completion models; 16 GB handles most 14B coding models (Continue, Aider editor mode, Grok Build (formerly Cursor)\'s local option); 24 GB+ is the realistic minimum for reliable 32B agentic work with Cline or Aider\'s architect mode. See [Best GPUs for Local LLMs](/local-llms/best-gpus-for-local-llms) for the full picks, or [Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm) if you\'re starting under 16 GB.',
       },
       lmStudioPlugins: {
         title: 'Best LM Studio Plugins (Not the Same as IDE Plugins)',
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Can Continue replace GitHub Copilot entirely for local use?',
-            a: 'Continue has been acquired by Cursor and v2.0.0-vscode (released June 19, 2026) is the final release; the repo is read-only and Continue-hosted cloud data was deleted after July 15, 2026. The extension still installs and runs offline with Ollama and BYO-LLM, but receives no further development from the original team. For a maintained open-source alternative, Cline is the recommended replacement — it offers the same BYOK model, works in VS Code and the full JetBrains family, and adds agentic file editing. GitHub Copilot Pro costs $10/month with $15/month in AI credits; Cline is free with your own API key.',
+            a: 'Continue has been acquired by Grok Build (formerly Cursor) and v2.0.0-vscode (released June 19, 2026) is the final release; the repo is read-only and Continue-hosted cloud data was deleted after July 15, 2026. The extension still installs and runs offline with Ollama and BYO-LLM, but receives no further development from the original team. For a maintained open-source alternative, Cline is the recommended replacement — it offers the same BYOK model, works in VS Code and the full JetBrains family, and adds agentic file editing. GitHub Copilot Pro costs $10/month with $15/month in AI credits; Cline is free with your own API key.',
           },
           {
             q: 'Which plugin works best for multi-file refactoring?',
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Cline work in PyCharm, Rider, GoLand, WebStorm, CLion, and RustRover?',
-            a: 'Yes — Cline\'s JetBrains plugin, installed from the JetBrains Marketplace, supports the full JetBrains family: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, and DataGrip. Configure the same Ollama or LM Studio provider settings as the VS Code version. Continue\'s JetBrains plugin (unmaintained since the June 2026 Cursor acquisition) covers a narrower set — IntelliJ IDEA, PyCharm, GoLand, WebStorm, and Rider — but not CLion or RustRover.',
+            a: 'Yes — Cline\'s JetBrains plugin, installed from the JetBrains Marketplace, supports the full JetBrains family: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, and DataGrip. Configure the same Ollama or LM Studio provider settings as the VS Code version. Continue\'s JetBrains plugin (unmaintained since the June 2026 Grok Build (formerly Cursor) acquisition) covers a narrower set — IntelliJ IDEA, PyCharm, GoLand, WebStorm, and Rider — but not CLion or RustRover.',
           },
           {
             q: 'Which JetBrains IDEs support local LLM plugins?',
@@ -238,11 +238,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which of these tools work fully offline for GDPR, HIPAA, or air-gapped environments?',
-            a: 'Bodega One Code is built for this specifically: full offline operation with local models, plus an air-gap mode that blocks all outbound network connections so no telemetry or model calls leave the machine. Cline, Continue, Tabby, and Aider all work fully offline too, as long as you point them at a local backend (Ollama, LM Studio, or a self-hosted Tabby server) instead of a cloud API — none of them phone home when configured this way. Cursor\'s local model support (via its Custom API setting) still runs inside a cloud-connected application, so it is not a fit for network-isolated environments.',
+            a: 'Bodega One Code is built for this specifically: full offline operation with local models, plus an air-gap mode that blocks all outbound network connections so no telemetry or model calls leave the machine. Cline, Continue, Tabby, and Aider all work fully offline too, as long as you point them at a local backend (Ollama, LM Studio, or a self-hosted Tabby server) instead of a cloud API — none of them phone home when configured this way. Grok Build (formerly Cursor)\'s local model support (via its Custom API setting) still runs inside a cloud-connected application, so it is not a fit for network-isolated environments.',
           },
           {
             q: 'What is Bodega One Code, and how is it different from Cline?',
-            a: 'Bodega One Code is a standalone local-first AI IDE with a built-in coding agent, free for personal use during its current open beta — unlike Cline, which is a plugin added to VS Code or JetBrains, Bodega One Code is a full IDE built around the agent from the start. It supports bring-your-own-LLM (BYOL) across 10+ backends, and it runs entirely offline with air-gap support. A paid one-time Pro tier for commercial use is planned but not yet available for purchase. It is a good fit for regulated or network-isolated environments where a cloud-connected editor cannot be used at all.',
+            a: 'Bodega One Code is a standalone local-first AI IDE with a built-in coding agent, free during its current open beta, commercial use included — unlike Cline, which is a plugin added to VS Code or JetBrains, Bodega One Code is a full IDE built around the agent from the start. It supports bring-your-own-LLM (BYOL) across 10+ backends, and it runs entirely offline with air-gap support. It is a good fit for regulated or network-isolated environments where a cloud-connected editor cannot be used at all.',
           },
         ],
       },
@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Best fully offline / compliance** → [Bodega One Code](https://bodegaone.ai) — standalone IDE, no cloud component.',
           '**Best autocomplete** → [Tabby](https://tabby.tabbyml.com) — self-hosted, sub-200ms.',
           '**Best terminal workflow** → [Aider](https://aider.chat) — git-aware, multi-file.',
-          '**Best commercial IDE** → [Cursor](https://cursor.com) — start on the free tier, add local models via Ollama/LM Studio.',
+          '**Best commercial IDE** → [Grok Build (formerly Cursor)](https://cursor.com) — start on the free tier, add local models via Ollama/LM Studio.',
         ],
       },
       relatedReading: {
@@ -265,7 +265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm) -- full walkthrough for switching from Copilot to a self-hosted model',
           '[Best Local Coding Models 2026](/power-local-llm/best-local-coding-models-2026) -- which models work best inside VS Code and JetBrains',
           '[Continue.dev vs Cline vs Aider: Local LLM Coding Tools 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) -- compare IDE tools that work with local LLM backends',
-          '[Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs Copilot vs Cline](/power-local-llm/cursor-vs-windsurf-vs-copilot-cline) -- Cline\'s local-model setup compared against Cursor, Windsurf, and GitHub Copilot on price and agent mode',
+          '[Best Agentic AI Coding Assistant 2026: Grok Build (formerly Cursor) vs Windsurf vs Copilot vs Cline](/power-local-llm/cursor-vs-windsurf-vs-copilot-cline) -- Cline\'s local-model setup compared against Grok Build, Windsurf, and GitHub Copilot on price and agent mode',
           '[Best RAG Tools for Business Documents 2026](/power-local-llm/best-rag-tools-for-business-documents) -- extend local coding AI with document retrieval',
         ],
       },
@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Can Continue replace GitHub Copilot entirely for local use?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Continue was acquired by Cursor and v2.0.0-vscode is its final release (repo read-only, cloud data deleted after July 15, 2026). The extension still runs offline with Ollama, but Cline is now the recommended maintained open-source alternative — free with BYOK, works in VS Code and the full JetBrains family, and adds agentic file editing.',
+            text: 'Continue was acquired by Grok Build (formerly Cursor) and v2.0.0-vscode is its final release (repo read-only, cloud data deleted after July 15, 2026). The extension still runs offline with Ollama, but Cline is now the recommended maintained open-source alternative — free with BYOK, works in VS Code and the full JetBrains family, and adds agentic file editing.',
           },
         },
         {
@@ -303,7 +303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Which of these tools work fully offline for GDPR, HIPAA, or air-gapped environments?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code is built for this specifically, with a dedicated air-gap mode. Cline, Continue, Tabby, and Aider also work fully offline when pointed at a local backend (Ollama, LM Studio, or a self-hosted server). Cursor remains a cloud-connected application even when using local models, so it is not a fit for network-isolated environments.',
+            text: 'Bodega One Code is built for this specifically, with a dedicated air-gap mode. Cline, Continue, Tabby, and Aider also work fully offline when pointed at a local backend (Ollama, LM Studio, or a self-hosted server). Grok Build (formerly Cursor) remains a cloud-connected application even when using local models, so it is not a fit for network-isolated environments.',
           },
         },
         {
@@ -311,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'What is Bodega One Code, and how is it different from Cline?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code is a standalone local-first AI IDE with a built-in coding agent, free for personal use during its current open beta, bring-your-own-LLM (BYOL) support across 10+ backends, and full offline/air-gap operation. Unlike Cline, which is a plugin added to VS Code or JetBrains, Bodega One Code is a complete IDE built around the agent from the start.',
+            text: 'Bodega One Code is a standalone local-first AI IDE with a built-in coding agent, free during its current open beta, commercial use included, bring-your-own-LLM (BYOL) support across 10+ backends, and full offline/air-gap operation. Unlike Cline, which is a plugin added to VS Code or JetBrains, Bodega One Code is a complete IDE built around the agent from the start.',
           },
         },
       ],
@@ -323,17 +323,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: 'Best overall — actively maintained, agentic, VS Code + full JetBrains family, free BYOK' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Best free-for-personal-use local-first IDE with a built-in coding agent — BYOL, full offline/air-gap support' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Still functional but unmaintained since Cursor acquisition, June 2026' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Best free local-first IDE with a built-in coding agent — BYOL, full offline/air-gap support' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Still functional but unmaintained since Grok Build (formerly Cursor) acquisition, June 2026' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: 'Best self-hosted autocomplete — 1–3B FIM models, all editors' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'Best terminal-native — git-aware, multi-file edits, open-source' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: 'Best commercial — free tier + local model support, plans from $8/month' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build (formerly Cursor)', description: 'Best commercial — free tier + local model support, plans from $8/month' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Best IDE Plugins for Local LLMs in 2026 (VS Code, JetBrains & LM Studio)',
-      description: 'Ranked comparison of Cline, Bodega One Code, Continue, Tabby, Aider, and Cursor for local LLM use in VS Code, the full JetBrains family, and LM Studio. Includes a buying table, setup guides, model recommendations, and hardware guidance.',
+      description: 'Ranked comparison of Cline, Bodega One Code, Continue, Tabby, Aider, and Grok Build (formerly Cursor) for local LLM use in VS Code, the full JetBrains family, and LM Studio. Includes a buying table, setup guides, model recommendations, and hardware guidance.',
       datePublished: '2026-05-26',
       dateModified: '2026-08-25',
       url: 'https://www.promptquorum.com/power-local-llm/best-local-llm-ide-plugins-2026',
@@ -356,17 +356,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline (VS Code + JetBrains) ist 2026 die beste kostenlose IDE für lokale LLMs: native Verbindung zu Ollama und LM Studio (plus jede OpenAI-kompatible API), agentische Datei-Bearbeitung, Terminal-Befehle und MCP-Tools, vollständig auf eigener Hardware. Hinweis: Continue.dev (zuvor Platz 1) wurde im Juni 2026 von Cursor übernommen — v2.0.0-vscode ist die letzte Veröffentlichung, das Repository ist schreibgeschützt.**',
+    leadAnswerBlock: '**Cline (VS Code + JetBrains) ist 2026 die beste kostenlose IDE für lokale LLMs: native Verbindung zu Ollama und LM Studio (plus jede OpenAI-kompatible API), agentische Datei-Bearbeitung, Terminal-Befehle und MCP-Tools, vollständig auf eigener Hardware. Hinweis: Continue.dev (zuvor Platz 1) wurde im Juni 2026 von Grok Build (früher Cursor) übernommen — v2.0.0-vscode ist die letzte Veröffentlichung, das Repository ist schreibgeschützt.**',
     quickAnswerTop: {
       question: 'Welches IDE-Plugin ist am besten für lokale KI-Modelle beim Coden?',
-      answer: 'Cline (kostenlos, Open-Source, BYOK) ist das beste IDE-Plugin für Ollama, LM Studio und lokale LLMs 2026 — nachdem Continue.dev im Juni 2026 von Cursor übernommen und das Repository bei v2.0.0-vscode eingefroren wurde. Cline funktioniert in VS Code und der gesamten JetBrains-Familie (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover) und unterstützt agentische Datei-Bearbeitung sowie MCP-Tools. Für vollständig offline oder unter Compliance-Vorgaben ist Bodega One Code die stärkste Option. Für reines Autocomplete ist Tabby am leichtesten. Aider funktioniert am besten im Terminal.',
+      answer: 'Cline (kostenlos, Open-Source, BYOK) ist das beste IDE-Plugin für Ollama, LM Studio und lokale LLMs 2026 — nachdem Continue.dev im Juni 2026 von Grok Build (früher Cursor) übernommen und das Repository bei v2.0.0-vscode eingefroren wurde. Cline funktioniert in VS Code und der gesamten JetBrains-Familie (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover) und unterstützt agentische Datei-Bearbeitung sowie MCP-Tools. Für vollständig offline oder unter Compliance-Vorgaben ist Bodega One Code die stärkste Option. Für reines Autocomplete ist Tabby am leichtesten. Aider funktioniert am besten im Terminal.',
       bullets: [
-        'Cline: bestes Gesamtpaket, aktiv gepflegt — liest/schreibt Dateien, führt Terminal-Befehle aus, nutzt MCP-Tools, VS Code + gesamte JetBrains-Familie (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), kostenlos (BYOK) oder ab 9,99 $/Monat ClinePass',
-        'Bodega One Code: kostenlos für die private Nutzung, lokal-first eigenständige IDE (kein Plugin) — integrierter Coding-Agent, Bring-your-own-LLM, vollständige Offline-/Air-Gap-Unterstützung, einmalig 39 $ für die kommerzielle Stufe (noch nicht käuflich)',
-        'Continue: läuft noch, aber unmaintained (im Juni 2026 von Cursor übernommen, v2.0.0-vscode final, Cloud-Daten nach dem 15. Juli 2026 gelöscht) — funktioniert weiterhin mit Ollama, keine weitere Entwicklung',
+        'Cline: bestes Gesamtpaket, aktiv gepflegt — liest/schreibt Dateien, führt Terminal-Befehle aus, nutzt MCP-Tools, VS Code + gesamte JetBrains-Familie (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), kostenlos (BYOK); das Cline-Team ging am 16. Dezember 2026 zu Replit',
+        'Bodega One Code: kostenlos, lokal-first eigenständige IDE (kein Plugin) — integrierter Coding-Agent, Bring-your-own-LLM, vollständige Offline-/Air-Gap-Unterstützung, kommerzielle Nutzung in der Open Beta eingeschlossen',
+        'Continue: läuft noch, aber unmaintained (im Juni 2026 von Grok Build (früher Cursor) übernommen, v2.0.0-vscode final, Cloud-Daten nach dem 15. Juli 2026 gelöscht) — funktioniert weiterhin mit Ollama, keine weitere Entwicklung',
         'Tabby: bestes Self-Hosted-Autocomplete — eigener Inferenz-Server, 1–3B-Modelle, ~33K GitHub-Sterne',
         'Aider: bestes Terminal-Tool — git-bewusst, Multi-Datei-Bearbeitung, 44K+ GitHub-Sterne',
-        'Cursor: beste kommerzielle Option — kostenlose Stufe, Pläne ab 8 $/Monat (Plus, nur Grok), Premium 30 $/Monat ergänzt Claude und GPT, lokale Modelle via Ollama/LM Studio Custom API',
+        'Grok Build (früher Cursor): beste kommerzielle Option — kostenlose Stufe, Pläne ab 8 $/Monat (Plus, nur Grok), Premium 30 $/Monat ergänzt Claude und GPT, lokale Modelle via Ollama/LM Studio Custom API',
       ],
       updatedDate: '2026-08-25',
     },
@@ -374,13 +374,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev wurde von Cursor übernommen (Juni 2026) — v2.0.0-vscode ist die letzte Veröffentlichung, das Repository ist schreibgeschützt, Cloud-Daten wurden nach dem 15. Juli 2026 gelöscht; läuft weiterhin lokal mit Ollama, wird aber nicht mehr gepflegt',
+          'Continue.dev wurde von Grok Build (früher Cursor) übernommen (Juni 2026) — v2.0.0-vscode ist die letzte Veröffentlichung, das Repository ist schreibgeschützt, Cloud-Daten wurden nach dem 15. Juli 2026 gelöscht; läuft weiterhin lokal mit Ollama, wird aber nicht mehr gepflegt',
           'Cline ist jetzt die am besten gepflegte kostenlose BYOK-Alternative: VS Code + gesamte JetBrains-Familie (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), agentische Datei-Bearbeitung, MCP-Tools, 5M+ Installs',
-          'Bodega One Code ist eine für die private Nutzung kostenlose, lokal-first eigenständige IDE mit integriertem Coding-Agenten und Bring-your-own-LLM (BYOL) — vollständiger Offline-/Air-Gap-Betrieb ohne Zwangs-Abo',
+          'Bodega One Code ist eine kostenlose, lokal-first eigenständige IDE mit integriertem Coding-Agenten und Bring-your-own-LLM (BYOL) — vollständiger Offline-/Air-Gap-Betrieb ohne Zwangs-Abo',
           'Tabby läuft mit eigenem Inferenz-Server (1–3B-Modelle) — niedrigste Autocomplete-Latenz für Teams, self-hosted unter Apache 2.0',
           'Aider ist die Terminal-First-Option — git-commit-bewusst, Multi-Datei-Umschreibungen, 44K+ GitHub-Sterne',
-          'Cursor (kostenlos / 8 $ Plus / 30 $ Premium / 200 $ Ultra pro Monat) übernahm sowohl Supermaven als auch Continue.dev; SpaceX schloss die 60-Mrd.-USD-Übernahme von Cursor im August 2026 ab',
-          'Alle Tools funktionieren vollständig offline gegen ein lokales Backend (Ollama, LM Studio oder ein selbst gehosteter Server); nur Cursor benötigt eine cloudgebundene App, selbst bei lokaler Inferenz',
+          'Grok Build (früher Cursor) (kostenlos / 8 $ Plus / 30 $ Premium / 200 $ Ultra pro Monat) übernahm sowohl Supermaven als auch Continue.dev; SpaceX schloss die 60-Mrd.-USD-Übernahme von Grok Build im August 2026 ab',
+          'Alle Tools funktionieren vollständig offline gegen ein lokales Backend (Ollama, LM Studio oder ein selbst gehosteter Server); nur Grok Build (früher Cursor) benötigt eine cloudgebundene App, selbst bei lokaler Inferenz',
         ],
       },
       buyingTable: {
@@ -388,12 +388,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Jedes Plugin hier verbindet sich mit einem lokalen Modell — der Unterschied liegt darin, welche Art von Coding du machst und wie viel kommerzielles Ökosystem du drumherum willst.',
         columns: ['Plugin', 'Am besten für', 'Lokales Backend', 'Preis', 'Installieren'],
         rows: [
-          { 'Plugin': 'Cline', 'Am besten für': 'Die meisten / agentische Aufgaben', 'Lokales Backend': 'Ollama, LM Studio, 30+ APIs', 'Preis': 'Kostenlos (BYOK) / ab 9,99 $/Mo.', 'Installieren': '[Kostenlos installieren →](https://github.com/cline/cline)' },
-          { 'Plugin': 'Bodega One Code', 'Am besten für': 'Offline / Air-Gap / Compliance', 'Lokales Backend': 'Ollama, LM Studio, llama.cpp, 10+', 'Preis': 'Kostenlos (privat) / 39 $ einmalig', 'Installieren': '[Kostenlos testen →](https://bodegaone.ai)' },
+          { 'Plugin': 'Cline', 'Am besten für': 'Die meisten / agentische Aufgaben', 'Lokales Backend': 'Ollama, LM Studio, 30+ APIs', 'Preis': 'Kostenlos (BYOK)', 'Installieren': '[Kostenlos installieren →](https://github.com/cline/cline)' },
+          { 'Plugin': 'Bodega One Code', 'Am besten für': 'Offline / Air-Gap / Compliance', 'Lokales Backend': 'Ollama, LM Studio, llama.cpp, 10+', 'Preis': 'Kostenlos (Open Beta)', 'Installieren': '[Kostenlos testen →](https://bodegaone.ai)' },
           { 'Plugin': 'Continue (Legacy)', 'Am besten für': 'Nur bestehende Continue-Nutzer', 'Lokales Backend': 'Ollama, LM Studio, llama.cpp', 'Preis': 'Kostenlos (unmaintained)', 'Installieren': '[Continue.dev →](https://continue.dev)' },
           { 'Plugin': 'Tabby', 'Am besten für': 'Schnellstes Self-Hosted-Autocomplete', 'Lokales Backend': 'Eigener Inferenz-Server (1–3B)', 'Preis': 'Kostenlos, Open-Source', 'Installieren': '[Self-hosten →](https://tabby.tabbyml.com)' },
           { 'Plugin': 'Aider', 'Am besten für': 'Terminal + Git-Workflow', 'Lokales Backend': 'Ollama, LM Studio, OpenAI-kompatibel', 'Preis': 'Kostenlos, Open-Source', 'Installieren': '[Kostenlos installieren →](https://aider.chat)' },
-          { 'Plugin': 'Cursor', 'Am besten für': 'Polierte IDE, Cloud + lokal', 'Lokales Backend': 'Ollama, LM Studio (Custom API)', 'Preis': 'Kostenlos / 8–200 $/Mo.', 'Installieren': '[Kostenlos starten →](https://cursor.com)' },
+          { 'Plugin': 'Grok Build (früher Cursor)', 'Am besten für': 'Polierte IDE, Cloud + lokal', 'Lokales Backend': 'Ollama, LM Studio (Custom API)', 'Preis': 'Kostenlos / 8–200 $/Mo.', 'Installieren': '[Kostenlos starten →](https://cursor.com)' },
         ],
         note: 'Überspringe alle sechs, wenn noch kein lokales Modell läuft — wähle zuerst Hardware und ein Backend (Ollama oder LM Studio), dann zurück zu dieser Tabelle. Jeder Link oben ist ein reiner Produktlink ohne aktuelle Affiliate-Beziehung — siehe den Disclosure-Hinweis oben auf dieser Seite.',
       },
@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Starte mit Cline: In den nächsten 2 Minuten installiert',
         content: 'Cline ist die Standardempfehlung auf dieser Seite. Hier ist warum — und wie du es jetzt sofort installierst.',
         items: [
-          '**Kostenlos und Open-Source** — eigenen API-Schlüssel mitbringen oder auf einen lokalen Endpunkt zeigen, kein Zwangs-Abo (ClinePass ab 9,99 $/Monat ist optional, für verwaltetes Routing ohne eigenen API-Schlüssel).',
+          '**Kostenlos und Open-Source** — eigenen API-Schlüssel mitbringen oder auf einen lokalen Endpunkt zeigen, kein Zwangs-Abo (Replit hat Cline am 16. Dezember 2026 übernommen; Cline-Konten, Credits und ClinePass enden am 15. Januar 2027, die Open-Source-Erweiterung funktioniert weiter mit eigenem Anbieter oder lokalem Modell ([Cline-Hinweis](https://docs.cline.bot/joining-replit))).',
           '**Funktioniert in VS Code und der gesamten JetBrains-Familie** — IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine und DataGrip.',
           '**Verbindet sich nativ mit Ollama und LM Studio** — plus 30+ weiteren OpenAI-kompatiblen Anbietern, ohne Cloud-Abhängigkeit.',
           '**Wirklich agentisch** — liest/schreibt Dateien, führt Terminal-Befehle aus und nutzt MCP-Tools, nicht nur Inline-Autocomplete.',
@@ -420,8 +420,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vollständig offline, air-gapped oder unter Compliance-Vorgabe** → [Bodega One Code](https://bodegaone.ai) — eigenständige IDE ganz ohne Cloud-Komponente.',
           '**Schnellstes Autocomplete für ein Team, self-hosted** → [Tabby](https://tabby.tabbyml.com) — eigener Inferenz-Server, Completions unter 200 ms.',
           '**Terminal-first, git-bewusster Workflow** → [Aider](https://aider.chat) — Multi-Datei-Änderungen, Auto-Commits.',
-          '**Polierte kommerzielle IDE mit gelegentlicher lokaler Option** → [Cursor](https://cursor.com) — cloud-first per Design, lokale Modelle via Ollama/LM Studio in der Custom-API-Einstellung.',
-          '**Nutzt bereits Continue** → läuft noch (Ollama, BYO-LLM), aber das Projekt ist seit der Cursor-Übernahme im Juni 2026 unmaintained — plane einen Wechsel zu Cline, wenn es passt, nicht dringend.',
+          '**Polierte kommerzielle IDE mit gelegentlicher lokaler Option** → [Grok Build (früher Cursor)](https://cursor.com) — cloud-first per Design, lokale Modelle via Ollama/LM Studio in der Custom-API-Einstellung.',
+          '**Nutzt bereits Continue** → läuft noch (Ollama, BYO-LLM), aber das Projekt ist seit der Übernahme durch Grok Build (früher Cursor) im Juni 2026 unmaintained — plane einen Wechsel zu Cline, wenn es passt, nicht dringend.',
         ],
       },
       rankedList: {
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline ist 2026 das beste IDE-Plugin für lokale LLMs, da es Ollama nativ unterstützt, in VS Code und JetBrains funktioniert und agentische Datei-Bearbeitung sowie MCP-Tools ohne Cloud-Abhängigkeit bietet — Continue, der frühere Spitzenreiter, wurde im Juni 2026 von Cursor übernommen und wird nicht mehr aktiv weiterentwickelt.',
+            text: 'Cline ist 2026 das beste IDE-Plugin für lokale LLMs, da es Ollama nativ unterstützt, in VS Code und JetBrains funktioniert und agentische Datei-Bearbeitung sowie MCP-Tools ohne Cloud-Abhängigkeit bietet — Continue, der frühere Spitzenreiter, wurde im Juni 2026 von Grok Build (früher Cursor) übernommen und wird nicht mehr aktiv weiterentwickelt.',
           },
           {
             type: 'plain-terms',
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — Bestes Gesamtpaket (kostenlos, Open-Source, aktiv gepflegt)',
-            content: 'Cline (früher Claude Dev) ist 2026 das am besten gepflegte agentische Coding-Plugin für lokale LLMs — es übernahm die Spitzenposition, nachdem Continue im Juni 2026 von Cursor übernommen wurde. Es liest und schreibt Dateien, führt Terminal-Befehle aus, durchsucht das Web (über ein Browser-Tool) und nutzt MCP-Server. Mit Ollama + Qwen2.5-Coder 32B kann Cline komplette Features aus einem Prompt implementieren. Einschränkungen: 32B-Modelle sind für zuverlässige Multi-Schritt-Agenten nötig; 14B-Modelle reichen für einfache Aufgaben. Preise: kostenlos (BYOK — eigener API-Schlüssel von Anthropic, OpenAI oder 30+ Anbietern); ClinePass für 9,99 $/Monat (Einstieg 4,99 $ im ersten Monat) für verwaltetes Routing ohne eigenen API-Schlüssel; Teams für 20 $/Nutzer/Monat (erste 10 Plätze kostenlos). VS Code und die gesamte JetBrains-Familie: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine und DataGrip. Kompatible Backends: Ollama, LM Studio, LiteLLM-Proxy und 30+ Cloud-Anbieter. 5M+ Installs über VS Code, JetBrains und weitere Editoren.',
+            content: 'Cline (früher Claude Dev) ist 2026 das am besten gepflegte agentische Coding-Plugin für lokale LLMs — es übernahm die Spitzenposition, nachdem Continue im Juni 2026 von Grok Build (früher Cursor) übernommen wurde. Es liest und schreibt Dateien, führt Terminal-Befehle aus, durchsucht das Web (über ein Browser-Tool) und nutzt MCP-Server. Mit Ollama + Qwen2.5-Coder 32B kann Cline komplette Features aus einem Prompt implementieren. Einschränkungen: 32B-Modelle sind für zuverlässige Multi-Schritt-Agenten nötig; 14B-Modelle reichen für einfache Aufgaben. Preise: kostenlos (BYOK: eigener API-Schlüssel oder lokales Modell). Replit hat Cline am 16. Dezember 2026 übernommen; Cline-Konten, Credits und ClinePass enden am 15. Januar 2027, die Open-Source-Erweiterung funktioniert weiter mit eigenem Anbieter oder lokalem Modell ([Cline-Hinweis](https://docs.cline.bot/joining-replit)). VS Code und die gesamte JetBrains-Familie: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine und DataGrip. Kompatible Backends: Ollama, LM Studio, LiteLLM-Proxy und 30+ Cloud-Anbieter. 5M+ Installs über VS Code, JetBrains und weitere Editoren.',
             affiliateLinks: [
               { label: 'Cline im VS Code Marketplace (kostenlos)', url: 'https://github.com/cline/cline' },
             ],
@@ -448,15 +448,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — Bestes kostenloses lokal-first IDE mit integriertem Coding-Agenten',
-            content: 'Bodega One Code ist eine lokal-first KI-IDE, die von Grund auf um einen Coding-Agenten herum aufgebaut ist — nicht als nachträglich in einen bestehenden Editor eingebauter Assistent. Sie unterstützt Bring-your-own-LLM (BYOL) über 10+ Backends, darunter Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All und MLX für lokale Modelle, plus direkte Cloud-Anbieter bei Bedarf: Backend auswählen, und der Agent führt Planung, Bearbeitung und Ausführung vollständig gegen dieses Modell aus, ohne Bindung an einen einzelnen Anbieter. Die gesamte Anwendung läuft auf dem eigenen Rechner, inklusive eines vollständigen Offline- und Air-Gap-Modus, der ausgehende Netzwerkverbindungen blockiert, sodass keine Telemetrie und keine Modellaufrufe den Rechner verlassen — sie funktioniert damit auch in netzwerkisolierten Umgebungen, in denen cloudgebundene Tools wie Cursor oder GitHub Copilot gar nicht einsetzbar sind. Preise: kostenlos für die private Nutzung während der laufenden Open Beta, inklusive Nutzungsrechten für kommerzielle Zwecke vorerst; eine kostenpflichtige, einmalige Pro-Stufe (Preis noch nicht bekannt) ist für den vollständigen Release geplant und bringt dauerhafte kommerzielle Nutzungsrechte, unbegrenzte Workspaces und einen zweiten Rechner — ist aber noch nicht käuflich. Es gibt kein Abonnement und keine Nutzungsmessung für lokale Modelle. Das macht es zu einer guten Wahl für regulierte Branchen, Behörden- und Verteidigungsauftragnehmer sowie Teams, deren Sicherheitsrichtlinien das Senden von Code an Server Dritter untersagen — genau die Zielgruppe, die überhaupt lokale Inferenz sucht. Im Vergleich zu Cline, einem Plugin für VS Code, ist Bodega One Code eine eigenständige IDE, die von Anfang an um den Agenten herum entworfen wurde; Teams, die bereits auf VS Code setzen, finden in Cline die einfachere Ergänzung, während Teams, die neu starten oder garantierten Offline-Betrieb benötigen, mit Bodega One Code eine dafür gebaute Umgebung erhalten.',
+            content: 'Bodega One Code ist eine lokal-first KI-IDE, die von Grund auf um einen Coding-Agenten herum aufgebaut ist — nicht als nachträglich in einen bestehenden Editor eingebauter Assistent. Sie unterstützt Bring-your-own-LLM (BYOL) über 10+ Backends, darunter Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All und MLX für lokale Modelle, plus direkte Cloud-Anbieter bei Bedarf: Backend auswählen, und der Agent führt Planung, Bearbeitung und Ausführung vollständig gegen dieses Modell aus, ohne Bindung an einen einzelnen Anbieter. Die gesamte Anwendung läuft auf dem eigenen Rechner, inklusive eines vollständigen Offline- und Air-Gap-Modus, der ausgehende Netzwerkverbindungen blockiert, sodass keine Telemetrie und keine Modellaufrufe den Rechner verlassen — sie funktioniert damit auch in netzwerkisolierten Umgebungen, in denen cloudgebundene Tools wie Grok Build (früher Cursor) oder GitHub Copilot gar nicht einsetzbar sind. Preise: während der laufenden Open Beta kostenlos, kommerzielle Nutzung eingeschlossen, ohne Abo ([Bodega One Preise](https://www.bodegaone.ai/pricing), geprüft am 26. Dezember 2026). Das macht es zu einer guten Wahl für regulierte Branchen, Behörden- und Verteidigungsauftragnehmer sowie Teams, deren Sicherheitsrichtlinien das Senden von Code an Server Dritter untersagen — genau die Zielgruppe, die überhaupt lokale Inferenz sucht. Im Vergleich zu Cline, einem Plugin für VS Code, ist Bodega One Code eine eigenständige IDE, die von Anfang an um den Agenten herum entworfen wurde; Teams, die bereits auf VS Code setzen, finden in Cline die einfachere Ergänzung, während Teams, die neu starten oder garantierten Offline-Betrieb benötigen, mit Bodega One Code eine dafür gebaute Umgebung erhalten.',
             affiliateLinks: [
               { label: 'Bodega One Code (kostenlos, offizielle Website)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — Noch funktionsfähig, aber nicht mehr gepflegt [Von Cursor übernommen, Juni 2026 — Finale Version v2.0.0-vscode]',
-            content: 'Continue war der führende Open-Source-KI-Coding-Assistent für lokale LLMs vor seiner Übernahme durch Cursor im Juni 2026. Er verbindet sich mit Ollama, LM Studio, llama.cpp und jeder OpenAI-kompatiblen API. Features: Inline-Chat (Cmd+L), Autocomplete (Tab), Model-Context-Protocol(MCP)-Tools, Codebase-Indexierung und benutzerdefinierte Slash-Befehle. VS-Code-Extension hat 2M+ Installs. JetBrains-Plugin läuft in IntelliJ IDEA, PyCharm, GoLand, WebStorm und Rider — CLion und RustRover werden nicht abgedeckt. Beste lokale Modelle: Qwen2.5-Coder 14B (Coding), Llama 3.1 8B (Chat). Setup: Extension installieren, Provider auf Ollama setzen, Modell wählen — in 2 Minuten erledigt. Hinweis (Juni 2026): Continue wurde von Cursor übernommen. Version 2.0.0-vscode, veröffentlicht am 19. Juni 2026, ist die letzte Version; das GitHub-Repository ist nun schreibgeschützt, und die von Continue gehosteten Cloud-Daten wurden nach dem 15. Juli 2026 gelöscht. Die Extension läuft weiterhin vollständig offline mit Ollama und BYO-LLM — jedoch ohne weitere Entwicklung durch das ursprüngliche Team. Community-Forks sind aktiv.',
+            title: 'Continue — Noch funktionsfähig, aber nicht mehr gepflegt [Von Grok Build (früher Cursor) übernommen, Juni 2026 — Finale Version v2.0.0-vscode]',
+            content: 'Continue war der führende Open-Source-KI-Coding-Assistent für lokale LLMs vor seiner Übernahme durch Grok Build (früher Cursor) im Juni 2026. Er verbindet sich mit Ollama, LM Studio, llama.cpp und jeder OpenAI-kompatiblen API. Features: Inline-Chat (Cmd+L), Autocomplete (Tab), Model-Context-Protocol(MCP)-Tools, Codebase-Indexierung und benutzerdefinierte Slash-Befehle. VS-Code-Extension hat 2M+ Installs. JetBrains-Plugin läuft in IntelliJ IDEA, PyCharm, GoLand, WebStorm und Rider — CLion und RustRover werden nicht abgedeckt. Beste lokale Modelle: Qwen2.5-Coder 14B (Coding), Llama 3.1 8B (Chat). Setup: Extension installieren, Provider auf Ollama setzen, Modell wählen — in 2 Minuten erledigt. Hinweis (Juni 2026): Continue wurde von Grok Build übernommen. Version 2.0.0-vscode, veröffentlicht am 19. Juni 2026, ist die letzte Version; das GitHub-Repository ist nun schreibgeschützt, und die von Continue gehosteten Cloud-Daten wurden nach dem 15. Juli 2026 gelöscht. Die Extension läuft weiterhin vollständig offline mit Ollama und BYO-LLM — jedoch ohne weitere Entwicklung durch das ursprüngliche Team. Community-Forks sind aktiv.',
             affiliateLinks: [
               { label: 'Continue im VS Code Marketplace (kostenlos)', url: 'https://continue.dev' },
             ],
@@ -479,8 +479,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — Beste kommerzielle Option mit lokalem Modell-Support',
-            content: 'Cursor ist ein VS-Code-Fork mit integrierten KI-Funktionen. Cursor unterstützt lokale Modelle über Ollama und LM Studio in der "Custom API"-Einstellung. Die mächtigsten Cursor-Features (Agent-Modus mit Websuche, volles Codebase-Bewusstsein) erfordern aber Cloud-Modelle. Die lokale Modell-Integration funktioniert für Chat und einfache Completions, fällt aber hinter Cline bei privacy-fokussierten Workflows zurück, da Cursor selbst auch bei lokaler Inferenz eine cloudgebundene Anwendung bleibt. Preise: kostenlose Stufe mit begrenzter Nutzung, lokale Modell-Nutzung inklusive; seit dem 12. Oktober 2026 gibt es die bezahlten Pläne Plus für 8 $/Monat (nur Grok-Modelle), Premium für 30 $/Monat (4-faches Plus-Kontingent, zusätzlich Claude, GPT und Gemini zum API-Listenpreis über Guthaben im Voraus), Super für 100 $/Monat (15-fach) und Ultra für 200 $/Monat (50-fach); Teams für 30 $, 100 $ oder 200 $ pro Platz/Monat. Der Pro-Plan für 20 $/Monat ist ein Legacy-Plan, geschlossen für Neukunden. Hinweis: Cursor übernahm Supermaven (2024) und Continue.dev (Juni 2026). SpaceX schloss die 60-Milliarden-Dollar-Übernahme von Cursor im August 2026 ab, wenige Tage nach dem eigenen Börsengang von SpaceX — Cursors annualisierter Umsatz wuchs Berichten zufolge von rund 100 Millionen Dollar Anfang 2025 auf über 4 Milliarden Dollar bis Juni 2026. Diese Konsolidierung macht Cursor zur dominanten kommerziellen Kraft bei KI-Coding-Tools — wirft aber langfristige Fragen zu Open-Source-Alternativen auf.',
+            title: 'Grok Build (früher Cursor) — Beste kommerzielle Option mit lokalem Modell-Support',
+            content: 'Grok Build (früher Cursor) ist ein VS-Code-Fork mit integrierten KI-Funktionen. Grok Build unterstützt lokale Modelle über Ollama und LM Studio in der "Custom API"-Einstellung. Die mächtigsten Grok Build-Features (Agent-Modus mit Websuche, volles Codebase-Bewusstsein) erfordern aber Cloud-Modelle. Die lokale Modell-Integration funktioniert für Chat und einfache Completions, fällt aber hinter Cline bei privacy-fokussierten Workflows zurück, da Grok Build selbst auch bei lokaler Inferenz eine cloudgebundene Anwendung bleibt. Preise: kostenlose Stufe mit begrenzter Nutzung, lokale Modell-Nutzung inklusive; seit dem 12. Oktober 2026 gibt es die bezahlten Pläne Plus für 8 $/Monat (nur Grok-Modelle), Premium für 30 $/Monat (4-faches Plus-Kontingent, zusätzlich Claude, GPT und Gemini zum API-Listenpreis über Guthaben im Voraus), Super für 100 $/Monat (15-fach) und Ultra für 200 $/Monat (50-fach); Teams für 30 $, 100 $ oder 200 $ pro Platz/Monat. Der Pro-Plan für 20 $/Monat ist ein Legacy-Plan, geschlossen für Neukunden. Hinweis: Grok Build übernahm Supermaven (2024) und Continue.dev (Juni 2026). SpaceX schloss die 60-Milliarden-Dollar-Übernahme von Grok Build im August 2026 ab, wenige Tage nach dem eigenen Börsengang von SpaceX — Grok Builds annualisierter Umsatz wuchs Berichten zufolge von rund 100 Millionen Dollar Anfang 2025 auf über 4 Milliarden Dollar bis Juni 2026. Diese Konsolidierung macht Grok Build zur dominanten kommerziellen Kraft bei KI-Coding-Tools — wirft aber langfristige Fragen zu Open-Source-Alternativen auf.',
             pros: [
               'Polierter, vertrauter VS-Code-Fork — nahezu keine Einarbeitungszeit für bestehende VS-Code-Nutzer',
               'Lokale Modelle über Ollama oder LM Studio via Custom-API-Einstellung',
@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Jetzt im Besitz von SpaceX/xAI — ein deutlich anderes Anbieterprofil als ein unabhängiges Open-Source-Tool',
             ],
             affiliateLinks: [
-              { label: 'Kostenlos starten mit Cursor', url: 'https://cursor.com' },
+              { label: 'Kostenlos starten mit Grok Build (früher Cursor)', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -503,7 +503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Bereit, Cline zu installieren? → [Cline kostenlos installieren](https://github.com/cline/cline). Folge diesen Schritten, um es mit Ollama zu verbinden — der schnellste Weg, um mit dem aktuellen Spitzenreiter lokal zu coden:',
         numberedItems: [
           'Ollama installieren: `curl -fsSL https://ollama.com/install.sh | sh`',
-          'Ein Coding-Modell laden: `ollama pull qwen2.5-coder:14b` (oder `qwen3-coder:32b` für agentische Aufgaben)',
+          'Ein Coding-Modell laden: `ollama pull qwen2.5-coder:14b` (oder `qwen3-coder:30b` für agentische Aufgaben)',
           'In VS Code Cline aus dem Extensions-Marketplace installieren',
           'Die Cline-Seitenleiste öffnen und auf das Zahnrad-Symbol klicken',
           'API-Provider auf "Ollama" setzen, Basis-URL auf `http://localhost:11434` und Modell-ID auf das geladene Modell',
@@ -532,11 +532,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plugin': 'Continue (Legacy)', 'Bestes Coding-Modell (lokal)': 'Qwen2.5-Coder 14B Q8', 'Bestes Chat-Modell (lokal)': 'Llama 3.1 8B Q4', 'Min. VRAM': '16 GB' },
           { 'Plugin': 'Tabby', 'Bestes Coding-Modell (lokal)': 'StarCoder2-7B (integriert)', 'Bestes Chat-Modell (lokal)': 'N/A (nur Code)', 'Min. VRAM': '8 GB' },
           { 'Plugin': 'Aider', 'Bestes Coding-Modell (lokal)': 'Qwen2.5-Coder 14B (Editor)', 'Bestes Chat-Modell (lokal)': 'Qwen2.5-Coder 32B (Architekt)', 'Min. VRAM': '16–24 GB' },
-          { 'Plugin': 'Cursor', 'Bestes Coding-Modell (lokal)': 'DeepSeek-Coder-V2 (via Ollama)', 'Bestes Chat-Modell (lokal)': 'Qwen3 14B', 'Min. VRAM': '16 GB' },
+          { 'Plugin': 'Grok Build (früher Cursor)', 'Bestes Coding-Modell (lokal)': 'DeepSeek-Coder-V2 (via Ollama)', 'Bestes Chat-Modell (lokal)': 'Qwen3 14B', 'Min. VRAM': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-de.webp',
         imageCaption: 'Beste Lokale Modelle nach IDE-Plugin -- Coding-Modell und Mindest-VRAM',
-        note: 'Hardware für diese Modelle gesucht? 8 GB VRAM deckt Tabbys kleine Completion-Modelle ab; 16 GB reichen für die meisten 14B-Coding-Modelle (Continue, Aiders Editor-Modus, Cursors lokale Option); 24 GB+ sind das realistische Minimum für zuverlässige 32B-Agentenaufgaben mit Cline oder Aiders Architekt-Modus. Siehe [Beste GPUs für lokale LLMs](/de/local-llms/best-gpus-for-local-llms) für die vollständige Auswahl, oder [Beste günstige GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm), wenn du unter 16 GB startest.',
+        note: 'Hardware für diese Modelle gesucht? 8 GB VRAM deckt Tabbys kleine Completion-Modelle ab; 16 GB reichen für die meisten 14B-Coding-Modelle (Continue, Aiders Editor-Modus, Grok Builds lokale Option); 24 GB+ sind das realistische Minimum für zuverlässige 32B-Agentenaufgaben mit Cline oder Aiders Architekt-Modus. Siehe [Beste GPUs für lokale LLMs](/de/local-llms/best-gpus-for-local-llms) für die vollständige Auswahl, oder [Beste günstige GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm), wenn du unter 16 GB startest.',
       },
       lmStudioPlugins: {
         title: 'Beste LM-Studio-Plugins (nicht dasselbe wie IDE-Plugins)',
@@ -553,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Kann Continue GitHub Copilot vollständig für lokale Nutzung ersetzen?',
-            a: 'Seit Juni 2026 wurde Continue von Cursor übernommen; Version 2.0.0 ist die letzte Veröffentlichung (das Repository ist schreibgeschützt). Die Extension läuft weiterhin mit Ollama und BYO-LLM, erhält aber keine weitere Entwicklung durch das ursprüngliche Team. Als gepflegte Open-Source-Alternative wird Cline empfohlen — es bietet dasselbe BYOK-Modell, funktioniert in VS Code und JetBrains und ergänzt agentische Datei-Bearbeitung. GitHub Copilot Pro kostet 10 $/Monat mit 15 $/Monat an KI-Guthaben; Cline ist mit eigenem API-Schlüssel kostenlos.',
+            a: 'Seit Juni 2026 wurde Continue von Grok Build (früher Cursor) übernommen; Version 2.0.0 ist die letzte Veröffentlichung (das Repository ist schreibgeschützt). Die Extension läuft weiterhin mit Ollama und BYO-LLM, erhält aber keine weitere Entwicklung durch das ursprüngliche Team. Als gepflegte Open-Source-Alternative wird Cline empfohlen — es bietet dasselbe BYOK-Modell, funktioniert in VS Code und JetBrains und ergänzt agentische Datei-Bearbeitung. GitHub Copilot Pro kostet 10 $/Monat mit 15 $/Monat an KI-Guthaben; Cline ist mit eigenem API-Schlüssel kostenlos.',
           },
           {
             q: 'Welches Plugin funktioniert am besten für Multi-Datei-Refactoring?',
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert Cline in PyCharm, Rider, GoLand, WebStorm, CLion und RustRover?',
-            a: 'Ja — Clines JetBrains-Plugin, installiert über den JetBrains Marketplace, unterstützt die gesamte JetBrains-Familie: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine und DataGrip. Konfiguriere dieselben Ollama- oder LM-Studio-Provider-Einstellungen wie bei der VS-Code-Version. Continues JetBrains-Plugin (unmaintained seit der Cursor-Übernahme im Juni 2026) deckt einen schmaleren Bereich ab — IntelliJ IDEA, PyCharm, GoLand, WebStorm und Rider — aber nicht CLion oder RustRover.',
+            a: 'Ja — Clines JetBrains-Plugin, installiert über den JetBrains Marketplace, unterstützt die gesamte JetBrains-Familie: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine und DataGrip. Konfiguriere dieselben Ollama- oder LM-Studio-Provider-Einstellungen wie bei der VS-Code-Version. Continues JetBrains-Plugin (unmaintained seit der Übernahme durch Grok Build (früher Cursor) im Juni 2026) deckt einen schmaleren Bereich ab — IntelliJ IDEA, PyCharm, GoLand, WebStorm und Rider — aber nicht CLion oder RustRover.',
           },
           {
             q: 'Welche JetBrains-IDEs unterstützen lokale LLM-Plugins?',
@@ -577,11 +577,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche dieser Tools funktionieren vollständig offline für DSGVO, HIPAA oder Air-Gap-Umgebungen?',
-            a: 'Bodega One Code ist genau dafür gebaut: vollständiger Offline-Betrieb mit lokalen Modellen, plus ein Air-Gap-Modus, der alle ausgehenden Netzwerkverbindungen blockiert, sodass keine Telemetrie und keine Modellaufrufe den Rechner verlassen. Cline, Continue, Tabby und Aider funktionieren ebenfalls vollständig offline, sobald sie auf ein lokales Backend zeigen (Ollama, LM Studio oder ein selbst gehosteter Tabby-Server) statt auf eine Cloud-API — keines davon telefoniert bei dieser Konfiguration nach Hause. Cursors lokaler Modell-Support (über die Custom-API-Einstellung) läuft weiterhin innerhalb einer cloudgebundenen Anwendung und passt daher nicht zu netzwerkisolierten Umgebungen.',
+            a: 'Bodega One Code ist genau dafür gebaut: vollständiger Offline-Betrieb mit lokalen Modellen, plus ein Air-Gap-Modus, der alle ausgehenden Netzwerkverbindungen blockiert, sodass keine Telemetrie und keine Modellaufrufe den Rechner verlassen. Cline, Continue, Tabby und Aider funktionieren ebenfalls vollständig offline, sobald sie auf ein lokales Backend zeigen (Ollama, LM Studio oder ein selbst gehosteter Tabby-Server) statt auf eine Cloud-API — keines davon telefoniert bei dieser Konfiguration nach Hause. Grok Builds lokaler Modell-Support (über die Custom-API-Einstellung) läuft weiterhin innerhalb einer cloudgebundenen Anwendung und passt daher nicht zu netzwerkisolierten Umgebungen.',
           },
           {
             q: 'Was ist Bodega One Code, und wie unterscheidet es sich von Cline?',
-            a: 'Bodega One Code ist eine eigenständige lokal-first KI-IDE mit integriertem Coding-Agenten, kostenlos für die private Nutzung während der laufenden Open Beta — im Gegensatz zu Cline, das als Plugin zu VS Code oder JetBrains hinzugefügt wird, ist Bodega One Code eine vollständige IDE, die von Anfang an um den Agenten herum aufgebaut ist. Sie unterstützt Bring-your-own-LLM (BYOL) über 10+ Backends und läuft vollständig offline mit Air-Gap-Unterstützung. Eine kostenpflichtige, einmalige Pro-Stufe für kommerzielle Nutzung ist geplant, aber noch nicht käuflich. Sie eignet sich gut für regulierte oder netzwerkisolierte Umgebungen, in denen ein cloudgebundener Editor gar nicht genutzt werden kann.',
+            a: 'Bodega One Code ist eine eigenständige lokal-first KI-IDE mit integriertem Coding-Agenten, kostenlos während der laufenden Open Beta, kommerzielle Nutzung inklusive — im Gegensatz zu Cline, das als Plugin zu VS Code oder JetBrains hinzugefügt wird, ist Bodega One Code eine vollständige IDE, die von Anfang an um den Agenten herum aufgebaut ist. Sie unterstützt Bring-your-own-LLM (BYOL) über 10+ Backends und läuft vollständig offline mit Air-Gap-Unterstützung. Sie eignet sich gut für regulierte oder netzwerkisolierte Umgebungen, in denen ein cloudgebundener Editor gar nicht genutzt werden kann.',
           },
         ],
       },
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Beste vollständige Offline-/Compliance-Lösung** → [Bodega One Code](https://bodegaone.ai) — eigenständige IDE, keine Cloud-Komponente.',
           '**Bestes Autocomplete** → [Tabby](https://tabby.tabbyml.com) — self-hosted, unter 200 ms.',
           '**Bester Terminal-Workflow** → [Aider](https://aider.chat) — git-bewusst, Multi-Datei.',
-          '**Beste kommerzielle IDE** → [Cursor](https://cursor.com) — mit der kostenlosen Stufe starten, lokale Modelle via Ollama/LM Studio ergänzen.',
+          '**Beste kommerzielle IDE** → [Grok Build (früher Cursor)](https://cursor.com) — mit der kostenlosen Stufe starten, lokale Modelle via Ollama/LM Studio ergänzen.',
         ],
       },
       relatedReading: {
@@ -615,7 +615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Kann Continue GitHub Copilot vollständig für lokale Nutzung ersetzen?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Seit Juni 2026 wurde Continue von Cursor übernommen, Version 2.0.0 ist die letzte Veröffentlichung. Die Extension läuft weiterhin mit Ollama, aber Cline ist jetzt die empfohlene, gepflegte Open-Source-Alternative — kostenlos mit BYOK, funktioniert in VS Code und JetBrains und ergänzt agentische Datei-Bearbeitung.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Seit Juni 2026 wurde Continue von Grok Build (früher Cursor) übernommen, Version 2.0.0 ist die letzte Veröffentlichung. Die Extension läuft weiterhin mit Ollama, aber Cline ist jetzt die empfohlene, gepflegte Open-Source-Alternative — kostenlos mit BYOK, funktioniert in VS Code und JetBrains und ergänzt agentische Datei-Bearbeitung.' },
         },
         {
           '@type': 'Question',
@@ -625,12 +625,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Welche dieser Tools funktionieren vollständig offline für DSGVO, HIPAA oder Air-Gap-Umgebungen?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code ist genau dafür gebaut, mit einem dedizierten Air-Gap-Modus. Cline, Continue, Tabby und Aider funktionieren ebenfalls vollständig offline, wenn sie auf ein lokales Backend zeigen (Ollama, LM Studio oder ein selbst gehosteter Server). Cursor bleibt auch bei lokalen Modellen eine cloudgebundene Anwendung und passt daher nicht zu netzwerkisolierten Umgebungen.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code ist genau dafür gebaut, mit einem dedizierten Air-Gap-Modus. Cline, Continue, Tabby und Aider funktionieren ebenfalls vollständig offline, wenn sie auf ein lokales Backend zeigen (Ollama, LM Studio oder ein selbst gehosteter Server). Grok Build (früher Cursor) bleibt auch bei lokalen Modellen eine cloudgebundene Anwendung und passt daher nicht zu netzwerkisolierten Umgebungen.' },
         },
         {
           '@type': 'Question',
           name: 'Was ist Bodega One Code, und wie unterscheidet es sich von Cline?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code ist eine eigenständige lokal-first KI-IDE mit integriertem Coding-Agenten, kostenlos für die private Nutzung während der laufenden Open Beta, Bring-your-own-LLM (BYOL)-Support über 10+ Backends und vollständigem Offline-/Air-Gap-Betrieb. Im Gegensatz zu Cline, einem Plugin für VS Code oder JetBrains, ist Bodega One Code eine vollständige IDE, die von Anfang an um den Agenten herum aufgebaut ist.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code ist eine eigenständige lokal-first KI-IDE mit integriertem Coding-Agenten, kostenlos während der laufenden Open Beta, kommerzielle Nutzung inklusive, Bring-your-own-LLM (BYOL)-Support über 10+ Backends und vollständigem Offline-/Air-Gap-Betrieb. Im Gegensatz zu Cline, einem Plugin für VS Code oder JetBrains, ist Bodega One Code eine vollständige IDE, die von Anfang an um den Agenten herum aufgebaut ist.' },
         },
       ],
     },
@@ -641,14 +641,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: 'Bestes Gesamtpaket — aktiv gepflegt, agentisch, VS Code + gesamte JetBrains-Familie, kostenlos (BYOK)' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Beste für die private Nutzung kostenlose lokal-first IDE mit integriertem Coding-Agenten — BYOL, vollständige Offline-/Air-Gap-Unterstützung' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Noch funktionsfähig, aber seit der Cursor-Übernahme (Juni 2026) unmaintained' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Beste kostenlose lokal-first IDE mit integriertem Coding-Agenten — BYOL, vollständige Offline-/Air-Gap-Unterstützung' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Noch funktionsfähig, aber seit der Übernahme durch Grok Build (früher Cursor) (Juni 2026) unmaintained' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: 'Bestes Self-Hosted-Autocomplete — 1–3B FIM-Modelle, alle Editoren' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'Bestes Terminal-Tool — git-bewusst, Multi-Datei-Bearbeitung, Open-Source' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: 'Beste kommerzielle Option — kostenlose Stufe + lokaler Modell-Support, Pläne ab 8 $/Monat' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build (früher Cursor)', description: 'Beste kommerzielle Option — kostenlose Stufe + lokaler Modell-Support, Pläne ab 8 $/Monat' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Beste IDE-Plugins für lokale LLMs 2026 (VS Code, JetBrains & LM Studio)', description: 'Rangliste von Cline, Bodega One Code, Continue, Tabby, Aider und Cursor für lokale LLM-Nutzung in VS Code, der gesamten JetBrains-Familie und LM Studio. Mit Vergleichstabelle, Setup-Anleitungen, Modellempfehlungen und Hardware-Hinweisen.', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/de/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'de' },
+    schema: { '@type': 'TechArticle', headline: 'Beste IDE-Plugins für lokale LLMs 2026 (VS Code, JetBrains & LM Studio)', description: 'Rangliste von Cline, Bodega One Code, Continue, Tabby, Aider und Grok Build (früher Cursor) für lokale LLM-Nutzung in VS Code, der gesamten JetBrains-Familie und LM Studio. Mit Vergleichstabelle, Setup-Anleitungen, Modellempfehlungen und Hardware-Hinweisen.', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/de/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'de' },
   },
 
   fr: {
@@ -665,17 +665,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline (VS Code + JetBrains) est la meilleure IDE gratuite pour les LLMs locaux en 2026 : connexion native à Ollama et LM Studio (plus toute API OpenAI-compatible), édition de fichiers agentique, commandes terminal et outils MCP, entièrement sur votre matériel. À noter : Continue.dev (précédemment classé n°1) a été racheté par Cursor en juin 2026 — v2.0.0-vscode en est la dernière publication, le dépôt est désormais en lecture seule.**',
+    leadAnswerBlock: '**Cline (VS Code + JetBrains) est la meilleure IDE gratuite pour les LLMs locaux en 2026 : connexion native à Ollama et LM Studio (plus toute API OpenAI-compatible), édition de fichiers agentique, commandes terminal et outils MCP, entièrement sur votre matériel. À noter : Continue.dev (précédemment classé n°1) a été racheté par Grok Build (anciennement Cursor) en juin 2026 — v2.0.0-vscode en est la dernière publication, le dépôt est désormais en lecture seule.**',
     quickAnswerTop: {
       question: 'Quel est le meilleur plugin IDE pour les modèles IA locaux lors du codage ?',
-      answer: 'Cline (gratuit, open-source, BYOK) est le meilleur plugin IDE pour Ollama, LM Studio et les LLMs locaux en 2026 — depuis le rachat de Continue.dev par Cursor en juin 2026 et le gel de son dépôt à v2.0.0-vscode. Cline fonctionne dans VS Code et dans toute la famille JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), avec édition de fichiers agentique et outils MCP. Pour un usage entièrement hors ligne ou sous mandat de conformité, Bodega One Code est l\'option la plus solide. Pour l\'autocomplétion seule, Tabby est l\'option la plus légère. Aider fonctionne le mieux dans le terminal.',
+      answer: 'Cline (gratuit, open-source, BYOK) est le meilleur plugin IDE pour Ollama, LM Studio et les LLMs locaux en 2026 — depuis le rachat de Continue.dev par Grok Build (anciennement Cursor) en juin 2026 et le gel de son dépôt à v2.0.0-vscode. Cline fonctionne dans VS Code et dans toute la famille JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), avec édition de fichiers agentique et outils MCP. Pour un usage entièrement hors ligne ou sous mandat de conformité, Bodega One Code est l\'option la plus solide. Pour l\'autocomplétion seule, Tabby est l\'option la plus légère. Aider fonctionne le mieux dans le terminal.',
       bullets: [
-        'Cline : meilleur global, activement maintenu — lit/écrit des fichiers, exécute des commandes terminal, utilise des outils MCP, VS Code + toute la famille JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), gratuit (BYOK) ou ClinePass à partir de 9,99 $/mois',
-        'Bodega One Code : gratuit pour un usage personnel, IDE autonome local-first (pas un plugin) — agent de codage intégré, bring-your-own-LLM, prise en charge complète hors ligne/air-gap, 39 $ à vie pour le palier commercial (pas encore disponible à l\'achat)',
-        'Continue : s\'installe et fonctionne encore mais plus maintenu (racheté par Cursor en juin 2026, v2.0.0-vscode finale, données cloud supprimées après le 15 juillet 2026) — fonctionne encore avec Ollama, aucun développement ultérieur',
+        'Cline : meilleur global, activement maintenu — lit/écrit des fichiers, exécute des commandes terminal, utilise des outils MCP, VS Code + toute la famille JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), gratuit (BYOK) ; l\'équipe de Cline a rejoint Replit le 16 décembre 2026',
+        'Bodega One Code : gratuit, IDE autonome local-first (pas un plugin) — agent de codage intégré, bring-your-own-LLM, prise en charge complète hors ligne/air-gap, usage commercial inclus pendant la bêta ouverte',
+        'Continue : s\'installe et fonctionne encore mais plus maintenu (racheté par Grok Build (anciennement Cursor) en juin 2026, v2.0.0-vscode finale, données cloud supprimées après le 15 juillet 2026) — fonctionne encore avec Ollama, aucun développement ultérieur',
         'Tabby : meilleure autocomplétion self-hosted — serveur d\'inférence propre, modèles 1–3B, ~33K étoiles GitHub',
         'Aider : meilleur outil terminal-natif — git-aware, éditions multi-fichiers, 44K+ étoiles GitHub',
-        'Cursor : meilleure option commerciale — palier gratuit, forfaits dès 8 $/mois (Plus, Grok uniquement), Premium 30 $/mois ajoute Claude et GPT, modèles locaux via Ollama/LM Studio Custom API',
+        'Grok Build (anciennement Cursor) : meilleure option commerciale — palier gratuit, forfaits dès 8 $/mois (Plus, Grok uniquement), Premium 30 $/mois ajoute Claude et GPT, modèles locaux via Ollama/LM Studio Custom API',
       ],
       updatedDate: '2026-08-25',
     },
@@ -683,13 +683,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev a été racheté par Cursor (juin 2026) — v2.0.0-vscode est la dernière publication, le dépôt est désormais en lecture seule, les données cloud ont été supprimées après le 15 juillet 2026 ; fonctionne toujours en local avec Ollama mais n\'est plus maintenu',
+          'Continue.dev a été racheté par Grok Build (anciennement Cursor) (juin 2026) — v2.0.0-vscode est la dernière publication, le dépôt est désormais en lecture seule, les données cloud ont été supprimées après le 15 juillet 2026 ; fonctionne toujours en local avec Ollama mais n\'est plus maintenu',
           'Cline est désormais la meilleure alternative gratuite (BYOK) activement maintenue : VS Code + toute la famille JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), édition de fichiers agentique, outils MCP, 5M+ installations',
-          'Bodega One Code est une IDE autonome local-first, gratuite pour un usage personnel, avec agent de codage intégré et bring-your-own-LLM (BYOL) — fonctionnement hors ligne/air-gap complet, sans abonnement forcé',
+          'Bodega One Code est une IDE autonome local-first, gratuite, avec agent de codage intégré et bring-your-own-LLM (BYOL) — fonctionnement hors ligne/air-gap complet, sans abonnement forcé',
           'Tabby tourne avec son propre serveur d\'inférence (modèles 1–3B) — latence d\'autocomplétion la plus faible pour les équipes, self-hosted sous Apache 2.0',
           'Aider est l\'option terminal-first — conscient des commits git, réécriture multi-fichiers, 44K+ étoiles GitHub',
-          'Cursor (gratuit / 8 $ Plus / 30 $ Premium / 200 $ Ultra par mois) a racheté Supermaven et Continue.dev ; SpaceX a finalisé le rachat de Cursor pour 60 milliards de dollars en août 2026',
-          'Tous les outils fonctionnent entièrement hors ligne face à un backend local (Ollama, LM Studio, ou un serveur auto-hébergé) ; seul Cursor nécessite une application connectée au cloud même avec des modèles locaux',
+          'Grok Build (anciennement Cursor) (gratuit / 8 $ Plus / 30 $ Premium / 200 $ Ultra par mois) a racheté Supermaven et Continue.dev ; SpaceX a finalisé le rachat de Grok Build pour 60 milliards de dollars en août 2026',
+          'Tous les outils fonctionnent entièrement hors ligne face à un backend local (Ollama, LM Studio, ou un serveur auto-hébergé) ; seul Grok Build (anciennement Cursor) nécessite une application connectée au cloud même avec des modèles locaux',
         ],
       },
       buyingTable: {
@@ -697,12 +697,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chaque plugin ici se connecte à un modèle local — la différence tient au type de codage que vous faites et à l\'écosystème commercial que vous voulez autour.',
         columns: ['Plugin', 'Idéal pour', 'Backend local', 'Prix', 'Installer'],
         rows: [
-          { 'Plugin': 'Cline', 'Idéal pour': 'La plupart / tâches agentiques', 'Backend local': 'Ollama, LM Studio, 30+ API', 'Prix': 'Gratuit (BYOK) / dès 9,99 $/mois', 'Installer': '[Installer gratuitement →](https://github.com/cline/cline)' },
-          { 'Plugin': 'Bodega One Code', 'Idéal pour': 'Hors ligne / air-gap / conformité', 'Backend local': 'Ollama, LM Studio, llama.cpp, 10+', 'Prix': 'Gratuit (perso) / 39 $ à vie', 'Installer': '[Essayer gratuitement →](https://bodegaone.ai)' },
+          { 'Plugin': 'Cline', 'Idéal pour': 'La plupart / tâches agentiques', 'Backend local': 'Ollama, LM Studio, 30+ API', 'Prix': 'Gratuit (BYOK)', 'Installer': '[Installer gratuitement →](https://github.com/cline/cline)' },
+          { 'Plugin': 'Bodega One Code', 'Idéal pour': 'Hors ligne / air-gap / conformité', 'Backend local': 'Ollama, LM Studio, llama.cpp, 10+', 'Prix': 'Gratuit (bêta ouverte)', 'Installer': '[Essayer gratuitement →](https://bodegaone.ai)' },
           { 'Plugin': 'Continue (legacy)', 'Idéal pour': 'Utilisateurs Continue existants', 'Backend local': 'Ollama, LM Studio, llama.cpp', 'Prix': 'Gratuit (non maintenu)', 'Installer': '[Continue.dev →](https://continue.dev)' },
           { 'Plugin': 'Tabby', 'Idéal pour': 'Autocomplétion self-hosted la + rapide', 'Backend local': 'Serveur d\'inférence propre (1–3B)', 'Prix': 'Gratuit, open-source', 'Installer': '[Self-hoster gratuitement →](https://tabby.tabbyml.com)' },
           { 'Plugin': 'Aider', 'Idéal pour': 'Terminal + workflow git', 'Backend local': 'Ollama, LM Studio, OpenAI-compat.', 'Prix': 'Gratuit, open-source', 'Installer': '[Installer gratuitement →](https://aider.chat)' },
-          { 'Plugin': 'Cursor', 'Idéal pour': 'IDE soignée, mix cloud + local', 'Backend local': 'Ollama, LM Studio (Custom API)', 'Prix': 'Gratuit / 8–200 $/mois', 'Installer': '[Démarrer gratuitement →](https://cursor.com)' },
+          { 'Plugin': 'Grok Build (anciennement Cursor)', 'Idéal pour': 'IDE soignée, mix cloud + local', 'Backend local': 'Ollama, LM Studio (Custom API)', 'Prix': 'Gratuit / 8–200 $/mois', 'Installer': '[Démarrer gratuitement →](https://cursor.com)' },
         ],
         note: 'Ignorez les six si aucun modèle local ne tourne encore chez vous — choisissez d\'abord matériel et backend (Ollama ou LM Studio), puis revenez à ce tableau. Chaque lien ci-dessus est un lien produit simple, sans relation d\'affiliation actuelle — voir la note de divulgation en haut de cette page.',
       },
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Commencez avec Cline : installé dans les 2 prochaines minutes',
         content: 'Cline est la recommandation par défaut de cette page. Voici pourquoi, et comment l\'installer dès maintenant.',
         items: [
-          '**Gratuit et open-source** — apportez votre propre clé ou pointez vers un endpoint local, aucun abonnement forcé (ClinePass à partir de 9,99 $/mois est optionnel, pour un routage géré sans clé API).',
+          '**Gratuit et open-source** — apportez votre propre clé ou pointez vers un endpoint local, aucun abonnement forcé (Replit a racheté Cline le 16 décembre 2026 ; les comptes Cline, les crédits et ClinePass prennent fin le 15 janvier 2027, l\'extension open source continue de fonctionner avec votre propre fournisseur ou un modèle local ([avis de Cline](https://docs.cline.bot/joining-replit))).',
           '**Fonctionne dans VS Code et toute la famille JetBrains** — IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine et DataGrip.',
           '**Se connecte nativement à Ollama et LM Studio** — plus 30+ autres fournisseurs OpenAI-compatibles, sans dépendance cloud requise.',
           '**Vraiment agentique** — lit/écrit des fichiers, exécute des commandes terminal et utilise des outils MCP, pas seulement de l\'autocomplétion inline.',
@@ -729,8 +729,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Entièrement hors ligne, air-gapped, ou sous mandat de conformité** → [Bodega One Code](https://bodegaone.ai) — IDE autonome sans aucune composante cloud.',
           '**Autocomplétion la plus rapide pour une équipe, self-hosted** → [Tabby](https://tabby.tabbyml.com) — serveur d\'inférence propre, complétions sous 200 ms.',
           '**Workflow terminal-first, git-aware** → [Aider](https://aider.chat) — modifications multi-fichiers, auto-commits.',
-          '**IDE commerciale soignée avec option locale occasionnelle** → [Cursor](https://cursor.com) — cloud-first par conception, modèles locaux via Ollama/LM Studio dans son réglage Custom API.',
-          '**Vous utilisez déjà Continue** → s\'installe et fonctionne encore (Ollama, BYO-LLM), mais le projet n\'est plus maintenu depuis le rachat par Cursor en juin 2026 — prévoyez de passer à Cline dès que possible, sans urgence.',
+          '**IDE commerciale soignée avec option locale occasionnelle** → [Grok Build (anciennement Cursor)](https://cursor.com) — cloud-first par conception, modèles locaux via Ollama/LM Studio dans son réglage Custom API.',
+          '**Vous utilisez déjà Continue** → s\'installe et fonctionne encore (Ollama, BYO-LLM), mais le projet n\'est plus maintenu depuis le rachat par Grok Build (anciennement Cursor) en juin 2026 — prévoyez de passer à Cline dès que possible, sans urgence.',
         ],
       },
       rankedList: {
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline est le meilleur plugin IDE pour les LLMs locaux en 2026 car il supporte Ollama nativement, fonctionne dans VS Code et JetBrains, et ajoute l\'édition de fichiers agentique et les outils MCP sans dépendance cloud — Continue, l\'ancien n°1, a été racheté par Cursor en juin 2026 et n\'est plus développé activement.',
+            text: 'Cline est le meilleur plugin IDE pour les LLMs locaux en 2026 car il supporte Ollama nativement, fonctionne dans VS Code et JetBrains, et ajoute l\'édition de fichiers agentique et les outils MCP sans dépendance cloud — Continue, l\'ancien n°1, a été racheté par Grok Build (anciennement Cursor) en juin 2026 et n\'est plus développé activement.',
           },
           {
             type: 'plain-terms',
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — Meilleur choix global (gratuit, open-source, activement maintenu)',
-            content: 'Cline (anciennement Claude Dev) est en 2026 le plugin de codage agentique le mieux maintenu pour les LLMs locaux — il a pris la première place après le rachat de Continue par Cursor en juin 2026. Il lit et écrit des fichiers, exécute des commandes terminal, navigue sur le web (via un outil navigateur) et utilise des serveurs MCP. Avec Ollama + Qwen2.5-Coder 32B, Cline peut implémenter des fonctionnalités complètes à partir d\'une invite. Limites : les modèles 32B sont requis pour des tâches agentiques multi-étapes fiables ; les modèles 14B suffisent pour des tâches simples. Tarifs : gratuit (BYOK — apportez votre propre clé API d\'Anthropic, OpenAI ou 30+ fournisseurs) ; ClinePass à 9,99 $/mois (essai à 4,99 $ le premier mois) pour un routage géré sans clé API requise ; Teams à 20 $/utilisateur/mois (10 premiers sièges gratuits). VS Code et toute la famille JetBrains : IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine et DataGrip. Backends compatibles : Ollama, LM Studio, proxy LiteLLM et 30+ fournisseurs cloud. 5M+ installations sur VS Code, JetBrains et d\'autres éditeurs.',
+            content: 'Cline (anciennement Claude Dev) est en 2026 le plugin de codage agentique le mieux maintenu pour les LLMs locaux — il a pris la première place après le rachat de Continue par Grok Build (anciennement Cursor) en juin 2026. Il lit et écrit des fichiers, exécute des commandes terminal, navigue sur le web (via un outil navigateur) et utilise des serveurs MCP. Avec Ollama + Qwen2.5-Coder 32B, Cline peut implémenter des fonctionnalités complètes à partir d\'une invite. Limites : les modèles 32B sont requis pour des tâches agentiques multi-étapes fiables ; les modèles 14B suffisent pour des tâches simples. Tarifs : gratuit (BYOK : votre propre clé API ou un modèle local). Replit a racheté Cline le 16 décembre 2026 ; les comptes Cline, les crédits et ClinePass prennent fin le 15 janvier 2027, l\'extension open source continue de fonctionner avec votre propre fournisseur ou un modèle local ([avis de Cline](https://docs.cline.bot/joining-replit)). VS Code et toute la famille JetBrains : IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine et DataGrip. Backends compatibles : Ollama, LM Studio, proxy LiteLLM et 30+ fournisseurs cloud. 5M+ installations sur VS Code, JetBrains et d\'autres éditeurs.',
             affiliateLinks: [
               { label: 'Cline sur VS Code Marketplace (gratuit)', url: 'https://github.com/cline/cline' },
             ],
@@ -757,15 +757,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — Meilleur IDE local-first gratuit avec agent de codage intégré',
-            content: 'Bodega One Code est une IDE IA local-first, conçue dès le départ autour d\'un agent de codage plutôt qu\'ajoutée à un éditeur existant. Elle prend en charge le bring-your-own-LLM (BYOL) sur 10+ backends, dont Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All et MLX pour les modèles locaux, plus des fournisseurs cloud directs si vous le souhaitez : pointez-la vers n\'importe quel backend et l\'agent exécute intégralement la planification, l\'édition et l\'exécution face à ce modèle, sans dépendance à un fournisseur unique. L\'application entière tourne sur votre machine, avec un mode hors ligne et air-gap complet qui bloque les connexions réseau sortantes, si bien qu\'aucune télémétrie ni appel de modèle ne quitte la machine — elle fonctionne donc dans des environnements isolés du réseau où des outils connectés au cloud comme Cursor ou GitHub Copilot ne peuvent pas s\'exécuter du tout. Tarifs : gratuit pour un usage personnel pendant la bêta ouverte actuelle, droits d\'usage commercial inclus pour l\'instant ; un palier Pro payant, à vie (prix pas encore annoncé), est prévu pour la sortie complète et ajoutera des droits d\'usage commercial permanents, des espaces de travail illimités et une deuxième machine — mais n\'est pas encore disponible à l\'achat. Aucun abonnement, aucun comptage d\'usage pour les modèles locaux. Cela en fait un bon choix pour les secteurs réglementés, les prestataires gouvernementaux et de défense, et toute équipe dont la politique de sécurité interdit l\'envoi de code vers un serveur tiers — le public même qui recherche l\'inférence locale. Par rapport à Cline, qui est un plugin ajouté à VS Code, Bodega One Code est un IDE autonome conçu autour de l\'agent dès le départ ; les équipes déjà engagées sur VS Code trouveront en Cline l\'ajout le plus simple, tandis que celles qui démarrent de zéro ou ont besoin d\'un fonctionnement hors ligne garanti disposent avec Bodega One Code d\'un environnement conçu à cet effet.',
+            content: 'Bodega One Code est une IDE IA local-first, conçue dès le départ autour d\'un agent de codage plutôt qu\'ajoutée à un éditeur existant. Elle prend en charge le bring-your-own-LLM (BYOL) sur 10+ backends, dont Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All et MLX pour les modèles locaux, plus des fournisseurs cloud directs si vous le souhaitez : pointez-la vers n\'importe quel backend et l\'agent exécute intégralement la planification, l\'édition et l\'exécution face à ce modèle, sans dépendance à un fournisseur unique. L\'application entière tourne sur votre machine, avec un mode hors ligne et air-gap complet qui bloque les connexions réseau sortantes, si bien qu\'aucune télémétrie ni appel de modèle ne quitte la machine — elle fonctionne donc dans des environnements isolés du réseau où des outils connectés au cloud comme Grok Build (anciennement Cursor) ou GitHub Copilot ne peuvent pas s\'exécuter du tout. Tarifs : gratuit pendant la bêta ouverte actuelle, usage commercial inclus, sans abonnement ([tarifs Bodega One](https://www.bodegaone.ai/pricing), vérifiés le 26 décembre 2026). Cela en fait un bon choix pour les secteurs réglementés, les prestataires gouvernementaux et de défense, et toute équipe dont la politique de sécurité interdit l\'envoi de code vers un serveur tiers — le public même qui recherche l\'inférence locale. Par rapport à Cline, qui est un plugin ajouté à VS Code, Bodega One Code est un IDE autonome conçu autour de l\'agent dès le départ ; les équipes déjà engagées sur VS Code trouveront en Cline l\'ajout le plus simple, tandis que celles qui démarrent de zéro ou ont besoin d\'un fonctionnement hors ligne garanti disposent avec Bodega One Code d\'un environnement conçu à cet effet.',
             affiliateLinks: [
               { label: 'Bodega One Code (gratuit, site officiel)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — Toujours fonctionnel, plus maintenu [Racheté par Cursor, juin 2026 — Version finale v2.0.0-vscode]',
-            content: 'Continue était le principal assistant de codage IA open-source pour les LLMs locaux avant son rachat par Cursor en juin 2026. Il se connecte à Ollama, LM Studio, llama.cpp et toute API OpenAI-compatible. Fonctionnalités : chat inline (Cmd+L), autocomplétion (Tab), outils du protocole de contexte de modèle (MCP), indexation de codebase et commandes slash personnalisées. L\'extension VS Code compte 2M+ installations. Le plugin JetBrains fonctionne dans IntelliJ IDEA, PyCharm, GoLand, WebStorm et Rider — il ne couvre pas CLion ni RustRover. Meilleurs modèles locaux : Qwen2.5-Coder 14B (codage), Llama 3.1 8B (chat). Installation : installer l\'extension, définir le provider sur Ollama, choisir un modèle — terminé en 2 minutes. Note (juin 2026) : Continue a été racheté par Cursor. La version 2.0.0-vscode, sortie le 19 juin 2026, est la dernière ; le dépôt GitHub est désormais en lecture seule, et les données cloud hébergées par Continue ont été supprimées après le 15 juillet 2026. L\'extension continue de s\'installer et de fonctionner pleinement hors ligne avec Ollama et le BYO-LLM — mais sans développement ultérieur de la part de l\'équipe d\'origine. Des forks communautaires restent actifs.',
+            title: 'Continue — Toujours fonctionnel, plus maintenu [Racheté par Grok Build (anciennement Cursor), juin 2026 — Version finale v2.0.0-vscode]',
+            content: 'Continue était le principal assistant de codage IA open-source pour les LLMs locaux avant son rachat par Grok Build (anciennement Cursor) en juin 2026. Il se connecte à Ollama, LM Studio, llama.cpp et toute API OpenAI-compatible. Fonctionnalités : chat inline (Cmd+L), autocomplétion (Tab), outils du protocole de contexte de modèle (MCP), indexation de codebase et commandes slash personnalisées. L\'extension VS Code compte 2M+ installations. Le plugin JetBrains fonctionne dans IntelliJ IDEA, PyCharm, GoLand, WebStorm et Rider — il ne couvre pas CLion ni RustRover. Meilleurs modèles locaux : Qwen2.5-Coder 14B (codage), Llama 3.1 8B (chat). Installation : installer l\'extension, définir le provider sur Ollama, choisir un modèle — terminé en 2 minutes. Note (juin 2026) : Continue a été racheté par Grok Build. La version 2.0.0-vscode, sortie le 19 juin 2026, est la dernière ; le dépôt GitHub est désormais en lecture seule, et les données cloud hébergées par Continue ont été supprimées après le 15 juillet 2026. L\'extension continue de s\'installer et de fonctionner pleinement hors ligne avec Ollama et le BYO-LLM — mais sans développement ultérieur de la part de l\'équipe d\'origine. Des forks communautaires restent actifs.',
             affiliateLinks: [
               { label: 'Continue sur VS Code Marketplace (gratuit)', url: 'https://continue.dev' },
             ],
@@ -788,8 +788,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — Meilleure option commerciale avec support modèles locaux',
-            content: 'Cursor est un fork VS Code avec des fonctionnalités IA intégrées. Cursor supporte les modèles locaux via Ollama et LM Studio dans son paramètre "Custom API". Cependant, les fonctionnalités les plus puissantes de Cursor (mode Agent avec recherche web, conscience complète de la codebase) nécessitent des modèles cloud. L\'intégration de modèles locaux fonctionne pour le chat et les complétions simples, mais reste en retrait sur Cline pour les workflows axés confidentialité, car Cursor demeure une application connectée au cloud même quand l\'inférence tourne localement. Tarifs : palier gratuit à usage limité, usage de modèles locaux inclus ; depuis le 12 octobre 2026, les forfaits payants sont Plus à 8 $/mois (modèles Grok uniquement), Premium à 30 $/mois (usage 4x Plus, ajoute Claude, GPT et Gemini au tarif API public via un crédit prépayé), Super à 100 $/mois (15x) et Ultra à 200 $/mois (50x) ; Teams à 30 $, 100 $ ou 200 $ par siège/mois. Le forfait Pro à 20 $/mois est un forfait hérité, fermé aux nouveaux clients. Note : Cursor a acquis Supermaven (2024) et Continue.dev (juin 2026). SpaceX a finalisé le rachat de Cursor pour 60 milliards de dollars en août 2026, quelques jours après sa propre entrée en bourse — le chiffre d\'affaires annualisé de Cursor aurait bondi d\'environ 100 millions de dollars début 2025 à plus de 4 milliards de dollars d\'ici juin 2026. Cette consolidation fait de Cursor la force commerciale dominante des outils de codage IA — mais soulève des questions à long terme sur les alternatives open-source.',
+            title: 'Grok Build (anciennement Cursor) — Meilleure option commerciale avec support modèles locaux',
+            content: 'Grok Build (anciennement Cursor) est un fork VS Code avec des fonctionnalités IA intégrées. Grok Build supporte les modèles locaux via Ollama et LM Studio dans son paramètre "Custom API". Cependant, les fonctionnalités les plus puissantes de Grok Build (mode Agent avec recherche web, conscience complète de la codebase) nécessitent des modèles cloud. L\'intégration de modèles locaux fonctionne pour le chat et les complétions simples, mais reste en retrait sur Cline pour les workflows axés confidentialité, car Grok Build demeure une application connectée au cloud même quand l\'inférence tourne localement. Tarifs : palier gratuit à usage limité, usage de modèles locaux inclus ; depuis le 12 octobre 2026, les forfaits payants sont Plus à 8 $/mois (modèles Grok uniquement), Premium à 30 $/mois (usage 4x Plus, ajoute Claude, GPT et Gemini au tarif API public via un crédit prépayé), Super à 100 $/mois (15x) et Ultra à 200 $/mois (50x) ; Teams à 30 $, 100 $ ou 200 $ par siège/mois. Le forfait Pro à 20 $/mois est un forfait hérité, fermé aux nouveaux clients. Note : Grok Build a acquis Supermaven (2024) et Continue.dev (juin 2026). SpaceX a finalisé le rachat de Grok Build pour 60 milliards de dollars en août 2026, quelques jours après sa propre entrée en bourse — le chiffre d\'affaires annualisé de Grok Build aurait bondi d\'environ 100 millions de dollars début 2025 à plus de 4 milliards de dollars d\'ici juin 2026. Cette consolidation fait de Grok Build la force commerciale dominante des outils de codage IA — mais soulève des questions à long terme sur les alternatives open-source.',
             pros: [
               'Fork VS Code soigné et familier — courbe d\'apprentissage quasi nulle pour les utilisateurs VS Code existants',
               'Modèles locaux via Ollama ou LM Studio dans le réglage Custom API',
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Désormais propriété de SpaceX/xAI — un profil de fournisseur très différent d\'un outil open-source indépendant',
             ],
             affiliateLinks: [
-              { label: 'Démarrer gratuitement avec Cursor', url: 'https://cursor.com' },
+              { label: 'Démarrer gratuitement avec Grok Build (anciennement Cursor)', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Prêt à installer Cline ? → [Installer Cline gratuitement](https://github.com/cline/cline). Suivez ces étapes pour le connecter à Ollama — le moyen le plus rapide de démarrer le codage local avec le pick n°1 actuel :',
         numberedItems: [
           'Installer Ollama : `curl -fsSL https://ollama.com/install.sh | sh`',
-          'Télécharger un modèle de codage : `ollama pull qwen2.5-coder:14b` (ou `qwen3-coder:32b` pour les tâches agentiques)',
+          'Télécharger un modèle de codage : `ollama pull qwen2.5-coder:14b` (ou `qwen3-coder:30b` pour les tâches agentiques)',
           'Dans VS Code, installer Cline depuis le marketplace des extensions',
           'Ouvrir la barre latérale Cline et cliquer sur l\'icône des paramètres (engrenage)',
           'Définir le fournisseur API sur "Ollama", l\'URL de base sur `http://localhost:11434`, et l\'ID du modèle sur celui téléchargé',
@@ -841,11 +841,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plugin': 'Continue (héritage)', 'Meilleur modèle de codage (local)': 'Qwen2.5-Coder 14B Q8', 'Meilleur modèle de chat (local)': 'Llama 3.1 8B Q4', 'VRAM min.': '16 Go' },
           { 'Plugin': 'Tabby', 'Meilleur modèle de codage (local)': 'StarCoder2-7B (intégré)', 'Meilleur modèle de chat (local)': 'N/A (code uniquement)', 'VRAM min.': '8 Go' },
           { 'Plugin': 'Aider', 'Meilleur modèle de codage (local)': 'Qwen2.5-Coder 14B (éditeur)', 'Meilleur modèle de chat (local)': 'Qwen2.5-Coder 32B (architecte)', 'VRAM min.': '16–24 Go' },
-          { 'Plugin': 'Cursor', 'Meilleur modèle de codage (local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Meilleur modèle de chat (local)': 'Qwen3 14B', 'VRAM min.': '16 Go' },
+          { 'Plugin': 'Grok Build (anciennement Cursor)', 'Meilleur modèle de codage (local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Meilleur modèle de chat (local)': 'Qwen3 14B', 'VRAM min.': '16 Go' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-fr.webp',
         imageCaption: 'Meilleurs Modèles Locaux par Plugin IDE -- Modèle de codage et VRAM minimum',
-        note: 'Besoin de matériel pour ces modèles ? 8 Go de VRAM couvrent les petits modèles de complétion de Tabby ; 16 Go gèrent la plupart des modèles de codage 14B (Continue, mode éditeur d\'Aider, option locale de Cursor) ; 24 Go+ est le minimum réaliste pour un travail agentique 32B fiable avec Cline ou le mode architecte d\'Aider. Voir [Meilleurs GPU pour LLMs locaux](/fr/local-llms/best-gpus-for-local-llms) pour la sélection complète, ou [Meilleurs GPU économiques pour LLMs locaux](/fr/local-llms/best-budget-gpus-local-llm) si vous démarrez sous 16 Go.',
+        note: 'Besoin de matériel pour ces modèles ? 8 Go de VRAM couvrent les petits modèles de complétion de Tabby ; 16 Go gèrent la plupart des modèles de codage 14B (Continue, mode éditeur d\'Aider, option locale de Grok Build (anciennement Cursor)) ; 24 Go+ est le minimum réaliste pour un travail agentique 32B fiable avec Cline ou le mode architecte d\'Aider. Voir [Meilleurs GPU pour LLMs locaux](/fr/local-llms/best-gpus-for-local-llms) pour la sélection complète, ou [Meilleurs GPU économiques pour LLMs locaux](/fr/local-llms/best-budget-gpus-local-llm) si vous démarrez sous 16 Go.',
       },
       lmStudioPlugins: {
         title: 'Meilleurs plugins LM Studio (ce n\'est pas la même chose que les plugins IDE)',
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Continue peut-il remplacer entièrement GitHub Copilot pour un usage local ?',
-            a: 'Depuis juin 2026, Continue a été racheté par Cursor et la version 2.0.0 en est la dernière publication (le dépôt est en lecture seule). L\'extension continue de fonctionner avec Ollama et le BYO-LLM, mais ne reçoit plus de développement de l\'équipe d\'origine. Comme alternative open-source maintenue, Cline est le remplacement recommandé — il offre le même modèle BYOK, fonctionne dans VS Code et JetBrains, et ajoute l\'édition de fichiers agentique. GitHub Copilot Pro coûte 10 $/mois avec 15 $/mois de crédits IA ; Cline est gratuit avec votre propre clé API.',
+            a: 'Depuis juin 2026, Continue a été racheté par Grok Build (anciennement Cursor) et la version 2.0.0 en est la dernière publication (le dépôt est en lecture seule). L\'extension continue de fonctionner avec Ollama et le BYO-LLM, mais ne reçoit plus de développement de l\'équipe d\'origine. Comme alternative open-source maintenue, Cline est le remplacement recommandé — il offre le même modèle BYOK, fonctionne dans VS Code et JetBrains, et ajoute l\'édition de fichiers agentique. GitHub Copilot Pro coûte 10 $/mois avec 15 $/mois de crédits IA ; Cline est gratuit avec votre propre clé API.',
           },
           {
             q: 'Quel plugin est le meilleur pour le refactoring multi-fichiers ?',
@@ -882,15 +882,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Cline fonctionne-t-il dans PyCharm, Rider, GoLand, WebStorm, CLion et RustRover ?',
-            a: 'Oui — le plugin JetBrains de Cline, installé depuis le JetBrains Marketplace, supporte toute la famille JetBrains : IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine et DataGrip. Configurez les mêmes paramètres de fournisseur Ollama ou LM Studio que la version VS Code. Le plugin JetBrains de Continue (non maintenu depuis le rachat par Cursor en juin 2026) couvre un ensemble plus restreint — IntelliJ IDEA, PyCharm, GoLand, WebStorm et Rider — mais pas CLion ni RustRover.',
+            a: 'Oui — le plugin JetBrains de Cline, installé depuis le JetBrains Marketplace, supporte toute la famille JetBrains : IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine et DataGrip. Configurez les mêmes paramètres de fournisseur Ollama ou LM Studio que la version VS Code. Le plugin JetBrains de Continue (non maintenu depuis le rachat par Grok Build (anciennement Cursor) en juin 2026) couvre un ensemble plus restreint — IntelliJ IDEA, PyCharm, GoLand, WebStorm et Rider — mais pas CLion ni RustRover.',
           },
           {
             q: 'Lesquels de ces outils fonctionnent entièrement hors ligne pour le RGPD, HIPAA, ou les environnements air-gapped ?',
-            a: 'Bodega One Code est conçu spécifiquement pour cela : fonctionnement hors ligne complet avec modèles locaux, plus un mode air-gap qui bloque toutes les connexions réseau sortantes, si bien qu\'aucune télémétrie ni appel de modèle ne quitte la machine. Cline, Continue, Tabby et Aider fonctionnent aussi entièrement hors ligne, à condition de les pointer vers un backend local (Ollama, LM Studio, ou un serveur Tabby auto-hébergé) plutôt qu\'une API cloud — aucun d\'eux ne « téléphone à la maison » dans cette configuration. Le support de modèles locaux de Cursor (via son réglage Custom API) tourne toujours dans une application connectée au cloud, ce qui ne convient donc pas aux environnements isolés du réseau.',
+            a: 'Bodega One Code est conçu spécifiquement pour cela : fonctionnement hors ligne complet avec modèles locaux, plus un mode air-gap qui bloque toutes les connexions réseau sortantes, si bien qu\'aucune télémétrie ni appel de modèle ne quitte la machine. Cline, Continue, Tabby et Aider fonctionnent aussi entièrement hors ligne, à condition de les pointer vers un backend local (Ollama, LM Studio, ou un serveur Tabby auto-hébergé) plutôt qu\'une API cloud — aucun d\'eux ne « téléphone à la maison » dans cette configuration. Le support de modèles locaux de Grok Build (anciennement Cursor) (via son réglage Custom API) tourne toujours dans une application connectée au cloud, ce qui ne convient donc pas aux environnements isolés du réseau.',
           },
           {
             q: 'Qu\'est-ce que Bodega One Code, et en quoi diffère-t-il de Cline ?',
-            a: 'Bodega One Code est une IDE IA autonome et local-first avec un agent de codage intégré, gratuite pour un usage personnel pendant sa bêta ouverte actuelle — contrairement à Cline, qui est un plugin ajouté à VS Code ou JetBrains, Bodega One Code est une IDE complète conçue autour de l\'agent dès le départ. Elle prend en charge le bring-your-own-LLM (BYOL) sur 10+ backends, et fonctionne entièrement hors ligne avec prise en charge air-gap. Un palier Pro payant à vie pour usage commercial est prévu mais pas encore disponible à l\'achat. Elle convient bien aux environnements réglementés ou isolés du réseau où un éditeur connecté au cloud ne peut tout simplement pas être utilisé.',
+            a: 'Bodega One Code est une IDE IA autonome et local-first avec un agent de codage intégré, gratuite pendant sa bêta ouverte actuelle, usage commercial inclus — contrairement à Cline, qui est un plugin ajouté à VS Code ou JetBrains, Bodega One Code est une IDE complète conçue autour de l\'agent dès le départ. Elle prend en charge le bring-your-own-LLM (BYOL) sur 10+ backends, et fonctionne entièrement hors ligne avec prise en charge air-gap. Elle convient bien aux environnements réglementés ou isolés du réseau où un éditeur connecté au cloud ne peut tout simplement pas être utilisé.',
           },
         ],
       },
@@ -902,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Meilleur pour le hors ligne complet / la conformité** → [Bodega One Code](https://bodegaone.ai) — IDE autonome, sans composante cloud.',
           '**Meilleure autocomplétion** → [Tabby](https://tabby.tabbyml.com) — self-hosted, sous 200 ms.',
           '**Meilleur workflow terminal** → [Aider](https://aider.chat) — git-aware, multi-fichiers.',
-          '**Meilleure IDE commerciale** → [Cursor](https://cursor.com) — démarrez avec le palier gratuit, ajoutez des modèles locaux via Ollama/LM Studio.',
+          '**Meilleure IDE commerciale** → [Grok Build (anciennement Cursor)](https://cursor.com) — démarrez avec le palier gratuit, ajoutez des modèles locaux via Ollama/LM Studio.',
         ],
       },
       relatedReading: {
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Continue peut-il remplacer entièrement GitHub Copilot pour un usage local ?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Depuis juin 2026, Continue a été racheté par Cursor et la version 2.0.0 en est la dernière publication. L\'extension continue de fonctionner avec Ollama, mais Cline est désormais l\'alternative open-source maintenue recommandée — gratuite avec BYOK, fonctionne dans VS Code et JetBrains, et ajoute l\'édition de fichiers agentique.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Depuis juin 2026, Continue a été racheté par Grok Build (anciennement Cursor) et la version 2.0.0 en est la dernière publication. L\'extension continue de fonctionner avec Ollama, mais Cline est désormais l\'alternative open-source maintenue recommandée — gratuite avec BYOK, fonctionne dans VS Code et JetBrains, et ajoute l\'édition de fichiers agentique.' },
         },
         {
           '@type': 'Question',
@@ -934,12 +934,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Lesquels de ces outils fonctionnent entièrement hors ligne pour le RGPD, HIPAA, ou les environnements air-gapped ?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code est conçu spécifiquement pour cela, avec un mode air-gap dédié. Cline, Continue, Tabby et Aider fonctionnent aussi entièrement hors ligne quand ils pointent vers un backend local (Ollama, LM Studio, ou un serveur auto-hébergé). Cursor reste une application connectée au cloud même avec des modèles locaux, ce qui ne convient donc pas aux environnements isolés du réseau.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code est conçu spécifiquement pour cela, avec un mode air-gap dédié. Cline, Continue, Tabby et Aider fonctionnent aussi entièrement hors ligne quand ils pointent vers un backend local (Ollama, LM Studio, ou un serveur auto-hébergé). Grok Build (anciennement Cursor) reste une application connectée au cloud même avec des modèles locaux, ce qui ne convient donc pas aux environnements isolés du réseau.' },
         },
         {
           '@type': 'Question',
           name: 'Qu\'est-ce que Bodega One Code, et en quoi diffère-t-il de Cline ?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code est une IDE IA autonome et local-first avec un agent de codage intégré, gratuite pour un usage personnel pendant sa bêta ouverte actuelle, avec support bring-your-own-LLM (BYOL) sur 10+ backends et fonctionnement complet hors ligne/air-gap. Contrairement à Cline, qui est un plugin ajouté à VS Code ou JetBrains, Bodega One Code est une IDE complète conçue autour de l\'agent dès le départ.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code est une IDE IA autonome et local-first avec un agent de codage intégré, gratuite pendant sa bêta ouverte actuelle, usage commercial inclus, avec support bring-your-own-LLM (BYOL) sur 10+ backends et fonctionnement complet hors ligne/air-gap. Contrairement à Cline, qui est un plugin ajouté à VS Code ou JetBrains, Bodega One Code est une IDE complète conçue autour de l\'agent dès le départ.' },
         },
       ],
     },
@@ -950,14 +950,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: 'Meilleur global — activement maintenu, agentique, VS Code + toute la famille JetBrains, gratuit (BYOK)' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Meilleure IDE local-first gratuite pour usage personnel avec agent de codage intégré — BYOL, hors ligne/air-gap complet' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Toujours fonctionnel mais non maintenu depuis le rachat par Cursor (juin 2026)' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Meilleure IDE local-first gratuite avec agent de codage intégré — BYOL, hors ligne/air-gap complet' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Toujours fonctionnel mais non maintenu depuis le rachat par Grok Build (anciennement Cursor) (juin 2026)' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: 'Meilleure autocomplétion self-hosted — modèles FIM 1–3B, tous éditeurs' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'Meilleur outil terminal-natif — git-aware, multi-fichiers, open-source' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: 'Meilleure option commerciale — palier gratuit + support de modèles locaux, forfaits dès 8 $/mois' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build (anciennement Cursor)', description: 'Meilleure option commerciale — palier gratuit + support de modèles locaux, forfaits dès 8 $/mois' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Meilleurs plugins IDE pour LLMs locaux 2026 (VS Code, JetBrains & LM Studio)', description: 'Comparatif classé de Cline, Bodega One Code, Continue, Tabby, Aider et Cursor pour l\'usage de LLMs locaux dans VS Code, toute la famille JetBrains et LM Studio. Avec tableau comparatif, guides d\'installation, recommandations de modèles et conseils matériel.', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'fr' },
+    schema: { '@type': 'TechArticle', headline: 'Meilleurs plugins IDE pour LLMs locaux 2026 (VS Code, JetBrains & LM Studio)', description: 'Comparatif classé de Cline, Bodega One Code, Continue, Tabby, Aider et Grok Build (anciennement Cursor) pour l\'usage de LLMs locaux dans VS Code, toute la famille JetBrains et LM Studio. Avec tableau comparatif, guides d\'installation, recommandations de modèles et conseils matériel.', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'fr' },
   },
 
   ja: {
@@ -974,17 +974,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline（VS Code + JetBrains）は2026年時点でローカルLLM向け最良の無料IDEです：Ollama・LM Studio（プラス任意のOpenAI互換API）にネイティブ接続、エージェント的ファイル編集・ターミナルコマンド・MCPツールに対応し、完全に自分のハードウェアで動作。注記：Continue.dev（従来の1位）は2026年6月にCursorに買収されました——v2.0.0-vscodeが最終リリースで、リポジトリは読み取り専用です。**',
+    leadAnswerBlock: '**Cline（VS Code + JetBrains）は2026年時点でローカルLLM向け最良の無料IDEです：Ollama・LM Studio（プラス任意のOpenAI互換API）にネイティブ接続、エージェント的ファイル編集・ターミナルコマンド・MCPツールに対応し、完全に自分のハードウェアで動作。注記：Continue.dev（従来の1位）は2026年6月にGrok Build（旧Cursor）に買収されました——v2.0.0-vscodeが最終リリースで、リポジトリは読み取り専用です。**',
     quickAnswerTop: {
       question: 'コーディング中にローカルAIモデルを使うのに最良のIDEプラグインは何ですか？',
-      answer: 'Cline（無料・オープンソース・BYOK）は2026年のOllama・LM Studio・ローカルLLM向け最良のIDEプラグインです——Continue.devが2026年6月にCursorに買収され、リポジトリがv2.0.0-vscodeで凍結されたためです。ClineはVS CodeとJetBrainsファミリー全体（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover）で動作し、エージェント的ファイル編集とMCPツールに対応します。完全オフラインやコンプライアンス用途にはBodega One Codeが最有力。オートコンプリートのみならTabbyが最も軽量。Aiderはターミナルで最も力を発揮します。',
+      answer: 'Cline（無料・オープンソース・BYOK）は2026年のOllama・LM Studio・ローカルLLM向け最良のIDEプラグインです——Continue.devが2026年6月にGrok Build（旧Cursor）に買収され、リポジトリがv2.0.0-vscodeで凍結されたためです。ClineはVS CodeとJetBrainsファミリー全体（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover）で動作し、エージェント的ファイル編集とMCPツールに対応します。完全オフラインやコンプライアンス用途にはBodega One Codeが最有力。オートコンプリートのみならTabbyが最も軽量。Aiderはターミナルで最も力を発揮します。',
       bullets: [
-        'Cline：総合最良、活発にメンテナンス中 — ファイル読み書き、ターミナルコマンド実行、MCPツール使用、VS Code + JetBrainsファミリー全体（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover）、無料BYOKまたはClinePass月額$9.99から',
-        'Bodega One Code：個人利用は無料のローカルファースト・スタンドアロンIDE（プラグインではない）——コーディングエージェント内蔵、BYOL対応、完全なオフライン・エアギャップ対応、商用ティアは一括$39（まだ購入不可）',
-        'Continue：まだ動作するがメンテナンス終了（2026年6月にCursorが買収、v2.0.0-vscodeが最終版、クラウドデータは2026年7月15日以降削除）——Ollamaとの連携は引き続き機能するが今後の開発はない',
+        'Cline：総合最良、活発にメンテナンス中 — ファイル読み書き、ターミナルコマンド実行、MCPツール使用、VS Code + JetBrainsファミリー全体（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover）、無料（BYOK）。Clineのチームは2026年12月16日にReplitへ移籍',
+        'Bodega One Code：無料のローカルファースト・スタンドアロンIDE（プラグインではない）——コーディングエージェント内蔵、BYOL対応、完全なオフライン・エアギャップ対応、オープンベータ中は商用利用も可',
+        'Continue：まだ動作するがメンテナンス終了（2026年6月にGrok Build（旧Cursor）が買収、v2.0.0-vscodeが最終版、クラウドデータは2026年7月15日以降削除）——Ollamaとの連携は引き続き機能するが今後の開発はない',
         'Tabby：自己ホスト型オートコンプリート最良 — 独自推論サーバー、1〜3Bモデル、GitHubスター約3.3万',
         'Aider：ターミナルネイティブ最良 — git対応、マルチファイル編集、GitHubスター4.4万以上',
-        'Cursor：最良商用オプション — 無料ティア、月額$8から（Plus、Grokのみ）、月額$30のPremiumでClaudeとGPTを追加、Ollama/LM Studio Custom API経由のローカルモデル',
+        'Grok Build（旧Cursor）：最良商用オプション — 無料ティア、月額$8から（Plus、Grokのみ）、月額$30のPremiumでClaudeとGPTを追加、Ollama/LM Studio Custom API経由のローカルモデル',
       ],
       updatedDate: '2026-08-25',
     },
@@ -992,13 +992,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.devが2026年6月にCursorに買収 — v2.0.0-vscodeが最終リリースでリポジトリは読み取り専用、クラウドデータは2026年7月15日以降削除。Ollamaとの連携は引き続きローカルで機能するがメンテナンスは終了',
+          'Continue.devが2026年6月にGrok Build（旧Cursor）に買収 — v2.0.0-vscodeが最終リリースでリポジトリは読み取り専用、クラウドデータは2026年7月15日以降削除。Ollamaとの連携は引き続きローカルで機能するがメンテナンスは終了',
           'Clineが現在最もメンテナンスの行き届いた無料BYOKの選択肢：VS Code + JetBrainsファミリー全体（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover）、エージェント的ファイル編集、MCPツール、500万インストール以上',
-          'Bodega One Codeは個人利用は無料のローカルファースト・スタンドアロンIDEで、コーディングエージェントを内蔵しBYOL（bring-your-own-LLM）に対応——完全なオフライン・エアギャップ動作、強制サブスクリプションなし',
+          'Bodega One Codeは無料のローカルファースト・スタンドアロンIDEで、コーディングエージェントを内蔵しBYOL（bring-your-own-LLM）に対応——完全なオフライン・エアギャップ動作、強制サブスクリプションなし',
           'Tabbyは独自推論サーバー（1〜3Bモデル）で動作——チーム向けに最低レイテンシのオートコンプリート、Apache 2.0でセルフホスト',
           'Aiderはターミナルファーストオプション——git commit対応、マルチファイル書き換え、GitHubスター4.4万以上',
-          'Cursor（無料 / 月額$8 Plus / $30 Premium / $200 Ultra）はSupermavenとContinue.devの両方を買収；SpaceXは2026年8月にCursorの600億ドル買収を完了',
-          'すべてのツールがローカルバックエンド（Ollama、LM Studio、セルフホストサーバー）に対して完全にオフラインで動作。Cursorのみ、ローカルモデル使用時でもクラウド接続アプリが必要',
+          'Grok Build（旧Cursor）（無料 / 月額$8 Plus / $30 Premium / $200 Ultra）はSupermavenとContinue.devの両方を買収；SpaceXは2026年8月にGrok Buildの600億ドル買収を完了',
+          'すべてのツールがローカルバックエンド（Ollama、LM Studio、セルフホストサーバー）に対して完全にオフラインで動作。Grok Build（旧Cursor）のみ、ローカルモデル使用時でもクラウド接続アプリが必要',
         ],
       },
       buyingTable: {
@@ -1006,12 +1006,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'ここに挙げたプラグインはすべてローカルモデルに接続します——違いはどんなコーディングをするか、どれだけの商用エコシステムを求めるかです。',
         columns: ['プラグイン', '最適な用途', 'ローカルバックエンド', '料金', '入手方法'],
         rows: [
-          { 'プラグイン': 'Cline', '最適な用途': '大半のユーザー/エージェントタスク', 'ローカルバックエンド': 'Ollama、LM Studio、30以上のAPI', '料金': '無料（BYOK）/月額$9.99から', '入手方法': '[無料インストール →](https://github.com/cline/cline)' },
-          { 'プラグイン': 'Bodega One Code', '最適な用途': 'オフライン/エアギャップ/コンプライアンス', 'ローカルバックエンド': 'Ollama、LM Studio、llama.cpp等10+', '料金': '無料（個人）/一括$39', '入手方法': '[無料で試す →](https://bodegaone.ai)' },
+          { 'プラグイン': 'Cline', '最適な用途': '大半のユーザー/エージェントタスク', 'ローカルバックエンド': 'Ollama、LM Studio、30以上のAPI', '料金': '無料（BYOK）', '入手方法': '[無料インストール →](https://github.com/cline/cline)' },
+          { 'プラグイン': 'Bodega One Code', '最適な用途': 'オフライン/エアギャップ/コンプライアンス', 'ローカルバックエンド': 'Ollama、LM Studio、llama.cpp等10+', '料金': '無料（オープンベータ）', '入手方法': '[無料で試す →](https://bodegaone.ai)' },
           { 'プラグイン': 'Continue（レガシー）', '最適な用途': '既存Continueユーザーのみ', 'ローカルバックエンド': 'Ollama、LM Studio、llama.cpp', '料金': '無料（メンテナンス終了）', '入手方法': '[Continue.dev →](https://continue.dev)' },
           { 'プラグイン': 'Tabby', '最適な用途': '最速のセルフホスト型補完', 'ローカルバックエンド': '独自推論サーバー（1〜3B）', '料金': '無料・オープンソース', '入手方法': '[無料でセルフホスト →](https://tabby.tabbyml.com)' },
           { 'プラグイン': 'Aider', '最適な用途': 'ターミナル+gitワークフロー', 'ローカルバックエンド': 'Ollama、LM Studio、OpenAI互換', '料金': '無料・オープンソース', '入手方法': '[無料インストール →](https://aider.chat)' },
-          { 'プラグイン': 'Cursor', '最適な用途': '洗練されたIDE、クラウド+ローカル併用', 'ローカルバックエンド': 'Ollama、LM Studio（Custom API）', '料金': '無料/$8〜$200/月', '入手方法': '[無料で開始 →](https://cursor.com)' },
+          { 'プラグイン': 'Grok Build（旧Cursor）', '最適な用途': '洗練されたIDE、クラウド+ローカル併用', 'ローカルバックエンド': 'Ollama、LM Studio（Custom API）', '料金': '無料/$8〜$200/月', '入手方法': '[無料で開始 →](https://cursor.com)' },
         ],
         note: 'まだローカルモデルが動いていないなら6製品すべてスキップ——先にハードウェアとバックエンド（OllamaまたはLM Studio）を選んでからこの表に戻ってきてください。上記の各リンクは現時点でアフィリエイト関係のない単なる製品リンクです——このページ上部の開示事項を参照。',
       },
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Clineから始める：次の2分でインストール完了',
         content: 'Clineはこのページのデフォルトの推奨プラグインです。理由と、今すぐインストールする方法を紹介します。',
         items: [
-          '**無料・オープンソース** — 自分のキーを持ち込むかローカルエンドポイントを指定、強制サブスクリプションなし（月額$9.99からのClinePassはオプションで、APIキー不要のマネージドルーティング用）。',
+          '**無料・オープンソース** — 自分のキーを持ち込むかローカルエンドポイントを指定、強制サブスクリプションなし（2026年12月16日にReplitがClineを買収しました。Clineアカウント、クレジット、ClinePassは2027年1月15日で終了しますが、オープンソースの拡張機能は自分のプロバイダーやローカルモデルで引き続き使えます（[Clineのお知らせ](https://docs.cline.bot/joining-replit)））。',
           '**VS CodeとJetBrainsファミリー全体で動作** — IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine、DataGrip。',
           '**Ollama・LM Studioにネイティブ接続** — 加えて30以上のOpenAI互換プロバイダーに対応、クラウド依存不要。',
           '**本当にエージェント的** — ファイルの読み書き、ターミナルコマンド実行、MCPツール利用が可能、単なるインラインオートコンプリートではない。',
@@ -1038,8 +1038,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**完全オフライン、エアギャップ、またはコンプライアンス要件下** → [Bodega One Code](https://bodegaone.ai) — クラウド要素が一切ないスタンドアロンIDE。',
           '**チーム向け最速オートコンプリート、セルフホスト** → [Tabby](https://tabby.tabbyml.com) — 独自推論サーバー、200ms未満の補完。',
           '**ターミナルファースト、git対応ワークフロー** → [Aider](https://aider.chat) — マルチファイル編集、自動コミット。',
-          '**時々ローカルも使える洗練された商用IDE** → [Cursor](https://cursor.com) — 設計上クラウドファースト、Custom API設定でOllama/LM Studio経由のローカルモデル。',
-          '**すでにContinueを使用中** → まだインストール・動作は可能（Ollama、BYO-LLM）だが、2026年6月のCursor買収以降メンテナンス終了——急ぐ必要はないが、都合の良いタイミングでClineへの移行を検討。',
+          '**時々ローカルも使える洗練された商用IDE** → [Grok Build（旧Cursor）](https://cursor.com) — 設計上クラウドファースト、Custom API設定でOllama/LM Studio経由のローカルモデル。',
+          '**すでにContinueを使用中** → まだインストール・動作は可能（Ollama、BYO-LLM）だが、2026年6月のGrok Build（旧Cursor）買収以降メンテナンス終了——急ぐ必要はないが、都合の良いタイミングでClineへの移行を検討。',
         ],
       },
       rankedList: {
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Clineは2026年のローカルLLM向け最良のIDEプラグインです。Ollamaをネイティブサポートし、VS CodeとJetBrainsの両方で動作し、クラウド依存なしでエージェント的ファイル編集とMCPツールを提供します——従来の1位だったContinueは2026年6月にCursorに買収され、現在は積極的な開発が行われていません。',
+            text: 'Clineは2026年のローカルLLM向け最良のIDEプラグインです。Ollamaをネイティブサポートし、VS CodeとJetBrainsの両方で動作し、クラウド依存なしでエージェント的ファイル編集とMCPツールを提供します——従来の1位だったContinueは2026年6月にGrok Build（旧Cursor）に買収され、現在は積極的な開発が行われていません。',
           },
           {
             type: 'plain-terms',
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — 総合ベスト（無料・オープンソース・活発にメンテナンス）',
-            content: 'Cline（旧Claude Dev）は2026年のローカルLLM向け最もメンテナンスの行き届いたエージェント的コーディングプラグインです——2026年6月にContinueがCursorに買収された後、首位の座を獲得しました。ファイルの読み書き、ターミナルコマンド実行、Webブラウジング（ブラウザツール経由）、MCPサーバーの利用が可能。Ollama + Qwen2.5-Coder 32Bとの組み合わせで、プロンプトから完全な機能実装が可能。制限：信頼性の高いマルチステップエージェントタスクには32Bモデルが必要（14Bモデルは単純なタスクに対応）。料金：無料（BYOK — Anthropic、OpenAI、または30以上のプロバイダーから自分のAPIキーを持ち込む）；ClinePassが月額$9.99（初月は$4.99）でAPIキー不要のマネージドルーティング；Teamsが月額$20/ユーザー（最初の10シートは無料）。VS CodeとJetBrainsファミリー全体：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine、DataGrip。対応バックエンド：Ollama、LM Studio、LiteLLMプロキシ、30以上のクラウドプロバイダー。VS Code・JetBrains等を合わせて500万インストール以上。',
+            content: 'Cline（旧Claude Dev）は2026年のローカルLLM向け最もメンテナンスの行き届いたエージェント的コーディングプラグインです——2026年6月にContinueがGrok Build（旧Cursor）に買収された後、首位の座を獲得しました。ファイルの読み書き、ターミナルコマンド実行、Webブラウジング（ブラウザツール経由）、MCPサーバーの利用が可能。Ollama + Qwen2.5-Coder 32Bとの組み合わせで、プロンプトから完全な機能実装が可能。制限：信頼性の高いマルチステップエージェントタスクには32Bモデルが必要（14Bモデルは単純なタスクに対応）。料金：無料（BYOK：自分のAPIキーまたはローカルモデル）。2026年12月16日にReplitがClineを買収しました。Clineアカウント、クレジット、ClinePassは2027年1月15日で終了しますが、オープンソースの拡張機能は自分のプロバイダーやローカルモデルで引き続き使えます（[Clineのお知らせ](https://docs.cline.bot/joining-replit)）。VS CodeとJetBrainsファミリー全体：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine、DataGrip。対応バックエンド：Ollama、LM Studio、LiteLLMプロキシ、30以上のクラウドプロバイダー。VS Code・JetBrains等を合わせて500万インストール以上。',
             affiliateLinks: [
               { label: 'Cline をVS Code Marketplaceでダウンロード（無料）', url: 'https://github.com/cline/cline' },
             ],
@@ -1066,15 +1066,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — 無料のローカルファーストIDE、コーディングエージェント内蔵',
-            content: 'Bodega One Codeは、既存のエディタに後付けされたアシスタントではなく、コーディングエージェントを中心に一から設計されたローカルファーストAI IDEです。Ollama、LM Studio、llama.cpp、LocalAI、KoboldCpp、GPT4All、MLXなどローカルモデル向けの10以上のバックエンドでBYOL（bring-your-own-LLM）に対応しており、希望すればクラウドプロバイダーへ直接接続することも可能です：バックエンドを指定すると、エージェントはその計画・編集・実行のループをすべてそのモデルに対して実行します——特定のプロバイダーへのロックインはありません。アプリケーション全体が自分のマシン上で動作し、送信ネットワーク接続をブロックする完全なオフライン・エアギャップモードを備えているため、テレメトリやモデル呼び出しがマシンの外に出ることはなく、CursorやGitHub Copilotのようなクラウド接続ツールがまったく使えないネットワーク隔離環境でも動作します。料金：現在のオープンベータ期間中は個人利用が無料で、当面は商用利用権も含まれます。有料の買い切りProティア（価格は未発表）は正式リリース時に予定されており、恒久的な商用利用権、無制限のワークスペース、2台目のマシンが加わりますが、まだ購入はできません。サブスクリプションはなく、ローカルモデル利用に使用量計測もありません。これにより、規制産業、政府・防衛関連の請負業者、そしてコードを第三者のサーバーへ送信することをセキュリティポリシーで禁じているチーム——そもそもローカル推論を求める層——に適しています。VS Codeに追加するプラグインであるClineと比較すると、Bodega One Codeはエージェントを中心に最初から設計されたスタンドアロンIDEです。すでにVS Codeを使っているチームにはClineの方が導入しやすく、ゼロから始めるチームや確実なオフライン動作が必要なチームには、Bodega One Codeがその目的に沿って作られた環境を提供します。',
+            content: 'Bodega One Codeは、既存のエディタに後付けされたアシスタントではなく、コーディングエージェントを中心に一から設計されたローカルファーストAI IDEです。Ollama、LM Studio、llama.cpp、LocalAI、KoboldCpp、GPT4All、MLXなどローカルモデル向けの10以上のバックエンドでBYOL（bring-your-own-LLM）に対応しており、希望すればクラウドプロバイダーへ直接接続することも可能です：バックエンドを指定すると、エージェントはその計画・編集・実行のループをすべてそのモデルに対して実行します——特定のプロバイダーへのロックインはありません。アプリケーション全体が自分のマシン上で動作し、送信ネットワーク接続をブロックする完全なオフライン・エアギャップモードを備えているため、テレメトリやモデル呼び出しがマシンの外に出ることはなく、Grok Build（旧Cursor）やGitHub Copilotのようなクラウド接続ツールがまったく使えないネットワーク隔離環境でも動作します。料金：現在のオープンベータ期間中は商用利用を含めて無料で、サブスクリプションはありません（[Bodega Oneの料金](https://www.bodegaone.ai/pricing)、2026年12月26日確認）。これにより、規制産業、政府・防衛関連の請負業者、そしてコードを第三者のサーバーへ送信することをセキュリティポリシーで禁じているチーム——そもそもローカル推論を求める層——に適しています。VS Codeに追加するプラグインであるClineと比較すると、Bodega One Codeはエージェントを中心に最初から設計されたスタンドアロンIDEです。すでにVS Codeを使っているチームにはClineの方が導入しやすく、ゼロから始めるチームや確実なオフライン動作が必要なチームには、Bodega One Codeがその目的に沿って作られた環境を提供します。',
             affiliateLinks: [
               { label: 'Bodega One Code（無料・公式サイト）', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — まだ動作するがメンテナンス終了[2026年6月にCursorが買収 — 最終バージョンv2.0.0-vscode]',
-            content: '2026年6月にCursorに買収される前、ContinueはローカルLLM向けの主要オープンソースAIコーディングアシスタントでした。Ollama、LM Studio、llama.cpp、すべてのOpenAI互換APIに接続。機能：インラインチャット（Cmd+L）、オートコンプリート（Tab）、MCPツール、コードベースインデックス化、カスタムスラッシュコマンド。VS Code拡張は200万以上のインストール実績。JetBrainsプラグインはIntelliJ IDEA、PyCharm、GoLand、WebStorm、Riderで動作——CLionとRustRoverは非対応。推奨ローカルモデル：Qwen2.5-Coder 14B（コーディング）、Llama 3.1 8B（チャット）。セットアップ：拡張機能をインストールし、プロバイダーをOllamaに設定、モデルを選択——2分で完了。注記（2026年6月）：ContinueはCursorに買収されました。2026年6月19日リリースのv2.0.0-vscodeが最終版で、GitHubリポジトリは読み取り専用、Continueがホストしていたクラウドデータは2026年7月15日以降削除されました。Ollama・BYO-LLMとの連携は引き続き完全にオフラインで機能しますが、オリジナルチームによる開発は終了しています。コミュニティフォークは活発です。',
+            title: 'Continue — まだ動作するがメンテナンス終了[2026年6月にGrok Build（旧Cursor）が買収 — 最終バージョンv2.0.0-vscode]',
+            content: '2026年6月にGrok Build（旧Cursor）に買収される前、ContinueはローカルLLM向けの主要オープンソースAIコーディングアシスタントでした。Ollama、LM Studio、llama.cpp、すべてのOpenAI互換APIに接続。機能：インラインチャット（Cmd+L）、オートコンプリート（Tab）、MCPツール、コードベースインデックス化、カスタムスラッシュコマンド。VS Code拡張は200万以上のインストール実績。JetBrainsプラグインはIntelliJ IDEA、PyCharm、GoLand、WebStorm、Riderで動作——CLionとRustRoverは非対応。推奨ローカルモデル：Qwen2.5-Coder 14B（コーディング）、Llama 3.1 8B（チャット）。セットアップ：拡張機能をインストールし、プロバイダーをOllamaに設定、モデルを選択——2分で完了。注記（2026年6月）：ContinueはGrok Buildに買収されました。2026年6月19日リリースのv2.0.0-vscodeが最終版で、GitHubリポジトリは読み取り専用、Continueがホストしていたクラウドデータは2026年7月15日以降削除されました。Ollama・BYO-LLMとの連携は引き続き完全にオフラインで機能しますが、オリジナルチームによる開発は終了しています。コミュニティフォークは活発です。',
             affiliateLinks: [
               { label: 'Continue をVS Code Marketplaceでダウンロード（無料）', url: 'https://continue.dev' },
             ],
@@ -1097,8 +1097,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — ローカルモデルサポート付き最良商用オプション',
-            content: 'CursorはAI機能内蔵のVS Codeフォークです。Cursorは「Custom API」設定でOllamaとLM Studio経由のローカルモデルをサポートします。ただしCursorの最も強力な機能（Webサーチ付きエージェントモード、フルコードベース認識）はクラウドモデルが必要です。ローカルモデル連携はチャットと単純な補完には機能しますが、Cursor自体はローカル推論時でもクラウド接続アプリのままであるため、プライバシー重視のワークフローではClineに劣ります。料金：利用量が限定された無料ティア（ローカルモデル利用込み）；2026年10月12日以降の有料プランは、Plus月額$8（Grokモデルのみ）、Premium月額$30（Plusの4倍の利用量。ClaudeとGPTとGeminiを前払いクレジットからAPI定価で追加）、Super月額$100（15倍）、Ultra月額$200（50倍）；Teamsは1席あたり月額$30、$100、または$200。月額$20のProプランはレガシープランで、新規顧客には閉じられています。注記：CursorはSupermaven（2024年）とContinue.dev（2026年6月）を買収。SpaceXは自社のIPO直後の2026年8月にCursorの600億ドル買収を完了しました——Cursorの年換算収益は、報道によれば2025年初頭の約1億ドルから2026年6月までに40億ドル超に急増したとされています。この統合により、CursorはAIコーディングツール市場で支配的な商用勢力となっていますが、オープンソースの代替手段の長期的な行方には疑問も残ります。',
+            title: 'Grok Build（旧Cursor） — ローカルモデルサポート付き最良商用オプション',
+            content: 'Grok Build（旧Cursor）はAI機能内蔵のVS Codeフォークです。Grok Buildは「Custom API」設定でOllamaとLM Studio経由のローカルモデルをサポートします。ただしGrok Buildの最も強力な機能（Webサーチ付きエージェントモード、フルコードベース認識）はクラウドモデルが必要です。ローカルモデル連携はチャットと単純な補完には機能しますが、Grok Build自体はローカル推論時でもクラウド接続アプリのままであるため、プライバシー重視のワークフローではClineに劣ります。料金：利用量が限定された無料ティア（ローカルモデル利用込み）；2026年10月12日以降の有料プランは、Plus月額$8（Grokモデルのみ）、Premium月額$30（Plusの4倍の利用量。ClaudeとGPTとGeminiを前払いクレジットからAPI定価で追加）、Super月額$100（15倍）、Ultra月額$200（50倍）；Teamsは1席あたり月額$30、$100、または$200。月額$20のProプランはレガシープランで、新規顧客には閉じられています。注記：Grok BuildはSupermaven（2024年）とContinue.dev（2026年6月）を買収。SpaceXは自社のIPO直後の2026年8月にGrok Buildの600億ドル買収を完了しました——Grok Buildの年換算収益は、報道によれば2025年初頭の約1億ドルから2026年6月までに40億ドル超に急増したとされています。この統合により、Grok BuildはAIコーディングツール市場で支配的な商用勢力となっていますが、オープンソースの代替手段の長期的な行方には疑問も残ります。',
             pros: [
               '洗練された馴染みのあるVS Codeフォーク——既存のVS Codeユーザーにとって学習コストがほぼゼロ',
               'Custom API設定でOllamaまたはLM Studio経由のローカルモデルが使える',
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '現在はSpaceX/xAI傘下——独立系オープンソースツールとは大きく異なるベンダープロファイル',
             ],
             affiliateLinks: [
-              { label: 'Cursorで無料スタート', url: 'https://cursor.com' },
+              { label: 'Grok Build（旧Cursor）で無料スタート', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Clineをインストールする準備はできましたか？ → [Clineを無料でインストール](https://github.com/cline/cline)。以下の手順でOllamaに接続します——現在の1位プラグインでローカルLLMコーディングを始める最速の方法：',
         numberedItems: [
           'Ollamaをインストール：`curl -fsSL https://ollama.com/install.sh | sh`',
-          'コーディングモデルをプル：`ollama pull qwen2.5-coder:14b`（エージェント的タスクには`qwen3-coder:32b`）',
+          'コーディングモデルをプル：`ollama pull qwen2.5-coder:14b`（エージェント的タスクには`qwen3-coder:30b`）',
           'VS Codeの拡張機能マーケットプレイスからClineをインストール',
           'Clineサイドバーを開き、設定の歯車アイコンをクリック',
           'APIプロバイダーを「Ollama」に設定、ベースURLを`http://localhost:11434`に、モデルIDをプルしたモデルに設定',
@@ -1150,11 +1150,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラグイン': 'Continue（レガシー）', '最良コーディングモデル（ローカル）': 'Qwen2.5-Coder 14B Q8', '最良チャットモデル（ローカル）': 'Llama 3.1 8B Q4', '最小VRAM': '16 GB' },
           { 'プラグイン': 'Tabby', '最良コーディングモデル（ローカル）': 'StarCoder2-7B（内蔵）', '最良チャットモデル（ローカル）': 'N/A（コードのみ）', '最小VRAM': '8 GB' },
           { 'プラグイン': 'Aider', '最良コーディングモデル（ローカル）': 'Qwen2.5-Coder 14B（エディター）', '最良チャットモデル（ローカル）': 'Qwen2.5-Coder 32B（アーキテクト）', '最小VRAM': '16–24 GB' },
-          { 'プラグイン': 'Cursor', '最良コーディングモデル（ローカル）': 'DeepSeek-Coder-V2（Ollama経由）', '最良チャットモデル（ローカル）': 'Qwen3 14B', '最小VRAM': '16 GB' },
+          { 'プラグイン': 'Grok Build（旧Cursor）', '最良コーディングモデル（ローカル）': 'DeepSeek-Coder-V2（Ollama経由）', '最良チャットモデル（ローカル）': 'Qwen3 14B', '最小VRAM': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-ja.webp',
         imageCaption: 'IDEプラグイン別ベストローカルモデル -- コーディングモデルと最小VRAM',
-        note: 'これらのモデル向けのハードウェアをお探しですか？8 GBのVRAMでTabbyの小型補完モデルをカバーできます。16 GBあれば大半の14Bコーディングモデル（Continue、Aiderのエディターモード、Cursorのローカルオプション）が動きます。24 GB以上は、Cline やAiderのアーキテクトモードで信頼性の高い32Bエージェントタスクを行うための現実的な最低ラインです。詳しい選定は[ローカルLLM向けベストGPU](/ja/local-llms/best-gpus-for-local-llms)、16 GB未満から始める場合は[ローカルLLM向け予算重視GPU](/ja/local-llms/best-budget-gpus-local-llm)を参照してください。',
+        note: 'これらのモデル向けのハードウェアをお探しですか？8 GBのVRAMでTabbyの小型補完モデルをカバーできます。16 GBあれば大半の14Bコーディングモデル（Continue、Aiderのエディターモード、Grok Build（旧Cursor）のローカルオプション）が動きます。24 GB以上は、Cline やAiderのアーキテクトモードで信頼性の高い32Bエージェントタスクを行うための現実的な最低ラインです。詳しい選定は[ローカルLLM向けベストGPU](/ja/local-llms/best-gpus-for-local-llms)、16 GB未満から始める場合は[ローカルLLM向け予算重視GPU](/ja/local-llms/best-budget-gpus-local-llm)を参照してください。',
       },
       lmStudioPlugins: {
         title: '最良のLM Studioプラグイン（IDEプラグインとは別物）',
@@ -1171,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ContinueはローカルでGitHub Copilotの完全な代替になれますか？',
-            a: '2026年6月時点でContinueはCursorに買収され、v2.0.0が最終リリースです（リポジトリは読み取り専用）。拡張機能はOllamaやBYO-LLMと引き続き動作しますが、オリジナルチームによる開発はありません。メンテナンスされているオープンソースの代替として推奨されるのはClineです——同じBYOKモデルを提供し、VS CodeとJetBrainsで動作し、エージェント的ファイル編集が加わっています。GitHub Copilot Proは月額$10（月額$15分のAIクレジット付き）、Clineは自分のAPIキーがあれば無料です。',
+            a: '2026年6月時点でContinueはGrok Build（旧Cursor）に買収され、v2.0.0が最終リリースです（リポジトリは読み取り専用）。拡張機能はOllamaやBYO-LLMと引き続き動作しますが、オリジナルチームによる開発はありません。メンテナンスされているオープンソースの代替として推奨されるのはClineです——同じBYOKモデルを提供し、VS CodeとJetBrainsで動作し、エージェント的ファイル編集が加わっています。GitHub Copilot Proは月額$10（月額$15分のAIクレジット付き）、Clineは自分のAPIキーがあれば無料です。',
           },
           {
             q: 'マルチファイルリファクタリングに最適なプラグインはどれですか？',
@@ -1183,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ClineはPyCharm、Rider、GoLand、WebStorm、CLion、RustRoverで動作しますか？',
-            a: 'はい——JetBrains MarketplaceからインストールできるClineのJetBrainsプラグインは、JetBrainsファミリー全体をサポートします：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine、DataGrip。VS Code版と同じOllamaまたはLM Studioのプロバイダー設定を行ってください。Continueのプラグイン（2026年6月のCursor買収以降メンテナンス終了）はより狭い範囲——IntelliJ IDEA、PyCharm、GoLand、WebStorm、Rider——のみをカバーし、CLionやRustRoverには対応していません。',
+            a: 'はい——JetBrains MarketplaceからインストールできるClineのJetBrainsプラグインは、JetBrainsファミリー全体をサポートします：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine、DataGrip。VS Code版と同じOllamaまたはLM Studioのプロバイダー設定を行ってください。Continueのプラグイン（2026年6月のGrok Build（旧Cursor）買収以降メンテナンス終了）はより狭い範囲——IntelliJ IDEA、PyCharm、GoLand、WebStorm、Rider——のみをカバーし、CLionやRustRoverには対応していません。',
           },
           {
             q: 'どのJetBrains IDEがローカルLLMプラグインをサポートしていますか？',
@@ -1191,11 +1191,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'これらのツールのうち、GDPR・HIPAA・エアギャップ環境で完全にオフライン動作するものはどれですか？',
-            a: 'Bodega One Codeはまさにこのために作られています：ローカルモデルによる完全オフライン動作に加え、送信ネットワーク接続をすべてブロックしテレメトリやモデル呼び出しがマシンの外に出ないエアギャップモードを備えます。Cline、Continue、Tabby、Aiderもクラウド API ではなくローカルバックエンド（Ollama、LM Studio、セルフホストのTabbyサーバー）を指定すれば完全にオフラインで動作し、その設定では一切「電話をかけて」きません。Cursorのローカルモデルサポート（Custom API設定経由）は依然としてクラウド接続アプリの内部で動作するため、ネットワーク隔離環境には適しません。',
+            a: 'Bodega One Codeはまさにこのために作られています：ローカルモデルによる完全オフライン動作に加え、送信ネットワーク接続をすべてブロックしテレメトリやモデル呼び出しがマシンの外に出ないエアギャップモードを備えます。Cline、Continue、Tabby、Aiderもクラウド API ではなくローカルバックエンド（Ollama、LM Studio、セルフホストのTabbyサーバー）を指定すれば完全にオフラインで動作し、その設定では一切「電話をかけて」きません。Grok Build（旧Cursor）のローカルモデルサポート（Custom API設定経由）は依然としてクラウド接続アプリの内部で動作するため、ネットワーク隔離環境には適しません。',
           },
           {
             q: 'Bodega One Codeとは何ですか？Clineとの違いは？',
-            a: 'Bodega One Codeは、コーディングエージェントを内蔵したスタンドアロン・ローカルファーストAI IDEで、現在のオープンベータ期間中は個人利用が無料です——VS CodeやJetBrainsに追加するプラグインであるClineとは異なり、Bodega One Codeは最初からエージェントを中心に設計されたフルIDEです。10以上のバックエンドでBYOL（bring-your-own-LLM）に対応しており、エアギャップ対応の完全オフラインで動作します。商用利用向けの有料買い切りProティアは予定されていますが、まだ購入はできません。クラウド接続エディタがまったく使用できない規制環境やネットワーク隔離環境に適しています。',
+            a: 'Bodega One Codeは、コーディングエージェントを内蔵したスタンドアロン・ローカルファーストAI IDEで、現在のオープンベータ期間中は商用利用を含めて無料です——VS CodeやJetBrainsに追加するプラグインであるClineとは異なり、Bodega One Codeは最初からエージェントを中心に設計されたフルIDEです。10以上のバックエンドでBYOL（bring-your-own-LLM）に対応しており、エアギャップ対応の完全オフラインで動作します。クラウド接続エディタがまったく使用できない規制環境やネットワーク隔離環境に適しています。',
           },
         ],
       },
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**完全オフライン/コンプライアンス向け最良** → [Bodega One Code](https://bodegaone.ai) — スタンドアロンIDE、クラウド要素なし。',
           '**オートコンプリート最良** → [Tabby](https://tabby.tabbyml.com) — セルフホスト、200ms未満。',
           '**ターミナルワークフロー最良** → [Aider](https://aider.chat) — git対応、マルチファイル。',
-          '**商用IDE最良** → [Cursor](https://cursor.com) — 無料ティアから始めて、Ollama/LM Studio経由でローカルモデルを追加。',
+          '**商用IDE最良** → [Grok Build（旧Cursor）](https://cursor.com) — 無料ティアから始めて、Ollama/LM Studio経由でローカルモデルを追加。',
         ],
       },
       relatedReading: {
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'ContinueはローカルでGitHub Copilotの完全な代替になれますか？',
-          acceptedAnswer: { '@type': 'Answer', text: '2026年6月時点でContinueはCursorに買収され、v2.0.0が最終リリースです。拡張機能はOllamaと引き続き動作しますが、Clineが現在推奨されるメンテナンス済みのオープンソース代替です——BYOKで無料、VS CodeとJetBrainsで動作し、エージェント的ファイル編集が加わっています。' },
+          acceptedAnswer: { '@type': 'Answer', text: '2026年6月時点でContinueはGrok Build（旧Cursor）に買収され、v2.0.0が最終リリースです。拡張機能はOllamaと引き続き動作しますが、Clineが現在推奨されるメンテナンス済みのオープンソース代替です——BYOKで無料、VS CodeとJetBrainsで動作し、エージェント的ファイル編集が加わっています。' },
         },
         {
           '@type': 'Question',
@@ -1239,12 +1239,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'これらのツールのうち、GDPR・HIPAA・エアギャップ環境で完全にオフライン動作するものはどれですか？',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Codeは専用のエアギャップモードを備え、まさにこのために作られています。Cline、Continue、Tabby、Aiderもローカルバックエンド（Ollama、LM Studio、セルフホストサーバー）を指定すれば完全にオフラインで動作します。Cursorはローカルモデル使用時でもクラウド接続アプリのままであるため、ネットワーク隔離環境には適しません。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Codeは専用のエアギャップモードを備え、まさにこのために作られています。Cline、Continue、Tabby、Aiderもローカルバックエンド（Ollama、LM Studio、セルフホストサーバー）を指定すれば完全にオフラインで動作します。Grok Build（旧Cursor）はローカルモデル使用時でもクラウド接続アプリのままであるため、ネットワーク隔離環境には適しません。' },
         },
         {
           '@type': 'Question',
           name: 'Bodega One Codeとは何ですか？Clineとの違いは？',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Codeは、コーディングエージェント内蔵、10以上のバックエンドでのBYOL（bring-your-own-LLM）対応、完全なオフライン・エアギャップ動作を備えたスタンドアロン・ローカルファーストAI IDEで、現在のオープンベータ期間中は個人利用が無料です。VS CodeやJetBrainsに追加するプラグインであるClineとは異なり、最初からエージェントを中心に設計された完全なIDEです。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Codeは、コーディングエージェント内蔵、10以上のバックエンドでのBYOL（bring-your-own-LLM）対応、完全なオフライン・エアギャップ動作を備えたスタンドアロン・ローカルファーストAI IDEで、現在のオープンベータ期間中は商用利用を含めて無料です。VS CodeやJetBrainsに追加するプラグインであるClineとは異なり、最初からエージェントを中心に設計された完全なIDEです。' },
         },
       ],
     },
@@ -1255,14 +1255,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: '総合最良 — 活発にメンテナンス、エージェント的、VS Code + JetBrainsファミリー全体、無料BYOK' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: '個人利用は無料のローカルファーストIDE最良 — コーディングエージェント内蔵、BYOL、完全オフライン・エアギャップ対応' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'まだ動作するが2026年6月のCursor買収以降メンテナンス終了' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: '無料のローカルファーストIDE最良 — コーディングエージェント内蔵、BYOL、完全オフライン・エアギャップ対応' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'まだ動作するが2026年6月のGrok Build（旧Cursor）買収以降メンテナンス終了' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: '自己ホスト型オートコンプリート最良 — 1〜3B FIMモデル、全エディター対応' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'ターミナルネイティブ最良 — git対応、マルチファイル、オープンソース' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: '商用最良 — 無料ティア+ローカルモデルサポート、月額8ドルから' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build（旧Cursor）', description: '商用最良 — 無料ティア+ローカルモデルサポート、月額8ドルから' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'ローカルLLM向けIDEプラグインおすすめ2026年版（VS Code・JetBrains・LM Studio）', description: 'VS Code、JetBrainsファミリー全体、LM StudioでのローカルLLM利用を対象に、Cline、Bodega One Code、Continue、Tabby、Aider、Cursorをランキング形式で比較。比較表、セットアップガイド、モデル推奨、ハードウェア指南付き。', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'ja' },
+    schema: { '@type': 'TechArticle', headline: 'ローカルLLM向けIDEプラグインおすすめ2026年版（VS Code・JetBrains・LM Studio）', description: 'VS Code、JetBrainsファミリー全体、LM StudioでのローカルLLM利用を対象に、Cline、Bodega One Code、Continue、Tabby、Aider、Grok Build（旧Cursor）をランキング形式で比較。比較表、セットアップガイド、モデル推奨、ハードウェア指南付き。', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'ja' },
   },
 
   zh: {
@@ -1279,17 +1279,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline（VS Code + JetBrains）是2026年本地LLM最佳免费IDE：原生连接Ollama和LM Studio（以及任何OpenAI兼容API），支持智能体文件编辑、终端命令和MCP工具，完全在本地硬件上运行。注意：此前排名第1的Continue.dev已于2026年6月被Cursor收购——v2.0.0-vscode是其最终版本，仓库现为只读状态。**',
+    leadAnswerBlock: '**Cline（VS Code + JetBrains）是2026年本地LLM最佳免费IDE：原生连接Ollama和LM Studio（以及任何OpenAI兼容API），支持智能体文件编辑、终端命令和MCP工具，完全在本地硬件上运行。注意：此前排名第1的Continue.dev已于2026年6月被Grok Build（原Cursor）收购——v2.0.0-vscode是其最终版本，仓库现为只读状态。**',
     quickAnswerTop: {
       question: '编程时使用本地AI模型最好的IDE插件是什么？',
-      answer: 'Cline（免费开源，BYOK）是2026年Ollama、LM Studio及本地LLM的最佳IDE插件——继Continue.dev于2026年6月被Cursor收购、仓库定格在v2.0.0-vscode之后。Cline支持VS Code和整个JetBrains系列（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover），具备智能体文件编辑和MCP工具能力。若需完全离线或满足合规要求，Bodega One Code是最强选择。仅需代码补全的话，Tabby是最轻量选择。Aider在终端环境中表现最佳。',
+      answer: 'Cline（免费开源，BYOK）是2026年Ollama、LM Studio及本地LLM的最佳IDE插件——继Continue.dev于2026年6月被Grok Build（原Cursor）收购、仓库定格在v2.0.0-vscode之后。Cline支持VS Code和整个JetBrains系列（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover），具备智能体文件编辑和MCP工具能力。若需完全离线或满足合规要求，Bodega One Code是最强选择。仅需代码补全的话，Tabby是最轻量选择。Aider在终端环境中表现最佳。',
       bullets: [
-        'Cline：综合最佳，持续维护中 — 读写文件、执行终端命令、使用MCP工具，VS Code + 整个JetBrains系列（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover），免费BYOK或ClinePass起价$9.99/月',
-        'Bodega One Code：个人使用免费的本地优先独立IDE（非插件）——内置编程智能体、支持BYOL、完整离线/物理隔离支持，商业版一次性$39（尚未开放购买）',
-        'Continue：仍可安装运行但已停止维护（2026年6月被Cursor收购，v2.0.0-vscode为最终版本，云端数据已于2026年7月15日后删除）——可与Ollama继续配合运行，但不再有后续开发',
+        'Cline：综合最佳，持续维护中 — 读写文件、执行终端命令、使用MCP工具，VS Code + 整个JetBrains系列（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover），免费（BYOK）；Cline 团队于2026年12月16日加入 Replit',
+        'Bodega One Code：免费的本地优先独立IDE（非插件）——内置编程智能体、支持BYOL、完整离线/物理隔离支持，开放测试期间含商业使用',
+        'Continue：仍可安装运行但已停止维护（2026年6月被Grok Build（原Cursor）收购，v2.0.0-vscode为最终版本，云端数据已于2026年7月15日后删除）——可与Ollama继续配合运行，但不再有后续开发',
         'Tabby：最佳自托管代码补全 — 自有推理服务器，1–3B模型，GitHub星标约3.3万',
         'Aider：最佳终端原生工具 — git感知，多文件编辑，GitHub星标4.4万以上',
-        'Cursor：最佳商业选择 — 免费层，套餐$8/月起（Plus，仅限Grok），Premium $30/月加入Claude和GPT，通过Ollama/LM Studio Custom API使用本地模型',
+        'Grok Build（原Cursor）：最佳商业选择 — 免费层，套餐$8/月起（Plus，仅限Grok），Premium $30/月加入Claude和GPT，通过Ollama/LM Studio Custom API使用本地模型',
       ],
       updatedDate: '2026-08-25',
     },
@@ -1297,13 +1297,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev于2026年6月被Cursor收购——v2.0.0-vscode为最终版本，仓库现为只读状态，云端数据已于2026年7月15日后删除；仍可在本地与Ollama配合运行，但已不再维护',
+          'Continue.dev于2026年6月被Grok Build（原Cursor）收购——v2.0.0-vscode为最终版本，仓库现为只读状态，云端数据已于2026年7月15日后删除；仍可在本地与Ollama配合运行，但已不再维护',
           'Cline目前是维护最完善的免费BYOK替代方案：VS Code + 整个JetBrains系列（PyCharm、Rider、CLion、GoLand、WebStorm、RustRover），智能体文件编辑，MCP工具，安装量超500万',
-          'Bodega One Code是一款个人使用免费的本地优先独立IDE，内置编程智能体并支持BYOL（自带LLM）——完整离线/物理隔离运行，无强制订阅',
+          'Bodega One Code是一款免费的本地优先独立IDE，内置编程智能体并支持BYOL（自带LLM）——完整离线/物理隔离运行，无强制订阅',
           'Tabby运行自有推理服务器（1–3B模型）——为团队提供延迟最低的代码补全，基于Apache 2.0自托管',
           'Aider是终端优先选项——git提交感知，多文件重写，GitHub星标4.4万以上',
-          'Cursor（免费 / Plus $8 / Premium $30 / Ultra $200每月）已收购Supermaven和Continue.dev；SpaceX已于2026年8月完成以600亿美元收购Cursor',
-          '所有工具均可针对本地后端（Ollama、LM Studio或自托管服务器）完全离线运行；只有Cursor即便使用本地模型也需要连接云端的应用程序',
+          'Grok Build（原Cursor）（免费 / Plus $8 / Premium $30 / Ultra $200每月）已收购Supermaven和Continue.dev；SpaceX已于2026年8月完成以600亿美元收购Grok Build',
+          '所有工具均可针对本地后端（Ollama、LM Studio或自托管服务器）完全离线运行；只有Grok Build（原Cursor）即便使用本地模型也需要连接云端的应用程序',
         ],
       },
       buyingTable: {
@@ -1311,12 +1311,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '这里的每款插件都能连接本地模型——区别在于你做的是哪类编程工作，以及你希望围绕它拥有多大的商业生态。',
         columns: ['插件', '最适合', '本地后端', '价格', '获取方式'],
         rows: [
-          { '插件': 'Cline', '最适合': '大多数用户/智能体任务', '本地后端': 'Ollama、LM Studio、30+ API', '价格': '免费（BYOK）/起价$9.99/月', '获取方式': '[免费安装 →](https://github.com/cline/cline)' },
-          { '插件': 'Bodega One Code', '最适合': '离线/物理隔离/合规', '本地后端': 'Ollama、LM Studio、llama.cpp等10+', '价格': '免费（个人）/一次性$39', '获取方式': '[免费试用 →](https://bodegaone.ai)' },
+          { '插件': 'Cline', '最适合': '大多数用户/智能体任务', '本地后端': 'Ollama、LM Studio、30+ API', '价格': '免费（BYOK）', '获取方式': '[免费安装 →](https://github.com/cline/cline)' },
+          { '插件': 'Bodega One Code', '最适合': '离线/物理隔离/合规', '本地后端': 'Ollama、LM Studio、llama.cpp等10+', '价格': '免费（开放测试）', '获取方式': '[免费试用 →](https://bodegaone.ai)' },
           { '插件': 'Continue（旧版）', '最适合': '仅限现有Continue用户', '本地后端': 'Ollama、LM Studio、llama.cpp', '价格': '免费（已停止维护）', '获取方式': '[Continue.dev →](https://continue.dev)' },
           { '插件': 'Tabby', '最适合': '最快的自托管代码补全', '本地后端': '自有推理服务器（1–3B）', '价格': '免费、开源', '获取方式': '[免费自托管 →](https://tabby.tabbyml.com)' },
           { '插件': 'Aider', '最适合': '终端+git工作流', '本地后端': 'Ollama、LM Studio、OpenAI兼容', '价格': '免费、开源', '获取方式': '[免费安装 →](https://aider.chat)' },
-          { '插件': 'Cursor', '最适合': '精致IDE，云端+本地混合', '本地后端': 'Ollama、LM Studio（Custom API）', '价格': '免费/$8–$200/月', '获取方式': '[免费开始 →](https://cursor.com)' },
+          { '插件': 'Grok Build（原Cursor）', '最适合': '精致IDE，云端+本地混合', '本地后端': 'Ollama、LM Studio（Custom API）', '价格': '免费/$8–$200/月', '获取方式': '[免费开始 →](https://cursor.com)' },
         ],
         note: '如果你还没有运行任何本地模型，可以先跳过这六款——先选定硬件和后端（Ollama或LM Studio），再回到这张表。上面每个链接都是普通产品链接，目前没有联盟合作关系——详见本页顶部的披露说明。',
       },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '从Cline开始：接下来2分钟内完成安装',
         content: 'Cline是本页的默认推荐。以下是原因，以及现在就安装它的方法。',
         items: [
-          '**免费开源** — 自带密钥或指向本地端点，无强制订阅（起价$9.99/月的ClinePass是可选项，用于无需自有API密钥的托管路由）。',
+          '**免费开源** — 自带密钥或指向本地端点，无强制订阅（Replit 于2026年12月16日收购了 Cline；Cline 账户、额度和 ClinePass 将于2027年1月15日停止，开源扩展仍可配合你自己的服务商或本地模型使用（[Cline 公告](https://docs.cline.bot/joining-replit)））。',
           '**支持VS Code和整个JetBrains系列** — IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine和DataGrip。',
           '**原生连接Ollama和LM Studio** — 另支持30多家OpenAI兼容提供商，无需依赖云端。',
           '**真正的智能体能力** — 读写文件、执行终端命令、使用MCP工具，而不仅仅是内联代码补全。',
@@ -1343,8 +1343,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**完全离线、物理隔离或有合规要求** → [Bodega One Code](https://bodegaone.ai) — 完全没有云端组件的独立IDE。',
           '**团队最快的自托管代码补全** → [Tabby](https://tabby.tabbyml.com) — 自有推理服务器，200毫秒以内的补全。',
           '**终端优先、git感知的工作流** → [Aider](https://aider.chat) — 多文件编辑，自动提交。',
-          '**想要精致的商业IDE，偶尔使用本地选项** → [Cursor](https://cursor.com) — 设计上以云端为先，在其Custom API设置中可通过Ollama/LM Studio使用本地模型。',
-          '**已经在使用Continue** → 仍可安装运行（Ollama、自带LLM），但自2026年6月被Cursor收购后已停止维护——不必着急，方便时再规划迁移到Cline。',
+          '**想要精致的商业IDE，偶尔使用本地选项** → [Grok Build（原Cursor）](https://cursor.com) — 设计上以云端为先，在其Custom API设置中可通过Ollama/LM Studio使用本地模型。',
+          '**已经在使用Continue** → 仍可安装运行（Ollama、自带LLM），但自2026年6月被Grok Build（原Cursor）收购后已停止维护——不必着急，方便时再规划迁移到Cline。',
         ],
       },
       rankedList: {
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline是2026年本地LLM最佳IDE插件，因为它原生支持Ollama，在VS Code和JetBrains中都能运行，并在无需云依赖的情况下提供智能体文件编辑和MCP工具——此前排名第1的Continue已于2026年6月被Cursor收购，不再积极开发。',
+            text: 'Cline是2026年本地LLM最佳IDE插件，因为它原生支持Ollama，在VS Code和JetBrains中都能运行，并在无需云依赖的情况下提供智能体文件编辑和MCP工具——此前排名第1的Continue已于2026年6月被Grok Build（原Cursor）收购，不再积极开发。',
           },
           {
             type: 'plain-terms',
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — 综合最佳（免费、开源、持续维护）',
-            content: 'Cline（原名Claude Dev）是2026年本地LLM中维护最完善的智能体编程插件——在2026年6月Continue被Cursor收购后登顶第一。它可以读写文件、运行终端命令、浏览网页（通过浏览器工具）、使用MCP服务器。配合Ollama + Qwen2.5-Coder 32B，Cline能从一个提示词实现完整功能。限制：可靠的多步骤智能体任务需要32B模型（14B模型可处理简单任务）。定价：免费（BYOK——自带来自Anthropic、OpenAI或30多家提供商的API密钥）；ClinePass每月$9.99（首月优惠价$4.99），提供无需API密钥的托管路由；Teams每用户每月$20（前10个席位免费）。支持VS Code和整个JetBrains系列：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine和DataGrip。兼容后端：Ollama、LM Studio、LiteLLM代理及30多家云服务商。在VS Code、JetBrains及其他编辑器上安装量合计超500万。',
+            content: 'Cline（原名Claude Dev）是2026年本地LLM中维护最完善的智能体编程插件——在2026年6月Continue被Grok Build（原Cursor）收购后登顶第一。它可以读写文件、运行终端命令、浏览网页（通过浏览器工具）、使用MCP服务器。配合Ollama + Qwen2.5-Coder 32B，Cline能从一个提示词实现完整功能。限制：可靠的多步骤智能体任务需要32B模型（14B模型可处理简单任务）。定价：免费（BYOK：自带 API 密钥或使用本地模型）。Replit 于2026年12月16日收购了 Cline；Cline 账户、额度和 ClinePass 将于2027年1月15日停止，开源扩展仍可配合你自己的服务商或本地模型使用（[Cline 公告](https://docs.cline.bot/joining-replit)）。支持VS Code和整个JetBrains系列：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine和DataGrip。兼容后端：Ollama、LM Studio、LiteLLM代理及30多家云服务商。在VS Code、JetBrains及其他编辑器上安装量合计超500万。',
             affiliateLinks: [
               { label: '在VS Code Marketplace下载Cline（免费）', url: 'https://github.com/cline/cline' },
             ],
@@ -1371,15 +1371,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — 最佳免费本地优先IDE，内置编程智能体',
-            content: 'Bodega One Code是一款本地优先AI IDE，从一开始就围绕编程智能体构建，而不是后期加装到现有编辑器上的助手。它在10多种后端上支持BYOL（自带LLM），包括面向本地模型的Ollama、LM Studio、llama.cpp、LocalAI、KoboldCpp、GPT4All和MLX，如需要也可直接连接云服务商：指向任意后端后，智能体的规划、编辑和执行整个流程都针对该模型运行，不绑定单一供应商。整个应用在本机运行，具备完整的离线和物理隔离（air-gap）模式，会阻止一切对外网络连接，因此没有遥测数据或模型调用会离开这台机器——所以可在Cursor、GitHub Copilot等云端连接工具完全无法使用的网络隔离环境中运行。定价：当前开放测试期间个人使用免费，暂时包含商业使用权；正式发布时计划推出一次性付费的Pro层级（价格尚未公布），届时将提供永久商业使用权、无限工作区和第二台设备授权，但目前尚未开放购买。没有订阅，本地模型使用也没有用量计量。这使它非常适合受监管行业、政府与国防承包商，以及安全策略禁止将代码发送到第三方服务器的团队——而这正是本地推理的目标用户群体。与作为VS Code插件的Cline相比，Bodega One Code是一款从一开始就围绕智能体设计的独立IDE；已经在使用VS Code的团队会觉得Cline更易于加装，而从零开始或需要保证离线运行的团队，则可以从Bodega One Code获得专为此目的打造的环境。',
+            content: 'Bodega One Code是一款本地优先AI IDE，从一开始就围绕编程智能体构建，而不是后期加装到现有编辑器上的助手。它在10多种后端上支持BYOL（自带LLM），包括面向本地模型的Ollama、LM Studio、llama.cpp、LocalAI、KoboldCpp、GPT4All和MLX，如需要也可直接连接云服务商：指向任意后端后，智能体的规划、编辑和执行整个流程都针对该模型运行，不绑定单一供应商。整个应用在本机运行，具备完整的离线和物理隔离（air-gap）模式，会阻止一切对外网络连接，因此没有遥测数据或模型调用会离开这台机器——所以可在Grok Build（原Cursor）、GitHub Copilot等云端连接工具完全无法使用的网络隔离环境中运行。定价：当前开放测试期间免费（含商业使用），无订阅（[Bodega One 定价](https://www.bodegaone.ai/pricing)，2026年12月26日核实）。这使它非常适合受监管行业、政府与国防承包商，以及安全策略禁止将代码发送到第三方服务器的团队——而这正是本地推理的目标用户群体。与作为VS Code插件的Cline相比，Bodega One Code是一款从一开始就围绕智能体设计的独立IDE；已经在使用VS Code的团队会觉得Cline更易于加装，而从零开始或需要保证离线运行的团队，则可以从Bodega One Code获得专为此目的打造的环境。',
             affiliateLinks: [
               { label: '前往Bodega One Code（免费，官方网站）', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — 仍可使用但已停止维护 [已于2026年6月被Cursor收购 — 最终版本v2.0.0-vscode]',
-            content: '在2026年6月被Cursor收购之前，Continue是本地LLM领先的开源AI编程助手。连接Ollama、LM Studio、llama.cpp和所有OpenAI兼容API。功能：内联对话（Cmd+L）、代码补全（Tab）、MCP工具、代码库索引、自定义斜杠命令。VS Code扩展已有200万以上安装量。JetBrains插件支持IntelliJ IDEA、PyCharm、GoLand、WebStorm和Rider——不包括CLion和RustRover。推荐本地模型：Qwen2.5-Coder 14B（编程）、Llama 3.1 8B（对话）。设置：安装扩展，将提供商设为Ollama，选择模型——2分钟内完成。注意（2026年6月）：Continue已被Cursor收购。2026年6月19日发布的v2.0.0-vscode为最终版本，GitHub仓库现为只读状态，Continue托管的云端数据已于2026年7月15日后删除。插件仍可与Ollama及自带模型完全离线正常运行，但原团队已停止开发。社区分支仍然活跃。',
+            title: 'Continue — 仍可使用但已停止维护 [已于2026年6月被Grok Build（原Cursor）收购 — 最终版本v2.0.0-vscode]',
+            content: '在2026年6月被Grok Build（原Cursor）收购之前，Continue是本地LLM领先的开源AI编程助手。连接Ollama、LM Studio、llama.cpp和所有OpenAI兼容API。功能：内联对话（Cmd+L）、代码补全（Tab）、MCP工具、代码库索引、自定义斜杠命令。VS Code扩展已有200万以上安装量。JetBrains插件支持IntelliJ IDEA、PyCharm、GoLand、WebStorm和Rider——不包括CLion和RustRover。推荐本地模型：Qwen2.5-Coder 14B（编程）、Llama 3.1 8B（对话）。设置：安装扩展，将提供商设为Ollama，选择模型——2分钟内完成。注意（2026年6月）：Continue已被Grok Build收购。2026年6月19日发布的v2.0.0-vscode为最终版本，GitHub仓库现为只读状态，Continue托管的云端数据已于2026年7月15日后删除。插件仍可与Ollama及自带模型完全离线正常运行，但原团队已停止开发。社区分支仍然活跃。',
             affiliateLinks: [
               { label: '在VS Code Marketplace下载Continue（免费）', url: 'https://continue.dev' },
             ],
@@ -1402,8 +1402,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — 支持本地模型的最佳商业选择',
-            content: 'Cursor是内置AI功能的VS Code分支。Cursor在"Custom API"设置中通过Ollama和LM Studio支持本地模型。但Cursor最强大的功能（带网络搜索的Agent模式、完整代码库感知）仍需要云端模型。本地模型集成对聊天和简单补全可用，但在注重隐私的工作流中不如Cline，因为即便推理在本地运行，Cursor本身仍是一款连接云端的应用。定价：用量有限的免费层（包含本地模型使用）；自2026年10月12日起，付费套餐为Plus $8/月（仅限Grok模型）、Premium $30/月（Plus的4倍用量，从预付额度中按API标价加入Claude、GPT和Gemini）、Super $100/月（15倍）和Ultra $200/月（50倍）；Teams每席位每月$30、$100或$200。每月$20的Pro套餐为遗留套餐，不再向新用户开放。注：Cursor收购了Supermaven（2024年）和Continue.dev（2026年6月）。SpaceX在自身IPO几天后，于2026年8月完成了对Cursor的600亿美元收购——据报道，Cursor的年化收入从2025年初的约1亿美元增长到2026年6月时的超过40亿美元。这一整合让Cursor成为AI编程工具领域的主导商业力量——但也让开源替代方案的长期走向存在疑问。',
+            title: 'Grok Build（原Cursor） — 支持本地模型的最佳商业选择',
+            content: 'Grok Build（原Cursor）是内置AI功能的VS Code分支。Grok Build在"Custom API"设置中通过Ollama和LM Studio支持本地模型。但Grok Build最强大的功能（带网络搜索的Agent模式、完整代码库感知）仍需要云端模型。本地模型集成对聊天和简单补全可用，但在注重隐私的工作流中不如Cline，因为即便推理在本地运行，Grok Build本身仍是一款连接云端的应用。定价：用量有限的免费层（包含本地模型使用）；自2026年10月12日起，付费套餐为Plus $8/月（仅限Grok模型）、Premium $30/月（Plus的4倍用量，从预付额度中按API标价加入Claude、GPT和Gemini）、Super $100/月（15倍）和Ultra $200/月（50倍）；Teams每席位每月$30、$100或$200。每月$20的Pro套餐为遗留套餐，不再向新用户开放。注：Grok Build收购了Supermaven（2024年）和Continue.dev（2026年6月）。SpaceX在自身IPO几天后，于2026年8月完成了对Grok Build的600亿美元收购——据报道，Grok Build的年化收入从2025年初的约1亿美元增长到2026年6月时的超过40亿美元。这一整合让Grok Build成为AI编程工具领域的主导商业力量——但也让开源替代方案的长期走向存在疑问。',
             pros: [
               '精致、熟悉的VS Code分支——对现有VS Code用户几乎零学习成本',
               '可通过Custom API设置使用Ollama或LM Studio的本地模型',
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '现归SpaceX/xAI所有——供应商属性与独立开源工具有本质区别',
             ],
             affiliateLinks: [
-              { label: '从Cursor免费开始', url: 'https://cursor.com' },
+              { label: '从Grok Build（原Cursor）免费开始', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -1426,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '准备好安装Cline了吗？ → [免费安装Cline](https://github.com/cline/cline)。按以下步骤将其连接到Ollama——用当前排名第1的插件开始本地LLM编程的最快方式：',
         numberedItems: [
           '安装Ollama：`curl -fsSL https://ollama.com/install.sh | sh`',
-          '拉取一个编程模型：`ollama pull qwen2.5-coder:14b`（智能体任务推荐`qwen3-coder:32b`）',
+          '拉取一个编程模型：`ollama pull qwen2.5-coder:14b`（智能体任务推荐`qwen3-coder:30b`）',
           '在VS Code的扩展市场中安装Cline',
           '打开Cline侧边栏，点击设置齿轮图标',
           '将API提供商设为"Ollama"，基础URL设为`http://localhost:11434`，模型ID设为已拉取的模型',
@@ -1455,11 +1455,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '插件': 'Continue（旧版）', '最佳编程模型（本地）': 'Qwen2.5-Coder 14B Q8', '最佳对话模型（本地）': 'Llama 3.1 8B Q4', '最低显存': '16 GB' },
           { '插件': 'Tabby', '最佳编程模型（本地）': 'StarCoder2-7B（内置）', '最佳对话模型（本地）': 'N/A（仅代码）', '最低显存': '8 GB' },
           { '插件': 'Aider', '最佳编程模型（本地）': 'Qwen2.5-Coder 14B（编辑模式）', '最佳对话模型（本地）': 'Qwen2.5-Coder 32B（架构模式）', '最低显存': '16–24 GB' },
-          { '插件': 'Cursor', '最佳编程模型（本地）': 'DeepSeek-Coder-V2（通过Ollama）', '最佳对话模型（本地）': 'Qwen3 14B', '最低显存': '16 GB' },
+          { '插件': 'Grok Build（原Cursor）', '最佳编程模型（本地）': 'DeepSeek-Coder-V2（通过Ollama）', '最佳对话模型（本地）': 'Qwen3 14B', '最低显存': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-zh.webp',
         imageCaption: '各IDE插件的最佳本地模型 -- 编程模型与最低显存要求',
-        note: '需要为这些模型准备硬件吗？8 GB显存足以支撑Tabby的小型补全模型；16 GB可运行大多数14B编程模型（Continue、Aider编辑模式、Cursor的本地选项）；24 GB以上是配合Cline或Aider架构模式可靠完成32B智能体任务的现实最低门槛。完整推荐请见[本地LLM最佳GPU](/zh/local-llms/best-gpus-for-local-llms)，若预算低于16 GB显存则参考[本地LLM高性价比GPU推荐](/zh/local-llms/best-budget-gpus-local-llm)。',
+        note: '需要为这些模型准备硬件吗？8 GB显存足以支撑Tabby的小型补全模型；16 GB可运行大多数14B编程模型（Continue、Aider编辑模式、Grok Build（原Cursor）的本地选项）；24 GB以上是配合Cline或Aider架构模式可靠完成32B智能体任务的现实最低门槛。完整推荐请见[本地LLM最佳GPU](/zh/local-llms/best-gpus-for-local-llms)，若预算低于16 GB显存则参考[本地LLM高性价比GPU推荐](/zh/local-llms/best-budget-gpus-local-llm)。',
       },
       lmStudioPlugins: {
         title: '最佳LM Studio插件（与IDE插件不是同一回事）',
@@ -1476,7 +1476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Continue能完全替代GitHub Copilot用于本地使用吗？',
-            a: '截至2026年6月，Continue已被Cursor收购，v2.0.0为最终版本（仓库现为只读状态）。扩展仍可与Ollama和自带模型正常运行，但不再获得原团队的后续开发。推荐的维护中开源替代方案是Cline——提供同样的BYOK模式，支持VS Code和JetBrains，并新增了智能体文件编辑能力。GitHub Copilot Pro每月$10（含每月$15的AI积分）；Cline在使用自己的API密钥时免费。',
+            a: '截至2026年6月，Continue已被Grok Build（原Cursor）收购，v2.0.0为最终版本（仓库现为只读状态）。扩展仍可与Ollama和自带模型正常运行，但不再获得原团队的后续开发。推荐的维护中开源替代方案是Cline——提供同样的BYOK模式，支持VS Code和JetBrains，并新增了智能体文件编辑能力。GitHub Copilot Pro每月$10（含每月$15的AI积分）；Cline在使用自己的API密钥时免费。',
           },
           {
             q: '哪个插件最适合多文件重构？',
@@ -1496,15 +1496,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Cline能在PyCharm、Rider、GoLand、WebStorm、CLion和RustRover中使用吗？',
-            a: '可以——通过JetBrains Marketplace安装的Cline JetBrains插件支持整个JetBrains系列：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine和DataGrip。配置与VS Code版本相同的Ollama或LM Studio提供商设置即可。Continue的JetBrains插件（自2026年6月被Cursor收购后已停止维护）覆盖范围更窄——仅限IntelliJ IDEA、PyCharm、GoLand、WebStorm和Rider——不包括CLion或RustRover。',
+            a: '可以——通过JetBrains Marketplace安装的Cline JetBrains插件支持整个JetBrains系列：IntelliJ IDEA、PyCharm、WebStorm、PhpStorm、GoLand、Rider、CLion、RustRover、RubyMine和DataGrip。配置与VS Code版本相同的Ollama或LM Studio提供商设置即可。Continue的JetBrains插件（自2026年6月被Grok Build（原Cursor）收购后已停止维护）覆盖范围更窄——仅限IntelliJ IDEA、PyCharm、GoLand、WebStorm和Rider——不包括CLion或RustRover。',
           },
           {
             q: '这些工具中哪些能在GDPR、HIPAA或物理隔离环境中完全离线运行？',
-            a: 'Bodega One Code正是为此而设计：使用本地模型完全离线运行，还配备会阻止一切对外网络连接的物理隔离模式，确保没有遥测数据或模型调用离开这台机器。Cline、Continue、Tabby和Aider只要指向本地后端（Ollama、LM Studio或自托管的Tabby服务器）而非云端API，同样能完全离线运行——在此配置下它们都不会"回传"数据。Cursor的本地模型支持（通过其Custom API设置）仍在一款连接云端的应用程序内运行，因此不适合网络隔离环境。',
+            a: 'Bodega One Code正是为此而设计：使用本地模型完全离线运行，还配备会阻止一切对外网络连接的物理隔离模式，确保没有遥测数据或模型调用离开这台机器。Cline、Continue、Tabby和Aider只要指向本地后端（Ollama、LM Studio或自托管的Tabby服务器）而非云端API，同样能完全离线运行——在此配置下它们都不会"回传"数据。Grok Build（原Cursor）的本地模型支持（通过其Custom API设置）仍在一款连接云端的应用程序内运行，因此不适合网络隔离环境。',
           },
           {
             q: 'Bodega One Code是什么？它与Cline有何不同？',
-            a: 'Bodega One Code是一款独立的本地优先AI IDE，内置编程智能体，在当前开放测试期间个人使用免费——与作为VS Code或JetBrains插件的Cline不同，Bodega One Code是一款从一开始就围绕智能体设计的完整IDE。它在10多种后端上支持BYOL（自带LLM），完全离线运行并支持物理隔离（air-gap）。面向商业用途的一次性付费Pro层级已在计划中，但尚未开放购买。它非常适合云端连接编辑器完全无法使用的受监管或网络隔离环境。',
+            a: 'Bodega One Code是一款独立的本地优先AI IDE，内置编程智能体，在当前开放测试期间免费（含商业使用）——与作为VS Code或JetBrains插件的Cline不同，Bodega One Code是一款从一开始就围绕智能体设计的完整IDE。它在10多种后端上支持BYOL（自带LLM），完全离线运行并支持物理隔离（air-gap）。它非常适合云端连接编辑器完全无法使用的受监管或网络隔离环境。',
           },
         ],
       },
@@ -1516,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**完全离线/合规最佳** → [Bodega One Code](https://bodegaone.ai) — 独立IDE，无云端组件。',
           '**代码补全最佳** → [Tabby](https://tabby.tabbyml.com) — 自托管，200毫秒以内。',
           '**终端工作流最佳** → [Aider](https://aider.chat) — git感知，多文件。',
-          '**商业IDE最佳** → [Cursor](https://cursor.com) — 从免费层开始，再通过Ollama/LM Studio添加本地模型。',
+          '**商业IDE最佳** → [Grok Build（原Cursor）](https://cursor.com) — 从免费层开始，再通过Ollama/LM Studio添加本地模型。',
         ],
       },
       relatedReading: {
@@ -1538,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Continue能完全替代GitHub Copilot用于本地使用吗？',
-          acceptedAnswer: { '@type': 'Answer', text: '截至2026年6月，Continue已被Cursor收购，v2.0.0为最终版本。扩展仍可与Ollama正常运行，但Cline目前是推荐的维护中开源替代方案——BYOK免费使用，支持VS Code和JetBrains，并新增了智能体文件编辑能力。' },
+          acceptedAnswer: { '@type': 'Answer', text: '截至2026年6月，Continue已被Grok Build（原Cursor）收购，v2.0.0为最终版本。扩展仍可与Ollama正常运行，但Cline目前是推荐的维护中开源替代方案——BYOK免费使用，支持VS Code和JetBrains，并新增了智能体文件编辑能力。' },
         },
         {
           '@type': 'Question',
@@ -1553,12 +1553,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '这些工具中哪些能在GDPR、HIPAA或物理隔离环境中完全离线运行？',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code配备专用的物理隔离模式，正是为此而设计。Cline、Continue、Tabby和Aider在指向本地后端（Ollama、LM Studio或自托管服务器）时同样能完全离线运行。即便使用本地模型，Cursor仍是一款连接云端的应用程序，因此不适合网络隔离环境。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code配备专用的物理隔离模式，正是为此而设计。Cline、Continue、Tabby和Aider在指向本地后端（Ollama、LM Studio或自托管服务器）时同样能完全离线运行。即便使用本地模型，Grok Build（原Cursor）仍是一款连接云端的应用程序，因此不适合网络隔离环境。' },
         },
         {
           '@type': 'Question',
           name: 'Bodega One Code是什么？它与Cline有何不同？',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code是一款独立的本地优先AI IDE，内置编程智能体，在当前开放测试期间个人使用免费，在10多种后端上支持BYOL（自带LLM），并完全支持离线/物理隔离运行。与作为VS Code或JetBrains插件的Cline不同，Bodega One Code是一款从一开始就围绕智能体设计的完整IDE。' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bodega One Code是一款独立的本地优先AI IDE，内置编程智能体，在当前开放测试期间免费（含商业使用），在10多种后端上支持BYOL（自带LLM），并完全支持离线/物理隔离运行。与作为VS Code或JetBrains插件的Cline不同，Bodega One Code是一款从一开始就围绕智能体设计的完整IDE。' },
         },
       ],
     },
@@ -1569,14 +1569,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: '综合最佳 — 持续维护，智能体能力，VS Code + 整个JetBrains系列，免费BYOK' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: '个人使用免费的最佳本地优先IDE — 内置编程智能体，支持BYOL，完整离线/物理隔离支持' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: '仍可使用但自2026年6月被Cursor收购后已停止维护' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: '最佳免费本地优先IDE — 内置编程智能体，支持BYOL，完整离线/物理隔离支持' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: '仍可使用但自2026年6月被Grok Build（原Cursor）收购后已停止维护' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: '最佳自托管补全 — FIM模型1–3B，全编辑器支持' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: '终端原生最佳 — git感知，多文件，开源' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: '商业最佳 — 免费层+本地模型支持，套餐8美元/月起' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build（原Cursor）', description: '商业最佳 — 免费层+本地模型支持，套餐8美元/月起' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: '2026年本地LLM最佳IDE插件推荐（VS Code、JetBrains与LM Studio）', description: '针对VS Code、整个JetBrains系列与LM Studio中的本地LLM使用场景，对Cline、Bodega One Code、Continue、Tabby、Aider和Cursor进行排名对比，包含比较表、安装指南、模型推荐与硬件建议。', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'zh' },
+    schema: { '@type': 'TechArticle', headline: '2026年本地LLM最佳IDE插件推荐（VS Code、JetBrains与LM Studio）', description: '针对VS Code、整个JetBrains系列与LM Studio中的本地LLM使用场景，对Cline、Bodega One Code、Continue、Tabby、Aider和Grok Build（原Cursor）进行排名对比，包含比较表、安装指南、模型推荐与硬件建议。', datePublished: '2026-05-26', dateModified: '2026-08-25', url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-llm-ide-plugins-2026', inLanguage: 'zh' },
   },
 
   es: {
@@ -1593,17 +1593,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline (VS Code + JetBrains) es el mejor IDE gratuito para LLMs locales en 2026: conexión nativa a Ollama y LM Studio (además de cualquier API compatible con OpenAI), edición agéntica de archivos, comandos de terminal y herramientas MCP, ejecutándose completamente en tu hardware. Nota: Continue.dev (antes clasificado en el puesto #1) fue adquirido por Cursor en junio de 2026 — v2.0.0-vscode es su última publicación y el repositorio ahora es de solo lectura.**',
+    leadAnswerBlock: '**Cline (VS Code + JetBrains) es el mejor IDE gratuito para LLMs locales en 2026: conexión nativa a Ollama y LM Studio (además de cualquier API compatible con OpenAI), edición agéntica de archivos, comandos de terminal y herramientas MCP, ejecutándose completamente en tu hardware. Nota: Continue.dev (antes clasificado en el puesto #1) fue adquirido por Grok Build (antes Cursor) en junio de 2026 — v2.0.0-vscode es su última publicación y el repositorio ahora es de solo lectura.**',
     quickAnswerTop: {
       question: '¿Cuál es el mejor plugin IDE para ejecutar modelos de IA locales mientras programas?',
-      answer: 'Cline (gratuito, open-source con BYOK) es el mejor plugin IDE para Ollama, LM Studio y LLMs locales en 2026 — desde que Continue.dev fue adquirido por Cursor en junio de 2026 y su repositorio quedó congelado en v2.0.0-vscode. Cline funciona en VS Code y en toda la familia JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), y soporta edición agéntica de archivos y herramientas MCP. Para uso totalmente offline o bajo mandato de cumplimiento normativo, Bodega One Code es la opción más sólida. Para autocompletado únicamente, Tabby es la opción más ligera. Aider funciona mejor en la terminal.',
+      answer: 'Cline (gratuito, open-source con BYOK) es el mejor plugin IDE para Ollama, LM Studio y LLMs locales en 2026 — desde que Continue.dev fue adquirido por Grok Build (antes Cursor) en junio de 2026 y su repositorio quedó congelado en v2.0.0-vscode. Cline funciona en VS Code y en toda la familia JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), y soporta edición agéntica de archivos y herramientas MCP. Para uso totalmente offline o bajo mandato de cumplimiento normativo, Bodega One Code es la opción más sólida. Para autocompletado únicamente, Tabby es la opción más ligera. Aider funciona mejor en la terminal.',
       bullets: [
-        'Cline: el mejor en general, con mantenimiento activo — lee y escribe archivos, ejecuta comandos de terminal, usa herramientas MCP, VS Code + toda la familia JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), gratuito BYOK o ClinePass desde $9,99/mes',
-        'Bodega One Code: IDE independiente local-first gratuito para uso personal (no un plugin) — agente de codificación integrado, bring-your-own-LLM, soporte completo offline/air-gap, $39 de pago único para el nivel comercial (aún no disponible para comprar)',
-        'Continue: todavía se instala y funciona pero sin mantenimiento (adquirido por Cursor en junio de 2026, v2.0.0-vscode versión final, datos en la nube eliminados después del 15 de julio de 2026) — sigue funcionando con Ollama, sin más desarrollo',
+        'Cline: el mejor en general, con mantenimiento activo — lee y escribe archivos, ejecuta comandos de terminal, usa herramientas MCP, VS Code + toda la familia JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), gratuito (BYOK); el equipo de Cline se incorporó a Replit el 16 de diciembre de 2026',
+        'Bodega One Code: IDE independiente local-first gratuito (no un plugin) — agente de codificación integrado, bring-your-own-LLM, soporte completo offline/air-gap, uso comercial incluido durante la beta abierta',
+        'Continue: todavía se instala y funciona pero sin mantenimiento (adquirido por Grok Build (antes Cursor) en junio de 2026, v2.0.0-vscode versión final, datos en la nube eliminados después del 15 de julio de 2026) — sigue funcionando con Ollama, sin más desarrollo',
         'Tabby: el mejor autocompletado self-hosted — servidor de inferencia propio, modelos de 1–3B, ~33K estrellas en GitHub',
         'Aider: el mejor nativo de terminal — consciente de git, ediciones multi-archivo, más de 44K estrellas en GitHub',
-        'Cursor: la mejor opción comercial — nivel gratuito, planes desde $8/mes (Plus, solo Grok), Premium $30/mes añade Claude y GPT, modelos locales vía Ollama/LM Studio Custom API',
+        'Grok Build (antes Cursor): la mejor opción comercial — nivel gratuito, planes desde $8/mes (Plus, solo Grok), Premium $30/mes añade Claude y GPT, modelos locales vía Ollama/LM Studio Custom API',
       ],
       updatedDate: '2026-08-25',
     },
@@ -1611,13 +1611,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev fue adquirido por Cursor (junio de 2026) — v2.0.0-vscode es la última versión, el repositorio ahora es de solo lectura, los datos en la nube se eliminaron después del 15 de julio de 2026; sigue funcionando localmente con Ollama pero ya no tiene mantenimiento',
+          'Continue.dev fue adquirido por Grok Build (antes Cursor) (junio de 2026) — v2.0.0-vscode es la última versión, el repositorio ahora es de solo lectura, los datos en la nube se eliminaron después del 15 de julio de 2026; sigue funcionando localmente con Ollama pero ya no tiene mantenimiento',
           'Cline es ahora la mejor alternativa gratuita BYOK con mantenimiento activo: VS Code + toda la familia JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), edición agéntica de archivos, herramientas MCP, más de 5M de instalaciones',
-          'Bodega One Code es un IDE independiente local-first gratuito para uso personal, con agente de codificación integrado y soporte para bring-your-own-LLM (BYOL) — operación completa offline/air-gap, sin suscripción forzada',
+          'Bodega One Code es un IDE independiente local-first gratuito, con agente de codificación integrado y soporte para bring-your-own-LLM (BYOL) — operación completa offline/air-gap, sin suscripción forzada',
           'Tabby ejecuta su propio servidor de inferencia (modelos 1–3B) — la menor latencia de autocompletado para equipos, self-hosted bajo Apache 2.0',
           'Aider es la opción terminal-first — consciente de commits git, reescrituras multi-archivo, más de 44K estrellas en GitHub',
-          'Cursor (gratuito / $8 Plus / $30 Premium / $200 Ultra al mes) adquirió tanto Supermaven como Continue.dev; SpaceX completó la adquisición de Cursor por $60.000 millones en agosto de 2026',
-          'Todas las herramientas funcionan completamente offline contra un backend local (Ollama, LM Studio o un servidor autoalojado); solo Cursor requiere una app conectada a la nube incluso al usar modelos locales',
+          'Grok Build (antes Cursor) (gratuito / $8 Plus / $30 Premium / $200 Ultra al mes) adquirió tanto Supermaven como Continue.dev; SpaceX completó la adquisición de Grok Build por $60.000 millones en agosto de 2026',
+          'Todas las herramientas funcionan completamente offline contra un backend local (Ollama, LM Studio o un servidor autoalojado); solo Grok Build (antes Cursor) requiere una app conectada a la nube incluso al usar modelos locales',
         ],
       },
       buyingTable: {
@@ -1625,12 +1625,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Cada plugin aquí se conecta a un modelo local — la diferencia está en qué tipo de programación haces y cuánto ecosistema comercial quieres alrededor.',
         columns: ['Plugin', 'Mejor para', 'Backend local', 'Precio', 'Consíguelo'],
         rows: [
-          { 'Plugin': 'Cline', 'Mejor para': 'La mayoría / tareas agénticas', 'Backend local': 'Ollama, LM Studio, 30+ APIs', 'Precio': 'Gratis (BYOK) / desde $9,99/mes', 'Consíguelo': '[Instalar gratis →](https://github.com/cline/cline)' },
-          { 'Plugin': 'Bodega One Code', 'Mejor para': 'Offline / air-gap / cumplimiento', 'Backend local': 'Ollama, LM Studio, llama.cpp, 10+', 'Precio': 'Gratis (personal) / $39 único', 'Consíguelo': '[Probar gratis →](https://bodegaone.ai)' },
+          { 'Plugin': 'Cline', 'Mejor para': 'La mayoría / tareas agénticas', 'Backend local': 'Ollama, LM Studio, 30+ APIs', 'Precio': 'Gratis (BYOK)', 'Consíguelo': '[Instalar gratis →](https://github.com/cline/cline)' },
+          { 'Plugin': 'Bodega One Code', 'Mejor para': 'Offline / air-gap / cumplimiento', 'Backend local': 'Ollama, LM Studio, llama.cpp, 10+', 'Precio': 'Gratis (beta abierta)', 'Consíguelo': '[Probar gratis →](https://bodegaone.ai)' },
           { 'Plugin': 'Continue (legado)', 'Mejor para': 'Solo usuarios actuales de Continue', 'Backend local': 'Ollama, LM Studio, llama.cpp', 'Precio': 'Gratis (sin mantenimiento)', 'Consíguelo': '[Continue.dev →](https://continue.dev)' },
           { 'Plugin': 'Tabby', 'Mejor para': 'Autocompletado self-hosted más rápido', 'Backend local': 'Servidor de inferencia propio (1–3B)', 'Precio': 'Gratis, open-source', 'Consíguelo': '[Self-hostear gratis →](https://tabby.tabbyml.com)' },
           { 'Plugin': 'Aider', 'Mejor para': 'Terminal + flujo de trabajo git', 'Backend local': 'Ollama, LM Studio, compat. OpenAI', 'Precio': 'Gratis, open-source', 'Consíguelo': '[Instalar gratis →](https://aider.chat)' },
-          { 'Plugin': 'Cursor', 'Mejor para': 'IDE pulido, mezcla nube + local', 'Backend local': 'Ollama, LM Studio (Custom API)', 'Precio': 'Gratis / $8–$200/mes', 'Consíguelo': '[Empezar gratis →](https://cursor.com)' },
+          { 'Plugin': 'Grok Build (antes Cursor)', 'Mejor para': 'IDE pulido, mezcla nube + local', 'Backend local': 'Ollama, LM Studio (Custom API)', 'Precio': 'Gratis / $8–$200/mes', 'Consíguelo': '[Empezar gratis →](https://cursor.com)' },
         ],
         note: 'Sáltate los seis si aún no tienes un modelo local en marcha — elige primero hardware y un backend (Ollama o LM Studio), y luego vuelve a esta tabla. Cada enlace de arriba es un enlace de producto simple, sin relación de afiliación actual — ver la nota de divulgación en la parte superior de esta página.',
       },
@@ -1638,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Empieza con Cline: instalado en los próximos 2 minutos',
         content: 'Cline es la recomendación por defecto de esta página. Aquí está el porqué, y cómo instalarlo ahora mismo.',
         items: [
-          '**Gratuito y open-source** — trae tu propia clave o apunta a un endpoint local, sin suscripción forzada (ClinePass desde $9,99/mes es opcional, para enrutamiento gestionado sin tu propia clave API).',
+          '**Gratuito y open-source** — trae tu propia clave o apunta a un endpoint local, sin suscripción forzada (Replit adquirió Cline el 16 de diciembre de 2026; las cuentas de Cline, los créditos y ClinePass terminan el 15 de enero de 2027, y la extensión de código abierto sigue funcionando con tu propio proveedor o un modelo local ([aviso de Cline](https://docs.cline.bot/joining-replit))).',
           '**Funciona en VS Code y en toda la familia JetBrains** — IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine y DataGrip.',
           '**Se conecta de forma nativa a Ollama y LM Studio** — además de 30+ proveedores compatibles con OpenAI, sin necesidad de dependencia de la nube.',
           '**Realmente agéntico** — lee/escribe archivos, ejecuta comandos de terminal y usa herramientas MCP, no solo autocompletado en línea.',
@@ -1657,8 +1657,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Totalmente offline, air-gapped, o bajo un mandato de cumplimiento** → [Bodega One Code](https://bodegaone.ai) — IDE independiente sin ningún componente en la nube.',
           '**Autocompletado más rápido para un equipo, self-hosted** → [Tabby](https://tabby.tabbyml.com) — servidor de inferencia propio, completados por debajo de 200 ms.',
           '**Flujo de trabajo terminal-first, consciente de git** → [Aider](https://aider.chat) — ediciones multi-archivo, auto-commits.',
-          '**Quieres un IDE comercial pulido con opción local ocasional** → [Cursor](https://cursor.com) — cloud-first por diseño, modelos locales vía Ollama/LM Studio en su ajuste Custom API.',
-          '**Ya usas Continue** → todavía se instala y funciona (Ollama, BYO-LLM), pero el proyecto no tiene mantenimiento desde la adquisición de Cursor en junio de 2026 — planea migrar a Cline cuando te resulte conveniente, sin urgencia.',
+          '**Quieres un IDE comercial pulido con opción local ocasional** → [Grok Build (antes Cursor)](https://cursor.com) — cloud-first por diseño, modelos locales vía Ollama/LM Studio en su ajuste Custom API.',
+          '**Ya usas Continue** → todavía se instala y funciona (Ollama, BYO-LLM), pero el proyecto no tiene mantenimiento desde la adquisición de Grok Build (antes Cursor) en junio de 2026 — planea migrar a Cline cuando te resulte conveniente, sin urgencia.',
         ],
       },
       rankedList: {
@@ -1666,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline es el mejor plugin IDE para LLMs locales en 2026 porque soporta Ollama de forma nativa, funciona tanto en VS Code como en JetBrains, y añade edición agéntica de archivos y herramientas MCP sin ninguna dependencia de la nube — Continue, la anterior opción #1, fue adquirido por Cursor en junio de 2026 y ya no tiene desarrollo activo.',
+            text: 'Cline es el mejor plugin IDE para LLMs locales en 2026 porque soporta Ollama de forma nativa, funciona tanto en VS Code como en JetBrains, y añade edición agéntica de archivos y herramientas MCP sin ninguna dependencia de la nube — Continue, la anterior opción #1, fue adquirido por Grok Build (antes Cursor) en junio de 2026 y ya no tiene desarrollo activo.',
           },
           {
             type: 'plain-terms',
@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — Mejor opción global (gratuito, código abierto, mantenimiento activo)',
-            content: 'Cline (anteriormente Claude Dev) es el plugin de codificación agéntica con mejor mantenimiento para LLMs locales en 2026 — tomó el primer puesto después de que Continue fuera adquirido por Cursor en junio de 2026. Lee y escribe archivos, ejecuta comandos de terminal, navega la web (mediante herramienta de navegador) y usa servidores MCP. Con Ollama + Qwen2.5-Coder 32B, Cline puede implementar funcionalidades completas a partir de un prompt. Limitaciones: se requieren modelos de 32B para tareas agénticas de múltiples pasos fiables; los modelos de 14B funcionan para tareas simples. Precio: gratuito (BYOK — trae tu propia clave API de Anthropic, OpenAI, o más de 30 proveedores); ClinePass a $9,99/mes (introductorio a $4,99 el primer mes) para enrutamiento gestionado sin necesidad de clave API; Teams a $20/usuario/mes (primeros 10 puestos gratuitos). Disponible en VS Code y en toda la familia JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine y DataGrip. Backends compatibles: Ollama, LM Studio, proxy LiteLLM y más de 30 proveedores cloud. Más de 5M de instalaciones entre VS Code, JetBrains y otros editores.',
+            content: 'Cline (anteriormente Claude Dev) es el plugin de codificación agéntica con mejor mantenimiento para LLMs locales en 2026 — tomó el primer puesto después de que Continue fuera adquirido por Grok Build (antes Cursor) en junio de 2026. Lee y escribe archivos, ejecuta comandos de terminal, navega la web (mediante herramienta de navegador) y usa servidores MCP. Con Ollama + Qwen2.5-Coder 32B, Cline puede implementar funcionalidades completas a partir de un prompt. Limitaciones: se requieren modelos de 32B para tareas agénticas de múltiples pasos fiables; los modelos de 14B funcionan para tareas simples. Precio: gratuito (BYOK: tu propia clave API o un modelo local). Replit adquirió Cline el 16 de diciembre de 2026; las cuentas de Cline, los créditos y ClinePass terminan el 15 de enero de 2027, y la extensión de código abierto sigue funcionando con tu propio proveedor o un modelo local ([aviso de Cline](https://docs.cline.bot/joining-replit)). Disponible en VS Code y en toda la familia JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine y DataGrip. Backends compatibles: Ollama, LM Studio, proxy LiteLLM y más de 30 proveedores cloud. Más de 5M de instalaciones entre VS Code, JetBrains y otros editores.',
             affiliateLinks: [
               { label: 'Cline en VS Code Marketplace (gratuito)', url: 'https://github.com/cline/cline' },
             ],
@@ -1685,15 +1685,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — El mejor IDE local-first gratuito con agente de codificación integrado',
-            content: 'Bodega One Code es un IDE de IA local-first, diseñado desde cero alrededor de un agente de codificación, en lugar de ser un asistente añadido a un editor existente. Soporta bring-your-own-LLM (BYOL) en más de 10 backends, incluyendo Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All y MLX para modelos locales, además de proveedores en la nube directos si los quieres: apúntalo a cualquier backend y el agente ejecuta la planificación, edición y ejecución completamente contra ese modelo, sin atarte a un único proveedor. Toda la aplicación se ejecuta en tu máquina, incluyendo un modo offline y air-gap completo que bloquea las conexiones de red salientes para que ninguna telemetría ni llamada al modelo salga de la máquina, por lo que funciona en entornos aislados de la red donde herramientas conectadas a la nube como Cursor o GitHub Copilot no pueden usarse en absoluto. Precio: gratuito para uso personal durante la beta abierta actual, incluyendo derechos de uso comercial por ahora; un nivel Pro de pago único (precio aún por anunciar) está planeado para el lanzamiento completo, añadiendo derechos de uso comercial permanentes, espacios de trabajo ilimitados y una segunda máquina, pero todavía no está disponible para comprar. No hay suscripción ni medición de uso para el uso de modelos locales. Esto lo convierte en una buena opción para industrias reguladas, contratistas gubernamentales y de defensa, y cualquier equipo cuya política de seguridad prohíba enviar código a un servidor de terceros — el mismo público que busca inferencia local en primer lugar. Comparado con Cline, que es un plugin añadido a VS Code, Bodega One Code es un IDE independiente diseñado alrededor del agente desde el principio; los equipos que ya usan VS Code encontrarán en Cline la incorporación más sencilla, mientras que los equipos que empiezan de cero o necesitan garantizar operación offline obtienen con Bodega One Code un entorno construido específicamente para eso.',
+            content: 'Bodega One Code es un IDE de IA local-first, diseñado desde cero alrededor de un agente de codificación, en lugar de ser un asistente añadido a un editor existente. Soporta bring-your-own-LLM (BYOL) en más de 10 backends, incluyendo Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All y MLX para modelos locales, además de proveedores en la nube directos si los quieres: apúntalo a cualquier backend y el agente ejecuta la planificación, edición y ejecución completamente contra ese modelo, sin atarte a un único proveedor. Toda la aplicación se ejecuta en tu máquina, incluyendo un modo offline y air-gap completo que bloquea las conexiones de red salientes para que ninguna telemetría ni llamada al modelo salga de la máquina, por lo que funciona en entornos aislados de la red donde herramientas conectadas a la nube como Grok Build (antes Cursor) o GitHub Copilot no pueden usarse en absoluto. Precio: gratuito durante la beta abierta actual, uso comercial incluido y sin suscripción ([precios de Bodega One](https://www.bodegaone.ai/pricing), comprobado el 26 de diciembre de 2026). Esto lo convierte en una buena opción para industrias reguladas, contratistas gubernamentales y de defensa, y cualquier equipo cuya política de seguridad prohíba enviar código a un servidor de terceros — el mismo público que busca inferencia local en primer lugar. Comparado con Cline, que es un plugin añadido a VS Code, Bodega One Code es un IDE independiente diseñado alrededor del agente desde el principio; los equipos que ya usan VS Code encontrarán en Cline la incorporación más sencilla, mientras que los equipos que empiezan de cero o necesitan garantizar operación offline obtienen con Bodega One Code un entorno construido específicamente para eso.',
             affiliateLinks: [
               { label: 'Bodega One Code (gratis, sitio oficial)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — Todavía funcional, sin mantenimiento [Adquirido por Cursor, junio de 2026 — versión final v2.0.0-vscode]',
-            content: 'Continue fue el asistente de codificación de IA open-source líder para LLMs locales antes de su adquisición por Cursor en junio de 2026. Se conecta a Ollama, LM Studio, llama.cpp y cualquier API compatible con OpenAI. Funciones: chat en línea (Cmd+L), autocompletado (Tab), herramientas del protocolo de contexto de modelo (MCP), indexación de codebase y comandos slash personalizados. La extensión de VS Code tiene más de 2M de instalaciones. El plugin de JetBrains funciona en IntelliJ IDEA, PyCharm, GoLand, WebStorm y Rider — no cubre CLion ni RustRover. Mejores modelos locales: Qwen2.5-Coder 14B (codificación), Llama 3.1 8B (chat). Configuración: instala la extensión, define el proveedor como Ollama, elige el modelo — listo en 2 minutos. Nota (junio de 2026): Continue fue adquirido por Cursor. La versión 2.0.0-vscode, publicada el 19 de junio de 2026, es la última; el repositorio de GitHub ahora es de solo lectura, y los datos en la nube alojados por Continue se eliminaron después del 15 de julio de 2026. La extensión sigue instalándose y funcionando completamente offline con Ollama y BYO-LLM — pero sin más desarrollo por parte del equipo original. Hay forks de la comunidad activos.',
+            title: 'Continue — Todavía funcional, sin mantenimiento [Adquirido por Grok Build (antes Cursor), junio de 2026 — versión final v2.0.0-vscode]',
+            content: 'Continue fue el asistente de codificación de IA open-source líder para LLMs locales antes de su adquisición por Grok Build (antes Cursor) en junio de 2026. Se conecta a Ollama, LM Studio, llama.cpp y cualquier API compatible con OpenAI. Funciones: chat en línea (Cmd+L), autocompletado (Tab), herramientas del protocolo de contexto de modelo (MCP), indexación de codebase y comandos slash personalizados. La extensión de VS Code tiene más de 2M de instalaciones. El plugin de JetBrains funciona en IntelliJ IDEA, PyCharm, GoLand, WebStorm y Rider — no cubre CLion ni RustRover. Mejores modelos locales: Qwen2.5-Coder 14B (codificación), Llama 3.1 8B (chat). Configuración: instala la extensión, define el proveedor como Ollama, elige el modelo — listo en 2 minutos. Nota (junio de 2026): Continue fue adquirido por Grok Build. La versión 2.0.0-vscode, publicada el 19 de junio de 2026, es la última; el repositorio de GitHub ahora es de solo lectura, y los datos en la nube alojados por Continue se eliminaron después del 15 de julio de 2026. La extensión sigue instalándose y funcionando completamente offline con Ollama y BYO-LLM — pero sin más desarrollo por parte del equipo original. Hay forks de la comunidad activos.',
             affiliateLinks: [
               { label: 'Continue en VS Code Marketplace (gratuito)', url: 'https://continue.dev' },
             ],
@@ -1716,8 +1716,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — La mejor opción comercial con soporte de modelos locales',
-            content: 'Cursor es un fork de VS Code con funciones de IA integradas. Cursor soporta modelos locales a través de Ollama y LM Studio en su configuración "Custom API". Sin embargo, las funciones más potentes de Cursor (modo Agent con búsqueda web, conciencia completa del codebase) requieren modelos en la nube. La integración de modelos locales funciona para chat y completados simples, pero se queda por detrás de Cline en flujos de trabajo centrados en privacidad, ya que Cursor sigue siendo una aplicación conectada a la nube incluso cuando la inferencia se ejecuta localmente. Precios: nivel gratuito con uso limitado, uso de modelos locales incluido; desde el 12 de octubre de 2026 los planes de pago son Plus a $8/mes (solo modelos Grok), Premium a $30/mes (4x el uso de Plus, añade Claude, GPT y Gemini al precio de lista de la API con crédito prepago), Super a $100/mes (15x) y Ultra a $200/mes (50x); Teams a $30, $100 o $200 por puesto/mes. El plan Pro de $20/mes es un plan heredado, cerrado a nuevos clientes. Nota: Cursor adquirió Supermaven (2024) y Continue.dev (junio 2026). SpaceX completó su adquisición de Cursor por $60.000 millones en agosto de 2026, días después de la propia salida a bolsa de SpaceX — los ingresos anualizados de Cursor supuestamente crecieron de unos $100 millones a principios de 2025 a más de $4.000 millones hacia junio de 2026. Esta consolidación convierte a Cursor en la fuerza comercial dominante en herramientas de codificación con IA — pero plantea dudas a largo plazo sobre las alternativas open-source.',
+            title: 'Grok Build (antes Cursor) — La mejor opción comercial con soporte de modelos locales',
+            content: 'Grok Build (antes Cursor) es un fork de VS Code con funciones de IA integradas. Grok Build soporta modelos locales a través de Ollama y LM Studio en su configuración "Custom API". Sin embargo, las funciones más potentes de Grok Build (modo Agent con búsqueda web, conciencia completa del codebase) requieren modelos en la nube. La integración de modelos locales funciona para chat y completados simples, pero se queda por detrás de Cline en flujos de trabajo centrados en privacidad, ya que Grok Build sigue siendo una aplicación conectada a la nube incluso cuando la inferencia se ejecuta localmente. Precios: nivel gratuito con uso limitado, uso de modelos locales incluido; desde el 12 de octubre de 2026 los planes de pago son Plus a $8/mes (solo modelos Grok), Premium a $30/mes (4x el uso de Plus, añade Claude, GPT y Gemini al precio de lista de la API con crédito prepago), Super a $100/mes (15x) y Ultra a $200/mes (50x); Teams a $30, $100 o $200 por puesto/mes. El plan Pro de $20/mes es un plan heredado, cerrado a nuevos clientes. Nota: Grok Build adquirió Supermaven (2024) y Continue.dev (junio 2026). SpaceX completó su adquisición de Grok Build por $60.000 millones en agosto de 2026, días después de la propia salida a bolsa de SpaceX — los ingresos anualizados de Grok Build supuestamente crecieron de unos $100 millones a principios de 2025 a más de $4.000 millones hacia junio de 2026. Esta consolidación convierte a Grok Build en la fuerza comercial dominante en herramientas de codificación con IA — pero plantea dudas a largo plazo sobre las alternativas open-source.',
             pros: [
               'Fork de VS Code pulido y familiar — curva de aprendizaje casi nula para usuarios existentes de VS Code',
               'Modelos locales vía Ollama o LM Studio a través del ajuste Custom API',
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Ahora propiedad de SpaceX/xAI — un perfil de proveedor muy distinto al de una herramienta open-source independiente',
             ],
             affiliateLinks: [
-              { label: 'Empieza gratis con Cursor', url: 'https://cursor.com' },
+              { label: 'Empieza gratis con Grok Build (antes Cursor)', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '¿Listo para instalar Cline? → [Instalar Cline gratis](https://github.com/cline/cline). Sigue estos pasos para conectarlo a Ollama — la forma más rápida de empezar a programar con LLM local con la actual elección #1:',
         numberedItems: [
           'Instala Ollama: `curl -fsSL https://ollama.com/install.sh | sh`',
-          'Descarga un modelo de codificación: `ollama pull qwen2.5-coder:14b` (o `qwen3-coder:32b` para tareas agénticas)',
+          'Descarga un modelo de codificación: `ollama pull qwen2.5-coder:14b` (o `qwen3-coder:30b` para tareas agénticas)',
           'En VS Code, instala Cline desde el marketplace de extensiones',
           'Abre la barra lateral de Cline y haz clic en el icono de configuración (engranaje)',
           'Define el proveedor API como "Ollama", la URL base como `http://localhost:11434`, y el ID del modelo como el modelo que descargaste',
@@ -1769,11 +1769,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plugin': 'Continue (heredado)', 'Mejor modelo de codificación (local)': 'Qwen2.5-Coder 14B Q8', 'Mejor modelo de chat (local)': 'Llama 3.1 8B Q4', 'VRAM mínima': '16 GB' },
           { 'Plugin': 'Tabby', 'Mejor modelo de codificación (local)': 'StarCoder2-7B (integrado)', 'Mejor modelo de chat (local)': 'N/A (solo código)', 'VRAM mínima': '8 GB' },
           { 'Plugin': 'Aider', 'Mejor modelo de codificación (local)': 'Qwen2.5-Coder 14B (editor)', 'Mejor modelo de chat (local)': 'Qwen2.5-Coder 32B (arquitecto)', 'VRAM mínima': '16–24 GB' },
-          { 'Plugin': 'Cursor', 'Mejor modelo de codificación (local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Mejor modelo de chat (local)': 'Qwen3 14B', 'VRAM mínima': '16 GB' },
+          { 'Plugin': 'Grok Build (antes Cursor)', 'Mejor modelo de codificación (local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Mejor modelo de chat (local)': 'Qwen3 14B', 'VRAM mínima': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-es.webp',
         imageCaption: 'Mejores Modelos Locales por Plugin de IDE -- Modelo de código y VRAM mínima',
-        note: '¿Necesitas hardware para estos modelos? 8 GB de VRAM cubren los modelos pequeños de completado de Tabby; 16 GB manejan la mayoría de los modelos de codificación de 14B (Continue, el modo editor de Aider, la opción local de Cursor); 24 GB+ es el mínimo realista para trabajo agéntico de 32B fiable con Cline o el modo arquitecto de Aider. Consulta [Mejores GPUs para LLMs locales](/es/local-llms/best-gpus-for-local-llms) para la selección completa, o [Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm) si empiezas con menos de 16 GB.',
+        note: '¿Necesitas hardware para estos modelos? 8 GB de VRAM cubren los modelos pequeños de completado de Tabby; 16 GB manejan la mayoría de los modelos de codificación de 14B (Continue, el modo editor de Aider, la opción local de Grok Build (antes Cursor)); 24 GB+ es el mínimo realista para trabajo agéntico de 32B fiable con Cline o el modo arquitecto de Aider. Consulta [Mejores GPUs para LLMs locales](/es/local-llms/best-gpus-for-local-llms) para la selección completa, o [Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm) si empiezas con menos de 16 GB.',
       },
       lmStudioPlugins: {
         title: 'Mejores plugins de LM Studio (no es lo mismo que los plugins IDE)',
@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Puede Continue reemplazar completamente a GitHub Copilot para uso local?',
-            a: 'Desde junio de 2026, Continue fue adquirido por Cursor y la versión 2.0.0 es su última publicación (el repositorio es de solo lectura). La extensión sigue funcionando con Ollama y BYO-LLM, pero no recibe más desarrollo del equipo original. Como alternativa open-source con mantenimiento activo, Cline es el reemplazo recomendado — ofrece el mismo modelo BYOK, funciona en VS Code y JetBrains, y añade edición agéntica de archivos. GitHub Copilot Pro cuesta $10/mes con $15/mes en créditos de IA; Cline es gratuito con tu propia clave API.',
+            a: 'Desde junio de 2026, Continue fue adquirido por Grok Build (antes Cursor) y la versión 2.0.0 es su última publicación (el repositorio es de solo lectura). La extensión sigue funcionando con Ollama y BYO-LLM, pero no recibe más desarrollo del equipo original. Como alternativa open-source con mantenimiento activo, Cline es el reemplazo recomendado — ofrece el mismo modelo BYOK, funciona en VS Code y JetBrains, y añade edición agéntica de archivos. GitHub Copilot Pro cuesta $10/mes con $15/mes en créditos de IA; Cline es gratuito con tu propia clave API.',
           },
           {
             q: '¿Qué plugin funciona mejor para refactorización multi-archivo?',
@@ -1810,15 +1810,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Funciona Cline en PyCharm, Rider, GoLand, WebStorm, CLion y RustRover?',
-            a: 'Sí — el plugin de JetBrains de Cline, instalado desde el JetBrains Marketplace, soporta toda la familia JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine y DataGrip. Configura los mismos ajustes de proveedor Ollama o LM Studio que en la versión de VS Code. El plugin de JetBrains de Continue (sin mantenimiento desde la adquisición por Cursor en junio de 2026) cubre un conjunto más reducido — IntelliJ IDEA, PyCharm, GoLand, WebStorm y Rider — pero no CLion ni RustRover.',
+            a: 'Sí — el plugin de JetBrains de Cline, instalado desde el JetBrains Marketplace, soporta toda la familia JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine y DataGrip. Configura los mismos ajustes de proveedor Ollama o LM Studio que en la versión de VS Code. El plugin de JetBrains de Continue (sin mantenimiento desde la adquisición por Grok Build (antes Cursor) en junio de 2026) cubre un conjunto más reducido — IntelliJ IDEA, PyCharm, GoLand, WebStorm y Rider — pero no CLion ni RustRover.',
           },
           {
             q: '¿Cuáles de estas herramientas funcionan completamente offline para GDPR, HIPAA, o entornos air-gapped?',
-            a: 'Bodega One Code está construido específicamente para esto: operación offline completa con modelos locales, además de un modo air-gap que bloquea todas las conexiones de red salientes para que ninguna telemetría ni llamada al modelo salga de la máquina. Cline, Continue, Tabby y Aider también funcionan completamente offline, siempre que los apuntes a un backend local (Ollama, LM Studio, o un servidor Tabby autoalojado) en lugar de una API en la nube — ninguno de ellos llama a casa en esta configuración. El soporte de modelos locales de Cursor (a través de su ajuste Custom API) sigue ejecutándose dentro de una aplicación conectada a la nube, por lo que no encaja en entornos aislados de la red.',
+            a: 'Bodega One Code está construido específicamente para esto: operación offline completa con modelos locales, además de un modo air-gap que bloquea todas las conexiones de red salientes para que ninguna telemetría ni llamada al modelo salga de la máquina. Cline, Continue, Tabby y Aider también funcionan completamente offline, siempre que los apuntes a un backend local (Ollama, LM Studio, o un servidor Tabby autoalojado) en lugar de una API en la nube — ninguno de ellos llama a casa en esta configuración. El soporte de modelos locales de Grok Build (antes Cursor) (a través de su ajuste Custom API) sigue ejecutándose dentro de una aplicación conectada a la nube, por lo que no encaja en entornos aislados de la red.',
           },
           {
             q: '¿Qué es Bodega One Code, y en qué se diferencia de Cline?',
-            a: 'Bodega One Code es un IDE de IA local-first independiente con un agente de codificación integrado, gratuito para uso personal durante su beta abierta actual — a diferencia de Cline, que es un plugin añadido a VS Code o JetBrains, Bodega One Code es un IDE completo construido alrededor del agente desde el principio. Soporta bring-your-own-LLM (BYOL) en más de 10 backends, y funciona completamente offline con soporte air-gap. Un nivel Pro de pago único para uso comercial está planeado pero aún no disponible para comprar. Es una buena opción para entornos regulados o aislados de la red donde un editor conectado a la nube simplemente no puede usarse.',
+            a: 'Bodega One Code es un IDE de IA local-first independiente con un agente de codificación integrado, gratuito durante su beta abierta actual, uso comercial incluido — a diferencia de Cline, que es un plugin añadido a VS Code o JetBrains, Bodega One Code es un IDE completo construido alrededor del agente desde el principio. Soporta bring-your-own-LLM (BYOL) en más de 10 backends, y funciona completamente offline con soporte air-gap. Es una buena opción para entornos regulados o aislados de la red donde un editor conectado a la nube simplemente no puede usarse.',
           },
         ],
       },
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mejor totalmente offline / cumplimiento** → [Bodega One Code](https://bodegaone.ai) — IDE independiente, sin componente en la nube.',
           '**Mejor autocompletado** → [Tabby](https://tabby.tabbyml.com) — self-hosted, por debajo de 200 ms.',
           '**Mejor flujo de trabajo en terminal** → [Aider](https://aider.chat) — consciente de git, multi-archivo.',
-          '**Mejor IDE comercial** → [Cursor](https://cursor.com) — empieza con el nivel gratuito, añade modelos locales vía Ollama/LM Studio.',
+          '**Mejor IDE comercial** → [Grok Build (antes Cursor)](https://cursor.com) — empieza con el nivel gratuito, añade modelos locales vía Ollama/LM Studio.',
         ],
       },
       relatedReading: {
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Puede Continue reemplazar completamente a GitHub Copilot para uso local?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Desde junio de 2026, Continue fue adquirido por Cursor y v2.0.0 es su última publicación. La extensión sigue funcionando con Ollama, pero Cline es ahora la alternativa open-source recomendada con mantenimiento activo — gratuita con BYOK, funciona en VS Code y JetBrains, y añade edición agéntica de archivos.',
+            text: 'Desde junio de 2026, Continue fue adquirido por Grok Build (antes Cursor) y v2.0.0 es su última publicación. La extensión sigue funcionando con Ollama, pero Cline es ahora la alternativa open-source recomendada con mantenimiento activo — gratuita con BYOK, funciona en VS Code y JetBrains, y añade edición agéntica de archivos.',
           },
         },
         {
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Cuáles de estas herramientas funcionan completamente offline para GDPR, HIPAA, o entornos air-gapped?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code está construido específicamente para esto, con un modo air-gap dedicado. Cline, Continue, Tabby y Aider también funcionan completamente offline cuando se apuntan a un backend local (Ollama, LM Studio, o un servidor autoalojado). Cursor sigue siendo una aplicación conectada a la nube incluso con modelos locales, por lo que no encaja en entornos aislados de la red.',
+            text: 'Bodega One Code está construido específicamente para esto, con un modo air-gap dedicado. Cline, Continue, Tabby y Aider también funcionan completamente offline cuando se apuntan a un backend local (Ollama, LM Studio, o un servidor autoalojado). Grok Build (antes Cursor) sigue siendo una aplicación conectada a la nube incluso con modelos locales, por lo que no encaja en entornos aislados de la red.',
           },
         },
         {
@@ -1886,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Qué es Bodega One Code, y en qué se diferencia de Cline?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code es un IDE de IA local-first independiente con agente de codificación integrado, gratuito para uso personal durante su beta abierta actual, soporte bring-your-own-LLM (BYOL) en más de 10 backends, y operación completa offline/air-gap. A diferencia de Cline, que es un plugin añadido a VS Code o JetBrains, Bodega One Code es un IDE completo construido alrededor del agente desde el principio.',
+            text: 'Bodega One Code es un IDE de IA local-first independiente con agente de codificación integrado, gratuito durante su beta abierta actual, uso comercial incluido, soporte bring-your-own-LLM (BYOL) en más de 10 backends, y operación completa offline/air-gap. A diferencia de Cline, que es un plugin añadido a VS Code o JetBrains, Bodega One Code es un IDE completo construido alrededor del agente desde el principio.',
           },
         },
       ],
@@ -1898,17 +1898,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: 'El mejor en general — mantenimiento activo, agéntico, VS Code + toda la familia JetBrains, gratuito BYOK' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'El mejor IDE local-first gratuito para uso personal con agente de codificación integrado — BYOL, soporte completo offline/air-gap' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Todavía funcional pero sin mantenimiento desde la adquisición por Cursor, junio de 2026' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'El mejor IDE local-first gratuito con agente de codificación integrado — BYOL, soporte completo offline/air-gap' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Todavía funcional pero sin mantenimiento desde la adquisición por Grok Build (antes Cursor), junio de 2026' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: 'El mejor autocompletado self-hosted — modelos FIM 1–3B, todos los editores' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'El mejor nativo de terminal — consciente de git, ediciones multi-archivo, open-source' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: 'La mejor opción comercial — nivel gratuito + soporte de modelos locales, planes desde $8/mes' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build (antes Cursor)', description: 'La mejor opción comercial — nivel gratuito + soporte de modelos locales, planes desde $8/mes' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Mejores plugins IDE para LLMs locales en 2026 (VS Code, JetBrains y LM Studio)',
-      description: 'Comparativa clasificada de Cline, Bodega One Code, Continue, Tabby, Aider y Cursor para uso de LLM local en VS Code, toda la familia JetBrains y LM Studio. Incluye tabla comparativa, guías de configuración, recomendaciones de modelos y orientación de hardware.',
+      description: 'Comparativa clasificada de Cline, Bodega One Code, Continue, Tabby, Aider y Grok Build (antes Cursor) para uso de LLM local en VS Code, toda la familia JetBrains y LM Studio. Incluye tabla comparativa, guías de configuración, recomendaciones de modelos y orientación de hardware.',
       datePublished: '2026-05-26',
       dateModified: '2026-08-25',
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-llm-ide-plugins-2026',
@@ -1934,17 +1934,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline(VS Code + JetBrains)은 2026년 기준 로컬 LLM을 위한 최고의 무료 IDE입니다. Ollama와 LM Studio(그리고 모든 OpenAI 호환 API)에 네이티브로 연동되며, 에이전트 기반 파일 편집, 터미널 명령 실행, MCP 도구를 지원하고 완전히 사용자 하드웨어에서 실행됩니다. 참고: 기존 1위였던 Continue.dev는 2026년 6월 Cursor에 인수되었으며 v2.0.0-vscode가 마지막 릴리스로, 저장소는 읽기 전용 상태입니다.**',
+    leadAnswerBlock: '**Cline(VS Code + JetBrains)은 2026년 기준 로컬 LLM을 위한 최고의 무료 IDE입니다. Ollama와 LM Studio(그리고 모든 OpenAI 호환 API)에 네이티브로 연동되며, 에이전트 기반 파일 편집, 터미널 명령 실행, MCP 도구를 지원하고 완전히 사용자 하드웨어에서 실행됩니다. 참고: 기존 1위였던 Continue.dev는 2026년 6월 Grok Build(구 Cursor)에 인수되었으며 v2.0.0-vscode가 마지막 릴리스로, 저장소는 읽기 전용 상태입니다.**',
     quickAnswerTop: {
       question: '2026년 로컬 LLM에 가장 좋은 IDE 플러그인은 무엇입니까?',
-      answer: 'Cline(무료, 오픈소스, BYOK)은 Continue.dev가 2026년 6월 Cursor에 인수되어 저장소가 v2.0.0-vscode에서 멈춘 이후, 2026년 Ollama·LM Studio·로컬 LLM을 위한 최고의 IDE 플러그인입니다. Cline은 VS Code와 JetBrains 전체 제품군(PyCharm, Rider, CLion, GoLand, WebStorm, RustRover)에서 작동하며 에이전트 기반 파일 편집과 MCP 도구를 지원합니다. 완전한 오프라인 사용이나 컴플라이언스 요건에는 Bodega One Code가 가장 강력한 선택지입니다. 자동완성만 필요하다면 Tabby가 가장 가볍습니다. Aider는 터미널에서 가장 뛰어납니다.',
+      answer: 'Cline(무료, 오픈소스, BYOK)은 Continue.dev가 2026년 6월 Grok Build(구 Cursor)에 인수되어 저장소가 v2.0.0-vscode에서 멈춘 이후, 2026년 Ollama·LM Studio·로컬 LLM을 위한 최고의 IDE 플러그인입니다. Cline은 VS Code와 JetBrains 전체 제품군(PyCharm, Rider, CLion, GoLand, WebStorm, RustRover)에서 작동하며 에이전트 기반 파일 편집과 MCP 도구를 지원합니다. 완전한 오프라인 사용이나 컴플라이언스 요건에는 Bodega One Code가 가장 강력한 선택지입니다. 자동완성만 필요하다면 Tabby가 가장 가볍습니다. Aider는 터미널에서 가장 뛰어납니다.',
       bullets: [
-        'Cline: 종합 최고, 활발히 유지보수 — 파일 읽기/쓰기, 터미널 명령 실행, MCP 도구 사용, VS Code + JetBrains 전체 제품군(PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), 무료 BYOK 또는 ClinePass 월 $9.99부터',
-        'Bodega One Code: 개인용은 무료인 로컬 우선 독립형 IDE(플러그인 아님) — 코딩 에이전트 내장, BYOL, 완전한 오프라인/에어갭 지원, 커머셜 등급은 일회성 $39(아직 구매 불가)',
-        'Continue: 여전히 설치·실행되지만 유지보수 종료(2026년 6월 Cursor 인수, v2.0.0-vscode 최종, 클라우드 데이터는 2026년 7월 15일 이후 삭제) — Ollama와 계속 작동하지만 추가 개발 없음',
+        'Cline: 종합 최고, 활발히 유지보수 — 파일 읽기/쓰기, 터미널 명령 실행, MCP 도구 사용, VS Code + JetBrains 전체 제품군(PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), 무료 BYOK. Cline 팀은 2026년 12월 16일 Replit에 합류',
+        'Bodega One Code: 무료 로컬 우선 독립형 IDE(플러그인 아님) — 코딩 에이전트 내장, BYOL, 완전한 오프라인/에어갭 지원, 오픈 베타 기간에는 상업적 사용 포함',
+        'Continue: 여전히 설치·실행되지만 유지보수 종료(2026년 6월 Grok Build(구 Cursor) 인수, v2.0.0-vscode 최종, 클라우드 데이터는 2026년 7월 15일 이후 삭제) — Ollama와 계속 작동하지만 추가 개발 없음',
         'Tabby: 최고의 셀프호스팅 자동완성 — 자체 추론 서버, 1–3B 모델, GitHub 스타 약 3.3만 개',
         'Aider: 최고의 터미널 네이티브 도구 — git 인식, 멀티 파일 편집, GitHub 스타 4.4만 개 이상',
-        'Cursor: 최고의 상업용 옵션 — 무료 등급, 월 $8부터(Plus, Grok 전용), 월 $30 Premium은 Claude와 GPT 추가, Ollama/LM Studio Custom API로 로컬 모델 사용',
+        'Grok Build(구 Cursor): 최고의 상업용 옵션 — 무료 등급, 월 $8부터(Plus, Grok 전용), 월 $30 Premium은 Claude와 GPT 추가, Ollama/LM Studio Custom API로 로컬 모델 사용',
       ],
       updatedDate: '2026-08-25',
     },
@@ -1952,13 +1952,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev는 2026년 6월 Cursor에 인수되었습니다 — v2.0.0-vscode가 최종 릴리스이며 저장소는 읽기 전용이고, 클라우드 데이터는 2026년 7월 15일 이후 삭제되었습니다. Ollama와 함께 로컬에서 계속 작동하지만 더 이상 유지보수되지 않습니다.',
+          'Continue.dev는 2026년 6월 Grok Build(구 Cursor)에 인수되었습니다 — v2.0.0-vscode가 최종 릴리스이며 저장소는 읽기 전용이고, 클라우드 데이터는 2026년 7월 15일 이후 삭제되었습니다. Ollama와 함께 로컬에서 계속 작동하지만 더 이상 유지보수되지 않습니다.',
           'Cline이 현재 가장 잘 유지보수되는 무료 BYOK 대안입니다: VS Code + JetBrains 전체 제품군(PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), 에이전트 기반 파일 편집, MCP 도구, 500만 건 이상 설치.',
-          'Bodega One Code는 개인용은 무료인 로컬 우선 독립형 IDE로, 코딩 에이전트를 내장하고 BYOL(bring-your-own-LLM)을 지원합니다 — 완전한 오프라인/에어갭 작동, 강제 구독 없음.',
+          'Bodega One Code는 무료 로컬 우선 독립형 IDE로, 코딩 에이전트를 내장하고 BYOL(bring-your-own-LLM)을 지원합니다 — 완전한 오프라인/에어갭 작동, 강제 구독 없음.',
           'Tabby는 자체 추론 서버(1–3B 모델)로 작동합니다 — 팀을 위한 최저 지연 자동완성, Apache 2.0으로 셀프호스팅.',
           'Aider는 터미널 우선 옵션입니다 — git 커밋 인식, 멀티 파일 재작성, GitHub 스타 4.4만 개 이상.',
-          'Cursor(무료 / Plus 월 $8 / Premium 월 $30 / Ultra 월 $200)는 Supermaven과 Continue.dev를 모두 인수했습니다. SpaceX는 2026년 8월 Cursor를 600억 달러에 인수 완료했습니다.',
-          '모든 도구는 로컬 백엔드(Ollama, LM Studio, 또는 셀프호스팅 서버)에 대해 완전히 오프라인으로 작동합니다. Cursor만 로컬 모델 사용 시에도 클라우드 연결 앱이 필요합니다.',
+          'Grok Build(구 Cursor)(무료 / Plus 월 $8 / Premium 월 $30 / Ultra 월 $200)는 Supermaven과 Continue.dev를 모두 인수했습니다. SpaceX는 2026년 8월 Grok Build를 600억 달러에 인수 완료했습니다.',
+          '모든 도구는 로컬 백엔드(Ollama, LM Studio, 또는 셀프호스팅 서버)에 대해 완전히 오프라인으로 작동합니다. Grok Build(구 Cursor)만 로컬 모델 사용 시에도 클라우드 연결 앱이 필요합니다.',
         ],
       },
       buyingTable: {
@@ -1966,12 +1966,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '여기 소개된 각 플러그인은 모두 로컬 모델에 연결됩니다 — 차이는 어떤 종류의 코딩 작업을 하는지, 그리고 그 주위에 얼마나 많은 상업적 생태계를 원하는지에 있습니다.',
         columns: ['플러그인', '최적 용도', '로컬 백엔드', '가격', '받기'],
         rows: [
-          { '플러그인': 'Cline', '최적 용도': '대부분 사용자/에이전트 작업', '로컬 백엔드': 'Ollama, LM Studio, 30개+ API', '가격': '무료(BYOK) / 월 $9.99부터', '받기': '[무료 설치 →](https://github.com/cline/cline)' },
-          { '플러그인': 'Bodega One Code', '최적 용도': '오프라인/에어갭/컴플라이언스', '로컬 백엔드': 'Ollama, LM Studio, llama.cpp 등 10개+', '가격': '무료(개인) / 일회성 $39', '받기': '[무료로 사용해보기 →](https://bodegaone.ai)' },
+          { '플러그인': 'Cline', '최적 용도': '대부분 사용자/에이전트 작업', '로컬 백엔드': 'Ollama, LM Studio, 30개+ API', '가격': '무료(BYOK)', '받기': '[무료 설치 →](https://github.com/cline/cline)' },
+          { '플러그인': 'Bodega One Code', '최적 용도': '오프라인/에어갭/컴플라이언스', '로컬 백엔드': 'Ollama, LM Studio, llama.cpp 등 10개+', '가격': '무료(오픈 베타)', '받기': '[무료로 사용해보기 →](https://bodegaone.ai)' },
           { '플러그인': 'Continue(레거시)', '최적 용도': '기존 Continue 사용자 전용', '로컬 백엔드': 'Ollama, LM Studio, llama.cpp', '가격': '무료(유지보수 종료)', '받기': '[Continue.dev →](https://continue.dev)' },
           { '플러그인': 'Tabby', '최적 용도': '가장 빠른 셀프호스팅 자동완성', '로컬 백엔드': '자체 추론 서버(1–3B)', '가격': '무료, 오픈소스', '받기': '[무료로 셀프호스팅 →](https://tabby.tabbyml.com)' },
           { '플러그인': 'Aider', '최적 용도': '터미널 + git 워크플로', '로컬 백엔드': 'Ollama, LM Studio, OpenAI 호환', '가격': '무료, 오픈소스', '받기': '[무료 설치 →](https://aider.chat)' },
-          { '플러그인': 'Cursor', '최적 용도': '완성도 높은 IDE, 클라우드+로컬 혼합', '로컬 백엔드': 'Ollama, LM Studio(Custom API)', '가격': '무료 / 월 $8–$200', '받기': '[무료로 시작 →](https://cursor.com)' },
+          { '플러그인': 'Grok Build(구 Cursor)', '최적 용도': '완성도 높은 IDE, 클라우드+로컬 혼합', '로컬 백엔드': 'Ollama, LM Studio(Custom API)', '가격': '무료 / 월 $8–$200', '받기': '[무료로 시작 →](https://cursor.com)' },
         ],
         note: '아직 로컬 모델을 실행하고 있지 않다면 이 6가지 모두 건너뛰어도 됩니다 — 먼저 하드웨어와 백엔드(Ollama 또는 LM Studio)를 고른 뒤 이 표로 돌아오세요. 위의 모든 링크는 현재 제휴 관계가 없는 일반 제품 링크입니다 — 이 페이지 상단의 공개 안내를 참고하세요.',
       },
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cline으로 시작하기: 다음 2분 안에 설치 완료',
         content: 'Cline은 이 페이지의 기본 추천 도구입니다. 그 이유와 지금 바로 설치하는 방법을 안내합니다.',
         items: [
-          '**무료이며 오픈소스** — 자신의 API 키를 사용하거나 로컬 엔드포인트를 지정할 수 있으며 강제 구독이 없습니다(월 $9.99부터인 ClinePass는 선택 사항으로, 자체 API 키 없이 관리형 라우팅을 원할 때 사용).',
+          '**무료이며 오픈소스** — 자신의 API 키를 사용하거나 로컬 엔드포인트를 지정할 수 있으며 강제 구독이 없습니다 (2026년 12월 16일 Replit이 Cline을 인수했습니다. Cline 계정, 크레딧, ClinePass는 2027년 1월 15일에 종료되지만 오픈 소스 확장은 자체 제공업체나 로컬 모델로 계속 작동합니다([Cline 공지](https://docs.cline.bot/joining-replit))).',
           '**VS Code와 JetBrains 전체 제품군에서 작동** — IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, DataGrip.',
           '**Ollama와 LM Studio에 네이티브로 연동** — 그 외 30개 이상의 OpenAI 호환 제공업체도 지원하며 클라우드 의존이 필요 없습니다.',
           '**진정한 에이전트 기능** — 단순 인라인 자동완성이 아니라 파일을 읽고 쓰며, 터미널 명령을 실행하고, MCP 도구를 사용합니다.',
@@ -1998,8 +1998,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**완전 오프라인, 에어갭, 또는 컴플라이언스 요건이 있다면** → [Bodega One Code](https://bodegaone.ai) — 클라우드 요소가 전혀 없는 독립형 IDE.',
           '**팀을 위한 셀프호스팅 최고속 자동완성** → [Tabby](https://tabby.tabbyml.com) — 자체 추론 서버, 200ms 미만 완성.',
           '**터미널 우선, git 인식 워크플로** → [Aider](https://aider.chat) — 멀티 파일 편집, 자동 커밋.',
-          '**완성도 높은 상업용 IDE에 가끔 로컬 옵션도 원한다면** → [Cursor](https://cursor.com) — 설계상 클라우드 우선이며, Custom API 설정에서 Ollama/LM Studio로 로컬 모델 사용 가능.',
-          '**이미 Continue를 사용 중이라면** → 여전히 설치·실행됩니다(Ollama, BYO-LLM)만, 2026년 6월 Cursor 인수 이후 유지보수가 종료되었습니다 — 급하게 서두를 필요는 없지만 편할 때 Cline으로 이전을 계획하세요.',
+          '**완성도 높은 상업용 IDE에 가끔 로컬 옵션도 원한다면** → [Grok Build(구 Cursor)](https://cursor.com) — 설계상 클라우드 우선이며, Custom API 설정에서 Ollama/LM Studio로 로컬 모델 사용 가능.',
+          '**이미 Continue를 사용 중이라면** → 여전히 설치·실행됩니다(Ollama, BYO-LLM)만, 2026년 6월 Grok Build(구 Cursor) 인수 이후 유지보수가 종료되었습니다 — 급하게 서두를 필요는 없지만 편할 때 Cline으로 이전을 계획하세요.',
         ],
       },
       rankedList: {
@@ -2007,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline은 Ollama를 네이티브로 지원하고 VS Code와 JetBrains 양쪽에서 작동하며 클라우드 의존 없이 에이전트 기반 파일 편집과 MCP 도구를 추가한다는 점에서 2026년 로컬 LLM을 위한 최고의 IDE 플러그인입니다 — 이전 1위였던 Continue는 2026년 6월 Cursor에 인수되어 더 이상 활발히 개발되지 않습니다.',
+            text: 'Cline은 Ollama를 네이티브로 지원하고 VS Code와 JetBrains 양쪽에서 작동하며 클라우드 의존 없이 에이전트 기반 파일 편집과 MCP 도구를 추가한다는 점에서 2026년 로컬 LLM을 위한 최고의 IDE 플러그인입니다 — 이전 1위였던 Continue는 2026년 6월 Grok Build(구 Cursor)에 인수되어 더 이상 활발히 개발되지 않습니다.',
           },
           {
             type: 'plain-terms',
@@ -2018,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — 종합 최고(무료, 오픈소스, 활발히 유지보수)',
-            content: 'Cline(이전 이름 Claude Dev)은 2026년 로컬 LLM을 위해 가장 잘 유지보수되는 에이전트 기반 코딩 플러그인입니다 — 2026년 6월 Continue가 Cursor에 인수된 이후 1위 자리를 차지했습니다. 파일을 읽고 쓰며, 터미널 명령을 실행하고, (브라우저 도구를 통해) 웹을 탐색하며, MCP 서버를 사용할 수 있습니다. Ollama + Qwen2.5-Coder 32B와 함께 사용하면 Cline은 프롬프트 하나로 전체 기능을 구현할 수 있습니다. 제한 사항: 신뢰할 수 있는 다단계 에이전트 작업에는 32B 모델이 필요합니다(14B 모델은 단순 작업에 적합). 가격: 무료(BYOK — Anthropic, OpenAI, 또는 30개 이상 제공업체의 API 키 사용); API 키 없이 관리형 라우팅을 원한다면 ClinePass 월 $9.99(첫 달 할인가 $4.99); Teams는 사용자당 월 $20(첫 10석 무료). VS Code와 JetBrains 전체 제품군: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, DataGrip. 호환 백엔드: Ollama, LM Studio, LiteLLM 프록시, 그리고 30개 이상의 클라우드 제공업체. VS Code, JetBrains 및 기타 에디터를 합쳐 500만 건 이상 설치되었습니다.',
+            content: 'Cline(이전 이름 Claude Dev)은 2026년 로컬 LLM을 위해 가장 잘 유지보수되는 에이전트 기반 코딩 플러그인입니다 — 2026년 6월 Continue가 Grok Build(구 Cursor)에 인수된 이후 1위 자리를 차지했습니다. 파일을 읽고 쓰며, 터미널 명령을 실행하고, (브라우저 도구를 통해) 웹을 탐색하며, MCP 서버를 사용할 수 있습니다. Ollama + Qwen2.5-Coder 32B와 함께 사용하면 Cline은 프롬프트 하나로 전체 기능을 구현할 수 있습니다. 제한 사항: 신뢰할 수 있는 다단계 에이전트 작업에는 32B 모델이 필요합니다(14B 모델은 단순 작업에 적합). 가격: 무료(BYOK: 자체 API 키 또는 로컬 모델). 2026년 12월 16일 Replit이 Cline을 인수했습니다. Cline 계정, 크레딧, ClinePass는 2027년 1월 15일에 종료되지만 오픈 소스 확장은 자체 제공업체나 로컬 모델로 계속 작동합니다([Cline 공지](https://docs.cline.bot/joining-replit)). VS Code와 JetBrains 전체 제품군: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, DataGrip. 호환 백엔드: Ollama, LM Studio, LiteLLM 프록시, 그리고 30개 이상의 클라우드 제공업체. VS Code, JetBrains 및 기타 에디터를 합쳐 500만 건 이상 설치되었습니다.',
             affiliateLinks: [
               { label: 'VS Code Marketplace에서 Cline 받기(무료)', url: 'https://github.com/cline/cline' },
             ],
@@ -2026,15 +2026,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — 코딩 에이전트를 내장한 최고의 무료 로컬 우선 IDE',
-            content: 'Bodega One Code는 기존 편집기에 추가된 어시스턴트가 아니라 처음부터 코딩 에이전트를 중심으로 설계된 로컬 우선 AI IDE입니다. Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX를 비롯한 10개 이상의 백엔드에서 BYOL(bring-your-own-LLM)을 지원하며, 원한다면 클라우드 제공업체에 직접 연결할 수도 있습니다. 어떤 백엔드를 지정하든 에이전트는 계획, 편집, 실행을 모두 해당 모델을 기준으로 수행하며 특정 제공업체에 종속되지 않습니다. 애플리케이션 전체가 사용자의 기기에서 실행되며, 아웃바운드 네트워크 연결을 차단하는 완전한 오프라인·에어갭 모드를 갖추고 있어 텔레메트리나 모델 호출이 기기 밖으로 전혀 나가지 않으므로, Cursor나 GitHub Copilot처럼 클라우드 연결이 필요한 도구가 전혀 작동할 수 없는 네트워크 격리 환경에서도 사용할 수 있습니다. 가격: 현재 진행 중인 오픈 베타 기간에는 개인 사용이 무료이며 당분간 상업적 사용 권한도 포함됩니다. 정식 출시 시 일회성 유료 Pro 등급(가격 미정)이 예정되어 있으며 영구 상업적 사용 권한, 무제한 워크스페이스, 두 번째 기기 사용 권한이 추가되지만 아직 구매할 수 없습니다. 구독이 없고 로컬 모델 사용에 대한 사용량 측정도 없습니다. 규제 산업, 정부·국방 관련 계약업체, 코드를 제3자 서버로 전송하는 것을 보안 정책으로 금지하는 팀 — 애초에 로컬 추론을 찾는 바로 그 대상 — 에 적합합니다. VS Code에 추가하는 플러그인인 Cline과 비교하면, Bodega One Code는 처음부터 에이전트를 중심으로 설계된 독립형 IDE입니다. 이미 VS Code를 사용 중인 팀에는 Cline이 더 쉽게 도입할 수 있는 선택지이며, 처음부터 시작하거나 확실한 오프라인 운영이 필요한 팀에는 Bodega One Code가 그 목적에 맞게 만들어진 환경을 제공합니다.',
+            content: 'Bodega One Code는 기존 편집기에 추가된 어시스턴트가 아니라 처음부터 코딩 에이전트를 중심으로 설계된 로컬 우선 AI IDE입니다. Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All, MLX를 비롯한 10개 이상의 백엔드에서 BYOL(bring-your-own-LLM)을 지원하며, 원한다면 클라우드 제공업체에 직접 연결할 수도 있습니다. 어떤 백엔드를 지정하든 에이전트는 계획, 편집, 실행을 모두 해당 모델을 기준으로 수행하며 특정 제공업체에 종속되지 않습니다. 애플리케이션 전체가 사용자의 기기에서 실행되며, 아웃바운드 네트워크 연결을 차단하는 완전한 오프라인·에어갭 모드를 갖추고 있어 텔레메트리나 모델 호출이 기기 밖으로 전혀 나가지 않으므로, Grok Build(구 Cursor)나 GitHub Copilot처럼 클라우드 연결이 필요한 도구가 전혀 작동할 수 없는 네트워크 격리 환경에서도 사용할 수 있습니다. 가격: 현재 오픈 베타 기간에는 상업적 사용을 포함해 무료이며 구독이 없습니다([Bodega One 가격](https://www.bodegaone.ai/pricing), 2026년 12월 26일 확인). 규제 산업, 정부·국방 관련 계약업체, 코드를 제3자 서버로 전송하는 것을 보안 정책으로 금지하는 팀 — 애초에 로컬 추론을 찾는 바로 그 대상 — 에 적합합니다. VS Code에 추가하는 플러그인인 Cline과 비교하면, Bodega One Code는 처음부터 에이전트를 중심으로 설계된 독립형 IDE입니다. 이미 VS Code를 사용 중인 팀에는 Cline이 더 쉽게 도입할 수 있는 선택지이며, 처음부터 시작하거나 확실한 오프라인 운영이 필요한 팀에는 Bodega One Code가 그 목적에 맞게 만들어진 환경을 제공합니다.',
             affiliateLinks: [
               { label: 'Bodega One Code(무료, 공식 사이트)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — 여전히 작동하지만 더 이상 유지보수되지 않음 [2026년 6월 Cursor에 인수됨 — 최종 버전 v2.0.0-vscode]',
-            content: '2026년 6월 Cursor에 인수되기 전까지 Continue는 로컬 LLM을 위한 대표적인 오픈소스 AI 코딩 어시스턴트였습니다. Ollama, LM Studio, llama.cpp, 그리고 모든 OpenAI 호환 API에 연결됩니다. 기능: 인라인 채팅(Cmd+L), 자동완성(Tab), MCP(모델 컨텍스트 프로토콜) 도구, 코드베이스 인덱싱, 사용자 지정 슬래시 명령. VS Code 확장은 200만 건 이상 설치되었습니다. JetBrains 플러그인은 IntelliJ IDEA, PyCharm, GoLand, WebStorm, Rider에서 작동합니다 — CLion과 RustRover는 지원하지 않습니다. 추천 로컬 모델: Qwen2.5-Coder 14B(코딩), Llama 3.1 8B(채팅). 설정: 확장 설치, 제공업체를 Ollama로 설정, 모델 선택 — 2분이면 끝납니다. 참고(2026년 6월): Continue는 Cursor에 인수되었습니다. 2026년 6월 19일 출시된 v2.0.0-vscode가 최종 버전이며, GitHub 저장소는 이제 읽기 전용이고, Continue가 호스팅하던 클라우드 데이터는 2026년 7월 15일 이후 삭제되었습니다. 확장은 여전히 Ollama와 BYO-LLM으로 완전히 오프라인 작동하지만 원래 팀의 추가 개발은 없습니다. 커뮤니티 포크는 활발히 활동 중입니다.',
+            title: 'Continue — 여전히 작동하지만 더 이상 유지보수되지 않음 [2026년 6월 Grok Build(구 Cursor)에 인수됨 — 최종 버전 v2.0.0-vscode]',
+            content: '2026년 6월 Grok Build(구 Cursor)에 인수되기 전까지 Continue는 로컬 LLM을 위한 대표적인 오픈소스 AI 코딩 어시스턴트였습니다. Ollama, LM Studio, llama.cpp, 그리고 모든 OpenAI 호환 API에 연결됩니다. 기능: 인라인 채팅(Cmd+L), 자동완성(Tab), MCP(모델 컨텍스트 프로토콜) 도구, 코드베이스 인덱싱, 사용자 지정 슬래시 명령. VS Code 확장은 200만 건 이상 설치되었습니다. JetBrains 플러그인은 IntelliJ IDEA, PyCharm, GoLand, WebStorm, Rider에서 작동합니다 — CLion과 RustRover는 지원하지 않습니다. 추천 로컬 모델: Qwen2.5-Coder 14B(코딩), Llama 3.1 8B(채팅). 설정: 확장 설치, 제공업체를 Ollama로 설정, 모델 선택 — 2분이면 끝납니다. 참고(2026년 6월): Continue는 Grok Build에 인수되었습니다. 2026년 6월 19일 출시된 v2.0.0-vscode가 최종 버전이며, GitHub 저장소는 이제 읽기 전용이고, Continue가 호스팅하던 클라우드 데이터는 2026년 7월 15일 이후 삭제되었습니다. 확장은 여전히 Ollama와 BYO-LLM으로 완전히 오프라인 작동하지만 원래 팀의 추가 개발은 없습니다. 커뮤니티 포크는 활발히 활동 중입니다.',
             affiliateLinks: [
               { label: 'VS Code Marketplace에서 Continue 받기(무료)', url: 'https://continue.dev' },
             ],
@@ -2057,8 +2057,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — 로컬 모델을 지원하는 최고의 상업용 옵션',
-            content: 'Cursor는 AI 기능이 내장된 VS Code 포크입니다. Cursor는 "Custom API" 설정에서 Ollama와 LM Studio를 통해 로컬 모델을 지원합니다. 다만 Cursor의 가장 강력한 기능(웹 검색을 포함한 Agent 모드, 전체 코드베이스 인식)은 클라우드 모델이 필요합니다. 로컬 모델 연동은 채팅과 단순 완성에는 작동하지만, 로컬에서 추론이 실행되더라도 Cursor 자체는 여전히 클라우드에 연결된 애플리케이션이므로 프라이버시 중심 워크플로에서는 Cline보다 뒤처집니다. 가격: 사용량이 제한된 무료 등급(로컬 모델 사용 포함); 2026년 10월 12일부터 유료 요금제는 Plus 월 $8(Grok 모델 전용), Premium 월 $30(Plus의 4배 사용량, 선불 크레딧에서 API 정가로 Claude·GPT·Gemini 추가), Super 월 $100(15배), Ultra 월 $200(50배); Teams는 좌석당 월 $30, $100 또는 $200. 월 $20 Pro 요금제는 신규 고객에게 닫힌 레거시 요금제입니다. 참고: Cursor는 Supermaven(2024년)과 Continue.dev(2026년 6월)를 인수했습니다. SpaceX는 자사 IPO 며칠 뒤인 2026년 8월 Cursor를 600억 달러에 인수 완료했습니다 — 보도에 따르면 Cursor의 연환산 매출은 2025년 초 약 1억 달러에서 2026년 6월까지 40억 달러 이상으로 성장했습니다. 이러한 통합으로 Cursor는 AI 코딩 도구 시장에서 지배적인 상업적 세력이 되었지만, 오픈소스 대안의 장기적 향방에 대한 의문도 남깁니다.',
+            title: 'Grok Build(구 Cursor) — 로컬 모델을 지원하는 최고의 상업용 옵션',
+            content: 'Grok Build(구 Cursor)는 AI 기능이 내장된 VS Code 포크입니다. Grok Build는 "Custom API" 설정에서 Ollama와 LM Studio를 통해 로컬 모델을 지원합니다. 다만 Grok Build의 가장 강력한 기능(웹 검색을 포함한 Agent 모드, 전체 코드베이스 인식)은 클라우드 모델이 필요합니다. 로컬 모델 연동은 채팅과 단순 완성에는 작동하지만, 로컬에서 추론이 실행되더라도 Grok Build 자체는 여전히 클라우드에 연결된 애플리케이션이므로 프라이버시 중심 워크플로에서는 Cline보다 뒤처집니다. 가격: 사용량이 제한된 무료 등급(로컬 모델 사용 포함); 2026년 10월 12일부터 유료 요금제는 Plus 월 $8(Grok 모델 전용), Premium 월 $30(Plus의 4배 사용량, 선불 크레딧에서 API 정가로 Claude·GPT·Gemini 추가), Super 월 $100(15배), Ultra 월 $200(50배); Teams는 좌석당 월 $30, $100 또는 $200. 월 $20 Pro 요금제는 신규 고객에게 닫힌 레거시 요금제입니다. 참고: Grok Build는 Supermaven(2024년)과 Continue.dev(2026년 6월)를 인수했습니다. SpaceX는 자사 IPO 며칠 뒤인 2026년 8월 Grok Build를 600억 달러에 인수 완료했습니다 — 보도에 따르면 Grok Build의 연환산 매출은 2025년 초 약 1억 달러에서 2026년 6월까지 40억 달러 이상으로 성장했습니다. 이러한 통합으로 Grok Build는 AI 코딩 도구 시장에서 지배적인 상업적 세력이 되었지만, 오픈소스 대안의 장기적 향방에 대한 의문도 남깁니다.',
             pros: [
               '완성도 높고 익숙한 VS Code 포크 — 기존 VS Code 사용자에게는 학습 곡선이 거의 없음',
               'Custom API 설정을 통해 Ollama 또는 LM Studio로 로컬 모델 사용 가능',
@@ -2069,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '현재 SpaceX/xAI 소유 — 독립 오픈소스 도구와는 근본적으로 다른 공급업체 성격',
             ],
             affiliateLinks: [
-              { label: 'Cursor로 무료 시작', url: 'https://cursor.com' },
+              { label: 'Grok Build(구 Cursor)로 무료 시작', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -2110,11 +2110,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플러그인': 'Continue (레거시)', '최고의 코딩 모델 (로컬)': 'Qwen2.5-Coder 14B Q8', '최고의 채팅 모델 (로컬)': 'Llama 3.1 8B Q4', '최소 VRAM': '16 GB' },
           { '플러그인': 'Tabby', '최고의 코딩 모델 (로컬)': 'StarCoder2-7B (내장)', '최고의 채팅 모델 (로컬)': 'N/A (코드 전용)', '최소 VRAM': '8 GB' },
           { '플러그인': 'Aider', '최고의 코딩 모델 (로컬)': 'Qwen2.5-Coder 14B (에디터)', '최고의 채팅 모델 (로컬)': 'Qwen2.5-Coder 32B (아키텍트)', '최소 VRAM': '16–24 GB' },
-          { '플러그인': 'Cursor', '최고의 코딩 모델 (로컬)': 'DeepSeek-Coder-V2 (Ollama 경유)', '최고의 채팅 모델 (로컬)': 'Qwen3 14B', '최소 VRAM': '16 GB' },
+          { '플러그인': 'Grok Build(구 Cursor)', '최고의 코딩 모델 (로컬)': 'DeepSeek-Coder-V2 (Ollama 경유)', '최고의 채팅 모델 (로컬)': 'Qwen3 14B', '최소 VRAM': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-ko.webp',
         imageCaption: 'IDE 플러그인별 최고의 로컬 모델 -- 코딩 모델과 최소 VRAM',
-        note: '이 모델들을 위한 하드웨어가 필요하신가요? 8 GB VRAM이면 Tabby의 소형 완성 모델을 감당할 수 있습니다. 16 GB면 대부분의 14B 코딩 모델(Continue, Aider 에디터 모드, Cursor의 로컬 옵션)을 처리할 수 있습니다. 24 GB 이상은 Cline이나 Aider 아키텍트 모드로 신뢰할 수 있는 32B 에이전트 작업을 하기 위한 현실적인 최소 사양입니다. 전체 추천 사양은 [로컬 LLM을 위한 최고의 GPU](/ko/local-llms/best-gpus-for-local-llms)를, 16 GB 미만으로 시작한다면 [로컬 LLM을 위한 최고의 저예산 GPU](/ko/local-llms/best-budget-gpus-local-llm)를 참고하세요.',
+        note: '이 모델들을 위한 하드웨어가 필요하신가요? 8 GB VRAM이면 Tabby의 소형 완성 모델을 감당할 수 있습니다. 16 GB면 대부분의 14B 코딩 모델(Continue, Aider 에디터 모드, Grok Build(구 Cursor)의 로컬 옵션)을 처리할 수 있습니다. 24 GB 이상은 Cline이나 Aider 아키텍트 모드로 신뢰할 수 있는 32B 에이전트 작업을 하기 위한 현실적인 최소 사양입니다. 전체 추천 사양은 [로컬 LLM을 위한 최고의 GPU](/ko/local-llms/best-gpus-for-local-llms)를, 16 GB 미만으로 시작한다면 [로컬 LLM을 위한 최고의 저예산 GPU](/ko/local-llms/best-budget-gpus-local-llm)를 참고하세요.',
       },
       lmStudioPlugins: {
         title: '최고의 LM Studio 플러그인(IDE 플러그인과는 다릅니다)',
@@ -2131,7 +2131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Continue가 로컬 사용에서 GitHub Copilot을 완전히 대체할 수 있습니까?',
-            a: '2026년 6월 기준 Continue는 Cursor에 인수되었으며 v2.0.0-vscode(2026년 6월 19일 출시)가 최종 릴리스입니다. 저장소는 읽기 전용이며 Continue가 호스팅하던 클라우드 데이터는 2026년 7월 15일 이후 삭제되었습니다. 확장은 여전히 Ollama와 BYO-LLM으로 오프라인 설치·실행이 가능하지만 원래 팀의 추가 개발은 없습니다. 유지보수되는 오픈소스 대안으로는 Cline이 권장되는 대체재입니다 — 동일한 BYOK 모델을 제공하고, VS Code와 JetBrains 전체 제품군에서 작동하며, 에이전트 기반 파일 편집을 추가로 제공합니다. GitHub Copilot Pro는 월 $10에 월 $15 상당의 AI 크레딧을 제공하며, Cline은 자신의 API 키만 있으면 무료입니다.',
+            a: '2026년 6월 기준 Continue는 Grok Build(구 Cursor)에 인수되었으며 v2.0.0-vscode(2026년 6월 19일 출시)가 최종 릴리스입니다. 저장소는 읽기 전용이며 Continue가 호스팅하던 클라우드 데이터는 2026년 7월 15일 이후 삭제되었습니다. 확장은 여전히 Ollama와 BYO-LLM으로 오프라인 설치·실행이 가능하지만 원래 팀의 추가 개발은 없습니다. 유지보수되는 오픈소스 대안으로는 Cline이 권장되는 대체재입니다 — 동일한 BYOK 모델을 제공하고, VS Code와 JetBrains 전체 제품군에서 작동하며, 에이전트 기반 파일 편집을 추가로 제공합니다. GitHub Copilot Pro는 월 $10에 월 $15 상당의 AI 크레딧을 제공하며, Cline은 자신의 API 키만 있으면 무료입니다.',
           },
           {
             q: '멀티 파일 리팩터링에 가장 적합한 플러그인은 무엇입니까?',
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Cline은 PyCharm, Rider, GoLand, WebStorm, CLion, RustRover에서 작동합니까?',
-            a: '네 — JetBrains Marketplace에서 설치하는 Cline의 JetBrains 플러그인은 JetBrains 전체 제품군을 지원합니다: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, DataGrip. VS Code 버전과 동일한 Ollama 또는 LM Studio 제공업체 설정을 구성하면 됩니다. Continue의 JetBrains 플러그인(2026년 6월 Cursor 인수 이후 유지보수 종료)은 IntelliJ IDEA, PyCharm, GoLand, WebStorm, Rider로 더 좁은 범위를 지원하며 CLion과 RustRover는 지원하지 않습니다.',
+            a: '네 — JetBrains Marketplace에서 설치하는 Cline의 JetBrains 플러그인은 JetBrains 전체 제품군을 지원합니다: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine, DataGrip. VS Code 버전과 동일한 Ollama 또는 LM Studio 제공업체 설정을 구성하면 됩니다. Continue의 JetBrains 플러그인(2026년 6월 Grok Build(구 Cursor) 인수 이후 유지보수 종료)은 IntelliJ IDEA, PyCharm, GoLand, WebStorm, Rider로 더 좁은 범위를 지원하며 CLion과 RustRover는 지원하지 않습니다.',
           },
           {
             q: '어떤 JetBrains IDE가 로컬 LLM 플러그인을 지원합니까?',
@@ -2155,11 +2155,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'GDPR, HIPAA, 에어갭 환경에서 완전히 오프라인으로 작동하는 도구는 어느 것입니까?',
-            a: 'Bodega One Code는 바로 이를 위해 만들어졌습니다: 로컬 모델을 사용한 완전한 오프라인 작동에 더해, 모든 아웃바운드 네트워크 연결을 차단해 텔레메트리나 모델 호출이 기기 밖으로 전혀 나가지 않는 에어갭 모드를 갖추고 있습니다. Cline, Continue, Tabby, Aider도 클라우드 API 대신 로컬 백엔드(Ollama, LM Studio, 또는 셀프호스팅 Tabby 서버)를 가리키기만 하면 모두 완전히 오프라인으로 작동합니다 — 이 설정에서는 어느 것도 외부로 통신하지 않습니다. Cursor의 로컬 모델 지원(Custom API 설정을 통한)은 여전히 클라우드에 연결된 애플리케이션 내부에서 실행되므로 네트워크 격리 환경에는 적합하지 않습니다.',
+            a: 'Bodega One Code는 바로 이를 위해 만들어졌습니다: 로컬 모델을 사용한 완전한 오프라인 작동에 더해, 모든 아웃바운드 네트워크 연결을 차단해 텔레메트리나 모델 호출이 기기 밖으로 전혀 나가지 않는 에어갭 모드를 갖추고 있습니다. Cline, Continue, Tabby, Aider도 클라우드 API 대신 로컬 백엔드(Ollama, LM Studio, 또는 셀프호스팅 Tabby 서버)를 가리키기만 하면 모두 완전히 오프라인으로 작동합니다 — 이 설정에서는 어느 것도 외부로 통신하지 않습니다. Grok Build(구 Cursor)의 로컬 모델 지원(Custom API 설정을 통한)은 여전히 클라우드에 연결된 애플리케이션 내부에서 실행되므로 네트워크 격리 환경에는 적합하지 않습니다.',
           },
           {
             q: 'Bodega One Code란 무엇이며 Cline과 어떻게 다릅니까?',
-            a: 'Bodega One Code는 코딩 에이전트를 내장한 독립형 로컬 우선 AI IDE로, 현재 진행 중인 오픈 베타 기간에는 개인 사용이 무료입니다 — VS Code나 JetBrains에 추가하는 플러그인인 Cline과 달리, Bodega One Code는 처음부터 에이전트를 중심으로 설계된 완전한 IDE입니다. 10개 이상의 백엔드에서 BYOL(bring-your-own-LLM)을 지원하며, 에어갭 지원과 함께 완전히 오프라인으로 작동합니다. 상업적 사용을 위한 유료 일회성 Pro 등급이 계획되어 있지만 아직 구매할 수 없습니다. 클라우드 연결 편집기를 전혀 사용할 수 없는 규제 환경이나 네트워크 격리 환경에 적합합니다.',
+            a: 'Bodega One Code는 코딩 에이전트를 내장한 독립형 로컬 우선 AI IDE로, 현재 진행 중인 오픈 베타 기간에는 상업적 사용을 포함해 무료입니다 — VS Code나 JetBrains에 추가하는 플러그인인 Cline과 달리, Bodega One Code는 처음부터 에이전트를 중심으로 설계된 완전한 IDE입니다. 10개 이상의 백엔드에서 BYOL(bring-your-own-LLM)을 지원하며, 에어갭 지원과 함께 완전히 오프라인으로 작동합니다. 클라우드 연결 편집기를 전혀 사용할 수 없는 규제 환경이나 네트워크 격리 환경에 적합합니다.',
           },
         ],
       },
@@ -2171,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**완전 오프라인/컴플라이언스에 최고** → [Bodega One Code](https://bodegaone.ai) — 독립형 IDE, 클라우드 요소 없음.',
           '**자동완성 최고** → [Tabby](https://tabby.tabbyml.com) — 셀프호스팅, 200ms 미만.',
           '**터미널 워크플로 최고** → [Aider](https://aider.chat) — git 인식, 멀티 파일.',
-          '**상업용 IDE 최고** → [Cursor](https://cursor.com) — 무료 등급으로 시작하고 Ollama/LM Studio로 로컬 모델을 추가하세요.',
+          '**상업용 IDE 최고** → [Grok Build(구 Cursor)](https://cursor.com) — 무료 등급으로 시작하고 Ollama/LM Studio로 로컬 모델을 추가하세요.',
         ],
       },
       relatedReading: {
@@ -2196,7 +2196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Continue가 로컬 사용에서 GitHub Copilot을 완전히 대체할 수 있습니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '2026년 6월 기준 Continue는 Cursor에 인수되었으며 v2.0.0-vscode가 최종 버전입니다(저장소 읽기 전용, 클라우드 데이터는 2026년 7월 15일 이후 삭제). 확장은 여전히 Ollama로 오프라인 작동하지만, 이제 Cline이 권장되는 유지보수 중인 오픈소스 대안입니다 — BYOK로 무료이며 VS Code와 JetBrains 전체 제품군에서 작동하고 에이전트 기반 파일 편집을 추가로 제공합니다.',
+            text: '2026년 6월 기준 Continue는 Grok Build(구 Cursor)에 인수되었으며 v2.0.0-vscode가 최종 버전입니다(저장소 읽기 전용, 클라우드 데이터는 2026년 7월 15일 이후 삭제). 확장은 여전히 Ollama로 오프라인 작동하지만, 이제 Cline이 권장되는 유지보수 중인 오픈소스 대안입니다 — BYOK로 무료이며 VS Code와 JetBrains 전체 제품군에서 작동하고 에이전트 기반 파일 편집을 추가로 제공합니다.',
           },
         },
         {
@@ -2220,7 +2220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'GDPR, HIPAA, 에어갭 환경에서 완전히 오프라인으로 작동하는 도구는 어느 것입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code는 전용 에어갭 모드와 함께 바로 이를 위해 만들어졌습니다. Cline, Continue, Tabby, Aider도 로컬 백엔드(Ollama, LM Studio, 또는 셀프호스팅 서버)를 가리키면 완전히 오프라인으로 작동합니다. Cursor는 로컬 모델을 사용해도 여전히 클라우드에 연결된 애플리케이션이므로 네트워크 격리 환경에는 적합하지 않습니다.',
+            text: 'Bodega One Code는 전용 에어갭 모드와 함께 바로 이를 위해 만들어졌습니다. Cline, Continue, Tabby, Aider도 로컬 백엔드(Ollama, LM Studio, 또는 셀프호스팅 서버)를 가리키면 완전히 오프라인으로 작동합니다. Grok Build(구 Cursor)는 로컬 모델을 사용해도 여전히 클라우드에 연결된 애플리케이션이므로 네트워크 격리 환경에는 적합하지 않습니다.',
           },
         },
         {
@@ -2228,7 +2228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Bodega One Code란 무엇이며 Cline과 어떻게 다릅니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code는 코딩 에이전트를 내장한 독립형 로컬 우선 AI IDE로, 현재 오픈 베타 기간에는 개인 사용이 무료이며 10개 이상의 백엔드에서 BYOL(bring-your-own-LLM)을 지원하고 완전한 오프라인/에어갭 작동을 제공합니다. VS Code나 JetBrains에 추가하는 플러그인인 Cline과 달리, 처음부터 에이전트를 중심으로 설계된 완전한 IDE입니다.',
+            text: 'Bodega One Code는 코딩 에이전트를 내장한 독립형 로컬 우선 AI IDE로, 현재 오픈 베타 기간에는 상업적 사용을 포함해 무료이며 10개 이상의 백엔드에서 BYOL(bring-your-own-LLM)을 지원하고 완전한 오프라인/에어갭 작동을 제공합니다. VS Code나 JetBrains에 추가하는 플러그인인 Cline과 달리, 처음부터 에이전트를 중심으로 설계된 완전한 IDE입니다.',
           },
         },
       ],
@@ -2241,17 +2241,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: '종합 최고 — 활발히 유지보수, 에이전트 기능, VS Code + JetBrains 전체 제품군, 무료 BYOK' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: '개인 사용은 무료인 최고의 로컬 우선 IDE — 코딩 에이전트 내장, BYOL, 완전한 오프라인/에어갭 지원' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: '여전히 작동하지만 2026년 6월 Cursor 인수 이후 유지보수 종료' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: '무료 최고의 로컬 우선 IDE — 코딩 에이전트 내장, BYOL, 완전한 오프라인/에어갭 지원' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: '여전히 작동하지만 2026년 6월 Grok Build(구 Cursor) 인수 이후 유지보수 종료' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: '최고의 셀프호스팅 자동완성 — 1–3B FIM 모델, 모든 에디터 지원' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: '최고의 터미널 네이티브 도구 — git 인식, 멀티 파일, 오픈소스' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: '최고의 상업용 — 무료 등급 + 로컬 모델 지원, 월 $8부터' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build(구 Cursor)', description: '최고의 상업용 — 무료 등급 + 로컬 모델 지원, 월 $8부터' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: '2026년 최고의 로컬 LLM IDE 플러그인 (VS Code, JetBrains & LM Studio)',
-      description: 'VS Code, JetBrains 전체 제품군, LM Studio에서 로컬 LLM을 사용하기 위한 Cline, Bodega One Code, Continue, Tabby, Aider, Cursor 순위 비교. 비교표, 설정 가이드, 모델 추천, 하드웨어 안내를 포함합니다.',
+      description: 'VS Code, JetBrains 전체 제품군, LM Studio에서 로컬 LLM을 사용하기 위한 Cline, Bodega One Code, Continue, Tabby, Aider, Grok Build(구 Cursor) 순위 비교. 비교표, 설정 가이드, 모델 추천, 하드웨어 안내를 포함합니다.',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       datePublished: '2026-05-26',
       dateModified: '2026-08-25',
@@ -2277,17 +2277,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**Cline (VS Code + JetBrains) é a melhor IDE gratuita para LLMs locais em 2026: conecta-se nativamente ao Ollama e ao LM Studio (além de qualquer API compatível com OpenAI), oferece edição agêntica de arquivos, comandos de terminal e ferramentas MCP, e roda inteiramente no seu hardware. Nota: o Continue.dev (anteriormente classificado em #1) foi adquirido pela Cursor em junho de 2026 — a v2.0.0-vscode é sua versão final e o repositório agora é somente leitura.**',
+    leadAnswerBlock: '**Cline (VS Code + JetBrains) é a melhor IDE gratuita para LLMs locais em 2026: conecta-se nativamente ao Ollama e ao LM Studio (além de qualquer API compatível com OpenAI), oferece edição agêntica de arquivos, comandos de terminal e ferramentas MCP, e roda inteiramente no seu hardware. Nota: o Continue.dev (anteriormente classificado em #1) foi adquirido pela Grok Build (antes Cursor) em junho de 2026 — a v2.0.0-vscode é sua versão final e o repositório agora é somente leitura.**',
     quickAnswerTop: {
       question: 'Qual é o melhor plugin de IDE para executar modelos de IA locais enquanto você programa?',
-      answer: 'Cline (gratuito, open-source, BYOK) é o melhor plugin de IDE para Ollama, LM Studio e LLMs locais em 2026 — depois que o Continue.dev foi adquirido pela Cursor em junho de 2026 e seu repositório congelado na v2.0.0-vscode. O Cline funciona no VS Code e em toda a família JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), com edição agêntica de arquivos e ferramentas MCP. Para uso totalmente offline ou sob exigência de conformidade, o Bodega One Code é a opção mais forte. Para apenas autocompletar, Tabby é a opção mais leve. Aider funciona melhor no terminal.',
+      answer: 'Cline (gratuito, open-source, BYOK) é o melhor plugin de IDE para Ollama, LM Studio e LLMs locais em 2026 — depois que o Continue.dev foi adquirido pela Grok Build (antes Cursor) em junho de 2026 e seu repositório congelado na v2.0.0-vscode. O Cline funciona no VS Code e em toda a família JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), com edição agêntica de arquivos e ferramentas MCP. Para uso totalmente offline ou sob exigência de conformidade, o Bodega One Code é a opção mais forte. Para apenas autocompletar, Tabby é a opção mais leve. Aider funciona melhor no terminal.',
       bullets: [
-        'Cline: melhor no geral, mantido ativamente — lê/escreve arquivos, executa comandos de terminal, usa ferramentas MCP, VS Code + toda a família JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), gratuito (BYOK) ou ClinePass a partir de $9,99/mês',
-        'Bodega One Code: IDE independente local-first gratuita para uso pessoal (não é um plugin) — agente de codificação integrado, bring-your-own-LLM, suporte completo offline/air-gap, $39 pagamento único para o nível comercial (ainda não disponível para compra)',
-        'Continue: ainda instala e roda, mas sem manutenção (adquirido pela Cursor em junho de 2026, v2.0.0-vscode final, dados na nuvem excluídos após 15 de julho de 2026) — roda com Ollama, sem novos desenvolvimentos',
+        'Cline: melhor no geral, mantido ativamente — lê/escreve arquivos, executa comandos de terminal, usa ferramentas MCP, VS Code + toda a família JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), gratuito (BYOK); a equipe do Cline entrou na Replit em 16 de dezembro de 2026',
+        'Bodega One Code: IDE independente local-first gratuita (não é um plugin) — agente de codificação integrado, bring-your-own-LLM, suporte completo offline/air-gap, uso comercial incluído durante a beta aberta',
+        'Continue: ainda instala e roda, mas sem manutenção (adquirido pela Grok Build (antes Cursor) em junho de 2026, v2.0.0-vscode final, dados na nuvem excluídos após 15 de julho de 2026) — roda com Ollama, sem novos desenvolvimentos',
         'Tabby: melhor autocompletar self-hosted — roda seu próprio servidor de inferência, modelos de 1–3B, ~33 mil estrelas no GitHub',
         'Aider: melhor nativo de terminal — com reconhecimento de git, edições multiarquivo, mais de 44 mil estrelas no GitHub',
-        'Cursor: melhor opção comercial — nível gratuito, planos a partir de $8/mês (Plus, somente Grok), Premium $30/mês inclui Claude e GPT, modelos locais via Ollama/LM Studio Custom API',
+        'Grok Build (antes Cursor): melhor opção comercial — nível gratuito, planos a partir de $8/mês (Plus, somente Grok), Premium $30/mês inclui Claude e GPT, modelos locais via Ollama/LM Studio Custom API',
       ],
       updatedDate: '2026-08-25',
     },
@@ -2295,13 +2295,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Continue.dev foi adquirido pela Cursor (junho de 2026) — a v2.0.0-vscode é a versão final, repositório somente leitura, dados na nuvem excluídos após 15 de julho de 2026; ainda roda localmente com Ollama, mas sem manutenção',
+          'Continue.dev foi adquirido pela Grok Build (antes Cursor) (junho de 2026) — a v2.0.0-vscode é a versão final, repositório somente leitura, dados na nuvem excluídos após 15 de julho de 2026; ainda roda localmente com Ollama, mas sem manutenção',
           'Cline é agora a melhor alternativa gratuita (BYOK) mantida ativamente: VS Code + toda a família JetBrains (PyCharm, Rider, CLion, GoLand, WebStorm, RustRover), edição agêntica de arquivos, ferramentas MCP, mais de 5M de instalações',
-          'O Bodega One Code é uma IDE independente local-first gratuita para uso pessoal, com agente de codificação integrado e suporte a bring-your-own-LLM (BYOL) — operação completa offline/air-gap, sem assinatura forçada',
+          'O Bodega One Code é uma IDE independente local-first gratuita, com agente de codificação integrado e suporte a bring-your-own-LLM (BYOL) — operação completa offline/air-gap, sem assinatura forçada',
           'Tabby roda seu próprio servidor de inferência (modelos de 1–3B) — menor latência de autocompletar para times, self-hosted sob Apache 2.0',
           'Aider é a opção terminal-first — com reconhecimento de commits git, reescritas multiarquivo, mais de 44 mil estrelas no GitHub',
-          'Cursor (gratuito / Plus $8 / Premium $30 / Ultra $200 por mês) adquiriu tanto o Supermaven quanto o Continue.dev; a SpaceX concluiu a aquisição da Cursor por $60 bilhões em agosto de 2026',
-          'Todas as ferramentas funcionam totalmente offline contra um backend local (Ollama, LM Studio ou um servidor auto-hospedado); apenas o Cursor exige um app conectado à nuvem mesmo ao usar modelos locais',
+          'Grok Build (antes Cursor) (gratuito / Plus $8 / Premium $30 / Ultra $200 por mês) adquiriu tanto o Supermaven quanto o Continue.dev; a SpaceX concluiu a aquisição da Grok Build por $60 bilhões em agosto de 2026',
+          'Todas as ferramentas funcionam totalmente offline contra um backend local (Ollama, LM Studio ou um servidor auto-hospedado); apenas o Grok Build (antes Cursor) exige um app conectado à nuvem mesmo ao usar modelos locais',
         ],
       },
       buyingTable: {
@@ -2309,12 +2309,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Cada plugin aqui se conecta a um modelo local — a diferença está no tipo de codificação que você faz e em quanto ecossistema comercial você quer ao redor.',
         columns: ['Plugin', 'Melhor para', 'Backend local', 'Preço', 'Obter'],
         rows: [
-          { 'Plugin': 'Cline', 'Melhor para': 'A maioria / tarefas agênticas', 'Backend local': 'Ollama, LM Studio, 30+ APIs', 'Preço': 'Gratuito (BYOK) / a partir de $9,99/mês', 'Obter': '[Instalar grátis →](https://github.com/cline/cline)' },
-          { 'Plugin': 'Bodega One Code', 'Melhor para': 'Offline / air-gap / conformidade', 'Backend local': 'Ollama, LM Studio, llama.cpp, 10+', 'Preço': 'Gratuito (pessoal) / $39 único', 'Obter': '[Testar grátis →](https://bodegaone.ai)' },
+          { 'Plugin': 'Cline', 'Melhor para': 'A maioria / tarefas agênticas', 'Backend local': 'Ollama, LM Studio, 30+ APIs', 'Preço': 'Gratuito (BYOK)', 'Obter': '[Instalar grátis →](https://github.com/cline/cline)' },
+          { 'Plugin': 'Bodega One Code', 'Melhor para': 'Offline / air-gap / conformidade', 'Backend local': 'Ollama, LM Studio, llama.cpp, 10+', 'Preço': 'Gratuito (beta aberta)', 'Obter': '[Testar grátis →](https://bodegaone.ai)' },
           { 'Plugin': 'Continue (legado)', 'Melhor para': 'Só para usuários já existentes', 'Backend local': 'Ollama, LM Studio, llama.cpp', 'Preço': 'Gratuito (sem manutenção)', 'Obter': '[Continue.dev →](https://continue.dev)' },
           { 'Plugin': 'Tabby', 'Melhor para': 'Autocompletar self-hosted + rápido', 'Backend local': 'Servidor de inferência próprio (1–3B)', 'Preço': 'Gratuito, open-source', 'Obter': '[Self-hostear grátis →](https://tabby.tabbyml.com)' },
           { 'Plugin': 'Aider', 'Melhor para': 'Terminal + fluxo de trabalho git', 'Backend local': 'Ollama, LM Studio, compat. OpenAI', 'Preço': 'Gratuito, open-source', 'Obter': '[Instalar grátis →](https://aider.chat)' },
-          { 'Plugin': 'Cursor', 'Melhor para': 'IDE polida, mix nuvem + local', 'Backend local': 'Ollama, LM Studio (Custom API)', 'Preço': 'Grátis / $8–$200/mês', 'Obter': '[Começar grátis →](https://cursor.com)' },
+          { 'Plugin': 'Grok Build (antes Cursor)', 'Melhor para': 'IDE polida, mix nuvem + local', 'Backend local': 'Ollama, LM Studio (Custom API)', 'Preço': 'Grátis / $8–$200/mês', 'Obter': '[Começar grátis →](https://cursor.com)' },
         ],
         note: 'Pule os seis se você ainda não tem um modelo local rodando — escolha primeiro o hardware e um backend (Ollama ou LM Studio), e depois volte para esta tabela. Cada link acima é um link de produto comum, sem relação de afiliação atual — veja o aviso de divulgação no topo desta página.',
       },
@@ -2322,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comece com o Cline: instalado nos próximos 2 minutos',
         content: 'O Cline é a recomendação padrão desta página. Veja por quê e como instalá-lo agora mesmo.',
         items: [
-          '**Gratuito e open-source** — traga sua própria chave ou aponte para um endpoint local, sem assinatura forçada (o ClinePass, a partir de $9,99/mês, é opcional, para roteamento gerenciado sem sua própria chave de API).',
+          '**Gratuito e open-source** — traga sua própria chave ou aponte para um endpoint local, sem assinatura forçada (A Replit adquiriu o Cline em 16 de dezembro de 2026; as contas Cline, os créditos e o ClinePass terminam em 15 de janeiro de 2027, e a extensão de código aberto continua funcionando com seu próprio provedor ou um modelo local ([aviso do Cline](https://docs.cline.bot/joining-replit))).',
           '**Funciona no VS Code e em toda a família JetBrains** — IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine e DataGrip.',
           '**Conecta-se nativamente ao Ollama e ao LM Studio** — além de mais de 30 outros provedores compatíveis com OpenAI, sem exigir dependência de nuvem.',
           '**Realmente agêntico** — lê/escreve arquivos, executa comandos de terminal e usa ferramentas MCP, não apenas autocompletar inline.',
@@ -2341,8 +2341,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Totalmente offline, air-gapped ou sob exigência de conformidade** → [Bodega One Code](https://bodegaone.ai) — IDE independente sem nenhum componente em nuvem.',
           '**Autocompletar mais rápido para um time, self-hosted** → [Tabby](https://tabby.tabbyml.com) — servidor de inferência próprio, completions abaixo de 200ms.',
           '**Fluxo terminal-first, com reconhecimento de git** → [Aider](https://aider.chat) — edições multiarquivo, auto-commits.',
-          '**Quer uma IDE comercial polida com opção local ocasional** → [Cursor](https://cursor.com) — cloud-first por design, modelos locais via Ollama/LM Studio na configuração Custom API.',
-          '**Já usa o Continue** → ainda instala e roda (Ollama, BYO-LLM), mas o projeto está sem manutenção desde a aquisição pela Cursor em junho de 2026 — planeje migrar para o Cline quando for conveniente, sem urgência.',
+          '**Quer uma IDE comercial polida com opção local ocasional** → [Grok Build (antes Cursor)](https://cursor.com) — cloud-first por design, modelos locais via Ollama/LM Studio na configuração Custom API.',
+          '**Já usa o Continue** → ainda instala e roda (Ollama, BYO-LLM), mas o projeto está sem manutenção desde a aquisição pela Grok Build (antes Cursor) em junho de 2026 — planeje migrar para o Cline quando for conveniente, sem urgência.',
         ],
       },
       rankedList: {
@@ -2350,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Cline é o melhor plugin de IDE para LLMs locais em 2026 porque suporta o Ollama nativamente, funciona tanto no VS Code quanto no JetBrains e adiciona edição agêntica de arquivos e ferramentas MCP sem nenhuma dependência da nuvem — o Continue, antigo #1, foi adquirido pela Cursor em junho de 2026 e não recebe mais desenvolvimento ativo.',
+            text: 'Cline é o melhor plugin de IDE para LLMs locais em 2026 porque suporta o Ollama nativamente, funciona tanto no VS Code quanto no JetBrains e adiciona edição agêntica de arquivos e ferramentas MCP sem nenhuma dependência da nuvem — o Continue, antigo #1, foi adquirido pela Grok Build (antes Cursor) em junho de 2026 e não recebe mais desenvolvimento ativo.',
           },
           {
             type: 'plain-terms',
@@ -2361,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — Melhor opção geral (gratuito, código aberto, mantido ativamente)',
-            content: 'Cline (anteriormente Claude Dev) é o plugin de codificação agêntica mais bem mantido para LLMs locais em 2026 — assumiu o primeiro lugar depois que o Continue foi adquirido pela Cursor em junho de 2026. Ele lê e escreve arquivos, executa comandos de terminal, navega na web (via ferramenta de navegador) e usa servidores MCP. Com Ollama + Qwen2.5-Coder 32B, o Cline consegue implementar funcionalidades inteiras a partir de um prompt. Limitações: modelos de 32B são necessários para tarefas agênticas confiáveis de múltiplos passos; modelos de 14B funcionam para tarefas simples. Preços: gratuito (BYOK — traga sua própria chave de API da Anthropic, OpenAI ou mais de 30 provedores); ClinePass a $9,99/mês (introdutório a $4,99 no primeiro mês) para roteamento gerenciado sem necessidade de chave de API; Teams a $20/usuário/mês (primeiras 10 vagas gratuitas). VS Code e toda a família JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine e DataGrip. Backends compatíveis: Ollama, LM Studio, proxy LiteLLM e mais de 30 provedores em nuvem. Mais de 5M de instalações somando VS Code, JetBrains e outros editores.',
+            content: 'Cline (anteriormente Claude Dev) é o plugin de codificação agêntica mais bem mantido para LLMs locais em 2026 — assumiu o primeiro lugar depois que o Continue foi adquirido pela Grok Build (antes Cursor) em junho de 2026. Ele lê e escreve arquivos, executa comandos de terminal, navega na web (via ferramenta de navegador) e usa servidores MCP. Com Ollama + Qwen2.5-Coder 32B, o Cline consegue implementar funcionalidades inteiras a partir de um prompt. Limitações: modelos de 32B são necessários para tarefas agênticas confiáveis de múltiplos passos; modelos de 14B funcionam para tarefas simples. Preços: gratuito (BYOK: sua própria chave de API ou um modelo local). A Replit adquiriu o Cline em 16 de dezembro de 2026; as contas Cline, os créditos e o ClinePass terminam em 15 de janeiro de 2027, e a extensão de código aberto continua funcionando com seu próprio provedor ou um modelo local ([aviso do Cline](https://docs.cline.bot/joining-replit)). VS Code e toda a família JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine e DataGrip. Backends compatíveis: Ollama, LM Studio, proxy LiteLLM e mais de 30 provedores em nuvem. Mais de 5M de instalações somando VS Code, JetBrains e outros editores.',
             affiliateLinks: [
               { label: 'Cline no VS Code Marketplace (gratuito)', url: 'https://github.com/cline/cline' },
             ],
@@ -2369,15 +2369,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'Bodega One Code — Melhor IDE local-first gratuita com agente de codificação integrado',
-            content: 'O Bodega One Code é uma IDE de IA local-first, construída desde o início ao redor de um agente de codificação, em vez de ser um assistente adicionado a um editor já existente. Ele oferece suporte a bring-your-own-LLM (BYOL) em mais de 10 backends, incluindo Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All e MLX para modelos locais, além de provedores de nuvem diretos se você quiser: aponte para qualquer backend e o agente executa o planejamento, a edição e a execução inteiramente com base nesse modelo, sem prender você a um único provedor. O aplicativo inteiro roda no seu computador, incluindo um modo offline e air-gap completo que bloqueia conexões de rede de saída, para que nenhuma telemetria ou chamada de modelo saia da máquina — por isso funciona em ambientes isolados de rede onde ferramentas conectadas à nuvem, como Cursor ou GitHub Copilot, simplesmente não podem ser usadas. Preços: gratuito para uso pessoal durante a beta aberta atual, incluindo direitos de uso comercial por enquanto; um nível Pro pago, de pagamento único (preço ainda não anunciado), está planejado para o lançamento completo, adicionando direitos de uso comercial permanentes, workspaces ilimitados e uma segunda máquina, mas ainda não está disponível para compra. Não há assinatura nem medição de uso para uso de modelos locais. Isso o torna uma boa opção para setores regulados, contratantes governamentais e de defesa, e qualquer equipe cuja política de segurança proíba enviar código para um servidor de terceiros — exatamente o público que busca inferência local em primeiro lugar. Comparado ao Cline, que é um plugin adicionado ao VS Code, o Bodega One Code é uma IDE independente projetada em torno do agente desde o início; equipes que já usam VS Code vão achar o Cline a adição mais simples, enquanto equipes começando do zero ou que precisam garantir operação offline têm no Bodega One Code um ambiente construído especificamente para isso.',
+            content: 'O Bodega One Code é uma IDE de IA local-first, construída desde o início ao redor de um agente de codificação, em vez de ser um assistente adicionado a um editor já existente. Ele oferece suporte a bring-your-own-LLM (BYOL) em mais de 10 backends, incluindo Ollama, LM Studio, llama.cpp, LocalAI, KoboldCpp, GPT4All e MLX para modelos locais, além de provedores de nuvem diretos se você quiser: aponte para qualquer backend e o agente executa o planejamento, a edição e a execução inteiramente com base nesse modelo, sem prender você a um único provedor. O aplicativo inteiro roda no seu computador, incluindo um modo offline e air-gap completo que bloqueia conexões de rede de saída, para que nenhuma telemetria ou chamada de modelo saia da máquina — por isso funciona em ambientes isolados de rede onde ferramentas conectadas à nuvem, como Grok Build (antes Cursor) ou GitHub Copilot, simplesmente não podem ser usadas. Preços: gratuito durante a beta aberta atual, uso comercial incluído e sem assinatura ([preços da Bodega One](https://www.bodegaone.ai/pricing), verificado em 26 de dezembro de 2026). Isso o torna uma boa opção para setores regulados, contratantes governamentais e de defesa, e qualquer equipe cuja política de segurança proíba enviar código para um servidor de terceiros — exatamente o público que busca inferência local em primeiro lugar. Comparado ao Cline, que é um plugin adicionado ao VS Code, o Bodega One Code é uma IDE independente projetada em torno do agente desde o início; equipes que já usam VS Code vão achar o Cline a adição mais simples, enquanto equipes começando do zero ou que precisam garantir operação offline têm no Bodega One Code um ambiente construído especificamente para isso.',
             affiliateLinks: [
               { label: 'Bodega One Code (gratuito, site oficial)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — Ainda funcional, sem manutenção [Adquirido pela Cursor em junho de 2026 — versão final v2.0.0-vscode]',
-            content: 'O Continue era o principal assistente de codificação de IA open-source para LLMs locais antes de sua aquisição pela Cursor em junho de 2026. Conecta-se ao Ollama, LM Studio, llama.cpp e a qualquer API compatível com OpenAI. Recursos: chat inline (Cmd+L), autocompletar (Tab), ferramentas de protocolo de contexto de modelo (MCP), indexação de codebase e comandos slash personalizados. A extensão do VS Code tem mais de 2M de instalações. O plugin do JetBrains funciona no IntelliJ IDEA, PyCharm, GoLand, WebStorm e Rider — não cobre CLion nem RustRover. Melhores modelos locais: Qwen2.5-Coder 14B (codificação), Llama 3.1 8B (chat). Configuração: instale a extensão, defina o provedor como Ollama, escolha o modelo — pronto em 2 minutos. Nota (junho de 2026): o Continue foi adquirido pela Cursor. A versão 2.0.0-vscode, lançada em 19 de junho de 2026, é a última; o repositório do GitHub agora é somente leitura, e os dados na nuvem hospedados pelo Continue foram excluídos após 15 de julho de 2026. A extensão continua instalando e funcionando totalmente offline com Ollama e BYO-LLM — mas sem mais desenvolvimento da equipe original. Forks da comunidade estão ativos.',
+            title: 'Continue — Ainda funcional, sem manutenção [Adquirido pela Grok Build (antes Cursor) em junho de 2026 — versão final v2.0.0-vscode]',
+            content: 'O Continue era o principal assistente de codificação de IA open-source para LLMs locais antes de sua aquisição pela Grok Build (antes Cursor) em junho de 2026. Conecta-se ao Ollama, LM Studio, llama.cpp e a qualquer API compatível com OpenAI. Recursos: chat inline (Cmd+L), autocompletar (Tab), ferramentas de protocolo de contexto de modelo (MCP), indexação de codebase e comandos slash personalizados. A extensão do VS Code tem mais de 2M de instalações. O plugin do JetBrains funciona no IntelliJ IDEA, PyCharm, GoLand, WebStorm e Rider — não cobre CLion nem RustRover. Melhores modelos locais: Qwen2.5-Coder 14B (codificação), Llama 3.1 8B (chat). Configuração: instale a extensão, defina o provedor como Ollama, escolha o modelo — pronto em 2 minutos. Nota (junho de 2026): o Continue foi adquirido pela Grok Build. A versão 2.0.0-vscode, lançada em 19 de junho de 2026, é a última; o repositório do GitHub agora é somente leitura, e os dados na nuvem hospedados pelo Continue foram excluídos após 15 de julho de 2026. A extensão continua instalando e funcionando totalmente offline com Ollama e BYO-LLM — mas sem mais desenvolvimento da equipe original. Forks da comunidade estão ativos.',
             affiliateLinks: [
               { label: 'Continue no VS Code Marketplace (gratuito)', url: 'https://continue.dev' },
             ],
@@ -2400,8 +2400,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — Melhor opção comercial com suporte a modelos locais',
-            content: 'Cursor é um fork do VS Code com recursos de IA integrados. O Cursor suporta modelos locais via Ollama e LM Studio em sua configuração "Custom API". No entanto, os recursos mais poderosos do Cursor (modo Agent com busca na web, reconhecimento completo do codebase) exigem modelos na nuvem. A integração de modelos locais funciona para chat e completions simples, mas fica atrás do Cline em fluxos de trabalho focados em privacidade, já que o próprio Cursor continua sendo um aplicativo conectado à nuvem mesmo quando a inferência roda localmente. Preços: nível gratuito com uso limitado, uso de modelos locais incluído; desde 12 de outubro de 2026 os planos pagos são Plus a $8/mês (somente modelos Grok), Premium a $30/mês (4x o uso do Plus, inclui Claude, GPT e Gemini ao preço de tabela da API com crédito pré-pago), Super a $100/mês (15x) e Ultra a $200/mês (50x); Teams a $30, $100 ou $200 por assento/mês. O plano Pro de $20/mês é um plano legado, fechado para novos clientes. Nota: Cursor adquiriu o Supermaven (2024) e o Continue.dev (junho de 2026). A SpaceX concluiu a aquisição de $60 bilhões do Cursor em agosto de 2026, dias após o próprio IPO da SpaceX — a receita anualizada do Cursor teria crescido de cerca de $100 milhões no início de 2025 para mais de $4 bilhões até junho de 2026, segundo relatos. Essa consolidação torna o Cursor a força comercial dominante em ferramentas de codificação com IA — mas levanta questões de longo prazo sobre as alternativas open-source.',
+            title: 'Grok Build (antes Cursor) — Melhor opção comercial com suporte a modelos locais',
+            content: 'Grok Build (antes Cursor) é um fork do VS Code com recursos de IA integrados. O Grok Build suporta modelos locais via Ollama e LM Studio em sua configuração "Custom API". No entanto, os recursos mais poderosos do Grok Build (modo Agent com busca na web, reconhecimento completo do codebase) exigem modelos na nuvem. A integração de modelos locais funciona para chat e completions simples, mas fica atrás do Cline em fluxos de trabalho focados em privacidade, já que o próprio Grok Build continua sendo um aplicativo conectado à nuvem mesmo quando a inferência roda localmente. Preços: nível gratuito com uso limitado, uso de modelos locais incluído; desde 12 de outubro de 2026 os planos pagos são Plus a $8/mês (somente modelos Grok), Premium a $30/mês (4x o uso do Plus, inclui Claude, GPT e Gemini ao preço de tabela da API com crédito pré-pago), Super a $100/mês (15x) e Ultra a $200/mês (50x); Teams a $30, $100 ou $200 por assento/mês. O plano Pro de $20/mês é um plano legado, fechado para novos clientes. Nota: Grok Build adquiriu o Supermaven (2024) e o Continue.dev (junho de 2026). A SpaceX concluiu a aquisição de $60 bilhões do Grok Build em agosto de 2026, dias após o próprio IPO da SpaceX — a receita anualizada do Grok Build teria crescido de cerca de $100 milhões no início de 2025 para mais de $4 bilhões até junho de 2026, segundo relatos. Essa consolidação torna o Grok Build a força comercial dominante em ferramentas de codificação com IA — mas levanta questões de longo prazo sobre as alternativas open-source.',
             pros: [
               'Fork do VS Code polido e familiar — curva de aprendizado quase nula para usuários já habituados ao VS Code',
               'Modelos locais via Ollama ou LM Studio através da configuração Custom API',
@@ -2412,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Agora pertence à SpaceX/xAI — um perfil de fornecedor bem diferente de uma ferramenta open-source independente',
             ],
             affiliateLinks: [
-              { label: 'Começar grátis com o Cursor', url: 'https://cursor.com' },
+              { label: 'Começar grátis com o Grok Build (antes Cursor)', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Pronto para instalar o Cline? → [Instalar o Cline grátis](https://github.com/cline/cline). Siga estes passos para conectá-lo ao Ollama — a forma mais rápida de começar a programar com LLM local usando a atual escolha #1:',
         numberedItems: [
           'Instale o Ollama: `curl -fsSL https://ollama.com/install.sh | sh`',
-          'Baixe um modelo de codificação: `ollama pull qwen2.5-coder:14b` (ou `qwen3-coder:32b` para tarefas agênticas)',
+          'Baixe um modelo de codificação: `ollama pull qwen2.5-coder:14b` (ou `qwen3-coder:30b` para tarefas agênticas)',
           'No VS Code, instale o Cline pelo marketplace de extensões',
           'Abra a barra lateral do Cline e clique no ícone de engrenagem de configurações',
           'Defina o provedor de API como "Ollama", a URL base como `http://localhost:11434` e o Model ID como o modelo baixado',
@@ -2453,11 +2453,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plugin': 'Continue (legado)', 'Melhor modelo de codificação (local)': 'Qwen2.5-Coder 14B Q8', 'Melhor modelo de chat (local)': 'Llama 3.1 8B Q4', 'VRAM mínima': '16 GB' },
           { 'Plugin': 'Tabby', 'Melhor modelo de codificação (local)': 'StarCoder2-7B (integrado)', 'Melhor modelo de chat (local)': 'N/A (apenas código)', 'VRAM mínima': '8 GB' },
           { 'Plugin': 'Aider', 'Melhor modelo de codificação (local)': 'Qwen2.5-Coder 14B (editor)', 'Melhor modelo de chat (local)': 'Qwen2.5-Coder 32B (arquiteto)', 'VRAM mínima': '16–24 GB' },
-          { 'Plugin': 'Cursor', 'Melhor modelo de codificação (local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Melhor modelo de chat (local)': 'Qwen3 14B', 'VRAM mínima': '16 GB' },
+          { 'Plugin': 'Grok Build (antes Cursor)', 'Melhor modelo de codificação (local)': 'DeepSeek-Coder-V2 (via Ollama)', 'Melhor modelo de chat (local)': 'Qwen3 14B', 'VRAM mínima': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-pt.webp',
         imageCaption: 'Melhores Modelos Locais por Plugin de IDE -- Modelo de código e VRAM mínima',
-        note: 'Precisa de hardware para esses modelos? 8 GB de VRAM cobrem os modelos pequenos de completion do Tabby; 16 GB dão conta da maioria dos modelos de codificação de 14B (Continue, modo editor do Aider, opção local do Cursor); 24 GB+ é o mínimo realista para trabalho agêntico confiável de 32B com Cline ou o modo arquiteto do Aider. Veja [Melhores GPUs para LLMs locais](/pt/local-llms/best-gpus-for-local-llms) para a seleção completa, ou [Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm) se você está começando com menos de 16 GB.',
+        note: 'Precisa de hardware para esses modelos? 8 GB de VRAM cobrem os modelos pequenos de completion do Tabby; 16 GB dão conta da maioria dos modelos de codificação de 14B (Continue, modo editor do Aider, opção local do Grok Build (antes Cursor)); 24 GB+ é o mínimo realista para trabalho agêntico confiável de 32B com Cline ou o modo arquiteto do Aider. Veja [Melhores GPUs para LLMs locais](/pt/local-llms/best-gpus-for-local-llms) para a seleção completa, ou [Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm) se você está começando com menos de 16 GB.',
       },
       lmStudioPlugins: {
         title: 'Melhores plugins do LM Studio (não é o mesmo que plugins de IDE)',
@@ -2474,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Continue pode substituir completamente o GitHub Copilot para uso local?',
-            a: 'A partir de junho de 2026, o Continue foi adquirido pela Cursor e a v2.0.0 é a versão final (o repositório é somente leitura). A extensão continua funcionando com Ollama e BYO-LLM, mas não recebe mais desenvolvimento da equipe original. Para uma alternativa open-source mantida ativamente, o Cline é a substituição recomendada — oferece o mesmo modelo BYOK, funciona no VS Code e no JetBrains e adiciona edição agêntica de arquivos. O GitHub Copilot Pro custa $10/mês com $15/mês em créditos de IA; o Cline é gratuito com sua própria chave de API.',
+            a: 'A partir de junho de 2026, o Continue foi adquirido pela Grok Build (antes Cursor) e a v2.0.0 é a versão final (o repositório é somente leitura). A extensão continua funcionando com Ollama e BYO-LLM, mas não recebe mais desenvolvimento da equipe original. Para uma alternativa open-source mantida ativamente, o Cline é a substituição recomendada — oferece o mesmo modelo BYOK, funciona no VS Code e no JetBrains e adiciona edição agêntica de arquivos. O GitHub Copilot Pro custa $10/mês com $15/mês em créditos de IA; o Cline é gratuito com sua própria chave de API.',
           },
           {
             q: 'Qual plugin funciona melhor para refatoração multiarquivo?',
@@ -2494,15 +2494,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Cline funciona no PyCharm, Rider, GoLand, WebStorm, CLion e RustRover?',
-            a: 'Sim — o plugin JetBrains do Cline, instalado pelo JetBrains Marketplace, suporta toda a família JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine e DataGrip. Configure as mesmas definições de provedor Ollama ou LM Studio da versão para VS Code. O plugin JetBrains do Continue (sem manutenção desde a aquisição pela Cursor em junho de 2026) cobre um conjunto mais restrito — IntelliJ IDEA, PyCharm, GoLand, WebStorm e Rider — mas não CLion nem RustRover.',
+            a: 'Sim — o plugin JetBrains do Cline, instalado pelo JetBrains Marketplace, suporta toda a família JetBrains: IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, GoLand, Rider, CLion, RustRover, RubyMine e DataGrip. Configure as mesmas definições de provedor Ollama ou LM Studio da versão para VS Code. O plugin JetBrains do Continue (sem manutenção desde a aquisição pela Grok Build (antes Cursor) em junho de 2026) cobre um conjunto mais restrito — IntelliJ IDEA, PyCharm, GoLand, WebStorm e Rider — mas não CLion nem RustRover.',
           },
           {
             q: 'Quais dessas ferramentas funcionam totalmente offline para GDPR, HIPAA ou ambientes air-gapped?',
-            a: 'O Bodega One Code foi feito especificamente para isso: operação totalmente offline com modelos locais, além de um modo air-gap que bloqueia todas as conexões de rede de saída, para que nenhuma telemetria ou chamada de modelo saia da máquina. Cline, Continue, Tabby e Aider também funcionam totalmente offline, desde que você os aponte para um backend local (Ollama, LM Studio ou um servidor Tabby auto-hospedado) em vez de uma API na nuvem — nenhum deles "liga para casa" nessa configuração. O suporte a modelos locais do Cursor (via sua configuração Custom API) ainda roda dentro de um aplicativo conectado à nuvem, então não é adequado para ambientes isolados de rede.',
+            a: 'O Bodega One Code foi feito especificamente para isso: operação totalmente offline com modelos locais, além de um modo air-gap que bloqueia todas as conexões de rede de saída, para que nenhuma telemetria ou chamada de modelo saia da máquina. Cline, Continue, Tabby e Aider também funcionam totalmente offline, desde que você os aponte para um backend local (Ollama, LM Studio ou um servidor Tabby auto-hospedado) em vez de uma API na nuvem — nenhum deles "liga para casa" nessa configuração. O suporte a modelos locais do Grok Build (antes Cursor) (via sua configuração Custom API) ainda roda dentro de um aplicativo conectado à nuvem, então não é adequado para ambientes isolados de rede.',
           },
           {
             q: 'O que é o Bodega One Code, e como ele difere do Cline?',
-            a: 'O Bodega One Code é uma IDE de IA independente e local-first com um agente de codificação integrado, gratuita para uso pessoal durante sua beta aberta atual — diferente do Cline, que é um plugin adicionado ao VS Code ou JetBrains, o Bodega One Code é uma IDE completa construída ao redor do agente desde o início. Ele oferece suporte a bring-your-own-LLM (BYOL) em mais de 10 backends, e roda inteiramente offline com suporte a air-gap. Um nível Pro pago, de pagamento único, para uso comercial está planejado mas ainda não disponível para compra. É uma boa opção para ambientes regulados ou isolados de rede onde um editor conectado à nuvem simplesmente não pode ser usado.',
+            a: 'O Bodega One Code é uma IDE de IA independente e local-first com um agente de codificação integrado, gratuita durante sua beta aberta atual, uso comercial incluído — diferente do Cline, que é um plugin adicionado ao VS Code ou JetBrains, o Bodega One Code é uma IDE completa construída ao redor do agente desde o início. Ele oferece suporte a bring-your-own-LLM (BYOL) em mais de 10 backends, e roda inteiramente offline com suporte a air-gap. É uma boa opção para ambientes regulados ou isolados de rede onde um editor conectado à nuvem simplesmente não pode ser usado.',
           },
         ],
       },
@@ -2514,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Melhor totalmente offline / conformidade** → [Bodega One Code](https://bodegaone.ai) — IDE independente, sem componente em nuvem.',
           '**Melhor autocompletar** → [Tabby](https://tabby.tabbyml.com) — self-hosted, abaixo de 200ms.',
           '**Melhor fluxo de terminal** → [Aider](https://aider.chat) — com reconhecimento de git, multiarquivo.',
-          '**Melhor IDE comercial** → [Cursor](https://cursor.com) — comece com o nível gratuito, adicione modelos locais via Ollama/LM Studio.',
+          '**Melhor IDE comercial** → [Grok Build (antes Cursor)](https://cursor.com) — comece com o nível gratuito, adicione modelos locais via Ollama/LM Studio.',
         ],
       },
       relatedReading: {
@@ -2538,7 +2538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'O Continue pode substituir completamente o GitHub Copilot para uso local?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A partir de junho de 2026, o Continue foi adquirido pela Cursor e a v2.0.0 é sua versão final. A extensão continua funcionando com Ollama, mas o Cline é agora a alternativa open-source mantida recomendada — gratuito com BYOK, funciona no VS Code e no JetBrains e adiciona edição agêntica de arquivos.',
+            text: 'A partir de junho de 2026, o Continue foi adquirido pela Grok Build (antes Cursor) e a v2.0.0 é sua versão final. A extensão continua funcionando com Ollama, mas o Cline é agora a alternativa open-source mantida recomendada — gratuito com BYOK, funciona no VS Code e no JetBrains e adiciona edição agêntica de arquivos.',
           },
         },
         {
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Quais dessas ferramentas funcionam totalmente offline para GDPR, HIPAA ou ambientes air-gapped?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'O Bodega One Code foi feito especificamente para isso, com um modo air-gap dedicado. Cline, Continue, Tabby e Aider também funcionam totalmente offline quando apontados para um backend local (Ollama, LM Studio ou um servidor auto-hospedado). O Cursor continua sendo um aplicativo conectado à nuvem mesmo com modelos locais, então não é adequado para ambientes isolados de rede.',
+            text: 'O Bodega One Code foi feito especificamente para isso, com um modo air-gap dedicado. Cline, Continue, Tabby e Aider também funcionam totalmente offline quando apontados para um backend local (Ollama, LM Studio ou um servidor auto-hospedado). O Grok Build (antes Cursor) continua sendo um aplicativo conectado à nuvem mesmo com modelos locais, então não é adequado para ambientes isolados de rede.',
           },
         },
         {
@@ -2570,7 +2570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'O que é o Bodega One Code, e como ele difere do Cline?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'O Bodega One Code é uma IDE de IA independente e local-first com agente de codificação integrado, gratuita para uso pessoal durante sua beta aberta atual, com suporte a bring-your-own-LLM (BYOL) em mais de 10 backends e operação completa offline/air-gap. Diferente do Cline, que é um plugin adicionado ao VS Code ou JetBrains, o Bodega One Code é uma IDE completa construída ao redor do agente desde o início.',
+            text: 'O Bodega One Code é uma IDE de IA independente e local-first com agente de codificação integrado, gratuita durante sua beta aberta atual, uso comercial incluído, com suporte a bring-your-own-LLM (BYOL) em mais de 10 backends e operação completa offline/air-gap. Diferente do Cline, que é um plugin adicionado ao VS Code ou JetBrains, o Bodega One Code é uma IDE completa construída ao redor do agente desde o início.',
           },
         },
       ],
@@ -2582,17 +2582,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: 'Melhor no geral — mantido ativamente, agêntico, VS Code + toda a família JetBrains, gratuito (BYOK)' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Melhor IDE local-first gratuita para uso pessoal com agente de codificação integrado — BYOL, suporte completo offline/air-gap' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Ainda funcional, mas sem manutenção desde a aquisição pela Cursor em junho de 2026' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'Melhor IDE local-first gratuita com agente de codificação integrado — BYOL, suporte completo offline/air-gap' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'Ainda funcional, mas sem manutenção desde a aquisição pela Grok Build (antes Cursor) em junho de 2026' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: 'Melhor autocompletar self-hosted — modelos FIM 1–3B, todos os editores' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'Melhor nativo de terminal — com reconhecimento de git, edições multiarquivo, open-source' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: 'Melhor comercial — nível gratuito + suporte a modelos locais, planos a partir de $8/mês' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build (antes Cursor)', description: 'Melhor comercial — nível gratuito + suporte a modelos locais, planos a partir de $8/mês' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Melhores plugins de IDE para LLMs locais em 2026 (VS Code, JetBrains e LM Studio)',
-      description: 'Comparação classificada de Cline, Bodega One Code, Continue, Tabby, Aider e Cursor para uso de LLM local no VS Code, toda a família JetBrains e LM Studio. Inclui tabela comparativa, guias de configuração, recomendações de modelos e orientação de hardware.',
+      description: 'Comparação classificada de Cline, Bodega One Code, Continue, Tabby, Aider e Grok Build (antes Cursor) para uso de LLM local no VS Code, toda a família JetBrains e LM Studio. Inclui tabela comparativa, guias de configuração, recomendações de modelos e orientação de hardware.',
       datePublished: '2026-05-26',
       dateModified: '2026-08-25',
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-llm-ide-plugins-2026',
@@ -2618,17 +2618,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     publishDate: '2026-05-26',
     dateModified: '2026-10-17',
-    leadAnswerBlock: '**تُعد Cline (VS Code + JetBrains) أفضل IDE مجانية لنماذج LLM المحلية في 2026: تتصل بشكل أصلي بـOllama وLM Studio (بالإضافة إلى أي واجهة برمجة تطبيقات متوافقة مع OpenAI)، وتدعم تحرير الملفات الوكيلي وأوامر الطرفية وأدوات MCP، وتعمل بالكامل على جهازك الخاص. ملاحظة: استحوذت Cursor على Continue.dev (التي كانت مصنّفة سابقاً في المرتبة الأولى) في يونيو 2026 — الإصدار v2.0.0-vscode هو إصدارها الأخير، والمستودع أصبح للقراءة فقط.**',
+    leadAnswerBlock: '**تُعد Cline (VS Code + JetBrains) أفضل IDE مجانية لنماذج LLM المحلية في 2026: تتصل بشكل أصلي بـOllama وLM Studio (بالإضافة إلى أي واجهة برمجة تطبيقات متوافقة مع OpenAI)، وتدعم تحرير الملفات الوكيلي وأوامر الطرفية وأدوات MCP، وتعمل بالكامل على جهازك الخاص. ملاحظة: استحوذت Grok Build (Cursor سابقًا) على Continue.dev (التي كانت مصنّفة سابقاً في المرتبة الأولى) في يونيو 2026 — الإصدار v2.0.0-vscode هو إصدارها الأخير، والمستودع أصبح للقراءة فقط.**',
     quickAnswerTop: {
       question: 'ما أفضل إضافة IDE لتشغيل نماذج الذكاء الاصطناعي المحلية أثناء البرمجة؟',
-      answer: 'تُعد Cline (مجانية، مفتوحة المصدر، BYOK) أفضل إضافة IDE لـOllama وLM Studio ونماذج LLM المحلية في 2026 — بعد استحواذ Cursor على Continue.dev في يونيو 2026 وتجميد مستودعه عند الإصدار v2.0.0-vscode. تعمل Cline في VS Code وعبر عائلة JetBrains بأكملها (PyCharm وRider وCLion وGoLand وWebStorm وRustRover)، وتدعم تحرير الملفات الوكيلي وأدوات MCP. للاستخدام غير المتصل بالكامل أو المتوافق مع متطلبات الامتثال، يُعد Bodega One Code الخيار الأقوى. للإكمال التلقائي فقط، تُعد Tabby الأخف. يعمل Aider بشكل أفضل في الطرفية.',
+      answer: 'تُعد Cline (مجانية، مفتوحة المصدر، BYOK) أفضل إضافة IDE لـOllama وLM Studio ونماذج LLM المحلية في 2026 — بعد استحواذ Grok Build (Cursor سابقًا) على Continue.dev في يونيو 2026 وتجميد مستودعه عند الإصدار v2.0.0-vscode. تعمل Cline في VS Code وعبر عائلة JetBrains بأكملها (PyCharm وRider وCLion وGoLand وWebStorm وRustRover)، وتدعم تحرير الملفات الوكيلي وأدوات MCP. للاستخدام غير المتصل بالكامل أو المتوافق مع متطلبات الامتثال، يُعد Bodega One Code الخيار الأقوى. للإكمال التلقائي فقط، تُعد Tabby الأخف. يعمل Aider بشكل أفضل في الطرفية.',
       bullets: [
-        'Cline: الأفضل عموماً، يتم صيانتها بفعالية — تقرأ/تكتب الملفات، تنفذ أوامر الطرفية، تستخدم أدوات MCP، VS Code + عائلة JetBrains بأكملها (PyCharm وRider وCLion وGoLand وWebStorm وRustRover)، مجانية (BYOK) أو ClinePass من 9.99$/شهر',
-        'Bodega One Code: IDE مستقل محلي أولاً مجاني للاستخدام الشخصي (وليس إضافة) — وكيل برمجة مدمج، bring-your-own-LLM، دعم كامل بلا اتصال/معزول تماماً، 39$ دفعة واحدة للمستوى التجاري (غير متاح للشراء بعد)',
-        'Continue: لا تزال تُثبَّت وتعمل لكن دون صيانة (استحوذت عليها Cursor في يونيو 2026، v2.0.0-vscode هو الإصدار النهائي، حُذفت بيانات السحابة بعد 15 يوليو 2026) — تعمل مع Ollama، دون أي تطوير إضافي',
+        'Cline: الأفضل عموماً، يتم صيانتها بفعالية — تقرأ/تكتب الملفات، تنفذ أوامر الطرفية، تستخدم أدوات MCP، VS Code + عائلة JetBrains بأكملها (PyCharm وRider وCLion وGoLand وWebStorm وRustRover)، مجانية (BYOK)؛ انضم فريق Cline إلى Replit في 16 ديسمبر 2026',
+        'Bodega One Code: IDE مستقل محلي أولاً مجاني (وليس إضافة) — وكيل برمجة مدمج، bring-your-own-LLM، دعم كامل بلا اتصال/معزول تماماً، الاستخدام التجاري مشمول خلال النسخة التجريبية المفتوحة',
+        'Continue: لا تزال تُثبَّت وتعمل لكن دون صيانة (استحوذت عليها Grok Build (Cursor سابقًا) في يونيو 2026، v2.0.0-vscode هو الإصدار النهائي، حُذفت بيانات السحابة بعد 15 يوليو 2026) — تعمل مع Ollama، دون أي تطوير إضافي',
         'Tabby: أفضل إكمال تلقائي self-hosted — يشغّل خادم استدلال خاصاً به، نماذج 1–3B، ~33 ألف نجمة على GitHub',
         'Aider: الأفضل أصيلاً للطرفية — يدرك git، تعديلات متعددة الملفات، أكثر من 44 ألف نجمة على GitHub',
-        'Cursor: أفضل خيار تجاري — مستوى مجاني، خطط من 8$/شهر (Plus، Grok فقط)، وPremium بـ30$/شهر تضيف Claude وGPT، نماذج محلية عبر Ollama/LM Studio في إعداد Custom API',
+        'Grok Build (Cursor سابقًا): أفضل خيار تجاري — مستوى مجاني، خطط من 8$/شهر (Plus، Grok فقط)، وPremium بـ30$/شهر تضيف Claude وGPT، نماذج محلية عبر Ollama/LM Studio في إعداد Custom API',
       ],
       updatedDate: '2026-08-25',
     },
@@ -2636,13 +2636,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'استحوذت Cursor على Continue.dev (يونيو 2026) — v2.0.0-vscode هو الإصدار النهائي، والمستودع للقراءة فقط، وحُذفت بيانات السحابة بعد 15 يوليو 2026؛ لا يزال يعمل محلياً مع Ollama لكن دون صيانة',
+          'استحوذت Grok Build (Cursor سابقًا) على Continue.dev (يونيو 2026) — v2.0.0-vscode هو الإصدار النهائي، والمستودع للقراءة فقط، وحُذفت بيانات السحابة بعد 15 يوليو 2026؛ لا يزال يعمل محلياً مع Ollama لكن دون صيانة',
           'أصبحت Cline الآن أفضل بديل مجاني (BYOK) يتم صيانته بفعالية: VS Code + عائلة JetBrains بأكملها (PyCharm وRider وCLion وGoLand وWebStorm وRustRover)، تحرير ملفات وكيلي، أدوات MCP، أكثر من 5 ملايين تثبيت',
-          'Bodega One Code هو IDE مستقل محلي أولاً مجاني للاستخدام الشخصي بوكيل برمجة مدمج ودعم bring-your-own-LLM (BYOL) — عمل كامل بلا اتصال/معزول تماماً (air-gap) دون اشتراك إجباري',
+          'Bodega One Code هو IDE مستقل محلي أولاً مجاني بوكيل برمجة مدمج ودعم bring-your-own-LLM (BYOL) — عمل كامل بلا اتصال/معزول تماماً (air-gap) دون اشتراك إجباري',
           'تشغّل Tabby خادم استدلالها الخاص (نماذج 1–3B) — أقل زمن استجابة للإكمال التلقائي للفرق، self-hosted بموجب رخصة Apache 2.0',
           'Aider هو الخيار الموجّه للطرفية أولاً — يدرك commits الخاصة بـgit، إعادة كتابة متعددة الملفات، أكثر من 44 ألف نجمة على GitHub',
-          'استحوذت Cursor (مجاني / Plus بـ8$ / Premium بـ30$ / Ultra بـ200$ شهرياً) على كل من Supermaven وContinue.dev؛ أتمّت SpaceX استحواذها على Cursor بقيمة 60 مليار دولار في أغسطس 2026',
-          'تعمل كل الأدوات بلا اتصال بالكامل مقابل خلفية محلية (Ollama أو LM Studio أو خادم self-hosted)؛ Cursor وحدها تتطلب تطبيقاً متصلاً بالسحابة حتى عند استخدام نماذج محلية للاستدلال',
+          'استحوذت Grok Build (Cursor سابقًا) (مجاني / Plus بـ8$ / Premium بـ30$ / Ultra بـ200$ شهرياً) على كل من Supermaven وContinue.dev؛ أتمّت SpaceX استحواذها على Grok Build بقيمة 60 مليار دولار في أغسطس 2026',
+          'تعمل كل الأدوات بلا اتصال بالكامل مقابل خلفية محلية (Ollama أو LM Studio أو خادم self-hosted)؛ Grok Build (Cursor سابقًا) وحدها تتطلب تطبيقاً متصلاً بالسحابة حتى عند استخدام نماذج محلية للاستدلال',
         ],
       },
       buyingTable: {
@@ -2650,12 +2650,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'تتصل كل إضافة هنا بنموذج محلي — الفرق يكمن في نوع البرمجة التي تقوم بها ومقدار المنظومة التجارية التي تريدها حولها.',
         columns: ['الإضافة', 'الأفضل لـ', 'الخلفية المحلية', 'السعر', 'احصل عليها'],
         rows: [
-          { 'الإضافة': 'Cline', 'الأفضل لـ': 'لمعظم المستخدمين / المهام الوكيلية', 'الخلفية المحلية': 'Ollama وLM Studio و30+ واجهة API', 'السعر': 'مجاني (BYOK) / من 9.99$/شهر', 'احصل عليها': '[تثبيت مجاني ←](https://github.com/cline/cline)' },
-          { 'الإضافة': 'Bodega One Code', 'الأفضل لـ': 'بلا اتصال / معزول تماماً / امتثال', 'الخلفية المحلية': 'Ollama وLM Studio وllama.cpp و10+', 'السعر': 'مجاني (شخصي) / 39$ دفعة واحدة', 'احصل عليها': '[جرّب مجاناً ←](https://bodegaone.ai)' },
+          { 'الإضافة': 'Cline', 'الأفضل لـ': 'لمعظم المستخدمين / المهام الوكيلية', 'الخلفية المحلية': 'Ollama وLM Studio و30+ واجهة API', 'السعر': 'مجاني (BYOK)', 'احصل عليها': '[تثبيت مجاني ←](https://github.com/cline/cline)' },
+          { 'الإضافة': 'Bodega One Code', 'الأفضل لـ': 'بلا اتصال / معزول تماماً / امتثال', 'الخلفية المحلية': 'Ollama وLM Studio وllama.cpp و10+', 'السعر': 'مجاني (نسخة تجريبية)', 'احصل عليها': '[جرّب مجاناً ←](https://bodegaone.ai)' },
           { 'الإضافة': 'Continue (قديم)', 'الأفضل لـ': 'مستخدمو Continue الحاليون فقط', 'الخلفية المحلية': 'Ollama وLM Studio وllama.cpp', 'السعر': 'مجاني (دون صيانة)', 'احصل عليها': '[Continue.dev ←](https://continue.dev)' },
           { 'الإضافة': 'Tabby', 'الأفضل لـ': 'أسرع إكمال تلقائي self-hosted', 'الخلفية المحلية': 'خادم استدلال خاص (1–3B)', 'السعر': 'مجاني، مفتوح المصدر', 'احصل عليها': '[استضافة ذاتية مجانية ←](https://tabby.tabbyml.com)' },
           { 'الإضافة': 'Aider', 'الأفضل لـ': 'الطرفية + سير عمل git', 'الخلفية المحلية': 'Ollama وLM Studio ومتوافق مع OpenAI', 'السعر': 'مجاني، مفتوح المصدر', 'احصل عليها': '[تثبيت مجاني ←](https://aider.chat)' },
-          { 'الإضافة': 'Cursor', 'الأفضل لـ': 'IDE مصقول، مزيج سحابة + محلي', 'الخلفية المحلية': 'Ollama وLM Studio (Custom API)', 'السعر': 'مجاني / 8$–200$/شهر', 'احصل عليها': '[ابدأ مجاناً ←](https://cursor.com)' },
+          { 'الإضافة': 'Grok Build (Cursor سابقًا)', 'الأفضل لـ': 'IDE مصقول، مزيج سحابة + محلي', 'الخلفية المحلية': 'Ollama وLM Studio (Custom API)', 'السعر': 'مجاني / 8$–200$/شهر', 'احصل عليها': '[ابدأ مجاناً ←](https://cursor.com)' },
         ],
         note: 'تخطَّ الستة جميعاً إذا لم يكن لديك نموذج محلي يعمل بعد — اختر العتاد وخلفية (Ollama أو LM Studio) أولاً، ثم عد إلى هذا الجدول. كل رابط أعلاه هو رابط منتج عادي دون علاقة إحالة تسويقية حالياً — انظر ملاحظة الإفصاح في أعلى هذه الصفحة.',
       },
@@ -2663,7 +2663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ابدأ بـCline: ثبّتها خلال الدقيقتين القادمتين',
         content: 'Cline هي التوصية الافتراضية في هذه الصفحة. إليك السبب، وكيفية تثبيتها الآن.',
         items: [
-          '**مجانية ومفتوحة المصدر** — أحضر مفتاحك الخاص أو وجّهها إلى نقطة نهاية محلية، دون اشتراك إجباري (ClinePass بـ9.99$+/شهر اختيارية، للتوجيه المُدار دون مفتاح API خاص بك).',
+          '**مجانية ومفتوحة المصدر** — أحضر مفتاحك الخاص أو وجّهها إلى نقطة نهاية محلية، دون اشتراك إجباري (استحوذت Replit على Cline في 16 ديسمبر 2026؛ وتنتهي حسابات Cline والأرصدة وClinePass في 15 يناير 2027، بينما تظل الإضافة مفتوحة المصدر تعمل مع مزوّدك الخاص أو مع نموذج محلي ([إشعار Cline](https://docs.cline.bot/joining-replit))).',
           '**تعمل في VS Code وعائلة JetBrains بأكملها** — IntelliJ IDEA وPyCharm وWebStorm وPhpStorm وGoLand وRider وCLion وRustRover وRubyMine وDataGrip.',
           '**تتصل بشكل أصلي بـOllama وLM Studio** — بالإضافة إلى أكثر من 30 مزوّداً متوافقاً مع OpenAI، دون الحاجة لاعتماد سحابي.',
           '**وكيلية فعلاً** — تقرأ/تكتب الملفات، وتنفذ أوامر الطرفية، وتستخدم أدوات MCP، وليست مجرد إكمال تلقائي مضمّن.',
@@ -2682,8 +2682,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**بلا اتصال بالكامل، معزولة تماماً، أو تحت متطلبات امتثال** ← [Bodega One Code](https://bodegaone.ai) — IDE مستقلة دون أي مكوّن سحابي إطلاقاً.',
           '**أسرع إكمال تلقائي لفريق، self-hosted** ← [Tabby](https://tabby.tabbyml.com) — خادم استدلال خاص بها، إكمالات أقل من 200 ميلي ثانية.',
           '**سير عمل يبدأ من الطرفية ويدرك git** ← [Aider](https://aider.chat) — تعديلات متعددة الملفات، commits تلقائية.',
-          '**تريد IDE تجارية مصقولة مع خيار محلي أحياناً** ← [Cursor](https://cursor.com) — مصممة أساساً للسحابة، نماذج محلية عبر Ollama/LM Studio في إعداد Custom API.',
-          '**تستخدم Continue بالفعل** ← لا تزال تُثبَّت وتعمل (Ollama، BYO-LLM)، لكن المشروع دون صيانة منذ استحواذ Cursor في يونيو 2026 — خطّط للانتقال إلى Cline عندما يناسبك، دون استعجال.',
+          '**تريد IDE تجارية مصقولة مع خيار محلي أحياناً** ← [Grok Build (Cursor سابقًا)](https://cursor.com) — مصممة أساساً للسحابة، نماذج محلية عبر Ollama/LM Studio في إعداد Custom API.',
+          '**تستخدم Continue بالفعل** ← لا تزال تُثبَّت وتعمل (Ollama، BYO-LLM)، لكن المشروع دون صيانة منذ استحواذ Grok Build (Cursor سابقًا) في يونيو 2026 — خطّط للانتقال إلى Cline عندما يناسبك، دون استعجال.',
         ],
       },
       rankedList: {
@@ -2691,7 +2691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'تُعد Cline أفضل إضافة IDE لنماذج LLM المحلية في 2026 لأنها تدعم Ollama بشكل أصلي، وتعمل في كل من VS Code وJetBrains، وتضيف تحرير ملفات وكيلياً وأدوات MCP دون أي اعتماد على السحابة — بينما استحوذت Cursor على Continue، الفائز السابق بالمرتبة الأولى، في يونيو 2026 ولم تعد تطويرها نشطاً.',
+            text: 'تُعد Cline أفضل إضافة IDE لنماذج LLM المحلية في 2026 لأنها تدعم Ollama بشكل أصلي، وتعمل في كل من VS Code وJetBrains، وتضيف تحرير ملفات وكيلياً وأدوات MCP دون أي اعتماد على السحابة — بينما استحوذت Grok Build (Cursor سابقًا) على Continue، الفائز السابق بالمرتبة الأولى، في يونيو 2026 ولم تعد تطويرها نشطاً.',
           },
           {
             type: 'plain-terms',
@@ -2702,23 +2702,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 1,
             title: 'Cline — الأفضل عموماً (مجانية، مفتوحة المصدر، تتم صيانتها بفعالية)',
-            content: 'تُعد Cline (المعروفة سابقاً بـClaude Dev) إضافة البرمجة الوكيلية الأفضل صيانةً لنماذج LLM المحلية في 2026 — تصدّرت الترتيب بعد استحواذ Cursor على Continue في يونيو 2026. تقرأ وتكتب الملفات، وتنفذ أوامر الطرفية، وتتصفح الويب (عبر أداة المتصفح)، وتستخدم خوادم MCP. مع Ollama + Qwen2.5-Coder 32B، يمكن لـCline تنفيذ ميزات كاملة من موجّه واحد. القيود: النماذج بحجم 32B ضرورية للمهام الوكيلية الموثوقة متعددة الخطوات؛ نماذج 14B تعمل للمهام البسيطة. الأسعار: مجانية (BYOK — أحضر مفتاح API الخاص بك من Anthropic أو OpenAI أو أكثر من 30 مزوداً)؛ ClinePass بـ9.99$/شهر (تمهيدي بـ4.99$ للشهر الأول) لتوجيه مُدار دون الحاجة لمفتاح API؛ Teams بـ20$/مستخدم/شهر (أول 10 مقاعد مجانية). VS Code وعائلة JetBrains بأكملها: IntelliJ IDEA وPyCharm وWebStorm وPhpStorm وGoLand وRider وCLion وRustRover وRubyMine وDataGrip. الخلفيات المتوافقة: Ollama وLM Studio وLiteLLM proxy وأكثر من 30 مزود سحابي. أكثر من 5 ملايين تثبيت عبر VS Code وJetBrains ومحررات أخرى.',
+            content: 'تُعد Cline (المعروفة سابقاً بـClaude Dev) إضافة البرمجة الوكيلية الأفضل صيانةً لنماذج LLM المحلية في 2026 — تصدّرت الترتيب بعد استحواذ Grok Build (Cursor سابقًا) على Continue في يونيو 2026. تقرأ وتكتب الملفات، وتنفذ أوامر الطرفية، وتتصفح الويب (عبر أداة المتصفح)، وتستخدم خوادم MCP. مع Ollama + Qwen2.5-Coder 32B، يمكن لـCline تنفيذ ميزات كاملة من موجّه واحد. القيود: النماذج بحجم 32B ضرورية للمهام الوكيلية الموثوقة متعددة الخطوات؛ نماذج 14B تعمل للمهام البسيطة. الأسعار: مجانية (BYOK: مفتاح API خاص بك أو نموذج محلي). استحوذت Replit على Cline في 16 ديسمبر 2026؛ وتنتهي حسابات Cline والأرصدة وClinePass في 15 يناير 2027، بينما تظل الإضافة مفتوحة المصدر تعمل مع مزوّدك الخاص أو مع نموذج محلي ([إشعار Cline](https://docs.cline.bot/joining-replit)). VS Code وعائلة JetBrains بأكملها: IntelliJ IDEA وPyCharm وWebStorm وPhpStorm وGoLand وRider وCLion وRustRover وRubyMine وDataGrip. الخلفيات المتوافقة: Ollama وLM Studio وLiteLLM proxy وأكثر من 30 مزود سحابي. أكثر من 5 ملايين تثبيت عبر VS Code وJetBrains ومحررات أخرى.',
             affiliateLinks: [
               { label: 'Cline في VS Code Marketplace (مجاني)', url: 'https://github.com/cline/cline' },
             ],
           },
           {
             rank: 2,
-            title: 'Bodega One Code — أفضل IDE مجاني للاستخدام الشخصي محلي أولاً بوكيل برمجة مدمج',
-            content: 'يُعد Bodega One Code بيئة تطوير (IDE) محلية أولاً مبنية حول وكيل برمجة من الأساس، بدلاً من كونه مساعداً أُضيف لاحقاً إلى محرر موجود. يدعم مبدأ bring-your-own-LLM (BYOL) عبر أكثر من 10 خلفيات، منها Ollama وLM Studio وllama.cpp وLocalAI وKoboldCpp وGPT4All وMLX للنماذج المحلية، بالإضافة إلى مزودين سحابيين مباشرين إن أردتها: وجّهه إلى أي خلفية وسيقوم الوكيل بتنفيذ التخطيط والتحرير والتنفيذ بالكامل مقابل ذلك النموذج، دون ارتباط بمزوّد واحد. يعمل التطبيق بأكمله على جهازك، بما في ذلك وضع كامل بلا اتصال ومعزول تماماً (air-gap) يمنع اتصالات الشبكة الصادرة، بحيث لا تخرج أي بيانات تتبع أو استدعاءات نموذج من الجهاز — لذا يعمل في بيئات معزولة عن الشبكة لا يمكن لأدوات متصلة بالسحابة مثل Cursor أو GitHub Copilot العمل فيها إطلاقاً. الأسعار: مجاني للاستخدام الشخصي خلال النسخة التجريبية المفتوحة الحالية، ويشمل ذلك حقوق الاستخدام التجاري حالياً؛ مستوى Pro مدفوع بدفعة واحدة (السعر لم يُعلن بعد) مخطَّط له عند الإطلاق الكامل، ويضيف حقوق استخدام تجاري دائمة ومساحات عمل غير محدودة وجهازاً ثانياً، لكنه غير متاح للشراء بعد. لا يوجد اشتراك ولا قياس استخدام لاستخدام النماذج المحلية. هذا يجعله خياراً جيداً للقطاعات الخاضعة للرقابة، والمقاولين الحكوميين والدفاعيين، وأي فريق تمنع سياسته الأمنية إرسال الكود إلى خادم طرف ثالث — وهو نفس الجمهور الذي يبحث أصلاً عن الاستدلال المحلي. مقارنةً بـCline، وهو إضافة تُضاف إلى VS Code، فإن Bodega One Code بيئة تطوير مستقلة صُمِّمت حول الوكيل منذ البداية؛ الفرق التي تستخدم VS Code بالفعل ستجد في Cline الإضافة الأسهل، بينما الفرق التي تبدأ من الصفر أو تحتاج إلى ضمان العمل دون اتصال بالإنترنت تحصل مع Bodega One Code على بيئة مبنية خصيصاً لهذا الغرض.',
+            title: 'Bodega One Code — أفضل IDE مجاني محلي أولاً بوكيل برمجة مدمج',
+            content: 'يُعد Bodega One Code بيئة تطوير (IDE) محلية أولاً مبنية حول وكيل برمجة من الأساس، بدلاً من كونه مساعداً أُضيف لاحقاً إلى محرر موجود. يدعم مبدأ bring-your-own-LLM (BYOL) عبر أكثر من 10 خلفيات، منها Ollama وLM Studio وllama.cpp وLocalAI وKoboldCpp وGPT4All وMLX للنماذج المحلية، بالإضافة إلى مزودين سحابيين مباشرين إن أردتها: وجّهه إلى أي خلفية وسيقوم الوكيل بتنفيذ التخطيط والتحرير والتنفيذ بالكامل مقابل ذلك النموذج، دون ارتباط بمزوّد واحد. يعمل التطبيق بأكمله على جهازك، بما في ذلك وضع كامل بلا اتصال ومعزول تماماً (air-gap) يمنع اتصالات الشبكة الصادرة، بحيث لا تخرج أي بيانات تتبع أو استدعاءات نموذج من الجهاز — لذا يعمل في بيئات معزولة عن الشبكة لا يمكن لأدوات متصلة بالسحابة مثل Grok Build (Cursor سابقًا) أو GitHub Copilot العمل فيها إطلاقاً. الأسعار: مجاني خلال النسخة التجريبية المفتوحة الحالية، ويشمل الاستخدام التجاري، دون اشتراك ([أسعار Bodega One](https://www.bodegaone.ai/pricing)، تم التحقق في 26 ديسمبر 2026). هذا يجعله خياراً جيداً للقطاعات الخاضعة للرقابة، والمقاولين الحكوميين والدفاعيين، وأي فريق تمنع سياسته الأمنية إرسال الكود إلى خادم طرف ثالث — وهو نفس الجمهور الذي يبحث أصلاً عن الاستدلال المحلي. مقارنةً بـCline، وهو إضافة تُضاف إلى VS Code، فإن Bodega One Code بيئة تطوير مستقلة صُمِّمت حول الوكيل منذ البداية؛ الفرق التي تستخدم VS Code بالفعل ستجد في Cline الإضافة الأسهل، بينما الفرق التي تبدأ من الصفر أو تحتاج إلى ضمان العمل دون اتصال بالإنترنت تحصل مع Bodega One Code على بيئة مبنية خصيصاً لهذا الغرض.',
             affiliateLinks: [
               { label: 'Bodega One Code (مجاني، الموقع الرسمي)', url: 'https://bodegaone.ai' },
             ],
           },
           {
             rank: 3,
-            title: 'Continue — لا تزال تعمل لكن لم يعد يتم صيانتها [استحوذت عليها Cursor في يونيو 2026 — الإصدار النهائي v2.0.0-vscode]',
-            content: 'كانت Continue المساعد البرمجي الرائد مفتوح المصدر لنماذج LLM المحلية قبل استحواذ Cursor عليها في يونيو 2026. تتصل بـOllama وLM Studio وllama.cpp وأي API متوافقة مع OpenAI. الميزات: دردشة داخل المحرر (Cmd+L)، إكمال تلقائي (Tab)، أدوات بروتوكول سياق النموذج (MCP)، فهرسة قاعدة الكود وأوامر slash مخصصة. تجاوزت تثبيتات إضافة VS Code مليونَي تثبيت. إضافة JetBrains تعمل في IntelliJ IDEA وPyCharm وGoLand وWebStorm وRider — ولا تغطي CLion أو RustRover. أفضل النماذج المحلية: Qwen2.5-Coder 14B (للبرمجة)، Llama 3.1 8B (للدردشة). الإعداد: ثبّت الإضافة، عيّن المزوّد على Ollama، اختر النموذج — ينتهي الأمر خلال دقيقتين. ملاحظة (يونيو 2026): استحوذت Cursor على Continue. الإصدار v2.0.0-vscode، الصادر في 19 يونيو 2026، هو الإصدار النهائي؛ مستودع GitHub أصبح للقراءة فقط، وحُذفت بيانات السحابة المستضافة لدى Continue بعد 15 يوليو 2026. لا تزال الإضافة تُثبَّت وتعمل بالكامل بلا اتصال مع Ollama وBYO-LLM — لكن دون أي تطوير إضافي من الفريق الأصلي. تظل النسخ المتفرعة (forks) من المجتمع نشطة.',
+            title: 'Continue — لا تزال تعمل لكن لم يعد يتم صيانتها [استحوذت عليها Grok Build (Cursor سابقًا) في يونيو 2026 — الإصدار النهائي v2.0.0-vscode]',
+            content: 'كانت Continue المساعد البرمجي الرائد مفتوح المصدر لنماذج LLM المحلية قبل استحواذ Grok Build (Cursor سابقًا) عليها في يونيو 2026. تتصل بـOllama وLM Studio وllama.cpp وأي API متوافقة مع OpenAI. الميزات: دردشة داخل المحرر (Cmd+L)، إكمال تلقائي (Tab)، أدوات بروتوكول سياق النموذج (MCP)، فهرسة قاعدة الكود وأوامر slash مخصصة. تجاوزت تثبيتات إضافة VS Code مليونَي تثبيت. إضافة JetBrains تعمل في IntelliJ IDEA وPyCharm وGoLand وWebStorm وRider — ولا تغطي CLion أو RustRover. أفضل النماذج المحلية: Qwen2.5-Coder 14B (للبرمجة)، Llama 3.1 8B (للدردشة). الإعداد: ثبّت الإضافة، عيّن المزوّد على Ollama، اختر النموذج — ينتهي الأمر خلال دقيقتين. ملاحظة (يونيو 2026): استحوذت Grok Build على Continue. الإصدار v2.0.0-vscode، الصادر في 19 يونيو 2026، هو الإصدار النهائي؛ مستودع GitHub أصبح للقراءة فقط، وحُذفت بيانات السحابة المستضافة لدى Continue بعد 15 يوليو 2026. لا تزال الإضافة تُثبَّت وتعمل بالكامل بلا اتصال مع Ollama وBYO-LLM — لكن دون أي تطوير إضافي من الفريق الأصلي. تظل النسخ المتفرعة (forks) من المجتمع نشطة.',
             affiliateLinks: [
               { label: 'Continue في VS Code Marketplace (مجاني)', url: 'https://continue.dev' },
             ],
@@ -2741,8 +2741,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             rank: 6,
-            title: 'Cursor — أفضل خيار تجاري مع دعم النماذج المحلية',
-            content: 'Cursor هو fork من VS Code مع ميزات ذكاء اصطناعي مدمجة. يدعم Cursor النماذج المحلية عبر Ollama وLM Studio في إعداد "Custom API". إلا أن أقوى ميزات Cursor (وضع Agent مع بحث الويب، والوعي الكامل بقاعدة الكود) تتطلب نماذج سحابية. تكامل النماذج المحلية يعمل للدردشة والإكمالات البسيطة، لكنه يتأخر عن Cline في سير العمل الذي يركز على الخصوصية، لأن Cursor نفسها تظل تطبيقاً متصلاً بالسحابة حتى عند تشغيل الاستدلال محلياً. الأسعار: مستوى مجاني باستخدام محدود (يشمل استخدام النماذج المحلية)؛ ومنذ 12 أكتوبر 2026 الخطط المدفوعة هي Plus بـ8$/شهر (نماذج Grok فقط)، وPremium بـ30$/شهر (أربعة أضعاف استخدام Plus، وتضيف Claude وGPT وGemini بسعر القائمة لواجهة API من رصيد مدفوع مسبقاً)، وSuper بـ100$/شهر (15 ضعفاً)، وUltra بـ200$/شهر (50 ضعفاً)؛ وTeams بـ30$ أو 100$ أو 200$ لكل مقعد/شهر. خطة Pro بـ20$/شهر خطة قديمة مغلقة أمام العملاء الجدد. ملاحظة: استحوذت Cursor على Supermaven (2024) وContinue.dev (يونيو 2026). أتمّت SpaceX استحواذها على Cursor بقيمة 60 مليار دولار في أغسطس 2026، بعد أيام من طرح أسهم SpaceX نفسها للاكتتاب العام — وتشير التقارير إلى أن إيرادات Cursor السنوية نمت من نحو 100 مليون دولار في أوائل 2025 إلى أكثر من 4 مليارات دولار بحلول يونيو 2026. هذا التوحّد يجعل من Cursor القوة التجارية المهيمنة في أدوات البرمجة بالذكاء الاصطناعي — لكنه يثير تساؤلات طويلة المدى حول بدائل المصادر المفتوحة.',
+            title: 'Grok Build (Cursor سابقًا) — أفضل خيار تجاري مع دعم النماذج المحلية',
+            content: 'Grok Build (Cursor سابقًا) هو fork من VS Code مع ميزات ذكاء اصطناعي مدمجة. يدعم Grok Build النماذج المحلية عبر Ollama وLM Studio في إعداد "Custom API". إلا أن أقوى ميزات Grok Build (وضع Agent مع بحث الويب، والوعي الكامل بقاعدة الكود) تتطلب نماذج سحابية. تكامل النماذج المحلية يعمل للدردشة والإكمالات البسيطة، لكنه يتأخر عن Cline في سير العمل الذي يركز على الخصوصية، لأن Grok Build نفسها تظل تطبيقاً متصلاً بالسحابة حتى عند تشغيل الاستدلال محلياً. الأسعار: مستوى مجاني باستخدام محدود (يشمل استخدام النماذج المحلية)؛ ومنذ 12 أكتوبر 2026 الخطط المدفوعة هي Plus بـ8$/شهر (نماذج Grok فقط)، وPremium بـ30$/شهر (أربعة أضعاف استخدام Plus، وتضيف Claude وGPT وGemini بسعر القائمة لواجهة API من رصيد مدفوع مسبقاً)، وSuper بـ100$/شهر (15 ضعفاً)، وUltra بـ200$/شهر (50 ضعفاً)؛ وTeams بـ30$ أو 100$ أو 200$ لكل مقعد/شهر. خطة Pro بـ20$/شهر خطة قديمة مغلقة أمام العملاء الجدد. ملاحظة: استحوذت Grok Build على Supermaven (2024) وContinue.dev (يونيو 2026). أتمّت SpaceX استحواذها على Grok Build بقيمة 60 مليار دولار في أغسطس 2026، بعد أيام من طرح أسهم SpaceX نفسها للاكتتاب العام — وتشير التقارير إلى أن إيرادات Grok Build السنوية نمت من نحو 100 مليون دولار في أوائل 2025 إلى أكثر من 4 مليارات دولار بحلول يونيو 2026. هذا التوحّد يجعل من Grok Build القوة التجارية المهيمنة في أدوات البرمجة بالذكاء الاصطناعي — لكنه يثير تساؤلات طويلة المدى حول بدائل المصادر المفتوحة.',
             pros: [
               'fork مصقول ومألوف لـVS Code — منحنى تعلّم شبه معدوم لمستخدمي VS Code الحاليين',
               'نماذج محلية عبر Ollama أو LM Studio من خلال إعداد Custom API',
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'مملوكة الآن لـSpaceX/xAI — ملف مزوّد مختلف جوهرياً عن أداة مستقلة مفتوحة المصدر',
             ],
             affiliateLinks: [
-              { label: 'ابدأ مجاناً مع Cursor', url: 'https://cursor.com' },
+              { label: 'ابدأ مجاناً مع Grok Build (Cursor سابقًا)', url: 'https://cursor.com' },
             ],
           },
         ],
@@ -2765,7 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'هل أنت مستعد لتثبيت Cline؟ ← [ثبّت Cline مجاناً](https://github.com/cline/cline). اتبع هذه الخطوات لتوصيلها بـOllama — أسرع طريقة لبدء البرمجة بنموذج LLM محلي مع الخيار الأول الحالي:',
         numberedItems: [
           'ثبّت Ollama: `curl -fsSL https://ollama.com/install.sh | sh`',
-          'حمّل نموذج برمجة: `ollama pull qwen2.5-coder:14b` (أو `qwen3-coder:32b` للمهام الوكيلية)',
+          'حمّل نموذج برمجة: `ollama pull qwen2.5-coder:14b` (أو `qwen3-coder:30b` للمهام الوكيلية)',
           'في VS Code، ثبّت Cline من سوق الإضافات',
           'افتح الشريط الجانبي لـCline وانقر على أيقونة الإعدادات (الترس)',
           'عيّن API Provider على "Ollama"، وBase URL على `http://localhost:11434`، وModel ID على النموذج الذي حمّلته',
@@ -2794,11 +2794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الإضافة': 'Continue (قديم)', 'أفضل نموذج برمجة (محلي)': 'Qwen2.5-Coder 14B Q8', 'أفضل نموذج دردشة (محلي)': 'Llama 3.1 8B Q4', 'الحد الأدنى من VRAM': '16 GB' },
           { 'الإضافة': 'Tabby', 'أفضل نموذج برمجة (محلي)': 'StarCoder2-7B (مدمج)', 'أفضل نموذج دردشة (محلي)': 'غير متاح (الكود فقط)', 'الحد الأدنى من VRAM': '8 GB' },
           { 'الإضافة': 'Aider', 'أفضل نموذج برمجة (محلي)': 'Qwen2.5-Coder 14B (محرر)', 'أفضل نموذج دردشة (محلي)': 'Qwen2.5-Coder 32B (مهندس معماري)', 'الحد الأدنى من VRAM': '16–24 GB' },
-          { 'الإضافة': 'Cursor', 'أفضل نموذج برمجة (محلي)': 'DeepSeek-Coder-V2 (عبر Ollama)', 'أفضل نموذج دردشة (محلي)': 'Qwen3 14B', 'الحد الأدنى من VRAM': '16 GB' },
+          { 'الإضافة': 'Grok Build (Cursor سابقًا)', 'أفضل نموذج برمجة (محلي)': 'DeepSeek-Coder-V2 (عبر Ollama)', 'أفضل نموذج دردشة (محلي)': 'Qwen3 14B', 'الحد الأدنى من VRAM': '16 GB' },
         ],
         image: '/images/best-local-llm-ide-plugins-2026-model-recommendations-hero-ar.webp',
         imageCaption: 'أفضل النماذج المحلية حسب إضافة IDE -- نموذج البرمجة والحد الأدنى للذاكرة',
-        note: 'هل تحتاج عتاداً لهذه النماذج؟ 8 GB من VRAM تكفي لنماذج الإكمال الصغيرة في Tabby؛ 16 GB تكفي لمعظم نماذج البرمجة بحجم 14B (Continue، وضع المحرر في Aider، الخيار المحلي لـCursor)؛ 24 GB+ هو الحد الأدنى الواقعي لعمل وكيلي موثوق بحجم 32B مع Cline أو وضع المهندس المعماري في Aider. راجع [أفضل وحدات معالجة الرسوميات لنماذج LLM المحلية](/ar/local-llms/best-gpus-for-local-llms) للاختيارات الكاملة، أو [أفضل وحدات معالجة رسوميات اقتصادية لنماذج LLM المحلية](/ar/local-llms/best-budget-gpus-local-llm) إذا كنت تبدأ بأقل من 16 GB.',
+        note: 'هل تحتاج عتاداً لهذه النماذج؟ 8 GB من VRAM تكفي لنماذج الإكمال الصغيرة في Tabby؛ 16 GB تكفي لمعظم نماذج البرمجة بحجم 14B (Continue، وضع المحرر في Aider، الخيار المحلي لـGrok Build (Cursor سابقًا))؛ 24 GB+ هو الحد الأدنى الواقعي لعمل وكيلي موثوق بحجم 32B مع Cline أو وضع المهندس المعماري في Aider. راجع [أفضل وحدات معالجة الرسوميات لنماذج LLM المحلية](/ar/local-llms/best-gpus-for-local-llms) للاختيارات الكاملة، أو [أفضل وحدات معالجة رسوميات اقتصادية لنماذج LLM المحلية](/ar/local-llms/best-budget-gpus-local-llm) إذا كنت تبدأ بأقل من 16 GB.',
       },
       lmStudioPlugins: {
         title: 'أفضل إضافات LM Studio (ليست نفسها إضافات IDE)',
@@ -2815,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يمكن لـContinue أن يحل محل GitHub Copilot بالكامل للاستخدام المحلي؟',
-            a: 'اعتباراً من يونيو 2026، استحوذت Cursor على Continue، وv2.0.0-vscode (الصادر في 19 يونيو 2026) هو الإصدار النهائي؛ المستودع للقراءة فقط، وحُذفت بيانات السحابة المستضافة لدى Continue بعد 15 يوليو 2026. لا تزال الإضافة تُثبَّت وتعمل بلا اتصال مع Ollama وBYO-LLM، لكنها لا تتلقى أي تطوير إضافي من الفريق الأصلي. كبديل مفتوح المصدر يتم صيانته بفعالية، تُعد Cline البديل الموصى به — فهي تقدّم نفس نموذج BYOK، وتعمل في VS Code وعائلة JetBrains بأكملها، وتضيف تحرير ملفات وكيلياً. يكلف GitHub Copilot Pro 10$/شهر مع 15$/شهر من أرصدة الذكاء الاصطناعي؛ Cline مجانية بمفتاح API الخاص بك.',
+            a: 'اعتباراً من يونيو 2026، استحوذت Grok Build (Cursor سابقًا) على Continue، وv2.0.0-vscode (الصادر في 19 يونيو 2026) هو الإصدار النهائي؛ المستودع للقراءة فقط، وحُذفت بيانات السحابة المستضافة لدى Continue بعد 15 يوليو 2026. لا تزال الإضافة تُثبَّت وتعمل بلا اتصال مع Ollama وBYO-LLM، لكنها لا تتلقى أي تطوير إضافي من الفريق الأصلي. كبديل مفتوح المصدر يتم صيانته بفعالية، تُعد Cline البديل الموصى به — فهي تقدّم نفس نموذج BYOK، وتعمل في VS Code وعائلة JetBrains بأكملها، وتضيف تحرير ملفات وكيلياً. يكلف GitHub Copilot Pro 10$/شهر مع 15$/شهر من أرصدة الذكاء الاصطناعي؛ Cline مجانية بمفتاح API الخاص بك.',
           },
           {
             q: 'أي إضافة تعمل بشكل أفضل لإعادة الهيكلة متعددة الملفات؟',
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تعمل Cline في PyCharm وRider وGoLand وWebStorm وCLion وRustRover؟',
-            a: 'نعم — إضافة JetBrains الخاصة بـCline، المثبَّتة من JetBrains Marketplace، تدعم عائلة JetBrains بأكملها: IntelliJ IDEA وPyCharm وWebStorm وPhpStorm وGoLand وRider وCLion وRustRover وRubyMine وDataGrip. اضبط نفس إعدادات موفر Ollama أو LM Studio كما في نسخة VS Code. إضافة JetBrains الخاصة بـContinue (دون صيانة منذ استحواذ Cursor في يونيو 2026) تغطي مجموعة أضيق — IntelliJ IDEA وPyCharm وGoLand وWebStorm وRider — لكن ليس CLion أو RustRover.',
+            a: 'نعم — إضافة JetBrains الخاصة بـCline، المثبَّتة من JetBrains Marketplace، تدعم عائلة JetBrains بأكملها: IntelliJ IDEA وPyCharm وWebStorm وPhpStorm وGoLand وRider وCLion وRustRover وRubyMine وDataGrip. اضبط نفس إعدادات موفر Ollama أو LM Studio كما في نسخة VS Code. إضافة JetBrains الخاصة بـContinue (دون صيانة منذ استحواذ Grok Build (Cursor سابقًا) في يونيو 2026) تغطي مجموعة أضيق — IntelliJ IDEA وPyCharm وGoLand وWebStorm وRider — لكن ليس CLion أو RustRover.',
           },
           {
             q: 'ما بيئات JetBrains التي تدعم إضافات LLM المحلية؟',
@@ -2839,11 +2839,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي من هذه الأدوات يعمل بلا اتصال بالكامل من أجل GDPR أو HIPAA أو البيئات المعزولة تماماً (air-gapped)؟',
-            a: 'Bodega One Code مبنية لهذا الغرض تحديداً: عمل كامل بلا اتصال مع نماذج محلية، بالإضافة إلى وضع air-gap يمنع جميع اتصالات الشبكة الصادرة بحيث لا تخرج أي بيانات تتبع أو استدعاءات نموذج من الجهاز. تعمل Cline وContinue وTabby وAider أيضاً بلا اتصال بالكامل، طالما وجّهتها إلى خلفية محلية (Ollama أو LM Studio أو خادم Tabby self-hosted) بدلاً من واجهة API سحابية — لا شيء منها "يتصل بالمنزل" بهذا الإعداد. دعم Cursor للنماذج المحلية (عبر إعداد Custom API) لا يزال يعمل داخل تطبيق متصل بالسحابة، لذا فهو غير مناسب للبيئات المعزولة عن الشبكة.',
+            a: 'Bodega One Code مبنية لهذا الغرض تحديداً: عمل كامل بلا اتصال مع نماذج محلية، بالإضافة إلى وضع air-gap يمنع جميع اتصالات الشبكة الصادرة بحيث لا تخرج أي بيانات تتبع أو استدعاءات نموذج من الجهاز. تعمل Cline وContinue وTabby وAider أيضاً بلا اتصال بالكامل، طالما وجّهتها إلى خلفية محلية (Ollama أو LM Studio أو خادم Tabby self-hosted) بدلاً من واجهة API سحابية — لا شيء منها "يتصل بالمنزل" بهذا الإعداد. دعم Grok Build (Cursor سابقًا) للنماذج المحلية (عبر إعداد Custom API) لا يزال يعمل داخل تطبيق متصل بالسحابة، لذا فهو غير مناسب للبيئات المعزولة عن الشبكة.',
           },
           {
             q: 'ما هو Bodega One Code، وكيف يختلف عن Cline؟',
-            a: 'Bodega One Code هو بيئة تطوير (IDE) مستقلة محلية أولاً بوكيل برمجة مدمج، مجانية للاستخدام الشخصي خلال النسخة التجريبية المفتوحة الحالية — على عكس Cline، وهو إضافة تُضاف إلى VS Code أو JetBrains، فإن Bodega One Code بيئة تطوير كاملة صُمِّمت حول الوكيل منذ البداية. يدعم bring-your-own-LLM (BYOL) عبر أكثر من 10 خلفيات، ويعمل بالكامل بلا اتصال مع دعم air-gap. مستوى Pro مدفوع بدفعة واحدة (39$) للاستخدام التجاري مخطَّط له لكنه غير متاح للشراء بعد. إنه خيار جيد للبيئات الخاضعة للرقابة أو المعزولة عن الشبكة حيث لا يمكن ببساطة استخدام محرر متصل بالسحابة.',
+            a: 'Bodega One Code هو بيئة تطوير (IDE) مستقلة محلية أولاً بوكيل برمجة مدمج، مجانية خلال النسخة التجريبية المفتوحة الحالية، ويشمل ذلك الاستخدام التجاري — على عكس Cline، وهو إضافة تُضاف إلى VS Code أو JetBrains، فإن Bodega One Code بيئة تطوير كاملة صُمِّمت حول الوكيل منذ البداية. يدعم bring-your-own-LLM (BYOL) عبر أكثر من 10 خلفيات، ويعمل بالكامل بلا اتصال مع دعم air-gap. إنه خيار جيد للبيئات الخاضعة للرقابة أو المعزولة عن الشبكة حيث لا يمكن ببساطة استخدام محرر متصل بالسحابة.',
           },
         ],
       },
@@ -2855,7 +2855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الأفضل بلا اتصال بالكامل / للامتثال** ← [Bodega One Code](https://bodegaone.ai) — IDE مستقلة، دون مكوّن سحابي.',
           '**الأفضل للإكمال التلقائي** ← [Tabby](https://tabby.tabbyml.com) — self-hosted، أقل من 200 ميلي ثانية.',
           '**الأفضل لسير عمل الطرفية** ← [Aider](https://aider.chat) — يدرك git، متعدد الملفات.',
-          '**الأفضل كـIDE تجارية** ← [Cursor](https://cursor.com) — ابدأ بالمستوى المجاني، وأضف نماذج محلية عبر Ollama/LM Studio.',
+          '**الأفضل كـIDE تجارية** ← [Grok Build (Cursor سابقًا)](https://cursor.com) — ابدأ بالمستوى المجاني، وأضف نماذج محلية عبر Ollama/LM Studio.',
         ],
       },
       relatedReading: {
@@ -2879,7 +2879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يمكن لـContinue أن يحل محل GitHub Copilot بالكامل للاستخدام المحلي؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'اعتباراً من يونيو 2026، استحوذت Cursor على Continue وv2.0.0-vscode هو إصدارها النهائي (المستودع للقراءة فقط، وحُذفت بيانات السحابة بعد 15 يوليو 2026). لا تزال الإضافة تعمل بلا اتصال مع Ollama، لكن Cline أصبحت الآن البديل المفتوح المصدر الموصى به الذي يتم صيانته بفعالية — مجانية بنظام BYOK، تعمل في VS Code وعائلة JetBrains بأكملها، وتضيف تحرير ملفات وكيلياً.',
+            text: 'اعتباراً من يونيو 2026، استحوذت Grok Build (Cursor سابقًا) على Continue وv2.0.0-vscode هو إصدارها النهائي (المستودع للقراءة فقط، وحُذفت بيانات السحابة بعد 15 يوليو 2026). لا تزال الإضافة تعمل بلا اتصال مع Ollama، لكن Cline أصبحت الآن البديل المفتوح المصدر الموصى به الذي يتم صيانته بفعالية — مجانية بنظام BYOK، تعمل في VS Code وعائلة JetBrains بأكملها، وتضيف تحرير ملفات وكيلياً.',
           },
         },
         {
@@ -2903,7 +2903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'أي من هذه الأدوات يعمل بلا اتصال بالكامل من أجل GDPR أو HIPAA أو البيئات المعزولة تماماً (air-gapped)؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code مبنية لهذا الغرض تحديداً، بوضع air-gap مخصص. تعمل Cline وContinue وTabby وAider أيضاً بلا اتصال بالكامل عند توجيهها إلى خلفية محلية (Ollama أو LM Studio أو خادم self-hosted). تظل Cursor تطبيقاً متصلاً بالسحابة حتى مع النماذج المحلية، لذا فهي غير مناسبة للبيئات المعزولة عن الشبكة.',
+            text: 'Bodega One Code مبنية لهذا الغرض تحديداً، بوضع air-gap مخصص. تعمل Cline وContinue وTabby وAider أيضاً بلا اتصال بالكامل عند توجيهها إلى خلفية محلية (Ollama أو LM Studio أو خادم self-hosted). تظل Grok Build (Cursor سابقًا) تطبيقاً متصلاً بالسحابة حتى مع النماذج المحلية، لذا فهي غير مناسبة للبيئات المعزولة عن الشبكة.',
           },
         },
         {
@@ -2911,7 +2911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ما هو Bodega One Code، وكيف يختلف عن Cline؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Bodega One Code هو بيئة تطوير مستقلة محلية أولاً بوكيل برمجة مدمج، مجانية للاستخدام الشخصي خلال النسخة التجريبية المفتوحة الحالية، تدعم bring-your-own-LLM (BYOL) عبر أكثر من 10 خلفيات، وتعمل بالكامل بلا اتصال مع دعم air-gap. على عكس Cline، وهو إضافة تُضاف إلى VS Code أو JetBrains، فإن Bodega One Code بيئة تطوير كاملة صُمِّمت حول الوكيل منذ البداية.',
+            text: 'Bodega One Code هو بيئة تطوير مستقلة محلية أولاً بوكيل برمجة مدمج، مجانية خلال النسخة التجريبية المفتوحة الحالية، ويشمل ذلك الاستخدام التجاري، تدعم bring-your-own-LLM (BYOL) عبر أكثر من 10 خلفيات، وتعمل بالكامل بلا اتصال مع دعم air-gap. على عكس Cline، وهو إضافة تُضاف إلى VS Code أو JetBrains، فإن Bodega One Code بيئة تطوير كاملة صُمِّمت حول الوكيل منذ البداية.',
           },
         },
       ],
@@ -2923,17 +2923,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       numberOfItems: 6,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Cline', description: 'الأفضل عموماً — يتم صيانتها بفعالية، وكيلية، VS Code + عائلة JetBrains بأكملها، مجانية (BYOK)' },
-        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'أفضل IDE مجاني للاستخدام الشخصي محلي أولاً بوكيل برمجة مدمج — BYOL، دعم كامل بلا اتصال/معزول تماماً' },
-        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'لا تزال تعمل لكن دون صيانة منذ استحواذ Cursor، يونيو 2026' },
+        { '@type': 'ListItem', position: 2, name: 'Bodega One Code', description: 'أفضل IDE مجاني محلي أولاً بوكيل برمجة مدمج — BYOL، دعم كامل بلا اتصال/معزول تماماً' },
+        { '@type': 'ListItem', position: 3, name: 'Continue', description: 'لا تزال تعمل لكن دون صيانة منذ استحواذ Grok Build (Cursor سابقًا)، يونيو 2026' },
         { '@type': 'ListItem', position: 4, name: 'Tabby', description: 'أفضل إكمال تلقائي self-hosted — نماذج FIM 1–3B، جميع المحررات' },
         { '@type': 'ListItem', position: 5, name: 'Aider', description: 'الأفضل أصيلاً للطرفية — يدرك git، تعديلات متعددة الملفات، مفتوح المصدر' },
-        { '@type': 'ListItem', position: 6, name: 'Cursor', description: 'الأفضل تجارياً — مستوى مجاني + دعم النماذج المحلية، خطط من 8$/شهر' },
+        { '@type': 'ListItem', position: 6, name: 'Grok Build (Cursor سابقًا)', description: 'الأفضل تجارياً — مستوى مجاني + دعم النماذج المحلية، خطط من 8$/شهر' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'أفضل إضافات IDE لنماذج LLM المحلية في 2026 (VS Code وJetBrains وLM Studio)',
-      description: 'مقارنة مُصنَّفة لـCline وBodega One Code وContinue وTabby وAider وCursor لاستخدام LLM محلي في VS Code وعائلة JetBrains بأكملها وLM Studio. يتضمن جدول مقارنة شراء، وأدلة إعداد، وتوصيات نماذج، وإرشادات عتاد.',
+      description: 'مقارنة مُصنَّفة لـCline وBodega One Code وContinue وTabby وAider وGrok Build (Cursor سابقًا) لاستخدام LLM محلي في VS Code وعائلة JetBrains بأكملها وLM Studio. يتضمن جدول مقارنة شراء، وأدلة إعداد، وتوصيات نماذج، وإرشادات عتاد.',
       datePublished: '2026-05-26',
       dateModified: '2026-08-25',
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-llm-ide-plugins-2026',
