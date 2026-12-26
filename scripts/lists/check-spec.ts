@@ -57,8 +57,8 @@ async function main() {
 
   // table size
   const f = spec.roundup
-  const table = recs.filter((t) => reviewed(t) && !f.exclude?.includes(t.slug) && (f.include?.includes(t.slug) || (t.cats.some((c: string) => f.cats.includes(c)) && (!f.plat || t.plat.includes(f.plat)) && (!f.openSource || (t.price === 'free' && isPlainOpenSourceLicense(t.lic))))))
-  info.push(`table: ${table.length} apps (cats ${f.cats.join('+')}${f.plat ? ', plat ' + f.plat : ''}${f.openSource ? ', free + plain open-source licence' : ''})`)
+  const table = recs.filter((t) => reviewed(t) && !f.exclude?.includes(t.slug) && (f.include?.includes(t.slug) || (t.cats.some((c: string) => f.cats.includes(c)) && (!f.plat || t.plat.includes(f.plat)) && (!f.openSource || (t.price === 'free' && isPlainOpenSourceLicense(t.lic))) && (!f.localOnly || t.loc === 'local'))))
+  info.push(`table: ${table.length} apps (cats ${f.cats.join('+')}${f.plat ? ', plat ' + f.plat : ''}${f.openSource ? ', free + plain open-source licence' : ''}${f.localOnly ? ', runs locally only' : ''})`)
   if (table.length < 8) errs.push(`only ${table.length} apps fit: fewer than 8, so skip this page and report it`)
   for (const p of en.picks) if (!table.some((t) => t.slug === p.slug)) warns.push(`pick "${p.slug}" is not in the table: add it to roundup.include`)
 

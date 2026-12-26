@@ -449,6 +449,7 @@ export function listRoundupTools(slug: string): ToolRecord[] {
       if (f.exclude?.includes(t.slug)) return false
       if (f.include?.includes(t.slug)) return true
       if (f.openSource && !(t.price === 'free' && isPlainOpenSourceLicense(t.license))) return false
+      if (f.localOnly && t.locality !== 'local') return false
       return t.categories.some((c) => f.cats.includes(c)) && (!f.plat || !!t.platforms?.includes(f.plat))
     })
     .sort((a, b) => a.name.localeCompare(b.name))

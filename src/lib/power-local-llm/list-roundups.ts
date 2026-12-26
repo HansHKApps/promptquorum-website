@@ -11,6 +11,8 @@ export interface ListRoundupFilter {
   plat?: OSKey
   /** Free-and-open-source lists: only apps with price "free" and a plain standard open-source licence label (see isPlainOpenSourceLicense). */
   openSource?: boolean
+  /** "Runs on your own device" lists: only apps whose record says the model runs locally (locality 'local'; hybrid apps are left out). */
+  localOnly?: boolean
   include?: string[]
   exclude?: string[]
 }
