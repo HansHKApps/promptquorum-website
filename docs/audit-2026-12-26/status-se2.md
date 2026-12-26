@@ -33,3 +33,12 @@ geo-translation: APPLIED. No dateModified moved. No build, merge, push or deploy
   only reported missing modules in scripts/test-mcp-spec.ts.
 
 Merge note: best-models-apple-silicon-2026 change dropped; packet 6 had already fixed the finding on main (Qwen3.6 27B). Qwen3.8 27B (Aug 2026) exists and could be taken at the next refresh.
+
+## Follow-up after check-se2.md (same day)
+- Fixed in 9 languages: C1-C3, H1-H6, M1-M4; CLOUD "hundreds of hours" -> "thousands" (LOW).
+- local-llm-hardware-guide and its static deck: RTX 5070 Ti $1,399, RTX 5080 $1,999 (Tom's, 21 Dec); 5080 range removed from the InsiderLLM sentence.
+- best-qwen-model-for-coding: the merge had committed conflict markers; file taken from origin/main.
+- Apple Silicon page left alone (the F change was dropped on purpose).
+- risk-checker: regex pre-scan plus review of changed lines only; not a full sentence-by-sentence pass, so no full-file PASS.
+- Not done (LOW): English Tom's source entry in gpu-vs-ai-subscription-roi, its InsiderLLM "5090 retail" wording, BUDGET lead range, orphaned hero files.
+- check:page-updater currency notes (rtx-5090-vs-rtx-4090, apple-mlx, workstation guide) not addressed.
