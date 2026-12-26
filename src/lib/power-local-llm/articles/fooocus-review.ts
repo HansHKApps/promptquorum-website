@@ -24,7 +24,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-en.webp',
     title: 'Fooocus Review: The Simplest Local Stable Diffusion UI',
     seoTitle: 'Fooocus Review: Easiest Local Stable Diffusion UI',
     intro:
@@ -422,7 +421,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-de.webp',
     title: 'Fooocus-Rezension: Die einfachste lokale Stable-Diffusion-Oberfläche',
     seoTitle: 'Fooocus-Rezension: Einfachste lokale Stable-Diffusion-UI',
     intro:
@@ -820,7 +818,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-es.webp',
     title: 'Fooocus: Análisis de la interfaz local de Stable Diffusion más sencilla',
     seoTitle: 'Fooocus: Análisis de la UI local de Stable Diffusion más fácil',
     intro:
@@ -1218,7 +1215,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-fr.webp',
     title: 'Fooocus: test de l\'interface Stable Diffusion locale la plus simple',
     seoTitle: 'Fooocus: test de l\'UI Stable Diffusion locale la plus facile',
     intro:
@@ -1616,7 +1612,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-ja.webp',
     title: 'Fooocusレビュー:最もシンプルなローカルStable Diffusion UI',
     seoTitle: 'Fooocusレビュー:最も簡単なローカルStable Diffusion UI',
     intro:
@@ -2014,7 +2009,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-pt.webp',
     title: 'Fooocus: Análise da interface local de Stable Diffusion mais simples',
     seoTitle: 'Fooocus: Análise da UI local de Stable Diffusion mais fácil',
     intro:
@@ -2412,7 +2406,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-ar.webp',
     title: 'مراجعة Fooocus: أبسط واجهة محلية لـ Stable Diffusion',
     seoTitle: 'مراجعة Fooocus: أسهل واجهة محلية لـ Stable Diffusion',
     intro:
@@ -2810,7 +2803,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-zh.webp',
     title: 'Fooocus评测:最简单的本地Stable Diffusion界面',
     seoTitle: 'Fooocus评测:最易用的本地Stable Diffusion UI',
     intro:
@@ -3208,7 +3200,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-03-06',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    heroImage: '/images/fooocus-review-hero-ko.webp',
     title: 'Fooocus 리뷰: 가장 간단한 로컬 Stable Diffusion UI',
     seoTitle: 'Fooocus 리뷰: 가장 쉬운 로컬 Stable Diffusion UI',
     intro:

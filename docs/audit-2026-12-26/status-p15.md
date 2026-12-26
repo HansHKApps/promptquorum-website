@@ -37,3 +37,4 @@ F0627 FIXED
 F0628 FIXED
 dateModified/updatedDate NOT moved on any page of this packet (check:claims not completed).
 Risk review: 0 CRITICAL / 0 HIGH found on the 9 changed article files; EN read in full, DE risk-relevant sentences only, other locales changed sentences + risk-scan.
+Round 2: title pictures removed on fooocus-review (F0599) and best-korean-language-models-local; benchmark and overview pictures removed on qwen-vs-llama-vs-mistral (pt licence-table picture kept); 34 files deleted.

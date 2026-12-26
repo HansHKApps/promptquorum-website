@@ -5,7 +5,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   en: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-en.webp',
     title: 'Best Korean LLMs to Run Locally',
     seoTitle: 'Best Korean LLMs to Run Locally 2026 | Prompt Bites',
     metaDescription: 'Best Korean LLM models to run locally: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED and Solar Open compared on license, size and Korean fit.',
@@ -128,7 +127,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ar: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-ar.webp',
     title: 'أفضل نماذج LLM الكورية للتشغيل محليًا',
     seoTitle: 'أفضل نماذج LLM كورية محلية 2026 | Prompt Bites',
     metaDescription: 'أفضل نماذج LLM الكورية للتشغيل محليًا: مقارنة EXAONE 4.5 وQwen3.8 وHyperCLOVA X SEED وSolar Open حسب الترخيص والحجم وملاءمة الكورية.',
@@ -251,7 +249,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   de: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-de.webp',
     title: 'Die besten koreanischen LLMs für den lokalen Betrieb',
     seoTitle: 'Beste koreanische LLMs lokal betreiben 2026 | Prompt Bites',
     metaDescription: 'Beste koreanische LLM-Modelle für den lokalen Betrieb: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED und Solar Open im Vergleich nach Lizenz und Größe.',
@@ -374,7 +371,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   es: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-es.webp',
     title: 'Mejores LLM coreanos para ejecutar en local',
     seoTitle: 'Mejores LLM coreanos en local 2026 | Prompt Bites',
     metaDescription: 'Mejores modelos LLM coreanos en local: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED y Solar Open comparados por licencia, tamaño y ajuste al coreano.',
@@ -497,7 +493,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   fr: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-fr.webp',
     title: 'Meilleurs LLM coréens à exécuter en local',
     seoTitle: 'Meilleurs LLM coréens en local 2026 | Prompt Bites',
     metaDescription: 'Meilleurs modèles LLM coréens en local : EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED et Solar Open comparés selon licence, taille et adéquation au coréen.',
@@ -620,7 +615,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ja: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-ja.webp',
     title: 'ローカルで動かせる韓国語LLMのおすすめ',
     seoTitle: 'ローカル韓国語LLMおすすめ2026 | Prompt Bites',
     metaDescription: '韓国語に強いローカルLLMを比較。EXAONE 4.5、Qwen3.8、HyperCLOVA X SEED、Solar Openをライセンス、サイズ、韓国語適性で整理します。',
@@ -743,7 +737,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ko: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-ko.webp',
     title: '로컬에서 실행할 수 있는 한국어 LLM 추천',
     seoTitle: '로컬 한국어 LLM 추천 2026 | Prompt Bites',
     metaDescription: '로컬에서 실행하는 한국어 LLM 비교: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED, Solar Open을 라이선스, 크기, 한국어 적합도로 정리했습니다.',
@@ -866,7 +859,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   pt: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-pt.webp',
     title: 'Melhores LLMs coreanos para rodar localmente',
     seoTitle: 'Melhores LLMs coreanos locais 2026 | Prompt Bites',
     metaDescription: 'Melhores modelos LLM coreanos para rodar localmente: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED e Solar Open comparados por licença, tamanho e adequação ao coreano.',
@@ -989,7 +981,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   zh: {
     designSkin: 'hub',
     theme: 'Model Comparisons',
-    heroImage: '/images/best-korean-language-models-local-overview-hero-zh.webp',
     title: '适合本地运行的韩语 LLM 推荐',
     seoTitle: '本地韩语 LLM 推荐 2026 | Prompt Bites',
     metaDescription: '本地运行的韩语 LLM 对比：EXAONE 4.5、Qwen3.8、HyperCLOVA X SEED 与 Solar Open，按许可证、规模和韩语适配度整理。',
