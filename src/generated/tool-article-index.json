@@ -223,6 +223,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
         "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
@@ -242,14 +250,6 @@
         "slug": "best-local-terminal-coding-agents-for-mac",
         "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
-        "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
@@ -441,18 +441,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -497,22 +497,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "webllm-review",
         "title": "WebLLM Needs WebGPU: What It Downloads on the First Run",
         "url": "/power-local-llm/webllm-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "SGLang": {
@@ -2429,6 +2429,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives",
         "url": "/power-local-llm/best-local-llm-apps-mac",
@@ -2456,22 +2472,6 @@
         "slug": "best-rag-tools-for-business-documents",
         "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
         "url": "/power-local-llm/best-rag-tools-for-business-documents",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "qwen-local-deployment-complete-guide-2026",
-        "title": "Qwen3 Local Deployment: Complete Production Guide (2026)",
-        "url": "/power-local-llm/qwen-local-deployment-complete-guide",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
@@ -6983,6 +6983,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -6995,22 +7011,6 @@
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -7069,6 +7069,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -7097,22 +7113,6 @@
         "title": "Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows",
         "url": "/power-local-llm/loci-ai-review-offline-local-ai",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -7217,6 +7217,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "liquid-apollo-review",
         "title": "Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud",
         "url": "/power-local-llm/liquid-apollo-review",
@@ -7245,14 +7253,6 @@
         "title": "Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows",
         "url": "/power-local-llm/loci-ai-review-offline-local-ai",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -7311,6 +7311,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -7331,14 +7339,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -7389,6 +7389,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -7401,14 +7409,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -7443,18 +7443,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -7513,18 +7513,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -8001,6 +8001,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -8013,14 +8021,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -8149,6 +8149,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -8172,7 +8180,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Off Grid AI": {
@@ -8801,19 +8809,19 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
-        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -12775,18 +12783,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -12805,18 +12813,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -13545,6 +13553,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -13557,14 +13573,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -13615,6 +13623,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -13627,14 +13643,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -13661,18 +13669,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
         "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -13680,7 +13680,15 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -13723,18 +13731,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -14947,18 +14955,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
         "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -14966,7 +14966,15 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -15181,6 +15189,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-open-source",
+        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-subtitle-dubbing-apps",
         "title": "Best Local Subtitle and Dubbing Apps: 8 Picks for Video Translation",
         "url": "/power-local-llm/best-local-subtitle-dubbing-apps",
@@ -15242,18 +15258,10 @@
         "url": "/power-local-llm/local-ai-dictation-apps-compared",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "audiosmith-review",
-        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
-        "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "Open Science Desktop": {
     "articles": [
@@ -15293,7 +15301,7 @@
         "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
-        "tier": "mentioned"
+        "tier": "about"
       },
       {
         "cluster": "power-local-llm",
@@ -15522,7 +15530,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 80,
+    "totalCount": 79,
     "capped": true
   },
   "Newelle": {
@@ -15621,19 +15629,19 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-subtitles-dubbing-compared",
-        "title": "Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-subtitles-dubbing-compared",
+        "slug": "best-local-subtitle-dubbing-apps-open-source",
+        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-subtitle-dubbing-apps-open-source",
-        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
-        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
+        "slug": "local-ai-subtitles-dubbing-compared",
+        "title": "Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences",
+        "url": "/power-local-llm/local-ai-subtitles-dubbing-compared",
         "dateModified": "2026-12-26",
-        "tier": "mentioned"
+        "tier": "about"
       },
       {
         "cluster": "power-local-llm",
@@ -15670,6 +15678,14 @@
         "slug": "best-local-ai-meeting-notes-apps-open-source",
         "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
@@ -15720,17 +15736,9 @@
         "url": "/power-local-llm/local-ai-agent-memory-compared",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-dictation-apps-compared",
-        "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
-        "url": "/power-local-llm/local-ai-dictation-apps-compared",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 179,
+    "totalCount": 181,
     "capped": true
   },
   "DoodleNote": {
@@ -16061,6 +16069,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-for-mac",
+        "title": "Best Local Subtitle and Dubbing Apps for Mac: 8 Picks for Apple Silicon and Intel",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "audioscript-review",
         "title": "AudioScript Review: Live Subtitles, Unsigned Builds",
         "url": "/power-local-llm/audioscript-review",
@@ -16082,17 +16098,9 @@
         "url": "/power-local-llm/autosubs-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "captionshaper-review",
-        "title": "Captionshaper Review: Unsigned Apps, Apple Silicon Only",
-        "url": "/power-local-llm/captionshaper-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 18,
     "capped": true
   },
   "Logseq": {
@@ -20339,6 +20347,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "baserow-review",
         "title": "Baserow Review: A No-Code Database With a Local-AI Field",
         "url": "/power-local-llm/baserow-review",
@@ -20346,7 +20362,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "Shimmy": {
@@ -21059,6 +21075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
         "title": "Best Local AI Video Generator Apps: 8 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
@@ -21074,7 +21098,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Private Mind": {
@@ -22689,6 +22713,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -22701,22 +22741,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -22743,6 +22767,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-translation-apps",
         "title": "Best Offline Translation Apps: 8 Picks for Text, Documents and Speech",
         "url": "/power-local-llm/best-offline-translation-apps",
@@ -22763,14 +22795,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -22881,6 +22905,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -22893,14 +22925,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],
@@ -23077,6 +23101,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -23089,14 +23121,6 @@
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -23771,18 +23795,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -23801,18 +23825,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -23927,18 +23951,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -26623,18 +26647,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -26653,18 +26677,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -27389,18 +27413,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
         "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -27408,7 +27424,15 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -29219,19 +29243,19 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-subtitles-dubbing-compared",
-        "title": "Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-subtitles-dubbing-compared",
+        "slug": "best-local-subtitle-dubbing-apps-open-source",
+        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-subtitle-dubbing-apps-open-source",
-        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
-        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
+        "slug": "local-ai-subtitles-dubbing-compared",
+        "title": "Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences",
+        "url": "/power-local-llm/local-ai-subtitles-dubbing-compared",
         "dateModified": "2026-12-26",
-        "tier": "mentioned"
+        "tier": "about"
       },
       {
         "cluster": "power-local-llm",
@@ -31313,6 +31337,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-open-source",
+        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-translation-apps-open-source",
         "title": "Best Open-Source Offline Translation Apps: 8 Picks by Job and Licence",
         "url": "/power-local-llm/best-offline-translation-apps-open-source",
@@ -31328,7 +31360,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "WeKnora": {
@@ -33861,6 +33893,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -33873,22 +33921,6 @@
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -34283,6 +34315,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-personal-assistants-compared",
         "title": "Local AI Personal Assistants Compared: Kinds, Memory and Platforms",
         "url": "/power-local-llm/local-ai-personal-assistants-compared",
@@ -34295,14 +34335,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -34839,6 +34871,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-personal-assistants-compared",
         "title": "Local AI Personal Assistants Compared: Kinds, Memory and Platforms",
         "url": "/power-local-llm/local-ai-personal-assistants-compared",
@@ -34851,14 +34891,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -35741,18 +35773,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
         "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -35760,7 +35784,15 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -36557,18 +36589,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
         "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -36576,7 +36600,15 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -37775,18 +37807,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -37922,7 +37954,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 68,
+    "totalCount": 69,
     "capped": true
   },
   "Graphify": {
@@ -40113,6 +40145,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-open-source",
+        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-subtitles-dubbing-compared",
         "title": "Local AI Subtitle and Dubbing Apps Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-subtitles-dubbing-compared",
@@ -40126,14 +40166,6 @@
         "url": "/power-local-llm/local-ai-translation-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-subtitle-dubbing-apps-open-source",
-        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
-        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
     "totalCount": 5,
@@ -43079,6 +43111,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-video-editing-apps-for-mac",
+        "title": "Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling",
+        "url": "/power-local-llm/best-local-ai-video-editing-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
         "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
@@ -43139,14 +43179,6 @@
         "title": "Pooled Review: Peer-to-Peer LLM Inference in the Browser",
         "url": "/power-local-llm/pooled-review",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "phoneclaw-review",
-        "title": "PhoneClaw Review: The On-Device iPhone AI Agent",
-        "url": "/power-local-llm/phoneclaw-review",
-        "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],
@@ -43771,6 +43803,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
         "title": "Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
@@ -43822,14 +43862,6 @@
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "minutes-review",
-        "title": "Minutes Review: Free Open-Source Meeting, Voice Memo and Dictation Memory for AI Agents",
-        "url": "/power-local-llm/minutes-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
@@ -44531,6 +44563,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
+        "url": "/power-local-llm/best-local-llm-apps-android",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
+        "url": "/power-local-llm/best-local-llm-apps-iphone",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -44543,14 +44591,6 @@
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
-        "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -44575,14 +44615,6 @@
         "title": "Google AI Edge Gallery Review: Gemma 4 On-Device Chat for iPhone",
         "url": "/power-local-llm/google-ai-edge-gallery-review",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "rikkahub-review",
-        "title": "RikkaHub Review: Multi-Provider AI Chat for Android",
-        "url": "/power-local-llm/rikkahub-review",
-        "dateModified": "2026-09-06",
         "tier": "about"
       }
     ],
@@ -45722,9 +45754,25 @@
         "url": "/power-local-llm/local-ai-translation-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-for-mac",
+        "title": "Best Local Subtitle and Dubbing Apps for Mac: 8 Picks for Apple Silicon and Intel",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-for-windows",
+        "title": "Best Local Subtitle and Dubbing Apps for Windows: 8 Picks for Windows 10 and 11",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 6,
     "capped": false
   },
   "ArcReel": {
@@ -45739,19 +45787,19 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
-        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -45838,6 +45886,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-local-rag-tools",
+        "title": "Best Local RAG Tools: 10 Picks for Chat Apps, Frameworks and Vector Databases",
+        "url": "/local-llms/best-local-rag-tools",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
         "title": "Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac",
@@ -45884,17 +45940,9 @@
         "url": "/power-local-llm/best-local-ai-apps-for-linux",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-chat-apps-for-linux",
-        "title": "Best Local AI Chat Apps for Linux: 8 Picks for Flatpak, AppImage and Docker",
-        "url": "/power-local-llm/best-local-ai-chat-apps-for-linux",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 338,
+    "totalCount": 339,
     "capped": true
   },
   "AutoRAG": {
@@ -46724,7 +46772,7 @@
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS",
         "url": "/power-local-llm/best-local-llm-apps-iphone",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-26",
         "tier": "mentioned"
       },
       {
@@ -47793,6 +47841,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-subtitle-dubbing-apps-open-source",
+        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
+        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-voice-cloning-apps-for-mac",
         "title": "Best Local Voice Cloning Apps for Mac: 8 Picks for Cloning a Voice on Your Own Mac",
         "url": "/power-local-llm/best-local-voice-cloning-apps-for-mac",
@@ -47830,14 +47886,6 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-subtitle-dubbing-apps-open-source",
-        "title": "Best Open-Source Subtitle and Dubbing Apps: 8 Picks by Licence",
-        "url": "/power-local-llm/best-local-subtitle-dubbing-apps-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -48871,6 +48919,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
         "title": "Best Local AI Video Generator Apps: 8 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
@@ -48878,7 +48934,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Memorix": {
@@ -51853,6 +51909,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pi-coding-agent-review",
         "title": "Pi Coding Agent Review: No Built-In Permission System",
         "url": "/power-local-llm/pi-coding-agent-review",
@@ -51860,7 +51924,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Tater": {
