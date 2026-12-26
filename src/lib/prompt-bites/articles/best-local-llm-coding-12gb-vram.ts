@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14B supports FIM. Ollama accepts the text after the cursor in the <code>suffix</code> field of <code>/api/generate</code> for models whose template supports it. Check each model\'s Ollama page for insert support before wiring it into an editor; for autocomplete, Qwen2.5-Coder is the safer choice.',
           },
           { q: "Is there an MoE coding model for 12 GB VRAM?", a: "Yes. JetBrains' [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF) has 12B parameters with 2.5B active per token, an Apache 2.0 licence and an official Q4_K_M GGUF of 8.1 GB. JetBrains reports 82.0 on LiveCodeBench v6 and 47.0% on SWE-bench Verified; these come from JetBrains' own runs, so do not compare them directly with Google's 72.0% for Gemma 4 12B. PromptQuorum has not tested Mellum2.1." },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it." },
         ],
       },
       relatedReading: {
@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- full ranking beyond 12 GB',
           '[Best MoE Models for Local Coding](/prompt-bites/best-moe-models-local-coding) -- MoE coding models',
-          '[Continue.dev Acquired by Cursor: Shutdown and Alternatives](/prompt-bites/cursor-pro-vs-continue-dev) -- coding tool comparison',
+          '[Continue.dev Acquired by Cursor (now Grok Build): Shutdown and Alternatives](/prompt-bites/cursor-pro-vs-continue-dev) -- coding tool comparison',
         ],
       },
     },
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14B unterstützt FIM. Ollama nimmt den Text nach dem Cursor im Feld <code>suffix</code> von <code>/api/generate</code> entgegen, sofern das Template des Modells es unterstützt. Prüfen Sie die Ollama-Seite jedes Modells auf Insert-Unterstützung, bevor Sie es in einen Editor einbinden; für Autovervollständigung ist Qwen2.5-Coder die sicherere Wahl.',
           },
           { q: "Gibt es ein MoE-Coding-Modell für 12 GB VRAM?", a: "Ja. [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF) von JetBrains hat 12B Parameter, davon 2,5B pro Token aktiv, steht unter Apache 2.0 und bietet eine offizielle Q4_K_M-GGUF mit 8,1 GB. JetBrains nennt 82,0 auf LiveCodeBench v6 und 47,0 % auf SWE-bench Verified; die Werte stammen aus eigenen Läufen von JetBrains und sind daher nicht direkt mit Googles 72,0 % für Gemma 4 12B vergleichbar. PromptQuorum hat Mellum2.1 nicht getestet." },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet." },
         ],
       },
       relatedReading: {
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Beste lokale LLMs fürs Coding](/de/local-llms/best-local-llms-for-coding) -- vollständiges Ranking über 12 GB hinaus',
           '[Die besten MoE-Modelle für lokales Coding](/de/prompt-bites/best-moe-models-local-coding) -- MoE-Coding-Modelle',
-          '[Continue.dev von Cursor übernommen: Einstellung und Alternativen](/de/prompt-bites/cursor-pro-vs-continue-dev) -- Vergleich von Coding-Tools',
+          '[Continue.dev von Cursor (jetzt Grok Build) übernommen: Einstellung und Alternativen](/de/prompt-bites/cursor-pro-vs-continue-dev) -- Vergleich von Coding-Tools',
         ],
       },
     },
@@ -345,7 +345,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14B gère le FIM. Ollama reçoit le texte après le curseur dans le champ <code>suffix</code> de <code>/api/generate</code> pour les modèles dont le template le permet. Vérifiez la page Ollama de chaque modèle pour la prise en charge de l\'insertion avant de l\'intégrer à un éditeur ; pour l\'autocomplétion, Qwen2.5-Coder est le choix le plus sûr.',
           },
           { q: "Existe-t-il un modèle de code MoE pour 12 Go de VRAM ?", a: "Oui. [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF) de JetBrains compte 12B paramètres, dont 2,5B actifs par token, est sous licence Apache 2.0 et propose un GGUF Q4_K_M officiel de 8,1 Go. JetBrains annonce 82,0 sur LiveCodeBench v6 et 47,0 % sur SWE-bench Verified ; ces scores viennent de ses propres mesures, ne les comparez donc pas directement aux 72,0 % de Google pour Gemma 4 12B. PromptQuorum n'a pas testé Mellum2.1." },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé." },
         ],
       },
       relatedReading: {
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Meilleurs LLM locaux pour le code](/fr/local-llms/best-local-llms-for-coding) -- classement complet au-delà de 12 Go',
           '[Meilleurs modèles MoE pour coder en local](/fr/prompt-bites/best-moe-models-local-coding) -- modèles de code MoE',
-          '[Continue.dev racheté par Cursor : arrêt et alternatives](/fr/prompt-bites/cursor-pro-vs-continue-dev) -- comparatif d\'outils de code',
+          '[Continue.dev racheté par Cursor (désormais Grok Build) : arrêt et alternatives](/fr/prompt-bites/cursor-pro-vs-continue-dev) -- comparatif d\'outils de code',
         ],
       },
     },
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14BはFIMに対応しています。テンプレートが対応しているモデルでは、Ollamaは<code>/api/generate</code>の<code>suffix</code>フィールドでカーソル以降のテキストを受け取ります。エディタに組み込む前に、各モデルのOllamaページで挿入対応を確認してください。オートコンプリートにはQwen2.5-Coderが無難です。',
           },
           { q: "12 GB VRAMで使えるMoEのコーディングモデルはありますか？", a: "はい。JetBrainsの[Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF)は総パラメータ12B（トークンごとに2.5Bが動作）、Apache 2.0ライセンスで、公式のQ4_K_M版GGUFは8.1 GBです。JetBrainsはLiveCodeBench v6で82.0、SWE-bench Verifiedで47.0%と公表しています。これは同社自身の測定値のため、Gemma 4 12BのGoogle公表値72.0%とは直接比較できません。PromptQuorumはMellum2.1をテストしていません。" },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[コーディング向けベストローカルLLM](/ja/local-llms/best-local-llms-for-coding) -- 12 GBを超える全体ランキング',
           '[ローカルコーディング向けのおすすめMoEモデル](/ja/prompt-bites/best-moe-models-local-coding) -- MoEコーディングモデル',
-          '[Continue.devがCursorに買収：終了と代替ツール](/ja/prompt-bites/cursor-pro-vs-continue-dev) -- コーディングツール比較',
+          '[Continue.devがCursor（現Grok Build）に買収：終了と代替ツール](/ja/prompt-bites/cursor-pro-vs-continue-dev) -- コーディングツール比較',
         ],
       },
     },
@@ -551,7 +551,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14B支持FIM。对于模板支持的模型，Ollama通过<code>/api/generate</code>的<code>suffix</code>字段接收光标之后的文本。接入编辑器之前，请先在各模型的Ollama页面确认是否支持insert；做自动补全时Qwen2.5-Coder更稳妥。',
           },
           { q: "有适合12 GB显存的MoE编程模型吗？", a: "有。JetBrains的[Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF)总参数12B、每个token激活2.5B，采用Apache 2.0许可，官方Q4_K_M GGUF为8.1 GB。JetBrains公布其LiveCodeBench v6得分82.0、SWE-bench Verified为47.0%；这些是该公司自己的测试结果，不能与Google为Gemma 4 12B公布的72.0%直接比较。PromptQuorum未测试Mellum2.1。" },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。" },
         ],
       },
       relatedReading: {
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[最佳本地编程LLM](/zh/local-llms/best-local-llms-for-coding) -- 超过12 GB的完整排名',
           '[本地编程最佳MoE模型](/zh/prompt-bites/best-moe-models-local-coding) -- MoE编程模型',
-          '[Continue.dev被Cursor收购：停运与替代方案](/zh/prompt-bites/cursor-pro-vs-continue-dev) -- 编程工具对比',
+          '[Continue.dev被Cursor（现名Grok Build）收购：停运与替代方案](/zh/prompt-bites/cursor-pro-vs-continue-dev) -- 编程工具对比',
         ],
       },
     },
@@ -654,7 +654,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14B admite FIM. Ollama recibe el texto posterior al cursor en el campo <code>suffix</code> de <code>/api/generate</code> en los modelos cuya plantilla lo permite. Revisa la página de Ollama de cada modelo para confirmar el soporte de inserción antes de integrarlo en un editor; para autocompletar, Qwen2.5-Coder es la opción más segura.',
           },
           { q: "¿Hay un modelo de código MoE para 12 GB de VRAM?", a: "Sí. [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF), de JetBrains, tiene 12B parámetros con 2,5B activos por token, licencia Apache 2.0 y un GGUF Q4_K_M oficial de 8,1 GB. JetBrains informa 82,0 en LiveCodeBench v6 y 47,0 % en SWE-bench Verified; son mediciones propias, así que no las compares directamente con el 72,0 % que Google da para Gemma 4 12B. PromptQuorum no ha probado Mellum2.1." },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado." },
         ],
       },
       relatedReading: {
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Mejores LLM locales para programar](/es/local-llms/best-local-llms-for-coding) -- ranking completo más allá de 12 GB',
           '[Mejores modelos MoE para programar en local](/es/prompt-bites/best-moe-models-local-coding) -- modelos de código MoE',
-          '[Cursor adquiere Continue.dev: cierre y alternativas](/es/prompt-bites/cursor-pro-vs-continue-dev) -- comparativa de herramientas de código',
+          '[Cursor (ahora Grok Build) adquiere Continue.dev: cierre y alternativas](/es/prompt-bites/cursor-pro-vs-continue-dev) -- comparativa de herramientas de código',
         ],
       },
     },
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'O Qwen2.5-Coder 14B suporta FIM. O Ollama recebe o texto depois do cursor no campo <code>suffix</code> de <code>/api/generate</code> em modelos cujo template permite. Confira a página de cada modelo no Ollama quanto ao suporte a inserção antes de integrá-lo a um editor; para autocompletar, o Qwen2.5-Coder é a escolha mais segura.',
           },
           { q: "Existe um modelo de código MoE para 12 GB de VRAM?", a: "Sim. O [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF), da JetBrains, tem 12B parâmetros com 2,5B ativos por token, licença Apache 2.0 e um GGUF Q4_K_M oficial de 8,1 GB. A JetBrains informa 82,0 no LiveCodeBench v6 e 47,0% no SWE-bench Verified; são medições da própria empresa, então não compare diretamente com os 72,0% que o Google informa para o Gemma 4 12B. A PromptQuorum não testou o Mellum2.1." },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
         ],
       },
       relatedReading: {
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Melhores LLMs locais para programar](/pt/local-llms/best-local-llms-for-coding) -- ranking completo além de 12 GB',
           '[Melhores modelos MoE para programar localmente](/pt/prompt-bites/best-moe-models-local-coding) -- modelos de código MoE',
-          '[Cursor adquire o Continue.dev: encerramento e alternativas](/pt/prompt-bites/cursor-pro-vs-continue-dev) -- comparativo de ferramentas de código',
+          '[Cursor (agora Grok Build) adquire o Continue.dev: encerramento e alternativas](/pt/prompt-bites/cursor-pro-vs-continue-dev) -- comparativo de ferramentas de código',
         ],
       },
     },
@@ -860,7 +860,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'يدعم Qwen2.5-Coder 14B خاصية FIM. تستقبل Ollama النص الذي يلي المؤشر في الحقل <code>suffix</code> ضمن <code>/api/generate</code> للنماذج التي يدعمها قالبها. تحقق من صفحة كل نموذج في Ollama بشأن دعم الإدراج قبل ربطه بمحرر؛ وللإكمال التلقائي يبقى Qwen2.5-Coder الخيار الأكثر أمانًا.',
           },
           { q: "هل يوجد نموذج برمجة من نوع MoE لذاكرة 12 GB VRAM؟", a: "نعم. نموذج [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF) من JetBrains يضم 12B معاملًا منها 2.5B نشطة لكل رمز، بترخيص Apache 2.0، وله ملف GGUF رسمي بتكميم Q4_K_M حجمه 8.1 GB. تعلن JetBrains نتيجة 82.0 في LiveCodeBench v6 و47.0% في SWE-bench Verified؛ وهي قياسات الشركة نفسها، فلا تقارنها مباشرة برقم 72.0% الذي تعلنه Google لنموذج Gemma 4 12B. لم تختبر PromptQuorum نموذج Mellum2.1." },
-          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum." },
         ],
       },
       relatedReading: {
@@ -868,7 +868,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[أفضل النماذج المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- الترتيب الكامل فوق 12 GB',
           '[أفضل نماذج MoE للبرمجة محليًا](/ar/prompt-bites/best-moe-models-local-coding) -- نماذج برمجة MoE',
-          '[استحواذ Cursor على Continue.dev: الإغلاق والبدائل](/ar/prompt-bites/cursor-pro-vs-continue-dev) -- مقارنة أدوات البرمجة',
+          '[استحواذ Cursor (المعروف الآن باسم Grok Build) على Continue.dev: الإغلاق والبدائل](/ar/prompt-bites/cursor-pro-vs-continue-dev) -- مقارنة أدوات البرمجة',
         ],
       },
     },
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Qwen2.5-Coder 14B는 FIM을 지원합니다. 템플릿이 지원하는 모델이라면 Ollama가 <code>/api/generate</code>의 <code>suffix</code> 필드로 커서 뒤 텍스트를 받습니다. 에디터에 연결하기 전에 각 모델의 Ollama 페이지에서 insert 지원을 확인하세요. 자동완성에는 Qwen2.5-Coder가 더 안전합니다.',
           },
           { q: "12 GB VRAM용 MoE 코딩 모델이 있나요?", a: "네. JetBrains의 [Mellum2.1 Thinking](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF)은 전체 12B 파라미터 중 토큰당 2.5B가 활성화되고, Apache 2.0 라이선스이며, 공식 Q4_K_M GGUF는 8.1 GB입니다. JetBrains는 LiveCodeBench v6 82.0, SWE-bench Verified 47.0%를 발표했습니다. 자체 측정값이므로 Google이 Gemma 4 12B에 대해 발표한 72.0%와 직접 비교해서는 안 됩니다. PromptQuorum은 Mellum2.1을 테스트하지 않았습니다." },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- 12 GB를 넘는 전체 순위',
           '[로컬 코딩용 최고의 MoE 모델](/ko/prompt-bites/best-moe-models-local-coding) -- MoE 코딩 모델',
-          '[Continue.dev, Cursor에 인수: 종료와 대안](/ko/prompt-bites/cursor-pro-vs-continue-dev) -- 코딩 도구 비교',
+          '[Continue.dev, Cursor(현 Grok Build)에 인수: 종료와 대안](/ko/prompt-bites/cursor-pro-vs-continue-dev) -- 코딩 도구 비교',
         ],
       },
     },

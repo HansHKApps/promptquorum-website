@@ -1,7 +1,7 @@
 # Claim check: local-llms--best-ai-coding-assistant-local-llm
 
 Checked: 2026-12-26
-Owner approval: Hans 2026-12-26 (rows marked owner-reviewed are headings, advice, link titles, table labels and PromptQuorum disclosures with no product fact; no source is attached to them; this includes rows 66 "Not stated", 67 "Not for new projects" and 151 "Open its settings"; the row "Pricing verified from official sources" is owner-reviewed because it ends with the owner's own hands-on "tested with" lines, which are not changed or sourced)
+Owner approval: Hans 2026-12-26 (rows marked owner-reviewed are headings, advice, link titles, table labels and PromptQuorum disclosures with no product fact; no source is attached to them; this includes rows 66 "Not stated", 67 "Not for new projects", 151 "Open its settings" and 206 "PromptQuorum has not tested a fully offline coding setup"; the row "Pricing verified from official sources" is owner-reviewed because it ends with the owner's own hands-on "tested with" lines, which are not changed or sourced)
 Publisher: 
 
 Result per line: confirmed / changed (the line holds the new text) / removed / opinion (our own judgement, no facts in it).
@@ -158,7 +158,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 147 | Step 3: Pull a coding model. Run `ollama pull qwen2.5-coder:14b` (about 9 GB). | https://ollama.com/library/qwen2.5-coder | confirmed |
 | 148 | Step 4: Test the model. Run `ollama run qwen2.5-coder:14b "Write a Python hello world"`. | https://docs.cline.bot/provider-config/ollama ; https://ollama.com/library/qwen2.5-coder | confirmed |
 | 149 | Step 5: Check the server. Run `curl http://localhost:11434/api/tags`; your model should be listed. | https://docs.ollama.com/api/tags | confirmed |
-| 150 | Step 6: Install Cline in VS Code. Press Cmd+Shift+X or Ctrl+Shift+X, type "Cline" and click Install. |  | owner-reviewed |
+| 150 | Step 6: Install Cline in VS Code. Press Cmd+Shift+X or Ctrl+Shift+X, type "Cline" and click Install. | https://code.visualstudio.com/docs/configure/extensions/extension-marketplace | confirmed |
 | 151 | Step 7: Open Cline. Open its settings. |  | owner-reviewed |
 | 152 | Step 8: Select the provider. Choose Ollama, keep the base URL `http://localhost:11434` and select your model. | https://docs.cline.bot/running-models-locally/overview | confirmed |
 | 153 | Step 9: Turn on Compact Prompt. In Cline Settings → Features, enable "Use Compact Prompt". | https://docs.cline.bot/running-models-locally/overview | confirmed |
@@ -190,30 +190,30 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 179 | PromptQuorum has not tested them in the assistants compared here. |  | owner-reviewed |
 | 180 | Cline is the closest free, open-source alternative: Apache 2.0, latest VS Code release v4.1.30 (December 16, 2026), documented with Ollama and LM Studio. | https://cline.bot/announcement | confirmed |
 | 181 | For individuals, Cline: Ollama and LM Studio are documented and no account is needed. | https://cline.bot/announcement | confirmed |
-| 182 | Continue.dev was built around local models but is read-only. | https://github.com/continuedev/continue | confirmed |
-| 183 | It is free and open source and its documentation lists Ollama as a provider, but its [repository](https://github.com/continuedev/continue) is read-only. | https://github.com/continuedev/continue | confirmed |
-| 184 | Its documentation describes own API keys for hosted providers, used only for chat models, with requests routed through its servers. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
-| 185 | It documents no Ollama or LM Studio setup. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
-| 186 | Qwen2.5-Coder is a common choice: the 14b tag is about 9 GB and the 7b tag is smaller. | https://ollama.com/library/qwen2.5-coder | confirmed |
-| 187 | PromptQuorum has not ranked models on its own tests. |  | owner-reviewed |
-| 188 | Inline completions with local models are not documented there. | https://docs.cline.bot/running-models-locally/overview | confirmed |
-| 189 | Grok Build is a cloud-based editor with Tab completion, from $8/month. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
-| 190 | Cline is a free, open-source agent that you can point at Ollama or LM Studio. | https://docs.cline.bot/running-models-locally/overview | confirmed |
-| 191 | Only if your code must stay on your own infrastructure and you can run it. |  | opinion |
-| 192 | Ask Tabnine for a quote and compare it with a free local setup. |  | owner-reviewed |
-| 193 | Cline's documentation suggests small or quantized models for 16–32 GB of RAM. | https://docs.cline.bot/running-models-locally/overview | confirmed |
-| 194 | As a guide, the Ollama library lists Qwen2.5-Coder 7B at 4.7 GB, 14B at 9 GB and Qwen3-Coder 30B at 19 GB; leave extra room for the context window. | https://ollama.com/library/qwen3-coder | confirmed |
-| 195 | It shipped a JetBrains plugin before becoming read-only, and it receives no fixes. | https://github.com/continuedev/continue | confirmed |
-| 196 | Both offer a free tier. | https://devin.ai/desktop | confirmed |
-| 197 | Devin Desktop Pro costs $20/month; Grok Build starts at $8/month. | https://devin.ai/desktop | confirmed |
-| 198 | Neither documents a local-model setup. | https://devin.ai/desktop | confirmed |
-| 199 | PromptQuorum has not measured it, so test on your own setup. |  | owner-reviewed |
-| 200 | Ask each vendor for current audit reports. |  | opinion |
-| 201 | Cody reaches end of life on January 31, 2027. | https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence | confirmed |
-| 202 | There is no single best one. qwen3-coder:30b (19 GB) fits a 24 GB GPU; qwen2.5-coder:14b (9 GB) is lighter. | https://ollama.com/library/qwen3-coder | confirmed |
-| 203 | PromptQuorum has not ranked them on its own tests. |  | owner-reviewed |
-| 204 | Run only one inline completion provider at a time. |  | opinion |
-| 205 | LM Studio can run fully offline ([docs](https://lmstudio.ai/docs/app/offline)). | https://lmstudio.ai/docs/app/offline | confirmed |
+| 182 | It is free and open source and its documentation lists Ollama as a provider, but its [repository](https://github.com/continuedev/continue) is read-only. | https://github.com/continuedev/continue | confirmed |
+| 183 | Its documentation describes own API keys for hosted providers, used only for chat models, with requests routed through its servers. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
+| 184 | It documents no Ollama or LM Studio setup. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
+| 185 | Qwen2.5-Coder is a common choice: the 14b tag is about 9 GB and the 7b tag is smaller. | https://ollama.com/library/qwen2.5-coder | confirmed |
+| 186 | PromptQuorum has not ranked models on its own tests. |  | owner-reviewed |
+| 187 | Inline completions with local models are not documented there. | https://docs.cline.bot/running-models-locally/overview | confirmed |
+| 188 | Grok Build is a cloud-based editor with Tab completion, from $8/month. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
+| 189 | Cline is a free, open-source agent that you can point at Ollama or LM Studio. | https://docs.cline.bot/running-models-locally/overview | confirmed |
+| 190 | Only if your code must stay on your own infrastructure and you can run it. |  | opinion |
+| 191 | Ask Tabnine for a quote and compare it with a free local setup. |  | owner-reviewed |
+| 192 | Cline's documentation suggests small or quantized models for 16–32 GB of RAM. | https://docs.cline.bot/running-models-locally/overview | confirmed |
+| 193 | As a guide, the Ollama library lists Qwen2.5-Coder 7B at 4.7 GB, 14B at 9 GB and Qwen3-Coder 30B at 19 GB; leave extra room for the context window. | https://ollama.com/library/qwen3-coder | confirmed |
+| 194 | It shipped a JetBrains plugin before becoming read-only, and it is no longer maintained. | https://github.com/continuedev/continue | confirmed |
+| 195 | Both offer a free tier. | https://devin.ai/desktop | confirmed |
+| 196 | Devin Desktop Pro costs $20/month; Grok Build starts at $8/month. | https://devin.ai/desktop | confirmed |
+| 197 | Neither documents a local-model setup. | https://devin.ai/desktop | confirmed |
+| 198 | PromptQuorum has not measured it, so test on your own setup. |  | owner-reviewed |
+| 199 | Ask each vendor for current audit reports. |  | opinion |
+| 200 | Cody reaches end of life on January 31, 2027. | https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence | confirmed |
+| 201 | There is no single best one. qwen3-coder:30b (19 GB) fits a 24 GB GPU; qwen2.5-coder:14b (9 GB) is lighter. | https://ollama.com/library/qwen3-coder | confirmed |
+| 202 | PromptQuorum has not ranked them on its own tests. |  | owner-reviewed |
+| 203 | Run only one inline completion provider at a time. |  | opinion |
+| 204 | According to its [documentation](https://lmstudio.ai/docs/app/offline), LM Studio can run without an internet connection. | https://lmstudio.ai/docs/app/offline | confirmed |
+| 205 | PromptQuorum has not tested a fully offline coding setup. |  | owner-reviewed |
 | 206 | Cloud editors need a connection. |  | opinion |
 | 207 | Install Ollama, pull a coding model and add Cline with the Ollama provider, as in the 10-step guide above. |  | owner-reviewed |
 | 208 | Cline driving a local model through Ollama or LM Studio. |  | opinion |

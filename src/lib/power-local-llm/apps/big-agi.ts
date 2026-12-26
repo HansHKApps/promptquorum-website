@@ -34,10 +34,10 @@ export const app: ToolRecord = {
     ko: '페르소나가 있는 고급 멀티 제공자 프런트엔드',
   },
   reviewSlug: 'big-agi-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-12-22', version: 'v2.1.4', versionSourceUrl: 'https://github.com/enricoros/big-AGI/releases/tag/v2.1.4' },
+  pqReview: { date: '2026-12-26', version: 'v2.2.0', versionSourceUrl: 'https://github.com/enricoros/big-AGI/releases/tag/v2.2.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, ollama: true, customEndpoint: true },
   lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-22', // GitHub API (latest release v2.1.4 on 2026-12-14 or push, whichever is newer), read 2026-12-22
+  lastUpstreamUpdate: '2026-12-23', // GitHub API latest release v2.2.0 on 2026-12-23, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/enricoros/big-AGI',
 }

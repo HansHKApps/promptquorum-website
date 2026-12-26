@@ -467,9 +467,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Are DeepSeek-V3, R1 and Qwen2.5-Coder still current?',
-            a: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3B). This comparison was written before Qwen4, so for the 35B-A3B MoE size it still shows Qwen3.6-35B-A3B.',
+            a: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3B). For the 35B-A3B MoE size, this comparison shows Qwen3.6-35B-A3B.',
           },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B. Ollama lists it at 37 GB, more than one 24 GB card holds." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it. Ollama lists it at 37 GB, more than one 24 GB card holds." },
         ],
       },
       updateLog: {
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Are DeepSeek-V3, R1 and Qwen2.5-Coder still current?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3B). This comparison was written before Qwen4, so for the 35B-A3B MoE size it still shows Qwen3.6-35B-A3B.',
+            text: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3B). For the 35B-A3B MoE size, this comparison shows Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -1066,9 +1066,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Siguen vigentes DeepSeek-V3, R1 y Qwen2.5-Coder?',
-            a: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2026, Qwen4 (Qwen4-35B-A3B). Esta comparación se escribió antes de Qwen4, por lo que para el tamaño MoE 35B-A3B sigue mostrando Qwen3.6-35B-A3B.',
+            a: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2026, Qwen4 (Qwen4-35B-A3B). Para el tamaño MoE 35B-A3B, esta comparación muestra Qwen3.6-35B-A3B.',
           },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B. Ollama lo lista con 37 GB, más de lo que cabe en una tarjeta de 24 GB." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado. Ollama lo lista con 37 GB, más de lo que cabe en una tarjeta de 24 GB." },
         ],
       },
       updateLog: {
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Siguen vigentes DeepSeek-V3, R1 y Qwen2.5-Coder?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2026, Qwen4 (Qwen4-35B-A3B). Esta comparación se escribió antes de Qwen4, por lo que para el tamaño MoE 35B-A3B sigue mostrando Qwen3.6-35B-A3B.',
+            text: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2026, Qwen4 (Qwen4-35B-A3B). Para el tamaño MoE 35B-A3B, esta comparación muestra Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -1665,9 +1665,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3, R1, Qwen2.5-Coder는 아직 현행 모델입니까?',
-            a: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 이 비교는 Qwen4 이전에 작성되었으므로 35B-A3B MoE 크기에는 여전히 Qwen3.6-35B-A3B를 표시합니다.',
+            a: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 35B-A3B MoE 크기에서 이 비교는 Qwen3.6-35B-A3B를 표시합니다.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다. Ollama에는 37 GB로 올라 있어 24 GB 그래픽카드 한 장에는 들어가지 않습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다. Ollama에는 37 GB로 올라 있어 24 GB 그래픽카드 한 장에는 들어가지 않습니다." },
         ],
       },
       updateLog: {
@@ -1731,7 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3, R1, Qwen2.5-Coder는 아직 현행 모델입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 이 비교는 Qwen4 이전에 작성되었으므로 35B-A3B MoE 크기에는 여전히 Qwen3.6-35B-A3B를 표시합니다.',
+            text: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 35B-A3B MoE 크기에서 이 비교는 Qwen3.6-35B-A3B를 표시합니다.',
           },
         },
       ],
@@ -2016,9 +2016,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind DeepSeek-V3, R1 und Qwen2.5-Coder noch aktuell?',
-            a: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1, Qwen3.8 und seit dem 4. Dezember 2026 Qwen4 (Qwen4-35B-A3B). Der Vergleich entstand vor Qwen4, daher steht für die Größe 35B-A3B (MoE) weiterhin Qwen3.6-35B-A3B darin.',
+            a: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1, Qwen3.8 und seit dem 4. Dezember 2026 Qwen4 (Qwen4-35B-A3B). Für die Größe 35B-A3B (MoE) zeigt dieser Vergleich Qwen3.6-35B-A3B.',
           },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet. Ollama führt es mit 37 GB, mehr als in eine 24-GB-Karte passt." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet. Ollama führt es mit 37 GB, mehr als in eine 24-GB-Karte passt." },
         ],
       },
     },
@@ -2071,7 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Sind DeepSeek-V3, R1 und Qwen2.5-Coder noch aktuell?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1, Qwen3.8 und seit dem 4. Dezember 2026 Qwen4 (Qwen4-35B-A3B). Der Vergleich entstand vor Qwen4, daher steht für die Größe 35B-A3B (MoE) weiterhin Qwen3.6-35B-A3B darin.',
+            text: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1, Qwen3.8 und seit dem 4. Dezember 2026 Qwen4 (Qwen4-35B-A3B). Für die Größe 35B-A3B (MoE) zeigt dieser Vergleich Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -2341,9 +2341,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3, R1 et Qwen2.5-Coder sont-ils encore d\'actualité ?',
-            a: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1, Qwen3.8 et, depuis le 4 décembre 2026, Qwen4 (Qwen4-35B-A3B). Cette comparaison a été rédigée avant Qwen4 ; pour la taille MoE 35B-A3B, elle montre donc toujours Qwen3.6-35B-A3B.',
+            a: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1, Qwen3.8 et, depuis le 4 décembre 2026, Qwen4 (Qwen4-35B-A3B). Pour la taille MoE 35B-A3B, cette comparaison montre Qwen3.6-35B-A3B.',
           },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B. Ollama l’affiche à 37 GB, plus que ne peut contenir une carte de 24 GB." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé. Ollama l’affiche à 37 GB, plus que ne peut contenir une carte de 24 GB." },
         ],
       },
     },
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3, R1 et Qwen2.5-Coder sont-ils encore d\'actualité ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1, Qwen3.8 et, depuis le 4 décembre 2026, Qwen4 (Qwen4-35B-A3B). Cette comparaison a été rédigée avant Qwen4 ; pour la taille MoE 35B-A3B, elle montre donc toujours Qwen3.6-35B-A3B.',
+            text: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1, Qwen3.8 et, depuis le 4 décembre 2026, Qwen4 (Qwen4-35B-A3B). Pour la taille MoE 35B-A3B, cette comparaison montre Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -2666,9 +2666,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3、R1、Qwen2.5-Coderはまだ現行モデルですか？',
-            a: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。この比較はQwen4の公開前に書かれたため、35B-A3Bサイズ（MoE）には引き続きQwen3.6-35B-A3Bを掲載しています。',
+            a: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。35B-A3Bサイズ（MoE）については、この比較はQwen3.6-35B-A3Bを掲載しています。',
           },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。Ollamaでは37GBと掲載されており、24GBカード1枚には収まりません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。Ollamaでは37GBと掲載されており、24GBカード1枚には収まりません。" },
         ],
       },
     },
@@ -2721,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3、R1、Qwen2.5-Coderはまだ現行モデルですか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。この比較はQwen4の公開前に書かれたため、35B-A3Bサイズ（MoE）には引き続きQwen3.6-35B-A3Bを掲載しています。',
+            text: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。35B-A3Bサイズ（MoE）については、この比較はQwen3.6-35B-A3Bを掲載しています。',
           },
         },
       ],
@@ -2991,9 +2991,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3、R1和Qwen2.5-Coder还是现行模型吗？',
-            a: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。本次对比写于Qwen4发布之前，因此35B-A3B（MoE）规格仍展示Qwen3.6-35B-A3B。',
+            a: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。在35B-A3B（MoE）规格上，本次对比展示的是Qwen3.6-35B-A3B。',
           },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。Ollama列出的大小为37GB，超出单张24GB显卡的容量。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。Ollama列出的大小为37GB，超出单张24GB显卡的容量。" },
         ],
       },
     },
@@ -3046,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3、R1和Qwen2.5-Coder还是现行模型吗？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。本次对比写于Qwen4发布之前，因此35B-A3B（MoE）规格仍展示Qwen3.6-35B-A3B。',
+            text: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。在35B-A3B（MoE）规格上，本次对比展示的是Qwen3.6-35B-A3B。',
           },
         },
       ],
@@ -3563,9 +3563,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3, R1 e Qwen2.5-Coder ainda são atuais?',
-            a: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwen4-35B-A3B). Esta comparação foi escrita antes do Qwen4, por isso para o tamanho MoE 35B-A3B ainda mostra o Qwen3.6-35B-A3B.',
+            a: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwen4-35B-A3B). Para o tamanho MoE 35B-A3B, esta comparação mostra o Qwen3.6-35B-A3B.',
           },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B. O Ollama o lista com 37 GB, mais do que cabe em uma placa de 24 GB." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou. O Ollama o lista com 37 GB, mais do que cabe em uma placa de 24 GB." },
         ],
       },
       updateLog: {
@@ -3629,7 +3629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3, R1 e Qwen2.5-Coder ainda são atuais?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwen4-35B-A3B). Esta comparação foi escrita antes do Qwen4, por isso para o tamanho MoE 35B-A3B ainda mostra o Qwen3.6-35B-A3B.',
+            text: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwen4-35B-A3B). Para o tamanho MoE 35B-A3B, esta comparação mostra o Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -4161,9 +4161,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ما زال DeepSeek-V3 وR1 وQwen2.5-Coder حالياً؟',
-            a: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). كُتبت هذه المقارنة قبل Qwen4، لذلك ما زالت تعرض Qwen3.6-35B-A3B لحجم 35B-A3B من نوع MoE.',
+            a: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). وتعرض هذه المقارنة Qwen3.6-35B-A3B لحجم 35B-A3B من نوع MoE.',
           },
-          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B. ويدرجه Ollama بحجم 37 GB، أي أكثر مما تتسع له بطاقة واحدة بسعة 24 GB." },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum. ويدرجه Ollama بحجم 37 GB، أي أكثر مما تتسع له بطاقة واحدة بسعة 24 GB." },
         ],
       },
       updateLog: {
@@ -4227,7 +4227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل ما زال DeepSeek-V3 وR1 وQwen2.5-Coder حالياً؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). كُتبت هذه المقارنة قبل Qwen4، لذلك ما زالت تعرض Qwen3.6-35B-A3B لحجم 35B-A3B من نوع MoE.',
+            text: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). وتعرض هذه المقارنة Qwen3.6-35B-A3B لحجم 35B-A3B من نوع MoE.',
           },
         },
       ],

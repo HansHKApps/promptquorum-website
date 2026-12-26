@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'How do I connect Ollama to Home Assistant?',
         answer:
-          'Run Ollama on a computer that Home Assistant can reach, then add the Ollama integration (Settings → Devices & services) and enter the server URL, such as [host:11434](http://host:11434). Select Add conversation agent, choose a model that supports tools, select Device control under AI tools, and pick this agent in your Assist assistant.',
+          'Run Ollama on a computer that Home Assistant can reach, then add the Ollama integration (Settings → Devices & services) and enter the server URL, such as `http://YOUR-OLLAMA-IP:11434`. Select Add conversation agent, choose a model that supports tools, select Device control under AI tools, and pick this agent in your Assist assistant.',
         bullets: [
           'Run Ollama and make it reachable on your network',
           'Add the Ollama integration and enter the server URL',
@@ -102,12 +102,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'How Do You Add the Ollama Integration?',
         content:
-          '**Open Settings → Devices & services, choose Add Integration, pick Ollama and type the server URL, for example http://<host>:11434.** An API key is only needed if your Ollama server requires one. The integration then lets you add conversation agents and AI tasks.',
+          '**Open Settings → Devices & services, choose Add Integration, pick Ollama and type the server URL, for example `http://YOUR-OLLAMA-IP:11434`.** An API key is only needed if your Ollama server requires one. The integration then lets you add conversation agents and AI tasks.',
         columns: ['Step', 'Action', 'Result'],
         rows: [
           { 'Step': '1', 'Action': 'Settings → Devices & Services → Add Integration', 'Result': 'Integration picker opens' },
           { 'Step': '2', 'Action': 'Search "Ollama" and select it', 'Result': 'Connection dialog appears' },
-          { 'Step': '3', 'Action': 'Enter the Ollama URL ([host:11434](http://host:11434))', 'Result': 'Home Assistant connects to Ollama' },
+          { 'Step': '3', 'Action': 'Enter the Ollama URL (`http://YOUR-OLLAMA-IP:11434`)', 'Result': 'Home Assistant connects to Ollama' },
           { 'Step': '4', 'Action': 'Select Add conversation agent, pick a model', 'Result': 'A conversation agent is created' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-en.webp',
@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'كيف أربط Ollama بـ Home Assistant؟',
         answer:
-          'شغّل Ollama على حاسوب يستطيع Home Assistant الوصول إليه، ثم أضف تكامل Ollama (الإعدادات ← الأجهزة والخدمات) وأدخل عنوان الخادم مثل [host:11434](http://host:11434). اختر «Add conversation agent» ونموذجًا يدعم الأدوات، وفعّل «Device control» ضمن «AI tools»، ثم اختر هذا العامل في مساعد Assist.',
+          'شغّل Ollama على حاسوب يستطيع Home Assistant الوصول إليه، ثم أضف تكامل Ollama (الإعدادات ← الأجهزة والخدمات) وأدخل عنوان الخادم مثل `http://YOUR-OLLAMA-IP:11434`. اختر «Add conversation agent» ونموذجًا يدعم الأدوات، وفعّل «Device control» ضمن «AI tools»، ثم اختر هذا العامل في مساعد Assist.',
         bullets: [
           'شغّل Ollama واجعله متاحًا على شبكتك',
           'أضف تكامل Ollama وأدخل عنوان الخادم',
@@ -313,12 +313,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'كيف تضيف تكامل Ollama؟',
         content:
-          '**اذهب إلى الإعدادات ← الأجهزة والخدمات ← إضافة تكامل ← Ollama وأدخل عنوان الخادم مثل http://<host>:11434.** لا تحتاج إلى مفتاح API إلا إذا طلبه خادمك. بعدها يمكنك إضافة عوامل محادثة ومهام ذكاء اصطناعي.',
+          '**اذهب إلى الإعدادات ← الأجهزة والخدمات ← إضافة تكامل ← Ollama وأدخل عنوان الخادم مثل `http://YOUR-OLLAMA-IP:11434`.** لا تحتاج إلى مفتاح API إلا إذا طلبه خادمك. بعدها يمكنك إضافة عوامل محادثة ومهام ذكاء اصطناعي.',
         columns: ['الخطوة', 'الإجراء', 'النتيجة'],
         rows: [
           { 'الخطوة': '1', 'الإجراء': 'الإعدادات ← الأجهزة والخدمات ← إضافة تكامل', 'النتيجة': 'يفتح منتقي التكاملات' },
           { 'الخطوة': '2', 'الإجراء': 'ابحث عن "Ollama" وحدده', 'النتيجة': 'يظهر مربع حوار الاتصال' },
-          { 'الخطوة': '3', 'الإجراء': 'أدخل عنوان URL لـ Ollama ([host:11434](http://host:11434))', 'النتيجة': 'يتصل Home Assistant بـ Ollama' },
+          { 'الخطوة': '3', 'الإجراء': 'أدخل عنوان URL لـ Ollama (`http://YOUR-OLLAMA-IP:11434`)', 'النتيجة': 'يتصل Home Assistant بـ Ollama' },
           { 'الخطوة': '4', 'الإجراء': 'اختر «Add conversation agent» ونموذجًا', 'النتيجة': 'يُنشأ عامل محادثة' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-ar.webp',
@@ -457,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Wie verbinde ich Ollama mit Home Assistant?',
         answer:
-          'Betreiben Sie Ollama auf einem Rechner, den Home Assistant erreicht, fügen Sie die Ollama-Integration hinzu (Einstellungen → Geräte & Dienste) und geben Sie die Server-URL ein, etwa [host:11434](http://host:11434). Wählen Sie „Add conversation agent“, ein Modell mit Tool-Unterstützung und unter „AI tools“ die Option „Device control“. Stellen Sie diesen Agenten in Ihrem Assist-Assistenten ein.',
+          'Betreiben Sie Ollama auf einem Rechner, den Home Assistant erreicht, fügen Sie die Ollama-Integration hinzu (Einstellungen → Geräte & Dienste) und geben Sie die Server-URL ein, etwa `http://YOUR-OLLAMA-IP:11434`. Wählen Sie „Add conversation agent“, ein Modell mit Tool-Unterstützung und unter „AI tools“ die Option „Device control“. Stellen Sie diesen Agenten in Ihrem Assist-Assistenten ein.',
         bullets: [
           'Ollama betreiben und im Netzwerk erreichbar machen',
           'Ollama-Integration hinzufügen und Server-URL eingeben',
@@ -524,12 +524,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'Wie fügen Sie die Ollama-Integration hinzu?',
         content:
-          '**Gehen Sie zu Einstellungen → Geräte & Dienste → Integration hinzufügen → Ollama und geben Sie die Server-URL ein, etwa http://<host>:11434.** Ein API-Schlüssel ist nur nötig, wenn Ihr Ollama-Server einen verlangt. Danach legen Sie Konversations-Agenten und KI-Aufgaben an.',
+          '**Gehen Sie zu Einstellungen → Geräte & Dienste → Integration hinzufügen → Ollama und geben Sie die Server-URL ein, etwa `http://YOUR-OLLAMA-IP:11434`.** Ein API-Schlüssel ist nur nötig, wenn Ihr Ollama-Server einen verlangt. Danach legen Sie Konversations-Agenten und KI-Aufgaben an.',
         columns: ['Schritt', 'Aktion', 'Ergebnis'],
         rows: [
           { 'Schritt': '1', 'Aktion': 'Einstellungen → Geräte & Dienste → Integration hinzufügen', 'Ergebnis': 'Integrations-Auswahl öffnet sich' },
           { 'Schritt': '2', 'Aktion': '„Ollama" suchen und auswählen', 'Ergebnis': 'Verbindungsdialog erscheint' },
-          { 'Schritt': '3', 'Aktion': 'Die Ollama-URL eingeben ([host:11434](http://host:11434))', 'Ergebnis': 'Home Assistant verbindet sich mit Ollama' },
+          { 'Schritt': '3', 'Aktion': 'Die Ollama-URL eingeben (`http://YOUR-OLLAMA-IP:11434`)', 'Ergebnis': 'Home Assistant verbindet sich mit Ollama' },
           { 'Schritt': '4', 'Aktion': '„Add conversation agent“ wählen, Modell festlegen', 'Ergebnis': 'Ein Konversations-Agent wird angelegt' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-de.webp',
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cómo conecto Ollama a Home Assistant?',
         answer:
-          'Ejecuta Ollama en un equipo accesible desde Home Assistant, añade la integración de Ollama (Ajustes → Dispositivos y servicios) e introduce la URL del servidor, por ejemplo [host:11434](http://host:11434). Selecciona «Add conversation agent», elige un modelo que admita herramientas, marca «Device control» en «AI tools» y elige ese agente en tu asistente de Assist.',
+          'Ejecuta Ollama en un equipo accesible desde Home Assistant, añade la integración de Ollama (Ajustes → Dispositivos y servicios) e introduce la URL del servidor, por ejemplo `http://YOUR-OLLAMA-IP:11434`. Selecciona «Add conversation agent», elige un modelo que admita herramientas, marca «Device control» en «AI tools» y elige ese agente en tu asistente de Assist.',
         bullets: [
           'Ejecuta Ollama y hazlo accesible en tu red',
           'Añade la integración de Ollama e introduce la URL',
@@ -735,12 +735,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: '¿Cómo añades la integración de Ollama?',
         content:
-          '**Ve a Ajustes → Dispositivos y servicios → Añadir integración → Ollama e introduce la URL del servidor, por ejemplo http://<host>:11434.** La clave de API solo hace falta si tu servidor la exige. Después puedes añadir agentes de conversación y tareas de IA.',
+          '**Ve a Ajustes → Dispositivos y servicios → Añadir integración → Ollama e introduce la URL del servidor, por ejemplo `http://YOUR-OLLAMA-IP:11434`.** La clave de API solo hace falta si tu servidor la exige. Después puedes añadir agentes de conversación y tareas de IA.',
         columns: ['Paso', 'Acción', 'Resultado'],
         rows: [
           { 'Paso': '1', 'Acción': 'Ajustes → Dispositivos y servicios → Añadir integración', 'Resultado': 'Se abre el selector de integraciones' },
           { 'Paso': '2', 'Acción': 'Busca "Ollama" y selecciónalo', 'Resultado': 'Aparece el diálogo de conexión' },
-          { 'Paso': '3', 'Acción': 'Introduce la URL de Ollama ([host:11434](http://host:11434))', 'Resultado': 'Home Assistant se conecta a Ollama' },
+          { 'Paso': '3', 'Acción': 'Introduce la URL de Ollama (`http://YOUR-OLLAMA-IP:11434`)', 'Resultado': 'Home Assistant se conecta a Ollama' },
           { 'Paso': '4', 'Acción': 'Elige «Add conversation agent» y un modelo', 'Resultado': 'Se crea un agente de conversación' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-es.webp',
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'Ollama를 Home Assistant에 어떻게 연결합니까?',
         answer:
-          'Home Assistant가 접근할 수 있는 컴퓨터에서 Ollama를 실행한 뒤, Ollama 통합(설정 → 기기 및 서비스)을 추가하고 [host:11434](http://host:11434) 같은 서버 URL을 입력합니다. "Add conversation agent"를 선택해 도구를 지원하는 모델을 고르고 "AI tools"에서 "Device control"을 켠 다음, Assist 어시스턴트에서 이 에이전트를 지정합니다.',
+          'Home Assistant가 접근할 수 있는 컴퓨터에서 Ollama를 실행한 뒤, Ollama 통합(설정 → 기기 및 서비스)을 추가하고 `http://YOUR-OLLAMA-IP:11434` 같은 서버 URL을 입력합니다. "Add conversation agent"를 선택해 도구를 지원하는 모델을 고르고 "AI tools"에서 "Device control"을 켠 다음, Assist 어시스턴트에서 이 에이전트를 지정합니다.',
         bullets: [
           'Ollama를 실행하고 네트워크에서 접근 가능하게 하십시오',
           'Ollama 통합을 추가하고 서버 URL을 입력하십시오',
@@ -946,12 +946,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'Ollama 통합을 어떻게 추가합니까?',
         content:
-          '**설정 → 기기 및 서비스 → 통합 추가 → Ollama로 이동해 http://<host>:11434 같은 서버 URL을 입력하십시오.** API 키는 서버가 요구할 때만 필요합니다. 그다음 대화 에이전트와 AI 작업을 추가합니다.',
+          '**설정 → 기기 및 서비스 → 통합 추가 → Ollama로 이동해 `http://YOUR-OLLAMA-IP:11434` 같은 서버 URL을 입력하십시오.** API 키는 서버가 요구할 때만 필요합니다. 그다음 대화 에이전트와 AI 작업을 추가합니다.',
         columns: ['단계', '작업', '결과'],
         rows: [
           { '단계': '1', '작업': '설정 → 기기 및 서비스 → 통합 추가', '결과': '통합 선택기가 열립니다' },
           { '단계': '2', '작업': '"Ollama"를 검색하여 선택합니다', '결과': '연결 대화 상자가 나타납니다' },
-          { '단계': '3', '작업': 'Ollama URL 입력([host:11434](http://host:11434))', '결과': 'Home Assistant가 Ollama에 연결됩니다' },
+          { '단계': '3', '작업': 'Ollama URL 입력(`http://YOUR-OLLAMA-IP:11434`)', '결과': 'Home Assistant가 Ollama에 연결됩니다' },
           { '단계': '4', '작업': '"Add conversation agent" 선택, 모델 지정', '결과': '대화 에이전트가 생성됩니다' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-ko.webp',
@@ -1090,7 +1090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Comment connecter Ollama à Home Assistant ?',
         answer:
-          'Exécutez Ollama sur une machine joignable par Home Assistant, ajoutez l\'intégration Ollama (Paramètres → Appareils et services) et saisissez l\'URL du serveur, par exemple [host:11434](http://host:11434). Choisissez « Add conversation agent », un modèle gérant les outils, activez « Device control » sous « AI tools », puis sélectionnez cet agent dans votre assistant Assist.',
+          'Exécutez Ollama sur une machine joignable par Home Assistant, ajoutez l\'intégration Ollama (Paramètres → Appareils et services) et saisissez l\'URL du serveur, par exemple `http://YOUR-OLLAMA-IP:11434`. Choisissez « Add conversation agent », un modèle gérant les outils, activez « Device control » sous « AI tools », puis sélectionnez cet agent dans votre assistant Assist.',
         bullets: [
           'Exécutez Ollama et rendez-le joignable sur le réseau',
           'Ajoutez l\'intégration Ollama et saisissez l\'URL',
@@ -1157,12 +1157,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'Comment ajouter l\'intégration Ollama ?',
         content:
-          '**Allez dans Paramètres → Appareils et services → Ajouter une intégration → Ollama et saisissez l\'URL du serveur, par exemple http://<host>:11434.** Une clé d\'API n\'est nécessaire que si votre serveur l\'exige. Vous ajoutez ensuite des agents de conversation et des tâches IA.',
+          '**Allez dans Paramètres → Appareils et services → Ajouter une intégration → Ollama et saisissez l\'URL du serveur, par exemple `http://YOUR-OLLAMA-IP:11434`.** Une clé d\'API n\'est nécessaire que si votre serveur l\'exige. Vous ajoutez ensuite des agents de conversation et des tâches IA.',
         columns: ['Étape', 'Action', 'Résultat'],
         rows: [
           { 'Étape': '1', 'Action': 'Paramètres → Appareils et services → Ajouter une intégration', 'Résultat': 'Le sélecteur d\'intégrations s\'ouvre' },
           { 'Étape': '2', 'Action': 'Cherchez « Ollama » et sélectionnez-le', 'Résultat': 'La boîte de dialogue de connexion apparaît' },
-          { 'Étape': '3', 'Action': 'Saisissez l\'URL Ollama ([host:11434](http://host:11434))', 'Résultat': 'Home Assistant se connecte à Ollama' },
+          { 'Étape': '3', 'Action': 'Saisissez l\'URL Ollama (`http://YOUR-OLLAMA-IP:11434`)', 'Résultat': 'Home Assistant se connecte à Ollama' },
           { 'Étape': '4', 'Action': 'Choisir « Add conversation agent » et un modèle', 'Résultat': 'Un agent de conversation est créé' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-fr.webp',
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'Ollama を Home Assistant にどう接続しますか？',
         answer:
-          'Home Assistant から到達できるコンピューターで Ollama を動かし、Ollama 統合を追加して（設定 → デバイスとサービス）、[host:11434](http://host:11434) のようなサーバー URL を入力します。「Add conversation agent」を選んでツール対応モデルを指定し、「AI tools」で「Device control」を有効にして、Assist のアシスタントでこのエージェントを選びます。',
+          'Home Assistant から到達できるコンピューターで Ollama を動かし、Ollama 統合を追加して（設定 → デバイスとサービス）、`http://YOUR-OLLAMA-IP:11434` のようなサーバー URL を入力します。「Add conversation agent」を選んでツール対応モデルを指定し、「AI tools」で「Device control」を有効にして、Assist のアシスタントでこのエージェントを選びます。',
         bullets: [
           'Ollama を動かしネットワークから到達可能にする',
           'Ollama 統合を追加しサーバー URL を入力する',
@@ -1368,12 +1368,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'Ollama 統合はどう追加しますか？',
         content:
-          '**設定 → デバイスとサービス → 統合を追加 → Ollama と進み、http://<host>:11434 のようなサーバー URL を入力します。** API キーはサーバーが要求する場合のみ必要です。その後、会話エージェントや AI タスクを追加します。',
+          '**設定 → デバイスとサービス → 統合を追加 → Ollama と進み、`http://YOUR-OLLAMA-IP:11434` のようなサーバー URL を入力します。** API キーはサーバーが要求する場合のみ必要です。その後、会話エージェントや AI タスクを追加します。',
         columns: ['手順', '操作', '結果'],
         rows: [
           { '手順': '1', '操作': '設定 → デバイスとサービス → 統合を追加', '結果': '統合の選択画面が開く' },
           { '手順': '2', '操作': '「Ollama」を検索して選択', '結果': '接続ダイアログが表示される' },
-          { '手順': '3', '操作': 'Ollama の URL を入力（[host:11434](http://host:11434)）', '結果': 'Home Assistant が Ollama に接続' },
+          { '手順': '3', '操作': 'Ollama の URL を入力（`http://YOUR-OLLAMA-IP:11434`）', '結果': 'Home Assistant が Ollama に接続' },
           { '手順': '4', '操作': '「Add conversation agent」でモデルを選ぶ', '結果': '会話エージェントが作成される' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-ja.webp',
@@ -1512,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Como conecto o Ollama ao Home Assistant?',
         answer:
-          'Rode o Ollama em um computador acessível pelo Home Assistant, adicione a integração do Ollama (Configurações → Dispositivos e serviços) e informe a URL do servidor, como [host:11434](http://host:11434). Selecione "Add conversation agent", escolha um modelo que suporte ferramentas, marque "Device control" em "AI tools" e escolha esse agente no seu assistente do Assist.',
+          'Rode o Ollama em um computador acessível pelo Home Assistant, adicione a integração do Ollama (Configurações → Dispositivos e serviços) e informe a URL do servidor, como `http://YOUR-OLLAMA-IP:11434`. Selecione "Add conversation agent", escolha um modelo que suporte ferramentas, marque "Device control" em "AI tools" e escolha esse agente no seu assistente do Assist.',
         bullets: [
           'Rode o Ollama e deixe-o acessível na rede',
           'Adicione a integração do Ollama e informe a URL',
@@ -1579,12 +1579,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: 'Como você adiciona a integração do Ollama?',
         content:
-          '**Vá em Configurações → Dispositivos e serviços → Adicionar integração → Ollama e informe a URL do servidor, como http://<host>:11434.** A chave de API só é necessária se o seu servidor exigir. Depois você adiciona agentes de conversa e tarefas de IA.',
+          '**Vá em Configurações → Dispositivos e serviços → Adicionar integração → Ollama e informe a URL do servidor, como `http://YOUR-OLLAMA-IP:11434`.** A chave de API só é necessária se o seu servidor exigir. Depois você adiciona agentes de conversa e tarefas de IA.',
         columns: ['Passo', 'Ação', 'Resultado'],
         rows: [
           { 'Passo': '1', 'Ação': 'Configurações → Dispositivos e serviços → Adicionar integração', 'Resultado': 'O seletor de integrações abre' },
           { 'Passo': '2', 'Ação': 'Busque "Ollama" e selecione', 'Resultado': 'A caixa de diálogo de conexão aparece' },
-          { 'Passo': '3', 'Ação': 'Insira a URL do Ollama ([host:11434](http://host:11434))', 'Resultado': 'O Home Assistant se conecta ao Ollama' },
+          { 'Passo': '3', 'Ação': 'Insira a URL do Ollama (`http://YOUR-OLLAMA-IP:11434`)', 'Resultado': 'O Home Assistant se conecta ao Ollama' },
           { 'Passo': '4', 'Ação': 'Escolher "Add conversation agent" e um modelo', 'Resultado': 'Um agente de conversa é criado' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-pt.webp',
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '我该如何把 Ollama 连接到 Home Assistant？',
         answer:
-          '在 Home Assistant 可访问的电脑上运行 Ollama，添加 Ollama 集成（设置 → 设备与服务）并输入服务器 URL，例如 [host:11434](http://host:11434)。选择“Add conversation agent”，挑选支持工具的模型，在“AI tools”中启用“Device control”，再在 Assist 助手中选用该代理。',
+          '在 Home Assistant 可访问的电脑上运行 Ollama，添加 Ollama 集成（设置 → 设备与服务）并输入服务器 URL，例如 `http://YOUR-OLLAMA-IP:11434`。选择“Add conversation agent”，挑选支持工具的模型，在“AI tools”中启用“Device control”，再在 Assist 助手中选用该代理。',
         bullets: [
           '运行 Ollama 并使其可在网络中访问',
           '添加 Ollama 集成并输入服务器 URL',
@@ -1790,12 +1790,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'add-integration',
         title: '你如何添加 Ollama 集成？',
         content:
-          '**进入 设置 → 设备与服务 → 添加集成 → Ollama，输入服务器 URL，例如 http://<host>:11434。** 仅当服务器要求时才需要 API 密钥。之后即可添加对话代理和 AI 任务。',
+          '**进入 设置 → 设备与服务 → 添加集成 → Ollama，输入服务器 URL，例如 `http://YOUR-OLLAMA-IP:11434`。** 仅当服务器要求时才需要 API 密钥。之后即可添加对话代理和 AI 任务。',
         columns: ['步骤', '操作', '结果'],
         rows: [
           { '步骤': '1', '操作': '设置 → 设备与服务 → 添加集成', '结果': '打开集成选择器' },
           { '步骤': '2', '操作': '搜索“Ollama”并选择', '结果': '出现连接对话框' },
-          { '步骤': '3', '操作': '输入 Ollama 的 URL（[host:11434](http://host:11434)）', '结果': 'Home Assistant 连接到 Ollama' },
+          { '步骤': '3', '操作': '输入 Ollama 的 URL（`http://YOUR-OLLAMA-IP:11434`）', '结果': 'Home Assistant 连接到 Ollama' },
           { '步骤': '4', '操作': '选择“Add conversation agent”并指定模型', '结果': '创建对话代理' },
         ],
         image: '/images/home-assistant-ollama-integration-setup-steps-hero-zh.webp',
