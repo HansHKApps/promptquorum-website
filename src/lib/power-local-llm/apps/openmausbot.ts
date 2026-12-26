@@ -56,6 +56,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who already pay for Claude, Codex or Grok and want a chat-style team of agents with approval prompts on their own computer, under an open Apache 2.0 licence; not a local AI by default (the default agents are cloud models), although the source and docs show local models can be connected through Ollama, LM Studio or any OpenAI-compatible address, which PromptQuorum did not test; limited by a young 0.1.x project, an unsigned Windows installer, and a beta Ubuntu build.',
   lastVerifiedDate: '2026-11-14',
-  lastUpstreamUpdate: '2026-12-11', // GitHub release/last commit, read 2026-12-11
-  lastUpstreamUpdateSource: 'https://github.com/milind-soni/OpenMausBot/commits',
+  lastUpstreamUpdate: '2026-12-26', // GitHub release v0.1.220, read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.220',
 }
