@@ -203,7 +203,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What does unified memory mean for local LLMs?',
-            a: 'Unified memory is RAM shared between the CPU and GPU on Apple Silicon. There is no separate VRAM pool, so models can use most of it, but not all: macOS shares the same memory and limits how much the GPU may take. It also it cannot be upgraded after purchase.',
+            a: 'Unified memory is RAM shared between the CPU and GPU on Apple Silicon. There is no separate VRAM pool, so models can use most of it, but not all: macOS shares the same memory and limits how much the GPU may take. It also cannot be upgraded after purchase.',
           },
           {
             q: 'How much memory should I buy in a Mac Mini M4 for LLMs?',

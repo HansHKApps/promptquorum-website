@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'China Hardware & Price Note',
         content: [
-          '**Nearly all balcony solar hardware — panels and micro-inverters alike — is China-manufactured. China removed its PV-component export VAT rebate on April 1, 2026 and module prices jumped beforehand, but wholesale prices have since eased: the OPIS benchmark for Chinese TOPCon modules fell from about $0.119/W on April 7 to $0.108/W on September 22.** These are wholesale module prices only — retail kit prices were not verified market by market, so PromptQuorum no longer forecasts a retail price rise for the second half of 2026.',
+          '**Nearly all balcony solar hardware — panels and micro-inverters alike — is China-manufactured. China removed its PV-component export VAT rebate on April 1, 2026 and module prices jumped beforehand, but wholesale prices have since eased: the OPIS benchmark for Chinese TOPCon modules fell from about [$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/) on April 7 to [$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/) on September 22.** These are wholesale module prices only — retail kit prices were not verified market by market, so PromptQuorum no longer forecasts a retail price rise for the second half of 2026.',
         ],
       },
       faqSection: {
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'Nota Sobre Hardware y Precios de China',
         content: [
-          '**Casi todo el hardware solar de balcón — paneles y microinversores — se fabrica en China. China eliminó el reembolso del IVA de exportación de componentes fotovoltaicos el 1 de abril de 2026 y los precios de los módulos subieron antes, pero los precios mayoristas han bajado desde entonces: el índice OPIS de módulos TOPCon chinos pasó de unos $0.119/W el 7 de abril a $0.108/W el 22 de septiembre.** Son solo precios mayoristas de módulos — los precios minoristas de los kits no se verificaron mercado por mercado, así que PromptQuorum ya no pronostica una subida del precio minorista para el segundo semestre de 2026.',
+          '**Casi todo el hardware solar de balcón — paneles y microinversores — se fabrica en China. China eliminó el reembolso del IVA de exportación de componentes fotovoltaicos el 1 de abril de 2026 y los precios de los módulos subieron antes, pero los precios mayoristas han bajado desde entonces: el índice OPIS de módulos TOPCon chinos pasó de unos [$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/) el 7 de abril a [$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/) el 22 de septiembre.** Son solo precios mayoristas de módulos — los precios minoristas de los kits no se verificaron mercado por mercado, así que PromptQuorum ya no pronostica una subida del precio minorista para el segundo semestre de 2026.',
         ],
       },
       faqSection: {
@@ -548,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'Nota Sobre Hardware e Preços da China',
         content: [
-          '**Praticamente todo o hardware solar de varanda — painéis e microinversores — é fabricado na China. A China eliminou o reembolso do imposto de exportação de componentes fotovoltaicos em 1º de abril de 2026 e os preços dos módulos subiram antes, mas os preços no atacado recuaram desde então: o índice OPIS de módulos TOPCon chineses caiu de cerca de $0.119/W em 7 de abril para $0.108/W em 22 de setembro.** São apenas preços de módulos no atacado — os preços de varejo dos kits não foram verificados mercado a mercado, por isso a PromptQuorum não projeta mais uma alta de preços no varejo para o segundo semestre de 2026. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+          '**Praticamente todo o hardware solar de varanda — painéis e microinversores — é fabricado na China. A China eliminou o reembolso do imposto de exportação de componentes fotovoltaicos em 1º de abril de 2026 e os preços dos módulos subiram antes, mas os preços no atacado recuaram desde então: o índice OPIS de módulos TOPCon chineses caiu de cerca de [$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/) em 7 de abril para [$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/) em 22 de setembro.** São apenas preços de módulos no atacado — os preços de varejo dos kits não foram verificados mercado a mercado, por isso a PromptQuorum não projeta mais uma alta de preços no varejo para o segundo semestre de 2026. Os preços no Brasil podem variar bastante devido a impostos de importação.',
         ],
       },
       faqSection: {
@@ -750,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'ملاحظة حول أجهزة وأسعار الصين',
         content: [
-          '**يتم تصنيع جميع أجهزة الطاقة الشمسية للشرفة تقريبًا — الألواح والعاكسات الصغيرة على حد سواء — في الصين. ألغت الصين استرداد ضريبة القيمة المضافة على تصدير مكونات الخلايا الشمسية في 1 أبريل 2026 وقفزت أسعار الوحدات قبل ذلك، لكن الأسعار بالجملة تراجعت منذئذٍ: فقد انخفض مؤشر OPIS لوحدات TOPCon الصينية من نحو $0.119/W في 7 أبريل إلى $0.108/W في 22 سبتمبر.** هذه أسعار وحدات بالجملة فقط — ولم يتم التحقق من أسعار الأطقم بالتجزئة سوقًا بسوق، لذا لم تعد PromptQuorum تتوقع ارتفاعًا في أسعار التجزئة للنصف الثاني من 2026.',
+          '**يتم تصنيع جميع أجهزة الطاقة الشمسية للشرفة تقريبًا — الألواح والعاكسات الصغيرة على حد سواء — في الصين. ألغت الصين استرداد ضريبة القيمة المضافة على تصدير مكونات الخلايا الشمسية في 1 أبريل 2026 وقفزت أسعار الوحدات قبل ذلك، لكن الأسعار بالجملة تراجعت منذئذٍ: فقد انخفض مؤشر OPIS لوحدات TOPCon الصينية من نحو [$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/) في 7 أبريل إلى [$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/) في 22 سبتمبر.** هذه أسعار وحدات بالجملة فقط — ولم يتم التحقق من أسعار الأطقم بالتجزئة سوقًا بسوق، لذا لم تعد PromptQuorum تتوقع ارتفاعًا في أسعار التجزئة للنصف الثاني من 2026.',
         ],
       },
       faqSection: {
@@ -951,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: '中国製ハードウェアと価格に関する注記',
         content: [
-          '**バルコニーソーラー用ハードウェアのほぼすべて——パネルもマイクロインバーターも——が中国で製造されています。中国は2026年4月1日に太陽光発電部品の輸出VAT還付を撤廃し、その前にモジュール価格が急騰しましたが、その後卸売価格は下落しました。中国製TOPConモジュールのOPISベンチマークは、4月7日の約$0.119/Wから9月22日には$0.108/Wに低下しています。**これはモジュールの卸売価格のみで、キットの小売価格は市場ごとには確認していないため、PromptQuorumは2026年後半の小売価格上昇を予測しないことにしました。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+          '**バルコニーソーラー用ハードウェアのほぼすべて——パネルもマイクロインバーターも——が中国で製造されています。中国は2026年4月1日に太陽光発電部品の輸出VAT還付を撤廃し、その前にモジュール価格が急騰しましたが、その後卸売価格は下落しました。中国製TOPConモジュールのOPISベンチマークは、4月7日の約[$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/)から9月22日には[$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/)に低下しています。**これはモジュールの卸売価格のみで、キットの小売価格は市場ごとには確認していないため、PromptQuorumは2026年後半の小売価格上昇を予測しないことにしました。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
         ],
       },
       faqSection: {
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: '中国制造硬件与价格说明',
         content: [
-          '**几乎所有阳台光伏硬件——无论组件还是微型逆变器——都在中国制造。中国于2026年4月1日取消了光伏组件出口增值税退税,此前组件价格曾大幅上涨,但此后批发价格已回落:中国TOPCon组件的OPIS基准价从4月7日的约$0.119/W降至9月22日的$0.108/W。**这些仅为组件批发价格,套装零售价格未逐个市场核实,因此PromptQuorum不再预测2026年下半年零售价格上涨。',
+          '**几乎所有阳台光伏硬件——无论组件还是微型逆变器——都在中国制造。中国于2026年4月1日取消了光伏组件出口增值税退税,此前组件价格曾大幅上涨,但此后批发价格已回落:中国TOPCon组件的OPIS基准价从4月7日的约[$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/)降至9月22日的[$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/)。**这些仅为组件批发价格,套装零售价格未逐个市场核实,因此PromptQuorum不再预测2026年下半年零售价格上涨。',
         ],
       },
       faqSection: {
@@ -1353,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'Note sur le matériel et les prix chinois',
         content: [
-          "**La quasi-totalité du matériel solaire de balcon — panneaux et micro-onduleurs — est fabriquée en Chine. La Chine a supprimé le remboursement de la TVA à l'exportation des composants photovoltaïques le 1er avril 2026 et les prix des modules ont bondi auparavant, mais les prix de gros ont depuis reflué : l'indice OPIS des modules TOPCon chinois est passé d'environ 0,119 $/W le 7 avril à 0,108 $/W le 22 septembre.** Il s'agit uniquement de prix de gros de modules — les prix de détail des kits n'ont pas été vérifiés marché par marché ; PromptQuorum ne prévoit donc plus de hausse des prix de détail pour le second semestre 2026.",
+          "**La quasi-totalité du matériel solaire de balcon — panneaux et micro-onduleurs — est fabriquée en Chine. La Chine a supprimé le remboursement de la TVA à l'exportation des composants photovoltaïques le 1er avril 2026 et les prix des modules ont bondi auparavant, mais les prix de gros ont depuis reflué : l'indice OPIS des modules TOPCon chinois est passé d'environ [0,119 $/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/) le 7 avril à [0,108 $/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/) le 22 septembre.** Il s'agit uniquement de prix de gros de modules — les prix de détail des kits n'ont pas été vérifiés marché par marché ; PromptQuorum ne prévoit donc plus de hausse des prix de détail pour le second semestre 2026.",
         ],
       },
       faqSection: {
@@ -1555,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: '중국산 하드웨어 및 가격 참고사항',
         content: [
-          '**발코니 태양광 하드웨어는 패널과 마이크로인버터를 포함해 거의 전부 중국에서 제조됩니다. 중국은 2026년 4월 1일 태양광 부품 수출 부가세 환급을 폐지했고 그 전에 모듈 가격이 급등했지만, 이후 도매 가격은 내려갔습니다. 중국산 TOPCon 모듈의 OPIS 벤치마크는 4월 7일 약 $0.119/W에서 9월 22일 $0.108/W로 하락했습니다.** 이는 모듈 도매 가격일 뿐이며 키트 소매 가격은 시장별로 확인하지 않았으므로, PromptQuorum은 2026년 하반기 소매 가격 상승 전망을 더 이상 제시하지 않습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
+          '**발코니 태양광 하드웨어는 패널과 마이크로인버터를 포함해 거의 전부 중국에서 제조됩니다. 중국은 2026년 4월 1일 태양광 부품 수출 부가세 환급을 폐지했고 그 전에 모듈 가격이 급등했지만, 이후 도매 가격은 내려갔습니다. 중국산 TOPCon 모듈의 OPIS 벤치마크는 4월 7일 약 [$0.119/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/)에서 9월 22일 [$0.108/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/)로 하락했습니다.** 이는 모듈 도매 가격일 뿐이며 키트 소매 가격은 시장별로 확인하지 않았으므로, PromptQuorum은 2026년 하반기 소매 가격 상승 전망을 더 이상 제시하지 않습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
         ],
       },
       faqSection: {
@@ -1756,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'Hinweis zu chinesischer Hardware & Preisen',
         content: [
-          '**Nahezu alle Balkonkraftwerk-Hardware — Panels und Mikrowechselrichter gleichermaßen — wird in China hergestellt. China hat die Exportumsatzsteuer-Erstattung für PV-Komponenten zum 1. April 2026 gestrichen, und die Modulpreise sprangen zuvor an, doch die Großhandelspreise sind seither gesunken: Der OPIS-Richtwert für chinesische TOPCon-Module fiel von etwa 0,119 $/W am 7. April auf 0,108 $/W am 22. September.** Das sind ausschließlich Großhandelspreise für Module — Endkundenpreise für Kits wurden nicht Markt für Markt überprüft, daher prognostiziert PromptQuorum keinen Endkundenpreisanstieg für die zweite Jahreshälfte 2026 mehr.',
+          '**Nahezu alle Balkonkraftwerk-Hardware — Panels und Mikrowechselrichter gleichermaßen — wird in China hergestellt. China hat die Exportumsatzsteuer-Erstattung für PV-Komponenten zum 1. April 2026 gestrichen, und die Modulpreise sprangen zuvor an, doch die Großhandelspreise sind seither gesunken: Der OPIS-Richtwert für chinesische TOPCon-Module fiel von etwa [0,119 $/W](https://www.pv-magazine.com/2026/04/10/chinese-module-trading-slows-after-export-tax-rebate-cancellation/) am 7. April auf [0,108 $/W](https://www.pv-magazine.com/2026/09/25/china-and-u-s-module-prices-hold-ahead-of-golden-week-and-section-232-price-floors/) am 22. September.** Das sind ausschließlich Großhandelspreise für Module — Endkundenpreise für Kits wurden nicht Markt für Markt überprüft, daher prognostiziert PromptQuorum keinen Endkundenpreisanstieg für die zweite Jahreshälfte 2026 mehr.',
         ],
       },
       faqSection: {
