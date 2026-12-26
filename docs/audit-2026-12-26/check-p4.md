@@ -64,3 +64,23 @@ Refresh integrity: replaced lines are the finding fixes; copy overlap not checke
 
 - check:page-updater: INCOMPLETE lines "USD price in EN, no local currency or fallback note" (AMD, GPUs, mini PCs, vision); price lines look older than this packet.
 - test:article-skin, validate-month-drift, validate-translation-integrity: pass. Localized titles ran only inside check:page-updater. No build (disk).
+
+## Round 2 re-check (commit 920b1d6ef)
+
+Result: **PASS**
+
+Items 1-9 and 11 verified in all 9 locales; no open items. Item 10 (dateModified) was deliberately not done (dates do not move without a claim re-check) and is not open. F0229, F0231, F0237, F0248 are now FIXED. Extra edits (intro pull command, MG24 sentence, e4b tag in code examples and the 9 SVGs) introduced no error. All 9 SVGs are valid XML; EN rendered and the longer tag fits.
+
+Risk gate on changed passages (risk-checker skill):
+
+| Article | Gate line |
+|---|---|
+| local-vision-models-llava-ollama-2026.ts | Risk gate: PASS, score 10/10, CRITICAL 0, HIGH 0 |
+| best-beginner-local-llm-models.ts | Risk gate: PASS, score 10/10, CRITICAL 0, HIGH 0 |
+| best-zigbee-thread-dongles-2027.ts | Risk gate: PASS, score 10/10, CRITICAL 0, HIGH 0 |
+
+Refresh integrity: removed or replaced lines are the finding fixes; copy overlap not checked. The 9 SVGs are not articles (no gate line).
+
+Checks: month drift, translation integrity, article skin pass; the three changed article files parse without errors. Full `tsc --noEmit` ran out of memory, so no full type check in this round. No build.
+
+Non-blocking: src/generated/content-metadata.json and src/data/image-dimensions.json still list removed pictures (generated data); the bottom caption of the setup-flow SVG is cut off at both edges (older than this packet, seen in EN).
