@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { type: 'keyPoint', text: '**In one sentence:** VRAM is the GPU\'s dedicated memory pool -- one of the key numbers that determine which AI models you can run locally and at what quality.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-en.webp',
-          imageCaption: 'VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware.',
+          imageCaption: 'VRAM calculator showing the formula (Model Size × Bits) ÷ 8, using Q4_K_M ≈ 4.6 bits and Q5_K_M ≈ 5.5, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware.',
           imageAlt: 'Local LLM hardware requirements: VRAM calculator formula (model size × bits ÷ 8) for GPU and Mac',
         },
         kvCache: {
@@ -1277,7 +1277,7 @@ schema: {
             { type: 'keyPoint', text: '**En una frase:** la VRAM es el grupo de memoria dedicada de la GPU -- uno de los números clave que determinan qué modelos de IA puedes ejecutar en local y con qué calidad.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-es.webp',
-          imageCaption: 'Calculadora de VRAM mostrando la fórmula (Tamaño del modelo × Bits) ÷ 8, con ejemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M es el punto óptimo recomendado para la mayoría del hardware.',
+          imageCaption: 'Calculadora de VRAM mostrando la fórmula (Tamaño del modelo × Bits) ÷ 8, con Q4_K_M ≈ 4,6 bits y Q5_K_M ≈ 5,5, con ejemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M es el punto óptimo recomendado para la mayoría del hardware.',
           imageAlt: 'Requisitos de hardware para LLM locales: fórmula de la calculadora de VRAM (tamaño × bits ÷ 8) para GPU y Mac',
         },
         kvCache: {
@@ -2267,7 +2267,7 @@ schema: {
             { type: 'keyPoint', text: '**في جملة واحدة:** VRAM هو مجمع الذاكرة المخصص لـ GPU -- أحد الأرقام الرئيسية التي تحدد أي نماذج ذكاء اصطناعي يمكنك تشغيلها محليًا وبأي جودة.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-ar.webp',
-          imageCaption: 'حاسبة VRAM تُظهر الصيغة (حجم النموذج × البتات) ÷ 8، مع أمثلة: 8B Q4_K_M = 4.7 GB، 13B Q5_K_M = 9 GB، 70B Q4_K_M = 40 GB. Q4_K_M هي النقطة المثالية الموصى بها لمعظم العتاد.',
+          imageCaption: 'حاسبة VRAM تُظهر الصيغة (حجم النموذج × البتات) ÷ 8، باعتبار Q4_K_M ≈ 4.6 بت وQ5_K_M ≈ 5.5، مع أمثلة: 8B Q4_K_M = 4.7 GB، 13B Q5_K_M = 9 GB، 70B Q4_K_M = 40 GB. Q4_K_M هي النقطة المثالية الموصى بها لمعظم العتاد.',
           imageAlt: 'عتاد LLM المحلي: صيغة حاسبة VRAM (حجم النموذج × البتات ÷ 8) لبطاقات GPU وأجهزة Mac',
         },
         kvCache: {
@@ -3257,7 +3257,7 @@ schema: {
             { type: 'keyPoint', text: '**Em uma frase:** a VRAM é o pool de memória dedicado da GPU -- um dos números-chave que determinam quais modelos de IA você pode rodar localmente e com qual qualidade.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-pt.webp',
-          imageCaption: 'Calculadora de VRAM mostrando a fórmula (Tamanho do Modelo × Bits) ÷ 8, com exemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. O Q4_K_M é o ponto ideal recomendado para a maioria dos hardwares.',
+          imageCaption: 'Calculadora de VRAM mostrando a fórmula (Tamanho do Modelo × Bits) ÷ 8, com Q4_K_M ≈ 4,6 bits e Q5_K_M ≈ 5,5, com exemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. O Q4_K_M é o ponto ideal recomendado para a maioria dos hardwares.',
           imageAlt: 'Requisitos de hardware para LLM local: fórmula da calculadora de VRAM (tamanho × bits ÷ 8) para placa de vídeo e Mac',
         },
         kvCache: {
@@ -4249,7 +4249,7 @@ schema: {
             { type: 'keyPoint', text: '**In einem Satz:** VRAM ist der dedizierte Speicherpool der GPU -- eine der entscheidenden Zahlen, die bestimmen, welche KI-Modelle du lokal und in welcher Qualität ausführen kannst.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-de.webp',
-          imageCaption: 'VRAM-Rechner mit der Formel (Modellgröße × Bits) ÷ 8, mit Beispielen: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M ist der empfohlene Sweetspot für die meiste Hardware.',
+          imageCaption: 'VRAM-Rechner mit der Formel (Modellgröße × Bits) ÷ 8, mit Q4_K_M ≈ 4,6 Bit und Q5_K_M ≈ 5,5, mit Beispielen: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M ist der empfohlene Sweetspot für die meiste Hardware.',
           imageAlt: 'Hardware-Anforderungen für lokale LLMs: VRAM-Rechner mit der Formel (Modellgröße × Bits) ÷ 8 für GPU und Mac',
         },
         kvCache: {
@@ -5239,7 +5239,7 @@ schema: {
             { type: 'keyPoint', text: '**En une phrase :** la VRAM est le pool mémoire dédié du GPU -- l\'un des chiffres clés qui déterminent quels modèles d\'IA vous pouvez faire tourner en local et à quelle qualité.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-fr.webp',
-          imageCaption: 'Calculateur de VRAM montrant la formule (taille du modèle x bits) / 8, avec exemples : 8B Q4_K_M = 4,7 Go, 13B Q5_K_M = 9 Go, 70B Q4_K_M = 40 Go. Q4_K_M est le point idéal recommandé pour la plupart du matériel.',
+          imageCaption: 'Calculateur de VRAM montrant la formule (taille du modèle x bits) / 8, avec Q4_K_M ≈ 4,6 bits et Q5_K_M ≈ 5,5, avec exemples : 8B Q4_K_M = 4,7 Go, 13B Q5_K_M = 9 Go, 70B Q4_K_M = 40 Go. Q4_K_M est le point idéal recommandé pour la plupart du matériel.',
           imageAlt: 'Besoins en matériel pour LLM local : calculatrice de VRAM selon la formule (taille × bits) ÷ 8 pour GPU et Mac',
         },
         kvCache: {
@@ -6232,7 +6232,7 @@ schema: {
             { type: 'keyPoint', text: '**一文で言うと：** VRAMはGPU専用のメモリプールであり、どのAIモデルをローカルで、どの品質で実行できるかを決定する主要な数値の一つです。' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-ja.webp',
-          imageCaption: '計算式（モデルサイズ × ビット数）÷ 8 を示すVRAM計算機、例付き：8B Q4_K_M = 4.7 GB、13B Q5_K_M = 9 GB、70B Q4_K_M = 40 GB。Q4_K_Mはほとんどのハードウェアで推奨されるスイートスポットです。',
+          imageCaption: '計算式（モデルサイズ × ビット数）÷ 8（Q4_K_M ≈ 4.6ビット、Q5_K_M ≈ 5.5ビット）を示すVRAM計算機、例付き：8B Q4_K_M = 4.7 GB、13B Q5_K_M = 9 GB、70B Q4_K_M = 40 GB。Q4_K_Mはほとんどのハードウェアで推奨されるスイートスポットです。',
           imageAlt: 'ローカルLLMハードウェア：GPU・Mac向けVRAM計算式（モデルサイズ×ビット数÷8）',
         },
         kvCache: {
@@ -7223,7 +7223,7 @@ schema: {
             { type: 'keyPoint', text: '**一句话：** 显存是 GPU 的专用内存池——它是决定你可以在本地运行哪些 AI 模型以及以何种质量运行的关键数字之一。' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-zh.webp',
-          imageCaption: '显存计算器展示公式 (Model Size × Bits) ÷ 8，示例：8B Q4_K_M = 4.7 GB，13B Q5_K_M = 9 GB，70B Q4_K_M = 40 GB。Q4_K_M 是大多数硬件推荐的甜点。',
+          imageCaption: '显存计算器展示公式 (Model Size × Bits) ÷ 8（Q4_K_M ≈ 4.6 位，Q5_K_M ≈ 5.5 位），示例：8B Q4_K_M = 4.7 GB，13B Q5_K_M = 9 GB，70B Q4_K_M = 40 GB。Q4_K_M 是大多数硬件推荐的甜点。',
           imageAlt: '本地LLM硬件：GPU与Mac的VRAM计算公式（模型大小×位数÷8）',
         },
         kvCache: {
@@ -8214,7 +8214,7 @@ schema: {
             { type: 'keyPoint', text: '**한 문장 요약:** VRAM은 GPU의 전용 메모리 풀입니다 — 어떤 AI 모델을 로컬에서 어떤 품질로 실행할 수 있는지를 결정하는 핵심 수치 중 하나입니다.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-ko.webp',
-          imageCaption: 'VRAM 계산기: 공식 (모델 크기 × 비트 수) ÷ 8, 예시 — 8B Q4_K_M = 4.7GB, 13B Q5_K_M = 9GB, 70B Q4_K_M = 40GB. Q4_K_M이 대부분의 하드웨어에서 권장되는 최적 지점입니다.',
+          imageCaption: 'VRAM 계산기: 공식 (모델 크기 × 비트 수) ÷ 8(Q4_K_M ≈ 4.6비트, Q5_K_M ≈ 5.5비트), 예시 — 8B Q4_K_M = 4.7GB, 13B Q5_K_M = 9GB, 70B Q4_K_M = 40GB. Q4_K_M이 대부분의 하드웨어에서 권장되는 최적 지점입니다.',
           imageAlt: '로컬 LLM 하드웨어: GPU와 Mac을 위한 VRAM 계산 공식(모델 크기 × 비트 수 ÷ 8)',
         },
         kvCache: {
