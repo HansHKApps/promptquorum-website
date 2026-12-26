@@ -190,50 +190,49 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 179 | PromptQuorum has not tested them in the assistants compared here. |  | owner-reviewed |
 | 180 | Cline is the closest free, open-source alternative: Apache 2.0, latest VS Code release v4.1.30 (December 16, 2026), documented with Ollama and LM Studio. | https://cline.bot/announcement | confirmed |
 | 181 | For individuals, Cline: Ollama and LM Studio are documented and no account is needed. | https://cline.bot/announcement | confirmed |
-| 182 | Continue.dev was built around local models but is read-only. | https://github.com/continuedev/continue | confirmed |
-| 183 | It is free and open source and its documentation lists Ollama as a provider, but its [repository](https://github.com/continuedev/continue) is read-only. | https://github.com/continuedev/continue | confirmed |
-| 184 | Its documentation describes own API keys for hosted providers, used only for chat models, with requests routed through its servers. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
-| 185 | It documents no Ollama or LM Studio setup. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
-| 186 | Qwen2.5-Coder is a common choice: the 14b tag is about 9 GB and the 7b tag is smaller. | https://ollama.com/library/qwen2.5-coder | confirmed |
-| 187 | PromptQuorum has not ranked models on its own tests. |  | owner-reviewed |
-| 188 | Inline completions with local models are not documented there. | https://docs.cline.bot/running-models-locally/overview | confirmed |
-| 189 | Grok Build is a cloud-based editor with Tab completion, from $8/month. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
-| 190 | Cline is a free, open-source agent that you can point at Ollama or LM Studio. | https://docs.cline.bot/running-models-locally/overview | confirmed |
-| 191 | Only if your code must stay on your own infrastructure and you can run it. |  | opinion |
-| 192 | Ask Tabnine for a quote and compare it with a free local setup. |  | owner-reviewed |
-| 193 | Cline's documentation suggests small or quantized models for 16–32 GB of RAM. | https://docs.cline.bot/running-models-locally/overview | confirmed |
-| 194 | As a guide, the Ollama library lists Qwen2.5-Coder 7B at 4.7 GB, 14B at 9 GB and Qwen3-Coder 30B at 19 GB; leave extra room for the context window. | https://ollama.com/library/qwen3-coder | confirmed |
-| 195 | It shipped a JetBrains plugin before becoming read-only, and it receives no fixes. | https://github.com/continuedev/continue | confirmed |
-| 196 | Both offer a free tier. | https://devin.ai/desktop | confirmed |
-| 197 | Devin Desktop Pro costs $20/month; Grok Build starts at $8/month. | https://devin.ai/desktop | confirmed |
-| 198 | Neither documents a local-model setup. | https://devin.ai/desktop | confirmed |
-| 199 | PromptQuorum has not measured it, so test on your own setup. |  | owner-reviewed |
-| 200 | Ask each vendor for current audit reports. |  | opinion |
-| 201 | Cody reaches end of life on January 31, 2027. | https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence | confirmed |
-| 202 | There is no single best one. qwen3-coder:30b (19 GB) fits a 24 GB GPU; qwen2.5-coder:14b (9 GB) is lighter. | https://ollama.com/library/qwen3-coder | confirmed |
-| 203 | PromptQuorum has not ranked them on its own tests. |  | owner-reviewed |
-| 204 | Run only one inline completion provider at a time. |  | opinion |
-| 205 | According to its [documentation](https://lmstudio.ai/docs/app/offline), LM Studio can run without an internet connection. | https://lmstudio.ai/docs/app/offline | confirmed |
-| 206 | PromptQuorum has not tested a fully offline coding setup. |  | owner-reviewed |
-| 207 | Cloud editors need a connection. |  | opinion |
-| 208 | Install Ollama, pull a coding model and add Cline with the Ollama provider, as in the 10-step guide above. |  | owner-reviewed |
-| 209 | Cline driving a local model through Ollama or LM Studio. |  | opinion |
-| 210 | It works as an agent in your editor without sending code to a model vendor when the model runs locally. |  | opinion |
-| 211 | Continue.dev can still do completion and chat but is read-only. | https://docs.continue.dev/ | confirmed |
-| 212 | "Local AI" and "local LLM" mean the same here: the model runs on your hardware. |  | owner-reviewed |
-| 213 | Qwen released the open weights of Qwen4-35B-A3B on December 4, 2026 ([official repository](https://github.com/QwenLM/Qwen4)). | https://github.com/QwenLM/Qwen4 | confirmed |
-| 214 | PromptQuorum has not tested it. |  | owner-reviewed |
-| 215 | Deepen your local LLM developer workflow. |  | owner-reviewed |
-| 216 | [How to Install Ollama](/local-llms/how-to-install-ollama) — Complete installation guide for all platforms |  | opinion |
-| 217 | [How to Install LM Studio](/local-llms/how-to-install-lm-studio) — Step-by-step GUI setup guide |  | opinion |
-| 218 | [VS Code and Grok Build (Cursor) with Local LLMs](/local-llms/local-llms-with-vscode-cursor) — Local models in VS Code |  | owner-reviewed |
-| 219 | [Local LLM Developer Stack 2026](/local-llms/local-llm-developer-stack) — Complete setup: IDE + models + backend + RAG |  | owner-reviewed |
-| 220 | [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Model selection guide (Qwen vs Mistral vs Deepseek) |  | opinion |
-| 221 | [Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) — Use Ollama as an OpenAI-compatible endpoint |  | owner-reviewed |
-| 222 | [Local LLMs for Coding Workflows](/local-llms/local-llms-for-coding-workflows) — Workflow patterns and best practices |  | opinion |
-| 223 | [Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) — Backend choice for local LLMs |  | opinion |
-| 224 | [Best Local LLM Frontends](/local-llms/best-local-llm-frontends) — GUI tools and interfaces for local models |  | opinion |
-| 225 | [Best Local LLMs for Code Review](/local-llms/best-local-llms-code-review) — Models specialized for code review |  | opinion |
-| 226 | [Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup) — Fix common installation and runtime errors |  | opinion |
-| 227 | [Local LLM for Sensitive Data](/local-llms/private-local-llm-sensitive-data) — Privacy-first setup guide |  | owner-reviewed |
-| 228 | [Local vs ChatGPT Plus](/local-llms/local-llms-vs-chatgpt-plus) — Cost and capability comparison |  | opinion |
+| 182 | It is free and open source and its documentation lists Ollama as a provider, but its [repository](https://github.com/continuedev/continue) is read-only. | https://github.com/continuedev/continue | confirmed |
+| 183 | Its documentation describes own API keys for hosted providers, used only for chat models, with requests routed through its servers. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
+| 184 | It documents no Ollama or LM Studio setup. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
+| 185 | Qwen2.5-Coder is a common choice: the 14b tag is about 9 GB and the 7b tag is smaller. | https://ollama.com/library/qwen2.5-coder | confirmed |
+| 186 | PromptQuorum has not ranked models on its own tests. |  | owner-reviewed |
+| 187 | Inline completions with local models are not documented there. | https://docs.cline.bot/running-models-locally/overview | confirmed |
+| 188 | Grok Build is a cloud-based editor with Tab completion, from $8/month. | https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys | confirmed |
+| 189 | Cline is a free, open-source agent that you can point at Ollama or LM Studio. | https://docs.cline.bot/running-models-locally/overview | confirmed |
+| 190 | Only if your code must stay on your own infrastructure and you can run it. |  | opinion |
+| 191 | Ask Tabnine for a quote and compare it with a free local setup. |  | owner-reviewed |
+| 192 | Cline's documentation suggests small or quantized models for 16–32 GB of RAM. | https://docs.cline.bot/running-models-locally/overview | confirmed |
+| 193 | As a guide, the Ollama library lists Qwen2.5-Coder 7B at 4.7 GB, 14B at 9 GB and Qwen3-Coder 30B at 19 GB; leave extra room for the context window. | https://ollama.com/library/qwen3-coder | confirmed |
+| 194 | It shipped a JetBrains plugin before becoming read-only, and it is no longer maintained. | https://github.com/continuedev/continue | confirmed |
+| 195 | Both offer a free tier. | https://devin.ai/desktop | confirmed |
+| 196 | Devin Desktop Pro costs $20/month; Grok Build starts at $8/month. | https://devin.ai/desktop | confirmed |
+| 197 | Neither documents a local-model setup. | https://devin.ai/desktop | confirmed |
+| 198 | PromptQuorum has not measured it, so test on your own setup. |  | owner-reviewed |
+| 199 | Ask each vendor for current audit reports. |  | opinion |
+| 200 | Cody reaches end of life on January 31, 2027. | https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence | confirmed |
+| 201 | There is no single best one. qwen3-coder:30b (19 GB) fits a 24 GB GPU; qwen2.5-coder:14b (9 GB) is lighter. | https://ollama.com/library/qwen3-coder | confirmed |
+| 202 | PromptQuorum has not ranked them on its own tests. |  | owner-reviewed |
+| 203 | Run only one inline completion provider at a time. |  | opinion |
+| 204 | According to its [documentation](https://lmstudio.ai/docs/app/offline), LM Studio can run without an internet connection. | https://lmstudio.ai/docs/app/offline | confirmed |
+| 205 | PromptQuorum has not tested a fully offline coding setup. |  | owner-reviewed |
+| 206 | Cloud editors need a connection. |  | opinion |
+| 207 | Install Ollama, pull a coding model and add Cline with the Ollama provider, as in the 10-step guide above. |  | owner-reviewed |
+| 208 | Cline driving a local model through Ollama or LM Studio. |  | opinion |
+| 209 | It works as an agent in your editor without sending code to a model vendor when the model runs locally. |  | opinion |
+| 210 | Continue.dev can still do completion and chat but is read-only. | https://docs.continue.dev/ | confirmed |
+| 211 | "Local AI" and "local LLM" mean the same here: the model runs on your hardware. |  | owner-reviewed |
+| 212 | Qwen released the open weights of Qwen4-35B-A3B on December 4, 2026 ([official repository](https://github.com/QwenLM/Qwen4)). | https://github.com/QwenLM/Qwen4 | confirmed |
+| 213 | PromptQuorum has not tested it. |  | owner-reviewed |
+| 214 | Deepen your local LLM developer workflow. |  | owner-reviewed |
+| 215 | [How to Install Ollama](/local-llms/how-to-install-ollama) — Complete installation guide for all platforms |  | opinion |
+| 216 | [How to Install LM Studio](/local-llms/how-to-install-lm-studio) — Step-by-step GUI setup guide |  | opinion |
+| 217 | [VS Code and Grok Build (Cursor) with Local LLMs](/local-llms/local-llms-with-vscode-cursor) — Local models in VS Code |  | owner-reviewed |
+| 218 | [Local LLM Developer Stack 2026](/local-llms/local-llm-developer-stack) — Complete setup: IDE + models + backend + RAG |  | owner-reviewed |
+| 219 | [Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) — Model selection guide (Qwen vs Mistral vs Deepseek) |  | opinion |
+| 220 | [Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) — Use Ollama as an OpenAI-compatible endpoint |  | owner-reviewed |
+| 221 | [Local LLMs for Coding Workflows](/local-llms/local-llms-for-coding-workflows) — Workflow patterns and best practices |  | opinion |
+| 222 | [Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) — Backend choice for local LLMs |  | opinion |
+| 223 | [Best Local LLM Frontends](/local-llms/best-local-llm-frontends) — GUI tools and interfaces for local models |  | opinion |
+| 224 | [Best Local LLMs for Code Review](/local-llms/best-local-llms-code-review) — Models specialized for code review |  | opinion |
+| 225 | [Troubleshooting Local LLM Setup](/local-llms/troubleshooting-local-llm-setup) — Fix common installation and runtime errors |  | opinion |
+| 226 | [Local LLM for Sensitive Data](/local-llms/private-local-llm-sensitive-data) — Privacy-first setup guide |  | owner-reviewed |
+| 227 | [Local vs ChatGPT Plus](/local-llms/local-llms-vs-chatgpt-plus) — Cost and capability comparison |  | opinion |
