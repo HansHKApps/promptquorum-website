@@ -1,4 +1,4 @@
-// Power Local LLM — Local AI Apps With Built-In RAG (Chat With Your Files, No Setup)
+// Power Local LLM — Best Local AI Apps With Built-In RAG (chat with your files, no setup)
 // Slug: local-ai-app-with-built-in-rag
 // All 9 locales authored (en/de/fr/ja/zh/es/pt/ar/ko).
 // Desk comparison from official docs and source code; no hands-on test claims.
@@ -14,15 +14,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
+    originalSource: 'none',
+    nugget: 'none-found',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-en.webp',
-    title: 'Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)',
-    seoTitle: 'Built-In RAG Apps 2026: Chat With PDFs Locally, No Setup',
-    metaDescription: 'Chat with PDFs and spreadsheets on your own computer: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. No Python needed.',
+    title: 'Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files',
+    seoTitle: 'Best Built-In RAG Apps: Chat With PDFs Locally, No Setup',
+    metaDescription: 'Best local AI apps with built-in RAG: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. Chat with your PDFs, no Python.',
     twitterDescription: 'AnythingLLM, LM Studio and Jan can all chat with your documents on your own computer. File types, OCR, telemetry and licenses compared.',
     current_models_mentioned: [
       'all-MiniLM-L6-v2',
@@ -51,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan: Apache 2.0, attachments built in, adjustable retrieval settings',
           'Test every app with questions about your own documents and verify the cited passage',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -161,14 +163,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Latest upstream releases: AnythingLLM 1.21.0 on December 11, 2026; LM Studio 0.4.31 on December 9, 2026; Jan 0.8.8 on October 28, 2026.',
+            text: 'Latest upstream releases: AnythingLLM 1.21.0 on December 11, 2026; LM Studio 0.4.32 on December 19, 2026; Jan 0.8.8 on October 28, 2026.',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: 'Which One Should You Pick?',
-        content: '**Choose by file type first, then by how often you reuse the same documents.**',
+        content: [
+          '**Choose by file type first, then by how often you reuse the same documents.**',
+          '**More picks for one device:** each platform has its own list: [Best Local Chat With Documents Apps for Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Best Local Chat With Documents Apps for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Best Local Chat With Documents Apps for Android](/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           'Your situation',
           'Pick',
@@ -257,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**File size:** the default limit is 100 MB per document and can be raised to 200 MB.',
           '**Retrieval settings:** defaults are chunks of 512 characters, 64 characters overlap and Top-K 3. All three can be changed.',
           '**Embedding model:** if none is set, Jan installs all-MiniLM-L6-v2.',
-          '**Usage data:** according to Jan’s [privacy page](https://jan.ai/docs/desktop/privacy), nothing is collected until you agree.',
+          '**Usage data:** according to Jan’s [privacy page](https://docs.jan.ai/desktop/privacy), nothing is collected until you agree.',
         ],
         callouts: [
           {
@@ -380,6 +385,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Are these apps free?',
             a: 'AnythingLLM (MIT) and Jan (Apache 2.0) are open source. LM Studio is proprietary; its terms permit personal and internal business use and say some features may be paid.',
           },
+          {
+            q: 'Which local apps for chatting with documents run on Mac, Windows or Android?',
+            a: 'This page compares three desktop apps. For one device, each platform has its own list, including apps that run on a phone: [Best Local Chat With Documents Apps for Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Best Local Chat With Documents Apps for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Best Local Chat With Documents Apps for Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Each list shows which apps support your operating system and file types.',
+          },
         ],
       },
       relatedReading: {
@@ -392,6 +401,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All](/power-local-llm/lm-studio-vs-jan-vs-gpt4all): the apps beyond document chat.',
           '[Chat with 1,000+ PDFs locally](/power-local-llm/chat-with-1000-pdfs-locally): for large libraries.',
           '[RAG explained](/prompt-engineering/rag-explained): how retrieval works.',
+          '[Best Local Chat With Documents Apps for Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac): a separate list for asking your files on a Mac.',
+          '[Best Local Chat With Documents Apps for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows): a separate list for asking your files on a PC.',
+          '[Best Local Chat With Documents Apps for Android](/power-local-llm/best-local-chat-with-documents-apps-for-android): a separate list for asking your files on a phone.',
+          '[Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares document chat apps, RAG frameworks and search backends.',
+          '[Best Local RAG Tools](/local-llms/best-local-rag-tools): a list of local RAG tools, from chat apps to frameworks and search backends.',
           '[Power Local LLM hub](/power-local-llm): all guides.',
         ],
       },
@@ -407,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio privacy policy](https://lmstudio.ai/app-privacy)',
           '[LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)',
           '[Jan document settings in the source code](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[Jan privacy page](https://jan.ai/docs/desktop/privacy)',
+          '[Jan privacy page](https://docs.jan.ai/desktop/privacy)',
           '[Jan releases](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -415,10 +429,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)',
+      headline: 'Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files',
       description: 'AnythingLLM, LM Studio and Jan compared on built-in document chat: file types, OCR, privacy and licenses, based on official documentation and source code.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'en'),
       author: authorPerson(),
@@ -505,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Local AI Apps With Built-In RAG',
+          name: 'Best Local AI Apps With Built-In RAG',
           item: 'https://www.promptquorum.com/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -514,15 +528,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-de.webp',
-    title: 'Lokale KI-Apps mit integriertem RAG: Chat mit Ihren Dateien (ohne Setup)',
-    seoTitle: 'PDFs lokal chatten 2026: Integriertes RAG, keine Vektor-DB',
-    metaDescription: 'Mit PDFs und Tabellen auf dem eigenen Rechner chatten: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz.',
+    title: 'Beste lokale KI-Apps mit integriertem RAG: 3 Empfehlungen zum Chatten mit Ihren Dateien',
+    seoTitle: 'Beste RAG-Apps: PDFs lokal chatten, ohne Vektor-DB',
+    metaDescription: 'Beste lokale KI-Apps mit integriertem RAG: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz. Ohne Python.',
     twitterDescription: 'AnythingLLM, LM Studio und Jan chatten mit Ihren Dokumenten auf dem eigenen Rechner. Dateiformate, OCR, Telemetrie und Lizenzen im Vergleich.',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Beginner',
@@ -538,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan: Apache 2.0, Anhänge eingebaut, Abruf-Einstellungen anpassbar',
           'Testen Sie jede App mit Fragen zu eigenen Dokumenten und prüfen Sie die zitierte Stelle',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -648,14 +662,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Letzte Veröffentlichungen: AnythingLLM 1.21.0 am 11. Dezember 2026; LM Studio 0.4.31 am 9. Dezember 2026; Jan 0.8.8 am 28. Oktober 2026.',
+            text: 'Letzte Veröffentlichungen: AnythingLLM 1.21.0 am 11. Dezember 2026; LM Studio 0.4.32 am 19. Dezember 2026; Jan 0.8.8 am 28. Oktober 2026.',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: 'Welche sollten Sie wählen?',
-        content: '**Entscheiden Sie zuerst nach Dateiformat, dann danach, wie oft Sie dieselben Dokumente nutzen.**',
+        content: [
+          '**Entscheiden Sie zuerst nach Dateiformat, dann danach, wie oft Sie dieselben Dokumente nutzen.**',
+          '**Mehr Auswahl für ein Gerät:** Für jede Plattform gibt es eine eigene Liste: [Beste lokale Apps zum Chatten mit Dokumenten für den Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Beste lokale Apps zum Chatten mit Dokumenten für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows) und [Beste lokale Apps zum Chatten mit Dokumenten für Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           'Ihre Situation',
           'Empfehlung',
@@ -744,7 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dateigröße:** Standardlimit 100 MB je Dokument, erhöhbar auf 200 MB.',
           '**Abruf-Einstellungen:** Voreingestellt sind 512 Zeichen je Chunk, 64 Zeichen Überlappung und Top-K 3. Alle drei Werte sind änderbar.',
           '**Embedding-Modell:** Ist keines gewählt, installiert Jan all-MiniLM-L6-v2.',
-          '**Nutzungsdaten:** Laut Jans [Datenschutzseite](https://jan.ai/docs/desktop/privacy) wird nichts erfasst, bevor Sie zustimmen.',
+          '**Nutzungsdaten:** Laut Jans [Datenschutzseite](https://docs.jan.ai/desktop/privacy) wird nichts erfasst, bevor Sie zustimmen.',
         ],
         callouts: [
           {
@@ -875,6 +892,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Eignet sich AnythingLLM für den Mittelstand?',
             a: 'Für einzelne Arbeitsplätze reicht die Desktop-App; für gemeinsame Nutzung gibt es Mehrbenutzerbetrieb in der Docker-Version. Ob das Ihren Sicherheitsvorgaben, etwa nach BSI IT-Grundschutz, genügt, hängt von Ihrem Betrieb und Ihrer Konfiguration ab und muss intern geprüft werden.',
           },
+          {
+            q: 'Welche lokalen Apps zum Chatten mit Dokumenten laufen auf Mac, Windows oder Android?',
+            a: 'Diese Seite vergleicht drei Desktop-Apps. Für ein bestimmtes Gerät gibt es je Plattform eine eigene Liste, auch mit Apps für das Handy: [Beste lokale Apps zum Chatten mit Dokumenten für den Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Beste lokale Apps zum Chatten mit Dokumenten für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows) und [Beste lokale Apps zum Chatten mit Dokumenten für Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android). In jeder Liste sehen Sie, welche Apps Ihr Betriebssystem und Ihre Dateiformate unterstützen.',
+          },
         ],
       },
       relatedReading: {
@@ -887,6 +908,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all): die Apps jenseits des Dokumenten-Chats.',
           '[Mit 1.000+ PDFs lokal chatten](/de/power-local-llm/chat-with-1000-pdfs-locally): für große Bibliotheken.',
           '[RAG erklärt](/de/prompt-engineering/rag-explained): wie Abruf funktioniert.',
+          '[Beste lokale Apps zum Chatten mit Dokumenten für den Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac): eine eigene Liste, um Dateien auf dem Mac zu befragen.',
+          '[Beste lokale Apps zum Chatten mit Dokumenten für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows): eine eigene Liste, um Dateien am PC zu befragen.',
+          '[Beste lokale Apps zum Chatten mit Dokumenten für Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android): eine eigene Liste, um Dateien auf dem Handy zu befragen.',
+          '[Lokale Wissens- und Retrieval-Tools im Vergleich](/de/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der Dokumenten-Chat-Apps, RAG-Frameworks und Such-Backends vergleicht.',
+          '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools): eine Liste lokaler RAG-Tools, von Chat-Apps über Frameworks bis zu Such-Backends.',
           '[Power Local LLM Hub](/de/power-local-llm): alle Anleitungen.',
         ],
       },
@@ -902,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Datenschutzerklärung von LM Studio](https://lmstudio.ai/app-privacy)',
           '[Änderungsprotokoll von LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[Dokument-Einstellungen im Quellcode von Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[Datenschutzseite von Jan](https://jan.ai/docs/desktop/privacy)',
+          '[Datenschutzseite von Jan](https://docs.jan.ai/desktop/privacy)',
           '[Jan-Releases](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -910,10 +936,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Lokale KI-Apps mit integriertem RAG: Chat mit Ihren Dateien (ohne Setup)',
+      headline: 'Beste lokale KI-Apps mit integriertem RAG: 3 Empfehlungen zum Chatten mit Ihren Dateien',
       description: 'AnythingLLM, LM Studio und Jan im Vergleich beim integrierten Dokumenten-Chat: Dateiformate, OCR, Datenschutz und Lizenzen, laut Dokumentation und Quellcode.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/de/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'de'),
       author: authorPerson(),
@@ -1000,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Lokale KI-Apps mit integriertem RAG',
+          name: 'Beste lokale KI-Apps mit integriertem RAG',
           item: 'https://www.promptquorum.com/de/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -1009,15 +1035,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-fr.webp',
-    title: 'Applications IA locales avec RAG intégré : Discutez avec vos fichiers (sans configuration)',
-    seoTitle: 'RAG intégré 2026 : chat PDF local sans base vectorielle',
-    metaDescription: 'Discutez avec vos PDF et tableurs sur votre ordinateur : AnythingLLM, LM Studio et Jan comparés sur les formats, l’OCR, la confidentialité et les licences.',
+    title: 'Meilleures applications d’IA locale avec RAG intégré : 3 choix pour discuter avec vos fichiers',
+    seoTitle: 'Meilleures applis avec RAG intégré : chat PDF en local',
+    metaDescription: 'Meilleures applications d’IA locale avec RAG intégré : AnythingLLM, LM Studio et Jan comparés (formats, OCR, confidentialité, licences). Sans Python.',
     twitterDescription: 'AnythingLLM, LM Studio et Jan discutent avec vos documents sur votre ordinateur. Formats, OCR, télémétrie et licences comparés.',
     readTime: '8 min de lecture',
     educationalLevel: 'Beginner',
@@ -1033,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan : Apache 2.0, pièces jointes intégrées, réglages de récupération modifiables',
           'Testez chaque application sur vos propres documents et vérifiez le passage cité',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -1143,14 +1169,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Dernières versions : AnythingLLM 1.21.0 le 11 décembre 2026 ; LM Studio 0.4.31 le 9 décembre 2026 ; Jan 0.8.8 le 28 octobre 2026.',
+            text: 'Dernières versions : AnythingLLM 1.21.0 le 11 décembre 2026 ; LM Studio 0.4.32 le 19 décembre 2026 ; Jan 0.8.8 le 28 octobre 2026.',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: 'Laquelle choisir ?',
-        content: '**Choisissez d’abord selon le format des fichiers, puis selon la fréquence de réutilisation.**',
+        content: [
+          '**Choisissez d’abord selon le format des fichiers, puis selon la fréquence de réutilisation.**',
+          '**Plus de choix pour un appareil :** chaque plateforme a sa propre liste : [Meilleures applis locales pour discuter avec ses documents sur Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Meilleures applis locales pour discuter avec ses documents sur Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) et [Meilleures applis locales pour discuter avec ses documents sur Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           'Votre situation',
           'Choix',
@@ -1239,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Taille :** 100 MB par document par défaut, jusqu’à 200 MB.',
           '**Récupération :** par défaut des fragments de 512 caractères, 64 de chevauchement et Top-K 3, tous modifiables.',
           '**Modèle d’embedding :** si aucun n’est défini, Jan installe all-MiniLM-L6-v2.',
-          '**Données d’usage :** selon la [page de confidentialité](https://jan.ai/docs/desktop/privacy) de Jan, rien n’est collecté sans votre accord.',
+          '**Données d’usage :** selon la [page de confidentialité](https://docs.jan.ai/desktop/privacy) de Jan, rien n’est collecté sans votre accord.',
         ],
         callouts: [
           {
@@ -1362,6 +1391,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Ces applications sont-elles gratuites ?',
             a: 'AnythingLLM (MIT) et Jan (Apache 2.0) sont open source. LM Studio est propriétaire ; ses conditions autorisent l’usage personnel et professionnel interne et précisent que certaines fonctions peuvent être payantes.',
           },
+          {
+            q: 'Quelles applications locales pour discuter avec ses documents fonctionnent sur Mac, Windows ou Android ?',
+            a: 'Cette page compare trois applications de bureau. Pour un appareil précis, chaque plateforme a sa propre liste, avec aussi des applications pour téléphone : [Meilleures applis locales pour discuter avec ses documents sur Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Meilleures applis locales pour discuter avec ses documents sur Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) et [Meilleures applis locales pour discuter avec ses documents sur Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android). Chaque liste montre quelles applications prennent en charge votre système et vos formats de fichiers.',
+          },
         ],
       },
       relatedReading: {
@@ -1374,6 +1407,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio, Jan et GPT4All](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) : les applications au-delà des documents.',
           '[Discuter avec plus de 1 000 PDF](/fr/power-local-llm/chat-with-1000-pdfs-locally) : pour les grandes bibliothèques.',
           '[Le RAG expliqué](/fr/prompt-engineering/rag-explained) : comment fonctionne la récupération.',
+          '[Meilleures applis locales pour discuter avec ses documents sur Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac) : une liste distincte pour interroger ses fichiers sur un Mac.',
+          '[Meilleures applis locales pour discuter avec ses documents sur Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) : une liste distincte pour interroger ses fichiers sur un PC.',
+          '[Meilleures applis locales pour discuter avec ses documents sur Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android) : une liste distincte pour interroger ses fichiers sur un téléphone.',
+          '[Outils locaux de connaissance et de recherche comparés](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) : le guide qui compare les applications de chat avec documents, les frameworks RAG et les moteurs de recherche.',
+          '[Meilleurs outils de RAG local](/fr/local-llms/best-local-rag-tools) : une liste d’outils de RAG local, des applis de chat aux frameworks et aux moteurs de recherche.',
           '[Hub Power Local LLM](/fr/power-local-llm) : tous les guides.',
         ],
       },
@@ -1389,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[politique de confidentialité de LM Studio](https://lmstudio.ai/app-privacy)',
           '[journal des modifications de LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[réglages documents dans le code source de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[page de confidentialité de Jan](https://jan.ai/docs/desktop/privacy)',
+          '[page de confidentialité de Jan](https://docs.jan.ai/desktop/privacy)',
           '[versions de Jan](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -1397,10 +1435,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Applications IA locales avec RAG intégré : Discutez avec vos fichiers (sans configuration)',
+      headline: 'Meilleures applications d’IA locale avec RAG intégré : 3 choix pour discuter avec vos fichiers',
       description: 'AnythingLLM, LM Studio et Jan comparés sur la discussion avec documents : formats, OCR, confidentialité et licences, d’après la documentation et le code source.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/fr/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'fr'),
       author: authorPerson(),
@@ -1487,7 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Applications IA locales RAG intégré',
+          name: 'Meilleures applications d’IA locale avec RAG intégré',
           item: 'https://www.promptquorum.com/fr/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -1496,15 +1534,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-ja.webp',
-    title: 'ローカルAIアプリ（内蔵RAG対応）：ファイルとチャット（セットアップ不要）',
-    seoTitle: 'RAG内蔵アプリ2026：AnythingLLM・Jan・LM Studio比較',
-    metaDescription: '無料で始めるローカルRAG。AnythingLLMデスクトップ版、Jan、LM Studioを対応ファイル形式・OCR・プライバシー・ライセンスで比較。Python不要です。',
+    title: '内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（セットアップ不要）',
+    seoTitle: '内蔵RAGアプリおすすめ3選：ローカルでPDFチャット',
+    metaDescription: '内蔵RAG対応のローカルAIアプリおすすめ3選。AnythingLLM、Jan、LM Studioを対応形式・OCR・プライバシー・ライセンスで比較。PDFとチャット、Python不要です。',
     twitterDescription: 'AnythingLLM、Jan、LM StudioはPC上で文書とチャットできます。対応形式、OCR、利用データ、ライセンスを比較します。',
     readTime: '8分で読める',
     educationalLevel: 'Beginner',
@@ -1520,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan：Apache 2.0、添付機能を内蔵、検索設定を変更可能',
           '自分の文書で試し、引用された箇所を必ず確認する',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -1630,14 +1668,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '最新リリース：AnythingLLM 1.21.0（2026年12月11日）、LM Studio 0.4.31（2026年12月9日）、Jan 0.8.8（2026年10月28日）。',
+            text: '最新リリース：AnythingLLM 1.21.0（2026年12月11日）、LM Studio 0.4.32（2026年12月19日）、Jan 0.8.8（2026年10月28日）。',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: 'どれを選ぶべきか',
-        content: '**まずファイル形式で、次に同じ文書を何度使うかで選びます。**',
+        content: [
+          '**まずファイル形式で、次に同じ文書を何度使うかで選びます。**',
+          '**端末別のリスト：** Mac、Windows、Androidにはそれぞれ専用リストがあります。[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Android向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)。',
+        ],
         columns: [
           '状況',
           'おすすめ',
@@ -1726,7 +1767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**サイズ上限：** 既定は1文書100 MB、最大200 MB。',
           '**検索設定：** 既定はチャンク512文字、重なり64文字、Top-K 3で、すべて変更できます。',
           '**埋め込みモデル：** 未設定の場合、all-MiniLM-L6-v2がインストールされます。',
-          '**利用データ：** [プライバシーページ](https://jan.ai/docs/desktop/privacy)によると、同意するまで何も収集されません。',
+          '**利用データ：** [プライバシーページ](https://docs.jan.ai/desktop/privacy)によると、同意するまで何も収集されません。',
         ],
         callouts: [
           {
@@ -1849,6 +1890,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '無料で使えますか？',
             a: 'AnythingLLM（MIT）とJan（Apache 2.0）はオープンソースです。LM Studioはプロプライエタリで、利用規約は個人利用と社内業務利用を認め、一部機能は有料の場合があるとしています。',
           },
+          {
+            q: 'Mac・Windows・Androidで使える、文書とチャットできるローカルアプリは？',
+            a: 'このページではデスクトップアプリ3つを比較しています。端末ごとに選ぶ場合は、プラットフォーム別の専用リストがあり、スマホ向けアプリも含まれます：[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Android向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)。対応OSやファイル形式は各リストで確認できます。',
+          },
         ],
       },
       relatedReading: {
@@ -1861,6 +1906,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio・Jan・GPT4All比較](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文書チャット以外の比較。',
           '[1,000件以上のPDFとローカルでチャット](/ja/power-local-llm/chat-with-1000-pdfs-locally)：大規模な文書向け。',
           '[RAGの解説](/ja/prompt-engineering/rag-explained)：検索拡張の仕組み。',
+          '[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)：Macでファイルに質問するための別リスト。',
+          '[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)：PCでファイルに質問するための別リスト。',
+          '[Android向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)：スマホでファイルに質問するための別リスト。',
+          '[ローカル知識・検索ツール比較](/ja/power-local-llm/local-llm-knowledge-retrieval-compared)：文書チャットアプリ、RAGフレームワーク、検索バックエンドを比べるガイド。',
+          '[ローカルRAGツールおすすめ10選](/ja/local-llms/best-local-rag-tools)：チャットアプリからフレームワーク、検索バックエンドまで扱うローカルRAGツールのリスト。',
           '[Power Local LLMハブ](/ja/power-local-llm)：すべてのガイド。',
         ],
       },
@@ -1876,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studioのプライバシーポリシー](https://lmstudio.ai/app-privacy)',
           '[LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)',
           '[Janのソースコード（文書設定）](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[Janのプライバシーページ](https://jan.ai/docs/desktop/privacy)',
+          '[Janのプライバシーページ](https://docs.jan.ai/desktop/privacy)',
           '[Janのリリース](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -1884,10 +1934,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'ローカル AI アプリ（内蔵 RAG 対応）：ファイルとチャット（セットアップ不要）',
+      headline: '内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（セットアップ不要）',
       description: 'AnythingLLM、LM Studio、Janの内蔵文書チャットを、公式ドキュメントとソースコードに基づき対応形式・OCR・プライバシー・ライセンスで比較します。',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/ja/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'ja'),
       author: authorPerson(),
@@ -1981,7 +2031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'ローカル AI アプリ（内蔵 RAG 対応）',
+          name: '内蔵RAG対応のローカルAIアプリおすすめ3選',
           item: 'https://www.promptquorum.com/ja/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -1990,15 +2040,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-zh.webp',
-    title: '内置RAG的本地AI应用：与文件聊天（无需配置）',
-    seoTitle: '内置RAG应用2026：AnythingLLM、LM Studio、Jan对比',
-    metaDescription: '在自己的电脑上与PDF和表格对话：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。无需向量数据库和Python。',
+    title: '内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需配置）',
+    seoTitle: '内置RAG应用推荐3款：本地与PDF对话，无需配置',
+    metaDescription: '推荐3款内置RAG的本地AI应用：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。在自己的电脑上与PDF对话，无需Python。',
     twitterDescription: 'AnythingLLM、LM Studio和Jan都能在本机与文档对话。对比文件格式、OCR、使用数据和许可证。',
     readTime: '阅读约8分钟',
     educationalLevel: 'Beginner',
@@ -2014,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan：Apache 2.0，内置附件功能，检索参数可调',
           '用自己的文档测试，并核对引用的原文',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -2124,14 +2174,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '最新版本发布日期：AnythingLLM 1.21.0为2026年12月11日；LM Studio 0.4.31为2026年12月9日；Jan 0.8.8为2026年10月28日。',
+            text: '最新版本发布日期：AnythingLLM 1.21.0为2026年12月11日；LM Studio 0.4.32为2026年12月19日；Jan 0.8.8为2026年10月28日。',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: '应该选哪一个？',
-        content: '**先看文件格式，再看是否反复使用同一批文档。**',
+        content: [
+          '**先看文件格式，再看是否反复使用同一批文档。**',
+          '**按设备查看更多推荐：** Mac、Windows和安卓各有一份专门的列表：[Mac 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)和[安卓本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)。',
+        ],
         columns: [
           '你的情况',
           '推荐',
@@ -2220,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**大小限制：** 默认单个文档100 MB，最高可调到200 MB。',
           '**检索参数：** 默认分块512字符、重叠64字符、Top-K 3，均可修改。',
           '**嵌入模型：** 未设置时，Jan会安装all-MiniLM-L6-v2。',
-          '**使用数据：** 根据Jan的[隐私页面](https://jan.ai/docs/desktop/privacy)，未经同意不收集任何数据。',
+          '**使用数据：** 根据Jan的[隐私页面](https://docs.jan.ai/desktop/privacy)，未经同意不收集任何数据。',
         ],
         callouts: [
           {
@@ -2343,6 +2396,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '这些应用免费吗？',
             a: 'AnythingLLM（MIT）和Jan（Apache 2.0）是开源软件。LM Studio是专有软件；条款允许个人和企业内部使用，并说明部分功能可能收费。',
           },
+          {
+            q: '哪些本地文档对话应用可在Mac、Windows或安卓上使用？',
+            a: '本页对比3款桌面应用。如果想按设备挑选，每个平台都有自己的列表，其中也有手机应用：[Mac 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)和[安卓本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)。可在各列表中查看应用支持的操作系统和文件格式。',
+          },
         ],
       },
       relatedReading: {
@@ -2355,6 +2412,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio、Jan与GPT4All对比](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all)：文档对话之外的比较。',
           '[本地与1,000多个PDF对话](/zh/power-local-llm/chat-with-1000-pdfs-locally)：面向大型资料库。',
           '[RAG原理](/zh/prompt-engineering/rag-explained)：检索如何工作。',
+          '[Mac 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)：另一份专门用于在Mac上向文件提问的列表。',
+          '[Windows 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)：另一份专门用于在电脑上向文件提问的列表。',
+          '[安卓本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)：另一份专门用于在手机上向文件提问的列表。',
+          '[本地知识与检索工具对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared)：对比文档对话应用、RAG框架和搜索后端的指南。',
+          '[本地RAG工具推荐](/zh/local-llms/best-local-rag-tools)：涵盖聊天应用、框架和搜索后端的本地RAG工具列表。',
           '[Power Local LLM专题](/zh/power-local-llm)：全部指南。',
         ],
       },
@@ -2370,7 +2432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio隐私政策](https://lmstudio.ai/app-privacy)',
           '[LM Studio更新日志](https://lmstudio.ai/changelog/lmstudio)',
           '[Jan源代码中的文档设置](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[Jan隐私页面](https://jan.ai/docs/desktop/privacy)',
+          '[Jan隐私页面](https://docs.jan.ai/desktop/privacy)',
           '[Jan版本发布](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -2378,10 +2440,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '内置RAG的本地AI应用：与文件聊天（无需配置）',
+      headline: '内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需配置）',
       description: '依据官方文档和源代码，从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio和Jan的内置文档对话。',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/zh/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'zh'),
       author: authorPerson(),
@@ -2475,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: '内置RAG的本地AI应用',
+          name: '内置RAG的本地AI应用推荐',
           item: 'https://www.promptquorum.com/zh/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -2484,15 +2546,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-es.webp',
-    title: 'Apps de IA local con RAG integrado: Chatea con tus archivos (sin configuración)',
-    seoTitle: 'Apps con RAG integrado 2026: chat con PDFs sin BD vectorial',
-    metaDescription: 'Chatea con PDFs y hojas de cálculo en tu equipo: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Sin Python.',
+    title: 'Mejores apps de IA local con RAG integrado: 3 opciones para chatear con tus archivos',
+    seoTitle: 'Mejores apps con RAG integrado: chatea con tus PDFs',
+    metaDescription: 'Mejores apps de IA local con RAG integrado: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Chatea con PDFs sin Python.',
     twitterDescription: 'AnythingLLM, LM Studio y Jan chatean con tus documentos en tu propio equipo. Formatos, OCR, telemetría y licencias comparados.',
     current_models_mentioned: [
       'all-MiniLM-L6-v2',
@@ -2521,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan: Apache 2.0, adjuntos integrados, ajustes de recuperación modificables',
           'Prueba cada app con tus documentos y verifica el pasaje citado',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -2631,14 +2693,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Últimas versiones: AnythingLLM 1.21.0 el 11 de diciembre de 2026; LM Studio 0.4.31 el 9 de diciembre de 2026; Jan 0.8.8 el 28 de octubre de 2026.',
+            text: 'Últimas versiones: AnythingLLM 1.21.0 el 11 de diciembre de 2026; LM Studio 0.4.32 el 19 de diciembre de 2026; Jan 0.8.8 el 28 de octubre de 2026.',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: '¿Cuál deberías elegir?',
-        content: '**Decide primero por el formato de archivo y después por la frecuencia con que reutilizas los documentos.**',
+        content: [
+          '**Decide primero por el formato de archivo y después por la frecuencia con que reutilizas los documentos.**',
+          '**Más opciones para un dispositivo:** cada plataforma tiene su propia lista: [Mejores apps locales para chatear con documentos en Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Mejores apps locales para chatear con documentos en Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows) y [Mejores apps locales para chatear con documentos en Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           'Tu situación',
           'Elige',
@@ -2727,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tamaño:** 100 MB por documento por defecto, ampliable a 200 MB.',
           '**Recuperación:** por defecto fragmentos de 512 caracteres, 64 de solapamiento y Top-K 3, todos modificables.',
           '**Modelo de embeddings:** si no hay ninguno, Jan instala all-MiniLM-L6-v2.',
-          '**Datos de uso:** según la [página de privacidad](https://jan.ai/docs/desktop/privacy) de Jan, no se recopila nada hasta que aceptes.',
+          '**Datos de uso:** según la [página de privacidad](https://docs.jan.ai/desktop/privacy) de Jan, no se recopila nada hasta que aceptes.',
         ],
         callouts: [
           {
@@ -2850,6 +2915,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Son gratuitas?',
             a: 'AnythingLLM (MIT) y Jan (Apache 2.0) son de código abierto. LM Studio es propietario; sus términos permiten uso personal y empresarial interno e indican que algunas funciones pueden ser de pago.',
           },
+          {
+            q: '¿Qué apps locales para chatear con documentos funcionan en Mac, Windows o Android?',
+            a: 'Esta página compara tres apps de escritorio. Para un dispositivo concreto, cada plataforma tiene su propia lista, que incluye apps para el móvil: [Mejores apps locales para chatear con documentos en Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Mejores apps locales para chatear con documentos en Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows) y [Mejores apps locales para chatear con documentos en Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android). En cada lista verás qué apps admiten tu sistema operativo y tus formatos de archivo.',
+          },
         ],
       },
       relatedReading: {
@@ -2862,6 +2931,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all): las apps más allá de los documentos.',
           '[Chatear con más de 1.000 PDFs](/es/power-local-llm/chat-with-1000-pdfs-locally): para bibliotecas grandes.',
           '[RAG explicado](/es/prompt-engineering/rag-explained): cómo funciona la recuperación.',
+          '[Mejores apps locales para chatear con documentos en Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac): una lista aparte para consultar tus archivos en el Mac.',
+          '[Mejores apps locales para chatear con documentos en Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows): una lista aparte para consultar tus archivos en el PC.',
+          '[Mejores apps locales para chatear con documentos en Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android): una lista aparte para consultar tus archivos en el móvil.',
+          '[Herramientas locales de recuperación comparadas](/es/power-local-llm/local-llm-knowledge-retrieval-compared): la guía que compara apps de chat con documentos, frameworks RAG y backends de búsqueda.',
+          '[Mejores herramientas de RAG local](/es/local-llms/best-local-rag-tools): una lista de herramientas de RAG local, desde apps de chat hasta frameworks y backends de búsqueda.',
           '[Hub Power Local LLM](/es/power-local-llm): todas las guías.',
         ],
       },
@@ -2877,7 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[política de privacidad de LM Studio](https://lmstudio.ai/app-privacy)',
           '[registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[ajustes de documentos en el código de Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[página de privacidad de Jan](https://jan.ai/docs/desktop/privacy)',
+          '[página de privacidad de Jan](https://docs.jan.ai/desktop/privacy)',
           '[versiones de Jan](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -2885,10 +2959,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Apps de IA local con RAG integrado: Chatea con tus archivos (sin configuración)',
+      headline: 'Mejores apps de IA local con RAG integrado: 3 opciones para chatear con tus archivos',
       description: 'AnythingLLM, LM Studio y Jan comparados en chat con documentos: formatos, OCR, privacidad y licencias, según la documentación oficial y el código.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/es/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'es'),
       author: authorPerson(),
@@ -2975,7 +3049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Apps de IA local con RAG integrado',
+          name: 'Mejores apps de IA local con RAG integrado',
           item: 'https://www.promptquorum.com/es/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -2984,15 +3058,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-pt.webp',
-    title: 'Apps de IA local com RAG integrado: Converse com seus arquivos (sem configuração)',
-    seoTitle: 'Apps com RAG integrado 2026: chat com PDFs sem BD vetorial',
-    metaDescription: 'Converse com PDFs e planilhas no seu computador: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Sem Python.',
+    title: 'Melhores apps de IA local com RAG integrado: 3 opções para conversar com seus arquivos',
+    seoTitle: 'Melhores apps com RAG integrado: converse com seus PDFs',
+    metaDescription: 'Melhores apps de IA local com RAG integrado: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Chat com PDFs sem Python.',
     twitterDescription: 'AnythingLLM, LM Studio e Jan conversam com seus documentos no seu próprio computador. Formatos, OCR, telemetria e licenças comparados.',
     current_models_mentioned: [
       'all-MiniLM-L6-v2',
@@ -3021,7 +3095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan: Apache 2.0, anexos integrados, ajustes de recuperação editáveis',
           'Teste cada app com seus documentos e confira o trecho citado',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -3131,14 +3205,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Últimas versões: AnythingLLM 1.21.0 em 11 de dezembro de 2026; LM Studio 0.4.31 em 9 de dezembro de 2026; Jan 0.8.8 em 28 de outubro de 2026.',
+            text: 'Últimas versões: AnythingLLM 1.21.0 em 11 de dezembro de 2026; LM Studio 0.4.32 em 19 de dezembro de 2026; Jan 0.8.8 em 28 de outubro de 2026.',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: 'Qual você deve escolher?',
-        content: '**Decida primeiro pelo formato do arquivo e depois pela frequência com que reutiliza os documentos.**',
+        content: [
+          '**Decida primeiro pelo formato do arquivo e depois pela frequência com que reutiliza os documentos.**',
+          '**Mais opções para um dispositivo:** cada plataforma tem sua própria lista: [Melhores apps locais para conversar com documentos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Melhores apps locais para conversar com documentos no Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows) e [Melhores apps locais para conversar com documentos no Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           'Sua situação',
           'Escolha',
@@ -3227,7 +3304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tamanho:** 100 MB por documento por padrão, até 200 MB.',
           '**Recuperação:** por padrão trechos de 512 caracteres, 64 de sobreposição e Top-K 3, todos editáveis.',
           '**Modelo de embeddings:** se nenhum estiver definido, o Jan instala all-MiniLM-L6-v2.',
-          '**Dados de uso:** segundo a [página de privacidade](https://jan.ai/docs/desktop/privacy) do Jan, nada é coletado sem sua permissão.',
+          '**Dados de uso:** segundo a [página de privacidade](https://docs.jan.ai/desktop/privacy) do Jan, nada é coletado sem sua permissão.',
         ],
         callouts: [
           {
@@ -3350,6 +3427,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Esses apps são gratuitos?',
             a: 'AnythingLLM (MIT) e Jan (Apache 2.0) são de código aberto. O LM Studio é proprietário; seus termos permitem uso pessoal e empresarial interno e dizem que alguns recursos podem ser pagos.',
           },
+          {
+            q: 'Quais apps locais para conversar com documentos funcionam no Mac, no Windows ou no Android?',
+            a: 'Esta página compara três apps de desktop. Para um dispositivo específico, cada plataforma tem sua própria lista, que inclui apps para celular: [Melhores apps locais para conversar com documentos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Melhores apps locais para conversar com documentos no Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows) e [Melhores apps locais para conversar com documentos no Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android). Em cada lista você vê quais apps aceitam seu sistema e seus formatos de arquivo.',
+          },
         ],
       },
       relatedReading: {
@@ -3362,6 +3443,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio vs Jan vs GPT4All](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all): os apps além dos documentos.',
           '[Converse com mais de 1.000 PDFs](/pt/power-local-llm/chat-with-1000-pdfs-locally): para acervos grandes.',
           '[RAG explicado](/pt/prompt-engineering/rag-explained): como funciona a recuperação.',
+          '[Melhores apps locais para conversar com documentos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac): uma lista à parte para consultar seus arquivos no Mac.',
+          '[Melhores apps locais para conversar com documentos no Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows): uma lista à parte para consultar seus arquivos no PC.',
+          '[Melhores apps locais para conversar com documentos no Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android): uma lista à parte para consultar seus arquivos no celular.',
+          '[Ferramentas locais de conhecimento e recuperação comparadas](/pt/power-local-llm/local-llm-knowledge-retrieval-compared): o guia que compara apps de chat com documentos, frameworks RAG e backends de busca.',
+          '[Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools): uma lista de ferramentas de RAG local, de apps de chat a frameworks e backends de busca.',
           '[Hub Power Local LLM](/pt/power-local-llm): todos os guias.',
         ],
       },
@@ -3377,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[política de privacidade do LM Studio](https://lmstudio.ai/app-privacy)',
           '[histórico de versões do LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[ajustes de documentos no código do Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[página de privacidade do Jan](https://jan.ai/docs/desktop/privacy)',
+          '[página de privacidade do Jan](https://docs.jan.ai/desktop/privacy)',
           '[versões do Jan](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -3385,10 +3471,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Apps de IA local com RAG integrado: Converse com seus arquivos (sem configuração)',
+      headline: 'Melhores apps de IA local com RAG integrado: 3 opções para conversar com seus arquivos',
       description: 'AnythingLLM, LM Studio e Jan comparados no chat com documentos: formatos, OCR, privacidade e licenças, com base na documentação oficial e no código.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/pt/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'pt'),
       author: authorPerson(),
@@ -3475,7 +3561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Apps de IA local com RAG integrado',
+          name: 'Melhores apps de IA local com RAG integrado',
           item: 'https://www.promptquorum.com/pt/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -3484,15 +3570,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-ar.webp',
-    title: 'تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: تحدّث مع ملفاتك (بدون إعداد)',
-    seoTitle: 'RAG مدمج 2026: دردشة مع PDF محلياً بدون إعداد',
-    metaDescription: 'تحدّث مع ملفات PDF والجداول على جهازك: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص.',
+    title: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بدون إعداد)',
+    seoTitle: 'أفضل تطبيقات RAG المدمج: دردشة مع PDF محليًا بدون إعداد',
+    metaDescription: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص. بلا Python.',
     twitterDescription: 'تتيح AnythingLLM وLM Studio وJan الدردشة مع مستنداتك على جهازك. مقارنة الصيغ والتعرف الضوئي وبيانات الاستخدام والتراخيص.',
     current_models_mentioned: [
       'all-MiniLM-L6-v2',
@@ -3521,7 +3607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan: ترخيص Apache 2.0، المرفقات مدمجة، وإعدادات الاسترجاع قابلة للتعديل',
           'اختبر كل تطبيق بمستنداتك وتحقق من الفقرة المستشهد بها',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -3631,14 +3717,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'أحدث الإصدارات: AnythingLLM 1.21.0 في 11 ديسمبر 2026، وLM Studio 0.4.31 في 9 ديسمبر 2026، وJan 0.8.8 في 28 أكتوبر 2026.',
+            text: 'أحدث الإصدارات: AnythingLLM 1.21.0 في 11 ديسمبر 2026، وLM Studio 0.4.32 في 19 ديسمبر 2026، وJan 0.8.8 في 28 أكتوبر 2026.',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: 'أيها ينبغي أن تختار؟',
-        content: '**اختر أولاً حسب صيغة الملف، ثم حسب تكرار استخدامك للمستندات نفسها.**',
+        content: [
+          '**اختر أولاً حسب صيغة الملف، ثم حسب تكرار استخدامك للمستندات نفسها.**',
+          '**اختيارات أكثر لكل جهاز:** لكل منصة قائمة مستقلة: [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)، و[أفضل تطبيقات الدردشة المحلية مع المستندات على Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows)، و[أفضل تطبيقات الدردشة المحلية مع المستندات على أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           'حالتك',
           'الاختيار',
@@ -3727,7 +3816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الحجم:** الحد الافتراضي 100 MB للمستند ويمكن رفعه إلى 200 MB.',
           '**الاسترجاع:** الافتراضي مقاطع من 512 حرفاً وتداخل 64 حرفاً وTop-K 3، وكلها قابلة للتغيير.',
           '**نموذج التضمين:** إن لم يُحدَّد نموذج يثبّت Jan النموذج all-MiniLM-L6-v2.',
-          '**بيانات الاستخدام:** وفق [صفحة الخصوصية](https://jan.ai/docs/desktop/privacy) لا يُجمع شيء قبل موافقتك.',
+          '**بيانات الاستخدام:** وفق [صفحة الخصوصية](https://docs.jan.ai/desktop/privacy) لا يُجمع شيء قبل موافقتك.',
         ],
         callouts: [
           {
@@ -3850,6 +3939,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل هذه التطبيقات مجانية؟',
             a: 'AnythingLLM (MIT) وJan (Apache 2.0) مفتوحا المصدر. أما LM Studio فمملوك، وتسمح شروطه بالاستخدام الشخصي والداخلي في العمل وتذكر أن بعض الميزات قد تكون مدفوعة.',
           },
+          {
+            q: 'ما التطبيقات المحلية للدردشة مع المستندات التي تعمل على Mac أو Windows أو أندرويد؟',
+            a: 'تقارن هذه الصفحة ثلاثة تطبيقات لسطح المكتب. لجهاز بعينه توجد لكل منصة قائمة مستقلة، تشمل تطبيقات للهاتف: [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)، و[أفضل تطبيقات الدردشة المحلية مع المستندات على Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows)، و[أفضل تطبيقات الدردشة المحلية مع المستندات على أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android). ستجد في كل قائمة التطبيقات التي تدعم نظام التشغيل وصيغ الملفات لديك.',
+          },
         ],
       },
       relatedReading: {
@@ -3862,6 +3955,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio مقابل Jan مقابل GPT4All](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all): مقارنة أوسع للتطبيقات.',
           '[الدردشة مع أكثر من 1000 ملف PDF](/ar/power-local-llm/chat-with-1000-pdfs-locally): للمكتبات الكبيرة.',
           '[شرح RAG](/ar/prompt-engineering/rag-explained): كيف يعمل الاسترجاع.',
+          '[أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac): قائمة مستقلة للاستفسار عن ملفاتك على جهاز Mac.',
+          '[أفضل تطبيقات الدردشة المحلية مع المستندات على Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows): قائمة مستقلة للاستفسار عن ملفاتك على الحاسوب.',
+          '[أفضل تطبيقات الدردشة المحلية مع المستندات على أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android): قائمة مستقلة للاستفسار عن ملفاتك على الهاتف.',
+          '[مقارنة أدوات المعرفة والاسترجاع المحلية](/ar/power-local-llm/local-llm-knowledge-retrieval-compared): الدليل الذي يقارن تطبيقات الدردشة مع المستندات وأطر RAG وخلفيات البحث.',
+          '[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools): قائمة بأدوات RAG المحلية، من تطبيقات الدردشة إلى الأطر وخلفيات البحث.',
           '[مركز Power Local LLM](/ar/power-local-llm): كل الأدلة.',
         ],
       },
@@ -3877,7 +3975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[سياسة خصوصية LM Studio](https://lmstudio.ai/app-privacy)',
           '[سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)',
           '[إعدادات المستندات في شيفرة Jan](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[صفحة خصوصية Jan](https://jan.ai/docs/desktop/privacy)',
+          '[صفحة خصوصية Jan](https://docs.jan.ai/desktop/privacy)',
           '[إصدارات Jan](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -3885,10 +3983,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج: تحدّث مع ملفاتك (بدون إعداد)',
+      headline: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بدون إعداد)',
       description: 'مقارنة الدردشة المدمجة مع المستندات في AnythingLLM وLM Studio وJan: الصيغ وOCR والخصوصية والتراخيص، استناداً إلى الوثائق الرسمية والشيفرة المصدرية.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       url: 'https://www.promptquorum.com/ar/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'ar'),
       author: authorPerson(),
@@ -3975,7 +4073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج',
+          name: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج',
           item: 'https://www.promptquorum.com/ar/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],
@@ -3984,15 +4082,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-11',
-    last_full_refresh: '2026-12-11',
-    next_refresh_due: '2027-06-11',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-ko.webp',
-    title: '내장 RAG가 있는 로컬 AI 앱: 설정 없이 파일과 대화하기',
-    seoTitle: '내장 RAG 앱 2026: 벡터 DB 없이 PDF 채팅',
-    metaDescription: '내 PC에서 PDF·스프레드시트와 대화하기: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python이 필요 없습니다.',
+    title: '내장 RAG 로컬 AI 앱 추천 3선: 설정 없이 파일과 대화하기',
+    seoTitle: '내장 RAG 앱 추천 3선: 벡터 DB 없이 PDF 채팅',
+    metaDescription: '내장 RAG 로컬 AI 앱 3선: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python 없이 PDF와 대화합니다.',
     twitterDescription: 'AnythingLLM, LM Studio, Jan은 내 PC에서 문서와 대화할 수 있습니다. 지원 형식, OCR, 사용 데이터, 라이선스를 비교합니다.',
     current_models_mentioned: [
       'all-MiniLM-L6-v2',
@@ -4021,7 +4119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Jan: Apache 2.0, 첨부 기능 내장, 검색 설정 조절 가능',
           '본인 문서로 시험하고 인용된 구절을 확인하십시오',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
@@ -4131,14 +4229,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '최신 릴리스: AnythingLLM 1.21.0(2026년 12월 11일), LM Studio 0.4.31(2026년 12월 9일), Jan 0.8.8(2026년 10월 28일).',
+            text: '최신 릴리스: AnythingLLM 1.21.0(2026년 12월 11일), LM Studio 0.4.32(2026년 12월 19일), Jan 0.8.8(2026년 10월 28일).',
           },
         ],
       },
       whichOne: {
         id: 'which-one',
         title: '어떤 앱을 선택해야 합니까?',
-        content: '**먼저 파일 형식으로, 다음으로 같은 문서를 얼마나 자주 쓰는지로 고르십시오.**',
+        content: [
+          '**먼저 파일 형식으로, 다음으로 같은 문서를 얼마나 자주 쓰는지로 고르십시오.**',
+          '**기기별 추가 목록:** 플랫폼마다 별도 목록이 있습니다. [Mac용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Windows용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+        ],
         columns: [
           '상황',
           '추천',
@@ -4227,7 +4328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**파일 크기:** 기본 한도는 문서당 100 MB이며 200 MB까지 올릴 수 있습니다.',
           '**검색 설정:** 기본값은 청크 512자, 중첩 64자, Top-K 3이며 모두 변경할 수 있습니다.',
           '**임베딩 모델:** 설정이 없으면 all-MiniLM-L6-v2를 설치합니다.',
-          '**사용 데이터:** Jan의 [개인정보 페이지](https://jan.ai/docs/desktop/privacy)에 따르면 동의하기 전에는 아무것도 수집하지 않습니다.',
+          '**사용 데이터:** Jan의 [개인정보 페이지](https://docs.jan.ai/desktop/privacy)에 따르면 동의하기 전에는 아무것도 수집하지 않습니다.',
         ],
         callouts: [
           {
@@ -4350,6 +4451,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '무료입니까?',
             a: 'AnythingLLM(MIT)과 Jan(Apache 2.0)은 오픈 소스입니다. LM Studio는 독점 소프트웨어이며, 약관은 개인 및 사내 업무 사용을 허용하고 일부 기능은 유료일 수 있다고 안내합니다.',
           },
+          {
+            q: 'Mac, Windows, 안드로이드에서 쓸 수 있는 로컬 문서 채팅 앱은 무엇입니까?',
+            a: '이 페이지는 데스크톱 앱 3개를 비교합니다. 특정 기기에 맞춰 고르려면 플랫폼마다 별도 목록이 있으며, 휴대폰용 앱도 포함됩니다: [Mac용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Windows용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android). 각 목록에서 지원하는 운영체제와 파일 형식을 확인할 수 있습니다.',
+          },
         ],
       },
       relatedReading: {
@@ -4362,6 +4467,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio, Jan, GPT4All 비교](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all): 문서 채팅 외의 비교.',
           '[1,000개 이상의 PDF와 로컬 채팅](/ko/power-local-llm/chat-with-1000-pdfs-locally): 대규모 자료용.',
           '[RAG 설명](/ko/prompt-engineering/rag-explained): 검색 증강의 원리.',
+          '[Mac용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac): Mac에서 내 파일에 질문하는 별도 목록.',
+          '[Windows용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows): PC에서 내 파일에 질문하는 별도 목록.',
+          '[안드로이드용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android): 폰에서 내 파일에 질문하는 별도 목록.',
+          '[로컬 지식·검색 도구 비교](/ko/power-local-llm/local-llm-knowledge-retrieval-compared): 문서 채팅 앱, RAG 프레임워크, 검색 백엔드를 비교하는 가이드.',
+          '[로컬 RAG 도구 추천 10선](/ko/local-llms/best-local-rag-tools): 채팅 앱부터 프레임워크, 검색 백엔드까지 다루는 로컬 RAG 도구 목록.',
           '[Power Local LLM 허브](/ko/power-local-llm): 전체 가이드.',
         ],
       },
@@ -4377,7 +4487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LM Studio 개인정보 처리방침](https://lmstudio.ai/app-privacy)',
           '[LM Studio 변경 기록](https://lmstudio.ai/changelog/lmstudio)',
           '[Jan 소스 코드의 문서 설정](https://github.com/janhq/jan/blob/main/extensions/rag-extension/package.json)',
-          '[Jan 개인정보 페이지](https://jan.ai/docs/desktop/privacy)',
+          '[Jan 개인정보 페이지](https://docs.jan.ai/desktop/privacy)',
           '[Jan 릴리스](https://github.com/janhq/jan/releases)',
         ],
       },
@@ -4385,10 +4495,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '내장 RAG가 있는 로컬 AI 앱: 설정 없이 파일과 대화하기',
+      headline: '내장 RAG 로컬 AI 앱 추천 3선: 설정 없이 파일과 대화하기',
       description: '공식 문서와 소스 코드를 바탕으로 AnythingLLM, LM Studio, Jan의 내장 문서 채팅을 지원 형식, OCR, 개인정보, 라이선스로 비교합니다.',
       datePublished: '2026-05-07',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-26',
       inLanguage: 'ko',
       url: 'https://www.promptquorum.com/ko/power-local-llm/local-ai-app-with-built-in-rag',
       image: buildOgImageObject(OG_SLUG, 'ko'),
@@ -4475,7 +4585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: '내장 RAG가 있는 로컬 AI 앱',
+          name: '내장 RAG 로컬 AI 앱 추천 3선',
           item: 'https://www.promptquorum.com/ko/power-local-llm/local-ai-app-with-built-in-rag',
         },
       ],

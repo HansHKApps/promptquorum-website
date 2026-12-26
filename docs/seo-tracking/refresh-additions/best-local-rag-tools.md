@@ -1,0 +1,265 @@
+
+## 2026-12-26 (vs e1fd463c3)
+- Best Local RAG Tools: 10 Picks for Chat Apps, Frameworks and Vector Databases
+- Best Local RAG Tools: 10 Picks, Licences and Setup Code
+- Best local RAG tools: 10 picks compared, from Open WebUI and AnythingLLM to LlamaIndex, LangChain, Haystack and vector databases, with licences and code.
+- Which Tool Should You Pick?
+- **These ten open-source and source-available projects cover the three layers of a local RAG stack.** Versions and last-update dates are the newer of the latest GitHub release and the last push, read from the GitHub API on 2026-12-26; all ten were updated within the last 3 months, so no staleness war
+- Which Local RAG Tool Should You Pick?
+- **Pick by what you want to do: ask questions about your files now, build your own retrieval code, or host a search backend.** A chat app and a framework are different layers, so choosing between Open WebUI and LlamaIndex is really a question about who does the setup: the app ships with upload and ch
+- Each platform also has its own list of RAG frameworks: [Best Local RAG Frameworks for Mac](/power-local-llm/best-local-rag-frameworks-for-mac), [Best Local RAG Frameworks for Windows](/power-local-llm/best-local-rag-frameworks-for-windows) and [Best Local RAG Frameworks for Linux](/power-local-llm/b
+- A web chat UI with accounts that you host in Docker
+- A desktop app for chatting with documents
+- Scanned PDFs, layouts and tables
+- Your own retrieval code in Python
+- Chains and agents around retrieval
+- Component-based search pipelines
+- A small project with vectors inside your Python process
+- A larger collection on a database server
+- Qdrant, Weaviate or Milvus
+- **Network:** when Open WebUI runs in Docker, the Open WebUI docs say Ollama on the host has to listen on 0.0.0.0 so the container can reach it. That makes Ollama reachable from your network without authentication, so restrict the port with a firewall.
+- Should I use Open WebUI or LlamaIndex for local RAG?
+- Use Open WebUI if you want a chat interface where you upload files and ask questions without writing code. Use LlamaIndex if you want to control loading, chunking and retrieval in Python. They are different layers, and a LlamaIndex pipeline can run behind your own app instead of a chat UI.
+- Which vector database works with LlamaIndex?
+- The LlamaIndex repository ships vector store integration packages for Chroma, Qdrant, Weaviate and Milvus, among others. For a small local project, start with Chroma, which can run inside your Python process; move to a server such as Qdrant, Weaviate or Milvus when the collection grows. Switching la
+- [Best Local RAG Frameworks for Mac](/power-local-llm/best-local-rag-frameworks-for-mac) — a separate list of picks for Mac.
+- [Best Local RAG Frameworks for Windows](/power-local-llm/best-local-rag-frameworks-for-windows) — a separate list of picks for Windows.
+- [Best Local RAG Frameworks for Linux](/power-local-llm/best-local-rag-frameworks-for-linux) — a separate list of picks for Linux.
+- [Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared) — the guide that compares document chat apps, RAG frameworks and search backends.
+- [Best Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag) — desktop apps that chat with your files without setup.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Docker command, LICENSE terms, version v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — First account is admin, new sign-ups stay pending, host Ollama must listen on 0.0.0.0 for Docker.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Vector store integration packages for Chroma, Qdrant, Weaviate and Milvus.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — MIT licence, langchain 1.7.1 release.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0, v1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0, v3.0.8.
+- Mejores herramientas de RAG local: 10 opciones para apps de chat, frameworks y bases vectoriales
+- Mejores herramientas de RAG local: 10 opciones y licencias
+- Mejores herramientas de RAG local: 10 opciones comparadas, de Open WebUI y AnythingLLM a LlamaIndex, Haystack y bases vectoriales, con licencias.
+- **Estos diez proyectos, de código abierto o disponible, cubren las tres capas de una pila RAG local.** Las versiones y fechas son la más reciente entre la última release de GitHub y el último push, leídas de la API de GitHub el 2026-12-26; los diez se actualizaron en los últimos 3 meses, por lo que 
+- ¿Qué herramienta de RAG local elegir?
+- **Elige según lo que quieras hacer: consultar tus archivos ya, escribir tu propio código de recuperación o alojar un backend de búsqueda.** Una app de chat y un framework son capas distintas, así que elegir entre Open WebUI y LlamaIndex es sobre todo decidir quién hace la configuración: la app trae 
+- Cada plataforma tiene además su propia lista de frameworks RAG: [Mejores frameworks RAG locales para Mac](/es/power-local-llm/best-local-rag-frameworks-for-mac), [Mejores frameworks RAG locales para Windows](/es/power-local-llm/best-local-rag-frameworks-for-windows) y [Mejores frameworks RAG locales
+- Interfaz de chat web con cuentas, alojada en Docker
+- App de escritorio para chatear con documentos
+- PDF escaneados, diseños y tablas
+- Tu propio código de recuperación en Python
+- Cadenas y agentes alrededor de la recuperación
+- Pipelines de búsqueda basados en componentes
+- Proyecto pequeño, vectores dentro de tu proceso Python
+- Colección grande en un servidor de base de datos
+- Qdrant, Weaviate o Milvus
+- **Red:** cuando Open WebUI se ejecuta en Docker, la documentación de Open WebUI indica que Ollama en el host debe escuchar en 0.0.0.0 para que el contenedor lo alcance. Eso hace que Ollama sea accesible desde tu red sin autenticación, así que restringe el puerto con un cortafuegos.
+- ¿Debo usar Open WebUI o LlamaIndex para RAG local?
+- Usa Open WebUI si quieres una interfaz de chat donde subir archivos y hacer preguntas sin escribir código. Usa LlamaIndex si quieres controlar en Python la carga, la división en fragmentos y la recuperación. Son capas distintas: un pipeline de LlamaIndex puede funcionar detrás de tu propia aplicació
+- ¿Qué base de datos vectorial funciona con LlamaIndex?
+- El repositorio de LlamaIndex incluye paquetes de integración con almacenes vectoriales, entre ellos Chroma, Qdrant, Weaviate y Milvus. Para un proyecto local pequeño, empieza con Chroma, que puede ejecutarse dentro de tu proceso de Python; pasa a un servidor como Qdrant, Weaviate o Milvus cuando la 
+- [Mejores frameworks RAG locales para Mac](/es/power-local-llm/best-local-rag-frameworks-for-mac) — una lista aparte de opciones para Mac.
+- [Mejores frameworks RAG locales para Windows](/es/power-local-llm/best-local-rag-frameworks-for-windows) — una lista aparte de opciones para Windows.
+- [Mejores frameworks RAG locales para Linux](/es/power-local-llm/best-local-rag-frameworks-for-linux) — una lista aparte de opciones para Linux.
+- [Herramientas locales de recuperación comparadas](/es/power-local-llm/local-llm-knowledge-retrieval-compared) — la guía que compara apps de chat con documentos, frameworks RAG y backends de búsqueda.
+- [Mejores apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag) — apps de escritorio para chatear con tus archivos sin configurar.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Comando de Docker, términos de LICENSE, versión v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — La primera cuenta es la de administrador, los registros nuevos quedan pendientes y Ollama en el host debe escuchar en 0.0.0.0 con Docker.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Paquetes de integración con almacenes vectoriales para Chroma, Qdrant, Weaviate y Milvus.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — Licencia MIT, release langchain 1.7.1.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0, v1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0, v3.0.8.
+- أفضل أدوات RAG المحلية: 10 اختيارات لتطبيقات الدردشة والأطر وقواعد البيانات المتجهية
+- أفضل أدوات RAG المحلية: 10 اختيارات مع التراخيص
+- أفضل أدوات RAG المحلية: مقارنة 10 اختيارات من Open WebUI وAnythingLLM إلى LlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص والأكواد.
+- **تغطي هذه المشاريع العشرة، مفتوحة أو متاحة المصدر، الطبقات الثلاث لحزمة RAG المحلية.** الإصدارات والتواريخ هي الأحدث بين آخر إصدار على GitHub وآخر دفع، وقد قُرئت من واجهة GitHub البرمجية في 2026-12-26؛ وقد حُدّثت جميعها خلال آخر 3 أشهر، فلا ينطبق تحذير التوقف عن الصيانة.
+- أي أداة RAG محلية يجب أن تختار؟
+- **اختر بحسب ما تريد فعله: طرح أسئلة على ملفاتك الآن، أو كتابة شيفرة الاسترجاع بنفسك، أو استضافة خلفية بحث.** تطبيق الدردشة والإطار طبقتان مختلفتان، لذا فالمفاضلة بين Open WebUI وLlamaIndex هي في الأساس سؤال عمّن يتولى الإعداد: التطبيق يأتي بالرفع والدردشة، بينما يعطيك الإطار شيفرة تربطها بنفسك.
+- ولكل منصة أيضًا قائمتها الخاصة بأطر RAG: [أفضل أطر RAG المحلية لجهاز Mac](/ar/power-local-llm/best-local-rag-frameworks-for-mac)، و[أفضل أطر RAG المحلية لنظام Windows](/ar/power-local-llm/best-local-rag-frameworks-for-windows)، و[أفضل أطر RAG المحلية لنظام Linux](/ar/power-local-llm/best-local-rag-f
+- واجهة دردشة ويب بحسابات تستضيفها في Docker
+- تطبيق سطح مكتب للدردشة مع المستندات
+- ملفات PDF الممسوحة والتخطيطات والجداول
+- شيفرة استرجاع خاصة بك بلغة Python
+- سلاسل ووكلاء حول الاسترجاع
+- مسارات بحث قائمة على المكونات
+- مشروع صغير بمتجهات داخل عملية Python لديك
+- مجموعة أكبر على خادم قاعدة بيانات
+- Qdrant أو Weaviate أو Milvus
+- **الشبكة:** عندما يعمل Open WebUI داخل Docker، تذكر وثائق Open WebUI أن Ollama على المضيف يجب أن يستمع على 0.0.0.0 كي تصل إليه الحاوية. وهذا يجعل Ollama متاحًا من شبكتك دون مصادقة، فقيّد المنفذ بجدار حماية.
+- هل أستخدم Open WebUI أم LlamaIndex للـRAG المحلي؟
+- استخدم Open WebUI إذا أردت واجهة دردشة ترفع فيها الملفات وتطرح الأسئلة دون كتابة شيفرة. واستخدم LlamaIndex إذا أردت التحكم بالتحميل والتقسيم والاسترجاع في Python. هما طبقتان مختلفتان، ويمكن لمسار LlamaIndex أن يعمل خلف تطبيقك الخاص بدل واجهة الدردشة.
+- أي قاعدة بيانات متجهية تعمل مع LlamaIndex؟
+- يضم مستودع LlamaIndex حزم تكامل مع مخازن المتجهات، منها Chroma وQdrant وWeaviate وMilvus. للمشروع المحلي الصغير ابدأ بـChroma الذي يمكن تشغيله داخل عملية Python لديك، وانتقل إلى خادم مثل Qdrant أو Weaviate أو Milvus عندما تكبر المجموعة. التبديل لاحقًا يعني إعادة الفهرسة.
+- [أفضل أطر RAG المحلية لجهاز Mac](/ar/power-local-llm/best-local-rag-frameworks-for-mac) — قائمة مستقلة بالاختيارات لجهاز Mac.
+- [أفضل أطر RAG المحلية لنظام Windows](/ar/power-local-llm/best-local-rag-frameworks-for-windows) — قائمة مستقلة بالاختيارات لنظام Windows.
+- [أفضل أطر RAG المحلية لنظام Linux](/ar/power-local-llm/best-local-rag-frameworks-for-linux) — قائمة مستقلة بالاختيارات لنظام Linux.
+- [مقارنة أدوات المعرفة والاسترجاع المحلية](/ar/power-local-llm/local-llm-knowledge-retrieval-compared) — الدليل الذي يقارن تطبيقات الدردشة مع المستندات وأطر RAG وخلفيات البحث.
+- [أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag) — تطبيقات لسطح المكتب للدردشة مع ملفاتك دون إعداد.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — أمر Docker وشروط LICENSE والإصدار v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — الحساب الأول هو حساب المسؤول، وتبقى التسجيلات الجديدة معلقة، ويجب أن يستمع Ollama على المضيف إلى 0.0.0.0 عند استخدام Docker.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — حزم التكامل مع مخازن المتجهات لـChroma وQdrant وWeaviate وMilvus.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — ترخيص MIT وإصدار langchain 1.7.1.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0 وv1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0 وv3.0.8.
+- Melhores ferramentas de RAG local: 10 opções para apps de chat, frameworks e bancos vetoriais
+- Melhores ferramentas de RAG local: 10 opções e licenças
+- Melhores ferramentas de RAG local: 10 opções comparadas, do Open WebUI e AnythingLLM ao LlamaIndex, LangChain, Haystack e bancos vetoriais, com licenças.
+- Qual ferramenta escolher?
+- **Estes dez projetos, de código aberto ou disponível, cobrem as três camadas de uma pilha de RAG local.** Versões e datas são a mais recente entre a última release do GitHub e o último push, lidas na API do GitHub em 2026-12-26; os dez foram atualizados nos últimos 3 meses, então nenhum aviso de aba
+- Qual ferramenta de RAG local escolher?
+- **Escolha pelo que você quer fazer: consultar seus arquivos agora, escrever seu próprio código de recuperação ou hospedar um backend de busca.** Um app de chat e um framework são camadas diferentes, então escolher entre Open WebUI e LlamaIndex é principalmente decidir quem faz a configuração: o app 
+- Cada plataforma também tem sua própria lista de frameworks RAG: [Melhores frameworks RAG locais para Mac](/pt/power-local-llm/best-local-rag-frameworks-for-mac), [Melhores frameworks RAG locais para Windows](/pt/power-local-llm/best-local-rag-frameworks-for-windows) e [Melhores frameworks RAG locais
+- Interface de chat web com contas, hospedada no Docker
+- App de desktop para conversar com documentos
+- PDFs escaneados, layouts e tabelas
+- Seu próprio código de recuperação em Python
+- Cadeias e agentes em torno da recuperação
+- Pipelines de busca baseados em componentes
+- Projeto pequeno, vetores dentro do seu processo Python
+- Coleção grande em um servidor de banco de dados
+- Qdrant, Weaviate ou Milvus
+- **Rede:** quando o Open WebUI roda no Docker, a documentação do Open WebUI diz que o Ollama no host precisa escutar em 0.0.0.0 para o contêiner alcançá-lo. Isso torna o Ollama acessível da sua rede sem autenticação, então restrinja a porta com firewall.
+- Devo usar Open WebUI ou LlamaIndex para RAG local?
+- Use o Open WebUI se quiser uma interface de chat para enviar arquivos e fazer perguntas sem escrever código. Use o LlamaIndex se quiser controlar em Python o carregamento, a divisão em trechos e a recuperação. São camadas diferentes: um pipeline do LlamaIndex pode rodar por trás do seu próprio aplic
+- Qual banco de dados vetorial funciona com o LlamaIndex?
+- O repositório do LlamaIndex traz pacotes de integração com armazenamentos vetoriais, entre eles Chroma, Qdrant, Weaviate e Milvus. Para um projeto local pequeno, comece com o Chroma, que pode rodar dentro do seu processo Python; passe para um servidor como Qdrant, Weaviate ou Milvus quando a coleção
+- [Melhores frameworks RAG locais para Mac](/pt/power-local-llm/best-local-rag-frameworks-for-mac) — uma lista à parte de opções para Mac.
+- [Melhores frameworks RAG locais para Windows](/pt/power-local-llm/best-local-rag-frameworks-for-windows) — uma lista à parte de opções para Windows.
+- [Melhores frameworks RAG locais para Linux](/pt/power-local-llm/best-local-rag-frameworks-for-linux) — uma lista à parte de opções para Linux.
+- [Ferramentas locais de conhecimento e recuperação comparadas](/pt/power-local-llm/local-llm-knowledge-retrieval-compared) — o guia que compara apps de chat com documentos, frameworks RAG e backends de busca.
+- [Melhores apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag) — apps de desktop para conversar com seus arquivos sem configurar.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Comando Docker, termos da LICENSE, versão v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — A primeira conta é a de administrador, novos cadastros ficam pendentes e o Ollama no host precisa escutar em 0.0.0.0 com Docker.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Pacotes de integração com armazenamentos vetoriais para Chroma, Qdrant, Weaviate e Milvus.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — Licença MIT, release langchain 1.7.1.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0, v1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0, v3.0.8.
+- Beste lokale RAG-Tools: 10 Empfehlungen für Chat-Apps, Frameworks und Vektordatenbanken
+- Beste lokale RAG-Tools: 10 Empfehlungen, Lizenzen, Code
+- Beste lokale RAG-Tools: 10 Empfehlungen im Vergleich, von Open WebUI und AnythingLLM bis LlamaIndex, Haystack und Vektordatenbanken, mit Lizenzen.
+- **Diese zehn Open-Source- und Source-Available-Projekte decken die drei Schichten eines lokalen RAG-Stacks ab.** Versionen und Update-Daten entsprechen dem jeweils neueren Wert aus letztem GitHub-Release und letztem Push, abgerufen über die GitHub-API am 2026-12-26; alle zehn wurden in den letzten 3
+- Welches lokale RAG-Tool sollten Sie wählen?
+- **Wählen Sie danach, was Sie vorhaben: jetzt Fragen zu Ihren Dateien stellen, eigenen Abruf-Code bauen oder ein Such-Backend betreiben.** Eine Chat-App und ein Framework sind verschiedene Schichten; die Wahl zwischen Open WebUI und LlamaIndex ist daher vor allem eine Frage, wer die Einrichtung übern
+- Für jede Plattform gibt es außerdem eine eigene Liste zu RAG-Frameworks: [Beste lokale RAG-Frameworks für den Mac](/de/power-local-llm/best-local-rag-frameworks-for-mac), [Beste lokale RAG-Frameworks für Windows](/de/power-local-llm/best-local-rag-frameworks-for-windows) und [Beste lokale RAG-Framew
+- Web-Chat-Oberfläche mit Konten, selbst in Docker gehostet
+- Desktop-App zum Chatten mit Dokumenten
+- Gescannte PDFs, Layouts und Tabellen
+- Eigener Abruf-Code in Python
+- Ketten und Agenten rund um den Abruf
+- Komponentenbasierte Such-Pipelines
+- Kleines Projekt, Vektoren im eigenen Python-Prozess
+- Größere Sammlung auf einem Datenbankserver
+- Qdrant, Weaviate oder Milvus
+- **Netzwerk:** Läuft Open WebUI in Docker, muss Ollama auf dem Host laut Open-WebUI-Dokumentation auf 0.0.0.0 lauschen, damit der Container es erreicht. Dann ist Ollama ohne Authentifizierung aus Ihrem Netzwerk erreichbar; beschränken Sie den Port per Firewall.
+- Sollte ich für lokales RAG Open WebUI oder LlamaIndex nutzen?
+- Nutzen Sie Open WebUI, wenn Sie eine Chat-Oberfläche möchten, in der Sie Dateien hochladen und Fragen stellen, ohne Code zu schreiben. Nutzen Sie LlamaIndex, wenn Sie Laden, Chunking und Abruf in Python selbst steuern wollen. Es sind verschiedene Schichten: Eine LlamaIndex-Pipeline kann hinter Ihrer
+- Welche Vektordatenbank funktioniert mit LlamaIndex?
+- Das LlamaIndex-Repository enthält Integrationspakete für Vektorspeicher, unter anderem für Chroma, Qdrant, Weaviate und Milvus. Für ein kleines lokales Projekt beginnen Sie mit Chroma, das im eigenen Python-Prozess laufen kann; wechseln Sie zu einem Server wie Qdrant, Weaviate oder Milvus, wenn die 
+- [Beste lokale RAG-Frameworks für den Mac](/de/power-local-llm/best-local-rag-frameworks-for-mac) — eine eigene Liste mit Empfehlungen für den Mac.
+- [Beste lokale RAG-Frameworks für Windows](/de/power-local-llm/best-local-rag-frameworks-for-windows) — eine eigene Liste mit Empfehlungen für Windows.
+- [Beste lokale RAG-Frameworks für Linux](/de/power-local-llm/best-local-rag-frameworks-for-linux) — eine eigene Liste mit Empfehlungen für Linux.
+- [Lokale Wissens- und Retrieval-Tools im Vergleich](/de/power-local-llm/local-llm-knowledge-retrieval-compared) — der Leitfaden, der Dokumenten-Chat-Apps, RAG-Frameworks und Such-Backends vergleicht.
+- [Beste lokale KI-Apps mit integriertem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag) — Desktop-Apps, mit denen Sie ohne Setup mit Ihren Dateien chatten.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Docker-Befehl, LICENSE-Bedingungen, Version v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — Das erste Konto ist Administrator, neue Registrierungen bleiben ausstehend, Ollama auf dem Host muss für Docker auf 0.0.0.0 lauschen.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Integrationspakete für Vektorspeicher: Chroma, Qdrant, Weaviate und Milvus.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — MIT-Lizenz, Release langchain 1.7.1.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0, v1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0, v3.0.8.
+- Meilleurs outils de RAG local : 10 choix pour applis de chat, frameworks et bases vectorielles
+- Meilleurs outils de RAG local : 10 choix, licences, code
+- Meilleurs outils de RAG local : 10 choix comparés, d’Open WebUI et AnythingLLM à LlamaIndex, Haystack et aux bases vectorielles, avec licences et code.
+- **Ces dix projets, open source ou source-available, couvrent les trois couches d\'une pile RAG locale.** Les versions et dates correspondent à la plus récente entre la dernière release GitHub et le dernier push, lues via l\'API GitHub le 2026-12-26 ; les dix ont été mis à jour au cours des 3 dernier
+- Quel outil de RAG local choisir ?
+- **Choisissez selon votre objectif : interroger vos fichiers tout de suite, écrire votre propre code de récupération ou héberger un moteur de recherche.** Une application de chat et un framework sont des couches différentes ; choisir entre Open WebUI et LlamaIndex revient donc surtout à décider qui f
+- Chaque plateforme a aussi sa propre liste de frameworks RAG : [Meilleurs frameworks RAG locaux pour Mac](/fr/power-local-llm/best-local-rag-frameworks-for-mac), [Meilleurs frameworks RAG locaux pour Windows](/fr/power-local-llm/best-local-rag-frameworks-for-windows) et [Meilleurs frameworks RAG loca
+- Interface de chat web avec comptes, hébergée dans Docker
+- Application de bureau pour discuter avec des documents
+- PDF scannés, mises en page et tableaux
+- Votre propre code de récupération en Python
+- Chaînes et agents autour de la récupération
+- Pipelines de recherche à base de composants
+- Petit projet, vecteurs dans votre processus Python
+- Grande collection sur un serveur de base de données
+- Qdrant, Weaviate ou Milvus
+- **Réseau :** quand Open WebUI s’exécute dans Docker, la documentation d’Open WebUI indique qu’Ollama sur l’hôte doit écouter sur 0.0.0.0 pour que le conteneur l’atteigne. Ollama devient alors accessible depuis votre réseau sans authentification : restreignez le port avec un pare-feu.
+- Faut-il utiliser Open WebUI ou LlamaIndex pour le RAG local ?
+- Utilisez Open WebUI si vous voulez une interface de chat où téléverser des fichiers et poser des questions sans écrire de code. Utilisez LlamaIndex si vous voulez contrôler en Python le chargement, le découpage et la récupération. Ce sont des couches différentes : un pipeline LlamaIndex peut fonctio
+- Quelle base vectorielle fonctionne avec LlamaIndex ?
+- Le dépôt LlamaIndex fournit des paquets d’intégration pour des magasins vectoriels, dont Chroma, Qdrant, Weaviate et Milvus. Pour un petit projet local, commencez par Chroma, qui peut tourner dans votre processus Python ; passez à un serveur comme Qdrant, Weaviate ou Milvus quand la collection grand
+- [Meilleurs frameworks RAG locaux pour Mac](/fr/power-local-llm/best-local-rag-frameworks-for-mac) — une liste distincte de choix pour Mac.
+- [Meilleurs frameworks RAG locaux pour Windows](/fr/power-local-llm/best-local-rag-frameworks-for-windows) — une liste distincte de choix pour Windows.
+- [Meilleurs frameworks RAG locaux pour Linux](/fr/power-local-llm/best-local-rag-frameworks-for-linux) — une liste distincte de choix pour Linux.
+- [Outils locaux de connaissance et de recherche comparés](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) — le guide qui compare les applications de chat avec documents, les frameworks RAG et les moteurs de recherche.
+- [Meilleures applications d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag) — applications de bureau pour discuter avec vos fichiers sans configuration.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Commande Docker, conditions de la LICENSE, version v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — Le premier compte est administrateur, les nouvelles inscriptions restent en attente, Ollama sur l’hôte doit écouter sur 0.0.0.0 avec Docker.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Paquets d’intégration de magasins vectoriels pour Chroma, Qdrant, Weaviate et Milvus.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — Licence MIT, release langchain 1.7.1.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0, v1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0, v3.0.8.
+- ローカルRAGツールおすすめ10選：チャットアプリ・フレームワーク・ベクトルDBを比較
+- ローカルRAGツール比較・おすすめ10選：ライセンスとコード
+- ローカルRAGツールのおすすめ10選を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。
+- **この10のオープンソースおよびソースアベイラブルのプロジェクトで、ローカルRAG環境の3つの層をカバーできます。** バージョンと日付は、GitHubの最新リリースと最終プッシュのうち新しいほうを、2026-12-26にGitHub APIから取得したものです。10件とも直近3か月以内に更新されているため、更新停止の警告は該当しません。
+- **目的で選びます。今すぐファイルに質問したいのか、自分で検索コードを組みたいのか、検索バックエンドを自前で運用したいのかです。** チャットアプリとフレームワークは別の層なので、Open WebUIとLlamaIndexのどちらにするかは、誰がセットアップを担うかの問題です。アプリはアップロードとチャットを備え、フレームワークは自分で組み合わせるコードを提供します。
+- プラットフォームごとに、RAGフレームワーク専用のリストもあります。[Mac向けローカルRAGフレームワークおすすめ8選](/ja/power-local-llm/best-local-rag-frameworks-for-mac)、[Windows向けローカルRAGフレームワークのおすすめ8選](/ja/power-local-llm/best-local-rag-frameworks-for-windows)、[Linux向けローカルRAGフレームワークのおすすめ8選](/ja/power-local-llm/best-local-rag-frameworks-for-linux)。
+- アカウント付きのWebチャット画面をDockerで運用
+- 小規模な用途でPythonプロセス内にベクトルを保存
+- **ネットワーク：** Open WebUIをDockerで動かす場合、コンテナから到達できるよう、ホスト側のOllamaを0.0.0.0で待ち受けさせる必要があるとOpen WebUIのドキュメントに記載されています。その場合Ollamaは認証なしでネットワークから到達可能になるため、ファイアウォールでポートを制限してください。
+- ローカルRAGにはOpen WebUIとLlamaIndexのどちらを使うべきですか？
+- コードを書かずにファイルをアップロードして質問できるチャット画面が欲しい場合は、Open WebUIを使います。読み込み、チャンク分割、検索をPythonで自分で制御したい場合は、LlamaIndexを使います。両者は層が異なり、LlamaIndexのパイプラインはチャット画面ではなく自作アプリの裏側で動かすこともできます。
+- LlamaIndexで使えるベクトルデータベースは？
+- LlamaIndexのリポジトリには、Chroma、Qdrant、Weaviate、Milvusなどのベクトルストア連携パッケージが含まれています。小規模なローカルプロジェクトでは、Pythonプロセス内で動かせるChromaから始め、コレクションが大きくなったらQdrant、Weaviate、Milvusのようなサーバーに移行します。後で切り替える場合は再インデックスが必要です。
+- [Mac向けローカルRAGフレームワークおすすめ8選](/ja/power-local-llm/best-local-rag-frameworks-for-mac) — Mac向けの別リスト。
+- [Windows向けローカルRAGフレームワークのおすすめ8選](/ja/power-local-llm/best-local-rag-frameworks-for-windows) — Windows向けの別リスト。
+- [Linux向けローカルRAGフレームワークのおすすめ8選](/ja/power-local-llm/best-local-rag-frameworks-for-linux) — Linux向けの別リスト。
+- [ローカル知識・検索ツール比較](/ja/power-local-llm/local-llm-knowledge-retrieval-compared) — 文書チャットアプリ、RAGフレームワーク、検索バックエンドを比べるガイド。
+- [内蔵RAG対応のローカルAIアプリおすすめ3選](/ja/power-local-llm/local-ai-app-with-built-in-rag) — セットアップ不要でファイルとチャットできるデスクトップアプリ。
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Dockerコマンド、LICENSEの条件、バージョンv0.14.3。
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — 最初のアカウントが管理者になること、新規登録は承認待ちになること、Docker利用時にホストのOllamaを0.0.0.0で待ち受けさせる必要があること。
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Chroma、Qdrant、Weaviate、Milvus向けのベクトルストア連携パッケージ。
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — MITライセンス、langchain 1.7.1のリリース。
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0、v1.21.0。
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0、v3.0.8。
+- 本地RAG工具推荐：10款聊天应用、框架与向量数据库对比
+- 本地RAG工具推荐，对比10个方案：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、Haystack与向量数据库，含许可证与部署代码。
+- **这十个开源及源码可用项目覆盖了本地RAG技术栈的三个层次。** 版本和日期取GitHub最新发布与最近一次推送中较新的一个，于2026-12-26从GitHub API读取；十个项目均在最近3个月内有更新，因此不适用停止维护警告。
+- **按你想做的事来选：马上向文件提问、自己编写检索代码，还是自建搜索后端。** 聊天应用与框架属于不同层，因此在Open WebUI和LlamaIndex之间选择，本质上是决定谁来完成配置：应用自带上传和聊天，框架则提供需要你自己组装的代码。
+- 每个平台还有各自的RAG框架列表：[Mac 本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks-for-mac)、[Windows 本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks-for-windows)和[Linux 本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks-for-linux)。
+- **网络：** Open WebUI在Docker中运行时，Open WebUI文档指出，主机上的Ollama需要监听0.0.0.0，容器才能访问它。这会让Ollama无需认证即可从你的网络访问，因此请用防火墙限制该端口。
+- 本地RAG该用Open WebUI还是LlamaIndex？
+- 如果想要一个无需写代码、可上传文件并提问的聊天界面，请用Open WebUI。如果想在Python中自己控制加载、分块和检索，请用LlamaIndex。两者属于不同层：LlamaIndex管道可以运行在你自己的应用背后，而不是聊天界面之后。
+- LlamaIndex仓库提供向量存储集成包，包括Chroma、Qdrant、Weaviate和Milvus等。小型本地项目可从能在Python进程内运行的Chroma开始；集合变大后再换成Qdrant、Weaviate或Milvus这类服务器。之后更换需要重新建立索引。
+- [Mac 本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks-for-mac) — 针对Mac的独立列表。
+- [Windows 本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks-for-windows) — 针对Windows的独立列表。
+- [Linux 本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks-for-linux) — 针对Linux的独立列表。
+- [本地知识与检索工具对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared) — 对比文档对话应用、RAG框架和搜索后端的指南。
+- [内置RAG的本地AI应用推荐](/zh/power-local-llm/local-ai-app-with-built-in-rag) — 无需配置即可与文件聊天的桌面应用。
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Docker命令、LICENSE条款、版本v0.14.3。
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — 第一个账户为管理员、新注册账户待批准、使用Docker时主机上的Ollama需监听0.0.0.0。
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — 适用于Chroma、Qdrant、Weaviate和Milvus的向量存储集成包。
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — MIT许可证、langchain 1.7.1发布。
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0、v1.21.0。
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0、v3.0.8。
+- 로컬 RAG 도구 추천 10선: 채팅 앱, 프레임워크, 벡터 DB 비교
+- 로컬 RAG 도구 추천 10선: 라이선스와 설정 코드
+- 로컬 RAG 도구 추천 10선 비교: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드를 함께 정리했습니다.
+- **이 열 가지 오픈소스 및 소스 공개 프로젝트는 로컬 RAG 스택의 세 계층을 모두 다룹니다.** 버전과 날짜는 GitHub 최신 릴리스와 마지막 푸시 중 더 최근 것으로, 2026-12-26에 GitHub API에서 읽었습니다. 열 개 모두 최근 3개월 안에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다.
+- **하려는 일에 따라 고르십시오. 지금 파일에 질문하기, 직접 검색 코드 만들기, 검색 백엔드 운영하기 중 무엇인지 정하면 됩니다.** 채팅 앱과 프레임워크는 서로 다른 계층이므로 Open WebUI와 LlamaIndex 중 하나를 고르는 일은 결국 누가 설정을 맡느냐의 문제입니다. 앱은 업로드와 채팅을 갖추고 있고, 프레임워크는 직접 조립할 코드를 제공합니다.
+- 플랫폼마다 RAG 프레임워크 별도 목록도 있습니다. [Mac용 로컬 RAG 프레임워크 추천](/ko/power-local-llm/best-local-rag-frameworks-for-mac), [Windows용 로컬 RAG 프레임워크 추천 8선](/ko/power-local-llm/best-local-rag-frameworks-for-windows), [Linux용 로컬 RAG 프레임워크 추천 8선](/ko/power-local-llm/best-local-rag-frameworks-for-linux).
+- 계정이 있는 웹 채팅 화면을 Docker로 운영
+- 소규모 프로젝트, Python 프로세스 안에 벡터 저장
+- Qdrant, Weaviate 또는 Milvus
+- **네트워크:** Open WebUI를 Docker에서 실행할 때는 컨테이너가 접근할 수 있도록 호스트의 Ollama가 0.0.0.0에서 수신해야 한다고 Open WebUI 문서에 나와 있습니다. 그러면 Ollama가 인증 없이 네트워크에서 접근 가능해지므로 방화벽으로 포트를 제한하십시오.
+- 로컬 RAG에는 Open WebUI와 LlamaIndex 중 무엇을 써야 하나요?
+- 코드를 쓰지 않고 파일을 올려 질문할 수 있는 채팅 화면이 필요하면 Open WebUI를 쓰십시오. 로딩, 청크 분할, 검색을 Python에서 직접 제어하려면 LlamaIndex를 쓰십시오. 둘은 서로 다른 계층이며, LlamaIndex 파이프라인은 채팅 화면이 아니라 직접 만든 앱 뒤에서 실행할 수도 있습니다.
+- LlamaIndex와 함께 쓸 수 있는 벡터 데이터베이스는 무엇인가요?
+- LlamaIndex 저장소에는 Chroma, Qdrant, Weaviate, Milvus 등을 위한 벡터 저장소 연동 패키지가 들어 있습니다. 작은 로컬 프로젝트는 Python 프로세스 안에서 실행할 수 있는 Chroma로 시작하고, 컬렉션이 커지면 Qdrant, Weaviate, Milvus 같은 서버로 옮기십시오. 나중에 바꾸면 다시 색인해야 합니다.
+- [Mac용 로컬 RAG 프레임워크 추천](/ko/power-local-llm/best-local-rag-frameworks-for-mac) — Mac용 별도 목록.
+- [Windows용 로컬 RAG 프레임워크 추천 8선](/ko/power-local-llm/best-local-rag-frameworks-for-windows) — Windows용 별도 목록.
+- [Linux용 로컬 RAG 프레임워크 추천 8선](/ko/power-local-llm/best-local-rag-frameworks-for-linux) — Linux용 별도 목록.
+- [로컬 지식·검색 도구 비교](/ko/power-local-llm/local-llm-knowledge-retrieval-compared) — 문서 채팅 앱, RAG 프레임워크, 검색 백엔드를 비교하는 가이드.
+- [내장 RAG 로컬 AI 앱 추천 3선](/ko/power-local-llm/local-ai-app-with-built-in-rag) — 설정 없이 파일과 대화하는 데스크톱 앱.
+- Open WebUI. Quick start and LICENSE. [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) — Docker 명령, LICENSE 조건, 버전 v0.14.3.
+- Open WebUI. Quick start documentation. [docs.openwebui.com/getting-started/quick-start](https://docs.openwebui.com/getting-started/quick-start/) — 첫 계정이 관리자가 되는 것, 새 가입이 승인 대기 상태가 되는 것, Docker 사용 시 호스트의 Ollama가 0.0.0.0에서 수신해야 하는 것.
+- LlamaIndex. Vector store integrations. [github.com/run-llama/llama_index](https://github.com/run-llama/llama_index/tree/main/llama-index-integrations/vector_stores) — Chroma, Qdrant, Weaviate, Milvus용 벡터 저장소 연동 패키지.
+- LangChain. Repository and releases. [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) — MIT 라이선스, langchain 1.7.1 릴리스.
+- Qdrant. Repository. [github.com/qdrant/qdrant](https://github.com/qdrant/qdrant) — Apache-2.0, v1.21.0.
+- Milvus. Repository. [github.com/milvus-io/milvus](https://github.com/milvus-io/milvus) — Apache-2.0, v3.0.8.

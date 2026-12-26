@@ -2083,3 +2083,146 @@
 - 워크스페이스, 내장 OCR, 다양한 형식을 지원하는 문서 채팅. MIT 라이선스.
 - PDF, DOCX, TXT를 채팅에 첨부하고 긴 문서는 RAG로 검색. 독점.
 - 검색 설정을 조절할 수 있는 문서 첨부 내장. Apache 2.0.
+
+## 2026-12-26 (vs e1fd463c3)
+- Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files
+- Best Built-In RAG Apps: Chat With PDFs Locally, No Setup
+- Best local AI apps with built-in RAG: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. Chat with your PDFs, no Python.
+- Latest upstream releases: AnythingLLM 1.21.0 on December 11, 2026; LM Studio 0.4.32 on December 19, 2026; Jan 0.8.8 on October 28, 2026.
+- **More picks for one device:** each platform has its own list: [Best Local Chat With Documents Apps for Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Best Local Chat With Documents Apps for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Best Lo
+- **Usage data:** according to Jan’s [privacy page](https://docs.jan.ai/desktop/privacy), nothing is collected until you agree.
+- Which local apps for chatting with documents run on Mac, Windows or Android?
+- This page compares three desktop apps. For one device, each platform has its own list, including apps that run on a phone: [Best Local Chat With Documents Apps for Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Best Local Chat With Documents Apps for Windows](/power-local-llm/b
+- [Best Local Chat With Documents Apps for Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac): a separate list for asking your files on a Mac.
+- [Best Local Chat With Documents Apps for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows): a separate list for asking your files on a PC.
+- [Best Local Chat With Documents Apps for Android](/power-local-llm/best-local-chat-with-documents-apps-for-android): a separate list for asking your files on a phone.
+- [Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares document chat apps, RAG frameworks and search backends.
+- [Best Local RAG Tools](/local-llms/best-local-rag-tools): a list of local RAG tools, from chat apps to frameworks and search backends.
+- [Jan privacy page](https://docs.jan.ai/desktop/privacy)
+- Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files
+- Best Local AI Apps With Built-In RAG
+- Beste lokale KI-Apps mit integriertem RAG: 3 Empfehlungen zum Chatten mit Ihren Dateien
+- Beste RAG-Apps: PDFs lokal chatten, ohne Vektor-DB
+- Beste lokale KI-Apps mit integriertem RAG: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz. Ohne Python.
+- Letzte Veröffentlichungen: AnythingLLM 1.21.0 am 11. Dezember 2026; LM Studio 0.4.32 am 19. Dezember 2026; Jan 0.8.8 am 28. Oktober 2026.
+- **Mehr Auswahl für ein Gerät:** Für jede Plattform gibt es eine eigene Liste: [Beste lokale Apps zum Chatten mit Dokumenten für den Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Beste lokale Apps zum Chatten mit Dokumenten für Windows](/de/power-local-llm/best-local-chat-wi
+- **Nutzungsdaten:** Laut Jans [Datenschutzseite](https://docs.jan.ai/desktop/privacy) wird nichts erfasst, bevor Sie zustimmen.
+- Welche lokalen Apps zum Chatten mit Dokumenten laufen auf Mac, Windows oder Android?
+- Diese Seite vergleicht drei Desktop-Apps. Für ein bestimmtes Gerät gibt es je Plattform eine eigene Liste, auch mit Apps für das Handy: [Beste lokale Apps zum Chatten mit Dokumenten für den Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Beste lokale Apps zum Chatten mit Doku
+- [Beste lokale Apps zum Chatten mit Dokumenten für den Mac](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac): eine eigene Liste, um Dateien auf dem Mac zu befragen.
+- [Beste lokale Apps zum Chatten mit Dokumenten für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows): eine eigene Liste, um Dateien am PC zu befragen.
+- [Beste lokale Apps zum Chatten mit Dokumenten für Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android): eine eigene Liste, um Dateien auf dem Handy zu befragen.
+- [Lokale Wissens- und Retrieval-Tools im Vergleich](/de/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der Dokumenten-Chat-Apps, RAG-Frameworks und Such-Backends vergleicht.
+- [Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools): eine Liste lokaler RAG-Tools, von Chat-Apps über Frameworks bis zu Such-Backends.
+- [Datenschutzseite von Jan](https://docs.jan.ai/desktop/privacy)
+- Beste lokale KI-Apps mit integriertem RAG: 3 Empfehlungen zum Chatten mit Ihren Dateien
+- Beste lokale KI-Apps mit integriertem RAG
+- Meilleures applications d’IA locale avec RAG intégré : 3 choix pour discuter avec vos fichiers
+- Meilleures applis avec RAG intégré : chat PDF en local
+- Meilleures applications d’IA locale avec RAG intégré : AnythingLLM, LM Studio et Jan comparés (formats, OCR, confidentialité, licences). Sans Python.
+- Dernières versions : AnythingLLM 1.21.0 le 11 décembre 2026 ; LM Studio 0.4.32 le 19 décembre 2026 ; Jan 0.8.8 le 28 octobre 2026.
+- **Plus de choix pour un appareil :** chaque plateforme a sa propre liste : [Meilleures applis locales pour discuter avec ses documents sur Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Meilleures applis locales pour discuter avec ses documents sur Windows](/fr/power-local-l
+- **Données d’usage :** selon la [page de confidentialité](https://docs.jan.ai/desktop/privacy) de Jan, rien n’est collecté sans votre accord.
+- Quelles applications locales pour discuter avec ses documents fonctionnent sur Mac, Windows ou Android ?
+- Cette page compare trois applications de bureau. Pour un appareil précis, chaque plateforme a sa propre liste, avec aussi des applications pour téléphone : [Meilleures applis locales pour discuter avec ses documents sur Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Meilleur
+- [Meilleures applis locales pour discuter avec ses documents sur Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac) : une liste distincte pour interroger ses fichiers sur un Mac.
+- [Meilleures applis locales pour discuter avec ses documents sur Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) : une liste distincte pour interroger ses fichiers sur un PC.
+- [Meilleures applis locales pour discuter avec ses documents sur Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android) : une liste distincte pour interroger ses fichiers sur un téléphone.
+- [Outils locaux de connaissance et de recherche comparés](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) : le guide qui compare les applications de chat avec documents, les frameworks RAG et les moteurs de recherche.
+- [Meilleurs outils de RAG local](/fr/local-llms/best-local-rag-tools) : une liste d’outils de RAG local, des applis de chat aux frameworks et aux moteurs de recherche.
+- [page de confidentialité de Jan](https://docs.jan.ai/desktop/privacy)
+- Meilleures applications d’IA locale avec RAG intégré : 3 choix pour discuter avec vos fichiers
+- Meilleures applications d’IA locale avec RAG intégré
+- 内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（セットアップ不要）
+- 内蔵RAGアプリおすすめ3選：ローカルでPDFチャット
+- 内蔵RAG対応のローカルAIアプリおすすめ3選。AnythingLLM、Jan、LM Studioを対応形式・OCR・プライバシー・ライセンスで比較。PDFとチャット、Python不要です。
+- 最新リリース：AnythingLLM 1.21.0（2026年12月11日）、LM Studio 0.4.32（2026年12月19日）、Jan 0.8.8（2026年10月28日）。
+- **端末別のリスト：** Mac、Windows、Androidにはそれぞれ専用リストがあります。[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Android向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-
+- **利用データ：** [プライバシーページ](https://docs.jan.ai/desktop/privacy)によると、同意するまで何も収集されません。
+- Mac・Windows・Androidで使える、文書とチャットできるローカルアプリは？
+- このページではデスクトップアプリ3つを比較しています。端末ごとに選ぶ場合は、プラットフォーム別の専用リストがあり、スマホ向けアプリも含まれます：[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Android向けローカルAIドキュメントチャ
+- [Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)：Macでファイルに質問するための別リスト。
+- [Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)：PCでファイルに質問するための別リスト。
+- [Android向けローカルAIドキュメントチャットアプリおすすめ8選](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)：スマホでファイルに質問するための別リスト。
+- [ローカル知識・検索ツール比較](/ja/power-local-llm/local-llm-knowledge-retrieval-compared)：文書チャットアプリ、RAGフレームワーク、検索バックエンドを比べるガイド。
+- [ローカルRAGツールおすすめ10選](/ja/local-llms/best-local-rag-tools)：チャットアプリからフレームワーク、検索バックエンドまで扱うローカルRAGツールのリスト。
+- [Janのプライバシーページ](https://docs.jan.ai/desktop/privacy)
+- 内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（セットアップ不要）
+- 内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需配置）
+- 内置RAG应用推荐3款：本地与PDF对话，无需配置
+- 推荐3款内置RAG的本地AI应用：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。在自己的电脑上与PDF对话，无需Python。
+- 最新版本发布日期：AnythingLLM 1.21.0为2026年12月11日；LM Studio 0.4.32为2026年12月19日；Jan 0.8.8为2026年10月28日。
+- **按设备查看更多推荐：** Mac、Windows和安卓各有一份专门的列表：[Mac 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)和[安卓本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-an
+- **使用数据：** 根据Jan的[隐私页面](https://docs.jan.ai/desktop/privacy)，未经同意不收集任何数据。
+- 哪些本地文档对话应用可在Mac、Windows或安卓上使用？
+- 本页对比3款桌面应用。如果想按设备挑选，每个平台都有自己的列表，其中也有手机应用：[Mac 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Windows 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)和[安卓本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-
+- [Mac 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)：另一份专门用于在Mac上向文件提问的列表。
+- [Windows 本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)：另一份专门用于在电脑上向文件提问的列表。
+- [安卓本地 AI 文档对话应用推荐](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)：另一份专门用于在手机上向文件提问的列表。
+- [本地知识与检索工具对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared)：对比文档对话应用、RAG框架和搜索后端的指南。
+- [本地RAG工具推荐](/zh/local-llms/best-local-rag-tools)：涵盖聊天应用、框架和搜索后端的本地RAG工具列表。
+- [Jan隐私页面](https://docs.jan.ai/desktop/privacy)
+- 内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需配置）
+- Mejores apps de IA local con RAG integrado: 3 opciones para chatear con tus archivos
+- Mejores apps con RAG integrado: chatea con tus PDFs
+- Mejores apps de IA local con RAG integrado: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Chatea con PDFs sin Python.
+- Últimas versiones: AnythingLLM 1.21.0 el 11 de diciembre de 2026; LM Studio 0.4.32 el 19 de diciembre de 2026; Jan 0.8.8 el 28 de octubre de 2026.
+- **Más opciones para un dispositivo:** cada plataforma tiene su propia lista: [Mejores apps locales para chatear con documentos en Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Mejores apps locales para chatear con documentos en Windows](/es/power-local-llm/best-local-chat-w
+- **Datos de uso:** según la [página de privacidad](https://docs.jan.ai/desktop/privacy) de Jan, no se recopila nada hasta que aceptes.
+- ¿Qué apps locales para chatear con documentos funcionan en Mac, Windows o Android?
+- Esta página compara tres apps de escritorio. Para un dispositivo concreto, cada plataforma tiene su propia lista, que incluye apps para el móvil: [Mejores apps locales para chatear con documentos en Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Mejores apps locales para cha
+- [Mejores apps locales para chatear con documentos en Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac): una lista aparte para consultar tus archivos en el Mac.
+- [Mejores apps locales para chatear con documentos en Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows): una lista aparte para consultar tus archivos en el PC.
+- [Mejores apps locales para chatear con documentos en Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android): una lista aparte para consultar tus archivos en el móvil.
+- [Herramientas locales de recuperación comparadas](/es/power-local-llm/local-llm-knowledge-retrieval-compared): la guía que compara apps de chat con documentos, frameworks RAG y backends de búsqueda.
+- [Mejores herramientas de RAG local](/es/local-llms/best-local-rag-tools): una lista de herramientas de RAG local, desde apps de chat hasta frameworks y backends de búsqueda.
+- [página de privacidad de Jan](https://docs.jan.ai/desktop/privacy)
+- Mejores apps de IA local con RAG integrado: 3 opciones para chatear con tus archivos
+- Mejores apps de IA local con RAG integrado
+- Melhores apps de IA local com RAG integrado: 3 opções para conversar com seus arquivos
+- Melhores apps com RAG integrado: converse com seus PDFs
+- Melhores apps de IA local com RAG integrado: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Chat com PDFs sem Python.
+- Últimas versões: AnythingLLM 1.21.0 em 11 de dezembro de 2026; LM Studio 0.4.32 em 19 de dezembro de 2026; Jan 0.8.8 em 28 de outubro de 2026.
+- **Mais opções para um dispositivo:** cada plataforma tem sua própria lista: [Melhores apps locais para conversar com documentos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Melhores apps locais para conversar com documentos no Windows](/pt/power-local-llm/best-local-cha
+- **Dados de uso:** segundo a [página de privacidade](https://docs.jan.ai/desktop/privacy) do Jan, nada é coletado sem sua permissão.
+- Quais apps locais para conversar com documentos funcionam no Mac, no Windows ou no Android?
+- Esta página compara três apps de desktop. Para um dispositivo específico, cada plataforma tem sua própria lista, que inclui apps para celular: [Melhores apps locais para conversar com documentos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Melhores apps locais para conv
+- [Melhores apps locais para conversar com documentos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac): uma lista à parte para consultar seus arquivos no Mac.
+- [Melhores apps locais para conversar com documentos no Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows): uma lista à parte para consultar seus arquivos no PC.
+- [Melhores apps locais para conversar com documentos no Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android): uma lista à parte para consultar seus arquivos no celular.
+- [Ferramentas locais de conhecimento e recuperação comparadas](/pt/power-local-llm/local-llm-knowledge-retrieval-compared): o guia que compara apps de chat com documentos, frameworks RAG e backends de busca.
+- [Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools): uma lista de ferramentas de RAG local, de apps de chat a frameworks e backends de busca.
+- [página de privacidade do Jan](https://docs.jan.ai/desktop/privacy)
+- Melhores apps de IA local com RAG integrado: 3 opções para conversar com seus arquivos
+- Melhores apps de IA local com RAG integrado
+- أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بدون إعداد)
+- أفضل تطبيقات RAG المدمج: دردشة مع PDF محليًا بدون إعداد
+- أفضل تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص. بلا Python.
+- أحدث الإصدارات: AnythingLLM 1.21.0 في 11 ديسمبر 2026، وLM Studio 0.4.32 في 19 ديسمبر 2026، وJan 0.8.8 في 28 أكتوبر 2026.
+- **اختيارات أكثر لكل جهاز:** لكل منصة قائمة مستقلة: [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)، و[أفضل تطبيقات الدردشة المحلية مع المستندات على Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows)، و[أف
+- **بيانات الاستخدام:** وفق [صفحة الخصوصية](https://docs.jan.ai/desktop/privacy) لا يُجمع شيء قبل موافقتك.
+- ما التطبيقات المحلية للدردشة مع المستندات التي تعمل على Mac أو Windows أو أندرويد؟
+- تقارن هذه الصفحة ثلاثة تطبيقات لسطح المكتب. لجهاز بعينه توجد لكل منصة قائمة مستقلة، تشمل تطبيقات للهاتف: [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)، و[أفضل تطبيقات الدردشة المحلية مع المستندات على Windows](/ar/power-local-llm/
+- [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac): قائمة مستقلة للاستفسار عن ملفاتك على جهاز Mac.
+- [أفضل تطبيقات الدردشة المحلية مع المستندات على Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows): قائمة مستقلة للاستفسار عن ملفاتك على الحاسوب.
+- [أفضل تطبيقات الدردشة المحلية مع المستندات على أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android): قائمة مستقلة للاستفسار عن ملفاتك على الهاتف.
+- [مقارنة أدوات المعرفة والاسترجاع المحلية](/ar/power-local-llm/local-llm-knowledge-retrieval-compared): الدليل الذي يقارن تطبيقات الدردشة مع المستندات وأطر RAG وخلفيات البحث.
+- [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools): قائمة بأدوات RAG المحلية، من تطبيقات الدردشة إلى الأطر وخلفيات البحث.
+- [صفحة خصوصية Jan](https://docs.jan.ai/desktop/privacy)
+- أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بدون إعداد)
+- أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج
+- 내장 RAG 로컬 AI 앱 추천 3선: 설정 없이 파일과 대화하기
+- 내장 RAG 앱 추천 3선: 벡터 DB 없이 PDF 채팅
+- 내장 RAG 로컬 AI 앱 3선: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python 없이 PDF와 대화합니다.
+- 최신 릴리스: AnythingLLM 1.21.0(2026년 12월 11일), LM Studio 0.4.32(2026년 12월 19일), Jan 0.8.8(2026년 10월 28일).
+- **기기별 추가 목록:** 플랫폼마다 별도 목록이 있습니다. [Mac용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Windows용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-a
+- **사용 데이터:** Jan의 [개인정보 페이지](https://docs.jan.ai/desktop/privacy)에 따르면 동의하기 전에는 아무것도 수집하지 않습니다.
+- Mac, Windows, 안드로이드에서 쓸 수 있는 로컬 문서 채팅 앱은 무엇입니까?
+- 이 페이지는 데스크톱 앱 3개를 비교합니다. 특정 기기에 맞춰 고르려면 플랫폼마다 별도 목록이 있으며, 휴대폰용 앱도 포함됩니다: [Mac용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Windows용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드용 로컬 문서 채팅 앱 추천 8선](/ko/power-loc
+- [Mac용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac): Mac에서 내 파일에 질문하는 별도 목록.
+- [Windows용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows): PC에서 내 파일에 질문하는 별도 목록.
+- [안드로이드용 로컬 문서 채팅 앱 추천 8선](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android): 폰에서 내 파일에 질문하는 별도 목록.
+- [로컬 지식·검색 도구 비교](/ko/power-local-llm/local-llm-knowledge-retrieval-compared): 문서 채팅 앱, RAG 프레임워크, 검색 백엔드를 비교하는 가이드.
+- [로컬 RAG 도구 추천 10선](/ko/local-llms/best-local-rag-tools): 채팅 앱부터 프레임워크, 검색 백엔드까지 다루는 로컬 RAG 도구 목록.
+- [Jan 개인정보 페이지](https://docs.jan.ai/desktop/privacy)
+- 내장 RAG 로컬 AI 앱 추천 3선: 설정 없이 파일과 대화하기
