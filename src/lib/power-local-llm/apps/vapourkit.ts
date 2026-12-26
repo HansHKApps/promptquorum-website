@@ -49,6 +49,6 @@ export const app: ToolRecord = {
   verdict: 'Best for people with a Windows PC and a recent GPU who upscale personal videos and accept non-commercial model licenses; limited by Linux builds that are nightly only, a Ko-fi download page, no privacy or terms page and speed and quality claims PromptQuorum could not check.',
   compare: { upscaling: true, batch: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-11-08', // release v2.1.0 (a fix commit followed on 2026-12-10)
-  lastUpstreamUpdateSource: 'https://github.com/Kim2091/vapourkit/releases/tag/v2.1.0',
+  lastUpstreamUpdate: '2026-12-10', // newest commit on main 2026-12-10 (latest release v2.1.0 2026-11-08), read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/Kim2091/vapourkit/commits/main',
 }

@@ -41,9 +41,9 @@ export const copy: ListCopy = {
       '**MIT, 관대한 라이선스:** 자막, 번역, 더빙 전체 흐름은 {app:smartsub}, 자막 파일 수정과 변환은 {app:subtitle-edit}, 자막 파일로 하는 더빙은 {app:pandrator}. {app:autosubs}와 {app:buzz-captions}에도 MIT 라이선스 파일이 있으며, AutoSubs는 DaVinci Resolve와 Premiere Pro 안에서 동작하고 Buzz는 받아쓴 글을 자막 파일로 내보냅니다.',
       '**Apache-2.0, 관대한 라이선스:** {app:videolingo}. README에 따르면 실행 전에 LLM API를 설정해야 합니다. {app:opencreator}는 데스크톱 스튜디오 앱으로, 사이트는 Apache-2.0과 무료 앱이라는 점, 공식 모델 서비스에는 유료 크레딧이 쓰인다는 점을 밝힙니다.',
       '**GPL-3.0, 카피레프트:** 영상 전체를 번역하고 더빙하려면 {app:pyvideotrans}, 영상에 입히는 무료 자막은 {app:captionshaper}. {app:mediachef}는 사이트가 GPL-3.0이라고 밝히며 whisper.cpp로 받아쓴 글과 자막 파일을 만듭니다.',
-      '**AGPL-3.0:** 브라우저 탭이나 데스크톱 앱의 {app:opensubs}. {app:audiosmith}에도 AGPL-3.0 라이선스 파일이 있으며, Mac 전용 음성 스튜디오로 복제한 목소리로 더빙하고 README에 따르면 복제에는 녹음된 동의 선언이 필요합니다.',
-      '**MPL-2.0, 약한 카피레프트:** {app:tero-subtitler}. README가 받아쓰기에 whisper.cpp나 Faster-Whisper를, 번역과 음성에 온라인 서비스를 나열하는 자막 편집기입니다.',
-      '**여기서 오픈소스로 세지 않는 앱:** {app:sablate}(기록에 독점 라이선스로 되어 있음), {app:transub}(MIT 핵심과 독점 Pro 버전), {app:mimvox}(PolyForm Noncommercial), {app:rescript}(소스 공개형). 무료나 프리미엄으로 써 볼 수 있으며 [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)와 [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) 목록에 있습니다.',
+      '**AGPL-3.0:** 브라우저 탭이나 데스크톱 앱의 {app:opensubs}. {app:audiosmith}에도 AGPL-3.0 라이선스 파일이 있으며, Mac 전용 음성 스튜디오로 복제한 목소리로 더빙하고 README에 따르면 녹음된 동의 선언이 복제한 목소리를 내 것으로 표시합니다.',
+      '**MPL-2.0, 약한 카피레프트:** {app:tero-subtitler}. README가 받아쓰기에 whisper.cpp나 Faster-Whisper를, 자동 번역에 Google Translate를, 음성에 ElevenLabs를 나열하는 자막 편집기입니다. 핸드북은 번역 엔진으로 OpenAI와 로컬 Ollama 또는 OpenAI 호환 서버도 나열합니다.',
+      '**여기서 오픈소스로 세지 않는 앱:** {app:sablate}(기록에 독점 라이선스로 되어 있음), {app:transub}(MIT 핵심과 독점 Pro 버전), {app:mimvox}(PolyForm Noncommercial), {app:rescript}(소스 공개형), {app:voicestudio}(프리미엄: 무료 AGPL-3.0 앱과 별도의 비공개 소스 Pro 버전). {app:sablate}, {app:mimvox}, {app:voicestudio}는 [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)와 [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) 목록에 있고, {app:transub}(Windows 전용)는 Windows 목록에 있습니다. {app:rescript}는 두 표 어디에도 없습니다.',
       '**다른 컴퓨터나 다른 작업:** [모든 기기용 자막·더빙 목록](/power-local-llm/best-local-subtitle-dubbing-apps), [오프라인 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps), [오픈소스 번역 목록](/power-local-llm/best-offline-translation-apps-open-source).',
     ],
   },
@@ -53,14 +53,14 @@ export const copy: ListCopy = {
       role: '자막, 번역, 더빙을 한 번에 하는 MIT 라이선스 앱',
       bestFor: '모든 단계를 MIT 앱 하나로',
       why: '**SmartSub는 영상의 자막을 만들고 번역하고 더빙하고 입히는 데스크톱 앱이며, 저장소의 라이선스 파일은 MIT License입니다.** [README](https://github.com/buxuku/SmartSub)는 NVIDIA 그래픽카드용 CUDA 패키지와 AMD·Intel 그래픽카드용 Vulkan 패키지(Windows x64, 앱이 내려받음), macOS용 Homebrew cask(Apple 실리콘은 Core ML과 Metal, Intel은 CPU만), 받아쓰기용 로컬 엔진으로 whisper.cpp와 faster-whisper를, 로컬 음성으로 Kokoro 등을 나열하고, 목소리 복제를 쓰는 음성 합성 더빙을 설명합니다. [라이선스 파일](https://github.com/buxuku/SmartSub/blob/main/LICENSE)은 앱의 코드에 적용됩니다.',
-      skip: '설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원한다면 제외하십시오. README는 클라우드 받아쓰기 서비스와 유료 번역·음성 서비스도 옵션으로 나열하며, 오디오는 사용자가 설정한 엔드포인트로 전송된다고 설명합니다.',
+      skip: '설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원한다면 제외하십시오. README는 클라우드 받아쓰기 서비스와 유료 번역·음성 서비스도 옵션으로 나열하며, 오디오는 사용자가 설정한 엔드포인트로 전송된다고 설명합니다. README는 로컬 음성(Kokoro, VITS, ZipVoice)을 중국어와 영어에 대해서만 나열하므로, 다른 언어로 더빙하려면 온라인 음성 서비스가 필요합니다.',
     },
     {
       slug: 'subtitle-edit',
       role: '자막 파일 수정과 변환을 위한 MIT 라이선스 편집기',
       bestFor: '자막 파일 수정과 변환',
       why: '**Subtitle Edit는 자막 파일을 고치고 타이밍을 맞추고 변환하는 무료 자막 편집기이며, 저장소의 라이선스 파일은 MIT License입니다.** [README](https://github.com/SubtitleEdit/subtitleedit)에는 Windows 10 22H2 이상(전체 업데이트 적용)과, Apple 실리콘은 macOS 13 이상, Intel은 macOS 12 이상이 필요한 Mac 앱이 나와 있으며, 단독 DMG는 버전 5.2.0부터 Apple의 서명과 공증을 받았다고 합니다. [음성 인식 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)는 내 컴퓨터에서 돌아가는 Whisper 계열 엔진(Whisper CPP, Purfview의 Faster Whisper XXL 등)과 처음 쓸 때 내려받는 모델을 온라인 서비스와 함께 나열합니다. [라이선스 파일](https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE)은 MIT 본문입니다.',
-      skip: '더빙된 영상이나 한 번에 끝나는 작업 흐름이 필요하면 제외하십시오. 이 앱은 자막 파일을 중심으로 만들어졌고, 문서에는 로컬 엔진과 함께 온라인 서비스도 나와 있으니 선택하는 엔진을 확인하십시오.',
+      skip: '더빙된 영상이나 한 번에 끝나는 작업 흐름이 필요하면 제외하십시오. 이 앱은 자막 파일을 중심으로 만들어졌고, [텍스트 음성 변환 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)는 더빙을 완성된 자막 위에서 하는 별도의 “Text to speech” 단계로 설명하며, 음성 인식 문서에도 로컬 엔진과 함께 온라인 서비스가 나와 있으니 선택하는 엔진을 확인하십시오.',
     },
     {
       slug: 'pandrator',
@@ -81,7 +81,7 @@ export const copy: ListCopy = {
       role: '영상 전체를 번역하고 더빙하는 GPL-3.0 파이프라인',
       bestFor: '영상 전체를 번역하고 더빙',
       why: '**pyVideoTrans는 한 흐름으로 영상을 다른 언어로 옮기며, 음성 인식, 자막 번역, 음성 합성, 영상 합성을 이어서 처리하고, 저장소의 라이선스 파일은 GNU General Public License 버전 3입니다.** [README](https://github.com/jianchang512/pyvideotrans)는 Python 설정이 필요 없는 Windows 10과 11용 사전 패키징된 .exe를 제공하고, Mac용으로는 소스 설치를 설명합니다. 화자 구분, 여러 역할 더빙, 목소리 복제, 단계마다 멈춰 직접 검수하는 기능을 설명하고, Faster-Whisper, Ollama, GPT-SoVITS 같은 로컬 엔진을 나열합니다. [라이선스 파일](https://github.com/jianchang512/pyvideotrans/blob/main/LICENSE)은 GPL-3.0 본문입니다.',
-      skip: '설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원하거나, AMD나 Intel 그래픽카드로 가속하려 한다면 제외하십시오. README는 로컬 엔진과 함께 온라인 엔진도 나열하고, CUDA 12.8과 cuDNN 9.11은 NVIDIA 그래픽카드용으로만 설명합니다. 라이선스는 프로젝트 코드에만 해당하며, 연결되는 모델이나 온라인 서비스에는 해당하지 않습니다.',
+      skip: '설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원하거나, Intel 그래픽카드로 가속하려 한다면 제외하십시오. README는 로컬 엔진과 함께 온라인 엔진도 나열하고, NVIDIA 그래픽카드용으로 CUDA 12.8과 cuDNN 9.11을 설명하며, AMD 그래픽카드용으로는 [Whisper.NET(Vulkan) 수동 가이드](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md)를 링크합니다. 이 가이드는 제작자에 따르면 Windows 11 한 환경에서만 시험되었고 Intel 그래픽은 언급하지 않습니다. 라이선스는 프로젝트 코드에만 해당하며, 연결되는 모델이나 온라인 서비스에는 해당하지 않습니다.',
     },
     {
       slug: 'captionshaper',
@@ -95,14 +95,14 @@ export const copy: ListCopy = {
       role: '브라우저 탭이나 데스크톱 앱에서 쓰는 AGPL-3.0 자막 앱',
       bestFor: '설치 없이, 입히기도 무료',
       why: '**OpenSubs는 브라우저 탭이나 데스크톱 앱에서 자막을 만들며, 사이트는 AGPL-3.0-or-later 라이선스를 밝힙니다.** [개발사 사이트](https://opensubs.app)에 따르면 Whisper는 Chrome, Edge, Safari, Firefox의 탭 안에서 실행되고, Windows(Microsoft Store와 GitHub, GitHub 빌드는 서명되지 않음)와 macOS용 데스크톱 앱이 있으며 설치 파일에 ffmpeg가 포함됩니다. SRT·VTT·ASS·TXT 내보내기와 자막을 입힌 MP4(입히려면 무료 로그인 필요)도 나와 있습니다. 저장소의 [라이선스 파일](https://github.com/open-subs/opensubs/blob/main/LICENSE)은 GNU Affero General Public License 버전 3입니다.',
-      skip: '더빙 트랙이나 모든 브라우저에서 쓸 수 있는 무료 번역이 필요하면 제외하십시오. 사이트에 따르면 Chrome 내장 번역은 데스크톱 Chrome 138 이상이 필요하고 클라우드 옵션은 유료입니다.',
+      skip: '더빙 트랙, 모든 브라우저에서 쓸 수 있는 무료 번역, 또는 모든 부분의 소스가 필요하면 제외하십시오. 사이트에 따르면 Chrome 내장 번역은 데스크톱 Chrome 138 이상이 필요하고 클라우드 옵션은 유료이며, [README](https://github.com/open-subs/opensubs)는 함께 들어 있는 계정과 크레딧 패키지가 컴파일된 형태로 제공되고 소스는 공개되지 않으며 자체 MIT OR Apache-2.0 라이선스를 따르고, 저장소의 나머지는 AGPL-3.0-or-later라고 밝힙니다.',
     },
     {
       slug: 'tero-subtitler',
       role: 'Whisper 엔진을 옵션으로 쓰는 MPL-2.0 자막 편집기',
       bestFor: '옵션 Whisper 엔진으로 편집',
       why: '**Tero Subtitler는 Windows, macOS, Linux용 무료 자막 편집기이며, 저장소의 라이선스 파일은 Mozilla Public License 2.0입니다.** [README](https://github.com/URUWorks/TeroSubtitler)는 Windows 설치 파일 또는 휴대용 버전과 macOS·Linux 빌드, 45가지 이상의 자막 형식 지원, 오디오를 자막으로 자동 받아쓰기하는 whisper.cpp 또는 Faster-Whisper, 자동 번역용 Google Translate, 음성 합성과 영상 더빙용 ElevenLabs를 나열합니다. [라이선스 파일](https://github.com/URUWorks/TeroSubtitler/blob/master/LICENSE)은 MPL-2.0 본문입니다.',
-      skip: '모든 단계가 내 컴퓨터 안에 머물기를 원한다면 제외하십시오. Google Translate와 ElevenLabs는 온라인 서비스이므로 각 단계에서 선택하는 엔진을 확인하십시오.',
+      skip: '모든 단계가 내 컴퓨터 안에 머물기를 원한다면 제외하십시오. Google Translate와 ElevenLabs는 온라인 서비스이고, 핸드북은 더빙에 내 ElevenLabs API 키가 필요하며 내 ElevenLabs 사용량 한도에서 차감된다고 설명하고, Whisper 엔진은 설정 마법사가 내려받기를 제안하는 선택형 보조 프로그램이므로 각 단계에서 선택하는 엔진을 확인하십시오. 나열된 번호가 붙은 최신 릴리스는 2026년 9월의 1.0.2.3이며 사전 릴리스로 표시되어 있고, 더 새로운 빌드는 nightly로만 제공됩니다.',
     },
   ],
   table: {
@@ -122,7 +122,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: '디렉터리의 오픈소스 자막·더빙 앱 전체 {N}개',
-    text: '이 표에는 PromptQuorum 리뷰가 있고 자막·더빙으로 분류되며 무료로 기록되고 기록에 표준 오픈소스 라이선스가 적힌 앱을 모두 담았고, 여기에 OpenCreator(Apache-2.0, 공식 모델 서비스는 유료 크레딧)와 음성 텍스트 변환으로 분류되어 있지만 자막 파일을 내보내는 Buzz(MIT)를 더했습니다. 실시간 자막이나 숏폼 영상 생성기처럼 주된 용도가 다른 앱은 뺐습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워져 새 앱이 수동 편집 없이 나타납니다.',
+    text: '이 표에는 PromptQuorum 리뷰가 있고 자막·더빙으로 분류되며 무료로 기록되고 기록에 표준 오픈소스 라이선스가 적힌 앱을 모두 담았고, 여기에 OpenCreator(Apache-2.0, 번역과 더빙 단계에 내가 연결하는 온라인 모델 서비스나 자체 유료 크레딧을 쓰고, README에 따르면 프로젝트와 미디어 출력물은 기본적으로 로컬에 남음)와 음성 텍스트 변환으로 분류되어 있지만 자막 파일을 내보내는 Buzz(MIT)를 더했습니다. 표의 Docker 서버인 Lingarr는 README에서 자막 파일을 자동으로 번역하는 애플리케이션으로 설명되며, 음성에서 자막을 만들거나 영상을 더빙하는 기능은 README에 나오지 않습니다. 실시간 자막이나 숏폼 영상 생성기처럼 주된 용도가 다른 앱은 뺐습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워져 새 앱이 수동 편집 없이 나타납니다.',
   },
   method: {
     title: '선정 방법',
@@ -140,7 +140,7 @@ export const copy: ListCopy = {
       '**로컬 앱이 모든 단계를 로컬에서 처리한다고 가정하기.** [VideoLingo README](https://github.com/Huanshere/VideoLingo)는 LLM의 API 주소, 키, 모델을 설정해야 한다고 밝히고, pyVideoTrans는 로컬 엔진과 함께 온라인 엔진도 나열하며, SmartSub는 클라우드 서비스를 옵션으로 나열합니다. “실행 방식” 열과 각 단계의 엔진 설정을 확인하십시오.',
       '**영상에 입힌 자막과 별도 자막 파일을 혼동하기.** 화면에 입힌 자막은 끌 수도 나중에 고칠 수도 없지만, 별도의 SRT나 VTT 파일은 {app:subtitle-edit}에서 편집할 수 있습니다. {app:opensubs}와 {app:captionshaper}는 두 방식을 모두 설명합니다.',
       '**기계가 만든 결과를 확인하지 않고 공개하기.** 음성 인식과 번역은 모두 틀릴 수 있으므로 공개하기 전에 {app:subtitle-edit} 같은 도구에서 오디오와 대조하며 자막을 읽어 보십시오.',
-      '**사용할 권리가 없는 목소리로 더빙하기.** {app:pyvideotrans}, {app:smartsub}, {app:pandrator}, {app:audiosmith}는 목소리 복제를 설명하며, AudioSmith README는 복제에 녹음된 동의 선언이 필요하다고 밝힙니다. 무엇을 공개할 수 있는지는 저작권과 각국 법률에도 달려 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.',
+      '**사용할 권리가 없는 목소리로 더빙하기.** {app:pyvideotrans}, {app:smartsub}, {app:pandrator}, {app:audiosmith}는 목소리 복제를 설명하며, AudioSmith README는 녹음된 동의 선언이 복제한 목소리를 내 것으로 표시한다고 밝힙니다. 무엇을 공개할 수 있는지는 저작권과 각국 법률에도 달려 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.',
     ],
   },
   faq: {
@@ -148,7 +148,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '오픈소스인 자막·더빙 앱은 무엇입니까?', a: '각 저장소에 따르면 SmartSub, Subtitle Edit, Pandrator는 MIT License, VideoLingo는 Apache-2.0, pyVideoTrans와 Captionshaper는 GPL-3.0, OpenSubs는 AGPL-3.0(사이트는 “or later”라고 밝힘), Tero Subtitler는 MPL-2.0을 씁니다. 각 앱을 고른 이유는 위 추천에 적었습니다.' },
       { q: '이 앱들에서 MIT, GPL, AGPL은 무엇이 다릅니까?', a: '일반적으로 MIT와 Apache-2.0은 재사용 조건이 적은 관대한 라이선스입니다. GPL-3.0과 AGPL-3.0은 수정한 버전을 공유할 때 조건이 붙는 카피레프트 라이선스이며, AGPL은 네트워크로 제공되는 수정 버전에도 적용됩니다. MPL-2.0은 파일 단위로 조건을 적용합니다. 앱을 바탕으로 개발하기 전에 라이선스 본문을 읽으십시오. 이는 일반 정보이며 법률 자문이 아닙니다.' },
-      { q: '오픈소스 앱으로 영상을 다른 언어로 더빙할 수 있습니까?', a: '여러 앱이 이를 설명합니다. pyVideoTrans README는 음성 인식, 자막 번역, 음성 합성, 영상 합성과 함께 여러 역할 더빙과 목소리 복제를 나열하고, SmartSub README는 목소리 복제를 쓰는 음성 합성 더빙을 나열하며, Pandrator README는 선택 가능한 오디오·자막 트랙이 있는 더빙 영상을 내보낸다고 하고, VideoLingo README는 여러 음성 합성 옵션을 쓰는 더빙을 나열합니다. 더빙 목소리가 어떻게 들리는지는 PromptQuorum이 시험하지 않았습니다.' },
+      { q: '오픈소스 앱으로 영상을 다른 언어로 더빙할 수 있습니까?', a: '여러 앱이 이를 설명합니다. pyVideoTrans README는 음성 인식, 자막 번역, 음성 합성, 영상 합성과 함께 여러 역할 더빙과 목소리 복제를 나열하고, SmartSub README는 목소리 복제를 쓰는 음성 합성 더빙(로컬 음성은 중국어와 영어만)을 나열하며, Pandrator README는 선택 가능한 오디오·자막 트랙이 있는 더빙 영상을 내보낸다고 하고, VideoLingo README는 여러 음성 합성 옵션을 쓰는 더빙을 나열합니다. 더빙 목소리가 어떻게 들리는지는 PromptQuorum이 시험하지 않았습니다.' },
       { q: '오픈소스라면 앱 전체가 오프라인으로 동작합니까?', a: '아닙니다. 라이선스는 코드를 어떻게 쓸 수 있는지를 정할 뿐, 각 단계가 어디서 실행되는지는 정하지 않습니다. VideoLingo README는 LLM API를 설정해야 한다고 밝히고, pyVideoTrans와 SmartSub는 로컬 엔진과 함께 온라인 엔진도 나열하며, Tero Subtitler README는 Google Translate와 ElevenLabs를 밝힙니다. “실행 방식” 열에는 각 앱의 로컬 또는 하이브리드가 표시됩니다.' },
       { q: '추천 8개는 모두 무료입니까?', a: '8개 모두 디렉터리에서 무료로 기록되어 있습니다. 무료는 기록상의 가격을 뜻하며 각 모델의 조건을 뜻하지 않습니다. Pandrator README는 일부 모델이 비상업적 용도로만 허용된다고 밝히며, 연결하는 온라인 엔진은 별도 요금이 있을 수 있습니다.' },
       { q: '일부 앱을 열 때 시스템이 경고하는 이유는 무엇입니까?', a: '서명되지 않은 빌드가 있기 때문입니다. [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 앱이 아직 서명되지 않았다고 밝히고, [Pandrator README](https://github.com/lukaszliniewicz/Pandrator)는 Windows 실행 파일이 서명되지 않았다고 밝히며, [OpenSubs 사이트](https://opensubs.app)는 GitHub 빌드가 서명되지 않았다고 밝힙니다. 반면 Subtitle Edit README는 Mac 앱이 버전 5.2.0부터 Apple의 서명과 공증을 받았다고 밝힙니다. 개발사 페이지에서만 내려받고 안내를 읽은 뒤 확인하십시오.' },

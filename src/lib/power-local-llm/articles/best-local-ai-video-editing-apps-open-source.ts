@@ -490,7 +490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `It depends on your system, the job and the licence family you accept. Shotcut and Kdenlive (GPL-3.0) are the editors with speech-to-text subtitles on Windows, Mac and Linux, AutoClip, Cutawan and FunClip (MIT) cut clips, OpenScreen (MIT) records screens, Concat (AGPL-3.0-or-later) is a beta editor with on-device captions, and Vapourkit (GPL-3.0) upscales on your own GPU.`,
         bullets: [
           `Copyleft GPL-3.0: Shotcut, Kdenlive and Vapourkit. Permissive MIT: AutoClip, OpenScreen, FunClip and Cutawan. Copyleft AGPL-3.0-or-later: Concat.`,
-          `Windows, Mac and Linux: Shotcut, Kdenlive and Concat. Windows and Linux: Vapourkit.`,
+          `Windows, Mac and Linux: Shotcut, Kdenlive and Concat. Windows, with Linux as nightly test builds: Vapourkit.`,
           `Long recordings into captioned clips: AutoClip and Cutawan, or FunClip to cut by transcript text.`,
           `Screen demos with on-device captions: OpenScreen.`,
           `Other devices: the [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) and [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) video editing lists.`,
@@ -507,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: MIT Self-Hosted Tool That Clips Video by Transcript`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: MIT Desktop App for Captioned Vertical Clips`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: AGPL-3.0-or-later Beta Editor With On-Device Captions`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: GPL-3.0 GPU Upscaler for Windows and Linux`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: GPL-3.0 GPU Upscaler for Windows (Linux Test Builds)`, anchor: 'pick-vapourkit' },
       { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
       { label: `Choose by Job, Licence Family, System and Where the AI Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Open-Source Video Editing Apps in the Directory`, anchor: 'all-apps' },
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `“Open source” means the maker publishes the code under a standard licence. MIT is permissive, while GPL-3.0 and AGPL-3.0 are copyleft and ask for the complete source of a modified version under the same licence. A licence says nothing about whether the code was audited or where the work runs, and the models an app downloads carry their own licences.` },
         ],
         items: [
-          `GPL-3.0 editors on Windows, Mac and Linux: ${reviewLink('shotcut', 'en')} and ${reviewLink('kdenlive', 'en')}. GPL-3.0 upscaler on Windows and Linux: ${reviewLink('vapourkit', 'en')}.`,
+          `GPL-3.0 editors on Windows, Mac and Linux: ${reviewLink('shotcut', 'en')} and ${reviewLink('kdenlive', 'en')}. GPL-3.0 upscaler on Windows, with Linux nightly test builds: ${reviewLink('vapourkit', 'en')}.`,
           `MIT clip and screen tools: ${reviewLink('autoclip', 'en')}, ${reviewLink('cutawan', 'en')}, ${reviewLink('funclip', 'en')} and ${reviewLink('openscreen', 'en')}.`,
           `AGPL-3.0-or-later beta editor with on-device captions: ${reviewLink('concat', 'en')}.`,
           `Check where the AI runs: AutoClip, Cutawan and FunClip describe optional cloud steps for finding clips.`,
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Long recordings cut into captioned clips under MIT:** ${reviewLink('autoclip', 'en')} with local models, ${reviewLink('cutawan', 'en')} with local captions, or ${reviewLink('funclip', 'en')} to cut by transcript text in a local web page.`,
           `**Screen recordings and demos with on-device captions:** ${reviewLink('openscreen', 'en')} (MIT).`,
           `**A beta editor with on-device captions, voices and an MCP server:** ${reviewLink('concat', 'en')} (AGPL-3.0-or-later).`,
-          `**Upscaling video on your own GPU:** ${reviewLink('vapourkit', 'en')} (GPL-3.0, Windows and Linux), or ${reviewLink('frameshift', 'en')}, a GPL v3 Windows app whose optional BRIA background-removal weights are non-commercial.`,
+          `**Upscaling video on your own GPU:** ${reviewLink('vapourkit', 'en')} (GPL-3.0, Windows, with Linux nightly test builds), or ${reviewLink('frameshift', 'en')}, a GPL v3 Windows app whose optional BRIA background-removal weights are non-commercial.`,
           `**An editor that an agent operates, with an open-source edition:** ${reviewLink('openchatcut', 'en')} (AGPL-3.0-or-later), whose README lists local models under its separate Pro edition.`,
           `**Another device or condition:** the [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) and [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) video editing lists.`,
         ],
@@ -563,25 +563,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive is a timeline editor whose [repository](https://github.com/KDE/kdenlive) names the GPL-3.0 licence, and its [download page](https://kdenlive.org/download/) lists Windows, Linux and macOS versions for Apple silicon and Intel.** [The maker’s site](https://kdenlive.org) lists automatic transcription for subtitles, and the [speech recognition documentation](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) names the VOSK and Whisper engines and says the models are downloaded before use.`,
           `${factsLine('kdenlive', 'en', LABELS.en)}`,
-          `Skip it if you want captions without setup: the documentation asks you to install Python on Windows, Kdenlive offers about 2 GB of dependencies when you switch to Whisper, and GPU recognition needs a CUDA-capable NVIDIA GPU. The download page gives macOS 14.4 as the minimum for the current Mac build.`,
+          `Skip it if you want captions without setup: the documentation asks you to install Python on Windows, Kdenlive offers about 2 GB of dependencies when you switch to Whisper, and GPU recognition needs a GPU supporting CUDA. The download page gives macOS 14.4 as the minimum for the current Mac build.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: MIT App That Cuts Long Videos Into Captioned Clips`,
         content: [
-          `**AutoClip is a free app that turns a long video into short captioned clips, and its [repository](https://github.com/zhouxiaoka/autoclip) states the MIT licence in its README, badge and sidebar.** The README lists desktop apps for Windows 10 or 11 and Apple silicon Macs and a Docker route for Linux and Intel Macs, and says you can run it offline with Ollama or LM Studio plus Whisper or SenseVoice while cutting and rendering run on your computer.`,
+          `**AutoClip is a free app that turns a long video into short captioned clips, and its [repository](https://github.com/zhouxiaoka/autoclip) states the MIT licence in its README, badge and sidebar.** The README lists desktop apps for Windows 10 or 11 and Apple silicon Macs and a Docker route for Linux and Intel Macs, and says you can run it offline with Ollama or LM Studio plus Whisper or SenseVoice while cutting and rendering run on your computer. The [v1.8.3 release notes](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3) say videos without subtitles download a local transcription component of about 220 MB on first use.`,
           `${factsLine('autoclip', 'en', LABELS.en)}`,
-          `Skip it if you want a timeline editor or a signed Windows installer: the README says the Windows x64 build is unsigned. It also says cloud analysis sends transcript text and cloud speech recognition uploads audio, so keep local models selected for private footage.`,
+          `Skip it if you want a timeline editor or a signed Windows installer: the README says the Windows x64 build is unsigned. It also says cloud analysis sends transcript text and cloud speech recognition uploads audio, and its [privacy page](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), which the maker marks as a draft, adds that cloud vision models receive sampled frames and that anonymous usage analytics are enabled and crash reports are on by default, both switchable off in Settings, so keep local models selected for private footage.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: MIT Screen Recorder With On-Device Captions`,
         content: [
-          `**OpenScreen is a screen recorder and demo editor whose [README](https://github.com/getopenscreen/openscreen) says it is licensed under the MIT License and continues an archived original project under the same licence.** The README lists Windows, macOS 13 or later and Linux packages, and says captions are transcribed on the device with no upload and work offline.`,
+          `**OpenScreen is a screen recorder and demo editor whose [README](https://github.com/getopenscreen/openscreen) says it is licensed under the MIT License and continues an archived original project under the same licence.** The README lists Windows, macOS 13 or later and Linux packages, and says captions are transcribed on the device with no upload and work offline; the [maker’s docs](https://getopenscreen.com/docs/captions/) add that the Whisper model, about 264 MB, is downloaded once on the first run.`,
           `${factsLine('openscreen', 'en', LABELS.en)}`,
-          `Skip it if you mainly edit camera footage, because the maker describes a screen recorder and demo editor. The README says the Windows .exe is not code-signed, so SmartScreen warns, and that the AI editing assistant needs your own provider key and is off by default.`,
+          `Skip it if you mainly edit camera footage, because the maker describes a screen recorder and demo editor. The README says the standalone Windows .exe is not code-signed, so SmartScreen warns, and recommends the Microsoft Store build instead; it also says the AI editing assistant needs your own provider key and is off by default.`,
         ],
       },
       pick_funclip: {
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip is a tool that cuts video by selected transcript text or speaker, and its [README](https://github.com/modelscope/FunClip) says the source code is licensed under the MIT License while model weights follow the terms on their own model pages.** You run it as a Python project with a Gradio web page on your own computer, FunASR speech recognition runs on your machine, and clips can be exported with or without burned-in subtitles.`,
           `${factsLine('funclip', 'en', LABELS.en)}`,
-          `Skip it if you want a desktop installer or a timeline: it starts from the command line, and the README gives troubleshooting guides for Windows and Linux but no macOS steps. The first model download needs network access, and the optional LLM clipping sends the prompt and subtitle text to the service you select, while manual clipping works without a key.`,
+          `Skip it if you want a desktop installer or a timeline: it starts from the command line, and its [install guide](https://github.com/modelscope/FunClip/blob/main/docs/installation.md) is tested on Linux (CPU) and says Windows and macOS hardware and driver combinations need separate validation. The first model download needs network access, and the optional LLM clipping sends the prompt and subtitle text to the service you select, while manual clipping works without a key.`,
         ],
       },
       pick_cutawan: {
@@ -599,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan is a free desktop app that cuts long videos into captioned vertical clips, and its [repository](https://github.com/JeremySNR/cutawan) states the MIT licence in its About line, README and FAQ.** The README lists a Windows installer, a macOS build for Apple silicon and a Linux AppImage, and says editing, caption styling and export run on your computer, with transcription done locally when you use faster-whisper.`,
           `${factsLine('cutawan', 'en', LABELS.en)}`,
-          `Skip it if you want AI clip finding to stay on your computer: the README says it needs a ChatGPT sign-in through Codex or an API connection, which sends transcript text and sampled frames to the provider you choose, while the Local captions only mode needs no AI connection. The macOS build is not signed or notarized, and there is no Intel installer.`,
+          `Skip it if you want AI clip finding to stay on your computer by default: the README says it needs a ChatGPT sign-in through Codex or an API connection, which sends transcript text and sampled frames to the provider you choose (the FAQ says you can instead set the API base URL to a local OpenAI-compatible server such as LM Studio or Ollama), while the Local captions only mode needs no AI connection. The [install notes](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md) say the Windows and macOS builds are not code-signed, and there is no Intel Mac installer.`,
         ],
       },
       pick_concat: {
@@ -613,11 +613,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: GPL-3.0 GPU Upscaler for Windows and Linux`,
+        title: `${toolOf('vapourkit').name}: GPL-3.0 GPU Upscaler for Windows (Linux Test Builds)`,
         content: [
-          `**Vapourkit is an application for upscaling and enhancing video with VapourSynth and AI models, and its [repository](https://github.com/Kim2091/vapourkit) names the GPL-3.0 licence for the app.** The README lists Windows 10 or 11 on x64 or a Linux AppImage, TensorRT for NVIDIA 16-series or newer, DirectML for GPUs with DirectX 12 support and MIGraphX for some AMD cards, and it recommends 8 GB or more of RAM and 6 GB or more of VRAM.`,
+          `**Vapourkit is an application for upscaling and enhancing video with VapourSynth and AI models, and its [repository](https://github.com/Kim2091/vapourkit) names the GPL-3.0 licence for the app.** The README lists Windows 10 or 11 on x64 and, as nightly testing builds only, a Linux AppImage, TensorRT for NVIDIA 16-series or newer, DirectML for GPUs with DirectX 12 support and MIGraphX for some AMD cards, and it recommends 8 GB or more of RAM and 6 GB or more of VRAM.`,
           `${factsLine('vapourkit', 'en', LABELS.en)}`,
-          `Skip it if you use a Mac, which the README does not list, or want a one-click install: the first launch downloads dependencies through a Start Setup step, and the README asks for 10 to 15 GB of free space. The README refers to its documentation for model licences, which are separate from the app’s, so read them before commercial use.`,
+          `Skip it if you use a Mac, which the README does not list, or want a one-click install: the first launch downloads dependencies through a Start Setup step, and the README asks for 10 to 15 GB of free space. The Vapourkit [documentation](https://www.vapourkit.app/models/licensing/) says the included models keep their own licences, most of them CC BY-NC-SA 4.0 and separate from the app’s GPL-3.0, so check each model before commercial use.`,
         ],
       },
       picksTable: {
@@ -633,10 +633,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Name the job first.** Editing on a timeline, cutting clips, recording a screen and upscaling are different jobs, and most picks cover one or two of them.`,
           `**Know what the licence family asks.** According to [choosealicense.com](https://choosealicense.com/licenses/mit/), the MIT licence is permissive and only asks you to preserve the copyright and licence notices, while [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) and [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) are copyleft licences that ask for the complete source of a modified version under the same licence. Read the licence text before you modify an app or offer it to other people; this is not legal advice.`,
-          `**Check the systems each app lists.** Shotcut and Kdenlive list Windows, Mac and Linux, Concat adds Android, Cutawan lists Windows, Apple silicon Macs and Linux, Vapourkit lists Windows and Linux, and FunClip is a Python project with a local web page whose README names no systems.`,
+          `**Check the systems each app lists.** Shotcut and Kdenlive list Windows, Mac and Linux, Concat adds Android, Cutawan lists Windows, Apple silicon Macs and Linux, Vapourkit lists Windows and, as nightly test builds, Linux, and FunClip is a Python project with a local web page whose install guide is tested on Linux (CPU) and says Windows and macOS need separate validation.`,
           `**Check where the AI runs.** Open source says nothing about where processing happens. AutoClip, Cutawan and FunClip describe optional cloud steps for finding clips, and the Runs column shows Local or Hybrid.`,
-          `**Look at the signing status.** The READMEs say AutoClip’s Windows x64 build, OpenScreen’s Windows .exe, Cutawan’s macOS build and Concat’s Windows builds are unsigned, so download them only from the maker’s page or GitHub Releases and read the operating system’s warning before you continue.`,
-          `**Plan the first downloads.** Shotcut’s release notes say the speech model is not bundled, Kdenlive offers about 2 GB of Whisper dependencies, FunClip needs network access for its first model download and Vapourkit downloads dependencies on first launch.`,
+          `**Look at the signing status.** The READMEs and install notes say AutoClip’s Windows x64 build, OpenScreen’s standalone Windows .exe, Cutawan’s Windows and macOS builds and Concat’s Windows builds are unsigned, so download them only from the maker’s page or GitHub Releases and read the operating system’s warning before you continue.`,
+          `**Plan the first downloads.** Shotcut’s release notes say the speech model is not bundled, Kdenlive offers about 2 GB of Whisper dependencies, FunClip needs network access for its first model download, OpenScreen downloads a Whisper model of about 264 MB on its first run, Cutawan’s local captions need Python 3.10 or later and a speech model that its setup wizard can install, and Vapourkit downloads dependencies on first launch.`,
           `**Look at the update date.** An app with no update for more than three months carries a warning on its directory tile and, for the picks, on this page.`,
         ],
       },
@@ -660,10 +660,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Common Mistakes`,
         items: [
           `**Treating “the code is visible” as “open source”.** Some licences publish the source but add conditions: BaoCut’s [README](https://github.com/jimliu/baocut) calls its licence source-available, so it is not on this list. Open the maker’s licence page before you rely on a label; the table shows the label from the directory record.`,
-          `**Reading “open source” as “audited” or “private”.** A licence says what you may do with the code, not that anyone reviewed it and not where the work runs: AutoClip’s [README](https://github.com/zhouxiaoka/autoclip) says cloud analysis sends transcript text and cloud speech recognition uploads audio, and FunClip’s [README](https://github.com/modelscope/FunClip) says LLM clipping sends the prompt and subtitle text to the service you select. This is general information, not a security guarantee.`,
-          `**Mixing up the app licence and the model licence.** An app’s licence covers the app. FunClip’s README says model weights follow the terms on their own model pages, Vapourkit’s [README](https://github.com/Kim2091/vapourkit) refers to its documentation for model licences, and FrameShift’s [README](https://github.com/Gaurox/FrameShift) gives its optional BRIA weights non-commercial terms, so check the model’s page too.`,
+          `**Reading “open source” as “audited” or “private”.** A licence says what you may do with the code, not that anyone reviewed it and not where the work runs: AutoClip’s [README](https://github.com/zhouxiaoka/autoclip) says cloud analysis sends transcript text and cloud speech recognition uploads audio, its privacy page adds that anonymous usage analytics are enabled by default, and FunClip’s [README](https://github.com/modelscope/FunClip) says LLM clipping sends the prompt and subtitle text to the service you select. This is general information, not a security guarantee.`,
+          `**Mixing up the app licence and the model licence.** An app’s licence covers the app. FunClip’s README says model weights follow the terms on their own model pages, Vapourkit’s [documentation](https://www.vapourkit.app/models/licensing/) says most included models are CC BY-NC-SA 4.0, a non-commercial licence, and FrameShift’s [README](https://github.com/Gaurox/FrameShift) gives its optional BRIA weights non-commercial terms, so check the model’s page too.`,
           `**Skipping the copyleft conditions.** GPL-3.0, used by Shotcut, Kdenlive and Vapourkit, and AGPL-3.0, which Concat uses in its AGPL-3.0-or-later form, ask for the complete source of a modified version under the same licence, according to [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). Read the licence text if you plan to change an app or offer it to others; this is not legal advice.`,
-          `**Running an unsigned installer from an unknown source.** The READMEs of AutoClip, OpenScreen, Cutawan and Concat say some of their builds are unsigned, so download only from the maker’s own page or GitHub Releases and read the system’s warning before you continue.`,
+          `**Running an unsigned installer from an unknown source.** The READMEs and install notes of AutoClip, OpenScreen, Cutawan and Concat say some of their builds are unsigned, so download only from the maker’s own page or GitHub Releases and read the system’s warning before you continue.`,
           `**Letting an AI agent edit without a backup.** Concat’s README lists a built-in MCP server and OpenScreen’s README an AI editing assistant, so keep the original footage and a copy of the project, switch such features on only when you need them and review the changes before you export.`,
           `**Ignoring the update date.** An app that has not changed for months may be unmaintained.`,
         ],
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `What is the best open-source local AI video editing app?`, a: `It depends on your system, the job and the licence family. Shotcut and Kdenlive (GPL-3.0) are the editors with speech-to-text subtitles on Windows, Mac and Linux, AutoClip, Cutawan and FunClip (MIT) cut clips, OpenScreen (MIT) records screens, Concat (AGPL-3.0-or-later) is a beta editor with on-device captions, and Vapourkit (GPL-3.0) upscales. The picks above give the reason for each.` },
           { q: `Which licences do these apps use?`, a: `According to their repositories, Shotcut, Kdenlive and Vapourkit use GPL-3.0, AutoClip, OpenScreen, FunClip and Cutawan use MIT, and Concat uses AGPL-3.0-or-later. MIT is permissive, while GPL-3.0 and AGPL-3.0 are copyleft and ask for the complete source of a modified version, per [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/). The models an app downloads carry their own licences.` },
           { q: `Is open source the same as private?`, a: `No. A licence covers the code, not where the work runs. AutoClip, Cutawan and FunClip describe optional cloud steps for finding clips, and OpenScreen’s AI editing assistant needs your own provider key, so check each pick and the Runs column.` },
-          { q: `Which of these apps run on Windows, Mac and Linux?`, a: `According to their makers, Shotcut, Kdenlive and Concat list all three, and Concat also lists Android. OpenScreen lists packages for all three, Cutawan lists Windows, Apple silicon Macs and Linux, AutoClip lists desktop apps for Windows and Apple silicon Macs plus Docker for Linux, and Vapourkit lists Windows and Linux. FunClip is a Python project with a local web page and its README names no systems.` },
+          { q: `Which of these apps run on Windows, Mac and Linux?`, a: `According to their makers, Shotcut, Kdenlive and Concat list all three, and Concat also lists Android. OpenScreen lists packages for all three, Cutawan lists Windows, Apple silicon Macs and Linux, AutoClip lists desktop apps for Windows and Apple silicon Macs plus Docker for Linux, and Vapourkit lists Windows and, as nightly test builds, Linux. FunClip is a Python project with a local web page, and its install guide is tested on Linux (CPU) and says Windows and macOS need separate validation.` },
           { q: `Which of these apps can caption video on my own computer?`, a: `According to their makers, Shotcut offers Speech to Text built on whisper.cpp, Kdenlive offers VOSK and Whisper, OpenScreen transcribes captions on the device, Concat makes captions on your machine, AutoClip uses Whisper or SenseVoice, Cutawan uses faster-whisper and FunClip uses FunASR. Several of them download a speech model first, and the picks above name the details.` },
           { q: `Are DaVinci Resolve, Premiere Pro or CapCut on this list?`, a: `No. This list covers apps whose maker publishes the code under an open-source licence. DaVinci Resolve Studio is listed as proprietary in its record and is covered in the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps), while Adobe’s editors and CapCut have no PromptQuorum review, so PromptQuorum has no facts on them and makes no comparison.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `Das hängt von System, Aufgabe und der Lizenzfamilie ab, die Sie akzeptieren. Shotcut und Kdenlive (GPL-3.0) sind die Editoren mit Untertiteln per Spracherkennung unter Windows, Mac und Linux, AutoClip, Cutawan und FunClip (MIT) schneiden Clips, OpenScreen (MIT) nimmt den Bildschirm auf, Concat (AGPL-3.0-or-later) ist ein Beta-Editor mit Untertiteln auf dem Gerät, und Vapourkit (GPL-3.0) skaliert auf Ihrer eigenen GPU hoch.`,
         bullets: [
           `Copyleft GPL-3.0: Shotcut, Kdenlive und Vapourkit. Permissives MIT: AutoClip, OpenScreen, FunClip und Cutawan. Copyleft AGPL-3.0-or-later: Concat.`,
-          `Windows, Mac und Linux: Shotcut, Kdenlive und Concat. Windows und Linux: Vapourkit.`,
+          `Windows, Mac und Linux: Shotcut, Kdenlive und Concat. Windows, mit Linux als Nightly-Testbuilds: Vapourkit.`,
           `Lange Aufnahmen in Clips mit Untertiteln: AutoClip und Cutawan, oder FunClip, um nach Transkripttext zu schneiden.`,
           `Bildschirm-Demos mit Untertiteln auf dem Gerät: OpenScreen.`,
           `Andere Geräte: die Videoschnitt-Listen für den [Mac](/de/power-local-llm/best-local-ai-video-editing-apps-for-mac) und für [Windows](/de/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
@@ -787,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: Selbst gehostetes MIT-Werkzeug, das Video nach Transkript schneidet`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: MIT-Desktop-App für Hochkant-Clips mit Untertiteln`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: Beta-Editor unter AGPL-3.0-or-later mit Untertiteln auf dem Gerät`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: GPL-3.0-GPU-Upscaler für Windows und Linux`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: GPL-3.0-GPU-Upscaler für Windows (Linux als Testbuild)`, anchor: 'pick-vapourkit' },
       { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Aufgabe, Lizenzfamilie, System und Ausführungsort der KI wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Open-Source-Videoschnitt-Apps im Verzeichnis`, anchor: 'all-apps' },
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `„Open Source“ heißt, dass der Hersteller den Code unter einer gängigen Lizenz veröffentlicht. MIT ist permissiv; GPL-3.0 und AGPL-3.0 sind Copyleft und verlangen den vollständigen Quellcode einer geänderten Version unter derselben Lizenz. Eine Lizenz sagt nichts darüber, ob der Code geprüft wurde oder wo die Arbeit läuft, und die Modelle, die eine App herunterlädt, haben eigene Lizenzen.` },
         ],
         items: [
-          `GPL-3.0-Editoren unter Windows, Mac und Linux: ${reviewLink('shotcut', 'de')} und ${reviewLink('kdenlive', 'de')}. GPL-3.0-Upscaler unter Windows und Linux: ${reviewLink('vapourkit', 'de')}.`,
+          `GPL-3.0-Editoren unter Windows, Mac und Linux: ${reviewLink('shotcut', 'de')} und ${reviewLink('kdenlive', 'de')}. GPL-3.0-Upscaler unter Windows, für Linux gibt es Nightly-Testbuilds: ${reviewLink('vapourkit', 'de')}.`,
           `MIT-Werkzeuge für Clips und Bildschirm: ${reviewLink('autoclip', 'de')}, ${reviewLink('cutawan', 'de')}, ${reviewLink('funclip', 'de')} und ${reviewLink('openscreen', 'de')}.`,
           `Beta-Editor unter AGPL-3.0-or-later mit Untertiteln auf dem Gerät: ${reviewLink('concat', 'de')}.`,
           `Prüfen Sie, wo die KI läuft: AutoClip, Cutawan und FunClip beschreiben optionale Cloud-Schritte zum Finden von Clips.`,
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Lange Aufnahmen in Clips mit Untertiteln unter MIT:** ${reviewLink('autoclip', 'de')} mit lokalen Modellen, ${reviewLink('cutawan', 'de')} mit lokalen Untertiteln oder ${reviewLink('funclip', 'de')}, um nach Transkripttext auf einer lokalen Webseite zu schneiden.`,
           `**Bildschirmaufnahmen und Demos mit Untertiteln auf dem Gerät:** ${reviewLink('openscreen', 'de')} (MIT).`,
           `**Ein Beta-Editor mit Untertiteln auf dem Gerät, Stimmen und MCP-Server:** ${reviewLink('concat', 'de')} (AGPL-3.0-or-later).`,
-          `**Video auf der eigenen GPU hochskalieren:** ${reviewLink('vapourkit', 'de')} (GPL-3.0, Windows und Linux) oder ${reviewLink('frameshift', 'de')}, eine Windows-App unter GPL v3, deren optionale BRIA-Gewichte zur Hintergrundentfernung nichtkommerziell sind.`,
+          `**Video auf der eigenen GPU hochskalieren:** ${reviewLink('vapourkit', 'de')} (GPL-3.0, Windows, für Linux Nightly-Testbuilds) oder ${reviewLink('frameshift', 'de')}, eine Windows-App unter GPL v3, deren optionale BRIA-Gewichte zur Hintergrundentfernung nichtkommerziell sind.`,
           `**Ein Editor, den ein Agent bedient, mit Open-Source-Ausgabe:** ${reviewLink('openchatcut', 'de')} (AGPL-3.0-or-later), dessen README lokale Modelle unter der separaten Pro-Ausgabe aufführt.`,
           `**Ein anderes Gerät oder eine andere Bedingung:** die Videoschnitt-Listen für den [Mac](/de/power-local-llm/best-local-ai-video-editing-apps-for-mac) und für [Windows](/de/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
         ],
@@ -843,25 +843,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive ist ein Timeline-Editor, dessen [Repository](https://github.com/KDE/kdenlive) die Lizenz GPL-3.0 nennt und dessen [Download-Seite](https://kdenlive.org/download/) Versionen für Windows, Linux und macOS auf Apple Silicon und Intel aufführt.** Die [Website des Herstellers](https://kdenlive.org) nennt die automatische Transkription für Untertitel, und die [Dokumentation zur Spracherkennung](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nennt die Engines VOSK und Whisper und sagt, die Modelle würden vor der Nutzung heruntergeladen.`,
           `${factsLine('kdenlive', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Untertitel ohne Einrichtung wollen: Die Dokumentation verlangt unter Windows die Installation von Python, Kdenlive bietet beim Wechsel zu Whisper etwa 2 GB an Abhängigkeiten an, und die GPU-Erkennung braucht eine CUDA-fähige NVIDIA-GPU. Die Download-Seite nennt macOS 14.4 als Minimum für den aktuellen Mac-Build.`,
+          `Verzichten Sie darauf, wenn Sie Untertitel ohne Einrichtung wollen: Die Dokumentation verlangt unter Windows die Installation von Python, Kdenlive bietet beim Wechsel zu Whisper etwa 2 GB an Abhängigkeiten an, und die GPU-Erkennung braucht eine GPU mit CUDA-Unterstützung. Die Download-Seite nennt macOS 14.4 als Minimum für den aktuellen Mac-Build.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: MIT-App, die lange Videos in Clips mit Untertiteln zerlegt`,
         content: [
-          `**AutoClip ist eine kostenlose App, die ein langes Video in kurze Clips mit Untertiteln zerlegt, und ihr [Repository](https://github.com/zhouxiaoka/autoclip) nennt die MIT-Lizenz in README, Badge und Seitenleiste.** Die README nennt Desktop-Apps für Windows 10 oder 11 und Macs mit Apple Silicon sowie einen Docker-Weg für Linux und Intel-Macs und sagt, sie laufe offline mit Ollama oder LM Studio plus Whisper oder SenseVoice, während Schneiden und Rendern auf Ihrem Computer geschehen.`,
+          `**AutoClip ist eine kostenlose App, die ein langes Video in kurze Clips mit Untertiteln zerlegt, und ihr [Repository](https://github.com/zhouxiaoka/autoclip) nennt die MIT-Lizenz in README, Badge und Seitenleiste.** Die README nennt Desktop-Apps für Windows 10 oder 11 und Macs mit Apple Silicon sowie einen Docker-Weg für Linux und Intel-Macs und sagt, sie laufe offline mit Ollama oder LM Studio plus Whisper oder SenseVoice, während Schneiden und Rendern auf Ihrem Computer geschehen. Laut den [Release Notes zu v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3) laden Videos ohne Untertitel bei der ersten Nutzung eine lokale Transkriptionskomponente von etwa 220 MB herunter.`,
           `${factsLine('autoclip', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Timeline-Editor oder einen signierten Windows-Installer wollen: Laut README ist der Windows-x64-Build unsigniert. Außerdem sagt sie, die Cloud-Analyse schicke Transkripttext und die Cloud-Spracherkennung lade Audio hoch; lassen Sie bei privatem Material daher lokale Modelle gewählt.`,
+          `Verzichten Sie darauf, wenn Sie einen Timeline-Editor oder einen signierten Windows-Installer wollen: Laut README ist der Windows-x64-Build unsigniert. Außerdem sagt sie, die Cloud-Analyse schicke Transkripttext und die Cloud-Spracherkennung lade Audio hoch, und die [Datenschutzseite](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), die der Hersteller als Entwurf kennzeichnet, ergänzt, dass Cloud-Bildmodelle stichprobenartig entnommene Einzelbilder erhalten und dass anonyme Nutzungsstatistik aktiviert und Absturzberichte standardmäßig eingeschaltet sind, beides in den Einstellungen abschaltbar; lassen Sie bei privatem Material daher lokale Modelle gewählt.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: MIT-Bildschirmrekorder mit Untertiteln auf dem Gerät`,
         content: [
-          `**OpenScreen ist ein Bildschirmrekorder und Demo-Editor, dessen [README](https://github.com/getopenscreen/openscreen) sagt, er stehe unter der MIT-Lizenz und führe ein archiviertes Originalprojekt unter derselben Lizenz fort.** Die README nennt Pakete für Windows, macOS 13 oder neuer und Linux und sagt, die Untertitel würden auf dem Gerät ohne Upload transkribiert und funktionierten offline.`,
+          `**OpenScreen ist ein Bildschirmrekorder und Demo-Editor, dessen [README](https://github.com/getopenscreen/openscreen) sagt, er stehe unter der MIT-Lizenz und führe ein archiviertes Originalprojekt unter derselben Lizenz fort.** Die README nennt Pakete für Windows, macOS 13 oder neuer und Linux und sagt, die Untertitel würden auf dem Gerät ohne Upload transkribiert und funktionierten offline; die [Dokumentation des Herstellers](https://getopenscreen.com/docs/captions/) ergänzt, dass das Whisper-Modell mit etwa 264 MB beim ersten Start einmal heruntergeladen wird.`,
           `${factsLine('openscreen', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie vor allem Kameramaterial schneiden, denn der Hersteller beschreibt einen Bildschirmrekorder und Demo-Editor. Laut README ist die Windows-.exe nicht code-signiert, sodass SmartScreen warnt, und der KI-Bearbeitungsassistent braucht Ihren eigenen Anbieterschlüssel und ist standardmäßig aus.`,
+          `Verzichten Sie darauf, wenn Sie vor allem Kameramaterial schneiden, denn der Hersteller beschreibt einen Bildschirmrekorder und Demo-Editor. Laut README ist die eigenständige Windows-.exe nicht code-signiert, sodass SmartScreen warnt, und sie empfiehlt stattdessen die Microsoft-Store-Version; außerdem braucht der KI-Bearbeitungsassistent Ihren eigenen Anbieterschlüssel und ist standardmäßig aus.`,
         ],
       },
       pick_funclip: {
@@ -870,7 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip ist ein Werkzeug, das Video nach ausgewähltem Transkripttext oder Sprecher schneidet, und seine [README](https://github.com/modelscope/FunClip) sagt, der Quellcode stehe unter der MIT-Lizenz, während Modellgewichte den Bedingungen auf ihren eigenen Modellseiten folgen.** Sie betreiben es als Python-Projekt mit einer Gradio-Webseite auf Ihrem eigenen Computer, die FunASR-Spracherkennung läuft auf Ihrem Rechner, und Clips lassen sich mit oder ohne eingebrannte Untertitel exportieren.`,
           `${factsLine('funclip', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Desktop-Installer oder eine Timeline wollen: Es startet über die Kommandozeile, und die README bietet Hinweise zur Fehlersuche für Windows und Linux, aber keine Schritte für macOS. Der erste Modell-Download braucht Netzwerkzugang, und das optionale LLM-Clipping schickt den Prompt und den Untertiteltext an den gewählten Dienst, während manuelles Schneiden ohne Schlüssel funktioniert.`,
+          `Verzichten Sie darauf, wenn Sie einen Desktop-Installer oder eine Timeline wollen: Es startet über die Kommandozeile, und die [Installationsanleitung](https://github.com/modelscope/FunClip/blob/main/docs/installation.md) ist auf Linux (CPU) getestet und sagt, Kombinationen aus Hardware und Treibern unter Windows und macOS müssten gesondert geprüft werden. Der erste Modell-Download braucht Netzwerkzugang, und das optionale LLM-Clipping schickt den Prompt und den Untertiteltext an den gewählten Dienst, während manuelles Schneiden ohne Schlüssel funktioniert.`,
         ],
       },
       pick_cutawan: {
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan ist eine kostenlose Desktop-App, die lange Videos in Hochkant-Clips mit Untertiteln schneidet, und ihr [Repository](https://github.com/JeremySNR/cutawan) nennt die MIT-Lizenz in der About-Zeile, der README und den FAQ.** Die README nennt einen Windows-Installer, einen macOS-Build für Apple Silicon und ein Linux-AppImage und sagt, Bearbeitung, Untertitelgestaltung und Export liefen auf Ihrem Computer, die Transkription lokal, wenn Sie faster-whisper nutzen.`,
           `${factsLine('cutawan', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn die KI-Clipsuche auf Ihrem Computer bleiben soll: Laut README braucht sie eine ChatGPT-Anmeldung über Codex oder eine API-Verbindung, die Transkripttext und ausgewählte Einzelbilder an den von Ihnen gewählten Anbieter schickt, während der Modus „Local captions only“ keine KI-Verbindung braucht. Der macOS-Build ist nicht signiert oder notarisiert, und es gibt keinen Intel-Installer.`,
+          `Verzichten Sie darauf, wenn die KI-Clipsuche standardmäßig auf Ihrem Computer bleiben soll: Laut README braucht sie eine ChatGPT-Anmeldung über Codex oder eine API-Verbindung, die Transkripttext und ausgewählte Einzelbilder an den von Ihnen gewählten Anbieter schickt (laut FAQ können Sie stattdessen die API-Basis-URL auf einen lokalen OpenAI-kompatiblen Server wie LM Studio oder Ollama setzen), während der Modus „Local captions only“ keine KI-Verbindung braucht. Laut den [Installationshinweisen](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md) sind die Windows- und macOS-Builds nicht code-signiert, und es gibt keinen Installer für Intel-Macs.`,
         ],
       },
       pick_concat: {
@@ -893,11 +893,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: GPL-3.0-GPU-Upscaler für Windows und Linux`,
+        title: `${toolOf('vapourkit').name}: GPL-3.0-GPU-Upscaler für Windows (Linux als Testbuild)`,
         content: [
-          `**Vapourkit ist eine Anwendung, die Videos mit VapourSynth und KI-Modellen hochskaliert und verbessert, und ihr [Repository](https://github.com/Kim2091/vapourkit) nennt für die App die Lizenz GPL-3.0.** Die README nennt Windows 10 oder 11 auf x64 oder ein Linux-AppImage, TensorRT für NVIDIA ab der 16er-Serie, DirectML für GPUs mit DirectX-12-Unterstützung und MIGraphX für einige AMD-Karten und empfiehlt 8 GB oder mehr RAM und 6 GB oder mehr VRAM.`,
+          `**Vapourkit ist eine Anwendung, die Videos mit VapourSynth und KI-Modellen hochskaliert und verbessert, und ihr [Repository](https://github.com/Kim2091/vapourkit) nennt für die App die Lizenz GPL-3.0.** Die README nennt Windows 10 oder 11 auf x64 und, nur als nächtliche Testbuilds, ein Linux-AppImage, TensorRT für NVIDIA ab der 16er-Serie, DirectML für GPUs mit DirectX-12-Unterstützung und MIGraphX für einige AMD-Karten und empfiehlt 8 GB oder mehr RAM und 6 GB oder mehr VRAM.`,
           `${factsLine('vapourkit', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Mac nutzen, den die README nicht nennt, oder eine Ein-Klick-Installation wollen: Der erste Start lädt Abhängigkeiten über den Schritt „Start Setup“, und die README verlangt 10 bis 15 GB freien Speicherplatz. Für Modelllizenzen, die von der Lizenz der App getrennt sind, verweist die README auf die Dokumentation; lesen Sie sie vor kommerzieller Nutzung.`,
+          `Verzichten Sie darauf, wenn Sie einen Mac nutzen, den die README nicht nennt, oder eine Ein-Klick-Installation wollen: Der erste Start lädt Abhängigkeiten über den Schritt „Start Setup“, und die README verlangt 10 bis 15 GB freien Speicherplatz. Laut [Dokumentation](https://www.vapourkit.app/models/licensing/) von Vapourkit behalten die mitgelieferten Modelle ihre eigenen Lizenzen, die meisten davon CC BY-NC-SA 4.0 und damit getrennt von der GPL-3.0 der App; prüfen Sie daher jedes Modell vor kommerzieller Nutzung.`,
         ],
       },
       picksTable: {
@@ -913,10 +913,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Nennen Sie zuerst die Aufgabe.** Schnitt auf der Timeline, Clips schneiden, den Bildschirm aufnehmen und Hochskalieren sind verschiedene Aufgaben, und die meisten Empfehlungen decken eine oder zwei davon ab.`,
           `**Wissen Sie, was die Lizenzfamilie verlangt.** Laut [choosealicense.com](https://choosealicense.com/licenses/mit/) ist die MIT-Lizenz permissiv und verlangt nur, die Urheberrechts- und Lizenzhinweise beizubehalten, während [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) und [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) Copyleft-Lizenzen sind, die den vollständigen Quellcode einer geänderten Version unter derselben Lizenz verlangen. Lesen Sie den Lizenztext, bevor Sie eine App ändern oder anderen anbieten; das ist keine Rechtsberatung.`,
-          `**Prüfen Sie die Systeme, die jede App nennt.** Shotcut und Kdenlive nennen Windows, Mac und Linux, Concat ergänzt Android, Cutawan nennt Windows, Macs mit Apple Silicon und Linux, Vapourkit nennt Windows und Linux, und FunClip ist ein Python-Projekt mit lokaler Webseite, dessen README keine Systeme nennt.`,
+          `**Prüfen Sie die Systeme, die jede App nennt.** Shotcut und Kdenlive nennen Windows, Mac und Linux, Concat ergänzt Android, Cutawan nennt Windows, Macs mit Apple Silicon und Linux, Vapourkit nennt Windows und, als Nightly-Testbuilds, Linux, und FunClip ist ein Python-Projekt mit lokaler Webseite, dessen Installationsanleitung auf Linux (CPU) getestet ist und sagt, Windows und macOS müssten gesondert geprüft werden.`,
           `**Prüfen Sie, wo die KI läuft.** Open Source sagt nichts darüber, wo die Verarbeitung stattfindet. AutoClip, Cutawan und FunClip beschreiben optionale Cloud-Schritte zum Finden von Clips, und die Spalte „Ausführung“ zeigt Lokal oder Hybrid.`,
-          `**Achten Sie auf den Signierstatus.** Laut READMEs sind der Windows-x64-Build von AutoClip, die Windows-.exe von OpenScreen, der macOS-Build von Cutawan und die Windows-Builds von Concat unsigniert; laden Sie sie daher nur von der Seite des Herstellers oder von GitHub Releases und lesen Sie die Warnung des Betriebssystems, bevor Sie fortfahren.`,
-          `**Planen Sie die ersten Downloads ein.** Laut Release Notes von Shotcut wird das Sprachmodell nicht mitgeliefert, Kdenlive bietet etwa 2 GB an Whisper-Abhängigkeiten an, FunClip braucht für den ersten Modell-Download Netzwerkzugang, und Vapourkit lädt beim ersten Start Abhängigkeiten.`,
+          `**Achten Sie auf den Signierstatus.** Laut READMEs und Installationshinweisen sind der Windows-x64-Build von AutoClip, die eigenständige Windows-.exe von OpenScreen, die Windows- und macOS-Builds von Cutawan und die Windows-Builds von Concat unsigniert; laden Sie sie daher nur von der Seite des Herstellers oder von GitHub Releases und lesen Sie die Warnung des Betriebssystems, bevor Sie fortfahren.`,
+          `**Planen Sie die ersten Downloads ein.** Laut Release Notes von Shotcut wird das Sprachmodell nicht mitgeliefert, Kdenlive bietet etwa 2 GB an Whisper-Abhängigkeiten an, FunClip braucht für den ersten Modell-Download Netzwerkzugang, OpenScreen lädt beim ersten Start ein Whisper-Modell von etwa 264 MB herunter, die lokalen Untertitel von Cutawan brauchen Python 3.10 oder neuer und ein Sprachmodell, das der Einrichtungsassistent installieren kann, und Vapourkit lädt beim ersten Start Abhängigkeiten.`,
           `**Achten Sie auf das Update-Datum.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Kachel und, bei den Empfehlungen, auch auf dieser Seite.`,
         ],
       },
@@ -940,10 +940,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufige Fehler`,
         items: [
           `**„Der Code ist sichtbar“ mit „Open Source“ verwechseln.** Manche Lizenzen veröffentlichen den Quellcode, knüpfen ihn aber an Bedingungen: Die [README von BaoCut](https://github.com/jimliu/baocut) nennt ihre Lizenz „source-available“, weshalb BaoCut nicht auf dieser Liste steht. Öffnen Sie die Lizenzseite des Herstellers, bevor Sie sich auf eine Angabe verlassen; die Tabelle zeigt die Angabe aus dem Verzeichniseintrag.`,
-          `**„Open Source“ als „geprüft“ oder „privat“ verstehen.** Eine Lizenz sagt, was Sie mit dem Code tun dürfen, nicht, dass ihn jemand geprüft hat, und nicht, wo die Arbeit läuft: Laut [README von AutoClip](https://github.com/zhouxiaoka/autoclip) schickt die Cloud-Analyse Transkripttext und die Cloud-Spracherkennung lädt Audio hoch, und laut [README von FunClip](https://github.com/modelscope/FunClip) schickt das LLM-Clipping den Prompt und den Untertiteltext an den gewählten Dienst. Das ist allgemeine Information, keine Sicherheitszusage.`,
-          `**App-Lizenz und Modelllizenz verwechseln.** Die Lizenz einer App gilt für die App. Laut README von FunClip folgen Modellgewichte den Bedingungen auf ihren eigenen Modellseiten, die [README von Vapourkit](https://github.com/Kim2091/vapourkit) verweist für Modelllizenzen auf ihre Dokumentation, und die [README von FrameShift](https://github.com/Gaurox/FrameShift) gibt ihren optionalen BRIA-Gewichten nichtkommerzielle Bedingungen; prüfen Sie daher auch die Seite des Modells.`,
+          `**„Open Source“ als „geprüft“ oder „privat“ verstehen.** Eine Lizenz sagt, was Sie mit dem Code tun dürfen, nicht, dass ihn jemand geprüft hat, und nicht, wo die Arbeit läuft: Laut [README von AutoClip](https://github.com/zhouxiaoka/autoclip) schickt die Cloud-Analyse Transkripttext und die Cloud-Spracherkennung lädt Audio hoch, ihre Datenschutzseite ergänzt, dass anonyme Nutzungsstatistik standardmäßig aktiviert ist, und laut [README von FunClip](https://github.com/modelscope/FunClip) schickt das LLM-Clipping den Prompt und den Untertiteltext an den gewählten Dienst. Das ist allgemeine Information, keine Sicherheitszusage.`,
+          `**App-Lizenz und Modelllizenz verwechseln.** Die Lizenz einer App gilt für die App. Laut README von FunClip folgen Modellgewichte den Bedingungen auf ihren eigenen Modellseiten, die [Dokumentation von Vapourkit](https://www.vapourkit.app/models/licensing/) sagt, die meisten mitgelieferten Modelle stünden unter CC BY-NC-SA 4.0, einer nichtkommerziellen Lizenz, und die [README von FrameShift](https://github.com/Gaurox/FrameShift) gibt ihren optionalen BRIA-Gewichten nichtkommerzielle Bedingungen; prüfen Sie daher auch die Seite des Modells.`,
           `**Die Copyleft-Bedingungen überspringen.** GPL-3.0, das Shotcut, Kdenlive und Vapourkit nutzen, und AGPL-3.0, das Concat in der Form AGPL-3.0-or-later nutzt, verlangen laut [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/) den vollständigen Quellcode einer geänderten Version unter derselben Lizenz. Lesen Sie den Lizenztext, wenn Sie eine App ändern oder anderen anbieten wollen; das ist keine Rechtsberatung.`,
-          `**Einen unsignierten Installer aus unbekannter Quelle ausführen.** Laut READMEs von AutoClip, OpenScreen, Cutawan und Concat sind einige ihrer Builds unsigniert; laden Sie sie nur von der Seite des Herstellers oder von GitHub Releases und lesen Sie die Warnung des Systems, bevor Sie fortfahren.`,
+          `**Einen unsignierten Installer aus unbekannter Quelle ausführen.** Laut READMEs und Installationshinweisen von AutoClip, OpenScreen, Cutawan und Concat sind einige ihrer Builds unsigniert; laden Sie sie nur von der Seite des Herstellers oder von GitHub Releases und lesen Sie die Warnung des Systems, bevor Sie fortfahren.`,
           `**Einen KI-Agenten ohne Sicherung bearbeiten lassen.** Die README von Concat führt einen eingebauten MCP-Server auf und die README von OpenScreen einen KI-Bearbeitungsassistenten; bewahren Sie daher das Originalmaterial und eine Kopie des Projekts auf, schalten Sie solche Funktionen nur bei Bedarf ein und prüfen Sie die Änderungen vor dem Export.`,
           `**Das Update-Datum ignorieren.** Eine App, die seit Monaten nicht geändert wurde, wird möglicherweise nicht mehr gepflegt.`,
         ],
@@ -955,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche ist die beste Open-Source-Videoschnitt-App mit lokaler KI?`, a: `Das hängt von System, Aufgabe und Lizenzfamilie ab. Shotcut und Kdenlive (GPL-3.0) sind die Editoren mit Untertiteln per Spracherkennung unter Windows, Mac und Linux, AutoClip, Cutawan und FunClip (MIT) schneiden Clips, OpenScreen (MIT) nimmt den Bildschirm auf, Concat (AGPL-3.0-or-later) ist ein Beta-Editor mit Untertiteln auf dem Gerät, und Vapourkit (GPL-3.0) skaliert hoch. Die Empfehlungen oben nennen jeweils den Grund.` },
           { q: `Welche Lizenzen nutzen diese Apps?`, a: `Laut ihren Repositories nutzen Shotcut, Kdenlive und Vapourkit GPL-3.0, AutoClip, OpenScreen, FunClip und Cutawan nutzen MIT, und Concat nutzt AGPL-3.0-or-later. MIT ist permissiv, während GPL-3.0 und AGPL-3.0 Copyleft sind und laut [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/) den vollständigen Quellcode einer geänderten Version verlangen. Die Modelle, die eine App herunterlädt, haben eigene Lizenzen.` },
           { q: `Ist Open Source dasselbe wie privat?`, a: `Nein. Eine Lizenz gilt für den Code, nicht dafür, wo die Arbeit läuft. AutoClip, Cutawan und FunClip beschreiben optionale Cloud-Schritte zum Finden von Clips, und der KI-Bearbeitungsassistent von OpenScreen braucht Ihren eigenen Anbieterschlüssel; prüfen Sie daher jede Empfehlung und die Spalte „Ausführung“.` },
-          { q: `Welche dieser Apps laufen unter Windows, Mac und Linux?`, a: `Laut den Herstellern nennen Shotcut, Kdenlive und Concat alle drei, und Concat nennt zusätzlich Android. OpenScreen nennt Pakete für alle drei, Cutawan nennt Windows, Macs mit Apple Silicon und Linux, AutoClip nennt Desktop-Apps für Windows und Macs mit Apple Silicon sowie Docker für Linux, und Vapourkit nennt Windows und Linux. FunClip ist ein Python-Projekt mit lokaler Webseite, dessen README keine Systeme nennt.` },
+          { q: `Welche dieser Apps laufen unter Windows, Mac und Linux?`, a: `Laut den Herstellern nennen Shotcut, Kdenlive und Concat alle drei, und Concat nennt zusätzlich Android. OpenScreen nennt Pakete für alle drei, Cutawan nennt Windows, Macs mit Apple Silicon und Linux, AutoClip nennt Desktop-Apps für Windows und Macs mit Apple Silicon sowie Docker für Linux, und Vapourkit nennt Windows und, als Nightly-Testbuilds, Linux. FunClip ist ein Python-Projekt mit lokaler Webseite, dessen Installationsanleitung auf Linux (CPU) getestet ist und sagt, Windows und macOS müssten gesondert geprüft werden.` },
           { q: `Welche dieser Apps können Video auf meinem eigenen Computer untertiteln?`, a: `Laut den Herstellern bietet Shotcut Speech to Text auf Basis von whisper.cpp, Kdenlive bietet VOSK und Whisper, OpenScreen transkribiert Untertitel auf dem Gerät, Concat erzeugt Untertitel auf Ihrem Rechner, AutoClip nutzt Whisper oder SenseVoice, Cutawan nutzt faster-whisper und FunClip nutzt FunASR. Mehrere laden zuerst ein Sprachmodell herunter, und die Empfehlungen oben nennen die Einzelheiten.` },
           { q: `Stehen DaVinci Resolve, Premiere Pro oder CapCut auf dieser Liste?`, a: `Nein. Diese Liste behandelt Apps, deren Hersteller den Code unter einer Open-Source-Lizenz veröffentlicht. DaVinci Resolve Studio ist in seinem Eintrag als proprietär geführt und steht in der [Videoschnitt-Liste für alle Geräte](/de/power-local-llm/best-local-ai-video-editing-apps), während es für die Editoren von Adobe und für CapCut keine PromptQuorum-Rezension gibt; PromptQuorum hat daher zu ihnen keine Angaben und stellt keinen Vergleich an.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `Cela dépend de votre système, de la tâche et de la famille de licence que vous acceptez. Shotcut et Kdenlive (GPL-3.0) sont les éditeurs avec sous-titres par reconnaissance vocale sous Windows, Mac et Linux, AutoClip, Cutawan et FunClip (MIT) découpent des clips, OpenScreen (MIT) enregistre l’écran, Concat (AGPL-3.0-or-later) est un éditeur bêta avec sous-titres sur l’appareil, et Vapourkit (GPL-3.0) agrandit sur votre propre GPU.`,
         bullets: [
           `Copyleft GPL-3.0 : Shotcut, Kdenlive et Vapourkit. MIT permissive : AutoClip, OpenScreen, FunClip et Cutawan. Copyleft AGPL-3.0-or-later : Concat.`,
-          `Windows, Mac et Linux : Shotcut, Kdenlive et Concat. Windows et Linux : Vapourkit.`,
+          `Windows, Mac et Linux : Shotcut, Kdenlive et Concat. Windows, avec Linux en versions de test nocturnes : Vapourkit.`,
           `Longs enregistrements en clips sous-titrés : AutoClip et Cutawan, ou FunClip pour couper d’après le texte de la transcription.`,
           `Démos d’écran avec sous-titres sur l’appareil : OpenScreen.`,
           `Autres appareils : les listes de montage vidéo pour [Mac](/fr/power-local-llm/best-local-ai-video-editing-apps-for-mac) et pour [Windows](/fr/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: Outil MIT auto-hébergé qui coupe la vidéo d’après la transcription`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: Appli de bureau MIT pour clips verticaux sous-titrés`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: Éditeur bêta AGPL-3.0-or-later avec sous-titres sur l’appareil`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: Agrandisseur GPU GPL-3.0 pour Windows et Linux`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: Agrandisseur GPU GPL-3.0 pour Windows (Linux en version de test)`, anchor: 'pick-vapourkit' },
       { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
       { label: `Choisissez selon la tâche, la famille de licence, le système et l’endroit où l’IA s’exécute`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications libres de montage vidéo du répertoire`, anchor: 'all-apps' },
@@ -1087,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `« Open source » signifie que l’éditeur publie le code sous une licence courante. La MIT est permissive ; la GPL-3.0 et l’AGPL-3.0 sont copyleft et demandent le code source complet d’une version modifiée sous la même licence. Une licence ne dit pas si le code a été audité ni où le travail s’exécute, et les modèles qu’une appli télécharge ont leurs propres licences.` },
         ],
         items: [
-          `Éditeurs GPL-3.0 sous Windows, Mac et Linux : ${reviewLink('shotcut', 'fr')} et ${reviewLink('kdenlive', 'fr')}. Agrandisseur GPL-3.0 sous Windows et Linux : ${reviewLink('vapourkit', 'fr')}.`,
+          `Éditeurs GPL-3.0 sous Windows, Mac et Linux : ${reviewLink('shotcut', 'fr')} et ${reviewLink('kdenlive', 'fr')}. Agrandisseur GPL-3.0 sous Windows, avec des versions de test nocturnes pour Linux : ${reviewLink('vapourkit', 'fr')}.`,
           `Outils MIT pour clips et écran : ${reviewLink('autoclip', 'fr')}, ${reviewLink('cutawan', 'fr')}, ${reviewLink('funclip', 'fr')} et ${reviewLink('openscreen', 'fr')}.`,
           `Éditeur bêta AGPL-3.0-or-later avec sous-titres sur l’appareil : ${reviewLink('concat', 'fr')}.`,
           `Vérifiez où l’IA s’exécute : AutoClip, Cutawan et FunClip décrivent des étapes cloud facultatives pour trouver des clips.`,
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**De longs enregistrements découpés en clips sous-titrés sous MIT :** ${reviewLink('autoclip', 'fr')} avec des modèles locaux, ${reviewLink('cutawan', 'fr')} avec des sous-titres locaux, ou ${reviewLink('funclip', 'fr')} pour couper d’après le texte de la transcription dans une page web locale.`,
           `**Enregistrements d’écran et démos avec sous-titres sur l’appareil :** ${reviewLink('openscreen', 'fr')} (MIT).`,
           `**Un éditeur bêta avec sous-titres sur l’appareil, voix et serveur MCP :** ${reviewLink('concat', 'fr')} (AGPL-3.0-or-later).`,
-          `**Agrandir une vidéo sur votre propre GPU :** ${reviewLink('vapourkit', 'fr')} (GPL-3.0, Windows et Linux), ou ${reviewLink('frameshift', 'fr')}, une appli Windows sous GPL v3 dont les poids BRIA facultatifs de détourage sont non commerciaux.`,
+          `**Agrandir une vidéo sur votre propre GPU :** ${reviewLink('vapourkit', 'fr')} (GPL-3.0, Windows, versions de test nocturnes pour Linux), ou ${reviewLink('frameshift', 'fr')}, une appli Windows sous GPL v3 dont les poids BRIA facultatifs de détourage sont non commerciaux.`,
           `**Un éditeur qu’un agent pilote, avec une édition open source :** ${reviewLink('openchatcut', 'fr')} (AGPL-3.0-or-later), dont le README place les modèles locaux dans son édition Pro distincte.`,
           `**Un autre appareil ou une autre condition :** les listes de montage vidéo pour [Mac](/fr/power-local-llm/best-local-ai-video-editing-apps-for-mac) et pour [Windows](/fr/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
         ],
@@ -1123,25 +1123,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive est un éditeur à timeline dont le [dépôt](https://github.com/KDE/kdenlive) mentionne la licence GPL-3.0 et dont la [page de téléchargement](https://kdenlive.org/download/) liste des versions pour Windows, Linux et macOS, sur Apple silicon et sur Intel.** Le [site de l’éditeur](https://kdenlive.org) présente la transcription automatique pour les sous-titres, et la [documentation sur la reconnaissance vocale](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) cite les moteurs VOSK et Whisper et précise que les modèles sont téléchargés avant l’utilisation.`,
           `${factsLine('kdenlive', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez des sous-titres sans configuration : la documentation demande d’installer Python sous Windows, Kdenlive propose environ 2 Go de dépendances quand vous passez à Whisper, et la reconnaissance sur GPU exige un GPU NVIDIA compatible CUDA. La page de téléchargement donne macOS 14.4 comme minimum pour la version actuelle sur Mac.`,
+          `Passez votre chemin si vous voulez des sous-titres sans configuration : la documentation demande d’installer Python sous Windows, Kdenlive propose environ 2 Go de dépendances quand vous passez à Whisper, et la reconnaissance sur GPU exige un GPU compatible CUDA. La page de téléchargement donne macOS 14.4 comme minimum pour la version actuelle sur Mac.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Appli MIT qui découpe de longues vidéos en clips sous-titrés`,
         content: [
-          `**AutoClip est une appli gratuite qui transforme une longue vidéo en clips courts sous-titrés, et son [dépôt](https://github.com/zhouxiaoka/autoclip) indique la licence MIT dans le README, le badge et la barre latérale.** Le README liste des applis de bureau pour Windows 10 ou 11 et pour les Mac Apple silicon, ainsi qu’une voie Docker pour Linux et les Mac Intel, et précise qu’on peut l’utiliser hors ligne avec Ollama ou LM Studio plus Whisper ou SenseVoice, tandis que la coupe et le rendu s’exécutent sur votre ordinateur.`,
+          `**AutoClip est une appli gratuite qui transforme une longue vidéo en clips courts sous-titrés, et son [dépôt](https://github.com/zhouxiaoka/autoclip) indique la licence MIT dans le README, le badge et la barre latérale.** Le README liste des applis de bureau pour Windows 10 ou 11 et pour les Mac Apple silicon, ainsi qu’une voie Docker pour Linux et les Mac Intel, et précise qu’on peut l’utiliser hors ligne avec Ollama ou LM Studio plus Whisper ou SenseVoice, tandis que la coupe et le rendu s’exécutent sur votre ordinateur. Selon les [notes de version v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3), les vidéos sans sous-titres téléchargent à la première utilisation un composant de transcription local d’environ 220 Mo.`,
           `${factsLine('autoclip', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un éditeur à timeline ou un installeur Windows signé : d’après le README, la version Windows x64 n’est pas signée. Il précise aussi que l’analyse cloud envoie le texte de la transcription et que la reconnaissance vocale cloud téléverse l’audio ; gardez donc des modèles locaux pour les images privées.`,
+          `Passez votre chemin si vous voulez un éditeur à timeline ou un installeur Windows signé : d’après le README, la version Windows x64 n’est pas signée. Il précise aussi que l’analyse cloud envoie le texte de la transcription et que la reconnaissance vocale cloud téléverse l’audio, et sa [page de confidentialité](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), que l’éditeur signale comme un brouillon, ajoute que les modèles de vision cloud reçoivent des images échantillonnées, que les statistiques d’usage anonymes sont activées et que les rapports de plantage le sont par défaut, les deux pouvant être désactivés dans les réglages ; gardez donc des modèles locaux pour les images privées.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: Enregistreur d’écran MIT avec sous-titres sur l’appareil`,
         content: [
-          `**OpenScreen est un enregistreur d’écran et éditeur de démos dont le [README](https://github.com/getopenscreen/openscreen) indique qu’il est sous licence MIT et qu’il poursuit un projet d’origine archivé sous la même licence.** Le README liste des paquets pour Windows, macOS 13 ou plus récent et Linux, et précise que les sous-titres sont transcrits sur l’appareil sans envoi et fonctionnent hors ligne.`,
+          `**OpenScreen est un enregistreur d’écran et éditeur de démos dont le [README](https://github.com/getopenscreen/openscreen) indique qu’il est sous licence MIT et qu’il poursuit un projet d’origine archivé sous la même licence.** Le README liste des paquets pour Windows, macOS 13 ou plus récent et Linux, et précise que les sous-titres sont transcrits sur l’appareil sans envoi et fonctionnent hors ligne ; la [documentation de l’éditeur](https://getopenscreen.com/docs/captions/) ajoute que le modèle Whisper, d’environ 264 Mo, est téléchargé une fois au premier lancement.`,
           `${factsLine('openscreen', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous montez surtout des images de caméra, car l’éditeur décrit un enregistreur d’écran et éditeur de démos. D’après le README, le .exe Windows n’est pas signé, si bien que SmartScreen affiche un avertissement, et l’assistant d’édition par IA demande votre propre clé de fournisseur et est désactivé par défaut.`,
+          `Passez votre chemin si vous montez surtout des images de caméra, car l’éditeur décrit un enregistreur d’écran et éditeur de démos. D’après le README, le .exe Windows autonome n’est pas signé, si bien que SmartScreen affiche un avertissement, et il recommande plutôt la version du Microsoft Store ; l’assistant d’édition par IA demande en outre votre propre clé de fournisseur et est désactivé par défaut.`,
         ],
       },
       pick_funclip: {
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip est un outil qui coupe une vidéo d’après le texte de transcription ou le locuteur sélectionné, et son [README](https://github.com/modelscope/FunClip) indique que le code source est sous licence MIT, tandis que les poids de modèle suivent les conditions de leurs propres pages.** Vous le lancez comme un projet Python avec une page web Gradio sur votre ordinateur, la reconnaissance vocale FunASR s’exécute sur votre machine, et les clips s’exportent avec ou sans sous-titres incrustés.`,
           `${factsLine('funclip', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un installeur de bureau ou une timeline : il se lance en ligne de commande, et le README donne des guides de dépannage pour Windows et Linux mais aucune étape pour macOS. Le premier téléchargement de modèle exige un accès réseau, et la sélection de clips par LLM, facultative, envoie la consigne et le texte des sous-titres au service choisi, alors que la coupe manuelle fonctionne sans clé.`,
+          `Passez votre chemin si vous voulez un installeur de bureau ou une timeline : il se lance en ligne de commande, et son [guide d’installation](https://github.com/modelscope/FunClip/blob/main/docs/installation.md) est testé sur Linux (CPU) et précise que les combinaisons matériel-pilotes sous Windows et macOS demandent une validation séparée. Le premier téléchargement de modèle exige un accès réseau, et la sélection de clips par LLM, facultative, envoie la consigne et le texte des sous-titres au service choisi, alors que la coupe manuelle fonctionne sans clé.`,
         ],
       },
       pick_cutawan: {
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan est une appli de bureau gratuite qui découpe de longues vidéos en clips verticaux sous-titrés, et son [dépôt](https://github.com/JeremySNR/cutawan) indique la licence MIT dans la ligne À propos, le README et la FAQ.** Le README liste un installeur Windows, une version macOS pour Apple silicon et un AppImage Linux, et précise que le montage, le style des sous-titres et l’export s’exécutent sur votre ordinateur, avec une transcription locale si vous utilisez faster-whisper.`,
           `${factsLine('cutawan', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez que la recherche de clips par IA reste sur votre ordinateur : d’après le README, elle exige une connexion ChatGPT via Codex ou une connexion API, qui envoie le texte de la transcription et des images échantillonnées au fournisseur choisi, alors que le mode « Local captions only » n’exige aucune connexion IA. La version macOS n’est ni signée ni notariée, et il n’existe pas d’installeur Intel.`,
+          `Passez votre chemin si vous voulez que la recherche de clips par IA reste par défaut sur votre ordinateur : d’après le README, elle exige une connexion ChatGPT via Codex ou une connexion API, qui envoie le texte de la transcription et des images échantillonnées au fournisseur choisi (selon la FAQ, vous pouvez à la place régler l’URL de base de l’API sur un serveur local compatible OpenAI, comme LM Studio ou Ollama), alors que le mode « Local captions only » n’exige aucune connexion IA. D’après les [notes d’installation](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md), les versions Windows et macOS ne sont pas signées, et il n’existe pas d’installeur pour Mac Intel.`,
         ],
       },
       pick_concat: {
@@ -1173,11 +1173,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: Agrandisseur GPU GPL-3.0 pour Windows et Linux`,
+        title: `${toolOf('vapourkit').name}: Agrandisseur GPU GPL-3.0 pour Windows (Linux en version de test)`,
         content: [
-          `**Vapourkit est une application qui agrandit et améliore des vidéos avec VapourSynth et des modèles d’IA, et son [dépôt](https://github.com/Kim2091/vapourkit) indique la licence GPL-3.0 pour l’appli.** Le README liste Windows 10 ou 11 en x64 ou un AppImage Linux, TensorRT pour NVIDIA série 16 ou plus récente, DirectML pour les GPU compatibles DirectX 12 et MIGraphX pour certaines cartes AMD, et recommande 8 Go ou plus de RAM et 6 Go ou plus de VRAM.`,
+          `**Vapourkit est une application qui agrandit et améliore des vidéos avec VapourSynth et des modèles d’IA, et son [dépôt](https://github.com/Kim2091/vapourkit) indique la licence GPL-3.0 pour l’appli.** Le README liste Windows 10 ou 11 en x64 et, uniquement en versions de test nocturnes, un AppImage Linux, TensorRT pour NVIDIA série 16 ou plus récente, DirectML pour les GPU compatibles DirectX 12 et MIGraphX pour certaines cartes AMD, et recommande 8 Go ou plus de RAM et 6 Go ou plus de VRAM.`,
           `${factsLine('vapourkit', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous utilisez un Mac, que le README ne liste pas, ou si vous voulez une installation en un clic : le premier lancement télécharge des dépendances via une étape Start Setup, et le README demande 10 à 15 Go d’espace libre. Pour les licences des modèles, distinctes de celle de l’appli, le README renvoie à sa documentation ; lisez-la avant un usage commercial.`,
+          `Passez votre chemin si vous utilisez un Mac, que le README ne liste pas, ou si vous voulez une installation en un clic : le premier lancement télécharge des dépendances via une étape Start Setup, et le README demande 10 à 15 Go d’espace libre. D’après la [documentation](https://www.vapourkit.app/models/licensing/) de Vapourkit, les modèles fournis gardent leurs propres licences, la plupart en CC BY-NC-SA 4.0, distinctes de la GPL-3.0 de l’appli ; vérifiez donc chaque modèle avant un usage commercial.`,
         ],
       },
       picksTable: {
@@ -1193,10 +1193,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Nommez d’abord la tâche.** Monter sur une timeline, couper des clips, enregistrer un écran et agrandir sont des tâches différentes, et la plupart des choix en couvrent une ou deux.`,
           `**Sachez ce que demande la famille de licence.** Selon [choosealicense.com](https://choosealicense.com/licenses/mit/), la licence MIT est permissive et demande seulement de conserver les mentions de copyright et de licence, tandis que la [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) et l’[AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) sont des licences copyleft qui demandent le code source complet d’une version modifiée sous la même licence. Lisez le texte de la licence avant de modifier une appli ou de la proposer à d’autres ; ce n’est pas un conseil juridique.`,
-          `**Vérifiez les systèmes indiqués par chaque appli.** Shotcut et Kdenlive listent Windows, Mac et Linux, Concat ajoute Android, Cutawan liste Windows, les Mac Apple silicon et Linux, Vapourkit liste Windows et Linux, et FunClip est un projet Python avec une page web locale dont le README ne cite aucun système.`,
+          `**Vérifiez les systèmes indiqués par chaque appli.** Shotcut et Kdenlive listent Windows, Mac et Linux, Concat ajoute Android, Cutawan liste Windows, les Mac Apple silicon et Linux, Vapourkit liste Windows et, en versions de test nocturnes, Linux, et FunClip est un projet Python avec une page web locale dont le guide d’installation est testé sur Linux (CPU) et précise que Windows et macOS demandent une validation séparée.`,
           `**Vérifiez où l’IA s’exécute.** Open source ne dit rien de l’endroit où le traitement a lieu. AutoClip, Cutawan et FunClip décrivent des étapes cloud facultatives pour trouver des clips, et la colonne « Exécution » indique Local ou Hybride.`,
-          `**Regardez l’état de la signature.** D’après les README, la version Windows x64 d’AutoClip, le .exe Windows d’OpenScreen, la version macOS de Cutawan et les versions Windows de Concat ne sont pas signées ; téléchargez-les uniquement depuis la page de l’éditeur ou GitHub Releases et lisez l’avertissement du système avant de continuer.`,
-          `**Prévoyez les premiers téléchargements.** Les notes de version de Shotcut indiquent que le modèle vocal n’est pas fourni, Kdenlive propose environ 2 Go de dépendances Whisper, FunClip exige un accès réseau pour son premier téléchargement de modèle et Vapourkit télécharge des dépendances au premier lancement.`,
+          `**Regardez l’état de la signature.** D’après les README et les notes d’installation, la version Windows x64 d’AutoClip, le .exe Windows autonome d’OpenScreen, les versions Windows et macOS de Cutawan et les versions Windows de Concat ne sont pas signées ; téléchargez-les uniquement depuis la page de l’éditeur ou GitHub Releases et lisez l’avertissement du système avant de continuer.`,
+          `**Prévoyez les premiers téléchargements.** Les notes de version de Shotcut indiquent que le modèle vocal n’est pas fourni, Kdenlive propose environ 2 Go de dépendances Whisper, FunClip exige un accès réseau pour son premier téléchargement de modèle, OpenScreen télécharge un modèle Whisper d’environ 264 Mo au premier lancement, les sous-titres locaux de Cutawan demandent Python 3.10 ou plus récent et un modèle vocal que son assistant de configuration peut installer, et Vapourkit télécharge des dépendances au premier lancement.`,
           `**Regardez la date de mise à jour.** Une appli sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette et, pour les choix, sur cette page.`,
         ],
       },
@@ -1220,10 +1220,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erreurs courantes`,
         items: [
           `**Confondre « le code est visible » et « open source ».** Certaines licences publient le code mais ajoutent des conditions : le [README de BaoCut](https://github.com/jimliu/baocut) qualifie sa licence de « source-available », c’est pourquoi BaoCut ne figure pas dans cette liste. Ouvrez la page de licence de l’éditeur avant de vous fier à une mention ; le tableau affiche la mention de la fiche du répertoire.`,
-          `**Prendre « open source » pour « audité » ou « privé ».** Une licence dit ce que vous pouvez faire du code, pas que quelqu’un l’a relu ni où le travail s’exécute : d’après le [README d’AutoClip](https://github.com/zhouxiaoka/autoclip), l’analyse cloud envoie le texte de la transcription et la reconnaissance vocale cloud téléverse l’audio, et d’après le [README de FunClip](https://github.com/modelscope/FunClip), la sélection de clips par LLM envoie la consigne et le texte des sous-titres au service choisi. Ce sont des informations générales, pas une garantie de sécurité.`,
-          `**Confondre licence de l’appli et licence du modèle.** La licence d’une appli couvre l’appli. Selon le README de FunClip, les poids de modèle suivent les conditions de leurs propres pages, le [README de Vapourkit](https://github.com/Kim2091/vapourkit) renvoie à sa documentation pour les licences de modèles, et le [README de FrameShift](https://github.com/Gaurox/FrameShift) donne à ses poids BRIA facultatifs des conditions non commerciales ; vérifiez donc aussi la page du modèle.`,
+          `**Prendre « open source » pour « audité » ou « privé ».** Une licence dit ce que vous pouvez faire du code, pas que quelqu’un l’a relu ni où le travail s’exécute : d’après le [README d’AutoClip](https://github.com/zhouxiaoka/autoclip), l’analyse cloud envoie le texte de la transcription et la reconnaissance vocale cloud téléverse l’audio, sa page de confidentialité ajoute que les statistiques d’usage anonymes sont activées par défaut, et d’après le [README de FunClip](https://github.com/modelscope/FunClip), la sélection de clips par LLM envoie la consigne et le texte des sous-titres au service choisi. Ce sont des informations générales, pas une garantie de sécurité.`,
+          `**Confondre licence de l’appli et licence du modèle.** La licence d’une appli couvre l’appli. Selon le README de FunClip, les poids de modèle suivent les conditions de leurs propres pages, la [documentation de Vapourkit](https://www.vapourkit.app/models/licensing/) indique que la plupart des modèles fournis sont sous CC BY-NC-SA 4.0, une licence non commerciale, et le [README de FrameShift](https://github.com/Gaurox/FrameShift) donne à ses poids BRIA facultatifs des conditions non commerciales ; vérifiez donc aussi la page du modèle.`,
           `**Ignorer les conditions du copyleft.** La GPL-3.0, utilisée par Shotcut, Kdenlive et Vapourkit, et l’AGPL-3.0, que Concat utilise sous la forme AGPL-3.0-or-later, demandent le code source complet d’une version modifiée sous la même licence, selon [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). Lisez le texte de la licence si vous comptez modifier une appli ou la proposer à d’autres ; ce n’est pas un conseil juridique.`,
-          `**Lancer un installeur non signé venu d’une source inconnue.** D’après les README d’AutoClip, d’OpenScreen, de Cutawan et de Concat, certaines de leurs versions ne sont pas signées ; téléchargez-les uniquement depuis la page de l’éditeur ou GitHub Releases et lisez l’avertissement du système avant de continuer.`,
+          `**Lancer un installeur non signé venu d’une source inconnue.** D’après les README et les notes d’installation d’AutoClip, d’OpenScreen, de Cutawan et de Concat, certaines de leurs versions ne sont pas signées ; téléchargez-les uniquement depuis la page de l’éditeur ou GitHub Releases et lisez l’avertissement du système avant de continuer.`,
           `**Laisser un agent d’IA monter sans sauvegarde.** Le README de Concat mentionne un serveur MCP intégré et celui d’OpenScreen un assistant d’édition par IA ; conservez donc les images d’origine et une copie du projet, n’activez ces fonctions qu’en cas de besoin et relisez les modifications avant l’export.`,
           `**Ignorer la date de mise à jour.** Une appli qui n’a pas changé depuis des mois n’est peut-être plus maintenue.`,
         ],
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quelle est la meilleure application libre de montage vidéo à IA locale ?`, a: `Cela dépend du système, de la tâche et de la famille de licence. Shotcut et Kdenlive (GPL-3.0) sont les éditeurs avec sous-titres par reconnaissance vocale sous Windows, Mac et Linux, AutoClip, Cutawan et FunClip (MIT) découpent des clips, OpenScreen (MIT) enregistre l’écran, Concat (AGPL-3.0-or-later) est un éditeur bêta avec sous-titres sur l’appareil, et Vapourkit (GPL-3.0) agrandit. Les choix ci-dessus donnent la raison de chacun.` },
           { q: `Quelles licences ces applications utilisent-elles ?`, a: `Selon leurs dépôts, Shotcut, Kdenlive et Vapourkit utilisent la GPL-3.0, AutoClip, OpenScreen, FunClip et Cutawan la MIT, et Concat l’AGPL-3.0-or-later. La MIT est permissive, tandis que la GPL-3.0 et l’AGPL-3.0 sont copyleft et demandent le code source complet d’une version modifiée, d’après [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/). Les modèles qu’une appli télécharge ont leurs propres licences.` },
           { q: `Open source, est-ce la même chose que privé ?`, a: `Non. Une licence porte sur le code, pas sur l’endroit où le travail s’exécute. AutoClip, Cutawan et FunClip décrivent des étapes cloud facultatives pour trouver des clips, et l’assistant d’édition par IA d’OpenScreen demande votre propre clé de fournisseur ; vérifiez donc chaque choix et la colonne « Exécution ».` },
-          { q: `Lesquelles de ces applications fonctionnent sous Windows, Mac et Linux ?`, a: `D’après leurs éditeurs, Shotcut, Kdenlive et Concat listent les trois, et Concat liste aussi Android. OpenScreen liste des paquets pour les trois, Cutawan liste Windows, les Mac Apple silicon et Linux, AutoClip liste des applis de bureau pour Windows et les Mac Apple silicon plus Docker pour Linux, et Vapourkit liste Windows et Linux. FunClip est un projet Python avec une page web locale dont le README ne cite aucun système.` },
+          { q: `Lesquelles de ces applications fonctionnent sous Windows, Mac et Linux ?`, a: `D’après leurs éditeurs, Shotcut, Kdenlive et Concat listent les trois, et Concat liste aussi Android. OpenScreen liste des paquets pour les trois, Cutawan liste Windows, les Mac Apple silicon et Linux, AutoClip liste des applis de bureau pour Windows et les Mac Apple silicon plus Docker pour Linux, et Vapourkit liste Windows et, en versions de test nocturnes, Linux. FunClip est un projet Python avec une page web locale dont le guide d’installation est testé sur Linux (CPU) et précise que Windows et macOS demandent une validation séparée.` },
           { q: `Lesquelles de ces applications peuvent sous-titrer une vidéo sur mon propre ordinateur ?`, a: `D’après leurs éditeurs, Shotcut propose Speech to Text fondé sur whisper.cpp, Kdenlive propose VOSK et Whisper, OpenScreen transcrit les sous-titres sur l’appareil, Concat produit les sous-titres sur votre machine, AutoClip utilise Whisper ou SenseVoice, Cutawan utilise faster-whisper et FunClip utilise FunASR. Plusieurs téléchargent d’abord un modèle vocal, et les choix ci-dessus donnent les détails.` },
           { q: `DaVinci Resolve, Premiere Pro ou CapCut figurent-ils dans cette liste ?`, a: `Non. Cette liste couvre les applications dont l’éditeur publie le code sous une licence open source. DaVinci Resolve Studio est indiqué comme propriétaire dans sa fiche et figure dans la [liste de montage vidéo pour tous les appareils](/fr/power-local-llm/best-local-ai-video-editing-apps), tandis que les éditeurs d’Adobe et CapCut n’ont pas d’avis PromptQuorum ; PromptQuorum n’a donc aucune information à leur sujet et ne fait aucune comparaison.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `Au moment de la rédaction, PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `お使いのOS、作業内容、受け入れられるライセンス系統によります。ShotcutとKdenlive（GPL-3.0）はWindows、Mac、Linuxで音声認識字幕を使える編集アプリ、AutoClip、Cutawan、FunClip（MIT）はクリップを切り出し、OpenScreen（MIT）は画面を録画し、Concat（AGPL-3.0-or-later）は端末上で字幕を作るベータ版エディター、Vapourkit（GPL-3.0）は自分のGPUでアップスケールします。`,
         bullets: [
           `コピーレフト型のGPL-3.0：Shotcut、Kdenlive、Vapourkit。寛容型のMIT：AutoClip、OpenScreen、FunClip、Cutawan。コピーレフト型のAGPL-3.0-or-later：Concat。`,
-          `Windows、Mac、Linuxに対応：Shotcut、Kdenlive、Concat。WindowsとLinux：Vapourkit。`,
+          `Windows、Mac、Linuxに対応：Shotcut、Kdenlive、Concat。Windows（Linuxはナイトリーのテスト版）：Vapourkit。`,
           `長い録画を字幕つきクリップに：AutoClipとCutawan、文字起こしのテキストで切るならFunClip。`,
           `端末上の字幕つき画面録画デモ：OpenScreen。`,
           `他の端末：[Mac向け](/ja/power-local-llm/best-local-ai-video-editing-apps-for-mac)と[Windows向け](/ja/power-local-llm/best-local-ai-video-editing-apps-for-windows)の動画編集リスト。`,
@@ -1347,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: 文字起こしで動画を切るMITのセルフホスト型ツール`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: 字幕つき縦型クリップのためのMITのデスクトップアプリ`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: 端末上で字幕を作るAGPL-3.0-or-laterのベータ版エディター`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: WindowsとLinux向けのGPL-3.0のGPUアップスケーラー`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: Windows向けのGPL-3.0のGPUアップスケーラー（Linuxはテスト版）`, anchor: 'pick-vapourkit' },
       { label: `8つの候補の比較`, anchor: 'picks-table' },
       { label: `作業、ライセンス系統、OS、AIの動作場所で選びます`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるオープンソースの動画編集アプリ全${N}本`, anchor: 'all-apps' },
@@ -1367,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `「オープンソース」とは、開発元が標準的なライセンスでコードを公開していることです。MITは寛容型で、GPL-3.0とAGPL-3.0はコピーレフト型であり、改変版のソースコード全体を同じライセンスで公開するよう求めます。ライセンスはコードが監査されたかどうかも処理が動く場所も示さず、アプリがダウンロードするモデルには別のライセンスがあります。` },
         ],
         items: [
-          `Windows、Mac、LinuxのGPL-3.0編集アプリ：${reviewLink('shotcut', 'ja')}と${reviewLink('kdenlive', 'ja')}。WindowsとLinuxのGPL-3.0アップスケーラー：${reviewLink('vapourkit', 'ja')}。`,
+          `Windows、Mac、LinuxのGPL-3.0編集アプリ：${reviewLink('shotcut', 'ja')}と${reviewLink('kdenlive', 'ja')}。Windowsで使えるGPL-3.0アップスケーラー（Linuxはナイトリーのテスト版）：${reviewLink('vapourkit', 'ja')}。`,
           `MITのクリップ・画面録画ツール：${reviewLink('autoclip', 'ja')}、${reviewLink('cutawan', 'ja')}、${reviewLink('funclip', 'ja')}、${reviewLink('openscreen', 'ja')}。`,
           `端末上で字幕を作るAGPL-3.0-or-laterのベータ版エディター：${reviewLink('concat', 'ja')}。`,
           `AIの動作場所を確認してください。AutoClip、Cutawan、FunClipはクリップ検出にクラウドの任意手順があると説明しています。`,
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**MITで長い録画を字幕つきクリップに：**ローカルモデルを使う${reviewLink('autoclip', 'ja')}、ローカル字幕の${reviewLink('cutawan', 'ja')}、ローカルのWebページで文字起こしのテキストから切る${reviewLink('funclip', 'ja')}。`,
           `**端末上の字幕つきで画面録画とデモ：**${reviewLink('openscreen', 'ja')}（MIT）。`,
           `**端末上の字幕、音声、MCPサーバーを備えたベータ版エディター：**${reviewLink('concat', 'ja')}（AGPL-3.0-or-later）。`,
-          `**自分のGPUで動画をアップスケール：**${reviewLink('vapourkit', 'ja')}（GPL-3.0、WindowsとLinux）、またはGPL v3のWindowsアプリで、任意のBRIA背景除去モデルの重みが非商用である${reviewLink('frameshift', 'ja')}。`,
+          `**自分のGPUで動画をアップスケール：**${reviewLink('vapourkit', 'ja')}（GPL-3.0、Windows、Linuxはナイトリーのテスト版）、またはGPL v3のWindowsアプリで、任意のBRIA背景除去モデルの重みが非商用である${reviewLink('frameshift', 'ja')}。`,
           `**エージェントが操作する、オープンソース版のあるエディター：**${reviewLink('openchatcut', 'ja')}（AGPL-3.0-or-later）。READMEはローカルモデルを別のPro版に挙げています。`,
           `**他の端末や条件：**[Mac向け](/ja/power-local-llm/best-local-ai-video-editing-apps-for-mac)と[Windows向け](/ja/power-local-llm/best-local-ai-video-editing-apps-for-windows)の動画編集リスト。`,
         ],
@@ -1403,25 +1403,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenliveはタイムライン型の編集アプリで、[リポジトリ](https://github.com/KDE/kdenlive)にGPL-3.0ライセンスと書かれ、[ダウンロードページ](https://kdenlive.org/download/)にはWindows、Linux、macOS（Apple siliconとIntel）の各版が載っています。** [開発元のサイト](https://kdenlive.org)は字幕用の自動文字起こしを紹介し、[音声認識のドキュメント](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)はVOSKとWhisperの2つのエンジンを挙げ、モデルは使用前にダウンロードすると説明しています。`,
           `${factsLine('kdenlive', 'ja', LABELS.ja)}`,
-          `設定なしですぐ字幕を付けたいなら向きません。ドキュメントはWindowsでPythonのインストールを求め、Whisperに切り替えるとKdenliveが約2GBの依存ファイルを提案し、GPUでの認識にはCUDA対応のNVIDIA GPUが必要です。ダウンロードページは、現行のMac版の最低要件をmacOS 14.4としています。`,
+          `設定なしですぐ字幕を付けたいなら向きません。ドキュメントはWindowsでPythonのインストールを求め、Whisperに切り替えるとKdenliveが約2GBの依存ファイルを提案し、GPUでの認識にはCUDAに対応したGPUが必要です。ダウンロードページは、現行のMac版の最低要件をmacOS 14.4としています。`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: 長い動画を字幕つきクリップに切り出すMITのアプリ`,
         content: [
-          `**AutoClipは長い動画を字幕つきの短いクリップに変える無料アプリで、[リポジトリ](https://github.com/zhouxiaoka/autoclip)はREADME、バッジ、サイドバーでMITライセンスを示しています。** READMEにはWindows 10または11とApple silicon Mac向けのデスクトップアプリ、LinuxとIntel Mac向けのDockerの方法が載っており、OllamaまたはLM StudioにWhisperまたはSenseVoiceを組み合わせればオフラインで動かせ、カットとレンダリングは自分のコンピューター上で行われると書かれています。`,
+          `**AutoClipは長い動画を字幕つきの短いクリップに変える無料アプリで、[リポジトリ](https://github.com/zhouxiaoka/autoclip)はREADME、バッジ、サイドバーでMITライセンスを示しています。** READMEにはWindows 10または11とApple silicon Mac向けのデスクトップアプリ、LinuxとIntel Mac向けのDockerの方法が載っており、OllamaまたはLM StudioにWhisperまたはSenseVoiceを組み合わせればオフラインで動かせ、カットとレンダリングは自分のコンピューター上で行われると書かれています。[v1.8.3のリリースノート](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3)によると、字幕のない動画では初回利用時に約220 MBのローカル文字起こしコンポーネントがダウンロードされます。`,
           `${factsLine('autoclip', 'ja', LABELS.ja)}`,
-          `タイムライン型の編集アプリや署名済みのWindowsインストーラーが必要なら向きません。READMEによれば、Windows x64ビルドは署名されていません。またクラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあるため、非公開の映像にはローカルモデルを選んだままにしてください。`,
+          `タイムライン型の編集アプリや署名済みのWindowsインストーラーが必要なら向きません。READMEによれば、Windows x64ビルドは署名されていません。またクラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあります。さらに、メーカーが草案としている[プライバシーページ](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md)には、クラウドの視覚モデルはサンプリングしたフレームを受け取ること、匿名の利用状況の分析が有効でクラッシュレポートも初期設定でオンであること、どちらも設定でオフにできることが書かれているため、非公開の映像にはローカルモデルを選んだままにしてください。`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: 端末上で字幕を作るMITの画面録画アプリ`,
         content: [
-          `**OpenScreenは画面録画とデモ編集のアプリで、[README](https://github.com/getopenscreen/openscreen)はMITライセンスであり、アーカイブされた元のプロジェクトを同じライセンスで引き継ぐものだと述べています。** READMEにはWindows、macOS 13以降、Linux向けのパッケージが載っており、字幕はアップロードなしで端末上で文字起こしされ、オフラインでも動くと書かれています。`,
+          `**OpenScreenは画面録画とデモ編集のアプリで、[README](https://github.com/getopenscreen/openscreen)はMITライセンスであり、アーカイブされた元のプロジェクトを同じライセンスで引き継ぐものだと述べています。** READMEにはWindows、macOS 13以降、Linux向けのパッケージが載っており、字幕はアップロードなしで端末上で文字起こしされ、オフラインでも動くと書かれています。[メーカーのドキュメント](https://getopenscreen.com/docs/captions/)によると、約264 MBのWhisperモデルは初回起動時に一度だけダウンロードされます。`,
           `${factsLine('openscreen', 'ja', LABELS.ja)}`,
-          `主にカメラ映像を編集するなら向きません。開発元は画面録画とデモ編集のアプリと説明しています。READMEによれば、Windowsの.exeはコード署名されていないためSmartScreenが警告を出し、AI編集アシスタントは自分のプロバイダーキーが必要で、初期状態では無効です。`,
+          `主にカメラ映像を編集するなら向きません。開発元は画面録画とデモ編集のアプリと説明しています。READMEによれば、単体のWindows .exeはコード署名されていないためSmartScreenが警告を出し、代わりにMicrosoft Store版を勧めています。AI編集アシスタントは自分のプロバイダーキーが必要で、初期状態では無効です。`,
         ],
       },
       pick_funclip: {
@@ -1430,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClipは選んだ文字起こしのテキストや話者で動画を切るツールで、[README](https://github.com/modelscope/FunClip)はソースコードがMITライセンスであり、モデルの重みはそれぞれのモデルページの条件に従うと述べています。** PythonプロジェクトとしてGradioのWebページを自分のコンピューターで動かし、FunASRの音声認識は自分のマシン上で動き、クリップは字幕を焼き込んでも焼き込まなくても書き出せます。`,
           `${factsLine('funclip', 'ja', LABELS.ja)}`,
-          `デスクトップ用インストーラーやタイムラインが必要なら向きません。起動はコマンドラインで、READMEにはWindowsとLinuxのトラブルシューティングがありますがmacOSの手順はありません。最初のモデルダウンロードにはネットワーク接続が必要で、任意のLLMによるクリップ選択はプロンプトと字幕テキストを選んだサービスに送り、手動で切る場合はキーなしで使えます。`,
+          `デスクトップ用インストーラーやタイムラインが必要なら向きません。起動はコマンドラインで、[インストールガイド](https://github.com/modelscope/FunClip/blob/main/docs/installation.md)はLinux（CPU）で検証されており、WindowsとmacOSのハードウェアとドライバーの組み合わせは別途検証が必要とあります。最初のモデルダウンロードにはネットワーク接続が必要で、任意のLLMによるクリップ選択はプロンプトと字幕テキストを選んだサービスに送り、手動で切る場合はキーなしで使えます。`,
         ],
       },
       pick_cutawan: {
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawanは長い動画を字幕つきの縦型クリップに切る無料のデスクトップアプリで、[リポジトリ](https://github.com/JeremySNR/cutawan)はAbout欄、README、FAQでMITライセンスを示しています。** READMEにはWindowsインストーラー、Apple silicon向けのmacOSビルド、LinuxのAppImageが載っており、編集、字幕のスタイル、書き出しは自分のコンピューター上で動き、faster-whisperを使えば文字起こしもローカルで行えると書かれています。`,
           `${factsLine('cutawan', 'ja', LABELS.ja)}`,
-          `AIによるクリップ検出を自分のコンピューターの中だけで行いたいなら向きません。READMEによれば、CodexによるChatGPTサインインまたはAPI接続が必要で、選んだプロバイダーに文字起こしのテキストとサンプリングしたフレームが送られます。「Local captions only」モードならAI接続は不要です。macOSビルドは署名・公証されておらず、Intel向けのインストーラーもありません。`,
+          `AIによるクリップ検出を初期設定のまま自分のコンピューターの中だけで行いたいなら向きません。READMEによれば、CodexによるChatGPTサインインまたはAPI接続が必要で、選んだプロバイダーに文字起こしのテキストとサンプリングしたフレームが送られます（FAQによれば、代わりにAPIのベースURLをLM StudioやOllamaなどのOpenAI互換のローカルサーバーに設定することもできます）。「Local captions only」モードならAI接続は不要です。[インストールのメモ](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md)によれば、WindowsとmacOSのビルドはコード署名されておらず、Intel Mac向けのインストーラーもありません。`,
         ],
       },
       pick_concat: {
@@ -1453,11 +1453,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: WindowsとLinux向けのGPL-3.0のGPUアップスケーラー`,
+        title: `${toolOf('vapourkit').name}: Windows向けのGPL-3.0のGPUアップスケーラー（Linuxはテスト版）`,
         content: [
-          `**VapourkitはVapourSynthとAIモデルで動画をアップスケールして補正するアプリケーションで、[リポジトリ](https://github.com/Kim2091/vapourkit)はアプリ本体にGPL-3.0ライセンスを示しています。** READMEにはx64のWindows 10または11、またはLinuxのAppImage、NVIDIA 16シリーズ以降向けのTensorRT、DirectX 12対応GPU向けのDirectML、一部のAMDカード向けのMIGraphXが載っており、8GB以上のRAMと6GB以上のVRAMを推奨しています。`,
+          `**VapourkitはVapourSynthとAIモデルで動画をアップスケールして補正するアプリケーションで、[リポジトリ](https://github.com/Kim2091/vapourkit)はアプリ本体にGPL-3.0ライセンスを示しています。** READMEにはx64のWindows 10または11と、ナイトリーのテスト版に限ってLinuxのAppImage、NVIDIA 16シリーズ以降向けのTensorRT、DirectX 12対応GPU向けのDirectML、一部のAMDカード向けのMIGraphXが載っており、8GB以上のRAMと6GB以上のVRAMを推奨しています。`,
           `${factsLine('vapourkit', 'ja', LABELS.ja)}`,
-          `Macを使う場合（READMEには載っていません）や、ワンクリックのインストールを望む場合は向きません。初回起動のStart Setup手順で依存ファイルをダウンロードし、READMEは10〜15GBの空き容量を求めています。モデルのライセンスはアプリとは別で、READMEはドキュメントを参照するよう案内しているため、商用利用の前に読んでください。`,
+          `Macを使う場合（READMEには載っていません）や、ワンクリックのインストールを望む場合は向きません。初回起動のStart Setup手順で依存ファイルをダウンロードし、READMEは10〜15GBの空き容量を求めています。Vapourkitの[ドキュメント](https://www.vapourkit.app/models/licensing/)によると、同梱モデルはそれぞれ独自のライセンスで、大半はアプリのGPL-3.0とは別のCC BY-NC-SA 4.0なので、商用利用の前に各モデルを確認してください。`,
         ],
       },
       picksTable: {
@@ -1473,10 +1473,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**まず作業を決めます。** タイムライン編集、クリップの切り出し、画面録画、アップスケールはそれぞれ別の作業で、ほとんどの候補はそのうち1つか2つをカバーします。`,
           `**ライセンス系統が求めることを知ります。** [choosealicense.com](https://choosealicense.com/licenses/mit/)によれば、MITライセンスは寛容型で、著作権表示とライセンス表示の保持だけを求めます。[GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/)と[AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/)はコピーレフト型で、改変版のソースコード全体を同じライセンスで公開するよう求めます。アプリを改変したり他の人に提供したりする前にライセンス本文を読んでください。法的助言ではありません。`,
-          `**各アプリが挙げているOSを確認します。** ShotcutとKdenliveはWindows、Mac、Linux、ConcatはさらにAndroidを挙げ、CutawanはWindows、Apple silicon Mac、Linux、VapourkitはWindowsとLinuxを挙げ、FunClipはローカルのWebページを持つPythonプロジェクトでREADMEにOSの記載はありません。`,
+          `**各アプリが挙げているOSを確認します。** ShotcutとKdenliveはWindows、Mac、Linux、ConcatはさらにAndroidを挙げ、CutawanはWindows、Apple silicon Mac、Linux、VapourkitはWindowsと、ナイトリーのテスト版としてLinuxを挙げ、FunClipはローカルのWebページを持つPythonプロジェクトで、インストールガイドはLinux（CPU）で検証されており、WindowsとmacOSは別途検証が必要とあります。`,
           `**AIの動作場所を確認します。** オープンソースであることは、処理がどこで行われるかを何も示しません。AutoClip、Cutawan、FunClipはクリップ検出にクラウドの任意手順があると説明しており、「動作環境」列にはローカルまたはハイブリッドが表示されます。`,
-          `**署名の状況を見ます。** READMEによれば、AutoClipのWindows x64ビルド、OpenScreenのWindows .exe、CutawanのmacOSビルド、ConcatのWindowsビルドは署名されていません。開発元のページかGitHub Releasesからだけダウンロードし、OSの警告を読んでから進めてください。`,
-          `**最初のダウンロードを見込んでおきます。** Shotcutのリリースノートは音声モデルが同梱されないと述べ、Kdenliveは約2GBのWhisper依存ファイルを提案し、FunClipは最初のモデルダウンロードにネットワーク接続が必要で、Vapourkitは初回起動時に依存ファイルをダウンロードします。`,
+          `**署名の状況を見ます。** READMEとインストールのメモによれば、AutoClipのWindows x64ビルド、OpenScreenの単体のWindows .exe、CutawanのWindowsとmacOSのビルド、ConcatのWindowsビルドは署名されていません。開発元のページかGitHub Releasesからだけダウンロードし、OSの警告を読んでから進めてください。`,
+          `**最初のダウンロードを見込んでおきます。** Shotcutのリリースノートは音声モデルが同梱されないと述べ、Kdenliveは約2GBのWhisper依存ファイルを提案し、FunClipは最初のモデルダウンロードにネットワーク接続が必要で、OpenScreenは初回起動時に約264 MBのWhisperモデルをダウンロードし、Cutawanのローカル字幕にはPython 3.10以降と、セットアップウィザードがインストールできる音声モデルが必要で、Vapourkitは初回起動時に依存ファイルをダウンロードします。`,
           `**更新日を確認します。** 3か月以上更新がないアプリには、ディレクトリのタイルと、候補の場合はこのページにも警告が表示されます。`,
         ],
       },
@@ -1500,10 +1500,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある間違い`,
         items: [
           `**「コードが見える」ことを「オープンソース」と取り違える。** ソースを公開しても条件を加えるライセンスがあります。BaoCutの[README](https://github.com/jimliu/baocut)は自社のライセンスをsource-availableと呼んでいるため、このリストには載せていません。表記を信用する前に開発元のライセンスページを開いてください。表にはディレクトリ記録の表記が表示されます。`,
-          `**「オープンソース」を「監査済み」や「プライベート」と受け取る。** ライセンスはコードで何ができるかを示すもので、誰かが確認したことも処理がどこで動くかも示しません。[AutoClipのREADME](https://github.com/zhouxiaoka/autoclip)はクラウド分析が文字起こしのテキストを送り、クラウド音声認識が音声をアップロードすると述べ、[FunClipのREADME](https://github.com/modelscope/FunClip)はLLMによるクリップ選択がプロンプトと字幕テキストを選んだサービスに送ると述べています。これは一般的な情報であり、安全性の保証ではありません。`,
-          `**アプリのライセンスとモデルのライセンスを混同する。** アプリのライセンスはアプリ本体に適用されます。FunClipのREADMEはモデルの重みがそれぞれのモデルページの条件に従うと述べ、[VapourkitのREADME](https://github.com/Kim2091/vapourkit)はモデルのライセンスについてドキュメントを参照するよう案内し、[FrameShiftのREADME](https://github.com/Gaurox/FrameShift)は任意のBRIAの重みに非商用の条件を付けています。モデルのページも確認してください。`,
+          `**「オープンソース」を「監査済み」や「プライベート」と受け取る。** ライセンスはコードで何ができるかを示すもので、誰かが確認したことも処理がどこで動くかも示しません。[AutoClipのREADME](https://github.com/zhouxiaoka/autoclip)はクラウド分析が文字起こしのテキストを送り、クラウド音声認識が音声をアップロードすると述べ、そのプライバシーページは匿名の利用状況の分析が初期設定で有効だと述べ、[FunClipのREADME](https://github.com/modelscope/FunClip)はLLMによるクリップ選択がプロンプトと字幕テキストを選んだサービスに送ると述べています。これは一般的な情報であり、安全性の保証ではありません。`,
+          `**アプリのライセンスとモデルのライセンスを混同する。** アプリのライセンスはアプリ本体に適用されます。FunClipのREADMEはモデルの重みがそれぞれのモデルページの条件に従うと述べ、[Vapourkitのドキュメント](https://www.vapourkit.app/models/licensing/)は同梱モデルの大半が非商用のCC BY-NC-SA 4.0だと述べ、[FrameShiftのREADME](https://github.com/Gaurox/FrameShift)は任意のBRIAの重みに非商用の条件を付けています。モデルのページも確認してください。`,
           `**コピーレフトの条件を読み飛ばす。** Shotcut、Kdenlive、Vapourkitが使うGPL-3.0と、ConcatがAGPL-3.0-or-laterの形で使うAGPL-3.0は、[choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)によれば、改変版のソースコード全体を同じライセンスで公開するよう求めます。アプリを改変したり他の人に提供したりするつもりなら、ライセンス本文を読んでください。法的助言ではありません。`,
-          `**出どころの分からない署名なしのインストーラーを実行する。** AutoClip、OpenScreen、Cutawan、ConcatのREADMEは、一部のビルドが署名されていないと述べています。開発元のページかGitHub Releasesからだけダウンロードし、OSの警告を読んでから進めてください。`,
+          `**出どころの分からない署名なしのインストーラーを実行する。** AutoClip、OpenScreen、Cutawan、ConcatのREADMEとインストールのメモは、一部のビルドが署名されていないと述べています。開発元のページかGitHub Releasesからだけダウンロードし、OSの警告を読んでから進めてください。`,
           `**バックアップなしでAIエージェントに編集させる。** ConcatのREADMEは組み込みのMCPサーバーを、OpenScreenのREADMEはAI編集アシスタントを挙げています。元の映像とプロジェクトのコピーを保管し、こうした機能は必要なときだけオンにして、書き出す前に変更内容を確認してください。`,
           `**更新日を無視する。** 何か月も変更のないアプリは、メンテナンスされていない可能性があります。`,
         ],
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `オープンソースのローカルAI動画編集アプリで一番よいのはどれですか。`, a: `OS、作業内容、ライセンス系統によります。ShotcutとKdenlive（GPL-3.0）はWindows、Mac、Linuxで音声認識字幕を使える編集アプリ、AutoClip、Cutawan、FunClip（MIT）はクリップを切り出し、OpenScreen（MIT）は画面を録画し、Concat（AGPL-3.0-or-later）は端末上で字幕を作るベータ版エディター、Vapourkit（GPL-3.0）はアップスケールします。上の各候補にそれぞれの理由があります。` },
           { q: `これらのアプリはどのライセンスを使っていますか。`, a: `各リポジトリによれば、Shotcut、Kdenlive、VapourkitはGPL-3.0、AutoClip、OpenScreen、FunClip、CutawanはMIT、ConcatはAGPL-3.0-or-laterです。[choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/)によれば、MITは寛容型で、GPL-3.0とAGPL-3.0はコピーレフト型であり、改変版のソースコード全体の公開を求めます。アプリがダウンロードするモデルには別のライセンスがあります。` },
           { q: `オープンソースならプライベートということですか。`, a: `いいえ。ライセンスはコードに関するもので、処理がどこで動くかは示しません。AutoClip、Cutawan、FunClipはクリップ検出にクラウドの任意手順があると説明し、OpenScreenのAI編集アシスタントは自分のプロバイダーキーが必要なので、各候補と「動作環境」列を確認してください。` },
-          { q: `これらのうちWindows、Mac、Linuxで動くのはどれですか。`, a: `開発元によれば、Shotcut、Kdenlive、Concatは3つすべてを挙げ、ConcatはさらにAndroidも挙げています。OpenScreenは3つ向けのパッケージを載せ、CutawanはWindows、Apple silicon Mac、Linux、AutoClipはWindowsとApple silicon Macのデスクトップアプリに加えてLinux向けのDocker、VapourkitはWindowsとLinuxを挙げています。FunClipはローカルのWebページを持つPythonプロジェクトで、READMEにOSの記載はありません。` },
+          { q: `これらのうちWindows、Mac、Linuxで動くのはどれですか。`, a: `開発元によれば、Shotcut、Kdenlive、Concatは3つすべてを挙げ、ConcatはさらにAndroidも挙げています。OpenScreenは3つ向けのパッケージを載せ、CutawanはWindows、Apple silicon Mac、Linux、AutoClipはWindowsとApple silicon Macのデスクトップアプリに加えてLinux向けのDocker、VapourkitはWindowsと、ナイトリーのテスト版としてLinuxを挙げています。FunClipはローカルのWebページを持つPythonプロジェクトで、インストールガイドはLinux（CPU）で検証されており、WindowsとmacOSは別途検証が必要とあります。` },
           { q: `これらのうち自分のコンピューターで動画に字幕を付けられるのはどれですか。`, a: `開発元によれば、Shotcutはwhisper.cppを基にしたSpeech to Text、KdenliveはVOSKとWhisper、OpenScreenは端末上での字幕の文字起こし、Concatは自分のマシン上で字幕を作成、AutoClipはWhisperまたはSenseVoice、Cutawanはfaster-whisper、FunClipはFunASRを使います。いくつかは先に音声モデルをダウンロードします。詳細は上の各候補に書いてあります。` },
           { q: `DaVinci Resolve、Premiere Pro、CapCutはこのリストにありますか。`, a: `ありません。このリストは、開発元がコードをオープンソースライセンスで公開しているアプリを扱います。DaVinci Resolve Studioは記録ではプロプライエタリで、[全端末向けの動画編集リスト](/ja/power-local-llm/best-local-ai-video-editing-apps)に載っています。AdobeのエディターとCapCutにはPromptQuorumのレビューがないため、PromptQuorumはそれらの情報を持たず、比較も行いません。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるどのリンクも手数料を生みません。` },
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `这取决于你的系统、任务和你能接受的许可证类型。Shotcut 和 Kdenlive（GPL-3.0）是支持语音识别字幕、可在 Windows、Mac 和 Linux 上使用的编辑器，AutoClip、Cutawan 和 FunClip（MIT）切出短片，OpenScreen（MIT）录制屏幕，Concat（AGPL-3.0-or-later）是在设备上生成字幕的测试版编辑器，Vapourkit（GPL-3.0）在你自己的 GPU 上放大画质。`,
         bullets: [
           `Copyleft 型 GPL-3.0：Shotcut、Kdenlive 和 Vapourkit。宽松型 MIT：AutoClip、OpenScreen、FunClip 和 Cutawan。Copyleft 型 AGPL-3.0-or-later：Concat。`,
-          `支持 Windows、Mac 和 Linux：Shotcut、Kdenlive 和 Concat。支持 Windows 和 Linux：Vapourkit。`,
+          `支持 Windows、Mac 和 Linux：Shotcut、Kdenlive 和 Concat。支持 Windows（Linux 仅提供每夜测试版）：Vapourkit。`,
           `把长录像变成带字幕的短片：AutoClip 和 Cutawan；按转写文字剪辑则用 FunClip。`,
           `在设备上生成字幕的录屏演示：OpenScreen。`,
           `其他设备：[Mac 版](/zh/power-local-llm/best-local-ai-video-editing-apps-for-mac)和 [Windows 版](/zh/power-local-llm/best-local-ai-video-editing-apps-for-windows)视频剪辑榜单。`,
@@ -1627,7 +1627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: 按转写内容剪视频的自托管 MIT 工具`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: 用于带字幕竖屏短片的 MIT 桌面应用`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: 在设备上生成字幕的 AGPL-3.0-or-later 测试版编辑器`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: 适用于 Windows 和 Linux 的 GPL-3.0 GPU 画质放大工具`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: 适用于 Windows 的 GPL-3.0 GPU 画质放大工具（Linux 为测试版）`, anchor: 'pick-vapourkit' },
       { label: `8款推荐应用对比`, anchor: 'picks-table' },
       { label: `按任务、许可证类型、系统和 AI 运行位置来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款开源视频剪辑应用`, anchor: 'all-apps' },
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `“开源”是指开发者以常见许可证公开代码。MIT 属于宽松型，GPL-3.0 和 AGPL-3.0 属于 Copyleft，要求以相同许可证公开修改版的完整源代码。许可证不说明代码是否经过审计，也不说明工作在哪里运行，应用下载的模型有各自的许可证。` },
         ],
         items: [
-          `适用于 Windows、Mac 和 Linux 的 GPL-3.0 编辑器：${reviewLink('shotcut', 'zh')} 和 ${reviewLink('kdenlive', 'zh')}。适用于 Windows 和 Linux 的 GPL-3.0 画质放大工具：${reviewLink('vapourkit', 'zh')}。`,
+          `适用于 Windows、Mac 和 Linux 的 GPL-3.0 编辑器：${reviewLink('shotcut', 'zh')} 和 ${reviewLink('kdenlive', 'zh')}。适用于 Windows 的 GPL-3.0 画质放大工具（Linux 仅提供每夜测试版）：${reviewLink('vapourkit', 'zh')}。`,
           `MIT 许可的短片和录屏工具：${reviewLink('autoclip', 'zh')}、${reviewLink('cutawan', 'zh')}、${reviewLink('funclip', 'zh')} 和 ${reviewLink('openscreen', 'zh')}。`,
           `在设备上生成字幕的 AGPL-3.0-or-later 测试版编辑器：${reviewLink('concat', 'zh')}。`,
           `请确认 AI 在哪里运行：AutoClip、Cutawan 和 FunClip 都说明寻找短片的步骤可以选用云端。`,
@@ -1663,7 +1663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**在 MIT 许可下把长录像切成带字幕的短片：**使用本地模型的 ${reviewLink('autoclip', 'zh')}、使用本地字幕的 ${reviewLink('cutawan', 'zh')}，或在本地网页中按转写文字剪辑的 ${reviewLink('funclip', 'zh')}。`,
           `**在设备上生成字幕的录屏和演示：**${reviewLink('openscreen', 'zh')}（MIT）。`,
           `**带设备上字幕、语音和 MCP 服务器的测试版编辑器：**${reviewLink('concat', 'zh')}（AGPL-3.0-or-later）。`,
-          `**在自己的 GPU 上放大视频：**${reviewLink('vapourkit', 'zh')}（GPL-3.0，Windows 和 Linux），或 ${reviewLink('frameshift', 'zh')}，一款 GPL v3 的 Windows 应用，其可选的 BRIA 抠图模型权重仅限非商业用途。`,
+          `**在自己的 GPU 上放大视频：**${reviewLink('vapourkit', 'zh')}（GPL-3.0，Windows，Linux 为每夜测试版），或 ${reviewLink('frameshift', 'zh')}，一款 GPL v3 的 Windows 应用，其可选的 BRIA 抠图模型权重仅限非商业用途。`,
           `**由智能体操作、带开源版的编辑器：**${reviewLink('openchatcut', 'zh')}（AGPL-3.0-or-later），其 README 把本地模型列在另行提供的 Pro 版中。`,
           `**其他设备或条件：**[Mac 版](/zh/power-local-llm/best-local-ai-video-editing-apps-for-mac)和 [Windows 版](/zh/power-local-llm/best-local-ai-video-editing-apps-for-windows)视频剪辑榜单。`,
         ],
@@ -1683,25 +1683,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive 是一款时间线编辑器，其[仓库](https://github.com/KDE/kdenlive)标明 GPL-3.0 许可证，[下载页面](https://kdenlive.org/download/)列出了 Windows、Linux 和 macOS（Apple silicon 与 Intel）版本。** [厂商网站](https://kdenlive.org)介绍了用于字幕的自动转写，[语音识别文档](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)列出 VOSK 和 Whisper 两种引擎，并说明模型需在使用前下载。`,
           `${factsLine('kdenlive', 'zh', LABELS.zh)}`,
-          `如果你想免设置直接生成字幕，就不适合：文档要求在 Windows 上安装 Python，切换到 Whisper 时 Kdenlive 会提示约 2 GB 的依赖，GPU 识别需要支持 CUDA 的 NVIDIA GPU。下载页面给出的当前 Mac 版最低要求是 macOS 14.4。`,
+          `如果你想免设置直接生成字幕，就不适合：文档要求在 Windows 上安装 Python，切换到 Whisper 时 Kdenlive 会提示约 2 GB 的依赖，GPU 识别需要支持 CUDA 的 GPU。下载页面给出的当前 Mac 版最低要求是 macOS 14.4。`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: 把长视频切成带字幕短片的 MIT 应用`,
         content: [
-          `**AutoClip 是一款免费应用，把长视频变成带字幕的短片，其[仓库](https://github.com/zhouxiaoka/autoclip)在 README、徽章和侧边栏中标明 MIT 许可证。** README 列出了 Windows 10 或 11 和 Apple silicon Mac 的桌面应用，以及适用于 Linux 和 Intel Mac 的 Docker 方式，并说明可搭配 Ollama 或 LM Studio 加 Whisper 或 SenseVoice 离线运行，剪切和渲染都在你的电脑上完成。`,
+          `**AutoClip 是一款免费应用，把长视频变成带字幕的短片，其[仓库](https://github.com/zhouxiaoka/autoclip)在 README、徽章和侧边栏中标明 MIT 许可证。** README 列出了 Windows 10 或 11 和 Apple silicon Mac 的桌面应用，以及适用于 Linux 和 Intel Mac 的 Docker 方式，并说明可搭配 Ollama 或 LM Studio 加 Whisper 或 SenseVoice 离线运行，剪切和渲染都在你的电脑上完成。[v1.8.3 发布说明](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3)称，没有字幕的视频会在首次使用时下载约 220 MB 的本地转写组件。`,
           `${factsLine('autoclip', 'zh', LABELS.zh)}`,
-          `如果你想要时间线编辑器或已签名的 Windows 安装程序，就不适合：README 说明 Windows x64 版本未签名。它还说明云端分析会发送转写文字、云端语音识别会上传音频，因此处理私密素材时请保持选用本地模型。`,
+          `如果你想要时间线编辑器或已签名的 Windows 安装程序，就不适合：README 说明 Windows x64 版本未签名。它还说明云端分析会发送转写文字、云端语音识别会上传音频；其[隐私页面](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md)（开发者标注为草稿）还说明，云端视觉模型会收到抽样画面，匿名使用统计处于启用状态、崩溃报告默认开启，两者都可在设置中关闭，因此处理私密素材时请保持选用本地模型。`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: 在设备上生成字幕的 MIT 录屏应用`,
         content: [
-          `**OpenScreen 是一款录屏和演示编辑应用，其 [README](https://github.com/getopenscreen/openscreen) 说明它采用 MIT 许可证，并以相同许可证延续了一个已归档的原项目。** README 列出了 Windows、macOS 13 或更新版本和 Linux 的安装包，并说明字幕在设备上转写、无需上传，离线也能使用。`,
+          `**OpenScreen 是一款录屏和演示编辑应用，其 [README](https://github.com/getopenscreen/openscreen) 说明它采用 MIT 许可证，并以相同许可证延续了一个已归档的原项目。** README 列出了 Windows、macOS 13 或更新版本和 Linux 的安装包，并说明字幕在设备上转写、无需上传，离线也能使用；[厂商文档](https://getopenscreen.com/docs/captions/)补充说，约 264 MB 的 Whisper 模型会在首次运行时下载一次。`,
           `${factsLine('openscreen', 'zh', LABELS.zh)}`,
-          `如果你主要剪辑摄像机素材，就不适合，因为厂商把它描述为录屏和演示编辑应用。README 说明 Windows 的 .exe 未做代码签名，因此 SmartScreen 会发出警告，而 AI 编辑助手需要你自己的服务商密钥，默认关闭。`,
+          `如果你主要剪辑摄像机素材，就不适合，因为厂商把它描述为录屏和演示编辑应用。README 说明独立的 Windows .exe 未做代码签名，因此 SmartScreen 会发出警告，并建议改用 Microsoft Store 版本；AI 编辑助手还需要你自己的服务商密钥，默认关闭。`,
         ],
       },
       pick_funclip: {
@@ -1710,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip 是一款按所选转写文字或说话人剪切视频的工具，其 [README](https://github.com/modelscope/FunClip) 说明源代码采用 MIT 许可证，模型权重则遵循各自模型页面上的条款。** 你把它作为 Python 项目运行，在自己的电脑上打开一个 Gradio 网页，FunASR 语音识别在你的机器上运行，剪出的片段可以带或不带烧录字幕导出。`,
           `${factsLine('funclip', 'zh', LABELS.zh)}`,
-          `如果你想要桌面安装程序或时间线，就不适合：它通过命令行启动，README 提供了 Windows 和 Linux 的故障排查指南，但没有 macOS 的步骤。首次下载模型需要联网，可选的 LLM 选段会把提示词和字幕文字发送到你选择的服务，手动剪辑则不需要密钥。`,
+          `如果你想要桌面安装程序或时间线，就不适合：它通过命令行启动，其[安装指南](https://github.com/modelscope/FunClip/blob/main/docs/installation.md)在 Linux（CPU）上经过验证，并说明 Windows 和 macOS 的硬件与驱动组合需要另行验证。首次下载模型需要联网，可选的 LLM 选段会把提示词和字幕文字发送到你选择的服务，手动剪辑则不需要密钥。`,
         ],
       },
       pick_cutawan: {
@@ -1719,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan 是一款免费桌面应用，把长视频切成带字幕的竖屏短片，其[仓库](https://github.com/JeremySNR/cutawan)在 About 一栏、README 和常见问题中标明 MIT 许可证。** README 列出了 Windows 安装程序、适用于 Apple silicon 的 macOS 版本和 Linux AppImage，并说明剪辑、字幕样式和导出都在你的电脑上运行，使用 faster-whisper 时转写也在本地完成。`,
           `${factsLine('cutawan', 'zh', LABELS.zh)}`,
-          `如果你希望 AI 寻找短片的步骤也留在自己的电脑上，就不适合：README 说明它需要通过 Codex 登录 ChatGPT 或使用 API 连接，会把转写文字和抽样帧发送给你选择的服务商，而“Local captions only”模式不需要 AI 连接。macOS 版本未签名也未公证，也没有 Intel 安装程序。`,
+          `如果你希望 AI 寻找短片的步骤默认也留在自己的电脑上，就不适合：README 说明它需要通过 Codex 登录 ChatGPT 或使用 API 连接，会把转写文字和抽样帧发送给你选择的服务商（据常见问题，你也可以把 API 基础地址改为 LM Studio 或 Ollama 等兼容 OpenAI 的本地服务器），而“Local captions only”模式不需要 AI 连接。据[安装说明](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md)，Windows 和 macOS 版本都未做代码签名，也没有适用于 Intel Mac 的安装程序。`,
         ],
       },
       pick_concat: {
@@ -1733,11 +1733,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: 适用于 Windows 和 Linux 的 GPL-3.0 GPU 画质放大工具`,
+        title: `${toolOf('vapourkit').name}: 适用于 Windows 的 GPL-3.0 GPU 画质放大工具（Linux 为测试版）`,
         content: [
-          `**Vapourkit 是一款借助 VapourSynth 和 AI 模型放大并增强视频的应用程序，其[仓库](https://github.com/Kim2091/vapourkit)为应用本身标明 GPL-3.0 许可证。** README 列出了 x64 的 Windows 10 或 11 或 Linux AppImage、面向 NVIDIA 16 系列或更新显卡的 TensorRT、面向支持 DirectX 12 的 GPU 的 DirectML 以及面向部分 AMD 显卡的 MIGraphX，并建议 8 GB 或更多内存和 6 GB 或更多显存。`,
+          `**Vapourkit 是一款借助 VapourSynth 和 AI 模型放大并增强视频的应用程序，其[仓库](https://github.com/Kim2091/vapourkit)为应用本身标明 GPL-3.0 许可证。** README 列出了 x64 的 Windows 10 或 11，以及仅作为每夜测试版提供的 Linux AppImage、面向 NVIDIA 16 系列或更新显卡的 TensorRT、面向支持 DirectX 12 的 GPU 的 DirectML 以及面向部分 AMD 显卡的 MIGraphX，并建议 8 GB 或更多内存和 6 GB 或更多显存。`,
           `${factsLine('vapourkit', 'zh', LABELS.zh)}`,
-          `如果你用 Mac（README 没有列出），或想要一键安装，就不适合：首次启动会通过 Start Setup 步骤下载依赖，README 要求 10 到 15 GB 的可用空间。模型的许可证与应用本身分开，README 让读者去看它的文档，商用前请先阅读。`,
+          `如果你用 Mac（README 没有列出），或想要一键安装，就不适合：首次启动会通过 Start Setup 步骤下载依赖，README 要求 10 到 15 GB 的可用空间。据 Vapourkit 的[文档](https://www.vapourkit.app/models/licensing/)，内置模型各有自己的许可证，大多采用 CC BY-NC-SA 4.0，与应用本身的 GPL-3.0 分开，商用前请逐个核对模型。`,
         ],
       },
       picksTable: {
@@ -1753,10 +1753,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**先确定任务。** 时间线剪辑、切出短片、录制屏幕和放大画质是不同的任务，大多数推荐只涵盖其中一两项。`,
           `**了解许可证类型的要求。** 据 [choosealicense.com](https://choosealicense.com/licenses/mit/)，MIT 许可证属于宽松型，只要求保留版权和许可证声明，而 [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) 和 [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) 属于 Copyleft，要求以相同许可证公开修改版的完整源代码。修改应用或把它提供给他人之前，请先阅读许可证文本；这不构成法律意见。`,
-          `**核对每款应用所列的系统。** Shotcut 和 Kdenlive 列出 Windows、Mac 和 Linux，Concat 还列出 Android，Cutawan 列出 Windows、Apple silicon Mac 和 Linux，Vapourkit 列出 Windows 和 Linux，FunClip 是带本地网页的 Python 项目，其 README 没有列出系统。`,
+          `**核对每款应用所列的系统。** Shotcut 和 Kdenlive 列出 Windows、Mac 和 Linux，Concat 还列出 Android，Cutawan 列出 Windows、Apple silicon Mac 和 Linux，Vapourkit 列出 Windows 以及作为每夜测试版的 Linux，FunClip 是带本地网页的 Python 项目，其安装指南在 Linux（CPU）上经过验证，并说明 Windows 和 macOS 需要另行验证。`,
           `**确认 AI 在哪里运行。** 开源并不说明处理发生在哪里。AutoClip、Cutawan 和 FunClip 都说明寻找短片的步骤可以选用云端，“运行方式”一列显示本地或混合。`,
-          `**留意签名情况。** 据 README，AutoClip 的 Windows x64 版本、OpenScreen 的 Windows .exe、Cutawan 的 macOS 版本和 Concat 的 Windows 版本都未签名；请只从厂商页面或 GitHub Releases 下载，并先阅读系统的警告再继续。`,
-          `**为首次下载留出时间。** Shotcut 的发布说明称语音模型不随安装包提供，Kdenlive 会提示约 2 GB 的 Whisper 依赖，FunClip 首次下载模型需要联网，Vapourkit 首次启动会下载依赖。`,
+          `**留意签名情况。** 据 README 和安装说明，AutoClip 的 Windows x64 版本、OpenScreen 的独立 Windows .exe、Cutawan 的 Windows 和 macOS 版本以及 Concat 的 Windows 版本都未签名；请只从厂商页面或 GitHub Releases 下载，并先阅读系统的警告再继续。`,
+          `**为首次下载留出时间。** Shotcut 的发布说明称语音模型不随安装包提供，Kdenlive 会提示约 2 GB 的 Whisper 依赖，FunClip 首次下载模型需要联网，OpenScreen 首次运行会下载约 264 MB 的 Whisper 模型，Cutawan 的本地字幕需要 Python 3.10 或更新版本以及设置向导可安装的语音模型，Vapourkit 首次启动会下载依赖。`,
           `**查看更新日期。** 超过三个月没有更新的应用，会在目录卡片上显示警告，属于推荐的应用也会在本页显示。`,
         ],
       },
@@ -1780,10 +1780,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见错误`,
         items: [
           `**把“代码可见”当成“开源”。** 有些许可证公开源代码，却附加了条件：BaoCut 的 [README](https://github.com/jimliu/baocut) 把自己的许可证称为 source-available，所以它不在本榜单中。依赖某个标注之前，请先打开厂商的许可证页面；表格显示的是目录记录中的标注。`,
-          `**把“开源”理解为“经过审计”或“私密”。** 许可证说明你能用代码做什么，不说明是否有人审查过，也不说明工作在哪里运行：[AutoClip 的 README](https://github.com/zhouxiaoka/autoclip) 说明云端分析会发送转写文字、云端语音识别会上传音频，[FunClip 的 README](https://github.com/modelscope/FunClip) 说明 LLM 选段会把提示词和字幕文字发送到你选择的服务。这是一般性信息，不是安全保证。`,
-          `**混淆应用许可证和模型许可证。** 应用的许可证只适用于应用本身。FunClip 的 README 说明模型权重遵循各自模型页面上的条款，[Vapourkit 的 README](https://github.com/Kim2091/vapourkit) 让读者去看文档了解模型许可证，[FrameShift 的 README](https://github.com/Gaurox/FrameShift) 则给其可选的 BRIA 权重设置了非商业条款；请同时查看模型的页面。`,
+          `**把“开源”理解为“经过审计”或“私密”。** 许可证说明你能用代码做什么，不说明是否有人审查过，也不说明工作在哪里运行：[AutoClip 的 README](https://github.com/zhouxiaoka/autoclip) 说明云端分析会发送转写文字、云端语音识别会上传音频，其隐私页面称匿名使用统计默认启用，[FunClip 的 README](https://github.com/modelscope/FunClip) 说明 LLM 选段会把提示词和字幕文字发送到你选择的服务。这是一般性信息，不是安全保证。`,
+          `**混淆应用许可证和模型许可证。** 应用的许可证只适用于应用本身。FunClip 的 README 说明模型权重遵循各自模型页面上的条款，[Vapourkit 的文档](https://www.vapourkit.app/models/licensing/)称其内置模型大多采用非商业的 CC BY-NC-SA 4.0 许可证，[FrameShift 的 README](https://github.com/Gaurox/FrameShift) 则给其可选的 BRIA 权重设置了非商业条款；请同时查看模型的页面。`,
           `**忽视 Copyleft 的条件。** 据 [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)，Shotcut、Kdenlive 和 Vapourkit 使用的 GPL-3.0，以及 Concat 以 AGPL-3.0-or-later 形式使用的 AGPL-3.0，都要求以相同许可证公开修改版的完整源代码。如果你打算修改应用或把它提供给他人，请阅读许可证文本；这不构成法律意见。`,
-          `**运行来源不明的未签名安装程序。** AutoClip、OpenScreen、Cutawan 和 Concat 的 README 都说明其部分版本未签名；请只从厂商页面或 GitHub Releases 下载，并先阅读系统的警告再继续。`,
+          `**运行来源不明的未签名安装程序。** AutoClip、OpenScreen、Cutawan 和 Concat 的 README 和安装说明都说明其部分版本未签名；请只从厂商页面或 GitHub Releases 下载，并先阅读系统的警告再继续。`,
           `**不做备份就让 AI 智能体剪辑。** Concat 的 README 列出内置 MCP 服务器，OpenScreen 的 README 列出 AI 编辑助手；请保留原始素材和项目副本，只在需要时开启这类功能，并在导出前检查改动。`,
           `**无视更新日期。** 数月没有变化的应用可能已停止维护。`,
         ],
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `最好的开源本地 AI 视频剪辑应用是哪一款？`, a: `这取决于系统、任务和许可证类型。Shotcut 和 Kdenlive（GPL-3.0）是支持语音识别字幕、可在 Windows、Mac 和 Linux 上使用的编辑器，AutoClip、Cutawan 和 FunClip（MIT）切出短片，OpenScreen（MIT）录制屏幕，Concat（AGPL-3.0-or-later）是在设备上生成字幕的测试版编辑器，Vapourkit（GPL-3.0）放大画质。上面的各项推荐写明了理由。` },
           { q: `这些应用使用哪些许可证？`, a: `据它们的仓库，Shotcut、Kdenlive 和 Vapourkit 使用 GPL-3.0，AutoClip、OpenScreen、FunClip 和 Cutawan 使用 MIT，Concat 使用 AGPL-3.0-or-later。据 [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/)，MIT 属于宽松型，GPL-3.0 和 AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码。应用下载的模型有各自的许可证。` },
           { q: `开源等于私密吗？`, a: `不等于。许可证针对代码，不说明工作在哪里运行。AutoClip、Cutawan 和 FunClip 都说明寻找短片的步骤可以选用云端，OpenScreen 的 AI 编辑助手需要你自己的服务商密钥，所以请核对每个推荐和“运行方式”一列。` },
-          { q: `这些应用中哪些能在 Windows、Mac 和 Linux 上运行？`, a: `据厂商，Shotcut、Kdenlive 和 Concat 三个系统都列出，Concat 还列出 Android。OpenScreen 列出这三个系统的安装包，Cutawan 列出 Windows、Apple silicon Mac 和 Linux，AutoClip 列出 Windows 和 Apple silicon Mac 的桌面应用以及适用于 Linux 的 Docker，Vapourkit 列出 Windows 和 Linux。FunClip 是带本地网页的 Python 项目，其 README 没有列出系统。` },
+          { q: `这些应用中哪些能在 Windows、Mac 和 Linux 上运行？`, a: `据厂商，Shotcut、Kdenlive 和 Concat 三个系统都列出，Concat 还列出 Android。OpenScreen 列出这三个系统的安装包，Cutawan 列出 Windows、Apple silicon Mac 和 Linux，AutoClip 列出 Windows 和 Apple silicon Mac 的桌面应用以及适用于 Linux 的 Docker，Vapourkit 列出 Windows 以及作为每夜测试版的 Linux。FunClip 是带本地网页的 Python 项目，其安装指南在 Linux（CPU）上经过验证，并说明 Windows 和 macOS 需要另行验证。` },
           { q: `这些应用中哪些可以在我自己的电脑上给视频加字幕？`, a: `据厂商，Shotcut 提供基于 whisper.cpp 的 Speech to Text，Kdenlive 提供 VOSK 和 Whisper，OpenScreen 在设备上转写字幕，Concat 在你的机器上生成字幕，AutoClip 使用 Whisper 或 SenseVoice，Cutawan 使用 faster-whisper，FunClip 使用 FunASR。其中几个需要先下载语音模型，具体细节见上面的各项推荐。` },
           { q: `DaVinci Resolve、Premiere Pro 或 CapCut 在这个榜单里吗？`, a: `不在。本榜单只涉及厂商以开源许可证公开代码的应用。DaVinci Resolve Studio 在记录中被标为专有软件，列在[适用于所有设备的视频剪辑榜单](/zh/power-local-llm/best-local-ai-video-editing-apps)中；Adobe 的编辑器和 CapCut 没有 PromptQuorum 评测，因此 PromptQuorum 没有关于它们的信息，也不作比较。` },
           { q: `PromptQuorum 会从这些链接赚钱吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。` },
@@ -1890,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `Depende de tu sistema, de la tarea y de la familia de licencia que aceptes. Shotcut y Kdenlive (GPL-3.0) son los editores con subtítulos por reconocimiento de voz en Windows, Mac y Linux, AutoClip, Cutawan y FunClip (MIT) cortan clips, OpenScreen (MIT) graba la pantalla, Concat (AGPL-3.0-or-later) es un editor beta con subtítulos en el dispositivo y Vapourkit (GPL-3.0) escala con tu propia GPU.`,
         bullets: [
           `Copyleft GPL-3.0: Shotcut, Kdenlive y Vapourkit. MIT permisiva: AutoClip, OpenScreen, FunClip y Cutawan. Copyleft AGPL-3.0-or-later: Concat.`,
-          `Windows, Mac y Linux: Shotcut, Kdenlive y Concat. Windows y Linux: Vapourkit.`,
+          `Windows, Mac y Linux: Shotcut, Kdenlive y Concat. Windows, con Linux en compilaciones de prueba nocturnas: Vapourkit.`,
           `Grabaciones largas en clips con subtítulos: AutoClip y Cutawan, o FunClip para cortar según el texto de la transcripción.`,
           `Demos de pantalla con subtítulos en el dispositivo: OpenScreen.`,
           `Otros dispositivos: las listas de edición de video para [Mac](/es/power-local-llm/best-local-ai-video-editing-apps-for-mac) y para [Windows](/es/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: Herramienta MIT autoalojada que corta video según la transcripción`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: App de escritorio MIT para clips verticales con subtítulos`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: Editor beta AGPL-3.0-or-later con subtítulos en el dispositivo`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: Escalador por GPU GPL-3.0 para Windows y Linux`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: Escalador por GPU GPL-3.0 para Windows (Linux en prueba)`, anchor: 'pick-vapourkit' },
       { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
       { label: `Elige según la tarea, la familia de licencia, el sistema y dónde se ejecuta la IA`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de código abierto de edición de video del directorio`, anchor: 'all-apps' },
@@ -1927,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `«Código abierto» significa que el fabricante publica el código con una licencia habitual. La MIT es permisiva; la GPL-3.0 y la AGPL-3.0 son copyleft y piden el código fuente completo de una versión modificada con la misma licencia. Una licencia no dice si el código se ha auditado ni dónde se ejecuta el trabajo, y los modelos que descarga una app tienen sus propias licencias.` },
         ],
         items: [
-          `Editores GPL-3.0 en Windows, Mac y Linux: ${reviewLink('shotcut', 'es')} y ${reviewLink('kdenlive', 'es')}. Escalador GPL-3.0 en Windows y Linux: ${reviewLink('vapourkit', 'es')}.`,
+          `Editores GPL-3.0 en Windows, Mac y Linux: ${reviewLink('shotcut', 'es')} y ${reviewLink('kdenlive', 'es')}. Escalador GPL-3.0 en Windows, con compilaciones de prueba nocturnas para Linux: ${reviewLink('vapourkit', 'es')}.`,
           `Herramientas MIT para clips y pantalla: ${reviewLink('autoclip', 'es')}, ${reviewLink('cutawan', 'es')}, ${reviewLink('funclip', 'es')} y ${reviewLink('openscreen', 'es')}.`,
           `Editor beta AGPL-3.0-or-later con subtítulos en el dispositivo: ${reviewLink('concat', 'es')}.`,
           `Comprueba dónde se ejecuta la IA: AutoClip, Cutawan y FunClip describen pasos opcionales en la nube para encontrar clips.`,
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Grabaciones largas cortadas en clips con subtítulos con MIT:** ${reviewLink('autoclip', 'es')} con modelos locales, ${reviewLink('cutawan', 'es')} con subtítulos locales o ${reviewLink('funclip', 'es')} para cortar según el texto de la transcripción en una página web local.`,
           `**Grabaciones de pantalla y demos con subtítulos en el dispositivo:** ${reviewLink('openscreen', 'es')} (MIT).`,
           `**Un editor beta con subtítulos en el dispositivo, voces y servidor MCP:** ${reviewLink('concat', 'es')} (AGPL-3.0-or-later).`,
-          `**Escalar video con tu propia GPU:** ${reviewLink('vapourkit', 'es')} (GPL-3.0, Windows y Linux), o ${reviewLink('frameshift', 'es')}, una app de Windows con GPL v3 cuyos pesos BRIA opcionales para quitar fondos son no comerciales.`,
+          `**Escalar video con tu propia GPU:** ${reviewLink('vapourkit', 'es')} (GPL-3.0, Windows, compilaciones de prueba nocturnas para Linux), o ${reviewLink('frameshift', 'es')}, una app de Windows con GPL v3 cuyos pesos BRIA opcionales para quitar fondos son no comerciales.`,
           `**Un editor que maneja un agente, con edición de código abierto:** ${reviewLink('openchatcut', 'es')} (AGPL-3.0-or-later), cuyo README sitúa los modelos locales en su edición Pro aparte.`,
           `**Otro dispositivo u otra condición:** las listas de edición de video para [Mac](/es/power-local-llm/best-local-ai-video-editing-apps-for-mac) y para [Windows](/es/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
         ],
@@ -1963,25 +1963,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive es un editor de línea de tiempo cuyo [repositorio](https://github.com/KDE/kdenlive) nombra la licencia GPL-3.0 y cuya [página de descargas](https://kdenlive.org/download/) lista versiones para Windows, Linux y macOS, en Apple silicon e Intel.** El [sitio del fabricante](https://kdenlive.org) presenta la transcripción automática para subtítulos, y la [documentación de reconocimiento de voz](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nombra los motores VOSK y Whisper y dice que los modelos se descargan antes de usarlos.`,
           `${factsLine('kdenlive', 'es', LABELS.es)}`,
-          `Descártala si quieres subtítulos sin configurar nada: la documentación pide instalar Python en Windows, Kdenlive ofrece unos 2 GB de dependencias al pasar a Whisper y el reconocimiento por GPU necesita una GPU NVIDIA compatible con CUDA. La página de descargas da macOS 14.4 como mínimo para la versión actual en Mac.`,
+          `Descártala si quieres subtítulos sin configurar nada: la documentación pide instalar Python en Windows, Kdenlive ofrece unos 2 GB de dependencias al pasar a Whisper y el reconocimiento por GPU necesita una GPU compatible con CUDA. La página de descargas da macOS 14.4 como mínimo para la versión actual en Mac.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: App MIT que corta videos largos en clips con subtítulos`,
         content: [
-          `**AutoClip es una app gratuita que convierte un video largo en clips cortos con subtítulos, y su [repositorio](https://github.com/zhouxiaoka/autoclip) indica la licencia MIT en el README, la insignia y la barra lateral.** El README lista apps de escritorio para Windows 10 u 11 y para Mac con Apple silicon, y una vía Docker para Linux y Mac Intel, y dice que puede ejecutarse sin conexión con Ollama o LM Studio más Whisper o SenseVoice, mientras el corte y el renderizado ocurren en tu ordenador.`,
+          `**AutoClip es una app gratuita que convierte un video largo en clips cortos con subtítulos, y su [repositorio](https://github.com/zhouxiaoka/autoclip) indica la licencia MIT en el README, la insignia y la barra lateral.** El README lista apps de escritorio para Windows 10 u 11 y para Mac con Apple silicon, y una vía Docker para Linux y Mac Intel, y dice que puede ejecutarse sin conexión con Ollama o LM Studio más Whisper o SenseVoice, mientras el corte y el renderizado ocurren en tu ordenador. Según las [notas de la versión v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3), los videos sin subtítulos descargan en el primer uso un componente de transcripción local de unos 220 MB.`,
           `${factsLine('autoclip', 'es', LABELS.es)}`,
-          `Descártala si quieres un editor de línea de tiempo o un instalador de Windows firmado: según el README, la versión de Windows x64 no está firmada. También dice que el análisis en la nube envía el texto de la transcripción y que el reconocimiento de voz en la nube sube el audio; deja modelos locales seleccionados para material privado.`,
+          `Descártala si quieres un editor de línea de tiempo o un instalador de Windows firmado: según el README, la versión de Windows x64 no está firmada. También dice que el análisis en la nube envía el texto de la transcripción y que el reconocimiento de voz en la nube sube el audio, y su [página de privacidad](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), que el autor marca como borrador, añade que los modelos de visión en la nube reciben fotogramas muestreados y que las estadísticas de uso anónimas están activadas y los informes de fallos vienen activados por defecto, ambos desactivables en los ajustes; deja modelos locales seleccionados para material privado.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: Grabador de pantalla MIT con subtítulos en el dispositivo`,
         content: [
-          `**OpenScreen es un grabador de pantalla y editor de demos cuyo [README](https://github.com/getopenscreen/openscreen) dice que tiene licencia MIT y que continúa un proyecto original archivado con la misma licencia.** El README lista paquetes para Windows, macOS 13 o posterior y Linux, y dice que los subtítulos se transcriben en el dispositivo sin subir nada y funcionan sin conexión.`,
+          `**OpenScreen es un grabador de pantalla y editor de demos cuyo [README](https://github.com/getopenscreen/openscreen) dice que tiene licencia MIT y que continúa un proyecto original archivado con la misma licencia.** El README lista paquetes para Windows, macOS 13 o posterior y Linux, y dice que los subtítulos se transcriben en el dispositivo sin subir nada y funcionan sin conexión; la [documentación del fabricante](https://getopenscreen.com/docs/captions/) añade que el modelo Whisper, de unos 264 MB, se descarga una vez en el primer arranque.`,
           `${factsLine('openscreen', 'es', LABELS.es)}`,
-          `Descártala si editas sobre todo material de cámara, porque el fabricante describe un grabador de pantalla y editor de demos. Según el README, el .exe de Windows no está firmado, así que SmartScreen avisa, y el asistente de edición con IA necesita tu propia clave de proveedor y viene desactivado.`,
+          `Descártala si editas sobre todo material de cámara, porque el fabricante describe un grabador de pantalla y editor de demos. Según el README, el .exe independiente de Windows no está firmado, así que SmartScreen avisa, y recomienda en su lugar la versión de Microsoft Store; además, el asistente de edición con IA necesita tu propia clave de proveedor y viene desactivado.`,
         ],
       },
       pick_funclip: {
@@ -1990,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip es una herramienta que corta video según el texto de transcripción o el hablante que selecciones, y su [README](https://github.com/modelscope/FunClip) dice que el código fuente tiene licencia MIT, mientras que los pesos de los modelos siguen las condiciones de sus propias páginas.** La ejecutas como un proyecto de Python con una página web Gradio en tu ordenador, el reconocimiento de voz FunASR se ejecuta en tu máquina y los clips pueden exportarse con o sin subtítulos incrustados.`,
           `${factsLine('funclip', 'es', LABELS.es)}`,
-          `Descártala si quieres un instalador de escritorio o una línea de tiempo: se inicia desde la línea de comandos, y el README da guías de solución de problemas para Windows y Linux pero ningún paso para macOS. La primera descarga de modelos necesita acceso a la red, y el corte opcional con un LLM envía la instrucción y el texto de los subtítulos al servicio que elijas, mientras que el corte manual funciona sin clave.`,
+          `Descártala si quieres un instalador de escritorio o una línea de tiempo: se inicia desde la línea de comandos, y su [guía de instalación](https://github.com/modelscope/FunClip/blob/main/docs/installation.md) está probada en Linux (CPU) y dice que las combinaciones de hardware y controladores en Windows y macOS necesitan validación aparte. La primera descarga de modelos necesita acceso a la red, y el corte opcional con un LLM envía la instrucción y el texto de los subtítulos al servicio que elijas, mientras que el corte manual funciona sin clave.`,
         ],
       },
       pick_cutawan: {
@@ -1999,7 +1999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan es una app de escritorio gratuita que corta videos largos en clips verticales con subtítulos, y su [repositorio](https://github.com/JeremySNR/cutawan) indica la licencia MIT en la línea About, el README y las preguntas frecuentes.** El README lista un instalador de Windows, una versión de macOS para Apple silicon y un AppImage de Linux, y dice que la edición, el estilo de subtítulos y la exportación se ejecutan en tu ordenador, con transcripción local si usas faster-whisper.`,
           `${factsLine('cutawan', 'es', LABELS.es)}`,
-          `Descártala si quieres que la búsqueda de clips con IA se quede en tu ordenador: según el README, necesita un inicio de sesión de ChatGPT mediante Codex o una conexión API, que envía el texto de la transcripción y fotogramas de muestra al proveedor que elijas, mientras que el modo «Local captions only» no necesita conexión de IA. La versión de macOS no está firmada ni notarizada y no hay instalador para Intel.`,
+          `Descártala si quieres que la búsqueda de clips con IA se quede por defecto en tu ordenador: según el README, necesita un inicio de sesión de ChatGPT mediante Codex o una conexión API, que envía el texto de la transcripción y fotogramas de muestra al proveedor que elijas (según las preguntas frecuentes, puedes en cambio apuntar la URL base de la API a un servidor local compatible con OpenAI, como LM Studio u Ollama), mientras que el modo «Local captions only» no necesita conexión de IA. Según las [notas de instalación](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md), las versiones de Windows y macOS no están firmadas, y no hay instalador para Mac Intel.`,
         ],
       },
       pick_concat: {
@@ -2013,11 +2013,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: Escalador por GPU GPL-3.0 para Windows y Linux`,
+        title: `${toolOf('vapourkit').name}: Escalador por GPU GPL-3.0 para Windows (Linux en prueba)`,
         content: [
-          `**Vapourkit es una aplicación que escala y mejora video con VapourSynth y modelos de IA, y su [repositorio](https://github.com/Kim2091/vapourkit) indica la licencia GPL-3.0 para la app.** El README lista Windows 10 u 11 en x64 o un AppImage de Linux, TensorRT para NVIDIA serie 16 o posterior, DirectML para GPU compatibles con DirectX 12 y MIGraphX para algunas tarjetas AMD, y recomienda 8 GB o más de RAM y 6 GB o más de VRAM.`,
+          `**Vapourkit es una aplicación que escala y mejora video con VapourSynth y modelos de IA, y su [repositorio](https://github.com/Kim2091/vapourkit) indica la licencia GPL-3.0 para la app.** El README lista Windows 10 u 11 en x64 y, solo como compilaciones de prueba nocturnas, un AppImage de Linux, TensorRT para NVIDIA serie 16 o posterior, DirectML para GPU compatibles con DirectX 12 y MIGraphX para algunas tarjetas AMD, y recomienda 8 GB o más de RAM y 6 GB o más de VRAM.`,
           `${factsLine('vapourkit', 'es', LABELS.es)}`,
-          `Descártala si usas un Mac, que el README no lista, o si quieres una instalación con un clic: el primer inicio descarga dependencias en un paso Start Setup y el README pide de 10 a 15 GB de espacio libre. Para las licencias de los modelos, que son distintas de la de la app, el README remite a su documentación; léelas antes de un uso comercial.`,
+          `Descártala si usas un Mac, que el README no lista, o si quieres una instalación con un clic: el primer inicio descarga dependencias en un paso Start Setup y el README pide de 10 a 15 GB de espacio libre. Según la [documentación](https://www.vapourkit.app/models/licensing/) de Vapourkit, los modelos incluidos conservan sus propias licencias, la mayoría CC BY-NC-SA 4.0 y distintas de la GPL-3.0 de la app; revisa cada modelo antes de un uso comercial.`,
         ],
       },
       picksTable: {
@@ -2033,10 +2033,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Nombra primero la tarea.** Editar en una línea de tiempo, cortar clips, grabar la pantalla y escalar son tareas distintas, y la mayoría de las opciones cubren una o dos.`,
           `**Conoce lo que pide la familia de licencia.** Según [choosealicense.com](https://choosealicense.com/licenses/mit/), la licencia MIT es permisiva y solo pide conservar los avisos de copyright y de licencia, mientras que la [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) y la [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) son licencias copyleft que piden el código fuente completo de una versión modificada con la misma licencia. Lee el texto de la licencia antes de modificar una app u ofrecerla a otras personas; no es asesoramiento jurídico.`,
-          `**Comprueba los sistemas que nombra cada app.** Shotcut y Kdenlive nombran Windows, Mac y Linux, Concat añade Android, Cutawan nombra Windows, Mac con Apple silicon y Linux, Vapourkit nombra Windows y Linux, y FunClip es un proyecto de Python con una página web local cuyo README no nombra sistemas.`,
+          `**Comprueba los sistemas que nombra cada app.** Shotcut y Kdenlive nombran Windows, Mac y Linux, Concat añade Android, Cutawan nombra Windows, Mac con Apple silicon y Linux, Vapourkit nombra Windows y, en compilaciones de prueba nocturnas, Linux, y FunClip es un proyecto de Python con una página web local cuya guía de instalación está probada en Linux (CPU) y dice que Windows y macOS necesitan validación aparte.`,
           `**Comprueba dónde se ejecuta la IA.** El código abierto no dice nada sobre dónde ocurre el procesamiento. AutoClip, Cutawan y FunClip describen pasos opcionales en la nube para encontrar clips, y la columna «Ejecución» muestra Local o Híbrido.`,
-          `**Mira el estado de la firma.** Según los README, la versión de Windows x64 de AutoClip, el .exe de Windows de OpenScreen, la versión de macOS de Cutawan y las versiones de Windows de Concat no están firmadas; descárgalas solo de la página del fabricante o de GitHub Releases y lee el aviso del sistema antes de continuar.`,
-          `**Planifica las primeras descargas.** Las notas de la versión de Shotcut dicen que el modelo de voz no viene incluido, Kdenlive ofrece unos 2 GB de dependencias de Whisper, FunClip necesita acceso a la red para su primera descarga de modelos y Vapourkit descarga dependencias en el primer inicio.`,
+          `**Mira el estado de la firma.** Según los README y las notas de instalación, la versión de Windows x64 de AutoClip, el .exe independiente de Windows de OpenScreen, las versiones de Windows y macOS de Cutawan y las versiones de Windows de Concat no están firmadas; descárgalas solo de la página del fabricante o de GitHub Releases y lee el aviso del sistema antes de continuar.`,
+          `**Planifica las primeras descargas.** Las notas de la versión de Shotcut dicen que el modelo de voz no viene incluido, Kdenlive ofrece unos 2 GB de dependencias de Whisper, FunClip necesita acceso a la red para su primera descarga de modelos, OpenScreen descarga un modelo Whisper de unos 264 MB en el primer arranque, los subtítulos locales de Cutawan necesitan Python 3.10 o posterior y un modelo de voz que su asistente de configuración puede instalar, y Vapourkit descarga dependencias en el primer inicio.`,
           `**Mira la fecha de actualización.** Una app sin actualización desde hace más de tres meses lleva una advertencia en su ficha del directorio y, en las opciones, también en esta página.`,
         ],
       },
@@ -2060,10 +2060,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Errores comunes`,
         items: [
           `**Confundir «el código es visible» con «código abierto».** Algunas licencias publican el código pero añaden condiciones: el [README de BaoCut](https://github.com/jimliu/baocut) llama «source-available» a su licencia, por eso no está en esta lista. Abre la página de licencia del fabricante antes de fiarte de una indicación; la tabla muestra la indicación del registro del directorio.`,
-          `**Entender «código abierto» como «auditado» o «privado».** Una licencia dice qué puedes hacer con el código, no que alguien lo haya revisado ni dónde se ejecuta el trabajo: según el [README de AutoClip](https://github.com/zhouxiaoka/autoclip), el análisis en la nube envía el texto de la transcripción y el reconocimiento de voz en la nube sube el audio, y según el [README de FunClip](https://github.com/modelscope/FunClip), el corte con un LLM envía la instrucción y el texto de los subtítulos al servicio que elijas. Es información general, no una garantía de seguridad.`,
-          `**Mezclar la licencia de la app y la del modelo.** La licencia de una app cubre la app. Según el README de FunClip, los pesos de los modelos siguen las condiciones de sus propias páginas, el [README de Vapourkit](https://github.com/Kim2091/vapourkit) remite a su documentación para las licencias de modelos y el [README de FrameShift](https://github.com/Gaurox/FrameShift) da a sus pesos BRIA opcionales condiciones no comerciales; comprueba también la página del modelo.`,
+          `**Entender «código abierto» como «auditado» o «privado».** Una licencia dice qué puedes hacer con el código, no que alguien lo haya revisado ni dónde se ejecuta el trabajo: según el [README de AutoClip](https://github.com/zhouxiaoka/autoclip), el análisis en la nube envía el texto de la transcripción y el reconocimiento de voz en la nube sube el audio, su página de privacidad añade que las estadísticas de uso anónimas están activadas por defecto, y según el [README de FunClip](https://github.com/modelscope/FunClip), el corte con un LLM envía la instrucción y el texto de los subtítulos al servicio que elijas. Es información general, no una garantía de seguridad.`,
+          `**Mezclar la licencia de la app y la del modelo.** La licencia de una app cubre la app. Según el README de FunClip, los pesos de los modelos siguen las condiciones de sus propias páginas, la [documentación de Vapourkit](https://www.vapourkit.app/models/licensing/) dice que la mayoría de los modelos incluidos tienen licencia CC BY-NC-SA 4.0, una licencia no comercial, y el [README de FrameShift](https://github.com/Gaurox/FrameShift) da a sus pesos BRIA opcionales condiciones no comerciales; comprueba también la página del modelo.`,
           `**Pasar por alto las condiciones del copyleft.** La GPL-3.0, que usan Shotcut, Kdenlive y Vapourkit, y la AGPL-3.0, que Concat usa en su forma AGPL-3.0-or-later, piden el código fuente completo de una versión modificada con la misma licencia, según [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). Lee el texto de la licencia si piensas modificar una app u ofrecerla a otras personas; no es asesoramiento jurídico.`,
-          `**Ejecutar un instalador sin firmar de una fuente desconocida.** Según los README de AutoClip, OpenScreen, Cutawan y Concat, algunas de sus versiones no están firmadas; descárgalas solo de la página del fabricante o de GitHub Releases y lee el aviso del sistema antes de continuar.`,
+          `**Ejecutar un instalador sin firmar de una fuente desconocida.** Según los README y las notas de instalación de AutoClip, OpenScreen, Cutawan y Concat, algunas de sus versiones no están firmadas; descárgalas solo de la página del fabricante o de GitHub Releases y lee el aviso del sistema antes de continuar.`,
           `**Dejar que un agente de IA edite sin copia de seguridad.** El README de Concat menciona un servidor MCP integrado y el de OpenScreen un asistente de edición con IA; conserva el material original y una copia del proyecto, activa esas funciones solo cuando las necesites y revisa los cambios antes de exportar.`,
           `**Ignorar la fecha de actualización.** Una app que no ha cambiado en meses puede estar abandonada.`,
         ],
@@ -2075,7 +2075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Cuál es la mejor app de código abierto de edición de video con IA local?`, a: `Depende del sistema, de la tarea y de la familia de licencia. Shotcut y Kdenlive (GPL-3.0) son los editores con subtítulos por reconocimiento de voz en Windows, Mac y Linux, AutoClip, Cutawan y FunClip (MIT) cortan clips, OpenScreen (MIT) graba la pantalla, Concat (AGPL-3.0-or-later) es un editor beta con subtítulos en el dispositivo y Vapourkit (GPL-3.0) escala. Las opciones de arriba dan el motivo de cada una.` },
           { q: `¿Qué licencias usan estas apps?`, a: `Según sus repositorios, Shotcut, Kdenlive y Vapourkit usan GPL-3.0, AutoClip, OpenScreen, FunClip y Cutawan usan MIT, y Concat usa AGPL-3.0-or-later. La MIT es permisiva, mientras que la GPL-3.0 y la AGPL-3.0 son copyleft y piden el código fuente completo de una versión modificada, según [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/). Los modelos que descarga una app tienen sus propias licencias.` },
           { q: `¿Código abierto es lo mismo que privado?`, a: `No. Una licencia cubre el código, no dónde se ejecuta el trabajo. AutoClip, Cutawan y FunClip describen pasos opcionales en la nube para encontrar clips, y el asistente de edición con IA de OpenScreen necesita tu propia clave de proveedor; comprueba por eso cada opción y la columna «Ejecución».` },
-          { q: `¿Cuáles de estas apps funcionan en Windows, Mac y Linux?`, a: `Según sus fabricantes, Shotcut, Kdenlive y Concat nombran los tres, y Concat nombra además Android. OpenScreen lista paquetes para los tres, Cutawan lista Windows, Mac con Apple silicon y Linux, AutoClip lista apps de escritorio para Windows y Mac con Apple silicon más Docker para Linux, y Vapourkit lista Windows y Linux. FunClip es un proyecto de Python con una página web local cuyo README no nombra sistemas.` },
+          { q: `¿Cuáles de estas apps funcionan en Windows, Mac y Linux?`, a: `Según sus fabricantes, Shotcut, Kdenlive y Concat nombran los tres, y Concat nombra además Android. OpenScreen lista paquetes para los tres, Cutawan lista Windows, Mac con Apple silicon y Linux, AutoClip lista apps de escritorio para Windows y Mac con Apple silicon más Docker para Linux, y Vapourkit lista Windows y, en compilaciones de prueba nocturnas, Linux. FunClip es un proyecto de Python con una página web local cuya guía de instalación está probada en Linux (CPU) y dice que Windows y macOS necesitan validación aparte.` },
           { q: `¿Cuáles de estas apps pueden subtitular video en mi propio ordenador?`, a: `Según sus fabricantes, Shotcut ofrece Speech to Text basado en whisper.cpp, Kdenlive ofrece VOSK y Whisper, OpenScreen transcribe los subtítulos en el dispositivo, Concat crea los subtítulos en tu máquina, AutoClip usa Whisper o SenseVoice, Cutawan usa faster-whisper y FunClip usa FunASR. Varias descargan primero un modelo de voz, y las opciones de arriba dan los detalles.` },
           { q: `¿Están DaVinci Resolve, Premiere Pro o CapCut en esta lista?`, a: `No. Esta lista cubre las apps cuyo fabricante publica el código con una licencia de código abierto. DaVinci Resolve Studio figura como propietario en su registro y está en la [lista de edición de video para todos los dispositivos](/es/power-local-llm/best-local-ai-video-editing-apps), mientras que los editores de Adobe y CapCut no tienen reseña de PromptQuorum; PromptQuorum no tiene datos sobre ellos y no hace ninguna comparación.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `En el momento de redactar esto, PromptQuorum no tiene ninguna relación de afiliación con las apps de esta página, y ningún enlace de aquí genera comisión.` },
@@ -2170,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `Depende do seu sistema, da tarefa e da família de licença que você aceita. Shotcut e Kdenlive (GPL-3.0) são os editores com legendas por reconhecimento de fala no Windows, Mac e Linux, AutoClip, Cutawan e FunClip (MIT) cortam clipes, OpenScreen (MIT) grava a tela, Concat (AGPL-3.0-or-later) é um editor beta com legendas no dispositivo e Vapourkit (GPL-3.0) amplia na sua própria GPU.`,
         bullets: [
           `Copyleft GPL-3.0: Shotcut, Kdenlive e Vapourkit. MIT permissiva: AutoClip, OpenScreen, FunClip e Cutawan. Copyleft AGPL-3.0-or-later: Concat.`,
-          `Windows, Mac e Linux: Shotcut, Kdenlive e Concat. Windows e Linux: Vapourkit.`,
+          `Windows, Mac e Linux: Shotcut, Kdenlive e Concat. Windows, com Linux em compilações de teste noturnas: Vapourkit.`,
           `Gravações longas em clipes com legendas: AutoClip e Cutawan, ou FunClip para cortar pelo texto da transcrição.`,
           `Demos de tela com legendas no dispositivo: OpenScreen.`,
           `Outros dispositivos: as listas de edição de vídeo para [Mac](/pt/power-local-llm/best-local-ai-video-editing-apps-for-mac) e para [Windows](/pt/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: Ferramenta MIT auto-hospedada que corta vídeo pela transcrição`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: App de desktop MIT para clipes verticais com legendas`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: Editor beta AGPL-3.0-or-later com legendas no dispositivo`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: Ampliador por GPU GPL-3.0 para Windows e Linux`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: Ampliador por GPU GPL-3.0 para Windows (Linux em teste)`, anchor: 'pick-vapourkit' },
       { label: `Comparação das 8 opções`, anchor: 'picks-table' },
       { label: `Escolha pela tarefa, pela família de licença, pelo sistema e por onde a IA roda`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de código aberto de edição de vídeo do diretório`, anchor: 'all-apps' },
@@ -2207,7 +2207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `“Código aberto” significa que o fabricante publica o código com uma licença comum. A MIT é permissiva; a GPL-3.0 e a AGPL-3.0 são copyleft e pedem o código-fonte completo de uma versão modificada com a mesma licença. Uma licença não diz se o código foi auditado nem onde o trabalho roda, e os modelos que um app baixa têm licenças próprias.` },
         ],
         items: [
-          `Editores GPL-3.0 no Windows, Mac e Linux: ${reviewLink('shotcut', 'pt')} e ${reviewLink('kdenlive', 'pt')}. Ampliador GPL-3.0 no Windows e Linux: ${reviewLink('vapourkit', 'pt')}.`,
+          `Editores GPL-3.0 no Windows, Mac e Linux: ${reviewLink('shotcut', 'pt')} e ${reviewLink('kdenlive', 'pt')}. Ampliador GPL-3.0 no Windows, com compilações de teste noturnas para Linux: ${reviewLink('vapourkit', 'pt')}.`,
           `Ferramentas MIT para clipes e tela: ${reviewLink('autoclip', 'pt')}, ${reviewLink('cutawan', 'pt')}, ${reviewLink('funclip', 'pt')} e ${reviewLink('openscreen', 'pt')}.`,
           `Editor beta AGPL-3.0-or-later com legendas no dispositivo: ${reviewLink('concat', 'pt')}.`,
           `Confira onde a IA roda: AutoClip, Cutawan e FunClip descrevem etapas opcionais na nuvem para encontrar clipes.`,
@@ -2223,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Gravações longas cortadas em clipes com legendas sob MIT:** ${reviewLink('autoclip', 'pt')} com modelos locais, ${reviewLink('cutawan', 'pt')} com legendas locais ou ${reviewLink('funclip', 'pt')} para cortar pelo texto da transcrição em uma página web local.`,
           `**Gravações de tela e demos com legendas no dispositivo:** ${reviewLink('openscreen', 'pt')} (MIT).`,
           `**Um editor beta com legendas no dispositivo, vozes e servidor MCP:** ${reviewLink('concat', 'pt')} (AGPL-3.0-or-later).`,
-          `**Ampliar vídeo na sua própria GPU:** ${reviewLink('vapourkit', 'pt')} (GPL-3.0, Windows e Linux), ou ${reviewLink('frameshift', 'pt')}, um app para Windows com GPL v3 cujos pesos BRIA opcionais para remover o fundo são não comerciais.`,
+          `**Ampliar vídeo na sua própria GPU:** ${reviewLink('vapourkit', 'pt')} (GPL-3.0, Windows, compilações de teste noturnas para Linux), ou ${reviewLink('frameshift', 'pt')}, um app para Windows com GPL v3 cujos pesos BRIA opcionais para remover o fundo são não comerciais.`,
           `**Um editor que um agente opera, com edição de código aberto:** ${reviewLink('openchatcut', 'pt')} (AGPL-3.0-or-later), cujo README coloca os modelos locais na edição Pro separada.`,
           `**Outro dispositivo ou outra condição:** as listas de edição de vídeo para [Mac](/pt/power-local-llm/best-local-ai-video-editing-apps-for-mac) e para [Windows](/pt/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
         ],
@@ -2243,25 +2243,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Kdenlive é um editor de linha do tempo cujo [repositório](https://github.com/KDE/kdenlive) cita a licença GPL-3.0 e cuja [página de download](https://kdenlive.org/download/) lista versões para Windows, Linux e macOS, em Apple silicon e Intel.** O [site do fabricante](https://kdenlive.org) apresenta a transcrição automática para legendas, e a [documentação de reconhecimento de fala](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) cita os mecanismos VOSK e Whisper e diz que os modelos são baixados antes do uso.`,
           `${factsLine('kdenlive', 'pt', LABELS.pt)}`,
-          `Descarte se você quer legendas sem configuração: a documentação pede para instalar o Python no Windows, o Kdenlive oferece cerca de 2 GB de dependências ao passar para o Whisper e o reconhecimento por GPU exige uma GPU NVIDIA compatível com CUDA. A página de download indica o macOS 14.4 como mínimo para a versão atual no Mac.`,
+          `Descarte se você quer legendas sem configuração: a documentação pede para instalar o Python no Windows, o Kdenlive oferece cerca de 2 GB de dependências ao passar para o Whisper e o reconhecimento por GPU exige uma GPU compatível com CUDA. A página de download indica o macOS 14.4 como mínimo para a versão atual no Mac.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: App MIT que corta vídeos longos em clipes com legendas`,
         content: [
-          `**O AutoClip é um app gratuito que transforma um vídeo longo em clipes curtos com legendas, e o [repositório](https://github.com/zhouxiaoka/autoclip) indica a licença MIT no README, no selo e na barra lateral.** O README lista apps de desktop para Windows 10 ou 11 e para Macs Apple silicon e um caminho Docker para Linux e Macs Intel, e diz que ele roda offline com Ollama ou LM Studio mais Whisper ou SenseVoice, enquanto corte e renderização acontecem no seu computador.`,
+          `**O AutoClip é um app gratuito que transforma um vídeo longo em clipes curtos com legendas, e o [repositório](https://github.com/zhouxiaoka/autoclip) indica a licença MIT no README, no selo e na barra lateral.** O README lista apps de desktop para Windows 10 ou 11 e para Macs Apple silicon e um caminho Docker para Linux e Macs Intel, e diz que ele roda offline com Ollama ou LM Studio mais Whisper ou SenseVoice, enquanto corte e renderização acontecem no seu computador. Segundo as [notas da versão v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3), vídeos sem legendas baixam no primeiro uso um componente de transcrição local de cerca de 220 MB.`,
           `${factsLine('autoclip', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um editor de linha do tempo ou um instalador assinado para Windows: segundo o README, o build Windows x64 não é assinado. Ele também diz que a análise na nuvem envia o texto da transcrição e que o reconhecimento de fala na nuvem envia o áudio; mantenha modelos locais selecionados para material privado.`,
+          `Descarte se você quer um editor de linha do tempo ou um instalador assinado para Windows: segundo o README, o build Windows x64 não é assinado. Ele também diz que a análise na nuvem envia o texto da transcrição e que o reconhecimento de fala na nuvem envia o áudio, e a [página de privacidade](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), que o autor marca como rascunho, acrescenta que os modelos de visão na nuvem recebem quadros amostrados e que as estatísticas de uso anônimas estão ativadas e os relatórios de falha vêm ativados por padrão, ambos desativáveis nas configurações; mantenha modelos locais selecionados para material privado.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: Gravador de tela MIT com legendas no dispositivo`,
         content: [
-          `**O OpenScreen é um gravador de tela e editor de demos cujo [README](https://github.com/getopenscreen/openscreen) diz que ele tem licença MIT e continua um projeto original arquivado com a mesma licença.** O README lista pacotes para Windows, macOS 13 ou posterior e Linux e diz que as legendas são transcritas no dispositivo, sem envio, e funcionam offline.`,
+          `**O OpenScreen é um gravador de tela e editor de demos cujo [README](https://github.com/getopenscreen/openscreen) diz que ele tem licença MIT e continua um projeto original arquivado com a mesma licença.** O README lista pacotes para Windows, macOS 13 ou posterior e Linux e diz que as legendas são transcritas no dispositivo, sem envio, e funcionam offline; a [documentação do fabricante](https://getopenscreen.com/docs/captions/) acrescenta que o modelo Whisper, de cerca de 264 MB, é baixado uma vez na primeira execução.`,
           `${factsLine('openscreen', 'pt', LABELS.pt)}`,
-          `Descarte se você edita principalmente material de câmera, porque o fabricante descreve um gravador de tela e editor de demos. Segundo o README, o .exe do Windows não é assinado, então o SmartScreen avisa, e o assistente de edição com IA precisa da sua própria chave de provedor e vem desativado.`,
+          `Descarte se você edita principalmente material de câmera, porque o fabricante descreve um gravador de tela e editor de demos. Segundo o README, o .exe independente do Windows não é assinado, então o SmartScreen avisa, e ele recomenda a versão da Microsoft Store; além disso, o assistente de edição com IA precisa da sua própria chave de provedor e vem desativado.`,
         ],
       },
       pick_funclip: {
@@ -2270,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O FunClip é uma ferramenta que corta vídeo pelo texto de transcrição ou pelo falante selecionado, e o [README](https://github.com/modelscope/FunClip) diz que o código-fonte tem licença MIT, enquanto os pesos dos modelos seguem as condições das próprias páginas.** Você o executa como um projeto Python com uma página web Gradio no seu computador, o reconhecimento de fala FunASR roda na sua máquina e os clipes podem ser exportados com ou sem legendas gravadas na imagem.`,
           `${factsLine('funclip', 'pt', LABELS.pt)}`,
-          `Descarte se você quer um instalador de desktop ou uma linha do tempo: ele inicia pela linha de comando, e o README traz guias de solução de problemas para Windows e Linux, mas nenhum passo para macOS. O primeiro download de modelos precisa de acesso à rede, e o corte opcional por LLM envia o prompt e o texto das legendas ao serviço escolhido, enquanto o corte manual funciona sem chave.`,
+          `Descarte se você quer um instalador de desktop ou uma linha do tempo: ele inicia pela linha de comando, e o [guia de instalação](https://github.com/modelscope/FunClip/blob/main/docs/installation.md) dele foi testado no Linux (CPU) e diz que combinações de hardware e drivers no Windows e no macOS precisam de validação separada. O primeiro download de modelos precisa de acesso à rede, e o corte opcional por LLM envia o prompt e o texto das legendas ao serviço escolhido, enquanto o corte manual funciona sem chave.`,
         ],
       },
       pick_cutawan: {
@@ -2279,7 +2279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Cutawan é um app de desktop gratuito que corta vídeos longos em clipes verticais com legendas, e o [repositório](https://github.com/JeremySNR/cutawan) indica a licença MIT na linha About, no README e nas perguntas frequentes.** O README lista um instalador para Windows, um build de macOS para Apple silicon e um AppImage para Linux e diz que edição, estilo das legendas e exportação rodam no seu computador, com transcrição local se você usar o faster-whisper.`,
           `${factsLine('cutawan', 'pt', LABELS.pt)}`,
-          `Descarte se você quer que a busca de clipes por IA fique no seu computador: segundo o README, ela exige um login do ChatGPT via Codex ou uma conexão de API, que envia o texto da transcrição e quadros amostrados ao provedor escolhido, enquanto o modo “Local captions only” não exige conexão de IA. O build de macOS não é assinado nem notarizado e não há instalador para Intel.`,
+          `Descarte se você quer que a busca de clipes por IA fique por padrão no seu computador: segundo o README, ela exige um login do ChatGPT via Codex ou uma conexão de API, que envia o texto da transcrição e quadros amostrados ao provedor escolhido (segundo o FAQ, você pode em vez disso apontar a URL base da API para um servidor local compatível com OpenAI, como LM Studio ou Ollama), enquanto o modo “Local captions only” não exige conexão de IA. Segundo as [notas de instalação](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md), os builds de Windows e macOS não são assinados, e não há instalador para Macs Intel.`,
         ],
       },
       pick_concat: {
@@ -2293,11 +2293,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: Ampliador por GPU GPL-3.0 para Windows e Linux`,
+        title: `${toolOf('vapourkit').name}: Ampliador por GPU GPL-3.0 para Windows (Linux em teste)`,
         content: [
-          `**O Vapourkit é um aplicativo que amplia e melhora vídeo com VapourSynth e modelos de IA, e o [repositório](https://github.com/Kim2091/vapourkit) indica a licença GPL-3.0 para o app.** O README lista Windows 10 ou 11 em x64 ou um AppImage para Linux, TensorRT para NVIDIA série 16 ou posterior, DirectML para GPUs com suporte a DirectX 12 e MIGraphX para algumas placas AMD, e recomenda 8 GB ou mais de RAM e 6 GB ou mais de VRAM.`,
+          `**O Vapourkit é um aplicativo que amplia e melhora vídeo com VapourSynth e modelos de IA, e o [repositório](https://github.com/Kim2091/vapourkit) indica a licença GPL-3.0 para o app.** O README lista Windows 10 ou 11 em x64 e, só como compilações de teste noturnas, um AppImage para Linux, TensorRT para NVIDIA série 16 ou posterior, DirectML para GPUs com suporte a DirectX 12 e MIGraphX para algumas placas AMD, e recomenda 8 GB ou mais de RAM e 6 GB ou mais de VRAM.`,
           `${factsLine('vapourkit', 'pt', LABELS.pt)}`,
-          `Descarte se você usa um Mac, que o README não lista, ou quer uma instalação com um clique: o primeiro início baixa dependências em uma etapa Start Setup e o README pede de 10 a 15 GB de espaço livre. Para as licenças dos modelos, que são separadas da do app, o README remete à documentação; leia-as antes de uso comercial.`,
+          `Descarte se você usa um Mac, que o README não lista, ou quer uma instalação com um clique: o primeiro início baixa dependências em uma etapa Start Setup e o README pede de 10 a 15 GB de espaço livre. Segundo a [documentação](https://www.vapourkit.app/models/licensing/) do Vapourkit, os modelos incluídos mantêm as próprias licenças, a maioria CC BY-NC-SA 4.0 e separadas da GPL-3.0 do app; confira cada modelo antes de uso comercial.`,
         ],
       },
       picksTable: {
@@ -2313,10 +2313,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Nomeie primeiro a tarefa.** Editar em uma linha do tempo, cortar clipes, gravar a tela e ampliar são tarefas diferentes, e a maioria das opções cobre uma ou duas.`,
           `**Saiba o que a família de licença pede.** Segundo o [choosealicense.com](https://choosealicense.com/licenses/mit/), a licença MIT é permissiva e só pede que você mantenha os avisos de direitos autorais e de licença, enquanto a [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) e a [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) são licenças copyleft que pedem o código-fonte completo de uma versão modificada com a mesma licença. Leia o texto da licença antes de alterar um app ou oferecê-lo a outras pessoas; isto não é aconselhamento jurídico.`,
-          `**Confira os sistemas que cada app cita.** Shotcut e Kdenlive citam Windows, Mac e Linux, o Concat acrescenta Android, o Cutawan cita Windows, Macs com Apple silicon e Linux, o Vapourkit cita Windows e Linux, e o FunClip é um projeto Python com uma página web local cujo README não cita sistemas.`,
+          `**Confira os sistemas que cada app cita.** Shotcut e Kdenlive citam Windows, Mac e Linux, o Concat acrescenta Android, o Cutawan cita Windows, Macs com Apple silicon e Linux, o Vapourkit cita Windows e, em compilações de teste noturnas, Linux, e o FunClip é um projeto Python com uma página web local cujo guia de instalação foi testado no Linux (CPU) e diz que Windows e macOS precisam de validação separada.`,
           `**Confira onde a IA roda.** Código aberto não diz nada sobre onde o processamento acontece. AutoClip, Cutawan e FunClip descrevem etapas opcionais na nuvem para encontrar clipes, e a coluna “Execução” mostra Local ou Híbrido.`,
-          `**Veja o status de assinatura.** Segundo os READMEs, o build Windows x64 do AutoClip, o .exe do Windows do OpenScreen, o build de macOS do Cutawan e os builds do Windows do Concat não são assinados; baixe-os só da página do fabricante ou do GitHub Releases e leia o aviso do sistema antes de continuar.`,
-          `**Planeje os primeiros downloads.** As notas de versão do Shotcut dizem que o modelo de fala não vem incluído, o Kdenlive oferece cerca de 2 GB de dependências do Whisper, o FunClip precisa de acesso à rede para o primeiro download de modelos e o Vapourkit baixa dependências no primeiro início.`,
+          `**Veja o status de assinatura.** Segundo os READMEs e as notas de instalação, o build Windows x64 do AutoClip, o .exe independente do Windows do OpenScreen, os builds de Windows e macOS do Cutawan e os builds do Windows do Concat não são assinados; baixe-os só da página do fabricante ou do GitHub Releases e leia o aviso do sistema antes de continuar.`,
+          `**Planeje os primeiros downloads.** As notas de versão do Shotcut dizem que o modelo de fala não vem incluído, o Kdenlive oferece cerca de 2 GB de dependências do Whisper, o FunClip precisa de acesso à rede para o primeiro download de modelos, o OpenScreen baixa um modelo Whisper de cerca de 264 MB na primeira execução, as legendas locais do Cutawan exigem Python 3.10 ou posterior e um modelo de fala que o assistente de configuração pode instalar, e o Vapourkit baixa dependências no primeiro início.`,
           `**Veja a data de atualização.** Um app sem atualização há mais de três meses tem um aviso na ficha do diretório e, nas opções, também nesta página.`,
         ],
       },
@@ -2340,10 +2340,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erros comuns`,
         items: [
           `**Confundir “o código é visível” com “código aberto”.** Algumas licenças publicam o código, mas acrescentam condições: o [README do BaoCut](https://github.com/jimliu/baocut) chama a licença de “source-available”, por isso ele não está nesta lista. Abra a página de licença do fabricante antes de confiar em uma indicação; a tabela mostra a indicação do registro do diretório.`,
-          `**Entender “código aberto” como “auditado” ou “privado”.** Uma licença diz o que você pode fazer com o código, não que alguém o revisou nem onde o trabalho roda: segundo o [README do AutoClip](https://github.com/zhouxiaoka/autoclip), a análise na nuvem envia o texto da transcrição e o reconhecimento de fala na nuvem envia o áudio, e segundo o [README do FunClip](https://github.com/modelscope/FunClip), o corte por LLM envia o prompt e o texto das legendas ao serviço escolhido. Isto é informação geral, não uma garantia de segurança.`,
-          `**Misturar a licença do app com a do modelo.** A licença de um app vale para o app. Segundo o README do FunClip, os pesos dos modelos seguem as condições das próprias páginas, o [README do Vapourkit](https://github.com/Kim2091/vapourkit) remete à documentação para as licenças de modelos e o [README do FrameShift](https://github.com/Gaurox/FrameShift) dá aos pesos BRIA opcionais condições não comerciais; confira também a página do modelo.`,
+          `**Entender “código aberto” como “auditado” ou “privado”.** Uma licença diz o que você pode fazer com o código, não que alguém o revisou nem onde o trabalho roda: segundo o [README do AutoClip](https://github.com/zhouxiaoka/autoclip), a análise na nuvem envia o texto da transcrição e o reconhecimento de fala na nuvem envia o áudio, a página de privacidade dele acrescenta que as estatísticas de uso anônimas estão ativadas por padrão, e segundo o [README do FunClip](https://github.com/modelscope/FunClip), o corte por LLM envia o prompt e o texto das legendas ao serviço escolhido. Isto é informação geral, não uma garantia de segurança.`,
+          `**Misturar a licença do app com a do modelo.** A licença de um app vale para o app. Segundo o README do FunClip, os pesos dos modelos seguem as condições das próprias páginas, a [documentação do Vapourkit](https://www.vapourkit.app/models/licensing/) diz que a maioria dos modelos incluídos tem licença CC BY-NC-SA 4.0, uma licença não comercial, e o [README do FrameShift](https://github.com/Gaurox/FrameShift) dá aos pesos BRIA opcionais condições não comerciais; confira também a página do modelo.`,
           `**Ignorar as condições do copyleft.** A GPL-3.0, usada por Shotcut, Kdenlive e Vapourkit, e a AGPL-3.0, que o Concat usa na forma AGPL-3.0-or-later, pedem o código-fonte completo de uma versão modificada com a mesma licença, segundo o [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). Leia o texto da licença se pretende alterar um app ou oferecê-lo a outras pessoas; isto não é aconselhamento jurídico.`,
-          `**Executar um instalador não assinado de uma fonte desconhecida.** Segundo os READMEs de AutoClip, OpenScreen, Cutawan e Concat, alguns dos builds não são assinados; baixe-os só da página do fabricante ou do GitHub Releases e leia o aviso do sistema antes de continuar.`,
+          `**Executar um instalador não assinado de uma fonte desconhecida.** Segundo os READMEs e as notas de instalação de AutoClip, OpenScreen, Cutawan e Concat, alguns dos builds não são assinados; baixe-os só da página do fabricante ou do GitHub Releases e leia o aviso do sistema antes de continuar.`,
           `**Deixar um agente de IA editar sem backup.** O README do Concat cita um servidor MCP embutido e o do OpenScreen um assistente de edição com IA; guarde o material original e uma cópia do projeto, ative esses recursos só quando precisar e revise as alterações antes de exportar.`,
           `**Ignorar a data de atualização.** Um app que não muda há meses pode estar abandonado.`,
         ],
@@ -2355,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Qual é o melhor app de código aberto de edição de vídeo com IA local?`, a: `Depende do sistema, da tarefa e da família de licença. Shotcut e Kdenlive (GPL-3.0) são os editores com legendas por reconhecimento de fala no Windows, Mac e Linux, AutoClip, Cutawan e FunClip (MIT) cortam clipes, OpenScreen (MIT) grava a tela, Concat (AGPL-3.0-or-later) é um editor beta com legendas no dispositivo e Vapourkit (GPL-3.0) amplia. As opções acima dão o motivo de cada uma.` },
           { q: `Quais licenças estes apps usam?`, a: `Segundo os repositórios, Shotcut, Kdenlive e Vapourkit usam GPL-3.0, AutoClip, OpenScreen, FunClip e Cutawan usam MIT, e Concat usa AGPL-3.0-or-later. A MIT é permissiva, enquanto a GPL-3.0 e a AGPL-3.0 são copyleft e pedem o código-fonte completo de uma versão modificada, segundo o [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/). Os modelos que um app baixa têm licenças próprias.` },
           { q: `Código aberto é o mesmo que privado?`, a: `Não. Uma licença vale para o código, não para onde o trabalho roda. AutoClip, Cutawan e FunClip descrevem etapas opcionais na nuvem para encontrar clipes, e o assistente de edição com IA do OpenScreen precisa da sua própria chave de provedor; confira por isso cada opção e a coluna “Execução”.` },
-          { q: `Quais destes apps rodam no Windows, Mac e Linux?`, a: `Segundo os fabricantes, Shotcut, Kdenlive e Concat citam os três, e o Concat cita também Android. O OpenScreen lista pacotes para os três, o Cutawan lista Windows, Macs com Apple silicon e Linux, o AutoClip lista apps de desktop para Windows e Macs com Apple silicon mais Docker para Linux, e o Vapourkit lista Windows e Linux. O FunClip é um projeto Python com uma página web local cujo README não cita sistemas.` },
+          { q: `Quais destes apps rodam no Windows, Mac e Linux?`, a: `Segundo os fabricantes, Shotcut, Kdenlive e Concat citam os três, e o Concat cita também Android. O OpenScreen lista pacotes para os três, o Cutawan lista Windows, Macs com Apple silicon e Linux, o AutoClip lista apps de desktop para Windows e Macs com Apple silicon mais Docker para Linux, e o Vapourkit lista Windows e, em compilações de teste noturnas, Linux. O FunClip é um projeto Python com uma página web local cujo guia de instalação foi testado no Linux (CPU) e diz que Windows e macOS precisam de validação separada.` },
           { q: `Quais destes apps podem legendar vídeo no meu próprio computador?`, a: `Segundo os fabricantes, o Shotcut oferece Speech to Text baseado no whisper.cpp, o Kdenlive oferece VOSK e Whisper, o OpenScreen transcreve as legendas no dispositivo, o Concat gera legendas na sua máquina, o AutoClip usa Whisper ou SenseVoice, o Cutawan usa faster-whisper e o FunClip usa FunASR. Vários baixam antes um modelo de fala, e as opções acima dão os detalhes.` },
           { q: `DaVinci Resolve, Premiere Pro ou CapCut estão nesta lista?`, a: `Não. Esta lista cobre apps cujo fabricante publica o código com uma licença de código aberto. O DaVinci Resolve Studio consta como proprietário no registro e está na [lista de edição de vídeo para todos os dispositivos](/pt/power-local-llm/best-local-ai-video-editing-apps), enquanto os editores da Adobe e o CapCut não têm análise da PromptQuorum; a PromptQuorum não tem dados sobre eles e não faz nenhuma comparação.` },
           { q: `A PromptQuorum ganha dinheiro com estes links?`, a: `No momento em que isto foi escrito, a PromptQuorum não tem nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.` },
@@ -2450,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `يعتمد ذلك على نظامك والمهمة وعائلة الرخصة التي تقبلها. Shotcut وKdenlive (GPL-3.0) محرّران بترجمة مصاحبة عبر التعرف على الكلام على Windows وMac وLinux، وAutoClip وCutawan وFunClip (MIT) تقصّ المقاطع، وOpenScreen (MIT) يسجّل الشاشة، وConcat (AGPL-3.0-or-later) محرر تجريبي بترجمة مصاحبة على الجهاز، وVapourkit (GPL-3.0) يرفع الدقة على وحدة GPU الخاصة بك.`,
         bullets: [
           `رخصة Copyleft من نوع GPL-3.0: Shotcut وKdenlive وVapourkit. رخصة MIT المتساهلة: AutoClip وOpenScreen وFunClip وCutawan. رخصة Copyleft من نوع AGPL-3.0-or-later: Concat.`,
-          `Windows وMac وLinux: Shotcut وKdenlive وConcat. Windows وLinux: Vapourkit.`,
+          `Windows وMac وLinux: Shotcut وKdenlive وConcat. Windows (مع Linux كإصدارات اختبار ليلية): Vapourkit.`,
           `تسجيلات طويلة إلى مقاطع مترجمة: AutoClip وCutawan، أو FunClip للقص بحسب نص التفريغ.`,
           `عروض الشاشة بترجمة مصاحبة على الجهاز: OpenScreen.`,
           `أجهزة أخرى: قائمتا تحرير الفيديو لنظام [Mac](/ar/power-local-llm/best-local-ai-video-editing-apps-for-mac) ولنظام [Windows](/ar/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
@@ -2467,7 +2467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: أداة MIT مستضافة ذاتيًا تقصّ الفيديو بحسب نص التفريغ`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: تطبيق سطح مكتب برخصة MIT لمقاطع عمودية مترجمة`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: محرر تجريبي برخصة AGPL-3.0-or-later بترجمة مصاحبة على الجهاز`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: أداة رفع دقة على GPU برخصة GPL-3.0 لنظامي Windows وLinux`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: أداة رفع دقة على GPU برخصة GPL-3.0 لنظام Windows (مع إصدارات اختبار لنظام Linux)`, anchor: 'pick-vapourkit' },
       { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
       { label: `اختر بحسب المهمة وعائلة الرخصة والنظام ومكان تشغيل الذكاء الاصطناعي`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات تحرير الفيديو مفتوحة المصدر في الدليل وعددها ${N}`, anchor: 'all-apps' },
@@ -2487,7 +2487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `تعني عبارة «مفتوح المصدر» أن الجهة المطوّرة تنشر الشيفرة برخصة معروفة. رخصة MIT متساهلة، أما GPL-3.0 وAGPL-3.0 فمن نوع Copyleft وتطلبان الشيفرة المصدرية الكاملة لأي نسخة معدَّلة بالرخصة نفسها. والرخصة لا تخبرك إن كانت الشيفرة قد دُققت ولا أين يجري العمل، وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة.` },
         ],
         items: [
-          `محرّران برخصة GPL-3.0 على Windows وMac وLinux: ${reviewLink('shotcut', 'ar')} و${reviewLink('kdenlive', 'ar')}. أداة رفع دقة برخصة GPL-3.0 على Windows وLinux: ${reviewLink('vapourkit', 'ar')}.`,
+          `محرّران برخصة GPL-3.0 على Windows وMac وLinux: ${reviewLink('shotcut', 'ar')} و${reviewLink('kdenlive', 'ar')}. أداة رفع دقة برخصة GPL-3.0 على Windows، مع إصدارات اختبار ليلية لنظام Linux: ${reviewLink('vapourkit', 'ar')}.`,
           `أدوات MIT للمقاطع والشاشة: ${reviewLink('autoclip', 'ar')} و${reviewLink('cutawan', 'ar')} و${reviewLink('funclip', 'ar')} و${reviewLink('openscreen', 'ar')}.`,
           `محرر تجريبي برخصة AGPL-3.0-or-later بترجمة مصاحبة على الجهاز: ${reviewLink('concat', 'ar')}.`,
           `تحقق من مكان تشغيل الذكاء الاصطناعي: تصف AutoClip وCutawan وFunClip خطوات سحابية اختيارية للعثور على المقاطع.`,
@@ -2503,7 +2503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تسجيلات طويلة تُقصّ إلى مقاطع مترجمة برخصة MIT:** ${reviewLink('autoclip', 'ar')} مع نماذج محلية، أو ${reviewLink('cutawan', 'ar')} مع ترجمة مصاحبة محلية، أو ${reviewLink('funclip', 'ar')} للقص بحسب نص التفريغ في صفحة ويب محلية.`,
           `**تسجيل الشاشة والعروض مع ترجمة مصاحبة على الجهاز:** ${reviewLink('openscreen', 'ar')} (MIT).`,
           `**محرر تجريبي بترجمة مصاحبة وأصوات على الجهاز وخادم MCP:** ${reviewLink('concat', 'ar')} (AGPL-3.0-or-later).`,
-          `**رفع دقة الفيديو على وحدة GPU الخاصة بك:** ${reviewLink('vapourkit', 'ar')} (GPL-3.0، على Windows وLinux)، أو ${reviewLink('frameshift', 'ar')}، تطبيق Windows برخصة GPL v3 تقتصر أوزان BRIA الاختيارية فيه لإزالة الخلفية على الاستخدام غير التجاري.`,
+          `**رفع دقة الفيديو على وحدة GPU الخاصة بك:** ${reviewLink('vapourkit', 'ar')} (GPL-3.0، على Windows، مع إصدارات اختبار ليلية لنظام Linux)، أو ${reviewLink('frameshift', 'ar')}، تطبيق Windows برخصة GPL v3 تقتصر أوزان BRIA الاختيارية فيه لإزالة الخلفية على الاستخدام غير التجاري.`,
           `**محرر يشغّله وكيل ذكاء اصطناعي وله إصدار مفتوح المصدر:** ${reviewLink('openchatcut', 'ar')} (AGPL-3.0-or-later)، ويذكر ملف README الخاص به النماذج المحلية ضمن إصدار Pro المنفصل.`,
           `**جهاز آخر أو شرط آخر:** قائمتا تحرير الفيديو لنظام [Mac](/ar/power-local-llm/best-local-ai-video-editing-apps-for-mac) ولنظام [Windows](/ar/power-local-llm/best-local-ai-video-editing-apps-for-windows).`,
         ],
@@ -2523,25 +2523,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive محرر بخط زمني يذكر [مستودعه](https://github.com/KDE/kdenlive) رخصة GPL-3.0، وتعدّد [صفحة التنزيل](https://kdenlive.org/download/) إصدارات لأنظمة Windows وLinux وmacOS على Apple silicon وIntel.** يعرض [موقع الشركة المطوّرة](https://kdenlive.org) التفريغ التلقائي للترجمة المصاحبة، وتذكر [وثائق التعرف على الكلام](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) محركي VOSK وWhisper وتقول إن النماذج تُنزَّل قبل الاستخدام.`,
           `${factsLine('kdenlive', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت ترجمة مصاحبة دون إعداد: تطلب الوثائق تثبيت Python على Windows، ويعرض Kdenlive نحو 2 غيغابايت من الاعتماديات عند التحول إلى Whisper، ويحتاج التعرف عبر GPU إلى وحدة NVIDIA تدعم CUDA. وتذكر صفحة التنزيل macOS 14.4 حدًّا أدنى لإصدار Mac الحالي.`,
+          `تجاوزه إذا أردت ترجمة مصاحبة دون إعداد: تطلب الوثائق تثبيت Python على Windows، ويعرض Kdenlive نحو 2 غيغابايت من الاعتماديات عند التحول إلى Whisper، ويحتاج التعرف عبر GPU إلى وحدة GPU تدعم CUDA. وتذكر صفحة التنزيل macOS 14.4 حدًّا أدنى لإصدار Mac الحالي.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: تطبيق MIT يقصّ الفيديوهات الطويلة إلى مقاطع مترجمة`,
         content: [
-          `**AutoClip تطبيق مجاني يحوّل الفيديو الطويل إلى مقاطع قصيرة مترجمة، وينص [مستودعه](https://github.com/zhouxiaoka/autoclip) على رخصة MIT في README والشارة والشريط الجانبي.** يعدّد README تطبيقات سطح مكتب لنظام Windows 10 أو 11 ولأجهزة Mac بمعالج Apple silicon، وطريقة Docker لنظام Linux وأجهزة Mac بمعالج Intel، ويقول إنه يعمل دون اتصال مع Ollama أو LM Studio إضافةً إلى Whisper أو SenseVoice بينما يجري القص والتصيير على حاسوبك.`,
+          `**AutoClip تطبيق مجاني يحوّل الفيديو الطويل إلى مقاطع قصيرة مترجمة، وينص [مستودعه](https://github.com/zhouxiaoka/autoclip) على رخصة MIT في README والشارة والشريط الجانبي.** يعدّد README تطبيقات سطح مكتب لنظام Windows 10 أو 11 ولأجهزة Mac بمعالج Apple silicon، وطريقة Docker لنظام Linux وأجهزة Mac بمعالج Intel، ويقول إنه يعمل دون اتصال مع Ollama أو LM Studio إضافةً إلى Whisper أو SenseVoice بينما يجري القص والتصيير على حاسوبك. تقول [ملاحظات إصدار v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3) إن الفيديوهات التي لا ترجمة مصاحبة لها تنزّل عند أول استخدام مكوّن تفريغ محلي بحجم نحو 220 ميغابايت.`,
           `${factsLine('autoclip', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت محررًا بخط زمني أو مثبّت Windows موقّعًا: يقول README إن إصدار Windows x64 غير موقّع. ويقول أيضًا إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، فأبقِ النماذج المحلية محددة للقطات الخاصة.`,
+          `تجاوزه إذا أردت محررًا بخط زمني أو مثبّت Windows موقّعًا: يقول README إن إصدار Windows x64 غير موقّع. ويقول أيضًا إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، وتضيف [صفحة الخصوصية](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md) الخاصة به، وتصفها الشركة المطوّرة بأنها مسودة، أن نماذج الرؤية السحابية تتلقى إطارات مأخوذة بعينات وأن تحليلات الاستخدام المجهولة مفعّلة وأن تقارير الأعطال مفعّلة افتراضيًا، ويمكن إيقاف الاثنين من الإعدادات، فأبقِ النماذج المحلية محددة للقطات الخاصة.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: مسجّل شاشة برخصة MIT بترجمة مصاحبة على الجهاز`,
         content: [
-          `**OpenScreen مسجّل شاشة ومحرر عروض توضيحية، ويقول [README](https://github.com/getopenscreen/openscreen) الخاص به إنه مرخّص برخصة MIT وإنه يواصل مشروعًا أصليًا مؤرشفًا بالرخصة نفسها.** يعدّد README حزمًا لأنظمة Windows وmacOS 13 أو أحدث وLinux، ويقول إن الترجمة المصاحبة تُفرَّغ على الجهاز دون رفع وتعمل دون اتصال.`,
+          `**OpenScreen مسجّل شاشة ومحرر عروض توضيحية، ويقول [README](https://github.com/getopenscreen/openscreen) الخاص به إنه مرخّص برخصة MIT وإنه يواصل مشروعًا أصليًا مؤرشفًا بالرخصة نفسها.** يعدّد README حزمًا لأنظمة Windows وmacOS 13 أو أحدث وLinux، ويقول إن الترجمة المصاحبة تُفرَّغ على الجهاز دون رفع وتعمل دون اتصال؛ وتضيف [وثائق الشركة المطوّرة](https://getopenscreen.com/docs/captions/) أن نموذج Whisper، بحجم نحو 264 ميغابايت، يُنزَّل مرة واحدة عند أول تشغيل.`,
           `${factsLine('openscreen', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تحرّر لقطات الكاميرا في المقام الأول، فالشركة المطوّرة تصفه بأنه مسجّل شاشة ومحرر عروض توضيحية. يقول README إن ملف .exe لنظام Windows غير موقّع برمجيًا فيحذّر SmartScreen، وإن مساعد التحرير بالذكاء الاصطناعي يحتاج إلى مفتاح مزوّدك الخاص ويكون معطّلًا افتراضيًا.`,
+          `تجاوزه إذا كنت تحرّر لقطات الكاميرا في المقام الأول، فالشركة المطوّرة تصفه بأنه مسجّل شاشة ومحرر عروض توضيحية. يقول README إن ملف .exe المستقل لنظام Windows غير موقّع برمجيًا فيحذّر SmartScreen، وينصح باستخدام نسخة Microsoft Store بدلًا منه؛ ويقول أيضًا إن مساعد التحرير بالذكاء الاصطناعي يحتاج إلى مفتاح مزوّدك الخاص ويكون معطّلًا افتراضيًا.`,
         ],
       },
       pick_funclip: {
@@ -2550,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip أداة تقصّ الفيديو بحسب نص التفريغ أو المتحدث الذي تحدّده، ويقول [README](https://github.com/modelscope/FunClip) الخاص بها إن الشيفرة المصدرية مرخّصة برخصة MIT بينما تتبع أوزان النماذج شروط صفحات نماذجها.** تشغّلها مشروع Python مع صفحة ويب Gradio على حاسوبك، ويعمل التعرف على الكلام FunASR على جهازك، ويمكن تصدير المقاطع مع ترجمة مدمجة في الصورة أو دونها.`,
           `${factsLine('funclip', 'ar', LABELS.ar)}`,
-          `تجاوزها إذا أردت مثبّت سطح مكتب أو خطًا زمنيًا: تبدأ من سطر الأوامر، ويقدّم README أدلة لحل المشكلات على Windows وLinux دون خطوات لنظام macOS. يحتاج أول تنزيل للنماذج إلى اتصال بالشبكة، ويرسل القص الاختياري بنموذج لغوي التعليمات ونص الترجمة إلى الخدمة التي تختارها، بينما يعمل القص اليدوي دون مفتاح.`,
+          `تجاوزها إذا أردت مثبّت سطح مكتب أو خطًا زمنيًا: تبدأ من سطر الأوامر، ويقول [دليل التثبيت](https://github.com/modelscope/FunClip/blob/main/docs/installation.md) الخاص بها إنه مُختبَر على Linux (CPU)، وإن توليفات عتاد Windows وmacOS وبرامج التشغيل فيهما تحتاج إلى تحقق منفصل. يحتاج أول تنزيل للنماذج إلى اتصال بالشبكة، ويرسل القص الاختياري بنموذج لغوي التعليمات ونص الترجمة إلى الخدمة التي تختارها، بينما يعمل القص اليدوي دون مفتاح.`,
         ],
       },
       pick_cutawan: {
@@ -2559,7 +2559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan تطبيق سطح مكتب مجاني يقصّ الفيديوهات الطويلة إلى مقاطع عمودية مترجمة، وينص [مستودعه](https://github.com/JeremySNR/cutawan) على رخصة MIT في سطر About وREADME والأسئلة الشائعة.** يعدّد README مثبّتًا لنظام Windows وإصدار macOS لمعالج Apple silicon وAppImage لنظام Linux، ويقول إن التحرير وتنسيق الترجمة والتصدير تجري على حاسوبك، مع تفريغ محلي إذا استخدمت faster-whisper.`,
           `${factsLine('cutawan', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت أن يبقى العثور على المقاطع بالذكاء الاصطناعي على حاسوبك: يقول README إنه يحتاج إلى تسجيل دخول ChatGPT عبر Codex أو اتصال API، يرسل نص التفريغ وإطارات مأخوذة بعينات إلى المزوّد الذي تختاره، بينما لا يحتاج وضع «Local captions only» إلى اتصال بالذكاء الاصطناعي. إصدار macOS غير موقّع ولا موثَّق، ولا يوجد مثبّت لأجهزة Intel.`,
+          `تجاوزه إذا أردت أن يبقى العثور على المقاطع بالذكاء الاصطناعي على حاسوبك افتراضيًا: يقول README إنه يحتاج إلى تسجيل دخول ChatGPT عبر Codex أو اتصال API، يرسل نص التفريغ وإطارات مأخوذة بعينات إلى المزوّد الذي تختاره (وتقول الأسئلة الشائعة إنه يمكنك بدلًا من ذلك تعيين عنوان API الأساسي إلى خادم محلي متوافق مع OpenAI مثل LM Studio أو Ollama)، بينما لا يحتاج وضع «Local captions only» إلى اتصال بالذكاء الاصطناعي. وتقول [ملاحظات التثبيت](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md) إن إصداري Windows وmacOS غير موقّعين برمجيًا، ولا يوجد مثبّت لأجهزة Mac بمعالج Intel.`,
         ],
       },
       pick_concat: {
@@ -2573,11 +2573,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: أداة رفع دقة على GPU برخصة GPL-3.0 لنظامي Windows وLinux`,
+        title: `${toolOf('vapourkit').name}: أداة رفع دقة على GPU برخصة GPL-3.0 لنظام Windows (مع إصدارات اختبار لنظام Linux)`,
         content: [
-          `**Vapourkit تطبيق لرفع دقة الفيديو وتحسينه باستخدام VapourSynth ونماذج الذكاء الاصطناعي، وينص [مستودعه](https://github.com/Kim2091/vapourkit) على رخصة GPL-3.0 للتطبيق نفسه.** يعدّد README نظام Windows 10 أو 11 على معمارية x64 أو AppImage لنظام Linux، وTensorRT لبطاقات NVIDIA من السلسلة 16 فأحدث، وDirectML لوحدات GPU التي تدعم DirectX 12، وMIGraphX لبعض بطاقات AMD، ويوصي بذاكرة RAM لا تقل عن 8 غيغابايت وVRAM لا تقل عن 6 غيغابايت.`,
+          `**Vapourkit تطبيق لرفع دقة الفيديو وتحسينه باستخدام VapourSynth ونماذج الذكاء الاصطناعي، وينص [مستودعه](https://github.com/Kim2091/vapourkit) على رخصة GPL-3.0 للتطبيق نفسه.** يعدّد README نظام Windows 10 أو 11 على معمارية x64 وAppImage لنظام Linux كإصدارات اختبار ليلية فقط، وTensorRT لبطاقات NVIDIA من السلسلة 16 فأحدث، وDirectML لوحدات GPU التي تدعم DirectX 12، وMIGraphX لبعض بطاقات AMD، ويوصي بذاكرة RAM لا تقل عن 8 غيغابايت وVRAM لا تقل عن 6 غيغابايت.`,
           `${factsLine('vapourkit', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تستخدم Mac ولا يذكره README، أو أردت تثبيتًا بنقرة واحدة: يُنزّل التشغيل الأول اعتماديات عبر خطوة Start Setup، ويطلب README مساحة خالية من 10 إلى 15 غيغابايت. أما تراخيص النماذج فمنفصلة عن رخصة التطبيق ويحيل README إلى وثائقه بشأنها، فاقرأها قبل الاستخدام التجاري.`,
+          `تجاوزه إذا كنت تستخدم Mac ولا يذكره README، أو أردت تثبيتًا بنقرة واحدة: يُنزّل التشغيل الأول اعتماديات عبر خطوة Start Setup، ويطلب README مساحة خالية من 10 إلى 15 غيغابايت. تقول [وثائق Vapourkit](https://www.vapourkit.app/models/licensing/) إن النماذج المضمّنة تحتفظ بتراخيصها الخاصة، وأغلبها CC BY-NC-SA 4.0 ومنفصلة عن رخصة GPL-3.0 للتطبيق، فتحقق من كل نموذج قبل الاستخدام التجاري.`,
         ],
       },
       picksTable: {
@@ -2593,10 +2593,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**حدّد المهمة أولًا.** التحرير على خط زمني وقص المقاطع وتسجيل الشاشة ورفع الدقة مهام مختلفة، ومعظم الخيارات تغطي واحدة منها أو اثنتين.`,
           `**اعرف ما تطلبه عائلة الرخصة.** بحسب [choosealicense.com](https://choosealicense.com/licenses/mit/)، رخصة MIT متساهلة ولا تطلب سوى الاحتفاظ بإشعارات حقوق النشر والرخصة، أما [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/) و[AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) فرخصتان من نوع Copyleft تطلبان الشيفرة المصدرية الكاملة لأي نسخة معدَّلة بالرخصة نفسها. اقرأ نص الرخصة قبل أن تعدّل تطبيقًا أو تقدّمه لآخرين؛ وهذا ليس استشارة قانونية.`,
-          `**تحقق من الأنظمة التي يعدّدها كل تطبيق.** يعدّد Shotcut وKdenlive أنظمة Windows وMac وLinux، ويضيف Concat نظام Android، ويعدّد Cutawan نظام Windows وأجهزة Mac بمعالج Apple silicon وLinux، ويعدّد Vapourkit نظامي Windows وLinux، أما FunClip فمشروع Python بصفحة ويب محلية لا يذكر README الخاص به أنظمة.`,
+          `**تحقق من الأنظمة التي يعدّدها كل تطبيق.** يعدّد Shotcut وKdenlive أنظمة Windows وMac وLinux، ويضيف Concat نظام Android، ويعدّد Cutawan نظام Windows وأجهزة Mac بمعالج Apple silicon وLinux، ويعدّد Vapourkit نظام Windows وLinux كإصدارات اختبار ليلية، أما FunClip فمشروع Python بصفحة ويب محلية يُختبَر دليل التثبيت الخاص به على Linux (CPU) ويقول إن Windows وmacOS يحتاجان إلى تحقق منفصل.`,
           `**تحقق من مكان تشغيل الذكاء الاصطناعي.** كون التطبيق مفتوح المصدر لا يخبرك أين تجري المعالجة. تصف AutoClip وCutawan وFunClip خطوات سحابية اختيارية للعثور على المقاطع، ويعرض عمود «التشغيل» محليًا أو هجينًا.`,
-          `**انظر إلى حالة التوقيع.** بحسب ملفات README، إصدار AutoClip لنظام Windows x64 وملف .exe لنظام Windows في OpenScreen وإصدار macOS في Cutawan وإصدارات Windows في Concat غير موقّعة؛ نزّلها فقط من صفحة الشركة المطوّرة أو من GitHub Releases واقرأ تحذير النظام قبل المتابعة.`,
-          `**خطّط لأول التنزيلات.** تقول ملاحظات إصدار Shotcut إن نموذج الكلام غير مضمَّن، ويعرض Kdenlive نحو 2 غيغابايت من اعتماديات Whisper، ويحتاج FunClip إلى اتصال بالشبكة لأول تنزيل للنماذج، وينزّل Vapourkit اعتماديات عند أول تشغيل.`,
+          `**انظر إلى حالة التوقيع.** بحسب ملفات README وملاحظات التثبيت، إصدار AutoClip لنظام Windows x64 وملف .exe المستقل لنظام Windows في OpenScreen وإصداري Windows وmacOS في Cutawan وإصدارات Windows في Concat غير موقّعة؛ نزّلها فقط من صفحة الشركة المطوّرة أو من GitHub Releases واقرأ تحذير النظام قبل المتابعة.`,
+          `**خطّط لأول التنزيلات.** تقول ملاحظات إصدار Shotcut إن نموذج الكلام غير مضمَّن، ويعرض Kdenlive نحو 2 غيغابايت من اعتماديات Whisper، ويحتاج FunClip إلى اتصال بالشبكة لأول تنزيل للنماذج، وينزّل OpenScreen نموذج Whisper بحجم نحو 264 ميغابايت عند أول تشغيل، وتحتاج الترجمة المحلية في Cutawan إلى Python 3.10 أو أحدث ونموذج كلام يمكن لمعالج الإعداد تثبيته، وينزّل Vapourkit اعتماديات عند أول تشغيل.`,
           `**انظر إلى تاريخ التحديث.** التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تظهر عليه تحذيرات في بطاقته بالدليل، وفي هذه الصفحة إن كان من الخيارات.`,
         ],
       },
@@ -2620,10 +2620,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `أخطاء شائعة`,
         items: [
           `**اعتبار «الشيفرة مرئية» مساويًا لـ«مفتوح المصدر».** بعض الرخص تنشر المصدر لكنها تضيف شروطًا: يصف [README الخاص بـ BaoCut](https://github.com/jimliu/baocut) رخصته بأنها source-available، لذلك ليس ضمن هذه القائمة. افتح صفحة الرخصة لدى الشركة المطوّرة قبل أن تعتمد على بيان ما؛ ويعرض الجدول البيان الوارد في سجل الدليل.`,
-          `**فهم «مفتوح المصدر» على أنه «مدقَّق» أو «خاص».** الرخصة تقول ما يمكنك فعله بالشيفرة، لا أن أحدًا راجعها ولا أين يجري العمل: يقول [README الخاص بـ AutoClip](https://github.com/zhouxiaoka/autoclip) إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، ويقول [README الخاص بـ FunClip](https://github.com/modelscope/FunClip) إن القص بنموذج لغوي يرسل التعليمات ونص الترجمة إلى الخدمة التي تختارها. هذه معلومات عامة وليست ضمانًا أمنيًا.`,
-          `**الخلط بين رخصة التطبيق ورخصة النموذج.** رخصة التطبيق تخص التطبيق. يقول README الخاص بـ FunClip إن أوزان النماذج تتبع شروط صفحات نماذجها، ويحيل [README الخاص بـ Vapourkit](https://github.com/Kim2091/vapourkit) إلى وثائقه بشأن تراخيص النماذج، ويمنح [README الخاص بـ FrameShift](https://github.com/Gaurox/FrameShift) أوزان BRIA الاختيارية شروطًا غير تجارية؛ فتحقق من صفحة النموذج أيضًا.`,
+          `**فهم «مفتوح المصدر» على أنه «مدقَّق» أو «خاص».** الرخصة تقول ما يمكنك فعله بالشيفرة، لا أن أحدًا راجعها ولا أين يجري العمل: يقول [README الخاص بـ AutoClip](https://github.com/zhouxiaoka/autoclip) إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، وتضيف صفحة الخصوصية فيه أن تحليلات الاستخدام المجهولة مفعّلة افتراضيًا، ويقول [README الخاص بـ FunClip](https://github.com/modelscope/FunClip) إن القص بنموذج لغوي يرسل التعليمات ونص الترجمة إلى الخدمة التي تختارها. هذه معلومات عامة وليست ضمانًا أمنيًا.`,
+          `**الخلط بين رخصة التطبيق ورخصة النموذج.** رخصة التطبيق تخص التطبيق. يقول README الخاص بـ FunClip إن أوزان النماذج تتبع شروط صفحات نماذجها، وتقول [وثائق Vapourkit](https://www.vapourkit.app/models/licensing/) إن أغلب نماذجه المضمّنة بترخيص CC BY-NC-SA 4.0 غير التجاري، ويمنح [README الخاص بـ FrameShift](https://github.com/Gaurox/FrameShift) أوزان BRIA الاختيارية شروطًا غير تجارية؛ فتحقق من صفحة النموذج أيضًا.`,
           `**تجاهل شروط Copyleft.** تطلب GPL-3.0 التي تستخدمها Shotcut وKdenlive وVapourkit، وAGPL-3.0 التي يستخدمها Concat بصيغة AGPL-3.0-or-later، الشيفرة المصدرية الكاملة لأي نسخة معدَّلة بالرخصة نفسها بحسب [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). اقرأ نص الرخصة إن كنت تنوي تعديل تطبيق أو تقديمه لآخرين؛ وهذا ليس استشارة قانونية.`,
-          `**تشغيل مثبّت غير موقّع من مصدر مجهول.** تقول ملفات README الخاصة بـ AutoClip وOpenScreen وCutawan وConcat إن بعض إصداراتها غير موقّعة؛ نزّلها فقط من صفحة الشركة المطوّرة أو من GitHub Releases واقرأ تحذير النظام قبل المتابعة.`,
+          `**تشغيل مثبّت غير موقّع من مصدر مجهول.** تقول ملفات README وملاحظات التثبيت الخاصة بـ AutoClip وOpenScreen وCutawan وConcat إن بعض إصداراتها غير موقّعة؛ نزّلها فقط من صفحة الشركة المطوّرة أو من GitHub Releases واقرأ تحذير النظام قبل المتابعة.`,
           `**ترك وكيل ذكاء اصطناعي يحرّر دون نسخة احتياطية.** يذكر README الخاص بـ Concat خادم MCP مدمجًا ويذكر README الخاص بـ OpenScreen مساعد تحرير بالذكاء الاصطناعي؛ فاحتفظ باللقطات الأصلية ونسخة من المشروع، وفعّل هذه الميزات عند الحاجة فقط، وراجع التغييرات قبل التصدير.`,
           `**تجاهل تاريخ التحديث.** التطبيق الذي لم يتغير منذ أشهر قد لا يكون مصانًا.`,
         ],
@@ -2635,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ما أفضل تطبيق مفتوح المصدر لتحرير الفيديو بالذكاء الاصطناعي المحلي؟`, a: `يعتمد ذلك على النظام والمهمة وعائلة الرخصة. Shotcut وKdenlive (GPL-3.0) محرّران بترجمة مصاحبة عبر التعرف على الكلام على Windows وMac وLinux، وAutoClip وCutawan وFunClip (MIT) تقصّ المقاطع، وOpenScreen (MIT) يسجّل الشاشة، وConcat (AGPL-3.0-or-later) محرر تجريبي بترجمة مصاحبة على الجهاز، وVapourkit (GPL-3.0) يرفع الدقة. وتذكر الخيارات أعلاه سبب كل منها.` },
           { q: `ما الرخص التي تستخدمها هذه التطبيقات؟`, a: `بحسب مستودعاتها، تستخدم Shotcut وKdenlive وVapourkit رخصة GPL-3.0، وتستخدم AutoClip وOpenScreen وFunClip وCutawan رخصة MIT، ويستخدم Concat رخصة AGPL-3.0-or-later. رخصة MIT متساهلة، أما GPL-3.0 وAGPL-3.0 فمن نوع Copyleft وتطلبان الشيفرة المصدرية الكاملة لأي نسخة معدَّلة بحسب [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/). وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة.` },
           { q: `هل المفتوح المصدر يعني الخصوصية؟`, a: `لا. الرخصة تخص الشيفرة وليس مكان تشغيل العمل. تصف AutoClip وCutawan وFunClip خطوات سحابية اختيارية للعثور على المقاطع، ويحتاج مساعد التحرير بالذكاء الاصطناعي في OpenScreen إلى مفتاح مزوّدك الخاص؛ لذا راجع كل خيار وعمود «التشغيل».` },
-          { q: `أي هذه التطبيقات يعمل على Windows وMac وLinux؟`, a: `بحسب الشركات المطوّرة، يعدّد Shotcut وKdenlive وConcat الأنظمة الثلاثة، ويضيف Concat نظام Android. يعدّد OpenScreen حزمًا للثلاثة، ويعدّد Cutawan نظام Windows وأجهزة Mac بمعالج Apple silicon وLinux، ويعدّد AutoClip تطبيقات سطح مكتب لنظام Windows وأجهزة Mac بمعالج Apple silicon إضافةً إلى Docker لنظام Linux، ويعدّد Vapourkit نظامي Windows وLinux. أما FunClip فمشروع Python بصفحة ويب محلية لا يذكر README الخاص به أنظمة.` },
+          { q: `أي هذه التطبيقات يعمل على Windows وMac وLinux؟`, a: `بحسب الشركات المطوّرة، يعدّد Shotcut وKdenlive وConcat الأنظمة الثلاثة، ويضيف Concat نظام Android. يعدّد OpenScreen حزمًا للثلاثة، ويعدّد Cutawan نظام Windows وأجهزة Mac بمعالج Apple silicon وLinux، ويعدّد AutoClip تطبيقات سطح مكتب لنظام Windows وأجهزة Mac بمعالج Apple silicon إضافةً إلى Docker لنظام Linux، ويعدّد Vapourkit نظام Windows وLinux كإصدارات اختبار ليلية. أما FunClip فمشروع Python بصفحة ويب محلية يُختبَر دليل التثبيت الخاص به على Linux (CPU) ويقول إن Windows وmacOS يحتاجان إلى تحقق منفصل.` },
           { q: `أي هذه التطبيقات يمكنه إضافة ترجمة مصاحبة للفيديو على حاسوبي؟`, a: `بحسب الشركات المطوّرة، يقدّم Shotcut ميزة Speech to Text المبنية على whisper.cpp، ويقدّم Kdenlive محركي VOSK وWhisper، ويفرّغ OpenScreen الترجمة المصاحبة على الجهاز، ويصنع Concat الترجمة على جهازك، ويستخدم AutoClip نموذج Whisper أو SenseVoice، ويستخدم Cutawan نموذج faster-whisper، ويستخدم FunClip نموذج FunASR. وبعضها ينزّل نموذج كلام أولًا، وتذكر الخيارات أعلاه التفاصيل.` },
           { q: `هل DaVinci Resolve أو Premiere Pro أو CapCut ضمن هذه القائمة؟`, a: `لا. تغطي هذه القائمة التطبيقات التي تنشر الشركة المطوّرة شيفرتها برخصة مفتوحة المصدر. يُذكر DaVinci Resolve Studio في سجله بوصفه تطبيقًا مملوكًا وهو في [قائمة تحرير الفيديو لكل الأجهزة](/ar/power-local-llm/best-local-ai-video-editing-apps)، أما محررات Adobe وCapCut فلا مراجعة PromptQuorum لها، لذلك لا تملك PromptQuorum معلومات عنها ولا تجري أي مقارنة.` },
           { q: `هل تكسب PromptQuorum مالًا من هذه الروابط؟`, a: `ليس لدى PromptQuorum وقت الكتابة أي علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.` },
@@ -2730,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: `운영체제, 작업 내용, 받아들일 수 있는 라이선스 계열에 따라 다릅니다. Shotcut과 Kdenlive(GPL-3.0)는 Windows, Mac, Linux에서 음성 인식 자막을 지원하는 편집기이고, AutoClip, Cutawan, FunClip(MIT)은 클립을 잘라 내며, OpenScreen(MIT)은 화면을 녹화하고, Concat(AGPL-3.0-or-later)은 기기 안에서 자막을 만드는 베타 편집기이며, Vapourkit(GPL-3.0)은 내 GPU로 업스케일합니다.`,
         bullets: [
           `카피레프트 GPL-3.0: Shotcut, Kdenlive, Vapourkit. 허용형 MIT: AutoClip, OpenScreen, FunClip, Cutawan. 카피레프트 AGPL-3.0-or-later: Concat.`,
-          `Windows, Mac, Linux 지원: Shotcut, Kdenlive, Concat. Windows와 Linux: Vapourkit.`,
+          `Windows, Mac, Linux 지원: Shotcut, Kdenlive, Concat. Windows(Linux는 야간 테스트 빌드): Vapourkit.`,
           `긴 녹화를 자막 클립으로: AutoClip과 Cutawan, 전사 텍스트로 자르려면 FunClip.`,
           `기기 안 자막이 있는 화면 녹화 데모: OpenScreen.`,
           `다른 기기: [Mac용](/ko/power-local-llm/best-local-ai-video-editing-apps-for-mac)과 [Windows용](/ko/power-local-llm/best-local-ai-video-editing-apps-for-windows) 동영상 편집 목록.`,
@@ -2747,7 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('funclip').name}: 전사 내용으로 영상을 자르는 셀프 호스팅 MIT 도구`, anchor: 'pick-funclip' },
       { label: `${toolOf('cutawan').name}: 자막이 있는 세로 클립용 MIT 데스크톱 앱`, anchor: 'pick-cutawan' },
       { label: `${toolOf('concat').name}: 기기 안에서 자막을 만드는 AGPL-3.0-or-later 베타 편집기`, anchor: 'pick-concat' },
-      { label: `${toolOf('vapourkit').name}: Windows와 Linux용 GPL-3.0 GPU 업스케일러`, anchor: 'pick-vapourkit' },
+      { label: `${toolOf('vapourkit').name}: Windows용 GPL-3.0 GPU 업스케일러(Linux는 테스트 빌드)`, anchor: 'pick-vapourkit' },
       { label: `추천 8개 비교`, anchor: 'picks-table' },
       { label: `작업, 라이선스 계열, 운영체제, AI가 실행되는 위치로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 오픈소스 동영상 편집 앱 전체 ${N}개`, anchor: 'all-apps' },
@@ -2767,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `“오픈소스”는 제작사가 코드를 일반적인 라이선스로 공개한다는 뜻입니다. MIT는 허용형이고, GPL-3.0과 AGPL-3.0은 카피레프트로서 수정한 버전의 전체 소스 코드를 같은 라이선스로 요구합니다. 라이선스는 코드가 감사를 받았는지, 작업이 어디서 실행되는지 알려 주지 않으며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다.` },
         ],
         items: [
-          `Windows, Mac, Linux용 GPL-3.0 편집기: ${reviewLink('shotcut', 'ko')}과 ${reviewLink('kdenlive', 'ko')}. Windows와 Linux용 GPL-3.0 업스케일러: ${reviewLink('vapourkit', 'ko')}.`,
+          `Windows, Mac, Linux용 GPL-3.0 편집기: ${reviewLink('shotcut', 'ko')}과 ${reviewLink('kdenlive', 'ko')}. Windows용 GPL-3.0 업스케일러(Linux는 야간 테스트 빌드): ${reviewLink('vapourkit', 'ko')}.`,
           `MIT 라이선스의 클립·화면 녹화 도구: ${reviewLink('autoclip', 'ko')}, ${reviewLink('cutawan', 'ko')}, ${reviewLink('funclip', 'ko')}, ${reviewLink('openscreen', 'ko')}.`,
           `기기 안에서 자막을 만드는 AGPL-3.0-or-later 베타 편집기: ${reviewLink('concat', 'ko')}.`,
           `AI가 어디서 실행되는지 확인하십시오. AutoClip, Cutawan, FunClip은 클립을 찾는 단계에 선택형 클라우드 단계가 있다고 설명합니다.`,
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**MIT 라이선스로 긴 녹화를 자막 클립으로:** 로컬 모델을 쓰는 ${reviewLink('autoclip', 'ko')}, 로컬 자막의 ${reviewLink('cutawan', 'ko')}, 로컬 웹 페이지에서 전사 텍스트로 자르는 ${reviewLink('funclip', 'ko')}.`,
           `**기기 안 자막이 있는 화면 녹화와 데모:** ${reviewLink('openscreen', 'ko')}(MIT).`,
           `**기기 안 자막, 음성, MCP 서버를 갖춘 베타 편집기:** ${reviewLink('concat', 'ko')}(AGPL-3.0-or-later).`,
-          `**내 GPU로 영상 업스케일:** ${reviewLink('vapourkit', 'ko')}(GPL-3.0, Windows와 Linux), 또는 선택형 BRIA 배경 제거 가중치가 비상업용인 GPL v3 Windows 앱 ${reviewLink('frameshift', 'ko')}.`,
+          `**내 GPU로 영상 업스케일:** ${reviewLink('vapourkit', 'ko')}(GPL-3.0, Windows, Linux는 야간 테스트 빌드), 또는 선택형 BRIA 배경 제거 가중치가 비상업용인 GPL v3 Windows 앱 ${reviewLink('frameshift', 'ko')}.`,
           `**에이전트가 조작하는, 오픈소스 에디션이 있는 편집기:** ${reviewLink('openchatcut', 'ko')}(AGPL-3.0-or-later). README는 로컬 모델을 별도의 Pro 에디션에 나열합니다.`,
           `**다른 기기나 조건:** [Mac용](/ko/power-local-llm/best-local-ai-video-editing-apps-for-mac)과 [Windows용](/ko/power-local-llm/best-local-ai-video-editing-apps-for-windows) 동영상 편집 목록.`,
         ],
@@ -2803,25 +2803,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kdenlive는 [저장소](https://github.com/KDE/kdenlive)에 GPL-3.0 라이선스가 적혀 있는 타임라인 편집기이며, [다운로드 페이지](https://kdenlive.org/download/)에는 Windows, Linux, macOS(Apple silicon과 Intel) 버전이 나와 있습니다.** [제작사 사이트](https://kdenlive.org)는 자막용 자동 받아쓰기를 소개하고, [음성 인식 문서](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)는 VOSK와 Whisper 두 엔진을 들며 모델은 사용 전에 내려받는다고 설명합니다.`,
           `${factsLine('kdenlive', 'ko', LABELS.ko)}`,
-          `설정 없이 바로 자막을 원한다면 맞지 않습니다. 문서는 Windows에서 Python 설치를 요구하고, Whisper로 전환할 때 Kdenlive가 약 2GB의 의존 파일을 제안하며, GPU 인식에는 CUDA를 지원하는 NVIDIA GPU가 필요합니다. 다운로드 페이지는 현재 Mac 빌드의 최소 사양으로 macOS 14.4를 밝힙니다.`,
+          `설정 없이 바로 자막을 원한다면 맞지 않습니다. 문서는 Windows에서 Python 설치를 요구하고, Whisper로 전환할 때 Kdenlive가 약 2GB의 의존 파일을 제안하며, GPU 인식에는 CUDA를 지원하는 GPU가 필요합니다. 다운로드 페이지는 현재 Mac 빌드의 최소 사양으로 macOS 14.4를 밝힙니다.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: 긴 영상을 자막 클립으로 잘라 주는 MIT 앱`,
         content: [
-          `**AutoClip은 긴 영상을 자막이 들어간 짧은 클립으로 바꿔 주는 무료 앱이며, [저장소](https://github.com/zhouxiaoka/autoclip)는 README, 배지, 사이드바에 MIT 라이선스를 밝힙니다.** README에는 Windows 10/11과 Apple silicon Mac용 데스크톱 앱, Linux와 Intel Mac용 Docker 방식이 나와 있고, Ollama나 LM Studio에 Whisper 또는 SenseVoice를 더해 오프라인으로 실행할 수 있으며 자르기와 렌더링은 사용자의 컴퓨터에서 이루어진다고 적혀 있습니다.`,
+          `**AutoClip은 긴 영상을 자막이 들어간 짧은 클립으로 바꿔 주는 무료 앱이며, [저장소](https://github.com/zhouxiaoka/autoclip)는 README, 배지, 사이드바에 MIT 라이선스를 밝힙니다.** README에는 Windows 10/11과 Apple silicon Mac용 데스크톱 앱, Linux와 Intel Mac용 Docker 방식이 나와 있고, Ollama나 LM Studio에 Whisper 또는 SenseVoice를 더해 오프라인으로 실행할 수 있으며 자르기와 렌더링은 사용자의 컴퓨터에서 이루어진다고 적혀 있습니다. [v1.8.3 릴리스 노트](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3)에 따르면 자막이 없는 영상은 처음 사용할 때 약 220MB의 로컬 전사 구성 요소를 내려받습니다.`,
           `${factsLine('autoclip', 'ko', LABELS.ko)}`,
-          `타임라인 편집기나 서명된 Windows 설치 파일을 원한다면 맞지 않습니다. README는 Windows x64 빌드가 서명되지 않았다고 밝힙니다. 또한 클라우드 분석은 전사 텍스트를 보내고 클라우드 음성 인식은 오디오를 업로드한다고 하므로, 비공개 영상에는 로컬 모델을 선택해 두십시오.`,
+          `타임라인 편집기나 서명된 Windows 설치 파일을 원한다면 맞지 않습니다. README는 Windows x64 빌드가 서명되지 않았다고 밝힙니다. 또한 클라우드 분석은 전사 텍스트를 보내고 클라우드 음성 인식은 오디오를 업로드한다고 합니다. 제작사가 초안으로 표시한 [개인정보 페이지](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md)는 클라우드 비전 모델이 샘플링한 프레임을 받고, 익명 사용 분석이 켜져 있으며, 오류 보고가 기본으로 켜져 있다고 덧붙이는데 둘 다 설정에서 끌 수 있으니, 비공개 영상에는 로컬 모델을 선택해 두십시오.`,
         ],
       },
       pick_openscreen: {
         id: 'pick-openscreen',
         title: `${toolOf('openscreen').name}: 기기 안에서 자막을 만드는 MIT 화면 녹화기`,
         content: [
-          `**OpenScreen은 화면 녹화기 겸 데모 편집기이며, [README](https://github.com/getopenscreen/openscreen)는 MIT 라이선스이고 보관된 원래 프로젝트를 같은 라이선스로 이어받았다고 밝힙니다.** README에는 Windows, macOS 13 이상, Linux 패키지가 나와 있고, 자막은 업로드 없이 기기 안에서 전사되며 오프라인으로 작동한다고 적혀 있습니다.`,
+          `**OpenScreen은 화면 녹화기 겸 데모 편집기이며, [README](https://github.com/getopenscreen/openscreen)는 MIT 라이선스이고 보관된 원래 프로젝트를 같은 라이선스로 이어받았다고 밝힙니다.** README에는 Windows, macOS 13 이상, Linux 패키지가 나와 있고, 자막은 업로드 없이 기기 안에서 전사되며 오프라인으로 작동한다고 적혀 있습니다. [제작사 문서](https://getopenscreen.com/docs/captions/)는 약 264MB의 Whisper 모델을 첫 실행 때 한 번 내려받는다고 덧붙입니다.`,
           `${factsLine('openscreen', 'ko', LABELS.ko)}`,
-          `주로 카메라 영상을 편집한다면 맞지 않습니다. 제작사는 화면 녹화기 겸 데모 편집기로 소개합니다. README에 따르면 Windows .exe는 코드 서명이 되어 있지 않아 SmartScreen이 경고하며, AI 편집 어시스턴트는 직접 마련한 공급자 키가 필요하고 기본적으로 꺼져 있습니다.`,
+          `주로 카메라 영상을 편집한다면 맞지 않습니다. 제작사는 화면 녹화기 겸 데모 편집기로 소개합니다. README에 따르면 독립 실행형 Windows .exe는 코드 서명이 되어 있지 않아 SmartScreen이 경고하며 Microsoft Store 빌드를 권하고, AI 편집 어시스턴트는 직접 마련한 공급자 키가 필요하고 기본적으로 꺼져 있다고 합니다.`,
         ],
       },
       pick_funclip: {
@@ -2830,7 +2830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**FunClip은 선택한 전사 텍스트나 화자로 영상을 자르는 도구이며, [README](https://github.com/modelscope/FunClip)는 소스 코드가 MIT 라이선스이고 모델 가중치는 각 모델 페이지의 조건을 따른다고 밝힙니다.** Python 프로젝트로 실행해 내 컴퓨터에서 Gradio 웹 페이지를 열고, FunASR 음성 인식은 내 컴퓨터에서 실행되며, 클립은 자막을 영상에 입혀서 또는 입히지 않고 내보낼 수 있습니다.`,
           `${factsLine('funclip', 'ko', LABELS.ko)}`,
-          `데스크톱 설치 파일이나 타임라인을 원한다면 맞지 않습니다. 명령줄로 시작하며, README에는 Windows와 Linux의 문제 해결 안내가 있지만 macOS 단계는 없습니다. 첫 모델 다운로드에는 네트워크 접속이 필요하고, 선택형 LLM 클립 선택은 프롬프트와 자막 텍스트를 고른 서비스로 보내며, 수동으로 자르는 경우에는 키가 필요 없습니다.`,
+          `데스크톱 설치 파일이나 타임라인을 원한다면 맞지 않습니다. 명령줄로 시작하며, [설치 안내](https://github.com/modelscope/FunClip/blob/main/docs/installation.md)는 Linux(CPU)에서 테스트되었고 Windows와 macOS는 하드웨어와 드라이버 조합을 별도로 검증해야 한다고 밝힙니다. 첫 모델 다운로드에는 네트워크 접속이 필요하고, 선택형 LLM 클립 선택은 프롬프트와 자막 텍스트를 고른 서비스로 보내며, 수동으로 자르는 경우에는 키가 필요 없습니다.`,
         ],
       },
       pick_cutawan: {
@@ -2839,7 +2839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cutawan은 긴 영상을 자막이 있는 세로 클립으로 잘라 주는 무료 데스크톱 앱이며, [저장소](https://github.com/JeremySNR/cutawan)는 About 항목, README, FAQ에 MIT 라이선스를 밝힙니다.** README에는 Windows 설치 파일, Apple silicon용 macOS 빌드, Linux AppImage가 나와 있고, 편집, 자막 스타일, 내보내기는 사용자의 컴퓨터에서 실행되며 faster-whisper를 쓰면 전사도 로컬에서 이루어진다고 적혀 있습니다.`,
           `${factsLine('cutawan', 'ko', LABELS.ko)}`,
-          `AI 클립 찾기까지 내 컴퓨터 안에 두고 싶다면 맞지 않습니다. README에 따르면 Codex를 통한 ChatGPT 로그인 또는 API 연결이 필요하며, 고른 공급자에게 전사 텍스트와 샘플링한 프레임이 전송됩니다. “Local captions only” 모드는 AI 연결이 필요 없습니다. macOS 빌드는 서명도 공증도 되어 있지 않고 Intel용 설치 파일은 없습니다.`,
+          `AI 클립 찾기까지 기본적으로 내 컴퓨터 안에 두고 싶다면 맞지 않습니다. README에 따르면 Codex를 통한 ChatGPT 로그인 또는 API 연결이 필요하며, 고른 공급자에게 전사 텍스트와 샘플링한 프레임이 전송됩니다(FAQ에 따르면 API 기본 URL을 LM Studio나 Ollama 같은 로컬 OpenAI 호환 서버로 지정할 수도 있습니다). “Local captions only” 모드는 AI 연결이 필요 없습니다. [설치 안내](https://github.com/JeremySNR/cutawan/blob/main/docs/getting-started.md)에 따르면 Windows와 macOS 빌드는 코드 서명이 되어 있지 않고 Intel Mac용 설치 파일은 없습니다.`,
         ],
       },
       pick_concat: {
@@ -2853,11 +2853,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       pick_vapourkit: {
         id: 'pick-vapourkit',
-        title: `${toolOf('vapourkit').name}: Windows와 Linux용 GPL-3.0 GPU 업스케일러`,
+        title: `${toolOf('vapourkit').name}: Windows용 GPL-3.0 GPU 업스케일러(Linux는 테스트 빌드)`,
         content: [
-          `**Vapourkit은 VapourSynth와 AI 모델로 영상을 업스케일하고 개선하는 애플리케이션이며, [저장소](https://github.com/Kim2091/vapourkit)는 앱 자체에 GPL-3.0 라이선스를 밝힙니다.** README에는 x64의 Windows 10/11 또는 Linux AppImage, NVIDIA 16 시리즈 이상용 TensorRT, DirectX 12를 지원하는 GPU용 DirectML, 일부 AMD 카드용 MIGraphX가 나와 있고, RAM 8GB 이상과 VRAM 6GB 이상을 권장합니다.`,
+          `**Vapourkit은 VapourSynth와 AI 모델로 영상을 업스케일하고 개선하는 애플리케이션이며, [저장소](https://github.com/Kim2091/vapourkit)는 앱 자체에 GPL-3.0 라이선스를 밝힙니다.** README에는 x64의 Windows 10/11과, 야간 테스트 빌드로만 제공되는 Linux AppImage, NVIDIA 16 시리즈 이상용 TensorRT, DirectX 12를 지원하는 GPU용 DirectML, 일부 AMD 카드용 MIGraphX가 나와 있고, RAM 8GB 이상과 VRAM 6GB 이상을 권장합니다.`,
           `${factsLine('vapourkit', 'ko', LABELS.ko)}`,
-          `Mac을 쓰는 경우(README에는 나와 있지 않습니다)나 원클릭 설치를 원한다면 맞지 않습니다. 첫 실행 때 Start Setup 단계에서 의존 파일을 내려받으며, README는 10~15GB의 여유 공간을 요구합니다. 모델 라이선스는 앱과 별개이고 README가 문서를 참조하라고 하므로, 상업적으로 쓰기 전에 읽으십시오.`,
+          `Mac을 쓰는 경우(README에는 나와 있지 않습니다)나 원클릭 설치를 원한다면 맞지 않습니다. 첫 실행 때 Start Setup 단계에서 의존 파일을 내려받으며, README는 10~15GB의 여유 공간을 요구합니다. [Vapourkit 문서](https://www.vapourkit.app/models/licensing/)에 따르면 포함된 모델은 각자의 라이선스를 유지하며 대부분 CC BY-NC-SA 4.0으로 앱의 GPL-3.0과 별개이므로, 상업적으로 쓰기 전에 모델마다 확인하십시오.`,
         ],
       },
       picksTable: {
@@ -2873,10 +2873,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**먼저 작업을 정하십시오.** 타임라인 편집, 클립 자르기, 화면 녹화, 업스케일은 서로 다른 작업이며, 추천 앱 대부분은 그중 한두 가지를 다룹니다.`,
           `**라이선스 계열이 요구하는 것을 아십시오.** [choosealicense.com](https://choosealicense.com/licenses/mit/)에 따르면 MIT 라이선스는 허용형이며 저작권과 라이선스 고지만 유지하라고 요구하고, [GPL-3.0](https://choosealicense.com/licenses/gpl-3.0/)과 [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/)은 카피레프트로서 수정한 버전의 전체 소스 코드를 같은 라이선스로 요구합니다. 앱을 수정하거나 다른 사람에게 제공하기 전에 라이선스 본문을 읽으십시오. 법률 자문이 아닙니다.`,
-          `**각 앱이 나열한 운영체제를 확인하십시오.** Shotcut과 Kdenlive는 Windows, Mac, Linux를, Concat은 Android까지 나열하고, Cutawan은 Windows, Apple silicon Mac, Linux를, Vapourkit은 Windows와 Linux를 나열하며, FunClip은 로컬 웹 페이지가 있는 Python 프로젝트로 README에 운영체제가 나와 있지 않습니다.`,
+          `**각 앱이 나열한 운영체제를 확인하십시오.** Shotcut과 Kdenlive는 Windows, Mac, Linux를, Concat은 Android까지 나열하고, Cutawan은 Windows, Apple silicon Mac, Linux를, Vapourkit은 Windows와 야간 테스트 빌드의 Linux를 나열하며, FunClip은 로컬 웹 페이지가 있는 Python 프로젝트로 설치 안내가 Linux(CPU)에서 테스트되었고 Windows와 macOS는 별도 검증이 필요하다고 밝힙니다.`,
           `**AI가 어디서 실행되는지 확인하십시오.** 오픈소스라는 사실은 처리가 어디서 이루어지는지 알려 주지 않습니다. AutoClip, Cutawan, FunClip은 클립을 찾는 단계에 선택형 클라우드 단계가 있다고 설명하며, “실행 방식” 열에는 로컬 또는 하이브리드가 표시됩니다.`,
-          `**서명 여부를 보십시오.** README에 따르면 AutoClip의 Windows x64 빌드, OpenScreen의 Windows .exe, Cutawan의 macOS 빌드, Concat의 Windows 빌드는 서명되지 않았습니다. 제작사 페이지나 GitHub Releases에서만 받고 운영체제의 경고를 읽은 뒤 계속하십시오.`,
-          `**처음 내려받을 파일을 계획하십시오.** Shotcut의 릴리스 노트는 음성 모델이 포함되지 않는다고 하고, Kdenlive는 약 2GB의 Whisper 의존 파일을 제안하며, FunClip은 첫 모델 다운로드에 네트워크 접속이 필요하고, Vapourkit은 첫 실행 때 의존 파일을 내려받습니다.`,
+          `**서명 여부를 보십시오.** README와 설치 안내에 따르면 AutoClip의 Windows x64 빌드, OpenScreen의 독립 실행형 Windows .exe, Cutawan의 Windows와 macOS 빌드, Concat의 Windows 빌드는 서명되지 않았습니다. 제작사 페이지나 GitHub Releases에서만 받고 운영체제의 경고를 읽은 뒤 계속하십시오.`,
+          `**처음 내려받을 파일을 계획하십시오.** Shotcut의 릴리스 노트는 음성 모델이 포함되지 않는다고 하고, Kdenlive는 약 2GB의 Whisper 의존 파일을 제안하며, FunClip은 첫 모델 다운로드에 네트워크 접속이 필요하고, OpenScreen은 첫 실행 때 약 264MB의 Whisper 모델을 내려받으며, Cutawan의 로컬 자막에는 Python 3.10 이상과 설정 마법사가 설치할 수 있는 음성 모델이 필요하고, Vapourkit은 첫 실행 때 의존 파일을 내려받습니다.`,
           `**업데이트 날짜를 보십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일과, 추천 앱의 경우 이 페이지에도 경고가 표시됩니다.`,
         ],
       },
@@ -2900,10 +2900,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `흔한 실수`,
         items: [
           `**“코드가 보인다”를 “오픈소스”와 혼동하기.** 소스를 공개하면서 조건을 덧붙이는 라이선스도 있습니다. BaoCut의 [README](https://github.com/jimliu/baocut)는 자사 라이선스를 source-available이라고 밝히므로 이 목록에 없습니다. 표기를 믿기 전에 제작사의 라이선스 페이지를 여십시오. 표에는 디렉터리 기록의 표기가 나옵니다.`,
-          `**“오픈소스”를 “감사를 받았다”거나 “비공개”로 받아들이기.** 라이선스는 코드로 무엇을 할 수 있는지를 말할 뿐, 누가 검토했는지도 작업이 어디서 실행되는지도 알려 주지 않습니다. [AutoClip README](https://github.com/zhouxiaoka/autoclip)는 클라우드 분석이 전사 텍스트를 보내고 클라우드 음성 인식이 오디오를 업로드한다고 하며, [FunClip README](https://github.com/modelscope/FunClip)는 LLM 클립 선택이 프롬프트와 자막 텍스트를 고른 서비스로 보낸다고 합니다. 일반 정보이며 보안 보장이 아닙니다.`,
-          `**앱 라이선스와 모델 라이선스를 섞어 생각하기.** 앱의 라이선스는 앱 자체에 해당합니다. FunClip README는 모델 가중치가 각 모델 페이지의 조건을 따른다고 하고, [Vapourkit README](https://github.com/Kim2091/vapourkit)는 모델 라이선스를 문서에서 확인하라고 안내하며, [FrameShift README](https://github.com/Gaurox/FrameShift)는 선택형 BRIA 가중치에 비상업 조건을 적용하므로 모델 페이지도 확인하십시오.`,
+          `**“오픈소스”를 “감사를 받았다”거나 “비공개”로 받아들이기.** 라이선스는 코드로 무엇을 할 수 있는지를 말할 뿐, 누가 검토했는지도 작업이 어디서 실행되는지도 알려 주지 않습니다. [AutoClip README](https://github.com/zhouxiaoka/autoclip)는 클라우드 분석이 전사 텍스트를 보내고 클라우드 음성 인식이 오디오를 업로드한다고 하고 개인정보 페이지는 익명 사용 분석이 기본으로 켜져 있다고 덧붙이며, [FunClip README](https://github.com/modelscope/FunClip)는 LLM 클립 선택이 프롬프트와 자막 텍스트를 고른 서비스로 보낸다고 합니다. 일반 정보이며 보안 보장이 아닙니다.`,
+          `**앱 라이선스와 모델 라이선스를 섞어 생각하기.** 앱의 라이선스는 앱 자체에 해당합니다. FunClip README는 모델 가중치가 각 모델 페이지의 조건을 따른다고 하고, [Vapourkit 문서](https://www.vapourkit.app/models/licensing/)는 포함된 모델 대부분이 비상업용 CC BY-NC-SA 4.0이라고 밝히며, [FrameShift README](https://github.com/Gaurox/FrameShift)는 선택형 BRIA 가중치에 비상업 조건을 적용하므로 모델 페이지도 확인하십시오.`,
           `**카피레프트 조건을 건너뛰기.** [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)에 따르면 Shotcut, Kdenlive, Vapourkit이 쓰는 GPL-3.0과 Concat이 AGPL-3.0-or-later 형태로 쓰는 AGPL-3.0은 수정한 버전의 전체 소스 코드를 같은 라이선스로 요구합니다. 앱을 수정하거나 다른 사람에게 제공할 계획이라면 라이선스 본문을 읽으십시오. 법률 자문이 아닙니다.`,
-          `**출처를 모르는 곳의 서명되지 않은 설치 파일 실행하기.** AutoClip, OpenScreen, Cutawan, Concat의 README는 일부 빌드가 서명되지 않았다고 밝히므로, 제작사 자신의 페이지나 GitHub Releases에서만 받고 운영체제의 경고를 읽은 뒤 계속하십시오.`,
+          `**출처를 모르는 곳의 서명되지 않은 설치 파일 실행하기.** AutoClip, OpenScreen, Cutawan, Concat의 README와 설치 안내는 일부 빌드가 서명되지 않았다고 밝히므로, 제작사 자신의 페이지나 GitHub Releases에서만 받고 운영체제의 경고를 읽은 뒤 계속하십시오.`,
           `**백업 없이 AI 에이전트에게 편집을 맡기기.** Concat README는 내장 MCP 서버를, OpenScreen README는 AI 편집 어시스턴트를 나열합니다. 원본 영상과 프로젝트 사본을 보관하고, 이런 기능은 필요할 때만 켜며, 내보내기 전에 변경 사항을 검토하십시오.`,
           `**업데이트 날짜 무시하기.** 몇 달째 바뀌지 않은 앱은 관리되지 않을 수 있습니다.`,
         ],
@@ -2915,7 +2915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `가장 좋은 오픈소스 로컬 AI 동영상 편집 앱은 무엇입니까?`, a: `운영체제, 작업 내용, 라이선스 계열에 따라 다릅니다. Shotcut과 Kdenlive(GPL-3.0)는 Windows, Mac, Linux에서 음성 인식 자막을 지원하는 편집기이고, AutoClip, Cutawan, FunClip(MIT)은 클립을 잘라 내며, OpenScreen(MIT)은 화면을 녹화하고, Concat(AGPL-3.0-or-later)은 기기 안에서 자막을 만드는 베타 편집기이며, Vapourkit(GPL-3.0)은 업스케일합니다. 각 앱의 이유는 위 추천 항목에 있습니다.` },
           { q: `이 앱들은 어떤 라이선스를 씁니까?`, a: `각 저장소에 따르면 Shotcut, Kdenlive, Vapourkit은 GPL-3.0을, AutoClip, OpenScreen, FunClip, Cutawan은 MIT를, Concat은 AGPL-3.0-or-later를 씁니다. [choosealicense.com](https://choosealicense.com/licenses/gpl-3.0/)에 따르면 MIT는 허용형이고 GPL-3.0과 AGPL-3.0은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구합니다. 앱이 내려받는 모델에는 별도의 라이선스가 있습니다.` },
           { q: `오픈소스이면 비공개라는 뜻입니까?`, a: `아닙니다. 라이선스는 코드에 관한 것이며 작업이 어디서 실행되는지는 알려 주지 않습니다. AutoClip, Cutawan, FunClip은 클립을 찾는 단계에 선택형 클라우드 단계가 있다고 설명하고, OpenScreen의 AI 편집 어시스턴트는 직접 마련한 공급자 키가 필요하므로, 각 추천 항목과 “실행 방식” 열을 확인하십시오.` },
-          { q: `이 앱 중 Windows, Mac, Linux에서 실행되는 것은 무엇입니까?`, a: `제작사에 따르면 Shotcut, Kdenlive, Concat은 세 가지를 모두 나열하며 Concat은 Android도 나열합니다. OpenScreen은 세 가지 모두의 패키지를, Cutawan은 Windows, Apple silicon Mac, Linux를, AutoClip은 Windows와 Apple silicon Mac용 데스크톱 앱과 Linux용 Docker를, Vapourkit은 Windows와 Linux를 나열합니다. FunClip은 로컬 웹 페이지가 있는 Python 프로젝트로 README에 운영체제가 나와 있지 않습니다.` },
+          { q: `이 앱 중 Windows, Mac, Linux에서 실행되는 것은 무엇입니까?`, a: `제작사에 따르면 Shotcut, Kdenlive, Concat은 세 가지를 모두 나열하며 Concat은 Android도 나열합니다. OpenScreen은 세 가지 모두의 패키지를, Cutawan은 Windows, Apple silicon Mac, Linux를, AutoClip은 Windows와 Apple silicon Mac용 데스크톱 앱과 Linux용 Docker를, Vapourkit은 Windows와 야간 테스트 빌드의 Linux를 나열합니다. FunClip은 로컬 웹 페이지가 있는 Python 프로젝트로 설치 안내가 Linux(CPU)에서 테스트되었고 Windows와 macOS는 별도 검증이 필요하다고 밝힙니다.` },
           { q: `이 앱 중 내 컴퓨터에서 영상에 자막을 넣을 수 있는 것은 무엇입니까?`, a: `제작사에 따르면 Shotcut은 whisper.cpp 기반의 Speech to Text를, Kdenlive는 VOSK와 Whisper를 제공하고, OpenScreen은 기기 안에서 자막을 전사하며, Concat은 내 컴퓨터에서 자막을 만들고, AutoClip은 Whisper나 SenseVoice를, Cutawan은 faster-whisper를, FunClip은 FunASR을 씁니다. 그중 여러 앱은 먼저 음성 모델을 내려받으며, 자세한 내용은 위 추천 항목에 있습니다.` },
           { q: `DaVinci Resolve, Premiere Pro, CapCut은 이 목록에 있습니까?`, a: `없습니다. 이 목록은 제작사가 코드를 오픈소스 라이선스로 공개하는 앱만 다룹니다. DaVinci Resolve Studio는 기록에 독점 소프트웨어로 되어 있으며 [전체 기기용 동영상 편집 목록](/ko/power-local-llm/best-local-ai-video-editing-apps)에 있습니다. Adobe의 편집기와 CapCut에는 PromptQuorum 리뷰가 없으므로 PromptQuorum은 이들에 대한 정보가 없고 비교도 하지 않습니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },

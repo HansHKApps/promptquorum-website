@@ -9,12 +9,12 @@ export const app: ToolRecord = {
   categories: ['video-editing', 'speech-to-text', 'editing-upscaling'],
   interfaces: ['web', 'cli'],
   locality: 'local',
-  platforms: ['web'], // researched 2026-11-01 — github.com/modelscope/FunClip: local Gradio web UI; OS support not stated
+  platforms: ['web', 'win', 'linux'], // local Gradio web UI; docs/installation.md (read 2026-12-26): tested recipe Linux x86-64 (CPU), Windows commands given, "Windows/macOS hardware and driver combinations need separate validation"; macOS only appears in that caveat, so it is not listed
   worksWith: ['FunASR', 'Qwen', 'DeepSeek'],
   engine: 'builtin',
   license: 'MIT',
   price: 'free',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // runs FunASR speech models locally for transcription plus an LLM for clip selection — hardware floor depends on chosen ASR/LLM models, not independently researched, verified 2026-09-18
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // runs FunASR speech models locally for transcription plus an LLM for clip selection — hardware floor depends on chosen ASR/LLM models; docs/installation.md documents a CPU-only install ("This is a CPU setup, not a CUDA recipe"), read 2026-12-26
   stars: 6327, // github.com/modelscope/FunClip, verified via GitHub API 2026-09-18
   addedDate: '2026-09-18',
   status: 'listed',
@@ -36,6 +36,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { speakerLabels: true, captions: true, autoClips: true },
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-08', // GitHub newest activity (release v2.2.1 2026-09-01), read 2026-12-12
-  lastUpstreamUpdateSource: 'https://github.com/modelscope/FunClip',
+  lastUpstreamUpdate: '2026-12-26', // newest commit on main 2026-12-26 (latest release v2.2.2 2026-12-21), read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/modelscope/FunClip/commits/main',
 }

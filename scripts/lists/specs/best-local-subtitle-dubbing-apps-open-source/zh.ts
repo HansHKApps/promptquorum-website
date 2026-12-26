@@ -41,9 +41,9 @@ export const copy: ListCopy = {
       '**MIT，宽松许可证：**完整的加字幕、翻译和配音流程用 {app:smartsub}，修改和转换字幕文件用 {app:subtitle-edit}，用字幕文件做配音用 {app:pandrator}。{app:autosubs} 和 {app:buzz-captions} 同样带有 MIT 许可证文件；AutoSubs 可在 DaVinci Resolve 和 Premiere Pro 里使用，Buzz 可把文字稿导出为字幕文件。',
       '**Apache-2.0，宽松许可证：**{app:videolingo}，其 README 说明运行前需要先配置 LLM 的 API。{app:opencreator} 是一款桌面工作室应用，其网站写明 Apache-2.0，并说明应用免费、官方模型服务需要付费积分。',
       '**GPL-3.0，Copyleft：**翻译并配音整段视频用 {app:pyvideotrans}，带烧录字幕的免费字幕用 {app:captionshaper}。{app:mediachef} 的网站写明 GPL-3.0，用 whisper.cpp 生成文字稿和字幕文件。',
-      '**AGPL-3.0：**在浏览器标签页或桌面应用里用 {app:opensubs}。{app:audiosmith} 同样带有 AGPL-3.0 许可证文件；它是仅限 Mac 的语音工作室，用克隆的声音配音，其 README 说明克隆需要录制的同意声明。',
-      '**MPL-2.0，弱 Copyleft：**{app:tero-subtitler}，一款字幕编辑器，其 README 列出用于转写的 whisper.cpp 或 Faster-Whisper，以及用于翻译和语音的在线服务。',
-      '**这里不算开源：**{app:sablate}（记录写明为专有许可证）、{app:transub}（MIT 核心加专有的 Pro 版）、{app:mimvox}（PolyForm Noncommercial）和 {app:rescript}（源码可见）。它们可免费或免费增值试用，出现在 [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) 和 [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) 榜单中。',
+      '**AGPL-3.0：**在浏览器标签页或桌面应用里用 {app:opensubs}。{app:audiosmith} 同样带有 AGPL-3.0 许可证文件；它是仅限 Mac 的语音工作室，用克隆的声音配音，其 README 说明录制的同意声明会把克隆的声音标记为你自己的。',
+      '**MPL-2.0，弱 Copyleft：**{app:tero-subtitler}，一款字幕编辑器，其 README 列出用于转写的 whisper.cpp 或 Faster-Whisper、用于自动翻译的 Google Translate 和用于语音的 ElevenLabs；其手册还把 OpenAI 以及本地 Ollama 或兼容 OpenAI 的服务器列为翻译引擎。',
+      '**这里不算开源：**{app:sablate}（记录写明为专有许可证）、{app:transub}（MIT 核心加专有的 Pro 版）、{app:mimvox}（PolyForm Noncommercial）、{app:rescript}（源码可见）和 {app:voicestudio}（免费增值：免费的 AGPL-3.0 应用，另有单独的闭源 Pro 版）。{app:sablate}、{app:mimvox} 和 {app:voicestudio} 出现在 [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) 和 [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) 榜单中，{app:transub}（仅限 Windows）出现在 Windows 榜单中；{app:rescript} 不在这两张表里。',
       '**换一台电脑或需要别的功能：**请看[面向所有设备的字幕与配音榜单](/power-local-llm/best-local-subtitle-dubbing-apps)、[离线转写榜单](/power-local-llm/best-offline-speech-to-text-apps)和[开源翻译榜单](/power-local-llm/best-offline-translation-apps-open-source)。',
     ],
   },
@@ -53,14 +53,14 @@ export const copy: ListCopy = {
       role: '字幕、翻译和配音一体的 MIT 许可证应用',
       bestFor: '所有步骤集中在一个 MIT 应用里',
       why: '**SmartSub 是一款为视频生成、翻译、配音并烧录字幕的桌面应用，其代码仓库的许可证文件是 MIT License。**其 [README](https://github.com/buxuku/SmartSub) 列出面向 NVIDIA 显卡（CUDA）以及 AMD 和 Intel 显卡（Vulkan）的 Windows x64 包（由应用下载），还有面向 macOS 的 Homebrew cask（Apple 芯片用 Core ML 和 Metal，Intel 仅用 CPU），列出用于转写的 whisper.cpp、faster-whisper 等本地引擎和 Kokoro 等本地声音，并介绍带声音克隆的文字转语音配音。[许可证文件](https://github.com/buxuku/SmartSub/blob/main/LICENSE)覆盖应用的代码。',
-      skip: '如果你希望每一步都留在你的电脑上、又不想检查设置，请跳过它：README 还把云端转写服务以及付费的翻译和语音服务列为可选项，并说明音频会发送到你配置的端点。',
+      skip: '如果你希望每一步都留在你的电脑上、又不想检查设置，请跳过它：README 还把云端转写服务以及付费的翻译和语音服务列为可选项，并说明音频会发送到你配置的端点。 它的 README 只为中文和英文列出本地语音（Kokoro、VITS、ZipVoice），所以配成其他语言需要在线语音服务。',
     },
     {
       slug: 'subtitle-edit',
       role: '用于修改和转换字幕文件的 MIT 许可证编辑器',
       bestFor: '修改和转换字幕文件',
       why: '**Subtitle Edit 是一款免费的字幕编辑器，用于修改、调整时间轴和转换字幕文件，其代码仓库的许可证文件是 MIT License。**其 [README](https://github.com/SubtitleEdit/subtitleedit) 列出 Windows 10 22H2 或更新版本（需完整更新），以及一款 Mac 应用：Apple 芯片需要 macOS 13 或更新版本，Intel 需要 macOS 12 或更新版本，并说明其独立 DMG 自 5.2.0 版起已由 Apple 签名并公证。[语音转文字文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)列出了在你电脑上运行的 Whisper 引擎，包括 Whisper CPP 和 Purfview 的 Faster Whisper XXL，模型在首次使用时下载，同时也列出在线服务。[许可证文件](https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE)是 MIT 文本。',
-      skip: '如果你想要配音视频或一键完成的流程，请跳过它：它围绕字幕文件构建，文档在本地引擎之外还列出在线服务，所以请确认你选择了哪个引擎。',
+      skip: '如果你想要配音视频或一键完成的流程，请跳过它：它围绕字幕文件构建，其[文字转语音文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)把配音描述为在做好的字幕之上单独进行的“Text to speech”步骤，语音转文字文档在本地引擎之外也列出在线服务，所以请确认你选择了哪个引擎。',
     },
     {
       slug: 'pandrator',
@@ -81,7 +81,7 @@ export const copy: ListCopy = {
       role: '翻译并配音整段视频的 GPL-3.0 流程',
       bestFor: '翻译并配音整段视频',
       why: '**pyVideoTrans 在一条流程里把视频翻译成另一种语言：语音识别、字幕翻译、语音合成和视频合成，其代码仓库的许可证文件是 GNU General Public License 第 3 版。**其 [README](https://github.com/jianchang512/pyvideotrans) 提供免配置 Python 的 Windows 10 和 11 预打包 .exe，并介绍了 Mac 上的源码安装。它介绍了说话人标签、多角色配音、声音克隆以及每个阶段可暂停做人工校对，并列出 Faster-Whisper、Ollama 和 GPT-SoVITS 等本地引擎。[许可证文件](https://github.com/jianchang512/pyvideotrans/blob/main/LICENSE)是 GPL-3.0 文本。',
-      skip: '如果你希望每一步都留在你的电脑上、又不想检查设置，或者你用的是 AMD 或 Intel 显卡并想要加速，请跳过它：README 在本地引擎之外还列出在线引擎，并且只为 NVIDIA 显卡介绍了 CUDA 12.8 和 cuDNN 9.11。许可证只覆盖项目代码，不覆盖它连接的模型和在线服务。',
+      skip: '如果你希望每一步都留在你的电脑上、又不想检查设置，或者你用的是 Intel 显卡并想要加速，请跳过它：README 在本地引擎之外还列出在线引擎，为 NVIDIA 显卡介绍了 CUDA 12.8 和 cuDNN 9.11，并链接了一份面向 AMD 显卡的 [Whisper.NET（Vulkan）手动指南](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md)，其作者说明只在一台 Windows 11 设备上测试过；它没有提到 Intel 显卡。许可证只覆盖项目代码，不覆盖它连接的模型和在线服务。',
     },
     {
       slug: 'captionshaper',
@@ -95,14 +95,14 @@ export const copy: ListCopy = {
       role: '在浏览器标签页或桌面应用里做字幕的 AGPL-3.0 应用',
       bestFor: '无需安装、烧录免费',
       why: '**OpenSubs 在浏览器标签页或桌面应用里生成字幕，其网站写明 AGPL-3.0-or-later 许可证。**[开发者网站](https://opensubs.app)说明 Whisper 在 Chrome、Edge、Safari 或 Firefox 的标签页里运行，并列出 Windows（Microsoft Store 和 GitHub，GitHub 版未签名）和 macOS 的桌面版、内置 ffmpeg 的安装包、SRT、VTT、ASS 和 TXT 导出，以及烧录了字幕的 MP4（烧录需要免费登录）。仓库中的[许可证文件](https://github.com/open-subs/opensubs/blob/main/LICENSE)是 GNU Affero General Public License 第 3 版。',
-      skip: '如果你想要配音音轨，或想在每个浏览器里免费翻译，请跳过它：网站说明 Chrome 内置翻译需要桌面版 Chrome 138 或更新版本，云端选项则需付费。',
+      skip: '如果你想要配音音轨、在每个浏览器里免费翻译，或想要每个部分的源码，请跳过它：网站说明 Chrome 内置翻译需要桌面版 Chrome 138 或更新版本，云端选项则需付费，而 [README](https://github.com/open-subs/opensubs) 说明其内置的账户和积分包以编译形式提供、源码未公开，采用它们自己的 MIT OR Apache-2.0 许可证，仓库里其余部分都是 AGPL-3.0-or-later。',
     },
     {
       slug: 'tero-subtitler',
       role: '可选用 Whisper 引擎的 MPL-2.0 字幕编辑器',
       bestFor: '用可选的 Whisper 引擎编辑',
       why: '**Tero Subtitler 是一款适用于 Windows、macOS 和 Linux 的免费字幕编辑器，其代码仓库的许可证文件是 Mozilla Public License 2.0。**其 [README](https://github.com/URUWorks/TeroSubtitler) 列出 Windows 安装包或便携版以及 macOS 和 Linux 版本，支持 45 种以上字幕格式，用 whisper.cpp 或 Faster-Whisper 把音频自动转写成字幕，用 Google Translate 自动翻译，并用 ElevenLabs 做文字转语音和视频配音。[许可证文件](https://github.com/URUWorks/TeroSubtitler/blob/master/LICENSE)是 MPL-2.0 文本。',
-      skip: '如果你希望每一步都留在你的电脑上，请跳过它：Google Translate 和 ElevenLabs 是在线服务，所以请确认每一步选择了哪个引擎。',
+      skip: '如果你希望每一步都留在你的电脑上，请跳过它：Google Translate 和 ElevenLabs 是在线服务，其手册说明配音需要你自己的 ElevenLabs API 密钥并占用你的 ElevenLabs 额度，Whisper 引擎是可选的辅助程序，由安装向导提示下载，所以请确认每一步选择了哪个引擎。列出的最新编号版本是 2026 年 9 月的 1.0.2.3，标记为预发布版，更新的构建只以 nightly 形式提供。',
     },
   ],
   table: {
@@ -122,7 +122,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: '目录中全部 {N} 款开源字幕与配音应用',
-    text: '此表列出所有已有 PromptQuorum 评测、归类为字幕与配音、记录为免费且记录的许可证为标准开源许可证的应用，另外加上 OpenCreator（Apache-2.0，官方模型服务需要付费积分）和归在语音转文字下、但能导出字幕文件的 Buzz（MIT）。主要用途不同的应用不在表内，例如实时字幕和短视频剪辑生成器。平台和许可证来自记录而不是 PromptQuorum 的测试，表格直接从目录生成，新增应用无需手动修改。',
+    text: '此表列出所有已有 PromptQuorum 评测、归类为字幕与配音、记录为免费且记录的许可证为标准开源许可证的应用，另外加上 OpenCreator（Apache-2.0；它的翻译和配音步骤使用你连接的在线模型服务或它自己的付费积分，据其 README，项目和媒体输出默认保留在本地）和归在语音转文字下、但能导出字幕文件的 Buzz（MIT）。表中的 Docker 服务器 Lingarr，其 README 将它描述为自动翻译字幕文件的应用，没有提到从音频生成字幕或给视频配音。主要用途不同的应用不在表内，例如实时字幕和短视频剪辑生成器。平台和许可证来自记录而不是 PromptQuorum 的测试，表格直接从目录生成，新增应用无需手动修改。',
   },
   method: {
     title: '我们如何挑选',
@@ -140,7 +140,7 @@ export const copy: ListCopy = {
       '**以为本地应用每一步都在本地。**[VideoLingo 的 README](https://github.com/Huanshere/VideoLingo) 说明需要配置 LLM 的 API 地址、密钥和模型，pyVideoTrans 在本地引擎之外还列出在线引擎，SmartSub 把云端服务商列为可选项。请查看“运行方式”一列和每一步的引擎设置。',
       '**混淆烧录字幕和独立字幕。**烧录进画面的字幕无法关闭，也无法事后修改，而独立的 SRT 或 VTT 文件可以在 {app:subtitle-edit} 中编辑；{app:opensubs} 和 {app:captionshaper} 都介绍了这两种方式。',
       '**不加检查就发布机器生成的结果。**语音识别和翻译都会出错，发布前请对照音频检查字幕，例如在 {app:subtitle-edit} 中。',
-      '**用你无权使用的声音配音。**{app:pyvideotrans}、{app:smartsub}、{app:pandrator} 和 {app:audiosmith} 都介绍了声音克隆，AudioSmith 的 README 说明克隆需要录制的同意声明。版权和当地法律也决定你可以发布什么；本页只是一般性信息，不构成法律建议。',
+      '**用你无权使用的声音配音。**{app:pyvideotrans}、{app:smartsub}、{app:pandrator} 和 {app:audiosmith} 都介绍了声音克隆，AudioSmith 的 README 说明录制的同意声明会把克隆的声音标记为你自己的。版权和当地法律也决定你可以发布什么；本页只是一般性信息，不构成法律建议。',
     ],
   },
   faq: {
@@ -148,7 +148,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '哪些字幕与配音应用是开源的？', a: '据各自的代码仓库，SmartSub、Subtitle Edit 和 Pandrator 采用 MIT License，VideoLingo 采用 Apache-2.0，pyVideoTrans 和 Captionshaper 采用 GPL-3.0，OpenSubs 采用 AGPL-3.0（其网站写明“or later”），Tero Subtitler 采用 MPL-2.0。上面的推荐写明了各自的理由。' },
       { q: '这些应用的 MIT、GPL 和 AGPL 有什么区别？', a: '一般而言，MIT 和 Apache-2.0 是宽松许可证，对再利用的限制很少。GPL-3.0 和 AGPL-3.0 是 Copyleft 许可证，在你分享修改版时附加条件，AGPL 还涵盖通过网络提供的修改版。MPL-2.0 按文件适用其条件。基于某个应用开发之前，请先读许可证文本；以上只是一般性信息，不构成法律建议。' },
-      { q: '开源应用能把视频配音成另一种语言吗？', a: '有几款说明了这一点。pyVideoTrans 的 README 列出语音识别、字幕翻译、语音合成和视频合成，以及多角色配音和声音克隆；SmartSub 的 README 列出带声音克隆的文字转语音配音；Pandrator 的 README 说明它会导出可选音轨和字幕轨的配音视频；VideoLingo 的 README 列出使用多种文字转语音选项的配音。配音的声音听起来如何，PromptQuorum 没有测试过。' },
+      { q: '开源应用能把视频配音成另一种语言吗？', a: '有几款说明了这一点。pyVideoTrans 的 README 列出语音识别、字幕翻译、语音合成和视频合成，以及多角色配音和声音克隆；SmartSub 的 README 列出带声音克隆的文字转语音配音（本地语音只有中文和英文）；Pandrator 的 README 说明它会导出可选音轨和字幕轨的配音视频；VideoLingo 的 README 列出使用多种文字转语音选项的配音。配音的声音听起来如何，PromptQuorum 没有测试过。' },
       { q: '开源是否意味着整个应用都能离线运行？', a: '不是。许可证规定的是代码如何使用，而不是某一步在哪里运行。VideoLingo 的 README 说明需要配置 LLM 的 API，pyVideoTrans 和 SmartSub 在本地引擎之外还列出在线引擎，Tero Subtitler 的 README 写明了 Google Translate 和 ElevenLabs。“运行方式”一列显示每款应用是本地还是混合。' },
       { q: '这八款推荐应用都是免费的吗？', a: '八款在目录中都记录为免费。免费指记录里的价格，不是每个模型的条款：Pandrator 的 README 说明部分模型仅限非商业用途，你接入的在线引擎也可能有自己的价格。' },
       { q: '为什么系统在打开其中一些应用时会警告？', a: '部分版本未签名。[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 说明该应用尚未签名，[Pandrator 的 README](https://github.com/lukaszliniewicz/Pandrator) 说明其 Windows 启动器未签名，[OpenSubs 的网站](https://opensubs.app)说明其 GitHub 版本未签名，而 Subtitle Edit 的 README 说明其 Mac 应用自 5.2.0 版起已由 Apple 签名并公证。只从开发者自己的页面下载，并在确认前读懂提示。' },

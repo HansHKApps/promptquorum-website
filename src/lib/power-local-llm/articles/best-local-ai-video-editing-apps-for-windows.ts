@@ -165,7 +165,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "Upscaling, subtitles and background removal"
+      "bestFor": "Upscaling, subtitles and image background removal"
     },
     {
       "slug": "vapourkit",
@@ -199,7 +199,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "Hochskalieren, Untertitel, Hintergrund entfernen"
+      "bestFor": "Hochskalieren, Untertitel, Bild-Hintergrund entfernen"
     },
     {
       "slug": "vapourkit",
@@ -233,7 +233,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "Agrandissement, sous-titres, retrait du fond"
+      "bestFor": "Agrandissement, sous-titres, retrait du fond d’image"
     },
     {
       "slug": "vapourkit",
@@ -267,7 +267,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "アップスケール、字幕、背景除去"
+      "bestFor": "アップスケール、字幕、画像の背景除去"
     },
     {
       "slug": "vapourkit",
@@ -301,7 +301,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "放大画质、字幕和抠除背景"
+      "bestFor": "放大画质、字幕和图片抠除背景"
     },
     {
       "slug": "vapourkit",
@@ -335,7 +335,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "Escalado, subtítulos y eliminación de fondo"
+      "bestFor": "Escalado, subtítulos y eliminación de fondo en imágenes"
     },
     {
       "slug": "vapourkit",
@@ -369,7 +369,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "Ampliação, legendas e remoção de fundo"
+      "bestFor": "Ampliação, legendas e remoção de fundo de imagens"
     },
     {
       "slug": "vapourkit",
@@ -403,7 +403,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "رفع الدقة والترجمة وإزالة الخلفية"
+      "bestFor": "رفع الدقة والترجمة وإزالة خلفية الصور"
     },
     {
       "slug": "vapourkit",
@@ -437,7 +437,7 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     },
     {
       "slug": "frameshift",
-      "bestFor": "업스케일, 자막, 배경 제거"
+      "bestFor": "업스케일, 자막, 이미지 배경 제거"
     },
     {
       "slug": "vapourkit",
@@ -540,12 +540,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pick by Job First, Then by GPU and Windows Version`,
         content: `**Choose the job first, then check that the app’s Windows build matches your GPU and Windows version.** This page covers Windows only; the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps) has the wider spread, and each line below names the app to try first.`,
         items: [
-          `**A free editor for everyday cutting with subtitles from speech:** ${reviewLink('shotcut', 'en')}, or ${reviewLink('kdenlive', 'en')}, whose documentation names CUDA for GPU speech recognition on NVIDIA cards. ${reviewLink('concat', 'en')} is a free beta editor with captions made on your own PC.`,
+          `**A free editor for everyday cutting with subtitles from speech:** ${reviewLink('shotcut', 'en')}, or ${reviewLink('kdenlive', 'en')}, whose documentation says GPU speech recognition needs a GPU supporting CUDA. ${reviewLink('concat', 'en')} is a free beta editor with captions made on your own PC.`,
           `**A paid suite for colour, audio and AI tools:** ${reviewLink('davinci-resolve-studio', 'en')}.`,
           `**Long recordings cut into captioned clips:** ${reviewLink('autoclip', 'en')}.`,
-          `**Upscaling and restoring video on your own GPU:** ${reviewLink('frameshift', 'en')} or ${reviewLink('vapourkit', 'en')}, and ${reviewLink('the-anime-scripter', 'en')} for anime footage.`,
-          `**A paid enhancer with a stated GPU minimum:** ${reviewLink('topaz-video', 'en')}, or ${reviewLink('videoproc-converter-ai', 'en')}, whose maker lists Intel QSV, NVIDIA CUDA and NVENC, AMD and Vulkan acceleration.`,
-          `**An editor that Claude Code or Codex CLI operates for you:** ${reviewLink('baocut', 'en')}, whose README lists unsigned CPU, CUDA and Vulkan packages for Windows and says GPU inference has not been tested on hardware.`,
+          `**Upscaling and restoring video on your own GPU:** ${reviewLink('frameshift', 'en')} or ${reviewLink('vapourkit', 'en')}, and ${reviewLink('the-anime-scripter', 'en')} for anime footage, whose desktop app is free on DirectML, NCNN and CPU and asks for a sponsorship to unlock its other GPU backends, while its open-source command-line tool has all of them.`,
+          `**A paid enhancer with a stated GPU requirement:** ${reviewLink('topaz-video', 'en')} lists a dedicated GPU with 6 GB of VRAM, or ${reviewLink('videoproc-converter-ai', 'en')}, whose maker lists Intel QSV, NVIDIA CUDA and NVENC, AMD and Vulkan acceleration and a minimum of an integrated or dedicated GPU with OpenGL 3.3 support.`,
+          `**An editor that Claude Code or Codex CLI operates for you:** ${reviewLink('baocut', 'en')}, which needs a signed-in agent engine such as one of them and your own ffmpeg, and whose README lists unsigned CPU, CUDA and Vulkan packages for Windows and says GPU inference has not been tested on hardware.`,
           `**Another operating system or condition:** the [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) and [open-source](/power-local-llm/best-local-ai-video-editing-apps-open-source) video editing lists.`,
         ],
       },
@@ -553,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: Free Editor With Installer, Portable and Arm Builds`,
         content: [
-          `**Shotcut is a free, open-source video editor whose [download page](https://www.shotcut.org/download/) lists an installer, a portable zip and a Microsoft Store version for Windows 10 or 11 on Intel or AMD, plus an installer and a zip for Arm.** Its [release notes](https://www.shotcut.org/download/releasenotes/) describe a Subtitles > Speech to Text feature built on whisper.cpp, a Vulkan GPU option for Windows and Linux, and a model downloader because no speech model comes with the installation.`,
+          `**Shotcut is a free, open-source video editor whose [download page](https://www.shotcut.org/download/) lists a free installer and a free portable zip, plus a Microsoft Store copy that the lead developer says in a [forum thread](https://forum.shotcut.org/t/microsoft-paid-version/24819) is a paid option with a one-week trial, for Windows 10 or 11 on Intel or AMD, and an installer and a zip for Arm.** Its [release notes](https://www.shotcut.org/download/releasenotes/) describe a Subtitles > Speech to Text feature built on whisper.cpp, a Vulkan GPU option for Windows and Linux, and a model downloader because no speech model comes with the installation.`,
           `${factsLine('shotcut', 'en', LABELS.en)}`,
           `Skip it if you run a Windows 10 older than build 1809, which the download page gives as the minimum, or if you need captions on the first launch without a download: the release notes say you fetch a speech model first.`,
         ],
@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: Free Timeline Editor With Installable and Standalone Builds`,
         content: [
-          `**Kdenlive is a free, open-source timeline editor, and its [download page](https://kdenlive.org/download/) lists an installable and a standalone Windows version for Windows 10 or newer.** [The maker’s site](https://kdenlive.org) lists automatic transcription for subtitles, and the [speech recognition documentation](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) names the VOSK and Whisper engines and says GPU recognition needs a CUDA-capable NVIDIA GPU.`,
+          `**Kdenlive is a free, open-source timeline editor, and its [download page](https://kdenlive.org/download/) lists an installable and a standalone Windows version for Windows 10 or newer.** [The maker’s site](https://kdenlive.org) lists automatic transcription for subtitles, and the [speech recognition documentation](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) names the VOSK and Whisper engines and says GPU recognition needs a GPU supporting CUDA.`,
           `${factsLine('kdenlive', 'en', LABELS.en)}`,
           `Skip it if you want captions without setup: the documentation asks you to install Python, and Kdenlive offers about 2 GB of dependencies the first time you switch to Whisper, which the documentation describes as slower on the CPU.`,
         ],
@@ -573,16 +573,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio is the paid edition of Blackmagic Design’s editing, colour and audio suite, and [the maker’s Studio page](https://www.blackmagicdesign.com/products/davinciresolve/studio) says it is fully optimized for OpenCL and CUDA on Windows and Linux.** [The maker’s AI page](https://www.blackmagicdesign.com/products/davinciresolve/ai) lists Neural Engine tools such as smart reframing, Super Scale and magic mask, calls the engine cross-platform, and adds voice isolation in the Fairlight audio tools.`,
           `${factsLine('davinci-resolve-studio', 'en', LABELS.en)}`,
-          `Skip it if you want a free app: Studio is paid, and the AI page ties the Neural Engine to Studio. The page links its own tech specs for Windows requirements, so check them before you buy, and read the maker’s notes on where each tool runs, because the Runs column shows Hybrid.`,
+          `Skip it if you want a free app: Studio is paid, and the AI page ties the Neural Engine to Studio. The [maker’s readme](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) lists Windows 10 Creators Update, 16 GB of memory (32 GB with Fusion), a GPU with at least 4 GB of VRAM and at least 16 GB of VRAM for advanced AI tools, so check them before you buy, and read the maker’s notes on where each tool runs, because the Runs column shows Hybrid.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Long Videos Into Captioned Clips on Windows`,
         content: [
-          `**AutoClip is a free, MIT-licensed app that turns a long video into short captioned clips.** Its [README](https://github.com/zhouxiaoka/autoclip) lists a desktop app for Windows 10 or 11 x64 with Python and FFmpeg bundled, and says you can run it offline with Ollama or LM Studio plus Whisper or SenseVoice while cutting and rendering run on your computer.`,
+          `**AutoClip is a free, MIT-licensed app that turns a long video into short captioned clips.** Its [README](https://github.com/zhouxiaoka/autoclip) lists a desktop app for Windows 10 or 11 x64 with Python and FFmpeg bundled, and says you can run it offline with Ollama or LM Studio plus Whisper or SenseVoice while cutting and rendering run on your computer. The [v1.8.3 release notes](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3) say videos without subtitles download a local transcription component of about 220 MB on first use.`,
           `${factsLine('autoclip', 'en', LABELS.en)}`,
-          `Skip it if you want a signed installer: the README says the Windows x64 build is unsigned. It also says cloud analysis sends transcript text and cloud speech recognition uploads audio, so keep local models selected for private footage.`,
+          `Skip it if you want a signed installer: the README says the Windows x64 build is unsigned. It also says cloud analysis sends transcript text and cloud speech recognition uploads audio, and its [privacy page](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), which the maker marks as a draft, adds that cloud vision models receive sampled frames and that anonymous usage analytics are enabled and crash reports are on by default, both switchable off in Settings, so keep local models selected for private footage.`,
         ],
       },
       pick_concat: {
@@ -591,14 +591,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat is a free video editor whose code is under the AGPL-3.0-or-later.** Its [README](https://github.com/jub0t/Concat) lists Windows x86_64 builds as a setup file and an .msi, says the caption models download once from Settings and then work offline, and lists a free local voice, voice cloning and a built-in MCP server.`,
           `${factsLine('concat', 'en', LABELS.en)}`,
-          `Skip it if you want a finished product or an Arm build: the README calls Concat a beta and says Arm builds are paused. The Windows builds are unsigned, so use only the official sources it names, [concatapp.com](https://concatapp.com) and GitHub Releases, and note that the README applies a commercial licence above an earnings threshold.`,
+          `Skip it if you want a finished product or an Arm build: the README calls Concat a beta and says Arm builds are paused. The Windows builds are unsigned, so use only the official sources it names, [concatapp.com](https://concatapp.com) and GitHub Releases, and note that the README’s earnings limit applies only to closed-source products built on Concat’s code, while its [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) says using the app is free under the AGPL.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: Free Toolkit With Local Upscaling and Subtitles`,
         content: [
-          `**FrameShift is a free Windows app under GPL v3 that adds FFmpeg tools, local AI upscaling, Whisper subtitles and background removal.** Its [README](https://github.com/Gaurox/FrameShift) lists Windows 10 and 11 x64 as a self-contained download, says upscaling runs on the GPU through DirectML with a CPU fallback, and says models are downloaded on demand.`,
+          `**FrameShift is a free Windows app under GPL v3 that adds FFmpeg tools, local AI upscaling, Whisper subtitles and image background removal.** Its [README](https://github.com/Gaurox/FrameShift) lists Windows 10 and 11 x64 as a self-contained download, says upscaling runs on the GPU through DirectML with a CPU fallback, and says models are downloaded on demand.`,
           `${factsLine('frameshift', 'en', LABELS.en)}`,
           `Skip it if you need the optional BRIA background-removal models for commercial work: the README says their public weights are CC BY-NC 4.0, for non-commercial use only, and that BRIA 3.0 needs NVIDIA CUDA and recommends 32 GB or more of VRAM.`,
         ],
@@ -607,16 +607,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: Free GPU Upscaler With TensorRT and DirectML`,
         content: [
-          `**Vapourkit is a free, GPL-3.0 application for upscaling and enhancing video with VapourSynth and AI models on Windows 10 or 11 x64 or on Linux.** Its [README](https://github.com/Kim2091/vapourkit) lists TensorRT for NVIDIA 16-series or newer, DirectML for AMD, Intel or NVIDIA GPUs with DirectX 12 support, and MIGraphX for some AMD cards, and it recommends 8 GB or more of RAM and 6 GB or more of VRAM.`,
+          `**Vapourkit is a free, GPL-3.0 application for upscaling and enhancing video with VapourSynth and AI models on Windows 10 or 11 x64, with Linux available as nightly test builds.** Its [README](https://github.com/Kim2091/vapourkit) lists TensorRT for NVIDIA 16-series or newer, DirectML for AMD, Intel or NVIDIA GPUs with DirectX 12 support, and MIGraphX for some AMD cards, and it recommends 8 GB or more of RAM and 6 GB or more of VRAM.`,
           `${factsLine('vapourkit', 'en', LABELS.en)}`,
-          `Skip it if disk space is tight or you want a one-click install: the README asks for 15 GB free on NVIDIA and 10 GB on other GPUs, and the first launch downloads dependencies through a Start Setup step. The README refers to its documentation for model licences, so read them before commercial use.`,
+          `Skip it if disk space is tight or you want a one-click install: the README asks for 15 GB free on NVIDIA and 10 GB on other GPUs, and the first launch downloads dependencies through a Start Setup step. The Vapourkit [documentation](https://www.vapourkit.app/models/licensing/) says most included models are CC BY-NC-SA 4.0, a non-commercial licence, so check each model before commercial use.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: Paid Upscaling With a Stated GPU Minimum`,
         content: [
-          `**Topaz Video is a paid enhancer for Windows and Mac.** [The maker’s page](https://www.topazlabs.com/topaz-video) lists upscaling, denoising, frame interpolation and stabilization, describes local rendering in which files stay on your computer and an optional cloud mode that uses credits, and shows subscription plans billed monthly or annually. The [system requirements](https://docs.topazlabs.com/topaz-video/system-requirements) list Windows 10, 16 GB of RAM and a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM as the minimum.`,
+          `**Topaz Video is a paid enhancer for Windows and Mac.** [The maker’s page](https://www.topazlabs.com/topaz-video) lists upscaling, denoising, frame interpolation and stabilization, describes local rendering in which files stay on your computer and a cloud rendering option that uses credits, and shows subscription plans billed monthly or annually; the maker’s [1.8.0 release post](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) marks some models as cloud-only. The [system requirements](https://docs.topazlabs.com/topaz-video/system-requirements) list Windows 10, 16 GB of RAM and a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM as the minimum, and say the app needs internet access for activation, model downloads, updates and cloud rendering.`,
           `${factsLine('topaz-video', 'en', LABELS.en)}`,
           `Skip it if you want a free tool, do not want a subscription or have only integrated graphics: the requirements page says very few processes run at a usable speed without a dedicated graphics card.`,
         ],
@@ -633,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Choose by Job, GPU, Windows Version and Where the AI Runs`,
         items: [
           `**Name the job first.** Editing on a timeline, making short clips and enhancing footage are different jobs, and most picks cover one or two of them.`,
-          `**Check your GPU and Windows version.** The makers state their own limits: Shotcut’s download page gives Windows 10 build 1809 as the minimum, Kdenlive’s GPU speech recognition needs a CUDA-capable NVIDIA GPU, Vapourkit’s DirectML needs DirectX 12 support, and Topaz Video lists a dedicated GPU with 6 GB of VRAM.`,
+          `**Check your GPU and Windows version.** The makers state their own limits: Shotcut’s download page gives Windows 10 build 1809 as the minimum, Kdenlive’s GPU speech recognition needs a GPU supporting CUDA, Vapourkit’s DirectML needs DirectX 12 support, and Topaz Video lists a dedicated GPU with 6 GB of VRAM.`,
           `**Check where each AI step runs.** The Runs column shows Local or Hybrid. A cloud mode or a cloud provider is usually an optional setting, so read the setup page before you paste an API key or buy credits.`,
           `**Plan for the first downloads.** Shotcut’s release notes say the speech model is not bundled, Kdenlive offers about 2 GB of Whisper dependencies, and Vapourkit’s first launch downloads dependencies, so fetch them while you are online.`,
           `**Look at the signing status.** AutoClip’s and Concat’s READMEs say their Windows builds are unsigned, so download them only from the maker’s page or GitHub Releases and read the SmartScreen prompt before you continue.`,
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Common Mistakes`,
         items: [
           `**Installing before you check the GPU line.** [Topaz Video’s requirements](https://docs.topazlabs.com/topaz-video/system-requirements) list a dedicated GPU with 6 GB of VRAM as the minimum, and the [Vapourkit README](https://github.com/Kim2091/vapourkit) lists NVIDIA 16-series or newer with driver 580 or newer for TensorRT, so compare both with your card first.`,
-          `**Treating “local” as a promise about every setting.** Check the Runs column and the AI settings: AutoClip’s [README](https://github.com/zhouxiaoka/autoclip) says cloud analysis sends transcript text and cloud speech recognition uploads audio, and [Topaz Video’s page](https://www.topazlabs.com/topaz-video) describes an optional cloud mode that uses credits.`,
+          `**Treating “local” as a promise about every setting.** Check the Runs column and the AI settings: AutoClip’s [README](https://github.com/zhouxiaoka/autoclip) says cloud analysis sends transcript text and cloud speech recognition uploads audio, its privacy page adds that anonymous usage analytics are enabled by default, and [Topaz Video’s page](https://www.topazlabs.com/topaz-video) describes a cloud rendering option that uses credits while its 1.8.0 release post marks some models as cloud-only.`,
           `**Going offline before the speech model is downloaded.** [Shotcut’s release notes](https://www.shotcut.org/download/releasenotes/) say no model is included in the installation, so download it while you are online and then test one clip with the network off.`,
           `**Running an unsigned installer from an unknown source.** AutoClip’s and Concat’s READMEs say their Windows builds are unsigned, so download them only from the maker’s own page or GitHub Releases and read the SmartScreen prompt before you continue.`,
           `**Editing without a backup.** Keep the original footage and a copy of the project before any batch job, and check where an app saves its output before you delete a source file.`,
@@ -674,12 +674,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local AI video editing app for Windows?`, a: `It depends on your GPU and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite, AutoClip makes captioned clips, FrameShift and Vapourkit upscale on your own GPU, and Topaz Video is the paid enhancer. The picks above give the reason for each.` },
-          { q: `Do I need an NVIDIA GPU for these video editing apps?`, a: `Not for all of them. According to the makers, Kdenlive’s GPU speech recognition needs a CUDA-capable NVIDIA GPU, Vapourkit lists TensorRT for NVIDIA 16-series or newer and DirectML for AMD, Intel or NVIDIA GPUs with DirectX 12 support, FrameShift upscales through DirectML with a CPU fallback, Shotcut’s release notes describe a Vulkan GPU option for speech to text, and Topaz Video lists a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM.` },
-          { q: `Which of these Windows video editing apps are free?`, a: `Shotcut, Kdenlive, AutoClip, Concat, FrameShift and Vapourkit are listed as free. Concat’s README applies a commercial licence above an earnings threshold, the FrameShift README gives its optional BRIA weights non-commercial terms, and the Vapourkit README refers to its documentation for model licences. DaVinci Resolve Studio and Topaz Video are paid, and Topaz Video is sold by subscription.` },
+          { q: `Do I need an NVIDIA GPU for these video editing apps?`, a: `Not for all of them. According to the makers, Kdenlive’s GPU speech recognition needs a GPU supporting CUDA, Vapourkit lists TensorRT for NVIDIA 16-series or newer and DirectML for AMD, Intel or NVIDIA GPUs with DirectX 12 support, FrameShift upscales through DirectML with a CPU fallback, Shotcut’s release notes describe a Vulkan GPU option for speech to text, and Topaz Video lists a dedicated NVIDIA, AMD or Intel GPU with 6 GB of VRAM.` },
+          { q: `Which of these Windows video editing apps are free?`, a: `Shotcut’s website download, Kdenlive, AutoClip, Concat, FrameShift and Vapourkit are listed as free, while Shotcut’s Microsoft Store copy is a paid option, according to its lead developer. Concat’s README sets an earnings limit only for closed-source products built on its code, not for using the app, the FrameShift README gives its optional BRIA weights non-commercial terms, and the Vapourkit documentation says most included models are CC BY-NC-SA 4.0, a non-commercial licence. DaVinci Resolve Studio and Topaz Video are paid, and Topaz Video is sold by subscription.` },
           { q: `Which of these apps run on Windows on Arm?`, a: `Shotcut’s download page lists an Arm installer and a zip. Concat’s README says Arm builds are paused, and the AutoClip, FrameShift and Vapourkit READMEs list x64 only. For Kdenlive, DaVinci Resolve Studio and Topaz Video, open the maker’s page and check.` },
           { q: `Does local AI video editing on Windows need the internet?`, a: `Usually once: the apps download speech models, and some download extra files, on first use, and after that the local steps can run without a connection. The Runs column shows Local or Hybrid, and a Hybrid app can also use online services. To check your own setup, switch Wi-Fi off after the download and run one job.` },
           { q: `Are Premiere Pro, Clipchamp or CapCut on this list?`, a: `No. This list covers apps that have a PromptQuorum review in the directory, and Adobe’s and Microsoft’s editors and CapCut do not have one, so PromptQuorum has no facts on them and makes no comparison.` },
-          { q: `How can I tell whether an editor’s AI runs on my PC or in the cloud?`, a: `Read the maker’s page and the Runs column, then test it. A credit meter or an account sign-in for an AI step is a hint to check, as [Topaz Video’s page](https://www.topazlabs.com/topaz-video) describes credits for its cloud mode, and a step that stops with Wi-Fi off needs a connection.` },
+          { q: `How can I tell whether an editor’s AI runs on my PC or in the cloud?`, a: `Read the maker’s page and the Runs column, then test it. A credit meter or an account sign-in for an AI step is a hint to check, as [Topaz Video’s page](https://www.topazlabs.com/topaz-video) describes credits for its cloud rendering, and a step that stops with Wi-Fi off needs a connection.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
         ],
       },
@@ -819,12 +819,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erst nach Aufgabe wählen, dann nach GPU und Windows-Version`,
         content: `**Wählen Sie zuerst die Aufgabe und prüfen Sie dann, ob der Windows-Build der App zu Ihrer GPU und Ihrer Windows-Version passt.** Diese Seite gilt nur für Windows; die [Videoschnitt-Liste für alle Geräte](/de/power-local-llm/best-local-ai-video-editing-apps) zeigt das ganze Spektrum, und jede Zeile unten nennt die App, die Sie zuerst ausprobieren sollten.`,
         items: [
-          `**Ein kostenloser Editor für den Alltag mit Untertiteln per Spracherkennung:** ${reviewLink('shotcut', 'de')}, oder ${reviewLink('kdenlive', 'de')}, dessen Dokumentation CUDA für die GPU-Spracherkennung auf NVIDIA-Karten nennt. ${reviewLink('concat', 'de')} ist ein kostenloser Beta-Editor mit Untertiteln, die auf Ihrem eigenen PC entstehen.`,
+          `**Ein kostenloser Editor für den Alltag mit Untertiteln per Spracherkennung:** ${reviewLink('shotcut', 'de')}, oder ${reviewLink('kdenlive', 'de')}, dessen Dokumentation sagt, die GPU-Spracherkennung brauche eine GPU mit CUDA-Unterstützung. ${reviewLink('concat', 'de')} ist ein kostenloser Beta-Editor mit Untertiteln, die auf Ihrem eigenen PC entstehen.`,
           `**Eine kostenpflichtige Suite für Farbe, Audio und KI-Werkzeuge:** ${reviewLink('davinci-resolve-studio', 'de')}.`,
           `**Lange Aufnahmen in Clips mit Untertiteln:** ${reviewLink('autoclip', 'de')}.`,
-          `**Video auf der eigenen GPU hochskalieren und restaurieren:** ${reviewLink('frameshift', 'de')} oder ${reviewLink('vapourkit', 'de')}, und ${reviewLink('the-anime-scripter', 'de')} für Anime-Material.`,
-          `**Ein kostenpflichtiger Verbesserer mit genanntem GPU-Minimum:** ${reviewLink('topaz-video', 'de')}, oder ${reviewLink('videoproc-converter-ai', 'de')}, dessen Hersteller Beschleunigung per Intel QSV, NVIDIA CUDA und NVENC, AMD und Vulkan nennt.`,
-          `**Ein Editor, den Claude Code oder Codex CLI für Sie bedient:** ${reviewLink('baocut', 'de')}, dessen README unsignierte CPU-, CUDA- und Vulkan-Pakete für Windows aufführt und sagt, die GPU-Inferenz sei nicht auf Hardware getestet.`,
+          `**Video auf der eigenen GPU hochskalieren und restaurieren:** ${reviewLink('frameshift', 'de')} oder ${reviewLink('vapourkit', 'de')}, und ${reviewLink('the-anime-scripter', 'de')} für Anime-Material, dessen Desktop-App mit DirectML, NCNN und CPU kostenlos ist und für die übrigen GPU-Backends ein Sponsoring verlangt, während sein quelloffenes Kommandozeilen-Werkzeug alle Backends enthält.`,
+          `**Ein kostenpflichtiger Verbesserer mit genannter GPU-Anforderung:** ${reviewLink('topaz-video', 'de')} nennt eine dedizierte GPU mit 6 GB VRAM, oder ${reviewLink('videoproc-converter-ai', 'de')}, dessen Hersteller Beschleunigung per Intel QSV, NVIDIA CUDA und NVENC, AMD und Vulkan sowie als Minimum eine integrierte oder dedizierte GPU mit OpenGL-3.3-Unterstützung nennt.`,
+          `**Ein Editor, den Claude Code oder Codex CLI für Sie bedient:** ${reviewLink('baocut', 'de')}, der eine angemeldete Agent-Engine wie eines dieser beiden Werkzeuge und Ihr eigenes ffmpeg braucht und dessen README unsignierte CPU-, CUDA- und Vulkan-Pakete für Windows aufführt und sagt, die GPU-Inferenz sei nicht auf Hardware getestet.`,
           `**Ein anderes Betriebssystem oder eine andere Bedingung:** die Videoschnitt-Listen für den [Mac](/de/power-local-llm/best-local-ai-video-editing-apps-for-mac) und für [Open Source](/de/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
         ],
       },
@@ -832,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: Kostenloser Editor mit Installer, portabler Version und Arm-Build`,
         content: [
-          `**Shotcut ist ein kostenloser Open-Source-Videoeditor, dessen [Download-Seite](https://www.shotcut.org/download/) für Windows 10 oder 11 auf Intel oder AMD einen Installer, eine portable Zip-Datei und eine Microsoft-Store-Version nennt, dazu einen Installer und eine Zip-Datei für Arm.** Die [Release Notes](https://www.shotcut.org/download/releasenotes/) beschreiben die Funktion „Untertitel > Speech to Text“ auf Basis von whisper.cpp, eine Vulkan-GPU-Option für Windows und Linux sowie einen Modell-Downloader, weil mit der Installation kein Sprachmodell mitgeliefert wird.`,
+          `**Shotcut ist ein kostenloser Open-Source-Videoeditor, dessen [Download-Seite](https://www.shotcut.org/download/) für Windows 10 oder 11 auf Intel oder AMD einen kostenlosen Installer und eine kostenlose portable Zip-Datei nennt, dazu eine Microsoft-Store-Kopie, die laut dem leitenden Entwickler in einem [Forenbeitrag](https://forum.shotcut.org/t/microsoft-paid-version/24819) kostenpflichtig ist und eine einwöchige Testphase bietet, sowie einen Installer und eine Zip-Datei für Arm.** Die [Release Notes](https://www.shotcut.org/download/releasenotes/) beschreiben die Funktion „Untertitel > Speech to Text“ auf Basis von whisper.cpp, eine Vulkan-GPU-Option für Windows und Linux sowie einen Modell-Downloader, weil mit der Installation kein Sprachmodell mitgeliefert wird.`,
           `${factsLine('shotcut', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie ein Windows 10 älter als Build 1809 nutzen, das die Download-Seite als Minimum nennt, oder wenn Sie Untertitel schon beim ersten Start ohne Download brauchen: Laut Release Notes laden Sie zuerst ein Sprachmodell herunter.`,
         ],
@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: Kostenloser Timeline-Editor mit installierbarer und eigenständiger Version`,
         content: [
-          `**Kdenlive ist ein kostenloser Open-Source-Timeline-Editor, und seine [Download-Seite](https://kdenlive.org/download/) nennt eine installierbare und eine eigenständige Windows-Version für Windows 10 oder neuer.** Die [Website des Herstellers](https://kdenlive.org) nennt die automatische Transkription für Untertitel, und die [Dokumentation zur Spracherkennung](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nennt die Engines VOSK und Whisper und sagt, die GPU-Erkennung brauche eine CUDA-fähige NVIDIA-GPU.`,
+          `**Kdenlive ist ein kostenloser Open-Source-Timeline-Editor, und seine [Download-Seite](https://kdenlive.org/download/) nennt eine installierbare und eine eigenständige Windows-Version für Windows 10 oder neuer.** Die [Website des Herstellers](https://kdenlive.org) nennt die automatische Transkription für Untertitel, und die [Dokumentation zur Spracherkennung](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nennt die Engines VOSK und Whisper und sagt, die GPU-Erkennung brauche eine GPU mit CUDA-Unterstützung.`,
           `${factsLine('kdenlive', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie Untertitel ohne Einrichtung wollen: Die Dokumentation verlangt die Installation von Python, und Kdenlive bietet beim ersten Wechsel zu Whisper etwa 2 GB an Abhängigkeiten an; Whisper beschreibt die Dokumentation auf der CPU als langsamer.`,
         ],
@@ -852,16 +852,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio ist die kostenpflichtige Ausgabe der Schnitt-, Farb- und Audio-Suite von Blackmagic Design, und die [Studio-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/studio) sagt, sie sei unter Windows und Linux voll für OpenCL und CUDA optimiert.** Die [KI-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/ai) führt Werkzeuge der Neural Engine auf, etwa Smart Reframing, Super Scale und Magic Mask, nennt die Engine plattformübergreifend und ergänzt Sprachisolierung in den Audio-Werkzeugen von Fairlight.`,
           `${factsLine('davinci-resolve-studio', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine kostenlose App wollen: Studio ist kostenpflichtig, und die KI-Seite ordnet die Neural Engine Studio zu. Die Seite verlinkt eigene technische Daten für die Windows-Anforderungen; prüfen Sie diese vor dem Kauf und lesen Sie die Hinweise des Herstellers, wo jedes Werkzeug läuft, denn die Spalte „Ausführung“ zeigt Hybrid.`,
+          `Verzichten Sie darauf, wenn Sie eine kostenlose App wollen: Studio ist kostenpflichtig, und die KI-Seite ordnet die Neural Engine Studio zu. Die [Readme des Herstellers](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) nennt Windows 10 Creators Update, 16 GB Arbeitsspeicher (32 GB mit Fusion), eine GPU mit mindestens 4 GB VRAM und mindestens 16 GB VRAM für fortgeschrittene KI-Werkzeuge; prüfen Sie das vor dem Kauf und lesen Sie die Hinweise des Herstellers, wo jedes Werkzeug läuft, denn die Spalte „Ausführung“ zeigt Hybrid.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Lange Videos in Clips mit Untertiteln unter Windows`,
         content: [
-          `**AutoClip ist eine kostenlose App unter MIT-Lizenz, die ein langes Video in kurze Clips mit Untertiteln zerlegt.** Die [README](https://github.com/zhouxiaoka/autoclip) nennt eine Desktop-App für Windows 10 oder 11 x64 mit mitgeliefertem Python und FFmpeg und sagt, sie laufe offline mit Ollama oder LM Studio plus Whisper oder SenseVoice, während Schneiden und Rendern auf Ihrem Computer geschehen.`,
+          `**AutoClip ist eine kostenlose App unter MIT-Lizenz, die ein langes Video in kurze Clips mit Untertiteln zerlegt.** Die [README](https://github.com/zhouxiaoka/autoclip) nennt eine Desktop-App für Windows 10 oder 11 x64 mit mitgeliefertem Python und FFmpeg und sagt, sie laufe offline mit Ollama oder LM Studio plus Whisper oder SenseVoice, während Schneiden und Rendern auf Ihrem Computer geschehen. Laut den [Release Notes zu v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3) laden Videos ohne Untertitel bei der ersten Nutzung eine lokale Transkriptionskomponente von etwa 220 MB herunter.`,
           `${factsLine('autoclip', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen signierten Installer wollen: Laut README ist der Windows-x64-Build unsigniert. Außerdem sagt sie, die Cloud-Analyse schicke Transkripttext und die Cloud-Spracherkennung lade Audio hoch; lassen Sie bei privatem Material daher lokale Modelle gewählt.`,
+          `Verzichten Sie darauf, wenn Sie einen signierten Installer wollen: Laut README ist der Windows-x64-Build unsigniert. Außerdem sagt sie, die Cloud-Analyse schicke Transkripttext und die Cloud-Spracherkennung lade Audio hoch, und die [Datenschutzseite](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), die der Hersteller als Entwurf kennzeichnet, ergänzt, dass Cloud-Bildmodelle stichprobenartig entnommene Einzelbilder erhalten und dass anonyme Nutzungsstatistik aktiviert und Absturzberichte standardmäßig eingeschaltet sind, beides in den Einstellungen abschaltbar; lassen Sie bei privatem Material daher lokale Modelle gewählt.`,
         ],
       },
       pick_concat: {
@@ -870,14 +870,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat ist ein kostenloser Videoeditor, dessen Code unter AGPL-3.0-or-later steht.** Die [README](https://github.com/jub0t/Concat) nennt Windows-x86_64-Builds als Setup-Datei und als .msi, sagt, die Untertitelmodelle würden einmal in den Einstellungen geladen und arbeiteten danach offline, und führt eine kostenlose lokale Stimme, Stimmklonen und einen eingebauten MCP-Server auf.`,
           `${factsLine('concat', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein fertiges Produkt oder einen Arm-Build wollen: Die README nennt Concat eine Beta und sagt, Arm-Builds ruhten. Die Windows-Builds sind unsigniert; nutzen Sie daher nur die genannten offiziellen Quellen, [concatapp.com](https://concatapp.com) und GitHub Releases, und beachten Sie, dass die README oberhalb einer Einkommensgrenze eine kommerzielle Lizenz vorsieht.`,
+          `Verzichten Sie darauf, wenn Sie ein fertiges Produkt oder einen Arm-Build wollen: Die README nennt Concat eine Beta und sagt, Arm-Builds ruhten. Die Windows-Builds sind unsigniert; nutzen Sie daher nur die genannten offiziellen Quellen, [concatapp.com](https://concatapp.com) und GitHub Releases, und beachten Sie, dass die Einkommensgrenze der README nur für Closed-Source-Produkte auf Basis des Concat-Codes gilt, während [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) sagt, die Nutzung der App sei unter der AGPL kostenlos.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: Kostenloses Werkzeugpaket mit lokalem Hochskalieren und Untertiteln`,
         content: [
-          `**FrameShift ist eine kostenlose Windows-App unter GPL v3, die FFmpeg-Werkzeuge, lokales KI-Hochskalieren, Whisper-Untertitel und Hintergrundentfernung ergänzt.** Die [README](https://github.com/Gaurox/FrameShift) nennt Windows 10 und 11 x64 als eigenständigen Download, sagt, das Hochskalieren laufe über DirectML auf der GPU mit CPU-Fallback, und sagt, Modelle würden bei Bedarf geladen.`,
+          `**FrameShift ist eine kostenlose Windows-App unter GPL v3, die FFmpeg-Werkzeuge, lokales KI-Hochskalieren, Whisper-Untertitel und die Hintergrundentfernung bei Bildern ergänzt.** Die [README](https://github.com/Gaurox/FrameShift) nennt Windows 10 und 11 x64 als eigenständigen Download, sagt, das Hochskalieren laufe über DirectML auf der GPU mit CPU-Fallback, und sagt, Modelle würden bei Bedarf geladen.`,
           `${factsLine('frameshift', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie die optionalen BRIA-Modelle zur Hintergrundentfernung für kommerzielle Arbeit brauchen: Laut README sind deren öffentliche Gewichte CC BY-NC 4.0, nur für nichtkommerzielle Nutzung, und BRIA 3.0 braucht NVIDIA CUDA und empfiehlt 32 GB oder mehr VRAM.`,
         ],
@@ -886,16 +886,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: Kostenloser GPU-Upscaler mit TensorRT und DirectML`,
         content: [
-          `**Vapourkit ist eine kostenlose Anwendung unter GPL-3.0, die Videos mit VapourSynth und KI-Modellen unter Windows 10 oder 11 x64 oder unter Linux hochskaliert und verbessert.** Die [README](https://github.com/Kim2091/vapourkit) nennt TensorRT für NVIDIA ab der 16er-Serie, DirectML für AMD-, Intel- oder NVIDIA-GPUs mit DirectX-12-Unterstützung und MIGraphX für einige AMD-Karten und empfiehlt 8 GB oder mehr RAM und 6 GB oder mehr VRAM.`,
+          `**Vapourkit ist eine kostenlose Anwendung unter GPL-3.0, die Videos mit VapourSynth und KI-Modellen unter Windows 10 oder 11 x64 hochskaliert und verbessert; für Linux gibt es Nightly-Testbuilds.** Die [README](https://github.com/Kim2091/vapourkit) nennt TensorRT für NVIDIA ab der 16er-Serie, DirectML für AMD-, Intel- oder NVIDIA-GPUs mit DirectX-12-Unterstützung und MIGraphX für einige AMD-Karten und empfiehlt 8 GB oder mehr RAM und 6 GB oder mehr VRAM.`,
           `${factsLine('vapourkit', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn der Speicherplatz knapp ist oder Sie eine Ein-Klick-Installation wollen: Die README verlangt 15 GB frei bei NVIDIA und 10 GB bei anderen GPUs, und der erste Start lädt Abhängigkeiten über den Schritt „Start Setup“. Für Modelllizenzen verweist die README auf die Dokumentation; lesen Sie sie vor kommerzieller Nutzung.`,
+          `Verzichten Sie darauf, wenn der Speicherplatz knapp ist oder Sie eine Ein-Klick-Installation wollen: Die README verlangt 15 GB frei bei NVIDIA und 10 GB bei anderen GPUs, und der erste Start lädt Abhängigkeiten über den Schritt „Start Setup“. Laut der [Dokumentation](https://www.vapourkit.app/models/licensing/) von Vapourkit stehen die meisten mitgelieferten Modelle unter CC BY-NC-SA 4.0, einer nichtkommerziellen Lizenz; prüfen Sie daher jedes Modell vor kommerzieller Nutzung.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: Kostenpflichtiges Hochskalieren mit genanntem GPU-Minimum`,
         content: [
-          `**Topaz Video ist ein kostenpflichtiger Verbesserer für Windows und Mac.** [Die Seite des Herstellers](https://www.topazlabs.com/topaz-video) nennt Hochskalieren, Entrauschen, Zwischenbildberechnung und Stabilisierung, beschreibt lokales Rendern, bei dem die Dateien auf Ihrem Computer bleiben, und einen optionalen Cloud-Modus mit Credits und zeigt Abo-Tarife mit monatlicher oder jährlicher Abrechnung. Die [Systemanforderungen](https://docs.topazlabs.com/topaz-video/system-requirements) nennen als Minimum Windows 10, 16 GB RAM und eine dedizierte NVIDIA-, AMD- oder Intel-GPU mit 6 GB VRAM.`,
+          `**Topaz Video ist ein kostenpflichtiger Verbesserer für Windows und Mac.** [Die Seite des Herstellers](https://www.topazlabs.com/topaz-video) nennt Hochskalieren, Entrauschen, Zwischenbildberechnung und Stabilisierung, beschreibt lokales Rendern, bei dem die Dateien auf Ihrem Computer bleiben, und eine Cloud-Rendering-Option mit Credits und zeigt Abo-Tarife mit monatlicher oder jährlicher Abrechnung; der [Release-Beitrag zu 1.8.0](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) kennzeichnet einige Modelle als nur in der Cloud verfügbar. Die [Systemanforderungen](https://docs.topazlabs.com/topaz-video/system-requirements) nennen als Minimum Windows 10, 16 GB RAM und eine dedizierte NVIDIA-, AMD- oder Intel-GPU mit 6 GB VRAM und sagen, die App brauche Internetzugang für Aktivierung, Modell-Downloads, Updates und Cloud-Rendering.`,
           `${factsLine('topaz-video', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie ein kostenloses Werkzeug wollen, kein Abo möchten oder nur integrierte Grafik haben: Laut Seite mit den Anforderungen laufen nur sehr wenige Prozesse ohne dedizierte Grafikkarte mit nutzbarer Geschwindigkeit.`,
         ],
@@ -912,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Nach Aufgabe, GPU, Windows-Version und Ausführungsort der KI wählen`,
         items: [
           `**Nennen Sie zuerst die Aufgabe.** Schnitt auf der Timeline, Kurzclips und Qualitätsverbesserung sind verschiedene Aufgaben, und die meisten Empfehlungen decken eine oder zwei davon ab.`,
-          `**Prüfen Sie GPU und Windows-Version.** Die Hersteller nennen ihre Grenzen selbst: Die Download-Seite von Shotcut nennt Windows 10 Build 1809 als Minimum, die GPU-Spracherkennung von Kdenlive braucht eine CUDA-fähige NVIDIA-GPU, DirectML bei Vapourkit braucht DirectX-12-Unterstützung, und Topaz Video nennt eine dedizierte GPU mit 6 GB VRAM.`,
+          `**Prüfen Sie GPU und Windows-Version.** Die Hersteller nennen ihre Grenzen selbst: Die Download-Seite von Shotcut nennt Windows 10 Build 1809 als Minimum, die GPU-Spracherkennung von Kdenlive braucht eine GPU mit CUDA-Unterstützung, DirectML bei Vapourkit braucht DirectX-12-Unterstützung, und Topaz Video nennt eine dedizierte GPU mit 6 GB VRAM.`,
           `**Prüfen Sie, wo jeder KI-Schritt läuft.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid. Ein Cloud-Modus oder ein Cloud-Anbieter ist meist eine optionale Einstellung; lesen Sie daher die Einrichtungsseite, bevor Sie einen API-Schlüssel eintragen oder Credits kaufen.`,
           `**Planen Sie die ersten Downloads ein.** Laut Release Notes von Shotcut wird das Sprachmodell nicht mitgeliefert, Kdenlive bietet etwa 2 GB an Whisper-Abhängigkeiten an, und der erste Start von Vapourkit lädt Abhängigkeiten; holen Sie alles, solange Sie online sind.`,
           `**Achten Sie auf den Signierstatus.** Laut READMEs von AutoClip und Concat sind ihre Windows-Builds unsigniert; laden Sie sie daher nur von der Seite des Herstellers oder von GitHub Releases und lesen Sie die SmartScreen-Meldung, bevor Sie fortfahren.`,
@@ -940,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufige Fehler`,
         items: [
           `**Installieren, bevor Sie die GPU-Zeile geprüft haben.** Die [Anforderungen von Topaz Video](https://docs.topazlabs.com/topaz-video/system-requirements) nennen als Minimum eine dedizierte GPU mit 6 GB VRAM, und die [README von Vapourkit](https://github.com/Kim2091/vapourkit) nennt für TensorRT NVIDIA ab der 16er-Serie mit Treiber 580 oder neuer; vergleichen Sie beides zuerst mit Ihrer Karte.`,
-          `**„Lokal“ als Zusage für jede Einstellung verstehen.** Prüfen Sie die Spalte „Ausführung“ und die KI-Einstellungen: Laut [README von AutoClip](https://github.com/zhouxiaoka/autoclip) schickt die Cloud-Analyse Transkripttext und die Cloud-Spracherkennung lädt Audio hoch, und die [Seite von Topaz Video](https://www.topazlabs.com/topaz-video) beschreibt einen optionalen Cloud-Modus mit Credits.`,
+          `**„Lokal“ als Zusage für jede Einstellung verstehen.** Prüfen Sie die Spalte „Ausführung“ und die KI-Einstellungen: Laut [README von AutoClip](https://github.com/zhouxiaoka/autoclip) schickt die Cloud-Analyse Transkripttext und die Cloud-Spracherkennung lädt Audio hoch, ihre Datenschutzseite ergänzt, dass anonyme Nutzungsstatistik standardmäßig aktiviert ist, und die [Seite von Topaz Video](https://www.topazlabs.com/topaz-video) beschreibt eine Cloud-Rendering-Option mit Credits, während der Release-Beitrag zu 1.8.0 einige Modelle als nur in der Cloud verfügbar kennzeichnet.`,
           `**Offline gehen, bevor das Sprachmodell geladen ist.** Laut [Release Notes von Shotcut](https://www.shotcut.org/download/releasenotes/) ist in der Installation kein Modell enthalten; laden Sie es herunter, solange Sie online sind, und testen Sie danach einen Clip ohne Netzwerk.`,
           `**Einen unsignierten Installer aus unbekannter Quelle ausführen.** Laut READMEs von AutoClip und Concat sind ihre Windows-Builds unsigniert; laden Sie sie nur von der Seite des Herstellers oder von GitHub Releases und lesen Sie die SmartScreen-Meldung, bevor Sie fortfahren.`,
           `**Ohne Sicherung bearbeiten.** Bewahren Sie vor jedem Stapelauftrag das Originalmaterial und eine Kopie des Projekts auf und prüfen Sie, wo eine App ihre Ausgabe speichert, bevor Sie eine Quelldatei löschen.`,
@@ -953,12 +953,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche ist die beste lokale KI-Videoschnitt-App für Windows?`, a: `Das hängt von Ihrer GPU und der Aufgabe ab. Shotcut und Kdenlive sind die kostenlosen Editoren mit Untertiteln per Spracherkennung, DaVinci Resolve Studio ist die kostenpflichtige Suite, AutoClip erzeugt Clips mit Untertiteln, FrameShift und Vapourkit skalieren auf Ihrer eigenen GPU hoch, und Topaz Video ist der kostenpflichtige Verbesserer. Die Empfehlungen oben nennen jeweils den Grund.` },
-          { q: `Brauche ich für diese Videoschnitt-Apps eine NVIDIA-GPU?`, a: `Nicht für alle. Laut den Herstellern braucht die GPU-Spracherkennung von Kdenlive eine CUDA-fähige NVIDIA-GPU, Vapourkit nennt TensorRT für NVIDIA ab der 16er-Serie und DirectML für AMD-, Intel- oder NVIDIA-GPUs mit DirectX-12-Unterstützung, FrameShift skaliert über DirectML mit CPU-Fallback hoch, die Release Notes von Shotcut beschreiben eine Vulkan-GPU-Option für Speech to Text, und Topaz Video nennt eine dedizierte NVIDIA-, AMD- oder Intel-GPU mit 6 GB VRAM.` },
-          { q: `Welche dieser Windows-Videoschnitt-Apps sind kostenlos?`, a: `Shotcut, Kdenlive, AutoClip, Concat, FrameShift und Vapourkit sind als kostenlos eingetragen. Die README von Concat sieht oberhalb einer Einkommensgrenze eine kommerzielle Lizenz vor, die README von FrameShift gibt den optionalen BRIA-Gewichten nichtkommerzielle Bedingungen, und die README von Vapourkit verweist für Modelllizenzen auf ihre Dokumentation. DaVinci Resolve Studio und Topaz Video sind kostenpflichtig, und Topaz Video wird im Abo verkauft.` },
+          { q: `Brauche ich für diese Videoschnitt-Apps eine NVIDIA-GPU?`, a: `Nicht für alle. Laut den Herstellern braucht die GPU-Spracherkennung von Kdenlive eine GPU mit CUDA-Unterstützung, Vapourkit nennt TensorRT für NVIDIA ab der 16er-Serie und DirectML für AMD-, Intel- oder NVIDIA-GPUs mit DirectX-12-Unterstützung, FrameShift skaliert über DirectML mit CPU-Fallback hoch, die Release Notes von Shotcut beschreiben eine Vulkan-GPU-Option für Speech to Text, und Topaz Video nennt eine dedizierte NVIDIA-, AMD- oder Intel-GPU mit 6 GB VRAM.` },
+          { q: `Welche dieser Windows-Videoschnitt-Apps sind kostenlos?`, a: `Shotcut (Download von der Website), Kdenlive, AutoClip, Concat, FrameShift und Vapourkit sind als kostenlos eingetragen, die Microsoft-Store-Kopie von Shotcut ist laut dem leitenden Entwickler dagegen eine kostenpflichtige Option. Die README von Concat setzt eine Einkommensgrenze nur für Closed-Source-Produkte auf Basis ihres Codes, nicht für die Nutzung der App, die README von FrameShift gibt den optionalen BRIA-Gewichten nichtkommerzielle Bedingungen, und die Dokumentation von Vapourkit sagt, die meisten mitgelieferten Modelle stünden unter CC BY-NC-SA 4.0, einer nichtkommerziellen Lizenz. DaVinci Resolve Studio und Topaz Video sind kostenpflichtig, und Topaz Video wird im Abo verkauft.` },
           { q: `Welche dieser Apps laufen unter Windows auf Arm?`, a: `Die Download-Seite von Shotcut nennt einen Arm-Installer und eine Zip-Datei. Laut README von Concat ruhen die Arm-Builds, und die READMEs von AutoClip, FrameShift und Vapourkit nennen nur x64. Für Kdenlive, DaVinci Resolve Studio und Topaz Video öffnen Sie die Herstellerseite und prüfen dort.` },
           { q: `Braucht lokaler KI-Videoschnitt unter Windows Internet?`, a: `Meist einmal: Die Apps laden beim ersten Start Sprachmodelle und teils weitere Dateien herunter, danach können die lokalen Schritte ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das WLAN aus und führen Sie eine Aufgabe aus.` },
           { q: `Stehen Premiere Pro, Clipchamp oder CapCut auf dieser Liste?`, a: `Nein. Diese Liste behandelt Apps mit einer PromptQuorum-Rezension im Verzeichnis; für die Editoren von Adobe und Microsoft und für CapCut gibt es keine, daher hat PromptQuorum zu ihnen keine Angaben und stellt keinen Vergleich an.` },
-          { q: `Woran erkenne ich, ob die KI eines Editors auf meinem PC oder in der Cloud läuft?`, a: `Lesen Sie die Seite des Herstellers und die Spalte „Ausführung“ und testen Sie dann. Ein Credit-Zähler oder eine Anmeldung für einen KI-Schritt ist ein Hinweis zum Nachprüfen, so wie die [Seite von Topaz Video](https://www.topazlabs.com/topaz-video) Credits für ihren Cloud-Modus beschreibt; ein Schritt, der ohne WLAN stehen bleibt, braucht eine Verbindung.` },
+          { q: `Woran erkenne ich, ob die KI eines Editors auf meinem PC oder in der Cloud läuft?`, a: `Lesen Sie die Seite des Herstellers und die Spalte „Ausführung“ und testen Sie dann. Ein Credit-Zähler oder eine Anmeldung für einen KI-Schritt ist ein Hinweis zum Nachprüfen, so wie die [Seite von Topaz Video](https://www.topazlabs.com/topaz-video) Credits für ihr Cloud-Rendering beschreibt; ein Schritt, der ohne WLAN stehen bleibt, braucht eine Verbindung.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
       },
@@ -1098,12 +1098,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Choisir d’abord selon la tâche, puis selon le GPU et la version de Windows`,
         content: `**Choisissez d’abord la tâche, puis vérifiez que la version Windows de l’application correspond à votre GPU et à votre version de Windows.** Cette page ne concerne que Windows ; la [liste de montage vidéo tous appareils](/fr/power-local-llm/best-local-ai-video-editing-apps) donne un panorama plus large, et chaque ligne ci-dessous nomme l’application à essayer en premier.`,
         items: [
-          `**Un éditeur gratuit pour le montage courant avec sous-titres par reconnaissance vocale :** ${reviewLink('shotcut', 'fr')}, ou ${reviewLink('kdenlive', 'fr')}, dont la documentation cite CUDA pour la reconnaissance sur GPU avec les cartes NVIDIA. ${reviewLink('concat', 'fr')} est un éditeur gratuit en bêta dont les sous-titres sont créés sur votre propre PC.`,
+          `**Un éditeur gratuit pour le montage courant avec sous-titres par reconnaissance vocale :** ${reviewLink('shotcut', 'fr')}, ou ${reviewLink('kdenlive', 'fr')}, dont la documentation précise que la reconnaissance vocale sur GPU demande un GPU compatible CUDA. ${reviewLink('concat', 'fr')} est un éditeur gratuit en bêta dont les sous-titres sont créés sur votre propre PC.`,
           `**Une suite payante pour l’étalonnage, l’audio et des outils d’IA :** ${reviewLink('davinci-resolve-studio', 'fr')}.`,
           `**De longs enregistrements découpés en clips sous-titrés :** ${reviewLink('autoclip', 'fr')}.`,
-          `**Agrandir et restaurer une vidéo avec votre propre GPU :** ${reviewLink('frameshift', 'fr')} ou ${reviewLink('vapourkit', 'fr')}, et ${reviewLink('the-anime-scripter', 'fr')} pour les vidéos d’animation.`,
-          `**Un outil d’amélioration payant avec un minimum de GPU indiqué :** ${reviewLink('topaz-video', 'fr')}, ou ${reviewLink('videoproc-converter-ai', 'fr')}, dont l’éditeur cite l’accélération Intel QSV, NVIDIA CUDA et NVENC, AMD et Vulkan.`,
-          `**Un éditeur que Claude Code ou Codex CLI pilote pour vous :** ${reviewLink('baocut', 'fr')}, dont le README liste des paquets Windows CPU, CUDA et Vulkan non signés et précise que l’inférence GPU n’a pas été testée sur du matériel.`,
+          `**Agrandir et restaurer une vidéo avec votre propre GPU :** ${reviewLink('frameshift', 'fr')} ou ${reviewLink('vapourkit', 'fr')}, et ${reviewLink('the-anime-scripter', 'fr')} pour les vidéos d’animation, dont l’application de bureau est gratuite avec DirectML, NCNN et le CPU et demande un soutien financier pour débloquer ses autres moteurs GPU, tandis que son outil en ligne de commande open source les propose tous.`,
+          `**Un outil d’amélioration payant avec une exigence de GPU indiquée :** ${reviewLink('topaz-video', 'fr')} indique un GPU dédié avec 6 Go de VRAM, ou ${reviewLink('videoproc-converter-ai', 'fr')}, dont l’éditeur cite l’accélération Intel QSV, NVIDIA CUDA et NVENC, AMD et Vulkan ainsi que, comme minimum, un GPU intégré ou dédié compatible OpenGL 3.3.`,
+          `**Un éditeur que Claude Code ou Codex CLI pilote pour vous :** ${reviewLink('baocut', 'fr')}, qui demande un moteur d’agent connecté comme l’un de ces deux outils et votre propre ffmpeg, et dont le README liste des paquets Windows CPU, CUDA et Vulkan non signés et précise que l’inférence GPU n’a pas été testée sur du matériel.`,
           `**Un autre système ou une autre condition :** les listes de montage vidéo pour [Mac](/fr/power-local-llm/best-local-ai-video-editing-apps-for-mac) et pour le [libre](/fr/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
         ],
       },
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: Éditeur gratuit avec installeur, version portable et version Arm`,
         content: [
-          `**Shotcut est un éditeur vidéo libre et gratuit dont la [page de téléchargement](https://www.shotcut.org/download/) indique, pour Windows 10 ou 11 sur Intel ou AMD, un installeur, un zip portable et une version du Microsoft Store, ainsi qu’un installeur et un zip pour Arm.** Ses [notes de version](https://www.shotcut.org/download/releasenotes/) décrivent une fonction Sous-titres > Speech to Text fondée sur whisper.cpp, une option GPU Vulkan pour Windows et Linux, et un outil de téléchargement de modèles, car aucun modèle vocal n’est livré avec l’installation.`,
+          `**Shotcut est un éditeur vidéo libre et gratuit dont la [page de téléchargement](https://www.shotcut.org/download/) indique, pour Windows 10 ou 11 sur Intel ou AMD, un installeur gratuit et un zip portable gratuit, ainsi qu’une copie du Microsoft Store que le développeur principal dit, dans un [fil du forum](https://forum.shotcut.org/t/microsoft-paid-version/24819), être une option payante avec une semaine d’essai, et un installeur et un zip pour Arm.** Ses [notes de version](https://www.shotcut.org/download/releasenotes/) décrivent une fonction Sous-titres > Speech to Text fondée sur whisper.cpp, une option GPU Vulkan pour Windows et Linux, et un outil de téléchargement de modèles, car aucun modèle vocal n’est livré avec l’installation.`,
           `${factsLine('shotcut', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous avez un Windows 10 antérieur à la build 1809, que la page de téléchargement donne comme minimum, ou si vous voulez des sous-titres dès le premier lancement sans téléchargement : d’après les notes de version, vous téléchargez d’abord un modèle vocal.`,
         ],
@@ -1120,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: Éditeur à timeline gratuit avec versions installable et autonome`,
         content: [
-          `**Kdenlive est un éditeur à timeline libre et gratuit, et sa [page de téléchargement](https://kdenlive.org/download/) propose une version Windows installable et une version autonome pour Windows 10 ou plus récent.** [Le site de l’éditeur](https://kdenlive.org) mentionne la transcription automatique pour les sous-titres, et la [documentation sur la reconnaissance vocale](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) cite les moteurs VOSK et Whisper et précise que la reconnaissance sur GPU demande une carte NVIDIA compatible CUDA.`,
+          `**Kdenlive est un éditeur à timeline libre et gratuit, et sa [page de téléchargement](https://kdenlive.org/download/) propose une version Windows installable et une version autonome pour Windows 10 ou plus récent.** [Le site de l’éditeur](https://kdenlive.org) mentionne la transcription automatique pour les sous-titres, et la [documentation sur la reconnaissance vocale](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) cite les moteurs VOSK et Whisper et précise que la reconnaissance sur GPU demande un GPU compatible CUDA.`,
           `${factsLine('kdenlive', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous voulez des sous-titres sans configuration : la documentation demande d’installer Python, et Kdenlive propose environ 2 Go de dépendances lors du premier passage à Whisper, que la documentation décrit comme plus lent sur le CPU.`,
         ],
@@ -1131,16 +1131,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio est l’édition payante de la suite de montage, d’étalonnage et d’audio de Blackmagic Design, et [la page Studio de l’éditeur](https://www.blackmagicdesign.com/products/davinciresolve/studio) la dit pleinement optimisée pour OpenCL et CUDA sous Windows et Linux.** [La page IA de l’éditeur](https://www.blackmagicdesign.com/products/davinciresolve/ai) énumère des outils Neural Engine comme le recadrage intelligent, Super Scale et le masque magique, présente le moteur comme multiplateforme et ajoute l’isolation vocale dans les outils audio Fairlight.`,
           `${factsLine('davinci-resolve-studio', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application gratuite : Studio est payante, et la page IA rattache le Neural Engine à Studio. La page renvoie vers ses propres caractéristiques techniques pour la configuration Windows requise ; consultez-les avant d’acheter, et lisez les notes de l’éditeur sur l’endroit où chaque outil s’exécute, car la colonne « Exécution » indique Hybride.`,
+          `Passez votre chemin si vous voulez une application gratuite : Studio est payante, et la page IA rattache le Neural Engine à Studio. Le [fichier readme de l’éditeur](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) indique Windows 10 Creators Update, 16 Go de mémoire (32 Go avec Fusion), un GPU avec au moins 4 Go de VRAM et au moins 16 Go de VRAM pour les outils d’IA avancés ; vérifiez-les avant d’acheter, et lisez les notes de l’éditeur sur l’endroit où chaque outil s’exécute, car la colonne « Exécution » indique Hybride.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: De longues vidéos en clips sous-titrés sous Windows`,
         content: [
-          `**AutoClip est une application gratuite sous licence MIT qui transforme une longue vidéo en clips courts sous-titrés.** Son [README](https://github.com/zhouxiaoka/autoclip) indique une application de bureau pour Windows 10 ou 11 x64 avec Python et FFmpeg inclus, et précise qu’elle fonctionne hors ligne avec Ollama ou LM Studio plus Whisper ou SenseVoice, tandis que la coupe et le rendu se font sur votre ordinateur.`,
+          `**AutoClip est une application gratuite sous licence MIT qui transforme une longue vidéo en clips courts sous-titrés.** Son [README](https://github.com/zhouxiaoka/autoclip) indique une application de bureau pour Windows 10 ou 11 x64 avec Python et FFmpeg inclus, et précise qu’elle fonctionne hors ligne avec Ollama ou LM Studio plus Whisper ou SenseVoice, tandis que la coupe et le rendu se font sur votre ordinateur. Selon les [notes de version v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3), les vidéos sans sous-titres téléchargent à la première utilisation un composant de transcription local d’environ 220 Mo.`,
           `${factsLine('autoclip', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un installeur signé : selon le README, la version Windows x64 n’est pas signée. Il précise aussi que l’analyse cloud envoie le texte de la transcription et que la reconnaissance vocale cloud téléverse l’audio ; gardez donc des modèles locaux pour les images privées.`,
+          `Passez votre chemin si vous voulez un installeur signé : selon le README, la version Windows x64 n’est pas signée. Il précise aussi que l’analyse cloud envoie le texte de la transcription et que la reconnaissance vocale cloud téléverse l’audio, et sa [page de confidentialité](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), que l’éditeur signale comme un brouillon, ajoute que les modèles de vision cloud reçoivent des images échantillonnées, que les statistiques d’usage anonymes sont activées et que les rapports de plantage le sont par défaut, les deux pouvant être désactivés dans les réglages ; gardez donc des modèles locaux pour les images privées.`,
         ],
       },
       pick_concat: {
@@ -1149,14 +1149,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat est un éditeur vidéo gratuit dont le code est sous licence AGPL-3.0-or-later.** Son [README](https://github.com/jub0t/Concat) indique des versions Windows x86_64 sous forme de fichier d’installation et de .msi, précise que les modèles de sous-titres se téléchargent une fois dans les réglages puis fonctionnent hors ligne, et mentionne une voix locale gratuite, le clonage de voix et un serveur MCP intégré.`,
           `${factsLine('concat', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un produit abouti ou une version Arm : le README parle d’une bêta et dit que les versions Arm sont suspendues. Les versions Windows ne sont pas signées ; n’utilisez donc que les sources officielles qu’il cite, [concatapp.com](https://concatapp.com) et GitHub Releases, et notez que le README prévoit une licence commerciale au-delà d’un seuil de revenus.`,
+          `Passez votre chemin si vous voulez un produit abouti ou une version Arm : le README parle d’une bêta et dit que les versions Arm sont suspendues. Les versions Windows ne sont pas signées ; n’utilisez donc que les sources officielles qu’il cite, [concatapp.com](https://concatapp.com) et GitHub Releases, et notez que le seuil de revenus du README ne vise que les produits à code fermé construits sur le code de Concat, tandis que [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) dit que l’utilisation de l’application est gratuite sous l’AGPL.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: Boîte à outils gratuite avec agrandissement et sous-titres en local`,
         content: [
-          `**FrameShift est une application Windows gratuite sous GPL v3 qui ajoute des outils FFmpeg, un agrandissement par IA en local, des sous-titres Whisper et le retrait d’arrière-plan.** Son [README](https://github.com/Gaurox/FrameShift) indique Windows 10 et 11 x64 comme téléchargement autonome, précise que l’agrandissement s’exécute sur le GPU via DirectML avec repli sur le CPU, et que les modèles sont téléchargés à la demande.`,
+          `**FrameShift est une application Windows gratuite sous GPL v3 qui ajoute des outils FFmpeg, un agrandissement par IA en local, des sous-titres Whisper et le retrait d’arrière-plan des images.** Son [README](https://github.com/Gaurox/FrameShift) indique Windows 10 et 11 x64 comme téléchargement autonome, précise que l’agrandissement s’exécute sur le GPU via DirectML avec repli sur le CPU, et que les modèles sont téléchargés à la demande.`,
           `${factsLine('frameshift', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous avez besoin des modèles BRIA facultatifs de retrait du fond pour un travail commercial : d’après le README, leurs poids publics sont sous CC BY-NC 4.0, pour un usage non commercial uniquement, et BRIA 3.0 demande NVIDIA CUDA et recommande 32 Go de VRAM ou plus.`,
         ],
@@ -1165,16 +1165,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: Outil d’agrandissement GPU gratuit avec TensorRT et DirectML`,
         content: [
-          `**Vapourkit est une application gratuite sous GPL-3.0 pour agrandir et améliorer des vidéos avec VapourSynth et des modèles d’IA sous Windows 10 ou 11 x64 ou sous Linux.** Son [README](https://github.com/Kim2091/vapourkit) cite TensorRT pour NVIDIA série 16 ou plus récent, DirectML pour les GPU AMD, Intel ou NVIDIA compatibles DirectX 12 et MIGraphX pour certaines cartes AMD, et recommande 8 Go de RAM ou plus et 6 Go de VRAM ou plus.`,
+          `**Vapourkit est une application gratuite sous GPL-3.0 pour agrandir et améliorer des vidéos avec VapourSynth et des modèles d’IA sous Windows 10 ou 11 x64, avec des versions de test nocturnes pour Linux.** Son [README](https://github.com/Kim2091/vapourkit) cite TensorRT pour NVIDIA série 16 ou plus récent, DirectML pour les GPU AMD, Intel ou NVIDIA compatibles DirectX 12 et MIGraphX pour certaines cartes AMD, et recommande 8 Go de RAM ou plus et 6 Go de VRAM ou plus.`,
           `${factsLine('vapourkit', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si l’espace disque est serré ou si vous voulez une installation en un clic : le README demande 15 Go libres sur NVIDIA et 10 Go sur les autres GPU, et le premier lancement télécharge des dépendances via l’étape « Start Setup ». Pour les licences des modèles, le README renvoie à sa documentation ; lisez-la avant tout usage commercial.`,
+          `Passez votre chemin si l’espace disque est serré ou si vous voulez une installation en un clic : le README demande 15 Go libres sur NVIDIA et 10 Go sur les autres GPU, et le premier lancement télécharge des dépendances via l’étape « Start Setup ». D’après la [documentation](https://www.vapourkit.app/models/licensing/) de Vapourkit, la plupart des modèles fournis sont sous CC BY-NC-SA 4.0, une licence non commerciale ; vérifiez donc chaque modèle avant tout usage commercial.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: Agrandissement payant avec un minimum de GPU indiqué`,
         content: [
-          `**Topaz Video est un outil d’amélioration payant pour Windows et Mac.** [La page de l’éditeur](https://www.topazlabs.com/topaz-video) cite l’agrandissement, le débruitage, l’interpolation d’images et la stabilisation, décrit un rendu local où les fichiers restent sur votre ordinateur et un mode cloud optionnel qui consomme des crédits, et présente des abonnements à facturation mensuelle ou annuelle. La [configuration requise](https://docs.topazlabs.com/topaz-video/system-requirements) donne comme minimum Windows 10, 16 Go de RAM et un GPU dédié NVIDIA, AMD ou Intel avec 6 Go de VRAM.`,
+          `**Topaz Video est un outil d’amélioration payant pour Windows et Mac.** [La page de l’éditeur](https://www.topazlabs.com/topaz-video) cite l’agrandissement, le débruitage, l’interpolation d’images et la stabilisation, décrit un rendu local où les fichiers restent sur votre ordinateur et une option de rendu cloud qui consomme des crédits, et présente des abonnements à facturation mensuelle ou annuelle ; l’[article de la version 1.8.0](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) marque certains modèles comme disponibles uniquement dans le cloud. La [configuration requise](https://docs.topazlabs.com/topaz-video/system-requirements) donne comme minimum Windows 10, 16 Go de RAM et un GPU dédié NVIDIA, AMD ou Intel avec 6 Go de VRAM, et précise que l’application a besoin d’un accès Internet pour l’activation, le téléchargement des modèles, les mises à jour et le rendu cloud.`,
           `${factsLine('topaz-video', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous voulez un outil gratuit, ne voulez pas d’abonnement ou n’avez qu’un circuit graphique intégré : la page de configuration requise indique que très peu de traitements tournent à une vitesse utilisable sans carte graphique dédiée.`,
         ],
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Choisir selon la tâche, le GPU, la version de Windows et l’endroit où l’IA s’exécute`,
         items: [
           `**Nommez d’abord la tâche.** Monter sur une timeline, créer des clips courts et améliorer des images sont des tâches différentes, et la plupart des choix en couvrent une ou deux.`,
-          `**Vérifiez votre GPU et votre version de Windows.** Les éditeurs indiquent eux-mêmes leurs limites : la page de téléchargement de Shotcut donne Windows 10 build 1809 comme minimum, la reconnaissance vocale sur GPU de Kdenlive demande une carte NVIDIA compatible CUDA, DirectML de Vapourkit demande la prise en charge de DirectX 12, et Topaz Video indique un GPU dédié avec 6 Go de VRAM.`,
+          `**Vérifiez votre GPU et votre version de Windows.** Les éditeurs indiquent eux-mêmes leurs limites : la page de téléchargement de Shotcut donne Windows 10 build 1809 comme minimum, la reconnaissance vocale sur GPU de Kdenlive demande un GPU compatible CUDA, DirectML de Vapourkit demande la prise en charge de DirectX 12, et Topaz Video indique un GPU dédié avec 6 Go de VRAM.`,
           `**Vérifiez où s’exécute chaque étape d’IA.** La colonne « Exécution » indique Local ou Hybride. Un mode cloud ou un fournisseur cloud est en général un réglage facultatif ; lisez donc la page de configuration avant de coller une clé d’API ou d’acheter des crédits.`,
           `**Prévoyez les premiers téléchargements.** Les notes de version de Shotcut disent que le modèle vocal n’est pas fourni, Kdenlive propose environ 2 Go de dépendances Whisper, et le premier lancement de Vapourkit télécharge des dépendances ; récupérez-les tant que vous êtes en ligne.`,
           `**Regardez l’état de la signature.** Les README d’AutoClip et de Concat indiquent que leurs versions Windows ne sont pas signées ; téléchargez-les donc uniquement depuis la page de l’éditeur ou GitHub Releases et lisez l’alerte SmartScreen avant de continuer.`,
@@ -1219,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erreurs fréquentes`,
         items: [
           `**Installer avant d’avoir vérifié la ligne GPU.** La [configuration requise de Topaz Video](https://docs.topazlabs.com/topaz-video/system-requirements) donne comme minimum un GPU dédié avec 6 Go de VRAM, et le [README de Vapourkit](https://github.com/Kim2091/vapourkit) cite pour TensorRT NVIDIA série 16 ou plus récent avec un pilote 580 ou plus récent ; comparez d’abord les deux à votre carte.`,
-          `**Prendre « local » pour une promesse valable pour tous les réglages.** Vérifiez la colonne « Exécution » et les réglages d’IA : selon le [README d’AutoClip](https://github.com/zhouxiaoka/autoclip), l’analyse cloud envoie le texte de la transcription et la reconnaissance vocale cloud téléverse l’audio, et la [page de Topaz Video](https://www.topazlabs.com/topaz-video) décrit un mode cloud optionnel qui consomme des crédits.`,
+          `**Prendre « local » pour une promesse valable pour tous les réglages.** Vérifiez la colonne « Exécution » et les réglages d’IA : selon le [README d’AutoClip](https://github.com/zhouxiaoka/autoclip), l’analyse cloud envoie le texte de la transcription et la reconnaissance vocale cloud téléverse l’audio, sa page de confidentialité ajoute que les statistiques d’usage anonymes sont activées par défaut, et la [page de Topaz Video](https://www.topazlabs.com/topaz-video) décrit une option de rendu cloud qui consomme des crédits, tandis que son article de la version 1.8.0 marque certains modèles comme disponibles uniquement dans le cloud.`,
           `**Passer hors ligne avant d’avoir téléchargé le modèle vocal.** Selon les [notes de version de Shotcut](https://www.shotcut.org/download/releasenotes/), aucun modèle n’est inclus dans l’installation ; téléchargez-le en ligne, puis testez un clip sans réseau.`,
           `**Lancer un installeur non signé de provenance inconnue.** Les README d’AutoClip et de Concat indiquent que leurs versions Windows ne sont pas signées ; téléchargez-les uniquement depuis la page de l’éditeur ou GitHub Releases et lisez l’alerte SmartScreen avant de continuer.`,
           `**Monter sans sauvegarde.** Conservez les images d’origine et une copie du projet avant tout traitement par lot, et vérifiez où une application enregistre sa sortie avant de supprimer un fichier source.`,
@@ -1232,12 +1232,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure application de montage vidéo à IA locale sous Windows ?`, a: `Cela dépend de votre GPU et de la tâche. Shotcut et Kdenlive sont les éditeurs gratuits avec sous-titres par reconnaissance vocale, DaVinci Resolve Studio est la suite payante, AutoClip crée des clips sous-titrés, FrameShift et Vapourkit agrandissent avec votre propre GPU, et Topaz Video est l’outil d’amélioration payant. Les choix ci-dessus donnent la raison de chacun.` },
-          { q: `Faut-il un GPU NVIDIA pour ces applications de montage vidéo ?`, a: `Pas pour toutes. Selon les éditeurs, la reconnaissance vocale sur GPU de Kdenlive demande une carte NVIDIA compatible CUDA, Vapourkit cite TensorRT pour NVIDIA série 16 ou plus récent et DirectML pour les GPU AMD, Intel ou NVIDIA compatibles DirectX 12, FrameShift agrandit via DirectML avec repli sur le CPU, les notes de version de Shotcut décrivent une option GPU Vulkan pour Speech to Text, et Topaz Video indique un GPU dédié NVIDIA, AMD ou Intel avec 6 Go de VRAM.` },
-          { q: `Lesquelles de ces applications de montage pour Windows sont gratuites ?`, a: `Shotcut, Kdenlive, AutoClip, Concat, FrameShift et Vapourkit sont listées comme gratuites. Le README de Concat prévoit une licence commerciale au-delà d’un seuil de revenus, celui de FrameShift donne à ses poids BRIA facultatifs des conditions non commerciales, et celui de Vapourkit renvoie à sa documentation pour les licences des modèles. DaVinci Resolve Studio et Topaz Video sont payants, et Topaz Video est vendu par abonnement.` },
+          { q: `Faut-il un GPU NVIDIA pour ces applications de montage vidéo ?`, a: `Pas pour toutes. Selon les éditeurs, la reconnaissance vocale sur GPU de Kdenlive demande un GPU compatible CUDA, Vapourkit cite TensorRT pour NVIDIA série 16 ou plus récent et DirectML pour les GPU AMD, Intel ou NVIDIA compatibles DirectX 12, FrameShift agrandit via DirectML avec repli sur le CPU, les notes de version de Shotcut décrivent une option GPU Vulkan pour Speech to Text, et Topaz Video indique un GPU dédié NVIDIA, AMD ou Intel avec 6 Go de VRAM.` },
+          { q: `Lesquelles de ces applications de montage pour Windows sont gratuites ?`, a: `Shotcut (téléchargement depuis son site), Kdenlive, AutoClip, Concat, FrameShift et Vapourkit sont listées comme gratuites, tandis que la copie Microsoft Store de Shotcut est une option payante selon son développeur principal. Le README de Concat ne fixe un seuil de revenus que pour les produits à code fermé construits sur son code, pas pour l’utilisation de l’application, celui de FrameShift donne à ses poids BRIA facultatifs des conditions non commerciales, et la documentation de Vapourkit indique que la plupart des modèles fournis sont sous CC BY-NC-SA 4.0, une licence non commerciale. DaVinci Resolve Studio et Topaz Video sont payants, et Topaz Video est vendu par abonnement.` },
           { q: `Lesquelles de ces applications fonctionnent sous Windows sur Arm ?`, a: `La page de téléchargement de Shotcut indique un installeur Arm et un zip. Selon le README de Concat, les versions Arm sont suspendues, et les README d’AutoClip, de FrameShift et de Vapourkit ne listent que x64. Pour Kdenlive, DaVinci Resolve Studio et Topaz Video, ouvrez la page de l’éditeur et vérifiez.` },
           { q: `Le montage vidéo à IA locale sous Windows demande-t-il Internet ?`, a: `En général une fois : les applications téléchargent des modèles vocaux, et parfois d’autres fichiers, au premier lancement ; ensuite, les étapes locales peuvent fonctionner sans connexion. La colonne « Exécution » indique Local ou Hybride, et une application hybride peut aussi utiliser des services en ligne. Pour vérifier votre propre installation, coupez le Wi-Fi après le téléchargement et lancez une tâche.` },
           { q: `Premiere Pro, Clipchamp ou CapCut figurent-ils dans cette liste ?`, a: `Non. Cette liste couvre les applications qui ont un avis PromptQuorum dans le répertoire ; les éditeurs d’Adobe et de Microsoft et CapCut n’en ont pas, donc PromptQuorum n’a pas d’informations sur eux et ne les compare pas.` },
-          { q: `Comment savoir si l’IA d’un éditeur s’exécute sur mon PC ou dans le cloud ?`, a: `Lisez la page de l’éditeur et la colonne « Exécution », puis testez. Un compteur de crédits ou une connexion à un compte pour une étape d’IA est un indice à vérifier, comme la [page de Topaz Video](https://www.topazlabs.com/topaz-video) qui décrit des crédits pour son mode cloud ; une étape qui s’arrête quand le Wi-Fi est coupé a besoin d’une connexion.` },
+          { q: `Comment savoir si l’IA d’un éditeur s’exécute sur mon PC ou dans le cloud ?`, a: `Lisez la page de l’éditeur et la colonne « Exécution », puis testez. Un compteur de crédits ou une connexion à un compte pour une étape d’IA est un indice à vérifier, comme la [page de Topaz Video](https://www.topazlabs.com/topaz-video) qui décrit des crédits pour son rendu cloud ; une étape qui s’arrête quand le Wi-Fi est coupé a besoin d’une connexion.` },
           { q: `PromptQuorum gagne-t-il de l’argent grâce à ces liens ?`, a: `PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
         ],
       },
@@ -1377,12 +1377,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `まず作業内容で選び、次にGPUとWindowsのバージョンを確認する`,
         content: `**最初に作業内容を決め、そのアプリのWindows版がお使いのGPUとWindowsのバージョンに合うかを確認します。** このページはWindows専用です。より広い選択肢は[全デバイス向けの動画編集リスト](/ja/power-local-llm/best-local-ai-video-editing-apps)にあり、下の各行には最初に試すアプリを挙げています。`,
         items: [
-          `**音声認識の字幕が付いた、日常の編集向けの無料エディター：**${reviewLink('shotcut', 'ja')}。または、ドキュメントがNVIDIAカードでのGPU音声認識にCUDAを挙げている${reviewLink('kdenlive', 'ja')}。${reviewLink('concat', 'ja')}は、お使いのPC上で字幕を作る無料のベータ版エディターです。`,
+          `**音声認識の字幕が付いた、日常の編集向けの無料エディター：**${reviewLink('shotcut', 'ja')}。または、ドキュメントがGPU音声認識にはCUDAに対応したGPUが必要と述べている${reviewLink('kdenlive', 'ja')}。${reviewLink('concat', 'ja')}は、お使いのPC上で字幕を作る無料のベータ版エディターです。`,
           `**カラー、オーディオ、AIツールをまとめた有料スイート：**${reviewLink('davinci-resolve-studio', 'ja')}。`,
           `**長い録画を字幕付きクリップにする：**${reviewLink('autoclip', 'ja')}。`,
-          `**手元のGPUで映像をアップスケール・修復する：**${reviewLink('frameshift', 'ja')}または${reviewLink('vapourkit', 'ja')}。アニメ映像なら${reviewLink('the-anime-scripter', 'ja')}。`,
-          `**GPUの最低条件が示された有料の映像補正アプリ：**${reviewLink('topaz-video', 'ja')}。または、メーカーがIntel QSV、NVIDIA CUDAとNVENC、AMD、Vulkanによる高速化を挙げている${reviewLink('videoproc-converter-ai', 'ja')}。`,
-          `**Claude CodeやCodex CLIが操作してくれるエディター：**${reviewLink('baocut', 'ja')}。READMEはWindows向けにCPU、CUDA、Vulkanの署名なしパッケージを挙げ、GPU推論は実機で試験されていないと述べています。`,
+          `**手元のGPUで映像をアップスケール・修復する：**${reviewLink('frameshift', 'ja')}または${reviewLink('vapourkit', 'ja')}。アニメ映像なら${reviewLink('the-anime-scripter', 'ja')}で、デスクトップアプリはDirectML、NCNN、CPUでは無料ですが、ほかのGPUバックエンドを使えるようにするにはスポンサーシップが求められ、オープンソースのコマンドラインツールは全バックエンドを使えます。`,
+          `**GPUの要件が示された有料の映像補正アプリ：**6 GB VRAMの専用GPUを挙げている${reviewLink('topaz-video', 'ja')}。または、メーカーがIntel QSV、NVIDIA CUDAとNVENC、AMD、Vulkanによる高速化と、最低条件として内蔵または専用のGPU（OpenGL 3.3対応）を挙げている${reviewLink('videoproc-converter-ai', 'ja')}。`,
+          `**Claude CodeやCodex CLIが操作してくれるエディター：**${reviewLink('baocut', 'ja')}。サインイン済みのCodex CLIやClaude Codeなどのエージェントエンジンと、ご自身のffmpegが必要です。READMEはWindows向けにCPU、CUDA、Vulkanの署名なしパッケージを挙げ、GPU推論は実機で試験されていないと述べています。`,
           `**別のOSや条件：**[Mac](/ja/power-local-llm/best-local-ai-video-editing-apps-for-mac)と[オープンソース](/ja/power-local-llm/best-local-ai-video-editing-apps-open-source)の動画編集リスト。`,
         ],
       },
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: インストーラー、ポータブル版、Arm版のある無料エディター`,
         content: [
-          `**Shotcutは無料のオープンソース動画エディターで、[ダウンロードページ](https://www.shotcut.org/download/)には、IntelまたはAMD搭載のWindows 10/11向けにインストーラー、ポータブルzip、Microsoft Store版が、Arm向けにインストーラーとzipが載っています。**[リリースノート](https://www.shotcut.org/download/releasenotes/)には、whisper.cppを使った「字幕 > Speech to Text」機能、WindowsとLinux向けのVulkan GPUオプション、さらにインストールに音声モデルが同梱されないためのモデルダウンローダーが書かれています。`,
+          `**Shotcutは無料のオープンソース動画エディターで、[ダウンロードページ](https://www.shotcut.org/download/)には、IntelまたはAMD搭載のWindows 10/11向けに無料のインストーラーと無料のポータブルzipに加え、開発リーダーが[フォーラムのスレッド](https://forum.shotcut.org/t/microsoft-paid-version/24819)で1週間の試用期間付きの有料版だと述べているMicrosoft Store版が、Arm向けにインストーラーとzipが載っています。**[リリースノート](https://www.shotcut.org/download/releasenotes/)には、whisper.cppを使った「字幕 > Speech to Text」機能、WindowsとLinux向けのVulkan GPUオプション、さらにインストールに音声モデルが同梱されないためのモデルダウンローダーが書かれています。`,
           `${factsLine('shotcut', 'ja', LABELS.ja)}`,
           `ダウンロードページが最低条件とするビルド1809より古いWindows 10をお使いの方や、初回起動からダウンロードなしで字幕を使いたい方には向きません。リリースノートによると、先に音声モデルを取得する必要があります。`,
         ],
@@ -1399,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: インストール版とスタンドアロン版のある無料のタイムラインエディター`,
         content: [
-          `**Kdenliveは無料のオープンソースのタイムラインエディターで、[ダウンロードページ](https://kdenlive.org/download/)にはWindows 10以降向けのインストール版とスタンドアロン版が載っています。**[メーカーのサイト](https://kdenlive.org)は字幕用の自動文字起こしを挙げており、[音声認識のドキュメント](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)にはVOSKとWhisperの2つのエンジンが書かれ、GPUでの認識にはCUDA対応のNVIDIA GPUが必要とあります。`,
+          `**Kdenliveは無料のオープンソースのタイムラインエディターで、[ダウンロードページ](https://kdenlive.org/download/)にはWindows 10以降向けのインストール版とスタンドアロン版が載っています。**[メーカーのサイト](https://kdenlive.org)は字幕用の自動文字起こしを挙げており、[音声認識のドキュメント](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)にはVOSKとWhisperの2つのエンジンが書かれ、GPUでの認識にはCUDAに対応したGPUが必要とあります。`,
           `${factsLine('kdenlive', 'ja', LABELS.ja)}`,
           `設定なしで字幕を使いたい方には向きません。ドキュメントはPythonのインストールを求め、Whisperに初めて切り替えるときにKdenliveが約2 GBの依存ファイルのインストールを案内します。ドキュメントはWhisperをCPUでは遅いと説明しています。`,
         ],
@@ -1410,16 +1410,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve StudioはBlackmagic Designの編集・カラー・オーディオスイートの有料版で、[メーカーのStudioページ](https://www.blackmagicdesign.com/products/davinciresolve/studio)は、WindowsとLinuxではOpenCLとCUDAに向けて十分に最適化されていると説明しています。**[メーカーのAIページ](https://www.blackmagicdesign.com/products/davinciresolve/ai)には、スマートリフレーム、Super Scale、マジックマスクなどのNeural Engineツールが載り、エンジンはクロスプラットフォームとされ、Fairlightのオーディオツールにはボイスアイソレーションがあります。`,
           `${factsLine('davinci-resolve-studio', 'ja', LABELS.ja)}`,
-          `無料のアプリが欲しい方には向きません。Studioは有料で、AIページはNeural EngineをStudioに結び付けています。ページはWindowsの要件について独自の技術仕様へリンクしているため、購入前に確認し、各ツールがどこで動くかもメーカーの説明で読んでください。「動作環境」の列はハイブリッドです。`,
+          `無料のアプリが欲しい方には向きません。Studioは有料で、AIページはNeural EngineをStudioに結び付けています。[メーカーのreadme](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964)にはWindows 10 Creators Update、16 GBのメモリ（Fusion使用時は32 GB）、4 GB以上のVRAMを持つGPU、高度なAIツールには16 GB以上のVRAMとあるため、購入前に確認し、各ツールがどこで動くかもメーカーの説明で読んでください。「動作環境」の列はハイブリッドです。`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Windowsで長い動画を字幕付きクリップに`,
         content: [
-          `**AutoClipは、長い動画を字幕付きの短いクリップにするMITライセンスの無料アプリです。**[README](https://github.com/zhouxiaoka/autoclip)にはPythonとFFmpegを同梱したWindows 10/11 x64向けデスクトップアプリがあり、OllamaまたはLM StudioとWhisperまたはSenseVoiceを使ってオフラインで動かせ、カットとレンダリングはお使いのパソコン上で行われると書かれています。`,
+          `**AutoClipは、長い動画を字幕付きの短いクリップにするMITライセンスの無料アプリです。**[README](https://github.com/zhouxiaoka/autoclip)にはPythonとFFmpegを同梱したWindows 10/11 x64向けデスクトップアプリがあり、OllamaまたはLM StudioとWhisperまたはSenseVoiceを使ってオフラインで動かせ、カットとレンダリングはお使いのパソコン上で行われると書かれています。[v1.8.3のリリースノート](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3)によると、字幕のない動画では初回利用時に約220 MBのローカル文字起こしコンポーネントがダウンロードされます。`,
           `${factsLine('autoclip', 'ja', LABELS.ja)}`,
-          `署名付きのインストーラーが欲しい方には向きません。READMEによると、Windows x64版は署名されていません。また、クラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあるため、非公開の映像ではローカルモデルを選んでおいてください。`,
+          `署名付きのインストーラーが欲しい方には向きません。READMEによると、Windows x64版は署名されていません。また、クラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあります。さらに、メーカーが草案としている[プライバシーページ](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md)には、クラウドの視覚モデルはサンプリングしたフレームを受け取ること、匿名の利用状況の分析が有効でクラッシュレポートも初期設定でオンであること、どちらも設定でオフにできることが書かれているため、非公開の映像ではローカルモデルを選んでおいてください。`,
         ],
       },
       pick_concat: {
@@ -1428,14 +1428,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concatは無料の動画エディターで、コードはAGPL-3.0-or-laterです。**[README](https://github.com/jub0t/Concat)には、Windowsのx86_64ビルドがセットアップファイルと.msiで挙げられ、字幕モデルは設定から1回ダウンロードするとその後はオフラインで動き、無料のローカル音声、音声クローン、内蔵のMCPサーバーがあると書かれています。`,
           `${factsLine('concat', 'ja', LABELS.ja)}`,
-          `完成度の高い製品やArm版が欲しい方には向きません。READMEはConcatをベータ版とし、Arm版のビルドは一時停止中としています。Windows版は署名されていないため、READMEが示す公式の入手先である[concatapp.com](https://concatapp.com)とGitHub Releasesだけを使ってください。READMEは収益が一定額を超える場合に商用ライセンスを適用するとしています。`,
+          `完成度の高い製品やArm版が欲しい方には向きません。READMEはConcatをベータ版とし、Arm版のビルドは一時停止中としています。Windows版は署名されていないため、READMEが示す公式の入手先である[concatapp.com](https://concatapp.com)とGitHub Releasesだけを使ってください。READMEの収益上限はConcatのコードを使ったクローズドソース製品にのみ適用され、[LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md)はアプリを使うだけならAGPLのもとで無料だとしています。`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: ローカルのアップスケールと字幕を備えた無料ツールセット`,
         content: [
-          `**FrameShiftはGPL v3の無料のWindowsアプリで、FFmpegのツール、ローカルのAIアップスケール、Whisperによる字幕、背景除去を加えます。**[README](https://github.com/Gaurox/FrameShift)にはWindows 10/11 x64向けのスタンドアロンのダウンロードがあり、アップスケールはDirectMLでGPU上で動き、CPUにフォールバックし、モデルは必要に応じてダウンロードされると書かれています。`,
+          `**FrameShiftはGPL v3の無料のWindowsアプリで、FFmpegのツール、ローカルのAIアップスケール、Whisperによる字幕、画像の背景除去を加えます。**[README](https://github.com/Gaurox/FrameShift)にはWindows 10/11 x64向けのスタンドアロンのダウンロードがあり、アップスケールはDirectMLでGPU上で動き、CPUにフォールバックし、モデルは必要に応じてダウンロードされると書かれています。`,
           `${factsLine('frameshift', 'ja', LABELS.ja)}`,
           `商用の作業でBRIAの任意の背景除去モデルが必要な方には向きません。READMEによると、その公開ウェイトはCC BY-NC 4.0で非商用利用に限られ、BRIA 3.0にはNVIDIA CUDAが必要で、32 GB以上のVRAMが推奨されています。`,
         ],
@@ -1444,16 +1444,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: TensorRTとDirectMLに対応した無料のGPUアップスケーラー`,
         content: [
-          `**VapourkitはGPL-3.0の無料アプリで、VapourSynthとAIモデルを使い、Windows 10/11 x64またはLinuxで動画をアップスケール・高画質化します。**[README](https://github.com/Kim2091/vapourkit)には、NVIDIAの16シリーズ以降向けのTensorRT、DirectX 12に対応したAMD、Intel、NVIDIA GPU向けのDirectML、一部のAMDカード向けのMIGraphXが載り、8 GB以上のRAMと6 GB以上のVRAMが推奨されています。`,
+          `**VapourkitはGPL-3.0の無料アプリで、VapourSynthとAIモデルを使い、Windows 10/11 x64で動画をアップスケール・高画質化します。Linuxにはナイトリーのテスト版があります。**[README](https://github.com/Kim2091/vapourkit)には、NVIDIAの16シリーズ以降向けのTensorRT、DirectX 12に対応したAMD、Intel、NVIDIA GPU向けのDirectML、一部のAMDカード向けのMIGraphXが載り、8 GB以上のRAMと6 GB以上のVRAMが推奨されています。`,
           `${factsLine('vapourkit', 'ja', LABELS.ja)}`,
-          `ディスク容量に余裕がない方や、ワンクリックで導入したい方には向きません。READMEは空き容量としてNVIDIAで15 GB、それ以外のGPUで10 GBを求め、初回起動時に「Start Setup」の手順で依存ファイルをダウンロードします。モデルのライセンスについてREADMEはドキュメントを案内しているため、商用利用の前にお読みください。`,
+          `ディスク容量に余裕がない方や、ワンクリックで導入したい方には向きません。READMEは空き容量としてNVIDIAで15 GB、それ以外のGPUで10 GBを求め、初回起動時に「Start Setup」の手順で依存ファイルをダウンロードします。Vapourkitの[ドキュメント](https://www.vapourkit.app/models/licensing/)によると、同梱モデルの大半は非商用のCC BY-NC-SA 4.0なので、商用利用の前に各モデルを確認してください。`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: GPUの最低条件が示された有料のアップスケール`,
         content: [
-          `**Topaz VideoはWindowsとMac向けの有料の映像補正アプリです。**[メーカーのページ](https://www.topazlabs.com/topaz-video)には、アップスケール、ノイズ除去、フレーム補間、手ぶれ補正が載っており、ファイルがパソコンに残るローカルレンダリングと、クレジットを使う任意のクラウドモードが説明され、月払いと年払いのサブスクリプションが示されています。[システム要件](https://docs.topazlabs.com/topaz-video/system-requirements)は、最低条件としてWindows 10、16 GBのRAM、6 GB VRAMのNVIDIA、AMD、またはIntelの専用GPUを挙げています。`,
+          `**Topaz VideoはWindowsとMac向けの有料の映像補正アプリです。**[メーカーのページ](https://www.topazlabs.com/topaz-video)には、アップスケール、ノイズ除去、フレーム補間、手ぶれ補正が載っており、ファイルがパソコンに残るローカルレンダリングと、クレジットを使うクラウドレンダリングの選択肢が説明され、月払いと年払いのサブスクリプションが示されています。[1.8.0のリリース投稿](https://community.topazlabs.com/t/topaz-video-1-8-0/106153)は一部のモデルをクラウド専用としています。[システム要件](https://docs.topazlabs.com/topaz-video/system-requirements)は、最低条件としてWindows 10、16 GBのRAM、6 GB VRAMのNVIDIA、AMD、またはIntelの専用GPUを挙げ、アクティベーション、モデルのダウンロード、アップデート、クラウドレンダリングにはインターネット接続が必要だとしています。`,
           `${factsLine('topaz-video', 'ja', LABELS.ja)}`,
           `無料のツールが欲しい方、サブスクリプションを避けたい方、内蔵グラフィックスしかない方には向きません。要件のページには、専用のグラフィックスカードがないと実用的な速度で動く処理はごくわずかだとあります。`,
         ],
@@ -1470,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `作業内容、GPU、Windowsのバージョン、AIの動作場所で選ぶ`,
         items: [
           `**まず作業内容を決めます。**タイムライン編集、ショートクリップ作成、映像の高画質化はそれぞれ別の作業で、候補の多くはそのうち1つか2つをカバーします。`,
-          `**GPUとWindowsのバージョンを確認します。**制限はメーカー自身が示しています。ShotcutのダウンロードページはWindows 10ビルド1809を最低条件とし、KdenliveのGPU音声認識にはCUDA対応のNVIDIA GPUが必要で、VapourkitのDirectMLにはDirectX 12対応が必要、Topaz Videoは6 GB VRAMの専用GPUを挙げています。`,
+          `**GPUとWindowsのバージョンを確認します。**制限はメーカー自身が示しています。ShotcutのダウンロードページはWindows 10ビルド1809を最低条件とし、KdenliveのGPU音声認識にはCUDAに対応したGPUが必要で、VapourkitのDirectMLにはDirectX 12対応が必要、Topaz Videoは6 GB VRAMの専用GPUを挙げています。`,
           `**各AI処理がどこで動くかを確認します。**「動作環境」の列にはローカルまたはハイブリッドが表示されます。クラウドモードやクラウドのプロバイダーは多くの場合任意の設定なので、APIキーを入力したりクレジットを購入したりする前に設定ページを読んでください。`,
           `**最初のダウンロードを見込んでおきます。**Shotcutのリリースノートには音声モデルが同梱されないとあり、Kdenliveは約2 GBのWhisper用依存ファイルを案内し、Vapourkitは初回起動時に依存ファイルをダウンロードします。オンラインのうちに取得してください。`,
           `**署名の有無を確認します。**AutoClipとConcatのREADMEは、Windows版は署名されていないと述べています。メーカーのページまたはGitHub Releasesからのみダウンロードし、続行する前にSmartScreenの表示を読んでください。`,
@@ -1498,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある間違い`,
         items: [
           `**GPUの条件を確認する前にインストールする。**[Topaz Videoのシステム要件](https://docs.topazlabs.com/topaz-video/system-requirements)は最低条件として6 GB VRAMの専用GPUを挙げ、[VapourkitのREADME](https://github.com/Kim2091/vapourkit)はTensorRTについてNVIDIAの16シリーズ以降とドライバー580以降を挙げています。まずお使いのカードと照らし合わせてください。`,
-          `**「ローカル」をすべての設定に当てはまる約束だと考える。**「動作環境」の列とAI設定を確認してください。[AutoClipのREADME](https://github.com/zhouxiaoka/autoclip)には、クラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあり、[Topaz Videoのページ](https://www.topazlabs.com/topaz-video)にはクレジットを使う任意のクラウドモードが説明されています。`,
+          `**「ローカル」をすべての設定に当てはまる約束だと考える。**「動作環境」の列とAI設定を確認してください。[AutoClipのREADME](https://github.com/zhouxiaoka/autoclip)には、クラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあり、そのプライバシーページには匿名の利用状況の分析が初期設定で有効とあります。[Topaz Videoのページ](https://www.topazlabs.com/topaz-video)にはクレジットを使うクラウドレンダリングの選択肢が説明され、1.8.0のリリース投稿は一部のモデルをクラウド専用としています。`,
           `**音声モデルのダウンロード前にオフラインにする。**[Shotcutのリリースノート](https://www.shotcut.org/download/releasenotes/)によると、インストールにモデルは含まれません。オンラインのうちにダウンロードし、その後ネットワークを切って1つのクリップで試してください。`,
           `**出所の分からない署名なしインストーラーを実行する。**AutoClipとConcatのREADMEは、Windows版は署名されていないと述べています。メーカー自身のページまたはGitHub Releasesからのみダウンロードし、続行する前にSmartScreenの表示を読んでください。`,
           `**バックアップなしで編集する。**一括処理の前に元の映像とプロジェクトのコピーを残し、元ファイルを削除する前にアプリの出力先を確認してください。`,
@@ -1511,12 +1511,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `Windows向けのおすすめのローカルAI動画編集アプリは何ですか。`, a: `GPUと作業内容によります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve Studioは有料スイート、AutoClipは字幕付きクリップを作り、FrameShiftとVapourkitは手元のGPUでアップスケールし、Topaz Videoは有料の映像補正アプリです。それぞれの理由は上の候補に書いています。` },
-          { q: `これらの動画編集アプリにNVIDIA GPUは必要ですか。`, a: `すべてに必要なわけではありません。メーカーによると、KdenliveのGPU音声認識にはCUDA対応のNVIDIA GPUが必要で、VapourkitはNVIDIAの16シリーズ以降向けにTensorRTを、DirectX 12対応のAMD、Intel、NVIDIA GPU向けにDirectMLを挙げています。FrameShiftはDirectMLでアップスケールし、CPUにフォールバックします。Shotcutのリリースノートには音声認識向けのVulkan GPUオプションがあり、Topaz Videoは6 GB VRAMのNVIDIA、AMD、Intelの専用GPUを挙げています。` },
-          { q: `これらのWindows向け動画編集アプリのうち、無料なのはどれですか。`, a: `Shotcut、Kdenlive、AutoClip、Concat、FrameShift、Vapourkitは無料として記録されています。ConcatのREADMEは収益が一定額を超える場合に商用ライセンスを適用し、FrameShiftのREADMEは任意のBRIAウェイトに非商用の条件を付け、VapourkitのREADMEはモデルのライセンスについてドキュメントを案内しています。DaVinci Resolve StudioとTopaz Videoは有料で、Topaz Videoはサブスクリプションで販売されています。` },
+          { q: `これらの動画編集アプリにNVIDIA GPUは必要ですか。`, a: `すべてに必要なわけではありません。メーカーによると、KdenliveのGPU音声認識にはCUDAに対応したGPUが必要で、VapourkitはNVIDIAの16シリーズ以降向けにTensorRTを、DirectX 12対応のAMD、Intel、NVIDIA GPU向けにDirectMLを挙げています。FrameShiftはDirectMLでアップスケールし、CPUにフォールバックします。Shotcutのリリースノートには音声認識向けのVulkan GPUオプションがあり、Topaz Videoは6 GB VRAMのNVIDIA、AMD、Intelの専用GPUを挙げています。` },
+          { q: `これらのWindows向け動画編集アプリのうち、無料なのはどれですか。`, a: `Shotcut（公式サイトのダウンロード）、Kdenlive、AutoClip、Concat、FrameShift、Vapourkitは無料として記録されていますが、ShotcutのMicrosoft Store版は開発リーダーによると有料の選択肢です。ConcatのREADMEが収益上限を設けているのはConcatのコードを使ったクローズドソース製品だけでアプリの利用には適用されず、FrameShiftのREADMEは任意のBRIAウェイトに非商用の条件を付け、Vapourkitのドキュメントは同梱モデルの大半を非商用のCC BY-NC-SA 4.0としています。DaVinci Resolve StudioとTopaz Videoは有料で、Topaz Videoはサブスクリプションで販売されています。` },
           { q: `これらのアプリのうち、Arm版のWindowsで動くのはどれですか。`, a: `ShotcutのダウンロードページにはArm向けのインストーラーとzipが載っています。ConcatのREADMEはArm版のビルドを一時停止中としており、AutoClip、FrameShift、VapourkitのREADMEはx64のみを挙げています。Kdenlive、DaVinci Resolve Studio、Topaz Videoは、メーカーのページを開いて確認してください。` },
           { q: `WindowsでのローカルAI動画編集にインターネットは必要ですか。`, a: `多くの場合は1回だけです。アプリは初回に音声モデルや追加ファイルをダウンロードし、その後はローカルの処理を接続なしで動かせます。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのアプリはオンラインサービスも使えます。ご自身の環境を確かめるには、ダウンロード後にWi-Fiを切って1つの作業を実行してください。` },
           { q: `Premiere Pro、Clipchamp、CapCutはこのリストにありますか。`, a: `ありません。このリストはディレクトリにPromptQuorumのレビューがあるアプリが対象で、AdobeとMicrosoftのエディターとCapCutにはレビューがないため、PromptQuorumはそれらの情報を持たず、比較もしていません。` },
-          { q: `エディターのAIが自分のPCで動くのか、クラウドで動くのかはどう見分けますか。`, a: `メーカーのページと「動作環境」の列を読み、そのうえで試します。AI処理のためのクレジットのカウンターやアカウントへのサインインは確認の手がかりで、[Topaz Videoのページ](https://www.topazlabs.com/topaz-video)もクラウドモードのクレジットを説明しています。Wi-Fiを切ると止まる処理には接続が必要です。` },
+          { q: `エディターのAIが自分のPCで動くのか、クラウドで動くのかはどう見分けますか。`, a: `メーカーのページと「動作環境」の列を読み、そのうえで試します。AI処理のためのクレジットのカウンターやアカウントへのサインインは確認の手がかりで、[Topaz Videoのページ](https://www.topazlabs.com/topaz-video)もクラウドレンダリングのクレジットを説明しています。Wi-Fiを切ると止まる処理には接続が必要です。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することもありません。` },
         ],
       },
@@ -1656,12 +1656,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `先按任务选择，再核对 GPU 和 Windows 版本`,
         content: `**先确定任务，再确认应用的 Windows 版本与你的 GPU 和 Windows 版本相匹配。** 本页只针对 Windows；更广的选择见[全平台视频剪辑榜单](/zh/power-local-llm/best-local-ai-video-editing-apps)，下面每一行都给出建议最先试用的应用。`,
         items: [
-          `**带语音识别字幕、适合日常剪辑的免费编辑器：**${reviewLink('shotcut', 'zh')}；或者选 ${reviewLink('kdenlive', 'zh')}，其文档为 NVIDIA 显卡上的 GPU 语音识别提到了 CUDA。${reviewLink('concat', 'zh')} 是一款免费测试版编辑器，字幕在你自己的电脑上生成。`,
+          `**带语音识别字幕、适合日常剪辑的免费编辑器：**${reviewLink('shotcut', 'zh')}；或者选 ${reviewLink('kdenlive', 'zh')}，其文档称 GPU 语音识别需要支持 CUDA 的 GPU。${reviewLink('concat', 'zh')} 是一款免费测试版编辑器，字幕在你自己的电脑上生成。`,
           `**集调色、音频和 AI 工具于一体的付费套件：**${reviewLink('davinci-resolve-studio', 'zh')}。`,
           `**把长录像切成带字幕的短片：**${reviewLink('autoclip', 'zh')}。`,
-          `**用自己的 GPU 放大和修复视频：**${reviewLink('frameshift', 'zh')} 或 ${reviewLink('vapourkit', 'zh')}；处理动漫素材可看 ${reviewLink('the-anime-scripter', 'zh')}。`,
-          `**注明最低 GPU 要求的付费增强工具：**${reviewLink('topaz-video', 'zh')}；或 ${reviewLink('videoproc-converter-ai', 'zh')}，其厂商列出了 Intel QSV、NVIDIA CUDA 和 NVENC、AMD 与 Vulkan 加速。`,
-          `**由 Claude Code 或 Codex CLI 替你操作的编辑器：**${reviewLink('baocut', 'zh')}，其 README 列出了 Windows 的 CPU、CUDA 和 Vulkan 未签名安装包，并说明 GPU 推理尚未在硬件上测试。`,
+          `**用自己的 GPU 放大和修复视频：**${reviewLink('frameshift', 'zh')} 或 ${reviewLink('vapourkit', 'zh')}；处理动漫素材可看 ${reviewLink('the-anime-scripter', 'zh')}，其桌面应用在 DirectML、NCNN 和 CPU 上免费，其他 GPU 后端需要赞助才能解锁，而它的开源命令行工具则包含全部后端。`,
+          `**注明 GPU 要求的付费增强工具：**${reviewLink('topaz-video', 'zh')} 列出了 6 GB 显存的独立 GPU；或 ${reviewLink('videoproc-converter-ai', 'zh')}，其厂商列出了 Intel QSV、NVIDIA CUDA 和 NVENC、AMD 与 Vulkan 加速，并把支持 OpenGL 3.3 的集成或独立 GPU 列为最低要求。`,
+          `**由 Claude Code 或 Codex CLI 替你操作的编辑器：**${reviewLink('baocut', 'zh')}，它需要已登录的智能体引擎（如这两者之一）和你自己安装的 ffmpeg，其 README 列出了 Windows 的 CPU、CUDA 和 Vulkan 未签名安装包，并说明 GPU 推理尚未在硬件上测试。`,
           `**其他系统或条件：**[Mac](/zh/power-local-llm/best-local-ai-video-editing-apps-for-mac) 和[开源](/zh/power-local-llm/best-local-ai-video-editing-apps-open-source)视频剪辑榜单。`,
         ],
       },
@@ -1669,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: 提供安装包、便携版和 Arm 版本的免费编辑器`,
         content: [
-          `**Shotcut 是一款免费的开源视频编辑器，其[下载页面](https://www.shotcut.org/download/)为 Intel 或 AMD 上的 Windows 10 或 11 列出了安装包、便携 zip 和 Microsoft Store 版本，并为 Arm 提供安装包和 zip。**其[发布说明](https://www.shotcut.org/download/releasenotes/)描述了基于 whisper.cpp 的“字幕 > Speech to Text”功能、适用于 Windows 和 Linux 的 Vulkan GPU 选项，并提供模型下载器，因为安装包不再附带语音模型。`,
+          `**Shotcut 是一款免费的开源视频编辑器，其[下载页面](https://www.shotcut.org/download/)为 Intel 或 AMD 上的 Windows 10 或 11 列出了免费的安装包和免费的便携 zip，以及一个 Microsoft Store 版本，其主要开发者在[论坛帖子](https://forum.shotcut.org/t/microsoft-paid-version/24819)中称该版本是附带一周试用的付费选项，并为 Arm 提供安装包和 zip。**其[发布说明](https://www.shotcut.org/download/releasenotes/)描述了基于 whisper.cpp 的“字幕 > Speech to Text”功能、适用于 Windows 和 Linux 的 Vulkan GPU 选项，并提供模型下载器，因为安装包不再附带语音模型。`,
           `${factsLine('shotcut', 'zh', LABELS.zh)}`,
           `如果你用的 Windows 10 早于下载页面给出的最低版本 build 1809，或希望首次启动就能生成字幕、不想下载任何东西，就不适合：发布说明称需要先下载语音模型。`,
         ],
@@ -1678,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: 提供安装版和独立版的免费时间线编辑器`,
         content: [
-          `**Kdenlive 是一款免费的开源时间线编辑器，其[下载页面](https://kdenlive.org/download/)列出了适用于 Windows 10 或更新版本的安装版和独立版。**[厂商网站](https://kdenlive.org)列出了用于字幕的自动转写，[语音识别文档](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)提到 VOSK 和 Whisper 两种引擎，并称 GPU 识别需要支持 CUDA 的 NVIDIA GPU。`,
+          `**Kdenlive 是一款免费的开源时间线编辑器，其[下载页面](https://kdenlive.org/download/)列出了适用于 Windows 10 或更新版本的安装版和独立版。**[厂商网站](https://kdenlive.org)列出了用于字幕的自动转写，[语音识别文档](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)提到 VOSK 和 Whisper 两种引擎，并称 GPU 识别需要支持 CUDA 的 GPU。`,
           `${factsLine('kdenlive', 'zh', LABELS.zh)}`,
           `如果你希望不做任何设置就能生成字幕，就不适合：文档要求先安装 Python，首次切换到 Whisper 时 Kdenlive 会提示安装约 2 GB 的依赖，文档称 Whisper 在 CPU 上较慢。`,
         ],
@@ -1689,16 +1689,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio 是 Blackmagic Design 剪辑、调色和音频套件的付费版本，[厂商的 Studio 页面](https://www.blackmagicdesign.com/products/davinciresolve/studio)称它在 Windows 和 Linux 上针对 OpenCL 和 CUDA 做了充分优化。**[厂商的 AI 页面](https://www.blackmagicdesign.com/products/davinciresolve/ai)列出了 Neural Engine 工具，如智能重构、Super Scale 和魔法蒙版，称该引擎是跨平台的，并提到 Fairlight 音频工具中的人声隔离。`,
           `${factsLine('davinci-resolve-studio', 'zh', LABELS.zh)}`,
-          `如果你想要免费应用就不适合：Studio 是付费的，AI 页面把 Neural Engine 与 Studio 绑定在一起。该页面为 Windows 的系统要求链接了专门的技术规格，购买前请先核对，并阅读厂商说明，了解各工具在哪里运行，因为“运行方式”一列显示为混合。`,
+          `如果你想要免费应用就不适合：Studio 是付费的，AI 页面把 Neural Engine 与 Studio 绑定在一起。[厂商的 readme](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) 列出了 Windows 10 Creators Update、16 GB 内存（使用 Fusion 时 32 GB）、至少 4 GB 显存的 GPU，以及高级 AI 工具所需的至少 16 GB 显存，购买前请先核对，并阅读厂商说明，了解各工具在哪里运行，因为“运行方式”一列显示为混合。`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: 在 Windows 上把长视频切成带字幕的短片`,
         content: [
-          `**AutoClip 是一款采用 MIT 许可证的免费应用，能把长视频切成带字幕的短片。**其 [README](https://github.com/zhouxiaoka/autoclip) 列出了适用于 Windows 10 或 11 x64 的桌面应用，内置 Python 和 FFmpeg，并称可配合 Ollama 或 LM Studio 加上 Whisper 或 SenseVoice 离线运行，剪切和渲染在你的电脑上完成。`,
+          `**AutoClip 是一款采用 MIT 许可证的免费应用，能把长视频切成带字幕的短片。**其 [README](https://github.com/zhouxiaoka/autoclip) 列出了适用于 Windows 10 或 11 x64 的桌面应用，内置 Python 和 FFmpeg，并称可配合 Ollama 或 LM Studio 加上 Whisper 或 SenseVoice 离线运行，剪切和渲染在你的电脑上完成。[v1.8.3 发布说明](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3)称，没有字幕的视频会在首次使用时下载约 220 MB 的本地转写组件。`,
           `${factsLine('autoclip', 'zh', LABELS.zh)}`,
-          `如果你想要已签名的安装包就不适合：README 称 Windows x64 版本未签名。它还说明云端分析会发送转写文本、云端语音识别会上传音频，处理私密素材时请保持选用本地模型。`,
+          `如果你想要已签名的安装包就不适合：README 称 Windows x64 版本未签名。它还说明云端分析会发送转写文本、云端语音识别会上传音频；其[隐私页面](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md)（开发者标注为草稿）还说明，云端视觉模型会收到抽样画面，匿名使用统计处于启用状态、崩溃报告默认开启，两者都可在设置中关闭。处理私密素材时请保持选用本地模型。`,
         ],
       },
       pick_concat: {
@@ -1707,14 +1707,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat 是一款免费的视频编辑器，代码采用 AGPL-3.0-or-later 许可证。**其 [README](https://github.com/jub0t/Concat) 列出了以安装程序和 .msi 提供的 Windows x86_64 版本，称字幕模型在设置中下载一次后即可离线使用，并提到免费的本地语音、声音克隆和内置的 MCP 服务器。`,
           `${factsLine('concat', 'zh', LABELS.zh)}`,
-          `如果你想要成熟的正式产品或 Arm 版本就不适合：README 称 Concat 处于测试阶段，并说 Arm 版本的构建已暂停。其 Windows 版本未签名，请只使用它列出的官方来源，即 [concatapp.com](https://concatapp.com) 和 GitHub Releases；另请注意，README 规定收入超过一定门槛后适用商业许可证。`,
+          `如果你想要成熟的正式产品或 Arm 版本就不适合：README 称 Concat 处于测试阶段，并说 Arm 版本的构建已暂停。其 Windows 版本未签名，请只使用它列出的官方来源，即 [concatapp.com](https://concatapp.com) 和 GitHub Releases；另请注意，README 的收入上限只适用于基于 Concat 代码开发的闭源产品，而 [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) 称使用该应用本身在 AGPL 下免费。`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: 带本地放大和字幕功能的免费工具集`,
         content: [
-          `**FrameShift 是一款采用 GPL v3 的免费 Windows 应用，提供 FFmpeg 工具、本地 AI 放大、Whisper 字幕和背景移除。**其 [README](https://github.com/Gaurox/FrameShift) 把 Windows 10 和 11 x64 列为独立下载，称放大通过 DirectML 在 GPU 上运行并可回退到 CPU，模型按需下载。`,
+          `**FrameShift 是一款采用 GPL v3 的免费 Windows 应用，提供 FFmpeg 工具、本地 AI 放大、Whisper 字幕和图片背景移除。**其 [README](https://github.com/Gaurox/FrameShift) 把 Windows 10 和 11 x64 列为独立下载，称放大通过 DirectML 在 GPU 上运行并可回退到 CPU，模型按需下载。`,
           `${factsLine('frameshift', 'zh', LABELS.zh)}`,
           `如果你要把可选的 BRIA 背景移除模型用于商业工作就不适合：README 称其公开权重采用 CC BY-NC 4.0，仅限非商业用途，并且 BRIA 3.0 需要 NVIDIA CUDA，建议 32 GB 或更多显存。`,
         ],
@@ -1723,16 +1723,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: 支持 TensorRT 和 DirectML 的免费 GPU 放大工具`,
         content: [
-          `**Vapourkit 是一款采用 GPL-3.0 的免费应用，用 VapourSynth 和 AI 模型在 Windows 10 或 11 x64 或 Linux 上放大并增强视频。**其 [README](https://github.com/Kim2091/vapourkit) 为 NVIDIA 16 系列或更新的显卡列出了 TensorRT，为支持 DirectX 12 的 AMD、Intel 或 NVIDIA GPU 列出了 DirectML，并为部分 AMD 显卡列出了 MIGraphX，建议 8 GB 或更多内存和 6 GB 或更多显存。`,
+          `**Vapourkit 是一款采用 GPL-3.0 的免费应用，用 VapourSynth 和 AI 模型在 Windows 10 或 11 x64 上放大并增强视频，Linux 仅提供每夜测试版。**其 [README](https://github.com/Kim2091/vapourkit) 为 NVIDIA 16 系列或更新的显卡列出了 TensorRT，为支持 DirectX 12 的 AMD、Intel 或 NVIDIA GPU 列出了 DirectML，并为部分 AMD 显卡列出了 MIGraphX，建议 8 GB 或更多内存和 6 GB 或更多显存。`,
           `${factsLine('vapourkit', 'zh', LABELS.zh)}`,
-          `如果磁盘空间紧张，或想要一键安装就不适合：README 要求 NVIDIA 显卡有 15 GB 可用空间，其他 GPU 为 10 GB，首次启动会通过“Start Setup”步骤下载依赖。关于模型许可证，README 指向其文档，商用前请先阅读。`,
+          `如果磁盘空间紧张，或想要一键安装就不适合：README 要求 NVIDIA 显卡有 15 GB 可用空间，其他 GPU 为 10 GB，首次启动会通过“Start Setup”步骤下载依赖。Vapourkit 的[文档](https://www.vapourkit.app/models/licensing/)称，其内置模型大多采用非商业的 CC BY-NC-SA 4.0 许可证，商用前请逐个核对模型。`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: 注明最低 GPU 要求的付费画质放大工具`,
         content: [
-          `**Topaz Video 是适用于 Windows 和 Mac 的付费画质增强工具。**[厂商页面](https://www.topazlabs.com/topaz-video)列出了放大、降噪、帧插值和防抖，介绍了文件保留在你电脑上的本地渲染和使用积分的可选云端模式，并给出按月或按年计费的订阅方案。[系统要求](https://docs.topazlabs.com/topaz-video/system-requirements)把 Windows 10、16 GB 内存和 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU 列为最低配置。`,
+          `**Topaz Video 是适用于 Windows 和 Mac 的付费画质增强工具。**[厂商页面](https://www.topazlabs.com/topaz-video)列出了放大、降噪、帧插值和防抖，介绍了文件保留在你电脑上的本地渲染和使用积分的云端渲染选项，并给出按月或按年计费的订阅方案；厂商的 [1.8.0 发布帖](https://community.topazlabs.com/t/topaz-video-1-8-0/106153)把部分模型标为仅限云端。[系统要求](https://docs.topazlabs.com/topaz-video/system-requirements)把 Windows 10、16 GB 内存和 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU 列为最低配置，并称该应用在激活、下载模型、更新和云端渲染时需要联网。`,
           `${factsLine('topaz-video', 'zh', LABELS.zh)}`,
           `如果你想要免费工具、不想订阅，或只有集成显卡就不适合：系统要求页面称，没有独立显卡时，很少有处理能以可用的速度运行。`,
         ],
@@ -1749,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `按任务、GPU、Windows 版本和 AI 运行位置来选择`,
         items: [
           `**先明确任务。**时间线剪辑、制作短片和提升画质是不同的任务，大多数推荐只覆盖其中一两项。`,
-          `**核对 GPU 和 Windows 版本。**限制由厂商自己说明：Shotcut 的下载页面把 Windows 10 build 1809 列为最低版本，Kdenlive 的 GPU 语音识别需要支持 CUDA 的 NVIDIA GPU，Vapourkit 的 DirectML 需要支持 DirectX 12，Topaz Video 列出了 6 GB 显存的独立 GPU。`,
+          `**核对 GPU 和 Windows 版本。**限制由厂商自己说明：Shotcut 的下载页面把 Windows 10 build 1809 列为最低版本，Kdenlive 的 GPU 语音识别需要支持 CUDA 的 GPU，Vapourkit 的 DirectML 需要支持 DirectX 12，Topaz Video 列出了 6 GB 显存的独立 GPU。`,
           `**确认每一步 AI 在哪里运行。**“运行方式”一列显示本地或混合。云端模式或云端服务商通常是可选设置，粘贴 API 密钥或购买积分之前请先阅读设置页面。`,
           `**预留首次下载的时间。**Shotcut 的发布说明称语音模型不随安装包提供，Kdenlive 会提示安装约 2 GB 的 Whisper 依赖，Vapourkit 首次启动会下载依赖，请趁联网时下载。`,
           `**留意签名情况。**AutoClip 和 Concat 的 README 称其 Windows 版本未签名，请只从厂商页面或 GitHub Releases 下载，并在继续之前阅读 SmartScreen 提示。`,
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见错误`,
         items: [
           `**没核对 GPU 要求就安装。**[Topaz Video 的系统要求](https://docs.topazlabs.com/topaz-video/system-requirements)把 6 GB 显存的独立 GPU 列为最低配置，[Vapourkit 的 README](https://github.com/Kim2091/vapourkit) 为 TensorRT 列出了 NVIDIA 16 系列或更新的显卡及 580 或更新的驱动，请先拿你的显卡对照这两项。`,
-          `**把“本地”当成对所有设置的承诺。**请查看“运行方式”一列和 AI 设置：AutoClip 的 [README](https://github.com/zhouxiaoka/autoclip) 称云端分析会发送转写文本、云端语音识别会上传音频，[Topaz Video 的页面](https://www.topazlabs.com/topaz-video)则介绍了使用积分的可选云端模式。`,
+          `**把“本地”当成对所有设置的承诺。**请查看“运行方式”一列和 AI 设置：AutoClip 的 [README](https://github.com/zhouxiaoka/autoclip) 称云端分析会发送转写文本、云端语音识别会上传音频，其隐私页面称匿名使用统计默认启用，[Topaz Video 的页面](https://www.topazlabs.com/topaz-video)则介绍了使用积分的云端渲染选项，其 1.8.0 发布帖把部分模型标为仅限云端。`,
           `**在下载语音模型之前就断网。**据 [Shotcut 的发布说明](https://www.shotcut.org/download/releasenotes/)，安装包不含模型，请趁联网时下载，再断开网络测试一段短片。`,
           `**运行来源不明的未签名安装程序。**AutoClip 和 Concat 的 README 称其 Windows 版本未签名，请只从厂商自己的页面或 GitHub Releases 下载，并在继续之前阅读 SmartScreen 提示。`,
           `**没有备份就剪辑。**批量处理前请保留原始素材和项目副本，并在删除源文件之前确认应用把输出保存在哪里。`,
@@ -1790,12 +1790,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `Windows 上最好的本地 AI 视频剪辑应用是什么？`, a: `取决于你的 GPU 和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是付费套件，AutoClip 制作带字幕的短片，FrameShift 和 Vapourkit 用你自己的 GPU 放大画质，Topaz Video 是付费的画质增强工具。上面的推荐分别给出了理由。` },
-          { q: `这些视频剪辑应用需要 NVIDIA GPU 吗？`, a: `并非都需要。据厂商说明，Kdenlive 的 GPU 语音识别需要支持 CUDA 的 NVIDIA GPU，Vapourkit 为 NVIDIA 16 系列或更新的显卡列出 TensorRT，并为支持 DirectX 12 的 AMD、Intel 或 NVIDIA GPU 列出 DirectML，FrameShift 通过 DirectML 放大并可回退到 CPU，Shotcut 的发布说明介绍了用于语音转文字的 Vulkan GPU 选项，Topaz Video 列出了 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU。` },
-          { q: `这些 Windows 视频剪辑应用中哪些是免费的？`, a: `Shotcut、Kdenlive、AutoClip、Concat、FrameShift 和 Vapourkit 被记录为免费。Concat 的 README 规定收入超过一定门槛后适用商业许可证，FrameShift 的 README 为其可选的 BRIA 权重规定了非商业条款，Vapourkit 的 README 在模型许可证方面指向其文档。DaVinci Resolve Studio 和 Topaz Video 是付费的，Topaz Video 按订阅出售。` },
+          { q: `这些视频剪辑应用需要 NVIDIA GPU 吗？`, a: `并非都需要。据厂商说明，Kdenlive 的 GPU 语音识别需要支持 CUDA 的 GPU，Vapourkit 为 NVIDIA 16 系列或更新的显卡列出 TensorRT，并为支持 DirectX 12 的 AMD、Intel 或 NVIDIA GPU 列出 DirectML，FrameShift 通过 DirectML 放大并可回退到 CPU，Shotcut 的发布说明介绍了用于语音转文字的 Vulkan GPU 选项，Topaz Video 列出了 6 GB 显存的 NVIDIA、AMD 或 Intel 独立 GPU。` },
+          { q: `这些 Windows 视频剪辑应用中哪些是免费的？`, a: `Shotcut（官网下载）、Kdenlive、AutoClip、Concat、FrameShift 和 Vapourkit 被记录为免费，但 Shotcut 的 Microsoft Store 版本据其主要开发者称是付费选项。Concat 的 README 只对基于其代码的闭源产品设定收入上限，使用应用本身不受此限，FrameShift 的 README 为其可选的 BRIA 权重规定了非商业条款，Vapourkit 的文档称其内置模型大多采用非商业的 CC BY-NC-SA 4.0 许可证。DaVinci Resolve Studio 和 Topaz Video 是付费的，Topaz Video 按订阅出售。` },
           { q: `这些应用中哪些能在 Windows on Arm 上运行？`, a: `Shotcut 的下载页面列出了 Arm 安装包和 zip。Concat 的 README 称 Arm 版本的构建已暂停，AutoClip、FrameShift 和 Vapourkit 的 README 只列出 x64。Kdenlive、DaVinci Resolve Studio 和 Topaz Video 请打开厂商页面核对。` },
           { q: `在 Windows 上用本地 AI 剪辑视频需要联网吗？`, a: `通常只需要一次：应用首次使用时会下载语音模型，有时还会下载其他文件，之后本地步骤可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，混合型应用也可能使用在线服务。要检查自己的设置，请在下载后关闭 Wi-Fi 并运行一项任务。` },
           { q: `Premiere Pro、Clipchamp 或 CapCut 在这个榜单里吗？`, a: `不在。本榜单只涵盖目录中拥有 PromptQuorum 评测的应用，Adobe 和微软的编辑器以及 CapCut 没有评测，所以 PromptQuorum 没有它们的资料，也不做比较。` },
-          { q: `怎样判断编辑器的 AI 是在我的电脑上还是在云端运行？`, a: `阅读厂商页面和“运行方式”一列，然后实际测试。某一步 AI 需要积分计数或账号登录，是值得核对的信号，例如 [Topaz Video 的页面](https://www.topazlabs.com/topaz-video)就介绍了云端模式的积分；关闭 Wi-Fi 后就停下的步骤需要联网。` },
+          { q: `怎样判断编辑器的 AI 是在我的电脑上还是在云端运行？`, a: `阅读厂商页面和“运行方式”一列，然后实际测试。某一步 AI 需要积分计数或账号登录，是值得核对的信号，例如 [Topaz Video 的页面](https://www.topazlabs.com/topaz-video)就介绍了云端渲染的积分；关闭 Wi-Fi 后就停下的步骤需要联网。` },
           { q: `PromptQuorum 会从这些链接获利吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的链接也不会带来佣金。` },
         ],
       },
@@ -1935,12 +1935,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Elige primero por tarea y después por GPU y versión de Windows`,
         content: `**Elige primero la tarea y después comprueba que la versión para Windows de la app encaja con tu GPU y tu versión de Windows.** Esta página trata solo de Windows; la [lista de edición de video para todos los dispositivos](/es/power-local-llm/best-local-ai-video-editing-apps) tiene el panorama más amplio, y cada línea de abajo nombra la app que debes probar primero.`,
         items: [
-          `**Un editor gratuito para el día a día con subtítulos por reconocimiento de voz:** ${reviewLink('shotcut', 'es')}, o ${reviewLink('kdenlive', 'es')}, cuya documentación nombra CUDA para el reconocimiento con GPU en tarjetas NVIDIA. ${reviewLink('concat', 'es')} es un editor gratuito en beta con subtítulos creados en tu propio PC.`,
+          `**Un editor gratuito para el día a día con subtítulos por reconocimiento de voz:** ${reviewLink('shotcut', 'es')}, o ${reviewLink('kdenlive', 'es')}, cuya documentación dice que el reconocimiento con GPU necesita una GPU compatible con CUDA. ${reviewLink('concat', 'es')} es un editor gratuito en beta con subtítulos creados en tu propio PC.`,
           `**Una suite de pago para color, audio y herramientas de IA:** ${reviewLink('davinci-resolve-studio', 'es')}.`,
           `**Grabaciones largas convertidas en clips con subtítulos:** ${reviewLink('autoclip', 'es')}.`,
-          `**Escalar y restaurar video con tu propia GPU:** ${reviewLink('frameshift', 'es')} o ${reviewLink('vapourkit', 'es')}, y ${reviewLink('the-anime-scripter', 'es')} para material de anime.`,
-          `**Un mejorador de pago con un mínimo de GPU indicado:** ${reviewLink('topaz-video', 'es')}, o ${reviewLink('videoproc-converter-ai', 'es')}, cuyo fabricante menciona aceleración con Intel QSV, NVIDIA CUDA y NVENC, AMD y Vulkan.`,
-          `**Un editor que Claude Code o Codex CLI manejan por ti:** ${reviewLink('baocut', 'es')}, cuyo README indica paquetes para Windows con CPU, CUDA y Vulkan sin firmar y dice que la inferencia con GPU no se ha probado en hardware.`,
+          `**Escalar y restaurar video con tu propia GPU:** ${reviewLink('frameshift', 'es')} o ${reviewLink('vapourkit', 'es')}, y ${reviewLink('the-anime-scripter', 'es')} para material de anime, cuya app de escritorio es gratuita con DirectML, NCNN y CPU y pide un patrocinio para desbloquear sus otros motores de GPU, mientras que su herramienta de línea de comandos de código abierto los tiene todos.`,
+          `**Un mejorador de pago con un requisito de GPU indicado:** ${reviewLink('topaz-video', 'es')} indica una GPU dedicada con 6 GB de VRAM, o ${reviewLink('videoproc-converter-ai', 'es')}, cuyo fabricante menciona aceleración con Intel QSV, NVIDIA CUDA y NVENC, AMD y Vulkan y, como mínimo, una GPU integrada o dedicada compatible con OpenGL 3.3.`,
+          `**Un editor que Claude Code o Codex CLI manejan por ti:** ${reviewLink('baocut', 'es')}, que necesita un motor de agente con sesión iniciada como uno de esos dos y tu propio ffmpeg, y cuyo README indica paquetes para Windows con CPU, CUDA y Vulkan sin firmar y dice que la inferencia con GPU no se ha probado en hardware.`,
           `**Otro sistema o condición:** las listas de edición de video para [Mac](/es/power-local-llm/best-local-ai-video-editing-apps-for-mac) y de [código abierto](/es/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
         ],
       },
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: Editor gratuito con instalador, versión portátil y versión para Arm`,
         content: [
-          `**Shotcut es un editor de video gratuito y de código abierto cuya [página de descarga](https://www.shotcut.org/download/) indica, para Windows 10 u 11 en Intel o AMD, un instalador, un zip portátil y una versión de Microsoft Store, además de un instalador y un zip para Arm.** Sus [notas de versión](https://www.shotcut.org/download/releasenotes/) describen una función Subtítulos > Speech to Text basada en whisper.cpp, una opción de GPU con Vulkan para Windows y Linux, y un descargador de modelos porque la instalación no incluye ningún modelo de voz.`,
+          `**Shotcut es un editor de video gratuito y de código abierto cuya [página de descarga](https://www.shotcut.org/download/) indica, para Windows 10 u 11 en Intel o AMD, un instalador gratuito y un zip portátil gratuito, además de una copia de Microsoft Store que el desarrollador principal dice, en un [hilo del foro](https://forum.shotcut.org/t/microsoft-paid-version/24819), que es una opción de pago con una semana de prueba, y un instalador y un zip para Arm.** Sus [notas de versión](https://www.shotcut.org/download/releasenotes/) describen una función Subtítulos > Speech to Text basada en whisper.cpp, una opción de GPU con Vulkan para Windows y Linux, y un descargador de modelos porque la instalación no incluye ningún modelo de voz.`,
           `${factsLine('shotcut', 'es', LABELS.es)}`,
           `Descártalo si usas un Windows 10 anterior a la compilación 1809, que la página de descarga da como mínimo, o si necesitas subtítulos en el primer arranque sin descargar nada: según las notas de versión, primero hay que bajar un modelo de voz.`,
         ],
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: Editor de línea de tiempo gratuito con versión instalable e independiente`,
         content: [
-          `**Kdenlive es un editor de línea de tiempo gratuito y de código abierto, y su [página de descarga](https://kdenlive.org/download/) indica una versión instalable y otra independiente para Windows 10 o posterior.** [El sitio del fabricante](https://kdenlive.org) menciona la transcripción automática para subtítulos, y la [documentación de reconocimiento de voz](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nombra los motores VOSK y Whisper y dice que el reconocimiento con GPU necesita una GPU NVIDIA compatible con CUDA.`,
+          `**Kdenlive es un editor de línea de tiempo gratuito y de código abierto, y su [página de descarga](https://kdenlive.org/download/) indica una versión instalable y otra independiente para Windows 10 o posterior.** [El sitio del fabricante](https://kdenlive.org) menciona la transcripción automática para subtítulos, y la [documentación de reconocimiento de voz](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nombra los motores VOSK y Whisper y dice que el reconocimiento con GPU necesita una GPU compatible con CUDA.`,
           `${factsLine('kdenlive', 'es', LABELS.es)}`,
           `Descártalo si quieres subtítulos sin configurar nada: la documentación pide instalar Python, y Kdenlive ofrece unos 2 GB de dependencias la primera vez que cambias a Whisper, que la documentación describe como más lento en la CPU.`,
         ],
@@ -1968,16 +1968,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio es la edición de pago de la suite de edición, color y audio de Blackmagic Design, y [la página de Studio del fabricante](https://www.blackmagicdesign.com/products/davinciresolve/studio) dice que está plenamente optimizada para OpenCL y CUDA en Windows y Linux.** [La página de IA del fabricante](https://www.blackmagicdesign.com/products/davinciresolve/ai) enumera herramientas Neural Engine como el reencuadre inteligente, Super Scale y la máscara mágica, describe el motor como multiplataforma y añade el aislamiento de voz en las herramientas de audio Fairlight.`,
           `${factsLine('davinci-resolve-studio', 'es', LABELS.es)}`,
-          `Descártalo si quieres una app gratuita: Studio es de pago, y la página de IA vincula Neural Engine a Studio. La página enlaza sus propias especificaciones técnicas para los requisitos de Windows; consúltalas antes de comprar y lee las notas del fabricante sobre dónde se ejecuta cada herramienta, porque la columna «Ejecución» muestra Híbrido.`,
+          `Descártalo si quieres una app gratuita: Studio es de pago, y la página de IA vincula Neural Engine a Studio. El [readme del fabricante](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) indica Windows 10 Creators Update, 16 GB de memoria (32 GB con Fusion), una GPU con al menos 4 GB de VRAM y al menos 16 GB de VRAM para las herramientas de IA avanzadas; compruébalos antes de comprar y lee las notas del fabricante sobre dónde se ejecuta cada herramienta, porque la columna «Ejecución» muestra Híbrido.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Videos largos en clips con subtítulos en Windows`,
         content: [
-          `**AutoClip es una app gratuita con licencia MIT que convierte un video largo en clips cortos con subtítulos.** Su [README](https://github.com/zhouxiaoka/autoclip) indica una app de escritorio para Windows 10 u 11 x64 con Python y FFmpeg incluidos, y dice que funciona sin conexión con Ollama o LM Studio más Whisper o SenseVoice, mientras que el corte y el renderizado se hacen en tu ordenador.`,
+          `**AutoClip es una app gratuita con licencia MIT que convierte un video largo en clips cortos con subtítulos.** Su [README](https://github.com/zhouxiaoka/autoclip) indica una app de escritorio para Windows 10 u 11 x64 con Python y FFmpeg incluidos, y dice que funciona sin conexión con Ollama o LM Studio más Whisper o SenseVoice, mientras que el corte y el renderizado se hacen en tu ordenador. Según las [notas de la versión v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3), los videos sin subtítulos descargan en el primer uso un componente de transcripción local de unos 220 MB.`,
           `${factsLine('autoclip', 'es', LABELS.es)}`,
-          `Descártalo si quieres un instalador firmado: según el README, la versión de Windows x64 no está firmada. Además dice que el análisis en la nube envía el texto de la transcripción y que el reconocimiento de voz en la nube sube el audio; mantén por tanto modelos locales con material privado.`,
+          `Descártalo si quieres un instalador firmado: según el README, la versión de Windows x64 no está firmada. Además dice que el análisis en la nube envía el texto de la transcripción y que el reconocimiento de voz en la nube sube el audio, y su [página de privacidad](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), que el autor marca como borrador, añade que los modelos de visión en la nube reciben fotogramas muestreados y que las estadísticas de uso anónimas están activadas y los informes de fallos vienen activados por defecto, ambos desactivables en los ajustes; mantén por tanto modelos locales con material privado.`,
         ],
       },
       pick_concat: {
@@ -1986,14 +1986,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat es un editor de video gratuito cuyo código tiene licencia AGPL-3.0-or-later.** Su [README](https://github.com/jub0t/Concat) indica versiones de Windows x86_64 como archivo de instalación y como .msi, dice que los modelos de subtítulos se descargan una vez desde los ajustes y después funcionan sin conexión, y menciona una voz local gratuita, la clonación de voz y un servidor MCP integrado.`,
           `${factsLine('concat', 'es', LABELS.es)}`,
-          `Descártalo si quieres un producto terminado o una versión para Arm: el README habla de una beta y dice que las compilaciones para Arm están en pausa. Las versiones de Windows no están firmadas; usa solo las fuentes oficiales que cita, [concatapp.com](https://concatapp.com) y GitHub Releases, y ten en cuenta que el README aplica una licencia comercial por encima de un umbral de ingresos.`,
+          `Descártalo si quieres un producto terminado o una versión para Arm: el README habla de una beta y dice que las compilaciones para Arm están en pausa. Las versiones de Windows no están firmadas; usa solo las fuentes oficiales que cita, [concatapp.com](https://concatapp.com) y GitHub Releases, y ten en cuenta que el límite de ingresos del README solo afecta a los productos de código cerrado creados con el código de Concat, mientras que [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) dice que usar la app es gratis bajo la AGPL.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: Kit de herramientas gratuito con escalado y subtítulos locales`,
         content: [
-          `**FrameShift es una app de Windows gratuita con licencia GPL v3 que añade herramientas de FFmpeg, escalado local con IA, subtítulos con Whisper y eliminación de fondo.** Su [README](https://github.com/Gaurox/FrameShift) indica Windows 10 y 11 x64 como descarga independiente, dice que el escalado se ejecuta en la GPU mediante DirectML con la CPU como reserva, y que los modelos se descargan cuando hacen falta.`,
+          `**FrameShift es una app de Windows gratuita con licencia GPL v3 que añade herramientas de FFmpeg, escalado local con IA, subtítulos con Whisper y eliminación de fondo en imágenes.** Su [README](https://github.com/Gaurox/FrameShift) indica Windows 10 y 11 x64 como descarga independiente, dice que el escalado se ejecuta en la GPU mediante DirectML con la CPU como reserva, y que los modelos se descargan cuando hacen falta.`,
           `${factsLine('frameshift', 'es', LABELS.es)}`,
           `Descártalo si necesitas los modelos BRIA opcionales de eliminación de fondo para trabajo comercial: según el README, sus pesos públicos tienen licencia CC BY-NC 4.0, solo para uso no comercial, y BRIA 3.0 necesita NVIDIA CUDA y recomienda 32 GB o más de VRAM.`,
         ],
@@ -2002,16 +2002,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: Escalador de GPU gratuito con TensorRT y DirectML`,
         content: [
-          `**Vapourkit es una aplicación gratuita con licencia GPL-3.0 para escalar y mejorar video con VapourSynth y modelos de IA en Windows 10 u 11 x64 o en Linux.** Su [README](https://github.com/Kim2091/vapourkit) indica TensorRT para NVIDIA serie 16 o posterior, DirectML para GPU AMD, Intel o NVIDIA compatibles con DirectX 12 y MIGraphX para algunas tarjetas AMD, y recomienda 8 GB o más de RAM y 6 GB o más de VRAM.`,
+          `**Vapourkit es una aplicación gratuita con licencia GPL-3.0 para escalar y mejorar video con VapourSynth y modelos de IA en Windows 10 u 11 x64, con compilaciones de prueba nocturnas para Linux.** Su [README](https://github.com/Kim2091/vapourkit) indica TensorRT para NVIDIA serie 16 o posterior, DirectML para GPU AMD, Intel o NVIDIA compatibles con DirectX 12 y MIGraphX para algunas tarjetas AMD, y recomienda 8 GB o más de RAM y 6 GB o más de VRAM.`,
           `${factsLine('vapourkit', 'es', LABELS.es)}`,
-          `Descártalo si vas justo de espacio en disco o quieres una instalación con un clic: el README pide 15 GB libres en NVIDIA y 10 GB en otras GPU, y el primer arranque descarga dependencias mediante el paso «Start Setup». Para las licencias de los modelos, el README remite a su documentación; léela antes de un uso comercial.`,
+          `Descártalo si vas justo de espacio en disco o quieres una instalación con un clic: el README pide 15 GB libres en NVIDIA y 10 GB en otras GPU, y el primer arranque descarga dependencias mediante el paso «Start Setup». Según la [documentación](https://www.vapourkit.app/models/licensing/) de Vapourkit, la mayoría de los modelos incluidos tienen licencia CC BY-NC-SA 4.0, una licencia no comercial; revisa cada modelo antes de un uso comercial.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: Escalado de pago con un mínimo de GPU indicado`,
         content: [
-          `**Topaz Video es un mejorador de pago para Windows y Mac.** [La página del fabricante](https://www.topazlabs.com/topaz-video) menciona escalado, reducción de ruido, interpolación de fotogramas y estabilización, describe un renderizado local en el que los archivos se quedan en tu ordenador y un modo opcional en la nube que usa créditos, y muestra planes de suscripción con facturación mensual o anual. Los [requisitos del sistema](https://docs.topazlabs.com/topaz-video/system-requirements) indican como mínimo Windows 10, 16 GB de RAM y una GPU dedicada NVIDIA, AMD o Intel con 6 GB de VRAM.`,
+          `**Topaz Video es un mejorador de pago para Windows y Mac.** [La página del fabricante](https://www.topazlabs.com/topaz-video) menciona escalado, reducción de ruido, interpolación de fotogramas y estabilización, describe un renderizado local en el que los archivos se quedan en tu ordenador y una opción de renderizado en la nube que usa créditos, y muestra planes de suscripción con facturación mensual o anual; la [publicación de la versión 1.8.0](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) marca algunos modelos como solo en la nube. Los [requisitos del sistema](https://docs.topazlabs.com/topaz-video/system-requirements) indican como mínimo Windows 10, 16 GB de RAM y una GPU dedicada NVIDIA, AMD o Intel con 6 GB de VRAM, y dicen que la app necesita acceso a internet para la activación, la descarga de modelos, las actualizaciones y el renderizado en la nube.`,
           `${factsLine('topaz-video', 'es', LABELS.es)}`,
           `Descártalo si quieres una herramienta gratuita, no quieres suscripción o solo tienes gráficos integrados: la página de requisitos dice que muy pocos procesos funcionan a una velocidad útil sin una tarjeta gráfica dedicada.`,
         ],
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Elige por tarea, GPU, versión de Windows y lugar donde se ejecuta la IA`,
         items: [
           `**Nombra primero la tarea.** Editar en una línea de tiempo, crear clips cortos y mejorar la imagen son tareas distintas, y la mayoría de las opciones cubren una o dos.`,
-          `**Comprueba tu GPU y tu versión de Windows.** Los fabricantes indican sus propios límites: la página de descarga de Shotcut da como mínimo Windows 10 compilación 1809, el reconocimiento con GPU de Kdenlive necesita una GPU NVIDIA compatible con CUDA, DirectML en Vapourkit necesita compatibilidad con DirectX 12, y Topaz Video indica una GPU dedicada con 6 GB de VRAM.`,
+          `**Comprueba tu GPU y tu versión de Windows.** Los fabricantes indican sus propios límites: la página de descarga de Shotcut da como mínimo Windows 10 compilación 1809, el reconocimiento con GPU de Kdenlive necesita una GPU compatible con CUDA, DirectML en Vapourkit necesita compatibilidad con DirectX 12, y Topaz Video indica una GPU dedicada con 6 GB de VRAM.`,
           `**Comprueba dónde se ejecuta cada paso de IA.** La columna «Ejecución» muestra Local o Híbrido. Un modo en la nube o un proveedor en la nube suele ser un ajuste opcional; lee por tanto la página de configuración antes de pegar una clave de API o comprar créditos.`,
           `**Cuenta con las primeras descargas.** Las notas de versión de Shotcut dicen que el modelo de voz no se incluye, Kdenlive ofrece unos 2 GB de dependencias de Whisper y el primer arranque de Vapourkit descarga dependencias; bájalas mientras tengas conexión.`,
           `**Mira si la versión está firmada.** Los README de AutoClip y de Concat dicen que sus versiones para Windows no están firmadas; descárgalas solo desde la página del fabricante o GitHub Releases y lee el aviso de SmartScreen antes de continuar.`,
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Errores frecuentes`,
         items: [
           `**Instalar antes de comprobar la línea de la GPU.** Los [requisitos de Topaz Video](https://docs.topazlabs.com/topaz-video/system-requirements) indican como mínimo una GPU dedicada con 6 GB de VRAM, y el [README de Vapourkit](https://github.com/Kim2091/vapourkit) indica para TensorRT NVIDIA serie 16 o posterior con el controlador 580 o posterior; compara primero ambos con tu tarjeta.`,
-          `**Tomar «local» como una promesa válida para todos los ajustes.** Revisa la columna «Ejecución» y los ajustes de IA: según el [README de AutoClip](https://github.com/zhouxiaoka/autoclip), el análisis en la nube envía el texto de la transcripción y el reconocimiento de voz en la nube sube el audio, y la [página de Topaz Video](https://www.topazlabs.com/topaz-video) describe un modo opcional en la nube que usa créditos.`,
+          `**Tomar «local» como una promesa válida para todos los ajustes.** Revisa la columna «Ejecución» y los ajustes de IA: según el [README de AutoClip](https://github.com/zhouxiaoka/autoclip), el análisis en la nube envía el texto de la transcripción y el reconocimiento de voz en la nube sube el audio, su página de privacidad añade que las estadísticas de uso anónimas están activadas por defecto, y la [página de Topaz Video](https://www.topazlabs.com/topaz-video) describe una opción de renderizado en la nube que usa créditos, mientras que su publicación de la versión 1.8.0 marca algunos modelos como solo en la nube.`,
           `**Desconectarte antes de descargar el modelo de voz.** Según las [notas de versión de Shotcut](https://www.shotcut.org/download/releasenotes/), la instalación no incluye ningún modelo; descárgalo con conexión y después prueba un clip sin red.`,
           `**Ejecutar un instalador sin firmar de origen desconocido.** Los README de AutoClip y de Concat dicen que sus versiones para Windows no están firmadas; descárgalas solo desde la página del fabricante o GitHub Releases y lee el aviso de SmartScreen antes de continuar.`,
           `**Editar sin copia de seguridad.** Conserva el material original y una copia del proyecto antes de cualquier trabajo por lotes, y comprueba dónde guarda una app su resultado antes de borrar un archivo de origen.`,
@@ -2069,12 +2069,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor app de edición de video con IA local para Windows?`, a: `Depende de tu GPU y de la tarea. Shotcut y Kdenlive son los editores gratuitos con subtítulos por reconocimiento de voz, DaVinci Resolve Studio es la suite de pago, AutoClip crea clips con subtítulos, FrameShift y Vapourkit escalan con tu propia GPU, y Topaz Video es el mejorador de pago. Las opciones de arriba dan el motivo de cada una.` },
-          { q: `¿Necesito una GPU NVIDIA para estas apps de edición de video?`, a: `No para todas. Según los fabricantes, el reconocimiento con GPU de Kdenlive necesita una GPU NVIDIA compatible con CUDA, Vapourkit indica TensorRT para NVIDIA serie 16 o posterior y DirectML para GPU AMD, Intel o NVIDIA compatibles con DirectX 12, FrameShift escala mediante DirectML con la CPU como reserva, las notas de versión de Shotcut describen una opción de GPU con Vulkan para Speech to Text, y Topaz Video indica una GPU dedicada NVIDIA, AMD o Intel con 6 GB de VRAM.` },
-          { q: `¿Cuáles de estas apps de edición para Windows son gratuitas?`, a: `Shotcut, Kdenlive, AutoClip, Concat, FrameShift y Vapourkit figuran como gratuitas. El README de Concat aplica una licencia comercial por encima de un umbral de ingresos, el de FrameShift da a sus pesos BRIA opcionales condiciones no comerciales y el de Vapourkit remite a su documentación para las licencias de los modelos. DaVinci Resolve Studio y Topaz Video son de pago, y Topaz Video se vende por suscripción.` },
+          { q: `¿Necesito una GPU NVIDIA para estas apps de edición de video?`, a: `No para todas. Según los fabricantes, el reconocimiento con GPU de Kdenlive necesita una GPU compatible con CUDA, Vapourkit indica TensorRT para NVIDIA serie 16 o posterior y DirectML para GPU AMD, Intel o NVIDIA compatibles con DirectX 12, FrameShift escala mediante DirectML con la CPU como reserva, las notas de versión de Shotcut describen una opción de GPU con Vulkan para Speech to Text, y Topaz Video indica una GPU dedicada NVIDIA, AMD o Intel con 6 GB de VRAM.` },
+          { q: `¿Cuáles de estas apps de edición para Windows son gratuitas?`, a: `Shotcut (descarga desde su sitio), Kdenlive, AutoClip, Concat, FrameShift y Vapourkit figuran como gratuitas, mientras que la copia de Microsoft Store de Shotcut es una opción de pago, según su desarrollador principal. El README de Concat fija un límite de ingresos solo para productos de código cerrado creados con su código, no para usar la app, el de FrameShift da a sus pesos BRIA opcionales condiciones no comerciales y la documentación de Vapourkit dice que la mayoría de los modelos incluidos tienen licencia CC BY-NC-SA 4.0, una licencia no comercial. DaVinci Resolve Studio y Topaz Video son de pago, y Topaz Video se vende por suscripción.` },
           { q: `¿Cuáles de estas apps funcionan en Windows sobre Arm?`, a: `La página de descarga de Shotcut indica un instalador y un zip para Arm. El README de Concat dice que las compilaciones para Arm están en pausa, y los README de AutoClip, FrameShift y Vapourkit indican solo x64. Para Kdenlive, DaVinci Resolve Studio y Topaz Video, abre la página del fabricante y compruébalo.` },
           { q: `¿La edición de video con IA local en Windows necesita internet?`, a: `Normalmente una vez: las apps descargan modelos de voz, y a veces otros archivos, en el primer uso, y después los pasos locales pueden funcionar sin conexión. La columna «Ejecución» muestra Local o Híbrido, y una app híbrida también puede usar servicios en línea. Para comprobar tu propia configuración, apaga el Wi-Fi tras la descarga y ejecuta una tarea.` },
           { q: `¿Están Premiere Pro, Clipchamp o CapCut en esta lista?`, a: `No. Esta lista cubre las apps que tienen una reseña de PromptQuorum en el directorio, y los editores de Adobe y Microsoft y CapCut no la tienen, así que PromptQuorum no tiene datos sobre ellos y no los compara.` },
-          { q: `¿Cómo sé si la IA de un editor se ejecuta en mi PC o en la nube?`, a: `Lee la página del fabricante y la columna «Ejecución», y después pruébalo. Un contador de créditos o un inicio de sesión para un paso de IA es una pista que conviene comprobar, como la [página de Topaz Video](https://www.topazlabs.com/topaz-video), que describe créditos para su modo en la nube; un paso que se detiene con el Wi-Fi apagado necesita conexión.` },
+          { q: `¿Cómo sé si la IA de un editor se ejecuta en mi PC o en la nube?`, a: `Lee la página del fabricante y la columna «Ejecución», y después pruébalo. Un contador de créditos o un inicio de sesión para un paso de IA es una pista que conviene comprobar, como la [página de Topaz Video](https://www.topazlabs.com/topaz-video), que describe créditos para su renderizado en la nube; un paso que se detiene con el Wi-Fi apagado necesita conexión.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `En el momento de escribir esto, PromptQuorum no tiene ninguna relación de afiliación con las apps de esta página, y ningún enlace de aquí genera comisión.` },
         ],
       },
@@ -2214,12 +2214,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Escolha primeiro pela tarefa e depois pela GPU e pela versão do Windows`,
         content: `**Escolha primeiro a tarefa e depois confirme que a versão para Windows do app combina com a sua GPU e a sua versão do Windows.** Esta página trata só do Windows; a [lista de edição de vídeo para todos os dispositivos](/pt/power-local-llm/best-local-ai-video-editing-apps) tem o panorama mais amplo, e cada linha abaixo nomeia o app que você deve testar primeiro.`,
         items: [
-          `**Um editor gratuito para o dia a dia, com legendas por reconhecimento de voz:** ${reviewLink('shotcut', 'pt')}, ou ${reviewLink('kdenlive', 'pt')}, cuja documentação cita CUDA para o reconhecimento por GPU em placas NVIDIA. O ${reviewLink('concat', 'pt')} é um editor gratuito em beta com legendas criadas no seu próprio PC.`,
+          `**Um editor gratuito para o dia a dia, com legendas por reconhecimento de voz:** ${reviewLink('shotcut', 'pt')}, ou ${reviewLink('kdenlive', 'pt')}, cuja documentação diz que o reconhecimento por GPU exige uma GPU compatível com CUDA. O ${reviewLink('concat', 'pt')} é um editor gratuito em beta com legendas criadas no seu próprio PC.`,
           `**Uma suíte paga para cor, áudio e ferramentas de IA:** ${reviewLink('davinci-resolve-studio', 'pt')}.`,
           `**Gravações longas viradas clipes legendados:** ${reviewLink('autoclip', 'pt')}.`,
-          `**Ampliar e restaurar vídeo com a sua própria GPU:** ${reviewLink('frameshift', 'pt')} ou ${reviewLink('vapourkit', 'pt')}, e ${reviewLink('the-anime-scripter', 'pt')} para material de anime.`,
-          `**Um melhorador pago com mínimo de GPU indicado:** ${reviewLink('topaz-video', 'pt')}, ou ${reviewLink('videoproc-converter-ai', 'pt')}, cujo fabricante cita aceleração com Intel QSV, NVIDIA CUDA e NVENC, AMD e Vulkan.`,
-          `**Um editor que o Claude Code ou o Codex CLI operam por você:** ${reviewLink('baocut', 'pt')}, cujo README lista pacotes para Windows com CPU, CUDA e Vulkan sem assinatura e diz que a inferência por GPU não foi testada em hardware.`,
+          `**Ampliar e restaurar vídeo com a sua própria GPU:** ${reviewLink('frameshift', 'pt')} ou ${reviewLink('vapourkit', 'pt')}, e ${reviewLink('the-anime-scripter', 'pt')} para material de anime, cujo app de desktop é gratuito com DirectML, NCNN e CPU e pede um patrocínio para liberar os outros back-ends de GPU, enquanto a ferramenta de linha de comando de código aberto tem todos eles.`,
+          `**Um melhorador pago com exigência de GPU indicada:** ${reviewLink('topaz-video', 'pt')} indica uma GPU dedicada com 6 GB de VRAM, ou ${reviewLink('videoproc-converter-ai', 'pt')}, cujo fabricante cita aceleração com Intel QSV, NVIDIA CUDA e NVENC, AMD e Vulkan e, como mínimo, uma GPU integrada ou dedicada compatível com OpenGL 3.3.`,
+          `**Um editor que o Claude Code ou o Codex CLI operam por você:** ${reviewLink('baocut', 'pt')}, que precisa de um motor de agente com login feito, como um desses dois, e do seu próprio ffmpeg, e cujo README lista pacotes para Windows com CPU, CUDA e Vulkan sem assinatura e diz que a inferência por GPU não foi testada em hardware.`,
           `**Outro sistema ou condição:** as listas de edição de vídeo para [Mac](/pt/power-local-llm/best-local-ai-video-editing-apps-for-mac) e de [código aberto](/pt/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
         ],
       },
@@ -2227,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: Editor gratuito com instalador, versão portátil e versão para Arm`,
         content: [
-          `**O Shotcut é um editor de vídeo gratuito e de código aberto cuja [página de download](https://www.shotcut.org/download/) lista, para Windows 10 ou 11 em Intel ou AMD, um instalador, um zip portátil e uma versão da Microsoft Store, além de um instalador e um zip para Arm.** As [notas de versão](https://www.shotcut.org/download/releasenotes/) descrevem uma função Legendas > Speech to Text baseada em whisper.cpp, uma opção de GPU com Vulkan para Windows e Linux, e um baixador de modelos, porque a instalação não traz nenhum modelo de voz.`,
+          `**O Shotcut é um editor de vídeo gratuito e de código aberto cuja [página de download](https://www.shotcut.org/download/) lista, para Windows 10 ou 11 em Intel ou AMD, um instalador gratuito e um zip portátil gratuito, além de uma cópia da Microsoft Store que o desenvolvedor principal diz, em um [tópico do fórum](https://forum.shotcut.org/t/microsoft-paid-version/24819), ser uma opção paga com uma semana de teste, e um instalador e um zip para Arm.** As [notas de versão](https://www.shotcut.org/download/releasenotes/) descrevem uma função Legendas > Speech to Text baseada em whisper.cpp, uma opção de GPU com Vulkan para Windows e Linux, e um baixador de modelos, porque a instalação não traz nenhum modelo de voz.`,
           `${factsLine('shotcut', 'pt', LABELS.pt)}`,
           `Pule se você usa um Windows 10 anterior à compilação 1809, que a página de download dá como mínimo, ou se precisa de legendas já no primeiro uso, sem baixar nada: segundo as notas de versão, é preciso baixar antes um modelo de voz.`,
         ],
@@ -2236,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: Editor de linha do tempo gratuito com versão instalável e independente`,
         content: [
-          `**O Kdenlive é um editor de linha do tempo gratuito e de código aberto, e a sua [página de download](https://kdenlive.org/download/) lista uma versão instalável e outra independente para Windows 10 ou mais recente.** O [site do fabricante](https://kdenlive.org) cita a transcrição automática para legendas, e a [documentação de reconhecimento de voz](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nomeia os motores VOSK e Whisper e diz que o reconhecimento por GPU exige uma GPU NVIDIA compatível com CUDA.`,
+          `**O Kdenlive é um editor de linha do tempo gratuito e de código aberto, e a sua [página de download](https://kdenlive.org/download/) lista uma versão instalável e outra independente para Windows 10 ou mais recente.** O [site do fabricante](https://kdenlive.org) cita a transcrição automática para legendas, e a [documentação de reconhecimento de voz](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) nomeia os motores VOSK e Whisper e diz que o reconhecimento por GPU exige uma GPU compatível com CUDA.`,
           `${factsLine('kdenlive', 'pt', LABELS.pt)}`,
           `Pule se você quer legendas sem configurar nada: a documentação pede para instalar o Python, e o Kdenlive oferece cerca de 2 GB de dependências na primeira vez que você muda para o Whisper, que a documentação descreve como mais lento na CPU.`,
         ],
@@ -2247,16 +2247,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O DaVinci Resolve Studio é a edição paga da suíte de edição, cor e áudio da Blackmagic Design, e [a página do Studio do fabricante](https://www.blackmagicdesign.com/products/davinciresolve/studio) diz que ele é totalmente otimizado para OpenCL e CUDA no Windows e no Linux.** [A página de IA do fabricante](https://www.blackmagicdesign.com/products/davinciresolve/ai) lista ferramentas do Neural Engine, como reenquadramento inteligente, Super Scale e máscara mágica, descreve o motor como multiplataforma e acrescenta o isolamento de voz nas ferramentas de áudio Fairlight.`,
           `${factsLine('davinci-resolve-studio', 'pt', LABELS.pt)}`,
-          `Pule se você quer um app gratuito: o Studio é pago, e a página de IA associa o Neural Engine ao Studio. A página linka as próprias especificações técnicas para os requisitos do Windows; consulte-as antes de comprar e leia as notas do fabricante sobre onde cada ferramenta roda, porque a coluna “Execução” mostra Híbrido.`,
+          `Pule se você quer um app gratuito: o Studio é pago, e a página de IA associa o Neural Engine ao Studio. O [readme do fabricante](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) lista Windows 10 Creators Update, 16 GB de memória (32 GB com o Fusion), uma GPU com pelo menos 4 GB de VRAM e pelo menos 16 GB de VRAM para as ferramentas de IA avançadas; confira isso antes de comprar e leia as notas do fabricante sobre onde cada ferramenta roda, porque a coluna “Execução” mostra Híbrido.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Vídeos longos em clipes legendados no Windows`,
         content: [
-          `**O AutoClip é um app gratuito com licença MIT que transforma um vídeo longo em clipes curtos com legendas.** O [README](https://github.com/zhouxiaoka/autoclip) cita um app de desktop para Windows 10 ou 11 x64 com Python e FFmpeg incluídos e diz que ele roda offline com Ollama ou LM Studio mais Whisper ou SenseVoice, enquanto o corte e a renderização acontecem no seu computador.`,
+          `**O AutoClip é um app gratuito com licença MIT que transforma um vídeo longo em clipes curtos com legendas.** O [README](https://github.com/zhouxiaoka/autoclip) cita um app de desktop para Windows 10 ou 11 x64 com Python e FFmpeg incluídos e diz que ele roda offline com Ollama ou LM Studio mais Whisper ou SenseVoice, enquanto o corte e a renderização acontecem no seu computador. Segundo as [notas da versão v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3), vídeos sem legendas baixam no primeiro uso um componente de transcrição local de cerca de 220 MB.`,
           `${factsLine('autoclip', 'pt', LABELS.pt)}`,
-          `Pule se você quer um instalador assinado: segundo o README, a versão para Windows x64 não é assinada. Ele também diz que a análise na nuvem envia o texto da transcrição e que o reconhecimento de voz na nuvem envia o áudio; por isso, mantenha modelos locais com material privado.`,
+          `Pule se você quer um instalador assinado: segundo o README, a versão para Windows x64 não é assinada. Ele também diz que a análise na nuvem envia o texto da transcrição e que o reconhecimento de voz na nuvem envia o áudio, e a [página de privacidade](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md), que o autor marca como rascunho, acrescenta que os modelos de visão na nuvem recebem quadros amostrados e que as estatísticas de uso anônimas estão ativadas e os relatórios de falha vêm ativados por padrão, ambos desativáveis nas configurações; por isso, mantenha modelos locais com material privado.`,
         ],
       },
       pick_concat: {
@@ -2265,14 +2265,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Concat é um editor de vídeo gratuito cujo código tem licença AGPL-3.0-or-later.** O [README](https://github.com/jub0t/Concat) cita versões para Windows x86_64 como arquivo de instalação e como .msi, diz que os modelos de legenda são baixados uma vez nas configurações e depois funcionam offline, e menciona uma voz local gratuita, clonagem de voz e um servidor MCP integrado.`,
           `${factsLine('concat', 'pt', LABELS.pt)}`,
-          `Pule se você quer um produto acabado ou uma versão para Arm: o README fala em beta e diz que as compilações para Arm estão pausadas. As versões para Windows não são assinadas; use só as fontes oficiais que ele cita, [concatapp.com](https://concatapp.com) e GitHub Releases, e note que o README aplica uma licença comercial acima de um limite de receita.`,
+          `Pule se você quer um produto acabado ou uma versão para Arm: o README fala em beta e diz que as compilações para Arm estão pausadas. As versões para Windows não são assinadas; use só as fontes oficiais que ele cita, [concatapp.com](https://concatapp.com) e GitHub Releases, e note que o limite de receita do README vale só para produtos de código fechado feitos com o código do Concat, enquanto o [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) diz que usar o app é gratuito sob a AGPL.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: Kit de ferramentas gratuito com ampliação e legendas locais`,
         content: [
-          `**O FrameShift é um app gratuito para Windows com licença GPL v3 que acrescenta ferramentas do FFmpeg, ampliação local com IA, legendas com Whisper e remoção de fundo.** O [README](https://github.com/Gaurox/FrameShift) cita Windows 10 e 11 x64 como download independente, diz que a ampliação roda na GPU via DirectML com a CPU como reserva, e que os modelos são baixados quando necessário.`,
+          `**O FrameShift é um app gratuito para Windows com licença GPL v3 que acrescenta ferramentas do FFmpeg, ampliação local com IA, legendas com Whisper e remoção de fundo de imagens.** O [README](https://github.com/Gaurox/FrameShift) cita Windows 10 e 11 x64 como download independente, diz que a ampliação roda na GPU via DirectML com a CPU como reserva, e que os modelos são baixados quando necessário.`,
           `${factsLine('frameshift', 'pt', LABELS.pt)}`,
           `Pule se você precisa dos modelos BRIA opcionais de remoção de fundo para trabalho comercial: segundo o README, os pesos públicos deles têm licença CC BY-NC 4.0, só para uso não comercial, e o BRIA 3.0 exige NVIDIA CUDA e recomenda 32 GB ou mais de VRAM.`,
         ],
@@ -2281,16 +2281,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: Ampliador de GPU gratuito com TensorRT e DirectML`,
         content: [
-          `**O Vapourkit é um aplicativo gratuito com licença GPL-3.0 para ampliar e melhorar vídeos com VapourSynth e modelos de IA no Windows 10 ou 11 x64 ou no Linux.** O [README](https://github.com/Kim2091/vapourkit) cita TensorRT para NVIDIA série 16 ou mais recente, DirectML para GPUs AMD, Intel ou NVIDIA compatíveis com DirectX 12 e MIGraphX para algumas placas AMD, e recomenda 8 GB ou mais de RAM e 6 GB ou mais de VRAM.`,
+          `**O Vapourkit é um aplicativo gratuito com licença GPL-3.0 para ampliar e melhorar vídeos com VapourSynth e modelos de IA no Windows 10 ou 11 x64, com compilações de teste noturnas para Linux.** O [README](https://github.com/Kim2091/vapourkit) cita TensorRT para NVIDIA série 16 ou mais recente, DirectML para GPUs AMD, Intel ou NVIDIA compatíveis com DirectX 12 e MIGraphX para algumas placas AMD, e recomenda 8 GB ou mais de RAM e 6 GB ou mais de VRAM.`,
           `${factsLine('vapourkit', 'pt', LABELS.pt)}`,
-          `Pule se o espaço em disco é curto ou se você quer instalação com um clique: o README pede 15 GB livres em NVIDIA e 10 GB em outras GPUs, e a primeira abertura baixa dependências pela etapa “Start Setup”. Para as licenças dos modelos, o README remete à documentação; leia-a antes de um uso comercial.`,
+          `Pule se o espaço em disco é curto ou se você quer instalação com um clique: o README pede 15 GB livres em NVIDIA e 10 GB em outras GPUs, e a primeira abertura baixa dependências pela etapa “Start Setup”. Segundo a [documentação](https://www.vapourkit.app/models/licensing/) do Vapourkit, a maioria dos modelos incluídos tem licença CC BY-NC-SA 4.0, uma licença não comercial; confira cada modelo antes de um uso comercial.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: Ampliação paga com mínimo de GPU indicado`,
         content: [
-          `**O Topaz Video é um melhorador pago para Windows e Mac.** [A página do fabricante](https://www.topazlabs.com/topaz-video) cita ampliação, redução de ruído, interpolação de quadros e estabilização, descreve a renderização local, em que os arquivos ficam no seu computador, e um modo opcional na nuvem que usa créditos, e mostra planos de assinatura com cobrança mensal ou anual. Os [requisitos do sistema](https://docs.topazlabs.com/topaz-video/system-requirements) indicam como mínimo Windows 10, 16 GB de RAM e uma GPU dedicada NVIDIA, AMD ou Intel com 6 GB de VRAM.`,
+          `**O Topaz Video é um melhorador pago para Windows e Mac.** [A página do fabricante](https://www.topazlabs.com/topaz-video) cita ampliação, redução de ruído, interpolação de quadros e estabilização, descreve a renderização local, em que os arquivos ficam no seu computador, e uma opção de renderização na nuvem que usa créditos, e mostra planos de assinatura com cobrança mensal ou anual; a [publicação da versão 1.8.0](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) marca alguns modelos como exclusivos da nuvem. Os [requisitos do sistema](https://docs.topazlabs.com/topaz-video/system-requirements) indicam como mínimo Windows 10, 16 GB de RAM e uma GPU dedicada NVIDIA, AMD ou Intel com 6 GB de VRAM, e dizem que o app precisa de acesso à internet para ativação, download de modelos, atualizações e renderização na nuvem.`,
           `${factsLine('topaz-video', 'pt', LABELS.pt)}`,
           `Pule se você quer uma ferramenta gratuita, não quer assinatura ou só tem vídeo integrado: a página de requisitos diz que pouquíssimos processos rodam em velocidade utilizável sem uma placa de vídeo dedicada.`,
         ],
@@ -2307,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Escolha por tarefa, GPU, versão do Windows e lugar onde a IA roda`,
         items: [
           `**Dê nome à tarefa primeiro.** Editar em uma linha do tempo, criar clipes curtos e melhorar a imagem são tarefas diferentes, e a maioria das opções cobre uma ou duas.`,
-          `**Confira a sua GPU e a versão do Windows.** Os fabricantes indicam os próprios limites: a página de download do Shotcut dá como mínimo o Windows 10 compilação 1809, o reconhecimento por GPU do Kdenlive exige uma GPU NVIDIA compatível com CUDA, o DirectML do Vapourkit exige suporte a DirectX 12, e o Topaz Video indica uma GPU dedicada com 6 GB de VRAM.`,
+          `**Confira a sua GPU e a versão do Windows.** Os fabricantes indicam os próprios limites: a página de download do Shotcut dá como mínimo o Windows 10 compilação 1809, o reconhecimento por GPU do Kdenlive exige uma GPU compatível com CUDA, o DirectML do Vapourkit exige suporte a DirectX 12, e o Topaz Video indica uma GPU dedicada com 6 GB de VRAM.`,
           `**Confira onde cada etapa de IA roda.** A coluna “Execução” mostra Local ou Híbrido. Um modo na nuvem ou um provedor na nuvem costuma ser uma configuração opcional; por isso, leia a página de configuração antes de colar uma chave de API ou comprar créditos.`,
           `**Conte com os primeiros downloads.** As notas de versão do Shotcut dizem que o modelo de voz não vem incluído, o Kdenlive oferece cerca de 2 GB de dependências do Whisper e a primeira abertura do Vapourkit baixa dependências; baixe tudo enquanto estiver online.`,
           `**Veja se a versão é assinada.** Os README do AutoClip e do Concat dizem que as versões para Windows não são assinadas; baixe-as só da página do fabricante ou do GitHub Releases e leia o aviso do SmartScreen antes de continuar.`,
@@ -2335,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erros comuns`,
         items: [
           `**Instalar antes de conferir a linha da GPU.** Os [requisitos do Topaz Video](https://docs.topazlabs.com/topaz-video/system-requirements) indicam como mínimo uma GPU dedicada com 6 GB de VRAM, e o [README do Vapourkit](https://github.com/Kim2091/vapourkit) cita para TensorRT NVIDIA série 16 ou mais recente com driver 580 ou mais recente; compare os dois primeiro com a sua placa.`,
-          `**Tratar “local” como uma promessa válida para todas as configurações.** Confira a coluna “Execução” e as configurações de IA: segundo o [README do AutoClip](https://github.com/zhouxiaoka/autoclip), a análise na nuvem envia o texto da transcrição e o reconhecimento de voz na nuvem envia o áudio, e a [página do Topaz Video](https://www.topazlabs.com/topaz-video) descreve um modo opcional na nuvem que usa créditos.`,
+          `**Tratar “local” como uma promessa válida para todas as configurações.** Confira a coluna “Execução” e as configurações de IA: segundo o [README do AutoClip](https://github.com/zhouxiaoka/autoclip), a análise na nuvem envia o texto da transcrição e o reconhecimento de voz na nuvem envia o áudio, a página de privacidade dele acrescenta que as estatísticas de uso anônimas estão ativadas por padrão, e a [página do Topaz Video](https://www.topazlabs.com/topaz-video) descreve uma opção de renderização na nuvem que usa créditos, enquanto a publicação da versão 1.8.0 marca alguns modelos como exclusivos da nuvem.`,
           `**Ficar offline antes de baixar o modelo de voz.** Segundo as [notas de versão do Shotcut](https://www.shotcut.org/download/releasenotes/), a instalação não inclui nenhum modelo; baixe-o online e depois teste um clipe sem rede.`,
           `**Executar um instalador sem assinatura de origem desconhecida.** Os README do AutoClip e do Concat dizem que as versões para Windows não são assinadas; baixe-as só da página do fabricante ou do GitHub Releases e leia o aviso do SmartScreen antes de continuar.`,
           `**Editar sem backup.** Guarde o material original e uma cópia do projeto antes de qualquer trabalho em lote e confira onde um app salva o resultado antes de apagar um arquivo de origem.`,
@@ -2348,12 +2348,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor app de edição de vídeo com IA local para Windows?`, a: `Depende da sua GPU e da tarefa. Shotcut e Kdenlive são os editores gratuitos com legendas por reconhecimento de voz, o DaVinci Resolve Studio é a suíte paga, o AutoClip cria clipes legendados, o FrameShift e o Vapourkit ampliam com a sua própria GPU, e o Topaz Video é o melhorador pago. As opções acima dão o motivo de cada uma.` },
-          { q: `Preciso de uma GPU NVIDIA para esses apps de edição de vídeo?`, a: `Não para todos. Segundo os fabricantes, o reconhecimento por GPU do Kdenlive exige uma GPU NVIDIA compatível com CUDA, o Vapourkit cita TensorRT para NVIDIA série 16 ou mais recente e DirectML para GPUs AMD, Intel ou NVIDIA compatíveis com DirectX 12, o FrameShift amplia via DirectML com a CPU como reserva, as notas de versão do Shotcut descrevem uma opção de GPU com Vulkan para o Speech to Text, e o Topaz Video indica uma GPU dedicada NVIDIA, AMD ou Intel com 6 GB de VRAM.` },
-          { q: `Quais desses apps de edição para Windows são gratuitos?`, a: `Shotcut, Kdenlive, AutoClip, Concat, FrameShift e Vapourkit constam como gratuitos. O README do Concat aplica uma licença comercial acima de um limite de receita, o do FrameShift dá aos pesos BRIA opcionais condições não comerciais e o do Vapourkit remete à documentação para as licenças dos modelos. DaVinci Resolve Studio e Topaz Video são pagos, e o Topaz Video é vendido por assinatura.` },
+          { q: `Preciso de uma GPU NVIDIA para esses apps de edição de vídeo?`, a: `Não para todos. Segundo os fabricantes, o reconhecimento por GPU do Kdenlive exige uma GPU compatível com CUDA, o Vapourkit cita TensorRT para NVIDIA série 16 ou mais recente e DirectML para GPUs AMD, Intel ou NVIDIA compatíveis com DirectX 12, o FrameShift amplia via DirectML com a CPU como reserva, as notas de versão do Shotcut descrevem uma opção de GPU com Vulkan para o Speech to Text, e o Topaz Video indica uma GPU dedicada NVIDIA, AMD ou Intel com 6 GB de VRAM.` },
+          { q: `Quais desses apps de edição para Windows são gratuitos?`, a: `Shotcut (download pelo site), Kdenlive, AutoClip, Concat, FrameShift e Vapourkit constam como gratuitos, enquanto a cópia da Microsoft Store do Shotcut é uma opção paga, segundo o desenvolvedor principal. O README do Concat fixa um limite de receita só para produtos de código fechado feitos com o código dele, não para usar o app, o do FrameShift dá aos pesos BRIA opcionais condições não comerciais e a documentação do Vapourkit diz que a maioria dos modelos incluídos tem licença CC BY-NC-SA 4.0, uma licença não comercial. DaVinci Resolve Studio e Topaz Video são pagos, e o Topaz Video é vendido por assinatura.` },
           { q: `Quais desses apps rodam no Windows em Arm?`, a: `A página de download do Shotcut lista um instalador e um zip para Arm. O README do Concat diz que as compilações para Arm estão pausadas, e os README do AutoClip, do FrameShift e do Vapourkit listam só x64. Para Kdenlive, DaVinci Resolve Studio e Topaz Video, abra a página do fabricante e confira.` },
           { q: `A edição de vídeo com IA local no Windows precisa de internet?`, a: `Em geral uma vez: os apps baixam modelos de voz, e às vezes outros arquivos, no primeiro uso, e depois as etapas locais podem rodar sem conexão. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online. Para checar a sua própria configuração, desligue o Wi-Fi depois do download e execute uma tarefa.` },
           { q: `Premiere Pro, Clipchamp ou CapCut estão nesta lista?`, a: `Não. Esta lista cobre os apps que têm uma análise da PromptQuorum no diretório, e os editores da Adobe e da Microsoft e o CapCut não têm, então a PromptQuorum não tem dados sobre eles e não faz comparação.` },
-          { q: `Como saber se a IA de um editor roda no meu PC ou na nuvem?`, a: `Leia a página do fabricante e a coluna “Execução” e depois teste. Um contador de créditos ou um login para uma etapa de IA é uma pista a conferir, como a [página do Topaz Video](https://www.topazlabs.com/topaz-video), que descreve créditos para o seu modo na nuvem; uma etapa que para com o Wi-Fi desligado precisa de conexão.` },
+          { q: `Como saber se a IA de um editor roda no meu PC ou na nuvem?`, a: `Leia a página do fabricante e a coluna “Execução” e depois teste. Um contador de créditos ou um login para uma etapa de IA é uma pista a conferir, como a [página do Topaz Video](https://www.topazlabs.com/topaz-video), que descreve créditos para a sua renderização na nuvem; uma etapa que para com o Wi-Fi desligado precisa de conexão.` },
           { q: `A PromptQuorum ganha dinheiro com esses links?`, a: `No momento em que isto foi escrito, a PromptQuorum não tem relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.` },
         ],
       },
@@ -2493,12 +2493,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `اختر حسب المهمة أولًا ثم حسب وحدة GPU وإصدار Windows`,
         content: `**حدّد المهمة أولًا، ثم تأكد من أن إصدار Windows من التطبيق يطابق وحدة GPU لديك وإصدار Windows.** هذه الصفحة خاصة بـ Windows؛ و[قائمة تحرير الفيديو لكل الأجهزة](/ar/power-local-llm/best-local-ai-video-editing-apps) تعرض نطاقًا أوسع، وكل سطر أدناه يسمّي التطبيق الذي تجربه أولًا.`,
         items: [
-          `**محرر مجاني للاستخدام اليومي بترجمة مصاحبة عبر التعرف على الكلام:** ${reviewLink('shotcut', 'ar')}، أو ${reviewLink('kdenlive', 'ar')} الذي تذكر وثائقه CUDA للتعرف عبر GPU على بطاقات NVIDIA. و${reviewLink('concat', 'ar')} محرر مجاني تجريبي تُنشأ ترجمته على حاسوبك.`,
+          `**محرر مجاني للاستخدام اليومي بترجمة مصاحبة عبر التعرف على الكلام:** ${reviewLink('shotcut', 'ar')}، أو ${reviewLink('kdenlive', 'ar')} الذي تقول وثائقه إن التعرف عبر GPU يحتاج إلى وحدة GPU تدعم CUDA. و${reviewLink('concat', 'ar')} محرر مجاني تجريبي تُنشأ ترجمته على حاسوبك.`,
           `**حزمة مدفوعة للألوان والصوت وأدوات الذكاء الاصطناعي:** ${reviewLink('davinci-resolve-studio', 'ar')}.`,
           `**تسجيلات طويلة تتحول إلى مقاطع مترجمة:** ${reviewLink('autoclip', 'ar')}.`,
-          `**رفع دقة الفيديو وترميمه بوحدة GPU الخاصة بك:** ${reviewLink('frameshift', 'ar')} أو ${reviewLink('vapourkit', 'ar')}، و${reviewLink('the-anime-scripter', 'ar')} للقطات الأنمي.`,
-          `**أداة تحسين مدفوعة بحدٍّ أدنى معلن لـ GPU:** ${reviewLink('topaz-video', 'ar')}، أو ${reviewLink('videoproc-converter-ai', 'ar')} الذي تذكر شركته التسريع عبر Intel QSV وNVIDIA CUDA وNVENC وAMD وVulkan.`,
-          `**محرر يشغّله Claude Code أو Codex CLI نيابة عنك:** ${reviewLink('baocut', 'ar')}، ويسرد ملف README الخاص به حزم Windows غير الموقّعة لـ CPU وCUDA وVulkan ويقول إن الاستدلال عبر GPU لم يُختبر على عتاد فعلي.`,
+          `**رفع دقة الفيديو وترميمه بوحدة GPU الخاصة بك:** ${reviewLink('frameshift', 'ar')} أو ${reviewLink('vapourkit', 'ar')}، و${reviewLink('the-anime-scripter', 'ar')} للقطات الأنمي، وتطبيق سطح مكتبه مجاني مع DirectML وNCNN والمعالج، ويطلب رعاية مالية لفتح واجهات GPU الأخرى، بينما تتيحها كلها أداة سطر الأوامر المفتوحة المصدر.`,
+          `**أداة تحسين مدفوعة بمتطلب معلن لـ GPU:** يذكر ${reviewLink('topaz-video', 'ar')} وحدة GPU مخصصة بذاكرة فيديو 6 GB، أو ${reviewLink('videoproc-converter-ai', 'ar')} الذي تذكر شركته التسريع عبر Intel QSV وNVIDIA CUDA وNVENC وAMD وVulkan وحدًّا أدنى هو وحدة GPU مدمجة أو مخصصة تدعم OpenGL 3.3.`,
+          `**محرر يشغّله Claude Code أو Codex CLI نيابة عنك:** ${reviewLink('baocut', 'ar')}، الذي يحتاج إلى محرك وكيل مسجَّل الدخول مثل أحد هذين وإلى ffmpeg الخاص بك، ويسرد ملف README الخاص به حزم Windows غير الموقّعة لـ CPU وCUDA وVulkan ويقول إن الاستدلال عبر GPU لم يُختبر على عتاد فعلي.`,
           `**نظام تشغيل أو شرط آخر:** قائمتا تحرير الفيديو لنظام [Mac](/ar/power-local-llm/best-local-ai-video-editing-apps-for-mac) وللتطبيقات [مفتوحة المصدر](/ar/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
         ],
       },
@@ -2506,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: محرر مجاني بمثبّت وإصدار محمول وإصدار لمعالجات Arm`,
         content: [
-          `**Shotcut محرر فيديو مجاني ومفتوح المصدر، وتذكر [صفحة التنزيل](https://www.shotcut.org/download/) لنظام Windows 10 أو 11 على معالجات Intel أو AMD مثبّتًا وملف zip محمولًا وإصدارًا من متجر Microsoft، إضافة إلى مثبّت وملف zip لمعالجات Arm.** تصف [ملاحظات الإصدار](https://www.shotcut.org/download/releasenotes/) ميزة «الترجمة > Speech to Text» المبنية على whisper.cpp، وخيار GPU عبر Vulkan لنظامي Windows وLinux، وأداة لتنزيل النماذج لأن التثبيت لا يتضمن نموذجًا صوتيًا.`,
+          `**Shotcut محرر فيديو مجاني ومفتوح المصدر، وتذكر [صفحة التنزيل](https://www.shotcut.org/download/) لنظام Windows 10 أو 11 على معالجات Intel أو AMD مثبّتًا مجانيًا وملف zip محمولًا مجانيًا، إضافة إلى نسخة من متجر Microsoft يقول المطوّر الرئيسي في [موضوع بالمنتدى](https://forum.shotcut.org/t/microsoft-paid-version/24819) إنها خيار مدفوع مع أسبوع تجريبي، إضافة إلى مثبّت وملف zip لمعالجات Arm.** تصف [ملاحظات الإصدار](https://www.shotcut.org/download/releasenotes/) ميزة «الترجمة > Speech to Text» المبنية على whisper.cpp، وخيار GPU عبر Vulkan لنظامي Windows وLinux، وأداة لتنزيل النماذج لأن التثبيت لا يتضمن نموذجًا صوتيًا.`,
           `${factsLine('shotcut', 'ar', LABELS.ar)}`,
           `تجنبه إذا كنت تستخدم Windows 10 أقدم من الإصدار 1809 الذي تعدّه صفحة التنزيل حدًّا أدنى، أو إذا كنت تحتاج إلى الترجمة المصاحبة من أول تشغيل دون تنزيل: تقول ملاحظات الإصدار إنك تنزّل نموذجًا صوتيًا أولًا.`,
         ],
@@ -2515,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: محرر خط زمني مجاني بإصدار قابل للتثبيت وآخر مستقل`,
         content: [
-          `**Kdenlive محرر خط زمني مجاني ومفتوح المصدر، وتذكر [صفحة التنزيل](https://kdenlive.org/download/) إصدارًا قابلًا للتثبيت وآخر مستقلًا لنظام Windows 10 أو أحدث.** يذكر [موقع الشركة](https://kdenlive.org) النسخ التلقائي للترجمة المصاحبة، وتسمّي [وثائق التعرف على الكلام](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) محركَي VOSK وWhisper وتقول إن التعرف عبر GPU يحتاج إلى وحدة NVIDIA تدعم CUDA.`,
+          `**Kdenlive محرر خط زمني مجاني ومفتوح المصدر، وتذكر [صفحة التنزيل](https://kdenlive.org/download/) إصدارًا قابلًا للتثبيت وآخر مستقلًا لنظام Windows 10 أو أحدث.** يذكر [موقع الشركة](https://kdenlive.org) النسخ التلقائي للترجمة المصاحبة، وتسمّي [وثائق التعرف على الكلام](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html) محركَي VOSK وWhisper وتقول إن التعرف عبر GPU يحتاج إلى وحدة GPU تدعم CUDA.`,
           `${factsLine('kdenlive', 'ar', LABELS.ar)}`,
           `تجنبه إذا كنت تريد ترجمة مصاحبة دون إعداد: تطلب الوثائق تثبيت Python، ويعرض Kdenlive نحو 2 GB من الاعتماديات عند أول تحويل إلى Whisper، الذي تصفه الوثائق بأنه أبطأ على المعالج.`,
         ],
@@ -2526,16 +2526,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio هو الإصدار المدفوع من حزمة التحرير والألوان والصوت من Blackmagic Design، وتقول [صفحة Studio لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/studio) إنه محسّن بالكامل لـ OpenCL وCUDA على Windows وLinux.** تسرد [صفحة الذكاء الاصطناعي لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/ai) أدوات Neural Engine مثل إعادة التأطير الذكية وSuper Scale والقناع السحري، وتصف المحرك بأنه متعدد المنصات، وتضيف عزل الصوت في أدوات Fairlight الصوتية.`,
           `${factsLine('davinci-resolve-studio', 'ar', LABELS.ar)}`,
-          `تجنبه إذا كنت تريد تطبيقًا مجانيًا: Studio مدفوع، وتربط صفحة الذكاء الاصطناعي Neural Engine بـ Studio. تربط الصفحة بمواصفاتها التقنية لمتطلبات Windows، لذا راجعها قبل الشراء واقرأ ملاحظات الشركة عن مكان تشغيل كل أداة، لأن عمود «التشغيل» يعرض القيمة «هجين».`,
+          `تجنبه إذا كنت تريد تطبيقًا مجانيًا: Studio مدفوع، وتربط صفحة الذكاء الاصطناعي Neural Engine بـ Studio. يذكر [ملف readme لدى الشركة](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964) نظام Windows 10 Creators Update وذاكرة 16 GB (و32 GB مع Fusion) ووحدة GPU بذاكرة فيديو 4 GB على الأقل و16 GB على الأقل لأدوات الذكاء الاصطناعي المتقدمة، لذا راجعها قبل الشراء واقرأ ملاحظات الشركة عن مكان تشغيل كل أداة، لأن عمود «التشغيل» يعرض القيمة «هجين».`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: فيديوهات طويلة إلى مقاطع مترجمة على Windows`,
         content: [
-          `**AutoClip تطبيق مجاني برخصة MIT يحوّل فيديو طويلًا إلى مقاطع قصيرة مترجمة.** يذكر ملف [README](https://github.com/zhouxiaoka/autoclip) تطبيق سطح مكتب لنظام Windows 10 أو 11 بمعمارية x64 مع Python وFFmpeg مضمّنين، ويقول إنه يعمل دون اتصال مع Ollama أو LM Studio إضافة إلى Whisper أو SenseVoice، وإن القص والمعالجة يتمان على حاسوبك.`,
+          `**AutoClip تطبيق مجاني برخصة MIT يحوّل فيديو طويلًا إلى مقاطع قصيرة مترجمة.** يذكر ملف [README](https://github.com/zhouxiaoka/autoclip) تطبيق سطح مكتب لنظام Windows 10 أو 11 بمعمارية x64 مع Python وFFmpeg مضمّنين، ويقول إنه يعمل دون اتصال مع Ollama أو LM Studio إضافة إلى Whisper أو SenseVoice، وإن القص والمعالجة يتمان على حاسوبك. وتقول [ملاحظات الإصدار v1.8.3](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3) إن الفيديوهات التي بلا ترجمة مصاحبة تُنزّل عند أول استخدام مكوّن تفريغ محليًا بحجم نحو 220 MB.`,
           `${factsLine('autoclip', 'ar', LABELS.ar)}`,
-          `تجنبه إذا كنت تريد مثبّتًا موقّعًا: يقول ملف README إن إصدار Windows x64 غير موقّع. ويقول أيضًا إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، لذا أبقِ النماذج المحلية مختارة مع اللقطات الخاصة.`,
+          `تجنبه إذا كنت تريد مثبّتًا موقّعًا: يقول ملف README إن إصدار Windows x64 غير موقّع. ويقول أيضًا إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، وتضيف [صفحة الخصوصية](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md) التي يصنّفها المطوّر مسودة أن نماذج الرؤية السحابية تتلقى إطارات مأخوذة بالعينة وأن إحصاءات الاستخدام المجهولة مفعّلة وأن تقارير الأعطال مفعّلة افتراضيًا، ويمكن إيقاف كليهما من الإعدادات، لذا أبقِ النماذج المحلية مختارة مع اللقطات الخاصة.`,
         ],
       },
       pick_concat: {
@@ -2544,14 +2544,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat محرر فيديو مجاني شيفرته برخصة AGPL-3.0-or-later.** يذكر ملف [README](https://github.com/jub0t/Concat) إصدارات Windows بمعمارية x86_64 على هيئة ملف إعداد وملف .msi، ويقول إن نماذج الترجمة تُنزَّل مرة واحدة من الإعدادات ثم تعمل دون اتصال، ويذكر صوتًا محليًا مجانيًا واستنساخ الصوت وخادم MCP مدمجًا.`,
           `${factsLine('concat', 'ar', LABELS.ar)}`,
-          `تجنبه إذا كنت تريد منتجًا مكتملًا أو إصدارًا لمعالجات Arm: يصف ملف README التطبيق بأنه في مرحلة تجريبية ويقول إن إصدارات Arm متوقفة مؤقتًا. إصدارات Windows غير موقّعة، لذا استخدم المصادر الرسمية التي يذكرها فقط، وهي [concatapp.com](https://concatapp.com) وGitHub Releases، وانتبه إلى أن README يطبّق رخصة تجارية عند تجاوز حد معين من الدخل.`,
+          `تجنبه إذا كنت تريد منتجًا مكتملًا أو إصدارًا لمعالجات Arm: يصف ملف README التطبيق بأنه في مرحلة تجريبية ويقول إن إصدارات Arm متوقفة مؤقتًا. إصدارات Windows غير موقّعة، لذا استخدم المصادر الرسمية التي يذكرها فقط، وهي [concatapp.com](https://concatapp.com) وGitHub Releases، وانتبه إلى أن حد الدخل في README ينطبق فقط على المنتجات مغلقة المصدر المبنية على شيفرة Concat، بينما يقول [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md) إن استخدام التطبيق مجاني بموجب AGPL.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: مجموعة أدوات مجانية برفع دقة وترجمة محليين`,
         content: [
-          `**FrameShift تطبيق Windows مجاني برخصة GPL v3 يضيف أدوات FFmpeg ورفع دقة محليًا بالذكاء الاصطناعي وترجمة بـ Whisper وإزالة الخلفية.** يذكر ملف [README](https://github.com/Gaurox/FrameShift) نظامَي Windows 10 و11 بمعمارية x64 تنزيلًا مستقلًا، ويقول إن رفع الدقة يعمل على GPU عبر DirectML مع الرجوع إلى المعالج، وإن النماذج تُنزَّل عند الحاجة.`,
+          `**FrameShift تطبيق Windows مجاني برخصة GPL v3 يضيف أدوات FFmpeg ورفع دقة محليًا بالذكاء الاصطناعي وترجمة بـ Whisper وإزالة خلفية الصور.** يذكر ملف [README](https://github.com/Gaurox/FrameShift) نظامَي Windows 10 و11 بمعمارية x64 تنزيلًا مستقلًا، ويقول إن رفع الدقة يعمل على GPU عبر DirectML مع الرجوع إلى المعالج، وإن النماذج تُنزَّل عند الحاجة.`,
           `${factsLine('frameshift', 'ar', LABELS.ar)}`,
           `تجنبه إذا كنت تحتاج إلى نماذج BRIA الاختيارية لإزالة الخلفية في عمل تجاري: يقول ملف README إن أوزانها العامة برخصة CC BY-NC 4.0 للاستخدام غير التجاري فقط، وإن BRIA 3.0 تحتاج إلى NVIDIA CUDA وتوصي بذاكرة فيديو 32 GB أو أكثر.`,
         ],
@@ -2560,16 +2560,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: أداة رفع دقة مجانية على GPU بدعم TensorRT وDirectML`,
         content: [
-          `**Vapourkit تطبيق مجاني برخصة GPL-3.0 لرفع دقة الفيديو وتحسينه بـ VapourSynth ونماذج الذكاء الاصطناعي على Windows 10 أو 11 بمعمارية x64 أو على Linux.** يذكر ملف [README](https://github.com/Kim2091/vapourkit) محرك TensorRT لبطاقات NVIDIA من السلسلة 16 فأحدث، وDirectML لوحدات GPU من AMD أو Intel أو NVIDIA التي تدعم DirectX 12، وMIGraphX لبعض بطاقات AMD، ويوصي بذاكرة 8 GB أو أكثر وذاكرة فيديو 6 GB أو أكثر.`,
+          `**Vapourkit تطبيق مجاني برخصة GPL-3.0 لرفع دقة الفيديو وتحسينه بـ VapourSynth ونماذج الذكاء الاصطناعي على Windows 10 أو 11 بمعمارية x64، مع إصدارات اختبار ليلية لنظام Linux.** يذكر ملف [README](https://github.com/Kim2091/vapourkit) محرك TensorRT لبطاقات NVIDIA من السلسلة 16 فأحدث، وDirectML لوحدات GPU من AMD أو Intel أو NVIDIA التي تدعم DirectX 12، وMIGraphX لبعض بطاقات AMD، ويوصي بذاكرة 8 GB أو أكثر وذاكرة فيديو 6 GB أو أكثر.`,
           `${factsLine('vapourkit', 'ar', LABELS.ar)}`,
-          `تجنبه إذا كانت مساحة القرص ضيقة أو كنت تريد تثبيتًا بنقرة واحدة: يطلب ملف README مساحة حرة قدرها 15 GB على NVIDIA و10 GB على وحدات GPU الأخرى، ويُنزّل التشغيل الأول اعتماديات عبر خطوة «Start Setup». ويحيل README إلى وثائقه في ما يخص رخص النماذج، فاقرأها قبل أي استخدام تجاري.`,
+          `تجنبه إذا كانت مساحة القرص ضيقة أو كنت تريد تثبيتًا بنقرة واحدة: يطلب ملف README مساحة حرة قدرها 15 GB على NVIDIA و10 GB على وحدات GPU الأخرى، ويُنزّل التشغيل الأول اعتماديات عبر خطوة «Start Setup». وتقول [وثائق](https://www.vapourkit.app/models/licensing/) Vapourkit إن معظم النماذج المضمّنة برخصة CC BY-NC-SA 4.0 وهي رخصة غير تجارية، فتحقق من كل نموذج قبل أي استخدام تجاري.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: رفع دقة مدفوع بحدٍّ أدنى معلن لـ GPU`,
         content: [
-          `**Topaz Video أداة تحسين مدفوعة لنظامي Windows وMac.** تذكر [صفحة الشركة](https://www.topazlabs.com/topaz-video) رفع الدقة وإزالة الضوضاء وتوليد الإطارات الوسيطة والتثبيت، وتصف معالجة محلية تبقى فيها الملفات على حاسوبك ووضعًا سحابيًا اختياريًا يستهلك أرصدة، وتعرض خطط اشتراك بفوترة شهرية أو سنوية. وتذكر [متطلبات النظام](https://docs.topazlabs.com/topaz-video/system-requirements) حدًّا أدنى هو Windows 10 وذاكرة 16 GB ووحدة GPU مخصصة من NVIDIA أو AMD أو Intel بذاكرة فيديو 6 GB.`,
+          `**Topaz Video أداة تحسين مدفوعة لنظامي Windows وMac.** تذكر [صفحة الشركة](https://www.topazlabs.com/topaz-video) رفع الدقة وإزالة الضوضاء وتوليد الإطارات الوسيطة والتثبيت، وتصف معالجة محلية تبقى فيها الملفات على حاسوبك وخيار معالجة سحابية يستهلك أرصدة، وتعرض خطط اشتراك بفوترة شهرية أو سنوية؛ ويصنّف [منشور الإصدار 1.8.0](https://community.topazlabs.com/t/topaz-video-1-8-0/106153) بعض النماذج على أنها سحابية فقط. وتذكر [متطلبات النظام](https://docs.topazlabs.com/topaz-video/system-requirements) حدًّا أدنى هو Windows 10 وذاكرة 16 GB ووحدة GPU مخصصة من NVIDIA أو AMD أو Intel بذاكرة فيديو 6 GB، وتقول إن التطبيق يحتاج إلى اتصال بالإنترنت للتفعيل وتنزيل النماذج والتحديثات والمعالجة السحابية.`,
           `${factsLine('topaz-video', 'ar', LABELS.ar)}`,
           `تجنبه إذا كنت تريد أداة مجانية أو لا تريد اشتراكًا أو لا تملك سوى رسومات مدمجة: تقول صفحة المتطلبات إن قلة قليلة من العمليات تعمل بسرعة مقبولة دون بطاقة رسومات مخصصة.`,
         ],
@@ -2586,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `اختر حسب المهمة ووحدة GPU وإصدار Windows ومكان تشغيل الذكاء الاصطناعي`,
         items: [
           `**سمِّ المهمة أولًا.** التحرير على الخط الزمني وصنع المقاطع القصيرة وتحسين الصورة مهام مختلفة، ومعظم الخيارات تغطي مهمة أو اثنتين منها.`,
-          `**تحقق من وحدة GPU وإصدار Windows.** تذكر الشركات حدودها بنفسها: تعدّ صفحة تنزيل Shotcut الإصدار 1809 من Windows 10 حدًّا أدنى، والتعرف عبر GPU في Kdenlive يحتاج إلى وحدة NVIDIA تدعم CUDA، وDirectML في Vapourkit يحتاج إلى دعم DirectX 12، ويذكر Topaz Video وحدة GPU مخصصة بذاكرة 6 GB.`,
+          `**تحقق من وحدة GPU وإصدار Windows.** تذكر الشركات حدودها بنفسها: تعدّ صفحة تنزيل Shotcut الإصدار 1809 من Windows 10 حدًّا أدنى، والتعرف عبر GPU في Kdenlive يحتاج إلى وحدة GPU تدعم CUDA، وDirectML في Vapourkit يحتاج إلى دعم DirectX 12، ويذكر Topaz Video وحدة GPU مخصصة بذاكرة 6 GB.`,
           `**تحقق من مكان تشغيل كل خطوة ذكاء اصطناعي.** يعرض عمود «التشغيل» القيمة محلي أو هجين. الوضع السحابي أو المزوّد السحابي عادةً إعداد اختياري، لذا اقرأ صفحة الإعداد قبل أن تلصق مفتاح API أو تشتري أرصدة.`,
           `**خطّط لأول التنزيلات.** تقول ملاحظات إصدار Shotcut إن النموذج الصوتي غير مضمّن، ويعرض Kdenlive نحو 2 GB من اعتماديات Whisper، وينزّل التشغيل الأول لـ Vapourkit اعتماديات؛ نزّلها وأنت متصل بالإنترنت.`,
           `**انتبه إلى حالة التوقيع.** يقول README الخاص بـ AutoClip وConcat إن إصدارات Windows غير موقّعة، لذا نزّلها من صفحة الشركة أو من GitHub Releases فقط واقرأ تنبيه SmartScreen قبل المتابعة.`,
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `أخطاء شائعة`,
         items: [
           `**التثبيت قبل التحقق من سطر GPU.** تذكر [متطلبات Topaz Video](https://docs.topazlabs.com/topaz-video/system-requirements) وحدة GPU مخصصة بذاكرة 6 GB حدًّا أدنى، ويذكر [README الخاص بـ Vapourkit](https://github.com/Kim2091/vapourkit) لـ TensorRT بطاقات NVIDIA من السلسلة 16 فأحدث مع برنامج تشغيل 580 أو أحدث؛ قارن الاثنين ببطاقتك أولًا.`,
-          `**اعتبار «محلي» وعدًا يشمل كل الإعدادات.** راجع عمود «التشغيل» وإعدادات الذكاء الاصطناعي: يقول [README الخاص بـ AutoClip](https://github.com/zhouxiaoka/autoclip) إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، وتصف [صفحة Topaz Video](https://www.topazlabs.com/topaz-video) وضعًا سحابيًا اختياريًا يستهلك أرصدة.`,
+          `**اعتبار «محلي» وعدًا يشمل كل الإعدادات.** راجع عمود «التشغيل» وإعدادات الذكاء الاصطناعي: يقول [README الخاص بـ AutoClip](https://github.com/zhouxiaoka/autoclip) إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، وتضيف صفحة الخصوصية لديه أن إحصاءات الاستخدام المجهولة مفعّلة افتراضيًا، وتصف [صفحة Topaz Video](https://www.topazlabs.com/topaz-video) خيار معالجة سحابية يستهلك أرصدة بينما يصنّف منشور الإصدار 1.8.0 بعض النماذج على أنها سحابية فقط.`,
           `**قطع الاتصال قبل تنزيل النموذج الصوتي.** تقول [ملاحظات إصدار Shotcut](https://www.shotcut.org/download/releasenotes/) إن التثبيت لا يتضمن نموذجًا؛ نزّله وأنت متصل ثم جرّب مقطعًا دون شبكة.`,
           `**تشغيل مثبّت غير موقّع من مصدر مجهول.** يقول README الخاص بـ AutoClip وConcat إن إصدارات Windows غير موقّعة، لذا نزّلها من صفحة الشركة نفسها أو من GitHub Releases فقط واقرأ تنبيه SmartScreen قبل المتابعة.`,
           `**التحرير دون نسخة احتياطية.** احتفظ باللقطات الأصلية ونسخة من المشروع قبل أي معالجة دفعية، وتحقق من المكان الذي يحفظ فيه التطبيق ناتجه قبل أن تحذف ملفًا مصدريًا.`,
@@ -2627,12 +2627,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل تطبيق محلي لتحرير الفيديو بالذكاء الاصطناعي على Windows؟`, a: `يعتمد ذلك على وحدة GPU والمهمة. Shotcut وKdenlive محرران مجانيان بترجمة مصاحبة عبر التعرف على الكلام، وDaVinci Resolve Studio حزمة مدفوعة، وAutoClip يصنع مقاطع مترجمة، وFrameShift وVapourkit يرفعان الدقة بوحدة GPU الخاصة بك، وTopaz Video أداة تحسين مدفوعة. وتذكر الخيارات أعلاه سبب كل واحد.` },
-          { q: `هل أحتاج إلى وحدة GPU من NVIDIA لتطبيقات تحرير الفيديو هذه؟`, a: `ليس لكلها. بحسب الشركات، يحتاج التعرف عبر GPU في Kdenlive إلى وحدة NVIDIA تدعم CUDA، ويذكر Vapourkit محرك TensorRT لبطاقات NVIDIA من السلسلة 16 فأحدث وDirectML لوحدات GPU من AMD أو Intel أو NVIDIA التي تدعم DirectX 12، ويرفع FrameShift الدقة عبر DirectML مع الرجوع إلى المعالج، وتصف ملاحظات إصدار Shotcut خيار GPU عبر Vulkan للتحويل من كلام إلى نص، ويذكر Topaz Video وحدة GPU مخصصة من NVIDIA أو AMD أو Intel بذاكرة 6 GB.` },
-          { q: `أي من تطبيقات تحرير الفيديو هذه على Windows مجاني؟`, a: `Shotcut وKdenlive وAutoClip وConcat وFrameShift وVapourkit مسجّلة مجانية. يطبّق README الخاص بـ Concat رخصة تجارية عند تجاوز حد معين من الدخل، ويمنح README الخاص بـ FrameShift أوزان BRIA الاختيارية شروطًا غير تجارية، ويحيل README الخاص بـ Vapourkit إلى وثائقه في ما يخص رخص النماذج. أما DaVinci Resolve Studio وTopaz Video فمدفوعان، ويُباع Topaz Video باشتراك.` },
+          { q: `هل أحتاج إلى وحدة GPU من NVIDIA لتطبيقات تحرير الفيديو هذه؟`, a: `ليس لكلها. بحسب الشركات، يحتاج التعرف عبر GPU في Kdenlive إلى وحدة GPU تدعم CUDA، ويذكر Vapourkit محرك TensorRT لبطاقات NVIDIA من السلسلة 16 فأحدث وDirectML لوحدات GPU من AMD أو Intel أو NVIDIA التي تدعم DirectX 12، ويرفع FrameShift الدقة عبر DirectML مع الرجوع إلى المعالج، وتصف ملاحظات إصدار Shotcut خيار GPU عبر Vulkan للتحويل من كلام إلى نص، ويذكر Topaz Video وحدة GPU مخصصة من NVIDIA أو AMD أو Intel بذاكرة 6 GB.` },
+          { q: `أي من تطبيقات تحرير الفيديو هذه على Windows مجاني؟`, a: `Shotcut (التنزيل من موقعه) وKdenlive وAutoClip وConcat وFrameShift وVapourkit مسجّلة مجانية، أما نسخة Shotcut من متجر Microsoft فخيار مدفوع بحسب مطوّره الرئيسي. يضع README الخاص بـ Concat حدًّا للدخل على المنتجات مغلقة المصدر المبنية على شيفرته فقط، وليس على استخدام التطبيق، ويمنح README الخاص بـ FrameShift أوزان BRIA الاختيارية شروطًا غير تجارية، وتقول وثائق Vapourkit إن معظم النماذج المضمّنة برخصة CC BY-NC-SA 4.0 وهي رخصة غير تجارية. أما DaVinci Resolve Studio وTopaz Video فمدفوعان، ويُباع Topaz Video باشتراك.` },
           { q: `أي من هذه التطبيقات يعمل على Windows بمعالجات Arm؟`, a: `تذكر صفحة تنزيل Shotcut مثبّتًا وملف zip لمعالجات Arm. ويقول README الخاص بـ Concat إن إصدارات Arm متوقفة مؤقتًا، ويذكر README الخاص بـ AutoClip وFrameShift وVapourkit معمارية x64 فقط. أما Kdenlive وDaVinci Resolve Studio وTopaz Video فافتح صفحة الشركة وتحقق.` },
           { q: `هل يحتاج تحرير الفيديو بالذكاء الاصطناعي المحلي على Windows إلى الإنترنت؟`, a: `عادةً مرة واحدة: تنزّل التطبيقات نماذج صوتية، وأحيانًا ملفات أخرى، عند أول استخدام، وبعدها يمكن أن تعمل الخطوات المحلية دون اتصال. يعرض عمود «التشغيل» محلي أو هجين، ويمكن للتطبيق الهجين أن يستخدم خدمات على الإنترنت أيضًا. للتحقق من إعدادك أوقف Wi-Fi بعد التنزيل ونفّذ مهمة واحدة.` },
           { q: `هل Premiere Pro أو Clipchamp أو CapCut ضمن هذه القائمة؟`, a: `لا. تغطي هذه القائمة التطبيقات التي لها مراجعة PromptQuorum في الدليل، ومحررات Adobe وMicrosoft وCapCut ليس لها مراجعة، لذا لا تملك PromptQuorum معلومات عنها ولا تجري مقارنة معها.` },
-          { q: `كيف أعرف هل يعمل الذكاء الاصطناعي في محرر ما على حاسوبي أم في السحابة؟`, a: `اقرأ صفحة الشركة وعمود «التشغيل» ثم اختبر. عدّاد الأرصدة أو تسجيل الدخول إلى حساب لخطوة ذكاء اصطناعي مؤشر يستحق التحقق، كما تصف [صفحة Topaz Video](https://www.topazlabs.com/topaz-video) أرصدة وضعها السحابي؛ والخطوة التي تتوقف عند إيقاف Wi-Fi تحتاج إلى اتصال.` },
+          { q: `كيف أعرف هل يعمل الذكاء الاصطناعي في محرر ما على حاسوبي أم في السحابة؟`, a: `اقرأ صفحة الشركة وعمود «التشغيل» ثم اختبر. عدّاد الأرصدة أو تسجيل الدخول إلى حساب لخطوة ذكاء اصطناعي مؤشر يستحق التحقق، كما تصف [صفحة Topaz Video](https://www.topazlabs.com/topaz-video) أرصدة المعالجة السحابية فيها؛ والخطوة التي تتوقف عند إيقاف Wi-Fi تحتاج إلى اتصال.` },
           { q: `هل تكسب PromptQuorum مالًا من هذه الروابط؟`, a: `وقت كتابة هذه الصفحة لا تربط PromptQuorum أي علاقة تسويق بالعمولة بالتطبيقات المذكورة هنا، ولا يدرّ أي رابط فيها عمولة.` },
         ],
       },
@@ -2772,12 +2772,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `먼저 작업으로 고르고, 그다음 GPU와 Windows 버전을 확인하십시오`,
         content: `**먼저 작업을 정한 뒤, 앱의 Windows 빌드가 사용 중인 GPU와 Windows 버전에 맞는지 확인하십시오.** 이 페이지는 Windows 전용입니다. 더 넓은 선택지는 [전체 기기용 동영상 편집 목록](/ko/power-local-llm/best-local-ai-video-editing-apps)에 있으며, 아래 각 줄에는 가장 먼저 써 볼 앱을 적었습니다.`,
         items: [
-          `**음성 인식 자막이 있는 일상용 무료 편집기:** ${reviewLink('shotcut', 'ko')}. NVIDIA 카드의 GPU 음성 인식에 CUDA가 필요하다고 문서에 밝힌 ${reviewLink('kdenlive', 'ko')}도 있습니다. ${reviewLink('concat', 'ko')}은 내 PC에서 자막을 만드는 무료 베타 편집기입니다.`,
+          `**음성 인식 자막이 있는 일상용 무료 편집기:** ${reviewLink('shotcut', 'ko')}. GPU 음성 인식에 CUDA를 지원하는 GPU가 필요하다고 문서에 밝힌 ${reviewLink('kdenlive', 'ko')}도 있습니다. ${reviewLink('concat', 'ko')}은 내 PC에서 자막을 만드는 무료 베타 편집기입니다.`,
           `**색 보정, 오디오, AI 도구를 한곳에 모은 유료 스위트:** ${reviewLink('davinci-resolve-studio', 'ko')}.`,
           `**긴 녹화를 자막 클립으로:** ${reviewLink('autoclip', 'ko')}.`,
-          `**내 GPU로 영상 업스케일과 복원:** ${reviewLink('frameshift', 'ko')} 또는 ${reviewLink('vapourkit', 'ko')}, 애니메이션 영상은 ${reviewLink('the-anime-scripter', 'ko')}.`,
-          `**GPU 최소 사양이 명시된 유료 화질 개선 앱:** ${reviewLink('topaz-video', 'ko')}, 또는 제작사가 Intel QSV, NVIDIA CUDA와 NVENC, AMD, Vulkan 가속을 명시한 ${reviewLink('videoproc-converter-ai', 'ko')}.`,
-          `**Claude Code나 Codex CLI가 대신 조작하는 편집기:** ${reviewLink('baocut', 'ko')}. README에는 서명되지 않은 CPU, CUDA, Vulkan용 Windows 패키지가 나와 있고 GPU 추론은 하드웨어에서 시험하지 않았다고 적혀 있습니다.`,
+          `**내 GPU로 영상 업스케일과 복원:** ${reviewLink('frameshift', 'ko')} 또는 ${reviewLink('vapourkit', 'ko')}, 애니메이션 영상은 ${reviewLink('the-anime-scripter', 'ko')}이며, 데스크톱 앱은 DirectML, NCNN, CPU에서 무료이고 다른 GPU 백엔드를 열려면 후원이 필요하지만 오픈소스 명령줄 도구에는 모든 백엔드가 들어 있습니다.`,
+          `**GPU 요구 사항이 명시된 유료 화질 개선 앱:** VRAM 6GB의 전용 GPU를 명시한 ${reviewLink('topaz-video', 'ko')}, 또는 제작사가 Intel QSV, NVIDIA CUDA와 NVENC, AMD, Vulkan 가속과 최소 사양으로 OpenGL 3.3을 지원하는 내장 또는 전용 GPU를 명시한 ${reviewLink('videoproc-converter-ai', 'ko')}.`,
+          `**Claude Code나 Codex CLI가 대신 조작하는 편집기:** ${reviewLink('baocut', 'ko')}. 로그인된 에이전트 엔진(둘 중 하나)과 직접 설치한 ffmpeg가 필요합니다. README에는 서명되지 않은 CPU, CUDA, Vulkan용 Windows 패키지가 나와 있고 GPU 추론은 하드웨어에서 시험하지 않았다고 적혀 있습니다.`,
           `**다른 운영체제나 조건:** [Mac](/ko/power-local-llm/best-local-ai-video-editing-apps-for-mac)과 [오픈소스](/ko/power-local-llm/best-local-ai-video-editing-apps-open-source) 동영상 편집 목록.`,
         ],
       },
@@ -2785,7 +2785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-shotcut',
         title: `${toolOf('shotcut').name}: 설치 파일, 포터블, Arm 빌드가 있는 무료 편집기`,
         content: [
-          `**Shotcut은 무료 오픈소스 동영상 편집기이며 [다운로드 페이지](https://www.shotcut.org/download/)에는 Intel·AMD용 Windows 10/11 설치 파일, 포터블 zip, Microsoft Store 버전과 Arm용 설치 파일, zip이 나와 있습니다.** [릴리스 노트](https://www.shotcut.org/download/releasenotes/)에는 whisper.cpp 기반의 자막 > Speech to Text 기능, Windows와 Linux용 Vulkan GPU 옵션, 설치에 음성 모델이 포함되지 않아 둔 모델 다운로더가 설명되어 있습니다.`,
+          `**Shotcut은 무료 오픈소스 동영상 편집기이며 [다운로드 페이지](https://www.shotcut.org/download/)에는 Intel·AMD용 Windows 10/11 무료 설치 파일과 무료 포터블 zip, 주 개발자가 [포럼 글](https://forum.shotcut.org/t/microsoft-paid-version/24819)에서 1주일 체험이 있는 유료 옵션이라고 밝힌 Microsoft Store 버전, Arm용 설치 파일과 zip이 나와 있습니다.** [릴리스 노트](https://www.shotcut.org/download/releasenotes/)에는 whisper.cpp 기반의 자막 > Speech to Text 기능, Windows와 Linux용 Vulkan GPU 옵션, 설치에 음성 모델이 포함되지 않아 둔 모델 다운로더가 설명되어 있습니다.`,
           `${factsLine('shotcut', 'ko', LABELS.ko)}`,
           `다운로드 페이지가 최소 사양으로 밝힌 빌드 1809보다 오래된 Windows 10을 쓰거나, 다운로드 없이 첫 실행부터 자막이 필요하다면 맞지 않습니다. 릴리스 노트에 따르면 음성 모델을 먼저 받아야 합니다.`,
         ],
@@ -2794,7 +2794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-kdenlive',
         title: `${toolOf('kdenlive').name}: 설치형과 독립 실행형 빌드가 있는 무료 타임라인 편집기`,
         content: [
-          `**Kdenlive는 무료 오픈소스 타임라인 편집기이며 [다운로드 페이지](https://kdenlive.org/download/)에는 Windows 10 이상용 설치형과 독립 실행형 버전이 나와 있습니다.** [제작사 사이트](https://kdenlive.org)는 자막용 자동 받아쓰기를 소개하고, [음성 인식 문서](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)는 VOSK와 Whisper 두 엔진을 들며 GPU 인식에는 CUDA를 지원하는 NVIDIA GPU가 필요하다고 설명합니다.`,
+          `**Kdenlive는 무료 오픈소스 타임라인 편집기이며 [다운로드 페이지](https://kdenlive.org/download/)에는 Windows 10 이상용 설치형과 독립 실행형 버전이 나와 있습니다.** [제작사 사이트](https://kdenlive.org)는 자막용 자동 받아쓰기를 소개하고, [음성 인식 문서](https://docs.kdenlive.org/en/getting_started/configure_kdenlive/configuration_plugins.html)는 VOSK와 Whisper 두 엔진을 들며 GPU 인식에는 CUDA를 지원하는 GPU가 필요하다고 설명합니다.`,
           `${factsLine('kdenlive', 'ko', LABELS.ko)}`,
           `설정 없이 바로 자막을 원한다면 맞지 않습니다. 문서는 Python 설치를 요구하고, Whisper로 처음 전환하면 Kdenlive가 약 2GB의 의존 파일을 제안하며, 문서는 CPU에서는 Whisper가 더 느리다고 설명합니다.`,
         ],
@@ -2805,16 +2805,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**DaVinci Resolve Studio는 Blackmagic Design의 편집·색 보정·오디오 스위트의 유료 버전이며, [제작사의 Studio 페이지](https://www.blackmagicdesign.com/products/davinciresolve/studio)는 Windows와 Linux에서 OpenCL과 CUDA에 맞게 완전히 최적화되었다고 밝힙니다.** [제작사의 AI 페이지](https://www.blackmagicdesign.com/products/davinciresolve/ai)에는 스마트 리프레이밍, Super Scale, 매직 마스크 같은 Neural Engine 도구가 나와 있고, 엔진이 크로스 플랫폼이라고 설명하며 Fairlight 오디오 도구의 음성 분리도 소개합니다.`,
           `${factsLine('davinci-resolve-studio', 'ko', LABELS.ko)}`,
-          `무료 앱을 원한다면 맞지 않습니다. Studio는 유료이며 AI 페이지는 Neural Engine을 Studio와 연결합니다. 페이지가 Windows 요구 사항은 자체 기술 사양으로 안내하므로 구매 전에 확인하고, “실행 방식” 열이 하이브리드이므로 각 도구가 어디서 실행되는지 제작사 설명도 읽으십시오.`,
+          `무료 앱을 원한다면 맞지 않습니다. Studio는 유료이며 AI 페이지는 Neural Engine을 Studio와 연결합니다. [제작사의 readme](https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964)에는 Windows 10 Creators Update, 메모리 16GB(Fusion 사용 시 32GB), VRAM 4GB 이상의 GPU, 고급 AI 도구에는 VRAM 16GB 이상이 나와 있으므로 구매 전에 확인하고, “실행 방식” 열이 하이브리드이므로 각 도구가 어디서 실행되는지 제작사 설명도 읽으십시오.`,
         ],
       },
       pick_autoclip: {
         id: 'pick-autoclip',
         title: `${toolOf('autoclip').name}: Windows에서 긴 영상을 자막 클립으로`,
         content: [
-          `**AutoClip은 긴 영상을 자막이 들어간 짧은 클립으로 바꿔 주는 MIT 라이선스의 무료 앱입니다.** [README](https://github.com/zhouxiaoka/autoclip)에는 Python과 FFmpeg가 포함된 Windows 10/11 x64용 데스크톱 앱이 나와 있고, Ollama나 LM Studio에 Whisper 또는 SenseVoice를 더해 오프라인으로 실행할 수 있으며 자르기와 렌더링은 사용자의 컴퓨터에서 이루어진다고 적혀 있습니다.`,
+          `**AutoClip은 긴 영상을 자막이 들어간 짧은 클립으로 바꿔 주는 MIT 라이선스의 무료 앱입니다.** [README](https://github.com/zhouxiaoka/autoclip)에는 Python과 FFmpeg가 포함된 Windows 10/11 x64용 데스크톱 앱이 나와 있고, Ollama나 LM Studio에 Whisper 또는 SenseVoice를 더해 오프라인으로 실행할 수 있으며 자르기와 렌더링은 사용자의 컴퓨터에서 이루어진다고 적혀 있습니다. [v1.8.3 릴리스 노트](https://github.com/zhouxiaoka/autoclip/releases/tag/v1.8.3)에 따르면 자막이 없는 영상은 처음 사용할 때 약 220MB의 로컬 받아쓰기 구성 요소를 내려받습니다.`,
           `${factsLine('autoclip', 'ko', LABELS.ko)}`,
-          `서명된 설치 파일을 원한다면 맞지 않습니다. README는 Windows x64 빌드가 서명되지 않았다고 밝힙니다. 또한 클라우드 분석은 받아쓰기 텍스트를 보내고 클라우드 음성 인식은 오디오를 업로드한다고 하므로, 비공개 영상에는 로컬 모델을 선택해 두십시오.`,
+          `서명된 설치 파일을 원한다면 맞지 않습니다. README는 Windows x64 빌드가 서명되지 않았다고 밝힙니다. 또한 클라우드 분석은 받아쓰기 텍스트를 보내고 클라우드 음성 인식은 오디오를 업로드한다고 합니다. 제작자가 초안이라고 표시한 [개인정보 페이지](https://github.com/zhouxiaoka/autoclip/blob/main/docs/PRIVACY.en.md)는 클라우드 비전 모델이 샘플링한 프레임을 받고, 익명 사용 통계가 켜져 있으며 오류 보고가 기본으로 켜져 있고 둘 다 설정에서 끌 수 있다고 덧붙이므로, 비공개 영상에는 로컬 모델을 선택해 두십시오.`,
         ],
       },
       pick_concat: {
@@ -2823,14 +2823,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Concat은 코드가 AGPL-3.0-or-later 라이선스인 무료 동영상 편집기입니다.** [README](https://github.com/jub0t/Concat)에는 Windows x86_64 빌드가 설치 파일과 .msi로 나와 있고, 자막 모델은 설정에서 한 번 내려받으면 오프라인으로 작동하며, 무료 로컬 음성, 음성 복제, 내장 MCP 서버가 함께 나와 있습니다.`,
           `${factsLine('concat', 'ko', LABELS.ko)}`,
-          `완성된 제품이나 Arm 빌드를 원한다면 맞지 않습니다. README는 Concat을 베타라고 하고 Arm 빌드는 중단되었다고 밝힙니다. Windows 빌드는 서명되지 않았으므로 README가 안내하는 공식 출처인 [concatapp.com](https://concatapp.com)과 GitHub Releases에서만 받으십시오. 또한 README는 수익이 일정 기준을 넘으면 상업용 라이선스를 적용합니다.`,
+          `완성된 제품이나 Arm 빌드를 원한다면 맞지 않습니다. README는 Concat을 베타라고 하고 Arm 빌드는 중단되었다고 밝힙니다. Windows 빌드는 서명되지 않았으므로 README가 안내하는 공식 출처인 [concatapp.com](https://concatapp.com)과 GitHub Releases에서만 받으십시오. 또한 README의 수익 한도는 Concat 코드로 만든 비공개 소스 제품에만 적용되며, [LICENSING.md](https://github.com/jub0t/Concat/blob/main/LICENSING.md)는 앱 자체를 쓰는 것은 AGPL에 따라 무료라고 밝힙니다.`,
         ],
       },
       pick_frameshift: {
         id: 'pick-frameshift',
         title: `${toolOf('frameshift').name}: 로컬 업스케일과 자막을 갖춘 무료 도구 모음`,
         content: [
-          `**FrameShift는 FFmpeg 도구, 로컬 AI 업스케일, Whisper 자막, 배경 제거를 더한 GPL v3의 무료 Windows 앱입니다.** [README](https://github.com/Gaurox/FrameShift)에는 Windows 10/11 x64용 독립 실행형 다운로드가 나와 있고, 업스케일은 DirectML로 GPU에서 실행되며 CPU 대체 실행을 지원하고, 모델은 필요할 때 내려받는다고 적혀 있습니다.`,
+          `**FrameShift는 FFmpeg 도구, 로컬 AI 업스케일, Whisper 자막, 이미지 배경 제거를 더한 GPL v3의 무료 Windows 앱입니다.** [README](https://github.com/Gaurox/FrameShift)에는 Windows 10/11 x64용 독립 실행형 다운로드가 나와 있고, 업스케일은 DirectML로 GPU에서 실행되며 CPU 대체 실행을 지원하고, 모델은 필요할 때 내려받는다고 적혀 있습니다.`,
           `${factsLine('frameshift', 'ko', LABELS.ko)}`,
           `상업용 작업에 선택형 BRIA 배경 제거 모델이 필요하다면 맞지 않습니다. README에 따르면 공개 가중치는 CC BY-NC 4.0으로 비상업 용도에 한정되고, BRIA 3.0은 NVIDIA CUDA가 필요하며 VRAM 32GB 이상을 권장합니다.`,
         ],
@@ -2839,16 +2839,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-vapourkit',
         title: `${toolOf('vapourkit').name}: TensorRT와 DirectML을 지원하는 무료 GPU 업스케일러`,
         content: [
-          `**Vapourkit은 Windows 10/11 x64 또는 Linux에서 VapourSynth와 AI 모델로 영상을 업스케일하고 개선하는 GPL-3.0의 무료 애플리케이션입니다.** [README](https://github.com/Kim2091/vapourkit)에는 NVIDIA 16 시리즈 이상용 TensorRT, DirectX 12를 지원하는 AMD·Intel·NVIDIA GPU용 DirectML, 일부 AMD 카드용 MIGraphX가 나와 있고, RAM 8GB 이상과 VRAM 6GB 이상을 권장합니다.`,
+          `**Vapourkit은 Windows 10/11 x64에서 VapourSynth와 AI 모델로 영상을 업스케일하고 개선하는 GPL-3.0의 무료 애플리케이션이며, Linux용은 나이틀리 테스트 빌드로 제공됩니다.** [README](https://github.com/Kim2091/vapourkit)에는 NVIDIA 16 시리즈 이상용 TensorRT, DirectX 12를 지원하는 AMD·Intel·NVIDIA GPU용 DirectML, 일부 AMD 카드용 MIGraphX가 나와 있고, RAM 8GB 이상과 VRAM 6GB 이상을 권장합니다.`,
           `${factsLine('vapourkit', 'ko', LABELS.ko)}`,
-          `디스크 여유가 부족하거나 원클릭 설치를 원한다면 맞지 않습니다. README는 NVIDIA에서는 15GB, 다른 GPU에서는 10GB의 여유 공간을 요구하고, 첫 실행 때 Start Setup 단계에서 의존 파일을 내려받습니다. 모델 라이선스는 README가 문서를 참조하라고 하므로 상업적으로 쓰기 전에 읽으십시오.`,
+          `디스크 여유가 부족하거나 원클릭 설치를 원한다면 맞지 않습니다. README는 NVIDIA에서는 15GB, 다른 GPU에서는 10GB의 여유 공간을 요구하고, 첫 실행 때 Start Setup 단계에서 의존 파일을 내려받습니다. Vapourkit [문서](https://www.vapourkit.app/models/licensing/)에 따르면 포함된 모델 대부분이 비상업 라이선스인 CC BY-NC-SA 4.0이므로, 상업적으로 쓰기 전에 모델마다 확인하십시오.`,
         ],
       },
       pick_topaz_video: {
         id: 'pick-topaz-video',
         title: `${toolOf('topaz-video').name}: GPU 최소 사양이 명시된 유료 업스케일`,
         content: [
-          `**Topaz Video는 Windows와 Mac용 유료 화질 개선 앱입니다.** [제작사 페이지](https://www.topazlabs.com/topaz-video)에는 업스케일, 노이즈 제거, 프레임 보간, 흔들림 보정이 나와 있고, 파일이 컴퓨터에 남는 로컬 렌더링과 크레딧을 쓰는 선택형 클라우드 모드가 설명되어 있으며 월간 또는 연간 결제 요금제가 표시됩니다. [시스템 요구 사항](https://docs.topazlabs.com/topaz-video/system-requirements)은 최소 사양으로 Windows 10, RAM 16GB, VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시합니다.`,
+          `**Topaz Video는 Windows와 Mac용 유료 화질 개선 앱입니다.** [제작사 페이지](https://www.topazlabs.com/topaz-video)에는 업스케일, 노이즈 제거, 프레임 보간, 흔들림 보정이 나와 있고, 파일이 컴퓨터에 남는 로컬 렌더링과 크레딧을 쓰는 클라우드 렌더링 옵션이 설명되어 있으며 월간 또는 연간 결제 요금제가 표시됩니다. [1.8.0 릴리스 게시글](https://community.topazlabs.com/t/topaz-video-1-8-0/106153)은 일부 모델을 클라우드 전용으로 표시합니다. [시스템 요구 사항](https://docs.topazlabs.com/topaz-video/system-requirements)은 최소 사양으로 Windows 10, RAM 16GB, VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시하고, 앱이 활성화, 모델 다운로드, 업데이트, 클라우드 렌더링을 위해 인터넷 접속이 필요하다고 밝힙니다.`,
           `${factsLine('topaz-video', 'ko', LABELS.ko)}`,
           `무료 도구를 원하거나 구독이 싫거나 내장 그래픽만 있다면 맞지 않습니다. 요구 사항 페이지에 따르면 전용 그래픽 카드 없이는 쓸 만한 속도로 실행되는 프로세스가 거의 없습니다.`,
         ],
@@ -2865,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `작업, GPU, Windows 버전, AI가 실행되는 위치로 고르십시오`,
         items: [
           `**먼저 작업을 정하십시오.** 타임라인 편집, 짧은 클립 만들기, 화질 개선은 서로 다른 작업이며, 추천 앱 대부분은 그중 한두 가지를 다룹니다.`,
-          `**GPU와 Windows 버전을 확인하십시오.** 제한은 제작사가 직접 밝힙니다. Shotcut의 다운로드 페이지는 Windows 10 빌드 1809를 최소 사양으로 적고, Kdenlive의 GPU 음성 인식에는 CUDA를 지원하는 NVIDIA GPU가 필요하며, Vapourkit의 DirectML은 DirectX 12 지원이 필요하고, Topaz Video는 VRAM 6GB의 전용 GPU를 명시합니다.`,
+          `**GPU와 Windows 버전을 확인하십시오.** 제한은 제작사가 직접 밝힙니다. Shotcut의 다운로드 페이지는 Windows 10 빌드 1809를 최소 사양으로 적고, Kdenlive의 GPU 음성 인식에는 CUDA를 지원하는 GPU가 필요하며, Vapourkit의 DirectML은 DirectX 12 지원이 필요하고, Topaz Video는 VRAM 6GB의 전용 GPU를 명시합니다.`,
           `**각 AI 단계가 어디서 실행되는지 확인하십시오.** “실행 방식” 열에는 로컬 또는 하이브리드가 표시됩니다. 클라우드 모드나 클라우드 공급자는 대개 선택 설정이므로, API 키를 붙여 넣거나 크레딧을 사기 전에 설정 페이지를 읽으십시오.`,
           `**처음 내려받을 파일을 계획하십시오.** Shotcut의 릴리스 노트는 음성 모델이 포함되지 않는다고 하고, Kdenlive는 약 2GB의 Whisper 의존 파일을 제안하며, Vapourkit은 첫 실행 때 의존 파일을 내려받으므로 온라인일 때 받아 두십시오.`,
           `**서명 여부를 보십시오.** AutoClip과 Concat의 README는 Windows 빌드가 서명되지 않았다고 밝히므로, 제작사 페이지나 GitHub Releases에서만 받고 SmartScreen 안내를 읽은 뒤 계속하십시오.`,
@@ -2893,7 +2893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `흔한 실수`,
         items: [
           `**GPU 항목을 확인하기 전에 설치하기.** [Topaz Video의 요구 사항](https://docs.topazlabs.com/topaz-video/system-requirements)은 VRAM 6GB의 전용 GPU를 최소 사양으로 명시하고, [Vapourkit README](https://github.com/Kim2091/vapourkit)는 TensorRT에 NVIDIA 16 시리즈 이상과 드라이버 580 이상을 명시하므로, 먼저 둘 다 내 카드와 비교하십시오.`,
-          `**“로컬”을 모든 설정에 대한 약속으로 받아들이기.** “실행 방식” 열과 AI 설정을 확인하십시오. [AutoClip README](https://github.com/zhouxiaoka/autoclip)는 클라우드 분석이 받아쓰기 텍스트를 보내고 클라우드 음성 인식이 오디오를 업로드한다고 하며, [Topaz Video 페이지](https://www.topazlabs.com/topaz-video)는 크레딧을 쓰는 선택형 클라우드 모드를 설명합니다.`,
+          `**“로컬”을 모든 설정에 대한 약속으로 받아들이기.** “실행 방식” 열과 AI 설정을 확인하십시오. [AutoClip README](https://github.com/zhouxiaoka/autoclip)는 클라우드 분석이 받아쓰기 텍스트를 보내고 클라우드 음성 인식이 오디오를 업로드한다고 하고 개인정보 페이지는 익명 사용 통계가 기본으로 켜져 있다고 덧붙이며, [Topaz Video 페이지](https://www.topazlabs.com/topaz-video)는 크레딧을 쓰는 클라우드 렌더링 옵션을 설명하고 1.8.0 릴리스 게시글은 일부 모델을 클라우드 전용으로 표시합니다.`,
           `**음성 모델을 받기 전에 오프라인으로 전환하기.** [Shotcut 릴리스 노트](https://www.shotcut.org/download/releasenotes/)에 따르면 설치에 모델이 포함되지 않으므로, 온라인일 때 내려받고 네트워크를 끈 상태에서 클립 하나를 시험하십시오.`,
           `**출처를 모르는 곳의 서명되지 않은 설치 파일 실행하기.** AutoClip과 Concat의 README는 Windows 빌드가 서명되지 않았다고 밝히므로, 제작사 자신의 페이지나 GitHub Releases에서만 받고 SmartScreen 안내를 읽은 뒤 계속하십시오.`,
           `**백업 없이 편집하기.** 일괄 작업 전에는 원본 영상과 프로젝트 사본을 보관하고, 원본 파일을 지우기 전에 앱이 결과물을 어디에 저장하는지 확인하십시오.`,
@@ -2906,12 +2906,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `Windows에서 가장 좋은 로컬 AI 동영상 편집 앱은 무엇입니까?`, a: `GPU와 작업에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 유료 스위트이며, AutoClip은 자막 클립을 만들고, FrameShift와 Vapourkit은 내 GPU로 업스케일하며, Topaz Video는 유료 화질 개선 앱입니다. 각 앱의 이유는 위 추천 항목에 있습니다.` },
-          { q: `이 동영상 편집 앱에는 NVIDIA GPU가 필요합니까?`, a: `전부는 아닙니다. 제작사에 따르면 Kdenlive의 GPU 음성 인식에는 CUDA를 지원하는 NVIDIA GPU가 필요하고, Vapourkit은 NVIDIA 16 시리즈 이상용 TensorRT와 DirectX 12를 지원하는 AMD·Intel·NVIDIA GPU용 DirectML을 명시하며, FrameShift는 DirectML로 업스케일하고 CPU 대체 실행을 지원하고, Shotcut의 릴리스 노트는 음성 인식용 Vulkan GPU 옵션을 설명하며, Topaz Video는 VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시합니다.` },
-          { q: `이 Windows용 동영상 편집 앱 중 무료인 것은 무엇입니까?`, a: `Shotcut, Kdenlive, AutoClip, Concat, FrameShift, Vapourkit이 무료로 기록되어 있습니다. Concat의 README는 수익이 일정 기준을 넘으면 상업용 라이선스를 적용하고, FrameShift README는 선택형 BRIA 가중치에 비상업 조건을 적용하며, Vapourkit README는 모델 라이선스를 문서에서 확인하라고 안내합니다. DaVinci Resolve Studio와 Topaz Video는 유료이며 Topaz Video는 구독으로 판매합니다.` },
+          { q: `이 동영상 편집 앱에는 NVIDIA GPU가 필요합니까?`, a: `전부는 아닙니다. 제작사에 따르면 Kdenlive의 GPU 음성 인식에는 CUDA를 지원하는 GPU가 필요하고, Vapourkit은 NVIDIA 16 시리즈 이상용 TensorRT와 DirectX 12를 지원하는 AMD·Intel·NVIDIA GPU용 DirectML을 명시하며, FrameShift는 DirectML로 업스케일하고 CPU 대체 실행을 지원하고, Shotcut의 릴리스 노트는 음성 인식용 Vulkan GPU 옵션을 설명하며, Topaz Video는 VRAM 6GB의 전용 NVIDIA·AMD·Intel GPU를 명시합니다.` },
+          { q: `이 Windows용 동영상 편집 앱 중 무료인 것은 무엇입니까?`, a: `Shotcut(웹사이트 다운로드), Kdenlive, AutoClip, Concat, FrameShift, Vapourkit이 무료로 기록되어 있으며, Shotcut의 Microsoft Store 버전은 주 개발자에 따르면 유료 옵션입니다. Concat의 README는 수익 한도를 Concat 코드로 만든 비공개 소스 제품에만 두고 앱 사용에는 두지 않으며, FrameShift README는 선택형 BRIA 가중치에 비상업 조건을 적용하고, Vapourkit 문서는 포함된 모델 대부분이 비상업 라이선스인 CC BY-NC-SA 4.0이라고 밝힙니다. DaVinci Resolve Studio와 Topaz Video는 유료이며 Topaz Video는 구독으로 판매합니다.` },
           { q: `이 앱 중 Arm용 Windows에서 실행되는 것은 무엇입니까?`, a: `Shotcut의 다운로드 페이지에는 Arm용 설치 파일과 zip이 나와 있습니다. Concat의 README는 Arm 빌드가 중단되었다고 하고, AutoClip, FrameShift, Vapourkit의 README는 x64만 나와 있습니다. Kdenlive, DaVinci Resolve Studio, Topaz Video는 제작사 페이지를 열어 확인하십시오.` },
           { q: `Windows에서 로컬 AI 동영상 편집을 하려면 인터넷이 필요합니까?`, a: `대개 한 번입니다. 앱은 첫 실행 때 음성 모델과 때로는 추가 파일을 내려받고, 그 뒤에는 로컬 단계를 연결 없이 실행할 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 직접 확인하려면 다운로드 후 Wi-Fi를 끄고 작업 하나를 실행해 보십시오.` },
           { q: `Premiere Pro, Clipchamp, CapCut은 이 목록에 있습니까?`, a: `없습니다. 이 목록은 디렉터리에 PromptQuorum 리뷰가 있는 앱만 다루며, Adobe와 Microsoft의 편집기와 CapCut에는 리뷰가 없으므로 PromptQuorum은 이들에 대한 정보가 없고 비교도 하지 않습니다.` },
-          { q: `편집기의 AI가 내 PC에서 실행되는지 클라우드에서 실행되는지 어떻게 알 수 있습니까?`, a: `제작사 페이지와 “실행 방식” 열을 읽은 뒤 시험해 보십시오. AI 단계에 크레딧 카운터나 계정 로그인이 있다면 확인해 볼 단서이며, [Topaz Video 페이지](https://www.topazlabs.com/topaz-video)도 클라우드 모드의 크레딧을 설명합니다. Wi-Fi를 끄면 멈추는 단계는 연결이 필요합니다.` },
+          { q: `편집기의 AI가 내 PC에서 실행되는지 클라우드에서 실행되는지 어떻게 알 수 있습니까?`, a: `제작사 페이지와 “실행 방식” 열을 읽은 뒤 시험해 보십시오. AI 단계에 크레딧 카운터나 계정 로그인이 있다면 확인해 볼 단서이며, [Topaz Video 페이지](https://www.topazlabs.com/topaz-video)도 클라우드 렌더링의 크레딧을 설명합니다. Wi-Fi를 끄면 멈추는 단계는 연결이 필요합니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
         ],
       },

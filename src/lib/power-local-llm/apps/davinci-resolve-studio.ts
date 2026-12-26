@@ -60,6 +60,6 @@ export const app: ToolRecord = {
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { timeline: true, upscaling: true },
   lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-14', // 21.2.2 per press reports; the maker's release-notes summary lists it undated, readme 21.2 is dated 2026-11-04
-  lastUpstreamUpdateSource: 'https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary',
+  lastUpstreamUpdate: '2026-12-14', // DaVinci Resolve Studio 21.2.2: the maker's readme says "Updated December 14, 2026", read 2026-12-26
+  lastUpstreamUpdateSource: 'https://www.blackmagicdesign.com/support/content/readme/80ec658fb65a44f0b89513d6be9fd964',
 }

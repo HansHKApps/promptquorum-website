@@ -41,9 +41,9 @@ export const copy: ListCopy = {
       '**MIT（寛容型）：**字幕付け・翻訳・吹き替えの流れ全体なら{app:smartsub}、字幕ファイルの修正・変換なら{app:subtitle-edit}、字幕ファイルからの吹き替えなら{app:pandrator}。{app:autosubs}と{app:buzz-captions}にもMITのライセンスファイルがあります。AutoSubsはDaVinci ResolveとPremiere Proの中で動き、Buzzは文字起こしを字幕ファイルとして書き出します。',
       '**Apache-2.0（寛容型）：**{app:videolingo}。READMEによると、実行前にLLMのAPIを設定する必要があります。{app:opencreator}はデスクトップのスタジオで、サイトはApache-2.0と、公式のモデルサービス向けの有料クレジットがある無料アプリであることを挙げています。',
       '**GPL-3.0（コピーレフト型）：**動画全体の翻訳と吹き替えなら{app:pyvideotrans}、字幕を焼き込んだ無料の字幕なら{app:captionshaper}。{app:mediachef}はサイトがGPL-3.0と述べており、whisper.cppで文字起こしと字幕ファイルを作ります。',
-      '**AGPL-3.0：**ブラウザのタブまたはデスクトップアプリで使える{app:opensubs}。{app:audiosmith}にもAGPL-3.0のライセンスファイルがあります。Mac専用のボイススタジオでクローン音声を使って吹き替え、READMEによるとクローンには録音した同意の宣言が必要です。',
-      '**MPL-2.0（弱いコピーレフト型）：**{app:tero-subtitler}。READMEが文字起こしにwhisper.cppまたはFaster-Whisper、翻訳と音声にオンラインサービスを挙げている字幕エディタです。',
-      '**ここではオープンソースに数えないもの：**{app:sablate}（記録は独自ライセンスと記載）、{app:transub}（MITのコアと独自のProプラン）、{app:mimvox}（PolyForm Noncommercial）、{app:rescript}（ソース公開型）。無料またはフリーミアムで試せ、[Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)と[Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)の一覧に載っています。',
+      '**AGPL-3.0：**ブラウザのタブまたはデスクトップアプリで使える{app:opensubs}。{app:audiosmith}にもAGPL-3.0のライセンスファイルがあります。Mac専用のボイススタジオでクローン音声を使って吹き替え、READMEによると、録音した同意の宣言がクローンした声を自分のものとして示します。',
+      '**MPL-2.0（弱いコピーレフト型）：**{app:tero-subtitler}。READMEが文字起こしにwhisper.cppまたはFaster-Whisper、自動翻訳にGoogle Translate、音声にElevenLabsを挙げている字幕エディタです。ハンドブックは翻訳エンジンとしてOpenAIとローカルのOllamaまたはOpenAI互換サーバーも挙げています。',
+      '**ここではオープンソースに数えないもの：**{app:sablate}（記録は独自ライセンスと記載）、{app:transub}（MITのコアと独自のProプラン）、{app:mimvox}（PolyForm Noncommercial）、{app:rescript}（ソース公開型）、{app:voicestudio}（フリーミアム：無料のAGPL-3.0アプリと、別のクローズドソースのPro版）。{app:sablate}、{app:mimvox}、{app:voicestudio}は[Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)と[Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)の一覧に載り、{app:transub}（Windowsのみ）はWindowsの一覧に載っています。{app:rescript}はどちらの表にもありません。',
       '**別のパソコンや別の用途：**[全デバイス向けの字幕・吹き替え一覧](/power-local-llm/best-local-subtitle-dubbing-apps)、[オフライン文字起こし一覧](/power-local-llm/best-offline-speech-to-text-apps)、[オープンソースの翻訳一覧](/power-local-llm/best-offline-translation-apps-open-source)。',
     ],
   },
@@ -53,14 +53,14 @@ export const copy: ListCopy = {
       role: '字幕・翻訳・吹き替えを1つで行うMITライセンスのアプリ',
       bestFor: 'すべての工程を1つのMITアプリで',
       why: '**SmartSubは、動画の字幕を生成し、翻訳し、吹き替え、焼き込むデスクトップアプリで、リポジトリのライセンスファイルはMIT Licenseです。**[README](https://github.com/buxuku/SmartSub)は、NVIDIAのカード向け（CUDA）とAMD・Intelのグラフィックス向け（Vulkan）のWindows x64パッケージ（アプリがダウンロードします）、macOS向けのHomebrewキャスク（Apple siliconではCore MLとMetal、IntelではCPUのみ）、文字起こし用のwhisper.cppやfaster-whisperなどのローカルのエンジン、Kokoroなどのローカル音声、音声クローン付きのテキスト読み上げによる吹き替えを挙げています。[ライセンスファイル](https://github.com/buxuku/SmartSub/blob/main/LICENSE)はアプリのコードに及びます。',
-      skip: '設定を確認せずにすべての処理をPC内にとどめたい方には向きません。READMEはクラウドの文字起こしサービスや有料の翻訳・音声サービスもオプションとして挙げ、音声は自分で設定したエンドポイントに送られると説明しています。',
+      skip: '設定を確認せずにすべての処理をPC内にとどめたい方には向きません。READMEはクラウドの文字起こしサービスや有料の翻訳・音声サービスもオプションとして挙げ、音声は自分で設定したエンドポイントに送られると説明しています。 READMEは、ローカルの音声（Kokoro、VITS、ZipVoice）を中国語と英語のみとしているため、他の言語への吹き替えにはオンラインの音声サービスが必要です。',
     },
     {
       slug: 'subtitle-edit',
       role: '字幕ファイルの修正・変換に向くMITライセンスのエディタ',
       bestFor: '字幕ファイルの修正・変換',
       why: '**Subtitle Editは、字幕ファイルの修正、タイミング調整、変換を行う無料の字幕エディタで、リポジトリのライセンスファイルはMIT Licenseです。**[README](https://github.com/SubtitleEdit/subtitleedit)は、Windows 10バージョン22H2以降（最新の状態）と、Apple siliconではmacOS 13以降、IntelではmacOS 12以降が必要なMac用アプリを挙げ、単体のDMGはバージョン5.2.0以降Appleによる署名と公証が済んでいると述べています。[音声認識のドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)は、お使いのコンピュータで動くWhisperエンジン（Whisper CPPやPurfviewのFaster Whisper XXLなど）を、初回使用時にダウンロードされるモデルとともに、オンラインサービスと並べて挙げています。[ライセンスファイル](https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE)はMITのテキストです。',
-      skip: '吹き替え動画やワンクリックの流れが欲しい方には向きません。字幕ファイルを中心に作られており、ドキュメントはローカルのエンジンと並べてオンラインサービスも挙げているため、選ぶエンジンを確認してください。',
+      skip: '吹き替え動画やワンクリックの流れが欲しい方には向きません。字幕ファイルを中心に作られており、[テキスト読み上げのドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)は吹き替えを、完成した字幕に対する別の「Text to speech」の手順として説明しています。音声認識のドキュメントもローカルのエンジンと並べてオンラインサービスを挙げているため、選ぶエンジンを確認してください。',
     },
     {
       slug: 'pandrator',
@@ -81,7 +81,7 @@ export const copy: ListCopy = {
       role: '動画全体を翻訳して吹き替えるGPL-3.0のパイプライン',
       bestFor: '動画全体の翻訳と吹き替え',
       why: '**pyVideoTransは、音声認識、字幕の翻訳、音声合成、動画合成を1つの流れで行って動画を別の言語に翻訳し、リポジトリのライセンスファイルはGNU General Public License バージョン3です。**[README](https://github.com/jianchang512/pyvideotrans)は、Pythonの設定が不要なWindows 10・11用のパッケージ済み.exeを提供し、Mac向けにはソースからのインストールを説明しています。話者ラベル、複数の声での吹き替え、音声クローン、各段階での手動の校正の一時停止を説明し、Faster-Whisper、Ollama、GPT-SoVITSなどのローカルのエンジンを挙げています。[ライセンスファイル](https://github.com/jianchang512/pyvideotrans/blob/main/LICENSE)はGPL-3.0のテキストです。',
-      skip: '設定を確認せずにすべての処理をPC内にとどめたい方、またはAMDやIntelのカードで高速化したい方には向きません。READMEはローカルのエンジンと並べてオンラインのエンジンも挙げ、CUDA 12.8とcuDNN 9.11はNVIDIAのカード向けとしています。ライセンスはプロジェクトのコードに及び、接続先のモデルやオンラインサービスには及びません。',
+      skip: '設定を確認せずにすべての処理をPC内にとどめたい方、またはIntelのカードで高速化したい方には向きません。READMEはローカルのエンジンと並べてオンラインのエンジンも挙げ、NVIDIAのカード向けにCUDA 12.8とcuDNN 9.11を説明し、AMDのカード向けには[Whisper.NET（Vulkan）の手動ガイド](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md)をリンクしています。このガイドは著者によるとWindows 11の1つの環境でのみテストされており、Intelのグラフィックスには触れていません。ライセンスはプロジェクトのコードに及び、接続先のモデルやオンラインサービスには及びません。',
     },
     {
       slug: 'captionshaper',
@@ -95,14 +95,14 @@ export const copy: ListCopy = {
       role: 'ブラウザのタブまたはデスクトップアプリで使えるAGPL-3.0の字幕アプリ',
       bestFor: 'インストール不要、焼き込みも無料',
       why: '**OpenSubsは、ブラウザのタブまたはデスクトップアプリで字幕を作り、サイトはAGPL-3.0-or-laterライセンスを挙げています。**[開発元のサイト](https://opensubs.app)は、Chrome、Edge、Safari、Firefoxのタブ内でWhisperが動くこと、Windows（Microsoft StoreとGitHub、GitHub版は署名されていません）とmacOSのデスクトップ版、ffmpeg入りのインストーラー、SRT・VTT・ASS・TXTの書き出し、字幕を焼き込んだMP4（焼き込みには無料のサインインが必要）を挙げています。リポジトリの[ライセンスファイル](https://github.com/open-subs/opensubs/blob/main/LICENSE)はGNU Affero General Public License バージョン3です。',
-      skip: '吹き替え音声や、すべてのブラウザでの無料翻訳が欲しい方には向きません。サイトによると、Chrome内蔵の翻訳にはデスクトップ版Chrome 138以降が必要で、クラウドのオプションは有料です。',
+      skip: '吹き替え音声、すべてのブラウザでの無料翻訳、またはすべての部品のソースが欲しい方には向きません。サイトによると、Chrome内蔵の翻訳にはデスクトップ版Chrome 138以降が必要で、クラウドのオプションは有料です。また、[README](https://github.com/open-subs/opensubs)によると、同梱のアカウントとクレジットのパッケージはコンパイル済みの形で提供されてソースは公開されておらず、独自のMIT OR Apache-2.0ライセンスの下にあり、リポジトリのそれ以外の部分はAGPL-3.0-or-laterです。',
     },
     {
       slug: 'tero-subtitler',
       role: 'Whisperエンジンをオプションで使えるMPL-2.0の字幕エディタ',
       bestFor: 'オプションのWhisperエンジンで編集',
       why: '**Tero Subtitlerは、Windows、macOS、Linux向けの無料の字幕エディタで、リポジトリのライセンスファイルはMozilla Public License 2.0です。**[README](https://github.com/URUWorks/TeroSubtitler)は、Windows用インストーラーまたはポータブル版とmacOS・Linux版、45以上の字幕形式への対応、音声から字幕への自動文字起こしにwhisper.cppまたはFaster-Whisper、自動翻訳にGoogle Translate、テキスト読み上げと動画の吹き替えにElevenLabsを挙げています。[ライセンスファイル](https://github.com/URUWorks/TeroSubtitler/blob/master/LICENSE)はMPL-2.0のテキストです。',
-      skip: 'すべての処理をPC内にとどめたい方には向きません。Google TranslateとElevenLabsはオンラインサービスなので、各処理で選ぶエンジンを確認してください。',
+      skip: 'すべての処理をPC内にとどめたい方には向きません。Google TranslateとElevenLabsはオンラインサービスで、ハンドブックは吹き替えに自分のElevenLabs APIキーが必要でElevenLabsの利用枠を消費すると説明し、Whisperエンジンはセットアップウィザードがダウンロードを提案する任意の補助プログラムなので、各処理で選ぶエンジンを確認してください。掲載されている番号付きの最新リリースは2026年9月の1.0.2.3で、プレリリースの扱いであり、それより新しいビルドはナイトリーでのみ提供されています。',
     },
   ],
   table: {
@@ -122,7 +122,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'ディレクトリ内のオープンソースの字幕・吹き替えアプリ全{N}件',
-    text: 'この表は、PromptQuorumのレビューがあり、字幕・吹き替えに分類され、無料と記録され、記録に標準的なオープンソースライセンスの表記があるアプリをすべて掲載しています。OpenCreator（Apache-2.0、公式のモデルサービス向けの有料クレジットあり）と、文字起こしに分類されていても字幕ファイルを書き出せるBuzz（MIT）も加えています。ライブ字幕やショート動画のクリップ作成など、主な用途が異なるアプリは除外しています。プラットフォームとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で作られるため、新しいアプリは手作業なしで追加されます。',
+    text: 'この表は、PromptQuorumのレビューがあり、字幕・吹き替えに分類され、無料と記録され、記録に標準的なオープンソースライセンスの表記があるアプリをすべて掲載しています。OpenCreator（Apache-2.0。翻訳と吹き替えの手順には、接続するオンラインのモデルサービスか自前の有料クレジットを使い、READMEによるとプロジェクトとメディアの出力は既定ではローカルに残ります）と、文字起こしに分類されていても字幕ファイルを書き出せるBuzz（MIT）も加えています。表のDockerサーバーのLingarrについて、READMEは字幕ファイルを自動で翻訳するアプリケーションと説明しており、音声から字幕を作ることや動画を吹き替えることには触れていません。ライブ字幕やショート動画のクリップ作成など、主な用途が異なるアプリは除外しています。プラットフォームとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で作られるため、新しいアプリは手作業なしで追加されます。',
   },
   method: {
     title: '選定方法',
@@ -140,7 +140,7 @@ export const copy: ListCopy = {
       '**ローカルのアプリは全処理がローカルだと思い込む。**[VideoLingoのREADME](https://github.com/Huanshere/VideoLingo)はLLMのAPIのURL・キー・モデルを設定するとしており、pyVideoTransはローカルと並べてオンラインのエンジンも挙げ、SmartSubはクラウドのプロバイダーをオプションとして挙げています。「動作環境」列と各処理のエンジン設定を確認してください。',
       '**焼き込み字幕と別ファイルの字幕を混同する。**映像に焼き込んだ字幕は後から消したり直したりできませんが、別のSRTやVTTファイルなら{app:subtitle-edit}で編集できます。{app:opensubs}と{app:captionshaper}は両方の方法を説明しています。',
       '**機械が作った結果を確認せずに公開する。**音声認識も翻訳も間違えることがあるため、公開前に音声と照らして字幕を読み直してください。{app:subtitle-edit}などが使えます。',
-      '**使う権利のない声で吹き替える。**{app:pyvideotrans}、{app:smartsub}、{app:pandrator}、{app:audiosmith}は音声クローンを説明しており、AudioSmithのREADMEはクローンには録音した同意の宣言が必要だと述べています。何を公開できるかは著作権と各国の法律でも決まります。このページは一般的な情報であり、法的助言ではありません。',
+      '**使う権利のない声で吹き替える。**{app:pyvideotrans}、{app:smartsub}、{app:pandrator}、{app:audiosmith}は音声クローンを説明しており、AudioSmithのREADMEは録音した同意の宣言がクローンした声を自分のものとして示すと述べています。何を公開できるかは著作権と各国の法律でも決まります。このページは一般的な情報であり、法的助言ではありません。',
     ],
   },
   faq: {
@@ -148,7 +148,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'オープンソースの字幕・吹き替えアプリはどれですか？', a: '各リポジトリによると、SmartSub、Subtitle Edit、PandratorはMIT License、VideoLingoはApache-2.0、pyVideoTransとCaptionshaperはGPL-3.0、OpenSubsはAGPL-3.0（サイトは「or later」と述べています）、Tero SubtitlerはMPL-2.0です。理由は上の各候補に書いてあります。' },
       { q: 'これらのアプリでMIT、GPL、AGPLは何が違いますか？', a: '一般的に、MITとApache-2.0は再利用の条件が少ない寛容型ライセンスです。GPL-3.0とAGPL-3.0は、変更したバージョンを共有するときに条件が加わるコピーレフト型ライセンスで、AGPLはネットワーク経由で提供される変更版にも及びます。MPL-2.0は条件をファイル単位で適用します。アプリを土台にする前にライセンスの本文を読んでください。これは一般的な情報であり、法的助言ではありません。' },
-      { q: 'オープンソースのアプリで動画を別の言語に吹き替えられますか？', a: 'いくつかが対応を説明しています。pyVideoTransのREADMEは音声認識・字幕翻訳・音声合成・動画合成に加え、複数の声での吹き替えと音声クローンを挙げ、SmartSubのREADMEは音声クローン付きのテキスト読み上げによる吹き替えを挙げ、PandratorのREADMEは音声トラックと字幕トラックを選べる吹き替え動画を書き出すと述べ、VideoLingoのREADMEは複数のテキスト読み上げのオプションによる吹き替えを挙げています。吹き替えの声がどう聞こえるかは、PromptQuorumは試していません。' },
+      { q: 'オープンソースのアプリで動画を別の言語に吹き替えられますか？', a: 'いくつかが対応を説明しています。pyVideoTransのREADMEは音声認識・字幕翻訳・音声合成・動画合成に加え、複数の声での吹き替えと音声クローンを挙げ、SmartSubのREADMEは音声クローン付きのテキスト読み上げによる吹き替え（ローカルの音声は中国語と英語のみ）を挙げ、PandratorのREADMEは音声トラックと字幕トラックを選べる吹き替え動画を書き出すと述べ、VideoLingoのREADMEは複数のテキスト読み上げのオプションによる吹き替えを挙げています。吹き替えの声がどう聞こえるかは、PromptQuorumは試していません。' },
       { q: 'オープンソースなら、アプリ全体がオフラインで動くのですか？', a: 'いいえ。ライセンスが定めるのはコードの使い方であり、各処理がどこで動くかではありません。VideoLingoのREADMEはLLMのAPIを設定するとしており、pyVideoTransとSmartSubはローカルと並べてオンラインのエンジンも挙げ、Tero SubtitlerのREADMEはGoogle TranslateとElevenLabsを挙げています。「動作環境」列には各アプリのローカルまたはハイブリッドが表示されます。' },
       { q: '8つの候補はすべて無料ですか？', a: '8つともディレクトリでは無料と記録されています。無料とは記録上の価格のことで、各モデルの条件のことではありません。PandratorのREADMEは一部のモデルが非商用利用に限られると述べており、接続するオンラインエンジンには別の料金がかかる場合があります。' },
       { q: '一部のアプリを開くときにシステムが警告を出すのはなぜですか？', a: '署名されていないビルドがあるためです。[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はアプリがまだ署名されていないと述べ、[PandratorのREADME](https://github.com/lukaszliniewicz/Pandrator)はWindows用ランチャーが署名されていないと述べ、[OpenSubsのサイト](https://opensubs.app)はGitHub版のビルドが署名されていないと述べています。一方、Subtitle EditのREADMEは、Mac用アプリはバージョン5.2.0以降Appleによる署名と公証が済んでいると述べています。開発元のページからだけダウンロードし、表示を読んでから確認しましょう。' },

@@ -489,10 +489,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `What is the best subtitle app for Windows?`,
         answer: `It depends on your Windows version, your graphics card and the result you need. Captionshaper is a free subtitle app with a Windows installer, Subtitle Edit corrects subtitle files, Transub checks and burns in subtitles, and pyVideoTrans, SmartSub and Pandrator add dubbing.`,
         bullets: [
-          `Free subtitles with captions burned in, from an installer: Captionshaper. Styled burned-in captions with a free tier: Sablate.`,
+          `Free subtitles with captions burned in, from an installer: Captionshaper. Styled burned-in captions with a free tier (a small mark on the free export): Sablate.`,
           `Correct or convert a subtitle file: Subtitle Edit. Quality checks, translation and burn-in in one workbench: Transub.`,
           `Translate and dub a video: pyVideoTrans (ready-to-run package), SmartSub (CUDA or Vulkan) or Pandrator (local voices).`,
-          `Nothing to install: OpenSubs in a browser tab, or from the Microsoft Store.`,
+          `Nothing to install: OpenSubs in a browser tab (its Microsoft Store build is an optional install).`,
           `Check your graphics card first: NVIDIA, AMD and Intel cards get different packages in some of these apps.`,
         ],
       },
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `TL;DR`, anchor: 'tldr' },
       { label: `Pick by Windows Version and Graphics Card First, Then by the Result You Need`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: Free Subtitle App With a Windows Installer`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Subtitle Editor for Windows 10 and 11`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Subtitle Editor for Windows 10 22H2 or Later`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: Windows Subtitle Workbench With Quality Checks`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: Subtitle App With Styled Captions and a Free Tier`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: Ready-to-Run Windows Package for Translating and Dubbing`, anchor: 'pick-pyvideotrans' },
@@ -539,11 +539,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pick by Windows Version and Graphics Card First, Then by the Result You Need`,
         content: `**Check your Windows version and your graphics card first, then choose by the result you need: a subtitle file, burned-in captions or a dubbed voice.** This page covers Windows only; the [subtitle and dubbing list for every device](/power-local-llm/best-local-subtitle-dubbing-apps) has the full spread, and each line below names the app to try first.`,
         items: [
-          `**Free subtitles from an installer:** ${reviewLink('captionshaper', 'en')}. **Styled burned-in captions with a free tier:** ${reviewLink('sablate', 'en')}.`,
+          `**Free subtitles from an installer:** ${reviewLink('captionshaper', 'en')}. **Styled burned-in captions with a free tier (a small mark on the free export):** ${reviewLink('sablate', 'en')}.`,
           `**Checks, translation and burn-in in one workbench:** ${reviewLink('transub', 'en')}, whose README lists Windows 10 and 11 and is written mainly in Chinese.`,
           `**Translate a video and give it a new voice:** ${reviewLink('pyvideotrans', 'en')}, ${reviewLink('smartsub', 'en')} or ${reviewLink('pandrator', 'en')}. ${reviewLink('videolingo', 'en')} also dubs, but its README says you configure an LLM API before it runs.`,
           `**Correct or convert a subtitle file, or work inside DaVinci Resolve or Premiere Pro:** ${reviewLink('subtitle-edit', 'en')} or ${reviewLink('autosubs', 'en')}, which lists a Windows installer. ${reviewLink('tero-subtitler', 'en')} is another subtitle editor with a Windows installer or portable build.`,
-          `**Nothing to install:** ${reviewLink('opensubs', 'en')} in a browser tab or from the Microsoft Store. **Transcripts and SRT files from a general transcription app:** ${reviewLink('buzz-captions', 'en')} or ${reviewLink('mediachef', 'en')}, whose README or site says the Windows build is unsigned.`,
+          `**Nothing to install:** ${reviewLink('opensubs', 'en')} in a browser tab; its desktop build from the Microsoft Store is optional. **Transcripts and SRT files from a general transcription app:** ${reviewLink('buzz-captions', 'en')} or ${reviewLink('mediachef', 'en')}, whose README or site says the Windows build is unsigned.`,
           `**Dubbing into your own cloned voice:** ${reviewLink('mimvox', 'en')}, whose README recommends an NVIDIA card with 8 GB of video memory for Windows; it makes personal and other non-commercial use free and asks for a commercial licence for paid work.`,
           `**Another computer, a licence question or a different job:** the [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) and [open-source](/power-local-llm/best-local-subtitle-dubbing-apps-open-source) lists, the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) and the [translation list for Windows](/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -554,16 +554,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper is a free subtitle app: you add a video, edit the words it finds, pick a caption style and export.** [The maker’s site](https://hollowbit.dev/captionshaper) lists a Windows 10 or 11 (64-bit) installer, SRT, VTT, ASS or plain text export or an MP4 with the captions burned in, and says the app works without the internet after a one-time speech-model download. The site names the GPL-3.0 licence.`,
           `${factsLine('captionshaper', 'en', LABELS.en)}`,
-          `Skip it if you want a dubbed voice track, since the pages describe captions only, or if you need to know how it uses your graphics card, because they do not say. The [README](https://github.com/hollowbit-dev/captionshaper) says that if Windows SmartScreen appears you choose More info and then Run anyway.`,
+          `Skip it if you want a dubbed voice track, since the pages describe captions only, or if you want graphics-card speed on Windows, because the site says it runs on the processor there, at about one to two times real time on a recent PC. The [README](https://github.com/hollowbit-dev/captionshaper) says that if Windows SmartScreen appears you choose More info and then Run anyway.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Subtitle Editor for Windows 10 and 11`,
+        title: `${toolOf('subtitle-edit').name}: Subtitle Editor for Windows 10 22H2 or Later`,
         content: [
-          `**Subtitle Edit is a free, open-source subtitle editor for correcting, timing and converting subtitle files.** Its [README](https://github.com/SubtitleEdit/subtitleedit) lists Windows 10 version 22H2 or newer, fully updated, and shows an MIT licence. The [speech-to-text documentation](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lists Whisper engines that run on your computer, including Whisper CPP and Purfview’s Faster Whisper XXL, with models downloaded on first use, next to online services.`,
+          `**Subtitle Edit is a free, open-source subtitle editor for correcting, timing and converting subtitle files.** Its [README](https://github.com/SubtitleEdit/subtitleedit) lists Windows 10 version 22H2 or newer, fully updated, and its repository licence file is the MIT License. The [speech-to-text documentation](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lists Whisper engines that run on your computer, including Whisper CPP and Purfview’s Faster Whisper XXL, with models downloaded on first use, next to online services.`,
           `${factsLine('subtitle-edit', 'en', LABELS.en)}`,
-          `Skip it if you want a dubbed video or a one-click workflow: it is built around subtitle files, and the documentation lists online services next to the local engines, so check which engine you select. The README also says older Windows 10 builds may fail with a .NET runtime error.`,
+          `Skip it if you want a one-click dubbing workflow: it is built around subtitle files, and its [text-to-speech documentation](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) describes dubbing as a separate Text to speech step on the finished subtitles. The speech-to-text documentation also lists online services next to the local engines, so check which engine you select. The README also says older Windows 10 builds may fail with a .NET runtime error.`,
         ],
       },
       pick_transub: {
@@ -572,16 +572,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub is a Windows subtitle workbench: it transcribes, translates, checks and burns in subtitles.** Its [README](https://github.com/dlsandy/Transub), which is written mainly in Chinese, lists Windows 10 and 11 (x64) with an installer or zip from GitHub Releases, batch recognition, bilingual translation tracks, quality checks for reading speed, fluency and overlaps, an SRT, VTT and LRC editor with a waveform, and burn-in or soft-subtitle muxing. It names an MIT core and says recognition and translation can run on a local graphics card, with NVIDIA CUDA speeding them up and CPU working more slowly.`,
           `${factsLine('transub', 'en', LABELS.en)}`,
-          `Skip it if you want a dubbed voice, because the README does not mention dubbing, or every feature for free: the README describes a free MIT core next to a proprietary Pro tier whose activation needs a periodic online check. The README also says some third-party model weights can carry non-commercial terms.`,
+          `Skip it if you want a dubbed voice, because the README does not mention dubbing, or every feature for free: the README describes a free MIT core next to a proprietary Pro tier whose activation needs a periodic online check, and its comparison table gives the free edition two burn-in styles and keeps more styles, document ASS export and hardware encoding for Pro. It also lists external translation through Transub Station or an OpenAI-compatible API key in the free edition, and the [3.3.8 release notes](https://github.com/dlsandy/Transub/releases) say DeepL translation sends the subtitle text to DeepL’s cloud, so check the translation method before you assume everything stays on your PC. The README also says some third-party model weights can carry non-commercial terms.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Subtitle App With Styled Captions and a Free Tier`,
         content: [
-          `**Sablate is a desktop app that transcribes a video, translates it and burns styled captions into it.** [The maker’s site](https://sablate.com) lists Windows 10 or later (64-bit), Whisper transcription on your computer with acceleration on NVIDIA graphics cards, offline translation with Argos next to DeepL, OpenAI and Claude if you add your own key, SRT, VTT, ASS and TXT export, and an MKV file with one subtitle track per language.`,
+          `**Sablate is a desktop app that transcribes a video, translates it and burns styled captions into it.** [The maker’s site](https://sablate.com) lists Windows 10 or later (64-bit), Whisper transcription on your computer with acceleration on NVIDIA graphics cards, and offline translation with Argos. It lists SRT, VTT and TXT export and a burned-in MP4 in the free tier, where the MP4 carries a small corner mark, and in the paid Pro tier ASS export, an MKV file with one subtitle track per language and cloud transcription and translation on your own API key (the site names DeepL, OpenAI and Claude).`,
           `${factsLine('sablate', 'en', LABELS.en)}`,
-          `Skip it if you want unlimited free use or a dubbed voice: the site describes a free tier with limits on video length and monthly jobs, and lists dubbing, text to speech and voice cloning among the things Sablate does not do.`,
+          `Skip it if you want unlimited free use or a dubbed voice: the site describes a free tier limited to videos up to 10 minutes and 3 transcription jobs a month, with a small mark on burned-in video, and lists dubbing, text to speech and voice cloning among the things Sablate does not do.`,
         ],
       },
       pick_pyvideotrans: {
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans translates a video into another language in one pipeline: speech recognition, subtitle translation, speech synthesis and video synthesis.** Its [README](https://github.com/jianchang512/pyvideotrans) offers a pre-packaged .exe for Windows 10 and 11 with no Python setup: you extract it to a path without Chinese characters or spaces and start sp.exe. It describes speaker labels, multi-voice dubbing, voice cloning and a pause for manual proofreading at each stage, lists local engines such as Faster-Whisper, Ollama and GPT-SoVITS, and names a GPL-3.0 licence for the project code.`,
           `${factsLine('pyvideotrans', 'en', LABELS.en)}`,
-          `Skip it if you want every step to stay on your PC without checking settings, or if you have an AMD or Intel card and want acceleration: the README lists online engines next to local ones and describes CUDA 12.8 and cuDNN 9.11 for NVIDIA cards only. The licence covers the project code, not the models or online services it connects to.`,
+          `Skip it if you want every step to stay on your PC without checking settings, or if you have an Intel card and want acceleration: the README lists online engines next to local ones, describes CUDA 12.8 and cuDNN 9.11 for NVIDIA cards and links a [manual Whisper.NET (Vulkan) guide](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md) for AMD cards that its author says was tested on one Windows 11 setup; it does not mention Intel graphics. The licence covers the project code, not the models or online services it connects to.`,
         ],
       },
       pick_smartsub: {
@@ -599,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub is an open-source desktop app that generates, translates, dubs and burns subtitles for a video.** Its [README](https://github.com/buxuku/SmartSub) lists Windows x64 packages for NVIDIA cards (CUDA) and for AMD and Intel graphics (Vulkan), which the app downloads, names an MIT licence, lists local engines such as whisper.cpp and faster-whisper for transcription and local voices such as Kokoro, and describes text-to-speech dubbing with voice cloning.`,
           `${factsLine('smartsub', 'en', LABELS.en)}`,
-          `Skip it if you want every step to stay on your PC without checking settings: the README also lists cloud transcription providers and paid translation and voice services as options, and says audio goes to the endpoint you configure.`,
+          `Skip it if you want every step to stay on your PC without checking settings: the README also lists cloud transcription providers and paid translation and voice services as options, and says audio goes to the endpoint you configure. Its README lists the local voices (Kokoro, VITS, ZipVoice) for Chinese and English only, so dubbing into other languages needs an online voice service.`,
         ],
       },
       pick_pandrator: {
@@ -631,7 +631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choose by Windows Version, Graphics Card, Install Route and the Result You Need`,
         items: [
-          `**Check your Windows version and graphics card first.** The makers state their own limits: Subtitle Edit lists Windows 10 version 22H2 or newer, pyVideoTrans names CUDA 12.8 and cuDNN 9.11 for NVIDIA acceleration, SmartSub offers CUDA and Vulkan packages, Transub says an NVIDIA card speeds it up and a CPU still works, and Pandrator offers CPU, Vulkan and CUDA builds.`,
+          `**Check your Windows version and graphics card first.** The makers state their own limits: Subtitle Edit lists Windows 10 version 22H2 or newer, pyVideoTrans names CUDA 12.8 and cuDNN 9.11 for NVIDIA acceleration and links a Whisper.NET guide for AMD, SmartSub offers CUDA and Vulkan packages, Transub says an NVIDIA card speeds it up and a CPU still works, and Pandrator offers CPU, Vulkan and CUDA builds.`,
           `**Choose an install route you are comfortable with.** The picks use an installer, a zip you extract, a manager .exe, the Microsoft Store or a browser tab, and some builds are not signed, so Windows SmartScreen may ask you to confirm the first launch.`,
           `**Decide on the output first.** A subtitle file (SRT, VTT, ASS), captions burned into a new MP4 and a dubbed audio track are different results; check which one the app makes and which formats your video editor imports.`,
           `**Check where each step runs.** Subtitling and dubbing chain recognition, translation and voice synthesis, and each step can run on your PC or at an online service; the Runs column shows Local or Hybrid.`,
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `All ${N} Windows Subtitle and Dubbing Apps in the Directory`,
-        content: `This table lists every app with a PromptQuorum review that is tagged subtitles and dubbing and whose record lists Windows under platforms, plus Buzz, which is filed under speech to text but exports subtitle files. It leaves out apps whose main job is different, such as live subtitles, short-video clip makers, video editors and a video downloader. The records, not PromptQuorum tests, give platform and licence, and the table fills itself from the directory, so new apps appear without a manual edit.`,
+        content: `This table lists every app with a PromptQuorum review that is tagged subtitles and dubbing and whose record lists Windows under platforms, plus Buzz, which is filed under speech to text but exports subtitle files. It leaves out apps whose main job is different, such as live subtitles, short-video clip makers, video editors and a video downloader. OpenCreator, one of the rows, uses an online model service you connect or its own paid credits for its translation and dubbing steps, so check what is sent to that service; its README says projects and media outputs stay local by default. The records, not PromptQuorum tests, give platform and licence, and the table fills itself from the directory, so new apps appear without a manual edit.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Common Mistakes`,
         items: [
-          `**Downloading a CUDA package without an NVIDIA card.** [pyVideoTrans’s README](https://github.com/jianchang512/pyvideotrans) describes CUDA 12.8 and cuDNN 9.11 for NVIDIA cards only, and [SmartSub’s README](https://github.com/buxuku/SmartSub) lists separate Vulkan packages for AMD and Intel graphics, so check your card in the Performance tab of Task Manager before you download.`,
+          `**Downloading a CUDA package without an NVIDIA card.** [pyVideoTrans’s README](https://github.com/jianchang512/pyvideotrans) describes CUDA 12.8 and cuDNN 9.11 for NVIDIA cards and links a manual Whisper.NET guide for AMD cards, and [SmartSub’s README](https://github.com/buxuku/SmartSub) lists separate Vulkan packages for AMD and Intel graphics, so check your card in the Performance tab of Task Manager before you download.`,
           `**Mixing up burned-in and separate subtitles.** Captions burned into the picture cannot be switched off or fixed later, while a separate SRT or VTT file can be edited in ${reviewLink('subtitle-edit', 'en')}; ${reviewLink('opensubs', 'en')} and ${reviewLink('sablate', 'en')} describe both options.`,
           `**Assuming a local app keeps every step local.** [VideoLingo’s README](https://github.com/Huanshere/VideoLingo) says you configure an LLM API URL, key and model, pyVideoTrans lists online engines next to local ones, and SmartSub lists cloud providers as options. Check the Runs column and each step’s engine setting.`,
           `**Opening an unsigned installer without reading the prompt.** [Captionshaper’s README](https://github.com/hollowbit-dev/captionshaper) mentions the SmartScreen prompt and [Pandrator’s README](https://github.com/lukaszliniewicz/Pandrator) says its Windows launcher is unsigned, so download only from the maker’s own page and read what Windows says before you confirm.`,
@@ -671,8 +671,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best subtitle app for Windows?`, a: `It depends on your Windows version, your graphics card and the result you need. Captionshaper is a free subtitle app with a Windows installer, Subtitle Edit corrects subtitle files, Transub adds quality checks, and pyVideoTrans, SmartSub and Pandrator add dubbing. The picks above give the reason for each.` },
-          { q: `Which of these subtitle apps use an NVIDIA graphics card?`, a: `According to the makers, pyVideoTrans names CUDA 12.8 and cuDNN 9.11 for NVIDIA acceleration, Transub says NVIDIA CUDA speeds up recognition and translation, SmartSub offers CUDA packages for NVIDIA and Vulkan packages for AMD and Intel, Sablate lists acceleration on NVIDIA cards, and Pandrator offers CPU, Vulkan and CUDA builds. The Captionshaper pages do not say how it uses a graphics card.` },
-          { q: `Can a Windows app dub a video into another language?`, a: `Several describe it. pyVideoTrans’s README lists speech recognition, subtitle translation, speech synthesis and video synthesis with multi-voice dubbing and voice cloning, SmartSub’s README lists text-to-speech dubbing with voice cloning, and Pandrator’s README says it exports a dubbed video with selectable audio and subtitle tracks. PromptQuorum did not test how any dubbed voice sounds.` },
+          { q: `Which of these subtitle apps use an NVIDIA graphics card?`, a: `According to the makers, pyVideoTrans names CUDA 12.8 and cuDNN 9.11 for NVIDIA acceleration and a manual Whisper.NET guide for AMD, Transub says NVIDIA CUDA speeds up recognition and translation, SmartSub offers CUDA packages for NVIDIA and Vulkan packages for AMD and Intel, Sablate lists acceleration on NVIDIA cards, and Pandrator offers CPU, Vulkan and CUDA builds. Captionshaper’s site says it runs on the processor on Windows, about one to two times real time on a recent PC, and uses the GPU only on Apple silicon Macs.` },
+          { q: `Can a Windows app dub a video into another language?`, a: `Several describe it. pyVideoTrans’s README lists speech recognition, subtitle translation, speech synthesis and video synthesis with multi-voice dubbing and voice cloning, SmartSub’s README lists text-to-speech dubbing with voice cloning, with local voices for Chinese and English only, and Pandrator’s README says it exports a dubbed video with selectable audio and subtitle tracks. PromptQuorum did not test how any dubbed voice sounds.` },
           { q: `Which of these Windows apps are free?`, a: `Captionshaper, Subtitle Edit, pyVideoTrans, SmartSub, Pandrator and OpenSubs are listed as free. Sablate and Transub are freemium: Sablate’s site describes a free tier with limits and a Pro tier, and Transub’s README describes a free MIT core next to a proprietary Pro tier. Online engines you connect can have their own prices.` },
           { q: `Why does Windows warn me when I open some of these apps?`, a: `Some builds are not signed. The [Captionshaper README](https://github.com/hollowbit-dev/captionshaper) says that if SmartScreen appears you choose More info and then Run anyway, the [Pandrator README](https://github.com/lukaszliniewicz/Pandrator) says its Windows launcher is unsigned, and [MediaChef’s site](https://mediachef.app) says its builds are not yet signed by Apple or Microsoft. Download only from the maker’s own page and read the prompt before you confirm.` },
           { q: `Are these subtitle apps in the Microsoft Store?`, a: `The maker pages read for this list mention a Microsoft Store listing only for OpenSubs. The others describe an installer, a zip you extract, a manager .exe or a batch file. Store listings change, so open the maker’s page linked in each pick for the current way to install.` },
@@ -764,10 +764,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Welche ist die beste Untertitel-App für Windows?`,
         answer: `Das hängt von Windows-Version, Grafikkarte und gewünschtem Ergebnis ab. Captionshaper ist eine kostenlose Untertitel-App mit Windows-Installer, Subtitle Edit korrigiert Untertiteldateien, Transub prüft und brennt Untertitel ein, und pyVideoTrans, SmartSub und Pandrator synchronisieren Videos.`,
         bullets: [
-          `Kostenlose Untertitel mit eingebrannten Titeln aus einem Installer: Captionshaper. Gestaltete eingebrannte Titel mit kostenlosem Tarif: Sablate.`,
+          `Kostenlose Untertitel mit eingebrannten Titeln aus einem Installer: Captionshaper. Gestaltete eingebrannte Titel mit kostenlosem Tarif (kleine Markierung beim kostenlosen Export): Sablate.`,
           `Untertiteldatei korrigieren oder umwandeln: Subtitle Edit. Qualitätsprüfung, Übersetzung und Einbrennen in einer Werkbank: Transub.`,
           `Ein Video übersetzen und synchronisieren: pyVideoTrans (fertiges Paket), SmartSub (CUDA oder Vulkan) oder Pandrator (lokale Stimmen).`,
-          `Nichts installieren: OpenSubs im Browser-Tab oder aus dem Microsoft Store.`,
+          `Nichts installieren: OpenSubs im Browser-Tab (der Build aus dem Microsoft Store ist eine optionale Installation).`,
           `Prüfen Sie zuerst Ihre Grafikkarte: NVIDIA-, AMD- und Intel-Karten bekommen in manchen dieser Apps unterschiedliche Pakete.`,
         ],
       },
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `Zusammenfassung`, anchor: 'tldr' },
       { label: `Erst nach Windows-Version und Grafikkarte wählen, dann nach dem gewünschten Ergebnis`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: Kostenlose Untertitel-App mit Windows-Installer`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Untertitel-Editor für Windows 10 und 11`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Untertitel-Editor für Windows 10 ab 22H2`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: Windows-Untertitel-Werkbank mit Qualitätsprüfung`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: Untertitel-App mit gestalteten Titeln und kostenlosem Tarif`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: Fertiges Windows-Paket zum Übersetzen und Synchronisieren`, anchor: 'pick-pyvideotrans' },
@@ -814,11 +814,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Erst nach Windows-Version und Grafikkarte wählen, dann nach dem gewünschten Ergebnis`,
         content: `**Prüfen Sie zuerst Windows-Version und Grafikkarte und wählen Sie dann nach dem Ergebnis, das Sie brauchen: eine Untertiteldatei, eingebrannte Untertitel oder eine synchronisierte Stimme.** Diese Seite gilt nur für Windows; die [Untertitel- und Dubbing-Liste für alle Geräte](/de/power-local-llm/best-local-subtitle-dubbing-apps) zeigt das ganze Spektrum, und jede Zeile unten nennt die App, die Sie zuerst ausprobieren sollten.`,
         items: [
-          `**Kostenlose Untertitel aus einem Installer:** ${reviewLink('captionshaper', 'de')}. **Gestaltete eingebrannte Untertitel mit kostenlosem Tarif:** ${reviewLink('sablate', 'de')}.`,
+          `**Kostenlose Untertitel aus einem Installer:** ${reviewLink('captionshaper', 'de')}. **Gestaltete eingebrannte Untertitel mit kostenlosem Tarif (kleine Markierung beim kostenlosen Export):** ${reviewLink('sablate', 'de')}.`,
           `**Prüfen, übersetzen und einbrennen in einer Werkbank:** ${reviewLink('transub', 'de')}, deren README Windows 10 und 11 nennt und überwiegend auf Chinesisch geschrieben ist.`,
           `**Ein Video übersetzen und mit neuer Stimme versehen:** ${reviewLink('pyvideotrans', 'de')}, ${reviewLink('smartsub', 'de')} oder ${reviewLink('pandrator', 'de')}. ${reviewLink('videolingo', 'de')} synchronisiert ebenfalls, doch laut README müssen Sie vor dem Start eine LLM-API einrichten.`,
           `**Untertiteldatei korrigieren oder umwandeln oder in DaVinci Resolve oder Premiere Pro arbeiten:** ${reviewLink('subtitle-edit', 'de')} oder ${reviewLink('autosubs', 'de')}, das einen Windows-Installer nennt. ${reviewLink('tero-subtitler', 'de')} ist ein weiterer Untertitel-Editor mit Windows-Installer oder portabler Version.`,
-          `**Nichts installieren:** ${reviewLink('opensubs', 'de')} im Browser-Tab oder aus dem Microsoft Store. **Transkripte und SRT-Dateien aus einer allgemeinen Transkriptions-App:** ${reviewLink('buzz-captions', 'de')} oder ${reviewLink('mediachef', 'de')}, deren README oder Website sagt, dass der Windows-Build nicht signiert ist.`,
+          `**Nichts installieren:** ${reviewLink('opensubs', 'de')} im Browser-Tab; der Desktop-Build aus dem Microsoft Store ist optional. **Transkripte und SRT-Dateien aus einer allgemeinen Transkriptions-App:** ${reviewLink('buzz-captions', 'de')} oder ${reviewLink('mediachef', 'de')}, deren README oder Website sagt, dass der Windows-Build nicht signiert ist.`,
           `**Synchronisieren mit der eigenen geklonten Stimme:** ${reviewLink('mimvox', 'de')}, dessen README für Windows eine NVIDIA-Karte mit 8 GB Grafikspeicher empfiehlt; die private und sonstige nichtkommerzielle Nutzung ist kostenlos, für bezahlte Arbeiten wird eine kommerzielle Lizenz verlangt.`,
           `**Anderer Computer, Lizenzfrage oder andere Aufgabe:** die Listen für [Mac](/de/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) und [Open Source](/de/power-local-llm/best-local-subtitle-dubbing-apps-open-source), die [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows) und die [Übersetzungsliste für Windows](/de/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -829,16 +829,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper ist eine kostenlose Untertitel-App: Sie fügen ein Video hinzu, korrigieren die erkannten Wörter, wählen einen Titelstil und exportieren.** Die [Website des Herstellers](https://hollowbit.dev/captionshaper) nennt einen Installer für Windows 10 oder 11 (64 Bit), Export als SRT, VTT, ASS oder reinen Text oder ein MP4 mit eingebrannten Titeln und sagt, dass die App nach einem einmaligen Download des Sprachmodells ohne Internet arbeitet. Die Website nennt die Lizenz GPL-3.0.`,
           `${factsLine('captionshaper', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine synchronisierte Stimme wollen, denn die Seiten beschreiben nur Untertitel, oder wenn Sie wissen müssen, wie die App Ihre Grafikkarte nutzt, denn dazu sagen sie nichts. Die [README](https://github.com/hollowbit-dev/captionshaper) sagt, dass Sie bei einer SmartScreen-Meldung von Windows „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.`,
+          `Verzichten Sie darauf, wenn Sie eine synchronisierte Stimme wollen, denn die Seiten beschreiben nur Untertitel, oder wenn Sie unter Windows Grafikkarten-Tempo wollen, denn die Website sagt, dass die App dort auf dem Prozessor läuft, etwa ein- bis zweimal so schnell wie Echtzeit auf einem aktuellen PC. Die [README](https://github.com/hollowbit-dev/captionshaper) sagt, dass Sie bei einer SmartScreen-Meldung von Windows „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Untertitel-Editor für Windows 10 und 11`,
+        title: `${toolOf('subtitle-edit').name}: Untertitel-Editor für Windows 10 ab 22H2`,
         content: [
-          `**Subtitle Edit ist ein kostenloser Open-Source-Untertitel-Editor zum Korrigieren, Timen und Umwandeln von Untertiteldateien.** Die [README](https://github.com/SubtitleEdit/subtitleedit) nennt Windows 10 Version 22H2 oder neuer, vollständig aktualisiert, und zeigt eine MIT-Lizenz. Die [Dokumentation zur Spracherkennung](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) führt Whisper-Engines auf, die auf Ihrem Computer laufen, darunter Whisper CPP und Purfviews Faster Whisper XXL, und ihre Modelle beim ersten Einsatz laden, neben Online-Diensten.`,
+          `**Subtitle Edit ist ein kostenloser Open-Source-Untertitel-Editor zum Korrigieren, Timen und Umwandeln von Untertiteldateien.** Die [README](https://github.com/SubtitleEdit/subtitleedit) nennt Windows 10 Version 22H2 oder neuer, vollständig aktualisiert, und die Lizenzdatei im Repository ist die MIT-Lizenz. Die [Dokumentation zur Spracherkennung](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) führt Whisper-Engines auf, die auf Ihrem Computer laufen, darunter Whisper CPP und Purfviews Faster Whisper XXL, und ihre Modelle beim ersten Einsatz laden, neben Online-Diensten.`,
           `${factsLine('subtitle-edit', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein synchronisiertes Video oder einen Ein-Klick-Ablauf wollen: Die App ist um Untertiteldateien herum gebaut, und die Dokumentation führt neben den lokalen Engines Online-Dienste auf; prüfen Sie daher, welche Engine Sie wählen. Die README sagt außerdem, dass ältere Windows-10-Builds mit einem .NET-Laufzeitfehler scheitern können.`,
+          `Verzichten Sie darauf, wenn Sie einen Ein-Klick-Ablauf für Dubbing wollen: Die App ist um Untertiteldateien herum gebaut, und ihre [Dokumentation zu Text-to-Speech](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) beschreibt Dubbing als eigenen Schritt „Text to speech“ auf den fertigen Untertiteln. Die Dokumentation zur Spracherkennung führt außerdem neben den lokalen Engines Online-Dienste auf; prüfen Sie daher, welche Engine Sie wählen. Die README sagt außerdem, dass ältere Windows-10-Builds mit einem .NET-Laufzeitfehler scheitern können.`,
         ],
       },
       pick_transub: {
@@ -847,16 +847,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub ist eine Untertitel-Werkbank für Windows: Sie transkribiert, übersetzt, prüft und brennt Untertitel ein.** Die [README](https://github.com/dlsandy/Transub), die überwiegend auf Chinesisch geschrieben ist, nennt Windows 10 und 11 (x64) mit Installer oder Zip aus den GitHub-Releases, Stapel-Spracherkennung, zweisprachige Übersetzungsspuren, Qualitätsprüfungen zu Lesegeschwindigkeit, Flüssigkeit und Überlappungen, einen SRT-, VTT- und LRC-Editor mit Wellenform sowie Einbrennen oder Einbetten als Softuntertitel. Sie nennt einen MIT-Kern und sagt, dass Erkennung und Übersetzung auf einer lokalen Grafikkarte laufen können; NVIDIA CUDA beschleunigt sie, eine CPU arbeitet langsamer.`,
           `${factsLine('transub', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine synchronisierte Stimme wollen, denn die README erwähnt kein Dubbing, oder wenn Sie alle Funktionen kostenlos wollen: die README beschreibt einen kostenlosen MIT-Kern neben einer proprietären Pro-Stufe, deren Aktivierung eine regelmäßige Online-Prüfung braucht. Die README sagt außerdem, dass einige Modellgewichte von Dritten nichtkommerzielle Bedingungen tragen können.`,
+          `Verzichten Sie darauf, wenn Sie eine synchronisierte Stimme wollen, denn die README erwähnt kein Dubbing, oder wenn Sie alle Funktionen kostenlos wollen: die README beschreibt einen kostenlosen MIT-Kern neben einer proprietären Pro-Stufe, deren Aktivierung eine regelmäßige Online-Prüfung braucht, und ihre Vergleichstabelle gibt der kostenlosen Ausgabe zwei Einbrenn-Stile und behält weitere Stile, ASS-Export für Dokumente und Hardware-Kodierung der Pro-Stufe vor. Sie führt außerdem in der kostenlosen Ausgabe externe Übersetzung über Transub Station oder einen OpenAI-kompatiblen API-Schlüssel auf, und die [Versionshinweise zu 3.3.8](https://github.com/dlsandy/Transub/releases) sagen, dass bei der Übersetzung mit DeepL der Untertiteltext an die DeepL-Cloud gesendet wird; prüfen Sie daher die Übersetzungsmethode, bevor Sie annehmen, dass alles auf Ihrem PC bleibt. Die README sagt außerdem, dass einige Modellgewichte von Dritten nichtkommerzielle Bedingungen tragen können.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Untertitel-App mit gestalteten Titeln und kostenlosem Tarif`,
         content: [
-          `**Sablate ist eine Desktop-App, die ein Video transkribiert, übersetzt und gestaltete Titel einbrennt.** Die [Website des Herstellers](https://sablate.com) nennt Windows 10 oder neuer (64 Bit), Whisper-Transkription auf Ihrem Computer mit Beschleunigung auf NVIDIA-Grafikkarten, Offline-Übersetzung mit Argos neben DeepL, OpenAI und Claude, wenn Sie einen eigenen Schlüssel eintragen, Export als SRT, VTT, ASS und TXT sowie eine MKV-Datei mit je einer Untertitelspur pro Sprache.`,
+          `**Sablate ist eine Desktop-App, die ein Video transkribiert, übersetzt und gestaltete Titel einbrennt.** Die [Website des Herstellers](https://sablate.com) nennt Windows 10 oder neuer (64 Bit), Whisper-Transkription auf Ihrem Computer mit Beschleunigung auf NVIDIA-Grafikkarten und Offline-Übersetzung mit Argos. Sie nennt Export als SRT, VTT und TXT sowie ein eingebranntes MP4 im kostenlosen Tarif, wobei das MP4 eine kleine Markierung in der Ecke trägt, und in der bezahlten Pro-Stufe ASS-Export, eine MKV-Datei mit je einer Untertitelspur pro Sprache sowie Cloud-Transkription und -Übersetzung mit Ihrem eigenen API-Schlüssel (die Website nennt DeepL, OpenAI und Claude).`,
           `${factsLine('sablate', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie unbegrenzte kostenlose Nutzung oder eine synchronisierte Stimme wollen: Laut Website gibt es einen kostenlosen Tarif mit Grenzen bei Videolänge und Aufträgen pro Monat, und Dubbing, Text-to-Speech und Stimmklonen stehen unter den Dingen, die Sablate nicht tut.`,
+          `Verzichten Sie darauf, wenn Sie unbegrenzte kostenlose Nutzung oder eine synchronisierte Stimme wollen: Laut Website gibt es einen kostenlosen Tarif, der auf Videos bis 10 Minuten und 3 Transkriptionsaufträge im Monat begrenzt ist und eingebranntes Video mit einer kleinen Markierung versieht, und Dubbing, Text-to-Speech und Stimmklonen stehen unter den Dingen, die Sablate nicht tut.`,
         ],
       },
       pick_pyvideotrans: {
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans übersetzt ein Video in einem Ablauf in eine andere Sprache: Spracherkennung, Untertitelübersetzung, Sprachsynthese und Videosynthese.** Die [README](https://github.com/jianchang512/pyvideotrans) bietet ein vorgepacktes .exe für Windows 10 und 11 ohne Python-Einrichtung: Sie entpacken es in einen Pfad ohne chinesische Zeichen und Leerzeichen und starten sp.exe. Sie beschreibt Sprecherkennzeichnung, Dubbing mit mehreren Stimmen, Stimmklonen und eine Pause zum manuellen Korrigieren in jeder Stufe, führt lokale Engines wie Faster-Whisper, Ollama und GPT-SoVITS auf und nennt für den Projektcode die Lizenz GPL-3.0.`,
           `${factsLine('pyvideotrans', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn jeder Schritt auf Ihrem PC bleiben soll, ohne dass Sie Einstellungen prüfen, oder wenn Sie eine AMD- oder Intel-Karte haben und Beschleunigung wollen: Die README führt neben lokalen auch Online-Engines auf und beschreibt CUDA 12.8 und cuDNN 9.11 nur für NVIDIA-Karten. Die Lizenz gilt für den Projektcode, nicht für die Modelle oder Online-Dienste, mit denen die App sich verbindet.`,
+          `Verzichten Sie darauf, wenn jeder Schritt auf Ihrem PC bleiben soll, ohne dass Sie Einstellungen prüfen, oder wenn Sie eine Intel-Karte haben und Beschleunigung wollen: Die README führt neben lokalen auch Online-Engines auf, beschreibt CUDA 12.8 und cuDNN 9.11 für NVIDIA-Karten und verlinkt eine [manuelle Anleitung für Whisper.NET (Vulkan)](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md) für AMD-Karten, die laut ihrem Autor nur auf einem Windows-11-System getestet wurde; Intel-Grafik erwähnt sie nicht. Die Lizenz gilt für den Projektcode, nicht für die Modelle oder Online-Dienste, mit denen die App sich verbindet.`,
         ],
       },
       pick_smartsub: {
@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub ist eine Open-Source-Desktop-App, die Untertitel für ein Video erzeugt, übersetzt, vertont und einbrennt.** Die [README](https://github.com/buxuku/SmartSub) führt Windows-x64-Pakete für NVIDIA-Karten (CUDA) und für AMD- und Intel-Grafik (Vulkan) auf, die die App herunterlädt, nennt eine MIT-Lizenz, führt lokale Engines wie whisper.cpp und faster-whisper für die Transkription sowie lokale Stimmen wie Kokoro auf und beschreibt Dubbing per Text-to-Speech mit Stimmklonen.`,
           `${factsLine('smartsub', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn jeder Schritt auf Ihrem PC bleiben soll, ohne dass Sie Einstellungen prüfen: Die README führt auch Cloud-Anbieter für die Transkription sowie kostenpflichtige Übersetzungs- und Stimmdienste als Optionen auf und sagt, dass das Audio an den von Ihnen eingerichteten Endpunkt geht.`,
+          `Verzichten Sie darauf, wenn jeder Schritt auf Ihrem PC bleiben soll, ohne dass Sie Einstellungen prüfen: Die README führt auch Cloud-Anbieter für die Transkription sowie kostenpflichtige Übersetzungs- und Stimmdienste als Optionen auf und sagt, dass das Audio an den von Ihnen eingerichteten Endpunkt geht. Die README führt die lokalen Stimmen (Kokoro, VITS, ZipVoice) nur für Chinesisch und Englisch auf; Dubbing in andere Sprachen braucht daher einen Online-Stimmdienst.`,
         ],
       },
       pick_pandrator: {
@@ -906,7 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Nach Windows-Version, Grafikkarte, Installationsweg und gewünschtem Ergebnis wählen`,
         items: [
-          `**Prüfen Sie zuerst Windows-Version und Grafikkarte.** Die Hersteller nennen ihre Grenzen selbst: Subtitle Edit nennt Windows 10 Version 22H2 oder neuer, pyVideoTrans nennt CUDA 12.8 und cuDNN 9.11 für NVIDIA-Beschleunigung, SmartSub bietet CUDA- und Vulkan-Pakete, Transub sagt, dass eine NVIDIA-Karte es beschleunigt und eine CPU trotzdem funktioniert, und Pandrator bietet CPU-, Vulkan- und CUDA-Builds.`,
+          `**Prüfen Sie zuerst Windows-Version und Grafikkarte.** Die Hersteller nennen ihre Grenzen selbst: Subtitle Edit nennt Windows 10 Version 22H2 oder neuer, pyVideoTrans nennt CUDA 12.8 und cuDNN 9.11 für NVIDIA-Beschleunigung und verlinkt eine Whisper.NET-Anleitung für AMD, SmartSub bietet CUDA- und Vulkan-Pakete, Transub sagt, dass eine NVIDIA-Karte es beschleunigt und eine CPU trotzdem funktioniert, und Pandrator bietet CPU-, Vulkan- und CUDA-Builds.`,
           `**Wählen Sie einen Installationsweg, mit dem Sie zurechtkommen.** Die Empfehlungen nutzen einen Installer, ein Zip zum Entpacken, ein Manager-.exe, den Microsoft Store oder einen Browser-Tab, und manche Builds sind nicht signiert, sodass Windows SmartScreen beim ersten Start möglicherweise eine Bestätigung verlangt.`,
           `**Legen Sie zuerst das Ergebnis fest.** Eine Untertiteldatei (SRT, VTT, ASS), in ein neues MP4 eingebrannte Titel und eine synchronisierte Tonspur sind verschiedene Ergebnisse; prüfen Sie, was die App erzeugt und welche Formate Ihr Videoschnittprogramm importiert.`,
           `**Prüfen Sie, wo jeder Schritt läuft.** Untertiteln und Dubbing verketten Erkennung, Übersetzung und Sprachsynthese, und jeder Schritt kann auf Ihrem PC oder bei einem Online-Dienst laufen; die Spalte „Ausführung“ zeigt Lokal oder Hybrid.`,
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Alle ${N} Windows-Apps für Untertitel und Dubbing im Verzeichnis`,
-        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die als Untertitel und Dubbing markiert ist und deren Eintrag Windows unter den Plattformen nennt, dazu Buzz, das unter Speech-to-Text einsortiert ist, aber Untertiteldateien exportiert. Sie lässt Apps aus, deren Hauptaufgabe eine andere ist, etwa Live-Untertitel, Kurzvideo-Generatoren, Videoschnittprogramme und einen Video-Downloader. Plattform und Lizenz stammen aus den Einträgen, nicht aus PromptQuorum-Tests, und die Tabelle füllt sich aus dem Verzeichnis selbst, sodass neue Apps ohne manuelle Änderung erscheinen.`,
+        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die als Untertitel und Dubbing markiert ist und deren Eintrag Windows unter den Plattformen nennt, dazu Buzz, das unter Speech-to-Text einsortiert ist, aber Untertiteldateien exportiert. Sie lässt Apps aus, deren Hauptaufgabe eine andere ist, etwa Live-Untertitel, Kurzvideo-Generatoren, Videoschnittprogramme und einen Video-Downloader. OpenCreator, eine der Zeilen, nutzt für seine Übersetzungs- und Dubbing-Schritte einen Online-Modelldienst, den Sie verbinden, oder eigene kostenpflichtige Credits; prüfen Sie daher, was an diesen Dienst gesendet wird. Laut README bleiben Projekte und Medienausgaben standardmäßig lokal. Plattform und Lizenz stammen aus den Einträgen, nicht aus PromptQuorum-Tests, und die Tabelle füllt sich aus dem Verzeichnis selbst, sodass neue Apps ohne manuelle Änderung erscheinen.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Häufige Fehler`,
         items: [
-          `**Ein CUDA-Paket ohne NVIDIA-Karte herunterladen.** Die [README von pyVideoTrans](https://github.com/jianchang512/pyvideotrans) beschreibt CUDA 12.8 und cuDNN 9.11 nur für NVIDIA-Karten, und die [README von SmartSub](https://github.com/buxuku/SmartSub) führt getrennte Vulkan-Pakete für AMD- und Intel-Grafik auf; prüfen Sie daher vor dem Download Ihre Karte im Reiter „Leistung“ des Task-Managers.`,
+          `**Ein CUDA-Paket ohne NVIDIA-Karte herunterladen.** Die [README von pyVideoTrans](https://github.com/jianchang512/pyvideotrans) beschreibt CUDA 12.8 und cuDNN 9.11 für NVIDIA-Karten und verlinkt eine manuelle Whisper.NET-Anleitung für AMD-Karten, und die [README von SmartSub](https://github.com/buxuku/SmartSub) führt getrennte Vulkan-Pakete für AMD- und Intel-Grafik auf; prüfen Sie daher vor dem Download Ihre Karte im Reiter „Leistung“ des Task-Managers.`,
           `**Eingebrannte und getrennte Untertitel verwechseln.** In das Bild eingebrannte Titel lassen sich nicht abschalten oder später korrigieren, eine getrennte SRT- oder VTT-Datei dagegen lässt sich in ${reviewLink('subtitle-edit', 'de')} bearbeiten; ${reviewLink('opensubs', 'de')} und ${reviewLink('sablate', 'de')} beschreiben beide Wege.`,
           `**Annehmen, dass eine lokale App jeden Schritt lokal erledigt.** Die [README von VideoLingo](https://github.com/Huanshere/VideoLingo) sagt, dass Sie API-URL, Schlüssel und Modell eines LLM einrichten, pyVideoTrans führt neben lokalen auch Online-Engines auf, und SmartSub führt Cloud-Anbieter als Optionen auf. Prüfen Sie die Spalte „Ausführung“ und die Engine-Einstellung jedes Schritts.`,
           `**Einen nicht signierten Installer öffnen, ohne die Abfrage zu lesen.** Die [README von Captionshaper](https://github.com/hollowbit-dev/captionshaper) erwähnt die SmartScreen-Meldung, und die [README von Pandrator](https://github.com/lukaszliniewicz/Pandrator) sagt, ihr Windows-Starter sei nicht signiert; laden Sie daher nur von der Seite des Herstellers herunter und lesen Sie, was Windows sagt, bevor Sie bestätigen.`,
@@ -946,8 +946,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche ist die beste Untertitel-App für Windows?`, a: `Das hängt von Ihrer Windows-Version, Ihrer Grafikkarte und dem gewünschten Ergebnis ab. Captionshaper ist eine kostenlose Untertitel-App mit Windows-Installer, Subtitle Edit korrigiert Untertiteldateien, Transub ergänzt Qualitätsprüfungen, und pyVideoTrans, SmartSub und Pandrator bringen Dubbing mit. Die Empfehlungen oben nennen jeweils den Grund.` },
-          { q: `Welche dieser Untertitel-Apps nutzen eine NVIDIA-Grafikkarte?`, a: `Laut den Herstellern nennt pyVideoTrans CUDA 12.8 und cuDNN 9.11 für NVIDIA-Beschleunigung, Transub sagt, dass NVIDIA CUDA Erkennung und Übersetzung beschleunigt, SmartSub bietet CUDA-Pakete für NVIDIA und Vulkan-Pakete für AMD und Intel, Sablate nennt Beschleunigung auf NVIDIA-Karten, und Pandrator bietet CPU-, Vulkan- und CUDA-Builds. Die Seiten von Captionshaper sagen nicht, wie die App eine Grafikkarte nutzt.` },
-          { q: `Kann eine Windows-App ein Video in eine andere Sprache synchronisieren?`, a: `Mehrere beschreiben das. Die README von pyVideoTrans führt Spracherkennung, Untertitelübersetzung, Sprachsynthese und Videosynthese mit Dubbing durch mehrere Stimmen und Stimmklonen auf, die README von SmartSub führt Dubbing per Text-to-Speech mit Stimmklonen auf, und die README von Pandrator sagt, dass sie ein synchronisiertes Video mit wählbaren Ton- und Untertitelspuren exportiert. PromptQuorum hat nicht getestet, wie eine synchronisierte Stimme klingt.` },
+          { q: `Welche dieser Untertitel-Apps nutzen eine NVIDIA-Grafikkarte?`, a: `Laut den Herstellern nennt pyVideoTrans CUDA 12.8 und cuDNN 9.11 für NVIDIA-Beschleunigung und eine manuelle Whisper.NET-Anleitung für AMD, Transub sagt, dass NVIDIA CUDA Erkennung und Übersetzung beschleunigt, SmartSub bietet CUDA-Pakete für NVIDIA und Vulkan-Pakete für AMD und Intel, Sablate nennt Beschleunigung auf NVIDIA-Karten, und Pandrator bietet CPU-, Vulkan- und CUDA-Builds. Die Website von Captionshaper sagt, dass die App unter Windows auf dem Prozessor läuft, etwa ein- bis zweimal so schnell wie Echtzeit auf einem aktuellen PC, und die GPU nur auf Macs mit Apple Silicon nutzt.` },
+          { q: `Kann eine Windows-App ein Video in eine andere Sprache synchronisieren?`, a: `Mehrere beschreiben das. Die README von pyVideoTrans führt Spracherkennung, Untertitelübersetzung, Sprachsynthese und Videosynthese mit Dubbing durch mehrere Stimmen und Stimmklonen auf, die README von SmartSub führt Dubbing per Text-to-Speech mit Stimmklonen auf (lokale Stimmen nur für Chinesisch und Englisch), und die README von Pandrator sagt, dass sie ein synchronisiertes Video mit wählbaren Ton- und Untertitelspuren exportiert. PromptQuorum hat nicht getestet, wie eine synchronisierte Stimme klingt.` },
           { q: `Welche dieser Windows-Apps sind kostenlos?`, a: `Captionshaper, Subtitle Edit, pyVideoTrans, SmartSub, Pandrator und OpenSubs sind als kostenlos eingetragen. Sablate und Transub sind Freemium: Die Website von Sablate beschreibt einen kostenlosen Tarif mit Grenzen und einen Pro-Tarif, und die README von Transub beschreibt einen kostenlosen MIT-Kern neben einer proprietären Pro-Stufe. Online-Engines, die Sie anbinden, können eigene Preise haben.` },
           { q: `Warum warnt Windows beim Öffnen mancher dieser Apps?`, a: `Manche Builds sind nicht signiert. Die [README von Captionshaper](https://github.com/hollowbit-dev/captionshaper) sagt, dass Sie bei einer SmartScreen-Meldung „Weitere Informationen“ und dann „Trotzdem ausführen“ wählen, die [README von Pandrator](https://github.com/lukaszliniewicz/Pandrator) sagt, ihr Windows-Starter sei nicht signiert, und die [Website von MediaChef](https://mediachef.app) sagt, ihre Builds seien noch nicht von Apple oder Microsoft signiert. Laden Sie nur von der Seite des Herstellers herunter und lesen Sie die Meldung, bevor Sie bestätigen.` },
           { q: `Gibt es diese Untertitel-Apps im Microsoft Store?`, a: `Die für diese Liste gelesenen Herstellerseiten nennen nur bei OpenSubs einen Microsoft-Store-Eintrag. Die anderen beschreiben einen Installer, ein Zip zum Entpacken, ein Manager-.exe oder eine Batch-Datei. Store-Einträge ändern sich; öffnen Sie daher die bei jeder Empfehlung verlinkte Herstellerseite, um den aktuellen Installationsweg zu sehen.` },
@@ -1039,10 +1039,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Quelle est la meilleure application de sous-titrage pour Windows ?`,
         answer: `Cela dépend de la version de Windows, de la carte graphique et du résultat voulu. Captionshaper est une appli gratuite de sous-titrage avec un installeur Windows, Subtitle Edit corrige les fichiers de sous-titres, Transub vérifie et incruste les sous-titres, et pyVideoTrans, SmartSub et Pandrator doublent les vidéos.`,
         bullets: [
-          `Sous-titres gratuits avec titres incrustés, depuis un installeur : Captionshaper. Titres incrustés stylisés avec une offre gratuite : Sablate.`,
+          `Sous-titres gratuits avec titres incrustés, depuis un installeur : Captionshaper. Titres incrustés stylisés avec une offre gratuite (petite marque sur l’export gratuit) : Sablate.`,
           `Corriger ou convertir un fichier de sous-titres : Subtitle Edit. Contrôle qualité, traduction et incrustation dans un seul atelier : Transub.`,
           `Traduire et doubler une vidéo : pyVideoTrans (paquet prêt à l’emploi), SmartSub (CUDA ou Vulkan) ou Pandrator (voix locales).`,
-          `Rien à installer : OpenSubs dans un onglet de navigateur, ou depuis le Microsoft Store.`,
+          `Rien à installer : OpenSubs dans un onglet de navigateur (sa version du Microsoft Store est une installation facultative).`,
           `Vérifiez d’abord votre carte graphique : les cartes NVIDIA, AMD et Intel reçoivent des paquets différents dans certaines de ces applis.`,
         ],
       },
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `Points clés`, anchor: 'tldr' },
       { label: `Choisissez d’abord selon la version de Windows et la carte graphique, puis selon le résultat voulu`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: Appli de sous-titrage gratuite avec installeur Windows`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Éditeur de sous-titres pour Windows 10 et 11`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Éditeur de sous-titres pour Windows 10 22H2 ou plus récent`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: Atelier de sous-titres Windows avec contrôle qualité`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: Appli de sous-titrage avec titres stylisés et offre gratuite`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: Paquet Windows prêt à l’emploi pour traduire et doubler`, anchor: 'pick-pyvideotrans' },
@@ -1089,11 +1089,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Choisissez d’abord selon la version de Windows et la carte graphique, puis selon le résultat voulu`,
         content: `**Vérifiez d’abord la version de Windows et votre carte graphique, puis choisissez selon le résultat voulu : un fichier de sous-titres, des sous-titres incrustés ou une voix doublée.** Cette page ne couvre que Windows ; la [liste de sous-titrage et de doublage pour tous les appareils](/fr/power-local-llm/best-local-subtitle-dubbing-apps) montre l’ensemble, et chaque ligne ci-dessous nomme l’appli à essayer en premier.`,
         items: [
-          `**Sous-titres gratuits depuis un installeur :** ${reviewLink('captionshaper', 'fr')}. **Sous-titres incrustés stylisés avec une offre gratuite :** ${reviewLink('sablate', 'fr')}.`,
+          `**Sous-titres gratuits depuis un installeur :** ${reviewLink('captionshaper', 'fr')}. **Sous-titres incrustés stylisés avec une offre gratuite (petite marque sur l’export gratuit) :** ${reviewLink('sablate', 'fr')}.`,
           `**Contrôle, traduction et incrustation dans un seul atelier :** ${reviewLink('transub', 'fr')}, dont le README indique Windows 10 et 11 et est rédigé surtout en chinois.`,
           `**Traduire une vidéo et lui donner une nouvelle voix :** ${reviewLink('pyvideotrans', 'fr')}, ${reviewLink('smartsub', 'fr')} ou ${reviewLink('pandrator', 'fr')}. ${reviewLink('videolingo', 'fr')} double aussi, mais son README précise qu’il faut configurer une API de LLM avant de l’utiliser.`,
           `**Corriger ou convertir un fichier de sous-titres, ou travailler dans DaVinci Resolve ou Premiere Pro :** ${reviewLink('subtitle-edit', 'fr')} ou ${reviewLink('autosubs', 'fr')}, qui indique un installeur Windows. ${reviewLink('tero-subtitler', 'fr')} est un autre éditeur de sous-titres, avec installeur Windows ou version portable.`,
-          `**Rien à installer :** ${reviewLink('opensubs', 'fr')} dans un onglet de navigateur ou depuis le Microsoft Store. **Transcriptions et fichiers SRT depuis une appli de transcription généraliste :** ${reviewLink('buzz-captions', 'fr')} ou ${reviewLink('mediachef', 'fr')}, dont le README ou le site indique que la version Windows n’est pas signée.`,
+          `**Rien à installer :** ${reviewLink('opensubs', 'fr')} dans un onglet de navigateur ; sa version de bureau du Microsoft Store est facultative. **Transcriptions et fichiers SRT depuis une appli de transcription généraliste :** ${reviewLink('buzz-captions', 'fr')} ou ${reviewLink('mediachef', 'fr')}, dont le README ou le site indique que la version Windows n’est pas signée.`,
           `**Doubler avec votre propre voix clonée :** ${reviewLink('mimvox', 'fr')}, dont le README recommande pour Windows une carte NVIDIA avec 8 Go de mémoire vidéo ; l’usage personnel et non commercial est gratuit, et un travail rémunéré demande une licence commerciale.`,
           `**Un autre ordinateur, une question de licence ou une autre tâche :** les listes pour [Mac](/fr/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) et [open source](/fr/power-local-llm/best-local-subtitle-dubbing-apps-open-source), la [liste de transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows) et la [liste de traduction pour Windows](/fr/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -1104,16 +1104,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper est une appli de sous-titrage gratuite : vous ajoutez une vidéo, corrigez les mots détectés, choisissez un style de titres et exportez.** [Le site de l’éditeur](https://hollowbit.dev/captionshaper) indique un installeur pour Windows 10 ou 11 (64 bits), un export en SRT, VTT, ASS ou texte brut, ou en MP4 avec titres incrustés, et précise que l’appli fonctionne sans internet après un téléchargement unique du modèle vocal. Le site cite la licence GPL-3.0.`,
           `${factsLine('captionshaper', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une piste vocale doublée, puisque les pages ne décrivent que des sous-titres, ou si vous devez savoir comment l’appli utilise votre carte graphique, car elles ne le disent pas. Le [README](https://github.com/hollowbit-dev/captionshaper) précise que, si Windows SmartScreen s’affiche, il faut choisir « Informations complémentaires » puis « Exécuter quand même ».`,
+          `Passez votre chemin si vous voulez une piste vocale doublée, puisque les pages ne décrivent que des sous-titres, ou si vous voulez la vitesse d’une carte graphique sous Windows, car le site indique qu’elle y tourne sur le processeur, à environ une à deux fois le temps réel sur un PC récent. Le [README](https://github.com/hollowbit-dev/captionshaper) précise que, si Windows SmartScreen s’affiche, il faut choisir « Informations complémentaires » puis « Exécuter quand même ».`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Éditeur de sous-titres pour Windows 10 et 11`,
+        title: `${toolOf('subtitle-edit').name}: Éditeur de sous-titres pour Windows 10 22H2 ou plus récent`,
         content: [
-          `**Subtitle Edit est un éditeur de sous-titres gratuit et open source pour corriger, caler et convertir des fichiers de sous-titres.** Son [README](https://github.com/SubtitleEdit/subtitleedit) indique Windows 10 version 22H2 ou plus récent, entièrement à jour, et affiche une licence MIT. La [documentation de la reconnaissance vocale](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) liste des moteurs Whisper qui tournent sur votre ordinateur, dont Whisper CPP et le Faster Whisper XXL de Purfview, avec des modèles téléchargés à la première utilisation, à côté de services en ligne.`,
+          `**Subtitle Edit est un éditeur de sous-titres gratuit et open source pour corriger, caler et convertir des fichiers de sous-titres.** Son [README](https://github.com/SubtitleEdit/subtitleedit) indique Windows 10 version 22H2 ou plus récent, entièrement à jour, et son fichier de licence dans le dépôt est la licence MIT. La [documentation de la reconnaissance vocale](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) liste des moteurs Whisper qui tournent sur votre ordinateur, dont Whisper CPP et le Faster Whisper XXL de Purfview, avec des modèles téléchargés à la première utilisation, à côté de services en ligne.`,
           `${factsLine('subtitle-edit', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une vidéo doublée ou un flux en un clic : l’appli est construite autour des fichiers de sous-titres, et la documentation liste des services en ligne à côté des moteurs locaux ; vérifiez donc quel moteur vous sélectionnez. Le README précise aussi que les anciennes versions de Windows 10 peuvent échouer avec une erreur d’exécution .NET.`,
+          `Passez votre chemin si vous voulez un flux de doublage en un clic : l’appli est construite autour des fichiers de sous-titres, et sa [documentation de la synthèse vocale](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) décrit le doublage comme une étape distincte « Text to speech » appliquée aux sous-titres terminés. La documentation de la reconnaissance vocale liste aussi des services en ligne à côté des moteurs locaux ; vérifiez donc quel moteur vous sélectionnez. Le README précise aussi que les anciennes versions de Windows 10 peuvent échouer avec une erreur d’exécution .NET.`,
         ],
       },
       pick_transub: {
@@ -1122,16 +1122,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub est un atelier de sous-titres pour Windows : il transcrit, traduit, vérifie et incruste les sous-titres.** Son [README](https://github.com/dlsandy/Transub), rédigé surtout en chinois, indique Windows 10 et 11 (x64) avec un installeur ou un zip depuis les versions GitHub, la reconnaissance vocale par lots, des pistes de traduction bilingues, des contrôles de vitesse de lecture, de fluidité et de chevauchements, un éditeur SRT, VTT et LRC avec forme d’onde, et l’incrustation ou l’intégration en sous-titres souples. Il cite un cœur MIT et précise que la reconnaissance et la traduction peuvent tourner sur une carte graphique locale : NVIDIA CUDA les accélère, un processeur fonctionne plus lentement.`,
           `${factsLine('transub', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une voix doublée, car le README ne mentionne pas le doublage, ou toutes les fonctions gratuitement : le README décrit un cœur MIT gratuit à côté d’une offre Pro propriétaire dont l’activation demande une vérification en ligne périodique. Le README précise aussi que certains poids de modèles tiers peuvent avoir des conditions non commerciales.`,
+          `Passez votre chemin si vous voulez une voix doublée, car le README ne mentionne pas le doublage, ou toutes les fonctions gratuitement : le README décrit un cœur MIT gratuit à côté d’une offre Pro propriétaire dont l’activation demande une vérification en ligne périodique, et son tableau comparatif donne à l’édition gratuite deux styles d’incrustation et réserve à Pro d’autres styles, l’export ASS de document et l’encodage matériel. Il liste aussi, dans l’édition gratuite, une traduction externe via Transub Station ou une clé d’API compatible OpenAI, et les [notes de version 3.3.8](https://github.com/dlsandy/Transub/releases) indiquent que la traduction DeepL envoie le texte des sous-titres vers le cloud de DeepL ; vérifiez donc la méthode de traduction avant de supposer que tout reste sur votre PC. Le README précise aussi que certains poids de modèles tiers peuvent avoir des conditions non commerciales.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Appli de sous-titrage avec titres stylisés et offre gratuite`,
         content: [
-          `**Sablate est une appli de bureau qui transcrit une vidéo, la traduit et y incruste des titres stylisés.** [Le site de l’éditeur](https://sablate.com) indique Windows 10 ou plus récent (64 bits), la transcription Whisper sur votre ordinateur avec accélération sur les cartes graphiques NVIDIA, la traduction hors ligne avec Argos à côté de DeepL, OpenAI et Claude si vous ajoutez votre propre clé, un export en SRT, VTT, ASS et TXT, et un fichier MKV avec une piste de sous-titres par langue.`,
+          `**Sablate est une appli de bureau qui transcrit une vidéo, la traduit et y incruste des titres stylisés.** [Le site de l’éditeur](https://sablate.com) indique Windows 10 ou plus récent (64 bits), la transcription Whisper sur votre ordinateur avec accélération sur les cartes graphiques NVIDIA et la traduction hors ligne avec Argos. Il indique un export SRT, VTT et TXT et un MP4 incrusté dans l’offre gratuite, où le MP4 porte une petite marque dans un coin, et dans l’offre Pro payante un export ASS, un fichier MKV avec une piste de sous-titres par langue et une transcription et traduction cloud avec votre propre clé d’API (le site cite DeepL, OpenAI et Claude).`,
           `${factsLine('sablate', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un usage gratuit illimité ou une voix doublée : le site décrit une offre gratuite limitée en durée de vidéo et en tâches par mois, et classe le doublage, la synthèse vocale et le clonage de voix parmi ce que Sablate ne fait pas.`,
+          `Passez votre chemin si vous voulez un usage gratuit illimité ou une voix doublée : le site décrit une offre gratuite limitée aux vidéos de 10 minutes maximum et à 3 tâches de transcription par mois, avec une petite marque sur la vidéo incrustée, et classe le doublage, la synthèse vocale et le clonage de voix parmi ce que Sablate ne fait pas.`,
         ],
       },
       pick_pyvideotrans: {
@@ -1140,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans traduit une vidéo dans une autre langue en un seul flux : reconnaissance vocale, traduction des sous-titres, synthèse vocale et synthèse vidéo.** Son [README](https://github.com/jianchang512/pyvideotrans) propose un .exe prépackagé pour Windows 10 et 11 sans configuration de Python : vous le décompressez dans un chemin sans caractères chinois ni espaces, puis lancez sp.exe. Il décrit des étiquettes de locuteurs, le doublage multivoix, le clonage de voix et une pause pour la relecture manuelle à chaque étape, liste des moteurs locaux comme Faster-Whisper, Ollama et GPT-SoVITS, et cite une licence GPL-3.0 pour le code du projet.`,
           `${factsLine('pyvideotrans', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si chaque étape doit rester sur votre PC sans que vous vérifiiez les réglages, ou si vous avez une carte AMD ou Intel et voulez de l’accélération : le README liste des moteurs en ligne à côté des moteurs locaux et décrit CUDA 12.8 et cuDNN 9.11 pour les seules cartes NVIDIA. La licence couvre le code du projet, pas les modèles ni les services en ligne auxquels l’appli se connecte.`,
+          `Passez votre chemin si chaque étape doit rester sur votre PC sans que vous vérifiiez les réglages, ou si vous avez une carte Intel et voulez de l’accélération : le README liste des moteurs en ligne à côté des moteurs locaux, décrit CUDA 12.8 et cuDNN 9.11 pour les cartes NVIDIA et renvoie vers un [guide manuel Whisper.NET (Vulkan)](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md) pour les cartes AMD, que son auteur dit avoir testé sur une seule configuration Windows 11 ; il ne mentionne pas les graphiques Intel. La licence couvre le code du projet, pas les modèles ni les services en ligne auxquels l’appli se connecte.`,
         ],
       },
       pick_smartsub: {
@@ -1149,7 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub est une appli de bureau open source qui génère, traduit, double et incruste les sous-titres d’une vidéo.** Son [README](https://github.com/buxuku/SmartSub) liste des paquets Windows x64 pour les cartes NVIDIA (CUDA) et pour les graphiques AMD et Intel (Vulkan), que l’appli télécharge, cite une licence MIT, liste des moteurs locaux comme whisper.cpp et faster-whisper pour la transcription et des voix locales comme Kokoro, et décrit un doublage par synthèse vocale avec clonage de voix.`,
           `${factsLine('smartsub', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si chaque étape doit rester sur votre PC sans que vous vérifiiez les réglages : le README liste aussi des fournisseurs cloud de transcription et des services payants de traduction et de voix en option, et précise que l’audio part vers le point d’accès que vous configurez.`,
+          `Passez votre chemin si chaque étape doit rester sur votre PC sans que vous vérifiiez les réglages : le README liste aussi des fournisseurs cloud de transcription et des services payants de traduction et de voix en option, et précise que l’audio part vers le point d’accès que vous configurez. Son README liste les voix locales (Kokoro, VITS, ZipVoice) pour le chinois et l’anglais seulement ; le doublage vers d’autres langues demande donc un service vocal en ligne.`,
         ],
       },
       pick_pandrator: {
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choisir selon la version de Windows, la carte graphique, le mode d’installation et le résultat voulu`,
         items: [
-          `**Vérifiez d’abord la version de Windows et la carte graphique.** Les éditeurs indiquent eux-mêmes leurs limites : Subtitle Edit cite Windows 10 version 22H2 ou plus récent, pyVideoTrans cite CUDA 12.8 et cuDNN 9.11 pour l’accélération NVIDIA, SmartSub propose des paquets CUDA et Vulkan, Transub précise qu’une carte NVIDIA l’accélère et qu’un processeur fonctionne quand même, et Pandrator propose des versions CPU, Vulkan et CUDA.`,
+          `**Vérifiez d’abord la version de Windows et la carte graphique.** Les éditeurs indiquent eux-mêmes leurs limites : Subtitle Edit cite Windows 10 version 22H2 ou plus récent, pyVideoTrans cite CUDA 12.8 et cuDNN 9.11 pour l’accélération NVIDIA et renvoie vers un guide Whisper.NET pour AMD, SmartSub propose des paquets CUDA et Vulkan, Transub précise qu’une carte NVIDIA l’accélère et qu’un processeur fonctionne quand même, et Pandrator propose des versions CPU, Vulkan et CUDA.`,
           `**Choisissez un mode d’installation qui vous convient.** Les choix utilisent un installeur, un zip à décompresser, un .exe de gestionnaire, le Microsoft Store ou un onglet de navigateur, et certaines versions ne sont pas signées, si bien que Windows SmartScreen peut demander de confirmer le premier lancement.`,
           `**Décidez d’abord du résultat.** Un fichier de sous-titres (SRT, VTT, ASS), des sous-titres incrustés dans un nouveau MP4 et une piste audio doublée sont des résultats différents ; vérifiez lequel l’appli produit et quels formats votre logiciel de montage importe.`,
           `**Vérifiez où tourne chaque étape.** Le sous-titrage et le doublage enchaînent reconnaissance, traduction et synthèse vocale, et chaque étape peut tourner sur votre PC ou sur un service en ligne ; la colonne Exécution indique Local ou Hybride.`,
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Les ${N} applis Windows de sous-titrage et de doublage de l’annuaire`,
-        content: `Ce tableau liste chaque appli avec avis PromptQuorum classée sous sous-titrage et doublage et dont la fiche indique Windows parmi les plateformes, plus Buzz, classée sous transcription mais qui exporte des fichiers de sous-titres. Il écarte les applis dont la tâche principale est autre, comme les sous-titres en direct, les créateurs de courts clips vidéo, les logiciels de montage et un téléchargeur de vidéos. Les fiches, et non des tests de PromptQuorum, donnent la plateforme et la licence, et le tableau se remplit tout seul à partir de l’annuaire, si bien que les nouvelles applis apparaissent sans modification manuelle.`,
+        content: `Ce tableau liste chaque appli avec avis PromptQuorum classée sous sous-titrage et doublage et dont la fiche indique Windows parmi les plateformes, plus Buzz, classée sous transcription mais qui exporte des fichiers de sous-titres. Il écarte les applis dont la tâche principale est autre, comme les sous-titres en direct, les créateurs de courts clips vidéo, les logiciels de montage et un téléchargeur de vidéos. OpenCreator, l’une des lignes, utilise pour ses étapes de traduction et de doublage un service de modèles en ligne que vous connectez ou ses propres crédits payants ; vérifiez donc ce qui est envoyé à ce service. Selon son README, les projets et les sorties média restent locaux par défaut. Les fiches, et non des tests de PromptQuorum, donnent la plateforme et la licence, et le tableau se remplit tout seul à partir de l’annuaire, si bien que les nouvelles applis apparaissent sans modification manuelle.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1208,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Erreurs fréquentes`,
         items: [
-          `**Télécharger un paquet CUDA sans carte NVIDIA.** Le [README de pyVideoTrans](https://github.com/jianchang512/pyvideotrans) décrit CUDA 12.8 et cuDNN 9.11 pour les seules cartes NVIDIA, et le [README de SmartSub](https://github.com/buxuku/SmartSub) liste des paquets Vulkan distincts pour les graphiques AMD et Intel ; vérifiez donc votre carte dans l’onglet Performances du Gestionnaire des tâches avant de télécharger.`,
+          `**Télécharger un paquet CUDA sans carte NVIDIA.** Le [README de pyVideoTrans](https://github.com/jianchang512/pyvideotrans) décrit CUDA 12.8 et cuDNN 9.11 pour les cartes NVIDIA et renvoie vers un guide manuel Whisper.NET pour les cartes AMD, et le [README de SmartSub](https://github.com/buxuku/SmartSub) liste des paquets Vulkan distincts pour les graphiques AMD et Intel ; vérifiez donc votre carte dans l’onglet Performances du Gestionnaire des tâches avant de télécharger.`,
           `**Confondre sous-titres incrustés et sous-titres séparés.** Des sous-titres incrustés dans l’image ne peuvent plus être désactivés ni corrigés, alors qu’un fichier SRT ou VTT séparé se modifie dans ${reviewLink('subtitle-edit', 'fr')} ; ${reviewLink('opensubs', 'fr')} et ${reviewLink('sablate', 'fr')} décrivent les deux options.`,
           `**Croire qu’une appli locale garde chaque étape en local.** Le [README de VideoLingo](https://github.com/Huanshere/VideoLingo) précise qu’il faut configurer l’URL, la clé et le modèle d’une API de LLM, pyVideoTrans liste des moteurs en ligne à côté des moteurs locaux, et SmartSub liste des fournisseurs cloud en option. Vérifiez la colonne Exécution et le réglage du moteur de chaque étape.`,
           `**Ouvrir un installeur non signé sans lire l’invite.** Le [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) mentionne l’invite SmartScreen et le [README de Pandrator](https://github.com/lukaszliniewicz/Pandrator) précise que son lanceur Windows n’est pas signé ; ne téléchargez donc que depuis la page de l’éditeur et lisez ce que dit Windows avant de confirmer.`,
@@ -1221,8 +1221,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure application de sous-titrage pour Windows ?`, a: `Cela dépend de votre version de Windows, de votre carte graphique et du résultat voulu. Captionshaper est une appli gratuite de sous-titrage avec un installeur Windows, Subtitle Edit corrige les fichiers de sous-titres, Transub ajoute des contrôles qualité, et pyVideoTrans, SmartSub et Pandrator ajoutent le doublage. Les choix ci-dessus donnent la raison de chacun.` },
-          { q: `Lesquelles de ces applis de sous-titrage utilisent une carte graphique NVIDIA ?`, a: `Selon les éditeurs, pyVideoTrans cite CUDA 12.8 et cuDNN 9.11 pour l’accélération NVIDIA, Transub précise que NVIDIA CUDA accélère la reconnaissance et la traduction, SmartSub propose des paquets CUDA pour NVIDIA et des paquets Vulkan pour AMD et Intel, Sablate indique une accélération sur les cartes NVIDIA, et Pandrator propose des versions CPU, Vulkan et CUDA. Les pages de Captionshaper ne disent pas comment l’appli utilise une carte graphique.` },
-          { q: `Une appli Windows peut-elle doubler une vidéo dans une autre langue ?`, a: `Plusieurs le décrivent. Le README de pyVideoTrans liste la reconnaissance vocale, la traduction des sous-titres, la synthèse vocale et la synthèse vidéo avec doublage multivoix et clonage de voix, le README de SmartSub liste un doublage par synthèse vocale avec clonage de voix, et le README de Pandrator indique qu’elle exporte une vidéo doublée avec des pistes audio et de sous-titres au choix. PromptQuorum n’a pas testé le rendu d’une voix doublée.` },
+          { q: `Lesquelles de ces applis de sous-titrage utilisent une carte graphique NVIDIA ?`, a: `Selon les éditeurs, pyVideoTrans cite CUDA 12.8 et cuDNN 9.11 pour l’accélération NVIDIA et un guide manuel Whisper.NET pour AMD, Transub précise que NVIDIA CUDA accélère la reconnaissance et la traduction, SmartSub propose des paquets CUDA pour NVIDIA et des paquets Vulkan pour AMD et Intel, Sablate indique une accélération sur les cartes NVIDIA, et Pandrator propose des versions CPU, Vulkan et CUDA. Le site de Captionshaper indique qu’elle tourne sur le processeur sous Windows, à environ une à deux fois le temps réel sur un PC récent, et n’utilise le GPU que sur les Mac Apple silicon.` },
+          { q: `Une appli Windows peut-elle doubler une vidéo dans une autre langue ?`, a: `Plusieurs le décrivent. Le README de pyVideoTrans liste la reconnaissance vocale, la traduction des sous-titres, la synthèse vocale et la synthèse vidéo avec doublage multivoix et clonage de voix, le README de SmartSub liste un doublage par synthèse vocale avec clonage de voix (voix locales pour le chinois et l’anglais seulement), et le README de Pandrator indique qu’elle exporte une vidéo doublée avec des pistes audio et de sous-titres au choix. PromptQuorum n’a pas testé le rendu d’une voix doublée.` },
           { q: `Lesquelles de ces applis Windows sont gratuites ?`, a: `Captionshaper, Subtitle Edit, pyVideoTrans, SmartSub, Pandrator et OpenSubs sont indiquées comme gratuites. Sablate et Transub sont freemium : le site de Sablate décrit une offre gratuite limitée et une offre Pro, et le README de Transub décrit un cœur MIT gratuit à côté d’une offre Pro propriétaire. Les moteurs en ligne que vous connectez peuvent avoir leurs propres prix.` },
           { q: `Pourquoi Windows m’avertit-il à l’ouverture de certaines de ces applis ?`, a: `Certaines versions ne sont pas signées. Le [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) précise que, si SmartScreen s’affiche, il faut choisir « Informations complémentaires » puis « Exécuter quand même », le [README de Pandrator](https://github.com/lukaszliniewicz/Pandrator) indique que son lanceur Windows n’est pas signé, et le [site de MediaChef](https://mediachef.app) indique que ses versions ne sont pas encore signées par Apple ou Microsoft. Ne téléchargez que depuis la page de l’éditeur et lisez l’invite avant de confirmer.` },
           { q: `Ces applis de sous-titrage sont-elles dans le Microsoft Store ?`, a: `Les pages d’éditeurs lues pour cette liste ne mentionnent une fiche Microsoft Store que pour OpenSubs. Les autres décrivent un installeur, un zip à décompresser, un .exe de gestionnaire ou un fichier de commandes. Les fiches de boutique changent ; ouvrez donc la page de l’éditeur liée dans chaque choix pour connaître le mode d’installation actuel.` },
@@ -1314,10 +1314,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Windowsのおすすめ字幕アプリは？`,
         answer: `お使いのWindowsのバージョン、グラフィックボード、欲しい成果物で決まります。CaptionshaperはWindows用インストーラーのある無料アプリ、Subtitle Editは字幕ファイルの修正に向き、Transubは字幕のチェックと焼き込みができ、pyVideoTrans、SmartSub、Pandratorは動画を吹き替えます。`,
         bullets: [
-          `インストーラーで入る無料の字幕、焼き込みも可能：Captionshaper。スタイル付きの焼き込みと無料プラン：Sablate。`,
+          `インストーラーで入る無料の字幕、焼き込みも可能：Captionshaper。スタイル付きの焼き込みと無料プラン（無料の書き出しには小さなマークが入ります）：Sablate。`,
           `字幕ファイルの修正・変換：Subtitle Edit。品質チェック、翻訳、焼き込みを1つで：Transub。`,
           `動画の翻訳と吹き替え：pyVideoTrans（すぐ使えるパッケージ）、SmartSub（CUDAまたはVulkan）、Pandrator（ローカル音声）。`,
-          `インストール不要：ブラウザのタブで使えるOpenSubs、またはMicrosoft Storeから。`,
+          `インストール不要：ブラウザのタブで使えるOpenSubs（Microsoft Store版は任意のインストールです）。`,
           `まずグラフィックボードを確認：アプリによって、NVIDIA、AMD、Intel向けのパッケージが分かれています。`,
         ],
       },
@@ -1326,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `重要ポイント`, anchor: 'tldr' },
       { label: `まずWindowsのバージョンとグラフィックボードで、次に欲しい成果物で選ぶ`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: Windows用インストーラーのある無料の字幕アプリ`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Windows 10・11向けの字幕エディタ`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Windows 10 22H2以降向けの字幕エディタ`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: 品質チェック付きのWindows用字幕ワークベンチ`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: スタイル付き字幕と無料プランのある字幕アプリ`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: すぐ使えるWindows用パッケージで翻訳と吹き替え`, anchor: 'pick-pyvideotrans' },
@@ -1364,11 +1364,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `まずWindowsのバージョンとグラフィックボードで、次に欲しい成果物で選ぶ`,
         content: `**まずWindowsのバージョンとグラフィックボードを確認し、そのうえで欲しい成果物（字幕ファイル、焼き込み字幕、吹き替え音声）で選びましょう。**このページはWindowsだけを扱います。全体像は[全デバイス向けの字幕・吹き替え一覧](/ja/power-local-llm/best-local-subtitle-dubbing-apps)にあり、以下の各行が最初に試すアプリを示しています。`,
         items: [
-          `**インストーラーで入る無料の字幕：**${reviewLink('captionshaper', 'ja')}。**無料プランのあるスタイル付き焼き込み字幕：**${reviewLink('sablate', 'ja')}。`,
+          `**インストーラーで入る無料の字幕：**${reviewLink('captionshaper', 'ja')}。**無料プランのあるスタイル付き焼き込み字幕（無料の書き出しには小さなマーク）：**${reviewLink('sablate', 'ja')}。`,
           `**チェック、翻訳、焼き込みを1つのツールで：**${reviewLink('transub', 'ja')}。READMEはWindows 10と11を挙げており、主に中国語で書かれています。`,
           `**動画を翻訳して新しい声を付ける：**${reviewLink('pyvideotrans', 'ja')}、${reviewLink('smartsub', 'ja')}、${reviewLink('pandrator', 'ja')}。${reviewLink('videolingo', 'ja')}も吹き替えができますが、READMEによると実行前にLLMのAPIを設定する必要があります。`,
           `**字幕ファイルの修正・変換、またはDaVinci ResolveやPremiere Proでの作業：**${reviewLink('subtitle-edit', 'ja')}または${reviewLink('autosubs', 'ja')}（Windows用インストーラーを記載）。${reviewLink('tero-subtitler', 'ja')}もWindows用インストーラーまたはポータブル版のある字幕エディタです。`,
-          `**インストール不要：**ブラウザのタブまたはMicrosoft Storeから使える${reviewLink('opensubs', 'ja')}。**汎用の文字起こしアプリで文字起こしとSRTファイル：**${reviewLink('buzz-captions', 'ja')}または${reviewLink('mediachef', 'ja')}。READMEまたはサイトによると、Windows版は署名されていません。`,
+          `**インストール不要：**ブラウザのタブで使える${reviewLink('opensubs', 'ja')}。Microsoft Store版のデスクトップアプリは任意です。**汎用の文字起こしアプリで文字起こしとSRTファイル：**${reviewLink('buzz-captions', 'ja')}または${reviewLink('mediachef', 'ja')}。READMEまたはサイトによると、Windows版は署名されていません。`,
           `**自分のクローン音声で吹き替え：**${reviewLink('mimvox', 'ja')}。READMEはWindowsでビデオメモリ8GBのNVIDIAカードを推奨しています。個人利用とその他の非商用利用は無料で、有償の仕事には商用ライセンスが必要です。`,
           `**別のパソコン、ライセンスの疑問、別の用途：**[Mac](/ja/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)と[オープンソース](/ja/power-local-llm/best-local-subtitle-dubbing-apps-open-source)の一覧、[Windows向け文字起こし一覧](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)、[Windows向け翻訳一覧](/ja/power-local-llm/best-offline-translation-apps-for-windows)。`,
         ],
@@ -1379,16 +1379,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaperは無料の字幕アプリで、動画を追加し、認識された言葉を直し、字幕スタイルを選んで書き出します。**[開発元のサイト](https://hollowbit.dev/captionshaper)は、Windows 10または11（64ビット）用のインストーラー、SRT・VTT・ASS・テキストでの書き出しまたは字幕を焼き込んだMP4、音声モデルを一度ダウンロードした後はインターネットなしで動くことを挙げています。ライセンスはGPL-3.0と記載されています。`,
           `${factsLine('captionshaper', 'ja', LABELS.ja)}`,
-          `吹き替え音声が欲しい場合は向きません。ページが説明しているのは字幕だけです。グラフィックボードをどう使うかを知りたい場合も向きません。記載がないためです。[README](https://github.com/hollowbit-dev/captionshaper)によると、WindowsのSmartScreenが表示されたら「More info」を選び、続けて「Run anyway」を選びます。`,
+          `吹き替え音声が欲しい場合は向きません。ページが説明しているのは字幕だけです。Windowsでグラフィックボードの速度が欲しい場合も向きません。サイトによると、Windowsではプロセッサで動き、最近のPCで実時間のおよそ1〜2倍の速さだからです。[README](https://github.com/hollowbit-dev/captionshaper)によると、WindowsのSmartScreenが表示されたら「More info」を選び、続けて「Run anyway」を選びます。`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Windows 10・11向けの字幕エディタ`,
+        title: `${toolOf('subtitle-edit').name}: Windows 10 22H2以降向けの字幕エディタ`,
         content: [
-          `**Subtitle Editは、字幕ファイルの修正、タイミング調整、変換を行う無料のオープンソース字幕エディタです。**[README](https://github.com/SubtitleEdit/subtitleedit)はWindows 10バージョン22H2以降（最新の状態）を挙げ、MITライセンスを示しています。[音声認識のドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)は、お使いのコンピュータで動くWhisperエンジン（Whisper CPPやPurfviewのFaster Whisper XXLなど）を、初回使用時にダウンロードされるモデルとともに、オンラインサービスと並べて挙げています。`,
+          `**Subtitle Editは、字幕ファイルの修正、タイミング調整、変換を行う無料のオープンソース字幕エディタです。**[README](https://github.com/SubtitleEdit/subtitleedit)はWindows 10バージョン22H2以降（最新の状態）を挙げており、リポジトリのライセンスファイルはMITライセンスです。[音声認識のドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)は、お使いのコンピュータで動くWhisperエンジン（Whisper CPPやPurfviewのFaster Whisper XXLなど）を、初回使用時にダウンロードされるモデルとともに、オンラインサービスと並べて挙げています。`,
           `${factsLine('subtitle-edit', 'ja', LABELS.ja)}`,
-          `吹き替え動画やワンクリックの流れが欲しい方には向きません。字幕ファイルを中心に作られており、ドキュメントはローカルのエンジンと並べてオンラインサービスも挙げているため、選ぶエンジンを確認してください。READMEは、古いWindows 10のビルドでは.NETのランタイムエラーが出る場合があるとも述べています。`,
+          `吹き替え動画やワンクリックの流れが欲しい方には向きません。字幕ファイルを中心に作られており、[テキスト読み上げのドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)は吹き替えを、完成した字幕に対する別の「Text to speech」の手順として説明しています。音声認識のドキュメントもローカルのエンジンと並べてオンラインサービスを挙げているため、選ぶエンジンを確認してください。READMEは、古いWindows 10のビルドでは.NETのランタイムエラーが出る場合があるとも述べています。`,
         ],
       },
       pick_transub: {
@@ -1397,16 +1397,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transubは、字幕の文字起こし、翻訳、チェック、焼き込みを行うWindows用の字幕ワークベンチです。**[README](https://github.com/dlsandy/Transub)は主に中国語で書かれており、Windows 10と11（x64）、GitHubのリリースにあるインストーラーまたはZIP、一括の音声認識、2言語の翻訳トラック、読み取り速度・流暢さ・重なりのチェック、波形付きのSRT・VTT・LRCエディタ、焼き込みまたはソフト字幕としての埋め込みを挙げています。MITのコアを示し、認識と翻訳はローカルのグラフィックボードで動かせて、NVIDIA CUDAで速くなり、CPUでも遅くなるが動くと述べています。`,
           `${factsLine('transub', 'ja', LABELS.ja)}`,
-          `吹き替え音声が欲しい方には向きません。READMEは吹き替えに触れていません。すべての機能を無料で使いたい方にも向きません。READMEは、無料のMITコアと独自のProプランがあり、Proの認証には定期的なオンライン確認が必要だと説明しています。また、サードパーティ製のモデルの重みに非商用の条件が付く場合があるとも述べています。`,
+          `吹き替え音声が欲しい方には向きません。READMEは吹き替えに触れていません。すべての機能を無料で使いたい方にも向きません。READMEは、無料のMITコアと独自のProプランがあり、Proの認証には定期的なオンライン確認が必要だと説明しています。Transubの比較表は、無料版に焼き込みスタイル2種類を認め、より多くのスタイル、ドキュメントのASS書き出し、ハードウェアエンコードはPro向けとしています。また、無料版でTransub StationまたはOpenAI互換のAPIキーによる外部翻訳を挙げ、[3.3.8のリリースノート](https://github.com/dlsandy/Transub/releases)はDeepL翻訳が字幕テキストをDeepLのクラウドに送ると述べているため、すべてがPC内にとどまると思い込む前に翻訳方法を確認してください。READMEは、サードパーティ製のモデルの重みに非商用の条件が付く場合があるとも述べています。`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: スタイル付き字幕と無料プランのある字幕アプリ`,
         content: [
-          `**Sablateは、動画を文字起こしして翻訳し、スタイル付きの字幕を焼き込むデスクトップアプリです。**[開発元のサイト](https://sablate.com)は、Windows 10以降（64ビット）、お使いのコンピュータ上でのWhisper文字起こし（NVIDIAのグラフィックボードで高速化）、Argosによるオフライン翻訳に加えて自分のキーを入れた場合のDeepL・OpenAI・Claude、SRT・VTT・ASS・TXTの書き出し、言語ごとに字幕トラックを持つMKVファイルを挙げています。`,
+          `**Sablateは、動画を文字起こしして翻訳し、スタイル付きの字幕を焼き込むデスクトップアプリです。**[開発元のサイト](https://sablate.com)は、Windows 10以降（64ビット）、お使いのコンピュータ上でのWhisper文字起こし（NVIDIAのグラフィックボードで高速化）、Argosによるオフライン翻訳を挙げています。無料プランについてはSRT・VTT・TXTの書き出しと、隅に小さなマークが入る焼き込み済みMP4、有料のProプランについてはASSの書き出し、言語ごとに字幕トラックを持つMKVファイル、自分のAPIキーを使ったクラウドでの文字起こしと翻訳（サイトはDeepL・OpenAI・Claudeを挙げています）を記載しています。`,
           `${factsLine('sablate', 'ja', LABELS.ja)}`,
-          `無制限の無料利用や吹き替え音声が欲しい方には向きません。サイトは、動画の長さと月ごとのジョブ数に上限のある無料プランを説明し、吹き替え、音声合成、音声クローンをSablateにできないこととして挙げています。`,
+          `無制限の無料利用や吹き替え音声が欲しい方には向きません。サイトは、動画が10分まで、文字起こしジョブが月3回までという上限があり、焼き込み動画に小さなマークが入る無料プランを説明し、吹き替え、音声合成、音声クローンをSablateにできないこととして挙げています。`,
         ],
       },
       pick_pyvideotrans: {
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTransは、音声認識、字幕の翻訳、音声合成、動画合成を1つの流れで行い、動画を別の言語に翻訳します。**[README](https://github.com/jianchang512/pyvideotrans)は、Pythonの設定が不要なWindows 10・11用のパッケージ済み.exeを提供しており、中国語の文字やスペースを含まないパスに展開してsp.exeを起動します。話者ラベル、複数の声での吹き替え、音声クローン、各段階での手動の校正の一時停止を説明し、Faster-Whisper、Ollama、GPT-SoVITSなどのローカルのエンジンを挙げ、プロジェクトのコードにGPL-3.0ライセンスを示しています。`,
           `${factsLine('pyvideotrans', 'ja', LABELS.ja)}`,
-          `設定を確認せずにすべての処理をPC内にとどめたい方、またはAMDやIntelのカードで高速化したい方には向きません。READMEはローカルのエンジンと並べてオンラインのエンジンも挙げ、CUDA 12.8とcuDNN 9.11はNVIDIAのカード向けとしています。ライセンスはプロジェクトのコードに及び、接続先のモデルやオンラインサービスには及びません。`,
+          `設定を確認せずにすべての処理をPC内にとどめたい方、またはIntelのカードで高速化したい方には向きません。READMEはローカルのエンジンと並べてオンラインのエンジンも挙げ、NVIDIAのカード向けにCUDA 12.8とcuDNN 9.11を説明し、AMDのカード向けには[Whisper.NET（Vulkan）の手動ガイド](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md)をリンクしています。このガイドは著者によるとWindows 11の1つの環境でのみテストされており、Intelのグラフィックスには触れていません。ライセンスはプロジェクトのコードに及び、接続先のモデルやオンラインサービスには及びません。`,
         ],
       },
       pick_smartsub: {
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSubは、動画の字幕を生成し、翻訳し、吹き替え、焼き込むオープンソースのデスクトップアプリです。**[README](https://github.com/buxuku/SmartSub)は、NVIDIAのカード向け（CUDA）とAMD・Intelのグラフィックス向け（Vulkan）のWindows x64パッケージ（アプリがダウンロードします）、MITライセンス、文字起こし用のwhisper.cppやfaster-whisperなどのローカルのエンジン、Kokoroなどのローカル音声、音声クローン付きのテキスト読み上げによる吹き替えを挙げています。`,
           `${factsLine('smartsub', 'ja', LABELS.ja)}`,
-          `設定を確認せずにすべての処理をPC内にとどめたい方には向きません。READMEはクラウドの文字起こしサービスや有料の翻訳・音声サービスもオプションとして挙げ、音声は自分で設定したエンドポイントに送られると説明しています。`,
+          `設定を確認せずにすべての処理をPC内にとどめたい方には向きません。READMEはクラウドの文字起こしサービスや有料の翻訳・音声サービスもオプションとして挙げ、音声は自分で設定したエンドポイントに送られると説明しています。 READMEは、ローカルの音声（Kokoro、VITS、ZipVoice）を中国語と英語のみとしているため、他の言語への吹き替えにはオンラインの音声サービスが必要です。`,
         ],
       },
       pick_pandrator: {
@@ -1456,7 +1456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Windowsのバージョン、グラフィックボード、インストール方法、欲しい成果物で選ぶ`,
         items: [
-          `**まずWindowsのバージョンとグラフィックボードを確認します。**開発元自身が制限を示しています。Subtitle EditはWindows 10バージョン22H2以降、pyVideoTransはNVIDIA高速化にCUDA 12.8とcuDNN 9.11、SmartSubはCUDAとVulkanのパッケージ、TransubはNVIDIAカードで速くなりCPUでも動くこと、PandratorはCPU・Vulkan・CUDA版を挙げています。`,
+          `**まずWindowsのバージョンとグラフィックボードを確認します。**開発元自身が制限を示しています。Subtitle EditはWindows 10バージョン22H2以降、pyVideoTransはNVIDIA高速化にCUDA 12.8とcuDNN 9.11、AMD向けにWhisper.NETのガイド、SmartSubはCUDAとVulkanのパッケージ、TransubはNVIDIAカードで速くなりCPUでも動くこと、PandratorはCPU・Vulkan・CUDA版を挙げています。`,
           `**無理なく使えるインストール方法を選びます。**候補はインストーラー、展開するZIP、マネージャーの.exe、Microsoft Store、ブラウザのタブを使い、署名されていないビルドもあるため、Windows SmartScreenが初回起動の確認を求める場合があります。`,
           `**欲しい成果物を先に決めます。**字幕ファイル（SRT、VTT、ASS）、新しいMP4に焼き込んだ字幕、吹き替えの音声トラックはそれぞれ別の成果物です。アプリがどれを作るか、お使いの動画編集ソフトがどの形式を読み込めるかを確認してください。`,
           `**各処理がどこで動くかを確認します。**字幕付けと吹き替えは認識、翻訳、音声合成をつなげたもので、各処理はPC上でもオンラインサービスでも動く場合があります。「動作環境」列にはローカルまたはハイブリッドが表示されます。`,
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `ディレクトリ内のWindows向け字幕・吹き替えアプリ全${N}件`,
-        content: `この表は、PromptQuorumのレビューがあり、字幕・吹き替えに分類され、記録のプラットフォームにWindowsがあるアプリをすべて掲載しています。文字起こしに分類されていても字幕ファイルを書き出せるBuzzも加えています。ライブ字幕、ショート動画のクリップ作成、動画編集、動画ダウンローダーなど、主な用途が異なるアプリは除外しています。プラットフォームとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で作られるため、新しいアプリは手作業なしで追加されます。`,
+        content: `この表は、PromptQuorumのレビューがあり、字幕・吹き替えに分類され、記録のプラットフォームにWindowsがあるアプリをすべて掲載しています。文字起こしに分類されていても字幕ファイルを書き出せるBuzzも加えています。ライブ字幕、ショート動画のクリップ作成、動画編集、動画ダウンローダーなど、主な用途が異なるアプリは除外しています。OpenCreatorは、表の1行で、翻訳と吹き替えの手順に、接続するオンラインのモデルサービスか自前の有料クレジットを使うため、そのサービスに何が送られるかを確認してください。READMEによると、プロジェクトとメディアの出力は既定ではローカルに残ります。プラットフォームとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で作られるため、新しいアプリは手作業なしで追加されます。`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `よくある間違い`,
         items: [
-          `**NVIDIAカードがないのにCUDAパッケージをダウンロードする。**[pyVideoTransのREADME](https://github.com/jianchang512/pyvideotrans)はCUDA 12.8とcuDNN 9.11をNVIDIAカード向けとしており、[SmartSubのREADME](https://github.com/buxuku/SmartSub)はAMD・Intelのグラフィックス向けに別のVulkanパッケージを挙げています。ダウンロード前にタスクマネージャーの「パフォーマンス」タブでカードを確認しましょう。`,
+          `**NVIDIAカードがないのにCUDAパッケージをダウンロードする。**[pyVideoTransのREADME](https://github.com/jianchang512/pyvideotrans)はCUDA 12.8とcuDNN 9.11をNVIDIAカード向けとして説明し、AMDカード向けにはWhisper.NETの手動ガイドをリンクしており、[SmartSubのREADME](https://github.com/buxuku/SmartSub)はAMD・Intelのグラフィックス向けに別のVulkanパッケージを挙げています。ダウンロード前にタスクマネージャーの「パフォーマンス」タブでカードを確認しましょう。`,
           `**焼き込み字幕と別ファイルの字幕を混同する。**映像に焼き込んだ字幕は後から消したり直したりできませんが、別のSRTやVTTファイルなら${reviewLink('subtitle-edit', 'ja')}で編集できます。${reviewLink('opensubs', 'ja')}と${reviewLink('sablate', 'ja')}は両方の方法を説明しています。`,
           `**ローカルのアプリは全処理がローカルだと思い込む。**[VideoLingoのREADME](https://github.com/Huanshere/VideoLingo)はLLMのAPIのURL・キー・モデルを設定するとしており、pyVideoTransはローカルと並べてオンラインのエンジンも挙げ、SmartSubはクラウドのプロバイダーをオプションとして挙げています。「動作環境」列と各処理のエンジン設定を確認してください。`,
           `**署名されていないインストーラーを、確認画面を読まずに開く。**[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はSmartScreenの画面に触れ、[PandratorのREADME](https://github.com/lukaszliniewicz/Pandrator)はWindows用ランチャーが署名されていないと述べています。開発元のページからだけダウンロードし、Windowsの表示を読んでから確認しましょう。`,
@@ -1496,8 +1496,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `Windowsのおすすめ字幕アプリは？`, a: `お使いのWindowsのバージョン、グラフィックボード、欲しい成果物で決まります。CaptionshaperはWindows用インストーラーのある無料アプリ、Subtitle Editは字幕ファイルの修正に向き、Transubは品質チェックを加え、pyVideoTrans、SmartSub、Pandratorは吹き替えにも対応します。理由は上の各候補に書いてあります。` },
-          { q: `これらの字幕アプリのうち、NVIDIAのグラフィックボードを使うのはどれですか？`, a: `開発元の記載では、pyVideoTransはNVIDIA高速化にCUDA 12.8とcuDNN 9.11を挙げ、TransubはNVIDIA CUDAで認識と翻訳が速くなると述べ、SmartSubはNVIDIA向けのCUDAパッケージとAMD・Intel向けのVulkanパッケージを用意し、SablateはNVIDIAカードでの高速化を挙げ、PandratorはCPU・Vulkan・CUDA版を用意しています。Captionshaperのページは、グラフィックボードの使い方を述べていません。` },
-          { q: `Windowsのアプリで動画を別の言語に吹き替えられますか？`, a: `いくつかが対応を説明しています。pyVideoTransのREADMEは音声認識・字幕翻訳・音声合成・動画合成に加え、複数の声での吹き替えと音声クローンを挙げ、SmartSubのREADMEは音声クローン付きのテキスト読み上げによる吹き替えを挙げ、PandratorのREADMEは音声トラックと字幕トラックを選べる吹き替え動画を書き出すと述べています。吹き替えの声がどう聞こえるかは、PromptQuorumは試していません。` },
+          { q: `これらの字幕アプリのうち、NVIDIAのグラフィックボードを使うのはどれですか？`, a: `開発元の記載では、pyVideoTransはNVIDIA高速化にCUDA 12.8とcuDNN 9.11を、AMD向けにWhisper.NETの手動ガイドを挙げ、TransubはNVIDIA CUDAで認識と翻訳が速くなると述べ、SmartSubはNVIDIA向けのCUDAパッケージとAMD・Intel向けのVulkanパッケージを用意し、SablateはNVIDIAカードでの高速化を挙げ、PandratorはCPU・Vulkan・CUDA版を用意しています。Captionshaperのサイトは、Windowsではプロセッサで動き、最近のPCで実時間のおよそ1〜2倍の速さで、GPUを使うのはAppleシリコンのMacだけだと述べています。` },
+          { q: `Windowsのアプリで動画を別の言語に吹き替えられますか？`, a: `いくつかが対応を説明しています。pyVideoTransのREADMEは音声認識・字幕翻訳・音声合成・動画合成に加え、複数の声での吹き替えと音声クローンを挙げ、SmartSubのREADMEは音声クローン付きのテキスト読み上げによる吹き替え（ローカルの音声は中国語と英語のみ）を挙げ、PandratorのREADMEは音声トラックと字幕トラックを選べる吹き替え動画を書き出すと述べています。吹き替えの声がどう聞こえるかは、PromptQuorumは試していません。` },
           { q: `これらのWindowsアプリのうち、無料なのはどれですか？`, a: `Captionshaper、Subtitle Edit、pyVideoTrans、SmartSub、Pandrator、OpenSubsは無料と記録されています。SablateとTransubはフリーミアムで、Sablateのサイトは上限のある無料プランとProプランを、TransubのREADMEは無料のMITコアと独自のProプランを説明しています。接続するオンラインエンジンには別の料金がかかる場合があります。` },
           { q: `一部のアプリを開くときにWindowsが警告を出すのはなぜですか？`, a: `署名されていないビルドがあるためです。[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はSmartScreenが表示されたら「More info」から「Run anyway」を選ぶと述べ、[PandratorのREADME](https://github.com/lukaszliniewicz/Pandrator)はWindows用ランチャーが署名されていないと述べ、[MediaChefのサイト](https://mediachef.app)もビルドがまだAppleやMicrosoftに署名されていないと述べています。開発元のページからだけダウンロードし、表示を読んでから確認しましょう。` },
           { q: `これらの字幕アプリはMicrosoft Storeにありますか？`, a: `この一覧のために読んだ開発元のページがMicrosoft Storeの掲載に触れているのは、OpenSubsだけです。ほかはインストーラー、展開するZIP、マネージャーの.exe、バッチファイルを挙げています。ストアの掲載は変わるため、現在のインストール方法は各候補にリンクした開発元のページで確認してください。` },
@@ -1589,10 +1589,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Windows 上最好的字幕应用是哪款？`,
         answer: `取决于 Windows 版本、显卡和你想要的结果。Captionshaper 是带 Windows 安装包的免费字幕应用，Subtitle Edit 用来修改字幕文件，Transub 能检查并烧录字幕，pyVideoTrans、SmartSub 和 Pandrator 能给视频配音。`,
         bullets: [
-          `用安装包装好的免费字幕，可烧录字幕：Captionshaper。带样式的烧录字幕和免费方案：Sablate。`,
+          `用安装包装好的免费字幕，可烧录字幕：Captionshaper。带样式的烧录字幕和免费方案（免费导出带一个小标记）：Sablate。`,
           `修改或转换字幕文件：Subtitle Edit。质量检查、翻译和烧录集于一身：Transub。`,
           `翻译并配音一个视频：pyVideoTrans（开箱即用的压缩包）、SmartSub（CUDA 或 Vulkan）或 Pandrator（本地声音）。`,
-          `免安装：在浏览器标签页里用 OpenSubs，或从 Microsoft Store 获取。`,
+          `免安装：在浏览器标签页里用 OpenSubs（Microsoft Store 版是可选安装）。`,
           `先看显卡：其中一些应用会为 NVIDIA、AMD 和 Intel 显卡提供不同的包。`,
         ],
       },
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `核心要点`, anchor: 'tldr' },
       { label: `先按 Windows 版本和显卡选，再按你想要的结果选`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: 带 Windows 安装包的免费字幕应用`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Windows 10 和 11 的字幕编辑器`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Windows 10 22H2 或更新版本的字幕编辑器`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: 带质量检查的 Windows 字幕工作台`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: 带样式字幕和免费方案的字幕应用`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: 开箱即用的 Windows 包，用于翻译与配音`, anchor: 'pick-pyvideotrans' },
@@ -1639,11 +1639,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `先按 Windows 版本和显卡选，再按你想要的结果选`,
         content: `**先查看 Windows 版本和显卡，再按你想要的结果来选：字幕文件、烧录字幕，还是配音。**本页只讲 Windows；[面向所有设备的字幕与配音榜单](/zh/power-local-llm/best-local-subtitle-dubbing-apps)覆盖更全，下面每一行都写明了建议先试的应用。`,
         items: [
-          `**用安装包装好的免费字幕：**${reviewLink('captionshaper', 'zh')}。**带免费方案的样式烧录字幕：**${reviewLink('sablate', 'zh')}。`,
+          `**用安装包装好的免费字幕：**${reviewLink('captionshaper', 'zh')}。**带免费方案的样式烧录字幕（免费导出带一个小标记）：**${reviewLink('sablate', 'zh')}。`,
           `**检查、翻译和烧录集于一身：**${reviewLink('transub', 'zh')}，其 README 写明支持 Windows 10 和 11，主要用中文撰写。`,
           `**翻译视频并换上新的声音：**${reviewLink('pyvideotrans', 'zh')}、${reviewLink('smartsub', 'zh')} 或 ${reviewLink('pandrator', 'zh')}。${reviewLink('videolingo', 'zh')} 也能配音，但其 README 说明运行前需要先配置 LLM 的 API。`,
           `**修改或转换字幕文件，或在 DaVinci Resolve、Premiere Pro 里工作：**${reviewLink('subtitle-edit', 'zh')} 或 ${reviewLink('autosubs', 'zh')}（列出了 Windows 安装包）。${reviewLink('tero-subtitler', 'zh')} 是另一款字幕编辑器，有 Windows 安装包和便携版。`,
-          `**免安装：**在浏览器标签页或 Microsoft Store 里使用 ${reviewLink('opensubs', 'zh')}。**用通用转写应用得到文字稿和 SRT 文件：**${reviewLink('buzz-captions', 'zh')} 或 ${reviewLink('mediachef', 'zh')}，其 README 或网站说明 Windows 版未签名。`,
+          `**免安装：**在浏览器标签页里使用 ${reviewLink('opensubs', 'zh')}；它在 Microsoft Store 的桌面版是可选的。**用通用转写应用得到文字稿和 SRT 文件：**${reviewLink('buzz-captions', 'zh')} 或 ${reviewLink('mediachef', 'zh')}，其 README 或网站说明 Windows 版未签名。`,
           `**用你自己克隆的声音配音：**${reviewLink('mimvox', 'zh')}，其 README 为 Windows 推荐配备 8 GB 显存的 NVIDIA 显卡；个人及其他非商业用途免费，有偿工作需要商业许可证。`,
           `**换一台电脑、有许可证方面的疑问或需要别的功能：**请看 [Mac](/zh/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) 和[开源](/zh/power-local-llm/best-local-subtitle-dubbing-apps-open-source)榜单、[Windows 转写榜单](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)和 [Windows 翻译榜单](/zh/power-local-llm/best-offline-translation-apps-for-windows)。`,
         ],
@@ -1654,16 +1654,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper 是一款免费字幕应用：添加视频，修改识别出的文字，选一种字幕样式，然后导出。**[开发者网站](https://hollowbit.dev/captionshaper)列出了 Windows 10 或 11（64 位）安装包，可导出 SRT、VTT、ASS 或纯文本，也可导出烧录了字幕的 MP4，并说明下载一次语音模型后无需联网即可使用。网站写明许可证为 GPL-3.0。`,
           `${factsLine('captionshaper', 'zh', LABELS.zh)}`,
-          `如果你想要配音音轨，请跳过它，因为页面只介绍字幕；如果你需要知道它如何使用显卡，也请跳过，因为页面没有说明。[README](https://github.com/hollowbit-dev/captionshaper) 说明，如果出现 Windows SmartScreen，请选择“More info”，然后选择“Run anyway”。`,
+          `如果你想要配音音轨，请跳过它，因为页面只介绍字幕；如果你想在 Windows 上获得显卡级速度，也请跳过，因为网站说明它在那里运行在处理器上，在近期的电脑上约为实时速度的一到两倍。[README](https://github.com/hollowbit-dev/captionshaper) 说明，如果出现 Windows SmartScreen，请选择“More info”，然后选择“Run anyway”。`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Windows 10 和 11 的字幕编辑器`,
+        title: `${toolOf('subtitle-edit').name}: Windows 10 22H2 或更新版本的字幕编辑器`,
         content: [
-          `**Subtitle Edit 是一款免费开源的字幕编辑器，用于修改、调整时间轴和转换字幕文件。**其 [README](https://github.com/SubtitleEdit/subtitleedit) 列出 Windows 10 22H2 或更新版本（需完整更新），并显示 MIT 许可证。[语音转文字文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)列出了在你电脑上运行的 Whisper 引擎，包括 Whisper CPP 和 Purfview 的 Faster Whisper XXL，模型在首次使用时下载，同时也列出在线服务。`,
+          `**Subtitle Edit 是一款免费开源的字幕编辑器，用于修改、调整时间轴和转换字幕文件。**其 [README](https://github.com/SubtitleEdit/subtitleedit) 列出 Windows 10 22H2 或更新版本（需完整更新），其仓库的许可证文件是 MIT 许可证。[语音转文字文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)列出了在你电脑上运行的 Whisper 引擎，包括 Whisper CPP 和 Purfview 的 Faster Whisper XXL，模型在首次使用时下载，同时也列出在线服务。`,
           `${factsLine('subtitle-edit', 'zh', LABELS.zh)}`,
-          `如果你想要配音视频或一键完成的流程，请跳过它：它围绕字幕文件构建，文档在本地引擎之外还列出在线服务，所以请确认你选择了哪个引擎。README 还说明，较旧的 Windows 10 版本可能出现 .NET 运行时错误。`,
+          `如果你想要配音视频或一键完成的流程，请跳过它：它围绕字幕文件构建，其[文字转语音文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)把配音描述为在做好的字幕之上单独进行的“Text to speech”步骤，语音转文字文档在本地引擎之外也列出在线服务，所以请确认你选择了哪个引擎。README 还说明，较旧的 Windows 10 版本可能出现 .NET 运行时错误。`,
         ],
       },
       pick_transub: {
@@ -1672,16 +1672,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub 是一款 Windows 字幕工作台：转写、翻译、检查并烧录字幕。**其 [README](https://github.com/dlsandy/Transub) 主要用中文撰写，列出 Windows 10 和 11（x64）、GitHub 发布页的安装包或压缩包、批量语音识别、双语翻译轨道、阅读速度、流畅度和重叠的质量检查、带波形的 SRT、VTT 和 LRC 编辑器，以及烧录或封装为软字幕。它写明核心为 MIT，并说明识别和翻译可以在本地显卡上运行，NVIDIA CUDA 能加速，CPU 也能运行但更慢。`,
           `${factsLine('transub', 'zh', LABELS.zh)}`,
-          `如果你想要配音，请跳过它，因为 README 没有提到配音；如果你想免费使用全部功能，也请跳过：README 说明它有免费的 MIT 核心和专有的 Pro 版，Pro 激活需要定期联网验证。README 还说明，部分第三方模型权重可能带有非商业条款。`,
+          `如果你想要配音，请跳过它，因为 README 没有提到配音；如果你想免费使用全部功能，也请跳过：README 说明它有免费的 MIT 核心和专有的 Pro 版，Pro 激活需要定期联网验证。它的对比表给免费版两种烧录样式，把更多样式、文档级 ASS 导出和硬件编码留给 Pro。它还列出免费版中通过 Transub Station 或兼容 OpenAI 的 API 密钥进行外部翻译，而且 [3.3.8 版发布说明](https://github.com/dlsandy/Transub/releases)说明 DeepL 翻译会把字幕文本发送到 DeepL 的云端，所以在假定一切都留在你的电脑上之前，请先确认翻译方式。README 还说明，部分第三方模型权重可能带有非商业条款。`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: 带样式字幕和免费方案的字幕应用`,
         content: [
-          `**Sablate 是一款桌面应用：转写视频、翻译，并烧录带样式的字幕。**[开发者网站](https://sablate.com)列出了 Windows 10 或更新版本（64 位）、在你电脑上用 Whisper 转写并在 NVIDIA 显卡上加速、用 Argos 离线翻译（填入自己的密钥后还可用 DeepL、OpenAI 和 Claude）、SRT、VTT、ASS 和 TXT 导出，以及每种语言一条字幕轨道的 MKV 文件。`,
+          `**Sablate 是一款桌面应用：转写视频、翻译，并烧录带样式的字幕。**[开发者网站](https://sablate.com)列出了 Windows 10 或更新版本（64 位）、在你电脑上用 Whisper 转写并在 NVIDIA 显卡上加速、用 Argos 离线翻译。它在免费版中列出 SRT、VTT 和 TXT 导出以及烧录字幕的 MP4（MP4 角落带一个小标记），在付费 Pro 版中列出 ASS 导出、每种语言一条字幕轨道的 MKV 文件，以及用你自己的 API 密钥进行云端转写和翻译（网站列出 DeepL、OpenAI 和 Claude）。`,
           `${factsLine('sablate', 'zh', LABELS.zh)}`,
-          `如果你想要无限制的免费使用或配音，请跳过它：网站说明免费方案对视频时长和每月任务数有限制，并把配音、语音合成和声音克隆列在 Sablate 不做的事情里。`,
+          `如果你想要无限制的免费使用或配音，请跳过它：网站说明免费方案限于最长 10 分钟的视频和每月 3 次转写任务，烧录字幕的视频带一个小标记，并把配音、语音合成和声音克隆列在 Sablate 不做的事情里。`,
         ],
       },
       pick_pyvideotrans: {
@@ -1690,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans 在一条流程里把视频翻译成另一种语言：语音识别、字幕翻译、语音合成和视频合成。**其 [README](https://github.com/jianchang512/pyvideotrans) 提供免配置 Python 的 Windows 10 和 11 预打包 .exe：解压到不含中文字符和空格的路径，然后运行 sp.exe。它介绍了说话人标签、多角色配音、声音克隆以及每个阶段可暂停做人工校对，列出 Faster-Whisper、Ollama 和 GPT-SoVITS 等本地引擎，并为项目代码写明 GPL-3.0 许可证。`,
           `${factsLine('pyvideotrans', 'zh', LABELS.zh)}`,
-          `如果你希望每一步都留在你的电脑上、又不想检查设置，或者你用的是 AMD 或 Intel 显卡并想要加速，请跳过它：README 在本地引擎之外还列出在线引擎，并且只为 NVIDIA 显卡介绍了 CUDA 12.8 和 cuDNN 9.11。许可证只覆盖项目代码，不覆盖它连接的模型和在线服务。`,
+          `如果你希望每一步都留在你的电脑上、又不想检查设置，或者你用的是 Intel 显卡并想要加速，请跳过它：README 在本地引擎之外还列出在线引擎，为 NVIDIA 显卡介绍了 CUDA 12.8 和 cuDNN 9.11，并链接了一份面向 AMD 显卡的 [Whisper.NET（Vulkan）手动指南](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md)，其作者说明只在一台 Windows 11 设备上测试过；它没有提到 Intel 显卡。许可证只覆盖项目代码，不覆盖它连接的模型和在线服务。`,
         ],
       },
       pick_smartsub: {
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub 是一款开源桌面应用，可为视频生成、翻译、配音并烧录字幕。**其 [README](https://github.com/buxuku/SmartSub) 列出面向 NVIDIA 显卡（CUDA）以及 AMD 和 Intel 显卡（Vulkan）的 Windows x64 包（由应用下载），写明 MIT 许可证，列出用于转写的 whisper.cpp、faster-whisper 等本地引擎和 Kokoro 等本地声音，并介绍带声音克隆的文字转语音配音。`,
           `${factsLine('smartsub', 'zh', LABELS.zh)}`,
-          `如果你希望每一步都留在你的电脑上、又不想检查设置，请跳过它：README 还把云端转写服务以及付费的翻译和语音服务列为可选项，并说明音频会发送到你配置的端点。`,
+          `如果你希望每一步都留在你的电脑上、又不想检查设置，请跳过它：README 还把云端转写服务以及付费的翻译和语音服务列为可选项，并说明音频会发送到你配置的端点。 它的 README 只为中文和英文列出本地语音（Kokoro、VITS、ZipVoice），所以配成其他语言需要在线语音服务。`,
         ],
       },
       pick_pandrator: {
@@ -1731,7 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `按 Windows 版本、显卡、安装方式和你想要的结果来选`,
         items: [
-          `**先查看 Windows 版本和显卡。**开发者自己写明了限制：Subtitle Edit 列出 Windows 10 22H2 或更新版本，pyVideoTrans 为 NVIDIA 加速写明 CUDA 12.8 和 cuDNN 9.11，SmartSub 提供 CUDA 和 Vulkan 包，Transub 说明 NVIDIA 显卡能加速、CPU 也能运行，Pandrator 提供 CPU、Vulkan 和 CUDA 版本。`,
+          `**先查看 Windows 版本和显卡。**开发者自己写明了限制：Subtitle Edit 列出 Windows 10 22H2 或更新版本，pyVideoTrans 为 NVIDIA 加速写明 CUDA 12.8 和 cuDNN 9.11、并链接 AMD 的 Whisper.NET 指南，SmartSub 提供 CUDA 和 Vulkan 包，Transub 说明 NVIDIA 显卡能加速、CPU 也能运行，Pandrator 提供 CPU、Vulkan 和 CUDA 版本。`,
           `**选一种你用着顺手的安装方式。**这些推荐用到安装包、需要解压的压缩包、管理器 .exe、Microsoft Store 或浏览器标签页，有些版本未签名，所以 Windows SmartScreen 可能会在首次启动时要求你确认。`,
           `**先决定想要的成果。**字幕文件（SRT、VTT、ASS）、烧录进新 MP4 的字幕、配音音轨是不同的成果；请确认应用能生成哪一种，以及你的视频剪辑软件能导入哪些格式。`,
           `**看清每一步在哪里运行。**加字幕和配音会把识别、翻译和语音合成串起来，每一步都可能在你的电脑上运行，也可能在在线服务上运行；“运行方式”一列显示本地或混合。`,
@@ -1742,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `目录中全部 ${N} 款 Windows 字幕与配音应用`,
-        content: `此表列出所有已有 PromptQuorum 评测、归类为字幕与配音、且记录的平台包含 Windows 的应用，另外加上归在语音转文字下、但能导出字幕文件的 Buzz。主要用途不同的应用不在表内，例如实时字幕、短视频剪辑生成器、视频编辑器和视频下载器。平台和许可证来自记录而不是 PromptQuorum 的测试，表格直接从目录生成，新增应用无需手动修改。`,
+        content: `此表列出所有已有 PromptQuorum 评测、归类为字幕与配音、且记录的平台包含 Windows 的应用，另外加上归在语音转文字下、但能导出字幕文件的 Buzz。主要用途不同的应用不在表内，例如实时字幕、短视频剪辑生成器、视频编辑器和视频下载器。表中的 OpenCreator 在翻译和配音步骤使用你连接的在线模型服务或它自己的付费积分，因此请确认哪些内容会发送给该服务；据其 README，项目和媒体输出默认保留在本地。平台和许可证来自记录而不是 PromptQuorum 的测试，表格直接从目录生成，新增应用无需手动修改。`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `常见错误`,
         items: [
-          `**没有 NVIDIA 显卡却下载 CUDA 包。**[pyVideoTrans 的 README](https://github.com/jianchang512/pyvideotrans) 只为 NVIDIA 显卡介绍 CUDA 12.8 和 cuDNN 9.11，[SmartSub 的 README](https://github.com/buxuku/SmartSub) 为 AMD 和 Intel 显卡单独列出 Vulkan 包，所以下载前请在任务管理器的“性能”选项卡里确认你的显卡。`,
+          `**没有 NVIDIA 显卡却下载 CUDA 包。**[pyVideoTrans 的 README](https://github.com/jianchang512/pyvideotrans) 为 NVIDIA 显卡介绍 CUDA 12.8 和 cuDNN 9.11，并为 AMD 显卡链接了手动的 Whisper.NET 指南，[SmartSub 的 README](https://github.com/buxuku/SmartSub) 为 AMD 和 Intel 显卡单独列出 Vulkan 包，所以下载前请在任务管理器的“性能”选项卡里确认你的显卡。`,
           `**混淆烧录字幕和独立字幕。**烧录进画面的字幕无法关闭，也无法事后修改，而独立的 SRT 或 VTT 文件可以在 ${reviewLink('subtitle-edit', 'zh')} 中编辑；${reviewLink('opensubs', 'zh')} 和 ${reviewLink('sablate', 'zh')} 都介绍了这两种方式。`,
           `**以为本地应用每一步都在本地。**[VideoLingo 的 README](https://github.com/Huanshere/VideoLingo) 说明需要配置 LLM 的 API 地址、密钥和模型，pyVideoTrans 在本地引擎之外还列出在线引擎，SmartSub 把云端服务商列为可选项。请查看“运行方式”一列和每一步的引擎设置。`,
           `**不看提示就打开未签名的安装包。**[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 提到了 SmartScreen 提示，[Pandrator 的 README](https://github.com/lukaszliniewicz/Pandrator) 说明其 Windows 启动器未签名，所以只从开发者自己的页面下载，并在确认前读懂 Windows 的提示。`,
@@ -1771,8 +1771,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `Windows 上最好的字幕应用是哪款？`, a: `取决于你的 Windows 版本、显卡和想要的结果。Captionshaper 是带 Windows 安装包的免费字幕应用，Subtitle Edit 用来修改字幕文件，Transub 增加了质量检查，pyVideoTrans、SmartSub 和 Pandrator 还带配音功能。上面的推荐写明了各自的理由。` },
-          { q: `这些字幕应用中哪些会用到 NVIDIA 显卡？`, a: `据开发者说明，pyVideoTrans 为 NVIDIA 加速写明 CUDA 12.8 和 cuDNN 9.11，Transub 说明 NVIDIA CUDA 能加速识别和翻译，SmartSub 为 NVIDIA 提供 CUDA 包、为 AMD 和 Intel 提供 Vulkan 包，Sablate 列出在 NVIDIA 显卡上加速，Pandrator 提供 CPU、Vulkan 和 CUDA 版本。Captionshaper 的页面没有说明它如何使用显卡。` },
-          { q: `Windows 应用能把视频配音成另一种语言吗？`, a: `有几款说明了这一点。pyVideoTrans 的 README 列出语音识别、字幕翻译、语音合成和视频合成，以及多角色配音和声音克隆；SmartSub 的 README 列出带声音克隆的文字转语音配音；Pandrator 的 README 说明它会导出可选音轨和字幕轨的配音视频。配音的声音听起来如何，PromptQuorum 没有测试过。` },
+          { q: `这些字幕应用中哪些会用到 NVIDIA 显卡？`, a: `据开发者说明，pyVideoTrans 为 NVIDIA 加速写明 CUDA 12.8 和 cuDNN 9.11、为 AMD 提供手动 Whisper.NET 指南，Transub 说明 NVIDIA CUDA 能加速识别和翻译，SmartSub 为 NVIDIA 提供 CUDA 包、为 AMD 和 Intel 提供 Vulkan 包，Sablate 列出在 NVIDIA 显卡上加速，Pandrator 提供 CPU、Vulkan 和 CUDA 版本。Captionshaper 的网站说明它在 Windows 上运行在处理器上，在近期的电脑上约为实时速度的一到两倍，只在 Apple 芯片 Mac 上使用 GPU。` },
+          { q: `Windows 应用能把视频配音成另一种语言吗？`, a: `有几款说明了这一点。pyVideoTrans 的 README 列出语音识别、字幕翻译、语音合成和视频合成，以及多角色配音和声音克隆；SmartSub 的 README 列出带声音克隆的文字转语音配音（本地语音只有中文和英文）；Pandrator 的 README 说明它会导出可选音轨和字幕轨的配音视频。配音的声音听起来如何，PromptQuorum 没有测试过。` },
           { q: `这些 Windows 应用中哪些是免费的？`, a: `Captionshaper、Subtitle Edit、pyVideoTrans、SmartSub、Pandrator 和 OpenSubs 记录为免费。Sablate 和 Transub 是免费增值：Sablate 的网站介绍了有限制的免费版和 Pro 版，Transub 的 README 介绍了免费的 MIT 核心和专有的 Pro 版。接入的在线引擎可能另有价格。` },
           { q: `为什么 Windows 在打开其中一些应用时会警告？`, a: `部分版本未签名。[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 说明如果出现 SmartScreen，请选择“More info”，再选择“Run anyway”；[Pandrator 的 README](https://github.com/lukaszliniewicz/Pandrator) 说明其 Windows 启动器未签名；[MediaChef 的网站](https://mediachef.app)也说明其版本尚未获得 Apple 或 Microsoft 的签名。只从开发者自己的页面下载，并在确认前读懂提示。` },
           { q: `这些字幕应用在 Microsoft Store 里有吗？`, a: `为这份榜单读过的开发者页面中，只有 OpenSubs 提到了 Microsoft Store 的上架页面。其他应用写的是安装包、需要解压的压缩包、管理器 .exe 或批处理文件。商店页面会变化，所以请打开每个推荐里链接的开发者页面，查看当前的安装方式。` },
@@ -1864,10 +1864,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `¿Cuál es la mejor app de subtítulos para Windows?`,
         answer: `Depende de la versión de Windows, de la tarjeta gráfica y del resultado que necesites. Captionshaper es una app gratuita de subtítulos con instalador para Windows, Subtitle Edit corrige archivos de subtítulos, Transub revisa e incrusta subtítulos, y pyVideoTrans, SmartSub y Pandrator doblan videos.`,
         bullets: [
-          `Subtítulos gratis con subtítulos incrustados, desde un instalador: Captionshaper. Subtítulos incrustados con estilo y un plan gratuito: Sablate.`,
+          `Subtítulos gratis con subtítulos incrustados, desde un instalador: Captionshaper. Subtítulos incrustados con estilo y un plan gratuito (marca pequeña en la exportación gratuita): Sablate.`,
           `Corregir o convertir un archivo de subtítulos: Subtitle Edit. Control de calidad, traducción e incrustado en un solo taller: Transub.`,
           `Traducir y doblar un video: pyVideoTrans (paquete listo para usar), SmartSub (CUDA o Vulkan) o Pandrator (voces locales).`,
-          `Sin instalar nada: OpenSubs en una pestaña del navegador o desde la Microsoft Store.`,
+          `Sin instalar nada: OpenSubs en una pestaña del navegador (su versión de la Microsoft Store es una instalación opcional).`,
           `Comprueba primero tu tarjeta gráfica: las tarjetas NVIDIA, AMD e Intel reciben paquetes distintos en algunas de estas apps.`,
         ],
       },
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `Puntos clave`, anchor: 'tldr' },
       { label: `Elige primero por versión de Windows y tarjeta gráfica, y después por el resultado que necesites`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: App gratuita de subtítulos con instalador para Windows`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Editor de subtítulos para Windows 10 y 11`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Editor de subtítulos para Windows 10 22H2 o posterior`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: Taller de subtítulos para Windows con control de calidad`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: App de subtítulos con estilo y plan gratuito`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: Paquete listo para Windows para traducir y doblar`, anchor: 'pick-pyvideotrans' },
@@ -1914,11 +1914,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Elige primero por versión de Windows y tarjeta gráfica, y después por el resultado que necesites`,
         content: `**Comprueba primero la versión de Windows y tu tarjeta gráfica, y elige después según el resultado que necesites: un archivo de subtítulos, subtítulos incrustados o una voz doblada.** Esta página cubre solo Windows; la [lista de subtítulos y doblaje para todos los dispositivos](/es/power-local-llm/best-local-subtitle-dubbing-apps) muestra todo el abanico, y cada línea de abajo nombra la app que conviene probar primero.`,
         items: [
-          `**Subtítulos gratis desde un instalador:** ${reviewLink('captionshaper', 'es')}. **Subtítulos incrustados con estilo y un plan gratuito:** ${reviewLink('sablate', 'es')}.`,
+          `**Subtítulos gratis desde un instalador:** ${reviewLink('captionshaper', 'es')}. **Subtítulos incrustados con estilo y un plan gratuito (marca pequeña en la exportación gratuita):** ${reviewLink('sablate', 'es')}.`,
           `**Control, traducción e incrustado en un solo taller:** ${reviewLink('transub', 'es')}, cuyo README indica Windows 10 y 11 y está escrito sobre todo en chino.`,
           `**Traducir un video y darle una voz nueva:** ${reviewLink('pyvideotrans', 'es')}, ${reviewLink('smartsub', 'es')} o ${reviewLink('pandrator', 'es')}. ${reviewLink('videolingo', 'es')} también dobla, pero su README dice que antes de usarlo debes configurar una API de LLM.`,
           `**Corregir o convertir un archivo de subtítulos, o trabajar dentro de DaVinci Resolve o Premiere Pro:** ${reviewLink('subtitle-edit', 'es')} o ${reviewLink('autosubs', 'es')}, que indica un instalador para Windows. ${reviewLink('tero-subtitler', 'es')} es otro editor de subtítulos, con instalador para Windows o versión portátil.`,
-          `**Sin instalar nada:** ${reviewLink('opensubs', 'es')} en una pestaña del navegador o desde la Microsoft Store. **Transcripciones y archivos SRT desde una app de transcripción general:** ${reviewLink('buzz-captions', 'es')} o ${reviewLink('mediachef', 'es')}, cuyo README o web dice que la versión para Windows no está firmada.`,
+          `**Sin instalar nada:** ${reviewLink('opensubs', 'es')} en una pestaña del navegador; su versión de escritorio de la Microsoft Store es opcional. **Transcripciones y archivos SRT desde una app de transcripción general:** ${reviewLink('buzz-captions', 'es')} o ${reviewLink('mediachef', 'es')}, cuyo README o web dice que la versión para Windows no está firmada.`,
           `**Doblar con tu propia voz clonada:** ${reviewLink('mimvox', 'es')}, cuyo README recomienda para Windows una tarjeta NVIDIA con 8 GB de memoria de video; el uso personal y no comercial es gratuito y el trabajo remunerado pide una licencia comercial.`,
           `**Otro equipo, una duda de licencia u otra tarea:** las listas para [Mac](/es/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) y de [código abierto](/es/power-local-llm/best-local-subtitle-dubbing-apps-open-source), la [lista de voz a texto para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows) y la [lista de traducción para Windows](/es/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -1929,16 +1929,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper es una app gratuita de subtítulos: añades un video, corriges las palabras que detecta, eliges un estilo de subtítulos y exportas.** [La web del desarrollador](https://hollowbit.dev/captionshaper) indica un instalador para Windows 10 u 11 (64 bits), exportación a SRT, VTT, ASS o texto plano o a un MP4 con los subtítulos incrustados, y dice que la app funciona sin internet tras una descarga única del modelo de voz. La web nombra la licencia GPL-3.0.`,
           `${factsLine('captionshaper', 'es', LABELS.es)}`,
-          `Descártala si quieres una pista de voz doblada, ya que las páginas solo describen subtítulos, o si necesitas saber cómo usa tu tarjeta gráfica, porque no lo dicen. El [README](https://github.com/hollowbit-dev/captionshaper) dice que, si aparece Windows SmartScreen, eliges «Más información» y después «Ejecutar de todas formas».`,
+          `Descártala si quieres una pista de voz doblada, ya que las páginas solo describen subtítulos, o si quieres velocidad de tarjeta gráfica en Windows, porque la web dice que allí se ejecuta en el procesador, a entre una y dos veces el tiempo real en un PC reciente. El [README](https://github.com/hollowbit-dev/captionshaper) dice que, si aparece Windows SmartScreen, eliges «Más información» y después «Ejecutar de todas formas».`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Editor de subtítulos para Windows 10 y 11`,
+        title: `${toolOf('subtitle-edit').name}: Editor de subtítulos para Windows 10 22H2 o posterior`,
         content: [
-          `**Subtitle Edit es un editor de subtítulos gratuito y de código abierto para corregir, sincronizar y convertir archivos de subtítulos.** Su [README](https://github.com/SubtitleEdit/subtitleedit) indica Windows 10 versión 22H2 o posterior, totalmente actualizado, y muestra una licencia MIT. La [documentación de reconocimiento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) enumera motores Whisper que se ejecutan en tu equipo, entre ellos Whisper CPP y el Faster Whisper XXL de Purfview, con modelos que se descargan la primera vez, junto a servicios en línea.`,
+          `**Subtitle Edit es un editor de subtítulos gratuito y de código abierto para corregir, sincronizar y convertir archivos de subtítulos.** Su [README](https://github.com/SubtitleEdit/subtitleedit) indica Windows 10 versión 22H2 o posterior, totalmente actualizado, y su archivo de licencia en el repositorio es la licencia MIT. La [documentación de reconocimiento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) enumera motores Whisper que se ejecutan en tu equipo, entre ellos Whisper CPP y el Faster Whisper XXL de Purfview, con modelos que se descargan la primera vez, junto a servicios en línea.`,
           `${factsLine('subtitle-edit', 'es', LABELS.es)}`,
-          `Descártala si quieres un video doblado o un flujo de un clic: está construida en torno a los archivos de subtítulos, y la documentación enumera servicios en línea junto a los motores locales, así que revisa qué motor eliges. El README añade que las versiones antiguas de Windows 10 pueden fallar con un error de tiempo de ejecución de .NET.`,
+          `Descártala si quieres un flujo de doblaje de un clic: está construida en torno a los archivos de subtítulos, y su [documentación de síntesis de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) describe el doblaje como un paso aparte, «Text to speech», sobre los subtítulos terminados. La documentación de reconocimiento de voz también enumera servicios en línea junto a los motores locales, así que revisa qué motor eliges. El README añade que las versiones antiguas de Windows 10 pueden fallar con un error de tiempo de ejecución de .NET.`,
         ],
       },
       pick_transub: {
@@ -1947,16 +1947,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub es un taller de subtítulos para Windows: transcribe, traduce, revisa e incrusta subtítulos.** Su [README](https://github.com/dlsandy/Transub), escrito sobre todo en chino, indica Windows 10 y 11 (x64) con un instalador o un zip de las versiones de GitHub, reconocimiento por lotes, pistas de traducción bilingües, controles de velocidad de lectura, fluidez y solapamientos, un editor de SRT, VTT y LRC con forma de onda, y el incrustado o la inclusión como subtítulos suaves. Nombra un núcleo MIT y dice que el reconocimiento y la traducción pueden ejecutarse en una tarjeta gráfica local: NVIDIA CUDA los acelera y una CPU funciona más despacio.`,
           `${factsLine('transub', 'es', LABELS.es)}`,
-          `Descártala si quieres una voz doblada, porque el README no menciona el doblaje, o todas las funciones gratis: el README describe un núcleo MIT gratuito junto a un nivel Pro propietario cuya activación requiere una comprobación en línea periódica. El README añade que algunos pesos de modelos de terceros pueden tener condiciones no comerciales.`,
+          `Descártala si quieres una voz doblada, porque el README no menciona el doblaje, o todas las funciones gratis: el README describe un núcleo MIT gratuito junto a un nivel Pro propietario cuya activación requiere una comprobación en línea periódica, y su tabla comparativa da a la edición gratuita dos estilos de subtítulos incrustados y reserva para Pro más estilos, la exportación ASS de documentos y la codificación por hardware. También enumera traducción externa mediante Transub Station o una clave de API compatible con OpenAI en la edición gratuita, y las [notas de la versión 3.3.8](https://github.com/dlsandy/Transub/releases) dicen que la traducción con DeepL envía el texto de los subtítulos a la nube de DeepL; revisa por eso el método de traducción antes de suponer que todo se queda en tu PC. El README añade que algunos pesos de modelos de terceros pueden tener condiciones no comerciales.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: App de subtítulos con estilo y plan gratuito`,
         content: [
-          `**Sablate es una app de escritorio que transcribe un video, lo traduce e incrusta subtítulos con estilo.** [La web del desarrollador](https://sablate.com) indica Windows 10 o posterior (64 bits), transcripción con Whisper en tu equipo con aceleración en tarjetas gráficas NVIDIA, traducción sin conexión con Argos junto a DeepL, OpenAI y Claude si añades tu propia clave, exportación a SRT, VTT, ASS y TXT, y un archivo MKV con una pista de subtítulos por idioma.`,
+          `**Sablate es una app de escritorio que transcribe un video, lo traduce e incrusta subtítulos con estilo.** [La web del desarrollador](https://sablate.com) indica Windows 10 o posterior (64 bits), transcripción con Whisper en tu equipo con aceleración en tarjetas gráficas NVIDIA y traducción sin conexión con Argos. Indica exportación a SRT, VTT y TXT y un MP4 con los subtítulos incrustados en el plan gratuito, donde el MP4 lleva una pequeña marca en una esquina, y en el plan Pro de pago exportación a ASS, un archivo MKV con una pista de subtítulos por idioma y transcripción y traducción en la nube con tu propia clave de API (la web nombra DeepL, OpenAI y Claude).`,
           `${factsLine('sablate', 'es', LABELS.es)}`,
-          `Descártala si quieres uso gratuito ilimitado o una voz doblada: la web describe un plan gratuito con límites de duración de video y de trabajos al mes, y sitúa el doblaje, la síntesis de voz y la clonación de voz entre lo que Sablate no hace.`,
+          `Descártala si quieres uso gratuito ilimitado o una voz doblada: la web describe un plan gratuito limitado a videos de hasta 10 minutos y 3 trabajos de transcripción al mes, con una pequeña marca en el video con subtítulos incrustados, y sitúa el doblaje, la síntesis de voz y la clonación de voz entre lo que Sablate no hace.`,
         ],
       },
       pick_pyvideotrans: {
@@ -1965,7 +1965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans traduce un video a otro idioma en un solo flujo: reconocimiento de voz, traducción de subtítulos, síntesis de voz y síntesis de video.** Su [README](https://github.com/jianchang512/pyvideotrans) ofrece un .exe preempaquetado para Windows 10 y 11 sin configurar Python: lo extraes en una ruta sin caracteres chinos ni espacios y ejecutas sp.exe. Describe etiquetas de hablante, doblaje con varias voces, clonación de voz y una pausa para corregir a mano en cada etapa, enumera motores locales como Faster-Whisper, Ollama y GPT-SoVITS, y nombra la licencia GPL-3.0 para el código del proyecto.`,
           `${factsLine('pyvideotrans', 'es', LABELS.es)}`,
-          `Descártala si quieres que cada paso se quede en tu PC sin revisar ajustes, o si tienes una tarjeta AMD o Intel y quieres aceleración: el README enumera motores en línea junto a los locales y describe CUDA 12.8 y cuDNN 9.11 solo para tarjetas NVIDIA. La licencia cubre el código del proyecto, no los modelos ni los servicios en línea a los que se conecta.`,
+          `Descártala si quieres que cada paso se quede en tu PC sin revisar ajustes, o si tienes una tarjeta Intel y quieres aceleración: el README enumera motores en línea junto a los locales, describe CUDA 12.8 y cuDNN 9.11 para tarjetas NVIDIA y enlaza una [guía manual de Whisper.NET (Vulkan)](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md) para tarjetas AMD que, según su autor, solo se probó en una configuración de Windows 11; no menciona los gráficos Intel. La licencia cubre el código del proyecto, no los modelos ni los servicios en línea a los que se conecta.`,
         ],
       },
       pick_smartsub: {
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub es una app de escritorio de código abierto que genera, traduce, dobla e incrusta subtítulos de un video.** Su [README](https://github.com/buxuku/SmartSub) enumera paquetes de Windows x64 para tarjetas NVIDIA (CUDA) y para gráficos AMD e Intel (Vulkan), que la app descarga, nombra una licencia MIT, enumera motores locales como whisper.cpp y faster-whisper para la transcripción y voces locales como Kokoro, y describe un doblaje con síntesis de voz y clonación de voz.`,
           `${factsLine('smartsub', 'es', LABELS.es)}`,
-          `Descártala si quieres que cada paso se quede en tu PC sin revisar ajustes: el README también enumera proveedores de transcripción en la nube y servicios de pago de traducción y voz como opciones, y dice que el audio va al punto de conexión que configures.`,
+          `Descártala si quieres que cada paso se quede en tu PC sin revisar ajustes: el README también enumera proveedores de transcripción en la nube y servicios de pago de traducción y voz como opciones, y dice que el audio va al punto de conexión que configures. Su README enumera las voces locales (Kokoro, VITS, ZipVoice) solo para chino e inglés, así que doblar a otros idiomas requiere un servicio de voz en línea.`,
         ],
       },
       pick_pandrator: {
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Elige por versión de Windows, tarjeta gráfica, forma de instalación y resultado que necesites`,
         items: [
-          `**Comprueba primero la versión de Windows y la tarjeta gráfica.** Los desarrolladores indican sus propios límites: Subtitle Edit indica Windows 10 versión 22H2 o posterior, pyVideoTrans nombra CUDA 12.8 y cuDNN 9.11 para la aceleración NVIDIA, SmartSub ofrece paquetes CUDA y Vulkan, Transub dice que una tarjeta NVIDIA lo acelera y que una CPU también funciona, y Pandrator ofrece versiones para CPU, Vulkan y CUDA.`,
+          `**Comprueba primero la versión de Windows y la tarjeta gráfica.** Los desarrolladores indican sus propios límites: Subtitle Edit indica Windows 10 versión 22H2 o posterior, pyVideoTrans nombra CUDA 12.8 y cuDNN 9.11 para la aceleración NVIDIA y enlaza una guía de Whisper.NET para AMD, SmartSub ofrece paquetes CUDA y Vulkan, Transub dice que una tarjeta NVIDIA lo acelera y que una CPU también funciona, y Pandrator ofrece versiones para CPU, Vulkan y CUDA.`,
           `**Elige una forma de instalación con la que te sientas cómodo.** Las opciones usan un instalador, un zip que extraes, un .exe de gestor, la Microsoft Store o una pestaña del navegador, y algunas versiones no están firmadas, así que Windows SmartScreen puede pedirte que confirmes el primer arranque.`,
           `**Decide primero el resultado.** Un archivo de subtítulos (SRT, VTT, ASS), subtítulos incrustados en un MP4 nuevo y una pista de audio doblada son resultados distintos; comprueba cuál produce la app y qué formatos importa tu editor de video.`,
           `**Comprueba dónde se ejecuta cada paso.** Subtitular y doblar encadenan reconocimiento, traducción y síntesis de voz, y cada paso puede ejecutarse en tu PC o en un servicio en línea; la columna Ejecución muestra Local o Híbrido.`,
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Las ${N} apps de Windows de subtítulos y doblaje del directorio`,
-        content: `Esta tabla lista todas las apps con reseña de PromptQuorum etiquetadas como subtítulos y doblaje y cuya ficha incluye Windows entre las plataformas, además de Buzz, que está archivada en voz a texto pero exporta archivos de subtítulos. Deja fuera las apps cuya tarea principal es otra, como los subtítulos en directo, los creadores de clips cortos, los editores de video y un descargador de videos. Las fichas, y no pruebas de PromptQuorum, dan la plataforma y la licencia, y la tabla se rellena sola desde el directorio, así que las apps nuevas aparecen sin edición manual.`,
+        content: `Esta tabla lista todas las apps con reseña de PromptQuorum etiquetadas como subtítulos y doblaje y cuya ficha incluye Windows entre las plataformas, además de Buzz, que está archivada en voz a texto pero exporta archivos de subtítulos. Deja fuera las apps cuya tarea principal es otra, como los subtítulos en directo, los creadores de clips cortos, los editores de video y un descargador de videos. OpenCreator, una de las filas, usa para sus pasos de traducción y doblaje un servicio de modelos en línea que conectas o sus propios créditos de pago; comprueba, por tanto, qué se envía a ese servicio. Según su README, los proyectos y los archivos de salida se quedan en tu equipo de forma predeterminada. Las fichas, y no pruebas de PromptQuorum, dan la plataforma y la licencia, y la tabla se rellena sola desde el directorio, así que las apps nuevas aparecen sin edición manual.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2033,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Errores frecuentes`,
         items: [
-          `**Descargar un paquete CUDA sin tarjeta NVIDIA.** El [README de pyVideoTrans](https://github.com/jianchang512/pyvideotrans) describe CUDA 12.8 y cuDNN 9.11 solo para tarjetas NVIDIA, y el [README de SmartSub](https://github.com/buxuku/SmartSub) enumera paquetes Vulkan aparte para gráficos AMD e Intel; comprueba tu tarjeta en la pestaña Rendimiento del Administrador de tareas antes de descargar.`,
+          `**Descargar un paquete CUDA sin tarjeta NVIDIA.** El [README de pyVideoTrans](https://github.com/jianchang512/pyvideotrans) describe CUDA 12.8 y cuDNN 9.11 para tarjetas NVIDIA y enlaza una guía manual de Whisper.NET para tarjetas AMD, y el [README de SmartSub](https://github.com/buxuku/SmartSub) enumera paquetes Vulkan aparte para gráficos AMD e Intel; comprueba tu tarjeta en la pestaña Rendimiento del Administrador de tareas antes de descargar.`,
           `**Confundir subtítulos incrustados y subtítulos separados.** Los subtítulos incrustados en la imagen no se pueden desactivar ni corregir después, mientras que un archivo SRT o VTT separado se puede editar en ${reviewLink('subtitle-edit', 'es')}; ${reviewLink('opensubs', 'es')} y ${reviewLink('sablate', 'es')} describen las dos opciones.`,
           `**Suponer que una app local mantiene cada paso en local.** El [README de VideoLingo](https://github.com/Huanshere/VideoLingo) dice que configuras la URL, la clave y el modelo de una API de LLM, pyVideoTrans enumera motores en línea junto a los locales y SmartSub enumera proveedores en la nube como opciones. Revisa la columna Ejecución y el ajuste de motor de cada paso.`,
           `**Abrir un instalador sin firmar sin leer el aviso.** El [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) menciona el aviso de SmartScreen y el [README de Pandrator](https://github.com/lukaszliniewicz/Pandrator) dice que su lanzador de Windows no está firmado; descarga solo desde la página del desarrollador y lee lo que dice Windows antes de confirmar.`,
@@ -2046,8 +2046,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor app de subtítulos para Windows?`, a: `Depende de tu versión de Windows, de tu tarjeta gráfica y del resultado que necesites. Captionshaper es una app gratuita de subtítulos con instalador para Windows, Subtitle Edit corrige archivos de subtítulos, Transub añade controles de calidad, y pyVideoTrans, SmartSub y Pandrator añaden doblaje. Las opciones de arriba dan el motivo de cada una.` },
-          { q: `¿Cuáles de estas apps de subtítulos usan una tarjeta gráfica NVIDIA?`, a: `Según los desarrolladores, pyVideoTrans nombra CUDA 12.8 y cuDNN 9.11 para la aceleración NVIDIA, Transub dice que NVIDIA CUDA acelera el reconocimiento y la traducción, SmartSub ofrece paquetes CUDA para NVIDIA y paquetes Vulkan para AMD e Intel, Sablate indica aceleración en tarjetas NVIDIA, y Pandrator ofrece versiones para CPU, Vulkan y CUDA. Las páginas de Captionshaper no dicen cómo usa la app una tarjeta gráfica.` },
-          { q: `¿Puede una app de Windows doblar un video a otro idioma?`, a: `Varias lo describen. El README de pyVideoTrans enumera reconocimiento de voz, traducción de subtítulos, síntesis de voz y síntesis de video con doblaje de varias voces y clonación de voz, el README de SmartSub enumera doblaje con síntesis de voz y clonación de voz, y el README de Pandrator dice que exporta un video doblado con pistas de audio y de subtítulos a elegir. PromptQuorum no probó cómo suena una voz doblada.` },
+          { q: `¿Cuáles de estas apps de subtítulos usan una tarjeta gráfica NVIDIA?`, a: `Según los desarrolladores, pyVideoTrans nombra CUDA 12.8 y cuDNN 9.11 para la aceleración NVIDIA y una guía manual de Whisper.NET para AMD, Transub dice que NVIDIA CUDA acelera el reconocimiento y la traducción, SmartSub ofrece paquetes CUDA para NVIDIA y paquetes Vulkan para AMD e Intel, Sablate indica aceleración en tarjetas NVIDIA, y Pandrator ofrece versiones para CPU, Vulkan y CUDA. La web de Captionshaper dice que en Windows se ejecuta en el procesador, a entre una y dos veces el tiempo real en un PC reciente, y que solo usa la GPU en los Mac con Apple silicon.` },
+          { q: `¿Puede una app de Windows doblar un video a otro idioma?`, a: `Varias lo describen. El README de pyVideoTrans enumera reconocimiento de voz, traducción de subtítulos, síntesis de voz y síntesis de video con doblaje de varias voces y clonación de voz, el README de SmartSub enumera doblaje con síntesis de voz y clonación de voz (voces locales solo para chino e inglés), y el README de Pandrator dice que exporta un video doblado con pistas de audio y de subtítulos a elegir. PromptQuorum no probó cómo suena una voz doblada.` },
           { q: `¿Cuáles de estas apps de Windows son gratis?`, a: `Captionshaper, Subtitle Edit, pyVideoTrans, SmartSub, Pandrator y OpenSubs figuran como gratuitas. Sablate y Transub son freemium: la web de Sablate describe un plan gratuito con límites y un plan Pro, y el README de Transub describe un núcleo MIT gratuito junto a un nivel Pro propietario. Los motores en línea que conectes pueden tener sus propios precios.` },
           { q: `¿Por qué me avisa Windows al abrir algunas de estas apps?`, a: `Algunas versiones no están firmadas. El [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dice que, si aparece SmartScreen, eliges «Más información» y después «Ejecutar de todas formas», el [README de Pandrator](https://github.com/lukaszliniewicz/Pandrator) dice que su lanzador de Windows no está firmado, y la [web de MediaChef](https://mediachef.app) dice que sus versiones aún no están firmadas por Apple ni por Microsoft. Descarga solo desde la página del desarrollador y lee el aviso antes de confirmar.` },
           { q: `¿Están estas apps de subtítulos en la Microsoft Store?`, a: `Las páginas de desarrolladores leídas para esta lista mencionan una ficha de la Microsoft Store solo para OpenSubs. Las demás describen un instalador, un zip que se extrae, un .exe de gestor o un archivo por lotes. Las fichas de las tiendas cambian, así que abre la página del desarrollador enlazada en cada opción para ver la forma de instalación actual.` },
@@ -2139,10 +2139,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Qual é o melhor app de legendas para Windows?`,
         answer: `Depende da versão do Windows, da placa de vídeo e do resultado que você precisa. O Captionshaper é um app gratuito de legendas com instalador para Windows, o Subtitle Edit corrige arquivos de legendas, o Transub confere e embute legendas, e o pyVideoTrans, o SmartSub e o Pandrator dublam vídeos.`,
         bullets: [
-          `Legendas grátis com legendas embutidas, a partir de um instalador: Captionshaper. Legendas embutidas com estilo e plano gratuito: Sablate.`,
+          `Legendas grátis com legendas embutidas, a partir de um instalador: Captionshaper. Legendas embutidas com estilo e plano gratuito (marca pequena na exportação gratuita): Sablate.`,
           `Corrigir ou converter um arquivo de legendas: Subtitle Edit. Controle de qualidade, tradução e embutimento em uma só bancada: Transub.`,
           `Traduzir e dublar um vídeo: pyVideoTrans (pacote pronto para uso), SmartSub (CUDA ou Vulkan) ou Pandrator (vozes locais).`,
-          `Sem instalar nada: OpenSubs em uma aba do navegador ou pela Microsoft Store.`,
+          `Sem instalar nada: OpenSubs em uma aba do navegador (a versão da Microsoft Store é uma instalação opcional).`,
           `Confira primeiro a sua placa de vídeo: placas NVIDIA, AMD e Intel recebem pacotes diferentes em alguns destes apps.`,
         ],
       },
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `Pontos principais`, anchor: 'tldr' },
       { label: `Escolha primeiro pela versão do Windows e pela placa de vídeo, depois pelo resultado que você precisa`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: App gratuito de legendas com instalador para Windows`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Editor de legendas para Windows 10 e 11`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Editor de legendas para Windows 10 22H2 ou mais recente`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: Bancada de legendas para Windows com controle de qualidade`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: App de legendas com estilo e plano gratuito`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: Pacote pronto para Windows para traduzir e dublar`, anchor: 'pick-pyvideotrans' },
@@ -2189,11 +2189,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Escolha primeiro pela versão do Windows e pela placa de vídeo, depois pelo resultado que você precisa`,
         content: `**Confira primeiro a versão do Windows e a sua placa de vídeo e escolha depois pelo resultado que você precisa: um arquivo de legendas, legendas embutidas ou uma voz dublada.** Esta página cobre só o Windows; a [lista de legendas e dublagem para todos os dispositivos](/pt/power-local-llm/best-local-subtitle-dubbing-apps) mostra o panorama completo, e cada linha abaixo nomeia o app para testar primeiro.`,
         items: [
-          `**Legendas grátis a partir de um instalador:** ${reviewLink('captionshaper', 'pt')}. **Legendas embutidas com estilo e plano gratuito:** ${reviewLink('sablate', 'pt')}.`,
+          `**Legendas grátis a partir de um instalador:** ${reviewLink('captionshaper', 'pt')}. **Legendas embutidas com estilo e plano gratuito (marca pequena na exportação gratuita):** ${reviewLink('sablate', 'pt')}.`,
           `**Conferência, tradução e embutimento em uma só bancada:** ${reviewLink('transub', 'pt')}, cujo README indica Windows 10 e 11 e está escrito principalmente em chinês.`,
           `**Traduzir um vídeo e dar a ele uma voz nova:** ${reviewLink('pyvideotrans', 'pt')}, ${reviewLink('smartsub', 'pt')} ou ${reviewLink('pandrator', 'pt')}. O ${reviewLink('videolingo', 'pt')} também dubla, mas o README dele diz que você precisa configurar uma API de LLM antes de usá-lo.`,
           `**Corrigir ou converter um arquivo de legendas, ou trabalhar dentro do DaVinci Resolve ou do Premiere Pro:** ${reviewLink('subtitle-edit', 'pt')} ou ${reviewLink('autosubs', 'pt')}, que indica um instalador para Windows. O ${reviewLink('tero-subtitler', 'pt')} é outro editor de legendas, com instalador para Windows ou versão portátil.`,
-          `**Sem instalar nada:** ${reviewLink('opensubs', 'pt')} em uma aba do navegador ou pela Microsoft Store. **Transcrições e arquivos SRT de um app de transcrição geral:** ${reviewLink('buzz-captions', 'pt')} ou ${reviewLink('mediachef', 'pt')}, cujo README ou site diz que a versão para Windows não é assinada.`,
+          `**Sem instalar nada:** ${reviewLink('opensubs', 'pt')} em uma aba do navegador; a versão de desktop da Microsoft Store é opcional. **Transcrições e arquivos SRT de um app de transcrição geral:** ${reviewLink('buzz-captions', 'pt')} ou ${reviewLink('mediachef', 'pt')}, cujo README ou site diz que a versão para Windows não é assinada.`,
           `**Dublar com a sua própria voz clonada:** ${reviewLink('mimvox', 'pt')}, cujo README recomenda para Windows uma placa NVIDIA com 8 GB de memória de vídeo; o uso pessoal e não comercial é gratuito e o trabalho remunerado exige licença comercial.`,
           `**Outro computador, uma dúvida de licença ou outra tarefa:** as listas para [Mac](/pt/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) e de [código aberto](/pt/power-local-llm/best-local-subtitle-dubbing-apps-open-source), a [lista de transcrição para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows) e a [lista de tradução para Windows](/pt/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -2204,16 +2204,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Captionshaper é um app gratuito de legendas: você adiciona um vídeo, corrige as palavras que ele encontra, escolhe um estilo de legenda e exporta.** [O site do desenvolvedor](https://hollowbit.dev/captionshaper) indica um instalador para Windows 10 ou 11 (64 bits), exportação em SRT, VTT, ASS ou texto simples ou em um MP4 com as legendas embutidas, e diz que o app funciona sem internet depois de um download único do modelo de voz. O site cita a licença GPL-3.0.`,
           `${factsLine('captionshaper', 'pt', LABELS.pt)}`,
-          `Pule se você quer uma faixa de voz dublada, já que as páginas descrevem só legendas, ou se precisa saber como ele usa a placa de vídeo, porque elas não dizem. O [README](https://github.com/hollowbit-dev/captionshaper) diz que, se o Windows SmartScreen aparecer, você escolhe “Mais informações” e depois “Executar assim mesmo”.`,
+          `Pule se você quer uma faixa de voz dublada, já que as páginas descrevem só legendas, ou se quer velocidade de placa de vídeo no Windows, porque o site diz que ele roda ali no processador, a cerca de uma a duas vezes o tempo real em um PC recente. O [README](https://github.com/hollowbit-dev/captionshaper) diz que, se o Windows SmartScreen aparecer, você escolhe “Mais informações” e depois “Executar assim mesmo”.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Editor de legendas para Windows 10 e 11`,
+        title: `${toolOf('subtitle-edit').name}: Editor de legendas para Windows 10 22H2 ou mais recente`,
         content: [
-          `**O Subtitle Edit é um editor de legendas gratuito e de código aberto para corrigir, ajustar o tempo e converter arquivos de legendas.** O [README](https://github.com/SubtitleEdit/subtitleedit) indica Windows 10 versão 22H2 ou mais recente, totalmente atualizado, e mostra uma licença MIT. A [documentação de reconhecimento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lista motores Whisper que rodam no seu computador, entre eles o Whisper CPP e o Faster Whisper XXL do Purfview, com modelos baixados no primeiro uso, ao lado de serviços online.`,
+          `**O Subtitle Edit é um editor de legendas gratuito e de código aberto para corrigir, ajustar o tempo e converter arquivos de legendas.** O [README](https://github.com/SubtitleEdit/subtitleedit) indica Windows 10 versão 22H2 ou mais recente, totalmente atualizado, e o arquivo de licença no repositório é a licença MIT. A [documentação de reconhecimento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lista motores Whisper que rodam no seu computador, entre eles o Whisper CPP e o Faster Whisper XXL do Purfview, com modelos baixados no primeiro uso, ao lado de serviços online.`,
           `${factsLine('subtitle-edit', 'pt', LABELS.pt)}`,
-          `Pule se você quer um vídeo dublado ou um fluxo de um clique: ele é construído em torno de arquivos de legendas, e a documentação lista serviços online ao lado dos motores locais, então confira qual motor você seleciona. O README também diz que versões antigas do Windows 10 podem falhar com um erro de execução do .NET.`,
+          `Pule se você quer um fluxo de dublagem de um clique: ele é construído em torno de arquivos de legendas, e a [documentação de texto para fala](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) descreve a dublagem como uma etapa separada, “Text to speech”, sobre as legendas prontas. A documentação de reconhecimento de voz também lista serviços online ao lado dos motores locais, então confira qual motor você seleciona. O README também diz que versões antigas do Windows 10 podem falhar com um erro de execução do .NET.`,
         ],
       },
       pick_transub: {
@@ -2222,16 +2222,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Transub é uma bancada de legendas para Windows: ele transcreve, traduz, confere e embute legendas.** O [README](https://github.com/dlsandy/Transub), escrito principalmente em chinês, indica Windows 10 e 11 (x64) com instalador ou zip das versões do GitHub, reconhecimento em lote, faixas de tradução bilíngues, verificações de velocidade de leitura, fluência e sobreposições, um editor de SRT, VTT e LRC com forma de onda, e embutimento ou inclusão como legendas suaves. Ele cita um núcleo MIT e diz que o reconhecimento e a tradução podem rodar em uma placa de vídeo local: a NVIDIA CUDA os acelera e uma CPU funciona mais devagar.`,
           `${factsLine('transub', 'pt', LABELS.pt)}`,
-          `Pule se você quer uma voz dublada, porque o README não menciona dublagem, ou todos os recursos de graça: o README descreve um núcleo MIT gratuito ao lado de um nível Pro proprietário cuja ativação exige uma verificação online periódica. O README também diz que alguns pesos de modelos de terceiros podem ter condições não comerciais.`,
+          `Pule se você quer uma voz dublada, porque o README não menciona dublagem, ou todos os recursos de graça: o README descreve um núcleo MIT gratuito ao lado de um nível Pro proprietário cuja ativação exige uma verificação online periódica, e a tabela comparativa dele dá à edição gratuita dois estilos de legenda embutida e reserva para o Pro mais estilos, exportação ASS de documentos e codificação por hardware. Ele também lista tradução externa pelo Transub Station ou por uma chave de API compatível com a OpenAI na edição gratuita, e as [notas da versão 3.3.8](https://github.com/dlsandy/Transub/releases) dizem que a tradução com DeepL envia o texto das legendas para a nuvem da DeepL; confira por isso o método de tradução antes de supor que tudo fica no seu PC. O README também diz que alguns pesos de modelos de terceiros podem ter condições não comerciais.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: App de legendas com estilo e plano gratuito`,
         content: [
-          `**O Sablate é um app de desktop que transcreve um vídeo, traduz e embute legendas com estilo.** [O site do desenvolvedor](https://sablate.com) indica Windows 10 ou mais recente (64 bits), transcrição Whisper no seu computador com aceleração em placas NVIDIA, tradução offline com Argos ao lado de DeepL, OpenAI e Claude se você informar a sua própria chave, exportação em SRT, VTT, ASS e TXT, e um arquivo MKV com uma faixa de legenda por idioma.`,
+          `**O Sablate é um app de desktop que transcreve um vídeo, traduz e embute legendas com estilo.** [O site do desenvolvedor](https://sablate.com) indica Windows 10 ou mais recente (64 bits), transcrição Whisper no seu computador com aceleração em placas NVIDIA e tradução offline com Argos. Ele lista exportação em SRT, VTT e TXT e um MP4 com legendas embutidas no plano gratuito, em que o MP4 traz uma pequena marca no canto, e no plano Pro pago exportação em ASS, um arquivo MKV com uma faixa de legenda por idioma e transcrição e tradução na nuvem com a sua própria chave de API (o site cita DeepL, OpenAI e Claude).`,
           `${factsLine('sablate', 'pt', LABELS.pt)}`,
-          `Pule se você quer uso gratuito ilimitado ou uma voz dublada: o site descreve um plano gratuito com limites de duração de vídeo e de tarefas por mês, e coloca dublagem, síntese de voz e clonagem de voz entre as coisas que o Sablate não faz.`,
+          `Pule se você quer uso gratuito ilimitado ou uma voz dublada: o site descreve um plano gratuito limitado a vídeos de até 10 minutos e 3 tarefas de transcrição por mês, com uma pequena marca no vídeo com legendas embutidas, e coloca dublagem, síntese de voz e clonagem de voz entre as coisas que o Sablate não faz.`,
         ],
       },
       pick_pyvideotrans: {
@@ -2240,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O pyVideoTrans traduz um vídeo para outro idioma em um único fluxo: reconhecimento de voz, tradução de legendas, síntese de voz e síntese de vídeo.** O [README](https://github.com/jianchang512/pyvideotrans) oferece um .exe pré-empacotado para Windows 10 e 11 sem configurar Python: você o extrai em um caminho sem caracteres chineses nem espaços e inicia o sp.exe. Ele descreve rótulos de falante, dublagem com várias vozes, clonagem de voz e uma pausa para revisão manual em cada etapa, lista motores locais como Faster-Whisper, Ollama e GPT-SoVITS, e cita a licença GPL-3.0 para o código do projeto.`,
           `${factsLine('pyvideotrans', 'pt', LABELS.pt)}`,
-          `Pule se você quer que cada etapa fique no seu PC sem conferir configurações, ou se tem uma placa AMD ou Intel e quer aceleração: o README lista motores online ao lado dos locais e descreve CUDA 12.8 e cuDNN 9.11 só para placas NVIDIA. A licença cobre o código do projeto, não os modelos nem os serviços online a que o app se conecta.`,
+          `Pule se você quer que cada etapa fique no seu PC sem conferir configurações, ou se tem uma placa Intel e quer aceleração: o README lista motores online ao lado dos locais, descreve CUDA 12.8 e cuDNN 9.11 para placas NVIDIA e linka um [guia manual do Whisper.NET (Vulkan)](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md) para placas AMD que, segundo o autor, foi testado em uma única configuração do Windows 11; ele não menciona gráficos Intel. A licença cobre o código do projeto, não os modelos nem os serviços online a que o app se conecta.`,
         ],
       },
       pick_smartsub: {
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O SmartSub é um app de desktop de código aberto que gera, traduz, dubla e embute legendas de um vídeo.** O [README](https://github.com/buxuku/SmartSub) lista pacotes de Windows x64 para placas NVIDIA (CUDA) e para gráficos AMD e Intel (Vulkan), que o app baixa, cita uma licença MIT, lista motores locais como whisper.cpp e faster-whisper para a transcrição e vozes locais como Kokoro, e descreve dublagem com síntese de voz e clonagem de voz.`,
           `${factsLine('smartsub', 'pt', LABELS.pt)}`,
-          `Pule se você quer que cada etapa fique no seu PC sem conferir configurações: o README também lista provedores de transcrição na nuvem e serviços pagos de tradução e voz como opções, e diz que o áudio vai para o endpoint que você configurar.`,
+          `Pule se você quer que cada etapa fique no seu PC sem conferir configurações: o README também lista provedores de transcrição na nuvem e serviços pagos de tradução e voz como opções, e diz que o áudio vai para o endpoint que você configurar. O README dele lista as vozes locais (Kokoro, VITS, ZipVoice) só para chinês e inglês, então dublar para outros idiomas exige um serviço de voz online.`,
         ],
       },
       pick_pandrator: {
@@ -2281,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Escolha pela versão do Windows, pela placa de vídeo, pela forma de instalação e pelo resultado que você precisa`,
         items: [
-          `**Confira primeiro a versão do Windows e a placa de vídeo.** Os desenvolvedores indicam os próprios limites: o Subtitle Edit indica Windows 10 versão 22H2 ou mais recente, o pyVideoTrans cita CUDA 12.8 e cuDNN 9.11 para a aceleração NVIDIA, o SmartSub oferece pacotes CUDA e Vulkan, o Transub diz que uma placa NVIDIA o acelera e que uma CPU também funciona, e o Pandrator oferece versões para CPU, Vulkan e CUDA.`,
+          `**Confira primeiro a versão do Windows e a placa de vídeo.** Os desenvolvedores indicam os próprios limites: o Subtitle Edit indica Windows 10 versão 22H2 ou mais recente, o pyVideoTrans cita CUDA 12.8 e cuDNN 9.11 para a aceleração NVIDIA e linka um guia do Whisper.NET para AMD, o SmartSub oferece pacotes CUDA e Vulkan, o Transub diz que uma placa NVIDIA o acelera e que uma CPU também funciona, e o Pandrator oferece versões para CPU, Vulkan e CUDA.`,
           `**Escolha uma forma de instalação com a qual você se sinta à vontade.** As opções usam um instalador, um zip que você extrai, um .exe de gerenciador, a Microsoft Store ou uma aba do navegador, e algumas versões não são assinadas, então o Windows SmartScreen pode pedir que você confirme a primeira execução.`,
           `**Decida primeiro o resultado.** Um arquivo de legendas (SRT, VTT, ASS), legendas embutidas num novo MP4 e uma faixa de áudio dublada são resultados diferentes; confira qual deles o app produz e quais formatos o seu editor de vídeo importa.`,
           `**Confira onde cada etapa roda.** Legendar e dublar encadeiam reconhecimento, tradução e síntese de voz, e cada etapa pode rodar no seu PC ou em um serviço online; a coluna Execução mostra Local ou Híbrido.`,
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Os ${N} apps para Windows de legendas e dublagem no diretório`,
-        content: `Esta tabela lista todo app com resenha da PromptQuorum marcado como legendas e dublagem e cuja ficha traz Windows entre as plataformas, além do Buzz, que está arquivado em transcrição mas exporta arquivos de legendas. Ela deixa de fora apps cuja tarefa principal é outra, como legendas ao vivo, criadores de clipes curtos, editores de vídeo e um baixador de vídeos. As fichas, e não testes da PromptQuorum, dão plataforma e licença, e a tabela se preenche sozinha a partir do diretório, então apps novos aparecem sem edição manual.`,
+        content: `Esta tabela lista todo app com resenha da PromptQuorum marcado como legendas e dublagem e cuja ficha traz Windows entre as plataformas, além do Buzz, que está arquivado em transcrição mas exporta arquivos de legendas. Ela deixa de fora apps cuja tarefa principal é outra, como legendas ao vivo, criadores de clipes curtos, editores de vídeo e um baixador de vídeos. O OpenCreator, uma das linhas, usa nas etapas de tradução e dublagem um serviço de modelos online que você conecta ou os próprios créditos pagos; confira, portanto, o que é enviado a esse serviço. Segundo o README dele, os projetos e os arquivos de saída ficam no seu computador por padrão. As fichas, e não testes da PromptQuorum, dão plataforma e licença, e a tabela se preenche sozinha a partir do diretório, então apps novos aparecem sem edição manual.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `Erros comuns`,
         items: [
-          `**Baixar um pacote CUDA sem placa NVIDIA.** O [README do pyVideoTrans](https://github.com/jianchang512/pyvideotrans) descreve CUDA 12.8 e cuDNN 9.11 só para placas NVIDIA, e o [README do SmartSub](https://github.com/buxuku/SmartSub) lista pacotes Vulkan separados para gráficos AMD e Intel; confira a sua placa na aba Desempenho do Gerenciador de Tarefas antes de baixar.`,
+          `**Baixar um pacote CUDA sem placa NVIDIA.** O [README do pyVideoTrans](https://github.com/jianchang512/pyvideotrans) descreve CUDA 12.8 e cuDNN 9.11 para placas NVIDIA e linka um guia manual do Whisper.NET para placas AMD, e o [README do SmartSub](https://github.com/buxuku/SmartSub) lista pacotes Vulkan separados para gráficos AMD e Intel; confira a sua placa na aba Desempenho do Gerenciador de Tarefas antes de baixar.`,
           `**Confundir legendas embutidas e legendas separadas.** Legendas embutidas na imagem não podem ser desligadas nem corrigidas depois, enquanto um arquivo SRT ou VTT separado pode ser editado no ${reviewLink('subtitle-edit', 'pt')}; ${reviewLink('opensubs', 'pt')} e ${reviewLink('sablate', 'pt')} descrevem as duas opções.`,
           `**Presumir que um app local mantém cada etapa local.** O [README do VideoLingo](https://github.com/Huanshere/VideoLingo) diz que você configura a URL, a chave e o modelo de uma API de LLM, o pyVideoTrans lista motores online ao lado dos locais e o SmartSub lista provedores na nuvem como opções. Confira a coluna Execução e a configuração de motor de cada etapa.`,
           `**Abrir um instalador não assinado sem ler o aviso.** O [README do Captionshaper](https://github.com/hollowbit-dev/captionshaper) menciona o aviso do SmartScreen e o [README do Pandrator](https://github.com/lukaszliniewicz/Pandrator) diz que o inicializador dele para Windows não é assinado; baixe só da página do desenvolvedor e leia o que o Windows diz antes de confirmar.`,
@@ -2321,8 +2321,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor app de legendas para Windows?`, a: `Depende da sua versão do Windows, da sua placa de vídeo e do resultado que você precisa. O Captionshaper é um app gratuito de legendas com instalador para Windows, o Subtitle Edit corrige arquivos de legendas, o Transub acrescenta verificações de qualidade, e o pyVideoTrans, o SmartSub e o Pandrator acrescentam dublagem. As opções acima dão o motivo de cada um.` },
-          { q: `Quais destes apps de legendas usam uma placa de vídeo NVIDIA?`, a: `Segundo os desenvolvedores, o pyVideoTrans cita CUDA 12.8 e cuDNN 9.11 para a aceleração NVIDIA, o Transub diz que a NVIDIA CUDA acelera reconhecimento e tradução, o SmartSub oferece pacotes CUDA para NVIDIA e pacotes Vulkan para AMD e Intel, o Sablate indica aceleração em placas NVIDIA, e o Pandrator oferece versões para CPU, Vulkan e CUDA. As páginas do Captionshaper não dizem como o app usa uma placa de vídeo.` },
-          { q: `Um app para Windows consegue dublar um vídeo para outro idioma?`, a: `Vários descrevem isso. O README do pyVideoTrans lista reconhecimento de voz, tradução de legendas, síntese de voz e síntese de vídeo com dublagem de várias vozes e clonagem de voz, o README do SmartSub lista dublagem com síntese de voz e clonagem de voz, e o README do Pandrator diz que ele exporta um vídeo dublado com faixas de áudio e de legendas à escolha. A PromptQuorum não testou como soa uma voz dublada.` },
+          { q: `Quais destes apps de legendas usam uma placa de vídeo NVIDIA?`, a: `Segundo os desenvolvedores, o pyVideoTrans cita CUDA 12.8 e cuDNN 9.11 para a aceleração NVIDIA e um guia manual do Whisper.NET para AMD, o Transub diz que a NVIDIA CUDA acelera reconhecimento e tradução, o SmartSub oferece pacotes CUDA para NVIDIA e pacotes Vulkan para AMD e Intel, o Sablate indica aceleração em placas NVIDIA, e o Pandrator oferece versões para CPU, Vulkan e CUDA. O site do Captionshaper diz que, no Windows, ele roda no processador, a cerca de uma a duas vezes o tempo real em um PC recente, e que só usa a GPU em Macs com Apple silicon.` },
+          { q: `Um app para Windows consegue dublar um vídeo para outro idioma?`, a: `Vários descrevem isso. O README do pyVideoTrans lista reconhecimento de voz, tradução de legendas, síntese de voz e síntese de vídeo com dublagem de várias vozes e clonagem de voz, o README do SmartSub lista dublagem com síntese de voz e clonagem de voz (vozes locais só para chinês e inglês), e o README do Pandrator diz que ele exporta um vídeo dublado com faixas de áudio e de legendas à escolha. A PromptQuorum não testou como soa uma voz dublada.` },
           { q: `Quais destes apps para Windows são gratuitos?`, a: `Captionshaper, Subtitle Edit, pyVideoTrans, SmartSub, Pandrator e OpenSubs estão listados como gratuitos. Sablate e Transub são freemium: o site do Sablate descreve um plano gratuito com limites e um plano Pro, e o README do Transub descreve um núcleo MIT gratuito ao lado de um nível Pro proprietário. Os motores online que você conecta podem ter preços próprios.` },
           { q: `Por que o Windows me avisa ao abrir alguns destes apps?`, a: `Algumas versões não são assinadas. O [README do Captionshaper](https://github.com/hollowbit-dev/captionshaper) diz que, se o SmartScreen aparecer, você escolhe “Mais informações” e depois “Executar assim mesmo”, o [README do Pandrator](https://github.com/lukaszliniewicz/Pandrator) diz que o inicializador dele para Windows não é assinado, e o [site do MediaChef](https://mediachef.app) diz que as versões dele ainda não são assinadas pela Apple nem pela Microsoft. Baixe só da página do desenvolvedor e leia o aviso antes de confirmar.` },
           { q: `Estes apps de legendas estão na Microsoft Store?`, a: `As páginas de desenvolvedores lidas para esta lista mencionam uma ficha na Microsoft Store só para o OpenSubs. Os outros descrevem um instalador, um zip que se extrai, um .exe de gerenciador ou um arquivo em lote. As fichas das lojas mudam, então abra a página do desenvolvedor vinculada em cada opção para ver a forma de instalação atual.` },
@@ -2414,10 +2414,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `ما أفضل تطبيق للترجمة النصية على Windows؟`,
         answer: `يعتمد ذلك على إصدار Windows والبطاقة الرسومية والنتيجة التي تريدها. Captionshaper تطبيق مجاني للترجمة النصية بمثبّت لنظام Windows، وSubtitle Edit يصحح ملفات الترجمة، وTransub يراجع الترجمة ويدمجها في الصورة، وpyVideoTrans وSmartSub وPandrator تدبلج الفيديو.`,
         bullets: [
-          `ترجمة نصية مجانية بمثبّت جاهز وترجمة مدمجة في الصورة: Captionshaper. ترجمة مدمجة بتنسيق مخصص وخطة مجانية: Sablate.`,
+          `ترجمة نصية مجانية بمثبّت جاهز وترجمة مدمجة في الصورة: Captionshaper. ترجمة مدمجة بتنسيق مخصص وخطة مجانية (علامة صغيرة على التصدير المجاني): Sablate.`,
           `تصحيح ملف ترجمة نصية أو تحويله: Subtitle Edit. مراجعة الجودة والترجمة والدمج في أداة واحدة: Transub.`,
           `ترجمة فيديو واحد ودبلجته: pyVideoTrans (أرشيف جاهز للتشغيل) أو SmartSub (CUDA أو Vulkan) أو Pandrator (أصوات محلية).`,
-          `دون تثبيت: OpenSubs في تبويب المتصفح، أو من متجر Microsoft Store.`,
+          `دون تثبيت: OpenSubs في تبويب المتصفح (نسخة متجر Microsoft Store اختيارية التثبيت).`,
           `انظر إلى البطاقة الرسومية أولًا: بعض التطبيقات تقدّم حزمًا مختلفة لبطاقات NVIDIA وAMD وIntel.`,
         ],
       },
@@ -2426,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `النقاط الرئيسية`, anchor: 'tldr' },
       { label: `اختر أولًا بحسب إصدار Windows والبطاقة الرسومية، ثم بحسب النتيجة التي تريدها`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: تطبيق مجاني للترجمة النصية بمثبّت لنظام Windows`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: محرر ترجمة نصية لنظامي Windows 10 و11`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: محرر ترجمة نصية لنظام Windows 10 الإصدار 22H2 أو أحدث`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: بيئة عمل للترجمة النصية في Windows مع فحص الجودة`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: تطبيق للترجمة النصية بتنسيق مخصص وخطة مجانية`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: حزمة جاهزة للتشغيل في Windows للترجمة والدبلجة`, anchor: 'pick-pyvideotrans' },
@@ -2464,11 +2464,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `اختر أولًا بحسب إصدار Windows والبطاقة الرسومية، ثم بحسب النتيجة التي تريدها`,
         content: `**تحقق أولًا من إصدار Windows والبطاقة الرسومية، ثم اختر بحسب النتيجة: ملف ترجمة نصية أو ترجمة مدمجة في الصورة أو صوت مدبلج.** تخص هذه الصفحة نظام Windows فقط؛ وتعرض [قائمة الترجمة النصية والدبلجة لكل الأجهزة](/ar/power-local-llm/best-local-subtitle-dubbing-apps) الصورة الكاملة، ويذكر كل سطر أدناه التطبيق الذي ننصح بتجربته أولًا.`,
         items: [
-          `**ترجمة نصية مجانية بمثبّت جاهز:** ${reviewLink('captionshaper', 'ar')}. **ترجمة مدمجة بتنسيق مخصص وخطة مجانية:** ${reviewLink('sablate', 'ar')}.`,
+          `**ترجمة نصية مجانية بمثبّت جاهز:** ${reviewLink('captionshaper', 'ar')}. **ترجمة مدمجة بتنسيق مخصص وخطة مجانية (علامة صغيرة على التصدير المجاني):** ${reviewLink('sablate', 'ar')}.`,
           `**المراجعة والترجمة والدمج في أداة واحدة:** ${reviewLink('transub', 'ar')}، ويذكر ملف README الخاص به دعم Windows 10 و11 وهو مكتوب في معظمه بالصينية.`,
           `**ترجمة فيديو وإعطاؤه صوتًا جديدًا:** ${reviewLink('pyvideotrans', 'ar')} أو ${reviewLink('smartsub', 'ar')} أو ${reviewLink('pandrator', 'ar')}. يدبلج ${reviewLink('videolingo', 'ar')} كذلك، لكن ملف README الخاص به يقول إنه يحتاج إلى إعداد واجهة LLM برمجية قبل التشغيل.`,
           `**تصحيح ملف ترجمة نصية أو تحويله، أو العمل داخل DaVinci Resolve أو Premiere Pro:** ${reviewLink('subtitle-edit', 'ar')} أو ${reviewLink('autosubs', 'ar')} (يسرد مثبّتًا لنظام Windows). و${reviewLink('tero-subtitler', 'ar')} محرر ترجمة آخر له مثبّت لنظام Windows وإصدار محمول.`,
-          `**دون تثبيت:** ${reviewLink('opensubs', 'ar')} في تبويب المتصفح أو من Microsoft Store. **نصوص مفرغة وملفات SRT من تطبيق تحويل عام:** ${reviewLink('buzz-captions', 'ar')} أو ${reviewLink('mediachef', 'ar')}، ويذكر README أو الموقع أن إصدارات Windows غير موقَّعة.`,
+          `**دون تثبيت:** ${reviewLink('opensubs', 'ar')} في تبويب المتصفح؛ ونسخته المكتبية من Microsoft Store اختيارية. **نصوص مفرغة وملفات SRT من تطبيق تحويل عام:** ${reviewLink('buzz-captions', 'ar')} أو ${reviewLink('mediachef', 'ar')}، ويذكر README أو الموقع أن إصدارات Windows غير موقَّعة.`,
           `**الدبلجة بصوتك المستنسخ:** ${reviewLink('mimvox', 'ar')}، ويوصي ملف README الخاص به في Windows ببطاقة NVIDIA بذاكرة 8 غيغابايت؛ والاستخدام الشخصي وغير التجاري مجاني ويطلب الأعمال المدفوعة رخصة تجارية.`,
           `**جهاز آخر أو سؤال عن الرخصة أو مهمة مختلفة:** قائمتا [Mac](/ar/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) و[المصدر المفتوح](/ar/power-local-llm/best-local-subtitle-dubbing-apps-open-source)، و[قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows)، و[قائمة الترجمة لنظام Windows](/ar/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -2479,16 +2479,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper تطبيق مجاني للترجمة النصية: تضيف فيديو وتصحح الكلمات التي يكتشفها وتختار نمطًا ثم تصدّر.** يذكر [موقع المطوّر](https://hollowbit.dev/captionshaper) مثبّتًا لنظام Windows 10 أو 11 بإصدار 64 بت، وتصدير SRT أو VTT أو ASS أو نصًا عاديًا أو ملف MP4 بترجمة مدمجة في الصورة، ويقول إن التطبيق يعمل دون إنترنت بعد تنزيل نموذج الكلام مرة واحدة. ويذكر الموقع رخصة GPL-3.0.`,
           `${factsLine('captionshaper', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت مسار صوت مدبلجًا، فالصفحات تصف الترجمة النصية فقط، أو إن احتجت إلى معرفة كيف يستخدم البطاقة الرسومية، فالصفحات لا تذكر ذلك. ويقول [ملف README](https://github.com/hollowbit-dev/captionshaper) إنه إذا ظهر تنبيه Windows SmartScreen فاختر «More info» ثم «Run anyway».`,
+          `تجاوزه إن أردت مسار صوت مدبلجًا، فالصفحات تصف الترجمة النصية فقط، أو إن أردت سرعة البطاقة الرسومية على Windows، لأن الموقع يقول إنه يعمل هناك على المعالج بسرعة تعادل نحو مرة إلى مرتين من زمن الفيديو على حاسوب حديث. ويقول [ملف README](https://github.com/hollowbit-dev/captionshaper) إنه إذا ظهر تنبيه Windows SmartScreen فاختر «More info» ثم «Run anyway».`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: محرر ترجمة نصية لنظامي Windows 10 و11`,
+        title: `${toolOf('subtitle-edit').name}: محرر ترجمة نصية لنظام Windows 10 الإصدار 22H2 أو أحدث`,
         content: [
-          `**Subtitle Edit محرر ترجمة نصية مجاني ومفتوح المصدر لتصحيح ملفات الترجمة وضبط توقيتها وتحويلها.** يسرد [ملف README](https://github.com/SubtitleEdit/subtitleedit) نظام Windows 10 الإصدار 22H2 أو أحدث (مع التحديثات الكاملة) ويعرض رخصة MIT. وتسرد [وثائق التعرف على الكلام](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) محركات Whisper التي تعمل على حاسوبك، منها Whisper CPP وFaster Whisper XXL من Purfview، وتُنزَّل نماذجها عند أول استخدام، إلى جانب خدمات عبر الإنترنت.`,
+          `**Subtitle Edit محرر ترجمة نصية مجاني ومفتوح المصدر لتصحيح ملفات الترجمة وضبط توقيتها وتحويلها.** يسرد [ملف README](https://github.com/SubtitleEdit/subtitleedit) نظام Windows 10 الإصدار 22H2 أو أحدث (مع التحديثات الكاملة)، وملف الرخصة في مستودعه هو رخصة MIT. وتسرد [وثائق التعرف على الكلام](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) محركات Whisper التي تعمل على حاسوبك، منها Whisper CPP وFaster Whisper XXL من Purfview، وتُنزَّل نماذجها عند أول استخدام، إلى جانب خدمات عبر الإنترنت.`,
           `${factsLine('subtitle-edit', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت فيديو مدبلجًا أو مسارًا بنقرة واحدة: فهو مبني حول ملفات الترجمة، وتسرد الوثائق خدمات عبر الإنترنت إلى جانب المحركات المحلية، فتحقق من المحرك الذي تختاره. ويقول README أيضًا إن إصدارات Windows 10 الأقدم قد تُظهر خطأ في بيئة تشغيل .NET.`,
+          `تجاوزه إن أردت فيديو مدبلجًا أو مسارًا بنقرة واحدة: فهو مبني حول ملفات الترجمة، وتصف [وثائق تحويل النص إلى كلام](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) الدبلجة بأنها خطوة «Text to speech» منفصلة تُجرى على الترجمة الجاهزة، وتسرد وثائق التعرف على الكلام خدمات عبر الإنترنت إلى جانب المحركات المحلية، فتحقق من المحرك الذي تختاره. ويقول README أيضًا إن إصدارات Windows 10 الأقدم قد تُظهر خطأ في بيئة تشغيل .NET.`,
         ],
       },
       pick_transub: {
@@ -2497,16 +2497,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub بيئة عمل للترجمة النصية في Windows: يفرّغ الكلام ويترجمه ويراجعه ويدمج الترجمة في الفيديو.** يذكر [ملف README](https://github.com/dlsandy/Transub) المكتوب في معظمه بالصينية نظامي Windows 10 و11 (x64) ومثبّتًا أو أرشيفًا من صفحة الإصدارات في GitHub، وتفريغًا دفعيًا للكلام، ومسار ترجمة ثنائي اللغة، وفحص جودة لسرعة القراءة والسلاسة والتداخل، ومحرر SRT وVTT وLRC مع الموجة الصوتية، ودمجًا في الصورة أو تضمينًا كمسار ترجمة منفصل. ويقول إن النواة برخصة MIT، وإن التعرف والترجمة يعملان على بطاقتك الرسومية المحلية، وإن NVIDIA CUDA تسرّعهما وإن المعالج يعمل لكن أبطأ.`,
           `${factsLine('transub', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت دبلجة، فالـ README لا يذكرها، أو إن أردت كل الميزات مجانًا: فملف README يصف نواة MIT مجانية إلى جانب نسخة Pro مغلقة المصدر يتطلب تفعيلها فحصًا دوريًا عبر الإنترنت. ويقول README أيضًا إن بعض أوزان النماذج من جهات خارجية قد تحمل شروطًا غير تجارية.`,
+          `تجاوزه إن أردت دبلجة، فالـ README لا يذكرها، أو إن أردت كل الميزات مجانًا: فملف README يصف نواة MIT مجانية إلى جانب نسخة Pro مغلقة المصدر يتطلب تفعيلها فحصًا دوريًا عبر الإنترنت. ويعطي جدول المقارنة فيه النسخة المجانية نمطين للترجمة المدمجة ويحتفظ للنسخة Pro بمزيد من الأنماط وتصدير ASS على مستوى المستند والترميز بالعتاد. كما يسرد ترجمة خارجية في النسخة المجانية عبر Transub Station أو مفتاح API متوافق مع OpenAI، وتقول [ملاحظات الإصدار 3.3.8](https://github.com/dlsandy/Transub/releases) إن الترجمة عبر DeepL ترسل نص الترجمة إلى سحابة DeepL، فتحقق من طريقة الترجمة قبل أن تفترض أن كل شيء يبقى على حاسوبك. ويقول README أيضًا إن بعض أوزان النماذج من جهات خارجية قد تحمل شروطًا غير تجارية.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: تطبيق للترجمة النصية بتنسيق مخصص وخطة مجانية`,
         content: [
-          `**Sablate تطبيق مكتبي يفرّغ الفيديو ويترجمه ويدمج في صورته ترجمة نصية بتنسيق مخصص.** يذكر [موقع المطوّر](https://sablate.com) نظام Windows 10 أو أحدث بإصدار 64 بت، وتفريغ Whisper على حاسوبك مع تسريع على بطاقات NVIDIA، وترجمة دون اتصال عبر Argos إلى جانب DeepL وOpenAI وClaude إن أضفت مفتاحك الخاص، وتصدير SRT وVTT وASS وTXT، وملف MKV بمسار ترجمة لكل لغة.`,
+          `**Sablate تطبيق مكتبي يفرّغ الفيديو ويترجمه ويدمج في صورته ترجمة نصية بتنسيق مخصص.** يذكر [موقع المطوّر](https://sablate.com) نظام Windows 10 أو أحدث بإصدار 64 بت، وتفريغ Whisper على حاسوبك مع تسريع على بطاقات NVIDIA، وترجمة دون اتصال عبر Argos. ويسرد في الخطة المجانية تصدير SRT وVTT وTXT وملف MP4 بترجمة مدمجة تحمل علامة صغيرة في الزاوية، وفي خطة Pro المدفوعة تصدير ASS وملف MKV بمسار ترجمة لكل لغة وتفريغًا وترجمة سحابيين بمفتاح API الخاص بك (يذكر الموقع DeepL وOpenAI وClaude).`,
           `${factsLine('sablate', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت استخدامًا مجانيًا غير محدود أو صوتًا مدبلجًا: يصف الموقع خطة مجانية بحدود على مدة الفيديو وعدد المهام شهريًا، ويدرج الدبلجة وتحويل النص إلى كلام واستنساخ الصوت ضمن ما لا يفعله Sablate.`,
+          `تجاوزه إن أردت استخدامًا مجانيًا غير محدود أو صوتًا مدبلجًا: يصف الموقع خطة مجانية محدودة بفيديوهات حتى 10 دقائق و3 مهام تفريغ شهريًا، مع علامة صغيرة على الفيديو ذي الترجمة المدمجة، ويدرج الدبلجة وتحويل النص إلى كلام واستنساخ الصوت ضمن ما لا يفعله Sablate.`,
         ],
       },
       pick_pyvideotrans: {
@@ -2515,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans يترجم الفيديو إلى لغة أخرى في مسار واحد: تعرّف على الكلام وترجمة للنص وتوليف للصوت ودمج في الفيديو.** يوفّر [ملف README](https://github.com/jianchang512/pyvideotrans) ملف .exe مجمّعًا مسبقًا لنظامي Windows 10 و11 دون إعداد Python: فك ضغطه في مسار لا يحتوي أحرفًا صينية ولا مسافات ثم شغّل sp.exe. ويصف وسم المتحدثين والدبلجة بعدة أدوار واستنساخ الصوت وإيقافًا مؤقتًا في كل مرحلة للمراجعة اليدوية، ويسرد محركات محلية مثل Faster-Whisper وOllama وGPT-SoVITS، ويذكر رخصة GPL-3.0 لشيفرة المشروع.`,
           `${factsLine('pyvideotrans', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت أن تبقى كل خطوة على جهازك دون مراجعة الإعدادات، أو إن كانت بطاقتك AMD أو Intel وتريد التسريع: يسرد README محركات عبر الإنترنت إلى جانب المحلية، ويصف CUDA 12.8 وcuDNN 9.11 لبطاقات NVIDIA فقط. والرخصة تخص شيفرة المشروع لا النماذج ولا الخدمات التي يتصل بها.`,
+          `تجاوزه إن أردت أن تبقى كل خطوة على جهازك دون مراجعة الإعدادات، أو إن كانت بطاقتك Intel وتريد التسريع: يسرد README محركات عبر الإنترنت إلى جانب المحلية، ويصف CUDA 12.8 وcuDNN 9.11 لبطاقات NVIDIA ويربط بـ[دليل يدوي لـ Whisper.NET (Vulkan)](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md) لبطاقات AMD يقول مؤلفه إنه جُرّب على إعداد واحد بنظام Windows 11، ولا يذكر رسومات Intel. والرخصة تخص شيفرة المشروع لا النماذج ولا الخدمات التي يتصل بها.`,
         ],
       },
       pick_smartsub: {
@@ -2524,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub تطبيق مكتبي مفتوح المصدر يولّد الترجمة النصية للفيديو ويترجمها ويدبلجها ويدمجها في الصورة.** يسرد [ملف README](https://github.com/buxuku/SmartSub) حزم Windows x64 (ينزّلها التطبيق) لبطاقات NVIDIA عبر CUDA ولبطاقات AMD وIntel عبر Vulkan، ويذكر رخصة MIT، ويسرد محركات محلية مثل whisper.cpp وfaster-whisper للتفريغ وأصواتًا محلية مثل Kokoro، ويصف دبلجة بتحويل النص إلى كلام مع استنساخ الصوت.`,
           `${factsLine('smartsub', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت أن تبقى كل خطوة على جهازك دون مراجعة الإعدادات: يسرد README أيضًا مزوّدي تفريغ سحابيين وخدمات ترجمة وصوت مدفوعة خيارات، ويقول إن الصوت يذهب إلى نقطة الاتصال التي تضبطها.`,
+          `تجاوزه إن أردت أن تبقى كل خطوة على جهازك دون مراجعة الإعدادات: يسرد README أيضًا مزوّدي تفريغ سحابيين وخدمات ترجمة وصوت مدفوعة خيارات، ويقول إن الصوت يذهب إلى نقطة الاتصال التي تضبطها. ويسرد README الأصوات المحلية (Kokoro وVITS وZipVoice) للصينية والإنجليزية فقط، فالدبلجة إلى لغات أخرى تتطلب خدمة صوت عبر الإنترنت.`,
         ],
       },
       pick_pandrator: {
@@ -2556,7 +2556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `اختر بحسب إصدار Windows والبطاقة الرسومية وطريقة التثبيت والنتيجة`,
         items: [
-          `**تحقق أولًا من إصدار Windows والبطاقة الرسومية.** يذكر المطورون حدودهم بأنفسهم: يسرد Subtitle Edit نظام Windows 10 الإصدار 22H2 أو أحدث، ويصف pyVideoTrans الإصدارين CUDA 12.8 وcuDNN 9.11 لتسريع NVIDIA، ويقدّم SmartSub حزم CUDA وVulkan، ويقول Transub إن بطاقات NVIDIA تسرّع العمل وإن المعالج يعمل أيضًا، ويقدّم Pandrator إصدارات للمعالج وVulkan وCUDA.`,
+          `**تحقق أولًا من إصدار Windows والبطاقة الرسومية.** يذكر المطورون حدودهم بأنفسهم: يسرد Subtitle Edit نظام Windows 10 الإصدار 22H2 أو أحدث، ويصف pyVideoTrans الإصدارين CUDA 12.8 وcuDNN 9.11 لتسريع NVIDIA ويربط بدليل Whisper.NET لـ AMD، ويقدّم SmartSub حزم CUDA وVulkan، ويقول Transub إن بطاقات NVIDIA تسرّع العمل وإن المعالج يعمل أيضًا، ويقدّم Pandrator إصدارات للمعالج وVulkan وCUDA.`,
           `**اختر طريقة تثبيت تناسبك.** تستخدم الخيارات مثبّتًا أو أرشيفًا يُفك ضغطه أو ملف .exe لمدير التطبيق أو Microsoft Store أو تبويب متصفح، وبعض النسخ غير موقَّعة، لذلك قد يطلب منك Windows SmartScreen تأكيد أول تشغيل.`,
           `**حدد النتيجة أولًا.** ملف ترجمة نصية (SRT أو VTT أو ASS) وترجمة مدمجة في ملف MP4 جديد ومسار صوتي مدبلج نتائج مختلفة؛ تحقق مما ينتجه التطبيق وما تستورده برامج المونتاج لديك من صيغ.`,
           `**تحقق من مكان تشغيل كل خطوة.** تسلسل الترجمة النصية والدبلجة بين التعرف على الكلام والترجمة وتوليف الصوت، ويمكن أن تعمل كل خطوة على جهازك أو لدى خدمة عبر الإنترنت؛ ويعرض عمود «التشغيل» محلي أو هجين.`,
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `جميع تطبيقات الترجمة النصية والدبلجة لنظام Windows في الدليل (${N})`,
-        content: `يسرد هذا الجدول كل تطبيق له مراجعة من PromptQuorum ومصنَّف ضمن الترجمة النصية والدبلجة ويذكر سجله Windows بين المنصات، إضافة إلى Buzz المصنَّف ضمن تحويل الكلام إلى نص لكنه يصدّر ملفات الترجمة. ويستبعد التطبيقات التي مهمتها الرئيسية مختلفة، مثل الترجمة المباشرة ومولّدات الفيديوهات القصيرة وبرامج مونتاج الفيديو ومنزّلات الفيديو. المنصة والرخصة من السجلات لا من اختبارات PromptQuorum، ويمتلئ الجدول من الدليل تلقائيًا فتظهر التطبيقات الجديدة دون تعديل يدوي.`,
+        content: `يسرد هذا الجدول كل تطبيق له مراجعة من PromptQuorum ومصنَّف ضمن الترجمة النصية والدبلجة ويذكر سجله Windows بين المنصات، إضافة إلى Buzz المصنَّف ضمن تحويل الكلام إلى نص لكنه يصدّر ملفات الترجمة. ويستبعد التطبيقات التي مهمتها الرئيسية مختلفة، مثل الترجمة المباشرة ومولّدات الفيديوهات القصيرة وبرامج مونتاج الفيديو ومنزّلات الفيديو. ويستخدم OpenCreator، وهو أحد صفوف الجدول، خدمة نماذج عبر الإنترنت تربطها أنت أو أرصدته المدفوعة الخاصة في خطوتي الترجمة والدبلجة؛ لذا تحقق مما يُرسل إلى تلك الخدمة. ويقول README الخاص به إن المشاريع ومخرجات الوسائط تبقى محلية افتراضيًا. المنصة والرخصة من السجلات لا من اختبارات PromptQuorum، ويمتلئ الجدول من الدليل تلقائيًا فتظهر التطبيقات الجديدة دون تعديل يدوي.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2583,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `أخطاء شائعة`,
         items: [
-          `**تنزيل حزمة CUDA دون بطاقة NVIDIA.** يصف [ملف README الخاص بـ pyVideoTrans](https://github.com/jianchang512/pyvideotrans) الإصدارين CUDA 12.8 وcuDNN 9.11 لبطاقات NVIDIA فقط، ويسرد [ملف README الخاص بـ SmartSub](https://github.com/buxuku/SmartSub) حزم Vulkan لبطاقات AMD وIntel؛ فتحقق من بطاقتك في تبويب «الأداء» بمدير المهام قبل التنزيل.`,
+          `**تنزيل حزمة CUDA دون بطاقة NVIDIA.** يصف [ملف README الخاص بـ pyVideoTrans](https://github.com/jianchang512/pyvideotrans) الإصدارين CUDA 12.8 وcuDNN 9.11 لبطاقات NVIDIA ويربط بدليل Whisper.NET يدوي لبطاقات AMD، ويسرد [ملف README الخاص بـ SmartSub](https://github.com/buxuku/SmartSub) حزم Vulkan لبطاقات AMD وIntel؛ فتحقق من بطاقتك في تبويب «الأداء» بمدير المهام قبل التنزيل.`,
           `**الخلط بين الترجمة المدمجة والترجمة المنفصلة.** الترجمة المدمجة في الصورة لا يمكن إيقافها ولا تصحيحها لاحقًا، بينما يمكن تحرير ملف SRT أو VTT المنفصل في ${reviewLink('subtitle-edit', 'ar')}؛ ويصف ${reviewLink('opensubs', 'ar')} و${reviewLink('sablate', 'ar')} الطريقتين.`,
           `**افتراض أن التطبيق المحلي يُبقي كل خطوة محلية.** يقول [ملف README الخاص بـ VideoLingo](https://github.com/Huanshere/VideoLingo) إنه يحتاج إلى ضبط عنوان واجهة LLM ومفتاحها ونموذجها، ويسرد pyVideoTrans محركات عبر الإنترنت إلى جانب المحلية، ويعدّ SmartSub المزوّدين السحابيين خيارات. تحقق من عمود «التشغيل» ومن إعداد المحرك في كل خطوة.`,
           `**فتح مثبّت غير موقَّع دون قراءة التنبيه.** يذكر [ملف README الخاص بـ Captionshaper](https://github.com/hollowbit-dev/captionshaper) تنبيه SmartScreen، ويقول [ملف README الخاص بـ Pandrator](https://github.com/lukaszliniewicz/Pandrator) إن مشغّل Windows غير موقَّع؛ لذلك نزّل فقط من صفحة المطوّر نفسه، واقرأ ما يسأل عنه Windows قبل أن تؤكد.`,
@@ -2596,8 +2596,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل تطبيق للترجمة النصية على Windows؟`, a: `يعتمد ذلك على إصدار Windows والبطاقة الرسومية والنتيجة التي تريدها. Captionshaper تطبيق مجاني بمثبّت لنظام Windows، وSubtitle Edit يصحح ملفات الترجمة، وTransub يضيف فحص الجودة، وpyVideoTrans وSmartSub وPandrator تضيف الدبلجة. وتذكر الخيارات أعلاه سبب كل منها.` },
-          { q: `أيّ هذه التطبيقات تستفيد من بطاقة NVIDIA؟`, a: `بحسب المطورين، يصف pyVideoTrans الإصدارين CUDA 12.8 وcuDNN 9.11 لتسريع NVIDIA، ويقول Transub إن NVIDIA CUDA تسرّع التعرف والترجمة، ويقدّم SmartSub حزم CUDA لبطاقات NVIDIA وحزم Vulkan لبطاقات AMD وIntel، ويذكر Sablate تسريعًا على بطاقات NVIDIA، ويقدّم Pandrator إصدارات للمعالج وVulkan وCUDA. أما صفحات Captionshaper فلا تذكر كيف يستخدم البطاقة الرسومية.` },
-          { q: `هل يستطيع تطبيق على Windows دبلجة فيديو إلى لغة أخرى؟`, a: `عدة تطبيقات تصف ذلك. يسرد README الخاص بـ pyVideoTrans التعرف على الكلام وترجمة الترجمة وتوليف الصوت ودمج الفيديو مع دبلجة بعدة أدوار واستنساخ الصوت، ويسرد README الخاص بـ SmartSub دبلجة بتحويل النص إلى كلام مع استنساخ الصوت، ويقول README الخاص بـ Pandrator إنه يصدّر فيديو مدبلجًا بمسارات صوت وترجمة قابلة للاختيار. ولم يختبر PromptQuorum كيف يبدو أي صوت مدبلج.` },
+          { q: `أيّ هذه التطبيقات تستفيد من بطاقة NVIDIA؟`, a: `بحسب المطورين، يصف pyVideoTrans الإصدارين CUDA 12.8 وcuDNN 9.11 لتسريع NVIDIA ودليل Whisper.NET اليدوي لـ AMD، ويقول Transub إن NVIDIA CUDA تسرّع التعرف والترجمة، ويقدّم SmartSub حزم CUDA لبطاقات NVIDIA وحزم Vulkan لبطاقات AMD وIntel، ويذكر Sablate تسريعًا على بطاقات NVIDIA، ويقدّم Pandrator إصدارات للمعالج وVulkan وCUDA. أما موقع Captionshaper فيقول إنه يعمل على Windows على المعالج بسرعة تعادل نحو مرة إلى مرتين من زمن الفيديو على حاسوب حديث، ولا يستخدم وحدة الرسومات إلا على أجهزة Mac بشريحة Apple.` },
+          { q: `هل يستطيع تطبيق على Windows دبلجة فيديو إلى لغة أخرى؟`, a: `عدة تطبيقات تصف ذلك. يسرد README الخاص بـ pyVideoTrans التعرف على الكلام وترجمة الترجمة وتوليف الصوت ودمج الفيديو مع دبلجة بعدة أدوار واستنساخ الصوت، ويسرد README الخاص بـ SmartSub دبلجة بتحويل النص إلى كلام مع استنساخ الصوت (الأصوات المحلية للصينية والإنجليزية فقط)، ويقول README الخاص بـ Pandrator إنه يصدّر فيديو مدبلجًا بمسارات صوت وترجمة قابلة للاختيار. ولم يختبر PromptQuorum كيف يبدو أي صوت مدبلج.` },
           { q: `أيّ تطبيقات Windows هذه مجانية؟`, a: `Captionshaper وSubtitle Edit وpyVideoTrans وSmartSub وPandrator وOpenSubs مسجلة كتطبيقات مجانية. أما Sablate وTransub فمجانيان جزئيًا: يصف موقع Sablate خطة مجانية بحدود وخطة Pro، ويصف README الخاص بـ Transub نواة MIT مجانية ونسخة Pro مغلقة المصدر. وقد يكون للمحركات التي تربطها عبر الإنترنت أسعار خاصة بها.` },
           { q: `لماذا يحذّرني Windows عند فتح بعض هذه التطبيقات؟`, a: `بعض النسخ غير موقَّعة. يقول [ملف README الخاص بـ Captionshaper](https://github.com/hollowbit-dev/captionshaper) إنه إذا ظهر SmartScreen فاختر «More info» ثم «Run anyway»، ويقول [ملف README الخاص بـ Pandrator](https://github.com/lukaszliniewicz/Pandrator) إن مشغّل Windows غير موقَّع، ويقول [موقع MediaChef](https://mediachef.app) إن نسخه لم توقَّع بعد من Apple أو Microsoft. نزّل فقط من صفحة المطوّر نفسه واقرأ التنبيه قبل أن تؤكد.` },
           { q: `هل هذه التطبيقات موجودة في Microsoft Store؟`, a: `تُظهر صفحات المطورين التي قُرئت لهذه القائمة صفحة في Microsoft Store لـ OpenSubs وحده. أما الباقي فيصف مثبّتًا أو أرشيفًا يُفك ضغطه أو ملف .exe لمدير التطبيق أو ملفًا دفعيًا. تتغير صفحات المتاجر، لذلك افتح صفحة المطوّر المرتبطة في كل خيار لمعرفة طريقة التثبيت الحالية.` },
@@ -2689,10 +2689,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Windows에서 가장 좋은 자막 앱은 무엇입니까?`,
         answer: `Windows 버전, 그래픽카드, 원하는 결과물에 따라 다릅니다. Captionshaper는 Windows 설치 파일이 있는 무료 자막 앱이고, Subtitle Edit는 자막 파일을 고치고, Transub는 자막을 검수해 영상에 입히고, pyVideoTrans, SmartSub, Pandrator는 영상을 더빙합니다.`,
         bullets: [
-          `설치 파일로 설치하는 무료 자막을 영상에 입히기: Captionshaper. 스타일이 있는 입힌 자막과 무료 플랜: Sablate.`,
+          `설치 파일로 설치하는 무료 자막을 영상에 입히기: Captionshaper. 스타일이 있는 입힌 자막과 무료 플랜(무료 내보내기에는 작은 표시가 붙습니다): Sablate.`,
           `자막 파일 수정이나 변환: Subtitle Edit. 품질 검수, 번역, 영상에 입히기를 한 도구에서: Transub.`,
           `영상 하나를 번역하고 더빙: pyVideoTrans(바로 실행하는 압축 파일), SmartSub(CUDA 또는 Vulkan), Pandrator(로컬 음성).`,
-          `설치 없이 사용: 브라우저 탭의 OpenSubs 또는 Microsoft Store.`,
+          `설치 없이 사용: 브라우저 탭의 OpenSubs(Microsoft Store 버전은 선택 설치입니다).`,
           `그래픽카드부터 확인하십시오. NVIDIA, AMD, Intel 그래픽카드마다 다른 패키지를 제공하는 앱이 있습니다.`,
         ],
       },
@@ -2701,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `핵심 내용`, anchor: 'tldr' },
       { label: `먼저 Windows 버전과 그래픽카드로 거르고, 그다음 원하는 결과물로 고릅니다`, anchor: 'which-app' },
       { label: `${toolOf('captionshaper').name}: Windows 설치 파일이 있는 무료 자막 앱`, anchor: 'pick-captionshaper' },
-      { label: `${toolOf('subtitle-edit').name}: Windows 10과 11용 자막 편집기`, anchor: 'pick-subtitle-edit' },
+      { label: `${toolOf('subtitle-edit').name}: Windows 10 22H2 이상용 자막 편집기`, anchor: 'pick-subtitle-edit' },
       { label: `${toolOf('transub').name}: 품질 검수가 있는 Windows 자막 작업 도구`, anchor: 'pick-transub' },
       { label: `${toolOf('sablate').name}: 스타일이 있는 자막과 무료 플랜이 있는 자막 앱`, anchor: 'pick-sablate' },
       { label: `${toolOf('pyvideotrans').name}: 번역과 더빙을 위한 바로 실행하는 Windows 패키지`, anchor: 'pick-pyvideotrans' },
@@ -2739,11 +2739,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `먼저 Windows 버전과 그래픽카드로 거르고, 그다음 원하는 결과물로 고릅니다`,
         content: `**먼저 Windows 버전과 그래픽카드를 확인한 뒤, 자막 파일, 영상에 입힌 자막, 더빙 음성 중 무엇이 필요한지에 따라 고르십시오.** 이 페이지는 Windows만 다룹니다. 전체 그림은 [모든 기기용 자막·더빙 목록](/ko/power-local-llm/best-local-subtitle-dubbing-apps)에 있으며, 아래 각 줄에는 가장 먼저 써 볼 앱을 적었습니다.`,
         items: [
-          `**설치 파일로 설치하는 무료 자막:** ${reviewLink('captionshaper', 'ko')}. **스타일이 있는 입힌 자막과 무료 플랜:** ${reviewLink('sablate', 'ko')}.`,
+          `**설치 파일로 설치하는 무료 자막:** ${reviewLink('captionshaper', 'ko')}. **스타일이 있는 입힌 자막과 무료 플랜(무료 내보내기에는 작은 표시):** ${reviewLink('sablate', 'ko')}.`,
           `**검수, 번역, 입히기를 한 도구에서:** ${reviewLink('transub', 'ko')}. README에 Windows 10과 11이 명시되어 있으며 대부분 중국어로 작성되어 있습니다.`,
           `**영상을 번역하고 새 목소리 입히기:** ${reviewLink('pyvideotrans', 'ko')}, ${reviewLink('smartsub', 'ko')}, ${reviewLink('pandrator', 'ko')}. ${reviewLink('videolingo', 'ko')}도 더빙하지만, README에 따르면 실행 전에 LLM API 설정이 필요합니다.`,
           `**자막 파일 수정·변환, 또는 DaVinci Resolve·Premiere Pro에서 작업:** ${reviewLink('subtitle-edit', 'ko')} 또는 ${reviewLink('autosubs', 'ko')}(Windows 설치 파일이 있습니다). ${reviewLink('tero-subtitler', 'ko')}도 Windows 설치 파일과 휴대용 버전이 있는 자막 편집기입니다.`,
-          `**설치 없이:** 브라우저 탭이나 Microsoft Store의 ${reviewLink('opensubs', 'ko')}. **범용 변환 앱으로 글 변환본과 SRT 만들기:** ${reviewLink('buzz-captions', 'ko')} 또는 ${reviewLink('mediachef', 'ko')}. README나 사이트에 Windows 빌드가 서명되지 않았다고 나와 있습니다.`,
+          `**설치 없이:** 브라우저 탭의 ${reviewLink('opensubs', 'ko')}이며, Microsoft Store의 데스크톱 버전은 선택 사항입니다. **범용 변환 앱으로 글 변환본과 SRT 만들기:** ${reviewLink('buzz-captions', 'ko')} 또는 ${reviewLink('mediachef', 'ko')}. README나 사이트에 Windows 빌드가 서명되지 않았다고 나와 있습니다.`,
           `**내 복제 목소리로 더빙:** ${reviewLink('mimvox', 'ko')}. README는 Windows에 VRAM 8 GB의 NVIDIA 그래픽카드를 권하며, 개인 및 기타 비상업적 사용은 무료이고 유료 작업에는 상업용 라이선스가 필요합니다.`,
           `**다른 컴퓨터, 라이선스 확인, 다른 작업:** [Mac](/ko/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)과 [오픈소스](/ko/power-local-llm/best-local-subtitle-dubbing-apps-open-source) 목록, [Windows용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows), [Windows용 번역 목록](/ko/power-local-llm/best-offline-translation-apps-for-windows).`,
         ],
@@ -2754,16 +2754,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Captionshaper는 무료 자막 앱으로, 영상을 추가하고 인식된 단어를 고친 뒤 스타일을 골라 내보냅니다.** [개발사 사이트](https://hollowbit.dev/captionshaper)에는 Windows 10 또는 11(64비트) 설치 파일이 나와 있고, SRT, VTT, ASS, 일반 텍스트 또는 자막을 입힌 MP4로 내보내며, 음성 모델을 한 번 내려받은 뒤에는 인터넷 없이 동작한다고 합니다. 사이트는 GPL-3.0 라이선스를 밝히고 있습니다.`,
           `${factsLine('captionshaper', 'ko', LABELS.ko)}`,
-          `더빙 음성 트랙이 필요하면 제외하십시오. 페이지가 설명하는 것은 자막뿐입니다. 그래픽카드를 어떻게 쓰는지 알아야 하는 경우에도 맞지 않습니다. 페이지에 그 내용이 없습니다. [README](https://github.com/hollowbit-dev/captionshaper)에 따르면 Windows SmartScreen 경고가 나오면 “More info”를 누른 뒤 “Run anyway”를 고르면 됩니다.`,
+          `더빙 음성 트랙이 필요하면 제외하십시오. 페이지가 설명하는 것은 자막뿐입니다. Windows에서 그래픽카드 속도를 원하는 경우에도 맞지 않습니다. 사이트에 따르면 Windows에서는 프로세서로 돌아가며 최근 PC에서 실시간의 약 1~2배 속도입니다. [README](https://github.com/hollowbit-dev/captionshaper)에 따르면 Windows SmartScreen 경고가 나오면 “More info”를 누른 뒤 “Run anyway”를 고르면 됩니다.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
-        title: `${toolOf('subtitle-edit').name}: Windows 10과 11용 자막 편집기`,
+        title: `${toolOf('subtitle-edit').name}: Windows 10 22H2 이상용 자막 편집기`,
         content: [
-          `**Subtitle Edit는 무료 오픈소스 자막 편집기로, 자막 파일을 고치고 타이밍을 맞추고 변환합니다.** [README](https://github.com/SubtitleEdit/subtitleedit)에는 Windows 10 22H2 이상(전체 업데이트 적용)이 나와 있고 MIT 라이선스가 표시됩니다. [음성 인식 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)는 내 컴퓨터에서 돌아가는 Whisper 계열 엔진(Whisper CPP, Purfview의 Faster Whisper XXL 등)과 처음 쓸 때 내려받는 모델을 온라인 서비스와 함께 나열합니다.`,
+          `**Subtitle Edit는 무료 오픈소스 자막 편집기로, 자막 파일을 고치고 타이밍을 맞추고 변환합니다.** [README](https://github.com/SubtitleEdit/subtitleedit)에는 Windows 10 22H2 이상(전체 업데이트 적용)이 나와 있고, 저장소의 라이선스 파일은 MIT 라이선스입니다. [음성 인식 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)는 내 컴퓨터에서 돌아가는 Whisper 계열 엔진(Whisper CPP, Purfview의 Faster Whisper XXL 등)과 처음 쓸 때 내려받는 모델을 온라인 서비스와 함께 나열합니다.`,
           `${factsLine('subtitle-edit', 'ko', LABELS.ko)}`,
-          `더빙된 영상이나 한 번에 끝나는 작업 흐름이 필요하면 제외하십시오. 이 앱은 자막 파일을 중심으로 만들어졌고, 문서에는 로컬 엔진과 함께 온라인 서비스도 나와 있으니 선택하는 엔진을 확인하십시오. README에는 오래된 Windows 10 빌드에서 .NET 런타임 오류가 날 수 있다는 설명도 있습니다.`,
+          `더빙된 영상이나 한 번에 끝나는 작업 흐름이 필요하면 제외하십시오. 이 앱은 자막 파일을 중심으로 만들어졌고, [텍스트 음성 변환 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)는 더빙을 완성된 자막 위에서 하는 별도의 “Text to speech” 단계로 설명하며, 음성 인식 문서에도 로컬 엔진과 함께 온라인 서비스가 나와 있으니 선택하는 엔진을 확인하십시오. README에는 오래된 Windows 10 빌드에서 .NET 런타임 오류가 날 수 있다는 설명도 있습니다.`,
         ],
       },
       pick_transub: {
@@ -2772,16 +2772,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Transub는 받아 적고, 번역하고, 검수하고, 영상에 자막을 입히는 Windows 자막 작업 도구입니다.** 대부분 중국어로 작성된 [README](https://github.com/dlsandy/Transub)에는 Windows 10과 11(x64), GitHub 릴리스의 설치 파일 또는 압축 파일, 일괄 음성 인식, 이중 언어 번역 트랙, 읽기 속도·매끄러움·겹침 품질 검사, 파형이 있는 SRT·VTT·LRC 편집기, 자막 입히기 또는 소프트 자막 결합이 나와 있습니다. 핵심은 MIT 라이선스라고 하며, 인식과 번역은 내 그래픽카드에서 실행되고 NVIDIA CUDA가 속도를 높이며 CPU로도 동작하지만 더 느리다고 설명합니다.`,
           `${factsLine('transub', 'ko', LABELS.ko)}`,
-          `더빙이 필요하면 제외하십시오. README는 더빙을 언급하지 않습니다. 모든 기능을 무료로 쓰고 싶은 경우에도 맞지 않습니다. README는 무료 MIT 핵심과 독점 Pro 버전이 있고 Pro 활성화에는 주기적인 온라인 확인이 필요하다고 설명합니다. README에는 일부 외부 모델 가중치가 비상업적 조건일 수 있다는 점도 적혀 있습니다.`,
+          `더빙이 필요하면 제외하십시오. README는 더빙을 언급하지 않습니다. 모든 기능을 무료로 쓰고 싶은 경우에도 맞지 않습니다. README는 무료 MIT 핵심과 독점 Pro 버전이 있고 Pro 활성화에는 주기적인 온라인 확인이 필요하다고 설명합니다. Transub의 비교표는 무료 버전에 입힌 자막 스타일 2가지를 주고, 더 많은 스타일, 문서 ASS 내보내기, 하드웨어 인코딩은 Pro에 남겨 둡니다. 무료 버전에서 Transub Station이나 OpenAI 호환 API 키로 하는 외부 번역도 나열하며, [3.3.8 릴리스 노트](https://github.com/dlsandy/Transub/releases)는 DeepL 번역이 자막 텍스트를 DeepL 클라우드로 보낸다고 밝히므로, 모든 것이 내 PC 안에 머문다고 생각하기 전에 번역 방식을 확인하십시오. README에는 일부 외부 모델 가중치가 비상업적 조건일 수 있다는 점도 적혀 있습니다.`,
         ],
       },
       pick_sablate: {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: 스타일이 있는 자막과 무료 플랜이 있는 자막 앱`,
         content: [
-          `**Sablate는 영상을 받아 적고 번역해 스타일이 있는 자막을 입히는 데스크톱 앱입니다.** [개발사 사이트](https://sablate.com)에는 Windows 10 이상(64비트), 내 컴퓨터에서 실행되고 NVIDIA 그래픽카드에서 가속되는 Whisper 받아쓰기, Argos를 쓴 오프라인 번역(자신의 키를 넣으면 DeepL, OpenAI, Claude도 가능), SRT·VTT·ASS·TXT 내보내기, 언어마다 자막 트랙이 있는 MKV 파일이 나와 있습니다.`,
+          `**Sablate는 영상을 받아 적고 번역해 스타일이 있는 자막을 입히는 데스크톱 앱입니다.** [개발사 사이트](https://sablate.com)에는 Windows 10 이상(64비트), 내 컴퓨터에서 실행되고 NVIDIA 그래픽카드에서 가속되는 Whisper 받아쓰기, Argos를 쓴 오프라인 번역이 나와 있습니다. 무료 플랜에는 SRT·VTT·TXT 내보내기와 모서리에 작은 표시가 붙는 자막 입힌 MP4가, 유료 Pro 플랜에는 ASS 내보내기, 언어마다 자막 트랙이 있는 MKV 파일, 자신의 API 키로 쓰는 클라우드 받아쓰기와 번역(사이트는 DeepL, OpenAI, Claude를 꼽습니다)이 나와 있습니다.`,
           `${factsLine('sablate', 'ko', LABELS.ko)}`,
-          `무제한 무료 사용이나 더빙 음성이 필요하면 제외하십시오. 사이트는 영상 길이와 월간 작업 횟수에 제한이 있는 무료 플랜을 설명하고, 더빙, 음성 합성, 목소리 복제를 Sablate가 하지 않는 일로 꼽습니다.`,
+          `무제한 무료 사용이나 더빙 음성이 필요하면 제외하십시오. 사이트는 영상이 10분까지, 받아쓰기 작업이 월 3회까지로 제한되고 자막을 입힌 영상에 작은 표시가 붙는 무료 플랜을 설명하고, 더빙, 음성 합성, 목소리 복제를 Sablate가 하지 않는 일로 꼽습니다.`,
         ],
       },
       pick_pyvideotrans: {
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**pyVideoTrans는 한 흐름으로 영상을 다른 언어로 옮깁니다. 음성 인식, 자막 번역, 음성 합성, 영상 합성을 이어서 처리합니다.** [README](https://github.com/jianchang512/pyvideotrans)에는 Python 설정이 필요 없는 Windows 10과 11용 사전 패키징된 .exe가 나와 있습니다. 중국어 문자와 공백이 없는 경로에 압축을 풀고 sp.exe를 실행하면 됩니다. 화자 구분, 여러 역할 더빙, 목소리 복제, 단계마다 멈춰 직접 검수하는 기능을 설명하고, Faster-Whisper, Ollama, GPT-SoVITS 같은 로컬 엔진을 나열하며, 프로젝트 코드에 GPL-3.0 라이선스를 밝힙니다.`,
           `${factsLine('pyvideotrans', 'ko', LABELS.ko)}`,
-          `설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원하거나, AMD나 Intel 그래픽카드로 가속하려 한다면 제외하십시오. README는 로컬 엔진과 함께 온라인 엔진도 나열하고, CUDA 12.8과 cuDNN 9.11은 NVIDIA 그래픽카드용으로만 설명합니다. 라이선스는 프로젝트 코드에만 해당하며, 연결되는 모델이나 온라인 서비스에는 해당하지 않습니다.`,
+          `설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원하거나, Intel 그래픽카드로 가속하려 한다면 제외하십시오. README는 로컬 엔진과 함께 온라인 엔진도 나열하고, NVIDIA 그래픽카드용으로 CUDA 12.8과 cuDNN 9.11을 설명하며, AMD 그래픽카드용으로는 [Whisper.NET(Vulkan) 수동 가이드](https://github.com/jianchang512/pyvideotrans/blob/main/docs/whisper_net_setup.md)를 링크합니다. 이 가이드는 제작자에 따르면 Windows 11 한 환경에서만 시험되었고 Intel 그래픽은 언급하지 않습니다. 라이선스는 프로젝트 코드에만 해당하며, 연결되는 모델이나 온라인 서비스에는 해당하지 않습니다.`,
         ],
       },
       pick_smartsub: {
@@ -2799,7 +2799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub는 영상의 자막을 만들고 번역하고 더빙하고 입히는 오픈소스 데스크톱 앱입니다.** [README](https://github.com/buxuku/SmartSub)는 NVIDIA 그래픽카드용 CUDA 패키지와 AMD·Intel 그래픽카드용 Vulkan 패키지(Windows x64, 앱이 내려받음)를 나열하고, MIT 라이선스를 밝히며, 받아쓰기용 로컬 엔진으로 whisper.cpp와 faster-whisper를, 로컬 음성으로 Kokoro 등을 나열하고, 목소리 복제를 쓰는 음성 합성 더빙을 설명합니다.`,
           `${factsLine('smartsub', 'ko', LABELS.ko)}`,
-          `설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원한다면 제외하십시오. README는 클라우드 받아쓰기 서비스와 유료 번역·음성 서비스도 옵션으로 나열하며, 오디오는 사용자가 설정한 엔드포인트로 전송된다고 설명합니다.`,
+          `설정을 확인하지 않고도 모든 단계가 내 컴퓨터 안에 머물기를 원한다면 제외하십시오. README는 클라우드 받아쓰기 서비스와 유료 번역·음성 서비스도 옵션으로 나열하며, 오디오는 사용자가 설정한 엔드포인트로 전송된다고 설명합니다. README는 로컬 음성(Kokoro, VITS, ZipVoice)을 중국어와 영어에 대해서만 나열하므로, 다른 언어로 더빙하려면 온라인 음성 서비스가 필요합니다.`,
         ],
       },
       pick_pandrator: {
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Windows 버전, 그래픽카드, 설치 방법, 결과물로 고르는 방법`,
         items: [
-          `**먼저 Windows 버전과 그래픽카드를 확인하십시오.** 개발사가 직접 제한을 밝히고 있습니다. Subtitle Edit는 Windows 10 22H2 이상을, pyVideoTrans는 NVIDIA 가속용 CUDA 12.8과 cuDNN 9.11을 제시하고, SmartSub는 CUDA와 Vulkan 패키지를 제공하며, Transub는 NVIDIA 그래픽카드가 속도를 높이고 CPU로도 동작한다고 하고, Pandrator는 CPU·Vulkan·CUDA 빌드를 제공합니다.`,
+          `**먼저 Windows 버전과 그래픽카드를 확인하십시오.** 개발사가 직접 제한을 밝히고 있습니다. Subtitle Edit는 Windows 10 22H2 이상을, pyVideoTrans는 NVIDIA 가속용 CUDA 12.8과 cuDNN 9.11을 제시하고 AMD용 Whisper.NET 가이드를 링크하며, SmartSub는 CUDA와 Vulkan 패키지를 제공하며, Transub는 NVIDIA 그래픽카드가 속도를 높이고 CPU로도 동작한다고 하고, Pandrator는 CPU·Vulkan·CUDA 빌드를 제공합니다.`,
           `**편하게 쓸 수 있는 설치 방법을 고르십시오.** 추천 앱은 설치 파일, 압축을 풀어야 하는 압축 파일, 관리자 .exe, Microsoft Store, 브라우저 탭을 사용하며, 서명되지 않은 빌드도 있어 처음 실행할 때 Windows SmartScreen이 확인을 요구할 수 있습니다.`,
           `**결과물을 먼저 정하십시오.** 자막 파일(SRT, VTT, ASS), 새 MP4에 입힌 자막, 더빙된 오디오 트랙은 서로 다른 결과물입니다. 앱이 무엇을 만드는지, 쓰는 영상 편집 프로그램이 어떤 형식을 불러오는지 확인하십시오.`,
           `**각 단계가 어디서 실행되는지 확인하십시오.** 자막과 더빙은 음성 인식, 번역, 음성 합성을 차례로 잇는 작업이고, 각 단계는 내 컴퓨터나 온라인 서비스에서 실행될 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시됩니다.`,
@@ -2842,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `디렉터리의 Windows 자막·더빙 앱 전체 ${N}개`,
-        content: `이 표에는 PromptQuorum 리뷰가 있고 자막·더빙으로 분류되며 기록의 플랫폼에 Windows가 포함된 앱을 모두 담았고, 음성 텍스트 변환으로 분류되어 있지만 자막 파일을 내보내는 Buzz를 더했습니다. 실시간 자막, 숏폼 영상 생성기, 영상 편집 프로그램, 영상 다운로더처럼 주된 용도가 다른 앱은 뺐습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워져 새 앱이 수동 편집 없이 나타납니다.`,
+        content: `이 표에는 PromptQuorum 리뷰가 있고 자막·더빙으로 분류되며 기록의 플랫폼에 Windows가 포함된 앱을 모두 담았고, 음성 텍스트 변환으로 분류되어 있지만 자막 파일을 내보내는 Buzz를 더했습니다. 실시간 자막, 숏폼 영상 생성기, 영상 편집 프로그램, 영상 다운로더처럼 주된 용도가 다른 앱은 뺐습니다. 표의 한 줄인 OpenCreator는 번역과 더빙 단계에 내가 연결하는 온라인 모델 서비스나 자체 유료 크레딧을 쓰므로 그 서비스로 무엇이 전송되는지 확인하십시오. README에 따르면 프로젝트와 미디어 출력물은 기본적으로 로컬에 남습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워져 새 앱이 수동 편집 없이 나타납니다.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2858,7 +2858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'common-mistakes',
         title: `흔한 실수`,
         items: [
-          `**NVIDIA 그래픽카드가 없는데 CUDA 패키지를 내려받기.** [pyVideoTrans README](https://github.com/jianchang512/pyvideotrans)는 CUDA 12.8과 cuDNN 9.11을 NVIDIA 그래픽카드용으로만 설명하고, [SmartSub README](https://github.com/buxuku/SmartSub)는 AMD와 Intel 그래픽카드용 Vulkan 패키지를 따로 나열합니다. 내려받기 전에 작업 관리자의 “성능” 탭에서 그래픽카드를 확인하십시오.`,
+          `**NVIDIA 그래픽카드가 없는데 CUDA 패키지를 내려받기.** [pyVideoTrans README](https://github.com/jianchang512/pyvideotrans)는 CUDA 12.8과 cuDNN 9.11을 NVIDIA 그래픽카드용으로 설명하고 AMD 그래픽카드용으로는 수동 Whisper.NET 가이드를 링크하며, [SmartSub README](https://github.com/buxuku/SmartSub)는 AMD와 Intel 그래픽카드용 Vulkan 패키지를 따로 나열합니다. 내려받기 전에 작업 관리자의 “성능” 탭에서 그래픽카드를 확인하십시오.`,
           `**영상에 입힌 자막과 별도 자막 파일을 혼동하기.** 화면에 입힌 자막은 끌 수도 나중에 고칠 수도 없지만, 별도의 SRT나 VTT 파일은 ${reviewLink('subtitle-edit', 'ko')}에서 편집할 수 있습니다. ${reviewLink('opensubs', 'ko')}와 ${reviewLink('sablate', 'ko')}는 두 방식을 모두 설명합니다.`,
           `**로컬 앱이 모든 단계를 로컬에서 처리한다고 가정하기.** [VideoLingo README](https://github.com/Huanshere/VideoLingo)는 LLM의 API 주소, 키, 모델을 설정해야 한다고 밝히고, pyVideoTrans는 로컬 엔진과 함께 온라인 엔진도 나열하며, SmartSub는 클라우드 서비스를 옵션으로 나열합니다. “실행 방식” 열과 각 단계의 엔진 설정을 확인하십시오.`,
           `**서명되지 않은 설치 파일을 안내를 읽지 않고 열기.** [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 SmartScreen 안내를 언급하고, [Pandrator README](https://github.com/lukaszliniewicz/Pandrator)는 Windows 실행 파일이 서명되지 않았다고 밝힙니다. 개발사 페이지에서만 내려받고, Windows가 묻는 내용을 읽은 뒤 확인하십시오.`,
@@ -2871,8 +2871,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `Windows에서 가장 좋은 자막 앱은 무엇입니까?`, a: `사용하는 Windows 버전, 그래픽카드, 원하는 결과물에 따라 다릅니다. Captionshaper는 Windows 설치 파일이 있는 무료 앱이고, Subtitle Edit는 자막 파일을 고치고, Transub는 품질 검수를 더하고, pyVideoTrans, SmartSub, Pandrator는 더빙까지 합니다. 각 앱을 고른 이유는 위 추천에 적었습니다.` },
-          { q: `이 앱들 중 NVIDIA 그래픽카드를 활용하는 것은 무엇입니까?`, a: `개발사에 따르면 pyVideoTrans는 NVIDIA 가속용 CUDA 12.8과 cuDNN 9.11을 제시하고, Transub는 NVIDIA CUDA가 인식과 번역의 속도를 높인다고 하며, SmartSub는 NVIDIA용 CUDA 패키지와 AMD·Intel용 Vulkan 패키지를 제공하고, Sablate는 NVIDIA 그래픽카드 가속을 나열하며, Pandrator는 CPU·Vulkan·CUDA 빌드를 제공합니다. Captionshaper 페이지에는 그래픽카드를 어떻게 쓰는지 나와 있지 않습니다.` },
-          { q: `Windows 앱으로 영상을 다른 언어로 더빙할 수 있습니까?`, a: `여러 앱이 이를 설명합니다. pyVideoTrans README는 음성 인식, 자막 번역, 음성 합성, 영상 합성과 함께 여러 역할 더빙과 목소리 복제를 나열하고, SmartSub README는 목소리 복제를 쓰는 음성 합성 더빙을 나열하며, Pandrator README는 선택 가능한 오디오·자막 트랙이 있는 더빙 영상을 내보낸다고 합니다. 더빙 목소리가 어떻게 들리는지는 PromptQuorum이 시험하지 않았습니다.` },
+          { q: `이 앱들 중 NVIDIA 그래픽카드를 활용하는 것은 무엇입니까?`, a: `개발사에 따르면 pyVideoTrans는 NVIDIA 가속용 CUDA 12.8과 cuDNN 9.11을 제시하고 AMD용 수동 Whisper.NET 가이드를 링크하며, Transub는 NVIDIA CUDA가 인식과 번역의 속도를 높인다고 하며, SmartSub는 NVIDIA용 CUDA 패키지와 AMD·Intel용 Vulkan 패키지를 제공하고, Sablate는 NVIDIA 그래픽카드 가속을 나열하며, Pandrator는 CPU·Vulkan·CUDA 빌드를 제공합니다. Captionshaper 사이트는 Windows에서는 프로세서로 돌아가며 최근 PC에서 실시간의 약 1~2배 속도이고 GPU는 Apple 실리콘 Mac에서만 쓴다고 밝힙니다.` },
+          { q: `Windows 앱으로 영상을 다른 언어로 더빙할 수 있습니까?`, a: `여러 앱이 이를 설명합니다. pyVideoTrans README는 음성 인식, 자막 번역, 음성 합성, 영상 합성과 함께 여러 역할 더빙과 목소리 복제를 나열하고, SmartSub README는 목소리 복제를 쓰는 음성 합성 더빙(로컬 음성은 중국어와 영어만)을 나열하며, Pandrator README는 선택 가능한 오디오·자막 트랙이 있는 더빙 영상을 내보낸다고 합니다. 더빙 목소리가 어떻게 들리는지는 PromptQuorum이 시험하지 않았습니다.` },
           { q: `이 Windows 앱들 중 무료인 것은 무엇입니까?`, a: `Captionshaper, Subtitle Edit, pyVideoTrans, SmartSub, Pandrator, OpenSubs는 무료로 기록되어 있습니다. Sablate와 Transub는 프리미엄으로, Sablate 사이트는 제한이 있는 무료 플랜과 Pro 플랜을 설명하고 Transub README는 무료 MIT 핵심과 독점 Pro 버전을 설명합니다. 연결하는 온라인 엔진은 별도 요금이 있을 수 있습니다.` },
           { q: `일부 앱을 열 때 Windows가 경고하는 이유는 무엇입니까?`, a: `서명되지 않은 빌드가 있기 때문입니다. [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 SmartScreen이 나오면 “More info”를 누른 뒤 “Run anyway”를 고르라고 하고, [Pandrator README](https://github.com/lukaszliniewicz/Pandrator)는 Windows 실행 파일이 서명되지 않았다고 밝히며, [MediaChef 사이트](https://mediachef.app)도 빌드가 아직 Apple이나 Microsoft의 서명을 받지 않았다고 밝힙니다. 개발사 페이지에서만 내려받고 안내를 읽은 뒤 확인하십시오.` },
           { q: `이 자막 앱들은 Microsoft Store에 있습니까?`, a: `이 목록을 위해 읽은 개발사 페이지에서 Microsoft Store 등록이 확인된 것은 OpenSubs뿐입니다. 나머지는 설치 파일, 압축을 풀어야 하는 압축 파일, 관리자 .exe, 배치 파일을 설명합니다. 스토어 페이지는 바뀌므로 각 추천에 링크된 개발사 페이지에서 현재 설치 방법을 확인하십시오.` },
