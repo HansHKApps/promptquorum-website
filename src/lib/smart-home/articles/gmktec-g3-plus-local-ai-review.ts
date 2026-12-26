@@ -21,9 +21,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'The GMKtec NucBox G3 Plus (Intel N150, single-channel DDR4 upgradeable to 32 GB) is an entry-level mini PC built for a local-first smart home. On December 13, 2026, the official GMKtec US store listed the 16 GB / 512 GB configuration at $329.99 (regular price $439.99); the product page marked that option as sold out or unavailable while the store\'s collection page listed the product as in stock. It runs Home Assistant and a small local model, with a genuine advantage over some rivals: its RAM is a replaceable SO-DIMM, not soldered. This review verifies its specs against the manufacturer and independent sources, sets honest expectations for local-LLM speed, and scores it directly against the Beelink EQ14 and the Ryzen-class step-up boxes.',
     metaDescription:
-      'GMKtec NucBox G3 Plus N150 review 2026: official list prices, scorecard, and a direct EQ14 comparison. Home Assistant box with upgradeable RAM.',
+      'GMKtec NucBox G3 Plus N150 review 2026: official store prices, scorecard, and a direct EQ14 comparison. Home Assistant box with upgradeable RAM.',
     twitterDescription:
-      'GMKtec G3 Plus (2026): Intel N150, DDR4 upgradeable to 32 GB (not soldered), official list $329.99 for 16 GB / 512 GB. Scorecard, configuration picks, and where it beats — and loses to — the Beelink EQ14.',
+      'GMKtec G3 Plus (2026): Intel N150, DDR4 upgradeable to 32 GB (not soldered), official store sale price $329.99 for 16 GB / 512 GB. Scorecard, configuration picks, and where it beats — and loses to — the Beelink EQ14.',
     readTime: '9 min read',
     educationalLevel: 'Beginner',
     audience: 'Buyers running Home Assistant and a small local model',
@@ -43,13 +43,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Is the GMKtec G3 Plus good for Home Assistant and local AI?',
         answer:
-          'Yes for Home Assistant, with real limits for AI. The Intel N150 (4 cores), Intel UHD graphics, and DDR4 memory run Home Assistant and a small local model well. Because its single SO-DIMM slot reaches 32 GB, it has more headroom than 16 GB-capped rivals like the EQ14 — but single-channel DDR4 and no NPU still make anything beyond a small model slow, and DDR4 memory prices have risen in 2026, so check the current price of a 32 GB SO-DIMM before counting on that upgrade. With an official US list price of $329.99 for 16 GB / 512 GB (regular $439.99, stock status unclear at the store), it is a Home Assistant hub, not a local-LLM machine.',
+          'Yes for Home Assistant, with real limits for AI. The Intel N150 (4 cores), Intel UHD graphics, and DDR4 memory run Home Assistant and a small local model well. Because its single SO-DIMM slot reaches 32 GB, it has more headroom than 16 GB-capped rivals like the EQ14 — but single-channel DDR4 and no NPU still make anything beyond a small model slow, and DDR4 memory prices have risen in 2026, so check the current price of a 32 GB SO-DIMM before counting on that upgrade. With an official US store price of $329.99 for 16 GB / 512 GB (regular $439.99, stock status unclear at the store), it is a Home Assistant hub, not a local-LLM machine.',
         bullets: [
           'CPU: Intel N150 — 4 cores / 4 threads, Intel UHD graphics (24 EU), no NPU',
           'RAM: DDR4-3200, single SO-DIMM slot, upgradeable to 32 GB (replaceable, not soldered — but no factory 32 GB SKU exists)',
           'Local LLM (estimated from specs): 1B–4B fast; 7–8B usable but slow; nothing above that on this box',
           'Ports: dual HDMI (dual 4K/60), single 2.5GbE, Wi-Fi 6 — no USB-C',
-          'Official US store list price: $329.99 (16 GB / 512 GB, regular $439.99), stock status unclear',
+          'Official US store sale price: $329.99 (16 GB / 512 GB, regular $439.99), stock status unclear',
         ],
         updatedDate: '2026-12',
       },
@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'You want gaming performance',
         ],
         affiliateLinks: [
-          { label: 'Check GMKtec price →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (official US list, 16 GB / 512 GB)' },
+          { label: 'Check GMKtec price →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (official US store sale price, 16 GB / 512 GB)' },
           { label: 'Compare G3 Plus vs EQ14 →', url: '#vs-eq14', productName: 'Beelink EQ14 comparison', productCategory: 'Mini PC' },
         ],
       },
@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Category: 'Storage expansion', Score: '9/10', Why: 'NVMe (up to 4 TB) plus a separate SATA M.2 (up to 2 TB)' },
           { Category: 'Networking', Score: '5/10', Why: 'Single 2.5GbE port and no USB-C — the EQ14 beats it here' },
           { Category: 'Noise', Score: '9/10', Why: 'Small fan, low thermal load at idle-heavy hub workloads' },
-          { Category: 'Value', Score: '7/10', Why: '$329.99 list is below the EQ14\'s $389; store stock status was unclear' },
+          { Category: 'Value', Score: '7/10', Why: '$329.99 sale price is below the EQ14\'s $389 (regular $439.99 is above it); store stock status was unclear' },
           { Category: '24/7 server use', Score: '9/10', Why: 'Low power draw and passable thermals make always-on use cheap' },
           { Category: 'Overall', Score: '7.6/10', Why: 'A solid Home Assistant hub that can dabble in small local AI — not an AI box' },
         ],
@@ -141,9 +141,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict — Who Should Buy It',
         content:
-          '**Buy the GMKtec G3 Plus if you want a low-power Home Assistant box and you value a replaceable RAM slot that reaches 32 GB.** At the official list price of $329.99 for 16 GB / 512 GB it costs less than the Beelink EQ14\'s $389 list price and has the higher RAM ceiling. Do not expect a fast local assistant — the Intel N150 with single-channel DDR4 handles small models only.\n\n**Why the G3 Plus is different: upgradeable RAM.** The G3 Plus uses a replaceable DDR4 SO-DIMM, supporting up to 32 GB. That matters for a Home Assistant server because the same machine can later host more add-ons, a database, and a bit more local-AI context as your setup grows — without buying a new machine.\n\n**The GMKtec G3 Plus isn\'t the best local-AI computer. It\'s one of the better low-power Home Assistant computers that can also run local AI.** If you want two network ports, the Beelink EQ14 is the better hub for that. If you want real local-AI speed, move up to a Ryzen box like the SER8.',
+          '**Buy the GMKtec G3 Plus if you want a low-power Home Assistant box and you value a replaceable RAM slot that reaches 32 GB.** At the official store price of $329.99 for 16 GB / 512 GB it costs less than the Beelink EQ14\'s $389 price and has the higher RAM ceiling. That is a sale price: the regular $439.99 is higher than the EQ14\'s $389. Do not expect a fast local assistant — the Intel N150 with single-channel DDR4 handles small models only.\n\n**Why the G3 Plus is different: upgradeable RAM.** The G3 Plus uses a replaceable DDR4 SO-DIMM, supporting up to 32 GB. That matters for a Home Assistant server because the same machine can later host more add-ons, a database, and a bit more local-AI context as your setup grows — without buying a new machine.\n\n**The GMKtec G3 Plus isn\'t the best local-AI computer. It\'s one of the better low-power Home Assistant computers that can also run local AI.** If you want two network ports, the Beelink EQ14 is the better hub for that. If you want real local-AI speed, move up to a Ryzen box like the SER8.',
         affiliateLinks: [
-          { label: 'Check current price — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (official US list, 16 GB / 512 GB)' },
+          { label: 'Check current price — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (official US store sale price, 16 GB / 512 GB)' },
         ],
       },
       whichConfig: {
@@ -151,13 +151,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Which Configuration Should You Buy?',
         content:
           '**On December 13, 2026, the official GMKtec US store offered one G3 Plus configuration: 16 GB / 512 GB at $329.99 (regular price $439.99). There is no factory 32 GB SKU; that is a self-install upgrade.** The product page marked the option as sold out or unavailable while the collection page listed the product as in stock. Third-party retailer prices were not verified and can differ — always confirm the live price before buying.',
-        columns: ['Configuration', 'Official list price', 'Best For'],
+        columns: ['Configuration', 'Official store price', 'Best For'],
         rows: [
-          { Configuration: 'Barebone (no RAM/SSD/OS)', 'Official list price': 'Not listed — check current listing', 'Best For': 'Only if you already own a DDR4 SO-DIMM and NVMe SSD — otherwise the pre-built SKUs are better value' },
-          { Configuration: '8 GB / 256 GB', 'Official list price': 'Not listed at the official store', 'Best For': 'Home Assistant only, very light add-on load; skip if you plan to try local AI at all' },
-          { Configuration: '16 GB / 512 GB', 'Official list price': '$329.99 (regular $439.99)', 'Best For': '**Recommended for most buyers** — Home Assistant, Docker, AdGuard, MQTT, Node-RED, and a small 1B–4B local model' },
-          { Configuration: '16 GB / 1 TB', 'Official list price': 'Not verified — check current listing', 'Best For': 'Same as above with more storage headroom — worth it if you plan to add Frigate camera recordings' },
-          { Configuration: '32 GB (self-install DDR4 SO-DIMM)', 'Official list price': 'Module price not verified — check current listing', 'Best For': 'Only if local AI experimentation matters to you — check the RAM price before committing, it moves quickly' },
+          { Configuration: 'Barebone (no RAM/SSD/OS)', 'Official store price': 'Not listed — check current listing', 'Best For': 'Only if you already own a DDR4 SO-DIMM and NVMe SSD — otherwise the pre-built SKUs are better value' },
+          { Configuration: '8 GB / 256 GB', 'Official store price': 'Not listed at the official store', 'Best For': 'Home Assistant only, very light add-on load; skip if you plan to try local AI at all' },
+          { Configuration: '16 GB / 512 GB', 'Official store price': '$329.99 (regular $439.99)', 'Best For': '**Recommended for most buyers** — Home Assistant, Docker, AdGuard, MQTT, Node-RED, and a small 1B–4B local model' },
+          { Configuration: '16 GB / 1 TB', 'Official store price': 'Not verified — check current listing', 'Best For': 'Same as above with more storage headroom — worth it if you plan to add Frigate camera recordings' },
+          { Configuration: '32 GB (self-install DDR4 SO-DIMM)', 'Official store price': 'Module price not verified — check current listing', 'Best For': 'Only if local AI experimentation matters to you — check the RAM price before committing, it moves quickly' },
         ],
         items: [
           '**This is the configuration PromptQuorum would buy:** the 16 GB / 512 GB pre-built SKU — it\'s the best balance of headroom for Home Assistant plus a small local model, without needing to source or install RAM yourself.',
@@ -165,13 +165,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The official store\'s stock status was unclear. Third-party retailer listings (for example on Amazon) were not checked and can differ from the official store — confirm the seller, the exact RAM/SSD configuration, and return terms before buying.',
         ],
         affiliateLinks: [
-          { label: 'See 16GB/512GB price →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99 (official US list, 16 GB / 512 GB)' },
+          { label: 'See 16GB/512GB price →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99 (official US store sale price, 16 GB / 512 GB)' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus vs Beelink EQ14 — Which Should You Buy?',
-        content: '**Both use the same Intel N150; on official list prices the G3 Plus ($329.99 for 16 GB / 512 GB) costs less than the EQ14 ($389 for 16 GB / 500 GB) — the decision comes down to RAM ceiling and price versus networking.**',
+        content: '**Both use the same Intel N150; on official store prices the G3 Plus ($329.99 for 16 GB / 512 GB) costs less on sale than the EQ14 ($389 for 16 GB / 500 GB); its regular $439.99 is higher — the decision comes down to RAM ceiling and price versus networking.**',
         columns: ['Feature', 'G3 Plus', 'Beelink EQ14', 'Winner'],
         rows: [
           { Feature: 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', Winner: 'Tie' },
@@ -179,12 +179,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Feature: 'Ethernet', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', Winner: 'EQ14' },
           { Feature: 'USB-C', 'G3 Plus': 'None', 'Beelink EQ14': 'Yes (10 Gbps, data-only)', Winner: 'EQ14' },
           { Feature: 'Storage', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe (PCIe 3.0)', Winner: 'Depends on use' },
-          { Feature: 'Idle power', 'G3 Plus': '6 W TDP (same chip)', 'Beelink EQ14': '6 W TDP (same chip)', Winner: 'Tie' },
-          { Feature: 'Official list price', 'G3 Plus': '$329.99 (16 GB / 512 GB)', 'Beelink EQ14': '$389 (16 GB / 500 GB, pre-order)', Winner: 'G3 Plus (lower list price)' },
+          { Feature: 'CPU TDP', 'G3 Plus': '6 W TDP (same chip)', 'Beelink EQ14': '6 W TDP (same chip)', Winner: 'Tie' },
+          { Feature: 'Official store price', 'G3 Plus': '$329.99 (16 GB / 512 GB)', 'Beelink EQ14': '$389 (16 GB / 500 GB, pre-order)', Winner: 'G3 Plus on sale only' },
           { Feature: 'Best for', 'G3 Plus': 'Upgradeable RAM, single-LAN setups', 'Beelink EQ14': 'Network-heavy Home Assistant, e.g. as a secondary router-adjacent box', Winner: 'Depends on your priority' },
         ],
         items: [
-          '**Our pick:** choose the G3 Plus if you value RAM headroom and the lower list price and don\'t need a second Ethernet port. Choose the EQ14 if you need dual 2.5GbE or a USB-C port — see the [full Beelink EQ14 review](/smart-home/beelink-eq14-local-ai-review).',
+          '**Our pick:** choose the G3 Plus if you value RAM headroom and the current sale price and don\'t need a second Ethernet port. Choose the EQ14 if you need dual 2.5GbE or a USB-C port — see the [full Beelink EQ14 review](/smart-home/beelink-eq14-local-ai-review).',
           'Neither box meaningfully outruns the other on Home Assistant or small-model AI performance — the CPU and iGPU are identical.',
         ],
         affiliateLinks: [
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spec: 'TDP', 'GMKtec G3 Plus (N150)': '6 W TDP; testers: ~9–14 W idle, ~21–32 W load' },
           { Spec: 'Dimensions', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm, ~361 g' },
           { Spec: 'OS', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro (Linux/Home Assistant OS supported)' },
-          { Spec: 'Official list price (US)', 'GMKtec G3 Plus (N150)': '$329.99 (16 GB / 512 GB), regular $439.99' },
+          { Spec: 'Official store price (US)', 'GMKtec G3 Plus (N150)': '$329.99 (16 GB / 512 GB), regular $439.99' },
         ],
         items: [
           'Two storage slots — one NVMe (PCIe 3.0) and one SATA (M.2 2242) — allow a fast OS drive plus bulk storage.',
@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**The G3 Plus trades networking for memory headroom versus the EQ14.** Balanced view below.',
         items: [
           '**Pros**',
-          'Ships with RAM, SSD, and Windows 11 Pro (official list $329.99 for 16 GB / 512 GB)',
+          'Ships with RAM, SSD, and Windows 11 Pro (official store sale price $329.99 for 16 GB / 512 GB)',
           'Replaceable DDR4 SO-DIMM upgradeable to 32 GB — more headroom than 16 GB-capped rivals',
           'Two storage slots: NVMe plus a separate SATA M.2 for bulk storage',
           'Low power: 6 W TDP chip, cheap to run 24/7',
@@ -300,17 +300,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Prices move — check the live price rather than trusting a fixed figure.** Official US store price on December 13, 2026: 16 GB / 512 GB at $329.99 (regular $439.99).',
         columns: ['Signal', 'Guidance'],
         rows: [
-          { Signal: 'Good deal', Guidance: 'At or below the official list price' },
-          { Signal: 'Fair price', Guidance: 'Slightly above list from an in-stock seller with clear return terms' },
-          { Signal: 'Too expensive', Guidance: 'Well above the official list price — wait or compare the EQ14 ($389 list)' },
+          { Signal: 'Good deal', Guidance: 'At or below the official store price' },
+          { Signal: 'Fair price', Guidance: 'Slightly above the store price from an in-stock seller with clear return terms' },
+          { Signal: 'Too expensive', Guidance: 'Well above the official store price — wait or compare the EQ14 ($389)' },
         ],
         items: [
           'Confirm the RAM and storage capacity of the exact SKU — and that you can upgrade the SO-DIMM to 32 GB if you want the headroom.',
           'The official store\'s stock status was unclear, so check any in-stock listing carefully: the seller, the exact RAM/SSD configuration, and the return terms.',
-          'Shipping, tax & availability: the box is made in China, and import rules changed in 2025–2026 (end of the US sub-$800 de minimis exemption and of the EU\'s €150 duty-free threshold) — compare the final price at checkout, not just the list price.',
+          'Shipping, tax & availability: the box is made in China, and import rules changed in 2025–2026 (end of the US sub-$800 de minimis exemption and of the EU\'s €150 duty-free threshold) — compare the final price at checkout, not just the advertised price.',
         ],
         affiliateLinks: [
-          { label: "Check today's G3 Plus price →", url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (official US list, 16 GB / 512 GB)' },
+          { label: "Check today's G3 Plus price →", url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (official US store sale price, 16 GB / 512 GB)' },
         ],
       },
       alternatives: {
@@ -319,8 +319,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**For an N150 Home Assistant box, the G3 Plus and Beelink EQ14 are the two picks. Above that, the decision changes.**',
         items: [
           '**Need upgradeable RAM on an N150 box →** the GMKtec G3 Plus (this page).',
-          '**Need dual Ethernet or USB-C →** [Beelink EQ14](/smart-home/beelink-eq14-local-ai-review) — same N150 CPU, capped at 16 GB, official list $389.',
-          '**Want fast 7B local AI →** [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, official list $799 for the 24 GB / 1 TB configuration, a real step up in AI speed.',
+          '**Need dual Ethernet or USB-C →** [Beelink EQ14](/smart-home/beelink-eq14-local-ai-review) — same N150 CPU, capped at 16 GB, official store price $389.',
+          '**Want fast 7B local AI →** [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, official store price $799 for the 24 GB / 1 TB configuration, a real step up in AI speed.',
           '**Want serious local AI or larger models →** [Minisforum UM890 Pro](/smart-home/minisforum-um890-pro-local-ai-review) (Ryzen 9, dual 2.5GbE, eGPU port) or [GEEKOM A9 Max](/smart-home/geekom-a9-max-local-ai-review) (128 GB RAM ceiling).',
           'Still comparing? Start from the [best mini PCs for Home Assistant + local AI roundup](/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
@@ -432,11 +432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec-G3-Plus-N150-Rezension (2026): Mini-PC für Home Assistant + lokale KI mit aufrüstbarem RAM?',
     seoTitle: 'GMKtec-G3-Plus-N150-Rezension 2026: Günstiger HA-Mini-PC',
     intro:
-      'Der GMKtec NucBox G3 Plus (Intel N150, Single-Channel-DDR4, aufrüstbar auf 32 GB) ist ein Einsteiger-Mini-PC für ein lokal betriebenes Smart Home. Am 13. Dezember 2026 listete der offizielle GMKtec-US-Shop die Konfiguration mit 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD); die Produktseite markierte diese Option als ausverkauft oder nicht verfügbar, während die Kollektionsseite des Shops das Produkt als lieferbar führte. Es handelt sich um US-Listenpreise, Preise in Deutschland können abweichen. Er betreibt Home Assistant und ein kleines lokales Modell — mit einem echten Vorteil gegenüber manchen Konkurrenten: Sein RAM ist ein austauschbares SO-DIMM, nicht verlötet. Diese Rezension prüft die Spezifikationen gegen Hersteller- und unabhängige Quellen, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs und bewertet ihn direkt gegen den Beelink EQ14 und die Ryzen-Boxen der nächsten Stufe.',
+      'Der GMKtec NucBox G3 Plus (Intel N150, Single-Channel-DDR4, aufrüstbar auf 32 GB) ist ein Einsteiger-Mini-PC für ein lokal betriebenes Smart Home. Am 13. Dezember 2026 listete der offizielle GMKtec-US-Shop die Konfiguration mit 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD); die Produktseite markierte diese Option als ausverkauft oder nicht verfügbar, während die Kollektionsseite des Shops das Produkt als lieferbar führte. Es handelt sich um US-Shop-Preise, Preise in Deutschland können abweichen. Er betreibt Home Assistant und ein kleines lokales Modell — mit einem echten Vorteil gegenüber manchen Konkurrenten: Sein RAM ist ein austauschbares SO-DIMM, nicht verlötet. Diese Rezension prüft die Spezifikationen gegen Hersteller- und unabhängige Quellen, setzt ehrliche Erwartungen an die Geschwindigkeit lokaler LLMs und bewertet ihn direkt gegen den Beelink EQ14 und die Ryzen-Boxen der nächsten Stufe.',
     metaDescription:
-      'GMKtec G3 Plus N150 Rezension 2026: offizielle Listenpreise, Scorecard, Konfigurationsleitfaden, EQ14-Vergleich. Home-Assistant-Box mit aufrüstbarem RAM.',
+      'GMKtec G3 Plus N150 Rezension 2026: offizielle Shop-Preise, Scorecard, Konfigurationsleitfaden, EQ14-Vergleich. Home-Assistant-Box mit aufrüstbarem RAM.',
     twitterDescription:
-      'GMKtec G3 Plus (2026): Intel N150, DDR4 aufrüstbar auf 32 GB (nicht verlötet), offizieller US-Listenpreis 329,99 USD für 16 GB / 512 GB. Bewertungstabelle, Konfigurationsempfehlung und wo er gegen den Beelink EQ14 gewinnt — und verliert.',
+      'GMKtec G3 Plus (2026): Intel N150, DDR4 aufrüstbar auf 32 GB (nicht verlötet), offizieller US-Shop-Preis 329,99 USD für 16 GB / 512 GB. Bewertungstabelle, Konfigurationsempfehlung und wo er gegen den Beelink EQ14 gewinnt — und verliert.',
     readTime: '9 Min. Lesezeit',
     educationalLevel: 'Beginner',
     audience: 'Käufer, die Home Assistant und ein kleines lokales Modell betreiben',
@@ -456,13 +456,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Ist der GMKtec G3 Plus gut für Home Assistant und lokale KI?',
         answer:
-          'Ja für Home Assistant, mit echten Grenzen bei KI. Der Intel N150 (4 Kerne), die Intel-UHD-Grafik und der DDR4-Speicher betreiben Home Assistant und ein kleines lokales Modell gut. Da sein einzelner SO-DIMM-Steckplatz 32 GB erreicht, hat er mehr Reserve als die auf 16 GB begrenzten Konkurrenten wie der EQ14 — doch Single-Channel-DDR4 und der fehlende NPU machen alles jenseits eines kleinen Modells weiterhin langsam, und die DDR4-Preise sind 2026 gestiegen — prüfen Sie den aktuellen Preis eines 32-GB-SO-DIMM, bevor Sie mit diesem Upgrade rechnen. Bei einem offiziellen US-Listenpreis von 329,99 USD für 16 GB / 512 GB (regulär 439,99 USD, Lagerstatus im Shop unklar) ist er eine Home-Assistant-Zentrale, keine LLM-Maschine.',
+          'Ja für Home Assistant, mit echten Grenzen bei KI. Der Intel N150 (4 Kerne), die Intel-UHD-Grafik und der DDR4-Speicher betreiben Home Assistant und ein kleines lokales Modell gut. Da sein einzelner SO-DIMM-Steckplatz 32 GB erreicht, hat er mehr Reserve als die auf 16 GB begrenzten Konkurrenten wie der EQ14 — doch Single-Channel-DDR4 und der fehlende NPU machen alles jenseits eines kleinen Modells weiterhin langsam, und die DDR4-Preise sind 2026 gestiegen — prüfen Sie den aktuellen Preis eines 32-GB-SO-DIMM, bevor Sie mit diesem Upgrade rechnen. Bei einem offiziellen US-Shop-Preis von 329,99 USD für 16 GB / 512 GB (regulär 439,99 USD, Lagerstatus im Shop unklar) ist er eine Home-Assistant-Zentrale, keine LLM-Maschine.',
         bullets: [
           'CPU: Intel N150 — 4 Kerne / 4 Threads, Intel-UHD-Grafik (24 EU), kein NPU',
           'RAM: DDR4-3200, einzelner SO-DIMM-Steckplatz, aufrüstbar auf 32 GB (austauschbar, nicht verlötet — aber keine 32-GB-SKU ab Werk)',
           'Lokales LLM (aus den Spezifikationen geschätzt): 1B–4B schnell; 7–8B nutzbar, aber langsam; darüber hinaus nicht empfehlenswert auf dieser Box',
           'Anschlüsse: Dual-HDMI (2× 4K/60), einzelnes 2,5GbE, Wi-Fi 6 — kein USB-C',
-          'Offizieller US-Listenpreis: 329,99 USD (16 GB / 512 GB, regulär 439,99 USD), Lagerstatus unklar',
+          'Offizieller US-Shop-Preis: 329,99 USD (16 GB / 512 GB, regulär 439,99 USD), Lagerstatus unklar',
         ],
         updatedDate: '2026-12',
       },
@@ -511,7 +511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sie Gaming-Leistung wollen',
         ],
         affiliateLinks: [
-          { label: 'GMKtec-Preis prüfen →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)' },
+          { label: 'GMKtec-Preis prüfen →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Shop-Preis, 16 GB / 512 GB)' },
           { label: 'G3 Plus vs. EQ14 vergleichen →', url: '#vs-eq14', productName: 'Beelink EQ14 comparison', productCategory: 'Mini PC' },
         ],
       },
@@ -530,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Kategorie: 'Speichererweiterung', Bewertung: '9/10', Begründung: 'NVMe (bis zu 4 TB) plus ein separates SATA-M.2 (bis zu 2 TB)' },
           { Kategorie: 'Netzwerk', Bewertung: '5/10', Begründung: 'Nur ein 2,5GbE-Port und kein USB-C — hier schlägt der EQ14' },
           { Kategorie: 'Geräuschentwicklung', Bewertung: '9/10', Begründung: 'Kleiner Lüfter, geringe Wärmeentwicklung bei überwiegend leerlauflastigen Zentralen-Workloads' },
-          { Kategorie: 'Preis-Leistung', Bewertung: '7/10', Begründung: '329,99 USD Liste, unter den 389 USD des EQ14; Lagerstatus im Shop unklar' },
+          { Kategorie: 'Preis-Leistung', Bewertung: '7/10', Begründung: '329,99 USD im Angebot, unter den 389 USD des EQ14 (regulär 439,99 USD liegt darüber); Lagerstatus im Shop unklar' },
           { Kategorie: '24/7-Servereinsatz', Bewertung: '9/10', Begründung: 'Geringer Stromverbrauch und akzeptable Thermik machen Dauerbetrieb günstig' },
           { Kategorie: 'Gesamt', Bewertung: '7,6/10', Begründung: 'Eine solide Home-Assistant-Zentrale mit Ausflügen in kleine lokale KI — keine KI-Box' },
         ],
@@ -554,23 +554,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit — Für wen geeignet',
         content:
-          '**Kaufen Sie den GMKtec G3 Plus, wenn Sie eine stromsparende Home-Assistant-Box möchten und Wert auf einen austauschbaren RAM-Steckplatz legen, der 32 GB erreicht.** Beim offiziellen Listenpreis von 329,99 USD für 16 GB / 512 GB kostet er weniger als der Beelink EQ14 mit 389 USD Listenpreis und hat die höhere RAM-Obergrenze. Erwarten Sie keinen schnellen lokalen Assistenten — der Intel N150 mit Single-Channel-DDR4 bewältigt nur kleine Modelle.\n\n**Warum der G3 Plus anders ist: aufrüstbarer RAM.** Der G3 Plus nutzt ein austauschbares DDR4-SO-DIMM mit bis zu 32 GB. Das ist für einen Home-Assistant-Server relevant, denn dieselbe Maschine kann später mehr Add-ons, eine Datenbank und etwas mehr lokalen KI-Kontext hosten, wenn Ihr Setup wächst — ohne eine neue Maschine kaufen zu müssen.\n\n**Der GMKtec G3 Plus ist nicht der beste lokale KI-Computer. Er ist einer der besseren stromsparenden Home-Assistant-Computer, der auch lokale KI betreiben kann.** Wenn Sie zwei Netzwerkports wollen, ist der Beelink EQ14 dafür die bessere Zentrale. Wenn Sie echte Geschwindigkeit bei lokaler KI brauchen, steigen Sie auf eine Ryzen-Box wie den SER8 um.',
+          '**Kaufen Sie den GMKtec G3 Plus, wenn Sie eine stromsparende Home-Assistant-Box möchten und Wert auf einen austauschbaren RAM-Steckplatz legen, der 32 GB erreicht.** Beim offiziellen Shop-Preis von 329,99 USD für 16 GB / 512 GB kostet er weniger als der Beelink EQ14 mit 389 USD Shop-Preis und hat die höhere RAM-Obergrenze. Das ist ein Angebotspreis: Regulär kostet er mit 439,99 USD mehr als der EQ14 mit 389 USD. Erwarten Sie keinen schnellen lokalen Assistenten — der Intel N150 mit Single-Channel-DDR4 bewältigt nur kleine Modelle.\n\n**Warum der G3 Plus anders ist: aufrüstbarer RAM.** Der G3 Plus nutzt ein austauschbares DDR4-SO-DIMM mit bis zu 32 GB. Das ist für einen Home-Assistant-Server relevant, denn dieselbe Maschine kann später mehr Add-ons, eine Datenbank und etwas mehr lokalen KI-Kontext hosten, wenn Ihr Setup wächst — ohne eine neue Maschine kaufen zu müssen.\n\n**Der GMKtec G3 Plus ist nicht der beste lokale KI-Computer. Er ist einer der besseren stromsparenden Home-Assistant-Computer, der auch lokale KI betreiben kann.** Wenn Sie zwei Netzwerkports wollen, ist der Beelink EQ14 dafür die bessere Zentrale. Wenn Sie echte Geschwindigkeit bei lokaler KI brauchen, steigen Sie auf eine Ryzen-Box wie den SER8 um.',
         affiliateLinks: [
-          { label: 'Aktuellen Preis prüfen — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)' },
+          { label: 'Aktuellen Preis prüfen — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Shop-Preis, 16 GB / 512 GB)' },
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: 'Welche Konfiguration sollten Sie kaufen?',
         content:
-          '**Am 13. Dezember 2026 bot der offizielle GMKtec-US-Shop eine G3-Plus-Konfiguration an: 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD). Eine 32-GB-SKU ab Werk gibt es nicht; das ist ein selbst durchgeführtes Upgrade.** Die Produktseite markierte die Option als ausverkauft oder nicht verfügbar, während die Kollektionsseite das Produkt als lieferbar führte. Es handelt sich um einen US-Listenpreis; Preise in Deutschland können abweichen, Preise von Drittanbietern wurden nicht geprüft — bestätigen Sie vor dem Kauf immer den aktuellen Live-Preis.',
-        columns: ['Konfiguration', 'Offizieller Listenpreis', 'Am besten für'],
+          '**Am 13. Dezember 2026 bot der offizielle GMKtec-US-Shop eine G3-Plus-Konfiguration an: 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD). Eine 32-GB-SKU ab Werk gibt es nicht; das ist ein selbst durchgeführtes Upgrade.** Die Produktseite markierte die Option als ausverkauft oder nicht verfügbar, während die Kollektionsseite das Produkt als lieferbar führte. Es handelt sich um einen US-Shop-Preis; Preise in Deutschland können abweichen, Preise von Drittanbietern wurden nicht geprüft — bestätigen Sie vor dem Kauf immer den aktuellen Live-Preis.',
+        columns: ['Konfiguration', 'Offizieller Shop-Preis', 'Am besten für'],
         rows: [
-          { Konfiguration: 'Barebone (ohne RAM/SSD/OS)', 'Offizieller Listenpreis': 'Nicht gelistet — aktuelles Angebot prüfen', 'Am besten für': 'Nur bei vorhandenem DDR4-SO-DIMM + NVMe-SSD — sonst bessere Preis-Leistung bei vorkonfigurierten SKUs' },
-          { Konfiguration: '8 GB / 256 GB', 'Offizieller Listenpreis': 'Im offiziellen Shop nicht gelistet', 'Am besten für': 'Nur Home Assistant, sehr leichte Add-on-Last; überspringen bei Interesse an lokaler KI' },
-          { Konfiguration: '16 GB / 512 GB', 'Offizieller Listenpreis': '329,99 USD (regulär 439,99 USD)', 'Am besten für': '**Empfohlen für die meisten** — Home Assistant, Docker, AdGuard, MQTT, Node-RED, kleines 1B–4B-Modell' },
-          { Konfiguration: '16 GB / 1 TB', 'Offizieller Listenpreis': 'Nicht geprüft — aktuelles Angebot prüfen', 'Am besten für': 'Wie oben mit mehr Speicherreserve — sinnvoll für Frigate-Kameraaufnahmen' },
-          { Konfiguration: '32 GB (selbst installiertes DDR4-SO-DIMM)', 'Offizieller Listenpreis': 'Modulpreis nicht geprüft — aktuelles Angebot prüfen', 'Am besten für': 'Nur bei Interesse an lokaler KI — RAM-Preis vor Kauf prüfen, er bewegt sich schnell' },
+          { Konfiguration: 'Barebone (ohne RAM/SSD/OS)', 'Offizieller Shop-Preis': 'Nicht gelistet — aktuelles Angebot prüfen', 'Am besten für': 'Nur bei vorhandenem DDR4-SO-DIMM + NVMe-SSD — sonst bessere Preis-Leistung bei vorkonfigurierten SKUs' },
+          { Konfiguration: '8 GB / 256 GB', 'Offizieller Shop-Preis': 'Im offiziellen Shop nicht gelistet', 'Am besten für': 'Nur Home Assistant, sehr leichte Add-on-Last; überspringen bei Interesse an lokaler KI' },
+          { Konfiguration: '16 GB / 512 GB', 'Offizieller Shop-Preis': '329,99 USD (regulär 439,99 USD)', 'Am besten für': '**Empfohlen für die meisten** — Home Assistant, Docker, AdGuard, MQTT, Node-RED, kleines 1B–4B-Modell' },
+          { Konfiguration: '16 GB / 1 TB', 'Offizieller Shop-Preis': 'Nicht geprüft — aktuelles Angebot prüfen', 'Am besten für': 'Wie oben mit mehr Speicherreserve — sinnvoll für Frigate-Kameraaufnahmen' },
+          { Konfiguration: '32 GB (selbst installiertes DDR4-SO-DIMM)', 'Offizieller Shop-Preis': 'Modulpreis nicht geprüft — aktuelles Angebot prüfen', 'Am besten für': 'Nur bei Interesse an lokaler KI — RAM-Preis vor Kauf prüfen, er bewegt sich schnell' },
         ],
         items: [
           '**Das ist die Konfiguration, die PromptQuorum kaufen würde:** die vorkonfigurierte 16-GB-/512-GB-SKU — sie bietet die beste Balance an Reserve für Home Assistant plus ein kleines lokales Modell, ohne dass Sie RAM selbst beschaffen oder einbauen müssen.',
@@ -578,13 +578,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der Lagerstatus im offiziellen Shop war unklar. Angebote von Drittanbietern (z. B. bei Amazon) wurden nicht geprüft und können abweichen — bestätigen Sie vor dem Kauf Verkäufer, genaue RAM-/SSD-Konfiguration und Rückgabebedingungen.',
         ],
         affiliateLinks: [
-          { label: '16GB/512GB-Preis ansehen →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)' },
+          { label: '16GB/512GB-Preis ansehen →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Shop-Preis, 16 GB / 512 GB)' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus vs. Beelink EQ14 — welchen sollten Sie kaufen?',
-        content: '**Beide nutzen denselben Intel N150; bei den offiziellen Listenpreisen kostet der G3 Plus (329,99 USD für 16 GB / 512 GB) weniger als der EQ14 (389 USD für 16 GB / 500 GB) — die Entscheidung läuft auf RAM-Obergrenze und Preis gegen Netzwerk hinaus.**',
+        content: '**Beide nutzen denselben Intel N150; bei den offiziellen Shop-Preisen kostet der G3 Plus (329,99 USD für 16 GB / 512 GB) im Angebot weniger als der EQ14 (389 USD für 16 GB / 500 GB), regulär (439,99 USD) mehr — die Entscheidung läuft auf RAM-Obergrenze und Preis gegen Netzwerk hinaus.**',
         columns: ['Merkmal', 'G3 Plus', 'Beelink EQ14', 'Sieger'],
         rows: [
           { Merkmal: 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', Sieger: 'Unentschieden' },
@@ -592,12 +592,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Merkmal: 'Ethernet', 'G3 Plus': '1× 2,5GbE', 'Beelink EQ14': '2× 2,5GbE', Sieger: 'EQ14' },
           { Merkmal: 'USB-C', 'G3 Plus': 'Keins', 'Beelink EQ14': 'Ja (10 Gbit/s, nur Daten)', Sieger: 'EQ14' },
           { Merkmal: 'Speicher', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe (PCIe 3.0)', Sieger: 'Kommt auf den Einsatzzweck an' },
-          { Merkmal: 'Leerlaufverbrauch', 'G3 Plus': '6 W TDP (gleicher Chip)', 'Beelink EQ14': '6 W TDP (gleicher Chip)', Sieger: 'Unentschieden' },
-          { Merkmal: 'Offizieller Listenpreis', 'G3 Plus': '329,99 USD (16 GB / 512 GB)', 'Beelink EQ14': '389 USD (16 GB / 500 GB, Vorbestellung)', Sieger: 'G3 Plus (niedrigerer Listenpreis)' },
+          { Merkmal: 'CPU-TDP', 'G3 Plus': '6 W TDP (gleicher Chip)', 'Beelink EQ14': '6 W TDP (gleicher Chip)', Sieger: 'Unentschieden' },
+          { Merkmal: 'Offizieller Shop-Preis', 'G3 Plus': '329,99 USD (16 GB / 512 GB)', 'Beelink EQ14': '389 USD (16 GB / 500 GB, Vorbestellung)', Sieger: 'G3 Plus nur im Angebot' },
           { Merkmal: 'Am besten für', 'G3 Plus': 'Aufrüstbaren RAM, Single-LAN-Setups', 'Beelink EQ14': 'Netzwerklastiges Home Assistant, z. B. als sekundäre routernahe Box', Sieger: 'Kommt auf Ihre Priorität an' },
         ],
         items: [
-          '**Unsere Empfehlung:** Wählen Sie den G3 Plus, wenn Sie RAM-Reserve und den niedrigeren Listenpreis schätzen und keinen zweiten Ethernet-Port brauchen. Wählen Sie den EQ14, wenn Sie Dual-2,5GbE oder einen USB-C-Port benötigen — siehe die [vollständige Beelink-EQ14-Rezension](/de/smart-home/beelink-eq14-local-ai-review).',
+          '**Unsere Empfehlung:** Wählen Sie den G3 Plus, wenn Sie RAM-Reserve und den aktuellen Angebotspreis schätzen und keinen zweiten Ethernet-Port brauchen. Wählen Sie den EQ14, wenn Sie Dual-2,5GbE oder einen USB-C-Port benötigen — siehe die [vollständige Beelink-EQ14-Rezension](/de/smart-home/beelink-eq14-local-ai-review).',
           'Keine der beiden Boxen ist der anderen bei Home Assistant oder Small-Model-KI-Leistung nennenswert überlegen — CPU und iGPU sind identisch.',
         ],
         affiliateLinks: [
@@ -622,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spezifikation: 'TDP', 'GMKtec G3 Plus (N150)': '6 W TDP; Tests: ~9–14 W Leerlauf, ~21–32 W Last' },
           { Spezifikation: 'Abmessungen', 'GMKtec G3 Plus (N150)': '114 × 106 × 42,5 mm, ~361 g' },
           { Spezifikation: 'Betriebssystem', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro (Linux/Home Assistant OS unterstützt)' },
-          { Spezifikation: 'Offizieller Listenpreis (US)', 'GMKtec G3 Plus (N150)': '329,99 USD (16 GB / 512 GB), regulär 439,99 USD' },
+          { Spezifikation: 'Offizieller Shop-Preis (US)', 'GMKtec G3 Plus (N150)': '329,99 USD (16 GB / 512 GB), regulär 439,99 USD' },
         ],
         items: [
           'Zwei Speichersteckplätze — ein NVMe (PCIe 3.0) und ein SATA (M.2 2242) — erlauben eine schnelle Systemplatte plus Massenspeicher.',
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Der G3 Plus tauscht Netzwerk gegen Speicherreserve gegenüber dem EQ14.** Ausgewogene Betrachtung unten.',
         items: [
           '**Vorteile**',
-          'Ausgeliefert mit RAM, SSD und Windows 11 Pro (offizieller Listenpreis 329,99 USD für 16 GB / 512 GB)',
+          'Ausgeliefert mit RAM, SSD und Windows 11 Pro (offizieller Shop-Preis 329,99 USD für 16 GB / 512 GB)',
           'Austauschbares DDR4-SO-DIMM, aufrüstbar auf 32 GB — mehr Reserve als bei auf 16 GB begrenzten Konkurrenten',
           'Zwei Speichersteckplätze: NVMe plus ein separater SATA-M.2 für Massenspeicher',
           'Geringer Verbrauch: Chip mit 6 W TDP, günstig im 24/7-Betrieb',
@@ -713,17 +713,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Preise ändern sich — prüfen Sie den Live-Preis, statt einer festen Zahl zu vertrauen.** Offizieller US-Shop-Preis am 13. Dezember 2026: 16 GB / 512 GB für 329,99 USD (regulär 439,99 USD).',
         columns: ['Signal', 'Einschätzung'],
         rows: [
-          { Signal: 'Guter Preis', Einschätzung: 'Auf Höhe des offiziellen Listenpreises oder darunter' },
-          { Signal: 'Fairer Preis', Einschätzung: 'Leicht über Liste bei einem Händler mit Lagerbestand und klaren Rückgabebedingungen' },
-          { Signal: 'Zu teuer', Einschätzung: 'Deutlich über dem offiziellen Listenpreis — warten oder den EQ14 vergleichen (389 USD Liste)' },
+          { Signal: 'Guter Preis', Einschätzung: 'Auf Höhe des offiziellen Shop-Preises oder darunter' },
+          { Signal: 'Fairer Preis', Einschätzung: 'Leicht über dem Shop-Preis bei einem Händler mit Lagerbestand und klaren Rückgabebedingungen' },
+          { Signal: 'Zu teuer', Einschätzung: 'Deutlich über dem offiziellen Shop-Preis — warten oder den EQ14 vergleichen (389 USD)' },
         ],
         items: [
           'Bestätigen Sie RAM- und Speicherkapazität der genauen SKU — und dass Sie das SO-DIMM auf 32 GB aufrüsten können, falls Sie die Reserve möchten.',
           'Der Lagerstatus im offiziellen Shop war unklar; prüfen Sie lieferbare Angebote daher genau: Verkäufer, genaue RAM-/SSD-Konfiguration und Rückgabebedingungen.',
-          'Versand, Steuern & Verfügbarkeit: Die Box wird in China gefertigt, und die Einfuhrregeln haben sich 2025–2026 geändert (Ende der US-De-minimis-Ausnahme unter 800 USD und der zollfreien 150-€-Grenze der EU) — vergleichen Sie den Endpreis an der Kasse, nicht nur den Listenpreis.',
+          'Versand, Steuern & Verfügbarkeit: Die Box wird in China gefertigt, und die Einfuhrregeln haben sich 2025–2026 geändert (Ende der US-De-minimis-Ausnahme unter 800 USD und der zollfreien 150-€-Grenze der EU) — vergleichen Sie den Endpreis an der Kasse, nicht nur den Shop-Preis.',
         ],
         affiliateLinks: [
-          { label: 'Heutigen G3-Plus-Preis prüfen →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Listenpreis, 16 GB / 512 GB)' },
+          { label: 'Heutigen G3-Plus-Preis prüfen →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (offizieller US-Shop-Preis, 16 GB / 512 GB)' },
         ],
       },
       alternatives: {
@@ -732,8 +732,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Für eine N150-Home-Assistant-Box sind der G3 Plus und der Beelink EQ14 die zwei Optionen. Darüber ändert sich die Entscheidung.**',
         items: [
           '**Aufrüstbarer RAM bei einer N150-Box wichtig →** der GMKtec G3 Plus (diese Seite).',
-          '**Dual-Ethernet oder USB-C wichtig →** [Beelink EQ14](/de/smart-home/beelink-eq14-local-ai-review) — derselbe N150-Prozessor, auf 16 GB gedeckelt, offizieller Listenpreis 389 USD.',
-          '**Schnelle 7B-lokale-KI gewünscht →** [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, offizieller Listenpreis 799 USD für die Konfiguration mit 24 GB / 1 TB, ein echter Schritt nach oben bei der KI-Geschwindigkeit.',
+          '**Dual-Ethernet oder USB-C wichtig →** [Beelink EQ14](/de/smart-home/beelink-eq14-local-ai-review) — derselbe N150-Prozessor, auf 16 GB gedeckelt, offizieller Shop-Preis 389 USD.',
+          '**Schnelle 7B-lokale-KI gewünscht →** [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, offizieller Shop-Preis 799 USD für die Konfiguration mit 24 GB / 1 TB, ein echter Schritt nach oben bei der KI-Geschwindigkeit.',
           '**Ernsthafte lokale KI oder größere Modelle gewünscht →** [Minisforum UM890 Pro](/de/smart-home/minisforum-um890-pro-local-ai-review) (Ryzen 9, Dual-2,5GbE, eGPU-Port) oder [GEEKOM A9 Max](/de/smart-home/geekom-a9-max-local-ai-review) (128-GB-RAM-Obergrenze).',
           'Noch am Vergleichen? Starten Sie mit der [Übersicht der besten Mini-PCs für Home Assistant + lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
@@ -847,11 +847,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test GMKtec G3 Plus N150 (2026) : mini-PC pour Home Assistant et l\'IA locale à RAM évolutive ?',
     seoTitle: 'Test GMKtec G3 Plus N150 2026 : mini-PC Home Assistant',
     intro:
-      'Le GMKtec NucBox G3 Plus (Intel N150, DDR4 mono-canal extensible à 32 Go) est un mini-PC d\'entrée de gamme conçu pour une maison connectée locale. Le 13 décembre 2026, la boutique officielle GMKtec aux États-Unis listait la configuration 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US) ; la fiche produit marquait cette option comme épuisée ou indisponible, alors que la page collection de la boutique affichait le produit en stock. Ce sont des prix catalogue américains ; les prix en France peuvent différer. Il fait tourner Home Assistant et un petit modèle local, avec un vrai atout face à certains rivaux : sa RAM est un SO-DIMM remplaçable, non soudé. Ce test vérifie ses spécifications auprès du fabricant et de sources indépendantes, fixe des attentes honnêtes sur la vitesse des LLM locaux, et le compare directement au Beelink EQ14 et aux boîtiers Ryzen de milieu de gamme.',
+      'Le GMKtec NucBox G3 Plus (Intel N150, DDR4 mono-canal extensible à 32 Go) est un mini-PC d\'entrée de gamme conçu pour une maison connectée locale. Le 13 décembre 2026, la boutique officielle GMKtec aux États-Unis listait la configuration 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US) ; la fiche produit marquait cette option comme épuisée ou indisponible, alors que la page collection de la boutique affichait le produit en stock. Ce sont des prix boutique américains ; les prix en France peuvent différer. Il fait tourner Home Assistant et un petit modèle local, avec un vrai atout face à certains rivaux : sa RAM est un SO-DIMM remplaçable, non soudé. Ce test vérifie ses spécifications auprès du fabricant et de sources indépendantes, fixe des attentes honnêtes sur la vitesse des LLM locaux, et le compare directement au Beelink EQ14 et aux boîtiers Ryzen de milieu de gamme.',
     metaDescription:
-      'Test GMKtec G3 Plus N150 2026 : prix catalogue officiels, notation, guide de configuration, comparatif avec l\'EQ14. Boîtier Home Assistant à RAM évolutive.',
+      'Test GMKtec G3 Plus N150 2026 : prix boutique officiels, notation, guide de configuration, comparatif avec l\'EQ14. Boîtier Home Assistant à RAM évolutive.',
     twitterDescription:
-      'GMKtec G3 Plus (2026) : Intel N150, DDR4 extensible à 32 Go (non soudée), prix catalogue officiel 329.99 $ US en 16 Go / 512 Go. Notation, choix de configuration, et où il bat — et perd face à — le Beelink EQ14.',
+      'GMKtec G3 Plus (2026) : Intel N150, DDR4 extensible à 32 Go (non soudée), prix boutique officiel 329.99 $ US en 16 Go / 512 Go. Notation, choix de configuration, et où il bat — et perd face à — le Beelink EQ14.',
     readTime: '9 min de lecture',
     educationalLevel: 'Beginner',
     audience: 'Acheteurs faisant tourner Home Assistant et un petit modèle local',
@@ -871,13 +871,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Le GMKtec G3 Plus est-il adapté à Home Assistant et à l\'IA locale ?',
         answer:
-          'Oui pour Home Assistant, avec de vraies limites pour l\'IA. L\'Intel N150 (4 cœurs), le GPU Intel UHD et la mémoire DDR4 font bien tourner Home Assistant et un petit modèle local. Comme son unique emplacement SO-DIMM atteint 32 Go, il offre plus de marge que des rivaux plafonnés à 16 Go comme l\'EQ14 — mais la DDR4 mono-canal et l\'absence de NPU rendent tout ce qui dépasse un petit modèle lent, et les prix de la DDR4 ont augmenté en 2026 : vérifiez le prix actuel d\'un SO-DIMM 32 Go avant de compter sur cette mise à niveau. Avec un prix catalogue officiel américain de 329.99 $ US pour 16 Go / 512 Go (prix normal 439.99 $ US, stock peu clair en boutique), c\'est un hub Home Assistant, pas une machine à LLM.',
+          'Oui pour Home Assistant, avec de vraies limites pour l\'IA. L\'Intel N150 (4 cœurs), le GPU Intel UHD et la mémoire DDR4 font bien tourner Home Assistant et un petit modèle local. Comme son unique emplacement SO-DIMM atteint 32 Go, il offre plus de marge que des rivaux plafonnés à 16 Go comme l\'EQ14 — mais la DDR4 mono-canal et l\'absence de NPU rendent tout ce qui dépasse un petit modèle lent, et les prix de la DDR4 ont augmenté en 2026 : vérifiez le prix actuel d\'un SO-DIMM 32 Go avant de compter sur cette mise à niveau. Avec un prix boutique officiel américain de 329.99 $ US pour 16 Go / 512 Go (prix normal 439.99 $ US, stock peu clair en boutique), c\'est un hub Home Assistant, pas une machine à LLM.',
           bullets: [
           'CPU : Intel N150 — 4 cœurs / 4 threads, GPU Intel UHD (24 EU), pas de NPU',
           'RAM : DDR4-3200, un seul emplacement SO-DIMM, extensible à 32 Go (remplaçable, non soudée — mais aucune référence usine en 32 Go)',
           'LLM local (estimé d\'après les specs) : 1B–4B rapide ; 7–8B utilisable mais lent ; rien au-delà sur ce boîtier',
           'Ports : double HDMI (double 4K/60), un seul 2.5GbE, Wi-Fi 6 — pas d\'USB-C',
-          'Prix catalogue officiel (US) : 329.99 $ US (16 Go / 512 Go, normal 439.99 $ US), stock peu clair',
+          'Prix boutique officiel (US) : 329.99 $ US (16 Go / 512 Go, normal 439.99 $ US), stock peu clair',
         ],
         updatedDate: '2026-12',
       },
@@ -926,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vous cherchez des performances gaming',
         ],
         affiliateLinks: [
-          { label: 'Vérifier le prix GMKtec →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)' },
+          { label: 'Vérifier le prix GMKtec →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix boutique officiel US, 16 Go / 512 Go)' },
           { label: 'Comparer G3 Plus vs EQ14 →', url: '#vs-eq14', productName: 'Beelink EQ14 comparison', productCategory: 'Mini PC' },
         ],
       },
@@ -945,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Catégorie: 'Extension stockage', Score: '9/10', Pourquoi: 'NVMe (jusqu\'à 4 To) plus un SATA M.2 séparé (jusqu\'à 2 To)' },
           { Catégorie: 'Réseau', Score: '5/10', Pourquoi: 'Un seul port 2.5GbE et pas d\'USB-C — l\'EQ14 fait mieux ici' },
           { Catégorie: 'Bruit', Score: '9/10', Pourquoi: 'Petit ventilateur, faible charge thermique sur des tâches surtout au repos' },
-          { Catégorie: 'Rapport qualité-prix', Score: '7/10', Pourquoi: '329.99 $ US catalogue, sous les 389 $ US de l\'EQ14 ; stock peu clair en boutique' },
+          { Catégorie: 'Rapport qualité-prix', Score: '7/10', Pourquoi: '329.99 $ US en promotion, sous les 389 $ US de l\'EQ14 (le prix normal de 439,99 $ US est au-dessus) ; stock peu clair en boutique' },
           { Catégorie: 'Usage serveur 24/7', Score: '9/10', Pourquoi: 'Faible consommation et thermique correcte rendent l\'usage permanent peu coûteux' },
           { Catégorie: 'Global', Score: '7.6/10', Pourquoi: 'Un bon hub Home Assistant, capable d\'un peu d\'IA locale légère — pas un boîtier IA' },
         ],
@@ -969,23 +969,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict — À qui il s\'adresse',
         content:
-          '**Achetez le GMKtec G3 Plus si vous voulez un boîtier Home Assistant peu gourmand, et que vous appréciez un emplacement RAM remplaçable atteignant 32 Go.** Au prix catalogue officiel de 329.99 $ US en 16 Go / 512 Go, il coûte moins cher que le Beelink EQ14 (389 $ US) et offre le plafond de RAM le plus élevé. N\'attendez pas un assistant local rapide — l\'Intel N150 avec DDR4 mono-canal ne gère que de petits modèles.\n\n**Ce qui distingue le G3 Plus : une RAM évolutive.** Le G3 Plus utilise un SO-DIMM DDR4 remplaçable, jusqu\'à 32 Go. C\'est important pour un serveur Home Assistant, car la même machine pourra ensuite héberger plus de modules, une base de données et un peu plus de contexte pour l\'IA locale à mesure que votre installation grandit — sans racheter de machine.\n\n**Le GMKtec G3 Plus n\'est pas le meilleur ordinateur pour l\'IA locale. C\'est l\'un des meilleurs ordinateurs Home Assistant peu gourmands capables aussi de faire tourner de l\'IA locale.** Si vous voulez deux ports réseau, le Beelink EQ14 est le meilleur hub pour cela. Si vous voulez une vraie vitesse d\'IA locale, passez à un boîtier Ryzen comme le SER8.',
+          '**Achetez le GMKtec G3 Plus si vous voulez un boîtier Home Assistant peu gourmand, et que vous appréciez un emplacement RAM remplaçable atteignant 32 Go.** Au prix boutique officiel de 329.99 $ US en 16 Go / 512 Go, il coûte moins cher que le Beelink EQ14 (389 $ US) et offre le plafond de RAM le plus élevé. Il s\'agit d\'un prix promotionnel : au prix normal de 439,99 $ US, il coûte plus que l\'EQ14 (389 $ US). N\'attendez pas un assistant local rapide — l\'Intel N150 avec DDR4 mono-canal ne gère que de petits modèles.\n\n**Ce qui distingue le G3 Plus : une RAM évolutive.** Le G3 Plus utilise un SO-DIMM DDR4 remplaçable, jusqu\'à 32 Go. C\'est important pour un serveur Home Assistant, car la même machine pourra ensuite héberger plus de modules, une base de données et un peu plus de contexte pour l\'IA locale à mesure que votre installation grandit — sans racheter de machine.\n\n**Le GMKtec G3 Plus n\'est pas le meilleur ordinateur pour l\'IA locale. C\'est l\'un des meilleurs ordinateurs Home Assistant peu gourmands capables aussi de faire tourner de l\'IA locale.** Si vous voulez deux ports réseau, le Beelink EQ14 est le meilleur hub pour cela. Si vous voulez une vraie vitesse d\'IA locale, passez à un boîtier Ryzen comme le SER8.',
         affiliateLinks: [
-          { label: 'Vérifier le prix actuel — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)' },
+          { label: 'Vérifier le prix actuel — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix boutique officiel US, 16 Go / 512 Go)' },
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: 'Quelle configuration acheter ?',
         content:
-          '**Le 13 décembre 2026, la boutique officielle GMKtec aux États-Unis proposait une seule configuration du G3 Plus : 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US). Aucune référence 32 Go n\'existe d\'usine ; c\'est une mise à niveau à faire soi-même.** La fiche produit marquait l\'option comme épuisée ou indisponible, alors que la page collection affichait le produit en stock. Il s\'agit d\'un prix catalogue américain ; les prix en France peuvent différer, et les prix des revendeurs tiers n\'ont pas été vérifiés — confirmez toujours le prix en direct avant d\'acheter.',
-        columns: ['Configuration', 'Prix catalogue officiel', 'Idéal pour'],
+          '**Le 13 décembre 2026, la boutique officielle GMKtec aux États-Unis proposait une seule configuration du G3 Plus : 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US). Aucune référence 32 Go n\'existe d\'usine ; c\'est une mise à niveau à faire soi-même.** La fiche produit marquait l\'option comme épuisée ou indisponible, alors que la page collection affichait le produit en stock. Il s\'agit d\'un prix boutique américain ; les prix en France peuvent différer, et les prix des revendeurs tiers n\'ont pas été vérifiés — confirmez toujours le prix en direct avant d\'acheter.',
+        columns: ['Configuration', 'Prix boutique officiel', 'Idéal pour'],
         rows: [
-          { Configuration: 'Nu (sans RAM/SSD/OS)', 'Prix catalogue officiel': 'Non listé — vérifier l\'offre actuelle', 'Idéal pour': 'Utile seulement si vous avez déjà RAM + SSD — sinon les configs préconfigurées sont meilleures' },
-          { Configuration: '8 Go / 256 Go', 'Prix catalogue officiel': 'Non listé sur la boutique officielle', 'Idéal pour': 'Home Assistant seul, charge légère ; à éviter si vous envisagez l\'IA locale' },
-          { Configuration: '16 Go / 512 Go', 'Prix catalogue officiel': '329.99 $ US (prix normal 439.99 $ US)', 'Idéal pour': '**Recommandé** — Home Assistant, Docker, AdGuard, MQTT, Node-RED + petit modèle 1B–4B' },
-          { Configuration: '16 Go / 1 To', 'Prix catalogue officiel': 'Non vérifié — vérifier l\'offre actuelle', 'Idéal pour': 'Identique, avec plus de marge de stockage — utile pour des enregistrements Frigate' },
-          { Configuration: '32 Go (SO-DIMM DDR4 à installer soi-même)', 'Prix catalogue officiel': 'Prix du module non vérifié — vérifier l\'offre actuelle', 'Idéal pour': 'Seulement si l\'IA locale vous intéresse — vérifiez le prix RAM avant de vous engager' },
+          { Configuration: 'Nu (sans RAM/SSD/OS)', 'Prix boutique officiel': 'Non listé — vérifier l\'offre actuelle', 'Idéal pour': 'Utile seulement si vous avez déjà RAM + SSD — sinon les configs préconfigurées sont meilleures' },
+          { Configuration: '8 Go / 256 Go', 'Prix boutique officiel': 'Non listé sur la boutique officielle', 'Idéal pour': 'Home Assistant seul, charge légère ; à éviter si vous envisagez l\'IA locale' },
+          { Configuration: '16 Go / 512 Go', 'Prix boutique officiel': '329.99 $ US (prix normal 439.99 $ US)', 'Idéal pour': '**Recommandé** — Home Assistant, Docker, AdGuard, MQTT, Node-RED + petit modèle 1B–4B' },
+          { Configuration: '16 Go / 1 To', 'Prix boutique officiel': 'Non vérifié — vérifier l\'offre actuelle', 'Idéal pour': 'Identique, avec plus de marge de stockage — utile pour des enregistrements Frigate' },
+          { Configuration: '32 Go (SO-DIMM DDR4 à installer soi-même)', 'Prix boutique officiel': 'Prix du module non vérifié — vérifier l\'offre actuelle', 'Idéal pour': 'Seulement si l\'IA locale vous intéresse — vérifiez le prix RAM avant de vous engager' },
         ],
         items: [
           '**C\'est la configuration que PromptQuorum achèterait :** la référence préconfigurée 16 Go / 512 Go — le meilleur équilibre de marge pour Home Assistant et un petit modèle local, sans avoir à trouver ou installer la RAM vous-même.',
@@ -993,13 +993,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'état du stock sur la boutique officielle n\'était pas clair. Les annonces de revendeurs tiers (Amazon, par exemple) n\'ont pas été vérifiées et peuvent différer — confirmez le vendeur, la configuration RAM/SSD exacte et les conditions de retour avant d\'acheter.',
         ],
         affiliateLinks: [
-          { label: 'Voir le prix 16 Go/512 Go →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)' },
+          { label: 'Voir le prix 16 Go/512 Go →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix boutique officiel US, 16 Go / 512 Go)' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus vs Beelink EQ14 — Lequel acheter ?',
-        content: '**Les deux utilisent le même Intel N150 ; aux prix catalogue officiels, le G3 Plus (329.99 $ US en 16 Go / 512 Go) coûte moins cher que l\'EQ14 (389 $ US en 16 Go / 500 Go) — le choix oppose plafond de RAM et prix à la connectivité réseau.**',
+        content: '**Les deux utilisent le même Intel N150 ; aux prix boutique officiels, le G3 Plus (329.99 $ US en 16 Go / 512 Go) coûte en promotion moins cher que l\'EQ14 (389 $ US en 16 Go / 500 Go), mais plus au prix normal (439,99 $ US) — le choix oppose plafond de RAM et prix à la connectivité réseau.**',
         columns: ['Critère', 'G3 Plus', 'Beelink EQ14', 'Gagnant'],
         rows: [
           { Critère: 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', Gagnant: 'Égalité' },
@@ -1007,12 +1007,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Critère: 'Ethernet', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', Gagnant: 'EQ14' },
           { Critère: 'USB-C', 'G3 Plus': 'Aucun', 'Beelink EQ14': 'Oui (10 Gbit/s, données seules)', Gagnant: 'EQ14' },
           { Critère: 'Stockage', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe (PCIe 3.0)', Gagnant: 'Selon l\'usage' },
-          { Critère: 'Conso. au repos', 'G3 Plus': '6 W TDP (même puce)', 'Beelink EQ14': '6 W TDP (même puce)', Gagnant: 'Égalité' },
-          { Critère: 'Prix catalogue officiel', 'G3 Plus': '329.99 $ US (16 Go / 512 Go)', 'Beelink EQ14': '389 $ US (16 Go / 500 Go, précommande)', Gagnant: 'G3 Plus (prix catalogue plus bas)' },
+          { Critère: 'TDP du CPU', 'G3 Plus': '6 W TDP (même puce)', 'Beelink EQ14': '6 W TDP (même puce)', Gagnant: 'Égalité' },
+          { Critère: 'Prix boutique officiel', 'G3 Plus': '329.99 $ US (16 Go / 512 Go)', 'Beelink EQ14': '389 $ US (16 Go / 500 Go, précommande)', Gagnant: 'G3 Plus en promotion seulement' },
           { Critère: 'Idéal pour', 'G3 Plus': 'RAM évolutive, installations mono-LAN', 'Beelink EQ14': 'Home Assistant réseau-intensif, ex. box secondaire proche du routeur', Gagnant: 'Selon votre priorité' },
         ],
         items: [
-          '**Notre choix :** prenez le G3 Plus si vous tenez à la marge de RAM et au prix catalogue plus bas, sans avoir besoin d\'un second port Ethernet. Prenez l\'EQ14 s\'il vous faut deux ports 2.5GbE ou un port USB-C — voir le [test complet du Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review).',
+          '**Notre choix :** prenez le G3 Plus si vous tenez à la marge de RAM et au prix promotionnel actuel, sans avoir besoin d\'un second port Ethernet. Prenez l\'EQ14 s\'il vous faut deux ports 2.5GbE ou un port USB-C — voir le [test complet du Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review).',
           'Aucun des deux ne dépasse vraiment l\'autre sur Home Assistant ou sur l\'IA petits modèles — le CPU et l\'iGPU sont identiques.',
         ],
         affiliateLinks: [
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Spécification: 'TDP', 'GMKtec G3 Plus (N150)': '6 W TDP ; tests : ~9–14 W repos, ~21–32 W charge' },
           { Spécification: 'Dimensions', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm, ~361 g' },
           { Spécification: 'OS', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro (Linux/Home Assistant OS pris en charge)' },
-          { Spécification: 'Prix catalogue officiel (US)', 'GMKtec G3 Plus (N150)': '329.99 $ US (16 Go / 512 Go), normal 439.99 $ US' },
+          { Spécification: 'Prix boutique officiel (US)', 'GMKtec G3 Plus (N150)': '329.99 $ US (16 Go / 512 Go), normal 439.99 $ US' },
         ],
         items: [
           'Deux emplacements de stockage — un NVMe (PCIe 3.0) et un SATA (M.2 2242) — permettent un disque système rapide plus du stockage de masse.',
@@ -1107,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Le G3 Plus échange du réseau contre de la marge mémoire face à l\'EQ14.** Vue équilibrée ci-dessous.',
         items: [
           '**Avantages**',
-          'Livré avec RAM, SSD et Windows 11 Pro (prix catalogue officiel 329.99 $ US en 16 Go / 512 Go)',
+          'Livré avec RAM, SSD et Windows 11 Pro (prix boutique officiel 329.99 $ US en 16 Go / 512 Go)',
           'SO-DIMM DDR4 remplaçable extensible à 32 Go — plus de marge que les rivaux plafonnés à 16 Go',
           'Deux emplacements de stockage : NVMe plus un SATA M.2 séparé pour le stockage de masse',
           'Faible consommation : puce à 6 W de TDP, peu coûteux en 24/7',
@@ -1128,17 +1128,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Les prix bougent — vérifiez le prix en direct plutôt que de vous fier à un chiffre fixe.** Prix de la boutique officielle américaine le 13 décembre 2026 : 16 Go / 512 Go à 329.99 $ US (prix normal 439.99 $ US).',
         columns: ['Signal', 'Recommandation'],
         rows: [
-          { Signal: 'Bonne affaire', Recommandation: 'Au prix catalogue officiel ou en dessous' },
-          { Signal: 'Prix correct', Recommandation: 'Légèrement au-dessus du catalogue chez un vendeur avec stock et conditions de retour claires' },
-          { Signal: 'Trop cher', Recommandation: 'Nettement au-dessus du prix catalogue officiel — patientez ou comparez avec l\'EQ14 (389 $ US catalogue)' },
+          { Signal: 'Bonne affaire', Recommandation: 'Au prix boutique officiel ou en dessous' },
+          { Signal: 'Prix correct', Recommandation: 'Légèrement au-dessus du prix boutique chez un vendeur avec stock et conditions de retour claires' },
+          { Signal: 'Trop cher', Recommandation: 'Nettement au-dessus du prix boutique officiel — patientez ou comparez avec l\'EQ14 (389 $ US)' },
         ],
         items: [
           'Confirmez la RAM et la capacité de stockage de la référence exacte — et que vous pouvez porter le SO-DIMM à 32 Go si vous voulez la marge.',
           'L\'état du stock sur la boutique officielle n\'était pas clair : examinez de près toute annonce disponible (vendeur, configuration RAM/SSD exacte, conditions de retour).',
-          'Livraison, taxes et disponibilité : le boîtier est fabriqué en Chine et les règles d\'importation ont changé en 2025–2026 (fin de l\'exemption américaine de minimis sous 800 $ et du seuil européen de 150 € en franchise) — comparez le prix final au paiement, pas seulement le prix catalogue.',
+          'Livraison, taxes et disponibilité : le boîtier est fabriqué en Chine et les règles d\'importation ont changé en 2025–2026 (fin de l\'exemption américaine de minimis sous 800 $ et du seuil européen de 150 € en franchise) — comparez le prix final au paiement, pas seulement le prix boutique.',
         ],
         affiliateLinks: [
-          { label: 'Voir le prix du jour du G3 Plus →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix catalogue officiel US, 16 Go / 512 Go)' },
+          { label: 'Voir le prix du jour du G3 Plus →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99 $ US (prix boutique officiel US, 16 Go / 512 Go)' },
         ],
       },
       alternatives: {
@@ -1147,8 +1147,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Pour un boîtier Home Assistant N150, le G3 Plus et le Beelink EQ14 sont les deux choix. Au-delà, la décision change.**',
         items: [
           '**Besoin de RAM évolutive sur un boîtier N150 →** le GMKtec G3 Plus (cette page).',
-          '**Besoin du double Ethernet ou d\'USB-C →** [Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review) — même CPU N150, plafonné à 16 Go, prix catalogue officiel 389 $ US.',
-          '**Envie d\'IA locale 7B rapide →** [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, prix catalogue officiel 799 $ US pour la configuration 24 Go / 1 To, un vrai bond en vitesse IA.',
+          '**Besoin du double Ethernet ou d\'USB-C →** [Beelink EQ14](/fr/smart-home/beelink-eq14-local-ai-review) — même CPU N150, plafonné à 16 Go, prix boutique officiel 389 $ US.',
+          '**Envie d\'IA locale 7B rapide →** [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, prix boutique officiel 799 $ US pour la configuration 24 Go / 1 To, un vrai bond en vitesse IA.',
           '**IA locale sérieuse ou modèles plus grands →** [Minisforum UM890 Pro](/fr/smart-home/minisforum-um890-pro-local-ai-review) (Ryzen 9, double 2.5GbE, port eGPU) ou [GEEKOM A9 Max](/fr/smart-home/geekom-a9-max-local-ai-review) (plafond de 128 Go de RAM).',
           'Toujours en comparaison ? Commencez par le [comparatif des meilleurs mini-PC pour Home Assistant + IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
@@ -1260,9 +1260,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis GMKtec G3 Plus N150 (2026): ¿mini PC para Home Assistant + IA local con RAM ampliable?',
     seoTitle: 'Análisis GMKtec G3 Plus N150 2026: mini PC Home Assistant',
     intro:
-      'El GMKtec NucBox G3 Plus (Intel N150, DDR4 de un solo canal ampliable a 32 GB) es un mini PC de gama de entrada pensado para un hogar inteligente de tipo local-first. El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. listaba la configuración de 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD); la ficha del producto marcaba esa opción como agotada o no disponible, mientras que la página de colección de la tienda mostraba el producto en stock. Son precios de catálogo de EE. UU.; los precios en tu país pueden variar según impuestos locales. Ejecuta Home Assistant y un modelo local pequeño, con una ventaja real frente a algunos rivales: su RAM es un SO-DIMM reemplazable, no soldado. Este análisis verifica sus especificaciones frente al fabricante y fuentes independientes, fija expectativas honestas sobre la velocidad del LLM local, y lo puntúa directamente frente al Beelink EQ14 y las cajas de la clase Ryzen.',
+      'El GMKtec NucBox G3 Plus (Intel N150, DDR4 de un solo canal ampliable a 32 GB) es un mini PC de gama de entrada pensado para un hogar inteligente de tipo local-first. El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. listaba la configuración de 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD); la ficha del producto marcaba esa opción como agotada o no disponible, mientras que la página de colección de la tienda mostraba el producto en stock. Son precios de tienda de EE. UU.; los precios en tu país pueden variar según impuestos locales. Ejecuta Home Assistant y un modelo local pequeño, con una ventaja real frente a algunos rivales: su RAM es un SO-DIMM reemplazable, no soldado. Este análisis verifica sus especificaciones frente al fabricante y fuentes independientes, fija expectativas honestas sobre la velocidad del LLM local, y lo puntúa directamente frente al Beelink EQ14 y las cajas de la clase Ryzen.',
     metaDescription:
-      'Análisis GMKtec G3 Plus N150 2026: precios de catálogo oficiales, puntuación, guía de configuración, vs. EQ14. Caja Home Assistant con RAM ampliable.',
+      'Análisis GMKtec G3 Plus N150 2026: precios de tienda oficiales, puntuación, guía de configuración, vs. EQ14. Caja Home Assistant con RAM ampliable.',
     twitterDescription:
       'GMKtec G3 Plus (2026): Intel N150, DDR4 ampliable a 32 GB (no soldada), precio oficial 329,99 USD en 16 GB / 512 GB. Puntuación, elección de configuración y dónde gana — y pierde — frente al Beelink EQ14.',
     readTime: '9 min de lectura',
@@ -1284,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Es bueno el GMKtec G3 Plus para Home Assistant y la IA local?',
         answer:
-          'Sí para Home Assistant, con límites reales para la IA. El Intel N150 (4 núcleos), la GPU Intel UHD y la memoria DDR4 ejecutan bien Home Assistant y un modelo local pequeño. Como su única ranura SO-DIMM llega a 32 GB, tiene más margen que rivales limitados a 16 GB como el EQ14 — pero la DDR4 de un solo canal y la falta de NPU siguen haciendo lento todo lo que supere a un modelo pequeño, y los precios de la DDR4 han subido en 2026, así que comprueba el precio actual de un SO-DIMM de 32 GB antes de contar con esa ampliación. Con un precio de catálogo oficial en EE. UU. de 329,99 USD para 16 GB / 512 GB (precio normal 439,99 USD, disponibilidad poco clara en la tienda), es un hub de Home Assistant, no una máquina para LLM.',
+          'Sí para Home Assistant, con límites reales para la IA. El Intel N150 (4 núcleos), la GPU Intel UHD y la memoria DDR4 ejecutan bien Home Assistant y un modelo local pequeño. Como su única ranura SO-DIMM llega a 32 GB, tiene más margen que rivales limitados a 16 GB como el EQ14 — pero la DDR4 de un solo canal y la falta de NPU siguen haciendo lento todo lo que supere a un modelo pequeño, y los precios de la DDR4 han subido en 2026, así que comprueba el precio actual de un SO-DIMM de 32 GB antes de contar con esa ampliación. Con un precio de tienda oficial en EE. UU. de 329,99 USD para 16 GB / 512 GB (precio normal 439,99 USD, disponibilidad poco clara en la tienda), es un hub de Home Assistant, no una máquina para LLM.',
         bullets: [
           'CPU: Intel N150 — 4 núcleos / 4 hilos, GPU Intel UHD (24 EU), sin NPU',
           'RAM: DDR4-3200, una sola ranura SO-DIMM, ampliable a 32 GB (reemplazable, no soldada — pero no existe una versión de fábrica con 32 GB)',
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Categoría: 'Expansión de almacenamiento', Puntuación: '9/10', 'Por qué': 'NVMe (hasta 4 TB) más un SATA M.2 aparte (hasta 2 TB)' },
           { Categoría: 'Red', Puntuación: '5/10', 'Por qué': 'Un solo puerto 2.5GbE y sin USB-C — aquí el EQ14 gana' },
           { Categoría: 'Ruido', Puntuación: '9/10', 'Por qué': 'Ventilador pequeño, poca carga térmica en cargas de trabajo mayormente en reposo' },
-          { Categoría: 'Relación calidad-precio', Puntuación: '7/10', 'Por qué': '329,99 USD de catálogo, por debajo de los 389 USD del EQ14; stock poco claro' },
+          { Categoría: 'Relación calidad-precio', Puntuación: '7/10', 'Por qué': '329,99 USD en oferta, por debajo de los 389 USD del EQ14 (el precio normal de 439,99 USD está por encima); stock poco claro' },
           { Categoría: 'Uso como servidor 24/7', Puntuación: '9/10', 'Por qué': 'El bajo consumo y una térmica aceptable hacen barato tenerlo siempre encendido' },
           { Categoría: 'Global', Puntuación: '7.6/10', 'Por qué': 'Un concentrador Home Assistant sólido que puede tantear la IA local pequeña — no es una caja de IA' },
         ],
@@ -1382,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto — Para quién es',
         content:
-          '**Compra el GMKtec G3 Plus si quieres una caja Home Assistant de bajo consumo, y valoras una ranura de RAM reemplazable que llega a 32 GB.** Al precio de catálogo oficial de 329,99 USD en 16 GB / 512 GB cuesta menos que el Beelink EQ14 (389 USD) y tiene el techo de RAM más alto. No esperes un asistente local rápido — el Intel N150 con DDR4 de un solo canal solo maneja modelos pequeños.\n\n**Por qué el G3 Plus es distinto: RAM ampliable.** El G3 Plus usa un SO-DIMM DDR4 reemplazable, con soporte hasta 32 GB. Esto importa en un servidor de Home Assistant porque la misma máquina puede alojar más adelante más complementos, una base de datos y algo más de contexto de IA local a medida que crece tu instalación — sin comprar una máquina nueva.\n\n**El GMKtec G3 Plus no es el mejor ordenador de IA local. Es uno de los mejores ordenadores Home Assistant de bajo consumo que también puede ejecutar IA local.** Si quieres dos puertos de red, el Beelink EQ14 es el mejor concentrador para eso. Si quieres velocidad de IA local real, sube a una caja Ryzen como el SER8.',
+          '**Compra el GMKtec G3 Plus si quieres una caja Home Assistant de bajo consumo, y valoras una ranura de RAM reemplazable que llega a 32 GB.** Al precio de tienda oficial de 329,99 USD en 16 GB / 512 GB cuesta menos que el Beelink EQ14 (389 USD) y tiene el techo de RAM más alto. Es un precio de oferta: el normal de 439,99 USD supera los 389 USD del EQ14. No esperes un asistente local rápido — el Intel N150 con DDR4 de un solo canal solo maneja modelos pequeños.\n\n**Por qué el G3 Plus es distinto: RAM ampliable.** El G3 Plus usa un SO-DIMM DDR4 reemplazable, con soporte hasta 32 GB. Esto importa en un servidor de Home Assistant porque la misma máquina puede alojar más adelante más complementos, una base de datos y algo más de contexto de IA local a medida que crece tu instalación — sin comprar una máquina nueva.\n\n**El GMKtec G3 Plus no es el mejor ordenador de IA local. Es uno de los mejores ordenadores Home Assistant de bajo consumo que también puede ejecutar IA local.** Si quieres dos puertos de red, el Beelink EQ14 es el mejor concentrador para eso. Si quieres velocidad de IA local real, sube a una caja Ryzen como el SER8.',
         affiliateLinks: [
           { label: 'Consultar precio actual — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)' },
         ],
@@ -1391,14 +1391,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'Qué configuración comprar',
         content:
-          '**El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. ofrecía una sola configuración del G3 Plus: 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD). No existe versión de fábrica con 32 GB; es una ampliación que instalas tú.** La ficha del producto marcaba la opción como agotada o no disponible, mientras que la página de colección mostraba el producto en stock. Es un precio de catálogo de EE. UU.; en tu país puede variar y no se verificaron precios de terceros — confirma siempre el precio actual antes de comprar.',
-        columns: ['Configuración', 'Precio catálogo oficial', 'Mejor para'],
+          '**El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. ofrecía una sola configuración del G3 Plus: 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD). No existe versión de fábrica con 32 GB; es una ampliación que instalas tú.** La ficha del producto marcaba la opción como agotada o no disponible, mientras que la página de colección mostraba el producto en stock. Es un precio de tienda de EE. UU.; en tu país puede variar y no se verificaron precios de terceros — confirma siempre el precio actual antes de comprar.',
+        columns: ['Configuración', 'Precio de tienda oficial', 'Mejor para'],
         rows: [
-          { Configuración: 'Barebone (sin RAM/SSD/SO)', 'Precio catálogo oficial': 'No listado — consulta la oferta actual', 'Mejor para': 'Solo si ya tienes un SO-DIMM DDR4 y un SSD NVMe — si no, las versiones preconfiguradas salen más a cuenta' },
-          { Configuración: '8 GB / 256 GB', 'Precio catálogo oficial': 'No aparece en la tienda oficial', 'Mejor para': 'Solo Home Assistant, con muy poca carga de complementos; sáltatela si piensas probar algo de IA local' },
-          { Configuración: '16 GB / 512 GB', 'Precio catálogo oficial': '329,99 USD (precio normal 439,99 USD)', 'Mejor para': '**Recomendada para la mayoría** — Home Assistant, Docker, AdGuard, MQTT, Node-RED y un modelo local 1B–4B' },
-          { Configuración: '16 GB / 1 TB', 'Precio catálogo oficial': 'No verificado — consulta la oferta actual', 'Mejor para': 'Igual, con más margen de almacenamiento — útil si vas a grabar cámaras con Frigate' },
-          { Configuración: '32 GB (SO-DIMM DDR4 autoinstalado)', 'Precio catálogo oficial': 'Precio del módulo no verificado — consulta la oferta actual', 'Mejor para': 'Solo si te importa probar IA local — comprueba el precio de la RAM antes, cambia rápido' },
+          { Configuración: 'Barebone (sin RAM/SSD/SO)', 'Precio de tienda oficial': 'No listado — consulta la oferta actual', 'Mejor para': 'Solo si ya tienes un SO-DIMM DDR4 y un SSD NVMe — si no, las versiones preconfiguradas salen más a cuenta' },
+          { Configuración: '8 GB / 256 GB', 'Precio de tienda oficial': 'No aparece en la tienda oficial', 'Mejor para': 'Solo Home Assistant, con muy poca carga de complementos; sáltatela si piensas probar algo de IA local' },
+          { Configuración: '16 GB / 512 GB', 'Precio de tienda oficial': '329,99 USD (precio normal 439,99 USD)', 'Mejor para': '**Recomendada para la mayoría** — Home Assistant, Docker, AdGuard, MQTT, Node-RED y un modelo local 1B–4B' },
+          { Configuración: '16 GB / 1 TB', 'Precio de tienda oficial': 'No verificado — consulta la oferta actual', 'Mejor para': 'Igual, con más margen de almacenamiento — útil si vas a grabar cámaras con Frigate' },
+          { Configuración: '32 GB (SO-DIMM DDR4 autoinstalado)', 'Precio de tienda oficial': 'Precio del módulo no verificado — consulta la oferta actual', 'Mejor para': 'Solo si te importa probar IA local — comprueba el precio de la RAM antes, cambia rápido' },
         ],
         items: [
           '**Esta es la configuración que compraría PromptQuorum:** la versión preconfigurada de 16 GB / 512 GB — es el mejor equilibrio de margen para Home Assistant más un modelo local pequeño, sin tener que conseguir ni instalar la RAM tú mismo.',
@@ -1412,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus frente al Beelink EQ14 — ¿cuál comprar?',
-        content: '**Ambos usan el mismo Intel N150; con los precios de catálogo oficiales, el G3 Plus (329,99 USD en 16 GB / 512 GB) cuesta menos que el EQ14 (389 USD en 16 GB / 500 GB) — la decisión enfrenta techo de RAM y precio con la conectividad de red.**',
+        content: '**Ambos usan el mismo Intel N150; con los precios de tienda oficiales, el G3 Plus (329,99 USD en 16 GB / 512 GB) cuesta en oferta menos que el EQ14 (389 USD en 16 GB / 500 GB), pero más a precio normal (439,99 USD) — la decisión enfrenta techo de RAM y precio con la conectividad de red.**',
         columns: ['Característica', 'G3 Plus', 'Beelink EQ14', 'Ganador'],
         rows: [
           { Característica: 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', Ganador: 'Empate' },
@@ -1420,13 +1420,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Característica: 'Ethernet', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', Ganador: 'EQ14' },
           { Característica: 'USB-C', 'G3 Plus': 'No tiene', 'Beelink EQ14': 'Sí (10 Gbps, solo datos)', Ganador: 'EQ14' },
           { Característica: 'Almacenamiento', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe (PCIe 3.0)', Ganador: 'Depende del uso' },
-          { Característica: 'Consumo en reposo', 'G3 Plus': '6 W TDP (mismo chip)', 'Beelink EQ14': '6 W TDP (mismo chip)', Ganador: 'Empate' },
-          { Característica: 'Precio de catálogo oficial', 'G3 Plus': '329,99 USD (16 GB / 512 GB)', 'Beelink EQ14': '389 USD (16 GB / 500 GB, reserva)', Ganador: 'G3 Plus (catálogo más bajo)' },
+          { Característica: 'TDP de la CPU', 'G3 Plus': '6 W TDP (mismo chip)', 'Beelink EQ14': '6 W TDP (mismo chip)', Ganador: 'Empate' },
+          { Característica: 'Precio de tienda oficial', 'G3 Plus': '329,99 USD (16 GB / 512 GB)', 'Beelink EQ14': '389 USD (16 GB / 500 GB, reserva)', Ganador: 'G3 Plus solo en oferta' },
           { Característica: 'Mejor para', 'G3 Plus': 'RAM ampliable, instalaciones con una sola LAN', 'Beelink EQ14': 'Home Assistant con mucha carga de red, por ejemplo como caja secundaria junto al router', Ganador: 'Depende de tu prioridad' },
         ],
         items: [
-          '**Nuestra elección:** elige el G3 Plus si valoras el margen de RAM y el precio de catálogo más bajo y no necesitas un segundo puerto Ethernet. Elige el EQ14 si necesitas dos puertos 2.5GbE o un puerto USB-C — mira el [análisis completo del Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review).',
-          'Ninguna de las dos cajas supera claramente a la otra en Home Assistant ni en rendimiento de IA con modelos pequeños — la CPU y la iGPU son idénticas. Los precios de catálogo son de EE. UU.; los precios en tu país pueden variar, así que compara siempre el precio en vivo antes de decidir.',
+          '**Nuestra elección:** elige el G3 Plus si valoras el margen de RAM y el precio de oferta actual y no necesitas un segundo puerto Ethernet. Elige el EQ14 si necesitas dos puertos 2.5GbE o un puerto USB-C — mira el [análisis completo del Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review).',
+          'Ninguna de las dos cajas supera claramente a la otra en Home Assistant ni en rendimiento de IA con modelos pequeños — la CPU y la iGPU son idénticas. Los precios de tienda son de EE. UU.; los precios en tu país pueden variar, así que compara siempre el precio en vivo antes de decidir.',
         ],
         affiliateLinks: [
           { label: 'Comparar precios actuales →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC' },
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificación': 'TDP', 'GMKtec G3 Plus (N150)': '6 W TDP; pruebas: ~9–14 W reposo, ~21–32 W carga' },
           { 'Especificación': 'Dimensiones', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm, ~361 g' },
           { 'Especificación': 'SO', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro (compatible con Linux/Home Assistant OS)' },
-          { 'Especificación': 'Precio de catálogo oficial (EE. UU.)', 'GMKtec G3 Plus (N150)': '329,99 USD (16 GB / 512 GB), normal 439,99 USD' },
+          { 'Especificación': 'Precio de tienda oficial (EE. UU.)', 'GMKtec G3 Plus (N150)': '329,99 USD (16 GB / 512 GB), normal 439,99 USD' },
         ],
         items: [
           'Dos ranuras de almacenamiento — una NVMe (PCIe 3.0) y una SATA (M.2 2242) — permiten un disco de sistema rápido más almacenamiento masivo.',
@@ -1541,14 +1541,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Los precios cambian — consulta el precio actual en vez de fiarte de una cifra fija.** Precio de la tienda oficial de EE. UU. el 13 de diciembre de 2026: 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD).',
         columns: ['Señal', 'Orientación'],
         rows: [
-          { Señal: 'Buen precio', Orientación: 'Al precio de catálogo oficial o por debajo' },
-          { Señal: 'Precio razonable', Orientación: 'Algo por encima del catálogo, en un vendedor con stock y condiciones de devolución claras' },
-          { Señal: 'Demasiado caro', Orientación: 'Muy por encima del precio de catálogo oficial — espera o compara con el EQ14 (389 USD de catálogo)' },
+          { Señal: 'Buen precio', Orientación: 'Al precio de tienda oficial o por debajo' },
+          { Señal: 'Precio razonable', Orientación: 'Algo por encima del precio de tienda, en un vendedor con stock y condiciones de devolución claras' },
+          { Señal: 'Demasiado caro', Orientación: 'Muy por encima del precio de tienda oficial — espera o compara con el EQ14 (389 USD)' },
         ],
         items: [
           'Confirma la RAM y la capacidad de almacenamiento de la referencia exacta — y que puedes ampliar el SO-DIMM a 32 GB si quieres ese margen.',
           'La disponibilidad en la tienda oficial no estaba clara, así que revisa bien cualquier anuncio con stock: vendedor, configuración exacta de RAM/SSD y condiciones de devolución.',
-          'Envío, impuestos y disponibilidad: el equipo se fabrica en China y las reglas de importación cambiaron en 2025–2026 (fin de la exención de minimis de EE. UU. bajo 800 $ y del umbral libre de aranceles de 150 € de la UE) — compara el precio final al pagar, no solo el de catálogo.',
+          'Envío, impuestos y disponibilidad: el equipo se fabrica en China y las reglas de importación cambiaron en 2025–2026 (fin de la exención de minimis de EE. UU. bajo 800 $ y del umbral libre de aranceles de 150 € de la UE) — compara el precio final al pagar, no solo el de la tienda.',
         ],
         affiliateLinks: [
           { label: 'Consulta el precio de hoy del G3 Plus →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)' },
@@ -1560,8 +1560,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Para una caja Home Assistant con N150, el G3 Plus y el Beelink EQ14 son las dos opciones. Por encima de esa clase, la decisión cambia.**',
         items: [
           '**Necesitas RAM ampliable en una caja N150 →** el GMKtec G3 Plus (esta página).',
-          '**Necesitas Ethernet doble o USB-C →** [Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review) — misma CPU N150, limitada a 16 GB, precio de catálogo oficial 389 USD.',
-          '**Quieres IA local 7B rápida →** [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, precio de catálogo oficial 799 USD para la configuración de 24 GB / 1 TB, un salto real en velocidad de IA.',
+          '**Necesitas Ethernet doble o USB-C →** [Beelink EQ14](/es/smart-home/beelink-eq14-local-ai-review) — misma CPU N150, limitada a 16 GB, precio de tienda oficial 389 USD.',
+          '**Quieres IA local 7B rápida →** [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, precio de tienda oficial 799 USD para la configuración de 24 GB / 1 TB, un salto real en velocidad de IA.',
           '**Quieres IA local seria o modelos más grandes →** [Minisforum UM890 Pro](/es/smart-home/minisforum-um890-pro-local-ai-review) (Ryzen 9, 2.5GbE doble, puerto eGPU) o [GEEKOM A9 Max](/es/smart-home/geekom-a9-max-local-ai-review) (techo de 128 GB de RAM).',
           '¿Sigues comparando? Empieza por el [resumen de los mejores mini PC para Home Assistant + IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
@@ -1673,11 +1673,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec G3 Plus N150 レビュー（2026）：RAM増設可能な Home Assistant + ローカルAI向けミニPCか？',
     seoTitle: 'GMKtec G3 Plus N150レビュー2026：HA向け',
     intro:
-      'GMKtec NucBox G3 Plus（Intel N150、シングルチャネル DDR4 は32 GBまで増設可能）は、ローカル優先のスマートホーム向けに作られたエントリー向けミニPCです。2026年12月13日時点で、GMKtec 米国公式ストアは 16 GB／512 GB 構成を329.99ドル（通常価格439.99ドル）で掲載していました。商品ページではこの選択肢が売り切れまたは利用不可と表示される一方、ストアのコレクションページでは在庫ありと表示されていました（米国の定価のため、日本での価格は異なる場合があります）。Home Assistant と小型ローカルモデルを動かせます。一部のライバルに対する明確な利点は、RAM がオンボード実装ではなく交換可能な SO-DIMM である点です。このレビューではメーカーおよび独立系情報源に照らして仕様を検証し、ローカルLLMの速度について正直な期待値を示したうえで、Beelink EQ14 や Ryzen 系の上位機種と直接スコアを比較します。',
+      'GMKtec NucBox G3 Plus（Intel N150、シングルチャネル DDR4 は32 GBまで増設可能）は、ローカル優先のスマートホーム向けに作られたエントリー向けミニPCです。2026年12月13日時点で、GMKtec 米国公式ストアは 16 GB／512 GB 構成を329.99ドル（通常価格439.99ドル）で掲載していました。商品ページではこの選択肢が売り切れまたは利用不可と表示される一方、ストアのコレクションページでは在庫ありと表示されていました（米国のストア価格のため、日本での価格は異なる場合があります）。Home Assistant と小型ローカルモデルを動かせます。一部のライバルに対する明確な利点は、RAM がオンボード実装ではなく交換可能な SO-DIMM である点です。このレビューではメーカーおよび独立系情報源に照らして仕様を検証し、ローカルLLMの速度について正直な期待値を示したうえで、Beelink EQ14 や Ryzen 系の上位機種と直接スコアを比較します。',
     metaDescription:
-      'GMKtec G3 Plus N150 レビュー2026：公式定価、スコアカード、構成ガイド、EQ14との直接比較。RAM 増設可能な Home Assistant 機の解説。',
+      'GMKtec G3 Plus N150 レビュー2026：公式ストア価格、スコアカード、構成ガイド、EQ14との直接比較。RAM 増設可能な Home Assistant 機の解説。',
     twitterDescription:
-      'GMKtec G3 Plus（2026）：Intel N150、DDR4 は32 GBまで増設可能（オンボードではない）、16 GB / 512 GB の公式定価329.99ドル。スコア、構成の選び方、Beelink EQ14 に勝る点と劣る点。',
+      'GMKtec G3 Plus（2026）：Intel N150、DDR4 は32 GBまで増設可能（オンボードではない）、16 GB / 512 GB の公式ストア価格329.99ドル。スコア、構成の選び方、Beelink EQ14 に勝る点と劣る点。',
     readTime: '9分で読める',
     educationalLevel: 'Beginner',
     audience: 'Home Assistant と小型ローカルモデルを動かすユーザー',
@@ -1697,13 +1697,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'GMKtec G3 Plus は Home Assistant とローカルAIに向いていますか？',
         answer:
-          'Home Assistant には向いていますが、AI には現実的な制約があります。Intel N150（4コア）、Intel UHD グラフィックス、DDR4 メモリで Home Assistant と小型ローカルモデルは快適に動きます。単一の SO-DIMM スロットが 32 GB まで対応するため、EQ14 など16 GB上限のライバルより余裕がありますが、シングルチャネル DDR4 と NPU の非搭載により、小型モデルを超えるものはやはり低速です。さらに、2026年は DDR4 メモリ価格が上昇しているため、増設前に 32 GB SO-DIMM の現在価格を確認してください。16 GB／512 GB の米国公式定価は329.99ドル（通常価格439.99ドル、ストアの在庫状況は不明確）で、Home Assistant のハブであり、LLM 専用機ではありません。',
+          'Home Assistant には向いていますが、AI には現実的な制約があります。Intel N150（4コア）、Intel UHD グラフィックス、DDR4 メモリで Home Assistant と小型ローカルモデルは快適に動きます。単一の SO-DIMM スロットが 32 GB まで対応するため、EQ14 など16 GB上限のライバルより余裕がありますが、シングルチャネル DDR4 と NPU の非搭載により、小型モデルを超えるものはやはり低速です。さらに、2026年は DDR4 メモリ価格が上昇しているため、増設前に 32 GB SO-DIMM の現在価格を確認してください。16 GB／512 GB の米国公式ストア価格は329.99ドル（通常価格439.99ドル、ストアの在庫状況は不明確）で、Home Assistant のハブであり、LLM 専用機ではありません。',
         bullets: [
           'CPU：Intel N150 — 4コア / 4スレッド、Intel UHD グラフィックス（24 EU）、NPU なし',
           'RAM：DDR4-3200、SO-DIMM スロット×1、32 GB まで増設可（交換可能、オンボード実装ではない — ただし工場出荷の32 GB SKUは存在しない）',
           'ローカルLLM（仕様からの推定）：1B〜4B は高速；7〜8B は使えるが低速；それ以上はこの機では非対応',
           'ポート：デュアルHDMI（デュアル 4K/60）、2.5GbE ×1、Wi-Fi 6 — USB-C なし',
-          '米国公式定価：329.99ドル（16 GB / 512 GB、通常439.99ドル）、在庫状況は不明確',
+          '米国公式ストア価格：329.99ドル（16 GB / 512 GB、通常439.99ドル）、在庫状況は不明確',
         ],
         updatedDate: '2026-12',
       },
@@ -1752,7 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ゲーム性能が欲しい',
         ],
         affiliateLinks: [
-          { label: 'GMKtecの価格を確認 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式定価、16 GB / 512 GB）' },
+          { label: 'GMKtecの価格を確認 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式ストア価格、16 GB / 512 GB）' },
           { label: 'G3 Plus と EQ14 を比較 →', url: '#vs-eq14', productName: 'Beelink EQ14 比較', productCategory: 'Mini PC' },
         ],
       },
@@ -1771,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'カテゴリ': 'ストレージ拡張', 'スコア': '9/10', '理由': 'NVMe（最大4 TB）に加え、独立した SATA M.2（最大2 TB）' },
           { 'カテゴリ': 'ネットワーク', 'スコア': '5/10', '理由': '2.5GbE ポート1つのみ、USB-C なし — EQ14 に劣る' },
           { 'カテゴリ': '静音性', 'スコア': '9/10', '理由': 'ファンが小さく、アイドル中心のハブ用途では発熱も少ない' },
-          { 'カテゴリ': 'コスパ', 'スコア': '7/10', '理由': '定価329.99ドルは EQ14 の389ドルより安い。ストアの在庫状況は不明確' },
+          { 'カテゴリ': 'コスパ', 'スコア': '7/10', '理由': 'ストア価格329.99ドルのセール価格は EQ14 の389ドルより安い（通常価格439.99ドルはそれより高い）。ストアの在庫状況は不明確' },
           { 'カテゴリ': '24時間365日運用', 'スコア': '9/10', '理由': '低消費電力とまずまずの熱設計で、常時稼働の運用コストが低い' },
           { 'カテゴリ': '総合', 'スコア': '7.6/10', '理由': '小型ローカルAIも試せる、堅実な Home Assistant ハブ — AI機ではない' },
         ],
@@ -1795,23 +1795,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論 — 誰に向くか',
         content:
-          '**低消費電力の Home Assistant 機が欲しく、32 GB まで対応する交換可能な RAM スロットを重視するなら、GMKtec G3 Plus を選んでください。**16 GB / 512 GB の公式定価329.99ドルは Beelink EQ14 の389ドルより安く、RAM の上限も上です。高速なローカルアシスタントは期待しないでください — シングルチャネル DDR4 の Intel N150 は小型モデルしか扱えません。\n\n**G3 Plus が他機種と違う点：増設可能な RAM。** G3 Plus は交換可能な DDR4 SO-DIMM を採用し、最大 32 GB に対応します。これは Home Assistant サーバーにとって重要な意味を持ちます。同じマシンをそのまま使い続けながら、後からアドオンやデータベース、ローカルAIのコンテキストを少し増やせるからです — 新しいマシンを買い直す必要がありません。\n\n**GMKtec G3 Plus は最良のローカルAI用コンピューターではありません。ローカルAIも動かせる、優れた低消費電力 Home Assistant コンピューターの一つです。** ネットワークポートが2つ欲しいなら Beelink EQ14 の方が優れたハブです。本物のローカルAI速度が欲しいなら SER8 のような Ryzen 機へ移行してください。',
+          '**低消費電力の Home Assistant 機が欲しく、32 GB まで対応する交換可能な RAM スロットを重視するなら、GMKtec G3 Plus を選んでください。**16 GB / 512 GB の公式ストア価格329.99ドルは Beelink EQ14 の389ドルより安く、RAM の上限も上です。ただしこれはセール価格で、通常価格439.99ドルは EQ14 の389ドルより高くなります。高速なローカルアシスタントは期待しないでください — シングルチャネル DDR4 の Intel N150 は小型モデルしか扱えません。\n\n**G3 Plus が他機種と違う点：増設可能な RAM。** G3 Plus は交換可能な DDR4 SO-DIMM を採用し、最大 32 GB に対応します。これは Home Assistant サーバーにとって重要な意味を持ちます。同じマシンをそのまま使い続けながら、後からアドオンやデータベース、ローカルAIのコンテキストを少し増やせるからです — 新しいマシンを買い直す必要がありません。\n\n**GMKtec G3 Plus は最良のローカルAI用コンピューターではありません。ローカルAIも動かせる、優れた低消費電力 Home Assistant コンピューターの一つです。** ネットワークポートが2つ欲しいなら Beelink EQ14 の方が優れたハブです。本物のローカルAI速度が欲しいなら SER8 のような Ryzen 機へ移行してください。',
         affiliateLinks: [
-          { label: '現在の価格を確認 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式定価、16 GB / 512 GB）' },
+          { label: '現在の価格を確認 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式ストア価格、16 GB / 512 GB）' },
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: 'どの構成を選ぶべきか',
         content:
-          '**2026年12月13日時点で、GMKtec 米国公式ストアが扱う G3 Plus の構成は 16 GB / 512 GB の1つで、329.99ドル（通常価格439.99ドル）でした。工場出荷の32 GB SKUはなく、自分で増設する形になります。** 商品ページではこの選択肢が売り切れまたは利用不可と表示される一方、コレクションページでは在庫ありと表示されていました。米国の定価であり、日本での価格は異なる場合があります。第三者販売店の価格は確認していないため、購入前に必ず現在の価格を確認してください。',
-        columns: ['構成', '公式定価', '向いている人'],
+          '**2026年12月13日時点で、GMKtec 米国公式ストアが扱う G3 Plus の構成は 16 GB / 512 GB の1つで、329.99ドル（通常価格439.99ドル）でした。工場出荷の32 GB SKUはなく、自分で増設する形になります。** 商品ページではこの選択肢が売り切れまたは利用不可と表示される一方、コレクションページでは在庫ありと表示されていました。米国のストア価格であり、日本での価格は異なる場合があります。第三者販売店の価格は確認していないため、購入前に必ず現在の価格を確認してください。',
+        columns: ['構成', '公式ストア価格', '向いている人'],
         rows: [
-          { '構成': 'バレボーン（RAM/SSD/OS なし）', '公式定価': '掲載なし — 現在の掲載を確認', '向いている人': 'すでに DDR4 SO-DIMM と NVMe SSD を持っている場合のみ — それ以外は構成済みSKUの方が割安' },
-          { '構成': '8 GB / 256 GB', '公式定価': '公式ストアに掲載なし', '向いている人': 'Home Assistant 専用、アドオンは軽め；ローカルAIを少しでも試すなら見送りを' },
-          { '構成': '16 GB / 512 GB', '公式定価': '329.99ドル（通常439.99ドル）', '向いている人': '**大半の人におすすめ** — Home Assistant、Docker、AdGuard、MQTT、Node-RED、そして小型の 1B〜4B ローカルモデル' },
-          { '構成': '16 GB / 1 TB', '公式定価': '未確認 — 現在の掲載を確認', '向いている人': '上記と同じで、ストレージにより余裕がある構成 — Frigate のカメラ録画を追加するなら価値あり' },
-          { '構成': '32 GB（DDR4 SO-DIMM 自己増設）', '公式定価': 'モジュール価格は未確認 — 現在の掲載を確認', '向いている人': 'ローカルAIの実験を重視する人のみ — 変動が速いので、決める前に RAM の価格を確認すること' },
+          { '構成': 'バレボーン（RAM/SSD/OS なし）', '公式ストア価格': '掲載なし — 現在の掲載を確認', '向いている人': 'すでに DDR4 SO-DIMM と NVMe SSD を持っている場合のみ — それ以外は構成済みSKUの方が割安' },
+          { '構成': '8 GB / 256 GB', '公式ストア価格': '公式ストアに掲載なし', '向いている人': 'Home Assistant 専用、アドオンは軽め；ローカルAIを少しでも試すなら見送りを' },
+          { '構成': '16 GB / 512 GB', '公式ストア価格': '329.99ドル（通常439.99ドル）', '向いている人': '**大半の人におすすめ** — Home Assistant、Docker、AdGuard、MQTT、Node-RED、そして小型の 1B〜4B ローカルモデル' },
+          { '構成': '16 GB / 1 TB', '公式ストア価格': '未確認 — 現在の掲載を確認', '向いている人': '上記と同じで、ストレージにより余裕がある構成 — Frigate のカメラ録画を追加するなら価値あり' },
+          { '構成': '32 GB（DDR4 SO-DIMM 自己増設）', '公式ストア価格': 'モジュール価格は未確認 — 現在の掲載を確認', '向いている人': 'ローカルAIの実験を重視する人のみ — 変動が速いので、決める前に RAM の価格を確認すること' },
         ],
         items: [
           '**PromptQuorumが買うならこの構成：** 16 GB / 512 GB の構成済みSKU — 自分で RAM を調達・取り付ける必要なく、Home Assistant と小型ローカルモデルにとって余裕のバランスが最も良い選択です。',
@@ -1819,13 +1819,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '公式ストアの在庫状況は不明確でした。第三者の出品（Amazon など）は確認しておらず、内容が異なる場合があります。購入前に販売元、RAM/SSD の正確な構成、返品条件を確認してください。',
         ],
         affiliateLinks: [
-          { label: '16GB/512GBの価格を見る →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式定価、16 GB / 512 GB）' },
+          { label: '16GB/512GBの価格を見る →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式ストア価格、16 GB / 512 GB）' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus 対 Beelink EQ14 — どちらを買うべきか',
-        content: '**両者とも同じ Intel N150 を使用し、公式定価では G3 Plus（16 GB / 512 GB が329.99ドル）が EQ14（16 GB / 500 GB が389ドル）より安価です。決め手は RAM の上限と価格か、ネットワークかです。**',
+        content: '**両者とも同じ Intel N150 を使用し、公式ストア価格では G3 Plus（16 GB / 512 GB が329.99ドル）が EQ14（16 GB / 500 GB が389ドル）よりセール価格では安価ですが、通常価格439.99ドルは高くなります。決め手は RAM の上限と価格か、ネットワークかです。**',
         columns: ['機能', 'G3 Plus', 'Beelink EQ14', '優位'],
         rows: [
           { '機能': 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', '優位': '同等' },
@@ -1833,14 +1833,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '機能': 'イーサネット', 'G3 Plus': '2.5GbE ×1', 'Beelink EQ14': '2.5GbE ×2', '優位': 'EQ14' },
           { '機能': 'USB-C', 'G3 Plus': 'なし', 'Beelink EQ14': 'あり（10 Gbps、データのみ）', '優位': 'EQ14' },
           { '機能': 'ストレージ', 'G3 Plus': 'NVMe ×1 + SATA M.2 ×1', 'Beelink EQ14': 'NVMe（PCIe 3.0）×2', '優位': '用途による' },
-          { '機能': 'アイドル消費電力', 'G3 Plus': 'TDP 6 W（同一チップ）', 'Beelink EQ14': 'TDP 6 W（同一チップ）', '優位': '同等' },
-          { '機能': '公式定価', 'G3 Plus': '329.99ドル（16 GB / 512 GB）', 'Beelink EQ14': '389ドル（16 GB / 500 GB、予約注文）', '優位': 'G3 Plus（定価が低い）' },
+          { '機能': 'CPU TDP', 'G3 Plus': 'TDP 6 W（同一チップ）', 'Beelink EQ14': 'TDP 6 W（同一チップ）', '優位': '同等' },
+          { '機能': '公式ストア価格', 'G3 Plus': '329.99ドル（16 GB / 512 GB）', 'Beelink EQ14': '389ドル（16 GB / 500 GB、予約注文）', '優位': 'セール時のみ G3 Plus' },
           { '機能': '向いている用途', 'G3 Plus': '増設可能なRAM、単一LAN構成', 'Beelink EQ14': 'ネットワーク重視のHome Assistant、例えばルーター隣接の副系ボックスとして', '優位': '優先事項による' },
         ],
         items: [
-          '**おすすめ：** RAM の余裕と低い定価を重視し、2つ目のイーサネットが不要なら G3 Plus を選びましょう。2.5GbE ×2 や USB-C が必要なら EQ14 です。詳しくは [Beelink EQ14 の完全レビュー](/ja/smart-home/beelink-eq14-local-ai-review) をご覧ください。',
+          '**おすすめ：** RAM の余裕と現在のセール価格を重視し、2つ目のイーサネットが不要なら G3 Plus を選びましょう。2.5GbE ×2 や USB-C が必要なら EQ14 です。詳しくは [Beelink EQ14 の完全レビュー](/ja/smart-home/beelink-eq14-local-ai-review) をご覧ください。',
           'Home Assistant や小型モデルのAI性能では、CPU と iGPU が同一のためどちらも大きく変わりません。',
-          '上記は米国公式ストアの定価です。日本国内の価格は販売チャネルによって差が大きくなりやすいため、購入前に現在の価格を確認してください。',
+          '上記は米国公式ストアのストア価格です。日本国内の価格は販売チャネルによって差が大きくなりやすいため、購入前に現在の価格を確認してください。',
         ],
         affiliateLinks: [
           { label: '現在の価格を比較 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC' },
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'TDP', 'GMKtec G3 Plus (N150)': 'TDP 6 W。実測：アイドル約9〜14 W、負荷約21〜32 W' },
           { '項目': '寸法', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm、約361 g' },
           { '項目': 'OS', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro（Linux/Home Assistant OS に対応）' },
-          { '項目': '公式定価（米国）', 'GMKtec G3 Plus (N150)': '329.99ドル（16 GB / 512 GB）、通常439.99ドル' },
+          { '項目': '公式ストア価格（米国）', 'GMKtec G3 Plus (N150)': '329.99ドル（16 GB / 512 GB）、通常439.99ドル' },
         ],
         items: [
           'ストレージスロットは2つ — NVMe（PCIe 3.0）と SATA（M.2 2242）— で、高速な OS ドライブと大容量ストレージを両立できます。',
@@ -1934,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**G3 Plus は EQ14 に対し、ネットワークをメモリ余裕と引き換えにしています。** バランスの取れた見方を以下に示します。',
         items: [
           '**長所**',
-          'RAM、SSD、Windows 11 Pro を搭載して出荷（16 GB / 512 GB の公式定価329.99ドル）',
+          'RAM、SSD、Windows 11 Pro を搭載して出荷（16 GB / 512 GB の公式ストア価格329.99ドル）',
           '交換可能な DDR4 SO-DIMM で 32 GB まで増設可 — 16 GB 上限のライバルより余裕あり',
           'ストレージスロット2つ：NVMe に加え、大容量用の独立した SATA M.2',
           '省電力：TDP 6 W のチップで、24時間稼働も低コスト',
@@ -1955,17 +1955,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**価格は変動します。固定の数字ではなく現在の価格を確認してください。** 2026年12月13日時点の米国公式ストア価格：16 GB / 512 GB が329.99ドル（通常439.99ドル）。',
         columns: ['シグナル', '目安'],
         rows: [
-          { 'シグナル': 'お買い得', '目安': '公式定価と同じかそれ以下' },
-          { 'シグナル': '妥当な価格', '目安': '在庫があり返品条件が明確な販売店で、定価をわずかに上回る程度' },
-          { 'シグナル': '割高', '目安': '公式定価を大きく上回る — 待つか EQ14（定価389ドル）と比較を' },
+          { 'シグナル': 'お買い得', '目安': '公式ストア価格と同じかそれ以下' },
+          { 'シグナル': '妥当な価格', '目安': '在庫があり返品条件が明確な販売店で、ストア価格をわずかに上回る程度' },
+          { 'シグナル': '割高', '目安': '公式ストア価格を大きく上回る — 待つか EQ14（ストア価格389ドル）と比較を' },
         ],
         items: [
           '購入する正確な SKU の RAM とストレージ容量を確認し、余裕が欲しい場合は SO-DIMM を 32 GB に増設できることも確認してください。',
           '公式ストアの在庫状況は不明確だったため、在庫ありの出品は販売元、RAM/SSD の正確な構成、返品条件をよく確認してください。',
-          '送料・税・在庫：本体は中国製で、輸入制度は2025〜2026年に変わりました（米国の800ドル未満のデミニミス免税と EU の150ユーロ免税枠が終了）。定価だけでなく、決済時の最終価格を比較してください。',
+          '送料・税・在庫：本体は中国製で、輸入制度は2025〜2026年に変わりました（米国の800ドル未満のデミニミス免税と EU の150ユーロ免税枠が終了）。ストア価格だけでなく、決済時の最終価格を比較してください。',
         ],
         affiliateLinks: [
-          { label: '今日のG3 Plus価格を確認 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式定価、16 GB / 512 GB）' },
+          { label: '今日のG3 Plus価格を確認 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329.99ドル（米国公式ストア価格、16 GB / 512 GB）' },
         ],
       },
       alternatives: {
@@ -1974,8 +1974,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**N150 の Home Assistant 機なら、G3 Plus と Beelink EQ14 が2大候補です。それを超えると判断基準が変わります。**',
         items: [
           '**N150 機で増設可能なRAMが必要 →** GMKtec G3 Plus（本ページ）。',
-          '**デュアルイーサネットや USB-C が必要 →** [Beelink EQ14](/ja/smart-home/beelink-eq14-local-ai-review) — 同じ N150 CPU、RAM は16 GB上限、公式定価389ドル。',
-          '**高速な 7B ローカルAIが欲しい →** [Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS、24 GB / 1 TB 構成の公式定価799ドル、AI速度で本物のステップアップ。',
+          '**デュアルイーサネットや USB-C が必要 →** [Beelink EQ14](/ja/smart-home/beelink-eq14-local-ai-review) — 同じ N150 CPU、RAM は16 GB上限、公式ストア価格389ドル。',
+          '**高速な 7B ローカルAIが欲しい →** [Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS、24 GB / 1 TB 構成の公式ストア価格799ドル、AI速度で本物のステップアップ。',
           '**本格的なローカルAIやより大きなモデルが欲しい →** [Minisforum UM890 Pro](/ja/smart-home/minisforum-um890-pro-local-ai-review)（Ryzen 9、デュアル 2.5GbE、eGPUポート）または [GEEKOM A9 Max](/ja/smart-home/geekom-a9-max-local-ai-review)（128 GB のRAM上限）。',
           'まだ比較中ですか？ [Home Assistant + ローカルAI 向けベストミニPCのまとめ](/ja/smart-home/best-mini-pc-home-assistant-local-ai) から始めてください。',
         ],
@@ -2086,11 +2086,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec G3 Plus N150 评测（2026）：Home Assistant + 本地 AI 迷你主机，内存可升级？',
     seoTitle: 'GMKtec G3 Plus N150评测2026：HA迷你主机',
     intro:
-      'GMKtec NucBox G3 Plus（Intel N150，单通道 DDR4 可升级至 32 GB）是一款面向本地优先智能家居的入门级迷你主机。2026年12月13日，GMKtec 美国官方商店将 16 GB / 512 GB 版本标价为 $329.99（原价 $439.99）；商品页面将该选项标记为售罄或不可购买，而商店的系列页面显示该产品有货（美国官网标价，各地价格可能不同）。它可运行 Home Assistant 和一个小型本地模型，并相比部分竞品有一个真正的优势：它的内存是可更换的 SO-DIMM，而非板载焊接。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 Beelink EQ14 以及 Ryzen 级升级主机做评分对比。',
+      'GMKtec NucBox G3 Plus（Intel N150，单通道 DDR4 可升级至 32 GB）是一款面向本地优先智能家居的入门级迷你主机。2026年12月13日，GMKtec 美国官方商店将 16 GB / 512 GB 版本的商店价定为 $329.99（原价 $439.99）；商品页面将该选项标记为售罄或不可购买，而商店的系列页面显示该产品有货（美国官网商店价，各地价格可能不同）。它可运行 Home Assistant 和一个小型本地模型，并相比部分竞品有一个真正的优势：它的内存是可更换的 SO-DIMM，而非板载焊接。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 Beelink EQ14 以及 Ryzen 级升级主机做评分对比。',
     metaDescription:
-      'GMKtec G3 Plus N150 评测 2026：官方标价、评分卡、配置指南，以及与 EQ14 的直接对比。内存可升级的 Home Assistant 主机。',
+      'GMKtec G3 Plus N150 评测 2026：官方商店价、评分卡、配置指南，以及与 EQ14 的直接对比。内存可升级的 Home Assistant 主机。',
     twitterDescription:
-      'GMKtec G3 Plus（2026）：Intel N150，DDR4 可升级至 32 GB（非板载焊接），16 GB / 512 GB 官方标价 $329.99。评分表、配置建议，以及相对 Beelink EQ14 的优劣。',
+      'GMKtec G3 Plus（2026）：Intel N150，DDR4 可升级至 32 GB（非板载焊接），16 GB / 512 GB 官方商店价 $329.99。评分表、配置建议，以及相对 Beelink EQ14 的优劣。',
     readTime: '阅读约9分钟',
     educationalLevel: 'Beginner',
     audience: '运行 Home Assistant 和小型本地模型的买家',
@@ -2105,18 +2105,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec g3 plus 对比 beelink eq14',
     ],
     leadAnswerBlock:
-      '**GMKtec G3 Plus（Intel N150，DDR4 可升级至 32 GB）是一款入门级迷你主机，可运行 Home Assistant 和小型 1B–8B 本地模型；美国官方商店的 16 GB / 512 GB 版本标价 $329.99（原价 $439.99），库存状态不明确。** PromptQuorum 基于厂商规格和独立评测来源的评估：综合 7.6/10。它的亮点是一个可更换的 SO-DIMM 插槽，最高支持 32 GB——比 Beelink EQ14 上限更高——不过它只有单个 2.5GbE 端口、没有 USB-C，而且 2026 年 DDR4 内存价格大幅上涨，改变了这项升级的经济性。→ [查看 GMKtec 当前价格](https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor)',
+      '**GMKtec G3 Plus（Intel N150，DDR4 可升级至 32 GB）是一款入门级迷你主机，可运行 Home Assistant 和小型 1B–8B 本地模型；美国官方商店的 16 GB / 512 GB 版本商店价 $329.99（原价 $439.99），库存状态不明确。** PromptQuorum 基于厂商规格和独立评测来源的评估：综合 7.6/10。它的亮点是一个可更换的 SO-DIMM 插槽，最高支持 32 GB——比 Beelink EQ14 上限更高——不过它只有单个 2.5GbE 端口、没有 USB-C，而且 2026 年 DDR4 内存价格大幅上涨，改变了这项升级的经济性。→ [查看 GMKtec 当前价格](https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor)',
     quickAnswerTop: {
       zh: {
         question: 'GMKtec G3 Plus 适合 Home Assistant 和本地 AI 吗？',
         answer:
-          '适合 Home Assistant，但 AI 有明确限制。Intel N150（4 核）、Intel UHD 核显和 DDR4 内存能很好地运行 Home Assistant 和小型本地模型。由于单 SO-DIMM 插槽可达 32 GB，它比 EQ14 这类上限 16 GB 的竞品有更多余量——但单通道 DDR4 和缺少 NPU 仍让超出小型模型的任务变慢，而且 2026 年 DDR4 内存价格上涨，指望这项升级前请先查看 32 GB SO-DIMM 的当前价格。16 GB / 512 GB 版本的美国官方标价为 $329.99（原价 $439.99，商店库存状态不明确），它是 Home Assistant 中枢，而不是运行 LLM 的主机。',
+          '适合 Home Assistant，但 AI 有明确限制。Intel N150（4 核）、Intel UHD 核显和 DDR4 内存能很好地运行 Home Assistant 和小型本地模型。由于单 SO-DIMM 插槽可达 32 GB，它比 EQ14 这类上限 16 GB 的竞品有更多余量——但单通道 DDR4 和缺少 NPU 仍让超出小型模型的任务变慢，而且 2026 年 DDR4 内存价格上涨，指望这项升级前请先查看 32 GB SO-DIMM 的当前价格。16 GB / 512 GB 版本的美国官方商店价为 $329.99（原价 $439.99，商店库存状态不明确），它是 Home Assistant 中枢，而不是运行 LLM 的主机。',
         bullets: [
           'CPU：Intel N150——4 核 / 4 线程，Intel UHD 核显（24 EU），无 NPU',
           '内存：DDR4-3200，单 SO-DIMM 插槽，可升级至 32 GB（可更换，非板载焊接——但没有出厂 32 GB 版本）',
           '本地 LLM（据规格估算）：1B–4B 运行快速；7–8B 可用但慢；超出此范围不建议',
           '端口：双 HDMI（双 4K/60）、单 2.5GbE、Wi-Fi 6——无 USB-C',
-          '美国官方标价：$329.99（16 GB / 512 GB，原价 $439.99），库存状态不明确',
+          '美国官方商店价：$329.99（16 GB / 512 GB，原价 $439.99），库存状态不明确',
         ],
         updatedDate: '2026-12',
       },
@@ -2165,7 +2165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '你想要游戏性能',
         ],
         affiliateLinks: [
-          { label: '查看 GMKtec 价格 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99（美国官方标价，16 GB / 512 GB）' },
+          { label: '查看 GMKtec 价格 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99（美国官方商店价，16 GB / 512 GB）' },
           { label: '对比 G3 Plus 与 EQ14 →', url: '#vs-eq14', productName: 'Beelink EQ14 comparison', productCategory: 'Mini PC' },
         ],
       },
@@ -2184,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '类别': '存储扩展', '得分': '9/10', '原因': 'NVMe（最高 4 TB）加独立 SATA M.2（最高 2 TB）' },
           { '类别': '网络', '得分': '5/10', '原因': '仅单个 2.5GbE 端口且无 USB-C——EQ14 在这方面更好' },
           { '类别': '噪音', '得分': '9/10', '原因': '风扇小，空载为主的主机负载下热量低' },
-          { '类别': '性价比', '得分': '7/10', '原因': '标价 $329.99，低于 EQ14 的 $389；商店库存状态不明确' },
+          { '类别': '性价比', '得分': '7/10', '原因': '商店价 $329.99 为促销价，低于 EQ14 的 $389（原价 $439.99 则更高）；商店库存状态不明确' },
           { '类别': '24/7 服务器使用', '得分': '9/10', '原因': '低功耗和尚可的散热让常年开机成本很低' },
           { '类别': '综合评分', '得分': '7.6/10', '原因': '一款出色的 Home Assistant 主机，可以尝试小型本地 AI——但不是 AI 主机' },
         ],
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '核心要点',
         isTldr: true,
         items: [
-          'G3 Plus 可运行 Home Assistant 和小型 1B–4B 本地模型；美国官方商店 16 GB / 512 GB 标价 $329.99（原价 $439.99），库存状态不明确',
+          'G3 Plus 可运行 Home Assistant 和小型 1B–4B 本地模型；美国官方商店 16 GB / 512 GB 商店价 $329.99（原价 $439.99），库存状态不明确',
           'Intel N150：4 核，Intel UHD 核显，DDR4 可升级至 32 GB（可更换 SO-DIMM），无 NPU',
           '7–8B 模型能装下但运行较慢——这是 Home Assistant 主机，不是 AI 主机',
           '相对 [Beelink EQ14](/zh/smart-home/beelink-eq14-local-ai-review) 的亮点：32 GB 内存上限（但只有单个 2.5GbE 端口且无 USB-C）',
@@ -2208,23 +2208,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论——谁该买',
         content:
-          '**如果你想要一台低功耗的 Home Assistant 主机，并看重可更换、最高 32 GB 的内存插槽，就买 GMKtec G3 Plus。**按 16 GB / 512 GB 官方标价 $329.99，它比 Beelink EQ14 的 $389 更便宜，内存上限也更高。不要指望它是快速的本地助手——单通道 DDR4 的 Intel N150 只能处理小型模型。\n\n**G3 Plus 的不同之处：可升级内存。** G3 Plus 使用可更换的 DDR4 SO-DIMM，最高支持 32 GB。这对 Home Assistant 服务器很重要，因为随着你的系统规模扩大，同一台机器之后可以承载更多附加组件、一个数据库，以及多一点本地 AI 上下文——无需购买新机器。\n\n**GMKtec G3 Plus 不是最好的本地 AI 电脑，而是较好的、也能运行本地 AI 的低功耗 Home Assistant 电脑之一。** 如果你想要两个网口，Beelink EQ14 是更适合的主机；如果你想要真正的本地 AI 速度，请升级到 Ryzen 主机，例如 SER8。',
+          '**如果你想要一台低功耗的 Home Assistant 主机，并看重可更换、最高 32 GB 的内存插槽，就买 GMKtec G3 Plus。**按 16 GB / 512 GB 官方商店价 $329.99，它比 Beelink EQ14 的 $389 更便宜，内存上限也更高。但这是促销价：原价 $439.99 高于 EQ14 的 $389。不要指望它是快速的本地助手——单通道 DDR4 的 Intel N150 只能处理小型模型。\n\n**G3 Plus 的不同之处：可升级内存。** G3 Plus 使用可更换的 DDR4 SO-DIMM，最高支持 32 GB。这对 Home Assistant 服务器很重要，因为随着你的系统规模扩大，同一台机器之后可以承载更多附加组件、一个数据库，以及多一点本地 AI 上下文——无需购买新机器。\n\n**GMKtec G3 Plus 不是最好的本地 AI 电脑，而是较好的、也能运行本地 AI 的低功耗 Home Assistant 电脑之一。** 如果你想要两个网口，Beelink EQ14 是更适合的主机；如果你想要真正的本地 AI 速度，请升级到 Ryzen 主机，例如 SER8。',
         affiliateLinks: [
-          { label: '查看当前价格 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99（美国官方标价，16 GB / 512 GB）' },
+          { label: '查看当前价格 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99（美国官方商店价，16 GB / 512 GB）' },
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: '应该买哪种配置？',
         content:
-          '**2026年12月13日，GMKtec 美国官方商店只提供一个 G3 Plus 版本：16 GB / 512 GB，$329.99（原价 $439.99）。没有出厂 32 GB 版本，需要自行升级。** 商品页面将该选项标记为售罄或不可购买，而系列页面显示该产品有货。这是美国标价，各地价格可能不同，第三方零售商价格未经核实——购买前请务必核实实时价格。',
-        columns: ['配置', '官方标价', '最适合'],
+          '**2026年12月13日，GMKtec 美国官方商店只提供一个 G3 Plus 版本：16 GB / 512 GB，$329.99（原价 $439.99）。没有出厂 32 GB 版本，需要自行升级。** 商品页面将该选项标记为售罄或不可购买，而系列页面显示该产品有货。这是美国商店价，各地价格可能不同，第三方零售商价格未经核实——购买前请务必核实实时价格。',
+        columns: ['配置', '官方商店价', '最适合'],
         rows: [
-          { '配置': '裸机（无内存/固态硬盘/系统）', '官方标价': '未列出——请查看当前报价', '最适合': '仅适合已拥有 DDR4 SO-DIMM 和 NVMe 固态硬盘的用户——否则预装版本性价比更高' },
-          { '配置': '8 GB / 256 GB', '官方标价': '官方商店未列出', '最适合': '仅用于 Home Assistant，附加组件负载很轻；如果打算尝试本地 AI 请跳过' },
-          { '配置': '16 GB / 512 GB', '官方标价': '$329.99（原价 $439.99）', '最适合': '**大多数买家的推荐配置**——Home Assistant、Docker、AdGuard、MQTT、Node-RED，以及一个小型 1B–4B 本地模型' },
-          { '配置': '16 GB / 1 TB', '官方标价': '未核实——请查看当前报价', '最适合': '与上面相同但存储余量更大——如果打算添加 Frigate 摄像头录像，值得选择' },
-          { '配置': '32 GB（自行安装 DDR4 SO-DIMM）', '官方标价': '模块价格未核实——请查看当前报价', '最适合': '仅当本地 AI 实验对你重要时才需要——升级前请先核实内存价格，因为价格变化很快' },
+          { '配置': '裸机（无内存/固态硬盘/系统）', '官方商店价': '未列出——请查看当前报价', '最适合': '仅适合已拥有 DDR4 SO-DIMM 和 NVMe 固态硬盘的用户——否则预装版本性价比更高' },
+          { '配置': '8 GB / 256 GB', '官方商店价': '官方商店未列出', '最适合': '仅用于 Home Assistant，附加组件负载很轻；如果打算尝试本地 AI 请跳过' },
+          { '配置': '16 GB / 512 GB', '官方商店价': '$329.99（原价 $439.99）', '最适合': '**大多数买家的推荐配置**——Home Assistant、Docker、AdGuard、MQTT、Node-RED，以及一个小型 1B–4B 本地模型' },
+          { '配置': '16 GB / 1 TB', '官方商店价': '未核实——请查看当前报价', '最适合': '与上面相同但存储余量更大——如果打算添加 Frigate 摄像头录像，值得选择' },
+          { '配置': '32 GB（自行安装 DDR4 SO-DIMM）', '官方商店价': '模块价格未核实——请查看当前报价', '最适合': '仅当本地 AI 实验对你重要时才需要——升级前请先核实内存价格，因为价格变化很快' },
         ],
         items: [
           '**这是 PromptQuorum 会选择的配置：** 16 GB / 512 GB 预装版本——它在余量方面取得最佳平衡，适合 Home Assistant 加一个小型本地模型，且无需自行采购或安装内存。',
@@ -2232,13 +2232,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '官方商店的库存状态不明确。第三方零售商的商品（如亚马逊）未经核查，可能与官方商店不同——购买前请确认卖家、具体 RAM/SSD 配置和退货条款。',
         ],
         affiliateLinks: [
-          { label: '查看 16GB/512GB 价格 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99（美国官方标价，16 GB / 512 GB）' },
+          { label: '查看 16GB/512GB 价格 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99（美国官方商店价，16 GB / 512 GB）' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus 对比 Beelink EQ14——该选哪款？',
-        content: '**两者都采用相同的 Intel N150；按官方标价，G3 Plus（16 GB / 512 GB 为 $329.99）比 EQ14（16 GB / 500 GB 为 $389）更便宜——取舍在于内存上限和价格，还是网络配置。**',
+        content: '**两者都采用相同的 Intel N150；按官方商店价，G3 Plus（16 GB / 512 GB 为 $329.99）比 EQ14（16 GB / 500 GB 为 $389）的促销价更便宜，但原价 $439.99 更高——取舍在于内存上限和价格，还是网络配置。**',
         columns: ['特性', 'G3 Plus', 'Beelink EQ14', '优胜方'],
         rows: [
           { '特性': 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', '优胜方': '平局' },
@@ -2246,12 +2246,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '特性': '以太网', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', '优胜方': 'EQ14' },
           { '特性': 'USB-C', 'G3 Plus': '无', 'Beelink EQ14': '有（10 Gbps，仅数据）', '优胜方': 'EQ14' },
           { '特性': '存储', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe（PCIe 3.0）', '优胜方': '取决于用途' },
-          { '特性': '空载功耗', 'G3 Plus': '6 W TDP（同一芯片）', 'Beelink EQ14': '6 W TDP（同一芯片）', '优胜方': '平局' },
-          { '特性': '官方标价', 'G3 Plus': '$329.99（16 GB / 512 GB）', 'Beelink EQ14': '$389（16 GB / 500 GB，预购）', '优胜方': 'G3 Plus（标价更低）' },
+          { '特性': 'CPU TDP', 'G3 Plus': '6 W TDP（同一芯片）', 'Beelink EQ14': '6 W TDP（同一芯片）', '优胜方': '平局' },
+          { '特性': '官方商店价', 'G3 Plus': '$329.99（16 GB / 512 GB）', 'Beelink EQ14': '$389（16 GB / 500 GB，预购）', '优胜方': '仅促销价时 G3 Plus 胜' },
           { '特性': '最适合', 'G3 Plus': '可升级内存、单网口环境', 'Beelink EQ14': '网络需求较高的 Home Assistant，例如作为路由器旁的辅助主机', '优胜方': '取决于你的优先级' },
         ],
         items: [
-          '**我们的选择：** 如果看重内存余量和更低标价，且不需要第二个以太网口，选 G3 Plus。如果需要双 2.5GbE 或 USB-C，选 EQ14——见 [Beelink EQ14 完整评测](/zh/smart-home/beelink-eq14-local-ai-review)。',
+          '**我们的选择：** 如果看重内存余量和当前促销价，且不需要第二个以太网口，选 G3 Plus。如果需要双 2.5GbE 或 USB-C，选 EQ14——见 [Beelink EQ14 完整评测](/zh/smart-home/beelink-eq14-local-ai-review)。',
           '在 Home Assistant 或小型模型 AI 性能上，两者没有实质差异——CPU 和核显完全相同。',
         ],
         affiliateLinks: [
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '规格项': 'TDP', 'GMKtec G3 Plus (N150)': '6 W TDP；实测空载约 9–14 W，满载约 21–32 W' },
           { '规格项': '尺寸', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm，约 361 g' },
           { '规格项': '操作系统', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro（支持 Linux/Home Assistant OS）' },
-          { '规格项': '官方标价（美国）', 'GMKtec G3 Plus (N150)': '$329.99（16 GB / 512 GB），原价 $439.99' },
+          { '规格项': '官方商店价（美国）', 'GMKtec G3 Plus (N150)': '$329.99（16 GB / 512 GB），原价 $439.99' },
         ],
         items: [
           '两个存储插槽——一个 NVMe（PCIe 3.0）和一个 SATA（M.2 2242）——可实现高速系统盘加大容量存储。',
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**相对 EQ14，G3 Plus 用网络换取了内存余量。** 以下为均衡视角。',
         items: [
           '**优点**',
-          '出厂带内存、SSD 和 Windows 11 Pro（16 GB / 512 GB 官方标价 $329.99）',
+          '出厂带内存、SSD 和 Windows 11 Pro（16 GB / 512 GB 官方商店价 $329.99）',
           '可更换 DDR4 SO-DIMM，可升级至 32 GB——比上限 16 GB 的竞品更有余量',
           '两个存储插槽：NVMe 加一个独立 SATA M.2 用于大容量存储',
           '功耗低：6 W TDP 芯片，24/7 运行成本低',
@@ -2367,17 +2367,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**价格会变动——请核实实时价格，不要依赖固定数字。** 2026年12月13日美国官方商店价格：16 GB / 512 GB 为 $329.99（原价 $439.99）。',
         columns: ['信号', '指导'],
         rows: [
-          { '信号': '好价格', '指导': '等于或低于官方标价' },
-          { '信号': '合理价格', '指导': '略高于标价，但卖家有现货且退货条款清晰' },
-          { '信号': '价格过高', '指导': '明显高于官方标价——请等待或对比 EQ14（标价 $389）' },
+          { '信号': '好价格', '指导': '等于或低于官方商店价' },
+          { '信号': '合理价格', '指导': '略高于商店价，但卖家有现货且退货条款清晰' },
+          { '信号': '价格过高', '指导': '明显高于官方商店价——请等待或对比 EQ14（商店价 $389）' },
         ],
         items: [
           '确认具体 SKU 的内存和存储容量——如果你想要余量，也确认可将 SO-DIMM 升级至 32 GB。',
           '官方商店库存状态不明确，因此请仔细核对任何有货的商品：卖家、具体 RAM/SSD 配置和退货条款。',
-          '运费、税费与库存：该机中国制造，进口规则在 2025–2026 年发生变化（美国 800 美元以下的小额免税和欧盟 150 欧元免税门槛均已取消）——请比较结算时的最终价格，而不只是标价。',
+          '运费、税费与库存：该机中国制造，进口规则在 2025–2026 年发生变化（美国 800 美元以下的小额免税和欧盟 150 欧元免税门槛均已取消）——请比较结算时的最终价格，而不只是商店价。',
         ],
         affiliateLinks: [
-          { label: '查看今日 G3 Plus 价格 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99（美国官方标价，16 GB / 512 GB）' },
+          { label: '查看今日 G3 Plus 价格 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99（美国官方商店价，16 GB / 512 GB）' },
         ],
       },
       alternatives: {
@@ -2386,8 +2386,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**在 N150 Home Assistant 主机中，G3 Plus 和 Beelink EQ14 是两款之选。超过这个级别，决策逻辑会变化。**',
         items: [
           '**N150 主机需要可升级内存 →** GMKtec G3 Plus（本页）。',
-          '**需要双以太网或 USB-C →** [Beelink EQ14](/zh/smart-home/beelink-eq14-local-ai-review)——同款 N150 CPU，内存上限 16 GB，官方标价 $389。',
-          '**想要快速的 7B 本地 AI →** [Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)——Ryzen 7 8845HS，24 GB / 1 TB 配置官方标价 $799，AI 速度实现真正的跃升。',
+          '**需要双以太网或 USB-C →** [Beelink EQ14](/zh/smart-home/beelink-eq14-local-ai-review)——同款 N150 CPU，内存上限 16 GB，官方商店价 $389。',
+          '**想要快速的 7B 本地 AI →** [Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)——Ryzen 7 8845HS，24 GB / 1 TB 配置官方商店价 $799，AI 速度实现真正的跃升。',
           '**想要认真的本地 AI 或更大的模型 →** [Minisforum UM890 Pro](/zh/smart-home/minisforum-um890-pro-local-ai-review)（Ryzen 9，双 2.5GbE，eGPU 端口）或 [GEEKOM A9 Max](/zh/smart-home/geekom-a9-max-local-ai-review)（128 GB 内存上限）。',
           '还在比较？先看[面向 Home Assistant + 本地 AI 的最佳迷你主机汇总](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。',
         ],
@@ -2451,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'Review',
       name: 'GMKtec G3 Plus N150 评测（2026）：Home Assistant + 本地 AI 迷你主机，内存可升级？',
       reviewBody:
-        'GMKtec NucBox G3 Plus 是一款 Intel N150 迷你主机，配备可更换、最高升级至 32 GB 的 DDR4 SO-DIMM。它可运行 Home Assistant 和一个小型本地模型。2026年12月13日，美国官方商店将 16 GB / 512 GB 版本标价为 $329.99（原价 $439.99），库存状态不明确。一台有内存余量的主机，而非快速的 AI 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 7.6/10，并非对实体样机的动手测试。',
+        'GMKtec NucBox G3 Plus 是一款 Intel N150 迷你主机，配备可更换、最高升级至 32 GB 的 DDR4 SO-DIMM。它可运行 Home Assistant 和一个小型本地模型。2026年12月13日，美国官方商店将 16 GB / 512 GB 版本的商店价定为 $329.99（原价 $439.99），库存状态不明确。一台有内存余量的主机，而非快速的 AI 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 7.6/10，并非对实体样机的动手测试。',
       datePublished: '2026-07-03',
       dateModified: '2026-12-13',
       author: {
@@ -2498,11 +2498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec G3 Plus N150 리뷰(2026): RAM 확장이 가능한 Home Assistant + 로컬 AI용 미니PC?',
     seoTitle: 'GMKtec G3 Plus N150 리뷰 2026: HA 미니PC',
     intro:
-      'GMKtec NucBox G3 Plus(Intel N150, 싱글 채널 DDR4로 32 GB까지 확장 가능)는 로컬 우선 스마트홈을 위해 설계된 엔트리급 미니PC입니다. 2026년 12월 13일 기준 GMKtec 미국 공식 스토어는 16 GB / 512 GB 구성을 $329.99(정상가 $439.99)로 표시했습니다. 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 스토어의 컬렉션 페이지는 재고 있음으로 표시했습니다(미국 정가이며 국가별 가격은 다를 수 있습니다). 이 제품은 Home Assistant와 소형 로컬 모델을 실행하며, 일부 경쟁 제품 대비 실질적인 강점이 있습니다. RAM이 납땜형이 아니라 교체 가능한 SO-DIMM이라는 점입니다. 이 리뷰는 제조사 및 독립 출처를 대조해 사양을 검증하고, 로컬 LLM 속도에 대한 현실적인 기대치를 제시하며, Beelink EQ14 및 Ryzen급 상위 제품과 직접 비교해 점수를 매깁니다.',
+      'GMKtec NucBox G3 Plus(Intel N150, 싱글 채널 DDR4로 32 GB까지 확장 가능)는 로컬 우선 스마트홈을 위해 설계된 엔트리급 미니PC입니다. 2026년 12월 13일 기준 GMKtec 미국 공식 스토어는 16 GB / 512 GB 구성을 $329.99(정상가 $439.99)로 표시했습니다. 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 스토어의 컬렉션 페이지는 재고 있음으로 표시했습니다(미국 스토어 가격이며 국가별 가격은 다를 수 있습니다). 이 제품은 Home Assistant와 소형 로컬 모델을 실행하며, 일부 경쟁 제품 대비 실질적인 강점이 있습니다. RAM이 납땜형이 아니라 교체 가능한 SO-DIMM이라는 점입니다. 이 리뷰는 제조사 및 독립 출처를 대조해 사양을 검증하고, 로컬 LLM 속도에 대한 현실적인 기대치를 제시하며, Beelink EQ14 및 Ryzen급 상위 제품과 직접 비교해 점수를 매깁니다.',
     metaDescription:
-      'GMKtec G3 Plus N150 리뷰 2026: 공식 정가, 스코어카드, 구성 가이드, EQ14와의 직접 비교. RAM 확장이 가능한 Home Assistant 미니PC입니다.',
+      'GMKtec G3 Plus N150 리뷰 2026: 공식 스토어 가격, 스코어카드, 구성 가이드, EQ14와의 직접 비교. RAM 확장이 가능한 Home Assistant 미니PC입니다.',
     twitterDescription:
-      'GMKtec G3 Plus(2026): Intel N150, DDR4 32 GB까지 확장 가능(납땜 아님), 16 GB / 512 GB 공식 정가 $329.99. 평점표, 구성 추천, Beelink EQ14 대비 장단점.',
+      'GMKtec G3 Plus(2026): Intel N150, DDR4 32 GB까지 확장 가능(납땜 아님), 16 GB / 512 GB 공식 스토어 가격 $329.99. 평점표, 구성 추천, Beelink EQ14 대비 장단점.',
     readTime: '9분 읽기',
     educationalLevel: 'Beginner',
     audience: 'Home Assistant와 소형 로컬 모델을 실행하는 구매자',
@@ -2517,18 +2517,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec g3 plus vs beelink eq14',
     ],
     leadAnswerBlock:
-      '**GMKtec G3 Plus(Intel N150, DDR4 32 GB까지 확장 가능)는 Home Assistant와 소형 1B–8B 로컬 모델을 실행하는 엔트리급 미니PC입니다. 미국 공식 스토어의 16 GB / 512 GB 정가는 $329.99(정상가 $439.99)이며 재고 상태는 불분명합니다.** PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 바탕으로 하며, 종합 점수는 7.6/10입니다. 가장 큰 강점은 32 GB까지 지원하는 교체 가능한 SO-DIMM RAM 슬롯으로, Beelink EQ14보다 상한이 높습니다. 다만 2.5GbE 포트는 하나뿐이고 USB-C는 없으며, 2026년 DDR4 메모리 가격이 크게 상승해 이 업그레이드의 경제성이 달라졌습니다. → [GMKtec 현재 가격 확인](https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor)',
+      '**GMKtec G3 Plus(Intel N150, DDR4 32 GB까지 확장 가능)는 Home Assistant와 소형 1B–8B 로컬 모델을 실행하는 엔트리급 미니PC입니다. 미국 공식 스토어의 16 GB / 512 GB 가격은 $329.99(정상가 $439.99)이며 재고 상태는 불분명합니다.** PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 바탕으로 하며, 종합 점수는 7.6/10입니다. 가장 큰 강점은 32 GB까지 지원하는 교체 가능한 SO-DIMM RAM 슬롯으로, Beelink EQ14보다 상한이 높습니다. 다만 2.5GbE 포트는 하나뿐이고 USB-C는 없으며, 2026년 DDR4 메모리 가격이 크게 상승해 이 업그레이드의 경제성이 달라졌습니다. → [GMKtec 현재 가격 확인](https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor)',
     quickAnswerTop: {
       ko: {
         question: 'GMKtec G3 Plus는 Home Assistant와 로컬 AI에 적합합니까?',
         answer:
-          'Home Assistant에는 적합하지만 AI에는 실질적인 한계가 있습니다. Intel N150(4코어), Intel UHD 그래픽, DDR4 메모리는 Home Assistant와 소형 로컬 모델을 잘 실행합니다. 단일 SO-DIMM 슬롯이 32 GB까지 지원하므로 EQ14 같은 16 GB 상한 경쟁 제품보다 여유가 더 있습니다. 다만 싱글 채널 DDR4와 NPU 부재로 소형 모델을 넘어서는 작업은 여전히 느리며, 2026년 DDR4 메모리 가격이 상승했으므로 이 업그레이드에 기대기 전에 32 GB SO-DIMM의 현재 가격을 확인하십시오. 16 GB / 512 GB의 미국 공식 정가는 $329.99(정상가 $439.99, 스토어 재고 상태 불분명)이며, LLM 전용기가 아니라 Home Assistant 허브입니다.',
+          'Home Assistant에는 적합하지만 AI에는 실질적인 한계가 있습니다. Intel N150(4코어), Intel UHD 그래픽, DDR4 메모리는 Home Assistant와 소형 로컬 모델을 잘 실행합니다. 단일 SO-DIMM 슬롯이 32 GB까지 지원하므로 EQ14 같은 16 GB 상한 경쟁 제품보다 여유가 더 있습니다. 다만 싱글 채널 DDR4와 NPU 부재로 소형 모델을 넘어서는 작업은 여전히 느리며, 2026년 DDR4 메모리 가격이 상승했으므로 이 업그레이드에 기대기 전에 32 GB SO-DIMM의 현재 가격을 확인하십시오. 16 GB / 512 GB의 미국 공식 가격은 $329.99(정상가 $439.99, 스토어 재고 상태 불분명)이며, LLM 전용기가 아니라 Home Assistant 허브입니다.',
         bullets: [
           'CPU: Intel N150 — 4코어 / 4스레드, Intel UHD 그래픽(24 EU), NPU 없음',
           'RAM: DDR4-3200, 단일 SO-DIMM 슬롯, 32 GB까지 확장 가능(교체 가능, 납땜형 아님 — 다만 공식 32 GB SKU는 없음)',
           '로컬 LLM(사양 기반 추정): 1B–4B는 빠름, 7–8B는 쓸 만하지만 느림, 그 이상은 이 제품에서 비현실적',
           '포트: 듀얼 HDMI(듀얼 4K/60), 단일 2.5GbE, Wi-Fi 6 — USB-C 없음',
-          '미국 공식 정가: $329.99(16 GB / 512 GB, 정상가 $439.99), 재고 상태 불분명',
+          '미국 공식 스토어 가격: $329.99(16 GB / 512 GB, 정상가 $439.99), 재고 상태 불분명',
         ],
         updatedDate: '2026-12',
       },
@@ -2577,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '게이밍 성능을 원한다',
         ],
         affiliateLinks: [
-          { label: 'GMKtec 가격 확인 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 정가, 16 GB / 512 GB)' },
+          { label: 'GMKtec 가격 확인 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 스토어 가격, 16 GB / 512 GB)' },
           { label: 'G3 Plus vs EQ14 비교 →', url: '#vs-eq14', productName: 'Beelink EQ14 comparison', productCategory: 'Mini PC' },
         ],
       },
@@ -2596,7 +2596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '범주': '저장 공간 확장', '점수': '9/10', '이유': 'NVMe(최대 4 TB)에 별도 SATA M.2(최대 2 TB) 추가' },
           { '범주': '네트워크', '점수': '5/10', '이유': '2.5GbE 포트 하나, USB-C 없음 — EQ14가 여기서 앞섬' },
           { '범주': '소음', '점수': '9/10', '이유': '소형 팬, 유휴 위주 허브 부하에서 낮은 발열' },
-          { '범주': '가치', '점수': '7/10', '이유': '정가 $329.99로 EQ14의 $389보다 낮음, 스토어 재고 상태 불분명' },
+          { '범주': '가치', '점수': '7/10', '이유': '스토어 가격 $329.99 할인가는 EQ14의 $389보다 낮음(정상가 $439.99는 더 높음), 스토어 재고 상태 불분명' },
           { '범주': '24/7 서버 운용', '점수': '9/10', '이유': '낮은 전력 소비와 무난한 발열로 상시 운용 비용이 저렴' },
           { '범주': '종합', '점수': '7.6/10', '이유': '소형 로컬 AI도 다룰 수 있는 견실한 Home Assistant 허브 — AI 전용 미니PC는 아님' },
         ],
@@ -2620,23 +2620,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평 — 누구에게 적합한가',
         content:
-          '**저전력 Home Assistant 미니PC를 원하고 32 GB까지 지원하는 교체 가능한 RAM 슬롯을 중시한다면 GMKtec G3 Plus를 구매하십시오.** 16 GB / 512 GB 공식 정가 $329.99 기준으로 Beelink EQ14의 $389보다 저렴하며 RAM 상한도 더 높습니다. 빠른 로컬 어시스턴트는 기대하지 마십시오 — 싱글 채널 DDR4를 탑재한 Intel N150은 소형 모델만 처리합니다.\n\n**G3 Plus가 다른 이유: 확장 가능한 RAM.** G3 Plus는 교체 가능한 DDR4 SO-DIMM을 사용하며 최대 32 GB를 지원합니다. 이는 Home Assistant 서버에서 중요한 부분입니다. 설정이 커지면서 같은 기기로 더 많은 애드온, 데이터베이스, 조금 더 긴 로컬 AI 컨텍스트를 나중에 감당할 수 있기 때문입니다 — 새 기기를 구매하지 않고도 말입니다.\n\n**GMKtec G3 Plus는 최고의 로컬 AI 컴퓨터가 아닙니다. 로컬 AI도 함께 실행할 수 있는, 저전력 Home Assistant 컴퓨터 중 우수한 제품입니다.** 네트워크 포트 두 개가 필요하다면 Beelink EQ14가 그 용도에 더 나은 허브입니다. 진짜 로컬 AI 속도가 필요하다면 SER8 같은 Ryzen 제품으로 올라가십시오.',
+          '**저전력 Home Assistant 미니PC를 원하고 32 GB까지 지원하는 교체 가능한 RAM 슬롯을 중시한다면 GMKtec G3 Plus를 구매하십시오.** 16 GB / 512 GB 공식 스토어 가격 $329.99 기준으로 Beelink EQ14의 $389보다 저렴하며 RAM 상한도 더 높습니다. 다만 이는 할인가이며, 정상가 $439.99는 EQ14의 $389보다 비쌉니다. 빠른 로컬 어시스턴트는 기대하지 마십시오 — 싱글 채널 DDR4를 탑재한 Intel N150은 소형 모델만 처리합니다.\n\n**G3 Plus가 다른 이유: 확장 가능한 RAM.** G3 Plus는 교체 가능한 DDR4 SO-DIMM을 사용하며 최대 32 GB를 지원합니다. 이는 Home Assistant 서버에서 중요한 부분입니다. 설정이 커지면서 같은 기기로 더 많은 애드온, 데이터베이스, 조금 더 긴 로컬 AI 컨텍스트를 나중에 감당할 수 있기 때문입니다 — 새 기기를 구매하지 않고도 말입니다.\n\n**GMKtec G3 Plus는 최고의 로컬 AI 컴퓨터가 아닙니다. 로컬 AI도 함께 실행할 수 있는, 저전력 Home Assistant 컴퓨터 중 우수한 제품입니다.** 네트워크 포트 두 개가 필요하다면 Beelink EQ14가 그 용도에 더 나은 허브입니다. 진짜 로컬 AI 속도가 필요하다면 SER8 같은 Ryzen 제품으로 올라가십시오.',
         affiliateLinks: [
-          { label: '현재 가격 확인 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 정가, 16 GB / 512 GB)' },
+          { label: '현재 가격 확인 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 스토어 가격, 16 GB / 512 GB)' },
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: '구성 선택 가이드',
         content:
-          '**2026년 12월 13일 기준 GMKtec 미국 공식 스토어의 G3 Plus 구성은 16 GB / 512 GB 하나이며 $329.99(정상가 $439.99)입니다. 공장 출고 32 GB SKU는 없으며 직접 업그레이드해야 합니다.** 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 컬렉션 페이지는 재고 있음으로 표시했습니다. 미국 정가이므로 국가별 가격은 다를 수 있고 타사 판매처 가격은 확인하지 않았습니다 — 구매 전 반드시 현재 가격을 확인하십시오.',
-        columns: ['구성', '공식 정가', '적합한 대상'],
+          '**2026년 12월 13일 기준 GMKtec 미국 공식 스토어의 G3 Plus 구성은 16 GB / 512 GB 하나이며 $329.99(정상가 $439.99)입니다. 공장 출고 32 GB SKU는 없으며 직접 업그레이드해야 합니다.** 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 컬렉션 페이지는 재고 있음으로 표시했습니다. 미국 스토어 가격이므로 국가별 가격은 다를 수 있고 타사 판매처 가격은 확인하지 않았습니다 — 구매 전 반드시 현재 가격을 확인하십시오.',
+        columns: ['구성', '공식 스토어 가격', '적합한 대상'],
         rows: [
-          { '구성': '베어본(RAM/SSD/OS 없음)', '공식 정가': '미표시 — 현재 목록 확인', '적합한 대상': 'DDR4 SO-DIMM과 NVMe SSD를 이미 보유한 경우에만 유리합니다 — 그렇지 않으면 사전 구성 SKU가 더 나은 가치입니다' },
-          { '구성': '8 GB / 256 GB', '공식 정가': '공식 스토어에 없음', '적합한 대상': 'Home Assistant 전용, 매우 가벼운 애드온 부하; 로컬 AI를 시도할 계획이라면 건너뛰십시오' },
-          { '구성': '16 GB / 512 GB', '공식 정가': '$329.99(정상가 $439.99)', '적합한 대상': '**대다수 구매자에게 권장** — Home Assistant, Docker, AdGuard, MQTT, Node-RED, 소형 1B–4B 로컬 모델' },
-          { '구성': '16 GB / 1 TB', '공식 정가': '미확인 — 현재 목록 확인', '적합한 대상': '위와 동일하되 저장 공간 여유가 더 큼 — Frigate 카메라 녹화를 추가할 계획이면 가치가 있습니다' },
-          { '구성': '32 GB(DDR4 SO-DIMM 직접 설치)', '공식 정가': '모듈 가격 미확인 — 현재 목록 확인', '적합한 대상': '로컬 AI 실험이 중요한 경우에만 — 결정 전 RAM 가격을 확인하십시오, 빠르게 변동합니다' },
+          { '구성': '베어본(RAM/SSD/OS 없음)', '공식 스토어 가격': '미표시 — 현재 목록 확인', '적합한 대상': 'DDR4 SO-DIMM과 NVMe SSD를 이미 보유한 경우에만 유리합니다 — 그렇지 않으면 사전 구성 SKU가 더 나은 가치입니다' },
+          { '구성': '8 GB / 256 GB', '공식 스토어 가격': '공식 스토어에 없음', '적합한 대상': 'Home Assistant 전용, 매우 가벼운 애드온 부하; 로컬 AI를 시도할 계획이라면 건너뛰십시오' },
+          { '구성': '16 GB / 512 GB', '공식 스토어 가격': '$329.99(정상가 $439.99)', '적합한 대상': '**대다수 구매자에게 권장** — Home Assistant, Docker, AdGuard, MQTT, Node-RED, 소형 1B–4B 로컬 모델' },
+          { '구성': '16 GB / 1 TB', '공식 스토어 가격': '미확인 — 현재 목록 확인', '적합한 대상': '위와 동일하되 저장 공간 여유가 더 큼 — Frigate 카메라 녹화를 추가할 계획이면 가치가 있습니다' },
+          { '구성': '32 GB(DDR4 SO-DIMM 직접 설치)', '공식 스토어 가격': '모듈 가격 미확인 — 현재 목록 확인', '적합한 대상': '로컬 AI 실험이 중요한 경우에만 — 결정 전 RAM 가격을 확인하십시오, 빠르게 변동합니다' },
         ],
         items: [
           '**PromptQuorum이라면 이 구성을 구매할 것입니다:** 16 GB / 512 GB 사전 구성 SKU — RAM을 직접 구하거나 설치할 필요 없이 Home Assistant와 소형 로컬 모델을 위한 여유의 최적 균형입니다.',
@@ -2644,13 +2644,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '공식 스토어의 재고 상태는 불분명했습니다. 타사 판매처(Amazon 등) 상품은 확인하지 않았으며 다를 수 있으므로, 구매 전 판매자, 정확한 RAM/SSD 구성, 반품 조건을 확인하십시오.',
         ],
         affiliateLinks: [
-          { label: '16GB/512GB 가격 보기 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 정가, 16 GB / 512 GB)' },
+          { label: '16GB/512GB 가격 보기 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 스토어 가격, 16 GB / 512 GB)' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus vs Beelink EQ14 — 무엇을 선택해야 합니까',
-        content: '**둘 다 같은 Intel N150을 사용하며, 공식 정가 기준으로 G3 Plus(16 GB / 512 GB $329.99)가 EQ14(16 GB / 500 GB $389)보다 저렴합니다 — 결정은 RAM 상한과 가격이냐, 네트워크냐입니다.**',
+        content: '**둘 다 같은 Intel N150을 사용하며, 공식 스토어 가격 기준으로 G3 Plus(16 GB / 512 GB $329.99)가 EQ14(16 GB / 500 GB $389)보다 할인가는 저렴하지만 정상가 $439.99는 더 비쌉니다 — 결정은 RAM 상한과 가격이냐, 네트워크냐입니다.**',
         columns: ['항목', 'G3 Plus', 'Beelink EQ14', '우위'],
         rows: [
           { '항목': 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', '우위': '동률' },
@@ -2658,12 +2658,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '이더넷', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', '우위': 'EQ14' },
           { '항목': 'USB-C', 'G3 Plus': '없음', 'Beelink EQ14': '있음(10 Gbps, 데이터 전용)', '우위': 'EQ14' },
           { '항목': '저장장치', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe(PCIe 3.0)', '우위': '용도에 따라 다름' },
-          { '항목': '유휴 전력', 'G3 Plus': 'TDP 6 W(동일 칩)', 'Beelink EQ14': 'TDP 6 W(동일 칩)', '우위': '동률' },
-          { '항목': '공식 정가', 'G3 Plus': '$329.99(16 GB / 512 GB)', 'Beelink EQ14': '$389(16 GB / 500 GB, 사전 주문)', '우위': 'G3 Plus(정가 더 낮음)' },
+          { '항목': 'CPU TDP', 'G3 Plus': 'TDP 6 W(동일 칩)', 'Beelink EQ14': 'TDP 6 W(동일 칩)', '우위': '동률' },
+          { '항목': '공식 스토어 가격', 'G3 Plus': '$329.99(16 GB / 512 GB)', 'Beelink EQ14': '$389(16 GB / 500 GB, 사전 주문)', '우위': '할인 시에만 G3 Plus' },
           { '항목': '적합한 용도', 'G3 Plus': '확장 가능한 RAM, 단일 LAN 환경', 'Beelink EQ14': '네트워크 비중이 높은 Home Assistant, 예: 라우터 인접 보조 장비', '우위': '우선순위에 따라 다름' },
         ],
         items: [
-          '**추천:** RAM 여유와 낮은 정가를 중시하고 두 번째 이더넷 포트가 필요 없다면 G3 Plus를 선택하십시오. 듀얼 2.5GbE나 USB-C가 필요하다면 EQ14입니다 — [Beelink EQ14 전체 리뷰](/ko/smart-home/beelink-eq14-local-ai-review)를 참고하십시오.',
+          '**추천:** RAM 여유와 현재 할인가를 중시하고 두 번째 이더넷 포트가 필요 없다면 G3 Plus를 선택하십시오. 듀얼 2.5GbE나 USB-C가 필요하다면 EQ14입니다 — [Beelink EQ14 전체 리뷰](/ko/smart-home/beelink-eq14-local-ai-review)를 참고하십시오.',
           '두 제품 모두 Home Assistant나 소형 모델 AI 성능에서 의미 있는 차이는 없습니다 — CPU와 iGPU가 동일하기 때문입니다.',
         ],
         affiliateLinks: [
@@ -2688,7 +2688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '사양': 'TDP', 'GMKtec G3 Plus (N150)': 'TDP 6 W; 실측 유휴 약 9–14 W, 부하 약 21–32 W' },
           { '사양': '크기', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm, 약 361 g' },
           { '사양': 'OS', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro(Linux/Home Assistant OS 지원)' },
-          { '사양': '공식 정가(미국)', 'GMKtec G3 Plus (N150)': '$329.99(16 GB / 512 GB), 정상가 $439.99' },
+          { '사양': '공식 스토어 가격(미국)', 'GMKtec G3 Plus (N150)': '$329.99(16 GB / 512 GB), 정상가 $439.99' },
         ],
         items: [
           '저장장치 슬롯 두 개 — NVMe(PCIe 3.0) 하나와 SATA(M.2 2242) 하나 — 로 빠른 OS 드라이브와 대용량 저장을 함께 구성할 수 있습니다.',
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**G3 Plus는 EQ14 대비 네트워크를 메모리 여유와 맞바꿉니다.** 균형 잡힌 시각은 아래와 같습니다.',
         items: [
           '**장점**',
-          'RAM, SSD, Windows 11 Pro 포함 출고(16 GB / 512 GB 공식 정가 $329.99)',
+          'RAM, SSD, Windows 11 Pro 포함 출고(16 GB / 512 GB 공식 스토어 가격 $329.99)',
           '32 GB까지 확장 가능한 교체형 DDR4 SO-DIMM — 16 GB 상한 경쟁 제품보다 여유 있음',
           '저장장치 슬롯 두 개: NVMe와 대용량용 별도 SATA M.2',
           '저전력: TDP 6 W 칩으로 24/7 운영 비용이 낮음',
@@ -2779,17 +2779,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**가격은 변동합니다 — 고정된 숫자 대신 현재 가격을 확인하십시오.** 2026년 12월 13일 미국 공식 스토어 가격: 16 GB / 512 GB $329.99(정상가 $439.99).',
         columns: ['신호', '가이드'],
         rows: [
-          { '신호': '좋은 가격', '가이드': '공식 정가와 같거나 그 이하' },
-          { '신호': '적정 가격', '가이드': '재고가 있고 반품 조건이 명확한 판매처에서 정가보다 약간 높은 수준' },
-          { '신호': '비쌈', '가이드': '공식 정가를 크게 웃돔 — 기다리거나 EQ14(정가 $389)와 비교하십시오' },
+          { '신호': '좋은 가격', '가이드': '공식 스토어 가격과 같거나 그 이하' },
+          { '신호': '적정 가격', '가이드': '재고가 있고 반품 조건이 명확한 판매처에서 스토어 가격보다 약간 높은 수준' },
+          { '신호': '비쌈', '가이드': '공식 가격을 크게 웃돔 — 기다리거나 EQ14(스토어 가격 $389)와 비교하십시오' },
         ],
         items: [
           '정확한 SKU의 RAM과 저장 용량을 확인하고, 여유가 필요하면 SO-DIMM을 32 GB로 확장할 수 있는지도 확인하십시오.',
           '공식 스토어의 재고 상태가 불분명했으므로, 재고가 있는 상품은 판매자, 정확한 RAM/SSD 구성, 반품 조건을 꼼꼼히 확인하십시오.',
-          '배송·세금·재고: 이 기기는 중국에서 생산되며 2025–2026년에 수입 규정이 바뀌었습니다(미국의 800달러 미만 디미니미스 면세와 EU의 150유로 면세 기준 종료). 정가만이 아니라 결제 시 최종 가격을 비교하십시오.',
+          '배송·세금·재고: 이 기기는 중국에서 생산되며 2025–2026년에 수입 규정이 바뀌었습니다(미국의 800달러 미만 디미니미스 면세와 EU의 150유로 면세 기준 종료). 스토어 가격만이 아니라 결제 시 최종 가격을 비교하십시오.',
         ],
         affiliateLinks: [
-          { label: '오늘의 G3 Plus 가격 확인 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 정가, 16 GB / 512 GB)' },
+          { label: '오늘의 G3 Plus 가격 확인 →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 스토어 가격, 16 GB / 512 GB)' },
         ],
       },
       alternatives: {
@@ -2798,8 +2798,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**N150 Home Assistant 미니PC로는 G3 Plus와 Beelink EQ14가 두 가지 선택지입니다. 그 이상에서는 결정이 달라집니다.**',
         items: [
           '**N150 제품에서 확장 가능한 RAM이 필요하다면 →** GMKtec G3 Plus(이 페이지).',
-          '**듀얼 이더넷이나 USB-C가 필요하다면 →** [Beelink EQ14](/ko/smart-home/beelink-eq14-local-ai-review) — 동일한 N150 CPU, 16 GB 상한, 공식 정가 $389.',
-          '**빠른 7B 로컬 AI를 원한다면 →** [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, 24 GB / 1 TB 구성 공식 정가 $799, AI 속도가 실질적으로 향상됩니다.',
+          '**듀얼 이더넷이나 USB-C가 필요하다면 →** [Beelink EQ14](/ko/smart-home/beelink-eq14-local-ai-review) — 동일한 N150 CPU, 16 GB 상한, 공식 스토어 가격 $389.',
+          '**빠른 7B 로컬 AI를 원한다면 →** [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, 24 GB / 1 TB 구성 공식 스토어 가격 $799, AI 속도가 실질적으로 향상됩니다.',
           '**본격적인 로컬 AI나 더 큰 모델을 원한다면 →** [Minisforum UM890 Pro](/ko/smart-home/minisforum-um890-pro-local-ai-review)(Ryzen 9, 듀얼 2.5GbE, eGPU 포트) 또는 [GEEKOM A9 Max](/ko/smart-home/geekom-a9-max-local-ai-review)(128 GB RAM 상한).',
           '아직 비교 중이십니까? [Home Assistant + 로컬 AI용 최고의 미니PC 정리](/ko/smart-home/best-mini-pc-home-assistant-local-ai)부터 시작하십시오.',
         ],
@@ -2910,9 +2910,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise GMKtec G3 Plus N150 (2026): Mini PC com RAM Expansível para Home Assistant + IA Local?',
     seoTitle: 'Análise GMKtec G3 Plus N150 2026: mini PC Home Assistant',
     intro:
-      'O GMKtec NucBox G3 Plus (Intel N150, DDR4 de canal único expansível para 32 GB) é um mini PC de entrada feito para uma casa inteligente com processamento local. Em 13 de dezembro de 2026, a loja oficial da GMKtec nos EUA listava a configuração de 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99); a página do produto marcava essa opção como esgotada ou indisponível, enquanto a página de coleção da loja mostrava o produto em estoque. São preços de tabela dos EUA; os preços no Brasil podem variar bastante devido a impostos de importação. Ele roda o Home Assistant e um modelo local pequeno, com uma vantagem real sobre alguns concorrentes: a RAM é um SO-DIMM substituível, não soldada. Esta análise verifica as especificações junto ao fabricante e a fontes independentes, define expectativas honestas sobre a velocidade do LLM local e o compara diretamente com o Beelink EQ14 e as caixas Ryzen de nível superior.',
+      'O GMKtec NucBox G3 Plus (Intel N150, DDR4 de canal único expansível para 32 GB) é um mini PC de entrada feito para uma casa inteligente com processamento local. Em 13 de dezembro de 2026, a loja oficial da GMKtec nos EUA listava a configuração de 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99); a página do produto marcava essa opção como esgotada ou indisponível, enquanto a página de coleção da loja mostrava o produto em estoque. São preços da loja dos EUA; os preços no Brasil podem variar bastante devido a impostos de importação. Ele roda o Home Assistant e um modelo local pequeno, com uma vantagem real sobre alguns concorrentes: a RAM é um SO-DIMM substituível, não soldada. Esta análise verifica as especificações junto ao fabricante e a fontes independentes, define expectativas honestas sobre a velocidade do LLM local e o compara diretamente com o Beelink EQ14 e as caixas Ryzen de nível superior.',
     metaDescription:
-      'Análise GMKtec G3 Plus N150 2026: preços de tabela oficiais, scorecard, guia de configuração, vs. EQ14. Mini PC Home Assistant com RAM expansível.',
+      'Análise GMKtec G3 Plus N150 2026: preços da loja oficiais, scorecard, guia de configuração, vs. EQ14. Mini PC Home Assistant com RAM expansível.',
     twitterDescription:
       'GMKtec G3 Plus (2026): Intel N150, DDR4 expansível para 32 GB (não soldada), preço oficial US$ 329,99 em 16 GB / 512 GB. Notas, escolha de configuração e onde ele ganha — e perde — do Beelink EQ14.',
     readTime: '9 min de leitura',
@@ -2934,7 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O GMKtec G3 Plus é bom para Home Assistant e IA local?',
         answer:
-          'Sim para Home Assistant, com limites reais para IA. O Intel N150 (4 núcleos), a GPU Intel UHD e a memória DDR4 rodam bem o Home Assistant e um modelo local pequeno. Como seu único slot SO-DIMM chega a 32 GB, ele tem mais folga que rivais limitados a 16 GB como o EQ14 — mas a DDR4 de canal único e a ausência de NPU ainda deixam lento tudo que passa de um modelo pequeno, e os preços de DDR4 subiram em 2026, então confira o preço atual de um SO-DIMM de 32 GB antes de contar com esse upgrade. Com preço de tabela oficial nos EUA de US$ 329,99 para 16 GB / 512 GB (preço normal US$ 439,99, estoque incerto na loja), ele é um hub de Home Assistant, não uma máquina de LLM.',
+          'Sim para Home Assistant, com limites reais para IA. O Intel N150 (4 núcleos), a GPU Intel UHD e a memória DDR4 rodam bem o Home Assistant e um modelo local pequeno. Como seu único slot SO-DIMM chega a 32 GB, ele tem mais folga que rivais limitados a 16 GB como o EQ14 — mas a DDR4 de canal único e a ausência de NPU ainda deixam lento tudo que passa de um modelo pequeno, e os preços de DDR4 subiram em 2026, então confira o preço atual de um SO-DIMM de 32 GB antes de contar com esse upgrade. Com preço da loja oficial nos EUA de US$ 329,99 para 16 GB / 512 GB (preço normal US$ 439,99, estoque incerto na loja), ele é um hub de Home Assistant, não uma máquina de LLM.',
         bullets: [
           'CPU: Intel N150 — 4 núcleos / 4 threads, GPU Intel UHD (24 EU), sem NPU',
           'RAM: DDR4-3200, um único slot SO-DIMM, expansível para 32 GB (substituível, não soldada — mas não existe SKU de fábrica com 32 GB)',
@@ -3008,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Categoria: 'Expansão de armazenamento', Nota: '9/10', 'Por quê': 'NVMe (até 4 TB) mais um SATA M.2 separado (até 2 TB)' },
           { Categoria: 'Rede', Nota: '5/10', 'Por quê': 'Uma única porta 2.5GbE e sem USB-C — o EQ14 vence aqui' },
           { Categoria: 'Ruído', Nota: '9/10', 'Por quê': 'Ventoinha pequena, carga térmica baixa em cargas de hub majoritariamente ociosas' },
-          { Categoria: 'Custo-benefício', Nota: '7/10', 'Por quê': 'US$ 329,99 de tabela, abaixo dos US$ 389 do EQ14; estoque incerto na loja' },
+          { Categoria: 'Custo-benefício', Nota: '7/10', 'Por quê': 'US$ 329,99 em promoção, abaixo dos US$ 389 do EQ14 (o preço normal de US$ 439,99 fica acima); estoque incerto na loja' },
           { Categoria: 'Uso 24/7 como servidor', Nota: '9/10', 'Por quê': 'Baixo consumo e térmica aceitável tornam o uso contínuo barato' },
           { Categoria: 'Geral', Nota: '7,6/10', 'Por quê': 'Um hub Home Assistant forte que arrisca em IA local pequena — não é uma caixa de IA' },
         ],
@@ -3032,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito — Para quem é',
         content:
-          '**Compre o GMKtec G3 Plus se você quer uma caixa Home Assistant de baixo consumo e valoriza um slot de RAM substituível que chega a 32 GB.** Pelo preço de tabela oficial de US$ 329,99 em 16 GB / 512 GB, ele custa menos que o Beelink EQ14 (US$ 389) e tem o teto de RAM maior. Não espere um assistente local rápido — o Intel N150 com DDR4 de canal único só lida bem com modelos pequenos.\n\n**Por que o G3 Plus é diferente: RAM expansível.** O G3 Plus usa um SO-DIMM DDR4 substituível, com suporte a até 32 GB. Isso importa para um servidor Home Assistant porque a mesma máquina pode depois hospedar mais add-ons, um banco de dados e um pouco mais de contexto de IA local conforme sua configuração cresce — sem precisar comprar uma máquina nova.\n\n**O GMKtec G3 Plus não é o melhor computador para IA local. É um dos melhores computadores de baixo consumo para Home Assistant que também roda IA local.** Se você quer duas portas de rede, o Beelink EQ14 é o hub melhor para isso. Se quer velocidade de IA local de verdade, suba para uma caixa Ryzen como o SER8.',
+          '**Compre o GMKtec G3 Plus se você quer uma caixa Home Assistant de baixo consumo e valoriza um slot de RAM substituível que chega a 32 GB.** Pelo preço da loja oficial de US$ 329,99 em 16 GB / 512 GB, ele custa menos que o Beelink EQ14 (US$ 389) e tem o teto de RAM maior. É um preço promocional: o normal de US$ 439,99 supera os US$ 389 do EQ14. Não espere um assistente local rápido — o Intel N150 com DDR4 de canal único só lida bem com modelos pequenos.\n\n**Por que o G3 Plus é diferente: RAM expansível.** O G3 Plus usa um SO-DIMM DDR4 substituível, com suporte a até 32 GB. Isso importa para um servidor Home Assistant porque a mesma máquina pode depois hospedar mais add-ons, um banco de dados e um pouco mais de contexto de IA local conforme sua configuração cresce — sem precisar comprar uma máquina nova.\n\n**O GMKtec G3 Plus não é o melhor computador para IA local. É um dos melhores computadores de baixo consumo para Home Assistant que também roda IA local.** Se você quer duas portas de rede, o Beelink EQ14 é o hub melhor para isso. Se quer velocidade de IA local de verdade, suba para uma caixa Ryzen como o SER8.',
         affiliateLinks: [
           { label: 'Ver preço atual — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: 'US$ 329,99 (preço oficial EUA, 16 GB / 512 GB)' },
         ],
@@ -3041,14 +3041,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-config',
         title: 'Qual configuração você deve comprar?',
         content:
-          '**Em 13 de dezembro de 2026, a loja oficial da GMKtec nos EUA oferecia uma única configuração do G3 Plus: 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99). Não existe SKU de fábrica com 32 GB; é um upgrade que você mesmo instala.** A página do produto marcava a opção como esgotada ou indisponível, enquanto a página de coleção mostrava o produto em estoque. É um preço de tabela dos EUA; no Brasil os valores podem ser bem diferentes e preços de terceiros não foram verificados — confirme sempre o preço atual antes de comprar.',
-        columns: ['Configuração', 'Preço de tabela oficial', 'Melhor para'],
+          '**Em 13 de dezembro de 2026, a loja oficial da GMKtec nos EUA oferecia uma única configuração do G3 Plus: 16 GB / 512 GB por US$ 329,99 (preço normal US$ 439,99). Não existe SKU de fábrica com 32 GB; é um upgrade que você mesmo instala.** A página do produto marcava a opção como esgotada ou indisponível, enquanto a página de coleção mostrava o produto em estoque. É um preço da loja dos EUA; no Brasil os valores podem ser bem diferentes e preços de terceiros não foram verificados — confirme sempre o preço atual antes de comprar.',
+        columns: ['Configuração', 'Preço da loja oficial', 'Melhor para'],
         rows: [
-          { Configuração: 'Sem componentes (sem RAM/SSD/SO)', 'Preço de tabela oficial': 'Não listado — confira a oferta atual', 'Melhor para': 'Só se você já tiver um SO-DIMM DDR4 e um SSD NVMe — caso contrário os SKUs prontos valem mais a pena' },
-          { Configuração: '8 GB / 256 GB', 'Preço de tabela oficial': 'Não listado na loja oficial', 'Melhor para': 'Só Home Assistant, com poucos add-ons; evite se pensa em testar IA local' },
-          { Configuração: '16 GB / 512 GB', 'Preço de tabela oficial': 'US$ 329,99 (normal US$ 439,99)', 'Melhor para': '**Recomendado para a maioria** — Home Assistant, Docker, AdGuard, MQTT, Node-RED e um modelo local pequeno (1B–4B)' },
-          { Configuração: '16 GB / 1 TB', 'Preço de tabela oficial': 'Não verificado — confira a oferta atual', 'Melhor para': 'Igual ao anterior com mais espaço — vale a pena se for gravar câmeras com o Frigate' },
-          { Configuração: '32 GB (SO-DIMM DDR4 autoinstalado)', 'Preço de tabela oficial': 'Preço do módulo não verificado — confira a oferta atual', 'Melhor para': 'Só se a IA local pequena importar de verdade — confira o preço da RAM antes, ele muda rápido' },
+          { Configuração: 'Sem componentes (sem RAM/SSD/SO)', 'Preço da loja oficial': 'Não listado — confira a oferta atual', 'Melhor para': 'Só se você já tiver um SO-DIMM DDR4 e um SSD NVMe — caso contrário os SKUs prontos valem mais a pena' },
+          { Configuração: '8 GB / 256 GB', 'Preço da loja oficial': 'Não listado na loja oficial', 'Melhor para': 'Só Home Assistant, com poucos add-ons; evite se pensa em testar IA local' },
+          { Configuração: '16 GB / 512 GB', 'Preço da loja oficial': 'US$ 329,99 (normal US$ 439,99)', 'Melhor para': '**Recomendado para a maioria** — Home Assistant, Docker, AdGuard, MQTT, Node-RED e um modelo local pequeno (1B–4B)' },
+          { Configuração: '16 GB / 1 TB', 'Preço da loja oficial': 'Não verificado — confira a oferta atual', 'Melhor para': 'Igual ao anterior com mais espaço — vale a pena se for gravar câmeras com o Frigate' },
+          { Configuração: '32 GB (SO-DIMM DDR4 autoinstalado)', 'Preço da loja oficial': 'Preço do módulo não verificado — confira a oferta atual', 'Melhor para': 'Só se a IA local pequena importar de verdade — confira o preço da RAM antes, ele muda rápido' },
         ],
         items: [
           '**Esta é a configuração que a PromptQuorum compraria:** o SKU pronto de 16 GB / 512 GB — é o melhor equilíbrio de folga para Home Assistant mais um modelo local pequeno, sem precisar comprar ou instalar a RAM você mesmo.',
@@ -3062,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus vs Beelink EQ14 — Qual comprar?',
-        content: '**Ambos usam o mesmo Intel N150; pelos preços de tabela oficiais, o G3 Plus (US$ 329,99 em 16 GB / 512 GB) custa menos que o EQ14 (US$ 389 em 16 GB / 500 GB) — a decisão está entre teto de RAM e preço ou recursos de rede.**',
+        content: '**Ambos usam o mesmo Intel N150; pelos preços da loja oficiais, o G3 Plus (US$ 329,99 em 16 GB / 512 GB) custa em promoção menos que o EQ14 (US$ 389 em 16 GB / 500 GB), mas mais no preço normal (US$ 439,99) — a decisão está entre teto de RAM e preço ou recursos de rede.**',
         columns: ['Recurso', 'G3 Plus', 'Beelink EQ14', 'Vencedor'],
         rows: [
           { Recurso: 'CPU', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', Vencedor: 'Empate' },
@@ -3070,14 +3070,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Recurso: 'Ethernet', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', Vencedor: 'EQ14' },
           { Recurso: 'USB-C', 'G3 Plus': 'Nenhuma', 'Beelink EQ14': 'Sim (10 Gbps, só dados)', Vencedor: 'EQ14' },
           { Recurso: 'Armazenamento', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe (PCIe 3.0)', Vencedor: 'Depende do uso' },
-          { Recurso: 'Consumo em repouso', 'G3 Plus': '6 W TDP (mesmo chip)', 'Beelink EQ14': '6 W TDP (mesmo chip)', Vencedor: 'Empate' },
-          { Recurso: 'Preço de tabela oficial', 'G3 Plus': 'US$ 329,99 (16 GB / 512 GB)', 'Beelink EQ14': 'US$ 389 (16 GB / 500 GB, pré-venda)', Vencedor: 'G3 Plus (tabela mais baixa)' },
+          { Recurso: 'TDP da CPU', 'G3 Plus': '6 W TDP (mesmo chip)', 'Beelink EQ14': '6 W TDP (mesmo chip)', Vencedor: 'Empate' },
+          { Recurso: 'Preço da loja oficial', 'G3 Plus': 'US$ 329,99 (16 GB / 512 GB)', 'Beelink EQ14': 'US$ 389 (16 GB / 500 GB, pré-venda)', Vencedor: 'G3 Plus só em promoção' },
           { Recurso: 'Melhor para', 'G3 Plus': 'RAM expansível, redes com uma LAN só', 'Beelink EQ14': 'Home Assistant intenso em rede, ex.: como caixa junto ao roteador', Vencedor: 'Depende da sua prioridade' },
         ],
         items: [
-          '**Nossa escolha:** escolha o G3 Plus se você valoriza folga de RAM e o preço de tabela mais baixo e não precisa de uma segunda porta Ethernet. Escolha o EQ14 se precisar de duas portas 2.5GbE ou de USB-C — veja a [análise completa do Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review).',
+          '**Nossa escolha:** escolha o G3 Plus se você valoriza folga de RAM e o preço promocional atual e não precisa de uma segunda porta Ethernet. Escolha o EQ14 se precisar de duas portas 2.5GbE ou de USB-C — veja a [análise completa do Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review).',
           'Nenhuma das duas caixas supera a outra de forma relevante em Home Assistant ou em desempenho de IA com modelos pequenos — a CPU e a iGPU são idênticas.',
-          'Os preços de tabela são dos EUA; no Brasil, os preços variam bastante com impostos de importação e canais de venda, então compare sempre o preço ao vivo antes de decidir.',
+          'Os preços da loja são dos EUA; no Brasil, os preços variam bastante com impostos de importação e canais de venda, então compare sempre o preço ao vivo antes de decidir.',
         ],
         affiliateLinks: [
           { label: 'Comparar preços atuais →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC' },
@@ -3101,7 +3101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Especificação: 'TDP', 'GMKtec G3 Plus (N150)': '6 W TDP; testes: ~9–14 W ocioso, ~21–32 W em carga' },
           { Especificação: 'Dimensões', 'GMKtec G3 Plus (N150)': '114 × 106 × 42.5 mm, ~361 g' },
           { Especificação: 'SO', 'GMKtec G3 Plus (N150)': 'Windows 11 Pro (Linux/Home Assistant OS suportados)' },
-          { Especificação: 'Preço de tabela oficial (EUA)', 'GMKtec G3 Plus (N150)': 'US$ 329,99 (16 GB / 512 GB), normal US$ 439,99' },
+          { Especificação: 'Preço da loja oficial (EUA)', 'GMKtec G3 Plus (N150)': 'US$ 329,99 (16 GB / 512 GB), normal US$ 439,99' },
         ],
         items: [
           'Dois slots de armazenamento — um NVMe (PCIe 3.0) e um SATA (M.2 2242) — permitem um disco de sistema rápido mais armazenamento em massa.',
@@ -3192,9 +3192,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Os preços mudam — confira o preço atual em vez de confiar em um número fixo.** Preço da loja oficial dos EUA em 13 de dezembro de 2026: 16 GB / 512 GB por US$ 329,99 (normal US$ 439,99).',
         columns: ['Sinal', 'Orientação'],
         rows: [
-          { Sinal: 'Bom negócio', Orientação: 'No preço de tabela oficial ou abaixo' },
-          { Sinal: 'Preço justo', Orientação: 'Um pouco acima da tabela, em vendedor com estoque e política de devolução clara' },
-          { Sinal: 'Caro demais', Orientação: 'Bem acima do preço de tabela oficial — espere ou compare com o EQ14 (US$ 389 de tabela)' },
+          { Sinal: 'Bom negócio', Orientação: 'No preço da loja oficial ou abaixo' },
+          { Sinal: 'Preço justo', Orientação: 'Um pouco acima do preço da loja, em vendedor com estoque e política de devolução clara' },
+          { Sinal: 'Caro demais', Orientação: 'Bem acima do preço da loja oficial — espere ou compare com o EQ14 (US$ 389)' },
         ],
         items: [
           'Confirme a RAM e a capacidade de armazenamento do SKU exato — e que você pode expandir o SO-DIMM para 32 GB se quiser a folga.',
@@ -3211,8 +3211,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**Para uma caixa Home Assistant N150, o G3 Plus e o Beelink EQ14 são as duas escolhas. Acima disso, a decisão muda.**',
         items: [
           '**Precisa de RAM expansível em uma caixa N150 →** o GMKtec G3 Plus (esta página).',
-          '**Precisa de Ethernet dupla ou USB-C →** [Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review) — mesma CPU N150, limitado a 16 GB, preço de tabela oficial US$ 389.',
-          '**Quer IA local 7B rápida →** [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, preço de tabela oficial de US$ 799 na configuração de 24 GB / 1 TB, um salto real de velocidade de IA. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+          '**Precisa de Ethernet dupla ou USB-C →** [Beelink EQ14](/pt/smart-home/beelink-eq14-local-ai-review) — mesma CPU N150, limitado a 16 GB, preço da loja oficial US$ 389.',
+          '**Quer IA local 7B rápida →** [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS, preço da loja oficial de US$ 799 na configuração de 24 GB / 1 TB, um salto real de velocidade de IA. Os preços no Brasil podem variar bastante devido a impostos de importação.',
           '**Quer IA local séria ou modelos maiores →** [Minisforum UM890 Pro](/pt/smart-home/minisforum-um890-pro-local-ai-review) (Ryzen 9, 2.5GbE dupla, porta eGPU) ou [GEEKOM A9 Max](/pt/smart-home/geekom-a9-max-local-ai-review) (teto de 128 GB de RAM).',
           'Ainda comparando? Comece pelo [resumo dos melhores mini PCs para Home Assistant + IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
@@ -3246,7 +3246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O G3 Plus tem porta USB-C?', a: 'Não. Este modelo tem quatro portas USB-A e duas saídas HDMI, mas nenhuma porta USB-C. O Beelink EQ14, em comparação, tem uma porta USB-C (10 Gbps, só dados).' },
           { q: 'O G3 Plus tem LAN dupla?', a: 'Não — tem uma única porta 2.5GbE. O Beelink EQ14 tem duas portas 2.5GbE, o que o torna a melhor escolha se você quer que o mini PC também cumpra função de rede.' },
           { q: 'O G3 Plus consegue rodar o Frigate?', a: 'Consegue, mas a detecção só com CPU, sem NPU, limita a um número pequeno de câmeras em resolução/taxa de quadros modesta. É possível, não ideal — uma caixa Ryzen com iGPU mais forte lida melhor com o Frigate.' },
-          { q: 'O GMKtec G3 Plus é melhor que o Beelink EQ14?', a: 'Nenhum dos dois é estritamente melhor — eles trocam vantagens diferentes. O G3 Plus vence no teto de RAM (32 GB vs 16 GB); o EQ14 vence em rede (2.5GbE dupla, mais uma porta USB-C). Pelos preços de tabela oficiais, o G3 Plus custa mais que o EQ14. Escolha com base na troca que mais importa para sua configuração.' },
+          { q: 'O GMKtec G3 Plus é melhor que o Beelink EQ14?', a: 'Nenhum dos dois é estritamente melhor — eles trocam vantagens diferentes. O G3 Plus vence no teto de RAM (32 GB vs 16 GB); o EQ14 vence em rede (2.5GbE dupla, mais uma porta USB-C). Pelos preços da loja oficiais, o G3 Plus custa mais que o EQ14. Escolha com base na troca que mais importa para sua configuração.' },
           { q: 'GMKtec G3 Plus vs Raspberry Pi 5 para Home Assistant?', a: 'O G3 Plus tem muito mais folga de RAM, compatibilidade x86 e espaço para adicionar um LLM local — o Pi 5 é mais barato e menor, mas bem mais limitado em RAM e CPU para qualquer coisa além do próprio Home Assistant.' },
           { q: 'O G3 Plus é bom para operação 24/7?', a: 'Sim. O N150 é um chip de 6 W de TDP e testadores mediram cerca de 9–14 W em repouso, então mantê-lo ligado sai barato. Não há dados de durabilidade de longo prazo, pois a PromptQuorum não rodou um continuamente.' },
           { q: 'Quanta energia o G3 Plus consome?', a: 'Testadores independentes mediram cerca de 9–14 W em repouso e cerca de 21–32 W sob carga. A 9–14 W o ano inteiro, são cerca de 79–123 kWh — multiplique pela sua tarifa de energia.' },
@@ -3324,9 +3324,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة GMKtec G3 Plus N150 (2026): حاسوب mini PC بذاكرة قابلة للترقية لـ Home Assistant + الذكاء الاصطناعي المحلي؟',
     seoTitle: 'مراجعة GMKtec G3 Plus N150 2026: حاسوب HA',
     intro:
-      'جهاز GMKtec NucBox G3 Plus (بمعالج Intel N150، وذاكرة DDR4 بقناة واحدة قابلة للترقية إلى 32 GB) هو حاسوب mini PC من فئة المبتدئين مصمم لمنزل ذكي يعتمد المعالجة المحلية أولاً. في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداد 16 GB / 512 GB بسعر $329.99 (السعر المعتاد $439.99)، وكانت صفحة المنتج تشير إلى أن هذا الخيار نافد أو غير متاح بينما أظهرته صفحة المجموعة في المتجر على أنه متوفر (سعر قائمة أمريكي وقد تختلف الأسعار المحلية). يشغّل Home Assistant ونموذجاً محلياً صغيراً، مع ميزة حقيقية على بعض المنافسين: ذاكرته RAM عبارة عن SO-DIMM قابل للاستبدال وليست ملحومة. تتحقق هذه المراجعة من مواصفاته مقابل الشركة المصنّعة ومصادر مستقلة، وتضع توقعات صادقة لسرعة الـ LLM المحلي، وتمنحه درجة مباشرة مقابل Beelink EQ14 وأجهزة الترقية من فئة Ryzen.',
+      'جهاز GMKtec NucBox G3 Plus (بمعالج Intel N150، وذاكرة DDR4 بقناة واحدة قابلة للترقية إلى 32 GB) هو حاسوب mini PC من فئة المبتدئين مصمم لمنزل ذكي يعتمد المعالجة المحلية أولاً. في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداد 16 GB / 512 GB بسعر $329.99 (السعر المعتاد $439.99)، وكانت صفحة المنتج تشير إلى أن هذا الخيار نافد أو غير متاح بينما أظهرته صفحة المجموعة في المتجر على أنه متوفر (سعر عرض أمريكي وقد تختلف الأسعار المحلية). يشغّل Home Assistant ونموذجاً محلياً صغيراً، مع ميزة حقيقية على بعض المنافسين: ذاكرته RAM عبارة عن SO-DIMM قابل للاستبدال وليست ملحومة. تتحقق هذه المراجعة من مواصفاته مقابل الشركة المصنّعة ومصادر مستقلة، وتضع توقعات صادقة لسرعة الـ LLM المحلي، وتمنحه درجة مباشرة مقابل Beelink EQ14 وأجهزة الترقية من فئة Ryzen.',
     metaDescription:
-      'مراجعة GMKtec G3 Plus N150 2026: أسعار القوائم الرسمية، بطاقة تقييم، دليل إعدادات، ومقارنة مباشرة مع EQ14. جهاز Home Assistant بذاكرة قابلة للترقية.',
+      'مراجعة GMKtec G3 Plus N150 2026: أسعار المتجر الرسمية، بطاقة تقييم، دليل إعدادات، ومقارنة مباشرة مع EQ14. جهاز Home Assistant بذاكرة قابلة للترقية.',
     twitterDescription:
       'GMKtec G3 Plus (2026): معالج Intel N150، وذاكرة DDR4 قابلة للترقية إلى 32 GB (غير ملحومة)، بسعر رسمي $329.99 لإعداد 16 GB / 512 GB. جدول التقييم، واختيار الإعداد، وأين يتفوق على Beelink EQ14 وأين يخسر.',
     readTime: '9 دقائق للقراءة',
@@ -3348,7 +3348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل GMKtec G3 Plus جيد لـ Home Assistant والذكاء الاصطناعي المحلي؟',
         answer:
-          'نعم لـ Home Assistant، مع قيود حقيقية على الذكاء الاصطناعي. يشغّل معالج Intel N150 (4 أنوية) وكرت Intel UHD وذاكرة DDR4 كلاً من Home Assistant ونموذج محلي صغير بشكل جيد. ولأن منفذ SO-DIMM الوحيد يصل إلى 32 GB، فلديه هامش أكبر من المنافسين المحدودين بـ 16 GB مثل EQ14 — لكن DDR4 بقناة واحدة وغياب الـ NPU يبقيان أي شيء يتجاوز النموذج الصغير بطيئاً، كما ارتفعت أسعار ذاكرة DDR4 في 2026، لذا تحقق من السعر الحالي لوحدة SO-DIMM بسعة 32 GB قبل الاعتماد على تلك الترقية. بسعر قائمة أمريكي رسمي قدره $329.99 لإعداد 16 GB / 512 GB (المعتاد $439.99، وحالة المخزون في المتجر غير واضحة)، فهو مركز لـ Home Assistant وليس جهازاً لتشغيل LLM.',
+          'نعم لـ Home Assistant، مع قيود حقيقية على الذكاء الاصطناعي. يشغّل معالج Intel N150 (4 أنوية) وكرت Intel UHD وذاكرة DDR4 كلاً من Home Assistant ونموذج محلي صغير بشكل جيد. ولأن منفذ SO-DIMM الوحيد يصل إلى 32 GB، فلديه هامش أكبر من المنافسين المحدودين بـ 16 GB مثل EQ14 — لكن DDR4 بقناة واحدة وغياب الـ NPU يبقيان أي شيء يتجاوز النموذج الصغير بطيئاً، كما ارتفعت أسعار ذاكرة DDR4 في 2026، لذا تحقق من السعر الحالي لوحدة SO-DIMM بسعة 32 GB قبل الاعتماد على تلك الترقية. بسعر عرض أمريكي رسمي قدره $329.99 لإعداد 16 GB / 512 GB (المعتاد $439.99، وحالة المخزون في المتجر غير واضحة)، فهو مركز لـ Home Assistant وليس جهازاً لتشغيل LLM.',
         bullets: [
           'المعالج: Intel N150 — 4 أنوية / 4 خيوط، كرت Intel UHD (24 EU)، بلا NPU',
           'الذاكرة: DDR4-3200، منفذ SO-DIMM واحد، قابل للترقية إلى 32 GB (قابل للاستبدال، غير ملحوم — لكن لا يوجد طراز مصنع جاهز بسعة 32 GB)',
@@ -3403,7 +3403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أردت أداء ألعاب',
         ],
         affiliateLinks: [
-          { label: 'تحقق من سعر GMKtec →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)' },
+          { label: 'تحقق من سعر GMKtec →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (سعر المتجر الأمريكي الرسمي، 16 GB / 512 GB)' },
           { label: 'قارن G3 Plus مع EQ14 →', url: '#vs-eq14', productName: 'Beelink EQ14 comparison', productCategory: 'Mini PC' },
         ],
       },
@@ -3422,7 +3422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الفئة': 'توسعة التخزين', 'الدرجة': '9/10', 'السبب': 'NVMe (حتى 4 TB) إضافةً إلى SATA M.2 منفصل (حتى 2 TB)' },
           { 'الفئة': 'الشبكة', 'الدرجة': '5/10', 'السبب': 'منفذ 2.5GbE واحد وبلا USB-C — يتفوق EQ14 هنا' },
           { 'الفئة': 'الضجيج', 'الدرجة': '9/10', 'السبب': 'مروحة صغيرة وحمل حراري منخفض في أحمال المركز الخاملة غالباً' },
-          { 'الفئة': 'القيمة', 'الدرجة': '7/10', 'السبب': 'سعر القائمة $329.99 أقل من $389 لجهاز EQ14؛ حالة المخزون غير واضحة' },
+          { 'الفئة': 'القيمة', 'الدرجة': '7/10', 'السبب': 'سعر المتجر $329.99 سعر تخفيض أقل من $389 لجهاز EQ14 (والسعر العادي $439.99 أعلى منه)؛ حالة المخزون غير واضحة' },
           { 'الفئة': 'الاستخدام على مدار الساعة', 'الدرجة': '9/10', 'السبب': 'استهلاك منخفض للطاقة وحرارة مقبولة يجعلان التشغيل الدائم رخيصاً' },
           { 'الفئة': 'الإجمالي', 'الدرجة': '7.6/10', 'السبب': 'مركز Home Assistant قوي يمكنه تجربة ذكاء اصطناعي محلي خفيف — لا جهاز ذكاء اصطناعي' },
         ],
@@ -3446,16 +3446,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم — لمن هو مناسب',
         content:
-          '**اشترِ GMKtec G3 Plus إذا أردت جهاز Home Assistant منخفض الطاقة وتقدّر منفذ ذاكرة قابلاً للاستبدال يصل إلى 32 GB.** بسعر القائمة الرسمي $329.99 لإعداد 16 GB / 512 GB فهو أرخص من Beelink EQ14 البالغ $389، وسقف ذاكرته أعلى. لا تتوقع مساعداً محلياً سريعاً — فمعالج Intel N150 بذاكرة DDR4 ذات القناة الواحدة يتعامل مع النماذج الصغيرة فقط.\n\n**ما الذي يميز G3 Plus: الذاكرة القابلة للترقية.** يستخدم G3 Plus SO-DIMM من نوع DDR4 قابلاً للاستبدال، يدعم حتى 32 GB. وهذا مهم لخادم Home Assistant لأن الجهاز نفسه يمكنه لاحقاً استضافة إضافات أكثر وقاعدة بيانات وقليلاً من سياق ذكاء اصطناعي محلي إضافي مع نمو إعدادك — دون شراء جهاز جديد.\n\n**GMKtec G3 Plus ليس أفضل حاسوب للذكاء الاصطناعي المحلي. إنه أحد أفضل حواسيب Home Assistant منخفضة الطاقة التي يمكنها أيضاً تشغيل ذكاء اصطناعي محلي.** إذا أردت منفذَي شبكة، فإن Beelink EQ14 هو المركز الأفضل لذلك. وإذا أردت سرعة ذكاء اصطناعي محلي حقيقية، فانتقل إلى جهاز Ryzen مثل SER8.',
+          '**اشترِ GMKtec G3 Plus إذا أردت جهاز Home Assistant منخفض الطاقة وتقدّر منفذ ذاكرة قابلاً للاستبدال يصل إلى 32 GB.** بسعر المتجر الرسمي $329.99 لإعداد 16 GB / 512 GB فهو أرخص من Beelink EQ14 البالغ $389، وسقف ذاكرته أعلى. لكن هذا سعر تخفيض: السعر العادي $439.99 أعلى من $389 لجهاز EQ14. لا تتوقع مساعداً محلياً سريعاً — فمعالج Intel N150 بذاكرة DDR4 ذات القناة الواحدة يتعامل مع النماذج الصغيرة فقط.\n\n**ما الذي يميز G3 Plus: الذاكرة القابلة للترقية.** يستخدم G3 Plus SO-DIMM من نوع DDR4 قابلاً للاستبدال، يدعم حتى 32 GB. وهذا مهم لخادم Home Assistant لأن الجهاز نفسه يمكنه لاحقاً استضافة إضافات أكثر وقاعدة بيانات وقليلاً من سياق ذكاء اصطناعي محلي إضافي مع نمو إعدادك — دون شراء جهاز جديد.\n\n**GMKtec G3 Plus ليس أفضل حاسوب للذكاء الاصطناعي المحلي. إنه أحد أفضل حواسيب Home Assistant منخفضة الطاقة التي يمكنها أيضاً تشغيل ذكاء اصطناعي محلي.** إذا أردت منفذَي شبكة، فإن Beelink EQ14 هو المركز الأفضل لذلك. وإذا أردت سرعة ذكاء اصطناعي محلي حقيقية، فانتقل إلى جهاز Ryzen مثل SER8.',
         affiliateLinks: [
-          { label: 'تحقق من السعر الحالي — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)' },
+          { label: 'تحقق من السعر الحالي — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (سعر المتجر الأمريكي الرسمي، 16 GB / 512 GB)' },
         ],
       },
       whichConfig: {
         id: 'which-config',
         title: 'أي إعداد ينبغي أن تشتريه؟',
         content:
-          '**في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداداً واحداً من G3 Plus: 16 GB / 512 GB بسعر $329.99 (المعتاد $439.99). لا يوجد طراز مصنعي بسعة 32 GB؛ إنها ترقية تركّبها بنفسك.** أشارت صفحة المنتج إلى أن الخيار نافد أو غير متاح بينما أظهرته صفحة المجموعة على أنه متوفر. هذا سعر قائمة أمريكي، وقد تختلف الأسعار المحلية، ولم يتم التحقق من أسعار البائعين الآخرين — تأكد دائماً من السعر الحالي قبل الشراء.',
+          '**في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداداً واحداً من G3 Plus: 16 GB / 512 GB بسعر $329.99 (المعتاد $439.99). لا يوجد طراز مصنعي بسعة 32 GB؛ إنها ترقية تركّبها بنفسك.** أشارت صفحة المنتج إلى أن الخيار نافد أو غير متاح بينما أظهرته صفحة المجموعة على أنه متوفر. هذا سعر عرض أمريكي، وقد تختلف الأسعار المحلية، ولم يتم التحقق من أسعار البائعين الآخرين — تأكد دائماً من السعر الحالي قبل الشراء.',
         columns: ['الإعداد', 'السعر الرسمي في المتجر', 'الأنسب لـ'],
         rows: [
           { 'الإعداد': 'وحدة عارية (بلا ذاكرة/تخزين/نظام تشغيل)', 'السعر الرسمي في المتجر': 'غير مدرج — تحقق من العرض الحالي', 'الأنسب لـ': 'فقط إذا كنت تملك بالفعل SO-DIMM من نوع DDR4 وقرص NVMe — وإلا فالطرازات الجاهزة أفضل قيمة' },
@@ -3470,13 +3470,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'كانت حالة المخزون في المتجر الرسمي غير واضحة. ولم تُفحص عروض البائعين الآخرين (مثل Amazon) وقد تختلف — تأكد من البائع وإعداد RAM/SSD بالضبط وشروط الإرجاع قبل الشراء.',
         ],
         affiliateLinks: [
-          { label: 'انظر سعر 16GB/512GB →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)' },
+          { label: 'انظر سعر 16GB/512GB →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus 16GB/512GB', productCategory: 'Mini PC', priceRange: '$329.99 (سعر المتجر الأمريكي الرسمي، 16 GB / 512 GB)' },
         ],
       },
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus مقابل Beelink EQ14 — أيهما تشتري؟',
-        content: '**كلاهما يستخدم معالج Intel N150 نفسه؛ وبأسعار القوائم الرسمية يكلّف G3 Plus ($329.99 لسعة 16 GB / 512 GB) أقل من EQ14 ($389 لسعة 16 GB / 500 GB) — يدور القرار بين سقف الذاكرة والسعر من جهة والشبكة من جهة أخرى.**',
+        content: '**كلاهما يستخدم معالج Intel N150 نفسه؛ وبأسعار المتجر الرسمية يكلّف G3 Plus ($329.99 لسعة 16 GB / 512 GB) أقل من EQ14 ($389 لسعة 16 GB / 500 GB) في التخفيض، وأغلى منه بسعره العادي $439.99 — يدور القرار بين سقف الذاكرة والسعر من جهة والشبكة من جهة أخرى.**',
         columns: ['الميزة', 'G3 Plus', 'Beelink EQ14', 'الفائز'],
         rows: [
           { 'الميزة': 'المعالج', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', 'الفائز': 'تعادل' },
@@ -3484,12 +3484,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الميزة': 'الإيثرنت', 'G3 Plus': '1× 2.5GbE', 'Beelink EQ14': '2× 2.5GbE', 'الفائز': 'EQ14' },
           { 'الميزة': 'USB-C', 'G3 Plus': 'لا يوجد', 'Beelink EQ14': 'نعم (10 Gbps، بيانات فقط)', 'الفائز': 'EQ14' },
           { 'الميزة': 'التخزين', 'G3 Plus': '1× NVMe + 1× SATA M.2', 'Beelink EQ14': '2× NVMe (PCIe 3.0)', 'الفائز': 'يعتمد على الاستخدام' },
-          { 'الميزة': 'طاقة الخمول', 'G3 Plus': 'TDP 6 W (الشريحة نفسها)', 'Beelink EQ14': 'TDP 6 W (الشريحة نفسها)', 'الفائز': 'تعادل' },
-          { 'الميزة': 'السعر الرسمي في المتجر', 'G3 Plus': '$329.99 (16 GB / 512 GB)', 'Beelink EQ14': '$389 (16 GB / 500 GB، طلب مسبق)', 'الفائز': 'G3 Plus (سعر قائمة أقل)' },
+          { 'الميزة': 'CPU TDP', 'G3 Plus': 'TDP 6 W (الشريحة نفسها)', 'Beelink EQ14': 'TDP 6 W (الشريحة نفسها)', 'الفائز': 'تعادل' },
+          { 'الميزة': 'السعر الرسمي في المتجر', 'G3 Plus': '$329.99 (16 GB / 512 GB)', 'Beelink EQ14': '$389 (16 GB / 500 GB، طلب مسبق)', 'الفائز': 'G3 Plus في التخفيض فقط' },
           { 'الميزة': 'الأنسب لـ', 'G3 Plus': 'ذاكرة قابلة للترقية، إعدادات بشبكة واحدة', 'Beelink EQ14': 'Home Assistant بحمل شبكي كبير، مثلاً كجهاز ثانوي قرب الراوتر', 'الفائز': 'يعتمد على أولويتك' },
         ],
         items: [
-          '**اختيارنا:** اختر G3 Plus إذا كنت تقدّر هامش الذاكرة وسعر القائمة الأقل ولا تحتاج منفذ إيثرنت ثانياً. واختر EQ14 إذا احتجت منفذي 2.5GbE أو منفذ USB-C — راجع [المراجعة الكاملة لجهاز Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review).',
+          '**اختيارنا:** اختر G3 Plus إذا كنت تقدّر هامش الذاكرة وسعر التخفيض الحالي ولا تحتاج منفذ إيثرنت ثانياً. واختر EQ14 إذا احتجت منفذي 2.5GbE أو منفذ USB-C — راجع [المراجعة الكاملة لجهاز Beelink EQ14](/ar/smart-home/beelink-eq14-local-ai-review).',
           'لا يتفوق أي جهاز على الآخر بشكل ملموس في أداء Home Assistant أو الذكاء الاصطناعي بالنماذج الصغيرة — فالمعالج وكرت الرسوم المدمج متطابقان.',
         ],
         affiliateLinks: [
@@ -3606,16 +3606,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المؤشر', 'التوجيه'],
         rows: [
           { 'المؤشر': 'صفقة جيدة', 'التوجيه': 'عند السعر الرسمي أو أقل' },
-          { 'المؤشر': 'سعر عادل', 'التوجيه': 'أعلى قليلاً من القائمة لدى بائع لديه مخزون وسياسة إرجاع واضحة' },
-          { 'المؤشر': 'مرتفع جداً', 'التوجيه': 'أعلى بكثير من السعر الرسمي — انتظر أو قارن بـ EQ14 (سعر القائمة $389)' },
+          { 'المؤشر': 'سعر عادل', 'التوجيه': 'أعلى قليلاً من سعر المتجر لدى بائع لديه مخزون وسياسة إرجاع واضحة' },
+          { 'المؤشر': 'مرتفع جداً', 'التوجيه': 'أعلى بكثير من السعر الرسمي — انتظر أو قارن بـ EQ14 (سعر المتجر $389)' },
         ],
         items: [
           'تأكد من سعة الذاكرة والتخزين للطراز المحدد — ومن إمكانية ترقية الـ SO-DIMM إلى 32 GB إذا أردت الهامش.',
           'كانت حالة المخزون في المتجر الرسمي غير واضحة، لذا افحص أي عرض متوفر بعناية: البائع وإعداد RAM/SSD بالضبط وشروط الإرجاع.',
-          'الشحن والضرائب والتوفر: الجهاز مصنوع في الصين، وقد تغيرت قواعد الاستيراد في 2025–2026 (انتهاء الإعفاء الأمريكي لما دون 800 دولار وعتبة الإعفاء الأوروبية البالغة 150 يورو) — قارن السعر النهائي عند الدفع لا سعر القائمة فقط.',
+          'الشحن والضرائب والتوفر: الجهاز مصنوع في الصين، وقد تغيرت قواعد الاستيراد في 2025–2026 (انتهاء الإعفاء الأمريكي لما دون 800 دولار وعتبة الإعفاء الأوروبية البالغة 150 يورو) — قارن السعر النهائي عند الدفع لا سعر المتجر فقط.',
         ],
         affiliateLinks: [
-          { label: 'تحقق من سعر G3 Plus اليوم →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (سعر القائمة الأمريكي الرسمي، 16 GB / 512 GB)' },
+          { label: 'تحقق من سعر G3 Plus اليوم →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99 (سعر المتجر الأمريكي الرسمي، 16 GB / 512 GB)' },
         ],
       },
       alternatives: {

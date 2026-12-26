@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Footprints are approximate and depend on quantization — for VRAM and quantization depth, see the [best local LLMs guide](/local-llms/best-local-llms).',
-          'Qwen3.5 and Gemma 4 sizes are the download sizes listed on their Ollama pages; Gemma 4 E4B is larger than its 4.5B effective parameters suggest because the listed 8B figure includes embeddings.',
+          'Qwen3.5 and Gemma 4 sizes are the download sizes listed on their Ollama pages; Gemma 4 E4B is larger than its 4.5B effective parameters suggest because it has 8B total parameters including embeddings, according to [Google\'s model card](https://huggingface.co/google/gemma-4-E4B-it).',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'Download size of local models for smart home control: Qwen3 4B and Phi-4-mini about 2.5 GB, Gemma 3 4B about 3.4 GB (chat only), Qwen3 8B about 5 GB.',
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mini PC with GPU/NPU:** Qwen3.5 9B or Qwen3 8B for more capability at acceptable latency; Gemma 4 26B-A4B if you have 24 GB-class memory — see [best mini PCs for Home Assistant + local AI](/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'Model picks by hardware budget: Raspberry Pi or low-power hosts run Llama 3.2 3B or Qwen3 4B, CPU-only mini PCs run Qwen3 4B or Phi-4-mini, and a GPU or NPU mini PC unlocks Qwen3 8B.',
+        imageCaption: 'Model picks by hardware budget: Raspberry Pi or low-power hosts run Llama 3.2 3B or Qwen3 4B, CPU-only mini PCs run Qwen3.5 4B, Qwen3 4B or Phi-4-mini, and a GPU or NPU mini PC unlocks Qwen3.5 9B or Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -375,7 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'البصمات تقريبية وتعتمد على التكميم — لتفاصيل VRAM والتكميم راجع [دليل أفضل النماذج المحلية](/ar/local-llms/best-local-llms).',
-          'أحجام Qwen3.5 وGemma 4 هي أحجام التنزيل المذكورة في صفحات Ollama؛ وGemma 4 E4B أكبر مما توحي به معاملاته الفعّالة 4.5B لأن رقم 8B المذكور يشمل التضمينات.',
+          'أحجام Qwen3.5 وGemma 4 هي أحجام التنزيل المذكورة في صفحات Ollama؛ وGemma 4 E4B أكبر مما توحي به معاملاته الفعّالة 4.5B لأن إجمالي معاملاته 8B بما فيها التضمينات بحسب [بطاقة النموذج من Google](https://huggingface.co/google/gemma-4-E4B-it).',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'حجم تنزيل النماذج المحلية للمنزل الذكي: Qwen3 4B وPhi-4-mini نحو 2.5 GB، وGemma 3 4B نحو 3.4 GB (محادثة فقط)، وQwen3 8B نحو 5 GB.',
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mini PC مع GPU/NPU:** Qwen3.5 9B أو Qwen3 8B لقدرة أكبر بزمن استجابة مقبول؛ وGemma 4 26B-A4B إن توفرت ذاكرة من فئة 24 GB — راجع [أفضل mini PCs لـ Home Assistant + ذكاء اصطناعي محلي](/ar/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'اختيار النموذج حسب ميزانية الأجهزة: Raspberry Pi أو المضيفات منخفضة الطاقة تشغّل Llama 3.2 3B أو Qwen3 4B، والحاسوب المصغر بلا GPU يشغّل Qwen3 4B أو Phi-4-mini، ومع GPU أو NPU يمكن تشغيل Qwen3 8B.',
+        imageCaption: 'اختيار النموذج حسب ميزانية الأجهزة: Raspberry Pi أو المضيفات منخفضة الطاقة تشغّل Llama 3.2 3B أو Qwen3 4B، والحاسوب المصغر بلا GPU يشغّل Qwen3.5 4B أو Qwen3 4B أو Phi-4-mini، ومع GPU أو NPU يمكن تشغيل Qwen3.5 9B أو Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Die Bedarfe sind ungefähr und hängen von der Quantisierung ab – mehr zu VRAM und Quantisierung im [Leitfaden zu den besten lokalen LLMs](/de/local-llms/best-local-llms).',
-          'Die Größen von Qwen3.5 und Gemma 4 sind die Download-Größen auf den Ollama-Seiten; Gemma 4 E4B ist größer, als die 4,5B effektiven Parameter vermuten lassen, weil die genannten 8B die Embeddings einschließen.',
+          'Die Größen von Qwen3.5 und Gemma 4 sind die Download-Größen auf den Ollama-Seiten; Gemma 4 E4B ist größer, als die 4,5B effektiven Parameter vermuten lassen, weil es laut [Googles Modellkarte](https://huggingface.co/google/gemma-4-E4B-it) inklusive Embeddings insgesamt 8B Parameter hat.',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'Downloadgröße lokaler Modelle für die Smart-Home-Steuerung: Qwen3 4B und Phi-4-mini etwa 2,5 GB, Gemma 3 4B etwa 3,4 GB (nur Chat), Qwen3 8B etwa 5 GB.',
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mini-PC mit GPU/NPU:** Qwen3.5 9B oder Qwen3 8B für mehr Leistungsfähigkeit bei akzeptabler Latenz; Gemma 4 26B-A4B bei 24-GB-Speicherklasse – siehe [beste Mini-PCs für Home Assistant + lokale KI](/de/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'Modellauswahl nach Hardware-Budget: Raspberry Pi oder stromsparende Hosts nutzen Llama 3.2 3B oder Qwen3 4B, reine CPU-Mini-PCs Qwen3 4B oder Phi-4-mini, und ein Mini-PC mit GPU oder NPU ermöglicht Qwen3 8B.',
+        imageCaption: 'Modellauswahl nach Hardware-Budget: Raspberry Pi oder stromsparende Hosts nutzen Llama 3.2 3B oder Qwen3 4B, reine CPU-Mini-PCs Qwen3.5 4B, Qwen3 4B oder Phi-4-mini, und ein Mini-PC mit GPU oder NPU ermöglicht Qwen3.5 9B oder Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Las huellas son aproximadas y dependen de la cuantización — para VRAM y cuantización, consulta la [guía de los mejores LLM locales](/es/local-llms/best-local-llms).',
-          'Los tamaños de Qwen3.5 y Gemma 4 son los de descarga que indican sus páginas de Ollama; Gemma 4 E4B es mayor de lo que sugieren sus 4,5B efectivos porque la cifra de 8B incluye los embeddings.',
+          'Los tamaños de Qwen3.5 y Gemma 4 son los de descarga que indican sus páginas de Ollama; Gemma 4 E4B es mayor de lo que sugieren sus 4,5B efectivos porque tiene 8B parámetros en total contando los embeddings, según la [ficha del modelo de Google](https://huggingface.co/google/gemma-4-E4B-it).',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'Tamaño de descarga de modelos locales para el control del hogar: Qwen3 4B y Phi-4-mini unos 2.5 GB, Gemma 3 4B unos 3.4 GB (solo chat), Qwen3 8B unos 5 GB.',
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mini PC con GPU/NPU:** Qwen3.5 9B o Qwen3 8B para más capacidad con latencia aceptable; Gemma 4 26B-A4B si tienes memoria de clase 24 GB — consulta [mejores mini PC para Home Assistant + IA local](/es/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'Modelos según el hardware: Raspberry Pi o equipos de bajo consumo con Llama 3.2 3B o Qwen3 4B, mini PC solo con CPU con Qwen3 4B o Phi-4-mini, y un mini PC con GPU o NPU permite Qwen3 8B.',
+        imageCaption: 'Modelos según el hardware: Raspberry Pi o equipos de bajo consumo con Llama 3.2 3B o Qwen3 4B, mini PC solo con CPU con Qwen3.5 4B, Qwen3 4B o Phi-4-mini, y un mini PC con GPU o NPU permite Qwen3.5 9B o Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '풋프린트는 근사치이며 양자화에 따라 달라집니다. VRAM과 양자화는 [최고의 로컬 LLM 가이드](/ko/local-llms/best-local-llms)를 참조하십시오.',
-          'Qwen3.5와 Gemma 4의 크기는 Ollama 페이지에 표기된 다운로드 크기입니다. Gemma 4 E4B는 표기된 8B에 임베딩이 포함되어 있어 유효 4.5B로 짐작하는 것보다 큽니다.',
+          'Qwen3.5와 Gemma 4의 크기는 Ollama 페이지에 표기된 다운로드 크기입니다. Gemma 4 E4B는 [Google 모델 카드](https://huggingface.co/google/gemma-4-E4B-it)에 따르면 임베딩을 포함한 전체 파라미터가 8B이므로 유효 4.5B로 짐작하는 것보다 큽니다.',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: '스마트 홈용 로컬 모델의 다운로드 크기: Qwen3 4B와 Phi-4-mini 약 2.5 GB, Gemma 3 4B 약 3.4 GB(대화 전용), Qwen3 8B 약 5 GB.',
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**GPU/NPU 탑재 미니 PC:** 허용 가능한 지연 시간에서 더 높은 성능을 위해 Qwen3.5 9B 또는 Qwen3 8B, 24 GB급 메모리가 있다면 Gemma 4 26B-A4B — [Home Assistant + 로컬 AI를 위한 최고의 미니 PC](/ko/smart-home/best-mini-pc-home-assistant-local-ai) 참조.',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: '하드웨어 예산별 선택: Raspberry Pi나 저전력 호스트는 Llama 3.2 3B 또는 Qwen3 4B, CPU 전용 미니 PC는 Qwen3 4B 또는 Phi-4-mini, GPU나 NPU 미니 PC는 Qwen3 8B.',
+        imageCaption: '하드웨어 예산별 선택: Raspberry Pi나 저전력 호스트는 Llama 3.2 3B 또는 Qwen3 4B, CPU 전용 미니 PC는 Qwen3.5 4B, Qwen3 4B 또는 Phi-4-mini, GPU나 NPU 미니 PC는 Qwen3.5 9B 또는 Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -1378,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Les empreintes sont approximatives et dépendent de la quantification — pour la VRAM et la quantification, voir le [guide des meilleurs LLM locaux](/fr/local-llms/best-local-llms).',
-          'Les tailles de Qwen3.5 et Gemma 4 sont les tailles de téléchargement indiquées sur leurs pages Ollama ; Gemma 4 E4B est plus gros que ses 4,5B effectifs ne le laissent penser, car le chiffre de 8B inclut les embeddings.',
+          'Les tailles de Qwen3.5 et Gemma 4 sont les tailles de téléchargement indiquées sur leurs pages Ollama ; Gemma 4 E4B est plus gros que ses 4,5B effectifs ne le laissent penser, car il compte 8B paramètres au total, embeddings compris, selon la [fiche du modèle de Google](https://huggingface.co/google/gemma-4-E4B-it).',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'Taille de téléchargement des modèles locaux pour la domotique : Qwen3 4B et Phi-4-mini environ 2.5 Go, Gemma 3 4B environ 3.4 Go (chat seul), Qwen3 8B environ 5 Go.',
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mini-PC avec GPU/NPU :** Qwen3.5 9B ou Qwen3 8B pour plus de capacités à latence acceptable ; Gemma 4 26B-A4B avec une mémoire de classe 24 Go — voir [meilleurs mini-PC pour Home Assistant + IA locale](/fr/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'Choix selon le budget matériel : Raspberry Pi ou hôtes basse consommation avec Llama 3.2 3B ou Qwen3 4B, mini PC sans GPU avec Qwen3 4B ou Phi-4-mini, et un mini PC avec GPU ou NPU permet Qwen3 8B.',
+        imageCaption: 'Choix selon le budget matériel : Raspberry Pi ou hôtes basse consommation avec Llama 3.2 3B ou Qwen3 4B, mini PC sans GPU avec Qwen3.5 4B, Qwen3 4B ou Phi-4-mini, et un mini PC avec GPU ou NPU permet Qwen3.5 9B ou Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'サイズは概算で量子化に依存します。VRAMと量子化の詳細は[最適なローカルLLMガイド](/ja/local-llms/best-local-llms)をご覧ください。',
-          'Qwen3.5とGemma 4のサイズはOllamaの各ページに記載のダウンロードサイズです。Gemma 4 E4Bは、記載の8Bに埋め込みが含まれるため、実効4.5Bから想像するより大きくなります。',
+          'Qwen3.5とGemma 4のサイズはOllamaの各ページに記載のダウンロードサイズです。Gemma 4 E4Bは、[Googleのモデルカード](https://huggingface.co/google/gemma-4-E4B-it)によると埋め込みを含む総パラメータが8Bあるため、実効4.5Bから想像するより大きくなります。',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'スマートホーム向けローカルモデルのダウンロードサイズ：Qwen3 4BとPhi-4-miniは約2.5 GB、Gemma 3 4Bは約3.4 GB（会話のみ）、Qwen3 8Bは約5 GB。',
@@ -1644,7 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**GPU/NPU搭載ミニPC：** 許容できる遅延でより高い能力を求めるならQwen3.5 9BまたはQwen3 8B。24 GBクラスのメモリがあればGemma 4 26B-A4B — [Home Assistant＋ローカルAIに最適なミニPC](/ja/smart-home/best-mini-pc-home-assistant-local-ai)を参照。',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'ハードウェア予算別の候補：Raspberry Piや低消費電力ホストはLlama 3.2 3BかQwen3 4B、CPUのみのミニPCはQwen3 4BかPhi-4-mini、GPUやNPU付きのミニPCならQwen3 8B。',
+        imageCaption: 'ハードウェア予算別の候補：Raspberry Piや低消費電力ホストはLlama 3.2 3BかQwen3 4B、CPUのみのミニPCはQwen3.5 4B、Qwen3 4B、Phi-4-mini、GPUやNPU付きのミニPCならQwen3.5 9BかQwen3 8B。',
       },
       homeLlm: {
         id: 'home-llm',
@@ -1878,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Os tamanhos são aproximados e dependem da quantização — para VRAM e quantização, veja o [guia dos melhores LLMs locais](/pt/local-llms/best-local-llms).',
-          'Os tamanhos de Qwen3.5 e Gemma 4 são os tamanhos de download listados nas páginas do Ollama; o Gemma 4 E4B é maior do que seus 4,5B efetivos sugerem, porque o valor de 8B inclui os embeddings.',
+          'Os tamanhos de Qwen3.5 e Gemma 4 são os tamanhos de download listados nas páginas do Ollama; o Gemma 4 E4B é maior do que seus 4,5B efetivos sugerem, porque tem 8B de parâmetros no total, contando os embeddings, segundo o [model card do Google](https://huggingface.co/google/gemma-4-E4B-it).',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: 'Tamanho de download de modelos locais para controle da casa: Qwen3 4B e Phi-4-mini cerca de 2.5 GB, Gemma 3 4B cerca de 3.4 GB (só chat), Qwen3 8B cerca de 5 GB.',
@@ -1894,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mini PC com GPU/NPU:** Qwen3.5 9B ou Qwen3 8B para mais capacidade com latência aceitável; Gemma 4 26B-A4B se tiver memória da classe de 24 GB — veja [melhores mini PCs para Home Assistant + IA local](/pt/smart-home/best-mini-pc-home-assistant-local-ai).',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: 'Modelos por orçamento de hardware: Raspberry Pi ou hosts de baixo consumo com Llama 3.2 3B ou Qwen3 4B, mini PC só com CPU com Qwen3 4B ou Phi-4-mini, e um mini PC com GPU ou NPU permite o Qwen3 8B.',
+        imageCaption: 'Modelos por orçamento de hardware: Raspberry Pi ou hosts de baixo consumo com Llama 3.2 3B ou Qwen3 4B, mini PC só com CPU com Qwen3.5 4B, Qwen3 4B ou Phi-4-mini, e um mini PC com GPU ou NPU permite o Qwen3.5 9B ou o Qwen3 8B.',
       },
       homeLlm: {
         id: 'home-llm',
@@ -2128,7 +2128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '占用为近似值，取决于量化——VRAM 和量化细节见[最佳本地 LLM 指南](/zh/local-llms/best-local-llms)。',
-          'Qwen3.5 和 Gemma 4 的大小为其 Ollama 页面列出的下载大小；Gemma 4 E4B 比其 4.5B 有效参数所暗示的更大，因为列出的 8B 数字包含了嵌入层。',
+          'Qwen3.5 和 Gemma 4 的大小为其 Ollama 页面列出的下载大小；Gemma 4 E4B 比其 4.5B 有效参数所暗示的更大，因为根据 [Google 模型卡](https://huggingface.co/google/gemma-4-E4B-it)，含嵌入层在内的总参数为 8B。',
         ],
         image: '/images/best-local-llm-models-smart-home-footprint-comparison-en.svg',
         imageCaption: '智能家居本地模型的下载大小：Qwen3 4B 和 Phi-4-mini 约 2.5 GB，Gemma 3 4B 约 3.4 GB（仅对话），Qwen3 8B 约 5 GB。',
@@ -2144,7 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**带 GPU/NPU 的迷你主机：** 用 Qwen3.5 9B 或 Qwen3 8B 在可接受的延迟下获得更强的能力；若有 24 GB 级内存可用 Gemma 4 26B-A4B — 参见 [Home Assistant + 本地 AI 的最佳迷你 PC](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。',
         ],
         image: '/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg',
-        imageCaption: '按硬件预算选模型：Raspberry Pi 或低功耗主机用 Llama 3.2 3B 或 Qwen3 4B，仅 CPU 的迷你主机用 Qwen3 4B 或 Phi-4-mini，带 GPU 或 NPU 的迷你主机可运行 Qwen3 8B。',
+        imageCaption: '按硬件预算选模型：Raspberry Pi 或低功耗主机用 Llama 3.2 3B 或 Qwen3 4B，仅 CPU 的迷你主机用 Qwen3.5 4B、Qwen3 4B 或 Phi-4-mini，带 GPU 或 NPU 的迷你主机可运行 Qwen3.5 9B 或 Qwen3 8B。',
       },
       homeLlm: {
         id: 'home-llm',

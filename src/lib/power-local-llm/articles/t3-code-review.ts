@@ -185,8 +185,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code is a front end rather than an agent, so the closest entries are the coding agents and editors it sits beside. See the [Local AI Directory](/directory) for the full catalog.',
         items: [
           '**OpenCode** — a terminal-first open-source coding agent with many model providers, including local models; T3 Code lists it as a supported agent. See the [OpenCode review](/power-local-llm/opencode-review).',
-          '**Cline** — an autonomous coding agent for VS Code with file editing; it runs inside the editor instead of as a separate control layer. See the [Cline review](/power-local-llm/cline-review).',
-          '**Cursor (local mode)** — an AI-first code editor with local model support. The T3 Code README does not list Cursor as a provider of its own; per the README, Grok Build runs through the bundled Cursor SDK. See the [Cursor local mode review](/power-local-llm/cursor-local-mode-review).',
+          '**Cline** — an autonomous coding agent for VS Code with file editing; it runs inside the editor instead of as a separate control layer. See the [Cline review](/power-local-llm/cline-review). Cline joined Replit on 16 December 2026: new Cline sign-ups are closed, and the open-source agent remains available.',
+          '**Grok Build (formerly Cursor)**: the AI-first code editor Cursor was renamed Grok Build on 30 November 2026. In T3 Code, Grok Build is a supported agent that runs through the bundled Cursor SDK, separate from the desktop editor. See the [Cursor local mode review](/power-local-llm/cursor-local-mode-review).',
           '**Orca** — a free, open-source (MIT) desktop agent IDE that runs CLI coding agents in parallel git worktrees, per its directory entry. See the [Orca review](/power-local-llm/orca-review).',
         ],
         note: 'This is not an exhaustive list of coding tools; see the [Local AI Directory](/directory) for the regularly updated catalog, including the T3 Code entry.',
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local AI Directory](/directory) — the full catalog this article belongs to, including the T3 Code entry.',
           '[OpenCode Review](/power-local-llm/opencode-review) — a terminal-first open-source coding agent.',
-          '[Cline Review](/power-local-llm/cline-review) — an autonomous coding agent for VS Code.',
+          '[Cline Review](/power-local-llm/cline-review) — an autonomous coding agent for VS Code. The Cline company joined Replit on 16 December 2026.',
           '[Orca Review](/power-local-llm/orca-review) — an open-source desktop agent IDE for CLI coding agents.',
         ],
       },
@@ -405,8 +405,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code ist eine Oberfläche und kein Agent; die nächsten Einträge sind daher die Coding-Agenten und Editoren, neben denen es steht. Den vollständigen Katalog finden Sie im [Lokalen KI-Verzeichnis](/de/directory).',
         items: [
           '**OpenCode** — ein Terminal-first Open-Source-Coding-Agent mit vielen Modellanbietern, auch lokalen Modellen; T3 Code führt ihn als unterstützten Agenten auf. Siehe die [OpenCode-Review](/de/power-local-llm/opencode-review).',
-          '**Cline** — ein autonomer Coding-Agent für VS Code mit Dateibearbeitung; er läuft im Editor statt als eigene Steuerungsebene. Siehe die [Cline-Review](/de/power-local-llm/cline-review).',
-          '**Cursor (lokaler Modus)** — ein KI-zentrierter Code-Editor mit Unterstützung für lokale Modelle. Die README von T3 Code führt Cursor nicht als eigenen Anbieter auf; laut README läuft Grok Build über das mitgelieferte Cursor SDK. Siehe die [Review zum lokalen Cursor-Modus](/de/power-local-llm/cursor-local-mode-review).',
+          '**Cline** — ein autonomer Coding-Agent für VS Code mit Dateibearbeitung; er läuft im Editor statt als eigene Steuerungsebene. Siehe die [Cline-Review](/de/power-local-llm/cline-review). Cline ging am 16. Dezember 2026 zu Replit: Neue Cline-Registrierungen sind geschlossen, der Open-Source-Agent bleibt verfügbar.',
+          '**Grok Build (früher Cursor)**: Der KI-zentrierte Code-Editor Cursor wurde am 30. November 2026 in Grok Build umbenannt. In T3 Code ist Grok Build ein unterstützter Agent, der über das mitgelieferte Cursor SDK läuft, getrennt vom Desktop-Editor. Siehe die [Review zum lokalen Cursor-Modus](/de/power-local-llm/cursor-local-mode-review).',
           '**Orca** — eine kostenlose Open-Source-Agenten-IDE für den Desktop (MIT), die CLI-Coding-Agenten laut Verzeichniseintrag in parallelen Git-Worktrees ausführt. Siehe die [Orca-Review](/de/power-local-llm/orca-review).',
         ],
         note: 'Dies ist keine vollständige Liste von Coding-Werkzeugen; den regelmäßig aktualisierten Katalog samt T3-Code-Eintrag finden Sie im [Lokalen KI-Verzeichnis](/de/directory).',
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Lokales KI-Verzeichnis](/de/directory) — der vollständige Katalog, zu dem dieser Artikel gehört, samt T3-Code-Eintrag.',
           '[OpenCode Review](/de/power-local-llm/opencode-review) — ein Terminal-first Open-Source-Coding-Agent.',
-          '[Cline Review](/de/power-local-llm/cline-review) — ein autonomer Coding-Agent für VS Code.',
+          '[Cline Review](/de/power-local-llm/cline-review) — ein autonomer Coding-Agent für VS Code. Das Unternehmen Cline ging am 16. Dezember 2026 zu Replit.',
           '[Orca-Review](/de/power-local-llm/orca-review) — eine Open-Source-Agenten-IDE für den Desktop und CLI-Coding-Agenten.',
         ],
       },
@@ -625,8 +625,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code est une interface et non un agent ; les fiches les plus proches sont donc les agents de codage et éditeurs à côté desquels il se place. Le catalogue complet se trouve dans l\'[annuaire IA locale](/fr/directory).',
         items: [
           '**OpenCode** — un agent de codage open source axé sur le terminal, avec de nombreux fournisseurs de modèles, y compris locaux ; T3 Code le liste comme agent pris en charge. Voir le [avis sur OpenCode](/fr/power-local-llm/opencode-review).',
-          '**Cline** — un agent de codage autonome pour VS Code avec édition de fichiers ; il s\'exécute dans l\'éditeur plutôt que comme couche de contrôle séparée. Voir le [avis sur Cline](/fr/power-local-llm/cline-review).',
-          '**Cursor (mode local)** — un éditeur de code centré sur l\'IA avec prise en charge des modèles locaux. Le README de T3 Code ne liste pas Cursor comme fournisseur à part entière ; d\'après le README, Grok Build passe par le SDK Cursor fourni. Voir l\'[avis sur le mode local de Cursor](/fr/power-local-llm/cursor-local-mode-review).',
+          '**Cline** — un agent de codage autonome pour VS Code avec édition de fichiers ; il s\'exécute dans l\'éditeur plutôt que comme couche de contrôle séparée. Voir le [avis sur Cline](/fr/power-local-llm/cline-review). Cline a rejoint Replit le 16 décembre 2026 : les nouvelles inscriptions Cline sont fermées, l\'agent open source reste disponible.',
+          '**Grok Build (anciennement Cursor)** : l\'éditeur de code centré sur l\'IA Cursor a été renommé Grok Build le 30 novembre 2026. Dans T3 Code, Grok Build est un agent pris en charge qui passe par le SDK Cursor fourni, indépendamment de l\'éditeur de bureau. Voir l\'[avis sur le mode local de Cursor](/fr/power-local-llm/cursor-local-mode-review).',
           '**Orca** — un IDE d\'agents de bureau gratuit et open source (MIT) qui exécute des agents de codage en ligne de commande dans des worktrees git parallèles, d\'après sa fiche du répertoire. Voir l\'[avis sur Orca](/fr/power-local-llm/orca-review).',
         ],
         note: 'Cette liste d\'outils de codage n\'est pas exhaustive ; consultez l\'[annuaire IA locale](/fr/directory) pour le catalogue régulièrement mis à jour, y compris la fiche T3 Code.',
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Annuaire IA locale](/fr/directory) — le catalogue complet auquel appartient cet article, y compris la fiche T3 Code.',
           '[Avis sur OpenCode](/fr/power-local-llm/opencode-review) — un agent de codage open source axé sur le terminal.',
-          '[Avis sur Cline](/fr/power-local-llm/cline-review) — un agent de codage autonome pour VS Code.',
+          '[Avis sur Cline](/fr/power-local-llm/cline-review) — un agent de codage autonome pour VS Code. La société Cline a rejoint Replit le 16 décembre 2026.',
           '[Avis sur Orca](/fr/power-local-llm/orca-review) — un IDE d\'agents de bureau open source pour agents de codage en ligne de commande.',
         ],
       },
@@ -845,8 +845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Codeはエージェントではなくインターフェースなので、最も近い項目は、その隣に位置するコーディングエージェントとエディターです。カタログ全体は[ローカルAIディレクトリ](/ja/directory)をご覧ください。',
         items: [
           '**OpenCode** — ローカルモデルを含む多数のモデルプロバイダーに対応する、ターミナル中心のオープンソースのコーディングエージェントです。T3 Codeは対応エージェントとして挙げています。[OpenCodeのレビュー](/ja/power-local-llm/opencode-review)を参照してください。',
-          '**Cline** — ファイル編集を行うVS Code用の自律型コーディングエージェントです。別の操作層ではなく、エディターの中で動作します。[Clineのレビュー](/ja/power-local-llm/cline-review)を参照してください。',
-          '**Cursor（ローカルモード）** — ローカルモデルに対応する、AI中心のコードエディターです。T3 CodeのREADMEはCursorを独立したプロバイダーとしては挙げておらず、READMEによればGrok Buildは同梱のCursor SDK経由で動作します。[Cursorローカルモードのレビュー](/ja/power-local-llm/cursor-local-mode-review)を参照してください。',
+          '**Cline** — ファイル編集を行うVS Code用の自律型コーディングエージェントです。別の操作層ではなく、エディターの中で動作します。[Clineのレビュー](/ja/power-local-llm/cline-review)を参照してください。Clineは2026年12月16日にReplitに加わりました。Clineの新規登録は終了していますが、オープンソースのエージェントは引き続き利用できます。',
+          '**Grok Build（旧Cursor）**：AI中心のコードエディターCursorは、2026年11月30日にGrok Buildへ改称されました。T3 CodeではGrok Buildは対応エージェントの一つで、デスクトップ版エディターとは別に、同梱のCursor SDK経由で動作します。[Cursorローカルモードのレビュー](/ja/power-local-llm/cursor-local-mode-review)を参照してください。',
           '**Orca** — ディレクトリの項目によれば、CLIのコーディングエージェントを並列のgit worktreeで動かす、無料のオープンソース（MIT）のデスクトップ版エージェントIDEです。[Orcaのレビュー](/ja/power-local-llm/orca-review)を参照してください。',
         ],
         note: 'これはコーディングツールを網羅した一覧ではありません。T3 Codeの項目を含む定期的に更新されるカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。',
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ローカルAIディレクトリ](/ja/directory) — この記事が属するカタログ全体で、T3 Codeの項目も含まれます。',
           '[OpenCodeレビュー](/ja/power-local-llm/opencode-review) — ターミナル中心のオープンソースのコーディングエージェント。',
-          '[Clineレビュー](/ja/power-local-llm/cline-review) — VS Code用の自律型コーディングエージェント。',
+          '[Clineレビュー](/ja/power-local-llm/cline-review) — VS Code用の自律型コーディングエージェント。Clineは2026年12月16日にReplitに加わりました。',
           '[Orcaレビュー](/ja/power-local-llm/orca-review) — CLIコーディングエージェント向けのオープンソースのデスクトップ版エージェントIDE。',
         ],
       },
@@ -1065,8 +1065,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code 是界面而不是代理，因此最相近的条目是与它并列的编码代理和编辑器。完整目录见[本地 AI 目录](/zh/directory)。',
         items: [
           '**OpenCode** — 以终端为核心的开源编码代理，支持包括本地模型在内的多家模型提供方；T3 Code 把它列为受支持的代理。参见 [OpenCode 评测](/zh/power-local-llm/opencode-review)。',
-          '**Cline** — 面向 VS Code、可编辑文件的自主编码代理；它在编辑器内运行，而不是作为独立的控制层。参见 [Cline 评测](/zh/power-local-llm/cline-review)。',
-          '**Cursor（本地模式）** — 支持本地模型、以 AI 为核心的代码编辑器。T3 Code 的 README 没有把 Cursor 列为独立的服务商；据 README，Grok Build 通过内置的 Cursor SDK 运行。参见 [Cursor 本地模式评测](/zh/power-local-llm/cursor-local-mode-review)。',
+          '**Cline** — 面向 VS Code、可编辑文件的自主编码代理；它在编辑器内运行，而不是作为独立的控制层。参见 [Cline 评测](/zh/power-local-llm/cline-review)。Cline 已于 2026年12月16日并入 Replit：Cline 不再接受新注册，开源代理仍可使用。',
+          '**Grok Build（原 Cursor）**：以 AI 为核心的代码编辑器 Cursor 已于 2026年11月30日更名为 Grok Build。在 T3 Code 中，Grok Build 是受支持的代理，通过内置的 Cursor SDK 运行，与桌面编辑器相互独立。参见 [Cursor 本地模式评测](/zh/power-local-llm/cursor-local-mode-review)。',
           '**Orca** — 据目录条目，这是一款免费开源（MIT）的桌面代理 IDE，在并行的 git worktree 中运行命令行编码代理。参见 [Orca 评测](/zh/power-local-llm/orca-review)。',
         ],
         note: '这不是编码工具的完整清单；包含 T3 Code 条目的定期更新目录见[本地 AI 目录](/zh/directory)。',
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地 AI 目录](/zh/directory) — 本文所属的完整目录，包含 T3 Code 条目。',
           '[OpenCode 评测](/zh/power-local-llm/opencode-review) — 以终端为核心的开源编码代理。',
-          '[Cline 评测](/zh/power-local-llm/cline-review) — 面向 VS Code 的自主编码代理。',
+          '[Cline 评测](/zh/power-local-llm/cline-review) — 面向 VS Code 的自主编码代理。Cline 公司已于 2026年12月16日并入 Replit。',
           '[Orca 评测](/zh/power-local-llm/orca-review) — 面向命令行编码代理的开源桌面代理 IDE。',
         ],
       },
@@ -1285,8 +1285,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code es una interfaz y no un agente, así que las fichas más cercanas son los agentes de programación y editores junto a los que se sitúa. Consulta el [Directorio de IA local](/es/directory) para ver el catálogo completo.',
         items: [
           '**OpenCode** — un agente de programación de código abierto centrado en la terminal, con muchos proveedores de modelos, incluidos los locales; T3 Code lo lista como agente compatible. Consulta la [reseña de OpenCode](/es/power-local-llm/opencode-review).',
-          '**Cline** — un agente de programación autónomo para VS Code con edición de archivos; se ejecuta dentro del editor en lugar de como capa de control aparte. Consulta la [reseña de Cline](/es/power-local-llm/cline-review).',
-          '**Cursor (modo local)** — un editor de código centrado en IA con compatibilidad con modelos locales. El README de T3 Code no lista Cursor como proveedor propio; según el README, Grok Build funciona mediante el SDK de Cursor incluido. Consulta la [reseña del modo local de Cursor](/es/power-local-llm/cursor-local-mode-review).',
+          '**Cline** — un agente de programación autónomo para VS Code con edición de archivos; se ejecuta dentro del editor en lugar de como capa de control aparte. Consulta la [reseña de Cline](/es/power-local-llm/cline-review). Cline se incorporó a Replit el 16 de diciembre de 2026: las nuevas altas en Cline están cerradas y el agente de código abierto sigue disponible.',
+          '**Grok Build (antes Cursor)**: el editor de código centrado en IA Cursor pasó a llamarse Grok Build el 30 de noviembre de 2026. En T3 Code, Grok Build es un agente compatible que funciona mediante el SDK de Cursor incluido, aparte del editor de escritorio. Consulta la [reseña del modo local de Cursor](/es/power-local-llm/cursor-local-mode-review).',
           '**Orca** — un IDE de agentes de escritorio gratuito y de código abierto (MIT) que ejecuta agentes de programación de línea de comandos en worktrees de git paralelos, según su ficha del directorio. Consulta la [reseña de Orca](/es/power-local-llm/orca-review).',
         ],
         note: 'Esta no es una lista exhaustiva de herramientas de programación; consulta el [Directorio de IA local](/es/directory) para ver el catálogo actualizado con regularidad, incluida la ficha de T3 Code.',
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Directorio de IA local](/es/directory) — el catálogo completo al que pertenece este artículo, incluida la ficha de T3 Code.',
           '[Reseña de OpenCode](/es/power-local-llm/opencode-review) — un agente de programación de código abierto centrado en la terminal.',
-          '[Reseña de Cline](/es/power-local-llm/cline-review) — un agente de programación autónomo para VS Code.',
+          '[Reseña de Cline](/es/power-local-llm/cline-review) — un agente de programación autónomo para VS Code. La empresa Cline se incorporó a Replit el 16 de diciembre de 2026.',
           '[Reseña de Orca](/es/power-local-llm/orca-review) — un IDE de agentes de escritorio de código abierto para agentes de programación de línea de comandos.',
         ],
       },
@@ -1505,8 +1505,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'O T3 Code é uma interface e não um agente, então as entradas mais próximas são os agentes de programação e editores ao lado dos quais ele se posiciona. Veja o [Diretório de IA Local](/pt/directory) para o catálogo completo.',
         items: [
           '**OpenCode** — um agente de programação de código aberto focado em terminal, com muitos provedores de modelo, incluindo locais; o T3 Code o lista como agente compatível. Veja a [análise do OpenCode](/pt/power-local-llm/opencode-review).',
-          '**Cline** — um agente de programação autônomo para VS Code com edição de arquivos; ele roda dentro do editor em vez de como camada de controle separada. Veja a [análise do Cline](/pt/power-local-llm/cline-review).',
-          '**Cursor (modo local)** — um editor de código centrado em IA com suporte a modelos locais. O README do T3 Code não lista o Cursor como provedor próprio; segundo o README, o Grok Build funciona pelo SDK do Cursor incluído. Veja a [análise do modo local do Cursor](/pt/power-local-llm/cursor-local-mode-review).',
+          '**Cline** — um agente de programação autônomo para VS Code com edição de arquivos; ele roda dentro do editor em vez de como camada de controle separada. Veja a [análise do Cline](/pt/power-local-llm/cline-review). O Cline passou a fazer parte da Replit em 16 de dezembro de 2026: novos cadastros no Cline estão encerrados, e o agente de código aberto continua disponível.',
+          '**Grok Build (antigo Cursor)**: o editor de código centrado em IA Cursor passou a se chamar Grok Build em 30 de novembro de 2026. No T3 Code, o Grok Build é um agente compatível que funciona pelo SDK do Cursor incluído, separado do editor de desktop. Veja a [análise do modo local do Cursor](/pt/power-local-llm/cursor-local-mode-review).',
           '**Orca** — uma IDE de agentes para desktop, gratuita e de código aberto (MIT), que executa agentes de programação de linha de comando em worktrees git paralelos, segundo sua ficha no diretório. Veja a [análise do Orca](/pt/power-local-llm/orca-review).',
         ],
         note: 'Esta não é uma lista exaustiva de ferramentas de programação; veja o [Diretório de IA Local](/pt/directory) para o catálogo atualizado regularmente, incluindo a entrada do T3 Code.',
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Diretório de IA Local](/pt/directory) — o catálogo completo a que este artigo pertence, incluindo a entrada do T3 Code.',
           '[Análise do OpenCode](/pt/power-local-llm/opencode-review) — um agente de programação de código aberto focado em terminal.',
-          '[Análise do Cline](/pt/power-local-llm/cline-review) — um agente de programação autônomo para VS Code.',
+          '[Análise do Cline](/pt/power-local-llm/cline-review) — um agente de programação autônomo para VS Code. A empresa Cline passou a fazer parte da Replit em 16 de dezembro de 2026.',
           '[Análise do Orca](/pt/power-local-llm/orca-review) — uma IDE de agentes de código aberto para desktop e agentes de programação de linha de comando.',
         ],
       },
@@ -1725,8 +1725,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code واجهة وليس وكيلًا، لذا فأقرب المدخلات هي وكلاء البرمجة والمحررات التي يعمل إلى جانبها. راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الفهرس الكامل.',
         items: [
           '**OpenCode** — وكيل برمجة مفتوح المصدر يعتمد على الطرفية ويدعم مزوّدي نماذج كثيرين بينهم النماذج المحلية؛ ويدرجه T3 Code وكيلًا مدعومًا. راجع [مراجعة OpenCode](/ar/power-local-llm/opencode-review).',
-          '**Cline** — وكيل برمجة مستقل لـ VS Code مع تعديل الملفات؛ يعمل داخل المحرر بدل أن يكون طبقة تحكم منفصلة. راجع [مراجعة Cline](/ar/power-local-llm/cline-review).',
-          '**Cursor (الوضع المحلي)** — محرر شيفرة يضع الذكاء الاصطناعي في المقام الأول ويدعم النماذج المحلية. لا يدرج README الخاص بـ T3 Code تطبيق Cursor مزوّدًا مستقلًا، ووفق README يعمل Grok Build عبر Cursor SDK المضمَّن. راجع [مراجعة الوضع المحلي في Cursor](/ar/power-local-llm/cursor-local-mode-review).',
+          '**Cline** — وكيل برمجة مستقل لـ VS Code مع تعديل الملفات؛ يعمل داخل المحرر بدل أن يكون طبقة تحكم منفصلة. راجع [مراجعة Cline](/ar/power-local-llm/cline-review). انضم Cline إلى Replit في 16 ديسمبر 2026: التسجيل الجديد في Cline مغلق، ويظل الوكيل المفتوح المصدر متاحًا.',
+          '**Grok Build (Cursor سابقًا)**: أُعيدت تسمية محرر الشيفرة Cursor إلى Grok Build في 30 نوفمبر 2026. وفي T3 Code يُعد Grok Build وكيلًا مدعومًا يعمل عبر Cursor SDK المضمَّن، بمعزل عن محرر سطح المكتب. راجع [مراجعة الوضع المحلي في Cursor](/ar/power-local-llm/cursor-local-mode-review).',
           '**Orca** — وفق بطاقته في الدليل، بيئة تطوير مجانية ومفتوحة المصدر (MIT) لسطح المكتب تشغّل وكلاء البرمجة العاملة بسطر الأوامر في أشجار عمل git متوازية. راجع [مراجعة Orca](/ar/power-local-llm/orca-review).',
         ],
         note: 'هذه ليست قائمة شاملة بأدوات البرمجة؛ راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الفهرس المحدَّث بانتظام، بما في ذلك مدخل T3 Code.',
@@ -1770,7 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[دليل الذكاء الاصطناعي المحلي](/ar/directory) — الفهرس الكامل الذي ينتمي إليه هذا المقال، بما في ذلك مدخل T3 Code.',
           '[مراجعة OpenCode](/ar/power-local-llm/opencode-review) — وكيل برمجة مفتوح المصدر يعتمد على الطرفية.',
-          '[مراجعة Cline](/ar/power-local-llm/cline-review) — وكيل برمجة مستقل لـ VS Code.',
+          '[مراجعة Cline](/ar/power-local-llm/cline-review) — وكيل برمجة مستقل لـ VS Code. انضمت شركة Cline إلى Replit في 16 ديسمبر 2026.',
           '[مراجعة Orca](/ar/power-local-llm/orca-review) — بيئة تطوير وكلاء مفتوحة المصدر لسطح المكتب لوكلاء البرمجة بسطر الأوامر.',
         ],
       },
@@ -1945,8 +1945,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'T3 Code는 에이전트가 아니라 인터페이스이므로, 가장 가까운 항목은 그 옆에 놓이는 코딩 에이전트와 편집기입니다. 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하십시오.',
         items: [
           '**OpenCode** — 로컬 모델을 포함한 다양한 모델 제공업체를 지원하는 터미널 우선 오픈소스 코딩 에이전트이며, T3 Code는 이를 지원 에이전트로 나열합니다. [OpenCode 리뷰](/ko/power-local-llm/opencode-review)를 참고하십시오.',
-          '**Cline** — 파일 편집을 하는 VS Code용 자율 코딩 에이전트로, 별도의 제어 계층이 아니라 편집기 안에서 실행됩니다. [Cline 리뷰](/ko/power-local-llm/cline-review)를 참고하십시오.',
-          '**Cursor(로컬 모드)** — 로컬 모델을 지원하는 AI 중심 코드 편집기입니다. T3 Code의 README는 Cursor를 독립된 제공업체로 나열하지 않으며, README에 따르면 Grok Build는 번들된 Cursor SDK로 동작합니다. [Cursor 로컬 모드 리뷰](/ko/power-local-llm/cursor-local-mode-review)를 참고하십시오.',
+          '**Cline** — 파일 편집을 하는 VS Code용 자율 코딩 에이전트로, 별도의 제어 계층이 아니라 편집기 안에서 실행됩니다. [Cline 리뷰](/ko/power-local-llm/cline-review)를 참고하십시오. Cline은 2026년 12월 16일 Replit에 합류했습니다. Cline 신규 가입은 종료되었지만 오픈소스 에이전트는 계속 사용할 수 있습니다.',
+          '**Grok Build(이전 명칭 Cursor)**: AI 중심 코드 편집기 Cursor는 2026년 11월 30일에 Grok Build로 이름이 바뀌었습니다. T3 Code에서 Grok Build는 지원 에이전트이며, 데스크톱 편집기와는 별개로 번들된 Cursor SDK를 통해 동작합니다. [Cursor 로컬 모드 리뷰](/ko/power-local-llm/cursor-local-mode-review)를 참고하십시오.',
           '**Orca** — 디렉터리 항목에 따르면 CLI 코딩 에이전트를 병렬 git worktree에서 실행하는 무료 오픈소스(MIT) 데스크톱 에이전트 IDE입니다. [Orca 리뷰](/ko/power-local-llm/orca-review)를 참고하십시오.',
         ],
         note: '이 목록은 코딩 도구를 모두 다룬 것이 아닙니다. T3 Code 항목을 포함해 정기적으로 갱신되는 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하십시오.',
@@ -1990,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 전체 카탈로그이며 T3 Code 항목이 포함되어 있습니다.',
           '[OpenCode 리뷰](/ko/power-local-llm/opencode-review) — 터미널 우선 오픈소스 코딩 에이전트.',
-          '[Cline 리뷰](/ko/power-local-llm/cline-review) — VS Code용 자율 코딩 에이전트.',
+          '[Cline 리뷰](/ko/power-local-llm/cline-review) — VS Code용 자율 코딩 에이전트. Cline 회사는 2026년 12월 16일 Replit에 합류했습니다.',
           '[Orca 리뷰](/ko/power-local-llm/orca-review) — CLI 코딩 에이전트용 오픈소스 데스크톱 에이전트 IDE.',
         ],
       },

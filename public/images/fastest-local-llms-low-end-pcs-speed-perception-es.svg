@@ -1,13 +1,13 @@
 <svg viewBox="0 0 800 404" xmlns="http://www.w3.org/2000/svg">
   <rect width="800" height="404" fill="#FFFFFF"/>
   <text x="400" y="28" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle">¿Qué es realmente "rápido" para los LLMs locales?</text>
-  <text x="400" y="47" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#49454F" text-anchor="middle">Umbrales para uso interactivo. Bajo 15 tok/seg → prueba un modelo más pequeño antes de comprar hardware.</text>
+  <text x="400" y="47" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#49454F" text-anchor="middle">Umbrales para uso interactivo. Bajo 10 tok/seg → prueba un modelo más pequeño antes de comprar hardware.</text>
   <rect x="18" y="62" width="764" height="70" rx="6" fill="#FFF3F3" stroke="#EA4335" stroke-width="1.5"/>
-  <text x="38" y="84" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#EA4335">Por debajo de 10 tok/seg → Parece roto</text>
+  <text x="38" y="84" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#EA4335">Por debajo de 10 tok/seg → Lento, tareas por lotes</text>
   <text x="38" y="105" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#49454F">Las palabras aparecen de una en una con pausas notables. Inutilizable para chat interactivo.</text>
   <text x="38" y="122" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#49454F">Solución: cambia a un modelo más pequeño.</text>
   <rect x="18" y="142" width="764" height="70" rx="6" fill="#FFFBF0" stroke="#F4B400" stroke-width="1.5"/>
-  <text x="38" y="164" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#B07D00">15–25 tok/seg → Aceptable</text>
+  <text x="38" y="164" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" fill="#B07D00">10–25 tok/seg → Aceptable</text>
   <text x="38" y="185" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#49454F">Velocidad legible para la mayoría. Buena para preguntas y respuestas, resúmenes de documentos y</text>
   <text x="38" y="202" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#49454F">ayuda con código. Ligero retraso pero manejable.</text>
   <rect x="18" y="222" width="370" height="82" rx="6" fill="#F0FFF4" stroke="#34A853" stroke-width="1.5"/>
@@ -21,9 +21,9 @@
   <text x="432" y="282" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#49454F">autocompletado en tiempo real e iteración</text>
   <text x="432" y="299" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#49454F">rápida.</text>
   <text x="400" y="330" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">Ejemplos de hardware (velocidades estimadas):</text>
-  <text x="115" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">CPU, 4 GB RAM: 25–40 t/s</text>
-  <text x="295" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">CPU, 8 GB RAM: 15–25 t/s</text>
-  <text x="480" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">CPU, 16 GB RAM: 8–15 t/s</text>
+  <text x="115" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">CPU, 4 GB RAM: 15–30 t/s</text>
+  <text x="295" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">CPU, 8 GB RAM: 8–18 t/s</text>
+  <text x="480" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">CPU, 16 GB RAM: 5–9 t/s</text>
   <text x="670" y="348" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">GPU dedicada: 5–10× más rápida</text>
   <line x1="18" y1="362" x2="782" y2="362" stroke="#E8DEF8" stroke-width="2"/>
   <text x="18" y="378" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#EA4335">0</text>

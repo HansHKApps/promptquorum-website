@@ -95,7 +95,7 @@
         },
         {
           "url": "/images/what-are-local-llms-vs-cloud-api-en.svg",
-          "title": "Local LLM vs Cloud API comparison: local runs at $0 per token with prompts processed on your machine at 10-120 tok/sec, while Cloud API costs $0.10-$50 per 1M tokens, is usually faster and requires an active internet connection."
+          "title": "Local LLM vs Cloud API comparison: local runs at $0 per token with prompts processed on your machine at 10-120 tok/sec for 7B-class models, while Cloud API costs $0.10-$50 per 1M tokens, is usually faster and requires an active internet connection."
         }
       ]
     },
@@ -119,10 +119,6 @@
         {
           "url": "/images/how-to-install-ollama-linux-systemd-flow-hero-en.webp",
           "title": "Four-step flow for running Ollama as a systemd service on Linux: install with `curl -fsSL https://ollama.com/install.sh | sh`, check status with `systemctl status ollama`, control it with `start`/`stop`/`restart`, and tail logs with `journalctl -u ollama -f`."
-        },
-        {
-          "url": "/images/how-to-install-ollama-troubleshooting-table-hero-en.webp",
-          "title": "Reference table of 5 common Ollama installation errors -- service not running, stalled 2-47 GB downloads, out-of-memory errors, undetected GPUs, and prompts truncated at 4096 tokens -- each mapped to its fix command."
         }
       ]
     },
@@ -200,10 +196,6 @@
         {
           "url": "/images/best-beginner-local-llm-models-3b-vs-7b-hero-en.webp",
           "title": "3B vs 7B parameter tradeoff -- 3B models use 2-3 GB RAM at 25-60 tok/s; 7B models use 4.5-5 GB RAM at 10-20 tok/s with significantly better quality on complex reasoning and long documents."
-        },
-        {
-          "url": "/images/best-beginner-local-llm-models-comparison-table-hero-en.webp",
-          "title": "Five beginner local LLM models compared by RAM, CPU inference speed, context window, and use case -- specs from model cards and Ollama's library; speeds are rough estimates, not PromptQuorum measurements. Llama 3.2 3B is the recommended first model; Gemma 4 E2B is among the faster options at ~5 GB RAM."
         }
       ]
     },
@@ -303,12 +295,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llm-security-privacy-checklist-checklist-overview-hero-en.webp",
-          "title": "Verify every item before working with sensitive or regulated data."
-        }
-      ]
+      "images": []
     },
     "local-llm-limitations": {
       "dateModified": "2026-12-13",
@@ -390,16 +377,8 @@
       ],
       "images": [
         {
-          "url": "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-en.webp",
-          "title": "Benchmark comparison: Qwen3.8-27B (61.7 SWE-bench Pro, reported by Qwen) is our coding pick and fits 24 GB at Q4. SWE-bench (real-world multi-file coding) is now more relevant than HumanEval for evaluating coding models. Llama 4 Scout uses a 16-expert MoE architecture (17B active / 109B total) but needs ~67 GB VRAM at Q4."
-        },
-        {
           "url": "/images/qwen-vs-llama-vs-mistral-multilingual-support-en.svg",
           "title": "Qwen3 multilingual support: 119 native languages (Chinese, Japanese, Korean, Arabic, German, French + more) versus Llama 3.x and Mistral as English-primary local LLMs."
-        },
-        {
-          "url": "/images/qwen-vs-llama-vs-mistral-overview-hero-en.webp",
-          "title": "Mistral Small 3.1 efficiency: 15 GB RAM at Q4_K_M versus about 43 GB for Llama 3.3 70B -- strong quality per GB of RAM. Plus: Devstral (agentic) and Codestral (IDE autocomplete)."
         },
         {
           "url": "/images/qwen-vs-llama-vs-mistral-task-winners-en.svg",
@@ -499,12 +478,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/small-local-llm-models-quantization-tradeoff-hero-en.webp",
-          "title": "Quantization trade-off, illustrated for a 3B-class model: Q4_K_M (2.5 GB, -0.5% quality) is the recommended default. Q8_0 uses 3.8 GB with no meaningful quality gain. Q3_K_M (1.8 GB, -1.8% loss) is for extreme RAM constraints."
-        }
-      ]
+      "images": []
     },
     "70b-models-consumer-hardware": {
       "dateModified": "2026-12-13",
@@ -631,16 +605,8 @@
       ],
       "images": [
         {
-          "url": "/images/top-open-source-models-ollama-use-case-picks-hero-en.webp",
-          "title": "Ollama model selection by use case: pick qwen3.8:27b (best overall, 61.7 SWE-bench Pro) for chat and coding, kimi-k2.6 for frontier coding, gpt-oss:20b on 16 GB, deepseek-r1:7b for math."
-        },
-        {
           "url": "/images/ollama-vision-models-comparison-en.svg",
-          "title": "5 Ollama vision models for image input. Gemma 4 E4B (6 GB) now includes tool calling. Llama 3.2 Vision 11B (8 GB) for dedicated vision. All run locally."
-        },
-        {
-          "url": "/images/top-open-source-models-ollama-top-models-hero-en.webp",
-          "title": "Top Ollama models 2026: Qwen3.8-27B (best overall, 24 GB Q4), Kimi K2.6, Laguna XS 2.1 (agentic coding), gpt-oss:20b. Llama 4 Scout for 10M-token context (~55 GB)."
+          "title": "5 Ollama vision models for image input. Gemma 4 E4B (10–12 GB) now includes tool calling. Llama 3.2 Vision 11B (8 GB) for dedicated vision. All run locally."
         }
       ]
     },
@@ -769,10 +735,6 @@
         "ko"
       ],
       "images": [
-        {
-          "url": "/images/best-local-llm-frontends-frontend-selection-hero-en.webp",
-          "title": "Choose your local LLM frontend by use case -- all options connect to the same Ollama API."
-        },
         {
           "url": "/images/best-local-llm-frontends-architecture-hero-en.webp",
           "title": "Open WebUI sits between your browser and Ollama -- enabling multi-user access, RAG, and multimodal features via Docker."
@@ -1143,16 +1105,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llms-with-vscode-cursor-continue-setup-flow-en.svg",
-          "title": "Five-step setup flow for Continue.dev in VS Code, from installing the extension and running ollama serve to configuring qwen2.5-coder:7b and triggering completions with Tab."
-        },
-        {
-          "url": "/images/local-llms-with-vscode-cursor-best-coding-models-table-en.svg",
-          "title": "Comparison table of five local coding models -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small, and DeepSeek-Coder 6.7B -- showing HumanEval scores, VRAM requirements, and speed for use in VS Code and Cursor."
-        }
-      ]
+      "images": []
     },
     "headless-local-llms": {
       "dateModified": "2026-12-11",
@@ -1191,7 +1144,7 @@
       "images": [
         {
           "url": "/images/local-llm-hardware-guide-2026-vram-formula-hero-en.webp",
-          "title": "VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9.1 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware."
+          "title": "VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware."
         },
         {
           "url": "/images/rtx4090-70b-reality-en.svg",
@@ -1262,20 +1215,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-en.svg",
-          "title": "Apple M5 Pro runs 30B models at 20–30 tok/s with 25W power draw. RTX 5090 is faster on 8B but cannot fit 30B in VRAM without offloading."
-        },
-        {
-          "url": "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-en.svg",
-          "title": "RTX 5070 ($600) offers the lowest cost per tok/s for 8B models. M5 Pro wins on total cost of ownership when power and 30B model capability are factored in."
-        },
-        {
-          "url": "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-en.svg",
-          "title": "Decision matrix: RTX 50-series wins on raw speed for 7B–14B. M5 Pro wins on model range (up to 30B), power, and total cost. CPU-only works for occasional use only."
-        }
-      ]
+      "images": []
     },
     "apple-silicon-vs-nvidia-gpu-local-llm": {
       "dateModified": "2026-11-28",
@@ -1879,10 +1819,6 @@
       ],
       "images": [
         {
-          "url": "/images/best-amd-gpus-local-llm-price-performance-hero-en.webp",
-          "title": "AMD vs NVIDIA for local LLMs: VRAM, memory bandwidth and typical price (US, Sept–Oct 2026 snapshots)."
-        },
-        {
           "url": "/images/best-amd-gpus-local-llm-software-support-hero-en.webp",
           "title": "Local LLM tools that run on AMD GPUs: Ollama, llama.cpp, LM Studio and vLLM."
         }
@@ -1962,10 +1898,6 @@
         {
           "url": "/images/best-laptops-local-llm-vram-fit-chart-hero-en.webp",
           "title": "VRAM and unified memory tiers mapped to local LLM model sizes: 8 GB (RTX 5070) fits 7B only, 12–16 GB (RTX 5070 Ti, RTX 5080) comfortably runs 7B–14B, 24 GB (Apple M5 Pro) handles up to 14B, 36 GB handles 30B, and 64 GB+ (M5 Max) handles 70B models at Q4."
-        },
-        {
-          "url": "/images/best-laptops-local-llm-comparison-table-hero-en.webp",
-          "title": "Laptop comparison for local LLMs: MacBook Pro M5 Pro ($2,499, 24 GB unified memory, 45–60 tok/s) vs. RTX 5080 laptop (~$2,990, 16 GB VRAM, ~70 tok/s) vs. RTX 5070 Ti laptop (~$1,999, 12 GB VRAM), tested with Ollama and LM Studio."
         }
       ]
     },
@@ -2105,7 +2037,7 @@
       "images": []
     },
     "best-ai-coding-assistant-local-llm": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
@@ -2120,24 +2052,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp",
-          "title": "AI coding assistants comparison: Cline (free, actively maintained), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, enterprise-only), Tabnine ($39/mo, now owned by Tricentis), Devin Desktop formerly Windsurf (free/$20/mo). Continue.dev is read-only. All support local LLMs with varying setup complexity."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-integration-en.svg",
-          "title": "Local LLM integration depth chart (setup ease vs feature completeness) from the original comparison. Continue.dev is now read-only; Cline is the maintained reference."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-en.webp",
-          "title": "Decision tree flowchart for choosing AI coding assistants: Start → Budget (Free/Paid) → Free path: Local support? (Yes=Continue.dev, No=Windsurf) → Paid path: Solo/Team? (Solo=Cursor, Team=Cody/Tabnine). Recommendations show advantages of each choice."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-privacy-en.svg",
-          "title": "Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). Local or self-hosted setups limit what leaves your machine, but do not by themselves establish GDPR or HIPAA compliance."
-        }
-      ]
+      "images": []
     },
     "best-local-llms-code-review": {
       "dateModified": "2026-12-11",
@@ -2220,20 +2135,12 @@
       ],
       "images": [
         {
-          "url": "/images/fastest-local-llms-low-end-pcs-speed-by-tier-hero-en.webp",
-          "title": "Estimated speed of fast local LLMs on low-end PCs by hardware tier, from 4 GB CPU-only to 16 GB with iGPU"
-        },
-        {
-          "url": "/images/fastest-local-llms-low-end-pcs-cpu-vs-gpu-hero-en.webp",
-          "title": "Estimated CPU-only vs discrete GPU speed for local LLMs: a GPU is typically 5–10× faster for the same model"
-        },
-        {
           "url": "/images/fastest-local-llms-low-end-pcs-quantization-guide-en.svg",
           "title": "Quantization trade-offs for local LLMs: Q4_K_M balances file size and quality, Q2 is smallest and lossiest"
         },
         {
           "url": "/images/fastest-local-llms-low-end-pcs-speed-perception-en.svg",
-          "title": "Speed perception thresholds for local LLMs: under 10 tok/s feels broken, 30+ tok/s feels smooth"
+          "title": "Speed perception thresholds for local LLMs: under 10 tok/s feels slow, 30+ tok/s feels smooth"
         }
       ]
     },
@@ -3724,10 +3631,6 @@
         "ko"
       ],
       "images": [
-        {
-          "url": "/images/prompt-building-blocks-5-blocks-overview-hero-en.webp",
-          "title": "The 5 Building Blocks of a Prompt -- What each block does"
-        },
         {
           "url": "/images/prompt-building-blocks-quick-reference-hero-en.webp",
           "title": "5 Building Blocks: Quick Reference -- When to use what"
@@ -5715,7 +5618,7 @@
       "images": [
         {
           "url": "/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg",
-          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, requires compile), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025)."
+          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, command line), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025)."
         },
         {
           "url": "/images/best-local-ai-app-low-end-pc-ram-budget-en.svg",
@@ -5786,16 +5689,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-local-llm-apps-android-2026-speed-comparison-hero-en.webp",
-          "title": "MLC Chat reaches 22 tok/sec on Phi-4 Mini via Snapdragon Hexagon NPU, fastest of 6 Android LLM apps tested."
-        },
-        {
-          "url": "/images/best-local-llm-apps-android-2026-chipset-npu-hero-en.webp",
-          "title": "Snapdragon 8 Elite's exposed Hexagon NPU runs Phi-4 Mini at 22 tok/sec; Tensor G5's CPU-only path manages 10-18."
-        }
-      ]
+      "images": []
     },
     "local-ai-on-android-guide": {
       "dateModified": "2026-12-23",
@@ -6059,7 +5953,7 @@
       "images": [
         {
           "url": "/images/local-ai-agents-with-mcp-2026-mcp-architecture-en.svg",
-          "title": "MCP architecture diagram: Ollama serves the local model, an MCP client (Goose, Cline, Continue.dev, or LM Studio) bridges to MCP servers over stdio using JSON-RPC 2.0, and four kinds of server — filesystem, database, browser, and GitHub — expose the actual tools."
+          "title": "MCP architecture diagram: Ollama serves the local model, an MCP client (Goose, Cline, or LM Studio) bridges to MCP servers over stdio using JSON-RPC 2.0, and four kinds of server — filesystem, database, browser, and GitHub — expose the actual tools."
         },
         {
           "url": "/images/local-ai-agents-with-mcp-2026-setup-flow-en.svg",
@@ -6120,10 +6014,6 @@
         "ko"
       ],
       "images": [
-        {
-          "url": "/images/local-ai-app-non-technical-users-which-app-hero-en.webp",
-          "title": "GPT4All 4-step install path: download the installer from gpt4all.io, run it, pick Llama 3.2 3B (about 2 GB), start chatting offline on an 8 GB laptop."
-        },
         {
           "url": "/images/local-ai-app-non-technical-users-privacy-comparison-hero-en.webp",
           "title": "Jan privacy comparison: cloud AI sends prompts to remote servers; Jan runs the model on your computer and collects analytics only if you opt in."
@@ -6467,20 +6357,16 @@
           "title": "4-step model selection guide for mobile LLMs: check phone RAM, match phone tier (4 GB to 8 GB+), pick use case (speed, multilingual, or quality), then install Q4_K_M GGUF via PocketPal AI or LM Studio."
         },
         {
-          "url": "/images/mobile-llm-models-phi4-gemma-smollm-comparison-table-hero-en.webp",
-          "title": "Six mobile LLM models compared at Q4_K_M, with indicative speeds for iPhone 17 Pro: Phi-4 Mini (3.8B, ~13–18 tok/sec) is the smartest; SmolLM 2 (1.7B, ~26–32 tok/sec) is the fastest; Qwen3 (1.7B) is the best multilingual; Gemma 3 1B (~35–45 tok/sec) works on 4 GB phones."
-        },
-        {
           "url": "/images/mobile-llm-models-phi4-gemma-smollm-speed-chart-hero-en.webp",
           "title": "Indicative tokens-per-second comparison for 6 mobile LLM models at Q4_K_M (reference devices, not measured by PromptQuorum): Gemma 3 1B (~35–45 on iPhone 17 Pro) and SmolLM 2 1.7B (~26–32) lead on speed; Phi-4 Mini (~13–18) and Gemma 3 4B (~10–13) are slower but smarter."
         },
         {
           "url": "/images/mobile-llm-models-quantization-guide-en.svg",
-          "title": "GGUF quantisation levels for mobile: Q4_K_M is the default for 6 GB+ phones (~95% quality, ×0.5 file size); Q5_K_M and Q6_K only for 12 GB+ phones; Q8_0 is desktop-only; Q3_K_M is the last resort for 4 GB phones."
+          "title": "GGUF quantisation levels for mobile: Q4_K_M is the default for 6 GB+ phones (~95% quality, about 0.3× the FP16 file size); Q5_K_M and Q6_K only for 12 GB+ phones; Q8_0 is desktop-only; Q3_K_M is the last resort for 4 GB phones."
         },
         {
           "url": "/images/mobile-llm-models-per-tier-verdict-en.svg",
-          "title": "Mobile LLM recommendations by phone tier: flagship phones (8–12 GB RAM) → Phi-4 Mini 3.8B; older flagship (8 GB) → Llama 3.2 3B; mid-range (6–8 GB) → SmolLM 2 1.7B; budget (4–6 GB) → Qwen3 1.7B; very old (4 GB) → Gemma 3 1B."
+          "title": "Mobile LLM recommendations by phone tier: flagship phones (8–16 GB RAM) → Phi-4 Mini 3.8B; older flagship (8 GB) → Llama 3.2 3B; mid-range (6–8 GB) → SmolLM 2 1.7B; budget (6 GB) → Qwen3 1.7B; very old (4 GB) → Gemma 3 1B."
         }
       ]
     },
@@ -6580,14 +6466,6 @@
         {
           "url": "/images/run-ai-on-tablet-termux-setup-en.svg",
           "title": "Android on-device AI: 5-step Termux + Ollama setup — install Termux from F-Droid (not Play Store), update packages, install Ollama with pkg install ollama, pull a model (phi4-mini or qwen3:1.7b), then start the server at localhost:11434. Requires 8 GB RAM minimum."
-        },
-        {
-          "url": "/images/run-ai-on-tablet-ipad-android-remote-setup-hero-en.webp",
-          "title": "Remote AI from a tablet in 4 steps: install Ollama on your home machine, pull a model + Open WebUI, find your home IP address, then open http://[IP]:3000 in your tablet browser — no model stored on tablet, runs 70B models at 20–40 tok/sec."
-        },
-        {
-          "url": "/images/run-ai-on-tablet-ipad-android-model-by-device-hero-en.webp",
-          "title": "Best model by tablet: iPad Pro M5 (12 GB / 16 GB) reaches 32–38 tok/sec on Llama 3.2 3B; iPad Air M4 runs Phi-4 Mini at 18–20 tok/sec; Android 8 GB reaches 10–15 tok/sec via Termux; Pixel Tablet requires remote connection due to slow Tensor G2 chip."
         }
       ]
     },
@@ -6895,10 +6773,6 @@
         {
           "url": "/images/local-whisper-stt-comparison-2026-model-sizes-hero-en.webp",
           "title": "Whisper model sizes shared by whisper.cpp and faster-whisper, from tiny to large-v3."
-        },
-        {
-          "url": "/images/local-whisper-stt-comparison-2026-platform-winner-hero-en.webp",
-          "title": "whisper.cpp and faster-whisper compared by platform: Apple Silicon, NVIDIA GPU and CPU."
         }
       ]
     },
@@ -6920,12 +6794,8 @@
       ],
       "images": [
         {
-          "url": "/images/local-vision-models-llava-ollama-2026-vram-comparison-en.svg",
-          "title": "Local vision models compared by VRAM and OCR quality: Moondream 2 at 2 GB up to Gemma 4 at 24 GB."
-        },
-        {
           "url": "/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-en.svg",
-          "title": "Ollama vision setup: install, pull gemma4:e4b, run via CLI or API at localhost:11434, receive text."
+          "title": "Ollama vision setup: install, pull gemma4:e4b-it-q4_K_M, run via CLI or API at localhost:11434, receive text."
         }
       ]
     },
@@ -7276,12 +7146,8 @@
       ],
       "images": [
         {
-          "url": "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-en.svg",
-          "title": "For math and step-by-step reasoning, DeepSeek-R1-Distill-Qwen-32B scores 94% on MATH-500 vs 90.3% for Qwen3 32B. For coding and Chinese text, Qwen3 32B scores 91.5% HumanEval vs 83% for the DeepSeek distill."
-        },
-        {
           "url": "/images/deepseek-vs-qwen-local-comparison-2026-use-case-decision-en.svg",
-          "title": "Use-case guide for DeepSeek vs Qwen: math tutoring and reasoning chains favor DeepSeek-R1-Distill-Qwen, while code generation (Qwen2.5-Coder 32B, 91.5% HumanEval) and Chinese-language chat favor Qwen3."
+          "title": "Use-case guide for DeepSeek vs Qwen: DeepSeek-R1 distills for math tutoring and visible reasoning, Qwen3-Coder for code, Qwen3 for Chinese-language chat."
         }
       ]
     },
@@ -31672,16 +31538,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-japanese-language-models-local-model-comparison-hero-en.webp",
-          "title": "Best Local LLMs for Japanese -- Model size vs minimum RAM"
-        },
-        {
-          "url": "/images/best-japanese-language-models-local-task-mapping-hero-en.webp",
-          "title": "Which Japanese Model for Which Task -- Task-to-model mapping"
-        }
-      ]
+      "images": []
     },
     "runLocalLlmOnXperiaJapan": {
       "dateModified": "2026-12-18",
@@ -33351,7 +33208,7 @@
         },
         {
           "url": "/images/best-local-llm-models-smart-home-hardware-budget-picks-en.svg",
-          "title": "Model picks by hardware budget: Raspberry Pi or low-power hosts run Llama 3.2 3B or Qwen3 4B, CPU-only mini PCs run Qwen3 4B or Phi-4-mini, and a GPU or NPU mini PC unlocks Qwen3 8B."
+          "title": "Model picks by hardware budget: Raspberry Pi or low-power hosts run Llama 3.2 3B or Qwen3 4B, CPU-only mini PCs run Qwen3.5 4B, Qwen3 4B or Phi-4-mini, and a GPU or NPU mini PC unlocks Qwen3.5 9B or Qwen3 8B."
         }
       ]
     },

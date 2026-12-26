@@ -45,5 +45,5 @@
   <text x="400" y="242" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">为什么使用远程连接？</text>
   <text x="400" y="266" font-size="12" fill="#49454F" text-anchor="middle">无平板内存限制 — 在家用电脑上运行70B模型</text>
   <text x="400" y="286" font-size="12" fill="#49454F" text-anchor="middle">所有计算由家用主机完成；平板只作为浏览器使用</text>
-  <text x="400" y="314" font-size="11" fill="#79747E" text-anchor="middle">速度：~20–40 tok/秒（Apple M2+）   |   需要连接同一Wi-Fi网络</text>
+  <text x="400" y="314" font-size="11" fill="#79747E" text-anchor="middle">速度取决于模型大小和家用硬件   |   需要连接同一Wi-Fi网络</text>
 <text x="792" y="345" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>

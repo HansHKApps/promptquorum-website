@@ -296,3 +296,41 @@
 - SillyTavern 1.19.1 릴리스 노트 — [github.com](https://github.com/SillyTavern/SillyTavern/releases/tag/1.19.1)
 - AI Horde 및 캐릭터 문서 — [AI Horde](https://docs.sillytavern.app/usage/api-connections/horde/), [Characters](https://docs.sillytavern.app/usage/characters/)
 - 인터페이스 번역 파일 — [public/locales](https://github.com/SillyTavern/SillyTavern/tree/release/public/locales)
+
+## 2026-12-26 (vs HEAD)
+- SillyTavern vs Agnaistic vs RisuAI
+- **If you want a turnkey experience with zero backend setup:** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) has shut down, and the tools compared here all need a separate backend or API.
+- SillyTavern vs Agnaistic vs RisuAI: Which One?
+- All three target AI roleplay, but trade off configurability, hardware needs, and turnkey simplicity differently.
+- SillyTavern vs Agnaistic vs RisuAI
+- **Wenn Sie ein Rundum-sorglos-Erlebnis ohne Backend-Einrichtung wollen:** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) wurde eingestellt, und die hier verglichenen Tools brauchen alle ein separates Backend oder eine API.
+- SillyTavern vs Agnaistic vs RisuAI: Welches ist das Richtige?
+- Alle drei zielen auf KI-Rollenspiel ab, wägen aber Konfigurierbarkeit, Hardware-Anforderungen und schlüsselfertige Einfachheit unterschiedlich ab.
+- SillyTavern vs Agnaistic vs RisuAI
+- **Si quieres una experiencia lista para usar sin configurar un backend:** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ha cerrado, y las herramientas comparadas aquí necesitan todas un backend o una API aparte.
+- SillyTavern vs Agnaistic vs RisuAI: ¿cuál elegir?
+- Los tres apuntan al roleplay de IA, pero equilibran de forma distinta la configurabilidad, las necesidades de hardware y la simplicidad de uso inmediato.
+- SillyTavern vs Agnaistic vs RisuAI
+- **Si vous voulez une expérience clé en main sans configuration de backend :** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) a fermé, et les outils comparés ici nécessitent tous un backend ou une API séparés.
+- SillyTavern vs Agnaistic vs RisuAI : lequel choisir ?
+- Les trois ciblent le roleplay IA, mais arbitrent différemment entre configurabilité, besoins matériels et simplicité clé en main.
+- SillyTavern vs Agnaistic vs RisuAI
+- **バックエンド設定なしですぐ使いたい場合：** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はサービスを終了しており、ここで比較しているツールはいずれも別途バックエンドかAPIが必要です。
+- SillyTavern vs Agnaistic vs RisuAI:どれを選ぶべきか?
+- 三つすべてがAIロールプレイを対象としていますが、設定自由度、ハードウェア要件、手軽さのトレードオフはそれぞれ異なります。
+- SillyTavern vs Agnaistic vs RisuAI
+- **如果你想要无需配置后端、开箱即用的体验：** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 已停止服务，这里对比的工具都需要另行配置后端或 API。
+- SillyTavern vs Agnaistic vs RisuAI:该选哪个?
+- 三者都以 AI 角色扮演为目标,但在可配置性、硬件需求和一体化简便性之间做出了不同的取舍。
+- SillyTavern vs Agnaistic vs RisuAI
+- **Se você quer uma experiência pronta para usar, sem configurar backend:** o [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) foi encerrado, e as ferramentas comparadas aqui precisam todas de um backend ou API à parte.
+- SillyTavern vs Agnaistic vs RisuAI: Qual Escolher?
+- Os três visam roleplay de IA, mas equilibram configurabilidade, necessidades de hardware e simplicidade de uso pronto de formas diferentes.
+- SillyTavern مقابل Agnaistic مقابل RisuAI
+- **إذا كنت تريد تجربة جاهزة دون إعداد خلفية:** توقف [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay)، والأدوات المقارَنة هنا تحتاج كلها إلى خلفية أو واجهة API منفصلة.
+- SillyTavern مقابل Agnaistic مقابل RisuAI: أيهما تختار؟
+- تستهدف الأدوات الثلاث جميعها لعب الأدوار مع الذكاء الاصطناعي، لكنها توازن بشكل مختلف بين قابلية التهيئة ومتطلبات الأجهزة والبساطة الجاهزة.
+- SillyTavern vs Agnaistic vs RisuAI
+- **백엔드 설정 없이 바로 쓰는 경험을 원한다면:** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 서비스를 종료했으며, 여기서 비교한 도구는 모두 별도의 백엔드나 API가 필요합니다.
+- SillyTavern vs Agnaistic vs RisuAI: 어느 것을 선택할까?
+- 세 가지 모두 AI 롤플레이를 목표로 하지만, 설정 자유도, 하드웨어 요구 사항, 즉시 사용 가능성 사이의 균형이 서로 다릅니다.

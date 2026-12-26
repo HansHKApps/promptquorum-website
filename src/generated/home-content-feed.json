@@ -326,7 +326,7 @@
   {
     "lang": "en",
     "title": "The 5 Building Blocks Every Prompt Needs",
-    "excerpt": "Role, Task, Input, Constraints, Output Format — the 5 prompt building blocks that work on every LLM. Miss one and quality drops. Template included.",
+    "excerpt": "Role, Task, Input, Constraints, Output Format — the 5 building blocks of a complete prompt for any LLM. Simple tasks need fewer. Template included.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -335,7 +335,7 @@
   {
     "lang": "de",
     "title": "Die 5 Bausteine eines jeden Prompts",
-    "excerpt": "Jeder gute KI-Prompt braucht 5 Teile: Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Fehlt einer, sinkt die Qualität. Mit kopierfertiger Vorlage.",
+    "excerpt": "Ein vollständiger KI-Prompt hat 5 Teile: Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Einfache Aufgaben brauchen weniger. Mit Vorlage.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/de/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -344,7 +344,7 @@
   {
     "lang": "fr",
     "title": "Les 5 éléments fondamentaux de tout prompt",
-    "excerpt": "Tout bon prompt IA compte 5 parties : Rôle, Tâche, Input, Contraintes, Format de sortie. En oublier un dégrade la réponse. Modèle prêt à copier pour tous.",
+    "excerpt": "Un prompt IA complet compte 5 parties : Rôle, Tâche, Input, Contraintes, Format de sortie. Les tâches simples en demandent moins. Modèle prêt à copier.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/fr/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -353,7 +353,7 @@
   {
     "lang": "ja",
     "title": "すべてのプロンプトに必要な5つの構成要素",
-    "excerpt": "効果的なAIプロンプトには5つの要素が必須です：役割、タスク、入力、制約、出力形式。1つ欠けるだけで出力品質が低下します。すべてのモデルに対応したテンプレート付き。",
+    "excerpt": "完全なAIプロンプトは5つの要素で成り立ちます：役割、タスク、入力、制約、出力形式。簡単なタスクはより少ない要素で足ります。コピーして使えるテンプレート付き。",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/ja/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -362,7 +362,7 @@
   {
     "lang": "zh",
     "title": "每个提示词必需的5个构建模块",
-    "excerpt": "高效的AI提示词需要5个部分：角色、任务、输入、约束条件和输出格式。了解每个部分如何提升输出结果质量，并获取适用于不同AI模型的可复制模板。",
+    "excerpt": "完整的AI提示词包含5个部分：角色、任务、输入、约束条件和输出格式。简单任务只需其中一部分。了解每个部分如何提升输出结果质量，并获取适用于不同AI模型的可复制模板。",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/zh/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -371,7 +371,7 @@
   {
     "lang": "es",
     "title": "Los 5 bloques de construcción que todo prompt necesita",
-    "excerpt": "Todo buen prompt de IA necesita 5 partes: rol, tarea, input, restricciones y formato. Si falta una, la calidad cae. Plantilla lista para copiar.",
+    "excerpt": "Un prompt de IA completo tiene 5 partes: rol, tarea, input, restricciones y formato. Las tareas simples necesitan menos. Plantilla lista para copiar.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/es/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -380,7 +380,7 @@
   {
     "lang": "pt",
     "title": "Os 5 blocos de construção que todo prompt precisa",
-    "excerpt": "Todo bom prompt de IA precisa de 5 partes: papel, tarefa, entrada, restrições e formato. Se faltar um, a qualidade cai. Modelo pronto para copiar.",
+    "excerpt": "Um prompt de IA completo tem 5 partes: papel, tarefa, entrada, restrições e formato. Tarefas simples precisam de menos. Modelo pronto para copiar.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/pt/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -389,7 +389,7 @@
   {
     "lang": "ar",
     "title": "المكونات الخمسة التي يحتاجها كل برومبت",
-    "excerpt": "كل برومبت فعّال يحتاج ⁨5⁩ أجزاء: الدور، المهمة، المدخلات، القيود، وتنسيق المخرجات. غياب أي منها يخفض الجودة. قالب جاهز للنسخ على أي ⁨LLM⁩.",
+    "excerpt": "للبرومبت المكتمل ⁨5⁩ أجزاء: الدور، المهمة، المدخلات، القيود، وتنسيق المخرجات. المهام البسيطة تحتاج إلى أقل. قالب جاهز للنسخ على أي ⁨LLM⁩.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/ar/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -398,7 +398,7 @@
   {
     "lang": "ko",
     "title": "모든 프롬프트에 필요한 5가지 구성 요소",
-    "excerpt": "역할, 작업, 입력, 제약 조건, 출력 형식 — 모든 LLM에서 통하는 5가지 프롬프트 구성 요소. 하나라도 빠지면 품질이 저하됩니다. 복사·붙여넣기용 템플릿 포함.",
+    "excerpt": "역할, 작업, 입력, 제약 조건, 출력 형식 — 모든 LLM에서 쓰는 완전한 프롬프트의 5가지 구성 요소. 간단한 작업은 더 적어도 됩니다. 복사·붙여넣기용 템플릿 포함.",
     "publishDate": "2026-03-01",
     "dateModified": "2026-11-27",
     "url": "/ko/prompt-engineering/5-building-blocks-every-prompt-needs",
@@ -7373,7 +7373,7 @@
   {
     "lang": "en",
     "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (~5 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.",
+    "excerpt": "5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (~5 GB, 128K context), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/local-llms/best-beginner-local-llm-models",
@@ -7382,7 +7382,7 @@
   {
     "lang": "de",
     "title": "Beste Einsteiger-LLMs 2026: 4GB & 8GB RAM Modelle (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (~5 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.",
+    "excerpt": "5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (~5 GB, 128K Kontext), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-beginner-local-llm-models",
@@ -7391,7 +7391,7 @@
   {
     "lang": "fr",
     "title": "Meilleurs LLMs débutants 2026 : Modèles 4GB & 8GB RAM classés (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (~5 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.",
+    "excerpt": "5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (~5 Go, contexte 128K), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-beginner-local-llm-models",
@@ -7400,7 +7400,7 @@
   {
     "lang": "ja",
     "title": "2026年初心者向けローカルLLM：4GB & 8GB RAM完全比較ガイド（Llama、Phi、Gemma、Qwen）",
-    "excerpt": "初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。",
+    "excerpt": "初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、128Kコンテキスト）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-beginner-local-llm-models",
@@ -7409,7 +7409,7 @@
   {
     "lang": "zh",
     "title": "2026年初学者最佳本地LLM：4GB & 8GB内存模型完整评测（Llama、Phi、Gemma、Qwen）",
-    "excerpt": "5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（~5GB，速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。",
+    "excerpt": "5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（~5GB，128K上下文）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-beginner-local-llm-models",
@@ -7418,7 +7418,7 @@
   {
     "lang": "es",
     "title": "Mejores LLMs locales para principiantes 2026: Modelos de 4 GB y 8 GB de RAM (Llama, Phi, Gemma, Qwen)",
-    "excerpt": "5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (~5 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.",
+    "excerpt": "5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (~5 GB, contexto de 128K), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-beginner-local-llm-models",
@@ -7427,7 +7427,7 @@
   {
     "lang": "pt",
     "title": "Melhores LLMs locais para iniciantes 2026: modelos de 4 GB e 8 GB de RAM",
-    "excerpt": "5 LLMs locais para iniciantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (bom raciocínio), Gemma 4 E2B (entre as opções mais rápidas). Todos com 4–8 GB RAM via Ollama.",
+    "excerpt": "5 LLMs locais para iniciantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (bom raciocínio), Gemma 4 E2B (contexto de 128K). Todos com 4–8 GB RAM via Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-beginner-local-llm-models",
@@ -7436,7 +7436,7 @@
   {
     "lang": "ar",
     "title": "أفضل نماذج ⁨LLM⁩ المحلية للمبتدئين ⁨2026⁩: نماذج بذاكرة ⁨4 GB⁩ و⁨8 GB⁩ (⁨Llama⁩ وPhi وGemma وQwen)",
-    "excerpt": "⁨5⁩ نماذج ⁨LLM⁩ للمبتدئين: ⁨Llama 3.2 3B⁩ (⁨2.5GB⁩)، ⁨Phi-4 Mini⁩ استدلال قوي، ⁨Gemma 4 E2B⁩ من الخيارات الأسرع. كلها بـ ⁨4⁩–⁨8GB RAM⁩ وأمر ⁨Ollama⁩ واحد.",
+    "excerpt": "⁨5⁩ نماذج ⁨LLM⁩ للمبتدئين: ⁨Llama 3.2 3B⁩ (⁨2.5GB⁩)، ⁨Phi-4 Mini⁩ استدلال قوي، ⁨Gemma 4 E2B⁩ سياق 128K. كلها بـ ⁨4⁩–⁨8GB RAM⁩ وأمر ⁨Ollama⁩ واحد.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-beginner-local-llm-models",
@@ -8668,8 +8668,8 @@
   },
   {
     "lang": "en",
-    "title": "Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case",
-    "excerpt": "Ollama's latest version is v0.40.22. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.",
+    "title": "Ollama Latest Version 2026: v0.40.26 + Best Models by Use Case",
+    "excerpt": "Ollama's latest version is v0.40.26. See what changed since v0.33, the newest models (Nemotron 3.5, GLM-5.3, Granite 4.2) and which model is best for chat, coding and vision.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/local-llms/top-open-source-models-ollama",
@@ -8677,8 +8677,8 @@
   },
   {
     "lang": "de",
-    "title": "Ollama Aktuelle Version 2026: v0.40.22 + Beste Modelle nach Anwendungsfall",
-    "excerpt": "Welche Ollama-Modelle für Chat, Code und Vision? 10 Modelle im Vergleich, dazu die neueren wie Nemotron 3.5, GLM-5.3 und Granite 4.2. Version v0.40.22.",
+    "title": "Ollama Aktuelle Version 2026: v0.40.26 + Beste Modelle nach Anwendungsfall",
+    "excerpt": "Welche Ollama-Modelle für Chat, Code und Vision? 10 Modelle im Vergleich, dazu die neueren wie Nemotron 3.5, GLM-5.3 und Granite 4.2. Version v0.40.26.",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/de/local-llms/top-open-source-models-ollama",
@@ -8686,8 +8686,8 @@
   },
   {
     "lang": "fr",
-    "title": "Ollama Dernière Version 2026 : v0.40.22 + Meilleurs Modèles par Cas d'Usage",
-    "excerpt": "La dernière version d'Ollama est la v0.40.22. Découvrez ce qui a changé depuis la v0.33, les nouveaux modèles (Nemotron 3.5, GLM-5.3, Granite 4.2) et le meilleur pour le chat, le code et la vision.",
+    "title": "Ollama Dernière Version 2026 : v0.40.26 + Meilleurs Modèles par Cas d'Usage",
+    "excerpt": "La dernière version d'Ollama est la v0.40.26. Découvrez ce qui a changé depuis la v0.33, les nouveaux modèles (Nemotron 3.5, GLM-5.3, Granite 4.2) et le meilleur pour le chat, le code et la vision.",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/fr/local-llms/top-open-source-models-ollama",
@@ -8695,8 +8695,8 @@
   },
   {
     "lang": "ja",
-    "title": "Ollama最新バージョン2026：v0.40.22＋用途別おすすめモデル",
-    "excerpt": "Ollamaの最新バージョンはv0.40.22。v0.33以降の変更点、最新モデル（Nemotron 3.5、GLM-5.3、Granite 4.2）、チャット・コード・ビジョン向けの最適モデルを紹介します。",
+    "title": "Ollama最新バージョン2026：v0.40.26＋用途別おすすめモデル",
+    "excerpt": "Ollamaの最新バージョンはv0.40.26。v0.33以降の変更点、最新モデル（Nemotron 3.5、GLM-5.3、Granite 4.2）、チャット・コード・ビジョン向けの最適モデルを紹介します。",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/ja/local-llms/top-open-source-models-ollama",
@@ -8704,8 +8704,8 @@
   },
   {
     "lang": "zh",
-    "title": "Ollama最新版本2026：v0.40.22＋按用途选择最佳模型",
-    "excerpt": "Ollama最新版本为v0.40.22。了解v0.33以来的变化、最新模型（Nemotron 3.5、GLM-5.3、Granite 4.2），以及聊天、编程和视觉的最佳模型。",
+    "title": "Ollama最新版本2026：v0.40.26＋按用途选择最佳模型",
+    "excerpt": "Ollama最新版本为v0.40.26。了解v0.33以来的变化、最新模型（Nemotron 3.5、GLM-5.3、Granite 4.2），以及聊天、编程和视觉的最佳模型。",
     "publishDate": "2026-04-11",
     "dateModified": "2026-04-11",
     "url": "/zh/local-llms/top-open-source-models-ollama",
@@ -8713,8 +8713,8 @@
   },
   {
     "lang": "es",
-    "title": "Ollama Última Versión 2026: v0.40.22 + Mejores Modelos por Caso de Uso",
-    "excerpt": "Modelos de Ollama comparados por uso: chat, código y visión, con los más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2). Última versión: v0.40.22.",
+    "title": "Ollama Última Versión 2026: v0.40.26 + Mejores Modelos por Caso de Uso",
+    "excerpt": "Modelos de Ollama comparados por uso: chat, código y visión, con los más nuevos (Nemotron 3.5, GLM-5.3, Granite 4.2). Última versión: v0.40.26.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/top-open-source-models-ollama",
@@ -8722,8 +8722,8 @@
   },
   {
     "lang": "pt",
-    "title": "Ollama Versão Mais Recente 2026: v0.40.22 + Melhores Modelos por Caso de Uso",
-    "excerpt": "A versão mais recente do Ollama é a v0.40.22. Veja o que mudou desde a v0.33, os modelos mais novos (Nemotron 3.5, GLM-5.3, Granite 4.2) e qual é o melhor para chat, código e visão.",
+    "title": "Ollama Versão Mais Recente 2026: v0.40.26 + Melhores Modelos por Caso de Uso",
+    "excerpt": "A versão mais recente do Ollama é a v0.40.26. Veja o que mudou desde a v0.33, os modelos mais novos (Nemotron 3.5, GLM-5.3, Granite 4.2) e qual é o melhor para chat, código e visão.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/pt/local-llms/top-open-source-models-ollama",
@@ -8731,8 +8731,8 @@
   },
   {
     "lang": "ar",
-    "title": "أحدث إصدار من Ollama 2026: v0.40.22 + أفضل النماذج حسب حالة الاستخدام",
-    "excerpt": "أحدث إصدار من Ollama هو v0.40.22. اطّلع على ما تغيّر منذ v0.33 وأحدث النماذج (Nemotron 3.5 وGLM-5.3 وGranite 4.2) وأفضل نموذج للمحادثة والبرمجة والرؤية.",
+    "title": "أحدث إصدار من Ollama 2026: v0.40.26 + أفضل النماذج حسب حالة الاستخدام",
+    "excerpt": "أحدث إصدار من Ollama هو v0.40.26. اطّلع على ما تغيّر منذ v0.33 وأحدث النماذج (Nemotron 3.5 وGLM-5.3 وGranite 4.2) وأفضل نموذج للمحادثة والبرمجة والرؤية.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ar/local-llms/top-open-source-models-ollama",
@@ -8740,8 +8740,8 @@
   },
   {
     "lang": "ko",
-    "title": "Ollama 최신 버전 2026: v0.40.22 + 용도별 최고 모델",
-    "excerpt": "Ollama 최신 버전은 v0.40.22입니다. v0.33 이후 변경 사항, 최신 모델(Nemotron 3.5, GLM-5.3, Granite 4.2), 채팅·코딩·비전에 가장 좋은 모델을 확인하세요.",
+    "title": "Ollama 최신 버전 2026: v0.40.26 + 용도별 최고 모델",
+    "excerpt": "Ollama 최신 버전은 v0.40.26입니다. v0.33 이후 변경 사항, 최신 모델(Nemotron 3.5, GLM-5.3, Granite 4.2), 채팅·코딩·비전에 가장 좋은 모델을 확인하세요.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ko/local-llms/top-open-source-models-ollama",
@@ -10451,7 +10451,7 @@
   {
     "lang": "en",
     "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
-    "excerpt": "Compare 10 open-source local RAG tools: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain and vector databases, with licences and setup code.",
+    "excerpt": "10 local RAG tools, open-source and source-available: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, vector DBs, licences and code.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/local-llms/best-local-rag-tools",
@@ -10460,7 +10460,7 @@
   {
     "lang": "de",
     "title": "Die besten lokalen RAG-Tools 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken",
-    "excerpt": "Zehn Open-Source-Tools für lokales RAG im Vergleich: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain und Vektordatenbanken mit Lizenzen und Code.",
+    "excerpt": "10 lokale RAG-Tools (Open Source und Source-Available): Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, Vektordatenbanken, Lizenzen.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/de/local-llms/best-local-rag-tools",
@@ -10469,7 +10469,7 @@
   {
     "lang": "fr",
     "title": "Meilleurs outils RAG locaux en 2026 : Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles",
-    "excerpt": "Comparez 10 outils RAG locaux open source : Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain et bases vectorielles, avec licences et code.",
+    "excerpt": "10 outils RAG locaux, open source ou source-available : Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain et bases vectorielles.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/fr/local-llms/best-local-rag-tools",
@@ -10478,7 +10478,7 @@
   {
     "lang": "ja",
     "title": "2026年版ローカルRAGツール比較：Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルDB",
-    "excerpt": "オープンソースのローカルRAGツール10種を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。",
+    "excerpt": "オープンソースとソースアベイラブルのローカルRAGツール10種を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/ja/local-llms/best-local-rag-tools",
@@ -10487,7 +10487,7 @@
   {
     "lang": "zh",
     "title": "2026年本地RAG工具对比：Open WebUI、AnythingLLM、LlamaIndex、LangChain与向量数据库",
-    "excerpt": "对比10个开源本地RAG工具：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain与向量数据库，含许可证与部署代码。",
+    "excerpt": "对比10个本地RAG工具（开源及源码可用）：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain与向量数据库，含许可证与部署代码。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/zh/local-llms/best-local-rag-tools",
@@ -10496,7 +10496,7 @@
   {
     "lang": "es",
     "title": "Mejores herramientas RAG locales en 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain y bases de datos vectoriales",
-    "excerpt": "Compara 10 herramientas RAG locales de código abierto: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain y bases vectoriales, con licencias y código.",
+    "excerpt": "10 herramientas RAG locales, abiertas o de código disponible: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain y bases vectoriales.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/es/local-llms/best-local-rag-tools",
@@ -10505,7 +10505,7 @@
   {
     "lang": "pt",
     "title": "Melhores ferramentas de RAG local em 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain e bancos de dados vetoriais",
-    "excerpt": "Compare 10 ferramentas de RAG local de código aberto: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain e bancos vetoriais, com licenças e código.",
+    "excerpt": "10 ferramentas de RAG local, abertas ou de código disponível: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain e bancos vetoriais.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/pt/local-llms/best-local-rag-tools",
@@ -10514,7 +10514,7 @@
   {
     "lang": "ar",
     "title": "أفضل أدوات RAG المحلية في 2026: Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية",
-    "excerpt": "قارن 10 أدوات RAG محلية مفتوحة المصدر: Open WebUI وAnythingLLM وRAGFlow وLlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص وشيفرة الإعداد.",
+    "excerpt": "10 أدوات RAG محلية مفتوحة أو متاحة المصدر: Open WebUI وAnythingLLM وRAGFlow وLlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/ar/local-llms/best-local-rag-tools",
@@ -10523,7 +10523,7 @@
   {
     "lang": "ko",
     "title": "2026년 로컬 RAG 도구 비교: Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 DB",
-    "excerpt": "오픈소스 로컬 RAG 도구 10종 비교: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드 포함.",
+    "excerpt": "로컬 RAG 도구 10종 비교(오픈소스·소스 공개): Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드 포함.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/ko/local-llms/best-local-rag-tools",
@@ -10612,8 +10612,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLMs With VS Code and Cursor: Setup and Best Practices",
-    "excerpt": "Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.",
+    "title": "Local LLMs With VS Code and Cursor (Now Grok Build): Setup Guide",
+    "excerpt": "Run a local LLM in VS Code with Cline and llama.vscode: setup, model sizes, hardware, and what Grok Build (formerly Cursor) can and cannot do locally.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/local-llms/local-llms-with-vscode-cursor",
@@ -10621,8 +10621,8 @@
   },
   {
     "lang": "de",
-    "title": "Lokale LLMs mit VS Code und Cursor: Einrichtung und Best Practices",
-    "excerpt": "Lokale LLMs in VS Code mit Continue.dev und Cursor einrichten. Beste Modelle: Qwen-Coder 7B, Code Llama 13B. Performance-Optimierung, Latenz, VRAM-Leitfaden.",
+    "title": "Lokale LLMs mit VS Code und Cursor (jetzt Grok Build): Einrichtung",
+    "excerpt": "Lokales LLM in VS Code mit Cline und llama.vscode: Einrichtung, Modellgrößen, Hardware und was Grok Build (ehemals Cursor) lokal kann und was nicht.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/de/local-llms/local-llms-with-vscode-cursor",
@@ -10630,8 +10630,8 @@
   },
   {
     "lang": "fr",
-    "title": "LLM Locaux avec VS Code et Cursor : Configuration et Bonnes Pratiques",
-    "excerpt": "Configurez les LLM locaux dans VS Code avec Continue.dev et Cursor. Meilleurs modèles : Qwen-Coder 7B, Code Llama 13B. Performance, latence, RAM.",
+    "title": "LLM locaux avec VS Code et Cursor (devenu Grok Build) : configuration",
+    "excerpt": "LLM local dans VS Code avec Cline et llama.vscode : configuration, tailles de modèles, matériel et limites de Grok Build (ex-Cursor) en local.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/fr/local-llms/local-llms-with-vscode-cursor",
@@ -10639,8 +10639,8 @@
   },
   {
     "lang": "ja",
-    "title": "VS CodeとCursorでローカルLLMを使用する：セットアップとベストプラクティス",
-    "excerpt": "VS CodeおよびCursorエディタでローカル大言語モデルによるコード補完を実現するための完全セットアップガイド。Continue.dev設定、Cursor統合、最適なモデル選択、パフォーマンスチューニング、VRAM要件。",
+    "title": "VS CodeとCursor（現Grok Build）でローカルLLMを使う：設定ガイド",
+    "excerpt": "Clineとllama.vscodeでVS CodeにローカルLLMを導入。設定手順、モデルサイズ、必要なハードウェア、Grok Build（旧Cursor）でローカル利用できる範囲を解説します。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ja/local-llms/local-llms-with-vscode-cursor",
@@ -10648,8 +10648,8 @@
   },
   {
     "lang": "zh",
-    "title": "VS Code和Cursor中的本地LLM：设置和最佳实践",
-    "excerpt": "在VS Code和Cursor代码编辑器中使用本地运行的大语言模型实现私密代码补全的完整教程与最佳实践指南。详细讲解Continue.dev扩展的安装配置、Cursor集成方法、最优编码模型推荐、性能优化技巧、显存需求分析、隐私保护措施和完整的零成本高效AI编程助手解决方案步骤。",
+    "title": "在VS Code和Cursor（现Grok Build）中使用本地大模型：设置指南",
+    "excerpt": "用Cline和llama.vscode在VS Code中运行本地大模型：设置步骤、模型大小、硬件要求，以及Grok Build（原Cursor）在本地能做什么、不能做什么。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/zh/local-llms/local-llms-with-vscode-cursor",
@@ -10657,8 +10657,8 @@
   },
   {
     "lang": "es",
-    "title": "LLMs Locales con VS Code y Cursor: Configuración y Mejores Prácticas",
-    "excerpt": "Usa Ollama en VS Code con Continue.dev para completados de código locales sin clave API. Mejores modelos, requisitos de VRAM e integración con Cursor 2026.",
+    "title": "LLM locales con VS Code y Cursor (ahora Grok Build): guía de configuración",
+    "excerpt": "LLM local en VS Code con Cline y llama.vscode: configuración, tamaños de modelo, hardware y qué puede hacer Grok Build (antes Cursor) en local.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/local-llms-with-vscode-cursor",
@@ -10666,8 +10666,8 @@
   },
   {
     "lang": "pt",
-    "title": "LLMs Locais com VS Code e Cursor: Configuração e Boas Práticas",
-    "excerpt": "Use o Ollama no VS Code com o Continue.dev para completamentos de código locais sem chave de API. Melhores modelos, requisitos de VRAM e integração com o Cursor 2026.",
+    "title": "LLMs locais com VS Code e Cursor (agora Grok Build): guia de configuração",
+    "excerpt": "LLM local no VS Code com Cline e llama.vscode: configuração, tamanhos de modelo, hardware e o que o Grok Build (antes Cursor) faz localmente.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/pt/local-llms/local-llms-with-vscode-cursor",
@@ -10675,8 +10675,8 @@
   },
   {
     "lang": "ar",
-    "title": "نماذج ⁨LLM⁩ المحلية مع ⁨VS Code⁩ و⁨Cursor⁩: الإعداد وأفضل الممارسات",
-    "excerpt": "⁨Ollama⁩ مع ⁨Continue.dev⁩ في ⁨VS Code⁩ يتيح إكمال الشيفرة محليًا بلا مفتاح ⁨API⁩. أفضل النماذج ⁨2026⁩، متطلبات ⁨VRAM⁩ التفصيلية، وإعداد ⁨Cursor⁩ بخطوات واضحة.",
+    "title": "النماذج المحلية مع VS Code وCursor (الآن Grok Build): دليل الإعداد",
+    "excerpt": "شغّل نموذجًا محليًا في VS Code عبر Cline وllama.vscode: الإعداد وأحجام النماذج والعتاد وما يستطيعه Grok Build (سابقًا Cursor) محليًا.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ar/local-llms/local-llms-with-vscode-cursor",
@@ -10684,8 +10684,8 @@
   },
   {
     "lang": "ko",
-    "title": "VS Code와 Cursor에서 로컬 LLM 사용하기: 설정 및 모범 사례",
-    "excerpt": "Continue.dev를 통해 Ollama를 VS Code에 연결하여 로컬 코드 자동 완성을 사용하십시오 — API 키 불필요. 2026년 최적 모델, VRAM 요구 사항, Cursor 통합 안내.",
+    "title": "VS Code와 Cursor(현 Grok Build)에서 로컬 LLM 쓰기: 설정 가이드",
+    "excerpt": "Cline과 llama.vscode로 VS Code에서 로컬 LLM 실행: 설정 방법, 모델 크기, 하드웨어, Grok Build(구 Cursor)가 로컬에서 할 수 있는 것과 없는 것.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ko/local-llms/local-llms-with-vscode-cursor",
@@ -10774,7 +10774,7 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Hardware: GPU vs Mini PC vs Mac Compared",
+    "title": "Local LLM Hardware: GPU vs Mac Compared",
     "excerpt": "Local AI models are limited by VRAM: 8 GB runs 7B, 12 GB 14B, 16 GB 24B, 24 GB 32B, 70B needs ~40 GB. Table by model size plus 12, 16 and 24 GB limits.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10783,7 +10783,7 @@
   },
   {
     "lang": "de",
-    "title": "Lokale-LLM-Hardware: GPU vs. Mini-PC vs. Mac im Vergleich",
+    "title": "Lokale-LLM-Hardware: GPU vs. Mac im Vergleich",
     "excerpt": "Lokale LLM Hardware: 8 GB VRAM reichen für 7B, 12 GB für 14B, 16 GB für 24B, 24 GB für 32B, 70B braucht ~40 GB. Tabelle nach Modellgröße und GPU-Grenzen.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10792,7 +10792,7 @@
   },
   {
     "lang": "fr",
-    "title": "Matériel pour LLM local : GPU, mini PC et Mac comparés",
+    "title": "Matériel pour LLM local : GPU et Mac comparés",
     "excerpt": "Un LLM local est limité par la VRAM : 8 Go pour 7B, 12 Go pour 14B, 16 Go pour 24B, 24 Go pour 32B, ~40 Go pour 70B. Tableau par taille de modèle.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10801,7 +10801,7 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルLLMハードウェア：GPU vs ミニPC vs Mac 比較",
+    "title": "ローカルLLMハードウェア：GPU vs Mac 比較",
     "excerpt": "ローカルLLMの限界はVRAMです。8 GBで7B、12 GBで14B、16 GBで24B、24 GBで32B、70Bは約40 GB。モデルサイズ別の表と12・16・24 GB GPUの限界も解説。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10810,7 +10810,7 @@
   },
   {
     "lang": "zh",
-    "title": "本地LLM硬件：GPU vs 迷你PC vs Mac 对比",
+    "title": "本地LLM硬件：GPU vs Mac 对比",
     "excerpt": "本地大模型的硬件瓶颈是显存：8 GB跑7B，12 GB跑14B，16 GB跑24B，24 GB跑32B，70B约需40 GB。附模型规模对照表及12、16、24 GB显卡上下文限制。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10819,7 +10819,7 @@
   },
   {
     "lang": "es",
-    "title": "Hardware para LLM locales: GPU vs Mini PC vs Mac comparados",
+    "title": "Hardware para LLM locales: GPU vs Mac comparados",
     "excerpt": "Límites de hardware de un LLM local: 8 GB ejecutan 7B, 12 GB 14B, 16 GB 24B, 24 GB 32B y 70B pide ~40 GB. Tabla por tamaño y límites de 12, 16 y 24 GB.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10828,7 +10828,7 @@
   },
   {
     "lang": "pt",
-    "title": "Hardware para LLM Local: GPU vs Mini PC vs Mac Comparados",
+    "title": "Hardware para LLM Local: GPU vs Mac Comparados",
     "excerpt": "Limites de hardware de um LLM local: 8 GB rodam 7B, 12 GB 14B, 16 GB 24B, 24 GB 32B e o 70B pede ~40 GB. Tabela por tamanho e limites de 12, 16 e 24 GB.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10837,7 +10837,7 @@
   },
   {
     "lang": "ar",
-    "title": "عتاد ⁨LLM⁩ المحلي: مقارنة بين ⁨GPU⁩ و⁨Mini PC⁩ و⁨Mac⁩",
+    "title": "عتاد LLM المحلي: مقارنة بين GPU وMac",
     "excerpt": "حدود عتاد ⁨LLM⁩ المحلي هي ⁨VRAM⁩: يشغّل ⁨8 GB⁩ نماذج ⁨7B⁩ و⁨12 GB⁩ نماذج ⁨14B⁩ و⁨16 GB⁩ نماذج ⁨24B⁩، ويحتاج ⁨70B⁩ إلى نحو ⁨40 GB⁩. جدول حسب الحجم.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10846,7 +10846,7 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 LLM 하드웨어: GPU vs 미니 PC vs Mac 비교",
+    "title": "로컬 LLM 하드웨어: GPU vs Mac 비교",
     "excerpt": "로컬 LLM의 한계는 VRAM입니다. 8GB는 7B, 12GB는 14B, 16GB는 24B, 24GB는 32B, 70B는 약 40GB가 필요합니다. 모델 크기별 표와 GPU별 한계를 정리했습니다.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-11-27",
@@ -10937,7 +10937,7 @@
   {
     "lang": "en",
     "title": "GPU vs CPU vs Apple Silicon for Local LLMs 2026: Which Wins?",
-    "excerpt": "NVIDIA RTX 50-series vs Apple M5 vs CPU-only for local LLMs — real speed comparisons, power draw, and cost per tok/s. One clear winner per budget.",
+    "excerpt": "RTX 50-series vs Apple M5 vs CPU-only for local LLMs: estimated speeds, memory limits, power draw and cost per tok/s, with a pick for each budget.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -10946,7 +10946,7 @@
   {
     "lang": "de",
     "title": "GPU vs CPU vs Apple Silicon für lokale LLMs 2026: Was gewinnt?",
-    "excerpt": "NVIDIA RTX 50 vs Apple M5 vs nur CPU für lokale LLMs — Geschwindigkeit, Stromverbrauch, Kosten pro Tok/s. Klarer Sieger je Budget. Stromkosten 0,35 EUR/kWh.",
+    "excerpt": "RTX 50 vs Apple M5 vs nur CPU für lokale LLMs: geschätzte Geschwindigkeit, Speichergrenzen, Verbrauch und Kosten pro Tok/s, mit Empfehlung je Budget.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/de/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -10955,7 +10955,7 @@
   {
     "lang": "fr",
     "title": "GPU vs CPU vs Apple Silicon pour les LLM locaux 2026 : Lequel gagne ?",
-    "excerpt": "NVIDIA RTX 50 vs Apple M5 vs CPU seul pour les LLM locaux — comparaisons de vitesse, consommation et coût par tok/s. Un gagnant clair par budget.",
+    "excerpt": "RTX 50, Apple M5 ou CPU seul pour les LLM locaux : vitesses estimées, limites de mémoire, consommation et coût par tok/s, avec un choix par budget.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/fr/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -10964,7 +10964,7 @@
   {
     "lang": "ja",
     "title": "GPU vs CPU vs Apple Silicon ローカルLLM 2026：どれが勝つ？",
-    "excerpt": "Apple M5 vs NVIDIA RTX 50 vs CPUのみ — ローカルLLMの実速度、消費電力、tok/s当たりコスト比較。2026年版。MacユーザーにはApple Siliconが断然おすすめ。",
+    "excerpt": "ローカルLLM向けにRTX 50、Apple M5、CPUのみを比較。推定速度、メモリの上限、消費電力、tok/sあたりのコストと予算別の選び方。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/ja/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -10973,7 +10973,7 @@
   {
     "lang": "zh",
     "title": "GPU vs CPU vs Apple Silicon 本地大模型 2026：哪个更强？",
-    "excerpt": "Apple M5 vs NVIDIA RTX 50 vs 仅CPU — 本地大模型实际速度、功耗、每Tok/s成本对比（2026年版）。Qwen3在Apple MLX上有优化。",
+    "excerpt": "本地LLM选RTX 50、Apple M5还是纯CPU：估算速度、内存上限、功耗和每tok/s成本，并按预算给出选择。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/zh/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -10982,7 +10982,7 @@
   {
     "lang": "es",
     "title": "GPU vs CPU vs Apple Silicon para LLMs locales 2026: ¿Cuál gana?",
-    "excerpt": "NVIDIA RTX 50 vs Apple M5 vs solo CPU para LLMs locales — comparativas de velocidad, consumo y coste por tok/s. Un ganador claro por presupuesto.",
+    "excerpt": "RTX 50 frente a Apple M5 y solo CPU para LLM locales: velocidades estimadas, límites de memoria, consumo y coste por tok/s, con elección según presupuesto.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/es/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -10991,7 +10991,7 @@
   {
     "lang": "pt",
     "title": "GPU vs CPU vs Apple Silicon para LLMs locais 2026: Qual vence?",
-    "excerpt": "NVIDIA RTX 50 vs Apple M5 vs somente CPU para LLMs locais — comparações reais de velocidade, consumo e custo por tok/s. Um vencedor claro por orçamento.",
+    "excerpt": "RTX 50, Apple M5 ou só CPU para LLMs locais: velocidades estimadas, limites de memória, consumo e custo por tok/s, com escolha por orçamento.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/pt/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -11000,7 +11000,7 @@
   {
     "lang": "ar",
     "title": "⁨GPU⁩ مقابل ⁨CPU⁩ مقابل ⁨Apple Silicon⁩ لنماذج ⁨LLM⁩ المحلية ⁨2026⁩: أيها يفوز؟",
-    "excerpt": "⁨NVIDIA RTX 50⁩ مقابل ⁨Apple M5⁩ مقابل ⁨CPU⁩ فقط لنماذج ⁨LLM⁩ المحلية — مقارنات سرعة حقيقية واستهلاك الطاقة وتكلفة الرمز. فائز واضح لكل ميزانية.",
+    "excerpt": "RTX 50 مقابل Apple M5 والمعالج وحده للنماذج المحلية: سرعات تقديرية وحدود الذاكرة والاستهلاك والتكلفة لكل رمز/ثانية مع خيار لكل ميزانية.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/ar/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -11009,7 +11009,7 @@
   {
     "lang": "ko",
     "title": "GPU vs CPU vs Apple Silicon 로컬 LLM 2026: 어느 것이 이기나?",
-    "excerpt": "NVIDIA RTX 50 vs Apple M5 vs CPU만 — 로컬 LLM 실제 속도, 전력 소비, tok/s당 비용 비교 (2026). 예산별 명확한 승자.",
+    "excerpt": "로컬 LLM용 RTX 50, Apple M5, CPU 비교: 추정 속도, 메모리 한계, 소비 전력, tok/s당 비용과 예산별 선택.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-11",
     "url": "/ko/local-llms/gpu-vs-cpu-vs-apple-silicon",
@@ -13205,7 +13205,7 @@
   {
     "lang": "en",
     "title": "Best AMD GPU for Local LLMs and AI Inference",
-    "excerpt": "Best AMD GPU for AI and local LLMs: RX 7900 XTX (24 GB), RX 9070 XT (16 GB), R9700 (32 GB). ROCm vs Vulkan, Windows setup, inference and training.",
+    "excerpt": "Best AMD GPU for AI and local LLMs: RX 7900 XTX (24 GB), RX 9070 XT (16 GB), R9700 (32 GB). ROCm vs Vulkan and inference.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/local-llms/best-amd-gpus-local-llm",
@@ -13214,7 +13214,7 @@
   {
     "lang": "de",
     "title": "Beste AMD-GPU für lokale LLMs und KI-Inferenz",
-    "excerpt": "Beste AMD-Grafikkarte für KI und lokale LLMs: RX 7900 XTX (24 GB), RX 9070 XT (16 GB), R9700 (32 GB). ROCm oder Vulkan, Windows, Inferenz, Training.",
+    "excerpt": "Beste AMD-Grafikkarte für KI und lokale LLMs: RX 7900 XTX (24 GB), RX 9070 XT (16 GB), R9700 (32 GB). ROCm oder Vulkan und Inferenz.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/de/local-llms/best-amd-gpus-local-llm",
@@ -13223,7 +13223,7 @@
   {
     "lang": "fr",
     "title": "Meilleur GPU AMD pour les LLM locaux et l'inférence IA",
-    "excerpt": "Meilleur GPU AMD pour l'IA et les LLM locaux : RX 7900 XTX (24 Go), RX 9070 XT (16 Go), R9700 (32 Go). ROCm ou Vulkan, Windows, inférence, entraînement.",
+    "excerpt": "Meilleur GPU AMD pour l'IA et les LLM locaux : RX 7900 XTX (24 Go), RX 9070 XT (16 Go), R9700 (32 Go). ROCm ou Vulkan et inférence.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/fr/local-llms/best-amd-gpus-local-llm",
@@ -13232,7 +13232,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLM・AI推論におすすめのAMD GPU",
-    "excerpt": "Radeon GPUでローカルLLM・AI推論を動かすおすすめAMD GPU：RX 7900 XTX（24GB）、RX 9070 XT（16GB）、R9700（32GB）。ROCm・Vulkan、Windowsも解説。",
+    "excerpt": "Radeon GPUでローカルLLM・AI推論を動かすおすすめAMD GPU：RX 7900 XTX（24GB）、RX 9070 XT（16GB）、R9700（32GB）。ROCmとVulkanも解説。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/ja/local-llms/best-amd-gpus-local-llm",
@@ -13241,7 +13241,7 @@
   {
     "lang": "zh",
     "title": "本地LLM与AI推理的最佳AMD显卡",
-    "excerpt": "AI与本地LLM最佳AMD显卡：RX 7900 XTX（24GB）、RX 9070 XT（16GB）、R9700（32GB）。ROCm与Vulkan、Windows、推理与训练。",
+    "excerpt": "AI与本地LLM最佳AMD显卡：RX 7900 XTX（24GB）、RX 9070 XT（16GB）、R9700（32GB）。ROCm与Vulkan及推理。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/zh/local-llms/best-amd-gpus-local-llm",
@@ -13250,7 +13250,7 @@
   {
     "lang": "es",
     "title": "Mejor GPU AMD para LLMs locales e inferencia de IA",
-    "excerpt": "Mejor GPU AMD para IA y LLMs locales: RX 7900 XTX (24 GB), RX 9070 XT (16 GB) y R9700 (32 GB). ROCm o Vulkan, Windows, inferencia y entrenamiento.",
+    "excerpt": "Mejor GPU AMD para IA y LLMs locales: RX 7900 XTX (24 GB), RX 9070 XT (16 GB) y R9700 (32 GB). ROCm o Vulkan e inferencia.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/es/local-llms/best-amd-gpus-local-llm",
@@ -13259,7 +13259,7 @@
   {
     "lang": "pt",
     "title": "Melhor GPU AMD para LLMs locais e inferência de IA",
-    "excerpt": "Melhor GPU AMD para IA e LLMs locais: RX 7900 XTX (24 GB), RX 9070 XT (16 GB) e R9700 (32 GB). ROCm ou Vulkan, Windows, inferência e treinamento.",
+    "excerpt": "Melhor GPU AMD para IA e LLMs locais: RX 7900 XTX (24 GB), RX 9070 XT (16 GB) e R9700 (32 GB). ROCm ou Vulkan e inferência.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/pt/local-llms/best-amd-gpus-local-llm",
@@ -13268,7 +13268,7 @@
   {
     "lang": "ar",
     "title": "أفضل بطاقة AMD لنماذج LLM المحلية واستدلال الذكاء الاصطناعي",
-    "excerpt": "أفضل بطاقة AMD للذكاء الاصطناعي ونماذج LLM المحلية: RX 7900 XTX (24 GB) وRX 9070 XT (16 GB) وR9700 (32 GB). ROCm وVulkan وWindows والاستدلال والتدريب.",
+    "excerpt": "أفضل بطاقة AMD للذكاء الاصطناعي ونماذج LLM المحلية: RX 7900 XTX (24 GB) وRX 9070 XT (16 GB) وR9700 (32 GB). ROCm وVulkan والاستدلال.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/ar/local-llms/best-amd-gpus-local-llm",
@@ -13277,7 +13277,7 @@
   {
     "lang": "ko",
     "title": "로컬 LLM·AI 추론용 추천 AMD GPU",
-    "excerpt": "라데온 GPU로 로컬 LLM·AI 추론: RX 7900 XTX(24GB), RX 9070 XT(16GB), R9700(32GB) 추천. ROCm·Vulkan, Windows, 추론·학습 정리.",
+    "excerpt": "라데온 GPU로 로컬 LLM·AI 추론: RX 7900 XTX(24GB), RX 9070 XT(16GB), R9700(32GB) 추천. ROCm·Vulkan과 추론 정리.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-05",
     "url": "/ko/local-llms/best-amd-gpus-local-llm",
@@ -13529,7 +13529,7 @@
   {
     "lang": "en",
     "title": "Best Laptops for Running Local LLMs (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at about 20–27 tok/s (estimate) and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/local-llms/best-laptops-local-llm",
@@ -13538,7 +13538,7 @@
   {
     "lang": "de",
     "title": "Beste leise Laptops für lokale LLMs (2026)",
-    "excerpt": "MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit 45–60 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $).",
+    "excerpt": "MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit geschätzt 20–27 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-laptops-local-llm",
@@ -13547,7 +13547,7 @@
   {
     "lang": "fr",
     "title": "Meilleurs Ordinateurs Portables Silencieux pour LLM Locaux (2026)",
-    "excerpt": "MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à 45–60 tok/s et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $).",
+    "excerpt": "MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à environ 20–27 tok/s (estimation) et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-laptops-local-llm",
@@ -13556,7 +13556,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLM向け静音ベストノートパソコン(2026年)",
-    "excerpt": "MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを45～60 tok/sで静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。",
+    "excerpt": "MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを約20～27 tok/s（推定）で静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-laptops-local-llm",
@@ -13565,7 +13565,7 @@
   {
     "lang": "zh",
     "title": "本地LLM最佳静音笔记本电脑(2026年)",
-    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) 以45–60 tok/s安静运行Qwen3 14B。Windows: RTX 5080 (~$2,990) 或RTX 5070 (~$1,600)。",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) 以约20–27 tok/s（估算）安静运行Qwen3 14B。Windows: RTX 5080 (~$2,990) 或RTX 5070 (~$1,600)。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-laptops-local-llm",
@@ -13574,7 +13574,7 @@
   {
     "lang": "es",
     "title": "Mejores Laptops para LLMs Locales (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a 45–60 tok/s y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600).",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a unos 20–27 tok/s (estimación) y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-laptops-local-llm",
@@ -13583,7 +13583,7 @@
   {
     "lang": "pt",
     "title": "Melhores Notebooks Silenciosos para LLMs Locais (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a 45–60 tok/s e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600).",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a cerca de 20–27 tok/s (estimativa) e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-laptops-local-llm",
@@ -13592,7 +13592,7 @@
   {
     "lang": "ar",
     "title": "أفضل أجهزة اللابتوب الهادئة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩",
-    "excerpt": "MacBook Pro M5 Pro ($2,499، 24 GB) يشغّل Qwen3 14B بسرعة 45–60 tok/s بهدوء. في Windows: ‏RTX 5080 (~$2,990) أو RTX 5070 الاقتصادي (~$1,600).",
+    "excerpt": "MacBook Pro M5 Pro ($2,499، 24 GB) يشغّل Qwen3 14B بسرعة نحو 20–27 tok/s (تقديرياً) بهدوء. في Windows: ‏RTX 5080 (~$2,990) أو RTX 5070 الاقتصادي (~$1,600).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-laptops-local-llm",
@@ -13601,7 +13601,7 @@
   {
     "lang": "ko",
     "title": "로컬 LLM을 위한 최고의 저소음 노트북 (2026년)",
-    "excerpt": "MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 45~60 tok/s, 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600).",
+    "excerpt": "MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 약 20~27 tok/s(추정), 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-laptops-local-llm",
@@ -14095,17 +14095,17 @@
   },
   {
     "lang": "en",
-    "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-    "excerpt": "What local AI should you use for coding? Cline is the free, maintained pick with Ollama and LM Studio. Compare Cursor, Cody, Tabnine and Devin Desktop.",
+    "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+    "excerpt": "What local AI should you use for coding? Cline is free, open source and runs with Ollama or LM Studio. Compare Grok Build (Cursor), Cody, Tabnine and Devin.",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-26",
     "url": "/local-llms/best-ai-coding-assistant-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
-    "title": "Bester KI-Coding-Assistent für Local LLM 2026: Cursor, Continue.dev und Cody im Vergleich",
-    "excerpt": "Vergleichen Sie 5 KI-Assistenten mit lokalem LLM-Support: Ollama, LM Studio, Datenschutz, Preise. Cursor vs Continue.dev vs Cody.",
+    "title": "Bester KI-Coding-Assistent für lokale LLMs 2026: Cline vs Grok Build (Cursor) vs Cody im Vergleich",
+    "excerpt": "Welche lokale KI zum Programmieren? Cline ist gratis, Open Source und läuft mit Ollama oder LM Studio. Grok Build (Cursor), Cody, Tabnine, Devin im Vergleich.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-05-17",
     "url": "/de/local-llms/best-ai-coding-assistant-local-llm",
@@ -14113,8 +14113,8 @@
   },
   {
     "lang": "fr",
-    "title": "Meilleur assistant IA de code pour Local LLM 2026 : Cursor vs Continue.dev vs Cody comparés",
-    "excerpt": "Comparez 5 assistants IA de code avec support LLM local : Ollama, LM Studio, confidentialité, tarifs. Cursor vs Continue.dev vs Cody.",
+    "title": "Meilleur assistant IA de code pour LLM local 2026 : Cline vs Grok Build (Cursor) vs Cody comparés",
+    "excerpt": "Quelle IA locale pour coder ? Cline est gratuit, open source et fonctionne avec Ollama ou LM Studio. Comparez Grok Build (Cursor), Cody, Tabnine et Devin.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-05-17",
     "url": "/fr/local-llms/best-ai-coding-assistant-local-llm",
@@ -14122,8 +14122,8 @@
   },
   {
     "lang": "ja",
-    "title": "2026年ローカルLLM最高のAIコーディングアシスタント：Cursor対Continue.dev対Cody比較",
-    "excerpt": "ローカルLLM対応のAIコーディングアシスタント5つを完全比較。Continue.dev、Cursor、Cody、Tabnine、Windsurf。価格、プライバシー、機能で最適なツール選択ガイド。",
+    "title": "2026年ローカルLLM対応AIコーディングアシスタント比較：Cline対Grok Build（Cursor）対Cody",
+    "excerpt": "プログラミングに使うローカルAIは？ Clineは無料のオープンソースで、OllamaやLM Studioで動きます。Grok Build（Cursor）、Cody、Tabnine、Devinと比較します。",
     "publishDate": "2026-05-17",
     "dateModified": "2026-05-17",
     "url": "/ja/local-llms/best-ai-coding-assistant-local-llm",
@@ -14131,17 +14131,17 @@
   },
   {
     "lang": "zh",
-    "title": "5款最佳本地LLM编程助手对比 2026",
-    "excerpt": "对比5款支持本地LLM的编程助手：Continue.dev免费开源、Cursor性价比最佳、Cody企业协作、Tabnine数据最安全。按隐私需求、预算、功能选择最适合的工具。",
+    "title": "2026年本地LLM AI编程助手对比：Cline vs Grok Build（Cursor）vs Cody",
+    "excerpt": "编程该用哪款本地AI？Cline 免费开源，可配合 Ollama 或 LM Studio 运行。对比 Grok Build（原 Cursor）、Cody、Tabnine 和 Devin。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-26",
     "url": "/zh/local-llms/best-ai-coding-assistant-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
-    "title": "Mejor asistente de código IA para LLM local 2026: Cursor vs Continue.dev vs Cody comparados",
-    "excerpt": "Compara 5 asistentes de código IA con soporte LLM local nativo: Ollama, LM Studio, privacidad, precios. Cursor vs Continue.dev vs Cody.",
+    "title": "Mejor asistente de código IA para LLM local 2026: Cline vs Grok Build (Cursor) vs Cody comparados",
+    "excerpt": "¿Qué IA local usar para programar? Cline es gratis, de código abierto y funciona con Ollama o LM Studio. Compara Grok Build (Cursor), Cody, Tabnine y Devin.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-05-17",
     "url": "/es/local-llms/best-ai-coding-assistant-local-llm",
@@ -14149,17 +14149,17 @@
   },
   {
     "lang": "pt",
-    "title": "Melhor assistente de código IA para LLM local 2026: Cursor vs Continue.dev vs Cody comparados",
-    "excerpt": "Compare 5 assistentes de código IA com suporte LLM local nativo: Ollama, LM Studio, privacidade, preços. Cursor vs Continue.dev vs Cody.",
+    "title": "Melhor assistente de código IA para LLM local 2026: Cline vs Grok Build (Cursor) vs Cody comparados",
+    "excerpt": "Qual IA local usar para programar? O Cline é grátis, open source e roda com Ollama ou LM Studio. Compare Grok Build (Cursor), Cody, Tabnine e Devin.",
     "publishDate": "2026-05-17",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-26",
     "url": "/pt/local-llms/best-ai-coding-assistant-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
-    "title": "أفضل مساعد كود بالذكاء الاصطناعي لـ ⁨LLM⁩ المحلي ⁨2026⁩: ⁨Cursor⁩ مقابل ⁨Continue.dev⁩ مقابل ⁨Cody⁩",
-    "excerpt": "⁨Continue.dev⁩ مجاني مع أفضل تكامل ⁨Ollama. Cursor⁩ (⁨20⁩ دولارًا/شهر) للتدفق الهجين سحابة+محلي. ⁨Cody⁩ لسياق المستودع. مقارنة ⁨5⁩ مساعدي كود.",
+    "title": "أفضل مساعد كود بالذكاء الاصطناعي لـ LLM المحلي 2026: Cline مقابل Grok Build (Cursor) مقابل Cody",
+    "excerpt": "أي ذكاء اصطناعي محلي تستخدم للبرمجة؟ Cline مجاني ومفتوح المصدر ويعمل مع Ollama أو LM Studio. قارن Grok Build (Cursor) وCody وTabnine وDevin.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-05-17",
     "url": "/ar/local-llms/best-ai-coding-assistant-local-llm",
@@ -14167,8 +14167,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 LLM용 최고의 AI 코딩 어시스턴트 2026: Cursor vs Continue.dev vs Cody 비교",
-    "excerpt": "네이티브 로컬 LLM 지원 AI 코딩 어시스턴트 5종 비교: Ollama, LM Studio, 가격, 프라이버시. Cursor vs Continue.dev vs Cody.",
+    "title": "로컬 LLM용 AI 코딩 어시스턴트 2026: Cline vs Grok Build(Cursor) vs Cody 비교",
+    "excerpt": "코딩에 어떤 로컬 AI를 써야 할까요? Cline은 무료 오픈소스이며 Ollama·LM Studio로 동작합니다. Grok Build(Cursor), Cody, Tabnine, Devin을 비교합니다.",
     "publishDate": "2026-05-17",
     "dateModified": "2026-05-17",
     "url": "/ko/local-llms/best-ai-coding-assistant-local-llm",
@@ -14420,7 +14420,7 @@
   {
     "lang": "en",
     "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
-    "excerpt": "Among the fastest local AI models with no GPU: Qwen3 1.7B, est. 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB.",
+    "excerpt": "Among the fastest local AI models with no GPU: Qwen3 1.7B, est. 15-30 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/local-llms/fastest-local-llms-low-end-pcs",
@@ -14429,7 +14429,7 @@
   {
     "lang": "de",
     "title": "Schnellste lokale LLMs für Low-End-PCs 2026: CPU-only-Guide",
-    "excerpt": "Eines der schnellsten lokalen LLMs ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB.",
+    "excerpt": "Eines der schnellsten lokalen LLMs ohne GPU: Qwen3 1.7B mit geschätzt 15–30 Tok/s in Ollama. Für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/de/local-llms/fastest-local-llms-low-end-pcs",
@@ -14438,7 +14438,7 @@
   {
     "lang": "fr",
     "title": "LLMs locaux les plus rapides pour PC bas de gamme 2026 : guide CPU seul",
-    "excerpt": "Un des LLM locaux les plus rapides sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go.",
+    "excerpt": "Un des LLM locaux les plus rapides sans GPU : Qwen3 1.7B à 15-30 tok/s estimés sous Ollama. Pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/fr/local-llms/fastest-local-llms-low-end-pcs",
@@ -14447,7 +14447,7 @@
   {
     "lang": "ja",
     "title": "低スペックPC向け最速ローカルLLM 2026：CPU専用ガイド",
-    "excerpt": "GPUなしで最速クラスの軽量ローカルLLM：Qwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。",
+    "excerpt": "GPUなしで最速クラスの軽量ローカルLLM：Qwen3 1.7B（推定15〜30トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/ja/local-llms/fastest-local-llms-low-end-pcs",
@@ -14456,7 +14456,7 @@
   {
     "lang": "zh",
     "title": "低配电脑最快本地LLM 2026：纯CPU指南",
-    "excerpt": "低配电脑无GPU下速度最快的本地LLM之一：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。",
+    "excerpt": "低配电脑无GPU下速度最快的本地LLM之一：Qwen3 1.7B在Ollama上估算15-30 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/zh/local-llms/fastest-local-llms-low-end-pcs",
@@ -14465,7 +14465,7 @@
   {
     "lang": "es",
     "title": "LLMs Locales más Rápidos para PCs de Gama Baja 2026: Guía Solo CPU",
-    "excerpt": "De los LLM locales más rápidos sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB.",
+    "excerpt": "De los LLM locales más rápidos sin GPU: Qwen3 1.7B a 15-30 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/es/local-llms/fastest-local-llms-low-end-pcs",
@@ -14474,7 +14474,7 @@
   {
     "lang": "pt",
     "title": "LLMs Locais mais Rápidos para PCs de Baixo Custo 2026: Guia Somente CPU",
-    "excerpt": "LLM local rápido sem GPU: Qwen3 1.7B a cerca de 25–40 tok/s (estimado) no Ollama. Opções para 4–16 GB de RAM, só CPU ou iGPU Intel, e RAG com 2 GB.",
+    "excerpt": "LLM local rápido sem GPU: Qwen3 1.7B a cerca de 15–30 tok/s (estimado) no Ollama. Opções para 4–16 GB de RAM, só CPU ou iGPU Intel, e RAG com 2 GB.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/pt/local-llms/fastest-local-llms-low-end-pcs",
@@ -14483,7 +14483,7 @@
   {
     "lang": "ar",
     "title": "أسرع نماذج LLM المحلية لأجهزة الكمبيوتر منخفضة المواصفات 2026: دليل CPU فقط",
-    "excerpt": "من أسرع LLM محلية بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لرام 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت.",
+    "excerpt": "من أسرع LLM محلية بدون GPU: Qwen3 1.7B بسرعة تقديرية 15–30 tok/s في Ollama. خيارات لرام 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/ar/local-llms/fastest-local-llms-low-end-pcs",
@@ -14492,7 +14492,7 @@
   {
     "lang": "ko",
     "title": "2026년 저사양 PC를 위한 가장 빠른 로컬 LLM: CPU 전용 가이드",
-    "excerpt": "저사양 PC용 가장 빠른 선택지 중 하나: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG.",
+    "excerpt": "저사양 PC용 가장 빠른 선택지 중 하나: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 15–30 토큰, RAM 2GB 로컬 RAG.",
     "publishDate": "2026-04-05",
     "dateModified": "2026-12-23",
     "url": "/ko/local-llms/fastest-local-llms-low-end-pcs",
@@ -16121,7 +16121,7 @@
   {
     "lang": "en",
     "title": "Mac Mini M6 as Local AI Server: Always-On LLM, Whisper, RAG, Voice Assistant",
-    "excerpt": "Run always-on local AI server on the new Mac mini M6 or M5 Pro. Estimated 25–55W, about $26–39/year electricity (estimates, not measured). Ollama LLM, Whisper STT, RAG, voice assistant. Designed for continuous operation.",
+    "excerpt": "Run always-on local AI server on the new Mac mini M6 or M5 Pro. Estimated 25–55W, about $26–39/year electricity (20-30 W average; estimates, not measured). Ollama LLM, Whisper STT, RAG, voice assistant. Designed for continuous operation.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/local-llms/mac-mini-m5-local-ai-server",
@@ -16130,7 +16130,7 @@
   {
     "lang": "de",
     "title": "Mac Mini M6 als lokaler KI-Server: Always-On LLM, Whisper, RAG, Sprachassistent",
-    "excerpt": "Lokaler KI-Server auf dem neuen Mac Mini M6 oder M5 Pro. Geschätzt 25–55 W, ca. 53–79 €/Jahr Strom (Schätzwerte). Ollama, Whisper, RAG, Sprachassistent.",
+    "excerpt": "Lokaler KI-Server auf dem neuen Mac Mini M6 oder M5 Pro. Geschätzt 25–55 W, ca. 53–79 €/Jahr Strom (Ø 20–30 W; Schätzwerte). Ollama, Whisper, RAG, Sprachassistent.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/de/local-llms/mac-mini-m5-local-ai-server",
@@ -16139,7 +16139,7 @@
   {
     "lang": "fr",
     "title": "Mac Mini M6 comme serveur IA local 2026 : LLM, Whisper, RAG, assistant vocal 24/7",
-    "excerpt": "Serveur IA local sur le nouveau Mac Mini M6 ou M5 Pro. Estimation : 25–55 W, env. 44–66 €/an d'électricité. Ollama, Whisper, RAG et assistant vocal.",
+    "excerpt": "Serveur IA local sur le nouveau Mac Mini M6 ou M5 Pro. Estimation : 25–55 W, env. 44–66 €/an d'électricité (moyenne 20–30 W). Ollama, Whisper, RAG et assistant vocal.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/fr/local-llms/mac-mini-m5-local-ai-server",
@@ -16148,7 +16148,7 @@
   {
     "lang": "ja",
     "title": "Mac Mini M6をローカルAIサーバーとして活用 2026：LLM・Whisper・RAG・音声アシスタント常時稼働",
-    "excerpt": "新型Mac Mini M6・M5 ProでローカルAIサーバーを構築。推定25～55W、年間電気代は約5,400～8,100円（推定値）。Ollama、Whisper、RAG、音声アシスタントの設定と5年間の費用比較。",
+    "excerpt": "新型Mac Mini M6・M5 ProでローカルAIサーバーを構築。推定25～55W、年間電気代は約5,400～8,100円（平均20〜30W想定；推定値）。Ollama、Whisper、RAG、音声アシスタントの設定と5年間の費用比較。",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/ja/local-llms/mac-mini-m5-local-ai-server",
@@ -16157,7 +16157,7 @@
   {
     "lang": "zh",
     "title": "Mac Mini M6作为本地AI服务器 2026：全天候LLM、Whisper、RAG与语音助手",
-    "excerpt": "在新款Mac Mini M6或M5 Pro上配置本地AI服务器。预估功耗25～55W，年电费约$26–39（估算值）。涵盖Ollama、Whisper、RAG、语音助手的设置与5年成本比较。",
+    "excerpt": "在新款Mac Mini M6或M5 Pro上配置本地AI服务器。预估功耗25～55W，年电费约$26–39（按平均20–30W；估算值）。涵盖Ollama、Whisper、RAG、语音助手的设置与5年成本比较。",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/zh/local-llms/mac-mini-m5-local-ai-server",
@@ -16166,7 +16166,7 @@
   {
     "lang": "es",
     "title": "Mac Mini M6 como servidor de IA local: LLM, Whisper, RAG y asistente de voz 24/7",
-    "excerpt": "Un servidor de IA siempre activo en el nuevo Mac Mini M6 o M5 Pro: Estimado: 25–55 W, unos $26–39/año de luz (estimaciones, no medidas). Ollama, Whisper STT, RAG y asistente de voz. Diseñado para operación continua.",
+    "excerpt": "Un servidor de IA siempre activo en el nuevo Mac Mini M6 o M5 Pro: Estimado: 25–55 W, unos $26–39/año de luz (media de 20–30 W; estimaciones, no medidas). Ollama, Whisper STT, RAG y asistente de voz. Diseñado para operación continua.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/es/local-llms/mac-mini-m5-local-ai-server",
@@ -16175,7 +16175,7 @@
   {
     "lang": "pt",
     "title": "Mac Mini M6 como Servidor de IA Local: LLM, Whisper, RAG e Assistente de Voz 24/7",
-    "excerpt": "Um servidor de IA sempre ativo no novo Mac Mini M6 ou M5 Pro: 25–55 W, $26–39/ano de energia. Ollama, Whisper STT, RAG e assistente de voz. Projetado para operação contínua.",
+    "excerpt": "Um servidor de IA sempre ativo no novo Mac Mini M6 ou M5 Pro: 25–55 W, $26–39/ano de energia (média de 20–30 W). Ollama, Whisper STT, RAG e assistente de voz. Projetado para operação contínua.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/pt/local-llms/mac-mini-m5-local-ai-server",
@@ -16184,7 +16184,7 @@
   {
     "lang": "ar",
     "title": "⁨Mac Mini M6⁩ كخادم ذكاء اصطناعي محلي ⁨2026⁩: ⁨LLM⁩ و⁨Whisper⁩ و⁨RAG⁩ ومساعد صوتي ⁨24/7⁩",
-    "excerpt": "⁨خادم ذكاء اصطناعي محلي دائم التشغيل على جهاز Mac Mini M6⁩ أو ⁨M5 Pro⁩ الجديد. ⁨25⁩–⁨55⁩ واط (تقديريًا)، نحو ⁨26⁩–⁨39⁩ دولارًا سنويًا (تقديرات وليست قياسات). ⁨Ollama⁩ و⁨Whisper STT⁩ و⁨RAG⁩ ومساعد صوتي. مصمم للتشغيل المتواصل.",
+    "excerpt": "⁨خادم ذكاء اصطناعي محلي دائم التشغيل على جهاز Mac Mini M6⁩ أو ⁨M5 Pro⁩ الجديد. ⁨25⁩–⁨55⁩ واط (تقديريًا)، نحو ⁨26⁩–⁨39⁩ دولارًا سنويًا (بمتوسط 20–30 واط; تقديرات وليست قياسات). ⁨Ollama⁩ و⁨Whisper STT⁩ و⁨RAG⁩ ومساعد صوتي. مصمم للتشغيل المتواصل.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/ar/local-llms/mac-mini-m5-local-ai-server",
@@ -16193,7 +16193,7 @@
   {
     "lang": "ko",
     "title": "Mac Mini M6를 로컬 AI 서버로 활용하기: 상시 구동 LLM, Whisper, RAG, 음성 어시스턴트",
-    "excerpt": "새로운 Mac Mini M6 또는 M5 Pro에서 상시 구동 로컬 AI 서버를 실행하세요. 추정 소비 전력 25–55W, 연간 전기 요금 약 $26–39(추정치, 실측 아님). Ollama LLM, Whisper STT, RAG, 음성 어시스턴트. 상시 구동을 염두에 두고 설계되었습니다.",
+    "excerpt": "새로운 Mac Mini M6 또는 M5 Pro에서 상시 구동 로컬 AI 서버를 실행하세요. 추정 소비 전력 25–55W, 연간 전기 요금 약 $26–39(평균 20–30W 가정; 추정치, 실측 아님). Ollama LLM, Whisper STT, RAG, 음성 어시스턴트. 상시 구동을 염두에 두고 설계되었습니다.",
     "publishDate": "2026-05-15",
     "dateModified": "2026-11-28",
     "url": "/ko/local-llms/mac-mini-m5-local-ai-server",
@@ -22178,7 +22178,7 @@
   {
     "lang": "ar",
     "title": "الذكاء الاصطناعي المحلي للمستخدمين غير التقنيين: ⁨6⁩ تطبيقات تعمل ببساطة (بدون سطر أوامر)",
-    "excerpt": "10 دقائق كافية لتثبيت أي من هذه التطبيقات الستة بدون Python أو Docker. GPT4All وJan وAtomic Chat وMsty وAnythingLLM وLM Studio — مُختبَرة في 2026.",
+    "excerpt": "10 دقائق كافية لتثبيت أي من هذه التطبيقات الستة بدون Python أو Docker. Jan وGPT4All وAtomic Chat وMsty وAnythingLLM وLM Studio — مُختبَرة في 2026.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-16",
     "url": "/ar/power-local-llm/local-ai-app-non-technical-users",
@@ -23005,7 +23005,7 @@
   },
   {
     "lang": "en",
-    "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
+    "title": "Backyard AI Shut Down: What Happened + Alternatives",
     "excerpt": "Backyard AI has shut down: desktop apps deprecated in June 2025, data download window closed in November 2026. See alternatives for local roleplay.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23014,7 +23014,7 @@
   },
   {
     "lang": "de",
-    "title": "Backyard-AI-Rezension: Lokaler KI-Charakter-Chat und Rollenspiel",
+    "title": "Backyard AI eingestellt: Was geschah und Alternativen",
     "excerpt": "Backyard AI wurde eingestellt: Desktop-Apps seit Juni 2025 abgekündigt, Frist zum Datendownload im November 2026 abgelaufen. Alternativen für lokales Rollenspiel.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23023,7 +23023,7 @@
   },
   {
     "lang": "fr",
-    "title": "Avis sur Backyard AI: chat de personnages IA et roleplay local",
+    "title": "Backyard AI arrêté : ce qui s’est passé et alternatives",
     "excerpt": "Backyard AI a fermé : applications de bureau abandonnées en juin 2025, délai de téléchargement des données clos en novembre 2026. Les alternatives pour le roleplay local.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23032,7 +23032,7 @@
   },
   {
     "lang": "ja",
-    "title": "Backyard AIレビュー:ローカルAIキャラクターチャットとロールプレイ",
+    "title": "Backyard AIはサービス終了：経緯と代替ツール",
     "excerpt": "Backyard AIはサービス終了。デスクトップアプリは2025年6月に非推奨化され、データのダウンロード受付も2026年11月に終了しました。ローカルロールプレイの代替を紹介します。",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23041,7 +23041,7 @@
   },
   {
     "lang": "zh",
-    "title": "Backyard AI评测:本地AI角色聊天与角色扮演",
+    "title": "Backyard AI 已停运：经过与替代工具",
     "excerpt": "Backyard AI 已停止服务：桌面应用于 2025年6月弃用，数据下载期限已于 2026年11月结束。附本地角色扮演替代方案。",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23050,7 +23050,7 @@
   },
   {
     "lang": "es",
-    "title": "Análisis de Backyard AI: Chat de Personajes IA y Roleplay Local",
+    "title": "Backyard AI cerrado: qué pasó y alternativas",
     "excerpt": "Backyard AI ha cerrado: apps de escritorio sin soporte desde junio de 2025 y plazo de descarga de datos terminado en noviembre de 2026. Alternativas para roleplay local.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23059,7 +23059,7 @@
   },
   {
     "lang": "pt",
-    "title": "Análise do Backyard AI: Chat de Personagens IA e Roleplay Local",
+    "title": "Backyard AI encerrado: o que houve e alternativas",
     "excerpt": "O Backyard AI foi encerrado: apps de desktop descontinuados em junho de 2025 e prazo para baixar dados encerrado em novembro de 2026. Alternativas para roleplay local.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23068,7 +23068,7 @@
   },
   {
     "lang": "ar",
-    "title": "مراجعة Backyard AI: محادثة الشخصيات بالذكاء الاصطناعي ولعب الأدوار محلياً",
+    "title": "إغلاق Backyard AI: ما حدث والبدائل",
     "excerpt": "توقفت خدمة Backyard AI: أُوقف دعم تطبيقات سطح المكتب في يونيو 2025 وانتهت مهلة تنزيل البيانات في نوفمبر 2026. إليك بدائل لعب الأدوار محليًا.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23077,7 +23077,7 @@
   },
   {
     "lang": "ko",
-    "title": "Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이",
+    "title": "Backyard AI 서비스 종료: 경과와 대안",
     "excerpt": "Backyard AI 서비스 종료: 데스크톱 앱은 2025년 6월 지원이 중단되었고 데이터 다운로드 기간도 2026년 11월에 끝났습니다. 로컬 롤플레이 대안을 확인하세요.",
     "publishDate": "2026-09-02",
     "dateModified": "2026-12-11",
@@ -23410,7 +23410,7 @@
   },
   {
     "lang": "en",
-    "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+    "title": "Run a Local LLM on Your Tablet: iPad Pro M5, iPad Air, Android (2026)",
     "excerpt": "Ollama does not run on iPad, but a local LLM does: PocketPal AI or Locally AI on-device, Termux on Android, or Ollama on a Mac over Wi-Fi.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23419,7 +23419,7 @@
   },
   {
     "lang": "de",
-    "title": "KI lokal auf Ihrem Tablet ausführen: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+    "title": "KI lokal auf Ihrem Tablet ausführen: iPad Pro M5, iPad Air, Android (2026)",
     "excerpt": "Ollama läuft nicht auf dem iPad, ein lokales LLM schon: PocketPal AI oder Locally AI auf dem Gerät, Termux auf Android oder Ollama auf dem Mac per WLAN.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23428,7 +23428,7 @@
   },
   {
     "lang": "fr",
-    "title": "Exécuter l'IA localement sur votre tablette : iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+    "title": "Exécuter l'IA localement sur votre tablette : iPad Pro M5, iPad Air, Android (2026)",
     "excerpt": "Ollama ne tourne pas sur iPad, mais un LLM local oui : PocketPal AI ou Locally AI sur l'appareil, Termux sur Android, ou Ollama sur Mac en Wi-Fi.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23437,7 +23437,7 @@
   },
   {
     "lang": "ja",
-    "title": "タブレットでAIをローカル実行：iPad Pro M5・Galaxy Tab S10・OnePlus Pad 2（2026年版）",
+    "title": "タブレットでAIをローカル実行：iPad Pro M5・iPad Air・Android（2026年版）",
     "excerpt": "OllamaはiPadでは動作しませんが、ローカルLLMは使えます。PocketPal AI・Locally AIの端末内実行、AndroidのTermux、MacのOllamaへのWi-Fi接続を解説します。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23446,7 +23446,7 @@
   },
   {
     "lang": "zh",
-    "title": "在平板上本地运行AI：iPad Pro M5、Galaxy Tab S10、OnePlus Pad 2（2026）",
+    "title": "在平板上本地运行AI：iPad Pro M5、iPad Air、Android（2026）",
     "excerpt": "Ollama 无法在 iPad 上原生运行，但本地大模型可以：设备端用 PocketPal AI 或 Locally AI，安卓用 Termux，或通过 Wi-Fi 连接 Mac 上的 Ollama。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23455,7 +23455,7 @@
   },
   {
     "lang": "es",
-    "title": "Ejecuta IA local en tu tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+    "title": "Ejecuta IA local en tu tablet: iPad Pro M5, iPad Air, Android (2026)",
     "excerpt": "Ollama no se ejecuta en iPad, pero un LLM local sí: PocketPal AI o Locally AI en el dispositivo, Termux en Android u Ollama en un Mac por Wi-Fi.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23464,7 +23464,7 @@
   },
   {
     "lang": "pt",
-    "title": "Execute IA local no seu tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+    "title": "Execute IA local no seu tablet: iPad Pro M5, iPad Air, Android (2026)",
     "excerpt": "O Ollama não roda no iPad, mas um LLM local sim: PocketPal AI ou Locally AI no aparelho, Termux no Android ou Ollama em um Mac via Wi-Fi.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23473,7 +23473,7 @@
   },
   {
     "lang": "ar",
-    "title": "شغّل ذكاءً اصطناعيًا محليًا على لوحيك: ⁨iPad Pro M5⁩ و⁨Galaxy Tab S10⁩ و⁨OnePlus Pad 2⁩ (⁨2026⁩)",
+    "title": "شغّل ذكاءً اصطناعيًا محليًا على لوحيك: ⁨iPad Pro M5⁩ و⁨iPad Air⁩ و⁨Android⁩ (⁨2026⁩)",
     "excerpt": "لا يعمل Ollama على iPad مباشرةً، لكن النموذج المحلي ممكن: PocketPal AI أو Locally AI على الجهاز، أو Termux على Android، أو Ollama على Mac عبر Wi-Fi.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -23482,7 +23482,7 @@
   },
   {
     "lang": "ko",
-    "title": "태블릿에서 로컬 AI 실행하기: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+    "title": "태블릿에서 로컬 AI 실행하기: iPad Pro M5, iPad Air, Android (2026)",
     "excerpt": "Ollama는 iPad에서 직접 실행되지 않지만 로컬 LLM은 가능합니다. PocketPal AI·Locally AI 온디바이스, Android Termux, Mac의 Ollama 원격 연결을 안내합니다.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-11",
@@ -25112,7 +25112,7 @@
   {
     "lang": "en",
     "title": "DeepSeek vs Qwen: Local LLM Comparison 2026",
-    "excerpt": "DeepSeek-R1 distilled vs Qwen3 local LLMs: side-by-side VRAM, MMLU, MATH-500, HumanEval benchmarks. Which model to run at each hardware tier in 2026.",
+    "excerpt": "DeepSeek-R1 distilled vs Qwen3 local LLMs: VRAM, vendor-reported MMLU-Redux and MATH-500 scores, and a pick for each hardware tier.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25121,7 +25121,7 @@
   {
     "lang": "de",
     "title": "DeepSeek vs Qwen: Lokaler LLM-Vergleich 2026",
-    "excerpt": "DeepSeek-R1 destilliert vs Qwen3 lokal: direkter VRAM-, MMLU-, MATH-500- und HumanEval-Vergleich. Welches Modell bei welcher Hardware-Stufe in 2026.",
+    "excerpt": "DeepSeek-R1-Destillate vs. Qwen3 lokal: VRAM, von den Herstellern gemeldete MMLU-Redux- und MATH-500-Werte und eine Wahl je Hardwareklasse.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25130,7 +25130,7 @@
   {
     "lang": "fr",
     "title": "DeepSeek vs Qwen : Comparaison LLM local 2026",
-    "excerpt": "DeepSeek-R1 distillé vs Qwen3 local : tableau comparatif VRAM, MMLU, MATH-500, HumanEval. Quel modèle faire tourner à chaque niveau matériel en 2026.",
+    "excerpt": "DeepSeek-R1 distillé ou Qwen3 en local : VRAM, scores MMLU-Redux et MATH-500 publiés par les éditeurs et un choix par niveau de matériel.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25139,7 +25139,7 @@
   {
     "lang": "ja",
     "title": "DeepSeek vs Qwen：ローカルLLM比較 2026",
-    "excerpt": "DeepSeek-R1蒸留 vs Qwen3ローカル：VRAM・MMLU・MATH-500・HumanEvalの直接比較。2026年における各ハードウェア層での最適モデル選択ガイド。",
+    "excerpt": "DeepSeek-R1蒸留版とQwen3のローカル比較：VRAM、開発元公表のMMLU-ReduxとMATH-500、ハードウェア別の選び方。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25148,7 +25148,7 @@
   {
     "lang": "zh",
     "title": "DeepSeek vs Qwen：本地LLM对比 2026",
-    "excerpt": "通义千问与幻方深度求索本地大模型对比：二者在相同显存占用下性能各异——深度求索蒸馏版在数学推理上领先，通义千问在代码生成和中文任务上领先。含完整基准测试表格与硬件选型建议，2026年更新。",
+    "excerpt": "DeepSeek-R1蒸馏版与Qwen3本地对比：显存、厂商公布的MMLU-Redux和MATH-500成绩，以及按硬件档位的选择。",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25157,7 +25157,7 @@
   {
     "lang": "es",
     "title": "DeepSeek vs Qwen: Comparativa de LLM local 2026",
-    "excerpt": "DeepSeek-R1 destilado vs Qwen3 LLM local: comparativa directa de VRAM, MMLU, MATH-500 y HumanEval. Qué modelo ejecutar en cada nivel de hardware en 2026.",
+    "excerpt": "DeepSeek-R1 destilado frente a Qwen3 en local: VRAM, puntuaciones MMLU-Redux y MATH-500 declaradas por los fabricantes y una elección por nivel de hardware.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25166,7 +25166,7 @@
   {
     "lang": "pt",
     "title": "DeepSeek vs Qwen: Comparativo de LLM local 2026",
-    "excerpt": "DeepSeek-R1 destilado vs Qwen3 LLM local: comparativo direto de VRAM, MMLU, MATH-500 e HumanEval. Qual modelo rodar em cada nível de hardware em 2026.",
+    "excerpt": "DeepSeek-R1 destilado vs Qwen3 local: VRAM, notas MMLU-Redux e MATH-500 divulgadas pelos fabricantes e uma escolha por nível de hardware.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25175,7 +25175,7 @@
   {
     "lang": "ar",
     "title": "⁨DeepSeek⁩ مقابل ⁨Qwen⁩: مقارنة النماذج اللغوية المحلية ⁨2026⁩",
-    "excerpt": "DeepSeek-R1 المقطّر يحقق 94% في MATH-500؛ Qwen3 يحقق 91.5% في HumanEval. جدول مقارنة VRAM وMMlu واختيار النموذج لكل مستوى أجهزة في 2026.",
+    "excerpt": "DeepSeek-R1 المقطّر مقابل Qwen3 محلياً: VRAM ونتائج MMLU-Redux وMATH-500 المعلنة من المطورين مع خيار لكل فئة عتاد.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -25184,7 +25184,7 @@
   {
     "lang": "ko",
     "title": "DeepSeek vs Qwen: 로컬 LLM 비교 2026",
-    "excerpt": "DeepSeek-R1 증류 vs Qwen3 로컬 LLM: VRAM, MMLU, MATH-500, HumanEval 직접 비교. 2026년 각 하드웨어 등급에서 실행할 모델 추천.",
+    "excerpt": "DeepSeek-R1 증류 모델과 Qwen3 로컬 비교: VRAM, 개발사 공개 MMLU-Redux·MATH-500 점수, 하드웨어별 선택.",
     "publishDate": "2026-05-26",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/deepseek-vs-qwen-local-comparison-2026",
@@ -131060,7 +131060,7 @@
   {
     "lang": "en",
     "title": "Best MoE Models for Local Coding?",
-    "excerpt": "gpt-oss-20b runs in 16 GB, Qwen3-Coder-30B-A3B in 24 GB, Qwen3.6-35B-A3B in 32 GB. Compare active parameters, Ollama sizes and SWE-bench scores.",
+    "excerpt": "gpt-oss-20b runs in 16 GB, Qwen3-Coder-30B-A3B in 24 GB, Qwen3.6-35B-A3B in 32 GB. Compare total and active parameters, memory tiers and Ollama sizes.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/prompt-bites/best-moe-models-local-coding",
@@ -131069,7 +131069,7 @@
   {
     "lang": "de",
     "title": "Beste MoE-Modelle für lokales Coding?",
-    "excerpt": "MoE-Modelle (Mixture of Experts) fürs Coding: gpt-oss-20b mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Ollama-Größen, SWE-bench.",
+    "excerpt": "MoE-Modelle (Mixture of Experts) fürs Coding: gpt-oss-20b mit 16 GB, Qwen3-Coder-30B-A3B mit 24 GB, Qwen3.6-35B-A3B mit 32 GB. Aktive Parameter und Ollama-Größen.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/de/prompt-bites/best-moe-models-local-coding",
@@ -131078,7 +131078,7 @@
   {
     "lang": "fr",
     "title": "Meilleurs modèles MoE pour le codage local ?",
-    "excerpt": "gpt-oss-20b tient dans 16 Go, Qwen3-Coder-30B-A3B dans 24 Go, Qwen3.6-35B-A3B dans 32 Go. Paramètres actifs, tailles Ollama et scores SWE-bench comparés.",
+    "excerpt": "gpt-oss-20b tient dans 16 Go, Qwen3-Coder-30B-A3B dans 24 Go, Qwen3.6-35B-A3B dans 32 Go. Paramètres actifs, paliers de mémoire et tailles Ollama comparés.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/fr/prompt-bites/best-moe-models-local-coding",
@@ -131087,7 +131087,7 @@
   {
     "lang": "ja",
     "title": "ローカルコーディングに最適な MoE モデルは？",
-    "excerpt": "gpt-oss-20bは16GB、Qwen3-Coder-30B-A3Bは24GB、Qwen3.6-35B-A3Bは32GBで動作。アクティブパラメータ、Ollamaのサイズ、SWE-benchを比較。",
+    "excerpt": "gpt-oss-20bは16GB、Qwen3-Coder-30B-A3Bは24GB、Qwen3.6-35B-A3Bは32GBで動作。総パラメータ、アクティブパラメータ、Ollamaのサイズを比較。",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/ja/prompt-bites/best-moe-models-local-coding",
@@ -131096,7 +131096,7 @@
   {
     "lang": "zh",
     "title": "本地编程最佳 MoE 模型是什么？",
-    "excerpt": "gpt-oss-20b 可在 16GB 运行，Qwen3-Coder-30B-A3B 需 24GB，Qwen3.6-35B-A3B 需 32GB。对比激活参数、Ollama 体积与 SWE-bench 成绩。",
+    "excerpt": "gpt-oss-20b 可在 16GB 运行，Qwen3-Coder-30B-A3B 需 24GB，Qwen3.6-35B-A3B 需 32GB。对比总参数、激活参数与 Ollama 体积。",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/zh/prompt-bites/best-moe-models-local-coding",
@@ -131105,7 +131105,7 @@
   {
     "lang": "es",
     "title": "¿Los mejores modelos MoE para coding local?",
-    "excerpt": "Modelos MoE (Mixture of Experts): gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Tamaños en Ollama y SWE-bench.",
+    "excerpt": "Modelos MoE (Mixture of Experts): gpt-oss-20b cabe en 16 GB, Qwen3-Coder-30B-A3B en 24 GB y Qwen3.6-35B-A3B en 32 GB. Parámetros activos y tamaños en Ollama.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/es/prompt-bites/best-moe-models-local-coding",
@@ -131114,7 +131114,7 @@
   {
     "lang": "pt",
     "title": "Melhores modelos MoE para programação local?",
-    "excerpt": "Modelos MoE (Mixture of Experts): gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Tamanhos no Ollama e SWE-bench.",
+    "excerpt": "Modelos MoE (Mixture of Experts): gpt-oss-20b roda em 16 GB, Qwen3-Coder-30B-A3B em 24 GB e Qwen3.6-35B-A3B em 32 GB. Parâmetros ativos e tamanhos no Ollama.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/pt/prompt-bites/best-moe-models-local-coding",
@@ -131123,7 +131123,7 @@
   {
     "lang": "ar",
     "title": "أفضل نماذج ⁨MoE⁩ للبرمجة المحلية؟",
-    "excerpt": "يعمل ⁨gpt-oss-20b⁩ بذاكرة ⁨16 GB⁩ و⁨Qwen3-Coder-30B-A3B⁩ بذاكرة ⁨24 GB⁩ و⁨Qwen3.6-35B-A3B⁩ بذاكرة ⁨32 GB.⁩ مقارنة المعاملات النشطة وأحجام ⁨Ollama⁩ ونتائج ⁨SWE-bench.⁩",
+    "excerpt": "يعمل ⁨gpt-oss-20b⁩ بذاكرة ⁨16 GB⁩ و⁨Qwen3-Coder-30B-A3B⁩ بذاكرة ⁨24 GB⁩ و⁨Qwen3.6-35B-A3B⁩ بذاكرة ⁨32 GB.⁩ مقارنة المعاملات الكلية والنشطة وأحجام ⁨Ollama⁩.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/ar/prompt-bites/best-moe-models-local-coding",
@@ -131132,7 +131132,7 @@
   {
     "lang": "ko",
     "title": "로컬 코딩을 위한 최적 MoE 모델은?",
-    "excerpt": "gpt-oss-20b는 16GB, Qwen3-Coder-30B-A3B는 24GB, Qwen3.6-35B-A3B는 32GB에서 실행됩니다. 활성 파라미터, Ollama 크기, SWE-bench를 비교합니다.",
+    "excerpt": "gpt-oss-20b는 16GB, Qwen3-Coder-30B-A3B는 24GB, Qwen3.6-35B-A3B는 32GB에서 실행됩니다. 전체·활성 파라미터와 Ollama 크기를 비교합니다.",
     "publishDate": "2026-05-18",
     "dateModified": "2026-12-12",
     "url": "/ko/prompt-bites/best-moe-models-local-coding",
@@ -132598,7 +132598,7 @@
   },
   {
     "lang": "en",
-    "title": "Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)?",
+    "title": "Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)",
     "excerpt": "Best budget AI laptops under $1,000 for local LLMs in 2026: RTX 5050 or 4060 (8 GB VRAM) vs RTX 4050 (6 GB), CPU-only, Copilot+ and MacBook options.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -132607,7 +132607,7 @@
   },
   {
     "lang": "de",
-    "title": "Bestes Budget-KI-Notebook unter 1.000 € 2026 (Lokales LLM & ML)?",
+    "title": "Bestes Budget-KI-Notebook unter 1.000 € 2026 (Lokales LLM & ML)",
     "excerpt": "Beste günstige KI-Laptops unter 1.000 € für lokale LLMs 2026: RTX 5050 oder 4060 (8 GB VRAM), RTX 4050 (6 GB), Nur-CPU, Copilot+ und MacBook.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -132616,7 +132616,7 @@
   },
   {
     "lang": "fr",
-    "title": "Meilleur PC portable IA à moins de 1 000 $ en 2026 (LLM local et ML) ?",
+    "title": "Meilleur PC portable IA à moins de 1 000 $ en 2026 (LLM local et ML)",
     "excerpt": "Les meilleurs PC portables IA à moins de 1 000 $ pour les LLM locaux en 2026 : RTX 5050 ou 4060 (8 Go), RTX 4050 (6 Go), CPU seul, Copilot+ et MacBook.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -132634,7 +132634,7 @@
   },
   {
     "lang": "zh",
-    "title": "2026年1,000美元以下最佳AI笔记本电脑（本地LLM与ML）？",
+    "title": "2026年1,000美元以下最佳AI笔记本电脑（本地LLM与ML）",
     "excerpt": "2026年1,000美元以下本地LLM笔记本对比：RTX 5050/4060（8GB显存）、RTX 4050（6GB）、纯CPU机型、Copilot+ PC与MacBook怎么选。",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -132643,7 +132643,7 @@
   },
   {
     "lang": "es",
-    "title": "Mejor Laptop de IA Económica por Menos de $1,000 en 2026 (LLM Local y ML)?",
+    "title": "Mejor Laptop de IA Económica por Menos de $1,000 en 2026 (LLM Local y ML)",
     "excerpt": "Las mejores laptops de IA bajo $1,000 en 2026: RTX 5050 o 4060 (8 GB de VRAM), RTX 4050 (6 GB), solo CPU, Copilot+ y MacBook comparados.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -132652,7 +132652,7 @@
   },
   {
     "lang": "pt",
-    "title": "Melhor Notebook IA Econômico por Menos de $1.000 em 2026 (LLM Local e ML)?",
+    "title": "Melhor Notebook IA Econômico por Menos de $1.000 em 2026 (LLM Local e ML)",
     "excerpt": "Os melhores notebooks de IA até $1.000 em 2026: RTX 5050 ou 4060 (8 GB de VRAM), RTX 4050 (6 GB), só CPU, Copilot+ e MacBook comparados.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -132661,7 +132661,7 @@
   },
   {
     "lang": "ar",
-    "title": "أفضل حاسب محمول للذكاء الاصطناعي بأقل من 1,000 دولار في 2026 (LLM محلي و ML)؟",
+    "title": "أفضل حاسب محمول للذكاء الاصطناعي بأقل من 1,000 دولار في 2026 (LLM محلي و ML)",
     "excerpt": "أفضل الحواسب المحمولة للذكاء الاصطناعي المحلي بأقل من 1,000 دولار في 2026: مقارنة RTX 5050 و4060 (8 GB) وRTX 4050 (6 GB) وCPU فقط وMacBook.",
     "publishDate": "2026-05-22",
     "dateModified": "2026-12-11",
@@ -134219,7 +134219,7 @@
   {
     "lang": "en",
     "title": "Which Local LLM Models Support Japanese Best?",
-    "excerpt": "Rinna 3.6B, ELYZA-7B, Qwen3 8B (best for JA/EN/ZH translation) and Phi-4: 4 local LLMs for Japanese chat, writing and translation.",
+    "excerpt": "Rinna 3.6B, ELYZA-7B, CALM3, Qwen3 8B and Phi-4: 5 local LLMs for Japanese chat, writing and translation, with RAM needs.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/prompt-bites/best-japanese-language-models-local",
@@ -134228,7 +134228,7 @@
   {
     "lang": "de",
     "title": "Welche lokalen LLM-Modelle unterstützen Japanisch am besten?",
-    "excerpt": "Rinna 3.6B (4 GB), ELYZA-7B (6 GB), Qwen3 8B (JA/ZH/EN), Phi-4 (10–12 GB): vier lokale LLMs für japanische Texte im Vergleich.",
+    "excerpt": "Rinna 3.6B, ELYZA-7B, CALM3, Qwen3 8B und Phi-4: fünf lokale LLMs für japanische Texte im Vergleich, mit RAM-Bedarf.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/de/prompt-bites/best-japanese-language-models-local",
@@ -134237,7 +134237,7 @@
   {
     "lang": "fr",
     "title": "Quels modèles LLM locaux prennent le mieux en charge le japonais ?",
-    "excerpt": "Rinna 3.6B (4 Go), ELYZA-7B (6 Go), Qwen3 8B (JA/ZH/EN), Phi-4 (10–12 Go) : quatre LLM locaux pour le japonais comparés.",
+    "excerpt": "Rinna 3.6B, ELYZA-7B, CALM3, Qwen3 8B et Phi-4 : cinq LLM locaux pour le japonais comparés, avec la RAM nécessaire.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/fr/prompt-bites/best-japanese-language-models-local",
@@ -134246,7 +134246,7 @@
   {
     "lang": "ja",
     "title": "日本語対応のローカルLLMモデルはどれがベスト？",
-    "excerpt": "Rinna 3.6Bは4 GB RAMで動作する最軽量の日本語ネイティブモデル。ELYZA-7Bは指示追従に最適。Qwen3 8BはJA/ZH/ENの多言語とコーディングをカバー。",
+    "excerpt": "Rinna 3.6Bは4 GB RAMで動作する最軽量の日本語ネイティブモデル。ELYZA-7Bは指示追従向けに調整。Qwen3 8BはJA/ZH/ENの多言語とコーディングをカバー。",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/ja/prompt-bites/best-japanese-language-models-local",
@@ -134255,7 +134255,7 @@
   {
     "lang": "zh",
     "title": "哪些本地LLM模型对日语支持最好？",
-    "excerpt": "Rinna 3.6B最低4 GB内存即可运行，是最轻量的日语原生本地LLM。ELYZA-7B在指令跟随方面领先。Qwen3 8B覆盖JA/ZH/EN多语言和编码。",
+    "excerpt": "Rinna 3.6B最低4 GB内存即可运行，是最轻量的日语原生本地LLM。ELYZA-7B针对日语指令跟随做了适配。Qwen3 8B覆盖JA/ZH/EN多语言和编码。",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/zh/prompt-bites/best-japanese-language-models-local",
@@ -134264,7 +134264,7 @@
   {
     "lang": "es",
     "title": "¿Qué modelos LLM locales admiten mejor el japonés?",
-    "excerpt": "Rinna 3.6B (4 GB), ELYZA-7B (6 GB), Qwen3 8B (multilingüe JA/ZH/EN), Phi-4 (10–12 GB): cuatro LLMs locales para tareas en japonés.",
+    "excerpt": "Rinna 3.6B, ELYZA-7B, CALM3, Qwen3 8B y Phi-4: cinco LLMs locales para tareas en japonés, con la RAM que necesitan.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/es/prompt-bites/best-japanese-language-models-local",
@@ -134273,7 +134273,7 @@
   {
     "lang": "pt",
     "title": "Quais modelos LLM locais têm melhor suporte ao japonês?",
-    "excerpt": "Rinna 3.6B (4 GB), ELYZA-7B (6 GB), Qwen3 8B (multilíngue JA/ZH/EN), Phi-4 (10–12 GB): quatro LLMs locais para tarefas em japonês.",
+    "excerpt": "Rinna 3.6B, ELYZA-7B, CALM3, Qwen3 8B e Phi-4: cinco LLMs locais para tarefas em japonês, com a RAM necessária.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/pt/prompt-bites/best-japanese-language-models-local",
@@ -134282,7 +134282,7 @@
   {
     "lang": "ar",
     "title": "ما أفضل النماذج اللغوية الكبيرة المحلية لدعم اللغة اليابانية؟",
-    "excerpt": "⁨Rinna 3.6B⁩ يعمل بـ⁨4 GB RAM⁩، و⁨ELYZA-7B⁩ بـ⁨6 GB⁩ للتعليمات، و⁨Qwen3 8B⁩ يغطي ⁨JA/ZH/EN⁩: مقارنة نماذج محلية لليابانية.",
+    "excerpt": "⁨Rinna 3.6B⁩ و⁨ELYZA-7B⁩ و⁨CALM3⁩ و⁨Qwen3 8B⁩ و⁨Phi-4⁩: خمسة نماذج محلية لليابانية مع متطلبات ⁨RAM⁩.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/ar/prompt-bites/best-japanese-language-models-local",
@@ -134291,7 +134291,7 @@
   {
     "lang": "ko",
     "title": "일본어를 가장 잘 지원하는 로컬 LLM 모델은 무엇입니까?",
-    "excerpt": "Rinna 3.6B (4 GB), ELYZA-7B (6 GB), Qwen3 8B (다국어 JA/ZH/EN), Phi-4 (10–12 GB): 일본어 작업용 로컬 LLM 4종 비교.",
+    "excerpt": "Rinna 3.6B, ELYZA-7B, CALM3, Qwen3 8B, Phi-4: 일본어 작업용 로컬 LLM 5종의 RAM 요구량 비교.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-12-13",
     "url": "/ko/prompt-bites/best-japanese-language-models-local",
@@ -134462,7 +134462,7 @@
   {
     "lang": "en",
     "title": "What Is the Best Value GPU for Local LLMs in Japan?",
-    "excerpt": "RTX 3060 12 GB is the best-value GPU for local LLMs in Japan (~¥45,000). Used RTX 3090 ~¥130,000–180,000 may have a mining history; a new RTX 5060 Ti 16 GB carries less risk.",
+    "excerpt": "RTX 3060 12GB is the best-value GPU for local LLMs in Japan: ~¥54,000 used, ¥69,800 new (26 December 2026). For 16 GB, see the RX 7800 XT and RTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134471,7 +134471,7 @@
   {
     "lang": "de",
     "title": "Welche GPU bietet in Japan das beste Preis-Leistungs-Verhältnis für lokale LLMs?",
-    "excerpt": "RTX 3060 12 GB ist die Preis-Leistungs-Königin für lokale LLMs in Japan (~245 €). Gebrauchte RTX 3090 ~700–970 €, eventuell mit Mining-Vorgeschichte; eine neue RTX 5060 Ti 16 GB ist risikoärmer.",
+    "excerpt": "RTX 3060 12 GB: bestes Preis-Leistungs-Verhältnis für lokale LLMs in Japan, gebraucht ~310 €, neu ~405 € (26.12.2026). 16 GB: RX 7800 XT und RTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/de/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134480,7 +134480,7 @@
   {
     "lang": "fr",
     "title": "Quel est le GPU au meilleur rapport qualité-prix pour LLM locaux au Japon ?",
-    "excerpt": "RTX 3060 12 Go, le meilleur rapport qualité-prix pour LLM local au Japon (~245 €). RTX 3090 d'occasion ~700–970 €, au passé de minage possible ; la RTX 5060 Ti 16 Go neuve est moins risquée.",
+    "excerpt": "RTX 3060 12 Go : meilleur rapport qualité-prix pour les LLM locaux au Japon, ~310 € d'occasion, ~405 € neuve (26/12/2026). 16 Go : RX 7800 XT, RTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/fr/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134489,7 +134489,7 @@
   {
     "lang": "ja",
     "title": "日本でコスパ最強のローカルLLM用GPUは？",
-    "excerpt": "RTX 3060 12GBが日本のローカルLLMでコスパ最強（新品~¥45,000）。中古RTX 3090は~¥130,000–180,000だがマイニング使用歴の可能性があり、新品RTX 5060 Ti 16GBのほうが低リスク。",
+    "excerpt": "日本でローカルLLM用にコスパ最強のGPUはRTX 3060 12GB。中古約¥54,000、新品¥69,800（2026年12月26日時点）。16GBならRX 7800 XTとRTX 5060 Ti。",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/ja/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134498,7 +134498,7 @@
   {
     "lang": "zh",
     "title": "在日本性价比最高的本地LLM显卡是什么？",
-    "excerpt": "RTX 3060 12 GB是日本本地LLM性价比最高的显卡（新品约$285）。二手RTX 3090约$820–1,130，但可能有挖矿使用史，新品RTX 5060 Ti 16 GB风险更低。",
+    "excerpt": "在日本运行本地LLM，性价比最高的显卡是RTX 3060 12GB：二手约$335，新品约$430（2026年12月26日）。需要16GB可看RX 7800 XT和RTX 5060 Ti。",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/zh/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134507,7 +134507,7 @@
   {
     "lang": "es",
     "title": "¿Cuál es la mejor GPU por precio para LLMs locales en Japón?",
-    "excerpt": "RTX 3060 12 GB es la mejor GPU por precio para LLM local en Japón (~245 €). La RTX 3090 usada (~700–970 €) puede haberse usado para minería; la RTX 5060 Ti 16 GB nueva tiene menos riesgo.",
+    "excerpt": "RTX 3060 12 GB: la mejor GPU por precio para LLMs locales en Japón, ~310 € usada, ~405 € nueva (26/12/2026). Para 16 GB: RX 7800 XT y RTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/es/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134516,7 +134516,7 @@
   {
     "lang": "pt",
     "title": "Qual é a melhor GPU por custo-benefício para LLMs locais no Japão?",
-    "excerpt": "RTX 3060 12 GB é a melhor GPU por custo-benefício no Japão (~R$1.450). A RTX 3090 usada (~R$4.180–5.790) pode ter sido usada em mineração; a RTX 5060 Ti 16 GB nova tem menos risco.",
+    "excerpt": "RTX 3060 12 GB: melhor custo-benefício para LLMs locais no Japão, ~R$1.880 usada, ~R$2.440 nova (26/12/2026). Para 16 GB: RX 7800 XT e RTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/pt/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134525,7 +134525,7 @@
   {
     "lang": "ar",
     "title": "ما أفضل معالج رسومات من حيث السعر لتشغيل النماذج اللغوية الكبيرة محلياً في اليابان؟",
-    "excerpt": "RTX 3060 12 GB (~$285) أفضل GPU قيمةً في اليابان لـ LLMs. RTX 3090 مستعمل ~$820–1,130 قد يكون استُخدم في التعدين؛ RTX 5060 Ti 16 GB الجديد أقل مخاطرة.",
+    "excerpt": "RTX 3060 12GB أفضل قيمة للنماذج المحلية في اليابان: نحو $335 مستعملة و$430 جديدة (26 ديسمبر 2026). ولسعة 16GB: ‏RX 7800 XT وRTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/ar/prompt-bites/best-gpu-local-llm-japan-price",
@@ -134534,7 +134534,7 @@
   {
     "lang": "ko",
     "title": "일본에서 로컬 LLM용 최고의 가성비 GPU는 무엇입니까?",
-    "excerpt": "RTX 3060 12 GB는 일본 로컬 LLM 가성비 최고 GPU(~$285)입니다. 중고 RTX 3090은 ~$820–1,130이지만 채굴 이력이 있을 수 있으며, 신품 RTX 5060 Ti 16 GB가 위험이 더 낮습니다.",
+    "excerpt": "일본에서 로컬 LLM용 가성비 최고 GPU는 RTX 3060 12GB: 중고 약 $335, 신품 약 $430(2026년 12월 26일). 16GB는 RX 7800 XT와 RTX 5060 Ti.",
     "publishDate": "2026-05-27",
     "dateModified": "2026-11-30",
     "url": "/ko/prompt-bites/best-gpu-local-llm-japan-price",
@@ -145640,7 +145640,7 @@
   {
     "lang": "en",
     "title": "Local AI Security Cameras with Frigate (2026)",
-    "excerpt": "Frigate runs private AI camera detection locally with no cloud or subscription. Detector choices, Frigate+ cost ($50/yr), best cameras and Home Assistant setup.",
+    "excerpt": "Frigate runs private AI camera detection locally with no cloud or subscription. Detector choices, Frigate+ cost ($50/yr), camera criteria and Home Assistant setup.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/smart-home/local-ai-security-camera",
@@ -145649,7 +145649,7 @@
   {
     "lang": "de",
     "title": "Lokale KI-Sicherheitskameras mit Frigate (2026)",
-    "excerpt": "Frigate erkennt Personen und Objekte lokal per KI – ohne Cloud und Abo. Detektor-Wahl, Frigate+-Kosten (50 $/Jahr), beste Kameras und Home-Assistant-Setup.",
+    "excerpt": "Frigate erkennt Personen und Objekte lokal per KI – ohne Cloud und Abo. Detektor-Wahl, Frigate+-Kosten (50 $/Jahr), Kamerawahl und Home-Assistant-Setup.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/de/smart-home/local-ai-security-camera",
@@ -145658,7 +145658,7 @@
   {
     "lang": "fr",
     "title": "Caméras de Sécurité à IA Locale avec Frigate (2026)",
-    "excerpt": "Frigate détecte personnes et objets par IA en local, sans cloud ni abonnement. Choix du détecteur, coût de Frigate+ (50 $/an), meilleures caméras, Home Assistant.",
+    "excerpt": "Frigate détecte personnes et objets par IA en local, sans cloud ni abonnement. Choix du détecteur, coût de Frigate+ (50 $/an), critères de caméra, Home Assistant.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/fr/smart-home/local-ai-security-camera",
@@ -145667,7 +145667,7 @@
   {
     "lang": "ja",
     "title": "Frigate によるローカルAIセキュリティカメラ（2026）",
-    "excerpt": "Frigate はクラウドもサブスクも不要で、人物・物体をローカルAIで検出。検出器の選び方、Frigate+ の費用（年額$50）、おすすめカメラ、Home Assistant 連携。",
+    "excerpt": "Frigate はクラウドもサブスクも不要で、人物・物体をローカルAIで検出。検出器の選び方、Frigate+ の費用（年額$50）、カメラ選び、Home Assistant 連携。",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/ja/smart-home/local-ai-security-camera",
@@ -145676,7 +145676,7 @@
   {
     "lang": "zh",
     "title": "用 Frigate 的本地 AI 安防摄像头（2026）",
-    "excerpt": "Frigate 在本地用 AI 检测人物与物体，无需云端和订阅。检测器选择、Frigate+ 费用（每年 $50）、推荐摄像头与 Home Assistant 设置。",
+    "excerpt": "Frigate 在本地用 AI 检测人物与物体，无需云端和订阅。检测器选择、Frigate+ 费用（每年 $50）、摄像头选购与 Home Assistant 设置。",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/zh/smart-home/local-ai-security-camera",
@@ -145685,7 +145685,7 @@
   {
     "lang": "es",
     "title": "Cámaras de Seguridad con IA Local con Frigate (2026)",
-    "excerpt": "Frigate detecta personas y objetos con IA en local, sin nube ni suscripción. Elección de detector, coste de Frigate+ (50 $/año), mejores cámaras y Home Assistant.",
+    "excerpt": "Frigate detecta personas y objetos con IA en local, sin nube ni suscripción. Elección de detector, coste de Frigate+ (50 $/año), criterios de cámara y Home Assistant.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/es/smart-home/local-ai-security-camera",
@@ -145694,7 +145694,7 @@
   {
     "lang": "pt",
     "title": "Câmeras de Segurança com IA Local com Frigate (2026)",
-    "excerpt": "O Frigate detecta pessoas e objetos com IA localmente, sem nuvem nem assinatura. Escolha do detector, custo do Frigate+ (US$ 50/ano), melhores câmeras e Home Assistant.",
+    "excerpt": "O Frigate detecta pessoas e objetos com IA localmente, sem nuvem nem assinatura. Escolha do detector, custo do Frigate+ (US$ 50/ano), escolha da câmera e Home Assistant.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/pt/smart-home/local-ai-security-camera",
@@ -145703,7 +145703,7 @@
   {
     "lang": "ar",
     "title": "كاميرات الأمان بالذكاء الاصطناعي المحلي مع ⁨Frigate⁩ (⁨2026⁩)",
-    "excerpt": "يكشف Frigate الأشخاص والأشياء محليًا بالذكاء الاصطناعي دون سحابة أو اشتراك. اختيار الكاشف، تكلفة Frigate+ (50 دولارًا سنويًا)، أفضل الكاميرات، وإعداد Home Assistant.",
+    "excerpt": "يكشف Frigate الأشخاص والأشياء محليًا بالذكاء الاصطناعي دون سحابة أو اشتراك. اختيار الكاشف، تكلفة Frigate+ (50 دولارًا سنويًا)، اختيار الكاميرا، وإعداد Home Assistant.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/ar/smart-home/local-ai-security-camera",
@@ -145712,7 +145712,7 @@
   {
     "lang": "ko",
     "title": "Frigate로 로컬 AI 보안 카메라 구축 (2026)",
-    "excerpt": "Frigate는 클라우드와 구독 없이 로컬 AI로 사람·객체를 감지합니다. 감지기 선택, Frigate+ 비용(연 $50), 추천 카메라, Home Assistant 설정.",
+    "excerpt": "Frigate는 클라우드와 구독 없이 로컬 AI로 사람·객체를 감지합니다. 감지기 선택, Frigate+ 비용(연 $50), 카메라 선택, Home Assistant 설정.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/ko/smart-home/local-ai-security-camera",
@@ -145964,7 +145964,7 @@
   {
     "lang": "en",
     "title": "Best Mini PCs for Home Assistant + Local AI (2026)",
-    "excerpt": "Best mini PC for Home Assistant 2026: Beelink SER8 (from ~$799) for Frigate + a 7B model, N150 boxes (~$330–390) for budget, GEEKOM A9 Max for AI.",
+    "excerpt": "Best mini PC for Home Assistant 2026: Beelink SER8 for Frigate + a 7B model, N150 boxes (~$330–360) for budget, GEEKOM A9 Max for AI.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -145973,7 +145973,7 @@
   {
     "lang": "de",
     "title": "Beste Mini-PCs für Home Assistant + lokale KI (2026)",
-    "excerpt": "Welcher Mini-PC für Home Assistant? Beelink SER8 ab ~799 $ für Frigate + 7B-Modell, N150-Geräte ab ~330 $ fürs Budget, GEEKOM A9 Max für KI. Vergleich.",
+    "excerpt": "Welcher Mini-PC für Home Assistant? Beelink SER8 für Frigate + 7B-Modell, N150-Geräte ab ~330 $ fürs Budget, GEEKOM A9 Max für KI. Vergleich.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/de/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -145982,7 +145982,7 @@
   {
     "lang": "fr",
     "title": "Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)",
-    "excerpt": "Meilleur mini-PC pour Home Assistant 2026 : Beelink SER8 (dès ~799 $), machines N150 (~330–390 $) petit budget, GEEKOM A9 Max pour l'IA. Comparatif.",
+    "excerpt": "Meilleur mini-PC pour Home Assistant 2026 : Beelink SER8, machines N150 (~330–360 $) petit budget, GEEKOM A9 Max pour l'IA. Comparatif.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/fr/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -145991,7 +145991,7 @@
   {
     "lang": "ja",
     "title": "Home Assistant + ローカルAIにおすすめのミニPC（2026）",
-    "excerpt": "Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8（米国価格 約$799〜）でFrigate＋7B、予算重視はIntel N150機、AI重視はGEEKOM A9 Max。",
+    "excerpt": "Home Assistant 向けおすすめミニPC（2026年）：Beelink SER8でFrigate＋7B、予算重視はIntel N150機、AI重視はGEEKOM A9 Max。",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/ja/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -146000,7 +146000,7 @@
   {
     "lang": "zh",
     "title": "Home Assistant + 本地 AI 的最佳迷你 PC（2026）",
-    "excerpt": "2026年 Home Assistant 最佳迷你 PC：Beelink SER8（约 $799 起）、预算款 Intel N150（约 $330–390）、AI 用 GEEKOM A9 Max。",
+    "excerpt": "2026年 Home Assistant 最佳迷你 PC：Beelink SER8、预算款 Intel N150（约 $330–360）、AI 用 GEEKOM A9 Max。",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/zh/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -146009,7 +146009,7 @@
   {
     "lang": "es",
     "title": "Mejores Mini PC para Home Assistant + IA Local (2026)",
-    "excerpt": "Mejor mini PC para Home Assistant 2026: Beelink SER8 (desde ~US$799) con Frigate + modelo 7B, equipos N150 (~US$330–390) económicos, GEEKOM A9 Max para IA.",
+    "excerpt": "Mejor mini PC para Home Assistant 2026: Beelink SER8 con Frigate + modelo 7B, equipos N150 (~US$330–360) económicos, GEEKOM A9 Max para IA.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/es/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -146018,7 +146018,7 @@
   {
     "lang": "pt",
     "title": "Melhores Mini PCs para Home Assistant + IA Local (2026)",
-    "excerpt": "Melhor mini PC para Home Assistant 2026: Beelink SER8 (a partir de ~US$799), máquinas N150 (~US$330–390) econômicas e GEEKOM A9 Max para IA.",
+    "excerpt": "Melhor mini PC para Home Assistant 2026: Beelink SER8, máquinas N150 (~US$330–360) econômicas e GEEKOM A9 Max para IA.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/pt/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -146027,7 +146027,7 @@
   {
     "lang": "ar",
     "title": "أفضل ⁨Mini PCs⁩ لـ ⁨Home Assistant⁩ + الذكاء الاصطناعي المحلي (⁨2026⁩)",
-    "excerpt": "أفضل mini PC لـ Home Assistant 2026: Beelink SER8 (نحو ‎$799+‎) لـ Frigate، وأجهزة N150 (‎$330–390‎) للميزانية، وGEEKOM A9 Max للذكاء الاصطناعي.",
+    "excerpt": "أفضل mini PC لـ Home Assistant 2026: Beelink SER8 لـ Frigate، وأجهزة N150 (‎$330–360‎) للميزانية، وGEEKOM A9 Max للذكاء الاصطناعي.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/ar/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -146036,7 +146036,7 @@
   {
     "lang": "ko",
     "title": "Home Assistant + 로컬 AI 미니 PC 추천 (2026)",
-    "excerpt": "Home Assistant 미니 PC 추천 2026: Beelink SER8(미국 가격 약 $799부터), 예산형 Intel N150, AI용 GEEKOM A9 Max.",
+    "excerpt": "Home Assistant 미니 PC 추천 2026: Beelink SER8, 예산형 Intel N150, AI용 GEEKOM A9 Max.",
     "publishDate": "2026-06-04",
     "dateModified": "2026-12-13",
     "url": "/ko/smart-home/best-mini-pc-home-assistant-local-ai",
@@ -146450,7 +146450,7 @@
   {
     "lang": "en",
     "title": "GMKtec G3 Plus N150 Review (2026): Home Assistant + Local AI Mini PC with Upgradeable RAM?",
-    "excerpt": "GMKtec NucBox G3 Plus N150 review 2026: official list prices, scorecard, and a direct EQ14 comparison. Home Assistant box with upgradeable RAM.",
+    "excerpt": "GMKtec NucBox G3 Plus N150 review 2026: official store prices, scorecard, and a direct EQ14 comparison. Home Assistant box with upgradeable RAM.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146459,7 +146459,7 @@
   {
     "lang": "de",
     "title": "GMKtec-G3-Plus-N150-Rezension (2026): Mini-PC für Home Assistant + lokale KI mit aufrüstbarem RAM?",
-    "excerpt": "GMKtec G3 Plus N150 Rezension 2026: offizielle Listenpreise, Scorecard, Konfigurationsleitfaden, EQ14-Vergleich. Home-Assistant-Box mit aufrüstbarem RAM.",
+    "excerpt": "GMKtec G3 Plus N150 Rezension 2026: offizielle Shop-Preise, Scorecard, Konfigurationsleitfaden, EQ14-Vergleich. Home-Assistant-Box mit aufrüstbarem RAM.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/de/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146468,7 +146468,7 @@
   {
     "lang": "fr",
     "title": "Test GMKtec G3 Plus N150 (2026) : mini-PC pour Home Assistant et l'IA locale à RAM évolutive ?",
-    "excerpt": "Test GMKtec G3 Plus N150 2026 : prix catalogue officiels, notation, guide de configuration, comparatif avec l'EQ14. Boîtier Home Assistant à RAM évolutive.",
+    "excerpt": "Test GMKtec G3 Plus N150 2026 : prix boutique officiels, notation, guide de configuration, comparatif avec l'EQ14. Boîtier Home Assistant à RAM évolutive.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/fr/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146477,7 +146477,7 @@
   {
     "lang": "ja",
     "title": "GMKtec G3 Plus N150 レビュー（2026）：RAM増設可能な Home Assistant + ローカルAI向けミニPCか？",
-    "excerpt": "GMKtec G3 Plus N150 レビュー2026：公式定価、スコアカード、構成ガイド、EQ14との直接比較。RAM 増設可能な Home Assistant 機の解説。",
+    "excerpt": "GMKtec G3 Plus N150 レビュー2026：公式ストア価格、スコアカード、構成ガイド、EQ14との直接比較。RAM 増設可能な Home Assistant 機の解説。",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/ja/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146486,7 +146486,7 @@
   {
     "lang": "zh",
     "title": "GMKtec G3 Plus N150 评测（2026）：Home Assistant + 本地 AI 迷你主机，内存可升级？",
-    "excerpt": "GMKtec G3 Plus N150 评测 2026：官方标价、评分卡、配置指南，以及与 EQ14 的直接对比。内存可升级的 Home Assistant 主机。",
+    "excerpt": "GMKtec G3 Plus N150 评测 2026：官方商店价、评分卡、配置指南，以及与 EQ14 的直接对比。内存可升级的 Home Assistant 主机。",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/zh/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146495,7 +146495,7 @@
   {
     "lang": "es",
     "title": "Análisis GMKtec G3 Plus N150 (2026): ¿mini PC para Home Assistant + IA local con RAM ampliable?",
-    "excerpt": "Análisis GMKtec G3 Plus N150 2026: precios de catálogo oficiales, puntuación, guía de configuración, vs. EQ14. Caja Home Assistant con RAM ampliable.",
+    "excerpt": "Análisis GMKtec G3 Plus N150 2026: precios de tienda oficiales, puntuación, guía de configuración, vs. EQ14. Caja Home Assistant con RAM ampliable.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/es/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146504,7 +146504,7 @@
   {
     "lang": "pt",
     "title": "Análise GMKtec G3 Plus N150 (2026): Mini PC com RAM Expansível para Home Assistant + IA Local?",
-    "excerpt": "Análise GMKtec G3 Plus N150 2026: preços de tabela oficiais, scorecard, guia de configuração, vs. EQ14. Mini PC Home Assistant com RAM expansível.",
+    "excerpt": "Análise GMKtec G3 Plus N150 2026: preços da loja oficiais, scorecard, guia de configuração, vs. EQ14. Mini PC Home Assistant com RAM expansível.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/pt/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146513,7 +146513,7 @@
   {
     "lang": "ar",
     "title": "مراجعة GMKtec G3 Plus N150 (2026): حاسوب mini PC بذاكرة قابلة للترقية لـ Home Assistant + الذكاء الاصطناعي المحلي؟",
-    "excerpt": "مراجعة GMKtec G3 Plus N150 2026: أسعار القوائم الرسمية، بطاقة تقييم، دليل إعدادات، ومقارنة مباشرة مع EQ14. جهاز Home Assistant بذاكرة قابلة للترقية.",
+    "excerpt": "مراجعة GMKtec G3 Plus N150 2026: أسعار المتجر الرسمية، بطاقة تقييم، دليل إعدادات، ومقارنة مباشرة مع EQ14. جهاز Home Assistant بذاكرة قابلة للترقية.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/ar/smart-home/gmktec-g3-plus-local-ai-review",
@@ -146522,7 +146522,7 @@
   {
     "lang": "ko",
     "title": "GMKtec G3 Plus N150 리뷰(2026): RAM 확장이 가능한 Home Assistant + 로컬 AI용 미니PC?",
-    "excerpt": "GMKtec G3 Plus N150 리뷰 2026: 공식 정가, 스코어카드, 구성 가이드, EQ14와의 직접 비교. RAM 확장이 가능한 Home Assistant 미니PC입니다.",
+    "excerpt": "GMKtec G3 Plus N150 리뷰 2026: 공식 스토어 가격, 스코어카드, 구성 가이드, EQ14와의 직접 비교. RAM 확장이 가능한 Home Assistant 미니PC입니다.",
     "publishDate": "2026-07-03",
     "dateModified": "2026-12-13",
     "url": "/ko/smart-home/gmktec-g3-plus-local-ai-review",

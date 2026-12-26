@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: 'These four tools sit at different points on the control-versus-convenience spectrum, and two of them (Ollama and, on Apple Silicon, parts of the ecosystem around LM Studio) are themselves built on inference engines rather than being from-scratch alternatives to one.',
+        content: 'These four tools sit at different points on the control-versus-convenience spectrum, and two of them (Ollama and LM Studio) run on existing inference engines rather than being from-scratch alternatives to one.',
         itemHeadings: true,
         columns: ['Tool', 'Interface & setup', 'Best for'],
         rows: [
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: 'Diese vier Tools liegen an unterschiedlichen Punkten zwischen Kontrolle und Komfort, und zwei davon (Ollama und, auf Apple Silicon, Teile des Ökosystems um LM Studio) sind selbst auf Inferenz-Engines aufgebaut, statt von Grund auf eigenständige Alternativen zu einer solchen zu sein.',
+        content: 'Diese vier Tools liegen an unterschiedlichen Punkten zwischen Kontrolle und Komfort, und zwei davon (Ollama und LM Studio) laufen auf vorhandenen Inferenz-Engines, statt von Grund auf eigenständige Alternativen zu einer solchen zu sein.',
         itemHeadings: true,
         columns: ['Tool', 'Oberfläche & Setup', 'Am besten für'],
         rows: [
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: 'Ces quatre outils se situent à des points différents du spectre contrôle-contre-confort, et deux d\'entre eux (Ollama et, sur Apple Silicon, une partie de l\'écosystème autour de LM Studio) sont eux-mêmes construits sur des moteurs d\'inférence plutôt que d\'en être des alternatives conçues de zéro.',
+        content: 'Ces quatre outils se situent à des points différents du spectre contrôle-contre-confort, et deux d\'entre eux (Ollama et LM Studio) s\'exécutent sur des moteurs d\'inférence existants plutôt que d\'en être des alternatives conçues de zéro.',
         itemHeadings: true,
         columns: ['Outil', 'Interface et installation', 'Idéal pour'],
         rows: [
@@ -1444,7 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: 'この4つのツールは、コントロールと利便性のスペクトラム上の異なる位置にあり、そのうち2つ（Ollama、そしてApple SiliconにおけるLM Studioを取り巻くエコシステムの一部）自体が、ゼロから作られた代替品ではなく推論エンジンの上に構築されています。',
+        content: 'この4つのツールは、コントロールと利便性のスペクトラム上の異なる位置にあり、そのうち2つ（OllamaとLM Studio）は、ゼロから作られた代替品ではなく、既存の推論エンジンの上で動作します。',
         itemHeadings: true,
         columns: ['ツール', 'インターフェースとセットアップ', '向いている用途'],
         rows: [
@@ -1836,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: '这四款工具在"掌控度"与"便利性"这一光谱上处于不同位置，其中两款（Ollama，以及在Apple Silicon上围绕LM Studio的部分生态）本身就是构建在推理引擎之上的，而非从零打造的独立替代品。',
+        content: '这四款工具在"掌控度"与"便利性"这一光谱上处于不同位置，其中两款（Ollama和LM Studio）运行在现有的推理引擎之上，而非从零打造的独立替代品。',
         itemHeadings: true,
         columns: ['工具', '界面与配置', '最适合场景'],
         rows: [
@@ -2225,7 +2225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: 'Estas cuatro herramientas se sitúan en puntos distintos del espectro entre control y comodidad, y dos de ellas (Ollama y, en Apple Silicon, parte del ecosistema en torno a LM Studio) están a su vez construidas sobre motores de inferencia en lugar de ser alternativas creadas desde cero.',
+        content: 'Estas cuatro herramientas se sitúan en puntos distintos del espectro entre control y comodidad, y dos de ellas (Ollama y LM Studio) funcionan sobre motores de inferencia existentes en lugar de ser alternativas creadas desde cero.',
         itemHeadings: true,
         columns: ['Herramienta', 'Interfaz y configuración', 'Ideal para'],
         rows: [
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: 'Essas quatro ferramentas ficam em pontos diferentes do espectro entre controle e comodidade, e duas delas (Ollama e, no Apple Silicon, parte do ecossistema em torno do LM Studio) são elas mesmas construídas sobre mecanismos de inferência, em vez de serem alternativas criadas do zero a um deles.',
+        content: 'Essas quatro ferramentas ficam em pontos diferentes do espectro entre controle e comodidade, e duas delas (Ollama e LM Studio) rodam sobre mecanismos de inferência já existentes, em vez de serem alternativas criadas do zero a um deles.',
         itemHeadings: true,
         columns: ['Ferramenta', 'Interface e configuração', 'Melhor para'],
         rows: [
@@ -3003,7 +3003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp مقابل Ollama مقابل LM Studio مقابل vLLM',
-        content: 'تقع هذه الأدوات الأربع في نقاط مختلفة على طيف التحكم مقابل الراحة، واثنتان منها (Ollama، وجزء من المنظومة المحيطة بـLM Studio على Apple Silicon) مبنيتان بدورهما على محركات استدلال بدلاً من كونهما بديلين مبنيين من الصفر.',
+        content: 'تقع هذه الأدوات الأربع في نقاط مختلفة على طيف التحكم مقابل الراحة، واثنتان منها (Ollama وLM Studio) تعملان فوق محركات استدلال موجودة بدلاً من كونهما بديلين مبنيين من الصفر.',
         itemHeadings: true,
         columns: ['الأداة', 'الواجهة والإعداد', 'الأنسب لـ'],
         rows: [
@@ -3392,7 +3392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'llama-cpp-vs-alternatives',
         title: 'llama.cpp vs. Ollama vs. LM Studio vs. vLLM',
-        content: '이 네 가지 도구는 제어권과 편의성 스펙트럼에서 서로 다른 지점에 있으며, 그중 두 가지(Ollama, 그리고 Apple Silicon에서 LM Studio를 둘러싼 생태계의 일부)는 처음부터 만든 독자적 대안이 아니라 그 자체가 추론 엔진 위에 구축되어 있습니다.',
+        content: '이 네 가지 도구는 제어권과 편의성 스펙트럼에서 서로 다른 지점에 있으며, 그중 두 가지(Ollama와 LM Studio)는 처음부터 만든 독자적 대안이 아니라 기존 추론 엔진 위에서 실행됩니다.',
         itemHeadings: true,
         columns: ['도구', '인터페이스와 설정', '적합한 용도'],
         rows: [

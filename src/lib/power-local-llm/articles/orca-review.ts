@@ -5,7 +5,7 @@
 // Facts re-verified 2026-12-12 (v1.4.308, docs for bots/permissions/ways-to-run, plugin catalog, privacy, terms) and originally 2026-11-19 against orca.dev (home page, privacy policy), github.com/stablyai/orca (README),
 // the GitHub API (repo + releases; latest release v1.4.264 published 2026-11-19), and localhosted.com/orca
 // (cross-check only). Not hands-on tested.
-// Stale-project warning is OFF: last upstream update 2026-12-12 (v1.4.308 release).
+// Stale-project warning is OFF: last upstream update 2026-12-25 (v1.4.323 release, checked 2026-12-26).
 // HQ flag: US, from the privacy policy (Stably AI operating as Lovecast Inc., San Francisco, CA address).
 // Freshness-tier classification: actively developed open-source product with near-daily releases and a changing
 // agent list: semi_annual, next_refresh_due set 6 months out.
@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca bots',
       'orca open source',
     ],
-    leadAnswerBlock: `**Orca is a free, open-source (MIT) desktop "agent IDE" from Stably AI at [orca.dev](https://orca.dev) that runs many CLI coding agents in parallel, each in its own git worktree, on macOS, Windows, and Linux.** It works with the agents you already pay for (Claude Code, Codex, OpenCode, Grok, and any other agent that runs in a terminal) and adds diff review, an embedded browser, GitHub and Linear tasks, and optional remote servers, with iOS and Android companion apps. The current release is v1.4.308, and Orca Bots add agents you can ask from Slack, GitHub, or Linear. According to its documentation, Orca includes no LLM of its own: the agents you connect send your context to their own providers.`,
+    leadAnswerBlock: `**Orca is a free, open-source (MIT) desktop "agent IDE" from Stably AI at [orca.dev](https://orca.dev) that runs many CLI coding agents in parallel, each in its own git worktree, on macOS, Windows, and Linux.** It works with the agents you already pay for (Claude Code, Codex, OpenCode, Grok, and any other agent that runs in a terminal) and adds diff review, an embedded browser, GitHub and Linear tasks, and optional remote servers, with iOS and Android companion apps. The current release is v1.4.323, and Orca Bots add agents you can ask from Slack, GitHub, or Linear. According to its documentation, Orca includes no LLM of its own: the agents you connect send your context to their own providers.`,
     quickAnswerTop: {
       en: {
         question: 'What is Orca and how much does it cost?',
@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Core idea: an IDE built around agents rather than around an editor. Agents run in chat or terminal panes, each in an isolated worktree, next to diffs, a browser, and task lists',
           'Company: Stably AI, the trade name of Lovecast Inc. with a San Francisco, California business address per the privacy policy; the website says "Backed by Y Combinator"',
-          'Agents: the README lists 34 named agents, including Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose, and Qwen Code, and says any CLI agent works',
+          'Agents: the README lists 34 named agents, including Claude Code, Codex, Grok, Cursor (now Grok Build), GitHub Copilot, OpenCode, Goose, and Qwen Code, and says any CLI agent works',
           'What it is not: Orca ships no LLM and hosts no agents of its own, so agent subscriptions and API keys are a separate cost',
         ],
         note: 'See [Privacy and Data Handling](#orca-privacy) below for what leaves your machine before you point an agent at a private repository.',
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'Privacy policy', 'How to get it': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'Platform': 'Source code (GitHub)', 'How to get it': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: 'The current version is **1.4.308**, and the last update is December 12, 2026, per [GitHub Releases](https://github.com/stablyai/orca/releases). No stale-project warning applies. The install guide says macOS 13.4 or later is required.',
+        note: 'The current version is **1.4.323**, and the last update is December 25, 2026, per [GitHub Releases](https://github.com/stablyai/orca/releases). No stale-project warning applies. The install guide says macOS 13.4 or later is required.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -206,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'Can Orca use local LLMs?', a: 'Not by itself. Orca includes no LLM and the documentation checked describes no local-inference mode; where the model runs depends on the agent you launch. [OpenCode](/power-local-llm/opencode-review) and [Goose](/power-local-llm/goose-review) document local-model setups. PromptQuorum has not tested them inside Orca. Voice dictation is separate and can use on-device speech models.' },
-          { q: 'Which agents does Orca work with?', a: 'The README lists 34 named agents, including Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline, and Qwen Code, and says any agent that runs in a terminal works. You supply each agent\'s subscription or key.' },
+          { q: 'Which agents does Orca work with?', a: 'The README lists 34 named agents, including Claude Code, Codex, Grok, Cursor (now Grok Build), GitHub Copilot, OpenCode, Amp, Goose, Cline, and Qwen Code, and says any agent that runs in a terminal works. You supply each agent\'s subscription or key.' },
           { q: 'Is Orca free and open source?', a: 'Yes. Orca is MIT-licensed and the website calls it free and open source. No paid Orca tier was found. You pay your agent providers, and your own cloud provider if you use a cloud VM.' },
           { q: 'Is Orca safe to use?', a: 'The source is public, macOS builds are signed and notarized, and Windows builds are signed through SignPath. Note that agents start with permission-bypass flags by default, so switch to Manual if you want approval prompts. PromptQuorum has not audited the code or tested what the app transmits.' },
           { q: 'What are Orca Bots?', a: 'Bots are agents with their own memory that you ask through chat, Slack, GitHub, Linear, or a schedule. They run on a computer you choose, using your Claude Code, Codex, or other agent sign-in, so their work counts against that plan. Release notes labeled them Beta.' },
@@ -217,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Are the Windows builds code-signed?', a: 'The README says Windows code signing is provided through SignPath.io, with the certificate issued by the SignPath Foundation.' },
           { q: 'Does Orca run on Linux and Windows?', a: 'Yes. Releases include AppImage, DEB, and RPM packages for x64 and arm64 on Linux, and EXE installers for x64 and ARM64 on Windows. On Linux the Orca CLI is installed as `orca-ide`, because GNOME\'s screen reader already uses the name `orca`.' },
           { q: 'What are alternatives to Orca?', a: 'For a desktop workbench that schedules agent tasks, see [MyAgents](/power-local-llm/myagents-review) (macOS and Windows). If you want a single agent rather than a workspace for many, see [OpenCode](/power-local-llm/opencode-review) or [Goose](/power-local-llm/goose-review), which Orca can also run.' },
-          { q: 'How often is Orca updated?', a: 'Often. The [releases page](https://github.com/stablyai/orca/releases) shows stable releases up to v1.4.308 on December 12, 2026, sometimes several per day, and the repository was created on March 17, 2026.' },
+          { q: 'How often is Orca updated?', a: 'Often. The [releases page](https://github.com/stablyai/orca/releases) shows stable releases up to v1.4.323 on December 25, 2026, sometimes several per day, and the repository was created on March 17, 2026.' },
         ],
       },
       sources: {
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'Official website with the download links, supported agents, and the company footer (Stably AI, San Francisco).' },
           { url: 'https://github.com/stablyai/orca', title: 'Orca on GitHub', description: 'Source repository: README, MIT license, star count, and platform and install instructions.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirms the current version (1.4.308), its publication date, and the release assets per platform.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirms the current version (1.4.323), its publication date, and the release assets per platform.' },
           { url: 'https://orca.dev/privacy', title: 'Orca Privacy Policy', description: 'Describes data collected, optional telemetry, the relay infrastructure, and the company address.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'Orca repository API', description: 'Machine-readable confirmation of the license, creation date, last push, and star count.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Orca Bots documentation', description: 'Where bots run, their triggers, and what passes through Orca Cloud.' },
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca bots',
       'orca cli',
     ],
-    leadAnswerBlock: `**Orca ist eine kostenlose, quelloffene (MIT) Desktop-„Agenten-IDE“ von Stably AI unter [orca.dev](https://orca.dev), die viele CLI-Coding-Agenten parallel ausführt, jeweils in einem eigenen Git-Worktree, auf macOS, Windows und Linux.** Sie arbeitet mit den Agenten, für die Sie ohnehin zahlen (Claude Code, Codex, OpenCode, Grok und jeder andere Agent, der in einem Terminal läuft), und ergänzt Diff-Review, einen eingebetteten Browser, GitHub- und Linear-Aufgaben sowie optionale Remote-Server, mit Begleit-Apps für iOS und Android. Das aktuelle Release ist v1.4.308, und Orca Bots bringen Agenten, die Sie aus Slack, GitHub oder Linear ansprechen können. Laut Dokumentation enthält Orca selbst kein LLM: Die verbundenen Agenten senden Ihren Kontext an ihre eigenen Anbieter.`,
+    leadAnswerBlock: `**Orca ist eine kostenlose, quelloffene (MIT) Desktop-„Agenten-IDE“ von Stably AI unter [orca.dev](https://orca.dev), die viele CLI-Coding-Agenten parallel ausführt, jeweils in einem eigenen Git-Worktree, auf macOS, Windows und Linux.** Sie arbeitet mit den Agenten, für die Sie ohnehin zahlen (Claude Code, Codex, OpenCode, Grok und jeder andere Agent, der in einem Terminal läuft), und ergänzt Diff-Review, einen eingebetteten Browser, GitHub- und Linear-Aufgaben sowie optionale Remote-Server, mit Begleit-Apps für iOS und Android. Das aktuelle Release ist v1.4.323, und Orca Bots bringen Agenten, die Sie aus Slack, GitHub oder Linear ansprechen können. Laut Dokumentation enthält Orca selbst kein LLM: Die verbundenen Agenten senden Ihren Kontext an ihre eigenen Anbieter.`,
     quickAnswerTop: {
       de: {
         question: 'Was ist Orca und was kostet es?',
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Kernidee: eine IDE, die um Agenten statt um einen Editor gebaut ist. Agenten laufen in Chat- oder Terminal-Bereichen, jeweils in einem isolierten Worktree, neben Diffs, einem Browser und Aufgabenlisten',
           'Unternehmen: Stably AI, laut Datenschutzerklärung der Handelsname der Lovecast Inc. mit Geschäftsadresse in San Francisco, Kalifornien; die Website nennt „Backed by Y Combinator“',
-          'Agenten: Das README führt 34 benannte Agenten auf, darunter Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose und Qwen Code, und erklärt, dass jede CLI-Agentenanwendung funktioniert',
+          'Agenten: Das README führt 34 benannte Agenten auf, darunter Claude Code, Codex, Grok, Cursor (jetzt Grok Build), GitHub Copilot, OpenCode, Goose und Qwen Code, und erklärt, dass jede CLI-Agentenanwendung funktioniert',
           'Was es nicht ist: Orca liefert kein LLM und hostet keine eigenen Agenten, Agenten-Abonnements und API-Schlüssel sind also ein separater Kostenpunkt',
         ],
         note: 'Siehe unten [Datenschutz und Datenverarbeitung](#orca-privacy), was Ihren Rechner verlässt, bevor Sie einen Agenten auf ein privates Repository ansetzen.',
@@ -363,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'Datenschutzerklärung', 'Bezugsquelle': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'Plattform': 'Quellcode (GitHub)', 'Bezugsquelle': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: 'Die aktuelle Version ist **1.4.308**, das letzte Update stammt vom 12. Dezember 2026, laut [GitHub Releases](https://github.com/stablyai/orca/releases). Eine Warnung vor einem inaktiven Projekt gilt nicht. Laut Installationsanleitung ist macOS 13.4 oder neuer erforderlich.',
+        note: 'Die aktuelle Version ist **1.4.323**, das letzte Update stammt vom 25. Dezember 2026, laut [GitHub Releases](https://github.com/stablyai/orca/releases). Eine Warnung vor einem inaktiven Projekt gilt nicht. Laut Installationsanleitung ist macOS 13.4 oder neuer erforderlich.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Kann Orca lokale LLMs nutzen?', a: 'Nicht von sich aus. Orca enthält kein LLM, und die geprüfte Dokumentation beschreibt keinen lokalen Inferenzmodus; wo das Modell läuft, hängt vom gestarteten Agenten ab. [OpenCode](/de/power-local-llm/opencode-review) und [Goose](/de/power-local-llm/goose-review) dokumentieren Setups mit lokalen Modellen. PromptQuorum hat sie nicht innerhalb von Orca getestet. Die Spracheingabe ist davon getrennt und kann Sprachmodelle auf dem Gerät nutzen.' },
-          { q: 'Mit welchen Agenten arbeitet Orca?', a: 'Das README führt 34 benannte Agenten auf, darunter Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline und Qwen Code, und erklärt, dass jeder Agent funktioniert, der in einem Terminal läuft. Abonnement oder Schlüssel jedes Agenten stellen Sie selbst.' },
+          { q: 'Mit welchen Agenten arbeitet Orca?', a: 'Das README führt 34 benannte Agenten auf, darunter Claude Code, Codex, Grok, Cursor (jetzt Grok Build), GitHub Copilot, OpenCode, Amp, Goose, Cline und Qwen Code, und erklärt, dass jeder Agent funktioniert, der in einem Terminal läuft. Abonnement oder Schlüssel jedes Agenten stellen Sie selbst.' },
           { q: 'Ist Orca kostenlos und quelloffen?', a: 'Ja. Orca steht unter der MIT-Lizenz, und die Website nennt es kostenlos und Open Source. Eine kostenpflichtige Orca-Stufe wurde nicht gefunden. Bezahlt werden Ihre Agenten-Anbieter und bei Nutzung einer Cloud-VM Ihr eigener Cloud-Anbieter.' },
           { q: 'Ist die Nutzung von Orca sicher?', a: 'Der Quellcode ist öffentlich, die macOS-Builds sind signiert und notarisiert, die Windows-Builds über SignPath signiert. Beachten Sie, dass Agenten standardmäßig mit Flags zum Umgehen von Berechtigungsabfragen starten; wählen Sie „Manual“, wenn Sie Bestätigungen wollen. PromptQuorum hat weder den Code geprüft noch getestet, was die App überträgt.' },
           { q: 'Was sind Orca Bots?', a: 'Bots sind Agenten mit eigenem Gedächtnis, die Sie per Chat, Slack, GitHub, Linear oder nach Zeitplan beauftragen. Sie laufen auf einem Rechner Ihrer Wahl mit Ihrer Anmeldung bei Claude Code, Codex oder einem anderen Agenten, ihre Arbeit zählt also auf diesen Tarif. Die Release Notes kennzeichneten sie als Beta.' },
@@ -445,7 +445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Sind die Windows-Builds code-signiert?', a: 'Laut README erfolgt die Windows-Codesignierung über SignPath.io, mit einem von der SignPath Foundation ausgestellten Zertifikat.' },
           { q: 'Läuft Orca unter Linux und Windows?', a: 'Ja. Die Releases enthalten für Linux AppImage-, DEB- und RPM-Pakete für x64 und arm64 sowie für Windows EXE-Installer für x64 und ARM64. Unter Linux wird die Orca-CLI als `orca-ide` installiert, weil der GNOME-Screenreader den Namen `orca` bereits belegt.' },
           { q: 'Welche Alternativen zu Orca gibt es?', a: 'Für einen Desktop-Arbeitsbereich, der Agenten-Aufgaben plant, siehe [MyAgents](/de/power-local-llm/myagents-review) (macOS und Windows). Wenn Sie einen einzelnen Agenten statt eines Arbeitsbereichs für viele suchen, siehe [OpenCode](/de/power-local-llm/opencode-review) oder [Goose](/de/power-local-llm/goose-review), die Orca auch ausführen kann.' },
-          { q: 'Wie oft wird Orca aktualisiert?', a: 'Häufig. Die [Releases-Seite](https://github.com/stablyai/orca/releases) zeigt stabile Releases bis v1.4.308 vom 12. Dezember 2026, teils mehrere pro Tag, und das Repository wurde am 17. März 2026 angelegt.' },
+          { q: 'Wie oft wird Orca aktualisiert?', a: 'Häufig. Die [Releases-Seite](https://github.com/stablyai/orca/releases) zeigt stabile Releases bis v1.4.323 vom 25. Dezember 2026, teils mehrere pro Tag, und das Repository wurde am 17. März 2026 angelegt.' },
         ],
       },
       sources: {
@@ -454,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'Offizielle Website mit Download-Links, unterstützten Agenten und Firmen-Fußzeile (Stably AI, San Francisco).' },
           { url: 'https://github.com/stablyai/orca', title: 'Orca auf GitHub', description: 'Quellcode-Repository: README, MIT-Lizenz, Sterne-Zahl sowie Plattform- und Installationshinweise.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Bestätigt die aktuelle Version (1.4.308), ihr Veröffentlichungsdatum und die Release-Assets pro Plattform.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Bestätigt die aktuelle Version (1.4.323), ihr Veröffentlichungsdatum und die Release-Assets pro Plattform.' },
           { url: 'https://orca.dev/privacy', title: 'Orca-Datenschutzerklärung', description: 'Beschreibt erhobene Daten, optionale Telemetrie, die Relay-Infrastruktur und die Firmenadresse.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'Orca-Repository-API', description: 'Maschinenlesbare Bestätigung von Lizenz, Erstellungsdatum, letztem Push und Sterne-Zahl.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Orca-Bots-Dokumentation', description: 'Wo Bots laufen, ihre Auslöser und was über die Orca Cloud läuft.' },
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca bots',
       'orca open source',
     ],
-    leadAnswerBlock: `**Orca est un « IDE d'agents » de bureau gratuit et open source (MIT) de Stably AI, disponible sur [orca.dev](https://orca.dev), qui exécute de nombreux agents de code en CLI en parallèle, chacun dans son propre git worktree, sur macOS, Windows et Linux.** Il fonctionne avec les agents que vous payez déjà (Claude Code, Codex, OpenCode, Grok et tout autre agent qui s'exécute dans un terminal) et ajoute la revue de diff, un navigateur intégré, les tâches GitHub et Linear et des serveurs distants optionnels, avec des applications compagnon iOS et Android. La version actuelle est la v1.4.308, et les Orca Bots ajoutent des agents que vous pouvez solliciter depuis Slack, GitHub ou Linear. Selon sa documentation, Orca n'inclut aucun LLM : les agents que vous connectez envoient votre contexte à leurs propres fournisseurs.`,
+    leadAnswerBlock: `**Orca est un « IDE d'agents » de bureau gratuit et open source (MIT) de Stably AI, disponible sur [orca.dev](https://orca.dev), qui exécute de nombreux agents de code en CLI en parallèle, chacun dans son propre git worktree, sur macOS, Windows et Linux.** Il fonctionne avec les agents que vous payez déjà (Claude Code, Codex, OpenCode, Grok et tout autre agent qui s'exécute dans un terminal) et ajoute la revue de diff, un navigateur intégré, les tâches GitHub et Linear et des serveurs distants optionnels, avec des applications compagnon iOS et Android. La version actuelle est la v1.4.323, et les Orca Bots ajoutent des agents que vous pouvez solliciter depuis Slack, GitHub ou Linear. Selon sa documentation, Orca n'inclut aucun LLM : les agents que vous connectez envoient votre contexte à leurs propres fournisseurs.`,
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'Orca et combien coûte-t-il ?',
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Idée centrale : un IDE construit autour des agents plutôt qu\'autour d\'un éditeur. Les agents s\'exécutent dans des volets chat ou terminal, chacun dans un worktree isolé, à côté de diffs, d\'un navigateur et de listes de tâches',
           'Entreprise : Stably AI, nom commercial de Lovecast Inc., avec une adresse professionnelle à San Francisco (Californie) selon la politique de confidentialité ; le site indique « Backed by Y Combinator »',
-          'Agents : le README en nomme 34, dont Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose et Qwen Code, et précise que tout agent CLI fonctionne',
+          'Agents : le README en nomme 34, dont Claude Code, Codex, Grok, Cursor (désormais Grok Build), GitHub Copilot, OpenCode, Goose et Qwen Code, et précise que tout agent CLI fonctionne',
           'Ce qu\'il n\'est pas : Orca ne fournit aucun LLM et n\'héberge aucun agent propre ; les abonnements d\'agents et les clés d\'API sont donc un coût distinct',
         ],
         note: 'Voir [Confidentialité et traitement des données](#orca-privacy) ci-dessous pour savoir ce qui quitte votre machine avant de confier un dépôt privé à un agent.',
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'Politique de confidentialité', 'Où l\'obtenir': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'Plateforme': 'Code source (GitHub)', 'Où l\'obtenir': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: 'La version actuelle est la **1.4.308** et la dernière mise à jour date du 12 décembre 2026, d\'après [GitHub Releases](https://github.com/stablyai/orca/releases). Aucun avertissement de projet inactif ne s\'applique. Le guide d\'installation exige macOS 13.4 ou plus récent.',
+        note: 'La version actuelle est la **1.4.323** et la dernière mise à jour date du 25 décembre 2026, d\'après [GitHub Releases](https://github.com/stablyai/orca/releases). Aucun avertissement de projet inactif ne s\'applique. Le guide d\'installation exige macOS 13.4 ou plus récent.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Orca peut-il utiliser des LLM locaux ?', a: 'Pas par lui-même. Orca n\'inclut aucun LLM et la documentation consultée ne décrit aucun mode d\'inférence locale ; l\'endroit où tourne le modèle dépend de l\'agent lancé. [OpenCode](/fr/power-local-llm/opencode-review) et [Goose](/fr/power-local-llm/goose-review) documentent des configurations avec modèles locaux. PromptQuorum ne les a pas testés dans Orca. La dictée vocale est distincte et peut utiliser des modèles vocaux sur l\'appareil.' },
-          { q: 'Avec quels agents Orca fonctionne-t-il ?', a: 'Le README nomme 34 agents, dont Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline et Qwen Code, et précise que tout agent qui s\'exécute dans un terminal fonctionne. Vous fournissez l\'abonnement ou la clé de chaque agent.' },
+          { q: 'Avec quels agents Orca fonctionne-t-il ?', a: 'Le README nomme 34 agents, dont Claude Code, Codex, Grok, Cursor (désormais Grok Build), GitHub Copilot, OpenCode, Amp, Goose, Cline et Qwen Code, et précise que tout agent qui s\'exécute dans un terminal fonctionne. Vous fournissez l\'abonnement ou la clé de chaque agent.' },
           { q: 'Orca est-il gratuit et open source ?', a: 'Oui. Orca est sous licence MIT et le site le présente comme gratuit et open source. Aucune offre Orca payante n\'a été trouvée. Vous payez vos fournisseurs d\'agents et, pour une VM cloud, votre propre fournisseur cloud.' },
           { q: 'Orca est-il sûr à utiliser ?', a: 'Le code source est public, les builds macOS sont signés et notarisés, et les builds Windows signés via SignPath. Notez que les agents démarrent par défaut avec des options de contournement des autorisations ; passez en Manual si vous voulez des confirmations. PromptQuorum n\'a ni audité le code ni testé ce que l\'application transmet.' },
           { q: 'Que sont les Orca Bots ?', a: 'Ce sont des agents dotés de leur propre mémoire que vous sollicitez par chat, Slack, GitHub, Linear ou selon un planning. Ils tournent sur l\'ordinateur de votre choix avec votre compte Claude Code, Codex ou autre agent, et leur travail compte donc dans cet abonnement. Les notes de version les signalaient comme Beta.' },
@@ -673,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Les builds Windows sont-ils signés ?', a: 'Selon le README, la signature de code Windows est assurée via SignPath.io, avec un certificat délivré par la SignPath Foundation.' },
           { q: 'Orca fonctionne-t-il sous Linux et Windows ?', a: 'Oui. Les versions incluent des paquets AppImage, DEB et RPM pour Linux en x64 et arm64, et des installeurs EXE pour Windows en x64 et ARM64. Sous Linux, la CLI Orca s\'installe sous le nom `orca-ide`, car le lecteur d\'écran GNOME utilise déjà `orca`.' },
           { q: 'Quelles sont les alternatives à Orca ?', a: 'Pour un atelier de bureau qui planifie des tâches d\'agents, voir [MyAgents](/fr/power-local-llm/myagents-review) (macOS et Windows). Si vous cherchez un seul agent plutôt qu\'un espace pour plusieurs, voir [OpenCode](/fr/power-local-llm/opencode-review) ou [Goose](/fr/power-local-llm/goose-review), qu\'Orca peut aussi exécuter.' },
-          { q: 'À quelle fréquence Orca est-il mis à jour ?', a: 'Souvent. La [page des releases](https://github.com/stablyai/orca/releases) montre des versions stables jusqu\'à la v1.4.308 du 12 décembre 2026, parfois plusieurs par jour ; le dépôt a été créé le 17 mars 2026.' },
+          { q: 'À quelle fréquence Orca est-il mis à jour ?', a: 'Souvent. La [page des releases](https://github.com/stablyai/orca/releases) montre des versions stables jusqu\'à la v1.4.323 du 25 décembre 2026, parfois plusieurs par jour ; le dépôt a été créé le 17 mars 2026.' },
         ],
       },
       sources: {
@@ -682,7 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'Site officiel avec les liens de téléchargement, les agents pris en charge et le pied de page de l\'entreprise (Stably AI, San Francisco).' },
           { url: 'https://github.com/stablyai/orca', title: 'Orca sur GitHub', description: 'Dépôt de code source : README, licence MIT, nombre d\'étoiles, plateformes et instructions d\'installation.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirme la version actuelle (1.4.308), sa date de publication et les fichiers par plateforme.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirme la version actuelle (1.4.323), sa date de publication et les fichiers par plateforme.' },
           { url: 'https://orca.dev/privacy', title: 'Politique de confidentialité d\'Orca', description: 'Décrit les données collectées, la télémétrie facultative, l\'infrastructure de relais et l\'adresse de l\'entreprise.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'API du dépôt Orca', description: 'Confirmation lisible par machine de la licence, de la date de création, du dernier push et du nombre d\'étoiles.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Documentation des Orca Bots', description: 'Où tournent les bots, leurs déclencheurs et ce qui passe par Orca Cloud.' },
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca dev',
       'orca bots',
     ],
-    leadAnswerBlock: `**Orca es un «IDE de agentes» de escritorio gratuito y de código abierto (MIT) de Stably AI, en [orca.dev](https://orca.dev), que ejecuta muchos agentes de programación CLI en paralelo, cada uno en su propio git worktree, en macOS, Windows y Linux.** Funciona con los agentes por los que ya pagas (Claude Code, Codex, OpenCode, Grok y cualquier otro agente que se ejecute en una terminal) y añade revisión de diffs, un navegador integrado, tareas de GitHub y Linear y servidores remotos opcionales, con apps complementarias para iOS y Android. La versión actual es la v1.4.308, y los Orca Bots añaden agentes a los que puedes pedir trabajo desde Slack, GitHub o Linear. Según su documentación, Orca no incluye ningún LLM propio: los agentes que conectas envían tu contexto a sus propios proveedores.`,
+    leadAnswerBlock: `**Orca es un «IDE de agentes» de escritorio gratuito y de código abierto (MIT) de Stably AI, en [orca.dev](https://orca.dev), que ejecuta muchos agentes de programación CLI en paralelo, cada uno en su propio git worktree, en macOS, Windows y Linux.** Funciona con los agentes por los que ya pagas (Claude Code, Codex, OpenCode, Grok y cualquier otro agente que se ejecute en una terminal) y añade revisión de diffs, un navegador integrado, tareas de GitHub y Linear y servidores remotos opcionales, con apps complementarias para iOS y Android. La versión actual es la v1.4.323, y los Orca Bots añaden agentes a los que puedes pedir trabajo desde Slack, GitHub o Linear. Según su documentación, Orca no incluye ningún LLM propio: los agentes que conectas envían tu contexto a sus propios proveedores.`,
     quickAnswerTop: {
       es: {
         question: '¿Qué es Orca y cuánto cuesta?',
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Idea central: un IDE construido en torno a agentes en lugar de en torno a un editor. Los agentes se ejecutan en paneles de chat o terminal, cada uno en un worktree aislado, junto a diffs, un navegador y listas de tareas',
           'Empresa: Stably AI, nombre comercial de Lovecast Inc., con dirección comercial en San Francisco (California) según la política de privacidad; la web indica «Backed by Y Combinator»',
-          'Agentes: el README nombra 34, entre ellos Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose y Qwen Code, y afirma que cualquier agente CLI funciona',
+          'Agentes: el README nombra 34, entre ellos Claude Code, Codex, Grok, Cursor (ahora Grok Build), GitHub Copilot, OpenCode, Goose y Qwen Code, y afirma que cualquier agente CLI funciona',
           'Lo que no es: Orca no incluye ningún LLM ni aloja agentes propios, así que las suscripciones de agentes y las claves de API son un coste aparte',
         ],
         note: 'Consulta [Privacidad y tratamiento de datos](#orca-privacy) más abajo para saber qué sale de tu equipo antes de apuntar un agente a un repositorio privado.',
@@ -819,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Política de privacidad', 'Cómo obtenerlo': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'Plataforma': 'Código fuente (GitHub)', 'Cómo obtenerlo': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: 'La versión actual es la **1.4.308** y la última actualización es del 12 de diciembre de 2026, según [GitHub Releases](https://github.com/stablyai/orca/releases). No corresponde aviso de proyecto inactivo. La guía de instalación exige macOS 13.4 o posterior.',
+        note: 'La versión actual es la **1.4.323** y la última actualización es del 25 de diciembre de 2026, según [GitHub Releases](https://github.com/stablyai/orca/releases). No corresponde aviso de proyecto inactivo. La guía de instalación exige macOS 13.4 o posterior.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Puede Orca usar LLM locales?', a: 'No por sí mismo. Orca no incluye ningún LLM y la documentación consultada no describe un modo de inferencia local; dónde se ejecuta el modelo depende del agente que lances. [OpenCode](/es/power-local-llm/opencode-review) y [Goose](/es/power-local-llm/goose-review) documentan configuraciones con modelos locales. PromptQuorum no los ha probado dentro de Orca. El dictado por voz va aparte y puede usar modelos de voz en el dispositivo.' },
-          { q: '¿Con qué agentes funciona Orca?', a: 'El README nombra 34 agentes, entre ellos Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline y Qwen Code, y afirma que cualquier agente que se ejecute en una terminal funciona. Tú aportas la suscripción o clave de cada agente.' },
+          { q: '¿Con qué agentes funciona Orca?', a: 'El README nombra 34 agentes, entre ellos Claude Code, Codex, Grok, Cursor (ahora Grok Build), GitHub Copilot, OpenCode, Amp, Goose, Cline y Qwen Code, y afirma que cualquier agente que se ejecute en una terminal funciona. Tú aportas la suscripción o clave de cada agente.' },
           { q: '¿Es Orca gratuito y de código abierto?', a: 'Sí. Orca tiene licencia MIT y la web lo presenta como gratuito y de código abierto. No se encontró ningún plan de pago de Orca. Pagas a tus proveedores de agentes y, si usas una VM, a tu proveedor de nube.' },
           { q: '¿Es seguro usar Orca?', a: 'El código es público, las versiones de macOS están firmadas y notarizadas, y las de Windows se firman mediante SignPath. Ten en cuenta que los agentes arrancan por defecto saltándose los permisos; cambia a Manual si quieres confirmaciones. PromptQuorum no ha auditado el código ni probado qué transmite la app.' },
           { q: '¿Qué son los Orca Bots?', a: 'Son agentes con memoria propia a los que pides trabajo por chat, Slack, GitHub, Linear o según un horario. Se ejecutan en el equipo que elijas con tu cuenta de Claude Code, Codex u otro agente, así que su trabajo cuenta en ese plan. Las notas de versión los marcaban como Beta.' },
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Están firmadas las compilaciones de Windows?', a: 'Según el README, la firma de código de Windows se realiza a través de SignPath.io, con un certificado emitido por la SignPath Foundation.' },
           { q: '¿Funciona Orca en Linux y Windows?', a: 'Sí. Las versiones incluyen paquetes AppImage, DEB y RPM para Linux x64 y arm64, e instaladores EXE para Windows x64 y ARM64. En Linux, la CLI de Orca se instala como `orca-ide`, porque el lector de pantalla de GNOME ya usa el nombre `orca`.' },
           { q: '¿Qué alternativas hay a Orca?', a: 'Para un entorno de escritorio que programa tareas de agentes, mira [MyAgents](/es/power-local-llm/myagents-review) (macOS y Windows). Si prefieres un solo agente en vez de un espacio para muchos, mira [OpenCode](/es/power-local-llm/opencode-review) o [Goose](/es/power-local-llm/goose-review), que Orca también puede ejecutar.' },
-          { q: '¿Con qué frecuencia se actualiza Orca?', a: 'A menudo. La [página de releases](https://github.com/stablyai/orca/releases) muestra versiones estables hasta la v1.4.308 del 12 de diciembre de 2026, a veces varias al día; el repositorio se creó el 17 de marzo de 2026.' },
+          { q: '¿Con qué frecuencia se actualiza Orca?', a: 'A menudo. La [página de releases](https://github.com/stablyai/orca/releases) muestra versiones estables hasta la v1.4.323 del 25 de diciembre de 2026, a veces varias al día; el repositorio se creó el 17 de marzo de 2026.' },
         ],
       },
       sources: {
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'Sitio web oficial con los enlaces de descarga, los agentes compatibles y el pie de página de la empresa (Stably AI, San Francisco).' },
           { url: 'https://github.com/stablyai/orca', title: 'Orca en GitHub', description: 'Repositorio de código fuente: README, licencia MIT, número de estrellas, plataformas e instrucciones de instalación.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirma la versión actual (1.4.308), su fecha de publicación y los archivos por plataforma.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirma la versión actual (1.4.323), su fecha de publicación y los archivos por plataforma.' },
           { url: 'https://orca.dev/privacy', title: 'Política de privacidad de Orca', description: 'Describe los datos recopilados, la telemetría opcional, la infraestructura de relé y la dirección de la empresa.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'API del repositorio de Orca', description: 'Confirmación legible por máquina de la licencia, la fecha de creación, el último push y el número de estrellas.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Documentación de Orca Bots', description: 'Dónde se ejecutan los bots, sus disparadores y qué pasa por Orca Cloud.' },
@@ -960,7 +960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca オーケストレーション',
       'orca cloud vm',
     ],
-    leadAnswerBlock: `**Orcaは、Stably AIが[orca.dev](https://orca.dev)で提供する無料のオープンソース（MIT）デスクトップ「エージェントIDE」で、多数のCLI型コーディングエージェントをそれぞれ専用のgit worktreeで並列実行します。macOS・Windows・Linuxに対応しています。** すでに契約しているエージェント（Claude Code、Codex、OpenCode、Grok、およびターミナルで動く他のエージェント）と連携し、差分レビュー、内蔵ブラウザー、GitHubとLinearのタスク、任意のリモートサーバーを加え、iOS・Android向けコンパニオンアプリも用意されています。現在のリリースはv1.4.308で、Orca BotsによりSlack、GitHub、Linearから依頼できるエージェントも追加されています。ドキュメントによると、Orca自体はLLMを内蔵していません。接続するエージェントが、コンテキストを各自のプロバイダーに送ります。`,
+    leadAnswerBlock: `**Orcaは、Stably AIが[orca.dev](https://orca.dev)で提供する無料のオープンソース（MIT）デスクトップ「エージェントIDE」で、多数のCLI型コーディングエージェントをそれぞれ専用のgit worktreeで並列実行します。macOS・Windows・Linuxに対応しています。** すでに契約しているエージェント（Claude Code、Codex、OpenCode、Grok、およびターミナルで動く他のエージェント）と連携し、差分レビュー、内蔵ブラウザー、GitHubとLinearのタスク、任意のリモートサーバーを加え、iOS・Android向けコンパニオンアプリも用意されています。現在のリリースはv1.4.323で、Orca BotsによりSlack、GitHub、Linearから依頼できるエージェントも追加されています。ドキュメントによると、Orca自体はLLMを内蔵していません。接続するエージェントが、コンテキストを各自のプロバイダーに送ります。`,
     quickAnswerTop: {
       ja: {
         question: 'Orcaとは何で、いくらかかりますか？',
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '基本の考え方：エディターではなくエージェントを中心に作られたIDEです。エージェントはチャットまたはターミナルのペインで、それぞれ分離されたworktreeの中で動き、差分、ブラウザー、タスク一覧と並んで表示されます',
           '運営会社：Stably AI（プライバシーポリシーによるとLovecast Inc.の事業名で、事業所はカリフォルニア州サンフランシスコ）。公式サイトには「Backed by Y Combinator」と記載されています',
-          'エージェント：READMEはClaude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Goose、Qwen Codeなど34種を挙げ、どのCLIエージェントでも動作するとしています',
+          'エージェント：READMEはClaude Code、Codex、Grok、Cursor（現Grok Build）、GitHub Copilot、OpenCode、Goose、Qwen Codeなど34種を挙げ、どのCLIエージェントでも動作するとしています',
           'できないこと：Orcaはモデルを同梱せず、独自のエージェントもホストしません。そのため、エージェントのサブスクリプションやAPIキーは別費用です',
         ],
         note: 'プライベートなリポジトリでエージェントを使う前に、マシンの外へ出るデータについて、後述の[プライバシーとデータの扱い](#orca-privacy)をご確認ください。',
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': 'プライバシーポリシー', '入手方法': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'プラットフォーム': 'ソースコード（GitHub）', '入手方法': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: '現行バージョンは**1.4.308**、最終更新は2026年12月12日です（[GitHub Releases](https://github.com/stablyai/orca/releases)）。開発停止の警告は該当しません。インストールガイドではmacOS 13.4以降が必要とされています。',
+        note: '現行バージョンは**1.4.323**、最終更新は2026年12月25日です（[GitHub Releases](https://github.com/stablyai/orca/releases)）。開発停止の警告は該当しません。インストールガイドではmacOS 13.4以降が必要とされています。',
       },
       privacy: {
         id: 'orca-privacy',
@@ -1118,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'OrcaでローカルLLMは使えますか？', a: 'Orca単体では使えません。OrcaはLLMを内蔵せず、確認したドキュメントにローカル推論モードの記載はありません。モデルの実行場所は起動するエージェント次第です。[OpenCode](/ja/power-local-llm/opencode-review)と[Goose](/ja/power-local-llm/goose-review)はローカルモデルの設定方法を公開しています。PromptQuorumはOrca内での動作をテストしていません。音声入力は別機能で、端末内の音声認識モデルを利用できます。' },
-          { q: 'Orcaはどのエージェントに対応していますか？', a: 'READMEはClaude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Amp、Goose、Cline、Qwen Codeなど34種を挙げ、ターミナルで動くエージェントなら利用できるとしています。各エージェントの契約やAPIキーは自分で用意します。' },
+          { q: 'Orcaはどのエージェントに対応していますか？', a: 'READMEはClaude Code、Codex、Grok、Cursor（現Grok Build）、GitHub Copilot、OpenCode、Amp、Goose、Cline、Qwen Codeなど34種を挙げ、ターミナルで動くエージェントなら利用できるとしています。各エージェントの契約やAPIキーは自分で用意します。' },
           { q: 'Orcaは無料のオープンソースですか？', a: 'はい。OrcaはMITライセンスで、公式サイトも無料かつオープンソースと説明しています。有料プランは見つかりませんでした。支払いはエージェント提供元と、クラウドVMを使う場合は自分のクラウド事業者に対して発生します。' },
           { q: 'Orcaは安全に使えますか？', a: 'ソースコードは公開されており、macOS版は署名と公証済み、Windows版はSignPathで署名されています。ただし、エージェントは既定で権限確認を省略して起動するため、確認が必要な場合はManualに切り替えてください。PromptQuorumはコード監査や通信内容のテストを行っていません。' },
           { q: 'Orca Botsとは何ですか？', a: '独自の記憶を持ち、チャット、Slack、GitHub、Linear、スケジュールから依頼できるエージェントです。選んだコンピューター上でClaude CodeやCodexなどのサインインを使って動くため、利用量はそのプランに計上されます。リリースノートではベータと表記されていました。' },
@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Windows版はコード署名されていますか？', a: 'READMEによると、Windowsのコード署名はSignPath.io経由で提供され、証明書はSignPath Foundationが発行しています。' },
           { q: 'OrcaはLinuxやWindowsで動きますか？', a: 'はい。Linux向けにはx64とarm64のAppImage、DEB、RPMが、Windows向けにはx64とARM64のEXEインストーラーがリリースに含まれます。 LinuxではOrcaのCLIは`orca-ide`としてインストールされます。`orca`という名前はGNOMEのスクリーンリーダーが使用しているためです。' },
           { q: 'Orcaの代替ツールは？', a: 'エージェントのタスクを定期実行するデスクトップ環境なら[MyAgents](/ja/power-local-llm/myagents-review)（macOSとWindows）があります。複数をまとめる環境ではなく単体のエージェントがよい場合は、Orcaでも実行できる[OpenCode](/ja/power-local-llm/opencode-review)や[Goose](/ja/power-local-llm/goose-review)を参照してください。' },
-          { q: 'Orcaはどのくらいの頻度で更新されますか？', a: '頻繁に更新されます。[リリースページ](https://github.com/stablyai/orca/releases)では2026年12月12日のv1.4.308まで安定版が公開されており、1日に複数回の場合もあります。リポジトリは2026年3月17日に作成されました。' },
+          { q: 'Orcaはどのくらいの頻度で更新されますか？', a: '頻繁に更新されます。[リリースページ](https://github.com/stablyai/orca/releases)では2026年12月25日のv1.4.323まで安定版が公開されており、1日に複数回の場合もあります。リポジトリは2026年3月17日に作成されました。' },
         ],
       },
       sources: {
@@ -1138,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'ダウンロードリンク、対応エージェント、会社情報のフッター（Stably AI、サンフランシスコ）を掲載した公式ウェブサイト。' },
           { url: 'https://github.com/stablyai/orca', title: 'GitHubのOrca', description: 'ソースコードのリポジトリ：README、MITライセンス、スター数、対応プラットフォームとインストール手順。' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: '現行バージョン（1.4.308）、公開日、各プラットフォームのリリースファイルを確認できます。' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: '現行バージョン（1.4.323）、公開日、各プラットフォームのリリースファイルを確認できます。' },
           { url: 'https://orca.dev/privacy', title: 'Orcaのプライバシーポリシー', description: '収集するデータ、任意のテレメトリー、リレーのインフラ、会社の住所を説明。' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'OrcaリポジトリのAPI', description: 'ライセンス、作成日、最終プッシュ、スター数を機械可読で確認。' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Orca Botsのドキュメント', description: 'ボットの実行場所、起動条件、Orca Cloudを経由するデータ。' },
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca好用吗',
       'orca 安全性',
     ],
-    leadAnswerBlock: `**Orca 是 Stably AI 在 [orca.dev](https://orca.dev) 提供的免费开源（MIT）桌面“Agent IDE”，可在 macOS、Windows 和 Linux 上并行运行多个 CLI 编程 Agent，每个 Agent 使用独立的 git worktree。** 它与你已经订阅的 Agent（Claude Code、Codex、OpenCode、Grok，以及任何能在终端中运行的 Agent）配合使用，并增加了差异审查、内置浏览器、GitHub 和 Linear 任务以及可选的远程服务器，还提供 iOS 和 Android 配套应用。当前版本为 v1.4.308，Orca Bots 还提供了可以从 Slack、GitHub 或 Linear 调用的 Agent。根据文档，Orca 本身不内置任何 LLM：你连接的 Agent 会把上下文发送给各自的提供方。`,
+    leadAnswerBlock: `**Orca 是 Stably AI 在 [orca.dev](https://orca.dev) 提供的免费开源（MIT）桌面“Agent IDE”，可在 macOS、Windows 和 Linux 上并行运行多个 CLI 编程 Agent，每个 Agent 使用独立的 git worktree。** 它与你已经订阅的 Agent（Claude Code、Codex、OpenCode、Grok，以及任何能在终端中运行的 Agent）配合使用，并增加了差异审查、内置浏览器、GitHub 和 Linear 任务以及可选的远程服务器，还提供 iOS 和 Android 配套应用。当前版本为 v1.4.323，Orca Bots 还提供了可以从 Slack、GitHub 或 Linear 调用的 Agent。根据文档，Orca 本身不内置任何 LLM：你连接的 Agent 会把上下文发送给各自的提供方。`,
     quickAnswerTop: {
       zh: {
         question: 'Orca 是什么，价格如何？',
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '核心思路：围绕 Agent 而不是编辑器构建的 IDE。Agent 在聊天或终端面板中运行，各自处于隔离的 worktree，旁边是差异、浏览器和任务列表',
           '公司：Stably AI。隐私政策称其为 Lovecast Inc. 的经营名称，营业地址位于美国加利福尼亚州旧金山；官网写有“Backed by Y Combinator”',
-          'Agent：README 列出 34 个具名 Agent，包括 Claude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Goose 和 Qwen Code，并称任何 CLI Agent 都可使用',
+          'Agent：README 列出 34 个具名 Agent，包括 Claude Code、Codex、Grok、Cursor（现名 Grok Build）、GitHub Copilot、OpenCode、Goose 和 Qwen Code，并称任何 CLI Agent 都可使用',
           '它不是什么：Orca 不自带模型，也不托管自己的 Agent，因此 Agent 订阅和 API 密钥是另外的费用',
         ],
         note: '在让 Agent 处理私有仓库之前，请先查看下文的[隐私与数据处理](#orca-privacy)，了解哪些数据会离开你的设备。',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '隐私政策', '获取方式': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { '平台': '源代码（GitHub）', '获取方式': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: '当前版本为 **1.4.308**，最近一次更新为 2026 年 12 月 12 日，依据 [GitHub Releases](https://github.com/stablyai/orca/releases)。不适用停止维护警告。安装指南要求 macOS 13.4 或更高版本。',
+        note: '当前版本为 **1.4.323**，最近一次更新为 2026 年 12 月 25 日，依据 [GitHub Releases](https://github.com/stablyai/orca/releases)。不适用停止维护警告。安装指南要求 macOS 13.4 或更高版本。',
       },
       privacy: {
         id: 'orca-privacy',
@@ -1346,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'Orca 可以使用本地 LLM 吗？', a: 'Orca 本身不行。它不内置 LLM，所查阅的文档也没有本地推理模式；模型在哪里运行取决于你启动的 Agent。[OpenCode](/zh/power-local-llm/opencode-review) 和 [Goose](/zh/power-local-llm/goose-review) 提供了本地模型配置说明。PromptQuorum 未在 Orca 中测试过它们。语音听写是独立功能，可以使用设备端语音模型。' },
-          { q: 'Orca 支持哪些 Agent？', a: 'README 列出 34 个具名 Agent，包括 Claude Code、Codex、Grok、Cursor、GitHub Copilot、OpenCode、Amp、Goose、Cline 和 Qwen Code，并称能在终端运行的 Agent 都可使用。各 Agent 的订阅或密钥由你自己提供。' },
+          { q: 'Orca 支持哪些 Agent？', a: 'README 列出 34 个具名 Agent，包括 Claude Code、Codex、Grok、Cursor（现名 Grok Build）、GitHub Copilot、OpenCode、Amp、Goose、Cline 和 Qwen Code，并称能在终端运行的 Agent 都可使用。各 Agent 的订阅或密钥由你自己提供。' },
           { q: 'Orca 是免费开源的吗？', a: '是的。Orca 采用 MIT 许可证，官网称其免费开源，未发现付费档位。费用来自你的 Agent 提供商；如使用云端虚拟机，还需向自己的云服务商付费。' },
           { q: 'Orca 安全性如何，可以放心使用吗？', a: '源代码公开，macOS 版本已签名并公证，Windows 版本通过 SignPath 签名。需要注意的是，Agent 默认跳过权限确认启动；如需逐项确认，请切换为 Manual。PromptQuorum 没有审计代码，也没有测试应用实际传输的内容。' },
           { q: '什么是 Orca Bots？', a: 'Bots 是带有独立记忆的 Agent，可通过聊天、Slack、GitHub、Linear 或定时任务向它布置工作。它们在你指定的电脑上使用你的 Claude Code、Codex 等账户运行，用量计入相应套餐。发布说明中曾标注为 Beta。' },
@@ -1357,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Windows 版本有代码签名吗？', a: '根据 README，Windows 代码签名通过 SignPath.io 提供，证书由 SignPath Foundation 颁发。' },
           { q: 'Orca 支持 Linux 和 Windows 吗？', a: '支持。发布版本包含 Linux x64 与 arm64 的 AppImage、DEB 和 RPM，以及 Windows x64 与 ARM64 的 EXE 安装程序。 在 Linux 上，Orca CLI 以 `orca-ide` 安装，因为 GNOME 屏幕阅读器已占用 `orca` 这个名称。' },
           { q: 'Orca 有哪些替代方案？', a: '如果需要可定时执行 Agent 任务的桌面工作台，可看 [MyAgents](/zh/power-local-llm/myagents-review)（macOS 和 Windows，内置飞书接入）。如果只想要单个 Agent，可看 [OpenCode](/zh/power-local-llm/opencode-review) 或 [Goose](/zh/power-local-llm/goose-review)，它们也能在 Orca 中运行。' },
-          { q: 'Orca 的更新频率如何？', a: '更新频繁。[发布页](https://github.com/stablyai/orca/releases)显示稳定版已更新到 2026 年 12 月 12 日的 v1.4.308，有时一天多个版本；仓库创建于 2026 年 3 月 17 日。' },
+          { q: 'Orca 的更新频率如何？', a: '更新频繁。[发布页](https://github.com/stablyai/orca/releases)显示稳定版已更新到 2026 年 12 月 25 日的 v1.4.323，有时一天多个版本；仓库创建于 2026 年 3 月 17 日。' },
         ],
       },
       sources: {
@@ -1366,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: '官方网站，含下载链接、支持的 Agent 以及公司页脚（Stably AI，旧金山）。' },
           { url: 'https://github.com/stablyai/orca', title: 'GitHub 上的 Orca', description: '源代码仓库：README、MIT 许可证、星标数、平台与安装说明。' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: '确认当前版本（1.4.308）、发布日期以及各平台的发布资源。' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: '确认当前版本（1.4.323）、发布日期以及各平台的发布资源。' },
           { url: 'https://orca.dev/privacy', title: 'Orca 隐私政策', description: '说明收集的数据、可选遥测、中继基础设施和公司地址。' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'Orca 仓库 API', description: '以机器可读方式确认许可证、创建日期、最近一次推送和星标数。' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Orca Bots 文档', description: 'Bot 的运行位置、触发方式，以及经过 Orca Cloud 的数据。' },
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca terminal',
       'orca bots',
     ],
-    leadAnswerBlock: `**O Orca é uma «IDE de agentes» de desktop gratuita e de código aberto (MIT) da Stably AI, em [orca.dev](https://orca.dev), que executa muitos agentes de programação CLI em paralelo, cada um em seu próprio git worktree, no macOS, Windows e Linux.** Ele funciona com os agentes pelos quais você já paga (Claude Code, Codex, OpenCode, Grok e qualquer outro agente que rode em um terminal) e acrescenta revisão de diffs, um navegador embutido, tarefas do GitHub e do Linear e servidores remotos opcionais, com apps complementares para iOS e Android. A versão atual é a v1.4.308, e os Orca Bots adicionam agentes que você pode acionar pelo Slack, GitHub ou Linear. Segundo a documentação, o Orca não inclui nenhum LLM próprio: os agentes que você conecta enviam seu contexto aos provedores deles.`,
+    leadAnswerBlock: `**O Orca é uma «IDE de agentes» de desktop gratuita e de código aberto (MIT) da Stably AI, em [orca.dev](https://orca.dev), que executa muitos agentes de programação CLI em paralelo, cada um em seu próprio git worktree, no macOS, Windows e Linux.** Ele funciona com os agentes pelos quais você já paga (Claude Code, Codex, OpenCode, Grok e qualquer outro agente que rode em um terminal) e acrescenta revisão de diffs, um navegador embutido, tarefas do GitHub e do Linear e servidores remotos opcionais, com apps complementares para iOS e Android. A versão atual é a v1.4.323, e os Orca Bots adicionam agentes que você pode acionar pelo Slack, GitHub ou Linear. Segundo a documentação, o Orca não inclui nenhum LLM próprio: os agentes que você conecta enviam seu contexto aos provedores deles.`,
     quickAnswerTop: {
       pt: {
         question: 'O que é o Orca e quanto custa?',
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Ideia central: uma IDE construída em torno de agentes, e não de um editor. Os agentes rodam em painéis de chat ou terminal, cada um em um worktree isolado, ao lado de diffs, um navegador e listas de tarefas',
           'Empresa: Stably AI, nome comercial da Lovecast Inc., com endereço comercial em San Francisco (Califórnia) segundo a política de privacidade; o site informa "Backed by Y Combinator"',
-          'Agentes: o README cita 34, entre eles Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose e Qwen Code, e diz que qualquer agente de CLI funciona',
+          'Agentes: o README cita 34, entre eles Claude Code, Codex, Grok, Cursor (agora Grok Build), GitHub Copilot, OpenCode, Goose e Qwen Code, e diz que qualquer agente de CLI funciona',
           'O que ele não é: o Orca não traz nenhum LLM nem hospeda agentes próprios, então assinaturas de agentes e chaves de API são um custo à parte',
         ],
         note: 'Veja [Privacidade e tratamento de dados](#orca-privacy) abaixo para saber o que sai do seu computador antes de apontar um agente para um repositório privado.',
@@ -1502,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Política de privacidade', 'Como obter': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'Plataforma': 'Código-fonte (GitHub)', 'Como obter': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: 'A versão atual é a **1.4.308** e a última atualização é de 12 de dezembro de 2026, segundo o [GitHub Releases](https://github.com/stablyai/orca/releases). Não há aviso de projeto inativo. O guia de instalação exige macOS 13.4 ou mais recente.',
+        note: 'A versão atual é a **1.4.323** e a última atualização é de 25 de dezembro de 2026, segundo o [GitHub Releases](https://github.com/stablyai/orca/releases). Não há aviso de projeto inativo. O guia de instalação exige macOS 13.4 ou mais recente.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -1573,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O Orca pode usar LLMs locais?', a: 'Não sozinho. O Orca não inclui nenhum LLM e a documentação consultada não descreve um modo de inferência local; onde o modelo roda depende do agente iniciado. [OpenCode](/pt/power-local-llm/opencode-review) e [Goose](/pt/power-local-llm/goose-review) documentam configurações com modelos locais. A PromptQuorum não os testou dentro do Orca. O ditado por voz é separado e pode usar modelos de fala no próprio dispositivo.' },
-          { q: 'Com quais agentes o Orca funciona?', a: 'O README cita 34 agentes, entre eles Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline e Qwen Code, e diz que qualquer agente que rode em um terminal funciona. Você fornece a assinatura ou chave de cada agente.' },
+          { q: 'Com quais agentes o Orca funciona?', a: 'O README cita 34 agentes, entre eles Claude Code, Codex, Grok, Cursor (agora Grok Build), GitHub Copilot, OpenCode, Amp, Goose, Cline e Qwen Code, e diz que qualquer agente que rode em um terminal funciona. Você fornece a assinatura ou chave de cada agente.' },
           { q: 'O Orca é gratuito e de código aberto?', a: 'Sim. O Orca usa licença MIT e o site o apresenta como gratuito e de código aberto. Nenhum plano pago do Orca foi encontrado. Você paga seus provedores de agentes e, se usar uma VM, o seu provedor de nuvem.' },
           { q: 'É seguro usar o Orca?', a: 'O código é público, as versões para macOS são assinadas e notarizadas e as de Windows são assinadas via SignPath. Observe que os agentes iniciam por padrão ignorando permissões; mude para Manual se quiser confirmações. A PromptQuorum não auditou o código nem testou o que o app transmite.' },
           { q: 'O que são os Orca Bots?', a: 'São agentes com memória própria que você aciona por chat, Slack, GitHub, Linear ou agendamento. Eles rodam no computador que você escolher com sua conta do Claude Code, Codex ou outro agente, então o trabalho conta nesse plano. As notas de versão os marcavam como Beta.' },
@@ -1584,7 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'As versões para Windows são assinadas digitalmente?', a: 'Segundo o README, a assinatura de código do Windows é feita via SignPath.io, com um certificado emitido pela SignPath Foundation.' },
           { q: 'O Orca roda no Linux e no Windows?', a: 'Sim. As versões incluem pacotes AppImage, DEB e RPM para Linux x64 e arm64 e instaladores EXE para Windows x64 e ARM64. No Linux, a CLI do Orca é instalada como `orca-ide`, porque o leitor de tela do GNOME já usa o nome `orca`.' },
           { q: 'Quais são as alternativas ao Orca?', a: 'Para um ambiente de desktop que agenda tarefas de agentes, veja o [MyAgents](/pt/power-local-llm/myagents-review) (macOS e Windows). Se você quer um único agente em vez de um espaço para vários, veja o [OpenCode](/pt/power-local-llm/opencode-review) ou o [Goose](/pt/power-local-llm/goose-review), que o Orca também pode executar.' },
-          { q: 'Com que frequência o Orca é atualizado?', a: 'Com frequência. A [página de releases](https://github.com/stablyai/orca/releases) mostra versões estáveis até a v1.4.308 de 12 de dezembro de 2026, às vezes várias por dia; o repositório foi criado em 17 de março de 2026.' },
+          { q: 'Com que frequência o Orca é atualizado?', a: 'Com frequência. A [página de releases](https://github.com/stablyai/orca/releases) mostra versões estáveis até a v1.4.323 de 25 de dezembro de 2026, às vezes várias por dia; o repositório foi criado em 17 de março de 2026.' },
         ],
       },
       sources: {
@@ -1593,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'Site oficial com os links de download, os agentes compatíveis e o rodapé da empresa (Stably AI, San Francisco).' },
           { url: 'https://github.com/stablyai/orca', title: 'Orca no GitHub', description: 'Repositório de código-fonte: README, licença MIT, número de estrelas, plataformas e instruções de instalação.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirma a versão atual (1.4.308), a data de publicação e os arquivos por plataforma.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'Confirma a versão atual (1.4.323), a data de publicação e os arquivos por plataforma.' },
           { url: 'https://orca.dev/privacy', title: 'Política de privacidade do Orca', description: 'Descreve os dados coletados, a telemetria opcional, a infraestrutura de relay e o endereço da empresa.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'API do repositório do Orca', description: 'Confirmação legível por máquina da licença, da data de criação, do último push e do número de estrelas.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Documentação dos Orca Bots', description: 'Onde os bots rodam, seus gatilhos e o que passa pelo Orca Cloud.' },
@@ -1642,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Orca LLM محلي',
       'orca bots',
     ],
-    leadAnswerBlock: `**Orca هو «IDE للوكلاء» لسطح المكتب، مجاني ومفتوح المصدر (MIT)، من Stably AI على [orca.dev](https://orca.dev)، ويشغّل عدة وكلاء برمجة CLI بالتوازي، كلٌّ في git worktree خاص به، على macOS وWindows وLinux.** يعمل مع الوكلاء الذين تدفع مقابلهم بالفعل (Claude Code وCodex وOpenCode وGrok وأي وكيل آخر يعمل في الطرفية)، ويضيف مراجعة الفروق ومتصفحًا مدمجًا ومهام GitHub وLinear وخوادم بعيدة اختيارية، مع تطبيقين مرافقين لنظامي iOS وAndroid. الإصدار الحالي هو v1.4.308، وتضيف Orca Bots وكلاء يمكنك تكليفهم من Slack أو GitHub أو Linear. ووفق التوثيق، لا يتضمن Orca أي LLM خاص به: فالوكلاء الذين توصلهم يرسلون سياقك إلى مزوديهم.`,
+    leadAnswerBlock: `**Orca هو «IDE للوكلاء» لسطح المكتب، مجاني ومفتوح المصدر (MIT)، من Stably AI على [orca.dev](https://orca.dev)، ويشغّل عدة وكلاء برمجة CLI بالتوازي، كلٌّ في git worktree خاص به، على macOS وWindows وLinux.** يعمل مع الوكلاء الذين تدفع مقابلهم بالفعل (Claude Code وCodex وOpenCode وGrok وأي وكيل آخر يعمل في الطرفية)، ويضيف مراجعة الفروق ومتصفحًا مدمجًا ومهام GitHub وLinear وخوادم بعيدة اختيارية، مع تطبيقين مرافقين لنظامي iOS وAndroid. الإصدار الحالي هو v1.4.323، وتضيف Orca Bots وكلاء يمكنك تكليفهم من Slack أو GitHub أو Linear. ووفق التوثيق، لا يتضمن Orca أي LLM خاص به: فالوكلاء الذين توصلهم يرسلون سياقك إلى مزوديهم.`,
     quickAnswerTop: {
       ar: {
         question: 'ما هو Orca وكم يكلّف؟',
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الفكرة الأساسية: بيئة IDE مبنية حول الوكلاء لا حول محرر. يعمل الوكلاء في لوحات دردشة أو طرفية، كلٌّ في worktree معزول، بجوار الفروق والمتصفح وقوائم المهام',
           'الشركة: Stably AI، وهي الاسم التجاري لشركة Lovecast Inc. بعنوان عمل في سان فرانسيسكو بكاليفورنيا وفق سياسة الخصوصية؛ ويذكر الموقع «Backed by Y Combinator»',
-          'الوكلاء: يذكر ملف README ‏34 وكيلاً بالاسم، منهم Claude Code وCodex وGrok وCursor وGitHub Copilot وOpenCode وGoose وQwen Code، ويقول إن أي وكيل CLI يعمل',
+          'الوكلاء: يذكر ملف README ‏34 وكيلاً بالاسم، منهم Claude Code وCodex وGrok وCursor (أصبح اسمه Grok Build) وGitHub Copilot وOpenCode وGoose وQwen Code، ويقول إن أي وكيل CLI يعمل',
           'ما ليس عليه: لا يأتي Orca بأي LLM ولا يستضيف وكلاء خاصين به، لذا فاشتراكات الوكلاء ومفاتيح API تكلفة منفصلة',
         ],
         note: 'راجع [الخصوصية ومعالجة البيانات](#orca-privacy) أدناه لمعرفة ما يغادر جهازك قبل توجيه وكيل إلى مستودع خاص.',
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'سياسة الخصوصية', 'طريقة الحصول عليه': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { 'المنصة': 'الشيفرة المصدرية (GitHub)', 'طريقة الحصول عليه': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: 'الإصدار الحالي هو **1.4.308** وآخر تحديث بتاريخ 12 ديسمبر 2026 وفق [GitHub Releases](https://github.com/stablyai/orca/releases). لا ينطبق تحذير المشروع المتوقف. ويشترط دليل التثبيت macOS 13.4 أو أحدث.',
+        note: 'الإصدار الحالي هو **1.4.323** وآخر تحديث بتاريخ 25 ديسمبر 2026 وفق [GitHub Releases](https://github.com/stablyai/orca/releases). لا ينطبق تحذير المشروع المتوقف. ويشترط دليل التثبيت macOS 13.4 أو أحدث.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -1800,7 +1800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل يمكن لـ Orca استخدام نماذج LLM محلية؟', a: 'ليس بمفرده. لا يتضمن Orca أي LLM، ولا يصف التوثيق الذي راجعناه وضعاً للاستدلال المحلي؛ ومكان تشغيل النموذج يعتمد على الوكيل الذي تشغّله. يوثّق [OpenCode](/ar/power-local-llm/opencode-review) و[Goose](/ar/power-local-llm/goose-review) إعدادات للنماذج المحلية. لم تختبرها PromptQuorum داخل Orca. أما الإملاء الصوتي فميزة منفصلة يمكنها استخدام نماذج كلام على الجهاز.' },
-          { q: 'ما الوكلاء الذين يعمل معهم Orca؟', a: 'يذكر README ‏34 وكيلاً بالاسم، منهم Claude Code وCodex وGrok وCursor وGitHub Copilot وOpenCode وAmp وGoose وCline وQwen Code، ويقول إن أي وكيل يعمل في الطرفية يصلح. وعليك توفير اشتراك كل وكيل أو مفتاحه.' },
+          { q: 'ما الوكلاء الذين يعمل معهم Orca؟', a: 'يذكر README ‏34 وكيلاً بالاسم، منهم Claude Code وCodex وGrok وCursor (أصبح اسمه Grok Build) وGitHub Copilot وOpenCode وAmp وGoose وCline وQwen Code، ويقول إن أي وكيل يعمل في الطرفية يصلح. وعليك توفير اشتراك كل وكيل أو مفتاحه.' },
           { q: 'هل Orca مجاني ومفتوح المصدر؟', a: 'نعم. Orca مرخّص برخصة MIT ويصفه الموقع بأنه مجاني ومفتوح المصدر، ولم يُعثر على خطة مدفوعة. تدفع لمزودي الوكلاء، ولمزود السحابة لديك إن استخدمت جهازاً افتراضياً.' },
           { q: 'هل استخدام Orca آمن؟', a: 'الشفرة المصدرية علنية، وإصدارات macOS موقّعة وموثّقة، وإصدارات Windows موقّعة عبر SignPath. لكن الوكلاء يبدأون افتراضياً بتجاوز طلبات الإذن، فاختر Manual إن أردت التأكيد. لم تدقق PromptQuorum الشفرة ولم تختبر ما يرسله التطبيق.' },
           { q: 'ما هي Orca Bots؟', a: 'وكلاء لهم ذاكرتهم الخاصة تكلّفهم عبر الدردشة أو Slack أو GitHub أو Linear أو وفق جدول. تعمل على الحاسوب الذي تختاره بحساب Claude Code أو Codex أو غيره، فيُحتسب عملها من تلك الخطة. ووسمتها ملاحظات الإصدار بأنها Beta.' },
@@ -1811,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل إصدارات Windows موقَّعة رقميًا؟', a: 'يقول README إن توقيع الشيفرة لنظام Windows يتم عبر SignPath.io، بشهادة صادرة عن SignPath Foundation.' },
           { q: 'هل يعمل Orca على Linux وWindows؟', a: 'نعم. تتضمن الإصدارات حزم AppImage وDEB وRPM لنظام Linux بمعماريتي x64 وarm64، ومثبّتات EXE لنظام Windows بمعماريتي x64 وARM64. وعلى Linux تُثبَّت واجهة أوامر Orca باسم `orca-ide`، لأن قارئ الشاشة في GNOME يستخدم الاسم `orca`.' },
           { q: 'ما بدائل Orca؟', a: 'لبيئة سطح مكتب تجدول مهام الوكلاء انظر [MyAgents](/ar/power-local-llm/myagents-review) (لنظامي macOS وWindows). وإن أردت وكيلاً واحداً بدلاً من مساحة لعدة وكلاء، فانظر [OpenCode](/ar/power-local-llm/opencode-review) أو [Goose](/ar/power-local-llm/goose-review)، ويمكن لـ Orca تشغيلهما أيضاً.' },
-          { q: 'كم مرة يُحدَّث Orca؟', a: 'كثيراً. تُظهر [صفحة الإصدارات](https://github.com/stablyai/orca/releases) إصدارات مستقرة حتى v1.4.308 بتاريخ 12 ديسمبر 2026، أحياناً عدة إصدارات في اليوم، وأُنشئ المستودع في 17 مارس 2026.' },
+          { q: 'كم مرة يُحدَّث Orca؟', a: 'كثيراً. تُظهر [صفحة الإصدارات](https://github.com/stablyai/orca/releases) إصدارات مستقرة حتى v1.4.323 بتاريخ 25 ديسمبر 2026، أحياناً عدة إصدارات في اليوم، وأُنشئ المستودع في 17 مارس 2026.' },
         ],
       },
       sources: {
@@ -1820,7 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: 'الموقع الرسمي مع روابط التنزيل والوكلاء المدعومين وتذييل الشركة (Stably AI، سان فرانسيسكو).' },
           { url: 'https://github.com/stablyai/orca', title: 'Orca على GitHub', description: 'مستودع الشيفرة المصدرية: README وترخيص MIT وعدد النجوم والمنصات وتعليمات التثبيت.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'يؤكد الإصدار الحالي (1.4.308) وتاريخ نشره وملفات كل منصة.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: 'يؤكد الإصدار الحالي (1.4.323) وتاريخ نشره وملفات كل منصة.' },
           { url: 'https://orca.dev/privacy', title: 'سياسة خصوصية Orca', description: 'تصف البيانات المجمَّعة والقياس عن بُعد الاختياري وبنية الترحيل وعنوان الشركة.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'واجهة API لمستودع Orca', description: 'تأكيد مقروء آليًا للترخيص وتاريخ الإنشاء وآخر push وعدد النجوم.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'توثيق Orca Bots', description: 'أين تعمل البوتات ومحفزاتها وما يمر عبر Orca Cloud.' },
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orca 무료',
       'orca 원격 서버',
     ],
-    leadAnswerBlock: `**Orca는 Stably AI가 [orca.dev](https://orca.dev)에서 제공하는 무료 오픈소스(MIT) 데스크톱 "에이전트 IDE"로, macOS, Windows, Linux에서 여러 CLI 코딩 에이전트를 각각 전용 git worktree에서 병렬로 실행합니다.** 이미 구독 중인 에이전트(Claude Code, Codex, OpenCode, Grok, 그리고 터미널에서 실행되는 모든 에이전트)와 함께 사용하며, diff 리뷰, 내장 브라우저, GitHub 및 Linear 작업, 선택형 원격 서버를 더하고 iOS와 Android용 동반 앱도 제공합니다. 현재 릴리스는 v1.4.308이며, Orca Bots로 Slack, GitHub, Linear에서 작업을 요청할 수 있는 에이전트도 추가되었습니다. 문서에 따르면 Orca 자체에는 LLM이 내장되어 있지 않으며, 연결한 에이전트가 컨텍스트를 각자의 제공업체로 전송합니다.`,
+    leadAnswerBlock: `**Orca는 Stably AI가 [orca.dev](https://orca.dev)에서 제공하는 무료 오픈소스(MIT) 데스크톱 "에이전트 IDE"로, macOS, Windows, Linux에서 여러 CLI 코딩 에이전트를 각각 전용 git worktree에서 병렬로 실행합니다.** 이미 구독 중인 에이전트(Claude Code, Codex, OpenCode, Grok, 그리고 터미널에서 실행되는 모든 에이전트)와 함께 사용하며, diff 리뷰, 내장 브라우저, GitHub 및 Linear 작업, 선택형 원격 서버를 더하고 iOS와 Android용 동반 앱도 제공합니다. 현재 릴리스는 v1.4.323이며, Orca Bots로 Slack, GitHub, Linear에서 작업을 요청할 수 있는 에이전트도 추가되었습니다. 문서에 따르면 Orca 자체에는 LLM이 내장되어 있지 않으며, 연결한 에이전트가 컨텍스트를 각자의 제공업체로 전송합니다.`,
     quickAnswerTop: {
       ko: {
         question: 'Orca는 무엇이며 비용은 얼마입니까?',
@@ -1921,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '핵심 아이디어: 에디터가 아니라 에이전트를 중심으로 만든 IDE입니다. 에이전트는 채팅 또는 터미널 패널에서 각각 격리된 worktree 안에서 실행되며, diff, 브라우저, 작업 목록과 나란히 표시됩니다',
           '회사: Stably AI. 개인정보 처리방침에 따르면 Lovecast Inc.의 상호이며 사업장 주소는 캘리포니아주 샌프란시스코입니다. 웹사이트에는 "Backed by Y Combinator"라고 되어 있습니다',
-          '에이전트: README는 Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Goose, Qwen Code 등 34개를 명시하며 모든 CLI 에이전트가 작동한다고 설명합니다',
+          '에이전트: README는 Claude Code, Codex, Grok, Cursor(현 Grok Build), GitHub Copilot, OpenCode, Goose, Qwen Code 등 34개를 명시하며 모든 CLI 에이전트가 작동한다고 설명합니다',
           '아닌 것: Orca는 모델을 제공하지 않고 자체 에이전트를 호스팅하지도 않으므로 에이전트 구독과 API 키는 별도 비용입니다',
         ],
         note: '비공개 저장소에 에이전트를 연결하기 전에, 어떤 데이터가 컴퓨터 밖으로 나가는지 아래의 [개인정보 및 데이터 처리](#orca-privacy)에서 확인하십시오.',
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '개인정보 처리방침', '받는 방법': '[orca.dev/privacy](https://orca.dev/privacy)' },
           { '플랫폼': '소스 코드(GitHub)', '받는 방법': '[github.com/stablyai/orca](https://github.com/stablyai/orca)' },
         ],
-        note: '현재 버전은 **1.4.308**이며 마지막 업데이트는 2026년 12월 12일입니다([GitHub Releases](https://github.com/stablyai/orca/releases)). 유지보수 중단 경고는 해당되지 않습니다. 설치 가이드는 macOS 13.4 이상을 요구합니다.',
+        note: '현재 버전은 **1.4.323**이며 마지막 업데이트는 2026년 12월 25일입니다([GitHub Releases](https://github.com/stablyai/orca/releases)). 유지보수 중단 경고는 해당되지 않습니다. 설치 가이드는 macOS 13.4 이상을 요구합니다.',
       },
       privacy: {
         id: 'orca-privacy',
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: 'Orca에서 로컬 LLM을 사용할 수 있습니까?', a: 'Orca 자체로는 불가능합니다. LLM이 내장되어 있지 않고, 확인한 문서에 로컬 추론 모드 설명이 없습니다. 모델이 실행되는 위치는 실행하는 에이전트에 따라 다릅니다. [OpenCode](/ko/power-local-llm/opencode-review)와 [Goose](/ko/power-local-llm/goose-review)는 로컬 모델 설정 방법을 문서화하고 있습니다. PromptQuorum은 Orca 안에서 이를 테스트하지 않았습니다. 음성 받아쓰기는 별도 기능이며 기기 내 음성 모델을 사용할 수 있습니다.' },
-          { q: 'Orca는 어떤 에이전트를 지원합니까?', a: 'README는 Claude Code, Codex, Grok, Cursor, GitHub Copilot, OpenCode, Amp, Goose, Cline, Qwen Code 등 34개를 명시하며, 터미널에서 실행되는 에이전트라면 작동한다고 설명합니다. 각 에이전트의 구독이나 키는 직접 준비해야 합니다.' },
+          { q: 'Orca는 어떤 에이전트를 지원합니까?', a: 'README는 Claude Code, Codex, Grok, Cursor(현 Grok Build), GitHub Copilot, OpenCode, Amp, Goose, Cline, Qwen Code 등 34개를 명시하며, 터미널에서 실행되는 에이전트라면 작동한다고 설명합니다. 각 에이전트의 구독이나 키는 직접 준비해야 합니다.' },
           { q: 'Orca는 무료 오픈소스입니까?', a: '그렇습니다. Orca는 MIT 라이선스이며 웹사이트는 무료 오픈소스라고 설명합니다. 유료 요금제는 확인되지 않았습니다. 비용은 에이전트 제공업체에, 클라우드 VM을 쓰면 본인의 클라우드 업체에도 지불합니다.' },
           { q: 'Orca는 안전하게 사용할 수 있습니까?', a: '소스 코드가 공개되어 있고 macOS 빌드는 서명 및 공증되었으며 Windows 빌드는 SignPath로 서명됩니다. 다만 에이전트가 기본적으로 권한 확인을 건너뛰고 시작하므로, 확인이 필요하면 Manual로 바꾸십시오. PromptQuorum은 코드를 감사하거나 앱의 전송 내용을 테스트하지 않았습니다.' },
           { q: 'Orca Bots란 무엇입니까?', a: '자체 메모리를 가진 에이전트로, 채팅, Slack, GitHub, Linear 또는 일정으로 작업을 맡깁니다. 선택한 컴퓨터에서 Claude Code, Codex 등의 로그인으로 실행되므로 사용량은 해당 요금제에 포함됩니다. 릴리스 노트에는 베타로 표시되었습니다.' },
@@ -2039,7 +2039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Windows 빌드는 코드 서명되어 있습니까?', a: 'README에 따르면 Windows 코드 서명은 SignPath.io를 통해 제공되며 인증서는 SignPath Foundation이 발급합니다.' },
           { q: 'Orca는 Linux와 Windows에서 실행됩니까?', a: '그렇습니다. 릴리스에는 Linux x64 및 arm64용 AppImage, DEB, RPM과 Windows x64 및 ARM64용 EXE 설치 파일이 포함됩니다. Linux에서는 GNOME 화면 읽기 프로그램이 이미 `orca`라는 이름을 사용하므로 Orca CLI가 `orca-ide`로 설치됩니다.' },
           { q: 'Orca의 대안은 무엇입니까?', a: '에이전트 작업을 예약하는 데스크톱 환경이 필요하면 [MyAgents](/ko/power-local-llm/myagents-review)(macOS, Windows)를 참고하십시오. 여러 개를 묶는 환경이 아니라 단일 에이전트를 원하면 Orca에서도 실행할 수 있는 [OpenCode](/ko/power-local-llm/opencode-review)나 [Goose](/ko/power-local-llm/goose-review)를 살펴보십시오.' },
-          { q: 'Orca는 얼마나 자주 업데이트됩니까?', a: '자주 업데이트됩니다. [릴리스 페이지](https://github.com/stablyai/orca/releases)에는 2026년 12월 12일의 v1.4.308까지 안정판이 올라와 있고 하루에 여러 번인 경우도 있습니다. 저장소는 2026년 3월 17일에 생성되었습니다.' },
+          { q: 'Orca는 얼마나 자주 업데이트됩니까?', a: '자주 업데이트됩니다. [릴리스 페이지](https://github.com/stablyai/orca/releases)에는 2026년 12월 25일의 v1.4.323까지 안정판이 올라와 있고 하루에 여러 번인 경우도 있습니다. 저장소는 2026년 3월 17일에 생성되었습니다.' },
         ],
       },
       sources: {
@@ -2048,7 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://orca.dev', title: 'Orca', description: '다운로드 링크, 지원 에이전트, 회사 푸터(Stably AI, 샌프란시스코)가 있는 공식 웹사이트.' },
           { url: 'https://github.com/stablyai/orca', title: 'GitHub의 Orca', description: '소스 코드 저장소: README, MIT 라이선스, 스타 수, 플랫폼 및 설치 안내.' },
-          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: '현재 버전(1.4.308), 게시일, 플랫폼별 릴리스 파일을 확인합니다.' },
+          { url: 'https://github.com/stablyai/orca/releases', title: 'Orca GitHub Releases', description: '현재 버전(1.4.323), 게시일, 플랫폼별 릴리스 파일을 확인합니다.' },
           { url: 'https://orca.dev/privacy', title: 'Orca 개인정보 처리방침', description: '수집 데이터, 선택형 텔레메트리, 릴레이 인프라, 회사 주소를 설명.' },
           { url: 'https://api.github.com/repos/stablyai/orca', title: 'Orca 저장소 API', description: '라이선스, 생성일, 마지막 푸시, 스타 수를 기계 판독 형태로 확인.' },
           { url: 'https://orca.dev/docs/bots/security', title: 'Orca Bots 문서', description: '봇 실행 위치, 트리거, Orca Cloud를 거치는 데이터.' },

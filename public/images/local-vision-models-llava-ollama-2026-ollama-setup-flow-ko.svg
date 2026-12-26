@@ -14,7 +14,7 @@
   <text x="230" y="117" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
   <text x="230" y="152" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">비전 모델 다운로드</text>
   <text x="230" y="170" font-family="'SF Mono', Monaco, monospace" font-size="9.5" fill="#49454F" text-anchor="middle">ollama pull</text>
-  <text x="230" y="184" font-family="'SF Mono', Monaco, monospace" font-size="9.5" fill="#49454F" text-anchor="middle">llama3.2-vision</text>
+  <text x="230" y="184" font-family="'SF Mono', Monaco, monospace" font-size="7.5" fill="#49454F" text-anchor="middle">gemma4:e4b-it-q4_K_M</text>
 
   <text x="287" y="117" font-size="18" fill="#6750A4" text-anchor="middle">→</text>
 
@@ -22,7 +22,7 @@
   <text x="370" y="117" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
   <text x="370" y="152" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">CLI로 실행</text>
   <text x="370" y="170" font-family="'SF Mono', Monaco, monospace" font-size="9.5" fill="#49454F" text-anchor="middle">ollama run ...</text>
-  <text x="370" y="184" font-family="'SF Mono', Monaco, monospace" font-size="9.5" fill="#49454F" text-anchor="middle">--image photo.jpg</text>
+  <text x="370" y="184" font-family="'SF Mono', Monaco, monospace" font-size="9.5" fill="#49454F" text-anchor="middle">/path/photo.jpg</text>
 
   <text x="427" y="117" font-size="18" fill="#6750A4" text-anchor="middle">→</text>
 
@@ -42,7 +42,7 @@
 
   <rect x="40" y="230" width="720" height="70" rx="6" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5"/>
   <text x="60" y="252" font-family="'SF Mono', Monaco, monospace" font-size="10.5" font-weight="600" fill="#1C1B1F">requests.post("http://localhost:11434/api/generate",</text>
-  <text x="80" y="268" font-family="'SF Mono', Monaco, monospace" font-size="10.5" fill="#49454F">json={"model": "llama3.2-vision", "prompt": prompt, "images": [image_b64]})</text>
+  <text x="80" y="268" font-family="'SF Mono', Monaco, monospace" font-size="10.5" fill="#49454F">json={"model": "gemma4:e4b-it-q4_K_M", "prompt": prompt, "images": [image_b64]})</text>
   <text x="60" y="286" font-family="'SF Mono', Monaco, monospace" font-size="10.5" fill="#6750A4">→ response.json()["response"]</text>
 
   <text x="400" y="330" font-family="system-ui, sans-serif" font-size="11.5" fill="#49454F" text-anchor="middle">이 비교의 모든 모델은 단일 `ollama pull` 명령으로 설치됩니다. HTTP API는 base64 이미지를 받아 텍스트를 반환하며 `requests` 외 추가 Python 설정이 필요 없습니다.</text>

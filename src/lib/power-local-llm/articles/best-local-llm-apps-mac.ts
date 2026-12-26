@@ -87,20 +87,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama is the standard for terminal users and developers.** MIT license, macOS 14+, runs on Apple M-series GPUs (Intel Macs are CPU-only), and installs with a disk image or `brew install ollama`.',
           '**Jan is the open-source chat app.** Free desktop app that runs models locally; its README lists macOS 13.6 or later.',
           '**AnythingLLM is the pick for your own documents.** MIT license, desktop installers for Apple Silicon and Intel Macs, built-in document chat.',
-          '**Open WebUI is a browser interface, not a model runner.** It connects to Ollama or other backends; install with Docker or pip.',
+          '**Open WebUI is first a browser interface.** The web server (Docker or pip) connects to Ollama or other backends; the separate Open WebUI Desktop app can also run models with an optional built-in llama.cpp engine.',
           '**Msty and Chatbox are multi-provider chat clients.** Both can use local models and cloud providers, so check the provider setting if privacy matters.',
           '**oMLX is for Apple-native speed.** Apache-2.0 MLX inference server for Apple Silicon with a Mac app; it requires macOS 15 or later.',
-          '**Memory sets the model size, not the app.** Jan\'s README lists about 8 GB of RAM for 3B models and 16 GB for 7B models; any app on this list hits the same limit. On a Mac, macOS keeps at least 8 GB of unified memory for itself, so add 8 GB to these figures.',
+          '**Memory sets the model size, not the app.** Jan\'s README lists about 8 GB of RAM for 3B models and 16 GB for 7B models; any app on this list hits the same limit. These are totals for the whole Mac, macOS included: a 3B model fits an 8–16 GB Mac, and a 7B model needs 16 GB.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Apps compared:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox, Loci.',
-          '**Latest upstream releases:** LM Studio 0.4.31 (9 Dec 2026) · Ollama v0.40.22 (5 Dec 2026) · Jan v0.8.8 (28 Oct 2026) · Open WebUI v0.14.0 (7 Dec 2026) · oMLX v0.8.5 (4 Dec 2026) · AnythingLLM v1.21.0 (11 Dec 2026) · Msty Studio 3.0.2 (8 Dec 2026) · Chatbox v1.25.0 (11 Dec 2026). At this page’s update date, none is more than 3 months old, so no stale warning applies.',
+          '**Apps compared:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; plus Loci, a newer addition listed separately.',
+          '**Latest upstream releases:** LM Studio 0.4.31 (9 Dec 2026) · Ollama v0.40.22 (5 Dec 2026) · Jan v0.8.8 (28 Oct 2026) · Open WebUI v0.14.0 (7 Dec 2026) · oMLX v0.8.5 (4 Dec 2026) · AnythingLLM v1.21.0 (11 Dec 2026) · Msty Studio 3.0.2 (8 Dec 2026) · Chatbox v1.25.0 (11 Dec 2026).',
           '**Apple Silicon only:** LM Studio and oMLX. Intel Macs still run Ollama (CPU-only) and AnythingLLM.',
-          '**Run models on your Mac:** LM Studio, Ollama, Jan, oMLX. **Also offer cloud models or providers:** Jan, Ollama (optional cloud models), Msty, Chatbox, Open WebUI, AnythingLLM.',
+          '**Run models on your Mac:** LM Studio, Ollama, Jan, oMLX, AnythingLLM (built-in engine) and Open WebUI Desktop (optional llama.cpp engine). **Also offer cloud models or providers:** Jan, Ollama (optional cloud models), Msty, Chatbox, Open WebUI, AnythingLLM.',
           '**No benchmarks:** PromptQuorum did not measure tokens per second on Mac for these apps; this guide compares facts from official sources.',
         ],
       },
@@ -146,9 +146,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio is the easiest way to run a model on a Mac with a normal app window.** It includes a model browser, a chat view and a local server mode. Full review: [LM Studio review](/power-local-llm/lm-studio-review).',
         items: [
-          '**What it is:** a free graphical app for running local models; the LM Studio site describes its runtime as MLX and llama.cpp under the hood. It is closed source and free for personal and business use according to the directory record.',
+          '**What it is:** a free graphical app for running local models; the LM Studio site describes its runtime as MLX and llama.cpp under the hood. It is closed source and free for personal and business use.',
           '**Latest release:** 0.4.31, 9 Dec 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).',
-          '**Mac requirement:** Apple Silicon (M1 to M4 listed) and macOS 14 or later, per the LM Studio system requirements page. Intel Macs are not supported.',
+          '**Mac requirement:** any Apple Silicon Mac (the docs list M1 to M4) and macOS 14 or later, per the LM Studio system requirements page. Intel Macs are not supported.',
           '**Best for:** first-time users who want to browse, download and chat without a terminal.',
         ],
       },
@@ -170,9 +170,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan is a free, open-source desktop chat app that runs models locally.** It looks like a chat assistant and downloads models for you. Full review: [Jan review](/power-local-llm/jan-review).',
         items: [
-          '**What it is:** an open-source desktop app (the directory lists an Apache 2.0 variant license) with a macOS universal download.',
+          '**What it is:** an open-source desktop app (Apache 2.0-based license) with a macOS universal download.',
           '**Latest release:** v0.8.8, 28 Oct 2026 ([source](https://github.com/janhq/jan/releases)).',
-          '**Mac requirement:** its README lists macOS 13.6 or later, with about 8 GB of RAM for 3B models and 16 GB for 7B models. On a Mac, macOS keeps at least 8 GB of unified memory for itself, so add 8 GB to these figures.',
+          '**Mac requirement:** its README lists macOS 13.6 or later, with about 8 GB of RAM for 3B models and 16 GB for 7B models. These are totals for the whole Mac, macOS included: a 3B model fits an 8–16 GB Mac, and a 7B model needs 16 GB.',
           '**Best for:** users who want an open-source alternative to a hosted chat assistant.',
         ],
       },
@@ -182,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty is a polished chat app that can talk to local models and to cloud providers in the same window.** It is closed source with a free tier. Full review: [Msty review](/power-local-llm/msty-review).',
         items: [
-          '**What it is:** a desktop chat client by CloudStack, LLC; the changelog is published at msty.ai. The directory lists it as freemium and closed source.',
+          '**What it is:** a desktop chat client by CloudStack, LLC; the changelog is published at msty.ai. It is freemium and closed source.',
           '**Latest release:** Msty Studio 3.0.2, 8 Dec 2026 ([source](https://msty.ai/changelog)).',
           '**Mac requirement:** not published on the pages PromptQuorum checked; confirm on msty.ai before installing.',
           '**Best for:** people who want one interface for several providers and models.',
@@ -204,11 +204,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI: Browser Chat Interface',
         content:
-          '**Open WebUI gives you a ChatGPT-style web interface for local models, but it does not run models itself.** Pair it with Ollama. Full review: [Open WebUI review](/local-llms/open-webui-review). Alternatives: [Best local LLM frontends](/local-llms/best-local-llm-frontends).',
+          '**Open WebUI gives you a ChatGPT-style web interface for local models; the web server version does not run models itself.** Pair it with Ollama, or use Open WebUI Desktop with its optional llama.cpp engine.',
         items: [
           '**What it is:** a self-hosted web app, installed with Docker or pip. Since v0.6.6 it uses a modified BSD-3-Clause license with a branding clause, which the project says is not OSI-approved; it stays free to run.',
           '**Latest release:** v0.14.0, 7 Dec 2026 ([source](https://github.com/open-webui/open-webui/releases)).',
-          '**Mac requirement:** none beyond Docker or Python; any Mac with a browser can open it, and models run in the backend you connect. The project also publishes [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 or later, Apple Silicon and Intel), which installs and runs Open WebUI for you.',
+          '**Mac requirement:** none beyond Docker or Python; any Mac with a browser can open it, and models run in the backend you connect. The project also publishes [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 or later, Apple Silicon and Intel), which installs and runs Open WebUI for you. Desktop also offers an optional built-in llama.cpp engine ([changelog](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**Best for:** a browser interface for one or several users on top of Ollama.',
         ],
       },
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Unified memory is the limit, whichever app you pick.** The app changes the interface, not how much memory a model needs.',
         items: [
-          'Jan\'s README gives a starting guide: about 8 GB of RAM for 3B models, 16 GB for 7B models and 32 GB for 13B models. On a Mac, macOS keeps at least 8 GB of unified memory for itself, so add 8 GB to these figures.',
+          'Jan\'s README gives a starting guide: about 8 GB of RAM for 3B models, 16 GB for 7B models and 32 GB for 13B models. These are totals for the whole Mac, macOS included: a 3B model fits an 8–16 GB Mac, and a 7B model needs 16 GB.',
           'Larger quantized models need more memory; check the model card before downloading, and leave memory free for macOS.',
           'Model format matters too: on Apple Silicon, LM Studio runs both GGUF (llama.cpp) and MLX models, so check which format a model download offers.',
           '**See what is using memory now:** `ollama ps` lists loaded Ollama models; [LLM Radar](/power-local-llm/llm-radar-review), a menu bar monitor we have not tested hands-on, says it shows loaded models across several apps.',
@@ -273,7 +273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Common Mistakes',
         items: [
           '**Installing LM Studio or oMLX on an Intel Mac.** Both require Apple Silicon. Use Ollama (CPU-only on Intel) or AnythingLLM instead.',
-          '**Expecting Open WebUI to run models.** It is only the interface; install Ollama or another backend first.',
+          '**Expecting the Open WebUI web server to run models.** It is only the interface; install Ollama or another backend first, or enable the llama.cpp engine in Open WebUI Desktop.',
           '**Assuming every chat app is fully local.** Jan, Msty, Chatbox, Open WebUI and AnythingLLM can also connect to cloud providers, and Ollama offers optional cloud models; check the model or provider setting before sending private text.',
           '**Downloading a model larger than your memory.** The app will install it, but responses will be slow or fail. Start with a small model and move up.',
           '**Installing five apps with separate model folders.** Each app can store its own copy of the same model; pick one or two apps to save disk space.',
@@ -335,11 +335,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does a local LLM on Mac work offline?',
-            a: 'Yes for the models you have downloaded. LM Studio, Ollama, Jan and oMLX run models on your Mac. Cloud models, cloud providers and web search need an internet connection.',
+            a: 'Yes for the models you have downloaded. LM Studio, Ollama, Jan, oMLX, AnythingLLM (built-in engine) and Open WebUI Desktop (optional llama.cpp engine) can run models on your Mac. Cloud models, cloud providers and web search need an internet connection.',
           },
           {
             q: 'How much RAM do I need?',
-            a: 'It depends on the model, not the app. Jan\'s README suggests about 8 GB of RAM for 3B models and 16 GB for 7B models. On a Mac, macOS keeps at least 8 GB of unified memory for itself, so add 8 GB to these figures. Larger models need more; check each model card.',
+            a: 'It depends on the model, not the app. Jan\'s README suggests about 8 GB of RAM for 3B models and 16 GB for 7B models. These are totals for the whole Mac, macOS included: a 3B model fits an 8–16 GB Mac, and a 7B model needs 16 GB. Larger models need more; check each model card.',
           },
           {
             q: 'Can I run Llama or other LLMs locally on a MacBook Pro?',
@@ -347,7 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What are the best Ollama alternatives on Mac?',
-            a: 'LM Studio if you want a graphical app, Jan if you want an open-source chat app, and oMLX if you want an MLX server on Apple Silicon with macOS 15 or later. Open WebUI is not an alternative on its own, because it needs a model backend.',
+            a: 'LM Studio if you want a graphical app, Jan if you want an open-source chat app, and oMLX if you want an MLX server on Apple Silicon with macOS 15 or later. The Open WebUI web server is not an alternative on its own, because it needs a model backend; Open WebUI Desktop can run models with its optional llama.cpp engine.',
           },
           {
             q: 'Which app is a lightweight local LLM runner for Mac?',
@@ -455,20 +455,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama ist der Standard für Terminal-Nutzer und Entwickler.** MIT-Lizenz, macOS 14+, nutzt die GPU von Apple-M-Chips (Intel-Macs nur CPU) und lässt sich per Disk-Image oder `brew install ollama` installieren.',
           '**Jan ist die Open-Source-Chat-App.** Kostenlose Desktop-App, die Modelle lokal ausführt; laut README ab macOS 13.6.',
           '**AnythingLLM passt für eigene Dokumente.** MIT-Lizenz, Desktop-Installer für Apple Silicon und Intel-Macs, eingebauter Dokumenten-Chat.',
-          '**Open WebUI ist eine Browser-Oberfläche, kein Modell-Runner.** Es verbindet sich mit Ollama oder anderen Backends; Installation mit Docker oder pip.',
+          '**Open WebUI ist in erster Linie eine Browser-Oberfläche.** Der Webserver (Docker oder pip) verbindet sich mit Ollama oder anderen Backends; die separate App Open WebUI Desktop kann Modelle auch mit einer optionalen eingebauten llama.cpp-Engine ausführen.',
           '**Msty und Chatbox sind Chat-Clients für mehrere Anbieter.** Beide können lokale Modelle und Cloud-Anbieter nutzen; prüfen Sie die Anbieter-Einstellung, wenn Datenschutz wichtig ist.',
           '**oMLX ist für Apple-natives Tempo.** Apache-2.0-MLX-Inferenzserver für Apple Silicon mit Mac-App; erfordert macOS 15 oder neuer.',
-          '**Der Arbeitsspeicher bestimmt die Modellgröße, nicht die App.** Das README von Jan nennt etwa 8 GB RAM für 3B-Modelle und 16 GB für 7B-Modelle; jede App dieser Liste stößt an dieselbe Grenze. Auf dem Mac behält macOS mindestens 8 GB Unified Memory für sich, rechnen Sie daher 8 GB auf diese Werte auf.',
+          '**Der Arbeitsspeicher bestimmt die Modellgröße, nicht die App.** Das README von Jan nennt etwa 8 GB RAM für 3B-Modelle und 16 GB für 7B-Modelle; jede App dieser Liste stößt an dieselbe Grenze. Die Werte gelten für den gesamten Mac einschließlich macOS: Ein 3B-Modell passt auf einen Mac mit 8–16 GB, ein 7B-Modell braucht 16 GB.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'Kurzfakten',
         items: [
-          '**Verglichene Apps:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox, Loci.',
-          '**Aktuelle Upstream-Releases:** LM Studio 0.4.31 (9 Dez. 2026) · Ollama v0.40.22 (5 Dez. 2026) · Jan v0.8.8 (28 Okt. 2026) · Open WebUI v0.14.0 (7 Dez. 2026) · oMLX v0.8.5 (4 Dez. 2026) · AnythingLLM v1.21.0 (11 Dez. 2026) · Msty Studio 3.0.2 (8 Dez. 2026) · Chatbox v1.25.0 (11 Dez. 2026). Zum Aktualisierungsdatum dieser Seite ist keines älter als 3 Monate, daher gilt keine Veraltet-Warnung.',
+          '**Verglichene Apps:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; dazu Loci, ein neuerer Eintrag, der separat geführt wird.',
+          '**Aktuelle Upstream-Releases:** LM Studio 0.4.31 (9 Dez. 2026) · Ollama v0.40.22 (5 Dez. 2026) · Jan v0.8.8 (28 Okt. 2026) · Open WebUI v0.14.0 (7 Dez. 2026) · oMLX v0.8.5 (4 Dez. 2026) · AnythingLLM v1.21.0 (11 Dez. 2026) · Msty Studio 3.0.2 (8 Dez. 2026) · Chatbox v1.25.0 (11 Dez. 2026).',
           '**Nur Apple Silicon:** LM Studio und oMLX. Intel-Macs führen weiterhin Ollama (nur CPU) und AnythingLLM aus.',
-          '**Modelle laufen auf Ihrem Mac:** LM Studio, Ollama, Jan, oMLX. **Bieten auch Cloud-Modelle oder -Anbieter:** Jan, Ollama (optionale Cloud-Modelle), Msty, Chatbox, Open WebUI, AnythingLLM.',
+          '**Modelle laufen auf Ihrem Mac:** LM Studio, Ollama, Jan, oMLX, AnythingLLM (eingebaute Engine) und Open WebUI Desktop (optionale llama.cpp-Engine). **Bieten auch Cloud-Modelle oder -Anbieter:** Jan, Ollama (optionale Cloud-Modelle), Msty, Chatbox, Open WebUI, AnythingLLM.',
           '**Keine Benchmarks:** PromptQuorum hat die Token pro Sekunde dieser Apps auf dem Mac nicht gemessen; dieser Leitfaden vergleicht Fakten aus offiziellen Quellen.',
         ],
       },
@@ -514,9 +514,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio ist der einfachste Weg, auf dem Mac ein Modell in einem normalen App-Fenster auszuführen.** Es bietet einen Modellbrowser, eine Chat-Ansicht und einen lokalen Servermodus. Vollständiger Test: [LM-Studio-Review](/de/power-local-llm/lm-studio-review).',
         items: [
-          '**Was es ist:** eine kostenlose grafische App für lokale Modelle; die LM-Studio-Website beschreibt die Runtime als MLX und llama.cpp unter der Haube. Sie ist Closed Source und laut Verzeichniseintrag für private und geschäftliche Nutzung kostenlos.',
+          '**Was es ist:** eine kostenlose grafische App für lokale Modelle; die LM-Studio-Website beschreibt die Runtime als MLX und llama.cpp unter der Haube. Sie ist Closed Source und für private und geschäftliche Nutzung kostenlos.',
           '**Aktuelle Version:** 0.4.31, 9 Dez. 2026 ([Quelle](https://lmstudio.ai/changelog/lmstudio)).',
-          '**Mac-Voraussetzung:** Apple Silicon (M1 bis M4 genannt) und macOS 14 oder neuer, laut Seite zu den LM-Studio-Systemanforderungen. Intel-Macs werden nicht unterstützt.',
+          '**Mac-Voraussetzung:** ein Mac mit Apple Silicon (die Dokumentation nennt M1 bis M4) und macOS 14 oder neuer, laut Seite zu den LM-Studio-Systemanforderungen. Intel-Macs werden nicht unterstützt.',
           '**Am besten für:** Einsteiger, die ohne Terminal Modelle suchen, laden und chatten möchten.',
         ],
       },
@@ -538,9 +538,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan ist eine kostenlose Open-Source-Desktop-Chat-App, die Modelle lokal ausführt.** Sie wirkt wie ein Chat-Assistent und lädt Modelle für Sie herunter. Vollständiger Test: [Jan-Review](/de/power-local-llm/jan-review).',
         items: [
-          '**Was es ist:** eine Open-Source-Desktop-App (das Verzeichnis nennt eine Apache-2.0-Variante als Lizenz) mit einem macOS-Universal-Download.',
+          '**Was es ist:** eine Open-Source-Desktop-App (Lizenz auf Basis von Apache 2.0) mit einem macOS-Universal-Download.',
           '**Aktuelle Version:** v0.8.8, 28 Okt. 2026 ([Quelle](https://github.com/janhq/jan/releases)).',
-          '**Mac-Voraussetzung:** laut README macOS 13.6 oder neuer, mit etwa 8 GB RAM für 3B-Modelle und 16 GB für 7B-Modelle. Auf dem Mac behält macOS mindestens 8 GB Unified Memory für sich, rechnen Sie daher 8 GB auf diese Werte auf.',
+          '**Mac-Voraussetzung:** laut README macOS 13.6 oder neuer, mit etwa 8 GB RAM für 3B-Modelle und 16 GB für 7B-Modelle. Die Werte gelten für den gesamten Mac einschließlich macOS: Ein 3B-Modell passt auf einen Mac mit 8–16 GB, ein 7B-Modell braucht 16 GB.',
           '**Am besten für:** Nutzer, die eine Open-Source-Alternative zu einem gehosteten Chat-Assistenten möchten.',
         ],
       },
@@ -550,7 +550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty ist eine ausgereifte Chat-App, die im selben Fenster mit lokalen Modellen und Cloud-Anbietern spricht.** Sie ist Closed Source mit kostenloser Stufe. Vollständiger Test: [Msty-Review](/de/power-local-llm/msty-review).',
         items: [
-          '**Was es ist:** ein Desktop-Chat-Client von CloudStack, LLC; das Changelog steht auf msty.ai. Das Verzeichnis führt ihn als Freemium und Closed Source.',
+          '**Was es ist:** ein Desktop-Chat-Client von CloudStack, LLC; das Changelog steht auf msty.ai. Er ist Freemium und Closed Source.',
           '**Aktuelle Version:** Msty Studio 3.0.2, 8 Dez. 2026 ([Quelle](https://msty.ai/changelog)).',
           '**Mac-Voraussetzung:** auf den von PromptQuorum geprüften Seiten nicht veröffentlicht; bitte vor der Installation auf msty.ai prüfen.',
           '**Am besten für:** Menschen, die eine Oberfläche für mehrere Anbieter und Modelle wünschen.',
@@ -572,11 +572,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI: Chat-Oberfläche im Browser',
         content:
-          '**Open WebUI bietet eine ChatGPT-ähnliche Weboberfläche für lokale Modelle, führt Modelle aber nicht selbst aus.** Kombinieren Sie es mit Ollama. Vollständiger Test: [Open-WebUI-Review](/de/local-llms/open-webui-review). Alternativen: [Beste lokale LLM-Frontends](/de/local-llms/best-local-llm-frontends).',
+          '**Open WebUI bietet eine Web-Oberfläche im ChatGPT-Stil für lokale Modelle; die Webserver-Version führt selbst keine Modelle aus.** Kombinieren Sie sie mit Ollama oder nutzen Sie Open WebUI Desktop mit der optionalen llama.cpp-Engine.',
         items: [
           '**Was es ist:** eine selbst gehostete Web-App, installiert mit Docker oder pip. Seit v0.6.6 gilt eine angepasste BSD-3-Clause-Lizenz mit Branding-Klausel, die laut Projekt nicht von der OSI anerkannt ist; die Nutzung bleibt kostenlos.',
           '**Aktuelle Version:** v0.14.0, 7 Dez. 2026 ([Quelle](https://github.com/open-webui/open-webui/releases)).',
-          '**Mac-Voraussetzung:** außer Docker oder Python keine; jeder Mac mit Browser kann es öffnen, die Modelle laufen im angebundenen Backend. Das Projekt veröffentlicht außerdem [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 oder neuer, Apple Silicon und Intel), das Open WebUI für Sie installiert und ausführt.',
+          '**Mac-Voraussetzung:** außer Docker oder Python keine; jeder Mac mit Browser kann es öffnen, die Modelle laufen im angebundenen Backend. Das Projekt veröffentlicht außerdem [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 oder neuer, Apple Silicon und Intel), das Open WebUI für Sie installiert und ausführt. Desktop bietet außerdem eine optionale eingebaute llama.cpp-Engine ([Changelog](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**Am besten für:** eine Browser-Oberfläche für einen oder mehrere Nutzer auf Basis von Ollama.',
         ],
       },
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Der einheitliche Arbeitsspeicher setzt die Grenze, egal welche App Sie wählen.** Die App ändert die Oberfläche, nicht den Speicherbedarf eines Modells.',
         items: [
-          'Das README von Jan gibt eine Faustregel: etwa 8 GB RAM für 3B-Modelle, 16 GB für 7B-Modelle und 32 GB für 13B-Modelle. Auf dem Mac behält macOS mindestens 8 GB Unified Memory für sich, rechnen Sie daher 8 GB auf diese Werte auf.',
+          'Das README von Jan gibt eine Faustregel: etwa 8 GB RAM für 3B-Modelle, 16 GB für 7B-Modelle und 32 GB für 13B-Modelle. Die Werte gelten für den gesamten Mac einschließlich macOS: Ein 3B-Modell passt auf einen Mac mit 8–16 GB, ein 7B-Modell braucht 16 GB.',
           'Größere quantisierte Modelle brauchen mehr Speicher; prüfen Sie die Modellkarte vor dem Download und lassen Sie Speicher für macOS frei.',
           'Auch das Modellformat zählt: Auf Apple Silicon führt LM Studio sowohl GGUF-Modelle (llama.cpp) als auch MLX-Modelle aus. Prüfen Sie, in welchem Format ein Modell angeboten wird.',
           '**Sehen, was gerade Speicher belegt:** `ollama ps` listet geladene Ollama-Modelle; [LLM Radar](/de/power-local-llm/llm-radar-review), ein von uns nicht selbst getesteter Menüleisten-Monitor, zeigt laut Anbieter geladene Modelle mehrerer Apps.',
@@ -641,7 +641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufige Fehler',
         items: [
           '**LM Studio oder oMLX auf einem Intel-Mac installieren.** Beide setzen Apple Silicon voraus. Nutzen Sie stattdessen Ollama (auf Intel nur CPU) oder AnythingLLM.',
-          '**Erwarten, dass Open WebUI Modelle ausführt.** Es ist nur die Oberfläche; installieren Sie zuerst Ollama oder ein anderes Backend.',
+          '**Erwarten, dass der Open-WebUI-Webserver Modelle ausführt.** Er ist nur die Oberfläche; installieren Sie zuerst Ollama oder ein anderes Backend, oder aktivieren Sie die llama.cpp-Engine in Open WebUI Desktop.',
           '**Annehmen, dass jede Chat-App vollständig lokal arbeitet.** Jan, Msty, Chatbox, Open WebUI und AnythingLLM können sich auch mit Cloud-Anbietern verbinden, und Ollama bietet optionale Cloud-Modelle; prüfen Sie die Modell- oder Anbieter-Einstellung, bevor Sie private Texte senden.',
           '**Ein Modell laden, das größer ist als Ihr Arbeitsspeicher.** Die App installiert es zwar, aber die Antworten werden langsam oder schlagen fehl. Beginnen Sie klein und steigern Sie sich.',
           '**Fünf Apps mit getrennten Modellordnern installieren.** Jede App kann eine eigene Kopie desselben Modells speichern; wählen Sie ein bis zwei Apps, um Speicherplatz zu sparen.',
@@ -703,11 +703,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert ein lokales LLM auf dem Mac offline?',
-            a: 'Ja, für die bereits heruntergeladenen Modelle. LM Studio, Ollama, Jan und oMLX führen Modelle auf Ihrem Mac aus. Cloud-Modelle, Cloud-Anbieter und Websuche brauchen eine Internetverbindung.',
+            a: 'Ja, für die bereits heruntergeladenen Modelle. LM Studio, Ollama, Jan, oMLX, AnythingLLM (eingebaute Engine) und Open WebUI Desktop (optionale llama.cpp-Engine) können Modelle auf Ihrem Mac ausführen. Cloud-Modelle, Cloud-Anbieter und Websuche brauchen eine Internetverbindung.',
           },
           {
             q: 'Wie viel RAM brauche ich?',
-            a: 'Das hängt vom Modell ab, nicht von der App. Das README von Jan nennt etwa 8 GB RAM für 3B-Modelle und 16 GB für 7B-Modelle. Auf dem Mac behält macOS mindestens 8 GB Unified Memory für sich, rechnen Sie daher 8 GB auf diese Werte auf. Größere Modelle brauchen mehr; prüfen Sie die jeweilige Modellkarte.',
+            a: 'Das hängt vom Modell ab, nicht von der App. Das README von Jan nennt etwa 8 GB RAM für 3B-Modelle und 16 GB für 7B-Modelle. Die Werte gelten für den gesamten Mac einschließlich macOS: Ein 3B-Modell passt auf einen Mac mit 8–16 GB, ein 7B-Modell braucht 16 GB. Größere Modelle brauchen mehr; prüfen Sie die jeweilige Modellkarte.',
           },
           {
             q: 'Kann ich Llama oder andere LLMs lokal auf dem MacBook Pro laufen lassen?',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Ollama-Alternativen gibt es für den Mac?',
-            a: 'LM Studio, wenn Sie eine grafische App möchten, Jan für eine Open-Source-Chat-App und oMLX für einen MLX-Server auf Apple Silicon mit macOS 15 oder neuer. Open WebUI allein ist keine Alternative, weil es ein Modell-Backend braucht.',
+            a: 'LM Studio, wenn Sie eine grafische App möchten, Jan für eine Open-Source-Chat-App und oMLX für einen MLX-Server auf Apple Silicon mit macOS 15 oder neuer. Der Open-WebUI-Webserver allein ist keine Alternative, weil er ein Modell-Backend braucht; Open WebUI Desktop kann Modelle mit der optionalen llama.cpp-Engine ausführen.',
           },
           {
             q: 'Welche App ist ein schlanker Runner für lokale LLMs auf dem Mac?',
@@ -823,20 +823,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollamaはターミナル利用者と開発者の標準です。** MITライセンス、macOS 14以降、Apple MシリーズのGPUで動作し（IntelはCPUのみ）、ディスクイメージまたは`brew install ollama`で導入できます。',
           '**Janはオープンソースのチャットアプリです。** モデルをローカルで実行する無料のデスクトップアプリで、READMEではmacOS 13.6以降とされています。',
           '**AnythingLLMは自分の文書向けです。** MITライセンスで、Apple SiliconとIntel Mac向けのデスクトップインストーラーがあり、文書チャットを内蔵しています。',
-          '**Open WebUIはブラウザのUIで、モデルを実行するものではありません。** OllamaなどのバックエンドにつなぎDockerまたはpipで導入します。',
+          '**Open WebUIは何よりブラウザのUIです。** Webサーバー版（Dockerまたはpip）はOllamaなどのバックエンドにつなぎます。別アプリのOpen WebUI Desktopは、任意で内蔵llama.cppエンジンを使ってモデルを実行することもできます。',
           '**MstyとChatboxは複数プロバイダー対応のチャットクライアントです。** どちらもローカルモデルとクラウドを使えるため、プライバシーが重要ならプロバイダー設定を確認してください。',
           '**oMLXはApple最適化の速度を求める方向けです。** Apple Silicon向けのApache-2.0のMLX推論サーバーとMacアプリで、macOS 15以降が必要です。',
-          '**モデルサイズを決めるのはアプリではなくメモリです。** JanのREADMEでは3Bモデルに約8 GB、7Bモデルに16 GBのRAMが目安とされており、この一覧のどのアプリでも同じ制約があります。Macでは macOS が最低 8 GB のユニファイドメモリを確保するため、これらの数値に 8 GB を加えて考えてください。',
+          '**モデルサイズを決めるのはアプリではなくメモリです。** JanのREADMEでは3Bモデルに約8 GB、7Bモデルに16 GBのRAMが目安とされており、この一覧のどのアプリでも同じ制約があります。これらはmacOSを含むMac全体のメモリ量です。3Bモデルは8〜16 GBのMacに収まり、7Bモデルには16 GBが必要です。',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'クイックファクト',
         items: [
-          '**比較したアプリ：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox、Loci。',
-          '**最新の上流リリース：** LM Studio 0.4.31（2026年12月9日）・Ollama v0.40.22（2026年12月5日）・Jan v0.8.8（2026年10月28日）・Open WebUI v0.14.0（2026年12月7日）・oMLX v0.8.5（2026年12月4日）・AnythingLLM v1.21.0（2026年12月11日）・Msty Studio 3.0.2（2026年12月8日）・Chatbox v1.25.0（2026年12月11日）。本ページの更新日時点で3か月を超えて古いものはなく、更新停止の警告は不要です。',
+          '**比較したアプリ：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox。これとは別に、新しく追加したLociも掲載。',
+          '**最新の上流リリース：** LM Studio 0.4.31（2026年12月9日）・Ollama v0.40.22（2026年12月5日）・Jan v0.8.8（2026年10月28日）・Open WebUI v0.14.0（2026年12月7日）・oMLX v0.8.5（2026年12月4日）・AnythingLLM v1.21.0（2026年12月11日）・Msty Studio 3.0.2（2026年12月8日）・Chatbox v1.25.0（2026年12月11日）。',
           '**Apple Silicon専用：** LM StudioとoMLX。Intel MacではOllama（CPUのみ）とAnythingLLMが動作します。',
-          '**モデルをMac上で実行：** LM Studio、Ollama、Jan、oMLX。**クラウドのモデルやプロバイダーも利用可能：** Jan、Ollama（任意のクラウドモデル）、Msty、Chatbox、Open WebUI、AnythingLLM。',
+          '**モデルをMac上で実行：** LM Studio、Ollama、Jan、oMLX、AnythingLLM（内蔵エンジン）、Open WebUI Desktop（任意のllama.cppエンジン）。**クラウドのモデルやプロバイダーも利用可能：** Jan、Ollama（任意のクラウドモデル）、Msty、Chatbox、Open WebUI、AnythingLLM。',
           '**ベンチマークなし：** PromptQuorumはこれらのアプリのMac上のトークン毎秒を測定していません。このガイドは公式ソースの事実を比較しています。',
         ],
       },
@@ -882,9 +882,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studioは、普通のアプリウィンドウでMac上のモデルを動かす最も簡単な方法です。** モデルブラウザ、チャット画面、ローカルサーバーモードを備えています。詳細レビュー：[LM Studioレビュー](/ja/power-local-llm/lm-studio-review)。',
         items: [
-          '**概要：** ローカルモデル向けの無料GUIアプリです。LM Studioのサイトはランタイムを「MLXとllama.cppを内部で使用」と説明しています。クローズドソースで、ディレクトリの記録では個人・業務ともに無料とされています。',
+          '**概要：** ローカルモデル向けの無料GUIアプリです。LM Studioのサイトはランタイムを「MLXとllama.cppを内部で使用」と説明しています。クローズドソースで、個人・業務ともに無料です。',
           '**最新リリース：** 0.4.31、2026年12月9日（[出典](https://lmstudio.ai/changelog/lmstudio)）。',
-          '**Macの要件：** LM Studioのシステム要件ページによると、Apple Silicon（M1〜M4が記載）とmacOS 14以降が必要です。Intel Macは非対応です。',
+          '**Macの要件：** LM Studioのシステム要件ページによると、Apple Silicon搭載Mac（ドキュメントの記載はM1〜M4）とmacOS 14以降が必要です。Intel Macは非対応です。',
           '**向いている用途：** ターミナルなしで探して、ダウンロードして、チャットしたい初めての方。',
         ],
       },
@@ -906,9 +906,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Janは、モデルをローカルで実行する無料のオープンソースのデスクトップチャットアプリです。** チャットアシスタントのように使え、モデルのダウンロードも任せられます。詳細レビュー：[Janレビュー](/ja/power-local-llm/jan-review)。',
         items: [
-          '**概要：** オープンソースのデスクトップアプリです（ディレクトリではApache 2.0系のライセンスと記載）。macOS向けにユニバーサル版が配布されています。',
+          '**概要：** オープンソースのデスクトップアプリです（Apache 2.0系のライセンス）。macOS向けにユニバーサル版が配布されています。',
           '**最新リリース：** v0.8.8、2026年10月28日（[出典](https://github.com/janhq/jan/releases)）。',
-          '**Macの要件：** READMEではmacOS 13.6以降、3Bモデルに約8 GB、7Bモデルに16 GBのRAMが目安です。Macでは macOS が最低 8 GB のユニファイドメモリを確保するため、これらの数値に 8 GB を加えて考えてください。',
+          '**Macの要件：** READMEではmacOS 13.6以降、3Bモデルに約8 GB、7Bモデルに16 GBのRAMが目安です。これらはmacOSを含むMac全体のメモリ量です。3Bモデルは8〜16 GBのMacに収まり、7Bモデルには16 GBが必要です。',
           '**向いている用途：** ホスト型チャットアシスタントのオープンソースの代替が欲しい方。',
         ],
       },
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Mstyは、ローカルモデルとクラウドプロバイダーを同じウィンドウで使える洗練されたチャットアプリです。** クローズドソースで無料枠があります。詳細レビュー：[Mstyレビュー](/ja/power-local-llm/msty-review)。',
         items: [
-          '**概要：** CloudStack, LLCのデスクトップチャットクライアントで、変更履歴はmsty.aiで公開されています。ディレクトリではフリーミアム・クローズドソースとして掲載しています。',
+          '**概要：** CloudStack, LLCのデスクトップチャットクライアントで、変更履歴はmsty.aiで公開されています。フリーミアムのクローズドソースです。',
           '**最新リリース：** Msty Studio 3.0.2、2026年12月8日（[出典](https://msty.ai/changelog)）。',
           '**Macの要件：** PromptQuorumが確認したページには記載がありません。インストール前にmsty.aiで確認してください。',
           '**向いている用途：** 複数のプロバイダーとモデルを1つの画面で使いたい方。',
@@ -940,11 +940,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI：ブラウザのチャットUI',
         content:
-          '**Open WebUIはローカルモデル向けのChatGPT風Webインターフェースですが、モデル自体は実行しません。** Ollamaと組み合わせて使います。詳細レビュー：[Open WebUIレビュー](/ja/local-llms/open-webui-review)。代替：[ローカルLLMのおすすめフロントエンド](/ja/local-llms/best-local-llm-frontends)。',
+          '**Open WebUIはローカルモデル向けのChatGPT風Web UIで、Webサーバー版自体はモデルを実行しません。** Ollamaと組み合わせるか、任意のllama.cppエンジンを備えたOpen WebUI Desktopを使います。',
         items: [
           '**概要：** セルフホスト型のWebアプリで、Dockerまたはpipで導入します。v0.6.6以降はブランディング条項付きの修正BSD-3-Clauseライセンスで、プロジェクト自身はOSI承認ではないとしています。無料で利用できます。',
           '**最新リリース：** v0.14.0、2026年12月7日（[出典](https://github.com/open-webui/open-webui/releases)）。',
-          '**Macの要件：** DockerまたはPython以外は不要です。ブラウザのあるMacなら開けて、モデルは接続したバックエンドで動きます。また、Open WebUIをインストールして実行する[Open WebUI Desktop](https://github.com/open-webui/desktop)（macOS 12以降、Apple SiliconとIntel）も公開されています。',
+          '**Macの要件：** DockerまたはPython以外は不要です。ブラウザのあるMacなら開けて、モデルは接続したバックエンドで動きます。また、Open WebUIをインストールして実行する[Open WebUI Desktop](https://github.com/open-webui/desktop)（macOS 12以降、Apple SiliconとIntel）も公開されています。 Desktopには任意で使える内蔵llama.cppエンジンもあります（[変更履歴](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)）。',
           '**向いている用途：** Ollamaの上に載せる、1人または複数人向けのブラウザUI。',
         ],
       },
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**どのアプリを選んでも、制約になるのはユニファイドメモリです。** アプリが変えるのは操作画面であって、モデルに必要なメモリではありません。',
         items: [
-          'JanのREADMEの目安は、3Bモデルに約8 GB、7Bモデルに16 GB、13Bモデルに32 GBのRAMです。Macでは macOS が最低 8 GB のユニファイドメモリを確保するため、これらの数値に 8 GB を加えて考えてください。',
+          'JanのREADMEの目安は、3Bモデルに約8 GB、7Bモデルに16 GB、13Bモデルに32 GBのRAMです。これらはmacOSを含むMac全体のメモリ量です。3Bモデルは8〜16 GBのMacに収まり、7Bモデルには16 GBが必要です。',
           '大きな量子化モデルほどメモリが必要です。ダウンロード前にモデルカードを確認し、macOS用にも空きを残してください。',
           'モデルの形式も確認しましょう。Apple Silicon上のLM StudioはGGUF（llama.cpp）とMLXの両方のモデルを実行できるため、ダウンロードするモデルがどちらの形式かを確認してください。',
           '**いまメモリを使っているものを確認：**`ollama ps`は読み込み中のOllamaモデルを表示します。[LLM Radar](/ja/power-local-llm/llm-radar-review)はメニューバー型のモニターで、開発者によると複数アプリの読み込み中モデルを表示します（当サイトでは実機テストしていません）。',
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある間違い',
         items: [
           '**Intel MacにLM StudioやoMLXを入れようとする。** どちらもApple Siliconが必須です。代わりにOllama（IntelではCPUのみ）かAnythingLLMを使いましょう。',
-          '**Open WebUIがモデルを動かすと思い込む。** あくまでUIです。先にOllamaなどのバックエンドを入れてください。',
+          '**Open WebUIのWebサーバーがモデルを動かすと思い込む。** あくまでUIです。先にOllamaなどのバックエンドを入れるか、Open WebUI Desktopでllama.cppエンジンを有効にしてください。',
           '**どのチャットアプリも完全にローカルだと思い込む。** Jan、Msty、Chatbox、Open WebUI、AnythingLLMはクラウドプロバイダーにも接続でき、Ollamaには任意のクラウドモデルがあります。個人的な文章を送る前にモデルやプロバイダーの設定を確認してください。',
           '**メモリより大きなモデルをダウンロードする。** インストールはできても、応答が遅くなったり失敗したりします。小さなモデルから始めて段階的に上げましょう。',
           '**モデルの保存先が別々のアプリを5つ入れる。** アプリごとに同じモデルのコピーを保存することがあります。1〜2本に絞ればディスクを節約できます。',
@@ -1071,11 +1071,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MacのローカルLLMはオフラインで動きますか？',
-            a: 'ダウンロード済みのモデルならはい。LM Studio、Ollama、Jan、oMLXはモデルをMac上で実行します。クラウドのモデルやプロバイダー、Web検索にはインターネット接続が必要です。',
+            a: 'ダウンロード済みのモデルならはい。LM Studio、Ollama、Jan、oMLX、AnythingLLM（内蔵エンジン）、Open WebUI Desktop（任意のllama.cppエンジン）はMac上でモデルを実行できます。クラウドのモデルやプロバイダー、Web検索にはインターネット接続が必要です。',
           },
           {
             q: 'RAMはどれくらい必要ですか？',
-            a: 'アプリではなくモデルで決まります。JanのREADMEでは3Bモデルに約8 GB、7Bモデルに16 GBが目安です。Macでは macOS が最低 8 GB のユニファイドメモリを確保するため、これらの数値に 8 GB を加えて考えてください。大きなモデルほど多く必要になるので、各モデルカードを確認してください。',
+            a: 'アプリではなくモデルで決まります。JanのREADMEでは3Bモデルに約8 GB、7Bモデルに16 GBが目安です。これらはmacOSを含むMac全体のメモリ量です。3Bモデルは8〜16 GBのMacに収まり、7Bモデルには16 GBが必要です。大きなモデルほど多く必要になるので、各モデルカードを確認してください。',
           },
           {
             q: 'MacBook ProでLlamaなどのLLMをローカルで動かせますか？',
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MacでOllamaの代わりになるアプリはありますか？',
-            a: 'GUIアプリならLM Studio、オープンソースのチャットアプリならJan、macOS 15以降のApple SiliconでMLXサーバーを使うならoMLXです。Open WebUIはモデルのバックエンドが必要なため、単独では代わりになりません。',
+            a: 'GUIアプリならLM Studio、オープンソースのチャットアプリならJan、macOS 15以降のApple SiliconでMLXサーバーを使うならoMLXです。Open WebUIのWebサーバー版はモデルのバックエンドが必要なため単独では代わりになりませんが、Open WebUI Desktopは任意のllama.cppエンジンでモデルを実行できます。',
           },
           {
             q: 'Mac向けの軽量なローカルLLM実行アプリはどれですか？',
@@ -1191,20 +1191,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama est la référence pour le terminal et les développeurs.** Licence MIT, macOS 14+, utilise le GPU des puces Apple M (Mac Intel : CPU seul) et s’installe via une image disque ou `brew install ollama`.',
           '**Jan est l’app de chat open source.** App de bureau gratuite qui exécute les modèles en local ; son README indique macOS 13.6 ou plus récent.',
           '**AnythingLLM convient à vos propres documents.** Licence MIT, installateurs de bureau pour Apple Silicon et Mac Intel, chat de documents intégré.',
-          '**Open WebUI est une interface navigateur, pas un moteur de modèles.** Il se relie à Ollama ou à d’autres backends ; installation avec Docker ou pip.',
+          '**Open WebUI est avant tout une interface navigateur.** Le serveur web (Docker ou pip) se relie à Ollama ou à d’autres backends ; l’app distincte Open WebUI Desktop peut aussi exécuter des modèles avec un moteur llama.cpp intégré facultatif.',
           '**Msty et Chatbox sont des clients de chat multi-fournisseurs.** Tous deux peuvent utiliser des modèles locaux et des fournisseurs cloud ; vérifiez le réglage du fournisseur si la confidentialité compte.',
           '**oMLX vise la vitesse native Apple.** Serveur d’inférence MLX Apache-2.0 pour Apple Silicon avec app Mac ; il exige macOS 15 ou plus récent.',
-          '**La mémoire fixe la taille du modèle, pas l’app.** Le README de Jan indique environ 8 Go de RAM pour les modèles 3B et 16 Go pour les modèles 7B ; toutes les apps de cette liste butent sur la même limite. Sur un Mac, macOS garde au moins 8 Go de mémoire unifiée pour lui : ajoutez 8 Go à ces chiffres.',
+          '**La mémoire fixe la taille du modèle, pas l’app.** Le README de Jan indique environ 8 Go de RAM pour les modèles 3B et 16 Go pour les modèles 7B ; toutes les apps de cette liste butent sur la même limite. Ces chiffres correspondent à la mémoire totale du Mac, macOS compris : un modèle 3B tient sur un Mac de 8 à 16 Go, un modèle 7B demande 16 Go.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Apps comparées :** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox, Loci.',
-          '**Dernières versions amont :** LM Studio 0.4.31 (9 déc. 2026) · Ollama v0.40.22 (5 déc. 2026) · Jan v0.8.8 (28 oct. 2026) · Open WebUI v0.14.0 (7 déc. 2026) · oMLX v0.8.5 (4 déc. 2026) · AnythingLLM v1.21.0 (11 déc. 2026) · Msty Studio 3.0.2 (8 déc. 2026) · Chatbox v1.25.0 (11 déc. 2026). À la date de mise à jour de cette page, aucune n’a plus de 3 mois ; aucun avertissement d’inactivité ne s’applique.',
+          '**Apps comparées :** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox ; plus Loci, un ajout récent présenté à part.',
+          '**Dernières versions amont :** LM Studio 0.4.31 (9 déc. 2026) · Ollama v0.40.22 (5 déc. 2026) · Jan v0.8.8 (28 oct. 2026) · Open WebUI v0.14.0 (7 déc. 2026) · oMLX v0.8.5 (4 déc. 2026) · AnythingLLM v1.21.0 (11 déc. 2026) · Msty Studio 3.0.2 (8 déc. 2026) · Chatbox v1.25.0 (11 déc. 2026).',
           '**Apple Silicon uniquement :** LM Studio et oMLX. Les Mac Intel exécutent encore Ollama (CPU seul) et AnythingLLM.',
-          '**Exécutent des modèles sur votre Mac :** LM Studio, Ollama, Jan, oMLX. **Proposent aussi des modèles ou fournisseurs cloud :** Jan, Ollama (modèles cloud facultatifs), Msty, Chatbox, Open WebUI, AnythingLLM.',
+          '**Exécutent des modèles sur votre Mac :** LM Studio, Ollama, Jan, oMLX, AnythingLLM (moteur intégré) et Open WebUI Desktop (moteur llama.cpp facultatif). **Proposent aussi des modèles ou fournisseurs cloud :** Jan, Ollama (modèles cloud facultatifs), Msty, Chatbox, Open WebUI, AnythingLLM.',
           '**Aucun benchmark :** PromptQuorum n’a pas mesuré les tokens par seconde de ces apps sur Mac ; ce guide compare des faits issus de sources officielles.',
         ],
       },
@@ -1250,9 +1250,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio est le moyen le plus simple d’exécuter un modèle sur Mac dans une fenêtre d’app normale.** Il inclut un navigateur de modèles, une vue de chat et un mode serveur local. Test complet : [test de LM Studio](/fr/power-local-llm/lm-studio-review).',
         items: [
-          '**Ce que c’est :** une app graphique gratuite pour modèles locaux ; le site de LM Studio décrit son runtime comme MLX et llama.cpp sous le capot. Elle est à code fermé et, selon la fiche de l’annuaire, gratuite pour un usage personnel et professionnel.',
+          '**Ce que c’est :** une app graphique gratuite pour modèles locaux ; le site de LM Studio décrit son runtime comme MLX et llama.cpp sous le capot. Elle est à code fermé et gratuite pour un usage personnel et professionnel.',
           '**Dernière version :** 0.4.31, 9 déc. 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).',
-          '**Configuration Mac :** Apple Silicon (M1 à M4 cités) et macOS 14 ou plus récent, d’après la page des exigences système de LM Studio. Les Mac Intel ne sont pas pris en charge.',
+          '**Configuration Mac :** un Mac Apple Silicon (la documentation cite M1 à M4) et macOS 14 ou plus récent, d’après la page des exigences système de LM Studio. Les Mac Intel ne sont pas pris en charge.',
           '**Idéal pour :** les débutants qui veulent parcourir, télécharger et discuter sans terminal.',
         ],
       },
@@ -1274,9 +1274,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan est une app de chat de bureau gratuite et open source qui exécute les modèles en local.** Elle se présente comme un assistant de chat et télécharge les modèles pour vous. Test complet : [test de Jan](/fr/power-local-llm/jan-review).',
         items: [
-          '**Ce que c’est :** une app de bureau open source (l’annuaire indique une variante d’Apache 2.0) avec un téléchargement macOS universel.',
+          '**Ce que c’est :** une app de bureau open source (licence dérivée d’Apache 2.0) avec un téléchargement macOS universel.',
           '**Dernière version :** v0.8.8, 28 oct. 2026 ([source](https://github.com/janhq/jan/releases)).',
-          '**Configuration Mac :** son README indique macOS 13.6 ou plus récent, avec environ 8 Go de RAM pour les modèles 3B et 16 Go pour les modèles 7B. Sur un Mac, macOS garde au moins 8 Go de mémoire unifiée pour lui : ajoutez 8 Go à ces chiffres.',
+          '**Configuration Mac :** son README indique macOS 13.6 ou plus récent, avec environ 8 Go de RAM pour les modèles 3B et 16 Go pour les modèles 7B. Ces chiffres correspondent à la mémoire totale du Mac, macOS compris : un modèle 3B tient sur un Mac de 8 à 16 Go, un modèle 7B demande 16 Go.',
           '**Idéal pour :** ceux qui veulent une alternative open source à un assistant de chat hébergé.',
         ],
       },
@@ -1286,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty est une app de chat soignée qui peut dialoguer avec des modèles locaux et des fournisseurs cloud dans la même fenêtre.** Elle est à code fermé avec une offre gratuite. Test complet : [test de Msty](/fr/power-local-llm/msty-review).',
         items: [
-          '**Ce que c’est :** un client de chat de bureau de CloudStack, LLC ; le journal des modifications est publié sur msty.ai. L’annuaire la classe en freemium et code fermé.',
+          '**Ce que c’est :** un client de chat de bureau de CloudStack, LLC ; le journal des modifications est publié sur msty.ai. Il est freemium et à code fermé.',
           '**Dernière version :** Msty Studio 3.0.2, 8 déc. 2026 ([source](https://msty.ai/changelog)).',
           '**Configuration Mac :** non publiée sur les pages vérifiées par PromptQuorum ; confirmez sur msty.ai avant d’installer.',
           '**Idéal pour :** ceux qui veulent une seule interface pour plusieurs fournisseurs et modèles.',
@@ -1308,11 +1308,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI : interface de chat dans le navigateur',
         content:
-          '**Open WebUI offre une interface web de type ChatGPT pour les modèles locaux, mais il n’exécute pas lui-même les modèles.** Associez-le à Ollama. Test complet : [test d’Open WebUI](/fr/local-llms/open-webui-review). Alternatives : [meilleures interfaces LLM locales](/fr/local-llms/best-local-llm-frontends).',
+          '**Open WebUI offre une interface web de style ChatGPT pour les modèles locaux ; la version serveur web n’exécute pas elle-même de modèles.** Associez-la à Ollama ou utilisez Open WebUI Desktop avec son moteur llama.cpp facultatif.',
         items: [
           '**Ce que c’est :** une app web auto-hébergée, installée avec Docker ou pip. Depuis la v0.6.6, elle utilise une licence BSD-3-Clause modifiée avec une clause de marque, que le projet dit non approuvée par l’OSI ; son usage reste gratuit.',
           '**Dernière version :** v0.14.0, 7 déc. 2026 ([source](https://github.com/open-webui/open-webui/releases)).',
-          '**Configuration Mac :** rien au-delà de Docker ou Python ; tout Mac avec un navigateur peut l’ouvrir, et les modèles tournent dans le backend connecté. Le projet publie aussi [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 ou plus récent, Apple Silicon et Intel), qui installe et lance Open WebUI pour vous.',
+          '**Configuration Mac :** rien au-delà de Docker ou Python ; tout Mac avec un navigateur peut l’ouvrir, et les modèles tournent dans le backend connecté. Le projet publie aussi [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 ou plus récent, Apple Silicon et Intel), qui installe et lance Open WebUI pour vous. Desktop propose aussi un moteur llama.cpp intégré facultatif ([journal des modifications](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**Idéal pour :** une interface navigateur pour un ou plusieurs utilisateurs au-dessus d’Ollama.',
         ],
       },
@@ -1359,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**La mémoire unifiée est la limite, quelle que soit l’app choisie.** L’app change l’interface, pas la mémoire dont un modèle a besoin.',
         items: [
-          'Le README de Jan donne un repère : environ 8 Go de RAM pour les modèles 3B, 16 Go pour les modèles 7B et 32 Go pour les modèles 13B. Sur un Mac, macOS garde au moins 8 Go de mémoire unifiée pour lui : ajoutez 8 Go à ces chiffres.',
+          'Le README de Jan donne un repère : environ 8 Go de RAM pour les modèles 3B, 16 Go pour les modèles 7B et 32 Go pour les modèles 13B. Ces chiffres correspondent à la mémoire totale du Mac, macOS compris : un modèle 3B tient sur un Mac de 8 à 16 Go, un modèle 7B demande 16 Go.',
           'Les grands modèles quantifiés demandent plus de mémoire ; consultez la fiche du modèle avant de le télécharger et laissez de la mémoire à macOS.',
           'Le format du modèle compte aussi : sur Apple Silicon, LM Studio exécute des modèles GGUF (llama.cpp) et MLX. Vérifiez le format proposé au téléchargement.',
           '**Voir ce qui occupe la mémoire :** `ollama ps` liste les modèles Ollama chargés ; [LLM Radar](/fr/power-local-llm/llm-radar-review), un moniteur en barre des menus que nous n’avons pas testé, affiche selon son éditeur les modèles chargés par plusieurs apps.',
@@ -1377,7 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erreurs courantes',
         items: [
           '**Installer LM Studio ou oMLX sur un Mac Intel.** Les deux exigent Apple Silicon. Utilisez plutôt Ollama (CPU seul sur Intel) ou AnythingLLM.',
-          '**Croire qu’Open WebUI exécute les modèles.** Ce n’est que l’interface ; installez d’abord Ollama ou un autre backend.',
+          '**Croire que le serveur web Open WebUI exécute les modèles.** Ce n’est que l’interface ; installez d’abord Ollama ou un autre backend, ou activez le moteur llama.cpp dans Open WebUI Desktop.',
           '**Supposer que toute app de chat est entièrement locale.** Jan, Msty, Chatbox, Open WebUI et AnythingLLM peuvent aussi se connecter à des fournisseurs cloud, et Ollama propose des modèles cloud facultatifs ; vérifiez le réglage du modèle ou du fournisseur avant d’envoyer du texte privé.',
           '**Télécharger un modèle plus gros que votre mémoire.** L’app l’installera, mais les réponses seront lentes ou échoueront. Commencez petit puis montez.',
           '**Installer cinq apps avec chacune son dossier de modèles.** Chaque app peut stocker sa propre copie du même modèle ; gardez une ou deux apps pour économiser de l’espace disque.',
@@ -1439,11 +1439,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un LLM local fonctionne-t-il hors ligne sur Mac ?',
-            a: 'Oui pour les modèles déjà téléchargés. LM Studio, Ollama, Jan et oMLX exécutent les modèles sur votre Mac. Les modèles cloud, les fournisseurs cloud et la recherche web exigent une connexion internet.',
+            a: 'Oui pour les modèles déjà téléchargés. LM Studio, Ollama, Jan, oMLX, AnythingLLM (moteur intégré) et Open WebUI Desktop (moteur llama.cpp facultatif) peuvent exécuter des modèles sur votre Mac. Les modèles cloud, les fournisseurs cloud et la recherche web exigent une connexion internet.',
           },
           {
             q: 'De combien de RAM ai-je besoin ?',
-            a: 'Cela dépend du modèle, pas de l’app. Le README de Jan suggère environ 8 Go de RAM pour les modèles 3B et 16 Go pour les modèles 7B. Sur un Mac, macOS garde au moins 8 Go de mémoire unifiée pour lui : ajoutez 8 Go à ces chiffres. Les modèles plus grands en demandent plus ; consultez chaque fiche de modèle.',
+            a: 'Cela dépend du modèle, pas de l’app. Le README de Jan suggère environ 8 Go de RAM pour les modèles 3B et 16 Go pour les modèles 7B. Ces chiffres correspondent à la mémoire totale du Mac, macOS compris : un modèle 3B tient sur un Mac de 8 à 16 Go, un modèle 7B demande 16 Go. Les modèles plus grands en demandent plus ; consultez chaque fiche de modèle.',
           },
           {
             q: 'Puis-je exécuter Llama ou d’autres LLM en local sur un MacBook Pro ?',
@@ -1451,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles sont les alternatives à Ollama sur Mac ?',
-            a: 'LM Studio pour une app graphique, Jan pour une app de chat open source et oMLX pour un serveur MLX sur Apple Silicon avec macOS 15 ou plus récent. Open WebUI seul n’est pas une alternative, car il lui faut un backend de modèles.',
+            a: 'LM Studio pour une app graphique, Jan pour une app de chat open source et oMLX pour un serveur MLX sur Apple Silicon avec macOS 15 ou plus récent. Le serveur web Open WebUI seul n’est pas une alternative, car il lui faut un backend de modèles ; Open WebUI Desktop peut exécuter des modèles avec son moteur llama.cpp facultatif.',
           },
           {
             q: 'Quelle app est un moteur de LLM local léger pour Mac ?',
@@ -1559,20 +1559,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama是终端用户和开发者的标准选择。** MIT许可证，macOS 14及以上，使用Apple M系列芯片的GPU（Intel Mac仅CPU），可通过磁盘映像或`brew install ollama`安装。',
           '**Jan是开源聊天应用。** 免费桌面应用，在本地运行模型；其README列出macOS 13.6或更高版本。',
           '**AnythingLLM适合处理自己的文档。** MIT许可证，提供Apple Silicon和Intel Mac的桌面安装包，内置文档聊天。',
-          '**Open WebUI是浏览器界面，不是模型运行器。** 它连接Ollama等后端；用Docker或pip安装。',
+          '**Open WebUI首先是一个浏览器界面。** Web服务器版（Docker或pip）连接Ollama等后端；独立的Open WebUI Desktop应用还可以用可选的内置llama.cpp引擎运行模型。',
           '**Msty和Chatbox是多服务商聊天客户端。** 两者都能使用本地模型和云服务商；如果在意隐私，请检查服务商设置。',
           '**oMLX面向Apple原生速度。** 面向Apple Silicon的Apache-2.0 MLX推理服务器，附Mac应用；需要macOS 15或更高版本。',
-          '**决定模型大小的是内存，不是应用。** Jan的README列出3B模型约需8 GB内存、7B模型约需16 GB；本列表中的任何应用都受同样的限制。在 Mac 上，macOS 自身至少占用 8 GB 统一内存，因此请在这些数字上再加 8 GB。',
+          '**决定模型大小的是内存，不是应用。** Jan的README列出3B模型约需8 GB内存、7B模型约需16 GB；本列表中的任何应用都受同样的限制。这些数字是整台 Mac 的总内存（已包含 macOS）：3B模型适合8–16 GB的Mac，7B模型需要16 GB。',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: '快速事实',
         items: [
-          '**对比的应用：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox、Loci。',
-          '**最新上游版本：** LM Studio 0.4.31（2026年12月9日）· Ollama v0.40.22（2026年12月5日）· Jan v0.8.8（2026年10月28日）· Open WebUI v0.14.0（2026年12月7日）· oMLX v0.8.5（2026年12月4日）· AnythingLLM v1.21.0（2026年12月11日）· Msty Studio 3.0.2（2026年12月8日）· Chatbox v1.25.0（2026年12月11日）。截至本页更新日期，没有版本超过3个月，因此无需显示停更警告。',
+          '**对比的应用：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox；另外单独列出新增的Loci。',
+          '**最新上游版本：** LM Studio 0.4.31（2026年12月9日）· Ollama v0.40.22（2026年12月5日）· Jan v0.8.8（2026年10月28日）· Open WebUI v0.14.0（2026年12月7日）· oMLX v0.8.5（2026年12月4日）· AnythingLLM v1.21.0（2026年12月11日）· Msty Studio 3.0.2（2026年12月8日）· Chatbox v1.25.0（2026年12月11日）。',
           '**仅限Apple Silicon：** LM Studio和oMLX。Intel Mac仍可运行Ollama（仅CPU）和AnythingLLM。',
-          '**可在Mac上运行模型：** LM Studio、Ollama、Jan、oMLX。**同时提供云端模型或服务商：** Jan、Ollama（可选云端模型）、Msty、Chatbox、Open WebUI、AnythingLLM。',
+          '**可在Mac上运行模型：** LM Studio、Ollama、Jan、oMLX、AnythingLLM（内置引擎）和Open WebUI Desktop（可选的llama.cpp引擎）。**同时提供云端模型或服务商：** Jan、Ollama（可选云端模型）、Msty、Chatbox、Open WebUI、AnythingLLM。',
           '**没有基准测试：** PromptQuorum没有测量这些应用在Mac上的每秒token数；本文对比的是官方来源中的事实。',
         ],
       },
@@ -1618,9 +1618,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio是在Mac上用普通应用窗口运行模型的最简单方式。** 它包含模型浏览器、聊天视图和本地服务器模式。完整评测：[LM Studio评测](/zh/power-local-llm/lm-studio-review)。',
         items: [
-          '**简介：** 面向本地模型的免费图形应用；LM Studio官网称其运行时底层使用MLX和llama.cpp。它是闭源软件，目录记录显示个人和商业使用均免费。',
+          '**简介：** 面向本地模型的免费图形应用；LM Studio官网称其运行时底层使用MLX和llama.cpp。它是闭源软件，个人和商业使用均免费。',
           '**最新版本：** 0.4.31，2026年12月9日（[来源](https://lmstudio.ai/changelog/lmstudio)）。',
-          '**Mac要求：** 据LM Studio系统要求页面，需要Apple Silicon（列出M1至M4）和macOS 14或更高版本。不支持Intel Mac。',
+          '**Mac要求：** 据LM Studio系统要求页面，需要任意Apple Silicon Mac（文档列出M1至M4）和macOS 14或更高版本。不支持Intel Mac。',
           '**最适合：** 想在不使用终端的情况下浏览、下载和聊天的新手。',
         ],
       },
@@ -1642,9 +1642,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan是免费的开源桌面聊天应用，在本地运行模型。** 它像聊天助手一样使用，并为你下载模型。完整评测：[Jan评测](/zh/power-local-llm/jan-review)。',
         items: [
-          '**简介：** 开源桌面应用（目录记录的许可证为Apache 2.0变体），提供macOS通用版下载。',
+          '**简介：** 开源桌面应用（许可证为Apache 2.0变体），提供macOS通用版下载。',
           '**最新版本：** v0.8.8，2026年10月28日（[来源](https://github.com/janhq/jan/releases)）。',
-          '**Mac要求：** 其README列出macOS 13.6或更高版本，3B模型约需8 GB内存，7B模型约需16 GB。在 Mac 上，macOS 自身至少占用 8 GB 统一内存，因此请在这些数字上再加 8 GB。',
+          '**Mac要求：** 其README列出macOS 13.6或更高版本，3B模型约需8 GB内存，7B模型约需16 GB。这些数字是整台 Mac 的总内存（已包含 macOS）：3B模型适合8–16 GB的Mac，7B模型需要16 GB。',
           '**最适合：** 想要托管聊天助手的开源替代品的用户。',
         ],
       },
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty是一款精致的聊天应用，可在同一窗口中与本地模型和云服务商对话。** 它是闭源软件，有免费版。完整评测：[Msty评测](/zh/power-local-llm/msty-review)。',
         items: [
-          '**简介：** CloudStack, LLC开发的桌面聊天客户端，更新日志发布在msty.ai。目录将其列为免费增值、闭源。',
+          '**简介：** CloudStack, LLC开发的桌面聊天客户端，更新日志发布在msty.ai。它采用免费增值模式，闭源。',
           '**最新版本：** Msty Studio 3.0.2，2026年12月8日（[来源](https://msty.ai/changelog)）。',
           '**Mac要求：** PromptQuorum查看的页面均未公布；安装前请到msty.ai确认。',
           '**最适合：** 想用一个界面连接多个服务商和模型的人。',
@@ -1676,11 +1676,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI：浏览器聊天界面',
         content:
-          '**Open WebUI为本地模型提供类似ChatGPT的网页界面，但本身不运行模型。** 请与Ollama搭配使用。完整评测：[Open WebUI评测](/zh/local-llms/open-webui-review)。替代方案：[最佳本地LLM前端](/zh/local-llms/best-local-llm-frontends)。',
+          '**Open WebUI为本地模型提供类似ChatGPT的网页界面；Web服务器版本身不运行模型。** 请搭配Ollama，或使用带可选llama.cpp引擎的Open WebUI Desktop。',
         items: [
           '**简介：** 自托管网页应用，用Docker或pip安装。自v0.6.6起采用带品牌条款的修改版BSD-3-Clause许可证，项目自己说明它不是OSI批准的许可证；仍可免费运行。',
           '**最新版本：** v0.14.0，2026年12月7日（[来源](https://github.com/open-webui/open-webui/releases)）。',
-          '**Mac要求：** 除Docker或Python外没有其他要求；任何有浏览器的Mac都能打开，模型在你连接的后端中运行。该项目还发布了[Open WebUI Desktop](https://github.com/open-webui/desktop)（macOS 12或更高版本，支持Apple Silicon和Intel），可替你安装并运行Open WebUI。',
+          '**Mac要求：** 除Docker或Python外没有其他要求；任何有浏览器的Mac都能打开，模型在你连接的后端中运行。该项目还发布了[Open WebUI Desktop](https://github.com/open-webui/desktop)（macOS 12或更高版本，支持Apple Silicon和Intel），可替你安装并运行Open WebUI。 Desktop还提供可选的内置llama.cpp引擎（[更新日志](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)）。',
           '**最适合：** 在Ollama之上为一人或多人提供浏览器界面。',
         ],
       },
@@ -1727,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**无论选哪款应用，限制都来自统一内存。** 应用改变的是界面，而不是模型所需的内存。',
         items: [
-          'Jan的README给出了起步参考：3B模型约8 GB内存，7B模型16 GB，13B模型32 GB。在 Mac 上，macOS 自身至少占用 8 GB 统一内存，因此请在这些数字上再加 8 GB。',
+          'Jan的README给出了起步参考：3B模型约8 GB内存，7B模型16 GB，13B模型32 GB。这些数字是整台 Mac 的总内存（已包含 macOS）：3B模型适合8–16 GB的Mac，7B模型需要16 GB。',
           '更大的量化模型需要更多内存；下载前请查看模型卡，并为macOS留出内存。',
           '模型格式也要注意：在Apple Silicon上，LM Studio可以运行GGUF（llama.cpp）和MLX两种模型，下载前请确认提供的是哪种格式。',
           '**查看当前谁在占内存：**`ollama ps`列出已加载的Ollama模型；菜单栏监控工具[LLM Radar](/zh/power-local-llm/llm-radar-review)据开发者称可显示多个应用加载的模型（我们未做实机测试）。',
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见错误',
         items: [
           '**在Intel Mac上安装LM Studio或oMLX。** 两者都需要Apple Silicon。请改用Ollama（Intel上仅CPU）或AnythingLLM。',
-          '**以为Open WebUI会运行模型。** 它只是界面；请先安装Ollama或其他后端。',
+          '**以为Open WebUI的Web服务器会运行模型。** 它只是界面；请先安装Ollama或其他后端，或在Open WebUI Desktop中启用llama.cpp引擎。',
           '**以为每个聊天应用都完全在本地运行。** Jan、Msty、Chatbox、Open WebUI和AnythingLLM也可以连接云服务商，Ollama还提供可选的云端模型；发送私密文本前请检查模型或服务商设置。',
           '**下载比内存还大的模型。** 应用会安装它，但响应会很慢或失败。先从小模型开始，再逐步升级。',
           '**安装五款应用，各自有独立的模型文件夹。** 每款应用可能各存一份相同的模型；保留一两款即可节省磁盘空间。',
@@ -1807,11 +1807,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac上的本地LLM能离线使用吗？',
-            a: '已下载的模型可以。LM Studio、Ollama、Jan和oMLX在你的Mac上运行模型。云端模型、云服务商和网页搜索需要联网。',
+            a: '已下载的模型可以。LM Studio、Ollama、Jan、oMLX、AnythingLLM（内置引擎）和Open WebUI Desktop（可选的llama.cpp引擎）都可以在你的Mac上运行模型。云端模型、云服务商和网页搜索需要联网。',
           },
           {
             q: '我需要多少内存？',
-            a: '取决于模型，而不是应用。Jan的README建议3B模型约8 GB内存，7B模型约16 GB。在 Mac 上，macOS 自身至少占用 8 GB 统一内存，因此请在这些数字上再加 8 GB。更大的模型需要更多；请查看各模型卡。',
+            a: '取决于模型，而不是应用。Jan的README建议3B模型约8 GB内存，7B模型约16 GB。这些数字是整台 Mac 的总内存（已包含 macOS）：3B模型适合8–16 GB的Mac，7B模型需要16 GB。更大的模型需要更多；请查看各模型卡。',
           },
           {
             q: '可以在MacBook Pro上本地运行Llama等大模型吗？',
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac上有哪些Ollama替代品？',
-            a: '想要图形界面选LM Studio，想要开源聊天应用选Jan，想在macOS 15或更高版本的Apple Silicon上运行MLX服务器选oMLX。Open WebUI需要模型后端，单独使用并不能替代Ollama。',
+            a: '想要图形界面选LM Studio，想要开源聊天应用选Jan，想在macOS 15或更高版本的Apple Silicon上运行MLX服务器选oMLX。Open WebUI的Web服务器版需要模型后端，单独使用并不能替代Ollama；Open WebUI Desktop则可以用可选的llama.cpp引擎运行模型。',
           },
           {
             q: 'Mac上有轻量级的本地大模型运行工具吗？',
@@ -1927,20 +1927,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama es el estándar para usuarios de terminal y desarrolladores.** Licencia MIT, macOS 14+, usa la GPU de los chips Apple serie M (los Mac Intel solo CPU) y se instala con una imagen de disco o `brew install ollama`.',
           '**Jan es la app de chat de código abierto.** App de escritorio gratuita que ejecuta modelos en local; su README indica macOS 13.6 o posterior.',
           '**AnythingLLM sirve para tus propios documentos.** Licencia MIT, instaladores de escritorio para Apple Silicon y Mac Intel, chat de documentos integrado.',
-          '**Open WebUI es una interfaz de navegador, no un ejecutor de modelos.** Se conecta a Ollama u otros backends; se instala con Docker o pip.',
+          '**Open WebUI es ante todo una interfaz de navegador.** El servidor web (Docker o pip) se conecta a Ollama u otros backends; la app independiente Open WebUI Desktop también puede ejecutar modelos con un motor llama.cpp integrado opcional.',
           '**Msty y Chatbox son clientes de chat multiproveedor.** Ambos pueden usar modelos locales y proveedores en la nube; revisa el ajuste del proveedor si la privacidad importa.',
           '**oMLX es para velocidad nativa de Apple.** Servidor de inferencia MLX con licencia Apache-2.0 para Apple Silicon con app para Mac; requiere macOS 15 o posterior.',
-          '**La memoria fija el tamaño del modelo, no la app.** El README de Jan indica unos 8 GB de RAM para modelos de 3B y 16 GB para modelos de 7B; cualquier app de esta lista choca con el mismo límite. En un Mac, macOS se reserva al menos 8 GB de memoria unificada, así que suma 8 GB a estas cifras.',
+          '**La memoria fija el tamaño del modelo, no la app.** El README de Jan indica unos 8 GB de RAM para modelos de 3B y 16 GB para modelos de 7B; cualquier app de esta lista choca con el mismo límite. Son cifras de memoria total del Mac, con macOS incluido: un modelo de 3B cabe en un Mac de 8 a 16 GB y uno de 7B necesita 16 GB.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Apps comparadas:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox, Loci.',
-          '**Últimas versiones originales:** LM Studio 0.4.31 (9 dic 2026) · Ollama v0.40.22 (5 dic 2026) · Jan v0.8.8 (28 oct 2026) · Open WebUI v0.14.0 (7 dic 2026) · oMLX v0.8.5 (4 dic 2026) · AnythingLLM v1.21.0 (11 dic 2026) · Msty Studio 3.0.2 (8 dic 2026) · Chatbox v1.25.0 (11 dic 2026). En la fecha de actualización de esta página ninguna tiene más de 3 meses, así que no se aplica ningún aviso de abandono.',
+          '**Apps comparadas:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; además, Loci, una incorporación reciente que se presenta aparte.',
+          '**Últimas versiones originales:** LM Studio 0.4.31 (9 dic 2026) · Ollama v0.40.22 (5 dic 2026) · Jan v0.8.8 (28 oct 2026) · Open WebUI v0.14.0 (7 dic 2026) · oMLX v0.8.5 (4 dic 2026) · AnythingLLM v1.21.0 (11 dic 2026) · Msty Studio 3.0.2 (8 dic 2026) · Chatbox v1.25.0 (11 dic 2026).',
           '**Solo Apple Silicon:** LM Studio y oMLX. Los Mac Intel siguen ejecutando Ollama (solo CPU) y AnythingLLM.',
-          '**Ejecutan modelos en tu Mac:** LM Studio, Ollama, Jan, oMLX. **También ofrecen modelos o proveedores en la nube:** Jan, Ollama (modelos en la nube opcionales), Msty, Chatbox, Open WebUI, AnythingLLM.',
+          '**Ejecutan modelos en tu Mac:** LM Studio, Ollama, Jan, oMLX, AnythingLLM (motor integrado) y Open WebUI Desktop (motor llama.cpp opcional). **También ofrecen modelos o proveedores en la nube:** Jan, Ollama (modelos en la nube opcionales), Msty, Chatbox, Open WebUI, AnythingLLM.',
           '**Sin benchmarks:** PromptQuorum no midió los tokens por segundo de estas apps en Mac; esta guía compara datos de fuentes oficiales.',
         ],
       },
@@ -1986,9 +1986,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio es la forma más fácil de ejecutar un modelo en Mac con una ventana de app normal.** Incluye un explorador de modelos, una vista de chat y un modo servidor local. Análisis completo: [reseña de LM Studio](/es/power-local-llm/lm-studio-review).',
         items: [
-          '**Qué es:** una app gráfica gratuita para modelos locales; el sitio de LM Studio describe su runtime como MLX y llama.cpp por debajo. Es de código cerrado y, según el registro del directorio, gratuita para uso personal y profesional.',
+          '**Qué es:** una app gráfica gratuita para modelos locales; el sitio de LM Studio describe su runtime como MLX y llama.cpp por debajo. Es de código cerrado y gratuita para uso personal y profesional.',
           '**Última versión:** 0.4.31, 9 dic 2026 ([fuente](https://lmstudio.ai/changelog/lmstudio)).',
-          '**Requisito de Mac:** Apple Silicon (se citan M1 a M4) y macOS 14 o posterior, según la página de requisitos del sistema de LM Studio. Los Mac Intel no son compatibles.',
+          '**Requisito de Mac:** cualquier Mac con Apple Silicon (la documentación cita de M1 a M4) y macOS 14 o posterior, según la página de requisitos del sistema de LM Studio. Los Mac Intel no son compatibles.',
           '**Mejor para:** quienes empiezan y quieren explorar, descargar y chatear sin terminal.',
         ],
       },
@@ -2010,9 +2010,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan es una app de chat de escritorio gratuita y de código abierto que ejecuta modelos en local.** Se usa como un asistente de chat y descarga los modelos por ti. Análisis completo: [reseña de Jan](/es/power-local-llm/jan-review).',
         items: [
-          '**Qué es:** una app de escritorio de código abierto (el directorio indica una variante de Apache 2.0) con descarga universal para macOS.',
+          '**Qué es:** una app de escritorio de código abierto (licencia basada en Apache 2.0) con descarga universal para macOS.',
           '**Última versión:** v0.8.8, 28 oct 2026 ([fuente](https://github.com/janhq/jan/releases)).',
-          '**Requisito de Mac:** su README indica macOS 13.6 o posterior, con unos 8 GB de RAM para modelos de 3B y 16 GB para modelos de 7B. En un Mac, macOS se reserva al menos 8 GB de memoria unificada, así que suma 8 GB a estas cifras.',
+          '**Requisito de Mac:** su README indica macOS 13.6 o posterior, con unos 8 GB de RAM para modelos de 3B y 16 GB para modelos de 7B. Son cifras de memoria total del Mac, con macOS incluido: un modelo de 3B cabe en un Mac de 8 a 16 GB y uno de 7B necesita 16 GB.',
           '**Mejor para:** quienes quieren una alternativa de código abierto a un asistente de chat alojado.',
         ],
       },
@@ -2022,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty es una app de chat muy cuidada que puede hablar con modelos locales y con proveedores en la nube en la misma ventana.** Es de código cerrado con nivel gratuito. Análisis completo: [reseña de Msty](/es/power-local-llm/msty-review).',
         items: [
-          '**Qué es:** un cliente de chat de escritorio de CloudStack, LLC; el registro de cambios se publica en msty.ai. El directorio la clasifica como freemium y de código cerrado.',
+          '**Qué es:** un cliente de chat de escritorio de CloudStack, LLC; el registro de cambios se publica en msty.ai. Es freemium y de código cerrado.',
           '**Última versión:** Msty Studio 3.0.2, 8 dic 2026 ([fuente](https://msty.ai/changelog)).',
           '**Requisito de Mac:** no figura en las páginas que revisó PromptQuorum; confírmalo en msty.ai antes de instalar.',
           '**Mejor para:** quienes quieren una sola interfaz para varios proveedores y modelos.',
@@ -2044,11 +2044,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI: interfaz de chat en el navegador',
         content:
-          '**Open WebUI ofrece una interfaz web al estilo ChatGPT para modelos locales, pero no ejecuta los modelos por sí mismo.** Combínalo con Ollama. Análisis completo: [reseña de Open WebUI](/es/local-llms/open-webui-review). Alternativas: [mejores interfaces para LLM local](/es/local-llms/best-local-llm-frontends).',
+          '**Open WebUI te da una interfaz web al estilo ChatGPT para modelos locales; la versión de servidor web no ejecuta modelos por sí misma.** Combínala con Ollama o usa Open WebUI Desktop con su motor llama.cpp opcional.',
         items: [
           '**Qué es:** una app web autoalojada que se instala con Docker o pip. Desde la v0.6.6 usa una licencia BSD-3-Clause modificada con una cláusula de marca que el proyecto dice que no está aprobada por la OSI; su uso sigue siendo gratuito.',
           '**Última versión:** v0.14.0, 7 dic 2026 ([fuente](https://github.com/open-webui/open-webui/releases)).',
-          '**Requisito de Mac:** ninguno más allá de Docker o Python; cualquier Mac con navegador puede abrirla y los modelos se ejecutan en el backend que conectes. El proyecto también publica [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 o posterior, Apple Silicon e Intel), que instala y ejecuta Open WebUI por ti.',
+          '**Requisito de Mac:** ninguno más allá de Docker o Python; cualquier Mac con navegador puede abrirla y los modelos se ejecutan en el backend que conectes. El proyecto también publica [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 o posterior, Apple Silicon e Intel), que instala y ejecuta Open WebUI por ti. Desktop también ofrece un motor llama.cpp integrado opcional ([registro de cambios](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**Mejor para:** una interfaz de navegador para uno o varios usuarios sobre Ollama.',
         ],
       },
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**La memoria unificada es el límite, elijas la app que elijas.** La app cambia la interfaz, no la memoria que necesita un modelo.',
         items: [
-          'El README de Jan da una guía inicial: unos 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B y 32 GB para modelos de 13B. En un Mac, macOS se reserva al menos 8 GB de memoria unificada, así que suma 8 GB a estas cifras.',
+          'El README de Jan da una guía inicial: unos 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B y 32 GB para modelos de 13B. Son cifras de memoria total del Mac, con macOS incluido: un modelo de 3B cabe en un Mac de 8 a 16 GB y uno de 7B necesita 16 GB.',
           'Los modelos cuantizados más grandes necesitan más memoria; revisa la ficha del modelo antes de descargarlo y deja memoria libre para macOS.',
           'El formato del modelo también importa: en Apple Silicon, LM Studio ejecuta modelos GGUF (llama.cpp) y MLX. Comprueba qué formato ofrece la descarga.',
           '**Ver qué ocupa memoria ahora:** `ollama ps` lista los modelos de Ollama cargados; [LLM Radar](/es/power-local-llm/llm-radar-review), un monitor de la barra de menús que no hemos probado, muestra según su creador los modelos cargados en varias apps.',
@@ -2113,7 +2113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Errores comunes',
         items: [
           '**Instalar LM Studio u oMLX en un Mac Intel.** Ambos requieren Apple Silicon. Usa Ollama (solo CPU en Intel) o AnythingLLM.',
-          '**Esperar que Open WebUI ejecute modelos.** Es solo la interfaz; instala antes Ollama u otro backend.',
+          '**Esperar que el servidor web de Open WebUI ejecute modelos.** Es solo la interfaz; instala antes Ollama u otro backend, o activa el motor llama.cpp en Open WebUI Desktop.',
           '**Suponer que toda app de chat es totalmente local.** Jan, Msty, Chatbox, Open WebUI y AnythingLLM también pueden conectarse a proveedores en la nube, y Ollama ofrece modelos en la nube opcionales; revisa el ajuste del modelo o proveedor antes de enviar texto privado.',
           '**Descargar un modelo más grande que tu memoria.** La app lo instalará, pero las respuestas serán lentas o fallarán. Empieza con uno pequeño y ve subiendo.',
           '**Instalar cinco apps con carpetas de modelos separadas.** Cada app puede guardar su propia copia del mismo modelo; quédate con una o dos para ahorrar espacio en disco.',
@@ -2175,11 +2175,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Funciona un LLM local en Mac sin conexión?',
-            a: 'Sí, con los modelos que ya has descargado. LM Studio, Ollama, Jan y oMLX ejecutan los modelos en tu Mac. Los modelos en la nube, los proveedores en la nube y la búsqueda web necesitan conexión a internet.',
+            a: 'Sí, con los modelos que ya has descargado. LM Studio, Ollama, Jan, oMLX, AnythingLLM (motor integrado) y Open WebUI Desktop (motor llama.cpp opcional) pueden ejecutar modelos en tu Mac. Los modelos en la nube, los proveedores en la nube y la búsqueda web necesitan conexión a internet.',
           },
           {
             q: '¿Cuánta RAM necesito?',
-            a: 'Depende del modelo, no de la app. El README de Jan sugiere unos 8 GB de RAM para modelos de 3B y 16 GB para modelos de 7B. En un Mac, macOS se reserva al menos 8 GB de memoria unificada, así que suma 8 GB a estas cifras. Los modelos más grandes necesitan más; revisa la ficha de cada modelo.',
+            a: 'Depende del modelo, no de la app. El README de Jan sugiere unos 8 GB de RAM para modelos de 3B y 16 GB para modelos de 7B. Son cifras de memoria total del Mac, con macOS incluido: un modelo de 3B cabe en un Mac de 8 a 16 GB y uno de 7B necesita 16 GB. Los modelos más grandes necesitan más; revisa la ficha de cada modelo.',
           },
           {
             q: '¿Puedo ejecutar Llama u otros LLM en local en un MacBook Pro?',
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué alternativas a Ollama hay en Mac?',
-            a: 'LM Studio si quieres una app gráfica, Jan si quieres una app de chat de código abierto y oMLX si quieres un servidor MLX en Apple Silicon con macOS 15 o posterior. Open WebUI por sí solo no es una alternativa, porque necesita un backend de modelos.',
+            a: 'LM Studio si quieres una app gráfica, Jan si quieres una app de chat de código abierto y oMLX si quieres un servidor MLX en Apple Silicon con macOS 15 o posterior. El servidor web de Open WebUI por sí solo no es una alternativa, porque necesita un backend de modelos; Open WebUI Desktop puede ejecutar modelos con su motor llama.cpp opcional.',
           },
           {
             q: '¿Qué app es un ejecutor ligero de LLM local para Mac?',
@@ -2295,20 +2295,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama는 터미널 사용자와 개발자의 표준입니다.** MIT 라이선스, macOS 14 이상, Apple M 시리즈 GPU에서 동작하며(Intel Mac은 CPU만) 디스크 이미지 또는 `brew install ollama`로 설치합니다.',
           '**Jan은 오픈소스 채팅 앱입니다.** 모델을 로컬에서 실행하는 무료 데스크톱 앱이며 README에는 macOS 13.6 이상으로 표기되어 있습니다.',
           '**AnythingLLM은 내 문서에 적합합니다.** MIT 라이선스이며 Apple Silicon과 Intel Mac용 데스크톱 설치 파일, 문서 채팅이 내장되어 있습니다.',
-          '**Open WebUI는 브라우저 인터페이스이지 모델 실행기가 아닙니다.** Ollama 등 백엔드에 연결하며 Docker 또는 pip로 설치합니다.',
+          '**Open WebUI는 무엇보다 브라우저 인터페이스입니다.** 웹 서버(Docker 또는 pip)는 Ollama 등 백엔드에 연결하며, 별도의 Open WebUI Desktop 앱은 선택형 내장 llama.cpp 엔진으로 모델을 실행할 수도 있습니다.',
           '**Msty와 Chatbox는 다중 공급자 채팅 클라이언트입니다.** 둘 다 로컬 모델과 클라우드 공급자를 쓸 수 있으므로 개인정보가 중요하다면 공급자 설정을 확인하십시오.',
           '**oMLX는 Apple 네이티브 속도를 원하는 경우에 맞습니다.** Apple Silicon용 Apache-2.0 MLX 추론 서버와 Mac 앱이며 macOS 15 이상이 필요합니다.',
-          '**모델 크기를 정하는 것은 앱이 아니라 메모리입니다.** Jan의 README는 3B 모델에 약 8 GB, 7B 모델에 16 GB RAM을 안내하며, 이 목록의 어떤 앱도 같은 한계를 따릅니다. Mac에서는 macOS가 통합 메모리를 최소 8 GB 사용하므로 이 수치에 8 GB를 더하십시오.',
+          '**모델 크기를 정하는 것은 앱이 아니라 메모리입니다.** Jan의 README는 3B 모델에 약 8 GB, 7B 모델에 16 GB RAM을 안내하며, 이 목록의 어떤 앱도 같은 한계를 따릅니다. 이 수치는 macOS를 포함한 Mac 전체 메모리 기준입니다. 3B 모델은 8~16 GB Mac에서 쓸 수 있고, 7B 모델에는 16 GB가 필요합니다.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**비교한 앱:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox, Loci.',
-          '**최신 업스트림 릴리스:** LM Studio 0.4.31(2026년 12월 9일) · Ollama v0.40.22(2026년 12월 5일) · Jan v0.8.8(2026년 10월 28일) · Open WebUI v0.14.0(2026년 12월 7일) · oMLX v0.8.5(2026년 12월 4일) · AnythingLLM v1.21.0(2026년 12월 11일) · Msty Studio 3.0.2(2026년 12월 8일) · Chatbox v1.25.0(2026년 12월 11일). 이 페이지의 업데이트 날짜 기준으로 3개월보다 오래된 릴리스는 없으므로 업데이트 중단 경고는 해당되지 않습니다.',
+          '**비교한 앱:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. 별도로 새로 추가한 Loci도 소개합니다.',
+          '**최신 업스트림 릴리스:** LM Studio 0.4.31(2026년 12월 9일) · Ollama v0.40.22(2026년 12월 5일) · Jan v0.8.8(2026년 10월 28일) · Open WebUI v0.14.0(2026년 12월 7일) · oMLX v0.8.5(2026년 12월 4일) · AnythingLLM v1.21.0(2026년 12월 11일) · Msty Studio 3.0.2(2026년 12월 8일) · Chatbox v1.25.0(2026년 12월 11일).',
           '**Apple Silicon 전용:** LM Studio와 oMLX. Intel Mac에서는 Ollama(CPU만)와 AnythingLLM을 실행할 수 있습니다.',
-          '**Mac에서 모델 실행:** LM Studio, Ollama, Jan, oMLX. **클라우드 모델이나 공급자도 제공:** Jan, Ollama(선택형 클라우드 모델), Msty, Chatbox, Open WebUI, AnythingLLM.',
+          '**Mac에서 모델 실행:** LM Studio, Ollama, Jan, oMLX, AnythingLLM(내장 엔진), Open WebUI Desktop(선택형 llama.cpp 엔진). **클라우드 모델이나 공급자도 제공:** Jan, Ollama(선택형 클라우드 모델), Msty, Chatbox, Open WebUI, AnythingLLM.',
           '**벤치마크 없음:** PromptQuorum은 이 앱들의 Mac 초당 토큰 수를 측정하지 않았습니다. 이 가이드는 공식 출처의 사실을 비교합니다.',
         ],
       },
@@ -2354,9 +2354,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio는 일반적인 앱 창으로 Mac에서 모델을 실행하는 가장 쉬운 방법입니다.** 모델 탐색기, 채팅 화면, 로컬 서버 모드를 갖추고 있습니다. 전체 리뷰: [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review).',
         items: [
-          '**개요:** 로컬 모델용 무료 GUI 앱입니다. LM Studio 사이트는 런타임을 내부적으로 MLX와 llama.cpp를 사용한다고 설명합니다. 비공개 소스이며 디렉토리 기록에는 개인·업무용 모두 무료로 되어 있습니다.',
+          '**개요:** 로컬 모델용 무료 GUI 앱입니다. LM Studio 사이트는 런타임을 내부적으로 MLX와 llama.cpp를 사용한다고 설명합니다. 비공개 소스이며 개인·업무용 모두 무료입니다.',
           '**최신 릴리스:** 0.4.31, 2026년 12월 9일([출처](https://lmstudio.ai/changelog/lmstudio)).',
-          '**Mac 요구 사항:** LM Studio 시스템 요구 사항 페이지에 따르면 Apple Silicon(M1~M4 표기)과 macOS 14 이상이 필요합니다. Intel Mac은 지원하지 않습니다.',
+          '**Mac 요구 사항:** LM Studio 시스템 요구 사항 페이지에 따르면 Apple Silicon Mac(문서에는 M1~M4 표기)과 macOS 14 이상이 필요합니다. Intel Mac은 지원하지 않습니다.',
           '**추천 대상:** 터미널 없이 탐색, 다운로드, 채팅을 하려는 처음 사용하는 분.',
         ],
       },
@@ -2378,9 +2378,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan은 모델을 로컬에서 실행하는 무료 오픈소스 데스크톱 채팅 앱입니다.** 채팅 비서처럼 쓰며 모델 다운로드도 대신해 줍니다. 전체 리뷰: [Jan 리뷰](/ko/power-local-llm/jan-review).',
         items: [
-          '**개요:** 오픈소스 데스크톱 앱입니다(디렉토리에는 Apache 2.0 변형 라이선스로 기재). macOS 유니버설 다운로드를 제공합니다.',
+          '**개요:** 오픈소스 데스크톱 앱입니다(Apache 2.0 변형 라이선스). macOS 유니버설 다운로드를 제공합니다.',
           '**최신 릴리스:** v0.8.8, 2026년 10월 28일([출처](https://github.com/janhq/jan/releases)).',
-          '**Mac 요구 사항:** README에는 macOS 13.6 이상, 3B 모델에 약 8 GB, 7B 모델에 16 GB RAM이 안내되어 있습니다. Mac에서는 macOS가 통합 메모리를 최소 8 GB 사용하므로 이 수치에 8 GB를 더하십시오.',
+          '**Mac 요구 사항:** README에는 macOS 13.6 이상, 3B 모델에 약 8 GB, 7B 모델에 16 GB RAM이 안내되어 있습니다. 이 수치는 macOS를 포함한 Mac 전체 메모리 기준입니다. 3B 모델은 8~16 GB Mac에서 쓸 수 있고, 7B 모델에는 16 GB가 필요합니다.',
           '**추천 대상:** 호스팅형 채팅 비서의 오픈소스 대안을 원하는 사용자.',
         ],
       },
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty는 같은 창에서 로컬 모델과 클라우드 공급자를 함께 쓸 수 있는 완성도 높은 채팅 앱입니다.** 비공개 소스이며 무료 요금제가 있습니다. 전체 리뷰: [Msty 리뷰](/ko/power-local-llm/msty-review).',
         items: [
-          '**개요:** CloudStack, LLC의 데스크톱 채팅 클라이언트로 변경 내역은 msty.ai에 게시됩니다. 디렉토리에는 프리미엄, 비공개 소스로 분류되어 있습니다.',
+          '**개요:** CloudStack, LLC의 데스크톱 채팅 클라이언트로 변경 내역은 msty.ai에 게시됩니다. 프리미엄(freemium) 방식이며 비공개 소스입니다.',
           '**최신 릴리스:** Msty Studio 3.0.2, 2026년 12월 8일([출처](https://msty.ai/changelog)).',
           '**Mac 요구 사항:** PromptQuorum이 확인한 페이지에는 공개되어 있지 않습니다. 설치 전에 msty.ai에서 확인하십시오.',
           '**추천 대상:** 여러 공급자와 모델을 하나의 화면에서 쓰고 싶은 사용자.',
@@ -2412,11 +2412,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI: 브라우저 채팅 인터페이스',
         content:
-          '**Open WebUI는 로컬 모델용 ChatGPT 스타일 웹 인터페이스이지만 모델을 직접 실행하지는 않습니다.** Ollama와 함께 쓰십시오. 전체 리뷰: [Open WebUI 리뷰](/ko/local-llms/open-webui-review). 대안: [최고의 로컬 LLM 프론트엔드](/ko/local-llms/best-local-llm-frontends).',
+          '**Open WebUI는 로컬 모델용 ChatGPT 방식의 웹 인터페이스이며, 웹 서버 버전은 자체적으로 모델을 실행하지 않습니다.** Ollama와 함께 쓰거나 선택형 llama.cpp 엔진이 있는 Open WebUI Desktop을 사용하십시오.',
         items: [
           '**개요:** Docker 또는 pip로 설치하는 셀프 호스팅 웹 앱입니다. v0.6.6부터 브랜딩 조항이 있는 수정된 BSD-3-Clause 라이선스를 사용하며, 프로젝트 스스로 OSI 승인 라이선스가 아니라고 밝힙니다. 무료로 실행할 수 있습니다.',
           '**최신 릴리스:** v0.14.0, 2026년 12월 7일([출처](https://github.com/open-webui/open-webui/releases)).',
-          '**Mac 요구 사항:** Docker 또는 Python 외에는 없습니다. 브라우저가 있는 Mac이면 열 수 있고 모델은 연결한 백엔드에서 실행됩니다. 또한 프로젝트는 Open WebUI를 설치하고 실행해 주는 [Open WebUI Desktop](https://github.com/open-webui/desktop)(macOS 12 이상, Apple Silicon 및 Intel)을 배포합니다.',
+          '**Mac 요구 사항:** Docker 또는 Python 외에는 없습니다. 브라우저가 있는 Mac이면 열 수 있고 모델은 연결한 백엔드에서 실행됩니다. 또한 프로젝트는 Open WebUI를 설치하고 실행해 주는 [Open WebUI Desktop](https://github.com/open-webui/desktop)(macOS 12 이상, Apple Silicon 및 Intel)을 배포합니다. Desktop에는 선택형 내장 llama.cpp 엔진도 있습니다([변경 내역](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**추천 대상:** Ollama 위에 얹는 1인 또는 다중 사용자용 브라우저 인터페이스.',
         ],
       },
@@ -2463,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**어떤 앱을 고르든 한계는 통합 메모리입니다.** 앱이 바꾸는 것은 인터페이스이지 모델이 필요로 하는 메모리가 아닙니다.',
         items: [
-          'Jan의 README가 제시하는 출발 기준은 3B 모델에 약 8 GB, 7B 모델에 16 GB, 13B 모델에 32 GB RAM입니다. Mac에서는 macOS가 통합 메모리를 최소 8 GB 사용하므로 이 수치에 8 GB를 더하십시오.',
+          'Jan의 README가 제시하는 출발 기준은 3B 모델에 약 8 GB, 7B 모델에 16 GB, 13B 모델에 32 GB RAM입니다. 이 수치는 macOS를 포함한 Mac 전체 메모리 기준입니다. 3B 모델은 8~16 GB Mac에서 쓸 수 있고, 7B 모델에는 16 GB가 필요합니다.',
           '더 큰 양자화 모델은 더 많은 메모리가 필요합니다. 다운로드 전에 모델 카드를 확인하고 macOS를 위한 여유 메모리를 남겨 두십시오.',
           '모델 형식도 중요합니다. Apple Silicon에서 LM Studio는 GGUF(llama.cpp) 모델과 MLX 모델을 모두 실행하므로, 내려받을 때 어떤 형식인지 확인하십시오.',
           '**지금 메모리를 쓰는 것 확인하기:** `ollama ps`는 올라간 Ollama 모델을 보여줍니다. 메뉴 막대 모니터 [LLM Radar](/ko/power-local-llm/llm-radar-review)는 개발사에 따르면 여러 앱에 올라간 모델을 보여줍니다(직접 시험하지는 않았습니다).',
@@ -2481,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '흔한 실수',
         items: [
           '**Intel Mac에 LM Studio나 oMLX를 설치하는 것.** 둘 다 Apple Silicon이 필요합니다. 대신 Ollama(Intel에서는 CPU만)나 AnythingLLM을 쓰십시오.',
-          '**Open WebUI가 모델을 실행한다고 기대하는 것.** 인터페이스일 뿐이므로 먼저 Ollama 등 백엔드를 설치하십시오.',
+          '**Open WebUI 웹 서버가 모델을 실행한다고 기대하는 것.** 인터페이스일 뿐이므로 먼저 Ollama 등 백엔드를 설치하거나 Open WebUI Desktop에서 llama.cpp 엔진을 켜십시오.',
           '**모든 채팅 앱이 완전히 로컬이라고 가정하는 것.** Jan, Msty, Chatbox, Open WebUI, AnythingLLM은 클라우드 공급자에도 연결할 수 있고, Ollama는 선택형 클라우드 모델을 제공합니다. 비공개 텍스트를 보내기 전에 모델이나 공급자 설정을 확인하십시오.',
           '**메모리보다 큰 모델을 내려받는 것.** 앱은 설치해 주지만 응답이 느리거나 실패합니다. 작은 모델로 시작해 단계적으로 올리십시오.',
           '**모델 폴더가 따로인 앱을 다섯 개 설치하는 것.** 앱마다 같은 모델의 사본을 저장할 수 있습니다. 한두 개만 남기면 디스크를 아낄 수 있습니다.',
@@ -2543,11 +2543,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac의 로컬 LLM은 오프라인에서 동작합니까?',
-            a: '이미 내려받은 모델은 그렇습니다. LM Studio, Ollama, Jan, oMLX는 Mac에서 모델을 실행합니다. 클라우드 모델, 클라우드 공급자, 웹 검색에는 인터넷 연결이 필요합니다.',
+            a: '이미 내려받은 모델은 그렇습니다. LM Studio, Ollama, Jan, oMLX, AnythingLLM(내장 엔진), Open WebUI Desktop(선택형 llama.cpp 엔진)은 Mac에서 모델을 실행할 수 있습니다. 클라우드 모델, 클라우드 공급자, 웹 검색에는 인터넷 연결이 필요합니다.',
           },
           {
             q: 'RAM은 얼마나 필요합니까?',
-            a: '앱이 아니라 모델에 따라 다릅니다. Jan의 README는 3B 모델에 약 8 GB, 7B 모델에 16 GB RAM을 제안합니다. Mac에서는 macOS가 통합 메모리를 최소 8 GB 사용하므로 이 수치에 8 GB를 더하십시오. 더 큰 모델은 더 많이 필요하므로 각 모델 카드를 확인하십시오.',
+            a: '앱이 아니라 모델에 따라 다릅니다. Jan의 README는 3B 모델에 약 8 GB, 7B 모델에 16 GB RAM을 제안합니다. 이 수치는 macOS를 포함한 Mac 전체 메모리 기준입니다. 3B 모델은 8~16 GB Mac에서 쓸 수 있고, 7B 모델에는 16 GB가 필요합니다. 더 큰 모델은 더 많이 필요하므로 각 모델 카드를 확인하십시오.',
           },
           {
             q: 'MacBook Pro에서 Llama 같은 LLM을 로컬로 실행할 수 있습니까?',
@@ -2555,7 +2555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac에서 Ollama를 대신할 앱은 무엇입니까?',
-            a: '그래픽 앱을 원하면 LM Studio, 오픈 소스 채팅 앱을 원하면 Jan, macOS 15 이상의 Apple Silicon에서 MLX 서버를 원하면 oMLX입니다. Open WebUI는 모델 백엔드가 필요하므로 단독으로는 대안이 되지 않습니다.',
+            a: '그래픽 앱을 원하면 LM Studio, 오픈 소스 채팅 앱을 원하면 Jan, macOS 15 이상의 Apple Silicon에서 MLX 서버를 원하면 oMLX입니다. Open WebUI 웹 서버는 모델 백엔드가 필요하므로 단독으로는 대안이 되지 않지만, Open WebUI Desktop은 선택형 llama.cpp 엔진으로 모델을 실행할 수 있습니다.',
           },
           {
             q: 'Mac용 가벼운 로컬 LLM 실행 도구는 무엇입니까?',
@@ -2663,20 +2663,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Ollama é o padrão para quem usa o terminal e para desenvolvedores.** Licença MIT, macOS 14+, usa a GPU dos chips Apple série M (Macs Intel só CPU) e instala por imagem de disco ou `brew install ollama`.',
           '**O Jan é o app de chat de código aberto.** App de desktop gratuito que executa modelos localmente; o README indica macOS 13.6 ou posterior.',
           '**O AnythingLLM serve para seus próprios documentos.** Licença MIT, instaladores de desktop para Apple Silicon e Macs Intel, chat de documentos integrado.',
-          '**O Open WebUI é uma interface de navegador, não um executor de modelos.** Ele se conecta ao Ollama ou a outros backends; instalação com Docker ou pip.',
+          '**O Open WebUI é antes de tudo uma interface de navegador.** O servidor web (Docker ou pip) se conecta ao Ollama ou a outros backends; o app separado Open WebUI Desktop também pode executar modelos com um motor llama.cpp integrado opcional.',
           '**Msty e Chatbox são clientes de chat com vários provedores.** Ambos podem usar modelos locais e provedores na nuvem; verifique a configuração do provedor se a privacidade importa.',
           '**O oMLX é para velocidade nativa da Apple.** Servidor de inferência MLX Apache-2.0 para Apple Silicon com app para Mac; exige macOS 15 ou posterior.',
-          '**A memória define o tamanho do modelo, não o app.** O README do Jan indica cerca de 8 GB de RAM para modelos de 3B e 16 GB para modelos de 7B; qualquer app desta lista esbarra no mesmo limite. No Mac, o macOS reserva pelo menos 8 GB de memória unificada para si, então some 8 GB a esses números.',
+          '**A memória define o tamanho do modelo, não o app.** O README do Jan indica cerca de 8 GB de RAM para modelos de 3B e 16 GB para modelos de 7B; qualquer app desta lista esbarra no mesmo limite. Esses números são a memória total do Mac, já contando o macOS: um modelo de 3B cabe em um Mac de 8 a 16 GB, e um de 7B precisa de 16 GB.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'Fatos rápidos',
         items: [
-          '**Apps comparados:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox, Loci.',
-          '**Últimas versões originais:** LM Studio 0.4.31 (9 dez. 2026) · Ollama v0.40.22 (5 dez. 2026) · Jan v0.8.8 (28 out. 2026) · Open WebUI v0.14.0 (7 dez. 2026) · oMLX v0.8.5 (4 dez. 2026) · AnythingLLM v1.21.0 (11 dez. 2026) · Msty Studio 3.0.2 (8 dez. 2026) · Chatbox v1.25.0 (11 dez. 2026). Na data de atualização desta página, nenhuma tem mais de 3 meses, então nenhum aviso de abandono se aplica.',
+          '**Apps comparados:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; além do Loci, uma adição recente listada à parte.',
+          '**Últimas versões originais:** LM Studio 0.4.31 (9 dez. 2026) · Ollama v0.40.22 (5 dez. 2026) · Jan v0.8.8 (28 out. 2026) · Open WebUI v0.14.0 (7 dez. 2026) · oMLX v0.8.5 (4 dez. 2026) · AnythingLLM v1.21.0 (11 dez. 2026) · Msty Studio 3.0.2 (8 dez. 2026) · Chatbox v1.25.0 (11 dez. 2026).',
           '**Somente Apple Silicon:** LM Studio e oMLX. Macs Intel ainda executam Ollama (só CPU) e AnythingLLM.',
-          '**Executam modelos no seu Mac:** LM Studio, Ollama, Jan, oMLX. **Também oferecem modelos ou provedores na nuvem:** Jan, Ollama (modelos na nuvem opcionais), Msty, Chatbox, Open WebUI, AnythingLLM.',
+          '**Executam modelos no seu Mac:** LM Studio, Ollama, Jan, oMLX, AnythingLLM (motor integrado) e Open WebUI Desktop (motor llama.cpp opcional). **Também oferecem modelos ou provedores na nuvem:** Jan, Ollama (modelos na nuvem opcionais), Msty, Chatbox, Open WebUI, AnythingLLM.',
           '**Sem benchmarks:** a PromptQuorum não mediu os tokens por segundo desses apps no Mac; este guia compara fatos de fontes oficiais.',
         ],
       },
@@ -2722,9 +2722,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O LM Studio é a forma mais fácil de executar um modelo no Mac com uma janela de app normal.** Inclui navegador de modelos, tela de chat e modo servidor local. Análise completa: [análise do LM Studio](/pt/power-local-llm/lm-studio-review).',
         items: [
-          '**O que é:** um app gráfico gratuito para modelos locais; o site do LM Studio descreve o runtime como MLX e llama.cpp por baixo. É de código fechado e, segundo o registro do diretório, gratuito para uso pessoal e comercial.',
+          '**O que é:** um app gráfico gratuito para modelos locais; o site do LM Studio descreve o runtime como MLX e llama.cpp por baixo. É de código fechado e gratuito para uso pessoal e comercial.',
           '**Última versão:** 0.4.31, 9 dez. 2026 ([fonte](https://lmstudio.ai/changelog/lmstudio)).',
-          '**Requisito de Mac:** Apple Silicon (M1 a M4 citados) e macOS 14 ou posterior, segundo a página de requisitos de sistema do LM Studio. Macs Intel não são suportados.',
+          '**Requisito de Mac:** qualquer Mac com Apple Silicon (a documentação cita de M1 a M4) e macOS 14 ou posterior, segundo a página de requisitos de sistema do LM Studio. Macs Intel não são suportados.',
           '**Melhor para:** iniciantes que querem explorar, baixar e conversar sem terminal.',
         ],
       },
@@ -2746,9 +2746,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O Jan é um app de chat de desktop gratuito e de código aberto que executa modelos localmente.** Funciona como um assistente de chat e baixa os modelos para você. Análise completa: [análise do Jan](/pt/power-local-llm/jan-review).',
         items: [
-          '**O que é:** um app de desktop de código aberto (o diretório indica uma variante da Apache 2.0) com download universal para macOS.',
+          '**O que é:** um app de desktop de código aberto (licença baseada na Apache 2.0) com download universal para macOS.',
           '**Última versão:** v0.8.8, 28 out. 2026 ([fonte](https://github.com/janhq/jan/releases)).',
-          '**Requisito de Mac:** o README indica macOS 13.6 ou posterior, com cerca de 8 GB de RAM para modelos de 3B e 16 GB para modelos de 7B. No Mac, o macOS reserva pelo menos 8 GB de memória unificada para si, então some 8 GB a esses números.',
+          '**Requisito de Mac:** o README indica macOS 13.6 ou posterior, com cerca de 8 GB de RAM para modelos de 3B e 16 GB para modelos de 7B. Esses números são a memória total do Mac, já contando o macOS: um modelo de 3B cabe em um Mac de 8 a 16 GB, e um de 7B precisa de 16 GB.',
           '**Melhor para:** quem quer uma alternativa de código aberto a um assistente de chat hospedado.',
         ],
       },
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O Msty é um app de chat bem acabado que conversa com modelos locais e provedores na nuvem na mesma janela.** É de código fechado, com nível gratuito. Análise completa: [análise do Msty](/pt/power-local-llm/msty-review).',
         items: [
-          '**O que é:** um cliente de chat de desktop da CloudStack, LLC; o changelog é publicado em msty.ai. O diretório o classifica como freemium e de código fechado.',
+          '**O que é:** um cliente de chat de desktop da CloudStack, LLC; o changelog é publicado em msty.ai. É freemium e de código fechado.',
           '**Última versão:** Msty Studio 3.0.2, 8 dez. 2026 ([fonte](https://msty.ai/changelog)).',
           '**Requisito de Mac:** não consta nas páginas que a PromptQuorum verificou; confirme em msty.ai antes de instalar.',
           '**Melhor para:** quem quer uma única interface para vários provedores e modelos.',
@@ -2780,11 +2780,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI: interface de chat no navegador',
         content:
-          '**O Open WebUI oferece uma interface web no estilo ChatGPT para modelos locais, mas não executa os modelos por conta própria.** Use-o com o Ollama. Análise completa: [análise do Open WebUI](/pt/local-llms/open-webui-review). Alternativas: [melhores interfaces para LLM local](/pt/local-llms/best-local-llm-frontends).',
+          '**O Open WebUI oferece uma interface web no estilo ChatGPT para modelos locais; a versão de servidor web não executa modelos por conta própria.** Combine-o com o Ollama ou use o Open WebUI Desktop com o motor llama.cpp opcional.',
         items: [
           '**O que é:** um app web auto-hospedado, instalado com Docker ou pip. Desde a v0.6.6 usa uma licença BSD-3-Clause modificada com cláusula de marca, que o projeto diz não ser aprovada pela OSI; o uso continua gratuito.',
           '**Última versão:** v0.14.0, 7 dez. 2026 ([fonte](https://github.com/open-webui/open-webui/releases)).',
-          '**Requisito de Mac:** nenhum além de Docker ou Python; qualquer Mac com navegador pode abri-lo, e os modelos rodam no backend que você conectar. O projeto também publica o [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 ou posterior, Apple Silicon e Intel), que instala e executa o Open WebUI para você.',
+          '**Requisito de Mac:** nenhum além de Docker ou Python; qualquer Mac com navegador pode abri-lo, e os modelos rodam no backend que você conectar. O projeto também publica o [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 ou posterior, Apple Silicon e Intel), que instala e executa o Open WebUI para você. O Desktop também oferece um motor llama.cpp integrado opcional ([changelog](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**Melhor para:** uma interface de navegador para um ou vários usuários sobre o Ollama.',
         ],
       },
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A memória unificada é o limite, qualquer que seja o app escolhido.** O app muda a interface, não a memória de que um modelo precisa.',
         items: [
-          'O README do Jan dá um ponto de partida: cerca de 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B e 32 GB para modelos de 13B. No Mac, o macOS reserva pelo menos 8 GB de memória unificada para si, então some 8 GB a esses números.',
+          'O README do Jan dá um ponto de partida: cerca de 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B e 32 GB para modelos de 13B. Esses números são a memória total do Mac, já contando o macOS: um modelo de 3B cabe em um Mac de 8 a 16 GB, e um de 7B precisa de 16 GB.',
           'Modelos quantizados maiores precisam de mais memória; confira a ficha do modelo antes de baixar e deixe memória livre para o macOS.',
           'O formato do modelo também importa: em Apple Silicon, o LM Studio executa modelos GGUF (llama.cpp) e MLX. Confira qual formato o download oferece.',
           '**Ver o que está usando memória:** `ollama ps` lista os modelos do Ollama carregados; o [LLM Radar](/pt/power-local-llm/llm-radar-review), monitor de barra de menus que não testamos, mostra, segundo o desenvolvedor, modelos carregados em vários apps.',
@@ -2849,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erros comuns',
         items: [
           '**Instalar LM Studio ou oMLX em um Mac Intel.** Ambos exigem Apple Silicon. Use o Ollama (só CPU no Intel) ou o AnythingLLM.',
-          '**Esperar que o Open WebUI execute modelos.** Ele é só a interface; instale antes o Ollama ou outro backend.',
+          '**Esperar que o servidor web do Open WebUI execute modelos.** Ele é só a interface; instale antes o Ollama ou outro backend, ou ative o motor llama.cpp no Open WebUI Desktop.',
           '**Supor que todo app de chat é totalmente local.** Jan, Msty, Chatbox, Open WebUI e AnythingLLM também podem se conectar a provedores na nuvem, e o Ollama oferece modelos na nuvem opcionais; verifique a configuração do modelo ou do provedor antes de enviar texto privado.',
           '**Baixar um modelo maior que a sua memória.** O app o instala, mas as respostas ficam lentas ou falham. Comece com um modelo pequeno e vá subindo.',
           '**Instalar cinco apps com pastas de modelos separadas.** Cada app pode guardar a própria cópia do mesmo modelo; fique com um ou dois para economizar espaço em disco.',
@@ -2911,11 +2911,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Um LLM local no Mac funciona offline?',
-            a: 'Sim, para os modelos que você já baixou. LM Studio, Ollama, Jan e oMLX executam os modelos no seu Mac. Modelos na nuvem, provedores na nuvem e busca na web precisam de internet.',
+            a: 'Sim, para os modelos que você já baixou. LM Studio, Ollama, Jan, oMLX, AnythingLLM (motor integrado) e Open WebUI Desktop (motor llama.cpp opcional) podem executar modelos no seu Mac. Modelos na nuvem, provedores na nuvem e busca na web precisam de internet.',
           },
           {
             q: 'De quanta RAM eu preciso?',
-            a: 'Depende do modelo, não do app. O README do Jan sugere cerca de 8 GB de RAM para modelos de 3B e 16 GB para modelos de 7B. No Mac, o macOS reserva pelo menos 8 GB de memória unificada para si, então some 8 GB a esses números. Modelos maiores precisam de mais; confira a ficha de cada modelo.',
+            a: 'Depende do modelo, não do app. O README do Jan sugere cerca de 8 GB de RAM para modelos de 3B e 16 GB para modelos de 7B. Esses números são a memória total do Mac, já contando o macOS: um modelo de 3B cabe em um Mac de 8 a 16 GB, e um de 7B precisa de 16 GB. Modelos maiores precisam de mais; confira a ficha de cada modelo.',
           },
           {
             q: 'Posso rodar o Llama ou outros LLMs localmente em um MacBook Pro?',
@@ -2923,7 +2923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais são as alternativas ao Ollama no Mac?',
-            a: 'LM Studio se você quer um app gráfico, Jan se quer um app de chat de código aberto e oMLX se quer um servidor MLX em Apple Silicon com macOS 15 ou posterior. O Open WebUI sozinho não é uma alternativa, porque precisa de um backend de modelos.',
+            a: 'LM Studio se você quer um app gráfico, Jan se quer um app de chat de código aberto e oMLX se quer um servidor MLX em Apple Silicon com macOS 15 ou posterior. O servidor web do Open WebUI sozinho não é uma alternativa, porque precisa de um backend de modelos; o Open WebUI Desktop pode executar modelos com o motor llama.cpp opcional.',
           },
           {
             q: 'Qual app é um executor leve de LLM local para Mac?',
@@ -3031,20 +3031,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama هو المعيار لمستخدمي الطرفية والمطورين.** ترخيص MIT، macOS 14+، يستخدم GPU في شرائح Apple السلسلة M (أجهزة Intel بالمعالج المركزي فقط)، ويُثبَّت عبر صورة قرص أو `brew install ollama`.',
           '**Jan هو تطبيق الدردشة مفتوح المصدر.** تطبيق سطح مكتب مجاني يشغّل النماذج محلياً؛ ويذكر ملف README الخاص به macOS 13.6 أو أحدث.',
           '**AnythingLLM مناسب لمستنداتك.** ترخيص MIT، مثبّتات سطح مكتب لـ Apple Silicon وأجهزة Intel، ودردشة مستندات مدمجة.',
-          '**Open WebUI واجهة متصفح، لا مشغّل نماذج.** يتصل بـ Ollama أو غيره؛ ويُثبَّت عبر Docker أو pip.',
+          '**Open WebUI هو في الأساس واجهة متصفح.** يتصل خادم الويب (Docker أو pip) بـ Ollama أو غيره، أما تطبيق Open WebUI Desktop المنفصل فيمكنه أيضاً تشغيل النماذج بمحرّك llama.cpp مدمج اختياري.',
           '**Msty وChatbox عميلا دردشة متعددا المزوّدين.** يستطيع كلاهما استخدام نماذج محلية ومزوّدين سحابيين؛ راجع إعداد المزوّد إن كانت الخصوصية مهمة.',
           '**oMLX لمن يريد سرعة أصلية على أجهزة Apple.** خادم استدلال MLX بترخيص Apache-2.0 لـ Apple Silicon مع تطبيق Mac؛ يتطلب macOS 15 أو أحدث.',
-          '**الذاكرة هي التي تحدد حجم النموذج، لا التطبيق.** يذكر README الخاص بـ Jan نحو 8 GB من RAM لنماذج 3B و16 GB لنماذج 7B؛ وأي تطبيق في هذه القائمة يواجه الحد نفسه. على جهاز Mac يحتفظ macOS بما لا يقل عن 8 GB من الذاكرة الموحّدة لنفسه، لذا أضف 8 GB إلى هذه الأرقام.',
+          '**الذاكرة هي التي تحدد حجم النموذج، لا التطبيق.** يذكر README الخاص بـ Jan نحو 8 GB من RAM لنماذج 3B و16 GB لنماذج 7B؛ وأي تطبيق في هذه القائمة يواجه الحد نفسه. هذه الأرقام هي إجمالي ذاكرة جهاز Mac بما فيها macOS: نموذج 3B يعمل على Mac بذاكرة 8–16 GB، ونموذج 7B يحتاج إلى 16 GB.',
         ],
       },
       quickFacts: {
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**التطبيقات المقارَنة:** LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox وLoci.',
-          '**أحدث الإصدارات من المصدر:** LM Studio 0.4.31 (9 ديسمبر 2026) · Ollama v0.40.22 (5 ديسمبر 2026) · Jan v0.8.8 (28 أكتوبر 2026) · Open WebUI v0.14.0 (7 ديسمبر 2026) · oMLX v0.8.5 (4 ديسمبر 2026) · AnythingLLM v1.21.0 (11 ديسمبر 2026) · Msty Studio 3.0.2 (8 ديسمبر 2026) · Chatbox v1.25.0 (11 ديسمبر 2026). حتى تاريخ تحديث هذه الصفحة لا يزيد عمر أي منها على 3 أشهر، لذا لا ينطبق تحذير التوقف عن التحديث.',
+          '**التطبيقات المقارَنة:** LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox، إضافة إلى Loci المدرج بشكل منفصل كإضافة أحدث.',
+          '**أحدث الإصدارات من المصدر:** LM Studio 0.4.31 (9 ديسمبر 2026) · Ollama v0.40.22 (5 ديسمبر 2026) · Jan v0.8.8 (28 أكتوبر 2026) · Open WebUI v0.14.0 (7 ديسمبر 2026) · oMLX v0.8.5 (4 ديسمبر 2026) · AnythingLLM v1.21.0 (11 ديسمبر 2026) · Msty Studio 3.0.2 (8 ديسمبر 2026) · Chatbox v1.25.0 (11 ديسمبر 2026).',
           '**لـ Apple Silicon فقط:** LM Studio وoMLX. أجهزة Intel ما زالت تشغّل Ollama (بالمعالج المركزي فقط) وAnythingLLM.',
-          '**تشغّل النماذج على جهاز Mac:** LM Studio وOllama وJan وoMLX. **وتوفّر أيضاً نماذج أو مزوّدين سحابيين:** Jan وOllama (نماذج سحابية اختيارية) وMsty وChatbox وOpen WebUI وAnythingLLM.',
+          '**تشغّل النماذج على جهاز Mac:** LM Studio وOllama وJan وoMLX وAnythingLLM (محرّك مدمج) وOpen WebUI Desktop (محرّك llama.cpp اختياري). **وتوفّر أيضاً نماذج أو مزوّدين سحابيين:** Jan وOllama (نماذج سحابية اختيارية) وMsty وChatbox وOpen WebUI وAnythingLLM.',
           '**بلا اختبارات أداء:** لم تقس PromptQuorum عدد الرموز في الثانية لهذه التطبيقات على Mac؛ يقارن هذا الدليل حقائق من مصادر رسمية.',
         ],
       },
@@ -3090,9 +3090,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**LM Studio أسهل طريقة لتشغيل نموذج على Mac عبر نافذة تطبيق عادية.** يضم متصفحاً للنماذج وواجهة دردشة ووضع خادم محلي. المراجعة الكاملة: [مراجعة LM Studio](/ar/power-local-llm/lm-studio-review).',
         items: [
-          '**ما هو:** تطبيق رسومي مجاني للنماذج المحلية؛ ويصف موقع LM Studio بيئة التشغيل بأنها تعتمد على MLX وllama.cpp. وهو مغلق المصدر، ومجاني للاستخدام الشخصي والتجاري بحسب سجل الدليل.',
+          '**ما هو:** تطبيق رسومي مجاني للنماذج المحلية؛ ويصف موقع LM Studio بيئة التشغيل بأنها تعتمد على MLX وllama.cpp. وهو مغلق المصدر ومجاني للاستخدام الشخصي والتجاري.',
           '**أحدث إصدار:** 0.4.31، 9 ديسمبر 2026 ([المصدر](https://lmstudio.ai/changelog/lmstudio)).',
-          '**متطلبات Mac:** Apple Silicon (يُذكر M1 إلى M4) وmacOS 14 أو أحدث، بحسب صفحة متطلبات النظام في LM Studio. أجهزة Intel غير مدعومة.',
+          '**متطلبات Mac:** أي جهاز Mac بشريحة Apple Silicon (تذكر الوثائق M1 إلى M4) وmacOS 14 أو أحدث، بحسب صفحة متطلبات النظام في LM Studio. أجهزة Intel غير مدعومة.',
           '**الأنسب لـ:** المبتدئين الذين يريدون التصفح والتنزيل والدردشة بلا طرفية.',
         ],
       },
@@ -3114,9 +3114,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Jan تطبيق دردشة مجاني مفتوح المصدر لسطح المكتب يشغّل النماذج محلياً.** يُستخدم مثل مساعد دردشة وينزّل النماذج نيابةً عنك. المراجعة الكاملة: [مراجعة Jan](/ar/power-local-llm/jan-review).',
         items: [
-          '**ما هو:** تطبيق سطح مكتب مفتوح المصدر (يذكر الدليل نسخة معدّلة من Apache 2.0) مع تنزيل موحّد لنظام macOS.',
+          '**ما هو:** تطبيق سطح مكتب مفتوح المصدر (ترخيص معدّل من Apache 2.0) مع تنزيل موحّد لنظام macOS.',
           '**أحدث إصدار:** v0.8.8، 28 أكتوبر 2026 ([المصدر](https://github.com/janhq/jan/releases)).',
-          '**متطلبات Mac:** يذكر README نظام macOS 13.6 أو أحدث، مع نحو 8 GB من RAM لنماذج 3B و16 GB لنماذج 7B. على جهاز Mac يحتفظ macOS بما لا يقل عن 8 GB من الذاكرة الموحّدة لنفسه، لذا أضف 8 GB إلى هذه الأرقام.',
+          '**متطلبات Mac:** يذكر README نظام macOS 13.6 أو أحدث، مع نحو 8 GB من RAM لنماذج 3B و16 GB لنماذج 7B. هذه الأرقام هي إجمالي ذاكرة جهاز Mac بما فيها macOS: نموذج 3B يعمل على Mac بذاكرة 8–16 GB، ونموذج 7B يحتاج إلى 16 GB.',
           '**الأنسب لـ:** من يريد بديلاً مفتوح المصدر لمساعد دردشة مستضاف.',
         ],
       },
@@ -3126,7 +3126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Msty تطبيق دردشة متقن يتحدث مع النماذج المحلية والمزوّدين السحابيين في النافذة نفسها.** وهو مغلق المصدر مع فئة مجانية. المراجعة الكاملة: [مراجعة Msty](/ar/power-local-llm/msty-review).',
         items: [
-          '**ما هو:** عميل دردشة لسطح المكتب من CloudStack, LLC؛ وسجل التغييرات منشور على msty.ai. ويصنّفه الدليل مجانياً جزئياً ومغلق المصدر.',
+          '**ما هو:** عميل دردشة لسطح المكتب من CloudStack, LLC؛ وسجل التغييرات منشور على msty.ai. وهو مجاني جزئياً ومغلق المصدر.',
           '**أحدث إصدار:** Msty Studio 3.0.2، 8 ديسمبر 2026 ([المصدر](https://msty.ai/changelog)).',
           '**متطلبات Mac:** غير منشورة في الصفحات التي راجعتها PromptQuorum؛ تحقق منها على msty.ai قبل التثبيت.',
           '**الأنسب لـ:** من يريد واجهة واحدة لعدة مزوّدين ونماذج.',
@@ -3148,11 +3148,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'openwebui',
         title: 'Open WebUI: واجهة دردشة في المتصفح',
         content:
-          '**يوفّر Open WebUI واجهة ويب شبيهة بـ ChatGPT للنماذج المحلية، لكنه لا يشغّل النماذج بنفسه.** استخدمه مع Ollama. المراجعة الكاملة: [مراجعة Open WebUI](/ar/local-llms/open-webui-review). البدائل: [أفضل واجهات LLM المحلية](/ar/local-llms/best-local-llm-frontends).',
+          '**يوفّر Open WebUI واجهة ويب على نمط ChatGPT للنماذج المحلية، ونسخة خادم الويب لا تشغّل النماذج بنفسها.** استخدمه مع Ollama، أو استخدم Open WebUI Desktop بمحرّك llama.cpp الاختياري.',
         items: [
           '**ما هو:** تطبيق ويب مستضاف ذاتياً يُثبَّت عبر Docker أو pip. منذ الإصدار v0.6.6 يستخدم ترخيص BSD-3-Clause معدّلاً مع بند علامة تجارية يقول المشروع إنه غير معتمد من OSI؛ ويبقى تشغيله مجانياً.',
           '**أحدث إصدار:** v0.14.0، 7 ديسمبر 2026 ([المصدر](https://github.com/open-webui/open-webui/releases)).',
-          '**متطلبات Mac:** لا شيء سوى Docker أو Python؛ يستطيع أي Mac فيه متصفح فتحه، وتعمل النماذج في الخلفية التي تتصل بها. وينشر المشروع أيضاً [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 أو أحدث، Apple Silicon وIntel) الذي يثبّت Open WebUI ويشغّله لك.',
+          '**متطلبات Mac:** لا شيء سوى Docker أو Python؛ يستطيع أي Mac فيه متصفح فتحه، وتعمل النماذج في الخلفية التي تتصل بها. وينشر المشروع أيضاً [Open WebUI Desktop](https://github.com/open-webui/desktop) (macOS 12 أو أحدث، Apple Silicon وIntel) الذي يثبّت Open WebUI ويشغّله لك. كما يوفّر Desktop محرّك llama.cpp مدمجاً اختيارياً ([سجل التغييرات](https://github.com/open-webui/desktop/blob/main/CHANGELOG.md)).',
           '**الأنسب لـ:** واجهة متصفح لمستخدم واحد أو عدة مستخدمين فوق Ollama.',
         ],
       },
@@ -3199,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**الذاكرة الموحّدة هي الحد، أياً كان التطبيق الذي تختاره.** التطبيق يغيّر الواجهة، لا الذاكرة التي يحتاجها النموذج.',
         items: [
-          'يعطي README الخاص بـ Jan نقطة بداية: نحو 8 GB من RAM لنماذج 3B، و16 GB لنماذج 7B، و32 GB لنماذج 13B. على جهاز Mac يحتفظ macOS بما لا يقل عن 8 GB من الذاكرة الموحّدة لنفسه، لذا أضف 8 GB إلى هذه الأرقام.',
+          'يعطي README الخاص بـ Jan نقطة بداية: نحو 8 GB من RAM لنماذج 3B، و16 GB لنماذج 7B، و32 GB لنماذج 13B. هذه الأرقام هي إجمالي ذاكرة جهاز Mac بما فيها macOS: نموذج 3B يعمل على Mac بذاكرة 8–16 GB، ونموذج 7B يحتاج إلى 16 GB.',
           'النماذج المكمّمة الأكبر تحتاج إلى ذاكرة أكثر؛ راجع بطاقة النموذج قبل التنزيل واترك ذاكرة لنظام macOS.',
           'صيغة النموذج مهمة أيضاً: على Apple Silicon يشغّل LM Studio نماذج GGUF (llama.cpp) ونماذج MLX، فتحقّق من الصيغة المتاحة للتنزيل.',
           '**معرفة ما يشغل الذاكرة الآن:** يعرض `ollama ps` نماذج Ollama المحمّلة، ويقول مطوّر [LLM Radar](/ar/power-local-llm/llm-radar-review)، وهو مراقب في شريط القوائم لم نجرّبه عمليًا، إنه يعرض النماذج المحمّلة في عدة تطبيقات.',
@@ -3217,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أخطاء شائعة',
         items: [
           '**تثبيت LM Studio أو oMLX على جهاز Mac بمعالج Intel.** كلاهما يتطلب Apple Silicon. استخدم Ollama (بالمعالج المركزي فقط على Intel) أو AnythingLLM بدلاً منهما.',
-          '**توقّع أن يشغّل Open WebUI النماذج.** هو مجرد واجهة؛ ثبّت Ollama أو خلفية أخرى أولاً.',
+          '**توقّع أن يشغّل خادم ويب Open WebUI النماذج.** هو مجرد واجهة؛ ثبّت Ollama أو خلفية أخرى أولاً، أو فعّل محرّك llama.cpp في Open WebUI Desktop.',
           '**افتراض أن كل تطبيق دردشة محلي بالكامل.** يمكن لـ Jan وMsty وChatbox وOpen WebUI وAnythingLLM أن تتصل أيضاً بمزوّدين سحابيين، ويوفّر Ollama نماذج سحابية اختيارية؛ راجع إعداد النموذج أو المزوّد قبل إرسال نص خاص.',
           '**تنزيل نموذج أكبر من ذاكرتك.** سيثبّته التطبيق، لكن الردود ستكون بطيئة أو تفشل. ابدأ بنموذج صغير وارتقِ تدريجياً.',
           '**تثبيت خمسة تطبيقات لكل منها مجلد نماذج منفصل.** قد يحتفظ كل تطبيق بنسخته من النموذج نفسه؛ اكتفِ بتطبيق أو اثنين لتوفير مساحة القرص.',
@@ -3279,11 +3279,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يعمل نموذج لغوي محلي على Mac دون اتصال بالإنترنت؟',
-            a: 'نعم للنماذج التي نزّلتها. يشغّل LM Studio وOllama وJan وoMLX النماذج على جهاز Mac. أما النماذج السحابية والمزوّدون السحابيون والبحث على الويب فتحتاج إلى اتصال بالإنترنت.',
+            a: 'نعم للنماذج التي نزّلتها. يمكن لـ LM Studio وOllama وJan وoMLX وAnythingLLM (محرّك مدمج) وOpen WebUI Desktop (محرّك llama.cpp اختياري) تشغيل النماذج على جهاز Mac. أما النماذج السحابية والمزوّدون السحابيون والبحث على الويب فتحتاج إلى اتصال بالإنترنت.',
           },
           {
             q: 'كم أحتاج من RAM؟',
-            a: 'يعتمد على النموذج لا على التطبيق. يقترح README الخاص بـ Jan نحو 8 GB من RAM لنماذج 3B و16 GB لنماذج 7B. على جهاز Mac يحتفظ macOS بما لا يقل عن 8 GB من الذاكرة الموحّدة لنفسه، لذا أضف 8 GB إلى هذه الأرقام. والنماذج الأكبر تحتاج إلى أكثر؛ راجع بطاقة كل نموذج.',
+            a: 'يعتمد على النموذج لا على التطبيق. يقترح README الخاص بـ Jan نحو 8 GB من RAM لنماذج 3B و16 GB لنماذج 7B. هذه الأرقام هي إجمالي ذاكرة جهاز Mac بما فيها macOS: نموذج 3B يعمل على Mac بذاكرة 8–16 GB، ونموذج 7B يحتاج إلى 16 GB. والنماذج الأكبر تحتاج إلى أكثر؛ راجع بطاقة كل نموذج.',
           },
           {
             q: 'هل يمكنني تشغيل Llama أو نماذج لغوية أخرى محلياً على MacBook Pro؟',
@@ -3291,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما بدائل Ollama على Mac؟',
-            a: 'LM Studio إذا أردت تطبيقاً رسومياً، وJan إذا أردت تطبيق دردشة مفتوح المصدر، وoMLX إذا أردت خادم MLX على Apple Silicon مع macOS 15 أو أحدث. أما Open WebUI وحده فليس بديلاً لأنه يحتاج إلى خلفية تشغّل النماذج.',
+            a: 'LM Studio إذا أردت تطبيقاً رسومياً، وJan إذا أردت تطبيق دردشة مفتوح المصدر، وoMLX إذا أردت خادم MLX على Apple Silicon مع macOS 15 أو أحدث. أما خادم ويب Open WebUI وحده فليس بديلاً لأنه يحتاج إلى خلفية تشغّل النماذج، بينما يستطيع Open WebUI Desktop تشغيل النماذج بمحرّك llama.cpp الاختياري.',
           },
           {
             q: 'ما التطبيق الخفيف لتشغيل النماذج اللغوية المحلية على Mac؟',

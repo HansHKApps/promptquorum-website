@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // per github.com/lemonade-sdk/lemonade README (also see src/lib/power-local-llm/articles/lemonade-review.ts): AMD-sponsored server optimized for Ryzen AI NPU/Radeon GPU but explicitly also "installs and runs on ... generic x86_64/ARM64 CPUs" via its llama.cpp backend; no fixed RAM/VRAM floor, depends on the model loaded, verified 2026-09-13
-  stars: 5621, // github.com/lemonade-sdk/lemonade, verified via GitHub API 2026-09-05
+  stars: 6527, // github.com/lemonade-sdk/lemonade, verified via GitHub API 2026-12-26
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['serve', 'chat', 'image', 'audio'],
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, modelLibrary: true, headless: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-12-11', // GitHub release/last commit, read 2026-12-11
-  lastUpstreamUpdateSource: 'https://github.com/lemonade-sdk/lemonade/commits',
+  lastUpstreamUpdate: '2026-12-23', // GitHub release v2026.52.0, read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.52.0',
   reviewSlug: 'lemonade-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }

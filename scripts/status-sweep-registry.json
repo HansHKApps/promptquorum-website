@@ -1,0 +1,140 @@
+{
+  "_comment": "Product status changes that every article must reflect everywhere, not only in the update note (scripts/status-sweep.mjs). Add an entry in the same run that adds a status note (renamed / discontinued / closed) to any page. 'hard' patterns fail the check; 'bare' lists the old name that must carry the new name or a 'formerly' marker (warning only). 'allow' = file + id + reason, e.g. a page that is about the old product's history.",
+  "formerlyMarkers": "formerly|früher|vormals|ehemals|ex-|anciennement|antes|antiguamente|antigo|anteriormente|旧|原|구|이전|سابقًا|سابقا|previously|now called|now known",
+  "negators": "not|no longer|nicht|nie|n'est plus|ne |ya no|no se|não|nao|もはや|ない|ません|不再|不|않|لا ",
+  "entries": [
+    {
+      "id": "cursor-to-grok-build",
+      "kind": "renamed",
+      "since": "2026-11-30",
+      "source": "https://grok.com/news/cursor-is-now-grok-build",
+      "oldName": "Cursor",
+      "newName": "Grok Build",
+      "hard": [
+        {
+          "re": "Cursor[- ]?Pro|Cursor'?s? Pro (tier|plan)",
+          "why": "Cursor Pro tier is not on grok.com/pricing; Plus/Premium are the plans"
+        },
+        {
+          "re": "\\[Cursor\\]\\(",
+          "why": "link text names the old product only"
+        },
+        {
+          "re": "^ {4}(title|seoTitle): '[^'\\n]*Cursor[^'\\n]*'|'headline': '[^'\\n]*Cursor[^'\\n]*'",
+          "unlessLineMatches": "Grok Build",
+          "why": "title or headline names Cursor without Grok Build"
+        }
+      ],
+      "bare": "(?<![\\w@/.-])Cursor(?![\\w@.-])",
+      "bareSkipLineMatches": "https?://|local-llms-with-vscode-cursor|cursor\\.com|^\\s*'\\[|image:|@id|'url'"
+    },
+    {
+      "id": "windsurf-to-devin-desktop",
+      "kind": "renamed",
+      "since": "2026-12",
+      "source": "https://devin.ai/desktop",
+      "oldName": "Windsurf",
+      "newName": "Devin Desktop",
+      "hard": [
+        {
+          "re": "Windsurf \\(Codeium\\)|Codeium \\(|\\[Codeium",
+          "why": "Windsurf/Codeium row or link under the old product name"
+        },
+        {
+          "re": "\\[Windsurf[^\\]]*\\]\\(",
+          "unlessMatch": "Devin",
+          "why": "link text names the old product only"
+        },
+        {
+          "re": "Codeium(?! )",
+          "unlessLineMatches": "codeium\\.com|redirect|umgeleitet|redirige|リダイレクト|重定向|리디렉션|تحويل",
+          "why": "Codeium named as a current product"
+        }
+      ],
+      "bare": "(?<![\\w@/.-])Windsurf(?![\\w@.-])",
+      "bareSkipLineMatches": "https?://|windsurf\\.com|windsurf-pricing|^\\s*'\\[|image:|@id|'url'|'@type': 'Thing'"
+    },
+    {
+      "id": "cline-joining-replit",
+      "kind": "closed",
+      "since": "2026-12-16",
+      "source": "https://cline.bot/announcement",
+      "oldName": "Cline",
+      "newName": "Cline",
+      "hard": [
+        {
+          "re": "Cline[^.\\n]{0,60}(actively maintained|is maintained|maintained pick|maintained free|gepflegt|activement maintenu|activamente|ativamente|活発にメンテナンス|持续维护|持续维护|활발히 유지보수|مُصان نشط)",
+          "unlessMatch": "Continue",
+          "why": "Cline 'maintained' claim: the announcement does not describe future maintenance"
+        },
+        {
+          "re": "(actively maintained|aktiv gepflegt|activement maintenu)[^.\\n]{0,20}:\\s*Cline",
+          "why": "heading ranks Cline as 'maintained'"
+        },
+        {
+          "re": "v4\\.1\\.28",
+          "why": "outdated Cline release (latest checked: v4.1.30)"
+        }
+      ],
+      "bare": null
+    },
+    {
+      "id": "continue-dev-discontinued",
+      "kind": "discontinued",
+      "since": "2026-06-19",
+      "source": "https://github.com/continuedev/continue",
+      "oldName": "Continue.dev",
+      "newName": "Cline",
+      "hard": [
+        {
+          "re": "^ {4}(title|seoTitle): '[^'\\n]*Continue\\.dev[^'\\n]*'|'headline': '[^'\\n]*Continue\\.dev[^'\\n]*'",
+          "why": "discontinued product in a title or headline"
+        },
+        {
+          "re": "Continue\\.dev \\+ Ollama",
+          "why": "setup guide built on a discontinued tool"
+        },
+        {
+          "re": "\\(Yes=Continue\\.dev|Oui=Continue\\.dev|Ja=Continue\\.dev|Sí=Continue\\.dev|Sim=Continue\\.dev|예=Continue\\.dev",
+          "why": "decision path leads to a discontinued tool"
+        }
+      ],
+      "bare": null
+    },
+    {
+      "id": "cody-eol-and-price",
+      "kind": "discontinued",
+      "since": "2026-11-09",
+      "source": "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence",
+      "oldName": "Cody",
+      "newName": "Cody (end of life 2027-01-31)",
+      "hard": [
+        {
+          "re": "\\$59/|59 \\$/|59 US\\$|US\\$ ?59",
+          "why": "Cody per-user price not on sourcegraph.com/pricing (Enterprise only, from $16K/year)"
+        }
+      ],
+      "bare": null
+    }
+  ],
+  "allow": [
+    {
+      "file": "tonfotos-review.ts",
+      "id": "cody-eol-and-price",
+      "re": "US\\$ ?59",
+      "reason": "False positive: US$59 here is the Tonfotos Personal licence price, not a Sourcegraph Cody price."
+    },
+    {
+      "file": "best-ai-coding-assistant-local-llm.ts",
+      "id": "continue-dev-discontinued",
+      "re": "seoTitle",
+      "reason": "Owner kept seoTitle and metaDescription unchanged on 2026-12-26 while the 12-12 title CTR change is still being measured; revisit after the measurement."
+    },
+    {
+      "file": "best-ai-coding-assistant-local-llm.ts",
+      "id": "cursor-to-grok-build",
+      "re": "seoTitle",
+      "reason": "Owner kept seoTitle and metaDescription unchanged on 2026-12-26 while the 12-12 title CTR change is still being measured; revisit after the measurement."
+    }
+  ]
+}

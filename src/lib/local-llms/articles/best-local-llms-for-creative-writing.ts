@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Best Local LLMs for Creative Writing 2026: Picks by VRAM',
     intro: 'Gemma 4 31B and Qwen3.8-27B are the two local models to start with for creative writing: both fit one 24 GB GPU. This guide ranks open-weight models for fiction, poetry and long-form writing by memory tier (8, 12, 16, 24 and 48 GB), with Ollama tags, licences and a clear statement of what the ranking is based on.',
     metaDescription: 'Best local AI models for creative writing in 2026: Gemma 4 31B and Qwen3.8-27B on 24 GB, picks for 8 to 48 GB, Ollama tags, editing and non-English tips.',
-    twitterDescription: 'Best local LLMs for creative writing in 2026 by VRAM tier: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. Licences and Ollama tags included.',
+    twitterDescription: 'Best local LLMs for creative writing in 2026 by VRAM tier: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Llama 3.3 70B. Licences and Ollama tags included.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-en.webp',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Gemma 4 31B and Qwen3.8-27B are the two local LLMs to start with for creative writing; both fit one 24 GB GPU.** Gemma 4 31B is the prose pick, Qwen3.8-27B the long-project pick. Smaller tiers are below. Editorial ranking from model cards and public leaderboards, not a PromptQuorum test.',
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Gemma 4 31B (prose) and Qwen3.8-27B (long projects) are the best local starting points for creative writing on one 24 GB GPU; use Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B or Llama 3.3 70B on other memory tiers.',
+            text: 'Gemma 4 31B (prose) and Qwen3.8-27B (long projects) are the best local starting points for creative writing on one 24 GB GPU; use Qwen3.5 9B, Gemma 4 12B or Llama 3.3 70B on other memory tiers.',
           },
           {
             type: 'plain-terms',
@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B is the prose pick for 24 GB.** About 19–20 GB, 256K context, Apache 2.0, and the higher rubric score of the two 24 GB picks on EQ-Bench Creative Writing v3 (13.60 against 12.96); Qwen3.8-27B is ahead on Elo (1670 against 1369).',
           '**Qwen3.8-27B is the long-project pick.** 18–19 GB on Ollama, 256K context, Apache 2.0, and 1670 Elo on EQ-Bench Creative Writing v3. Its model card does not mention creative writing, so test its voice on your own scenes.',
-          '**Match the model to your memory first.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B or Qwen3.8-27B. 48 GB or more: Llama 3.3 70B.',
+          '**Match the model to your memory first.** 8 GB: Qwen3.5 9B. 12–16 GB: Gemma 4 12B. 24 GB: Gemma 4 31B or Qwen3.8-27B. 48 GB or more: Llama 3.3 70B.',
           '**Older community models are no longer the default.** Fimbulvetr-11B (CC BY-NC 4.0, non-commercial) and Midnight-Rose-70B (a Llama 2 merge) predate the models above; use them only if you prefer their voice.',
           '**Sample for prose, not for code.** Start at temperature 0.9–1.1 (an editorial range; Google lists 1.0 for Gemma 4) and switch thinking mode off.',
           '**Raise Ollama\'s context length for long scenes.** Below 24 GiB of VRAM, Ollama starts with a 4K-token window, so a model can lose the start of a scene; set a larger window, keep a short story summary, and see the settings sections below.',
@@ -215,9 +215,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Your memory': '16 GB GPU',
-            'Model (Ollama tag)': 'Mistral Small 3 24B (mistral-small:24b)',
-            Weights: '14 GB',
-            Context: '32K',
+            'Model (Ollama tag)': 'Gemma 4 12B (gemma4:12b)',
+            Weights: '7.7–8.0 GB',
+            Context: '256K',
           },
           {
             'Your memory': '24 GB GPU / 32 GB Mac',
@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B** (`qwen3.5:9b`, 6.6–7.6 GB, 256K context). A recent model in the 8 GB class on Ollama. No creative-writing score is published for it, so run your own scenes.',
           '**12 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB, 256K context, Apache 2.0). EQ-Bench Creative Writing v3 lists rubric 12.38 and 1290 Elo for it.',
-          '**16 GB: Mistral Small 3 24B** (`mistral-small:24b`, 14 GB, 32K context, Apache 2.0). An older model that stays on the list because few newer models fit 16 GB. It leaves only about 2 GB for context, so keep prompts short. EQ-Bench lists Mistral Small 3 24B (2501) at 705 Elo, well below Gemma 4 12B (1290), which also fits a 16 GB card.',
+          '**16 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB). The same build as on 12 GB; the extra memory goes into a longer context window. Mistral Small 3 24B (`mistral-small:24b`, 14 GB, 32K context, Apache 2.0) also fits, but leaves only about 2 GB for context, and EQ-Bench lists the 2501 version at 705 Elo, well below Gemma 4 12B (1290).',
         ],
       },
       llama70: {
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is the best local LLM for creative writing?',
-            a: 'Gemma 4 31B and Qwen3.8-27B are the best local starting points in this ranking, and both fit one 24 GB GPU (19–20 GB and 18–19 GB of weights). Gemma 4 31B is our editorial prose pick: its EQ-Bench Creative Writing v3 rubric score is higher (13.60 against 12.96), although Qwen3.8-27B has the higher Elo (1670 against 1369). Qwen3.8-27B is the long-project pick. On smaller cards use Gemma 4 12B (12 GB) or Mistral Small 3 24B (16 GB). Test two candidates on your own scenes.',
+            a: 'Gemma 4 31B and Qwen3.8-27B are the best local starting points in this ranking, and both fit one 24 GB GPU (19–20 GB and 18–19 GB of weights). Gemma 4 31B is our editorial prose pick: its EQ-Bench Creative Writing v3 rubric score is higher (13.60 against 12.96), although Qwen3.8-27B has the higher Elo (1670 against 1369). Qwen3.8-27B is the long-project pick. On smaller cards use Gemma 4 12B (12 or 16 GB). Test two candidates on your own scenes.',
           },
           {
             q: 'What is the best local LLM for story writing and novels?',
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which Ollama model is best for creative writing?',
-            a: 'On 24 GB, `ollama run gemma4:31b` for prose or `ollama run qwen3.8:27b` for long projects. On 12 GB, `gemma4:12b`; on 16 GB, `mistral-small:24b`; on 8 GB, `qwen3.5:9b`; on 48 GB or more, `llama3.3:70b`. Raise `num_ctx` for long scenes and turn thinking off for fiction.',
+            a: 'On 24 GB, `ollama run gemma4:31b` for prose or `ollama run qwen3.8:27b` for long projects. On 12 or 16 GB, `gemma4:12b`; on 8 GB, `qwen3.5:9b`; on 48 GB or more, `llama3.3:70b`. Raise `num_ctx` for long scenes and turn thinking off for fiction.',
           },
           {
             q: 'Which local LLMs work best for writing with only 8 GB of VRAM?',
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Mejores LLM locales para escritura creativa 2026 por VRAM',
     intro: 'Gemma 4 31B y Qwen3.8-27B son los dos modelos locales con los que conviene empezar en escritura creativa: ambos caben en una GPU de 24 GB. Esta guía ordena modelos de pesos abiertos para ficción, poesía y textos largos por nivel de memoria (8, 12, 16, 24 y 48 GB), con etiquetas de Ollama, licencias y la base del ranking.',
     metaDescription: 'Mejores LLM locales para escritura creativa, relatos y poesía en 2026: Gemma 4 31B y Qwen3.8-27B con 24 GB, más opciones para 8, 12, 16 y 48 GB.',
-    twitterDescription: 'Mejores LLM locales para escritura creativa en 2026 por VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. Con licencias y etiquetas de Ollama.',
+    twitterDescription: 'Mejores LLM locales para escritura creativa en 2026 por VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Llama 3.3 70B. Con licencias y etiquetas de Ollama.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-es.webp',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Gemma 4 31B y Qwen3.8-27B son los dos LLM locales para empezar en escritura creativa; ambos caben en una GPU de 24 GB.** Gemma 4 31B para prosa, Qwen3.8-27B para proyectos largos. Ranking editorial, no una prueba de PromptQuorum.',
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Gemma 4 31B (prosa) y Qwen3.8-27B (proyectos largos) son los mejores puntos de partida locales para escritura creativa en una GPU de 24 GB; en otros niveles de memoria usa Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B o Llama 3.3 70B.',
+            text: 'Gemma 4 31B (prosa) y Qwen3.8-27B (proyectos largos) son los mejores puntos de partida locales para escritura creativa en una GPU de 24 GB; en otros niveles de memoria usa Qwen3.5 9B, Gemma 4 12B o Llama 3.3 70B.',
           },
           {
             type: 'plain-terms',
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B es la opción para prosa en una GPU de 24 GB.** Unos 19–20 GB, contexto de 256K, Apache 2.0 y la puntuación de rúbrica más alta de las dos opciones de 24 GB en EQ-Bench Creative Writing v3 (13.60 frente a 12.96); Qwen3.8-27B va por delante en Elo (1670 frente a 1369).',
           '**Qwen3.8-27B es la opción para proyectos largos.** 18–19 GB en Ollama, contexto de 256K, Apache 2.0 y 1670 Elo en EQ-Bench Creative Writing v3. Su ficha de modelo no menciona la escritura creativa, así que prueba su voz con tus propias escenas.',
-          '**Elige primero según tu memoria.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B o Qwen3.8-27B. 48 GB o más: Llama 3.3 70B.',
+          '**Elige primero según tu memoria.** 8 GB: Qwen3.5 9B. 12–16 GB: Gemma 4 12B. 24 GB: Gemma 4 31B o Qwen3.8-27B. 48 GB o más: Llama 3.3 70B.',
           '**Los modelos antiguos de la comunidad ya no son la opción por defecto.** Fimbulvetr-11B (CC BY-NC 4.0, no comercial) y Midnight-Rose-70B (una fusión de Llama 2) son anteriores a los modelos de arriba; úsalos solo si prefieres su voz.',
           '**Configura el muestreo para prosa, no para código.** Empieza con temperatura 0.9–1.1 (rango editorial; Google indica 1.0 para Gemma 4) y desactiva el modo de pensamiento.',
           '**Aumenta la longitud de contexto de Ollama para escenas largas.** Por debajo de 24 GiB de VRAM, Ollama empieza con una ventana de 4K tokens, así que un modelo puede perder el inicio de una escena; configura una ventana mayor, mantén un resumen breve de la historia y consulta las secciones de ajustes más abajo.',
@@ -754,9 +754,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Tu memoria': 'GPU de 16 GB',
-            'Modelo (etiqueta Ollama)': 'Mistral Small 3 24B (mistral-small:24b)',
-            Pesos: '14 GB',
-            Contexto: '32K',
+            'Modelo (etiqueta Ollama)': 'Gemma 4 12B (gemma4:12b)',
+            Pesos: '7.7–8.0 GB',
+            Contexto: '256K',
           },
           {
             'Tu memoria': 'GPU de 24 GB / Mac de 32 GB',
@@ -867,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B** (`qwen3.5:9b`, 6.6–7.6 GB, contexto de 256K). Un modelo reciente de la clase de 8 GB en Ollama. No hay puntuación creativa publicada, así que prueba tus propias escenas.',
           '**12 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB, contexto de 256K, Apache 2.0). EQ-Bench Creative Writing v3 le da rúbrica 12.38 y 1290 Elo.',
-          '**16 GB: Mistral Small 3 24B** (`mistral-small:24b`, 14 GB, contexto de 32K, Apache 2.0). Un modelo más antiguo que sigue en la lista porque pocos modelos más nuevos caben en 16 GB. Deja solo unos 2 GB para el contexto, así que mantén los prompts cortos. EQ-Bench sitúa Mistral Small 3 24B (2501) en 705 Elo, muy por debajo de Gemma 4 12B (1290), que también cabe en una tarjeta de 16 GB.',
+          '**16 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB). La misma versión que con 12 GB; la memoria extra se dedica a una ventana de contexto más larga. Mistral Small 3 24B (`mistral-small:24b`, 14 GB, contexto de 32K, Apache 2.0) también cabe, pero deja solo unos 2 GB para el contexto, y EQ-Bench sitúa la versión 2501 en 705 Elo, muy por debajo de Gemma 4 12B (1290).',
         ],
       },
       llama70: {
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuál es el mejor LLM local para escritura creativa?',
-            a: 'Gemma 4 31B y Qwen3.8-27B son los mejores puntos de partida locales de este ranking, y ambos caben en una GPU de 24 GB (19–20 GB y 18–19 GB de pesos). Gemma 4 31B es nuestra elección editorial para prosa: su puntuación de rúbrica en EQ-Bench Creative Writing v3 es mayor (13.60 frente a 12.96), aunque Qwen3.8-27B tiene más Elo (1670 frente a 1369). Qwen3.8-27B es la opción para proyectos largos. En tarjetas menores usa Gemma 4 12B (12 GB) o Mistral Small 3 24B (16 GB). Prueba dos candidatos con tus propias escenas.',
+            a: 'Gemma 4 31B y Qwen3.8-27B son los mejores puntos de partida locales de este ranking, y ambos caben en una GPU de 24 GB (19–20 GB y 18–19 GB de pesos). Gemma 4 31B es nuestra elección editorial para prosa: su puntuación de rúbrica en EQ-Bench Creative Writing v3 es mayor (13.60 frente a 12.96), aunque Qwen3.8-27B tiene más Elo (1670 frente a 1369). Qwen3.8-27B es la opción para proyectos largos. En tarjetas menores usa Gemma 4 12B (12 o 16 GB). Prueba dos candidatos con tus propias escenas.',
           },
           {
             q: '¿Cuál es el mejor LLM local para escribir relatos y novelas?',
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué modelo de Ollama es el mejor para escritura creativa?',
-            a: 'Con 24 GB, `ollama run gemma4:31b` para prosa o `ollama run qwen3.8:27b` para proyectos largos. Con 12 GB, `gemma4:12b`; con 16 GB, `mistral-small:24b`; con 8 GB, `qwen3.5:9b`; con 48 GB o más, `llama3.3:70b`. Sube `num_ctx` para escenas largas y desactiva el pensamiento para ficción.',
+            a: 'Con 24 GB, `ollama run gemma4:31b` para prosa o `ollama run qwen3.8:27b` para proyectos largos. Con 12 o 16 GB, `gemma4:12b`; con 8 GB, `qwen3.5:9b`; con 48 GB o más, `llama3.3:70b`. Sube `num_ctx` para escenas largas y desactiva el pensamiento para ficción.',
           },
           {
             q: '¿Qué LLM locales funcionan mejor para escribir con solo 8 GB de VRAM?',
@@ -1130,10 +1130,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'أفضل LLM محلي للكتابة الإبداعية 2026 حسب VRAM',
     intro: 'نموذجا Gemma 4 31B وQwen3.8-27B هما أفضل نقطة انطلاق محلية للكتابة الإبداعية، ويعمل كلاهما على بطاقة GPU واحدة بذاكرة 24 GB. يرتّب هذا الدليل نماذج الأوزان المفتوحة للخيال والشعر والنصوص الطويلة حسب فئة الذاكرة (8 و12 و16 و24 و48 GB) مع وسوم Ollama والتراخيص وأساس الترتيب.',
     metaDescription: 'أفضل نماذج LLM المحلية للكتابة الإبداعية والقصص والشعر في 2026: Gemma 4 31B وQwen3.8-27B لذاكرة 24 GB، مع اختيارات لـ 8 و12 و16 و48 GB ووسوم Ollama.',
-    twitterDescription: 'أفضل نماذج LLM المحلية للكتابة الإبداعية في 2026 حسب VRAM: Gemma 4 31B وQwen3.8-27B وGemma 4 12B وMistral Small 3 24B وLlama 3.3 70B، مع التراخيص ووسوم Ollama.',
+    twitterDescription: 'أفضل نماذج LLM المحلية للكتابة الإبداعية في 2026 حسب VRAM: Gemma 4 31B وQwen3.8-27B وGemma 4 12B وLlama 3.3 70B، مع التراخيص ووسوم Ollama.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-ar.webp',
     publishDate: '2026-04-04',
-    leadAnswerBlock: '**نموذجا Gemma 4 31B وQwen3.8-27B هما أفضل بداية محلية للكتابة الإبداعية، ويعمل كلاهما على GPU بذاكرة 24 GB.** الأول خيار النثر والثاني خيار المشاريع الطويلة. مع 8 و12 و16 GB استخدم Qwen3.5 9B أو Gemma 4 12B أو Mistral Small 3 24B. ترتيب تحريري وليس اختبارًا من PromptQuorum.',
+    leadAnswerBlock: '**نموذجا Gemma 4 31B وQwen3.8-27B هما أفضل بداية محلية للكتابة الإبداعية، ويعمل كلاهما على GPU بذاكرة 24 GB.** الأول خيار النثر والثاني خيار المشاريع الطويلة. مع 8 GB استخدم Qwen3.5 9B، ومع 12 و16 GB استخدم Gemma 4 12B. ترتيب تحريري وليس اختبارًا من PromptQuorum.',
     audience: 'المبتدئون الذين يشغّلون أول نموذج LLM محلي لهم على عتاد استهلاكي',
     dateModified: '2026-12-18',
     readTime: '9 دقائق للقراءة',
@@ -1228,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'نموذجا Gemma 4 31B (للنثر) وQwen3.8-27B (للمشاريع الطويلة) هما أفضل نقطة بداية محلية للكتابة الإبداعية على GPU بذاكرة 24 GB؛ وفي الفئات الأخرى استخدم Qwen3.5 9B أو Gemma 4 12B أو Mistral Small 3 24B أو Llama 3.3 70B.',
+            text: 'نموذجا Gemma 4 31B (للنثر) وQwen3.8-27B (للمشاريع الطويلة) هما أفضل نقطة بداية محلية للكتابة الإبداعية على GPU بذاكرة 24 GB؛ وفي الفئات الأخرى استخدم Qwen3.5 9B أو Gemma 4 12B أو Llama 3.3 70B.',
           },
           {
             type: 'plain-terms',
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B هو خيار النثر على 24 GB.** نحو 19–20 GB وسياق 256K ورخصة Apache 2.0، وله درجة التقييم المعياري (rubric) الأعلى بين خياري 24 GB في EQ-Bench Creative Writing v3 (13.60 مقابل 12.96)، بينما يتقدم Qwen3.8-27B في Elo ‏(1670 مقابل 1369).',
           '**Qwen3.8-27B هو خيار المشاريع الطويلة.** 18–19 GB على Ollama وسياق 256K ورخصة Apache 2.0 و1670 Elo في EQ-Bench Creative Writing v3. بطاقة النموذج لا تذكر الكتابة الإبداعية، فاختبر أسلوبه على مشاهدك.',
-          '**اختر حسب ذاكرتك أولًا.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B أو Qwen3.8-27B. 48 GB فأكثر: Llama 3.3 70B.',
+          '**اختر حسب ذاكرتك أولًا.** 8 GB: Qwen3.5 9B. 12–16 GB: Gemma 4 12B. 24 GB: Gemma 4 31B أو Qwen3.8-27B. 48 GB فأكثر: Llama 3.3 70B.',
           '**لم تعد نماذج المجتمع القديمة هي الخيار الافتراضي.** Fimbulvetr-11B (رخصة CC BY-NC 4.0، غير تجارية) وMidnight-Rose-70B (دمج مبني على Llama 2) أقدم من النماذج أعلاه؛ استخدمهما فقط إذا فضّلت أسلوبهما.',
           '**اضبط أخذ العينات للنثر لا للبرمجة.** ابدأ بدرجة حرارة 0.9–1.1 (نطاق تحريري؛ تذكر Google القيمة 1.0 لـ Gemma 4) وأوقف وضع التفكير.',
           '**ارفع طول السياق في Ollama عند كتابة المشاهد الطويلة.** عندما تقل VRAM عن 24 GiB يبدأ Ollama بنافذة 4K tokens، فقد يفقد النموذج بداية المشهد؛ اضبط نافذة أكبر واحتفظ بملخص قصير للقصة (راجع أقسام الإعدادات أدناه).',
@@ -1293,9 +1293,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'ذاكرتك': 'GPU بذاكرة 16 GB',
-            'النموذج (وسم Ollama)': 'Mistral Small 3 24B (mistral-small:24b)',
-            'الأوزان': '14 GB',
-            'السياق': '32K',
+            'النموذج (وسم Ollama)': 'Gemma 4 12B (gemma4:12b)',
+            'الأوزان': '7.7–8.0 GB',
+            'السياق': '256K',
           },
           {
             'ذاكرتك': 'GPU 24 GB / Mac 32 GB',
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B** (`qwen3.5:9b`، 6.6–7.6 GB، سياق 256K). نموذج حديث في فئة 8 GB على Ollama. لا توجد درجة إبداعية منشورة له، فجرّب مشاهدك الخاصة.',
           '**12 GB: Gemma 4 12B** (`gemma4:12b`، ‏7.7–8.0 GB، سياق 256K، رخصة Apache 2.0). تسجل له EQ-Bench Creative Writing v3 درجة معيارية 12.38 و1290 Elo.',
-          '**16 GB: Mistral Small 3 24B** (`mistral-small:24b`، 14 GB، سياق 32K، Apache 2.0). نموذج أقدم يبقى في القائمة لأن قلة من النماذج الأحدث تتسع في 16 GB. يترك نحو 2 GB فقط للسياق، فأبقِ المطالبات قصيرة. تضع EQ-Bench نموذج Mistral Small 3 24B ‏(2501) عند 705 Elo، أي أقل بكثير من Gemma 4 12B ‏(1290) الذي تتسع له أيضًا بطاقة 16 GB.',
+          '**16 GB: Gemma 4 12B** (`gemma4:12b`، 7.7–8.0 GB). النسخة نفسها المستخدمة على 12 GB، وتذهب الذاكرة الإضافية إلى نافذة سياق أطول. يتسع أيضًا Mistral Small 3 24B (`mistral-small:24b`، 14 GB، سياق 32K، Apache 2.0)، لكنه يترك نحو 2 GB فقط للسياق، وتضع EQ-Bench إصدار 2501 عند 705 Elo، أي أقل بكثير من Gemma 4 12B ‏(1290).',
         ],
       },
       llama70: {
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما أفضل LLM محلي للكتابة الإبداعية؟',
-            a: 'Gemma 4 31B وQwen3.8-27B هما أفضل نقطتي بداية محليتين في هذا الترتيب، وتتسع لكل منهما بطاقة بذاكرة 24 GB ‏(أوزان 19–20 GB و18–19 GB). Gemma 4 31B خيارنا التحريري للنثر لأن درجته المعيارية في EQ-Bench Creative Writing v3 أعلى (13.60 مقابل 12.96)، مع أن Qwen3.8-27B أعلى في Elo ‏(1670 مقابل 1369). وQwen3.8-27B خيار المشاريع الطويلة. على البطاقات الأصغر استخدم Gemma 4 12B ‏(12 GB) أو Mistral Small 3 24B ‏(16 GB). اختبر مرشحين على مشاهدك.',
+            a: 'Gemma 4 31B وQwen3.8-27B هما أفضل نقطتي بداية محليتين في هذا الترتيب، وتتسع لكل منهما بطاقة بذاكرة 24 GB ‏(أوزان 19–20 GB و18–19 GB). Gemma 4 31B خيارنا التحريري للنثر لأن درجته المعيارية في EQ-Bench Creative Writing v3 أعلى (13.60 مقابل 12.96)، مع أن Qwen3.8-27B أعلى في Elo ‏(1670 مقابل 1369). وQwen3.8-27B خيار المشاريع الطويلة. على البطاقات الأصغر استخدم Gemma 4 12B ‏(12 أو 16 GB). اختبر مرشحين على مشاهدك.',
           },
           {
             q: 'ما أفضل LLM محلي لكتابة القصص والروايات؟',
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل نموذج Ollama للكتابة الإبداعية؟',
-            a: 'على 24 GB استخدم `ollama run gemma4:31b` للنثر أو `ollama run qwen3.8:27b` للمشاريع الطويلة. وعلى 12 GB استخدم `gemma4:12b`، وعلى 16 GB `mistral-small:24b`، وعلى 8 GB `qwen3.5:9b`، وعلى 48 GB فأكثر `llama3.3:70b`. ارفع `num_ctx` للمشاهد الطويلة وأوقف التفكير عند كتابة الخيال.',
+            a: 'على 24 GB استخدم `ollama run gemma4:31b` للنثر أو `ollama run qwen3.8:27b` للمشاريع الطويلة. وعلى 12 أو 16 GB استخدم `gemma4:12b`، وعلى 8 GB `qwen3.5:9b`، وعلى 48 GB فأكثر `llama3.3:70b`. ارفع `num_ctx` للمشاهد الطويلة وأوقف التفكير عند كتابة الخيال.',
           },
           {
             q: 'ما أفضل نماذج LLM المحلية للكتابة بذاكرة VRAM لا تتجاوز 8 GB؟',
@@ -1669,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Melhores LLMs locais para escrita criativa 2026 por VRAM',
     intro: 'Gemma 4 31B e Qwen3.8-27B são os dois modelos locais para começar na escrita criativa: ambos cabem em uma GPU de 24 GB. Este guia classifica modelos de pesos abertos para ficção, poesia e textos longos por faixa de memória (8, 12, 16, 24 e 48 GB), com tags do Ollama, licenças e a base do ranking.',
     metaDescription: 'Melhores LLMs locais para escrita criativa, contos e poesia em 2026: Gemma 4 31B e Qwen3.8-27B com 24 GB, mais opções para 8, 12, 16 e 48 GB com tags.',
-    twitterDescription: 'Melhores LLMs locais para escrita criativa em 2026 por VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. Com licenças e tags do Ollama.',
+    twitterDescription: 'Melhores LLMs locais para escrita criativa em 2026 por VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Llama 3.3 70B. Com licenças e tags do Ollama.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-pt.webp',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Gemma 4 31B e Qwen3.8-27B são os dois LLMs locais para começar na escrita criativa; ambos cabem em uma GPU de 24 GB.** O Gemma 4 31B é a escolha de prosa e o Qwen3.8-27B a de projetos longos. Ranking editorial, não um teste da PromptQuorum.',
@@ -1767,7 +1767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Gemma 4 31B (prosa) e Qwen3.8-27B (projetos longos) são os melhores pontos de partida locais para escrita criativa em uma GPU de 24 GB; em outras faixas de memória use Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B ou Llama 3.3 70B.',
+            text: 'Gemma 4 31B (prosa) e Qwen3.8-27B (projetos longos) são os melhores pontos de partida locais para escrita criativa em uma GPU de 24 GB; em outras faixas de memória use Qwen3.5 9B, Gemma 4 12B ou Llama 3.3 70B.',
           },
           {
             type: 'plain-terms',
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B é a escolha para prosa em 24 GB.** Cerca de 19–20 GB, contexto de 256K, Apache 2.0 e a maior nota de rubrica entre as duas escolhas de 24 GB no EQ-Bench Creative Writing v3 (13.60 contra 12.96); o Qwen3.8-27B está à frente em Elo (1670 contra 1369).',
           '**Qwen3.8-27B é a escolha para projetos longos.** 18–19 GB no Ollama, contexto de 256K, Apache 2.0 e 1670 Elo no EQ-Bench Creative Writing v3. O model card não cita escrita criativa, então teste a voz dele com suas próprias cenas.',
-          '**Escolha primeiro pela memória.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B ou Qwen3.8-27B. 48 GB ou mais: Llama 3.3 70B.',
+          '**Escolha primeiro pela memória.** 8 GB: Qwen3.5 9B. 12–16 GB: Gemma 4 12B. 24 GB: Gemma 4 31B ou Qwen3.8-27B. 48 GB ou mais: Llama 3.3 70B.',
           '**Modelos antigos da comunidade deixaram de ser o padrão.** Fimbulvetr-11B (CC BY-NC 4.0, não comercial) e Midnight-Rose-70B (uma mescla de Llama 2) são anteriores aos modelos acima; use-os só se preferir a voz deles.',
           '**Ajuste a amostragem para prosa, não para código.** Comece com temperatura 0.9–1.1 (faixa editorial; o Google indica 1.0 para o Gemma 4) e desligue o modo de raciocínio.',
           '**Aumente o tamanho do contexto do Ollama para cenas longas.** Abaixo de 24 GiB de VRAM, o Ollama começa com uma janela de 4K tokens, então o modelo pode perder o início de uma cena; defina uma janela maior, mantenha um resumo curto da história e veja as seções de configurações abaixo.',
@@ -1832,9 +1832,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Sua memória': 'GPU de 16 GB',
-            'Modelo (tag do Ollama)': 'Mistral Small 3 24B (mistral-small:24b)',
-            Pesos: '14 GB',
-            Contexto: '32K',
+            'Modelo (tag do Ollama)': 'Gemma 4 12B (gemma4:12b)',
+            Pesos: '7.7–8.0 GB',
+            Contexto: '256K',
           },
           {
             'Sua memória': 'GPU de 24 GB / Mac de 32 GB',
@@ -1945,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B** (`qwen3.5:9b`, 6.6–7.6 GB, contexto de 256K). Um modelo recente da classe de 8 GB no Ollama. Não há pontuação criativa publicada; rode suas próprias cenas.',
           '**12 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB, contexto de 256K, Apache 2.0). O EQ-Bench Creative Writing v3 lista rubrica 12.38 e 1290 Elo.',
-          '**16 GB: Mistral Small 3 24B** (`mistral-small:24b`, 14 GB, contexto de 32K, Apache 2.0). Um modelo mais antigo que permanece na lista porque poucos modelos mais novos cabem em 16 GB. Sobram só cerca de 2 GB para o contexto; mantenha os prompts curtos. O EQ-Bench lista o Mistral Small 3 24B (2501) com 705 Elo, bem abaixo do Gemma 4 12B (1290), que também cabe em uma placa de 16 GB.',
+          '**16 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB). A mesma versão usada com 12 GB; a memória extra vai para uma janela de contexto mais longa. O Mistral Small 3 24B (`mistral-small:24b`, 14 GB, contexto de 32K, Apache 2.0) também cabe, mas sobram só cerca de 2 GB para o contexto, e o EQ-Bench lista a versão 2501 com 705 Elo, bem abaixo do Gemma 4 12B (1290).',
         ],
       },
       llama70: {
@@ -2087,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qual é o melhor LLM local para escrita criativa?',
-            a: 'Gemma 4 31B e Qwen3.8-27B são os melhores pontos de partida locais deste ranking, e ambos cabem em uma GPU de 24 GB (19–20 GB e 18–19 GB de pesos). O Gemma 4 31B é a nossa escolha editorial para prosa: a nota de rubrica no EQ-Bench Creative Writing v3 é maior (13.60 contra 12.96), embora o Qwen3.8-27B tenha Elo maior (1670 contra 1369). O Qwen3.8-27B é a escolha para projetos longos. Em placas menores, use Gemma 4 12B (12 GB) ou Mistral Small 3 24B (16 GB). Teste dois candidatos com suas próprias cenas.',
+            a: 'Gemma 4 31B e Qwen3.8-27B são os melhores pontos de partida locais deste ranking, e ambos cabem em uma GPU de 24 GB (19–20 GB e 18–19 GB de pesos). O Gemma 4 31B é a nossa escolha editorial para prosa: a nota de rubrica no EQ-Bench Creative Writing v3 é maior (13.60 contra 12.96), embora o Qwen3.8-27B tenha Elo maior (1670 contra 1369). O Qwen3.8-27B é a escolha para projetos longos. Em placas menores, use Gemma 4 12B (12 ou 16 GB). Teste dois candidatos com suas próprias cenas.',
           },
           {
             q: 'Qual é o melhor LLM local para escrever contos e romances?',
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual modelo do Ollama é o melhor para escrita criativa?',
-            a: 'Com 24 GB, `ollama run gemma4:31b` para prosa ou `ollama run qwen3.8:27b` para projetos longos. Com 12 GB, `gemma4:12b`; com 16 GB, `mistral-small:24b`; com 8 GB, `qwen3.5:9b`; com 48 GB ou mais, `llama3.3:70b`. Aumente `num_ctx` para cenas longas e desligue o raciocínio para ficção.',
+            a: 'Com 24 GB, `ollama run gemma4:31b` para prosa ou `ollama run qwen3.8:27b` para projetos longos. Com 12 ou 16 GB, `gemma4:12b`; com 8 GB, `qwen3.5:9b`; com 48 GB ou mais, `llama3.3:70b`. Aumente `num_ctx` para cenas longas e desligue o raciocínio para ficção.',
           },
           {
             q: 'Quais LLMs locais funcionam melhor para escrever com apenas 8 GB de VRAM?',
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Beste lokale LLMs für kreatives Schreiben 2026 nach VRAM',
     intro: 'Gemma 4 31B und Qwen3.8-27B sind die beiden lokalen Modelle, mit denen Sie beim kreativen Schreiben starten sollten: Beide passen auf eine 24-GB-GPU. Dieser Ratgeber ordnet Open-Weight-Modelle für Fiktion, Poesie und Langtexte nach Speicherstufe (8, 12, 16, 24 und 48 GB) und nennt Ollama-Tags, Lizenzen und die Grundlage der Rangliste.',
     metaDescription: 'Beste lokale LLMs für kreatives Schreiben, Geschichten und Poesie 2026: Gemma 4 31B und Qwen3.8-27B für 24 GB, dazu Empfehlungen für 8, 12, 16 und 48 GB.',
-    twitterDescription: 'Beste lokale LLMs für kreatives Schreiben 2026 nach VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. Mit Lizenzen und Ollama-Tags.',
+    twitterDescription: 'Beste lokale LLMs für kreatives Schreiben 2026 nach VRAM: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Llama 3.3 70B. Mit Lizenzen und Ollama-Tags.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-de.webp',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Gemma 4 31B und Qwen3.8-27B eignen sich als lokale Startmodelle für kreatives Schreiben; beide passen auf eine 24-GB-GPU.** Gemma 4 31B für Prosa, Qwen3.8-27B für lange Projekte. Redaktionelle Rangliste, kein PromptQuorum-Test.',
@@ -2306,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Gemma 4 31B (Prosa) und Qwen3.8-27B (lange Projekte) sind die besten lokalen Startpunkte für kreatives Schreiben auf einer 24-GB-GPU; für andere Speicherstufen eignen sich Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B oder Llama 3.3 70B.',
+            text: 'Gemma 4 31B (Prosa) und Qwen3.8-27B (lange Projekte) sind die besten lokalen Startpunkte für kreatives Schreiben auf einer 24-GB-GPU; für andere Speicherstufen eignen sich Qwen3.5 9B, Gemma 4 12B oder Llama 3.3 70B.',
           },
           {
             type: 'plain-terms',
@@ -2316,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B ist die Prosa-Wahl für 24 GB.** Rund 19–20 GB, 256K Kontext, Apache 2.0 und der höhere Rubrik-Wert der beiden 24-GB-Empfehlungen in EQ-Bench Creative Writing v3 (13,60 gegenüber 12,96); beim Elo liegt Qwen3.8-27B vorn (1670 gegenüber 1369).',
           '**Qwen3.8-27B ist die Wahl für lange Projekte.** 18–19 GB bei Ollama, 256K Kontext, Apache 2.0 und 1670 Elo in EQ-Bench Creative Writing v3. Die Model Card erwähnt kreatives Schreiben nicht, testen Sie den Stil daher an eigenen Szenen.',
-          '**Wählen Sie zuerst nach Speicher.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B oder Qwen3.8-27B. Ab 48 GB: Llama 3.3 70B.',
+          '**Wählen Sie zuerst nach Speicher.** 8 GB: Qwen3.5 9B. 12–16 GB: Gemma 4 12B. 24 GB: Gemma 4 31B oder Qwen3.8-27B. Ab 48 GB: Llama 3.3 70B.',
           '**Ältere Community-Modelle sind nicht mehr die Standardwahl.** Fimbulvetr-11B (CC BY-NC 4.0, nicht kommerziell) und Midnight-Rose-70B (ein Llama-2-Merge) sind älter als die obigen Modelle; nutzen Sie sie nur, wenn Ihnen ihr Stil besser gefällt.',
           '**Sampling für Prosa, nicht für Code.** Beginnen Sie bei Temperatur 0,9–1,1 (redaktioneller Bereich; Google nennt 1,0 für Gemma 4) und schalten Sie den Thinking-Modus aus.',
           '**Erhöhen Sie die Kontextlänge von Ollama für lange Szenen.** Unterhalb von 24 GiB VRAM startet Ollama mit einem Fenster von 4K Token, sodass ein Modell den Anfang einer Szene verlieren kann; setzen Sie ein größeres Fenster ein, halten Sie eine kurze Zusammenfassung der Geschichte bereit und lesen Sie die Abschnitte zu den Einstellungen weiter unten.',
@@ -2371,9 +2371,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Ihr Speicher': '16-GB-GPU',
-            'Modell (Ollama-Tag)': 'Mistral Small 3 24B (mistral-small:24b)',
-            Gewichte: '14 GB',
-            Kontext: '32K',
+            'Modell (Ollama-Tag)': 'Gemma 4 12B (gemma4:12b)',
+            Gewichte: '7.7–8.0 GB',
+            Kontext: '256K',
           },
           {
             'Ihr Speicher': '24-GB-GPU / 32-GB-Mac',
@@ -2484,7 +2484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B** (`qwen3.5:9b`, 6,6–7,6 GB, 256K Kontext). Ein aktuelles Modell der 8-GB-Klasse bei Ollama. Für das Modell ist kein Kreativwert veröffentlicht; testen Sie eigene Szenen.',
           '**12 GB: Gemma 4 12B** (`gemma4:12b`, 7,7–8,0 GB, 256K Kontext, Apache 2.0). EQ-Bench Creative Writing v3 führt Rubrik 12,38 und 1290 Elo.',
-          '**16 GB: Mistral Small 3 24B** (`mistral-small:24b`, 14 GB, 32K Kontext, Apache 2.0). Ein älteres Modell, das auf der Liste bleibt, weil nur wenige neuere Modelle in 16 GB passen. Es lässt nur etwa 2 GB für den Kontext, halten Sie Prompts daher kurz. EQ-Bench führt Mistral Small 3 24B (2501) mit 705 Elo, deutlich unter Gemma 4 12B (1290), das ebenfalls auf eine 16-GB-Karte passt.',
+          '**16 GB: Gemma 4 12B** (`gemma4:12b`, 7,7–8,0 GB). Dieselbe Version wie bei 12 GB; der zusätzliche Speicher geht in ein längeres Kontextfenster. Mistral Small 3 24B (`mistral-small:24b`, 14 GB, 32K Kontext, Apache 2.0) passt ebenfalls, lässt aber nur etwa 2 GB für den Kontext, und EQ-Bench führt die Version 2501 mit 705 Elo, deutlich unter Gemma 4 12B (1290).',
         ],
       },
       llama70: {
@@ -2626,7 +2626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Welches lokale LLM ist das beste für kreatives Schreiben?',
-            a: 'Gemma 4 31B und Qwen3.8-27B sind die besten lokalen Ausgangspunkte dieser Rangliste, und beide passen auf eine 24-GB-GPU (19–20 GB bzw. 18–19 GB Gewichte). Gemma 4 31B ist unsere redaktionelle Prosa-Wahl: Der Rubrik-Wert in EQ-Bench Creative Writing v3 ist höher (13,60 gegenüber 12,96), obwohl Qwen3.8-27B den höheren Elo hat (1670 gegenüber 1369). Qwen3.8-27B ist die Wahl für lange Projekte. Auf kleineren Karten nehmen Sie Gemma 4 12B (12 GB) oder Mistral Small 3 24B (16 GB). Testen Sie zwei Kandidaten an eigenen Szenen.',
+            a: 'Gemma 4 31B und Qwen3.8-27B sind die besten lokalen Ausgangspunkte dieser Rangliste, und beide passen auf eine 24-GB-GPU (19–20 GB bzw. 18–19 GB Gewichte). Gemma 4 31B ist unsere redaktionelle Prosa-Wahl: Der Rubrik-Wert in EQ-Bench Creative Writing v3 ist höher (13,60 gegenüber 12,96), obwohl Qwen3.8-27B den höheren Elo hat (1670 gegenüber 1369). Qwen3.8-27B ist die Wahl für lange Projekte. Auf kleineren Karten nehmen Sie Gemma 4 12B (12 oder 16 GB). Testen Sie zwei Kandidaten an eigenen Szenen.',
           },
           {
             q: 'Welches lokale LLM eignet sich am besten für Geschichten und Romane?',
@@ -2634,7 +2634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welches Ollama-Modell ist das beste für kreatives Schreiben?',
-            a: 'Auf 24 GB `ollama run gemma4:31b` für Prosa oder `ollama run qwen3.8:27b` für lange Projekte. Auf 12 GB `gemma4:12b`, auf 16 GB `mistral-small:24b`, auf 8 GB `qwen3.5:9b`, ab 48 GB `llama3.3:70b`. Erhöhen Sie `num_ctx` für lange Szenen und schalten Sie Thinking für Fiktion aus.',
+            a: 'Auf 24 GB `ollama run gemma4:31b` für Prosa oder `ollama run qwen3.8:27b` für lange Projekte. Auf 12 oder 16 GB `gemma4:12b`, auf 8 GB `qwen3.5:9b`, ab 48 GB `llama3.3:70b`. Erhöhen Sie `num_ctx` für lange Szenen und schalten Sie Thinking für Fiktion aus.',
           },
           {
             q: 'Welche lokalen LLMs eignen sich zum Schreiben mit nur 8 GB VRAM?',
@@ -2752,7 +2752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'Meilleurs LLM locaux d\'écriture créative 2026 par VRAM',
     intro: 'Gemma 4 31B et Qwen3.8-27B sont les deux modèles locaux par lesquels commencer en écriture créative : tous deux tiennent sur un GPU de 24 Go. Ce guide classe des modèles à poids ouverts pour la fiction, la poésie et les textes longs par palier de mémoire (8, 12, 16, 24 et 48 Go), avec balises Ollama, licences et base du classement.',
     metaDescription: 'Meilleurs LLM locaux pour l\'écriture créative, histoires et poésie en 2026 : Gemma 4 31B et Qwen3.8-27B pour 24 Go, plus des choix pour 8 à 48 Go.',
-    twitterDescription: 'Meilleurs LLM locaux pour l\'écriture créative en 2026 par VRAM : Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. Licences et balises Ollama incluses.',
+    twitterDescription: 'Meilleurs LLM locaux pour l\'écriture créative en 2026 par VRAM : Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Llama 3.3 70B. Licences et balises Ollama incluses.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-fr.webp',
     publishDate: '2026-04-04',
     leadAnswerBlock: '**Gemma 4 31B et Qwen3.8-27B sont les deux LLM locaux pour débuter en écriture créative ; tous deux tiennent sur un GPU de 24 Go.** Gemma 4 31B est le choix prose, Qwen3.8-27B le choix projets longs. Les paliers inférieurs suivent. Classement éditorial, pas un test PromptQuorum.',
@@ -2850,7 +2850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Gemma 4 31B (prose) et Qwen3.8-27B (projets longs) sont les meilleurs points de départ locaux pour l\'écriture créative sur un GPU de 24 Go ; pour les autres paliers de mémoire, choisissez Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B ou Llama 3.3 70B.',
+            text: 'Gemma 4 31B (prose) et Qwen3.8-27B (projets longs) sont les meilleurs points de départ locaux pour l\'écriture créative sur un GPU de 24 Go ; pour les autres paliers de mémoire, choisissez Qwen3.5 9B, Gemma 4 12B ou Llama 3.3 70B.',
           },
           {
             type: 'plain-terms',
@@ -2860,7 +2860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B est le choix pour la prose sur 24 Go.** Environ 19–20 Go, contexte de 256K, Apache 2.0, et la meilleure note de grille des deux choix 24 Go sur EQ-Bench Creative Writing v3 (13,60 contre 12,96) ; Qwen3.8-27B est devant en Elo (1670 contre 1369).',
           '**Qwen3.8-27B est le choix pour les longs projets.** 18–19 Go sur Ollama, contexte de 256K, Apache 2.0 et 1670 Elo sur EQ-Bench Creative Writing v3. Sa fiche de modèle ne mentionne pas l’écriture créative : testez sa voix sur vos propres scènes.',
-          '**Choisissez d\'abord selon votre mémoire.** 8 Go : Qwen3.5 9B. 12 Go : Gemma 4 12B. 16 Go : Mistral Small 3 24B. 24 Go : Gemma 4 31B ou Qwen3.8-27B. 48 Go ou plus : Llama 3.3 70B.',
+          '**Choisissez d\'abord selon votre mémoire.** 8 Go : Qwen3.5 9B. 12 à 16 Go : Gemma 4 12B. 24 Go : Gemma 4 31B ou Qwen3.8-27B. 48 Go ou plus : Llama 3.3 70B.',
           '**Les anciens modèles communautaires ne sont plus le choix par défaut.** Fimbulvetr-11B (CC BY-NC 4.0, non commercial) et Midnight-Rose-70B (une fusion de Llama 2) sont antérieurs aux modèles ci-dessus ; ne les utilisez que si vous préférez leur voix.',
           '**Réglez l\'échantillonnage pour la prose, pas pour le code.** Commencez à une température de 0.9–1.1 (plage éditoriale ; Google indique 1.0 pour Gemma 4) et désactivez le mode de réflexion.',
           '**Augmentez la longueur de contexte d\'Ollama pour les longues scènes.** En dessous de 24 GiB de VRAM, Ollama démarre avec une fenêtre de 4K tokens, si bien qu\'un modèle peut perdre le début d\'une scène ; définissez une fenêtre plus grande, gardez un court résumé de l\'histoire et reportez-vous aux sections de réglages plus bas.',
@@ -2915,9 +2915,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Votre mémoire': 'GPU 16 Go',
-            'Modèle (balise Ollama)': 'Mistral Small 3 24B (mistral-small:24b)',
-            Poids: '14 Go',
-            Contexte: '32K',
+            'Modèle (balise Ollama)': 'Gemma 4 12B (gemma4:12b)',
+            Poids: '7.7–8.0 Go',
+            Contexte: '256K',
           },
           {
             'Votre mémoire': 'GPU 24 Go / Mac 32 Go',
@@ -3028,7 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 Go : Qwen3.5 9B** (`qwen3.5:9b`, 6.6–7.6 Go, contexte de 256K). Un modèle récent de la classe 8 Go sur Ollama. Aucun score créatif n\'est publié : essayez vos propres scènes.',
           '**12 Go : Gemma 4 12B** (`gemma4:12b`, 7,7–8,0 Go, contexte de 256K, Apache 2.0). EQ-Bench Creative Writing v3 indique 12,38 à la grille et 1290 Elo.',
-          '**16 Go : Mistral Small 3 24B** (`mistral-small:24b`, 14 Go, contexte de 32K, Apache 2.0). Un modèle plus ancien qui reste dans la liste parce que peu de modèles plus récents tiennent en 16 Go. Il ne laisse qu\'environ 2 Go pour le contexte : gardez des prompts courts. EQ-Bench place Mistral Small 3 24B (2501) à 705 Elo, bien en dessous de Gemma 4 12B (1290), qui tient aussi sur une carte de 16 Go.',
+          '**16 Go : Gemma 4 12B** (`gemma4:12b`, 7,7–8,0 Go). La même version que sur 12 Go ; la mémoire en plus sert à une fenêtre de contexte plus longue. Mistral Small 3 24B (`mistral-small:24b`, 14 Go, contexte de 32K, Apache 2.0) tient aussi, mais ne laisse qu\'environ 2 Go pour le contexte, et EQ-Bench place la version 2501 à 705 Elo, bien en dessous de Gemma 4 12B (1290).',
         ],
       },
       llama70: {
@@ -3170,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quel est le meilleur LLM local pour l\'écriture créative ?',
-            a: 'Gemma 4 31B et Qwen3.8-27B sont les meilleurs points de départ locaux de ce classement, et tous deux tiennent sur un GPU de 24 Go (19–20 Go et 18–19 Go de poids). Gemma 4 31B est notre choix éditorial pour la prose : sa note de grille sur EQ-Bench Creative Writing v3 est plus élevée (13,60 contre 12,96), même si Qwen3.8-27B a l’Elo le plus élevé (1670 contre 1369). Qwen3.8-27B est le choix pour les longs projets. Sur des cartes plus petites, prenez Gemma 4 12B (12 Go) ou Mistral Small 3 24B (16 Go). Testez deux candidats sur vos propres scènes.',
+            a: 'Gemma 4 31B et Qwen3.8-27B sont les meilleurs points de départ locaux de ce classement, et tous deux tiennent sur un GPU de 24 Go (19–20 Go et 18–19 Go de poids). Gemma 4 31B est notre choix éditorial pour la prose : sa note de grille sur EQ-Bench Creative Writing v3 est plus élevée (13,60 contre 12,96), même si Qwen3.8-27B a l’Elo le plus élevé (1670 contre 1369). Qwen3.8-27B est le choix pour les longs projets. Sur des cartes plus petites, prenez Gemma 4 12B (12 ou 16 Go). Testez deux candidats sur vos propres scènes.',
           },
           {
             q: 'Quel est le meilleur LLM local pour écrire des histoires et des romans ?',
@@ -3178,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel modèle Ollama est le meilleur pour l\'écriture créative ?',
-            a: 'Sur 24 Go, `ollama run gemma4:31b` pour la prose ou `ollama run qwen3.8:27b` pour les projets longs. Sur 12 Go, `gemma4:12b` ; sur 16 Go, `mistral-small:24b` ; sur 8 Go, `qwen3.5:9b` ; à partir de 48 Go, `llama3.3:70b`. Augmentez `num_ctx` pour les scènes longues et désactivez la réflexion pour la fiction.',
+            a: 'Sur 24 Go, `ollama run gemma4:31b` pour la prose ou `ollama run qwen3.8:27b` pour les projets longs. Sur 12 ou 16 Go, `gemma4:12b` ; sur 8 Go, `qwen3.5:9b` ; à partir de 48 Go, `llama3.3:70b`. Augmentez `num_ctx` pour les scènes longues et désactivez la réflexion pour la fiction.',
           },
           {
             q: 'Quels LLM locaux conviennent le mieux pour écrire avec seulement 8 Go de VRAM ?',
@@ -3291,10 +3291,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: '小説・創作向けローカルLLM 2026: VRAM別おすすめ',
     intro: '創作文章でまず試したいローカルモデルは Gemma 4 31B と Qwen3.8-27B です。どちらも24 GBのGPU 1枚に収まります。このガイドでは、フィクション、詩、長編向けのオープンウェイトモデルをメモリ帯（8、12、16、24、48 GB）別に整理し、Ollamaのタグ、ライセンス、順位の根拠を示します。',
     metaDescription: '2026年の小説・創作向けローカルLLMを紹介。24 GBはGemma 4 31BとQwen3.8-27B、8〜48 GBの候補、Ollamaタグ、日本語で書くコツもまとめました。',
-    twitterDescription: '2026年の創作向けローカルLLMをVRAM別に紹介: Gemma 4 31B、Qwen3.8-27B、Gemma 4 12B、Mistral Small 3 24B、Llama 3.3 70B。ライセンスとOllamaタグ付き。',
+    twitterDescription: '2026年の創作向けローカルLLMをVRAM別に紹介: Gemma 4 31B、Qwen3.8-27B、Gemma 4 12B、Llama 3.3 70B。ライセンスとOllamaタグ付き。',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-ja.webp',
     publishDate: '2026-04-04',
-    leadAnswerBlock: '**創作で最初に試すローカルLLMは Gemma 4 31B と Qwen3.8-27B で、どちらも24 GBのGPU 1枚に収まります。** 散文は Gemma 4 31B、長編は Qwen3.8-27B です。8、12、16 GBでは Qwen3.5 9B、Gemma 4 12B、Mistral Small 3 24B を選びます。編集部の順位で、PromptQuorumの検証結果ではありません。',
+    leadAnswerBlock: '**創作で最初に試すローカルLLMは Gemma 4 31B と Qwen3.8-27B で、どちらも24 GBのGPU 1枚に収まります。** 散文は Gemma 4 31B、長編は Qwen3.8-27B です。8 GBでは Qwen3.5 9B、12 GBと16 GBでは Gemma 4 12B を選びます。編集部の順位で、PromptQuorumの検証結果ではありません。',
     audience: '一般向けハードウェアで初めてローカルLLMを動かす初心者',
     dateModified: '2026-12-18',
     readTime: '9分読',
@@ -3389,7 +3389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '24 GBのGPUで創作を始めるなら、散文は Gemma 4 31B、長編は Qwen3.8-27B が出発点です。ほかのメモリ帯では Qwen3.5 9B、Gemma 4 12B、Mistral Small 3 24B、Llama 3.3 70B を使います。',
+            text: '24 GBのGPUで創作を始めるなら、散文は Gemma 4 31B、長編は Qwen3.8-27B が出発点です。ほかのメモリ帯では Qwen3.5 9B、Gemma 4 12B、Llama 3.3 70B を使います。',
           },
           {
             type: 'plain-terms',
@@ -3399,7 +3399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**24 GBで散文を書くならGemma 4 31Bです。** 約19〜20 GB、256Kコンテキスト、Apache 2.0。EQ-Bench Creative Writing v3のルーブリック点は24 GBの2候補のうち高く（13.60対12.96）、EloはQwen3.8-27Bが上です（1670対1369）。',
           '**長編プロジェクトにはQwen3.8-27Bです。** Ollamaで18〜19 GB、256Kコンテキスト、Apache 2.0、EQ-Bench Creative Writing v3で1670 Elo。モデルカードは創作に触れていないため、自分のシーンで文体を確かめてください。',
-          '**まずメモリで選びます。** 8 GB: Qwen3.5 9B。12 GB: Gemma 4 12B。16 GB: Mistral Small 3 24B。24 GB: Gemma 4 31B または Qwen3.8-27B。48 GB以上: Llama 3.3 70B。',
+          '**まずメモリで選びます。** 8 GB: Qwen3.5 9B。12〜16 GB: Gemma 4 12B。24 GB: Gemma 4 31B または Qwen3.8-27B。48 GB以上: Llama 3.3 70B。',
           '**古いコミュニティモデルは既定の選択ではなくなりました。** Fimbulvetr-11B（CC BY-NC 4.0、非商用）と Midnight-Rose-70B（Llama 2のマージ）は上記モデルより前のものです。文体が好みの場合のみ使います。',
           '**サンプリングはコード用ではなく散文用にします。** 温度は0.9〜1.1から始め（編集部の目安。GoogleはGemma 4で1.0を示しています）、思考モードはオフにします。',
           '**長い場面ではOllamaのコンテキスト長を引き上げます。** VRAMが24 GiB未満だと、Ollamaは4Kトークンのウィンドウで起動するため、モデルが場面の冒頭を見失うことがあります。大きめのウィンドウを設定し、短いあらすじを手元に置いてください（下の設定関連セクション参照）。',
@@ -3454,9 +3454,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メモリ': '16 GB GPU',
-            'モデル（Ollamaタグ）': 'Mistral Small 3 24B (mistral-small:24b)',
-            '重み': '14 GB',
-            'コンテキスト': '32K',
+            'モデル（Ollamaタグ）': 'Gemma 4 12B (gemma4:12b)',
+            '重み': '7.7–8.0 GB',
+            'コンテキスト': '256K',
           },
           {
             'メモリ': '24 GB GPU / 32 GB Mac',
@@ -3567,7 +3567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B**（`qwen3.5:9b`、6.6〜7.6 GB、256Kコンテキスト）。Ollamaで8 GBクラスの比較的新しいモデルです。創作スコアは公開されていないため、自分の場面で試してください。',
           '**12 GB：Gemma 4 12B**（`gemma4:12b`、7.7〜8.0 GB、256Kコンテキスト、Apache 2.0）。EQ-Bench Creative Writing v3ではルーブリック12.38、1290 Eloです。',
-          '**16 GB: Mistral Small 3 24B**（`mistral-small:24b`、14 GB、32Kコンテキスト、Apache 2.0）。16 GBに収まる新しいモデルが少ないため、古いながら残しています。コンテキスト用の余裕は約2 GBなので、プロンプトは短くしてください。EQ-BenchではMistral Small 3 24B（2501）は705 Eloで、16 GBのカードにも収まるGemma 4 12B（1290）を大きく下回ります。',
+          '**16 GB: Gemma 4 12B**（`gemma4:12b`、7.7〜8.0 GB）。12 GBと同じ版で、余ったメモリは長いコンテキストに使えます。Mistral Small 3 24B（`mistral-small:24b`、14 GB、32Kコンテキスト、Apache 2.0）も収まりますが、コンテキスト用の余裕は約2 GBしかなく、EQ-Benchでは2501版が705 Eloで、Gemma 4 12B（1290）を大きく下回ります。',
         ],
       },
       llama70: {
@@ -3710,7 +3710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '創作文章に最適なローカルLLMはどれですか？',
-            a: 'このランキングでローカルの出発点として最適なのはGemma 4 31BとQwen3.8-27Bで、どちらも24 GBのGPU 1枚に収まります（重みは19〜20 GBと18〜19 GB）。散文は編集判断でGemma 4 31Bを選びます。EQ-Bench Creative Writing v3のルーブリック点が高いためです（13.60対12.96）。ただしEloはQwen3.8-27Bが上です（1670対1369）。長編にはQwen3.8-27Bです。小さいカードではGemma 4 12B（12 GB）かMistral Small 3 24B（16 GB）を使い、自分のシーンで2候補を比べてください。',
+            a: 'このランキングでローカルの出発点として最適なのはGemma 4 31BとQwen3.8-27Bで、どちらも24 GBのGPU 1枚に収まります（重みは19〜20 GBと18〜19 GB）。散文は編集判断でGemma 4 31Bを選びます。EQ-Bench Creative Writing v3のルーブリック点が高いためです（13.60対12.96）。ただしEloはQwen3.8-27Bが上です（1670対1369）。長編にはQwen3.8-27Bです。小さいカードではGemma 4 12B（12 GBまたは16 GB）を使い、自分のシーンで2候補を比べてください。',
           },
           {
             q: '物語や小説を書くのに最適なローカルLLMはどれですか？',
@@ -3718,7 +3718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '創作に最適なOllamaのモデルはどれですか？',
-            a: '24 GBでは、散文なら `ollama run gemma4:31b`、長編なら `ollama run qwen3.8:27b`。12 GBでは `gemma4:12b`、16 GBでは `mistral-small:24b`、8 GBでは `qwen3.5:9b`、48 GB以上では `llama3.3:70b` です。長い場面では `num_ctx` を上げ、フィクションでは思考をオフにします。',
+            a: '24 GBでは、散文なら `ollama run gemma4:31b`、長編なら `ollama run qwen3.8:27b`。12 GBと16 GBでは `gemma4:12b`、8 GBでは `qwen3.5:9b`、48 GB以上では `llama3.3:70b` です。長い場面では `num_ctx` を上げ、フィクションでは思考をオフにします。',
           },
           {
             q: 'VRAMが8 GBだけの場合、執筆に向くローカルLLMは？',
@@ -3838,10 +3838,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: '2026年创意写作本地LLM推荐：按显存选型指南',
     intro: 'Gemma 4 31B 和 Qwen3.8-27B 是创意写作最值得先试的两款本地模型，两者都能放进一张24 GB显卡。本指南按内存档位（8、12、16、24、48 GB）为小说、诗歌和长篇写作整理开放权重模型，并给出Ollama标签、许可证和排名依据。',
     metaDescription: '2026年创意写作、小说与诗歌本地LLM推荐：24 GB显存选Gemma 4 31B或Qwen3.8-27B，另附8、12、16、48 GB档位推荐与Ollama标签。',
-    twitterDescription: '2026年创意写作本地LLM按显存推荐：Gemma 4 31B、Qwen3.8-27B、Gemma 4 12B、Mistral Small 3 24B、Llama 3.3 70B，附许可证与Ollama标签。',
+    twitterDescription: '2026年创意写作本地LLM按显存推荐：Gemma 4 31B、Qwen3.8-27B、Gemma 4 12B、Llama 3.3 70B，附许可证与Ollama标签。',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-zh.webp',
     publishDate: '2026-04-04',
-    leadAnswerBlock: '**创意写作最值得先试的本地LLM是 Gemma 4 31B 和 Qwen3.8-27B，两者都能放进一张24 GB显卡。** 散文选 Gemma 4 31B，长篇项目选 Qwen3.8-27B。8、12、16 GB分别用 Qwen3.5 9B、Gemma 4 12B 和 Mistral Small 3 24B。这是编辑排名，不是PromptQuorum的测试结果。',
+    leadAnswerBlock: '**创意写作最值得先试的本地LLM是 Gemma 4 31B 和 Qwen3.8-27B，两者都能放进一张24 GB显卡。** 散文选 Gemma 4 31B，长篇项目选 Qwen3.8-27B。8 GB用 Qwen3.5 9B，12 GB和16 GB用 Gemma 4 12B。这是编辑排名，不是PromptQuorum的测试结果。',
     audience: '在消费级硬件上运行首个本地LLM的初学者',
     dateModified: '2026-12-18',
     readTime: '阅读约9分钟',
@@ -3936,7 +3936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '在一张24 GB显卡上做创意写作，散文选 Gemma 4 31B，长篇项目选 Qwen3.8-27B；其他内存档位可选 Qwen3.5 9B、Gemma 4 12B、Mistral Small 3 24B 或 Llama 3.3 70B。',
+            text: '在一张24 GB显卡上做创意写作，散文选 Gemma 4 31B，长篇项目选 Qwen3.8-27B；其他内存档位可选 Qwen3.5 9B、Gemma 4 12B 或 Llama 3.3 70B。',
           },
           {
             type: 'plain-terms',
@@ -3946,7 +3946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**24 GB写散文首选Gemma 4 31B。** 约19–20 GB、256K上下文、Apache 2.0；在EQ-Bench Creative Writing v3上，它的评分细则分在两个24 GB推荐中更高（13.60对12.96），而Qwen3.8-27B的Elo更高（1670对1369）。',
           '**长篇项目选Qwen3.8-27B。** Ollama上18–19 GB、256K上下文、Apache 2.0，EQ-Bench Creative Writing v3为1670 Elo。模型卡没有提到创意写作，请用你自己的场景试它的文风。',
-          '**先按内存选型。** 8 GB：Qwen3.5 9B。12 GB：Gemma 4 12B。16 GB：Mistral Small 3 24B。24 GB：Gemma 4 31B 或 Qwen3.8-27B。48 GB及以上：Llama 3.3 70B。',
+          '**先按内存选型。** 8 GB：Qwen3.5 9B。12–16 GB：Gemma 4 12B。24 GB：Gemma 4 31B 或 Qwen3.8-27B。48 GB及以上：Llama 3.3 70B。',
           '**较早的社区模型已不再是默认选择。** Fimbulvetr-11B（CC BY-NC 4.0，仅限非商业）和 Midnight-Rose-70B（Llama 2合并模型）早于上述模型；只有偏爱它们的文风时才使用。',
           '**采样参数按散文设置，而不是按代码设置。** 温度从0.9–1.1开始（编辑建议范围；Google为Gemma 4给出的是1.0），并关闭思考模式。',
           '**写长场景时请调大Ollama的上下文长度。** VRAM低于24 GiB时，Ollama默认使用4K tokens的窗口，模型可能丢失场景开头；请设置更大的窗口，并保留一份简短的故事摘要（见下方设置相关章节）。',
@@ -4001,9 +4001,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '你的内存': '16 GB显卡',
-            '模型（Ollama标签）': 'Mistral Small 3 24B (mistral-small:24b)',
-            '权重': '14 GB',
-            '上下文': '32K',
+            '模型（Ollama标签）': 'Gemma 4 12B (gemma4:12b)',
+            '权重': '7.7–8.0 GB',
+            '上下文': '256K',
           },
           {
             '你的内存': '24 GB显卡 / 32 GB Mac',
@@ -4114,7 +4114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB：Qwen3.5 9B**（`qwen3.5:9b`，6.6–7.6 GB，256K上下文）。Ollama上8 GB档位较新的模型。没有公开的创作得分，请用自己的场景测试。',
           '**12 GB：Gemma 4 12B**（`gemma4:12b`，7.7–8.0 GB，256K上下文，Apache 2.0）。EQ-Bench Creative Writing v3列出评分细则12.38、1290 Elo。',
-          '**16 GB：Mistral Small 3 24B**（`mistral-small:24b`，14 GB，32K上下文，Apache 2.0）。这是一款较早的模型，因为能放进16 GB的新模型很少而保留在列表中。它只给上下文留约2 GB，请保持提示词简短。EQ-Bench中Mistral Small 3 24B（2501）为705 Elo，远低于同样能装进16 GB显卡的Gemma 4 12B（1290）。',
+          '**16 GB：Gemma 4 12B**（`gemma4:12b`，7.7–8.0 GB）。与12 GB用同一版本，多出的内存用于更长的上下文窗口。Mistral Small 3 24B（`mistral-small:24b`，14 GB，32K上下文，Apache 2.0）也能放下，但只给上下文留约2 GB，而且EQ-Bench中2501版本为705 Elo，远低于Gemma 4 12B（1290）。',
         ],
       },
       llama70: {
@@ -4256,7 +4256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '创意写作最好的本地LLM是哪个？',
-            a: 'Gemma 4 31B和Qwen3.8-27B是本排名中最好的本地起点，都能装进一张24 GB显卡（权重19–20 GB和18–19 GB）。散文首选Gemma 4 31B是我们的编辑判断：它在EQ-Bench Creative Writing v3上的评分细则分更高（13.60对12.96），不过Qwen3.8-27B的Elo更高（1670对1369）。长篇项目选Qwen3.8-27B。较小的显卡用Gemma 4 12B（12 GB）或Mistral Small 3 24B（16 GB）。请用自己的场景对比两个候选。',
+            a: 'Gemma 4 31B和Qwen3.8-27B是本排名中最好的本地起点，都能装进一张24 GB显卡（权重19–20 GB和18–19 GB）。散文首选Gemma 4 31B是我们的编辑判断：它在EQ-Bench Creative Writing v3上的评分细则分更高（13.60对12.96），不过Qwen3.8-27B的Elo更高（1670对1369）。长篇项目选Qwen3.8-27B。较小的显卡用Gemma 4 12B（12 GB或16 GB）。请用自己的场景对比两个候选。',
           },
           {
             q: '写故事和小说最好的本地LLM是哪个？',
@@ -4264,7 +4264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '创意写作用哪个Ollama模型最好？',
-            a: '24 GB上，散文用 `ollama run gemma4:31b`，长篇项目用 `ollama run qwen3.8:27b`。12 GB用 `gemma4:12b`，16 GB用 `mistral-small:24b`，8 GB用 `qwen3.5:9b`，48 GB及以上用 `llama3.3:70b`。写长场景时调高 `num_ctx`，写小说时关闭思考。',
+            a: '24 GB上，散文用 `ollama run gemma4:31b`，长篇项目用 `ollama run qwen3.8:27b`。12 GB和16 GB用 `gemma4:12b`，8 GB用 `qwen3.5:9b`，48 GB及以上用 `llama3.3:70b`。写长场景时调高 `num_ctx`，写小说时关闭思考。',
           },
           {
             q: '只有8 GB显存时，哪些本地LLM最适合写作？',
@@ -4377,10 +4377,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: '소설 쓰기 로컬 AI·LLM 추천 2026: VRAM별',
     intro: '창작 글쓰기에서 가장 먼저 써 볼 로컬 모델은 Gemma 4 31B와 Qwen3.8-27B이며, 둘 다 24 GB GPU 한 장에 들어갑니다. 이 가이드는 소설, 시, 장편 글쓰기용 오픈 웨이트 모델을 메모리 구간(8, 12, 16, 24, 48 GB)별로 정리하고 Ollama 태그, 라이선스, 순위의 근거를 밝힙니다.',
     metaDescription: '2026년 소설·창작 글쓰기용 로컬 AI·LLM 추천. 24 GB는 Gemma 4 31B와 Qwen3.8-27B, 8~48 GB 구간, Ollama 태그, 한국어 글쓰기 팁을 정리했습니다.',
-    twitterDescription: '2026년 창작 글쓰기용 로컬 LLM을 VRAM별로 추천: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B. 라이선스와 Ollama 태그 포함.',
+    twitterDescription: '2026년 창작 글쓰기용 로컬 LLM을 VRAM별로 추천: Gemma 4 31B, Qwen3.8-27B, Gemma 4 12B, Llama 3.3 70B. 라이선스와 Ollama 태그 포함.',
     heroImage: '/images/best-local-llms-for-creative-writing-hero-ko.webp',
     publishDate: '2026-04-04',
-    leadAnswerBlock: '**창작 글쓰기에서 가장 먼저 써 볼 로컬 LLM은 Gemma 4 31B와 Qwen3.8-27B이며, 둘 다 24 GB GPU 한 장에 들어갑니다.** 산문은 Gemma 4 31B, 장편은 Qwen3.8-27B입니다. 8, 12, 16 GB에서는 Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B를 사용합니다. 편집 순위이며 PromptQuorum의 테스트 결과가 아닙니다.',
+    leadAnswerBlock: '**창작 글쓰기에서 가장 먼저 써 볼 로컬 LLM은 Gemma 4 31B와 Qwen3.8-27B이며, 둘 다 24 GB GPU 한 장에 들어갑니다.** 산문은 Gemma 4 31B, 장편은 Qwen3.8-27B입니다. 8 GB에서는 Qwen3.5 9B, 12 GB와 16 GB에서는 Gemma 4 12B를 사용합니다. 편집 순위이며 PromptQuorum의 테스트 결과가 아닙니다.',
     audience: '일반 소비자용 하드웨어에서 처음으로 로컬 LLM을 실행하는 초보자',
     dateModified: '2026-12-18',
     readTime: '9분 읽기',
@@ -4475,7 +4475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '24 GB GPU 한 장으로 창작 글쓰기를 시작한다면 산문은 Gemma 4 31B, 장편은 Qwen3.8-27B가 출발점이며, 다른 메모리 구간에서는 Qwen3.5 9B, Gemma 4 12B, Mistral Small 3 24B, Llama 3.3 70B를 사용합니다.',
+            text: '24 GB GPU 한 장으로 창작 글쓰기를 시작한다면 산문은 Gemma 4 31B, 장편은 Qwen3.8-27B가 출발점이며, 다른 메모리 구간에서는 Qwen3.5 9B, Gemma 4 12B, Llama 3.3 70B를 사용합니다.',
           },
           {
             type: 'plain-terms',
@@ -4485,7 +4485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**24 GB에서 산문에는 Gemma 4 31B입니다.** 약 19–20 GB, 256K 컨텍스트, Apache 2.0이며, EQ-Bench Creative Writing v3의 루브릭 점수는 24 GB 추천 두 모델 중 더 높고(13.60 대 12.96), Elo는 Qwen3.8-27B가 앞섭니다(1670 대 1369).',
           '**긴 프로젝트에는 Qwen3.8-27B입니다.** Ollama에서 18–19 GB, 256K 컨텍스트, Apache 2.0이며 EQ-Bench Creative Writing v3에서 1670 Elo입니다. 모델 카드는 창작 글쓰기를 언급하지 않으므로 직접 작성한 장면으로 문체를 확인하십시오.',
-          '**먼저 메모리로 고릅니다.** 8 GB: Qwen3.5 9B. 12 GB: Gemma 4 12B. 16 GB: Mistral Small 3 24B. 24 GB: Gemma 4 31B 또는 Qwen3.8-27B. 48 GB 이상: Llama 3.3 70B.',
+          '**먼저 메모리로 고릅니다.** 8 GB: Qwen3.5 9B. 12–16 GB: Gemma 4 12B. 24 GB: Gemma 4 31B 또는 Qwen3.8-27B. 48 GB 이상: Llama 3.3 70B.',
           '**오래된 커뮤니티 모델은 더 이상 기본 선택이 아닙니다.** Fimbulvetr-11B(CC BY-NC 4.0, 비상업용)와 Midnight-Rose-70B(Llama 2 병합 모델)는 위 모델들보다 앞선 모델이므로 문체가 마음에 들 때만 사용하십시오.',
           '**샘플링은 코드용이 아니라 산문용으로 설정합니다.** 온도는 0.9–1.1에서 시작하고(편집 권장 범위이며 Google은 Gemma 4에 1.0을 제시합니다) 사고 모드는 끕니다.',
           '**긴 장면에서는 Ollama의 컨텍스트 길이를 늘리십시오.** VRAM이 24 GiB 미만이면 Ollama는 4K 토큰 창으로 시작하므로 모델이 장면의 앞부분을 놓칠 수 있습니다. 더 큰 창을 설정하고 짧은 줄거리 요약을 준비하십시오(아래 설정 섹션 참조).',
@@ -4540,9 +4540,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '메모리': '16 GB GPU',
-            '모델(Ollama 태그)': 'Mistral Small 3 24B (mistral-small:24b)',
-            '가중치': '14 GB',
-            '컨텍스트': '32K',
+            '모델(Ollama 태그)': 'Gemma 4 12B (gemma4:12b)',
+            '가중치': '7.7–8.0 GB',
+            '컨텍스트': '256K',
           },
           {
             '메모리': '24 GB GPU / 32 GB Mac',
@@ -4653,7 +4653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8 GB: Qwen3.5 9B**(`qwen3.5:9b`, 6.6–7.6 GB, 256K 컨텍스트). Ollama의 8 GB급에서 비교적 최근에 나온 모델입니다. 창작 점수는 공개되어 있지 않으므로 본인의 장면으로 시험하십시오.',
           '**12 GB: Gemma 4 12B** (`gemma4:12b`, 7.7–8.0 GB, 256K 컨텍스트, Apache 2.0). EQ-Bench Creative Writing v3에는 루브릭 12.38, 1290 Elo로 올라 있습니다.',
-          '**16 GB: Mistral Small 3 24B**(`mistral-small:24b`, 14 GB, 32K 컨텍스트, Apache 2.0). 16 GB에 들어가는 최신 모델이 적어서 목록에 남긴 오래된 모델입니다. 컨텍스트용으로 약 2 GB만 남으므로 프롬프트를 짧게 유지하십시오. EQ-Bench에서 Mistral Small 3 24B(2501)는 705 Elo로, 16 GB 카드에도 들어가는 Gemma 4 12B(1290)보다 크게 낮습니다.',
+          '**16 GB: Gemma 4 12B**(`gemma4:12b`, 7.7–8.0 GB). 12 GB와 같은 버전이며, 남는 메모리는 더 긴 컨텍스트에 씁니다. Mistral Small 3 24B(`mistral-small:24b`, 14 GB, 32K 컨텍스트, Apache 2.0)도 들어가지만 컨텍스트용으로 약 2 GB만 남고, EQ-Bench에서 2501 버전은 705 Elo로 Gemma 4 12B(1290)보다 크게 낮습니다.',
         ],
       },
       llama70: {
@@ -4797,7 +4797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '창작 글쓰기에 가장 좋은 로컬 LLM은 무엇인가요?',
-            a: '이 순위에서 로컬 출발점으로 가장 좋은 모델은 Gemma 4 31B와 Qwen3.8-27B이며, 둘 다 24 GB GPU 한 장에 들어갑니다(가중치 19–20 GB, 18–19 GB). 산문에 Gemma 4 31B를 고른 것은 편집 판단입니다. EQ-Bench Creative Writing v3 루브릭 점수가 더 높기 때문입니다(13.60 대 12.96). 다만 Elo는 Qwen3.8-27B가 높습니다(1670 대 1369). 긴 프로젝트에는 Qwen3.8-27B를 권합니다. 더 작은 카드에서는 Gemma 4 12B(12 GB) 또는 Mistral Small 3 24B(16 GB)를 사용하고, 두 후보를 직접 작성한 장면으로 비교하십시오.',
+            a: '이 순위에서 로컬 출발점으로 가장 좋은 모델은 Gemma 4 31B와 Qwen3.8-27B이며, 둘 다 24 GB GPU 한 장에 들어갑니다(가중치 19–20 GB, 18–19 GB). 산문에 Gemma 4 31B를 고른 것은 편집 판단입니다. EQ-Bench Creative Writing v3 루브릭 점수가 더 높기 때문입니다(13.60 대 12.96). 다만 Elo는 Qwen3.8-27B가 높습니다(1670 대 1369). 긴 프로젝트에는 Qwen3.8-27B를 권합니다. 더 작은 카드에서는 Gemma 4 12B(12 GB 또는 16 GB)를 사용하고, 두 후보를 직접 작성한 장면으로 비교하십시오.',
           },
           {
             q: '소설과 이야기 쓰기에 가장 좋은 로컬 AI(LLM)는 무엇인가요?',
@@ -4805,7 +4805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '창작 글쓰기에 가장 좋은 Ollama 모델은 무엇인가요?',
-            a: '24 GB에서는 산문에 `ollama run gemma4:31b`, 장편에 `ollama run qwen3.8:27b`를 사용하십시오. 12 GB는 `gemma4:12b`, 16 GB는 `mistral-small:24b`, 8 GB는 `qwen3.5:9b`, 48 GB 이상은 `llama3.3:70b`입니다. 긴 장면에는 `num_ctx`를 높이고 소설에서는 사고를 끄십시오.',
+            a: '24 GB에서는 산문에 `ollama run gemma4:31b`, 장편에 `ollama run qwen3.8:27b`를 사용하십시오. 12 GB와 16 GB는 `gemma4:12b`, 8 GB는 `qwen3.5:9b`, 48 GB 이상은 `llama3.3:70b`입니다. 긴 장면에는 `num_ctx`를 높이고 소설에서는 사고를 끄십시오.',
           },
           {
             q: 'VRAM이 8 GB뿐일 때 글쓰기에 맞는 로컬 LLM은 무엇인가요?',

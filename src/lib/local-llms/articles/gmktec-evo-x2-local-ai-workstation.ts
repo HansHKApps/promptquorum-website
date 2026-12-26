@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec evo x2 price',
     ],
     leadAnswerBlock:
-      '**The GMKtec EVO-X2 is a Ryzen AI Max+ 395 mini PC listed at GMKtec\'s US store for $2,199.99 (64 GB) and $3,499.99 to $3,649.99 (128 GB), read 2026-11-14. Memory is soldered, so choose the size at purchase; it suits 100B-class local use within the warranty terms GMKtec lists.**',
+      '**The GMKtec EVO-X2 is a Ryzen AI Max+ 395 mini PC listed at GMKtec\'s US store for $2,199.99 (64 GB) and $3,499.99 to $3,649.99 (128 GB), read 2026-11-14. Memory is soldered, so choose the size at purchase; the 128 GB version can hold 100B-class quantized models, but this page has no speed measurement for them.**',
     quickAnswerTop: {
       en: {
         question: 'Is the GMKtec EVO-X2 a good local AI workstation?',
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99',
       'description': 'GMKtec EVO-X2 with Ryzen AI Max+ 395: $2,199.99 for 64 GB, $3,499.99 to $3,649.99 for 128 GB on GMKtec\'s US store, plus full specs and alternatives.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec evo x2 preis',
     ],
     leadAnswerBlock:
-      '**Der GMKtec EVO-X2 ist ein Mini-PC mit Ryzen AI Max+ 395, im US-Shop von GMKtec für 2.199,99 $ (64 GB) bzw. 3.499,99 bis 3.649,99 $ (128 GB) gelistet (gelesen am 2026-11-14). Der Speicher ist aufgelötet, Größe beim Kauf wählen; passend für lokale 100B-Modelle gemäß den von GMKtec gelisteten Garantiebedingungen.**',
+      '**Der GMKtec EVO-X2 ist ein Mini-PC mit Ryzen AI Max+ 395, im US-Shop von GMKtec für 2.199,99 $ (64 GB) bzw. 3.499,99 bis 3.649,99 $ (128 GB) gelistet (gelesen am 2026-11-14). Der Speicher ist aufgelötet, Größe beim Kauf wählen; die 128-GB-Version fasst quantisierte Modelle der 100B-Klasse, eine Geschwindigkeitsmessung dafür enthält diese Seite nicht.**',
     quickAnswerTop: {
       de: {
         question: 'Ist der GMKtec EVO-X2 eine gute lokale KI-Workstation?',
@@ -369,9 +369,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Passt:** Käufer, die den Ryzen AI Max+ 395 und 128 GB in einem kleinen Windows- oder Ubuntu-Gerät wollen und erst kaufen, wenn der aktuelle Preis stimmt.',
           '**Passt:** Nutzer, die die von GMKtec genannten Konditionen (1+2 Jahre Garantie) gegen einen möglicherweise niedrigeren Preis in Kauf nehmen.',
-          '**Nichts:** Teams, die 192 GB oder einen Geschäftskunden-Vertriebskanal brauchen; vergleichen Sie den Framework Desktop und den HP Z2 Mini G1a.',
-          '**Nichts:** wer ein Cluster aus mehreren Geräten plant; dieses Gerät nennt 2.5G-Ethernet und USB4, keinen 10GbE- oder 200-Gbit/s-Anschluss.',
-          '**Nichts:** Käufer, die vor der Zahlung einen unabhängig gemessenen Wert in Token pro Sekunde für genau dieses Gerät brauchen, denn wir haben keinen gefunden.',
+          '**Nicht für:** Teams, die 192 GB oder einen Geschäftskunden-Vertriebskanal brauchen; vergleichen Sie den Framework Desktop und den HP Z2 Mini G1a.',
+          '**Nicht für:** wer ein Cluster aus mehreren Geräten plant; dieses Gerät nennt 2.5G-Ethernet und USB4, keinen 10GbE- oder 200-Gbit/s-Anschluss.',
+          '**Nicht für:** Käufer, die vor der Zahlung einen unabhängig gemessenen Wert in Token pro Sekunde für genau dieses Gerät brauchen, denn wir haben keinen gefunden.',
         ],
       },
       alternatives: {
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2: Preis, Specs, 128 GB gelistet 3.499,99 $',
       'description': 'GMKtec EVO-X2 mit Ryzen AI Max+ 395: 2.199,99 $ für 64 GB, 3.499,99 bis 3.649,99 $ für 128 GB im US-Shop von GMKtec, dazu alle Specs und Alternativen.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'prix gmktec evo x2',
     ],
     leadAnswerBlock:
-      '**Le GMKtec EVO-X2 est un mini-PC Ryzen AI Max+ 395 affiché sur la boutique US de GMKtec à $2,199.99 (64 Go) et $3,499.99–$3,649.99 (128 Go), relevé le 2026-11-14. La mémoire est soudée : choisissez la taille à l\'achat ; pour modèles locaux 100B, aux conditions de garantie listées par GMKtec.**',
+      '**Le GMKtec EVO-X2 est un mini-PC Ryzen AI Max+ 395 affiché sur la boutique US de GMKtec à $2,199.99 (64 Go) et $3,499.99–$3,649.99 (128 Go), relevé le 2026-11-14. La mémoire est soudée : choisissez la taille à l\'achat ; la version 128 Go peut contenir des modèles quantifiés de classe 100B, mais cette page ne contient aucune mesure de vitesse pour eux.**',
     quickAnswerTop: {
       fr: {
         question: 'Le GMKtec EVO-X2 est-il une bonne station de travail IA locale ?',
@@ -659,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2 : prix et specs, 128 Go affiché $3,499.99',
       'description': 'GMKtec EVO-X2 avec Ryzen AI Max+ 395 : $2,199.99 en 64 Go, $3,499.99 à $3,649.99 en 128 Go sur la boutique US de GMKtec, avec specs et alternatives.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec evo x2 価格',
     ],
     leadAnswerBlock:
-      '**GMKtec EVO-X2はRyzen AI Max+ 395搭載のミニPCで、GMKtec米国ストアでは64GBが$2,199.99、128GBが$3,499.99〜$3,649.99で掲載されています（2026-11-14確認）。** メモリははんだ付けのため、購入時に容量を選びます。GMKtecが掲載する保証条件の範囲で、100Bクラスのローカルモデル用マシンがほしい人向けです。',
+      '**GMKtec EVO-X2はRyzen AI Max+ 395搭載のミニPCで、GMKtec米国ストアでは64GBが$2,199.99、128GBが$3,499.99〜$3,649.99で掲載されています（2026-11-14確認）。** メモリははんだ付けのため、購入時に容量を選びます。128GB版は量子化した100Bクラスのモデルを格納できますが、このページにはその速度の測定値はありません。',
     quickAnswerTop: {
       ja: {
         question: 'GMKtec EVO-X2はローカルAIワークステーションとして優れていますか？',
@@ -884,7 +884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2の価格と仕様｜128GB版を比較',
       'description': 'GMKtec EVO-X2（Ryzen AI Max+ 395）の価格は64GBが$2,199.99、128GBが$3,499.99〜$3,649.99（GMKtec米国ストア）。仕様と代替機も整理します。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec evo x2 价格',
     ],
     leadAnswerBlock:
-      '**GMKtec EVO-X2是一款Ryzen AI Max+ 395迷你主机，GMKtec美国官网标价：64 GB版$2,199.99，128 GB版$3,499.99至$3,649.99（2026-11-14查看）。** 内存为板载焊接，需在购买时选定容量；适合想要一台100B级本地模型主机、并认可GMKtec所列保修条款的买家。',
+      '**GMKtec EVO-X2是一款Ryzen AI Max+ 395迷你主机，GMKtec美国官网标价：64 GB版$2,199.99，128 GB版$3,499.99至$3,649.99（2026-11-14查看）。** 内存为板载焊接，需在购买时选定容量；128 GB版可以容纳100B级的量化模型，但本页没有这类模型的速度实测数据。',
     quickAnswerTop: {
       zh: {
         question: 'GMKtec EVO-X2是一台好的本地AI工作站吗？',
@@ -1108,7 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2价格与规格｜128GB版详解',
       'description': 'GMKtec EVO-X2搭载Ryzen AI Max+ 395：美国官网64GB版$2,199.99，128GB版$3,499.99至$3,649.99，附完整规格与同类替代机型。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'precio gmktec evo x2',
     ],
     leadAnswerBlock:
-      '**El GMKtec EVO-X2 es un mini PC con Ryzen AI Max+ 395, listado en la tienda de GMKtec en EE. UU. a $2,199.99 (64 GB) y $3,499.99–$3,649.99 (128 GB), consultado 2026-11-14. Memoria soldada: elige el tamaño al comprar; sirve para modelos locales 100B dentro de la garantía que lista GMKtec.**',
+      '**El GMKtec EVO-X2 es un mini PC con Ryzen AI Max+ 395, listado en la tienda de GMKtec en EE. UU. a $2,199.99 (64 GB) y $3,499.99–$3,649.99 (128 GB), consultado 2026-11-14. Memoria soldada: elige el tamaño al comprar; la versión de 128 GB puede alojar modelos cuantizados de clase 100B, pero esta página no incluye mediciones de velocidad para ellos.**',
     quickAnswerTop: {
       es: {
         question: '¿Es el GMKtec EVO-X2 una buena estación de trabajo de IA local?',
@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2: precio y specs, 128 GB listado a $3,499.99',
       'description': 'GMKtec EVO-X2 con Ryzen AI Max+ 395: $2,199.99 con 64 GB y de $3,499.99 a $3,649.99 con 128 GB en la tienda de EE. UU. de GMKtec, más specs y alternativas.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1384,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec evo x2 preço',
     ],
     leadAnswerBlock:
-      '**O GMKtec EVO-X2 é um mini PC com Ryzen AI Max+ 395 listado na loja dos EUA da GMKtec a $2,199.99 (64 GB) e $3,499.99–$3,649.99 (128 GB), lido em 2026-11-14. Memória soldada: escolha o tamanho na compra; serve para modelos locais 100B conforme a garantia que a GMKtec lista.**',
+      '**O GMKtec EVO-X2 é um mini PC com Ryzen AI Max+ 395 listado na loja dos EUA da GMKtec a $2,199.99 (64 GB) e $3,499.99–$3,649.99 (128 GB), lido em 2026-11-14. Memória soldada: escolha o tamanho na compra; a versão de 128 GB comporta modelos quantizados da classe 100B, mas esta página não traz medições de velocidade para eles.**',
     quickAnswerTop: {
       pt: {
         question: 'O GMKtec EVO-X2 é uma boa workstation de IA local?',
@@ -1557,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2: preço e specs, 128 GB listado a $3,499.99',
       'description': 'GMKtec EVO-X2 com Ryzen AI Max+ 395: $2,199.99 com 64 GB e de $3,499.99 a $3,649.99 com 128 GB na loja dos EUA da GMKtec, com specs e alternativas.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1609,7 +1609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'سعر gmktec evo x2',
     ],
     leadAnswerBlock:
-      '**GMKtec EVO-X2 جهاز ميني PC بمعالج Ryzen AI Max+ 395 يدرجه متجر GMKtec الأمريكي بسعر $2,199.99 مع 64 GB وبين $3,499.99 و$3,649.99 مع 128 GB (قُرئ في 2026-11-14).** الذاكرة ملحومة، لذا اختر السعة عند الشراء؛ ويناسب من يريد جهازًا للنماذج المحلية من فئة 100B ضمن شروط الضمان التي تذكرها GMKtec.',
+      '**GMKtec EVO-X2 جهاز ميني PC بمعالج Ryzen AI Max+ 395 يدرجه متجر GMKtec الأمريكي بسعر $2,199.99 مع 64 GB وبين $3,499.99 و$3,649.99 مع 128 GB (قُرئ في 2026-11-14).** الذاكرة ملحومة، لذا اختر السعة عند الشراء؛ وتتسع نسخة 128 GB لنماذج مكمّمة من فئة 100B، لكن هذه الصفحة لا تتضمن قياسًا لسرعتها.',
     quickAnswerTop: {
       ar: {
         question: 'هل GMKtec EVO-X2 محطة عمل جيدة للذكاء الاصطناعي المحلي؟',
@@ -1782,7 +1782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2: السعر والمواصفات، 128 GB مدرج $3,499.99',
       'description': 'GMKtec EVO-X2 بمعالج Ryzen AI Max+ 395: سعر 64 GB هو $2,199.99 و128 GB من $3,499.99 إلى $3,649.99 في متجر GMKtec الأمريكي، مع المواصفات والبدائل.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1833,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gmktec evo x2 가격',
     ],
     leadAnswerBlock:
-      '**GMKtec EVO-X2는 Ryzen AI Max+ 395 미니 PC이며, GMKtec 미국 스토어는 64GB를 $2,199.99, 128GB를 $3,499.99~$3,649.99에 게시합니다(2026-11-14 확인).** 메모리가 납땜되어 있으므로 구매 시 용량을 선택해야 하며, GMKtec이 게시한 보증 조건 범위에서 100B급 로컬 모델용 기기를 원하는 구매자에게 적합합니다.',
+      '**GMKtec EVO-X2는 Ryzen AI Max+ 395 미니 PC이며, GMKtec 미국 스토어는 64GB를 $2,199.99, 128GB를 $3,499.99~$3,649.99에 게시합니다(2026-11-14 확인).** 메모리가 납땜되어 있으므로 구매 시 용량을 선택해야 하며, 128GB 모델은 양자화된 100B급 모델을 담을 수 있지만, 이 페이지에는 해당 속도 측정값이 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'GMKtec EVO-X2는 로컬 AI 워크스테이션으로 적합합니까?',
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'GMKtec EVO-X2 가격: 128GB 게시 $3,499.99',
       'description': 'GMKtec EVO-X2(Ryzen AI Max+ 395) 가격: 미국 스토어 64GB $2,199.99, 128GB $3,499.99~$3,649.99. 전체 사양과 대안을 정리했습니다.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-13',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',

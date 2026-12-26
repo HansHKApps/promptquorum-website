@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Speed (7B Q4_0)": "186.2 tok/s",
             "Observed US price": "From $2,083.48 / used $2,575–3,010 sold",
           },
-          { GPU: "RX 7900 XTX", VRAM: "24 GB", "Speed (7B Q4_0)": "182.6 tok/s", "Observed US price": "Amazon $2,099 / used median $1,499 asking" },
+          { GPU: "RX 7900 XTX", VRAM: "24 GB", "Speed (7B Q4_0)": "182.6 tok/s (Vulkan)", "Observed US price": "Amazon $2,099 / used median $1,499 asking" },
           {
             GPU: "RTX 5090",
             VRAM: "32 GB",
@@ -284,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Is the RTX 4090 still worth buying for local LLMs?",
-            a: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $2,083.48 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
+            a: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $2,083.48 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), which says this figure may not be current) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
           },
           {
             q: "Is a used RTX 3090 still a good choice for local LLMs?",
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Is the RTX 4090 still worth buying for local LLMs?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $2,083.48 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
+            text: "It depends on the price you can get. The RTX 4090 offers 24 GB and 186.2 tok/s in the 7B test, but new cards were asked from $2,083.48 on 11 October 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), which says this figure may not be current) and listed at $4,799.99 on Amazon US on 7 November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), against a $1,599 MSRP; used cards sold for $2,575–3,010 in October ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). A used RTX 3090 (about $1,500–1,725, 158.2 tok/s) gives the same 24 GB for less, with slower prompt processing. The RTX 4090 makes sense mainly if you need that faster prompt processing.",
           },
         },
         {
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             GPU: "RX 7900 XTX",
             VRAM: "24 GB",
-            "Velocidad (7B Q4_0)": "182.6 tok/s",
+            "Velocidad (7B Q4_0)": "182.6 tok/s (Vulkan)",
             "Precio observado (EE. UU.)": "Amazon $2,099 / usada mediana pedida $1,499",
           },
           {
@@ -753,7 +753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "¿Sigue valiendo la pena comprar la RTX 4090 para LLMs locales?",
-            a: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $2,083.48 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
+            a: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $2,083.48 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que advierte que la cifra puede no estar actualizada) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
           },
           {
             q: "¿Sigue siendo buena opción una RTX 3090 usada para LLMs locales?",
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "¿Sigue valiendo la pena comprar la RTX 4090 para LLMs locales?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $2,083.48 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
+            text: "Depende del precio que consigas. La RTX 4090 ofrece 24 GB y 186.2 tok/s en la prueba 7B, pero las nuevas se ofrecían desde $2,083.48 el 11 de octubre de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que advierte que la cifra puede no estar actualizada) y a $4,799.99 en Amazon EE. UU. el 7 de noviembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), frente a un MSRP de $1,599; las usadas se vendieron a $2,575–3,010 en octubre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Una RTX 3090 usada (unos $1,500–1,725, 158.2 tok/s) da los mismos 24 GB por menos, con un procesamiento del prompt más lento. La RTX 4090 tiene sentido sobre todo si necesitas ese procesamiento del prompt más rápido.",
           },
         },
         {
@@ -1072,7 +1072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             GPU: "RX 7900 XTX",
             VRAM: "24 GB",
-            "السرعة (7B Q4_0)": "182.6 tok/s",
+            "السرعة (7B Q4_0)": "182.6 tok/s (Vulkan)",
             "السعر المرصود (أمريكا)": "Amazon $2,099 / وسيط المستعمل المطلوب $1,499",
           },
           {
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "هل ما زالت RTX 4090 تستحق الشراء لنماذج LLM المحلية؟",
-            a: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $2,083.48 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
+            a: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $2,083.48 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، ويشير التقرير إلى أن الرقم قد لا يكون حديثًا) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
           },
           {
             q: "هل ما زالت RTX 3090 المستعملة خيارًا جيدًا لنماذج LLM المحلية؟",
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "هل ما زالت RTX 4090 تستحق الشراء لنماذج LLM المحلية؟",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $2,083.48 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
+            text: "يعتمد ذلك على السعر الذي تحصل عليه. توفر RTX 4090 سعة 24 GB وسرعة 186.2 tok/s في اختبار 7B، لكن الجديدة عُرضت من $2,083.48 في 11 أكتوبر 2026 ‏([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، ويشير التقرير إلى أن الرقم قد لا يكون حديثًا) وبسعر $4,799.99 على Amazon الأمريكي في 7 نوفمبر ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/))، مقابل سعر موصى به $1,599؛ وبيعت المستعملة بين $2,575–3,010 في أكتوبر ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). وتوفر RTX 3090 المستعملة (نحو $1,500–1,725، و158.2 tok/s) السعة نفسها 24 GB بسعر أقل، مع معالجة prompt أبطأ. تكون RTX 4090 منطقية خصوصًا إذا احتجت إلى معالجة الـ prompt الأسرع.",
           },
         },
         {
@@ -1541,7 +1541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             GPU: "RX 7900 XTX",
             VRAM: "24 GB",
-            "Velocidade (7B Q4_0)": "182.6 tok/s",
+            "Velocidade (7B Q4_0)": "182.6 tok/s (Vulkan)",
             "Preço observado (EUA)": "Amazon $2,099 / usada mediana pedida $1,499",
           },
           {
@@ -1686,7 +1686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "A RTX 4090 ainda vale a pena para LLMs locais?",
-            a: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $2,083.48 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
+            a: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $2,083.48 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que avisa que o valor pode não estar atualizado) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
           },
           {
             q: "Uma RTX 3090 usada ainda é uma boa escolha para LLMs locais?",
@@ -1799,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "A RTX 4090 ainda vale a pena para LLMs locais?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $2,083.48 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
+            text: "Depende do preço que você consegue. A RTX 4090 oferece 24 GB e 186.2 tok/s no teste 7B, mas as novas eram oferecidas a partir de $2,083.48 em 11 de outubro de 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), que avisa que o valor pode não estar atualizado) e a $4,799.99 na Amazon EUA em 7 de novembro ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), contra um MSRP de $1,599; usadas foram vendidas por $2,575–3,010 em outubro ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Uma RTX 3090 usada (cerca de $1,500–1,725, 158.2 tok/s) dá os mesmos 24 GB por menos, com processamento de prompt mais lento. A RTX 4090 faz sentido principalmente se você precisa desse processamento de prompt mais rápido.",
           },
         },
         {
@@ -2010,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             GPU: "RX 7900 XTX",
             VRAM: "24 GB",
-            "Tempo (7B Q4_0)": "182,6 Token/s",
+            "Tempo (7B Q4_0)": "182,6 Token/s (Vulkan)",
             "Beobachteter US-Preis": "Amazon 2.099 $ / gebr. Median 1.499 $ Angebot",
           },
           {
@@ -2155,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Lohnt sich die RTX 4090 für lokale LLMs noch?",
-            a: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 11. Oktober 2026 ab 2.083,48 US-$ angeboten ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
+            a: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 11. Oktober 2026 ab 2.083,48 US-$ angeboten ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/); laut Bericht womöglich nicht mehr aktuell) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
           },
           {
             q: "Ist eine gebrauchte RTX 3090 für lokale LLMs noch eine gute Wahl?",
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "Lohnt sich die RTX 4090 für lokale LLMs noch?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 11. Oktober 2026 ab 2.083,48 US-$ angeboten ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
+            text: "Das hängt vom erzielbaren Preis ab. Die RTX 4090 bietet 24 GB und 186,2 Token/s im 7B-Test, doch neu wurde sie am 11. Oktober 2026 ab 2.083,48 US-$ angeboten ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/); laut Bericht womöglich nicht mehr aktuell) und stand am 7. November bei Amazon US für 4.799,99 US-$ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), bei einer UVP von 1.599 US-$; gebraucht wurde sie im Oktober für 2.575–3.010 US-$ verkauft ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Eine gebrauchte RTX 3090 (etwa 1.500–1.725 US-$, 158,2 Token/s) bietet dieselben 24 GB günstiger, bei langsamerer Prompt-Verarbeitung. Die RTX 4090 lohnt sich vor allem, wenn Sie diese schnellere Prompt-Verarbeitung brauchen.",
           },
         },
         {
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Vitesse (7B Q4_0)": "186.2 tok/s",
             "Prix observé (É.-U.)": "Dès 2 083,48 $ / occ. vendue 2 575–3 010 $",
           },
-          { GPU: "RX 7900 XTX", VRAM: "24 Go", "Vitesse (7B Q4_0)": "182.6 tok/s", "Prix observé (É.-U.)": "Amazon 2 099 $ / occ. médiane demandée 1 499 $" },
+          { GPU: "RX 7900 XTX", VRAM: "24 Go", "Vitesse (7B Q4_0)": "182.6 tok/s (Vulkan)", "Prix observé (É.-U.)": "Amazon 2 099 $ / occ. médiane demandée 1 499 $" },
           {
             GPU: "RTX 5090",
             VRAM: "32 Go",
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "La RTX 4090 vaut-elle encore l’achat pour les LLM locaux ?",
-            a: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 2 083,48 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
+            a: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 2 083,48 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), qui précise que ce chiffre n’est peut-être plus à jour) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
           },
           {
             q: "Une RTX 3090 d’occasion reste-t-elle un bon choix pour les LLM locaux ?",
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "La RTX 4090 vaut-elle encore l’achat pour les LLM locaux ?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 2 083,48 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
+            text: "Cela dépend du prix obtenu. La RTX 4090 offre 24 Go et 186.2 tok/s sur le test 7B, mais neuve elle était proposée dès 2 083,48 $ US le 11 octobre 2026 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), qui précise que ce chiffre n’est peut-être plus à jour) et affichée 4 799,99 $ US sur Amazon États-Unis le 7 novembre ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)), pour un prix conseillé de 1 599 $ US ; d’occasion, elle s’est vendue 2 575–3 010 $ US en octobre ([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). Une RTX 3090 d’occasion (environ 1 500–1 725 $ US, 158.2 tok/s) offre les mêmes 24 Go pour moins cher, avec un traitement du prompt plus lent. La RTX 4090 se justifie surtout si vous avez besoin de ce traitement du prompt plus rapide.",
           },
         },
         {
@@ -2894,7 +2894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { GPU: "RTX 5080", VRAM: "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "観測価格（米国）": "新品最安$1,450／Amazon $2,395" },
           { GPU: "RTX 3090（中古）", VRAM: "24 GB", "速度（7B Q4_0）": "158.2 tok/s", "観測価格（米国）": "中古成約 $1,500–1,725" },
           { GPU: "RTX 4090", VRAM: "24 GB", "速度（7B Q4_0）": "186.2 tok/s", "観測価格（米国）": "新品最安$2,083.48／中古成約$2,575–3,010" },
-          { GPU: "RX 7900 XTX", VRAM: "24 GB", "速度（7B Q4_0）": "182.6 tok/s", "観測価格（米国）": "Amazon $2,099／中古提示中央値$1,499" },
+          { GPU: "RX 7900 XTX", VRAM: "24 GB", "速度（7B Q4_0）": "182.6 tok/s (Vulkan)", "観測価格（米国）": "Amazon $2,099／中古提示中央値$1,499" },
           { GPU: "RTX 5090", VRAM: "32 GB", "速度（7B Q4_0）": "290.0 tok/s", "観測価格（米国）": "新品最安$4,920.99／中古成約$5,660–6,200" },
         ],
         columns: ["GPU","VRAM","速度（7B Q4_0）","観測価格（米国）"],
@@ -3032,7 +3032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "ローカルLLM用にRTX 4090は今も買う価値がありますか？",
-            a: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
+            a: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)。同レポートは最新でない可能性があるとしています）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
           },
           {
             q: "中古のRTX 3090は今もローカルLLMに向いていますか？",
@@ -3145,7 +3145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "ローカルLLM用にRTX 4090は今も買う価値がありますか？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
+            text: "入手できる価格次第です。RTX 4090は24 GBで、7Bテストは186.2 tok/sですが、新品の最安提示価格は2026年10月11日に$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)。同レポートは最新でない可能性があるとしています）、米Amazonでは11月7日に$4,799.99でした（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、希望小売価格$1,599）。中古は10月に$2,575–3,010で成約しています（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。中古のRTX 3090（約$1,500–1,725、158.2 tok/s）は同じ24 GBをより安く得られますが、プロンプト処理は遅くなります。RTX 4090が向くのは、主にプロンプト処理の速さが必要な場合です。",
           },
         },
         {
@@ -3312,7 +3312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { GPU: "RTX 5080", "显存": "16 GB", "速度（7B Q4_0）": "182.0 tok/s", "观测美国价格": "全新起$1,450／亚马逊$2,395" },
           { GPU: "RTX 3090（二手）", "显存": "24 GB", "速度（7B Q4_0）": "158.2 tok/s", "观测美国价格": "二手成交$1,500–1,725" },
           { GPU: "RTX 4090", "显存": "24 GB", "速度（7B Q4_0）": "186.2 tok/s", "观测美国价格": "全新起$2,083.48／二手成交$2,575–3,010" },
-          { GPU: "RX 7900 XTX", "显存": "24 GB", "速度（7B Q4_0）": "182.6 tok/s", "观测美国价格": "亚马逊$2,099／二手要价中位数$1,499" },
+          { GPU: "RX 7900 XTX", "显存": "24 GB", "速度（7B Q4_0）": "182.6 tok/s (Vulkan)", "观测美国价格": "亚马逊$2,099／二手要价中位数$1,499" },
           { GPU: "RTX 5090", "显存": "32 GB", "速度（7B Q4_0）": "290.0 tok/s", "观测美国价格": "全新起$4,920.99／二手成交$5,660–6,200" },
         ],
         columns: ["GPU","显存","速度（7B Q4_0）","观测美国价格"],
@@ -3445,7 +3445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "本地LLM现在还值得买RTX 4090吗？",
-            a: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
+            a: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，该报告称此数字可能并非最新），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
           },
           {
             q: "二手RTX 3090现在还适合本地LLM吗？",
@@ -3558,7 +3558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "本地LLM现在还值得买RTX 4090吗？",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
+            text: "取决于你能拿到的价格。RTX 4090有24 GB，7B测试为186.2 tok/s，但2026年10月11日全新卡最低要价为$2,083.48（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，该报告称此数字可能并非最新），11月7日美国亚马逊价格为$4,799.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)），建议零售价$1,599；二手卡10月成交价为$2,575–3,010（[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)）。二手RTX 3090（约$1,500–1,725，158.2 tok/s）以更低价格提供同样24 GB，但提示词处理更慢。RTX 4090主要适合需要更快提示词处理的情况。",
           },
         },
         {
@@ -3730,7 +3730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "속도(7B Q4_0)": "186.2 tok/s",
             "관측 가격(미국)": "신품 최저 $2,083.48 / 중고 낙찰 $2,575–3,010",
           },
-          { GPU: "RX 7900 XTX", VRAM: "24 GB", "속도(7B Q4_0)": "182.6 tok/s", "관측 가격(미국)": "Amazon $2,099 / 중고 호가 중앙값 $1,499" },
+          { GPU: "RX 7900 XTX", VRAM: "24 GB", "속도(7B Q4_0)": "182.6 tok/s (Vulkan)", "관측 가격(미국)": "Amazon $2,099 / 중고 호가 중앙값 $1,499" },
           { GPU: "RTX 5090", VRAM: "32 GB", "속도(7B Q4_0)": "290.0 tok/s", "관측 가격(미국)": "신품 최저 $4,920.99 / 중고 낙찰 $5,660–6,200" },
         ],
         columns: ["GPU","VRAM","속도(7B Q4_0)","관측 가격(미국)"],
@@ -3868,7 +3868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "로컬 LLM용으로 RTX 4090은 지금도 살 만합니까?",
-            a: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
+            a: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 해당 보고서는 최신 값이 아닐 수 있다고 밝힘), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
           },
           {
             q: "중고 RTX 3090은 지금도 로컬 LLM에 좋은 선택입니까?",
@@ -3981,7 +3981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: "로컬 LLM용으로 RTX 4090은 지금도 살 만합니까?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
+            text: "구할 수 있는 가격에 달려 있습니다. RTX 4090은 24 GB이고 7B 테스트에서 186.2 tok/s이지만, 신품 최저 호가는 2026년 10월 11일 $2,083.48였고([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 해당 보고서는 최신 값이 아닐 수 있다고 밝힘), 11월 7일 미국 Amazon 가격은 $4,799.99였습니다([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 권장가 $1,599). 중고는 10월에 $2,575–3,010에 낙찰되었습니다([InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)). 중고 RTX 3090(약 $1,500–1,725, 158.2 tok/s)은 같은 24 GB를 더 싸게 제공하지만 프롬프트 처리는 느립니다. RTX 4090은 주로 더 빠른 프롬프트 처리가 필요할 때 의미가 있습니다.",
           },
         },
         {

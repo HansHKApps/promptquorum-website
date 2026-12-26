@@ -27,7 +27,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       seoTitle: 'Best Local LLM Frontends & Chat UIs 2026: 8 Compared',
       intro: `A frontend is the chat interface for your local LLM -- Ollama or LM Studio runs the model, but a frontend provides the polished UI. Ollama itself now ships a basic desktop chat app for macOS and Windows, so a separate frontend mainly adds RAG, multi-user access, mobile apps, or coding tools. Open WebUI has the most features (RAG, multimodal, multi-user) and ${st.en('open-webui')} GitHub stars, Enchanted UI is a native macOS/iOS/visionOS app, and Jan AI handles offline desktop use across Windows, macOS, and Linux. This guide compares 8 frontends by features, setup time, license, and use case.`,
       metaDescription: `Compare 8 local LLM frontends and chat UIs for Ollama: Open WebUI (${st.en('open-webui', 'k')} stars, RAG), Enchanted UI, Jan AI, lightweight picks. GUI, Linux, licenses, setup.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-en.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -43,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Best Overall: Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Best for Apple Users: Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'Best Desktop App: Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'Best for Code: Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (discontinued)', anchor: '#best-for-code-continue' },
         { label: 'Open WebUI Alternatives', anchor: '#open-webui-alternatives' },
         { label: 'Comparing Self-Hosted vs Cloud', anchor: '#self-hosted-vs-cloud' },
         { label: 'Regional Context', anchor: '#regional-context' },
@@ -53,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { label: 'Sources', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `The slide deck below covers 8 local LLM frontends -- Open WebUI (${st.en('open-webui')} stars, RAG), the Ollama desktop app, Enchanted UI (native Apple app), Jan AI (desktop), Continue.dev (code) -- with feature comparison table, license notes, setup guide, regional compliance context (EU/GDPR, Japan, China), and 5 common mistakes. Download the PDF as a Local LLM Frontend reference card.`,
+      gammaDescription: `The slide deck below covers 8 local LLM frontends -- Open WebUI (${st.en('open-webui')} stars, RAG), the Ollama desktop app, Enchanted UI (native Apple app), Jan AI (desktop), Continue.dev (code, discontinued) -- with feature comparison table, license notes, setup guide, regional compliance context (EU/GDPR, Japan, China), and 5 common mistakes. Download the PDF as a Local LLM Frontend reference card.`,
       quickAnswerTop: {
         en: {
           question: 'What is the best frontend for running local LLMs in 2026?',
@@ -192,8 +191,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Top 8 Local LLM Frontends: Feature Comparison',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-en.webp',
-          imageCaption: 'Choose your local LLM frontend by use case -- all options connect to the same Ollama API.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Type': 'Web app (Docker/pip)', 'Best For': 'Feature-rich, RAG, teams', 'Setup Time': '5 min (with Docker)', 'RAM Required': '12 GB+', 'Open Source': 'Source-available (branding clause)' },
             { 'Frontend': 'Ollama desktop app', 'Type': 'Native app (macOS/Windows)', 'Best For': 'Basic chat, nothing extra to install', 'Setup Time': '~2 min', 'RAM Required': '8 GB+', 'Open Source': 'Yes (MIT repo)' },
@@ -268,11 +265,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: 'How Do You Use Continue.dev for Code Completions?',
+          title: 'How Do You Use Continue.dev for Code Completions? (Discontinued)',
           content: [
-            '**⚠️ Development stopped: no release since June 19, 2026 (over 5 months). This project may be unmaintained -- check before relying on it.**',
+            '**⚠️ Continue.dev is discontinued: the final 2.0.0 release shipped on June 19, 2026, and the GitHub repository is read-only.**',
             '**Continue.dev turns your local Ollama model into inline code suggestions inside VS Code or JetBrains -- setup takes 2 minutes and requires no cloud API key.** When you start typing, Continue suggests completions based on your local model.',
-            'Cursor [acquired Continue](https://thenewstack.io/cursor-acquires-continue-coding/) in June 2026 and the last release shipped on June 19, 2026 -- the VS Code extension and JetBrains plugin still install and work with a local Ollama model, but no further updates are planned.',
+            'Cursor (now Grok Build) [acquired Continue](https://thenewstack.io/cursor-acquires-continue-coding/) in June 2026 and the last release shipped on June 19, 2026 -- the VS Code extension and JetBrains plugin still install and work with a local Ollama model, but no further updates are planned.',
             '**Setup (2 minutes):**',
             '1. Install Continue from the VS Code marketplace.',
             '2. Point it to your Ollama instance (Config → Configure Continue → Add localhost:11434).',
@@ -342,7 +339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Not setting up Ollama as a background service first.** Many new users try to run multiple frontends simultaneously without realizing Ollama needs to be running. Set up Ollama first (as a service via `ollama serve` in the background), then add your chosen frontend.',
           ],
           callouts: [
-            { type: '⚠️ Warning', text: 'Running Open WebUI + model inference on 8 GB RAM frequently causes out-of-memory crashes. The minimum for a smooth experience is 16 GB total system RAM -- 12 GB for the model, 4 GB for the OS and Docker.' },
+            { type: '⚠️ Warning', text: 'Running Open WebUI + model inference on 8 GB RAM frequently causes out-of-memory crashes. Plan for at least 12 GB of total system RAM; 16 GB is recommended (12 GB for the model, 4 GB for the OS and Docker).' },
           ],
         },
         faqSection: {
@@ -387,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What is the lightest local LLM chat interface (lowest RAM)?',
-              a: 'Native and extension-based clients add the least overhead: the Ollama desktop app, Enchanted UI, Page Assist and Continue.dev have no Docker or database layer. Open WebUI\'s slim Docker image idles at roughly 300 MB according to its documentation, and uses more once RAG and embedding models are active. If RAM is constrained, use the Ollama desktop app or Page Assist, Enchanted UI on Apple devices, or Continue.dev for code.',
+              a: 'Native and extension-based clients add the least overhead: the Ollama desktop app, Enchanted UI, Page Assist and Continue.dev have no Docker or database layer. Open WebUI\'s slim Docker image idles at roughly 300 MB according to its documentation, and uses more once RAG and embedding models are active. If RAM is constrained, use the Ollama desktop app or Page Assist, or Enchanted UI on Apple devices.',
             },
             {
               q: 'Can I use these frontends with LM Studio instead of Ollama?',
@@ -413,9 +410,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Best Local RAG Tools](/local-llms/best-local-rag-tools) -- Deep dive into Open WebUI RAG and other document-based LLM tools.',
             '[Cherry Studio Review](/local-llms/cherry-studio-ai-desktop-client) -- Free multi-provider desktop client with built-in knowledge bases and MCP support.',
             '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- How to use the API directly from code.',
-            '[Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) -- Setup Continue.dev and VS Code integrations.',
+            '[Local LLMs with VS Code and Cursor](/local-llms/local-llms-with-vscode-cursor) -- VS Code integrations.',
             `[Local LLM Software Directory](/directory) -- ${TOTAL_APP_COUNT} tools across runtimes, desktop apps, RAG, coding, and agents, each with description, licence, and link.`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — versão em português deste guia',
             '[Hollama](/power-local-llm/hollama-review) — Small open-source chat interface for Ollama and OpenAI-compatible servers, in the browser, as a desktop app or in Docker.',
             '[Ollama Client](/power-local-llm/ollama-client-review) — Free MIT browser extension for Chrome, Edge, Brave and Firefox that chats with local models from Ollama, LM Studio or llama.cpp, with files, RAG and optional web search.',
             '[Alpaca](/power-local-llm/alpaca-review) — Free, open-source (GPL-3.0) GNOME desktop chat client for Ollama and cloud APIs, installed as a Flatpak from Flathub.',
@@ -447,7 +443,7 @@ schema: {
         'description': `Best local LLM chat UIs in 2026: Open WebUI (${st.en('open-webui', 'k')} GitHub stars), Ollama desktop app, Enchanted UI (native Apple app), Jan AI (offline app). Comparison and setup guide.`,
         'url': 'https://www.promptquorum.com/local-llms/best-local-llm-frontends',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -475,7 +471,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'Ollama desktop app', 'description': 'Native app for macOS and Windows. Best for basic chat with nothing extra to install. ~2 min setup. 8 GB+ RAM. Free.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'Native iOS/macOS/visionOS app. Best for Apple users wanting a polished chat client; no update since July 7, 2026. ~2 min install (App Store). 8 GB+ RAM. Free open source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': 'Desktop app (Windows/macOS/Linux). Best for non-technical users, offline. 3 min setup. 8 GB+ RAM. Free open source (Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS Code extension. Best for code completion; development stopped in June 2026 after the Cursor acquisition. 2 min setup. 8 GB+ RAM. Free open source (Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS Code extension. For code completion; development stopped in June 2026 after the Cursor acquisition. 2 min setup. 8 GB+ RAM. Free open source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'Web app. Best for privacy and customization. 5 min setup. 8 GB+ RAM. Free; Apache-based community license.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Python libraries. Best for custom ML interfaces and dashboards. 5 min setup. 8 GB+ RAM. Free open source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen (formerly Text-generation-webui)', 'description': 'Web (complex). Best for advanced experimentation. 15 min setup. 12 GB+ RAM. Free open source (AGPL-3.0).' },
@@ -533,7 +529,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'What is the lightest local LLM chat interface (lowest RAM)?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Native and extension-based clients add the least overhead: the Ollama desktop app, Enchanted UI, Page Assist and Continue.dev have no Docker or database layer. Open WebUI\'s slim Docker image idles at roughly 300 MB according to its documentation, and uses more once RAG and embedding models are active. If RAM is constrained, use the Ollama desktop app or Page Assist, Enchanted UI on Apple devices, or Continue.dev for code.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Native and extension-based clients add the least overhead: the Ollama desktop app, Enchanted UI, Page Assist and Continue.dev have no Docker or database layer. Open WebUI\'s slim Docker image idles at roughly 300 MB according to its documentation, and uses more once RAG and embedding models are active. If RAM is constrained, use the Ollama desktop app or Page Assist, or Enchanted UI on Apple devices.' }
           },
           {
             '@type': 'Question',
@@ -565,7 +561,6 @@ schema: {
       seoTitle: 'Lokale LLM-Frontends 2026: 8 Ollama-Frontends im Vergleich',
       intro: `Ein Frontend ist die Chat-Oberfläche für Ihr lokales LLM -- Ollama oder LM Studio führt das Modell aus, das Frontend liefert die komfortable Benutzeroberfläche. Ollama selbst enthält inzwischen eine einfache Desktop-Chat-App für macOS und Windows; ein separates Frontend bringt daher vor allem RAG, Mehrbenutzerzugriff, mobile Apps oder Coding-Werkzeuge. Open WebUI bietet die meisten Funktionen (RAG, multimodal, Mehrbenutzerbetrieb) und über ${st.de('open-webui', 'bare')} GitHub-Sterne, Enchanted UI ist eine native macOS/iOS/visionOS-App, und Jan AI deckt den Offline-Desktop-Einsatz unter Windows, macOS und Linux ab. Dieser Leitfaden vergleicht 8 Frontends nach Funktionen, Einrichtungszeit, Lizenz und Anwendungsfall.`,
       metaDescription: `8 Ollama-Frontends im Vergleich: Open WebUI (${st.de('open-webui')} Sterne, RAG), Ollama-Desktop-App, Enchanted UI (Apple-App), Jan AI (offline). Lizenzen, Setup.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-de.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**Ein Frontend ist die Chat-Oberfläche für Ihr lokales LLM -- Ollama oder LM Studio führt das Modell aus, das Frontend liefert die komfortable Benutzeroberfläche. Ollama selbst enthält inzwischen eine einfache Desktop-Chat-App für macOS und Windows; ein separates Frontend bringt daher vor allem RAG, Mehrbenutzerzugriff, mobile Apps oder Coding-Werkzeuge. Open WebUI bietet die meisten Funktionen (RAG, multimodal, Mehrbenutzerbetrieb) und über ${st.de('open-webui', 'bare')} GitHub-Sterne, Enchanted UI ist eine native macOS/iOS/visionOS-App, und Jan AI deckt den Offline-Desktop-Einsatz unter Windows, macOS und Linux ab.**`,
@@ -579,7 +574,7 @@ schema: {
         { label: 'Bestes Gesamtpaket: Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Beste Wahl für Apple-Nutzer: Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'Beste Desktop-App: Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'Beste Wahl für Code: Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (eingestellt)', anchor: '#best-for-code-continue' },
         { label: 'Alternativen zu Open WebUI', anchor: '#open-webui-alternatives' },
         { label: 'Selbst gehostet vs. Cloud', anchor: '#self-hosted-vs-cloud' },
         { label: 'Regionaler Kontext', anchor: '#regional-context' },
@@ -589,7 +584,7 @@ schema: {
         { label: 'Quellen', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `Die Folien unten behandeln 8 lokale LLM-Frontends -- Open WebUI (${st.de('open-webui')} Sterne, RAG), die Ollama-Desktop-App, Enchanted UI (native Apple-App), Jan AI (Desktop), Continue.dev (Code) -- mit Funktionsvergleichstabelle, Lizenzhinweisen, Einrichtungsanleitung, regionalem Compliance-Kontext (DSGVO, BSI, Japan, China) und 5 häufigen Fehlern. Laden Sie das PDF als Referenzkarte für lokale LLM-Frontends herunter.`,
+      gammaDescription: `Die Folien unten behandeln 8 lokale LLM-Frontends -- Open WebUI (${st.de('open-webui')} Sterne, RAG), die Ollama-Desktop-App, Enchanted UI (native Apple-App), Jan AI (Desktop), Continue.dev (Code, eingestellt) -- mit Funktionsvergleichstabelle, Lizenzhinweisen, Einrichtungsanleitung, regionalem Compliance-Kontext (DSGVO, BSI, Japan, China) und 5 häufigen Fehlern. Laden Sie das PDF als Referenzkarte für lokale LLM-Frontends herunter.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -609,8 +604,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Top 8 lokale LLM-Frontends: Funktionsvergleich',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-de.webp',
-          imageCaption: 'Wählen Sie Ihr lokales LLM-Frontend nach Anwendungsfall -- alle Optionen nutzen dieselbe Ollama-API.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Typ': 'Web-App (Docker/pip)', 'Beste Wahl für': 'Funktionsreich, RAG, Teams', 'Einrichtungszeit': '5 Min. (mit Docker)', 'RAM erforderlich': '12 GB+', 'Open Source': 'Source-available (Branding-Klausel)' },
             { 'Frontend': 'Ollama-Desktop-App', 'Typ': 'Native App (macOS/Windows)', 'Beste Wahl für': 'Einfacher Chat, nichts extra zu installieren', 'Einrichtungszeit': '~2 Min.', 'RAM erforderlich': '8 GB+', 'Open Source': 'Ja (MIT-Repo)' },
@@ -685,11 +678,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: 'Wie verwenden Sie Continue.dev für Code-Vervollständigungen?',
+          title: 'Wie verwenden Sie Continue.dev für Code-Vervollständigungen? (eingestellt)',
           content: [
-            '**⚠️ Entwicklung eingestellt: keine Version seit dem 19. Juni 2026 (mehr als 5 Monate). Dieses Projekt wird möglicherweise nicht mehr gepflegt -- prüfen Sie es, bevor Sie sich darauf verlassen.**',
+            '**⚠️ Continue.dev wurde eingestellt: Die letzte Version 2.0.0 erschien am 19. Juni 2026, und das GitHub-Repository ist schreibgeschützt.**',
             '**Continue.dev macht aus Ihrem lokalen Ollama-Modell Inline-Code-Vorschläge in VS Code oder JetBrains -- die Einrichtung dauert 2 Minuten und benötigt keinen Cloud-API-Schlüssel.** Sobald Sie zu tippen beginnen, schlägt Continue Vervollständigungen auf Basis Ihres lokalen Modells vor.',
-            'Cursor hat Continue im Juni 2026 [übernommen](https://thenewstack.io/cursor-acquires-continue-coding/), und die letzte Version erschien am 19. Juni 2026 -- die VS-Code-Erweiterung und das JetBrains-Plugin lassen sich weiterhin installieren und funktionieren mit einem lokalen Ollama-Modell, weitere Updates sind aber nicht geplant.',
+            'Cursor (heute Grok Build) hat Continue im Juni 2026 [übernommen](https://thenewstack.io/cursor-acquires-continue-coding/), und die letzte Version erschien am 19. Juni 2026 -- die VS-Code-Erweiterung und das JetBrains-Plugin lassen sich weiterhin installieren und funktionieren mit einem lokalen Ollama-Modell, weitere Updates sind aber nicht geplant.',
             '**Einrichtung (2 Minuten):**',
             '1. Installieren Sie Continue aus dem VS-Code-Marketplace.',
             '2. Verweisen Sie es auf Ihre Ollama-Instanz (Config → Configure Continue → Add localhost:11434).',
@@ -759,7 +752,7 @@ schema: {
             '**Ollama nicht zuerst als Hintergrunddienst einrichten.** Viele neue Nutzer starten mehrere Frontends gleichzeitig, ohne zu merken, dass Ollama laufen muss. Richten Sie zuerst Ollama ein (als Dienst über `ollama serve` im Hintergrund) und fügen Sie dann das gewählte Frontend hinzu.',
           ],
           callouts: [
-            { type: '⚠️ Warnung', text: 'Open WebUI plus Modell-Inferenz auf 8 GB RAM führt häufig zu Abstürzen wegen Speichermangels. Für einen reibungslosen Betrieb sind mindestens 16 GB System-RAM insgesamt nötig -- 12 GB für das Modell, 4 GB für Betriebssystem und Docker.' },
+            { type: '⚠️ Warnung', text: 'Open WebUI plus Modell-Inferenz auf 8 GB RAM führt häufig zu Abstürzen wegen Speichermangels. Planen Sie mindestens 12 GB System-RAM insgesamt ein; empfohlen sind 16 GB (12 GB für das Modell, 4 GB für Betriebssystem und Docker).' },
           ],
         },
         faqSection: {
@@ -804,7 +797,7 @@ schema: {
             },
             {
               q: 'Welche ist die leichteste lokale LLM-Chat-Oberfläche (wenig RAM)?',
-              a: 'Native und erweiterungsbasierte Clients verursachen den geringsten Overhead: Die Ollama-Desktop-App, Enchanted UI, Page Assist und Continue.dev haben keine Docker- oder Datenbankschicht. Das schlanke Docker-Image von Open WebUI benötigt laut Dokumentation im Leerlauf etwa 300 MB und mehr, sobald RAG und Embedding-Modelle aktiv sind. Bei knappem RAM nutzen Sie die Ollama-Desktop-App oder Page Assist, auf Apple-Geräten Enchanted UI oder für Code Continue.dev.',
+              a: 'Native und erweiterungsbasierte Clients verursachen den geringsten Overhead: Die Ollama-Desktop-App, Enchanted UI, Page Assist und Continue.dev haben keine Docker- oder Datenbankschicht. Das schlanke Docker-Image von Open WebUI benötigt laut Dokumentation im Leerlauf etwa 300 MB und mehr, sobald RAG und Embedding-Modelle aktiv sind. Bei knappem RAM nutzen Sie die Ollama-Desktop-App oder Page Assist, auf Apple-Geräten Enchanted UI.',
             },
             {
               q: 'Kann ich diese Frontends mit LM Studio statt mit Ollama nutzen?',
@@ -838,9 +831,8 @@ schema: {
             '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) -- Vertiefung zu Open WebUI RAG und anderen dokumentbasierten LLM-Tools.',
             '[Cherry-Studio-Testbericht](/de/local-llms/cherry-studio-ai-desktop-client) -- Kostenloser Desktop-Client für mehrere Anbieter mit eingebauten Wissensdatenbanken und MCP-Unterstützung.',
             '[Lokale LLMs mit OpenAI-kompatibler API](/de/local-llms/local-llm-openai-compatible-api) -- Die API direkt aus Code verwenden.',
-            '[Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor) -- Continue.dev und VS-Code-Integrationen einrichten.',
+            '[Lokale LLMs mit VS Code und Cursor](/de/local-llms/local-llms-with-vscode-cursor) -- VS-Code-Integrationen einrichten.',
             `[Verzeichnis lokaler LLM-Software](/de/directory) -- ${TOTAL_APP_COUNT} Tools für Runtimes, Desktop-Apps, RAG, Coding und Agenten, jeweils mit Beschreibung, Lizenz und Link.`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — portugiesische Version dieses Leitfadens',
             '[Hollama](/de/power-local-llm/hollama-review) — Kleine quelloffene Chat-Oberfläche für Ollama und OpenAI-kompatible Server: im Browser, als Desktop-App oder in Docker.',
             '[Ollama Client](/de/power-local-llm/ollama-client-review) — Kostenlose MIT-Browser-Erweiterung für Chrome, Edge, Brave und Firefox, die mit lokalen Modellen von Ollama, LM Studio oder llama.cpp chattet, mit Dateien, RAG und optionaler Websuche.',
             '[Alpaca](/de/power-local-llm/alpaca-review) — Kostenloser, quelloffener (GPL-3.0) GNOME-Desktop-Chat-Client für Ollama und Cloud-APIs, per Flatpak über Flathub installiert.',
@@ -873,7 +865,7 @@ schema: {
         'url': 'https://www.promptquorum.com/de/local-llms/best-local-llm-frontends',
         'inLanguage': 'de',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -902,7 +894,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'Ollama-Desktop-App', 'description': 'Native App für macOS und Windows. Beste Wahl für einfachen Chat ohne zusätzliche Installation. ~2 Min. Einrichtung. 8 GB+ RAM. Kostenlos.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'Native iOS/macOS/visionOS-App. Beste Wahl für Apple-Nutzer, die einen ausgereiften Chat-Client wünschen; kein Update seit dem 7. Juli 2026. ~2 Min. Installation (App Store). 8 GB+ RAM. Kostenlos, Open Source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': 'Desktop-App (Windows/macOS/Linux). Beste Wahl für nicht-technische Nutzer, offline. 3 Min. Einrichtung. 8 GB+ RAM. Kostenlos, Open Source (Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS-Code-Erweiterung. Beste Wahl für Code-Vervollständigung; Entwicklung im Juni 2026 nach der Cursor-Übernahme eingestellt. 2 Min. Einrichtung. 8 GB+ RAM. Kostenlos, Open Source (Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS-Code-Erweiterung. Für Code-Vervollständigung; Entwicklung im Juni 2026 nach der Cursor-Übernahme eingestellt. 2 Min. Einrichtung. 8 GB+ RAM. Kostenlos, Open Source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'Web-App. Beste Wahl für Datenschutz und Anpassbarkeit. 5 Min. Einrichtung. 8 GB+ RAM. Kostenlos; Apache-basierte Community-Lizenz.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Python-Bibliotheken. Beste Wahl für eigene ML-Oberflächen und Dashboards. 5 Min. Einrichtung. 8 GB+ RAM. Kostenlos, Open Source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen (vormals Text-generation-webui)', 'description': 'Web (komplex). Beste Wahl für fortgeschrittene Experimente. 15 Min. Einrichtung. 12 GB+ RAM. Kostenlos, Open Source (AGPL-3.0).' },
@@ -961,7 +953,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Welche ist die leichteste lokale LLM-Chat-Oberfläche (wenig RAM)?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Native und erweiterungsbasierte Clients verursachen den geringsten Overhead: Die Ollama-Desktop-App, Enchanted UI, Page Assist und Continue.dev haben keine Docker- oder Datenbankschicht. Das schlanke Docker-Image von Open WebUI benötigt laut Dokumentation im Leerlauf etwa 300 MB und mehr, sobald RAG und Embedding-Modelle aktiv sind. Bei knappem RAM nutzen Sie die Ollama-Desktop-App oder Page Assist, auf Apple-Geräten Enchanted UI oder für Code Continue.dev.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Native und erweiterungsbasierte Clients verursachen den geringsten Overhead: Die Ollama-Desktop-App, Enchanted UI, Page Assist und Continue.dev haben keine Docker- oder Datenbankschicht. Das schlanke Docker-Image von Open WebUI benötigt laut Dokumentation im Leerlauf etwa 300 MB und mehr, sobald RAG und Embedding-Modelle aktiv sind. Bei knappem RAM nutzen Sie die Ollama-Desktop-App oder Page Assist, auf Apple-Geräten Enchanted UI.' }
           },
           {
             '@type': 'Question',
@@ -1003,7 +995,6 @@ schema: {
       seoTitle: 'Meilleures interfaces Ollama et LLM locaux 2026 : 8 outils',
       intro: `Un frontend est l\'interface de chat de votre LLM local : Ollama ou LM Studio exécute le modèle, le frontend fournit l\'interface soignée. Ollama propose désormais lui-même une application de chat de base pour macOS et Windows ; un frontend séparé apporte donc surtout le RAG, l\'accès multi-utilisateurs, des applications mobiles ou des outils de programmation. Open WebUI offre le plus de fonctionnalités (RAG, multimodal, multi-utilisateurs) et compte plus de ${st.fr('open-webui', 'bare')} étoiles GitHub, Enchanted UI est une application native macOS/iOS/visionOS, et Jan AI couvre l\'usage hors ligne sur Windows, macOS et Linux. Ce guide compare 8 interfaces selon les fonctionnalités, le temps de configuration, la licence et le cas d\'usage.`,
       metaDescription: `Comparez 8 interfaces pour Ollama : Open WebUI (${st.fr('open-webui', 'k')} étoiles, RAG), app de bureau Ollama, Enchanted UI (Apple), Jan AI (hors ligne). Licences et guide.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-fr.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**Un frontend est l\'interface de chat de votre LLM local : Ollama ou LM Studio exécute le modèle, le frontend fournit l\'interface soignée. Ollama propose désormais lui-même une application de chat de base pour macOS et Windows ; un frontend séparé apporte donc surtout le RAG, l\'accès multi-utilisateurs, des applications mobiles ou des outils de programmation. Open WebUI offre le plus de fonctionnalités (RAG, multimodal, multi-utilisateurs) et compte plus de ${st.fr('open-webui', 'bare')} étoiles GitHub, Enchanted UI est une application native macOS/iOS/visionOS, et Jan AI couvre l\'usage hors ligne sur Windows, macOS et Linux.**`,
@@ -1017,7 +1008,7 @@ schema: {
         { label: 'Meilleur choix global : Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Pour les utilisateurs Apple : Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'Meilleure app de bureau : Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'Pour le code : Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (abandonné)', anchor: '#best-for-code-continue' },
         { label: 'Alternatives à Open WebUI', anchor: '#open-webui-alternatives' },
         { label: 'Auto-hébergé ou cloud', anchor: '#self-hosted-vs-cloud' },
         { label: 'Contexte régional', anchor: '#regional-context' },
@@ -1027,7 +1018,7 @@ schema: {
         { label: 'Sources', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `La présentation ci-dessous couvre 8 interfaces LLM locales -- Open WebUI (${st.fr('open-webui')} étoiles, RAG), l\'app de bureau Ollama, Enchanted UI (app native Apple), Jan AI (bureau), Continue.dev (code) -- avec tableau comparatif, notes sur les licences, guide de configuration, contexte réglementaire régional (UE/RGPD, Japon, Chine) et 5 erreurs courantes. Téléchargez le PDF comme fiche de référence sur les interfaces LLM locales.`,
+      gammaDescription: `La présentation ci-dessous couvre 8 interfaces LLM locales -- Open WebUI (${st.fr('open-webui')} étoiles, RAG), l\'app de bureau Ollama, Enchanted UI (app native Apple), Jan AI (bureau), Continue.dev (code, abandonné) -- avec tableau comparatif, notes sur les licences, guide de configuration, contexte réglementaire régional (UE/RGPD, Japon, Chine) et 5 erreurs courantes. Téléchargez le PDF comme fiche de référence sur les interfaces LLM locales.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1047,8 +1038,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Top 8 des interfaces LLM locales : comparaison des fonctionnalités',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-fr.webp',
-          imageCaption: 'Choisissez votre interface LLM locale selon l\'usage -- toutes se connectent à la même API Ollama.',
           rows: [
             { 'Interface': 'Open WebUI', 'Type': 'App web (Docker/pip)', 'Idéal pour': 'Riche en fonctions, RAG, équipes', 'Mise en route': '5 min (avec Docker)', 'RAM requise': '12 Go+', 'Open source': 'Source disponible (clause de marque)' },
             { 'Interface': 'App de bureau Ollama', 'Type': 'App native (macOS/Windows)', 'Idéal pour': 'Chat de base, rien à installer en plus', 'Mise en route': '~2 min', 'RAM requise': '8 Go+', 'Open source': 'Oui (dépôt MIT)' },
@@ -1123,11 +1112,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: 'Comment utiliser Continue.dev pour la complétion de code ?',
+          title: 'Comment utiliser Continue.dev pour la complétion de code ? (abandonné)',
           content: [
-            '**⚠️ Développement arrêté : aucune version depuis le 19 juin 2026 (plus de 5 mois). Ce projet est peut-être abandonné -- vérifiez avant de vous y fier.**',
+            '**⚠️ Continue.dev est abandonné : la dernière version 2.0.0 est sortie le 19 juin 2026 et le dépôt GitHub est en lecture seule.**',
             '**Continue.dev transforme votre modèle Ollama local en suggestions de code en ligne dans VS Code ou JetBrains -- la configuration prend 2 minutes et ne nécessite aucune clé d\'API cloud.** Quand vous commencez à taper, Continue propose des complétions basées sur votre modèle local.',
-            'Cursor a [racheté Continue](https://thenewstack.io/cursor-acquires-continue-coding/) en juin 2026 et la dernière version est sortie le 19 juin 2026 -- l\'extension VS Code et le plugin JetBrains s\'installent et fonctionnent toujours avec un modèle Ollama local, mais aucune mise à jour n\'est prévue.',
+            'Cursor (devenu Grok Build) a [racheté Continue](https://thenewstack.io/cursor-acquires-continue-coding/) en juin 2026 et la dernière version est sortie le 19 juin 2026 -- l\'extension VS Code et le plugin JetBrains s\'installent et fonctionnent toujours avec un modèle Ollama local, mais aucune mise à jour n\'est prévue.',
             '**Configuration (2 minutes) :**',
             '1. Installez Continue depuis le marketplace VS Code.',
             '2. Indiquez-lui votre instance Ollama (Config → Configure Continue → Add localhost:11434).',
@@ -1197,7 +1186,7 @@ schema: {
             '**Ne pas configurer Ollama d\'abord comme service d\'arrière-plan.** Beaucoup de nouveaux utilisateurs essaient de lancer plusieurs interfaces sans réaliser qu\'Ollama doit tourner. Configurez Ollama en premier (comme service via `ollama serve` en arrière-plan), puis ajoutez l\'interface choisie.',
           ],
           callouts: [
-            { type: '⚠️ Avertissement', text: 'Exécuter Open WebUI + l\'inférence d\'un modèle sur 8 Go de RAM provoque fréquemment des plantages par manque de mémoire. Le minimum pour une expérience fluide est 16 Go de RAM système au total -- 12 Go pour le modèle, 4 Go pour le système et Docker.' },
+            { type: '⚠️ Avertissement', text: 'Exécuter Open WebUI + l\'inférence d\'un modèle sur 8 Go de RAM provoque fréquemment des plantages par manque de mémoire. Prévoyez au moins 12 Go de RAM système au total ; 16 Go sont recommandés (12 Go pour le modèle, 4 Go pour le système et Docker).' },
           ],
         },
         faqSection: {
@@ -1242,7 +1231,7 @@ schema: {
             },
             {
               q: 'Quelle est l’interface de chat LLM locale la plus légère (peu de RAM) ?',
-              a: 'Les clients natifs et sous forme d\'extension ajoutent le moins de charge : l\'app de bureau Ollama, Enchanted UI, Page Assist et Continue.dev n\'ont ni Docker ni couche de base de données. L\'image Docker allégée d\'Open WebUI consomme environ 300 Mo au repos d\'après sa documentation, et davantage dès que le RAG et les modèles d\'embedding sont actifs. Si la RAM est limitée, utilisez l\'app de bureau Ollama ou Page Assist, Enchanted UI sur les appareils Apple, ou Continue.dev pour le code.',
+              a: 'Les clients natifs et sous forme d\'extension ajoutent le moins de charge : l\'app de bureau Ollama, Enchanted UI, Page Assist et Continue.dev n\'ont ni Docker ni couche de base de données. L\'image Docker allégée d\'Open WebUI consomme environ 300 Mo au repos d\'après sa documentation, et davantage dès que le RAG et les modèles d\'embedding sont actifs. Si la RAM est limitée, utilisez l\'app de bureau Ollama ou Page Assist, ou Enchanted UI sur les appareils Apple.',
             },
             {
               q: 'Puis-je utiliser ces interfaces avec LM Studio au lieu d\'Ollama ?',
@@ -1268,9 +1257,8 @@ schema: {
             '[Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) -- Analyse approfondie du RAG d\'Open WebUI et d\'autres outils LLM basés sur les documents.',
             '[Avis sur Cherry Studio](/fr/local-llms/cherry-studio-ai-desktop-client) -- Client de bureau multi-fournisseurs gratuit avec bases de connaissances intégrées et support MCP.',
             '[API locale compatible OpenAI pour LLM](/fr/local-llms/local-llm-openai-compatible-api) -- Comment utiliser l\'API directement depuis le code.',
-            '[LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) -- Configurer Continue.dev et les intégrations VS Code.',
+            '[LLM locaux avec VS Code et Cursor](/fr/local-llms/local-llms-with-vscode-cursor) -- Les intégrations VS Code.',
             `[Annuaire des logiciels LLM locaux](/fr/directory) -- ${TOTAL_APP_COUNT} outils couvrant moteurs d'exécution, applications de bureau, RAG, programmation et agents, chacun avec description, licence et lien.`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — version portugaise de ce guide',
             '[Hollama](/fr/power-local-llm/hollama-review) — Petite interface de discussion open source pour Ollama et les serveurs compatibles OpenAI : navigateur, application de bureau ou Docker.',
             '[Ollama Client](/fr/power-local-llm/ollama-client-review) — Extension de navigateur MIT gratuite pour Chrome, Edge, Brave et Firefox qui discute avec des modèles locaux d’Ollama, LM Studio ou llama.cpp, avec fichiers, RAG et recherche web facultative.',
             '[Alpaca](/fr/power-local-llm/alpaca-review) — Client de chat de bureau GNOME gratuit et open source (GPL-3.0) pour Ollama et les API cloud, installé en Flatpak depuis Flathub.',
@@ -1303,7 +1291,7 @@ schema: {
         'description': `Meilleures interfaces de chat pour LLM locaux en 2026 : Open WebUI (${st.fr('open-webui', 'k')} étoiles GitHub), app de bureau Ollama, Enchanted UI (app Apple native), Jan AI (app hors ligne). Comparaison et guide.`,
         'url': 'https://www.promptquorum.com/fr/local-llms/best-local-llm-frontends',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -1332,7 +1320,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'App de bureau Ollama', 'description': 'App native pour macOS et Windows. Idéale pour un chat de base sans rien installer en plus. Mise en route en ~2 min. 8 Go+ de RAM. Gratuite.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'App native iOS/macOS/visionOS. Idéale pour les utilisateurs Apple qui veulent un client de chat soigné ; aucune mise à jour depuis le 7 juillet 2026. Installation en ~2 min (App Store). 8 Go+ de RAM. Gratuite et open source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': 'App de bureau (Windows/macOS/Linux). Idéale pour les non-techniciens, hors ligne. Mise en route en 3 min. 8 Go+ de RAM. Gratuite et open source (Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'Extension VS Code. Idéale pour la complétion de code ; développement arrêté en juin 2026 après le rachat par Cursor. Mise en route en 2 min. 8 Go+ de RAM. Gratuite et open source (Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'Extension VS Code. Pour la complétion de code ; développement arrêté en juin 2026 après le rachat par Cursor. Mise en route en 2 min. 8 Go+ de RAM. Gratuite et open source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'App web. Idéale pour la confidentialité et la personnalisation. Mise en route en 5 min. 8 Go+ de RAM. Gratuite ; licence communautaire basée sur Apache.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Bibliothèques Python. Idéales pour des interfaces ML sur mesure et des tableaux de bord. Mise en route en 5 min. 8 Go+ de RAM. Gratuites et open source (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen (anciennement Text-generation-webui)', 'description': 'Web (complexe). Idéal pour l\'expérimentation avancée. Mise en route en 15 min. 12 Go+ de RAM. Gratuit et open source (AGPL-3.0).' },
@@ -1391,7 +1379,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Quelle est l’interface de chat LLM locale la plus légère (peu de RAM) ?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Les clients natifs et sous forme d\'extension ajoutent le moins de charge : l\'app de bureau Ollama, Enchanted UI, Page Assist et Continue.dev n\'ont ni Docker ni couche de base de données. L\'image Docker allégée d\'Open WebUI consomme environ 300 Mo au repos d\'après sa documentation, et davantage dès que le RAG et les modèles d\'embedding sont actifs. Si la RAM est limitée, utilisez l\'app de bureau Ollama ou Page Assist, Enchanted UI sur les appareils Apple, ou Continue.dev pour le code.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Les clients natifs et sous forme d\'extension ajoutent le moins de charge : l\'app de bureau Ollama, Enchanted UI, Page Assist et Continue.dev n\'ont ni Docker ni couche de base de données. L\'image Docker allégée d\'Open WebUI consomme environ 300 Mo au repos d\'après sa documentation, et davantage dès que le RAG et les modèles d\'embedding sont actifs. Si la RAM est limitée, utilisez l\'app de bureau Ollama ou Page Assist, ou Enchanted UI sur les appareils Apple.' }
           },
           {
             '@type': 'Question',
@@ -1423,7 +1411,6 @@ schema: {
       seoTitle: 'ローカルLLMフロントエンド2026：Ollama対応8種を比較',
       intro: `フロントエンドはローカルLLM用のチャットUIです。モデルを動かすのはOllamaやLM Studioで、フロントエンドは使いやすい画面を提供します。Ollama自体もmacOSとWindows向けに基本的なデスクトップチャットアプリを提供しているため、別途フロントエンドを入れる主な理由は、RAG、マルチユーザー対応、モバイルアプリ、コーディング支援のいずれかです。Open WebUIは機能が最も多く（RAG、マルチモーダル、マルチユーザー）、GitHubスターは${st.ja('open-webui', 'bare')}以上。Enchanted UIはmacOS/iOS/visionOSのネイティブアプリ、Jan AIはWindows・macOS・Linuxでのオフライン利用に向いています。本ガイドでは8つのフロントエンドを、機能・セットアップ時間・ライセンス・用途で比較します。`,
       metaDescription: `Ollama対応フロントエンド8種を比較：Open WebUI（${st.ja('open-webui', 'k')}スター・RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向け）、Jan AI（オフライン）。ライセンスも解説。`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-ja.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**フロントエンドはローカルLLM用のチャットUIです。モデルを動かすのはOllamaやLM Studioで、フロントエンドは使いやすい画面を提供します。Ollama自体もmacOSとWindows向けに基本的なデスクトップチャットアプリを提供しているため、別途フロントエンドを入れる主な理由は、RAG、マルチユーザー対応、モバイルアプリ、コーディング支援のいずれかです。Open WebUIは機能が最も多く（RAG、マルチモーダル、マルチユーザー）、GitHubスターは${st.ja('open-webui', 'bare')}以上。Enchanted UIはmacOS/iOS/visionOSのネイティブアプリ、Jan AIはWindows・macOS・Linuxでのオフライン利用に向いています。**`,
@@ -1437,7 +1424,7 @@ schema: {
         { label: '総合：Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Appleユーザー向け：Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'デスクトップアプリ：Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'コード用：Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev（開発終了）', anchor: '#best-for-code-continue' },
         { label: 'Open WebUIの代替', anchor: '#open-webui-alternatives' },
         { label: 'セルフホストとクラウドの比較', anchor: '#self-hosted-vs-cloud' },
         { label: '地域別コンテキスト', anchor: '#regional-context' },
@@ -1447,7 +1434,7 @@ schema: {
         { label: '出典', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `このスライドデッキは8つのローカルLLMフロントエンドを取り上げます -- Open WebUI（${st.ja('open-webui')}スター、RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向けネイティブアプリ）、Jan AI（デスクトップ）、Continue.dev（コード）-- 機能比較表、ライセンスの注意点、セットアップガイド、地域別コンプライアンスの背景（日本・METI）、5つのよくある間違いを含みます。ローカルLLMフロントエンドのリファレンスカードとしてPDFをダウンロードできます。`,
+      gammaDescription: `このスライドデッキは8つのローカルLLMフロントエンドを取り上げます -- Open WebUI（${st.ja('open-webui')}スター、RAG）、Ollamaデスクトップアプリ、Enchanted UI（Apple向けネイティブアプリ）、Jan AI（デスクトップ）、Continue.dev（コード、開発終了）-- 機能比較表、ライセンスの注意点、セットアップガイド、地域別コンプライアンスの背景（日本・METI）、5つのよくある間違いを含みます。ローカルLLMフロントエンドのリファレンスカードとしてPDFをダウンロードできます。`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1467,8 +1454,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'ローカルLLMフロントエンド8選：機能比較',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-ja.webp',
-          imageCaption: '用途でローカルLLMフロントエンドを選びましょう -- どの選択肢も同じOllama APIに接続します。',
           rows: [
             { 'フロントエンド': 'Open WebUI', 'タイプ': 'Webアプリ（Docker/pip）', '最適な用途': '多機能・RAG・チーム向け', 'セットアップ時間': '5分（Docker使用時）', '必要RAM': '12 GB以上', 'オープンソース': 'ソース公開（ブランディング条項）' },
             { 'フロントエンド': 'Ollamaデスクトップアプリ', 'タイプ': 'ネイティブアプリ（macOS/Windows）', '最適な用途': '基本チャット（追加インストール不要）', 'セットアップ時間': '約2分', '必要RAM': '8 GB以上', 'オープンソース': 'はい（MITのリポジトリ）' },
@@ -1543,11 +1528,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: 'Continue.devでコード補完を使うには',
+          title: 'Continue.devでコード補完を使うには（開発終了）',
           content: [
-            '**⚠️ 開発停止：2026年6月19日以降リリースなし（5か月以上）。このプロジェクトはメンテナンスされていない可能性があります -- 利用前に確認してください。**',
+            '**⚠️ Continue.devは開発を終了しました。最終版の2.0.0は2026年6月19日にリリースされ、GitHubリポジトリは読み取り専用です。**',
             '**Continue.devは、ローカルのOllamaモデルをVS CodeまたはJetBrains内のインラインコード提案に変えます -- セットアップは2分で、クラウドのAPIキーは不要です。** 入力を始めると、Continueがローカルモデルに基づく補完を提案します。',
-            'Cursorは2026年6月に[Continueを買収](https://thenewstack.io/cursor-acquires-continue-coding/)し、最終リリースは2026年6月19日でした -- VS Code拡張機能とJetBrainsプラグインは引き続きインストールでき、ローカルのOllamaモデルでも動作しますが、今後の更新は予定されていません。',
+            'Cursor（現Grok Build）は2026年6月に[Continueを買収](https://thenewstack.io/cursor-acquires-continue-coding/)し、最終リリースは2026年6月19日でした -- VS Code拡張機能とJetBrainsプラグインは引き続きインストールでき、ローカルのOllamaモデルでも動作しますが、今後の更新は予定されていません。',
             '**セットアップ（2分）：**',
             '1. VS CodeマーケットプレイスからContinueをインストールします。',
             '2. Ollamaインスタンスを指定します（Config → Configure Continue → localhost:11434を追加）。',
@@ -1614,7 +1599,7 @@ schema: {
             '**Ollamaをバックグラウンドサービスとして先に設定しない。**多くの初心者は、Ollamaが起動している必要があることに気づかないまま複数のフロントエンドを同時に動かそうとします。先にOllamaを（バックグラウンドで `ollama serve` を実行するサービスとして）設定し、そのあとで選んだフロントエンドを追加してください。',
           ],
           callouts: [
-            { type: '⚠️ 警告', text: 'RAM 8 GBでOpen WebUIとモデル推論を同時に動かすと、メモリ不足によるクラッシュが頻繁に起こります。快適に使える最小構成は、システム全体でRAM 16 GBです -- モデルに12 GB、OSとDockerに4 GBを割り当てます。' },
+            { type: '⚠️ 警告', text: 'RAM 8 GBでOpen WebUIとモデル推論を同時に動かすと、メモリ不足によるクラッシュが頻繁に起こります。システム全体で最低12 GBのRAMを見込み、16 GBを推奨します（モデルに12 GB、OSとDockerに4 GB）。' },
           ],
         },
         faqSection: {
@@ -1659,7 +1644,7 @@ schema: {
             },
             {
               q: '最も軽量なローカルLLMチャットUIはどれですか（RAM使用量が少ないもの）？',
-              a: 'ネイティブアプリや拡張機能型のクライアントがオーバーヘッドは最小です：Ollamaデスクトップアプリ、Enchanted UI、Page Assist、Continue.devには、DockerやDBの層がありません。Open WebUIの軽量版Dockerイメージは、ドキュメントによるとアイドル時で約300 MBですが、RAGや埋め込みモデルが動くとさらに増えます。RAMに余裕がない場合は、OllamaデスクトップアプリかPage Assist、Apple端末ではEnchanted UI、コード用にはContinue.devを使いましょう。',
+              a: 'ネイティブアプリや拡張機能型のクライアントがオーバーヘッドは最小です：Ollamaデスクトップアプリ、Enchanted UI、Page Assist、Continue.devには、DockerやDBの層がありません。Open WebUIの軽量版Dockerイメージは、ドキュメントによるとアイドル時で約300 MBですが、RAGや埋め込みモデルが動くとさらに増えます。RAMに余裕がない場合は、OllamaデスクトップアプリかPage Assist、Apple端末ではEnchanted UIを使いましょう。',
             },
             {
               q: 'OllamaではなくLM Studioでもこれらのフロントエンドを使えますか？',
@@ -1685,9 +1670,8 @@ schema: {
             '[ベストローカルRAGツール](/ja/local-llms/best-local-rag-tools) -- Open WebUIのRAGとその他のドキュメントベースLLMツールの詳細。',
             '[Cherry Studioレビュー](/ja/local-llms/cherry-studio-ai-desktop-client) -- 内蔵ナレッジベースとMCPに対応した、無料のマルチプロバイダー対応デスクトップクライアント。',
             '[ローカルLLMのOpenAI互換API](/ja/local-llms/local-llm-openai-compatible-api) -- コードからAPIを直接使う方法。',
-            '[VS CodeとCursorで使うローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor) -- Continue.devとVS Code連携のセットアップ。',
+            '[VS CodeとCursorで使うローカルLLM](/ja/local-llms/local-llms-with-vscode-cursor) -- VS Code連携のセットアップ。',
             `[ローカルLLMソフトウェアディレクトリ](/ja/directory) -- ランタイム、デスクトップアプリ、RAG、コーディング、エージェントにわたる${TOTAL_APP_COUNT}のツールを、説明・ライセンス・リンク付きで掲載。`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — このガイドのポルトガル語版',
             '[Hollama](/ja/power-local-llm/hollama-review) — OllamaとOpenAI互換サーバー向けの小さなオープンソースのチャット画面。ブラウザ、デスクトップアプリ、Dockerで利用可能。',
             '[Ollama Client](/ja/power-local-llm/ollama-client-review) — Chrome、Edge、Brave、Firefox向けの無料MIT拡張機能。Ollama・LM Studio・llama.cppのローカルモデルとチャットし、ファイル、RAG、任意のウェブ検索に対応。',
             '[Alpaca](/ja/power-local-llm/alpaca-review) — OllamaとクラウドAPIに使える無料・オープンソース（GPL-3.0）のGNOMEデスクトップチャットクライアント。FlathubからFlatpakで導入。',
@@ -1720,7 +1704,7 @@ schema: {
         'description': `2026年のローカルLLMチャットUI比較：Open WebUI（${st.ja('open-webui', 'k')} GitHubスター）、Ollamaデスクトップアプリ、Enchanted UI（Apple向けネイティブアプリ）、Jan AI（オフラインアプリ）。比較とセットアップガイド。`,
         'url': 'https://www.promptquorum.com/ja/local-llms/best-local-llm-frontends',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -1808,7 +1792,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '最も軽量なローカルLLMチャットUIはどれですか（RAM使用量が少ないもの）？',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'ネイティブアプリや拡張機能型のクライアントがオーバーヘッドは最小です：Ollamaデスクトップアプリ、Enchanted UI、Page Assist、Continue.devには、DockerやDBの層がありません。Open WebUIの軽量版Dockerイメージは、ドキュメントによるとアイドル時で約300 MBですが、RAGや埋め込みモデルが動くとさらに増えます。RAMに余裕がない場合は、OllamaデスクトップアプリかPage Assist、Apple端末ではEnchanted UI、コード用にはContinue.devを使いましょう。' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'ネイティブアプリや拡張機能型のクライアントがオーバーヘッドは最小です：Ollamaデスクトップアプリ、Enchanted UI、Page Assist、Continue.devには、DockerやDBの層がありません。Open WebUIの軽量版Dockerイメージは、ドキュメントによるとアイドル時で約300 MBですが、RAGや埋め込みモデルが動くとさらに増えます。RAMに余裕がない場合は、OllamaデスクトップアプリかPage Assist、Apple端末ではEnchanted UIを使いましょう。' }
           },
           {
             '@type': 'Question',
@@ -1840,7 +1824,6 @@ schema: {
       seoTitle: '2026年Ollama与本地LLM前端对比：8款工具',
       intro: `前端是本地LLM的聊天界面——由Ollama或LM Studio运行模型，前端则提供精致的UI。Ollama自身现已为macOS和Windows提供基础的桌面聊天应用，因此单独的前端主要增加RAG、多用户访问、移动应用或编程工具。Open WebUI功能最丰富（RAG、多模态、多用户），拥有${st.zh('open-webui')} GitHub星；Enchanted UI是macOS/iOS/visionOS原生应用；Jan AI支持Windows、macOS和Linux上的离线桌面使用。本指南按功能、设置时间、许可证和使用场景比较8个前端。`,
       metaDescription: `8款Ollama前端对比：Open WebUI（${st.zh('open-webui', 'k')}星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生）、Jan AI（离线），含许可证与设置指南。`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-zh.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**前端是本地LLM的聊天界面——由Ollama或LM Studio运行模型，前端则提供精致的UI。Ollama自身现已为macOS和Windows提供基础的桌面聊天应用，因此单独的前端主要增加RAG、多用户访问、移动应用或编程工具。Open WebUI功能最丰富（RAG、多模态、多用户），拥有${st.zh('open-webui')} GitHub星；Enchanted UI是macOS/iOS/visionOS原生应用；Jan AI支持Windows、macOS和Linux上的离线桌面使用。**`,
@@ -1854,7 +1837,7 @@ schema: {
         { label: '综合最佳：Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Apple用户之选：Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: '最佳桌面应用：Jan AI', anchor: '#best-desktop-jan' },
-        { label: '代码场景之选：Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev（已停止开发）', anchor: '#best-for-code-continue' },
         { label: 'Open WebUI替代方案', anchor: '#open-webui-alternatives' },
         { label: '自托管 vs 云端', anchor: '#self-hosted-vs-cloud' },
         { label: '地域背景', anchor: '#regional-context' },
@@ -1864,7 +1847,7 @@ schema: {
         { label: '来源', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `幻灯片对比8个本地LLM前端 -- Open WebUI（${st.zh('open-webui')}星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生应用）、Jan AI（桌面）、Continue.dev（代码）-- 包含功能对比表、许可证说明、设置指南、地域合规背景（中国数据安全法、亚太跨境数据、企业部署）和5个常见错误。下载PDF作为本地LLM前端参考卡。`,
+      gammaDescription: `幻灯片对比8个本地LLM前端 -- Open WebUI（${st.zh('open-webui')}星、RAG）、Ollama桌面应用、Enchanted UI（Apple原生应用）、Jan AI（桌面）、Continue.dev（代码，已停止开发）-- 包含功能对比表、许可证说明、设置指南、地域合规背景（中国数据安全法、亚太跨境数据、企业部署）和5个常见错误。下载PDF作为本地LLM前端参考卡。`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1884,8 +1867,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: '8大本地LLM前端：功能对比',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-zh.webp',
-          imageCaption: '按使用场景选择本地LLM前端 -- 所有选项都连接到同一个Ollama API。',
           rows: [
             { '前端': 'Open WebUI', '类型': 'Web应用（Docker/pip）', '最适用途': '功能丰富、RAG、团队', '设置时间': '5分钟（含Docker）', '所需RAM': '12 GB+', '开源情况': '源码可见（含品牌条款）' },
             { '前端': 'Ollama桌面应用', '类型': '原生应用（macOS/Windows）', '最适用途': '基础聊天，无需额外安装', '设置时间': '约2分钟', '所需RAM': '8 GB+', '开源情况': '是（MIT仓库）' },
@@ -1960,11 +1941,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: '如何使用Continue.dev进行代码补全？',
+          title: '如何使用Continue.dev进行代码补全？（已停止开发）',
           content: [
-            '**⚠️ 开发已停止：自2026年6月19日起没有新版本发布（已超过5个月）。该项目可能已无人维护——依赖它之前请先确认。**',
+            '**⚠️ Continue.dev已停止开发：最终版本2.0.0于2026年6月19日发布，GitHub代码仓库现为只读。**',
             '**Continue.dev可在VS Code或JetBrains中将本地Ollama模型变成行内代码建议——设置只需2分钟，无需云端API密钥。** 开始输入时，Continue会根据你的本地模型给出补全建议。',
-            'Cursor于2026年6月[收购了Continue](https://thenewstack.io/cursor-acquires-continue-coding/)，最后一个版本发布于2026年6月19日——VS Code扩展和JetBrains插件仍可安装并配合本地Ollama模型使用，但不再有更新计划。',
+            'Cursor（现名Grok Build）于2026年6月[收购了Continue](https://thenewstack.io/cursor-acquires-continue-coding/)，最后一个版本发布于2026年6月19日——VS Code扩展和JetBrains插件仍可安装并配合本地Ollama模型使用，但不再有更新计划。',
             '**设置（2分钟）：**',
             '1. 从VS Code Marketplace安装Continue。',
             '2. 指向你的Ollama实例（Config → Configure Continue → 添加localhost:11434）。',
@@ -2033,7 +2014,7 @@ schema: {
             '**没有先把Ollama设置为后台服务。** 许多新用户在没有意识到Ollama必须处于运行状态的情况下同时尝试多个前端。请先设置好Ollama（在后台通过`ollama serve`作为服务运行），再添加你选择的前端。',
           ],
           callouts: [
-            { type: '⚠️ 警告', text: '在8 GB RAM上运行Open WebUI加模型推理经常导致内存不足崩溃。流畅体验的最低要求是16 GB系统总RAM——12 GB给模型，4 GB给操作系统和Docker。' },
+            { type: '⚠️ 警告', text: '在8 GB RAM上运行Open WebUI加模型推理经常导致内存不足崩溃。系统总RAM至少需要12 GB，建议16 GB（12 GB给模型，4 GB给操作系统和Docker）。' },
           ],
         },
         faqSection: {
@@ -2078,7 +2059,7 @@ schema: {
             },
             {
               q: '最轻量的本地LLM聊天界面是哪个（占用RAM最少）？',
-              a: '原生应用和基于扩展的客户端开销最小：Ollama桌面应用、Enchanted UI、Page Assist和Continue.dev都没有Docker或数据库层。根据其文档，Open WebUI的精简版Docker镜像空闲时约占用300 MB，启用RAG和嵌入模型后会占用更多。如果RAM有限，请使用Ollama桌面应用或Page Assist，Apple设备上可用Enchanted UI，编程场景可用Continue.dev。',
+              a: '原生应用和基于扩展的客户端开销最小：Ollama桌面应用、Enchanted UI、Page Assist和Continue.dev都没有Docker或数据库层。根据其文档，Open WebUI的精简版Docker镜像空闲时约占用300 MB，启用RAG和嵌入模型后会占用更多。如果RAM有限，请使用Ollama桌面应用或Page Assist，Apple设备上可用Enchanted UI。',
             },
             {
               q: '可以用LM Studio代替Ollama搭配这些前端吗？',
@@ -2104,9 +2085,8 @@ schema: {
             '[最佳本地RAG工具](/zh/local-llms/best-local-rag-tools) -- 深入了解Open WebUI RAG及其他基于文档的LLM工具。',
             '[Cherry Studio评测](/zh/local-llms/cherry-studio-ai-desktop-client) -- 内置知识库和MCP支持的免费多提供商桌面客户端。',
             '[本地LLM的OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- 如何在代码中直接使用API。',
-            '[本地LLM与VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor) -- 设置Continue.dev和VS Code集成。',
+            '[本地LLM与VS Code和Cursor](/zh/local-llms/local-llms-with-vscode-cursor) -- VS Code集成。',
             `[本地LLM软件目录](/zh/directory) -- 涵盖运行时、桌面应用、RAG、编程和智能体的${TOTAL_APP_COUNT}款工具，每款均附说明、许可证和链接。`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — 本指南的葡萄牙语版本',
             '[Hollama](/zh/power-local-llm/hollama-review) — 面向 Ollama 和 OpenAI 兼容服务的小型开源聊天界面，可在浏览器、桌面应用或 Docker 中使用。',
             '[Ollama Client](/zh/power-local-llm/ollama-client-review) — 适用于 Chrome、Edge、Brave 和 Firefox 的免费 MIT 扩展，可与 Ollama、LM Studio 或 llama.cpp 的本地模型聊天，支持文件、RAG 和可选网页搜索。',
             '[Alpaca](/zh/power-local-llm/alpaca-review) — 面向 Ollama 和云端 API 的免费开源（GPL-3.0）GNOME 桌面聊天客户端，通过 Flathub 以 Flatpak 安装。',
@@ -2139,7 +2119,7 @@ schema: {
         'description': `2026年本地LLM聊天界面：Open WebUI（${st.zh('open-webui', 'k')} GitHub星）、Ollama桌面应用、Enchanted UI（Apple原生应用）、Jan AI（离线应用）。对比与设置指南。`,
         'url': 'https://www.promptquorum.com/zh/local-llms/best-local-llm-frontends',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -2168,7 +2148,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'Ollama桌面应用', 'description': 'macOS和Windows原生应用。适合无需额外安装的基础聊天。设置约2分钟。8 GB+ RAM。免费。' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'iOS/macOS/visionOS原生应用。适合需要精致聊天客户端的Apple用户；自2026年7月7日起无更新。安装约2分钟（App Store）。8 GB+ RAM。免费开源（Apache-2.0）。' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': '桌面应用（Windows/macOS/Linux）。适合非技术用户、离线使用。设置3分钟。8 GB+ RAM。免费开源（Apache-2.0）。' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS Code扩展。适合代码补全；2026年6月Cursor收购后开发停止。设置2分钟。8 GB+ RAM。免费开源（Apache-2.0）。' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS Code扩展。用于代码补全；2026年6月Cursor收购后开发停止。设置2分钟。8 GB+ RAM。免费开源（Apache-2.0）。' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'Web应用。适合注重隐私和自定义的场景。设置5分钟。8 GB+ RAM。免费；基于Apache的社区许可证。' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Python库。适合自定义ML界面和仪表板。设置5分钟。8 GB+ RAM。免费开源（Apache-2.0）。' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen（原Text-generation-webui）', 'description': 'Web（较复杂）。适合高级实验。设置15分钟。12 GB+ RAM。免费开源（AGPL-3.0）。' },
@@ -2227,7 +2207,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '最轻量的本地LLM聊天界面是哪个（占用RAM最少）？',
-            'acceptedAnswer': { '@type': 'Answer', 'text': '原生应用和基于扩展的客户端开销最小：Ollama桌面应用、Enchanted UI、Page Assist和Continue.dev都没有Docker或数据库层。根据其文档，Open WebUI的精简版Docker镜像空闲时约占用300 MB，启用RAG和嵌入模型后会占用更多。如果RAM有限，请使用Ollama桌面应用或Page Assist，Apple设备上可用Enchanted UI，编程场景可用Continue.dev。' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': '原生应用和基于扩展的客户端开销最小：Ollama桌面应用、Enchanted UI、Page Assist和Continue.dev都没有Docker或数据库层。根据其文档，Open WebUI的精简版Docker镜像空闲时约占用300 MB，启用RAG和嵌入模型后会占用更多。如果RAM有限，请使用Ollama桌面应用或Page Assist，Apple设备上可用Enchanted UI。' }
           },
           {
             '@type': 'Question',
@@ -2260,7 +2240,6 @@ schema: {
       seoTitle: 'Frontends para Ollama y LLMs locales 2026: 8 comparados',
       intro: `Un frontend es la interfaz de chat de tu LLM local: Ollama o LM Studio ejecutan el modelo, pero el frontend proporciona la interfaz visual. Ollama ya incluye una app de chat básica para macOS y Windows, así que un frontend aparte aporta sobre todo RAG, acceso multiusuario, apps móviles o herramientas de programación. Open WebUI tiene más funciones (RAG, multimodal, multiusuario) y más de ${st.es('open-webui', 'bare')} estrellas en GitHub, Enchanted UI es una app nativa de macOS/iOS/visionOS y Jan AI cubre el uso de escritorio sin conexión en Windows, macOS y Linux. Esta guía compara 8 frontends según sus funciones, tiempo de configuración, licencia y caso de uso.`,
       metaDescription: `Compara 8 frontends para Ollama: Open WebUI (${st.es('open-webui', 'k')} estrellas, RAG), app de Ollama, Enchanted UI (app nativa Apple) y Jan AI. Licencias y guía.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-es.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       leadAnswerBlock: `**Un frontend es la interfaz de chat de tu LLM local: Ollama o LM Studio ejecutan el modelo, pero el frontend proporciona la interfaz visual. Ollama ya incluye una app de chat básica para macOS y Windows, así que un frontend aparte aporta sobre todo RAG, acceso multiusuario, apps móviles o herramientas de programación. Open WebUI tiene más funciones (RAG, multimodal, multiusuario) y más de ${st.es('open-webui', 'bare')} estrellas en GitHub, Enchanted UI es una app nativa de macOS/iOS/visionOS y Jan AI cubre el uso de escritorio sin conexión en Windows, macOS y Linux.**`,
@@ -2275,7 +2254,7 @@ schema: {
         { label: 'El mejor en general: Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'El mejor para usuarios de Apple: Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'La mejor app de escritorio: Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'El mejor para código: Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (descontinuado)', anchor: '#best-for-code-continue' },
         { label: 'Alternativas a Open WebUI', anchor: '#open-webui-alternatives' },
         { label: 'Autoalojado frente a nube', anchor: '#self-hosted-vs-cloud' },
         { label: 'Contexto regional', anchor: '#regional-context' },
@@ -2285,7 +2264,7 @@ schema: {
         { label: 'Fuentes', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `La presentación cubre 8 frontends para LLMs locales -- Open WebUI (más de ${st.es('open-webui', 'bare')} estrellas, RAG), la app de escritorio de Ollama, Enchanted UI (app nativa Apple), Jan AI (escritorio) y Continue.dev (código) -- con tabla comparativa de funciones, notas de licencia, guía de configuración, contexto regional de cumplimiento (UE/RGPD, Japón, China) y 5 errores comunes. Descarga el PDF como tarjeta de referencia de frontends para LLMs locales.`,
+      gammaDescription: `La presentación cubre 8 frontends para LLMs locales -- Open WebUI (más de ${st.es('open-webui', 'bare')} estrellas, RAG), la app de escritorio de Ollama, Enchanted UI (app nativa Apple), Jan AI (escritorio) y Continue.dev (código, descontinuado) -- con tabla comparativa de funciones, notas de licencia, guía de configuración, contexto regional de cumplimiento (UE/RGPD, Japón, China) y 5 errores comunes. Descarga el PDF como tarjeta de referencia de frontends para LLMs locales.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -2305,8 +2284,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Los 8 mejores frontends para LLMs locales: comparativa de funciones',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-es.webp',
-          imageCaption: 'Elige tu frontend para LLM local según el caso de uso: todas las opciones se conectan a la misma API de Ollama.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Tipo': 'App web (Docker/pip)', 'Ideal para': 'Funciones avanzadas, RAG, equipos', 'Tiempo de config.': '5 min (con Docker)', 'RAM necesaria': '12 GB+', 'Código abierto': 'Código visible (cláusula de marca)' },
             { 'Frontend': 'App de escritorio de Ollama', 'Tipo': 'App nativa (macOS/Windows)', 'Ideal para': 'Chat básico, sin instalar nada más', 'Tiempo de config.': '~2 min', 'RAM necesaria': '8 GB+', 'Código abierto': 'Sí (repo MIT)' },
@@ -2381,11 +2358,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: '¿Cómo usar Continue.dev para completar código?',
+          title: '¿Cómo usar Continue.dev para completar código? (descontinuado)',
           content: [
-            '**⚠️ Desarrollo detenido: ninguna versión desde el 19 de junio de 2026 (más de 5 meses). Este proyecto puede estar sin mantenimiento: compruébalo antes de depender de él.**',
+            '**⚠️ Continue.dev está descontinuado: la última versión, la 2.0.0, se publicó el 19 de junio de 2026 y el repositorio de GitHub es de solo lectura.**',
             '**Continue.dev convierte tu modelo Ollama local en sugerencias de código en línea dentro de VS Code o JetBrains: la configuración lleva 2 minutos y no requiere ninguna clave de API en la nube.** Cuando empiezas a escribir, Continue sugiere completados basados en tu modelo local.',
-            'Cursor [adquirió Continue](https://thenewstack.io/cursor-acquires-continue-coding/) en junio de 2026 y la última versión se publicó el 19 de junio de 2026: la extensión de VS Code y el plugin de JetBrains todavía se instalan y funcionan con un modelo Ollama local, pero no está prevista ninguna actualización más.',
+            'Cursor (hoy Grok Build) [adquirió Continue](https://thenewstack.io/cursor-acquires-continue-coding/) en junio de 2026 y la última versión se publicó el 19 de junio de 2026: la extensión de VS Code y el plugin de JetBrains todavía se instalan y funcionan con un modelo Ollama local, pero no está prevista ninguna actualización más.',
             '**Configuración (2 minutos):**',
             '1. Instala Continue desde el marketplace de VS Code.',
             '2. Apúntalo a tu instancia de Ollama (Config → Configure Continue → Add localhost:11434).',
@@ -2455,7 +2432,7 @@ schema: {
             '**No configurar Ollama primero como servicio en segundo plano.** Muchos usuarios nuevos intentan ejecutar varios frontends a la vez sin darse cuenta de que Ollama debe estar en ejecución. Configura Ollama primero (como servicio, con `ollama serve` en segundo plano) y luego añade el frontend que elijas.',
           ],
           callouts: [
-            { type: '⚠️ Advertencia', text: 'Ejecutar Open WebUI más la inferencia del modelo en 8 GB de RAM provoca con frecuencia cierres por falta de memoria. El mínimo para una experiencia fluida son 16 GB de RAM en total en el sistema: 12 GB para el modelo y 4 GB para el sistema operativo y Docker.' },
+            { type: '⚠️ Advertencia', text: 'Ejecutar Open WebUI más la inferencia del modelo en 8 GB de RAM provoca con frecuencia cierres por falta de memoria. Cuenta con un mínimo de 12 GB de RAM en total en el sistema; se recomiendan 16 GB (12 GB para el modelo y 4 GB para el sistema operativo y Docker).' },
           ],
         },
         faqSection: {
@@ -2500,7 +2477,7 @@ schema: {
             },
             {
               q: '¿Cuál es la interfaz de chat LLM local más ligera (menos RAM)?',
-              a: 'Los clientes nativos y las extensiones añaden la menor sobrecarga: la app de escritorio de Ollama, Enchanted UI, Page Assist y Continue.dev no tienen capa de Docker ni base de datos. La imagen slim de Docker de Open WebUI consume en reposo unos 300 MB según su documentación, y más cuando están activos RAG y los modelos de embeddings. Si la RAM es limitada, usa la app de escritorio de Ollama o Page Assist, Enchanted UI en dispositivos Apple o Continue.dev para código.',
+              a: 'Los clientes nativos y las extensiones añaden la menor sobrecarga: la app de escritorio de Ollama, Enchanted UI, Page Assist y Continue.dev no tienen capa de Docker ni base de datos. La imagen slim de Docker de Open WebUI consume en reposo unos 300 MB según su documentación, y más cuando están activos RAG y los modelos de embeddings. Si la RAM es limitada, usa la app de escritorio de Ollama o Page Assist o Enchanted UI en dispositivos Apple.',
             },
             {
               q: '¿Puedo usar estos frontends con LM Studio en lugar de Ollama?',
@@ -2526,9 +2503,8 @@ schema: {
             '[Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) -- Análisis detallado del RAG de Open WebUI y otras herramientas de LLM basadas en documentos.',
             '[Reseña de Cherry Studio](/es/local-llms/cherry-studio-ai-desktop-client) -- Cliente de escritorio multiproveedor gratuito con bases de conocimiento integradas y soporte MCP.',
             '[API local compatible con OpenAI para LLMs](/es/local-llms/local-llm-openai-compatible-api) -- Cómo usar la API directamente desde código.',
-            '[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) -- Configuración de Continue.dev e integraciones con VS Code.',
+            '[LLMs locales con VS Code y Cursor](/es/local-llms/local-llms-with-vscode-cursor) -- Integraciones con VS Code.',
             `[Directorio de software para LLMs locales](/es/directory) -- ${TOTAL_APP_COUNT} herramientas entre runtimes, apps de escritorio, RAG, programación y agentes, cada una con descripción, licencia y enlace.`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — versión en portugués de esta guía',
             '[Hollama](/es/power-local-llm/hollama-review) — Pequeña interfaz de chat de código abierto para Ollama y servidores compatibles con OpenAI: navegador, app de escritorio o Docker.',
             '[Ollama Client](/es/power-local-llm/ollama-client-review) — Extensión de navegador MIT gratuita para Chrome, Edge, Brave y Firefox que chatea con modelos locales de Ollama, LM Studio o llama.cpp, con archivos, RAG y búsqueda web opcional.',
             '[Alpaca](/es/power-local-llm/alpaca-review) — Cliente de chat de escritorio GNOME gratuito y de código abierto (GPL-3.0) para Ollama y APIs en la nube, instalado como Flatpak desde Flathub.',
@@ -2561,7 +2537,7 @@ schema: {
         'url': 'https://www.promptquorum.com/es/local-llms/best-local-llm-frontends',
         'inLanguage': 'es',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -2590,7 +2566,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'App de escritorio de Ollama', 'description': 'App nativa para macOS y Windows. Ideal para chat básico sin instalar nada más. ~2 min de configuración. 8 GB+ de RAM. Gratuita.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'App nativa iOS/macOS/visionOS. Ideal para usuarios de Apple que buscan un cliente de chat pulido; sin actualizaciones desde el 7 de julio de 2026. ~2 min de instalación (App Store). 8 GB+ de RAM. Gratuita y de código abierto (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': 'App de escritorio (Windows/macOS/Linux). Ideal para usuarios no técnicos y uso sin conexión. 3 min de configuración. 8 GB+ de RAM. Gratuita y de código abierto (Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'Extensión de VS Code. Ideal para completar código; desarrollo detenido en junio de 2026 tras la adquisición por Cursor. 2 min de configuración. 8 GB+ de RAM. Gratuita y de código abierto (Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'Extensión de VS Code. Para completar código; desarrollo detenido en junio de 2026 tras la adquisición por Cursor. 2 min de configuración. 8 GB+ de RAM. Gratuita y de código abierto (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'App web. Ideal para privacidad y personalización. 5 min de configuración. 8 GB+ de RAM. Gratuita; licencia comunitaria basada en Apache.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Bibliotecas de Python. Ideal para interfaces de ML personalizadas y dashboards. 5 min de configuración. 8 GB+ de RAM. Gratuitas y de código abierto (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen (antes Text-generation-webui)', 'description': 'Web (complejo). Ideal para experimentación avanzada. 15 min de configuración. 12 GB+ de RAM. Gratuito y de código abierto (AGPL-3.0).' },
@@ -2649,7 +2625,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿Cuál es la interfaz de chat LLM local más ligera (menos RAM)?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Los clientes nativos y las extensiones añaden la menor sobrecarga: la app de escritorio de Ollama, Enchanted UI, Page Assist y Continue.dev no tienen capa de Docker ni base de datos. La imagen slim de Docker de Open WebUI consume en reposo unos 300 MB según su documentación, y más cuando están activos RAG y los modelos de embeddings. Si la RAM es limitada, usa la app de escritorio de Ollama o Page Assist, Enchanted UI en dispositivos Apple o Continue.dev para código.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Los clientes nativos y las extensiones añaden la menor sobrecarga: la app de escritorio de Ollama, Enchanted UI, Page Assist y Continue.dev no tienen capa de Docker ni base de datos. La imagen slim de Docker de Open WebUI consume en reposo unos 300 MB según su documentación, y más cuando están activos RAG y los modelos de embeddings. Si la RAM es limitada, usa la app de escritorio de Ollama o Page Assist o Enchanted UI en dispositivos Apple.' }
           },
           {
             '@type': 'Question',
@@ -2682,7 +2658,6 @@ schema: {
       seoTitle: 'أفضل واجهات Ollama وLLM المحلية 2026: مقارنة 8 أدوات',
       intro: `الواجهة هي نافذة الدردشة التي تتعامل بها مع نموذج LLM المحلي -- يشغّل Ollama أو LM Studio النموذج، وتوفّر الواجهة تجربة الاستخدام المصقولة. يأتي Ollama نفسه الآن مع تطبيق دردشة مكتبي أساسي لأنظمة macOS وWindows، لذا تضيف الواجهة المستقلة في الغالب RAG أو الوصول متعدد المستخدمين أو تطبيقات الجوال أو أدوات البرمجة. يملك Open WebUI أكثر الميزات (RAG، متعددة الوسائط، متعددة المستخدمين) وأكثر من ${st.ar('open-webui', 'bare')} نجمة على GitHub، وEnchanted UI تطبيق أصلي لأنظمة macOS وiOS وvisionOS، وJan AI يغطي الاستخدام المكتبي دون اتصال على Windows وmacOS وLinux. يقارن هذا الدليل 8 واجهات حسب الميزات وزمن الإعداد والترخيص وحالة الاستخدام.`,
       metaDescription: `قارن 8 واجهات لـ Ollama: Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة، RAG)، تطبيق Ollama المكتبي، Enchanted UI، Jan AI (دون اتصال). التراخيص ودليل الإعداد.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-ar.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -2698,7 +2673,7 @@ schema: {
         { label: 'الأفضل عموماً: Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'لمستخدمي Apple: Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'أفضل تطبيق مكتبي: Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'للبرمجة: Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (متوقف)', anchor: '#best-for-code-continue' },
         { label: 'بدائل Open WebUI', anchor: '#open-webui-alternatives' },
         { label: 'الاستضافة الذاتية أم السحابة', anchor: '#self-hosted-vs-cloud' },
         { label: 'السياق الإقليمي', anchor: '#regional-context' },
@@ -2708,7 +2683,7 @@ schema: {
         { label: 'المصادر', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `يغطي العرض التقديمي أدناه 8 واجهات لنماذج LLM المحلية -- Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة، RAG)، وتطبيق Ollama المكتبي، وEnchanted UI (تطبيق Apple أصلي)، وJan AI (مكتبي)، وContinue.dev (للبرمجة) -- مع جدول مقارنة للميزات، وملاحظات التراخيص، ودليل الإعداد، وسياق الامتثال الإقليمي (الاتحاد الأوروبي/GDPR واليابان والصين)، و5 أخطاء شائعة. حمّل ملف PDF كبطاقة مرجعية لواجهات نماذج LLM المحلية.`,
+      gammaDescription: `يغطي العرض التقديمي أدناه 8 واجهات لنماذج LLM المحلية -- Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة، RAG)، وتطبيق Ollama المكتبي، وEnchanted UI (تطبيق Apple أصلي)، وJan AI (مكتبي)، وContinue.dev (للبرمجة، توقف تطويره) -- مع جدول مقارنة للميزات، وملاحظات التراخيص، ودليل الإعداد، وسياق الامتثال الإقليمي (الاتحاد الأوروبي/GDPR واليابان والصين)، و5 أخطاء شائعة. حمّل ملف PDF كبطاقة مرجعية لواجهات نماذج LLM المحلية.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -2728,8 +2703,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'أفضل 8 واجهات لنماذج LLM المحلية: مقارنة الميزات',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-ar.webp',
-          imageCaption: 'اختر واجهتك لنموذج LLM المحلي حسب حالة الاستخدام -- تتصل جميع الخيارات بنفس واجهة API من Ollama.',
           rows: [
             { 'الواجهة': 'Open WebUI', 'النوع': 'تطبيق ويب (Docker/pip)', 'الأنسب لـ': 'الميزات الغنية، RAG، الفرق', 'زمن الإعداد': '5 دقائق (مع Docker)', 'الذاكرة المطلوبة': '12 GB+', 'مفتوح المصدر': 'مصدر متاح (بند العلامة التجارية)' },
             { 'الواجهة': 'تطبيق Ollama المكتبي', 'النوع': 'تطبيق أصلي (macOS/Windows)', 'الأنسب لـ': 'دردشة أساسية دون تثبيت إضافي', 'زمن الإعداد': '~2 دقيقة', 'الذاكرة المطلوبة': '8 GB+', 'مفتوح المصدر': 'نعم (مستودع MIT)' },
@@ -2804,11 +2777,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: 'كيف تستخدم Continue.dev لإكمال الكود؟',
+          title: 'كيف تستخدم Continue.dev لإكمال الكود؟ (متوقف)',
           content: [
-            '**⚠️ توقف التطوير: لا إصدارات منذ 19 يونيو 2026 (أكثر من 5 أشهر). قد يكون هذا المشروع غير مُصان -- تحقق قبل الاعتماد عليه.**',
+            '**⚠️ توقف مشروع Continue.dev: صدر الإصدار الأخير 2.0.0 في 19 يونيو 2026، ومستودع GitHub للقراءة فقط.**',
             '**يحوّل Continue.dev نموذج Ollama المحلي إلى اقتراحات كود سطرية داخل VS Code أو JetBrains -- يستغرق الإعداد دقيقتين ولا يتطلب أي مفتاح API سحابي.** عندما تبدأ الكتابة، يقترح Continue إكمالات مبنية على نموذجك المحلي.',
-            'استحوذت Cursor على [Continue](https://thenewstack.io/cursor-acquires-continue-coding/) في يونيو 2026 وصدر آخر إصدار في 19 يونيو 2026 -- ما زال امتداد VS Code وإضافة JetBrains يُثبَّتان ويعملان مع نموذج Ollama محلي، لكن لا تحديثات أخرى مخطط لها.',
+            'استحوذت Cursor (Grok Build حاليًا) على [Continue](https://thenewstack.io/cursor-acquires-continue-coding/) في يونيو 2026 وصدر آخر إصدار في 19 يونيو 2026 -- ما زال امتداد VS Code وإضافة JetBrains يُثبَّتان ويعملان مع نموذج Ollama محلي، لكن لا تحديثات أخرى مخطط لها.',
             '**الإعداد (دقيقتان):**',
             '1. ثبّت Continue من سوق VS Code.',
             '2. وجّهه إلى مثيل Ollama لديك (Config → Configure Continue → Add localhost:11434).',
@@ -2878,7 +2851,7 @@ schema: {
             '**عدم تهيئة Ollama كخدمة خلفية أولاً.** يحاول كثير من المستخدمين الجدد تشغيل عدة واجهات في آن واحد دون إدراك أن Ollama يجب أن يكون قيد التشغيل. هيّئ Ollama أولاً (كخدمة عبر `ollama serve` في الخلفية) ثم أضف الواجهة التي اخترتها.',
           ],
           callouts: [
-            { type: '⚠️ تحذير', text: 'تشغيل Open WebUI مع استدلال النموذج على ذاكرة 8 GB RAM يسبب غالباً أعطال نفاد الذاكرة. الحد الأدنى لتجربة سلسة هو 16 GB من RAM الإجمالي للنظام -- 12 GB للنموذج و4 GB لنظام التشغيل وDocker.' },
+            { type: '⚠️ تحذير', text: 'تشغيل Open WebUI مع استدلال النموذج على ذاكرة 8 GB RAM يسبب غالباً أعطال نفاد الذاكرة. خطط لحد أدنى 12 GB من إجمالي RAM للنظام، ويُنصح بـ 16 GB (منها 12 GB للنموذج و4 GB لنظام التشغيل وDocker).' },
           ],
         },
         faqSection: {
@@ -2923,7 +2896,7 @@ schema: {
             },
             {
               q: 'ما أخف واجهة دردشة LLM محلية (أقل استهلاك لـ RAM)؟',
-              a: 'تضيف التطبيقات الأصلية والعملاء القائمون على الامتدادات أقل عبء: تطبيق Ollama المكتبي وEnchanted UI وPage Assist وContinue.dev لا تحتاج إلى طبقة Docker أو قاعدة بيانات. تستهلك صورة Open WebUI المصغّرة على Docker نحو 300 MB في وضع الخمول وفق وثائقه، وتستخدم أكثر عند تفعيل RAG ونماذج التضمين. إذا كانت RAM محدودة، فاستخدم تطبيق Ollama المكتبي أو Page Assist، أو Enchanted UI على أجهزة Apple، أو Continue.dev للكود.',
+              a: 'تضيف التطبيقات الأصلية والعملاء القائمون على الامتدادات أقل عبء: تطبيق Ollama المكتبي وEnchanted UI وPage Assist وContinue.dev لا تحتاج إلى طبقة Docker أو قاعدة بيانات. تستهلك صورة Open WebUI المصغّرة على Docker نحو 300 MB في وضع الخمول وفق وثائقه، وتستخدم أكثر عند تفعيل RAG ونماذج التضمين. إذا كانت RAM محدودة، فاستخدم تطبيق Ollama المكتبي أو Page Assist، أو Enchanted UI على أجهزة Apple.',
             },
             {
               q: 'هل يمكنني استخدام هذه الواجهات مع LM Studio بدلاً من Ollama؟',
@@ -2949,9 +2922,8 @@ schema: {
             '[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) -- تحليل معمّق لـ RAG في Open WebUI وأدوات LLM الأخرى المعتمدة على المستندات.',
             '[مراجعة Cherry Studio](/ar/local-llms/cherry-studio-ai-desktop-client) -- عميل مكتبي مجاني متعدد المزودين مع قواعد معرفة مدمجة ودعم MCP.',
             '[API محلي متوافق مع OpenAI لنماذج LLM](/ar/local-llms/local-llm-openai-compatible-api) -- كيفية استخدام الـ API مباشرة من الكود.',
-            '[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) -- إعداد Continue.dev وتكاملات VS Code.',
+            '[نماذج LLM المحلية مع VS Code وCursor](/ar/local-llms/local-llms-with-vscode-cursor) -- تكاملات VS Code.',
             `[دليل برامج LLM المحلية](/ar/directory) -- ${TOTAL_APP_COUNT} أداة عبر بيئات التشغيل والتطبيقات المكتبية وRAG والبرمجة والوكلاء، لكل منها وصف وترخيص ورابط.`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — النسخة البرتغالية من هذا الدليل',
             '[Hollama](/ar/power-local-llm/hollama-review) — واجهة محادثة صغيرة مفتوحة المصدر لخوادم Ollama والمتوافقة مع OpenAI، في المتصفح أو كتطبيق مكتبي أو عبر Docker.',
             '[Ollama Client](/ar/power-local-llm/ollama-client-review) — إضافة مجانية بترخيص MIT لـ Chrome وEdge وBrave وFirefox تدردش مع نماذج محلية من Ollama أو LM Studio أو llama.cpp مع ملفات وRAG وبحث ويب اختياري.',
             '[Alpaca](/ar/power-local-llm/alpaca-review) — عميل محادثة مكتبي مجاني ومفتوح المصدر (GPL-3.0) لبيئة GNOME يعمل مع Ollama وواجهات API السحابية، ويُثبَّت بصيغة Flatpak من Flathub.',
@@ -2984,7 +2956,7 @@ schema: {
         'description': `أفضل واجهات الدردشة لنماذج LLM المحلية في 2026: Open WebUI (أكثر من ${st.ar('open-webui', 'bare')} نجمة)، تطبيق Ollama المكتبي، Enchanted UI (تطبيق Apple أصلي)، Jan AI (دون اتصال). مقارنة ودليل إعداد.`,
         'url': 'https://www.promptquorum.com/ar/local-llms/best-local-llm-frontends',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -3013,7 +2985,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'تطبيق Ollama المكتبي', 'description': 'تطبيق أصلي لأنظمة macOS وWindows. الأنسب للدردشة الأساسية دون تثبيت أي شيء إضافي. إعداد في ~2 دقيقة. ذاكرة 8 GB+ RAM. مجاني.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'تطبيق أصلي لأنظمة iOS وmacOS وvisionOS. الأنسب لمستخدمي Apple الراغبين بعميل دردشة متقن؛ لا تحديث منذ 7 يوليو 2026. تثبيت في ~2 دقيقة (App Store). ذاكرة 8 GB+ RAM. مجاني ومفتوح المصدر (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': 'تطبيق مكتبي (Windows/macOS/Linux). الأنسب للمستخدمين غير التقنيين والعمل دون اتصال. إعداد في 3 دقائق. ذاكرة 8 GB+ RAM. مجاني ومفتوح المصدر (Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'امتداد VS Code. الأنسب لإكمال الكود؛ توقف التطوير في يونيو 2026 بعد استحواذ Cursor. إعداد في دقيقتين. ذاكرة 8 GB+ RAM. مجاني ومفتوح المصدر (Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'امتداد VS Code. لإكمال الكود؛ توقف التطوير في يونيو 2026 بعد استحواذ Cursor. إعداد في دقيقتين. ذاكرة 8 GB+ RAM. مجاني ومفتوح المصدر (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'تطبيق ويب. الأنسب للخصوصية والتخصيص. إعداد في 5 دقائق. ذاكرة 8 GB+ RAM. مجاني؛ ترخيص مجتمعي مبني على Apache.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'مكتبات Python. الأنسب للواجهات المخصصة ولوحات المعلومات. إعداد في 5 دقائق. ذاكرة 8 GB+ RAM. مجانية ومفتوحة المصدر (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen (سابقاً Text-generation-webui)', 'description': 'ويب (معقّد). الأنسب للتجريب المتقدم. إعداد في 15 دقيقة. ذاكرة 12 GB+ RAM. مجاني ومفتوح المصدر (AGPL-3.0).' },
@@ -3072,7 +3044,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'ما أخف واجهة دردشة LLM محلية (أقل استهلاك لـ RAM)؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'تضيف التطبيقات الأصلية والعملاء القائمون على الامتدادات أقل عبء: تطبيق Ollama المكتبي وEnchanted UI وPage Assist وContinue.dev لا تحتاج إلى طبقة Docker أو قاعدة بيانات. تستهلك صورة Open WebUI المصغّرة على Docker نحو 300 MB في وضع الخمول وفق وثائقه، وتستخدم أكثر عند تفعيل RAG ونماذج التضمين. إذا كانت RAM محدودة، فاستخدم تطبيق Ollama المكتبي أو Page Assist، أو Enchanted UI على أجهزة Apple، أو Continue.dev للكود.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'تضيف التطبيقات الأصلية والعملاء القائمون على الامتدادات أقل عبء: تطبيق Ollama المكتبي وEnchanted UI وPage Assist وContinue.dev لا تحتاج إلى طبقة Docker أو قاعدة بيانات. تستهلك صورة Open WebUI المصغّرة على Docker نحو 300 MB في وضع الخمول وفق وثائقه، وتستخدم أكثر عند تفعيل RAG ونماذج التضمين. إذا كانت RAM محدودة، فاستخدم تطبيق Ollama المكتبي أو Page Assist، أو Enchanted UI على أجهزة Apple.' }
           },
           {
             '@type': 'Question',
@@ -3105,7 +3077,6 @@ schema: {
       seoTitle: 'Melhores frontends Ollama e LLMs locais 2026: 8 comparados',
       intro: `Um frontend é a interface de chat do seu LLM local: o Ollama ou o LM Studio executa o modelo, e o frontend oferece a interface visual. O próprio Ollama agora inclui um app de chat básico para macOS e Windows, então um frontend separado serve principalmente para RAG, acesso multiusuário, apps móveis ou ferramentas de programação. O Open WebUI tem mais recursos (RAG, multimodal, multiusuário) e mais de ${st.pt('open-webui', 'bare')} estrelas no GitHub, o Enchanted UI é um app nativo para macOS/iOS/visionOS e o Jan AI cobre o uso offline no desktop em Windows, macOS e Linux. Este guia compara 8 frontends por recursos, tempo de configuração, licença e caso de uso.`,
       metaDescription: `Compare 8 frontends para Ollama: Open WebUI (${st.pt('open-webui', 'k')} estrelas, RAG), app do Ollama, Enchanted UI (app Apple nativo), Jan AI (offline). Licenças e guia.`,
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-pt.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -3121,7 +3092,7 @@ schema: {
         { label: 'Melhor no geral: Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Melhor para usuários Apple: Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: 'Melhor app desktop: Jan AI', anchor: '#best-desktop-jan' },
-        { label: 'Melhor para código: Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (descontinuado)', anchor: '#best-for-code-continue' },
         { label: 'Alternativas ao Open WebUI', anchor: '#open-webui-alternatives' },
         { label: 'Comparativo: auto-hospedado ou nuvem', anchor: '#self-hosted-vs-cloud' },
         { label: 'Contexto regional', anchor: '#regional-context' },
@@ -3131,7 +3102,7 @@ schema: {
         { label: 'Fontes', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `A apresentação abaixo cobre 8 frontends para LLMs locais -- Open WebUI (mais de ${st.pt('open-webui', 'bare')} estrelas, RAG), o app desktop do Ollama, Enchanted UI (app Apple nativo), Jan AI (desktop), Continue.dev (código) -- com tabela comparativa de recursos, notas sobre licenças, guia de configuração, contexto regional de conformidade (Brasil/LGPD, UE/RGPD) e 5 erros comuns. Baixe o PDF como cartão de referência de frontends para LLMs locais.`,
+      gammaDescription: `A apresentação abaixo cobre 8 frontends para LLMs locais -- Open WebUI (mais de ${st.pt('open-webui', 'bare')} estrelas, RAG), o app desktop do Ollama, Enchanted UI (app Apple nativo), Jan AI (desktop), Continue.dev (código, descontinuado) -- com tabela comparativa de recursos, notas sobre licenças, guia de configuração, contexto regional de conformidade (Brasil/LGPD, UE/RGPD) e 5 erros comuns. Baixe o PDF como cartão de referência de frontends para LLMs locais.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -3151,8 +3122,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: 'Os 8 principais frontends para LLMs locais: comparativo de recursos',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-pt.webp',
-          imageCaption: 'Escolha seu frontend para LLM local pelo caso de uso -- todas as opções se conectam à mesma API do Ollama.',
           rows: [
             { 'Frontend': 'Open WebUI', 'Tipo': 'App web (Docker/pip)', 'Ideal para': 'Muitos recursos, RAG, equipes', 'Tempo de setup': '5 min (com Docker)', 'RAM necessária': '12 GB+', 'Código aberto': 'Código disponível (cláusula de marca)' },
             { 'Frontend': 'App desktop do Ollama', 'Tipo': 'App nativo (macOS/Windows)', 'Ideal para': 'Chat básico, sem instalar nada extra', 'Tempo de setup': '~2 min', 'RAM necessária': '8 GB+', 'Código aberto': 'Sim (repositório MIT)' },
@@ -3227,11 +3196,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: 'Como usar o Continue.dev para completar código?',
+          title: 'Como usar o Continue.dev para completar código? (descontinuado)',
           content: [
-            '**⚠️ Desenvolvimento parado: nenhuma versão desde 19 de junho de 2026 (há mais de 5 meses). Este projeto pode estar sem manutenção -- verifique antes de depender dele.**',
+            '**⚠️ O Continue.dev foi descontinuado: a versão final 2.0.0 saiu em 19 de junho de 2026 e o repositório no GitHub é somente leitura.**',
             '**O Continue.dev transforma o seu modelo Ollama local em sugestões de código em linha dentro do VS Code ou do JetBrains -- a configuração leva 2 minutos e não exige chave de API na nuvem.** Quando você começa a digitar, o Continue sugere complementos com base no seu modelo local.',
-            'A Cursor [adquiriu o Continue](https://thenewstack.io/cursor-acquires-continue-coding/) em junho de 2026 e a última versão saiu em 19 de junho de 2026 -- a extensão do VS Code e o plugin do JetBrains ainda instalam e funcionam com um modelo Ollama local, mas não há novas atualizações previstas.',
+            'A Cursor (hoje Grok Build) [adquiriu o Continue](https://thenewstack.io/cursor-acquires-continue-coding/) em junho de 2026 e a última versão saiu em 19 de junho de 2026 -- a extensão do VS Code e o plugin do JetBrains ainda instalam e funcionam com um modelo Ollama local, mas não há novas atualizações previstas.',
             '**Configuração (2 minutos):**',
             '1. Instale o Continue pelo marketplace do VS Code.',
             '2. Aponte para a sua instância do Ollama (Config → Configure Continue → Add localhost:11434).',
@@ -3299,7 +3268,7 @@ schema: {
             '**Não configurar o Ollama como serviço em segundo plano antes.** Muitos iniciantes tentam rodar vários frontends ao mesmo tempo sem perceber que o Ollama precisa estar em execução. Configure o Ollama primeiro (como serviço, com `ollama serve` em segundo plano) e só depois adicione o frontend escolhido.',
           ],
           callouts: [
-            { type: '⚠️ Aviso', text: 'Rodar o Open WebUI mais a inferência do modelo com 8 GB de RAM costuma causar travamentos por falta de memória. O mínimo para uma experiência fluida é 16 GB de RAM no sistema -- 12 GB para o modelo e 4 GB para o sistema operacional e o Docker.' },
+            { type: '⚠️ Aviso', text: 'Rodar o Open WebUI mais a inferência do modelo com 8 GB de RAM costuma causar travamentos por falta de memória. Considere no mínimo 12 GB de RAM no sistema; o recomendado são 16 GB (12 GB para o modelo e 4 GB para o sistema operacional e o Docker).' },
           ],
         },
         faqSection: {
@@ -3344,7 +3313,7 @@ schema: {
             },
             {
               q: 'Qual é a interface de chat LLM local mais leve (menos RAM)?',
-              a: 'Clientes nativos e baseados em extensão acrescentam menos sobrecarga: o app desktop do Ollama, o Enchanted UI, o Page Assist e o Continue.dev não têm camada de Docker nem de banco de dados. A imagem Docker slim do Open WebUI fica em cerca de 300 MB em repouso, segundo a documentação, e usa mais quando o RAG e os modelos de embedding estão ativos. Se a RAM for limitada, use o app desktop do Ollama ou o Page Assist, o Enchanted UI em dispositivos Apple ou o Continue.dev para código.',
+              a: 'Clientes nativos e baseados em extensão acrescentam menos sobrecarga: o app desktop do Ollama, o Enchanted UI, o Page Assist e o Continue.dev não têm camada de Docker nem de banco de dados. A imagem Docker slim do Open WebUI fica em cerca de 300 MB em repouso, segundo a documentação, e usa mais quando o RAG e os modelos de embedding estão ativos. Se a RAM for limitada, use o app desktop do Ollama ou o Page Assist ou o Enchanted UI em dispositivos Apple.',
             },
             {
               q: 'Posso usar esses frontends com o LM Studio em vez do Ollama?',
@@ -3370,7 +3339,7 @@ schema: {
             '[Melhores ferramentas de RAG local](/pt/local-llms/best-local-rag-tools) -- Aprofundamento no RAG do Open WebUI e em outras ferramentas de LLM baseadas em documentos.',
             '[Análise do Cherry Studio](/pt/local-llms/cherry-studio-ai-desktop-client) -- Cliente desktop gratuito e multiprovedor, com bases de conhecimento integradas e suporte a MCP.',
             '[API local de LLM compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- Como usar a API diretamente do código.',
-            '[LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- Configuração do Continue.dev e integrações com o VS Code.',
+            '[LLMs locais com VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- Integrações com o VS Code.',
             `[Diretório de software para LLMs locais](/pt/directory) -- ${TOTAL_APP_COUNT} ferramentas entre runtimes, apps desktop, RAG, programação e agentes, cada uma com descrição, licença e link.`,
             '[Best Local LLM Frontends (English)](/local-llms/best-local-llm-frontends) — versão em inglês deste guia',
             '[Hollama](/pt/power-local-llm/hollama-review) — Pequena interface de chat de código aberto para Ollama e servidores compatíveis com OpenAI: navegador, app de desktop ou Docker.',
@@ -3405,7 +3374,7 @@ schema: {
         'url': 'https://www.promptquorum.com/pt/local-llms/best-local-llm-frontends',
         'inLanguage': 'pt-BR',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -3434,7 +3403,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'App desktop do Ollama', 'description': 'App nativo para macOS e Windows. Ideal para chat básico sem instalar nada extra. ~2 min de configuração. 8 GB+ de RAM. Gratuito.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': 'App nativo para iOS/macOS/visionOS. Ideal para usuários Apple que querem um cliente de chat refinado; sem atualização desde 7 de julho de 2026. ~2 min de instalação (App Store). 8 GB+ de RAM. Gratuito e de código aberto (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': 'App desktop (Windows/macOS/Linux). Ideal para usuários não técnicos e uso offline. 3 min de configuração. 8 GB+ de RAM. Gratuito e de código aberto (Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'Extensão do VS Code. Ideal para completar código; desenvolvimento parado em junho de 2026 após a aquisição pela Cursor. 2 min de configuração. 8 GB+ de RAM. Gratuito e de código aberto (Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'Extensão do VS Code. Para completar código; desenvolvimento parado em junho de 2026 após a aquisição pela Cursor. 2 min de configuração. 8 GB+ de RAM. Gratuito e de código aberto (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': 'App web. Ideal para privacidade e personalização. 5 min de configuração. 8 GB+ de RAM. Gratuito; licença da comunidade com base Apache.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Bibliotecas Python. Ideal para interfaces de ML personalizadas e dashboards. 5 min de configuração. 8 GB+ de RAM. Gratuito e de código aberto (Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen (antigo Text-generation-webui)', 'description': 'Web (complexo). Ideal para experimentação avançada. 15 min de configuração. 12 GB+ de RAM. Gratuito e de código aberto (AGPL-3.0).' },
@@ -3493,7 +3462,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Qual é a interface de chat LLM local mais leve (menos RAM)?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Clientes nativos e baseados em extensão acrescentam menos sobrecarga: o app desktop do Ollama, o Enchanted UI, o Page Assist e o Continue.dev não têm camada de Docker nem de banco de dados. A imagem Docker slim do Open WebUI fica em cerca de 300 MB em repouso, segundo a documentação, e usa mais quando o RAG e os modelos de embedding estão ativos. Se a RAM for limitada, use o app desktop do Ollama ou o Page Assist, o Enchanted UI em dispositivos Apple ou o Continue.dev para código.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Clientes nativos e baseados em extensão acrescentam menos sobrecarga: o app desktop do Ollama, o Enchanted UI, o Page Assist e o Continue.dev não têm camada de Docker nem de banco de dados. A imagem Docker slim do Open WebUI fica em cerca de 300 MB em repouso, segundo a documentação, e usa mais quando o RAG e os modelos de embedding estão ativos. Se a RAM for limitada, use o app desktop do Ollama ou o Page Assist ou o Enchanted UI em dispositivos Apple.' }
           },
           {
             '@type': 'Question',
@@ -3526,7 +3495,6 @@ schema: {
       seoTitle: 'Ollama 프론트엔드 8종 비교 2026: Open WebUI 외',
       intro: `프론트엔드는 로컬 LLM을 위한 채팅 인터페이스입니다. Ollama 또는 LM Studio가 모델을 실행하고, 프론트엔드는 다듬어진 UI를 제공합니다. Ollama 자체도 이제 macOS와 Windows용 기본 데스크톱 채팅 앱을 제공하므로, 별도 프론트엔드는 주로 RAG, 다중 사용자 접근, 모바일 앱, 코딩 도구를 추가할 때 의미가 있습니다. Open WebUI는 기능이 가장 많고(RAG, 멀티모달, 다중 사용자) GitHub 스타가 ${st.ko('open-webui', 'bare')}개 이상이며, Enchanted UI는 네이티브 macOS/iOS/visionOS 앱이고, Jan AI는 Windows, macOS, Linux에서 오프라인 데스크톱 사용을 지원합니다. 이 가이드는 8개 프론트엔드를 기능, 설정 시간, 라이선스, 용도별로 비교합니다.`,
       metaDescription: 'Open WebUI(RAG), Ollama 데스크톱 앱, Enchanted UI, Jan AI 등 로컬 LLM 프론트엔드 8종을 기능, 라이선스, 설정 시간으로 비교합니다.',
-      heroImage: '/images/best-local-llm-frontends-frontend-selection-hero-ko.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-23',
       next_refresh_due: '2027-06-12',
@@ -3542,7 +3510,7 @@ schema: {
         { label: '종합 최고: Open WebUI', anchor: '#best-overall-open-webui' },
         { label: 'Apple 사용자 추천: Enchanted UI', anchor: '#best-for-speed-enchanted' },
         { label: '데스크톱 앱 추천: Jan AI', anchor: '#best-desktop-jan' },
-        { label: '코딩용: Continue.dev', anchor: '#best-for-code-continue' },
+        { label: 'Continue.dev (개발 중단)', anchor: '#best-for-code-continue' },
         { label: 'Open WebUI 대안', anchor: '#open-webui-alternatives' },
         { label: '셀프 호스팅과 클라우드 비교', anchor: '#self-hosted-vs-cloud' },
         { label: '지역별 맥락', anchor: '#regional-context' },
@@ -3552,7 +3520,7 @@ schema: {
         { label: '출처', anchor: '#sources' },
       ],
       gammaEmbedUrl: '/presentations/best-local-llm-frontends-static.html',
-      gammaDescription: `아래 슬라이드 덱은 로컬 LLM 프론트엔드 8종 -- Open WebUI(GitHub 스타 ${st.ko('open-webui', 'bare')}개 이상, RAG), Ollama 데스크톱 앱, Enchanted UI(네이티브 Apple 앱), Jan AI(데스크톱), Continue.dev(코딩) -- 을 다루며, 기능 비교표, 라이선스 안내, 설정 가이드, 지역별 규정 준수 맥락(EU/GDPR, 일본, 중국), 흔한 실수 5가지를 포함합니다. PDF를 로컬 LLM 프론트엔드 참고 카드로 내려받으십시오.`,
+      gammaDescription: `아래 슬라이드 덱은 로컬 LLM 프론트엔드 8종 -- Open WebUI(GitHub 스타 ${st.ko('open-webui', 'bare')}개 이상, RAG), Ollama 데스크톱 앱, Enchanted UI(네이티브 Apple 앱), Jan AI(데스크톱), Continue.dev(코딩, 개발 중단) -- 을 다루며, 기능 비교표, 라이선스 안내, 설정 가이드, 지역별 규정 준수 맥락(EU/GDPR, 일본, 중국), 흔한 실수 5가지를 포함합니다. PDF를 로컬 LLM 프론트엔드 참고 카드로 내려받으십시오.`,
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -3572,8 +3540,6 @@ schema: {
         topFrontends: {
           id: 'top-8-frontends',
           title: '상위 8개 로컬 LLM 프론트엔드: 기능 비교',
-          image: '/images/best-local-llm-frontends-frontend-selection-hero-ko.webp',
-          imageCaption: '용도에 맞춰 로컬 LLM 프론트엔드를 고르십시오 -- 모든 옵션이 동일한 Ollama API에 연결됩니다.',
           rows: [
             { '프론트엔드': 'Open WebUI', '유형': '웹 앱(Docker/pip)', '추천 용도': '다기능, RAG, 팀', '설정 시간': '5분(Docker 사용 시)', '필요 RAM': '12 GB+', '오픈소스 여부': '소스 공개(브랜딩 조항)' },
             { '프론트엔드': 'Ollama 데스크톱 앱', '유형': '네이티브 앱(macOS/Windows)', '추천 용도': '기본 채팅, 추가 설치 불필요', '설정 시간': '약 2분', '필요 RAM': '8 GB+', '오픈소스 여부': '예(MIT 저장소)' },
@@ -3648,11 +3614,11 @@ schema: {
         },
         continueDev: {
           id: 'best-for-code-continue',
-          title: '코드 완성에 Continue.dev를 어떻게 사용합니까?',
+          title: '코드 완성에 Continue.dev를 어떻게 사용합니까? (개발 중단)',
           content: [
-            '**⚠️ 개발 중단: 2026년 6월 19일 이후 릴리스 없음(5개월 이상). 이 프로젝트는 유지보수가 중단되었을 수 있습니다 -- 사용하기 전에 확인하십시오.**',
+            '**⚠️ Continue.dev는 개발이 중단되었습니다. 최종 버전 2.0.0은 2026년 6월 19일에 출시되었으며 GitHub 저장소는 읽기 전용입니다.**',
             '**Continue.dev는 로컬 Ollama 모델을 VS Code 또는 JetBrains의 인라인 코드 제안으로 바꿔 줍니다 -- 설정에 2분이 걸리고 클라우드 API 키가 필요 없습니다.** 코드를 입력하기 시작하면 Continue가 로컬 모델을 바탕으로 완성안을 제안합니다.',
-            '2026년 6월 Cursor가 [Continue를 인수](https://thenewstack.io/cursor-acquires-continue-coding/)했고 마지막 릴리스는 2026년 6월 19일에 나왔습니다 -- VS Code 확장 프로그램과 JetBrains 플러그인은 여전히 설치되고 로컬 Ollama 모델과 동작하지만, 추가 업데이트 계획은 없습니다.',
+            '2026년 6월 Cursor (현 Grok Build)가 [Continue를 인수](https://thenewstack.io/cursor-acquires-continue-coding/)했고 마지막 릴리스는 2026년 6월 19일에 나왔습니다 -- VS Code 확장 프로그램과 JetBrains 플러그인은 여전히 설치되고 로컬 Ollama 모델과 동작하지만, 추가 업데이트 계획은 없습니다.',
             '**설정(2분):**',
             '1. VS Code 마켓플레이스에서 Continue를 설치합니다.',
             '2. Ollama 인스턴스를 지정합니다(Config → Configure Continue → Add localhost:11434).',
@@ -3722,7 +3688,7 @@ schema: {
             '**Ollama를 먼저 백그라운드 서비스로 설정하지 않는 것.** 많은 신규 사용자가 Ollama가 실행 중이어야 한다는 점을 모른 채 여러 프론트엔드를 동시에 실행하려 합니다. 먼저 Ollama를 설정하고(백그라운드에서 `ollama serve`로 서비스 실행), 그다음 선택한 프론트엔드를 추가하십시오.',
           ],
           callouts: [
-            { type: '⚠️ 경고', text: 'RAM 8 GB에서 Open WebUI와 모델 추론을 함께 실행하면 메모리 부족으로 자주 종료됩니다. 원활하게 쓰려면 시스템 RAM이 합계 16 GB 이상이어야 합니다 -- 모델에 12 GB, OS와 Docker에 4 GB입니다.' },
+            { type: '⚠️ 경고', text: 'RAM 8 GB에서 Open WebUI와 모델 추론을 함께 실행하면 메모리 부족으로 자주 종료됩니다. 시스템 RAM은 합계 최소 12 GB가 필요하며 16 GB를 권장합니다(모델에 12 GB, OS와 Docker에 4 GB).' },
           ],
         },
         faqSection: {
@@ -3767,7 +3733,7 @@ schema: {
             },
             {
               q: '가장 가벼운 로컬 LLM 채팅 UI는 무엇입니까 (RAM 사용량 최소)?',
-              a: '네이티브 및 확장 프로그램 기반 클라이언트가 오버헤드가 가장 적습니다. Ollama 데스크톱 앱, Enchanted UI, Page Assist, Continue.dev에는 Docker나 데이터베이스 계층이 없습니다. Open WebUI의 slim Docker 이미지는 문서에 따르면 유휴 상태에서 약 300 MB를 쓰며, RAG와 임베딩 모델이 활성화되면 더 많이 씁니다. RAM이 부족하다면 Ollama 데스크톱 앱이나 Page Assist, Apple 기기에서는 Enchanted UI, 코딩에는 Continue.dev를 사용하십시오.',
+              a: '네이티브 및 확장 프로그램 기반 클라이언트가 오버헤드가 가장 적습니다. Ollama 데스크톱 앱, Enchanted UI, Page Assist, Continue.dev에는 Docker나 데이터베이스 계층이 없습니다. Open WebUI의 slim Docker 이미지는 문서에 따르면 유휴 상태에서 약 300 MB를 쓰며, RAG와 임베딩 모델이 활성화되면 더 많이 씁니다. RAM이 부족하다면 Ollama 데스크톱 앱이나 Page Assist, Apple 기기에서는 Enchanted UI를 사용하십시오.',
             },
             {
               q: 'Ollama 대신 LM Studio와 이 프론트엔드를 함께 쓸 수 있습니까?',
@@ -3793,9 +3759,8 @@ schema: {
             '[최고의 로컬 RAG 도구](/ko/local-llms/best-local-rag-tools) -- Open WebUI RAG와 기타 문서 기반 LLM 도구 심층 분석.',
             '[Cherry Studio 리뷰](/ko/local-llms/cherry-studio-ai-desktop-client) -- 지식 베이스와 MCP를 지원하는 무료 다중 공급자 데스크톱 클라이언트.',
             '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 코드에서 API를 직접 사용하는 방법.',
-            '[VS Code 및 Cursor와 함께 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor) -- Continue.dev와 VS Code 연동 설정.',
+            '[VS Code 및 Cursor와 함께 쓰는 로컬 LLM](/ko/local-llms/local-llms-with-vscode-cursor) -- VS Code 연동 설정.',
             `[로컬 LLM 소프트웨어 디렉터리](/ko/directory) -- 런타임, 데스크톱 앱, RAG, 코딩, 에이전트 전반의 도구 ${TOTAL_APP_COUNT}개를 설명, 라이선스, 링크와 함께 정리했습니다.`,
-            '[Melhores Interfaces para LLMs Locais (Português)](/pt/local-llms/best-local-llm-frontends) — 이 가이드의 포르투갈어 버전',
             '[Hollama](/ko/power-local-llm/hollama-review) — Ollama와 OpenAI 호환 서버용 작은 오픈소스 채팅 화면. 브라우저, 데스크톱 앱, Docker로 사용.',
             '[Ollama Client](/ko/power-local-llm/ollama-client-review) — Chrome, Edge, Brave, Firefox용 무료 MIT 확장. Ollama·LM Studio·llama.cpp의 로컬 모델과 대화하며 파일, RAG, 선택형 웹 검색을 지원.',
             '[Alpaca](/ko/power-local-llm/alpaca-review) — Ollama와 클라우드 API용 무료 오픈소스(GPL-3.0) GNOME 데스크톱 채팅 클라이언트로, Flathub에서 Flatpak으로 설치합니다.',
@@ -3828,7 +3793,7 @@ schema: {
         'description': `2026년 로컬 LLM 채팅 UI 비교: Open WebUI(GitHub 스타 ${st.ko('open-webui', 'bare')}개 이상), Ollama 데스크톱 앱, Enchanted UI(네이티브 Apple 앱), Jan AI(오프라인 앱). 비교와 설정 가이드.`,
         'url': 'https://www.promptquorum.com/ko/local-llms/best-local-llm-frontends',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-23',
         'author': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'about': [
@@ -3857,7 +3822,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'Ollama 데스크톱 앱', 'description': 'macOS와 Windows용 네이티브 앱. 추가 설치 없는 기본 채팅에 적합. 설정 약 2분. RAM 8 GB 이상. 무료.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Enchanted UI', 'description': '네이티브 iOS/macOS/visionOS 앱. 다듬어진 채팅 클라이언트를 원하는 Apple 사용자에게 적합하나 2026년 7월 7일 이후 업데이트 없음. 설치 약 2분(App Store). RAM 8 GB 이상. 무료 오픈소스(Apache-2.0).' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Jan AI', 'description': '데스크톱 앱(Windows/macOS/Linux). 비기술 사용자, 오프라인 사용에 적합. 설정 3분. RAM 8 GB 이상. 무료 오픈소스(Apache-2.0).' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS Code 확장 프로그램. 코드 완성에 적합하나 Cursor 인수 이후 2026년 6월 개발 중단. 설정 2분. RAM 8 GB 이상. 무료 오픈소스(Apache-2.0).' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Continue.dev', 'description': 'VS Code 확장 프로그램. 코드 완성용이나 Cursor 인수 이후 2026년 6월 개발 중단. 설정 2분. RAM 8 GB 이상. 무료 오픈소스(Apache-2.0).' },
           { '@type': 'ListItem', 'position': 6, 'name': 'LobeHub (Lobe Chat)', 'description': '웹 앱. 개인정보 보호와 맞춤화에 적합. 설정 5분. RAM 8 GB 이상. 무료이며 Apache 기반 커뮤니티 라이선스.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Gradio / Streamlit', 'description': 'Python 라이브러리. 맞춤형 ML 인터페이스와 대시보드에 적합. 설정 5분. RAM 8 GB 이상. 무료 오픈소스(Apache-2.0).' },
           { '@type': 'ListItem', 'position': 8, 'name': 'TextGen(구 Text-generation-webui)', 'description': '웹(복잡함). 고급 실험에 적합. 설정 15분. RAM 12 GB 이상. 무료 오픈소스(AGPL-3.0).' },
@@ -3916,7 +3881,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '가장 가벼운 로컬 LLM 채팅 UI는 무엇입니까 (RAM 사용량 최소)?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': '네이티브 및 확장 프로그램 기반 클라이언트가 오버헤드가 가장 적습니다. Ollama 데스크톱 앱, Enchanted UI, Page Assist, Continue.dev에는 Docker나 데이터베이스 계층이 없습니다. Open WebUI의 slim Docker 이미지는 문서에 따르면 유휴 상태에서 약 300 MB를 쓰며, RAG와 임베딩 모델이 활성화되면 더 많이 씁니다. RAM이 부족하다면 Ollama 데스크톱 앱이나 Page Assist, Apple 기기에서는 Enchanted UI, 코딩에는 Continue.dev를 사용하십시오.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': '네이티브 및 확장 프로그램 기반 클라이언트가 오버헤드가 가장 적습니다. Ollama 데스크톱 앱, Enchanted UI, Page Assist, Continue.dev에는 Docker나 데이터베이스 계층이 없습니다. Open WebUI의 slim Docker 이미지는 문서에 따르면 유휴 상태에서 약 300 MB를 쓰며, RAG와 임베딩 모델이 활성화되면 더 많이 씁니다. RAM이 부족하다면 Ollama 데스크톱 앱이나 Page Assist, Apple 기기에서는 Enchanted UI를 사용하십시오.' }
           },
           {
             '@type': 'Question',

@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
         "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
@@ -72,14 +80,6 @@
         "url": "/power-local-llm/best-local-ai-personal-assistants",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-roleplay-companion-apps",
-        "title": "Best Local AI Roleplay and Companion Apps: 8 Picks for Character Chat",
-        "url": "/power-local-llm/best-local-ai-roleplay-companion-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
     "totalCount": 852,
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/cogitae-review",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "discourse-ai-review",
-        "title": "Discourse AI Local Models: No Ollama Provider Listed",
-        "url": "/power-local-llm/discourse-ai-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
       }
     ],
-    "totalCount": 346,
+    "totalCount": 348,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 230,
+    "totalCount": 228,
     "capped": true
   },
   "LocalAI": {
@@ -707,17 +707,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "slug": "llamafile-explained",
+        "title": "llamafile Explained 2026: One File, Six Operating Systems",
+        "url": "/power-local-llm/llamafile-explained",
         "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "llamafile-explained",
-        "title": "llamafile Explained 2026: One File, Six Operating Systems",
-        "url": "/power-local-llm/llamafile-explained",
+        "slug": "locally-uncensored-review",
+        "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
+        "url": "/power-local-llm/locally-uncensored-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -802,7 +802,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "run-ai-on-tablet-ipad-android",
-        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, iPad Air, Android (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
@@ -908,6 +908,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
         "title": "Best Local AI Agents: 8 Picks for Multi-Step Tasks and Automation",
@@ -968,14 +976,6 @@
         "slug": "best-local-terminal-coding-agents",
         "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "radostllm-review",
-        "title": "RadostLLM Review: What Free Lite Leaves Out and Pro Costs",
-        "url": "/power-local-llm/radostllm-review",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
@@ -1480,7 +1480,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
+        "title": "Backyard AI Shut Down: What Happened + Alternatives",
         "url": "/power-local-llm/backyard-ai-review-local-roleplay",
         "dateModified": "2026-12-11",
         "tier": "about"
@@ -1491,14 +1491,6 @@
         "title": "Swerve Review: AI Story and Character Chat for iPhone and Android",
         "url": "/power-local-llm/swerve-ai-review",
         "dateModified": "2026-12-24",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "sillytavern-review",
-        "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
-        "url": "/local-llms/sillytavern-review",
-        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -1523,6 +1515,14 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "sillytavern-review",
+        "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
+        "url": "/local-llms/sillytavern-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -2593,14 +2593,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "slug": "exllamav2-explained",
+        "title": "ExLlamaV3 2026: What Replaced ExLlamaV2, and AMD Support",
+        "url": "/power-local-llm/exllamav2-explained",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 13,
     "capped": true
   },
   "SillyTavern": {
@@ -3095,10 +3095,10 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "best-local-llms-for-coding",
-        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
-        "url": "/local-llms/best-local-llms-for-coding",
-        "dateModified": "2026-12-24",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -3115,22 +3115,6 @@
         "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
         "url": "/power-local-llm/best-local-models-tool-calling",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-with-mcp",
-        "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
-        "url": "/power-local-llm/local-ai-agents-with-mcp",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
         "tier": "about"
       },
       {
@@ -3164,9 +3148,25 @@
         "url": "/power-local-llm/bodega-one-code-review",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "autonomous-local-agents-actually-work",
+        "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
+        "url": "/power-local-llm/autonomous-local-agents-actually-work",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-coding-models-2026",
+        "title": "Best Local Coding Models in 2026: Qwen3-Coder vs DeepSeek vs Codestral",
+        "url": "/power-local-llm/best-local-coding-models-2026",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 37,
     "capped": true
   },
   "Cline": {
@@ -3177,6 +3177,14 @@
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
         "dateModified": "2026-12-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -3220,11 +3228,11 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
+        "cluster": "power-local-llm",
+        "slug": "t3-code-review",
+        "title": "T3 Code Review: Open-Source Interface for Coding Agents",
+        "url": "/power-local-llm/t3-code-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -3242,17 +3250,9 @@
         "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-coding-llm-without-internet",
-        "title": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
-        "url": "/power-local-llm/local-coding-llm-without-internet",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 70,
+    "totalCount": 72,
     "capped": true
   },
   "Atlarix": {
@@ -3326,19 +3326,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "pathrule-review",
         "title": "Pathrule Review: Without --local, Prompts Go to Cloud",
         "url": "/power-local-llm/pathrule-review",
         "dateModified": "2026-12-25",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
         "tier": "about"
       },
       {
@@ -3414,9 +3414,9 @@
       {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-26",
         "tier": "about"
       },
       {
@@ -3650,17 +3650,9 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "t3-code-review",
-        "title": "T3 Code Review: Open-Source Interface for Coding Agents",
-        "url": "/power-local-llm/t3-code-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "Twinny": {
@@ -3682,6 +3674,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-local-llms-for-coding",
+        "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
+        "url": "/local-llms/best-local-llms-for-coding",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
@@ -3698,7 +3698,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Bodega One Code": {
@@ -3823,10 +3823,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-ide-plugins-2026",
-        "title": "Best IDE Plugins for Local LLMs in 2026 (VS Code, JetBrains & LM Studio)",
-        "url": "/power-local-llm/best-local-llm-ide-plugins-2026",
-        "dateModified": "2026-10-17",
+        "slug": "deepseek-vs-qwen-coding-local-2026",
+        "title": "DeepSeek V4 vs Qwen3.8 for Local Coding 2026",
+        "url": "/power-local-llm/deepseek-vs-qwen-coding-local-2026",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -5975,6 +5975,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lemonade-review",
+        "title": "Lemonade Review: AMD-Sponsored Local AI Server for NPU and GPU",
+        "url": "/power-local-llm/lemonade-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "open-wispr-review",
         "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
         "url": "/power-local-llm/open-wispr-review",
@@ -6012,17 +6020,9 @@
         "url": "/power-local-llm/transcriptionsuite-review",
         "dateModified": "2026-12-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hilbertraum-review",
-        "title": "HilbertRaum Review: A Portable, Offline AI Workspace for Chat and Your Own Documents",
-        "url": "/power-local-llm/hilbertraum-review",
-        "dateModified": "2026-12-15",
-        "tier": "about"
       }
     ],
-    "totalCount": 67,
+    "totalCount": 68,
     "capped": true
   },
   "faster-whisper": {
@@ -6194,7 +6194,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 517,
+    "totalCount": 516,
     "capped": true
   },
   "Piper TTS": {
@@ -6716,7 +6716,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 19,
+    "totalCount": 18,
     "capped": true
   },
   "Ollama vision models": {
@@ -7049,6 +7049,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -7100,14 +7108,6 @@
         "slug": "chapper-review",
         "title": "Chapper Review: AI & LM Studio Client for iPhone, iPad, and Mac",
         "url": "/power-local-llm/chapper-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "layla-review",
-        "title": "Layla Review: On-Device AI Companion App for Android and iOS",
-        "url": "/power-local-llm/layla-review",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -7168,7 +7168,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "run-ai-on-tablet-ipad-android",
-        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, iPad Air, Android (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
         "dateModified": "2026-12-11",
         "tier": "about"
@@ -7238,7 +7238,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "run-ai-on-tablet-ipad-android",
-        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, iPad Air, Android (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
         "dateModified": "2026-12-11",
         "tier": "about"
@@ -7858,7 +7858,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "run-ai-on-tablet-ipad-android",
-        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, iPad Air, Android (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
         "dateModified": "2026-12-11",
         "tier": "about"
@@ -7978,9 +7978,17 @@
         "url": "/power-local-llm/best-local-llm-apps-mac",
         "dateModified": "2026-12-17",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "backyard-ai-review-local-roleplay-2026",
+        "title": "Backyard AI Shut Down: What Happened + Alternatives",
+        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Off Grid AI": {
@@ -9205,14 +9213,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "metagpt-agnai-risuai-explained",
         "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
         "url": "/power-local-llm/metagpt-agnai-risuai-explained",
@@ -9240,6 +9240,14 @@
         "slug": "best-local-llm-creative-writing",
         "title": "Best Local LLMs for Creative Writing (2026): Fiction, Dialogue & Worldbuilding",
         "url": "/power-local-llm/best-local-llm-creative-writing",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "castmates-review",
+        "title": "Castmates Review: Offline AI Character Chat for iPhone",
+        "url": "/power-local-llm/castmates-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
       }
@@ -9315,19 +9323,19 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "backyard-ai-review-local-roleplay-2026",
-        "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
-        "url": "/power-local-llm/backyard-ai-review-local-roleplay",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "metagpt-agnai-risuai-explained",
         "title": "MetaGPT vs Agnai vs RisuAI: What Each AI Agent Tool Is Actually For",
         "url": "/power-local-llm/metagpt-agnai-risuai-explained",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lettuceai-review",
+        "title": "LettuceAI: No Filters Claimed, Pure Mode On by Default",
+        "url": "/power-local-llm/lettuceai-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 20,
@@ -14682,7 +14690,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 74,
+    "totalCount": 72,
     "capped": true
   },
   "Newelle": {
@@ -14866,7 +14874,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 173,
+    "totalCount": 172,
     "capped": true
   },
   "DoodleNote": {
@@ -16662,17 +16670,9 @@
         "url": "/power-local-llm/quantdinger-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 3,
     "capped": false
   },
   "Kition": {
@@ -18680,6 +18680,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "askbotty-review",
         "title": "AskBotty Review: 3 Free Messages a Day, iOS 18 Needed",
@@ -18742,17 +18750,9 @@
         "url": "/power-local-llm/best-local-ai-roleplay-companion-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-security-camera-apps",
-        "title": "Best Local AI Security Camera Apps: 8 Picks for Your Own Hardware",
-        "url": "/power-local-llm/best-local-ai-security-camera-apps",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 558,
+    "totalCount": 557,
     "capped": true
   },
   "Qdrant": {
@@ -24198,7 +24198,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "run-ai-on-tablet-ipad-android",
-        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
+        "title": "Run a Local LLM on Your Tablet: iPad Pro M5, iPad Air, Android (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
@@ -29478,7 +29478,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 100,
+    "totalCount": 99,
     "capped": true
   },
   "Chatwoot": {
@@ -33778,7 +33778,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 64,
+    "totalCount": 65,
     "capped": true
   },
   "Graphify": {
@@ -39700,7 +39700,7 @@
       {
         "cluster": "local-llms",
         "slug": "top-open-source-models-ollama",
-        "title": "Ollama Latest Version 2026: v0.40.22 + Best Models by Use Case",
+        "title": "Ollama Latest Version 2026: v0.40.26 + Best Models by Use Case",
         "url": "/local-llms/top-open-source-models-ollama",
         "dateModified": "2026-12-12",
         "tier": "about"

@@ -13,7 +13,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-en.webp',
     title: 'Drafting Novels and Screenplays With Local LLMs: 100K+ Word Workflow Guide (2026)',
     seoTitle: 'Local LLM Screenwriting & Novel Drafting Guide 2026',
     intro:
@@ -54,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'How do you use a local LLM for novel writing or screenwriting without losing context?',
         answer:
-        'The key technique is structured context injection — rather than pasting your entire manuscript into the context window, maintain a compressed session document: a character sheet (name, dominant trait, speech register), a plot summary of completed chapters (100–200 words per chapter), and the current scene\'s setup (beat, POV, word ceiling). Inject this session document at the start of each writing session. Generate one scene at a time rather than asking the model to continue a growing document. Because each call carries only the compressed state, this approach scales to any novel length and reduces the context drift and voice loss that writers report when they try to fit a full manuscript into one long context window.',
+        'The key technique is structured context injection — rather than pasting your entire manuscript into the context window, maintain a compressed session document: a character sheet (name, dominant trait, speech register), a plot summary of completed chapters (100–150 words per chapter), and the current scene\'s setup (beat, POV, word ceiling). Inject this session document at the start of each writing session. Generate one scene at a time rather than asking the model to continue a growing document. Because each call carries only the compressed state, this approach carries over to longer novels, provided older chapter summaries are condensed (for example into one summary per act) so the session document stays under about 4,000 tokens. It also reduces the context drift and voice loss that writers report when they try to fit a full manuscript into one long context window.',
         bullets: [
           'Session document technique: inject character sheets + chapter summaries + current scene setup at session start.',
           'Generate one scene at a time — avoid asking the model to "continue" a growing document beyond about 32K tokens.',
@@ -100,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Context window planning rule: 128K–1M tokens listed, about 32K planned.** Models use the middle of long inputs less reliably ("Lost in the Middle"), so plan around about 32K tokens (~24,000 words) per generation and use the session document technique, not the full manuscript.',
-          '**Session document technique is the core skill.** Maintain a compressed text file containing: active character sheets (one per character, 150 words each), chapter summaries (100–200 words per completed chapter), and the current scene\'s setup. Inject this at the start of every generation session.',
+          '**Session document technique is the core skill.** Maintain a compressed text file containing: active character sheets (one per character, 150 words each), chapter summaries (100–150 words per completed chapter), and the current scene\'s setup. Inject this at the start of every generation session.',
           '**Generate one scene at a time.** Ask the model to write one scene (200–600 words) per session rather than asking it to "continue" a growing document. One scene per session reduces context drift and helps keep the voice consistent.',
           '**Beat-sheet-first for screenwriting.** Before generating any script pages, generate a scene-level beat sheet (INT./EXT. LOCATION — what happens, what changes, what the scene accomplishes in one sentence). Use the beat sheet as the scaffold for each page generation.',
           '**Pick a model you can run, then test it on one of your own scenes.** Dense models in the 27B–31B class (Qwen3.8-27B, Gemma 4 31B) and Llama 3.3 70B are common starting points; PromptQuorum has not benchmarked any of them for fiction, and public creative-writing leaderboards rank models differently from one another.',
@@ -344,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the maximum context window I can use reliably?',
-            a: 'Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test yours. The session document technique keeps the working context under 4,000–6,000 tokens, so every generation call stays well inside that range.',
+            a: 'Models list 128K to 1M tokens, but PromptQuorum recommends planning around about 32K tokens (~24,000 words) per generation, because long-context research finds that models use the middle of long inputs less reliably. That is a conservative planning rule, not a measured limit for every model, so test yours. The session document technique keeps the working context under about 4,000 tokens, so every generation call stays well inside that range.',
           },
           {
             q: 'How do I stop the model from changing my character\'s voice mid-novel?',
@@ -426,7 +425,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-es.webp',
     title: 'Redactar novelas y guiones con LLMs locales: guía de flujo de trabajo para más de 100.000 palabras',
     seoTitle: 'LLM local para guiones y novelas sin conexión 2026',
     intro:
@@ -466,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cómo usar un LLM local para escribir una novela o un guion sin perder el contexto?',
         answer:
-          'La técnica clave es la inyección de contexto estructurada: en lugar de pegar todo el manuscrito en la ventana de contexto, mantén un documento de sesión comprimido: una ficha de personaje (nombre, rasgo dominante, registro de habla), un resumen de la trama de los capítulos completados (100–200 palabras por capítulo) y la configuración de la escena actual (beat, punto de vista, límite de palabras). Inyecta este documento al inicio de cada sesión de escritura. Genera una escena a la vez en lugar de pedir al modelo que continúe un documento en crecimiento. Como cada llamada lleva solo el estado comprimido, el método escala a cualquier longitud de novela y reduce la deriva de contexto y la pérdida de voz que señalan los escritores cuando intentan meter un manuscrito completo en una sola ventana de contexto larga.',
+          'La técnica clave es la inyección de contexto estructurada: en lugar de pegar todo el manuscrito en la ventana de contexto, mantén un documento de sesión comprimido: una ficha de personaje (nombre, rasgo dominante, registro de habla), un resumen de la trama de los capítulos completados (100–150 palabras por capítulo) y la configuración de la escena actual (beat, punto de vista, límite de palabras). Inyecta este documento al inicio de cada sesión de escritura. Genera una escena a la vez en lugar de pedir al modelo que continúe un documento en crecimiento. Como cada llamada lleva solo el estado comprimido, el método sirve para novelas largas si los resúmenes de capítulos antiguos se condensan (por ejemplo, un resumen por acto) para que el documento de sesión no pase de unos 4.000 tokens. Además reduce la deriva de contexto y la pérdida de voz que señalan los escritores cuando intentan meter un manuscrito completo en una sola ventana de contexto larga.',
         bullets: [
           'Técnica del documento de sesión: inyecta fichas de personajes + resúmenes de capítulos + configuración de la escena actual al inicio de la sesión.',
           'Genera una escena a la vez — evita pedir al modelo que "continúe" un documento en crecimiento más allá de unos 32K tokens.',
@@ -512,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Regla de planificación de la ventana de contexto: 128K–1M tokens anunciados, unos 32K planificados.** Los modelos usan con menos fiabilidad el medio de entradas largas ("Lost in the Middle"); planifica unos 32K tokens por generación.',
-          '**La técnica del documento de sesión es la habilidad fundamental.** Mantén un archivo de texto comprimido que contenga: fichas de personajes activos (150 palabras por personaje), resúmenes de capítulos (100–200 palabras por capítulo completado) y la configuración de la escena actual. Inyéctalo al inicio de cada sesión de generación.',
+          '**La técnica del documento de sesión es la habilidad fundamental.** Mantén un archivo de texto comprimido que contenga: fichas de personajes activos (150 palabras por personaje), resúmenes de capítulos (100–150 palabras por capítulo completado) y la configuración de la escena actual. Inyéctalo al inicio de cada sesión de generación.',
           '**Genera una escena a la vez.** Pide al modelo que escriba una escena (200–600 palabras) por sesión en lugar de pedirle que "continúe" un documento en crecimiento. Una escena por sesión reduce la deriva de contexto y ayuda a mantener una voz consistente.',
           '**Beat-sheet-first para guiones.** Antes de generar páginas de guion, genera un beat sheet a nivel de escena. Úsalo como andamio para cada generación de página.',
           '**Elige un modelo que puedas ejecutar y pruébalo con una escena tuya.** Los modelos densos de la clase 27B–31B (Qwen3.8-27B, Gemma 4 31B) y Llama 3.3 70B son puntos de partida habituales; PromptQuorum no ha evaluado ninguno para ficción, y las clasificaciones públicas de escritura creativa puntúan los modelos de forma distinta.',
@@ -756,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la ventana de contexto máxima que puedo usar de forma confiable?',
-            a: 'Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación prudente, no un límite medido para todos los modelos, así que prueba el tuyo. La técnica del documento de sesión mantiene el contexto de trabajo por debajo de 4.000–6.000 tokens, de modo que cada llamada de generación queda bien dentro de ese rango.',
+            a: 'Los modelos anuncian de 128K a 1M tokens, pero PromptQuorum recomienda planificar en torno a 32K tokens (~24.000 palabras) por generación, porque la investigación sobre contextos largos indica que los modelos usan con menos fiabilidad el medio de entradas largas. Es una regla de planificación prudente, no un límite medido para todos los modelos, así que prueba el tuyo. La técnica del documento de sesión mantiene el contexto de trabajo por debajo de unos 4.000 tokens, de modo que cada llamada de generación queda bien dentro de ese rango.',
           },
           {
             q: '¿Cómo evito que el modelo cambie la voz de mi personaje a mitad de la novela?',
@@ -852,7 +850,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-de.webp',
     title: 'Romane und Drehbücher mit lokalen LLMs verfassen: Workflow-Leitfaden für 100K+ Wörter',
     seoTitle: 'Lokales LLM-Drehbuch- & Romanschreiben offline 2026',
     intro:
@@ -892,7 +889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Wie verwendet man ein lokales LLM für Roman- oder Drehbucharbeiten, ohne den Kontext zu verlieren?',
         answer:
-          'Die Kerntechnik ist strukturiertes Context-Injection: Statt das gesamte Manuskript in das Kontextfenster einzufügen, ein komprimiertes Session-Dokument pflegen — Charakterbogen (Name, dominantes Merkmal, Sprachregister), Handlungszusammenfassung abgeschlossener Kapitel (100–200 Wörter pro Kapitel) und Setup der aktuellen Szene (Beat, POV, Wortobergrenze). Dieses Dokument zu Beginn jeder Schreibsitzung injizieren. Eine Szene nach der anderen generieren, statt das Modell ein wachsendes Dokument fortsetzen zu lassen. Da jeder Aufruf nur den komprimierten Stand enthält, skaliert der Ansatz auf jede Romanlänge und verringert den Kontextdrift und Stimmverlust, von dem Autoren berichten, wenn sie ein ganzes Manuskript in ein einziges langes Kontextfenster packen.',
+          'Die Kerntechnik ist strukturiertes Context-Injection: Statt das gesamte Manuskript in das Kontextfenster einzufügen, ein komprimiertes Session-Dokument pflegen — Charakterbogen (Name, dominantes Merkmal, Sprachregister), Handlungszusammenfassung abgeschlossener Kapitel (100–150 Wörter pro Kapitel) und Setup der aktuellen Szene (Beat, POV, Wortobergrenze). Dieses Dokument zu Beginn jeder Schreibsitzung injizieren. Eine Szene nach der anderen generieren, statt das Modell ein wachsendes Dokument fortsetzen zu lassen. Da jeder Aufruf nur den komprimierten Stand enthält, trägt der Ansatz auch bei langen Romanen, sofern ältere Kapitelzusammenfassungen verdichtet werden (etwa zu einer Zusammenfassung pro Akt), damit das Sitzungsdokument unter etwa 4.000 Token bleibt. Er verringert außerdem den Kontextdrift und Stimmverlust, von dem Autoren berichten, wenn sie ein ganzes Manuskript in ein einziges langes Kontextfenster packen.',
         bullets: [
           'Session-Dokument-Technik: Charakterbögen + Kapitelzusammenfassungen + aktuelles Szenen-Setup zu Sitzungsbeginn injizieren.',
           'Eine Szene nach der anderen generieren — das Modell möglichst nicht bitten, ein wachsendes Dokument über etwa 32.000 Token hinaus „fortzusetzen“.',
@@ -938,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Faustregel zum Kontextfenster: 128K–1M Token angegeben, etwa 32K geplant.** Modelle nutzen die Mitte langer Eingaben weniger zuverlässig („Lost in the Middle“); etwa 32.000 Token pro Generierung einplanen.',
-          '**Die Session-Dokument-Technik ist die Kernkompetenz.** Eine komprimierte Textdatei pflegen: aktive Charakterbögen (150 Wörter pro Charakter), Kapitelzusammenfassungen (100–200 Wörter pro Kapitel) und das Setup der aktuellen Szene. Zu Beginn jeder Sitzung injizieren.',
+          '**Die Session-Dokument-Technik ist die Kernkompetenz.** Eine komprimierte Textdatei pflegen: aktive Charakterbögen (150 Wörter pro Charakter), Kapitelzusammenfassungen (100–150 Wörter pro Kapitel) und das Setup der aktuellen Szene. Zu Beginn jeder Sitzung injizieren.',
           '**Eine Szene pro Sitzung generieren.** Das Modell eine Szene (200–600 Wörter) schreiben lassen, statt es zu bitten, ein wachsendes Dokument fortzusetzen. Eine Szene pro Sitzung verringert Kontextdrift und hilft, die Stimme konsistent zu halten.',
           '**Beat-Sheet-First beim Drehbuchschreiben.** Vor dem Generieren von Skriptseiten zunächst ein szenenweises Beat Sheet generieren. Das Beat Sheet als Gerüst für jede Seitengenerierung nutzen.',
           '**Ein Modell wählen, das sich ausführen lässt, und es an einer eigenen Szene testen.** Dichte Modelle der 27B–31B-Klasse (Qwen3.8-27B, Gemma 4 31B) und Llama 3.3 70B sind gängige Ausgangspunkte; PromptQuorum hat keines davon für Fiktion getestet, und öffentliche Ranglisten zum kreativen Schreiben bewerten Modelle unterschiedlich.',
@@ -1182,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist das maximale Kontextfenster, das ich zuverlässig verwenden kann?',
-            a: 'Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit für jedes Modell — das eigene Modell also testen. Die Session-Dokument-Technik hält den Arbeitskontext unter 4.000–6.000 Token, sodass jeder Generierungsaufruf deutlich innerhalb dieses Bereichs bleibt.',
+            a: 'Modelle geben 128K bis 1M Token an, doch PromptQuorum empfiehlt, pro Generierung etwa 32.000 Token (~24.000 Wörter) einzuplanen, weil Forschung zu langen Kontexten zeigt, dass Modelle die Mitte langer Eingaben weniger zuverlässig nutzen. Das ist eine vorsichtige Planungsregel, kein gemessenes Limit für jedes Modell — das eigene Modell also testen. Die Session-Dokument-Technik hält den Arbeitskontext unter etwa 4.000 Token, sodass jeder Generierungsaufruf deutlich innerhalb dieses Bereichs bleibt.',
           },
           {
             q: 'Wie verhindere ich, dass das Modell die Stimme meines Charakters ändert?',
@@ -1264,7 +1261,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-fr.webp',
     title: 'Rédiger des romans et des scénarios avec des LLM locaux : guide de workflow 100 000+ mots',
     seoTitle: 'Scénarios et romans avec un LLM local hors ligne 2026',
     intro:
@@ -1304,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Comment utiliser un LLM local pour l\'écriture d\'un roman ou d\'un scénario sans perdre le contexte ?',
         answer:
-          'La technique clé est l\'injection de contexte structurée : plutôt que de coller tout le manuscrit dans la fenêtre de contexte, maintenir un document de session compressé — fiche de personnage (nom, trait dominant, registre de parole), résumé de l\'intrigue des chapitres terminés (100–200 mots par chapitre) et configuration de la scène en cours (beat, point de vue, plafond de mots). Injecter ce document au début de chaque session d\'écriture. Générer une scène à la fois plutôt que de demander au modèle de poursuivre un document qui grossit. Comme chaque appel ne porte que l\'état compressé, l\'approche s\'adapte à n\'importe quelle longueur de roman et réduit la dérive de contexte et la perte de voix que signalent les auteurs lorsqu\'ils tentent de faire tenir un manuscrit entier dans une seule longue fenêtre de contexte.',
+          'La technique clé est l\'injection de contexte structurée : plutôt que de coller tout le manuscrit dans la fenêtre de contexte, maintenir un document de session compressé — fiche de personnage (nom, trait dominant, registre de parole), résumé de l\'intrigue des chapitres terminés (100–150 mots par chapitre) et configuration de la scène en cours (beat, point de vue, plafond de mots). Injecter ce document au début de chaque session d\'écriture. Générer une scène à la fois plutôt que de demander au modèle de poursuivre un document qui grossit. Comme chaque appel ne porte que l\'état compressé, l\'approche reste valable pour les longs romans à condition de condenser les résumés des chapitres anciens (par exemple un résumé par acte), afin que le document de session reste sous environ 4 000 tokens. Elle réduit aussi la dérive de contexte et la perte de voix que signalent les auteurs lorsqu\'ils tentent de faire tenir un manuscrit entier dans une seule longue fenêtre de contexte.',
         bullets: [
           'Technique du document de session : fiches personnages + résumés de chapitres + configuration de la scène en cours injectés en début de session.',
           'Générer une scène à la fois — éviter de demander au modèle de « poursuivre » un document qui grossit au-delà d\'environ 32 000 tokens.',
@@ -1350,7 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Règle de planification de la fenêtre de contexte : 128K–1M tokens annoncés, environ 32K prévus.** Les modèles exploitent moins fiablement le milieu des longues entrées (« Lost in the Middle ») ; prévoir environ 32 000 tokens par génération plutôt que de coller le manuscrit complet.',
-          '**La technique du document de session est la compétence fondamentale.** Maintenir un fichier texte compressé : fiches de personnages actifs (150 mots par personnage), résumés de chapitres (100–200 mots par chapitre terminé) et configuration de la scène actuelle. Injecter au début de chaque session.',
+          '**La technique du document de session est la compétence fondamentale.** Maintenir un fichier texte compressé : fiches de personnages actifs (150 mots par personnage), résumés de chapitres (100–150 mots par chapitre terminé) et configuration de la scène actuelle. Injecter au début de chaque session.',
           '**Générer une scène à la fois.** Demander au modèle d\'écrire une scène (200–600 mots) par session plutôt que de poursuivre un document qui grossit. Une scène par session réduit la dérive de contexte et aide à garder une voix cohérente.',
           '**Beat-sheet-first pour les scénarios.** Avant de générer des pages de script, générer un beat sheet par scène. Utiliser le beat sheet comme scaffold pour chaque génération de page.',
           '**Choisir un modèle que l\'on peut exécuter, puis le tester sur l\'une de ses propres scènes.** Les modèles denses de la classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) et Llama 3.3 70B sont des points de départ courants ; PromptQuorum n\'en a évalué aucun pour la fiction, et les classements publics d\'écriture créative notent les modèles différemment.',
@@ -1594,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle est la fenêtre de contexte maximale utilisable de façon fiable ?',
-            a: 'Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudente, non une limite mesurée pour chaque modèle — il faut tester le sien. La technique du document de session garde le contexte de travail sous 4 000–6 000 tokens, de sorte que chaque appel de génération reste bien dans cette plage.',
+            a: 'Les modèles annoncent de 128K à 1M tokens, mais PromptQuorum recommande de prévoir environ 32 000 tokens (~24 000 mots) par génération, car la recherche sur les contextes longs montre que les modèles exploitent moins fiablement le milieu des longues entrées. C\'est une règle de planification prudente, non une limite mesurée pour chaque modèle — il faut tester le sien. La technique du document de session garde le contexte de travail sous environ 4 000 tokens, de sorte que chaque appel de génération reste bien dans cette plage.',
           },
           {
             q: 'Comment empêcher le modèle de changer la voix de mon personnage en cours de roman ?',
@@ -1676,7 +1672,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-ja.webp',
     title: 'ローカルLLMで小説・脚本を執筆する：10万語以上のワークフロー完全ガイド',
     seoTitle: '小説執筆におすすめのローカルLLMモデルと長編ワークフロー',
     intro:
@@ -1716,7 +1711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'コンテキストを失わずにローカルLLMで小説や脚本を執筆するには？',
         answer:
-          '核心技術は構造化コンテキストインジェクションです。原稿全体をコンテキストウィンドウに貼り付ける代わりに、圧縮されたセッションドキュメントを維持します：キャラクターシート（名前、支配的特性、話し言葉のレジスター）、完成した章のプロットサマリー（1章あたり100〜200語）、現在のシーンのセットアップ（ビート、POV、語数上限）。このセッションドキュメントを各ライティングセッションの開始時に注入します。増大するドキュメントの継続を求めず、1シーンずつ生成します。各呼び出しには圧縮した状態だけが載るため、どの小説の長さにも対応でき、原稿全体を1つの長いコンテキストウィンドウに詰め込もうとしたときにライターが報告するコンテキストドリフトや声の喪失を減らせます。',
+          '核心技術は構造化コンテキストインジェクションです。原稿全体をコンテキストウィンドウに貼り付ける代わりに、圧縮されたセッションドキュメントを維持します：キャラクターシート（名前、支配的特性、話し言葉のレジスター）、完成した章のプロットサマリー（1章あたり100〜150語）、現在のシーンのセットアップ（ビート、POV、語数上限）。このセッションドキュメントを各ライティングセッションの開始時に注入します。増大するドキュメントの継続を求めず、1シーンずつ生成します。各呼び出しには圧縮した状態だけが載るため、長編にも使えます。ただし、古い章のサマリーは（たとえば幕ごとに1つに）圧縮し、セッションドキュメントを約4,000トークン未満に保つ必要があります。また、原稿全体を1つの長いコンテキストウィンドウに詰め込もうとしたときにライターが報告するコンテキストドリフトや声の喪失を減らせます。',
         bullets: [
           'セッションドキュメント技術：キャラクターシート＋章サマリー＋現在のシーンセットアップをセッション開始時に注入。',
           '1セッションに1シーン生成——増大するドキュメントを約32Kトークンを超えて「継続」させるのは避ける。',
@@ -1762,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**コンテキストウィンドウの計画目安：掲げられているのは128K〜1Mトークン、計画は約32K。** モデルは長い入力の中間を使う信頼性が下がる（「Lost in the Middle」）ため、1回の生成は約32Kトークン（〜24,000語）で計画し、原稿全体ではなくセッションドキュメント技術を使ってください。',
-          '**セッションドキュメント技術がコアスキル。** 圧縮テキストファイルを維持します：アクティブなキャラクターシート（各キャラクター150語）、章サマリー（完成した章ごとに100〜200語）、現在のシーンのセットアップ。各生成セッションの開始時に注入します。',
+          '**セッションドキュメント技術がコアスキル。** 圧縮テキストファイルを維持します：アクティブなキャラクターシート（各キャラクター150語）、章サマリー（完成した章ごとに100〜150語）、現在のシーンのセットアップ。各生成セッションの開始時に注入します。',
           '**1セッションに1シーン生成。** 増大するドキュメントの継続を求めるのではなく、1セッションにつき1シーン（200〜600語）を生成します。1セッション1シーンはコンテキストドリフトを減らし、一貫した声を保つ助けになります。',
           '**脚本はビートシートファースト。** スクリプトページを生成する前に、シーンレベルのビートシートを生成します。ビートシートを各ページ生成の足場として使います。',
           '**実行できるモデルを選び、自分のシーンで試してください。** 27B〜31Bクラスの密モデル（Qwen3.8-27B、Gemma 4 31B）とLlama 3.3 70Bが一般的な出発点です。PromptQuorumはどれも小説向けに評価しておらず、公開されている創作ライティングのリーダーボードもモデルの順位付けが一致しません。',
@@ -2010,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '信頼できる最大のコンテキストウィンドウはどれくらいですか？',
-            a: 'モデルは128Kから262,144トークンを掲げていますが、PromptQuorumは1回の生成あたり約32,000トークン（〜24,000語）で計画することを勧めます。長いコンテキストの研究では、モデルは長い入力の中間を使う信頼性が下がると報告されているためです。これは慎重な計画ルールであり、すべてのモデルについて測定された上限ではないため、ご自身のモデルで試してください。セッションドキュメント技術は作業コンテキストを4,000〜6,000トークン未満に保つので、どの生成呼び出しもその範囲内に十分収まります。',
+            a: 'モデルは128Kから262,144トークンを掲げていますが、PromptQuorumは1回の生成あたり約32,000トークン（〜24,000語）で計画することを勧めます。長いコンテキストの研究では、モデルは長い入力の中間を使う信頼性が下がると報告されているためです。これは慎重な計画ルールであり、すべてのモデルについて測定された上限ではないため、ご自身のモデルで試してください。セッションドキュメント技術は作業コンテキストを約4,000トークン未満に保つので、どの生成呼び出しもその範囲内に十分収まります。',
           },
           {
             q: '小説の途中でモデルがキャラクターの声を変えるのを防ぐには？',
@@ -2088,7 +2083,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-zh.webp',
     title: '使用本地LLM创作小说与剧本：10万字以上工作流完整指南',
     seoTitle: '使用本地LLM创作小说与剧本：长篇工作流完整指南',
     intro:
@@ -2128,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '如何在不丢失上下文的情况下使用本地LLM创作小说或剧本？',
         answer:
-          '核心技术是结构化上下文注入：不是将整个手稿粘贴到上下文窗口中，而是维护一份压缩的会话文档——角色卡（名字、主导特质、说话风格）、已完成章节的情节摘要（每章100-200字）以及当前场景的设置（节拍、视角、字数上限）。在每个写作会话开始时注入这份文档。每次生成一个场景，而不是要求模型继续不断增长的文档。由于每次调用只携带压缩后的状态，这种方法可适用于任何小说长度，并减少作者把整部手稿塞进单个长上下文窗口时报告的上下文漂移和声音丢失。',
+          '核心技术是结构化上下文注入：不是将整个手稿粘贴到上下文窗口中，而是维护一份压缩的会话文档——角色卡（名字、主导特质、说话风格）、已完成章节的情节摘要（每章100-150字）以及当前场景的设置（节拍、视角、字数上限）。在每个写作会话开始时注入这份文档。每次生成一个场景，而不是要求模型继续不断增长的文档。由于每次调用只携带压缩后的状态，这种方法也适用于长篇小说，前提是把较早章节的摘要压缩（例如每一幕合成一段），让会话文档保持在约4,000个token以内。它还能减少作者把整部手稿塞进单个长上下文窗口时报告的上下文漂移和声音丢失。',
         bullets: [
           '会话文档技术：在会话开始时注入角色卡＋章节摘要＋当前场景设置。',
           '每次生成一个场景——避免要求模型在超过约32K token后"继续"不断增长的文档。',
@@ -2174,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**上下文窗口规划规则：标称128K–1M token，规划约32K。** 模型对长输入中间部分的利用可靠性较低（"Lost in the Middle"），因此每次生成按约32K token（约24,000字）规划，并使用会话文档技术而非整部手稿。',
-          '**会话文档技术是核心技能。** 维护一个压缩文本文件，包含：活跃角色卡（每个角色150字）、章节摘要（每个已完成章节100-200字）和当前场景设置。在每个生成会话开始时注入。',
+          '**会话文档技术是核心技能。** 维护一个压缩文本文件，包含：活跃角色卡（每个角色150字）、章节摘要（每个已完成章节100-150字）和当前场景设置。在每个生成会话开始时注入。',
           '**每次生成一个场景。** 每个会话要求模型写一个场景（200-600字），而非要求其继续不断增长的文档。每次一个场景可减少上下文漂移，并有助于保持声音一致。',
           '**剧本写作节拍表优先。** 在生成任何剧本页面之前，先生成场景级节拍表。将节拍表用作每次页面生成的结构支架。',
           '**选一个自己能运行的模型，并用自己的一个场景来测试。** 27B–31B级稠密模型（Qwen3.8-27B、Gemma 4 31B）和Llama 3.3 70B是常见的起点；PromptQuorum未针对小说写作评测其中任何一个，公开的创意写作排行榜对模型的排名也互不一致。',
@@ -2414,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '如何让本地LLM生成小说的下一章内容？',
-            a: '不要直接要求模型"继续写下一章"——输入变长后，模型对早期内容的利用可靠性会下降，生成内容可能逐渐偏离已建立的情节和人物声音（保守的规划上限约为每次生成32K token）。正确做法是使用会话文档技术：在提示中提供压缩的角色卡（姓名、主导特质、说话方式）、已完成章节的情节摘要（每章100-200字），以及新章节的具体设定（场景、视角、目标字数），然后要求模型只生成这一章/一个场景，而不是延续整份不断增长的文档。每次生成一章后，将该章的摘要追加到会话文档中，供下一次生成使用。',
+            a: '不要直接要求模型"继续写下一章"——输入变长后，模型对早期内容的利用可靠性会下降，生成内容可能逐渐偏离已建立的情节和人物声音（保守的规划上限约为每次生成32K token）。正确做法是使用会话文档技术：在提示中提供压缩的角色卡（姓名、主导特质、说话方式）、已完成章节的情节摘要（每章100-150字），以及新章节的具体设定（场景、视角、目标字数），然后要求模型只生成这一章/一个场景，而不是延续整份不断增长的文档。每次生成一章后，将该章的摘要追加到会话文档中，供下一次生成使用。',
           },
           {
             q: '本地LLM可以写一整部小说吗？',
@@ -2422,7 +2416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我可以可靠地使用的最大上下文窗口是多少？',
-            a: '模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在4,000–6,000 token以内，因此每次生成调用都远低于这一范围。',
+            a: '模型标称128K至1M token，但PromptQuorum建议每次生成按约32K token（约24,000字）规划，因为长上下文研究表明模型对长输入中间部分的利用可靠性较低。这是保守的规划规则，而非对每个模型实测的上限，因此请测试你自己的模型。会话文档技术把工作上下文控制在约4,000 token以内，因此每次生成调用都远低于这一范围。',
           },
           {
             q: '如何防止模型在小说中途改变角色的声音？',
@@ -2500,7 +2494,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-pt.webp',
     title: 'Redigir romances e roteiros com LLMs locais: guia de fluxo de trabalho para mais de 100.000 palavras',
     seoTitle: 'LLM local para roteiros e romances sem conexão 2026',
     intro:
@@ -2540,7 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Como usar um LLM local para escrever um romance ou um roteiro sem perder o contexto?',
         answer:
-          'A técnica-chave é a injeção de contexto estruturada: em vez de colar todo o manuscrito na janela de contexto, mantenha um documento de sessão comprimido: uma ficha de personagem (nome, traço dominante, registro de fala), um resumo do enredo dos capítulos concluídos (100–200 palavras por capítulo) e a configuração da cena atual (beat, ponto de vista, limite de palavras). Injete esse documento no início de cada sessão de escrita. Gere uma cena por vez em vez de pedir ao modelo que continue um documento em crescimento. Como cada chamada leva apenas o estado comprimido, o método escala para qualquer extensão de romance e reduz o desvio de contexto e a perda de voz que escritores relatam ao tentar encaixar um manuscrito inteiro em uma única janela de contexto longa.',
+          'A técnica-chave é a injeção de contexto estruturada: em vez de colar todo o manuscrito na janela de contexto, mantenha um documento de sessão comprimido: uma ficha de personagem (nome, traço dominante, registro de fala), um resumo do enredo dos capítulos concluídos (100–150 palavras por capítulo) e a configuração da cena atual (beat, ponto de vista, limite de palavras). Injete esse documento no início de cada sessão de escrita. Gere uma cena por vez em vez de pedir ao modelo que continue um documento em crescimento. Como cada chamada leva apenas o estado comprimido, o método serve para romances longos, desde que os resumos de capítulos antigos sejam condensados (por exemplo, um resumo por ato) para o documento de sessão ficar abaixo de cerca de 4.000 tokens. Ele também reduz o desvio de contexto e a perda de voz que escritores relatam ao tentar encaixar um manuscrito inteiro em uma única janela de contexto longa.',
         bullets: [
           'Técnica do documento de sessão: injete fichas de personagens + resumos de capítulos + configuração da cena atual no início da sessão.',
           'Gere uma cena por vez — evite pedir ao modelo que "continue" um documento em crescimento além de cerca de 32K tokens.',
@@ -2586,7 +2579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**Regra de planejamento da janela de contexto: 128K–1M tokens anunciados, cerca de 32K planejados.** Os modelos usam com menos confiabilidade o meio de entradas longas ("Lost in the Middle"); planeje cerca de 32K tokens por geração.',
-          '**A técnica do documento de sessão é a habilidade fundamental.** Mantenha um arquivo de texto comprimido que contenha: fichas de personagens ativos (150 palavras por personagem), resumos de capítulos (100–200 palavras por capítulo concluído) e a configuração da cena atual. Injete-o no início de cada sessão de geração.',
+          '**A técnica do documento de sessão é a habilidade fundamental.** Mantenha um arquivo de texto comprimido que contenha: fichas de personagens ativos (150 palavras por personagem), resumos de capítulos (100–150 palavras por capítulo concluído) e a configuração da cena atual. Injete-o no início de cada sessão de geração.',
           '**Gere uma cena por vez.** Peça ao modelo que escreva uma cena (200–600 palavras) por sessão em vez de pedir que ele "continue" um documento em crescimento. Uma cena por sessão reduz o desvio de contexto e ajuda a manter uma voz consistente.',
           '**Beat-sheet-first para roteiros.** Antes de gerar páginas de roteiro, gere um beat sheet em nível de cena. Use-o como andaime para cada geração de página.',
           '**Escolha um modelo que você consiga executar e teste-o com uma cena sua.** Modelos densos da classe 27B–31B (Qwen3.8-27B, Gemma 4 31B) e o Llama 3.3 70B são pontos de partida comuns; a PromptQuorum não avaliou nenhum deles para ficção, e os rankings públicos de escrita criativa classificam os modelos de formas diferentes.',
@@ -2830,7 +2823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a janela de contexto máxima que eu posso usar de forma confiável?',
-            a: 'Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limite medido para todos os modelos, então teste o seu. A técnica do documento de sessão mantém o contexto de trabalho abaixo de 4.000–6.000 tokens, de modo que cada chamada de geração fica bem dentro dessa faixa.',
+            a: 'Os modelos anunciam de 128K a 1M tokens, mas a PromptQuorum recomenda planejar cerca de 32K tokens (~24.000 palavras) por geração, porque pesquisas sobre contextos longos mostram que os modelos usam com menos confiabilidade o meio de entradas longas. É uma regra de planejamento prudente, não um limite medido para todos os modelos, então teste o seu. A técnica do documento de sessão mantém o contexto de trabalho abaixo de cerca de 4.000 tokens, de modo que cada chamada de geração fica bem dentro dessa faixa.',
           },
           {
             q: 'Como eu evito que o modelo mude a voz do meu personagem no meio do romance?',
@@ -2925,7 +2918,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-ar.webp',
     title: 'صياغة الروايات والسيناريوهات بالنماذج اللغوية المحلية: دليل سير العمل لأكثر من 100,000 كلمة',
     seoTitle: 'كتابة الروايات والسيناريوهات بـ⁨LLM⁩ محلي ⁨2026⁩',
     intro:
@@ -2965,7 +2957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'كيف تستخدم نموذجاً لغوياً محلياً لكتابة رواية أو سيناريو دون فقدان السياق؟',
         answer:
-          'التقنية الأساسية هي حقن السياق المُهيكل: بدلاً من لصق المخطوطة بالكامل في نافذة السياق، احتفظ بوثيقة جلسة مضغوطة: بطاقة شخصية (الاسم والسمة المهيمنة وسجل الكلام)، ملخص حبكة الفصول المكتملة (100–200 كلمة لكل فصل)، وإعداد المشهد الحالي (البيت، وجهة النظر، سقف الكلمات). احقن هذه الوثيقة في بداية كل جلسة كتابة. ولِّد مشهداً واحداً في كل مرة بدلاً من مطالبة النموذج بمواصلة وثيقة متنامية. ولأن كل استدعاء يحمل الحالة المضغوطة فقط، فإن الأسلوب يتسع لأي طول من الروايات ويقلل انجراف السياق وفقدان الصوت اللذين يشير إليهما الكتّاب عند محاولة حشر مخطوطة كاملة في نافذة سياق طويلة واحدة.',
+          'التقنية الأساسية هي حقن السياق المُهيكل: بدلاً من لصق المخطوطة بالكامل في نافذة السياق، احتفظ بوثيقة جلسة مضغوطة: بطاقة شخصية (الاسم والسمة المهيمنة وسجل الكلام)، ملخص حبكة الفصول المكتملة (100–150 كلمة لكل فصل)، وإعداد المشهد الحالي (البيت، وجهة النظر، سقف الكلمات). احقن هذه الوثيقة في بداية كل جلسة كتابة. ولِّد مشهداً واحداً في كل مرة بدلاً من مطالبة النموذج بمواصلة وثيقة متنامية. ولأن كل استدعاء يحمل الحالة المضغوطة فقط، فإن الأسلوب يصلح للروايات الطويلة بشرط تكثيف ملخصات الفصول القديمة (مثلًا في ملخص واحد لكل جزء (Act)) حتى تبقى وثيقة الجلسة أقل من نحو 4,000 رمز. كما يقلل انجراف السياق وفقدان الصوت اللذين يشير إليهما الكتّاب عند محاولة حشر مخطوطة كاملة في نافذة سياق طويلة واحدة.',
         bullets: [
           'تقنية وثيقة الجلسة: احقن بطاقات الشخصيات + ملخصات الفصول + إعداد المشهد الحالي في بداية الجلسة.',
           'ولِّد مشهداً واحداً في كل مرة — تجنب مطالبة النموذج بـ"الاستمرار" في وثيقة متنامية تتجاوز نحو 32K رمز.',
@@ -3011,7 +3003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**قاعدة تخطيط نافذة السياق: 128K–1M رمزاً معلنة، ونحو 32K مخطَّطة.** تستخدم النماذج منتصف المدخلات الطويلة بموثوقية أقل ("Lost in the Middle")؛ خطِّط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد واستخدم تقنية وثيقة الجلسة بدلاً من المخطوطة كاملة.',
-          '**تقنية وثيقة الجلسة هي المهارة الأساسية.** احتفظ بملف نصي مضغوط يحتوي: بطاقات الشخصيات النشطة (150 كلمة لكل شخصية)، ملخصات الفصول (100–200 كلمة لكل فصل مكتمل)، وإعداد المشهد الحالي. احقنه في بداية كل جلسة توليد.',
+          '**تقنية وثيقة الجلسة هي المهارة الأساسية.** احتفظ بملف نصي مضغوط يحتوي: بطاقات الشخصيات النشطة (150 كلمة لكل شخصية)، ملخصات الفصول (100–150 كلمة لكل فصل مكتمل)، وإعداد المشهد الحالي. احقنه في بداية كل جلسة توليد.',
           '**ولِّد مشهداً واحداً في كل مرة.** اطلب من النموذج كتابة مشهد (200–600 كلمة) لكل جلسة بدلاً من طلب "الاستمرار" في وثيقة متنامية. مشهد واحد لكل جلسة يقلل انجراف السياق ويساعد على إبقاء الصوت متسقاً.',
           '**البيت شيت أولاً لكتابة السيناريو.** قبل توليد صفحات السيناريو، ولِّد بيت شيت على مستوى المشاهد. استخدمه كسقالة لكل توليد صفحة.',
           '**اختر نموذجاً يمكنك تشغيله ثم جرِّبه على مشهد من كتابتك.** النماذج الكثيفة من فئة 27B–31B (Qwen3.8-27B وGemma 4 31B) وLlama 3.3 70B نقاط انطلاق شائعة؛ لم تقيّم PromptQuorum أياً منها للخيال، وتصنّف لوحات الصدارة العامة للكتابة الإبداعية النماذج بشكل مختلف.',
@@ -3255,7 +3247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الحد الأقصى لنافذة السياق التي يمكنني استخدامها بشكل موثوق؟',
-            a: 'تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق العمل دون 4,000–6,000 رمز، فيبقى كل استدعاء توليد ضمن هذا النطاق بهامش واسع.',
+            a: 'تعلن النماذج عن 128K إلى 1M رمز، لكن PromptQuorum توصي بالتخطيط لنحو 32K رمز (~24,000 كلمة) في كل عملية توليد، لأن أبحاث السياقات الطويلة تُظهر أن النماذج تستخدم منتصف المدخلات الطويلة بموثوقية أقل. هذه قاعدة تخطيط حذرة وليست حداً مقيساً لكل نموذج، لذا اختبر نموذجك. تُبقي تقنية وثيقة الجلسة سياق العمل دون نحو 4,000 رمز، فيبقى كل استدعاء توليد ضمن هذا النطاق بهامش واسع.',
           },
           {
             q: 'كيف أمنع النموذج من تغيير صوت شخصيتي في منتصف الرواية؟',
@@ -3350,7 +3342,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-07',
     dateModified: '2026-12-13',
     theme: 'Creative & Roleplay',
-    heroImage: '/images/local-llm-screenwriting-and-novel-drafting-overview-hero-ko.webp',
     title: '로컬 LLM으로 소설과 시나리오 집필하기: 10만 단어 이상을 위한 워크플로 가이드',
     seoTitle: '로컬 LLM 시나리오·소설 오프라인 집필 가이드 2026',
     intro:
@@ -3390,7 +3381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '컨텍스트를 잃지 않고 로컬 LLM으로 소설이나 시나리오를 집필하는 방법은 무엇입니까?',
         answer:
-          '핵심 기법은 구조화된 컨텍스트 주입입니다. 전체 원고를 컨텍스트 윈도에 붙여넣는 대신, 압축된 세션 문서를 유지하십시오. 인물 카드(이름, 지배적 특성, 말하기 방식), 완료된 챕터의 줄거리 요약(챕터당 100–200 단어), 현재 장면 설정(beat, 시점, 단어 상한)을 포함합니다. 이 세션 문서를 매 집필 세션 시작 시 주입하십시오. 성장하는 문서를 이어 달라고 요청하는 대신, 한 번에 한 장면씩 생성하십시오. 각 호출에는 압축된 상태만 담기므로 이 방식은 어떤 소설 길이에도 적용되며, 작가들이 원고 전체를 하나의 긴 컨텍스트 윈도에 넣으려 할 때 보고하는 컨텍스트 이탈과 목소리 상실을 줄여 줍니다.',
+          '핵심 기법은 구조화된 컨텍스트 주입입니다. 전체 원고를 컨텍스트 윈도에 붙여넣는 대신, 압축된 세션 문서를 유지하십시오. 인물 카드(이름, 지배적 특성, 말하기 방식), 완료된 챕터의 줄거리 요약(챕터당 100–150 단어), 현재 장면 설정(beat, 시점, 단어 상한)을 포함합니다. 이 세션 문서를 매 집필 세션 시작 시 주입하십시오. 성장하는 문서를 이어 달라고 요청하는 대신, 한 번에 한 장면씩 생성하십시오. 각 호출에는 압축된 상태만 담기므로 이 방식은 장편에도 쓸 수 있습니다. 다만 오래된 챕터 요약은 (예: 막 단위 요약 하나로) 압축해 세션 문서를 약 4,000 토큰 아래로 유지해야 합니다. 또한 작가들이 원고 전체를 하나의 긴 컨텍스트 윈도에 넣으려 할 때 보고하는 컨텍스트 이탈과 목소리 상실을 줄여 줍니다.',
         bullets: [
           '세션 문서 기법: 인물 카드 + 챕터 요약 + 현재 장면 설정을 세션 시작 시 주입합니다.',
           '한 번에 한 장면 생성 — 성장하는 문서를 약 32K 토큰 이상 "이어 쓰도록" 요청하지 마십시오.',
@@ -3436,7 +3427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**컨텍스트 윈도 계획 기준: 명목상 128K–1M 토큰, 계획은 약 32K.** 모델은 긴 입력의 중간을 덜 안정적으로 활용하므로("Lost in the Middle") 1회 생성당 약 32K 토큰(약 24,000 단어)으로 계획하고, 전체 원고 대신 세션 문서 기법을 사용하십시오.',
-          '**세션 문서 기법이 핵심 기술입니다.** 활성 인물 카드(인물당 150 단어), 챕터 요약(완료된 챕터당 100–200 단어), 현재 장면 설정을 담은 압축 텍스트 파일을 유지하십시오. 매 생성 세션 시작 시 주입하십시오.',
+          '**세션 문서 기법이 핵심 기술입니다.** 활성 인물 카드(인물당 150 단어), 챕터 요약(완료된 챕터당 100–150 단어), 현재 장면 설정을 담은 압축 텍스트 파일을 유지하십시오. 매 생성 세션 시작 시 주입하십시오.',
           '**한 번에 한 장면을 생성하십시오.** 성장하는 문서를 "이어 쓰도록" 요청하는 대신, 세션당 하나의 장면(200–600 단어)을 작성하도록 모델에 요청하십시오. 세션당 한 장면은 컨텍스트 이탈을 줄이고 일관된 목소리를 유지하는 데 도움이 됩니다.',
           '**시나리오는 beat sheet 우선으로 시작하십시오.** 스크립트 페이지를 생성하기 전에 장면 수준의 beat sheet를 먼저 생성하십시오. 이를 각 페이지 생성의 스캐폴드로 활용하십시오.',
           '**실행할 수 있는 모델을 고르고, 본인의 장면으로 시험해 보십시오.** 27B–31B급 dense 모델(Qwen3.8-27B, Gemma 4 31B)과 Llama 3.3 70B가 흔한 출발점입니다. PromptQuorum은 이 중 어느 것도 소설용으로 평가하지 않았으며, 공개된 창작 글쓰기 리더보드도 모델 순위가 서로 다릅니다.',
@@ -3680,7 +3671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '신뢰할 수 있게 사용할 수 있는 최대 컨텍스트 윈도는 얼마입니까?',
-            a: '모델은 128K에서 262,144 토큰을 내세우지만, PromptQuorum은 긴 컨텍스트 연구에서 모델이 긴 입력의 중간을 덜 안정적으로 활용한다고 보고되어 있으므로 1회 생성당 약 32K 토큰(~24,000 단어)으로 계획할 것을 권장합니다. 이는 보수적인 계획 규칙이며 모든 모델에 대해 측정된 한계가 아니므로, 사용하는 모델을 직접 시험하십시오. 세션 문서 기법은 작업 컨텍스트를 4,000–6,000 토큰 미만으로 유지하므로 모든 생성 호출이 이 범위 안에 충분히 들어갑니다.',
+            a: '모델은 128K에서 262,144 토큰을 내세우지만, PromptQuorum은 긴 컨텍스트 연구에서 모델이 긴 입력의 중간을 덜 안정적으로 활용한다고 보고되어 있으므로 1회 생성당 약 32K 토큰(~24,000 단어)으로 계획할 것을 권장합니다. 이는 보수적인 계획 규칙이며 모든 모델에 대해 측정된 한계가 아니므로, 사용하는 모델을 직접 시험하십시오. 세션 문서 기법은 작업 컨텍스트를 약 4,000 토큰 미만으로 유지하므로 모든 생성 호출이 이 범위 안에 충분히 들어갑니다.',
           },
           {
             q: '소설 중간에 모델이 인물의 목소리를 바꾸는 것을 어떻게 방지합니까?',
