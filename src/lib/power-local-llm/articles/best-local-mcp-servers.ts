@@ -482,7 +482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pick by what your local AI tool needs to reach: QMD for your notes and documents, LocalMCP for Mac Mail and Calendar, Codanna for code, Basic Memory for memory between sessions and Browser MCP for your signed-in browser. Run third-party servers in containers with ToolHive, and scan skills with SkillSpector before you install them.**`,
+    leadAnswerBlock: `**Pick by what your local AI tool needs to reach: QMD for your notes and documents, LocalMCP for Mac Mail and Calendar, Codanna for code, Basic Memory for memory between sessions and Browser MCP for your signed-in browser. Run third-party servers in containers with ToolHive, and scan skills with SkillSpector before you install them, though a scan is not a sandbox.**`,
     quickAnswerTop: {
       en: {
         question: `Which MCP servers should I pick for local AI?`,
@@ -542,7 +542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Your signed-in browser:** ${reviewLink('browser-mcp', 'en')}; ${reviewLink('tabpilot', 'en')} is the alternative with per-site approvals and an audit log.`,
           `**Skills for a coding agent:** ${reviewLink('ecc', 'en')} to install a toolkit, ${reviewLink('skillspector', 'en')} to scan a skill first.`,
           `**Servers in separate containers:** ${reviewLink('toolhive', 'en')}. **Many servers behind one address:** ${reviewLink('mcphub', 'en')} or ${reviewLink('agentgateway', 'en')}.`,
-          `**Web search for a local model:** see the [web-search-mcp review](/power-local-llm/web-search-mcp-review); its directory record lists the last update as August 2025, so check the project before you rely on it.`,
+          `**Web search for a local model:** see the [web-search-mcp review](/power-local-llm/web-search-mcp-review); its [GitHub repository](https://github.com/mrkrsl/web-search-mcp) shows the last commit in August 2025, so check the project before you rely on it.`,
         ],
       },
       pick_qmd: {
@@ -551,16 +551,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD is a free, MIT-licensed command-line tool that indexes your Markdown notes and documents on your computer and offers an MCP server so an AI app can search them.** According to its README, keyword, meaning-based and re-ranked search run on your machine by default, and remote model endpoints are opt-in. It needs Node.js or Bun and runs on Mac, Windows and Linux.`,
           `${factsLine('qmd', 'en', LABELS.en)}`,
-          `Skip it if you want a point-and-click app: it is a terminal tool, and its hybrid search first downloads several local models. According to its review, the optional HTTP server has no login of its own, so keep it on localhost or put your own sign-in in front.`,
+          `Skip it if you want a point-and-click app: it is a terminal tool, and its hybrid search first downloads several local models. Its [README](https://github.com/tobi/qmd#readme) says the endpoints of the optional HTTP server are unauthenticated and that it binds to localhost by default, so keep it there or put your own sign-in in front.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: Mac Mail, Calendar and Notes for Your AI Client`,
         content: [
-          `**LocalMCP is a paid Mac App Store app that runs a local MCP server so your AI client can search your Mail, Calendar, Contacts, Reminders and Notes, only for the sources you approve.** Changes to reminders, calendar and Shortcuts are optional and sit behind separate switches. It is not a chat app: you connect your own MCP client, which can use a local model, and it needs macOS 15.0 or later.`,
+          `**LocalMCP is a paid Mac App Store app that runs a local MCP server so your AI client can search your Mail, Calendar, Contacts, Reminders and Notes, only for the sources you approve, according to its [App Store listing](https://apps.apple.com/us/app/localmcp/id6811374818).** The listing says changes to reminders, calendar and Shortcuts are optional and off by default. It is not a chat app: you connect your own MCP client, which can use a local model, and the listing says it needs macOS 15.0 or later.`,
           `${factsLine('localmcp', 'en', LABELS.en)}`,
-          `Skip it if you use Windows or Linux or want open-source code: it is closed source and sold only through the Mac App Store. The client you connect receives what LocalMCP returns, and according to its review the app reached the store in October 2026 and had no user ratings yet.`,
+          `Skip it if you use Windows or Linux or want open-source code: it needs a Mac, and the [maker’s page](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) says it is currently available in the Mac App Store and names no source repository or licence. The client you connect may send what LocalMCP returns to its own services, and the App Store listing advises connecting only trusted clients and, when this list was written, said the app had not received enough ratings to display an overview.`,
         ],
       },
       pick_basic_memory: {
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory is an open-source tool that keeps what you and your AI assistant write as Markdown files on your computer and serves them over MCP, so the assistant can find them again in later sessions.** The same files open in Obsidian. It works with MCP clients such as Claude Desktop, Claude Code, Codex, Cursor and VS Code, and it is licensed under AGPL-3.0.`,
           `${factsLine('basic-memory', 'en', LABELS.en)}`,
-          `Skip it if you want no background behaviour: according to its review it checks for updates every 24 hours, installs patch releases silently from version 1.1 and sends usage events unless you opt out. The paid cloud sync is optional, and an assistant that reads a note passes its text to whatever model it uses.`,
+          `Skip it if you want no background behaviour: its [README](https://github.com/basicmachines-co/basic-memory#readme) says \`uv tool\` and Homebrew installs check for updates every 24 hours and apply them silently (from version 1.1 only patch releases, per its [release notes](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)), and that it sends minimal anonymous telemetry events unless you opt out. The paid cloud sync is optional, and an assistant that reads a note passes its text to whatever model it uses.`,
         ],
       },
       pick_codanna: {
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna is a free, Apache-2.0 server that indexes your code on your own computer and answers a coding agent’s questions about it over MCP or the command line.** It searches by symbol or by meaning and shows what calls a function and what a change would touch. Its README names Claude Code, Cursor, Windsurf, Codex and Gemini as clients.`,
           `${factsLine('codanna', 'en', LABELS.en)}`,
-          `Skip it on an Intel Mac, or if Windows is your main system: macOS support is Apple silicon only from version 0.17.1, and the README calls Windows support experimental. According to its review, the HTTP and HTTPS server modes of version 0.18.0 use a fixed placeholder token or none, so keep them on your own machine.`,
+          `Skip it on an Intel Mac, or if Windows is your main system: macOS support is Apple silicon only from version 0.17.1, and the [README](https://github.com/bartolli/codanna#readme) calls Windows support experimental. In the version 0.18.0 source code, the [HTTP server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) accepts one fixed placeholder token and the [HTTPS server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) requires none, so keep both modes on your own machine.`,
         ],
       },
       pick_browser_mcp: {
@@ -596,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive is a free, Apache-2.0 platform from Stacklok that starts each MCP server in its own container and connects it to your AI client, from a desktop app or the command line.** Its documentation says network isolation is on by default for local servers, and it can configure clients such as Claude Code, Cursor and LM Studio. Desktop apps exist for Mac, Windows and Linux, and Stacklok also sells a commercial Enterprise edition.`,
           `${factsLine('toolhive', 'en', LABELS.en)}`,
-          `Skip it if you cannot or do not want to run Docker, Podman or another container runtime, because it needs one first. According to its review, the desktop app sends error and performance data by default (it can be switched off), and the project has published recent security advisories, so keep it current; a container narrows what a server can reach but is no guarantee.`,
+          `Skip it if you cannot or do not want to run Docker, Podman or another container runtime, because it needs one first. Its [installation guide](https://docs.stacklok.com/toolhive/guides-ui/install) says the desktop app collects error reports, performance metrics and usage patterns by default and that you can turn this off in settings. The project has published security advisories (see its [security page](https://github.com/stacklok/toolhive/security/advisories)), so keep it current; a container narrows what a server can reach but is no guarantee.`,
         ],
       },
       pick_ecc: {
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC is an MIT-licensed toolkit of agents, skills, hooks, rules and memory that you install into a coding agent such as Claude Code or Codex.** It runs no model itself: the agent you already use decides which model answers. Setup is one terminal command with Node.js, and the toolkit is free; only an optional GitHub App is paid.`,
           `${factsLine('ecc', 'en', LABELS.en)}`,
-          `Skip it if you want a plain MCP server or do not want hooks, because hooks run commands on your machine and its README says pinning a version is not a security audit. The optional GitHub App sends commit data to Anthropic’s Claude API according to ECC’s privacy policy, and the usage figures on its website are self-reported.`,
+          `Skip it if you want a plain MCP server or do not want hooks, because hooks run commands on your machine and its [README](https://github.com/affaan-m/ECC#readme) says pinning a version is not a security audit. The optional GitHub App sends commit data to Anthropic’s Claude API according to ECC’s [privacy policy](https://ecc.tools/privacy), and the usage figures on its website are self-reported.`,
         ],
       },
       pick_skillspector: {
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector is NVIDIA’s free, Apache-2.0 command-line scanner that checks an agent skill for risky instructions and code before you install it.** It accepts Git repositories, ZIP files, folders and single files and reports a risk score. It runs from Python or Docker on Mac, Windows and Linux, and it can also run as an MCP server so an agent can scan before installing.`,
           `${factsLine('skillspector', 'en', LABELS.en)}`,
-          `Skip it if you expect a guarantee: it is not a sandbox, it does not run the skill, and a SAFE result is not proof. According to its README, the default scan sends eligible file contents to a model endpoint, so use the \`--no-llm\` option for static checks only, or set the provider to Ollama to keep that analysis on your machine.`,
+          `Skip it if you expect a guarantee: it is not a sandbox, it does not run the skill, and a SAFE result is not proof. According to its [README](https://github.com/NVIDIA/SkillSpector#readme), the default scan sends eligible file contents to a model endpoint, so use the \`--no-llm\` option for static checks only, or set the provider to Ollama to keep that analysis on your machine.`,
         ],
       },
       picksTable: {
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Giving a server more access than the job needs.** A file, mail or browser server holds that access for every request; start with one folder, one mailbox or one project, and keep approval prompts on for anything that changes data.`,
           `**Installing a server from an unknown source.** A local server runs commands with your account’s privileges; read the install command and the project page before you run it.`,
           `**Trusting what a tool returns.** Text from a web page, a mail or a file can contain instructions aimed at the model; the NVIDIA documentation for SkillSpector lists prompt injection and MCP tool poisoning among the risks it checks for.`,
-          `**Leaving a server open on your network.** According to their reviews, QMD, Codanna and SkillSpector each offer an HTTP mode with no login or only a placeholder one; keep such modes on 127.0.0.1 or put your own sign-in in front.`,
+          `**Leaving a server open on your network.** The [QMD README](https://github.com/tobi/qmd#readme) says its HTTP endpoints are unauthenticated, the [SkillSpector README](https://github.com/NVIDIA/SkillSpector#readme) says its HTTP transport ships without authentication (though it restricts HTTP bindings to loopback addresses), and the Codanna version 0.18.0 source code accepts one fixed placeholder token in HTTP mode and none in HTTPS mode; keep such modes on localhost or put your own sign-in in front.`,
           `**Assuming “local” means no data goes online.** The server may run on your computer while the client you connect sends its results to a hosted model; check the Runs column and your client’s settings.`,
           `**Installing a skill without a look first.** A skill can ask for more than its description says, so scan it before you install it, and treat an app with no update for months as possibly unmaintained.`,
         ],
@@ -672,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `What is the difference between a skill and an MCP server?`, a: `A skill is a package of instructions, and sometimes code, that a coding agent such as Claude Code or Codex loads to follow a procedure. An MCP server instead offers tools and data that the agent calls. Both run with the access you give them, which is why SkillSpector scans skills and ToolHive contains servers.` },
           { q: `Are MCP servers safe to install?`, a: `Not automatically. A local MCP server runs with your account’s privileges, so a faulty or malicious one could read files or run commands. The official MCP security guidance recommends restricted access and a consent step before commands run, so install from the maker’s own page, read what the server can reach and give it the narrowest access that works.` },
           { q: `Do MCP servers send my data anywhere?`, a: `A local server runs on your computer, but the AI client you connect receives what the server returns and may pass it to a hosted model. The Runs column shows Local or Hybrid, and a hybrid app can use cloud services for some features.` },
-          { q: `Which MCP server gives a local model web search?`, a: `The directory lists web-search-mcp for that job: a locally hosted server that gives local models in tools such as LM Studio web search and page-content access. Its record lists the last update as August 2025, so read its [review](/power-local-llm/web-search-mcp-review) and check the project before you rely on it. Browser MCP can also work in your signed-in browser.` },
+          { q: `Which MCP server gives a local model web search?`, a: `The directory lists web-search-mcp for that job: its [README](https://github.com/mrkrsl/web-search-mcp#readme) describes a locally hosted MCP server that offers web search and page-content extraction to local models and says it was developed and tested with LM Studio and LibreChat. Its repository shows the last commit in August 2025, so read its [review](/power-local-llm/web-search-mcp-review) and check the project before you rely on it. Browser MCP can also work in your signed-in browser.` },
           { q: `Which servers work with a local model such as Ollama or LM Studio?`, a: `The model runs in the client you connect, not in the server, so choose a client that supports MCP and your local model. ToolHive lists LM Studio among the clients it can configure, and the [Ollama MCP setup guide](/power-local-llm/local-ai-agents-with-mcp) covers a client for Ollama. Some servers, such as SkillSpector, can also call a local model for their own analysis.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
         ],
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Wählen Sie danach, worauf Ihr lokales KI-Werkzeug zugreifen soll: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis über Sitzungen hinweg und Browser MCP für Ihren angemeldeten Browser. Betreiben Sie fremde Server mit ToolHive in Containern und prüfen Sie Skills mit SkillSpector, bevor Sie sie installieren.**`,
+    leadAnswerBlock: `**Wählen Sie danach, worauf Ihr lokales KI-Werkzeug zugreifen soll: QMD für Notizen und Dokumente, LocalMCP für Mail und Kalender auf dem Mac, Codanna für Code, Basic Memory für ein Gedächtnis über Sitzungen hinweg und Browser MCP für Ihren angemeldeten Browser. Betreiben Sie fremde Server mit ToolHive in Containern und prüfen Sie Skills mit SkillSpector, bevor Sie sie installieren, auch wenn ein Scan keine Sandbox ist.**`,
     quickAnswerTop: {
       de: {
         question: `Welche MCP-Server sollte ich für lokale KI wählen?`,
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ihr angemeldeter Browser:** ${reviewLink('browser-mcp', 'de')}; ${reviewLink('tabpilot', 'de')} ist die Alternative mit Freigaben pro Website und einem Prüfprotokoll.`,
           `**Skills für einen Coding-Agenten:** ${reviewLink('ecc', 'de')} installiert ein Toolkit, ${reviewLink('skillspector', 'de')} prüft einen Skill vorab.`,
           `**Server in getrennten Containern:** ${reviewLink('toolhive', 'de')}. **Viele Server hinter einer Adresse:** ${reviewLink('mcphub', 'de')} oder ${reviewLink('agentgateway', 'de')}.`,
-          `**Websuche für ein lokales Modell:** siehe die [Rezension von web-search-mcp](/de/power-local-llm/web-search-mcp-review); im Verzeichniseintrag steht als letztes Update August 2025, prüfen Sie das Projekt also, bevor Sie sich darauf verlassen.`,
+          `**Websuche für ein lokales Modell:** siehe die [Rezension von web-search-mcp](/de/power-local-llm/web-search-mcp-review); das [GitHub-Repository](https://github.com/mrkrsl/web-search-mcp) zeigt den letzten Commit im August 2025, prüfen Sie das Projekt also, bevor Sie sich darauf verlassen.`,
         ],
       },
       pick_qmd: {
@@ -824,16 +824,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD ist ein kostenloses Kommandozeilenwerkzeug unter MIT-Lizenz, das Ihre Markdown-Notizen und Dokumente auf Ihrem Computer indiziert und einen MCP-Server anbietet, über den eine KI-App sie durchsuchen kann.** Laut README laufen Stichwort-, Bedeutungs- und neu gewichtete Suche standardmäßig auf Ihrem Rechner, entfernte Modell-Endpunkte sind optional. Es braucht Node.js oder Bun und läuft auf Mac, Windows und Linux.`,
           `${factsLine('qmd', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine App zum Anklicken wollen: Es ist ein Terminal-Werkzeug, und die Hybridsuche lädt zuerst mehrere lokale Modelle herunter. Laut Rezension hat der optionale HTTP-Server keine eigene Anmeldung; betreiben Sie ihn nur auf localhost oder setzen Sie eine eigene Anmeldung davor.`,
+          `Verzichten Sie darauf, wenn Sie eine App zum Anklicken wollen: Es ist ein Terminal-Werkzeug, und die Hybridsuche lädt zuerst mehrere lokale Modelle herunter. Laut [README](https://github.com/tobi/qmd#readme) sind die Endpunkte des optionalen HTTP-Servers nicht authentifiziert, und er bindet standardmäßig an localhost; belassen Sie es dabei oder setzen Sie eine eigene Anmeldung davor.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: Mail, Kalender und Notizen vom Mac für Ihren KI-Client`,
         content: [
-          `**LocalMCP ist eine kostenpflichtige Mac-App aus dem Mac App Store, die einen lokalen MCP-Server startet, über den Ihr KI-Client Mail, Kalender, Kontakte, Erinnerungen und Notizen durchsuchen kann, nur für die Quellen, die Sie freigeben.** Änderungen an Erinnerungen, Kalender und Kurzbefehlen sind optional und hängen an eigenen Schaltern. Es ist keine Chat-App: Sie verbinden Ihren eigenen MCP-Client, der ein lokales Modell nutzen kann, und benötigen macOS 15.0 oder neuer.`,
+          `**LocalMCP ist eine kostenpflichtige Mac-App aus dem Mac App Store, die einen lokalen MCP-Server startet, über den Ihr KI-Client Mail, Kalender, Kontakte, Erinnerungen und Notizen durchsuchen kann, nur für die Quellen, die Sie freigeben, laut ihrer [App-Store-Seite](https://apps.apple.com/de/app/localmcp/id6811374818).** Laut dieser Seite sind Änderungen an Erinnerungen, Kalender und Kurzbefehlen optional und standardmäßig ausgeschaltet. Es ist keine Chat-App: Sie verbinden Ihren eigenen MCP-Client, der ein lokales Modell nutzen kann, und laut der Seite benötigen Sie macOS 15.0 oder neuer.`,
           `${factsLine('localmcp', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Windows oder Linux nutzen oder offenen Quellcode wollen: Die App ist Closed Source und nur im Mac App Store erhältlich. Der verbundene Client erhält, was LocalMCP zurückgibt; laut Rezension kam die App im Oktober 2026 in den Store und hatte noch keine Nutzerbewertungen.`,
+          `Verzichten Sie darauf, wenn Sie Windows oder Linux nutzen oder offenen Quellcode wollen: Sie brauchen einen Mac, und laut [Herstellerseite](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) ist die App derzeit im Mac App Store erhältlich; ein Quellcode-Repository oder eine Lizenz nennt die Seite nicht. Der verbundene Client kann zurückgegebene Inhalte an eigene Dienste senden; die App-Store-Seite rät, nur vertrauenswürdige Clients zu verbinden, und wies beim Verfassen dieser Liste darauf hin, dass noch nicht genug Bewertungen für eine Übersicht vorlagen.`,
         ],
       },
       pick_basic_memory: {
@@ -842,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory ist ein Open-Source-Werkzeug, das aufbewahrt, was Sie und Ihr KI-Assistent schreiben, als Markdown-Dateien auf Ihrem Computer und über MCP bereitstellt, damit der Assistent sie in späteren Sitzungen wiederfindet.** Dieselben Dateien öffnen sich in Obsidian. Es arbeitet mit MCP-Clients wie Claude Desktop, Claude Code, Codex, Cursor und VS Code zusammen und steht unter AGPL-3.0.`,
           `${factsLine('basic-memory', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie kein Verhalten im Hintergrund wollen: Laut Rezension prüft es alle 24 Stunden auf Updates, installiert ab Version 1.1 Patch-Releases still und sendet Nutzungsereignisse, solange Sie nicht widersprechen. Die kostenpflichtige Cloud-Synchronisierung ist optional, und ein Assistent, der eine Notiz liest, gibt ihren Text an das Modell weiter, das er nutzt.`,
+          `Verzichten Sie darauf, wenn Sie kein Verhalten im Hintergrund wollen: Laut [README](https://github.com/basicmachines-co/basic-memory#readme) prüfen Installationen mit \`uv tool\` und Homebrew alle 24 Stunden auf Updates und wenden sie still an (ab Version 1.1 nur Patch-Releases, laut den [Release Notes](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)), und es sendet minimale, anonyme Telemetrie-Ereignisse, solange Sie nicht widersprechen. Die kostenpflichtige Cloud-Synchronisierung ist optional, und ein Assistent, der eine Notiz liest, gibt ihren Text an das Modell weiter, das er nutzt.`,
         ],
       },
       pick_codanna: {
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna ist ein kostenloser Server unter Apache-2.0, der Ihren Code auf Ihrem eigenen Computer indiziert und die Fragen eines Coding-Agenten dazu über MCP oder die Kommandozeile beantwortet.** Er sucht nach Symbolen oder nach Bedeutung und zeigt, was eine Funktion aufruft und was eine Änderung berühren würde. Das README nennt Claude Code, Cursor, Windsurf, Codex und Gemini als Clients.`,
           `${factsLine('codanna', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf bei einem Intel-Mac oder wenn Windows Ihr Hauptsystem ist: macOS wird ab Version 0.17.1 nur noch mit Apple Silicon unterstützt, und das README nennt die Windows-Unterstützung experimentell. Laut Rezension verwenden die HTTP- und HTTPS-Servermodi von Version 0.18.0 ein festes Platzhalter-Token oder keines; betreiben Sie sie nur auf Ihrem eigenen Rechner.`,
+          `Verzichten Sie darauf bei einem Intel-Mac oder wenn Windows Ihr Hauptsystem ist: macOS wird ab Version 0.17.1 nur noch mit Apple Silicon unterstützt, und das [README](https://github.com/bartolli/codanna#readme) nennt die Windows-Unterstützung experimentell. Im Quellcode von Version 0.18.0 akzeptiert der [HTTP-Server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) ein einziges festes Platzhalter-Token, und der [HTTPS-Server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) verlangt keines; betreiben Sie beide Modi nur auf Ihrem eigenen Rechner.`,
         ],
       },
       pick_browser_mcp: {
@@ -869,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive ist eine kostenlose Plattform von Stacklok unter Apache-2.0, die jeden MCP-Server in einem eigenen Container startet und mit Ihrem KI-Client verbindet, per Desktop-App oder Kommandozeile.** Laut Dokumentation ist die Netzwerkisolierung für lokale Server standardmäßig aktiv, und es kann Clients wie Claude Code, Cursor und LM Studio einrichten. Desktop-Apps gibt es für Mac, Windows und Linux; Stacklok verkauft außerdem eine kommerzielle Enterprise-Ausgabe.`,
           `${factsLine('toolhive', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Docker, Podman oder eine andere Container-Laufzeit nicht betreiben können oder wollen, denn es setzt eine voraus. Laut Rezension sendet die Desktop-App standardmäßig Fehler- und Leistungsdaten (abschaltbar), und es gibt aktuelle Sicherheitshinweise, halten Sie es also aktuell; ein Container verengt, was ein Server erreicht, ist aber keine Garantie.`,
+          `Verzichten Sie darauf, wenn Sie Docker, Podman oder eine andere Container-Laufzeit nicht betreiben können oder wollen, denn es setzt eine voraus. Laut [Installationsanleitung](https://docs.stacklok.com/toolhive/guides-ui/install) sammelt die Desktop-App standardmäßig Fehlerberichte, Leistungsmetriken und Nutzungsmuster, was sich in den Einstellungen abschalten lässt. Das Projekt hat Sicherheitshinweise veröffentlicht (siehe seine [Sicherheitsseite](https://github.com/stacklok/toolhive/security/advisories)), halten Sie es also aktuell; ein Container verengt, was ein Server erreicht, ist aber keine Garantie.`,
         ],
       },
       pick_ecc: {
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC ist ein Toolkit unter MIT-Lizenz aus Agenten, Skills, Hooks, Regeln und Gedächtnis, das Sie in einen Coding-Agenten wie Claude Code oder Codex installieren.** Es betreibt selbst kein Modell: Der Agent, den Sie ohnehin nutzen, entscheidet, welches Modell antwortet. Die Einrichtung ist ein Terminal-Befehl mit Node.js, das Toolkit ist kostenlos; nur eine optionale GitHub-App kostet.`,
           `${factsLine('ecc', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie nur einen schlichten MCP-Server wollen oder keine Hooks möchten: Hooks führen Befehle auf Ihrem Rechner aus, und laut README ist das Festschreiben einer Version keine Sicherheitsprüfung. Die optionale GitHub-App sendet laut Datenschutzerklärung von ECC Commit-Daten an die Claude-API von Anthropic, und die Nutzungszahlen auf der Website sind Eigenangaben.`,
+          `Verzichten Sie darauf, wenn Sie nur einen schlichten MCP-Server wollen oder keine Hooks möchten: Hooks führen Befehle auf Ihrem Rechner aus, und laut [README](https://github.com/affaan-m/ECC#readme) ist das Festschreiben einer Version keine Sicherheitsprüfung. Die optionale GitHub-App sendet laut [Datenschutzerklärung](https://ecc.tools/privacy) von ECC Commit-Daten an die Claude-API von Anthropic, und die Nutzungszahlen auf der Website sind Eigenangaben.`,
         ],
       },
       pick_skillspector: {
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector ist ein kostenloser Kommandozeilen-Scanner von NVIDIA unter Apache-2.0, der einen Agent-Skill vor der Installation auf riskante Anweisungen und riskanten Code prüft.** Er nimmt Git-Repositories, ZIP-Dateien, Ordner und einzelne Dateien an und meldet einen Risikowert. Er läuft per Python oder Docker auf Mac, Windows und Linux und kann auch als MCP-Server laufen, damit ein Agent vor der Installation scannen kann.`,
           `${factsLine('skillspector', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine Garantie erwarten: Er ist keine Sandbox, führt den Skill nicht aus, und ein Ergebnis „SAFE“ ist kein Beweis. Laut README sendet der Standardscan geeignete Dateiinhalte an einen Modell-Endpunkt; nutzen Sie die Option \`--no-llm\` für reine statische Prüfungen oder stellen Sie den Anbieter auf Ollama, damit die Analyse auf Ihrem Rechner bleibt.`,
+          `Verzichten Sie darauf, wenn Sie eine Garantie erwarten: Er ist keine Sandbox, führt den Skill nicht aus, und ein Ergebnis „SAFE“ ist kein Beweis. Laut [README](https://github.com/NVIDIA/SkillSpector#readme) sendet der Standardscan geeignete Dateiinhalte an einen Modell-Endpunkt; nutzen Sie die Option \`--no-llm\` für reine statische Prüfungen oder stellen Sie den Anbieter auf Ollama, damit die Analyse auf Ihrem Rechner bleibt.`,
         ],
       },
       picksTable: {
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Einem Server mehr Zugriff geben, als die Aufgabe braucht.** Ein Datei-, Mail- oder Browser-Server hält diesen Zugriff bei jeder Anfrage; beginnen Sie mit einem Ordner, einem Postfach oder einem Projekt und lassen Sie Rückfragen aktiv, wenn etwas Daten ändert.`,
           `**Einen Server aus unbekannter Quelle installieren.** Ein lokaler Server führt Befehle mit den Rechten Ihres Kontos aus; lesen Sie den Installationsbefehl und die Projektseite, bevor Sie ihn starten.`,
           `**Dem vertrauen, was ein Werkzeug zurückgibt.** Text aus einer Webseite, einer Mail oder einer Datei kann Anweisungen an das Modell enthalten; die NVIDIA-Dokumentation zu SkillSpector nennt Prompt Injection und MCP Tool Poisoning unter den geprüften Risiken.`,
-          `**Einen Server im Netzwerk offen lassen.** Laut ihren Rezensionen bieten QMD, Codanna und SkillSpector jeweils einen HTTP-Modus ohne Anmeldung oder nur mit Platzhalter-Anmeldung; betreiben Sie solche Modi auf 127.0.0.1 oder setzen Sie eine eigene Anmeldung davor.`,
+          `**Einen Server im Netzwerk offen lassen.** Laut dem [README von QMD](https://github.com/tobi/qmd#readme) sind dessen HTTP-Endpunkte nicht authentifiziert, laut dem [README von SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) wird dessen HTTP-Transport ohne Authentifizierung ausgeliefert (er beschränkt HTTP-Bindungen allerdings auf Loopback-Adressen), und der Quellcode von Codanna 0.18.0 akzeptiert im HTTP-Modus ein festes Platzhalter-Token und im HTTPS-Modus keines; betreiben Sie solche Modi auf localhost oder setzen Sie eine eigene Anmeldung davor.`,
           `**Annehmen, „lokal“ heiße, dass keine Daten ins Netz gehen.** Der Server kann auf Ihrem Computer laufen, während der verbundene Client seine Ergebnisse an ein gehostetes Modell sendet; prüfen Sie die Spalte „Ausführung“ und die Einstellungen Ihres Clients.`,
           `**Einen Skill ungeprüft installieren.** Ein Skill kann mehr verlangen, als seine Beschreibung sagt; scannen Sie ihn vor der Installation und halten Sie eine App ohne Update seit Monaten für möglicherweise nicht mehr gepflegt.`,
         ],
@@ -945,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Was ist der Unterschied zwischen einem Skill und einem MCP-Server?`, a: `Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent wie Claude Code oder Codex lädt, um ein Vorgehen zu befolgen. Ein MCP-Server bietet dagegen Werkzeuge und Daten, die der Agent aufruft. Beide laufen mit dem Zugriff, den Sie ihnen geben; deshalb prüft SkillSpector Skills und kapselt ToolHive Server.` },
           { q: `Ist die Installation von MCP-Servern sicher?`, a: `Nicht automatisch. Ein lokaler MCP-Server läuft mit den Rechten Ihres Kontos, ein fehlerhafter oder bösartiger könnte also Dateien lesen oder Befehle ausführen. Die offiziellen MCP-Sicherheitshinweise empfehlen eingeschränkten Zugriff und eine Zustimmung, bevor Befehle laufen; installieren Sie daher von der Seite des Herstellers, lesen Sie, was der Server erreichen kann, und geben Sie ihm den engsten Zugriff, der genügt.` },
           { q: `Senden MCP-Server meine Daten irgendwohin?`, a: `Ein lokaler Server läuft auf Ihrem Computer, doch der verbundene KI-Client erhält, was der Server zurückgibt, und kann es an ein gehostetes Modell weiterreichen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine Hybrid-App kann für einzelne Funktionen Cloud-Dienste nutzen.` },
-          { q: `Welcher MCP-Server gibt einem lokalen Modell Websuche?`, a: `Das Verzeichnis führt dafür web-search-mcp auf: einen lokal betriebenen Server, der lokalen Modellen in Werkzeugen wie LM Studio Websuche und Zugriff auf Seiteninhalte gibt. Im Eintrag steht als letztes Update August 2025; lesen Sie die [Rezension](/de/power-local-llm/web-search-mcp-review) und prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Browser MCP kann außerdem in Ihrem angemeldeten Browser arbeiten.` },
+          { q: `Welcher MCP-Server gibt einem lokalen Modell Websuche?`, a: `Das Verzeichnis führt dafür web-search-mcp auf: Laut [README](https://github.com/mrkrsl/web-search-mcp#readme) ist es ein lokal betriebener MCP-Server, der lokalen Modellen Websuche und das Auslesen von Seiteninhalten bietet und mit LM Studio und LibreChat entwickelt und getestet wurde. Das Repository zeigt den letzten Commit im August 2025; lesen Sie die [Rezension](/de/power-local-llm/web-search-mcp-review) und prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Browser MCP kann außerdem in Ihrem angemeldeten Browser arbeiten.` },
           { q: `Welche Server funktionieren mit einem lokalen Modell wie Ollama oder LM Studio?`, a: `Das Modell läuft im verbundenen Client, nicht im Server; wählen Sie daher einen Client, der MCP und Ihr lokales Modell unterstützt. ToolHive nennt LM Studio unter den Clients, die es einrichten kann, und die [Anleitung zu Ollama und MCP](/de/power-local-llm/local-ai-agents-with-mcp) behandelt einen Client für Ollama. Einige Server wie SkillSpector können für ihre eigene Analyse zusätzlich ein lokales Modell aufrufen.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum unterhält zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Choisissez selon ce que votre outil d’IA locale doit atteindre : QMD pour vos notes et documents, LocalMCP pour le courrier et l’agenda du Mac, Codanna pour le code, Basic Memory pour une mémoire d’une session à l’autre et Browser MCP pour votre navigateur connecté. Faites tourner les serveurs tiers dans des conteneurs avec ToolHive, et analysez les skills avec SkillSpector avant de les installer.**`,
+    leadAnswerBlock: `**Choisissez selon ce que votre outil d’IA locale doit atteindre : QMD pour vos notes et documents, LocalMCP pour le courrier et l’agenda du Mac, Codanna pour le code, Basic Memory pour une mémoire d’une session à l’autre et Browser MCP pour votre navigateur connecté. Faites tourner les serveurs tiers dans des conteneurs avec ToolHive, et analysez les skills avec SkillSpector avant de les installer, même si une analyse n’est pas un bac à sable.**`,
     quickAnswerTop: {
       fr: {
         question: `Quels serveurs MCP choisir pour l’IA locale ?`,
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Votre navigateur connecté :** ${reviewLink('browser-mcp', 'fr')} ; ${reviewLink('tabpilot', 'fr')} est l’alternative avec autorisations par site et journal d’audit.`,
           `**Des skills pour un agent de code :** ${reviewLink('ecc', 'fr')} pour installer une boîte à outils, ${reviewLink('skillspector', 'fr')} pour analyser un skill d’abord.`,
           `**Des serveurs dans des conteneurs séparés :** ${reviewLink('toolhive', 'fr')}. **Plusieurs serveurs derrière une seule adresse :** ${reviewLink('mcphub', 'fr')} ou ${reviewLink('agentgateway', 'fr')}.`,
-          `**Une recherche web pour un modèle local :** voir l’[avis sur web-search-mcp](/fr/power-local-llm/web-search-mcp-review) ; sa fiche indique août 2025 comme dernière mise à jour, vérifiez donc le projet avant de vous y fier.`,
+          `**Une recherche web pour un modèle local :** voir l’[avis sur web-search-mcp](/fr/power-local-llm/web-search-mcp-review) ; son [dépôt GitHub](https://github.com/mrkrsl/web-search-mcp) montre le dernier commit en août 2025, vérifiez donc le projet avant de vous y fier.`,
         ],
       },
       pick_qmd: {
@@ -1097,16 +1097,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD est un outil en ligne de commande gratuit, sous licence MIT, qui indexe vos notes Markdown et vos documents sur votre ordinateur et propose un serveur MCP pour qu’une application d’IA puisse les interroger.** Selon son README, la recherche par mots-clés, par sens et reclassée tourne par défaut sur votre machine, et les points d’accès distants sont facultatifs. Il demande Node.js ou Bun et fonctionne sur Mac, Windows et Linux.`,
           `${factsLine('qmd', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application à cliquer : c’est un outil de terminal, et sa recherche hybride télécharge d’abord plusieurs modèles locaux. Selon son avis, le serveur HTTP facultatif n’a pas d’identification propre ; gardez-le sur localhost ou placez votre propre connexion devant.`,
+          `Passez votre chemin si vous voulez une application à cliquer : c’est un outil de terminal, et sa recherche hybride télécharge d’abord plusieurs modèles locaux. Son [README](https://github.com/tobi/qmd#readme) indique que les points d’accès du serveur HTTP facultatif ne sont pas authentifiés et qu’il écoute sur localhost par défaut ; gardez-le ainsi ou placez votre propre connexion devant.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: Courrier, agenda et notes du Mac pour votre client d’IA`,
         content: [
-          `**LocalMCP est une application payante du Mac App Store qui lance un serveur MCP local pour que votre client d’IA puisse chercher dans Mail, Calendrier, Contacts, Rappels et Notes, uniquement pour les sources que vous autorisez.** Les modifications des rappels, du calendrier et des Raccourcis sont facultatives et dépendent d’interrupteurs séparés. Ce n’est pas une application de chat : vous connectez votre propre client MCP, qui peut utiliser un modèle local, et il faut macOS 15.0 ou plus récent.`,
+          `**LocalMCP est une application payante du Mac App Store qui lance un serveur MCP local pour que votre client d’IA puisse chercher dans Mail, Calendrier, Contacts, Rappels et Notes, uniquement pour les sources que vous autorisez, d’après sa [fiche App Store](https://apps.apple.com/us/app/localmcp/id6811374818).** La fiche précise que les modifications des rappels, du calendrier et des Raccourcis sont facultatives et désactivées par défaut. Ce n’est pas une application de chat : vous connectez votre propre client MCP, qui peut utiliser un modèle local, et la fiche indique qu’il faut macOS 15.0 ou plus récent.`,
           `${factsLine('localmcp', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous utilisez Windows ou Linux ou si vous voulez du code ouvert : l’application est fermée et vendue uniquement sur le Mac App Store. Le client connecté reçoit ce que LocalMCP renvoie ; selon son avis, l’application est arrivée sur le store en octobre 2026 et n’avait pas encore de notes d’utilisateurs.`,
+          `Passez votre chemin si vous utilisez Windows ou Linux ou si vous voulez du code ouvert : il faut un Mac, et la [page du développeur](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) indique qu’il est actuellement disponible sur le Mac App Store, sans citer de dépôt de code source ni de licence. Le client connecté peut transmettre ce que LocalMCP renvoie à ses propres services ; la fiche App Store conseille de ne connecter que des clients de confiance et indiquait, à la rédaction de cette liste, que l’application n’avait pas reçu assez de notes pour afficher un aperçu.`,
         ],
       },
       pick_basic_memory: {
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory est un outil open source qui conserve ce que vous et votre assistant d’IA écrivez sous forme de fichiers Markdown sur votre ordinateur et les sert via MCP, pour que l’assistant les retrouve lors des sessions suivantes.** Les mêmes fichiers s’ouvrent dans Obsidian. Il fonctionne avec des clients MCP comme Claude Desktop, Claude Code, Codex, Cursor et VS Code, sous licence AGPL-3.0.`,
           `${factsLine('basic-memory', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous ne voulez aucune activité en arrière-plan : selon son avis, il vérifie les mises à jour toutes les 24 heures, installe les correctifs en silence à partir de la version 1.1 et envoie des événements d’usage sauf si vous les refusez. La synchronisation cloud payante est facultative, et un assistant qui lit une note transmet son texte au modèle qu’il utilise.`,
+          `Passez votre chemin si vous ne voulez aucune activité en arrière-plan : son [README](https://github.com/basicmachines-co/basic-memory#readme) indique que les installations \`uv tool\` et Homebrew vérifient les mises à jour toutes les 24 heures et les appliquent en silence (à partir de la version 1.1, seulement les correctifs, selon ses [notes de version](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)), et qu’il envoie des événements de télémétrie anonymes et minimaux sauf si vous les refusez. La synchronisation cloud payante est facultative, et un assistant qui lit une note transmet son texte au modèle qu’il utilise.`,
         ],
       },
       pick_codanna: {
@@ -1124,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna est un serveur gratuit, sous licence Apache-2.0, qui indexe votre code sur votre propre ordinateur et répond aux questions d’un agent de code à ce sujet via MCP ou la ligne de commande.** Il cherche par symbole ou par sens et montre ce qui appelle une fonction et ce qu’une modification toucherait. Son README cite Claude Code, Cursor, Windsurf, Codex et Gemini comme clients.`,
           `${factsLine('codanna', 'fr', LABELS.fr)}`,
-          `Passez votre chemin sur un Mac Intel ou si Windows est votre système principal : sur macOS, seul Apple silicon est pris en charge à partir de la version 0.17.1, et le README juge la prise en charge de Windows expérimentale. Selon son avis, les modes serveur HTTP et HTTPS de la version 0.18.0 utilisent un jeton fixe factice ou aucun ; gardez-les sur votre propre machine.`,
+          `Passez votre chemin sur un Mac Intel ou si Windows est votre système principal : sur macOS, seul Apple silicon est pris en charge à partir de la version 0.17.1, et le [README](https://github.com/bartolli/codanna#readme) juge la prise en charge de Windows expérimentale. Dans le code source de la version 0.18.0, le [serveur HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) accepte un seul jeton fixe factice et le [serveur HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) n’en exige aucun ; gardez les deux modes sur votre propre machine.`,
         ],
       },
       pick_browser_mcp: {
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive est une plateforme gratuite de Stacklok, sous licence Apache-2.0, qui lance chaque serveur MCP dans son propre conteneur et le relie à votre client d’IA, depuis une application de bureau ou la ligne de commande.** Selon sa documentation, l’isolation réseau est activée par défaut pour les serveurs locaux, et il peut configurer des clients comme Claude Code, Cursor et LM Studio. Des applications de bureau existent pour Mac, Windows et Linux ; Stacklok vend aussi une édition Enterprise commerciale.`,
           `${factsLine('toolhive', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous ne pouvez pas ou ne voulez pas faire tourner Docker, Podman ou un autre moteur de conteneurs, car il en faut un au préalable. Selon son avis, l’application de bureau envoie par défaut des données d’erreur et de performance (désactivables), et des avis de sécurité récents existent : gardez-la à jour ; un conteneur réduit ce qu’un serveur atteint, sans offrir de garantie.`,
+          `Passez votre chemin si vous ne pouvez pas ou ne voulez pas faire tourner Docker, Podman ou un autre moteur de conteneurs, car il en faut un au préalable. Son [guide d’installation](https://docs.stacklok.com/toolhive/guides-ui/install) indique que l’application de bureau collecte par défaut des rapports d’erreur, des mesures de performance et des habitudes d’usage, et que vous pouvez le désactiver dans les paramètres. Le projet a publié des avis de sécurité (voir sa [page de sécurité](https://github.com/stacklok/toolhive/security/advisories)) : gardez-le à jour ; un conteneur réduit ce qu’un serveur atteint, sans offrir de garantie.`,
         ],
       },
       pick_ecc: {
@@ -1151,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC est une boîte à outils sous licence MIT, faite d’agents, de skills, de hooks, de règles et de mémoire, que vous installez dans un agent de code comme Claude Code ou Codex.** Elle ne fait tourner aucun modèle : c’est l’agent que vous utilisez déjà qui décide quel modèle répond. L’installation tient en une commande de terminal avec Node.js, et la boîte à outils est gratuite ; seule une application GitHub facultative est payante.`,
           `${factsLine('ecc', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un simple serveur MCP ou si vous ne voulez pas de hooks : les hooks exécutent des commandes sur votre machine, et d’après le README, figer une version n’est pas un audit de sécurité. L’application GitHub facultative envoie des données de commits à l’API Claude d’Anthropic selon la politique de confidentialité d’ECC, et les chiffres d’usage du site sont déclaratifs.`,
+          `Passez votre chemin si vous voulez un simple serveur MCP ou si vous ne voulez pas de hooks : les hooks exécutent des commandes sur votre machine, et d’après le [README](https://github.com/affaan-m/ECC#readme), figer une version n’est pas un audit de sécurité. L’application GitHub facultative envoie des données de commits à l’API Claude d’Anthropic selon la [politique de confidentialité](https://ecc.tools/privacy) d’ECC, et les chiffres d’usage du site sont déclaratifs.`,
         ],
       },
       pick_skillspector: {
@@ -1160,7 +1160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector est un analyseur en ligne de commande gratuit de NVIDIA, sous licence Apache-2.0, qui cherche instructions et code risqués dans un skill d’agent avant son installation.** Il accepte dépôts Git, fichiers ZIP, dossiers et fichiers isolés, et donne un score de risque. Il s’exécute via Python ou Docker sur Mac, Windows et Linux, et peut aussi tourner comme serveur MCP pour qu’un agent analyse avant d’installer.`,
           `${factsLine('skillspector', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous attendez une garantie : ce n’est pas un bac à sable, il n’exécute pas le skill, et un résultat SAFE n’est pas une preuve. Selon son README, l’analyse par défaut envoie le contenu des fichiers admissibles à un point d’accès de modèle ; utilisez l’option \`--no-llm\` pour des contrôles statiques seuls, ou réglez le fournisseur sur Ollama pour garder l’analyse sur votre machine.`,
+          `Passez votre chemin si vous attendez une garantie : ce n’est pas un bac à sable, il n’exécute pas le skill, et un résultat SAFE n’est pas une preuve. Selon son [README](https://github.com/NVIDIA/SkillSpector#readme), l’analyse par défaut envoie le contenu des fichiers admissibles à un point d’accès de modèle ; utilisez l’option \`--no-llm\` pour des contrôles statiques seuls, ou réglez le fournisseur sur Ollama pour garder l’analyse sur votre machine.`,
         ],
       },
       picksTable: {
@@ -1204,7 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Donner à un serveur plus d’accès que la tâche n’en demande.** Un serveur de fichiers, de courrier ou de navigateur garde cet accès à chaque requête ; commencez par un dossier, une boîte mail ou un projet, et gardez les confirmations actives pour tout ce qui modifie des données.`,
           `**Installer un serveur d’origine inconnue.** Un serveur local exécute des commandes avec les droits de votre compte ; lisez la commande d’installation et la page du projet avant de la lancer.`,
           `**Faire confiance à ce qu’un outil renvoie.** Le texte d’une page web, d’un e-mail ou d’un fichier peut contenir des instructions destinées au modèle ; la documentation NVIDIA de SkillSpector cite l’injection de prompt et l’empoisonnement d’outils MCP parmi les risques contrôlés.`,
-          `**Laisser un serveur ouvert sur votre réseau.** Selon leurs avis, QMD, Codanna et SkillSpector proposent chacun un mode HTTP sans identification ou avec une identification factice ; gardez ces modes sur 127.0.0.1 ou placez votre propre connexion devant.`,
+          `**Laisser un serveur ouvert sur votre réseau.** Le [README de QMD](https://github.com/tobi/qmd#readme) indique que ses points d’accès HTTP ne sont pas authentifiés, le [README de SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) indique que son transport HTTP est livré sans authentification (tout en limitant les liaisons HTTP aux adresses de bouclage), et le code source de Codanna 0.18.0 accepte un seul jeton fixe factice en mode HTTP et aucun en mode HTTPS ; gardez ces modes sur localhost ou placez votre propre connexion devant.`,
           `**Croire que « local » veut dire qu’aucune donnée ne sort.** Le serveur peut tourner sur votre ordinateur pendant que le client connecté envoie ses résultats à un modèle hébergé ; vérifiez la colonne « Exécution » et les réglages de votre client.`,
           `**Installer un skill sans l’avoir regardé.** Un skill peut demander plus que sa description ne l’annonce : analysez-le avant l’installation, et tenez une application sans mise à jour depuis des mois pour peut-être abandonnée.`,
         ],
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quelle différence entre un skill et un serveur MCP ?`, a: `Un skill est un paquet d’instructions, parfois de code, qu’un agent de code comme Claude Code ou Codex charge pour suivre une procédure. Un serveur MCP propose à l’inverse des outils et des données que l’agent appelle. Les deux fonctionnent avec l’accès que vous leur donnez, d’où SkillSpector qui analyse les skills et ToolHive qui isole les serveurs.` },
           { q: `Les serveurs MCP sont-ils sûrs à installer ?`, a: `Pas automatiquement. Un serveur MCP local tourne avec les droits de votre compte : un serveur défaillant ou malveillant pourrait lire des fichiers ou exécuter des commandes. Les recommandations officielles de sécurité MCP conseillent un accès restreint et un consentement avant l’exécution de commandes ; installez donc depuis la page de l’éditeur, lisez ce que le serveur peut atteindre et donnez-lui l’accès le plus étroit qui suffit.` },
           { q: `Les serveurs MCP envoient-ils mes données quelque part ?`, a: `Un serveur local tourne sur votre ordinateur, mais le client d’IA connecté reçoit ce que le serveur renvoie et peut le transmettre à un modèle hébergé. La colonne « Exécution » indique Local ou Hybride, et une application hybride peut utiliser des services cloud pour certaines fonctions.` },
-          { q: `Quel serveur MCP offre la recherche web à un modèle local ?`, a: `Le répertoire liste web-search-mcp pour cet usage : un serveur hébergé localement qui donne aux modèles locaux, dans des outils comme LM Studio, la recherche web et l’accès au contenu des pages. Sa fiche indique août 2025 comme dernière mise à jour ; lisez son [avis](/fr/power-local-llm/web-search-mcp-review) et vérifiez le projet avant de vous y fier. Browser MCP peut aussi travailler dans votre navigateur connecté.` },
+          { q: `Quel serveur MCP offre la recherche web à un modèle local ?`, a: `Le répertoire liste web-search-mcp pour cet usage : son [README](https://github.com/mrkrsl/web-search-mcp#readme) décrit un serveur MCP hébergé localement qui offre aux modèles locaux la recherche web et l’extraction du contenu des pages, et indique qu’il a été développé et testé avec LM Studio et LibreChat. Son dépôt montre le dernier commit en août 2025 ; lisez son [avis](/fr/power-local-llm/web-search-mcp-review) et vérifiez le projet avant de vous y fier. Browser MCP peut aussi travailler dans votre navigateur connecté.` },
           { q: `Quels serveurs fonctionnent avec un modèle local comme Ollama ou LM Studio ?`, a: `Le modèle tourne dans le client connecté, pas dans le serveur : choisissez donc un client qui prend en charge MCP et votre modèle local. ToolHive cite LM Studio parmi les clients qu’il peut configurer, et le [guide Ollama et MCP](/fr/power-local-llm/local-ai-agents-with-mcp) traite d’un client pour Ollama. Certains serveurs, comme SkillSpector, peuvent en outre appeler un modèle local pour leur propre analyse.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `À la date de rédaction, PromptQuorum n’a aucun lien d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
         ],
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**ローカルAIツールに何へアクセスさせたいかで選びます。メモと文書ならQMD、Macのメールと予定ならLocalMCP、コードならCodanna、セッションをまたぐ記憶ならBasic Memory、ログイン済みのブラウザならBrowser MCPです。外部のサーバーはToolHiveでコンテナに分けて動かし、スキルはSkillSpectorで検査してからインストールします。**`,
+    leadAnswerBlock: `**ローカルAIツールに何へアクセスさせたいかで選びます。メモと文書ならQMD、Macのメールと予定ならLocalMCP、コードならCodanna、セッションをまたぐ記憶ならBasic Memory、ログイン済みのブラウザならBrowser MCPです。外部のサーバーはToolHiveでコンテナに分けて動かし、スキルはSkillSpectorで検査してからインストールします。ただし、スキャンはサンドボックスではありません。**`,
     quickAnswerTop: {
       ja: {
         question: `ローカルAIにはどのMCPサーバーを選べばよいですか。`,
@@ -1361,7 +1361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ログイン済みのブラウザ：**${reviewLink('browser-mcp', 'ja')}。サイトごとの承認と監査ログが必要なら${reviewLink('tabpilot', 'ja')}が代わりになります。`,
           `**コーディングエージェント用スキル：**ツール一式の導入は${reviewLink('ecc', 'ja')}、スキルの事前検査は${reviewLink('skillspector', 'ja')}。`,
           `**サーバーを別々のコンテナで動かす：**${reviewLink('toolhive', 'ja')}。**多数のサーバーを1つの窓口にまとめる：**${reviewLink('mcphub', 'ja')}または${reviewLink('agentgateway', 'ja')}。`,
-          `**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/ja/power-local-llm/web-search-mcp-review)を参照してください。ディレクトリ記録の最終更新は2025年8月のため、頼る前にプロジェクトの状況を確認してください。`,
+          `**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/ja/power-local-llm/web-search-mcp-review)を参照してください。[GitHubリポジトリ](https://github.com/mrkrsl/web-search-mcp)では最後のコミットが2025年8月のため、頼る前にプロジェクトの状況を確認してください。`,
         ],
       },
       pick_qmd: {
@@ -1370,16 +1370,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMDは、MarkdownのメモやドキュメントをパソコンでインデックスしてMCPサーバーとして公開する、無料のMITライセンスのコマンドラインツールです。** READMEによると、キーワード検索、意味検索、再ランキングは既定で自分のマシン上で動き、リモートのモデルは任意です。Node.jsまたはBunが必要で、Mac、Windows、Linuxで動きます。`,
           `${factsLine('qmd', 'ja', LABELS.ja)}`,
-          `クリックで使えるアプリがよい人には向きません。ターミナルのツールで、ハイブリッド検索は最初に複数のローカルモデルをダウンロードします。レビューによると、任意のHTTPサーバーには独自のログインがないため、localhostに限るか、手前に自分でログインを置いてください。`,
+          `クリックで使えるアプリがよい人には向きません。ターミナルのツールで、ハイブリッド検索は最初に複数のローカルモデルをダウンロードします。[README](https://github.com/tobi/qmd#readme)によると、任意のHTTPサーバーのエンドポイントは認証されておらず、既定ではlocalhostにバインドされます。そのままlocalhostに限るか、手前に自分でログインを置いてください。`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: Macのメール・予定・メモをAIクライアントへ`,
         content: [
-          `**LocalMCPは、承認したソースに限って、AIクライアントがメール、カレンダー、連絡先、リマインダー、メモを検索できるようにするローカルMCPサーバーを動かす、有料のMac App Storeアプリです。** リマインダー、カレンダー、ショートカットの変更は任意で、それぞれ別のスイッチになっています。チャットアプリではなく、ローカルモデルも使える自分のMCPクライアントを接続して使い、macOS 15.0以降が必要です。`,
+          `**[App Storeの掲載情報](https://apps.apple.com/jp/app/localmcp/id6811374818)によると、LocalMCPは、承認したソースに限って、AIクライアントがメール、カレンダー、連絡先、リマインダー、メモを検索できるようにするローカルMCPサーバーを動かす、有料のMac App Storeアプリです。** 同じ掲載情報によると、リマインダー、カレンダー、ショートカットの変更は任意で、初期状態ではオフです。チャットアプリではなく、ローカルモデルも使える自分のMCPクライアントを接続して使い、macOS 15.0以降が必要です。`,
           `${factsLine('localmcp', 'ja', LABELS.ja)}`,
-          `WindowsやLinuxを使う人、ソースコードが公開されたものがよい人には向きません。クローズドソースで、Mac App Storeでのみ販売されています。接続したクライアントにはLocalMCPが返した内容が渡ります。レビューによると、アプリがストアに登場したのは2026年10月で、ユーザー評価はまだありませんでした。`,
+          `WindowsやLinuxを使う人、ソースコードが公開されたものがよい人には向きません。Macが必要で、[開発元のページ](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/)によると現在Mac App Storeで入手でき、ソースコードのリポジトリやライセンスは記載されていません。接続したクライアントはLocalMCPが返した内容をそのクライアント自身のサービスへ送ることがあり、App Storeの掲載情報は信頼できるクライアントだけを接続するよう勧め、この一覧の執筆時点では概要を表示できるだけの評価が集まっていなかったとしています。`,
         ],
       },
       pick_basic_memory: {
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memoryは、あなたとAIアシスタントが書いた内容をパソコン上のMarkdownファイルとして保存し、MCPで提供するオープンソースのツールで、アシスタントが次のセッションでも見つけられます。** 同じファイルをObsidianで開けます。Claude Desktop、Claude Code、Codex、Cursor、VS CodeなどのMCPクライアントで使え、ライセンスはAGPL-3.0です。`,
           `${factsLine('basic-memory', 'ja', LABELS.ja)}`,
-          `バックグラウンドの動作を望まない人には向きません。レビューによると、24時間ごとに更新を確認し、バージョン1.1以降はパッチ版を黙ってインストールし、オプトアウトしない限り利用イベントを送信します。有料のクラウド同期は任意で、メモを読んだアシスタントは、その本文を使っているモデルに渡します。`,
+          `バックグラウンドの動作を望まない人には向きません。[README](https://github.com/basicmachines-co/basic-memory#readme)によると、\`uv tool\`とHomebrewでのインストールは24時間ごとに更新を確認して黙って適用し（バージョン1.1以降はパッチ版のみで、[リリースノート](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)による）、オプトアウトしない限り最小限の匿名テレメトリーイベントを送信します。有料のクラウド同期は任意で、メモを読んだアシスタントは、その本文を使っているモデルに渡します。`,
         ],
       },
       pick_codanna: {
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codannaは、コードを自分のパソコンでインデックスし、コーディングエージェントの質問にMCPまたはコマンドラインで答える、無料のApache-2.0ライセンスのサーバーです。** シンボルや意味でコードを検索でき、関数の呼び出し元や、変更の影響範囲も示します。READMEはクライアントとしてClaude Code、Cursor、Windsurf、Codex、Geminiを挙げています。`,
           `${factsLine('codanna', 'ja', LABELS.ja)}`,
-          `Intel MacやWindows中心の環境には向きません。macOSはバージョン0.17.1以降Apple siliconのみの対応で、WindowsについてはREADMEが実験的としています。レビューによると、バージョン0.18.0のHTTP/HTTPSサーバーモードは固定のダミートークンか、トークンなしで動くため、自分のマシン内に限って使ってください。`,
+          `Intel MacやWindows中心の環境には向きません。macOSはバージョン0.17.1以降Apple siliconのみの対応で、Windowsについては[README](https://github.com/bartolli/codanna#readme)が実験的としています。バージョン0.18.0のソースコードでは、[HTTPサーバー](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs)が固定のダミートークン1つだけを受け付け、[HTTPSサーバー](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs)はトークンを求めないため、どちらのモードも自分のマシン内に限って使ってください。`,
         ],
       },
       pick_browser_mcp: {
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHiveは、各MCPサーバーを専用のコンテナで起動してAIクライアントにつなぐ、Stacklok提供の無料のApache-2.0ライセンスのプラットフォームで、デスクトップアプリとコマンドラインのどちらでも使えます。** ドキュメントによると、ローカルサーバーではネットワーク分離が既定で有効で、Claude Code、Cursor、LM Studioなどのクライアントを設定できます。デスクトップアプリはMac、Windows、Linux向けにあり、Stacklokは商用のEnterprise版も販売しています。`,
           `${factsLine('toolhive', 'ja', LABELS.ja)}`,
-          `Docker、Podmanなどのコンテナ実行環境を動かせない、または動かしたくない人には向きません。先に必要になります。レビューによると、デスクトップアプリは既定でエラーと性能のデータを送信し（オフにできます）、最近のセキュリティ勧告も出ているため、最新版を保ってください。コンテナはサーバーが届く範囲を狭めますが、保証ではありません。`,
+          `Docker、Podmanなどのコンテナ実行環境を動かせない、または動かしたくない人には向きません。先に必要になります。[インストールガイド](https://docs.stacklok.com/toolhive/guides-ui/install)によると、デスクトップアプリは既定でエラーレポート、パフォーマンス指標、利用パターンを収集し、設定でオフにできます。プロジェクトはセキュリティ勧告を公開しているため（[セキュリティのページ](https://github.com/stacklok/toolhive/security/advisories)を参照）、最新版を保ってください。コンテナはサーバーが届く範囲を狭めますが、保証ではありません。`,
         ],
       },
       pick_ecc: {
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECCは、エージェント、スキル、フック、ルール、記憶をまとめた、MITライセンスのツール一式で、Claude CodeやCodexなどのコーディングエージェントに導入します。** 自分ではモデルを動かさず、どのモデルが答えるかは、すでに使っているエージェントが決めます。導入はNode.jsを使うターミナルのコマンド1つで、ツール一式は無料です。有料なのは任意のGitHub Appだけです。`,
           `${factsLine('ecc', 'ja', LABELS.ja)}`,
-          `単純なMCPサーバーだけがよい人や、フックを入れたくない人には向きません。フックはお使いのマシンでコマンドを実行し、READMEによればバージョンを固定しても安全性の監査にはなりません。任意のGitHub Appは、ECCのプライバシーポリシーによるとコミットデータをAnthropicのClaude APIへ送り、サイトの利用数値は自己申告です。`,
+          `単純なMCPサーバーだけがよい人や、フックを入れたくない人には向きません。フックはお使いのマシンでコマンドを実行し、[README](https://github.com/affaan-m/ECC#readme)によればバージョンを固定しても安全性の監査にはなりません。任意のGitHub Appは、ECCの[プライバシーポリシー](https://ecc.tools/privacy)によるとコミットデータをAnthropicのClaude APIへ送り、サイトの利用数値は自己申告です。`,
         ],
       },
       pick_skillspector: {
@@ -1433,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpectorは、エージェント用スキルに危険な指示やコードがないかをインストール前に調べる、NVIDIA提供の無料のApache-2.0ライセンスのコマンドラインスキャナーです。** Gitリポジトリ、ZIP、フォルダ、単体ファイルを受け付け、リスクスコアを出します。PythonまたはDockerでMac、Windows、Linuxで動き、MCPサーバーとしても動かせるため、エージェントがインストール前に検査できます。`,
           `${factsLine('skillspector', 'ja', LABELS.ja)}`,
-          `安全の保証を期待する人には向きません。サンドボックスではなく、スキルを実行せず、SAFEという結果も安全の証明ではありません。READMEによると、既定のスキャンは対象ファイルの内容をモデルのエンドポイントへ送るため、静的チェックだけなら\`--no-llm\`を使い、分析を手元に残したい場合はプロバイダーをOllamaに設定してください。`,
+          `安全の保証を期待する人には向きません。サンドボックスではなく、スキルを実行せず、SAFEという結果も安全の証明ではありません。[README](https://github.com/NVIDIA/SkillSpector#readme)によると、既定のスキャンは対象ファイルの内容をモデルのエンドポイントへ送るため、静的チェックだけなら\`--no-llm\`を使い、分析を手元に残したい場合はプロバイダーをOllamaに設定してください。`,
         ],
       },
       picksTable: {
@@ -1477,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**作業に必要な以上のアクセスをサーバーに与える。** ファイル、メール、ブラウザのサーバーは、リクエストのたびにそのアクセス権を持ちます。1つのフォルダ、1つのメールボックス、1つのプロジェクトから始め、データを変更する操作には確認を残してください。`,
           `**出所の分からないサーバーをインストールする。** ローカルサーバーはあなたのアカウントの権限でコマンドを実行します。実行する前に、インストールコマンドとプロジェクトのページを読んでください。`,
           `**ツールが返した内容をそのまま信じる。** Webページ、メール、ファイルのテキストには、モデルに向けた指示が含まれていることがあります。NVIDIAのSkillSpectorのドキュメントは、プロンプトインジェクションとMCPツールポイズニングを検査対象のリスクに挙げています。`,
-          `**ネットワーク上にサーバーを開けたままにする。** レビューによると、QMD、Codanna、SkillSpectorにはそれぞれ、ログインなし、またはダミーのログインのHTTPモードがあります。そうしたモードは127.0.0.1に限るか、手前に自分でログインを置いてください。`,
+          `**ネットワーク上にサーバーを開けたままにする。** [QMDのREADME](https://github.com/tobi/qmd#readme)はHTTPエンドポイントが認証されていないと述べ、[SkillSpectorのREADME](https://github.com/NVIDIA/SkillSpector#readme)はHTTPトランスポートが認証なしで提供される（ただしHTTPのバインドはループバックアドレスに限られる）と述べ、Codanna 0.18.0のソースコードはHTTPモードで固定のダミートークンを、HTTPSモードではトークンなしを受け付けます。そうしたモードはlocalhostに限るか、手前に自分でログインを置いてください。`,
           `**「ローカル」ならデータが外に出ないと思い込む。** サーバーが自分のパソコンで動いていても、接続したクライアントが結果をホスト型モデルへ送ることがあります。「動作環境」列とクライアントの設定を確認してください。`,
           `**スキルを確認せずにインストールする。** スキルは説明より多くの権限を求めることがあります。インストール前に検査し、数か月更新がないアプリは保守されていない可能性があると考えてください。`,
         ],
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `スキルとMCPサーバーは何が違いますか。`, a: `スキルは、Claude CodeやCodexなどのコーディングエージェントが手順に従うために読み込む、指示（場合によってはコードも）をまとめたパッケージです。一方MCPサーバーは、エージェントが呼び出すツールとデータを提供します。どちらも与えたアクセス権で動くため、SkillSpectorがスキルを検査し、ToolHiveがサーバーを隔離します。` },
           { q: `MCPサーバーのインストールは安全ですか。`, a: `自動的に安全とは言えません。ローカルのMCPサーバーはあなたのアカウントの権限で動くため、不具合のあるものや悪意のあるものは、ファイルを読んだりコマンドを実行したりできる可能性があります。公式のMCPセキュリティ指針は、アクセスの制限と、コマンド実行前の同意を勧めています。提供元のページからインストールし、サーバーが何に届くかを読み、足りる範囲で最小のアクセスを与えてください。` },
           { q: `MCPサーバーは私のデータをどこかに送りますか。`, a: `ローカルサーバーは自分のパソコンで動きますが、接続したAIクライアントはサーバーが返した内容を受け取り、ホスト型モデルへ渡すことがあります。「動作環境」列にはローカルまたはハイブリッドが表示され、ハイブリッドのアプリは一部の機能でクラウドサービスを使うことがあります。` },
-          { q: `ローカルモデルにWeb検索を与えるMCPサーバーはどれですか。`, a: `ディレクトリには、この用途のweb-search-mcpが載っています。LM Studioなどのツールのローカルモデルに、Web検索とページ内容へのアクセスを与える、ローカルでホストするサーバーです。記録上の最終更新は2025年8月のため、[レビュー](/ja/power-local-llm/web-search-mcp-review)を読み、頼る前にプロジェクトの状況を確認してください。Browser MCPでも、ログイン済みのブラウザで作業できます。` },
+          { q: `ローカルモデルにWeb検索を与えるMCPサーバーはどれですか。`, a: `ディレクトリには、この用途のweb-search-mcpが載っています。[README](https://github.com/mrkrsl/web-search-mcp#readme)は、ローカルモデル向けにWeb検索とページ内容の取得を提供する、ローカルでホストするMCPサーバーと説明し、LM StudioとLibreChatで開発・テストされたとしています。リポジトリでは最後のコミットが2025年8月のため、[レビュー](/ja/power-local-llm/web-search-mcp-review)を読み、頼る前にプロジェクトの状況を確認してください。Browser MCPでも、ログイン済みのブラウザで作業できます。` },
           { q: `OllamaやLM Studioなどのローカルモデルで使えるサーバーはどれですか。`, a: `モデルが動くのはサーバーではなく接続したクライアントなので、MCPと自分のローカルモデルに対応したクライアントを選んでください。ToolHiveは設定できるクライアントとしてLM Studioを挙げており、[OllamaとMCPのセットアップガイド](/ja/power-local-llm/local-ai-agents-with-mcp)ではOllama用のクライアントを扱っています。SkillSpectorのように、自身の分析にローカルモデルを呼び出せるサーバーもあります。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクは手数料を生みません。` },
         ],
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**按本地 AI 工具需要访问的内容来选：笔记和文档选 QMD，Mac 邮件和日历选 LocalMCP，代码选 Codanna，跨会话记忆选 Basic Memory，已登录的浏览器选 Browser MCP。第三方服务器用 ToolHive 放进容器运行，技能则先用 SkillSpector 扫描再安装。**`,
+    leadAnswerBlock: `**按本地 AI 工具需要访问的内容来选：笔记和文档选 QMD，Mac 邮件和日历选 LocalMCP，代码选 Codanna，跨会话记忆选 Basic Memory，已登录的浏览器选 Browser MCP。第三方服务器用 ToolHive 放进容器运行，技能则先用 SkillSpector 扫描再安装，但扫描并不等于沙盒。**`,
     quickAnswerTop: {
       zh: {
         question: `本地 AI 该选哪些 MCP 服务器？`,
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**已登录的浏览器：**${reviewLink('browser-mcp', 'zh')}；需要按网站授权并留审计日志，可改用 ${reviewLink('tabpilot', 'zh')}。`,
           `**编程智能体的技能：**安装工具集用 ${reviewLink('ecc', 'zh')}，先扫描技能用 ${reviewLink('skillspector', 'zh')}。`,
           `**服务器放进独立容器：**${reviewLink('toolhive', 'zh')}。**多个服务器共用一个入口：**${reviewLink('mcphub', 'zh')} 或 ${reviewLink('agentgateway', 'zh')}。`,
-          `**给本地模型联网搜索：**见 [web-search-mcp 的评测](/zh/power-local-llm/web-search-mcp-review)；目录记录显示其最近更新为2025年8月，依赖前请先确认项目现状。`,
+          `**给本地模型联网搜索：**见 [web-search-mcp 的评测](/zh/power-local-llm/web-search-mcp-review)；其 [GitHub 仓库](https://github.com/mrkrsl/web-search-mcp)显示最近一次提交在2025年8月，依赖前请先确认项目现状。`,
         ],
       },
       pick_qmd: {
@@ -1643,16 +1643,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD 是免费的 MIT 许可命令行工具，在你的电脑上为 Markdown 笔记和文档建立索引，并提供 MCP 服务器，让 AI 应用能搜索它们。** 根据其 README，关键词搜索、语义搜索和重排序默认都在你的机器上运行，远程模型端点需要自行开启。它需要 Node.js 或 Bun，可在 Mac、Windows 和 Linux 上运行。`,
           `${factsLine('qmd', 'zh', LABELS.zh)}`,
-          `想要点击即用的应用就不要选它：这是终端工具，混合搜索首次使用会先下载多个本地模型。据其评测，可选的 HTTP 服务器没有自带登录，请只在 localhost 使用，或在前面加上你自己的登录。`,
+          `想要点击即用的应用就不要选它：这是终端工具，混合搜索首次使用会先下载多个本地模型。其 [README](https://github.com/tobi/qmd#readme) 称，可选 HTTP 服务器的端点未经身份验证，并且默认绑定到 localhost；请保持这一点，或在前面加上你自己的登录。`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: 把 Mac 的邮件、日历和备忘录交给你的 AI 客户端`,
         content: [
-          `**LocalMCP 是一款付费的 Mac App Store 应用，运行本地 MCP 服务器，让你的 AI 客户端只在你批准的来源中搜索邮件、日历、通讯录、提醒事项和备忘录。** 对提醒事项、日历和快捷指令的修改是可选的，各有单独的开关。它不是聊天应用：你需要连接自己的 MCP 客户端（可使用本地模型），并且要求 macOS 15.0 或更高版本。`,
+          `**据其 [App Store 页面](https://apps.apple.com/us/app/localmcp/id6811374818)，LocalMCP 是一款付费的 Mac App Store 应用，运行本地 MCP 服务器，让你的 AI 客户端只在你批准的来源中搜索邮件、日历、通讯录、提醒事项和备忘录。** 该页面称，对提醒事项、日历和快捷指令的修改是可选的，默认关闭。它不是聊天应用：你需要连接自己的 MCP 客户端（可使用本地模型），并且页面注明要求 macOS 15.0 或更高版本。`,
           `${factsLine('localmcp', 'zh', LABELS.zh)}`,
-          `使用 Windows 或 Linux、或想要开源代码的人不要选它：它是闭源的，只在 Mac App Store 销售。你连接的客户端会收到 LocalMCP 返回的内容；据其评测，该应用于2026年10月上架，当时还没有用户评分。`,
+          `使用 Windows 或 Linux、或想要开源代码的人不要选它：它需要 Mac，其[开发者页面](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/)称目前可在 Mac App Store 获取，且未提及源代码仓库或许可证。你连接的客户端可能把 LocalMCP 返回的内容发送给它自己的服务；App Store 页面建议只连接可信的客户端，并称在撰写本列表时该应用尚未获得足够的评分来显示概览。`,
         ],
       },
       pick_basic_memory: {
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory 是一款开源工具，把你和 AI 助手写下的内容保存为你电脑上的 Markdown 文件，并通过 MCP 提供，让助手在之后的会话中找到它们。** 同样的文件可以用 Obsidian 打开。它支持 Claude Desktop、Claude Code、Codex、Cursor 和 VS Code 等 MCP 客户端，许可证为 AGPL-3.0。`,
           `${factsLine('basic-memory', 'zh', LABELS.zh)}`,
-          `不想要后台行为的人不要选它：据其评测，它每24小时检查一次更新，从1.1版起会静默安装补丁版本，并且除非你选择退出，否则会发送使用事件。付费云同步是可选的，助手读取笔记后，会把文本交给它所使用的模型。`,
+          `不想要后台行为的人不要选它：其 [README](https://github.com/basicmachines-co/basic-memory#readme) 称，通过 \`uv tool\` 和 Homebrew 安装的版本每24小时检查一次更新并静默应用（从1.1版起仅限补丁版本，见其[发布说明](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)），并且除非你选择退出，否则会发送最少量的匿名遥测事件。付费云同步是可选的，助手读取笔记后，会把文本交给它所使用的模型。`,
         ],
       },
       pick_codanna: {
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna 是免费的 Apache-2.0 服务器，在你自己的电脑上为代码建立索引，并通过 MCP 或命令行回答编程智能体对代码的提问。** 它可按符号或按含义搜索，并显示谁调用了某个函数、一次改动会影响哪些部分。其 README 列出的客户端有 Claude Code、Cursor、Windsurf、Codex 和 Gemini。`,
           `${factsLine('codanna', 'zh', LABELS.zh)}`,
-          `使用 Intel Mac、或以 Windows 为主力系统的人不要选它：macOS 自 0.17.1 版起仅支持 Apple 芯片，README 称对 Windows 的支持尚属实验性质。据其评测，0.18.0 版的 HTTP 和 HTTPS 服务器模式使用固定的占位令牌或不设令牌，请只在你自己的机器上使用。`,
+          `使用 Intel Mac、或以 Windows 为主力系统的人不要选它：macOS 自 0.17.1 版起仅支持 Apple 芯片，[README](https://github.com/bartolli/codanna#readme) 称对 Windows 的支持尚属实验性质。在 0.18.0 版的源代码中，[HTTP 服务器](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs)只接受一个固定的占位令牌，[HTTPS 服务器](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs)则不要求令牌，请把这两种模式都只用在你自己的机器上。`,
         ],
       },
       pick_browser_mcp: {
@@ -1688,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive 是 Stacklok 提供的免费 Apache-2.0 平台，把每个 MCP 服务器放进各自的容器启动并连接到你的 AI 客户端，可用桌面应用或命令行操作。** 其文档称，本地服务器默认启用网络隔离，并可配置 Claude Code、Cursor 和 LM Studio 等客户端。桌面应用有 Mac、Windows 和 Linux 版本，Stacklok 另有商业版 Enterprise。`,
           `${factsLine('toolhive', 'zh', LABELS.zh)}`,
-          `无法或不愿运行 Docker、Podman 等容器运行时的人不要选它，因为必须先装好一个。据其评测，桌面应用默认会发送错误和性能数据（可关闭），并且近期发布过安全公告，请保持更新；容器会缩小服务器能访问的范围，但不是保证。`,
+          `无法或不愿运行 Docker、Podman 等容器运行时的人不要选它，因为必须先装好一个。其[安装指南](https://docs.stacklok.com/toolhive/guides-ui/install)称，桌面应用默认会收集错误报告、性能指标和使用模式，可在设置中关闭。该项目已发布安全公告（见其[安全页面](https://github.com/stacklok/toolhive/security/advisories)），请保持更新；容器会缩小服务器能访问的范围，但不是保证。`,
         ],
       },
       pick_ecc: {
@@ -1697,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC 是 MIT 许可的工具集，包含智能体、技能、钩子、规则和记忆，安装到 Claude Code 或 Codex 等编程智能体中。** 它本身不运行任何模型：由你已在使用的智能体决定哪个模型来回答。安装只需一条需要 Node.js 的终端命令，工具集免费，只有可选的 GitHub App 收费。`,
           `${factsLine('ecc', 'zh', LABELS.zh)}`,
-          `只想要一个简单 MCP 服务器、或不想用钩子的人不要选它：钩子会在你的机器上执行命令，且据其 README，固定版本并不等于安全审计。可选的 GitHub App 会把提交数据发送给 Anthropic 的 Claude API（据 ECC 隐私政策），网站上的使用数据为自行申报。`,
+          `只想要一个简单 MCP 服务器、或不想用钩子的人不要选它：钩子会在你的机器上执行命令，且据其 [README](https://github.com/affaan-m/ECC#readme)，固定版本并不等于安全审计。可选的 GitHub App 会把提交数据发送给 Anthropic 的 Claude API（据 ECC [隐私政策](https://ecc.tools/privacy)），网站上的使用数据为自行申报。`,
         ],
       },
       pick_skillspector: {
@@ -1706,7 +1706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector 是 NVIDIA 提供的免费 Apache-2.0 命令行扫描器，在你安装前检查智能体技能中是否有危险的指令和代码。** 它接受 Git 仓库、ZIP 文件、文件夹和单个文件，并给出风险评分。可通过 Python 或 Docker 在 Mac、Windows 和 Linux 上运行，也可作为 MCP 服务器运行，让智能体在安装前先扫描。`,
           `${factsLine('skillspector', 'zh', LABELS.zh)}`,
-          `期待获得保证的人不要选它：它不是沙盒，不会运行该技能，SAFE 的结果也不代表安全。据 README，默认扫描会把符合条件的文件内容发送到模型端点，因此只做静态检查请用 \`--no-llm\` 选项，或把提供方设为 Ollama，让分析留在你的机器上。`,
+          `期待获得保证的人不要选它：它不是沙盒，不会运行该技能，SAFE 的结果也不代表安全。据 [README](https://github.com/NVIDIA/SkillSpector#readme)，默认扫描会把符合条件的文件内容发送到模型端点，因此只做静态检查请用 \`--no-llm\` 选项，或把提供方设为 Ollama，让分析留在你的机器上。`,
         ],
       },
       picksTable: {
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**给服务器的权限超出任务所需。** 文件、邮件或浏览器服务器在每次请求中都持有该权限；先从一个文件夹、一个邮箱或一个项目开始，凡是会修改数据的操作都保留确认提示。`,
           `**安装来历不明的服务器。** 本地服务器以你账户的权限执行命令；运行之前请先读安装命令和项目页面。`,
           `**轻信工具返回的内容。** 网页、邮件或文件中的文字可能含有针对模型的指令；NVIDIA 的 SkillSpector 文档把提示注入和 MCP 工具投毒列为它检查的风险。`,
-          `**让服务器在网络上敞开。** 据其评测，QMD、Codanna 和 SkillSpector 各自提供的 HTTP 模式没有登录，或只有占位登录；请把这类模式限制在 127.0.0.1，或在前面加上你自己的登录。`,
+          `**让服务器在网络上敞开。** [QMD 的 README](https://github.com/tobi/qmd#readme) 称其 HTTP 端点未经身份验证，[SkillSpector 的 README](https://github.com/NVIDIA/SkillSpector#readme) 称其 HTTP 传输不带身份验证（但把 HTTP 绑定限制在回环地址），Codanna 0.18.0 的源代码在 HTTP 模式下只接受一个固定的占位令牌，在 HTTPS 模式下则不要求令牌；请把这类模式限制在 localhost，或在前面加上你自己的登录。`,
           `**以为“本地”就意味着没有数据上网。** 服务器可能在你的电脑上运行，而你连接的客户端会把结果发送给托管模型；请查看“运行方式”一列和客户端的设置。`,
           `**不检查就安装技能。** 技能可能要求比描述更多的权限：安装前先扫描，对数月没有更新的应用要考虑它可能已无人维护。`,
         ],
@@ -1764,7 +1764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `技能和 MCP 服务器有什么区别？`, a: `技能是 Claude Code 或 Codex 等编程智能体为遵循某个流程而加载的一组指令（有时还带代码）。MCP 服务器则提供智能体去调用的工具和数据。两者都以你授予的权限运行，所以 SkillSpector 负责扫描技能，ToolHive 负责隔离服务器。` },
           { q: `安装 MCP 服务器安全吗？`, a: `并非自动安全。本地 MCP 服务器以你账户的权限运行，有缺陷或恶意的服务器可能读取文件或执行命令。MCP 官方安全指南建议限制访问，并在执行命令前取得同意；请从开发者自己的页面安装，先看清服务器能访问什么，并只给它够用的最小权限。` },
           { q: `MCP 服务器会把我的数据发到别处吗？`, a: `本地服务器在你的电脑上运行，但你连接的 AI 客户端会收到服务器返回的内容，并可能转交给托管模型。“运行方式”一列显示本地或混合，混合应用的部分功能可能使用云服务。` },
-          { q: `哪个 MCP 服务器能给本地模型提供联网搜索？`, a: `目录中为此收录了 web-search-mcp：一个本地托管的服务器，为 LM Studio 等工具中的本地模型提供网页搜索和页面内容访问。其记录显示最近更新为2025年8月，请阅读它的[评测](/zh/power-local-llm/web-search-mcp-review)，并在依赖前确认项目现状。Browser MCP 也可以在你已登录的浏览器里工作。` },
+          { q: `哪个 MCP 服务器能给本地模型提供联网搜索？`, a: `目录中为此收录了 web-search-mcp：其 [README](https://github.com/mrkrsl/web-search-mcp#readme) 将它描述为本地托管的 MCP 服务器，为本地模型提供网页搜索和页面内容提取，并称它是用 LM Studio 和 LibreChat 开发和测试的。其仓库显示最近一次提交在2025年8月，请阅读它的[评测](/zh/power-local-llm/web-search-mcp-review)，并在依赖前确认项目现状。Browser MCP 也可以在你已登录的浏览器里工作。` },
           { q: `哪些服务器能配合 Ollama 或 LM Studio 这样的本地模型？`, a: `模型运行在你连接的客户端中，而不是服务器里，所以请选择同时支持 MCP 和你的本地模型的客户端。ToolHive 把 LM Studio 列在它可配置的客户端中，[Ollama 与 MCP 配置指南](/zh/power-local-llm/local-ai-agents-with-mcp)介绍了适用于 Ollama 的客户端。SkillSpector 等部分服务器还能为自身的分析调用本地模型。` },
           { q: `PromptQuorum 会从这些链接获利吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。` },
         ],
@@ -1847,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Elige según lo que tu herramienta de IA local necesita alcanzar: QMD para tus notas y documentos, LocalMCP para el correo y el calendario del Mac, Codanna para el código, Basic Memory para una memoria entre sesiones y Browser MCP para tu navegador con sesión iniciada. Ejecuta los servidores de terceros en contenedores con ToolHive y analiza los skills con SkillSpector antes de instalarlos.**`,
+    leadAnswerBlock: `**Elige según lo que tu herramienta de IA local necesita alcanzar: QMD para tus notas y documentos, LocalMCP para el correo y el calendario del Mac, Codanna para el código, Basic Memory para una memoria entre sesiones y Browser MCP para tu navegador con sesión iniciada. Ejecuta los servidores de terceros en contenedores con ToolHive y analiza los skills con SkillSpector antes de instalarlos, aunque un análisis no es un entorno aislado.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué servidores MCP elegir para IA local?`,
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Tu navegador con sesión iniciada:** ${reviewLink('browser-mcp', 'es')}; ${reviewLink('tabpilot', 'es')} es la alternativa con aprobaciones por sitio y registro de auditoría.`,
           `**Skills para un agente de código:** ${reviewLink('ecc', 'es')} para instalar un conjunto de herramientas, ${reviewLink('skillspector', 'es')} para analizar antes un skill.`,
           `**Servidores en contenedores separados:** ${reviewLink('toolhive', 'es')}. **Muchos servidores tras una sola dirección:** ${reviewLink('mcphub', 'es')} o ${reviewLink('agentgateway', 'es')}.`,
-          `**Búsqueda web para un modelo local:** consulta la [reseña de web-search-mcp](/es/power-local-llm/web-search-mcp-review); su registro indica agosto de 2025 como última actualización, así que revisa el proyecto antes de depender de él.`,
+          `**Búsqueda web para un modelo local:** consulta la [reseña de web-search-mcp](/es/power-local-llm/web-search-mcp-review); su [repositorio de GitHub](https://github.com/mrkrsl/web-search-mcp) muestra el último commit en agosto de 2025, así que revisa el proyecto antes de depender de él.`,
         ],
       },
       pick_qmd: {
@@ -1916,16 +1916,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD es una herramienta de línea de comandos gratuita, con licencia MIT, que indexa tus notas en Markdown y tus documentos en tu ordenador y ofrece un servidor MCP para que una app de IA pueda buscar en ellos.** Según su README, la búsqueda por palabras clave, por significado y con reordenación se ejecuta por defecto en tu equipo, y los endpoints remotos son opcionales. Necesita Node.js o Bun y funciona en Mac, Windows y Linux.`,
           `${factsLine('qmd', 'es', LABELS.es)}`,
-          `Descártala si quieres una app de clics: es una herramienta de terminal, y su búsqueda híbrida descarga antes varios modelos locales. Según su reseña, el servidor HTTP opcional no tiene inicio de sesión propio; mantenlo en localhost o pon tu propia autenticación delante.`,
+          `Descártala si quieres una app de clics: es una herramienta de terminal, y su búsqueda híbrida descarga antes varios modelos locales. Según su [README](https://github.com/tobi/qmd#readme), los endpoints del servidor HTTP opcional no están autenticados y este se enlaza a localhost por defecto; déjalo así o pon tu propia autenticación delante.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: Correo, calendario y notas del Mac para tu cliente de IA`,
         content: [
-          `**LocalMCP es una app de pago de la Mac App Store que ejecuta un servidor MCP local para que tu cliente de IA pueda buscar en Mail, Calendario, Contactos, Recordatorios y Notas, solo en las fuentes que apruebes.** Los cambios en recordatorios, calendario y Atajos son opcionales y van tras interruptores propios. No es una app de chat: conectas tu propio cliente MCP, que puede usar un modelo local, y necesita macOS 15.0 o posterior.`,
+          `**LocalMCP es una app de pago de la Mac App Store que ejecuta un servidor MCP local para que tu cliente de IA pueda buscar en Mail, Calendario, Contactos, Recordatorios y Notas, solo en las fuentes que apruebes, según su [ficha de la App Store](https://apps.apple.com/us/app/localmcp/id6811374818).** Según esa ficha, los cambios en recordatorios, calendario y Atajos son opcionales y están desactivados por defecto. No es una app de chat: conectas tu propio cliente MCP, que puede usar un modelo local, y la ficha indica que necesita macOS 15.0 o posterior.`,
           `${factsLine('localmcp', 'es', LABELS.es)}`,
-          `Descártala si usas Windows o Linux o quieres código abierto: es de código cerrado y solo se vende en la Mac App Store. El cliente que conectes recibe lo que LocalMCP devuelve; según su reseña, la app llegó a la tienda en octubre de 2026 y aún no tenía valoraciones de usuarios.`,
+          `Descártala si usas Windows o Linux o quieres código abierto: necesita un Mac, y la [página del desarrollador](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) indica que actualmente está disponible en la Mac App Store y no menciona ningún repositorio de código fuente ni licencia. El cliente que conectes puede enviar lo que LocalMCP devuelve a sus propios servicios; la ficha de la App Store aconseja conectar solo clientes de confianza e indicaba, al redactar esta lista, que la app aún no tenía suficientes valoraciones para mostrar un resumen.`,
         ],
       },
       pick_basic_memory: {
@@ -1934,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory es una herramienta de código abierto que guarda lo que escribes tú y tu asistente de IA como archivos Markdown en tu ordenador y los sirve por MCP, para que el asistente los encuentre en sesiones posteriores.** Los mismos archivos se abren en Obsidian. Funciona con clientes MCP como Claude Desktop, Claude Code, Codex, Cursor y VS Code, y tiene licencia AGPL-3.0.`,
           `${factsLine('basic-memory', 'es', LABELS.es)}`,
-          `Descártala si no quieres actividad en segundo plano: según su reseña, busca actualizaciones cada 24 horas, instala versiones de parche en silencio desde la 1.1 y envía eventos de uso salvo que lo rechaces. La sincronización en la nube de pago es opcional, y un asistente que lee una nota pasa su texto al modelo que use.`,
+          `Descártala si no quieres actividad en segundo plano: según su [README](https://github.com/basicmachines-co/basic-memory#readme), las instalaciones con \`uv tool\` y Homebrew buscan actualizaciones cada 24 horas y las aplican en silencio (desde la 1.1 solo versiones de parche, según sus [notas de la versión](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)), y envía eventos de telemetría anónimos y mínimos salvo que lo rechaces. La sincronización en la nube de pago es opcional, y un asistente que lee una nota pasa su texto al modelo que use.`,
         ],
       },
       pick_codanna: {
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna es un servidor gratuito, con licencia Apache-2.0, que indexa tu código en tu propio ordenador y responde por MCP o por línea de comandos a las preguntas de un agente de código sobre él.** Busca por símbolo o por significado y muestra qué llama a una función y qué tocaría un cambio. Su README cita Claude Code, Cursor, Windsurf, Codex y Gemini como clientes.`,
           `${factsLine('codanna', 'es', LABELS.es)}`,
-          `Descártalo en un Mac Intel o si Windows es tu sistema principal: en macOS solo hay soporte para Apple silicon desde la versión 0.17.1, y el README califica de experimental el soporte para Windows. Según su reseña, los modos de servidor HTTP y HTTPS de la versión 0.18.0 usan un token fijo de relleno o ninguno; mantenlos en tu propio equipo.`,
+          `Descártalo en un Mac Intel o si Windows es tu sistema principal: en macOS solo hay soporte para Apple silicon desde la versión 0.17.1, y el [README](https://github.com/bartolli/codanna#readme) califica de experimental el soporte para Windows. En el código fuente de la versión 0.18.0, el [servidor HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) acepta un único token fijo de relleno y el [servidor HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) no exige ninguno; mantén ambos modos en tu propio equipo.`,
         ],
       },
       pick_browser_mcp: {
@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive es una plataforma gratuita de Stacklok, con licencia Apache-2.0, que inicia cada servidor MCP en su propio contenedor y lo conecta con tu cliente de IA, desde una app de escritorio o la línea de comandos.** Según su documentación, el aislamiento de red está activado por defecto para los servidores locales, y puede configurar clientes como Claude Code, Cursor y LM Studio. Hay apps de escritorio para Mac, Windows y Linux, y Stacklok vende además una edición Enterprise comercial.`,
           `${factsLine('toolhive', 'es', LABELS.es)}`,
-          `Descártala si no puedes o no quieres ejecutar Docker, Podman u otro motor de contenedores, porque necesita uno antes. Según su reseña, la app de escritorio envía por defecto datos de errores y rendimiento (se pueden desactivar) y hay avisos de seguridad recientes, así que mantenla al día; un contenedor reduce lo que alcanza un servidor, pero no es una garantía.`,
+          `Descártala si no puedes o no quieres ejecutar Docker, Podman u otro motor de contenedores, porque necesita uno antes. Según su [guía de instalación](https://docs.stacklok.com/toolhive/guides-ui/install), la app de escritorio recopila por defecto informes de errores, métricas de rendimiento y patrones de uso, y puedes desactivarlo en los ajustes. El proyecto ha publicado avisos de seguridad (consulta su [página de seguridad](https://github.com/stacklok/toolhive/security/advisories)), así que mantenlo al día; un contenedor reduce lo que alcanza un servidor, pero no es una garantía.`,
         ],
       },
       pick_ecc: {
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC es un conjunto de herramientas con licencia MIT, formado por agentes, skills, hooks, reglas y memoria, que instalas en un agente de código como Claude Code o Codex.** No ejecuta ningún modelo por sí mismo: el agente que ya usas decide qué modelo responde. La instalación es un comando de terminal con Node.js, y el conjunto es gratuito; solo una app de GitHub opcional es de pago.`,
           `${factsLine('ecc', 'es', LABELS.es)}`,
-          `Descártalo si quieres un simple servidor MCP o no quieres hooks: los hooks ejecutan comandos en tu equipo, y según el README fijar una versión no es una auditoría de seguridad. La app de GitHub opcional envía datos de commits a la API de Claude de Anthropic según la política de privacidad de ECC, y las cifras de uso de su web son declaraciones propias.`,
+          `Descártalo si quieres un simple servidor MCP o no quieres hooks: los hooks ejecutan comandos en tu equipo, y según el [README](https://github.com/affaan-m/ECC#readme) fijar una versión no es una auditoría de seguridad. La app de GitHub opcional envía datos de commits a la API de Claude de Anthropic según la [política de privacidad](https://ecc.tools/privacy) de ECC, y las cifras de uso de su web son declaraciones propias.`,
         ],
       },
       pick_skillspector: {
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector es un analizador gratuito de línea de comandos de NVIDIA, con licencia Apache-2.0, que busca instrucciones y código arriesgados en un skill de agente antes de instalarlo.** Acepta repositorios Git, archivos ZIP, carpetas y archivos sueltos, e informa una puntuación de riesgo. Se ejecuta con Python o Docker en Mac, Windows y Linux, y también puede funcionar como servidor MCP para que un agente analice antes de instalar.`,
           `${factsLine('skillspector', 'es', LABELS.es)}`,
-          `Descártalo si esperas una garantía: no es un entorno aislado, no ejecuta el skill, y un resultado SAFE no es una prueba. Según su README, el análisis por defecto envía el contenido de los archivos aptos a un endpoint de modelo; usa la opción \`--no-llm\` para comprobaciones estáticas solamente, o fija el proveedor en Ollama para que el análisis quede en tu equipo.`,
+          `Descártalo si esperas una garantía: no es un entorno aislado, no ejecuta el skill, y un resultado SAFE no es una prueba. Según su [README](https://github.com/NVIDIA/SkillSpector#readme), el análisis por defecto envía el contenido de los archivos aptos a un endpoint de modelo; usa la opción \`--no-llm\` para comprobaciones estáticas solamente, o fija el proveedor en Ollama para que el análisis quede en tu equipo.`,
         ],
       },
       picksTable: {
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dar a un servidor más acceso del que necesita la tarea.** Un servidor de archivos, correo o navegador mantiene ese acceso en cada petición; empieza por una carpeta, un buzón o un proyecto y deja activadas las confirmaciones para todo lo que modifique datos.`,
           `**Instalar un servidor de origen desconocido.** Un servidor local ejecuta comandos con los privilegios de tu cuenta; lee el comando de instalación y la página del proyecto antes de ejecutarlo.`,
           `**Fiarte de lo que devuelve una herramienta.** El texto de una página web, un correo o un archivo puede contener instrucciones dirigidas al modelo; la documentación de NVIDIA sobre SkillSpector cita la inyección de prompts y el envenenamiento de herramientas MCP entre los riesgos que analiza.`,
-          `**Dejar un servidor abierto en tu red.** Según sus reseñas, QMD, Codanna y SkillSpector ofrecen cada uno un modo HTTP sin inicio de sesión o con uno de relleno; mantén esos modos en 127.0.0.1 o pon tu propia autenticación delante.`,
+          `**Dejar un servidor abierto en tu red.** El [README de QMD](https://github.com/tobi/qmd#readme) indica que sus endpoints HTTP no están autenticados, el [README de SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) indica que su transporte HTTP se entrega sin autenticación (aunque limita los enlaces HTTP a direcciones de bucle local), y el código fuente de Codanna 0.18.0 acepta un único token fijo de relleno en modo HTTP y ninguno en modo HTTPS; mantén esos modos en localhost o pon tu propia autenticación delante.`,
           `**Suponer que «local» significa que ningún dato sale a internet.** El servidor puede ejecutarse en tu ordenador mientras el cliente conectado envía sus resultados a un modelo alojado; comprueba la columna «Ejecución» y los ajustes de tu cliente.`,
           `**Instalar un skill sin mirarlo antes.** Un skill puede pedir más de lo que dice su descripción: analízalo antes de instalarlo y considera que una app sin actualización desde hace meses puede estar abandonada.`,
         ],
@@ -2037,7 +2037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Qué diferencia hay entre un skill y un servidor MCP?`, a: `Un skill es un paquete de instrucciones, a veces con código, que un agente de código como Claude Code o Codex carga para seguir un procedimiento. Un servidor MCP ofrece, en cambio, herramientas y datos que el agente llama. Ambos funcionan con el acceso que tú les das, por eso SkillSpector analiza skills y ToolHive aísla servidores.` },
           { q: `¿Es seguro instalar servidores MCP?`, a: `No automáticamente. Un servidor MCP local se ejecuta con los privilegios de tu cuenta, así que uno defectuoso o malicioso podría leer archivos o ejecutar comandos. Las recomendaciones oficiales de seguridad de MCP aconsejan acceso restringido y un consentimiento antes de que se ejecuten comandos; instala desde la página del fabricante, lee lo que el servidor puede alcanzar y dale el acceso más estrecho que baste.` },
           { q: `¿Envían los servidores MCP mis datos a algún sitio?`, a: `Un servidor local se ejecuta en tu ordenador, pero el cliente de IA conectado recibe lo que el servidor devuelve y puede pasarlo a un modelo alojado. La columna «Ejecución» indica Local o Híbrido, y una app híbrida puede usar servicios en la nube para algunas funciones.` },
-          { q: `¿Qué servidor MCP da búsqueda web a un modelo local?`, a: `El directorio incluye web-search-mcp para eso: un servidor alojado localmente que da a modelos locales, en herramientas como LM Studio, búsqueda web y acceso al contenido de las páginas. Su registro indica agosto de 2025 como última actualización; lee su [reseña](/es/power-local-llm/web-search-mcp-review) y comprueba el proyecto antes de depender de él. Browser MCP también puede trabajar en tu navegador con sesión iniciada.` },
+          { q: `¿Qué servidor MCP da búsqueda web a un modelo local?`, a: `El directorio incluye web-search-mcp para eso: su [README](https://github.com/mrkrsl/web-search-mcp#readme) lo describe como un servidor MCP alojado localmente que ofrece a modelos locales búsqueda web y extracción del contenido de las páginas, y dice que se desarrolló y probó con LM Studio y LibreChat. Su repositorio muestra el último commit en agosto de 2025; lee su [reseña](/es/power-local-llm/web-search-mcp-review) y comprueba el proyecto antes de depender de él. Browser MCP también puede trabajar en tu navegador con sesión iniciada.` },
           { q: `¿Qué servidores funcionan con un modelo local como Ollama o LM Studio?`, a: `El modelo se ejecuta en el cliente conectado, no en el servidor, así que elige un cliente que admita MCP y tu modelo local. ToolHive nombra LM Studio entre los clientes que puede configurar, y la [guía de Ollama y MCP](/es/power-local-llm/local-ai-agents-with-mcp) trata un cliente para Ollama. Algunos servidores, como SkillSpector, también pueden llamar a un modelo local para su propio análisis.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `En el momento de escribir esto, PromptQuorum no tiene ninguna relación de afiliación con las apps de esta página, y ningún enlace de aquí genera comisión.` },
         ],
@@ -2120,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Escolha conforme o que sua ferramenta de IA local precisa alcançar: QMD para suas notas e documentos, LocalMCP para e-mail e agenda do Mac, Codanna para código, Basic Memory para memória entre sessões e Browser MCP para o seu navegador com login feito. Rode servidores de terceiros em contêineres com o ToolHive e analise os skills com o SkillSpector antes de instalá-los.**`,
+    leadAnswerBlock: `**Escolha conforme o que sua ferramenta de IA local precisa alcançar: QMD para suas notas e documentos, LocalMCP para e-mail e agenda do Mac, Codanna para código, Basic Memory para memória entre sessões e Browser MCP para o seu navegador com login feito. Rode servidores de terceiros em contêineres com o ToolHive e analise os skills com o SkillSpector antes de instalá-los, embora essa verificação não seja uma sandbox.**`,
     quickAnswerTop: {
       pt: {
         question: `Quais servidores MCP escolher para IA local?`,
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Seu navegador com login feito:** ${reviewLink('browser-mcp', 'pt')}; ${reviewLink('tabpilot', 'pt')} é a alternativa com aprovações por site e registro de auditoria.`,
           `**Skills para um agente de código:** ${reviewLink('ecc', 'pt')} para instalar um kit de ferramentas, ${reviewLink('skillspector', 'pt')} para analisar um skill antes.`,
           `**Servidores em contêineres separados:** ${reviewLink('toolhive', 'pt')}. **Muitos servidores atrás de um único endereço:** ${reviewLink('mcphub', 'pt')} ou ${reviewLink('agentgateway', 'pt')}.`,
-          `**Busca na web para um modelo local:** veja a [análise do web-search-mcp](/pt/power-local-llm/web-search-mcp-review); o registro dele lista agosto de 2025 como última atualização, então confira o projeto antes de depender dele.`,
+          `**Busca na web para um modelo local:** veja a [análise do web-search-mcp](/pt/power-local-llm/web-search-mcp-review); o [repositório no GitHub](https://github.com/mrkrsl/web-search-mcp) mostra o último commit em agosto de 2025, então confira o projeto antes de depender dele.`,
         ],
       },
       pick_qmd: {
@@ -2189,16 +2189,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O QMD é uma ferramenta de linha de comando gratuita, com licença MIT, que indexa suas notas em Markdown e seus documentos no seu computador e oferece um servidor MCP para que um app de IA possa pesquisá-los.** Segundo o README, a busca por palavras-chave, por significado e com reordenação roda por padrão na sua máquina, e os endpoints remotos são opcionais. Ele precisa de Node.js ou Bun e funciona em Mac, Windows e Linux.`,
           `${factsLine('qmd', 'pt', LABELS.pt)}`,
-          `Dispense-o se você quer um app de cliques: é uma ferramenta de terminal, e a busca híbrida primeiro baixa vários modelos locais. Segundo a análise dele, o servidor HTTP opcional não tem login próprio; mantenha-o em localhost ou coloque seu próprio login na frente.`,
+          `Dispense-o se você quer um app de cliques: é uma ferramenta de terminal, e a busca híbrida primeiro baixa vários modelos locais. Segundo o [README](https://github.com/tobi/qmd#readme), os endpoints do servidor HTTP opcional não são autenticados e ele se vincula ao localhost por padrão; mantenha-o assim ou coloque seu próprio login na frente.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: E-mail, agenda e notas do Mac para o seu cliente de IA`,
         content: [
-          `**O LocalMCP é um app pago da Mac App Store que roda um servidor MCP local para que o seu cliente de IA possa pesquisar Mail, Calendário, Contatos, Lembretes e Notas, apenas nas fontes que você aprovar.** Mudanças em lembretes, calendário e Atalhos são opcionais e ficam atrás de chaves separadas. Não é um app de chat: você conecta o seu próprio cliente MCP, que pode usar um modelo local, e precisa do macOS 15.0 ou mais recente.`,
+          `**O LocalMCP é um app pago da Mac App Store que roda um servidor MCP local para que o seu cliente de IA possa pesquisar Mail, Calendário, Contatos, Lembretes e Notas, apenas nas fontes que você aprovar, segundo a [página dele na App Store](https://apps.apple.com/us/app/localmcp/id6811374818).** Segundo essa página, mudanças em lembretes, calendário e Atalhos são opcionais e vêm desativadas por padrão. Não é um app de chat: você conecta o seu próprio cliente MCP, que pode usar um modelo local, e a página indica que ele precisa do macOS 15.0 ou mais recente.`,
           `${factsLine('localmcp', 'pt', LABELS.pt)}`,
-          `Dispense-o se você usa Windows ou Linux ou quer código aberto: ele é de código fechado e vendido só na Mac App Store. O cliente que você conectar recebe o que o LocalMCP devolve; segundo a análise dele, o app chegou à loja em outubro de 2026 e ainda não tinha avaliações de usuários.`,
+          `Dispense-o se você usa Windows ou Linux ou quer código aberto: ele precisa de um Mac, e a [página do desenvolvedor](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) diz que ele está disponível no momento na Mac App Store, sem citar repositório de código-fonte nem licença. O cliente que você conectar pode enviar o que o LocalMCP devolve aos próprios serviços; a página da App Store recomenda conectar apenas clientes confiáveis e informava, quando esta lista foi escrita, que o app ainda não tinha avaliações suficientes para exibir um resumo.`,
         ],
       },
       pick_basic_memory: {
@@ -2207,7 +2207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Basic Memory é uma ferramenta de código aberto que guarda o que você e o seu assistente de IA escrevem como arquivos Markdown no seu computador e os serve por MCP, para que o assistente os encontre em sessões futuras.** Os mesmos arquivos abrem no Obsidian. Ele funciona com clientes MCP como Claude Desktop, Claude Code, Codex, Cursor e VS Code, e tem licença AGPL-3.0.`,
           `${factsLine('basic-memory', 'pt', LABELS.pt)}`,
-          `Dispense-o se você não quer atividade em segundo plano: segundo a análise dele, ele verifica atualizações a cada 24 horas, instala versões de correção em silêncio a partir da 1.1 e envia eventos de uso, a menos que você recuse. A sincronização na nuvem paga é opcional, e um assistente que lê uma nota repassa o texto ao modelo que usa.`,
+          `Dispense-o se você não quer atividade em segundo plano: segundo o [README](https://github.com/basicmachines-co/basic-memory#readme), instalações com \`uv tool\` e Homebrew verificam atualizações a cada 24 horas e as aplicam em silêncio (a partir da 1.1 só versões de correção, segundo as [notas da versão](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0)), e ele envia eventos de telemetria anônimos e mínimos, a menos que você recuse. A sincronização na nuvem paga é opcional, e um assistente que lê uma nota repassa o texto ao modelo que usa.`,
         ],
       },
       pick_codanna: {
@@ -2216,7 +2216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Codanna é um servidor gratuito, com licença Apache-2.0, que indexa o seu código no seu próprio computador e responde por MCP ou pela linha de comando às perguntas de um agente de código sobre ele.** Ele busca por símbolo ou por significado e mostra o que chama uma função e o que uma mudança tocaria. O README cita Claude Code, Cursor, Windsurf, Codex e Gemini como clientes.`,
           `${factsLine('codanna', 'pt', LABELS.pt)}`,
-          `Dispense-o em um Mac Intel ou se o Windows é seu sistema principal: no macOS, só há suporte a Apple silicon a partir da versão 0.17.1, e o README chama de experimental o suporte ao Windows. Segundo a análise dele, os modos de servidor HTTP e HTTPS da versão 0.18.0 usam um token fixo de exemplo ou nenhum; mantenha-os na sua própria máquina.`,
+          `Dispense-o em um Mac Intel ou se o Windows é seu sistema principal: no macOS, só há suporte a Apple silicon a partir da versão 0.17.1, e o [README](https://github.com/bartolli/codanna#readme) chama de experimental o suporte ao Windows. No código-fonte da versão 0.18.0, o [servidor HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) aceita um único token fixo de exemplo e o [servidor HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) não exige nenhum; mantenha os dois modos na sua própria máquina.`,
         ],
       },
       pick_browser_mcp: {
@@ -2234,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O ToolHive é uma plataforma gratuita da Stacklok, com licença Apache-2.0, que inicia cada servidor MCP em seu próprio contêiner e o conecta ao seu cliente de IA, por um app de desktop ou pela linha de comando.** Segundo a documentação, o isolamento de rede vem ativado por padrão para servidores locais, e ele pode configurar clientes como Claude Code, Cursor e LM Studio. Há apps de desktop para Mac, Windows e Linux, e a Stacklok também vende uma edição Enterprise comercial.`,
           `${factsLine('toolhive', 'pt', LABELS.pt)}`,
-          `Dispense-o se você não pode ou não quer rodar Docker, Podman ou outro ambiente de contêineres, porque ele exige um antes. Segundo a análise dele, o app de desktop envia por padrão dados de erro e desempenho (dá para desligar) e há avisos de segurança recentes, então mantenha-o atualizado; um contêiner reduz o que um servidor alcança, mas não é garantia.`,
+          `Dispense-o se você não pode ou não quer rodar Docker, Podman ou outro ambiente de contêineres, porque ele exige um antes. Segundo o [guia de instalação](https://docs.stacklok.com/toolhive/guides-ui/install), o app de desktop coleta por padrão relatórios de erro, métricas de desempenho e padrões de uso, e dá para desligar isso nas configurações. O projeto publicou avisos de segurança (veja a [página de segurança](https://github.com/stacklok/toolhive/security/advisories)), então mantenha-o atualizado; um contêiner reduz o que um servidor alcança, mas não é garantia.`,
         ],
       },
       pick_ecc: {
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O ECC é um kit com licença MIT de agentes, skills, hooks, regras e memória que você instala em um agente de código como Claude Code ou Codex.** Ele não roda nenhum modelo: o agente que você já usa decide qual modelo responde. A instalação é um comando de terminal com Node.js, e o kit é gratuito; só um app do GitHub opcional é pago.`,
           `${factsLine('ecc', 'pt', LABELS.pt)}`,
-          `Dispense-o se você quer só um servidor MCP simples ou não quer hooks: os hooks executam comandos na sua máquina, e segundo o README fixar uma versão não é uma auditoria de segurança. O app do GitHub opcional envia dados de commits à API Claude da Anthropic, segundo a política de privacidade do ECC, e os números de uso do site são autodeclarados.`,
+          `Dispense-o se você quer só um servidor MCP simples ou não quer hooks: os hooks executam comandos na sua máquina, e segundo o [README](https://github.com/affaan-m/ECC#readme) fixar uma versão não é uma auditoria de segurança. O app do GitHub opcional envia dados de commits à API Claude da Anthropic, segundo a [política de privacidade](https://ecc.tools/privacy) do ECC, e os números de uso do site são autodeclarados.`,
         ],
       },
       pick_skillspector: {
@@ -2252,7 +2252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O SkillSpector é um scanner gratuito de linha de comando da NVIDIA, com licença Apache-2.0, que procura instruções e códigos arriscados em um skill de agente antes de você instalá-lo.** Ele aceita repositórios Git, arquivos ZIP, pastas e arquivos avulsos e informa uma pontuação de risco. Roda por Python ou Docker em Mac, Windows e Linux e também pode funcionar como servidor MCP, para que um agente analise antes de instalar.`,
           `${factsLine('skillspector', 'pt', LABELS.pt)}`,
-          `Dispense-o se você espera uma garantia: ele não é uma sandbox, não executa o skill, e um resultado SAFE não é prova. Segundo o README, a análise padrão envia o conteúdo dos arquivos elegíveis a um endpoint de modelo; use a opção \`--no-llm\` para só verificações estáticas, ou defina o provedor como Ollama para manter a análise na sua máquina.`,
+          `Dispense-o se você espera uma garantia: ele não é uma sandbox, não executa o skill, e um resultado SAFE não é prova. Segundo o [README](https://github.com/NVIDIA/SkillSpector#readme), a análise padrão envia o conteúdo dos arquivos elegíveis a um endpoint de modelo; use a opção \`--no-llm\` para só verificações estáticas, ou defina o provedor como Ollama para manter a análise na sua máquina.`,
         ],
       },
       picksTable: {
@@ -2296,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dar a um servidor mais acesso do que a tarefa exige.** Um servidor de arquivos, e-mail ou navegador mantém esse acesso a cada solicitação; comece por uma pasta, uma caixa de e-mail ou um projeto e deixe as confirmações ligadas para tudo que altere dados.`,
           `**Instalar um servidor de origem desconhecida.** Um servidor local executa comandos com os privilégios da sua conta; leia o comando de instalação e a página do projeto antes de executá-lo.`,
           `**Confiar no que uma ferramenta devolve.** O texto de uma página web, de um e-mail ou de um arquivo pode conter instruções dirigidas ao modelo; a documentação da NVIDIA sobre o SkillSpector cita injeção de prompt e envenenamento de ferramentas MCP entre os riscos que ele verifica.`,
-          `**Deixar um servidor aberto na sua rede.** Segundo as análises, QMD, Codanna e SkillSpector oferecem cada um um modo HTTP sem login ou com um login de exemplo; mantenha esses modos em 127.0.0.1 ou coloque o seu próprio login na frente.`,
+          `**Deixar um servidor aberto na sua rede.** O [README do QMD](https://github.com/tobi/qmd#readme) diz que os endpoints HTTP dele não são autenticados, o [README do SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) diz que o transporte HTTP vem sem autenticação (embora restrinja as vinculações HTTP a endereços de loopback), e o código-fonte do Codanna 0.18.0 aceita um único token fixo de exemplo no modo HTTP e nenhum no modo HTTPS; mantenha esses modos em localhost ou coloque o seu próprio login na frente.`,
           `**Supor que “local” significa que nenhum dado vai para a internet.** O servidor pode rodar no seu computador enquanto o cliente conectado envia os resultados a um modelo hospedado; confira a coluna “Execução” e as configurações do seu cliente.`,
           `**Instalar um skill sem olhar antes.** Um skill pode pedir mais do que a descrição diz: analise-o antes de instalar e trate um app sem atualização há meses como possivelmente abandonado.`,
         ],
@@ -2310,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Qual é a diferença entre um skill e um servidor MCP?`, a: `Um skill é um pacote de instruções, às vezes com código, que um agente de código como Claude Code ou Codex carrega para seguir um procedimento. Um servidor MCP, ao contrário, oferece ferramentas e dados que o agente chama. Ambos rodam com o acesso que você dá a eles, por isso o SkillSpector analisa skills e o ToolHive isola servidores.` },
           { q: `É seguro instalar servidores MCP?`, a: `Não automaticamente. Um servidor MCP local roda com os privilégios da sua conta, então um servidor defeituoso ou malicioso poderia ler arquivos ou executar comandos. As recomendações oficiais de segurança do MCP aconselham acesso restrito e um consentimento antes de comandos rodarem; instale pela página do fabricante, leia o que o servidor pode alcançar e dê a ele o acesso mais estreito que bastar.` },
           { q: `Os servidores MCP enviam meus dados para algum lugar?`, a: `Um servidor local roda no seu computador, mas o cliente de IA conectado recebe o que o servidor devolve e pode repassar a um modelo hospedado. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido pode usar serviços na nuvem em alguns recursos.` },
-          { q: `Qual servidor MCP dá busca na web a um modelo local?`, a: `O diretório lista o web-search-mcp para isso: um servidor hospedado localmente que dá a modelos locais, em ferramentas como o LM Studio, busca na web e acesso ao conteúdo das páginas. O registro dele lista agosto de 2025 como última atualização; leia a [análise](/pt/power-local-llm/web-search-mcp-review) e confira o projeto antes de depender dele. O Browser MCP também pode trabalhar no seu navegador com login feito.` },
+          { q: `Qual servidor MCP dá busca na web a um modelo local?`, a: `O diretório lista o web-search-mcp para isso: o [README](https://github.com/mrkrsl/web-search-mcp#readme) o descreve como um servidor MCP hospedado localmente que oferece a modelos locais busca na web e extração do conteúdo das páginas, e diz que ele foi desenvolvido e testado com LM Studio e LibreChat. O repositório mostra o último commit em agosto de 2025; leia a [análise](/pt/power-local-llm/web-search-mcp-review) e confira o projeto antes de depender dele. O Browser MCP também pode trabalhar no seu navegador com login feito.` },
           { q: `Quais servidores funcionam com um modelo local como Ollama ou LM Studio?`, a: `O modelo roda no cliente conectado, não no servidor; por isso escolha um cliente que aceite MCP e o seu modelo local. O ToolHive cita o LM Studio entre os clientes que consegue configurar, e o [guia de Ollama e MCP](/pt/power-local-llm/local-ai-agents-with-mcp) trata de um cliente para Ollama. Alguns servidores, como o SkillSpector, também podem chamar um modelo local para a própria análise.` },
           { q: `O PromptQuorum ganha dinheiro com esses links?`, a: `No momento em que este texto foi escrito, o PromptQuorum não tem relação de afiliado com os apps desta página, e nenhum link aqui gera comissão.` },
         ],
@@ -2393,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**اختر بحسب ما تحتاج أداة الذكاء الاصطناعي المحلي إلى الوصول إليه: QMD للملاحظات والمستندات، وLocalMCP للبريد والتقويم على Mac، وCodanna للشيفرة، وBasic Memory لذاكرة تمتد عبر الجلسات، وBrowser MCP لمتصفحك المسجَّل دخولك فيه. شغّل الخوادم الخارجية داخل حاويات باستخدام ToolHive، وافحص المهارات بـ SkillSpector قبل تثبيتها.**`,
+    leadAnswerBlock: `**اختر بحسب ما تحتاج أداة الذكاء الاصطناعي المحلي إلى الوصول إليه: QMD للملاحظات والمستندات، وLocalMCP للبريد والتقويم على Mac، وCodanna للشيفرة، وBasic Memory لذاكرة تمتد عبر الجلسات، وBrowser MCP لمتصفحك المسجَّل دخولك فيه. شغّل الخوادم الخارجية داخل حاويات باستخدام ToolHive، وافحص المهارات بـ SkillSpector قبل تثبيتها، مع العلم أن الفحص ليس بيئة معزولة.**`,
     quickAnswerTop: {
       ar: {
         question: `أي خوادم MCP أختار للذكاء الاصطناعي المحلي؟`,
@@ -2453,7 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**متصفحك المسجَّل دخولك فيه:** ${reviewLink('browser-mcp', 'ar')}؛ و${reviewLink('tabpilot', 'ar')} بديل بموافقات لكل موقع وسجل تدقيق.`,
           `**مهارات لوكيل برمجة:** ${reviewLink('ecc', 'ar')} لتثبيت مجموعة أدوات، و${reviewLink('skillspector', 'ar')} لفحص المهارة أولًا.`,
           `**خوادم في حاويات منفصلة:** ${reviewLink('toolhive', 'ar')}. **خوادم كثيرة خلف عنوان واحد:** ${reviewLink('mcphub', 'ar')} أو ${reviewLink('agentgateway', 'ar')}.`,
-          `**بحث على الويب لنموذج محلي:** راجع [مراجعة web-search-mcp](/ar/power-local-llm/web-search-mcp-review)؛ يذكر سجله في الدليل أن آخر تحديث كان في أغسطس 2025، فتحقق من المشروع قبل الاعتماد عليه.`,
+          `**بحث على الويب لنموذج محلي:** راجع [مراجعة web-search-mcp](/ar/power-local-llm/web-search-mcp-review)؛ يُظهر [مستودعه على GitHub](https://github.com/mrkrsl/web-search-mcp) أن آخر إيداع كان في أغسطس 2025، فتحقق من المشروع قبل الاعتماد عليه.`,
         ],
       },
       pick_qmd: {
@@ -2462,16 +2462,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD أداة سطر أوامر مجانية برخصة MIT تفهرس ملاحظاتك بصيغة Markdown ومستنداتك على حاسوبك وتوفّر خادم MCP ليتمكن تطبيق ذكاء اصطناعي من البحث فيها.** بحسب README الخاص بها، تعمل عمليات البحث بالكلمات المفتاحية وبالمعنى وإعادة الترتيب على جهازك افتراضيًا، أما نقاط النموذج البعيدة فاختيارية. تحتاج إلى Node.js أو Bun وتعمل على Mac وWindows وLinux.`,
           `${factsLine('qmd', 'ar', LABELS.ar)}`,
-          `تجنّبها إن أردت تطبيقًا بالنقر: فهي أداة طرفية، وبحثها الهجين ينزّل أولًا عدة نماذج محلية. بحسب مراجعتها، لا يملك خادم HTTP الاختياري تسجيل دخول خاصًا به، فاقصره على localhost أو ضع تسجيل دخولك الخاص أمامه.`,
+          `تجنّبها إن أردت تطبيقًا بالنقر: فهي أداة طرفية، وبحثها الهجين ينزّل أولًا عدة نماذج محلية. بحسب [README](https://github.com/tobi/qmd#readme)، نقاط نهاية خادم HTTP الاختياري غير موثّقة الهوية، ويرتبط افتراضيًا بـ localhost، فأبقه هناك أو ضع تسجيل دخولك الخاص أمامه.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: بريد Mac وتقويمه وملاحظاته لعميل الذكاء الاصطناعي لديك`,
         content: [
-          `**LocalMCP تطبيق مدفوع في Mac App Store يشغّل خادم MCP محليًا ليتمكن عميل الذكاء الاصطناعي لديك من البحث في Mail والتقويم وجهات الاتصال والتذكيرات والملاحظات، في المصادر التي توافق عليها فقط.** تغيير التذكيرات والتقويم والاختصارات اختياري، ولكل منها مفتاح مستقل. ليس تطبيق دردشة: تربط عميل MCP الخاص بك، ويمكنه استخدام نموذج محلي، ويتطلب macOS 15.0 أو أحدث.`,
+          `**LocalMCP تطبيق مدفوع في Mac App Store يشغّل خادم MCP محليًا ليتمكن عميل الذكاء الاصطناعي لديك من البحث في Mail والتقويم وجهات الاتصال والتذكيرات والملاحظات، في المصادر التي توافق عليها فقط، بحسب [صفحته في App Store](https://apps.apple.com/us/app/localmcp/id6811374818).** وتذكر الصفحة أن تغيير التذكيرات والتقويم والاختصارات اختياري ومعطّل افتراضيًا. ليس تطبيق دردشة: تربط عميل MCP الخاص بك، ويمكنه استخدام نموذج محلي، وتذكر الصفحة أنه يتطلب macOS 15.0 أو أحدث.`,
           `${factsLine('localmcp', 'ar', LABELS.ar)}`,
-          `تجنّبه إن كنت تستخدم Windows أو Linux أو تريد شيفرة مفتوحة: فهو مغلق المصدر ويُباع في Mac App Store فقط. يتلقى العميل الذي تربطه ما يعيده LocalMCP؛ وبحسب مراجعته وصل التطبيق إلى المتجر في أكتوبر 2026 ولم تكن له تقييمات مستخدمين بعد.`,
+          `تجنّبه إن كنت تستخدم Windows أو Linux أو تريد شيفرة مفتوحة: فهو يحتاج إلى Mac، وتذكر [صفحة المطوّر](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/) أنه متاح حاليًا في Mac App Store ولا تذكر مستودع شيفرة مصدرية ولا ترخيصًا. قد يرسل العميل الذي تربطه ما يعيده LocalMCP إلى خدماته الخاصة؛ وتنصح صفحة App Store بربط عملاء موثوقين فقط، وكانت تذكر عند كتابة هذه القائمة أن التطبيق لم يحصل بعد على تقييمات كافية لعرض ملخص.`,
         ],
       },
       pick_basic_memory: {
@@ -2480,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory أداة مفتوحة المصدر تحفظ ما تكتبه أنت ومساعدك الذكي في ملفات Markdown على حاسوبك وتقدّمه عبر MCP، ليجده المساعد في الجلسات اللاحقة.** تُفتح الملفات نفسها في Obsidian. تعمل مع عملاء MCP مثل Claude Desktop وClaude Code وCodex وCursor وVS Code، ورخصتها AGPL-3.0.`,
           `${factsLine('basic-memory', 'ar', LABELS.ar)}`,
-          `تجنّبها إن لم ترد نشاطًا في الخلفية: بحسب مراجعتها، تتحقق من التحديثات كل 24 ساعة وتثبّت إصدارات الإصلاح بصمت اعتبارًا من الإصدار 1.1 وترسل أحداث استخدام ما لم تعترض. مزامنة السحابة المدفوعة اختيارية، والمساعد الذي يقرأ ملاحظة يمرّر نصها إلى النموذج الذي يستخدمه.`,
+          `تجنّبها إن لم ترد نشاطًا في الخلفية: بحسب [README](https://github.com/basicmachines-co/basic-memory#readme)، تتحقق التثبيتات عبر \`uv tool\` وHomebrew من التحديثات كل 24 ساعة وتطبّقها بصمت (اعتبارًا من الإصدار 1.1 إصدارات الإصلاح فقط، بحسب [ملاحظات الإصدار](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0))، وترسل أحداث قياس عن بُعد مجهولة الهوية وبحدّ أدنى ما لم تعترض. مزامنة السحابة المدفوعة اختيارية، والمساعد الذي يقرأ ملاحظة يمرّر نصها إلى النموذج الذي يستخدمه.`,
         ],
       },
       pick_codanna: {
@@ -2489,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna خادم مجاني برخصة Apache-2.0 يفهرس شيفرتك على حاسوبك ويجيب عن أسئلة وكيل البرمجة عنها عبر MCP أو سطر الأوامر.** يبحث بالرمز أو بالمعنى ويبيّن ما يستدعي دالة وما قد يمسّه أي تغيير. يذكر README الخاص به Claude Code وCursor وWindsurf وCodex وGemini عملاء له.`,
           `${factsLine('codanna', 'ar', LABELS.ar)}`,
-          `تجنّبه على Mac بمعالج Intel أو إن كان Windows نظامك الرئيسي: فدعم macOS مقصور على شرائح Apple اعتبارًا من الإصدار 0.17.1، ويصف README دعم Windows بأنه تجريبي. بحسب مراجعته، تستخدم وضعا خادم HTTP وHTTPS في الإصدار 0.18.0 رمزًا ثابتًا بديلًا أو لا تستخدم رمزًا؛ فأبقهما على جهازك.`,
+          `تجنّبه على Mac بمعالج Intel أو إن كان Windows نظامك الرئيسي: فدعم macOS مقصور على شرائح Apple اعتبارًا من الإصدار 0.17.1، ويصف [README](https://github.com/bartolli/codanna#readme) دعم Windows بأنه تجريبي. في الشيفرة المصدرية للإصدار 0.18.0، يقبل [خادم HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) رمزًا ثابتًا بديلًا واحدًا فقط، ولا يطلب [خادم HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) أي رمز؛ فأبقِ الوضعين على جهازك.`,
         ],
       },
       pick_browser_mcp: {
@@ -2507,7 +2507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive منصة مجانية من Stacklok برخصة Apache-2.0 تشغّل كل خادم MCP في حاوية خاصة به وتربطه بعميل الذكاء الاصطناعي لديك، من تطبيق سطح المكتب أو سطر الأوامر.** تقول وثائقها إن عزل الشبكة مفعّل افتراضيًا للخوادم المحلية، ويمكنها ضبط عملاء مثل Claude Code وCursor وLM Studio. تتوفر تطبيقات سطح المكتب لأنظمة Mac وWindows وLinux، وتبيع Stacklok أيضًا إصدارًا تجاريًا هو Enterprise.`,
           `${factsLine('toolhive', 'ar', LABELS.ar)}`,
-          `تجنّبها إن لم تستطع أو لم ترد تشغيل Docker أو Podman أو بيئة حاويات أخرى، لأنها تتطلب واحدة مسبقًا. بحسب مراجعتها، يرسل تطبيق سطح المكتب بيانات الأخطاء والأداء افتراضيًا (ويمكن إيقافها)، وصدرت تنبيهات أمنية حديثة، فأبقها محدّثة؛ والحاوية تضيّق ما يصل إليه الخادم لكنها ليست ضمانًا.`,
+          `تجنّبها إن لم تستطع أو لم ترد تشغيل Docker أو Podman أو بيئة حاويات أخرى، لأنها تتطلب واحدة مسبقًا. بحسب [دليل التثبيت](https://docs.stacklok.com/toolhive/guides-ui/install)، يجمع تطبيق سطح المكتب افتراضيًا تقارير الأخطاء ومقاييس الأداء وأنماط الاستخدام، ويمكن إيقاف ذلك من الإعدادات. وقد نشر المشروع تنبيهات أمنية (انظر [صفحته الأمنية](https://github.com/stacklok/toolhive/security/advisories))، فأبقه محدّثًا؛ والحاوية تضيّق ما يصل إليه الخادم لكنها ليست ضمانًا.`,
         ],
       },
       pick_ecc: {
@@ -2516,7 +2516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC مجموعة أدوات برخصة MIT من وكلاء ومهارات وخطّافات (hooks) وقواعد وذاكرة، تثبّتها في وكيل برمجة مثل Claude Code أو Codex.** لا تشغّل أي نموذج بنفسها: الوكيل الذي تستخدمه أصلًا هو الذي يقرر أي نموذج يجيب. التثبيت أمر طرفي واحد مع Node.js، والمجموعة مجانية؛ والمدفوع تطبيق GitHub اختياري فقط.`,
           `${factsLine('ecc', 'ar', LABELS.ar)}`,
-          `تجنّبها إن أردت خادم MCP بسيطًا أو لم ترد خطّافات: فالخطّافات تنفّذ أوامر على جهازك، وبحسب README تثبيت إصدار معيّن ليس تدقيقًا أمنيًا. يرسل تطبيق GitHub الاختياري بيانات الإيداعات إلى واجهة Claude البرمجية لدى Anthropic بحسب سياسة خصوصية ECC، وأرقام الاستخدام في موقعها معلنة ذاتيًا.`,
+          `تجنّبها إن أردت خادم MCP بسيطًا أو لم ترد خطّافات: فالخطّافات تنفّذ أوامر على جهازك، وبحسب [README](https://github.com/affaan-m/ECC#readme) تثبيت إصدار معيّن ليس تدقيقًا أمنيًا. يرسل تطبيق GitHub الاختياري بيانات الإيداعات إلى واجهة Claude البرمجية لدى Anthropic بحسب [سياسة خصوصية ECC](https://ecc.tools/privacy)، وأرقام الاستخدام في موقعها معلنة ذاتيًا.`,
         ],
       },
       pick_skillspector: {
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector ماسح مجاني بسطر الأوامر من NVIDIA برخصة Apache-2.0 يفحص مهارة وكيل بحثًا عن تعليمات وشيفرة خطرة قبل تثبيتها.** يقبل مستودعات Git وملفات ZIP والمجلدات والملفات المفردة ويعطي درجة خطورة. يعمل عبر Python أو Docker على Mac وWindows وLinux، ويمكنه أيضًا العمل خادم MCP ليفحص الوكيل قبل التثبيت.`,
           `${factsLine('skillspector', 'ar', LABELS.ar)}`,
-          `تجنّبه إن كنت تتوقع ضمانًا: فهو ليس بيئة معزولة ولا يشغّل المهارة، ونتيجة SAFE ليست دليلًا. بحسب README، يرسل الفحص الافتراضي محتوى الملفات المؤهلة إلى نقطة نموذج؛ فاستخدم الخيار \`--no-llm\` للفحص الثابت فقط، أو اضبط المزوّد على Ollama لتبقى المعالجة على جهازك.`,
+          `تجنّبه إن كنت تتوقع ضمانًا: فهو ليس بيئة معزولة ولا يشغّل المهارة، ونتيجة SAFE ليست دليلًا. بحسب [README](https://github.com/NVIDIA/SkillSpector#readme)، يرسل الفحص الافتراضي محتوى الملفات المؤهلة إلى نقطة نموذج؛ فاستخدم الخيار \`--no-llm\` للفحص الثابت فقط، أو اضبط المزوّد على Ollama لتبقى المعالجة على جهازك.`,
         ],
       },
       picksTable: {
@@ -2569,7 +2569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**منح خادم وصولًا أكبر مما تحتاجه المهمة.** يحتفظ خادم الملفات أو البريد أو المتصفح بهذا الوصول مع كل طلب؛ فابدأ بمجلد واحد أو صندوق بريد واحد أو مشروع واحد، وأبقِ طلبات التأكيد مفعّلة لكل ما يغيّر البيانات.`,
           `**تثبيت خادم من مصدر مجهول.** ينفّذ الخادم المحلي أوامر بصلاحيات حسابك؛ فاقرأ أمر التثبيت وصفحة المشروع قبل تشغيله.`,
           `**الثقة بما تعيده الأداة.** قد يحتوي نص من صفحة ويب أو بريد أو ملف على تعليمات موجّهة إلى النموذج؛ وتدرج وثائق NVIDIA الخاصة بـ SkillSpector حقن التعليمات (prompt injection) وتسميم أدوات MCP ضمن المخاطر التي يفحصها.`,
-          `**ترك خادم مفتوحًا على شبكتك.** بحسب مراجعاتها، تقدّم QMD وCodanna وSkillSpector كل منها وضع HTTP بلا تسجيل دخول أو بتسجيل دخول بديل شكلي؛ فأبقِ هذه الأوضاع على 127.0.0.1 أو ضع تسجيل دخولك الخاص أمامها.`,
+          `**ترك خادم مفتوحًا على شبكتك.** يذكر [README الخاص بـ QMD](https://github.com/tobi/qmd#readme) أن نقاط نهاية HTTP فيه غير موثّقة الهوية، ويذكر [README الخاص بـ SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) أن نقل HTTP فيه يأتي بلا مصادقة (مع حصر ارتباطات HTTP في عناوين الاسترجاع المحلي)، وتقبل الشيفرة المصدرية لـ Codanna 0.18.0 رمزًا ثابتًا بديلًا واحدًا في وضع HTTP ولا تطلب رمزًا في وضع HTTPS؛ فأبقِ هذه الأوضاع على localhost أو ضع تسجيل دخولك الخاص أمامها.`,
           `**افتراض أن «محلي» يعني ألا بيانات تخرج إلى الإنترنت.** قد يعمل الخادم على حاسوبك بينما يرسل العميل الذي تربطه نتائجه إلى نموذج مستضاف؛ فتحقق من عمود «التشغيل» وإعدادات العميل.`,
           `**تثبيت مهارة دون نظرة أولى.** قد تطلب المهارة أكثر مما يقوله وصفها: افحصها قبل تثبيتها، وعامل أي تطبيق لم يُحدَّث منذ شهور على أنه ربما لم يعد مصانًا.`,
         ],
@@ -2583,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ما الفرق بين المهارة وخادم MCP؟`, a: `المهارة حزمة تعليمات، وأحيانًا شيفرة، يحمّلها وكيل برمجة مثل Claude Code أو Codex ليتبع إجراءً معينًا. أما خادم MCP فيقدّم أدوات وبيانات يستدعيها الوكيل. وكلاهما يعمل بالصلاحيات التي تمنحها له، ولهذا يفحص SkillSpector المهارات ويعزل ToolHive الخوادم.` },
           { q: `هل تثبيت خوادم MCP آمن؟`, a: `ليس تلقائيًا. يعمل خادم MCP المحلي بصلاحيات حسابك، فقد يتمكن خادم معيب أو خبيث من قراءة ملفات أو تنفيذ أوامر. تنصح إرشادات أمان MCP الرسمية بتقييد الوصول وبموافقة قبل تنفيذ الأوامر؛ فثبّت من صفحة الجهة المطوّرة، واقرأ ما يمكن للخادم الوصول إليه، وامنحه أضيق وصول يكفي.` },
           { q: `هل ترسل خوادم MCP بياناتي إلى مكان ما؟`, a: `يعمل الخادم المحلي على حاسوبك، لكن عميل الذكاء الاصطناعي الذي تربطه يتلقى ما يعيده الخادم وقد يمرّره إلى نموذج مستضاف. يعرض عمود «التشغيل» محلي أو هجين، وقد يستخدم التطبيق الهجين خدمات سحابية في بعض الميزات.` },
-          { q: `أي خادم MCP يمنح النموذج المحلي بحثًا على الويب؟`, a: `يدرج الدليل web-search-mcp لهذا الغرض: خادم يُستضاف محليًا يمنح النماذج المحلية في أدوات مثل LM Studio بحثًا على الويب ووصولًا إلى محتوى الصفحات. يذكر سجله أن آخر تحديث كان في أغسطس 2025؛ فاقرأ [مراجعته](/ar/power-local-llm/web-search-mcp-review) وتحقق من المشروع قبل الاعتماد عليه. ويمكن لـ Browser MCP أيضًا العمل في متصفحك المسجَّل دخولك فيه.` },
+          { q: `أي خادم MCP يمنح النموذج المحلي بحثًا على الويب؟`, a: `يدرج الدليل web-search-mcp لهذا الغرض: يصفه [README](https://github.com/mrkrsl/web-search-mcp#readme) بأنه خادم MCP يُستضاف محليًا ويوفّر للنماذج المحلية بحثًا على الويب واستخراجًا لمحتوى الصفحات، ويذكر أنه طُوّر واختُبر مع LM Studio وLibreChat. يُظهر مستودعه أن آخر إيداع كان في أغسطس 2025؛ فاقرأ [مراجعته](/ar/power-local-llm/web-search-mcp-review) وتحقق من المشروع قبل الاعتماد عليه. ويمكن لـ Browser MCP أيضًا العمل في متصفحك المسجَّل دخولك فيه.` },
           { q: `أي الخوادم تعمل مع نموذج محلي مثل Ollama أو LM Studio؟`, a: `يعمل النموذج في العميل الذي تربطه لا في الخادم، فاختر عميلًا يدعم MCP ونموذجك المحلي. يذكر ToolHive أن LM Studio ضمن العملاء الذين يمكنه ضبطهم، ويتناول [دليل إعداد Ollama مع MCP](/ar/power-local-llm/local-ai-agents-with-mcp) عميلًا لـ Ollama. وبعض الخوادم مثل SkillSpector يمكنها أيضًا استدعاء نموذج محلي لتحليلها الخاص.` },
           { q: `هل تربح PromptQuorum من هذه الروابط؟`, a: `لا تقيم PromptQuorum وقت كتابة هذا النص أي علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.` },
         ],
@@ -2666,7 +2666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**로컬 AI 도구가 무엇에 접근해야 하는지로 고르십시오. 메모와 문서는 QMD, Mac의 메일과 일정은 LocalMCP, 코드는 Codanna, 세션을 넘어 이어지는 기억은 Basic Memory, 로그인한 브라우저는 Browser MCP입니다. 외부 서버는 ToolHive로 컨테이너에서 실행하고, 스킬은 SkillSpector로 점검한 뒤 설치하십시오.**`,
+    leadAnswerBlock: `**로컬 AI 도구가 무엇에 접근해야 하는지로 고르십시오. 메모와 문서는 QMD, Mac의 메일과 일정은 LocalMCP, 코드는 Codanna, 세션을 넘어 이어지는 기억은 Basic Memory, 로그인한 브라우저는 Browser MCP입니다. 외부 서버는 ToolHive로 컨테이너에서 실행하고, 스킬은 SkillSpector로 점검한 뒤 설치하십시오. 다만 스캔은 샌드박스가 아닙니다.**`,
     quickAnswerTop: {
       ko: {
         question: `로컬 AI에는 어떤 MCP 서버를 골라야 합니까?`,
@@ -2726,7 +2726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**로그인한 브라우저:** ${reviewLink('browser-mcp', 'ko')}. 사이트별 승인과 감사 로그가 필요하면 ${reviewLink('tabpilot', 'ko')}이 대안입니다.`,
           `**코딩 에이전트용 스킬:** 도구 모음 설치는 ${reviewLink('ecc', 'ko')}, 스킬 사전 점검은 ${reviewLink('skillspector', 'ko')}.`,
           `**서버를 별도 컨테이너로:** ${reviewLink('toolhive', 'ko')}. **여러 서버를 하나의 주소로:** ${reviewLink('mcphub', 'ko')} 또는 ${reviewLink('agentgateway', 'ko')}.`,
-          `**로컬 모델의 웹 검색:** [web-search-mcp 리뷰](/ko/power-local-llm/web-search-mcp-review)를 참고하십시오. 디렉터리 기록상 마지막 업데이트가 2025년 8월이므로, 의존하기 전에 프로젝트 상태를 확인하십시오.`,
+          `**로컬 모델의 웹 검색:** [web-search-mcp 리뷰](/ko/power-local-llm/web-search-mcp-review)를 참고하십시오. [GitHub 저장소](https://github.com/mrkrsl/web-search-mcp)에서 마지막 커밋이 2025년 8월이므로, 의존하기 전에 프로젝트 상태를 확인하십시오.`,
         ],
       },
       pick_qmd: {
@@ -2735,16 +2735,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**QMD는 컴퓨터의 Markdown 메모와 문서를 색인하고 AI 앱이 검색할 수 있도록 MCP 서버를 제공하는 무료 MIT 라이선스 명령줄 도구입니다.** README에 따르면 키워드 검색, 의미 검색, 재순위 검색은 기본적으로 사용자의 기기에서 실행되며, 원격 모델 엔드포인트는 선택 사항입니다. Node.js 또는 Bun이 필요하고 Mac, Windows, Linux에서 실행됩니다.`,
           `${factsLine('qmd', 'ko', LABELS.ko)}`,
-          `클릭만으로 쓰는 앱을 원하신다면 맞지 않습니다. 터미널 도구이며, 하이브리드 검색은 처음에 여러 로컬 모델을 내려받습니다. 리뷰에 따르면 선택 사항인 HTTP 서버에는 자체 로그인이 없으므로 localhost에서만 쓰거나 앞에 직접 로그인 단계를 두십시오.`,
+          `클릭만으로 쓰는 앱을 원하신다면 맞지 않습니다. 터미널 도구이며, 하이브리드 검색은 처음에 여러 로컬 모델을 내려받습니다. [README](https://github.com/tobi/qmd#readme)에 따르면 선택 사항인 HTTP 서버의 엔드포인트는 인증되지 않으며 기본값으로 localhost에 바인딩되므로, 그대로 쓰거나 앞에 직접 로그인 단계를 두십시오.`,
         ],
       },
       pick_localmcp: {
         id: 'pick-localmcp',
         title: `${toolOf('localmcp').name}: Mac의 메일·일정·메모를 AI 클라이언트에 제공`,
         content: [
-          `**LocalMCP는 로컬 MCP 서버를 실행해, 승인한 소스에 한해 AI 클라이언트가 메일, 캘린더, 연락처, 미리 알림, 메모를 검색하게 해 주는 유료 Mac App Store 앱입니다.** 미리 알림, 캘린더, 단축어 변경은 선택 사항이며 각각 별도 스위치로 분리되어 있습니다. 채팅 앱이 아니므로 로컬 모델도 쓸 수 있는 자신의 MCP 클라이언트를 연결해야 하며, macOS 15.0 이상이 필요합니다.`,
+          `**[App Store 페이지](https://apps.apple.com/kr/app/localmcp/id6811374818)에 따르면 LocalMCP는 로컬 MCP 서버를 실행해, 승인한 소스에 한해 AI 클라이언트가 메일, 캘린더, 연락처, 미리 알림, 메모를 검색하게 해 주는 유료 Mac App Store 앱입니다.** 같은 페이지에 따르면 미리 알림, 캘린더, 단축어 변경은 선택 사항이며 기본값은 꺼짐입니다. 채팅 앱이 아니므로 로컬 모델도 쓸 수 있는 자신의 MCP 클라이언트를 연결해야 하며, 페이지에 따르면 macOS 15.0 이상이 필요합니다.`,
           `${factsLine('localmcp', 'ko', LABELS.ko)}`,
-          `Windows나 Linux를 쓰거나 오픈 소스 코드를 원하신다면 맞지 않습니다. 비공개 소스이며 Mac App Store에서만 판매합니다. 연결한 클라이언트는 LocalMCP가 돌려주는 내용을 받으며, 리뷰에 따르면 이 앱은 2026년 10월에 스토어에 올라왔고 당시 사용자 평점이 아직 없었습니다.`,
+          `Windows나 Linux를 쓰거나 오픈 소스 코드를 원하신다면 맞지 않습니다. Mac이 필요하며, [개발사 페이지](https://www.mobilebox-consulting.de/weitere-anwendungen/localmcp/)는 현재 Mac App Store에서 받을 수 있다고 밝히고 소스 코드 저장소나 라이선스는 언급하지 않습니다. 연결한 클라이언트는 LocalMCP가 돌려주는 내용을 자체 서비스로 보낼 수 있으며, App Store 페이지는 신뢰할 수 있는 클라이언트만 연결하라고 권고하며, 이 목록을 작성할 당시에는 개요를 표시할 만큼 평점이 아직 모이지 않았다고 밝혔습니다.`,
         ],
       },
       pick_basic_memory: {
@@ -2753,7 +2753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Basic Memory는 사용자와 AI 어시스턴트가 쓴 내용을 컴퓨터의 Markdown 파일로 보관하고 MCP로 제공해, 어시스턴트가 이후 세션에서도 찾을 수 있게 해 주는 오픈 소스 도구입니다.** 같은 파일을 Obsidian에서도 열 수 있습니다. Claude Desktop, Claude Code, Codex, Cursor, VS Code 같은 MCP 클라이언트와 함께 쓰며 라이선스는 AGPL-3.0입니다.`,
           `${factsLine('basic-memory', 'ko', LABELS.ko)}`,
-          `백그라운드 동작을 원하지 않으신다면 맞지 않습니다. 리뷰에 따르면 24시간마다 업데이트를 확인하고, 버전 1.1부터 패치 릴리스를 조용히 설치하며, 거부하지 않으면 사용 이벤트를 전송합니다. 유료 클라우드 동기화는 선택 사항이며, 메모를 읽은 어시스턴트는 그 내용을 자신이 쓰는 모델에 넘깁니다.`,
+          `백그라운드 동작을 원하지 않으신다면 맞지 않습니다. [README](https://github.com/basicmachines-co/basic-memory#readme)에 따르면 \`uv tool\`과 Homebrew로 설치한 경우 24시간마다 업데이트를 확인해 조용히 적용하며(버전 1.1부터는 패치 릴리스만, [릴리스 노트](https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0) 기준), 거부하지 않으면 최소한의 익명 텔레메트리 이벤트를 전송합니다. 유료 클라우드 동기화는 선택 사항이며, 메모를 읽은 어시스턴트는 그 내용을 자신이 쓰는 모델에 넘깁니다.`,
         ],
       },
       pick_codanna: {
@@ -2762,7 +2762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna는 코드를 사용자의 컴퓨터에서 색인하고, 코딩 에이전트의 질문에 MCP 또는 명령줄로 답하는 무료 Apache-2.0 라이선스 서버입니다.** 심볼이나 의미로 검색하고, 어떤 함수를 누가 호출하는지와 변경이 어디에 영향을 주는지 보여 줍니다. README는 클라이언트로 Claude Code, Cursor, Windsurf, Codex, Gemini를 꼽습니다.`,
           `${factsLine('codanna', 'ko', LABELS.ko)}`,
-          `Intel Mac을 쓰시거나 Windows가 주 환경이라면 맞지 않습니다. macOS는 버전 0.17.1부터 Apple silicon만 지원하며, README는 Windows 지원을 실험적이라고 밝힙니다. 리뷰에 따르면 버전 0.18.0의 HTTP·HTTPS 서버 모드는 고정된 임시 토큰을 쓰거나 토큰이 없으므로, 자신의 기기 안에서만 사용하십시오.`,
+          `Intel Mac을 쓰시거나 Windows가 주 환경이라면 맞지 않습니다. macOS는 버전 0.17.1부터 Apple silicon만 지원하며, [README](https://github.com/bartolli/codanna#readme)는 Windows 지원을 실험적이라고 밝힙니다. 버전 0.18.0 소스 코드에서 [HTTP 서버](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs)는 고정된 임시 토큰 하나만 받아들이고 [HTTPS 서버](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs)는 토큰을 요구하지 않으므로, 두 모드 모두 자신의 기기 안에서만 사용하십시오.`,
         ],
       },
       pick_browser_mcp: {
@@ -2780,7 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ToolHive는 각 MCP 서버를 전용 컨테이너에서 시작해 AI 클라이언트에 연결하는 Stacklok의 무료 Apache-2.0 라이선스 플랫폼이며, 데스크톱 앱과 명령줄 모두에서 쓸 수 있습니다.** 문서에 따르면 로컬 서버에는 네트워크 격리가 기본으로 켜져 있고, Claude Code, Cursor, LM Studio 같은 클라이언트를 설정해 줄 수 있습니다. 데스크톱 앱은 Mac, Windows, Linux용이 있으며 Stacklok은 상용 Enterprise 버전도 판매합니다.`,
           `${factsLine('toolhive', 'ko', LABELS.ko)}`,
-          `Docker, Podman 같은 컨테이너 런타임을 쓸 수 없거나 쓰고 싶지 않으시다면 맞지 않습니다. 먼저 필요하기 때문입니다. 리뷰에 따르면 데스크톱 앱은 기본적으로 오류와 성능 데이터를 전송하며(끌 수 있음), 최근 보안 공지도 나왔으므로 최신 상태로 유지하십시오. 컨테이너는 서버가 닿는 범위를 줄여 줄 뿐 보장은 아닙니다.`,
+          `Docker, Podman 같은 컨테이너 런타임을 쓸 수 없거나 쓰고 싶지 않으시다면 맞지 않습니다. 먼저 필요하기 때문입니다. [설치 가이드](https://docs.stacklok.com/toolhive/guides-ui/install)에 따르면 데스크톱 앱은 기본적으로 오류 보고서, 성능 지표, 사용 패턴을 수집하며 설정에서 끌 수 있습니다. 프로젝트가 보안 공지를 게시했으므로([보안 페이지](https://github.com/stacklok/toolhive/security/advisories) 참고) 최신 상태로 유지하십시오. 컨테이너는 서버가 닿는 범위를 줄여 줄 뿐 보장은 아닙니다.`,
         ],
       },
       pick_ecc: {
@@ -2789,7 +2789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**ECC는 에이전트, 스킬, 훅, 규칙, 기억을 묶은 MIT 라이선스 도구 모음으로, Claude Code나 Codex 같은 코딩 에이전트에 설치합니다.** 자체적으로 모델을 실행하지 않으며, 어떤 모델이 답할지는 이미 쓰고 있는 에이전트가 정합니다. 설치는 Node.js가 필요한 터미널 명령 한 줄이며 도구 모음은 무료이고, 선택 사항인 GitHub 앱만 유료입니다.`,
           `${factsLine('ecc', 'ko', LABELS.ko)}`,
-          `단순한 MCP 서버만 원하시거나 훅을 쓰고 싶지 않으시다면 맞지 않습니다. 훅은 사용자의 기기에서 명령을 실행하고, README에 따르면 버전을 고정하는 것은 보안 감사가 아닙니다. 선택 사항인 GitHub 앱은 ECC의 개인정보 처리방침에 따라 커밋 데이터를 Anthropic의 Claude API로 보내며, 웹사이트의 사용 수치는 자체 보고입니다.`,
+          `단순한 MCP 서버만 원하시거나 훅을 쓰고 싶지 않으시다면 맞지 않습니다. 훅은 사용자의 기기에서 명령을 실행하고, [README](https://github.com/affaan-m/ECC#readme)에 따르면 버전을 고정하는 것은 보안 감사가 아닙니다. 선택 사항인 GitHub 앱은 ECC의 [개인정보 처리방침](https://ecc.tools/privacy)에 따라 커밋 데이터를 Anthropic의 Claude API로 보내며, 웹사이트의 사용 수치는 자체 보고입니다.`,
         ],
       },
       pick_skillspector: {
@@ -2798,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SkillSpector는 에이전트 스킬을 설치하기 전에 위험한 지침과 코드가 있는지 확인하는 NVIDIA의 무료 Apache-2.0 라이선스 명령줄 스캐너입니다.** Git 저장소, ZIP 파일, 폴더, 단일 파일을 받아 위험 점수를 알려 줍니다. Python 또는 Docker로 Mac, Windows, Linux에서 실행되며, MCP 서버로도 실행할 수 있어 에이전트가 설치 전에 직접 점검할 수 있습니다.`,
           `${factsLine('skillspector', 'ko', LABELS.ko)}`,
-          `안전 보장을 기대하신다면 맞지 않습니다. 샌드박스가 아니고 스킬을 실행하지 않으며, SAFE라는 결과도 증명이 아닙니다. README에 따르면 기본 스캔은 대상 파일의 내용을 모델 엔드포인트로 보내므로, 정적 검사만 하려면 \`--no-llm\` 옵션을 쓰고, 분석을 자신의 기기에 두려면 제공자를 Ollama로 설정하십시오.`,
+          `안전 보장을 기대하신다면 맞지 않습니다. 샌드박스가 아니고 스킬을 실행하지 않으며, SAFE라는 결과도 증명이 아닙니다. [README](https://github.com/NVIDIA/SkillSpector#readme)에 따르면 기본 스캔은 대상 파일의 내용을 모델 엔드포인트로 보내므로, 정적 검사만 하려면 \`--no-llm\` 옵션을 쓰고, 분석을 자신의 기기에 두려면 제공자를 Ollama로 설정하십시오.`,
         ],
       },
       picksTable: {
@@ -2842,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**작업에 필요한 것보다 넓은 권한을 서버에 주는 것.** 파일, 메일, 브라우저 서버는 모든 요청에서 그 권한을 가집니다. 폴더 하나, 메일함 하나, 프로젝트 하나부터 시작하고, 데이터를 바꾸는 작업에는 확인 단계를 유지하십시오.`,
           `**출처를 모르는 서버를 설치하는 것.** 로컬 서버는 사용자 계정의 권한으로 명령을 실행합니다. 실행하기 전에 설치 명령과 프로젝트 페이지를 읽으십시오.`,
           `**도구가 돌려준 내용을 그대로 믿는 것.** 웹페이지, 메일, 파일의 텍스트에는 모델을 겨냥한 지시가 들어 있을 수 있습니다. NVIDIA의 SkillSpector 문서는 프롬프트 인젝션과 MCP 도구 포이즈닝을 점검 대상 위험으로 꼽습니다.`,
-          `**서버를 네트워크에 열어 두는 것.** 리뷰에 따르면 QMD, Codanna, SkillSpector는 각각 로그인이 없거나 임시 로그인만 있는 HTTP 모드를 제공합니다. 이런 모드는 127.0.0.1에 한정하거나 앞에 직접 로그인 단계를 두십시오.`,
+          `**서버를 네트워크에 열어 두는 것.** [QMD README](https://github.com/tobi/qmd#readme)는 HTTP 엔드포인트가 인증되지 않는다고 밝히고, [SkillSpector README](https://github.com/NVIDIA/SkillSpector#readme)는 HTTP 전송이 인증 없이 제공되지만 HTTP 바인딩은 루프백 주소로 제한된다고 밝히며, Codanna 0.18.0 소스 코드는 HTTP 모드에서 고정된 임시 토큰 하나만, HTTPS 모드에서는 토큰 없이 받아들입니다. 이런 모드는 localhost에 한정하거나 앞에 직접 로그인 단계를 두십시오.`,
           `**“로컬”이면 데이터가 밖으로 나가지 않는다고 생각하는 것.** 서버가 자신의 컴퓨터에서 실행되어도 연결한 클라이언트가 결과를 호스팅 모델로 보낼 수 있습니다. “실행 방식” 열과 클라이언트 설정을 확인하십시오.`,
           `**스킬을 살펴보지 않고 설치하는 것.** 스킬은 설명보다 더 많은 권한을 요구할 수 있습니다. 설치 전에 점검하고, 몇 달째 업데이트가 없는 앱은 관리가 중단되었을 수 있다고 보십시오.`,
         ],
@@ -2856,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `스킬과 MCP 서버는 무엇이 다릅니까?`, a: `스킬은 Claude Code나 Codex 같은 코딩 에이전트가 절차를 따르기 위해 불러오는 지침(경우에 따라 코드 포함)의 묶음입니다. MCP 서버는 반대로 에이전트가 호출하는 도구와 데이터를 제공합니다. 둘 다 사용자가 준 권한으로 동작하므로, SkillSpector는 스킬을 점검하고 ToolHive는 서버를 격리합니다.` },
           { q: `MCP 서버를 설치해도 안전합니까?`, a: `자동으로 안전하지는 않습니다. 로컬 MCP 서버는 사용자 계정의 권한으로 실행되므로, 결함이 있거나 악의적인 서버는 파일을 읽거나 명령을 실행할 수 있습니다. 공식 MCP 보안 지침은 접근 제한과, 명령 실행 전 동의를 권고합니다. 제작사의 페이지에서 설치하고, 서버가 무엇에 접근할 수 있는지 읽고, 필요한 만큼의 가장 좁은 권한만 주십시오.` },
           { q: `MCP 서버가 제 데이터를 어딘가로 보냅니까?`, a: `로컬 서버는 자신의 컴퓨터에서 실행되지만, 연결한 AI 클라이언트는 서버가 돌려준 내용을 받아 호스팅 모델에 넘길 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 일부 기능에서 클라우드 서비스를 쓸 수 있습니다.` },
-          { q: `로컬 모델에 웹 검색을 제공하는 MCP 서버는 무엇입니까?`, a: `디렉터리에는 이 용도로 web-search-mcp가 올라 있습니다. LM Studio 같은 도구의 로컬 모델에 웹 검색과 페이지 내용 접근을 제공하는, 로컬에서 호스팅하는 서버입니다. 기록상 마지막 업데이트는 2025년 8월이므로 [리뷰](/ko/power-local-llm/web-search-mcp-review)를 읽고 의존하기 전에 프로젝트 상태를 확인하십시오. Browser MCP로도 로그인한 브라우저에서 작업할 수 있습니다.` },
+          { q: `로컬 모델에 웹 검색을 제공하는 MCP 서버는 무엇입니까?`, a: `디렉터리에는 이 용도로 web-search-mcp가 올라 있습니다. [README](https://github.com/mrkrsl/web-search-mcp#readme)는 로컬 모델에 웹 검색과 페이지 내용 추출을 제공하는, 로컬에서 호스팅하는 MCP 서버라고 설명하며 LM Studio와 LibreChat으로 개발·테스트했다고 밝힙니다. 저장소에서 마지막 커밋이 2025년 8월이므로 [리뷰](/ko/power-local-llm/web-search-mcp-review)를 읽고 의존하기 전에 프로젝트 상태를 확인하십시오. Browser MCP로도 로그인한 브라우저에서 작업할 수 있습니다.` },
           { q: `Ollama나 LM Studio 같은 로컬 모델과 함께 쓸 수 있는 서버는 무엇입니까?`, a: `모델은 서버가 아니라 연결한 클라이언트에서 실행되므로, MCP와 자신의 로컬 모델을 지원하는 클라이언트를 고르십시오. ToolHive는 설정할 수 있는 클라이언트로 LM Studio를 꼽고, [Ollama와 MCP 설정 가이드](/ko/power-local-llm/local-ai-agents-with-mcp)는 Ollama용 클라이언트를 다룹니다. SkillSpector처럼 자체 분석을 위해 로컬 모델을 호출할 수 있는 서버도 있습니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 링크는 수수료를 발생시키지 않습니다.` },
         ],

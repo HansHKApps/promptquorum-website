@@ -2192,6 +2192,7 @@ const HUB_THEMES: Array<{
       'stableswarmui-review',
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
+      'best-local-image-generation-apps',
       'local-ai-video-editing-compared',
       'local-ai-translation-apps-compared',
       'best-offline-translation-apps',

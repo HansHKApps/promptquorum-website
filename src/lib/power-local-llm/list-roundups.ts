@@ -27,4 +27,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-notes-apps': { cats: ['notes-integrations'] },
   'best-local-computer-use-agents': { cats: ['computer-browser-agents'] },
   'best-local-ai-code-assistants': { cats: ['code-assistants-ide-plugins'] },
+  'best-local-image-generation-apps': { cats: ['image-generation'] },
 }

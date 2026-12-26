@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `Best Local AI Agents: 8 Picks for Tasks and Automation`,
     intro: `Eight apps cover most ways to let a local AI agent do multi-step tasks on your own computer or server: ${reviewLink('kruvo', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('eigent', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('agenvoy', 'en')}, ${reviewLink('agent-zero', 'en')}, ${reviewLink('capka', 'en')} and ${reviewLink('deerflow', 'en')}. This list tells you which one to pick, where it runs and how much it may do on its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged autonomous agents.`,
     metaDescription: `Eight local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.`,
-    twitterDescription: `Which local AI agent should you pick? Eight apps for multi-step tasks on your computer or server, with platforms, price, licence and approval and sandbox notes from the app records.`,
+    twitterDescription: `Which local AI agent should you pick? Eight apps for multi-step tasks on your computer or server, with platforms, price, licence and the approval and sandbox behaviour the makers document.`,
     audience: `People who want an agent that carries out multi-step tasks on their own computer or server, and want to know what each one may touch`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -483,14 +483,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**For most people, start with a desktop agent that asks before it acts: Kruvo on Windows, macOS or Linux, or Abu if you want open source on a Mac or Windows PC. Pick Eigent for a team of agents, Local by Base Compute for open models on your own computer, and Agent Zero, Capka, DeerFlow or Agenvoy when the agent should run on a server or in a terminal.**`,
+    leadAnswerBlock: `**Start with a desktop agent that asks before it acts: Kruvo on Windows, macOS or Linux, or open-source Abu. Eigent suits teams of agents, Local by Base Compute open models, and Agent Zero, Capka, DeerFlow and Agenvoy servers. Based on the makers’ documentation; PromptQuorum did not run these agents.**`,
     quickAnswerTop: {
       en: {
         question: `What is the best local AI agent?`,
         answer: `It depends on where the agent should run and how much it may do on its own. Kruvo and Abu are the desktop picks that ask first, Eigent splits a job between agents, and Local by Base Compute runs open models on your own computer. Agent Zero, Capka, DeerFlow and Agenvoy run on a server or in a terminal.`,
         bullets: [
           `Desktop agent that asks first: Kruvo (free to start, closed source) on Windows, macOS and Linux; Abu (free app, Apache-2.0) on Mac and Windows.`,
-          `A team of agents: Eigent (free to start, Apache-2.0). Open models on your own computer: Local by Base Compute (no price listed, closed source).`,
+          `A team of agents: Eigent (free to start, Apache-2.0). Open models on your own computer: Local by Base Compute (closed source; the maker says no account and no per-token cost).`,
           `On a server or in a terminal: Agent Zero (free, MIT), Capka (free, AGPL-3.0), DeerFlow (free, MIT) and Agenvoy (free, AGPL-3.0).`,
           `Agents can run commands and change files, so start in one test folder and read each app’s approval and sandbox settings first.`,
         ],
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo is a free-to-start, closed-source desktop app that works in a folder you choose and asks for approval before sensitive actions.** It runs on Windows, macOS and Linux, and you connect your own provider key or Ollama; the maker says the local app is free and needs no Kruvo account. It also connects to tools such as GitHub, Slack and Gmail and can run scheduled local automations while the app is open.`,
           `${factsLine('kruvo', 'en', LABELS.en)}`,
-          `Skip it if you need open-source code: the source is kept in a private repository. According to its review, the Windows installers are not code-signed and the Mac builds are not notarised, so expect a security warning when you install.`,
+          `Skip it if you need open-source code: the maker’s [release repository](https://github.com/pvaz/kruvo-releases) says the product source is kept in a private repository. The maker’s [download page](https://kruvo.ai/download) says the Windows installers are not code-signed and the macOS builds are not notarised, so your system may show a security warning when you install.`,
         ],
       },
       pick_abu: {
@@ -561,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu is a free, Apache-2.0 desktop agent for macOS and Windows that plans a task, reads files, runs commands and writes the result.** You connect Ollama, a cloud provider or a compatible custom endpoint. Its README lists three permission modes, with Request Approval as the default and Full Autonomy as the one that runs nearly everything without asking.`,
           `${factsLine('abu', 'en', LABELS.en)}`,
-          `Skip it on Windows if you need commands confined to a folder: the README says Windows has no OS-enforced sandbox, while macOS has one. It is an individual developer’s project according to its disclaimer, and an Enterprise edition is sold separately.`,
+          `Skip it on Windows if you need commands confined to a folder: the README says Windows has no OS-enforced sandbox, while macOS has one. It is an individual developer’s project according to its disclaimer, and its README says an Enterprise edition requires a licence.`,
         ],
       },
       pick_eigent: {
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local is a closed-source desktop app with a manager and a team of agents that, according to the vendor, run open models on your own computer.** It installs its own inference server and recommends models that fit your memory, and each agent asks before it acts unless you set an app to always act. It runs on Apple silicon Macs, Windows x64 and Linux, and the vendor says it needs no account and charges no per-token fee.`,
           `${factsLine('local-by-base-compute', 'en', LABELS.en)}`,
-          `Skip it if you want open-source code or a mature project: the app is closed source and was still at a 0.x version when reviewed. Web search goes through a third party and cloud models are optional, so some requests can leave the computer, and some connectors, such as Mac Mail and Calendar, are Mac-only.`,
+          `Skip it if you want open-source code or a mature project: the app is distributed from a [releases-only GitHub repository](https://github.com/basecompute/local-releases) with no licence file, so the directory lists it as closed source, and its release notes show a version below 1.0. According to its [FAQ](https://www.basecompute.co/local), web search goes through a third-party service and cloud models are optional, so some requests can leave the computer, and its [release notes](https://github.com/basecompute/local-releases/releases/tag/v0.2.1) say the Mac’s Mail, Calendar, Notes and Reminders connectors are not yet available on Linux and Windows.`,
         ],
       },
       pick_agenvoy: {
@@ -595,25 +595,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: Self-Hosted Agent With Its Own Linux Desktop`,
         content: [
-          `**Agent Zero is a free, MIT-licensed agent that runs in a Docker container, where it gets its own Linux desktop and a browser it can drive.** It can hand work to subordinate agents, and the project offers a launcher app for macOS, Windows and Linux that sets Docker up for you. The directory record lists Ollama, LM Studio and llama.cpp as models it works with.`,
+          `**Agent Zero is a free, MIT-licensed agent that runs in a Docker container, where it gets its own Linux desktop and a browser it can drive.** It can hand work to subordinate agents, and its [README](https://github.com/agent0ai/agent-zero) describes a launcher app for macOS, Windows and Linux that guides you through Docker setup. The README says you need a provider API key, an AI account or a local model server.`,
           `${factsLine('agent-zero', 'en', LABELS.en)}`,
-          `Skip it if you do not want to run Docker or want an app that acts directly on your files: by default the agent works inside the container, and an optional connector links it to your real files and shell. Whether anything leaves your computer depends on the model you configure.`,
+          `Skip it if you do not want to run Docker or want an app that acts directly on your files: its [quick start](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md) says the agent normally works inside its container and lists optional ways to give it access to host files. Whether anything leaves your computer depends on the model you configure.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: Self-Hosted Agent That Returns Finished Files`,
         content: [
-          `**Capka is a free, AGPL-3.0 agent you host on your own Linux server: you attach files, describe the result and get documents back.** Each chat or project gets its own sandbox, and its security notes say the sandbox has no internet access until an administrator switches it on. It works with Ollama, OpenRouter, Anthropic or any OpenAI-compatible endpoint.`,
+          `**Capka is a free, AGPL-3.0 agent you host on your own Linux server: you attach files, describe the result and get documents back.** Each chat or project gets its own sandbox, and its [security notes](https://github.com/LyoSU/capka/blob/master/SECURITY.md) say the sandbox has no network access until an administrator switches it on. It works with Ollama, OpenRouter, Anthropic or any OpenAI-compatible endpoint.`,
           `${factsLine('capka', 'en', LABELS.en)}`,
-          `Skip it if you want a desktop or phone app, because it is a web app installed on a Linux server with Docker. It is a solo project, and its security notes say only rootless Docker or gVisor keeps a container escape from meaning root on the host.`,
+          `Skip it if you want a desktop or phone app, because it is a web app installed on a Linux server with Docker. The maker’s [site](https://capka.app) calls it a solo open-source project, and its security notes say the only way to make a container escape not equal host root is to run the Docker daemon rootless.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: Long-Task Agent Harness With Sub-Agents`,
         content: [
-          `**DeerFlow is a free, MIT-licensed, self-hosted workspace where a lead agent splits long tasks among sub-agents that search, write files and run code in sandboxes.** You run it with Docker on your own machine or server and open it in a browser. It works with any model behind an OpenAI-compatible API, and the directory record lists Ollama and vLLM.`,
+          `**DeerFlow is a free, MIT-licensed, self-hosted workspace where a lead agent splits long tasks among sub-agents that search, write files and run code in sandboxes.** You run it with Docker on your own machine or server and open it in a browser. Its README says it works with any model behind an OpenAI-compatible API, and its [example configuration](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml) includes Ollama and vLLM entries.`,
           `${factsLine('deerflow', 'en', LABELS.en)}`,
           `Skip it if you want a quick desktop install or approval switched on from the start: setup is a developer task, and the documentation says approval of tool calls is off by default. Its security guide assumes a trusted local environment, so do not expose it to a network without the measures it lists.`,
         ],
@@ -658,8 +658,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Giving an agent full access on day one.** Start with one test folder or a copy of your files and keep approvals on until you trust the results; Abu’s disclaimer says commands can damage data and the user is responsible.`,
           `**Switching approvals off, or using a full-autonomy mode, on files you cannot replace.** Some apps run without asking by default or by design: DeerFlow’s documentation says tool approval is off until you enable it, and the docs of ${reviewLink('dreamshift', 'en')} say its agents run without permission prompts.`,
-          `**Assuming a sandbox protects you.** Sandboxes differ by app and by operating system: Abu’s README says Windows has no OS-enforced sandbox, and the record of ${reviewLink('linger', 'en')} says its agents act with your access, not inside a sandbox.`,
-          `**Leaving a self-hosted agent open on your network or the internet.** DeerFlow’s security guide assumes a trusted local environment and says an admin account is equivalent to code execution on the host, and Capka’s security notes say only rootless Docker or gVisor keeps a container escape from meaning root on the host.`,
+          `**Assuming a sandbox protects you.** Sandboxes differ by app and by operating system: Abu’s README says Windows has no OS-enforced sandbox, and the [security documentation](https://heylinger.com/docs/security/data-and-privacy) of ${reviewLink('linger', 'en')} says its agents act with your authority on your computer, limited by approvals and not by a sandbox.`,
+          `**Leaving a self-hosted agent open on your network or the internet.** DeerFlow’s security guide assumes a trusted local environment and says an admin account is equivalent to code execution on the host, and Capka’s [security notes](https://github.com/LyoSU/capka/blob/master/SECURITY.md) say running the Docker daemon rootless is the only way to make a container escape not equal host root.`,
           `**Expecting a small local model to finish a long task.** Agenvoy’s README says small local models call tools unreliably, and DeerFlow’s README says it performs best with models that have long context and reliable tool use; try a small job first.`,
         ],
       },
@@ -674,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `How should I handle API keys for a local AI agent?`, a: `Where the provider allows it, use a separate key with a spending limit for each agent, and never paste a key that also protects other services. Agenvoy’s README says keys sit in the operating system keychain, and Kruvo’s privacy policy says model keys stay in a local store on your computer; these are the makers’ statements, and PromptQuorum has not checked them. A hosted model still receives the text, and sometimes screenshots, that you send it.` },
           { q: `Can I run a local AI agent on my own server, and what hardware does it need?`, a: `Yes: Agent Zero and DeerFlow run in Docker, Capka needs a Linux server with Docker, and Agenvoy runs as one binary on macOS or Linux. Most picks state no fixed minimum because the model you choose decides it, and DeerFlow’s and Capka’s documentation list server sizes. If you connect a hosted model with your own key, the model work moves to that provider.` },
           { q: `Does a local AI agent send my data anywhere?`, a: `It can. The Runs column shows Local or Hybrid; among the picks only Local by Base Compute is listed as Local, and even it offers optional cloud models and a web search that goes through a third party. A hybrid agent can use a hosted model, which receives the text you send it, and web search, chat channels and connected accounts send data to those services, so read the data section of an app’s review before you connect real files.` },
-          { q: `Do local AI agents cost money, and does PromptQuorum earn from these links?`, a: `Seven of the eight picks are free or free to start, according to their records; Local by Base Compute lists no price, and its vendor says it has no per-token fee. A hosted model bills by use, a server costs money, and Kruvo, Eigent and Abu offer paid plans or editions separately. PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
+          { q: `Do local AI agents cost money, and does PromptQuorum earn from these links?`, a: `All eight picks show a free or free-to-start price in the facts under each pick. Kruvo’s maker says the local app is free, Local by Base Compute’s maker says it has no account and no per-token cost, and the other six carry open-source licences (MIT, Apache-2.0 or AGPL-3.0). A hosted model bills by use, a server costs money, and Kruvo and Eigent offer paid plans, while Abu’s README says its Enterprise edition requires a licence. PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
         ],
       },
       sources: {
@@ -682,6 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Sources`,
         items: [
           `Each app’s official website, README, security notes or release page, linked from its PromptQuorum review.`,
+          `Primary pages cited in the picks and mistakes: [Kruvo download page](https://kruvo.ai/download), [Local by Base Compute release notes](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), [Agent Zero quick start](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), [DeerFlow example configuration](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml), [Capka security notes](https://github.com/LyoSU/capka/blob/master/SECURITY.md) and [Linger security documentation](https://heylinger.com/docs/security/data-and-privacy).`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
         ],
       },
@@ -738,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `Beste lokale KI-Agenten: 8 Empfehlungen für Aufgaben`,
     intro: `Acht Apps decken die meisten Wege ab, einen lokalen KI-Agenten mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigen zu lassen: ${reviewLink('kruvo', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('eigent', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('agenvoy', 'de')}, ${reviewLink('agent-zero', 'de')}, ${reviewLink('capka', 'de')} und ${reviewLink('deerflow', 'de')}. Diese Liste sagt Ihnen, welchen Agenten Sie wählen sollten, wo er läuft und wie viel er allein tun darf. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Autonome Agenten“ auf.`,
     metaDescription: `Acht lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.`,
-    twitterDescription: `Welchen lokalen KI-Agenten sollten Sie wählen? Acht Apps für mehrstufige Aufgaben auf Ihrem Computer oder Server, mit Plattformen, Preis, Lizenz sowie Hinweisen zu Freigaben und Sandbox aus den App-Einträgen.`,
+    twitterDescription: `Welchen lokalen KI-Agenten sollten Sie wählen? Acht Apps für mehrstufige Aufgaben auf Ihrem Computer oder Server, mit Plattformen, Preis, Lizenz sowie dem Freigabe- und Sandbox-Verhalten laut Herstellerdokumentation.`,
     audience: `Menschen, die einen Agenten suchen, der mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigt, und wissen wollen, worauf er zugreifen darf`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -755,14 +756,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Für die meisten Menschen ist ein Desktop-Agent der passende Einstieg, der vor Aktionen nachfragt: Kruvo unter Windows, macOS oder Linux, oder Abu, wenn Sie Open Source auf einem Mac oder Windows-PC wollen. Eigent passt zu einem Team aus Agenten, Local by Base Compute zu offenen Modellen auf dem eigenen Computer, und Agent Zero, Capka, DeerFlow oder Agenvoy zu einem Server oder dem Terminal.**`,
+    leadAnswerBlock: `**Beginnen Sie mit einem Desktop-Agenten, der vor Aktionen nachfragt: Kruvo unter Windows, macOS oder Linux oder das quelloffene Abu. Eigent passt zu Agententeams, Local by Base Compute zu offenen Modellen, Agent Zero, Capka, DeerFlow und Agenvoy zu Servern. Grundlage: die Herstellerdokumentation; PromptQuorum hat diese Agenten nicht ausgeführt.**`,
     quickAnswerTop: {
       de: {
         question: `Welcher ist der beste lokale KI-Agent?`,
         answer: `Das hängt davon ab, wo der Agent laufen soll und wie viel er allein tun darf. Kruvo und Abu sind die Desktop-Empfehlungen, die zuerst nachfragen, Eigent teilt eine Aufgabe auf mehrere Agenten auf, und Local by Base Compute führt offene Modelle auf Ihrem eigenen Computer aus. Agent Zero, Capka, DeerFlow und Agenvoy laufen auf einem Server oder im Terminal.`,
         bullets: [
           `Desktop-Agent, der zuerst nachfragt: Kruvo (kostenlos zu starten, Closed Source) unter Windows, macOS und Linux; Abu (kostenlose App, Apache-2.0) für Mac und Windows.`,
-          `Ein Team aus Agenten: Eigent (kostenlos zu starten, Apache-2.0). Offene Modelle auf dem eigenen Computer: Local by Base Compute (kein Preis angegeben, Closed Source).`,
+          `Ein Team aus Agenten: Eigent (kostenlos zu starten, Apache-2.0). Offene Modelle auf dem eigenen Computer: Local by Base Compute (Closed Source; laut Hersteller kein Konto und keine Kosten pro Token).`,
           `Auf einem Server oder im Terminal: Agent Zero (kostenlos, MIT), Capka (kostenlos, AGPL-3.0), DeerFlow (kostenlos, MIT) und Agenvoy (kostenlos, AGPL-3.0).`,
           `Agenten können Befehle ausführen und Dateien ändern; beginnen Sie daher in einem Probeordner und lesen Sie zuerst die Freigabe- und Sandbox-Einstellungen jeder App.`,
         ],
@@ -824,7 +825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo ist eine kostenlos startbare Closed-Source-Desktop-App, die in einem von Ihnen gewählten Ordner arbeitet und vor sensiblen Aktionen um Freigabe bittet.** Sie läuft unter Windows, macOS und Linux, und Sie verbinden Ihren eigenen Anbieter-Schlüssel oder Ollama; laut Hersteller ist die lokale App kostenlos und braucht kein Kruvo-Konto. Außerdem verbindet sie sich mit Werkzeugen wie GitHub, Slack und Gmail und kann geplante lokale Automatisierungen ausführen, solange die App geöffnet ist.`,
           `${factsLine('kruvo', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie offenen Quellcode brauchen: Der Quellcode liegt in einem privaten Repository. Laut Rezension sind die Windows-Installer nicht code-signiert und die Mac-Builds nicht notarisiert, rechnen Sie bei der Installation also mit einer Sicherheitswarnung.`,
+          `Verzichten Sie darauf, wenn Sie offenen Quellcode brauchen: Laut dem [Release-Repository](https://github.com/pvaz/kruvo-releases) des Herstellers liegt der Produktquellcode in einem privaten Repository. Laut der [Download-Seite](https://kruvo.ai/download) des Herstellers sind die Windows-Installer nicht code-signiert und die macOS-Builds nicht notarisiert, daher kann Ihr System bei der Installation eine Sicherheitswarnung anzeigen.`,
         ],
       },
       pick_abu: {
@@ -833,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu ist ein kostenloser Desktop-Agent unter Apache-2.0 für macOS und Windows, der eine Aufgabe plant, Dateien liest, Befehle ausführt und das Ergebnis schreibt.** Sie verbinden Ollama, einen Cloud-Anbieter oder einen kompatiblen eigenen Endpunkt. Die README nennt drei Berechtigungsmodi: Request Approval ist der Standard, Full Autonomy führt fast alles ohne Nachfrage aus.`,
           `${factsLine('abu', 'de', LABELS.de)}`,
-          `Verzichten Sie unter Windows darauf, wenn Befehle auf einen Ordner beschränkt bleiben sollen: Laut README gibt es unter Windows keine vom Betriebssystem erzwungene Sandbox, unter macOS dagegen schon. Laut Haftungsausschluss ist es das Projekt eines einzelnen Entwicklers, und eine Enterprise-Edition wird gesondert verkauft.`,
+          `Verzichten Sie unter Windows darauf, wenn Befehle auf einen Ordner beschränkt bleiben sollen: Laut README gibt es unter Windows keine vom Betriebssystem erzwungene Sandbox, unter macOS dagegen schon. Laut Haftungsausschluss ist es das Projekt eines einzelnen Entwicklers, und laut README erfordert eine Enterprise-Edition eine Lizenz.`,
         ],
       },
       pick_eigent: {
@@ -851,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local ist eine Closed-Source-Desktop-App mit einem Manager und einem Team aus Agenten, die laut Hersteller offene Modelle auf Ihrem eigenen Computer ausführen.** Sie installiert einen eigenen Inferenz-Server und empfiehlt Modelle, die zu Ihrem Arbeitsspeicher passen; jeder Agent fragt vor einer Aktion nach, außer Sie stellen eine App auf „immer handeln“. Sie läuft auf Macs mit Apple Silicon, unter Windows x64 und unter Linux, und laut Hersteller braucht sie kein Konto und berechnet keine Gebühr pro Token.`,
           `${factsLine('local-by-base-compute', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie offenen Quellcode oder ein ausgereiftes Projekt wollen: Die App ist Closed Source und hatte bei der Rezension noch eine 0.x-Version. Die Websuche läuft über einen Dritten und Cloud-Modelle sind optional, einige Anfragen können den Computer also verlassen, und manche Anbindungen, etwa Mail und Kalender am Mac, gibt es nur für den Mac.`,
+          `Verzichten Sie darauf, wenn Sie offenen Quellcode oder ein ausgereiftes Projekt wollen: Die App wird aus einem [GitHub-Repository nur für Releases](https://github.com/basecompute/local-releases) ohne Lizenzdatei verteilt, weshalb das Verzeichnis sie als Closed Source führt, und laut den Release-Notes liegt die Version unter 1.0. Laut [FAQ](https://www.basecompute.co/local) läuft die Websuche über einen Drittdienst und Cloud-Modelle sind optional, einige Anfragen können den Computer also verlassen, und laut den [Release-Notes](https://github.com/basecompute/local-releases/releases/tag/v0.2.1) gibt es die Anbindungen an Mail, Kalender, Notizen und Erinnerungen des Macs unter Linux und Windows noch nicht.`,
         ],
       },
       pick_agenvoy: {
@@ -867,25 +868,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: Selbst gehosteter Agent mit eigenem Linux-Desktop`,
         content: [
-          `**Agent Zero ist ein kostenloser Agent unter MIT-Lizenz, der in einem Docker-Container läuft und dort einen eigenen Linux-Desktop und einen Browser bekommt, den er bedienen kann.** Er kann Arbeit an Unteragenten abgeben, und das Projekt bietet eine Launcher-App für macOS, Windows und Linux an, die Docker für Sie einrichtet. Der Verzeichniseintrag nennt Ollama, LM Studio und llama.cpp als Modelle, mit denen er arbeitet.`,
+          `**Agent Zero ist ein kostenloser Agent unter MIT-Lizenz, der in einem Docker-Container läuft und dort einen eigenen Linux-Desktop und einen Browser bekommt, den er bedienen kann.** Er kann Arbeit an Unteragenten abgeben, und laut [README](https://github.com/agent0ai/agent-zero) gibt es eine Launcher-App für macOS, Windows und Linux, die Sie durch die Docker-Einrichtung führt. Laut README brauchen Sie einen API-Schlüssel eines Anbieters, ein KI-Konto oder einen lokalen Modellserver.`,
           `${factsLine('agent-zero', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie Docker nicht betreiben wollen oder eine App suchen, die direkt auf Ihren Dateien arbeitet: Standardmäßig arbeitet der Agent im Container, und ein optionaler Konnektor verbindet ihn mit Ihren echten Dateien und Ihrer Shell. Ob etwas Ihren Computer verlässt, hängt vom konfigurierten Modell ab.`,
+          `Verzichten Sie darauf, wenn Sie Docker nicht betreiben wollen oder eine App suchen, die direkt auf Ihren Dateien arbeitet: Laut [Schnellstart](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md) arbeitet der Agent normalerweise in seinem Container, und er nennt optionale Wege, ihm Zugriff auf Host-Dateien zu geben. Ob etwas Ihren Computer verlässt, hängt vom konfigurierten Modell ab.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: Selbst gehosteter Agent, der fertige Dateien liefert`,
         content: [
-          `**Capka ist ein kostenloser Agent unter AGPL-3.0, den Sie auf Ihrem eigenen Linux-Server betreiben: Sie hängen Dateien an, beschreiben das Ergebnis und erhalten Dokumente zurück.** Jeder Chat oder jedes Projekt bekommt eine eigene Sandbox, und laut den Sicherheitshinweisen hat die Sandbox keinen Internetzugang, bis ein Administrator ihn einschaltet. Er arbeitet mit Ollama, OpenRouter, Anthropic oder jedem OpenAI-kompatiblen Endpunkt.`,
+          `**Capka ist ein kostenloser Agent unter AGPL-3.0, den Sie auf Ihrem eigenen Linux-Server betreiben: Sie hängen Dateien an, beschreiben das Ergebnis und erhalten Dokumente zurück.** Jeder Chat oder jedes Projekt bekommt eine eigene Sandbox, und laut den [Sicherheitshinweisen](https://github.com/LyoSU/capka/blob/master/SECURITY.md) hat die Sandbox keinen Netzwerkzugang, bis ein Administrator ihn einschaltet. Er arbeitet mit Ollama, OpenRouter, Anthropic oder jedem OpenAI-kompatiblen Endpunkt.`,
           `${factsLine('capka', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine Desktop- oder Smartphone-App wollen, denn es ist eine Web-App, die auf einem Linux-Server mit Docker installiert wird. Es ist ein Ein-Personen-Projekt, und laut den Sicherheitshinweisen verhindern nur rootless Docker oder gVisor, dass ein Container-Ausbruch Root-Rechte auf dem Host bedeutet.`,
+          `Verzichten Sie darauf, wenn Sie eine Desktop- oder Smartphone-App wollen, denn es ist eine Web-App, die auf einem Linux-Server mit Docker installiert wird. Laut der [Website](https://capka.app) des Herstellers ist es ein Ein-Personen-Open-Source-Projekt, und laut den Sicherheitshinweisen verhindert nur ein rootless betriebener Docker-Daemon, dass ein Container-Ausbruch Root-Rechte auf dem Host bedeutet.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: Agenten-Rahmen für lange Aufgaben mit Unteragenten`,
         content: [
-          `**DeerFlow ist ein kostenloser, selbst gehosteter Arbeitsbereich unter MIT-Lizenz, in dem ein Leitagent lange Aufgaben auf Unteragenten verteilt, die in Sandboxes suchen, Dateien schreiben und Code ausführen.** Sie betreiben ihn mit Docker auf Ihrem eigenen Rechner oder Server und öffnen ihn im Browser. Er arbeitet mit jedem Modell hinter einer OpenAI-kompatiblen API, und der Verzeichniseintrag nennt Ollama und vLLM.`,
+          `**DeerFlow ist ein kostenloser, selbst gehosteter Arbeitsbereich unter MIT-Lizenz, in dem ein Leitagent lange Aufgaben auf Unteragenten verteilt, die in Sandboxes suchen, Dateien schreiben und Code ausführen.** Sie betreiben ihn mit Docker auf Ihrem eigenen Rechner oder Server und öffnen ihn im Browser. Laut README arbeitet er mit jedem Modell hinter einer OpenAI-kompatiblen API, und die [Beispielkonfiguration](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml) enthält Einträge für Ollama und vLLM.`,
           `${factsLine('deerflow', 'de', LABELS.de)}`,
           `Verzichten Sie darauf, wenn Sie eine schnelle Desktop-Installation oder von Anfang an aktive Freigaben wollen: Die Einrichtung ist Entwicklerarbeit, und laut Dokumentation ist die Freigabe von Werkzeugaufrufen standardmäßig aus. Der Sicherheitsleitfaden geht von einer vertrauenswürdigen lokalen Umgebung aus; setzen Sie ihn also nicht ohne die dort genannten Maßnahmen einem Netzwerk aus.`,
         ],
@@ -930,8 +931,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Einem Agenten am ersten Tag vollen Zugriff geben.** Beginnen Sie mit einem Probeordner oder einer Kopie Ihrer Dateien und lassen Sie die Freigaben eingeschaltet, bis Sie den Ergebnissen trauen; laut Haftungsausschluss von Abu können Befehle Daten beschädigen, und der Nutzer trägt die Verantwortung.`,
           `**Freigaben abschalten oder einen Modus mit voller Autonomie auf Dateien nutzen, die Sie nicht ersetzen können.** Manche Apps arbeiten standardmäßig oder von Haus aus ohne Nachfrage: Laut Dokumentation ist bei DeerFlow die Freigabe von Werkzeugaufrufen erst nach dem Einschalten aktiv, und laut den Dokumenten von ${reviewLink('dreamshift', 'de')} laufen dessen Agenten ohne Berechtigungsabfragen.`,
-          `**Annehmen, eine Sandbox schütze Sie.** Sandboxes unterscheiden sich je nach App und Betriebssystem: Laut Abus README gibt es unter Windows keine vom Betriebssystem erzwungene Sandbox, und laut Eintrag von ${reviewLink('linger', 'de')} handeln dessen Agenten mit Ihrem Zugriff, nicht in einer Sandbox.`,
-          `**Einen selbst gehosteten Agenten offen im Netz oder im Internet lassen.** Der Sicherheitsleitfaden von DeerFlow geht von einer vertrauenswürdigen lokalen Umgebung aus und nennt ein Admin-Konto gleichwertig mit Codeausführung auf dem Host, und laut den Sicherheitshinweisen von Capka verhindern nur rootless Docker oder gVisor, dass ein Container-Ausbruch Root-Rechte auf dem Host bedeutet.`,
+          `**Annehmen, eine Sandbox schütze Sie.** Sandboxes unterscheiden sich je nach App und Betriebssystem: Laut Abus README gibt es unter Windows keine vom Betriebssystem erzwungene Sandbox, und laut der [Sicherheitsdokumentation](https://heylinger.com/docs/security/data-and-privacy) von ${reviewLink('linger', 'de')} handeln dessen Agenten mit Ihren Berechtigungen auf Ihrem Computer, begrenzt durch Freigaben und nicht durch eine Sandbox.`,
+          `**Einen selbst gehosteten Agenten offen im Netz oder im Internet lassen.** Der Sicherheitsleitfaden von DeerFlow geht von einer vertrauenswürdigen lokalen Umgebung aus und nennt ein Admin-Konto gleichwertig mit Codeausführung auf dem Host, und laut den [Sicherheitshinweisen](https://github.com/LyoSU/capka/blob/master/SECURITY.md) von Capka verhindert nur ein rootless betriebener Docker-Daemon, dass ein Container-Ausbruch Root-Rechte auf dem Host bedeutet.`,
           `**Erwarten, dass ein kleines lokales Modell eine lange Aufgabe erledigt.** Laut README von Agenvoy rufen kleine lokale Modelle Werkzeuge unzuverlässig auf, und laut README von DeerFlow arbeitet es am besten mit Modellen mit langem Kontext und zuverlässiger Werkzeugnutzung; probieren Sie zuerst eine kleine Aufgabe.`,
         ],
       },
@@ -946,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Wie gehe ich mit API-Schlüsseln für einen lokalen KI-Agenten um?`, a: `Nutzen Sie, wo der Anbieter es erlaubt, für jeden Agenten einen eigenen Schlüssel mit Ausgabenlimit, und fügen Sie nie einen Schlüssel ein, der auch andere Dienste schützt. Laut README von Agenvoy liegen die Schlüssel im Schlüsselbund des Betriebssystems, und laut Datenschutzerklärung von Kruvo bleiben Modellschlüssel in einem lokalen Speicher auf Ihrem Computer; das sind Aussagen der Hersteller, die PromptQuorum nicht geprüft hat. Ein gehostetes Modell erhält trotzdem den Text, und manchmal Screenshots, die Sie ihm senden.` },
           { q: `Kann ich einen lokalen KI-Agenten auf meinem eigenen Server betreiben, und welche Hardware braucht er?`, a: `Ja: Agent Zero und DeerFlow laufen in Docker, Capka braucht einen Linux-Server mit Docker, und Agenvoy läuft als einzelne Binärdatei unter macOS oder Linux. Die meisten Empfehlungen nennen kein festes Minimum, weil das gewählte Modell es bestimmt; die Dokumentation von DeerFlow und Capka nennt Servergrößen. Binden Sie mit eigenem Schlüssel ein gehostetes Modell an, verlagert sich die Modellarbeit zu diesem Anbieter.` },
           { q: `Schickt ein lokaler KI-Agent meine Daten irgendwohin?`, a: `Das kann vorkommen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; unter den Empfehlungen ist nur Local by Base Compute als Lokal geführt, und auch diese App bietet optionale Cloud-Modelle und eine Websuche über einen Dritten. Ein hybrider Agent kann ein gehostetes Modell nutzen, das den gesendeten Text erhält, und Websuche, Chat-Kanäle und verbundene Konten senden Daten an diese Dienste; lesen Sie daher den Datenabschnitt der Rezension, bevor Sie echte Dateien anbinden.` },
-          { q: `Kosten lokale KI-Agenten Geld, und verdient PromptQuorum an diesen Links?`, a: `Sieben der acht Empfehlungen sind laut ihren Einträgen kostenlos oder kostenlos zu starten; Local by Base Compute nennt keinen Preis, und laut Hersteller fällt keine Gebühr pro Token an. Ein gehostetes Modell wird nach Nutzung abgerechnet, ein Server kostet Geld, und Kruvo, Eigent und Abu bieten bezahlte Tarife oder Editionen gesondert an. PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
+          { q: `Kosten lokale KI-Agenten Geld, und verdient PromptQuorum an diesen Links?`, a: `Alle acht Empfehlungen zeigen in den Angaben unter jeder Empfehlung einen kostenlosen oder kostenlos startbaren Preis. Laut Hersteller von Kruvo ist die lokale App kostenlos, laut Hersteller von Local by Base Compute gibt es kein Konto und keine Kosten pro Token, und die übrigen sechs stehen unter Open-Source-Lizenzen (MIT, Apache-2.0 oder AGPL-3.0). Ein gehostetes Modell wird nach Nutzung abgerechnet, ein Server kostet Geld, und Kruvo und Eigent bieten bezahlte Tarife an, während laut Abus README die Enterprise-Edition eine Lizenz erfordert. PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
       },
       sources: {
@@ -954,6 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Quellen`,
         items: [
           `Website, README, Sicherheitshinweise oder Release-Seite jeder App, verlinkt in der jeweiligen PromptQuorum-Rezension.`,
+          `Primärseiten, die bei den Empfehlungen und Fehlern zitiert werden: [Download-Seite von Kruvo](https://kruvo.ai/download), [Release-Notes von Local by Base Compute](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), [Schnellstart von Agent Zero](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), [Beispielkonfiguration von DeerFlow](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml), [Sicherheitshinweise von Capka](https://github.com/LyoSU/capka/blob/master/SECURITY.md) und [Sicherheitsdokumentation von Linger](https://heylinger.com/docs/security/data-and-privacy).`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
         ],
       },
@@ -1010,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `Meilleurs agents IA locaux : 8 choix pour vos tâches`,
     intro: `Huit applications couvrent la plupart des façons de confier des tâches en plusieurs étapes à un agent IA local sur votre propre ordinateur ou serveur : ${reviewLink('kruvo', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('eigent', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('agenvoy', 'fr')}, ${reviewLink('agent-zero', 'fr')}, ${reviewLink('capka', 'fr')} et ${reviewLink('deerflow', 'fr')}. Cette liste vous dit lequel choisir, où il tourne et ce qu’il peut faire seul. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final réunit les ${N} applications marquées agents autonomes.`,
     metaDescription: `Huit agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.`,
-    twitterDescription: `Quel agent IA local choisir ? Huit applications pour des tâches en plusieurs étapes sur votre ordinateur ou serveur, avec plateformes, prix, licence et notes sur les validations et le bac à sable issus des fiches du répertoire.`,
+    twitterDescription: `Quel agent IA local choisir ? Huit applications pour des tâches en plusieurs étapes sur votre ordinateur ou serveur, avec plateformes, prix, licence et le comportement de validation et de bac à sable décrit par les éditeurs.`,
     audience: `Les personnes qui veulent un agent qui mène des tâches en plusieurs étapes sur leur propre ordinateur ou serveur, et qui veulent savoir à quoi chacun peut accéder`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1027,14 +1029,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Pour la plupart des gens, le bon point de départ est un agent de bureau qui demande avant d’agir : Kruvo sous Windows, macOS ou Linux, ou Abu si vous voulez du code ouvert sur un Mac ou un PC Windows. Eigent convient à une équipe d’agents, Local by Base Compute à des modèles ouverts sur votre propre ordinateur, et Agent Zero, Capka, DeerFlow ou Agenvoy à un serveur ou au terminal.**`,
+    leadAnswerBlock: `**Commencez par un agent de bureau qui demande d’abord : Kruvo (Windows, macOS, Linux) ou Abu en code ouvert. Eigent convient aux équipes d’agents, Local by Base Compute aux modèles ouverts, Agent Zero, Capka, DeerFlow et Agenvoy aux serveurs. D’après les éditeurs ; PromptQuorum n’a pas exécuté ces agents.**`,
     quickAnswerTop: {
       fr: {
         question: `Quel est le meilleur agent IA local ?`,
         answer: `Cela dépend de l’endroit où l’agent doit tourner et de ce qu’il peut faire seul. Kruvo et Abu sont les choix de bureau qui demandent d’abord, Eigent répartit un travail entre plusieurs agents, et Local by Base Compute fait tourner des modèles ouverts sur votre propre ordinateur. Agent Zero, Capka, DeerFlow et Agenvoy tournent sur un serveur ou dans un terminal.`,
         bullets: [
           `Agent de bureau qui demande d’abord : Kruvo (gratuit pour commencer, code fermé) sous Windows, macOS et Linux ; Abu (application gratuite, Apache-2.0) sur Mac et Windows.`,
-          `Une équipe d’agents : Eigent (gratuit pour commencer, Apache-2.0). Des modèles ouverts sur votre propre ordinateur : Local by Base Compute (aucun prix indiqué, code fermé).`,
+          `Une équipe d’agents : Eigent (gratuit pour commencer, Apache-2.0). Des modèles ouverts sur votre propre ordinateur : Local by Base Compute (code fermé ; selon l’éditeur, ni compte ni frais par jeton).`,
           `Sur un serveur ou dans un terminal : Agent Zero (gratuit, MIT), Capka (gratuit, AGPL-3.0), DeerFlow (gratuit, MIT) et Agenvoy (gratuit, AGPL-3.0).`,
           `Les agents peuvent exécuter des commandes et modifier des fichiers : commencez dans un dossier d’essai et lisez d’abord les réglages de validation et de bac à sable de chaque application.`,
         ],
@@ -1096,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo est une application de bureau gratuite pour commencer, à code fermé, qui travaille dans un dossier que vous choisissez et demande une validation avant les actions sensibles.** Elle tourne sous Windows, macOS et Linux, et vous connectez votre propre clé de fournisseur ou Ollama ; selon l’éditeur, l’application locale est gratuite et n’exige pas de compte Kruvo. Elle se connecte aussi à des outils comme GitHub, Slack et Gmail et peut exécuter des automatisations locales planifiées tant que l’application est ouverte.`,
           `${factsLine('kruvo', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous avez besoin d’un code source ouvert : le code est conservé dans un dépôt privé. Selon l’avis, les installateurs Windows ne sont pas signés et les versions Mac ne sont pas notarisées : attendez-vous à un avertissement de sécurité à l’installation.`,
+          `Passez votre chemin si vous avez besoin d’un code source ouvert : selon le [dépôt de versions](https://github.com/pvaz/kruvo-releases) de l’éditeur, le code source du produit est conservé dans un dépôt privé. Selon la [page de téléchargement](https://kruvo.ai/download) de l’éditeur, les installateurs Windows ne sont pas signés et les versions macOS ne sont pas notarisées, donc votre système peut afficher un avertissement de sécurité à l’installation.`,
         ],
       },
       pick_abu: {
@@ -1105,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu est un agent de bureau gratuit sous Apache-2.0 pour macOS et Windows, qui planifie une tâche, lit des fichiers, exécute des commandes et écrit le résultat.** Vous connectez Ollama, un fournisseur cloud ou un point d’accès personnalisé compatible. Son README liste trois modes d’autorisation : Request Approval est le mode par défaut, et Full Autonomy exécute presque tout sans demander.`,
           `${factsLine('abu', 'fr', LABELS.fr)}`,
-          `Passez votre chemin sous Windows si les commandes doivent rester confinées à un dossier : le README indique que Windows n’a pas de bac à sable imposé par le système, contrairement à macOS. Selon son avertissement, c’est le projet d’un développeur individuel, et une édition Enterprise est vendue séparément.`,
+          `Passez votre chemin sous Windows si les commandes doivent rester confinées à un dossier : le README indique que Windows n’a pas de bac à sable imposé par le système, contrairement à macOS. Selon son avertissement, c’est le projet d’un développeur individuel, et selon son README une édition Enterprise nécessite une licence.`,
         ],
       },
       pick_eigent: {
@@ -1123,7 +1125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local est une application de bureau à code fermé avec un gestionnaire et une équipe d’agents qui, selon l’éditeur, font tourner des modèles ouverts sur votre propre ordinateur.** Elle installe son propre serveur d’inférence et recommande des modèles adaptés à votre mémoire ; chaque agent demande avant d’agir, sauf si vous réglez une application sur « toujours agir ». Elle fonctionne sur les Mac Apple silicon, sous Windows x64 et sous Linux, et selon l’éditeur elle n’exige aucun compte et ne facture aucun frais par jeton.`,
           `${factsLine('local-by-base-compute', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez du code ouvert ou un projet mûr : l’application est à code fermé et en était encore à une version 0.x lors de l’avis. La recherche web passe par un tiers et les modèles cloud sont optionnels, donc certaines requêtes peuvent quitter l’ordinateur ; certains connecteurs, comme Mail et Calendrier sur Mac, n’existent que sur Mac.`,
+          `Passez votre chemin si vous voulez du code ouvert ou un projet mûr : l’application est distribuée depuis un [dépôt GitHub réservé aux versions](https://github.com/basecompute/local-releases) sans fichier de licence, donc le répertoire la classe comme à code fermé, et selon ses notes de version elle est en dessous de la version 1.0. Selon sa [FAQ](https://www.basecompute.co/local), la recherche web passe par un service tiers et les modèles cloud sont optionnels, donc certaines requêtes peuvent quitter l’ordinateur ; selon ses [notes de version](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), les connecteurs Mail, Calendrier, Notes et Rappels du Mac ne sont pas encore disponibles sous Linux et Windows.`,
         ],
       },
       pick_agenvoy: {
@@ -1139,25 +1141,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: Agent auto-hébergé avec son propre bureau Linux`,
         content: [
-          `**Agent Zero est un agent gratuit sous licence MIT qui tourne dans un conteneur Docker, où il dispose de son propre bureau Linux et d’un navigateur qu’il peut piloter.** Il peut confier du travail à des sous-agents, et le projet propose une application de lancement pour macOS, Windows et Linux qui configure Docker pour vous. La fiche du répertoire cite Ollama, LM Studio et llama.cpp parmi les modèles avec lesquels il fonctionne.`,
+          `**Agent Zero est un agent gratuit sous licence MIT qui tourne dans un conteneur Docker, où il dispose de son propre bureau Linux et d’un navigateur qu’il peut piloter.** Il peut confier du travail à des sous-agents, et selon son [README](https://github.com/agent0ai/agent-zero), une application de lancement pour macOS, Windows et Linux vous guide dans la configuration de Docker. Le README indique qu’il faut une clé API de fournisseur, un compte d’IA ou un serveur de modèles local.`,
           `${factsLine('agent-zero', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous ne voulez pas faire tourner Docker ou si vous cherchez une application qui agit directement sur vos fichiers : par défaut l’agent travaille dans le conteneur, et un connecteur facultatif le relie à vos vrais fichiers et à votre shell. Ce qui quitte ou non votre ordinateur dépend du modèle que vous configurez.`,
+          `Passez votre chemin si vous ne voulez pas faire tourner Docker ou si vous cherchez une application qui agit directement sur vos fichiers : selon son [guide de démarrage](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), l’agent travaille normalement dans son conteneur, et le guide cite des moyens facultatifs de lui donner accès aux fichiers de l’hôte. Ce qui quitte ou non votre ordinateur dépend du modèle que vous configurez.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: Agent auto-hébergé qui rend des fichiers terminés`,
         content: [
-          `**Capka est un agent gratuit sous AGPL-3.0 que vous hébergez sur votre propre serveur Linux : vous joignez des fichiers, décrivez le résultat et récupérez des documents.** Chaque discussion ou projet reçoit son propre bac à sable, et selon ses notes de sécurité ce bac à sable n’a pas d’accès à Internet tant qu’un administrateur ne l’active pas. Il fonctionne avec Ollama, OpenRouter, Anthropic ou tout point d’accès compatible OpenAI.`,
+          `**Capka est un agent gratuit sous AGPL-3.0 que vous hébergez sur votre propre serveur Linux : vous joignez des fichiers, décrivez le résultat et récupérez des documents.** Chaque discussion ou projet reçoit son propre bac à sable, et selon ses [notes de sécurité](https://github.com/LyoSU/capka/blob/master/SECURITY.md) ce bac à sable n’a pas d’accès au réseau tant qu’un administrateur ne l’active pas. Il fonctionne avec Ollama, OpenRouter, Anthropic ou tout point d’accès compatible OpenAI.`,
           `${factsLine('capka', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une application de bureau ou de téléphone, car c’est une application web installée sur un serveur Linux avec Docker. C’est un projet individuel, et selon ses notes de sécurité seuls Docker sans root ou gVisor évitent qu’une évasion de conteneur donne les droits root sur l’hôte.`,
+          `Passez votre chemin si vous voulez une application de bureau ou de téléphone, car c’est une application web installée sur un serveur Linux avec Docker. Selon le [site](https://capka.app) de l’éditeur, c’est un projet open source individuel, et selon ses notes de sécurité seul un démon Docker sans root évite qu’une évasion de conteneur donne les droits root sur l’hôte.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: Cadre d’agents pour longs travaux avec sous-agents`,
         content: [
-          `**DeerFlow est un espace de travail gratuit, auto-hébergé et sous licence MIT, où un agent principal répartit de longs travaux entre des sous-agents qui cherchent, écrivent des fichiers et exécutent du code dans des bacs à sable.** Vous le lancez avec Docker sur votre machine ou votre serveur et l’ouvrez dans un navigateur. Il fonctionne avec tout modèle derrière une API compatible OpenAI, et la fiche du répertoire cite Ollama et vLLM.`,
+          `**DeerFlow est un espace de travail gratuit, auto-hébergé et sous licence MIT, où un agent principal répartit de longs travaux entre des sous-agents qui cherchent, écrivent des fichiers et exécutent du code dans des bacs à sable.** Vous le lancez avec Docker sur votre machine ou votre serveur et l’ouvrez dans un navigateur. Selon son README, il fonctionne avec tout modèle derrière une API compatible OpenAI, et son [exemple de configuration](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml) contient des entrées Ollama et vLLM.`,
           `${factsLine('deerflow', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous voulez une installation de bureau rapide ou une validation activée d’emblée : l’installation est une tâche de développeur, et selon la documentation la validation des appels d’outils est désactivée par défaut. Son guide de sécurité suppose un environnement local de confiance : ne l’exposez pas à un réseau sans les mesures qu’il liste.`,
         ],
@@ -1202,8 +1204,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Donner un accès complet à un agent dès le premier jour.** Commencez par un dossier d’essai ou une copie de vos fichiers et gardez les validations activées jusqu’à ce que vous fassiez confiance aux résultats ; selon l’avertissement d’Abu, des commandes peuvent endommager des données et l’utilisateur en est responsable.`,
           `**Désactiver les validations, ou utiliser un mode d’autonomie complète, sur des fichiers irremplaçables.** Certaines applications agissent sans demander par défaut ou par conception : selon la documentation, la validation des appels d’outils de DeerFlow reste désactivée tant que vous ne l’activez pas, et selon les documents de ${reviewLink('dreamshift', 'fr')}, ses agents s’exécutent sans demande d’autorisation.`,
-          `**Croire qu’un bac à sable vous protège.** Les bacs à sable varient selon l’application et le système : selon le README d’Abu, Windows n’a pas de bac à sable imposé par le système, et selon la fiche de ${reviewLink('linger', 'fr')}, ses agents agissent avec vos accès, pas dans un bac à sable.`,
-          `**Laisser un agent auto-hébergé ouvert sur votre réseau ou sur Internet.** Le guide de sécurité de DeerFlow suppose un environnement local de confiance et dit qu’un compte administrateur équivaut à une exécution de code sur l’hôte, et selon les notes de sécurité de Capka seuls Docker sans root ou gVisor évitent qu’une évasion de conteneur donne les droits root sur l’hôte.`,
+          `**Croire qu’un bac à sable vous protège.** Les bacs à sable varient selon l’application et le système : selon le README d’Abu, Windows n’a pas de bac à sable imposé par le système, et selon la [documentation de sécurité](https://heylinger.com/docs/security/data-and-privacy) de ${reviewLink('linger', 'fr')}, ses agents agissent avec votre autorité sur votre ordinateur, limités par des validations et non par un bac à sable.`,
+          `**Laisser un agent auto-hébergé ouvert sur votre réseau ou sur Internet.** Le guide de sécurité de DeerFlow suppose un environnement local de confiance et dit qu’un compte administrateur équivaut à une exécution de code sur l’hôte, et selon les [notes de sécurité](https://github.com/LyoSU/capka/blob/master/SECURITY.md) de Capka, seul un démon Docker sans root évite qu’une évasion de conteneur donne les droits root sur l’hôte.`,
           `**Attendre d’un petit modèle local qu’il termine une longue tâche.** Selon le README d’Agenvoy, les petits modèles locaux appellent les outils de façon peu fiable, et selon le README de DeerFlow il fonctionne mieux avec des modèles à long contexte et à appels d’outils fiables ; essayez d’abord un petit travail.`,
         ],
       },
@@ -1218,7 +1220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Comment gérer les clés d’API d’un agent IA local ?`, a: `Là où le fournisseur le permet, utilisez une clé distincte avec un plafond de dépenses pour chaque agent, et ne collez jamais une clé qui protège aussi d’autres services. Selon le README d’Agenvoy, les clés sont dans le trousseau du système, et selon la politique de confidentialité de Kruvo, les clés de modèle restent dans un coffre local sur votre ordinateur ; ce sont des déclarations des éditeurs, que PromptQuorum n’a pas vérifiées. Un modèle hébergé reçoit tout de même le texte, et parfois des captures d’écran, que vous lui envoyez.` },
           { q: `Puis-je faire tourner un agent IA local sur mon propre serveur, et de quel matériel a-t-il besoin ?`, a: `Oui : Agent Zero et DeerFlow tournent sous Docker, Capka demande un serveur Linux avec Docker, et Agenvoy tourne comme un seul binaire sous macOS ou Linux. La plupart des choix n’indiquent pas de minimum fixe, car le modèle choisi le décide ; la documentation de DeerFlow et de Capka indique des tailles de serveur. Si vous connectez un modèle hébergé avec votre propre clé, le travail du modèle passe chez ce fournisseur.` },
           { q: `Un agent IA local envoie-t-il mes données quelque part ?`, a: `Cela peut arriver. La colonne Exécution indique Local ou Hybride ; parmi les choix, seul Local by Base Compute est classé Local, et même lui propose des modèles cloud optionnels et une recherche web qui passe par un tiers. Un agent hybride peut utiliser un modèle hébergé, qui reçoit le texte envoyé, et la recherche web, les canaux de discussion et les comptes connectés envoient des données à ces services ; lisez donc la section sur les données de l’avis avant de connecter de vrais fichiers.` },
-          { q: `Les agents IA locaux coûtent-ils de l’argent, et PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `Sept des huit choix sont gratuits ou gratuits pour commencer, selon leurs fiches ; Local by Base Compute n’indique aucun prix, et son éditeur affirme qu’il n’y a pas de frais par jeton. Un modèle hébergé est facturé à l’usage, un serveur a un coût, et Kruvo, Eigent et Abu proposent séparément des offres ou éditions payantes. PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.` },
+          { q: `Les agents IA locaux coûtent-ils de l’argent, et PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `Les huit choix affichent un prix gratuit ou gratuit pour commencer dans les informations sous chaque choix. Selon l’éditeur de Kruvo, l’application locale est gratuite ; selon l’éditeur de Local by Base Compute, il n’y a ni compte ni frais par jeton ; les six autres sont sous licence open source (MIT, Apache-2.0 ou AGPL-3.0). Un modèle hébergé est facturé à l’usage, un serveur a un coût, et Kruvo et Eigent proposent des offres payantes, tandis que selon le README d’Abu son édition Enterprise nécessite une licence. PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.` },
         ],
       },
       sources: {
@@ -1226,6 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Sources`,
         items: [
           `Site officiel, README, notes de sécurité ou page de versions de chaque application, liés depuis son avis PromptQuorum.`,
+          `Pages primaires citées dans les choix et les erreurs : [page de téléchargement de Kruvo](https://kruvo.ai/download), [notes de version de Local by Base Compute](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), [guide de démarrage d’Agent Zero](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), [exemple de configuration de DeerFlow](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml), [notes de sécurité de Capka](https://github.com/LyoSU/capka/blob/master/SECURITY.md) et [documentation de sécurité de Linger](https://heylinger.com/docs/security/data-and-privacy).`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que cette page lit.`,
         ],
       },
@@ -1282,7 +1285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `ローカルAIエージェントおすすめ8選｜作業と自動化向け`,
     intro: `自分のパソコンやサーバーで、ローカルAIエージェントに複数ステップの作業を任せる方法は、次の8つのアプリでほぼ網羅できます。${reviewLink('kruvo', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('eigent', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('agenvoy', 'ja')}、${reviewLink('agent-zero', 'ja')}、${reviewLink('capka', 'ja')}、${reviewLink('deerflow', 'ja')}です。このリストでは、どれを選ぶべきか、どこで動くか、どこまで自分で動かせるかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には自律エージェントのタグが付いたアプリ${N}個がすべて載っています。`,
     metaDescription: `自分のパソコンやサーバーで複数ステップの作業をこなすローカルAIエージェント8つ。Kruvo、Abu、Eigent、Agent Zero、Capkaなどをプラットフォーム、価格、ライセンスで比較します。`,
-    twitterDescription: `どのローカルAIエージェントを選ぶべきでしょうか。自分のパソコンやサーバーで複数ステップの作業を任せられる8つのアプリを、プラットフォーム、価格、ライセンス、承認とサンドボックスの注意点とともに紹介します。`,
+    twitterDescription: `どのローカルAIエージェントを選ぶべきでしょうか。自分のパソコンやサーバーで複数ステップの作業を任せられる8つのアプリを、プラットフォーム、価格、ライセンス、開発元が文書化している承認とサンドボックスの挙動とともに紹介します。`,
     audience: `自分のパソコンやサーバーで複数ステップの作業を実行するエージェントを探していて、各アプリが何に触れられるかを知りたい方`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1298,14 +1301,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**多くの方には、実行前に確認してくれるデスクトップ型のエージェントがおすすめです。Windows、macOS、LinuxならKruvo、MacまたはWindowsでオープンソースを使いたいならAbuを選んでください。エージェントのチームならEigent、自分のパソコン上のオープンモデルならLocal by Base Compute、サーバーやターミナルで動かすならAgent Zero、Capka、DeerFlow、Agenvoyが候補です。**`,
+    leadAnswerBlock: `**多くの方には、実行前に確認してくれるデスクトップ型のエージェントがおすすめです。Windows、macOS、LinuxならKruvo、オープンソースならAbuが候補です。チームで動かすならEigent、オープンモデルならLocal by Base Compute、サーバーやターミナルならAgent Zero、Capka、DeerFlow、Agenvoyです。各開発元の文書に基づく内容で、PromptQuorumはこれらのエージェントを実行していません。**`,
     quickAnswerTop: {
       ja: {
         question: `最良のローカルAIエージェントはどれですか。`,
         answer: `エージェントをどこで動かすか、どこまで自分で動かせたいかによって変わります。KruvoとAbuは先に確認してくれるデスクトップ向けの候補で、Eigentは作業を複数のエージェントに分け、Local by Base Computeは自分のパソコン上でオープンモデルを動かします。Agent Zero、Capka、DeerFlow、Agenvoyはサーバーやターミナルで動きます。`,
         bullets: [
           `先に確認してくれるデスクトップ型：Windows、macOS、LinuxのKruvo（無料で開始、クローズドソース）、MacとWindowsのAbu（無料アプリ、Apache-2.0）。`,
-          `エージェントのチーム：Eigent（無料で開始、Apache-2.0）。自分のパソコン上のオープンモデル：Local by Base Compute（価格の記載なし、クローズドソース）。`,
+          `エージェントのチーム：Eigent（無料で開始、Apache-2.0）。自分のパソコン上のオープンモデル：Local by Base Compute（クローズドソース。開発元によるとアカウント不要でトークン単位の費用なし）。`,
           `サーバーまたはターミナル：Agent Zero（無料、MIT）、Capka（無料、AGPL-3.0）、DeerFlow（無料、MIT）、Agenvoy（無料、AGPL-3.0）。`,
           `エージェントはコマンドを実行し、ファイルを変更できます。まず試用フォルダー1つで始め、各アプリの承認とサンドボックスの設定を先に読んでください。`,
         ],
@@ -1367,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvoは、無料で始められるクローズドソースのデスクトップアプリで、選んだフォルダー内で作業し、機密性のある操作の前に承認を求めます。** Windows、macOS、Linuxで動き、自分のプロバイダーキーまたはOllamaを接続します。提供元によると、ローカルアプリは無料で、Kruvoのアカウントは不要です。GitHub、Slack、Gmailなどのツールにも接続でき、アプリを開いている間はローカルのスケジュール自動化も実行できます。`,
           `${factsLine('kruvo', 'ja', LABELS.ja)}`,
-          `オープンソースのコードが必要なら見送ってください。ソースは非公開のリポジトリに置かれています。レビューによると、Windowsのインストーラーはコード署名されておらず、Macのビルドも公証されていないため、インストール時にセキュリティ警告が出ることを見込んでください。`,
+          `オープンソースのコードが必要なら見送ってください。開発元の[リリース用リポジトリ](https://github.com/pvaz/kruvo-releases)によると、製品のソースは非公開のリポジトリに置かれています。開発元の[ダウンロードページ](https://kruvo.ai/download)によると、Windowsのインストーラーはコード署名されておらず、macOSのビルドも公証されていないため、インストール時にシステムがセキュリティ警告を表示することがあります。`,
         ],
       },
       pick_abu: {
@@ -1376,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abuは、macOSとWindows向けの無料のApache-2.0デスクトップエージェントで、作業を計画し、ファイルを読み、コマンドを実行して結果を書き出します。** Ollama、クラウドプロバイダー、互換性のあるカスタムエンドポイントを接続できます。READMEには3つの権限モードが載っており、既定はRequest Approval、Full Autonomyはほぼすべてを確認なしで実行します。`,
           `${factsLine('abu', 'ja', LABELS.ja)}`,
-          `Windowsでコマンドをフォルダー内に閉じ込めたい場合は見送ってください。READMEによると、WindowsにはOSが強制するサンドボックスがなく、macOSにはあります。免責事項によると個人開発者のプロジェクトで、Enterprise版は別途販売されています。`,
+          `Windowsでコマンドをフォルダー内に閉じ込めたい場合は見送ってください。READMEによると、WindowsにはOSが強制するサンドボックスがなく、macOSにはあります。免責事項によると個人開発者のプロジェクトで、READMEによるとEnterprise版にはライセンスが必要です。`,
         ],
       },
       pick_eigent: {
@@ -1394,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Localは、マネージャーとエージェントのチームを備えたクローズドソースのデスクトップアプリで、提供元によると、オープンモデルを自分のパソコン上で動かします。** 独自の推論サーバーをインストールし、メモリに合うモデルを提案します。アプリを「常に実行」に設定しない限り、各エージェントは操作の前に確認します。Apple siliconのMac、Windows x64、Linuxで動き、提供元によるとアカウントは不要で、トークンごとの料金もかかりません。`,
           `${factsLine('local-by-base-compute', 'ja', LABELS.ja)}`,
-          `オープンソースのコードや成熟したプロジェクトを求めるなら見送ってください。アプリはクローズドソースで、レビュー時点ではまだ0.xのバージョンでした。Web検索は第三者を経由し、クラウドモデルは任意なので、一部のリクエストはパソコンの外に出ることがあります。MacのメールとカレンダーなどはMac専用のコネクタです。`,
+          `オープンソースのコードや成熟したプロジェクトを求めるなら見送ってください。アプリはライセンスファイルのない[リリース専用のGitHubリポジトリ](https://github.com/basecompute/local-releases)から配布されているため、ディレクトリではクローズドソースとして扱い、リリースノートによるとバージョンは1.0未満です。[FAQ](https://www.basecompute.co/local)によると、Web検索は第三者のサービスを経由し、クラウドモデルは任意なので、一部のリクエストはパソコンの外に出ることがあります。また[リリースノート](https://github.com/basecompute/local-releases/releases/tag/v0.2.1)によると、Macのメール、カレンダー、メモ、リマインダーのコネクタはLinuxとWindowsではまだ使えません。`,
         ],
       },
       pick_agenvoy: {
@@ -1410,25 +1413,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: 独自のLinuxデスクトップを持つセルフホスト型エージェント`,
         content: [
-          `**Agent Zeroは、Dockerコンテナ内で動く無料のMITライセンスのエージェントで、独自のLinuxデスクトップと、操作できるブラウザを持ちます。** サブエージェントに作業を任せることができ、プロジェクトはDockerの準備を代行するmacOS、Windows、Linux用のランチャーアプリも提供しています。ディレクトリ記録には、連携するモデルとしてOllama、LM Studio、llama.cppが挙がっています。`,
+          `**Agent Zeroは、Dockerコンテナ内で動く無料のMITライセンスのエージェントで、独自のLinuxデスクトップと、操作できるブラウザを持ちます。** サブエージェントに作業を任せることができ、[README](https://github.com/agent0ai/agent-zero)によると、Dockerの設定を案内するmacOS、Windows、Linux用のランチャーアプリもあります。READMEには、プロバイダーのAPIキー、AIアカウント、またはローカルのモデルサーバーが必要だと書かれています。`,
           `${factsLine('agent-zero', 'ja', LABELS.ja)}`,
-          `Dockerを動かしたくない場合や、ファイルに直接作用するアプリが欲しい場合は見送ってください。既定ではエージェントはコンテナ内で作業し、任意のコネクタで実際のファイルとシェルにつなぎます。何かがパソコンの外に出るかどうかは、設定したモデルで決まります。`,
+          `Dockerを動かしたくない場合や、ファイルに直接作用するアプリが欲しい場合は見送ってください。[クイックスタート](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md)によると、エージェントは通常コンテナ内で作業し、ホストのファイルへのアクセスを与える任意の方法も載っています。何かがパソコンの外に出るかどうかは、設定したモデルで決まります。`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: 完成したファイルを返すセルフホスト型エージェント`,
         content: [
-          `**Capkaは、自分のLinuxサーバーでホストする無料のAGPL-3.0エージェントで、ファイルを添付して結果を説明すると、文書が返ってきます。** チャットまたはプロジェクトごとに専用のサンドボックスが用意され、セキュリティノートによると、管理者が有効にするまでサンドボックスはインターネットに接続できません。Ollama、OpenRouter、Anthropic、OpenAI互換のエンドポイントで動きます。`,
+          `**Capkaは、自分のLinuxサーバーでホストする無料のAGPL-3.0エージェントで、ファイルを添付して結果を説明すると、文書が返ってきます。** チャットまたはプロジェクトごとに専用のサンドボックスが用意され、[セキュリティノート](https://github.com/LyoSU/capka/blob/master/SECURITY.md)によると、管理者が有効にするまでサンドボックスはネットワークに接続できません。Ollama、OpenRouter、Anthropic、OpenAI互換のエンドポイントで動きます。`,
           `${factsLine('capka', 'ja', LABELS.ja)}`,
-          `デスクトップアプリやスマートフォンアプリが欲しい場合は見送ってください。DockerのあるLinuxサーバーにインストールするWebアプリです。個人開発のプロジェクトで、セキュリティノートによると、コンテナ脱出がホストのroot権限につながるのを防げるのはrootless DockerかgVisorだけです。`,
+          `デスクトップアプリやスマートフォンアプリが欲しい場合は見送ってください。DockerのあるLinuxサーバーにインストールするWebアプリです。開発元の[サイト](https://capka.app)によると個人開発のオープンソースプロジェクトで、セキュリティノートによると、コンテナ脱出がホストのroot権限につながるのを防げるのはrootlessで動かしたDockerデーモンだけです。`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: サブエージェントを使う長時間作業向けのエージェント基盤`,
         content: [
-          `**DeerFlowは、無料でMITライセンスのセルフホスト型ワークスペースで、リードエージェントが長い作業をサブエージェントに分け、サブエージェントがサンドボックス内で検索し、ファイルを書き、コードを実行します。** 自分のマシンやサーバーでDockerを使って動かし、ブラウザで開きます。OpenAI互換APIの背後にあるどのモデルでも動作し、ディレクトリ記録にはOllamaとvLLMが挙がっています。`,
+          `**DeerFlowは、無料でMITライセンスのセルフホスト型ワークスペースで、リードエージェントが長い作業をサブエージェントに分け、サブエージェントがサンドボックス内で検索し、ファイルを書き、コードを実行します。** 自分のマシンやサーバーでDockerを使って動かし、ブラウザで開きます。READMEによると、OpenAI互換APIの背後にあるどのモデルでも動作し、[設定の例](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml)にはOllamaとvLLMの項目があります。`,
           `${factsLine('deerflow', 'ja', LABELS.ja)}`,
           `手軽なデスクトップのインストールや、最初から承認が有効な状態を求めるなら見送ってください。セットアップは開発者向けの作業で、ドキュメントによるとツール呼び出しの承認は既定で無効です。セキュリティガイドは信頼できるローカル環境を前提としているため、記載された対策なしにネットワークへ公開しないでください。`,
         ],
@@ -1473,8 +1476,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**初日からエージェントにすべてのアクセスを与えること。** 試用フォルダー1つか、ファイルのコピーから始め、結果を信頼できるまで承認をオンにしておきます。Abuの免責事項によると、コマンドはデータを壊すことがあり、責任は利用者にあります。`,
           `**代わりのきかないファイルで、承認をオフにしたり、完全自律のモードを使ったりすること。** 既定で、あるいは設計上、確認なしで動くアプリがあります。DeerFlowのドキュメントによるとツール呼び出しの承認は有効にするまでオフで、${reviewLink('dreamshift', 'ja')}のドキュメントによるとそのエージェントは権限の確認なしで動きます。`,
-          `**サンドボックスがあるから安全だと思い込むこと。** サンドボックスはアプリやOSによって異なります。AbuのREADMEによるとWindowsにはOSが強制するサンドボックスがなく、${reviewLink('linger', 'ja')}の記録によるとそのエージェントはサンドボックスの中ではなく、あなたの権限で動きます。`,
-          `**セルフホストのエージェントをネットワークやインターネットに開けたままにすること。** DeerFlowのセキュリティガイドは信頼できるローカル環境を前提とし、管理者アカウントはホスト上のコード実行と同等だと述べています。Capkaのセキュリティノートによると、コンテナ脱出がホストのroot権限につながるのを防げるのはrootless DockerかgVisorだけです。`,
+          `**サンドボックスがあるから安全だと思い込むこと。** サンドボックスはアプリやOSによって異なります。AbuのREADMEによるとWindowsにはOSが強制するサンドボックスがなく、${reviewLink('linger', 'ja')}の[セキュリティドキュメント](https://heylinger.com/docs/security/data-and-privacy)によると、そのエージェントはあなたのパソコン上であなたの権限で動き、制限はサンドボックスではなく承認で行われます。`,
+          `**セルフホストのエージェントをネットワークやインターネットに開けたままにすること。** DeerFlowのセキュリティガイドは信頼できるローカル環境を前提とし、管理者アカウントはホスト上のコード実行と同等だと述べています。Capkaの[セキュリティノート](https://github.com/LyoSU/capka/blob/master/SECURITY.md)によると、コンテナ脱出がホストのroot権限につながるのを防げるのはrootlessで動かしたDockerデーモンだけです。`,
           `**小さなローカルモデルで長い作業を終えられると期待すること。** AgenvoyのREADMEによると小さなローカルモデルはツール呼び出しが不安定で、DeerFlowのREADMEによると長いコンテキストと信頼できるツール利用を備えたモデルで最も良く動きます。まず小さな作業から試してください。`,
         ],
       },
@@ -1489,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ローカルAIエージェントのAPIキーはどう扱えばよいですか。`, a: `プロバイダーが対応していれば、エージェントごとに利用上限を付けた別のキーを使い、他のサービスも守っているキーは貼り付けないでください。AgenvoyのREADMEによるとキーはOSのキーチェーンに保存され、Kruvoのプライバシーポリシーによるとモデルのキーはパソコン上のローカルな保管場所にとどまります。これらは提供元の説明で、PromptQuorumは確認していません。ホスト型モデルには、送ったテキストと、場合によってはスクリーンショットが渡ります。` },
           { q: `ローカルAIエージェントは自分のサーバーで動かせますか。必要なハードウェアは何ですか。`, a: `動かせます。Agent ZeroとDeerFlowはDockerで動き、CapkaはDockerのあるLinuxサーバーが必要で、AgenvoyはmacOSまたはLinuxで単一のバイナリとして動きます。候補の多くは固定の最小要件を示していません。選んだモデルで決まるためです。DeerFlowとCapkaのドキュメントにはサーバーの規模が載っています。自分のキーでホスト型モデルを接続する場合、モデルの処理はその提供元に移ります。` },
           { q: `ローカルAIエージェントはデータをどこかに送りますか。`, a: `送る場合があります。「動作環境」の列にローカルかハイブリッドかが出ます。候補のうちローカルとされているのはLocal by Base Computeだけですが、これもクラウドモデルを任意で使え、Web検索は第三者を経由します。ハイブリッドのエージェントは、送ったテキストを受け取るホスト型モデルを使えます。また、Web検索、チャットチャンネル、接続したアカウントは、それぞれのサービスにデータを送ります。実際のファイルを接続する前に、アプリのレビューのデータの項目を読んでください。` },
-          { q: `ローカルAIエージェントには費用がかかりますか。PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `8つの候補のうち7つは、記録によると無料か無料で始められ、Local by Base Computeは価格を掲載しておらず、開発元はトークン単位の料金はないとしています。ホスト型モデルは使用量に応じて課金され、サーバーにも費用がかかり、Kruvo、Eigent、Abuは有料のプランや版を別途提供しています。執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。` },
+          { q: `ローカルAIエージェントには費用がかかりますか。PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `8つの候補はすべて、各候補の下の情報で価格が無料または無料で始められると表示されます。Kruvoの開発元はローカルアプリは無料だとし、Local by Base Computeの開発元はアカウント不要でトークン単位の費用はないとしており、残りの6つはオープンソースライセンス（MIT、Apache-2.0、AGPL-3.0）です。ホスト型モデルは使用量に応じて課金され、サーバーにも費用がかかり、KruvoとEigentは有料プランを提供しており、AbuのREADMEはEnterprise版にライセンスが必要だとしています。執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。` },
         ],
       },
       sources: {
@@ -1497,6 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `情報源`,
         items: [
           `各アプリの公式ウェブサイト、README、セキュリティノート、リリースページ（PromptQuorumの各レビューからリンクしています）。`,
+          `候補と失敗例で引用した一次情報のページ：[Kruvoのダウンロードページ](https://kruvo.ai/download)、[Local by Base Computeのリリースノート](https://github.com/basecompute/local-releases/releases/tag/v0.2.1)、[Agent Zeroのクイックスタート](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md)、[DeerFlowの設定例](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml)、[Capkaのセキュリティノート](https://github.com/LyoSU/capka/blob/master/SECURITY.md)、[Lingerのセキュリティドキュメント](https://heylinger.com/docs/security/data-and-privacy)。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み取っている記録。`,
         ],
       },
@@ -1553,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `本地 AI 智能体推荐：8 款多步骤任务与自动化`,
     intro: `要让本地 AI 智能体在你自己的电脑或服务器上完成多步骤任务，下面 8 款应用基本涵盖了常见做法：${reviewLink('kruvo', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('eigent', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('agenvoy', 'zh')}、${reviewLink('agent-zero', 'zh')}、${reviewLink('capka', 'zh')} 和 ${reviewLink('deerflow', 'zh')}。这份清单告诉你该选哪一款、它在哪里运行，以及它能自己做多少事。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“自主智能体”标签的 ${N} 款应用。`,
     metaDescription: `8 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。`,
-    twitterDescription: `该选哪款本地 AI 智能体？8 款可在你自己的电脑或服务器上完成多步骤任务的应用，附平台、价格、许可证，以及来自应用记录的审批和沙盒说明。`,
+    twitterDescription: `该选哪款本地 AI 智能体？8 款可在你自己的电脑或服务器上完成多步骤任务的应用，附平台、价格、许可证，以及开发方文档中的审批和沙盒行为说明。`,
     audience: `想找一个能在自己的电脑或服务器上完成多步骤任务的智能体，并想知道每款应用能接触哪些内容的人`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1569,14 +1573,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**对大多数人来说，先选一个动手前会先询问你的桌面智能体：Windows、macOS 或 Linux 用 Kruvo，想要开源并使用 Mac 或 Windows 电脑则选 Abu。想要智能体团队选 Eigent，想在自己电脑上运行开放模型选 Local by Base Compute，要在服务器或终端里运行则选 Agent Zero、Capka、DeerFlow 或 Agenvoy。**`,
+    leadAnswerBlock: `**对大多数人来说，先选动手前会先询问你的桌面智能体：Windows、macOS 或 Linux 用 Kruvo，想要开源选 Abu。智能体团队选 Eigent，开放模型选 Local by Base Compute，服务器或终端选 Agent Zero、Capka、DeerFlow 或 Agenvoy。内容依据各开发方的文档，PromptQuorum 没有运行过这些智能体。**`,
     quickAnswerTop: {
       zh: {
         question: `最好的本地 AI 智能体是哪一款？`,
         answer: `这取决于智能体要在哪里运行，以及你允许它自己做多少事。Kruvo 和 Abu 是会先询问的桌面选择，Eigent 把一项工作拆给多个智能体，Local by Base Compute 在你自己的电脑上运行开放模型。Agent Zero、Capka、DeerFlow 和 Agenvoy 在服务器或终端里运行。`,
         bullets: [
           `会先询问的桌面智能体：Windows、macOS、Linux 用 Kruvo（免费起步，闭源）；Mac 和 Windows 用 Abu（免费应用，Apache-2.0）。`,
-          `智能体团队：Eigent（免费起步，Apache-2.0）。在自己电脑上运行开放模型：Local by Base Compute（未标明价格，闭源）。`,
+          `智能体团队：Eigent（免费起步，Apache-2.0）。在自己电脑上运行开放模型：Local by Base Compute（闭源；据开发方称无需账户、不按 token 收费）。`,
           `服务器或终端：Agent Zero（免费，MIT）、Capka（免费，AGPL-3.0）、DeerFlow（免费，MIT）和 Agenvoy（免费，AGPL-3.0）。`,
           `智能体能执行命令、修改文件，所以先在一个试用文件夹里开始，并先读各应用的审批和沙盒设置。`,
         ],
@@ -1638,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo 是一款可免费起步的闭源桌面应用，在你选定的文件夹里工作，并在执行敏感操作前请求你批准。** 它可在 Windows、macOS 和 Linux 上运行，你连接自己的服务商密钥或 Ollama；厂商称本地应用免费，且不需要 Kruvo 账户。它还能连接 GitHub、Slack 和 Gmail 等工具，应用打开期间可以运行本地定时自动化。`,
           `${factsLine('kruvo', 'zh', LABELS.zh)}`,
-          `如果你需要开源代码就别选它：源代码保存在私有仓库中。据评测，Windows 安装包没有代码签名，Mac 版本也没有公证，安装时请预期会看到安全警告。`,
+          `如果你需要开源代码就别选它：据开发方的[发布仓库](https://github.com/pvaz/kruvo-releases)称，产品源代码保存在私有仓库中。据开发方的[下载页面](https://kruvo.ai/download)称，Windows 安装包没有代码签名，macOS 版本也没有公证，因此安装时系统可能会显示安全警告。`,
         ],
       },
       pick_abu: {
@@ -1647,7 +1651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu 是一款面向 macOS 和 Windows 的免费 Apache-2.0 桌面智能体，会规划任务、读取文件、运行命令并写出结果。** 你可以连接 Ollama、云服务商或兼容的自定义端点。其 README 列出三种权限模式，默认是 Request Approval，而 Full Autonomy 几乎所有操作都不再询问。`,
           `${factsLine('abu', 'zh', LABELS.zh)}`,
-          `如果你在 Windows 上需要把命令限制在某个文件夹内，就别选它：README 称 Windows 没有由操作系统强制的沙盒，macOS 则有。据其免责声明，这是个人开发者的项目，Enterprise 版另行销售。`,
+          `如果你在 Windows 上需要把命令限制在某个文件夹内，就别选它：README 称 Windows 没有由操作系统强制的沙盒，macOS 则有。据其免责声明，这是个人开发者的项目，其 README 称 Enterprise 版需要许可。`,
         ],
       },
       pick_eigent: {
@@ -1665,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local 是一款带管理者和智能体团队的闭源桌面应用，据厂商称，它在你自己的电脑上运行开放模型。** 它会安装自己的推理服务器，并推荐适合你内存大小的模型；除非你把某个应用设为“始终执行”，否则每个智能体都会先询问再行动。它可在 Apple silicon Mac、Windows x64 和 Linux 上运行，据厂商称无需账户，也不按 token 收费。`,
           `${factsLine('local-by-base-compute', 'zh', LABELS.zh)}`,
-          `如果你想要开源代码或成熟的项目就别选它：该应用是闭源的，评测时版本号仍是 0.x。网页搜索经由第三方，云端模型是可选项，所以部分请求可能离开这台电脑；Mac 上的邮件和日历等部分连接器仅限 Mac。`,
+          `如果你想要开源代码或成熟的项目就别选它：该应用通过一个没有许可证文件的[仅发布版本的 GitHub 仓库](https://github.com/basecompute/local-releases)分发，因此目录把它归为闭源，据其发布说明，版本号低于 1.0。据其[常见问题](https://www.basecompute.co/local)称，网页搜索经由第三方服务，云端模型是可选项，所以部分请求可能离开这台电脑；据其[发布说明](https://github.com/basecompute/local-releases/releases/tag/v0.2.1)称，Mac 上的邮件、日历、备忘录和提醒事项连接器在 Linux 和 Windows 上尚不可用。`,
         ],
       },
       pick_agenvoy: {
@@ -1681,25 +1685,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: 带自己 Linux 桌面的自托管智能体`,
         content: [
-          `**Agent Zero 是一款免费的 MIT 许可智能体，在 Docker 容器中运行，拥有自己的 Linux 桌面和可操作的浏览器。** 它可以把工作交给子智能体，项目还提供适用于 macOS、Windows 和 Linux 的启动器应用，帮你配置 Docker。目录记录把 Ollama、LM Studio 和 llama.cpp 列为它可配合的模型。`,
+          `**Agent Zero 是一款免费的 MIT 许可智能体，在 Docker 容器中运行，拥有自己的 Linux 桌面和可操作的浏览器。** 它可以把工作交给子智能体，据其 [README](https://github.com/agent0ai/agent-zero)，还有适用于 macOS、Windows 和 Linux 的启动器应用，引导你完成 Docker 设置。README 称你需要服务商的 API 密钥、AI 账户或本地模型服务器。`,
           `${factsLine('agent-zero', 'zh', LABELS.zh)}`,
-          `如果你不想运行 Docker，或想要直接操作你文件的应用，就别选它：默认情况下智能体在容器内工作，可选的连接器才会把它接到你真实的文件和命令行。是否有内容离开你的电脑，取决于你配置的模型。`,
+          `如果你不想运行 Docker，或想要直接操作你文件的应用，就别选它：据其[快速入门](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md)，智能体通常在容器内工作，文档还列出了让它访问宿主机文件的可选方式。是否有内容离开你的电脑，取决于你配置的模型。`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: 交付成品文件的自托管智能体`,
         content: [
-          `**Capka 是一款免费的 AGPL-3.0 智能体，托管在你自己的 Linux 服务器上：你附上文件、描述想要的结果，就能拿回文档。** 每个对话或项目都有自己的沙盒，其安全说明称，管理员开启之前沙盒没有互联网访问。它可配合 Ollama、OpenRouter、Anthropic 或任何兼容 OpenAI 的端点使用。`,
+          `**Capka 是一款免费的 AGPL-3.0 智能体，托管在你自己的 Linux 服务器上：你附上文件、描述想要的结果，就能拿回文档。** 每个对话或项目都有自己的沙盒，其[安全说明](https://github.com/LyoSU/capka/blob/master/SECURITY.md)称，管理员开启之前沙盒没有网络访问。它可配合 Ollama、OpenRouter、Anthropic 或任何兼容 OpenAI 的端点使用。`,
           `${factsLine('capka', 'zh', LABELS.zh)}`,
-          `如果你想要桌面或手机应用就别选它，因为它是安装在带 Docker 的 Linux 服务器上的网页应用。这是个人项目，其安全说明称，只有 rootless Docker 或 gVisor 才能避免容器逃逸等同于获得宿主机 root 权限。`,
+          `如果你想要桌面或手机应用就别选它，因为它是安装在带 Docker 的 Linux 服务器上的网页应用。据开发方的[网站](https://capka.app)称，这是个人开源项目，其安全说明称，只有以 rootless 方式运行 Docker 守护进程才能避免容器逃逸等同于获得宿主机 root 权限。`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: 带子智能体的长任务智能体框架`,
         content: [
-          `**DeerFlow 是一个免费的 MIT 许可自托管工作区，由主智能体把长任务拆给子智能体，子智能体在沙盒中搜索、写文件并运行代码。** 你用 Docker 在自己的机器或服务器上运行，并在浏览器里打开。它可使用任何兼容 OpenAI API 的模型，目录记录列出了 Ollama 和 vLLM。`,
+          `**DeerFlow 是一个免费的 MIT 许可自托管工作区，由主智能体把长任务拆给子智能体，子智能体在沙盒中搜索、写文件并运行代码。** 你用 Docker 在自己的机器或服务器上运行，并在浏览器里打开。据其 README，它可使用任何兼容 OpenAI API 的模型，其[示例配置](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml)包含 Ollama 和 vLLM 条目。`,
           `${factsLine('deerflow', 'zh', LABELS.zh)}`,
           `如果你想要快速的桌面安装，或一开始就开启审批，就别选它：部署是开发者的工作，据文档，工具调用的审批默认关闭。其安全指南以可信的本地环境为前提，所以没有采取其中列出的措施时，不要把它暴露到网络上。`,
         ],
@@ -1744,8 +1748,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**第一天就给智能体完整权限。** 先从一个试用文件夹或文件副本开始，在你信任结果之前保持审批开启；Abu 的免责声明称，命令可能损坏数据，责任由用户承担。`,
           `**对无法替代的文件关闭审批，或使用完全自主模式。** 有些应用默认或按设计就不询问：DeerFlow 的文档称工具调用的审批要开启后才生效，${reviewLink('dreamshift', 'zh')} 的文档称其智能体运行时没有权限提示。`,
-          `**以为有沙盒就一定安全。** 沙盒因应用和操作系统而异：Abu 的 README 称 Windows 没有由操作系统强制的沙盒，${reviewLink('linger', 'zh')} 的记录称其智能体以你的权限行动，不在沙盒里。`,
-          `**让自托管的智能体暴露在局域网或互联网上。** DeerFlow 的安全指南以可信的本地环境为前提，并称管理员账户等同于在宿主机上执行代码；Capka 的安全说明称，只有 rootless Docker 或 gVisor 才能避免容器逃逸等同于获得宿主机 root 权限。`,
+          `**以为有沙盒就一定安全。** 沙盒因应用和操作系统而异：Abu 的 README 称 Windows 没有由操作系统强制的沙盒，${reviewLink('linger', 'zh')} 的[安全文档](https://heylinger.com/docs/security/data-and-privacy)称其智能体在你的电脑上以你的权限行动，靠审批而不是沙盒来限制。`,
+          `**让自托管的智能体暴露在局域网或互联网上。** DeerFlow 的安全指南以可信的本地环境为前提，并称管理员账户等同于在宿主机上执行代码；Capka 的[安全说明](https://github.com/LyoSU/capka/blob/master/SECURITY.md)称，只有以 rootless 方式运行 Docker 守护进程才能避免容器逃逸等同于获得宿主机 root 权限。`,
           `**指望小型本地模型完成长任务。** Agenvoy 的 README 称小型本地模型调用工具并不稳定，DeerFlow 的 README 称它配合上下文长、工具调用可靠的模型效果最好；请先用小任务试一试。`,
         ],
       },
@@ -1760,7 +1764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `本地 AI 智能体的 API 密钥该怎么处理？`, a: `在服务商允许的情况下，为每个智能体使用单独的、设有支出上限的密钥，也不要粘贴同时保护其他服务的密钥。Agenvoy 的 README 称密钥保存在操作系统的钥匙串中，Kruvo 的隐私政策称模型密钥保存在你电脑上的本地存储里；这些是厂商的说法，PromptQuorum 没有核实。托管模型仍会收到你发送的文本，有时还包括截图。` },
           { q: `我能在自己的服务器上运行本地 AI 智能体吗？需要什么硬件？`, a: `可以：Agent Zero 和 DeerFlow 在 Docker 中运行，Capka 需要带 Docker 的 Linux 服务器，Agenvoy 在 macOS 或 Linux 上以单个二进制文件运行。多数推荐没有给出固定的最低要求，因为这取决于你选的模型；DeerFlow 和 Capka 的文档列出了服务器规格。如果你用自己的密钥连接托管模型，模型的运算就转移到那家服务商。` },
           { q: `本地 AI 智能体会把我的数据发到别处吗？`, a: `有可能。“运行方式”一列显示本地或混合；在这些推荐中，只有 Local by Base Compute 被列为本地，而它也提供可选的云端模型，网页搜索也经由第三方。混合型智能体可以使用会收到所发文本的托管模型，网页搜索、聊天渠道和已连接的账户也会把数据发给相应服务；连接真实文件之前，请先读应用评测中的数据部分。` },
-          { q: `本地 AI 智能体要花钱吗？PromptQuorum 会从这些链接赚钱吗？`, a: `据记录，8 款推荐中有 7 款免费或可免费起步，Local by Base Compute 未标明价格，开发方称没有按 token 计费。托管模型按用量计费，服务器也有成本，Kruvo、Eigent 和 Abu 另外提供付费方案或版本。截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。` },
+          { q: `本地 AI 智能体要花钱吗？PromptQuorum 会从这些链接赚钱吗？`, a: `8 款推荐在各自下方的信息中都显示为免费或可免费起步。Kruvo 的开发方称本地应用免费，Local by Base Compute 的开发方称无需账户、不按 token 收费，其余 6 款采用开源许可证（MIT、Apache-2.0 或 AGPL-3.0）。托管模型按用量计费，服务器也有成本，Kruvo 和 Eigent 提供付费方案，Abu 的 README 称其 Enterprise 版需要许可。截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。` },
         ],
       },
       sources: {
@@ -1768,6 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `资料来源`,
         items: [
           `各应用的官方网站、README、安全说明或发布页面，均可从其 PromptQuorum 评测中链接到。`,
+          `推荐和常见错误中引用的一手页面：[Kruvo 下载页面](https://kruvo.ai/download)、[Local by Base Compute 发布说明](https://github.com/basecompute/local-releases/releases/tag/v0.2.1)、[Agent Zero 快速入门](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md)、[DeerFlow 示例配置](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml)、[Capka 安全说明](https://github.com/LyoSU/capka/blob/master/SECURITY.md)和 [Linger 安全文档](https://heylinger.com/docs/security/data-and-privacy)。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页读取的记录。`,
         ],
       },
@@ -1824,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `Mejores agentes de IA local: 8 opciones para tareas`,
     intro: `Ocho apps cubren casi todas las formas de dejar que un agente de IA local haga tareas de varios pasos en tu propio ordenador o servidor: ${reviewLink('kruvo', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('eigent', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('agenvoy', 'es')}, ${reviewLink('agent-zero', 'es')}, ${reviewLink('capka', 'es')} y ${reviewLink('deerflow', 'es')}. Esta lista te dice cuál elegir, dónde funciona y cuánto puede hacer por su cuenta. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta de agentes autónomos.`,
     metaDescription: `Ocho agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.`,
-    twitterDescription: `¿Qué agente de IA local elegir? Ocho apps para tareas de varios pasos en tu ordenador o servidor, con plataformas, precio, licencia y notas sobre aprobaciones y sandbox tomadas de los registros de las apps.`,
+    twitterDescription: `¿Qué agente de IA local elegir? Ocho apps para tareas de varios pasos en tu ordenador o servidor, con plataformas, precio, licencia y el comportamiento de aprobación y sandbox que documentan sus creadores.`,
     audience: `Personas que quieren un agente que haga tareas de varios pasos en su propio ordenador o servidor y quieren saber a qué puede acceder cada uno`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1840,14 +1845,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para la mayoría de las personas, lo mejor es empezar con un agente de escritorio que pregunte antes de actuar: Kruvo en Windows, macOS o Linux, o Abu si quieres código abierto en un Mac o un PC con Windows. Eigent encaja con un equipo de agentes, Local by Base Compute con modelos abiertos en tu propio ordenador, y Agent Zero, Capka, DeerFlow o Agenvoy con un servidor o la terminal.**`,
+    leadAnswerBlock: `**Empieza con un agente de escritorio que pregunte antes de actuar: Kruvo (Windows, macOS, Linux) o Abu, de código abierto. Eigent sirve para equipos de agentes, Local by Base Compute para modelos abiertos, Agent Zero, Capka, DeerFlow y Agenvoy para servidores. Según sus creadores; PromptQuorum no ejecutó estos agentes.**`,
     quickAnswerTop: {
       es: {
         question: `¿Cuál es el mejor agente de IA local?`,
         answer: `Depende de dónde quieras que funcione el agente y de cuánto pueda hacer por su cuenta. Kruvo y Abu son las opciones de escritorio que preguntan primero, Eigent reparte un trabajo entre varios agentes y Local by Base Compute ejecuta modelos abiertos en tu propio ordenador. Agent Zero, Capka, DeerFlow y Agenvoy funcionan en un servidor o en la terminal.`,
         bullets: [
           `Agente de escritorio que pregunta primero: Kruvo (gratis para empezar, código cerrado) en Windows, macOS y Linux; Abu (app gratuita, Apache-2.0) en Mac y Windows.`,
-          `Un equipo de agentes: Eigent (gratis para empezar, Apache-2.0). Modelos abiertos en tu propio ordenador: Local by Base Compute (sin precio indicado, código cerrado).`,
+          `Un equipo de agentes: Eigent (gratis para empezar, Apache-2.0). Modelos abiertos en tu propio ordenador: Local by Base Compute (código cerrado; según su creador, sin cuenta y sin coste por token).`,
           `En un servidor o en la terminal: Agent Zero (gratis, MIT), Capka (gratis, AGPL-3.0), DeerFlow (gratis, MIT) y Agenvoy (gratis, AGPL-3.0).`,
           `Los agentes pueden ejecutar comandos y cambiar archivos: empieza en una carpeta de prueba y lee antes los ajustes de aprobación y de sandbox de cada app.`,
         ],
@@ -1909,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo es una app de escritorio de código cerrado, gratuita para empezar, que trabaja en una carpeta que eliges y pide aprobación antes de las acciones sensibles.** Funciona en Windows, macOS y Linux, y conectas tu propia clave de proveedor u Ollama; según el fabricante, la app local es gratuita y no necesita una cuenta de Kruvo. También se conecta a herramientas como GitHub, Slack y Gmail y puede ejecutar automatizaciones locales programadas mientras la app esté abierta.`,
           `${factsLine('kruvo', 'es', LABELS.es)}`,
-          `Descártala si necesitas código fuente abierto: el código se guarda en un repositorio privado. Según su reseña, los instaladores de Windows no están firmados y las versiones para Mac no están notarizadas, así que espera un aviso de seguridad al instalar.`,
+          `Descártala si necesitas código fuente abierto: según el [repositorio de versiones](https://github.com/pvaz/kruvo-releases) de su creador, el código fuente del producto se guarda en un repositorio privado. Según la [página de descarga](https://kruvo.ai/download) de su creador, los instaladores de Windows no están firmados y las versiones para macOS no están notarizadas, así que tu sistema puede mostrar un aviso de seguridad al instalar.`,
         ],
       },
       pick_abu: {
@@ -1918,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu es un agente de escritorio gratuito con licencia Apache-2.0 para macOS y Windows que planifica una tarea, lee archivos, ejecuta comandos y escribe el resultado.** Conectas Ollama, un proveedor en la nube o un endpoint personalizado compatible. Su README enumera tres modos de permisos: Request Approval es el predeterminado y Full Autonomy ejecuta casi todo sin preguntar.`,
           `${factsLine('abu', 'es', LABELS.es)}`,
-          `Descártala en Windows si necesitas que los comandos queden limitados a una carpeta: el README dice que Windows no tiene un sandbox impuesto por el sistema operativo, y macOS sí. Según su aviso legal es el proyecto de un desarrollador individual, y la edición Enterprise se vende aparte.`,
+          `Descártala en Windows si necesitas que los comandos queden limitados a una carpeta: el README dice que Windows no tiene un sandbox impuesto por el sistema operativo, y macOS sí. Según su aviso legal es el proyecto de un desarrollador individual, y según su README una edición Enterprise requiere una licencia.`,
         ],
       },
       pick_eigent: {
@@ -1936,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local es una app de escritorio de código cerrado con un gestor y un equipo de agentes que, según el fabricante, ejecutan modelos abiertos en tu propio ordenador.** Instala su propio servidor de inferencia y recomienda modelos que caben en tu memoria; cada agente pregunta antes de actuar, salvo que ajustes una app para que actúe siempre. Funciona en Mac con Apple silicon, en Windows x64 y en Linux, y según el fabricante no necesita cuenta ni cobra por token.`,
           `${factsLine('local-by-base-compute', 'es', LABELS.es)}`,
-          `Descártala si quieres código abierto o un proyecto maduro: la app es de código cerrado y en la reseña aún tenía una versión 0.x. La búsqueda web pasa por un tercero y los modelos en la nube son opcionales, así que algunas peticiones pueden salir del ordenador, y algunos conectores, como Correo y Calendario de Mac, son solo para Mac.`,
+          `Descártala si quieres código abierto o un proyecto maduro: la app se distribuye desde un [repositorio de GitHub solo para versiones](https://github.com/basecompute/local-releases) sin archivo de licencia, por lo que el directorio la clasifica como de código cerrado, y según sus notas de versión está por debajo de la 1.0. Según su [FAQ](https://www.basecompute.co/local), la búsqueda web pasa por un servicio de terceros y los modelos en la nube son opcionales, así que algunas peticiones pueden salir del ordenador, y según sus [notas de versión](https://github.com/basecompute/local-releases/releases/tag/v0.2.1) los conectores de Correo, Calendario, Notas y Recordatorios del Mac todavía no están disponibles en Linux ni en Windows.`,
         ],
       },
       pick_agenvoy: {
@@ -1952,25 +1957,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: Agente autoalojado con su propio escritorio Linux`,
         content: [
-          `**Agent Zero es un agente gratuito con licencia MIT que funciona en un contenedor de Docker, donde tiene su propio escritorio Linux y un navegador que puede manejar.** Puede encargar trabajo a subagentes, y el proyecto ofrece una app lanzadora para macOS, Windows y Linux que configura Docker por ti. El registro del directorio enumera Ollama, LM Studio y llama.cpp como modelos con los que funciona.`,
+          `**Agent Zero es un agente gratuito con licencia MIT que funciona en un contenedor de Docker, donde tiene su propio escritorio Linux y un navegador que puede manejar.** Puede encargar trabajo a subagentes, y según su [README](https://github.com/agent0ai/agent-zero) hay una app lanzadora para macOS, Windows y Linux que te guía en la configuración de Docker. El README indica que necesitas una clave de API de un proveedor, una cuenta de IA o un servidor de modelos local.`,
           `${factsLine('agent-zero', 'es', LABELS.es)}`,
-          `Descártala si no quieres ejecutar Docker o si buscas una app que actúe directamente sobre tus archivos: por defecto el agente trabaja dentro del contenedor, y un conector opcional lo une a tus archivos y a tu shell reales. Que algo salga o no de tu ordenador depende del modelo que configures.`,
+          `Descártala si no quieres ejecutar Docker o si buscas una app que actúe directamente sobre tus archivos: según su [guía de inicio](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), el agente trabaja normalmente dentro de su contenedor, y la guía enumera formas opcionales de darle acceso a los archivos del host. Que algo salga o no de tu ordenador depende del modelo que configures.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: Agente autoalojado que devuelve archivos terminados`,
         content: [
-          `**Capka es un agente gratuito con licencia AGPL-3.0 que alojas en tu propio servidor Linux: adjuntas archivos, describes el resultado y recibes documentos.** Cada chat o proyecto tiene su propio sandbox y, según sus notas de seguridad, el sandbox no tiene acceso a internet hasta que un administrador lo activa. Funciona con Ollama, OpenRouter, Anthropic o cualquier endpoint compatible con OpenAI.`,
+          `**Capka es un agente gratuito con licencia AGPL-3.0 que alojas en tu propio servidor Linux: adjuntas archivos, describes el resultado y recibes documentos.** Cada chat o proyecto tiene su propio sandbox y, según sus [notas de seguridad](https://github.com/LyoSU/capka/blob/master/SECURITY.md), el sandbox no tiene acceso a la red hasta que un administrador lo activa. Funciona con Ollama, OpenRouter, Anthropic o cualquier endpoint compatible con OpenAI.`,
           `${factsLine('capka', 'es', LABELS.es)}`,
-          `Descártala si quieres una app de escritorio o para el móvil, porque es una app web que se instala en un servidor Linux con Docker. Es un proyecto individual, y según sus notas de seguridad solo Docker sin root o gVisor evitan que una fuga del contenedor suponga acceso root al host.`,
+          `Descártala si quieres una app de escritorio o para el móvil, porque es una app web que se instala en un servidor Linux con Docker. Según el [sitio](https://capka.app) de su creador, es un proyecto de código abierto individual, y según sus notas de seguridad solo un demonio de Docker sin root evita que una fuga del contenedor suponga acceso root al host.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: Marco de agentes para trabajos largos con subagentes`,
         content: [
-          `**DeerFlow es un espacio de trabajo autoalojado, gratuito y con licencia MIT, donde un agente principal reparte tareas largas entre subagentes que buscan, escriben archivos y ejecutan código en sandboxes.** Lo ejecutas con Docker en tu propia máquina o servidor y lo abres en el navegador. Funciona con cualquier modelo detrás de una API compatible con OpenAI, y el registro del directorio enumera Ollama y vLLM.`,
+          `**DeerFlow es un espacio de trabajo autoalojado, gratuito y con licencia MIT, donde un agente principal reparte tareas largas entre subagentes que buscan, escriben archivos y ejecutan código en sandboxes.** Lo ejecutas con Docker en tu propia máquina o servidor y lo abres en el navegador. Según su README, funciona con cualquier modelo detrás de una API compatible con OpenAI, y su [configuración de ejemplo](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml) incluye entradas para Ollama y vLLM.`,
           `${factsLine('deerflow', 'es', LABELS.es)}`,
           `Descártala si quieres una instalación de escritorio rápida o la aprobación activada desde el principio: la configuración es tarea de desarrolladores y, según la documentación, la aprobación de las llamadas a herramientas está desactivada por defecto. Su guía de seguridad da por hecho un entorno local de confianza, así que no lo expongas a una red sin las medidas que indica.`,
         ],
@@ -2015,8 +2020,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Dar acceso total a un agente desde el primer día.** Empieza con una carpeta de prueba o una copia de tus archivos y deja las aprobaciones activadas hasta que confíes en los resultados; el aviso legal de Abu dice que los comandos pueden dañar datos y que la responsabilidad es del usuario.`,
           `**Desactivar las aprobaciones, o usar un modo de autonomía total, con archivos que no puedes reemplazar.** Algunas apps actúan sin preguntar por defecto o por diseño: según su documentación, DeerFlow tiene la aprobación de llamadas a herramientas desactivada hasta que la actives, y según los documentos de ${reviewLink('dreamshift', 'es')}, sus agentes se ejecutan sin avisos de permisos.`,
-          `**Dar por hecho que un sandbox te protege.** Los sandboxes varían según la app y el sistema operativo: el README de Abu dice que Windows no tiene un sandbox impuesto por el sistema operativo, y el registro de ${reviewLink('linger', 'es')} dice que sus agentes actúan con tus accesos, no dentro de un sandbox.`,
-          `**Dejar un agente autoalojado abierto en tu red o en internet.** La guía de seguridad de DeerFlow da por hecho un entorno local de confianza y dice que una cuenta de administrador equivale a ejecutar código en el host, y según las notas de seguridad de Capka solo Docker sin root o gVisor evitan que una fuga del contenedor suponga acceso root al host.`,
+          `**Dar por hecho que un sandbox te protege.** Los sandboxes varían según la app y el sistema operativo: el README de Abu dice que Windows no tiene un sandbox impuesto por el sistema operativo, y la [documentación de seguridad](https://heylinger.com/docs/security/data-and-privacy) de ${reviewLink('linger', 'es')} dice que sus agentes actúan con tu autoridad en tu ordenador, limitados por aprobaciones y no por un sandbox.`,
+          `**Dejar un agente autoalojado abierto en tu red o en internet.** La guía de seguridad de DeerFlow da por hecho un entorno local de confianza y dice que una cuenta de administrador equivale a ejecutar código en el host, y según las [notas de seguridad](https://github.com/LyoSU/capka/blob/master/SECURITY.md) de Capka, solo un demonio de Docker sin root evita que una fuga del contenedor suponga acceso root al host.`,
           `**Esperar que un modelo local pequeño termine una tarea larga.** El README de Agenvoy dice que los modelos locales pequeños llaman a las herramientas de forma poco fiable, y el README de DeerFlow dice que rinde mejor con modelos de contexto largo y llamadas a herramientas fiables; prueba primero con un trabajo pequeño.`,
         ],
       },
@@ -2031,7 +2036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Cómo debo manejar las claves de API de un agente de IA local?`, a: `Donde el proveedor lo permita, usa una clave distinta con límite de gasto para cada agente y nunca pegues una clave que también proteja otros servicios. El README de Agenvoy dice que las claves están en el llavero del sistema operativo, y la política de privacidad de Kruvo dice que las claves de modelo se quedan en un almacén local de tu ordenador; son afirmaciones de los fabricantes que PromptQuorum no ha comprobado. Un modelo alojado sigue recibiendo el texto, y a veces capturas de pantalla, que le envías.` },
           { q: `¿Puedo ejecutar un agente de IA local en mi propio servidor y qué hardware necesita?`, a: `Sí: Agent Zero y DeerFlow funcionan en Docker, Capka necesita un servidor Linux con Docker y Agenvoy funciona como un único binario en macOS o Linux. La mayoría de las opciones no indican un mínimo fijo, porque lo decide el modelo que elijas; la documentación de DeerFlow y de Capka indica tamaños de servidor. Si conectas un modelo alojado con tu propia clave, el trabajo del modelo pasa a ese proveedor.` },
           { q: `¿Un agente de IA local envía mis datos a algún sitio?`, a: `Puede hacerlo. La columna «Ejecución» muestra Local o Híbrido; entre las opciones solo Local by Base Compute figura como Local, y aun así ofrece modelos en la nube opcionales y una búsqueda web que pasa por un tercero. Un agente híbrido puede usar un modelo alojado, que recibe el texto que envías, y la búsqueda web, los canales de chat y las cuentas conectadas envían datos a esos servicios; lee la sección de datos de la reseña de la app antes de conectar archivos reales.` },
-          { q: `¿Cuestan dinero los agentes de IA local y gana dinero PromptQuorum con estos enlaces?`, a: `Siete de las ocho opciones son gratuitas o gratis para empezar, según sus registros; Local by Base Compute no indica ningún precio y su fabricante dice que no cobra por token. Un modelo alojado se factura por uso, un servidor cuesta dinero y Kruvo, Eigent y Abu ofrecen aparte planes o ediciones de pago. PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión.` },
+          { q: `¿Cuestan dinero los agentes de IA local y gana dinero PromptQuorum con estos enlaces?`, a: `Las ocho opciones muestran un precio gratuito o gratis para empezar en los datos bajo cada opción. Según el creador de Kruvo, la app local es gratuita; según el creador de Local by Base Compute, no hay cuenta ni coste por token; las otras seis tienen licencias de código abierto (MIT, Apache-2.0 o AGPL-3.0). Un modelo alojado se factura por uso, un servidor cuesta dinero y Kruvo y Eigent ofrecen planes de pago, mientras que según el README de Abu su edición Enterprise requiere una licencia. PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión.` },
         ],
       },
       sources: {
@@ -2039,6 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Fuentes`,
         items: [
           `El sitio web oficial, el README, las notas de seguridad o la página de versiones de cada app, enlazados desde su reseña de PromptQuorum.`,
+          `Páginas primarias citadas en las opciones y los errores: [página de descarga de Kruvo](https://kruvo.ai/download), [notas de versión de Local by Base Compute](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), [guía de inicio de Agent Zero](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), [configuración de ejemplo de DeerFlow](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml), [notas de seguridad de Capka](https://github.com/LyoSU/capka/blob/master/SECURITY.md) y [documentación de seguridad de Linger](https://heylinger.com/docs/security/data-and-privacy).`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
         ],
       },
@@ -2095,7 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `Melhores agentes de IA local: 8 opções para tarefas`,
     intro: `Oito apps cobrem a maioria das formas de deixar um agente de IA local fazer tarefas em várias etapas no seu próprio computador ou servidor: ${reviewLink('kruvo', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('eigent', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('agenvoy', 'pt')}, ${reviewLink('agent-zero', 'pt')}, ${reviewLink('capka', 'pt')} e ${reviewLink('deerflow', 'pt')}. Esta lista diz qual escolher, onde ele roda e quanto pode fazer sozinho. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps com a etiqueta de agentes autônomos.`,
     metaDescription: `Oito agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.`,
-    twitterDescription: `Qual agente de IA local escolher? Oito apps para tarefas em várias etapas no seu computador ou servidor, com plataformas, preço, licença e notas sobre aprovações e sandbox tiradas dos registros dos apps.`,
+    twitterDescription: `Qual agente de IA local escolher? Oito apps para tarefas em várias etapas no seu computador ou servidor, com plataformas, preço, licença e o comportamento de aprovação e sandbox que os criadores documentam.`,
     audience: `Pessoas que querem um agente que faça tarefas em várias etapas no próprio computador ou servidor e querem saber a que cada um pode ter acesso`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2111,14 +2117,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Para a maioria das pessoas, o melhor começo é um agente de desktop que pergunta antes de agir: Kruvo no Windows, macOS ou Linux, ou Abu se você quer código aberto num Mac ou PC com Windows. Eigent combina com uma equipe de agentes, Local by Base Compute com modelos abertos no seu próprio computador, e Agent Zero, Capka, DeerFlow ou Agenvoy com um servidor ou o terminal.**`,
+    leadAnswerBlock: `**Comece com um agente de desktop que pergunta antes de agir: Kruvo (Windows, macOS, Linux) ou Abu, de código aberto. Eigent serve para equipes de agentes, Local by Base Compute para modelos abertos, Agent Zero, Capka, DeerFlow e Agenvoy para servidores. Segundo os criadores; PromptQuorum não executou estes agentes.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor agente de IA local?`,
         answer: `Depende de onde o agente deve rodar e de quanto ele pode fazer sozinho. Kruvo e Abu são as opções de desktop que perguntam primeiro, o Eigent divide um trabalho entre vários agentes e o Local by Base Compute roda modelos abertos no seu próprio computador. Agent Zero, Capka, DeerFlow e Agenvoy rodam num servidor ou no terminal.`,
         bullets: [
           `Agente de desktop que pergunta primeiro: Kruvo (grátis para começar, código fechado) no Windows, macOS e Linux; Abu (app gratuito, Apache-2.0) no Mac e no Windows.`,
-          `Uma equipe de agentes: Eigent (grátis para começar, Apache-2.0). Modelos abertos no seu próprio computador: Local by Base Compute (sem preço informado, código fechado).`,
+          `Uma equipe de agentes: Eigent (grátis para começar, Apache-2.0). Modelos abertos no seu próprio computador: Local by Base Compute (código fechado; segundo o criador, sem conta e sem custo por token).`,
           `Num servidor ou no terminal: Agent Zero (grátis, MIT), Capka (grátis, AGPL-3.0), DeerFlow (grátis, MIT) e Agenvoy (grátis, AGPL-3.0).`,
           `Agentes podem executar comandos e alterar arquivos: comece numa pasta de teste e leia antes os ajustes de aprovação e de sandbox de cada app.`,
         ],
@@ -2180,7 +2186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Kruvo é um app de desktop de código fechado, grátis para começar, que trabalha numa pasta que você escolhe e pede aprovação antes de ações sensíveis.** Ele roda no Windows, macOS e Linux, e você conecta sua própria chave de provedor ou o Ollama; segundo o fabricante, o app local é gratuito e não exige conta no Kruvo. Também se conecta a ferramentas como GitHub, Slack e Gmail e pode executar automações locais agendadas enquanto o app estiver aberto.`,
           `${factsLine('kruvo', 'pt', LABELS.pt)}`,
-          `Descarte-o se você precisa de código-fonte aberto: o código fica num repositório privado. Segundo a análise, os instaladores do Windows não têm assinatura de código e os builds para Mac não são notarizados, então espere um aviso de segurança na instalação.`,
+          `Descarte-o se você precisa de código-fonte aberto: segundo o [repositório de versões](https://github.com/pvaz/kruvo-releases) do criador, o código-fonte do produto fica num repositório privado. Segundo a [página de download](https://kruvo.ai/download) do criador, os instaladores do Windows não têm assinatura de código e os builds para macOS não são notarizados, então seu sistema pode mostrar um aviso de segurança na instalação.`,
         ],
       },
       pick_abu: {
@@ -2189,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Abu é um agente de desktop gratuito com licença Apache-2.0 para macOS e Windows que planeja uma tarefa, lê arquivos, executa comandos e escreve o resultado.** Você conecta o Ollama, um provedor na nuvem ou um endpoint personalizado compatível. O README lista três modos de permissão: Request Approval é o padrão e Full Autonomy executa quase tudo sem perguntar.`,
           `${factsLine('abu', 'pt', LABELS.pt)}`,
-          `Descarte-o no Windows se você precisa manter os comandos restritos a uma pasta: o README diz que o Windows não tem um sandbox imposto pelo sistema operacional, e o macOS tem. Segundo o aviso legal, é o projeto de um desenvolvedor individual, e a edição Enterprise é vendida à parte.`,
+          `Descarte-o no Windows se você precisa manter os comandos restritos a uma pasta: o README diz que o Windows não tem um sandbox imposto pelo sistema operacional, e o macOS tem. Segundo o aviso legal, é o projeto de um desenvolvedor individual, e segundo o README uma edição Enterprise exige uma licença.`,
         ],
       },
       pick_eigent: {
@@ -2207,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Local é um app de desktop de código fechado com um gerente e uma equipe de agentes que, segundo o fabricante, rodam modelos abertos no seu próprio computador.** Ele instala o próprio servidor de inferência e recomenda modelos que cabem na sua memória; cada agente pergunta antes de agir, a menos que você configure um app para agir sempre. Roda em Macs com Apple silicon, no Windows x64 e no Linux, e segundo o fabricante não exige conta nem cobra por token.`,
           `${factsLine('local-by-base-compute', 'pt', LABELS.pt)}`,
-          `Descarte-o se você quer código aberto ou um projeto maduro: o app é de código fechado e, na análise, ainda estava numa versão 0.x. A busca na web passa por um terceiro e os modelos na nuvem são opcionais, então algumas requisições podem sair do computador, e alguns conectores, como Mail e Calendário do Mac, existem só para Mac.`,
+          `Descarte-o se você quer código aberto ou um projeto maduro: o app é distribuído a partir de um [repositório do GitHub só de versões](https://github.com/basecompute/local-releases) sem arquivo de licença, por isso o diretório o classifica como de código fechado, e segundo as notas de versão ele está abaixo da 1.0. Segundo o [FAQ](https://www.basecompute.co/local), a busca na web passa por um serviço de terceiros e os modelos na nuvem são opcionais, então algumas requisições podem sair do computador, e segundo as [notas de versão](https://github.com/basecompute/local-releases/releases/tag/v0.2.1) os conectores de Mail, Calendário, Notas e Lembretes do Mac ainda não estão disponíveis no Linux nem no Windows.`,
         ],
       },
       pick_agenvoy: {
@@ -2223,25 +2229,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: Agente auto-hospedado com seu próprio desktop Linux`,
         content: [
-          `**O Agent Zero é um agente gratuito com licença MIT que roda num contêiner Docker, onde tem seu próprio desktop Linux e um navegador que consegue controlar.** Ele pode passar trabalho para subagentes, e o projeto oferece um app lançador para macOS, Windows e Linux que configura o Docker para você. O registro do diretório lista Ollama, LM Studio e llama.cpp como modelos com que ele funciona.`,
+          `**O Agent Zero é um agente gratuito com licença MIT que roda num contêiner Docker, onde tem seu próprio desktop Linux e um navegador que consegue controlar.** Ele pode passar trabalho para subagentes, e segundo o [README](https://github.com/agent0ai/agent-zero) há um app lançador para macOS, Windows e Linux que guia você na configuração do Docker. O README diz que você precisa de uma chave de API de um provedor, de uma conta de IA ou de um servidor de modelos local.`,
           `${factsLine('agent-zero', 'pt', LABELS.pt)}`,
-          `Descarte-o se você não quer rodar o Docker ou procura um app que atue direto nos seus arquivos: por padrão o agente trabalha dentro do contêiner, e um conector opcional o liga aos seus arquivos e ao seu shell reais. Se algo sai ou não do seu computador depende do modelo que você configura.`,
+          `Descarte-o se você não quer rodar o Docker ou procura um app que atue direto nos seus arquivos: segundo o [guia de início](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), o agente normalmente trabalha dentro do contêiner, e o guia lista formas opcionais de dar a ele acesso aos arquivos do host. Se algo sai ou não do seu computador depende do modelo que você configura.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: Agente auto-hospedado que devolve arquivos prontos`,
         content: [
-          `**O Capka é um agente gratuito com licença AGPL-3.0 que você hospeda no seu próprio servidor Linux: você anexa arquivos, descreve o resultado e recebe documentos de volta.** Cada chat ou projeto tem seu próprio sandbox e, segundo as notas de segurança, o sandbox não tem acesso à internet até um administrador ativá-lo. Funciona com Ollama, OpenRouter, Anthropic ou qualquer endpoint compatível com a OpenAI.`,
+          `**O Capka é um agente gratuito com licença AGPL-3.0 que você hospeda no seu próprio servidor Linux: você anexa arquivos, descreve o resultado e recebe documentos de volta.** Cada chat ou projeto tem seu próprio sandbox e, segundo as [notas de segurança](https://github.com/LyoSU/capka/blob/master/SECURITY.md), o sandbox não tem acesso à rede até um administrador ativá-lo. Funciona com Ollama, OpenRouter, Anthropic ou qualquer endpoint compatível com a OpenAI.`,
           `${factsLine('capka', 'pt', LABELS.pt)}`,
-          `Descarte-o se você quer um app de desktop ou de celular, porque é um app web instalado num servidor Linux com Docker. É um projeto individual, e segundo as notas de segurança só o Docker rootless ou o gVisor impedem que uma fuga do contêiner signifique acesso root ao host.`,
+          `Descarte-o se você quer um app de desktop ou de celular, porque é um app web instalado num servidor Linux com Docker. Segundo o [site](https://capka.app) do criador, é um projeto de código aberto individual, e segundo as notas de segurança só um daemon do Docker rootless impede que uma fuga do contêiner signifique acesso root ao host.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: Estrutura de agentes para trabalhos longos com subagentes`,
         content: [
-          `**O DeerFlow é um espaço de trabalho auto-hospedado, gratuito e com licença MIT, em que um agente principal divide tarefas longas entre subagentes que pesquisam, escrevem arquivos e executam código em sandboxes.** Você o roda com Docker na sua própria máquina ou servidor e o abre no navegador. Funciona com qualquer modelo atrás de uma API compatível com a OpenAI, e o registro do diretório lista Ollama e vLLM.`,
+          `**O DeerFlow é um espaço de trabalho auto-hospedado, gratuito e com licença MIT, em que um agente principal divide tarefas longas entre subagentes que pesquisam, escrevem arquivos e executam código em sandboxes.** Você o roda com Docker na sua própria máquina ou servidor e o abre no navegador. Segundo o README, funciona com qualquer modelo atrás de uma API compatível com a OpenAI, e a [configuração de exemplo](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml) inclui entradas para Ollama e vLLM.`,
           `${factsLine('deerflow', 'pt', LABELS.pt)}`,
           `Descarte-o se você quer uma instalação rápida de desktop ou a aprovação ativada desde o início: a configuração é trabalho de desenvolvedor e, segundo a documentação, a aprovação das chamadas de ferramentas vem desativada por padrão. O guia de segurança parte de um ambiente local confiável, então não o exponha a uma rede sem as medidas que ele lista.`,
         ],
@@ -2286,8 +2292,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Dar acesso total a um agente no primeiro dia.** Comece com uma pasta de teste ou uma cópia dos seus arquivos e mantenha as aprovações ligadas até confiar nos resultados; o aviso legal do Abu diz que comandos podem danificar dados e que a responsabilidade é do usuário.`,
           `**Desligar as aprovações, ou usar um modo de autonomia total, em arquivos que você não pode repor.** Alguns apps agem sem perguntar por padrão ou por projeto: segundo a documentação, o DeerFlow mantém a aprovação das chamadas de ferramentas desligada até você ativá-la, e segundo os documentos do ${reviewLink('dreamshift', 'pt')}, seus agentes rodam sem pedidos de permissão.`,
-          `**Achar que um sandbox protege você.** Os sandboxes variam conforme o app e o sistema operacional: o README do Abu diz que o Windows não tem um sandbox imposto pelo sistema operacional, e o registro do ${reviewLink('linger', 'pt')} diz que seus agentes agem com o seu acesso, não dentro de um sandbox.`,
-          `**Deixar um agente auto-hospedado aberto na sua rede ou na internet.** O guia de segurança do DeerFlow parte de um ambiente local confiável e diz que uma conta de administrador equivale a executar código no host, e segundo as notas de segurança do Capka só o Docker rootless ou o gVisor impedem que uma fuga do contêiner signifique acesso root ao host.`,
+          `**Achar que um sandbox protege você.** Os sandboxes variam conforme o app e o sistema operacional: o README do Abu diz que o Windows não tem um sandbox imposto pelo sistema operacional, e a [documentação de segurança](https://heylinger.com/docs/security/data-and-privacy) do ${reviewLink('linger', 'pt')} diz que seus agentes agem com a sua autoridade no seu computador, limitados por aprovações e não por um sandbox.`,
+          `**Deixar um agente auto-hospedado aberto na sua rede ou na internet.** O guia de segurança do DeerFlow parte de um ambiente local confiável e diz que uma conta de administrador equivale a executar código no host, e segundo as [notas de segurança](https://github.com/LyoSU/capka/blob/master/SECURITY.md) do Capka, só um daemon do Docker rootless impede que uma fuga do contêiner signifique acesso root ao host.`,
           `**Esperar que um modelo local pequeno conclua uma tarefa longa.** O README do Agenvoy diz que modelos locais pequenos chamam ferramentas de forma pouco confiável, e o README do DeerFlow diz que ele rende melhor com modelos de contexto longo e chamadas de ferramentas confiáveis; experimente primeiro um trabalho pequeno.`,
         ],
       },
@@ -2302,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Como devo lidar com as chaves de API de um agente de IA local?`, a: `Onde o provedor permitir, use uma chave separada com limite de gastos para cada agente e nunca cole uma chave que também proteja outros serviços. O README do Agenvoy diz que as chaves ficam no chaveiro do sistema operacional, e a política de privacidade do Kruvo diz que as chaves de modelo ficam num armazenamento local no seu computador; são afirmações dos fabricantes, que a PromptQuorum não verificou. Um modelo hospedado ainda recebe o texto, e às vezes capturas de tela, que você envia a ele.` },
           { q: `Posso rodar um agente de IA local no meu próprio servidor e de que hardware ele precisa?`, a: `Sim: Agent Zero e DeerFlow rodam no Docker, o Capka precisa de um servidor Linux com Docker e o Agenvoy roda como um único binário no macOS ou Linux. A maioria das opções não indica um mínimo fixo, porque o modelo escolhido é que decide; a documentação do DeerFlow e do Capka informa tamanhos de servidor. Se você conectar um modelo hospedado com sua própria chave, o trabalho do modelo passa para esse provedor.` },
           { q: `Um agente de IA local envia meus dados para algum lugar?`, a: `Pode enviar. A coluna “Execução” mostra Local ou Híbrido; entre as opções, só o Local by Base Compute aparece como Local, e mesmo ele oferece modelos opcionais na nuvem e uma busca na web que passa por um terceiro. Um agente híbrido pode usar um modelo hospedado, que recebe o texto enviado, e busca na web, canais de chat e contas conectadas enviam dados a esses serviços; leia a seção de dados da análise do app antes de conectar arquivos reais.` },
-          { q: `Agentes de IA local custam dinheiro, e a PromptQuorum ganha com estes links?`, a: `Sete das oito opções são gratuitas ou grátis para começar, segundo seus registros; o Local by Base Compute não informa preço, e o fabricante diz que não cobra por token. Um modelo hospedado é cobrado por uso, um servidor tem custo, e Kruvo, Eigent e Abu oferecem planos ou edições pagos à parte. A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão.` },
+          { q: `Agentes de IA local custam dinheiro, e a PromptQuorum ganha com estes links?`, a: `As oito opções mostram um preço gratuito ou grátis para começar nos dados abaixo de cada opção. Segundo o criador do Kruvo, o app local é gratuito; segundo o criador do Local by Base Compute, não há conta nem custo por token; as outras seis têm licenças de código aberto (MIT, Apache-2.0 ou AGPL-3.0). Um modelo hospedado é cobrado por uso, um servidor tem custo, e Kruvo e Eigent oferecem planos pagos, enquanto segundo o README do Abu a edição Enterprise exige uma licença. A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão.` },
         ],
       },
       sources: {
@@ -2310,6 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Fontes`,
         items: [
           `O site oficial, o README, as notas de segurança ou a página de versões de cada app, linkados na respectiva análise da PromptQuorum.`,
+          `Páginas primárias citadas nas opções e nos erros: [página de download do Kruvo](https://kruvo.ai/download), [notas de versão do Local by Base Compute](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), [guia de início do Agent Zero](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), [configuração de exemplo do DeerFlow](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml), [notas de segurança do Capka](https://github.com/LyoSU/capka/blob/master/SECURITY.md) e [documentação de segurança do Linger](https://heylinger.com/docs/security/data-and-privacy).`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
         ],
       },
@@ -2366,7 +2373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `أفضل 8 وكلاء بالذكاء الاصطناعي المحلي للمهام والأتمتة`,
     intro: `تغطي ثمانية تطبيقات معظم الطرق لترك وكيل ذكاء اصطناعي محلي ينفذ مهامًا متعددة الخطوات على حاسوبك أو خادمك: ${reviewLink('kruvo', 'ar')} و${reviewLink('abu', 'ar')} و${reviewLink('eigent', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('agenvoy', 'ar')} و${reviewLink('agent-zero', 'ar')} و${reviewLink('capka', 'ar')} و${reviewLink('deerflow', 'ar')}. تخبرك هذه القائمة أيها تختار، وأين يعمل، وكم يستطيع أن يفعل بمفرده. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بالوكلاء المستقلين.`,
     metaDescription: `ثمانية وكلاء بالذكاء الاصطناعي المحلي ينفذون مهامًا متعددة الخطوات على حاسوبك أو خادمك: Kruvo وAbu وEigent وAgent Zero. المنصات والسعر والترخيص.`,
-    twitterDescription: `أي وكيل بالذكاء الاصطناعي المحلي تختار؟ ثمانية تطبيقات لتنفيذ مهام متعددة الخطوات على حاسوبك أو خادمك، مع المنصات والسعر والترخيص وملاحظات الموافقة والعزل من سجلات التطبيقات.`,
+    twitterDescription: `أي وكيل بالذكاء الاصطناعي المحلي تختار؟ ثمانية تطبيقات لتنفيذ مهام متعددة الخطوات على حاسوبك أو خادمك، مع المنصات والسعر والترخيص وسلوك الموافقة والعزل كما توثّقه الجهات المطوّرة.`,
     audience: `من يريدون وكيلًا ينفذ مهامًا متعددة الخطوات على حاسوبهم أو خادمهم، ويريدون معرفة ما يمكن لكل وكيل الوصول إليه`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2382,14 +2389,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**لمعظم الناس، ابدأ بوكيل لسطح المكتب يسأل قبل أن يتصرف: Kruvo على Windows أو macOS أو Linux، أو Abu إذا أردت مفتوح المصدر على حاسوب Mac أو Windows. اختر Eigent لفريق من الوكلاء، وLocal by Base Compute لنماذج مفتوحة على حاسوبك، وAgent Zero أو Capka أو DeerFlow أو Agenvoy إذا كان الوكيل سيعمل على خادم أو في الطرفية.**`,
+    leadAnswerBlock: `**ابدأ بوكيل لسطح المكتب يسأل قبل أن يتصرف: Kruvo على Windows أو macOS أو Linux، أو Abu مفتوح المصدر. يناسب Eigent فرق الوكلاء، وLocal by Base Compute النماذج المفتوحة، وAgent Zero وCapka وDeerFlow وAgenvoy الخوادم. استنادًا إلى وثائق المطورين؛ لم تشغّل PromptQuorum هذه الوكلاء.**`,
     quickAnswerTop: {
       ar: {
         question: `ما أفضل وكيل بالذكاء الاصطناعي المحلي؟`,
         answer: `يعتمد ذلك على المكان الذي سيعمل فيه الوكيل وعلى مقدار ما تسمح له بفعله بمفرده. Kruvo وAbu خياران لسطح المكتب يسألان أولًا، وEigent يقسّم المهمة بين عدة وكلاء، وLocal by Base Compute يشغّل نماذج مفتوحة على حاسوبك. أما Agent Zero وCapka وDeerFlow وAgenvoy فتعمل على خادم أو في الطرفية.`,
         bullets: [
           `وكيل لسطح المكتب يسأل أولًا: Kruvo (مجاني للبدء، مغلق المصدر) على Windows وmacOS وLinux؛ وAbu (تطبيق مجاني، Apache-2.0) على Mac وWindows.`,
-          `فريق من الوكلاء: Eigent (مجاني للبدء، Apache-2.0). نماذج مفتوحة على حاسوبك: Local by Base Compute (دون سعر معلن، مغلق المصدر).`,
+          `فريق من الوكلاء: Eigent (مجاني للبدء، Apache-2.0). نماذج مفتوحة على حاسوبك: Local by Base Compute (مغلق المصدر؛ وبحسب جهته المطوّرة دون حساب ودون رسوم لكل رمز).`,
           `على خادم أو في الطرفية: Agent Zero (مجاني، MIT) وCapka (مجاني، AGPL-3.0) وDeerFlow (مجاني، MIT) وAgenvoy (مجاني، AGPL-3.0).`,
           `يمكن للوكلاء تنفيذ أوامر وتغيير ملفات، فابدأ بمجلد تجريبي واحد واقرأ أولًا إعدادات الموافقة والعزل في كل تطبيق.`,
         ],
@@ -2451,7 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo تطبيق لسطح المكتب مغلق المصدر ومجاني للبدء، يعمل داخل مجلد تختاره ويطلب موافقتك قبل الإجراءات الحساسة.** يعمل على Windows وmacOS وLinux، وتربط به مفتاح مزوّدك أو Ollama؛ وبحسب الجهة المطوّرة فالتطبيق المحلي مجاني ولا يتطلب حساب Kruvo. ويتصل أيضًا بأدوات مثل GitHub وSlack وGmail، ويمكنه تشغيل أتمتة محلية مجدولة ما دام التطبيق مفتوحًا.`,
           `${factsLine('kruvo', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تحتاج إلى شيفرة مصدرية مفتوحة: فالشيفرة محفوظة في مستودع خاص. وبحسب المراجعة، مثبّتات Windows غير موقّعة رقميًا وإصدارات Mac غير موثّقة، فتوقع تحذيرًا أمنيًا عند التثبيت.`,
+          `تجاوزه إذا كنت تحتاج إلى شيفرة مصدرية مفتوحة: فبحسب [مستودع الإصدارات](https://github.com/pvaz/kruvo-releases) لدى جهته المطوّرة، شيفرة المنتج المصدرية محفوظة في مستودع خاص. وبحسب [صفحة التنزيل](https://kruvo.ai/download) لدى الجهة المطوّرة، مثبّتات Windows غير موقّعة رقميًا وإصدارات macOS غير موثّقة، لذا قد يعرض نظامك تحذيرًا أمنيًا عند التثبيت.`,
         ],
       },
       pick_abu: {
@@ -2460,7 +2467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu وكيل مجاني لسطح المكتب بترخيص Apache-2.0 لنظامي macOS وWindows، يخطط للمهمة ويقرأ الملفات وينفذ الأوامر ويكتب النتيجة.** تربط به Ollama أو مزوّدًا سحابيًا أو نقطة وصول مخصصة متوافقة. يسرد ملف README ثلاثة أوضاع للصلاحيات: Request Approval هو الافتراضي، وFull Autonomy ينفذ كل شيء تقريبًا دون سؤال.`,
           `${factsLine('abu', 'ar', LABELS.ar)}`,
-          `تجاوزه على Windows إذا أردت حصر الأوامر في مجلد: يقول README إن Windows لا يملك عزلًا (sandbox) يفرضه نظام التشغيل، بخلاف macOS. وبحسب إخلاء المسؤولية هو مشروع مطوّر فرد، ونسخة Enterprise تُباع بشكل منفصل.`,
+          `تجاوزه على Windows إذا أردت حصر الأوامر في مجلد: يقول README إن Windows لا يملك عزلًا (sandbox) يفرضه نظام التشغيل، بخلاف macOS. وبحسب إخلاء المسؤولية هو مشروع مطوّر فرد، وبحسب README تتطلب نسخة Enterprise ترخيصًا.`,
         ],
       },
       pick_eigent: {
@@ -2478,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local تطبيق لسطح المكتب مغلق المصدر فيه مدير وفريق من الوكلاء يشغّلون، بحسب الجهة المطوّرة، نماذج مفتوحة على حاسوبك.** يثبّت خادم استدلال خاصًا به ويوصي بنماذج تناسب ذاكرتك؛ ويسأل كل وكيل قبل أن يتصرف ما لم تضبط تطبيقًا على «التصرف دائمًا». يعمل على حواسيب Mac بمعالج Apple silicon وعلى Windows x64 وعلى Linux، وبحسب الجهة المطوّرة لا يتطلب حسابًا ولا يفرض رسومًا على كل رمز.`,
           `${factsLine('local-by-base-compute', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت شيفرة مفتوحة أو مشروعًا ناضجًا: التطبيق مغلق المصدر وكان وقت المراجعة ما يزال بإصدار 0.x. ويمر البحث في الويب عبر طرف ثالث والنماذج السحابية اختيارية، فقد تغادر بعض الطلبات الحاسوب، وبعض الموصّلات مثل البريد والتقويم على Mac تعمل على Mac فقط.`,
+          `تجاوزه إذا أردت شيفرة مفتوحة أو مشروعًا ناضجًا: يُوزَّع التطبيق من [مستودع GitHub مخصص للإصدارات فقط](https://github.com/basecompute/local-releases) بلا ملف ترخيص، لذا يصنّفه الدليل مغلق المصدر، وبحسب ملاحظات الإصدار فإن إصداره أقل من 1.0. وبحسب [الأسئلة الشائعة](https://www.basecompute.co/local) يمر البحث في الويب عبر خدمة طرف ثالث والنماذج السحابية اختيارية، فقد تغادر بعض الطلبات الحاسوب، وبحسب [ملاحظات الإصدار](https://github.com/basecompute/local-releases/releases/tag/v0.2.1) فإن موصّلات البريد والتقويم والملاحظات والتذكيرات على Mac غير متاحة بعد على Linux وWindows.`,
         ],
       },
       pick_agenvoy: {
@@ -2494,25 +2501,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: وكيل ذاتي الاستضافة بسطح مكتب Linux خاص به`,
         content: [
-          `**Agent Zero وكيل مجاني بترخيص MIT يعمل داخل حاوية Docker، حيث يملك سطح مكتب Linux خاصًا به ومتصفحًا يستطيع التحكم فيه.** يمكنه إسناد العمل إلى وكلاء فرعيين، ويقدّم المشروع تطبيق تشغيل لـmacOS وWindows وLinux يجهّز Docker نيابةً عنك. يسرد سجل الدليل Ollama وLM Studio وllama.cpp ضمن النماذج التي يعمل معها.`,
+          `**Agent Zero وكيل مجاني بترخيص MIT يعمل داخل حاوية Docker، حيث يملك سطح مكتب Linux خاصًا به ومتصفحًا يستطيع التحكم فيه.** يمكنه إسناد العمل إلى وكلاء فرعيين، وبحسب [README](https://github.com/agent0ai/agent-zero) يوجد تطبيق تشغيل لـmacOS وWindows وLinux يرشدك خلال إعداد Docker. ويذكر README أنك تحتاج إلى مفتاح واجهة برمجية من مزوّد أو حساب ذكاء اصطناعي أو خادم نماذج محلي.`,
           `${factsLine('agent-zero', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا لم ترد تشغيل Docker أو إذا أردت تطبيقًا يعمل مباشرة على ملفاتك: يعمل الوكيل افتراضيًا داخل الحاوية، ويربطه موصّل اختياري بملفاتك وطرفيتك الحقيقية. وما إذا كان شيء يغادر حاسوبك يعتمد على النموذج الذي تضبطه.`,
+          `تجاوزه إذا لم ترد تشغيل Docker أو إذا أردت تطبيقًا يعمل مباشرة على ملفاتك: وبحسب [دليل البدء](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md) يعمل الوكيل عادةً داخل حاويته، ويذكر الدليل طرقًا اختيارية لمنحه وصولًا إلى ملفات المضيف. وما إذا كان شيء يغادر حاسوبك يعتمد على النموذج الذي تضبطه.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: وكيل ذاتي الاستضافة يعيد ملفات جاهزة`,
         content: [
-          `**Capka وكيل مجاني بترخيص AGPL-3.0 تستضيفه على خادم Linux خاص بك: ترفق ملفات وتصف النتيجة فتحصل على مستندات.** تحصل كل محادثة أو مشروع على عزل (sandbox) خاص به، وبحسب ملاحظات الأمان لا يملك العزل وصولًا إلى الإنترنت حتى يفعّله المسؤول. يعمل مع Ollama وOpenRouter وAnthropic أو أي نقطة وصول متوافقة مع OpenAI.`,
+          `**Capka وكيل مجاني بترخيص AGPL-3.0 تستضيفه على خادم Linux خاص بك: ترفق ملفات وتصف النتيجة فتحصل على مستندات.** تحصل كل محادثة أو مشروع على عزل (sandbox) خاص به، وبحسب [ملاحظات الأمان](https://github.com/LyoSU/capka/blob/master/SECURITY.md) لا يملك العزل وصولًا إلى الشبكة حتى يفعّله المسؤول. يعمل مع Ollama وOpenRouter وAnthropic أو أي نقطة وصول متوافقة مع OpenAI.`,
           `${factsLine('capka', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت تطبيقًا لسطح المكتب أو الهاتف، فهو تطبيق ويب يُثبَّت على خادم Linux مع Docker. إنه مشروع فردي، وبحسب ملاحظات الأمان فإن Docker بلا صلاحيات الجذر أو gVisor وحدهما يمنعان أن يعني الهروب من الحاوية صلاحيات الجذر على المضيف.`,
+          `تجاوزه إذا أردت تطبيقًا لسطح المكتب أو الهاتف، فهو تطبيق ويب يُثبَّت على خادم Linux مع Docker. وبحسب [موقع](https://capka.app) الجهة المطوّرة هو مشروع مفتوح المصدر فردي، وبحسب ملاحظات الأمان فإن تشغيل خدمة Docker بلا صلاحيات الجذر وحده يمنع أن يعني الهروب من الحاوية صلاحيات الجذر على المضيف.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: إطار وكلاء للمهام الطويلة مع وكلاء فرعيين`,
         content: [
-          `**DeerFlow مساحة عمل مجانية ذاتية الاستضافة بترخيص MIT، يقسّم فيها وكيل رئيسي المهام الطويلة بين وكلاء فرعيين يبحثون ويكتبون الملفات وينفذون الشيفرة داخل عزل (sandbox).** تشغّله بـDocker على جهازك أو خادمك وتفتحه في المتصفح. يعمل مع أي نموذج خلف واجهة برمجية متوافقة مع OpenAI، ويسرد سجل الدليل Ollama وvLLM.`,
+          `**DeerFlow مساحة عمل مجانية ذاتية الاستضافة بترخيص MIT، يقسّم فيها وكيل رئيسي المهام الطويلة بين وكلاء فرعيين يبحثون ويكتبون الملفات وينفذون الشيفرة داخل عزل (sandbox).** تشغّله بـDocker على جهازك أو خادمك وتفتحه في المتصفح. وبحسب README يعمل مع أي نموذج خلف واجهة برمجية متوافقة مع OpenAI، ويتضمن [ملف الإعداد النموذجي](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml) مدخلات لـOllama وvLLM.`,
           `${factsLine('deerflow', 'ar', LABELS.ar)}`,
           `تجاوزه إذا أردت تثبيتًا سريعًا لسطح المكتب أو موافقة مفعّلة من البداية: الإعداد عمل مطوّرين، وبحسب الوثائق موافقة استدعاءات الأدوات معطّلة افتراضيًا. ويفترض دليل الأمان بيئة محلية موثوقة، فلا تعرّضه لشبكة دون الإجراءات التي يذكرها.`,
         ],
@@ -2557,8 +2564,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**منح الوكيل وصولًا كاملًا في اليوم الأول.** ابدأ بمجلد تجريبي أو نسخة من ملفاتك وأبقِ الموافقات مفعّلة حتى تثق بالنتائج؛ يقول إخلاء المسؤولية في Abu إن الأوامر قد تتلف البيانات وإن المسؤولية على المستخدم.`,
           `**إيقاف الموافقات أو استخدام وضع الاستقلالية الكاملة على ملفات لا يمكنك تعويضها.** بعض التطبيقات تعمل دون سؤال افتراضيًا أو بحكم تصميمها: تقول وثائق DeerFlow إن موافقة استدعاءات الأدوات معطّلة حتى تفعّلها، وتقول وثائق ${reviewLink('dreamshift', 'ar')} إن وكلاءه يعملون دون طلبات أذونات.`,
-          `**افتراض أن العزل (sandbox) يحميك.** يختلف العزل باختلاف التطبيق ونظام التشغيل: يقول README الخاص بـAbu إن Windows لا يملك عزلًا يفرضه نظام التشغيل، ويقول سجل ${reviewLink('linger', 'ar')} إن وكلاءه يتصرفون بصلاحياتك لا داخل عزل.`,
-          `**ترك وكيل ذاتي الاستضافة مفتوحًا على شبكتك أو على الإنترنت.** يفترض دليل الأمان في DeerFlow بيئة محلية موثوقة ويقول إن حساب المسؤول يعادل تنفيذ الشيفرة على المضيف، وبحسب ملاحظات الأمان في Capka فإن Docker بلا صلاحيات الجذر أو gVisor وحدهما يمنعان أن يعني الهروب من الحاوية صلاحيات الجذر على المضيف.`,
+          `**افتراض أن العزل (sandbox) يحميك.** يختلف العزل باختلاف التطبيق ونظام التشغيل: يقول README الخاص بـAbu إن Windows لا يملك عزلًا يفرضه نظام التشغيل، وتقول [وثائق الأمان](https://heylinger.com/docs/security/data-and-privacy) الخاصة بـ${reviewLink('linger', 'ar')} إن وكلاءه يتصرفون بصلاحياتك على حاسوبك ويُقيَّدون بالموافقات لا بعزل.`,
+          `**ترك وكيل ذاتي الاستضافة مفتوحًا على شبكتك أو على الإنترنت.** يفترض دليل الأمان في DeerFlow بيئة محلية موثوقة ويقول إن حساب المسؤول يعادل تنفيذ الشيفرة على المضيف، وبحسب [ملاحظات الأمان](https://github.com/LyoSU/capka/blob/master/SECURITY.md) في Capka فإن تشغيل خدمة Docker بلا صلاحيات الجذر وحده يمنع أن يعني الهروب من الحاوية صلاحيات الجذر على المضيف.`,
           `**توقع أن ينجز نموذج محلي صغير مهمة طويلة.** يقول README الخاص بـAgenvoy إن النماذج المحلية الصغيرة تستدعي الأدوات بصورة غير موثوقة، ويقول README الخاص بـDeerFlow إنه يعمل أفضل مع نماذج ذات سياق طويل واستدعاء موثوق للأدوات؛ فجرّب مهمة صغيرة أولًا.`,
         ],
       },
@@ -2573,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `كيف أتعامل مع مفاتيح API لوكيل ذكاء اصطناعي محلي؟`, a: `حيثما يسمح المزوّد، استخدم مفتاحًا منفصلًا بحد إنفاق لكل وكيل، ولا تلصق مفتاحًا يحمي خدمات أخرى أيضًا. يقول README الخاص بـAgenvoy إن المفاتيح تُحفظ في سلسلة مفاتيح نظام التشغيل، وتقول سياسة الخصوصية في Kruvo إن مفاتيح النماذج تبقى في مخزن محلي على حاسوبك؛ وهذه أقوال الجهات المطوّرة ولم تتحقق منها PromptQuorum. ويظل النموذج المستضاف يتلقى النص، وأحيانًا لقطات الشاشة، التي ترسلها إليه.` },
           { q: `هل أستطيع تشغيل وكيل ذكاء اصطناعي محلي على خادمي، وما العتاد الذي يحتاجه؟`, a: `نعم: يعمل Agent Zero وDeerFlow داخل Docker، ويحتاج Capka إلى خادم Linux مع Docker، ويعمل Agenvoy كملف تنفيذي واحد على macOS أو Linux. لا تذكر معظم الخيارات حدًا أدنى ثابتًا لأن النموذج الذي تختاره هو الذي يحدده؛ وتذكر وثائق DeerFlow وCapka أحجام الخوادم. وإذا ربطت نموذجًا مستضافًا بمفتاحك الخاص فإن عمل النموذج ينتقل إلى ذلك المزوّد.` },
           { q: `هل يرسل وكيل الذكاء الاصطناعي المحلي بياناتي إلى مكان ما؟`, a: `قد يفعل. يعرض عمود التشغيل «محلي» أو «هجين»؛ ومن بين الخيارات يُصنَّف Local by Base Compute وحده «محليًا»، ومع ذلك يقدّم نماذج سحابية اختيارية وبحثًا في الويب يمر عبر طرف ثالث. وقد يستخدم الوكيل الهجين نموذجًا مستضافًا يتلقى النص الذي ترسله، كما يرسل البحث في الويب وقنوات المحادثة والحسابات المربوطة بيانات إلى تلك الخدمات؛ فاقرأ قسم البيانات في مراجعة التطبيق قبل ربط ملفات حقيقية.` },
-          { q: `هل تكلّف وكلاء الذكاء الاصطناعي المحلي مالًا، وهل تربح PromptQuorum من هذه الروابط؟`, a: `سبعة من الخيارات الثمانية مجانية أو مجانية للبدء بحسب سجلاتها، ولا يعلن Local by Base Compute عن سعر، وتقول جهته المطوّرة إنه بلا رسوم لكل رمز. النموذج المستضاف يُحاسَب بحسب الاستخدام والخادم له تكلفة، ويقدّم Kruvo وEigent وAbu خططًا أو إصدارات مدفوعة بشكل منفصل. ليست لدى PromptQuorum علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة وقت كتابتها، ولا يدرّ أي رابط هنا عمولة.` },
+          { q: `هل تكلّف وكلاء الذكاء الاصطناعي المحلي مالًا، وهل تربح PromptQuorum من هذه الروابط؟`, a: `تعرض الخيارات الثمانية كلها سعرًا مجانيًا أو مجانيًا للبدء في البيانات أسفل كل خيار. وبحسب الجهة المطوّرة لـKruvo فالتطبيق المحلي مجاني، وبحسب الجهة المطوّرة لـLocal by Base Compute لا حساب ولا رسوم لكل رمز، والستة الباقية بتراخيص مفتوحة المصدر (MIT أو Apache-2.0 أو AGPL-3.0). النموذج المستضاف يُحاسَب بحسب الاستخدام والخادم له تكلفة، ويقدّم Kruvo وEigent خططًا مدفوعة، بينما يذكر README الخاص بـAbu أن نسخة Enterprise تتطلب ترخيصًا. ليست لدى PromptQuorum علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة وقت كتابتها، ولا يدرّ أي رابط هنا عمولة.` },
         ],
       },
       sources: {
@@ -2581,6 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `المصادر`,
         items: [
           `الموقع الرسمي لكل تطبيق أو ملف README أو ملاحظات الأمان أو صفحة الإصدارات، المرتبطة من مراجعته في PromptQuorum.`,
+          `الصفحات الأولية المذكورة في الخيارات والأخطاء: [صفحة تنزيل Kruvo](https://kruvo.ai/download)، و[ملاحظات إصدار Local by Base Compute](https://github.com/basecompute/local-releases/releases/tag/v0.2.1)، و[دليل البدء في Agent Zero](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md)، و[ملف الإعداد النموذجي في DeerFlow](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml)، و[ملاحظات الأمان في Capka](https://github.com/LyoSU/capka/blob/master/SECURITY.md)، و[وثائق الأمان في Linger](https://heylinger.com/docs/security/data-and-privacy).`,
           `[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/ar/directory): السجلات التي تقرأ منها هذه الصفحة.`,
         ],
       },
@@ -2637,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: `로컬 AI 에이전트 추천 8선: 작업과 자동화용 앱`,
     intro: `앱 8종이 내 컴퓨터나 서버에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 대부분의 방식을 다룹니다. ${reviewLink('kruvo', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('eigent', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('agenvoy', 'ko')}, ${reviewLink('agent-zero', 'ko')}, ${reviewLink('capka', 'ko')}, ${reviewLink('deerflow', 'ko')}입니다. 이 목록은 어떤 앱을 고를지, 어디서 실행되는지, 에이전트가 스스로 얼마나 할 수 있는지를 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
     metaDescription: `내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 8종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.`,
-    twitterDescription: `어떤 로컬 AI 에이전트를 고를까요? 내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 앱 8종을 플랫폼, 가격, 라이선스, 승인과 샌드박스 정보와 함께 정리했습니다.`,
+    twitterDescription: `어떤 로컬 AI 에이전트를 고를까요? 내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 앱 8종을 플랫폼, 가격, 라이선스, 개발사가 문서로 밝힌 승인과 샌드박스 동작과 함께 정리했습니다.`,
     audience: `내 컴퓨터나 서버에서 여러 단계 작업을 직접 처리하는 에이전트를 원하고, 각 에이전트가 무엇에 접근하는지 알고 싶은 분`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2654,14 +2662,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**대부분의 분께는 실행 전에 확인을 구하는 데스크톱 에이전트를 권합니다. Windows, macOS, Linux에서는 Kruvo, Mac이나 Windows PC에서 오픈소스를 원하시면 Abu입니다. 여러 에이전트가 팀으로 일하려면 Eigent, 내 컴퓨터에서 오픈 모델을 돌리려면 Local by Base Compute, 서버나 터미널에서 돌리려면 Agent Zero, Capka, DeerFlow, Agenvoy를 고르십시오.**`,
+    leadAnswerBlock: `**대부분의 분께는 실행 전에 확인을 구하는 데스크톱 에이전트를 권합니다. Windows, macOS, Linux에서는 Kruvo, 오픈소스를 원하시면 Abu입니다. 팀 구성은 Eigent, 오픈 모델은 Local by Base Compute, 서버나 터미널은 Agent Zero, Capka, DeerFlow, Agenvoy를 고르십시오. 제작사 문서에 근거한 내용이며, PromptQuorum은 이 에이전트들을 실행하지 않았습니다.**`,
     quickAnswerTop: {
       ko: {
         question: `가장 좋은 로컬 AI 에이전트는 무엇입니까?`,
         answer: `에이전트를 어디서 실행하고 스스로 얼마나 하게 할지에 따라 달라집니다. Kruvo와 Abu는 먼저 확인을 구하는 데스크톱 선택지이고, Eigent는 작업을 여러 에이전트에 나누며, Local by Base Compute는 내 컴퓨터에서 오픈 모델을 실행합니다. Agent Zero, Capka, DeerFlow, Agenvoy는 서버나 터미널에서 실행됩니다.`,
         bullets: [
           `먼저 확인을 구하는 데스크톱 에이전트: Windows, macOS, Linux의 Kruvo(무료로 시작, 비공개 소스), Mac과 Windows의 Abu(무료 앱, Apache-2.0).`,
-          `에이전트 팀: Eigent(무료로 시작, Apache-2.0). 내 컴퓨터의 오픈 모델: Local by Base Compute(가격 미표기, 비공개 소스).`,
+          `에이전트 팀: Eigent(무료로 시작, Apache-2.0). 내 컴퓨터의 오픈 모델: Local by Base Compute(비공개 소스, 개발사에 따르면 계정 불필요, 토큰당 비용 없음).`,
           `서버나 터미널: Agent Zero(무료, MIT), Capka(무료, AGPL-3.0), DeerFlow(무료, MIT), Agenvoy(무료, AGPL-3.0).`,
           `에이전트는 명령을 실행하고 파일을 바꿀 수 있으므로 테스트 폴더 하나에서 시작하고, 먼저 각 앱의 승인과 샌드박스 설정을 읽으십시오.`,
         ],
@@ -2723,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Kruvo는 무료로 시작할 수 있는 비공개 소스 데스크톱 앱으로, 사용자가 고른 폴더에서 일하며 민감한 작업 전에 승인을 요청합니다.** Windows, macOS, Linux에서 실행되고 직접 가진 제공업체 키나 Ollama를 연결합니다. 개발사에 따르면 로컬 앱은 무료이며 Kruvo 계정이 필요 없습니다. GitHub, Slack, Gmail 같은 도구와도 연결되고, 앱이 열려 있는 동안 예약된 로컬 자동화를 실행할 수 있습니다.`,
           `${factsLine('kruvo', 'ko', LABELS.ko)}`,
-          `오픈소스 코드가 필요하면 건너뛰십시오. 소스는 비공개 저장소에 있습니다. 리뷰에 따르면 Windows 설치 파일은 코드 서명이 없고 Mac 빌드는 공증되지 않았으므로 설치할 때 보안 경고가 나올 수 있습니다.`,
+          `오픈소스 코드가 필요하면 건너뛰십시오. 개발사의 [릴리스 저장소](https://github.com/pvaz/kruvo-releases)에 따르면 제품 소스는 비공개 저장소에 있습니다. 개발사의 [다운로드 페이지](https://kruvo.ai/download)에 따르면 Windows 설치 파일은 코드 서명이 없고 macOS 빌드는 공증되지 않았으므로 설치할 때 시스템에서 보안 경고가 나올 수 있습니다.`,
         ],
       },
       pick_abu: {
@@ -2732,7 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Abu는 macOS와 Windows용 무료 Apache-2.0 데스크톱 에이전트로, 작업을 계획하고 파일을 읽고 명령을 실행해 결과를 씁니다.** Ollama, 클라우드 제공업체, 호환되는 사용자 지정 엔드포인트를 연결합니다. README는 권한 모드 세 가지를 나열하며, 기본값은 Request Approval이고 Full Autonomy는 거의 모든 것을 묻지 않고 실행합니다.`,
           `${factsLine('abu', 'ko', LABELS.ko)}`,
-          `Windows에서 명령을 폴더 안으로 제한해야 한다면 건너뛰십시오. README에 따르면 macOS에는 샌드박스가 있지만 Windows에는 운영체제가 강제하는 샌드박스가 없습니다. 면책 조항에 따르면 개인 개발자의 프로젝트이며, 엔터프라이즈 에디션은 따로 판매됩니다.`,
+          `Windows에서 명령을 폴더 안으로 제한해야 한다면 건너뛰십시오. README에 따르면 macOS에는 샌드박스가 있지만 Windows에는 운영체제가 강제하는 샌드박스가 없습니다. 면책 조항에 따르면 개인 개발자의 프로젝트이며, README에 따르면 엔터프라이즈 에디션에는 라이선스가 필요합니다.`,
         ],
       },
       pick_eigent: {
@@ -2750,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Local은 매니저와 에이전트 팀이 있는 비공개 소스 데스크톱 앱으로, 개발사에 따르면 에이전트들이 내 컴퓨터에서 오픈 모델을 실행합니다.** 자체 추론 서버를 설치하고 메모리에 맞는 모델을 추천하며, 앱을 항상 실행하도록 설정하지 않는 한 각 에이전트는 실행 전에 확인을 구합니다. Apple silicon Mac, Windows x64, Linux에서 실행되며, 개발사는 계정이 필요 없고 토큰당 요금이 없다고 밝힙니다.`,
           `${factsLine('local-by-base-compute', 'ko', LABELS.ko)}`,
-          `오픈소스 코드나 성숙한 프로젝트를 원하면 건너뛰십시오. 앱은 비공개 소스이고 리뷰 당시 0.x 버전이었습니다. 웹 검색은 제3자를 거치고 클라우드 모델은 선택 사항이므로 일부 요청은 컴퓨터 밖으로 나갈 수 있으며, Mac Mail과 캘린더 같은 일부 커넥터는 Mac 전용입니다.`,
+          `오픈소스 코드나 성숙한 프로젝트를 원하면 건너뛰십시오. 앱은 라이선스 파일이 없는 [릴리스 전용 GitHub 저장소](https://github.com/basecompute/local-releases)에서 배포되므로 디렉터리는 이를 비공개 소스로 분류하며, 릴리스 노트에 따르면 버전은 1.0 미만입니다. [FAQ](https://www.basecompute.co/local)에 따르면 웹 검색은 제3자 서비스를 거치고 클라우드 모델은 선택 사항이므로 일부 요청은 컴퓨터 밖으로 나갈 수 있으며, [릴리스 노트](https://github.com/basecompute/local-releases/releases/tag/v0.2.1)에 따르면 Mac의 Mail, 캘린더, 메모, 미리 알림 커넥터는 Linux와 Windows에서는 아직 사용할 수 없습니다.`,
         ],
       },
       pick_agenvoy: {
@@ -2766,25 +2774,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-agent-zero',
         title: `${toolOf('agent-zero').name}: 자체 Linux 데스크톱이 있는 자체 호스팅 에이전트`,
         content: [
-          `**Agent Zero는 무료 MIT 라이선스 에이전트로, Docker 컨테이너 안에서 실행되며 자체 Linux 데스크톱과 직접 조작할 수 있는 브라우저를 갖습니다.** 하위 에이전트에 작업을 넘길 수 있고, 프로젝트는 Docker 설정을 대신해 주는 macOS, Windows, Linux용 런처 앱을 제공합니다. 디렉터리 기록은 Ollama, LM Studio, llama.cpp를 함께 쓸 수 있는 모델로 나열합니다.`,
+          `**Agent Zero는 무료 MIT 라이선스 에이전트로, Docker 컨테이너 안에서 실행되며 자체 Linux 데스크톱과 직접 조작할 수 있는 브라우저를 갖습니다.** 하위 에이전트에 작업을 넘길 수 있고, [README](https://github.com/agent0ai/agent-zero)에 따르면 Docker 설정을 안내하는 macOS, Windows, Linux용 런처 앱이 있습니다. README는 제공업체의 API 키, AI 계정 또는 로컬 모델 서버가 필요하다고 설명합니다.`,
           `${factsLine('agent-zero', 'ko', LABELS.ko)}`,
-          `Docker를 쓰고 싶지 않거나 내 파일에서 직접 작업하는 앱을 원하면 건너뛰십시오. 기본적으로 에이전트는 컨테이너 안에서 일하며, 선택 사항인 커넥터가 실제 파일과 셸을 연결합니다. 무언가가 컴퓨터 밖으로 나가는지는 설정한 모델에 달려 있습니다.`,
+          `Docker를 쓰고 싶지 않거나 내 파일에서 직접 작업하는 앱을 원하면 건너뛰십시오. [빠른 시작](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md)에 따르면 에이전트는 보통 컨테이너 안에서 일하며, 호스트 파일에 접근하게 하는 선택적 방법도 안내되어 있습니다. 무언가가 컴퓨터 밖으로 나가는지는 설정한 모델에 달려 있습니다.`,
         ],
       },
       pick_capka: {
         id: 'pick-capka',
         title: `${toolOf('capka').name}: 완성된 파일을 돌려주는 자체 호스팅 에이전트`,
         content: [
-          `**Capka는 무료 AGPL-3.0 에이전트로, 직접 운영하는 Linux 서버에 설치해 파일을 첨부하고 원하는 결과를 설명하면 문서를 돌려받습니다.** 채팅이나 프로젝트마다 샌드박스가 따로 있으며, 보안 문서에 따르면 관리자가 켜기 전까지 샌드박스는 인터넷에 접근하지 못합니다. Ollama, OpenRouter, Anthropic, OpenAI 호환 엔드포인트와 연동됩니다.`,
+          `**Capka는 무료 AGPL-3.0 에이전트로, 직접 운영하는 Linux 서버에 설치해 파일을 첨부하고 원하는 결과를 설명하면 문서를 돌려받습니다.** 채팅이나 프로젝트마다 샌드박스가 따로 있으며, [보안 문서](https://github.com/LyoSU/capka/blob/master/SECURITY.md)에 따르면 관리자가 켜기 전까지 샌드박스는 네트워크에 접근하지 못합니다. Ollama, OpenRouter, Anthropic, OpenAI 호환 엔드포인트와 연동됩니다.`,
           `${factsLine('capka', 'ko', LABELS.ko)}`,
-          `데스크톱이나 휴대폰 앱을 원하면 건너뛰십시오. Docker가 있는 Linux 서버에 설치하는 웹 앱입니다. 1인 프로젝트이며, 보안 문서에 따르면 컨테이너 탈출이 호스트의 루트 권한으로 이어지지 않게 막는 것은 루트리스 Docker나 gVisor뿐입니다.`,
+          `데스크톱이나 휴대폰 앱을 원하면 건너뛰십시오. Docker가 있는 Linux 서버에 설치하는 웹 앱입니다. 개발사의 [사이트](https://capka.app)에 따르면 1인 오픈소스 프로젝트이며, 보안 문서에 따르면 컨테이너 탈출이 호스트의 루트 권한으로 이어지지 않게 막는 것은 루트리스로 실행한 Docker 데몬뿐입니다.`,
         ],
       },
       pick_deerflow: {
         id: 'pick-deerflow',
         title: `${toolOf('deerflow').name}: 하위 에이전트로 긴 작업을 처리하는 하니스`,
         content: [
-          `**DeerFlow는 무료 MIT 라이선스의 자체 호스팅 작업 공간으로, 리드 에이전트가 긴 작업을 하위 에이전트에 나누고 하위 에이전트는 샌드박스에서 검색하고 파일을 쓰고 코드를 실행합니다.** 내 컴퓨터나 서버에서 Docker로 실행하고 브라우저로 엽니다. OpenAI 호환 API 뒤의 모든 모델과 연동되며, 디렉터리 기록은 Ollama와 vLLM을 나열합니다.`,
+          `**DeerFlow는 무료 MIT 라이선스의 자체 호스팅 작업 공간으로, 리드 에이전트가 긴 작업을 하위 에이전트에 나누고 하위 에이전트는 샌드박스에서 검색하고 파일을 쓰고 코드를 실행합니다.** 내 컴퓨터나 서버에서 Docker로 실행하고 브라우저로 엽니다. README에 따르면 OpenAI 호환 API 뒤의 모든 모델과 연동되며, [예시 설정](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml)에는 Ollama와 vLLM 항목이 있습니다.`,
           `${factsLine('deerflow', 'ko', LABELS.ko)}`,
           `빠른 데스크톱 설치나 처음부터 켜져 있는 승인을 원하면 건너뛰십시오. 설정은 개발자의 일이고, 문서에 따르면 도구 호출 승인은 기본으로 꺼져 있습니다. 보안 가이드는 신뢰할 수 있는 로컬 환경을 전제하므로, 나열된 조치 없이 네트워크에 노출하지 마십시오.`,
         ],
@@ -2829,8 +2837,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**첫날부터 에이전트에게 전체 접근 권한을 주는 것.** 테스트 폴더 하나나 파일 사본으로 시작하고, 결과를 신뢰할 때까지 승인을 켜 두십시오. Abu의 면책 조항은 명령이 데이터를 손상시킬 수 있으며 책임은 사용자에게 있다고 밝힙니다.`,
           `**대체할 수 없는 파일에서 승인을 끄거나 완전 자율 모드를 쓰는 것.** 기본값이나 설계상 묻지 않고 실행되는 앱이 있습니다. DeerFlow 문서는 도구 승인이 켜기 전까지 꺼져 있다고 하고, ${reviewLink('dreamshift', 'ko')} 문서는 에이전트가 권한 확인 없이 실행된다고 합니다.`,
-          `**샌드박스가 보호해 준다고 믿는 것.** 샌드박스는 앱과 운영체제에 따라 다릅니다. Abu의 README는 Windows에 운영체제가 강제하는 샌드박스가 없다고 하고, ${reviewLink('linger', 'ko')}의 기록은 에이전트가 샌드박스 안이 아니라 사용자의 권한으로 동작한다고 합니다.`,
-          `**자체 호스팅 에이전트를 네트워크나 인터넷에 열어 두는 것.** DeerFlow의 보안 가이드는 신뢰할 수 있는 로컬 환경을 전제하고 관리자 계정이 호스트에서 코드를 실행하는 것과 같다고 하며, Capka의 보안 문서는 컨테이너 탈출이 호스트의 루트 권한으로 이어지지 않게 막는 것은 루트리스 Docker나 gVisor뿐이라고 합니다.`,
+          `**샌드박스가 보호해 준다고 믿는 것.** 샌드박스는 앱과 운영체제에 따라 다릅니다. Abu의 README는 Windows에 운영체제가 강제하는 샌드박스가 없다고 하고, ${reviewLink('linger', 'ko')}의 [보안 문서](https://heylinger.com/docs/security/data-and-privacy)는 에이전트가 사용자의 컴퓨터에서 사용자의 권한으로 동작하며 샌드박스가 아니라 승인으로 제한된다고 합니다.`,
+          `**자체 호스팅 에이전트를 네트워크나 인터넷에 열어 두는 것.** DeerFlow의 보안 가이드는 신뢰할 수 있는 로컬 환경을 전제하고 관리자 계정이 호스트에서 코드를 실행하는 것과 같다고 하며, Capka의 [보안 문서](https://github.com/LyoSU/capka/blob/master/SECURITY.md)는 컨테이너 탈출이 호스트의 루트 권한으로 이어지지 않게 막는 것은 루트리스로 실행한 Docker 데몬뿐이라고 합니다.`,
           `**작은 로컬 모델이 긴 작업을 끝내리라 기대하는 것.** Agenvoy의 README는 작은 로컬 모델이 도구를 불안정하게 호출한다고 하고, DeerFlow의 README는 긴 컨텍스트와 안정적인 도구 사용을 갖춘 모델에서 가장 잘 작동한다고 합니다. 먼저 작은 작업으로 시험하십시오.`,
         ],
       },
@@ -2845,7 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `로컬 AI 에이전트의 API 키는 어떻게 다뤄야 합니까?`, a: `제공업체가 허용하면 에이전트마다 사용 한도를 건 별도 키를 쓰고, 다른 서비스도 보호하는 키는 붙여 넣지 마십시오. Agenvoy의 README는 키가 운영체제 키체인에 저장된다고 하고, Kruvo의 개인정보 처리방침은 모델 키가 내 컴퓨터의 로컬 저장소에 남는다고 합니다. 이는 개발사의 설명이며 PromptQuorum이 확인하지 않았습니다. 호스팅 모델은 여전히 사용자가 보내는 텍스트와 때로는 스크린샷을 받습니다.` },
           { q: `내 서버에서 로컬 AI 에이전트를 실행할 수 있습니까? 어떤 하드웨어가 필요합니까?`, a: `네. Agent Zero와 DeerFlow는 Docker에서 실행되고, Capka는 Docker가 있는 Linux 서버가 필요하며, Agenvoy는 macOS나 Linux에서 바이너리 하나로 실행됩니다. 고른 모델이 사양을 정하므로 추천 항목 대부분은 고정된 최소 사양을 밝히지 않으며, DeerFlow와 Capka 문서는 서버 크기를 안내합니다. 자체 키로 호스팅 모델을 연결하면 모델 작업은 그 제공업체로 넘어갑니다.` },
           { q: `로컬 AI 에이전트가 내 데이터를 어딘가로 보냅니까?`, a: `보낼 수 있습니다. 실행 방식 열에 로컬 또는 하이브리드가 표시되며, 추천 항목 중 로컬로 분류된 것은 Local by Base Compute뿐이지만 이 앱도 선택 사항인 클라우드 모델과 제3자를 거치는 웹 검색을 제공합니다. 하이브리드 에이전트는 보내는 텍스트를 받는 호스팅 모델을 쓸 수 있고, 웹 검색, 채팅 채널, 연결된 계정도 해당 서비스로 데이터를 보내므로 실제 파일을 연결하기 전에 앱 리뷰의 데이터 항목을 읽으십시오.` },
-          { q: `로컬 AI 에이전트는 비용이 듭니까? PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `기록에 따르면 추천 8종 중 7종은 무료이거나 무료로 시작하며, Local by Base Compute는 가격을 밝히지 않았고 개발사는 토큰당 요금이 없다고 합니다. 호스팅 모델은 사용량만큼 과금되고 서버에도 비용이 들며, Kruvo, Eigent, Abu는 유료 플랜이나 에디션을 따로 제공합니다. 작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 이곳의 어떤 링크로도 수수료를 받지 않습니다.` },
+          { q: `로컬 AI 에이전트는 비용이 듭니까? PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `추천 8종 모두 각 추천 아래 정보에서 가격이 무료 또는 무료로 시작으로 표시됩니다. Kruvo 개발사는 로컬 앱이 무료라고 하고, Local by Base Compute 개발사는 계정이 필요 없고 토큰당 비용이 없다고 하며, 나머지 6종은 오픈소스 라이선스(MIT, Apache-2.0 또는 AGPL-3.0)를 따릅니다. 호스팅 모델은 사용량만큼 과금되고 서버에도 비용이 들며, Kruvo와 Eigent는 유료 플랜을 제공하며, Abu의 README는 엔터프라이즈 에디션에 라이선스가 필요하다고 밝힙니다. 작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 이곳의 어떤 링크로도 수수료를 받지 않습니다.` },
         ],
       },
       sources: {
@@ -2853,6 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `출처`,
         items: [
           `각 앱의 공식 웹사이트, README, 보안 문서, 릴리스 페이지(PromptQuorum 리뷰에서 연결).`,
+          `추천과 흔한 실수에서 인용한 1차 페이지: [Kruvo 다운로드 페이지](https://kruvo.ai/download), [Local by Base Compute 릴리스 노트](https://github.com/basecompute/local-releases/releases/tag/v0.2.1), [Agent Zero 빠른 시작](https://github.com/agent0ai/agent-zero/blob/main/docs/quickstart.md), [DeerFlow 예시 설정](https://github.com/bytedance/deer-flow/blob/main/config.example.yaml), [Capka 보안 문서](https://github.com/LyoSU/capka/blob/master/SECURITY.md), [Linger 보안 문서](https://heylinger.com/docs/security/data-and-privacy).`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽는 기록.`,
         ],
       },
