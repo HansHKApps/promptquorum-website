@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo Review: Distributed AI Inference Across Multiple Devices',
     seoTitle: 'exo AI Cluster Review: Run LLMs Across Several Macs',
-    intro: 'exo ([exolabs.net](https://exolabs.net), source code at [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) is a free, open-source framework, maintained by exo labs, that connects multiple everyday devices — primarily Apple Silicon Macs, with CPU-only Linux support — into a single distributed inference cluster, so you can run models too large for any one machine by splitting them across the hardware you already own. This review is the companion piece to exo\'s entry in the [Local LLM Software Directory](https://www.promptquorum.com/directory) and covers how exo\'s clustering actually works, its license, supported platforms and model formats, and where it sits next to other distributed and cluster-inference tools such as [GPUStack](https://gpustack.ai), [llama.cpp\'s RPC backend](/power-local-llm/llama-cpp-explained), and [Petals](https://github.com/bigscience-workshop/petals).',
+    intro: 'exo ([exolabs.net](https://exolabs.net), source code at [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) is a free, open-source framework, maintained by exo labs, that connects multiple everyday devices — primarily Apple Silicon Macs, with CPU-only Linux support — into a single distributed inference cluster, so you can run models too large for any one machine by splitting them across the hardware you already own. Macs cluster with Macs and Linux machines with Linux machines; the two do not join one cluster. This review is the companion piece to exo\'s entry in the [Local LLM Software Directory](https://www.promptquorum.com/directory) and covers how exo\'s clustering actually works, its license, supported platforms and model formats, and where it sits next to other distributed and cluster-inference tools such as [GPUStack](https://gpustack.ai), [llama.cpp\'s RPC backend](/power-local-llm/llama-cpp-explained), and [Petals](https://github.com/bigscience-workshop/petals).',
     metaDescription: 'exo is a free, open-source tool from exo labs that joins several Apple Silicon Macs into one AI cluster. Setup, Linux and Windows support, and limits.',
     readTime: '11 min read',
     targetKeywords: [
@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       'run large models across multiple Macs',
     ],
-    leadAnswerBlock: '**exo is a free, open-source (Apache-2.0 licensed) framework that connects multiple devices — primarily Apple Silicon Macs, with CPU-only Linux support today — into a single distributed inference cluster, automatically discovering the other devices on the network and splitting a large model\'s layers across all of them so it can run models too big for any one machine.** It uses [MLX](https://github.com/ml-explore/mlx), Apple\'s array-computing framework, as its inference backend and for cross-device communication, adds tensor parallelism for a further speedup on top of that sharding, and — on Macs with Thunderbolt 5 running macOS 26.2 or later — supports RDMA over Thunderbolt for lower-latency links between cluster members. exo exposes OpenAI Chat Completions, OpenAI Responses, Claude Messages, and Ollama-compatible APIs, so most existing local-AI clients can point at an exo cluster without changes.',
+    leadAnswerBlock: '**exo is a free, open-source (Apache-2.0 licensed) framework that connects multiple devices — primarily Apple Silicon Macs, with CPU-only Linux support today — into a single distributed inference cluster, automatically discovering the other devices on the network and splitting a large model\'s layers across all of them so it can run models too big for any one machine. Macs cluster with Macs and Linux machines with Linux machines; the two do not join one cluster.** It uses [MLX](https://github.com/ml-explore/mlx), Apple\'s array-computing framework, as its inference backend and for cross-device communication, adds tensor parallelism for a further speedup on top of that sharding, and — on Macs with Thunderbolt 5 running macOS 26.2 or later — supports RDMA over Thunderbolt for lower-latency links between cluster members. exo exposes OpenAI Chat Completions, OpenAI Responses, Claude Messages, and Ollama-compatible APIs, so most existing local-AI clients can point at an exo cluster without changes.',
     quickAnswerTop: {
       en: {
         question: 'What is exo and how does it let you run large AI models on multiple devices?',
@@ -76,8 +76,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo is a free, open-source (Apache-2.0) framework that pools multiple Apple Silicon Macs — and, with CPU-only support, Linux machines — into a single distributed inference cluster, using automatic device discovery and topology-aware model sharding to run models too large for any single device.' },
-          { type: 'plain-terms', text: 'Instead of buying one very expensive machine with enough memory to load a huge model, or renting cloud GPU time, exo lets you connect several Macs (or Linux boxes) you already own over the network so they act as one larger computer, automatically splitting the model\'s layers across all of them.' },
+          { type: 'one-sentence', text: 'exo is a free, open-source (Apache-2.0) framework that pools multiple Apple Silicon Macs — and, with CPU-only support, Linux machines — into a single distributed inference cluster, using automatic device discovery and topology-aware model sharding to run models too large for any single device. Macs cluster with Macs and Linux machines with Linux machines; the two do not join one cluster.' },
+          { type: 'plain-terms', text: 'Instead of buying one very expensive machine with enough memory to load a huge model, or renting cloud GPU time, exo lets you connect several Macs (or Linux boxes) you already own over the network so they act as one larger computer, automatically splitting the model\'s layers across all of them. Macs cluster with Macs and Linux machines with Linux machines; the two do not join one cluster.' },
         ],
         items: [
           'Free, open-source, Apache-2.0 license, copyright Exo Technologies Ltd, per the repository\'s own [LICENSE file](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE) — verified 2026-09-12',
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Model loading', content: 'exo\'s own README documents loading custom models directly from the [Hugging Face Hub](https://huggingface.co), plus support for custom local model cards stored under `~/.local/share/exo/custom_model_cards/` on Linux (or the macOS equivalent). exo\'s own configuration docs list `EXO_ENABLE_IMAGE_MODELS` as a flag for enabling image-model support, off by default.' },
           { title: 'macOS platform tiers', content: 'exo\'s own [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) lists Apple Silicon Macs as "Tier 1" (tested and maintained) support, naming the Mac Studio M3 Ultra, Mac Mini M4 Pro, and MacBook Pro M5/M4 Max specifically as tested hardware. Apple has since released the Mac mini (M6/M5 Pro) and Mac Studio (M5 Max/M5 Ultra); check exo\'s PLATFORMS.md directly for its current tested-hardware list.' },
-          { title: 'Linux support', content: 'exo\'s own README and PLATFORMS.md are explicit that Linux currently runs on CPU only; GPU support (CUDA and Vulkan are both listed as planned, not shipped) is described as "under development," with Linux CUDA and CPU support both listed under exo\'s own "Planned — Tier 1" roadmap section as of this review.' },
+          { title: 'Linux support', content: 'exo\'s own README says Linux currently runs on CPU only, with GPU support "under development". The PLATFORMS.md roadmap lists Linux CUDA and Vulkan GPU support as planned, not shipped, as of this review.' },
           { title: 'Windows support', content: 'exo\'s own PLATFORMS.md lists Windows CUDA and Windows CPU support only under a "Longer term!" heading, separate from and after the near-term Linux roadmap items — Windows is not currently supported.' },
         ],
         note: 'Platform support on an actively developed project changes between releases — confirm current Linux/Windows status directly against [exo\'s PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) before planning a deployment around it.',
@@ -259,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — the full catalog of local AI tools this article belongs to, including exo\'s directory entry.',
-          '[llama.cpp Explained](/power-local-llm/llama-cpp-explained) — background on the GGUF-first inference engine whose experimental RPC backend is the closest same-project alternative to exo\'s clustering.',
+          '[llama.cpp Explained](/power-local-llm/llama-cpp-explained) — background on the GGUF-first inference engine whose experimental RPC backend is the closest llama.cpp alternative to exo\'s clustering.',
           '[MLX-LM Explained](/power-local-llm/mlx-lm-explained) — the single-device MLX inference library that exo builds distributed clustering on top of.',
           '[vLLM Explained](/power-local-llm/vllm-explained) — a production-grade, single/multi-GPU serving engine, a different scaling approach from exo\'s multi-device clustering.',
           '[Ollama Review](/power-local-llm/ollama-review) — a simpler, single-device local-LLM tool for anyone who does not need clustering at all.',
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo Review: Verteilte KI-Inferenz über mehrere Geräte',
     seoTitle: 'exo Cluster im Test: KI-Modelle auf mehreren Macs',
-    intro: 'exo ([exolabs.net](https://exolabs.net), Quellcode unter [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) ist ein kostenloses, quelloffenes Framework von exo labs, das mehrere alltägliche Geräte – vor allem Apple-Silicon-Macs, mit reiner CPU-Unterstützung unter Linux – zu einem verteilten Inferenz-Cluster verbindet, sodass Sie Modelle ausführen können, die für ein einzelnes Gerät zu groß sind, indem Sie sie auf bereits vorhandene Hardware aufteilen. Diese Review ist das Begleitstück zu exos Eintrag im [lokalen KI-Software-Verzeichnis](https://www.promptquorum.com/directory) und behandelt, wie exos Clustering tatsächlich funktioniert, welche Lizenz gilt, welche Plattformen und Modellformate unterstützt werden, und wo es sich im Vergleich zu anderen verteilten Cluster-Inferenz-Tools wie [GPUStack](https://gpustack.ai), [llama.cpps RPC-Backend](/de/power-local-llm/llama-cpp-explained) und [Petals](https://github.com/bigscience-workshop/petals) einordnet.',
+    intro: 'exo ([exolabs.net](https://exolabs.net), Quellcode unter [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) ist ein kostenloses, quelloffenes Framework von exo labs, das mehrere alltägliche Geräte – vor allem Apple-Silicon-Macs, mit reiner CPU-Unterstützung unter Linux – zu einem verteilten Inferenz-Cluster verbindet, sodass Sie Modelle ausführen können, die für ein einzelnes Gerät zu groß sind, indem Sie sie auf bereits vorhandene Hardware aufteilen. Macs bilden Cluster mit Macs, Linux-Rechner mit Linux-Rechnern; beide lassen sich nicht in einem Cluster mischen. Diese Review ist das Begleitstück zu exos Eintrag im [lokalen KI-Software-Verzeichnis](https://www.promptquorum.com/directory) und behandelt, wie exos Clustering tatsächlich funktioniert, welche Lizenz gilt, welche Plattformen und Modellformate unterstützt werden, und wo es sich im Vergleich zu anderen verteilten Cluster-Inferenz-Tools wie [GPUStack](https://gpustack.ai), [llama.cpps RPC-Backend](/de/power-local-llm/llama-cpp-explained) und [Petals](https://github.com/bigscience-workshop/petals) einordnet.',
     metaDescription: 'exo von exo labs verbindet mehrere Apple-Silicon-Macs kostenlos und quelloffen zu einem KI-Cluster. Einrichtung, Linux, Windows und Grenzen im Check.',
     readTime: '11 Min. Lesezeit',
     targetKeywords: [
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       'große Modelle auf mehreren Macs ausführen',
     ],
-    leadAnswerBlock: '**exo ist ein kostenloses, quelloffenes (Apache-2.0-lizenziertes) Framework, das mehrere Geräte – vor allem Apple-Silicon-Macs, aktuell mit reiner CPU-Unterstützung unter Linux – zu einem verteilten Inferenz-Cluster verbindet, indem es andere Geräte im Netzwerk automatisch erkennt und die Layer eines großen Modells auf alle verteilt, sodass Modelle laufen können, die für ein einzelnes Gerät zu groß wären.** Es nutzt [MLX](https://github.com/ml-explore/mlx), Apples Framework für Array-Berechnungen, sowohl als Inferenz-Backend als auch für die Kommunikation zwischen Geräten, ergänzt das Sharding um Tensor-Parallelismus für zusätzliche Geschwindigkeit und unterstützt auf Macs mit Thunderbolt 5 unter macOS 26.2 oder neuer RDMA über Thunderbolt für Verbindungen mit geringerer Latenz zwischen Cluster-Mitgliedern. exo stellt OpenAI-Chat-Completions-, OpenAI-Responses-, Claude-Messages- und Ollama-kompatible APIs bereit, sodass die meisten bestehenden lokalen KI-Clients ohne Änderungen auf einen exo-Cluster zeigen können.',
+    leadAnswerBlock: '**exo ist ein kostenloses, quelloffenes (Apache-2.0-lizenziertes) Framework, das mehrere Geräte – vor allem Apple-Silicon-Macs, aktuell mit reiner CPU-Unterstützung unter Linux – zu einem verteilten Inferenz-Cluster verbindet, indem es andere Geräte im Netzwerk automatisch erkennt und die Layer eines großen Modells auf alle verteilt, sodass Modelle laufen können, die für ein einzelnes Gerät zu groß wären. Macs bilden Cluster mit Macs, Linux-Rechner mit Linux-Rechnern; beide lassen sich nicht in einem Cluster mischen.** Es nutzt [MLX](https://github.com/ml-explore/mlx), Apples Framework für Array-Berechnungen, sowohl als Inferenz-Backend als auch für die Kommunikation zwischen Geräten, ergänzt das Sharding um Tensor-Parallelismus für zusätzliche Geschwindigkeit und unterstützt auf Macs mit Thunderbolt 5 unter macOS 26.2 oder neuer RDMA über Thunderbolt für Verbindungen mit geringerer Latenz zwischen Cluster-Mitgliedern. exo stellt OpenAI-Chat-Completions-, OpenAI-Responses-, Claude-Messages- und Ollama-kompatible APIs bereit, sodass die meisten bestehenden lokalen KI-Clients ohne Änderungen auf einen exo-Cluster zeigen können.',
     quickAnswerTop: {
       de: {
         question: 'Was ist exo, und wie lässt es große KI-Modelle auf mehreren Geräten laufen?',
@@ -325,8 +325,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kurzfassung — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo ist ein kostenloses, quelloffenes (Apache-2.0) Framework, das mehrere Apple-Silicon-Macs – und, mit reiner CPU-Unterstützung, Linux-Rechner – zu einem verteilten Inferenz-Cluster bündelt und dabei automatische Geräteerkennung sowie topologiebewusstes Model-Sharding nutzt, um Modelle auszuführen, die für ein einzelnes Gerät zu groß sind.' },
-          { type: 'plain-terms', text: 'Statt eine sehr teure Maschine mit genug Arbeitsspeicher für ein riesiges Modell zu kaufen oder Cloud-GPU-Zeit zu mieten, lässt exo Sie mehrere bereits vorhandene Macs (oder Linux-Rechner) über das Netzwerk verbinden, sodass sie wie ein größerer Computer agieren und die Layer des Modells automatisch auf alle verteilt werden.' },
+          { type: 'one-sentence', text: 'exo ist ein kostenloses, quelloffenes (Apache-2.0) Framework, das mehrere Apple-Silicon-Macs – und, mit reiner CPU-Unterstützung, Linux-Rechner – zu einem verteilten Inferenz-Cluster bündelt und dabei automatische Geräteerkennung sowie topologiebewusstes Model-Sharding nutzt, um Modelle auszuführen, die für ein einzelnes Gerät zu groß sind. Macs bilden Cluster mit Macs, Linux-Rechner mit Linux-Rechnern; beide lassen sich nicht in einem Cluster mischen.' },
+          { type: 'plain-terms', text: 'Statt eine sehr teure Maschine mit genug Arbeitsspeicher für ein riesiges Modell zu kaufen oder Cloud-GPU-Zeit zu mieten, lässt exo Sie mehrere bereits vorhandene Macs (oder Linux-Rechner) über das Netzwerk verbinden, sodass sie wie ein größerer Computer agieren und die Layer des Modells automatisch auf alle verteilt werden. Macs bilden Cluster mit Macs, Linux-Rechner mit Linux-Rechnern; beide lassen sich nicht in einem Cluster mischen.' },
         ],
         items: [
           'Kostenlos, quelloffen, Apache-2.0-Lizenz, Copyright Exo Technologies Ltd, laut der eigenen [LICENSE-Datei](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE) des Repositorys – geprüft am 12.09.2026',
@@ -398,7 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Modell-Loading', content: 'exos eigenes README dokumentiert das Laden eigener Modelle direkt vom [Hugging Face Hub](https://huggingface.co) sowie die Unterstützung eigener, lokal gespeicherter Model-Cards unter `~/.local/share/exo/custom_model_cards/` unter Linux (bzw. dem macOS-Äquivalent). exos eigene Konfigurationsdokumentation nennt `EXO_ENABLE_IMAGE_MODELS` als Flag zur Aktivierung von Bildmodell-Unterstützung, standardmäßig deaktiviert.' },
           { title: 'macOS-Plattform-Stufen', content: 'exos eigene [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) führt Apple-Silicon-Macs als „Tier 1"-Unterstützung (getestet und gepflegt), mit Mac Studio M3 Ultra, Mac Mini M4 Pro und MacBook Pro M5/M4 Max als konkret getestete Hardware. Apple hat inzwischen den Mac mini (M6/M5 Pro) und den Mac Studio (M5 Max/M5 Ultra) veröffentlicht; die aktuelle getestete Hardware-Liste steht direkt in exos PLATFORMS.md.' },
-          { title: 'Linux-Unterstützung', content: 'exos eigenes README und PLATFORMS.md stellen klar, dass Linux aktuell nur mit CPU läuft; GPU-Unterstützung (sowohl CUDA als auch Vulkan sind als geplant, nicht ausgeliefert gelistet) wird als „in Entwicklung" beschrieben, wobei Linux-CUDA- und CPU-Unterstützung zum Zeitpunkt dieser Review beide unter exos eigenem Roadmap-Abschnitt „Geplant – Tier 1" stehen.' },
+          { title: 'Linux-Unterstützung', content: 'Laut exos eigenem README läuft Linux aktuell nur mit CPU, die GPU-Unterstützung ist „in Entwicklung". Die Roadmap in PLATFORMS.md führt CUDA- und Vulkan-GPU-Unterstützung unter Linux zum Zeitpunkt dieser Review als geplant, nicht als ausgeliefert.' },
           { title: 'Windows-Unterstützung', content: 'exos eigene PLATFORMS.md führt Windows-CUDA- und Windows-CPU-Unterstützung nur unter einer Überschrift „Longer term!" – getrennt von und nach den kurzfristigen Linux-Roadmap-Punkten; Windows wird derzeit nicht unterstützt.' },
         ],
         note: 'Die Plattform-Unterstützung eines aktiv entwickelten Projekts ändert sich zwischen Releases – prüfen Sie den aktuellen Linux-/Windows-Status direkt in [exos PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md), bevor Sie ein Deployment darauf aufbauen.',
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Artikel',
         items: [
           '[Lokales KI-Software-Verzeichnis](https://www.promptquorum.com/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, inklusive exos Verzeichniseintrag.',
-          '[llama.cpp erklärt](/de/power-local-llm/llama-cpp-explained) — Hintergrund zur GGUF-first-Inferenz-Engine, deren experimentelles RPC-Backend die nächstliegende Alternative desselben Genres zu exos Clustering ist.',
+          '[llama.cpp erklärt](/de/power-local-llm/llama-cpp-explained) — Hintergrund zur GGUF-first-Inferenz-Engine, deren experimentelles RPC-Backend die nächstliegende llama.cpp-Alternative zu exos Clustering ist.',
           '[MLX-LM erklärt](/de/power-local-llm/mlx-lm-explained) — die Single-Device-MLX-Inferenzbibliothek, auf der exo sein verteiltes Clustering aufbaut.',
           '[vLLM erklärt](/de/power-local-llm/vllm-explained) — eine produktionsreife Single-/Multi-GPU-Serving-Engine, ein anderer Skalierungsansatz als exos Multi-Device-Clustering.',
           '[Ollama Review](/de/power-local-llm/ollama-review) — ein einfacheres Single-Device-Tool für lokale LLMs, für alle, die gar kein Clustering benötigen.',
@@ -529,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo Review : inférence IA distribuée sur plusieurs appareils',
     seoTitle: 'exo IA : un cluster pour vos LLM sur plusieurs Mac',
-    intro: 'exo ([exolabs.net](https://exolabs.net), code source sur [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) est un framework gratuit et open source, maintenu par exo labs, qui connecte plusieurs appareils du quotidien — principalement des Mac Apple Silicon, avec un support Linux limité au CPU — en un cluster d\'inférence distribué unique, afin d\'exécuter des modèles trop volumineux pour un seul appareil en les répartissant sur le matériel que vous possédez déjà. Cette review est le complément de l\'entrée d\'exo dans l\'[annuaire des logiciels d\'IA locale](https://www.promptquorum.com/directory) et couvre le fonctionnement réel du clustering d\'exo, sa licence, les plateformes et formats de modèles pris en charge, ainsi que sa place face à d\'autres outils d\'inférence distribuée/cluster comme [GPUStack](https://gpustack.ai), [le backend RPC de llama.cpp](/fr/power-local-llm/llama-cpp-explained) et [Petals](https://github.com/bigscience-workshop/petals).',
+    intro: 'exo ([exolabs.net](https://exolabs.net), code source sur [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) est un framework gratuit et open source, maintenu par exo labs, qui connecte plusieurs appareils du quotidien — principalement des Mac Apple Silicon, avec un support Linux limité au CPU — en un cluster d\'inférence distribué unique, afin d\'exécuter des modèles trop volumineux pour un seul appareil en les répartissant sur le matériel que vous possédez déjà. Les Mac forment un cluster avec des Mac, les machines Linux avec des machines Linux ; les deux ne rejoignent pas un même cluster. Cette review est le complément de l\'entrée d\'exo dans l\'[annuaire des logiciels d\'IA locale](https://www.promptquorum.com/directory) et couvre le fonctionnement réel du clustering d\'exo, sa licence, les plateformes et formats de modèles pris en charge, ainsi que sa place face à d\'autres outils d\'inférence distribuée/cluster comme [GPUStack](https://gpustack.ai), [le backend RPC de llama.cpp](/fr/power-local-llm/llama-cpp-explained) et [Petals](https://github.com/bigscience-workshop/petals).',
     metaDescription: 'exo, outil gratuit et open source d\'exo labs, réunit plusieurs Mac Apple Silicon en un cluster IA. Installation, Linux, Windows et limites à connaître.',
     readTime: '11 min de lecture',
     targetKeywords: [
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       'exécuter de grands modèles sur plusieurs Mac',
     ],
-    leadAnswerBlock: '**exo est un framework gratuit et open source (sous licence Apache-2.0) qui connecte plusieurs appareils — principalement des Mac Apple Silicon, avec aujourd\'hui un support Linux limité au CPU — en un cluster d\'inférence distribué unique, en découvrant automatiquement les autres appareils sur le réseau et en répartissant les couches d\'un grand modèle sur l\'ensemble d\'entre eux pour exécuter des modèles trop volumineux pour une seule machine.** Il utilise [MLX](https://github.com/ml-explore/mlx), le framework de calcul matriciel d\'Apple, comme backend d\'inférence et pour la communication entre appareils, ajoute du parallélisme tensoriel pour accélérer encore ce partitionnement et, sur les Mac équipés de Thunderbolt 5 sous macOS 26.2 ou ultérieur, prend en charge le RDMA sur Thunderbolt pour des liaisons à latence réduite entre les membres du cluster. exo expose des API compatibles OpenAI Chat Completions, OpenAI Responses, Claude Messages et Ollama, si bien que la plupart des clients IA locale existants peuvent pointer vers un cluster exo sans modification.',
+    leadAnswerBlock: '**exo est un framework gratuit et open source (sous licence Apache-2.0) qui connecte plusieurs appareils — principalement des Mac Apple Silicon, avec aujourd\'hui un support Linux limité au CPU — en un cluster d\'inférence distribué unique, en découvrant automatiquement les autres appareils sur le réseau et en répartissant les couches d\'un grand modèle sur l\'ensemble d\'entre eux pour exécuter des modèles trop volumineux pour une seule machine. Les Mac forment un cluster avec des Mac, les machines Linux avec des machines Linux ; les deux ne rejoignent pas un même cluster.** Il utilise [MLX](https://github.com/ml-explore/mlx), le framework de calcul matriciel d\'Apple, comme backend d\'inférence et pour la communication entre appareils, ajoute du parallélisme tensoriel pour accélérer encore ce partitionnement et, sur les Mac équipés de Thunderbolt 5 sous macOS 26.2 ou ultérieur, prend en charge le RDMA sur Thunderbolt pour des liaisons à latence réduite entre les membres du cluster. exo expose des API compatibles OpenAI Chat Completions, OpenAI Responses, Claude Messages et Ollama, si bien que la plupart des clients IA locale existants peuvent pointer vers un cluster exo sans modification.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'exo et comment permet-il d\'exécuter de grands modèles d\'IA sur plusieurs appareils ?',
@@ -574,8 +574,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Points clés — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo est un framework gratuit et open source (Apache-2.0) qui regroupe plusieurs Mac Apple Silicon — et, avec un support limité au CPU, des machines Linux — en un cluster d\'inférence distribué unique, en utilisant la découverte automatique des appareils et un sharding tenant compte de la topologie pour exécuter des modèles trop volumineux pour un seul appareil.' },
-          { type: 'plain-terms', text: 'Plutôt que d\'acheter une machine très coûteuse avec assez de mémoire pour charger un énorme modèle, ou de louer du temps de GPU dans le cloud, exo permet de connecter sur le réseau plusieurs Mac (ou machines Linux) déjà possédés pour qu\'ils agissent comme un ordinateur plus puissant, en répartissant automatiquement les couches du modèle sur l\'ensemble.' },
+          { type: 'one-sentence', text: 'exo est un framework gratuit et open source (Apache-2.0) qui regroupe plusieurs Mac Apple Silicon — et, avec un support limité au CPU, des machines Linux — en un cluster d\'inférence distribué unique, en utilisant la découverte automatique des appareils et un sharding tenant compte de la topologie pour exécuter des modèles trop volumineux pour un seul appareil. Les Mac forment un cluster avec des Mac, les machines Linux avec des machines Linux ; les deux ne rejoignent pas un même cluster.' },
+          { type: 'plain-terms', text: 'Plutôt que d\'acheter une machine très coûteuse avec assez de mémoire pour charger un énorme modèle, ou de louer du temps de GPU dans le cloud, exo permet de connecter sur le réseau plusieurs Mac (ou machines Linux) déjà possédés pour qu\'ils agissent comme un ordinateur plus puissant, en répartissant automatiquement les couches du modèle sur l\'ensemble. Les Mac forment un cluster avec des Mac, les machines Linux avec des machines Linux ; les deux ne rejoignent pas un même cluster.' },
         ],
         items: [
           'Gratuit, open source, licence Apache-2.0, copyright Exo Technologies Ltd, selon le [fichier LICENSE](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE) du dépôt — vérifié le 12/09/2026',
@@ -647,7 +647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Chargement des modèles', content: 'Le README d\'exo documente le chargement de modèles personnalisés directement depuis le [Hugging Face Hub](https://huggingface.co), ainsi que le support de fiches de modèles locales personnalisées stockées sous `~/.local/share/exo/custom_model_cards/` sous Linux (ou l\'équivalent macOS). La documentation de configuration d\'exo cite `EXO_ENABLE_IMAGE_MODELS` comme indicateur pour activer le support des modèles d\'image, désactivé par défaut.' },
           { title: 'Niveaux de plateforme macOS', content: 'Le [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) d\'exo classe les Mac Apple Silicon en support « Tier 1 » (testé et maintenu), citant spécifiquement le Mac Studio M3 Ultra, le Mac Mini M4 Pro et le MacBook Pro M5/M4 Max comme matériel testé. Apple a depuis lancé le Mac mini (M6/M5 Pro) et le Mac Studio (M5 Max/M5 Ultra) ; consultez directement le PLATFORMS.md d\'exo pour sa liste de matériel testé actuelle.' },
-          { title: 'Support Linux', content: 'Le README et le PLATFORMS.md d\'exo précisent explicitement que Linux fonctionne aujourd\'hui uniquement sur CPU ; le support GPU (CUDA et Vulkan sont tous deux listés comme prévus, non livrés) est décrit comme « en développement », le support Linux CUDA et CPU figurant tous deux dans la section feuille de route « Prévu — Tier 1 » d\'exo au moment de cette review.' },
+          { title: 'Support Linux', content: 'Selon le README d\'exo, Linux fonctionne aujourd\'hui uniquement sur CPU, le support GPU étant « en développement ». La feuille de route PLATFORMS.md liste le support GPU CUDA et Vulkan sous Linux comme prévu, non livré, au moment de cette review.' },
           { title: 'Support Windows', content: 'Le PLATFORMS.md d\'exo ne liste le support Windows CUDA et Windows CPU que sous un intitulé « Longer term! », séparé des éléments de feuille de route Linux à court terme et après eux — Windows n\'est actuellement pas pris en charge.' },
         ],
         note: 'Le support des plateformes d\'un projet activement développé évolue entre les versions — vérifiez le statut actuel de Linux/Windows directement dans le [PLATFORMS.md d\'exo](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) avant de planifier un déploiement en fonction.',
@@ -757,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[Annuaire des logiciels d\'IA locale](https://www.promptquorum.com/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, incluant l\'entrée d\'exo dans l\'annuaire.',
-          '[llama.cpp expliqué](/fr/power-local-llm/llama-cpp-explained) — contexte sur le moteur d\'inférence GGUF-first dont le backend RPC expérimental est l\'alternative la plus proche, du même genre de projet, au clustering d\'exo.',
+          '[llama.cpp expliqué](/fr/power-local-llm/llama-cpp-explained) — contexte sur le moteur d\'inférence GGUF-first dont le backend RPC expérimental est l\'alternative llama.cpp la plus proche au clustering d\'exo.',
           '[MLX-LM expliqué](/fr/power-local-llm/mlx-lm-explained) — la bibliothèque d\'inférence MLX mono-appareil sur laquelle exo construit son clustering distribué.',
           '[vLLM expliqué](/fr/power-local-llm/vllm-explained) — un moteur de service GPU mono/multi-GPU de qualité production, une approche de mise à l\'échelle différente du clustering multi-appareils d\'exo.',
           '[Ollama Review](/fr/power-local-llm/ollama-review) — un outil LLM local mono-appareil plus simple, pour ceux qui n\'ont pas du tout besoin de clustering.',
@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo Review: inferencia de IA distribuida en múltiples dispositivos',
     seoTitle: 'exo IA: clúster para ejecutar LLM en varios equipos Mac',
-    intro: 'exo ([exolabs.net](https://exolabs.net), código fuente en [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) es un framework gratuito y de código abierto, mantenido por exo labs, que conecta varios dispositivos cotidianos — principalmente Mac Apple Silicon, con soporte de Linux limitado a CPU — en un único clúster de inferencia distribuida, para poder ejecutar modelos demasiado grandes para un solo equipo repartiéndolos entre el hardware que ya posee. Esta review es el complemento de la entrada de exo en el [directorio de software de IA local](https://www.promptquorum.com/directory) y cubre cómo funciona realmente el clustering de exo, su licencia, las plataformas y formatos de modelo compatibles, y dónde se ubica junto a otras herramientas de inferencia distribuida/en clúster como [GPUStack](https://gpustack.ai), [el backend RPC de llama.cpp](/es/power-local-llm/llama-cpp-explained) y [Petals](https://github.com/bigscience-workshop/petals).',
+    intro: 'exo ([exolabs.net](https://exolabs.net), código fuente en [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) es un framework gratuito y de código abierto, mantenido por exo labs, que conecta varios dispositivos cotidianos — principalmente Mac Apple Silicon, con soporte de Linux limitado a CPU — en un único clúster de inferencia distribuida, para poder ejecutar modelos demasiado grandes para un solo equipo repartiéndolos entre el hardware que ya posee. Los Mac forman clúster con otros Mac y las máquinas Linux con otras máquinas Linux; no se mezclan en un mismo clúster. Esta review es el complemento de la entrada de exo en el [directorio de software de IA local](https://www.promptquorum.com/directory) y cubre cómo funciona realmente el clustering de exo, su licencia, las plataformas y formatos de modelo compatibles, y dónde se ubica junto a otras herramientas de inferencia distribuida/en clúster como [GPUStack](https://gpustack.ai), [el backend RPC de llama.cpp](/es/power-local-llm/llama-cpp-explained) y [Petals](https://github.com/bigscience-workshop/petals).',
     metaDescription: 'exo, de exo labs, es gratis y de código abierto y une varios Mac con Apple Silicon en un clúster de IA. Instalación, Linux, Windows y sus límites.',
     readTime: '11 min de lectura',
     targetKeywords: [
@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       'ejecutar modelos grandes en varios Mac',
     ],
-    leadAnswerBlock: '**exo es un framework gratuito y de código abierto (con licencia Apache-2.0) que conecta varios dispositivos — principalmente Mac Apple Silicon, hoy con soporte de Linux limitado a CPU — en un único clúster de inferencia distribuida, descubriendo automáticamente los demás dispositivos de la red y repartiendo las capas de un modelo grande entre todos ellos para poder ejecutar modelos demasiado grandes para un solo equipo.** Usa [MLX](https://github.com/ml-explore/mlx), el framework de computación de arrays de Apple, como backend de inferencia y para la comunicación entre dispositivos, añade paralelismo tensorial para acelerar aún más ese reparto y, en Mac con Thunderbolt 5 bajo macOS 26.2 o posterior, admite RDMA sobre Thunderbolt para enlaces de menor latencia entre los miembros del clúster. exo expone API compatibles con OpenAI Chat Completions, OpenAI Responses, Claude Messages y Ollama, por lo que la mayoría de los clientes de IA local existentes pueden apuntar a un clúster exo sin cambios.',
+    leadAnswerBlock: '**exo es un framework gratuito y de código abierto (con licencia Apache-2.0) que conecta varios dispositivos — principalmente Mac Apple Silicon, hoy con soporte de Linux limitado a CPU — en un único clúster de inferencia distribuida, descubriendo automáticamente los demás dispositivos de la red y repartiendo las capas de un modelo grande entre todos ellos para poder ejecutar modelos demasiado grandes para un solo equipo. Los Mac forman clúster con otros Mac y las máquinas Linux con otras máquinas Linux; no se mezclan en un mismo clúster.** Usa [MLX](https://github.com/ml-explore/mlx), el framework de computación de arrays de Apple, como backend de inferencia y para la comunicación entre dispositivos, añade paralelismo tensorial para acelerar aún más ese reparto y, en Mac con Thunderbolt 5 bajo macOS 26.2 o posterior, admite RDMA sobre Thunderbolt para enlaces de menor latencia entre los miembros del clúster. exo expone API compatibles con OpenAI Chat Completions, OpenAI Responses, Claude Messages y Ollama, por lo que la mayoría de los clientes de IA local existentes pueden apuntar a un clúster exo sin cambios.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es exo y cómo permite ejecutar modelos de IA grandes en varios dispositivos?',
@@ -823,8 +823,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo es un framework gratuito y de código abierto (Apache-2.0) que agrupa varios Mac Apple Silicon — y, con soporte limitado a CPU, máquinas Linux — en un único clúster de inferencia distribuida, usando descubrimiento automático de dispositivos y sharding consciente de la topología para ejecutar modelos demasiado grandes para un solo dispositivo.' },
-          { type: 'plain-terms', text: 'En lugar de comprar un equipo muy caro con suficiente memoria para cargar un modelo enorme, o alquilar tiempo de GPU en la nube, exo permite conectar por red varios Mac (o equipos Linux) que ya posee para que actúen como un ordenador más grande, repartiendo automáticamente las capas del modelo entre todos ellos.' },
+          { type: 'one-sentence', text: 'exo es un framework gratuito y de código abierto (Apache-2.0) que agrupa varios Mac Apple Silicon — y, con soporte limitado a CPU, máquinas Linux — en un único clúster de inferencia distribuida, usando descubrimiento automático de dispositivos y sharding consciente de la topología para ejecutar modelos demasiado grandes para un solo dispositivo. Los Mac forman clúster con otros Mac y las máquinas Linux con otras máquinas Linux; no se mezclan en un mismo clúster.' },
+          { type: 'plain-terms', text: 'En lugar de comprar un equipo muy caro con suficiente memoria para cargar un modelo enorme, o alquilar tiempo de GPU en la nube, exo permite conectar por red varios Mac (o equipos Linux) que ya posee para que actúen como un ordenador más grande, repartiendo automáticamente las capas del modelo entre todos ellos. Los Mac forman clúster con otros Mac y las máquinas Linux con otras máquinas Linux; no se mezclan en un mismo clúster.' },
         ],
         items: [
           'Gratuito, de código abierto, licencia Apache-2.0, copyright de Exo Technologies Ltd, según el [archivo LICENSE](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE) propio del repositorio — verificado el 12/09/2026',
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Carga de modelos', content: 'El propio README de exo documenta la carga de modelos personalizados directamente desde [Hugging Face Hub](https://huggingface.co), además de soporte para fichas de modelo locales personalizadas almacenadas en `~/.local/share/exo/custom_model_cards/` en Linux (o el equivalente en macOS). La propia documentación de configuración de exo cita `EXO_ENABLE_IMAGE_MODELS` como indicador para activar el soporte de modelos de imagen, desactivado por defecto.' },
           { title: 'Niveles de plataforma en macOS', content: 'El propio [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) de exo clasifica los Mac Apple Silicon como soporte "Tier 1" (probado y mantenido), nombrando específicamente el Mac Studio M3 Ultra, el Mac Mini M4 Pro y el MacBook Pro M5/M4 Max como hardware probado. Apple ha lanzado desde entonces el Mac mini (M6/M5 Pro) y el Mac Studio (M5 Max/M5 Ultra); consulta directamente el PLATFORMS.md de exo para su lista actual de hardware probado.' },
-          { title: 'Soporte de Linux', content: 'El propio README y PLATFORMS.md de exo son explícitos en que Linux actualmente funciona solo con CPU; el soporte de GPU (CUDA y Vulkan figuran ambos como planificados, no entregados) se describe como "en desarrollo", con el soporte de Linux CUDA y CPU figurando ambos bajo la sección propia de hoja de ruta "Planificado — Tier 1" de exo en el momento de esta review.' },
+          { title: 'Soporte de Linux', content: 'Según el README de exo, Linux funciona hoy solo con CPU y el soporte de GPU está "en desarrollo". La hoja de ruta PLATFORMS.md lista el soporte de GPU CUDA y Vulkan en Linux como planificado, no entregado, en el momento de esta review.' },
           { title: 'Soporte de Windows', content: 'El propio PLATFORMS.md de exo solo lista el soporte de Windows CUDA y Windows CPU bajo un encabezado "Longer term!", separado de los elementos de hoja de ruta de Linux a corto plazo y posterior a ellos — Windows no es compatible actualmente.' },
         ],
         note: 'El soporte de plataformas de un proyecto en desarrollo activo cambia entre versiones — confirme el estado actual de Linux/Windows directamente en el [PLATFORMS.md de exo](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) antes de planificar una implementación basada en ello.',
@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[Directorio de software de IA local](https://www.promptquorum.com/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la entrada de exo en el directorio.',
-          '[llama.cpp explicado](/es/power-local-llm/llama-cpp-explained) — contexto sobre el motor de inferencia GGUF-first cuyo backend RPC experimental es la alternativa más cercana, del mismo tipo de proyecto, al clustering de exo.',
+          '[llama.cpp explicado](/es/power-local-llm/llama-cpp-explained) — contexto sobre el motor de inferencia GGUF-first cuyo backend RPC experimental es la alternativa de llama.cpp más cercana al clustering de exo.',
           '[MLX-LM explicado](/es/power-local-llm/mlx-lm-explained) — la biblioteca de inferencia MLX de un solo dispositivo sobre la que exo construye su clustering distribuido.',
           '[vLLM explicado](/es/power-local-llm/vllm-explained) — un motor de servicio GPU de un solo/múltiples GPU de nivel producción, un enfoque de escalado distinto del clustering multi-dispositivo de exo.',
           '[Ollama Review](/es/power-local-llm/ollama-review) — una herramienta LLM local de un solo dispositivo más sencilla, para quienes no necesitan clustering en absoluto.',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo Review: inferência de IA distribuída em vários dispositivos',
     seoTitle: 'exo IA: cluster para rodar LLMs em vários computadores Mac',
-    intro: 'exo ([exolabs.net](https://exolabs.net), código-fonte em [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) é um framework gratuito e de código aberto, mantido pela exo labs, que conecta vários dispositivos do dia a dia — principalmente Mac Apple Silicon, com suporte a Linux limitado a CPU — em um único cluster de inferência distribuída, para que você possa executar modelos grandes demais para um único equipamento distribuindo-os pelo hardware que já possui. Esta review é o complemento à entrada da exo no [diretório de software de IA local](https://www.promptquorum.com/directory) e cobre como o clustering da exo realmente funciona, sua licença, plataformas e formatos de modelo suportados, e onde ela se posiciona em relação a outras ferramentas de inferência distribuída/em cluster como [GPUStack](https://gpustack.ai), [o backend RPC do llama.cpp](/pt/power-local-llm/llama-cpp-explained) e [Petals](https://github.com/bigscience-workshop/petals).',
+    intro: 'exo ([exolabs.net](https://exolabs.net), código-fonte em [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) é um framework gratuito e de código aberto, mantido pela exo labs, que conecta vários dispositivos do dia a dia — principalmente Mac Apple Silicon, com suporte a Linux limitado a CPU — em um único cluster de inferência distribuída, para que você possa executar modelos grandes demais para um único equipamento distribuindo-os pelo hardware que já possui. Macs formam cluster com Macs e máquinas Linux com máquinas Linux; os dois não entram no mesmo cluster. Esta review é o complemento à entrada da exo no [diretório de software de IA local](https://www.promptquorum.com/directory) e cobre como o clustering da exo realmente funciona, sua licença, plataformas e formatos de modelo suportados, e onde ela se posiciona em relação a outras ferramentas de inferência distribuída/em cluster como [GPUStack](https://gpustack.ai), [o backend RPC do llama.cpp](/pt/power-local-llm/llama-cpp-explained) e [Petals](https://github.com/bigscience-workshop/petals).',
     metaDescription: 'A exo, da exo labs, é gratuita e de código aberto e une vários Macs com Apple Silicon em um cluster de IA. Instalação, Linux, Windows e limitações.',
     readTime: '11 min de leitura',
     targetKeywords: [
@@ -1037,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       'executar modelos grandes em vários Mac',
     ],
-    leadAnswerBlock: '**exo é um framework gratuito e de código aberto (licenciado sob Apache-2.0) que conecta vários dispositivos — principalmente Mac Apple Silicon, hoje com suporte a Linux limitado a CPU — em um único cluster de inferência distribuída, descobrindo automaticamente outros dispositivos na rede e dividindo as camadas de um modelo grande entre todos eles, para que modelos grandes demais para um único equipamento possam ser executados.** Ele usa [MLX](https://github.com/ml-explore/mlx), o framework de computação de arrays da Apple, como backend de inferência e para a comunicação entre dispositivos, adiciona paralelismo de tensores para acelerar ainda mais essa divisão e, em Macs com Thunderbolt 5 rodando macOS 26.2 ou posterior, oferece suporte a RDMA sobre Thunderbolt para conexões de menor latência entre os membros do cluster. A exo expõe APIs compatíveis com OpenAI Chat Completions, OpenAI Responses, Claude Messages e Ollama, de modo que a maioria dos clientes de IA local existentes pode apontar para um cluster exo sem alterações.',
+    leadAnswerBlock: '**exo é um framework gratuito e de código aberto (licenciado sob Apache-2.0) que conecta vários dispositivos — principalmente Mac Apple Silicon, hoje com suporte a Linux limitado a CPU — em um único cluster de inferência distribuída, descobrindo automaticamente outros dispositivos na rede e dividindo as camadas de um modelo grande entre todos eles, para que modelos grandes demais para um único equipamento possam ser executados. Macs formam cluster com Macs e máquinas Linux com máquinas Linux; os dois não entram no mesmo cluster.** Ele usa [MLX](https://github.com/ml-explore/mlx), o framework de computação de arrays da Apple, como backend de inferência e para a comunicação entre dispositivos, adiciona paralelismo de tensores para acelerar ainda mais essa divisão e, em Macs com Thunderbolt 5 rodando macOS 26.2 ou posterior, oferece suporte a RDMA sobre Thunderbolt para conexões de menor latência entre os membros do cluster. A exo expõe APIs compatíveis com OpenAI Chat Completions, OpenAI Responses, Claude Messages e Ollama, de modo que a maioria dos clientes de IA local existentes pode apontar para um cluster exo sem alterações.',
     quickAnswerTop: {
       pt: {
         question: 'O que é a exo e como ela permite executar grandes modelos de IA em vários dispositivos?',
@@ -1072,8 +1072,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumo — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo é um framework gratuito e de código aberto (Apache-2.0) que reúne vários Mac Apple Silicon — e, com suporte limitado a CPU, máquinas Linux — em um único cluster de inferência distribuída, usando descoberta automática de dispositivos e sharding com reconhecimento de topologia para executar modelos grandes demais para um único dispositivo.' },
-          { type: 'plain-terms', text: 'Em vez de comprar uma máquina muito cara com memória suficiente para carregar um modelo enorme, ou alugar tempo de GPU na nuvem, a exo permite conectar em rede vários Mac (ou máquinas Linux) que você já possui, para que atuem como um computador maior, dividindo automaticamente as camadas do modelo entre todos eles.' },
+          { type: 'one-sentence', text: 'exo é um framework gratuito e de código aberto (Apache-2.0) que reúne vários Mac Apple Silicon — e, com suporte limitado a CPU, máquinas Linux — em um único cluster de inferência distribuída, usando descoberta automática de dispositivos e sharding com reconhecimento de topologia para executar modelos grandes demais para um único dispositivo. Macs formam cluster com Macs e máquinas Linux com máquinas Linux; os dois não entram no mesmo cluster.' },
+          { type: 'plain-terms', text: 'Em vez de comprar uma máquina muito cara com memória suficiente para carregar um modelo enorme, ou alugar tempo de GPU na nuvem, a exo permite conectar em rede vários Mac (ou máquinas Linux) que você já possui, para que atuem como um computador maior, dividindo automaticamente as camadas do modelo entre todos eles. Macs formam cluster com Macs e máquinas Linux com máquinas Linux; os dois não entram no mesmo cluster.' },
         ],
         items: [
           'Gratuito, de código aberto, licença Apache-2.0, copyright da Exo Technologies Ltd, conforme o [arquivo LICENSE](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE) do próprio repositório — verificado em 12/09/2026',
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'Carregamento de modelos', content: 'O próprio README da exo documenta o carregamento de modelos personalizados diretamente do [Hugging Face Hub](https://huggingface.co), além do suporte a fichas de modelo locais personalizadas armazenadas em `~/.local/share/exo/custom_model_cards/` no Linux (ou equivalente no macOS). A própria documentação de configuração da exo cita `EXO_ENABLE_IMAGE_MODELS` como flag para ativar o suporte a modelos de imagem, desativado por padrão.' },
           { title: 'Níveis de plataforma macOS', content: 'O próprio [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) da exo classifica Macs Apple Silicon como suporte "Tier 1" (testado e mantido), citando especificamente o Mac Studio M3 Ultra, o Mac Mini M4 Pro e o MacBook Pro M5/M4 Max como hardware testado. A Apple já lançou desde então o Mac mini (M6/M5 Pro) e o Mac Studio (M5 Max/M5 Ultra); consulte diretamente o PLATFORMS.md da exo para a lista atual de hardware testado.' },
-          { title: 'Suporte ao Linux', content: 'O próprio README e PLATFORMS.md da exo são explícitos ao afirmar que o Linux atualmente roda apenas com CPU; o suporte a GPU (CUDA e Vulkan estão ambos listados como planejados, não entregues) é descrito como "em desenvolvimento", com suporte a Linux CUDA e CPU listados na seção de roteiro "Planejado — Tier 1" da própria exo no momento desta review.' },
+          { title: 'Suporte ao Linux', content: 'Segundo o README da exo, o Linux roda hoje apenas com CPU, e o suporte a GPU está "em desenvolvimento". O roteiro PLATFORMS.md lista o suporte a GPU CUDA e Vulkan no Linux como planejado, não entregue, no momento desta review.' },
           { title: 'Suporte ao Windows', content: 'O próprio PLATFORMS.md da exo lista suporte a Windows CUDA e Windows CPU apenas sob o título "Longer term!", separado dos itens de roteiro do Linux de curto prazo e após eles — o Windows não é compatível atualmente.' },
         ],
         note: 'O suporte a plataformas de um projeto ativamente desenvolvido muda entre versões — confirme o status atual de Linux/Windows diretamente no [PLATFORMS.md da exo](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) antes de planejar uma implantação com base nisso.',
@@ -1255,7 +1255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[Diretório de software de IA local](https://www.promptquorum.com/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada da exo no diretório.',
-          '[llama.cpp explicado](/pt/power-local-llm/llama-cpp-explained) — contexto sobre a engine de inferência GGUF-first cujo backend RPC experimental é a alternativa mais próxima, do mesmo tipo de projeto, ao clustering da exo.',
+          '[llama.cpp explicado](/pt/power-local-llm/llama-cpp-explained) — contexto sobre a engine de inferência GGUF-first cujo backend RPC experimental é a alternativa do llama.cpp mais próxima ao clustering da exo.',
           '[MLX-LM explicado](/pt/power-local-llm/mlx-lm-explained) — a biblioteca de inferência MLX de dispositivo único sobre a qual a exo constrói seu clustering distribuído.',
           '[vLLM explicado](/pt/power-local-llm/vllm-explained) — uma engine de serviço GPU de nível produção, single/multi-GPU, uma abordagem de escalonamento diferente do clustering multi-dispositivo da exo.',
           '[Ollama Review](/pt/power-local-llm/ollama-review) — uma ferramenta LLM local de dispositivo único mais simples, para quem não precisa de clustering.',
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exoレビュー:複数デバイスにまたがる分散AI推論',
     seoTitle: 'exo AIレビュー:複数のMacでLLMクラスターを構築',
-    intro: 'exo([exolabs.net](https://exolabs.net)、ソースコードは[github.com/exo-explore/exo](https://github.com/exo-explore/exo))は、exo labsが保守する無料のオープンソースフレームワークで、主にApple SiliconのMac(LinuxはCPUのみ対応)といった日常的な複数のデバイスを1つの分散推論クラスターに接続し、単一マシンには大きすぎるモデルを、すでに所有しているハードウェアに分散させて実行できるようにします。本レビューは[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)にあるexoのエントリーの補完記事であり、exoのクラスタリングが実際にどう機能するか、ライセンス、対応プラットフォームとモデル形式、そして[GPUStack](https://gpustack.ai)、[llama.cppのRPCバックエンド](/ja/power-local-llm/llama-cpp-explained)、[Petals](https://github.com/bigscience-workshop/petals)といった他の分散/クラスター推論ツールとの位置づけを取り上げます。',
+    intro: 'exo([exolabs.net](https://exolabs.net)、ソースコードは[github.com/exo-explore/exo](https://github.com/exo-explore/exo))は、exo labsが保守する無料のオープンソースフレームワークで、主にApple SiliconのMac(LinuxはCPUのみ対応)といった日常的な複数のデバイスを1つの分散推論クラスターに接続し、単一マシンには大きすぎるモデルを、すでに所有しているハードウェアに分散させて実行できるようにします。MacはMac同士、LinuxマシンはLinux同士でクラスターを組み、両者を同じクラスターに混在させることはできない。本レビューは[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)にあるexoのエントリーの補完記事であり、exoのクラスタリングが実際にどう機能するか、ライセンス、対応プラットフォームとモデル形式、そして[GPUStack](https://gpustack.ai)、[llama.cppのRPCバックエンド](/ja/power-local-llm/llama-cpp-explained)、[Petals](https://github.com/bigscience-workshop/petals)といった他の分散/クラスター推論ツールとの位置づけを取り上げます。',
     metaDescription: 'exo labsの無料オープンソースツールexoは、複数のApple Silicon Macを1つのAIクラスターにまとめます。導入手順、Linux・Windows対応、制限を解説します。',
     readTime: '11分で読めます',
     targetKeywords: [
@@ -1286,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       '複数のMacで大規模モデルを実行',
     ],
-    leadAnswerBlock: '**exoは無料のオープンソース(Apache-2.0ライセンス)フレームワークで、複数のデバイス — 主にApple SiliconのMac、現時点ではLinuxはCPUのみ対応 — を1つの分散推論クラスターに接続し、ネットワーク上の他のデバイスを自動検出して大規模モデルのレイヤーをすべてのデバイスに分割することで、単一マシンには大きすぎるモデルを実行できるようにします。** 推論バックエンドおよびデバイス間通信にはApple社のアレイ計算フレームワークである[MLX](https://github.com/ml-explore/mlx)を使用し、そのシャーディングにテンソル並列化を追加してさらに高速化するほか、macOS 26.2以降を実行するThunderbolt 5搭載Macでは、クラスターメンバー間の低レイテンシー接続のためにThunderbolt経由のRDMAをサポートします。exoはOpenAI Chat Completions、OpenAI Responses、Claude Messages、Ollama互換のAPIを公開しており、既存のローカルAIクライアントの大半は変更なしでexoクラスターに接続できます。',
+    leadAnswerBlock: '**exoは無料のオープンソース(Apache-2.0ライセンス)フレームワークで、複数のデバイス — 主にApple SiliconのMac、現時点ではLinuxはCPUのみ対応 — を1つの分散推論クラスターに接続し、ネットワーク上の他のデバイスを自動検出して大規模モデルのレイヤーをすべてのデバイスに分割することで、単一マシンには大きすぎるモデルを実行できるようにします。MacはMac同士、LinuxマシンはLinux同士でクラスターを組み、両者を同じクラスターに混在させることはできない。** 推論バックエンドおよびデバイス間通信にはApple社のアレイ計算フレームワークである[MLX](https://github.com/ml-explore/mlx)を使用し、そのシャーディングにテンソル並列化を追加してさらに高速化するほか、macOS 26.2以降を実行するThunderbolt 5搭載Macでは、クラスターメンバー間の低レイテンシー接続のためにThunderbolt経由のRDMAをサポートします。exoはOpenAI Chat Completions、OpenAI Responses、Claude Messages、Ollama互換のAPIを公開しており、既存のローカルAIクライアントの大半は変更なしでexoクラスターに接続できます。',
     quickAnswerTop: {
       ja: {
         question: 'exoとは何ですか。複数デバイスで大規模AIモデルを実行できるのはなぜですか。',
@@ -1321,8 +1321,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '要約 — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exoは無料のオープンソース(Apache-2.0)フレームワークで、複数のApple SiliconのMac、そしてCPUのみの対応でLinuxマシンも、自動デバイス検出とトポロジー認識型モデルシャーディングを使って1つの分散推論クラスターに束ね、単一デバイスには大きすぎるモデルを実行できるようにする。' },
-          { type: 'plain-terms', text: '巨大なモデルを読み込めるだけのメモリを積んだ非常に高価なマシンを1台買ったり、クラウドのGPU時間を借りたりする代わりに、exoはすでに所有している複数のMac(またはLinuxマシン)をネットワーク経由で接続し、それらをまとめて1台の大きなコンピューターのように動作させ、モデルのレイヤーを自動的にすべてに分割する。' },
+          { type: 'one-sentence', text: 'exoは無料のオープンソース(Apache-2.0)フレームワークで、複数のApple SiliconのMac、そしてCPUのみの対応でLinuxマシンも、自動デバイス検出とトポロジー認識型モデルシャーディングを使って1つの分散推論クラスターに束ね、単一デバイスには大きすぎるモデルを実行できるようにする。MacはMac同士、LinuxマシンはLinux同士でクラスターを組み、両者を同じクラスターに混在させることはできない。' },
+          { type: 'plain-terms', text: '巨大なモデルを読み込めるだけのメモリを積んだ非常に高価なマシンを1台買ったり、クラウドのGPU時間を借りたりする代わりに、exoはすでに所有している複数のMac(またはLinuxマシン)をネットワーク経由で接続し、それらをまとめて1台の大きなコンピューターのように動作させ、モデルのレイヤーを自動的にすべてに分割する。MacはMac同士、LinuxマシンはLinux同士でクラスターを組み、両者を同じクラスターに混在させることはできない。' },
         ],
         items: [
           '無料、オープンソース、Apache-2.0ライセンス、著作権者はExo Technologies Ltd。リポジトリ自体の[LICENSEファイル](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE)による — 2026年9月12日に確認済み',
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'モデルの読み込み', content: 'exo自身のREADMEは、[Hugging Face Hub](https://huggingface.co)からカスタムモデルを直接読み込むことを文書化しており、Linuxでは`~/.local/share/exo/custom_model_cards/`(macOSでは対応する場所)に保存されたカスタムのローカルモデルカードへの対応も記載している。exo自身の設定ドキュメントでは、`EXO_ENABLE_IMAGE_MODELS`が画像モデル対応を有効にするフラグ(デフォルトは無効)として挙げられている。' },
           { title: 'macOSのプラットフォーム階層', content: 'exo自身の[PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md)では、Apple SiliconのMacを「Tier 1」対応(テスト済み・保守対象)としており、具体的にMac Studio M3 Ultra、Mac Mini M4 Pro、MacBook Pro M5/M4 Maxをテスト済みハードウェアとして挙げている。その後Appleは Mac mini(M6/M5 Pro)とMac Studio(M5 Max/M5 Ultra)をリリースしている。最新のテスト済みハードウェア一覧はexoのPLATFORMS.mdを直接確認すること。' },
-          { title: 'Linux対応', content: 'exo自身のREADMEおよびPLATFORMS.mdは、Linuxが現時点ではCPUのみで動作すると明言している。GPU対応(CUDAとVulkanはいずれも計画済みだが未提供と記載)は「開発中」とされており、本レビュー時点でLinuxのCUDAおよびCPU対応はいずれもexo自身のロードマップの「計画中 — Tier 1」セクションに記載されている。' },
+          { title: 'Linux対応', content: 'exo自身のREADMEによると、Linuxは現時点ではCPUのみで動作し、GPU対応は「開発中」である。PLATFORMS.mdのロードマップでは、LinuxのCUDAおよびVulkanによるGPU対応は本レビュー時点で計画中（未提供）とされている。' },
           { title: 'Windows対応', content: 'exo自身のPLATFORMS.mdでは、Windows CUDAとWindows CPUの対応は「Longer term!」という見出しの下にのみ記載されており、短期的なLinuxのロードマップ項目とは分離され、その後に位置づけられている — Windowsは現在対応していない。' },
         ],
         note: '活発に開発が続くプロジェクトのプラットフォーム対応はリリースごとに変わる — 導入計画を立てる前に、[exoのPLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md)で最新のLinux/Windowsの状況を直接確認すること。',
@@ -1504,7 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連記事',
         items: [
           '[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory) — 本記事が属するローカルAIツールの完全なカタログ。exoのディレクトリエントリーを含む。',
-          '[llama.cpp解説](/ja/power-local-llm/llama-cpp-explained) — GGUF優先の推論エンジンの背景。その実験的なRPCバックエンドは、同じ種類のプロジェクトの中でexoのクラスタリングに最も近い代替手段である。',
+          '[llama.cpp解説](/ja/power-local-llm/llama-cpp-explained) — GGUF優先の推論エンジンの背景。その実験的なRPCバックエンドは、exoのクラスタリングに最も近いllama.cppの代替手段である。',
           '[MLX-LM解説](/ja/power-local-llm/mlx-lm-explained) — exoが分散クラスタリングの基盤とする単一デバイス向けMLX推論ライブラリ。',
           '[vLLM解説](/ja/power-local-llm/vllm-explained) — 本番グレードの単一/マルチGPUサービングエンジン。exoのマルチデバイスクラスタリングとは異なるスケーリング手法。',
           '[Ollamaレビュー](/ja/power-local-llm/ollama-review) — クラスタリングがまったく不要な人向けの、よりシンプルな単一デバイスのローカルLLMツール。',
@@ -1525,7 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo评测:跨多设备的分布式AI推理',
     seoTitle: 'exo 评测:用多台 Mac 组建 LLM 推理集群',
-    intro: 'exo([exolabs.net](https://exolabs.net),源代码位于[github.com/exo-explore/exo](https://github.com/exo-explore/exo))是由exo labs维护的免费开源框架,可将多台日常设备——主要是Apple Silicon Mac,Linux目前仅支持CPU——连接成单一的分布式推理集群,让你把模型拆分到已经拥有的硬件上运行单台设备装不下的模型。本评测是exo在[本地LLM软件目录](https://www.promptquorum.com/directory)中条目的配套文章,涵盖exo的集群机制实际如何运作、许可证、支持的平台和模型格式,以及它相对于[GPUStack](https://gpustack.ai)、[llama.cpp的RPC后端](/zh/power-local-llm/llama-cpp-explained)、[Petals](https://github.com/bigscience-workshop/petals)等其他分布式/集群推理工具的定位。',
+    intro: 'exo([exolabs.net](https://exolabs.net),源代码位于[github.com/exo-explore/exo](https://github.com/exo-explore/exo))是由exo labs维护的免费开源框架,可将多台日常设备——主要是Apple Silicon Mac,Linux目前仅支持CPU——连接成单一的分布式推理集群,让你把模型拆分到已经拥有的硬件上运行单台设备装不下的模型。Mac只能与Mac组成集群，Linux机器只能与Linux机器组成集群，两者不能加入同一个集群。本评测是exo在[本地LLM软件目录](https://www.promptquorum.com/directory)中条目的配套文章,涵盖exo的集群机制实际如何运作、许可证、支持的平台和模型格式,以及它相对于[GPUStack](https://gpustack.ai)、[llama.cpp的RPC后端](/zh/power-local-llm/llama-cpp-explained)、[Petals](https://github.com/bigscience-workshop/petals)等其他分布式/集群推理工具的定位。',
     metaDescription: 'exo 是 exo labs 推出的免费开源工具,可将多台 Apple Silicon Mac 组成一个 AI 推理集群。本文介绍安装方法、Linux 与 Windows 支持情况以及主要限制。',
     readTime: '11分钟阅读',
     targetKeywords: [
@@ -1535,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       '在多台Mac上运行大模型',
     ],
-    leadAnswerBlock: '**exo是一个免费开源(Apache-2.0许可)框架,可将多台设备——主要是Apple Silicon Mac,目前Linux仅支持CPU——连接成单一的分布式推理集群,通过自动发现网络上的其他设备并将大模型的层拆分到所有设备上,从而运行单台设备无法承载的模型。** 它使用苹果公司的数组计算框架[MLX](https://github.com/ml-explore/mlx)作为推理后端并用于设备间通信,在此基础上加入张量并行以进一步提速,并且在运行macOS 26.2或更高版本、配备Thunderbolt 5的Mac上,支持通过Thunderbolt实现RDMA,以降低集群成员之间的连接延迟。exo暴露了兼容OpenAI Chat Completions、OpenAI Responses、Claude Messages和Ollama的API,因此大多数现有的本地AI客户端无需修改即可指向exo集群。',
+    leadAnswerBlock: '**exo是一个免费开源(Apache-2.0许可)框架,可将多台设备——主要是Apple Silicon Mac,目前Linux仅支持CPU——连接成单一的分布式推理集群,通过自动发现网络上的其他设备并将大模型的层拆分到所有设备上,从而运行单台设备无法承载的模型。Mac只能与Mac组成集群，Linux机器只能与Linux机器组成集群，两者不能加入同一个集群。** 它使用苹果公司的数组计算框架[MLX](https://github.com/ml-explore/mlx)作为推理后端并用于设备间通信,在此基础上加入张量并行以进一步提速,并且在运行macOS 26.2或更高版本、配备Thunderbolt 5的Mac上,支持通过Thunderbolt实现RDMA,以降低集群成员之间的连接延迟。exo暴露了兼容OpenAI Chat Completions、OpenAI Responses、Claude Messages和Ollama的API,因此大多数现有的本地AI客户端无需修改即可指向exo集群。',
     quickAnswerTop: {
       zh: {
         question: 'exo是什么?它如何让你在多台设备上运行大型AI模型?',
@@ -1570,8 +1570,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '要点速览 — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo是一个免费开源(Apache-2.0)框架,能将多台Apple Silicon Mac——以及仅支持CPU的Linux机器——汇集成单一的分布式推理集群,利用自动设备发现和拓扑感知的模型分片来运行单台设备无法承载的模型。' },
-          { type: 'plain-terms', text: '与其购买一台内存足够加载庞大模型的极昂贵机器,或租用云端GPU时间,exo可以让你通过网络连接已经拥有的多台Mac(或Linux机器),使它们如同一台更强大的电脑一样协同工作,自动将模型的层拆分到所有设备上。' },
+          { type: 'one-sentence', text: 'exo是一个免费开源(Apache-2.0)框架,能将多台Apple Silicon Mac——以及仅支持CPU的Linux机器——汇集成单一的分布式推理集群,利用自动设备发现和拓扑感知的模型分片来运行单台设备无法承载的模型。Mac只能与Mac组成集群，Linux机器只能与Linux机器组成集群，两者不能加入同一个集群。' },
+          { type: 'plain-terms', text: '与其购买一台内存足够加载庞大模型的极昂贵机器,或租用云端GPU时间,exo可以让你通过网络连接已经拥有的多台Mac(或Linux机器),使它们如同一台更强大的电脑一样协同工作,自动将模型的层拆分到所有设备上。Mac只能与Mac组成集群，Linux机器只能与Linux机器组成集群，两者不能加入同一个集群。' },
         ],
         items: [
           '免费、开源、Apache-2.0许可证,版权归Exo Technologies Ltd所有,依据仓库自身的[LICENSE文件](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE)——已于2026年9月12日核实',
@@ -1643,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: '模型加载', content: 'exo自身的README记录了直接从[Hugging Face Hub](https://huggingface.co)加载自定义模型的方式,以及在Linux上存储于`~/.local/share/exo/custom_model_cards/`(macOS对应路径)的自定义本地模型卡的支持。exo自身的配置文档将`EXO_ENABLE_IMAGE_MODELS`列为启用图像模型支持的标志,默认关闭。' },
           { title: 'macOS平台等级', content: 'exo自身的[PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md)将Apple Silicon Mac列为"Tier 1"支持(已测试且持续维护),具体点名Mac Studio M3 Ultra、Mac Mini M4 Pro和MacBook Pro M5/M4 Max作为已测试的硬件。苹果此后已发布Mac mini(M6/M5 Pro)和Mac Studio(M5 Max/M5 Ultra);最新的已测试硬件列表请直接查阅exo的PLATFORMS.md。' },
-          { title: 'Linux支持', content: 'exo自身的README和PLATFORMS.md明确指出Linux目前仅以CPU方式运行;GPU支持(CUDA和Vulkan均列为计划中但尚未交付)被描述为"开发中",截至本评测撰写时,Linux CUDA和CPU支持都列在exo自身路线图的"计划中 — Tier 1"部分。' },
+          { title: 'Linux支持', content: '根据exo自身的README，Linux目前仅以CPU运行，GPU支持“开发中”。截至本评测撰写时，PLATFORMS.md路线图将Linux上的CUDA和Vulkan GPU支持列为计划中，尚未交付。' },
           { title: 'Windows支持', content: 'exo自身的PLATFORMS.md仅在"Longer term!"(长期)标题下列出Windows CUDA和Windows CPU支持,与短期的Linux路线图项分开且排在其后——Windows目前不受支持。' },
         ],
         note: '一个持续积极开发的项目,其平台支持情况会随版本变化——在规划部署前,请直接在[exo的PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md)中确认Linux/Windows的最新状态。',
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地LLM软件目录](https://www.promptquorum.com/directory) ——本文所属的本地AI工具完整目录,包含exo的目录条目。',
-          '[llama.cpp详解](/zh/power-local-llm/llama-cpp-explained) ——关于以GGUF优先的推理引擎的背景介绍,其实验性RPC后端是同类项目中与exo集群机制最接近的替代方案。',
+          '[llama.cpp详解](/zh/power-local-llm/llama-cpp-explained) ——关于以GGUF优先的推理引擎的背景介绍,其实验性RPC后端是llama.cpp中与exo集群机制最接近的替代方案。',
           '[MLX-LM详解](/zh/power-local-llm/mlx-lm-explained) ——exo构建其分布式集群机制所基于的单设备MLX推理库。',
           '[vLLM详解](/zh/power-local-llm/vllm-explained) ——一个生产级的单/多GPU服务引擎,与exo的多设备集群方式是不同的扩展思路。',
           '[Ollama评测](/zh/power-local-llm/ollama-review) ——一款更简单的单设备本地LLM工具,适合完全不需要集群的用户。',
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'مراجعة exo: استدلال ذكاء اصطناعي موزّع عبر عدة أجهزة',
     seoTitle: 'مراجعة exo: عنقود ذكاء اصطناعي من عدة أجهزة Mac',
-    intro: 'exo ([exolabs.net](https://exolabs.net)، والكود المصدري على [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) هو إطار عمل مجاني ومفتوح المصدر تديره exo labs، يربط عدة أجهزة يومية — بشكل أساسي أجهزة Mac بمعالج Apple Silicon، مع دعم لينكس محصور بالمعالج (CPU) فقط — في عنقود استدلال موزّع واحد، حتى تتمكن من تشغيل نماذج أكبر من أن يتسع لها جهاز واحد عبر توزيعها على الأجهزة التي تملكها بالفعل. هذه المراجعة هي المقال المكمّل لإدراج exo في [دليل برمجيات الذكاء الاصطناعي المحلي](https://www.promptquorum.com/directory)، وتتناول كيفية عمل تجميع exo فعليًا، ترخيصه، المنصات وصيغ النماذج المدعومة، وموقعه مقارنة بأدوات الاستدلال الموزّع/العنقودي الأخرى مثل [GPUStack](https://gpustack.ai) و[واجهة RPC الخلفية في llama.cpp](/ar/power-local-llm/llama-cpp-explained) و[Petals](https://github.com/bigscience-workshop/petals).',
+    intro: 'exo ([exolabs.net](https://exolabs.net)، والكود المصدري على [github.com/exo-explore/exo](https://github.com/exo-explore/exo)) هو إطار عمل مجاني ومفتوح المصدر تديره exo labs، يربط عدة أجهزة يومية — بشكل أساسي أجهزة Mac بمعالج Apple Silicon، مع دعم لينكس محصور بالمعالج (CPU) فقط — في عنقود استدلال موزّع واحد، حتى تتمكن من تشغيل نماذج أكبر من أن يتسع لها جهاز واحد عبر توزيعها على الأجهزة التي تملكها بالفعل. تتجمّع أجهزة Mac مع أجهزة Mac، وأجهزة لينكس مع أجهزة لينكس؛ ولا ينضم النوعان إلى عنقود واحد. هذه المراجعة هي المقال المكمّل لإدراج exo في [دليل برمجيات الذكاء الاصطناعي المحلي](https://www.promptquorum.com/directory)، وتتناول كيفية عمل تجميع exo فعليًا، ترخيصه، المنصات وصيغ النماذج المدعومة، وموقعه مقارنة بأدوات الاستدلال الموزّع/العنقودي الأخرى مثل [GPUStack](https://gpustack.ai) و[واجهة RPC الخلفية في llama.cpp](/ar/power-local-llm/llama-cpp-explained) و[Petals](https://github.com/bigscience-workshop/petals).',
     metaDescription: 'أداة exo المجانية مفتوحة المصدر من exo labs تجمع عدة أجهزة Mac بمعالج Apple Silicon في عنقود ذكاء اصطناعي واحد. الإعداد ودعم Linux وWindows والقيود.',
     readTime: '11 دقيقة قراءة',
     targetKeywords: [
@@ -1784,7 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       'تشغيل نماذج كبيرة على عدة أجهزة Mac',
     ],
-    leadAnswerBlock: '**exo إطار عمل مجاني ومفتوح المصدر (مرخّص بموجب Apache-2.0) يربط عدة أجهزة — بشكل أساسي أجهزة Mac بمعالج Apple Silicon، مع دعم لينكس محصور بالمعالج فقط حاليًا — في عنقود استدلال موزّع واحد، عبر الاكتشاف التلقائي للأجهزة الأخرى على الشبكة وتوزيع طبقات نموذج كبير على جميعها، بحيث يمكنه تشغيل نماذج أكبر من أن يتسع لها جهاز واحد.** يستخدم [MLX](https://github.com/ml-explore/mlx)، إطار حوسبة المصفوفات من Apple، كخلفية للاستدلال وللتواصل بين الأجهزة، ويضيف توازيًا للموتّرات (tensor parallelism) لمزيد من التسريع فوق ذلك التقسيم، وعلى أجهزة Mac المزوّدة بـThunderbolt 5 التي تعمل بـmacOS 26.2 أو أحدث، يدعم RDMA عبر Thunderbolt لروابط ذات زمن استجابة أقل بين أعضاء العنقود. يوفّر exo واجهات برمجية متوافقة مع OpenAI Chat Completions وOpenAI Responses وClaude Messages وOllama، بحيث يمكن لمعظم عملاء الذكاء الاصطناعي المحلي الحاليين الإشارة إلى عنقود exo دون تعديلات.',
+    leadAnswerBlock: '**exo إطار عمل مجاني ومفتوح المصدر (مرخّص بموجب Apache-2.0) يربط عدة أجهزة — بشكل أساسي أجهزة Mac بمعالج Apple Silicon، مع دعم لينكس محصور بالمعالج فقط حاليًا — في عنقود استدلال موزّع واحد، عبر الاكتشاف التلقائي للأجهزة الأخرى على الشبكة وتوزيع طبقات نموذج كبير على جميعها، بحيث يمكنه تشغيل نماذج أكبر من أن يتسع لها جهاز واحد. تتجمّع أجهزة Mac مع أجهزة Mac، وأجهزة لينكس مع أجهزة لينكس؛ ولا ينضم النوعان إلى عنقود واحد.** يستخدم [MLX](https://github.com/ml-explore/mlx)، إطار حوسبة المصفوفات من Apple، كخلفية للاستدلال وللتواصل بين الأجهزة، ويضيف توازيًا للموتّرات (tensor parallelism) لمزيد من التسريع فوق ذلك التقسيم، وعلى أجهزة Mac المزوّدة بـThunderbolt 5 التي تعمل بـmacOS 26.2 أو أحدث، يدعم RDMA عبر Thunderbolt لروابط ذات زمن استجابة أقل بين أعضاء العنقود. يوفّر exo واجهات برمجية متوافقة مع OpenAI Chat Completions وOpenAI Responses وClaude Messages وOllama، بحيث يمكن لمعظم عملاء الذكاء الاصطناعي المحلي الحاليين الإشارة إلى عنقود exo دون تعديلات.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو exo، وكيف يتيح تشغيل نماذج ذكاء اصطناعي كبيرة على عدة أجهزة؟',
@@ -1819,8 +1819,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ملخص سريع — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo إطار عمل مجاني ومفتوح المصدر (Apache-2.0) يجمّع عدة أجهزة Mac بمعالج Apple Silicon — وأجهزة لينكس بدعم محصور بالمعالج فقط — في عنقود استدلال موزّع واحد، باستخدام الاكتشاف التلقائي للأجهزة وتقسيم النموذج الواعي بالطوبولوجيا لتشغيل نماذج أكبر من أن يتسع لها جهاز واحد.' },
-          { type: 'plain-terms', text: 'بدلاً من شراء جهاز باهظ الثمن يتسع لذاكرة كافية لتحميل نموذج ضخم، أو استئجار وقت وحدة معالجة رسومية سحابية، يتيح لك exo ربط عدة أجهزة Mac (أو أجهزة لينكس) تملكها بالفعل عبر الشبكة لتعمل كحاسوب واحد أكبر، مع توزيع طبقات النموذج تلقائيًا على جميعها.' },
+          { type: 'one-sentence', text: 'exo إطار عمل مجاني ومفتوح المصدر (Apache-2.0) يجمّع عدة أجهزة Mac بمعالج Apple Silicon — وأجهزة لينكس بدعم محصور بالمعالج فقط — في عنقود استدلال موزّع واحد، باستخدام الاكتشاف التلقائي للأجهزة وتقسيم النموذج الواعي بالطوبولوجيا لتشغيل نماذج أكبر من أن يتسع لها جهاز واحد. تتجمّع أجهزة Mac مع أجهزة Mac، وأجهزة لينكس مع أجهزة لينكس؛ ولا ينضم النوعان إلى عنقود واحد.' },
+          { type: 'plain-terms', text: 'بدلاً من شراء جهاز باهظ الثمن يتسع لذاكرة كافية لتحميل نموذج ضخم، أو استئجار وقت وحدة معالجة رسومية سحابية، يتيح لك exo ربط عدة أجهزة Mac (أو أجهزة لينكس) تملكها بالفعل عبر الشبكة لتعمل كحاسوب واحد أكبر، مع توزيع طبقات النموذج تلقائيًا على جميعها. تتجمّع أجهزة Mac مع أجهزة Mac، وأجهزة لينكس مع أجهزة لينكس؛ ولا ينضم النوعان إلى عنقود واحد.' },
         ],
         items: [
           'مجاني، مفتوح المصدر، ترخيص Apache-2.0، وحقوق النشر لصالح Exo Technologies Ltd، وفقًا لـ[ملف LICENSE](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE) الخاص بالمستودع نفسه — تم التحقق في 12/09/2026',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: 'تحميل النماذج', content: 'يوثّق ملف README الخاص بـexo تحميل نماذج مخصّصة مباشرة من [Hugging Face Hub](https://huggingface.co)، بالإضافة إلى دعم بطاقات نماذج محلية مخصّصة مخزّنة تحت `~/.local/share/exo/custom_model_cards/` على لينكس (أو ما يعادله على macOS). تُدرج توثيقات الإعداد الخاصة بـexo `EXO_ENABLE_IMAGE_MODELS` كعلامة لتفعيل دعم نماذج الصور، وهي معطّلة افتراضيًا.' },
           { title: 'مستويات منصات macOS', content: 'يُصنّف ملف [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) الخاص بـexo أجهزة Mac بمعالج Apple Silicon ضمن دعم "المستوى 1" (مُختبر ومُدعّم)، مع ذكر Mac Studio M3 Ultra وMac Mini M4 Pro وMacBook Pro M5/M4 Max تحديدًا كأجهزة مُختبرة. أصدرت Apple منذ ذلك الحين Mac mini (M6/M5 Pro) وMac Studio (M5 Max/M5 Ultra)؛ يُرجى مراجعة ملف PLATFORMS.md الخاص بـexo مباشرةً لمعرفة قائمة الأجهزة المُختبرة الحالية.' },
-          { title: 'دعم لينكس', content: 'يوضح ملف README وملف PLATFORMS.md الخاصان بـexo صراحة أن لينكس يعمل حاليًا بالمعالج فقط؛ ويوصف دعم وحدة المعالجة الرسومية (CUDA وVulkan مدرجان كلاهما كمُخطط له وليس مُسلَّمًا بعد) بأنه "قيد التطوير"، مع إدراج دعم CUDA وCPU على لينكس ضمن قسم خارطة الطريق الخاصة بـexo "مُخطط له — المستوى 1" وقت إعداد هذه المراجعة.' },
+          { title: 'دعم لينكس', content: 'وفقًا لملف README الخاص بـexo، يعمل لينكس حاليًا بالمعالج فقط، ودعم وحدة المعالجة الرسومية "قيد التطوير". وتُدرج خارطة الطريق في PLATFORMS.md دعم CUDA وVulkan على لينكس على أنه مُخطط له وغير مُسلَّم بعد وقت إعداد هذه المراجعة.' },
           { title: 'دعم ويندوز', content: 'يُدرج ملف PLATFORMS.md الخاص بـexo دعم Windows CUDA وWindows CPU فقط تحت عنوان "Longer term!" (على المدى البعيد)، منفصلاً عن بنود خارطة طريق لينكس قصيرة المدى وبعدها — ويندوز غير مدعوم حاليًا.' },
         ],
         note: 'يتغيّر دعم المنصات لمشروع قيد التطوير النشط بين الإصدارات — تحقق من حالة لينكس/ويندوز الحالية مباشرة في [ملف PLATFORMS.md الخاص بـexo](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md) قبل التخطيط لنشر يعتمد عليه.',
@@ -2002,7 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءات ذات صلة',
         items: [
           '[دليل برمجيات الذكاء الاصطناعي المحلي](https://www.promptquorum.com/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلي الذي ينتمي إليه هذا المقال، ويشمل إدراج exo في الدليل.',
-          '[شرح llama.cpp](/ar/power-local-llm/llama-cpp-explained) — خلفية عن محرك الاستدلال الذي يُعطي الأولوية لـGGUF، والذي تُعد واجهة RPC الخلفية التجريبية فيه البديل الأقرب من نفس نوع المشروع لتجميع exo.',
+          '[شرح llama.cpp](/ar/power-local-llm/llama-cpp-explained) — خلفية عن محرك الاستدلال الذي يُعطي الأولوية لـGGUF، والذي تُعد واجهة RPC الخلفية التجريبية فيه بديل llama.cpp الأقرب لتجميع exo.',
           '[شرح MLX-LM](/ar/power-local-llm/mlx-lm-explained) — مكتبة الاستدلال MLX أحادية الجهاز التي يبني exo تجميعه الموزّع فوقها.',
           '[شرح vLLM](/ar/power-local-llm/vllm-explained) — محرك تقديم على مستوى الإنتاج لوحدة معالجة رسومية واحدة/متعددة، وهو نهج توسّع مختلف عن تجميع exo متعدد الأجهزة.',
           '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — أداة LLM محلية أحادية الجهاز أبسط، لمن لا يحتاجون إلى التجميع على الإطلاق.',
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'exo',
     title: 'exo 리뷰: 여러 기기에 걸친 분산 AI 추론',
     seoTitle: 'exo 리뷰: 여러 대의 Mac으로 LLM 클러스터 만들기',
-    intro: 'exo([exolabs.net](https://exolabs.net), 소스 코드는 [github.com/exo-explore/exo](https://github.com/exo-explore/exo))는 exo labs가 관리하는 무료 오픈소스 프레임워크로, 주로 Apple Silicon Mac(Linux는 CPU만 지원)과 같은 일상적인 여러 기기를 하나의 분산 추론 클러스터로 연결해, 이미 보유한 하드웨어에 모델을 분산시켜 단일 기기로는 실행할 수 없는 대형 모델을 실행할 수 있게 해줍니다. 이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory)에 있는 exo 항목의 보완 자료로, exo의 클러스터링이 실제로 어떻게 작동하는지, 라이선스, 지원 플랫폼 및 모델 형식, 그리고 [GPUStack](https://gpustack.ai), [llama.cpp의 RPC 백엔드](/ko/power-local-llm/llama-cpp-explained), [Petals](https://github.com/bigscience-workshop/petals)와 같은 다른 분산/클러스터 추론 도구들과 비교했을 때의 위치를 다룹니다.',
+    intro: 'exo([exolabs.net](https://exolabs.net), 소스 코드는 [github.com/exo-explore/exo](https://github.com/exo-explore/exo))는 exo labs가 관리하는 무료 오픈소스 프레임워크로, 주로 Apple Silicon Mac(Linux는 CPU만 지원)과 같은 일상적인 여러 기기를 하나의 분산 추론 클러스터로 연결해, 이미 보유한 하드웨어에 모델을 분산시켜 단일 기기로는 실행할 수 없는 대형 모델을 실행할 수 있게 해줍니다. Mac은 Mac끼리, Linux 머신은 Linux끼리 클러스터를 구성하며 둘을 하나의 클러스터에 섞을 수는 없다. 이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory)에 있는 exo 항목의 보완 자료로, exo의 클러스터링이 실제로 어떻게 작동하는지, 라이선스, 지원 플랫폼 및 모델 형식, 그리고 [GPUStack](https://gpustack.ai), [llama.cpp의 RPC 백엔드](/ko/power-local-llm/llama-cpp-explained), [Petals](https://github.com/bigscience-workshop/petals)와 같은 다른 분산/클러스터 추론 도구들과 비교했을 때의 위치를 다룹니다.',
     metaDescription: 'exo labs의 무료 오픈소스 도구 exo는 여러 대의 Apple Silicon Mac을 하나의 AI 클러스터로 묶습니다. 설치 방법, Linux·Windows 지원, 한계를 정리했습니다.',
     readTime: '11분 읽기',
     targetKeywords: [
@@ -2033,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'exo labs',
       '여러 Mac에서 대형 모델 실행',
     ],
-    leadAnswerBlock: '**exo는 여러 기기 — 주로 Apple Silicon Mac, 현재 Linux는 CPU만 지원 — 를 하나의 분산 추론 클러스터로 연결하는 무료 오픈소스(Apache-2.0 라이선스) 프레임워크로, 네트워크상의 다른 기기를 자동으로 검색하고 대형 모델의 레이어를 모든 기기에 분할함으로써 단일 기기로는 실행할 수 없는 모델을 실행할 수 있게 합니다.** Apple의 배열 연산 프레임워크인 [MLX](https://github.com/ml-explore/mlx)를 추론 백엔드 및 기기 간 통신에 사용하며, 이 분할 위에 텐서 병렬화를 추가해 더욱 가속하고, macOS 26.2 이상을 실행하는 Thunderbolt 5 탑재 Mac에서는 클러스터 구성원 간 지연 시간을 줄이기 위해 Thunderbolt를 통한 RDMA를 지원합니다. exo는 OpenAI Chat Completions, OpenAI Responses, Claude Messages, Ollama 호환 API를 제공하므로, 기존 대부분의 로컬 AI 클라이언트는 변경 없이 exo 클러스터를 가리킬 수 있습니다.',
+    leadAnswerBlock: '**exo는 여러 기기 — 주로 Apple Silicon Mac, 현재 Linux는 CPU만 지원 — 를 하나의 분산 추론 클러스터로 연결하는 무료 오픈소스(Apache-2.0 라이선스) 프레임워크로, 네트워크상의 다른 기기를 자동으로 검색하고 대형 모델의 레이어를 모든 기기에 분할함으로써 단일 기기로는 실행할 수 없는 모델을 실행할 수 있게 합니다. Mac은 Mac끼리, Linux 머신은 Linux끼리 클러스터를 구성하며 둘을 하나의 클러스터에 섞을 수는 없다.** Apple의 배열 연산 프레임워크인 [MLX](https://github.com/ml-explore/mlx)를 추론 백엔드 및 기기 간 통신에 사용하며, 이 분할 위에 텐서 병렬화를 추가해 더욱 가속하고, macOS 26.2 이상을 실행하는 Thunderbolt 5 탑재 Mac에서는 클러스터 구성원 간 지연 시간을 줄이기 위해 Thunderbolt를 통한 RDMA를 지원합니다. exo는 OpenAI Chat Completions, OpenAI Responses, Claude Messages, Ollama 호환 API를 제공하므로, 기존 대부분의 로컬 AI 클라이언트는 변경 없이 exo 클러스터를 가리킬 수 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'exo란 무엇이며, 여러 기기에서 대형 AI 모델을 실행할 수 있게 해주는 방식은 무엇인가요?',
@@ -2068,8 +2068,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '요약 — exo',
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: 'exo는 여러 대의 Apple Silicon Mac — 그리고 CPU 전용으로 지원되는 Linux 머신 — 을 자동 기기 검색과 토폴로지 인식 모델 샤딩을 이용해 하나의 분산 추론 클러스터로 묶어, 단일 기기로는 실행할 수 없는 모델을 실행할 수 있게 해주는 무료 오픈소스(Apache-2.0) 프레임워크다.' },
-          { type: 'plain-terms', text: '거대한 모델을 로드할 만큼 충분한 메모리를 갖춘 매우 비싼 머신을 한 대 구입하거나 클라우드 GPU 시간을 임대하는 대신, exo는 이미 보유한 여러 대의 Mac(또는 Linux 머신)을 네트워크로 연결해 하나의 더 큰 컴퓨터처럼 동작하게 하고, 모델의 레이어를 모든 기기에 자동으로 분할한다.' },
+          { type: 'one-sentence', text: 'exo는 여러 대의 Apple Silicon Mac — 그리고 CPU 전용으로 지원되는 Linux 머신 — 을 자동 기기 검색과 토폴로지 인식 모델 샤딩을 이용해 하나의 분산 추론 클러스터로 묶어, 단일 기기로는 실행할 수 없는 모델을 실행할 수 있게 해주는 무료 오픈소스(Apache-2.0) 프레임워크다. Mac은 Mac끼리, Linux 머신은 Linux끼리 클러스터를 구성하며 둘을 하나의 클러스터에 섞을 수는 없다.' },
+          { type: 'plain-terms', text: '거대한 모델을 로드할 만큼 충분한 메모리를 갖춘 매우 비싼 머신을 한 대 구입하거나 클라우드 GPU 시간을 임대하는 대신, exo는 이미 보유한 여러 대의 Mac(또는 Linux 머신)을 네트워크로 연결해 하나의 더 큰 컴퓨터처럼 동작하게 하고, 모델의 레이어를 모든 기기에 자동으로 분할한다. Mac은 Mac끼리, Linux 머신은 Linux끼리 클러스터를 구성하며 둘을 하나의 클러스터에 섞을 수는 없다.' },
         ],
         items: [
           '무료, 오픈소스, Apache-2.0 라이선스, 저작권은 저장소 자체의 [LICENSE 파일](https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE)에 따라 Exo Technologies Ltd에 있음 — 2026년 9월 12일 확인',
@@ -2141,7 +2141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           { title: '모델 로딩', content: 'exo 자체 README는 [Hugging Face Hub](https://huggingface.co)에서 직접 커스텀 모델을 로드하는 방법과, Linux에서는 `~/.local/share/exo/custom_model_cards/`(macOS는 대응 경로)에 저장된 커스텀 로컬 모델 카드에 대한 지원을 문서화하고 있다. exo 자체 설정 문서는 `EXO_ENABLE_IMAGE_MODELS`를 이미지 모델 지원을 활성화하는 플래그로 명시하며, 기본값은 비활성화다.' },
           { title: 'macOS 플랫폼 등급', content: 'exo 자체 [PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md)는 Apple Silicon Mac을 "Tier 1" 지원(테스트 및 유지보수됨)으로 분류하며, Mac Studio M3 Ultra, Mac Mini M4 Pro, MacBook Pro M5/M4 Max를 구체적으로 테스트된 하드웨어로 명시한다. 이후 Apple은 Mac mini(M6/M5 Pro)와 Mac Studio(M5 Max/M5 Ultra)를 출시했다. 최신 테스트된 하드웨어 목록은 exo의 PLATFORMS.md를 직접 확인하라.' },
-          { title: 'Linux 지원', content: 'exo 자체 README와 PLATFORMS.md는 Linux가 현재 CPU로만 실행된다는 점을 명확히 밝히고 있다. GPU 지원(CUDA와 Vulkan 모두 계획됨으로 표기되어 있으나 아직 제공되지 않음)은 "개발 중"으로 설명되며, 이 리뷰 작성 시점 기준 Linux CUDA 및 CPU 지원은 모두 exo 자체 로드맵의 "계획됨 — Tier 1" 섹션에 나열되어 있다.' },
+          { title: 'Linux 지원', content: 'exo 자체 README에 따르면 Linux는 현재 CPU로만 실행되며 GPU 지원은 "개발 중"이다. PLATFORMS.md 로드맵은 Linux의 CUDA 및 Vulkan GPU 지원을 이 리뷰 작성 시점 기준 아직 제공되지 않는 계획 항목으로 표시한다.' },
           { title: 'Windows 지원', content: 'exo 자체 PLATFORMS.md는 Windows CUDA와 Windows CPU 지원을 단기 Linux 로드맵 항목과 분리되고 그 이후에 위치한 "Longer term!" 제목 아래에만 나열하고 있다 — Windows는 현재 지원되지 않는다.' },
         ],
         note: '활발히 개발 중인 프로젝트의 플랫폼 지원은 릴리스마다 바뀐다 — 이를 기반으로 배포 계획을 세우기 전에 [exo의 PLATFORMS.md](https://github.com/exo-explore/exo/blob/main/PLATFORMS.md)에서 Linux/Windows의 최신 상태를 직접 확인하라.',
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽을거리',
         items: [
           '[로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그로, exo의 디렉터리 항목을 포함한다.',
-          '[llama.cpp 설명](/ko/power-local-llm/llama-cpp-explained) — GGUF를 우선시하는 추론 엔진에 대한 배경 지식으로, 그 실험적인 RPC 백엔드는 같은 종류의 프로젝트 중 exo의 클러스터링에 가장 가까운 대안이다.',
+          '[llama.cpp 설명](/ko/power-local-llm/llama-cpp-explained) — GGUF를 우선시하는 추론 엔진에 대한 배경 지식으로, 그 실험적인 RPC 백엔드는 exo의 클러스터링에 가장 가까운 llama.cpp 대안이다.',
           '[MLX-LM 설명](/ko/power-local-llm/mlx-lm-explained) — exo가 분산 클러스터링을 구축하는 기반이 되는 단일 기기용 MLX 추론 라이브러리.',
           '[vLLM 설명](/ko/power-local-llm/vllm-explained) — 프로덕션급 단일/다중 GPU 서빙 엔진으로, exo의 다중 기기 클러스터링과는 다른 확장 방식이다.',
           '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — 클러스터링이 전혀 필요 없는 사람을 위한 더 간단한 단일 기기용 로컬 LLM 도구.',
