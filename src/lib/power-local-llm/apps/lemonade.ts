@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, modelLibrary: true, headless: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-12-11', // GitHub release/last commit, read 2026-12-11
-  lastUpstreamUpdateSource: 'https://github.com/lemonade-sdk/lemonade/commits',
+  lastUpstreamUpdate: '2026-12-23', // GitHub release v2026.52.0, read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.52.0',
   reviewSlug: 'lemonade-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }
