@@ -10,7 +10,7 @@
   <!-- Column headers -->
   <text x="32" y="70" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E">级别</text>
   <text x="155" y="70" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E">质量</text>
-  <text x="235" y="70" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E">文件大小</text>
+  <text x="235" y="70" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E">相对Q8_0大小</text>
   <text x="330" y="70" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#79747E">推荐用途</text>
 
   <!-- Header divider -->
@@ -28,7 +28,7 @@
   <text x="32" y="132" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">Q5_K_M</text>
   <text x="155" y="132" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#34A853">~98%</text>
   <text x="235" y="132" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">×0.62</text>
-  <text x="330" y="132" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">12GB以上手机 (iPhone Pro Max等)</text>
+  <text x="330" y="132" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">12GB以上手机 (iPhone 17 Pro / Pro Max等)</text>
   <line x1="16" y1="144" x2="784" y2="144" stroke="#F7F2FA" stroke-width="1"/>
 
   <!-- Row 3 -->
@@ -55,5 +55,5 @@
   <line x1="16" y1="240" x2="784" y2="240" stroke="#E8DEF8" stroke-width="1.5"/>
 
   <!-- Footer text -->
-  <text x="400" y="259" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">★ 从这里开始 · Q4_K_M = ~95%质量，×0.5文件大小 · promptquorum.com</text>
+  <text x="400" y="259" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">★ 从这里开始 · Q4_K_M = ~95%质量，文件大小约为Q8_0的一半 · promptquorum.com</text>
 </svg>

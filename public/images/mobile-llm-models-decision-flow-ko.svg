@@ -32,7 +32,7 @@
   <text font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle" x="500" y="128">3</text>
   <text font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#1C1B1F" text-anchor="middle" x="500" y="163">용도 선택</text>
   <text font-family="'SF Mono',Monaco,monospace" font-size="10" fill="#49454F" text-anchor="middle" x="500" y="180">속도 → SmolLM 2</text>
-  <text font-family="'SF Mono',Monaco,monospace" font-size="10" fill="#49454F" text-anchor="middle" x="500" y="193">다국어 → Qwen 2.5</text>
+  <text font-family="'SF Mono',Monaco,monospace" font-size="10" fill="#49454F" text-anchor="middle" x="500" y="193">다국어 → Qwen3</text>
 
   <!-- Arrow 3 -->
   <text font-family="system-ui,-apple-system,sans-serif" font-size="20" fill="#6750A4" text-anchor="middle" x="600" y="128">→</text>
