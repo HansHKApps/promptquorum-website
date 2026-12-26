@@ -116,3 +116,4 @@ Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check;
 12-26 ~15:30: link broken by packet 2 (hardware guide -> GPU buying guide) fixed on main e6d4128bf. Packet 12 helper skipped git hooks on its last two commits (check covers it). 11, 12, 15 in check; 14, 16 being fixed; 17 not started.
 12-26 ~15:45: packets 1-5, 7-11, 13 merged. 12, 15 in check; 14 in second check; 16, 17 being fixed. Disk 39 GB.
 12-26: all 17 packets fixed; 1-5, 7-16 merged; 17 in check; 6 unmerged. Now: sections A-H (branches top200-sabc, top200-sefh, top200-sg; D proposal in this folder).
+12-26: packet 17 merged. All packets merged except 6 (one deck bullet).
