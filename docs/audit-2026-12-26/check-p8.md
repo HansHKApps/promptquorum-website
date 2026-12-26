@@ -84,3 +84,23 @@ Refresh integrity: the script reports FAIL for all six because lines were replac
 ## Note, not blocking
 
 The four `public/images/ai-coding-assistant-*-en.svg` files still name Windsurf and Continue.dev. No article references them.
+
+# Packet 8, round 2: final check
+
+Branch commit checked: 3452523a1 against origin/main. Date: 2026-12-26.
+
+## Verdict: PASS
+
+- Open item 1 (GPU guide): closed in 9 languages. "33B comfortably" is now "fits 33B at Q4 with little headroom", matching the 22-24 GB rule; the "16 GB runs a 24B Q4 model" clause is gone everywhere (no "24B" left in the file), sentences end cleanly.
+- Open item 2 (Real-ESRGAN plain terms): closed in 9 languages. "Free and open source" is the only stated difference; running on your own GPU or CPU is a separate sentence.
+- No new problem in the changed passages. Both files parse (esbuild).
+- Net diff against origin/main: no held page (`pairs[].hold`) and no control page; `check:protected-pages` run again.
+
+## Risk check (risk-checker skill; EN and DE changed sections and summaries, other languages changed passages; round 1 results stand otherwise)
+
+| File | Gate | Notes |
+|---|---|---|
+| best-gpu-buying-guide-local-llm-2026 | Risk gate: PASS | The older MEDIUM from round 1 (DE Mindfactory/alternate price remark without source) is unchanged, not blocking. |
+| real-esrgan-ai-image-upscaler-review | Risk gate: PASS | No finding in changed text. |
+
+Refresh integrity: the script reports FAIL for both because lines were replaced; the replaced lines are the audit fixes and the two round 1 wording items, so they are justified. Copy overlap not checked. Pattern audit, not legal advice.
