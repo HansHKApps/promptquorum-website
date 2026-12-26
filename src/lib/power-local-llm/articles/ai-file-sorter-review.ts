@@ -24,7 +24,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorter Review: Local AI That Renames and Sorts Files',
     seoTitle: 'AI File Sorter Review: Local AI Renames and Sorts Files',
     intro:
-      'AI File Sorter is a free, open-source desktop app for Windows, macOS and Linux that proposes folders and cleaner file names for messy files, using a built-in local model by default or your own OpenAI or Gemini account. Nothing is moved or renamed until you approve the suggestions. This review reflects its website, README, FAQ, release notes and Microsoft Store listing as checked on 28 October 2026.',
+      'AI File Sorter is a free, open-source desktop app for Windows, macOS and Linux that proposes folders and cleaner file names for messy files, using a built-in local model by default or your own OpenAI or Gemini account. Nothing is moved or renamed until you approve the suggestions. This review reflects its website, README, FAQ, release notes and Microsoft Store listing as checked on 28 October 2026. Release details were checked again in December 2026.',
     metaDescription:
       'AI File Sorter review: free AGPL desktop app that suggests folders and file names with local models or your own API key. Install, privacy, undo and limits.',
     twitterDescription:
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI-File-Sorter-Rezension: lokale KI zum Umbenennen und Sortieren',
     seoTitle: 'AI-File-Sorter-Rezension: lokale KI sortiert Dateien',
     intro:
-      'AI File Sorter ist eine kostenlose, quelloffene Desktop-App für Windows, macOS und Linux, die für unordentliche Dateien Ordner und sauberere Dateinamen vorschlägt, standardmäßig mit einem eingebauten lokalen Modell oder mit Ihrem eigenen OpenAI- oder Gemini-Konto. Es wird nichts verschoben oder umbenannt, bevor Sie die Vorschläge bestätigen. Diese Rezension stützt sich auf Website, README, FAQ, Versionshinweise und Microsoft-Store-Eintrag, geprüft am 28. Oktober 2026.',
+      'AI File Sorter ist eine kostenlose, quelloffene Desktop-App für Windows, macOS und Linux, die für unordentliche Dateien Ordner und sauberere Dateinamen vorschlägt, standardmäßig mit einem eingebauten lokalen Modell oder mit Ihrem eigenen OpenAI- oder Gemini-Konto. Es wird nichts verschoben oder umbenannt, bevor Sie die Vorschläge bestätigen. Diese Rezension stützt sich auf Website, README, FAQ, Versionshinweise und Microsoft-Store-Eintrag, geprüft am 28. Oktober 2026. Die Angaben zum Release wurden im Dezember 2026 erneut geprüft.',
     metaDescription:
       'AI-File-Sorter-Rezension: kostenlose AGPL-Desktop-App, die Ordner und Dateinamen mit lokalen Modellen oder eigenem API-Schlüssel vorschlägt. Datenschutz.',
     twitterDescription:
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de AI File Sorter: IA local para renombrar y ordenar archivos',
     seoTitle: 'Reseña de AI File Sorter: IA local que ordena archivos',
     intro:
-      'AI File Sorter es una aplicación de escritorio gratuita y de código abierto para Windows, macOS y Linux que propone carpetas y nombres de archivo más claros para archivos desordenados, por defecto con un modelo local integrado o con tu propia cuenta de OpenAI o Gemini. No se mueve ni se renombra nada hasta que apruebas las sugerencias. Esta reseña se basa en su sitio web, su README, sus preguntas frecuentes, sus notas de versión y su ficha de Microsoft Store, comprobados el 28 de octubre de 2026.',
+      'AI File Sorter es una aplicación de escritorio gratuita y de código abierto para Windows, macOS y Linux que propone carpetas y nombres de archivo más claros para archivos desordenados, por defecto con un modelo local integrado o con tu propia cuenta de OpenAI o Gemini. No se mueve ni se renombra nada hasta que apruebas las sugerencias. Esta reseña se basa en su sitio web, su README, sus preguntas frecuentes, sus notas de versión y su ficha de Microsoft Store, comprobados el 28 de octubre de 2026. Los datos de la versión se volvieron a comprobar en diciembre de 2026.',
     metaDescription:
       'Reseña de AI File Sorter: app de escritorio gratuita AGPL que propone carpetas y nombres con modelos locales o tu clave API. Privacidad y deshacer.',
     twitterDescription:
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test d’AI File Sorter : une IA locale qui renomme et trie les fichiers',
     seoTitle: 'Test d’AI File Sorter : IA locale pour trier les fichiers',
     intro:
-      'AI File Sorter est une application de bureau gratuite et open source pour Windows, macOS et Linux qui propose des dossiers et des noms de fichiers plus clairs pour des fichiers en désordre, par défaut avec un modèle local intégré ou avec votre propre compte OpenAI ou Gemini. Rien n’est déplacé ni renommé tant que vous n’avez pas validé les suggestions. Ce test s’appuie sur son site, son README, sa FAQ, ses notes de version et sa fiche Microsoft Store, vérifiés le 28 octobre 2026.',
+      'AI File Sorter est une application de bureau gratuite et open source pour Windows, macOS et Linux qui propose des dossiers et des noms de fichiers plus clairs pour des fichiers en désordre, par défaut avec un modèle local intégré ou avec votre propre compte OpenAI ou Gemini. Rien n’est déplacé ni renommé tant que vous n’avez pas validé les suggestions. Ce test s’appuie sur son site, son README, sa FAQ, ses notes de version et sa fiche Microsoft Store, vérifiés le 28 octobre 2026. Les informations sur la version ont été revérifiées en décembre 2026.',
     metaDescription:
       'Test d’AI File Sorter : appli gratuite AGPL qui propose dossiers et noms de fichiers avec un modèle local ou votre clé API. Confidentialité, annulation.',
     twitterDescription:
@@ -1264,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorterレビュー：ローカルAIでファイルを整理・改名',
     seoTitle: 'AI File Sorterレビュー：ローカルAIでファイル整理',
     intro:
-      'AI File Sorterは、Windows・macOS・Linux向けの無料のオープンソースのデスクトップアプリです。散らかったファイルに対し、フォルダーとわかりやすいファイル名を提案します。標準では内蔵のローカルモデルを使い、自分のOpenAIまたはGeminiアカウントも選べます。提案を承認するまで、ファイルは移動も改名もされません。本レビューは、公式サイト、README、FAQ、リリースノート、Microsoft Storeの掲載内容を2026年10月28日に確認した結果に基づきます。',
+      'AI File Sorterは、Windows・macOS・Linux向けの無料のオープンソースのデスクトップアプリです。散らかったファイルに対し、フォルダーとわかりやすいファイル名を提案します。標準では内蔵のローカルモデルを使い、自分のOpenAIまたはGeminiアカウントも選べます。提案を承認するまで、ファイルは移動も改名もされません。本レビューは、公式サイト、README、FAQ、リリースノート、Microsoft Storeの掲載内容を2026年10月28日に確認した結果に基づきます。リリース情報は2026年12月に再確認しました。',
     metaDescription:
       'AI File Sorterのレビュー。ローカルモデルや自分のAPIキーでフォルダーとファイル名を提案する、無料のAGPLデスクトップアプリ。プライバシーと元に戻す機能。',
     twitterDescription:
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do AI File Sorter: IA local para renomear e organizar arquivos',
     seoTitle: 'Análise do AI File Sorter: IA local que organiza arquivos',
     intro:
-      'O AI File Sorter é um aplicativo de desktop gratuito e de código aberto para Windows, macOS e Linux que sugere pastas e nomes de arquivo mais claros para arquivos bagunçados, por padrão com um modelo local integrado ou com a sua própria conta da OpenAI ou do Gemini. Nada é movido ou renomeado até você aprovar as sugestões. Esta análise se baseia no site, no README, nas perguntas frequentes, nas notas de versão e na página da Microsoft Store, verificados em 28 de outubro de 2026.',
+      'O AI File Sorter é um aplicativo de desktop gratuito e de código aberto para Windows, macOS e Linux que sugere pastas e nomes de arquivo mais claros para arquivos bagunçados, por padrão com um modelo local integrado ou com a sua própria conta da OpenAI ou do Gemini. Nada é movido ou renomeado até você aprovar as sugestões. Esta análise se baseia no site, no README, nas perguntas frequentes, nas notas de versão e na página da Microsoft Store, verificados em 28 de outubro de 2026. Os dados da versão foram verificados novamente em dezembro de 2026.',
     metaDescription:
       'Análise do AI File Sorter: app de desktop gratuito AGPL que sugere pastas e nomes com modelos locais ou sua chave de API. Privacidade, desfazer e limites.',
     twitterDescription:
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة AI File Sorter: ذكاء اصطناعي محلي لإعادة تسمية الملفات وفرزها',
     seoTitle: 'مراجعة AI File Sorter: ذكاء اصطناعي محلي لفرز الملفات',
     intro:
-      'AI File Sorter تطبيق سطح مكتب مجاني ومفتوح المصدر لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء ملفات أوضح للملفات غير المنظمة، افتراضيًا بنموذج محلي مدمج أو بحسابك الخاص في OpenAI أو Gemini. لا يُنقل أي ملف ولا يُعاد تسميته قبل أن توافق على الاقتراحات. تستند هذه المراجعة إلى موقع التطبيق وملف README والأسئلة الشائعة وملاحظات الإصدار وصفحته في Microsoft Store، وقد روجعت في 28 أكتوبر 2026.',
+      'AI File Sorter تطبيق سطح مكتب مجاني ومفتوح المصدر لأنظمة Windows وmacOS وLinux، يقترح مجلدات وأسماء ملفات أوضح للملفات غير المنظمة، افتراضيًا بنموذج محلي مدمج أو بحسابك الخاص في OpenAI أو Gemini. لا يُنقل أي ملف ولا يُعاد تسميته قبل أن توافق على الاقتراحات. تستند هذه المراجعة إلى موقع التطبيق وملف README والأسئلة الشائعة وملاحظات الإصدار وصفحته في Microsoft Store، وقد روجعت في 28 أكتوبر 2026. وأعيد التحقق من بيانات الإصدار في ديسمبر 2026.',
     metaDescription:
       'مراجعة AI File Sorter: تطبيق مجاني بترخيص AGPL يقترح المجلدات وأسماء الملفات بنماذج محلية أو بمفتاح API الخاص بك. الخصوصية والتراجع والحدود.',
     twitterDescription:
@@ -2170,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorter 评测：用本地 AI 重命名并整理文件',
     seoTitle: 'AI File Sorter 评测：本地 AI 整理文件',
     intro:
-      'AI File Sorter 是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，可为杂乱的文件建议文件夹和更清晰的文件名，默认使用内置本地模型，也可以使用你自己的 OpenAI 或 Gemini 账号。在你确认建议之前，不会移动或重命名任何文件。本评测依据其官网、README、FAQ、版本说明和 Microsoft Store 页面，核查日期为 2026 年 10 月 28 日。',
+      'AI File Sorter 是一款适用于 Windows、macOS 和 Linux 的免费开源桌面应用，可为杂乱的文件建议文件夹和更清晰的文件名，默认使用内置本地模型，也可以使用你自己的 OpenAI 或 Gemini 账号。在你确认建议之前，不会移动或重命名任何文件。本评测依据其官网、README、FAQ、版本说明和 Microsoft Store 页面，核查日期为 2026 年 10 月 28 日。版本信息已于 2026 年 12 月再次核查。',
     metaDescription:
       'AI File Sorter 评测：免费的 AGPL 桌面应用，用本地模型或自己的 API 密钥建议文件夹和文件名。隐私、撤销与已知局限一览。',
     twitterDescription:
@@ -2472,7 +2472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI File Sorter 리뷰: 로컬 AI로 파일 이름 변경·정리',
     seoTitle: 'AI File Sorter 리뷰: 로컬 AI 파일 정리',
     intro:
-      'AI File Sorter는 Windows, macOS, Linux용 무료 오픈소스 데스크톱 앱으로, 흩어진 파일에 대해 폴더와 더 알아보기 쉬운 파일 이름을 제안합니다. 기본적으로 내장 로컬 모델을 사용하며, 본인의 OpenAI 또는 Gemini 계정도 선택할 수 있습니다. 제안을 승인하기 전에는 파일을 이동하거나 이름을 바꾸지 않습니다. 이 리뷰는 공식 웹사이트, README, FAQ, 릴리스 노트, Microsoft Store 등록 정보를 2026년 10월 28일에 확인한 내용을 바탕으로 합니다.',
+      'AI File Sorter는 Windows, macOS, Linux용 무료 오픈소스 데스크톱 앱으로, 흩어진 파일에 대해 폴더와 더 알아보기 쉬운 파일 이름을 제안합니다. 기본적으로 내장 로컬 모델을 사용하며, 본인의 OpenAI 또는 Gemini 계정도 선택할 수 있습니다. 제안을 승인하기 전에는 파일을 이동하거나 이름을 바꾸지 않습니다. 이 리뷰는 공식 웹사이트, README, FAQ, 릴리스 노트, Microsoft Store 등록 정보를 2026년 10월 28일에 확인한 내용을 바탕으로 합니다. 릴리스 정보는 2026년 12월에 다시 확인했습니다.',
     metaDescription:
       'AI File Sorter 리뷰: 로컬 모델이나 본인의 API 키로 폴더와 파일 이름을 제안하는 무료 AGPL 데스크톱 앱. 개인정보, 실행 취소, 한계를 정리했습니다.',
     twitterDescription:
