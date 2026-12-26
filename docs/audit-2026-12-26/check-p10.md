@@ -77,3 +77,25 @@ Refresh integrity: the script reports removed or replaced lines (FAIL by default
 - TypeScript: no parse errors in the 10 files; `tsc` errors only in `scripts/test-mcp-spec.ts` (missing modules).
 - `test:article-skin`, month drift, protected pages: pass.
 - `check:page-updater`: INCOMPLETE on currency localization in some locales (how-much, apple-mlx, off-grid, swerve, gmktec); no prices were changed by this packet.
+
+# Check packet 10, round 2, final (2026-12-26)
+
+Verdict: **FAIL** (one new item, two zh sentences; N1-N3 are closed)
+
+Round 2 commit 0a9723f41. The tool-calling article and deck are out of the packet (not in the net diff against the merge-base 756790c14) and are not part of this verdict; this includes both minor items of round 1, which were deck lines.
+
+| Item | Result |
+|---|---|
+| N1 battery bullet | CLOSED in all 9 languages |
+| N2 capitals | CLOSED (en, es, pt, de, fr; ar, ja, zh, ko have no capitals) |
+| N3 list-price wording | CLOSED (es column key and rows consistent; signal rows read in all 9 languages) |
+
+## Still to fix
+
+### N4 `src/lib/smart-home/articles/gmktec-g3-plus-local-ai-review.ts` (zh, lines 2089 and 2454)
+`将 16 GB / 512 GB 版本商店价为 $329.99` is not a sentence: the round 1 fix (0f238cf8f) replaced `标价为` with `商店价为` after `将`. In both lines use `版本的商店价定为 $329.99`. Round 1 of this check missed it.
+
+## Other checks
+- Parse check: both changed .ts files, 0 errors.
+- Held pages (pairs[].hold) and protected pages: none in the net diff.
+- risk-checker (EN+DE read in full, other languages on changed passages): best-laptops-local-llm.ts PASS, gmktec-g3-plus-local-ai-review.ts PASS; 0 CRITICAL, 0 HIGH. The pre-scan's R16 hit on the gmktec reviewRating is an older, disclosed editorial rating and is not counted. Pattern audit, not legal advice.
