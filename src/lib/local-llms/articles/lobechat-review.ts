@@ -91,12 +91,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Rename: the project and its repository moved from LobeChat to LobeHub; the old repository address redirects.',
           'Platforms: desktop installers for macOS, Windows and Linux (version 2.3.12, published 26 December 2026), plus the cloud app and self-hosting.',
           'Local models: Ollama is a supported provider, set up like any other.',
-          `Code: ${st.en('lobechat')} GitHub stars; the repository was last updated on 11 December 2026.`,
+          `Code: ${st.en('lobechat')} GitHub stars; the repository was last updated on 26 December 2026.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the official website, the GitHub repository and its documentation, and the privacy policy, checked on 11 December 2026. It involved no hands-on use or benchmarking.',
+            text: 'This review is based on the official website, the GitHub repository and its documentation, and the privacy policy, checked on 11 December 2026. It involved no hands-on use or benchmarking. Version and release details were re-checked on 26 December 2026.',
           },
         ],
       },
@@ -421,12 +421,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Umbenennung: Projekt und Repository wurden von LobeChat in LobeHub umbenannt; die alte Repository-Adresse leitet weiter.',
           'Plattformen: Desktop-Installer für macOS, Windows und Linux (Version 2.3.12, veröffentlicht am 26. Dezember 2026) sowie die Cloud-App und Self-Hosting.',
           'Lokale Modelle: Ollama ist ein unterstützter Provider und wird wie jeder andere eingerichtet.',
-          `Code: ${st.de('lobechat')} GitHub-Sterne; das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert.`,
+          `Code: ${st.de('lobechat')} GitHub-Sterne; das Repository wurde zuletzt am 26. Dezember 2026 aktualisiert.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf die offizielle Website, das GitHub-Repository mit Dokumentation und die Datenschutzerklärung, geprüft am 11. Dezember 2026. Praktische Tests oder Benchmarks gab es nicht.',
+            text: 'Diese Rezension stützt sich auf die offizielle Website, das GitHub-Repository mit Dokumentation und die Datenschutzerklärung, geprüft am 11. Dezember 2026. Praktische Tests oder Benchmarks gab es nicht. Versions- und Release-Angaben wurden am 26. Dezember 2026 erneut geprüft.',
           },
         ],
       },
@@ -721,12 +721,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cambio de nombre: el proyecto y su repositorio pasaron de LobeChat a LobeHub; la dirección antigua del repositorio redirige.',
           'Plataformas: instaladores de escritorio para macOS, Windows y Linux (versión 2.3.12, publicada el 26 de diciembre de 2026), además de la app en la nube y el autoalojamiento.',
           'Modelos locales: Ollama es un proveedor compatible y se configura como cualquier otro.',
-          `Código: ${st.es('lobechat')} estrellas en GitHub; el repositorio se actualizó por última vez el 11 de diciembre de 2026.`,
+          `Código: ${st.es('lobechat')} estrellas en GitHub; el repositorio se actualizó por última vez el 26 de diciembre de 2026.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web oficial, el repositorio de GitHub con su documentación y la política de privacidad, consultados el 11 de diciembre de 2026. No hubo uso práctico ni pruebas de rendimiento.',
+            text: 'Esta reseña se basa en el sitio web oficial, el repositorio de GitHub con su documentación y la política de privacidad, consultados el 11 de diciembre de 2026. No hubo uso práctico ni pruebas de rendimiento. Los datos de versión y lanzamiento se volvieron a comprobar el 26 de diciembre de 2026.',
           },
         ],
       },
@@ -1021,12 +1021,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Changement de nom : le projet et son dépôt sont passés de LobeChat à LobeHub ; l\'ancienne adresse du dépôt redirige.',
           'Plateformes : installateurs de bureau pour macOS, Windows et Linux (version 2.3.12, publiée le 26 décembre 2026), plus l\'application cloud et l\'auto-hébergement.',
           'Modèles locaux : Ollama est un fournisseur pris en charge, configuré comme n\'importe quel autre.',
-          `Code : ${st.fr('lobechat')} étoiles GitHub ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026.`,
+          `Code : ${st.fr('lobechat')} étoiles GitHub ; le dépôt a été mis à jour pour la dernière fois le 26 décembre 2026.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s\'appuie sur le site officiel, le dépôt GitHub avec sa documentation et la politique de confidentialité, consultés le 11 décembre 2026. Il n\'a comporté ni usage pratique ni benchmark.',
+            text: 'Ce test s\'appuie sur le site officiel, le dépôt GitHub avec sa documentation et la politique de confidentialité, consultés le 11 décembre 2026. Il n\'a comporté ni usage pratique ni benchmark. Les informations de version et de publication ont été revérifiées le 26 décembre 2026.',
           },
         ],
       },
@@ -1321,12 +1321,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '名称変更：プロジェクトとリポジトリはLobeChatからLobeHubに変わり、旧リポジトリのアドレスは転送されます。',
           '対応環境：macOS、Windows、Linux用のデスクトップインストーラー（バージョン2.3.12、2026年12月26日公開）に加え、クラウド版とセルフホストがあります。',
           'ローカルモデル：Ollamaは対応プロバイダーで、他と同じように設定します。',
-          `コード：GitHubスターは${st.ja('lobechat')}、リポジトリの最終更新は2026年12月11日です。`,
+          `コード：GitHubスターは${st.ja('lobechat')}、リポジトリの最終更新は2026年12月26日です。`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、公式サイト、GitHubリポジトリとそのドキュメント、プライバシーポリシーを2026年12月11日に確認した内容に基づきます。実際の使用やベンチマークは行っていません。',
+            text: 'このレビューは、公式サイト、GitHubリポジトリとそのドキュメント、プライバシーポリシーを2026年12月11日に確認した内容に基づきます。実際の使用やベンチマークは行っていません。バージョンとリリース情報は2026年12月26日に再確認しました。',
           },
         ],
       },
@@ -1621,12 +1621,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mudança de nome: o projeto e o repositório passaram de LobeChat para LobeHub; o endereço antigo do repositório redireciona.',
           'Plataformas: instaladores de desktop para macOS, Windows e Linux (versão 2.3.12, publicada em 26 de dezembro de 2026), além do app na nuvem e da hospedagem própria.',
           'Modelos locais: o Ollama é um provedor compatível e é configurado como qualquer outro.',
-          `Código: ${st.pt('lobechat')} estrelas no GitHub; o repositório foi atualizado pela última vez em 11 de dezembro de 2026.`,
+          `Código: ${st.pt('lobechat')} estrelas no GitHub; o repositório foi atualizado pela última vez em 26 de dezembro de 2026.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site oficial, no repositório do GitHub com a documentação e na política de privacidade, consultados em 11 de dezembro de 2026. Não houve uso prático nem testes de desempenho.',
+            text: 'Esta análise se baseia no site oficial, no repositório do GitHub com a documentação e na política de privacidade, consultados em 11 de dezembro de 2026. Não houve uso prático nem testes de desempenho. Os dados de versão e lançamento foram conferidos novamente em 26 de dezembro de 2026.',
           },
         ],
       },
@@ -1921,12 +1921,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تغيير الاسم: انتقل المشروع ومستودعه من LobeChat إلى LobeHub، ويُحوَّل عنوان المستودع القديم إلى الجديد.',
           'المنصات: مثبّتات سطح المكتب لأنظمة macOS وWindows وLinux (الإصدار 2.3.12، نُشر في 26 ديسمبر 2026)، إضافة إلى التطبيق السحابي والاستضافة الذاتية.',
           'النماذج المحلية: Ollama مزوّد مدعوم ويُضبط مثل أي مزوّد آخر.',
-          `الشيفرة: ${st.ar('lobechat')} نجمة على GitHub، وآخر تحديث للمستودع في 11 ديسمبر 2026.`,
+          `الشيفرة: ${st.ar('lobechat')} نجمة على GitHub، وآخر تحديث للمستودع في 26 ديسمبر 2026.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى الموقع الرسمي ومستودع GitHub وتوثيقه وسياسة الخصوصية، وقد روجعت في 11 ديسمبر 2026. ولم تتضمن استخدامًا عمليًا ولا اختبارات أداء.',
+            text: 'تستند هذه المراجعة إلى الموقع الرسمي ومستودع GitHub وتوثيقه وسياسة الخصوصية، وقد روجعت في 11 ديسمبر 2026. ولم تتضمن استخدامًا عمليًا ولا اختبارات أداء. وأُعيد التحقق من تفاصيل الإصدار في 26 ديسمبر 2026.',
           },
         ],
       },
@@ -2221,12 +2221,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '更名：项目及其仓库已从 LobeChat 改名为 LobeHub，旧仓库地址会自动跳转。',
           '平台：提供 macOS、Windows 和 Linux 桌面安装包（版本 2.3.12，2026年12月26日发布），另有云端应用和自托管。',
           '本地模型：Ollama 是受支持的提供商，设置方式与其他提供商相同。',
-          `代码：GitHub 星标 ${st.zh('lobechat')}，仓库最近更新于2026年12月11日。`,
+          `代码：GitHub 星标 ${st.zh('lobechat')}，仓库最近更新于2026年12月26日。`,
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于官方网站、GitHub 仓库及其文档和隐私政策，核查日期为2026年12月11日。未进行实际使用或基准测试。',
+            text: '本评测基于官方网站、GitHub 仓库及其文档和隐私政策，核查日期为2026年12月11日。未进行实际使用或基准测试。版本与发布信息已于2026年12月26日重新核查。',
           },
         ],
       },
@@ -2521,12 +2521,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이름 변경: 프로젝트와 저장소가 LobeChat에서 LobeHub로 바뀌었으며, 이전 저장소 주소는 새 주소로 연결됩니다.',
           '플랫폼: macOS, Windows, Linux용 데스크톱 설치 프로그램(버전 2.3.12, 2026년 12월 26일 공개)과 클라우드 앱, 셀프 호스팅이 있습니다.',
           '로컬 모델: Ollama는 지원되는 제공자이며 다른 제공자와 같은 방식으로 설정합니다.',
-          `코드: GitHub 스타 ${st.ko('lobechat')}개, 저장소는 2026년 12월 11일에 마지막으로 업데이트되었습니다.`,
+          `코드: GitHub 스타 ${st.ko('lobechat')}개, 저장소는 2026년 12월 26일에 마지막으로 업데이트되었습니다.`,
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 공식 웹사이트, GitHub 저장소와 문서, 개인정보 처리방침을 2026년 12월 11일에 확인한 내용을 바탕으로 합니다. 직접 사용이나 벤치마크는 하지 않았습니다.',
+            text: '이 리뷰는 공식 웹사이트, GitHub 저장소와 문서, 개인정보 처리방침을 2026년 12월 11일에 확인한 내용을 바탕으로 합니다. 직접 사용이나 벤치마크는 하지 않았습니다. 버전 및 릴리스 정보는 2026년 12월 26일에 다시 확인했습니다.',
           },
         ],
       },

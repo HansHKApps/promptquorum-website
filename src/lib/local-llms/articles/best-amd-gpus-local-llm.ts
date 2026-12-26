@@ -3087,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**预算之选：** RX 6800 XT——16 GB，二手约$380–410（挂牌价，2026年10月）。它在Ollama的Linux ROCm列表中，但不在AMD当前Radeon的ROCm 7.2.1支持表中。',
           '**Ollama：** 在Linux上要求ROCm v7驱动；在Windows上其ROCm列表涵盖RX 7000系列，安装其Vulkan后端后Vulkan默认启用（可用OLLAMA_VULKAN=0关闭）。',
           '**LM Studio和llama.cpp：** 都能通过Vulkan或ROCm（HIP）后端在AMD上运行。Vulkan只需图形驱动，因此ROCm识别不到显卡时先试Vulkan。',
-          '**AMD与NVIDIA：** 二手RX 7900 XTX（24 GB）比二手RTX 3090（24 GB）便宜。AMD最明显的价格优势是32 GB的R9700对比RTX 5090（按报道的实际售价约为其30%至40%），代价是提示词处理更慢。',
+          '**AMD与NVIDIA：** 二手RX 7900 XTX（24 GB）比二手RTX 3090（24 GB）便宜。AMD最明显的价格优势是32 GB的R9700对比RTX 5090（按报道的实际售价约为其20%至30%），代价是提示词处理更慢。',
           '**结论：** 看重每美元显存且能使用Linux或Vulkan时选AMD；需要仅支持CUDA的工具、训练或想最省事时选NVIDIA。价格为美国美元价格，在你所在地区会因税费和渠道而不同。',
         ],
       },
@@ -3235,7 +3235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '在以下情况选AMD：',
-          '- 想用更少的钱在单卡上获得32 GB：Radeon AI PRO R9700按报道的实际售价，价格约为RTX 5090的30%至40%。',
+          '- 想用更少的钱在单卡上获得32 GB：Radeon AI PRO R9700按报道的实际售价，价格约为RTX 5090的20%至30%。',
           '- 已经有受支持的Radeon，或者想要一张游戏表现也好的显卡。',
           '- 使用Linux或接受Vulkan，且你的工具（Ollama、llama.cpp、LM Studio）已支持AMD。',
           '在以下情况选NVIDIA：',
