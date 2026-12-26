@@ -78,7 +78,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B is the lightest Japanese-native model — runs on 4 GB RAM if other apps are closed; needs GGUF conversion for Ollama',
           'ELYZA-7B (fine-tuned Llama) is adapted for Japanese instruction following; use for Q&A and task automation',
-          'Qwen3 8B is the best multilingual choice: strong Japanese alongside Chinese and English, plus coding support',
+          'Qwen3 8B is a multilingual option: Japanese alongside Chinese and English, plus coding support',
           'Japanese text usually needs more tokens than English for the same content, so replies can feel slower than English benchmarks suggest.',
           'Q4_K_M is the minimum recommended quantization for Japanese; Q3 and below show measurable quality degradation',
         ],
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B ist das leichteste japanische Modell — läuft ab 4 GB RAM, wenn andere Apps geschlossen sind; für Ollama ist eine GGUF-Konvertierung nötig',
           'ELYZA-7B (fine-tuned Llama) ist auf japanische Instruktionsbefolgung angepasst; geeignet für Q&A und Aufgabenautomatisierung',
-          'Qwen3 8B ist die beste mehrsprachige Wahl: starkes Japanisch neben Chinesisch und Englisch, plus Coding-Unterstützung',
+          'Qwen3 8B ist eine mehrsprachige Option: Japanisch neben Chinesisch und Englisch, plus Coding-Unterstützung',
           'Japanischer Text braucht für denselben Inhalt meist mehr Tokens als englischer, daher können Antworten langsamer wirken, als englische Benchmarks nahelegen.',
           'Q4_K_M ist die empfohlene Mindest-Quantisierung für Japanisch; Q3 und darunter zeigen messbare Qualitätsverluste',
         ],
@@ -252,7 +252,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B est le modèle natif japonais le plus léger — fonctionne avec 4 Go de RAM si les autres applications sont fermées ; conversion GGUF requise pour Ollama',
           'ELYZA-7B (Llama fine-tuné) est adapté au suivi d\'instructions en japonais ; convient aux Q&R et à l\'automatisation de tâches',
-          'Qwen3 8B est le meilleur choix multilingue : japonais robuste aux côtés du chinois et de l\'anglais, plus le codage',
+          'Qwen3 8B est une option multilingue : japonais aux côtés du chinois et de l\'anglais, plus le codage',
           'Pour un même contenu, le japonais demande généralement plus de tokens que l’anglais : les réponses peuvent sembler plus lentes que ne le suggèrent les benchmarks en anglais.',
           'Q4_K_M est la quantisation minimale recommandée pour le japonais ; Q3 et en dessous montrent une dégradation mesurable',
         ],
@@ -339,7 +339,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B（Rinna株式会社製）が最軽量の日本語ネイティブモデル — 他のアプリを終了すれば4 GB RAMで動作します。OllamaにはGGUF変換が必要です',
           'ELYZA-7B（Llama 3ファインチューン）は日本語の指示追従向けに調整されたモデル — Q&Aやタスクオートメーションに使えます',
-          'Qwen3 8Bが最良の多言語モデル：日本語・中国語・英語を一つのモデルで処理、コーディングにも対応',
+          'Qwen3 8Bは多言語対応の選択肢：日本語・中国語・英語を一つのモデルで処理、コーディングにも対応',
           '同じ内容でも日本語は英語より多くのトークンを必要とするのが一般的なため、応答は英語のベンチマークから想像するより遅く感じることがあります。',
           'Q4_K_Mが日本語の推奨最低量子化。Q3以下では品質劣化が顕著、Q2は非推奨',
         ],
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B是最轻量的日语原生模型 — 关闭其他应用后可在4 GB内存上运行；在Ollama中需转换为GGUF',
           'ELYZA-7B（Llama微调版）针对日语指令跟随做了适配；适用于问答和任务自动化',
-          'Qwen3 8B是最佳多语言选择：日语能力强，同时支持中文和英文，以及代码生成',
+          'Qwen3 8B是一个多语言选择：支持日语、中文和英文，以及代码生成',
           '表达相同内容时，日语通常比英语需要更多token，因此回复可能比英语基准测试显示的感觉更慢。',
           'Q4_K_M是日语推荐的最低量化级别；Q3及以下显示可测量的质量下降',
         ],
@@ -526,7 +526,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B es el modelo nativo en japonés más ligero — funciona con 4 GB RAM si cierras las demás apps; para Ollama requiere conversión a GGUF',
           'ELYZA-7B (Llama fine-tuneado) está adaptado al seguimiento de instrucciones en japonés; úsalo para Q&A y automatización de tareas',
-          'Qwen3 8B es la mejor opción multilingüe: japonés robusto junto con chino e inglés, más soporte de programación',
+          'Qwen3 8B es una opción multilingüe: japonés junto con chino e inglés, más soporte de programación',
           'Para el mismo contenido, el japonés suele necesitar más tokens que el inglés, así que las respuestas pueden parecer más lentas de lo que sugieren los benchmarks en inglés.',
           'Q4_K_M es la cuantización mínima recomendada para japonés; Q3 y por debajo muestran degradación medible de calidad',
         ],
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B هو أخف نموذج أصيل في اليابانية — يعمل بـ4 جيجابايت RAM إذا أُغلقت التطبيقات الأخرى؛ ويتطلب التحويل إلى GGUF لاستخدامه مع Ollama',
           'ELYZA-7B (ضبط دقيق لـ Llama) مُكيَّف لاتباع التعليمات باليابانية؛ استخدمه للأسئلة والأجوبة وأتمتة المهام',
-          'Qwen3 8B هو أفضل خيار متعدد اللغات: يابانية قوية إلى جانب الصينية والإنجليزية، مع دعم للبرمجة',
+          'Qwen3 8B خيار متعدد اللغات: اليابانية إلى جانب الصينية والإنجليزية، مع دعم للبرمجة',
           'يحتاج النص الياباني عادةً إلى رموز أكثر من الإنجليزية للمحتوى نفسه، لذا قد تبدو الردود أبطأ مما توحي به الاختبارات الإنجليزية.',
           'Q4_K_M هو الحد الأدنى الموصى به للتكميم في اليابانية؛ Q3 وما دونه يُظهر تدهوراً ملحوظاً في الجودة',
         ],
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B é o modelo nativo em japonês mais leve — funciona com 4 GB de RAM se os outros apps estiverem fechados; para o Ollama exige conversão para GGUF',
           'ELYZA-7B (fine-tune do Llama) é adaptado para seguir instruções em japonês; use para Q&A e automação de tarefas',
-          'Qwen3 8B é a melhor opção multilíngue: japonês robusto junto com chinês e inglês, mais suporte a programação',
+          'Qwen3 8B é uma opção multilíngue: japonês junto com chinês e inglês, mais suporte a programação',
           'Para o mesmo conteúdo, o japonês costuma exigir mais tokens que o inglês, então as respostas podem parecer mais lentas do que sugerem os benchmarks em inglês.',
           'Q4_K_M é a quantização mínima recomendada para japonês; Q3 e abaixo mostram degradação de qualidade mensurável',
         ],
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Rinna 3.6B는 가장 가벼운 일본어 네이티브 모델입니다 — 다른 앱을 종료하면 4 GB RAM에서 실행되며, Ollama에서는 GGUF 변환이 필요합니다',
           'ELYZA-7B(Llama 파인튜닝)는 일본어 명령어 수행에 맞게 조정된 모델입니다. Q&A 및 작업 자동화에 활용하십시오',
-          'Qwen3 8B는 최고의 다국어 선택입니다: 일본어와 함께 중국어, 영어를 지원하며 코딩 기능도 포함합니다',
+          'Qwen3 8B는 다국어 선택지입니다: 일본어와 함께 중국어, 영어를 지원하며 코딩 기능도 포함합니다',
           '같은 내용이라도 일본어는 보통 영어보다 더 많은 토큰이 필요하므로, 응답이 영어 벤치마크에서 예상한 것보다 느리게 느껴질 수 있습니다.',
           'Q4_K_M은 일본어 사용 시 권장되는 최소 양자화 수준입니다; Q3 이하는 측정 가능한 품질 저하를 보입니다',
         ],
