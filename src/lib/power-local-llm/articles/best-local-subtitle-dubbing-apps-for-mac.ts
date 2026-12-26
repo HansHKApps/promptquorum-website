@@ -489,11 +489,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `What is the best subtitle app for Mac?`,
         answer: `It depends on your Mac’s chip, your macOS version and the result you need. Captionshaper is a free subtitle app for Apple silicon, Sablate also lists Intel Macs, Whisper Mate installs from the Mac App Store, SmartSub and AudioSmith dub videos, and Subtitle Edit corrects the result.`,
         bullets: [
-          `Free subtitles with captions burned in, on Apple silicon: Captionshaper. An Intel Mac, or styled burned-in captions: Sablate.`,
+          `Free subtitles with captions burned in, on Apple silicon: Captionshaper. An Intel Mac, or styled burned-in captions (a small mark on the free export): Sablate.`,
           `Mac App Store install, bilingual SRT files and burned-in subtitles: Whisper Mate.`,
           `Translate and dub a video: SmartSub (Homebrew, Apple silicon or Intel) or AudioSmith (Apple silicon, macOS 15 or later).`,
           `Correct or convert a subtitle file: Subtitle Edit. Subtitles inside DaVinci Resolve or Premiere Pro: AutoSubs.`,
-          `Nothing to install: OpenSubs in a browser tab, or its Mac desktop app.`,
+          `Nothing to install: OpenSubs in a browser tab (its Mac desktop app is an optional install).`,
         ],
       },
     },
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Subtitles are timed text shown on a video; dubbing replaces the spoken audio with a new voice, often in another language. “Local” means the app does the work on your own Mac instead of at a web service. Some apps use online engines for translation or voices, so check the Runs column.` },
         ],
         items: [
-          `Free subtitles on Apple silicon: ${reviewLink('captionshaper', 'en')}. An Intel Mac, or styled burned-in captions: ${reviewLink('sablate', 'en')}.`,
+          `Free subtitles on Apple silicon: ${reviewLink('captionshaper', 'en')}. An Intel Mac, or styled burned-in captions (a small mark on the free export): ${reviewLink('sablate', 'en')}.`,
           `Mac App Store install: ${reviewLink('whisper-mate', 'en')}. A subtitle editor for correcting files: ${reviewLink('subtitle-edit', 'en')}.`,
           `Translate and dub a video: ${reviewLink('smartsub', 'en')} (Homebrew) or ${reviewLink('audiosmith', 'en')} (Apple silicon, macOS 15 or later).`,
           `Inside a video editor: ${reviewLink('autosubs', 'en')}. Nothing to install: ${reviewLink('opensubs', 'en')}.`,
@@ -570,18 +570,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Subtitle App for Apple Silicon and Intel Macs`,
         content: [
-          `**Sablate is a desktop app that transcribes a video, translates it and burns styled captions into it.** [The maker’s site](https://sablate.com) lists macOS 12 or later on Apple silicon or Intel, Whisper transcription on your computer, offline translation with Argos next to DeepL, OpenAI and Claude if you add your own key, SRT, VTT, ASS and TXT export, and an MKV file with one subtitle track per language.`,
+          `**Sablate is a desktop app that transcribes a video, translates it and burns styled captions into it.** [The maker’s site](https://sablate.com) lists macOS 12 or later on Apple silicon or Intel, Whisper transcription on your computer, and offline translation with Argos. It lists SRT, VTT and TXT export and a burned-in MP4 in the free tier, where the MP4 carries a small corner mark, and in the paid Pro tier ASS export, an MKV file with one subtitle track per language and cloud transcription and translation on your own API key (the site names DeepL, OpenAI and Claude).`,
           `${factsLine('sablate', 'en', LABELS.en)}`,
-          `Skip it if you want unlimited free use or a dubbed voice: the site describes a free tier with limits on video length and monthly jobs, and lists dubbing, text to speech and voice cloning among the things Sablate does not do.`,
+          `Skip it if you want unlimited free use or a dubbed voice: the site describes a free tier limited to videos up to 10 minutes and 3 transcription jobs a month, with a small mark on burned-in video, and lists dubbing, text to speech and voice cloning among the things Sablate does not do.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: Subtitle Editor With a Signed Mac App`,
         content: [
-          `**Subtitle Edit is a free, open-source subtitle editor with a Mac app for correcting, timing and converting subtitle files.** Its [README](https://github.com/SubtitleEdit/subtitleedit) lists macOS 13 or later on Apple silicon and macOS 12 or later on Intel, says the self-contained DMG has been signed and notarized by Apple since version 5.2.0, and shows an MIT licence. The [speech-to-text documentation](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lists Whisper engines that run on your computer, with models downloaded on first use, next to online services.`,
+          `**Subtitle Edit is a free, open-source subtitle editor with a Mac app for correcting, timing and converting subtitle files.** Its [README](https://github.com/SubtitleEdit/subtitleedit) lists macOS 13 or later on Apple silicon and macOS 12 or later on Intel, says the self-contained DMG has been signed and notarized by Apple since version 5.2.0, and its repository licence file is the MIT License. The [speech-to-text documentation](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lists Whisper engines that run on your computer, with models downloaded on first use, next to online services.`,
           `${factsLine('subtitle-edit', 'en', LABELS.en)}`,
-          `Skip it if you want a dubbed video or a one-click workflow: it is built around subtitle files, and the documentation lists online services next to the local engines, so check which engine you select.`,
+          `Skip it if you want a one-click dubbing workflow: it is built around subtitle files, and its [text-to-speech documentation](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) describes dubbing as a separate Text to speech step on the finished subtitles. The speech-to-text documentation also lists online services next to the local engines, so check which engine you select.`,
         ],
       },
       pick_smartsub: {
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub is an open-source desktop app that generates, translates, dubs and burns subtitles for a video.** Its [README](https://github.com/buxuku/SmartSub) recommends a Homebrew cask on macOS, says Apple silicon builds use Core ML and Metal while Intel Macs run on the CPU only, names an MIT licence, and lists local engines such as whisper.cpp and faster-whisper for transcription and local voices such as Kokoro.`,
           `${factsLine('smartsub', 'en', LABELS.en)}`,
-          `Skip it if you want every step to stay on your Mac without checking settings: the README also lists cloud transcription providers and paid translation and voice services as options, and says audio goes to the endpoint you configure.`,
+          `Skip it if you want every step to stay on your Mac without checking settings: the README also lists cloud transcription providers and paid translation and voice services as options, and says audio goes to the endpoint you configure. Its README lists the local voices (Kokoro, VITS, ZipVoice) for Chinese and English only, so dubbing into other languages needs an online voice service. The README gives no minimum macOS version, its FAQ says that if macOS reports the app as damaged you remove the quarantine flag with a Terminal command, and its [code-signing policy](https://smartsub.linxiaodong.com/code-signing-policy) covers only the Windows installer.`,
         ],
       },
       pick_audiosmith: {
@@ -599,16 +599,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith is a free, open-source Mac voice studio that dubs a video: it separates voices from background sound, transcribes, translates and speaks each line.** Its [README](https://github.com/hehehai/AudioSmith) names macOS 15 or later on Apple silicon, MLX speech models, an AGPL-3.0 licence, an MP4 export with one audio track per language plus soft subtitles, and a DMG on GitHub Releases that needs no account.`,
           `${factsLine('audiosmith', 'en', LABELS.en)}`,
-          `Skip it if you have an Intel Mac, an older macOS or only need a subtitle file. The README says cloning asks for a recorded consent statement, that model weights keep their own licences (one is non-commercial) and that some downloads need a connection, so read the licence of the voice model you select.`,
+          `Skip it if you have an Intel Mac, an older macOS or only need a subtitle file. The README lists dubbing in its Quality model pack, sized at 24 GB of memory with a download of 13.4 to 14.9 GB (the site recommends 16 GB for cloning and dubbing). It says a recorded consent statement marks a cloned voice as your own, that model weights keep their own licences (one is non-commercial) and that some downloads need a connection, so read the licence of the voice model you select.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: Subtitles Inside DaVinci Resolve and Premiere Pro`,
         content: [
-          `**AutoSubs generates timestamped subtitles and sends them into DaVinci Resolve, Premiere Pro or After Effects, or runs as a standalone app.** Its [README](https://github.com/tmoroney/auto-subs) lists separate Apple silicon and Intel .pkg installers and a Homebrew cask, says models download on demand in an in-app manager, and calls the code MIT-licensed.`,
+          `**AutoSubs generates timestamped subtitles and sends them into DaVinci Resolve, Premiere Pro or After Effects, or runs as a standalone app.** Its [README](https://github.com/tmoroney/auto-subs) lists separate Apple silicon and Intel .pkg installers and a Homebrew cask, says models download on demand in an in-app manager, and calls the code MIT-licensed. The app’s build settings give macOS 13.3 as the minimum version.`,
           `${factsLine('autosubs', 'en', LABELS.en)}`,
-          `Skip it if you use the Mac App Store version of DaVinci Resolve, because the README says that version is not supported, or if you need a dubbed track: the README describes subtitles and does not mention dubbing. It also notes that some optional model weights are licensed for noncommercial use only.`,
+          `Skip it if you use the Mac App Store version of DaVinci Resolve, because the README says that version is not supported, or if you need a dubbed track: the README describes subtitles and does not mention dubbing. Transcription runs on your computer, but the app’s own README lists the Google Translate API for translation, which sends text online, even though the main README says everything runs offline. The main README also notes that the optional MMS forced-alignment weights are licensed for noncommercial use only.`,
         ],
       },
       pick_opensubs: {
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubs makes subtitles in a browser tab or in a desktop app.** [The maker’s site](https://opensubs.app) says Whisper runs in the tab in Chrome, Edge, Safari or Firefox, lists a macOS desktop app whose installer includes ffmpeg, SRT, VTT, ASS and TXT export, an MP4 with the subtitles burned in (a free sign-in is needed for burn-in) and an AGPL-3.0-or-later licence.`,
           `${factsLine('opensubs', 'en', LABELS.en)}`,
-          `Skip it if you want a dubbed track or free translation in every browser: the site says Chrome’s built-in translator needs desktop Chrome 138 or later and the cloud option is paid. It does not say whether the macOS build supports Apple silicon or Intel.`,
+          `Skip it if you want a dubbed track or free translation in every browser: the site says Chrome’s built-in translator needs desktop Chrome 138 or later and the cloud option is paid. The [install guide](https://github.com/open-subs/opensubs/blob/main/docs/install.md) lists only an Apple-silicon (aarch64) macOS build and says the desktop builds are unsigned, so macOS asks you to confirm opening it once; on an Intel Mac use the browser tab.`,
         ],
       },
       picksTable: {
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `All ${N} Mac Subtitle and Dubbing Apps in the Directory`,
-        content: `This table lists every app with a PromptQuorum review that is tagged subtitles and dubbing and whose record lists Mac under platforms, plus Whisper Mate, which is filed under speech to text but makes subtitles. It leaves out apps whose main job is different, such as live subtitles, short-video clip makers and video editors, and an app whose Mac build does not make subtitles. The records, not PromptQuorum tests, give platform and licence, and the table fills itself from the directory, so new apps appear without a manual edit.`,
+        content: `This table lists every app with a PromptQuorum review that is tagged subtitles and dubbing and whose record lists Mac under platforms, plus Whisper Mate and Buzz, which are filed under speech to text but make subtitles (Buzz’s README says current versions need Apple silicon). It leaves out apps whose main job is different, such as live subtitles, short-video clip makers and video editors, a Docker server that only translates existing subtitle files, and an app whose Mac build does not make subtitles. OpenCreator, one of the rows, uses an online model service you connect or its own paid credits for its translation and dubbing steps, so check what is sent to that service; its README says projects and media outputs stay local by default. The records, not PromptQuorum tests, give platform and licence, and the table fills itself from the directory, so new apps appear without a manual edit.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Installing an Apple silicon app on an Intel Mac.** [Captionshaper’s site](https://hollowbit.dev/captionshaper) and [AudioSmith’s README](https://github.com/hehehai/AudioSmith) name Apple silicon, so check your chip under About This Mac before you download.`,
           `**Mixing up burned-in and separate subtitles.** Captions burned into the picture cannot be switched off or fixed later, while a separate SRT or VTT file can be edited in ${reviewLink('subtitle-edit', 'en')}; ${reviewLink('opensubs', 'en')} and ${reviewLink('sablate', 'en')} describe both options.`,
           `**Assuming a local app keeps every step local.** [Whisper Mate’s App Store listing](https://apps.apple.com/us/app/whisper-mate/id6450404233) names online services for translation and one transcription engine, and [SmartSub’s README](https://github.com/buxuku/SmartSub) lists cloud providers as options. Check the Runs column and each step’s engine setting.`,
-          `**Opening an unsigned app without reading the prompt.** [Captionshaper’s README](https://github.com/hollowbit-dev/captionshaper) says its app is not signed yet, so install only from the maker’s own page or a Homebrew entry you trust, and read what macOS asks before you confirm.`,
+          `**Opening an unsigned app without reading the prompt.** [Captionshaper’s README](https://github.com/hollowbit-dev/captionshaper) says its app is not signed yet, and [SmartSub’s README](https://github.com/buxuku/SmartSub) gives a Terminal command that removes the quarantine flag if macOS says the app is damaged, so install only from the maker’s own page or a Homebrew entry you trust, and read what macOS asks before you confirm.`,
           `**Publishing machine output unchecked.** Speech recognition and translation both make mistakes, so read the subtitles against the audio, for example in ${reviewLink('subtitle-edit', 'en')}, before you publish.`,
           `**Dubbing with a voice you have no right to use.** ${reviewLink('audiosmith', 'en')} and ${reviewLink('mimvox', 'en')} can clone voices, and the makers’ pages ask for consent: AudioSmith’s README mentions a recorded consent statement, and Mimvox’s README says to clone only your own voice or one whose owner has agreed. Copyright and local law also decide what you may publish; this page is general information, not legal advice.`,
         ],
@@ -672,9 +672,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `What is the best subtitle app for Mac?`, a: `It depends on your Mac and the result you need. Captionshaper is a free subtitle app for Apple silicon, Sablate also lists Intel Macs, Whisper Mate installs from the Mac App Store, and SmartSub and AudioSmith add dubbing. The picks above give the reason for each.` },
           { q: `Which of these subtitle apps work on an Intel Mac?`, a: `According to the makers, Sablate lists Apple silicon or Intel, Subtitle Edit lists macOS 12 on Intel, AutoSubs offers an Intel installer, and SmartSub runs on the CPU only on Intel. Captionshaper and AudioSmith need Apple silicon, and the Whisper Mate pages do not say which chips it supports, so check before you install.` },
-          { q: `Can a Mac app dub a video into another language?`, a: `Several describe it. SmartSub’s README lists text-to-speech dubbing with voice cloning, AudioSmith’s README says it separates voices from background sound, transcribes, translates and speaks each line in a cloned voice, and Whisper Mate’s site lists a voice track for each subtitle line. PromptQuorum did not test how any dubbed voice sounds.` },
+          { q: `Can a Mac app dub a video into another language?`, a: `Several describe it. SmartSub’s README lists text-to-speech dubbing with voice cloning, with local voices for Chinese and English only, AudioSmith’s README says it separates voices from background sound, transcribes, translates and speaks each line in a cloned voice, and Whisper Mate’s site lists a voice track for each subtitle line. PromptQuorum did not test how any dubbed voice sounds.` },
           { q: `Which of these Mac apps are free?`, a: `Captionshaper, Subtitle Edit, SmartSub, AutoSubs, OpenSubs and AudioSmith are listed as free. Sablate and Whisper Mate are freemium: Sablate’s site describes a free tier with limits and a Pro tier, and Whisper Mate’s App Store listing shows a free download with an in-app lifetime plan. Online engines you connect can have their own prices.` },
-          { q: `Why does macOS warn me when I open some of these apps?`, a: `Some builds are not signed. The [Captionshaper README](https://github.com/hollowbit-dev/captionshaper) says its app is not signed yet, so you right-click it and choose Open the first time, and [MediaChef’s site](https://mediachef.app) says its builds are not yet signed by Apple or Microsoft. Subtitle Edit’s README says its Mac app has been signed and notarized by Apple since version 5.2.0.` },
+          { q: `Why does macOS warn me when I open some of these apps?`, a: `Some builds are not signed. The [Captionshaper README](https://github.com/hollowbit-dev/captionshaper) says its app is not signed yet, so you right-click it and choose Open the first time, and [MediaChef’s site](https://mediachef.app) says its builds are not yet signed by Apple or Microsoft. Subtitle Edit’s README says its Mac app has been signed and notarized by Apple since version 5.2.0. SmartSub’s README FAQ tells you to remove the quarantine flag in Terminal if macOS says the app is damaged, and its code-signing policy covers only the Windows installer.` },
           { q: `Are these subtitle apps in the Mac App Store?`, a: `The maker pages read for this list show a Mac App Store listing only for Whisper Mate. The others describe a DMG, a .pkg installer, a Homebrew cask or a browser app. Store listings change, so open the maker’s page linked in each pick for the current way to install.` },
           { q: `Do I need permission to dub or subtitle someone else’s video?`, a: `It depends on whose video and voice it is and which country’s law applies. Dubbing uses synthetic voices and other people’s recordings, so get consent from the people whose voices you copy and check copyright and local rules before you publish. This is general information, not legal advice.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
@@ -764,11 +764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Welche ist die beste Untertitel-App für den Mac?`,
         answer: `Das hängt von Chip, macOS-Version und gewünschtem Ergebnis ab. Captionshaper ist eine kostenlose Untertitel-App für Apple Silicon, Sablate nennt auch Intel-Macs, Whisper Mate kommt aus dem Mac App Store, SmartSub und AudioSmith synchronisieren Videos, und Subtitle Edit korrigiert das Ergebnis.`,
         bullets: [
-          `Kostenlose Untertitel mit eingebrannten Titeln auf Apple Silicon: Captionshaper. Ein Intel-Mac oder gestaltete eingebrannte Titel: Sablate.`,
+          `Kostenlose Untertitel mit eingebrannten Titeln auf Apple Silicon: Captionshaper. Ein Intel-Mac oder gestaltete eingebrannte Titel (kleine Markierung beim kostenlosen Export): Sablate.`,
           `Installation aus dem Mac App Store, zweisprachige SRT-Dateien und eingebrannte Untertitel: Whisper Mate.`,
           `Ein Video übersetzen und synchronisieren: SmartSub (Homebrew, Apple Silicon oder Intel) oder AudioSmith (Apple Silicon, ab macOS 15).`,
           `Untertiteldatei korrigieren oder umwandeln: Subtitle Edit. Untertitel in DaVinci Resolve oder Premiere Pro: AutoSubs.`,
-          `Nichts installieren: OpenSubs im Browser-Tab oder als Mac-Desktop-App.`,
+          `Nichts installieren: OpenSubs im Browser-Tab (die Mac-Desktop-App ist eine optionale Installation).`,
         ],
       },
     },
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Untertitel sind zeitlich abgestimmter Text auf einem Video; Dubbing ersetzt die gesprochene Tonspur durch eine neue Stimme, oft in einer anderen Sprache. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Mac erledigt, statt sie an einen Webdienst zu schicken. Manche Apps nutzen für Übersetzung oder Stimmen Online-Engines; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
-          `Kostenlose Untertitel auf Apple Silicon: ${reviewLink('captionshaper', 'de')}. Ein Intel-Mac oder gestaltete eingebrannte Titel: ${reviewLink('sablate', 'de')}.`,
+          `Kostenlose Untertitel auf Apple Silicon: ${reviewLink('captionshaper', 'de')}. Ein Intel-Mac oder gestaltete eingebrannte Titel (kleine Markierung beim kostenlosen Export): ${reviewLink('sablate', 'de')}.`,
           `Installation aus dem Mac App Store: ${reviewLink('whisper-mate', 'de')}. Ein Untertitel-Editor zum Korrigieren von Dateien: ${reviewLink('subtitle-edit', 'de')}.`,
           `Ein Video übersetzen und synchronisieren: ${reviewLink('smartsub', 'de')} (Homebrew) oder ${reviewLink('audiosmith', 'de')} (Apple Silicon, ab macOS 15).`,
           `Im Videoschnittprogramm: ${reviewLink('autosubs', 'de')}. Nichts installieren: ${reviewLink('opensubs', 'de')}.`,
@@ -845,18 +845,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Untertitel-App für Macs mit Apple Silicon und Intel`,
         content: [
-          `**Sablate ist eine Desktop-App, die ein Video transkribiert, übersetzt und gestaltete Titel einbrennt.** Die [Website des Herstellers](https://sablate.com) nennt macOS 12 oder neuer auf Apple Silicon oder Intel, Whisper-Transkription auf Ihrem Computer, Offline-Übersetzung mit Argos neben DeepL, OpenAI und Claude, wenn Sie einen eigenen Schlüssel eintragen, Export als SRT, VTT, ASS und TXT sowie eine MKV-Datei mit je einer Untertitelspur pro Sprache.`,
+          `**Sablate ist eine Desktop-App, die ein Video transkribiert, übersetzt und gestaltete Titel einbrennt.** Die [Website des Herstellers](https://sablate.com) nennt macOS 12 oder neuer auf Apple Silicon oder Intel, Whisper-Transkription auf Ihrem Computer und Offline-Übersetzung mit Argos. Sie nennt Export als SRT, VTT und TXT sowie ein eingebranntes MP4 im kostenlosen Tarif, wobei das MP4 eine kleine Markierung in der Ecke trägt, und in der bezahlten Pro-Stufe ASS-Export, eine MKV-Datei mit je einer Untertitelspur pro Sprache sowie Cloud-Transkription und -Übersetzung mit Ihrem eigenen API-Schlüssel (die Website nennt DeepL, OpenAI und Claude).`,
           `${factsLine('sablate', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie unbegrenzte kostenlose Nutzung oder eine synchronisierte Stimme wollen: Laut Website gibt es einen kostenlosen Tarif mit Grenzen bei Videolänge und Aufträgen pro Monat, und Dubbing, Text-to-Speech und Stimmklonen stehen unter den Dingen, die Sablate nicht tut.`,
+          `Verzichten Sie darauf, wenn Sie unbegrenzte kostenlose Nutzung oder eine synchronisierte Stimme wollen: Laut Website gibt es einen kostenlosen Tarif, der auf Videos bis 10 Minuten und 3 Transkriptionsaufträge im Monat begrenzt ist und eingebranntes Video mit einer kleinen Markierung versieht, und Dubbing, Text-to-Speech und Stimmklonen stehen unter den Dingen, die Sablate nicht tut.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: Untertitel-Editor mit signierter Mac-App`,
         content: [
-          `**Subtitle Edit ist ein kostenloser Open-Source-Untertitel-Editor mit Mac-App zum Korrigieren, Timen und Umwandeln von Untertiteldateien.** Die [README](https://github.com/SubtitleEdit/subtitleedit) nennt macOS 13 oder neuer auf Apple Silicon und macOS 12 oder neuer auf Intel, sagt, das eigenständige DMG sei seit Version 5.2.0 von Apple signiert und notarisiert, und zeigt eine MIT-Lizenz. Die [Dokumentation zur Spracherkennung](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) führt Whisper-Engines auf, die auf Ihrem Computer laufen und ihre Modelle beim ersten Einsatz laden, neben Online-Diensten.`,
+          `**Subtitle Edit ist ein kostenloser Open-Source-Untertitel-Editor mit Mac-App zum Korrigieren, Timen und Umwandeln von Untertiteldateien.** Die [README](https://github.com/SubtitleEdit/subtitleedit) nennt macOS 13 oder neuer auf Apple Silicon und macOS 12 oder neuer auf Intel, sagt, das eigenständige DMG sei seit Version 5.2.0 von Apple signiert und notarisiert, und die Lizenzdatei im Repository ist die MIT-Lizenz. Die [Dokumentation zur Spracherkennung](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) führt Whisper-Engines auf, die auf Ihrem Computer laufen und ihre Modelle beim ersten Einsatz laden, neben Online-Diensten.`,
           `${factsLine('subtitle-edit', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie ein synchronisiertes Video oder einen Ein-Klick-Ablauf wollen: Die App ist um Untertiteldateien herum gebaut, und die Dokumentation führt neben den lokalen Engines Online-Dienste auf; prüfen Sie daher, welche Engine Sie wählen.`,
+          `Verzichten Sie darauf, wenn Sie einen Ein-Klick-Ablauf für Dubbing wollen: Die App ist um Untertiteldateien herum gebaut, und ihre [Dokumentation zu Text-to-Speech](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) beschreibt Dubbing als eigenen Schritt „Text to speech“ auf den fertigen Untertiteln. Die Dokumentation zur Spracherkennung führt außerdem neben den lokalen Engines Online-Dienste auf; prüfen Sie daher, welche Engine Sie wählen.`,
         ],
       },
       pick_smartsub: {
@@ -865,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub ist eine Open-Source-Desktop-App, die Untertitel für ein Video erzeugt, übersetzt, vertont und einbrennt.** Die [README](https://github.com/buxuku/SmartSub) empfiehlt unter macOS ein Homebrew-Cask, sagt, dass Apple-Silicon-Builds Core ML und Metal nutzen, Intel-Macs dagegen nur die CPU, nennt eine MIT-Lizenz und führt lokale Engines wie whisper.cpp und faster-whisper für die Transkription sowie lokale Stimmen wie Kokoro auf.`,
           `${factsLine('smartsub', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn jeder Schritt auf Ihrem Mac bleiben soll, ohne dass Sie Einstellungen prüfen: Die README führt auch Cloud-Anbieter für die Transkription sowie kostenpflichtige Übersetzungs- und Stimmdienste als Optionen auf und sagt, dass das Audio an den von Ihnen eingerichteten Endpunkt geht.`,
+          `Verzichten Sie darauf, wenn jeder Schritt auf Ihrem Mac bleiben soll, ohne dass Sie Einstellungen prüfen: Die README führt auch Cloud-Anbieter für die Transkription sowie kostenpflichtige Übersetzungs- und Stimmdienste als Optionen auf und sagt, dass das Audio an den von Ihnen eingerichteten Endpunkt geht. Die README führt die lokalen Stimmen (Kokoro, VITS, ZipVoice) nur für Chinesisch und Englisch auf; Dubbing in andere Sprachen braucht daher einen Online-Stimmdienst. Die README nennt keine macOS-Mindestversion, ihre FAQ sagt, dass Sie das Quarantäne-Flag mit einem Terminal-Befehl entfernen, wenn macOS die App als beschädigt meldet, und ihre [Richtlinie zur Codesignierung](https://smartsub.linxiaodong.com/code-signing-policy) betrifft nur den Windows-Installer.`,
         ],
       },
       pick_audiosmith: {
@@ -874,16 +874,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith ist ein kostenloses Open-Source-Sprachstudio für den Mac, das ein Video vertont: Es trennt Stimmen vom Hintergrundton, transkribiert, übersetzt und spricht jede Zeile.** Die [README](https://github.com/hehehai/AudioSmith) nennt macOS 15 oder neuer auf Apple Silicon, MLX-Sprachmodelle, eine AGPL-3.0-Lizenz, einen MP4-Export mit einer Tonspur pro Sprache plus weichen Untertiteln und ein DMG in den GitHub-Releases, das kein Konto braucht.`,
           `${factsLine('audiosmith', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie einen Intel-Mac oder ein älteres macOS haben oder nur eine Untertiteldatei brauchen. Laut README verlangt das Klonen eine aufgenommene Einverständniserklärung, die Modellgewichte behalten ihre eigenen Lizenzen (eine ist nichtkommerziell), und manche Downloads brauchen eine Verbindung; lesen Sie daher die Lizenz des gewählten Stimmmodells.`,
+          `Verzichten Sie darauf, wenn Sie einen Intel-Mac oder ein älteres macOS haben oder nur eine Untertiteldatei brauchen. Die README führt Dubbing im Modellpaket „Quality“ auf, das 24 GB Arbeitsspeicher und einen Download von 13,4 bis 14,9 GB vorsieht (die Website empfiehlt 16 GB für Klonen und Dubbing). Laut README kennzeichnet eine aufgenommene Einverständniserklärung eine geklonte Stimme als Ihre eigene, die Modellgewichte behalten ihre eigenen Lizenzen (eine ist nichtkommerziell), und manche Downloads brauchen eine Verbindung; lesen Sie daher die Lizenz des gewählten Stimmmodells.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: Untertitel in DaVinci Resolve und Premiere Pro`,
         content: [
-          `**AutoSubs erzeugt zeitgenaue Untertitel und schickt sie in DaVinci Resolve, Premiere Pro oder After Effects oder läuft als eigenständige App.** Die [README](https://github.com/tmoroney/auto-subs) nennt getrennte .pkg-Installer für Apple Silicon und Intel sowie ein Homebrew-Cask, sagt, dass Modelle bei Bedarf in einem App-eigenen Manager geladen werden, und nennt den Code MIT-lizenziert.`,
+          `**AutoSubs erzeugt zeitgenaue Untertitel und schickt sie in DaVinci Resolve, Premiere Pro oder After Effects oder läuft als eigenständige App.** Die [README](https://github.com/tmoroney/auto-subs) nennt getrennte .pkg-Installer für Apple Silicon und Intel sowie ein Homebrew-Cask, sagt, dass Modelle bei Bedarf in einem App-eigenen Manager geladen werden, und nennt den Code MIT-lizenziert. Laut den Build-Einstellungen der App ist macOS 13.3 die Mindestversion.`,
           `${factsLine('autosubs', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie die Mac-App-Store-Version von DaVinci Resolve nutzen, denn laut README wird sie nicht unterstützt, oder wenn Sie eine synchronisierte Tonspur brauchen: Die README beschreibt Untertitel und erwähnt kein Dubbing. Sie merkt außerdem an, dass einige optionale Modellgewichte nur für nichtkommerzielle Nutzung lizenziert sind.`,
+          `Verzichten Sie darauf, wenn Sie die Mac-App-Store-Version von DaVinci Resolve nutzen, denn laut README wird sie nicht unterstützt, oder wenn Sie eine synchronisierte Tonspur brauchen: Die README beschreibt Untertitel und erwähnt kein Dubbing. Die Transkription läuft auf Ihrem Computer, doch die README der App selbst führt die Google-Translate-API für die Übersetzung auf, die Text online sendet, obwohl die Haupt-README sagt, alles laufe offline. Die Haupt-README merkt außerdem an, dass die optionalen MMS-Gewichte für die Wortausrichtung nur für nichtkommerzielle Nutzung lizenziert sind.`,
         ],
       },
       pick_opensubs: {
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubs erstellt Untertitel in einem Browser-Tab oder in einer Desktop-App.** Die [Website des Herstellers](https://opensubs.app) sagt, dass Whisper im Tab in Chrome, Edge, Safari oder Firefox läuft, und nennt eine macOS-Desktop-App, deren Installer ffmpeg enthält, Export als SRT, VTT, ASS und TXT, ein MP4 mit eingebrannten Untertiteln (dafür ist eine kostenlose Anmeldung nötig) und die Lizenz AGPL-3.0-or-later.`,
           `${factsLine('opensubs', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine synchronisierte Tonspur oder kostenlose Übersetzung in jedem Browser wollen: Laut Website braucht der integrierte Übersetzer von Chrome den Desktop-Chrome ab Version 138, und die Cloud-Option ist kostenpflichtig. Ob der macOS-Build Apple Silicon oder Intel unterstützt, sagt die Seite nicht.`,
+          `Verzichten Sie darauf, wenn Sie eine synchronisierte Tonspur oder kostenlose Übersetzung in jedem Browser wollen: Laut Website braucht der integrierte Übersetzer von Chrome den Desktop-Chrome ab Version 138, und die Cloud-Option ist kostenpflichtig. Die [Installationsanleitung](https://github.com/open-subs/opensubs/blob/main/docs/install.md) nennt nur einen Apple-Silicon-Build (aarch64) für macOS und sagt, die Desktop-Builds seien nicht signiert, sodass macOS einmal um Bestätigung beim Öffnen bittet; auf einem Intel-Mac nutzen Sie den Browser-Tab.`,
         ],
       },
       picksTable: {
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Alle ${N} Mac-Apps für Untertitel und Dubbing im Verzeichnis`,
-        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die als Untertitel und Dubbing markiert ist und deren Eintrag Mac unter den Plattformen nennt, dazu Whisper Mate, das unter Speech-to-Text einsortiert ist, aber Untertitel erzeugt. Sie lässt Apps aus, deren Hauptaufgabe eine andere ist, etwa Live-Untertitel, Kurzvideo-Generatoren und Videoschnittprogramme, sowie eine App, deren Mac-Build keine Untertitel erzeugt. Plattform und Lizenz stammen aus den Einträgen, nicht aus PromptQuorum-Tests, und die Tabelle füllt sich aus dem Verzeichnis selbst, sodass neue Apps ohne manuelle Änderung erscheinen.`,
+        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die als Untertitel und Dubbing markiert ist und deren Eintrag Mac unter den Plattformen nennt, dazu Whisper Mate und Buzz, die unter Speech-to-Text einsortiert sind, aber Untertitel erzeugen (laut README von Buzz brauchen aktuelle Versionen Apple Silicon). Sie lässt Apps aus, deren Hauptaufgabe eine andere ist, etwa Live-Untertitel, Kurzvideo-Generatoren und Videoschnittprogramme, einen Docker-Server, der nur vorhandene Untertiteldateien übersetzt, sowie eine App, deren Mac-Build keine Untertitel erzeugt. OpenCreator, eine der Zeilen, nutzt für seine Übersetzungs- und Dubbing-Schritte einen Online-Modelldienst, den Sie verbinden, oder eigene kostenpflichtige Credits; prüfen Sie daher, was an diesen Dienst gesendet wird. Laut README bleiben Projekte und Medienausgaben standardmäßig lokal. Plattform und Lizenz stammen aus den Einträgen, nicht aus PromptQuorum-Tests, und die Tabelle füllt sich aus dem Verzeichnis selbst, sodass neue Apps ohne manuelle Änderung erscheinen.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Eine App nur für Apple Silicon auf einem Intel-Mac installieren.** Die [Website von Captionshaper](https://hollowbit.dev/captionshaper) und die [README von AudioSmith](https://github.com/hehehai/AudioSmith) nennen Apple Silicon; prüfen Sie daher vor dem Download Ihren Chip unter „Über diesen Mac“.`,
           `**Eingebrannte und getrennte Untertitel verwechseln.** In das Bild eingebrannte Titel lassen sich nicht abschalten oder später korrigieren, eine getrennte SRT- oder VTT-Datei dagegen lässt sich in ${reviewLink('subtitle-edit', 'de')} bearbeiten; ${reviewLink('opensubs', 'de')} und ${reviewLink('sablate', 'de')} beschreiben beide Wege.`,
           `**Annehmen, dass eine lokale App jeden Schritt lokal erledigt.** Der [App-Store-Eintrag von Whisper Mate](https://apps.apple.com/us/app/whisper-mate/id6450404233) nennt Online-Dienste für die Übersetzung und eine Transkriptions-Engine, und die [README von SmartSub](https://github.com/buxuku/SmartSub) führt Cloud-Anbieter als Optionen auf. Prüfen Sie die Spalte „Ausführung“ und die Engine-Einstellung jedes Schritts.`,
-          `**Eine nicht signierte App öffnen, ohne die Abfrage zu lesen.** Die [README von Captionshaper](https://github.com/hollowbit-dev/captionshaper) sagt, die App sei noch nicht signiert; installieren Sie daher nur von der Seite des Herstellers oder aus einem Homebrew-Eintrag, dem Sie vertrauen, und lesen Sie, was macOS fragt, bevor Sie bestätigen.`,
+          `**Eine nicht signierte App öffnen, ohne die Abfrage zu lesen.** Die [README von Captionshaper](https://github.com/hollowbit-dev/captionshaper) sagt, die App sei noch nicht signiert, und die [README von SmartSub](https://github.com/buxuku/SmartSub) nennt einen Terminal-Befehl, der das Quarantäne-Flag entfernt, wenn macOS die App als beschädigt meldet; installieren Sie daher nur von der Seite des Herstellers oder aus einem Homebrew-Eintrag, dem Sie vertrauen, und lesen Sie, was macOS fragt, bevor Sie bestätigen.`,
           `**Maschinelle Ausgabe ungeprüft veröffentlichen.** Spracherkennung und Übersetzung machen beide Fehler; lesen Sie die Untertitel vor der Veröffentlichung gegen den Ton, zum Beispiel in ${reviewLink('subtitle-edit', 'de')}.`,
           `**Mit einer Stimme synchronisieren, deren Nutzung Ihnen nicht zusteht.** ${reviewLink('audiosmith', 'de')} und ${reviewLink('mimvox', 'de')} können Stimmen klonen, und die Herstellerseiten verlangen Einwilligung: Die README von AudioSmith erwähnt eine aufgenommene Einverständniserklärung, die README von Mimvox sagt, man solle nur die eigene oder eine Stimme klonen, deren Inhaber zugestimmt hat. Urheberrecht und lokales Recht entscheiden zudem, was Sie veröffentlichen dürfen; diese Seite ist eine allgemeine Information, keine Rechtsberatung.`,
         ],
@@ -947,9 +947,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Welche ist die beste Untertitel-App für den Mac?`, a: `Das hängt von Ihrem Mac und dem gewünschten Ergebnis ab. Captionshaper ist eine kostenlose Untertitel-App für Apple Silicon, Sablate nennt auch Intel-Macs, Whisper Mate lässt sich aus dem Mac App Store installieren, und SmartSub und AudioSmith bringen Dubbing mit. Die Empfehlungen oben nennen jeweils den Grund.` },
           { q: `Welche dieser Untertitel-Apps laufen auf einem Intel-Mac?`, a: `Laut den Herstellern nennt Sablate Apple Silicon oder Intel, Subtitle Edit nennt macOS 12 auf Intel, AutoSubs bietet einen Intel-Installer, und SmartSub läuft auf Intel nur mit der CPU. Captionshaper und AudioSmith brauchen Apple Silicon, und die Seiten von Whisper Mate sagen nicht, welche Chips unterstützt werden; prüfen Sie das vor der Installation.` },
-          { q: `Kann eine Mac-App ein Video in eine andere Sprache synchronisieren?`, a: `Mehrere beschreiben das. Die README von SmartSub führt Dubbing per Text-to-Speech mit Stimmklonen auf, die README von AudioSmith sagt, dass die App Stimmen vom Hintergrundton trennt, transkribiert, übersetzt und jede Zeile mit einer geklonten Stimme spricht, und die Website von Whisper Mate nennt eine Sprachspur für jede Untertitelzeile. PromptQuorum hat nicht getestet, wie eine synchronisierte Stimme klingt.` },
+          { q: `Kann eine Mac-App ein Video in eine andere Sprache synchronisieren?`, a: `Mehrere beschreiben das. Die README von SmartSub führt Dubbing per Text-to-Speech mit Stimmklonen auf (lokale Stimmen nur für Chinesisch und Englisch), die README von AudioSmith sagt, dass die App Stimmen vom Hintergrundton trennt, transkribiert, übersetzt und jede Zeile mit einer geklonten Stimme spricht, und die Website von Whisper Mate nennt eine Sprachspur für jede Untertitelzeile. PromptQuorum hat nicht getestet, wie eine synchronisierte Stimme klingt.` },
           { q: `Welche dieser Mac-Apps sind kostenlos?`, a: `Captionshaper, Subtitle Edit, SmartSub, AutoSubs, OpenSubs und AudioSmith sind als kostenlos eingetragen. Sablate und Whisper Mate sind Freemium: Die Website von Sablate beschreibt einen kostenlosen Tarif mit Grenzen und einen Pro-Tarif, und der App-Store-Eintrag von Whisper Mate zeigt einen kostenlosen Download mit In-App-Lifetime-Tarif. Online-Engines, die Sie anbinden, können eigene Preise haben.` },
-          { q: `Warum warnt macOS beim Öffnen mancher dieser Apps?`, a: `Manche Builds sind nicht signiert. Die [README von Captionshaper](https://github.com/hollowbit-dev/captionshaper) sagt, die App sei noch nicht signiert, daher klicken Sie sie beim ersten Mal mit der rechten Maustaste an und wählen „Öffnen“, und die [Website von MediaChef](https://mediachef.app) sagt, ihre Builds seien noch nicht von Apple oder Microsoft signiert. Die README von Subtitle Edit sagt, die Mac-App sei seit Version 5.2.0 von Apple signiert und notarisiert.` },
+          { q: `Warum warnt macOS beim Öffnen mancher dieser Apps?`, a: `Manche Builds sind nicht signiert. Die [README von Captionshaper](https://github.com/hollowbit-dev/captionshaper) sagt, die App sei noch nicht signiert, daher klicken Sie sie beim ersten Mal mit der rechten Maustaste an und wählen „Öffnen“, und die [Website von MediaChef](https://mediachef.app) sagt, ihre Builds seien noch nicht von Apple oder Microsoft signiert. Die README von Subtitle Edit sagt, die Mac-App sei seit Version 5.2.0 von Apple signiert und notarisiert. Die FAQ in der README von SmartSub sagt, dass Sie das Quarantäne-Flag im Terminal entfernen, wenn macOS die App als beschädigt meldet, und ihre Richtlinie zur Codesignierung betrifft nur den Windows-Installer.` },
           { q: `Gibt es diese Untertitel-Apps im Mac App Store?`, a: `Die für diese Liste gelesenen Herstellerseiten zeigen nur bei Whisper Mate einen Mac-App-Store-Eintrag. Die anderen beschreiben ein DMG, einen .pkg-Installer, ein Homebrew-Cask oder eine Browser-App. Store-Einträge ändern sich; öffnen Sie daher die bei jeder Empfehlung verlinkte Herstellerseite, um den aktuellen Installationsweg zu sehen.` },
           { q: `Brauche ich eine Erlaubnis, um ein fremdes Video zu synchronisieren oder zu untertiteln?`, a: `Das hängt davon ab, wessen Video und Stimme es ist und welches Landesrecht gilt. Dubbing nutzt synthetische Stimmen und fremde Aufnahmen; holen Sie daher die Einwilligung der Personen ein, deren Stimme Sie nachbilden, und prüfen Sie Urheberrecht und lokale Regeln, bevor Sie veröffentlichen. Das ist eine allgemeine Information, keine Rechtsberatung.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
@@ -1039,11 +1039,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Quelle est la meilleure application de sous-titrage pour Mac ?`,
         answer: `Cela dépend de la puce, de la version de macOS et du résultat voulu. Captionshaper est une appli gratuite pour Apple silicon, Sablate indique aussi les Mac Intel, Whisper Mate s’installe depuis le Mac App Store, SmartSub et AudioSmith doublent des vidéos, et Subtitle Edit corrige le résultat.`,
         bullets: [
-          `Sous-titres gratuits incrustés, sur Apple silicon : Captionshaper. Un Mac Intel, ou des sous-titres incrustés stylisés : Sablate.`,
+          `Sous-titres gratuits incrustés, sur Apple silicon : Captionshaper. Un Mac Intel, ou des sous-titres incrustés stylisés (petite marque sur l’export gratuit) : Sablate.`,
           `Installation depuis le Mac App Store, fichiers SRT bilingues et sous-titres incrustés : Whisper Mate.`,
           `Traduire et doubler une vidéo : SmartSub (Homebrew, Apple silicon ou Intel) ou AudioSmith (Apple silicon, macOS 15 ou plus).`,
           `Corriger ou convertir un fichier de sous-titres : Subtitle Edit. Des sous-titres dans DaVinci Resolve ou Premiere Pro : AutoSubs.`,
-          `Rien à installer : OpenSubs dans un onglet du navigateur, ou son appli de bureau pour Mac.`,
+          `Rien à installer : OpenSubs dans un onglet du navigateur (son appli de bureau pour Mac est une installation facultative).`,
         ],
       },
     },
@@ -1077,7 +1077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Les sous-titres sont du texte synchronisé affiché sur une vidéo ; le doublage remplace la voix parlée par une nouvelle voix, souvent dans une autre langue. « Local » veut dire que l’application travaille sur votre propre Mac au lieu de passer par un service web. Certaines applications utilisent des moteurs en ligne pour la traduction ou les voix, d’où l’intérêt de la colonne « Exécution ».` },
         ],
         items: [
-          `Des sous-titres gratuits sur Apple silicon : ${reviewLink('captionshaper', 'fr')}. Un Mac Intel, ou des sous-titres incrustés stylisés : ${reviewLink('sablate', 'fr')}.`,
+          `Des sous-titres gratuits sur Apple silicon : ${reviewLink('captionshaper', 'fr')}. Un Mac Intel, ou des sous-titres incrustés stylisés (petite marque sur l’export gratuit) : ${reviewLink('sablate', 'fr')}.`,
           `Installation depuis le Mac App Store : ${reviewLink('whisper-mate', 'fr')}. Un éditeur pour corriger les fichiers : ${reviewLink('subtitle-edit', 'fr')}.`,
           `Traduire et doubler une vidéo : ${reviewLink('smartsub', 'fr')} (Homebrew) ou ${reviewLink('audiosmith', 'fr')} (Apple silicon, macOS 15 ou plus).`,
           `Dans un logiciel de montage : ${reviewLink('autosubs', 'fr')}. Rien à installer : ${reviewLink('opensubs', 'fr')}.`,
@@ -1120,18 +1120,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Appli de sous-titrage pour les Mac Apple silicon et Intel`,
         content: [
-          `**Sablate est une appli de bureau qui transcrit une vidéo, la traduit et incruste des sous-titres stylisés.** [Le site de l’éditeur](https://sablate.com) cite macOS 12 ou plus sur Apple silicon ou Intel, une transcription Whisper sur votre ordinateur, une traduction hors ligne avec Argos à côté de DeepL, OpenAI et Claude si vous ajoutez votre propre clé, un export SRT, VTT, ASS et TXT, et un fichier MKV avec une piste de sous-titres par langue.`,
+          `**Sablate est une appli de bureau qui transcrit une vidéo, la traduit et incruste des sous-titres stylisés.** [Le site de l’éditeur](https://sablate.com) cite macOS 12 ou plus sur Apple silicon ou Intel, une transcription Whisper sur votre ordinateur et une traduction hors ligne avec Argos. Il indique un export SRT, VTT et TXT et un MP4 incrusté dans l’offre gratuite, où le MP4 porte une petite marque dans un coin, et dans l’offre Pro payante un export ASS, un fichier MKV avec une piste de sous-titres par langue et une transcription et traduction cloud avec votre propre clé d’API (le site cite DeepL, OpenAI et Claude).`,
           `${factsLine('sablate', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez un usage gratuit illimité ou une voix doublée : le site décrit une offre gratuite limitée en durée de vidéo et en tâches mensuelles, et range le doublage, la synthèse vocale et le clonage de voix parmi ce que Sablate ne fait pas.`,
+          `Passez votre chemin si vous voulez un usage gratuit illimité ou une voix doublée : le site décrit une offre gratuite limitée aux vidéos de 10 minutes maximum et à 3 tâches de transcription par mois, avec une petite marque sur la vidéo incrustée, et range le doublage, la synthèse vocale et le clonage de voix parmi ce que Sablate ne fait pas.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: Éditeur de sous-titres avec une appli Mac signée`,
         content: [
-          `**Subtitle Edit est un éditeur de sous-titres gratuit et open source, avec une appli Mac pour corriger, caler et convertir des fichiers de sous-titres.** Son [README](https://github.com/SubtitleEdit/subtitleedit) indique macOS 13 ou plus sur Apple silicon et macOS 12 ou plus sur Intel, précise que le DMG autonome est signé et notarisé par Apple depuis la version 5.2.0, et affiche une licence MIT. La [documentation de la reconnaissance vocale](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) liste des moteurs Whisper qui tournent sur votre ordinateur, avec des modèles téléchargés au premier usage, à côté de services en ligne.`,
+          `**Subtitle Edit est un éditeur de sous-titres gratuit et open source, avec une appli Mac pour corriger, caler et convertir des fichiers de sous-titres.** Son [README](https://github.com/SubtitleEdit/subtitleedit) indique macOS 13 ou plus sur Apple silicon et macOS 12 ou plus sur Intel, précise que le DMG autonome est signé et notarisé par Apple depuis la version 5.2.0, et son fichier de licence dans le dépôt est la licence MIT. La [documentation de la reconnaissance vocale](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) liste des moteurs Whisper qui tournent sur votre ordinateur, avec des modèles téléchargés au premier usage, à côté de services en ligne.`,
           `${factsLine('subtitle-edit', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une vidéo doublée ou un flux en un clic : l’appli est conçue autour des fichiers de sous-titres, et la documentation liste des services en ligne à côté des moteurs locaux ; vérifiez donc le moteur que vous sélectionnez.`,
+          `Passez votre chemin si vous voulez un flux de doublage en un clic : l’appli est conçue autour des fichiers de sous-titres, et sa [documentation de la synthèse vocale](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) décrit le doublage comme une étape distincte « Text to speech » appliquée aux sous-titres terminés. La documentation de la reconnaissance vocale liste aussi des services en ligne à côté des moteurs locaux ; vérifiez donc quel moteur vous sélectionnez.`,
         ],
       },
       pick_smartsub: {
@@ -1140,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub est une appli de bureau open source qui génère, traduit, double et incruste les sous-titres d’une vidéo.** Son [README](https://github.com/buxuku/SmartSub) recommande un cask Homebrew sur macOS, précise que les versions Apple silicon utilisent Core ML et Metal alors que les Mac Intel n’utilisent que le processeur, cite une licence MIT et liste des moteurs locaux comme whisper.cpp et faster-whisper pour la transcription et des voix locales comme Kokoro.`,
           `${factsLine('smartsub', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si chaque étape doit rester sur votre Mac sans que vous vérifiiez les réglages : le README liste aussi des fournisseurs cloud de transcription et des services payants de traduction et de voix en option, et précise que l’audio part vers le point d’accès que vous configurez.`,
+          `Passez votre chemin si chaque étape doit rester sur votre Mac sans que vous vérifiiez les réglages : le README liste aussi des fournisseurs cloud de transcription et des services payants de traduction et de voix en option, et précise que l’audio part vers le point d’accès que vous configurez. Son README liste les voix locales (Kokoro, VITS, ZipVoice) pour le chinois et l’anglais seulement ; le doublage vers d’autres langues demande donc un service vocal en ligne. Le README n’indique aucune version minimale de macOS, sa FAQ dit que, si macOS signale l’appli comme endommagée, il faut retirer l’indicateur de quarantaine avec une commande Terminal, et sa [politique de signature de code](https://smartsub.linxiaodong.com/code-signing-policy) ne couvre que l’installeur Windows.`,
         ],
       },
       pick_audiosmith: {
@@ -1149,16 +1149,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith est un studio vocal gratuit et open source pour Mac qui double une vidéo : il sépare les voix du son de fond, transcrit, traduit et fait dire chaque réplique.** Son [README](https://github.com/hehehai/AudioSmith) cite macOS 15 ou plus sur Apple silicon, des modèles vocaux MLX, une licence AGPL-3.0, un export MP4 avec une piste audio par langue et des sous-titres non incrustés, et un DMG dans les versions GitHub qui ne demande aucun compte.`,
           `${factsLine('audiosmith', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous avez un Mac Intel, un macOS plus ancien ou si vous n’avez besoin que d’un fichier de sous-titres. Le README précise que le clonage demande une déclaration de consentement enregistrée, que les poids des modèles gardent leurs propres licences (l’une est non commerciale) et que certains téléchargements demandent une connexion ; lisez donc la licence du modèle vocal choisi.`,
+          `Passez votre chemin si vous avez un Mac Intel, un macOS plus ancien ou si vous n’avez besoin que d’un fichier de sous-titres. Le README liste le doublage dans son pack de modèles Quality, dimensionné pour 24 Go de mémoire avec un téléchargement de 13,4 à 14,9 Go (le site recommande 16 Go pour le clonage et le doublage). Il précise qu’une déclaration de consentement enregistrée marque une voix clonée comme la vôtre, que les poids des modèles gardent leurs propres licences (l’une est non commerciale) et que certains téléchargements demandent une connexion ; lisez donc la licence du modèle vocal choisi.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: Sous-titres dans DaVinci Resolve et Premiere Pro`,
         content: [
-          `**AutoSubs génère des sous-titres horodatés et les envoie dans DaVinci Resolve, Premiere Pro ou After Effects, ou fonctionne comme appli autonome.** Son [README](https://github.com/tmoroney/auto-subs) liste des installeurs .pkg distincts pour Apple silicon et Intel ainsi qu’un cask Homebrew, précise que les modèles se téléchargent à la demande dans un gestionnaire intégré, et décrit le code comme sous licence MIT.`,
+          `**AutoSubs génère des sous-titres horodatés et les envoie dans DaVinci Resolve, Premiere Pro ou After Effects, ou fonctionne comme appli autonome.** Son [README](https://github.com/tmoroney/auto-subs) liste des installeurs .pkg distincts pour Apple silicon et Intel ainsi qu’un cask Homebrew, précise que les modèles se téléchargent à la demande dans un gestionnaire intégré, et décrit le code comme sous licence MIT. Les paramètres de compilation de l’appli donnent macOS 13.3 comme version minimale.`,
           `${factsLine('autosubs', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous utilisez la version Mac App Store de DaVinci Resolve, car le README dit qu’elle n’est pas prise en charge, ou si vous avez besoin d’une piste doublée : le README décrit des sous-titres et ne mentionne pas le doublage. Il note aussi que certains poids de modèles facultatifs sont réservés à un usage non commercial.`,
+          `Passez votre chemin si vous utilisez la version Mac App Store de DaVinci Resolve, car le README dit qu’elle n’est pas prise en charge, ou si vous avez besoin d’une piste doublée : le README décrit des sous-titres et ne mentionne pas le doublage. La transcription tourne sur votre ordinateur, mais le README de l’appli elle-même cite l’API Google Translate pour la traduction, qui envoie le texte en ligne, alors que le README principal dit que tout fonctionne hors ligne. Le README principal note aussi que les poids facultatifs d’alignement forcé MMS sont réservés à un usage non commercial.`,
         ],
       },
       pick_opensubs: {
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubs crée des sous-titres dans un onglet du navigateur ou dans une appli de bureau.** [Le site de l’éditeur](https://opensubs.app) indique que Whisper tourne dans l’onglet avec Chrome, Edge, Safari ou Firefox, et cite une appli de bureau macOS dont l’installeur inclut ffmpeg, un export SRT, VTT, ASS et TXT, un MP4 avec sous-titres incrustés (une connexion gratuite est requise pour l’incrustation) et la licence AGPL-3.0-or-later.`,
           `${factsLine('opensubs', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez une piste doublée ou une traduction gratuite dans tous les navigateurs : le site dit que le traducteur intégré de Chrome demande Chrome de bureau 138 ou plus et que l’option cloud est payante. Il ne dit pas si la version macOS prend en charge Apple silicon ou Intel.`,
+          `Passez votre chemin si vous voulez une piste doublée ou une traduction gratuite dans tous les navigateurs : le site dit que le traducteur intégré de Chrome demande Chrome de bureau 138 ou plus et que l’option cloud est payante. Le [guide d’installation](https://github.com/open-subs/opensubs/blob/main/docs/install.md) ne liste qu’une version macOS Apple silicon (aarch64) et précise que les versions de bureau ne sont pas signées, si bien que macOS demande une fois de confirmer l’ouverture ; sur un Mac Intel, utilisez l’onglet du navigateur.`,
         ],
       },
       picksTable: {
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Les ${N} applications Mac de sous-titrage et de doublage du répertoire`,
-        content: `Ce tableau liste chaque application dotée d’un avis PromptQuorum, classée dans sous-titres et doublage et dont la fiche indique Mac parmi les plateformes, plus Whisper Mate, rangée sous la transcription mais qui crée des sous-titres. Il écarte les applications dont la tâche principale est autre, comme les sous-titres en direct, les générateurs de vidéos courtes et les logiciels de montage, ainsi qu’une appli dont la version Mac ne crée pas de sous-titres. Les fiches, et non des tests de PromptQuorum, donnent plateforme et licence, et le tableau se remplit tout seul à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.`,
+        content: `Ce tableau liste chaque application dotée d’un avis PromptQuorum, classée dans sous-titres et doublage et dont la fiche indique Mac parmi les plateformes, plus Whisper Mate et Buzz, rangées sous la transcription mais qui créent des sous-titres (selon le README de Buzz, les versions actuelles demandent Apple silicon). Il écarte les applications dont la tâche principale est autre, comme les sous-titres en direct, les générateurs de vidéos courtes et les logiciels de montage, un serveur Docker qui ne fait que traduire des fichiers de sous-titres existants, ainsi qu’une appli dont la version Mac ne crée pas de sous-titres. OpenCreator, l’une des lignes, utilise pour ses étapes de traduction et de doublage un service de modèles en ligne que vous connectez ou ses propres crédits payants ; vérifiez donc ce qui est envoyé à ce service. Selon son README, les projets et les sorties média restent locaux par défaut. Les fiches, et non des tests de PromptQuorum, donnent plateforme et licence, et le tableau se remplit tout seul à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Installer une appli réservée à Apple silicon sur un Mac Intel.** Le [site de Captionshaper](https://hollowbit.dev/captionshaper) et le [README d’AudioSmith](https://github.com/hehehai/AudioSmith) citent Apple silicon ; vérifiez donc votre puce dans « À propos de ce Mac » avant de télécharger.`,
           `**Confondre sous-titres incrustés et sous-titres séparés.** Des sous-titres incrustés dans l’image ne peuvent plus être désactivés ni corrigés, alors qu’un fichier SRT ou VTT séparé se modifie dans ${reviewLink('subtitle-edit', 'fr')} ; ${reviewLink('opensubs', 'fr')} et ${reviewLink('sablate', 'fr')} décrivent les deux options.`,
           `**Croire qu’une appli locale garde chaque étape en local.** La [fiche App Store de Whisper Mate](https://apps.apple.com/us/app/whisper-mate/id6450404233) cite des services en ligne pour la traduction et un moteur de transcription, et le [README de SmartSub](https://github.com/buxuku/SmartSub) liste des fournisseurs cloud en option. Vérifiez la colonne « Exécution » et le réglage du moteur de chaque étape.`,
-          `**Ouvrir une appli non signée sans lire l’invite.** Le [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dit que l’appli n’est pas encore signée ; installez donc uniquement depuis la page de l’éditeur ou une entrée Homebrew de confiance, et lisez ce que macOS demande avant de confirmer.`,
+          `**Ouvrir une appli non signée sans lire l’invite.** Le [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dit que l’appli n’est pas encore signée, et le [README de SmartSub](https://github.com/buxuku/SmartSub) donne une commande Terminal qui retire l’indicateur de quarantaine si macOS signale l’appli comme endommagée ; installez donc uniquement depuis la page de l’éditeur ou une entrée Homebrew de confiance, et lisez ce que macOS demande avant de confirmer.`,
           `**Publier une sortie automatique sans la relire.** La reconnaissance vocale et la traduction font toutes deux des erreurs ; relisez les sous-titres en écoutant le son, par exemple dans ${reviewLink('subtitle-edit', 'fr')}, avant de publier.`,
           `**Doubler avec une voix que vous n’avez pas le droit d’utiliser.** ${reviewLink('audiosmith', 'fr')} et ${reviewLink('mimvox', 'fr')} peuvent cloner des voix, et les pages des éditeurs demandent un consentement : le README d’AudioSmith mentionne une déclaration de consentement enregistrée, et celui de Mimvox dit de ne cloner que sa propre voix ou celle d’une personne qui a donné son accord. Le droit d’auteur et la loi locale décident aussi de ce que vous pouvez publier ; cette page donne des informations générales, pas un avis juridique.`,
         ],
@@ -1222,9 +1222,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Quelle est la meilleure application de sous-titrage pour Mac ?`, a: `Cela dépend de votre Mac et du résultat voulu. Captionshaper est une appli gratuite pour Apple silicon, Sablate indique aussi les Mac Intel, Whisper Mate s’installe depuis le Mac App Store, et SmartSub et AudioSmith ajoutent le doublage. Les choix ci-dessus donnent la raison de chacun.` },
           { q: `Lesquelles de ces applications fonctionnent sur un Mac Intel ?`, a: `Selon les éditeurs, Sablate indique Apple silicon ou Intel, Subtitle Edit cite macOS 12 sur Intel, AutoSubs propose un installeur Intel, et SmartSub n’utilise que le processeur sur Intel. Captionshaper et AudioSmith demandent Apple silicon, et les pages de Whisper Mate ne disent pas quelles puces sont prises en charge ; vérifiez avant d’installer.` },
-          { q: `Une appli Mac peut-elle doubler une vidéo dans une autre langue ?`, a: `Plusieurs le décrivent. Le README de SmartSub liste un doublage par synthèse vocale avec clonage de voix, celui d’AudioSmith dit que l’appli sépare les voix du son de fond, transcrit, traduit et fait dire chaque réplique avec une voix clonée, et le site de Whisper Mate cite une piste vocale pour chaque ligne de sous-titre. PromptQuorum n’a pas testé le rendu d’une voix doublée.` },
+          { q: `Une appli Mac peut-elle doubler une vidéo dans une autre langue ?`, a: `Plusieurs le décrivent. Le README de SmartSub liste un doublage par synthèse vocale avec clonage de voix (voix locales pour le chinois et l’anglais seulement), celui d’AudioSmith dit que l’appli sépare les voix du son de fond, transcrit, traduit et fait dire chaque réplique avec une voix clonée, et le site de Whisper Mate cite une piste vocale pour chaque ligne de sous-titre. PromptQuorum n’a pas testé le rendu d’une voix doublée.` },
           { q: `Lesquelles de ces applications Mac sont gratuites ?`, a: `Captionshaper, Subtitle Edit, SmartSub, AutoSubs, OpenSubs et AudioSmith sont indiquées comme gratuites. Sablate et Whisper Mate sont freemium : le site de Sablate décrit une offre gratuite limitée et une offre Pro, et la fiche App Store de Whisper Mate montre un téléchargement gratuit avec un forfait à vie en achat intégré. Les moteurs en ligne que vous branchez peuvent avoir leurs propres tarifs.` },
-          { q: `Pourquoi macOS m’avertit-il à l’ouverture de certaines de ces applications ?`, a: `Certaines versions ne sont pas signées. Le [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dit que l’appli n’est pas encore signée : faites un clic droit puis « Ouvrir » la première fois, et le [site de MediaChef](https://mediachef.app) dit que ses versions ne sont pas encore signées par Apple ni par Microsoft. Le README de Subtitle Edit dit que son appli Mac est signée et notarisée par Apple depuis la version 5.2.0.` },
+          { q: `Pourquoi macOS m’avertit-il à l’ouverture de certaines de ces applications ?`, a: `Certaines versions ne sont pas signées. Le [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dit que l’appli n’est pas encore signée : faites un clic droit puis « Ouvrir » la première fois, et le [site de MediaChef](https://mediachef.app) dit que ses versions ne sont pas encore signées par Apple ni par Microsoft. Le README de Subtitle Edit dit que son appli Mac est signée et notarisée par Apple depuis la version 5.2.0. La FAQ du README de SmartSub indique de retirer l’indicateur de quarantaine dans le Terminal si macOS signale l’appli comme endommagée, et sa politique de signature de code ne couvre que l’installeur Windows.` },
           { q: `Ces applications de sous-titrage sont-elles dans le Mac App Store ?`, a: `Les pages d’éditeurs lues pour cette liste ne montrent une fiche Mac App Store que pour Whisper Mate. Les autres décrivent un DMG, un installeur .pkg, un cask Homebrew ou une appli de navigateur. Les fiches de boutique changent ; ouvrez donc la page de l’éditeur liée dans chaque choix pour connaître le mode d’installation actuel.` },
           { q: `Ai-je besoin d’une autorisation pour doubler ou sous-titrer la vidéo de quelqu’un d’autre ?`, a: `Cela dépend de qui possède la vidéo et la voix, et du droit du pays concerné. Le doublage utilise des voix synthétiques et des enregistrements d’autres personnes : obtenez l’accord de celles dont vous copiez la voix et vérifiez le droit d’auteur et les règles locales avant de publier. Ce sont des informations générales, pas un avis juridique.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.` },
@@ -1314,11 +1314,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Mac向けのおすすめ字幕アプリは？`,
         answer: `MacのチップとmacOSのバージョン、欲しい成果物で決まります。CaptionshaperはAppleシリコン向けの無料アプリ、SablateはIntel機も対応、Whisper MateはMac App Storeから入れられ、SmartSubとAudioSmithは動画を吹き替え、Subtitle Editは仕上げの修正に向きます。`,
         bullets: [
-          `Appleシリコンで無料の字幕を動画に焼き込む：Captionshaper。Intel機、またはスタイル付きの焼き込み字幕：Sablate。`,
+          `Appleシリコンで無料の字幕を動画に焼き込む：Captionshaper。Intel機、またはスタイル付きの焼き込み字幕（無料の書き出しには小さなマーク）：Sablate。`,
           `Mac App Storeから入れて、二言語のSRTや焼き込み字幕を作る：Whisper Mate。`,
           `動画を翻訳して吹き替える：SmartSub（Homebrew、AppleシリコンもIntelも可）またはAudioSmith（Appleシリコン、macOS 15以降）。`,
           `字幕ファイルを修正・変換する：Subtitle Edit。DaVinci ResolveやPremiere Proの中で字幕を作る：AutoSubs。`,
-          `インストール不要：ブラウザのタブで使えるOpenSubs、またはそのMac用デスクトップアプリ。`,
+          `インストール不要：ブラウザのタブで使えるOpenSubs（Mac用デスクトップアプリは任意のインストールです）。`,
         ],
       },
     },
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `字幕は動画に重ねて表示するタイミング付きテキスト、吹き替えは話し声を別の声（多くは別の言語）に差し替えることです。「ローカル」とは、ウェブサービスではなく自分のMacで処理するという意味です。翻訳や音声にオンラインのエンジンを使うアプリもあるため、「動作環境」列を確認してください。` },
         ],
         items: [
-          `Appleシリコンで無料の字幕：${reviewLink('captionshaper', 'ja')}。Intel機、またはスタイル付きの焼き込み字幕：${reviewLink('sablate', 'ja')}。`,
+          `Appleシリコンで無料の字幕：${reviewLink('captionshaper', 'ja')}。Intel機、またはスタイル付きの焼き込み字幕（無料の書き出しには小さなマーク）：${reviewLink('sablate', 'ja')}。`,
           `Mac App Storeから入れる：${reviewLink('whisper-mate', 'ja')}。字幕ファイルを直すエディタ：${reviewLink('subtitle-edit', 'ja')}。`,
           `動画を翻訳して吹き替える：${reviewLink('smartsub', 'ja')}（Homebrew）または${reviewLink('audiosmith', 'ja')}（Appleシリコン、macOS 15以降）。`,
           `動画編集ソフトの中で使う：${reviewLink('autosubs', 'ja')}。インストール不要：${reviewLink('opensubs', 'ja')}。`,
@@ -1395,18 +1395,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: AppleシリコンとIntelの両方に対応する字幕アプリ`,
         content: [
-          `**Sablateは動画を文字起こしし、翻訳し、スタイル付きの字幕を焼き込むデスクトップアプリです。**[開発元のサイト](https://sablate.com)には、AppleシリコンまたはIntel上のmacOS 12以降、自分のコンピューター上でのWhisper文字起こし、Argosによるオフライン翻訳（自分のキーを設定すればDeepL、OpenAI、Claudeも利用可）、SRT・VTT・ASS・TXTの書き出し、言語ごとの字幕トラックを持つMKVファイルが記載されています。`,
+          `**Sablateは動画を文字起こしし、翻訳し、スタイル付きの字幕を焼き込むデスクトップアプリです。**[開発元のサイト](https://sablate.com)には、AppleシリコンまたはIntel上のmacOS 12以降、自分のコンピューター上でのWhisper文字起こし、Argosによるオフライン翻訳が記載されています。無料プランについてはSRT・VTT・TXTの書き出しと、隅に小さなマークが入る焼き込み済みMP4、有料のProプランについてはASSの書き出し、言語ごとの字幕トラックを持つMKVファイル、自分のAPIキーを使ったクラウドでの文字起こしと翻訳（サイトはDeepL、OpenAI、Claudeを挙げています）が記載されています。`,
           `${factsLine('sablate', 'ja', LABELS.ja)}`,
-          `無制限の無料利用や吹き替え音声を求める方には向きません。サイトによると無料プランには動画の長さと月あたりの処理回数に上限があり、吹き替え、音声合成、声のクローンはSablateにできないことに挙げられています。`,
+          `無制限の無料利用や吹き替え音声を求める方には向きません。サイトによると無料プランは動画が10分まで、文字起こしジョブが月3回までに限られ、焼き込み動画に小さなマークが入ります。また、吹き替え、音声合成、声のクローンはSablateにできないことに挙げられています。`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: 署名済みのMacアプリがある字幕エディタ`,
         content: [
-          `**Subtitle Editは無料のオープンソース字幕エディタで、Mac版アプリで字幕ファイルの修正、タイミング調整、変換ができます。**[README](https://github.com/SubtitleEdit/subtitleedit)には、AppleシリコンではmacOS 13以降、IntelではmacOS 12以降が必要と書かれ、自己完結型のDMGはバージョン5.2.0からAppleの署名と公証を受けているとされ、MITライセンスと表示されています。[音声認識のドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)には、初回利用時にモデルをダウンロードして自分のコンピューターで動くWhisper系エンジンが、オンラインサービスと並んで挙げられています。`,
+          `**Subtitle Editは無料のオープンソース字幕エディタで、Mac版アプリで字幕ファイルの修正、タイミング調整、変換ができます。**[README](https://github.com/SubtitleEdit/subtitleedit)には、AppleシリコンではmacOS 13以降、IntelではmacOS 12以降が必要と書かれ、自己完結型のDMGはバージョン5.2.0からAppleの署名と公証を受けているとされ、リポジトリのライセンスファイルはMITライセンスです。[音声認識のドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)には、初回利用時にモデルをダウンロードして自分のコンピューターで動くWhisper系エンジンが、オンラインサービスと並んで挙げられています。`,
           `${factsLine('subtitle-edit', 'ja', LABELS.ja)}`,
-          `吹き替え済みの動画やワンクリックの作業フローを求める方には向きません。字幕ファイルを中心に作られており、ドキュメントにはローカルのエンジンと並んでオンラインサービスも載っているため、選ぶエンジンを確認してください。`,
+          `吹き替え済みの動画やワンクリックの作業フローを求める方には向きません。字幕ファイルを中心に作られており、[テキスト読み上げのドキュメント](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)は吹き替えを、完成した字幕に対する別の「Text to speech」の手順として説明しています。音声認識のドキュメントにもローカルのエンジンと並んでオンラインサービスが載っているため、選ぶエンジンを確認してください。`,
         ],
       },
       pick_smartsub: {
@@ -1415,7 +1415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSubは動画の字幕を生成・翻訳・吹き替え・焼き込みできるオープンソースのデスクトップアプリです。**[README](https://github.com/buxuku/SmartSub)はmacOSではHomebrewのcaskを勧めており、AppleシリコンではCore MLとMetalを使い、Intel機ではCPUのみで動くと説明しています。MITライセンスで、文字起こしにはwhisper.cppやfaster-whisper、音声にはKokoroなどのローカルエンジンが挙げられています。`,
           `${factsLine('smartsub', 'ja', LABELS.ja)}`,
-          `設定を確認せずにすべての処理をMac内にとどめたい方には向きません。READMEはクラウドの文字起こしサービスや有料の翻訳・音声サービスもオプションとして挙げ、音声は自分で設定したエンドポイントに送られると説明しています。`,
+          `設定を確認せずにすべての処理をMac内にとどめたい方には向きません。READMEはクラウドの文字起こしサービスや有料の翻訳・音声サービスもオプションとして挙げ、音声は自分で設定したエンドポイントに送られると説明しています。 READMEは、ローカルの音声（Kokoro、VITS、ZipVoice）を中国語と英語のみとしているため、他の言語への吹き替えにはオンラインの音声サービスが必要です。READMEにはmacOSの最低バージョンの記載がなく、FAQは、macOSがアプリを「壊れている」と表示した場合はTerminalのコマンドで隔離フラグを外すよう説明し、[コード署名ポリシー](https://smartsub.linxiaodong.com/code-signing-policy)はWindowsのインストーラーだけを対象としています。`,
         ],
       },
       pick_audiosmith: {
@@ -1424,16 +1424,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmithは動画を吹き替える無料のオープンソースMac用ボイススタジオで、声と背景音を分離し、文字起こしと翻訳をして、各セリフを読み上げます。**[README](https://github.com/hehehai/AudioSmith)には、Appleシリコン上のmacOS 15以降、MLXの音声モデル、AGPL-3.0ライセンス、言語ごとの音声トラックとソフト字幕を含むMP4の書き出し、アカウント不要でGitHubのReleasesから入手できるDMGが記載されています。`,
           `${factsLine('audiosmith', 'ja', LABELS.ja)}`,
-          `Intel搭載Macや古いmacOSの方、字幕ファイルだけが必要な方には向きません。READMEによると、声のクローンには録音した同意の宣言が求められ、モデルの重みはそれぞれ別のライセンスを持ち（うち1つは非商用）、一部のダウンロードには接続が必要です。選ぶ音声モデルのライセンスを確認してください。`,
+          `Intel搭載Macや古いmacOSの方、字幕ファイルだけが必要な方には向きません。READMEは、吹き替えをQualityモデルパックに挙げ、必要なメモリを24 GB、ダウンロードを13.4〜14.9 GBとしています（サイトはクローンと吹き替えに16 GBを推奨）。また、録音した同意の宣言がクローンした声を自分のものとして示すこと、モデルの重みはそれぞれ別のライセンスを持ち（うち1つは非商用）、一部のダウンロードには接続が必要なことも述べているため、選ぶ音声モデルのライセンスを確認してください。`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: DaVinci ResolveとPremiere Proの中で字幕を作る`,
         content: [
-          `**AutoSubsはタイムスタンプ付きの字幕を生成し、DaVinci Resolve、Premiere Pro、After Effectsに送るか、単体アプリとして動きます。**[README](https://github.com/tmoroney/auto-subs)には、AppleシリコンとIntelで別々の.pkgインストーラーとHomebrewのcaskがあり、モデルはアプリ内の管理画面から必要に応じてダウンロードされ、コードはMITライセンスと書かれています。`,
+          `**AutoSubsはタイムスタンプ付きの字幕を生成し、DaVinci Resolve、Premiere Pro、After Effectsに送るか、単体アプリとして動きます。**[README](https://github.com/tmoroney/auto-subs)には、AppleシリコンとIntelで別々の.pkgインストーラーとHomebrewのcaskがあり、モデルはアプリ内の管理画面から必要に応じてダウンロードされ、コードはMITライセンスと書かれています。アプリのビルド設定は、最低バージョンをmacOS 13.3としています。`,
           `${factsLine('autosubs', 'ja', LABELS.ja)}`,
-          `Mac App Store版のDaVinci Resolveを使っている方は避けてください。READMEはその版を未対応としています。吹き替え音声が必要な方にも向きません。READMEは字幕について述べるだけで吹き替えには触れていません。一部の任意のモデルの重みは非商用限定のライセンスとも記されています。`,
+          `Mac App Store版のDaVinci Resolveを使っている方は避けてください。READMEはその版を未対応としています。吹き替え音声が必要な方にも向きません。READMEは字幕について述べるだけで吹き替えには触れていません。文字起こしはお使いのコンピューター上で動きますが、アプリ自身のREADMEは翻訳にGoogle Translate APIを挙げており、これはテキストをオンラインに送ります（メインのREADMEはすべてオフラインで動くとしています）。メインのREADMEは、任意のMMS強制アラインメントの重みが非商用限定のライセンスであることも記しています。`,
         ],
       },
       pick_opensubs: {
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubsはブラウザのタブまたはデスクトップアプリで字幕を作れます。**[開発元のサイト](https://opensubs.app)によると、WhisperはChrome、Edge、Safari、Firefoxのタブ内で動作し、ffmpegを同梱したmacOS用デスクトップアプリがあります。SRT・VTT・ASS・TXTの書き出し、字幕を焼き込んだMP4（焼き込みには無料のサインインが必要）、AGPL-3.0-or-laterライセンスも記載されています。`,
           `${factsLine('opensubs', 'ja', LABELS.ja)}`,
-          `吹き替え音声や、すべてのブラウザでの無料翻訳を求める方には向きません。サイトによるとChromeの内蔵翻訳にはデスクトップ版Chrome 138以降が必要で、クラウドの選択肢は有料です。macOS版がAppleシリコンとIntelのどちらに対応するかは記載がありません。`,
+          `吹き替え音声や、すべてのブラウザでの無料翻訳を求める方には向きません。サイトによるとChromeの内蔵翻訳にはデスクトップ版Chrome 138以降が必要で、クラウドの選択肢は有料です。[インストールガイド](https://github.com/open-subs/opensubs/blob/main/docs/install.md)が挙げるmacOS版はAppleシリコン（aarch64）用のみで、デスクトップ版は署名されていないため、macOSは初回に開くことの確認を求めます。Intel搭載Macではブラウザのタブを使ってください。`,
         ],
       },
       picksTable: {
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `ディレクトリにあるMac向け字幕・吹き替えアプリ全${N}本`,
-        content: `この表には、PromptQuorumのレビューがあり、字幕・吹き替えに分類され、記録の対応OSにMacが含まれるアプリをすべて掲載しています。文字起こしに分類されていますが字幕を作れるWhisper Mateも加えました。ライブ字幕、ショート動画の生成、動画編集ソフトなど主な用途が別のアプリや、Mac版では字幕を作れないアプリは除いています。対応OSとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で更新されるため、新しいアプリは手作業なしで加わります。`,
+        content: `この表には、PromptQuorumのレビューがあり、字幕・吹き替えに分類され、記録の対応OSにMacが含まれるアプリをすべて掲載しています。文字起こしに分類されていますが字幕を作れるWhisper MateとBuzzも加えました（BuzzのREADMEは、現行バージョンにAppleシリコンが必要としています）。ライブ字幕、ショート動画の生成、動画編集ソフト、既存の字幕ファイルを翻訳するだけのDockerサーバー、Mac版では字幕を作れないアプリなど、主な用途が別のアプリは除いています。OpenCreatorは、表の1行で、翻訳と吹き替えの手順に、接続するオンラインのモデルサービスか自前の有料クレジットを使うため、そのサービスに何が送られるかを確認してください。READMEによると、プロジェクトとメディアの出力は既定ではローカルに残ります。対応OSとライセンスはPromptQuorumのテストではなく記録に基づき、表はディレクトリから自動で更新されるため、新しいアプリは手作業なしで加わります。`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1486,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Appleシリコン専用のアプリをIntel搭載Macに入れる。**[Captionshaperのサイト](https://hollowbit.dev/captionshaper)と[AudioSmithのREADME](https://github.com/hehehai/AudioSmith)はAppleシリコンを挙げています。ダウンロード前に「このMacについて」でチップを確認してください。`,
           `**焼き込み字幕と別ファイルの字幕を混同する。**映像に焼き込んだ字幕は後から消したり直したりできませんが、別のSRTやVTTファイルなら${reviewLink('subtitle-edit', 'ja')}で編集できます。${reviewLink('opensubs', 'ja')}と${reviewLink('sablate', 'ja')}は両方の方法を説明しています。`,
           `**ローカルのアプリはすべての工程がローカルだと思い込む。**[Whisper MateのApp Store掲載ページ](https://apps.apple.com/us/app/whisper-mate/id6450404233)は翻訳にオンラインのサービスを、文字起こしに1つのエンジンを挙げており、[SmartSubのREADME](https://github.com/buxuku/SmartSub)もクラウドのサービスをオプションとして挙げています。「動作環境」列と各工程のエンジン設定を確認してください。`,
-          `**署名されていないアプリを、表示を読まずに開く。**[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はアプリがまだ署名されていないと述べています。開発元のページか信頼できるHomebrewのエントリからだけ入れ、macOSの質問内容を読んでから確認してください。`,
+          `**署名されていないアプリを、表示を読まずに開く。**[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はアプリがまだ署名されていないと述べ、[SmartSubのREADME](https://github.com/buxuku/SmartSub)はmacOSがアプリを「壊れている」と表示した場合に隔離フラグを外すTerminalコマンドを示しています。開発元のページか信頼できるHomebrewのエントリからだけ入れ、macOSの質問内容を読んでから確認してください。`,
           `**機械が作った結果を確認せずに公開する。**音声認識も翻訳も間違えることがあるため、公開前に音声と照らして字幕を読み直してください。${reviewLink('subtitle-edit', 'ja')}などが使えます。`,
           `**使う権利のない声で吹き替える。**${reviewLink('audiosmith', 'ja')}と${reviewLink('mimvox', 'ja')}は声をクローンでき、開発元のページは同意を求めています。AudioSmithのREADMEは録音した同意の宣言に触れ、MimvoxのREADMEは自分の声か、持ち主が明示的に許可した声だけをクローンするよう述べています。公開できる内容は著作権や各国の法律にも左右されます。このページは一般的な情報であり、法的助言ではありません。`,
         ],
@@ -1497,9 +1497,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Mac向けのおすすめ字幕アプリは？`, a: `お使いのMacと欲しい成果物で決まります。CaptionshaperはAppleシリコン向けの無料アプリ、SablateはIntel機にも対応、Whisper MateはMac App Storeから入れられ、SmartSubとAudioSmithは吹き替えにも対応します。理由は上の各候補に書いてあります。` },
           { q: `これらのうち、Intel搭載Macで動くのはどれですか？`, a: `開発元の記載では、SablateはAppleシリコンまたはIntel、Subtitle EditはIntelでmacOS 12、AutoSubsはIntel用インストーラーを用意し、SmartSubはIntelではCPUのみで動きます。CaptionshaperとAudioSmithはAppleシリコンが必要で、Whisper Mateのページは対応チップを記載していないため、インストール前に確認してください。` },
-          { q: `Macのアプリで動画を別の言語に吹き替えられますか？`, a: `複数のアプリが対応を説明しています。SmartSubのREADMEは音声合成による吹き替えと声のクローンを挙げ、AudioSmithのREADMEは声と背景音を分離し、文字起こし、翻訳をして、クローンした声で各セリフを読み上げると説明しています。Whisper Mateのサイトは字幕1行ごとの音声トラックを挙げています。吹き替えの声がどう聞こえるかは、PromptQuorumは試していません。` },
+          { q: `Macのアプリで動画を別の言語に吹き替えられますか？`, a: `複数のアプリが対応を説明しています。SmartSubのREADMEは音声合成による吹き替えと声のクローン（ローカルの音声は中国語と英語のみ）を挙げ、AudioSmithのREADMEは声と背景音を分離し、文字起こし、翻訳をして、クローンした声で各セリフを読み上げると説明しています。Whisper Mateのサイトは字幕1行ごとの音声トラックを挙げています。吹き替えの声がどう聞こえるかは、PromptQuorumは試していません。` },
           { q: `これらのMacアプリのうち、無料なのはどれですか？`, a: `Captionshaper、Subtitle Edit、SmartSub、AutoSubs、OpenSubs、AudioSmithは無料と記録されています。SablateとWhisper Mateはフリーミアムで、Sablateのサイトは上限のある無料プランとProプランを、Whisper MateのApp Store掲載ページは無料ダウンロードとアプリ内課金の買い切りプランを示しています。接続するオンラインのエンジンには別料金がかかる場合があります。` },
-          { q: `一部のアプリを開くときにmacOSが警告を出すのはなぜですか？`, a: `署名されていないビルドがあるためです。[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はアプリがまだ署名されていないと述べ、初回は右クリックして「開く」を選ぶ必要があります。[MediaChefのサイト](https://mediachef.app)もビルドがまだAppleやMicrosoftの署名を受けていないと述べています。Subtitle EditのREADMEは、Mac版アプリがバージョン5.2.0からAppleの署名と公証を受けていると述べています。` },
+          { q: `一部のアプリを開くときにmacOSが警告を出すのはなぜですか？`, a: `署名されていないビルドがあるためです。[CaptionshaperのREADME](https://github.com/hollowbit-dev/captionshaper)はアプリがまだ署名されていないと述べ、初回は右クリックして「開く」を選ぶ必要があります。[MediaChefのサイト](https://mediachef.app)もビルドがまだAppleやMicrosoftの署名を受けていないと述べています。Subtitle EditのREADMEは、Mac版アプリがバージョン5.2.0からAppleの署名と公証を受けていると述べています。SmartSubのREADMEのFAQは、macOSがアプリを「壊れている」と表示した場合はTerminalで隔離フラグを外すよう説明し、そのコード署名ポリシーはWindowsのインストーラーだけを対象としています。` },
           { q: `これらの字幕アプリはMac App Storeにありますか？`, a: `この一覧のために読んだ開発元のページでMac App Storeの掲載が確認できたのはWhisper Mateだけです。ほかはDMG、.pkgインストーラー、Homebrewのcask、ブラウザアプリを説明しています。ストアの掲載は変わるため、各候補にリンクした開発元のページで最新の入手方法を確認してください。` },
           { q: `他人の動画に字幕を付けたり吹き替えたりするのに許可は必要ですか？`, a: `誰の動画や声か、どの国の法律が適用されるかによります。吹き替えは合成音声と他人の録音を使うため、声を真似る相手の同意を得て、公開前に著作権と各地のルールを確認してください。これは一般的な情報であり、法的助言ではありません。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか？`, a: `本稿執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクから報酬は発生しません。` },
@@ -1589,11 +1589,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Mac 上最好的字幕应用是哪款？`,
         answer: `取决于 Mac 的芯片、macOS 版本和你想要的结果。Captionshaper 是适合 Apple 芯片的免费应用，Sablate 也支持 Intel 机型，Whisper Mate 可从 Mac App Store 安装，SmartSub 和 AudioSmith 能给视频配音，Subtitle Edit 用来修改成品。`,
         bullets: [
-          `Apple 芯片上免费生成并烧录字幕：Captionshaper。Intel 机型，或要带样式的烧录字幕：Sablate。`,
+          `Apple 芯片上免费生成并烧录字幕：Captionshaper。Intel 机型，或要带样式的烧录字幕（免费导出带一个小标记）：Sablate。`,
           `从 Mac App Store 安装、生成双语 SRT 和烧录字幕：Whisper Mate。`,
           `翻译并配音一段视频：SmartSub（Homebrew，Apple 芯片或 Intel 均可）或 AudioSmith（Apple 芯片，macOS 15 及以上）。`,
           `修改或转换字幕文件：Subtitle Edit。在 DaVinci Resolve 或 Premiere Pro 中生成字幕：AutoSubs。`,
-          `无需安装：在浏览器标签页中使用 OpenSubs，或使用它的 Mac 桌面应用。`,
+          `无需安装：在浏览器标签页中使用 OpenSubs（它的 Mac 桌面应用是可选安装）。`,
         ],
       },
     },
@@ -1627,7 +1627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `字幕是叠加在视频上的带时间轴文字；配音则是把原声换成新的声音，通常是另一种语言。“本地”指应用在你自己的 Mac 上完成处理，而不是交给网页服务。有些应用的翻译或语音会用到在线引擎，所以请查看“运行方式”一列。` },
         ],
         items: [
-          `Apple 芯片上免费做字幕：${reviewLink('captionshaper', 'zh')}。Intel 机型，或要带样式的烧录字幕：${reviewLink('sablate', 'zh')}。`,
+          `Apple 芯片上免费做字幕：${reviewLink('captionshaper', 'zh')}。Intel 机型，或要带样式的烧录字幕（免费导出带一个小标记）：${reviewLink('sablate', 'zh')}。`,
           `从 Mac App Store 安装：${reviewLink('whisper-mate', 'zh')}。用来修改字幕文件的编辑器：${reviewLink('subtitle-edit', 'zh')}。`,
           `翻译并配音一段视频：${reviewLink('smartsub', 'zh')}（Homebrew）或 ${reviewLink('audiosmith', 'zh')}（Apple 芯片，macOS 15 及以上）。`,
           `在视频剪辑软件里使用：${reviewLink('autosubs', 'zh')}。无需安装：${reviewLink('opensubs', 'zh')}。`,
@@ -1670,18 +1670,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: 同时支持 Apple 芯片和 Intel 的 Mac 字幕应用`,
         content: [
-          `**Sablate 是一款桌面应用，可转写视频、翻译并烧录带样式的字幕。**[开发者网站](https://sablate.com)列出了 Apple 芯片或 Intel 上的 macOS 12 或更高版本、在你电脑上运行的 Whisper 转写、用 Argos 离线翻译（填入自己的密钥后还可用 DeepL、OpenAI 和 Claude）、SRT、VTT、ASS 和 TXT 导出，以及每种语言一条字幕轨的 MKV 文件。`,
+          `**Sablate 是一款桌面应用，可转写视频、翻译并烧录带样式的字幕。**[开发者网站](https://sablate.com)列出了 Apple 芯片或 Intel 上的 macOS 12 或更高版本、在你电脑上运行的 Whisper 转写和用 Argos 离线翻译。它在免费版中列出 SRT、VTT 和 TXT 导出以及烧录字幕的 MP4（MP4 角落带一个小标记），在付费 Pro 版中列出 ASS 导出、每种语言一条字幕轨的 MKV 文件，以及用你自己的 API 密钥进行云端转写和翻译（网站列出 DeepL、OpenAI 和 Claude）。`,
           `${factsLine('sablate', 'zh', LABELS.zh)}`,
-          `如果你想要无限制的免费使用，或需要配音，请跳过它：网站说明免费版对视频时长和每月任务数有限制，并把配音、语音合成和声音克隆列入 Sablate 不做的事。`,
+          `如果你想要无限制的免费使用，或需要配音，请跳过它：网站说明免费版限于最长 10 分钟的视频和每月 3 次转写任务，烧录字幕的视频带一个小标记，并把配音、语音合成和声音克隆列入 Sablate 不做的事。`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: 有已签名 Mac 应用的字幕编辑器`,
         content: [
-          `**Subtitle Edit 是免费的开源字幕编辑器，有 Mac 版应用，可修改、调整时间轴并转换字幕文件。**其 [README](https://github.com/SubtitleEdit/subtitleedit) 列出 Apple 芯片需要 macOS 13 或更高、Intel 需要 macOS 12 或更高，并说明自包含的 DMG 自 5.2.0 版起已由 Apple 签名并公证，许可证为 MIT。[语音识别文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)除在线服务外，还列出了在你电脑上运行、首次使用时下载模型的 Whisper 系列引擎。`,
+          `**Subtitle Edit 是免费的开源字幕编辑器，有 Mac 版应用，可修改、调整时间轴并转换字幕文件。**其 [README](https://github.com/SubtitleEdit/subtitleedit) 列出 Apple 芯片需要 macOS 13 或更高、Intel 需要 macOS 12 或更高，并说明自包含的 DMG 自 5.2.0 版起已由 Apple 签名并公证，其仓库的许可证文件是 MIT 许可证。[语音识别文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)除在线服务外，还列出了在你电脑上运行、首次使用时下载模型的 Whisper 系列引擎。`,
           `${factsLine('subtitle-edit', 'zh', LABELS.zh)}`,
-          `如果你想要一键完成的配音视频或一键式流程，请跳过它：它围绕字幕文件设计，文档在本地引擎之外还列出了在线服务，请留意你选用的是哪个引擎。`,
+          `如果你想要一键完成的配音视频或一键式流程，请跳过它：它围绕字幕文件设计，其[文字转语音文档](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)把配音描述为在做好的字幕之上单独进行的“Text to speech”步骤；语音识别文档在本地引擎之外也列出了在线服务，请留意你选用的是哪个引擎。`,
         ],
       },
       pick_smartsub: {
@@ -1690,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub 是开源桌面应用，可为视频生成、翻译、配音并烧录字幕。**其 [README](https://github.com/buxuku/SmartSub) 在 macOS 上推荐使用 Homebrew cask，说明 Apple 芯片版本会用到 Core ML 和 Metal，而 Intel Mac 只使用 CPU，许可证为 MIT，并列出 whisper.cpp、faster-whisper 等本地转写引擎，以及 Kokoro 等本地语音。`,
           `${factsLine('smartsub', 'zh', LABELS.zh)}`,
-          `如果你希望每一步都留在 Mac 上、又不想检查设置，请跳过它：README 还把云端转写服务以及付费的翻译和语音服务列为可选项，并说明音频会发送到你配置的端点。`,
+          `如果你希望每一步都留在 Mac 上、又不想检查设置，请跳过它：README 还把云端转写服务以及付费的翻译和语音服务列为可选项，并说明音频会发送到你配置的端点。 它的 README 只为中文和英文列出本地语音（Kokoro、VITS、ZipVoice），所以配成其他语言需要在线语音服务。README 没有给出最低 macOS 版本，其 FAQ 说明如果 macOS 提示应用已损坏，要用 Terminal 命令移除隔离标记，其[代码签名政策](https://smartsub.linxiaodong.com/code-signing-policy)只涵盖 Windows 安装包。`,
         ],
       },
       pick_audiosmith: {
@@ -1699,16 +1699,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith 是免费的开源 Mac 语音工作室，可给视频配音：分离人声与背景声，转写、翻译，再逐句朗读。**其 [README](https://github.com/hehehai/AudioSmith) 写明需要 Apple 芯片上的 macOS 15 或更高版本，使用 MLX 语音模型，许可证为 AGPL-3.0，可导出每种语言一条音轨并带软字幕的 MP4，DMG 可在 GitHub Releases 下载，无需账号。`,
           `${factsLine('audiosmith', 'zh', LABELS.zh)}`,
-          `如果你用的是 Intel 机型、较旧的 macOS，或只需要字幕文件，请跳过它。README 说明克隆声音需要录制一段同意声明，模型权重各有自己的许可证（其中一个为非商业），部分下载需要联网；请先读所选语音模型的许可证。`,
+          `如果你用的是 Intel 机型、较旧的 macOS，或只需要字幕文件，请跳过它。README 在 Quality 模型包中列出配音，该包需要 24 GB 内存，下载量为 13.4 至 14.9 GB（网站建议克隆和配音用 16 GB）。它还说明录制的同意声明会把克隆的声音标记为你自己的，模型权重各有自己的许可证（其中一个为非商业），部分下载需要联网；请先读所选语音模型的许可证。`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: 在 DaVinci Resolve 和 Premiere Pro 中生成字幕`,
         content: [
-          `**AutoSubs 能生成带时间戳的字幕，并发送到 DaVinci Resolve、Premiere Pro 或 After Effects，也可作为独立应用运行。**其 [README](https://github.com/tmoroney/auto-subs) 列出 Apple 芯片和 Intel 各自的 .pkg 安装包以及 Homebrew cask，说明模型会在应用内的管理器中按需下载，代码采用 MIT 许可证。`,
+          `**AutoSubs 能生成带时间戳的字幕，并发送到 DaVinci Resolve、Premiere Pro 或 After Effects，也可作为独立应用运行。**其 [README](https://github.com/tmoroney/auto-subs) 列出 Apple 芯片和 Intel 各自的 .pkg 安装包以及 Homebrew cask，说明模型会在应用内的管理器中按需下载，代码采用 MIT 许可证。应用的构建设置把 macOS 13.3 列为最低版本。`,
           `${factsLine('autosubs', 'zh', LABELS.zh)}`,
-          `如果你用的是 Mac App Store 版的 DaVinci Resolve，请跳过它，因为 README 写明不支持该版本；需要配音音轨的也不适合：README 介绍的是字幕，没有提到配音。README 还提醒，部分可选模型权重仅限非商业使用。`,
+          `如果你用的是 Mac App Store 版的 DaVinci Resolve，请跳过它，因为 README 写明不支持该版本；需要配音音轨的也不适合：README 介绍的是字幕，没有提到配音。转写在你的电脑上运行，但该应用自己的 README 把 Google Translate API 列为翻译方式，这会把文本发送到网上，尽管主 README 说一切都离线运行。主 README 还提醒，可选的 MMS 强制对齐权重仅限非商业使用。`,
         ],
       },
       pick_opensubs: {
@@ -1717,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubs 可在浏览器标签页或桌面应用中生成字幕。**[开发者网站](https://opensubs.app)说明 Whisper 在标签页内运行，支持 Chrome、Edge、Safari 或 Firefox，并列出安装包内含 ffmpeg 的 macOS 桌面应用、SRT、VTT、ASS 和 TXT 导出、带烧录字幕的 MP4（烧录需免费登录）以及 AGPL-3.0-or-later 许可证。`,
           `${factsLine('opensubs', 'zh', LABELS.zh)}`,
-          `如果你需要配音音轨，或想在所有浏览器里免费翻译，请跳过它：网站说明 Chrome 内置翻译需要桌面版 Chrome 138 或更高版本，云端选项是付费的。网站没有说明 macOS 版支持 Apple 芯片还是 Intel。`,
+          `如果你需要配音音轨，或想在所有浏览器里免费翻译，请跳过它：网站说明 Chrome 内置翻译需要桌面版 Chrome 138 或更高版本，云端选项是付费的。[安装指南](https://github.com/open-subs/opensubs/blob/main/docs/install.md)只列出面向 Apple 芯片（aarch64）的 macOS 版本，并说明桌面版未签名，所以 macOS 会要求你确认打开一次；Intel Mac 请使用浏览器标签页。`,
         ],
       },
       picksTable: {
@@ -1742,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `目录中全部 ${N} 款适用于 Mac 的字幕与配音应用`,
-        content: `此表列出所有已有 PromptQuorum 评测、归入字幕与配音类别、且记录的平台包含 Mac 的应用，另外加入了归在语音转文字类别但能生成字幕的 Whisper Mate。主要用途不同的应用，如实时字幕、短视频生成和视频剪辑软件，以及 Mac 版无法生成字幕的应用，不在其中。平台和许可证来自记录，而非 PromptQuorum 的测试；表格会根据目录自动更新，新应用无需手动编辑就会出现。`,
+        content: `此表列出所有已有 PromptQuorum 评测、归入字幕与配音类别、且记录的平台包含 Mac 的应用，另外加入了归在语音转文字类别但能生成字幕的 Whisper Mate 和 Buzz（Buzz 的 README 说明当前版本需要 Apple 芯片）。主要用途不同的应用，如实时字幕、短视频生成和视频剪辑软件、只翻译现有字幕文件的 Docker 服务器，以及 Mac 版无法生成字幕的应用，不在其中。表中的 OpenCreator 在翻译和配音步骤使用你连接的在线模型服务或它自己的付费积分，因此请确认哪些内容会发送给该服务；据其 README，项目和媒体输出默认保留在本地。平台和许可证来自记录，而非 PromptQuorum 的测试；表格会根据目录自动更新，新应用无需手动编辑就会出现。`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**在 Intel 机型上安装仅支持 Apple 芯片的应用。**[Captionshaper 网站](https://hollowbit.dev/captionshaper)和 [AudioSmith 的 README](https://github.com/hehehai/AudioSmith) 都写明需要 Apple 芯片；下载前请先在“关于本机”中确认芯片。`,
           `**混淆烧录字幕和独立字幕。**烧录进画面的字幕无法关闭，也无法事后修改，而独立的 SRT 或 VTT 文件可以在 ${reviewLink('subtitle-edit', 'zh')} 中编辑；${reviewLink('opensubs', 'zh')} 和 ${reviewLink('sablate', 'zh')} 都介绍了这两种方式。`,
           `**以为本地应用的每一步都在本地。**[Whisper Mate 的 App Store 页面](https://apps.apple.com/us/app/whisper-mate/id6450404233)提到翻译用到在线服务，还提到一个转写引擎，[SmartSub 的 README](https://github.com/buxuku/SmartSub) 也把云端服务列为可选项。请查看“运行方式”一列和每一步的引擎设置。`,
-          `**不看提示就打开未签名的应用。**[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 说明应用尚未签名；请只从开发者页面或你信任的 Homebrew 条目安装，并在确认前读懂 macOS 的提示。`,
+          `**不看提示就打开未签名的应用。**[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 说明应用尚未签名，[SmartSub 的 README](https://github.com/buxuku/SmartSub) 给出了在 macOS 提示应用已损坏时移除隔离标记的 Terminal 命令；请只从开发者页面或你信任的 Homebrew 条目安装，并在确认前读懂 macOS 的提示。`,
           `**不加检查就发布机器生成的结果。**语音识别和翻译都会出错，发布前请对照音频检查字幕，例如在 ${reviewLink('subtitle-edit', 'zh')} 中。`,
           `**用无权使用的声音配音。**${reviewLink('audiosmith', 'zh')} 和 ${reviewLink('mimvox', 'zh')} 能克隆声音，开发者页面都要求取得同意：AudioSmith 的 README 提到录制同意声明，Mimvox 的 README 说只应克隆自己的声音或已明确授权的声音。能发布什么还取决于版权和当地法律；本页只是一般信息，不构成法律意见。`,
         ],
@@ -1772,9 +1772,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Mac 上最好的字幕应用是哪款？`, a: `取决于你的 Mac 和想要的结果。Captionshaper 是适合 Apple 芯片的免费应用，Sablate 也支持 Intel 机型，Whisper Mate 可从 Mac App Store 安装，SmartSub 和 AudioSmith 还带配音功能。上面的推荐写明了各自的理由。` },
           { q: `这些字幕应用中哪些能在 Intel 机型上运行？`, a: `据开发者说明，Sablate 支持 Apple 芯片或 Intel，Subtitle Edit 写明 Intel 需要 macOS 12，AutoSubs 提供 Intel 安装包，SmartSub 在 Intel 上只使用 CPU。Captionshaper 和 AudioSmith 需要 Apple 芯片，Whisper Mate 的页面没有说明支持哪些芯片，安装前请先确认。` },
-          { q: `Mac 应用能把视频配音成另一种语言吗？`, a: `有几款应用作了介绍。SmartSub 的 README 列出了带声音克隆的语音合成配音，AudioSmith 的 README 说它会分离人声与背景声、转写、翻译，并用克隆的声音逐句朗读，Whisper Mate 的网站则提到为每行字幕生成语音音轨。PromptQuorum 没有测试任何配音的听感。` },
+          { q: `Mac 应用能把视频配音成另一种语言吗？`, a: `有几款应用作了介绍。SmartSub 的 README 列出了带声音克隆的语音合成配音（本地语音只有中文和英文），AudioSmith 的 README 说它会分离人声与背景声、转写、翻译，并用克隆的声音逐句朗读，Whisper Mate 的网站则提到为每行字幕生成语音音轨。PromptQuorum 没有测试任何配音的听感。` },
           { q: `这些 Mac 应用中哪些是免费的？`, a: `Captionshaper、Subtitle Edit、SmartSub、AutoSubs、OpenSubs 和 AudioSmith 记录为免费。Sablate 和 Whisper Mate 是免费增值：Sablate 的网站介绍了有限制的免费版和 Pro 版，Whisper Mate 的 App Store 页面显示可免费下载，另有应用内购买的永久方案。接入的在线引擎可能另行收费。` },
-          { q: `为什么 macOS 在打开其中一些应用时会警告？`, a: `部分版本未签名。[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 说明应用尚未签名，首次需右键点击并选择“打开”；[MediaChef 的网站](https://mediachef.app)也说明其版本尚未获得 Apple 或 Microsoft 的签名。Subtitle Edit 的 README 则说明其 Mac 应用自 5.2.0 版起已由 Apple 签名并公证。` },
+          { q: `为什么 macOS 在打开其中一些应用时会警告？`, a: `部分版本未签名。[Captionshaper 的 README](https://github.com/hollowbit-dev/captionshaper) 说明应用尚未签名，首次需右键点击并选择“打开”；[MediaChef 的网站](https://mediachef.app)也说明其版本尚未获得 Apple 或 Microsoft 的签名。Subtitle Edit 的 README 则说明其 Mac 应用自 5.2.0 版起已由 Apple 签名并公证。SmartSub 的 README FAQ 说明，如果 macOS 提示应用已损坏，要在 Terminal 中移除隔离标记，其代码签名政策只涵盖 Windows 安装包。` },
           { q: `这些字幕应用在 Mac App Store 里有吗？`, a: `为这份榜单阅读过的开发者页面中，只有 Whisper Mate 显示了 Mac App Store 页面。其他应用介绍的是 DMG、.pkg 安装包、Homebrew cask 或浏览器应用。商店页面会变化，请打开每款推荐中链接的开发者页面，查看当前的安装方式。` },
           { q: `给别人的视频配音或加字幕需要许可吗？`, a: `取决于视频和声音属于谁，以及适用哪个国家的法律。配音会用到合成声音和他人的录音，因此请先取得被模仿声音者的同意，并在发布前核对版权和当地规定。以上只是一般信息，不构成法律意见。` },
           { q: `PromptQuorum 会从这些链接中获利吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会带来佣金。` },
@@ -1864,11 +1864,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `¿Cuál es la mejor app de subtítulos para Mac?`,
         answer: `Depende del chip, de la versión de macOS y del resultado que necesites. Captionshaper es una app gratuita para Apple silicon, Sablate indica también Mac Intel, Whisper Mate se instala desde la Mac App Store, SmartSub y AudioSmith doblan videos, y Subtitle Edit corrige el resultado.`,
         bullets: [
-          `Subtítulos gratis con el texto incrustado, en Apple silicon: Captionshaper. Un Mac Intel, o subtítulos incrustados con estilo: Sablate.`,
+          `Subtítulos gratis con el texto incrustado, en Apple silicon: Captionshaper. Un Mac Intel, o subtítulos incrustados con estilo (marca pequeña en la exportación gratuita): Sablate.`,
           `Instalación desde la Mac App Store, archivos SRT bilingües y subtítulos incrustados: Whisper Mate.`,
           `Traducir y doblar un video: SmartSub (Homebrew, Apple silicon o Intel) o AudioSmith (Apple silicon, macOS 15 o posterior).`,
           `Corregir o convertir un archivo de subtítulos: Subtitle Edit. Subtítulos dentro de DaVinci Resolve o Premiere Pro: AutoSubs.`,
-          `Sin instalar nada: OpenSubs en una pestaña del navegador, o su app de escritorio para Mac.`,
+          `Sin instalar nada: OpenSubs en una pestaña del navegador (su app de escritorio para Mac es una instalación opcional).`,
         ],
       },
     },
@@ -1902,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Los subtítulos son texto sincronizado que se muestra sobre un video; el doblaje sustituye el audio hablado por una voz nueva, a menudo en otro idioma. «Local» significa que la app trabaja en tu propio Mac en lugar de usar un servicio web. Algunas apps usan motores en línea para la traducción o las voces, así que revisa la columna «Ejecución».` },
         ],
         items: [
-          `Subtítulos gratis en Apple silicon: ${reviewLink('captionshaper', 'es')}. Un Mac Intel, o subtítulos incrustados con estilo: ${reviewLink('sablate', 'es')}.`,
+          `Subtítulos gratis en Apple silicon: ${reviewLink('captionshaper', 'es')}. Un Mac Intel, o subtítulos incrustados con estilo (marca pequeña en la exportación gratuita): ${reviewLink('sablate', 'es')}.`,
           `Instalación desde la Mac App Store: ${reviewLink('whisper-mate', 'es')}. Un editor para corregir archivos de subtítulos: ${reviewLink('subtitle-edit', 'es')}.`,
           `Traducir y doblar un video: ${reviewLink('smartsub', 'es')} (Homebrew) o ${reviewLink('audiosmith', 'es')} (Apple silicon, macOS 15 o posterior).`,
           `Dentro de un editor de video: ${reviewLink('autosubs', 'es')}. Sin instalar nada: ${reviewLink('opensubs', 'es')}.`,
@@ -1945,18 +1945,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: App de subtítulos para Mac con Apple silicon e Intel`,
         content: [
-          `**Sablate es una app de escritorio que transcribe un video, lo traduce e incrusta subtítulos con estilo.** [La web del desarrollador](https://sablate.com) indica macOS 12 o posterior en Apple silicon o Intel, transcripción con Whisper en tu equipo, traducción sin conexión con Argos junto a DeepL, OpenAI y Claude si añades tu propia clave, exportación a SRT, VTT, ASS y TXT, y un archivo MKV con una pista de subtítulos por idioma.`,
+          `**Sablate es una app de escritorio que transcribe un video, lo traduce e incrusta subtítulos con estilo.** [La web del desarrollador](https://sablate.com) indica macOS 12 o posterior en Apple silicon o Intel, transcripción con Whisper en tu equipo y traducción sin conexión con Argos. Indica exportación a SRT, VTT y TXT y un MP4 con los subtítulos incrustados en el plan gratuito, donde el MP4 lleva una pequeña marca en una esquina, y en el plan Pro de pago exportación a ASS, un archivo MKV con una pista de subtítulos por idioma y transcripción y traducción en la nube con tu propia clave de API (la web nombra DeepL, OpenAI y Claude).`,
           `${factsLine('sablate', 'es', LABELS.es)}`,
-          `Descártala si quieres uso gratuito ilimitado o una voz doblada: la web describe un plan gratuito con límites de duración del video y de tareas al mes, y cita el doblaje, la síntesis de voz y la clonación de voz entre lo que Sablate no hace.`,
+          `Descártala si quieres uso gratuito ilimitado o una voz doblada: la web describe un plan gratuito limitado a videos de hasta 10 minutos y 3 trabajos de transcripción al mes, con una pequeña marca en el video con subtítulos incrustados, y cita el doblaje, la síntesis de voz y la clonación de voz entre lo que Sablate no hace.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: Editor de subtítulos con app para Mac firmada`,
         content: [
-          `**Subtitle Edit es un editor de subtítulos gratuito y de código abierto, con app para Mac, para corregir, sincronizar y convertir archivos de subtítulos.** Su [README](https://github.com/SubtitleEdit/subtitleedit) indica macOS 13 o posterior en Apple silicon y macOS 12 o posterior en Intel, dice que el DMG autónomo está firmado y notarizado por Apple desde la versión 5.2.0, y muestra una licencia MIT. La [documentación de reconocimiento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) enumera motores Whisper que se ejecutan en tu equipo, con modelos que se descargan en el primer uso, junto a servicios en línea.`,
+          `**Subtitle Edit es un editor de subtítulos gratuito y de código abierto, con app para Mac, para corregir, sincronizar y convertir archivos de subtítulos.** Su [README](https://github.com/SubtitleEdit/subtitleedit) indica macOS 13 o posterior en Apple silicon y macOS 12 o posterior en Intel, dice que el DMG autónomo está firmado y notarizado por Apple desde la versión 5.2.0, y su archivo de licencia en el repositorio es la licencia MIT. La [documentación de reconocimiento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) enumera motores Whisper que se ejecutan en tu equipo, con modelos que se descargan en el primer uso, junto a servicios en línea.`,
           `${factsLine('subtitle-edit', 'es', LABELS.es)}`,
-          `Descártala si quieres un video doblado o un flujo de un solo clic: la app está pensada en torno a los archivos de subtítulos, y la documentación enumera servicios en línea junto a los motores locales, así que revisa qué motor seleccionas.`,
+          `Descártala si quieres un flujo de doblaje de un clic: la app está pensada en torno a los archivos de subtítulos, y su [documentación de síntesis de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) describe el doblaje como un paso aparte, «Text to speech», sobre los subtítulos terminados. La documentación de reconocimiento de voz también enumera servicios en línea junto a los motores locales, así que revisa qué motor eliges.`,
         ],
       },
       pick_smartsub: {
@@ -1965,7 +1965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub es una app de escritorio de código abierto que genera, traduce, dobla e incrusta los subtítulos de un video.** Su [README](https://github.com/buxuku/SmartSub) recomienda un cask de Homebrew en macOS, dice que las versiones para Apple silicon usan Core ML y Metal mientras que los Mac Intel usan solo la CPU, indica una licencia MIT y enumera motores locales como whisper.cpp y faster-whisper para transcribir y voces locales como Kokoro.`,
           `${factsLine('smartsub', 'es', LABELS.es)}`,
-          `Descártala si quieres que cada paso se quede en tu Mac sin revisar ajustes: el README también enumera proveedores de transcripción en la nube y servicios de pago de traducción y voz como opciones, y dice que el audio va al punto de conexión que configures.`,
+          `Descártala si quieres que cada paso se quede en tu Mac sin revisar ajustes: el README también enumera proveedores de transcripción en la nube y servicios de pago de traducción y voz como opciones, y dice que el audio va al punto de conexión que configures. Su README enumera las voces locales (Kokoro, VITS, ZipVoice) solo para chino e inglés, así que doblar a otros idiomas requiere un servicio de voz en línea. El README no da una versión mínima de macOS, su FAQ dice que, si macOS indica que la app está dañada, se quita el indicador de cuarentena con un comando de Terminal, y su [política de firma de código](https://smartsub.linxiaodong.com/code-signing-policy) solo cubre el instalador de Windows.`,
         ],
       },
       pick_audiosmith: {
@@ -1974,16 +1974,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith es un estudio de voz gratuito y de código abierto para Mac que dobla un video: separa las voces del sonido de fondo, transcribe, traduce y pronuncia cada línea.** Su [README](https://github.com/hehehai/AudioSmith) indica macOS 15 o posterior en Apple silicon, modelos de voz MLX, una licencia AGPL-3.0, una exportación MP4 con una pista de audio por idioma y subtítulos no incrustados, y un DMG en las versiones de GitHub que no pide cuenta.`,
           `${factsLine('audiosmith', 'es', LABELS.es)}`,
-          `Descártala si tienes un Mac Intel, un macOS anterior o solo necesitas un archivo de subtítulos. El README dice que la clonación pide una declaración de consentimiento grabada, que los pesos de los modelos conservan sus propias licencias (una es no comercial) y que algunas descargas requieren conexión; lee por eso la licencia del modelo de voz que elijas.`,
+          `Descártala si tienes un Mac Intel, un macOS anterior o solo necesitas un archivo de subtítulos. El README enumera el doblaje en su paquete de modelos Quality, dimensionado para 24 GB de memoria con una descarga de 13,4 a 14,9 GB (la web recomienda 16 GB para clonar y doblar). Dice que una declaración de consentimiento grabada marca una voz clonada como tuya, que los pesos de los modelos conservan sus propias licencias (una es no comercial) y que algunas descargas requieren conexión; lee por eso la licencia del modelo de voz que elijas.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: Subtítulos dentro de DaVinci Resolve y Premiere Pro`,
         content: [
-          `**AutoSubs genera subtítulos con marcas de tiempo y los envía a DaVinci Resolve, Premiere Pro o After Effects, o funciona como app independiente.** Su [README](https://github.com/tmoroney/auto-subs) enumera instaladores .pkg distintos para Apple silicon e Intel y un cask de Homebrew, dice que los modelos se descargan bajo demanda en un gestor integrado, y describe el código como con licencia MIT.`,
+          `**AutoSubs genera subtítulos con marcas de tiempo y los envía a DaVinci Resolve, Premiere Pro o After Effects, o funciona como app independiente.** Su [README](https://github.com/tmoroney/auto-subs) enumera instaladores .pkg distintos para Apple silicon e Intel y un cask de Homebrew, dice que los modelos se descargan bajo demanda en un gestor integrado, y describe el código como con licencia MIT. Los ajustes de compilación de la app dan macOS 13.3 como versión mínima.`,
           `${factsLine('autosubs', 'es', LABELS.es)}`,
-          `Descártala si usas la versión de DaVinci Resolve de la Mac App Store, porque el README dice que no está admitida, o si necesitas una pista doblada: el README describe subtítulos y no menciona el doblaje. También señala que algunos pesos de modelo opcionales tienen licencia solo para uso no comercial.`,
+          `Descártala si usas la versión de DaVinci Resolve de la Mac App Store, porque el README dice que no está admitida, o si necesitas una pista doblada: el README describe subtítulos y no menciona el doblaje. La transcripción se ejecuta en tu equipo, pero el README de la propia app nombra la API de Google Translate para traducir, lo que envía texto en línea, aunque el README principal dice que todo funciona sin conexión. El README principal también señala que los pesos opcionales de alineación forzada MMS tienen licencia solo para uso no comercial.`,
         ],
       },
       pick_opensubs: {
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubs crea subtítulos en una pestaña del navegador o en una app de escritorio.** [La web del desarrollador](https://opensubs.app) dice que Whisper se ejecuta en la pestaña con Chrome, Edge, Safari o Firefox, y menciona una app de escritorio para macOS cuyo instalador incluye ffmpeg, exportación a SRT, VTT, ASS y TXT, un MP4 con los subtítulos incrustados (para incrustar hace falta un registro gratuito) y la licencia AGPL-3.0-or-later.`,
           `${factsLine('opensubs', 'es', LABELS.es)}`,
-          `Descártala si quieres una pista doblada o traducción gratuita en cualquier navegador: la web dice que el traductor integrado de Chrome necesita Chrome de escritorio 138 o posterior y que la opción en la nube es de pago. No dice si la versión de macOS admite Apple silicon o Intel.`,
+          `Descártala si quieres una pista doblada o traducción gratuita en cualquier navegador: la web dice que el traductor integrado de Chrome necesita Chrome de escritorio 138 o posterior y que la opción en la nube es de pago. La [guía de instalación](https://github.com/open-subs/opensubs/blob/main/docs/install.md) enumera solo una versión de macOS para Apple silicon (aarch64) y dice que las versiones de escritorio no están firmadas, así que macOS pide confirmar una vez al abrirla; en un Mac Intel usa la pestaña del navegador.`,
         ],
       },
       picksTable: {
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Las ${N} apps para Mac de subtítulos y doblaje del directorio`,
-        content: `Esta tabla enumera cada app con reseña de PromptQuorum que está clasificada como subtítulos y doblaje y cuyo registro indica Mac entre las plataformas, además de Whisper Mate, que figura en voz a texto pero crea subtítulos. Deja fuera las apps cuya tarea principal es otra, como los subtítulos en directo, los generadores de videos cortos y los editores de video, y una app cuya versión para Mac no crea subtítulos. Los registros, no pruebas de PromptQuorum, dan la plataforma y la licencia, y la tabla se rellena sola a partir del directorio, así que las apps nuevas aparecen sin edición manual.`,
+        content: `Esta tabla enumera cada app con reseña de PromptQuorum que está clasificada como subtítulos y doblaje y cuyo registro indica Mac entre las plataformas, además de Whisper Mate y Buzz, que figuran en voz a texto pero crean subtítulos (según el README de Buzz, las versiones actuales necesitan Apple silicon). Deja fuera las apps cuya tarea principal es otra, como los subtítulos en directo, los generadores de videos cortos y los editores de video, un servidor Docker que solo traduce archivos de subtítulos existentes y una app cuya versión para Mac no crea subtítulos. OpenCreator, una de las filas, usa para sus pasos de traducción y doblaje un servicio de modelos en línea que conectas o sus propios créditos de pago; comprueba, por tanto, qué se envía a ese servicio. Según su README, los proyectos y los archivos de salida se quedan en tu equipo de forma predeterminada. Los registros, no pruebas de PromptQuorum, dan la plataforma y la licencia, y la tabla se rellena sola a partir del directorio, así que las apps nuevas aparecen sin edición manual.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2036,7 +2036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Instalar en un Mac Intel una app solo para Apple silicon.** La [web de Captionshaper](https://hollowbit.dev/captionshaper) y el [README de AudioSmith](https://github.com/hehehai/AudioSmith) indican Apple silicon; comprueba tu chip en «Acerca de este Mac» antes de descargar.`,
           `**Confundir subtítulos incrustados y subtítulos separados.** Los subtítulos incrustados en la imagen no se pueden desactivar ni corregir después, mientras que un archivo SRT o VTT separado se puede editar en ${reviewLink('subtitle-edit', 'es')}; ${reviewLink('opensubs', 'es')} y ${reviewLink('sablate', 'es')} describen las dos opciones.`,
           `**Suponer que una app local mantiene cada paso en local.** La [ficha de Whisper Mate en la App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) nombra servicios en línea para la traducción y un motor de transcripción, y el [README de SmartSub](https://github.com/buxuku/SmartSub) enumera proveedores en la nube como opciones. Revisa la columna «Ejecución» y el ajuste del motor de cada paso.`,
-          `**Abrir una app sin firmar sin leer el aviso.** El [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dice que la app aún no está firmada; instala solo desde la página del desarrollador o desde una entrada de Homebrew de confianza, y lee lo que pregunta macOS antes de confirmar.`,
+          `**Abrir una app sin firmar sin leer el aviso.** El [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dice que la app aún no está firmada, y el [README de SmartSub](https://github.com/buxuku/SmartSub) da un comando de Terminal que quita el indicador de cuarentena si macOS dice que la app está dañada; instala solo desde la página del desarrollador o desde una entrada de Homebrew de confianza, y lee lo que pregunta macOS antes de confirmar.`,
           `**Publicar el resultado automático sin revisarlo.** El reconocimiento de voz y la traducción cometen errores; lee los subtítulos mientras escuchas el audio, por ejemplo en ${reviewLink('subtitle-edit', 'es')}, antes de publicar.`,
           `**Doblar con una voz que no tienes derecho a usar.** ${reviewLink('audiosmith', 'es')} y ${reviewLink('mimvox', 'es')} pueden clonar voces, y las páginas de los desarrolladores piden consentimiento: el README de AudioSmith menciona una declaración de consentimiento grabada, y el de Mimvox dice que solo clones tu propia voz o la de alguien que lo haya aceptado. Los derechos de autor y la ley local también deciden qué puedes publicar; esta página es información general, no asesoramiento jurídico.`,
         ],
@@ -2047,9 +2047,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `¿Cuál es la mejor app de subtítulos para Mac?`, a: `Depende de tu Mac y del resultado que necesites. Captionshaper es una app gratuita para Apple silicon, Sablate indica también Mac Intel, Whisper Mate se instala desde la Mac App Store, y SmartSub y AudioSmith añaden el doblaje. Las opciones de arriba dan el motivo de cada una.` },
           { q: `¿Cuáles de estas apps funcionan en un Mac Intel?`, a: `Según los desarrolladores, Sablate indica Apple silicon o Intel, Subtitle Edit indica macOS 12 en Intel, AutoSubs ofrece un instalador para Intel y SmartSub usa solo la CPU en Intel. Captionshaper y AudioSmith necesitan Apple silicon, y las páginas de Whisper Mate no dicen qué chips admite; compruébalo antes de instalar.` },
-          { q: `¿Puede una app de Mac doblar un video a otro idioma?`, a: `Varias lo describen. El README de SmartSub enumera doblaje con síntesis de voz y clonación de voz, el de AudioSmith dice que la app separa las voces del sonido de fondo, transcribe, traduce y pronuncia cada línea con una voz clonada, y la web de Whisper Mate menciona una pista de voz para cada línea de subtítulo. PromptQuorum no probó cómo suena ninguna voz doblada.` },
+          { q: `¿Puede una app de Mac doblar un video a otro idioma?`, a: `Varias lo describen. El README de SmartSub enumera doblaje con síntesis de voz y clonación de voz (voces locales solo para chino e inglés), el de AudioSmith dice que la app separa las voces del sonido de fondo, transcribe, traduce y pronuncia cada línea con una voz clonada, y la web de Whisper Mate menciona una pista de voz para cada línea de subtítulo. PromptQuorum no probó cómo suena ninguna voz doblada.` },
           { q: `¿Cuáles de estas apps para Mac son gratis?`, a: `Captionshaper, Subtitle Edit, SmartSub, AutoSubs, OpenSubs y AudioSmith figuran como gratuitas. Sablate y Whisper Mate son freemium: la web de Sablate describe un plan gratuito con límites y un plan Pro, y la ficha de Whisper Mate en la App Store muestra una descarga gratuita con un plan de por vida como compra dentro de la app. Los motores en línea que conectes pueden tener sus propios precios.` },
-          { q: `¿Por qué macOS me avisa al abrir algunas de estas apps?`, a: `Algunas versiones no están firmadas. El [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dice que la app aún no está firmada, así que haces clic derecho y eliges Abrir la primera vez, y la [web de MediaChef](https://mediachef.app) dice que sus versiones aún no están firmadas por Apple ni por Microsoft. El README de Subtitle Edit dice que su app para Mac está firmada y notarizada por Apple desde la versión 5.2.0.` },
+          { q: `¿Por qué macOS me avisa al abrir algunas de estas apps?`, a: `Algunas versiones no están firmadas. El [README de Captionshaper](https://github.com/hollowbit-dev/captionshaper) dice que la app aún no está firmada, así que haces clic derecho y eliges Abrir la primera vez, y la [web de MediaChef](https://mediachef.app) dice que sus versiones aún no están firmadas por Apple ni por Microsoft. El README de Subtitle Edit dice que su app para Mac está firmada y notarizada por Apple desde la versión 5.2.0. El FAQ del README de SmartSub indica quitar el indicador de cuarentena en Terminal si macOS dice que la app está dañada, y su política de firma de código solo cubre el instalador de Windows.` },
           { q: `¿Están estas apps de subtítulos en la Mac App Store?`, a: `Las páginas de desarrolladores leídas para esta lista muestran una ficha de la Mac App Store solo para Whisper Mate. Las demás describen un DMG, un instalador .pkg, un cask de Homebrew o una app de navegador. Las fichas de tienda cambian; abre la página del desarrollador enlazada en cada opción para ver la forma de instalar actual.` },
           { q: `¿Necesito permiso para doblar o subtitular el video de otra persona?`, a: `Depende de quién sea el dueño del video y de la voz, y de la ley de cada país. El doblaje usa voces sintéticas y grabaciones de otras personas: consigue el consentimiento de las personas cuyas voces copias y revisa los derechos de autor y las normas locales antes de publicar. Es información general, no asesoramiento jurídico.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión.` },
@@ -2139,11 +2139,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Qual é o melhor app de legendas para Mac?`,
         answer: `Depende do chip, da versão do macOS e do resultado que você precisa. O Captionshaper é um app gratuito para Apple silicon, o Sablate também lista Macs Intel, o Whisper Mate se instala pela Mac App Store, o SmartSub e o AudioSmith dublam vídeos, e o Subtitle Edit corrige o resultado.`,
         bullets: [
-          `Legendas grátis com o texto embutido, em Apple silicon: Captionshaper. Um Mac Intel, ou legendas embutidas com estilo: Sablate.`,
+          `Legendas grátis com o texto embutido, em Apple silicon: Captionshaper. Um Mac Intel, ou legendas embutidas com estilo (marca pequena na exportação gratuita): Sablate.`,
           `Instalação pela Mac App Store, arquivos SRT bilíngues e legendas embutidas: Whisper Mate.`,
           `Traduzir e dublar um vídeo: SmartSub (Homebrew, Apple silicon ou Intel) ou AudioSmith (Apple silicon, macOS 15 ou posterior).`,
           `Corrigir ou converter um arquivo de legendas: Subtitle Edit. Legendas dentro do DaVinci Resolve ou do Premiere Pro: AutoSubs.`,
-          `Sem instalar nada: OpenSubs numa aba do navegador, ou o app de desktop para Mac.`,
+          `Sem instalar nada: OpenSubs numa aba do navegador (o app de desktop para Mac é uma instalação opcional).`,
         ],
       },
     },
@@ -2177,7 +2177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Legendas são texto sincronizado exibido sobre um vídeo; a dublagem troca o áudio falado por uma voz nova, muitas vezes em outro idioma. “Local” significa que o app trabalha no seu próprio Mac em vez de usar um serviço web. Alguns apps usam mecanismos online para tradução ou vozes, então confira a coluna “Execução”.` },
         ],
         items: [
-          `Legendas grátis em Apple silicon: ${reviewLink('captionshaper', 'pt')}. Um Mac Intel, ou legendas embutidas com estilo: ${reviewLink('sablate', 'pt')}.`,
+          `Legendas grátis em Apple silicon: ${reviewLink('captionshaper', 'pt')}. Um Mac Intel, ou legendas embutidas com estilo (marca pequena na exportação gratuita): ${reviewLink('sablate', 'pt')}.`,
           `Instalação pela Mac App Store: ${reviewLink('whisper-mate', 'pt')}. Um editor para corrigir arquivos de legendas: ${reviewLink('subtitle-edit', 'pt')}.`,
           `Traduzir e dublar um vídeo: ${reviewLink('smartsub', 'pt')} (Homebrew) ou ${reviewLink('audiosmith', 'pt')} (Apple silicon, macOS 15 ou posterior).`,
           `Dentro de um editor de vídeo: ${reviewLink('autosubs', 'pt')}. Sem instalar nada: ${reviewLink('opensubs', 'pt')}.`,
@@ -2220,18 +2220,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: App de legendas para Macs com Apple silicon e Intel`,
         content: [
-          `**O Sablate é um app de desktop que transcreve um vídeo, traduz e embute legendas com estilo.** [O site do desenvolvedor](https://sablate.com) lista macOS 12 ou posterior em Apple silicon ou Intel, transcrição com Whisper no seu computador, tradução offline com Argos ao lado de DeepL, OpenAI e Claude se você adicionar uma chave própria, exportação em SRT, VTT, ASS e TXT, e um arquivo MKV com uma faixa de legenda por idioma.`,
+          `**O Sablate é um app de desktop que transcreve um vídeo, traduz e embute legendas com estilo.** [O site do desenvolvedor](https://sablate.com) lista macOS 12 ou posterior em Apple silicon ou Intel, transcrição com Whisper no seu computador e tradução offline com Argos. Ele lista exportação em SRT, VTT e TXT e um MP4 com legendas embutidas no plano gratuito, em que o MP4 traz uma pequena marca no canto, e no plano Pro pago exportação em ASS, um arquivo MKV com uma faixa de legenda por idioma e transcrição e tradução na nuvem com a sua própria chave de API (o site cita DeepL, OpenAI e Claude).`,
           `${factsLine('sablate', 'pt', LABELS.pt)}`,
-          `Pule se você quer uso gratuito ilimitado ou uma voz dublada: o site descreve um plano gratuito com limites de duração do vídeo e de tarefas por mês, e coloca dublagem, síntese de voz e clonagem de voz entre as coisas que o Sablate não faz.`,
+          `Pule se você quer uso gratuito ilimitado ou uma voz dublada: o site descreve um plano gratuito limitado a vídeos de até 10 minutos e 3 tarefas de transcrição por mês, com uma pequena marca no vídeo com legendas embutidas, e coloca dublagem, síntese de voz e clonagem de voz entre as coisas que o Sablate não faz.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: Editor de legendas com app para Mac assinado`,
         content: [
-          `**O Subtitle Edit é um editor de legendas gratuito e de código aberto, com app para Mac, para corrigir, sincronizar e converter arquivos de legendas.** O [README](https://github.com/SubtitleEdit/subtitleedit) lista macOS 13 ou posterior em Apple silicon e macOS 12 ou posterior em Intel, diz que o DMG autônomo é assinado e notarizado pela Apple desde a versão 5.2.0, e mostra uma licença MIT. A [documentação de reconhecimento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lista mecanismos Whisper que rodam no seu computador, com modelos baixados no primeiro uso, ao lado de serviços online.`,
+          `**O Subtitle Edit é um editor de legendas gratuito e de código aberto, com app para Mac, para corrigir, sincronizar e converter arquivos de legendas.** O [README](https://github.com/SubtitleEdit/subtitleedit) lista macOS 13 ou posterior em Apple silicon e macOS 12 ou posterior em Intel, diz que o DMG autônomo é assinado e notarizado pela Apple desde a versão 5.2.0, e o arquivo de licença no repositório é a licença MIT. A [documentação de reconhecimento de voz](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) lista mecanismos Whisper que rodam no seu computador, com modelos baixados no primeiro uso, ao lado de serviços online.`,
           `${factsLine('subtitle-edit', 'pt', LABELS.pt)}`,
-          `Pule se você quer um vídeo dublado ou um fluxo de um clique: o app é construído em torno de arquivos de legendas, e a documentação lista serviços online ao lado dos mecanismos locais, então confira qual mecanismo você seleciona.`,
+          `Pule se você quer um fluxo de dublagem de um clique: o app é construído em torno de arquivos de legendas, e a [documentação de texto para fala](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) descreve a dublagem como uma etapa separada, “Text to speech”, sobre as legendas prontas. A documentação de reconhecimento de voz também lista serviços online ao lado dos mecanismos locais, então confira qual mecanismo você seleciona.`,
         ],
       },
       pick_smartsub: {
@@ -2240,7 +2240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O SmartSub é um app de desktop de código aberto que gera, traduz, dubla e embute as legendas de um vídeo.** O [README](https://github.com/buxuku/SmartSub) recomenda um cask do Homebrew no macOS, diz que as versões para Apple silicon usam Core ML e Metal enquanto os Macs Intel usam só a CPU, cita uma licença MIT e lista mecanismos locais como whisper.cpp e faster-whisper para transcrever e vozes locais como o Kokoro.`,
           `${factsLine('smartsub', 'pt', LABELS.pt)}`,
-          `Pule se você quer que cada etapa fique no seu Mac sem conferir configurações: o README também lista provedores de transcrição na nuvem e serviços pagos de tradução e voz como opções, e diz que o áudio vai para o endpoint que você configurar.`,
+          `Pule se você quer que cada etapa fique no seu Mac sem conferir configurações: o README também lista provedores de transcrição na nuvem e serviços pagos de tradução e voz como opções, e diz que o áudio vai para o endpoint que você configurar. O README dele lista as vozes locais (Kokoro, VITS, ZipVoice) só para chinês e inglês, então dublar para outros idiomas exige um serviço de voz online. O README não informa uma versão mínima do macOS, o FAQ dele diz que, se o macOS avisar que o app está danificado, você remove o sinalizador de quarentena com um comando no Terminal, e a [política de assinatura de código](https://smartsub.linxiaodong.com/code-signing-policy) dele cobre só o instalador do Windows.`,
         ],
       },
       pick_audiosmith: {
@@ -2249,16 +2249,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O AudioSmith é um estúdio de voz gratuito e de código aberto para Mac que dubla um vídeo: separa as vozes do som de fundo, transcreve, traduz e fala cada linha.** O [README](https://github.com/hehehai/AudioSmith) cita macOS 15 ou posterior em Apple silicon, modelos de voz MLX, uma licença AGPL-3.0, uma exportação MP4 com uma faixa de áudio por idioma e legendas não embutidas, e um DMG nas versões do GitHub que não exige conta.`,
           `${factsLine('audiosmith', 'pt', LABELS.pt)}`,
-          `Pule se você tem um Mac Intel, um macOS mais antigo ou só precisa de um arquivo de legendas. O README diz que a clonagem pede uma declaração de consentimento gravada, que os pesos dos modelos mantêm licenças próprias (uma é não comercial) e que alguns downloads exigem conexão; leia por isso a licença do modelo de voz que você escolher.`,
+          `Pule se você tem um Mac Intel, um macOS mais antigo ou só precisa de um arquivo de legendas. O README lista a dublagem no pacote de modelos Quality, dimensionado para 24 GB de memória e um download de 13,4 a 14,9 GB (o site recomenda 16 GB para clonar e dublar). Ele diz que uma declaração de consentimento gravada marca uma voz clonada como sua, que os pesos dos modelos mantêm licenças próprias (uma é não comercial) e que alguns downloads exigem conexão; leia por isso a licença do modelo de voz que você escolher.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: Legendas dentro do DaVinci Resolve e do Premiere Pro`,
         content: [
-          `**O AutoSubs gera legendas com marcação de tempo e as envia ao DaVinci Resolve, ao Premiere Pro ou ao After Effects, ou funciona como app independente.** O [README](https://github.com/tmoroney/auto-subs) lista instaladores .pkg separados para Apple silicon e Intel e um cask do Homebrew, diz que os modelos são baixados sob demanda num gerenciador interno, e descreve o código como licenciado sob MIT.`,
+          `**O AutoSubs gera legendas com marcação de tempo e as envia ao DaVinci Resolve, ao Premiere Pro ou ao After Effects, ou funciona como app independente.** O [README](https://github.com/tmoroney/auto-subs) lista instaladores .pkg separados para Apple silicon e Intel e um cask do Homebrew, diz que os modelos são baixados sob demanda num gerenciador interno, e descreve o código como licenciado sob MIT. As configurações de build do app dão o macOS 13.3 como versão mínima.`,
           `${factsLine('autosubs', 'pt', LABELS.pt)}`,
-          `Pule se você usa a versão do DaVinci Resolve da Mac App Store, porque o README diz que ela não é suportada, ou se precisa de uma faixa dublada: o README descreve legendas e não menciona dublagem. Ele também observa que alguns pesos de modelo opcionais têm licença só para uso não comercial.`,
+          `Pule se você usa a versão do DaVinci Resolve da Mac App Store, porque o README diz que ela não é suportada, ou se precisa de uma faixa dublada: o README descreve legendas e não menciona dublagem. A transcrição roda no seu computador, mas o README do próprio app cita a API do Google Translate para a tradução, o que envia texto online, embora o README principal diga que tudo roda offline. O README principal também observa que os pesos opcionais de alinhamento forçado MMS têm licença só para uso não comercial.`,
         ],
       },
       pick_opensubs: {
@@ -2267,7 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O OpenSubs cria legendas numa aba do navegador ou num app de desktop.** [O site do desenvolvedor](https://opensubs.app) diz que o Whisper roda na aba no Chrome, Edge, Safari ou Firefox, e cita um app de desktop para macOS cujo instalador inclui o ffmpeg, exportação em SRT, VTT, ASS e TXT, um MP4 com as legendas embutidas (para embutir é preciso um login gratuito) e a licença AGPL-3.0-or-later.`,
           `${factsLine('opensubs', 'pt', LABELS.pt)}`,
-          `Pule se você quer uma faixa dublada ou tradução gratuita em qualquer navegador: o site diz que o tradutor integrado do Chrome precisa do Chrome de desktop 138 ou posterior e que a opção na nuvem é paga. Ele não diz se a versão para macOS suporta Apple silicon ou Intel.`,
+          `Pule se você quer uma faixa dublada ou tradução gratuita em qualquer navegador: o site diz que o tradutor integrado do Chrome precisa do Chrome de desktop 138 ou posterior e que a opção na nuvem é paga. O [guia de instalação](https://github.com/open-subs/opensubs/blob/main/docs/install.md) lista só uma versão do macOS para Apple silicon (aarch64) e diz que as versões de desktop não são assinadas, então o macOS pede uma vez a confirmação para abrir; em um Mac Intel, use a aba do navegador.`,
         ],
       },
       picksTable: {
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Os ${N} apps para Mac de legendas e dublagem do diretório`,
-        content: `Esta tabela lista cada app com análise do PromptQuorum que está classificado como legendas e dublagem e cujo registro lista Mac entre as plataformas, além do Whisper Mate, que fica em transcrição mas cria legendas. Ela deixa de fora apps cuja tarefa principal é outra, como legendas ao vivo, geradores de vídeos curtos e editores de vídeo, e um app cuja versão para Mac não cria legendas. Os registros, e não testes do PromptQuorum, dão plataforma e licença, e a tabela se preenche sozinha a partir do diretório, então apps novos aparecem sem edição manual.`,
+        content: `Esta tabela lista cada app com análise do PromptQuorum que está classificado como legendas e dublagem e cujo registro lista Mac entre as plataformas, além do Whisper Mate e do Buzz, que ficam em transcrição mas criam legendas (segundo o README do Buzz, as versões atuais exigem Apple silicon). Ela deixa de fora apps cuja tarefa principal é outra, como legendas ao vivo, geradores de vídeos curtos e editores de vídeo, um servidor Docker que só traduz arquivos de legendas existentes e um app cuja versão para Mac não cria legendas. O OpenCreator, uma das linhas, usa nas etapas de tradução e dublagem um serviço de modelos online que você conecta ou os próprios créditos pagos; confira, portanto, o que é enviado a esse serviço. Segundo o README dele, os projetos e os arquivos de saída ficam no seu computador por padrão. Os registros, e não testes do PromptQuorum, dão plataforma e licença, e a tabela se preenche sozinha a partir do diretório, então apps novos aparecem sem edição manual.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2311,7 +2311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Instalar num Mac Intel um app só para Apple silicon.** O [site do Captionshaper](https://hollowbit.dev/captionshaper) e o [README do AudioSmith](https://github.com/hehehai/AudioSmith) citam Apple silicon; confira o seu chip em “Sobre Este Mac” antes de baixar.`,
           `**Confundir legendas embutidas e legendas separadas.** Legendas embutidas na imagem não podem ser desligadas nem corrigidas depois, enquanto um arquivo SRT ou VTT separado pode ser editado no ${reviewLink('subtitle-edit', 'pt')}; ${reviewLink('opensubs', 'pt')} e ${reviewLink('sablate', 'pt')} descrevem as duas opções.`,
           `**Supor que um app local mantém cada etapa local.** A [página do Whisper Mate na App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) cita serviços online para a tradução e um mecanismo de transcrição, e o [README do SmartSub](https://github.com/buxuku/SmartSub) lista provedores na nuvem como opções. Confira a coluna “Execução” e a configuração do mecanismo de cada etapa.`,
-          `**Abrir um app sem assinatura sem ler o aviso.** O [README do Captionshaper](https://github.com/hollowbit-dev/captionshaper) diz que o app ainda não é assinado; instale só pela página do desenvolvedor ou por uma entrada do Homebrew em que você confie, e leia o que o macOS pergunta antes de confirmar.`,
+          `**Abrir um app sem assinatura sem ler o aviso.** O [README do Captionshaper](https://github.com/hollowbit-dev/captionshaper) diz que o app ainda não é assinado, e o [README do SmartSub](https://github.com/buxuku/SmartSub) traz um comando de Terminal que remove o sinalizador de quarentena se o macOS avisar que o app está danificado; instale só pela página do desenvolvedor ou por uma entrada do Homebrew em que você confie, e leia o que o macOS pergunta antes de confirmar.`,
           `**Publicar a saída automática sem revisar.** Reconhecimento de voz e tradução cometem erros; leia as legendas enquanto ouve o áudio, por exemplo no ${reviewLink('subtitle-edit', 'pt')}, antes de publicar.`,
           `**Dublar com uma voz que você não tem direito de usar.** ${reviewLink('audiosmith', 'pt')} e ${reviewLink('mimvox', 'pt')} podem clonar vozes, e as páginas dos desenvolvedores pedem consentimento: o README do AudioSmith menciona uma declaração de consentimento gravada, e o do Mimvox diz para clonar só a sua própria voz ou a de alguém que tenha concordado. Direitos autorais e a lei local também decidem o que você pode publicar; esta página traz informação geral, não aconselhamento jurídico.`,
         ],
@@ -2322,9 +2322,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Qual é o melhor app de legendas para Mac?`, a: `Depende do seu Mac e do resultado que você precisa. O Captionshaper é um app gratuito para Apple silicon, o Sablate também lista Macs Intel, o Whisper Mate se instala pela Mac App Store, e o SmartSub e o AudioSmith acrescentam dublagem. As opções acima dão o motivo de cada uma.` },
           { q: `Quais destes apps funcionam num Mac Intel?`, a: `Segundo os desenvolvedores, o Sablate lista Apple silicon ou Intel, o Subtitle Edit lista macOS 12 em Intel, o AutoSubs oferece um instalador para Intel e o SmartSub usa só a CPU em Intel. Captionshaper e AudioSmith precisam de Apple silicon, e as páginas do Whisper Mate não dizem quais chips ele suporta; confira antes de instalar.` },
-          { q: `Um app de Mac consegue dublar um vídeo para outro idioma?`, a: `Vários descrevem isso. O README do SmartSub lista dublagem com síntese de voz e clonagem de voz, o do AudioSmith diz que o app separa as vozes do som de fundo, transcreve, traduz e fala cada linha com uma voz clonada, e o site do Whisper Mate cita uma faixa de voz para cada linha de legenda. O PromptQuorum não testou como soa nenhuma voz dublada.` },
+          { q: `Um app de Mac consegue dublar um vídeo para outro idioma?`, a: `Vários descrevem isso. O README do SmartSub lista dublagem com síntese de voz e clonagem de voz (vozes locais só para chinês e inglês), o do AudioSmith diz que o app separa as vozes do som de fundo, transcreve, traduz e fala cada linha com uma voz clonada, e o site do Whisper Mate cita uma faixa de voz para cada linha de legenda. O PromptQuorum não testou como soa nenhuma voz dublada.` },
           { q: `Quais destes apps para Mac são gratuitos?`, a: `Captionshaper, Subtitle Edit, SmartSub, AutoSubs, OpenSubs e AudioSmith estão listados como gratuitos. Sablate e Whisper Mate são freemium: o site do Sablate descreve um plano gratuito com limites e um plano Pro, e a página do Whisper Mate na App Store mostra um download gratuito com um plano vitalício como compra dentro do app. Os mecanismos online que você conectar podem ter preços próprios.` },
-          { q: `Por que o macOS me avisa ao abrir alguns destes apps?`, a: `Algumas versões não são assinadas. O [README do Captionshaper](https://github.com/hollowbit-dev/captionshaper) diz que o app ainda não é assinado, então você clica com o botão direito e escolhe Abrir na primeira vez, e o [site do MediaChef](https://mediachef.app) diz que as versões dele ainda não são assinadas pela Apple nem pela Microsoft. O README do Subtitle Edit diz que o app para Mac é assinado e notarizado pela Apple desde a versão 5.2.0.` },
+          { q: `Por que o macOS me avisa ao abrir alguns destes apps?`, a: `Algumas versões não são assinadas. O [README do Captionshaper](https://github.com/hollowbit-dev/captionshaper) diz que o app ainda não é assinado, então você clica com o botão direito e escolhe Abrir na primeira vez, e o [site do MediaChef](https://mediachef.app) diz que as versões dele ainda não são assinadas pela Apple nem pela Microsoft. O README do Subtitle Edit diz que o app para Mac é assinado e notarizado pela Apple desde a versão 5.2.0. O FAQ do README do SmartSub manda remover o sinalizador de quarentena no Terminal se o macOS avisar que o app está danificado, e a política de assinatura de código dele cobre só o instalador do Windows.` },
           { q: `Estes apps de legendas estão na Mac App Store?`, a: `As páginas de desenvolvedores lidas para esta lista mostram uma página da Mac App Store só para o Whisper Mate. Os outros descrevem um DMG, um instalador .pkg, um cask do Homebrew ou um app de navegador. As páginas de loja mudam; abra a página do desenvolvedor linkada em cada opção para ver a forma de instalar atual.` },
           { q: `Preciso de permissão para dublar ou legendar o vídeo de outra pessoa?`, a: `Depende de quem é o dono do vídeo e da voz e da lei de cada país. A dublagem usa vozes sintéticas e gravações de outras pessoas: obtenha o consentimento das pessoas cujas vozes você copia e confira direitos autorais e regras locais antes de publicar. É informação geral, não aconselhamento jurídico.` },
           { q: `O PromptQuorum ganha dinheiro com estes links?`, a: `O PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão.` },
@@ -2414,11 +2414,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `ما أفضل تطبيق للترجمة النصية على Mac؟`,
         answer: `يعتمد ذلك على شريحة جهازك وإصدار macOS والنتيجة التي تريدها. Captionshaper تطبيق مجاني لشرائح Apple silicon، وSablate يذكر أجهزة Intel أيضًا، وWhisper Mate يُثبَّت من Mac App Store، وSmartSub وAudioSmith يدبلجان الفيديو، وSubtitle Edit يصحح النتيجة.`,
         bullets: [
-          `ترجمة نصية مجانية مدمجة في الصورة على Apple silicon: Captionshaper. جهاز Intel، أو ترجمة مدمجة بتنسيق مخصص: Sablate.`,
+          `ترجمة نصية مجانية مدمجة في الصورة على Apple silicon: Captionshaper. جهاز Intel، أو ترجمة مدمجة بتنسيق مخصص (علامة صغيرة على التصدير المجاني): Sablate.`,
           `التثبيت من Mac App Store وملفات SRT بلغتين وترجمة مدمجة في الصورة: Whisper Mate.`,
           `ترجمة فيديو ودبلجته: SmartSub (Homebrew، على Apple silicon أو Intel) أو AudioSmith (Apple silicon مع macOS 15 أو أحدث).`,
           `تصحيح ملف ترجمة نصية أو تحويله: Subtitle Edit. ترجمة داخل DaVinci Resolve أو Premiere Pro: AutoSubs.`,
-          `دون تثبيت: OpenSubs في تبويب المتصفح، أو تطبيقه المكتبي لجهاز Mac.`,
+          `دون تثبيت: OpenSubs في تبويب المتصفح (تطبيقه المكتبي لجهاز Mac اختياري التثبيت).`,
         ],
       },
     },
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `الترجمة النصية هي نص موقوت يظهر فوق الفيديو؛ أما الدبلجة فتستبدل الصوت المنطوق بصوت جديد، غالبًا بلغة أخرى. «محلي» يعني أن التطبيق يؤدي العمل على جهاز Mac نفسه بدل خدمة ويب. بعض التطبيقات تستخدم محركات عبر الإنترنت للترجمة أو الأصوات، فراجع عمود «التشغيل».` },
         ],
         items: [
-          `ترجمة نصية مجانية على Apple silicon: ${reviewLink('captionshaper', 'ar')}. جهاز Intel، أو ترجمة مدمجة بتنسيق مخصص: ${reviewLink('sablate', 'ar')}.`,
+          `ترجمة نصية مجانية على Apple silicon: ${reviewLink('captionshaper', 'ar')}. جهاز Intel، أو ترجمة مدمجة بتنسيق مخصص (علامة صغيرة على التصدير المجاني): ${reviewLink('sablate', 'ar')}.`,
           `التثبيت من Mac App Store: ${reviewLink('whisper-mate', 'ar')}. محرر لتصحيح ملفات الترجمة: ${reviewLink('subtitle-edit', 'ar')}.`,
           `ترجمة فيديو ودبلجته: ${reviewLink('smartsub', 'ar')} (Homebrew) أو ${reviewLink('audiosmith', 'ar')} (Apple silicon مع macOS 15 أو أحدث).`,
           `داخل برنامج مونتاج الفيديو: ${reviewLink('autosubs', 'ar')}. دون تثبيت: ${reviewLink('opensubs', 'ar')}.`,
@@ -2495,18 +2495,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: تطبيق للترجمة النصية لأجهزة Mac بشريحة Apple silicon وIntel`,
         content: [
-          `**Sablate تطبيق مكتبي يفرّغ الفيديو ويترجمه ويدمج في صورته ترجمة نصية بتنسيق مخصص.** يذكر [موقع المطوّر](https://sablate.com) macOS 12 أو أحدث على Apple silicon أو Intel، وتفريغ Whisper على حاسوبك، وترجمة دون اتصال عبر Argos إلى جانب DeepL وOpenAI وClaude إن أضفت مفتاحك الخاص، وتصدير SRT وVTT وASS وTXT، وملف MKV بمسار ترجمة لكل لغة.`,
+          `**Sablate تطبيق مكتبي يفرّغ الفيديو ويترجمه ويدمج في صورته ترجمة نصية بتنسيق مخصص.** يذكر [موقع المطوّر](https://sablate.com) macOS 12 أو أحدث على Apple silicon أو Intel، وتفريغ Whisper على حاسوبك، وترجمة دون اتصال عبر Argos. ويسرد في الخطة المجانية تصدير SRT وVTT وTXT وملف MP4 بترجمة مدمجة تحمل علامة صغيرة في الزاوية، وفي خطة Pro المدفوعة تصدير ASS وملف MKV بمسار ترجمة لكل لغة وتفريغًا وترجمة سحابيين بمفتاح API الخاص بك (يذكر الموقع DeepL وOpenAI وClaude).`,
           `${factsLine('sablate', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت استخدامًا مجانيًا غير محدود أو صوتًا مدبلجًا: يصف الموقع خطة مجانية بحدود على مدة الفيديو وعدد المهام شهريًا، ويدرج الدبلجة وتحويل النص إلى كلام واستنساخ الصوت ضمن ما لا يفعله Sablate.`,
+          `تجاوزه إن أردت استخدامًا مجانيًا غير محدود أو صوتًا مدبلجًا: يصف الموقع خطة مجانية محدودة بفيديوهات حتى 10 دقائق و3 مهام تفريغ شهريًا، مع علامة صغيرة على الفيديو ذي الترجمة المدمجة، ويدرج الدبلجة وتحويل النص إلى كلام واستنساخ الصوت ضمن ما لا يفعله Sablate.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: محرر ترجمة نصية بتطبيق Mac موقَّع`,
         content: [
-          `**Subtitle Edit محرر ترجمة نصية مجاني ومفتوح المصدر وله تطبيق لجهاز Mac لتصحيح ملفات الترجمة وضبط توقيتها وتحويلها.** يذكر [ملف README](https://github.com/SubtitleEdit/subtitleedit) أن Apple silicon يحتاج إلى macOS 13 أو أحدث وIntel إلى macOS 12 أو أحدث، ويقول إن ملف DMG المستقل موقَّع وموثَّق من Apple منذ الإصدار 5.2.0، ويعرض رخصة MIT. وتسرد [وثائق التعرف على الكلام](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) محركات Whisper التي تعمل على حاسوبك وتُنزَّل نماذجها عند أول استخدام، إلى جانب خدمات عبر الإنترنت.`,
+          `**Subtitle Edit محرر ترجمة نصية مجاني ومفتوح المصدر وله تطبيق لجهاز Mac لتصحيح ملفات الترجمة وضبط توقيتها وتحويلها.** يذكر [ملف README](https://github.com/SubtitleEdit/subtitleedit) أن Apple silicon يحتاج إلى macOS 13 أو أحدث وIntel إلى macOS 12 أو أحدث، ويقول إن ملف DMG المستقل موقَّع وموثَّق من Apple منذ الإصدار 5.2.0، وملف الرخصة في مستودعه هو رخصة MIT. وتسرد [وثائق التعرف على الكلام](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md) محركات Whisper التي تعمل على حاسوبك وتُنزَّل نماذجها عند أول استخدام، إلى جانب خدمات عبر الإنترنت.`,
           `${factsLine('subtitle-edit', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت فيديو مدبلجًا أو مسارًا بنقرة واحدة: فهو مبني حول ملفات الترجمة، وتسرد الوثائق خدمات عبر الإنترنت إلى جانب المحركات المحلية، فتحقق من المحرك الذي تختاره.`,
+          `تجاوزه إن أردت فيديو مدبلجًا أو مسارًا بنقرة واحدة: فهو مبني حول ملفات الترجمة، وتصف [وثائق تحويل النص إلى كلام](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md) الدبلجة بأنها خطوة «Text to speech» منفصلة تُجرى على الترجمة الجاهزة، وتسرد وثائق التعرف على الكلام خدمات عبر الإنترنت إلى جانب المحركات المحلية، فتحقق من المحرك الذي تختاره.`,
         ],
       },
       pick_smartsub: {
@@ -2515,7 +2515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub تطبيق مكتبي مفتوح المصدر يولّد الترجمة النصية للفيديو ويترجمها ويدبلجها ويدمجها في الصورة.** يوصي [ملف README](https://github.com/buxuku/SmartSub) على macOS بـ cask من Homebrew، ويقول إن نسخ Apple silicon تستخدم Core ML وMetal بينما تعمل أجهزة Intel بالمعالج فقط، ويذكر رخصة MIT، ويسرد محركات محلية مثل whisper.cpp وfaster-whisper للتفريغ وأصواتًا محلية مثل Kokoro.`,
           `${factsLine('smartsub', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت أن تبقى كل خطوة على Mac دون مراجعة الإعدادات: يسرد README أيضًا مزوّدي تفريغ سحابيين وخدمات ترجمة وصوت مدفوعة خيارات، ويقول إن الصوت يذهب إلى نقطة الاتصال التي تضبطها.`,
+          `تجاوزه إن أردت أن تبقى كل خطوة على Mac دون مراجعة الإعدادات: يسرد README أيضًا مزوّدي تفريغ سحابيين وخدمات ترجمة وصوت مدفوعة خيارات، ويقول إن الصوت يذهب إلى نقطة الاتصال التي تضبطها. ويسرد README الأصوات المحلية (Kokoro وVITS وZipVoice) للصينية والإنجليزية فقط، فالدبلجة إلى لغات أخرى تتطلب خدمة صوت عبر الإنترنت. ولا يذكر README حدًا أدنى لإصدار macOS، ويقول قسم الأسئلة الشائعة فيه إنه إذا أبلغ macOS بأن التطبيق تالف فعليك إزالة علامة الحجر الصحي بأمر في Terminal، وتغطي [سياسة توقيع الشيفرة](https://smartsub.linxiaodong.com/code-signing-policy) الخاصة به مثبّت Windows فقط.`,
         ],
       },
       pick_audiosmith: {
@@ -2524,16 +2524,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith استوديو صوتي مجاني ومفتوح المصدر لجهاز Mac يدبلج الفيديو: يفصل الأصوات عن الخلفية ويفرّغ ويترجم وينطق كل سطر.** يذكر [ملف README](https://github.com/hehehai/AudioSmith) macOS 15 أو أحدث على Apple silicon، ونماذج كلام MLX، ورخصة AGPL-3.0، وتصدير MP4 بمسار صوتي لكل لغة مع ترجمة نصية غير مدمجة، وملف DMG في إصدارات GitHub لا يحتاج إلى حساب.`,
           `${factsLine('audiosmith', 'ar', LABELS.ar)}`,
-          `تجاوزه إن كان جهازك Intel أو macOS أقدم، أو إن احتجت ملف ترجمة نصية فقط. يقول README إن الاستنساخ يطلب إعلان موافقة مسجلًا، وإن أوزان النماذج تحتفظ برخصها الخاصة (إحداها غير تجارية)، وإن بعض التنزيلات تحتاج إلى اتصال؛ فاقرأ رخصة نموذج الصوت الذي تختاره.`,
+          `تجاوزه إن كان جهازك Intel أو macOS أقدم، أو إن احتجت ملف ترجمة نصية فقط. يسرد README الدبلجة في حزمة النماذج Quality التي تبلغ ذاكرتها 24 غيغابايت مع تنزيل من 13.4 إلى 14.9 غيغابايت (ويوصي الموقع بـ 16 غيغابايت للاستنساخ والدبلجة). ويقول إن إعلان موافقة مسجلًا يضع علامة على الصوت المستنسخ بأنه صوتك، وإن أوزان النماذج تحتفظ برخصها الخاصة (إحداها غير تجارية)، وإن بعض التنزيلات تحتاج إلى اتصال؛ فاقرأ رخصة نموذج الصوت الذي تختاره.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: ترجمة نصية داخل DaVinci Resolve وPremiere Pro`,
         content: [
-          `**يولّد AutoSubs ترجمة نصية موقوتة ويرسلها إلى DaVinci Resolve أو Premiere Pro أو After Effects، أو يعمل تطبيقًا مستقلًا.** يسرد [ملف README](https://github.com/tmoroney/auto-subs) مثبّتَي .pkg منفصلين لـ Apple silicon وIntel وcask من Homebrew، ويقول إن النماذج تُنزَّل عند الطلب من مدير داخل التطبيق، ويصف الشيفرة بأنها برخصة MIT.`,
+          `**يولّد AutoSubs ترجمة نصية موقوتة ويرسلها إلى DaVinci Resolve أو Premiere Pro أو After Effects، أو يعمل تطبيقًا مستقلًا.** يسرد [ملف README](https://github.com/tmoroney/auto-subs) مثبّتَي .pkg منفصلين لـ Apple silicon وIntel وcask من Homebrew، ويقول إن النماذج تُنزَّل عند الطلب من مدير داخل التطبيق، ويصف الشيفرة بأنها برخصة MIT. وتعطي إعدادات بناء التطبيق macOS 13.3 حدًا أدنى للإصدار.`,
           `${factsLine('autosubs', 'ar', LABELS.ar)}`,
-          `تجاوزه إن كنت تستخدم نسخة DaVinci Resolve من Mac App Store، لأن README يقول إنها غير مدعومة، أو إن احتجت مسارًا مدبلجًا: يصف README الترجمة النصية ولا يذكر الدبلجة. ويلاحظ أيضًا أن بعض أوزان النماذج الاختيارية مرخصة للاستخدام غير التجاري فقط.`,
+          `تجاوزه إن كنت تستخدم نسخة DaVinci Resolve من Mac App Store، لأن README يقول إنها غير مدعومة، أو إن احتجت مسارًا مدبلجًا: يصف README الترجمة النصية ولا يذكر الدبلجة. ويعمل التفريغ على حاسوبك، لكن README الخاص بالتطبيق نفسه يسرد Google Translate API للترجمة، وهو يرسل النص عبر الإنترنت، مع أن README الرئيسي يقول إن كل شيء يعمل دون اتصال. ويلاحظ README الرئيسي أيضًا أن أوزان المحاذاة القسرية MMS الاختيارية مرخصة للاستخدام غير التجاري فقط.`,
         ],
       },
       pick_opensubs: {
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**يُنشئ OpenSubs ترجمة نصية في تبويب المتصفح أو في تطبيق مكتبي.** يقول [موقع المطوّر](https://opensubs.app) إن Whisper يعمل داخل التبويب في Chrome أو Edge أو Safari أو Firefox، ويذكر تطبيقًا مكتبيًا لـ macOS يتضمن مثبّته ffmpeg، وتصدير SRT وVTT وASS وTXT، وملف MP4 بترجمة مدمجة (الدمج يحتاج إلى تسجيل دخول مجاني) ورخصة AGPL-3.0-or-later.`,
           `${factsLine('opensubs', 'ar', LABELS.ar)}`,
-          `تجاوزه إن أردت مسارًا مدبلجًا أو ترجمة مجانية في كل متصفح: يقول الموقع إن مترجم Chrome المدمج يحتاج إلى Chrome المكتبي 138 أو أحدث وإن الخيار السحابي مدفوع. ولا يذكر إن كان إصدار macOS يدعم Apple silicon أو Intel.`,
+          `تجاوزه إن أردت مسارًا مدبلجًا أو ترجمة مجانية في كل متصفح: يقول الموقع إن مترجم Chrome المدمج يحتاج إلى Chrome المكتبي 138 أو أحدث وإن الخيار السحابي مدفوع. ويسرد [دليل التثبيت](https://github.com/open-subs/opensubs/blob/main/docs/install.md) إصدار macOS لـ Apple silicon (aarch64) فقط ويقول إن الإصدارات المكتبية غير موقَّعة، فيطلب macOS تأكيد فتحه مرة واحدة؛ وعلى جهاز Mac بمعالج Intel استخدم تبويب المتصفح.`,
         ],
       },
       picksTable: {
@@ -2567,7 +2567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `جميع تطبيقات الترجمة النصية والدبلجة لجهاز Mac في الدليل (${N})`,
-        content: `يسرد هذا الجدول كل تطبيق له مراجعة من PromptQuorum ومصنَّف ضمن الترجمة النصية والدبلجة ويذكر سجله Mac بين المنصات، إضافة إلى Whisper Mate المصنَّف ضمن تحويل الكلام إلى نص لكنه يصنع ترجمة نصية. ويستبعد التطبيقات التي مهمتها الرئيسية مختلفة، مثل الترجمة المباشرة ومولّدات الفيديوهات القصيرة وبرامج مونتاج الفيديو، وتطبيقًا لا تنتج نسخته لـ Mac ترجمة نصية. المنصة والرخصة من السجلات لا من اختبارات PromptQuorum، ويمتلئ الجدول من الدليل تلقائيًا فتظهر التطبيقات الجديدة دون تعديل يدوي.`,
+        content: `يسرد هذا الجدول كل تطبيق له مراجعة من PromptQuorum ومصنَّف ضمن الترجمة النصية والدبلجة ويذكر سجله Mac بين المنصات، إضافة إلى Whisper Mate وBuzz المصنَّفين ضمن تحويل الكلام إلى نص لكنهما يصنعان ترجمة نصية (ويقول README الخاص بـ Buzz إن الإصدارات الحالية تحتاج إلى Apple silicon). ويستبعد التطبيقات التي مهمتها الرئيسية مختلفة، مثل الترجمة المباشرة ومولّدات الفيديوهات القصيرة وبرامج مونتاج الفيديو، وخادم Docker يترجم ملفات الترجمة الموجودة فقط، وتطبيقًا لا تنتج نسخته لـ Mac ترجمة نصية. ويستخدم OpenCreator، وهو أحد صفوف الجدول، خدمة نماذج عبر الإنترنت تربطها أنت أو أرصدته المدفوعة الخاصة في خطوتي الترجمة والدبلجة؛ لذا تحقق مما يُرسل إلى تلك الخدمة. ويقول README الخاص به إن المشاريع ومخرجات الوسائط تبقى محلية افتراضيًا. المنصة والرخصة من السجلات لا من اختبارات PromptQuorum، ويمتلئ الجدول من الدليل تلقائيًا فتظهر التطبيقات الجديدة دون تعديل يدوي.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2586,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تثبيت تطبيق مخصص لـ Apple silicon على جهاز Intel.** يذكر [موقع Captionshaper](https://hollowbit.dev/captionshaper) و[ملف README الخاص بـ AudioSmith](https://github.com/hehehai/AudioSmith) شرائح Apple silicon؛ فتحقق من شريحتك في «حول هذا الـ Mac» قبل التنزيل.`,
           `**الخلط بين الترجمة المدمجة والترجمة المنفصلة.** الترجمة المدمجة في الصورة لا يمكن إيقافها ولا تصحيحها لاحقًا، بينما يمكن تحرير ملف SRT أو VTT المنفصل في ${reviewLink('subtitle-edit', 'ar')}؛ ويصف ${reviewLink('opensubs', 'ar')} و${reviewLink('sablate', 'ar')} الطريقتين.`,
           `**افتراض أن التطبيق المحلي يُبقي كل خطوة محلية.** تذكر [صفحة Whisper Mate في App Store](https://apps.apple.com/us/app/whisper-mate/id6450404233) خدمات عبر الإنترنت للترجمة ومحرك تفريغ واحدًا، ويسرد [ملف README الخاص بـ SmartSub](https://github.com/buxuku/SmartSub) مزوّدين سحابيين خيارات. تحقق من عمود «التشغيل» ومن إعداد المحرك في كل خطوة.`,
-          `**فتح تطبيق غير موقَّع دون قراءة التنبيه.** يقول [ملف README الخاص بـ Captionshaper](https://github.com/hollowbit-dev/captionshaper) إن التطبيق غير موقَّع بعد؛ لذلك ثبّته فقط من صفحة المطوّر أو من إدخال Homebrew تثق به، واقرأ ما يسأل عنه macOS قبل أن تؤكد.`,
+          `**فتح تطبيق غير موقَّع دون قراءة التنبيه.** يقول [ملف README الخاص بـ Captionshaper](https://github.com/hollowbit-dev/captionshaper) إن التطبيق غير موقَّع بعد، ويعطي [ملف README الخاص بـ SmartSub](https://github.com/buxuku/SmartSub) أمرًا في Terminal يزيل علامة الحجر الصحي إذا أبلغ macOS بأن التطبيق تالف؛ لذلك ثبّته فقط من صفحة المطوّر أو من إدخال Homebrew تثق به، واقرأ ما يسأل عنه macOS قبل أن تؤكد.`,
           `**نشر مخرجات الآلة دون مراجعة.** يخطئ التعرف على الكلام والترجمة كلاهما؛ فاقرأ الترجمة النصية مقابل الصوت، مثلًا في ${reviewLink('subtitle-edit', 'ar')}، قبل النشر.`,
           `**الدبلجة بصوت لا تملك حق استخدامه.** يمكن لـ ${reviewLink('audiosmith', 'ar')} و${reviewLink('mimvox', 'ar')} استنساخ الأصوات، وتطلب صفحات المطورين الموافقة: يذكر README الخاص بـ AudioSmith إعلان موافقة مسجلًا، ويقول README الخاص بـ Mimvox أن تستنسخ صوتك أنت أو صوتًا وافق صاحبه. وتقرر حقوق النشر والقانون المحلي أيضًا ما يجوز لك نشره؛ هذه الصفحة معلومات عامة وليست استشارة قانونية.`,
         ],
@@ -2597,9 +2597,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `ما أفضل تطبيق للترجمة النصية على Mac؟`, a: `يعتمد ذلك على جهازك والنتيجة التي تريدها. Captionshaper تطبيق مجاني لشرائح Apple silicon، وSablate يذكر أجهزة Intel أيضًا، وWhisper Mate يُثبَّت من Mac App Store، وSmartSub وAudioSmith يضيفان الدبلجة. وتذكر الخيارات أعلاه سبب كل منها.` },
           { q: `أيّ هذه التطبيقات يعمل على جهاز Mac بشريحة Intel؟`, a: `بحسب المطورين، يذكر Sablate شرائح Apple silicon أو Intel، ويذكر Subtitle Edit إصدار macOS 12 على Intel، ويقدّم AutoSubs مثبّتًا لـ Intel، ويعمل SmartSub على Intel بالمعالج فقط. أما Captionshaper وAudioSmith فيحتاجان إلى Apple silicon، ولا تذكر صفحات Whisper Mate الشرائح المدعومة؛ فتحقق قبل التثبيت.` },
-          { q: `هل يستطيع تطبيق على Mac دبلجة فيديو إلى لغة أخرى؟`, a: `عدة تطبيقات تصف ذلك. يسرد README الخاص بـ SmartSub دبلجة بتحويل النص إلى كلام مع استنساخ الصوت، ويقول README الخاص بـ AudioSmith إن التطبيق يفصل الأصوات عن الخلفية ويفرّغ ويترجم وينطق كل سطر بصوت مستنسخ، ويذكر موقع Whisper Mate مسار صوت لكل سطر ترجمة. ولم يختبر PromptQuorum كيف يبدو أي صوت مدبلج.` },
+          { q: `هل يستطيع تطبيق على Mac دبلجة فيديو إلى لغة أخرى؟`, a: `عدة تطبيقات تصف ذلك. يسرد README الخاص بـ SmartSub دبلجة بتحويل النص إلى كلام مع استنساخ الصوت (الأصوات المحلية للصينية والإنجليزية فقط)، ويقول README الخاص بـ AudioSmith إن التطبيق يفصل الأصوات عن الخلفية ويفرّغ ويترجم وينطق كل سطر بصوت مستنسخ، ويذكر موقع Whisper Mate مسار صوت لكل سطر ترجمة. ولم يختبر PromptQuorum كيف يبدو أي صوت مدبلج.` },
           { q: `أيّ تطبيقات Mac هذه مجانية؟`, a: `Captionshaper وSubtitle Edit وSmartSub وAutoSubs وOpenSubs وAudioSmith مسجلة كتطبيقات مجانية. أما Sablate وWhisper Mate فمجانيان جزئيًا: يصف موقع Sablate خطة مجانية بحدود وخطة Pro، وتعرض صفحة Whisper Mate في App Store تنزيلًا مجانيًا مع خطة مدى الحياة تُشترى داخل التطبيق. وقد يكون للمحركات التي تربطها عبر الإنترنت أسعار خاصة بها.` },
-          { q: `لماذا يحذّرني macOS عند فتح بعض هذه التطبيقات؟`, a: `بعض النسخ غير موقَّعة. يقول [ملف README الخاص بـ Captionshaper](https://github.com/hollowbit-dev/captionshaper) إن التطبيق غير موقَّع بعد، فتنقر بزر الفأرة الأيمن وتختار «فتح» في المرة الأولى، ويقول [موقع MediaChef](https://mediachef.app) إن نسخه لم توقَّع بعد من Apple أو Microsoft. ويقول README الخاص بـ Subtitle Edit إن تطبيق Mac موقَّع وموثَّق من Apple منذ الإصدار 5.2.0.` },
+          { q: `لماذا يحذّرني macOS عند فتح بعض هذه التطبيقات؟`, a: `بعض النسخ غير موقَّعة. يقول [ملف README الخاص بـ Captionshaper](https://github.com/hollowbit-dev/captionshaper) إن التطبيق غير موقَّع بعد، فتنقر بزر الفأرة الأيمن وتختار «فتح» في المرة الأولى، ويقول [موقع MediaChef](https://mediachef.app) إن نسخه لم توقَّع بعد من Apple أو Microsoft. ويقول README الخاص بـ Subtitle Edit إن تطبيق Mac موقَّع وموثَّق من Apple منذ الإصدار 5.2.0. ويقول README الخاص بـ SmartSub في أسئلته الشائعة إن عليك إزالة علامة الحجر الصحي في Terminal إذا أبلغ macOS بأن التطبيق تالف، وإن سياسة توقيع الشيفرة الخاصة به تغطي مثبّت Windows فقط.` },
           { q: `هل هذه التطبيقات موجودة في Mac App Store؟`, a: `تُظهر صفحات المطورين التي قُرئت لهذه القائمة صفحة في Mac App Store لـ Whisper Mate وحده. أما الباقي فيصف ملف DMG أو مثبّت .pkg أو cask من Homebrew أو تطبيق متصفح. تتغير صفحات المتاجر، لذلك افتح صفحة المطوّر المرتبطة في كل خيار لمعرفة طريقة التثبيت الحالية.` },
           { q: `هل أحتاج إلى إذن لدبلجة فيديو يخص غيري أو إضافة ترجمة إليه؟`, a: `يعتمد ذلك على صاحب الفيديو والصوت وعلى قانون أي بلد ينطبق. تستخدم الدبلجة أصواتًا اصطناعية وتسجيلات لأشخاص آخرين، فاحصل على موافقة أصحاب الأصوات التي تقلّدها وتحقق من حقوق النشر والقواعد المحلية قبل النشر. هذه معلومات عامة وليست استشارة قانونية.` },
           { q: `هل يكسب PromptQuorum مالًا من هذه الروابط؟`, a: `ليس لدى PromptQuorum علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة وقت كتابتها، ولا يدرّ أي رابط هنا عمولة.` },
@@ -2689,11 +2689,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: `Mac에서 가장 좋은 자막 앱은 무엇입니까?`,
         answer: `Mac의 칩, macOS 버전, 원하는 결과물에 따라 다릅니다. Captionshaper는 Apple 실리콘용 무료 앱이고, Sablate는 Intel Mac도 지원하며, Whisper Mate는 Mac App Store에서 설치하고, SmartSub와 AudioSmith는 영상을 더빙하고, Subtitle Edit는 결과를 고칩니다.`,
         bullets: [
-          `Apple 실리콘에서 무료 자막을 영상에 입히기: Captionshaper. Intel Mac이나 스타일이 있는 입힌 자막: Sablate.`,
+          `Apple 실리콘에서 무료 자막을 영상에 입히기: Captionshaper. Intel Mac이나 스타일이 있는 입힌 자막(무료 내보내기에는 작은 표시): Sablate.`,
           `Mac App Store 설치, 두 언어 SRT 파일, 영상에 입힌 자막: Whisper Mate.`,
           `영상 번역과 더빙: SmartSub(Homebrew, Apple 실리콘과 Intel 모두) 또는 AudioSmith(Apple 실리콘, macOS 15 이상).`,
           `자막 파일 수정이나 변환: Subtitle Edit. DaVinci Resolve나 Premiere Pro 안에서 자막 만들기: AutoSubs.`,
-          `설치 없이 사용: 브라우저 탭의 OpenSubs 또는 Mac용 데스크톱 앱.`,
+          `설치 없이 사용: 브라우저 탭의 OpenSubs(Mac용 데스크톱 앱은 선택 설치입니다).`,
         ],
       },
     },
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `자막은 영상 위에 표시되는 시간 정보가 붙은 글이고, 더빙은 말소리를 새로운 목소리로, 흔히 다른 언어로 바꾸는 것입니다. “로컬”은 웹 서비스가 아니라 내 Mac에서 직접 처리한다는 뜻입니다. 번역이나 음성에 온라인 엔진을 쓰는 앱도 있으니 “실행 방식” 열을 확인하십시오.` },
         ],
         items: [
-          `Apple 실리콘에서 무료 자막: ${reviewLink('captionshaper', 'ko')}. Intel Mac이나 스타일이 있는 입힌 자막: ${reviewLink('sablate', 'ko')}.`,
+          `Apple 실리콘에서 무료 자막: ${reviewLink('captionshaper', 'ko')}. Intel Mac이나 스타일이 있는 입힌 자막(무료 내보내기에는 작은 표시): ${reviewLink('sablate', 'ko')}.`,
           `Mac App Store에서 설치: ${reviewLink('whisper-mate', 'ko')}. 자막 파일을 고치는 편집기: ${reviewLink('subtitle-edit', 'ko')}.`,
           `영상 번역과 더빙: ${reviewLink('smartsub', 'ko')}(Homebrew) 또는 ${reviewLink('audiosmith', 'ko')}(Apple 실리콘, macOS 15 이상).`,
           `영상 편집 프로그램 안에서: ${reviewLink('autosubs', 'ko')}. 설치 없이 사용: ${reviewLink('opensubs', 'ko')}.`,
@@ -2770,18 +2770,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-sablate',
         title: `${toolOf('sablate').name}: Apple 실리콘과 Intel Mac 모두를 위한 자막 앱`,
         content: [
-          `**Sablate는 영상을 받아 적고 번역해 스타일이 있는 자막을 입히는 데스크톱 앱입니다.** [개발사 사이트](https://sablate.com)에는 Apple 실리콘 또는 Intel의 macOS 12 이상, 내 컴퓨터에서 실행되는 Whisper 받아쓰기, Argos를 쓴 오프라인 번역(자신의 키를 넣으면 DeepL, OpenAI, Claude도 가능), SRT·VTT·ASS·TXT 내보내기, 언어마다 자막 트랙이 있는 MKV 파일이 나와 있습니다.`,
+          `**Sablate는 영상을 받아 적고 번역해 스타일이 있는 자막을 입히는 데스크톱 앱입니다.** [개발사 사이트](https://sablate.com)에는 Apple 실리콘 또는 Intel의 macOS 12 이상, 내 컴퓨터에서 실행되는 Whisper 받아쓰기, Argos를 쓴 오프라인 번역이 나와 있습니다. 무료 플랜에는 SRT·VTT·TXT 내보내기와 모서리에 작은 표시가 붙는 자막 입힌 MP4가, 유료 Pro 플랜에는 ASS 내보내기, 언어마다 자막 트랙이 있는 MKV 파일, 자신의 API 키로 쓰는 클라우드 받아쓰기와 번역(사이트는 DeepL, OpenAI, Claude를 꼽습니다)이 나와 있습니다.`,
           `${factsLine('sablate', 'ko', LABELS.ko)}`,
-          `무제한 무료 사용이나 더빙 음성이 필요하면 제외하십시오. 사이트는 영상 길이와 월간 작업 횟수에 제한이 있는 무료 플랜을 설명하고, 더빙, 음성 합성, 목소리 복제를 Sablate가 하지 않는 일로 꼽습니다.`,
+          `무제한 무료 사용이나 더빙 음성이 필요하면 제외하십시오. 사이트는 영상이 10분까지, 받아쓰기 작업이 월 3회까지로 제한되고 자막을 입힌 영상에 작은 표시가 붙는 무료 플랜을 설명하고, 더빙, 음성 합성, 목소리 복제를 Sablate가 하지 않는 일로 꼽습니다.`,
         ],
       },
       pick_subtitle_edit: {
         id: 'pick-subtitle-edit',
         title: `${toolOf('subtitle-edit').name}: 서명된 Mac 앱이 있는 자막 편집기`,
         content: [
-          `**Subtitle Edit는 Mac 앱이 있는 무료 오픈소스 자막 편집기로, 자막 파일을 고치고 타이밍을 맞추고 변환합니다.** [README](https://github.com/SubtitleEdit/subtitleedit)에는 Apple 실리콘은 macOS 13 이상, Intel은 macOS 12 이상이 필요하다고 나와 있고, 독립 실행형 DMG가 5.2.0 버전부터 Apple의 서명과 공증을 받았다고 하며, MIT 라이선스가 표시됩니다. [음성 인식 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)는 내 컴퓨터에서 돌아가고 처음 쓸 때 모델을 내려받는 Whisper 계열 엔진을 온라인 서비스와 함께 나열합니다.`,
+          `**Subtitle Edit는 Mac 앱이 있는 무료 오픈소스 자막 편집기로, 자막 파일을 고치고 타이밍을 맞추고 변환합니다.** [README](https://github.com/SubtitleEdit/subtitleedit)에는 Apple 실리콘은 macOS 13 이상, Intel은 macOS 12 이상이 필요하다고 나와 있고, 독립 실행형 DMG가 5.2.0 버전부터 Apple의 서명과 공증을 받았다고 하며, 저장소의 라이선스 파일은 MIT 라이선스입니다. [음성 인식 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/speech-to-text.md)는 내 컴퓨터에서 돌아가고 처음 쓸 때 모델을 내려받는 Whisper 계열 엔진을 온라인 서비스와 함께 나열합니다.`,
           `${factsLine('subtitle-edit', 'ko', LABELS.ko)}`,
-          `더빙된 영상이나 한 번에 끝나는 작업 흐름이 필요하면 제외하십시오. 이 앱은 자막 파일을 중심으로 만들어졌고, 문서에는 로컬 엔진과 함께 온라인 서비스도 나와 있으니 선택하는 엔진을 확인하십시오.`,
+          `더빙된 영상이나 한 번에 끝나는 작업 흐름이 필요하면 제외하십시오. 이 앱은 자막 파일을 중심으로 만들어졌고, [텍스트 음성 변환 문서](https://github.com/SubtitleEdit/subtitleedit/blob/main/docs/features/text-to-speech.md)는 더빙을 완성된 자막 위에서 하는 별도의 “Text to speech” 단계로 설명하며, 음성 인식 문서에도 로컬 엔진과 함께 온라인 서비스가 나와 있으니 선택하는 엔진을 확인하십시오.`,
         ],
       },
       pick_smartsub: {
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**SmartSub는 영상의 자막을 만들고 번역하고 더빙하고 입히는 오픈소스 데스크톱 앱입니다.** [README](https://github.com/buxuku/SmartSub)는 macOS에서 Homebrew cask를 권하고, Apple 실리콘 빌드는 Core ML과 Metal을 쓰는 반면 Intel Mac은 CPU만 쓴다고 설명하며, MIT 라이선스를 밝히고, 받아쓰기용 로컬 엔진으로 whisper.cpp와 faster-whisper를, 로컬 음성으로 Kokoro 등을 나열합니다.`,
           `${factsLine('smartsub', 'ko', LABELS.ko)}`,
-          `설정을 확인하지 않고도 모든 단계가 Mac 안에 머물기를 원한다면 제외하십시오. README는 클라우드 받아쓰기 서비스와 유료 번역·음성 서비스도 옵션으로 나열하며, 오디오는 사용자가 설정한 엔드포인트로 전송된다고 설명합니다.`,
+          `설정을 확인하지 않고도 모든 단계가 Mac 안에 머물기를 원한다면 제외하십시오. README는 클라우드 받아쓰기 서비스와 유료 번역·음성 서비스도 옵션으로 나열하며, 오디오는 사용자가 설정한 엔드포인트로 전송된다고 설명합니다. README는 로컬 음성(Kokoro, VITS, ZipVoice)을 중국어와 영어에 대해서만 나열하므로, 다른 언어로 더빙하려면 온라인 음성 서비스가 필요합니다. README에는 최소 macOS 버전이 나와 있지 않고, FAQ는 macOS가 앱이 손상되었다고 알리면 Terminal 명령으로 격리 플래그를 제거하라고 설명하며, [코드 서명 정책](https://smartsub.linxiaodong.com/code-signing-policy)은 Windows 설치 파일만 다룹니다.`,
         ],
       },
       pick_audiosmith: {
@@ -2799,16 +2799,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**AudioSmith는 영상을 더빙하는 무료 오픈소스 Mac 음성 스튜디오로, 목소리와 배경음을 분리하고, 받아 적고, 번역하고, 각 대사를 읽어 줍니다.** [README](https://github.com/hehehai/AudioSmith)에는 Apple 실리콘의 macOS 15 이상, MLX 음성 모델, AGPL-3.0 라이선스, 언어별 오디오 트랙과 소프트 자막이 담긴 MP4 내보내기, 계정 없이 GitHub Releases에서 받을 수 있는 DMG가 나와 있습니다.`,
           `${factsLine('audiosmith', 'ko', LABELS.ko)}`,
-          `Intel Mac이거나 macOS가 오래되었거나 자막 파일만 필요하다면 제외하십시오. README에 따르면 목소리 복제에는 녹음된 동의 선언이 필요하고, 모델 가중치는 각자의 라이선스를 가지며(하나는 비상업용), 일부 내려받기는 인터넷 연결이 필요하니 선택하는 음성 모델의 라이선스를 읽어 보십시오.`,
+          `Intel Mac이거나 macOS가 오래되었거나 자막 파일만 필요하다면 제외하십시오. README는 더빙을 Quality 모델 팩에 나열하며 이 팩은 메모리 24 GB 규모이고 내려받기 크기는 13.4~14.9 GB입니다(사이트는 복제와 더빙에 16 GB를 권장합니다). 또한 녹음된 동의 선언이 복제한 목소리를 내 것으로 표시하고, 모델 가중치는 각자의 라이선스를 가지며(하나는 비상업용), 일부 내려받기는 인터넷 연결이 필요하다고 하니 선택하는 음성 모델의 라이선스를 읽어 보십시오.`,
         ],
       },
       pick_autosubs: {
         id: 'pick-autosubs',
         title: `${toolOf('autosubs').name}: DaVinci Resolve와 Premiere Pro 안에서 자막 만들기`,
         content: [
-          `**AutoSubs는 타임스탬프가 있는 자막을 만들어 DaVinci Resolve, Premiere Pro, After Effects로 보내거나 독립 실행형 앱으로 동작합니다.** [README](https://github.com/tmoroney/auto-subs)에는 Apple 실리콘용과 Intel용 .pkg 설치 파일이 따로 있고 Homebrew cask도 있다고 나와 있으며, 모델은 앱 안의 관리자에서 필요할 때 내려받고, 코드는 MIT 라이선스라고 합니다.`,
+          `**AutoSubs는 타임스탬프가 있는 자막을 만들어 DaVinci Resolve, Premiere Pro, After Effects로 보내거나 독립 실행형 앱으로 동작합니다.** [README](https://github.com/tmoroney/auto-subs)에는 Apple 실리콘용과 Intel용 .pkg 설치 파일이 따로 있고 Homebrew cask도 있다고 나와 있으며, 모델은 앱 안의 관리자에서 필요할 때 내려받고, 코드는 MIT 라이선스라고 합니다. 앱의 빌드 설정은 최소 버전을 macOS 13.3으로 제시합니다.`,
           `${factsLine('autosubs', 'ko', LABELS.ko)}`,
-          `Mac App Store 버전의 DaVinci Resolve를 쓴다면 제외하십시오. README가 그 버전을 지원하지 않는다고 밝힙니다. 더빙 트랙이 필요한 경우에도 맞지 않습니다. README는 자막을 설명할 뿐 더빙은 언급하지 않습니다. 일부 선택 모델 가중치는 비상업적 용도로만 허용된다는 점도 적혀 있습니다.`,
+          `Mac App Store 버전의 DaVinci Resolve를 쓴다면 제외하십시오. README가 그 버전을 지원하지 않는다고 밝힙니다. 더빙 트랙이 필요한 경우에도 맞지 않습니다. README는 자막을 설명할 뿐 더빙은 언급하지 않습니다. 받아쓰기는 내 컴퓨터에서 실행되지만, 앱 자체의 README는 번역에 Google Translate API를 나열하며 이는 텍스트를 온라인으로 보내고, 메인 README는 모든 것이 오프라인으로 동작한다고 밝힙니다. 메인 README에는 선택 사항인 MMS 강제 정렬 가중치가 비상업적 용도로만 허용된다는 점도 적혀 있습니다.`,
         ],
       },
       pick_opensubs: {
@@ -2817,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**OpenSubs는 브라우저 탭이나 데스크톱 앱에서 자막을 만듭니다.** [개발사 사이트](https://opensubs.app)에 따르면 Whisper는 Chrome, Edge, Safari, Firefox의 탭 안에서 실행되고, ffmpeg가 포함된 macOS 데스크톱 앱이 있으며, SRT·VTT·ASS·TXT 내보내기, 자막을 입힌 MP4(입히려면 무료 로그인 필요), AGPL-3.0-or-later 라이선스가 나와 있습니다.`,
           `${factsLine('opensubs', 'ko', LABELS.ko)}`,
-          `더빙 트랙이나 모든 브라우저에서 쓸 수 있는 무료 번역이 필요하면 제외하십시오. 사이트에 따르면 Chrome 내장 번역은 데스크톱 Chrome 138 이상이 필요하고 클라우드 옵션은 유료입니다. macOS 버전이 Apple 실리콘과 Intel 중 무엇을 지원하는지는 나와 있지 않습니다.`,
+          `더빙 트랙이나 모든 브라우저에서 쓸 수 있는 무료 번역이 필요하면 제외하십시오. 사이트에 따르면 Chrome 내장 번역은 데스크톱 Chrome 138 이상이 필요하고 클라우드 옵션은 유료입니다. [설치 가이드](https://github.com/open-subs/opensubs/blob/main/docs/install.md)는 Apple 실리콘(aarch64)용 macOS 빌드만 나열하고 데스크톱 빌드는 서명되지 않았다고 밝히므로, macOS가 한 번 열기 확인을 요구합니다. Intel Mac에서는 브라우저 탭을 쓰십시오.`,
         ],
       },
       picksTable: {
@@ -2842,7 +2842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `디렉터리의 Mac 자막·더빙 앱 전체 ${N}개`,
-        content: `이 표에는 PromptQuorum 리뷰가 있고 자막·더빙으로 분류되며 기록의 플랫폼에 Mac이 포함된 앱을 모두 담았고, 음성 텍스트 변환으로 분류되어 있지만 자막을 만드는 Whisper Mate를 더했습니다. 실시간 자막, 숏폼 영상 생성기, 영상 편집 프로그램처럼 주된 용도가 다른 앱과, Mac 버전으로는 자막을 만들 수 없는 앱은 뺐습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워져 새 앱이 수동 편집 없이 나타납니다.`,
+        content: `이 표에는 PromptQuorum 리뷰가 있고 자막·더빙으로 분류되며 기록의 플랫폼에 Mac이 포함된 앱을 모두 담았고, 음성 텍스트 변환으로 분류되어 있지만 자막을 만드는 Whisper Mate와 Buzz를 더했습니다(Buzz README는 현재 버전에 Apple 실리콘이 필요하다고 밝힙니다). 실시간 자막, 숏폼 영상 생성기, 영상 편집 프로그램, 이미 있는 자막 파일만 번역하는 Docker 서버처럼 주된 용도가 다른 앱과, Mac 버전으로는 자막을 만들 수 없는 앱은 뺐습니다. 표의 한 줄인 OpenCreator는 번역과 더빙 단계에 내가 연결하는 온라인 모델 서비스나 자체 유료 크레딧을 쓰므로 그 서비스로 무엇이 전송되는지 확인하십시오. README에 따르면 프로젝트와 미디어 출력물은 기본적으로 로컬에 남습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워져 새 앱이 수동 편집 없이 나타납니다.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -2861,7 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Apple 실리콘 전용 앱을 Intel Mac에 설치하기.** [Captionshaper 사이트](https://hollowbit.dev/captionshaper)와 [AudioSmith README](https://github.com/hehehai/AudioSmith)는 Apple 실리콘을 명시합니다. 내려받기 전에 “이 Mac에 관하여”에서 칩을 확인하십시오.`,
           `**영상에 입힌 자막과 별도 자막 파일을 혼동하기.** 화면에 입힌 자막은 끌 수도 나중에 고칠 수도 없지만, 별도의 SRT나 VTT 파일은 ${reviewLink('subtitle-edit', 'ko')}에서 편집할 수 있습니다. ${reviewLink('opensubs', 'ko')}와 ${reviewLink('sablate', 'ko')}는 두 방식을 모두 설명합니다.`,
           `**로컬 앱이 모든 단계를 로컬에서 처리한다고 가정하기.** [Whisper Mate의 App Store 페이지](https://apps.apple.com/us/app/whisper-mate/id6450404233)는 번역에 온라인 서비스를, 받아쓰기에 엔진 하나를 언급하고, [SmartSub README](https://github.com/buxuku/SmartSub)는 클라우드 서비스를 옵션으로 나열합니다. “실행 방식” 열과 각 단계의 엔진 설정을 확인하십시오.`,
-          `**서명되지 않은 앱을 안내를 읽지 않고 열기.** [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 앱이 아직 서명되지 않았다고 밝힙니다. 개발사 페이지나 신뢰하는 Homebrew 항목에서만 설치하고, macOS가 묻는 내용을 읽은 뒤 확인하십시오.`,
+          `**서명되지 않은 앱을 안내를 읽지 않고 열기.** [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 앱이 아직 서명되지 않았다고 밝히고, [SmartSub README](https://github.com/buxuku/SmartSub)는 macOS가 앱이 손상되었다고 알릴 때 격리 플래그를 제거하는 Terminal 명령을 안내합니다. 개발사 페이지나 신뢰하는 Homebrew 항목에서만 설치하고, macOS가 묻는 내용을 읽은 뒤 확인하십시오.`,
           `**기계가 만든 결과를 확인하지 않고 공개하기.** 음성 인식과 번역은 모두 틀릴 수 있으므로 공개하기 전에 ${reviewLink('subtitle-edit', 'ko')} 같은 도구에서 오디오와 대조하며 자막을 읽어 보십시오.`,
           `**사용할 권리가 없는 목소리로 더빙하기.** ${reviewLink('audiosmith', 'ko')}와 ${reviewLink('mimvox', 'ko')}는 목소리를 복제할 수 있고, 개발사 페이지는 동의를 요구합니다. AudioSmith README는 녹음된 동의 선언을 언급하고, Mimvox README는 자신의 목소리나 주인이 명시적으로 허락한 목소리만 복제하라고 합니다. 무엇을 공개할 수 있는지는 저작권과 각국 법률에도 달려 있습니다. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.`,
         ],
@@ -2872,9 +2872,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Mac에서 가장 좋은 자막 앱은 무엇입니까?`, a: `사용하는 Mac과 원하는 결과물에 따라 다릅니다. Captionshaper는 Apple 실리콘용 무료 앱이고, Sablate는 Intel Mac도 지원하며, Whisper Mate는 Mac App Store에서 설치하고, SmartSub와 AudioSmith는 더빙까지 합니다. 각 앱을 고른 이유는 위 추천에 적었습니다.` },
           { q: `이 앱들 중 Intel Mac에서 동작하는 것은 무엇입니까?`, a: `개발사에 따르면 Sablate는 Apple 실리콘 또는 Intel을 지원하고, Subtitle Edit는 Intel에서 macOS 12를 제시하며, AutoSubs는 Intel용 설치 파일을 제공하고, SmartSub는 Intel에서 CPU만 사용합니다. Captionshaper와 AudioSmith는 Apple 실리콘이 필요하고, Whisper Mate 페이지에는 지원 칩이 나와 있지 않으니 설치 전에 확인하십시오.` },
-          { q: `Mac 앱으로 영상을 다른 언어로 더빙할 수 있습니까?`, a: `여러 앱이 이를 설명합니다. SmartSub README는 음성 합성과 목소리 복제를 쓰는 더빙을 나열하고, AudioSmith README는 목소리와 배경음을 분리하고 받아 적고 번역해 복제한 목소리로 각 대사를 읽는다고 하며, Whisper Mate 사이트는 자막 줄마다 만드는 음성 트랙을 언급합니다. 더빙 목소리가 어떻게 들리는지는 PromptQuorum이 시험하지 않았습니다.` },
+          { q: `Mac 앱으로 영상을 다른 언어로 더빙할 수 있습니까?`, a: `여러 앱이 이를 설명합니다. SmartSub README는 음성 합성과 목소리 복제를 쓰는 더빙(로컬 음성은 중국어와 영어만)을 나열하고, AudioSmith README는 목소리와 배경음을 분리하고 받아 적고 번역해 복제한 목소리로 각 대사를 읽는다고 하며, Whisper Mate 사이트는 자막 줄마다 만드는 음성 트랙을 언급합니다. 더빙 목소리가 어떻게 들리는지는 PromptQuorum이 시험하지 않았습니다.` },
           { q: `이 Mac 앱들 중 무료인 것은 무엇입니까?`, a: `Captionshaper, Subtitle Edit, SmartSub, AutoSubs, OpenSubs, AudioSmith는 무료로 기록되어 있습니다. Sablate와 Whisper Mate는 프리미엄으로, Sablate 사이트는 제한이 있는 무료 플랜과 Pro 플랜을 설명하고 Whisper Mate의 App Store 페이지는 무료 다운로드와 앱 내 구입 방식의 평생 이용 플랜을 보여 줍니다. 연결하는 온라인 엔진은 별도 요금이 있을 수 있습니다.` },
-          { q: `일부 앱을 열 때 macOS가 경고하는 이유는 무엇입니까?`, a: `서명되지 않은 빌드가 있기 때문입니다. [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 앱이 아직 서명되지 않아 처음에 마우스 오른쪽 버튼으로 “열기”를 골라야 한다고 밝히고, [MediaChef 사이트](https://mediachef.app)도 빌드가 아직 Apple이나 Microsoft의 서명을 받지 않았다고 밝힙니다. Subtitle Edit README는 Mac 앱이 5.2.0 버전부터 Apple의 서명과 공증을 받았다고 합니다.` },
+          { q: `일부 앱을 열 때 macOS가 경고하는 이유는 무엇입니까?`, a: `서명되지 않은 빌드가 있기 때문입니다. [Captionshaper README](https://github.com/hollowbit-dev/captionshaper)는 앱이 아직 서명되지 않아 처음에 마우스 오른쪽 버튼으로 “열기”를 골라야 한다고 밝히고, [MediaChef 사이트](https://mediachef.app)도 빌드가 아직 Apple이나 Microsoft의 서명을 받지 않았다고 밝힙니다. Subtitle Edit README는 Mac 앱이 5.2.0 버전부터 Apple의 서명과 공증을 받았다고 합니다. SmartSub README의 FAQ는 macOS가 앱이 손상되었다고 알리면 Terminal에서 격리 플래그를 제거하라고 안내하며, 코드 서명 정책은 Windows 설치 파일만 다룹니다.` },
           { q: `이 자막 앱들은 Mac App Store에 있습니까?`, a: `이 목록을 위해 읽은 개발사 페이지에서 Mac App Store 페이지가 확인된 것은 Whisper Mate뿐입니다. 나머지는 DMG, .pkg 설치 파일, Homebrew cask, 브라우저 앱을 설명합니다. 스토어 페이지는 바뀌므로 각 추천에 링크된 개발사 페이지에서 현재 설치 방법을 확인하십시오.` },
           { q: `다른 사람의 영상을 더빙하거나 자막을 넣으려면 허락이 필요합니까?`, a: `누구의 영상과 목소리인지, 어느 나라 법이 적용되는지에 따라 다릅니다. 더빙은 합성 음성과 타인의 녹음을 쓰므로 목소리를 따라 하는 사람의 동의를 받고, 공개하기 전에 저작권과 현지 규정을 확인하십시오. 이는 일반 정보이며 법률 자문이 아닙니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
