@@ -1,6 +1,7 @@
 // Spec format for a "best X" list page. The generator (gen-list.ts) turns one spec into a 9-locale article file.
 // Text may contain tokens: {app:slug} = linked app name from the tool record, {N} = number of apps in the page's "all apps" table.
 // Internal links are written without a language prefix ([text](/power-local-llm/x)); the generator adds /de, /fr, … per locale.
+import type { ListRoundupFilter } from '../../src/lib/power-local-llm/list-roundups'
 export type Lang = 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko'
 
 export interface PickCopy { slug: string; role: string; bestFor: string; why: string; skip: string }
@@ -37,5 +38,7 @@ export interface ListSpec {
   publishDate: string
   nextRefreshDue: string
   parentSlug?: string     // URL slug of the parent list (sub-lists only)
+  roundup: ListRoundupFilter // which reviewed apps fill the all-apps table: category tags, optional platform, include/exclude overrides
+  guideSlug: string       // existing "...-compared" guide this list links to; the page is registered in the same hub list, right after it
   copy: Record<Lang, ListCopy>
 }

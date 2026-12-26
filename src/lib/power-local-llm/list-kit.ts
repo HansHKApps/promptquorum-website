@@ -66,7 +66,13 @@ function runsWord(t: ToolRecord, lang: Language): string {
 function licenceWord(t: ToolRecord, lang: Language): string {
   if (!t.license || t.license === 'TODO') return compareStrings(lang).notStated
   const label = normalizeLicenseLabel(t.license)
-  return label.length > 40 ? `${label.split(',')[0]!.trim()} …` : label
+  if (label.length <= 40) return label
+  // Long label: keep the part before the first comma. If that leaves a bracket half open, cut before the bracket instead
+  // (e.g. "Open source (GPL-3.0 per package.json, BSD-3-Clause per LICENSE)" becomes "Open source …", never "Open source (GPL-3.0 per package.json …").
+  const head = label.split(',')[0]!.trim()
+  const open = head.indexOf('(')
+  if (open > 0 && head.split('(').length > head.split(')').length) return `${head.slice(0, open).trim()} …`
+  return head.length < label.length ? `${head} …` : head
 }
 
 function updateWord(t: ToolRecord, lang: Language, L: ListLabels): string {

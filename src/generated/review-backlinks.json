@@ -987,10 +987,8 @@
     "lithe",
     "openhands",
     "pearai",
-    "t3-code",
     "tabby",
-    "windsurf",
-    "zed"
+    "windsurf"
   ],
   "cvat": [
     "cellpose",
@@ -5197,8 +5195,7 @@
   ],
   "windsurf": [
     "cline",
-    "pearai",
-    "zed"
+    "pearai"
   ],
   "witsy": [
     "chatwise",

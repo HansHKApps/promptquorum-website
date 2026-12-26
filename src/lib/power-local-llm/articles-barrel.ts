@@ -369,6 +369,45 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_offline_dictation_apps_for_windows } from './articles/best-offline-dictation-apps-for-windows'
+import { article as a_best_offline_dictation_apps_for_mac } from './articles/best-offline-dictation-apps-for-mac'
+import { article as a_best_offline_dictation_apps_for_iphone } from './articles/best-offline-dictation-apps-for-iphone'
+import { article as a_best_offline_dictation_apps_for_android } from './articles/best-offline-dictation-apps-for-android'
+import { article as a_best_offline_speech_to_text_apps_for_windows } from './articles/best-offline-speech-to-text-apps-for-windows'
+import { article as a_best_offline_speech_to_text_apps_for_mac } from './articles/best-offline-speech-to-text-apps-for-mac'
+import { article as a_best_offline_speech_to_text_apps_for_iphone } from './articles/best-offline-speech-to-text-apps-for-iphone'
+import { article as a_best_free_open_source_local_ai_apps } from './articles/best-free-open-source-local-ai-apps'
+import { article as a_best_local_ai_apps_for_raspberry_pi } from './articles/best-local-ai-apps-for-raspberry-pi'
+import { article as a_best_local_ai_apps_for_ipad } from './articles/best-local-ai-apps-for-ipad'
+import { article as a_best_local_ai_apps_for_linux } from './articles/best-local-ai-apps-for-linux'
+import { article as a_best_local_ai_roleplay_companion_apps } from './articles/best-local-ai-roleplay-companion-apps'
+import { article as a_best_local_ai_apps_for_windows } from './articles/best-local-ai-apps-for-windows'
+import { article as a_best_local_ai_security_camera_apps } from './articles/best-local-ai-security-camera-apps'
+import { article as a_best_local_voice_cloning_apps } from './articles/best-local-voice-cloning-apps'
+import { article as a_best_local_video_generation_apps } from './articles/best-local-video-generation-apps'
+import { article as a_best_local_ai_music_audio_apps } from './articles/best-local-ai-music-audio-apps'
+import { article as a_best_local_ai_video_editing_apps } from './articles/best-local-ai-video-editing-apps'
+import { article as a_best_local_ai_writing_apps } from './articles/best-local-ai-writing-apps'
+import { article as a_best_local_ai_workflow_builders } from './articles/best-local-ai-workflow-builders'
+import { article as a_best_local_subtitle_dubbing_apps } from './articles/best-local-subtitle-dubbing-apps'
+import { article as a_best_local_ai_photo_libraries } from './articles/best-local-ai-photo-libraries'
+import { article as a_best_local_ocr_apps } from './articles/best-local-ocr-apps'
+import { article as a_best_local_text_to_speech_apps } from './articles/best-local-text-to-speech-apps'
+import { article as a_best_local_terminal_coding_agents } from './articles/best-local-terminal-coding-agents'
+import { article as a_best_local_photo_editing_upscaling_apps } from './articles/best-local-photo-editing-upscaling-apps'
+import { article as a_best_local_image_generation_apps } from './articles/best-local-image-generation-apps'
+import { article as a_best_local_ai_code_assistants } from './articles/best-local-ai-code-assistants'
+import { article as a_best_local_computer_use_agents } from './articles/best-local-computer-use-agents'
+import { article as a_best_local_ai_notes_apps } from './articles/best-local-ai-notes-apps'
+import { article as a_best_offline_translation_apps } from './articles/best-offline-translation-apps'
+import { article as a_best_local_ai_agents } from './articles/best-local-ai-agents'
+import { article as a_best_local_mcp_servers } from './articles/best-local-mcp-servers'
+import { article as a_best_local_ai_search_apps } from './articles/best-local-ai-search-apps'
+import { article as a_best_local_ai_chat_apps } from './articles/best-local-ai-chat-apps'
+import { article as a_best_local_inference_engines } from './articles/best-local-inference-engines'
+import { article as a_best_local_ai_meeting_notes_apps } from './articles/best-local-ai-meeting-notes-apps'
+import { article as a_best_local_ai_personal_assistants } from './articles/best-local-ai-personal-assistants'
+import { article as a_best_offline_dictation_apps } from './articles/best-offline-dictation-apps'
 import { article as a_local_ai_photo_editing_upscaling_compared } from './articles/local-ai-photo-editing-upscaling-compared'
 import { article as a_local_llm_chat_assistants_compared } from './articles/local-llm-chat-assistants-compared'
 import { article as a_local_llm_code_development_compared } from './articles/local-llm-code-development-compared'
@@ -1574,6 +1613,45 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-offline-dictation-apps-for-windows': a_best_offline_dictation_apps_for_windows,
+  'best-offline-dictation-apps-for-mac': a_best_offline_dictation_apps_for_mac,
+  'best-offline-dictation-apps-for-iphone': a_best_offline_dictation_apps_for_iphone,
+  'best-offline-dictation-apps-for-android': a_best_offline_dictation_apps_for_android,
+  'best-offline-speech-to-text-apps-for-windows': a_best_offline_speech_to_text_apps_for_windows,
+  'best-offline-speech-to-text-apps-for-mac': a_best_offline_speech_to_text_apps_for_mac,
+  'best-offline-speech-to-text-apps-for-iphone': a_best_offline_speech_to_text_apps_for_iphone,
+  'best-free-open-source-local-ai-apps': a_best_free_open_source_local_ai_apps,
+  'best-local-ai-apps-for-raspberry-pi': a_best_local_ai_apps_for_raspberry_pi,
+  'best-local-ai-apps-for-ipad': a_best_local_ai_apps_for_ipad,
+  'best-local-ai-apps-for-linux': a_best_local_ai_apps_for_linux,
+  'best-local-ai-roleplay-companion-apps': a_best_local_ai_roleplay_companion_apps,
+  'best-local-ai-apps-for-windows': a_best_local_ai_apps_for_windows,
+  'best-local-ai-security-camera-apps': a_best_local_ai_security_camera_apps,
+  'best-local-voice-cloning-apps': a_best_local_voice_cloning_apps,
+  'best-local-video-generation-apps': a_best_local_video_generation_apps,
+  'best-local-ai-music-audio-apps': a_best_local_ai_music_audio_apps,
+  'best-local-ai-video-editing-apps': a_best_local_ai_video_editing_apps,
+  'best-local-ai-writing-apps': a_best_local_ai_writing_apps,
+  'best-local-ai-workflow-builders': a_best_local_ai_workflow_builders,
+  'best-local-subtitle-dubbing-apps': a_best_local_subtitle_dubbing_apps,
+  'best-local-ai-photo-libraries': a_best_local_ai_photo_libraries,
+  'best-local-ocr-apps': a_best_local_ocr_apps,
+  'best-local-text-to-speech-apps': a_best_local_text_to_speech_apps,
+  'best-local-terminal-coding-agents': a_best_local_terminal_coding_agents,
+  'best-local-photo-editing-upscaling-apps': a_best_local_photo_editing_upscaling_apps,
+  'best-local-image-generation-apps': a_best_local_image_generation_apps,
+  'best-local-ai-code-assistants': a_best_local_ai_code_assistants,
+  'best-local-computer-use-agents': a_best_local_computer_use_agents,
+  'best-local-ai-notes-apps': a_best_local_ai_notes_apps,
+  'best-offline-translation-apps': a_best_offline_translation_apps,
+  'best-local-ai-agents': a_best_local_ai_agents,
+  'best-local-mcp-servers': a_best_local_mcp_servers,
+  'best-local-ai-search-apps': a_best_local_ai_search_apps,
+  'best-local-ai-chat-apps': a_best_local_ai_chat_apps,
+  'best-local-inference-engines': a_best_local_inference_engines,
+  'best-local-ai-meeting-notes-apps': a_best_local_ai_meeting_notes_apps,
+  'best-local-ai-personal-assistants': a_best_local_ai_personal_assistants,
+  'best-offline-dictation-apps': a_best_offline_dictation_apps,
   'local-ai-translation-apps-compared': a_local_ai_translation_apps_compared,
   'local-ai-browser-sidebars-compared': a_local_ai_browser_sidebars_compared,
   'local-ai-chat-with-data-compared': a_local_ai_chat_with_data_compared,
