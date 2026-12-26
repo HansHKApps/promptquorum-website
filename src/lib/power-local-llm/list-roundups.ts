@@ -125,4 +125,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'local-ai-terminal-coding-agents-compared': { cats: ['terminal-coding-agents'], columns: ['interfaces'] },
   'local-llm-routers-gateways-compared': { cats: ['routers-gateways'], columns: ['interfaces'] },
   'local-ai-agent-memory-compared': { cats: ['agent-memory'], columns: ['interfaces'] },
+  'local-ai-photo-libraries-compared': { cats: ['photo-libraries'], columns: ['interfaces'] },
 }

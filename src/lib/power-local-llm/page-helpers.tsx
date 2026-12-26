@@ -2259,6 +2259,7 @@ const HUB_THEMES: Array<{
       'stableswarmui-review',
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
+      'local-ai-photo-libraries-compared',
       'best-local-ai-photo-libraries-for-windows',
       'best-local-photo-editing-upscaling-apps-for-windows',
       'best-local-photo-editing-upscaling-apps-for-mac',
