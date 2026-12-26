@@ -57,6 +57,7 @@ export const en: ListCopy = {
       '**iPhone, model on the phone:** {app:castmates}. **Android, model on the phone:** {app:tokforge}.',
       '**Voice chat with an animated character:** {app:airi}.',
       '**Story play with a game master, dice and a character sheet:** {app:rin-chat}.',
+      '**One device only:** a separate list with its own picks exists for [Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows).',
     ],
   },
   picks: [
@@ -184,6 +185,7 @@ export const en: ListCopy = {
       '[Best Local AI Chat Apps](/power-local-llm/best-local-ai-chat-apps): the list for plain chat with a local model, without characters.',
       '[Best Local AI Personal Assistants](/power-local-llm/best-local-ai-personal-assistants): the list for assistants that work on your tasks instead of playing characters.',
       '[SillyTavern vs Agnai vs RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay): a closer three-way comparison of roleplay frontends.',
+      '[Best Local AI Roleplay and Companion Apps for Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

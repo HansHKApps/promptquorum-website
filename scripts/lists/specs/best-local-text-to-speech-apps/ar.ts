@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**محرك صوت لسكربتاتك أو خادمك:** {app:piper-tts} (سطر الأوامر وPython وHTTP) أو {app:mlx-audio} (Mac بمعالج Apple silicon، خادم متوافق مع OpenAI)؛ ويسرد الجدول أيضًا {app:coqui-tts}.',
       '**محرك لجهاز أو إعداد محدد:** تقارن الأدلة الأضيق [أفضل محرك TTS محلي لجهاز Mac](/power-local-llm/best-local-tts-mac) و[لبطاقة NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu) و[لـ Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) و[لـ Ollama](/power-local-llm/best-tts-for-ollama) محركات مناسبة لتلك العتاديات.',
       '**الاتجاه المعاكس، من الكلام إلى نص:** [أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**قائمة أضيق:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-local-text-to-speech-apps-open-source).',
     ],
   },
   picks: [
@@ -181,6 +182,8 @@ export const copy: ListCopy = {
       '[أفضل TTS لـ Ollama](/power-local-llm/best-tts-for-ollama): الصفحة الأضيق لإضافة إخراج صوتي إلى إعداد نموذج لغوي محلي.',
       '[Piper مقابل Kokoro TTS](/power-local-llm/piper-vs-kokoro-tts): محركان محليان في مقارنة مباشرة.',
       '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/power-local-llm/best-offline-speech-to-text-apps): الاتجاه المعاكس، من الكلام إلى نص.',
+      '[أفضل تطبيقات تحويل النص إلى كلام محليًا على ويندوز](/power-local-llm/best-local-text-to-speech-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات تحويل النص إلى كلام مفتوحة المصدر](/power-local-llm/best-local-text-to-speech-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

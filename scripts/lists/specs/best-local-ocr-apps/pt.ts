@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Um kit de OCR ou uma biblioteca para imagens e PDF:** {app:paddleocr}. {app:rapidocr} é uma biblioteca offline com ferramenta de linha de comando para imagens, e {app:kraken} é um mecanismo de OCR para escritas históricas e não latinas no Linux e no macOS.',
       '**Digitalizar com um celular Android:** {app:scanly}.',
       '**Um modelo de visão em vez de um app de OCR:** {app:ollama-vision-models} reúne modelos de visão que você executa com o Ollama. A PromptQuorum não comparou o quanto eles leem bem o texto.',
+      '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ocr-apps-for-mac) e [Windows](/power-local-llm/best-local-ocr-apps-for-windows).',
     ],
   },
   picks: [
@@ -177,6 +178,8 @@ export const copy: ListCopy = {
       '[Melhores apps de tradução offline](/power-local-llm/best-offline-translation-apps): o próximo passo quando o texto capturado precisa ser traduzido.',
       '[Crie um RAG local nos seus PDFs](/power-local-llm/local-rag-on-your-pdfs-step-by-step): o que fazer com o texto depois que os seus PDFs ficam legíveis.',
       '[Ferramentas locais de imagem, vídeo e visão comparadas](/power-local-llm/local-llm-images-video-compared): o guia que cobre ferramentas de visão e apps de OCR ao lado da geração de imagens e vídeo.',
+      '[Melhores apps de OCR locais para Mac](/power-local-llm/best-local-ocr-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de OCR locais para Windows](/power-local-llm/best-local-ocr-apps-for-windows): uma lista separada para Windows, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

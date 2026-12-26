@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone والنموذج على الهاتف:** {app:castmates}. **Android والنموذج على الهاتف:** {app:tokforge}.',
       '**محادثة صوتية مع شخصية متحركة:** {app:airi}.',
       '**قصص مع مدير لعبة ونرد وبطاقة شخصية:** {app:rin-chat}.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لنظام [Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows).',
     ],
   },
   picks: [
@@ -171,6 +172,7 @@ export const copy: ListCopy = {
       '[أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-chat-apps): القائمة الخاصة بالمحادثة العادية مع نموذج محلي دون شخصيات.',
       '[أفضل المساعدين الشخصيين بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-personal-assistants): قائمة المساعدين الذين يعملون على مهامك بدلًا من أداء الشخصيات.',
       '[SillyTavern مقابل Agnai مقابل RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay): مقارنة ثلاثية أقرب لواجهات لعب الأدوار.',
+      '[أفضل تطبيقات الذكاء الاصطناعي المحلي للعب الأدوار والرفقة على ويندوز](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**أداة OCR أو مكتبة للصور وملفات PDF:** {app:paddleocr}. و{app:rapidocr} مكتبة تعمل دون اتصال مع أداة سطر أوامر للصور، و{app:kraken} محرك OCR للخطوط التاريخية وغير اللاتينية على لينكس وmacOS.',
       '**المسح بهاتف أندرويد:** {app:scanly}.',
       '**نموذج رؤية بدل تطبيق OCR:** يغطي {app:ollama-vision-models} نماذج رؤية تشغّلها عبر Ollama. ولم تقارن PromptQuorum مدى جودة قراءتها للنص.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ocr-apps-for-mac) و[Windows](/power-local-llm/best-local-ocr-apps-for-windows).',
     ],
   },
   picks: [
@@ -177,6 +178,8 @@ export const copy: ListCopy = {
       '[أفضل تطبيقات الترجمة دون اتصال](/power-local-llm/best-offline-translation-apps): الخطوة التالية عندما يحتاج النص الذي التقطته إلى ترجمة.',
       '[بناء RAG محلي على ملفات PDF الخاصة بك](/power-local-llm/local-rag-on-your-pdfs-step-by-step): ماذا تفعل بالنص بعد أن تصبح ملفات PDF مقروءة.',
       '[مقارنة أدوات الصور والفيديو والرؤية المحلية](/power-local-llm/local-llm-images-video-compared): الدليل الذي يغطي أدوات الرؤية وتطبيقات OCR إلى جانب توليد الصور والفيديو.',
+      '[أفضل تطبيقات OCR المحلية لنظام Mac](/power-local-llm/best-local-ocr-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات OCR المحلية لنظام Windows](/power-local-llm/best-local-ocr-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

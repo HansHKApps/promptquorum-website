@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**面向图片和 PDF 的 OCR 工具包或库：**{app:paddleocr}。{app:rapidocr} 是面向图片的离线库，带命令行工具；{app:kraken} 是面向历史文字和非拉丁文字的 OCR 引擎，可在 Linux 和 macOS 上使用。',
       '**用 Android 手机扫描：**{app:scanly}。',
       '**用视觉模型代替 OCR 应用：**{app:ollama-vision-models} 涵盖通过 Ollama 运行的视觉模型。PromptQuorum 没有比较它们读取文字的效果。',
+      '**只看某一种设备：**[Mac](/power-local-llm/best-local-ocr-apps-for-mac) 和 [Windows](/power-local-llm/best-local-ocr-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -177,6 +178,8 @@ export const copy: ListCopy = {
       '[最佳离线翻译应用](/power-local-llm/best-offline-translation-apps)：识别出的文字需要翻译时的下一步。',
       '[在 PDF 上构建本地 RAG](/power-local-llm/local-rag-on-your-pdfs-step-by-step)：PDF 可读之后，如何使用这些文字。',
       '[本地图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：在图像和视频生成之外，还涵盖视觉工具和 OCR 应用的指南。',
+      '[Mac 本地 OCR 应用推荐](/power-local-llm/best-local-ocr-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 本地 OCR 应用推荐](/power-local-llm/best-local-ocr-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

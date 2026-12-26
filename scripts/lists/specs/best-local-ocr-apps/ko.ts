@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**이미지와 PDF용 OCR 툴킷이나 라이브러리:** {app:paddleocr}. {app:rapidocr}는 이미지용 오프라인 라이브러리이자 명령줄 도구이고, {app:kraken}은 Linux와 macOS에서 쓰는 역사적 문자와 비라틴 문자용 OCR 엔진입니다.',
       '**Android 휴대폰으로 스캔:** {app:scanly}.',
       '**OCR 앱 대신 비전 모델:** {app:ollama-vision-models}는 Ollama로 실행하는 비전 모델을 다룹니다. 글자를 얼마나 잘 읽는지는 PromptQuorum이 비교하지 않았습니다.',
+      '**한 가지 기기만 쓸 때:** [Mac](/power-local-llm/best-local-ocr-apps-for-mac), [Windows](/power-local-llm/best-local-ocr-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -177,6 +178,8 @@ export const copy: ListCopy = {
       '[오프라인 번역 앱 추천](/power-local-llm/best-offline-translation-apps): 읽어 낸 텍스트를 번역해야 할 때의 다음 단계.',
       '[PDF로 로컬 RAG 구축하기](/power-local-llm/local-rag-on-your-pdfs-step-by-step): PDF를 읽을 수 있게 된 뒤 그 텍스트로 할 수 있는 일.',
       '[로컬 이미지·영상·비전 도구 비교](/power-local-llm/local-llm-images-video-compared): 이미지와 영상 생성과 함께 비전 도구와 OCR 앱도 다루는 가이드.',
+      '[Mac용 로컬 OCR 앱 추천](/power-local-llm/best-local-ocr-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 OCR 앱 추천](/power-local-llm/best-local-ocr-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

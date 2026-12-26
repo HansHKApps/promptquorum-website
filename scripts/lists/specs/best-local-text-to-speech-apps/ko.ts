@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**직접 만든 스크립트나 서버용 음성 엔진:** {app:piper-tts}(명령줄, Python, HTTP) 또는 {app:mlx-audio}(Apple silicon Mac, OpenAI 호환 서버). 표에는 {app:coqui-tts}도 실려 있습니다.',
       '**특정 기기나 환경에 맞춘 엔진:** 범위를 좁힌 안내 글 [Mac용 최고의 로컬 TTS 엔진](/power-local-llm/best-local-tts-mac), [NVIDIA 그래픽카드용](/power-local-llm/best-local-tts-nvidia-gpu), [Raspberry Pi용](/power-local-llm/best-local-tts-raspberry-pi), [Ollama용](/power-local-llm/best-tts-for-ollama)이 해당 하드웨어에 맞는 엔진을 비교합니다.',
       '**반대 방향, 음성에서 텍스트로:** [오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**범위를 좁힌 목록:** [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows)와 [오픈소스 앱](/power-local-llm/best-local-text-to-speech-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -181,6 +182,8 @@ export const copy: ListCopy = {
       '[Ollama용 최고의 TTS](/power-local-llm/best-tts-for-ollama): 로컬 LLM 환경에 음성 출력을 더하는 방법에 범위를 좁힌 글입니다.',
       '[Piper와 Kokoro TTS 비교](/power-local-llm/piper-vs-kokoro-tts): 두 로컬 엔진을 맞대어 비교한 글입니다.',
       '[오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps): 반대 방향, 곧 음성에서 텍스트로의 변환입니다.',
+      '[Windows용 로컬 음성 합성(TTS) 앱 추천](/power-local-llm/best-local-text-to-speech-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 음성 합성(TTS) 앱 추천](/power-local-llm/best-local-text-to-speech-apps-open-source): 오픈소스 앱만 다룬 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Un motor de voz para tus propios scripts o un servidor:** {app:piper-tts} (línea de comandos, Python, HTTP) o {app:mlx-audio} (Mac con Apple silicon, servidor compatible con OpenAI); la tabla también lista {app:coqui-tts}.',
       '**Un motor para una máquina o configuración concreta:** las guías más específicas [Mejor motor TTS local para Mac](/power-local-llm/best-local-tts-mac), [para una GPU NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu), [para Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) y [para Ollama](/power-local-llm/best-tts-for-ollama) comparan motores para ese hardware.',
       '**La dirección contraria, de voz a texto:** [Mejores apps de voz a texto sin conexión](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**Una lista más específica:** hay una lista aparte, con sus propias opciones, para [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) y para [apps de código abierto](/power-local-llm/best-local-text-to-speech-apps-open-source).',
     ],
   },
   picks: [
@@ -181,6 +182,8 @@ export const copy: ListCopy = {
       '[Mejor TTS para Ollama](/power-local-llm/best-tts-for-ollama): la página más específica para añadir salida de voz a una configuración de LLM local.',
       '[Piper frente a Kokoro TTS](/power-local-llm/piper-vs-kokoro-tts): dos motores locales comparados cara a cara.',
       '[Mejores apps de voz a texto sin conexión](/power-local-llm/best-offline-speech-to-text-apps): la dirección contraria, de voz a texto.',
+      '[Las mejores apps de texto a voz locales para Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores apps de texto a voz de código abierto](/power-local-llm/best-local-text-to-speech-apps-open-source): una lista aparte para apps de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

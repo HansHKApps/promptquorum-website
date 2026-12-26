@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**画像やPDFのOCRツールキットやライブラリ：**{app:paddleocr}。{app:rapidocr}は画像向けのオフラインライブラリでコマンドラインツールも備え、{app:kraken}はLinuxとmacOSで使える、歴史的な文字や非ラテン文字向けのOCRエンジンです。',
       '**Androidスマートフォンでスキャン：**{app:scanly}。',
       '**OCRアプリではなくビジョンモデル：**{app:ollama-vision-models}は、Ollamaで動かすビジョンモデルを扱います。文字をどれだけ読めるかはPromptQuorumでは比較していません。',
+      '**特定の端末だけ：**[Mac](/power-local-llm/best-local-ocr-apps-for-mac)と[Windows](/power-local-llm/best-local-ocr-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -177,6 +178,8 @@ export const copy: ListCopy = {
       '[オフライン翻訳アプリおすすめ](/power-local-llm/best-offline-translation-apps)：読み取った文字を翻訳したいときの次のステップ。',
       '[PDFでローカルRAGを構築する](/power-local-llm/local-rag-on-your-pdfs-step-by-step)：PDFを読み取れるようにしたあと、その文字をどう使うか。',
       '[ローカル画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像・動画の生成に加えて、ビジョンツールとOCRアプリも扱うガイド。',
+      '[Mac向けローカルOCRアプリおすすめ](/power-local-llm/best-local-ocr-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルOCRアプリおすすめ](/power-local-llm/best-local-ocr-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

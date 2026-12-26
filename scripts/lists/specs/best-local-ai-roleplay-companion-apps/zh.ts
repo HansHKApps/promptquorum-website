@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone，模型在手机上运行：** {app:castmates}。**Android，模型在手机上运行：** {app:tokforge}。',
       '**与动画角色进行语音聊天：** {app:airi}。',
       '**带游戏主持、骰子和角色卡的故事玩法：** {app:rin-chat}。',
+      '**只看某一种设备：**[Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows) 有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -171,6 +172,7 @@ export const copy: ListCopy = {
       '[最佳本地AI聊天应用](/power-local-llm/best-local-ai-chat-apps)：与本地模型进行不带角色的普通聊天的榜单。',
       '[最佳本地AI个人助手](/power-local-llm/best-local-ai-personal-assistants)：处理你任务而不是扮演角色的助手榜单。',
       '[SillyTavern、Agnai与RisuAI对比](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)：对三款角色扮演前端的更详细三方对比。',
+      '[Windows本地AI角色扮演与陪伴应用推荐](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

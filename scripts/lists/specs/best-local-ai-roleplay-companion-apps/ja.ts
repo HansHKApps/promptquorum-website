@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhoneでモデルを端末上で動かす：** {app:castmates}。**Androidでモデルを端末上で動かす：** {app:tokforge}。',
       '**アニメーションするキャラクターと音声で会話する：** {app:airi}。',
       '**ゲームマスター、ダイス、キャラクターシートで物語を進める：** {app:rin-chat}。',
+      '**特定の端末だけ：**[Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows)には、独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -171,6 +172,7 @@ export const copy: ListCopy = {
       '[ローカルAIチャットアプリのおすすめ](/power-local-llm/best-local-ai-chat-apps)：キャラクターなしでローカルモデルと通常のチャットをするためのリストです。',
       '[ローカルAIパーソナルアシスタントのおすすめ](/power-local-llm/best-local-ai-personal-assistants)：キャラクターを演じるのではなく、タスクをこなすアシスタントのリストです。',
       '[SillyTavern、Agnai、RisuAIの比較](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay)：3つのロールプレイ用フロントエンドを詳しく比べた記事です。',
+      '[Windows向けローカルAIロールプレイ・コンパニオンアプリおすすめ](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

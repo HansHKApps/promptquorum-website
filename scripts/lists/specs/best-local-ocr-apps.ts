@@ -56,6 +56,7 @@ export const en: ListCopy = {
       '**An OCR toolkit or library for images and PDFs:** {app:paddleocr}. {app:rapidocr} is an offline library and command-line tool for images, and {app:kraken} is an OCR engine for historical and non-Latin scripts on Linux and macOS.',
       '**Scanning with an Android phone:** {app:scanly}.',
       '**A vision model instead of an OCR app:** {app:ollama-vision-models} covers vision models you run through Ollama. PromptQuorum did not compare how well they read text.',
+      '**One device only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ocr-apps-for-mac) and [Windows](/power-local-llm/best-local-ocr-apps-for-windows).',
     ],
   },
   picks: [
@@ -188,6 +189,8 @@ export const en: ListCopy = {
       '[Best Offline Translation Apps](/power-local-llm/best-offline-translation-apps): the next step when the text you captured needs translating.',
       '[Build Local RAG on Your PDFs](/power-local-llm/local-rag-on-your-pdfs-step-by-step): what to do with the text once your PDFs are readable.',
       '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that covers vision tools and OCR apps next to image and video generation.',
+      '[Best Local OCR Apps for Mac](/power-local-llm/best-local-ocr-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local OCR Apps for Windows](/power-local-llm/best-local-ocr-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

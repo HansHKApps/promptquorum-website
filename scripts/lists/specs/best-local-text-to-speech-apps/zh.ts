@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**用于自己脚本或服务器的语音引擎：**{app:piper-tts}（命令行、Python、HTTP）或 {app:mlx-audio}（Apple silicon 的 Mac，兼容 OpenAI 的服务器）；表格还列出了 {app:coqui-tts}。',
       '**针对某台机器或某种配置的引擎：**更具体的指南 [适用于 Mac 的最佳本地 TTS 引擎](/power-local-llm/best-local-tts-mac)、[适用于 NVIDIA 显卡](/power-local-llm/best-local-tts-nvidia-gpu)、[适用于树莓派](/power-local-llm/best-local-tts-raspberry-pi) 和 [适用于 Ollama](/power-local-llm/best-tts-for-ollama) 比较了针对该硬件的引擎。',
       '**相反的方向，语音转文字：**[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)。',
+      '**更细分的列表：**[Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) 和[开源应用](/power-local-llm/best-local-text-to-speech-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -181,6 +182,8 @@ export const copy: ListCopy = {
       '[适用于 Ollama 的最佳 TTS](/power-local-llm/best-tts-for-ollama)：针对给本地 LLM 环境添加语音输出的更具体页面。',
       '[Piper 与 Kokoro TTS 对比](/power-local-llm/piper-vs-kokoro-tts)：两款本地引擎的正面比较。',
       '[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)：相反的方向，从语音到文字。',
+      '[Windows本地文字转语音应用推荐](/power-local-llm/best-local-text-to-speech-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[开源文字转语音应用推荐](/power-local-llm/best-local-text-to-speech-apps-open-source)：单独的开源应用列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

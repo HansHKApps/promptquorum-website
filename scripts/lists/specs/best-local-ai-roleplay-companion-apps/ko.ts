@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone, 모델은 휴대폰에서:** {app:castmates}. **Android, 모델은 휴대폰에서:** {app:tokforge}.',
       '**움직이는 캐릭터와 음성 채팅:** {app:airi}.',
       '**게임 마스터, 주사위, 캐릭터 시트로 이야기 진행:** {app:rin-chat}.',
+      '**한 가지 기기만 쓸 때:** [Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows)에는 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -171,6 +172,7 @@ export const copy: ListCopy = {
       '[로컬 AI 채팅 앱 추천](/power-local-llm/best-local-ai-chat-apps): 캐릭터 없이 로컬 모델과 일반 채팅을 하기 위한 목록입니다.',
       '[로컬 AI 개인 어시스턴트 추천](/power-local-llm/best-local-ai-personal-assistants): 캐릭터를 연기하는 대신 작업을 처리하는 어시스턴트 목록입니다.',
       '[SillyTavern vs Agnai vs RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay): 롤플레이 프런트엔드 세 가지를 더 자세히 비교한 글입니다.',
+      '[Windows용 로컬 AI 롤플레이·컴패니언 앱 추천](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

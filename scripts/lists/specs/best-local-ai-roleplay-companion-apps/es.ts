@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone, modelo en el móvil:** {app:castmates}. **Android, modelo en el móvil:** {app:tokforge}.',
       '**Chat de voz con un personaje animado:** {app:airi}.',
       '**Historias con director de juego, dados y hoja de personaje:** {app:rin-chat}.',
+      '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows).',
     ],
   },
   picks: [
@@ -171,6 +172,7 @@ export const copy: ListCopy = {
       '[Mejores apps de chat con IA local](/power-local-llm/best-local-ai-chat-apps): la lista para chat sencillo con un modelo local, sin personajes.',
       '[Mejores asistentes personales con IA local](/power-local-llm/best-local-ai-personal-assistants): la lista de asistentes que trabajan en tus tareas en lugar de interpretar personajes.',
       '[SillyTavern vs Agnai vs RisuAI](/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay): una comparación más detallada de tres interfaces de rol.',
+      '[Mejores apps de IA local para rol y compañeros en Windows](/power-local-llm/best-local-ai-roleplay-companion-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',
