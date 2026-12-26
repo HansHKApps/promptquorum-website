@@ -109,5 +109,5 @@ The note is correct (EN and DE pictures viewed). The column is headed "Telemetry
 ## Checks
 
 - Held and control pages (68 slugs): no changed or deleted path matches, both since af9471f71 and since origin/main 756790c14.
-- The three changed `.ts` files transpile without diagnostics; `tsc --noEmit` shows no errors; the deck script parses.
+- The three changed `.ts` files transpile without diagnostics; `tsc --noEmit` (with a 12 GB heap; it runs out of memory at the default, also in the post-commit hook) shows only the 2 errors in the unrelated `scripts/test-mcp-spec.ts` (missing modules), as in round 1; the deck script parses.
 - validate-translations (1391), validate-localized-titles, test:article-skin, check:protected-pages, validate-month-drift: PASS.
