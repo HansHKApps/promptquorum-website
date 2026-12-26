@@ -7,7 +7,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-en.webp',
     type: 'how-to',
     title: 'Best eGPU Setup for MacBook Local LLM Inference (2026)',
     seoTitle: 'Best eGPU for MacBook Local LLM 2026',
@@ -24,9 +23,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink on Amazon',
+        label: 'AOOSTAR GEM12+ Pro OCuLink on Amazon',
       },
       {
         url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro',
@@ -62,12 +61,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**No eGPU works natively on Apple Silicon MacBooks (M1–M5): macOS has no driver for external GPUs, and Razer states its Core X V2 is "not supported by M1 & later Mac devices". The only route is Tiny Corp\'s TinyGPU driver, which Tiny Corp says Apple approved: it runs AI compute on AMD RDNA 3+ or NVIDIA Ampere+ eGPUs over Thunderbolt or USB4, but its documentation covers only tinygrad — not Ollama, llama.cpp or MLX. For a supported setup, use a Mac mini M5 Pro or an OCuLink mini PC served over your LAN.**',
+    leadAnswerBlock: '**No eGPU works natively on Apple Silicon MacBooks (M1–M6): macOS has no driver for external GPUs, and Razer states its Core X V2 is "not supported by M1 & later Mac devices". The only route is Tiny Corp\'s TinyGPU driver, which Tiny Corp says Apple approved: it runs AI compute on AMD RDNA 3+ or NVIDIA Ampere+ eGPUs over Thunderbolt or USB4, but its documentation covers only tinygrad — not Ollama, llama.cpp or MLX. For a supported setup, use a Mac mini M5 Pro or an OCuLink mini PC served over your LAN.**',
     quickAnswerTop: {
       question: 'Can I use an eGPU with a MacBook for local LLM inference?',
-      answer: 'Not natively. Apple Silicon Macs (M1–M5) have no macOS driver for external GPUs. Since April 2026, Tiny Corp\'s TinyGPU driver (compute only, no display output) lets AMD RDNA 3+ and NVIDIA Ampere+ GPUs run AI workloads over Thunderbolt or USB4, but its documentation covers only tinygrad, and NVIDIA cards also need Docker Desktop. For a stable setup, run Ollama on a Mac mini M5 Pro or an OCuLink mini PC and connect over your LAN.',
+      answer: 'Not natively. Apple Silicon Macs (M1–M6) have no macOS driver for external GPUs. Since April 2026, Tiny Corp\'s TinyGPU driver (compute only, no display output) lets AMD RDNA 3+ and NVIDIA Ampere+ GPUs run AI workloads over Thunderbolt or USB4, but its documentation covers only tinygrad, and NVIDIA cards also need Docker Desktop. For a stable setup, run Ollama on a Mac mini M5 Pro or an OCuLink mini PC and connect over your LAN.',
       bullets: [
-        'Apple Silicon MacBooks (M1–M5): no native eGPU support; Razer lists its Core X V2 as unsupported on M1 and later Macs',
+        'Apple Silicon MacBooks (M1–M6): no native eGPU support; Razer lists its Core X V2 as unsupported on M1 and later Macs',
         'TinyGPU (announced April 1, 2026): compute only, AMD RDNA 3+ or NVIDIA Ampere+, macOS 13+, no display output',
         'TinyGPU is documented for tinygrad only; Ollama, llama.cpp and MLX are not documented as supported',
         'NVIDIA cards need Docker Desktop on the Mac; AMD cards run without it',
@@ -80,7 +79,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'No Apple Silicon Mac (M1–M5) supports an eGPU natively; a connected card is detected but cannot run work',
+          'No Apple Silicon Mac (M1–M6) supports an eGPU natively; a connected card is detected but cannot run work',
           'TinyGPU (Tiny Corp, April 2026) adds AMD and NVIDIA eGPU compute on macOS 13+ over Thunderbolt or USB4 — compute only, no display, documented for tinygrad only',
           'NVIDIA cards need Docker Desktop for TinyGPU setup; AMD cards do not',
           'For a supported Mac setup: Mac mini M5 Pro (from $1,699, up to 64 GB unified memory)',
@@ -102,7 +101,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Without a third-party driver, an Apple Silicon Mac detects an external GPU but cannot use it, according to Plugable. Razer\'s Core X V2 page states "eGPUs not supported by M1 & later Mac devices". On April 1, 2026, Tiny Corp announced that Apple had approved its TinyGPU driver for AMD and NVIDIA. Per the tinygrad documentation, TinyGPU needs macOS 13.0 or later, an AMD RDNA 3+ or NVIDIA Ampere+ GPU and a USB4 or Thunderbolt port; NVIDIA setup also requires Docker Desktop. The documented workload is tinygrad\'s LLM runner, and heise reports it does not work with Apple\'s MLX. Tiny Corp reported 18.5 tok/s for Qwen 3.5 27B on a Mac mini with a Radeon RX 7900 XTX — a vendor-reported data point, not an independent benchmark. Plugable tested a Radeon 9070 and a GeForce RTX 5070 in a Thunderbolt 5 enclosure on an M2 MacBook Pro and saw little improvement over baseline.',
         items: [
-          '**Apple Silicon (M1–M5)**: no native eGPU support — a connected card is detected but cannot run work.',
+          '**Apple Silicon (M1–M6)**: no native eGPU support — a connected card is detected but cannot run work.',
           '**TinyGPU (announced April 1, 2026)**: third-party driver app from Tiny Corp; AMD RDNA 3+ and NVIDIA Ampere+ over Thunderbolt or USB4; macOS 13.0+.',
           '**Scope**: compute only — no display output, no Metal, no gaming; software support documented for tinygrad only.',
           '**NVIDIA cards**: the compiler setup needs Docker Desktop; AMD cards run natively.',
@@ -144,10 +143,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'What to Do Instead: Real Alternatives',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro (up to 64 GB) — Best macOS Option', content: 'Apple\'s Mac mini with M5 Pro (available since September 22, 2026) starts at $1,699 and offers up to 64 GB of unified memory at 307 GB/s. Token generation is limited by memory bandwidth, so a 32B Q4 model of roughly 19–20 GB has a theoretical ceiling near 15 tok/s at that bandwidth; real speeds are lower. Choose it for 32B-class models that must fit in memory without a separate GPU machine. The base Mac mini M6 (from $899, up to 32 GB, 170 GB/s) suits 7B–14B models.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro (up to 64 GB) — Best macOS Option', content: 'Apple\'s Mac mini with M5 Pro (available since September 22, 2026) starts at $1,699 and offers up to 64 GB of unified memory at 307 GB/s. Token generation is limited by memory bandwidth, so a 32B Q4 model of roughly 19–20 GB has a theoretical ceiling near 15 tok/s at that bandwidth; real speeds are lower. Choose it for 32B-class models that must fit in memory without a separate GPU machine. The base Mac mini M6 (from $899, up to 32 GB; 153 GB/s with 16 GB, 170 GB/s with 24 or 32 GB) suits 7B–14B models.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro on Amazon', url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'OCuLink Mini PC + RTX 3090 (Best GPU/Portable Combo)', content: 'A mini PC with an OCuLink port — such as the Minisforum UM890 Pro (Ryzen 9 8945HS, barebones from $479 at its 2024 launch) or the AOOSTAR GEM12+ Pro (barebones listed around $359) — connects to a desktop GPU in an OCuLink dock. OCuLink is not hot-swappable: power the PC off before connecting. Community llama.cpp benchmarks report roughly 90–95 tok/s for an 8B Q4_K_M model on an RTX 3090; sources disagree and results depend on context length and build. Run Ollama on the mini PC and serve it over LAN; the MacBook stays the client.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink on Amazon', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'OCuLink Mini PC + RTX 3090 (Best GPU Speed Option)', content: 'A mini PC with an OCuLink port — such as the Minisforum UM890 Pro (Ryzen 9 8945HS, barebones from $479 at its 2024 launch) or the AOOSTAR GEM12+ Pro (barebones listed around $359) — connects to a desktop GPU in an OCuLink dock. OCuLink is not hot-swappable: power the PC off before connecting. Community llama.cpp benchmarks report roughly 90–95 tok/s for an 8B Q4_K_M model on an RTX 3090; sources disagree and results depend on context length and build. Run Ollama on the mini PC and serve it over LAN; the MacBook stays the client.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink on Amazon', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro on Amazon', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB on Amazon', url: 'https://www.amazon.com/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'TinyGPU Driver + eGPU on Apple Silicon Mac (Experimental)', content: 'Tiny Corp\'s TinyGPU driver enables compute on AMD RDNA 3+ and NVIDIA Ampere+ eGPUs over Thunderbolt or USB4 on macOS 13+. It is documented for tinygrad only (run with DEV=AMD or DEV=NV python3 -m tinygrad.llm), NVIDIA cards need Docker Desktop, and Plugable reported little improvement over baseline on an M2 MacBook Pro. It is a third-party driver, not Apple-native Metal support, so expect compatibility changes as macOS evolves. Treat it as an experiment, not a daily setup.', affiliateLinks: [
@@ -165,7 +164,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Can I add an external GPU to an iMac?', a: 'Not natively on Apple Silicon iMacs — the limits are the same as for MacBooks. Intel iMacs with Thunderbolt 3 supported eGPUs on older macOS versions. For local LLMs, run Ollama on a separate GPU machine and connect over LAN.' },
           { q: 'Can I use an OCuLink eGPU with a Mac?', a: 'No. No Mac has an OCuLink port. OCuLink is designed for PCs and mini PCs; for a Mac, the options are a Thunderbolt or USB4 eGPU with the experimental TinyGPU driver, or an OCuLink mini PC served over LAN.' },
           { q: 'Will Apple bring back eGPU support for Apple Silicon?', a: 'Unlikely. Apple\'s M-series chips integrate the GPU, CPU and memory in one package — the design is unified memory, not expandability — and Apple has not announced plans to restore eGPU compute support.' },
-          { q: 'Can I use an NVIDIA GPU for inference and pipe the output to my MacBook?', a: 'Yes — this is the recommended approach. Run Ollama on a Windows or Linux machine with an NVIDIA GPU, expose it on your LAN (OLLAMA_HOST=0.0.0.0), and connect from your MacBook via Open WebUI, Cursor, Continue, or any OpenAI-compatible client. The MacBook handles the UI; the NVIDIA machine handles the computation.' },
+          { q: 'Can I use an NVIDIA GPU for inference and pipe the output to my MacBook?', a: 'Yes — this is the recommended approach. Run Ollama on a Windows or Linux machine with an NVIDIA GPU, expose it on your LAN (OLLAMA_HOST=0.0.0.0), and connect from your MacBook via Open WebUI or any OpenAI-compatible client. The MacBook handles the UI; the NVIDIA machine handles the computation.' },
         ],
       },
       relatedReading: {
@@ -237,12 +236,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'Can I use an NVIDIA GPU for inference and pipe the output to my MacBook?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Yes — this is the recommended approach. Run Ollama on a Windows or Linux machine with an NVIDIA GPU, expose it on your LAN (OLLAMA_HOST=0.0.0.0), and connect from your MacBook via Open WebUI, Cursor, Continue, or any OpenAI-compatible client. The MacBook handles the UI; the NVIDIA machine handles the computation.',
+            'text': 'Yes — this is the recommended approach. Run Ollama on a Windows or Linux machine with an NVIDIA GPU, expose it on your LAN (OLLAMA_HOST=0.0.0.0), and connect from your MacBook via Open WebUI or any OpenAI-compatible client. The MacBook handles the UI; the NVIDIA machine handles the computation.',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Best eGPU Setup for MacBook Local LLM Inference (2026)', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'en' },
+    schema: { '@type': 'TechArticle', headline: 'Best eGPU Setup for MacBook Local LLM Inference (2026)', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'en' },
   },
 
   de: {
@@ -250,7 +249,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-de.webp',
     type: 'how-to',
     title: 'eGPU für MacBook und lokale KI: Was 2026 funktioniert (und was nicht)',
     seoTitle: 'eGPU für MacBook Local LLM 2026 — Alternativen',
@@ -266,9 +264,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.de/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink bei Amazon.de',
+        label: 'AOOSTAR GEM12+ Pro OCuLink bei Amazon.de',
       },
       {
         url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro',
@@ -304,12 +302,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**Keine eGPU läuft nativ an einem Apple-Silicon-MacBook (M1–M5): macOS hat keinen Treiber für externe GPUs, und Razer gibt für das Core X V2 an: „not supported by M1 & later Mac devices“. Der einzige Weg ist Tiny Corps TinyGPU-Treiber, den laut Tiny Corp Apple freigegeben hat: Er ermöglicht KI-Compute auf AMD-RDNA-3+- oder NVIDIA-Ampere+-eGPUs über Thunderbolt oder USB4, ist aber nur für tinygrad dokumentiert — nicht für Ollama, llama.cpp oder MLX. Für ein unterstütztes Setup: Mac mini M5 Pro oder ein OCuLink-Mini-PC, der im LAN bereitgestellt wird.**',
+    leadAnswerBlock: '**Keine eGPU läuft nativ an einem Apple-Silicon-MacBook (M1–M6): macOS hat keinen Treiber für externe GPUs, und Razer gibt für das Core X V2 an: „not supported by M1 & later Mac devices“. Der einzige Weg ist Tiny Corps TinyGPU-Treiber, den laut Tiny Corp Apple freigegeben hat: Er ermöglicht KI-Compute auf AMD-RDNA-3+- oder NVIDIA-Ampere+-eGPUs über Thunderbolt oder USB4, ist aber nur für tinygrad dokumentiert — nicht für Ollama, llama.cpp oder MLX. Für ein unterstütztes Setup: Mac mini M5 Pro oder ein OCuLink-Mini-PC, der im LAN bereitgestellt wird.**',
     quickAnswerTop: {
       question: 'Kann ich eine eGPU mit einem MacBook für lokale KI-Inferenz nutzen?',
-      answer: 'Nicht nativ. Apple-Silicon-Macs (M1–M5) haben keinen macOS-Treiber für externe GPUs. Seit April 2026 ermöglicht Tiny Corps TinyGPU-Treiber (nur Compute, keine Bildausgabe), dass AMD-RDNA-3+- und NVIDIA-Ampere+-GPUs über Thunderbolt oder USB4 KI-Workloads ausführen. Er ist aber nur für tinygrad dokumentiert, und NVIDIA-Karten brauchen zusätzlich Docker Desktop. Für ein stabiles Setup: Ollama auf einem Mac mini M5 Pro oder einem OCuLink-Mini-PC betreiben und per LAN verbinden.',
+      answer: 'Nicht nativ. Apple-Silicon-Macs (M1–M6) haben keinen macOS-Treiber für externe GPUs. Seit April 2026 ermöglicht Tiny Corps TinyGPU-Treiber (nur Compute, keine Bildausgabe), dass AMD-RDNA-3+- und NVIDIA-Ampere+-GPUs über Thunderbolt oder USB4 KI-Workloads ausführen. Er ist aber nur für tinygrad dokumentiert, und NVIDIA-Karten brauchen zusätzlich Docker Desktop. Für ein stabiles Setup: Ollama auf einem Mac mini M5 Pro oder einem OCuLink-Mini-PC betreiben und per LAN verbinden.',
       bullets: [
-        'Apple-Silicon-MacBooks (M1–M5): keine native eGPU-Unterstützung; Razer führt das Core X V2 für M1 und neuere Macs als nicht unterstützt',
+        'Apple-Silicon-MacBooks (M1–M6): keine native eGPU-Unterstützung; Razer führt das Core X V2 für M1 und neuere Macs als nicht unterstützt',
         'TinyGPU (angekündigt am 1. April 2026): nur Compute, AMD RDNA 3+ oder NVIDIA Ampere+, macOS 13+, keine Bildausgabe',
         'TinyGPU ist nur für tinygrad dokumentiert; Ollama, llama.cpp und MLX sind nicht als unterstützt dokumentiert',
         'NVIDIA-Karten brauchen Docker Desktop auf dem Mac; AMD-Karten laufen ohne',
@@ -322,7 +320,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Kein Apple-Silicon-Mac (M1–M5) unterstützt eine eGPU nativ; eine angeschlossene Karte wird erkannt, kann aber keine Arbeit ausführen',
+          'Kein Apple-Silicon-Mac (M1–M6) unterstützt eine eGPU nativ; eine angeschlossene Karte wird erkannt, kann aber keine Arbeit ausführen',
           'TinyGPU (Tiny Corp, April 2026) ergänzt AMD- und NVIDIA-eGPU-Compute ab macOS 13 über Thunderbolt oder USB4 — nur Compute, keine Bildausgabe, nur für tinygrad dokumentiert',
           'NVIDIA-Karten brauchen für das TinyGPU-Setup Docker Desktop; AMD-Karten nicht',
           'Für ein unterstütztes Mac-Setup: Mac mini M5 Pro (ab 1.699 $ US-Preis, bis 64 GB Unified Memory)',
@@ -344,7 +342,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Ohne Treiber eines Drittanbieters erkennt ein Apple-Silicon-Mac eine externe GPU, kann sie laut Plugable aber nicht nutzen. Razers Seite zum Core X V2 nennt: „eGPUs not supported by M1 & later Mac devices“. Am 1. April 2026 kündigte Tiny Corp an, Apple habe den TinyGPU-Treiber für AMD und NVIDIA freigegeben. Laut tinygrad-Dokumentation braucht TinyGPU macOS 13.0 oder neuer, eine AMD-RDNA-3+- oder NVIDIA-Ampere+-GPU und einen USB4- oder Thunderbolt-Anschluss; das NVIDIA-Setup erfordert zusätzlich Docker Desktop. Dokumentiert ist der LLM-Runner von tinygrad; laut heise funktioniert der Treiber nicht mit Apples MLX. Tiny Corp meldete 18,5 Tok/s für Qwen 3.5 27B auf einem Mac mini mit Radeon RX 7900 XTX — eine Herstellerangabe, kein unabhängiger Benchmark. Plugable testete eine Radeon 9070 und eine GeForce RTX 5070 in einem Thunderbolt-5-Gehäuse an einem M2 MacBook Pro und sah kaum Verbesserung gegenüber der Basis.',
         items: [
-          '**Apple Silicon (M1–M5)**: keine native eGPU-Unterstützung — eine angeschlossene Karte wird erkannt, kann aber keine Arbeit ausführen.',
+          '**Apple Silicon (M1–M6)**: keine native eGPU-Unterstützung — eine angeschlossene Karte wird erkannt, kann aber keine Arbeit ausführen.',
           '**TinyGPU (angekündigt am 1. April 2026)**: Treiber-App von Tiny Corp; AMD RDNA 3+ und NVIDIA Ampere+ über Thunderbolt oder USB4; macOS 13.0+.',
           '**Umfang**: nur Compute — keine Bildausgabe, kein Metal, kein Gaming; Software-Unterstützung nur für tinygrad dokumentiert.',
           '**NVIDIA-Karten**: Das Compiler-Setup braucht Docker Desktop; AMD-Karten laufen nativ.',
@@ -386,10 +384,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Echte Alternativen für GPU-beschleunigtes LLM am Mac',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro (bis 64 GB) — Beste macOS-Option', content: 'Apples Mac mini mit M5 Pro (seit 22. September 2026 erhältlich) startet bei 1.699 $ (US-Preis) und bietet bis zu 64 GB Unified Memory mit 307 GB/s. Die Token-Generierung ist durch die Speicherbandbreite begrenzt: Ein 32B-Q4-Modell von etwa 19–20 GB hat bei dieser Bandbreite eine theoretische Obergrenze von rund 15 Tok/s; reale Werte liegen darunter. Geeignet für 32B-Modelle, die ohne separaten GPU-Rechner in den Speicher passen sollen. Der Basis-Mac-mini M6 (ab 899 $, bis 32 GB, 170 GB/s) passt zu 7B–14B-Modellen.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro (bis 64 GB) — Beste macOS-Option', content: 'Apples Mac mini mit M5 Pro (seit 22. September 2026 erhältlich) startet bei 1.699 $ (US-Preis) und bietet bis zu 64 GB Unified Memory mit 307 GB/s. Die Token-Generierung ist durch die Speicherbandbreite begrenzt: Ein 32B-Q4-Modell von etwa 19–20 GB hat bei dieser Bandbreite eine theoretische Obergrenze von rund 15 Tok/s; reale Werte liegen darunter. Geeignet für 32B-Modelle, die ohne separaten GPU-Rechner in den Speicher passen sollen. Der Basis-Mac-mini M6 (ab 899 $, bis 32 GB; 153 GB/s mit 16 GB, 170 GB/s mit 24 oder 32 GB) passt zu 7B–14B-Modellen.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'OCuLink-Mini-PC + RTX 3090 (Beste GPU/Portable-Kombination)', content: 'Ein Mini-PC mit OCuLink-Anschluss — etwa Minisforum UM890 Pro (Ryzen 9 8945HS, Barebone zum Marktstart 2024 ab 479 $) oder AOOSTAR GEM12+ Pro (Barebone um 359 $ gelistet) — verbindet sich über ein OCuLink-Dock mit einer Desktop-GPU. OCuLink ist nicht hot-swap-fähig: PC vor dem Anschließen ausschalten. Community-Benchmarks mit llama.cpp nennen grob 90–95 Tok/s für ein 8B-Q4_K_M-Modell auf einer RTX 3090; die Quellen weichen ab, Ergebnisse hängen von Kontextlänge und Build ab. Ollama auf dem Mini-PC betreiben und per LAN bereitstellen; das MacBook bleibt Client.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink bei Amazon.de', url: 'https://www.amazon.de/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'OCuLink-Mini-PC + RTX 3090 (Beste Wahl für GPU-Tempo)', content: 'Ein Mini-PC mit OCuLink-Anschluss — etwa Minisforum UM890 Pro (Ryzen 9 8945HS, Barebone zum Marktstart 2024 ab 479 $) oder AOOSTAR GEM12+ Pro (Barebone um 359 $ gelistet) — verbindet sich über ein OCuLink-Dock mit einer Desktop-GPU. OCuLink ist nicht hot-swap-fähig: PC vor dem Anschließen ausschalten. Community-Benchmarks mit llama.cpp nennen grob 90–95 Tok/s für ein 8B-Q4_K_M-Modell auf einer RTX 3090; die Quellen weichen ab, Ergebnisse hängen von Kontextlänge und Build ab. Ollama auf dem Mini-PC betreiben und per LAN bereitstellen; das MacBook bleibt Client.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink bei Amazon.de', url: 'https://www.amazon.de/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro bei Amazon.de', url: 'https://www.amazon.de/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB bei Amazon.de', url: 'https://www.amazon.de/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'TinyGPU-Treiber + eGPU am Apple-Silicon-Mac (experimentell)', content: 'Tiny Corps TinyGPU-Treiber ermöglicht Compute auf AMD-RDNA-3+- und NVIDIA-Ampere+-eGPUs über Thunderbolt oder USB4 ab macOS 13. Er ist nur für tinygrad dokumentiert (Start mit DEV=AMD oder DEV=NV python3 -m tinygrad.llm), NVIDIA-Karten brauchen Docker Desktop, und Plugable sah an einem M2 MacBook Pro kaum Verbesserung gegenüber der Basis. Es ist ein Treiber eines Drittanbieters, keine native Metal-Unterstützung; Kompatibilitätsänderungen mit neuen macOS-Versionen sind zu erwarten. Als Experiment betrachten, nicht als Alltags-Setup.', affiliateLinks: [
@@ -407,7 +405,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Kann ich dem iMac eine externe GPU hinzufügen?', a: 'Nativ nicht bei Apple-Silicon-iMacs — es gelten dieselben Grenzen wie bei MacBooks. Intel-iMacs mit Thunderbolt 3 unterstützten eGPUs unter älteren macOS-Versionen. Für lokale LLMs: Ollama auf einem separaten GPU-Rechner betreiben und per LAN verbinden.' },
           { q: 'Kann ich eine OCuLink-eGPU an einem Mac verwenden?', a: 'Nein. Kein Mac hat einen OCuLink-Anschluss. OCuLink ist für PCs und Mini-PCs gedacht; für einen Mac bleiben eine Thunderbolt- oder USB4-eGPU mit dem experimentellen TinyGPU-Treiber oder ein OCuLink-Mini-PC im LAN.' },
           { q: 'Wird Apple eGPU-Unterstützung für Apple Silicon zurückbringen?', a: 'Unwahrscheinlich. Apples M-Chips integrieren GPU, CPU und Speicher in einem Package — das Designprinzip ist Unified Memory, nicht Erweiterbarkeit —, und Apple hat keine Pläne angekündigt, eGPU-Compute wieder zu unterstützen.' },
-          { q: 'Kann ich eine NVIDIA-GPU für Inferenz nutzen und die Ausgabe an mein MacBook senden?', a: 'Ja — das ist der empfohlene Weg. Ollama auf einem Windows- oder Linux-Rechner mit NVIDIA-GPU betreiben, im LAN freigeben (OLLAMA_HOST=0.0.0.0) und vom MacBook über Open WebUI, Cursor, Continue oder einen anderen OpenAI-kompatiblen Client verbinden. Das MacBook übernimmt die Oberfläche, der NVIDIA-Rechner die Berechnung.' },
+          { q: 'Kann ich eine NVIDIA-GPU für Inferenz nutzen und die Ausgabe an mein MacBook senden?', a: 'Ja — das ist der empfohlene Weg. Ollama auf einem Windows- oder Linux-Rechner mit NVIDIA-GPU betreiben, im LAN freigeben (OLLAMA_HOST=0.0.0.0) und vom MacBook über Open WebUI oder einen anderen OpenAI-kompatiblen Client verbinden. Das MacBook übernimmt die Oberfläche, der NVIDIA-Rechner die Berechnung.' },
         ],
       },
       relatedReading: {
@@ -479,12 +477,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'Kann ich eine NVIDIA-GPU für Inferenz nutzen und die Ausgabe an mein MacBook senden?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Ja — das ist der empfohlene Weg. Ollama auf einem Windows- oder Linux-Rechner mit NVIDIA-GPU betreiben, im LAN freigeben (OLLAMA_HOST=0.0.0.0) und vom MacBook über Open WebUI, Cursor, Continue oder einen anderen OpenAI-kompatiblen Client verbinden. Das MacBook übernimmt die Oberfläche, der NVIDIA-Rechner die Berechnung.',
+            'text': 'Ja — das ist der empfohlene Weg. Ollama auf einem Windows- oder Linux-Rechner mit NVIDIA-GPU betreiben, im LAN freigeben (OLLAMA_HOST=0.0.0.0) und vom MacBook über Open WebUI oder einen anderen OpenAI-kompatiblen Client verbinden. Das MacBook übernimmt die Oberfläche, der NVIDIA-Rechner die Berechnung.',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'eGPU für MacBook und lokale KI: Was 2026 funktioniert', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/de/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'de' },
+    schema: { '@type': 'TechArticle', headline: 'eGPU für MacBook und lokale KI: Was 2026 funktioniert', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/de/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'de' },
   },
 
   fr: {
@@ -492,7 +490,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-fr.webp',
     type: 'how-to',
     title: 'eGPU pour MacBook et IA locale : ce qui marche en 2026',
     seoTitle: 'eGPU MacBook IA locale 2026 — Ce qui fonctionne',
@@ -508,9 +505,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.fr/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink sur Amazon.fr',
+        label: 'AOOSTAR GEM12+ Pro OCuLink sur Amazon.fr',
       },
       {
         url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro',
@@ -546,12 +543,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**Aucune eGPU ne fonctionne nativement sur un MacBook Apple Silicon (M1–M5) : macOS n\'a pas de pilote pour les GPU externes, et Razer indique que son Core X V2 est « not supported by M1 & later Mac devices ». La seule voie est le pilote TinyGPU de Tiny Corp, que Tiny Corp dit approuvé par Apple : il exécute du calcul IA sur des eGPU AMD RDNA 3+ ou NVIDIA Ampere+ via Thunderbolt ou USB4, mais sa documentation ne couvre que tinygrad — pas Ollama, llama.cpp ni MLX. Pour une configuration prise en charge : un Mac mini M5 Pro ou un mini PC OCuLink servi sur votre réseau local.**',
+    leadAnswerBlock: '**Aucune eGPU ne fonctionne nativement sur un MacBook Apple Silicon (M1–M6) : macOS n\'a pas de pilote pour les GPU externes, et Razer indique que son Core X V2 est « not supported by M1 & later Mac devices ». La seule voie est le pilote TinyGPU de Tiny Corp, que Tiny Corp dit approuvé par Apple : il exécute du calcul IA sur des eGPU AMD RDNA 3+ ou NVIDIA Ampere+ via Thunderbolt ou USB4, mais sa documentation ne couvre que tinygrad — pas Ollama, llama.cpp ni MLX. Pour une configuration prise en charge : un Mac mini M5 Pro ou un mini PC OCuLink servi sur votre réseau local.**',
     quickAnswerTop: {
       question: 'Puis-je utiliser une eGPU avec un MacBook pour l\'inférence LLM locale ?',
-      answer: 'Pas nativement. Les Mac Apple Silicon (M1–M5) n\'ont aucun pilote macOS pour les GPU externes. Depuis avril 2026, le pilote TinyGPU de Tiny Corp (calcul uniquement, sans sortie d\'affichage) permet à des GPU AMD RDNA 3+ et NVIDIA Ampere+ d\'exécuter des charges IA via Thunderbolt ou USB4, mais sa documentation ne couvre que tinygrad, et les cartes NVIDIA exigent aussi Docker Desktop. Pour une configuration stable : exécuter Ollama sur un Mac mini M5 Pro ou un mini PC OCuLink et s\'y connecter via le réseau local.',
+      answer: 'Pas nativement. Les Mac Apple Silicon (M1–M6) n\'ont aucun pilote macOS pour les GPU externes. Depuis avril 2026, le pilote TinyGPU de Tiny Corp (calcul uniquement, sans sortie d\'affichage) permet à des GPU AMD RDNA 3+ et NVIDIA Ampere+ d\'exécuter des charges IA via Thunderbolt ou USB4, mais sa documentation ne couvre que tinygrad, et les cartes NVIDIA exigent aussi Docker Desktop. Pour une configuration stable : exécuter Ollama sur un Mac mini M5 Pro ou un mini PC OCuLink et s\'y connecter via le réseau local.',
       bullets: [
-        'MacBook Apple Silicon (M1–M5) : pas de prise en charge native des eGPU ; Razer classe son Core X V2 comme non pris en charge sur les Mac M1 et suivants',
+        'MacBook Apple Silicon (M1–M6) : pas de prise en charge native des eGPU ; Razer classe son Core X V2 comme non pris en charge sur les Mac M1 et suivants',
         'TinyGPU (annoncé le 1er avril 2026) : calcul uniquement, AMD RDNA 3+ ou NVIDIA Ampere+, macOS 13+, pas de sortie d\'affichage',
         'TinyGPU n\'est documenté que pour tinygrad ; Ollama, llama.cpp et MLX ne sont pas documentés comme pris en charge',
         'Les cartes NVIDIA exigent Docker Desktop sur le Mac ; les cartes AMD fonctionnent sans',
@@ -564,7 +561,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Aucun Mac Apple Silicon (M1–M5) ne prend en charge une eGPU nativement ; une carte branchée est détectée mais ne peut exécuter aucun calcul',
+          'Aucun Mac Apple Silicon (M1–M6) ne prend en charge une eGPU nativement ; une carte branchée est détectée mais ne peut exécuter aucun calcul',
           'TinyGPU (Tiny Corp, avril 2026) ajoute le calcul eGPU AMD et NVIDIA dès macOS 13 via Thunderbolt ou USB4 — calcul uniquement, sans affichage, documenté pour tinygrad seul',
           'Les cartes NVIDIA exigent Docker Desktop pour l\'installation de TinyGPU ; les cartes AMD non',
           'Pour une configuration Mac prise en charge : Mac mini M5 Pro (dès 1 699 $, prix US, jusqu\'à 64 Go de mémoire unifiée)',
@@ -586,7 +583,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Sans pilote tiers, un Mac Apple Silicon détecte un GPU externe mais ne peut pas l\'utiliser, selon Plugable. La page du Core X V2 de Razer indique « eGPUs not supported by M1 & later Mac devices ». Le 1er avril 2026, Tiny Corp a annoncé qu\'Apple avait approuvé son pilote TinyGPU pour AMD et NVIDIA. Selon la documentation de tinygrad, TinyGPU exige macOS 13.0 ou plus, un GPU AMD RDNA 3+ ou NVIDIA Ampere+ et un port USB4 ou Thunderbolt ; l\'installation NVIDIA exige en plus Docker Desktop. La charge documentée est le lanceur LLM de tinygrad, et selon heise le pilote ne fonctionne pas avec MLX d\'Apple. Tiny Corp a annoncé 18,5 tok/s pour Qwen 3.5 27B sur un Mac mini avec une Radeon RX 7900 XTX — une donnée du fabricant, pas un benchmark indépendant. Plugable a testé une Radeon 9070 et une GeForce RTX 5070 dans un boîtier Thunderbolt 5 sur un MacBook Pro M2 et a constaté peu d\'amélioration par rapport à la base.',
         items: [
-          '**Apple Silicon (M1–M5)** : pas de prise en charge native des eGPU — une carte branchée est détectée mais ne peut exécuter aucun calcul.',
+          '**Apple Silicon (M1–M6)** : pas de prise en charge native des eGPU — une carte branchée est détectée mais ne peut exécuter aucun calcul.',
           '**TinyGPU (annoncé le 1er avril 2026)** : app de pilote tierce de Tiny Corp ; AMD RDNA 3+ et NVIDIA Ampere+ via Thunderbolt ou USB4 ; macOS 13.0+.',
           '**Périmètre** : calcul uniquement — pas de sortie d\'affichage, pas de Metal, pas de jeu ; prise en charge logicielle documentée pour tinygrad seul.',
           '**Cartes NVIDIA** : la configuration du compilateur exige Docker Desktop ; les cartes AMD fonctionnent nativement.',
@@ -628,10 +625,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Vraies alternatives pour l\'inférence GPU sur Mac',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro (jusqu\'à 64 Go) — Meilleure option macOS', content: 'Le Mac mini M5 Pro d\'Apple (disponible depuis le 22 septembre 2026) démarre à 1 699 $ (prix US) et offre jusqu\'à 64 Go de mémoire unifiée à 307 Go/s. La génération de tokens est limitée par la bande passante mémoire : un modèle 32B Q4 d\'environ 19–20 Go a un plafond théorique proche de 15 tok/s à cette bande passante ; les vitesses réelles sont inférieures. À choisir pour des modèles de classe 32B qui doivent tenir en mémoire sans machine GPU séparée. Le Mac mini M6 de base (dès 899 $, jusqu\'à 32 Go, 170 Go/s) convient aux modèles 7B–14B.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro (jusqu\'à 64 Go) — Meilleure option macOS', content: 'Le Mac mini M5 Pro d\'Apple (disponible depuis le 22 septembre 2026) démarre à 1 699 $ (prix US) et offre jusqu\'à 64 Go de mémoire unifiée à 307 Go/s. La génération de tokens est limitée par la bande passante mémoire : un modèle 32B Q4 d\'environ 19–20 Go a un plafond théorique proche de 15 tok/s à cette bande passante ; les vitesses réelles sont inférieures. À choisir pour des modèles de classe 32B qui doivent tenir en mémoire sans machine GPU séparée. Le Mac mini M6 de base (dès 899 $, jusqu\'à 32 Go ; 153 Go/s avec 16 Go, 170 Go/s avec 24 ou 32 Go) convient aux modèles 7B–14B.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Meilleure combo GPU/portable)', content: 'Un mini PC avec port OCuLink — comme le Minisforum UM890 Pro (Ryzen 9 8945HS, barebone dès 479 $ à son lancement en 2024) ou l\'AOOSTAR GEM12+ Pro (barebone listé autour de 359 $) — se relie à un GPU de bureau via un dock OCuLink. OCuLink ne se branche pas à chaud : éteignez le PC avant de connecter. Des benchmarks communautaires llama.cpp indiquent environ 90–95 tok/s pour un modèle 8B Q4_K_M sur une RTX 3090 ; les sources divergent et les résultats dépendent de la longueur de contexte et de la version. Exécutez Ollama sur le mini PC et servez-le en LAN ; le MacBook reste le client.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink sur Amazon.fr', url: 'https://www.amazon.fr/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Meilleur choix pour la vitesse GPU)', content: 'Un mini PC avec port OCuLink — comme le Minisforum UM890 Pro (Ryzen 9 8945HS, barebone dès 479 $ à son lancement en 2024) ou l\'AOOSTAR GEM12+ Pro (barebone listé autour de 359 $) — se relie à un GPU de bureau via un dock OCuLink. OCuLink ne se branche pas à chaud : éteignez le PC avant de connecter. Des benchmarks communautaires llama.cpp indiquent environ 90–95 tok/s pour un modèle 8B Q4_K_M sur une RTX 3090 ; les sources divergent et les résultats dépendent de la longueur de contexte et de la version. Exécutez Ollama sur le mini PC et servez-le en LAN ; le MacBook reste le client.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink sur Amazon.fr', url: 'https://www.amazon.fr/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro sur Amazon.fr', url: 'https://www.amazon.fr/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB sur Amazon.fr', url: 'https://www.amazon.fr/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'Pilote TinyGPU + eGPU sur Mac Apple Silicon (expérimental)', content: 'Le pilote TinyGPU de Tiny Corp active le calcul sur des eGPU AMD RDNA 3+ et NVIDIA Ampere+ via Thunderbolt ou USB4 sous macOS 13+. Il n\'est documenté que pour tinygrad (lancement avec DEV=AMD ou DEV=NV python3 -m tinygrad.llm), les cartes NVIDIA exigent Docker Desktop, et Plugable a constaté peu d\'amélioration par rapport à la base sur un MacBook Pro M2. C\'est un pilote tiers, pas une prise en charge Metal native ; attendez-vous à des changements de compatibilité au fil de macOS. À traiter comme une expérience, pas comme une configuration quotidienne.', affiliateLinks: [
@@ -649,7 +646,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Puis-je ajouter une GPU externe à un iMac ?', a: 'Pas nativement sur les iMac Apple Silicon — mêmes limites que pour les MacBook. Les iMac Intel avec Thunderbolt 3 géraient les eGPU sous d\'anciennes versions de macOS. Pour les LLM locaux : exécuter Ollama sur une machine GPU séparée et s\'y connecter via le réseau local.' },
           { q: 'Puis-je utiliser une eGPU OCuLink avec un Mac ?', a: 'Non. Aucun Mac n\'a de port OCuLink. OCuLink est conçu pour les PC et mini PC ; pour un Mac, les options sont une eGPU Thunderbolt ou USB4 avec le pilote expérimental TinyGPU, ou un mini PC OCuLink servi en LAN.' },
           { q: 'Apple rétablira-t-il la prise en charge eGPU pour Apple Silicon ?', a: 'Peu probable. Les puces M d\'Apple intègrent GPU, CPU et mémoire dans un seul boîtier — le principe est la mémoire unifiée, pas l\'extensibilité — et Apple n\'a annoncé aucun projet de rétablir le calcul eGPU.' },
-          { q: 'Puis-je utiliser un GPU NVIDIA pour l\'inférence et envoyer le résultat à mon MacBook ?', a: 'Oui — c\'est l\'approche recommandée. Exécutez Ollama sur une machine Windows ou Linux avec GPU NVIDIA, exposez-le sur votre réseau local (OLLAMA_HOST=0.0.0.0) et connectez-vous depuis le MacBook via Open WebUI, Cursor, Continue ou tout client compatible OpenAI. Le MacBook gère l\'interface ; la machine NVIDIA fait le calcul.' },
+          { q: 'Puis-je utiliser un GPU NVIDIA pour l\'inférence et envoyer le résultat à mon MacBook ?', a: 'Oui — c\'est l\'approche recommandée. Exécutez Ollama sur une machine Windows ou Linux avec GPU NVIDIA, exposez-le sur votre réseau local (OLLAMA_HOST=0.0.0.0) et connectez-vous depuis le MacBook via Open WebUI ou tout client compatible OpenAI. Le MacBook gère l\'interface ; la machine NVIDIA fait le calcul.' },
         ],
       },
       relatedReading: {
@@ -721,12 +718,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'Puis-je utiliser un GPU NVIDIA pour l\'inférence et envoyer le résultat à mon MacBook ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Oui — c\'est l\'approche recommandée. Exécutez Ollama sur une machine Windows ou Linux avec GPU NVIDIA, exposez-le sur votre réseau local (OLLAMA_HOST=0.0.0.0) et connectez-vous depuis le MacBook via Open WebUI, Cursor, Continue ou tout client compatible OpenAI. Le MacBook gère l\'interface ; la machine NVIDIA fait le calcul.',
+            'text': 'Oui — c\'est l\'approche recommandée. Exécutez Ollama sur une machine Windows ou Linux avec GPU NVIDIA, exposez-le sur votre réseau local (OLLAMA_HOST=0.0.0.0) et connectez-vous depuis le MacBook via Open WebUI ou tout client compatible OpenAI. Le MacBook gère l\'interface ; la machine NVIDIA fait le calcul.',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'eGPU pour MacBook et IA locale : ce qui marche en 2026', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'fr' },
+    schema: { '@type': 'TechArticle', headline: 'eGPU pour MacBook et IA locale : ce qui marche en 2026', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/fr/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'fr' },
   },
 
   ja: {
@@ -734,7 +731,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-ja.webp',
     type: 'how-to',
     title: 'MacBook eGPUとローカルAI：2026年に動作するもの',
     seoTitle: 'MacBook eGPU ローカルLLM 2026—代替案と解説',
@@ -750,9 +746,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.co.jp/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink（Amazon.co.jp）',
+        label: 'AOOSTAR GEM12+ Pro OCuLink（Amazon.co.jp）',
       },
       {
         url: 'https://www.amazon.co.jp/s?k=Minisforum+UM890+Pro',
@@ -788,12 +784,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**Apple Silicon搭載MacBook（M1〜M5）では、eGPUはネイティブに動作しません。macOSには外部GPU用ドライバがなく、RazerもCore X V2を「not supported by M1 & later Mac devices」としています。唯一の経路はTiny CorpのTinyGPUドライバ（Tiny Corpによれば、Appleが承認済み）で、ThunderboltまたはUSB4経由でAMD RDNA 3以降／NVIDIA Ampere以降のeGPUでAI計算を実行できますが、ドキュメントがあるのはtinygradのみで、Ollama・llama.cpp・MLXは対象外です。サポートされる構成としては、Mac mini M5 Proか、LAN経由で提供するOCuLinkミニPCを使います。**',
+    leadAnswerBlock: '**Apple Silicon搭載MacBook（M1〜M6）では、eGPUはネイティブに動作しません。macOSには外部GPU用ドライバがなく、RazerもCore X V2を「not supported by M1 & later Mac devices」としています。唯一の経路はTiny CorpのTinyGPUドライバ（Tiny Corpによれば、Appleが承認済み）で、ThunderboltまたはUSB4経由でAMD RDNA 3以降／NVIDIA Ampere以降のeGPUでAI計算を実行できますが、ドキュメントがあるのはtinygradのみで、Ollama・llama.cpp・MLXは対象外です。サポートされる構成としては、Mac mini M5 Proか、LAN経由で提供するOCuLinkミニPCを使います。**',
     quickAnswerTop: {
       question: 'MacBookでローカルLLM推論にeGPUを使えますか？',
-      answer: 'ネイティブでは使えません。Apple SiliconのMac（M1〜M5）には外部GPU用のmacOSドライバがありません。2026年4月以降、Tiny CorpのTinyGPUドライバ（計算専用、映像出力なし）により、AMD RDNA 3以降とNVIDIA Ampere以降のGPUでThunderboltまたはUSB4経由のAIワークロードが可能になりましたが、ドキュメントがあるのはtinygradのみで、NVIDIAカードにはDocker Desktopも必要です。安定した構成にするなら、Mac mini M5 ProまたはOCuLinkミニPCでOllamaを動かし、LAN経由で接続してください。',
+      answer: 'ネイティブでは使えません。Apple SiliconのMac（M1〜M6）には外部GPU用のmacOSドライバがありません。2026年4月以降、Tiny CorpのTinyGPUドライバ（計算専用、映像出力なし）により、AMD RDNA 3以降とNVIDIA Ampere以降のGPUでThunderboltまたはUSB4経由のAIワークロードが可能になりましたが、ドキュメントがあるのはtinygradのみで、NVIDIAカードにはDocker Desktopも必要です。安定した構成にするなら、Mac mini M5 ProまたはOCuLinkミニPCでOllamaを動かし、LAN経由で接続してください。',
       bullets: [
-        'Apple Silicon搭載MacBook（M1〜M5）：eGPUのネイティブ対応なし。RazerはCore X V2をM1以降のMacで非対応と記載',
+        'Apple Silicon搭載MacBook（M1〜M6）：eGPUのネイティブ対応なし。RazerはCore X V2をM1以降のMacで非対応と記載',
         'TinyGPU（2026年4月1日発表）：計算専用、AMD RDNA 3以降またはNVIDIA Ampere以降、macOS 13以降、映像出力なし',
         'TinyGPUのドキュメントはtinygradのみ。Ollama・llama.cpp・MLXは対応として記載されていません',
         'NVIDIAカードはMacにDocker Desktopが必要。AMDカードは不要',
@@ -806,7 +802,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Apple SiliconのMac（M1〜M5）はeGPUをネイティブにサポートしません。接続したカードは認識されますが、処理は実行できません',
+          'Apple SiliconのMac（M1〜M6）はeGPUをネイティブにサポートしません。接続したカードは認識されますが、処理は実行できません',
           'TinyGPU（Tiny Corp、2026年4月）はmacOS 13以降でThunderboltまたはUSB4経由のAMD／NVIDIA eGPU計算を追加します。計算専用で映像出力なし、ドキュメントはtinygradのみ',
           'TinyGPUのセットアップでNVIDIAカードにはDocker Desktopが必要。AMDカードは不要',
           'サポートされるMac構成：Mac mini M5 Pro（米国価格1,699ドルから、最大64GBユニファイドメモリ）',
@@ -828,7 +824,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Plugableによれば、サードパーティ製ドライバがない場合、Apple SiliconのMacは外部GPUを認識しても使用できません。RazerのCore X V2のページには「eGPUs not supported by M1 & later Mac devices」とあります。2026年4月1日、Tiny CorpはAppleがAMDおよびNVIDIA向けTinyGPUドライバを承認したと発表しました。tinygradのドキュメントによると、TinyGPUにはmacOS 13.0以降、AMD RDNA 3以降またはNVIDIA Ampere以降のGPU、USB4またはThunderboltポートが必要で、NVIDIAのセットアップにはDocker Desktopも必要です。ドキュメントにあるのはtinygradのLLMランナーで、heiseによればAppleのMLXでは動作しません。Tiny CorpはMac miniとRadeon RX 7900 XTXでQwen 3.5 27Bが18.5 tok/sと報告していますが、これはメーカー報告の数値であり独立したベンチマークではありません。PlugableはM2 MacBook ProでRadeon 9070とGeForce RTX 5070をThunderbolt 5筐体でテストし、ベースラインからの改善は小さいとしています。',
         items: [
-          '**Apple Silicon（M1〜M5）**：eGPUのネイティブ対応なし。接続したカードは認識されるが処理は実行できない。',
+          '**Apple Silicon（M1〜M6）**：eGPUのネイティブ対応なし。接続したカードは認識されるが処理は実行できない。',
           '**TinyGPU（2026年4月1日発表）**：Tiny Corp製のサードパーティ製ドライバアプリ。ThunderboltまたはUSB4経由でAMD RDNA 3以降とNVIDIA Ampere以降に対応、macOS 13.0以降。',
           '**対象範囲**：計算専用。映像出力なし、Metalなし、ゲーム不可。ソフトウェア対応はtinygradのみ記載。',
           '**NVIDIAカード**：コンパイラのセットアップにDocker Desktopが必要。AMDカードはネイティブ動作。',
@@ -870,10 +866,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Mac上のGPU推論のための実際の代替案',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro（最大64GB）——最良のmacOS選択肢', content: 'AppleのMac mini M5 Pro（2026年9月22日発売）は米国価格1,699ドルからで、最大64GBのユニファイドメモリ（307GB/s）を搭載します。トークン生成はメモリ帯域に制約され、約19〜20GBの32B Q4モデルは、この帯域での理論上限が約15 tok/sです。実測はこれより低くなります。別のGPUマシンなしで32Bクラスのモデルをメモリに載せたい場合に適します。ベースのMac mini M6（899ドルから、最大32GB、170GB/s）は7B〜14Bモデル向けです。', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro（最大64GB）——最良のmacOS選択肢', content: 'AppleのMac mini M5 Pro（2026年9月22日発売）は米国価格1,699ドルからで、最大64GBのユニファイドメモリ（307GB/s）を搭載します。トークン生成はメモリ帯域に制約され、約19〜20GBの32B Q4モデルは、この帯域での理論上限が約15 tok/sです。実測はこれより低くなります。別のGPUマシンなしで32Bクラスのモデルをメモリに載せたい場合に適します。ベースのMac mini M6（899ドルから、最大32GB。帯域は16GBで153GB/s、24GBと32GBで170GB/s）は7B〜14Bモデル向けです。', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'OCuLinkミニPC + RTX 3090（最良のGPU／ポータブル構成）', content: 'OCuLinkポート付きミニPC（例：Minisforum UM890 Pro＝Ryzen 9 8945HS、2024年発売時のベアボーンは479ドルから。AOOSTAR GEM12+ Pro＝ベアボーン約359ドルで掲載）を、OCuLinkドック経由でデスクトップ用GPUに接続します。OCuLinkはホットスワップ不可なので、接続前にPCの電源を切ってください。コミュニティのllama.cppベンチマークでは、RTX 3090で8B Q4_K_Mモデルがおおよそ90〜95 tok/sと報告されていますが、情報源により差があり、コンテキスト長やビルドに依存します。ミニPCでOllamaを動かしLANで提供し、MacBookはクライアントのままにします。', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'OCuLinkミニPC + RTX 3090（GPU速度重視の最良構成）', content: 'OCuLinkポート付きミニPC（例：Minisforum UM890 Pro＝Ryzen 9 8945HS、2024年発売時のベアボーンは479ドルから。AOOSTAR GEM12+ Pro＝ベアボーン約359ドルで掲載）を、OCuLinkドック経由でデスクトップ用GPUに接続します。OCuLinkはホットスワップ不可なので、接続前にPCの電源を切ってください。コミュニティのllama.cppベンチマークでは、RTX 3090で8B Q4_K_Mモデルがおおよそ90〜95 tok/sと報告されていますが、情報源により差があり、コンテキスト長やビルドに依存します。ミニPCでOllamaを動かしLANで提供し、MacBookはクライアントのままにします。', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB（Amazon.co.jp）', url: 'https://www.amazon.co.jp/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'TinyGPUドライバ + Apple Silicon MacのeGPU（実験的）', content: 'Tiny CorpのTinyGPUドライバは、macOS 13以降でThunderboltまたはUSB4経由のAMD RDNA 3以降／NVIDIA Ampere以降のeGPUでの計算を可能にします。ドキュメントがあるのはtinygradのみ（DEV=AMDまたはDEV=NV python3 -m tinygrad.llmで実行）で、NVIDIAカードにはDocker Desktopが必要です。PlugableはM2 MacBook Proでベースラインからの改善は小さいと報告しています。サードパーティ製ドライバでありAppleネイティブのMetal対応ではないため、macOSの更新に伴う互換性の変化が起こり得ます。日常用ではなく実験として扱ってください。', affiliateLinks: [
@@ -891,7 +887,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'iMacに外付けGPUを追加できますか？', a: 'Apple SiliconのiMacではネイティブには追加できません。制限はMacBookと同じです。Thunderbolt 3搭載のIntel iMacは古いmacOSでeGPUをサポートしていました。ローカルLLMなら、別のGPUマシンでOllamaを動かしLAN経由で接続してください。' },
           { q: 'MacでOCuLink eGPUを使えますか？', a: '使えません。OCuLinkポートを持つMacはありません。OCuLinkはPCやミニPC向けです。Macでは、実験的なTinyGPUドライバを使うThunderboltまたはUSB4のeGPUか、LANで提供するOCuLinkミニPCが選択肢になります。' },
           { q: 'AppleはApple SiliconにeGPUサポートを復活させますか？', a: '可能性は低いです。AppleのMシリーズチップはGPU・CPU・メモリを1つのパッケージに統合しており、設計思想は拡張性ではなくユニファイドメモリです。AppleはeGPU計算サポートを復活させる計画を発表していません。' },
-          { q: 'NVIDIA GPUで推論し、出力をMacBookに渡せますか？', a: 'はい。これが推奨の方法です。NVIDIA GPU搭載のWindowsまたはLinuxマシンでOllamaを動かし、LANに公開（OLLAMA_HOST=0.0.0.0）して、MacBookからOpen WebUI、Cursor、Continue、またはOpenAI互換クライアント経由で接続します。MacBookがUIを担当し、NVIDIAマシンが計算を担当します。' },
+          { q: 'NVIDIA GPUで推論し、出力をMacBookに渡せますか？', a: 'はい。これが推奨の方法です。NVIDIA GPU搭載のWindowsまたはLinuxマシンでOllamaを動かし、LANに公開（OLLAMA_HOST=0.0.0.0）して、MacBookからOpen WebUIまたはOpenAI互換クライアント経由で接続します。MacBookがUIを担当し、NVIDIAマシンが計算を担当します。' },
         ],
       },
       relatedReading: {
@@ -963,12 +959,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'NVIDIA GPUで推論し、出力をMacBookに渡せますか？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'はい。これが推奨の方法です。NVIDIA GPU搭載のWindowsまたはLinuxマシンでOllamaを動かし、LANに公開（OLLAMA_HOST=0.0.0.0）して、MacBookからOpen WebUI、Cursor、Continue、またはOpenAI互換クライアント経由で接続します。MacBookがUIを担当し、NVIDIAマシンが計算を担当します。',
+            'text': 'はい。これが推奨の方法です。NVIDIA GPU搭載のWindowsまたはLinuxマシンでOllamaを動かし、LANに公開（OLLAMA_HOST=0.0.0.0）して、MacBookからOpen WebUIまたはOpenAI互換クライアント経由で接続します。MacBookがUIを担当し、NVIDIAマシンが計算を担当します。',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'MacBook eGPUとローカルAI：2026年に動作するもの', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'ja' },
+    schema: { '@type': 'TechArticle', headline: 'MacBook eGPUとローカルAI：2026年に動作するもの', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/ja/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'ja' },
   },
 
   zh: {
@@ -976,7 +972,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-zh.webp',
     type: 'how-to',
     title: 'MacBook eGPU与本地AI：2026年什么有效',
     seoTitle: 'MacBook eGPU本地LLM 2026——替代方案详解',
@@ -992,9 +987,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://search.jd.com/Search?keyword=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink（京东）',
+        label: 'AOOSTAR GEM12+ Pro OCuLink（京东）',
       },
       {
         url: 'https://search.jd.com/Search?keyword=Minisforum+UM890+Pro',
@@ -1030,12 +1025,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**搭载Apple Silicon的MacBook（M1–M5）无法原生使用eGPU：macOS没有外置GPU驱动，Razer也注明Core X V2“not supported by M1 & later Mac devices”。唯一途径是Tiny Corp的TinyGPU驱动（Tiny Corp称已获Apple批准），可通过Thunderbolt或USB4让AMD RDNA 3+或NVIDIA Ampere+ eGPU运行AI计算，但其文档仅涵盖tinygrad，不包括Ollama、llama.cpp或MLX。要获得受支持的方案，请使用Mac mini M5 Pro，或通过局域网提供服务的OCuLink迷你PC。**',
+    leadAnswerBlock: '**搭载Apple Silicon的MacBook（M1–M6）无法原生使用eGPU：macOS没有外置GPU驱动，Razer也注明Core X V2“not supported by M1 & later Mac devices”。唯一途径是Tiny Corp的TinyGPU驱动（Tiny Corp称已获Apple批准），可通过Thunderbolt或USB4让AMD RDNA 3+或NVIDIA Ampere+ eGPU运行AI计算，但其文档仅涵盖tinygrad，不包括Ollama、llama.cpp或MLX。要获得受支持的方案，请使用Mac mini M5 Pro，或通过局域网提供服务的OCuLink迷你PC。**',
     quickAnswerTop: {
       question: '我可以在MacBook上用eGPU做本地LLM推理吗？',
-      answer: '不能原生使用。Apple Silicon Mac（M1–M5）没有适用于外置GPU的macOS驱动。自2026年4月起，Tiny Corp的TinyGPU驱动（仅计算，无显示输出）让AMD RDNA 3+和NVIDIA Ampere+ GPU可通过Thunderbolt或USB4运行AI负载，但其文档仅涵盖tinygrad，NVIDIA显卡还需要Docker Desktop。想要稳定方案，请在Mac mini M5 Pro或OCuLink迷你PC上运行Ollama，再通过局域网连接。',
+      answer: '不能原生使用。Apple Silicon Mac（M1–M6）没有适用于外置GPU的macOS驱动。自2026年4月起，Tiny Corp的TinyGPU驱动（仅计算，无显示输出）让AMD RDNA 3+和NVIDIA Ampere+ GPU可通过Thunderbolt或USB4运行AI负载，但其文档仅涵盖tinygrad，NVIDIA显卡还需要Docker Desktop。想要稳定方案，请在Mac mini M5 Pro或OCuLink迷你PC上运行Ollama，再通过局域网连接。',
       bullets: [
-        'Apple Silicon MacBook（M1–M5）：无原生eGPU支持；Razer注明Core X V2不支持M1及更新的Mac',
+        'Apple Silicon MacBook（M1–M6）：无原生eGPU支持；Razer注明Core X V2不支持M1及更新的Mac',
         'TinyGPU（2026年4月1日发布）：仅计算，AMD RDNA 3+或NVIDIA Ampere+，macOS 13+，无显示输出',
         'TinyGPU仅有tinygrad文档；Ollama、llama.cpp和MLX未被列为受支持',
         'NVIDIA显卡需要在Mac上安装Docker Desktop；AMD显卡不需要',
@@ -1048,7 +1043,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          '没有任何Apple Silicon Mac（M1–M5）原生支持eGPU；接入的显卡能被识别，但无法执行任务',
+          '没有任何Apple Silicon Mac（M1–M6）原生支持eGPU；接入的显卡能被识别，但无法执行任务',
           'TinyGPU（Tiny Corp，2026年4月）在macOS 13+上通过Thunderbolt或USB4增加了AMD和NVIDIA eGPU计算——仅计算、无显示输出、仅有tinygrad文档',
           '设置TinyGPU时NVIDIA显卡需要Docker Desktop；AMD显卡不需要',
           '受支持的Mac方案：Mac mini M5 Pro（美国售价1,699美元起，最高64GB统一内存）',
@@ -1070,7 +1065,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: '据Plugable称，没有第三方驱动时，Apple Silicon Mac能检测到外置GPU，但无法使用。Razer的Core X V2页面注明“eGPUs not supported by M1 & later Mac devices”。2026年4月1日，Tiny Corp宣布Apple已批准其面向AMD和NVIDIA的TinyGPU驱动。根据tinygrad文档，TinyGPU需要macOS 13.0或更高版本、AMD RDNA 3+或NVIDIA Ampere+ GPU以及USB4或Thunderbolt接口；NVIDIA的设置还需要Docker Desktop。文档记录的负载是tinygrad的LLM运行器，heise报道其不适用于Apple的MLX。Tiny Corp报告在配备Radeon RX 7900 XTX的Mac mini上Qwen 3.5 27B达到18.5 tok/s——这是厂商自报数据，不是独立基准测试。Plugable在M2 MacBook Pro上用Thunderbolt 5外壳测试了Radeon 9070和GeForce RTX 5070，发现相比基线提升很小。',
         items: [
-          '**Apple Silicon（M1–M5）**：无原生eGPU支持——接入的显卡能被识别，但无法执行任务。',
+          '**Apple Silicon（M1–M6）**：无原生eGPU支持——接入的显卡能被识别，但无法执行任务。',
           '**TinyGPU（2026年4月1日发布）**：Tiny Corp的第三方驱动应用；通过Thunderbolt或USB4支持AMD RDNA 3+和NVIDIA Ampere+；macOS 13.0+。',
           '**适用范围**：仅计算——无显示输出、无Metal、不能玩游戏；软件支持仅有tinygrad文档。',
           '**NVIDIA显卡**：编译器设置需要Docker Desktop；AMD显卡可原生运行。',
@@ -1112,10 +1107,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Mac上GPU推理的真实替代方案',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro（最高64GB）——最佳macOS选择', content: 'Apple的Mac mini M5 Pro（2026年9月22日起发售）美国售价1,699美元起，最高提供64GB统一内存，带宽307GB/s。token生成受内存带宽限制：约19–20GB的32B Q4模型在该带宽下理论上限约为15 tok/s，实际速度更低。适合需要在不借助独立GPU机器的情况下把32B级模型装进内存的场景。基础款Mac mini M6（899美元起，最高32GB，170GB/s）适合7B–14B模型。', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro（最高64GB）——最佳macOS选择', content: 'Apple的Mac mini M5 Pro（2026年9月22日起发售）美国售价1,699美元起，最高提供64GB统一内存，带宽307GB/s。token生成受内存带宽限制：约19–20GB的32B Q4模型在该带宽下理论上限约为15 tok/s，实际速度更低。适合需要在不借助独立GPU机器的情况下把32B级模型装进内存的场景。基础款Mac mini M6（899美元起，最高32GB；16GB 版为 153GB/s，24GB/32GB 版为 170GB/s）适合7B–14B模型。', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro（京东）', url: 'https://search.jd.com/Search?keyword=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'OCuLink迷你PC + RTX 3090（最佳GPU/便携组合）', content: '带OCuLink接口的迷你PC——例如Minisforum UM890 Pro（Ryzen 9 8945HS，2024年上市时准系统479美元起）或AOOSTAR GEM12+ Pro（准系统标价约359美元）——通过OCuLink扩展坞连接台式GPU。OCuLink不支持热插拔：连接前请先关机。社区llama.cpp基准测试报告RTX 3090上8B Q4_K_M模型约为90–95 tok/s；不同来源之间有出入，结果取决于上下文长度和构建版本。在迷你PC上运行Ollama并通过局域网提供服务；MacBook继续作为客户端。', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink（京东）', url: 'https://search.jd.com/Search?keyword=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'OCuLink迷你PC + RTX 3090（GPU速度首选）', content: '带OCuLink接口的迷你PC——例如Minisforum UM890 Pro（Ryzen 9 8945HS，2024年上市时准系统479美元起）或AOOSTAR GEM12+ Pro（准系统标价约359美元）——通过OCuLink扩展坞连接台式GPU。OCuLink不支持热插拔：连接前请先关机。社区llama.cpp基准测试报告RTX 3090上8B Q4_K_M模型约为90–95 tok/s；不同来源之间有出入，结果取决于上下文长度和构建版本。在迷你PC上运行Ollama并通过局域网提供服务；MacBook继续作为客户端。', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink（京东）', url: 'https://search.jd.com/Search?keyword=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro（京东）', url: 'https://search.jd.com/Search?keyword=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB（京东）', url: 'https://search.jd.com/Search?keyword=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'TinyGPU驱动 + Apple Silicon Mac上的eGPU（实验性）', content: 'Tiny Corp的TinyGPU驱动可在macOS 13+上通过Thunderbolt或USB4启用AMD RDNA 3+和NVIDIA Ampere+ eGPU的计算。它仅有tinygrad文档（运行DEV=AMD或DEV=NV python3 -m tinygrad.llm），NVIDIA显卡需要Docker Desktop，Plugable在M2 MacBook Pro上发现相比基线提升很小。这是第三方驱动，不是Apple原生Metal支持；随着macOS演进，预计会出现兼容性变化。请把它当作实验，而不是日常方案。', affiliateLinks: [
@@ -1133,7 +1128,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '我能给iMac添加外置GPU吗？', a: 'Apple Silicon iMac上无法原生添加——限制与MacBook相同。配备Thunderbolt 3的Intel iMac在较旧的macOS版本上支持eGPU。对本地LLM而言：在独立的GPU机器上运行Ollama，再通过局域网连接。' },
           { q: 'OCuLink eGPU能用在Mac上吗？', a: '不能。没有任何Mac带OCuLink接口。OCuLink是为PC和迷你PC设计的；对Mac来说，可选方案是搭配实验性TinyGPU驱动的Thunderbolt或USB4 eGPU，或通过局域网提供服务的OCuLink迷你PC。' },
           { q: 'Apple会为Apple Silicon恢复eGPU支持吗？', a: '不太可能。Apple的M系列芯片把GPU、CPU和内存集成在一个封装中——设计理念是统一内存，而不是可扩展性——Apple也没有宣布恢复eGPU计算支持的计划。' },
-          { q: '我能用NVIDIA GPU做推理，再把输出传给MacBook吗？', a: '可以——这是推荐做法。在带NVIDIA GPU的Windows或Linux机器上运行Ollama，在局域网中开放（OLLAMA_HOST=0.0.0.0），然后从MacBook通过Open WebUI、Cursor、Continue或任何兼容OpenAI的客户端连接。MacBook负责界面，NVIDIA机器负责计算。' },
+          { q: '我能用NVIDIA GPU做推理，再把输出传给MacBook吗？', a: '可以——这是推荐做法。在带NVIDIA GPU的Windows或Linux机器上运行Ollama，在局域网中开放（OLLAMA_HOST=0.0.0.0），然后从MacBook通过Open WebUI或任何兼容OpenAI的客户端连接。MacBook负责界面，NVIDIA机器负责计算。' },
         ],
       },
       relatedReading: {
@@ -1205,12 +1200,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': '我能用NVIDIA GPU做推理，再把输出传给MacBook吗？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '可以——这是推荐做法。在带NVIDIA GPU的Windows或Linux机器上运行Ollama，在局域网中开放（OLLAMA_HOST=0.0.0.0），然后从MacBook通过Open WebUI、Cursor、Continue或任何兼容OpenAI的客户端连接。MacBook负责界面，NVIDIA机器负责计算。',
+            'text': '可以——这是推荐做法。在带NVIDIA GPU的Windows或Linux机器上运行Ollama，在局域网中开放（OLLAMA_HOST=0.0.0.0），然后从MacBook通过Open WebUI或任何兼容OpenAI的客户端连接。MacBook负责界面，NVIDIA机器负责计算。',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'MacBook eGPU与本地AI：2026年什么有效', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'zh' },
+    schema: { '@type': 'TechArticle', headline: 'MacBook eGPU与本地AI：2026年什么有效', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/zh/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'zh' },
   },
 
   es: {
@@ -1218,7 +1213,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-es.webp',
     type: 'how-to',
     title: 'eGPU para MacBook e IA local: qué funciona en 2026',
     seoTitle: 'eGPU MacBook IA local 2026 — Alternativas',
@@ -1234,9 +1228,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.es/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink en Amazon.es',
+        label: 'AOOSTAR GEM12+ Pro OCuLink en Amazon.es',
       },
       {
         url: 'https://www.amazon.es/s?k=Minisforum+UM890+Pro',
@@ -1272,12 +1266,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**Ninguna eGPU funciona de forma nativa en un MacBook Apple Silicon (M1–M5): macOS no tiene controlador para GPU externas, y Razer indica que su Core X V2 es «not supported by M1 & later Mac devices». La única vía es el controlador TinyGPU de Tiny Corp, que según Tiny Corp Apple aprobó: ejecuta cómputo de IA en eGPU AMD RDNA 3+ o NVIDIA Ampere+ por Thunderbolt o USB4, pero su documentación solo cubre tinygrad — no Ollama, llama.cpp ni MLX. Para una configuración compatible: un Mac mini M5 Pro o un mini PC OCuLink servido por tu red local.**',
+    leadAnswerBlock: '**Ninguna eGPU funciona de forma nativa en un MacBook Apple Silicon (M1–M6): macOS no tiene controlador para GPU externas, y Razer indica que su Core X V2 es «not supported by M1 & later Mac devices». La única vía es el controlador TinyGPU de Tiny Corp, que según Tiny Corp Apple aprobó: ejecuta cómputo de IA en eGPU AMD RDNA 3+ o NVIDIA Ampere+ por Thunderbolt o USB4, pero su documentación solo cubre tinygrad — no Ollama, llama.cpp ni MLX. Para una configuración compatible: un Mac mini M5 Pro o un mini PC OCuLink servido por tu red local.**',
     quickAnswerTop: {
       question: '¿Puedo usar una eGPU con un MacBook para inferencia local de LLM?',
-      answer: 'No de forma nativa. Los Mac Apple Silicon (M1–M5) no tienen controlador de macOS para GPU externas. Desde abril de 2026, el controlador TinyGPU de Tiny Corp (solo cómputo, sin salida de vídeo) permite que GPU AMD RDNA 3+ y NVIDIA Ampere+ ejecuten cargas de IA por Thunderbolt o USB4, pero su documentación solo cubre tinygrad, y las tarjetas NVIDIA además requieren Docker Desktop. Para una configuración estable: ejecuta Ollama en un Mac mini M5 Pro o un mini PC OCuLink y conéctate por LAN.',
+      answer: 'No de forma nativa. Los Mac Apple Silicon (M1–M6) no tienen controlador de macOS para GPU externas. Desde abril de 2026, el controlador TinyGPU de Tiny Corp (solo cómputo, sin salida de vídeo) permite que GPU AMD RDNA 3+ y NVIDIA Ampere+ ejecuten cargas de IA por Thunderbolt o USB4, pero su documentación solo cubre tinygrad, y las tarjetas NVIDIA además requieren Docker Desktop. Para una configuración estable: ejecuta Ollama en un Mac mini M5 Pro o un mini PC OCuLink y conéctate por LAN.',
       bullets: [
-        'MacBook Apple Silicon (M1–M5): sin compatibilidad nativa con eGPU; Razer indica que su Core X V2 no es compatible con Mac M1 y posteriores',
+        'MacBook Apple Silicon (M1–M6): sin compatibilidad nativa con eGPU; Razer indica que su Core X V2 no es compatible con Mac M1 y posteriores',
         'TinyGPU (anunciado el 1 de abril de 2026): solo cómputo, AMD RDNA 3+ o NVIDIA Ampere+, macOS 13+, sin salida de vídeo',
         'TinyGPU solo está documentado para tinygrad; Ollama, llama.cpp y MLX no figuran como compatibles',
         'Las tarjetas NVIDIA necesitan Docker Desktop en el Mac; las AMD funcionan sin él',
@@ -1290,7 +1284,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Ningún Mac Apple Silicon (M1–M5) admite una eGPU de forma nativa; una tarjeta conectada se detecta pero no puede ejecutar trabajo',
+          'Ningún Mac Apple Silicon (M1–M6) admite una eGPU de forma nativa; una tarjeta conectada se detecta pero no puede ejecutar trabajo',
           'TinyGPU (Tiny Corp, abril de 2026) añade cómputo eGPU AMD y NVIDIA desde macOS 13 por Thunderbolt o USB4 — solo cómputo, sin vídeo, documentado solo para tinygrad',
           'Las tarjetas NVIDIA necesitan Docker Desktop para configurar TinyGPU; las AMD no',
           'Para una configuración Mac compatible: Mac mini M5 Pro (desde 1699 $, precio EE. UU., hasta 64 GB de memoria unificada)',
@@ -1312,7 +1306,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Sin un controlador de terceros, un Mac Apple Silicon detecta una GPU externa pero no puede usarla, según Plugable. La página del Core X V2 de Razer indica «eGPUs not supported by M1 & later Mac devices». El 1 de abril de 2026, Tiny Corp anunció que Apple había aprobado su controlador TinyGPU para AMD y NVIDIA. Según la documentación de tinygrad, TinyGPU requiere macOS 13.0 o posterior, una GPU AMD RDNA 3+ o NVIDIA Ampere+ y un puerto USB4 o Thunderbolt; la configuración NVIDIA requiere además Docker Desktop. La carga documentada es el ejecutor de LLM de tinygrad, y según heise no funciona con MLX de Apple. Tiny Corp informó de 18,5 tok/s para Qwen 3.5 27B en un Mac mini con una Radeon RX 7900 XTX — un dato del fabricante, no un benchmark independiente. Plugable probó una Radeon 9070 y una GeForce RTX 5070 en una carcasa Thunderbolt 5 con un MacBook Pro M2 y vio poca mejora sobre la base.',
         items: [
-          '**Apple Silicon (M1–M5)**: sin compatibilidad nativa con eGPU — una tarjeta conectada se detecta pero no puede ejecutar trabajo.',
+          '**Apple Silicon (M1–M6)**: sin compatibilidad nativa con eGPU — una tarjeta conectada se detecta pero no puede ejecutar trabajo.',
           '**TinyGPU (anunciado el 1 de abril de 2026)**: app de controlador de terceros de Tiny Corp; AMD RDNA 3+ y NVIDIA Ampere+ por Thunderbolt o USB4; macOS 13.0+.',
           '**Alcance**: solo cómputo — sin salida de vídeo, sin Metal, sin juegos; compatibilidad de software documentada solo para tinygrad.',
           '**Tarjetas NVIDIA**: la configuración del compilador requiere Docker Desktop; las AMD funcionan de forma nativa.',
@@ -1354,10 +1348,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Alternativas reales: qué hacer en su lugar',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro (hasta 64 GB) — Mejor opción macOS', content: 'El Mac mini con M5 Pro de Apple (disponible desde el 22 de septiembre de 2026) parte de 1699 $ (precio EE. UU.) y ofrece hasta 64 GB de memoria unificada a 307 GB/s. La generación de tokens está limitada por el ancho de banda de memoria: un modelo 32B Q4 de unos 19–20 GB tiene un techo teórico cercano a 15 tok/s con ese ancho de banda; las velocidades reales son menores. Elígelo para modelos de clase 32B que deban caber en memoria sin una máquina GPU aparte. El Mac mini M6 base (desde 899 $, hasta 32 GB, 170 GB/s) sirve para modelos 7B–14B.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro (hasta 64 GB) — Mejor opción macOS', content: 'El Mac mini con M5 Pro de Apple (disponible desde el 22 de septiembre de 2026) parte de 1699 $ (precio EE. UU.) y ofrece hasta 64 GB de memoria unificada a 307 GB/s. La generación de tokens está limitada por el ancho de banda de memoria: un modelo 32B Q4 de unos 19–20 GB tiene un techo teórico cercano a 15 tok/s con ese ancho de banda; las velocidades reales son menores. Elígelo para modelos de clase 32B que deban caber en memoria sin una máquina GPU aparte. El Mac mini M6 base (desde 899 $, hasta 32 GB; 153 GB/s con 16 GB, 170 GB/s con 24 o 32 GB) sirve para modelos 7B–14B.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro en Amazon.es', url: 'https://www.amazon.es/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Mejor combo GPU/portátil)', content: 'Un mini PC con puerto OCuLink — como el Minisforum UM890 Pro (Ryzen 9 8945HS, barebone desde 479 $ en su lanzamiento de 2024) o el AOOSTAR GEM12+ Pro (barebone listado en torno a 359 $) — se conecta a una GPU de sobremesa mediante un dock OCuLink. OCuLink no admite conexión en caliente: apaga el PC antes de conectar. Benchmarks de la comunidad con llama.cpp indican aproximadamente 90–95 tok/s para un modelo 8B Q4_K_M en una RTX 3090; las fuentes discrepan y los resultados dependen de la longitud de contexto y la compilación. Ejecuta Ollama en el mini PC y sírvelo por LAN; el MacBook sigue siendo el cliente.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink en Amazon.es', url: 'https://www.amazon.es/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Mejor opción en velocidad de GPU)', content: 'Un mini PC con puerto OCuLink — como el Minisforum UM890 Pro (Ryzen 9 8945HS, barebone desde 479 $ en su lanzamiento de 2024) o el AOOSTAR GEM12+ Pro (barebone listado en torno a 359 $) — se conecta a una GPU de sobremesa mediante un dock OCuLink. OCuLink no admite conexión en caliente: apaga el PC antes de conectar. Benchmarks de la comunidad con llama.cpp indican aproximadamente 90–95 tok/s para un modelo 8B Q4_K_M en una RTX 3090; las fuentes discrepan y los resultados dependen de la longitud de contexto y la compilación. Ejecuta Ollama en el mini PC y sírvelo por LAN; el MacBook sigue siendo el cliente.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink en Amazon.es', url: 'https://www.amazon.es/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro en Amazon.es', url: 'https://www.amazon.es/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB en Amazon.es', url: 'https://www.amazon.es/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'Controlador TinyGPU + eGPU en Mac Apple Silicon (experimental)', content: 'El controlador TinyGPU de Tiny Corp habilita cómputo en eGPU AMD RDNA 3+ y NVIDIA Ampere+ por Thunderbolt o USB4 en macOS 13+. Solo está documentado para tinygrad (se ejecuta con DEV=AMD o DEV=NV python3 -m tinygrad.llm), las tarjetas NVIDIA necesitan Docker Desktop y Plugable vio poca mejora sobre la base en un MacBook Pro M2. Es un controlador de terceros, no compatibilidad nativa con Metal; espera cambios de compatibilidad según evolucione macOS. Trátalo como un experimento, no como una configuración diaria.', affiliateLinks: [
@@ -1375,7 +1369,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '¿Puedo añadir una GPU externa a un iMac?', a: 'No de forma nativa en los iMac Apple Silicon — los límites son los mismos que en los MacBook. Los iMac Intel con Thunderbolt 3 admitían eGPU en versiones antiguas de macOS. Para LLM locales: ejecuta Ollama en una máquina GPU aparte y conéctate por LAN.' },
           { q: '¿Puedo usar una eGPU OCuLink con un Mac?', a: 'No. Ningún Mac tiene puerto OCuLink. OCuLink está pensado para PC y mini PC; para un Mac, las opciones son una eGPU Thunderbolt o USB4 con el controlador experimental TinyGPU, o un mini PC OCuLink servido por LAN.' },
           { q: '¿Volverá Apple a admitir eGPU en Apple Silicon?', a: 'Poco probable. Los chips M de Apple integran GPU, CPU y memoria en un solo paquete — el diseño es memoria unificada, no ampliabilidad — y Apple no ha anunciado planes para restaurar el cómputo eGPU.' },
-          { q: '¿Puedo usar una GPU NVIDIA para la inferencia y enviar el resultado a mi MacBook?', a: 'Sí — es el enfoque recomendado. Ejecuta Ollama en una máquina Windows o Linux con GPU NVIDIA, expónlo en tu LAN (OLLAMA_HOST=0.0.0.0) y conéctate desde el MacBook con Open WebUI, Cursor, Continue o cualquier cliente compatible con OpenAI. El MacBook gestiona la interfaz; la máquina NVIDIA hace el cálculo.' },
+          { q: '¿Puedo usar una GPU NVIDIA para la inferencia y enviar el resultado a mi MacBook?', a: 'Sí — es el enfoque recomendado. Ejecuta Ollama en una máquina Windows o Linux con GPU NVIDIA, expónlo en tu LAN (OLLAMA_HOST=0.0.0.0) y conéctate desde el MacBook con Open WebUI o cualquier cliente compatible con OpenAI. El MacBook gestiona la interfaz; la máquina NVIDIA hace el cálculo.' },
         ],
       },
       relatedReading: {
@@ -1447,19 +1441,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': '¿Puedo usar una GPU NVIDIA para la inferencia y enviar el resultado a mi MacBook?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Sí — es el enfoque recomendado. Ejecuta Ollama en una máquina Windows o Linux con GPU NVIDIA, expónlo en tu LAN (OLLAMA_HOST=0.0.0.0) y conéctate desde el MacBook con Open WebUI, Cursor, Continue o cualquier cliente compatible con OpenAI. El MacBook gestiona la interfaz; la máquina NVIDIA hace el cálculo.',
+            'text': 'Sí — es el enfoque recomendado. Ejecuta Ollama en una máquina Windows o Linux con GPU NVIDIA, expónlo en tu LAN (OLLAMA_HOST=0.0.0.0) y conéctate desde el MacBook con Open WebUI o cualquier cliente compatible con OpenAI. El MacBook gestiona la interfaz; la máquina NVIDIA hace el cálculo.',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'eGPU para MacBook e IA local: qué funciona en 2026', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/es/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'es' },
+    schema: { '@type': 'TechArticle', headline: 'eGPU para MacBook e IA local: qué funciona en 2026', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/es/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'es' },
   },
   pt: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-pt.webp',
     type: 'how-to',
     title: 'eGPU para MacBook e IA local: o que funciona em 2026',
     seoTitle: 'eGPU MacBook IA local 2026 — Alternativas',
@@ -1475,9 +1468,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.com.br/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink na Amazon.com.br',
+        label: 'AOOSTAR GEM12+ Pro OCuLink na Amazon.com.br',
       },
       {
         url: 'https://www.amazon.com.br/s?k=Minisforum+UM890+Pro',
@@ -1513,12 +1506,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**Nenhuma eGPU funciona nativamente em um MacBook Apple Silicon (M1–M5): o macOS não tem driver para GPUs externas, e a Razer informa que o Core X V2 é «not supported by M1 & later Mac devices». O único caminho é o driver TinyGPU da Tiny Corp, que segundo a Tiny Corp a Apple aprovou: ele executa computação de IA em eGPUs AMD RDNA 3+ ou NVIDIA Ampere+ via Thunderbolt ou USB4, mas sua documentação cobre apenas o tinygrad — não Ollama, llama.cpp nem MLX. Para uma configuração com suporte: um Mac mini M5 Pro ou um mini PC OCuLink servido pela sua rede local.**',
+    leadAnswerBlock: '**Nenhuma eGPU funciona nativamente em um MacBook Apple Silicon (M1–M6): o macOS não tem driver para GPUs externas, e a Razer informa que o Core X V2 é «not supported by M1 & later Mac devices». O único caminho é o driver TinyGPU da Tiny Corp, que segundo a Tiny Corp a Apple aprovou: ele executa computação de IA em eGPUs AMD RDNA 3+ ou NVIDIA Ampere+ via Thunderbolt ou USB4, mas sua documentação cobre apenas o tinygrad — não Ollama, llama.cpp nem MLX. Para uma configuração com suporte: um Mac mini M5 Pro ou um mini PC OCuLink servido pela sua rede local.**',
     quickAnswerTop: {
       question: 'Posso usar uma eGPU com um MacBook para inferência local de LLM?',
-      answer: 'Não nativamente. Macs Apple Silicon (M1–M5) não têm driver do macOS para GPUs externas. Desde abril de 2026, o driver TinyGPU da Tiny Corp (somente computação, sem saída de vídeo) permite que GPUs AMD RDNA 3+ e NVIDIA Ampere+ executem cargas de IA via Thunderbolt ou USB4, mas sua documentação cobre apenas o tinygrad, e placas NVIDIA também exigem o Docker Desktop. Para uma configuração estável: execute o Ollama em um Mac mini M5 Pro ou em um mini PC OCuLink e conecte-se pela LAN.',
+      answer: 'Não nativamente. Macs Apple Silicon (M1–M6) não têm driver do macOS para GPUs externas. Desde abril de 2026, o driver TinyGPU da Tiny Corp (somente computação, sem saída de vídeo) permite que GPUs AMD RDNA 3+ e NVIDIA Ampere+ executem cargas de IA via Thunderbolt ou USB4, mas sua documentação cobre apenas o tinygrad, e placas NVIDIA também exigem o Docker Desktop. Para uma configuração estável: execute o Ollama em um Mac mini M5 Pro ou em um mini PC OCuLink e conecte-se pela LAN.',
       bullets: [
-        'MacBooks Apple Silicon (M1–M5): sem suporte nativo a eGPU; a Razer lista o Core X V2 como sem suporte em Macs M1 e posteriores',
+        'MacBooks Apple Silicon (M1–M6): sem suporte nativo a eGPU; a Razer lista o Core X V2 como sem suporte em Macs M1 e posteriores',
         'TinyGPU (anunciado em 1 de abril de 2026): somente computação, AMD RDNA 3+ ou NVIDIA Ampere+, macOS 13+, sem saída de vídeo',
         'O TinyGPU está documentado apenas para o tinygrad; Ollama, llama.cpp e MLX não constam como compatíveis',
         'Placas NVIDIA exigem o Docker Desktop no Mac; placas AMD funcionam sem ele',
@@ -1531,7 +1524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'Nenhum Mac Apple Silicon (M1–M5) suporta eGPU nativamente; uma placa conectada é detectada, mas não consegue executar trabalho',
+          'Nenhum Mac Apple Silicon (M1–M6) suporta eGPU nativamente; uma placa conectada é detectada, mas não consegue executar trabalho',
           'O TinyGPU (Tiny Corp, abril de 2026) adiciona computação em eGPU AMD e NVIDIA a partir do macOS 13 via Thunderbolt ou USB4 — somente computação, sem vídeo, documentado apenas para o tinygrad',
           'Placas NVIDIA exigem o Docker Desktop na configuração do TinyGPU; placas AMD não',
           'Para uma configuração de Mac com suporte: Mac mini M5 Pro (a partir de US$ 1.699, preço nos EUA, até 64 GB de memória unificada)',
@@ -1553,7 +1546,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Sem um driver de terceiros, um Mac Apple Silicon detecta uma GPU externa, mas não consegue usá-la, segundo a Plugable. A página do Core X V2 da Razer informa «eGPUs not supported by M1 & later Mac devices». Em 1 de abril de 2026, a Tiny Corp anunciou que a Apple aprovou seu driver TinyGPU para AMD e NVIDIA. Segundo a documentação do tinygrad, o TinyGPU exige macOS 13.0 ou posterior, uma GPU AMD RDNA 3+ ou NVIDIA Ampere+ e uma porta USB4 ou Thunderbolt; a configuração NVIDIA exige também o Docker Desktop. A carga documentada é o executor de LLM do tinygrad, e segundo o heise ele não funciona com o MLX da Apple. A Tiny Corp relatou 18,5 tok/s para Qwen 3.5 27B em um Mac mini com Radeon RX 7900 XTX — um dado do fabricante, não um benchmark independente. A Plugable testou uma Radeon 9070 e uma GeForce RTX 5070 em um gabinete Thunderbolt 5 com um MacBook Pro M2 e viu pouca melhora sobre a base.',
         items: [
-          '**Apple Silicon (M1–M5)**: sem suporte nativo a eGPU — uma placa conectada é detectada, mas não executa trabalho.',
+          '**Apple Silicon (M1–M6)**: sem suporte nativo a eGPU — uma placa conectada é detectada, mas não executa trabalho.',
           '**TinyGPU (anunciado em 1 de abril de 2026)**: app de driver de terceiros da Tiny Corp; AMD RDNA 3+ e NVIDIA Ampere+ via Thunderbolt ou USB4; macOS 13.0+.',
           '**Escopo**: somente computação — sem saída de vídeo, sem Metal, sem jogos; suporte de software documentado apenas para o tinygrad.',
           '**Placas NVIDIA**: a configuração do compilador exige o Docker Desktop; placas AMD funcionam nativamente.',
@@ -1595,10 +1588,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Alternativas reais: o que fazer em vez disso',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro (até 64 GB) — Melhor opção macOS', content: 'O Mac mini com M5 Pro da Apple (disponível desde 22 de setembro de 2026) começa em US$ 1.699 (preço nos EUA) e oferece até 64 GB de memória unificada a 307 GB/s. A geração de tokens é limitada pela largura de banda de memória: um modelo 32B Q4 de cerca de 19–20 GB tem teto teórico próximo de 15 tok/s nessa largura de banda; as velocidades reais são menores. Escolha-o para modelos da classe 32B que precisam caber na memória sem uma máquina de GPU separada. O Mac mini M6 básico (a partir de US$ 899, até 32 GB, 170 GB/s) atende modelos 7B–14B.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro (até 64 GB) — Melhor opção macOS', content: 'O Mac mini com M5 Pro da Apple (disponível desde 22 de setembro de 2026) começa em US$ 1.699 (preço nos EUA) e oferece até 64 GB de memória unificada a 307 GB/s. A geração de tokens é limitada pela largura de banda de memória: um modelo 32B Q4 de cerca de 19–20 GB tem teto teórico próximo de 15 tok/s nessa largura de banda; as velocidades reais são menores. Escolha-o para modelos da classe 32B que precisam caber na memória sem uma máquina de GPU separada. O Mac mini M6 básico (a partir de US$ 899, até 32 GB; 153 GB/s com 16 GB, 170 GB/s com 24 ou 32 GB) atende modelos 7B–14B.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Melhor combo GPU/portátil)', content: 'Um mini PC com porta OCuLink — como o Minisforum UM890 Pro (Ryzen 9 8945HS, barebone a partir de US$ 479 no lançamento em 2024) ou o AOOSTAR GEM12+ Pro (barebone listado em torno de US$ 359) — conecta-se a uma GPU de desktop por um dock OCuLink. OCuLink não permite conexão a quente: desligue o PC antes de conectar. Benchmarks da comunidade com llama.cpp relatam cerca de 90–95 tok/s para um modelo 8B Q4_K_M em uma RTX 3090; as fontes divergem e os resultados dependem do tamanho de contexto e da versão. Execute o Ollama no mini PC e sirva pela LAN; o MacBook continua sendo o cliente.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'Mini PC OCuLink + RTX 3090 (Melhor opção em velocidade de GPU)', content: 'Um mini PC com porta OCuLink — como o Minisforum UM890 Pro (Ryzen 9 8945HS, barebone a partir de US$ 479 no lançamento em 2024) ou o AOOSTAR GEM12+ Pro (barebone listado em torno de US$ 359) — conecta-se a uma GPU de desktop por um dock OCuLink. OCuLink não permite conexão a quente: desligue o PC antes de conectar. Benchmarks da comunidade com llama.cpp relatam cerca de 90–95 tok/s para um modelo 8B Q4_K_M em uma RTX 3090; as fontes divergem e os resultados dependem do tamanho de contexto e da versão. Execute o Ollama no mini PC e sirva pela LAN; o MacBook continua sendo o cliente.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB na Amazon.com.br', url: 'https://www.amazon.com.br/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'Driver TinyGPU + eGPU em Mac Apple Silicon (experimental)', content: 'O driver TinyGPU da Tiny Corp habilita computação em eGPUs AMD RDNA 3+ e NVIDIA Ampere+ via Thunderbolt ou USB4 no macOS 13+. Está documentado apenas para o tinygrad (execute com DEV=AMD ou DEV=NV python3 -m tinygrad.llm), placas NVIDIA exigem o Docker Desktop e a Plugable viu pouca melhora sobre a base em um MacBook Pro M2. É um driver de terceiros, não suporte nativo a Metal; espere mudanças de compatibilidade conforme o macOS evolui. Trate como experimento, não como configuração diária.', affiliateLinks: [
@@ -1616,7 +1609,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'Posso adicionar uma GPU externa a um iMac?', a: 'Não nativamente em iMacs Apple Silicon — os limites são os mesmos dos MacBooks. iMacs Intel com Thunderbolt 3 suportavam eGPUs em versões antigas do macOS. Para LLMs locais: execute o Ollama em uma máquina de GPU separada e conecte pela LAN.' },
           { q: 'Posso usar uma eGPU OCuLink com um Mac?', a: 'Não. Nenhum Mac tem porta OCuLink. OCuLink foi feito para PCs e mini PCs; para um Mac, as opções são uma eGPU Thunderbolt ou USB4 com o driver experimental TinyGPU, ou um mini PC OCuLink servido pela LAN.' },
           { q: 'A Apple vai trazer de volta o suporte a eGPU no Apple Silicon?', a: 'É improvável. Os chips M da Apple integram GPU, CPU e memória em um único pacote — o projeto é memória unificada, não expansibilidade — e a Apple não anunciou planos de restaurar a computação em eGPU.' },
-          { q: 'Posso usar uma GPU NVIDIA para inferência e enviar o resultado ao meu MacBook?', a: 'Sim — é a abordagem recomendada. Execute o Ollama em uma máquina Windows ou Linux com GPU NVIDIA, exponha-o na sua LAN (OLLAMA_HOST=0.0.0.0) e conecte-se do MacBook via Open WebUI, Cursor, Continue ou qualquer cliente compatível com OpenAI. O MacBook cuida da interface; a máquina NVIDIA faz o cálculo.' },
+          { q: 'Posso usar uma GPU NVIDIA para inferência e enviar o resultado ao meu MacBook?', a: 'Sim — é a abordagem recomendada. Execute o Ollama em uma máquina Windows ou Linux com GPU NVIDIA, exponha-o na sua LAN (OLLAMA_HOST=0.0.0.0) e conecte-se do MacBook via Open WebUI ou qualquer cliente compatível com OpenAI. O MacBook cuida da interface; a máquina NVIDIA faz o cálculo.' },
         ],
       },
       relatedReading: {
@@ -1688,19 +1681,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'Posso usar uma GPU NVIDIA para inferência e enviar o resultado ao meu MacBook?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Sim — é a abordagem recomendada. Execute o Ollama em uma máquina Windows ou Linux com GPU NVIDIA, exponha-o na sua LAN (OLLAMA_HOST=0.0.0.0) e conecte-se do MacBook via Open WebUI, Cursor, Continue ou qualquer cliente compatível com OpenAI. O MacBook cuida da interface; a máquina NVIDIA faz o cálculo.',
+            'text': 'Sim — é a abordagem recomendada. Execute o Ollama em uma máquina Windows ou Linux com GPU NVIDIA, exponha-o na sua LAN (OLLAMA_HOST=0.0.0.0) e conecte-se do MacBook via Open WebUI ou qualquer cliente compatível com OpenAI. O MacBook cuida da interface; a máquina NVIDIA faz o cálculo.',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'eGPU para MacBook e IA local: o que funciona em 2026', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'pt-BR' },
+    schema: { '@type': 'TechArticle', headline: 'eGPU para MacBook e IA local: o que funciona em 2026', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/pt/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'pt-BR' },
   },
   ar: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-ar.webp',
     type: 'how-to',
     title: '⁨eGPU⁩ مع ⁨MacBook⁩ والذكاء الاصطناعي المحلي: ما الذي يعمل في ⁨2026⁩؟',
     seoTitle: '⁨eGPU⁩ مع ⁨MacBook⁩ للاستدلال المحلي بـ ⁨LLM 2026⁩',
@@ -1716,9 +1708,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.ae/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink على Amazon.ae',
+        label: 'AOOSTAR GEM12+ Pro OCuLink على Amazon.ae',
       },
       {
         url: 'https://www.amazon.ae/s?k=Minisforum+UM890+Pro',
@@ -1754,12 +1746,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/ar/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**لا تعمل أي eGPU أصليًا على أجهزة MacBook بمعالج Apple Silicon (M1–M5): فنظام macOS لا يملك مشغّلًا لمعالجات الرسومات الخارجية، وتذكر Razer أن Core X V2 "not supported by M1 & later Mac devices". الطريق الوحيد هو مشغّل TinyGPU من Tiny Corp (الذي تقول Tiny Corp إن Apple وافقت عليه)، وهو ينفّذ حوسبة الذكاء الاصطناعي على eGPU من AMD RDNA 3+ أو NVIDIA Ampere+ عبر Thunderbolt أو USB4، لكن وثائقه تغطي tinygrad فقط — لا Ollama ولا llama.cpp ولا MLX. للحصول على إعداد مدعوم، استخدم Mac mini M5 Pro أو حاسب OCuLink مصغرًا تتم خدمته عبر شبكتك المحلية.**',
+    leadAnswerBlock: '**لا تعمل أي eGPU أصليًا على أجهزة MacBook بمعالج Apple Silicon (M1–M6): فنظام macOS لا يملك مشغّلًا لمعالجات الرسومات الخارجية، وتذكر Razer أن Core X V2 "not supported by M1 & later Mac devices". الطريق الوحيد هو مشغّل TinyGPU من Tiny Corp (الذي تقول Tiny Corp إن Apple وافقت عليه)، وهو ينفّذ حوسبة الذكاء الاصطناعي على eGPU من AMD RDNA 3+ أو NVIDIA Ampere+ عبر Thunderbolt أو USB4، لكن وثائقه تغطي tinygrad فقط — لا Ollama ولا llama.cpp ولا MLX. للحصول على إعداد مدعوم، استخدم Mac mini M5 Pro أو حاسب OCuLink مصغرًا تتم خدمته عبر شبكتك المحلية.**',
     quickAnswerTop: {
       question: 'هل يمكنني استخدام eGPU مع MacBook للاستدلال المحلي بالنماذج اللغوية الكبيرة؟',
-      answer: 'ليس بشكل أصلي. لا تملك أجهزة Mac بمعالج Apple Silicon (M1–M5) مشغّلًا في macOS لمعالجات الرسومات الخارجية. منذ أبريل 2026 يتيح مشغّل TinyGPU من Tiny Corp (حوسبة فقط دون إخراج شاشة) تشغيل أحمال الذكاء الاصطناعي على معالجات AMD RDNA 3+ وNVIDIA Ampere+ عبر Thunderbolt أو USB4، لكن وثائقه تغطي tinygrad فقط، وتحتاج بطاقات NVIDIA أيضًا إلى Docker Desktop. للحصول على إعداد مستقر: شغّل Ollama على Mac mini M5 Pro أو حاسب OCuLink مصغر واتصل به عبر LAN.',
+      answer: 'ليس بشكل أصلي. لا تملك أجهزة Mac بمعالج Apple Silicon (M1–M6) مشغّلًا في macOS لمعالجات الرسومات الخارجية. منذ أبريل 2026 يتيح مشغّل TinyGPU من Tiny Corp (حوسبة فقط دون إخراج شاشة) تشغيل أحمال الذكاء الاصطناعي على معالجات AMD RDNA 3+ وNVIDIA Ampere+ عبر Thunderbolt أو USB4، لكن وثائقه تغطي tinygrad فقط، وتحتاج بطاقات NVIDIA أيضًا إلى Docker Desktop. للحصول على إعداد مستقر: شغّل Ollama على Mac mini M5 Pro أو حاسب OCuLink مصغر واتصل به عبر LAN.',
       bullets: [
-        'أجهزة MacBook بمعالج Apple Silicon (M1–M5): لا دعم أصلي لـ eGPU؛ وتدرج Razer جهاز Core X V2 غير مدعوم على أجهزة Mac من M1 فما بعد',
+        'أجهزة MacBook بمعالج Apple Silicon (M1–M6): لا دعم أصلي لـ eGPU؛ وتدرج Razer جهاز Core X V2 غير مدعوم على أجهزة Mac من M1 فما بعد',
         'TinyGPU (أُعلن في 1 أبريل 2026): حوسبة فقط، AMD RDNA 3+ أو NVIDIA Ampere+، macOS 13+، دون إخراج شاشة',
         'TinyGPU موثّق لـ tinygrad فقط؛ ولم تُذكر Ollama وllama.cpp وMLX ضمن المدعومة',
         'تحتاج بطاقات NVIDIA إلى Docker Desktop على الـ Mac؛ وتعمل بطاقات AMD بدونه',
@@ -1772,7 +1764,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          'لا يدعم أي جهاز Mac بمعالج Apple Silicon (M1–M5) أي eGPU أصليًا؛ تُكتشف البطاقة الموصولة لكنها لا تستطيع تنفيذ أي عمل',
+          'لا يدعم أي جهاز Mac بمعالج Apple Silicon (M1–M6) أي eGPU أصليًا؛ تُكتشف البطاقة الموصولة لكنها لا تستطيع تنفيذ أي عمل',
           'يضيف TinyGPU (Tiny Corp، أبريل 2026) حوسبة eGPU من AMD وNVIDIA بدءًا من macOS 13 عبر Thunderbolt أو USB4 — حوسبة فقط، دون شاشة، وموثّق لـ tinygrad فقط',
           'تحتاج بطاقات NVIDIA إلى Docker Desktop لإعداد TinyGPU؛ أما بطاقات AMD فلا',
           'لإعداد Mac مدعوم: Mac mini M5 Pro (من 1,699 دولارًا بسعر الولايات المتحدة، حتى 64 جيجابايت ذاكرة موحدة)',
@@ -1794,7 +1786,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'بحسب Plugable، من دون مشغّل من جهة خارجية يكتشف Mac بمعالج Apple Silicon معالج الرسومات الخارجي لكنه لا يستطيع استخدامه. تذكر صفحة Razer Core X V2 عبارة "eGPUs not supported by M1 & later Mac devices". في 1 أبريل 2026 أعلنت Tiny Corp أن Apple وافقت على مشغّل TinyGPU لكل من AMD وNVIDIA. وفق وثائق tinygrad يتطلب TinyGPU نظام macOS 13.0 أو أحدث ومعالج رسومات AMD RDNA 3+ أو NVIDIA Ampere+ ومنفذ USB4 أو Thunderbolt؛ ويتطلب إعداد NVIDIA أيضًا Docker Desktop. الحمل الموثّق هو مشغّل LLM في tinygrad، وتفيد heise بأنه لا يعمل مع MLX من Apple. أبلغت Tiny Corp عن 18.5 رمز/ثانية لنموذج Qwen 3.5 27B على Mac mini مع Radeon RX 7900 XTX — وهي قيمة من الشركة المصنّعة وليست اختبار أداء مستقلًا. اختبرت Plugable بطاقتي Radeon 9070 وGeForce RTX 5070 في علبة Thunderbolt 5 على MacBook Pro M2 ولاحظت تحسنًا ضئيلًا عن الأساس.',
         items: [
-          '**Apple Silicon (M1–M5)**: لا دعم أصلي لـ eGPU — تُكتشف البطاقة الموصولة لكنها لا تستطيع تنفيذ أي عمل.',
+          '**Apple Silicon (M1–M6)**: لا دعم أصلي لـ eGPU — تُكتشف البطاقة الموصولة لكنها لا تستطيع تنفيذ أي عمل.',
           '**TinyGPU (أُعلن في 1 أبريل 2026)**: تطبيق مشغّل من جهة خارجية من Tiny Corp؛ يدعم AMD RDNA 3+ وNVIDIA Ampere+ عبر Thunderbolt أو USB4؛ macOS 13.0+.',
           '**النطاق**: حوسبة فقط — دون إخراج شاشة ودون Metal ودون ألعاب؛ ودعم البرمجيات موثّق لـ tinygrad فقط.',
           '**بطاقات NVIDIA**: يتطلب إعداد المترجم Docker Desktop؛ وتعمل بطاقات AMD أصليًا.',
@@ -1836,10 +1828,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'البدائل الحقيقية: ماذا تفعل بدلاً من ذلك',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro (حتى 64 جيجابايت) — أفضل خيار لـ macOS', content: 'يبدأ Mac mini بمعالج M5 Pro من Apple (متاح منذ 22 سبتمبر 2026) من 1,699 دولارًا بسعر الولايات المتحدة، ويوفر حتى 64 جيجابايت من الذاكرة الموحدة بنطاق 307 جيجابايت/ث. يقيّد النطاق الترددي للذاكرة توليد الرموز، لذا فإن نموذج 32B بصيغة Q4 بحجم 19–20 جيجابايت تقريبًا له سقف نظري قرب 15 رمزًا/ثانية عند هذا النطاق؛ والسرعات الفعلية أقل. اخترها لنماذج فئة 32B التي يجب أن تتسع في الذاكرة دون جهاز GPU منفصل. أما Mac mini M6 الأساسي (من 899 دولارًا، حتى 32 جيجابايت، 170 جيجابايت/ث) فيناسب نماذج 7B–14B.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro (حتى 64 جيجابايت) — أفضل خيار لـ macOS', content: 'يبدأ Mac mini بمعالج M5 Pro من Apple (متاح منذ 22 سبتمبر 2026) من 1,699 دولارًا بسعر الولايات المتحدة، ويوفر حتى 64 جيجابايت من الذاكرة الموحدة بنطاق 307 جيجابايت/ث. يقيّد النطاق الترددي للذاكرة توليد الرموز، لذا فإن نموذج 32B بصيغة Q4 بحجم 19–20 جيجابايت تقريبًا له سقف نظري قرب 15 رمزًا/ثانية عند هذا النطاق؛ والسرعات الفعلية أقل. اخترها لنماذج فئة 32B التي يجب أن تتسع في الذاكرة دون جهاز GPU منفصل. أما Mac mini M6 الأساسي (من 899 دولارًا، حتى 32 جيجابايت؛ 153 جيجابايت/ث مع 16 جيجابايت و170 جيجابايت/ث مع 24 أو 32 جيجابايت) فيناسب نماذج 7B–14B.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro على Amazon.ae', url: 'https://www.amazon.ae/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'حاسب OCuLink مصغر + RTX 3090 (أفضل مزيج GPU/محمول)', content: 'يتصل حاسب مصغر بمنفذ OCuLink — مثل Minisforum UM890 Pro (Ryzen 9 8945HS، وهيكل بلا مكونات من 479 دولارًا عند إطلاقه في 2024) أو AOOSTAR GEM12+ Pro (هيكل بلا مكونات مدرج بنحو 359 دولارًا) — بمعالج رسومات مكتبي عبر قاعدة OCuLink. لا يدعم OCuLink التوصيل أثناء التشغيل: أطفئ الحاسب قبل التوصيل. تفيد اختبارات المجتمع مع llama.cpp بنحو 90–95 رمزًا/ثانية لنموذج 8B Q4_K_M على RTX 3090؛ وتتباين المصادر وتعتمد النتائج على طول السياق وإصدار البناء. شغّل Ollama على الحاسب المصغر وقدّمه عبر LAN؛ ويبقى الـ MacBook هو العميل.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink على Amazon.ae', url: 'https://www.amazon.ae/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'حاسب OCuLink مصغر + RTX 3090 (أفضل خيار لسرعة GPU)', content: 'يتصل حاسب مصغر بمنفذ OCuLink — مثل Minisforum UM890 Pro (Ryzen 9 8945HS، وهيكل بلا مكونات من 479 دولارًا عند إطلاقه في 2024) أو AOOSTAR GEM12+ Pro (هيكل بلا مكونات مدرج بنحو 359 دولارًا) — بمعالج رسومات مكتبي عبر قاعدة OCuLink. لا يدعم OCuLink التوصيل أثناء التشغيل: أطفئ الحاسب قبل التوصيل. تفيد اختبارات المجتمع مع llama.cpp بنحو 90–95 رمزًا/ثانية لنموذج 8B Q4_K_M على RTX 3090؛ وتتباين المصادر وتعتمد النتائج على طول السياق وإصدار البناء. شغّل Ollama على الحاسب المصغر وقدّمه عبر LAN؛ ويبقى الـ MacBook هو العميل.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink على Amazon.ae', url: 'https://www.amazon.ae/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro على Amazon.ae', url: 'https://www.amazon.ae/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB على Amazon.ae', url: 'https://www.amazon.ae/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'مشغّل TinyGPU + eGPU على Mac بمعالج Apple Silicon (تجريبي)', content: 'يتيح مشغّل TinyGPU من Tiny Corp الحوسبة على eGPU من AMD RDNA 3+ وNVIDIA Ampere+ عبر Thunderbolt أو USB4 على macOS 13+. وهو موثّق لـ tinygrad فقط (يُشغَّل بـ DEV=AMD أو DEV=NV python3 -m tinygrad.llm)، وتحتاج بطاقات NVIDIA إلى Docker Desktop، ولاحظت Plugable تحسنًا ضئيلًا عن الأساس على MacBook Pro M2. إنه مشغّل من جهة خارجية وليس دعمًا أصليًا لـ Metal، فتوقّع تغيّرات في التوافق مع تطور macOS. تعامل معه كتجربة لا كإعداد يومي.', affiliateLinks: [
@@ -1857,7 +1849,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'هل يمكنني إضافة معالج رسومات خارجي إلى iMac؟', a: 'ليس بشكل أصلي على أجهزة iMac بمعالج Apple Silicon — القيود نفسها كما في MacBook. دعمت أجهزة iMac بمعالج Intel مع Thunderbolt 3 معالجات eGPU على إصدارات macOS الأقدم. للنماذج اللغوية المحلية: شغّل Ollama على جهاز GPU منفصل واتصل به عبر LAN.' },
           { q: 'هل يمكنني استخدام eGPU عبر OCuLink مع Mac؟', a: 'لا. لا يملك أي Mac منفذ OCuLink. صُمّم OCuLink للحواسيب الشخصية والمصغرة؛ أما مع Mac فالخيارات هي eGPU عبر Thunderbolt أو USB4 مع مشغّل TinyGPU التجريبي، أو حاسب OCuLink مصغر تتم خدمته عبر LAN.' },
           { q: 'هل ستعيد Apple دعم eGPU لمعالجات Apple Silicon؟', a: 'غير مرجح. تدمج شرائح M من Apple معالج الرسومات والمعالج المركزي والذاكرة في حزمة واحدة — فالتصميم قائم على الذاكرة الموحدة لا على قابلية التوسعة — ولم تعلن Apple عن خطط لاستعادة دعم حوسبة eGPU.' },
-          { q: 'هل يمكنني استخدام معالج رسومات NVIDIA للاستدلال ثم تمرير الناتج إلى MacBook؟', a: 'نعم — هذا هو النهج الموصى به. شغّل Ollama على جهاز Windows أو Linux مزوّد بمعالج رسومات NVIDIA، وأتحه على شبكتك المحلية (OLLAMA_HOST=0.0.0.0)، ثم اتصل من الـ MacBook عبر Open WebUI أو Cursor أو Continue أو أي عميل متوافق مع OpenAI. يتولى الـ MacBook الواجهة، ويتولى جهاز NVIDIA الحساب.' },
+          { q: 'هل يمكنني استخدام معالج رسومات NVIDIA للاستدلال ثم تمرير الناتج إلى MacBook؟', a: 'نعم — هذا هو النهج الموصى به. شغّل Ollama على جهاز Windows أو Linux مزوّد بمعالج رسومات NVIDIA، وأتحه على شبكتك المحلية (OLLAMA_HOST=0.0.0.0)، ثم اتصل من الـ MacBook عبر Open WebUI أو أي عميل متوافق مع OpenAI. يتولى الـ MacBook الواجهة، ويتولى جهاز NVIDIA الحساب.' },
         ],
       },
       relatedReading: {
@@ -1929,19 +1921,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'هل يمكنني استخدام معالج رسومات NVIDIA للاستدلال ثم تمرير الناتج إلى MacBook؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'نعم — هذا هو النهج الموصى به. شغّل Ollama على جهاز Windows أو Linux مزوّد بمعالج رسومات NVIDIA، وأتحه على شبكتك المحلية (OLLAMA_HOST=0.0.0.0)، ثم اتصل من الـ MacBook عبر Open WebUI أو Cursor أو Continue أو أي عميل متوافق مع OpenAI. يتولى الـ MacBook الواجهة، ويتولى جهاز NVIDIA الحساب.',
+            'text': 'نعم — هذا هو النهج الموصى به. شغّل Ollama على جهاز Windows أو Linux مزوّد بمعالج رسومات NVIDIA، وأتحه على شبكتك المحلية (OLLAMA_HOST=0.0.0.0)، ثم اتصل من الـ MacBook عبر Open WebUI أو أي عميل متوافق مع OpenAI. يتولى الـ MacBook الواجهة، ويتولى جهاز NVIDIA الحساب.',
           },
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'eGPU مع MacBook والذكاء الاصطناعي المحلي: ما الذي يعمل في 2026؟', datePublished: '2026-05-26', dateModified: '2026-10-17', url: 'https://www.promptquorum.com/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'ar' },
+    schema: { '@type': 'TechArticle', headline: 'eGPU مع MacBook والذكاء الاصطناعي المحلي: ما الذي يعمل في 2026؟', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/ar/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'ar' },
   },
   ko: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     theme: 'Hardware & Performance',
-    heroImage: '/images/best-egpu-setup-for-macbook-local-llm-2026-overview-hero-ko.webp',
     type: 'how-to',
     title: 'MacBook eGPU와 로컬 AI: 2026년에 무엇이 작동하는가',
     seoTitle: 'MacBook eGPU 로컬 LLM 2026 — 대안 가이드',
@@ -1957,9 +1948,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: 'AOOSTAR GEM12 Pro OCuLink (Amazon)',
+        label: 'AOOSTAR GEM12+ Pro OCuLink (Amazon)',
       },
       {
         url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro',
@@ -1999,9 +1990,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       {
         url: 'https://search.danawa.com/dsearch.php?query=AOOSTAR%20GEM12%20Pro',
-        productName: 'AOOSTAR GEM12 Pro',
+        productName: 'AOOSTAR GEM12+ Pro',
         productCategory: 'mini-pc',
-        label: "다나와에서 'AOOSTAR GEM12 Pro' 최저가 확인",
+        label: "다나와에서 'AOOSTAR GEM12+ Pro' 최저가 확인",
       },
       {
         url: 'https://search.danawa.com/dsearch.php?query=Minisforum%20UM890%20Pro',
@@ -2025,13 +2016,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     dateModified: '2026-12-13',
     parentArticle: '/local-llms/gpu-vs-cpu-vs-apple-silicon',
-    leadAnswerBlock: '**Apple Silicon MacBook(M1–M5)은 eGPU를 기본 지원하지 않습니다. macOS에는 외장 GPU 드라이버가 없으며 Razer도 Core X V2를 "not supported by M1 & later Mac devices"라고 명시합니다. Apple Silicon에서 eGPU로 AI 연산을 실행하는 방법으로 저희가 확인한 것은 Tiny Corp의 TinyGPU 드라이버(Tiny Corp에 따르면 Apple이 승인)뿐이며, Thunderbolt 또는 USB4를 통해 AMD RDNA 3+ 또는 NVIDIA Ampere+ eGPU에서 AI 연산을 실행하지만 문서화된 것은 tinygrad뿐이며 Ollama, llama.cpp, MLX는 해당되지 않습니다. 지원되는 구성으로는 Mac mini M5 Pro 또는 LAN으로 제공하는 OCuLink 미니 PC를 사용하십시오.**',
+    leadAnswerBlock: '**Apple Silicon MacBook(M1–M6)은 eGPU를 기본 지원하지 않습니다. macOS에는 외장 GPU 드라이버가 없으며 Razer도 Core X V2를 "not supported by M1 & later Mac devices"라고 명시합니다. Apple Silicon에서 eGPU로 AI 연산을 실행하는 방법으로 저희가 확인한 것은 Tiny Corp의 TinyGPU 드라이버(Tiny Corp에 따르면 Apple이 승인)뿐이며, Thunderbolt 또는 USB4를 통해 AMD RDNA 3+ 또는 NVIDIA Ampere+ eGPU에서 AI 연산을 실행하지만 문서화된 것은 tinygrad뿐이며 Ollama, llama.cpp, MLX는 해당되지 않습니다. 지원되는 구성으로는 Mac mini M5 Pro 또는 LAN으로 제공하는 OCuLink 미니 PC를 사용하십시오.**',
     quickAnswerTop: {
       ko: {
         question: 'MacBook에서 로컬 LLM 추론에 eGPU를 사용할 수 있습니까?',
-        answer: '기본 방식으로는 불가능합니다. Apple Silicon Mac(M1–M5)에는 외장 GPU용 macOS 드라이버가 없습니다. 2026년 4월부터 Tiny Corp의 TinyGPU 드라이버(연산 전용, 화면 출력 없음)로 AMD RDNA 3+ 및 NVIDIA Ampere+ GPU가 Thunderbolt 또는 USB4를 통해 AI 워크로드를 실행할 수 있지만, 문서화된 것은 tinygrad뿐이며 NVIDIA 카드는 Docker Desktop도 필요합니다. 안정적인 구성은 Mac mini M5 Pro 또는 OCuLink 미니 PC에서 Ollama를 실행하고 LAN으로 연결하는 것입니다.',
+        answer: '기본 방식으로는 불가능합니다. Apple Silicon Mac(M1–M6)에는 외장 GPU용 macOS 드라이버가 없습니다. 2026년 4월부터 Tiny Corp의 TinyGPU 드라이버(연산 전용, 화면 출력 없음)로 AMD RDNA 3+ 및 NVIDIA Ampere+ GPU가 Thunderbolt 또는 USB4를 통해 AI 워크로드를 실행할 수 있지만, 문서화된 것은 tinygrad뿐이며 NVIDIA 카드는 Docker Desktop도 필요합니다. 안정적인 구성은 Mac mini M5 Pro 또는 OCuLink 미니 PC에서 Ollama를 실행하고 LAN으로 연결하는 것입니다.',
         bullets: [
-          'Apple Silicon MacBook(M1–M5): eGPU 기본 지원 없음. Razer는 Core X V2를 M1 이후 Mac에서 미지원으로 표기',
+          'Apple Silicon MacBook(M1–M6): eGPU 기본 지원 없음. Razer는 Core X V2를 M1 이후 Mac에서 미지원으로 표기',
           'TinyGPU(2026년 4월 1일 발표): 연산 전용, AMD RDNA 3+ 또는 NVIDIA Ampere+, macOS 13+, 화면 출력 없음',
           'TinyGPU는 tinygrad만 문서화되어 있으며 Ollama, llama.cpp, MLX는 지원으로 기재되지 않음',
           'NVIDIA 카드는 Mac에 Docker Desktop 필요, AMD 카드는 불필요',
@@ -2053,7 +2044,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       tldr: {
         isTldr: true,
         items: [
-          '어떤 Apple Silicon Mac(M1–M5)도 eGPU를 기본 지원하지 않으며, 연결한 카드는 인식되지만 작업을 실행하지 못합니다',
+          '어떤 Apple Silicon Mac(M1–M6)도 eGPU를 기본 지원하지 않으며, 연결한 카드는 인식되지만 작업을 실행하지 못합니다',
           'TinyGPU(Tiny Corp, 2026년 4월)는 macOS 13+에서 Thunderbolt 또는 USB4를 통한 AMD·NVIDIA eGPU 연산을 추가합니다 — 연산 전용, 화면 출력 없음, tinygrad만 문서화',
           'TinyGPU 설정에서 NVIDIA 카드는 Docker Desktop이 필요하고 AMD 카드는 필요하지 않습니다',
           '지원되는 Mac 구성: Mac mini M5 Pro(미국 가격 1,699달러부터, 최대 64GB 통합 메모리)',
@@ -2075,7 +2066,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         content: 'Plugable에 따르면 서드파티 드라이버가 없으면 Apple Silicon Mac은 외장 GPU를 인식하지만 사용하지 못합니다. Razer의 Core X V2 페이지에는 "eGPUs not supported by M1 & later Mac devices"라고 적혀 있습니다. 2026년 4월 1일 Tiny Corp는 Apple이 AMD와 NVIDIA용 TinyGPU 드라이버를 승인했다고 발표했습니다. tinygrad 문서에 따르면 TinyGPU에는 macOS 13.0 이상, AMD RDNA 3+ 또는 NVIDIA Ampere+ GPU, USB4 또는 Thunderbolt 포트가 필요하며 NVIDIA 설정에는 Docker Desktop도 필요합니다. 문서화된 워크로드는 tinygrad의 LLM 러너이며 heise는 Apple의 MLX와는 작동하지 않는다고 보도했습니다. Tiny Corp는 Radeon RX 7900 XTX를 연결한 Mac mini에서 Qwen 3.5 27B가 18.5 tok/s라고 보고했는데, 이는 제조사 보고 수치이며 독립 벤치마크가 아닙니다. Plugable은 M2 MacBook Pro에서 Thunderbolt 5 인클로저에 Radeon 9070과 GeForce RTX 5070을 테스트해 기준 대비 향상이 작다고 밝혔습니다.',
         items: [
-          '**Apple Silicon(M1–M5)**: eGPU 기본 지원 없음 — 연결한 카드는 인식되지만 작업을 실행하지 못합니다.',
+          '**Apple Silicon(M1–M6)**: eGPU 기본 지원 없음 — 연결한 카드는 인식되지만 작업을 실행하지 못합니다.',
           '**TinyGPU(2026년 4월 1일 발표)**: Tiny Corp의 서드파티 드라이버 앱, Thunderbolt 또는 USB4로 AMD RDNA 3+ 및 NVIDIA Ampere+ 지원, macOS 13.0+.',
           '**범위**: 연산 전용 — 화면 출력 없음, Metal 없음, 게임 불가. 소프트웨어 지원은 tinygrad만 문서화.',
           '**NVIDIA 카드**: 컴파일러 설정에 Docker Desktop 필요. AMD 카드는 기본으로 실행.',
@@ -2117,10 +2108,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       alternatives: {
         title: 'Mac에서 GPU 추론을 위한 실제 대안',
         rankedItems: [
-{ rank: 1, title: 'Mac mini M5 Pro(최대 64GB) — 추천 macOS 선택', content: 'Apple의 Mac mini M5 Pro(2026년 9월 22일부터 판매)는 미국 가격 1,699달러부터 시작하며 최대 64GB 통합 메모리(307GB/s)를 제공합니다. 토큰 생성은 메모리 대역폭에 제한되므로, 약 19–20GB의 32B Q4 모델은 이 대역폭에서 이론상 상한이 약 15 tok/s이며 실제 속도는 이보다 낮습니다. 별도의 GPU 머신 없이 32B급 모델을 메모리에 올려야 할 때 적합합니다. 기본형 Mac mini M6(미국 가격 899달러부터, 최대 32GB, 170GB/s)는 7B–14B 모델에 맞습니다. 이 글의 달러 가격은 미국 기준이며 국내 판매가는 세금, 수입 비용, 환율에 따라 다르므로 다나와에서 여러 판매처의 가격을 비교하고 쿠팡 등 주요 쇼핑몰에서 재고와 가격을 확인하세요. 아래 링크에서 다나와의 최신 최저가를 바로 확인할 수 있습니다. 국내 정식 유통 제품인지, 국내 AS가 가능한지도 구매 전에 확인하는 것이 좋습니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하세요. 이 확인 항목은 구매 전 참고용이며 전기·수입에 관한 전문적인 조언이 아닙니다.', affiliateLinks: [
+{ rank: 1, title: 'Mac mini M5 Pro(최대 64GB) — 추천 macOS 선택', content: 'Apple의 Mac mini M5 Pro(2026년 9월 22일부터 판매)는 미국 가격 1,699달러부터 시작하며 최대 64GB 통합 메모리(307GB/s)를 제공합니다. 토큰 생성은 메모리 대역폭에 제한되므로, 약 19–20GB의 32B Q4 모델은 이 대역폭에서 이론상 상한이 약 15 tok/s이며 실제 속도는 이보다 낮습니다. 별도의 GPU 머신 없이 32B급 모델을 메모리에 올려야 할 때 적합합니다. 기본형 Mac mini M6(미국 가격 899달러부터, 최대 32GB, 대역폭은 16GB 모델 153GB/s, 24GB·32GB 모델 170GB/s)는 7B–14B 모델에 맞습니다. 이 글의 달러 가격은 미국 기준이며 국내 판매가는 세금, 수입 비용, 환율에 따라 다르므로 다나와에서 여러 판매처의 가격을 비교하고 쿠팡 등 주요 쇼핑몰에서 재고와 가격을 확인하세요. 아래 링크에서 다나와의 최신 최저가를 바로 확인할 수 있습니다. 국내 정식 유통 제품인지, 국내 AS가 가능한지도 구매 전에 확인하는 것이 좋습니다. 해외 직구 제품은 KC 인증, 전압(220V) 호환, 국내 AS 가능 여부를 구매 전에 확인하세요. 이 확인 항목은 구매 전 참고용이며 전기·수입에 관한 전문적인 조언이 아닙니다.', affiliateLinks: [
 { label: 'Apple Mac Mini M5 Pro (Amazon)', url: 'https://www.amazon.com/s?k=Mac+Mini+M5+Pro' }] },
-{ rank: 2, title: 'OCuLink 미니 PC + RTX 3090(GPU/휴대 조합 추천)', content: 'OCuLink 포트가 있는 미니 PC(예: Minisforum UM890 Pro — Ryzen 9 8945HS, 2024년 출시 당시 미국 가격 베어본 479달러부터, AOOSTAR GEM12+ Pro — 미국 가격 베어본 약 359달러로 게재)를 OCuLink 독으로 데스크톱 GPU에 연결합니다. OCuLink는 핫스왑이 안 되므로 연결 전에 PC 전원을 끄십시오. 커뮤니티 llama.cpp 벤치마크는 RTX 3090에서 8B Q4_K_M 모델이 대략 90–95 tok/s라고 보고하지만 출처마다 차이가 있고 컨텍스트 길이와 빌드에 따라 달라집니다. 미니 PC에서 Ollama를 실행해 LAN으로 제공하고 MacBook은 클라이언트로 유지합니다.', affiliateLinks: [
-{ label: 'AOOSTAR GEM12 Pro OCuLink (Amazon)', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
+{ rank: 2, title: 'OCuLink 미니 PC + RTX 3090(GPU 속도 추천)', content: 'OCuLink 포트가 있는 미니 PC(예: Minisforum UM890 Pro — Ryzen 9 8945HS, 2024년 출시 당시 미국 가격 베어본 479달러부터, AOOSTAR GEM12+ Pro — 미국 가격 베어본 약 359달러로 게재)를 OCuLink 독으로 데스크톱 GPU에 연결합니다. OCuLink는 핫스왑이 안 되므로 연결 전에 PC 전원을 끄십시오. 커뮤니티 llama.cpp 벤치마크는 RTX 3090에서 8B Q4_K_M 모델이 대략 90–95 tok/s라고 보고하지만 출처마다 차이가 있고 컨텍스트 길이와 빌드에 따라 달라집니다. 미니 PC에서 Ollama를 실행해 LAN으로 제공하고 MacBook은 클라이언트로 유지합니다.', affiliateLinks: [
+{ label: 'AOOSTAR GEM12+ Pro OCuLink (Amazon)', url: 'https://www.amazon.com/s?k=AOOSTAR+GEM12+Pro' },
 { label: 'Minisforum UM890 Pro (Amazon)', url: 'https://www.amazon.com/s?k=Minisforum+UM890+Pro' },
 { label: 'RTX 3090 24GB (Amazon)', url: 'https://www.amazon.com/s?k=RTX+3090+24GB', productName: 'NVIDIA RTX 3090 24GB', productCategory: 'gpu' }] },
 { rank: 3, title: 'TinyGPU 드라이버 + Apple Silicon Mac의 eGPU(실험적)', content: 'Tiny Corp의 TinyGPU 드라이버는 macOS 13+에서 Thunderbolt 또는 USB4를 통해 AMD RDNA 3+ 및 NVIDIA Ampere+ eGPU의 연산을 활성화합니다. tinygrad만 문서화되어 있고(DEV=AMD 또는 DEV=NV python3 -m tinygrad.llm으로 실행), NVIDIA 카드는 Docker Desktop이 필요하며, Plugable은 M2 MacBook Pro에서 기준 대비 향상이 작다고 보고했습니다. 서드파티 드라이버이며 Apple 기본 Metal 지원이 아니므로 macOS가 바뀔 때 호환성 변화가 있을 수 있습니다. 일상 구성이 아닌 실험으로 취급하십시오.', affiliateLinks: [
@@ -2138,7 +2129,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: 'iMac에 외장 GPU를 추가할 수 있습니까?', a: 'Apple Silicon iMac에서는 기본 방식으로 불가능하며 한계는 MacBook과 같습니다. Thunderbolt 3를 탑재한 Intel iMac은 구형 macOS에서 eGPU를 지원했습니다. 로컬 LLM이라면 별도 GPU 머신에서 Ollama를 실행하고 LAN으로 연결하십시오.' },
           { q: 'Mac에서 OCuLink eGPU를 사용할 수 있습니까?', a: '아니요. OCuLink 포트가 있는 Mac은 없습니다. OCuLink는 PC와 미니 PC용입니다. Mac에서는 실험적인 TinyGPU 드라이버를 쓰는 Thunderbolt 또는 USB4 eGPU, 또는 LAN으로 제공하는 OCuLink 미니 PC가 선택지입니다.' },
           { q: 'Apple이 Apple Silicon의 eGPU 지원을 되살릴까요?', a: '가능성이 낮습니다. Apple의 M 시리즈 칩은 GPU, CPU, 메모리를 하나의 패키지에 통합하며, 설계 방향은 확장성이 아니라 통합 메모리입니다. Apple은 eGPU 연산 지원을 복원할 계획을 발표하지 않았습니다.' },
-          { q: 'NVIDIA GPU로 추론하고 그 출력을 MacBook으로 전달할 수 있습니까?', a: '예, 권장되는 방법입니다. NVIDIA GPU가 있는 Windows 또는 Linux 머신에서 Ollama를 실행하고 LAN에 노출(OLLAMA_HOST=0.0.0.0)한 뒤, MacBook에서 Open WebUI, Cursor, Continue 또는 OpenAI 호환 클라이언트로 연결하십시오. MacBook은 UI를, NVIDIA 머신은 연산을 담당합니다.' },
+          { q: 'NVIDIA GPU로 추론하고 그 출력을 MacBook으로 전달할 수 있습니까?', a: '예, 권장되는 방법입니다. NVIDIA GPU가 있는 Windows 또는 Linux 머신에서 Ollama를 실행하고 LAN에 노출(OLLAMA_HOST=0.0.0.0)한 뒤, MacBook에서 Open WebUI 또는 OpenAI 호환 클라이언트로 연결하십시오. MacBook은 UI를, NVIDIA 머신은 연산을 담당합니다.' },
         ],
       },
       relatedReading: {
@@ -2213,7 +2204,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'name': 'NVIDIA GPU로 추론하고 그 출력을 MacBook으로 전달할 수 있습니까?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '예, 권장되는 방법입니다. NVIDIA GPU가 있는 Windows 또는 Linux 머신에서 Ollama를 실행하고 LAN에 노출(OLLAMA_HOST=0.0.0.0)한 뒤, MacBook에서 Open WebUI, Cursor, Continue 또는 OpenAI 호환 클라이언트로 연결하십시오. MacBook은 UI를, NVIDIA 머신은 연산을 담당합니다.',
+            'text': '예, 권장되는 방법입니다. NVIDIA GPU가 있는 Windows 또는 Linux 머신에서 Ollama를 실행하고 LAN에 노출(OLLAMA_HOST=0.0.0.0)한 뒤, MacBook에서 Open WebUI 또는 OpenAI 호환 클라이언트로 연결하십시오. MacBook은 UI를, NVIDIA 머신은 연산을 담당합니다.',
           },
         },
       ],
@@ -2242,6 +2233,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'MacBook eGPU와 로컬 AI: 2026년에 무엇이 작동하는가', datePublished: '2026-05-26', dateModified: '2026-11-22', url: 'https://www.promptquorum.com/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'ko' },
+    schema: { '@type': 'TechArticle', headline: 'MacBook eGPU와 로컬 AI: 2026년에 무엇이 작동하는가', datePublished: '2026-05-26', dateModified: '2026-12-13', url: 'https://www.promptquorum.com/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026', inLanguage: 'ko' },
   },
 }
