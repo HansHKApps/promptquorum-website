@@ -51,10 +51,10 @@ F0304 SKIPPED: held page until 2027-03-08
 F0305 SKIPPED: held page until 2027-03-08
 F0306 SKIPPED: held page until 2027-03-08
 F0307 SKIPPED: held page until 2027-03-08
-F0308 FIXED
-F0309 FIXED
-F0310 FIXED
-F0311 FIXED
+F0308 SKIPPED: held page (changed back)
+F0309 SKIPPED: held page (changed back)
+F0310 SKIPPED: held page (changed back)
+F0311 SKIPPED: held page (changed back)
 F0312 SKIPPED: held page (only HIGH findings fixed)
 F0313 SKIPPED: held page (only HIGH findings fixed)
 F0314 SKIPPED: held page (only HIGH findings fixed)
