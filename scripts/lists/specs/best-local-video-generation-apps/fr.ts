@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Un assistant de code IA qui produit des vidéos entières :** {app:openmontage} ; son README mentionne des clés de fournisseurs en ligne et une configuration vidéo locale facultative pour les possesseurs de GPU. **Des modèles cloud d’abord, un moteur local en option :** {app:open-generative-ai}, dont le README décrit une application de bureau capable de piloter une installation Wan2GP pour la vidéo locale.',
       '**AnimateDiff :** {app:animatediff} reste un nom connu des anciens guides, mais sa fiche du répertoire n’affiche aucune mise à jour depuis plus de trois mois, d’où l’avertissement du tableau ; le [guide AnimateDiff](/power-local-llm/animatediff-video-generation-guide) explique son rôle.',
       '**Un modèle plutôt qu’une application (Wan, LTX, HunyuanVideo) :** voir [Invideo contre la vidéo IA locale](/power-local-llm/local-ai-video-generation-vs-cloud), qui compare des modèles vidéo locaux à un service cloud.',
+      '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[Meilleurs générateurs d’images IA locaux](/power-local-llm/best-local-image-generation-apps) : la liste pour générer des images fixes sur votre propre ordinateur.',
       '[Invideo contre la vidéo IA locale](/power-local-llm/local-ai-video-generation-vs-cloud) : la comparaison de modèles vidéo locaux et d’un service cloud, avec licences et exigences matérielles.',
       '[Applications locales de montage vidéo IA comparées](/power-local-llm/local-ai-video-editing-compared) : le guide pour couper et finaliser les clips après leur génération.',
+      '[Meilleures applications locales de génération vidéo par IA pour Windows](/power-local-llm/best-local-video-generation-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

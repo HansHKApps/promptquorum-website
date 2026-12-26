@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Bildschirmaufnahmen und Produktdemos mit lokalen Untertiteln:** {app:openscreen}.',
       '**Hochskalieren und Bereinigen:** {app:vapourkit} (kostenlos, Windows und Linux), {app:frameshift} (kostenlos, Windows, über das Rechtsklickmenü) oder {app:topaz-video} (kostenpflichtig, Windows und Mac).',
       '**Eine kostenpflichtige Suite für Farbe, Audio und Schnitt mit Werkzeugen der Neural Engine:** {app:davinci-resolve-studio}.',
+      '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-video-editing-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[Lokale KI für Bild, Video und Bildverstehen im Vergleich](/power-local-llm/local-llm-images-video-compared): der weiter gefasste Leitfaden, der Werkzeuge zur Bild- und Videogenerierung mit Werkzeugen für Bildverstehen und OCR Aufgabe für Aufgabe vergleicht.',
       '[Beste lokale KI-Apps zum Bearbeiten und Hochskalieren von Fotos](/power-local-llm/best-local-photo-editing-upscaling-apps): dieselbe Auswahl für Fotos statt Video.',
       '[Beste lokale KI-Bildgeneratoren](/power-local-llm/best-local-image-generation-apps): die Gegenrichtung, neue Bilder aus Text erzeugen statt vorhandenes Material bearbeiten.',
+      '[Beste lokale KI-Videoschnitt-Apps für den Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Videoschnitt-Apps für Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Videoschnitt-Apps mit lokaler KI](/power-local-llm/best-local-ai-video-editing-apps-open-source): eine eigene Liste für Open-Source-Apps mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

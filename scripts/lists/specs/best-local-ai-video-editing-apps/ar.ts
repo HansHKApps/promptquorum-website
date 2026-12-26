@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**تسجيلات الشاشة والعروض التوضيحية للمنتجات بترجمة مصاحبة محلية:** {app:openscreen}.',
       '**رفع الدقة والتنظيف:** {app:vapourkit} (مجاني، ويندوز ولينكس) أو {app:frameshift} (مجاني، ويندوز، من قائمة النقر الأيمن) أو {app:topaz-video} (مدفوع، ويندوز وماك).',
       '**حزمة مدفوعة للألوان والصوت والمونتاج بأدوات Neural Engine:** {app:davinci-resolve-studio}.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) و[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[مقارنة أدوات الصور والفيديو والرؤية بالذكاء الاصطناعي المحلي](/power-local-llm/local-llm-images-video-compared): الدليل الأوسع الذي يقارن أدوات توليد الصور والفيديو بأدوات الرؤية وOCR، مهمةً بمهمة.',
       '[أفضل تطبيقات الذكاء الاصطناعي المحلي لتحرير الصور ورفع دقتها](/power-local-llm/best-local-photo-editing-upscaling-apps): الاختيار نفسه للصور الثابتة بدل الفيديو.',
       '[أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-image-generation-apps): الاتجاه المعاكس، أي إنشاء صور جديدة من نص بدل تحرير مادة موجودة.',
+      '[أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي على Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي على Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات تحرير الفيديو مفتوحة المصدر بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-video-editing-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

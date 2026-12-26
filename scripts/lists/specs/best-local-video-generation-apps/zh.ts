@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**能制作完整视频的 AI 编程助手：**{app:openmontage}；其 README 列出了在线服务商密钥，并为拥有 GPU 的用户提供可选的本地视频设置。**云端模型优先、本地引擎可选：**{app:open-generative-ai}，其 README 描述了可驱动 Wan2GP 安装来生成本地视频的桌面应用。',
       '**AnimateDiff：**{app:animatediff} 仍是旧教程里常见的名字，但其目录记录显示已超过三个月没有更新，因此表格带有警告；[AnimateDiff 指南](/power-local-llm/animatediff-video-generation-guide)介绍了它的作用。',
       '**要找模型而不是应用（Wan、LTX、HunyuanVideo）：**请看[Invideo 与本地 AI 视频对比](/power-local-llm/local-ai-video-generation-vs-cloud)，它把本地视频模型与云服务做了比较。',
+      '**只看某一种设备：**[Windows](/power-local-llm/best-local-video-generation-apps-for-windows) 有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[本地 AI 图像生成应用推荐](/power-local-llm/best-local-image-generation-apps)：在自己的电脑上生成静态图像的清单。',
       '[Invideo 与本地 AI 视频对比](/power-local-llm/local-ai-video-generation-vs-cloud)：对本地视频模型与云服务的比较，涉及许可证和硬件门槛。',
       '[本地 AI 视频剪辑应用对比](/power-local-llm/local-ai-video-editing-compared)：生成片段之后进行剪辑和收尾的指南。',
+      '[Windows 本地 AI 视频生成应用推荐](/power-local-llm/best-local-video-generation-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

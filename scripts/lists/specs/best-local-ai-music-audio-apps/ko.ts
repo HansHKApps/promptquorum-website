@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**Android 스마트폰에서 보컬 분리와 오디오 정리:** {app:nextgenup}.',
       '**직접 쓴 음표로 노래하는 목소리 만들기:** {app:openutau}.',
       '**표에 있는 다른 용도:** {app:neuralnote}는 오디오를 MIDI로 바꾸고, {app:neural-amp-modeler}는 기타 앰프를 모델링하며, {app:minuspod}는 팟캐스트 피드에서 광고를 잘라 내고, {app:izotope-ozone}와 {app:sonible-smarteq}는 마스터링과 이퀄라이저 플러그인입니다.',
+      '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac), [Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-music-audio-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[로컬 AI 음성·오디오 도구 비교](/power-local-llm/local-llm-voice-audio-compared): 음성, 발화, 오디오 도구를 나란히 비교하는 가이드입니다.',
       '[오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 8선](/power-local-llm/best-offline-speech-to-text-apps): 녹음을 텍스트로 바꾸는 목록입니다.',
       '[로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선](/power-local-llm/best-local-text-to-speech-apps): 텍스트를 음성으로 바꾸는 목록입니다.',
+      '[Mac용 로컬 AI 음악·오디오 앱 추천](/power-local-llm/best-local-ai-music-audio-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 음악·오디오 앱 추천](/power-local-llm/best-local-ai-music-audio-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 로컬 AI 음악·오디오 앱 추천](/power-local-llm/best-local-ai-music-audio-apps-open-source): 오픈소스 앱용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

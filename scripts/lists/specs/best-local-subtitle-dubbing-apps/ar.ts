@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**تحرير ملف ترجمة أو ضبط توقيته أو تحويله:** {app:subtitle-edit}.',
       '**ترجمة ملفات الترجمة الموجودة لديك تلقائيًا على خادم تديره بنفسك:** {app:lingarr}.',
       '**الدبلجة بصوت مستنسخ أو مصمَّم:** {app:voicestudio}. **ترجمة نصية حية ثنائية اللغة لكل ما يشغّله حاسوبك:** {app:tomoru} أو {app:audioscript}؛ وهما في الجدول وليسا ضمن الخيارات الثمانية.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) و[Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-local-subtitle-dubbing-apps-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[تطبيقات مونتاج الفيديو المحلية بالذكاء الاصطناعي: مقارنة](/power-local-llm/local-ai-video-editing-compared): مقارنة التطبيقات التي تقص الفيديو وتضيف إليه الترجمة وتحرّره على خط زمني.',
       '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/power-local-llm/best-offline-speech-to-text-apps): قائمة التفريغ النصي البسيط للصوت والفيديو دون ترجمة أو دبلجة.',
       '[أفضل تطبيقات الترجمة دون اتصال](/power-local-llm/best-offline-translation-apps): قائمة ترجمة النصوص والمستندات والكلام.',
+      '[أفضل تطبيقات الترجمة النصية والدبلجة لجهاز Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات الترجمة النصية والدبلجة لنظام Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات الترجمة النصية والدبلجة مفتوحة المصدر](/power-local-llm/best-local-subtitle-dubbing-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

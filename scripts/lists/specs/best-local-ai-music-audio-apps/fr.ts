@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**Séparateur de voix et nettoyage audio sur un téléphone Android :** {app:nextgenup}.',
       '**Une voix chantée à partir de notes que vous écrivez :** {app:openutau}.',
       '**Autres tâches du tableau :** {app:neuralnote} convertit l’audio en MIDI, {app:neural-amp-modeler} modélise des amplis de guitare, {app:minuspod} supprime la publicité des flux de podcasts, et {app:izotope-ozone} et {app:sonible-smarteq} sont des plug-ins de mastering et d’égalisation.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac), [Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) et [les applications open source](/power-local-llm/best-local-ai-music-audio-apps-open-source).',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[Outils vocaux et audio d’IA locale comparés](/power-local-llm/local-llm-voice-audio-compared) : le guide qui compare côte à côte les outils de voix, de parole et d’audio.',
       '[Meilleures applications de transcription hors ligne](/power-local-llm/best-offline-speech-to-text-apps) : la liste pour transformer des enregistrements en texte.',
       '[Meilleures applications de synthèse vocale locale](/power-local-llm/best-local-text-to-speech-apps) : la liste pour transformer du texte en voix.',
+      '[Meilleures applications de musique et d’audio en IA locale pour Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de musique et d’audio en IA locale pour Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleures applications open source de musique et d’audio en IA locale](/power-local-llm/best-local-ai-music-audio-apps-open-source) : une liste distincte pour les applications open source, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

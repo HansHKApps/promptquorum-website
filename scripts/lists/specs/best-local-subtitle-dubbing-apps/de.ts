@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Untertiteldatei bearbeiten, zeitlich anpassen oder konvertieren:** {app:subtitle-edit}.',
       '**Vorhandene Untertiteldateien automatisch übersetzen, auf einem eigenen Server:** {app:lingarr}.',
       '**Mit geklonter oder gestalteter Stimme synchronisieren:** {app:voicestudio}. **Live-Untertitel in zwei Sprachen für alles, was Ihr Computer abspielt:** {app:tomoru} oder {app:audioscript}; sie stehen in der Tabelle, gehören aber nicht zu den acht Empfehlungen.',
+      '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac), [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-subtitle-dubbing-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Lokale KI-Videoschnitt-Apps im Vergleich](/power-local-llm/local-ai-video-editing-compared): der Vergleich für Apps, die Video auf einer Zeitleiste schneiden, mit Untertiteln versehen und bearbeiten.',
       '[Beste Offline-Speech-to-Text-Apps](/power-local-llm/best-offline-speech-to-text-apps): die Liste für reine Transkripte von Audio und Video, ohne Übersetzung oder Dubbing.',
       '[Beste Offline-Übersetzungs-Apps](/power-local-llm/best-offline-translation-apps): die Liste für die Übersetzung von Text, Dokumenten und Sprache.',
+      '[Beste lokale Untertitel- und Dubbing-Apps für den Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale Untertitel- und Dubbing-Apps für Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Untertitel- und Dubbing-Apps](/power-local-llm/best-local-subtitle-dubbing-apps-open-source): eine eigene Liste für Open-Source-Apps mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

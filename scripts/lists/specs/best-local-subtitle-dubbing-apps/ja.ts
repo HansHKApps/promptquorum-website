@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**字幕ファイルの編集・タイミング調整・変換：**{app:subtitle-edit}。',
       '**手元の字幕ファイルを自前のサーバーで自動翻訳する：**{app:lingarr}。',
       '**クローンまたは設計した声で吹き替える：**{app:voicestudio}。**パソコンで再生中の音声にリアルタイムの二言語字幕を付ける：**{app:tomoru}、{app:audioscript}（表には載せていますが、8本の候補には含めていません）。',
+      '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)、[Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)、[オープンソース](/power-local-llm/best-local-subtitle-dubbing-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[ローカルAI動画編集アプリ比較](/power-local-llm/local-ai-video-editing-compared)：タイムライン上で動画をカット・字幕付け・編集するアプリの比較です。',
       '[オフライン音声認識アプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps)：翻訳や吹き替えなしの、音声・動画の文字起こし向け一覧です。',
       '[オフライン翻訳アプリおすすめ](/power-local-llm/best-offline-translation-apps)：テキスト、文書、音声の翻訳向け一覧です。',
+      '[Mac向け字幕・吹き替えアプリおすすめ](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向け字幕・吹き替えアプリおすすめ](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースの字幕・吹き替えアプリ](/power-local-llm/best-local-subtitle-dubbing-apps-open-source)：オープンソースのアプリ向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

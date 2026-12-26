@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Modifier, caler ou convertir un fichier de sous-titres :** {app:subtitle-edit}.',
       '**Traduire automatiquement des fichiers de sous-titres existants, sur un serveur que vous gérez :** {app:lingarr}.',
       '**Doubler avec une voix clonée ou conçue :** {app:voicestudio}. **Sous-titres bilingues en direct pour tout ce que lit votre ordinateur :** {app:tomoru} ou {app:audioscript} ; ils figurent dans le tableau, pas parmi les huit choix.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac), [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) et [les applications open source](/power-local-llm/best-local-subtitle-dubbing-apps-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Applications locales de montage vidéo par IA comparées](/power-local-llm/local-ai-video-editing-compared) : le comparatif des applications qui montent, sous-titrent et retouchent des vidéos sur une timeline.',
       '[Meilleures applications de reconnaissance vocale hors ligne](/power-local-llm/best-offline-speech-to-text-apps) : la liste pour les simples transcriptions d’audio et de vidéo, sans traduction ni doublage.',
       '[Meilleures applications de traduction hors ligne](/power-local-llm/best-offline-translation-apps) : la liste pour traduire du texte, des documents et de la parole.',
+      '[Meilleures applications de sous-titrage et de doublage pour Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de sous-titrage et de doublage pour Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleures applications open source de sous-titrage et de doublage](/power-local-llm/best-local-subtitle-dubbing-apps-open-source) : une liste distincte pour les applications open source, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

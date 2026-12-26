@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**ローカルで字幕を作れる画面録画と製品デモ：**{app:openscreen}。',
       '**アップスケールとクリーンアップ：**{app:vapourkit}（無料、WindowsとLinux）、{app:frameshift}（無料、Windows、右クリックメニューから）、{app:topaz-video}（有料、WindowsとMac）。',
       '**Neural Engineのツールを備えた、カラー、オーディオ、編集のための有料スイート：**{app:davinci-resolve-studio}。',
+      '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-video-editing-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[ローカルAIの画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像・動画の生成ツールとビジョン・OCRツールを、作業ごとに比べる幅広いガイドです。',
       '[おすすめのローカルAI写真編集・アップスケールアプリ](/power-local-llm/best-local-photo-editing-upscaling-apps)：動画ではなく静止画の写真で同じ選び方をします。',
       '[おすすめのローカルAI画像生成アプリ](/power-local-llm/best-local-image-generation-apps)：逆方向、つまり手元の素材を編集するのではなく、テキストから新しい画像を作ります。',
+      '[Mac向けローカルAI動画編集アプリおすすめ](/power-local-llm/best-local-ai-video-editing-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAI動画編集アプリおすすめ](/power-local-llm/best-local-ai-video-editing-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのローカルAI動画編集アプリおすすめ](/power-local-llm/best-local-ai-video-editing-apps-open-source)：オープンソースのアプリ向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

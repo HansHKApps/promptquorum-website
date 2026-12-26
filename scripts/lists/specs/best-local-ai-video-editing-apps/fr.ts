@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Enregistrements d’écran et démos de produit avec sous-titres locaux :** {app:openscreen}.',
       '**Agrandir et nettoyer :** {app:vapourkit} (gratuit, Windows et Linux), {app:frameshift} (gratuit, Windows, depuis le menu contextuel) ou {app:topaz-video} (payant, Windows et Mac).',
       '**Une suite payante pour l’étalonnage, l’audio et le montage avec des outils Neural Engine :** {app:davinci-resolve-studio}.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) et [les applications libres](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[Outils d’IA locale pour l’image, la vidéo et la vision comparés](/power-local-llm/local-llm-images-video-compared) : le guide plus large qui compare les outils de génération d’images et de vidéo avec les outils de vision et d’OCR, tâche par tâche.',
       '[Meilleures applications d’IA locale pour retoucher et agrandir des photos](/power-local-llm/best-local-photo-editing-upscaling-apps) : le même choix pour des photos plutôt que des vidéos.',
       '[Meilleurs générateurs d’images en IA locale](/power-local-llm/best-local-image-generation-apps) : le sens inverse, créer de nouvelles images à partir de texte plutôt que modifier des images existantes.',
+      '[Meilleures applications de montage vidéo avec IA locale pour Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de montage vidéo avec IA locale pour Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleures applications libres de montage vidéo à IA locale](/power-local-llm/best-local-ai-video-editing-apps-open-source) : une liste distincte pour les applications libres, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

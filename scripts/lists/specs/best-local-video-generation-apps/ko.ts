@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**전체 영상을 만들어 내는 AI 코딩 어시스턴트:** {app:openmontage}. README에는 온라인 제공업체 키와 GPU 보유자를 위한 선택적 로컬 영상 설정이 나옵니다. **클라우드 모델 우선, 로컬 엔진은 선택:** {app:open-generative-ai}. README는 Wan2GP 설치를 구동해 로컬 영상을 만들 수 있는 데스크톱 앱을 설명합니다.',
       '**AnimateDiff:** {app:animatediff}는 오래된 가이드에서 익숙한 이름이지만 디렉터리 기록에 3개월 넘게 업데이트가 없어 표에 경고가 붙습니다. [AnimateDiff 가이드](/power-local-llm/animatediff-video-generation-guide)가 그 기능을 설명합니다.',
       '**앱이 아니라 모델(Wan, LTX, HunyuanVideo):** 로컬 영상 모델과 클라우드 서비스를 비교한 [Invideo 대 로컬 AI 영상](/power-local-llm/local-ai-video-generation-vs-cloud)을 보십시오.',
+      '**한 가지 기기만 쓸 때:** [Windows](/power-local-llm/best-local-video-generation-apps-for-windows)에는 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[로컬 AI 이미지 생성 앱 추천](/power-local-llm/best-local-image-generation-apps): 내 컴퓨터에서 정지 이미지를 만드는 목록.',
       '[Invideo 대 로컬 AI 영상](/power-local-llm/local-ai-video-generation-vs-cloud): 라이선스와 하드웨어 문턱을 포함해 로컬 영상 모델과 클라우드 서비스를 비교한 글.',
       '[로컬 AI 영상 편집 앱 비교](/power-local-llm/local-ai-video-editing-compared): 영상을 생성한 뒤 자르고 마무리하는 가이드.',
+      '[Windows용 로컬 AI 영상 생성 앱 추천](/power-local-llm/best-local-video-generation-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

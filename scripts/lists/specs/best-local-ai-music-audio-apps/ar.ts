@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**فاصل الصوت وتنظيف الصوت على هاتف Android:** {app:nextgenup}.',
       '**صوت مغنّى من نوتات تكتبها:** {app:openutau}.',
       '**مهام أخرى في الجدول:** {app:neuralnote} يحوّل الصوت إلى MIDI، و{app:neural-amp-modeler} يحاكي مضخمات الغيتار، و{app:minuspod} يقصّ الإعلانات من تغذيات البودكاست، و{app:izotope-ozone} و{app:sonible-smarteq} إضافتان للماسترنغ والمعادل الصوتي.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac) و[Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-local-ai-music-audio-apps-open-source).',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[أدوات الصوت والكلام بالذكاء الاصطناعي المحلي: مقارنة](/power-local-llm/local-llm-voice-audio-compared): الدليل الذي يقارن جنبًا إلى جنب بين أدوات الصوت والكلام والموسيقى.',
       '[أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/power-local-llm/best-offline-speech-to-text-apps): القائمة الخاصة بتحويل التسجيلات إلى نص.',
       '[أفضل تطبيقات تحويل النص إلى كلام محليًا](/power-local-llm/best-local-text-to-speech-apps): القائمة الخاصة بتحويل النص إلى كلام.',
+      '[أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لنظام Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر](/power-local-llm/best-local-ai-music-audio-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

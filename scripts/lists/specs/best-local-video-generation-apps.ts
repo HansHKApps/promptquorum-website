@@ -56,6 +56,7 @@ export const en: ListCopy = {
       '**An AI coding assistant that produces whole videos:** {app:openmontage}; its README lists online provider keys and an optional local video setup for GPU owners. **Cloud models first, a local engine as an option:** {app:open-generative-ai}, whose README describes a desktop app that can drive a Wan2GP install for local video.',
       '**AnimateDiff:** {app:animatediff} is still a familiar name from older guides, but its directory record shows no update for more than three months, so the table carries a warning; the [AnimateDiff Guide](/power-local-llm/animatediff-video-generation-guide) explains what it does.',
       '**A model rather than an app (Wan, LTX, HunyuanVideo):** see [Invideo vs Local AI Video](/power-local-llm/local-ai-video-generation-vs-cloud), which compares local video models with a cloud service.',
+      '**One device only:** a separate list with its own picks exists for [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
     ],
   },
   picks: [
@@ -192,6 +193,7 @@ export const en: ListCopy = {
       '[Best Local AI Image Generator Apps](/power-local-llm/best-local-image-generation-apps): the list for generating still images on your own computer.',
       '[Invideo vs Local AI Video](/power-local-llm/local-ai-video-generation-vs-cloud): the comparison of local video models with a cloud service, including licences and the hardware gate.',
       '[Local AI Video Editing Apps Compared](/power-local-llm/local-ai-video-editing-compared): the guide for cutting and finishing clips after you generate them.',
+      '[Best Local AI Video Generator Apps for Windows](/power-local-llm/best-local-video-generation-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

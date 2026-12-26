@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Un asistente de programación con IA que produce videos completos:** {app:openmontage}; su README menciona claves de proveedores en línea y una configuración de video local opcional para quienes tienen GPU. **Modelos en la nube primero, motor local opcional:** {app:open-generative-ai}, cuyo README describe una app de escritorio que puede manejar una instalación de Wan2GP para video local.',
       '**AnimateDiff:** {app:animatediff} sigue siendo un nombre conocido de guías antiguas, pero su registro en el directorio no muestra ninguna actualización desde hace más de tres meses, por lo que la tabla incluye una advertencia; la [guía de AnimateDiff](/power-local-llm/animatediff-video-generation-guide) explica qué hace.',
       '**Un modelo en lugar de una app (Wan, LTX, HunyuanVideo):** consulta [Invideo frente a video con IA local](/power-local-llm/local-ai-video-generation-vs-cloud), que compara modelos de video locales con un servicio en la nube.',
+      '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[Mejores apps locales de generación de imágenes con IA](/power-local-llm/best-local-image-generation-apps): la lista para generar imágenes fijas en tu propio ordenador.',
       '[Invideo frente a video con IA local](/power-local-llm/local-ai-video-generation-vs-cloud): la comparación de modelos de video locales con un servicio en la nube, con licencias y barrera de hardware.',
       '[Apps locales de edición de video con IA comparadas](/power-local-llm/local-ai-video-editing-compared): la guía para cortar y terminar clips después de generarlos.',
+      '[Mejores apps locales de generación de vídeo con IA para Windows](/power-local-llm/best-local-video-generation-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

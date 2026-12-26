@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**로컬 자막이 있는 화면 녹화와 제품 데모:** {app:openscreen}.',
       '**업스케일과 화질 정리:** {app:vapourkit}(무료, Windows와 Linux), {app:frameshift}(무료, Windows, 우클릭 메뉴), {app:topaz-video}(유료, Windows와 Mac).',
       '**Neural Engine 도구를 갖춘 색 보정·오디오·편집용 유료 스위트:** {app:davinci-resolve-studio}.',
+      '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-video-editing-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[로컬 AI 이미지·영상·비전 도구 비교](/power-local-llm/local-llm-images-video-compared): 이미지·영상 생성 도구와 비전·OCR 도구를 작업별로 비교하는 더 넓은 가이드입니다.',
       '[로컬 AI 사진 편집·업스케일 앱 추천](/power-local-llm/best-local-photo-editing-upscaling-apps): 영상 대신 정지 사진에 같은 방식으로 앱을 고릅니다.',
       '[로컬 AI 이미지 생성 앱 추천](/power-local-llm/best-local-image-generation-apps): 반대 방향으로, 가진 영상을 편집하는 대신 텍스트로 새 이미지를 만듭니다.',
+      '[Mac용 로컬 AI 동영상 편집 앱 추천](/power-local-llm/best-local-ai-video-editing-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 동영상 편집 앱 추천](/power-local-llm/best-local-ai-video-editing-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 로컬 AI 동영상 편집 앱 추천](/power-local-llm/best-local-ai-video-editing-apps-open-source): 오픈소스 앱용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

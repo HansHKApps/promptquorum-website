@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Ein KI-Coding-Assistent, der ganze Videos produziert:** {app:openmontage}; laut README nutzt es Online-Anbieter-Schlüssel und bietet eine optionale lokale Videoeinrichtung für Besitzer einer GPU. **Zuerst Cloud-Modelle, eine lokale Engine als Option:** {app:open-generative-ai}, dessen README eine Desktop-App beschreibt, die eine Wan2GP-Installation für lokales Video ansteuern kann.',
       '**AnimateDiff:** {app:animatediff} ist aus älteren Anleitungen weiterhin ein bekannter Name, doch laut Verzeichnis gab es seit mehr als drei Monaten kein Update, deshalb trägt die Tabelle eine Warnung; der [AnimateDiff-Leitfaden](/power-local-llm/animatediff-video-generation-guide) erklärt, was es leistet.',
       '**Ein Modell statt einer App (Wan, LTX, HunyuanVideo):** siehe [Invideo vs. lokale KI-Videoerzeugung](/power-local-llm/local-ai-video-generation-vs-cloud), das lokale Videomodelle mit einem Cloud-Dienst vergleicht.',
+      '**Nur ein bestimmtes Gerät:** Für [Windows](/power-local-llm/best-local-video-generation-apps-for-windows) gibt es eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[Beste lokale KI-Bildgenerator-Apps](/power-local-llm/best-local-image-generation-apps): die Liste zum Erzeugen von Standbildern auf dem eigenen Computer.',
       '[Invideo vs. lokale KI-Videoerzeugung](/power-local-llm/local-ai-video-generation-vs-cloud): der Vergleich lokaler Videomodelle mit einem Cloud-Dienst, einschließlich Lizenzen und Hardware-Hürde.',
       '[Lokale KI-Apps zur Videobearbeitung im Vergleich](/power-local-llm/local-ai-video-editing-compared): der Leitfaden zum Schneiden und Fertigstellen von Clips nach dem Erzeugen.',
+      '[Beste lokale KI-Videogenerator-Apps für Windows](/power-local-llm/best-local-video-generation-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

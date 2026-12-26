@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Gravações de tela e demonstrações de produto com legendas locais:** {app:openscreen}.',
       '**Ampliar e limpar:** {app:vapourkit} (grátis, Windows e Linux), {app:frameshift} (grátis, Windows, pelo menu de contexto) ou {app:topaz-video} (pago, Windows e Mac).',
       '**Uma suíte paga para cor, áudio e edição com ferramentas do Neural Engine:** {app:davinci-resolve-studio}.',
+      '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[Ferramentas de IA local para imagem, vídeo e visão comparadas](/power-local-llm/local-llm-images-video-compared): o guia mais amplo que compara ferramentas de geração de imagem e vídeo com ferramentas de visão e OCR, tarefa por tarefa.',
       '[Melhores apps de IA local para editar e ampliar fotos](/power-local-llm/best-local-photo-editing-upscaling-apps): a mesma escolha para fotos em vez de vídeo.',
       '[Melhores geradores de imagem com IA local](/power-local-llm/best-local-image-generation-apps): o sentido oposto, criar imagens novas a partir de texto em vez de editar material que você já tem.',
+      '[Melhores apps de edição de vídeo com IA local para Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de edição de vídeo com IA local para Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores apps de código aberto de edição de vídeo com IA local](/power-local-llm/best-local-ai-video-editing-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

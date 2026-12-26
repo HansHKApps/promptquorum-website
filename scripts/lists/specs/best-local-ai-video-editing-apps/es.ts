@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Grabaciones de pantalla y demos de producto con subtítulos locales:** {app:openscreen}.',
       '**Escalar y limpiar:** {app:vapourkit} (gratis, Windows y Linux), {app:frameshift} (gratis, Windows, desde el menú contextual) o {app:topaz-video} (de pago, Windows y Mac).',
       '**Una suite de pago para color, audio y edición con herramientas de Neural Engine:** {app:davinci-resolve-studio}.',
+      '**Una lista más acotada:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) y [apps de código abierto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[Herramientas de IA local para imagen, video y visión comparadas](/power-local-llm/local-llm-images-video-compared): la guía más amplia que compara herramientas de generación de imagen y video con herramientas de visión y OCR, tarea por tarea.',
       '[Mejores apps de IA local para editar y escalar fotos](/power-local-llm/best-local-photo-editing-upscaling-apps): la misma elección para fotos en lugar de video.',
       '[Mejores generadores de imágenes con IA local](/power-local-llm/best-local-image-generation-apps): la dirección contraria, crear imágenes nuevas a partir de texto en vez de editar material que ya tienes.',
+      '[Mejores apps de edición de video con IA local para Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores apps de edición de video con IA local para Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores apps de código abierto de edición de video con IA local](/power-local-llm/best-local-ai-video-editing-apps-open-source): una lista aparte para apps de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

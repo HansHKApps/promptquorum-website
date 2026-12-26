@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**Separador de voz e limpeza de áudio em um celular Android:** {app:nextgenup}.',
       '**Uma voz cantada a partir de notas que você escreve:** {app:openutau}.',
       '**Outras tarefas da tabela:** {app:neuralnote} converte áudio em MIDI, {app:neural-amp-modeler} modela amplificadores de guitarra, {app:minuspod} corta anúncios de feeds de podcast, e {app:izotope-ozone} e {app:sonible-smarteq} são plug-ins de masterização e equalização.',
+      '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac), [Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-music-audio-apps-open-source).',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[Ferramentas de voz e áudio com IA local, comparadas](/power-local-llm/local-llm-voice-audio-compared): o guia que compara lado a lado ferramentas de voz, fala e áudio.',
       '[Melhores apps de transcrição offline](/power-local-llm/best-offline-speech-to-text-apps): a lista para transformar gravações em texto.',
       '[Melhores apps locais de texto para fala](/power-local-llm/best-local-text-to-speech-apps): a lista para transformar texto em fala.',
+      '[Melhores apps de música e áudio com IA local para Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de música e áudio com IA local para Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores apps de código aberto de música e áudio com IA local](/power-local-llm/best-local-ai-music-audio-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

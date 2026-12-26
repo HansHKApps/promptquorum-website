@@ -56,6 +56,7 @@ export const en: ListCopy = {
       '**Edit, time or convert a subtitle file:** {app:subtitle-edit}.',
       '**Automatically translate subtitle files you already have, on a server you run:** {app:lingarr}.',
       '**Dub with a cloned or designed voice:** {app:voicestudio}. **Live bilingual subtitles for whatever your computer plays:** {app:tomoru} or {app:audioscript}; they are in the table, not among the eight picks.',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac), [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) and [open-source apps](/power-local-llm/best-local-subtitle-dubbing-apps-open-source).',
     ],
   },
   picks: [
@@ -181,6 +182,9 @@ export const en: ListCopy = {
       '[Local AI Video Editing Apps Compared](/power-local-llm/local-ai-video-editing-compared): the comparison for apps that cut, caption and edit video on a timeline.',
       '[Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps): the list for plain transcripts of audio and video, without translation or dubbing.',
       '[Best Offline Translation Apps](/power-local-llm/best-offline-translation-apps): the list for translating text, documents and speech.',
+      '[Best Local Subtitle and Dubbing Apps for Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local Subtitle and Dubbing Apps for Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Subtitle and Dubbing Apps](/power-local-llm/best-local-subtitle-dubbing-apps-open-source): a separate list for open-source apps with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

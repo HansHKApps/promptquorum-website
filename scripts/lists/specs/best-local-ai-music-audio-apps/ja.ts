@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**Androidスマートフォンでボーカル分離と音声クリーニング：**{app:nextgenup}。',
       '**自分で書いた音符から歌声を作る：**{app:openutau}。',
       '**表にあるその他の用途：**{app:neuralnote}は音声をMIDIに変換し、{app:neural-amp-modeler}はギターアンプをモデリングし、{app:minuspod}はポッドキャストのフィードから広告を切り取ります。{app:izotope-ozone}と{app:sonible-smarteq}はマスタリングとイコライザーのプラグインです。',
+      '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-music-audio-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[ローカルAIの音声・オーディオツール比較](/power-local-llm/local-llm-voice-audio-compared)：音声、発話、オーディオのツールを並べて比較するガイドです。',
       '[音声・動画向けオフライン文字起こしアプリおすすめ8選](/power-local-llm/best-offline-speech-to-text-apps)：録音をテキストにするためのリストです。',
       '[ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選](/power-local-llm/best-local-text-to-speech-apps)：テキストを音声にするためのリストです。',
+      '[Mac向けローカルAI音楽・オーディオアプリおすすめ](/power-local-llm/best-local-ai-music-audio-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAI音楽・オーディオアプリおすすめ](/power-local-llm/best-local-ai-music-audio-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのローカルAI音楽・オーディオアプリおすすめ](/power-local-llm/best-local-ai-music-audio-apps-open-source)：オープンソースのアプリ向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

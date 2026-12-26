@@ -57,6 +57,7 @@ export const en: ListCopy = {
       '**Vocal splitter and audio cleaning on an Android phone:** {app:nextgenup}.',
       '**A sung voice from notes you write:** {app:openutau}.',
       '**Other jobs in the table:** {app:neuralnote} turns audio into MIDI, {app:neural-amp-modeler} models guitar amps, {app:minuspod} cuts ads from podcast feeds, and {app:izotope-ozone} and {app:sonible-smarteq} are mastering and equalizer plug-ins.',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac), [Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) and [open-source apps](/power-local-llm/best-local-ai-music-audio-apps-open-source).',
     ],
   },
   picks: [
@@ -181,6 +182,9 @@ export const en: ListCopy = {
       '[Local AI Voice & Audio Tools Compared](/power-local-llm/local-llm-voice-audio-compared): the guide that compares voice, speech and audio tools side by side.',
       '[Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps): the list for turning recordings into text.',
       '[Best Local Text-to-Speech Apps](/power-local-llm/best-local-text-to-speech-apps): the list for turning text into speech.',
+      '[Best Local AI Music and Audio Apps for Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Music and Audio Apps for Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Local AI Music and Audio Apps](/power-local-llm/best-local-ai-music-audio-apps-open-source): a separate list for open-source apps with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

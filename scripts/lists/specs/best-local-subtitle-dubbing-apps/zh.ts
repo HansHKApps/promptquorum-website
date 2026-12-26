@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**编辑、调整时间轴或转换字幕文件：**{app:subtitle-edit}。',
       '**在自己的服务器上自动翻译已有的字幕文件：**{app:lingarr}。',
       '**用克隆或设计的声音配音：**{app:voicestudio}。**给电脑正在播放的内容加实时双语字幕：**{app:tomoru} 或 {app:audioscript}；它们在表格里，但不在这8款推荐之中。',
+      '**想缩小范围：**[Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)、[Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) 和[开源应用](/power-local-llm/best-local-subtitle-dubbing-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[本地 AI 视频剪辑应用对比](/power-local-llm/local-ai-video-editing-compared)：在时间轴上剪辑、加字幕和编辑视频的应用对比。',
       '[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)：面向音频和视频纯转写的榜单，不含翻译和配音。',
       '[最佳离线翻译应用](/power-local-llm/best-offline-translation-apps)：面向文本、文档和语音翻译的榜单。',
+      '[Mac 最佳字幕与配音应用](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 最佳字幕与配音应用](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[最佳开源字幕与配音应用](/power-local-llm/best-local-subtitle-dubbing-apps-open-source)：单独的开源应用列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

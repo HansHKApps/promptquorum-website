@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**자막 파일 편집, 타이밍 조정, 변환:** {app:subtitle-edit}.',
       '**이미 있는 자막 파일을 직접 운영하는 서버에서 자동 번역:** {app:lingarr}.',
       '**복제하거나 설계한 목소리로 더빙:** {app:voicestudio}. **컴퓨터에서 재생 중인 소리에 실시간 이중 언어 자막 붙이기:** {app:tomoru}, {app:audioscript}. 이 둘은 표에 있지만 8개 추천에는 들어가지 않습니다.',
+      '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac), [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-subtitle-dubbing-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[로컬 AI 영상 편집 앱 비교](/power-local-llm/local-ai-video-editing-compared): 타임라인에서 영상을 자르고 자막을 넣고 편집하는 앱의 비교입니다.',
       '[오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps): 번역이나 더빙 없이 오디오와 영상을 전사하는 목록입니다.',
       '[오프라인 번역 앱 추천](/power-local-llm/best-offline-translation-apps): 텍스트, 문서, 음성을 번역하는 목록입니다.',
+      '[Mac 자막·더빙 앱 추천](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 자막·더빙 앱 추천](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 자막·더빙 앱 추천](/power-local-llm/best-local-subtitle-dubbing-apps-open-source): 오픈소스 앱용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

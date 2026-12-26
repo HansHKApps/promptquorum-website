@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**مساعد برمجة بالذكاء الاصطناعي ينتج مقاطع فيديو كاملة:** {app:openmontage}؛ يذكر ملف README الخاص به مفاتيح مزوّدين عبر الإنترنت وإعداد فيديو محلي اختياريًا لمن يملكون بطاقة رسوميات. **النماذج السحابية أولًا مع محرك محلي اختياري:** {app:open-generative-ai}، ويصف ملف README الخاص به تطبيق سطح مكتب يمكنه تشغيل نسخة Wan2GP لتوليد الفيديو محليًا.',
       '**AnimateDiff:** ما زال {app:animatediff} اسمًا مألوفًا من الأدلة القديمة، لكن سجله في الدليل لا يُظهر تحديثًا منذ أكثر من ثلاثة أشهر، لذلك يحمل الجدول تحذيرًا؛ ويشرح [دليل AnimateDiff](/power-local-llm/animatediff-video-generation-guide) ما يفعله.',
       '**نموذج لا تطبيق (Wan وLTX وHunyuanVideo):** راجع [Invideo مقابل الفيديو بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-video-generation-vs-cloud) الذي يقارن نماذج الفيديو المحلية بخدمة سحابية.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لنظام [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-image-generation-apps): القائمة الخاصة بتوليد الصور الثابتة على حاسوبك.',
       '[Invideo مقابل الفيديو بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-video-generation-vs-cloud): مقارنة نماذج الفيديو المحلية بخدمة سحابية، بما في ذلك الرخص وعتبة العتاد.',
       '[تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: مقارنة](/power-local-llm/local-ai-video-editing-compared): الدليل الخاص بقصّ المقاطع وإنهائها بعد توليدها.',
+      '[أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز](/power-local-llm/best-local-video-generation-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

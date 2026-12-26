@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Editar, ajustar o tempo ou converter um arquivo de legendas:** {app:subtitle-edit}.',
       '**Traduzir automaticamente arquivos de legendas que você já tem, em um servidor seu:** {app:lingarr}.',
       '**Dublar com uma voz clonada ou criada:** {app:voicestudio}. **Legendas bilíngues ao vivo de tudo o que o computador reproduz:** {app:tomoru} ou {app:audioscript}; eles estão na tabela, mas não entre as oito opções.',
+      '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac), [Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-subtitle-dubbing-apps-open-source).',
     ],
   },
   picks: [
@@ -170,6 +171,9 @@ export const copy: ListCopy = {
       '[Apps locais de edição de vídeo com IA comparados](/power-local-llm/local-ai-video-editing-compared): a comparação de apps que cortam, legendam e editam vídeo em uma linha do tempo.',
       '[Melhores apps de voz para texto offline](/power-local-llm/best-offline-speech-to-text-apps): a lista para transcrições simples de áudio e vídeo, sem tradução nem dublagem.',
       '[Melhores apps de tradução offline](/power-local-llm/best-offline-translation-apps): a lista para traduzir texto, documentos e fala.',
+      '[Melhores apps de legendas e dublagem para Mac](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de legendas e dublagem para Windows](/power-local-llm/best-local-subtitle-dubbing-apps-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores apps de legendas e dublagem de código aberto](/power-local-llm/best-local-subtitle-dubbing-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

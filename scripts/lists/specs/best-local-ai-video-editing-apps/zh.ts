@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**带本地字幕的屏幕录制和产品演示：**{app:openscreen}。',
       '**放大与清理：**{app:vapourkit}（免费，Windows 和 Linux）、{app:frameshift}（免费，Windows，通过右键菜单）或 {app:topaz-video}（付费，Windows 和 Mac）。',
       '**带 Neural Engine 工具、用于调色、音频和剪辑的付费套件：**{app:davinci-resolve-studio}。',
+      '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-video-editing-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -169,6 +170,9 @@ export const copy: ListCopy = {
       '[本地 AI 图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：按任务比较图像和视频生成工具以及视觉和 OCR 工具的更宽泛指南。',
       '[最佳本地 AI 照片编辑与放大应用](/power-local-llm/best-local-photo-editing-upscaling-apps)：针对静态照片而非视频的同类选择。',
       '[最佳本地 AI 图像生成应用](/power-local-llm/best-local-image-generation-apps)：反方向，用文字生成新图像，而不是编辑已有素材。',
+      '[Mac 本地 AI 视频剪辑应用推荐](/power-local-llm/best-local-ai-video-editing-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 本地 AI 视频剪辑应用推荐](/power-local-llm/best-local-ai-video-editing-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[开源本地 AI 视频剪辑应用推荐](/power-local-llm/best-local-ai-video-editing-apps-open-source)：单独的开源应用列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

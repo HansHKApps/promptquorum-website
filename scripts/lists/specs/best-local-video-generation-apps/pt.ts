@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Um assistente de programação com IA que produz vídeos inteiros:** {app:openmontage}; o README menciona chaves de provedores online e uma configuração de vídeo local opcional para quem tem GPU. **Modelos na nuvem primeiro, motor local opcional:** {app:open-generative-ai}, cujo README descreve um app de desktop que pode controlar uma instalação do Wan2GP para vídeo local.',
       '**AnimateDiff:** {app:animatediff} continua sendo um nome conhecido de guias antigos, mas o registro no diretório não mostra atualização há mais de três meses, por isso a tabela traz um aviso; o [guia do AnimateDiff](/power-local-llm/animatediff-video-generation-guide) explica o que ele faz.',
       '**Um modelo em vez de um app (Wan, LTX, HunyuanVideo):** veja [Invideo versus vídeo com IA local](/power-local-llm/local-ai-video-generation-vs-cloud), que compara modelos de vídeo locais com um serviço na nuvem.',
+      '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[Melhores apps locais de geração de imagens com IA](/power-local-llm/best-local-image-generation-apps): a lista para gerar imagens estáticas no seu próprio computador.',
       '[Invideo versus vídeo com IA local](/power-local-llm/local-ai-video-generation-vs-cloud): a comparação de modelos de vídeo locais com um serviço na nuvem, com licenças e a barreira de hardware.',
       '[Apps locais de edição de vídeo com IA comparados](/power-local-llm/local-ai-video-editing-compared): o guia para cortar e finalizar clipes depois de gerá-los.',
+      '[Melhores apps locais de geração de vídeo com IA para Windows](/power-local-llm/best-local-video-generation-apps-for-windows): uma lista separada para Windows, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

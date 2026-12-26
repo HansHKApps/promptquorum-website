@@ -54,6 +54,7 @@ export const en: ListCopy = {
       '**Screen recordings and product demos with local captions:** {app:openscreen}.',
       '**Upscaling and clean-up:** {app:vapourkit} (free, Windows and Linux), {app:frameshift} (free, Windows, from the right-click menu) or {app:topaz-video} (paid, Windows and Mac).',
       '**A paid suite for colour, audio and editing with Neural Engine tools:** {app:davinci-resolve-studio}.',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [open-source apps](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
   },
   picks: [
@@ -180,6 +181,9 @@ export const en: ListCopy = {
       '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the wider guide that compares image and video generation tools with vision and OCR tools, one job at a time.',
       '[Best Local AI Photo Editing and Upscaling Apps](/power-local-llm/best-local-photo-editing-upscaling-apps): the same choice for still photos instead of video.',
       '[Best Local AI Image Generator Apps](/power-local-llm/best-local-image-generation-apps): the other direction, making new images from text instead of editing footage you already have.',
+      '[Best Local AI Video Editing Apps for Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Video Editing Apps for Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Local AI Video Editing Apps](/power-local-llm/best-local-ai-video-editing-apps-open-source): a separate list for open-source apps with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

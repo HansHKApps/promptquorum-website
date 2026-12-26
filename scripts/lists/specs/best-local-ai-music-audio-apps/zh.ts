@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**在 Android 手机上做人声分离和音频清理：**{app:nextgenup}。',
       '**用自己写的音符合成歌声：**{app:openutau}。',
       '**表格里的其他用途：**{app:neuralnote} 把音频转成 MIDI，{app:neural-amp-modeler} 为吉他音箱建模，{app:minuspod} 从播客订阅源中剪掉广告，{app:izotope-ozone} 和 {app:sonible-smarteq} 是母带处理和均衡器插件。',
+      '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-music-audio-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[本地 AI 语音与音频工具对比](/power-local-llm/local-llm-voice-audio-compared)：并排比较语音、语音合成与音频工具的指南。',
       '[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)：把录音转成文字的列表。',
       '[最佳本地文字转语音应用](/power-local-llm/best-local-text-to-speech-apps)：把文字转成语音的列表。',
+      '[Mac 本地AI音乐与音频应用推荐](/power-local-llm/best-local-ai-music-audio-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 本地AI音乐与音频应用推荐](/power-local-llm/best-local-ai-music-audio-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[开源本地AI音乐与音频应用推荐](/power-local-llm/best-local-ai-music-audio-apps-open-source)：单独的开源应用列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

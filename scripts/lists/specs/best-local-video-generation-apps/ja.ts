@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**動画全体を作るAIコーディングアシスタント：**{app:openmontage}。READMEにはオンライン事業者のキーと、GPUを持つ人向けの任意のローカル動画設定が記載されています。**クラウドのモデルが中心で、ローカルエンジンは任意：**{app:open-generative-ai}。READMEには、Wan2GPのインストールを操作してローカル動画を作れるデスクトップアプリが説明されています。',
       '**AnimateDiff：**{app:animatediff}は古い解説でおなじみの名前ですが、ディレクトリ記録では3か月以上更新がないため、表に警告が付いています。何ができるかは[AnimateDiffガイド](/power-local-llm/animatediff-video-generation-guide)で説明しています。',
       '**アプリではなくモデル（Wan、LTX、HunyuanVideo）：**ローカルの動画モデルとクラウドサービスを比較した[Invideo対ローカルAI動画](/power-local-llm/local-ai-video-generation-vs-cloud)を参照してください。',
+      '**特定の端末だけ：**[Windows](/power-local-llm/best-local-video-generation-apps-for-windows)には、独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -181,6 +182,7 @@ export const copy: ListCopy = {
       '[ローカル画像生成AIアプリおすすめ](/power-local-llm/best-local-image-generation-apps)：自分のパソコンで静止画を生成するためのリストです。',
       '[Invideo対ローカルAI動画](/power-local-llm/local-ai-video-generation-vs-cloud)：ローカルの動画モデルとクラウドサービスを、ライセンスとハードウェアの壁を含めて比較します。',
       '[ローカルAI動画編集アプリ比較](/power-local-llm/local-ai-video-editing-compared)：生成したクリップをカットして仕上げるためのガイドです。',
+      '[Windows向けローカル動画生成AIアプリおすすめ](/power-local-llm/best-local-video-generation-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

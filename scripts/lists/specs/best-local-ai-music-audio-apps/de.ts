@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**Vocal-Splitter und Audio-Bereinigung auf einem Android-Smartphone:** {app:nextgenup}.',
       '**Eine Singstimme aus selbst geschriebenen Noten:** {app:openutau}.',
       '**Weitere Aufgaben aus der Tabelle:** {app:neuralnote} wandelt Audio in MIDI um, {app:neural-amp-modeler} bildet Gitarrenverstärker nach, {app:minuspod} schneidet Werbung aus Podcast-Feeds, und {app:izotope-ozone} und {app:sonible-smarteq} sind Plug-ins für Mastering und Equalizing.',
+      '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac), [Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-music-audio-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -171,6 +172,9 @@ export const copy: ListCopy = {
       '[Lokale KI für Sprache und Audio im Vergleich](/power-local-llm/local-llm-voice-audio-compared): der Leitfaden, der Sprach- und Audiowerkzeuge nebeneinanderstellt.',
       '[Beste Offline-Speech-to-Text-Apps](/power-local-llm/best-offline-speech-to-text-apps): die Liste für das Umwandeln von Aufnahmen in Text.',
       '[Beste lokale Text-to-Speech-Apps](/power-local-llm/best-local-text-to-speech-apps): die Liste für das Umwandeln von Text in Sprache.',
+      '[Beste lokale KI-Musik- und Audio-Apps für den Mac](/power-local-llm/best-local-ai-music-audio-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Musik- und Audio-Apps für Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Apps für lokale KI-Musik und Audio](/power-local-llm/best-local-ai-music-audio-apps-open-source): eine eigene Liste für Open-Source-Apps mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',
