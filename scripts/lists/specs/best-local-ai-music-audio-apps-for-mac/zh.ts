@@ -135,8 +135,8 @@ export const copy: ListCopy = {
   mistakes: {
     title: '常见错误',
     items: [
-      '**以为免费应用就意味着对结果拥有免费的权利。** [Remiqora README](https://github.com/inikolax/remiqora) 说生成的曲目适用制作它的模型的许可证，[Mirli README](https://github.com/mirli-ai/soundbox) 把部分模型标为按营收设限或非商业，[NeuralNote README](https://github.com/DamRsn/NeuralNote) 说 MuScriptor 权重仅限非商业。你分离或修复的录音也可能属于别人，所以发布或出售之前请两方面都核对。这是一般性信息，不是法律意见。',
-      '**未经许可模仿真人的声音或艺术家的声音。** [AudioSmith 网站](https://actnow.dev/audiosmith)说只有在本人同意时才应克隆声音。各国对声音、姓名和肖像权的规定可能不同。为这份列表阅读的页面描述的是模型许可证，PromptQuorum 没有核查任何模型是用什么数据训练的。这是一般性信息，不是法律意见。',
+      '**以为免费应用就意味着对结果拥有免费的权利。** [Remiqora README](https://github.com/inikolax/remiqora) 说生成的曲目适用制作它的模型的许可证，并转述了 ACE-Step 1.5 作者关于因风格相似而无意侵犯版权的警告；[Mirli README](https://github.com/mirli-ai/soundbox) 把部分模型标为按营收设限或非商业，[NeuralNote README](https://github.com/DamRsn/NeuralNote) 说 MuScriptor 权重仅限非商业。你分离或修复的录音也可能属于别人，所以发布或出售之前请两方面都核对。这是一般性信息，不是法律意见。',
+      '**未经许可模仿真人的声音或艺术家的声音。** [AudioSmith 网站](https://actnow.dev/audiosmith)说只有在本人同意时才应克隆声音。各国对声音、姓名和肖像权的规定可能不同。为这份列表阅读的页面描述的是模型许可证，PromptQuorum 没有核查任何模型是用什么数据训练的；Remiqora README 说，它用于分轨的 Demucs 权重的许可证并不明确，因为部分训练数据只能用于研究。这是一般性信息，不是法律意见。',
       '**在 Intel Mac 上安装仅限 Apple silicon 的应用。** [Remiqora 网站](https://remiqora.com)说明不支持 Intel Mac，[AudioSmith 网站](https://actnow.dev/audiosmith)列出 Apple silicon，[OpenUtau 网站](https://www.openutau.com)只列出 arm64 的 Mac 版本，所以请先在“关于本机”里确认芯片。',
       '**以为“本地”就意味着不会有任何联网。** 请查看“运行方式”一列和应用自己的说明：[AudioSmith README](https://github.com/hehehai/AudioSmith) 列出模型下载、每日更新检查和可选的云服务商，[Mirli 网站](https://mirli.app)提到了可以关闭的每日更新检查。',
       '**指望插件自己产生声音。** NeuralNote 输出 MIDI 音符，Neural Amp Modeler 处理的是你演奏的吉他；想根据提示得到成品音乐，请使用 Remiqora 这样的生成应用。',

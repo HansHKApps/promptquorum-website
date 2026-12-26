@@ -135,8 +135,8 @@ export const copy: ListCopy = {
   mistakes: {
     title: 'よくある間違い',
     items: [
-      '**無料のアプリなら結果の権利も自由だと思い込むこと。**[RemiqoraのREADME](https://github.com/inikolax/remiqora)は、生成した曲は作ったモデルのライセンスの対象になると述べ、[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルが売上による制限または非商用だと述べ、[NeuralNoteのREADME](https://github.com/DamRsn/NeuralNote)はMuScriptorの重みが非商用だと述べています。分離したり補修したりする録音自体が他人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。',
-      '**実在する人物の声やアーティストの音を許可なく真似ること。**[AudioSmithのサイト](https://actnow.dev/audiosmith)は、声のクローンは本人の同意がある場合のみ行うよう述べています。声、名前、肖像に関する権利は国によって異なる場合があります。このリストのために読んだページはモデルのライセンスを説明するもので、PromptQuorumは各モデルがどのデータで学習されたかを調べていません。これは一般的な情報であり、法的助言ではありません。',
+      '**無料のアプリなら結果の権利も自由だと思い込むこと。**[RemiqoraのREADME](https://github.com/inikolax/remiqora)は、生成した曲は作ったモデルのライセンスの対象になると述べ、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告も伝え、[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルが売上による制限または非商用だと述べ、[NeuralNoteのREADME](https://github.com/DamRsn/NeuralNote)はMuScriptorの重みが非商用だと述べています。分離したり補修したりする録音自体が他人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。',
+      '**実在する人物の声やアーティストの音を許可なく真似ること。**[AudioSmithのサイト](https://actnow.dev/audiosmith)は、声のクローンは本人の同意がある場合のみ行うよう述べています。声、名前、肖像に関する権利は国によって異なる場合があります。このリストのために読んだページはモデルのライセンスを説明するもので、PromptQuorumは各モデルがどのデータで学習されたかを調べておらず、RemiqoraのREADMEは、ステム分離に使うDemucsの重みのライセンスについて、学習データの一部が研究用途に限られていたため明確でないと述べています。これは一般的な情報であり、法的助言ではありません。',
       '**IntelのMacにApple silicon専用のアプリを入れること。**[Remiqoraのサイト](https://remiqora.com)はIntel Macは非対応と述べ、[AudioSmithのサイト](https://actnow.dev/audiosmith)はApple siliconを掲載し、[OpenUtauのサイト](https://www.openutau.com)はarm64のMac版のみを掲載しています。まず「このMacについて」でチップを確認してください。',
       '**「ローカル」ならネットに何もつながらないと思い込むこと。**「動作環境」の列とアプリ自身の説明を確認してください。[AudioSmithのREADME](https://github.com/hehehai/AudioSmith)にはモデルのダウンロード、1日1回の更新確認、任意のクラウド事業者が挙げられ、[Mirliのサイト](https://mirli.app)にはオフにできる1日1回の更新確認が書かれています。',
       '**プラグインが自分で音を作ると期待すること。**NeuralNoteはMIDIノートを出力し、Neural Amp Modelerは弾いたギターを加工します。プロンプトから完成した音楽を作るには、Remiqoraのような生成アプリを使ってください。',
