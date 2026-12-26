@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, apiServer: true, multiFormat: true, citations: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-11', // GitHub release/last commit, read 2026-12-11
+  lastUpstreamUpdate: '2026-12-26', // GitHub API: latest release v1.1.0 2026-12-07, last push 2026-12-26, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/infiniflow/ragflow/commits',
 }

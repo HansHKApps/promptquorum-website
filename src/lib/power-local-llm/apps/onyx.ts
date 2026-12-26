@@ -16,7 +16,7 @@ export const app: ToolRecord = {
   categories: ['rag-frameworks', 'local-search'],
   interfaces: ['web'],
   locality: 'hybrid',
-  platforms: ['web', 'linux'],
+  platforms: ['web', 'linux', 'mac', 'win'], // self-hosted: docs.onyx.app quickstart has Linux / macOS and Windows (PowerShell) install-script tabs and a desktop app for Windows, macOS and Linux (read 2026-12-26)
   worksWith: ['Ollama', 'OpenAI API', 'Anthropic API'],
   engine: 'external',
   license: 'MIT (core) + Enterprise Edition proprietary',
@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   // multiVector false — Vespa is a fixed, required part of the architecture; a GitHub issue requesting alternative vector DB support was closed "not planned" (github.com/onyx-dot-app/onyx/issues/1165).
   compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true, webSearch: true, privateDocs: true },
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-03', // GitHub release v5.2.0, read 2026-12-12
+  lastUpstreamUpdate: '2026-12-26', // GitHub API: latest release v6.0.1 2026-12-24, last push 2026-12-26, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/onyx-dot-app/onyx',
   reviewSlug: 'onyx-review', // dedicated PromptQuorum review — pinned to #1 in the article index
 }

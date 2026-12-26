@@ -37,8 +37,8 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['mac', 'win', 'linux'],
   installEvidence: 'Website and docs (read 2026-12-22): `curl -fsSL https://mercury-cli.ai/install | sh` on macOS and Linux, `irm https://mercury-cli.ai/install.ps1 | iex` on Windows, or npm install -g mercury-tech-cli, bun, Homebrew (macOS/Linux x64) or mise; then run `mercury` in a project folder. A local model needs a download confirmed in the model picker.',
-  lastUpstreamUpdate: '2026-12-17',
-  lastUpstreamUpdateSource: 'https://github.com/Whq02/MercuryCLI/releases/tag/v1.1.10',
+  lastUpstreamUpdate: '2026-12-23', // GitHub API: latest release 2.0.1 2026-12-23, last push 2026-12-23, read 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/Whq02/MercuryCLI/releases',
   pqReview: { date: '2026-12-22', version: '1.1.10', versionSourceUrl: 'https://github.com/Whq02/MercuryCLI/releases/tag/v1.1.10' },
   tagline: {
     en: 'Free Apache-2.0 open-source terminal coding agent for macOS, Linux and Windows: 85 model providers with your own sign-in, or local models through a built-in llama.cpp engine, Ollama, LM Studio or vLLM; MCP support, no Mercury account',

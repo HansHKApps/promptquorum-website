@@ -40,6 +40,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, agentMode: true, codeExecution: true, webBrowsing: true },
   lastVerifiedDate: '2026-12-14',
-  lastUpstreamUpdate: '2026-09-18', // GitHub API (release v1.20.0 / last push), read 2026-12-14
+  lastUpstreamUpdate: '2026-12-26', // GitHub API: latest release v1.21.0 2026-12-25, last push 2026-12-26, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/itayinbarr/little-coder/releases',
 }

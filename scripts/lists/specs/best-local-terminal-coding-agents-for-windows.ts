@@ -90,7 +90,7 @@ export const en: ListCopy = {
       slug: 'github-copilot-cli-local',
       role: 'Winget Install and Local Models Through Ollama',
       bestFor: 'winget, GitHub subscribers',
-      why: '**GitHub Copilot CLI installs on Windows with `winget install GitHub.Copilot` or npm, and its [README](https://github.com/github/copilot-cli#readme) lists PowerShell v6 or higher as the Windows requirement.** GitHub’s [documentation on adding models](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models) says it discovers models served by Ollama on your machine and describes a `COPILOT_OFFLINE` setting that stops it contacting GitHub’s servers, with a local model provider needed for full network isolation. The same page says Windows users with the required system specifications can install a local model called MAI Code 1.1 Flash from the model picker.',
+      why: '**GitHub Copilot CLI installs on Windows with `winget install GitHub.Copilot` or npm, and its [README](https://github.com/github/copilot-cli#readme) lists PowerShell v6 or higher as the Windows requirement.** GitHub’s [documentation on adding models](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models) says it discovers models served by Ollama on your machine and describes a `COPILOT_OFFLINE` setting that stops it contacting GitHub’s servers, with a local model provider needed for full network isolation. The same page says Windows users with an NVIDIA GPU, at least 96 GB of available combined RAM and 60 GB of available storage can install a local model called MAI Code 1.1 Flash from the model picker (public preview, started with the `--experimental` option).',
       skip: 'Skip it if you want to use no account at all: the README lists an active Copilot subscription among its requirements.',
     },
     {
@@ -161,8 +161,8 @@ export const en: ListCopy = {
       { q: 'How do I install a terminal coding agent on Windows?', a: 'The makers list winget for Crush, GitHub Copilot CLI and Codewhale, PowerShell installer scripts for Codex CLI, Mercury CLI, Oh My Pi and Devo, npm for several of them, and a setup file for the gptme desktop app. Open the README linked in each pick for the exact command.' },
       { q: 'Can an agent in WSL use Ollama running on Windows?', a: 'Microsoft’s [WSL networking page](https://learn.microsoft.com/en-us/windows/wsl/networking) says that in the default NAT mode you reach a Windows app from Linux through the host’s IP address, and that on Windows 11 22H2 and higher you can turn on mirrored mode, after which both sides can use localhost. Check that page for the setup steps before you point an agent at the server.' },
       { q: 'Is there a sandbox for agent commands on Windows?', a: 'It depends on the agent. OpenAI documents a native Windows sandbox for Codex, Devo asks you to approve a one-time sandbox setup, and Codewhale’s README says Windows has no OS sandbox yet. For the other picks the makers describe approval or permission modes, so read each one before you use it.' },
-      { q: 'Can I run a terminal coding agent with a local model on Windows?', a: 'Yes, according to the makers’ own pages each of the eight can be pointed at a local model: Codex CLI with its `--oss` flag, Mercury CLI with `/localsetup`, GitHub Copilot CLI with models served by Ollama, gptme with `-m local/<model>`. How large a model your PC can hold depends on its memory and graphics card, and PromptQuorum has not measured speed.' },
-      { q: 'Where are OpenCode and Aider?', a: 'Both have their own PromptQuorum reviews, [OpenCode](/power-local-llm/opencode-review) and [Aider](/power-local-llm/aider-review), and a row in the table with its last update date. The eight picks are a selection, not a ranking of every agent in the category.' },
+      { q: 'Can I run a terminal coding agent with a local model on Windows?', a: 'Yes, according to the makers’ pages and Ollama’s Codex page each of the eight can be pointed at a local model: Codex CLI with its `--oss` flag, Mercury CLI with `/localsetup`, GitHub Copilot CLI with models served by Ollama, gptme with `-m local/<model>`. How large a model your PC can hold depends on its memory and graphics card, and PromptQuorum has not measured speed.' },
+      { q: 'Where are OpenCode and Aider?', a: 'Both have their own PromptQuorum reviews, OpenCode and [Aider](/power-local-llm/aider-review), and a row in the table with its last update date; the OpenCode review opens from its row. The eight picks are a selection, not a ranking of every agent in the category.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
   },
@@ -210,7 +210,7 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-terminal-coding-agents',
-  roundup: { cats: ['terminal-coding-agents'], plat: 'win', exclude: ['claude-command-center', 'cloud-cli', 'codeg', 'mindfs', 'munder-difflin', 'openchamber', 'valo', 'eca', 'loors'] },
+  roundup: { cats: ['terminal-coding-agents'], plat: 'win', exclude: ['claude-command-center', 'cloud-cli', 'codeg', 'mindfs', 'munder-difflin', 'openchamber', 'valo', 'eca', 'loors', 'blackbox-ai', 'terax', 'openbitfun'] },
   guideSlug: 'local-llm-code-development-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

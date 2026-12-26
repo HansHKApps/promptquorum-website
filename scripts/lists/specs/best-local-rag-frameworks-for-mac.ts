@@ -98,7 +98,7 @@ export const en: ListCopy = {
       role: 'Keeps the Index Current as Your Files Change',
       bestFor: 'Indexes that follow changing files',
       why: '**CocoIndex is an Apache-2.0 Python framework for incremental indexing: it reprocesses only the inputs that changed, so an index of your documents stays current.** [The install page](https://cocoindex.io/docs/getting_started/installation) lists Python 3.11 to 3.13 and macOS 11.0 or newer on arm64 or 10.12 or newer on x86_64, and the [README](https://github.com/cocoindex-io/cocoindex) shows a retrieval pipeline over PDFs with a vector index.',
-      skip: 'Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s embedding example uses sentence-transformers rather than a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.',
+      skip: 'Skip it if you want a finished question-answering tool: it prepares and updates the index, and the README’s example list includes a PDF-to-RAG-index pipeline and a code-embedding example that uses sentence-transformers, not a bundled chat model. [The homepage](https://cocoindex.io) also mentions a paid Plus offering next to the open-source framework, and the directory lists it as freemium.',
     },
     {
       slug: 'vespa',
@@ -209,7 +209,7 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-rag-tools',
-  roundup: { cats: ['rag-frameworks'], plat: 'mac', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane'] },
+  roundup: { cats: ['rag-frameworks'], plat: 'mac', include: ['privategpt', 'langchain'], exclude: ['longmemory', 'vane', 'surfsense'] },
   guideSlug: 'local-llm-knowledge-retrieval-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

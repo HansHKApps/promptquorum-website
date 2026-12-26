@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: '파일이 바뀌어도 인덱스를 최신으로 유지합니다',
       bestFor: '바뀌는 파일을 따라가는 인덱스',
       why: '**CocoIndex는 증분 인덱싱을 위한 Apache-2.0 라이선스의 Python 프레임워크로, 바뀐 입력만 다시 처리하므로 내 문서의 인덱스가 최신 상태로 유지됩니다.** [설치 페이지](https://cocoindex.io/docs/getting_started/installation)는 Python 3.11부터 3.13까지, arm64에서는 macOS 11.0 이상, x86_64에서는 macOS 10.12 이상을 명시하며, [README](https://github.com/cocoindex-io/cocoindex)는 PDF를 대상으로 벡터 인덱스를 만드는 검색 파이프라인 예시를 보여 줍니다.',
-      skip: '완성된 질의응답 도구를 원한다면 건너뛰십시오. 인덱스를 준비하고 갱신하는 도구이며, README의 임베딩 예시는 내장 채팅 모델이 아니라 sentence-transformers를 씁니다. [홈페이지](https://cocoindex.io)는 오픈소스 프레임워크와 별도로 유료 Plus 제공이 있다고 언급하며, 디렉터리는 이를 프리미엄(freemium)으로 분류합니다.',
+      skip: '완성된 질의응답 도구를 원한다면 건너뛰십시오. 인덱스를 준비하고 갱신하는 도구이며, README의 예시 목록에는 PDF에서 RAG 인덱스를 만드는 파이프라인과, 내장 채팅 모델이 아니라 sentence-transformers를 쓰는 코드 임베딩 예시가 있습니다. [홈페이지](https://cocoindex.io)는 오픈소스 프레임워크와 별도로 유료 Plus 제공이 있다고 언급하며, 디렉터리는 이를 프리미엄(freemium)으로 분류합니다.',
     },
     {
       slug: 'vespa',

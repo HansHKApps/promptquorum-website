@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { localLlm: true, dockerDeploy: true, apiServer: true, multiFormat: true, citations: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-08', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
+  lastUpstreamUpdate: '2026-12-23', // GitHub API: latest release v1.0.1 2026-06-18, last push 2026-12-23, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/zylon-ai/private-gpt',
 }

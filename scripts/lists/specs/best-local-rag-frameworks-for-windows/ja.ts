@@ -50,7 +50,7 @@ export const copy: ListCopy = {
       slug: 'lilbee',
       role: 'ScoopまたはPowerShellで入れる、検索機能内蔵の単一実行ファイル',
       bestFor: '1回の導入で検索まで使う',
-      why: '**lilbeeは、自分のファイルを対象にした無料のMITライセンスのローカル検索エンジンで、独自にモデルを動かし、単一の実行ファイルから出典付きで答えます。**[開発元のサイト](https://lilbee.sh)は、Scoopによる導入、PowerShellのインストールスクリプト、直接ダウンロードを挙げ、Windows版の既定のビルドはVulkanを使い、NVIDIAドライバーがあればScoopがCUDA版を入れると説明しています。そのドライバーはバージョン551.61以降が必要です。',
+      why: '**lilbeeは、自分のファイルを対象にした無料のMITライセンスのローカル検索エンジンで、独自にモデルを動かし、単一の実行ファイルから出典付きで答えます。**[開発元のサイト](https://lilbee.sh)は、Scoopによる導入、PowerShellのインストールスクリプト、直接ダウンロードを挙げ、Windows版の既定のビルドはVulkanを使い、NVIDIAドライバーがあればScoopがCUDA版を入れると説明し、古いCPU向けのCUDA版（`lilbee-compat-cuda`）にはNVIDIAドライバー551.61以降が必要だと述べています。',
       skip: 'コード署名付きのインストーラーが必要な場合は見送ってください。[開発元のサイト](https://lilbee.sh)は、Windows版はコード署名されておらず、初回にSmartScreenが警告することがあると述べています。同じサイトはWindowsについてx86_64だけを挙げ、古いCPU向けの互換ビルドを別に用意し、すべてのリリースがプレリリースだと述べています。',
     },
     {
@@ -65,7 +65,7 @@ export const copy: ListCopy = {
       role: 'PowerShellで入れる、Dockerベースのドキュメント回答ツール',
       bestFor: 'Dockerサーバー、出典付きの回答',
       why: '**DocsGPTは、出典付きの回答とエージェントを備えた、MITライセンスのセルフホスト型ドキュメント回答ツールです。**[README](https://github.com/arc53/DocsGPT)には、Windows向けにDockerの有無を確認し、docsgptコマンドを追加して起動するPowerShellのインストールスクリプトがあり、起動後は誰がアクセスできるようにするかと使うモデルを尋ねてきます。READMEはOllama、vLLM、その他のOpenAI互換サーバー経由のローカルモデルを挙げています。',
-      skip: 'Dockerを使いたくない場合は見送ってください。[開発元のトップページ](https://www.docsgpt.cloud)はDockerが必須だと述べており、READMEはDocker Desktopではなく、Docker Engineの導入ページへリンクしています。トップページには、無料のセルフホスト版のほか、有料のクラウド、マネージド、オンプレミスの選択肢も載っており、ディレクトリではフリーミアムに分類しています。',
+      skip: 'Dockerを使う方法を避けたい場合は見送ってください。ワンコマンドのインストーラーにはDockerが必要で（[開発元のトップページ](https://www.docsgpt.cloud)に「One command, Docker required」とあります）、一方で[pipでの導入ページ](https://docs.docsgpt.cloud/Deploying/Pip-Install)は、代わりにPython 3.12以降と自前のPostgreSQL、Redisを挙げています。READMEはDocker Desktopではなく、Docker Engineの導入ページへリンクしています。トップページには、無料のセルフホスト版のほか、有料のクラウド、マネージド、オンプレミスの選択肢も載っており、ディレクトリではフリーミアムに分類しています。',
     },
     {
       slug: 'openrag',
@@ -86,7 +86,7 @@ export const copy: ListCopy = {
       role: 'ファイルが変わっても索引を最新に保つ',
       bestFor: '変わり続けるファイルに追従する索引',
       why: '**CocoIndexは、増分インデックス作成のためのApache-2.0ライセンスのPythonフレームワークで、変更された入力だけを再処理するため、ドキュメントの索引が最新に保たれます。**[導入ページ](https://cocoindex.io/docs/getting_started/installation)はPython 3.11〜3.13と、x86_64上のWindows 10以降を挙げており、[README](https://github.com/cocoindex-io/cocoindex)はPDFに対するベクトル索引付きの検索パイプラインを示しています。',
-      skip: '完成済みの質問応答ツールが欲しい場合は見送ってください。索引を用意して更新するもので、READMEの埋め込みの例は付属のチャットモデルではなくsentence-transformersを使っています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークと並んで有料のPlusも載っており、ディレクトリではフリーミアムに分類しています。',
+      skip: '完成済みの質問応答ツールが欲しい場合は見送ってください。索引を用意して更新するもので、READMEの例の一覧にはPDFからRAG用インデックスを作るパイプラインと、付属のチャットモデルではなくsentence-transformersを使うコード埋め込みの例が含まれています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークと並んで有料のPlusも載っており、ディレクトリではフリーミアムに分類しています。',
     },
     {
       slug: 'vespa',
@@ -111,10 +111,10 @@ export const copy: ListCopy = {
     title: '導入方法、WSLとDockerの要否、Pythonのバージョン、モデルの動作場所で選ぶ',
     items: [
       '**まずWindowsでどう導入するかを確認します。**[lilbeeのサイト](https://lilbee.sh)はScoop、PowerShellスクリプト、直接ダウンロードを挙げ、[PrivateGPTのREADME](https://github.com/zylon-ai/private-gpt)はPowerShellでuvを使い、[DocsGPTのREADME](https://github.com/arc53/DocsGPT)はDockerの有無を確認するPowerShellスクリプトを使い、[OpenRAGのクイックスタート](https://docs.openr.ag/quickstart)はWSLを必須としています。',
-      '**DockerやWSLが必要かを確認します。**DocsGPTはDockerが必須、OpenRAGはWSL 2とDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopと4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackの導入ページが挙げているのは、pip、uv、Scoop、またはダウンロードです。',
+      '**DockerやWSLが必要かを確認します。**DocsGPTのワンコマンドのインストーラーはDockerが必須（pipでの導入も文書化されています）、OpenRAGはWSL 2とDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopと4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackの導入ページが挙げているのは、pip、uv、Scoop、またはダウンロードです。',
       '**Pythonのバージョンを確認します。**txtaiとHaystackはPython 3.11以降、CocoIndexは3.11〜3.13を挙げ、PrivateGPTのコマンドはuvにPython 3.11を渡し、OpenRAGのクイックスタートはPython 3.13を挙げています。プロジェクトごとに別の仮想環境を使ってください。',
       '**モデルをどこで動かすかを決めます。**PrivateGPTはOllamaなどの稼働中のOpenAI互換モデルサーバーが必要で、DocsGPTはOllama、vLLM、その他のOpenAI互換サーバー経由のローカルモデルを挙げ、OpenRAGのクイックスタートはOpenAIのキーを使います。「動作環境」の列にはローカルまたはハイブリッドと表示されます。',
-      '**導入ページが挙げる追加要件を見込んでおきます。**txtaiのオプションの依存関係にはC++ Build Toolsが必要で、lilbeeのCUDA版にはNVIDIAドライバー551.61以降が必要です。またWindows版はコード署名されていないため、初回にSmartScreenが警告することがあります。',
+      '**導入ページが挙げる追加要件を見込んでおきます。**txtaiのオプションの依存関係にはC++ Build Toolsが必要で、lilbeeの古いCPU向けCUDA版にはNVIDIAドライバー551.61以降が必要です。またWindows版はコード署名されていないため、初回にSmartScreenが警告することがあります。',
       '**自分のファイルで試します。**PromptQuorumはこれらのツールを実行も計測もしていません。まず小さなフォルダーを索引化し、回答を元の箇所と見比べてください。',
     ],
   },
@@ -146,7 +146,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows向けのおすすめのローカルRAGフレームワークは？', a: '導入の仕方と、どれだけコードを書くかで変わります。lilbeeは1回の導入で済む選択肢、DocsGPTはPowerShellスクリプトで入れてDockerで動かすもの、PrivateGPTはuvで入れてOllamaなどのモデルサーバーに載せるもので、txtai、CocoIndex、Haystackは土台にできるPythonライブラリです。それぞれの理由は上の各項目に書いています。' },
       { q: 'WindowsでRAGフレームワークを使うのにWSLは必要ですか？', a: 'この8本のうち、WindowsにWSLが必要だと開発元が述べているのはOpenRAGです。クイックスタートがそう述べ、Windows向けガイドはWSL 2とUbuntu、Docker Desktopを挙げています。ほかのツールの開発元のページは、Scoop、PowerShell、uv、pip、Dockerを使うWindows向けの方法を示しています。' },
-      { q: 'WindowsでRAGフレームワークを使うのにDockerは必要ですか？', a: 'DocsGPTはDockerが必須、OpenRAGはWSL連携を有効にしたDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopが稼働し4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackはコンテナなしの導入を挙げており、HaystackはDockerイメージも選択肢として説明しています。' },
+      { q: 'WindowsでRAGフレームワークを使うのにDockerは必要ですか？', a: 'DocsGPTのワンコマンドのインストーラーはDockerが必須で、pipでの導入も文書化されています（Python 3.12以降と自前のPostgreSQL、Redis）。OpenRAGはWSL連携を有効にしたDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopが稼働し4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackはコンテナなしの導入を挙げており、HaystackはDockerイメージも選択肢として説明しています。' },
       { q: 'Windowsで、RAGライブラリにはどのPythonバージョンが必要ですか？', a: 'txtaiは3.11以降、HaystackはPyPIで3.11以降、CocoIndexは3.11〜3.13、PrivateGPTのREADMEはPython 3.11での導入、OpenRAGのクイックスタートは3.13を挙げています。バージョンが衝突しないよう、プロジェクトごとに別の仮想環境を使ってください。' },
       { q: 'RAGフレームワークとベクトルデータベースの違いは何ですか？', a: 'フレームワークはファイルを読み込んで分割し、埋め込みを作り、該当箇所を取り出してモデルを呼び出します。ベクトルデータベースは埋め込みを保存し、近いものを探します。[LangChainのRAGのページ](https://docs.langchain.com/oss/python/langchain/rag)は、ベクトルストアを文書の断片とその埋め込みを保持する部分と説明しています。Vespaは両者の中間に位置し、[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)ではベクトルデータベースも比較しています。' },
       { q: 'これらのツールはWindowsでローカルモデルを使えますか？', a: '使えますが、方法はそれぞれ違います。txtaiのREADMEはllama.cppを挙げ、lilbeeは自分でモデルを動かしてWindows向けにVulkan版とCUDA版を挙げ、PrivateGPTとDocsGPTはOllamaなどのモデルサーバーに接続し、OpenRAGのクイックスタートはOpenAIのキーを使います。「動作環境」の列にはローカルまたはハイブリッドと表示され、ハイブリッドのツールはオンラインのモデルも呼び出せます。' },

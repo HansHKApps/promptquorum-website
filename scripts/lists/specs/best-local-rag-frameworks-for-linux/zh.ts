@@ -65,7 +65,7 @@ export const copy: ListCopy = {
       role: '基于 Docker 的文档问答，一条命令安装',
       bestFor: 'Docker 服务器、带引用的回答',
       why: '**DocsGPT 是一款采用 MIT 许可证的自托管工具，提供带引用的文档回答和智能体。**其 [README](https://github.com/arc53/DocsGPT) 为 macOS 和 Linux 提供了一行安装脚本：检查是否有 Docker，添加 docsgpt 命令并启动，然后询问谁可以访问它以及使用哪个模型；README 列出了通过 Ollama、vLLM 和其他兼容 OpenAI 的服务器使用本地模型。',
-      skip: '如果你不想用 Docker，就先不要选它：[开发者的首页](https://www.docsgpt.cloud)称它需要 Docker，而 README 链接了 Docker Engine 的安装页面。首页还在免费的自托管版本之外列出了付费的云端、托管和本地部署选项，目录将 DocsGPT 列为免费增值。',
+      skip: '如果你不想走 Docker 这条路，就先不要选它：一键安装脚本需要 Docker（[开发者的首页](https://www.docsgpt.cloud)写的是“One command, Docker required”），而 [pip 安装页面](https://docs.docsgpt.cloud/Deploying/Pip-Install)列出的是 Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis。首页还在免费的自托管版本之外列出了付费的云端、托管和本地部署选项，目录将 DocsGPT 列为免费增值。',
     },
     {
       slug: 'ragflow',
@@ -92,7 +92,7 @@ export const copy: ListCopy = {
       slug: 'onyx',
       role: '带安装脚本的团队搜索与 RAG 助手',
       bestFor: '跨已连接应用的团队搜索',
-      why: '**Onyx 是面向团队的自托管知识层，其社区版采用 MIT 许可证。**其 [README](https://github.com/onyx-dot-app/onyx) 给出了一行安装脚本，列出 Docker 和 Kubernetes 部署，提供标准模式和更轻量、内存需求不到 1 GB 的精简模式，并称支持 Ollama、LiteLLM 和 vLLM 等自托管模型提供方。',
+      why: '**Onyx 是面向团队的自托管知识层，其社区版采用 MIT 许可证。**其 [README](https://github.com/onyx-dot-app/onyx) 给出了一行安装脚本，列出 Docker 和 Kubernetes 部署，提供标准模式和更轻量、内存需求不到 1 GB 的精简模式（但据 README，该模式不能为文档建立索引），并称支持 Ollama、LiteLLM 和 vLLM 等自托管模型提供方。',
       skip: '如果你只想要开源功能，就先不要选它：README 在 MIT 许可证的社区版之外，还介绍了带额外功能的企业版。它没有给出标准模式的内存数值，也没有提到任何操作系统，目录将 Onyx 列为免费增值。',
     },
     {
@@ -100,7 +100,7 @@ export const copy: ListCopy = {
       role: '文件变化时让索引保持最新',
       bestFor: '跟随变化文件的索引',
       why: '**CocoIndex 是一个采用 Apache-2.0 许可证的 Python 框架，用于增量索引：只重新处理发生变化的输入，因此你的文档索引能保持最新。**[安装页面](https://cocoindex.io/docs/getting_started/installation)列出 Python 3.11 到 3.13，以及 x86_64 或 arm64 上 glibc 2.28 或更新版本的 Linux，[README](https://github.com/cocoindex-io/cocoindex) 展示了对 PDF 建立向量索引的检索流水线。',
-      skip: '如果你想要现成的问答工具，就先不要选它：它负责准备和更新索引，README 的嵌入示例使用的是 sentence-transformers，而不是自带的对话模型。[首页](https://cocoindex.io)还在开源框架之外提到了付费的 Plus 方案，目录将其列为免费增值。',
+      skip: '如果你想要现成的问答工具，就先不要选它：它负责准备和更新索引，README 的示例列表包含一个从 PDF 生成 RAG 索引的流程和一个代码嵌入示例，后者使用的是 sentence-transformers，而不是自带的对话模型。[首页](https://cocoindex.io)还在开源框架之外提到了付费的 Plus 方案，目录将其列为免费增值。',
     },
   ],
   table: {
@@ -111,7 +111,7 @@ export const copy: ListCopy = {
     title: '按 CPU 架构、是否需要 Docker 和硬件、安装方式以及模型运行位置选择',
     items: [
       '**先确认 CPU 架构。**[lilbee 的网站](https://lilbee.sh)只列出 x86_64 的 Linux 构建，[CocoIndex 的安装页面](https://cocoindex.io/docs/getting_started/installation)列出 x86_64 和 arm64 以及 glibc 2.28 或更新版本；对于服务器类推荐，请查看开发者提供的镜像或软件包列表是否支持你的架构。',
-      '**确认 Docker 和硬件。**[RAGFlow 的 README](https://github.com/infiniflow/ragflow) 列出 Docker 24.0.0 和 Compose v2.26.1 或更新版本，建议 4 个 CPU 核心、16 GB 内存和 50 GB 可用磁盘，[Dify 的 README](https://github.com/langgenius/dify) 列出 2 个 CPU 核心、4 GiB 内存和 Compose v2.35.0 或更新版本，DocsGPT 则需要 Docker。',
+      '**确认 Docker 和硬件。**[RAGFlow 的 README](https://github.com/infiniflow/ragflow) 列出 Docker 24.0.0 和 Compose v2.26.1 或更新版本，建议 4 个 CPU 核心、16 GB 内存和 50 GB 可用磁盘，[Dify 的 README](https://github.com/langgenius/dify) 列出 2 个 CPU 核心、4 GiB 内存和 Compose v2.35.0 或更新版本，DocsGPT 的一键安装脚本需要 Docker，而它的 pip 安装列出的是 Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis。',
       '**选你真正能长期维护的安装方式。**lilbee 列出 AUR、Flatpak、Snap、Nix、Docker、Homebrew、脚本和二进制文件，PrivateGPT 用 uv 安装，MaxKB 用一条 docker run 命令，Onyx 用安装脚本，CocoIndex 用 pip。',
       '**决定模型在哪里运行。**PrivateGPT 需要 Ollama 之类正在运行的兼容 OpenAI 的模型服务器，DocsGPT 和 Onyx 列出 Ollama、vLLM 和其他服务器，RAGFlow 和 Dify 需要你添加模型提供方，“运行方式”一列显示本地或混合。',
       '**为开发者页面提到的额外要求留出准备。**RAGFlow 的 README 为 Elasticsearch 设置 vm.max_map_count，lilbee 的 ROCm 包需要 NUMA 库，而 lilbee 在找到可用的 NVIDIA 驱动时会下载 CUDA 引擎包。',
@@ -146,8 +146,8 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Linux 上最好的本地 RAG 框架是哪个？', a: '取决于你想要程序、库还是服务器。lilbee 是 x86_64 上一次安装就能用的选择，PrivateGPT 用 uv 安装并依托 Ollama 之类的模型服务器，DocsGPT 在 Docker 中运行，RAGFlow、Dify、MaxKB 和 Onyx 是自托管服务器，CocoIndex 则是可以在其上开发的 Python 库。上面各条推荐都写明了理由。' },
       { q: '这些框架能在 arm64 的 Linux 上运行吗？', a: '各开发者的说法不同。lilbee 只列出 x86_64 的 Linux 构建，CocoIndex 列出 x86_64 或 arm64 以及 glibc 2.28 或更新版本。对于服务器类推荐，请在指望它们之前，先查看开发者提供的镜像或软件包列表是否支持你的架构。' },
-      { q: '在 Linux 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 需要 Docker，RAGFlow 列出 Docker 24.0.0 或更新版本和 Compose v2.26.1 或更新版本，Dify 列出运行中的 Docker 守护进程和 Compose v2.35.0 或更新版本，MaxKB 用一条 docker run 命令安装，Onyx 列出 Docker 和 Kubernetes 部署。lilbee、PrivateGPT 和 CocoIndex 列出的是不用容器的安装方式，lilbee 另外也提供 Docker 镜像。' },
-      { q: '这些服务器需要多少硬件资源？', a: 'RAGFlow 的 README 建议起步配置为 4 个 CPU 核心、16 GB 内存和 50 GB 可用磁盘，Dify 的 README 列出至少 2 个 CPU 核心和 4 GiB 内存，Onyx 的 README 称其精简模式需要的内存不到 1 GB。正如 RAGFlow 的 README 所说，本地模型还需要额外的资源。' },
+      { q: '在 Linux 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。RAGFlow 列出 Docker 24.0.0 或更新版本和 Compose v2.26.1 或更新版本，Dify 列出运行中的 Docker 守护进程和 Compose v2.35.0 或更新版本，MaxKB 用一条 docker run 命令安装，Onyx 列出 Docker 和 Kubernetes 部署。lilbee、PrivateGPT 和 CocoIndex 列出的是不用容器的安装方式，lilbee 另外也提供 Docker 镜像。' },
+      { q: '这些服务器需要多少硬件资源？', a: 'RAGFlow 的 README 建议起步配置为 4 个 CPU 核心、16 GB 内存和 50 GB 可用磁盘，Dify 的 README 列出至少 2 个 CPU 核心和 4 GiB 内存，Onyx 的 README 称其精简模式需要的内存不到 1 GB，但不为文档建立索引。正如 RAGFlow 的 README 所说，本地模型还需要额外的资源。' },
       { q: 'RAG 框架和向量数据库有什么区别？', a: '框架负责加载文件、切分、生成嵌入、检索段落并调用模型，向量数据库则负责存储嵌入并找出最接近的几条。[LangChain 的 RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)把向量存储描述为持久保存文档片段及其嵌入的部分。[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)中也比较了向量数据库。' },
       { q: '这些工具在 Linux 上能使用本地模型吗？', a: '可以，但方式各不相同。lilbee 自己运行模型，并提供 CUDA 或 ROCm 构建，PrivateGPT 和 DocsGPT 连接 Ollama 之类的模型服务器，Onyx 列出 Ollama、LiteLLM 和 vLLM，RAGFlow 和 Dify 则需要你添加模型提供方。“运行方式”一列显示本地或混合，混合型工具也可以调用在线模型。' },
       { q: '这些 RAG 框架中哪些是免费的？', a: 'lilbee、PrivateGPT 和 RAGFlow 登记为免费，DocsGPT、Dify、MaxKB、Onyx 和 CocoIndex 登记为免费增值；DocsGPT、Onyx 和 CocoIndex 在各自页面上提到了付费或企业选项。托管模型的提供方可能对自己的 API 收费，所以请确认你连接的是哪个模型。' },
