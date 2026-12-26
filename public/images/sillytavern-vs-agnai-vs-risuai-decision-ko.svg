@@ -81,5 +81,5 @@
   <text x="70" y="312" font-size="12" font-weight="700" fill="#1C1B1F" font-family="system-ui, -apple-system, sans-serif">결론:</text>
   <text x="70" y="332" font-size="10" font-weight="600" fill="#49454F" font-family="system-ui, -apple-system, sans-serif">셋 다 같은 Tavern v2 캐릭터 카드를 읽으므로 캐릭터를 옮길 수 있습니다. 지금 작업 방식에</text>
   <text x="70" y="347" font-size="10" font-weight="600" fill="#49454F" font-family="system-ui, -apple-system, sans-serif">맞는 것으로 시작하십시오. 카드가 셋 모두에서 동작해 나중에 바꾸기 쉽습니다.</text>
-  <text x="70" y="362" font-size="10" font-weight="600" fill="#49454F" font-family="system-ui, -apple-system, sans-serif">고민되면 RisuAI를 먼저 써 보십시오(약 5분 설치).</text>
+  <text x="70" y="362" font-size="10" font-weight="600" fill="#49454F" font-family="system-ui, -apple-system, sans-serif">고민되면 RisuAI를 먼저 써 보십시오.</text>
 <text x="792" y="375" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
