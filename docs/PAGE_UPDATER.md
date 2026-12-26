@@ -2,6 +2,8 @@
 
 > **UPDATE RULE (owner clarification 2026-11-29):** large updates across many pages run quarterly (January, April, July, October, starting January 2027); the owner starts each round. A page or small set the owner names can be updated at any time. Between rounds, keep existing prices and their dates unless the owner asks for new ones or a price is false or misleading; this overrides any price-check step below. Nothing starts automatically. Full rule: `CLAUDE.md` § UPDATE RULE.
 
+> **Owner note 26 Dec 2026:** refresh quality is not good enough. Top pages were re-dated while discontinued products were still recommended. A refresh is done only when the whole page agrees with itself and with current product status.
+
 ## Purpose
 
 This file governs how content pages are updated. It exists because of a proven failure mode: Claude Code updates the top of a page (lead paragraph, Quick Answer, Key Takeaways) and leaves the rest stale. This produces pages that contradict themselves — "Model X is best" at the top, "use Model Y" in the comparison tables. Google reads the whole page. Users read the whole page. Half-updated pages perform worse than consistently outdated ones, because the internal contradiction signals low editorial quality to both readers and search engines.
@@ -225,10 +227,21 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 - Every batched deploy runs `scripts/seo-autolog.mjs` (wired into `.github/workflows/deploy-batched.yml`): it compares the live commit with the new one and logs one pending entry per changed locale page when the title, meta description, seoTitle or FAQs changed. Prose-only edits are not logged. Hand-logged entries are not duplicated. A manual `scripts/deploy.sh` does not run it; run `npm run seo:autolog -- --base <live commit> --write` first.
 - Auto-logged entries start without a baseline. Fill it from GSC history, which holds 16 months: `npm run seo:baseline -- --list` shows the 28-day windows still needed; pull each window with the `gsc` tool (all pages, CSV `url,clicks,impressions,position`), then `npm run seo:baseline -- --export pages.csv --end YYYY-MM-DD --write`. Pages with no impressions in the window stay empty.
 - Follow-up: each change is compared against its baseline at T+28 (days 1-28), T+56 (days 29-56) and T+84 (days 57-84), each its own 28-day window; `--status` shows what is due. Nothing runs these pulls automatically: Claude does them on request (skill `seo-measure-run`).
+- **Top-200 pages (Step 0.2):** log every refresh with `seo:log`, also prose-only ones (auto-log skips them), and compare clicks at T+14 and T+28 (`seo:measure`).
 
 **If no GSC data comes back (after the 28 d -> 90 d -> ladder):** do not ask the operator to paste. Data returned → run the analyses above. Empty → switch to No-GSC mode below and run the FULL refresh process anyway (Steps 1–6 all still run). Never stop the update, and never skip the meta review, because data is missing. Never fabricate query data.
 
 **Owner decisions 2026-12-11:** (1) freshness is the main driver of the gains seen so far (impressions and CTR), not position; the refresh tool does not improve rankings on existing queries by itself. (2) Internal linking across the site is planned as a separate linking project, not done page by page inside refresh runs; in this step only add links where a page genuinely needs one.
+
+### Step 0.2: Top-200 check (MANDATORY before every refresh; owner rule 2026-12-26)
+
+Look the page up in `docs/seo-tracking/top-200.csv`: the top 200 by GSC clicks, last 28 days, all languages merged, with the date of the pull. Regenerate it from GSC if it is older than 7 days. (Step 4.95 keeps its own 90-day ranking for pictures.)
+
+A top-200 page is checked four times before `dateModified` moves; report each check:
+1. **Facts:** every product, model, version, price and date against a dated source (Step 0.6).
+2. **Consistency:** every number or recommendation that appears more than once matches: quick answer, tables, text, FAQ, JSON-LD, pictures (Steps 4, 4.5, 4.8 C).
+3. **Arithmetic:** file size, VRAM and RAM fit; tokens per second against memory bandwidth; multipliers such as "2x faster".
+4. **Second review:** a reviewer who has not seen the first one's notes reads the whole page, title and meta promises against the body, then all 9 languages and pictures. It is a second agent: the cost limit in § UPDATE RULE applies.
 
 ### Step 0.3: Original source check (MANDATORY on every run, after the GSC pull; owner decision 2026-12-24)
 
@@ -299,13 +312,16 @@ Later runs, by any skill, **keep a nugget title unless its fact changed.** Never
 
 `docs/tests/protected-pages.json` lists pages with an end date. Until then, do not change their title, description or content, not even in a refresh run. `scripts/check-protected-pages.mjs` enforces it (`npm run check:page-updater`, and `scripts/session.sh finish` refuses the merge). Only a correction of a wrong fact is allowed: record `{ "date", "note" }` under the entry's `corrections`, and report it.
 
-### Step 0.7: Status sweep (MANDATORY when a run adds or touches a status note)
+### Step 0.7: Status sweep (MANDATORY on every run)
 
 Added 2026-12-26 after the 20 Dec Cline/Cursor note left the old names, prices and "maintained" claims in the title, table, matrix, FAQs, setup steps and captions of all 9 locales. A status note ("X renamed / discontinued / closed / joining Y") is only done when the whole file agrees with it.
 
-1. Add or update an entry for every product named in the note in `scripts/status-sweep-registry.json` (old and new name, source URL, `hard` patterns for claims that must not survive, `bare` pattern for the old name).
+The shared product-status list is `scripts/status-sweep-registry.json` (old name, new name, status, date, source). Read it before touching the page; keep no second list.
+
+1. Add or update an entry for every product named in the note, and for every rename or shutdown the run finds (`oldName`, `newName`, `kind`, `since`, `source`, `hard` patterns for claims that must not survive, `bare` pattern for the old name). Then search **all** articles (`git grep -il '<old name>' src/lib`), not only this page: fix statements that are now false, and list protected and SEO-holdout pages instead of editing them (§ Protected pages).
 2. Run `node scripts/status-sweep.mjs <article.ts> --detect` (also part of `npm run check:page-updater`). FAIL lines must be fixed in every locale; `warn` lines are bare old-name mentions to read and fix or accept; `DETECT` lines mean a new status sentence has no registry entry.
 3. A deliberate exception goes into the registry `allow` list with file, id and a reason of 25+ characters. Never skip the check.
+4. Do not move `dateModified` while the script reports a `FAIL` or `DETECT` line.
 
 ### Step 0.6: Re-check every statement already on the page (MANDATORY on every run; owner decision 2026-12-24)
 
@@ -423,11 +439,15 @@ After updating, verify:
 - [ ] The title tag contains words that match the highest-impression GSC queries
 - [ ] `originalSource` is set (Step 0.3). With an original: `nugget` is set (Step 0.4); where the run may change titles, the title carries it as well as the query words, the description gives a second fact and the first screen answers it
 - [ ] Zero-click high-impression queries have been addressed (content gap filled or title/meta improved)
+- [ ] The lead answer starts with the recommendation, not with a warning (a nugget warning follows it, still on the first screen)
+- [ ] No old version number stands beside a newer one as if both were current
 - [ ] If this page links to, or is linked from, a hub/comparison/review page for the same product — run the Step 4.5 Hub-vs-Review Price/Spec Cross-Check below
 
 ### Step 4.4: Volatile Numbers Come From Data (MANDATORY — GEO Rule 49)
 
 Before editing prose for stale counts, run `npm run refresh-app-stars -- --slug=<tiles on this page>` (dry run; use `GITHUB_TOKEN=$(gh auth token)`), then `--write` for tiles that moved. Star counts in the article must be `${st.<lang>('<slug>')}` calls, never typed digits — converting a legacy typed count is part of the refresh, and `node scripts/validate-volatile-numbers.mjs --update-baseline` locks in the lower count. This is what keeps all nine locale blocks, JSON-LD and meta descriptions in agreement without nine separate edits.
+
+**Prices, speeds and software versions** used by more than one page come from one dated table (value, date, source): tool records in `src/lib/power-local-llm/apps/` for tools, `src/lib/shared/price-speed-data.ts` (to be created) for hardware. Until that file holds the value, `git grep` the product and list every page that differs in the report.
 
 ### Step 5: Multi-Language Propagation
 
@@ -540,6 +560,10 @@ After completing the update, output a section-by-section report:
 ```
 ## Update Report: [page-slug]
 - Risk gate: [PASS n/10 / REVIEW — HIGH items listed below / BLOCK → fixed, re-run PASS]
+- Top-200 (Step 0.2): [no | yes, rank, list date; checks 1-4 with result]
+- Claims checked (Step 0.6): [claim file path; each claim with its source] — no list, no new dateModified
+- Status sweep (Step 0.7): [0 FAIL / DETECT; registry entries added; other pages found]
+- Missed earlier: [none | failure, the step that should have caught it (0.6 / 0.7 / 4) and why it did not]
 - geo-translation: APPLIED — read docs/geo-translation.md this session; per-locale quality table below [or: N/A — no non-EN text authored]
 - Localization currency (R1/R2, whole block): de ok | fr ok | es fallback | ja ok | pt ok | ko ok | zh n/a | ar n/a — paste `validate-local-currency` output [allowlisted: reason]
 - Currency fallbacks: [locale — product — reason] | none
@@ -624,6 +648,8 @@ This report serves as the audit trail for the update and prevents the "I think I
 **Wrong:** Adding a new dated status note at the top of a page while leaving contradicting statements in the body. Seen on the Brazil, China, and US-battery balcony-solar pages in November 2026: each page received an updated status paragraph, but older body sections still contained the figures the new note was superseding.
 **Why it fails:** the page reads as self-contradictory. A reader who scrolls past the status note hits statements that directly contradict it. Google reads the whole page and interprets the contradiction as low editorial quality. AI answer engines may extract the contradicting claim rather than the corrected note.
 **Fix:** a refresh that adds or updates a status note must also update every body section that the note renders obsolete. Use the §Batch and Delegated Refresh Runs rule h (Refresh depth) as the standard: check every section heading in the file and decide whether it needs an update. Never treat a status note as a substitute for a body pass.
+
+Never publish a note that the page is behind ("This page's comparison was written before that release"). Work the sourced fact into the body, or reduce it to a neutral factual line.
 
 ### 11. Visible Edit History
 **Wrong:** Leaving text like "an earlier version of this profile cited…", "this figure replaces the earlier untraceable figure in the previous section", or "see previous version for details" in published copy.
@@ -813,6 +839,7 @@ Run this against the **live or locally built HTML** of every locale URL of the p
 - [ ] No placeholder strings anywhere in any locale (`to be added`, `TODO`, `TBD`, `lorem`, empty `relatedReading`, empty section headings)
 - [ ] Every number appears with one value page-wide: grep each figure (VRAM, GB, tok/s, %, prices, counts, context lengths) and confirm tables, prose, Key Takeaways, FAQ, `gammaDescription` and slide deck agree; a figure stated twice with two values is a fail
 - [ ] Every third-party figure carries its provenance label (`developer-reported`, `vendor benchmark`, `measured by PromptQuorum`, `estimate`) — unlabeled figures read as our measurements
+- [ ] "Tested" or "measured" only where a real measurement exists, otherwise labelled an estimate (existing hands-on tests are real: do not change them)
 - [ ] Every "we tested" claim has a methodology block: device, OS/runtime version, model tag + quantization, prompt, run count, date
 - [ ] Sources section links the primary source for every benchmark, price, license and origin claim (model card / release page / store listing / original author); a product page with only shop links and no primary source is a fail
 - [ ] Internal mentions of other frameworks, tools or guides are links (`[name](path)`), and every internal link resolves (no 404, no redirect chain)

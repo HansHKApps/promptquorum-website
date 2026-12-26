@@ -183,7 +183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Platforms': 'Android',
             'Price and license': 'Freemium, closed source',
             'Where the AI runs': 'Not stated; server features',
-            'Key difference': 'Huge ready-made character library; 18+ rating',
+            'Key difference': 'Huge ready-made character library; rated 17+ or 18+, depending on the country',
           },
           {
             'App': '[TokForge](/power-local-llm/tokforge-review)',
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plattformen': 'Android',
             'Preis und Lizenz': 'Freemium, Quellcode geschlossen',
             'Wo die KI läuft': 'Nicht angegeben; Serverfunktionen',
-            'Hauptunterschied': 'Riesige fertige Charakter-Bibliothek; ab 18',
+            'Hauptunterschied': 'Riesige fertige Charakter-Bibliothek; Altersfreigabe 17+ oder 18, je nach Land',
           },
           {
             'App': '[TokForge](/de/power-local-llm/tokforge-review)',
@@ -756,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plateformes': 'Android',
             'Prix et licence': 'Freemium, code fermé',
             'Où tourne l\'IA': 'Non indiqué ; fonctions serveur',
-            'Différence clé': 'Immense bibliothèque de personnages ; 18+',
+            'Différence clé': 'Immense bibliothèque de personnages ; classée 17+ ou 18+ selon le pays',
           },
           {
             'Appli': '[TokForge](/fr/power-local-llm/tokforge-review)',
@@ -1042,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '対応環境': 'Android',
             '価格とライセンス': 'フリーミアム、クローズドソース',
             'AIの動作場所': '記載なし(サーバー機能あり)',
-            '主な違い': '大規模な既製キャラクターライブラリ、18歳以上',
+            '主な違い': '大規模な既製キャラクターライブラリ、年齢区分は国により17+または18+',
           },
           {
             'アプリ': '[TokForge](/ja/power-local-llm/tokforge-review)',
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'Android',
             '价格与许可证': '免费增值，闭源',
             'AI运行位置': '未说明；有服务器端功能',
-            '主要区别': '规模庞大的现成角色库；18+',
+            '主要区别': '规模庞大的现成角色库；年龄分级为17+或18+，视国家而定',
           },
           {
             '应用': '[TokForge](/zh/power-local-llm/tokforge-review)',
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'Android',
             'Precio y licencia': 'Freemium, código cerrado',
             'Dónde corre la IA': 'No se indica; funciones de servidor',
-            'Diferencia clave': 'Enorme biblioteca de personajes hechos; 18+',
+            'Diferencia clave': 'Enorme biblioteca de personajes hechos; clasificación 17+ o 18+ según el país',
           },
           {
             'App': '[TokForge](/es/power-local-llm/tokforge-review)',
@@ -1903,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plataformas': 'Android',
             'Preço e licença': 'Freemium, código fechado',
             'Onde a IA roda': 'Não informado; recursos de servidor',
-            'Diferença principal': 'Enorme biblioteca de personagens prontos; 18+',
+            'Diferença principal': 'Enorme biblioteca de personagens prontos; classificação 17+ ou 18 anos, conforme o país',
           },
           {
             'App': '[TokForge](/pt/power-local-llm/tokforge-review)',
@@ -2189,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'Android',
             'السعر والترخيص': 'مجاني مع مشتريات، مغلق المصدر',
             'مكان تشغيل الذكاء الاصطناعي': 'غير مذكور؛ ميزات خادم',
-            'الفرق الرئيسي': 'مكتبة شخصيات جاهزة ضخمة؛ +18',
+            'الفرق الرئيسي': 'مكتبة شخصيات جاهزة ضخمة؛ تصنيف عمري 17+ أو 18+ حسب البلد',
           },
           {
             'التطبيق': '[TokForge](/ar/power-local-llm/tokforge-review)',
@@ -2475,7 +2475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'Android',
             '가격과 라이선스': '부분 유료, 비공개 소스',
             'AI 실행 위치': '미표기, 서버 기능 있음',
-            '핵심 차이': '대규모 기성 캐릭터 라이브러리, 18세 이상',
+            '핵심 차이': '대규모 기성 캐릭터 라이브러리, 국가에 따라 17+ 또는 18+ 등급',
           },
           {
             '앱': '[TokForge](/ko/power-local-llm/tokforge-review)',

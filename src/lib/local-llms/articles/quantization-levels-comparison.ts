@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M:** 4.89 bits per weight, 4.58 GiB for Llama 3.1 8B, +0.1754 perplexity (llama.cpp).",
           "**Q5_K_M and Q6_K:** +0.0569 and +0.0217 perplexity at 5.70 and 6.56 bits per weight.",
           "**Q8_0:** 8.50 bits per weight, +0.0026 perplexity; the file is about 1.7 times the size of Q4_K_M.",
-          "**Below 4 bits:** Q3_K_M adds +0.6569 and Q2_K adds +3.5199 perplexity on the same test model.",
+          "**Q3_K_M (4.00 bits per weight) and lower:** Q3_K_M adds +0.6569 and Q2_K adds +3.5199 perplexity on the same test model.",
           "**Speed differs:** in llama.cpp's table, text generation ranges from 29.17 tokens per second (F16) to 79.85 (Q2_K) on one unnamed setup.",
           "**Different test models:** sizes come from Llama 3.1 8B and perplexity from Llama-3-8B; do not read them as one experiment.",
           "**Our calculation:** Llama 3.1 70B at Q4_K_M is 43.1 GB versus 280.9 GB at full size, about 85% smaller."
@@ -203,7 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Step 1, fit in memory:** file size is roughly parameters times bits per weight divided by 8 (our calculation). For 8B parameters at Q4_K_M that is about 4.6 GiB (4.9 GB), close to the 4.58 GiB in the table.",
           "**Step 2, leave room for context:** the K/V cache and runtime need memory on top of the file.",
           "**Step 3, take the largest type that fits:** from Q4_K_M upward, each step costs more memory and lowers the perplexity change (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Step 4, avoid going under 4 bits unless forced:** Q3_K_M and Q2_K show much larger changes on the test model. A larger model at lower bits may still beat a smaller one at higher bits, so test both on your task.",
+          "**Step 4, avoid Q3_K_M (4.00 bits per weight) and lower unless forced:** Q3_K_M and Q2_K show much larger changes on the test model. A larger model at lower bits may still beat a smaller one at higher bits, so test both on your task.",
           "**Step 5, test your own task:** perplexity measures text prediction, not coding, math or tool use."
         ]
       },
@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00 bits per weight, 14.96 GiB (Llama 3.1 8B), perplexity change ref. (Llama-3-8B)."
+          "description": "16.00 bits per weight, 14.96 GiB (Llama 3.1 8B), perplexity change ref."
         }
       ]
     }
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M:** 4.89 bits por peso, 4.58 GiB para Llama 3.1 8B, +0.1754 de perplejidad (llama.cpp).",
           "**Q5_K_M y Q6_K:** +0.0569 y +0.0217 de perplejidad con 5.70 y 6.56 bits por peso.",
           "**Q8_0:** 8.50 bits por peso, +0.0026 de perplejidad; el archivo ocupa unas 1,7 veces lo que Q4_K_M.",
-          "**Por debajo de 4 bits:** Q3_K_M añade +0.6569 y Q2_K +3.5199 de perplejidad en el mismo modelo de prueba.",
+          "**Q3_K_M (4.00 bits por peso) y niveles inferiores:** Q3_K_M añade +0.6569 y Q2_K +3.5199 de perplejidad en el mismo modelo de prueba.",
           "**La velocidad cambia:** en la tabla de llama.cpp, la generación de texto va de 29.17 tokens por segundo (F16) a 79.85 (Q2_K) en una configuración sin nombrar.",
           "**Modelos de prueba distintos:** los tamaños vienen de Llama 3.1 8B y la perplejidad de Llama-3-8B; no los leas como un solo experimento.",
           "**Nuestro cálculo:** Llama 3.1 70B en Q4_K_M ocupa 43.1 GB frente a 280.9 GB a tamaño completo, un 85 % menos."
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Paso 1, que quepa en memoria:** el tamaño del archivo es aproximadamente parámetros por bits por peso dividido entre 8 (nuestro cálculo). Para 8B parámetros en Q4_K_M son unos 4.6 GiB (4.9 GB), cerca de los 4.58 GiB de la tabla.",
           "**Paso 2, deja espacio para el contexto:** la caché K/V y el entorno de ejecución necesitan memoria además del archivo.",
           "**Paso 3, toma el tipo más grande que quepa:** de Q4_K_M hacia arriba, cada paso cuesta más memoria y reduce el cambio de perplejidad (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Paso 4, evita bajar de 4 bits salvo necesidad:** Q3_K_M y Q2_K muestran cambios mucho mayores en el modelo de prueba. Un modelo mayor con menos bits quizá aún supere a uno menor con más bits, así que prueba ambos en tu tarea.",
+          "**Paso 4, evita Q3_K_M (4.00 bits por peso) y niveles inferiores salvo necesidad:** Q3_K_M y Q2_K muestran cambios mucho mayores en el modelo de prueba. Un modelo mayor con menos bits quizá aún supere a uno menor con más bits, así que prueba ambos en tu tarea.",
           "**Paso 5, prueba tu propia tarea:** la perplejidad mide la predicción de texto, no programación, matemáticas ni uso de herramientas."
         ]
       },
@@ -966,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00 bits por peso, 14.96 GiB (Llama 3.1 8B), cambio de perplejidad ref. (Llama-3-8B)."
+          "description": "16.00 bits por peso, 14.96 GiB (Llama 3.1 8B), cambio de perplejidad ref."
         }
       ]
     }
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M:** ‏4.89 بت لكل وزن، و4.58 GiB لنموذج Llama 3.1 8B، و+0.1754 في الحيرة (llama.cpp).",
           "**Q5_K_M وQ6_K:** ‏+0.0569 و+0.0217 في الحيرة عند 5.70 و6.56 بت لكل وزن.",
           "**Q8_0:** ‏8.50 بت لكل وزن، و+0.0026 في الحيرة؛ حجم الملف نحو 1.7 ضعف Q4_K_M.",
-          "**تحت 4 بت:** يضيف Q3_K_M قيمة +0.6569 ويضيف Q2_K قيمة +3.5199 في الحيرة على نموذج الاختبار نفسه.",
+          "**Q3_K_M (4.00 بت لكل وزن) وما دونه:** يضيف Q3_K_M قيمة +0.6569 ويضيف Q2_K قيمة +3.5199 في الحيرة على نموذج الاختبار نفسه.",
           "**السرعة تختلف:** في جدول llama.cpp يتراوح توليد النص من 29.17 رمزًا في الثانية (F16) إلى 79.85 (Q2_K) على إعداد لم يُذكر اسمه.",
           "**نماذج اختبار مختلفة:** الأحجام من Llama 3.1 8B والحيرة من Llama-3-8B؛ لا تقرأهما كتجربة واحدة.",
           "**حسابنا:** حجم Llama 3.1 70B عند Q4_K_M هو 43.1 GB مقابل 280.9 GB بالحجم الكامل، أي أصغر بنحو 85 %."
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الخطوة 1، أن يتسع في الذاكرة:** حجم الملف تقريبًا المعاملات × البتات لكل وزن ÷ 8 (حسابنا). لـ 8B معامل عند Q4_K_M يكون نحو 4.6 GiB (4.9 GB)، وهو قريب من 4.58 GiB في الجدول.",
           "**الخطوة 2، اترك مساحة للسياق:** تحتاج ذاكرة K/V والبيئة التشغيلية إلى ذاكرة فوق حجم الملف.",
           "**الخطوة 3، خذ أكبر نوع يتسع:** من Q4_K_M صعودًا، تكلّف كل خطوة ذاكرة أكثر وتقلّل تغيّر الحيرة (Q5_K_M ‏+0.0569، وQ6_K ‏+0.0217، وQ8_0 ‏+0.0026).",
-          "**الخطوة 4، تجنّب ما دون 4 بت إلا للضرورة:** يظهر Q3_K_M وQ2_K تغيّرات أكبر بكثير على نموذج الاختبار. وربما يتفوق نموذج أكبر ببتات أقل على نموذج أصغر ببتات أكثر، لذا اختبرهما على مهمتك.",
+          "**الخطوة 4، تجنّب Q3_K_M (4.00 بت لكل وزن) وما دونه إلا للضرورة:** يظهر Q3_K_M وQ2_K تغيّرات أكبر بكثير على نموذج الاختبار. وربما يتفوق نموذج أكبر ببتات أقل على نموذج أصغر ببتات أكثر، لذا اختبرهما على مهمتك.",
           "**الخطوة 5، اختبر مهمتك:** تقيس الحيرة توقع النص، لا البرمجة ولا الرياضيات ولا استخدام الأدوات."
         ]
       },
@@ -1447,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00 بت لكل وزن، 14.96 GiB (Llama 3.1 8B)، تغيّر الحيرة ref. (Llama-3-8B)."
+          "description": "16.00 بت لكل وزن، 14.96 GiB (Llama 3.1 8B)، تغيّر الحيرة ref."
         }
       ]
     }
@@ -1542,7 +1542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M:** 4,89 Bit pro Gewicht, 4,58 GiB für Llama 3.1 8B, +0,1754 Perplexity (llama.cpp).",
           "**Q5_K_M und Q6_K:** +0,0569 und +0,0217 Perplexity bei 5,70 und 6,56 Bit pro Gewicht.",
           "**Q8_0:** 8,50 Bit pro Gewicht, +0,0026 Perplexity; die Datei ist etwa 1,7-mal so groß wie Q4_K_M.",
-          "**Unter 4 Bit:** Q3_K_M fügt +0,6569 hinzu, Q2_K +3,5199 Perplexity beim selben Testmodell.",
+          "**Q3_K_M (4,00 Bit pro Gewicht) und darunter:** Q3_K_M fügt +0,6569 hinzu, Q2_K +3,5199 Perplexity beim selben Testmodell.",
           "**Tempo unterscheidet sich:** In der Tabelle von llama.cpp reicht die Textgenerierung von 29,17 Token pro Sekunde (F16) bis 79,85 (Q2_K) auf einem nicht benannten Aufbau.",
           "**Verschiedene Testmodelle:** Größen stammen von Llama 3.1 8B, Perplexity von Llama-3-8B; lesen Sie beides nicht als ein Experiment.",
           "**Unsere Rechnung:** Llama 3.1 70B ist bei Q4_K_M 43,1 GB groß gegenüber 280,9 GB in voller Größe, also etwa 85 % kleiner."
@@ -1646,7 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Schritt 1, in den Speicher passen:** Die Dateigröße beträgt grob Parameter mal Bit pro Gewicht geteilt durch 8 (unsere Rechnung). Bei 8B Parametern und Q4_K_M sind das etwa 4,6 GiB (4,9 GB), nahe an den 4,58 GiB der Tabelle.",
           "**Schritt 2, Platz für den Kontext lassen:** K/V-Cache und Laufzeit brauchen zusätzlich Speicher.",
           "**Schritt 3, den größten passenden Typ nehmen:** Ab Q4_K_M aufwärts kostet jede Stufe mehr Speicher und senkt die Perplexity-Änderung (Q5_K_M +0,0569, Q6_K +0,0217, Q8_0 +0,0026).",
-          "**Schritt 4, unter 4 Bit nur im Notfall:** Q3_K_M und Q2_K zeigen am Testmodell deutlich größere Änderungen. Ein größeres Modell mit weniger Bit kann ein kleineres mit mehr Bit möglicherweise dennoch übertreffen; testen Sie daher beides an Ihrer Aufgabe.",
+          "**Schritt 4, Q3_K_M (4,00 Bit pro Gewicht) und darunter nur im Notfall:** Q3_K_M und Q2_K zeigen am Testmodell deutlich größere Änderungen. Ein größeres Modell mit weniger Bit kann ein kleineres mit mehr Bit möglicherweise dennoch übertreffen; testen Sie daher beides an Ihrer Aufgabe.",
           "**Schritt 5, eigene Aufgabe testen:** Perplexity misst Textvorhersage, nicht Coding, Mathematik oder Werkzeugnutzung."
         ]
       },
@@ -1928,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00 Bit pro Gewicht, 14.96 GiB (Llama 3.1 8B), Perplexity-Änderung ref. (Llama-3-8B)."
+          "description": "16.00 Bit pro Gewicht, 14.96 GiB (Llama 3.1 8B), Perplexity-Änderung ref."
         }
       ]
     }
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M :** 4.89 bits par poids, 4.58 GiB pour Llama 3.1 8B, +0.1754 de perplexité (llama.cpp).",
           "**Q5_K_M et Q6_K :** +0.0569 et +0.0217 de perplexité à 5.70 et 6.56 bits par poids.",
           "**Q8_0 :** 8.50 bits par poids, +0.0026 de perplexité ; le fichier fait environ 1,7 fois la taille de Q4_K_M.",
-          "**Sous 4 bits :** Q3_K_M ajoute +0.6569 et Q2_K +3.5199 de perplexité sur le même modèle de test.",
+          "**Q3_K_M (4.00 bits par poids) et en dessous :** Q3_K_M ajoute +0.6569 et Q2_K +3.5199 de perplexité sur le même modèle de test.",
           "**La vitesse varie :** dans le tableau de llama.cpp, la génération de texte va de 29.17 tokens par seconde (F16) à 79.85 (Q2_K) sur une configuration non nommée.",
           "**Modèles de test différents :** les tailles viennent de Llama 3.1 8B et la perplexité de Llama-3-8B ; ne les lisez pas comme une seule expérience.",
           "**Notre calcul :** Llama 3.1 70B en Q4_K_M fait 43.1 GB contre 280.9 GB en pleine taille, soit environ 85 % de moins."
@@ -2127,7 +2127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Étape 1, tenir en mémoire :** la taille du fichier vaut environ paramètres fois bits par poids divisé par 8 (notre calcul). Pour 8B paramètres en Q4_K_M, cela donne environ 4.6 GiB (4.9 GB), proche des 4.58 GiB du tableau.",
           "**Étape 2, garder de la place pour le contexte :** le cache K/V et l’environnement d’exécution demandent de la mémoire en plus du fichier.",
           "**Étape 3, prendre le plus grand type qui tient :** de Q4_K_M vers le haut, chaque palier coûte plus de mémoire et réduit la variation de perplexité (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Étape 4, éviter de descendre sous 4 bits sauf contrainte :** Q3_K_M et Q2_K montrent des écarts bien plus grands sur le modèle de test. Un modèle plus grand à moins de bits peut parfois encore battre un plus petit à plus de bits ; testez donc les deux sur votre tâche.",
+          "**Étape 4, éviter Q3_K_M (4.00 bits par poids) et en dessous sauf contrainte :** Q3_K_M et Q2_K montrent des écarts bien plus grands sur le modèle de test. Un modèle plus grand à moins de bits peut parfois encore battre un plus petit à plus de bits ; testez donc les deux sur votre tâche.",
           "**Étape 5, tester votre propre tâche :** la perplexité mesure la prédiction de texte, pas le code, les maths ni l’usage d’outils."
         ]
       },
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00 bits par poids, 14.96 GiB (Llama 3.1 8B), variation de perplexité ref. (Llama-3-8B)."
+          "description": "16.00 bits par poids, 14.96 GiB (Llama 3.1 8B), variation de perplexité ref."
         }
       ]
     }
@@ -2504,7 +2504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M：** 4.89ビット/重み、Llama 3.1 8Bで4.58 GiB、perplexity +0.1754（llama.cpp）。",
           "**Q5_K_MとQ6_K：** 5.70／6.56ビット/重みでperplexity +0.0569／+0.0217。",
           "**Q8_0：** 8.50ビット/重み、perplexity +0.0026。ファイルサイズはQ4_K_Mの約1.7倍。",
-          "**4ビット未満：** 同じテストモデルで、Q3_K_Mは+0.6569、Q2_Kは+3.5199増えます。",
+          "**Q3_K_M（重みあたり4.00ビット）以下：** 同じテストモデルで、Q3_K_Mは+0.6569、Q2_Kは+3.5199増えます。",
           "**速度は異なる：** llama.cppの表では、テキスト生成は名前のない1つの環境で29.17トークン/秒（F16）から79.85（Q2_K）まで幅があります。",
           "**テストモデルが違う：** サイズはLlama 3.1 8B、perplexityはLlama-3-8Bの値です。1つの実験として読まないでください。",
           "**当サイトの計算：** Llama 3.1 70BはQ4_K_Mで43.1 GB、元のサイズは280.9 GBで、約85%小さくなります。"
@@ -2608,7 +2608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**手順1、メモリに収める：** ファイルサイズは、おおよそパラメータ数×ビット/重み÷8です（当サイトの計算）。8BパラメータのQ4_K_Mなら約4.6 GiB（4.9 GB）で、表の4.58 GiBに近い値です。",
           "**手順2、コンテキスト分を残す：** K/Vキャッシュと実行環境には、ファイルとは別にメモリが必要です。",
           "**手順3、収まる最大のタイプを選ぶ：** Q4_K_Mより上では、段階が上がるごとにメモリが増え、perplexity変化が小さくなります（Q5_K_M +0.0569、Q6_K +0.0217、Q8_0 +0.0026）。",
-          "**手順4、やむを得ない場合を除き4ビット未満は避ける：** Q3_K_MとQ2_Kはテストモデルで変化がはるかに大きくなります。ビット数が少なくても大きいモデルが小さいモデルを上回る可能性があるため、自分の用途で両方試してください。",
+          "**手順4、やむを得ない場合を除きQ3_K_M（重みあたり4.00ビット）以下は避ける：** Q3_K_MとQ2_Kはテストモデルで変化がはるかに大きくなります。ビット数が少なくても大きいモデルが小さいモデルを上回る可能性があるため、自分の用途で両方試してください。",
           "**手順5、自分の用途で試す：** perplexityは文章予測を測るもので、コーディング、数学、ツール利用は測りません。"
         ]
       },
@@ -2890,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00ビット/重み、14.96 GiB（Llama 3.1 8B）、perplexity変化ref.（Llama-3-8B）。"
+          "description": "16.00ビット/重み、14.96 GiB（Llama 3.1 8B）、perplexity変化ref。"
         }
       ]
     }
@@ -2985,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M：** 4.89比特每权重，Llama 3.1 8B为4.58 GiB，困惑度+0.1754（llama.cpp）。",
           "**Q5_K_M与Q6_K：** 5.70和6.56比特每权重时，困惑度分别为+0.0569和+0.0217。",
           "**Q8_0：** 8.50比特每权重，困惑度+0.0026；文件约为Q4_K_M的1.7倍。",
-          "**低于4比特：** 同一测试模型上，Q3_K_M增加+0.6569，Q2_K增加+3.5199。",
+          "**Q3_K_M（每权重4.00比特）及更低级别：** 同一测试模型上，Q3_K_M增加+0.6569，Q2_K增加+3.5199。",
           "**速度不同：** 在llama.cpp的表中，文本生成速度在一套未具名的配置上从29.17词元/秒（F16）到79.85（Q2_K）不等。",
           "**测试模型不同：** 大小来自Llama 3.1 8B，困惑度来自Llama-3-8B；请不要当作同一个实验来读。",
           "**我们的计算：** Llama 3.1 70B在Q4_K_M下为43.1 GB，原始大小为280.9 GB，约小85%。"
@@ -3089,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**步骤1，先放得进内存：** 文件大小约等于参数量×每权重比特数÷8（我们的计算）。8B参数在Q4_K_M下约为4.6 GiB（4.9 GB），与表中的4.58 GiB接近。",
           "**步骤2，给上下文留空间：** K/V缓存和运行环境需要在文件之外额外占用内存。",
           "**步骤3，选能放下的最大类型：** 从Q4_K_M往上，每升一级都更占内存，也使困惑度变化更小（Q5_K_M +0.0569，Q6_K +0.0217，Q8_0 +0.0026）。",
-          "**步骤4，除非迫不得已，避免低于4比特：** 在测试模型上，Q3_K_M和Q2_K的变化大得多。比特更少的大模型也许仍能胜过比特更多的小模型，所以请在自己的任务上两者都测试。",
+          "**步骤4，除非迫不得已，避免使用Q3_K_M（每权重4.00比特）及更低级别：** 在测试模型上，Q3_K_M和Q2_K的变化大得多。比特更少的大模型也许仍能胜过比特更多的小模型，所以请在自己的任务上两者都测试。",
           "**步骤5，测试自己的任务：** 困惑度衡量文本预测，而不是编程、数学或工具调用。"
         ]
       },
@@ -3371,7 +3371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00比特每权重，14.96 GiB（Llama 3.1 8B），困惑度变化ref.（Llama-3-8B）。"
+          "description": "16.00比特每权重，14.96 GiB（Llama 3.1 8B），困惑度变化ref。"
         }
       ]
     }
@@ -3466,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M:** 4.89 bits por peso, 4.58 GiB para o Llama 3.1 8B, +0.1754 de perplexidade (llama.cpp).",
           "**Q5_K_M e Q6_K:** +0.0569 e +0.0217 de perplexidade com 5.70 e 6.56 bits por peso.",
           "**Q8_0:** 8.50 bits por peso, +0.0026 de perplexidade; o arquivo tem cerca de 1,7 vez o tamanho do Q4_K_M.",
-          "**Abaixo de 4 bits:** o Q3_K_M acrescenta +0.6569 e o Q2_K +3.5199 de perplexidade no mesmo modelo de teste.",
+          "**Q3_K_M (4.00 bits por peso) e abaixo:** o Q3_K_M acrescenta +0.6569 e o Q2_K +3.5199 de perplexidade no mesmo modelo de teste.",
           "**A velocidade varia:** na tabela do llama.cpp, a geração de texto vai de 29.17 tokens por segundo (F16) a 79.85 (Q2_K) em uma configuração não identificada.",
           "**Modelos de teste diferentes:** os tamanhos vêm do Llama 3.1 8B e a perplexidade do Llama-3-8B; não leia como um único experimento.",
           "**Nosso cálculo:** o Llama 3.1 70B em Q4_K_M tem 43.1 GB contra 280.9 GB no tamanho original, cerca de 85 % menor."
@@ -3570,7 +3570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Passo 1, caber na memória:** o tamanho do arquivo é, grosso modo, parâmetros vezes bits por peso dividido por 8 (nosso cálculo). Para 8B parâmetros em Q4_K_M dá cerca de 4.6 GiB (4.9 GB), próximo dos 4.58 GiB da tabela.",
           "**Passo 2, deixar espaço para o contexto:** o cache K/V e o ambiente de execução precisam de memória além do arquivo.",
           "**Passo 3, pegar o maior tipo que caiba:** do Q4_K_M para cima, cada degrau custa mais memória e reduz a mudança de perplexidade (Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**Passo 4, evitar menos de 4 bits, salvo se forçado:** Q3_K_M e Q2_K mostram mudanças bem maiores no modelo de teste. Um modelo maior com menos bits talvez ainda supere um menor com mais bits, então teste os dois na sua tarefa.",
+          "**Passo 4, evitar Q3_K_M (4.00 bits por peso) e abaixo, salvo se forçado:** Q3_K_M e Q2_K mostram mudanças bem maiores no modelo de teste. Um modelo maior com menos bits talvez ainda supere um menor com mais bits, então teste os dois na sua tarefa.",
           "**Passo 5, testar a sua tarefa:** perplexidade mede previsão de texto, não programação, matemática ou uso de ferramentas."
         ]
       },
@@ -3852,7 +3852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "16.00 bits por peso, 14.96 GiB (Llama 3.1 8B), mudança de perplexidade ref. (Llama-3-8B)."
+          "description": "16.00 bits por peso, 14.96 GiB (Llama 3.1 8B), mudança de perplexidade ref."
         }
       ]
     }
@@ -3947,7 +3947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Q4_K_M:** 가중치당 4.89비트, Llama 3.1 8B 기준 4.58 GiB, perplexity +0.1754(llama.cpp).",
           "**Q5_K_M과 Q6_K:** 가중치당 5.70비트와 6.56비트에서 perplexity +0.0569와 +0.0217.",
           "**Q8_0:** 가중치당 8.50비트, perplexity +0.0026이며 파일은 Q4_K_M의 약 1.7배입니다.",
-          "**4비트 미만:** 같은 테스트 모델에서 Q3_K_M은 +0.6569, Q2_K는 +3.5199 늘어납니다.",
+          "**Q3_K_M(가중치당 4.00비트) 이하:** 같은 테스트 모델에서 Q3_K_M은 +0.6569, Q2_K는 +3.5199 늘어납니다.",
           "**속도가 다름:** llama.cpp 표에서 텍스트 생성은 이름이 밝혀지지 않은 한 환경에서 초당 29.17토큰(F16)에서 79.85토큰(Q2_K)까지입니다.",
           "**테스트 모델이 다름:** 크기는 Llama 3.1 8B, perplexity는 Llama-3-8B 값이므로 하나의 실험으로 읽지 마십시오.",
           "**저희의 계산:** Llama 3.1 70B는 Q4_K_M에서 43.1 GB, 원래 크기는 280.9 GB로 약 85% 작습니다."
@@ -4051,7 +4051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**1단계, 메모리에 맞추기:** 파일 크기는 대략 파라미터 수 × 가중치당 비트 ÷ 8입니다(저희의 계산). 8B 파라미터의 Q4_K_M은 약 4.6 GiB(4.9 GB)로, 표의 4.58 GiB에 가깝습니다.",
           "**2단계, 컨텍스트 공간 남기기:** K/V 캐시와 런타임에는 파일 크기 외에 메모리가 더 필요합니다.",
           "**3단계, 들어가는 가장 큰 유형 고르기:** Q4_K_M 이상에서는 한 단계 올라갈 때마다 메모리가 더 들고 perplexity 변화는 작아집니다(Q5_K_M +0.0569, Q6_K +0.0217, Q8_0 +0.0026).",
-          "**4단계, 불가피한 경우가 아니면 4비트 미만 피하기:** 테스트 모델에서 Q3_K_M과 Q2_K는 변화가 훨씬 큽니다. 비트가 적은 큰 모델이 비트가 많은 작은 모델을 이길 가능성도 있으므로 자신의 작업으로 둘 다 시험하십시오.",
+          "**4단계, 불가피한 경우가 아니면 Q3_K_M(가중치당 4.00비트) 이하는 피하기:** 테스트 모델에서 Q3_K_M과 Q2_K는 변화가 훨씬 큽니다. 비트가 적은 큰 모델이 비트가 많은 작은 모델을 이길 가능성도 있으므로 자신의 작업으로 둘 다 시험하십시오.",
           "**5단계, 자신의 작업으로 시험하기:** perplexity는 텍스트 예측을 측정하며 코딩, 수학, 도구 사용을 측정하지 않습니다."
         ]
       },
@@ -4333,7 +4333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "@type": "ListItem",
           "position": 8,
           "name": "F16",
-          "description": "가중치당 16.00비트, 14.96 GiB(Llama 3.1 8B), perplexity 변화 ref.(Llama-3-8B)."
+          "description": "가중치당 16.00비트, 14.96 GiB(Llama 3.1 8B), perplexity 변화 ref."
         }
       ]
     }

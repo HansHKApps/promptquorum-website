@@ -74,7 +74,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         items: [
-          'Hub: an Intel N100/N150 mini PC (~$385–500) or a Raspberry Pi 5 (~$180–385, up sharply on a DRAM shortage) runs Home Assistant',
+          'Hub: an Intel N100/N150 mini PC (~$385–500) or a Raspberry Pi 5 (~$180–385 for 8–16 GB, smaller boards cost less; up sharply on a DRAM shortage) runs Home Assistant',
           'Frigate: an Intel iGPU (OpenVINO, built into most mini PCs), a Hailo-8L M.2 module (~$70), or a Hailo-8 M.2 (~$170–200) accelerates camera detection — Frigate\'s hardware documentation lists Hailo and Intel OpenVINO among supported detectors and no longer recommends the Google Coral for most new installs; a Coral you own still works',
           'Storage: an SSD for recordings, or a NAS (Synology DS225+ ~$340, DS925+ ~$640, UGREEN NASync DXP4800 Plus ~$580) once you run several cameras',
           'Local LLM step-up: a Ryzen mini PC (32GB RAM recommended; Beelink SER8 24GB list price $799, check 32GB) or a used RTX 3090 (~$1,500–1,725 in US eBay sold listings per the InsiderLLM tracker, 2026-11-23)',
@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Match your goal to a box, not the other way around.** The table below maps each smart-home goal to the hardware that covers it — every row links to the fuller pick further down the page.',
         columns: ['Your goal', 'Buy this', 'Est. price'],
         rows: [
-          { 'Your goal': 'Home Assistant only', 'Buy this': '[Home Assistant Green or Raspberry Pi 5](#raspberry-pi)', 'Est. price': '$199 (Green) / $180–385 (Pi 5)' },
+          { 'Your goal': 'Home Assistant only', 'Buy this': '[Home Assistant Green or Raspberry Pi 5](#raspberry-pi)', 'Est. price': '$199 (Green) / $180–385 (Pi 5, 8–16 GB)' },
           { 'Your goal': 'HA + Frigate cameras', 'Buy this': '[Intel N100/N150 mini PC](#mini-pc)', 'Est. price': '~$385–500' },
           { 'Your goal': 'HA + a local LLM', 'Buy this': '[Ryzen mini PC, 32GB RAM](#mini-pc)', 'Est. price': 'from ~$799 (24GB list; check 32GB)' },
           { 'Your goal': 'HA + a larger local LLM', 'Buy this': '[Used RTX 3090 server](#server)', 'Est. price': '~$1,500–1,725 (GPU only; US, InsiderLLM 2026-11-23)' },
@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**A Raspberry Pi 5 is a low-power way to run Home Assistant for typical smart home use, but a 2026 DRAM shortage has pushed board prices up sharply — the 8GB board runs roughly $180–220 and the 16GB board is listed at $385 ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), both well above their original ~$80/$120 launch prices; check the linked Raspberry Pi page for current pricing.** It struggles with LLM inference and large Whisper models.',
+          '**A Raspberry Pi 5 is a low-power way to run Home Assistant for typical smart home use, but a 2026 DRAM shortage has pushed board prices up sharply — the 8GB board runs roughly $180–220 and the 16GB board is listed at $385 ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), both well above their original ~$80/$120 launch prices; check the linked Raspberry Pi page for current pricing.** Smaller boards cost less: the 1 GB model was listed at $45 ([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)) and the 2 GB model at $77.50 from October 2026 ([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)). It struggles with LLM inference and large Whisper models.',
         items: [
           'Great for device control, automations, and a small local voice setup.',
           'LLM inference on a Pi is limited to very small, slow models — pair it with a Hailo-8L M.2 HAT if you want Frigate detection.',
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'For a plug-and-play appliance, the Home Assistant Green ships ready to run (about $199 in 2026, up from a $99 launch price). Home Assistant Yellow is [no longer in production](https://www.home-assistant.io/yellow/) and still receives software updates, so Green is the one to buy new.',
         ],
         affiliateLinks: [
-          { label: 'Check Raspberry Pi 5 price →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$180–385' },
+          { label: 'Check Raspberry Pi 5 price →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$45–385' },
           { label: 'Check Home Assistant Green price →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '$199' },
         ],
       },
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Most buyers need more than one product — a hub, a Frigate accelerator, and storage at minimum, plus an AI box if you want local LLM inference.** These stacks combine the picks above by scenario; every product links back to its full recommendation earlier on this page.',
         columns: ['Stack', 'Hub', 'Frigate accelerator', 'AI', 'Est. total'],
         rows: [
-          { 'Stack': 'Starter (HA only)', 'Hub': '[Home Assistant Green or Pi 5](#raspberry-pi)', 'Frigate accelerator': '—', 'AI': '—', 'Est. total': '~$180–385' },
+          { 'Stack': 'Starter (HA only)', 'Hub': '[Home Assistant Green or Pi 5](#raspberry-pi)', 'Frigate accelerator': '—', 'AI': '—', 'Est. total': '~$180–385 (Pi 5 8–16 GB)' },
           { 'Stack': 'HA + cameras', 'Hub': '[N150 mini PC](#mini-pc)', 'Frigate accelerator': '[Intel iGPU, or Hailo-8L if you want more headroom](#frigate-accelerator)', 'AI': '—', 'Est. total': '~$385–570' },
           { 'Stack': 'HA + cameras + local AI', 'Hub': '[Ryzen mini PC, 32GB](#mini-pc)', 'Frigate accelerator': 'Built-in iGPU, or [Hailo-8L for more cameras](#frigate-accelerator)', 'AI': 'Runs on the same box (8B-class model)', 'Est. total': 'from ~$799–869' },
           { 'Stack': 'HA + cameras + large local AI', 'Hub': '[N150 mini PC (kept separate for reliability)](#mini-pc)', 'Frigate accelerator': '[Hailo-8](#frigate-accelerator)', 'AI': '[Used RTX 3090 server, run separately](#server)', 'Est. total': '~$2,055–2,425 (excl. host PC)' },
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What mini PC should I get?', a: 'For HA plus cameras, an Intel N100/N150 mini PC accelerates Frigate via OpenVINO. For HA plus a local LLM, step up to a Ryzen mini PC with 32GB RAM. See the best mini PCs for Home Assistant + local AI guide for picks.' },
           { q: 'One box or two?', a: 'One box (a mini PC) is simplest and runs Home Assistant plus a small local LLM together. Split into two if you want to keep the hub ultra-reliable on a low-power box and offload heavy AI to a separate machine such as a used RTX 3090 server.' },
           { q: 'What about power consumption for a 24/7 box?', a: 'For hardware that never turns off, a year of electricity can matter as much as the purchase price, especially for a high-draw box. A Raspberry Pi draws a few watts, an N100/N150 mini PC around 10–15W, a Ryzen mini PC 15–35W depending on load, and NVIDIA rates a discrete GPU like the RTX 3090 at 350W board power — one reason to run a heavy GPU server as a separate box rather than always-on.' },
-          { q: 'Is a Raspberry Pi still worth it given 2026 pricing?', a: 'For Home Assistant only, yes — it is still a low-power option. But a 2026 DRAM shortage has pushed Pi 5 prices up sharply (roughly $180–385 depending on RAM, versus an original $80–120), narrowing the price gap to an N100/N150 mini PC. If you might add cameras or a local LLM within a year, the mini PC is usually the better buy now.' },
+          { q: 'Is a Raspberry Pi still worth it given 2026 pricing?', a: 'For Home Assistant only, yes — it is still a low-power option. But a 2026 DRAM shortage has pushed Pi 5 prices up sharply (roughly $180–385 for the 8–16 GB boards; smaller boards cost less, versus an original $80–120), narrowing the price gap to an N100/N150 mini PC. If you might add cameras or a local LLM within a year, the mini PC is usually the better buy now.' },
         ],
       },
       relatedReading: {
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'What mini PC should I get?', acceptedAnswer: { '@type': 'Answer', text: 'For HA plus cameras, an Intel N100/N150 mini PC accelerates Frigate via OpenVINO. For HA plus a local LLM, step up to a Ryzen mini PC with 32GB RAM. See the best mini PCs for Home Assistant + local AI guide.' } },
         { '@type': 'Question', name: 'One box or two?', acceptedAnswer: { '@type': 'Answer', text: 'One mini PC runs Home Assistant plus a small local LLM together. Split into two if you want the hub ultra-reliable on a low-power box and heavy AI offloaded to a separate machine such as a used RTX 3090 server.' } },
         { '@type': 'Question', name: 'What about power consumption for a 24/7 box?', acceptedAnswer: { '@type': 'Answer', text: 'For hardware that never turns off, a year of electricity can matter as much as the purchase price, especially for a high-draw box. A Raspberry Pi draws a few watts, an N100/N150 mini PC around 10–15W, a Ryzen mini PC 15–35W, and NVIDIA rates a discrete GPU like the RTX 3090 at 350W board power.' } },
-        { '@type': 'Question', name: 'Is a Raspberry Pi still worth it given 2026 pricing?', acceptedAnswer: { '@type': 'Answer', text: 'For Home Assistant only, yes. But a 2026 DRAM shortage pushed Pi 5 prices to roughly $180–385 depending on RAM, versus an original $80–120, narrowing the gap to an N100/N150 mini PC — which is the better buy if you might add cameras or a local LLM within a year.' } },
+        { '@type': 'Question', name: 'Is a Raspberry Pi still worth it given 2026 pricing?', acceptedAnswer: { '@type': 'Answer', text: 'For Home Assistant only, yes. But a 2026 DRAM shortage pushed Pi 5 prices to roughly $180–385 for the 8–16 GB boards; smaller boards cost less, versus an original $80–120, narrowing the gap to an N100/N150 mini PC — which is the better buy if you might add cameras or a local LLM within a year.' } },
       ],
     },
   },
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ملخص سريع',
         isTldr: true,
         items: [
-          'المركز: mini PC بمعالج Intel N100/N150 (بحدود ‎$385–500‎) أو Raspberry Pi 5 (بحدود ‎$180–385‎، ارتفع بشدة بسبب نقص ذاكرة DRAM) يشغّل Home Assistant',
+          'المركز: mini PC بمعالج Intel N100/N150 (بحدود ‎$385–500‎) أو Raspberry Pi 5 (بحدود ‎$180–385‎ لنسخ 8–16 جيجابايت، والأصغر أرخص؛ ارتفع بشدة بسبب نقص ذاكرة DRAM) يشغّل Home Assistant',
           'Frigate: iGPU من Intel (مدمجة في معظم أجهزة mini PC، عبر OpenVINO)، أو وحدة Hailo-8L بصيغة M.2 (بحدود ‎$70‎)، أو Hailo-8 بصيغة M.2 (بحدود ‎$170–200‎) تسرّع كشف الكاميرا — تذكر وثائق عتاد Frigate كلًا من Hailo وIntel OpenVINO ضمن الكواشف المدعومة، ولم تعد توصي بـ Google Coral لمعظم عمليات التثبيت الجديدة، أما جهاز Coral الذي تملكه فيظل يعمل',
           'التخزين: SSD للتسجيلات، أو NAS (‎Synology DS225+‎ بحدود ‎$340‎، ‎DS925+‎ بحدود ‎$640‎، ‎UGREEN NASync DXP4800 Plus‎ بحدود ‎$580‎) عند تشغيل عدة كاميرات',
           'ترقية LLM محلي: mini PC بمعالج Ryzen (يُنصح بـ 32GB RAM؛ السعر المعلن لـ Beelink SER8 بسعة 24GB هو ‎$799‎، وتحقق من سعر 32GB) أو RTX 3090 مستعملة (نحو ‎$1,500–1,725‎ في قوائم البيع المكتملة على eBay الأمريكي حسب متتبّع InsiderLLM، 2026-11-23)',
@@ -425,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**طابق هدفك مع الصندوق المناسب، وليس العكس.** يربط الجدول أدناه كل هدف من أهداف المنزل الذكي بالأجهزة التي تغطيه — كل صف يقود إلى التوصية الأكمل لاحقًا في الصفحة.',
         columns: ['هدفك', 'اشترِ هذا', 'السعر التقديري'],
         rows: [
-          { 'هدفك': 'Home Assistant فقط', 'اشترِ هذا': '[Home Assistant Green أو Raspberry Pi 5](#raspberry-pi)', 'السعر التقديري': '‎$199‎ (Green) / ‎$180–385‎ (Pi 5)' },
+          { 'هدفك': 'Home Assistant فقط', 'اشترِ هذا': '[Home Assistant Green أو Raspberry Pi 5](#raspberry-pi)', 'السعر التقديري': '‎$199‎ (Green) / ‎$180–385‎ (Pi 5، 8–16 جيجابايت)' },
           { 'هدفك': 'HA + كاميرات Frigate', 'اشترِ هذا': '[mini PC بمعالج Intel N100/N150](#mini-pc)', 'السعر التقديري': 'بحدود ‎$385–500‎' },
           { 'هدفك': 'HA + نموذج LLM محلي', 'اشترِ هذا': '[mini PC بمعالج Ryzen، 32GB RAM](#mini-pc)', 'السعر التقديري': 'من نحو ‎$799‎ (24GB؛ تحقق من 32GB)' },
           { 'هدفك': 'HA + نموذج LLM محلي أكبر', 'اشترِ هذا': '[خادم RTX 3090 مستعمل](#server)', 'السعر التقديري': 'بحدود ‎$1,500–1,725‎ (GPU فقط؛ السوق الأمريكية، InsiderLLM 2026-11-23)' },
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Raspberry Pi 5 هو طريقة منخفضة استهلاك الطاقة لتشغيل Home Assistant للاستخدام المنزلي الذكي الاعتيادي، لكن نقص ذاكرة DRAM في 2026 رفع أسعار اللوحات بشدة — يبلغ سعر لوحة 8GB نحو ‎$180–220‎، وسعر لوحة 16GB المعلن ‎$385‎ ([Raspberry Pi، 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/))، وكلاهما أعلى بكثير من سعري الإطلاق الأصليين البالغين نحو ‎$80‎/‎$120‎؛ تحقق من صفحة Raspberry Pi المرتبطة للاطلاع على الأسعار الحالية.** لا يزال يجد صعوبة مع استنتاج النموذج اللغوي ونماذج Whisper الكبيرة.',
+          '**Raspberry Pi 5 هو طريقة منخفضة استهلاك الطاقة لتشغيل Home Assistant للاستخدام المنزلي الذكي الاعتيادي، لكن نقص ذاكرة DRAM في 2026 رفع أسعار اللوحات بشدة — يبلغ سعر لوحة 8GB نحو ‎$180–220‎، وسعر لوحة 16GB المعلن ‎$385‎ ([Raspberry Pi، 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/))، وكلاهما أعلى بكثير من سعري الإطلاق الأصليين البالغين نحو ‎$80‎/‎$120‎؛ تحقق من صفحة Raspberry Pi المرتبطة للاطلاع على الأسعار الحالية.** النسخ الأصغر أرخص: بلغ سعر نسخة 1 جيجابايت ‎$45‎ ([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)) ونسخة 2 جيجابايت ‎$77.50‎ منذ أكتوبر 2026 ([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)). لا يزال يجد صعوبة مع استنتاج النموذج اللغوي ونماذج Whisper الكبيرة.',
         items: [
           'ممتاز للتحكم في الأجهزة والأتمتة وإعداد صوتي محلي صغير.',
           'استنتاج النموذج اللغوي على Pi محدود بنماذج صغيرة جدًا وبطيئة — أضف وحدة Hailo-8L بصيغة M.2 HAT إذا أردت كشف Frigate.',
@@ -460,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'للحصول على جهاز جاهز للتشغيل الفوري، يُشحن Home Assistant Green مهيَّأً للتشغيل (نحو ‎$199‎ في 2026، ارتفاعًا من سعر إطلاق ‎$99‎). أما Home Assistant Yellow [فلم يعد يُنتج](https://www.home-assistant.io/yellow/) لكنه ما يزال يتلقى تحديثات البرامج، لذا فإن Green هو ما يُشترى جديدًا.',
         ],
         affiliateLinks: [
-          { label: 'تحقق من سعر Raspberry Pi 5 ←', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '‎$180–385‎' },
+          { label: 'تحقق من سعر Raspberry Pi 5 ←', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '‎$45–385‎' },
           { label: 'تحقق من سعر Home Assistant Green ←', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '‎$199‎' },
         ],
       },
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**يحتاج معظم المشترين إلى أكثر من منتج واحد — على الأقل مركز، ومسرّع Frigate، وتخزين، بالإضافة إلى صندوق ذكاء اصطناعي إذا أردت استنتاج LLM محلي.** تجمع هذه التجميعات الخيارات أعلاه حسب السيناريو؛ يعيدك كل منتج إلى توصيته الكاملة سابقًا في هذه الصفحة.',
         columns: ['التجميعة', 'المركز', 'مسرّع Frigate', 'الذكاء الاصطناعي', 'الإجمالي التقديري'],
         rows: [
-          { 'التجميعة': 'البداية (HA فقط)', 'المركز': '[Home Assistant Green أو Pi 5](#raspberry-pi)', 'مسرّع Frigate': '—', 'الذكاء الاصطناعي': '—', 'الإجمالي التقديري': 'بحدود ‎$180–385‎' },
+          { 'التجميعة': 'البداية (HA فقط)', 'المركز': '[Home Assistant Green أو Pi 5](#raspberry-pi)', 'مسرّع Frigate': '—', 'الذكاء الاصطناعي': '—', 'الإجمالي التقديري': 'بحدود ‎$180–385‎ (Pi 5 بسعة 8–16 جيجابايت)' },
           { 'التجميعة': 'HA + كاميرات', 'المركز': '[mini PC بمعالج N150](#mini-pc)', 'مسرّع Frigate': '[Intel iGPU، أو Hailo-8L لمزيد من الاحتياطي](#frigate-accelerator)', 'الذكاء الاصطناعي': '—', 'الإجمالي التقديري': 'بحدود ‎$385–570‎' },
           { 'التجميعة': 'HA + كاميرات + ذكاء اصطناعي محلي', 'المركز': '[mini PC بمعالج Ryzen، 32GB](#mini-pc)', 'مسرّع Frigate': 'iGPU مدمجة، أو [Hailo-8L لعدد أكبر من الكاميرات](#frigate-accelerator)', 'الذكاء الاصطناعي': 'يعمل على نفس الصندوق (نموذج من فئة 8B)', 'الإجمالي التقديري': 'من نحو ‎$799–869‎' },
           { 'التجميعة': 'HA + كاميرات + ذكاء اصطناعي محلي كبير', 'المركز': '[mini PC بمعالج N150 (يبقى منفصلًا للموثوقية)](#mini-pc)', 'مسرّع Frigate': '[Hailo-8](#frigate-accelerator)', 'الذكاء الاصطناعي': '[خادم RTX 3090 مستعمل، يعمل بشكل منفصل](#server)', 'الإجمالي التقديري': 'بحدود ‎$2,055–2,425‎ (دون الحاسوب المضيف)' },
@@ -625,7 +625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما mini PC الذي يجب أن أشتريه؟', a: 'لـ HA مع الكاميرات، يسرّع mini PC بمعالج Intel N100/N150 نظام Frigate عبر OpenVINO. لـ HA مع نموذج LLM محلي، ارتقِ إلى mini PC بمعالج Ryzen مع 32GB RAM. راجع دليل أفضل mini PCs لـ Home Assistant + ذكاء اصطناعي محلي للاختيارات.' },
           { q: 'صندوق واحد أم اثنان؟', a: 'صندوق واحد (mini PC) هو الأبسط ويشغّل Home Assistant مع نموذج LLM محلي صغير معًا. قسّم إلى اثنين إذا أردت إبقاء المركز موثوقًا للغاية على صندوق منخفض الطاقة وتفريغ الذكاء الاصطناعي الثقيل على جهاز منفصل مثل خادم RTX 3090 مستعمل.' },
           { q: 'هل استهلاك الطاقة مهم لصندوق يعمل على مدار الساعة؟', a: 'بالنسبة لأجهزة لا تُغلق أبدًا، قد تكون كلفة كهرباء عام بأهمية سعر الشراء، خصوصًا في الأجهزة عالية الاستهلاك. يستهلك Raspberry Pi بضعة واطات، وmini PC بمعالج N100/N150 نحو ‎10–15W‎، وmini PC بمعالج Ryzen نحو ‎15–35W‎ حسب الحمل، وتصنّف NVIDIA قدرة لوحة GPU منفصلة مثل RTX 3090 بـ ‎350W‎ — أحد أسباب تشغيل خادم GPU ثقيل كصندوق منفصل بدلًا من تشغيله دائمًا.' },
-          { q: 'هل يستحق Raspberry Pi الشراء بعد بأسعار 2026؟', a: 'لـ Home Assistant فقط، نعم — لا يزال خيارًا منخفض استهلاك الطاقة. لكن نقص ذاكرة DRAM في 2026 رفع أسعار Pi 5 بشدة (بحدود ‎$180–385‎ حسب سعة RAM، مقابل ‎$80–120‎ الأصليين)، مما يقلّص فارق السعر مع mini PC بمعالج N100/N150. إذا كنت قد تضيف كاميرات أو نموذج LLM محلي خلال عام، فعادةً ما يكون mini PC الشراء الأفضل الآن.' },
+          { q: 'هل يستحق Raspberry Pi الشراء بعد بأسعار 2026؟', a: 'لـ Home Assistant فقط، نعم — لا يزال خيارًا منخفض استهلاك الطاقة. لكن نقص ذاكرة DRAM في 2026 رفع أسعار Pi 5 بشدة (بحدود ‎$180–385‎ لنسخ 8–16 جيجابايت؛ والنسخ الأصغر أرخص، مقابل ‎$80–120‎ الأصليين)، مما يقلّص فارق السعر مع mini PC بمعالج N100/N150. إذا كنت قد تضيف كاميرات أو نموذج LLM محلي خلال عام، فعادةً ما يكون mini PC الشراء الأفضل الآن.' },
         ],
       },
       relatedReading: {
@@ -671,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'ما mini PC الذي يجب أن أشتريه؟', acceptedAnswer: { '@type': 'Answer', text: 'لـ HA مع الكاميرات، يسرّع mini PC بمعالج Intel N100/N150 نظام Frigate عبر OpenVINO. لـ HA مع نموذج LLM محلي، ارتقِ إلى mini PC بمعالج Ryzen مع 32GB RAM. راجع دليل أفضل mini PCs لـ Home Assistant + ذكاء اصطناعي محلي.' } },
         { '@type': 'Question', name: 'صندوق واحد أم اثنان؟', acceptedAnswer: { '@type': 'Answer', text: 'mini PC واحد يشغّل Home Assistant مع نموذج LLM محلي صغير معًا. قسّم إلى اثنين إذا أردت إبقاء المركز موثوقًا للغاية على صندوق منخفض الطاقة وتفريغ الذكاء الاصطناعي الثقيل على جهاز منفصل مثل خادم RTX 3090 مستعمل.' } },
         { '@type': 'Question', name: 'هل استهلاك الطاقة مهم لصندوق يعمل على مدار الساعة؟', acceptedAnswer: { '@type': 'Answer', text: 'بالنسبة لأجهزة لا تُغلق أبدًا، قد تكون كلفة كهرباء عام بأهمية سعر الشراء، خصوصًا في الأجهزة عالية الاستهلاك. يستهلك Raspberry Pi بضعة واطات، وmini PC بمعالج N100/N150 نحو ‎10–15W‎، وmini PC بمعالج Ryzen نحو ‎15–35W‎، وتصنّف NVIDIA قدرة لوحة GPU منفصلة مثل RTX 3090 بـ ‎350W‎.' } },
-        { '@type': 'Question', name: 'هل يستحق Raspberry Pi الشراء بعد بأسعار 2026؟', acceptedAnswer: { '@type': 'Answer', text: 'لـ Home Assistant فقط، نعم. لكن نقص ذاكرة DRAM في 2026 رفع أسعار Pi 5 إلى نحو ‎$180–385‎ حسب سعة RAM، مقابل ‎$80–120‎ الأصليين، مما يقلّص الفارق مع mini PC بمعالج N100/N150 — وهو الخيار الأفضل إذا كنت قد تضيف كاميرات أو نموذج LLM محلي خلال عام.' } },
+        { '@type': 'Question', name: 'هل يستحق Raspberry Pi الشراء بعد بأسعار 2026؟', acceptedAnswer: { '@type': 'Answer', text: 'لـ Home Assistant فقط، نعم. لكن نقص ذاكرة DRAM في 2026 رفع أسعار Pi 5 إلى نحو ‎$180–385‎ لنسخ 8–16 جيجابايت؛ والنسخ الأصغر أرخص، مقابل ‎$80–120‎ الأصليين، مما يقلّص الفارق مع mini PC بمعالج N100/N150 — وهو الخيار الأفضل إذا كنت قد تضيف كاميرات أو نموذج LLM محلي خلال عام.' } },
       ],
     },
   },
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kurzfassung',
         isTldr: true,
         items: [
-          'Hub: Ein Mini-PC mit Intel N100/N150 (ca. 385–500 $) oder ein Raspberry Pi 5 (ca. 180–385 $, stark gestiegen wegen einer DRAM-Knappheit) betreibt Home Assistant',
+          'Hub: Ein Mini-PC mit Intel N100/N150 (ca. 385–500 $) oder ein Raspberry Pi 5 (8–16 GB ca. 180–385 $, kleinere Boards günstiger; stark gestiegen wegen einer DRAM-Knappheit) betreibt Home Assistant',
           'Frigate: Eine Intel-iGPU (OpenVINO, in den meisten Mini-PCs integriert), ein Hailo-8L-M.2-Modul (ca. 70 $) oder ein Hailo-8 M.2 (ca. 170–200 $) beschleunigt die Kameraerkennung – die Frigate-Hardware-Dokumentation führt Hailo und Intel OpenVINO unter den unterstützten Detektoren und empfiehlt den Google Coral für die meisten Neuinstallationen nicht mehr; ein vorhandener Coral funktioniert weiterhin',
           'Speicher: eine SSD für Aufnahmen oder ein NAS (Synology DS225+ ca. 340 $, DS925+ ca. 640 $, UGREEN NASync DXP4800 Plus ca. 580 $), sobald Sie mehrere Kameras betreiben',
           'LLM-Aufstieg: ein Ryzen-Mini-PC (32 GB RAM empfohlen; Beelink SER8 mit 24 GB: Listenpreis 799 $, 32 GB prüfen) oder eine gebrauchte RTX 3090 (laut InsiderLLM-Tracker, 2026-11-23, rund 1.500–1.725 $ in US-Verkaufsangeboten)',
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Passen Sie das Gerät an Ihr Ziel an, nicht umgekehrt.** Die folgende Tabelle ordnet jedem Smart-Home-Ziel die passende Hardware zu – jede Zeile verlinkt auf die ausführlichere Empfehlung weiter unten auf der Seite.',
         columns: ['Ihr Ziel', 'Das kaufen', 'Geschätzter Preis'],
         rows: [
-          { 'Ihr Ziel': 'Nur Home Assistant', 'Das kaufen': '[Home Assistant Green oder Raspberry Pi 5](#raspberry-pi)', 'Geschätzter Preis': '199 $ (Green) / 180–385 $ (Pi 5)' },
+          { 'Ihr Ziel': 'Nur Home Assistant', 'Das kaufen': '[Home Assistant Green oder Raspberry Pi 5](#raspberry-pi)', 'Geschätzter Preis': '199 $ (Green) / 180–385 $ (Pi 5, 8–16 GB)' },
           { 'Ihr Ziel': 'HA + Frigate-Kameras', 'Das kaufen': '[Intel-N100/N150-Mini-PC](#mini-pc)', 'Geschätzter Preis': 'ca. 385–500 $' },
           { 'Ihr Ziel': 'HA + ein lokales LLM', 'Das kaufen': '[Ryzen-Mini-PC, 32 GB RAM](#mini-pc)', 'Geschätzter Preis': 'ab ca. 799 $ (24 GB Liste; 32 GB prüfen)' },
           { 'Ihr Ziel': 'HA + ein größeres lokales LLM', 'Das kaufen': '[Server mit gebrauchter RTX 3090](#server)', 'Geschätzter Preis': 'ca. 1.500–1.725 $ (nur GPU; US, InsiderLLM 2026-11-23)' },
@@ -789,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Ein Raspberry Pi 5 ist ein stromsparender Weg, Home Assistant für typische Smart-Home-Nutzung zu betreiben, aber eine DRAM-Knappheit 2026 hat die Board-Preise stark steigen lassen – das 8-GB-Board kostet rund 180–220 $, das 16-GB-Board ist mit 385 $ gelistet ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), beide weit über dem ursprünglichen Startpreis von ca. 80/120 $; prüfen Sie die verlinkte Raspberry-Pi-Seite für aktuelle Preise.** Mit LLM-Inferenz und großen Whisper-Modellen hat er weiterhin Schwierigkeiten.',
+          '**Ein Raspberry Pi 5 ist ein stromsparender Weg, Home Assistant für typische Smart-Home-Nutzung zu betreiben, aber eine DRAM-Knappheit 2026 hat die Board-Preise stark steigen lassen – das 8-GB-Board kostet rund 180–220 $, das 16-GB-Board ist mit 385 $ gelistet ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), beide weit über dem ursprünglichen Startpreis von ca. 80/120 $; prüfen Sie die verlinkte Raspberry-Pi-Seite für aktuelle Preise.** Kleinere Boards sind günstiger: Das 1-GB-Modell stand bei 45 $ ([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)), das 2-GB-Modell kostet seit Oktober 2026 77,50 $ ([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)). Mit LLM-Inferenz und großen Whisper-Modellen hat er weiterhin Schwierigkeiten.',
         items: [
           'Hervorragend für Gerätesteuerung, Automatisierungen und ein kleines lokales Sprach-Setup.',
           'LLM-Inferenz auf einem Pi ist auf sehr kleine, langsame Modelle begrenzt – kombinieren Sie ihn mit einem Hailo-8L-M.2-HAT, wenn Sie Frigate-Erkennung wollen.',
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Für ein Plug-and-play-Gerät wird das Home Assistant Green betriebsbereit geliefert (2026 rund 199 $, gegenüber einem Startpreis von 99 $). Home Assistant Yellow wird [nicht mehr produziert](https://www.home-assistant.io/yellow/), erhält aber weiterhin Software-Updates – neu kaufen sollten Sie daher den Green.',
         ],
         affiliateLinks: [
-          { label: 'Raspberry-Pi-5-Preis prüfen →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '180–385 $' },
+          { label: 'Raspberry-Pi-5-Preis prüfen →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '45–385 $' },
           { label: 'Home-Assistant-Green-Preis prüfen →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '199 $' },
         ],
       },
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Die meisten Käufer brauchen mehr als ein Produkt – mindestens einen Hub, einen Frigate-Beschleuniger und Speicher, plus ein KI-Gerät, wenn Sie lokale LLM-Inferenz wollen.** Diese Setups kombinieren die obigen Empfehlungen nach Szenario; jedes Produkt verlinkt zurück zu seiner vollständigen Empfehlung weiter oben auf dieser Seite.',
         columns: ['Setup', 'Hub', 'Frigate-Beschleuniger', 'KI', 'Geschätzte Gesamtkosten'],
         rows: [
-          { 'Setup': 'Einsteiger (nur HA)', 'Hub': '[Home Assistant Green oder Pi 5](#raspberry-pi)', 'Frigate-Beschleuniger': '—', 'KI': '—', 'Geschätzte Gesamtkosten': 'ca. 180–385 $' },
+          { 'Setup': 'Einsteiger (nur HA)', 'Hub': '[Home Assistant Green oder Pi 5](#raspberry-pi)', 'Frigate-Beschleuniger': '—', 'KI': '—', 'Geschätzte Gesamtkosten': 'ca. 180–385 $ (Pi 5 mit 8–16 GB)' },
           { 'Setup': 'HA + Kameras', 'Hub': '[N150-Mini-PC](#mini-pc)', 'Frigate-Beschleuniger': '[Intel-iGPU, oder Hailo-8L für mehr Reserve](#frigate-accelerator)', 'KI': '—', 'Geschätzte Gesamtkosten': 'ca. 385–570 $' },
           { 'Setup': 'HA + Kameras + lokale KI', 'Hub': '[Ryzen-Mini-PC, 32GB](#mini-pc)', 'Frigate-Beschleuniger': 'Integrierte iGPU, oder [Hailo-8L für mehr Kameras](#frigate-accelerator)', 'KI': 'Läuft auf demselben Gerät (Modell der 8B-Klasse)', 'Geschätzte Gesamtkosten': 'ab ca. 799–869 $' },
           { 'Setup': 'HA + Kameras + große lokale KI', 'Hub': '[N150-Mini-PC (für Zuverlässigkeit separat gehalten)](#mini-pc)', 'Frigate-Beschleuniger': '[Hailo-8](#frigate-accelerator)', 'KI': '[Server mit gebrauchter RTX 3090, separat betrieben](#server)', 'Geschätzte Gesamtkosten': 'ca. 2.055–2.425 $ (ohne Host-Rechner)' },
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welchen Mini-PC sollte ich kaufen?', a: 'Für HA plus Kameras beschleunigt ein Intel-N100/N150-Mini-PC Frigate über OpenVINO. Für HA plus ein lokales LLM steigen Sie auf einen Ryzen-Mini-PC mit 32 GB RAM auf. Siehe den Leitfaden zu den besten Mini-PCs für Home Assistant + lokale KI für konkrete Empfehlungen.' },
           { q: 'Ein Gerät oder zwei?', a: 'Ein Gerät (ein Mini-PC) ist am einfachsten und betreibt Home Assistant plus ein kleines lokales LLM zusammen. Teilen Sie auf zwei auf, wenn Sie den Hub auf einem stromsparenden Gerät extrem zuverlässig halten und intensive KI auf eine separate Maschine wie einen gebrauchten RTX-3090-Server auslagern wollen.' },
           { q: 'Zählt der Stromverbrauch bei einem 24/7-Gerät?', a: 'Bei Hardware, die nie ausgeschaltet wird, können die Stromkosten eines Jahres so wichtig sein wie der Kaufpreis, besonders bei einem Gerät mit hoher Leistungsaufnahme. Ein Raspberry Pi zieht wenige Watt, ein N100/N150-Mini-PC etwa 10–15W, ein Ryzen-Mini-PC je nach Last 15–35W, und NVIDIA gibt für eine diskrete GPU wie die RTX 3090 350W Boardleistung an – ein Grund, einen leistungsstarken GPU-Server als separates Gerät statt als Dauerläufer zu betreiben.' },
-          { q: 'Lohnt sich ein Raspberry Pi bei den Preisen von 2026 noch?', a: 'Für Home Assistant allein, ja – er bleibt eine stromsparende Option. Aber eine DRAM-Knappheit 2026 hat die Pi-5-Preise stark steigen lassen (je nach RAM ca. 180–385 $, gegenüber ursprünglich 80–120 $), was den Preisabstand zu einem Intel-N100/N150-Mini-PC verkleinert. Wenn Sie innerhalb eines Jahres Kameras oder ein lokales LLM hinzufügen könnten, ist der Mini-PC meist jetzt schon der bessere Kauf.' },
+          { q: 'Lohnt sich ein Raspberry Pi bei den Preisen von 2026 noch?', a: 'Für Home Assistant allein, ja – er bleibt eine stromsparende Option. Aber eine DRAM-Knappheit 2026 hat die Pi-5-Preise stark steigen lassen (die Modelle mit 8–16 GB kosten ca. 180–385 $, kleinere weniger, gegenüber ursprünglich 80–120 $), was den Preisabstand zu einem Intel-N100/N150-Mini-PC verkleinert. Wenn Sie innerhalb eines Jahres Kameras oder ein lokales LLM hinzufügen könnten, ist der Mini-PC meist jetzt schon der bessere Kauf.' },
         ],
       },
       relatedReading: {
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Welchen Mini-PC sollte ich kaufen?', acceptedAnswer: { '@type': 'Answer', text: 'Für HA plus Kameras beschleunigt ein Intel-N100/N150-Mini-PC Frigate über OpenVINO. Für HA plus ein lokales LLM steigen Sie auf einen Ryzen-Mini-PC mit 32 GB RAM auf. Siehe den Leitfaden zu den besten Mini-PCs für Home Assistant + lokale KI.' } },
         { '@type': 'Question', name: 'Ein Gerät oder zwei?', acceptedAnswer: { '@type': 'Answer', text: 'Ein Mini-PC betreibt Home Assistant plus ein kleines lokales LLM zusammen. Teilen Sie auf zwei auf, wenn Sie den Hub auf einem stromsparenden Gerät extrem zuverlässig halten und intensive KI auf eine separate Maschine wie einen gebrauchten RTX-3090-Server auslagern wollen.' } },
         { '@type': 'Question', name: 'Zählt der Stromverbrauch bei einem 24/7-Gerät?', acceptedAnswer: { '@type': 'Answer', text: 'Bei Hardware, die nie ausgeschaltet wird, können die Stromkosten eines Jahres so wichtig sein wie der Kaufpreis, besonders bei einem Gerät mit hoher Leistungsaufnahme. Ein Raspberry Pi zieht wenige Watt, ein N100/N150-Mini-PC etwa 10–15W, ein Ryzen-Mini-PC etwa 15–35W, und NVIDIA gibt für eine diskrete GPU wie die RTX 3090 350W Boardleistung an.' } },
-        { '@type': 'Question', name: 'Lohnt sich ein Raspberry Pi bei den Preisen von 2026 noch?', acceptedAnswer: { '@type': 'Answer', text: 'Für Home Assistant allein, ja. Aber eine DRAM-Knappheit 2026 hat die Pi-5-Preise je nach RAM auf ca. 180–385 $ steigen lassen, gegenüber ursprünglich 80–120 $, was den Abstand zu einem Intel-N100/N150-Mini-PC verkleinert – der die bessere Wahl ist, wenn Sie innerhalb eines Jahres Kameras oder ein lokales LLM hinzufügen könnten.' } },
+        { '@type': 'Question', name: 'Lohnt sich ein Raspberry Pi bei den Preisen von 2026 noch?', acceptedAnswer: { '@type': 'Answer', text: 'Für Home Assistant allein, ja. Aber eine DRAM-Knappheit 2026 hat die Pi-5-Preise bei den Modellen mit 8–16 GB auf ca. 180–385 $ steigen lassen (kleinere kosten weniger), gegenüber ursprünglich 80–120 $, was den Abstand zu einem Intel-N100/N150-Mini-PC verkleinert – der die bessere Wahl ist, wenn Sie innerhalb eines Jahres Kameras oder ein lokales LLM hinzufügen könnten.' } },
       ],
     },
   },
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen',
         isTldr: true,
         items: [
-          'Hub: un mini PC Intel N100/N150 (~$385–500) o una Raspberry Pi 5 (~$180–385, muy al alza por la escasez de memoria DRAM) ejecuta Home Assistant',
+          'Hub: un mini PC Intel N100/N150 (~$385–500) o una Raspberry Pi 5 (~$180–385 con 8–16 GB, las placas más pequeñas cuestan menos; muy al alza por la escasez de memoria DRAM) ejecuta Home Assistant',
           'Frigate: una iGPU Intel (OpenVINO, integrada en la mayoría de mini PC), un módulo Hailo-8L M.2 (~$70) o un Hailo-8 M.2 (~$170–200) acelera la detección de cámaras — la documentación de hardware de Frigate incluye Hailo e Intel OpenVINO entre los detectores compatibles y ya no recomienda el Google Coral para la mayoría de instalaciones nuevas; un Coral que ya tengas sigue funcionando',
           'Almacenamiento: un SSD para grabaciones, o un NAS (Synology DS225+ ~$340, DS925+ ~$640, UGREEN NASync DXP4800 Plus ~$580) en cuanto uses varias cámaras',
           'Salto a LLM local: un mini PC Ryzen (32 GB de RAM recomendados; Beelink SER8 de 24 GB: precio de lista $799, comprueba el de 32 GB) o una RTX 3090 usada (~$1,500–1,725 en listados vendidos de eBay EE. UU., según el rastreador de InsiderLLM, 2026-11-23)',
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Haz que tu objetivo determine el equipo, no al revés.** La tabla siguiente asocia cada objetivo de smart home con el hardware que lo cubre — cada fila enlaza con la recomendación más detallada más abajo en la página.',
         columns: ['Tu objetivo', 'Compra esto', 'Precio estimado'],
         rows: [
-          { 'Tu objetivo': 'Solo Home Assistant', 'Compra esto': '[Home Assistant Green o Raspberry Pi 5](#raspberry-pi)', 'Precio estimado': '$199 (Green) / $180–385 (Pi 5)' },
+          { 'Tu objetivo': 'Solo Home Assistant', 'Compra esto': '[Home Assistant Green o Raspberry Pi 5](#raspberry-pi)', 'Precio estimado': '$199 (Green) / $180–385 (Pi 5, 8–16 GB)' },
           { 'Tu objetivo': 'HA + cámaras Frigate', 'Compra esto': '[Mini PC Intel N100/N150](#mini-pc)', 'Precio estimado': '~$385–500' },
           { 'Tu objetivo': 'HA + un LLM local', 'Compra esto': '[Mini PC Ryzen, 32 GB de RAM](#mini-pc)', 'Precio estimado': 'desde ~$799 (lista 24 GB; mira 32 GB)' },
           { 'Tu objetivo': 'HA + un LLM local más grande', 'Compra esto': '[Servidor con RTX 3090 usada](#server)', 'Precio estimado': '~$1,500–1,725 (solo GPU; EE. UU., InsiderLLM 2026-11-23)' },
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Una Raspberry Pi 5 es una forma de bajo consumo de ejecutar Home Assistant para el uso típico de smart home, pero la escasez de DRAM de 2026 ha disparado el precio de las placas — la de 8GB ronda los $180–220, y la de 16GB figura a $385 ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), ambas muy por encima de su precio de lanzamiento de ~80/120 $; consulta la página enlazada de Raspberry Pi para ver los precios actuales.** Sigue teniendo dificultades con la inferencia de LLM y los modelos Whisper grandes.',
+          '**Una Raspberry Pi 5 es una forma de bajo consumo de ejecutar Home Assistant para el uso típico de smart home, pero la escasez de DRAM de 2026 ha disparado el precio de las placas — la de 8GB ronda los $180–220, y la de 16GB figura a $385 ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), ambas muy por encima de su precio de lanzamiento de ~80/120 $; consulta la página enlazada de Raspberry Pi para ver los precios actuales.** Las placas más pequeñas cuestan menos: el modelo de 1 GB figuraba a $45 ([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)) y el de 2 GB a $77,50 desde octubre de 2026 ([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)). Sigue teniendo dificultades con la inferencia de LLM y los modelos Whisper grandes.',
         items: [
           'Estupenda para control de dispositivos, automatizaciones y una pequeña configuración de voz local.',
           'La inferencia de LLM en una Pi se limita a modelos muy pequeños y lentos — combínala con un HAT Hailo-8L M.2 si quieres detección con Frigate.',
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para un equipo listo para usar, el Home Assistant Green se envía preconfigurado (unos $199 en 2026, frente a un precio de lanzamiento de 99 $). El Home Assistant Yellow [ya no se fabrica](https://www.home-assistant.io/yellow/) y sigue recibiendo actualizaciones de software, así que si compras nuevo, el indicado es el Green.',
         ],
         affiliateLinks: [
-          { label: 'Ver precio de la Raspberry Pi 5 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$180–385' },
+          { label: 'Ver precio de la Raspberry Pi 5 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$45–385' },
           { label: 'Ver precio del Home Assistant Green →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '$199' },
         ],
       },
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La mayoría de compradores necesita más de un producto: como mínimo un hub, un acelerador de Frigate y almacenamiento, más un equipo de IA si quieres inferencia de LLM local.** Estas configuraciones combinan las opciones anteriores por escenario; cada producto enlaza con su recomendación completa más arriba en esta página.',
         columns: ['Configuración', 'Hub', 'Acelerador de Frigate', 'IA', 'Total estimado'],
         rows: [
-          { 'Configuración': 'Inicial (solo HA)', 'Hub': '[Home Assistant Green o Pi 5](#raspberry-pi)', 'Acelerador de Frigate': '—', 'IA': '—', 'Total estimado': '~$180–385' },
+          { 'Configuración': 'Inicial (solo HA)', 'Hub': '[Home Assistant Green o Pi 5](#raspberry-pi)', 'Acelerador de Frigate': '—', 'IA': '—', 'Total estimado': '~$180–385 (Pi 5 de 8–16 GB)' },
           { 'Configuración': 'HA + cámaras', 'Hub': '[Mini PC N150](#mini-pc)', 'Acelerador de Frigate': '[iGPU Intel, o Hailo-8L para más margen](#frigate-accelerator)', 'IA': '—', 'Total estimado': '~$385–570' },
           { 'Configuración': 'HA + cámaras + IA local', 'Hub': '[Mini PC Ryzen, 32 GB](#mini-pc)', 'Acelerador de Frigate': 'iGPU integrada, o [Hailo-8L para más cámaras](#frigate-accelerator)', 'IA': 'Corre en el mismo equipo (modelo de clase 8B)', 'Total estimado': 'desde ~$799–869' },
           { 'Configuración': 'HA + cámaras + IA local grande', 'Hub': '[Mini PC N150 (mantenido aparte por fiabilidad)](#mini-pc)', 'Acelerador de Frigate': '[Hailo-8](#frigate-accelerator)', 'IA': '[Servidor con RTX 3090 usada, aparte](#server)', 'Total estimado': '~$2,055–2,425 (sin el PC anfitrión)' },
@@ -1299,7 +1299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué mini PC debería comprar?', a: 'Para HA más cámaras, un mini PC Intel N100/N150 acelera Frigate vía OpenVINO. Para HA más un LLM local, sube a un mini PC Ryzen con 32 GB de RAM. Consulta la guía de mejores mini PC para Home Assistant + IA local para opciones concretas.' },
           { q: '¿Un equipo o dos?', a: 'Un equipo (un mini PC) es lo más simple y ejecuta Home Assistant más un LLM local pequeño juntos. Divide en dos si quieres mantener el hub ultrafiable en un equipo de bajo consumo y descargar la IA pesada a una máquina separada como un servidor con RTX 3090 usada.' },
           { q: '¿Importa el consumo eléctrico en un equipo 24/7?', a: 'En hardware que nunca se apaga, la electricidad de un año puede importar tanto como el precio de compra, sobre todo en un equipo de alto consumo. Una Raspberry Pi consume unos vatios, un mini PC N100/N150 unos 10–15W, un mini PC Ryzen entre 15 y 35W según la carga, y NVIDIA indica 350W de potencia de placa para una GPU discreta como la RTX 3090 — un motivo para ejecutar un servidor con GPU potente como equipo aparte en lugar de siempre encendido.' },
-          { q: '¿Sigue mereciendo la pena una Raspberry Pi con los precios de 2026?', a: 'Para Home Assistant solo, sí — sigue siendo una opción de bajo consumo. Pero la escasez de DRAM de 2026 ha disparado el precio de la Pi 5 (~$180–385 según la RAM, frente a un precio original de 80–120 $), reduciendo la diferencia de precio con un mini PC N100/N150. Si podrías añadir cámaras o un LLM local dentro de un año, el mini PC suele ser la mejor compra ahora mismo.' },
+          { q: '¿Sigue mereciendo la pena una Raspberry Pi con los precios de 2026?', a: 'Para Home Assistant solo, sí — sigue siendo una opción de bajo consumo. Pero la escasez de DRAM de 2026 ha disparado el precio de la Pi 5 (~$180–385 en las versiones de 8–16 GB; las menores cuestan menos, frente a un precio original de 80–120 $), reduciendo la diferencia de precio con un mini PC N100/N150. Si podrías añadir cámaras o un LLM local dentro de un año, el mini PC suele ser la mejor compra ahora mismo.' },
         ],
       },
       relatedReading: {
@@ -1345,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '¿Qué mini PC debería comprar?', acceptedAnswer: { '@type': 'Answer', text: 'Para HA más cámaras, un mini PC Intel N100/N150 acelera Frigate vía OpenVINO. Para HA más un LLM local, sube a un mini PC Ryzen con 32 GB de RAM. Consulta la guía de mejores mini PC para Home Assistant + IA local.' } },
         { '@type': 'Question', name: '¿Un equipo o dos?', acceptedAnswer: { '@type': 'Answer', text: 'Un mini PC ejecuta Home Assistant más un LLM local pequeño juntos. Divide en dos si quieres el hub ultrafiable en un equipo de bajo consumo y la IA pesada en una máquina separada como un servidor con RTX 3090 usada.' } },
         { '@type': 'Question', name: '¿Importa el consumo eléctrico en un equipo 24/7?', acceptedAnswer: { '@type': 'Answer', text: 'En hardware que nunca se apaga, la electricidad de un año puede importar tanto como el precio de compra, sobre todo en un equipo de alto consumo. Una Raspberry Pi consume unos vatios, un mini PC N100/N150 unos 10–15W, un mini PC Ryzen unos 15–35W, y NVIDIA indica 350W de potencia de placa para una GPU discreta como la RTX 3090.' } },
-        { '@type': 'Question', name: '¿Sigue mereciendo la pena una Raspberry Pi con los precios de 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Para Home Assistant solo, sí. Pero la escasez de DRAM de 2026 ha subido el precio de la Pi 5 a unos $180–385 según la RAM, frente a un precio original de 80–120 $, reduciendo la diferencia con un mini PC N100/N150 — que es la mejor compra si podrías añadir cámaras o un LLM local dentro de un año.' } },
+        { '@type': 'Question', name: '¿Sigue mereciendo la pena una Raspberry Pi con los precios de 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Para Home Assistant solo, sí. Pero la escasez de DRAM de 2026 ha subido el precio de la Pi 5 a unos $180–385 en las versiones de 8–16 GB; las menores cuestan menos, frente a un precio original de 80–120 $, reduciendo la diferencia con un mini PC N100/N150 — que es la mejor compra si podrías añadir cámaras o un LLM local dentro de un año.' } },
       ],
     },
   },
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         items: [
-          '허브: Intel N100/N150 미니 PC(약 $385–500) 또는 Raspberry Pi 5(약 $180–385, D램 공급 부족으로 급등)가 Home Assistant를 실행합니다',
+          '허브: Intel N100/N150 미니 PC(약 $385–500) 또는 Raspberry Pi 5(8–16 GB 약 $180–385, 더 작은 모델은 저렴, D램 공급 부족으로 급등)가 Home Assistant를 실행합니다',
           'Frigate: 대부분의 미니 PC에 내장된 Intel 내장 GPU(OpenVINO), Hailo-8L M.2 모듈(약 $70), 또는 Hailo-8 M.2(약 $170–200)가 카메라 감지를 가속합니다 — Frigate 하드웨어 문서는 지원 감지기로 Hailo와 Intel OpenVINO를 나열하며, 대부분의 신규 설치에는 Google Coral을 더 이상 권장하지 않습니다. 이미 보유한 Coral은 계속 작동합니다',
           '스토리지: 녹화 영상은 SSD, 카메라가 늘어나면(Synology DS225+ 약 $340, DS925+ 약 $640, UGREEN NASync DXP4800 Plus 약 $580) NAS',
           '로컬 LLM 업그레이드: Ryzen 미니 PC(RAM 32GB 권장, Beelink SER8 24GB 정가 $799, 32GB는 별도 확인) 또는 중고 RTX 3090(InsiderLLM 트래커 2026-11-23 기준 eBay 미국 판매 완료 기록 약 $1,500–1,725)',
@@ -1436,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**목표를 먼저 정하고 그에 맞는 기기를 고르십시오. 그 반대가 아닙니다.** 아래 표는 각 스마트 홈 목표를 이를 충족하는 하드웨어와 연결합니다 — 각 행은 페이지 하단의 더 자세한 추천으로 연결됩니다.',
         columns: ['목표', '구매할 것', '예상 가격'],
         rows: [
-          { '목표': 'Home Assistant만 사용', '구매할 것': '[Home Assistant Green 또는 Raspberry Pi 5](#raspberry-pi)', '예상 가격': '$199 (Green) / $180–385 (Pi 5)' },
+          { '목표': 'Home Assistant만 사용', '구매할 것': '[Home Assistant Green 또는 Raspberry Pi 5](#raspberry-pi)', '예상 가격': '$199 (Green) / $180–385 (Pi 5, 8–16 GB)' },
           { '목표': 'HA + Frigate 카메라', '구매할 것': '[Intel N100/N150 미니 PC](#mini-pc)', '예상 가격': '약 $385–500' },
           { '목표': 'HA + 로컬 LLM', '구매할 것': '[Ryzen 미니 PC, RAM 32GB](#mini-pc)', '예상 가격': '약 $799부터 (24GB 정가, 32GB 확인)' },
           { '목표': 'HA + 더 큰 로컬 LLM', '구매할 것': '[중고 RTX 3090 서버](#server)', '예상 가격': '약 $1,500–1,725 (GPU만; 미국, InsiderLLM 2026-11-23)' },
@@ -1463,7 +1463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Raspberry Pi 5는 일반적인 스마트 홈 용도로 Home Assistant를 실행하는 저전력 방법이지만, 2026년 D램 공급 부족으로 보드 가격이 크게 올라 8GB 보드는 약 $180–220, 16GB 보드는 $385([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/))로, 원래 출시가 약 $80/$120보다 훨씬 높습니다. 현재 가격은 링크된 Raspberry Pi 페이지에서 확인하십시오.** 여전히 LLM 추론과 대형 Whisper 모델에는 어려움을 겪습니다.',
+          '**Raspberry Pi 5는 일반적인 스마트 홈 용도로 Home Assistant를 실행하는 저전력 방법이지만, 2026년 D램 공급 부족으로 보드 가격이 크게 올라 8GB 보드는 약 $180–220, 16GB 보드는 $385([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/))로, 원래 출시가 약 $80/$120보다 훨씬 높습니다. 현재 가격은 링크된 Raspberry Pi 페이지에서 확인하십시오.** 더 작은 모델은 저렴합니다. 1 GB 모델은 $45([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)), 2 GB 모델은 2026년 10월부터 $77.50([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now))입니다. 여전히 LLM 추론과 대형 Whisper 모델에는 어려움을 겪습니다.',
         items: [
           '장치 제어, 자동화, 소형 로컬 음성 설정에 탁월합니다.',
           'Pi에서의 LLM 추론은 매우 소형이고 느린 모델에만 제한됩니다. Frigate 감지를 원한다면 Hailo-8L M.2 HAT와 함께 사용하십시오.',
@@ -1471,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '바로 사용 가능한 어플라이언스를 원한다면 Home Assistant Green이 즉시 사용 가능한 상태로 출시됩니다(2026년 기준 약 $199, 출시가 $99에서 상승). Home Assistant Yellow는 [더 이상 생산되지 않지만](https://www.home-assistant.io/yellow/) 소프트웨어 업데이트는 계속 받으므로, 새 제품을 산다면 Green을 선택하십시오.',
         ],
         affiliateLinks: [
-          { label: 'Raspberry Pi 5 가격 확인 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$180–385' },
+          { label: 'Raspberry Pi 5 가격 확인 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$45–385' },
           { label: 'Home Assistant Green 가격 확인 →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '$199' },
         ],
       },
@@ -1618,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**대부분의 구매자는 하나 이상의 제품이 필요합니다 — 최소한 허브, Frigate 가속기, 스토리지가 필요하며, 로컬 LLM 추론을 원한다면 AI 기기도 추가로 필요합니다.** 다음 구성은 시나리오별로 위의 선택을 조합한 것입니다. 각 제품은 이 페이지 앞부분의 전체 추천으로 다시 연결됩니다.',
         columns: ['구성', '허브', 'Frigate 가속기', 'AI', '예상 총액'],
         rows: [
-          { '구성': '스타터 (HA만)', '허브': '[Home Assistant Green 또는 Pi 5](#raspberry-pi)', 'Frigate 가속기': '—', 'AI': '—', '예상 총액': '약 $180–385' },
+          { '구성': '스타터 (HA만)', '허브': '[Home Assistant Green 또는 Pi 5](#raspberry-pi)', 'Frigate 가속기': '—', 'AI': '—', '예상 총액': '약 $180–385 (Pi 5 8–16 GB)' },
           { '구성': 'HA + 카메라', '허브': '[N150 미니 PC](#mini-pc)', 'Frigate 가속기': '[Intel iGPU, 여유가 더 필요하면 Hailo-8L](#frigate-accelerator)', 'AI': '—', '예상 총액': '약 $385–570' },
           { '구성': 'HA + 카메라 + 로컬 AI', '허브': '[Ryzen 미니 PC, 32GB](#mini-pc)', 'Frigate 가속기': '내장 iGPU, 카메라가 많으면 [Hailo-8L](#frigate-accelerator)', 'AI': '같은 기기에서 실행 (8B급 모델)', '예상 총액': '약 $799–869부터' },
           { '구성': 'HA + 카메라 + 대형 로컬 AI', '허브': '[N150 미니 PC (안정성을 위해 분리)](#mini-pc)', 'Frigate 가속기': '[Hailo-8](#frigate-accelerator)', 'AI': '[중고 RTX 3090 서버, 별도 운영](#server)', '예상 총액': '약 $2,055–2,425 (호스트 PC 제외)' },
@@ -1636,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '어떤 미니 PC를 구매해야 합니까?', a: 'HA + 카메라라면 Intel N100/N150 미니 PC가 OpenVINO로 Frigate를 가속합니다. HA + 로컬 LLM이라면 RAM 32GB의 Ryzen 미니 PC로 업그레이드하십시오. 구체적인 선택은 Home Assistant + 로컬 AI를 위한 최고의 미니 PC 가이드를 참조하십시오.' },
           { q: '기기 하나로 충분합니까, 두 개가 필요합니까?', a: '미니 PC 하나로 Home Assistant와 소형 로컬 LLM을 함께 실행하는 것이 가장 간단합니다. 안정성을 위해 허브를 저전력 기기에서 매우 안정적으로 유지하고 무거운 AI를 중고 RTX 3090 서버 같은 별도 기기에 오프로드하려면 두 기기로 나누십시오.' },
           { q: '24시간 운영 기기에서 전력 소비가 중요합니까?', a: '전원을 끄지 않는 하드웨어의 경우 전력 소비가 구매 가격보다 중요할 수 있습니다. Raspberry Pi는 몇 와트, N100/N150 미니 PC는 약 10–15W, Ryzen 미니 PC는 부하에 따라 약 15–35W, NVIDIA는 RTX 3090 같은 개별 GPU의 보드 전력을 350W로 밝히고 있습니다 — 이것이 고성능 GPU 서버를 항상 켜두지 않고 별도 기기로 운영해야 하는 이유 중 하나입니다.' },
-          { q: '2026년 가격을 고려할 때 Raspberry Pi는 여전히 가치가 있습니까?', a: 'Home Assistant만 사용한다면 그렇습니다 — 여전히 저전력 선택지입니다. 하지만 2026년 D램 공급 부족으로 Pi 5 가격이 크게 올라(RAM에 따라 약 $180–385, 원래는 $80–120) Intel N100/N150 미니 PC와의 가격 차이가 줄어들었습니다. 1년 이내에 카메라나 로컬 LLM을 추가할 가능성이 있다면 대체로 지금은 미니 PC가 더 나은 선택입니다.' },
+          { q: '2026년 가격을 고려할 때 Raspberry Pi는 여전히 가치가 있습니까?', a: 'Home Assistant만 사용한다면 그렇습니다 — 여전히 저전력 선택지입니다. 하지만 2026년 D램 공급 부족으로 Pi 5 가격이 크게 올라(8–16 GB 모델 약 $180–385, 더 작은 모델은 더 저렴, 원래는 $80–120) Intel N100/N150 미니 PC와의 가격 차이가 줄어들었습니다. 1년 이내에 카메라나 로컬 LLM을 추가할 가능성이 있다면 대체로 지금은 미니 PC가 더 나은 선택입니다.' },
         ],
       },
       relatedReading: {
@@ -1682,7 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '어떤 미니 PC를 구매해야 합니까?', acceptedAnswer: { '@type': 'Answer', text: 'HA + 카메라라면 Intel N100/N150 미니 PC가 OpenVINO로 Frigate를 가속합니다. HA + 로컬 LLM이라면 RAM 32GB의 Ryzen 미니 PC로 업그레이드하십시오. Home Assistant + 로컬 AI를 위한 최고의 미니 PC 가이드를 참조하십시오.' } },
         { '@type': 'Question', name: '기기 하나로 충분합니까, 두 개가 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '미니 PC 하나로 Home Assistant와 소형 로컬 LLM을 함께 실행합니다. 허브를 저전력 기기에서 매우 안정적으로 유지하고 무거운 AI를 중고 RTX 3090 서버 같은 별도 기기에 오프로드하려면 두 기기로 나누십시오.' } },
         { '@type': 'Question', name: '24시간 운영 기기에서 전력 소비가 중요합니까?', acceptedAnswer: { '@type': 'Answer', text: '전원을 끄지 않는 하드웨어의 경우 전력 소비가 구매 가격보다 중요할 수 있습니다. Raspberry Pi는 몇 와트, N100/N150 미니 PC는 약 10–15W, Ryzen 미니 PC는 약 15–35W, NVIDIA는 RTX 3090 같은 개별 GPU의 보드 전력을 350W로 밝히고 있습니다.' } },
-        { '@type': 'Question', name: '2026년 가격을 고려할 때 Raspberry Pi는 여전히 가치가 있습니까?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant만 사용한다면 그렇습니다. 하지만 2026년 D램 공급 부족으로 Pi 5 가격이 RAM에 따라 약 $180–385로 올랐으며, 이는 원래의 $80–120보다 높아 Intel N100/N150 미니 PC와의 가격 차이가 줄어들었습니다 — 1년 이내에 카메라나 로컬 LLM을 추가할 가능성이 있다면 미니 PC가 더 나은 선택인 경우가 많습니다.' } },
+        { '@type': 'Question', name: '2026년 가격을 고려할 때 Raspberry Pi는 여전히 가치가 있습니까?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant만 사용한다면 그렇습니다. 하지만 2026년 D램 공급 부족으로 Pi 5 가격이 8–16 GB 모델 약 $180–385로 올랐으며(더 작은 모델은 더 저렴), 이는 원래의 $80–120보다 높아 Intel N100/N150 미니 PC와의 가격 차이가 줄어들었습니다 — 1년 이내에 카메라나 로컬 LLM을 추가할 가능성이 있다면 미니 PC가 더 나은 선택인 경우가 많습니다.' } },
       ],
     },
   },
@@ -1759,7 +1759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'En bref',
         isTldr: true,
         items: [
-          'Hub : un mini-PC Intel N100/N150 (environ 385–500 $) ou une Raspberry Pi 5 (environ 180–385 $, en forte hausse à cause d\'une pénurie de mémoire DRAM) fait tourner Home Assistant',
+          'Hub : un mini-PC Intel N100/N150 (environ 385–500 $) ou une Raspberry Pi 5 (environ 180–385 $ en 8–16 Go, moins pour les cartes plus petites ; en forte hausse à cause d\'une pénurie de mémoire DRAM) fait tourner Home Assistant',
           'Frigate : une iGPU Intel (OpenVINO, intégrée à la plupart des mini-PC), un module Hailo-8L M.2 (environ 70 $) ou un Hailo-8 M.2 (environ 170–200 $) accélère la détection de caméras — la documentation matérielle de Frigate cite Hailo et Intel OpenVINO parmi les détecteurs pris en charge et ne recommande plus le Google Coral pour la plupart des nouvelles installations ; un Coral existant fonctionne toujours',
           'Stockage : un SSD pour les enregistrements, ou un NAS (Synology DS225+ environ 340 $, DS925+ environ 640 $, UGREEN NASync DXP4800 Plus environ 580 $) dès que vous exploitez plusieurs caméras',
           'Montée en gamme LLM local : un mini-PC Ryzen (32 Go de RAM conseillés ; Beelink SER8 en 24 Go : prix catalogue 799 $, à vérifier en 32 Go) ou une RTX 3090 d\'occasion (environ 1 500–1 725 $ en annonces eBay États-Unis vendues, selon le suivi d\'InsiderLLM, 2026-11-23)',
@@ -1773,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Faites correspondre votre objectif à une machine, pas l\'inverse.** Le tableau ci-dessous associe chaque objectif de maison connectée au matériel qui le couvre — chaque ligne renvoie à la recommandation détaillée plus bas dans la page.',
         columns: ['Votre objectif', 'Achetez ceci', 'Prix estimé'],
         rows: [
-          { 'Votre objectif': 'Home Assistant seul', 'Achetez ceci': '[Home Assistant Green ou Raspberry Pi 5](#raspberry-pi)', 'Prix estimé': '199 $ (Green) / 180–385 $ (Pi 5)' },
+          { 'Votre objectif': 'Home Assistant seul', 'Achetez ceci': '[Home Assistant Green ou Raspberry Pi 5](#raspberry-pi)', 'Prix estimé': '199 $ (Green) / 180–385 $ (Pi 5, 8–16 Go)' },
           { 'Votre objectif': 'HA + caméras Frigate', 'Achetez ceci': '[Mini-PC Intel N100/N150](#mini-pc)', 'Prix estimé': 'environ 385–500 $' },
           { 'Votre objectif': 'HA + un LLM local', 'Achetez ceci': '[Mini-PC Ryzen, 32 Go de RAM](#mini-pc)', 'Prix estimé': 'dès env. 799 $ (24 Go ; vérifier 32 Go)' },
           { 'Votre objectif': 'HA + un LLM local plus grand', 'Achetez ceci': '[Serveur RTX 3090 d\'occasion](#server)', 'Prix estimé': 'environ 1 500–1 725 $ (GPU seul ; US, InsiderLLM 2026-11-23)' },
@@ -1800,7 +1800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Une Raspberry Pi 5 est un moyen peu gourmand en énergie de faire tourner Home Assistant pour un usage maison connectée typique, mais une pénurie de DRAM en 2026 a fait grimper le prix des cartes bien plus fortement — la carte 8 Go coûte environ 180–220 $, et la 16 Go est affichée à 385 $ ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), toutes deux bien au-dessus de leur prix de lancement d\'environ 80/120 $ ; consultez la page Raspberry Pi liée pour les prix actuels.** Elle peine toujours avec l\'inférence de LLM et les grands modèles Whisper.',
+          '**Une Raspberry Pi 5 est un moyen peu gourmand en énergie de faire tourner Home Assistant pour un usage maison connectée typique, mais une pénurie de DRAM en 2026 a fait grimper le prix des cartes bien plus fortement — la carte 8 Go coûte environ 180–220 $, et la 16 Go est affichée à 385 $ ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), toutes deux bien au-dessus de leur prix de lancement d\'environ 80/120 $ ; consultez la page Raspberry Pi liée pour les prix actuels.** Les cartes plus petites coûtent moins cher : le modèle 1 Go était à 45 $ ([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)) et le modèle 2 Go à 77,50 $ depuis octobre 2026 ([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)). Elle peine toujours avec l\'inférence de LLM et les grands modèles Whisper.',
         items: [
           'Excellente pour le contrôle des appareils, les automatisations et une petite configuration vocale locale.',
           'L\'inférence de LLM sur une Pi se limite à des modèles très petits et lents — associez-la à un HAT Hailo-8L M.2 si vous voulez la détection Frigate.',
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pour un appareil prêt à l\'emploi, le Home Assistant Green est livré opérationnel (environ 199 $ en 2026, contre un prix de lancement de 99 $). Le Home Assistant Yellow [n\'est plus produit](https://www.home-assistant.io/yellow/) mais reçoit toujours des mises à jour logicielles ; pour un achat neuf, prenez donc le Green.',
         ],
         affiliateLinks: [
-          { label: 'Voir le prix de la Raspberry Pi 5 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '180–385 $' },
+          { label: 'Voir le prix de la Raspberry Pi 5 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '45–385 $' },
           { label: 'Voir le prix du Home Assistant Green →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '199 $' },
         ],
       },
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La plupart des acheteurs ont besoin de plus d\'un produit — au minimum un hub, un accélérateur Frigate et du stockage, plus une machine IA si vous voulez de l\'inférence de LLM local.** Ces configurations combinent les choix ci-dessus par scénario ; chaque produit renvoie à sa recommandation complète plus haut sur cette page.',
         columns: ['Configuration', 'Hub', 'Accélérateur Frigate', 'IA', 'Total estimé'],
         rows: [
-          { 'Configuration': 'Débutant (HA seul)', 'Hub': '[Home Assistant Green ou Pi 5](#raspberry-pi)', 'Accélérateur Frigate': '—', 'IA': '—', 'Total estimé': 'environ 180–385 $' },
+          { 'Configuration': 'Débutant (HA seul)', 'Hub': '[Home Assistant Green ou Pi 5](#raspberry-pi)', 'Accélérateur Frigate': '—', 'IA': '—', 'Total estimé': 'environ 180–385 $ (Pi 5 8–16 Go)' },
           { 'Configuration': 'HA + caméras', 'Hub': '[Mini-PC N150](#mini-pc)', 'Accélérateur Frigate': '[iGPU Intel, ou Hailo-8L pour plus de marge](#frigate-accelerator)', 'IA': '—', 'Total estimé': 'environ 385–570 $' },
           { 'Configuration': 'HA + caméras + IA locale', 'Hub': '[Mini-PC Ryzen, 32 Go](#mini-pc)', 'Accélérateur Frigate': 'iGPU intégrée, ou [Hailo-8L pour plus de caméras](#frigate-accelerator)', 'IA': 'Tourne sur la même machine (modèle de classe 8B)', 'Total estimé': 'dès environ 799–869 $' },
           { 'Configuration': 'HA + caméras + IA locale volumineuse', 'Hub': '[Mini-PC N150 (gardé séparé pour la fiabilité)](#mini-pc)', 'Accélérateur Frigate': '[Hailo-8](#frigate-accelerator)', 'IA': '[Serveur RTX 3090 d\'occasion, séparé](#server)', 'Total estimé': 'environ 2 055–2 425 $ (hors PC hôte)' },
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quel mini-PC choisir ?', a: 'Pour HA plus caméras, un mini-PC Intel N100/N150 accélère Frigate via OpenVINO. Pour HA plus un LLM local, passez à un mini-PC Ryzen avec 32 Go de RAM. Voir le guide des meilleurs mini-PC pour Home Assistant + IA locale pour des choix précis.' },
           { q: 'Une machine ou deux ?', a: 'Une machine (un mini-PC) est la plus simple et fait tourner Home Assistant plus un petit LLM local ensemble. Séparez en deux si vous voulez garder le hub ultra-fiable sur une machine basse consommation et déporter l\'IA lourde vers une machine séparée comme un serveur RTX 3090 d\'occasion.' },
           { q: 'La consommation électrique compte-t-elle pour une machine 24 h/24 ?', a: 'Pour du matériel qui ne s\'éteint jamais, une année d\'électricité peut compter autant que le prix d\'achat, surtout pour une machine gourmande. Une Raspberry Pi consomme quelques watts, un mini-PC N100/N150 environ 10–15 W, un mini-PC Ryzen entre 15 et 35 W selon la charge, et NVIDIA indique 350 W de puissance carte pour un GPU dédié comme la RTX 3090 — une raison de faire tourner un serveur GPU puissant sur une machine séparée plutôt que toujours active.' },
-          { q: 'Une Raspberry Pi vaut-elle encore le coup avec les prix de 2026 ?', a: 'Pour Home Assistant seul, oui — elle reste une option peu gourmande en énergie. Mais une pénurie de DRAM en 2026 a fait grimper fortement les prix de la Pi 5 (environ 180–385 $ selon la RAM, contre un prix d\'origine de 80–120 $), réduisant l\'écart de prix avec un mini-PC N100/N150. Si vous pourriez ajouter des caméras ou un LLM local dans l\'année, le mini-PC est généralement le meilleur achat dès maintenant.' },
+          { q: 'Une Raspberry Pi vaut-elle encore le coup avec les prix de 2026 ?', a: 'Pour Home Assistant seul, oui — elle reste une option peu gourmande en énergie. Mais une pénurie de DRAM en 2026 a fait grimper fortement les prix de la Pi 5 (environ 180–385 $ pour les versions 8–16 Go ; moins pour les plus petites, contre un prix d\'origine de 80–120 $), réduisant l\'écart de prix avec un mini-PC N100/N150. Si vous pourriez ajouter des caméras ou un LLM local dans l\'année, le mini-PC est généralement le meilleur achat dès maintenant.' },
         ],
       },
       relatedReading: {
@@ -2019,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Quel mini-PC choisir ?', acceptedAnswer: { '@type': 'Answer', text: 'Pour HA plus caméras, un mini-PC Intel N100/N150 accélère Frigate via OpenVINO. Pour HA plus un LLM local, passez à un mini-PC Ryzen avec 32 Go de RAM. Voir le guide des meilleurs mini-PC pour Home Assistant + IA locale.' } },
         { '@type': 'Question', name: 'Une machine ou deux ?', acceptedAnswer: { '@type': 'Answer', text: 'Un mini-PC fait tourner Home Assistant plus un petit LLM local ensemble. Séparez en deux si vous voulez le hub ultra-fiable sur une machine basse consommation et l\'IA lourde déportée vers une machine séparée comme un serveur RTX 3090 d\'occasion.' } },
         { '@type': 'Question', name: 'La consommation électrique compte-t-elle pour une machine 24 h/24 ?', acceptedAnswer: { '@type': 'Answer', text: 'Pour du matériel qui ne s\'éteint jamais, une année d\'électricité peut compter autant que le prix d\'achat, surtout pour une machine gourmande. Une Raspberry Pi consomme quelques watts, un mini-PC N100/N150 environ 10–15 W, un mini-PC Ryzen environ 15–35 W, et NVIDIA indique 350 W de puissance carte pour un GPU dédié comme la RTX 3090.' } },
-        { '@type': 'Question', name: 'Une Raspberry Pi vaut-elle encore le coup avec les prix de 2026 ?', acceptedAnswer: { '@type': 'Answer', text: 'Pour Home Assistant seul, oui. Mais une pénurie de DRAM en 2026 a fait grimper les prix de la Pi 5 à environ 180–385 $ selon la RAM, contre un prix d\'origine de 80–120 $, réduisant l\'écart avec un mini-PC N100/N150 — qui est le meilleur achat si vous pourriez ajouter des caméras ou un LLM local dans l\'année.' } },
+        { '@type': 'Question', name: 'Une Raspberry Pi vaut-elle encore le coup avec les prix de 2026 ?', acceptedAnswer: { '@type': 'Answer', text: 'Pour Home Assistant seul, oui. Mais une pénurie de DRAM en 2026 a fait grimper les prix de la Pi 5 à environ 180–385 $ pour les versions 8–16 Go ; moins pour les plus petites, contre un prix d\'origine de 80–120 $, réduisant l\'écart avec un mini-PC N100/N150 — qui est le meilleur achat si vous pourriez ajouter des caméras ou un LLM local dans l\'année.' } },
       ],
     },
   },
@@ -2096,7 +2096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '要点まとめ',
         isTldr: true,
         items: [
-          'ハブ：Intel N100/N150 ミニPC（約$385〜500）または Raspberry Pi 5（約$180〜385、DRAM不足で大幅値上がり）が Home Assistant を動かす',
+          'ハブ：Intel N100/N150 ミニPC（約$385〜500）または Raspberry Pi 5（8〜16GB版は約$180〜385、小容量版はより安価。DRAM不足で大幅値上がり）が Home Assistant を動かす',
           'Frigate：多くのミニPCに内蔵された Intel 内蔵GPU（OpenVINO 経由）、Hailo-8L M.2 モジュール（約$70）、または Hailo-8 M.2（約$170〜200）がカメラ検出を加速——Frigate のハードウェア文書は対応検出器として Hailo と Intel OpenVINO を挙げ、多くの新規インストールでは Google Coral を推奨していません（所有済みの Coral は引き続き使えます）',
           'ストレージ：録画は SSD、カメラが増えたら（Synology DS225+ 約$340、DS925+ 約$640、UGREEN NASync DXP4800 Plus 約$580）NAS へ',
           'ローカルLLM の上位構成：Ryzen ミニPC（RAM 32GB推奨。Beelink SER8 の24GB構成の定価は$799、32GBは要確認）または中古 RTX 3090（InsiderLLMトラッカーの2026-11-23付データによるとeBay米国の販売済み出品は約$1,500-1,725）',
@@ -2110,7 +2110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**目的から機器を選びましょう。逆ではありません。** 下の表はスマートホームの目的ごとに、それをカバーするハードウェアを対応させています——各行はページ後半のより詳しいおすすめにリンクしています。',
         columns: ['目的', 'これを買う', '目安価格'],
         rows: [
-          { '目的': 'Home Assistant のみ', 'これを買う': '[Home Assistant Green または Raspberry Pi 5](#raspberry-pi)', '目安価格': '約$199（Green）／約$180〜385（Pi 5）' },
+          { '目的': 'Home Assistant のみ', 'これを買う': '[Home Assistant Green または Raspberry Pi 5](#raspberry-pi)', '目安価格': '約$199（Green）／約$180〜385（Pi 5、8〜16GB）' },
           { '目的': 'HA＋Frigate カメラ', 'これを買う': '[Intel N100/N150 ミニPC](#mini-pc)', '目安価格': '約$385〜500' },
           { '目的': 'HA＋ローカルLLM', 'これを買う': '[Ryzen ミニPC、RAM 32GB](#mini-pc)', '目安価格': '約$799から（24GB定価、32GBは要確認）' },
           { '目的': 'HA＋より大きなローカルLLM', 'これを買う': '[中古 RTX 3090 サーバー](#server)', '目安価格': '約$1,500〜1,725（GPUのみ；米国、InsiderLLM 2026-11-23）' },
@@ -2137,7 +2137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Raspberry Pi 5 は、一般的なスマートホーム用途で Home Assistant を動かす低消費電力な方法ですが、2026年の DRAM 不足でボードの価格は大きく上昇しており、8GBモデルは約$180〜220、16GBモデルの価格は$385（[Raspberry Pi、2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)）と、いずれも発売時の水準を大きく上回っています。現在の価格はリンク先の Raspberry Pi のページで確認してください。** それでも LLM推論や大きな Whisper モデルには苦労します。',
+          '**Raspberry Pi 5 は、一般的なスマートホーム用途で Home Assistant を動かす低消費電力な方法ですが、2026年の DRAM 不足でボードの価格は大きく上昇しており、8GBモデルは約$180〜220、16GBモデルの価格は$385（[Raspberry Pi、2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)）と、いずれも発売時の水準を大きく上回っています。現在の価格はリンク先の Raspberry Pi のページで確認してください。**小容量版はより安価で、1GB版は$45（[Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)）、2GB版は2026年10月から$77.50です（[OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)）。それでも LLM推論や大きな Whisper モデルには苦労します。',
         items: [
           '機器制御、自動化、小規模なローカル音声構成に最適。',
           'Pi 上の LLM 推論は非常に小さく遅いモデルに限られます。Frigate 検出が欲しいなら Hailo-8L M.2 HAT と組み合わせましょう。',
@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'すぐ使える完成品としては、Home Assistant Green が組み立て済みで届きます（2026年時点で約$199（米国の参考価格。お住まいの国では異なる場合があります））。Home Assistant Yellow は[生産を終了しています](https://www.home-assistant.io/yellow/)が、ソフトウェア更新は引き続き提供されます。新品で購入するなら Green です。',
         ],
         affiliateLinks: [
-          { label: 'Raspberry Pi 5 の価格を見る →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '約$180〜385' },
+          { label: 'Raspberry Pi 5 の価格を見る →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '約$45〜385' },
           { label: 'Home Assistant Green の価格を見る →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '約$199' },
         ],
       },
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**多くの購入者には複数の製品が必要です——最低でもハブ、Frigate 加速器、ストレージ、そしてローカルLLM推論をしたいなら追加でAI機。** 以下の構成は、上記のおすすめをシナリオ別にまとめたものです。各製品はページ前半のより詳しいおすすめにリンクしています。',
         columns: ['構成', 'ハブ', 'Frigate 加速器', 'AI', '目安合計'],
         rows: [
-          { '構成': 'スターター（HAのみ）', 'ハブ': '[Home Assistant Green または Pi 5](#raspberry-pi)', 'Frigate 加速器': '—', 'AI': '—', '目安合計': '約$180〜385' },
+          { '構成': 'スターター（HAのみ）', 'ハブ': '[Home Assistant Green または Pi 5](#raspberry-pi)', 'Frigate 加速器': '—', 'AI': '—', '目安合計': '約$180〜385（Pi 5 8〜16GB）' },
           { '構成': 'HA＋カメラ', 'ハブ': '[N150 ミニPC](#mini-pc)', 'Frigate 加速器': '[Intel 内蔵GPU、より余力が欲しいなら Hailo-8L](#frigate-accelerator)', 'AI': '—', '目安合計': '約$385〜570' },
           { '構成': 'HA＋カメラ＋ローカルAI', 'ハブ': '[Ryzen ミニPC、32GB](#mini-pc)', 'Frigate 加速器': '内蔵GPU、カメラが多いなら[Hailo-8L](#frigate-accelerator)', 'AI': '同じ機器で稼働（8Bクラスモデル）', '目安合計': '約$799〜869から' },
           { '構成': 'HA＋カメラ＋大型ローカルAI', 'ハブ': '[N150 ミニPC（信頼性のため分離）](#mini-pc)', 'Frigate 加速器': '[Hailo-8](#frigate-accelerator)', 'AI': '[中古 RTX 3090 サーバー、別稼働](#server)', '目安合計': '約$2,055〜2,425（ホストPC除く）' },
@@ -2310,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'どのミニPCを買うべきですか？', a: 'HA＋カメラなら、Intel N100/N150 ミニPC が OpenVINO 経由で Frigate を加速します。HA＋ローカルLLM なら、RAM 32GB の Ryzen ミニPC に上げましょう。候補は Home Assistant＋ローカルAIに最適なミニPCのガイドを参照してください。' },
           { q: '一台ですか、二台ですか？', a: '一台（ミニPC）が最もシンプルで、Home Assistant と小型のローカルLLMを一緒に動かせます。ハブを極めて安定させ、重いAIを中古 RTX 3090 サーバーのような別マシンに任せたい場合は二台に分けましょう。' },
           { q: '24時間稼働の機器で消費電力は重要ですか？', a: '電源を切らないハードウェアでは、消費電力が購入価格より重要になることがあります。Raspberry Pi は数ワット、N100/N150 ミニPC は約10〜15W、Ryzen ミニPC は負荷次第で約15〜35W、RTX 3090 のようなディスクリートGPUのボード電力はNVIDIAが350Wと公表しています——これが重いGPUサーバーを常時稼働機ではなく別機にしておくべき理由の一つです。' },
-          { q: '2026年の価格でも Raspberry Pi はまだ買う価値がありますか？', a: 'Home Assistant のみなら、はい——今も低消費電力な選択肢です。ただし2026年のDRAM不足で Pi 5 の価格は大きく上昇し（RAM構成により約$180〜385、発売時は当時の水準ではるかに安価でした）、Intel N100/N150 ミニPCとの価格差は縮まっています。1年以内にカメラやローカルLLMを追加する可能性があるなら、今はミニPCの方が良い買い物であることが多いです。' },
+          { q: '2026年の価格でも Raspberry Pi はまだ買う価値がありますか？', a: 'Home Assistant のみなら、はい——今も低消費電力な選択肢です。ただし2026年のDRAM不足で Pi 5 の価格は大きく上昇し（8〜16GB版は約$180〜385、小容量版はより安価、発売時は当時の水準ではるかに安価でした）、Intel N100/N150 ミニPCとの価格差は縮まっています。1年以内にカメラやローカルLLMを追加する可能性があるなら、今はミニPCの方が良い買い物であることが多いです。' },
         ],
       },
       relatedReading: {
@@ -2356,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'どのミニPCを買うべきですか？', acceptedAnswer: { '@type': 'Answer', text: 'HA＋カメラなら Intel N100/N150 ミニPC が OpenVINO 経由で Frigate を加速します。HA＋ローカルLLM なら RAM 32GB の Ryzen ミニPC に上げましょう。Home Assistant＋ローカルAIに最適なミニPCのガイドを参照してください。' } },
         { '@type': 'Question', name: '一台ですか、二台ですか？', acceptedAnswer: { '@type': 'Answer', text: 'ミニPC一台で Home Assistant と小型のローカルLLMを一緒に動かせます。ハブを極めて安定させ、重いAIを中古 RTX 3090 サーバーのような別マシンに任せたいなら二台に分けましょう。' } },
         { '@type': 'Question', name: '24時間稼働の機器で消費電力は重要ですか？', acceptedAnswer: { '@type': 'Answer', text: '電源を切らないハードウェアでは、消費電力が購入価格より重要になることがあります。Raspberry Pi は数ワット、N100/N150 ミニPC は約10〜15W、Ryzen ミニPC は約15〜35W、RTX 3090 のようなディスクリートGPUのボード電力はNVIDIAが350Wと公表しています。' } },
-        { '@type': 'Question', name: '2026年の価格でも Raspberry Pi はまだ買う価値がありますか？', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant のみなら、はい。ただし2026年のDRAM不足で Pi 5 の価格はRAM構成により約$180〜385まで上昇し、発売時よりはるかに高く、Intel N100/N150 ミニPCとの価格差は縮まっています——1年以内にカメラやローカルLLMを追加する可能性があるなら、ミニPCの方が良い選択であることが多いです。' } },
+        { '@type': 'Question', name: '2026年の価格でも Raspberry Pi はまだ買う価値がありますか？', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant のみなら、はい。ただし2026年のDRAM不足で Pi 5 の価格は8〜16GB版で約$180〜385まで上昇し（小容量版はより安価）、発売時よりはるかに高く、Intel N100/N150 ミニPCとの価格差は縮まっています——1年以内にカメラやローカルLLMを追加する可能性があるなら、ミニPCの方が良い選択であることが多いです。' } },
       ],
     },
   },
@@ -2432,7 +2432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumo',
         isTldr: true,
         items: [
-          'Hub: um mini PC Intel N100/N150 (~$385–500) ou uma Raspberry Pi 5 (~$180–385, em alta forte por causa de uma escassez de memória DRAM) roda o Home Assistant',
+          'Hub: um mini PC Intel N100/N150 (~$385–500) ou uma Raspberry Pi 5 (~$180–385 com 8–16 GB, placas menores custam menos; em alta forte por causa de uma escassez de memória DRAM) roda o Home Assistant',
           'Frigate: uma iGPU Intel (OpenVINO, embutida na maioria dos mini PCs), um módulo Hailo-8L M.2 (~$70) ou Hailo-8 M.2 (~$170–200) acelera a detecção de câmeras — a documentação de hardware do Frigate lista Hailo e Intel OpenVINO entre os detectores compatíveis e não recomenda mais o Google Coral para a maioria das novas instalações; um Coral que você já tem continua funcionando',
           'Armazenamento: um SSD para as gravações, ou um NAS (Synology DS225+ ~$340, DS925+ ~$640, UGREEN NASync DXP4800 Plus ~$580) a partir de várias câmeras',
           'Passo seguinte para LLM local: um mini PC Ryzen (32GB de RAM recomendados; Beelink SER8 de 24GB: preço de tabela $799, confira o de 32GB) ou uma RTX 3090 usada (~$1.500–1.725 em listagens vendidas do eBay EUA, segundo o monitor da InsiderLLM, 2026-11-23)',
@@ -2446,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Combine seu objetivo com um equipamento, não o contrário.** A tabela abaixo mapeia cada objetivo de casa inteligente ao hardware que atende — cada linha leva à recomendação completa mais abaixo na página.',
         columns: ['Seu objetivo', 'Compre isto', 'Preço estimado'],
         rows: [
-          { 'Seu objetivo': 'Só Home Assistant', 'Compre isto': '[Home Assistant Green ou Raspberry Pi 5](#raspberry-pi)', 'Preço estimado': '$199 (Green) / $180–385 (Pi 5)' },
+          { 'Seu objetivo': 'Só Home Assistant', 'Compre isto': '[Home Assistant Green ou Raspberry Pi 5](#raspberry-pi)', 'Preço estimado': '$199 (Green) / $180–385 (Pi 5, 8–16 GB)' },
           { 'Seu objetivo': 'HA + câmeras Frigate', 'Compre isto': '[Mini PC Intel N100/N150](#mini-pc)', 'Preço estimado': '~$385–500' },
           { 'Seu objetivo': 'HA + um LLM local', 'Compre isto': '[Mini PC Ryzen, 32GB de RAM](#mini-pc)', 'Preço estimado': 'a partir de ~$799 (24GB; ver 32GB)' },
           { 'Seu objetivo': 'HA + um LLM local maior', 'Compre isto': '[Servidor com RTX 3090 usada](#server)', 'Preço estimado': '~$1.500–1.725 (só a GPU; EUA, InsiderLLM 2026-11-23)' },
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**Uma Raspberry Pi 5 é uma forma de baixo consumo de rodar o Home Assistant para o uso típico de casa inteligente, mas uma escassez de DRAM em 2026 empurrou os preços das placas para cima com força — a placa de 8GB custa cerca de $180–220 e a de 16GB está listada a $385 ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), ambas bem acima do preço de lançamento original de cerca de $80/$120; confira a página vinculada da Raspberry Pi para os preços atuais.** Ela ainda tem dificuldade com inferência de LLM e modelos Whisper grandes.',
+          '**Uma Raspberry Pi 5 é uma forma de baixo consumo de rodar o Home Assistant para o uso típico de casa inteligente, mas uma escassez de DRAM em 2026 empurrou os preços das placas para cima com força — a placa de 8GB custa cerca de $180–220 e a de 16GB está listada a $385 ([Raspberry Pi, 2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)), ambas bem acima do preço de lançamento original de cerca de $80/$120; confira a página vinculada da Raspberry Pi para os preços atuais.** Placas menores custam menos: o modelo de 1 GB estava a $45 ([Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)) e o de 2 GB a $77,50 desde outubro de 2026 ([OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)). Ela ainda tem dificuldade com inferência de LLM e modelos Whisper grandes.',
         items: [
           'Ótima para controle de dispositivos, automações e uma pequena configuração de voz local.',
           'A inferência de LLM em uma Pi se limita a modelos muito pequenos e lentos — combine com um HAT Hailo-8L M.2 se quiser detecção do Frigate.',
@@ -2481,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para um aparelho pronto para usar, o Home Assistant Green já vem configurado (cerca de $199 em 2026, contra um preço de lançamento de $99). O Home Assistant Yellow [não é mais fabricado](https://www.home-assistant.io/yellow/) e continua recebendo atualizações de software; para comprar novo, escolha o Green.',
         ],
         affiliateLinks: [
-          { label: 'Ver preço da Raspberry Pi 5 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$180–385' },
+          { label: 'Ver preço da Raspberry Pi 5 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '$45–385' },
           { label: 'Ver preço do Home Assistant Green →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '$199' },
         ],
       },
@@ -2628,7 +2628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A maioria dos compradores precisa de mais de um produto — no mínimo um hub, um acelerador do Frigate e armazenamento, mais um equipamento de IA se você quiser inferência de LLM local.** Estas configurações combinam as indicações acima por cenário; cada produto leva de volta à sua recomendação completa mais acima nesta página.',
         columns: ['Configuração', 'Hub', 'Acelerador do Frigate', 'IA', 'Total estimado'],
         rows: [
-          { 'Configuração': 'Iniciante (só HA)', 'Hub': '[Home Assistant Green ou Pi 5](#raspberry-pi)', 'Acelerador do Frigate': '—', 'IA': '—', 'Total estimado': '~$180–385' },
+          { 'Configuração': 'Iniciante (só HA)', 'Hub': '[Home Assistant Green ou Pi 5](#raspberry-pi)', 'Acelerador do Frigate': '—', 'IA': '—', 'Total estimado': '~$180–385 (Pi 5 de 8–16 GB)' },
           { 'Configuração': 'HA + câmeras', 'Hub': '[Mini PC N150](#mini-pc)', 'Acelerador do Frigate': '[iGPU Intel, ou Hailo-8L para mais folga](#frigate-accelerator)', 'IA': '—', 'Total estimado': '~$385–570' },
           { 'Configuração': 'HA + câmeras + IA local', 'Hub': '[Mini PC Ryzen, 32GB](#mini-pc)', 'Acelerador do Frigate': 'iGPU embutida, ou [Hailo-8L para mais câmeras](#frigate-accelerator)', 'IA': 'Roda no mesmo equipamento (modelo classe 8B)', 'Total estimado': 'a partir de ~$799–869' },
           { 'Configuração': 'HA + câmeras + IA local grande', 'Hub': '[Mini PC N150 (mantido separado por confiabilidade)](#mini-pc)', 'Acelerador do Frigate': '[Hailo-8](#frigate-accelerator)', 'IA': '[Servidor com RTX 3090 usada, rodando separado](#server)', 'Total estimado': '~$2.055–2.425 (sem o PC anfitrião)' },
@@ -2646,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qual mini PC eu deveria comprar?', a: 'Para HA mais câmeras, um mini PC Intel N100/N150 acelera o Frigate via OpenVINO. Para HA mais um LLM local, suba para um mini PC Ryzen com 32GB de RAM. Veja o guia dos melhores mini PCs para Home Assistant + IA local para escolhas específicas.' },
           { q: 'Um equipamento ou dois?', a: 'Um equipamento (um mini PC) é o mais simples e roda o Home Assistant mais um LLM local pequeno juntos. Divida em dois se você quiser manter o hub ultraconfiável em um equipamento de baixo consumo e descarregar a IA pesada para uma máquina separada, como um servidor com RTX 3090 usada.' },
           { q: 'O consumo de energia importa para um equipamento 24 horas?', a: 'Para hardware que nunca desliga, a energia de um ano pode pesar tanto quanto o preço de compra, principalmente em um equipamento de alto consumo. Uma Raspberry Pi consome poucos watts, um mini PC N100/N150 cerca de 10–15W, um mini PC Ryzen entre 15–35W dependendo da carga, e a NVIDIA informa 350W de potência da placa para uma GPU dedicada como a RTX 3090 — um motivo para rodar um servidor com GPU pesada como um equipamento separado, em vez de sempre ligado.' },
-          { q: 'Uma Raspberry Pi ainda vale a pena com os preços de 2026?', a: 'Só para Home Assistant, sim — ainda é uma opção de baixo consumo. Mas uma escassez de DRAM em 2026 empurrou os preços da Pi 5 para cima (cerca de $180–385 dependendo da RAM, contra um valor original de $80–120), diminuindo a diferença de preço para um mini PC N100/N150. Se você pode adicionar câmeras ou um LLM local dentro de um ano, o mini PC costuma ser a compra melhor agora.' },
+          { q: 'Uma Raspberry Pi ainda vale a pena com os preços de 2026?', a: 'Só para Home Assistant, sim — ainda é uma opção de baixo consumo. Mas uma escassez de DRAM em 2026 empurrou os preços da Pi 5 para cima (cerca de $180–385 nas versões de 8–16 GB; as menores custam menos, contra um valor original de $80–120), diminuindo a diferença de preço para um mini PC N100/N150. Se você pode adicionar câmeras ou um LLM local dentro de um ano, o mini PC costuma ser a compra melhor agora.' },
         ],
       },
       relatedReading: {
@@ -2692,7 +2692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: 'Qual mini PC eu deveria comprar?', acceptedAnswer: { '@type': 'Answer', text: 'Para HA mais câmeras, um mini PC Intel N100/N150 acelera o Frigate via OpenVINO. Para HA mais um LLM local, suba para um mini PC Ryzen com 32GB de RAM. Veja o guia dos melhores mini PCs para Home Assistant + IA local.' } },
         { '@type': 'Question', name: 'Um equipamento ou dois?', acceptedAnswer: { '@type': 'Answer', text: 'Um mini PC roda o Home Assistant mais um LLM local pequeno juntos. Divida em dois se quiser o hub ultraconfiável em um equipamento de baixo consumo e a IA pesada descarregada para uma máquina separada, como um servidor com RTX 3090 usada.' } },
         { '@type': 'Question', name: 'O consumo de energia importa para um equipamento 24 horas?', acceptedAnswer: { '@type': 'Answer', text: 'Para hardware que nunca desliga, a energia de um ano pode pesar tanto quanto o preço de compra, principalmente em um equipamento de alto consumo. Uma Raspberry Pi consome poucos watts, um mini PC N100/N150 cerca de 10–15W, um mini PC Ryzen cerca de 15–35W, e a NVIDIA informa 350W de potência da placa para uma GPU dedicada como a RTX 3090.' } },
-        { '@type': 'Question', name: 'Uma Raspberry Pi ainda vale a pena com os preços de 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Só para Home Assistant, sim. Mas uma escassez de DRAM em 2026 empurrou os preços da Pi 5 para cerca de $180–385 dependendo da RAM, contra um valor original de $80–120, diminuindo a diferença para um mini PC N100/N150 — que é a melhor compra se você pode adicionar câmeras ou um LLM local dentro de um ano.' } },
+        { '@type': 'Question', name: 'Uma Raspberry Pi ainda vale a pena com os preços de 2026?', acceptedAnswer: { '@type': 'Answer', text: 'Só para Home Assistant, sim. Mas uma escassez de DRAM em 2026 empurrou os preços da Pi 5 para cerca de $180–385 nas versões de 8–16 GB; as menores custam menos, contra um valor original de $80–120, diminuindo a diferença para um mini PC N100/N150 — que é a melhor compra se você pode adicionar câmeras ou um LLM local dentro de um ano.' } },
       ],
     },
   },
@@ -2768,7 +2768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '要点速览',
         isTldr: true,
         items: [
-          '中枢：Intel N100/N150 迷你 PC（约 385–500 美元）或 Raspberry Pi 5（约 180–385 美元，受内存芯片短缺影响大幅涨价）运行 Home Assistant',
+          '中枢：Intel N100/N150 迷你 PC（约 385–500 美元）或 Raspberry Pi 5（8–16 GB 版约 180–385 美元，小内存版更便宜；受内存芯片短缺影响大幅涨价）运行 Home Assistant',
           'Frigate：Intel 集成显卡（内置于大多数迷你 PC，经由 OpenVINO）、Hailo-8L M.2 模块（约 70 美元）或 Hailo-8 M.2（约 170–200 美元）加速摄像头检测——Frigate 硬件文档在支持的检测器中列出了 Hailo 和 Intel OpenVINO，对多数新安装不再推荐 Google Coral；已有的 Coral 仍能使用',
           '存储：录像用 SSD，摄像头多起来（Synology DS225+ 约 340 美元、DS925+ 约 640 美元、UGREEN NASync DXP4800 Plus 约 580 美元）后再上 NAS',
           '本地 LLM 升级：Ryzen 迷你 PC（建议 32GB 内存；Beelink SER8 24GB 版标价 799 美元，32GB 版请另行核对）或二手 RTX 3090（InsiderLLM 追踪页 2026-11-23 的 eBay 美国成交记录约 1,500–1,725 美元）',
@@ -2782,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**先明确目标，再挑设备，而不是反过来。** 下表把每种智能家居目标对应到能覆盖它的硬件——每一行都链接到本页后面更详细的推荐。',
         columns: ['你的目标', '该买', '预估价格'],
         rows: [
-          { '你的目标': '仅 Home Assistant', '该买': '[Home Assistant Green 或 Raspberry Pi 5](#raspberry-pi)', '预估价格': '199 美元（Green）/ 180–385 美元（Pi 5）' },
+          { '你的目标': '仅 Home Assistant', '该买': '[Home Assistant Green 或 Raspberry Pi 5](#raspberry-pi)', '预估价格': '199 美元（Green）/ 180–385 美元（Pi 5，8–16 GB）' },
           { '你的目标': 'HA + Frigate 摄像头', '该买': '[Intel N100/N150 迷你 PC](#mini-pc)', '预估价格': '约 385–500 美元' },
           { '你的目标': 'HA + 本地 LLM', '该买': '[Ryzen 迷你 PC，32GB 内存](#mini-pc)', '预估价格': '约 799 美元起（24GB 标价，32GB 需核对）' },
           { '你的目标': 'HA + 更大的本地 LLM', '该买': '[二手 RTX 3090 服务器](#server)', '预估价格': '约 1,500–1,725 美元（仅 GPU；美国，InsiderLLM 2026-11-23）' },
@@ -2809,7 +2809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'raspberry-pi',
         title: 'Raspberry Pi',
         content:
-          '**对典型智能家居用途而言，Raspberry Pi 5 是运行 Home Assistant 的一种省电方式，但 2026 年的内存芯片短缺已让开发板价格大幅上涨——8GB 版本约 180–220 美元，16GB 版本标价 385 美元（[Raspberry Pi，2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)），都远高于原先约 80/120 美元的首发价；当前价格请查看链接的 Raspberry Pi 页面。** 它在 LLM 推理和大型 Whisper 模型上仍然吃力。',
+          '**对典型智能家居用途而言，Raspberry Pi 5 是运行 Home Assistant 的一种省电方式，但 2026 年的内存芯片短缺已让开发板价格大幅上涨——8GB 版本约 180–220 美元，16GB 版本标价 385 美元（[Raspberry Pi，2026-11-02](https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/)），都远高于原先约 80/120 美元的首发价；当前价格请查看链接的 Raspberry Pi 页面。**小内存版更便宜：1 GB 版为 45 美元（[Notebookcheck, 2026-04-01](https://www.notebookcheck.net/Raspberry-Pi-confirms-new-pricing-for-popular-single-board-computers.1264226.0.html)），2 GB 版自 2026 年 10 月起为 77.50 美元（[OMG! Ubuntu, 2026-10-02](https://www.omgubuntu.co.uk/2026/10/raspberry-pi-2gb-costs-how-much-now)）。 它在 LLM 推理和大型 Whisper 模型上仍然吃力。',
         items: [
           '非常适合设备控制、自动化以及小规模本地语音配置。',
           'Pi 上的 LLM 推理仅限非常小且缓慢的模型——如果想要 Frigate 检测，可搭配 Hailo-8L M.2 HAT。',
@@ -2817,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '想要即插即用的成品，Home Assistant Green 出厂即可运行（2026 年约 199 美元，高于 99 美元的首发价）。Home Assistant Yellow [已停产](https://www.home-assistant.io/yellow/)，但仍会获得软件更新，因此新购应选 Green。',
         ],
         affiliateLinks: [
-          { label: '查看 Raspberry Pi 5 价格 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '180–385 美元' },
+          { label: '查看 Raspberry Pi 5 价格 →', url: 'https://www.raspberrypi.com/products/raspberry-pi-5/', productName: 'Raspberry Pi 5', productCategory: 'Single-board computer', priceRange: '45–385 美元' },
           { label: '查看 Home Assistant Green 价格 →', url: 'https://www.home-assistant.io/green/', productName: 'Home Assistant Green', productCategory: 'Smart home hub', priceRange: '199 美元' },
         ],
       },
@@ -2964,7 +2964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**多数买家需要不止一件产品——至少是中枢、Frigate 加速器和存储，若想跑本地 LLM 推理还要加一台 AI 主机。** 以下组合按场景把上面的推荐搭配在一起；每个产品都链接回本页前面的完整推荐。',
         columns: ['组合', '中枢', 'Frigate 加速器', 'AI', '预估总价'],
         rows: [
-          { '组合': '入门（仅 HA）', '中枢': '[Home Assistant Green 或 Pi 5](#raspberry-pi)', 'Frigate 加速器': '—', 'AI': '—', '预估总价': '约 180–385 美元' },
+          { '组合': '入门（仅 HA）', '中枢': '[Home Assistant Green 或 Pi 5](#raspberry-pi)', 'Frigate 加速器': '—', 'AI': '—', '预估总价': '约 180–385 美元（Pi 5 8–16 GB）' },
           { '组合': 'HA + 摄像头', '中枢': '[N150 迷你 PC](#mini-pc)', 'Frigate 加速器': '[Intel 集成显卡，需要更多余量就上 Hailo-8L](#frigate-accelerator)', 'AI': '—', '预估总价': '约 385–570 美元' },
           { '组合': 'HA + 摄像头 + 本地 AI', '中枢': '[Ryzen 迷你 PC，32GB](#mini-pc)', 'Frigate 加速器': '内置集成显卡，摄像头多就用[Hailo-8L](#frigate-accelerator)', 'AI': '在同一台设备上运行（8B 级模型）', '预估总价': '约 799–869 美元起' },
           { '组合': 'HA + 摄像头 + 大型本地 AI', '中枢': '[N150 迷你 PC（为可靠性单独运行）](#mini-pc)', 'Frigate 加速器': '[Hailo-8](#frigate-accelerator)', 'AI': '[二手 RTX 3090 服务器，单独运行](#server)', '预估总价': '约 2,055–2,425 美元（不含主机）' },
@@ -2982,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '我该买哪台迷你 PC？', a: '要跑 HA 加摄像头，Intel N100/N150 迷你 PC 经由 OpenVINO 加速 Frigate。要跑 HA 加本地 LLM，升级到带 32GB 内存的 Ryzen 迷你 PC。参见 Home Assistant + 本地 AI 的最佳迷你 PC 指南获取具体选择。' },
           { q: '一台还是两台？', a: '一台（迷你 PC）最简单，可同时运行 Home Assistant 和一个小型本地 LLM。如果你想让中枢在低功耗设备上保持极高可靠性，并把繁重 AI 卸载到另一台机器，例如二手 RTX 3090 服务器，就分成两台。' },
           { q: '24小时运行的设备，功耗要考虑吗？', a: '对于从不关机的硬件来说，功耗有时比购买价格更重要。Raspberry Pi 耗电几瓦，N100/N150 迷你 PC 约 10–15W，Ryzen 迷你 PC 视负载约 15–35W，而 NVIDIA 标注 RTX 3090 这样的独立 GPU 板卡功耗为 350W——这也是为什么重负载 GPU 服务器最好做成独立设备，而不是常开设备。' },
-          { q: '按 2026 年的价格，Raspberry Pi 还值得买吗？', a: '如果只跑 Home Assistant，仍然值得——它依然是一个低功耗选项。但 2026 年的内存芯片短缺让 Pi 5 价格大幅上涨（视内存大小约 180–385 美元，相比最初的 80–120 美元），与 N100/N150 迷你 PC 的价差正在缩小。如果你一年内可能会加摄像头或本地 LLM，现在通常直接买迷你 PC更划算。' },
+          { q: '按 2026 年的价格，Raspberry Pi 还值得买吗？', a: '如果只跑 Home Assistant，仍然值得——它依然是一个低功耗选项。但 2026 年的内存芯片短缺让 Pi 5 价格大幅上涨（8–16 GB 版约 180–385 美元，小内存版更便宜，相比最初的 80–120 美元），与 N100/N150 迷你 PC 的价差正在缩小。如果你一年内可能会加摄像头或本地 LLM，现在通常直接买迷你 PC更划算。' },
         ],
       },
       relatedReading: {
@@ -3028,7 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'Question', name: '我该买哪台迷你 PC？', acceptedAnswer: { '@type': 'Answer', text: '要跑 HA 加摄像头，Intel N100/N150 迷你 PC 经由 OpenVINO 加速 Frigate。要跑 HA 加本地 LLM，升级到带 32GB 内存的 Ryzen 迷你 PC。参见 Home Assistant + 本地 AI 的最佳迷你 PC 指南。' } },
         { '@type': 'Question', name: '一台还是两台？', acceptedAnswer: { '@type': 'Answer', text: '一台迷你 PC 可同时运行 Home Assistant 和一个小型本地 LLM。若想让中枢在低功耗设备上保持极高可靠，并把繁重 AI 卸载到另一台机器，例如二手 RTX 3090 服务器，就分成两台。' } },
         { '@type': 'Question', name: '24小时运行的设备，功耗要考虑吗？', acceptedAnswer: { '@type': 'Answer', text: '对于从不关机的硬件，功耗有时比购买价格更重要。Raspberry Pi 耗电几瓦，N100/N150 迷你 PC 约 10–15W，Ryzen 迷你 PC 约 15–35W，而 NVIDIA 标注 RTX 3090 这样的独立 GPU 板卡功耗为 350W。' } },
-        { '@type': 'Question', name: '按 2026 年的价格，Raspberry Pi 还值得买吗？', acceptedAnswer: { '@type': 'Answer', text: '如果只跑 Home Assistant，仍然值得。但 2026 年的内存芯片短缺让 Pi 5 价格涨到约 180–385 美元（视内存大小），相比最初的 80–120 美元，与 N100/N150 迷你 PC 的价差正在缩小——如果你一年内可能加摄像头或本地 LLM，迷你 PC 通常是更好的选择。' } },
+        { '@type': 'Question', name: '按 2026 年的价格，Raspberry Pi 还值得买吗？', acceptedAnswer: { '@type': 'Answer', text: '如果只跑 Home Assistant，仍然值得。但 2026 年的内存芯片短缺让 Pi 5 价格涨到约 180–385 美元（8–16 GB 版，小内存版更便宜），相比最初的 80–120 美元，与 N100/N150 迷你 PC 的价差正在缩小——如果你一年内可能加摄像头或本地 LLM，迷你 PC 通常是更好的选择。' } },
       ],
     },
   },
