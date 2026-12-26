@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'Developers building local agents with MCP, Cline, Continue.dev, or custom orchestrations who need to pick a tool-calling model that holds up across filesystem, database, browser, and GitHub workflows.',
+      'Developers building local agents with MCP, Cline, or custom orchestrations who need to pick a tool-calling model that holds up across filesystem, database, browser, and GitHub workflows.',
     readTime: '12 min read',
     educationalLevel: 'Advanced',
     primaryTerm: 'tool-calling local model',
@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'All five reliable models emit well-formed function-calling JSON, handle parallel calls, and survive strict schema validation in MCP clients.',
           'Models below 7B and general-purpose models without tool-call training emit malformed calls — the failure is the model, not the harness.',
           'Quantisation: Q4_K_M is the production floor across all five. Q3 and below degrade tool-call reliability before they degrade chat quality.',
-          'Format-portability is high — the same model handles OpenAI tools, Cline\'s XML, MCP JSON-RPC, and Aider\'s diff blocks without reconfiguration.',
+          'Formats: the test covered Cline\'s XML and MCP calls; OpenAI tools and Aider diff blocks were not tested.',
           'Real-world reliability is rate-of-well-formed-calls × rate-of-correct-tool-selection × rate-of-correct-arguments. The 90%+ headline numbers compound; expect 80–90% end-to-end on real workflows.',
         ],
         updatedDate: '2026-12-23',
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**The test held the harness constant and varied only the model.** Same MCP client, same servers, same prompts — failures attribute to the model, not the runtime.',
         items: [
           '**Setup:** Cline 3.x in VS Code (the most strict tool-call validator we tested) plus Goose+MCP for the headless side. Backend Ollama 0.5+ serving each model at Q4_K_M unless otherwise noted.',
-          '**Servers:** the four reference MCP servers — `filesystem` (read/write a sandboxed directory), `sqlite` (read-only by default, write role for specific tasks), `puppeteer` (headless browser), `github` (PR and issue management with a fine-grained PAT). Same server versions across all model runs.',
+          '**Servers:** the four reference MCP servers — `filesystem` (read/write a sandboxed directory), `sqlite` (read-only by default, write role for specific tasks), `puppeteer` (headless browser), `github` (PR and issue management with a fine-grained PAT). Same server versions across all model runs. The sqlite, puppeteer and github servers are now [archived](https://github.com/modelcontextprotocol/servers-archived).',
           '**Prompt set:** 50 task prompts per server, repeated 3 times per model = 600 graded calls per model across the 4 servers (~3,000 total across the 5 models). Prompts span single-tool tasks ("read this file"), multi-step plans ("find references to X across the repo"), and parallel calls ("list these 3 directories").',
           '**Grading:** four signals per call. **Well-formed** — the call parses cleanly against the tool schema. **Correct selection** — the right tool was chosen for the task. **Correct arguments** — argument values match what the task required. **Execution success** — the call produced the expected outcome.',
           '**Hardware:** Apple M5 Max 64 GB MacBook Pro for the smaller models (up to GLM-4.7 32B); NVIDIA L40S 48 GB and 2× RTX 3090 24 GB for Llama 3.3 70B. All runs sustained at usable token rates (≥10 tokens/s) so latency was not the failure mode.',
@@ -244,7 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Strengths:** highest well-formed-call rate on code MCP tools (~96%), strong on multi-file agent tasks, lower VRAM than the other 32B picks (~18 GB at Q4_K_M).',
           '**Failure mode:** weaker on non-code servers. Sqlite and puppeteer reliability drops compared to Gemma 4 — Qwen3-Coder treats database queries and browser actions less idiomatically than the general-purpose models.',
           '**Recommended quantisation:** Q4_K_M. Q5_K_M is the small step up if you want sharper code reasoning.',
-          '**Where to use it:** Cline + Continue.dev coding agents, repo refactors, exploratory bug debugging. Pair with Gemma 4 if your agent also touches non-code servers.',
+          '**Where to use it:** Cline coding agents, repo refactors, exploratory bug debugging. Pair with Gemma 4 if your agent also touches non-code servers.',
         ],
       },
       llama33: {
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sub-7B models.** Llama 3.2 1B, Llama 3.2 3B, Phi-3 Mini, Gemma 2 2B — all emit malformed tool calls past trivial single-step tasks. Acceptable for triage classification ("is this email customer support / sales / spam") where the output is one short string; not acceptable for multi-step plans.',
           '**General-purpose models without tool-call training.** Most generic 7B–13B chat models without explicit tool-call fine-tunes paraphrase tool calls into prose, mismatch argument schemas, or invent tools that do not exist. The model class is the failure, not the size.',
           '**Heavily quantised versions of the reliable models.** Q3, Q2, and IQ-quants degrade tool-call reliability before they degrade chat quality. A Q3 Gemma 4 27B is a worse tool-caller than a Q4 Qwen3 32B even though it benchmarks comparably on chat quality. Match quantisation to the workload — Q4_K_M is the production floor.',
-          '**Symptoms when you try anyway:** malformed XML in Cline (tool-call blocks the parser cannot extract), paraphrased SEARCH/REPLACE blocks in Aider, fenced code that does not match the open file in Continue.dev, and stalled agent loops where the model proposes the same call twice in a row. None of these are harness bugs — switching harnesses surfaces the same failures in different shapes.',
+          '**Symptoms when you try anyway:** malformed XML in Cline (tool-call blocks the parser cannot extract), paraphrased SEARCH/REPLACE blocks in Aider, fenced code that does not match the open file, and stalled agent loops where the model proposes the same call twice in a row. None of these are harness bugs — switching harnesses surfaces the same failures in different shapes.',
         ],
         callouts: [
           {
@@ -289,27 +289,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'Tool-Call Formats: Same Skill, Different Wire Format',
         content:
-          '**The same model handles all four formats.** Format choice is a harness/protocol decision, not a model decision.',
+          '**Format choice is a harness/protocol decision.** The test used Cline\'s XML tool blocks and MCP (through Goose); OpenAI JSON tools and Aider\'s SEARCH/REPLACE blocks were not part of it.',
         columns: ['Format', 'Where you see it', 'Strict?', 'Forgiveness on malformed output'],
         rows: [
-          { 'Format': 'OpenAI tools (JSON)', 'Where you see it': 'OpenAI API, Continue.dev Agent', 'Strict?': 'Schema-validated', 'Forgiveness on malformed output': 'Surface error, model retries' },
+          { 'Format': 'OpenAI tools (JSON)', 'Where you see it': 'OpenAI API', 'Strict?': 'Schema-validated', 'Forgiveness on malformed output': 'Surface error, model retries' },
           { 'Format': 'Cline XML tool blocks', 'Where you see it': 'Cline VS Code extension', 'Strict?': 'Very strict', 'Forgiveness on malformed output': 'Loop stalls; small models suffer here first' },
-          { 'Format': 'MCP JSON-RPC 2.0', 'Where you see it': 'Goose, Cline, Continue.dev, LM Studio', 'Strict?': 'Schema-validated', 'Forgiveness on malformed output': 'Surface error, model retries; the wire format the ecosystem is converging on' },
+          { 'Format': 'MCP JSON-RPC 2.0', 'Where you see it': 'Goose, Cline, LM Studio', 'Strict?': 'Schema-validated', 'Forgiveness on malformed output': 'Surface error, model retries; the wire format the ecosystem is converging on' },
           { 'Format': 'Aider SEARCH/REPLACE blocks', 'Where you see it': 'Aider CLI', 'Strict?': 'Pattern-matched verbatim', 'Forgiveness on malformed output': 'Reject and retry; small models paraphrase the SEARCH block and fail' },
         ],
         items: [
-          '**The format-portability claim:** all five reliable models above handle all four formats without per-format reconfiguration. A Gemma 4 27B that tool-calls reliably in Cline tool-calls reliably in Goose+MCP and Continue.dev Agent.',
+          '**What was tested:** Cline and Goose+MCP. Results do not automatically carry over to OpenAI-tools clients or Aider, so check those formats with your own tasks.',
           '**The implication:** pick the format that matches your harness, not your model. The model is the load-bearing variable.',
-          '**The exception:** Qwen3-Coder\'s SEARCH/REPLACE block adherence (Aider format) is slightly better than Qwen3\'s, because the code-fine-tuning emphasises diff fidelity. Marginal — Qwen3 32B is fine in Aider too.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Pick the format your harness supports natively, not the format that benchmarks well. The five reliable models above port across all four formats; the harness UX (per-step approval, audit trail, IDE integration) is a bigger driver of real-world success than format choice.',
+            text: 'Pick the format your harness supports natively. The harness UX (per-step approval, audit trail, IDE integration) also matters a lot for real-world success.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-en.webp',
-        imageCaption: 'Four tool-call wire formats compared: OpenAI JSON (schema-validated, Continue.dev), Cline XML (very strict, first to surface failures), MCP JSON-RPC 2.0 (ecosystem standard, schema-validated), Aider SEARCH/REPLACE (pattern-matched verbatim) — all five benchmark models handle all four formats.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -363,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Model Context Protocol Specification](https://modelcontextprotocol.io/) — JSON-RPC schema, transport, and lifecycle definitions used in the test harness.',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — public function-calling benchmark; useful directional signal, not MCP-equivalent.',
           '[Ollama Model Library](https://ollama.com/library) — model availability, tool-call support flags, quantisation levels referenced above.',
-          '[modelcontextprotocol/servers GitHub repository](https://github.com/modelcontextprotocol/servers) — reference filesystem, sqlite, postgres, puppeteer, and github servers used in the test set.',
+          '[modelcontextprotocol/servers GitHub repository](https://github.com/modelcontextprotocol/servers) — reference filesystem, sqlite, postgres, puppeteer, and github servers used in the test set. The sqlite, puppeteer and github servers are now [archived](https://github.com/modelcontextprotocol/servers-archived).',
           '[Hugging Face model cards for Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — official tool-call training documentation per model.',
           '[Ollama tool-calling documentation](https://docs.ollama.com/capabilities/tool-calling) — `tools` field, parallel calls and streaming; read 23 December 2026.',
           '[llama.cpp function-calling document](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, native handlers and the KV-cache warning; read 23 December 2026.',
@@ -426,7 +423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the best small local model for tool calling?',
-            a: 'Gemma 4 27B is the best small pick that stays reliable: ~95% well-formed calls at ~16 GB VRAM (Q4_K_M), so it fits 24 GB of VRAM or 32 GB of unified memory. Qwen3-Coder 30B (~18 GB) is the pick for code-shaped tools. Below that, Llama 3.2 3B (4–8 GB VRAM) is fine for single-tool triage and classification but not for multi-step plans, and models under 7B emit malformed calls in our tests. On a 16 GB machine, start with Gemma 4 27B at Q4_K_M and move to a larger model only if chained calls fail.',
+            a: 'Gemma 4 27B is the best small pick that stays reliable: ~95% well-formed calls at ~16 GB VRAM (Q4_K_M), so it fits 24 GB of VRAM or 32 GB of unified memory. Qwen3-Coder 30B (~18 GB) is the pick for code-shaped tools. Below that, Llama 3.2 3B (4–8 GB VRAM) is fine for single-tool triage and classification but not for multi-step plans, and models under 7B emit malformed calls in our tests. On a 16 GB machine, try a smaller model such as Gemma 4 12B (about 8 GB at Q4_K_M in Ollama), which was not part of this test.',
           },
           {
             q: 'How do I benchmark tool-calling accuracy for a local LLM?',
@@ -452,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Connect Ollama to Databases and APIs With MCP: Local Agent Setup 2026](/power-local-llm/local-ai-agents-with-mcp) — practical implementation; the protocol layer the models above tool-call into.',
           '[Local AI Agents in 2026: What Actually Works (And What Still Fails)](/power-local-llm/autonomous-local-agents-actually-work) — broader context; how tool-call reliability compounds across agent loop steps.',
-          '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — adjacent harness comparison for the code-shaped end of the agent spectrum.',
+          '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.dev is discontinued; final release 2.0.0, June 2026) — adjacent harness comparison for the code-shaped end of the agent spectrum.',
           '[Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm) — applied use case for the coding tool-call models above.',
           '[Top Open-Source Models in Ollama](/local-llms/top-open-source-models-ollama) — broader model authority for the open-weight landscape.',
           '[LLM Quantization Explained](/local-llms/llm-quantization-explained) — quantisation theory; why Q4_K_M is the production floor for tool-call workloads.',
@@ -495,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'Entwickler, die lokale Agenten mit MCP, Cline, Continue.dev oder benutzerdefinierten Orchestrierungen bauen und ein Tool-Calling-Modell benötigen, das über Dateisystem-, Datenbank-, Browser- und GitHub-Workflows hinweg zuverlässig läuft.',
+      'Entwickler, die lokale Agenten mit MCP, Cline oder benutzerdefinierten Orchestrierungen bauen und ein Tool-Calling-Modell benötigen, das über Dateisystem-, Datenbank-, Browser- und GitHub-Workflows hinweg zuverlässig läuft.',
     readTime: '12 Min. Lesezeit',
     educationalLevel: 'Advanced',
     primaryTerm: 'Tool-Calling-Modell',
@@ -519,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Alle fünf zuverlässigen Modelle geben gut geformtes Function-Calling-JSON aus, verarbeiten parallele Calls und bestehen strikte Schema-Validierung in MCP-Clients.',
           'Modelle unter 7B und universelle Modelle ohne Tool-Call-Training geben falsch geformte Calls aus — der Fehler liegt am Modell, nicht am Harness.',
           'Quantisierung: Q4_K_M ist die Produktionsuntergrenze über alle fünf Modelle. Q3 und darunter beeinträchtigen die Tool-Call-Zuverlässigkeit, bevor sie die Chat-Qualität beeinträchtigen.',
-          'Format-Portabilität ist hoch — das gleiche Modell verarbeitet OpenAI-Tools, Clines XML, MCP-JSON-RPC und Aiders Diff-Blöcke ohne Neukonfiguration.',
+          'Formate: Getestet wurden Clines XML und MCP-Aufrufe; OpenAI-Tools und Aider-Diff-Blöcke nicht.',
           'Real-World-Zuverlässigkeit ist Rate-der-korrekt-geformten-Calls × Rate-der-korrekten-Tool-Auswahl × Rate-der-korrekten-Argumente. Die 90%+-Schlagzahlen schreiben sich zusammen; erwarten Sie 80–90 % End-to-End bei echten Workflows.',
         ],
         updatedDate: '2026-12-23',
@@ -613,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Der Test hielt das Harness konstant und variierte nur das Modell.** Gleicher MCP-Client, gleiche Server, gleiche Prompts — Fehler lassen sich dem Modell, nicht der Laufzeit, zuordnen.',
         items: [
           '**Setup:** Cline 3.x in VS Code (der strengste Tool-Call-Validator, den wir getestet haben) plus Goose+MCP für die Headless-Seite. Backend Ollama 0.5+ serviert jedes Modell bei Q4_K_M, sofern nicht anders angegeben.',
-          '**Server:** Die vier referenziellen MCP-Server — `Dateisystem` (lese/schreibe ein Sandbox-Verzeichnis), `sqlite` (standardmäßig schreibgeschützt, Write-Rolle für spezifische Aufgaben), `Puppeteer` (Headless-Browser), `GitHub` (PR- und Issue-Verwaltung mit einem feingranularen PAT). Gleiche Server-Versionen über alle Modellläufe hinweg.',
+          '**Server:** Die vier referenziellen MCP-Server — `Dateisystem` (lese/schreibe ein Sandbox-Verzeichnis), `sqlite` (standardmäßig schreibgeschützt, Write-Rolle für spezifische Aufgaben), `Puppeteer` (Headless-Browser), `GitHub` (PR- und Issue-Verwaltung mit einem feingranularen PAT). Gleiche Server-Versionen über alle Modellläufe hinweg. Die sqlite-, puppeteer- und github-Server sind inzwischen [archiviert](https://github.com/modelcontextprotocol/servers-archived).',
           '**Prompt-Set:** 50 Task-Prompts pro Server, wiederholt 3 mal pro Modell = 600 bewertete Calls pro Modell über die 4 Server (~3.000 insgesamt über die 5 Modelle). Prompts umfassen Single-Tool-Aufgaben ("diese Datei lesen"), mehrstufige Pläne ("X-Referenzen im gesamten Repo finden") und parallele Calls ("diese 3 Verzeichnisse auflisten").',
           '**Bewertung:** vier Signale pro Call. **Well-Formed** — der Call analysiert sich sauber gegen das Tool-Schema. **Korrekte Auswahl** — das richtige Tool wurde für die Aufgabe gewählt. **Korrekte Argumente** — Argumentwerte entsprechen dem, was die Aufgabe erforderte. **Ausführungserfolg** — der Call produzierte das erwartete Ergebnis.',
           '**Hardware:** Apple M5 Max 64 GB MacBook Pro für die kleineren Modelle (bis GLM-4.7 32B); NVIDIA L40S 48 GB und 2× RTX 3090 24 GB für Llama 3.3 70B. Alle Läufe wurden bei benutzbaren Token-Raten aufrechterhalten (≥10 Tokens/s), sodass Latenz nicht der Fehlermodus war.',
@@ -700,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Stärken:** höchste Well-Formed-Call-Rate bei Code-MCP-Tools (~96 %), stark bei Multi-File-Agent-Aufgaben, niedrigeres VRAM als die anderen 32B-Picks (~18 GB bei Q4_K_M).',
           '**Fehlermodus:** schwächer auf Non-Code-Servern. Sqlite- und Puppeteer-Zuverlässigkeit fallen im Vergleich zu Gemma 4 ab — Qwen3-Coder behandelt Datenbankabfragen und Browser-Aktionen weniger idiomatisch als die universellen Modelle.',
           '**Empfohlene Quantisierung:** Q4_K_M. Q5_K_M ist der kleine Schritt nach oben, wenn Sie schärferes Code-Reasoning möchten.',
-          '**Wo man es verwendet:** Cline + Continue.dev Coding-Agenten, Repo-Refactors, exploratives Bug-Debugging. Paaren Sie mit Gemma 4, wenn Ihr Agent auch Non-Code-Server berührt.',
+          '**Wo man es verwendet:** Cline Coding-Agenten, Repo-Refactors, exploratives Bug-Debugging. Paaren Sie mit Gemma 4, wenn Ihr Agent auch Non-Code-Server berührt.',
         ],
       },
       llama33: {
@@ -730,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sub-7B-Modelle.** Llama 3.2 1B, Llama 3.2 3B, Phi-3 Mini, Gemma 2 2B — alle geben falsch geformte Tool Calls jenseits trivialer Single-Step-Aufgaben aus. Akzeptabel für Triage-Klassifikation ("ist diese E-Mail Kundensupport / Vertrieb / Spam"), bei der die Ausgabe ein kurzer String ist; nicht akzeptabel für mehrstufige Pläne.',
           '**Universelle Modelle ohne Tool-Call-Training.** Die meisten generischen 7B–13B-Chat-Modelle ohne explizite Tool-Call-Finetunes paraphrasieren Tool Calls in Prosa, stimmen Argument-Schemas falsch ab oder erfinden Tools, die nicht existieren. Die Modellklasse ist der Fehler, nicht die Größe.',
           '**Stark quantisierte Versionen der zuverlässigen Modelle.** Q3, Q2 und IQ-Quants beeinträchtigen die Tool-Call-Zuverlässigkeit, bevor sie die Chat-Qualität beeinträchtigen. Ein Q3 Gemma 4 27B ist ein schlechterer Tool-Caller als ein Q4 Qwen3 32B, obwohl es bei Chat-Qualität vergleichbar benchmarkt. Passen Sie Quantisierung an die Workload an — Q4_K_M ist die Produktionsuntergrenze.',
-          '**Symptome, wenn Sie es trotzdem versuchen:** Malformed XML in Cline (Tool-Call-Blöcke, die der Parser nicht extrahieren kann), paraphrasierte SEARCH/REPLACE-Blöcke in Aider, gefenzter Code, der nicht die offene Datei in Continue.dev passt, und stagnierte Agent-Schleifen, bei denen das Modell dieselbe Call zweimal hintereinander vorschlägt. Nichts davon sind Harness-Bugs — das Wechseln von Harnessen zeigt die gleichen Fehler in verschiedenen Formen.',
+          '**Symptome, wenn Sie es trotzdem versuchen:** Malformed XML in Cline (Tool-Call-Blöcke, die der Parser nicht extrahieren kann), paraphrasierte SEARCH/REPLACE-Blöcke in Aider, gefenzter Code, der nicht die offene Datei passt, und stagnierte Agent-Schleifen, bei denen das Modell dieselbe Call zweimal hintereinander vorschlägt. Nichts davon sind Harness-Bugs — das Wechseln von Harnessen zeigt die gleichen Fehler in verschiedenen Formen.',
         ],
         callouts: [
           {
@@ -745,27 +742,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'Tool-Call-Formate: Gleiche Fähigkeit, unterschiedliches Drahtformat',
         content:
-          '**Das gleiche Modell verarbeitet alle vier Formate.** Die Format-Wahl ist eine Harness-/Protokoll-Entscheidung, keine Modell-Entscheidung.',
+          '**Die Format-Wahl ist eine Harness-/Protokoll-Entscheidung.** Der Test nutzte Clines XML-Tool-Blöcke und MCP (über Goose); OpenAI-JSON-Tools und Aiders SEARCH/REPLACE-Blöcke waren nicht Teil davon.',
         columns: ['Format', 'Wo man es sieht', 'Streng?', 'Vergebung bei falsch geformter Ausgabe'],
         rows: [
-          { 'Format': 'OpenAI-Tools (JSON)', 'Wo man es sieht': 'OpenAI API, Continue.dev Agent', 'Streng?': 'Schema-validiert', 'Vergebung bei falsch geformter Ausgabe': 'Oberfläche Fehler, Modell versucht erneut' },
+          { 'Format': 'OpenAI-Tools (JSON)', 'Wo man es sieht': 'OpenAI API', 'Streng?': 'Schema-validiert', 'Vergebung bei falsch geformter Ausgabe': 'Oberfläche Fehler, Modell versucht erneut' },
           { 'Format': 'Cline XML Tool Blöcke', 'Wo man es sieht': 'Cline VS Code Erweiterung', 'Streng?': 'Sehr streng', 'Vergebung bei falsch geformter Ausgabe': 'Schleife stagniert; kleine Modelle leiden hier zuerst' },
-          { 'Format': 'MCP JSON-RPC 2.0', 'Wo man es sieht': 'Goose, Cline, Continue.dev, LM Studio', 'Streng?': 'Schema-validiert', 'Vergebung bei falsch geformter Ausgabe': 'Oberfläche Fehler, Modell versucht erneut; das Drahtformat, bei dem das Ökosystem konvergiert' },
+          { 'Format': 'MCP JSON-RPC 2.0', 'Wo man es sieht': 'Goose, Cline, LM Studio', 'Streng?': 'Schema-validiert', 'Vergebung bei falsch geformter Ausgabe': 'Oberfläche Fehler, Modell versucht erneut; das Drahtformat, bei dem das Ökosystem konvergiert' },
           { 'Format': 'Aider SEARCH/REPLACE Blöcke', 'Wo man es sieht': 'Aider CLI', 'Streng?': 'Muster-Abgleich wörtlich', 'Vergebung bei falsch geformter Ausgabe': 'Ablehnen und erneut versuchen; kleine Modelle paraphrasieren den SEARCH-Block und scheitern' },
         ],
         items: [
-          '**Die Format-Portabilität Anspruch:** alle fünf zuverlässigen Modelle oben verarbeiten alle vier Formate ohne Pro-Format-Neukonfiguration. Ein Gemma 4 27B, das in Cline Tool-Calls zuverlässig durchführt, führt in Goose+MCP und Continue.dev Agent zuverlässig Tool-Calls durch.',
+          '**Was getestet wurde:** Cline und Goose+MCP. Die Ergebnisse lassen sich nicht automatisch auf OpenAI-Tools-Clients oder Aider übertragen; prüfen Sie diese Formate mit eigenen Aufgaben.',
           '**Die Auswirkung:** wählen Sie das Format, das zu Ihrem Harness passt, nicht zu Ihrem Modell. Das Modell ist die lasttragende Variable.',
-          '**Die Ausnahme:** Qwen3-Coders SEARCH/REPLACE-Block Einhaltung (Aider-Format) ist etwas besser als Qwen3s, weil das Code-Finetuning Diff-Treue betont. Marginal — Qwen3 32B ist in Aider auch in Ordnung.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Wählen Sie das Format, das Ihr Harness nativ unterstützt, nicht das Format, das gut benchmarkt. Die fünf zuverlässigen Modelle oben sind über alle vier Formate portabel; die Harness-UX (Pro-Schritt-Genehmigung, Audit-Trail, IDE-Integration) ist ein größerer Treiber für echte Weltsicherheit als Format-Wahl.',
+            text: 'Wählen Sie das Format, das Ihr Harness nativ unterstützt. Auch die Harness-UX (Genehmigung pro Schritt, Audit-Trail, IDE-Integration) zählt stark für den Erfolg in der Praxis.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-de.webp',
-        imageCaption: 'Vier Tool-Call-Formate verglichen: OpenAI JSON (Schema-validiert), Cline XML (sehr streng), MCP JSON-RPC 2.0 (Ecosystem-Standard), Aider SEARCH/REPLACE (exakt musterabgeglichen) — alle fünf Benchmark-Modelle verarbeiten alle vier Formate.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -830,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Model Context Protocol Specification](https://modelcontextprotocol.io/) — JSON-RPC-Schema, Transport und Lifecycle-Definitionen, die im Test-Harness verwendet werden.',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — öffentliches Function-Calling-Benchmark; nützliches direktionales Signal, nicht MCP-äquivalent.',
           '[Ollama Model Library](https://ollama.com/library) — Modellverfügbarkeit, Tool-Call-Support-Flaggen, oben referenzierte Quantisierungsstufen.',
-          '[modelcontextprotocol/servers GitHub repository](https://github.com/modelcontextprotocol/servers) — referenzielle Dateisystem-, sqlite-, postgres-, Puppeteer- und GitHub-Server, die im Test-Set verwendet werden.',
+          '[modelcontextprotocol/servers GitHub repository](https://github.com/modelcontextprotocol/servers) — referenzielle Dateisystem-, sqlite-, postgres-, Puppeteer- und GitHub-Server, die im Test-Set verwendet werden. Die sqlite-, puppeteer- und github-Server sind inzwischen [archiviert](https://github.com/modelcontextprotocol/servers-archived).',
           '[Hugging Face model cards for Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — offizielle Tool-Call-Training-Dokumentation pro Modell.',
           '[Ollama-Dokumentation zu Tool Calling](https://docs.ollama.com/capabilities/tool-calling) — Feld `tools`, parallele Aufrufe und Streaming; gelesen am 23. Dezember 2026.',
           '[llama.cpp-Dokument zu Function Calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, native Handler und die KV-Cache-Warnung; gelesen am 23. Dezember 2026.',
@@ -909,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist das beste kleine lokale Modell für Tool Calling?',
-            a: 'Gemma 4 27B ist die beste kleine Wahl, die zuverlässig bleibt: ca. 95 % wohlgeformte Aufrufe bei ~16 GB VRAM (Q4_K_M). Es passt in 24 GB VRAM oder 32 GB Unified Memory. Qwen3-Coder 30B (~18 GB) ist die Wahl für codenahe Tools. Darunter eignet sich Llama 3.2 3B (4–8 GB VRAM) für Triage und Klassifikation mit einem einzelnen Tool, nicht für mehrstufige Pläne; Modelle unter 7B erzeugen in unseren Tests fehlerhafte Aufrufe. Starten Sie auf einem 16-GB-Rechner mit Gemma 4 27B in Q4_K_M und wechseln Sie erst dann zu einem größeren Modell, wenn verkettete Aufrufe scheitern.',
+            a: 'Gemma 4 27B ist die beste kleine Wahl, die zuverlässig bleibt: ca. 95 % wohlgeformte Aufrufe bei ~16 GB VRAM (Q4_K_M). Es passt in 24 GB VRAM oder 32 GB Unified Memory. Qwen3-Coder 30B (~18 GB) ist die Wahl für codenahe Tools. Darunter eignet sich Llama 3.2 3B (4–8 GB VRAM) für Triage und Klassifikation mit einem einzelnen Tool, nicht für mehrstufige Pläne; Modelle unter 7B erzeugen in unseren Tests fehlerhafte Aufrufe. Auf einem 16-GB-Rechner probieren Sie ein kleineres Modell wie Gemma 4 12B (etwa 8 GB in Q4_K_M bei Ollama), das nicht Teil dieses Tests war.',
           },
           {
             q: 'Wie teste ich die Tool-Calling-Genauigkeit eines lokalen LLM?',
@@ -935,7 +929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Ollama mit Datenbanken und APIs über MCP verbinden: Lokales Agent-Setup 2026](/de/power-local-llm/local-ai-agents-with-mcp) — praktische Implementierung; die Protokoll-Schicht, in die die Modelle oben Tool-Calls durchführen.',
           '[Lokale KI-Agenten in 2026: Was eigentlich funktioniert (Und was noch nicht)](/de/power-local-llm/autonomous-local-agents-actually-work) — Breiterer Kontext; wie Tool-Call-Zuverlässigkeit sich über Agent-Loop-Schritte zusammensetzt.',
-          '[Continue.dev vs Cline vs Aider: Bester lokaler Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — angrenzender Harness-Vergleich für das Code-orientierte Ende des Agent-Spektrums.',
+          '[Continue.dev vs Cline vs Aider: Bester lokaler Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.dev wurde eingestellt; letzte Version 2.0.0, Juni 2026) — angrenzender Harness-Vergleich für das Code-orientierte Ende des Agent-Spektrums.',
           '[GitHub Copilot durch einen lokalen LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm) — angewendeter Use-Case für die Coding-Tool-Call-Modelle oben.',
           '[Top Open-Source-Modelle in Ollama](/de/local-llms/top-open-source-models-ollama) — breitere Modell-Autorität für die Open-Weight-Landschaft.',
           '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — Quantisierungs-Theorie; warum Q4_K_M die Produktionsuntergrenze für Tool-Call-Workloads ist.',
@@ -978,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'Développeurs construisant des agents locaux avec MCP, Cline, Continue.dev ou des orchestrations personnalisées qui ont besoin d\'un modèle Tool Calling fiable sur les flux de travail système de fichiers, base de données, navigateur et GitHub.',
+      'Développeurs construisant des agents locaux avec MCP, Cline ou des orchestrations personnalisées qui ont besoin d\'un modèle Tool Calling fiable sur les flux de travail système de fichiers, base de données, navigateur et GitHub.',
     readTime: '12 min de lecture',
     educationalLevel: 'Advanced',
     primaryTerm: 'modèle Tool Calling local',
@@ -1002,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tous les cinq modèles fiables émettent du JSON d\'appel de fonction bien formé, gèrent les appels parallèles et survivent à la validation de schéma stricte dans les clients MCP.',
           'Les modèles en dessous de 7B et les modèles polyvalents sans entraînement Tool Call émettent des appels mal formés — l\'erreur est le modèle, pas le harness.',
           'Quantification : Q4_K_M est le plancher de production sur les cinq modèles. Q3 et en dessous dégradent la fiabilité du Tool Call avant la qualité du chat.',
-          'La portabilité de format est élevée — le même modèle gère les outils OpenAI, le XML de Cline, le JSON-RPC MCP et les blocs diff d\'Aider sans reconfiguration.',
+          'Formats : le test couvrait le XML de Cline et les appels MCP ; les outils OpenAI et les blocs diff d’Aider n’ont pas été testés.',
           'La fiabilité du monde réel est taux-d\'appels-bien-formés × taux-de-sélection-correcte-d\'outil × taux-d\'arguments-corrects. Les chiffres 90%+ se composent ; attendez-vous à 80–90 % end-to-end sur les flux de travail réels multi-étapes.',
         ],
         updatedDate: '2026-12-23',
@@ -1095,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Le test a maintenu le harness constant et n\'a varié que le modèle.** Même client MCP, mêmes serveurs, mêmes prompts — les défaillances reviennent au modèle, pas au runtime.',
         items: [
           '**Setup :** Cline 3.x dans VS Code (le validateur Tool Call le plus strict que nous avons testé) plus Goose+MCP pour le côté headless. Backend Ollama 0.5+ servant chaque modèle à Q4_K_M sauf indication contraire.',
-          '**Serveurs :** les quatre serveurs MCP de référence — `système de fichiers` (lire/écrire un répertoire en sandbox), `sqlite` (lecture seule par défaut, rôle d\'écriture pour tâches spécifiques), `puppeteer` (navigateur headless), `GitHub` (gestion PR et problèmes avec PAT à granularité fine). Mêmes versions de serveur sur tous les modèles.',
+          '**Serveurs :** les quatre serveurs MCP de référence — `système de fichiers` (lire/écrire un répertoire en sandbox), `sqlite` (lecture seule par défaut, rôle d\'écriture pour tâches spécifiques), `puppeteer` (navigateur headless), `GitHub` (gestion PR et problèmes avec PAT à granularité fine). Mêmes versions de serveur sur tous les modèles. Les serveurs sqlite, puppeteer et github sont désormais [archivés](https://github.com/modelcontextprotocol/servers-archived).',
           '**Ensemble de prompts :** 50 prompts de tâche par serveur, répétés 3 fois par modèle = 600 appels notés par modèle sur 4 serveurs (~3 000 au total sur les 5 modèles). Les prompts couvrent les tâches single-outil ("lire ce fichier"), les plans multi-étapes ("trouver les références à X dans le repo"), et les appels parallèles ("lister ces 3 répertoires").',
           '**Notation :** quatre signaux par appel. **Bien formé** — l\'appel analyse correctement par rapport au schéma d\'outil. **Sélection correcte** — le bon outil a été choisi pour la tâche. **Arguments corrects** — les valeurs d\'argument correspondent à ce que la tâche a exigé. **Succès d\'exécution** — l\'appel a produit le résultat attendu.',
           '**Matériel :** MacBook Pro Apple M5 Max 64 GB pour les petits modèles (jusqu\'à GLM-4.7 32B) ; NVIDIA L40S 48 GB et 2× RTX 3090 24 GB pour Llama 3.3 70B. Tous les modèles maintenus à des débits de jetons utilisables (≥10 tokens/s) donc la latence n\'était pas le mode de défaillance.',
@@ -1182,7 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Points forts :** taux d\'appel bien formé le plus élevé sur outils MCP code (~96 %), fort sur tâches d\'agent multi-fichiers, VRAM inférieur aux autres picks 32B (~18 GB à Q4_K_M).',
           '**Mode de défaillance :** plus faible sur serveurs non-code. Fiabilité sqlite et puppeteer baisse par rapport à Gemma 4 — Qwen3-Coder traite les requêtes de base de données et les actions de navigateur moins idiomatiquement que les modèles polyvalents.',
           '**Quantification recommandée :** Q4_K_M. Q5_K_M est le petit pas vers le haut si vous voulez raisonnement code plus aiguisé.',
-          '**Où l\'utiliser :** agents de codage Cline + Continue.dev, refactors de repo, débogage explorateur de bug. Appariez avec Gemma 4 si votre agent touche aussi serveurs non-code.',
+          '**Où l\'utiliser :** agents de codage Cline, refactors de repo, débogage explorateur de bug. Appariez avec Gemma 4 si votre agent touche aussi serveurs non-code.',
         ],
       },
       llama33: {
@@ -1212,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modèles sous-7B.** Llama 3.2 1B, Llama 3.2 3B, Phi-3 Mini, Gemma 2 2B — tous émettent des appels d\'outils mal formés au-delà des tâches triviales single-step. Acceptable pour la classification de triage ("c\'est cet e-mail un support client / ventes / spam") où la sortie est un court string ; pas acceptable pour plans multi-étapes.',
           '**Modèles polyvalents sans entraînement Tool Call.** La plupart des modèles de chat 7B–13B génériques sans finetunes Tool Call explicites paraphrasent les appels d\'outils en prose, désappareillent les schémas d\'arguments ou inventent des outils qui n\'existent pas. La classe de modèle est l\'échec, pas la taille.',
           '**Versions fortement quantisées des modèles fiables.** Q3, Q2 et IQ-quants dégradent la fiabilité du Tool Call avant de dégrader la qualité du chat. Un Q3 Gemma 4 27B est un pire Tool Caller qu\'un Q4 Qwen3 32B même s\'il benchmarke comparablement sur qualité de chat. Adaptez la quantification à la charge de travail — Q4_K_M est le plancher de production.',
-          '**Symptômes quand vous essayez quand même :** XML mal formé dans Cline (blocs d\'appel d\'outil que le parser ne peut pas extraire), blocs SEARCH/REPLACE paraphrasés dans Aider, code clôturé qui ne match pas le fichier ouvert dans Continue.dev, et boucles d\'agent stagnantes où le modèle propose le même appel deux fois de suite. Aucun de ceux-ci ne sont des bugs harness — basculer harness surface les mêmes défaillances en formes différentes.',
+          '**Symptômes quand vous essayez quand même :** XML mal formé dans Cline (blocs d\'appel d\'outil que le parser ne peut pas extraire), blocs SEARCH/REPLACE paraphrasés dans Aider, code clôturé qui ne match pas le fichier ouvert, et boucles d\'agent stagnantes où le modèle propose le même appel deux fois de suite. Aucun de ceux-ci ne sont des bugs harness — basculer harness surface les mêmes défaillances en formes différentes.',
         ],
         callouts: [
           {
@@ -1227,27 +1221,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'Formats Tool Call : Même compétence, format fil différent',
         content:
-          '**Le même modèle gère tous les quatre formats.** Le choix de format est une décision harness/protocole, pas une décision modèle.',
+          '**Le choix du format relève du harness et du protocole.** Le test a utilisé les blocs XML de Cline et MCP (via Goose) ; les outils JSON d’OpenAI et les blocs SEARCH/REPLACE d’Aider n’en faisaient pas partie.',
         columns: ['Format', 'Où on le voit', 'Strict ?', 'Indulgence sur sortie mal formée'],
         rows: [
-          { 'Format': 'Outils OpenAI (JSON)', 'Où on le voit': 'API OpenAI, Continue.dev Agent', 'Strict ?': 'Validé par schéma', 'Indulgence sur sortie mal formée': 'Erreur de surface, modèle réessaie' },
+          { 'Format': 'Outils OpenAI (JSON)', 'Où on le voit': 'API OpenAI', 'Strict ?': 'Validé par schéma', 'Indulgence sur sortie mal formée': 'Erreur de surface, modèle réessaie' },
           { 'Format': 'Blocs d\'outil XML Cline', 'Où on le voit': 'Extension Cline VS Code', 'Strict ?': 'Très strict', 'Indulgence sur sortie mal formée': 'Boucle stagne ; petits modèles souffrent ici en premier' },
-          { 'Format': 'MCP JSON-RPC 2.0', 'Où on le voit': 'Goose, Cline, Continue.dev, LM Studio', 'Strict ?': 'Validé par schéma', 'Indulgence sur sortie mal formée': 'Erreur de surface, modèle réessaie ; le format fil vers lequel l\'écosystème converge' },
+          { 'Format': 'MCP JSON-RPC 2.0', 'Où on le voit': 'Goose, Cline, LM Studio', 'Strict ?': 'Validé par schéma', 'Indulgence sur sortie mal formée': 'Erreur de surface, modèle réessaie ; le format fil vers lequel l\'écosystème converge' },
           { 'Format': 'Blocs SEARCH/REPLACE Aider', 'Où on le voit': 'CLI Aider', 'Strict ?': 'Motif-matché verbatim', 'Indulgence sur sortie mal formée': 'Rejeter et réessayer ; petits modèles paraphrasent le bloc SEARCH et échouent' },
         ],
         items: [
-          '**La réclamation de portabilité de format :** tous les cinq modèles fiables ci-dessus gèrent les quatre formats sans reconfiguration par-format. Un Gemma 4 27B qui exécute fiablement Tool Call dans blocs d\'outils Cline exécute fiablement Tool Call dans Goose+MCP et Continue.dev Agent.',
+          '**Ce qui a été testé :** Cline et Goose+MCP. Les résultats ne se transposent pas automatiquement aux clients OpenAI tools ni à Aider ; vérifiez ces formats avec vos propres tâches.',
           '**L\'implication :** choisissez le format que votre harness supporte nativement, pas le modèle. Le modèle est la variable porteuse de charge.',
-          '**L\'exception :** l\'adhérence blocs SEARCH/REPLACE Qwen3-Coder (format Aider) est légèrement meilleure que celle de Qwen3 parce que le code-finetuning accentue la fidélité diff. Marginal — Qwen3 32B est fin dans Aider aussi.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Choisissez le format que votre harness supporte nativement, pas le format qui benchmarke bien. Les cinq modèles fiables ci-dessus passent sur les quatre formats ; l\'UX harness (approbation par étape, piste d\'audit, intégration IDE) est un plus grand moteur de succès du monde réel que choix de format.',
+            text: 'Choisissez le format que votre harness prend en charge nativement. L’UX du harness (approbation par étape, piste d’audit, intégration IDE) compte aussi beaucoup en pratique.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-fr.webp',
-        imageCaption: 'Quatre formats de tool calling comparés : OpenAI JSON (validé par schéma), Cline XML (très strict), MCP JSON-RPC 2.0 (standard de l\'écosystème), Aider SEARCH/REPLACE (correspondance mot pour mot) — les cinq modèles gèrent les quatre formats.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -1301,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Spécification du protocole contexte modèle](https://modelcontextprotocol.io/) — Définitions JSON-RPC schéma, transport et lifecycle utilisées dans harness de test.',
           '[Leaderboard Berkeley Function Calling (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — Benchmark function-calling public ; signal directional utile, non MCP-équivalent.',
           '[Bibliothèque modèle Ollama](https://ollama.com/library) — Disponibilité modèle, drapeaux support Tool Call, niveaux quantification référencés ci-dessus.',
-          '[Dépôt GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Système fichiers référence, sqlite, postgres, puppeteer et serveurs GitHub utilisés dans ensemble de tests.',
+          '[Dépôt GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Système fichiers référence, sqlite, postgres, puppeteer et serveurs GitHub utilisés dans ensemble de tests. Les serveurs sqlite, puppeteer et github sont désormais [archivés](https://github.com/modelcontextprotocol/servers-archived).',
           '[Cartes modèle Hugging Face pour Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — Documentation d\'entraînement Tool Call officielle par modèle.',
           '[Documentation Ollama sur le tool calling](https://docs.ollama.com/capabilities/tool-calling) — champ `tools`, appels parallèles et streaming ; lu le 23 décembre 2026.',
           '[Document llama.cpp sur le function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, gestionnaires natifs et avertissement sur le cache KV ; lu le 23 décembre 2026.',
@@ -1370,7 +1361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel est le meilleur petit modèle local pour le tool calling ?',
-            a: 'Gemma 4 27B est le meilleur petit choix qui reste fiable : environ 95 % d\'appels bien formés pour ~16 GB de VRAM (Q4_K_M), soit 24 GB de VRAM ou 32 GB de mémoire unifiée. Qwen3-Coder 30B (~18 GB) convient aux outils orientés code. En dessous, Llama 3.2 3B (4–8 GB de VRAM) suffit pour le tri et la classification avec un seul outil, pas pour des plans en plusieurs étapes ; dans nos tests, les modèles de moins de 7B produisent des appels mal formés. Sur une machine de 16 GB, commencez par Gemma 4 27B en Q4_K_M et ne passez à un modèle plus grand que si les appels enchaînés échouent.',
+            a: 'Gemma 4 27B est le meilleur petit choix qui reste fiable : environ 95 % d\'appels bien formés pour ~16 GB de VRAM (Q4_K_M), soit 24 GB de VRAM ou 32 GB de mémoire unifiée. Qwen3-Coder 30B (~18 GB) convient aux outils orientés code. En dessous, Llama 3.2 3B (4–8 GB de VRAM) suffit pour le tri et la classification avec un seul outil, pas pour des plans en plusieurs étapes ; dans nos tests, les modèles de moins de 7B produisent des appels mal formés. Sur une machine de 16 Go, essayez un modèle plus petit comme Gemma 4 12B (environ 8 Go en Q4_K_M dans Ollama), qui ne faisait pas partie de ce test.',
           },
           {
             q: 'Comment mesurer la précision du tool calling d\'un LLM local ?',
@@ -1396,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Connecter Ollama aux bases de données et APIs avec MCP : Configuration agent local 2026](/fr/power-local-llm/local-ai-agents-with-mcp) — implémentation pratique ; la couche protocole dans laquelle les modèles ci-dessus exécutent Tool Calls.',
           '[Agents AI locaux en 2026 : Qu\'est-ce qui fonctionne vraiment (Et ce qui ne fonctionne toujours pas)](/fr/power-local-llm/autonomous-local-agents-actually-work) — contexte plus large ; comment fiabilité Tool Call se compose sur étapes boucle agent.',
-          '[Continue.dev vs Cline vs Aider : Meilleur agent de codage local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — comparaison harness adjointe pour l\'extrémité orientée code du spectre d\'agent.',
+          '[Continue.dev vs Cline vs Aider : Meilleur agent de codage local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.dev est abandonné; dernière version 2.0.0, juin 2026) — comparaison harness adjointe pour l\'extrémité orientée code du spectre d\'agent.',
           '[Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm) — cas d\'usage appliqué pour modèles Tool Call de codage ci-dessus.',
           '[Meilleurs modèles open-source dans Ollama](/fr/local-llms/top-open-source-models-ollama) — autorité modèle plus large pour le paysage open-weight.',
           '[Quantification LLM expliquée](/fr/local-llms/llm-quantization-explained) — théorie quantification ; pourquoi Q4_K_M est plancher de production pour charges de travail Tool Call.',
@@ -1439,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'MCP、Cline、Continue.dev、またはカスタムオーケストレーションを使用してローカルエージェントを構築する開発者で、ファイルシステム、データベース、ブラウザ、GitHubワークフロー全体で信頼できるツール呼び出しモデルが必要な開発者。',
+      'MCP、Cline、またはカスタムオーケストレーションを使用してローカルエージェントを構築する開発者で、ファイルシステム、データベース、ブラウザ、GitHubワークフロー全体で信頼できるツール呼び出しモデルが必要な開発者。',
     readTime: '12分で読める',
     educationalLevel: 'Advanced',
     primaryTerm: 'ローカルツール呼び出しモデル',
@@ -1463,7 +1454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '5つの信頼できるモデルすべてが、正しく形成されたJSON関数呼び出しを発行し、並列呼び出しを処理し、MCPクライアント内での厳密なスキーマ検証を生き残ります。',
           '7B以下のモデルと明示的なツール呼び出しトレーニングのない汎用モデルは、不正な形式の呼び出しを発行します — エラーはハーネスではなく、モデルです。',
           '量子化: Q4_K_Mはすべての5つのモデル全体で本番フロアです。Q3以下は、チャット品質を低下させる前にツール呼び出しの信頼性を低下させます。',
-          'フォーマットの移植性は高いです — 同じモデルがOpenAIツール、ClineのXML、MCPのJSON-RPC、AiderのDiffブロックを処理します。',
+          '形式：テスト対象はClineのXMLとMCP呼び出しで、OpenAI toolsとAiderのdiffブロックはテストしていません。',
           '実世界の信頼性は、正しく形成されたレート × 正しいツール選択レート × 正しい引数レートです。90%+のヘッドラインはコンパイルされます。マルチステップの実際のワークフロー全体で80–90%エンドツーエンドを期待してください。',
         ],
         updatedDate: '2026-12-23',
@@ -1556,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**テストはハーネスを一定に保ち、モデルのみを変更しました。** 同じMCPクライアント、同じサーバー、同じプロンプト — 障害はランタイムではなく、モデルに起因します。',
         items: [
           '**セットアップ :** VS Code内のCline 3.x(テストした最も厳密なツール呼び出し検証器)とヘッドレス側のGoose+MCP。バックエンドOllama 0.5 +は、特に指定されない限り、各モデルをQ4_K_Mで処理します。',
-          '**サーバー :** 4つの参照MCPサーバー — `ファイルシステム`(サンドボックスディレクトリを読み書き)、`sqlite`(デフォルトでは読み取り専用、特定のタスク用)、`puppeteer`(ヘッドレスブラウザ)、`GitHub`(PAT付きPR・問題管理)。すべてのモデル実行でサーバーバージョンを同じにします。',
+          '**サーバー :** 4つの参照MCPサーバー — `ファイルシステム`(サンドボックスディレクトリを読み書き)、`sqlite`(デフォルトでは読み取り専用、特定のタスク用)、`puppeteer`(ヘッドレスブラウザ)、`GitHub`(PAT付きPR・問題管理)。すべてのモデル実行でサーバーバージョンを同じにします。 sqlite、puppeteer、githubの各サーバーは現在[アーカイブ済み](https://github.com/modelcontextprotocol/servers-archived)です。',
           '**プロンプトセット :** サーバーあたり50タスクプロンプト、モデルあたり3回繰り返し = 4サーバー全体でモデルあたり600件の採点済み呼び出し(5モデル合計で約3,000件)。プロンプトは単一ツールタスク、マルチステッププラン、並列呼び出しをカバーします。',
           '**グレーディング :** ツール呼び出しあたり4つのシグナル。正しく形成された、正しい選択、正しい引数、実行成功。',
           'ハードウェア: 小型モデルにはApple M5 Max 64GB MacBook Proを使用。NVIDIA L40S 48GBと2×RTX 3090 24GBはLlama 3.3 70B向けです。すべてが使用可能なトークンレート(≥10トークン/秒)で維持されました。',
@@ -1643,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '強み: コードMCPツール(~96%)の最高のwell-formed呼び出しレート、マルチファイルエージェントタスク上で強い、他の32Bピックより低いVRAM(~18GB at Q4_K_M)。',
           '障害モード: コード以外のサーバーでより弱い。SqliteとPuppeteerの信頼性はGemma 4と比較して下がります — Qwen3-Coderは汎用モデルほど慣用的にデータベースクエリとブラウザアクションを処理します。',
           '推奨量子化: Q4_K_M。Q5_K_Mは、あなたがより鮮明なコード推論を望む場合の小さな手順です。',
-          '使用場所: Cline + Continue.devコーディングエージェント、リポジトリリファクタリング、探索的なバグデバッグ。エージェントがコード以外のサーバーにも触れている場合は、Gemma 4とペアにしてください。',
+          '使用場所: Clineコーディングエージェント、リポジトリリファクタリング、探索的なバグデバッグ。エージェントがコード以外のサーバーにも触れている場合は、Gemma 4とペアにしてください。',
         ],
       },
       llama33: {
@@ -1673,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sub-7Bモデル。** Llama 3.2 1B、Llama 3.2 3B、Phi-3 Mini、Gemma 2 2B — すべてが自明な単一ステップタスクを超えて不正な形式のツール呼び出しを発行します。トリアージ分類に受け入れ可能(出力は短い文字列); マルチステッププランには不可。',
           '**明示的なツール呼び出しトレーニングのない汎用モデル。** ほとんどの一般的な7B–13B チャットモデルは、ツール呼び出しを散文にパラフレーズし、引数スキーマを不正適合させ、存在しないツールを発明します。モデルクラスはエラー; サイズではなく。',
           '**信頼できるモデルの重く量子化されたバージョン。** Q3、Q2、IQ-quantsはツール呼び出し信頼性をチャット品質より前に低下させます。Q3 Gemma 4 27BはQ4 Qwen3 32Bより悪いツール呼び出し機です。',
-          '**症状。** Clineの不正なXML、Aiderの言い換えられたSEARCH/REPLACEブロック、Continue.devの開いたファイルと一致しないフェンシングコード、そして同じ呼び出しを2回連続で提案しているモデルを持つ停滞したエージェントループ。どれもハーネスバグではなく、ハーネスを切り替えるとハーネスのさまざまな形で同じ障害が表示されます。',
+          '**症状。** Clineの不正なXML、Aiderの言い換えられたSEARCH/REPLACEブロック、開いたファイルと一致しないフェンシングコード、そして同じ呼び出しを2回連続で提案しているモデルを持つ停滞したエージェントループ。どれもハーネスバグではなく、ハーネスを切り替えるとハーネスのさまざまな形で同じ障害が表示されます。',
         ],
         callouts: [
           {
@@ -1688,27 +1679,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'ツール呼び出し形式: 同じスキル、異なるワイヤフォーマット',
         content:
-          '**同じモデルが4つの形式をすべて処理します。** 形式の選択はハーネス/プロトコル決定であり、モデル決定ではありません。',
+          '**形式の選択はハーネスとプロトコルの問題です。** テストで使ったのはClineのXMLツールブロックとMCP（Goose経由）で、OpenAIのJSONツールとAiderのSEARCH/REPLACEブロックは対象外です。',
         columns: ['形式', 'どこで見えるか', 'きつい?', '不正な出力への寛容さ'],
         rows: [
-          { '形式': 'OpenAIツール(JSON)', 'どこで見えるか': 'OpenAI API、Continue.dev Agent', 'きつい?': 'スキーマ検証', '不正な出力への寛容さ': 'エラーを表面化; モデルが再試行' },
+          { '形式': 'OpenAIツール(JSON)', 'どこで見えるか': 'OpenAI API', 'きつい?': 'スキーマ検証', '不正な出力への寛容さ': 'エラーを表面化; モデルが再試行' },
           { '形式': 'Cline XMLツールブロック', 'どこで見えるか': 'Cline VS Code拡張機能', 'きつい?': '非常にきつい', '不正な出力への寛容さ': 'ループ停止; 小さいモデルはここで最初に苦しむ' },
-          { '形式': 'MCP JSON-RPC 2.0', 'どこで見えるか': 'Goose、Cline、Continue.dev、LM Studio', 'きつい?': 'スキーマ検証', '不正な出力への寛容さ': 'エラーを表面化; モデルが再試行; エコシステムが収束するワイヤフォーマット' },
+          { '形式': 'MCP JSON-RPC 2.0', 'どこで見えるか': 'Goose、Cline、LM Studio', 'きつい?': 'スキーマ検証', '不正な出力への寛容さ': 'エラーを表面化; モデルが再試行; エコシステムが収束するワイヤフォーマット' },
           { '形式': 'Aider SEARCH/REPLACEブロック', 'どこで見えるか': 'Aider CLI', 'きつい?': 'パターン一致、逐語的', '不正な出力への寛容さ': '拒否して再試行; 小さいモデルはSEARCHブロックをパラフレーズし、失敗' },
         ],
         items: [
-          '形式移植性クレーム: 5つの信頼できるモデルすべてが、形式ごとの再構成なしで4つの形式を処理します。',
+          'テストした範囲：ClineとGoose+MCP。結果はOpenAI tools対応クライアントやAiderにそのまま当てはまるとは限らないため、ご自身のタスクで確認してください。',
           '意味: ハーネスがサポートする形式を選択する; モデルは負荷は軸変数です。',
-          '例外: Qwen3-Coderのサーチ/交換ブロック準拠はQwen3より少し良いです。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'ハーネスがネイティブにサポートする形式を選択; ベンチマークする形式ではなく。5つの信頼できるモデルは4つの形式全体にポート; ハーネスUX(ステップごとの承認、監査トレイル、IDE統合)は形式の選択より実世界の成功の大きな運転手です。',
+            text: 'ハーネスがネイティブに対応する形式を選んでください。ハーネスの使い勝手（ステップごとの承認、監査ログ、IDE統合）も実運用の成否に大きく影響します。',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-ja.webp',
-        imageCaption: '4つのツールコールフォーマットを比較：OpenAI JSON（スキーマ検証済み）、Cline XML（非常に厳格、最初に失敗が現れる）、MCP JSON-RPC 2.0（エコシステム標準、スキーマ検証）、Aider SEARCH/REPLACE（逐語一致マッチング）— 5つのベンチマークモデルすべてが4つのフォーマットに対応。',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -1762,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[モデルコンテキストプロトコル仕様](https://modelcontextprotocol.io/) — JSON-RPCスキーマ、トランスポート、テストハーネスで使用されるライフサイクル定義。',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — 公開関数呼び出しベンチマーク; 有用な方向信号、MCP相当ではなく。',
           '[Ollama Model Library](https://ollama.com/library) — モデル可用性、ツール呼び出しサポートフラグ、上記の量子化レベル。',
-          '[modelcontextprotocol/servers GitHub Repository](https://github.com/modelcontextprotocol/servers) — テストセットで使用される参照ファイルシステム、sqlite、postgres、puppeteer、githubサーバー。',
+          '[modelcontextprotocol/servers GitHub Repository](https://github.com/modelcontextprotocol/servers) — テストセットで使用される参照ファイルシステム、sqlite、postgres、puppeteer、githubサーバー。 sqlite、puppeteer、githubの各サーバーは現在[アーカイブ済み](https://github.com/modelcontextprotocol/servers-archived)です。',
           '[Hugging Face モデルカード Gemma 4、GLM-4.7、Qwen3、Qwen3-Coder、Llama 3.3向け](https://huggingface.co/) — 公式ツール呼び出しトレーニングドキュメント。',
           '[Ollamaのツール呼び出しドキュメント](https://docs.ollama.com/capabilities/tool-calling) — `tools`フィールド、並列呼び出し、ストリーミング（2026年12月23日に読み取り）。',
           '[llama.cppのfunction callingドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`、ネイティブハンドラ、KVキャッシュの警告（2026年12月23日に読み取り）。',
@@ -1831,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ツール呼び出しに最適な小型ローカルモデルはどれですか？',
-            a: '信頼性を保てる小型モデルの最有力は Gemma 4 27B です。Q4_K_M で VRAM 約16 GB、整形式の呼び出し率は約95%で、24 GB の VRAM または 32 GB のユニファイドメモリに収まります。コード系ツールには Qwen3-Coder 30B（約18 GB）が向いています。それより小さい Llama 3.2 3B（VRAM 4〜8 GB）は、単一ツールのトリアージや分類には使えますが、複数ステップの計画には不十分です。今回のテストでは 7B 未満のモデルは不正な形式の呼び出しを出力しました。16 GB のマシンではまず Gemma 4 27B（Q4_K_M）を試し、連鎖呼び出しが失敗する場合のみ大きなモデルに移行してください。',
+            a: '信頼性を保てる小型モデルの最有力は Gemma 4 27B です。Q4_K_M で VRAM 約16 GB、整形式の呼び出し率は約95%で、24 GB の VRAM または 32 GB のユニファイドメモリに収まります。コード系ツールには Qwen3-Coder 30B（約18 GB）が向いています。それより小さい Llama 3.2 3B（VRAM 4〜8 GB）は、単一ツールのトリアージや分類には使えますが、複数ステップの計画には不十分です。今回のテストでは 7B 未満のモデルは不正な形式の呼び出しを出力しました。16 GBのマシンでは、Gemma 4 12B（OllamaのQ4_K_Mで約8 GB）のような小さいモデルを試してください。このモデルは今回のテスト対象外です。',
           },
           {
             q: 'ローカルLLMのツール呼び出し精度はどう測定しますか？',
@@ -1857,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[OllamaをMCPで使用して、データベースと APIをローカル Agent設定2026に接続](/ja/power-local-llm/local-ai-agents-with-mcp) — 実践実装; 上記のモデルがツール呼び出しをするプロトコルレイヤー。',
           '[2026年のローカルAIエージェント: 実際に機能するもの(そして依然として失敗するもの)](/ja/power-local-llm/autonomous-local-agents-actually-work) — より広いコンテキスト; ツール呼び出し信頼性がエージェントループステップ全体で構成される方法。',
-          '[Continue.dev vs Cline vs Aider: ベストローカルコーディングAgent2026](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 隣接ハーネス比較。',
+          '[Continue.dev vs Cline vs Aider: ベストローカルコーディングAgent2026](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.devは開発を終了しています、最終版2.0.0、2026年6月) — 隣接ハーネス比較。',
           '[GitHub Copilotをローカル LLMに置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm) — 上記のツール呼び出しモデルの適用ユースケース。',
           '[Ollamaのトップオープンソースモデル](/ja/local-llms/top-open-source-models-ollama) — より広いモデル権限。',
           '[LLM量子化説明](/ja/local-llms/llm-quantization-explained) — 量子化理論; Q4_K_Mがツール呼び出しワークロードの本番フロアの理由。',
@@ -1900,7 +1888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      '使用MCP、Cline、Continue.dev或自定义编排构建本地代理的开发者，需要一个在文件系统、数据库、浏览器和GitHub工作流中可靠的工具调用模型。',
+      '使用MCP、Cline或自定义编排构建本地代理的开发者，需要一个在文件系统、数据库、浏览器和GitHub工作流中可靠的工具调用模型。',
     readTime: '阅读约12分钟',
     educationalLevel: 'Advanced',
     primaryTerm: '本地工具调用模型',
@@ -1924,7 +1912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '所有5个可靠模型都发出格式良好的函数调用JSON，处理并行调用，并在MCP客户端中通过严格的模式验证。',
           '7B以下的模型和没有工具调用训练的通用模型都发出格式错误的调用——错误源于模型，不是框架。',
           '量化：Q4_K_M是所有5个模型的生产下限。Q3及以下在降低聊天质量之前会降低工具调用可靠性。',
-          '格式可移植性很高——相同模型处理OpenAI工具、Cline的XML、MCP的JSON-RPC和Aider的Diff块，无需重新配置。',
+          '格式：测试覆盖 Cline 的 XML 和 MCP 调用；未测试 OpenAI tools 和 Aider 的 diff 块。',
           '实际可靠性 = 格式良好的速率 × 正确工具选择速率 × 正确参数速率。90%+的头条数复合；期望多步实际工作流中80-90%的端到端。',
         ],
         updatedDate: '2026-12-23',
@@ -2017,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**测试保持工具框架恒定，仅改变模型。** 相同的MCP客户端、相同的服务器、相同的提示——失败归因于模型，不是运行时。',
         items: [
           '**设置：** VS Code中的Cline 3.x（我们测试过的最严格的工具调用验证器）以及无头端的Goose+MCP。后端Ollama 0.5+在Q4_K_M下处理每个模型，除非另有说明。',
-          '**服务器：** 4个参考MCP服务器——`文件系统`（读/写沙箱目录）、`sqlite`（默认只读，特定任务的写角色）、`puppeteer`（无头浏览器）、`github`（带细粒度PAT的PR和问题管理）。所有模型运行的服务器版本相同。',
+          '**服务器：** 4个参考MCP服务器——`文件系统`（读/写沙箱目录）、`sqlite`（默认只读，特定任务的写角色）、`puppeteer`（无头浏览器）、`github`（带细粒度PAT的PR和问题管理）。所有模型运行的服务器版本相同。 sqlite、puppeteer 和 github 服务器现已[归档](https://github.com/modelcontextprotocol/servers-archived)。',
           '**提示集：** 每个服务器50个任务提示，每个模型重复3次 = 跨4个服务器每个模型600个评分调用（~3000跨5个模型）。提示涵盖单工具任务、多步计划和并行调用。',
           '**评分：** 每个调用4个信号。格式良好、正确选择、正确参数、执行成功。',
           '**硬件：** 较小模型用Apple M5 Max 64GB MacBook Pro（至GLM-4.7 32B）；Llama 3.3 70B用NVIDIA L40S 48GB和2×RTX 3090 24GB。所有运行以可用令牌速率维护（≥10令牌/秒）以便延迟不是故障模式。',
@@ -2104,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**优点：** 代码MCP工具上最高的格式良好调用率(~96%)、多文件代理任务上强、比其他32B选择更低的VRAM(Q4_K_M下~18GB)。',
           '**故障模式：** 非代码服务器上较弱。Sqlite和puppeteer可靠性与Gemma 4相比下降——Qwen3-Coder比通用模型更少慣用地处理数据库查询和浏览器操作。',
           '**推荐量化：** Q4_K_M。如果想要更尖锐的代码推理，Q5_K_M是小步。',
-          '**使用地点：** Cline + Continue.dev代码代理、回购重构、探索性漏洞调试。如果你的代理也触碰非代码服务器，与Gemma 4配对。',
+          '**使用地点：** Cline代码代理、回购重构、探索性漏洞调试。如果你的代理也触碰非代码服务器，与Gemma 4配对。',
         ],
       },
       llama33: {
@@ -2134,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sub-7B模型。** Llama 3.2 1B、Llama 3.2 3B、Phi-3 Mini、Gemma 2 2B——所有在平凡单步任务以外发出格式错误的工具调用。可接受的分流分类（输出是短字符串）；不可接受的多步计划。',
           '**没有工具调用训练的通用模型。** 大多数通用7B–13B聊天模型无显式工具调用微调将工具调用转述为散文、误配参数模式或发明不存在的工具。模型类别是故障，不是大小。',
           '**可靠模型的重量化版本。** Q3、Q2和IQ-量子在降低聊天质量之前降低工具调用可靠性。Q3 Gemma 4 27B是比Q4 Qwen3 32B更差的工具调用者即使在聊天质量上相当基准。使量化与工作负载相匹配——Q4_K_M是生产下限。',
-          '**症状当你尝试。** Cline中的格式错误XML（工具调用块解析器无法提取）、Aider中转述的SEARCH/REPLACE块、Continue.dev中不匹配开放文件的围栏代码、以及模型建议相同调用两次的停滞代理循环。都不是工具框架漏洞——切换框架会在不同形状中显示相同故障。',
+          '**症状当你尝试。** Cline中的格式错误XML（工具调用块解析器无法提取）、Aider中转述的SEARCH/REPLACE块、不匹配开放文件的围栏代码、以及模型建议相同调用两次的停滞代理循环。都不是工具框架漏洞——切换框架会在不同形状中显示相同故障。',
         ],
         callouts: [
           {
@@ -2149,27 +2137,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: '工具调用格式：相同技能，不同有线格式',
         content:
-          '**相同模型处理所有4种格式。** 格式选择是工具框架/协议决定，不是模型决定。',
+          '**格式选择取决于工具框架和协议。** 测试使用的是 Cline 的 XML 工具块和 MCP（经 Goose）；OpenAI 的 JSON 工具和 Aider 的 SEARCH/REPLACE 块不在测试范围内。',
         columns: ['格式', '在哪里看到', '严格?', '对格式错误的宽容'],
         rows: [
-          { '格式': 'OpenAI工具(JSON)', '在哪里看到': 'OpenAI API、Continue.dev代理', '严格?': '模式验证', '对格式错误的宽容': '表面错误; 模型重试' },
+          { '格式': 'OpenAI工具(JSON)', '在哪里看到': 'OpenAI API', '严格?': '模式验证', '对格式错误的宽容': '表面错误; 模型重试' },
           { '格式': 'Cline XML工具块', '在哪里看到': 'Cline VS Code扩展', '严格?': '非常严格', '对格式错误的宽容': '循环停滞; 小模型首先在这里受苦' },
-          { '格式': 'MCP JSON-RPC 2.0', '在哪里看到': 'Goose、Cline、Continue.dev、LM Studio', '严格?': '模式验证', '对格式错误的宽容': '表面错误; 模型重试; 生态收敛的有线格式' },
+          { '格式': 'MCP JSON-RPC 2.0', '在哪里看到': 'Goose、Cline、LM Studio', '严格?': '模式验证', '对格式错误的宽容': '表面错误; 模型重试; 生态收敛的有线格式' },
           { '格式': 'Aider SEARCH/REPLACE块', '在哪里看到': 'Aider CLI', '严格?': '模式匹配、逐字', '对格式错误的宽容': '拒绝并重试; 小模型转述SEARCH块并失败' },
         ],
         items: [
-          '**格式可移植性声明：** 上面的5个可靠模型无需每格式重新配置即处理4种格式。在Cline工具块上可靠工具调用的Gemma 4 27B通常在Goose+MCP和Continue.dev代理上可靠工具调用。',
+          '**测试范围：** Cline 和 Goose+MCP。结果不能自动套用到 OpenAI tools 客户端或 Aider，请用你自己的任务验证这些格式。',
           '**含义：** 选择您的工具框架原生支持的格式，不是您的模型。模型是负重变量。',
-          '**异常：** Qwen3-Coder的SEARCH/REPLACE块准拜比Qwen3略好，因为代码微调强调差异保真。边缘——Qwen3 32B在Aider中也很好。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '选择您的工具框架原生支持的格式，不是基准好的格式。上面的5个可靠模型跨4种格式移植；工具框架UX(每步批准、审计跟踪、IDE整合)是实际成功的更大驱动力比格式选择。',
+            text: '选择你的工具框架原生支持的格式。工具框架的使用体验（逐步批准、审计记录、IDE 集成）对实际效果也很重要。',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-zh.webp',
-        imageCaption: '四种工具调用线格式对比：OpenAI JSON（Schema验证）、Cline XML（非常严格，最先暴露失败）、MCP JSON-RPC 2.0（生态系统标准，Schema验证）、Aider SEARCH/REPLACE（逐字模式匹配）——5个基准模型均支持4种格式。',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -2223,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[模型上下文协议规范](https://modelcontextprotocol.io/) — JSON-RPC模式、传输和测试工具框架中使用的生命周期定义。',
           '[Berkeley函数调用排行榜(BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — 公共函数调用基准; 有用的方向信号，不是MCP等价。',
           '[Ollama模型库](https://ollama.com/library) — 模型可用性、工具调用支持标志、上述量化级别。',
-          '[modelcontextprotocol/servers GitHub仓库](https://github.com/modelcontextprotocol/servers) — 测试集使用的参考文件系统、sqlite、postgres、puppeteer和github服务器。',
+          '[modelcontextprotocol/servers GitHub仓库](https://github.com/modelcontextprotocol/servers) — 测试集使用的参考文件系统、sqlite、postgres、puppeteer和github服务器。 sqlite、puppeteer 和 github 服务器现已[归档](https://github.com/modelcontextprotocol/servers-archived)。',
           '[Hugging Face模型卡 Gemma 4、GLM-4.7、Qwen3、Qwen3-Coder、Llama 3.3](https://huggingface.co/) — 官方工具调用训练文档。',
           '[Ollama工具调用文档](https://docs.ollama.com/capabilities/tool-calling) — `tools`字段、并行调用和流式输出；2026年12月23日读取。',
           '[llama.cpp function calling文档](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`、原生处理器和KV缓存警告；2026年12月23日读取。',
@@ -2292,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '工具调用最佳的小型本地模型是哪个？',
-            a: 'Gemma 4 27B 是仍能保持可靠的最佳小型选择：Q4_K_M 下约占 16 GB VRAM，格式正确的调用率约 95%，可在 24 GB VRAM 或 32 GB 统一内存上运行。偏代码的工具可选 Qwen3-Coder 30B（约 18 GB）。更小的 Llama 3.2 3B（4–8 GB VRAM）适合单工具的分流和分类，不适合多步骤规划；在我们的测试中，7B 以下的模型会输出格式错误的调用。16 GB 的机器建议先用 Q4_K_M 的 Gemma 4 27B，只有链式调用失败时再换更大的模型。',
+            a: 'Gemma 4 27B 是仍能保持可靠的最佳小型选择：Q4_K_M 下约占 16 GB VRAM，格式正确的调用率约 95%，可在 24 GB VRAM 或 32 GB 统一内存上运行。偏代码的工具可选 Qwen3-Coder 30B（约 18 GB）。更小的 Llama 3.2 3B（4–8 GB VRAM）适合单工具的分流和分类，不适合多步骤规划；在我们的测试中，7B 以下的模型会输出格式错误的调用。16 GB 的机器可以尝试更小的模型，例如 Gemma 4 12B（在 Ollama 中 Q4_K_M 约 8 GB），该模型不在本次测试范围内。',
           },
           {
             q: '如何测试本地 LLM 的工具调用准确率？',
@@ -2318,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[通过MCP连接Ollama到数据库和API：本地代理设置2026](/zh/power-local-llm/local-ai-agents-with-mcp) — 实践实现; 上述模型工具调用的协议层。',
           '[2026年本地AI代理：实际工作(及仍然失败)的](/zh/power-local-llm/autonomous-local-agents-actually-work) — 更广方针; 工具调用可靠性如何跨代理循环步骤复合。',
-          '[Continue.dev对Cline对Aider：最佳本地代码代理2026](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 相邻工具框架比较。',
+          '[Continue.dev对Cline对Aider：最佳本地代码代理2026](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.dev 已停止开发，最终版本 2.0.0，2026 年 6 月) — 相邻工具框架比较。',
           '[用本地LLM替换GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm) — 上述工具调用模型的应用用例。',
           '[Ollama顶部开源模型](/zh/local-llms/top-open-source-models-ollama) — 更广模型权限。',
           '[LLM量化说明](/zh/local-llms/llm-quantization-explained) — 量化理论; Q4_K_M为什么是工具调用工作负载生产下限。',
@@ -2361,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'Desarrolladores que construyen agentes locales con MCP, Cline, Continue.dev u orquestaciones personalizadas y necesitan elegir un modelo de Tool Calling que funcione de forma fiable en flujos de trabajo de sistema de archivos, base de datos, navegador y GitHub.',
+      'Desarrolladores que construyen agentes locales con MCP, Cline u orquestaciones personalizadas y necesitan elegir un modelo de Tool Calling que funcione de forma fiable en flujos de trabajo de sistema de archivos, base de datos, navegador y GitHub.',
     readTime: '12 min de lectura',
     educationalLevel: 'Advanced',
     primaryTerm: 'modelo local para tool calling',
@@ -2385,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los cinco modelos fiables emiten JSON de function calling bien formado, manejan llamadas paralelas y superan la validación estricta de esquema en clientes MCP.',
           'Los modelos por debajo de 7B y los modelos de uso general sin entrenamiento para tool calling emiten llamadas malformadas — el fallo es del modelo, no del harness.',
           'Cuantización: Q4_K_M es el mínimo de producción para los cinco modelos. Q3 y por debajo degradan la fiabilidad del tool calling antes que la calidad del chat.',
-          'La portabilidad de formato es alta — el mismo modelo gestiona las herramientas de OpenAI, el XML de Cline, MCP JSON-RPC y los bloques diff de Aider sin reconfiguración.',
+          'Formatos: la prueba cubrió el XML de Cline y las llamadas MCP; las herramientas de OpenAI y los bloques diff de Aider no se probaron.',
           'La fiabilidad en el mundo real es tasa-de-llamadas-bien-formadas × tasa-de-selección-correcta × tasa-de-argumentos-correctos. Los números del 90%+ se componen; espera un 80–90% end-to-end en flujos de trabajo reales de múltiples pasos.',
         ],
         updatedDate: '2026-12-23',
@@ -2478,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La prueba mantuvo el harness constante y varió solo el modelo.** Mismo cliente MCP, mismos servidores, mismos prompts — los fallos se atribuyen al modelo, no al runtime.',
         items: [
           '**Configuración:** Cline 3.x en VS Code (el validador de tool calling más estricto que probamos) más Goose+MCP para el lado headless. Backend Ollama 0.5+ sirviendo cada modelo con Q4_K_M salvo indicación contraria.',
-          '**Servidores:** los cuatro servidores MCP de referencia — `filesystem` (lectura/escritura de un directorio en sandbox), `sqlite` (solo lectura por defecto, rol de escritura para tareas específicas), `puppeteer` (navegador headless), `github` (gestión de PRs e issues con un PAT de grano fino). Mismas versiones de servidor en todas las ejecuciones de modelos.',
+          '**Servidores:** los cuatro servidores MCP de referencia — `filesystem` (lectura/escritura de un directorio en sandbox), `sqlite` (solo lectura por defecto, rol de escritura para tareas específicas), `puppeteer` (navegador headless), `github` (gestión de PRs e issues con un PAT de grano fino). Mismas versiones de servidor en todas las ejecuciones de modelos. Los servidores sqlite, puppeteer y github están ahora [archivados](https://github.com/modelcontextprotocol/servers-archived).',
           '**Conjunto de prompts:** 50 prompts de tarea por servidor, repetidos 3 veces por modelo = 600 llamadas evaluadas por modelo en los 4 servidores (~3.000 en total entre los 5 modelos). Los prompts abarcan tareas de herramienta única ("lee este archivo"), planes de múltiples pasos ("encuentra referencias a X en el repositorio") y llamadas paralelas ("lista estos 3 directorios").',
           '**Evaluación:** cuatro señales por llamada. **Bien formada** — la llamada se analiza correctamente contra el esquema de la herramienta. **Selección correcta** — se eligió la herramienta adecuada para la tarea. **Argumentos correctos** — los valores de los argumentos coinciden con lo que la tarea requería. **Éxito de ejecución** — la llamada produjo el resultado esperado.',
           '**Hardware:** Apple M5 Max 64 GB MacBook Pro para los modelos más pequeños (hasta GLM-4.7 32B); NVIDIA L40S 48 GB y 2× RTX 3090 24 GB para Llama 3.3 70B. Todas las ejecuciones se mantuvieron a tasas de tokens utilizables (≥10 tokens/s) para que la latencia no fuera el modo de fallo.',
@@ -2565,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fortalezas:** la tasa más alta de llamadas bien formadas en herramientas MCP de código (~96%), fuerte en tareas de agente con múltiples archivos, menor VRAM que las otras opciones de 32B (~18 GB con Q4_K_M).',
           '**Modo de fallo:** más débil en servidores no relacionados con código. La fiabilidad en sqlite y puppeteer cae en comparación con Gemma 4 — Qwen3-Coder trata las consultas de base de datos y las acciones de navegador de forma menos idiomática que los modelos de uso general.',
           '**Cuantización recomendada:** Q4_K_M. Q5_K_M es el pequeño paso hacia arriba si quieres un razonamiento de código más preciso.',
-          '**Dónde usarlo:** agentes de código Cline + Continue.dev, refactorizaciones de repositorios, depuración exploratoria de bugs. Combínalo con Gemma 4 si tu agente también toca servidores no relacionados con código.',
+          '**Dónde usarlo:** agentes de código Cline, refactorizaciones de repositorios, depuración exploratoria de bugs. Combínalo con Gemma 4 si tu agente también toca servidores no relacionados con código.',
         ],
       },
       llama33: {
@@ -2595,7 +2580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelos sub-7B.** Llama 3.2 1B, Llama 3.2 3B, Phi-3 Mini, Gemma 2 2B — todos emiten tool calls malformadas más allá de tareas triviales de un solo paso. Aceptable para clasificación de triage ("este email es de soporte al cliente / ventas / spam") donde la salida es una cadena corta; no aceptable para planes de múltiples pasos.',
           '**Modelos de uso general sin entrenamiento para tool calling.** La mayoría de los modelos de chat genéricos de 7B–13B sin fine-tunes explícitos para tool calling parafrasean las llamadas a herramientas en prosa, desajustan los esquemas de argumentos o inventan herramientas que no existen. La clase del modelo es el fallo, no el tamaño.',
           '**Versiones fuertemente cuantizadas de los modelos fiables.** Q3, Q2 y los IQ-quants degradan la fiabilidad del tool calling antes que la calidad del chat. Un Gemma 4 27B en Q3 es peor tool caller que un Qwen3 32B en Q4_K_M aunque benchmark comparablemente en calidad de chat. Ajusta la cuantización al flujo de trabajo — Q4_K_M es el mínimo de producción.',
-          '**Síntomas cuando lo intentas de todos modos:** XML malformado en Cline (bloques de tool call que el parser no puede extraer), bloques SEARCH/REPLACE parafraseados en Aider, código entre marcas que no coincide con el archivo abierto en Continue.dev, y bucles de agente atascados donde el modelo propone la misma llamada dos veces seguidas. Ninguno de estos son bugs del harness — cambiar de harness muestra los mismos fallos con formas diferentes.',
+          '**Síntomas cuando lo intentas de todos modos:** XML malformado en Cline (bloques de tool call que el parser no puede extraer), bloques SEARCH/REPLACE parafraseados en Aider, código entre marcas que no coincide con el archivo abierto, y bucles de agente atascados donde el modelo propone la misma llamada dos veces seguidas. Ninguno de estos son bugs del harness — cambiar de harness muestra los mismos fallos con formas diferentes.',
         ],
         callouts: [
           {
@@ -2610,27 +2595,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'Formatos de Tool Call: La misma habilidad, distinto formato de wire',
         content:
-          '**El mismo modelo gestiona los cuatro formatos.** La elección del formato es una decisión del harness/protocolo, no del modelo.',
+          '**La elección del formato es una decisión del harness y del protocolo.** La prueba usó los bloques XML de Cline y MCP (con Goose); las herramientas JSON de OpenAI y los bloques SEARCH/REPLACE de Aider no formaron parte.',
         columns: ['Formato', 'Dónde aparece', '¿Estricto?', 'Tolerancia ante salida malformada'],
         rows: [
-          { 'Formato': 'Herramientas OpenAI (JSON)', 'Dónde aparece': 'API de OpenAI, Continue.dev Agent', '¿Estricto?': 'Validado por esquema', 'Tolerancia ante salida malformada': 'Muestra el error, el modelo reintenta' },
+          { 'Formato': 'Herramientas OpenAI (JSON)', 'Dónde aparece': 'API de OpenAI', '¿Estricto?': 'Validado por esquema', 'Tolerancia ante salida malformada': 'Muestra el error, el modelo reintenta' },
           { 'Formato': 'Bloques de herramienta XML de Cline', 'Dónde aparece': 'Extensión Cline para VS Code', '¿Estricto?': 'Muy estricto', 'Tolerancia ante salida malformada': 'El bucle se atasca; los modelos pequeños sufren aquí primero' },
-          { 'Formato': 'MCP JSON-RPC 2.0', 'Dónde aparece': 'Goose, Cline, Continue.dev, LM Studio', '¿Estricto?': 'Validado por esquema', 'Tolerancia ante salida malformada': 'Muestra el error, el modelo reintenta; el formato de wire hacia el que converge el ecosistema' },
+          { 'Formato': 'MCP JSON-RPC 2.0', 'Dónde aparece': 'Goose, Cline, LM Studio', '¿Estricto?': 'Validado por esquema', 'Tolerancia ante salida malformada': 'Muestra el error, el modelo reintenta; el formato de wire hacia el que converge el ecosistema' },
           { 'Formato': 'Bloques SEARCH/REPLACE de Aider', 'Dónde aparece': 'CLI de Aider', '¿Estricto?': 'Coincidencia de patrón literal', 'Tolerancia ante salida malformada': 'Rechaza y reintenta; los modelos pequeños parafrasean el bloque SEARCH y fallan' },
         ],
         items: [
-          '**La afirmación de portabilidad de formato:** los cinco modelos fiables de arriba gestionan los cuatro formatos sin reconfiguración por formato. Un Gemma 4 27B que realiza tool calling de forma fiable en Cline también lo hace de forma fiable en Goose+MCP y Continue.dev Agent.',
+          '**Qué se probó:** Cline y Goose+MCP. Los resultados no se trasladan automáticamente a clientes de OpenAI tools ni a Aider; comprueba esos formatos con tus propias tareas.',
           '**La implicación:** elige el formato que tu harness soporta de forma nativa, no el de tu modelo. El modelo es la variable clave.',
-          '**La excepción:** la adherencia de Qwen3-Coder a los bloques SEARCH/REPLACE (formato Aider) es ligeramente mejor que la de Qwen3, porque el fine-tuning de código enfatiza la fidelidad del diff. Marginal — Qwen3 32B también funciona bien en Aider.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Elige el formato que tu harness soporta de forma nativa, no el que mejor benchmark tiene. Los cinco modelos fiables de arriba son portables a los cuatro formatos; la UX del harness (aprobación por paso, pista de auditoría, integración con IDE) es un factor más determinante del éxito en el mundo real que la elección del formato.',
+            text: 'Elige el formato que tu harness admite de forma nativa. La UX del harness (aprobación por paso, registro de auditoría, integración con el IDE) también pesa mucho en la práctica.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-es.webp',
-        imageCaption: 'Cuatro formatos de tool call comparados: OpenAI JSON (validado por esquema, Continue.dev), Cline XML (muy estricto, el primero en mostrar fallos), MCP JSON-RPC 2.0 (estándar del ecosistema, validado por esquema), Aider SEARCH/REPLACE (coincidencia literal de patrón) — los cinco modelos de benchmark gestionan los cuatro formatos.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -2684,7 +2666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Especificación del Model Context Protocol](https://modelcontextprotocol.io/) — Esquema JSON-RPC, transporte y definiciones de ciclo de vida usadas en el harness de pruebas.',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — Benchmark público de function calling; señal direccional útil, no equivalente a MCP.',
           '[Biblioteca de modelos de Ollama](https://ollama.com/library) — Disponibilidad de modelos, indicadores de soporte para tool calling, niveles de cuantización referenciados arriba.',
-          '[Repositorio GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Servidores de referencia filesystem, sqlite, postgres, puppeteer y github usados en el conjunto de pruebas.',
+          '[Repositorio GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Servidores de referencia filesystem, sqlite, postgres, puppeteer y github usados en el conjunto de pruebas. Los servidores sqlite, puppeteer y github están ahora [archivados](https://github.com/modelcontextprotocol/servers-archived).',
           '[Fichas de modelos de Hugging Face para Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — Documentación oficial de entrenamiento para tool calling por modelo.',
           '[Documentación de Ollama sobre tool calling](https://docs.ollama.com/capabilities/tool-calling) — campo `tools`, llamadas paralelas y streaming; leído el 23 de diciembre de 2026.',
           '[Documento de llama.cpp sobre function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, manejadores nativos y la advertencia sobre la caché KV; leído el 23 de diciembre de 2026.',
@@ -2753,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es el mejor modelo local pequeño para tool calling?',
-            a: 'Gemma 4 27B es la mejor opción pequeña que sigue siendo fiable: ~95 % de llamadas bien formadas con ~16 GB de VRAM (Q4_K_M), así que cabe en 24 GB de VRAM o en 32 GB de memoria unificada. Qwen3-Coder 30B (~18 GB) es la elección para herramientas orientadas a código. Por debajo, Llama 3.2 3B (4–8 GB de VRAM) sirve para triaje y clasificación con una sola herramienta, no para planes de varios pasos; en nuestras pruebas, los modelos de menos de 7B generan llamadas mal formadas. En un equipo de 16 GB, empieza con Gemma 4 27B en Q4_K_M y pasa a un modelo mayor solo si fallan las llamadas encadenadas.',
+            a: 'Gemma 4 27B es la mejor opción pequeña que sigue siendo fiable: ~95 % de llamadas bien formadas con ~16 GB de VRAM (Q4_K_M), así que cabe en 24 GB de VRAM o en 32 GB de memoria unificada. Qwen3-Coder 30B (~18 GB) es la elección para herramientas orientadas a código. Por debajo, Llama 3.2 3B (4–8 GB de VRAM) sirve para triaje y clasificación con una sola herramienta, no para planes de varios pasos; en nuestras pruebas, los modelos de menos de 7B generan llamadas mal formadas. En un equipo de 16 GB, prueba un modelo más pequeño como Gemma 4 12B (unos 8 GB en Q4_K_M en Ollama), que no formó parte de esta prueba.',
           },
           {
             q: '¿Cómo mido la precisión de tool calling de un LLM local?',
@@ -2779,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Conectar Ollama a bases de datos y APIs con MCP: Configuración de agente local 2026](/es/power-local-llm/local-ai-agents-with-mcp) — implementación práctica; la capa de protocolo a la que los modelos de arriba realizan tool calls.',
           '[Agentes de IA locales en 2026: Lo que realmente funciona (y lo que sigue fallando)](/es/power-local-llm/autonomous-local-agents-actually-work) — contexto más amplio; cómo la fiabilidad del tool calling se compone a lo largo de los pasos del bucle de agente.',
-          '[Continue.dev vs Cline vs Aider: Mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — comparativa de harness para el extremo orientado a código del espectro de agentes.',
+          '[Continue.dev vs Cline vs Aider: Mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.dev está descontinuado; última versión 2.0.0, junio de 2026) — comparativa de harness para el extremo orientado a código del espectro de agentes.',
           '[Reemplaza GitHub Copilot con un LLM local](/es/power-local-llm/replace-github-copilot-with-local-llm) — caso de uso aplicado para los modelos de tool calling de código de arriba.',
           '[Mejores modelos open-source en Ollama](/es/local-llms/top-open-source-models-ollama) — autoridad de modelo más amplia para el panorama open-weight.',
           '[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) — teoría de cuantización; por qué Q4_K_M es el mínimo de producción para flujos de trabajo de tool calling.',
@@ -2822,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'Desenvolvedores que constroem agentes locais com MCP, Cline, Continue.dev ou orquestrações personalizadas e precisam escolher um modelo de Tool Calling que funcione de forma confiável em fluxos de trabalho de sistema de arquivos, banco de dados, navegador e GitHub.',
+      'Desenvolvedores que constroem agentes locais com MCP, Cline ou orquestrações personalizadas e precisam escolher um modelo de Tool Calling que funcione de forma confiável em fluxos de trabalho de sistema de arquivos, banco de dados, navegador e GitHub.',
     readTime: '12 min de leitura',
     educationalLevel: 'Advanced',
     primaryTerm: 'modelo local para tool calling',
@@ -2846,7 +2828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os cinco modelos confiáveis emitem JSON de function calling bem formado, lidam com chamadas paralelas e passam pela validação estrita de esquema nos clientes MCP.',
           'Os modelos abaixo de 7B e os modelos de uso geral sem treinamento para tool calling emitem chamadas malformadas — a falha é do modelo, não do harness.',
           'Quantização: Q4_K_M é o mínimo de produção para os cinco modelos. Q3 e abaixo degradam a confiabilidade do tool calling antes da qualidade do chat.',
-          'A portabilidade de formato é alta — o mesmo modelo gerencia as ferramentas da OpenAI, o XML do Cline, o MCP JSON-RPC e os blocos diff do Aider sem reconfiguração.',
+          'Formatos: o teste cobriu o XML do Cline e chamadas MCP; ferramentas da OpenAI e blocos diff do Aider não foram testados.',
           'A confiabilidade no mundo real é taxa-de-chamadas-bem-formadas × taxa-de-seleção-correta × taxa-de-argumentos-corretos. Os números de 90%+ se compõem; espere de 80 a 90% end-to-end em fluxos de trabalho reais de múltiplas etapas.',
         ],
         updatedDate: '2026-12-23',
@@ -2939,7 +2921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O teste manteve o harness constante e variou apenas o modelo.** Mesmo cliente MCP, mesmos servidores, mesmos prompts — as falhas são atribuídas ao modelo, não ao runtime.',
         items: [
           '**Configuração:** Cline 3.x no VS Code (o validador de tool calling mais estrito que testamos) mais Goose+MCP para o lado headless. Backend Ollama 0.5+ servindo cada modelo com Q4_K_M salvo indicação em contrário.',
-          '**Servidores:** os quatro servidores MCP de referência — `filesystem` (leitura/escrita de um diretório em sandbox), `sqlite` (somente leitura por padrão, papel de escrita para tarefas específicas), `puppeteer` (navegador headless), `github` (gestão de PRs e issues com um PAT de granularidade fina). Mesmas versões de servidor em todas as execuções de modelos.',
+          '**Servidores:** os quatro servidores MCP de referência — `filesystem` (leitura/escrita de um diretório em sandbox), `sqlite` (somente leitura por padrão, papel de escrita para tarefas específicas), `puppeteer` (navegador headless), `github` (gestão de PRs e issues com um PAT de granularidade fina). Mesmas versões de servidor em todas as execuções de modelos. Os servidores sqlite, puppeteer e github estão agora [arquivados](https://github.com/modelcontextprotocol/servers-archived).',
           '**Conjunto de prompts:** 50 prompts de tarefa por servidor, repetidos 3 vezes por modelo = 600 chamadas avaliadas por modelo nos 4 servidores (~3.000 no total entre os 5 modelos). Os prompts abrangem tarefas de ferramenta única ("leia este arquivo"), planos de múltiplas etapas ("encontre referências a X no repositório") e chamadas paralelas ("liste estes 3 diretórios").',
           '**Avaliação:** quatro sinais por chamada. **Bem formada** — a chamada é analisada corretamente contra o esquema da ferramenta. **Seleção correta** — a ferramenta certa foi escolhida para a tarefa. **Argumentos corretos** — os valores dos argumentos correspondem ao que a tarefa exigia. **Sucesso de execução** — a chamada produziu o resultado esperado.',
           '**Hardware:** MacBook Pro Apple M5 Max 64 GB para os modelos menores (até GLM-4.7 32B); NVIDIA L40S 48 GB e 2× RTX 3090 24 GB para o Llama 3.3 70B. Todas as execuções se mantiveram em taxas de tokens utilizáveis (≥10 tokens/s) para que a latência não fosse o modo de falha.',
@@ -3026,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Pontos fortes:** a maior taxa de chamadas bem formadas em ferramentas MCP de código (~96%), forte em tarefas de agente com múltiplos arquivos, menor VRAM que as outras opções de 32B (~18 GB com Q4_K_M).',
           '**Modo de falha:** mais fraco em servidores não relacionados a código. A confiabilidade em sqlite e puppeteer cai em comparação com o Gemma 4 — o Qwen3-Coder trata as consultas de banco de dados e as ações de navegador de forma menos idiomática que os modelos de uso geral.',
           '**Quantização recomendada:** Q4_K_M. O Q5_K_M é o pequeno passo adiante se você quiser um raciocínio de código mais preciso.',
-          '**Onde usá-lo:** agentes de código Cline + Continue.dev, refatorações de repositórios, depuração exploratória de bugs. Combine-o com o Gemma 4 se o seu agente também tocar em servidores não relacionados a código.',
+          '**Onde usá-lo:** agentes de código Cline, refatorações de repositórios, depuração exploratória de bugs. Combine-o com o Gemma 4 se o seu agente também tocar em servidores não relacionados a código.',
         ],
       },
       llama33: {
@@ -3056,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelos sub-7B.** Llama 3.2 1B, Llama 3.2 3B, Phi-3 Mini, Gemma 2 2B — todos emitem tool calls malformadas além de tarefas triviais de uma única etapa. Aceitável para classificação de triagem ("este e-mail é de suporte ao cliente / vendas / spam") onde a saída é uma string curta; não aceitável para planos de múltiplas etapas.',
           '**Modelos de uso geral sem treinamento para tool calling.** A maioria dos modelos de chat genéricos de 7B–13B sem fine-tunes explícitos para tool calling parafraseia as chamadas a ferramentas em prosa, desalinha os esquemas de argumentos ou inventa ferramentas que não existem. A classe do modelo é a falha, não o tamanho.',
           '**Versões fortemente quantizadas dos modelos confiáveis.** Q3, Q2 e os IQ-quants degradam a confiabilidade do tool calling antes da qualidade do chat. Um Gemma 4 27B em Q3 é um tool caller pior que um Qwen3 32B em Q4_K_M, mesmo que faça benchmark comparável em qualidade de chat. Ajuste a quantização ao fluxo de trabalho — Q4_K_M é o mínimo de produção.',
-          '**Sintomas quando você tenta mesmo assim:** XML malformado no Cline (blocos de tool call que o parser não consegue extrair), blocos SEARCH/REPLACE parafraseados no Aider, código entre marcas que não corresponde ao arquivo aberto no Continue.dev, e loops de agente travados onde o modelo propõe a mesma chamada duas vezes seguidas. Nenhum desses é bug do harness — trocar de harness mostra as mesmas falhas com formas diferentes.',
+          '**Sintomas quando você tenta mesmo assim:** XML malformado no Cline (blocos de tool call que o parser não consegue extrair), blocos SEARCH/REPLACE parafraseados no Aider, código entre marcas que não corresponde ao arquivo aberto, e loops de agente travados onde o modelo propõe a mesma chamada duas vezes seguidas. Nenhum desses é bug do harness — trocar de harness mostra as mesmas falhas com formas diferentes.',
         ],
         callouts: [
           {
@@ -3071,27 +3053,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'Formatos de Tool Call: A mesma habilidade, formato de wire diferente',
         content:
-          '**O mesmo modelo gerencia os quatro formatos.** A escolha do formato é uma decisão do harness/protocolo, não do modelo.',
+          '**A escolha do formato é uma decisão do harness e do protocolo.** O teste usou os blocos XML do Cline e MCP (via Goose); as ferramentas JSON da OpenAI e os blocos SEARCH/REPLACE do Aider não fizeram parte.',
         columns: ['Formato', 'Onde aparece', 'Estrito?', 'Tolerância à saída malformada'],
         rows: [
-          { 'Formato': 'Ferramentas OpenAI (JSON)', 'Onde aparece': 'API da OpenAI, Continue.dev Agent', 'Estrito?': 'Validado por esquema', 'Tolerância à saída malformada': 'Mostra o erro, o modelo tenta novamente' },
+          { 'Formato': 'Ferramentas OpenAI (JSON)', 'Onde aparece': 'API da OpenAI', 'Estrito?': 'Validado por esquema', 'Tolerância à saída malformada': 'Mostra o erro, o modelo tenta novamente' },
           { 'Formato': 'Blocos de ferramenta XML do Cline', 'Onde aparece': 'Extensão Cline para VS Code', 'Estrito?': 'Muito estrito', 'Tolerância à saída malformada': 'O loop trava; os modelos pequenos sofrem aqui primeiro' },
-          { 'Formato': 'MCP JSON-RPC 2.0', 'Onde aparece': 'Goose, Cline, Continue.dev, LM Studio', 'Estrito?': 'Validado por esquema', 'Tolerância à saída malformada': 'Mostra o erro, o modelo tenta novamente; o formato de wire para o qual o ecossistema está convergindo' },
+          { 'Formato': 'MCP JSON-RPC 2.0', 'Onde aparece': 'Goose, Cline, LM Studio', 'Estrito?': 'Validado por esquema', 'Tolerância à saída malformada': 'Mostra o erro, o modelo tenta novamente; o formato de wire para o qual o ecossistema está convergindo' },
           { 'Formato': 'Blocos SEARCH/REPLACE do Aider', 'Onde aparece': 'CLI do Aider', 'Estrito?': 'Correspondência de padrão literal', 'Tolerância à saída malformada': 'Rejeita e tenta novamente; os modelos pequenos parafraseiam o bloco SEARCH e falham' },
         ],
         items: [
-          '**A afirmação de portabilidade de formato:** os cinco modelos confiáveis acima gerenciam os quatro formatos sem reconfiguração por formato. Um Gemma 4 27B que realiza tool calling de forma confiável no Cline também o faz de forma confiável no Goose+MCP e no Continue.dev Agent.',
+          '**O que foi testado:** Cline e Goose+MCP. Os resultados não valem automaticamente para clientes OpenAI tools nem para o Aider; verifique esses formatos com as suas próprias tarefas.',
           '**A implicação:** escolha o formato que o seu harness suporta nativamente, não o do seu modelo. O modelo é a variável determinante.',
-          '**A exceção:** a aderência do Qwen3-Coder aos blocos SEARCH/REPLACE (formato Aider) é ligeiramente melhor que a do Qwen3, porque o fine-tuning de código enfatiza a fidelidade do diff. Marginal — o Qwen3 32B também funciona bem no Aider.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Escolha o formato que o seu harness suporta nativamente, não o que tem o melhor benchmark. Os cinco modelos confiáveis acima são portáveis para os quatro formatos; a UX do harness (aprovação por etapa, trilha de auditoria, integração com IDE) é um fator mais determinante do sucesso no mundo real do que a escolha do formato.',
+            text: 'Escolha o formato que o seu harness suporta nativamente. A UX do harness (aprovação por etapa, trilha de auditoria, integração com IDE) também pesa muito na prática.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-pt.webp',
-        imageCaption: 'Quatro formatos de tool call comparados: OpenAI JSON (validado por esquema, Continue.dev), Cline XML (muito estrito, o primeiro a mostrar falhas), MCP JSON-RPC 2.0 (padrão do ecossistema, validado por esquema), Aider SEARCH/REPLACE (correspondência literal de padrão) — os cinco modelos de benchmark gerenciam os quatro formatos.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -3145,7 +3124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Especificação do Model Context Protocol](https://modelcontextprotocol.io/) — Esquema JSON-RPC, transporte e definições de ciclo de vida usadas no harness de testes.',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — Benchmark público de function calling; sinal direcional útil, não equivalente a MCP.',
           '[Biblioteca de modelos do Ollama](https://ollama.com/library) — Disponibilidade de modelos, indicadores de suporte para tool calling, níveis de quantização referenciados acima.',
-          '[Repositório GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Servidores de referência filesystem, sqlite, postgres, puppeteer e github usados no conjunto de testes.',
+          '[Repositório GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Servidores de referência filesystem, sqlite, postgres, puppeteer e github usados no conjunto de testes. Os servidores sqlite, puppeteer e github estão agora [arquivados](https://github.com/modelcontextprotocol/servers-archived).',
           '[Fichas de modelos do Hugging Face para Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — Documentação oficial de treinamento para tool calling por modelo.',
           '[Documentação do Ollama sobre tool calling](https://docs.ollama.com/capabilities/tool-calling) — campo `tools`, chamadas paralelas e streaming; lido em 23 de dezembro de 2026.',
           '[Documento do llama.cpp sobre function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, manipuladores nativos e o alerta sobre o cache KV; lido em 23 de dezembro de 2026.',
@@ -3214,7 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é o melhor modelo local pequeno para tool calling?',
-            a: 'O Gemma 4 27B é a melhor escolha pequena que continua confiável: ~95% de chamadas bem formadas com ~16 GB de VRAM (Q4_K_M), então cabe em 24 GB de VRAM ou em 32 GB de memória unificada. O Qwen3-Coder 30B (~18 GB) é a escolha para ferramentas voltadas a código. Abaixo disso, o Llama 3.2 3B (4–8 GB de VRAM) serve para triagem e classificação com uma única ferramenta, não para planos de vários passos; nos nossos testes, modelos abaixo de 7B geram chamadas malformadas. Em uma máquina de 16 GB, comece com o Gemma 4 27B em Q4_K_M e só passe para um modelo maior se as chamadas encadeadas falharem.',
+            a: 'O Gemma 4 27B é a melhor escolha pequena que continua confiável: ~95% de chamadas bem formadas com ~16 GB de VRAM (Q4_K_M), então cabe em 24 GB de VRAM ou em 32 GB de memória unificada. O Qwen3-Coder 30B (~18 GB) é a escolha para ferramentas voltadas a código. Abaixo disso, o Llama 3.2 3B (4–8 GB de VRAM) serve para triagem e classificação com uma única ferramenta, não para planos de vários passos; nos nossos testes, modelos abaixo de 7B geram chamadas malformadas. Em uma máquina de 16 GB, experimente um modelo menor como o Gemma 4 12B (cerca de 8 GB em Q4_K_M no Ollama), que não fez parte deste teste.',
           },
           {
             q: 'Como medir a precisão de tool calling de um LLM local?',
@@ -3240,7 +3219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Conecte o Ollama a bancos de dados e APIs com MCP: Configuração de agente local 2026](/pt/power-local-llm/local-ai-agents-with-mcp) — implementação prática; a camada de protocolo para a qual os modelos acima realizam tool calls.',
           '[Agentes de IA locais em 2026: O que realmente funciona (e o que ainda falha)](/pt/power-local-llm/autonomous-local-agents-actually-work) — contexto mais amplo; como a confiabilidade do tool calling se compõe ao longo das etapas do loop de agente.',
-          '[Continue.dev vs Cline vs Aider: Melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — comparativo de harness para o extremo voltado a código do espectro de agentes.',
+          '[Continue.dev vs Cline vs Aider: Melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) (O Continue.dev foi descontinuado; última versão 2.0.0, junho de 2026) — comparativo de harness para o extremo voltado a código do espectro de agentes.',
           '[Substitua o GitHub Copilot por um LLM local](/pt/power-local-llm/replace-github-copilot-with-local-llm) — caso de uso aplicado para os modelos de tool calling de código acima.',
           '[Melhores modelos open-source no Ollama](/pt/local-llms/top-open-source-models-ollama) — autoridade de modelo mais ampla para o cenário open-weight.',
           '[Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) — teoria de quantização; por que Q4_K_M é o mínimo de produção para fluxos de trabalho de tool calling.',
@@ -3284,7 +3263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'المطوّرون الذين يبنون وكلاء محليين باستخدام MCP وCline وContinue.dev أو تنسيقات مخصصة، ويحتاجون إلى اختيار نموذج استدعاء أدوات يعمل بموثوقية عبر سير عمل نظام الملفات وقاعدة البيانات والمتصفح وGitHub.',
+      'المطوّرون الذين يبنون وكلاء محليين باستخدام MCP وCline أو تنسيقات مخصصة، ويحتاجون إلى اختيار نموذج استدعاء أدوات يعمل بموثوقية عبر سير عمل نظام الملفات وقاعدة البيانات والمتصفح وGitHub.',
     readTime: '12 دقيقة قراءة',
     educationalLevel: 'Advanced',
     primaryTerm: 'نموذج محلي لاستدعاء الأدوات',
@@ -3308,7 +3287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الخمسة موثوقون يُصدرون JSON مشكّلاً جيداً لاستدعاء الوظائف، ويتعاملون مع الاستدعاءات المتوازية ويجتازون التحقق الصارم من المخطط في عملاء MCP.',
           'النماذج دون 7B والنماذج العامة التي لا تحمل تدريباً على استدعاء الأدوات تُصدر استدعاءات مشوّهة — الفشل للنموذج لا للمنظومة.',
           'التكميم: Q4_K_M هو الحد الأدنى للإنتاج للنماذج الخمسة. Q3 وما دون يُخفّض موثوقية استدعاء الأدوات قبل جودة الدردشة.',
-          'قابلية نقل التنسيق عالية — نفس النموذج يتعامل مع أدوات OpenAI وXML لـCline وMCP JSON-RPC وكتل diff لـAider دون إعادة إعداد.',
+          'التنسيقات: غطى الاختبار XML الخاص بـ Cline واستدعاءات MCP؛ ولم تُختبر أدوات OpenAI ولا كتل diff في Aider.',
           'الموثوقية الحقيقية = معدل_الاستدعاءات_المشكّلة × معدل_الاختيار_الصحيح × معدل_الوسائط_الصحيحة. الأرقام 90%+ تتراكم؛ توقع 80–90% شاملاً في سير العمل الحقيقية متعددة الخطوات.',
         ],
         updatedDate: '2026-12-23',
@@ -3401,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أبقى الاختبار المنظومة ثابتة وغيّر النموذج وحده.** نفس عميل MCP، نفس الخوادم، نفس الموجّهات — الأخطاء تُنسب للنموذج لا لوقت التشغيل.',
         items: [
           '**الإعداد:** Cline 3.x في VS Code (أصرم مُحقّق لاستدعاء الأدوات اختبرناه) بالإضافة إلى Goose+MCP للجانب بدون واجهة. خلفية Ollama 0.5+ تُشغّل كل نموذج بـQ4_K_M ما لم يُذكر خلاف ذلك.',
-          '**الخوادم:** خوادم MCP الأربعة المرجعية — `filesystem` (قراءة/كتابة دليل في بيئة صندوقية)، `sqlite` (قراءة فقط افتراضياً، دور الكتابة لمهام بعينها)، `puppeteer` (متصفح بلا واجهة)، `github` (إدارة PRs والمشكلات برمز وصول دقيق). نفس إصدارات الخادم عبر جميع تشغيلات النماذج.',
+          '**الخوادم:** خوادم MCP الأربعة المرجعية — `filesystem` (قراءة/كتابة دليل في بيئة صندوقية)، `sqlite` (قراءة فقط افتراضياً، دور الكتابة لمهام بعينها)، `puppeteer` (متصفح بلا واجهة)، `github` (إدارة PRs والمشكلات برمز وصول دقيق). نفس إصدارات الخادم عبر جميع تشغيلات النماذج. خوادم sqlite وpuppeteer وgithub [مؤرشفة](https://github.com/modelcontextprotocol/servers-archived) الآن.',
           '**مجموعة الموجّهات:** 50 موجّه مهمة لكل خادم، مُكرَّرة 3 مرات لكل نموذج = 600 استدعاء مُقيَّم لكل نموذج عبر الخوادم الأربعة (~3,000 إجمالاً عبر 5 نماذج). تغطي الموجّهات المهام ذات الأداة الواحدة ("اقرأ هذا الملف") والخطط متعددة الخطوات ("ابحث عن إشارات إلى X في المستودع") والاستدعاءات المتوازية ("أدرج هذه الدلائل الثلاثة").',
           '**التقييم:** أربع إشارات لكل استدعاء. **مشكّل جيداً** — يُحلَّل الاستدعاء بشكل صحيح مقابل مخطط الأداة. **الاختيار صحيح** — تم اختيار الأداة المناسبة للمهمة. **الوسائط صحيحة** — قيم الوسائط تُطابق ما تطلبته المهمة. **نجاح التنفيذ** — أنتج الاستدعاء النتيجة المتوقعة.',
           '**الأجهزة:** Apple M5 Max 64 GB MacBook Pro للنماذج الأصغر (حتى GLM-4.7 32B)؛ NVIDIA L40S 48 GB و2× RTX 3090 24 GB لـLlama 3.3 70B. جميع التشغيلات حافظت على معدلات رموز قابلة للاستخدام (≥10 رموز/ثانية) حتى لا تكون زمن الاستجابة هو وضع الفشل.',
@@ -3488,7 +3467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**نقاط القوة:** أعلى معدل استدعاءات مشكّلة جيداً على أدوات MCP للكود (~96%)، قوي في مهام الوكيل متعددة الملفات، VRAM أقل من باقي خيارات 32B (~18 GB مع Q4_K_M).',
           '**وضع الفشل:** أضعف على الخوادم غير المتعلقة بالكود. تنخفض الموثوقية على sqlite وpuppeteer مقارنةً بـGemma 4 — يتعامل Qwen3-Coder مع استعلامات قاعدة البيانات وإجراءات المتصفح بأقل ملاءمةً من النماذج العامة.',
           '**التكميم الموصى به:** Q4_K_M. Q5_K_M هو الخطوة الصغيرة نحو الأعلى إن أردت استدلال كود أدق.',
-          '**أين تستخدمه:** وكلاء كود Cline + Continue.dev، إعادة هيكلة المستودعات، تصحيح الأخطاء الاستكشافي. اجمعه مع Gemma 4 إن لامس وكيلك أيضاً خوادم غير متعلقة بالكود.',
+          '**أين تستخدمه:** وكلاء كود Cline، إعادة هيكلة المستودعات، تصحيح الأخطاء الاستكشافي. اجمعه مع Gemma 4 إن لامس وكيلك أيضاً خوادم غير متعلقة بالكود.',
         ],
       },
       llama33: {
@@ -3518,7 +3497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**النماذج دون 7B.** Llama 3.2 1B وLlama 3.2 3B وPhi-3 Mini وGemma 2 2B — جميعها تُصدر استدعاءات أدوات مشوّهة في ما يتجاوز المهام التافهة أحادية الخطوة. مقبولة للتصنيف الأولي ("هذا البريد خدمة عملاء / مبيعات / بريد غير مرغوب فيه") حيث المخرج سلسلة قصيرة؛ غير مقبولة للخطط متعددة الخطوات.',
           '**النماذج العامة التي لا تحمل تدريباً على استدعاء الأدوات.** معظم نماذج الدردشة العامة بحجم 7B–13B بدون ضبط دقيق صريح لاستدعاء الأدوات تُعبّر عن الاستدعاءات بنثر حر أو تُخطئ في مطابقة مخططات الوسائط أو تخترع أدوات غير موجودة. فئة النموذج هي الفشل لا الحجم.',
           '**الإصدارات شديدة التكميم من النماذج الموثوقة.** Q3 وQ2 وIQ-quants تُخفّض موثوقية استدعاء الأدوات قبل جودة الدردشة. نموذج Gemma 4 27B بتكميم Q3 أسوأ في استدعاء الأدوات من Qwen3 32B بتكميم Q4_K_M رغم معادلتهما في جودة الدردشة بالمعايير. اضبط التكميم وفقاً لسير العمل — Q4_K_M هو الحد الأدنى للإنتاج.',
-          '**الأعراض حين تحاول على أي حال:** XML مشوّه في Cline (كتل استدعاء أداة لا يستطيع المُحلِّل استخراجها)، كتل SEARCH/REPLACE مُعبَّر عنها بنثر في Aider، كود بين علامات لا يُطابق الملف المفتوح في Continue.dev، وحلقات وكيل عالقة حيث يقترح النموذج نفس الاستدعاء مرتين متتاليتين. لا شيء من هذه أخطاء في المنظومة — تغيير المنظومة يُظهر نفس الأخطاء بأشكال مختلفة.',
+          '**الأعراض حين تحاول على أي حال:** XML مشوّه في Cline (كتل استدعاء أداة لا يستطيع المُحلِّل استخراجها)، كتل SEARCH/REPLACE مُعبَّر عنها بنثر في Aider، كود بين علامات لا يُطابق الملف المفتوح، وحلقات وكيل عالقة حيث يقترح النموذج نفس الاستدعاء مرتين متتاليتين. لا شيء من هذه أخطاء في المنظومة — تغيير المنظومة يُظهر نفس الأخطاء بأشكال مختلفة.',
         ],
         callouts: [
           {
@@ -3533,27 +3512,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'تنسيقات استدعاء الأدوات: نفس المهارة، تنسيق wire مختلف',
         content:
-          '**نفس النموذج يتعامل مع التنسيقات الأربعة.** اختيار التنسيق هو قرار المنظومة/البروتوكول لا النموذج.',
+          '**اختيار التنسيق قرار يخص المنظومة والبروتوكول.** استخدم الاختبار كتل أدوات XML الخاصة بـ Cline وبروتوكول MCP (عبر Goose)؛ ولم تشمله أدوات JSON من OpenAI ولا كتل SEARCH/REPLACE في Aider.',
         columns: ['التنسيق', 'أين يظهر', 'صارم؟', 'تحمّل المخرجات المشوّهة'],
         rows: [
-          { 'التنسيق': 'أدوات OpenAI (JSON)', 'أين يظهر': 'API OpenAI، Continue.dev Agent', 'صارم؟': 'مُتحقَّق من المخطط', 'تحمّل المخرجات المشوّهة': 'يعرض الخطأ، النموذج يُعيد المحاولة' },
+          { 'التنسيق': 'أدوات OpenAI (JSON)', 'أين يظهر': 'API OpenAI', 'صارم؟': 'مُتحقَّق من المخطط', 'تحمّل المخرجات المشوّهة': 'يعرض الخطأ، النموذج يُعيد المحاولة' },
           { 'التنسيق': 'كتل أداة XML لـCline', 'أين يظهر': 'إضافة Cline لـVS Code', 'صارم؟': 'صارم جداً', 'تحمّل المخرجات المشوّهة': 'تعلق الحلقة؛ النماذج الصغيرة تُعاني هنا أولاً' },
-          { 'التنسيق': 'MCP JSON-RPC 2.0', 'أين يظهر': 'Goose وCline وContinue.dev وLM Studio', 'صارم؟': 'مُتحقَّق من المخطط', 'تحمّل المخرجات المشوّهة': 'يعرض الخطأ، النموذج يُعيد المحاولة؛ التنسيق الذي يتقارب إليه النظام البيئي' },
+          { 'التنسيق': 'MCP JSON-RPC 2.0', 'أين يظهر': 'Goose وCline وLM Studio', 'صارم؟': 'مُتحقَّق من المخطط', 'تحمّل المخرجات المشوّهة': 'يعرض الخطأ، النموذج يُعيد المحاولة؛ التنسيق الذي يتقارب إليه النظام البيئي' },
           { 'التنسيق': 'كتل SEARCH/REPLACE لـAider', 'أين يظهر': 'CLI Aider', 'صارم؟': 'مطابقة نمط حرفية', 'تحمّل المخرجات المشوّهة': 'يرفض ويُعيد المحاولة؛ النماذج الصغيرة تُعبّر عن كتلة SEARCH بنثر وتفشل' },
         ],
         items: [
-          '**ادعاء قابلية نقل التنسيق:** الخمسة النماذج الموثوقة أعلاه تتعامل مع التنسيقات الأربعة دون إعادة إعداد لكل تنسيق. نموذج Gemma 4 27B الذي يُجري استدعاءات أدوات بموثوقية في Cline يفعل الشيء ذاته في Goose+MCP وContinue.dev Agent.',
+          '**ما الذي اختُبر:** Cline وGoose+MCP. لا تنطبق النتائج تلقائياً على عملاء أدوات OpenAI أو على Aider، فتحقق من هذه التنسيقات بمهامك الخاصة.',
           '**التداعية:** اختر التنسيق الذي تدعمه منظومتك بشكل أصيل لا التنسيق الأحسن في المعايير. النموذج هو المتغير الرئيسي.',
-          '**الاستثناء:** التزام Qwen3-Coder بكتل SEARCH/REPLACE (تنسيق Aider) أفضل قليلاً من Qwen3، لأن الضبط الدقيق للكود يُؤكد دقة الـdiff. هامشي — Qwen3 32B يعمل جيداً في Aider أيضاً.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'اختر التنسيق الذي تدعمه منظومتك بشكل أصيل لا الأحسن معيارياً. الخمسة النماذج الموثوقة أعلاه محمولة على التنسيقات الأربعة؛ تجربة مستخدم المنظومة (الموافقة خطوة بخطوة، مسار التدقيق، تكامل IDE) هو محدد أكثر أهمية للنجاح في الواقع من اختيار التنسيق.',
+            text: 'اختر التنسيق الذي تدعمه منظومتك أصلاً. وتجربة استخدام المنظومة (الموافقة على كل خطوة، سجل التدقيق، التكامل مع IDE) مهمة أيضاً في الواقع العملي.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-ar.webp',
-        imageCaption: 'أربعة تنسيقات لاستدعاء الأدوات مُقارَنة: OpenAI JSON (مُتحقَّق من المخطط، Continue.dev)، Cline XML (صارم جداً، أول ما يُظهر الأخطاء)، MCP JSON-RPC 2.0 (معيار النظام البيئي، مُتحقَّق من المخطط)، Aider SEARCH/REPLACE (مطابقة نمط حرفية) — الخمسة النماذج تُعالج التنسيقات الأربعة.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -3607,7 +3583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مواصفة بروتوكول سياق النموذج](https://modelcontextprotocol.io/) — مخطط JSON-RPC والنقل وتعريفات دورة الحياة المستخدمة في منظومة الاختبار.',
           '[لوحة صدارة Berkeley Function Calling (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — معيار عام لاستدعاء الوظائف؛ إشارة اتجاهية مفيدة، لا تعادل MCP.',
           '[مكتبة نماذج Ollama](https://ollama.com/library) — توافر النماذج ومؤشرات دعم استدعاء الأدوات ومستويات التكميم المُشار إليها أعلاه.',
-          '[مستودع GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — خوادم المرجع filesystem وsqlite وpostgres وpuppeteer وgithub المستخدمة في مجموعة الاختبار.',
+          '[مستودع GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — خوادم المرجع filesystem وsqlite وpostgres وpuppeteer وgithub المستخدمة في مجموعة الاختبار. خوادم sqlite وpuppeteer وgithub [مؤرشفة](https://github.com/modelcontextprotocol/servers-archived) الآن.',
           '[بطاقات نماذج Hugging Face لـGemma 4 وGLM-4.7 وQwen3 وQwen3-Coder وLlama 3.3](https://huggingface.co/) — التوثيق الرسمي لتدريب استدعاء الأدوات لكل نموذج.',
           '[وثائق Ollama عن استدعاء الأدوات](https://docs.ollama.com/capabilities/tool-calling) — الحقل `tools` والاستدعاءات المتوازية والبث؛ قُرئت في 23 ديسمبر 2026.',
           '[وثيقة llama.cpp عن استدعاء الدوال](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja` والمعالجات الأصلية وتحذير ذاكرة KV؛ قُرئت في 23 ديسمبر 2026.',
@@ -3676,7 +3652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل نموذج محلي صغير لاستدعاء الأدوات؟',
-            a: 'يُعد Gemma 4 27B أفضل خيار صغير يحافظ على الموثوقية: نحو 95% من الاستدعاءات سليمة البنية مع نحو 16 GB من VRAM (Q4_K_M)، فيعمل ضمن 24 GB من VRAM أو 32 GB من الذاكرة الموحدة. ويناسب Qwen3-Coder 30B (نحو 18 GB) الأدوات المرتبطة بالشيفرة. أما Llama 3.2 3B (من 4 إلى 8 GB من VRAM) فيكفي لفرز المهام وتصنيفها بأداة واحدة، لا للخطط متعددة الخطوات؛ وفي اختباراتنا تُنتج النماذج الأصغر من 7B استدعاءات مشوّهة. على جهاز بسعة 16 GB ابدأ بـ Gemma 4 27B بصيغة Q4_K_M، ولا تنتقل إلى نموذج أكبر إلا إذا فشلت الاستدعاءات المتسلسلة.',
+            a: 'يُعد Gemma 4 27B أفضل خيار صغير يحافظ على الموثوقية: نحو 95% من الاستدعاءات سليمة البنية مع نحو 16 GB من VRAM (Q4_K_M)، فيعمل ضمن 24 GB من VRAM أو 32 GB من الذاكرة الموحدة. ويناسب Qwen3-Coder 30B (نحو 18 GB) الأدوات المرتبطة بالشيفرة. أما Llama 3.2 3B (من 4 إلى 8 GB من VRAM) فيكفي لفرز المهام وتصنيفها بأداة واحدة، لا للخطط متعددة الخطوات؛ وفي اختباراتنا تُنتج النماذج الأصغر من 7B استدعاءات مشوّهة. على جهاز بسعة 16 GB جرّب نموذجاً أصغر مثل Gemma 4 12B (نحو 8 GB بصيغة Q4_K_M في Ollama)، ولم يكن ضمن هذا الاختبار.',
           },
           {
             q: 'كيف أقيس دقة استدعاء الأدوات في نموذج LLM محلي؟',
@@ -3702,7 +3678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ربط Ollama بقواعد البيانات وAPIs باستخدام MCP: إعداد وكيل محلي 2026](/ar/power-local-llm/local-ai-agents-with-mcp) — تنفيذ عملي؛ طبقة البروتوكول التي تُجري عليها النماذج أعلاه استدعاءات الأدوات.',
           '[وكلاء الذكاء الاصطناعي المحلية في 2026: ما يعمل حقاً (وما يظل يفشل)](/ar/power-local-llm/autonomous-local-agents-actually-work) — سياق أوسع؛ كيف تتراكم موثوقية استدعاء الأدوات عبر خطوات حلقة الوكيل.',
-          '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل كود محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — مقارنة المنظومات للطرف الموجّه للكود من طيف الوكلاء.',
+          '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل كود محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) (توقف تطوير Continue.dev; آخر إصدار 2.0.0، يونيو 2026) — مقارنة المنظومات للطرف الموجّه للكود من طيف الوكلاء.',
           '[استبدل GitHub Copilot بنموذج LLM محلي](/ar/power-local-llm/replace-github-copilot-with-local-llm) — حالة استخدام تطبيقية لنماذج استدعاء أدوات الكود أعلاه.',
           '[أفضل النماذج مفتوحة المصدر في Ollama](/ar/local-llms/top-open-source-models-ollama) — مرجع نماذج أوسع لمشهد الأوزان المفتوحة.',
           '[تكميم النماذج اللغوية الكبيرة موضَّح](/ar/local-llms/llm-quantization-explained) — نظرية التكميم؛ لماذا Q4_K_M هو الحد الأدنى للإنتاج في سير عمل استدعاء الأدوات.',
@@ -3745,7 +3721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA L40S 48 GB',
     ],
     audience:
-      'MCP, Cline, Continue.dev 또는 커스텀 오케스트레이션으로 로컬 에이전트를 구축하는 개발자로, 파일 시스템·데이터베이스·브라우저·GitHub 워크플로우에서 신뢰성 있게 동작하는 Tool Calling 모델을 선택해야 하는 분들을 위한 자료입니다.',
+      'MCP, Cline 또는 커스텀 오케스트레이션으로 로컬 에이전트를 구축하는 개발자로, 파일 시스템·데이터베이스·브라우저·GitHub 워크플로우에서 신뢰성 있게 동작하는 Tool Calling 모델을 선택해야 하는 분들을 위한 자료입니다.',
     readTime: '12분 분량',
     educationalLevel: 'Advanced',
     primaryTerm: '로컬 모델 tool calling',
@@ -3769,7 +3745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '신뢰할 수 있는 5개 모델 모두 올바르게 형성된 function calling JSON을 발행하고, 병렬 호출을 처리하며, MCP 클라이언트의 엄격한 스키마 검증을 통과합니다.',
           '7B 이하 모델과 tool calling 훈련 없는 범용 모델은 잘못 형성된 호출을 발행합니다 — 실패는 모델에 있으며 harness에 있지 않습니다.',
           '양자화: Q4_K_M이 5개 모델 모두에 대한 프로덕션 최솟값입니다. Q3 이하는 채팅 품질보다 tool calling 신뢰성을 먼저 저하시킵니다.',
-          '형식 이식성이 높습니다 — 동일한 모델이 재설정 없이 OpenAI 도구, Cline XML, MCP JSON-RPC, Aider diff 블록을 모두 처리합니다.',
+          '형식: 테스트는 Cline XML과 MCP 호출을 다뤘으며, OpenAI tools와 Aider diff 블록은 테스트하지 않았습니다.',
           '실제 신뢰성은 올바른-형성-비율 × 올바른-선택-비율 × 올바른-인수-비율입니다. 90%+ 숫자는 복합되므로, 실제 다단계 워크플로우에서 end-to-end 80–90%를 예상하십시오.',
         ],
         updatedDate: '2026-12-23',
@@ -3862,7 +3838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**테스트는 harness를 일정하게 유지하고 모델만 변경했습니다.** 동일한 MCP 클라이언트, 동일한 서버, 동일한 프롬프트 — 실패는 모델에 귀속되며 runtime에 있지 않습니다.',
         items: [
           '**설정:** VS Code의 Cline 3.x(테스트한 것 중 가장 엄격한 tool calling 검증기)와 헤드리스 측의 Goose+MCP. 달리 명시하지 않는 한 Q4_K_M으로 각 모델을 제공하는 Ollama 0.5+ 백엔드.',
-          '**서버:** 4개의 참고 MCP 서버 — `filesystem`(샌드박스 디렉토리 읽기/쓰기), `sqlite`(기본 읽기 전용, 특정 작업에 대한 쓰기 역할), `puppeteer`(헤드리스 브라우저), `github`(세밀한 PAT로 PR 및 이슈 관리). 모든 모델 실행에서 동일한 서버 버전.',
+          '**서버:** 4개의 참고 MCP 서버 — `filesystem`(샌드박스 디렉토리 읽기/쓰기), `sqlite`(기본 읽기 전용, 특정 작업에 대한 쓰기 역할), `puppeteer`(헤드리스 브라우저), `github`(세밀한 PAT로 PR 및 이슈 관리). 모든 모델 실행에서 동일한 서버 버전. sqlite, puppeteer, github 서버는 현재 [보관(archived)](https://github.com/modelcontextprotocol/servers-archived) 상태입니다.',
           '**프롬프트 세트:** 서버당 50개의 작업 프롬프트, 모델당 3번 반복 = 4개 서버에서 모델당 600개의 평가된 호출(5개 모델에 걸쳐 총 ~3,000개). 프롬프트는 단일 도구 작업("이 파일 읽기"), 다단계 계획("저장소에서 X에 대한 참조 찾기"), 병렬 호출("이 3개 디렉토리 나열")을 포함합니다.',
           '**평가:** 호출당 4가지 신호. **올바른 형성** — 호출이 도구 스키마에 대해 올바르게 파싱됨. **올바른 선택** — 작업에 적합한 도구가 선택됨. **올바른 인수** — 인수 값이 작업이 요구한 것과 일치함. **실행 성공** — 호출이 예상 결과를 생성함.',
           '**하드웨어:** 소형 모델(GLM-4.7 32B까지)에는 Apple M5 Max 64GB MacBook Pro; Llama 3.3 70B에는 NVIDIA L40S 48GB 및 2× RTX 3090 24GB. 모든 실행은 사용 가능한 토큰 속도(≥10 tokens/s)로 유지되어 지연 시간이 실패 모드가 되지 않도록 했습니다.',
@@ -3949,7 +3925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**강점:** 코드 MCP 도구에서 가장 높은 올바른 형성 호출 비율(~96%), 다중 파일 에이전트 작업에서 강력, 다른 32B 옵션보다 낮은 VRAM(Q4_K_M으로 ~18GB).',
           '**실패 모드:** 코드 비관련 서버에서 약함. sqlite와 puppeteer에서의 신뢰성은 Gemma 4에 비해 낮아집니다 — Qwen3-Coder는 범용 모델보다 데이터베이스 쿼리와 브라우저 액션을 덜 관용적으로 처리합니다.',
           '**권장 양자화:** Q4_K_M. Q5_K_M은 더 정밀한 코드 추론을 원한다면 소폭 향상됩니다.',
-          '**어디에 사용할지:** Cline + Continue.dev 코드 에이전트, 저장소 리팩토링, 탐색적 버그 디버깅. 에이전트가 코드 비관련 서버도 터치한다면 Gemma 4와 결합하십시오.',
+          '**어디에 사용할지:** Cline 코드 에이전트, 저장소 리팩토링, 탐색적 버그 디버깅. 에이전트가 코드 비관련 서버도 터치한다면 Gemma 4와 결합하십시오.',
         ],
       },
       llama33: {
@@ -3979,7 +3955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7B 이하 모델.** Llama 3.2 1B, Llama 3.2 3B, Phi-3 Mini, Gemma 2 2B — 모두 단순한 단일 단계 작업 이상에서 오형성 tool call을 발행합니다. 출력이 짧은 문자열인 분류 트리아주("이 이메일은 고객 지원/영업/스팸입니다")에는 허용됩니다; 다단계 계획에는 허용되지 않습니다.',
           '**Tool calling 훈련 없는 범용 모델.** 명시적 tool calling 파인튜닝 없는 대부분의 7B–13B 범용 채팅 모델은 도구 호출을 산문으로 바꾸거나, 인수 스키마를 잘못 맞추거나, 존재하지 않는 도구를 만들어냅니다. 모델 클래스가 실패이며 크기가 아닙니다.',
           '**신뢰할 수 있는 모델의 강하게 양자화된 버전.** Q3, Q2, IQ-quant는 채팅 품질보다 tool calling 신뢰성을 먼저 저하시킵니다. Q3의 Gemma 4 27B는 채팅 품질에서 비슷하게 벤치마크되더라도 Q4_K_M의 Qwen3 32B보다 tool caller로서 더 나쁩니다. 워크플로우에 맞게 양자화를 조정하십시오 — Q4_K_M이 프로덕션 최솟값입니다.',
-          '**그래도 시도할 때의 증상:** Cline에서 오형성 XML(파서가 추출할 수 없는 tool call 블록), Aider에서 산문으로 바뀐 SEARCH/REPLACE 블록, Continue.dev에서 열린 파일과 일치하지 않는 마크 안의 코드, 모델이 동일한 호출을 두 번 연속 제안하는 막힌 에이전트 루프. 이 중 어느 것도 harness 버그가 아닙니다 — harness를 변경하면 다른 형태로 동일한 실패가 나타납니다.',
+          '**그래도 시도할 때의 증상:** Cline에서 오형성 XML(파서가 추출할 수 없는 tool call 블록), Aider에서 산문으로 바뀐 SEARCH/REPLACE 블록, 열린 파일과 일치하지 않는 마크 안의 코드, 모델이 동일한 호출을 두 번 연속 제안하는 막힌 에이전트 루프. 이 중 어느 것도 harness 버그가 아닙니다 — harness를 변경하면 다른 형태로 동일한 실패가 나타납니다.',
         ],
         callouts: [
           {
@@ -3994,27 +3970,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'format-comparison',
         title: 'Tool Call 형식: 동일한 기술, 다른 wire 형식',
         content:
-          '**동일한 모델이 4가지 형식 모두를 처리합니다.** 형식 선택은 harness/프로토콜 결정이며 모델 결정이 아닙니다.',
+          '**형식 선택은 harness와 프로토콜의 문제입니다.** 테스트에는 Cline의 XML 도구 블록과 MCP(Goose 사용)를 썼으며, OpenAI JSON 도구와 Aider의 SEARCH/REPLACE 블록은 포함되지 않았습니다.',
         columns: ['형식', '어디에 나타나는가', '엄격한가?', '오형성 출력에 대한 허용도'],
         rows: [
-          { '형식': 'OpenAI 도구(JSON)', '어디에 나타나는가': 'OpenAI API, Continue.dev Agent', '엄격한가?': '스키마 검증됨', '오형성 출력에 대한 허용도': '오류 표시, 모델 재시도' },
+          { '형식': 'OpenAI 도구(JSON)', '어디에 나타나는가': 'OpenAI API', '엄격한가?': '스키마 검증됨', '오형성 출력에 대한 허용도': '오류 표시, 모델 재시도' },
           { '형식': 'Cline XML 도구 블록', '어디에 나타나는가': 'VS Code Cline 확장', '엄격한가?': '매우 엄격', '오형성 출력에 대한 허용도': '루프 막힘; 소형 모델이 먼저 어려움을 겪음' },
-          { '형식': 'MCP JSON-RPC 2.0', '어디에 나타나는가': 'Goose, Cline, Continue.dev, LM Studio', '엄격한가?': '스키마 검증됨', '오형성 출력에 대한 허용도': '오류 표시, 모델 재시도; 생태계가 수렴하는 wire 형식' },
+          { '형식': 'MCP JSON-RPC 2.0', '어디에 나타나는가': 'Goose, Cline, LM Studio', '엄격한가?': '스키마 검증됨', '오형성 출력에 대한 허용도': '오류 표시, 모델 재시도; 생태계가 수렴하는 wire 형식' },
           { '형식': 'Aider SEARCH/REPLACE 블록', '어디에 나타나는가': 'Aider CLI', '엄격한가?': '리터럴 패턴 매칭', '오형성 출력에 대한 허용도': '거부 후 재시도; 소형 모델이 SEARCH 블록을 산문으로 바꾸어 실패' },
         ],
         items: [
-          '**형식 이식성 주장:** 위의 신뢰할 수 있는 5개 모델은 형식별 재설정 없이 4가지 형식 모두를 처리합니다. Cline에서 신뢰성 있게 tool calling을 수행하는 Gemma 4 27B는 Goose+MCP와 Continue.dev Agent에서도 신뢰성 있게 수행합니다.',
+          '**테스트 범위:** Cline과 Goose+MCP. 결과가 OpenAI tools 클라이언트나 Aider에 그대로 적용되지는 않으므로 직접 작업으로 확인하십시오.',
           '**시사점:** 모델에 맞는 형식이 아닌 harness가 기본적으로 지원하는 형식을 선택하십시오. 모델이 핵심 변수입니다.',
-          '**예외:** SEARCH/REPLACE 블록(Aider 형식)에 대한 Qwen3-Coder의 준수는 코드 파인튜닝이 diff 충실도를 강조하기 때문에 Qwen3보다 약간 낫습니다. 미미합니다 — Qwen3 32B도 Aider에서 잘 작동합니다.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '가장 벤치마크가 좋은 것이 아닌 harness가 기본적으로 지원하는 형식을 선택하십시오. 위의 신뢰할 수 있는 5개 모델은 4가지 형식에 이식 가능합니다; harness UX(단계별 승인, 감사 추적, IDE 통합)는 형식 선택보다 실제 성공에 더 결정적인 요소입니다.',
+            text: 'harness가 기본 지원하는 형식을 선택하십시오. harness의 사용성(단계별 승인, 감사 기록, IDE 통합)도 실제 성공에 크게 영향을 줍니다.',
           },
         ],
-        image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-ko.webp',
-        imageCaption: '4가지 tool call 형식 비교: OpenAI JSON(스키마 검증됨, Continue.dev), Cline XML(매우 엄격, 처음으로 실패를 드러냄), MCP JSON-RPC 2.0(생태계 표준, 스키마 검증됨), Aider SEARCH/REPLACE(리터럴 패턴 매칭) — 벤치마크된 5개 모델 모두 4가지 형식을 처리합니다.',
       },
       runtimeLayer: {
         id: 'runtime-layer',
@@ -4068,7 +4041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Model Context Protocol 명세](https://modelcontextprotocol.io/) — 테스트 harness에 사용된 JSON-RPC 스키마, 전송, 수명 주기 정의.',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — 공개 function calling 벤치마크; 유용한 방향적 신호이지만 MCP와 동일하지 않음.',
           '[Ollama 모델 라이브러리](https://ollama.com/library) — 모델 가용성, tool calling 지원 표시기, 위에 참조된 양자화 수준.',
-          '[modelcontextprotocol/servers GitHub 저장소](https://github.com/modelcontextprotocol/servers) — 테스트 세트에 사용된 참고 filesystem, sqlite, postgres, puppeteer, github 서버.',
+          '[modelcontextprotocol/servers GitHub 저장소](https://github.com/modelcontextprotocol/servers) — 테스트 세트에 사용된 참고 filesystem, sqlite, postgres, puppeteer, github 서버. sqlite, puppeteer, github 서버는 현재 [보관(archived)](https://github.com/modelcontextprotocol/servers-archived) 상태입니다.',
           '[Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3 Hugging Face 모델 카드](https://huggingface.co/) — 모델별 공식 tool calling 훈련 문서.',
           '[Ollama 도구 호출 문서](https://docs.ollama.com/capabilities/tool-calling) — `tools` 필드, 병렬 호출, 스트리밍(2026년 12월 23일에 읽음).',
           '[llama.cpp function calling 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, 네이티브 핸들러, KV 캐시 경고(2026년 12월 23일에 읽음).',
@@ -4137,7 +4110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '가장 좋은 소형 로컬 Tool Calling 모델은 무엇입니까?',
-            a: '신뢰성을 유지하는 소형 모델 중에서는 Gemma 4 27B가 가장 좋습니다. Q4_K_M 기준 VRAM 약 16 GB에서 올바른 형식의 호출 비율이 약 95%이며, 24 GB VRAM 또는 32 GB 통합 메모리에 들어갑니다. 코드 중심 도구에는 Qwen3-Coder 30B(약 18 GB)가 적합합니다. 그보다 작은 Llama 3.2 3B(VRAM 4~8 GB)는 단일 도구 분류·트리아지에는 쓸 수 있지만 다단계 계획에는 부족하며, 저희 테스트에서 7B 미만 모델은 잘못된 형식의 호출을 생성했습니다. 16 GB 머신에서는 Gemma 4 27B(Q4_K_M)로 시작하고, 연쇄 호출이 실패할 때만 더 큰 모델로 옮기십시오.',
+            a: '신뢰성을 유지하는 소형 모델 중에서는 Gemma 4 27B가 가장 좋습니다. Q4_K_M 기준 VRAM 약 16 GB에서 올바른 형식의 호출 비율이 약 95%이며, 24 GB VRAM 또는 32 GB 통합 메모리에 들어갑니다. 코드 중심 도구에는 Qwen3-Coder 30B(약 18 GB)가 적합합니다. 그보다 작은 Llama 3.2 3B(VRAM 4~8 GB)는 단일 도구 분류·트리아지에는 쓸 수 있지만 다단계 계획에는 부족하며, 저희 테스트에서 7B 미만 모델은 잘못된 형식의 호출을 생성했습니다. 16 GB 머신에서는 Gemma 4 12B(Ollama Q4_K_M 기준 약 8 GB)처럼 더 작은 모델을 시도해 보십시오. 이 모델은 이번 테스트에 포함되지 않았습니다.',
           },
           {
             q: '로컬 LLM의 Tool Calling 정확도는 어떻게 벤치마크합니까?',
@@ -4163,7 +4136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[MCP로 Ollama를 데이터베이스 및 API에 연결하기: 2026년 로컬 에이전트 설정](/ko/power-local-llm/local-ai-agents-with-mcp) — 실용적인 구현; 위의 모델이 tool call을 수행하는 프로토콜 레이어.',
           '[2026년 로컬 AI 에이전트: 실제로 작동하는 것(그리고 여전히 실패하는 것)](/ko/power-local-llm/autonomous-local-agents-actually-work) — 더 넓은 맥락; 에이전트 루프 단계에 걸쳐 tool calling 신뢰성이 어떻게 복합되는가.',
-          '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 에이전트 스펙트럼의 코드 중심 끝을 위한 harness 비교.',
+          '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) (Continue.dev는 개발이 중단되었습니다; 최종 버전 2.0.0, 2026년 6월) — 에이전트 스펙트럼의 코드 중심 끝을 위한 harness 비교.',
           '[로컬 LLM으로 GitHub Copilot 대체하기](/ko/power-local-llm/replace-github-copilot-with-local-llm) — 위의 코드 tool calling 모델에 대한 응용 사용 사례.',
           '[Ollama에서 최고의 오픈 소스 모델](/ko/local-llms/top-open-source-models-ollama) — 오픈 가중치 환경에 대한 더 넓은 모델 권한.',
           '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — 양자화 이론; tool calling 워크플로우에서 Q4_K_M이 프로덕션 최솟값인 이유.',
