@@ -18,7 +18,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai, and RisuAI are three established open-source roleplay frontends for local LLMs in 2026. Each works with Ollama, llama.cpp, or an OpenAI-compatible endpoint, and each takes a different position on feature density. SillyTavern is the deep customisation pick; Agnai is built around conversations with several people and several bots; RisuAI is the lighter alternative when SillyTavern feels overbuilt. This guide compares them on character cards, persona management, lore books, group chat, model support, privacy, and platform reach, and lists other SillyTavern alternatives such as Marinara Engine and TauriTavern.',
     metaDescription: 'SillyTavern for deep customisation, Agnai for multi-user servers, RisuAI as the lighter option. Character cards, lore books, group chat, privacy compared.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-en.webp',
     twitterDescription:
       '3 local roleplay frontends compared: SillyTavern (deep customisation), Agnai (multi-user), RisuAI (lighter alternative). Character cards, lore books, group chat, privacy.',
     current_models_mentioned: [
@@ -100,7 +99,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: 'Quick Facts',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-en.webp',
         imageCaption: 'Installation paths: SillyTavern (git clone + npm), Agnai single-user (npm), Agnai shared server (plus MongoDB and authentication), RisuAI (desktop app download, no terminal).',
         items: [
           '**SillyTavern** — Node.js + browser UI, hosted locally. Deepest customisation, large community.',
@@ -438,7 +436,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai und RisuAI sind drei etablierte Open-Source-Roleplay-Oberflächen für lokale LLMs im Jahr 2026. Jede arbeitet mit Ollama, llama.cpp oder einem OpenAI-kompatiblen Endpunkt und setzt beim Funktionsumfang einen anderen Schwerpunkt. SillyTavern ist die Wahl für tiefe Anpassung; Agnai ist auf Unterhaltungen mit mehreren Personen und mehreren Bots ausgelegt; RisuAI ist die leichtere Alternative, wenn SillyTavern überladen wirkt. Dieser Leitfaden vergleicht Character Cards, Personas, Lore-Bücher, Gruppen-Chat, Modellunterstützung, Datenschutz und Plattformen und nennt weitere SillyTavern-Alternativen wie Marinara Engine und TauriTavern.',
     metaDescription: 'SillyTavern für tiefe Anpassung, Agnai für Mehrbenutzer-Server, RisuAI als leichte Option. Charakterkarten, Lorebooks, Gruppenchat, Datenschutz.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-de.webp',
     twitterDescription:
       '3 lokale Roleplay-Oberflächen im Vergleich: SillyTavern (tiefe Anpassung), Agnai (Multi-User), RisuAI (leichtere Alternative). Character Cards, Lore-Bücher, Gruppen-Chat, Datenschutz.',
     current_models_mentioned: [
@@ -856,7 +853,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai y RisuAI son tres frontends de rol de código abierto consolidados para LLM locales en 2026. Cada uno funciona con Ollama, llama.cpp o un endpoint compatible con OpenAI, y cada uno apuesta por una densidad de funciones distinta. SillyTavern es la opción de personalización profunda; Agnai está pensado para conversaciones con varias personas y varios bots; RisuAI es la alternativa ligera cuando SillyTavern resulta excesivo. Esta guía compara fichas de personaje, personas, libros de lore, chat grupal, modelos, privacidad y plataformas, y presenta otras alternativas a SillyTavern como Marinara Engine y TauriTavern.',
     metaDescription: 'SillyTavern para personalizar a fondo, Agnai para multiusuario, RisuAI como opción ligera. Tarjetas, lorebooks, chat grupal y privacidad comparados.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-es.webp',
     twitterDescription:
       '3 interfaces de roleplay local comparadas: SillyTavern (personalización profunda), Agnai (multiusuario), RisuAI (alternativa ligera). Tarjetas de personaje, libros de lore, chat grupal, privacidad.',
     current_models_mentioned: [
@@ -938,7 +934,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: 'Datos rápidos',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-es.webp',
         imageCaption: 'Vías de instalación: SillyTavern (git clone + npm), Agnai usuario único (npm), Agnai servidor compartido (además MongoDB y autenticación), RisuAI (descarga de la app de escritorio, sin terminal).',
         items: [
           '**SillyTavern** — Node.js + UI en navegador, alojado localmente. Personalización más profunda, comunidad grande.',
@@ -1276,7 +1271,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai, RisuAI는 2026년 로컬 LLM용으로 자리 잡은 세 가지 오픈소스 롤플레이 프런트엔드입니다. 모두 Ollama, llama.cpp, OpenAI 호환 엔드포인트와 연결할 수 있으며 기능 밀도가 서로 다릅니다. SillyTavern은 깊은 커스터마이징, Agnai는 여러 사람과 여러 봇의 대화, RisuAI는 SillyTavern이 과하게 느껴질 때의 가벼운 대안입니다. 이 가이드는 캐릭터 카드, 페르소나, 로어북, 그룹 채팅, 모델, 개인정보, 플랫폼을 비교하고 Marinara Engine, TauriTavern 등 다른 SillyTavern 대안도 소개합니다.',
     metaDescription: 'SillyTavern은 깊은 커스터마이징, Agnai는 다중 사용자 서버, RisuAI는 가벼운 대안. 캐릭터 카드, 로어북, 그룹 채팅, 개인정보 보호를 비교합니다.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ko.webp',
     twitterDescription:
       '3가지 로컬 롤플레이 인터페이스 비교: SillyTavern(깊은 커스터마이징), Agnai(멀티유저), RisuAI(가벼운 대안). 캐릭터 카드, 로어북, 그룹 채팅, 프라이버시.',
     current_models_mentioned: [
@@ -1358,7 +1352,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: '빠른 사실',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ko.webp',
         imageCaption: '설치 방식: SillyTavern(git clone + npm), Agnai 단일 사용자(npm), Agnai 공유 서버(MongoDB와 인증 추가), RisuAI(데스크톱 앱 다운로드, 터미널 불필요).',
         items: [
           '**SillyTavern** — Node.js + 브라우저 UI, 로컬 호스팅. 가장 깊은 커스터마이징, 큰 커뮤니티.',
@@ -1695,7 +1688,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai e RisuAI são três interfaces de roleplay de código aberto consolidadas para LLMs locais em 2026. Cada uma funciona com Ollama, llama.cpp ou um endpoint compatível com a OpenAI, e cada uma aposta em uma densidade de recursos diferente. O SillyTavern é a escolha de personalização profunda; o Agnai foi feito para conversas com várias pessoas e vários bots; o RisuAI é a alternativa leve quando o SillyTavern parece exagerado. Este guia compara cartões de personagem, personas, livros de lore, chat em grupo, modelos, privacidade e plataformas, e apresenta outras alternativas ao SillyTavern, como Marinara Engine e TauriTavern.',
     metaDescription: 'SillyTavern para personalizar a fundo, Agnai para multiusuário, RisuAI como opção leve. Cartões, lorebooks, chat em grupo e privacidade comparados.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-pt.webp',
     twitterDescription:
       '3 interfaces de roleplay local comparadas: SillyTavern (personalização profunda), Agnai (multiusuário), RisuAI (alternativa leve). Cartões de personagens, livros de lore, chat em grupo, privacidade.',
     current_models_mentioned: [
@@ -1777,7 +1769,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: 'Fatos rápidos',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-pt.webp',
         imageCaption: 'Formas de instalação: SillyTavern (git clone + npm), Agnai usuário único (npm), Agnai servidor compartilhado (mais MongoDB e autenticação), RisuAI (download do app de desktop, sem terminal).',
         items: [
           '**SillyTavern** — Node.js + UI no navegador, hospedado localmente. Personalização mais profunda, comunidade grande.',
@@ -2113,7 +2104,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai et RisuAI sont trois interfaces de jeu de rôle open source établies pour les LLM locaux en 2026. Chacune fonctionne avec Ollama, llama.cpp ou un point de terminaison compatible OpenAI, avec une densité de fonctions différente. SillyTavern vise la personnalisation poussée ; Agnai est conçu pour des conversations à plusieurs personnes et plusieurs bots ; RisuAI est l\'alternative légère quand SillyTavern paraît trop chargé. Ce guide compare fiches de personnage, personas, lorebooks, chat de groupe, modèles, confidentialité et plateformes, et présente d\'autres alternatives à SillyTavern comme Marinara Engine et TauriTavern.',
     metaDescription: 'SillyTavern pour la personnalisation, Agnai pour le multi-utilisateur, RisuAI en option légère. Cartes, lorebooks, chat de groupe, vie privée comparés.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-fr.webp',
     twitterDescription:
       '3 interfaces roleplay locales comparées : SillyTavern (personnalisation poussée), Agnai (multi-utilisateur), RisuAI (alternative légère). Cartes personnages, livres de lore, chat de groupe, confidentialité.',
     current_models_mentioned: [
@@ -2523,7 +2513,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern、Agnai、RisuAIは、2026年のローカルLLM向けロールプレイフロントエンドとして定着した3つのオープンソースツールです。いずれもOllama、llama.cpp、OpenAI互換エンドポイントと接続でき、機能の密度がそれぞれ異なります。SillyTavernは深いカスタマイズ向け、Agnaiは複数人と複数ボットの会話向け、RisuAIはSillyTavernが多機能すぎると感じる場合の軽量な代替です。本ガイドではキャラクターカード、ペルソナ、ロアブック、グループチャット、対応モデル、プライバシー、対応環境を比較し、Marinara EngineやTauriTavernなどSillyTavernの代替も紹介します。',
     metaDescription: 'SillyTavernは高度なカスタマイズ、Agnaiは複数人サーバー、RisuAIは軽量な選択肢。キャラカード、ロアブック、グループチャット、プライバシーを比較。',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ja.webp',
     twitterDescription:
       'ローカルロールプレイUI三択：SillyTavern（深いカスタマイズ）、Agnai（マルチユーザー）、RisuAI（軽量代替）。キャラクターカード・ロアブック・グループチャット・プライバシーを比較。',
     current_models_mentioned: [
@@ -2947,7 +2936,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern、Agnai和RisuAI是2026年本地LLM领域三个成熟的开源角色扮演前端。它们都可以搭配Ollama、llama.cpp或OpenAI兼容端点，但功能密度各有侧重：SillyTavern适合深度自定义；Agnai面向多人、多机器人的对话；RisuAI是在SillyTavern显得过于繁复时的轻量替代。本指南比较角色卡、人设、世界书、群聊、模型支持、隐私和平台，并介绍Marinara Engine、TauriTavern等其他SillyTavern替代品。',
     metaDescription: '本地LLM角色扮演前端对比：SillyTavern适合深度自定义，Agnai适合多用户服务器，RisuAI更轻量。涵盖角色卡、世界书、群聊与隐私。',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-zh.webp',
     twitterDescription:
       '三款本地角色扮演前端对比：SillyTavern（深度自定义）、Agnai（多用户）、RisuAI（轻量替代）。角色卡片、知识库、群组聊天、隐私保护。',
     current_models_mentioned: [
@@ -3372,7 +3360,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern وAgnai وRisuAI ثلاث واجهات roleplay مفتوحة المصدر وراسخة لنماذج LLM المحلية في 2026. كل منها يعمل مع Ollama أو llama.cpp أو نقطة نهاية متوافقة مع OpenAI، ويختلف في كثافة الميزات: SillyTavern للتخصيص العميق، وAgnai للمحادثات متعددة الأشخاص والبوتات، وRisuAI بديل أخف. يقارن هذا الدليل بطاقات الشخصيات وكتب العوالم والدردشة الجماعية والنماذج والخصوصية والمنصات، ويعرض بدائل أخرى مثل Marinara Engine وTauriTavern.',
     metaDescription: 'SillyTavern للتخصيص العميق، وAgnai للخوادم متعددة المستخدمين، وRisuAI كخيار أخف. مقارنة بطاقات الشخصيات وlorebooks والدردشة الجماعية والخصوصية.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ar.webp',
     twitterDescription:
       'مقارنة 3 واجهات roleplay محلية: SillyTavern (تخصيص عميق)، Agnai (متعدد المستخدمين)، RisuAI (بديل أخف). بطاقات الشخصيات وكتب العوالم ودردشة المجموعة والخصوصية.',
     current_models_mentioned: [
