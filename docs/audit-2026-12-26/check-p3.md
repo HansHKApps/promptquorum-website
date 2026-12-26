@@ -74,4 +74,4 @@ Non-blocking:
 
 Risk gate (risk-checker, changed files): apple-silicon PASS; best-local-llm-frontends PASS; local-ai-on-android-guide PASS; local-llm-screenwriting-and-novel-drafting PASS; mobile-llm-models-phi4-gemma-smollm PASS. Other 5 files unchanged (PASS). Refresh integrity N/A.
 
-Checks: article-skin, month drift, localized titles, translation validation pass; 14 edited SVGs pass xmllint; tsc 2 errors (scripts/test-mcp-spec.ts, missing modules); local-currency gaps unchanged from base.
+Checks: article-skin, month drift, localized titles, translation validation pass; 12 edited SVGs pass xmllint; tsc 2 errors (scripts/test-mcp-spec.ts, missing modules); local-currency gaps unchanged from base.
