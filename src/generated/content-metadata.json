@@ -1139,16 +1139,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/local-llms-with-vscode-cursor-continue-setup-flow-en.svg",
-          "title": "Five-step setup flow for Continue.dev in VS Code, from installing the extension and running ollama serve to configuring qwen2.5-coder:7b and triggering completions with Tab."
-        },
-        {
-          "url": "/images/local-llms-with-vscode-cursor-best-coding-models-table-en.svg",
-          "title": "Comparison table of five local coding models -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small, and DeepSeek-Coder 6.7B -- showing HumanEval scores, VRAM requirements, and speed for use in VS Code and Cursor."
-        }
-      ]
+      "images": []
     },
     "headless-local-llms": {
       "dateModified": "2026-12-11",

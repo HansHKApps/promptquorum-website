@@ -7,2118 +7,3425 @@ import type { Language } from "@/lib/blog/blogContent";
 import type { LLMArticle } from "@/lib/local-llms/types";
 
 export const article: Partial<Record<Language, LLMArticle>> = {
-    en: {
-      designSkin: 'hub',
-      freshness_tier: 'annual',
-      theme: 'Tools & Interfaces',
-      title: 'Local LLMs With VS Code and Cursor: Setup and Best Practices',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-en.webp',
+  en: {
+    designSkin: 'hub',
+    freshness_tier: 'annual',
+    theme: 'Tools & Interfaces',
+    title: 'Local LLMs With VS Code and Cursor (Now Grok Build): Setup Guide',
+    dateModified: '2026-12-11',
+    seoTitle: 'Local LLMs in VS Code and Cursor: 2026 Setup Guide',
+    intro: 'For a local setup in VS Code, use [Cline](https://docs.cline.bot/running-models-locally/overview) (Apache 2.0) with Ollama or LM Studio for chat and agent tasks, and [llama.vscode](https://github.com/ggml-org/llama.vscode) for Tab completion. Continue.dev is discontinued: its repository is read-only and the final release was v2.0.0 on June 19, 2026. Cursor was [renamed Grok Build](https://grok.com/news/cursor-is-now-grok-build) on November 30, 2026; its Tab completion and request routing stay on Grok Build servers. This guide covers setup, model sizes and hardware.',
+    metaDescription: 'Run a local LLM in VS Code with Cline and llama.vscode: setup, model sizes, hardware, and what Grok Build (formerly Cursor) can and cannot do locally.',
+    publishDate: '2026-04-04',
+    leadAnswerBlock: '**In VS Code, Cline with Ollama handles local chat and agent tasks, and llama.vscode adds local Tab completion. Grok Build (formerly Cursor) documents no local-model setup.**',
+    audience: 'Developers familiar with Ollama or LM Studio optimizing local LLM workflows',
+    readTime: '10 min read',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'local code completion',
+    toc: [
+      {
+        label: 'Key Takeaways',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
+      },
+      {
+        label: 'Grok Build (formerly Cursor)',
+        anchor: '#cursor-editor',
+      },
+      {
+        label: 'Models for Code',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Hardware and Memory',
+        anchor: '#performance',
+      },
+      {
+        label: 'Tab Completion With llama.vscode',
+        anchor: '#advanced',
+      },
+      {
+        label: 'Common Mistakes',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'Common Questions',
+        anchor: '#faq',
+      },
+      {
+        label: 'Related Reading',
+        anchor: '#related-reading',
+      },
+      {
+        label: 'Sources',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'In VS Code you can run a local model with Cline (chat and agent) and llama.vscode (Tab completion); Grok Build, formerly Cursor, is not a local option.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Instead of sending your code to a cloud AI service, you run the model on your own computer. Cline is a free extension that reads and edits files with your approval. llama.vscode suggests code as you type.',
+          },
+        ],
+        items: [
+          'Cline connects to Ollama (port 11434) or LM Studio (port 1234); it is an agent, not Tab completion.',
+          'llama.vscode provides local Tab completion through llama.cpp.',
+          'Cursor is now Grok Build. Your own API keys work with chat models only, and Tab completion keeps using its built-in models ([documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'Continue.dev is read-only and receives no fixes or security updates.',
+          'Choose the model size by your memory: larger models need more VRAM or RAM.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'How to Set Up Cline With Ollama in VS Code?',
+        content: 'Cline is an open-source coding agent. Its [local models documentation](https://docs.cline.bot/running-models-locally/overview) covers Ollama and LM Studio. **Cline [joined Replit](https://cline.bot/announcement) on December 16, 2026:** new account sign-ups are closed, existing Cline credits and ClinePass can be used until January 15, 2027, and the source stays available under Apache 2.0.',
+        codeBlock: '# 1. Install Ollama from ollama.com, then download a coding model\nollama pull qwen2.5-coder:7b\n\n# 2. Install the Cline extension from the VS Code marketplace\n\n# 3. Open Cline settings and choose the Ollama provider\n#    Base URL: http://localhost:11434\n#    Model: qwen2.5-coder:7b\n\n# 4. Settings → Features: turn on "Use Compact Prompt"',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        id: 'cursor-editor',
+        title: 'Can Grok Build (Formerly Cursor) Use a Local Model?',
+        content: [
+          '**Grok Build is the editor formerly called Cursor; it was [renamed on November 30, 2026](https://grok.com/news/cursor-is-now-grok-build).** It documents no local-model setup.',
+          'According to the [API key documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys), your own keys work only with chat models, Tab completion keeps using built-in models, and all requests are routed through Grok Build servers for prompt building.',
+          'Because those servers make the request, `http://localhost:11434` on your computer is not reachable from them. A [user guide](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e) describes exposing the model through a public tunnel. Even then, your code passes through Grok Build servers and there is no local Tab completion, so do not use this route for code that must stay on your machine.',
+        ],
+      },
+      bestModels: {
+        id: 'best-models',
+        title: 'Which Models Can You Use for Code?',
+        columns: [
+          'Model',
+          'Download size',
+          'Typical use',
+        ],
+        rows: [
+          {
+            Model: 'Qwen2.5-Coder 1.5B',
+            'Download size': '986 MB',
+            'Typical use': 'Tab completion, very low memory',
+          },
+          {
+            Model: 'Qwen2.5-Coder 3B',
+            'Download size': '1.9 GB',
+            'Typical use': 'Tab completion, under 16 GB VRAM',
+          },
+          {
+            Model: 'Qwen2.5-Coder 7B',
+            'Download size': '4.7 GB',
+            'Typical use': 'Common starting point',
+          },
+          {
+            Model: 'Qwen2.5-Coder 14B',
+            'Download size': '9.0 GB',
+            'Typical use': 'More quality, more memory',
+          },
+          {
+            Model: 'Code Llama 13B',
+            'Download size': '7.4 GB',
+            'Typical use': 'Older general code model',
+          },
+          {
+            Model: 'DeepSeek-Coder 6.7B',
+            'Download size': '3.8 GB',
+            'Typical use': 'Older code model',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: 'What Hardware and Memory Do You Need?',
+        content: [
+          '**Pick the model by available memory.** The VRAM tiers below are the FIM (fill-in-the-middle) presets in the [llama.vscode README](https://github.com/ggml-org/llama.vscode); the RAM tiers are from the [Cline documentation](https://docs.cline.bot/running-models-locally/overview). Response time depends on your hardware, model and context length, so try your own setup before relying on it.',
+        ],
+        columns: [
+          'Memory',
+          'Suggested starting point',
+        ],
+        rows: [
+          {
+            Memory: 'Under 8 GB VRAM',
+            'Suggested starting point': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            Memory: 'Under 16 GB VRAM',
+            'Suggested starting point': 'Qwen2.5-Coder 3B',
+          },
+          {
+            Memory: 'Over 16 GB VRAM',
+            'Suggested starting point': 'Qwen2.5-Coder 7B',
+          },
+          {
+            Memory: 'Over 64 GB VRAM',
+            'Suggested starting point': 'Qwen 30B FIM preset',
+          },
+          {
+            Memory: '16–32 GB RAM (Cline)',
+            'Suggested starting point': 'Small or quantized models',
+          },
+          {
+            Memory: '32–64 GB RAM (Cline)',
+            'Suggested starting point': 'Mid-size coding models',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'How to Add Local Tab Completion With llama.vscode?',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode) is a VS Code extension from ggml-org that suggests code from a local llama.cpp server. Accept a suggestion with `Tab`. Its menu can also add cloud models, so select a local environment if code must stay on your machine.',
+        codeBlock: '# Install the llama-vscode extension, then llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# Start the line that matches your VRAM\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Common Mistakes With Local Code Completions',
+        items: [
+          '**Expecting Tab completion from Cline.** Cline is an agent. Use llama.vscode for inline suggestions.',
+          '**Using a model too large for your memory.** Leave free memory for the editor and the context; step down a size if responses stall.',
+          '**Assuming an editor is local because it accepts your own key.** Check where requests are routed before sending private code.',
+          '**Skipping review.** Read every change an agent proposes before you approve it.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Common Questions About Local Coding in VS Code',
+        faqs: [
+          {
+            q: 'Which model is a good start for local coding with Ollama?',
+            a: 'Qwen2.5-Coder 7B is a common starting point; its [Ollama download](https://ollama.com/library/qwen2.5-coder) is 4.7 GB. With less memory, try the 3B (1.9 GB) or 1.5B size.',
+          },
+          {
+            q: 'Does Cursor (now Grok Build) support local LLMs natively?',
+            a: 'No local-model setup is documented. Your own keys work with chat models only, Tab completion uses built-in models, and requests are routed through Grok Build servers ([documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: 'Does Cline offer Tab completion?',
+            a: 'Cline works as an agent that edits files and runs commands with your approval, not as inline autocomplete. For local Tab completion, use llama.vscode.',
+          },
+          {
+            q: 'How do I set up Cline with a local model?',
+            a: 'Install Ollama, pull a coding model, install the Cline extension in VS Code, choose the Ollama provider with base URL http://localhost:11434, select the model and turn on Compact Prompt.',
+          },
+          {
+            q: 'Can I still use Continue.dev?',
+            a: 'It still runs, but it is discontinued: the final release was v2.0.0 on June 19, 2026, and the repository is read-only, so there are no fixes or security updates.',
+          },
+          {
+            q: 'What changed when Cline joined Replit?',
+            a: 'New Cline account sign-ups closed on December 16, 2026, existing credits and ClinePass can be used until January 15, 2027, and the code stays available under Apache 2.0.',
+          },
+          {
+            q: 'Does local code completion work offline?',
+            a: 'A downloaded model can answer without an internet connection. Check the cloud and telemetry settings of each extension you install.',
+          },
+          {
+            q: 'Is there a newer Qwen model than the ones compared here?',
+            a: 'Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Related Reading',
+        items: [
+          '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) -- Comparison of coding assistants with local LLM support.',
+          '[Local LLM Developer Stack](/local-llms/local-llm-developer-stack) -- The complete stack including API server setup and production monitoring beyond IDE integration.',
+          '[How to Install Ollama](/local-llms/how-to-install-ollama) -- Setup Ollama for code completions.',
+          '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- Detailed coding model benchmark.',
+          '[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) -- Which tool to use.',
+          '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- Code completion APIs.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Cline: running models locally](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline: joining Replit](https://cline.bot/announcement)',
+          '[Grok: Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build: API keys documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[llama.vscode repository (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[Why localhost fails as a base URL in Cursor (user guide)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Ollama library: qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Continue repository (read-only)](https://github.com/continuedev/continue)',
+          '[The New Stack: Cursor acquires Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
+          'IDE integration is only half the problem. Writing effective prompts for code generation requires a different mindset than chatting. Learn prompt engineering for developers: [best prompt engineering IDEs](https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-ides) compares tools and techniques.',
+        ],
+      },
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'Local LLMs With VS Code and Cursor (Now Grok Build): Setup Guide',
+      description: 'Run a local LLM in VS Code with Cline and llama.vscode: setup, model sizes, hardware, and what Grok Build (formerly Cursor) can and cannot do locally.',
+      url: 'https://www.promptquorum.com/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
       dateModified: '2026-12-11',
-      seoTitle: 'Local LLMs in VS Code and Cursor: 2026 Setup Guide',
-      intro: 'Continue.dev is discontinued: Cursor acquired its team in June 2026, the final release was v2.0.0 on June 19, 2026, and the repository is read-only. It still runs against Ollama but receives no fixes or security updates. Cline (Apache 2.0, actively maintained) is the closest free alternative. VS Code and Cursor (an AI-first code editor) can both use local LLMs for code completions and suggestions, via Continue.dev extension (VS Code) or direct integration (Cursor). Local code completions are practical for 7B-13B models and require 8-16 GB RAM. This guide covers setup, best models, and performance tuning.',
-      metaDescription: 'Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.',
-      publishDate: '2026-04-04',
-      leadAnswerBlock: '**VS Code and Cursor (an AI-first code editor) can both use local LLMs for code completions and suggestions, via Continue.dev extension (VS Code) or direct integration (Cursor).**',
-      audience: 'Developers familiar with Ollama or LM Studio optimizing local LLM workflows',
-      readTime: '10 min read',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'local code completion',
-      toc: [
-        { label: 'Key Takeaways', anchor: '#key-takeaways' },
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'Cursor Editor', anchor: '#cursor-editor' },
-        { label: 'Best Models for Code', anchor: '#best-models' },
-        { label: 'Performance and VRAM', anchor: '#performance' },
-        { label: 'Advanced Configuration', anchor: '#advanced' },
-        { label: 'Common Mistakes', anchor: '#common-mistakes' },
-        { label: 'Common Questions', anchor: '#faq' },
-        { label: 'Related Reading', anchor: '#related-reading' },
-        { label: 'Sources', anchor: '#sources' },
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+      },
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'local code completion',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Cline',
+        },
+        {
+          '@type': 'Thing',
+          name: 'VS Code',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Grok Build',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'VS Code (via the Continue.dev extension) and Cursor can both use local LLMs like Qwen2.5-Coder 7B or Code Llama 13B for private code completions, running entirely on your own GPU with no API key or cloud connection.' },
-            { type: 'plain-terms', text: "Instead of sending your code to a cloud AI service, you can run the AI model on your own computer and connect it to your code editor. VS Code needs the free Continue.dev extension; Cursor supports this natively. You get autocomplete-style suggestions with your code never leaving your machine, though it's a bit slower than cloud tools like GitHub Copilot." },
-          ],
-          items: [
-            'VS Code uses Continue.dev extension to connect to local models (Ollama, LM Studio, vLLM).',
-            'Cursor is a VS Code fork with built-in local model support. No extension needed.',
-            '**Best local models for code**: Qwen2.5-Coder 7B, Code Llama 13B, or Mistral Small.',
-            'Expect 2-5 second completion latency on consumer GPUs with 7B models.',
-            'Local code completions are practical for personal use today, though not yet production-grade for teams.',
-          ],
-        },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'How to Set Up Continue.dev in VS Code?',
-          content: 'Continue.dev is a VS Code extension for local and cloud code completions.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-en.svg',
-          imageCaption: 'Five-step setup flow for Continue.dev in VS Code, from installing the extension and running ollama serve to configuring qwen2.5-coder:7b and triggering completions with Tab.',
-          codeBlock: '# 1. Install Continue from VS Code marketplace\n# Search "Continue" and click Install\n\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Continue settings (Ctrl+Shift+P → Continue: Open Settings)\n# config.json opens\n\n# 4. Configure for your local model:\n# Replace the default settings with:\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Start typing code and press Tab for completions\n# Or Ctrl+Shift+\\ to manually trigger completions',
-          codeLanguage: 'json',
-        },
-        cursor: {
-          id: 'cursor-editor',
-          title: 'How to Use Local Models in Cursor?',
-          content: [
-            '**Cursor is a VS Code fork optimized for AI-assisted coding.** It has built-in support for local models via Ollama.',
-          ],
-          codeBlock: '# 1. Download Cursor from cursor.sh\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Cursor Settings (Cmd/Ctrl + ,)\n# 4. Search "Model" and set:\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (or your choice)\n#    - API Base: "http://localhost:11434"\n\n# 5. Type code and press Tab for inline completions\n# 6. Ctrl+K for multi-line completions',
-          codeLanguage: 'bash',
-        },
-        bestModels: {
-          id: 'best-models',
-          title: 'Which Models Are Best for Code?',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-en.svg',
-          imageCaption: 'Comparison table of five local coding models -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small, and DeepSeek-Coder 6.7B -- showing HumanEval scores, VRAM requirements, and speed for use in VS Code and Cursor.',
-          rows: [
-            { 'Model': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4.7 GB', 'Speed': 'Fast', 'Best For': 'Best balance, fastest' },
-            { 'Model': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4.7 GB', 'Speed': 'Fast', 'Best For': 'General coding' },
-            { 'Model': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4.5 GB', 'Speed': 'Very fast', 'Best For': 'Lightweight, EU servers' },
-            { 'Model': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8.5 GB', 'Speed': 'Medium', 'Best For': 'Better quality on 16GB machines' },
-            { 'Model': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', 'VRAM': '4 GB', 'Speed': 'Fast', 'Best For': 'Lightweight alternative' },
-          ],
-          columns: ['Model', 'HumanEval', 'VRAM', 'Speed', 'Best For'],
-        },
-        performance: {
-          id: 'performance',
-          title: 'What Latency and VRAM Should You Expect?',
-          content: [
-            '**Completion latency (time to first token) is critical for IDE experience.** Here are typical numbers:',
-          ],
-          rows: [
-            { 'Hardware': 'RTX 4090 GPU', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '0.3-0.5 seconds', 'Throughput': '150 tokens/sec' },
-            { 'Hardware': 'RTX 4070 GPU', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '0.8-1.5 seconds', 'Throughput': '80 tokens/sec' },
-            { 'Hardware': 'M3 MacBook Pro', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '2-3 seconds', 'Throughput': '20 tokens/sec' },
-            { 'Hardware': '8-core CPU only', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '5-10 seconds', 'Throughput': '3 tokens/sec' },
-          ],
-          columns: ['Hardware', 'Model', 'Latency', 'Throughput'],
-        },
-        advanced: {
-          id: 'advanced',
-          title: 'Advanced Configuration for Code Completions',
-          content: 'Fine-tune the experience with these settings:',
-          codeBlock: '# config.json advanced settings\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # How much code context to send\n    "maxTokens": 50            # Max tokens per completion\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Wait before showing completions (ms)\n  },\n  # For faster inference, use smaller context:\n  "models": [{\n    "contextLength": 1024      # Smaller context = faster\n  }]\n}\n\n# For best speed on 8GB machines:\n# - Use 7B model (not 13B)\n# - Set maxTokens to 30\n# - Set debounceWaitMs to 500 (less flickering)',
-          codeLanguage: 'json',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Common Mistakes With Local Code Completions',
-          items: [
-            '**Not tuning debounce latency.** If completions feel "laggy", increase debounceWaitMs (e.g., to 400 ms) to avoid showing incomplete suggestions.',
-            '**Using a model too large for your VRAM.** A 13B model + editor overhead can use 12+ GB. On 8GB machines, stick with 7B models.',
-            '**Expecting cloud-level code quality.** GPT-5.6 is significantly better at code than any 7B model. Local completions are 70-80% of cloud quality.',
-            '**Running inference on CPU.** CPU completions are impractical (5-10 second latency). GPU is required for usable completions.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Common Questions About Local Code Completions',
-          faqs: [
-            { q: 'Which model is best for code completions with Ollama?', a: 'Qwen2.5-Coder 7B is the best balance of speed and quality, scoring 72% on HumanEval and requiring only 4.7 GB VRAM. For 16 GB+ VRAM, Code Llama 13B (74% HumanEval, 8.5 GB VRAM) improves quality further.' },
-            { q: 'Does Cursor support local LLMs natively?', a: 'Yes. Cursor supports custom OpenAI-compatible endpoints. Set the base URL to http://localhost:11434/v1 and enter any API key (Ollama does not require authentication). Select your Ollama model from the model dropdown and Cursor will route requests to your local model.' },
-            { q: 'What is the minimum VRAM for usable local code completions?', a: '8 GB VRAM is the minimum for usable code completions with a 7B model at Q4_K_M quantization (~4.5 GB). With only 8 GB, you have little headroom. 12 GB or more is recommended for comfortable use with Qwen2.5-Coder 7B or Code Llama 7B.' },
-            { q: 'How do I set up Continue.dev in VS Code?', a: 'Install the Continue extension from the VS Code marketplace, then configure it to use Ollama: open the Continue sidebar, click the model selector, choose "Ollama" as provider, select your model (e.g., qwen2.5-coder:7b), and save. Continue will connect to Ollama at localhost:11434 automatically.' },
-            { q: 'Is local code completion faster than cloud?', a: 'No. Cloud completions (GitHub Copilot) are faster due to optimized servers. Local completions have higher latency but zero cost and zero privacy risk.' },
-            { q: 'Can I use local completions with other IDEs (PyCharm, Neovim)?', a: 'Yes, but setup varies. PyCharm has an Ollama plugin. For Neovim, use cmp-ollama (completion plugin). Always check the IDE community for integrations.' },
-            { q: 'Can I use cloud models in Continue or Cursor?', a: 'Yes. Configure Continue to use OpenAI, Claude, or Gemini. You can also mix (local for fast, cloud for complex code).' },
-            { q: 'Does local code completion work offline?', a: 'Yes. If you have pulled the model in Ollama, completions work entirely offline.' },
-            { q: 'Can I use local LLMs for code review and chat in VS Code?', a: 'Yes. Continue.dev provides both tab completion and an inline chat mode. Highlight code in your editor, press Cmd/Ctrl+I, and type a question or instruction. The local model responds within the editor context. This works for code review, refactoring suggestions, and explanation requests.' },
-            { q: 'What happens if Ollama is not running when I open VS Code?', a: 'Continue.dev will display a connection error and completions will not appear. Start Ollama with `ollama serve` in a terminal before opening VS Code. On macOS, you can set Ollama to start automatically at login in the Ollama menu bar settings.' },
-            { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Related Reading',
-          items: [
-            '[Best AI Coding Assistant for Local LLM](/local-llms/best-ai-coding-assistant-local-llm) -- Comprehensive comparison of Cursor, Continue.dev, Cody, Tabnine, and Windsurf with local LLM support.',
-            '[Local LLM Developer Stack](/local-llms/local-llm-developer-stack) -- The complete stack including API server setup and production monitoring beyond IDE integration.',
-            '[How to Install Ollama](/local-llms/how-to-install-ollama) -- Setup Ollama for code completions.',
-            '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- Detailed coding model benchmark.',
-            '[Ollama vs LM Studio](/local-llms/ollama-vs-lm-studio) -- Which tool to use.',
-            '[Local LLM OpenAI-Compatible API](/local-llms/local-llm-openai-compatible-api) -- Code completion APIs.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Sources',
-          items: [
-            'Continue.dev -- continue.dev',
-            'Cursor Editor -- cursor.sh',
-            'Continue GitHub -- github.com/continuedev/continue',
-            'Qwen3-Coder -- github.com/QwenLM/Qwen3-Coder',
-            'IDE integration is only half the problem. Writing effective prompts for code generation requires a different mindset than chatting. Learn prompt engineering for developers: [best prompt engineering IDEs](https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-ides) compares tools and techniques.',
-          ],
-        },
-      },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Local LLMs With VS Code and Cursor: Setup and Best Practices',
-        'description': 'Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.',
-        'url': 'https://www.promptquorum.com/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'dateModified': '2026-10-17',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'about': [
-          { '@type': 'Thing', 'name': 'local code completion' },
-          { '@type': 'Thing', 'name': 'Continue.dev' },
-          { '@type': 'Thing', 'name': 'VS Code' },
-          { '@type': 'Thing', 'name': 'Cursor editor' },
-          { '@type': 'Thing', 'name': 'Ollama' },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
+          'h2',
         ],
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways', 'h2'] },
-        'educationalLevel': 'Intermediate',
-        'proficiencyLevel': 'Intermediate',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        'mainEntity': [
+      educationalLevel: 'Intermediate',
+      proficiencyLevel: 'Intermediate',
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Which model is a good start for local coding with Ollama?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7B is a common starting point; its Ollama download is 4.7 GB. With less memory, try the 3B (1.9 GB) or 1.5B size.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does Cursor (now Grok Build) support local LLMs natively?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No local-model setup is documented. Your own keys work with chat models only, Tab completion uses built-in models, and requests are routed through Grok Build servers (documentation).',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does Cline offer Tab completion?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Cline works as an agent that edits files and runs commands with your approval, not as inline autocomplete. For local Tab completion, use llama.vscode.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do I set up Cline with a local model?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Install Ollama, pull a coding model, install the Cline extension in VS Code, choose the Ollama provider with base URL http://localhost:11434, select the model and turn on Compact Prompt.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can I still use Continue.dev?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It still runs, but it is discontinued: the final release was v2.0.0 on June 19, 2026, and the repository is read-only, so there are no fixes or security updates.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What changed when Cline joined Replit?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'New Cline account sign-ups closed on December 16, 2026, existing credits and ClinePass can be used until January 15, 2027, and the code stays available under Apache 2.0.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does local code completion work offline?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A downloaded model can answer without an internet connection. Check the cloud and telemetry settings of each extension you install.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a newer Qwen model than the ones compared here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. According to the official Qwen4 repository, Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.',
+          },
+        },
+      ],
+    },
+  },
+  de: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: 'Lokale LLMs mit VS Code und Cursor (jetzt Grok Build): Einrichtung',
+    seoTitle: 'Lokale LLMs in VS Code & Cursor: Einrichtung 2026',
+    intro: 'Für ein lokales Setup in VS Code nutzen Sie [Cline](https://docs.cline.bot/running-models-locally/overview) (Apache 2.0) mit Ollama oder LM Studio für Chat- und Agenten-Aufgaben und [llama.vscode](https://github.com/ggml-org/llama.vscode) für die Tab-Vervollständigung. Continue.dev ist eingestellt: Das Repository ist schreibgeschützt, die letzte Version war v2.0.0 vom 19. Juni 2026. Cursor wurde am 30. November 2026 [in Grok Build umbenannt](https://grok.com/news/cursor-is-now-grok-build); Tab-Vervollständigung und Anfrage-Routing bleiben auf den Servern von Grok Build. Dieser Leitfaden behandelt Einrichtung, Modellgrößen und Hardware.',
+    metaDescription: 'Lokales LLM in VS Code mit Cline und llama.vscode: Einrichtung, Modellgrößen, Hardware und was Grok Build (ehemals Cursor) lokal kann und was nicht.',
+    publishDate: '2026-04-04',
+    readTime: '10 Min. Lesezeit',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'lokale Code-Vervollständigung',
+    toc: [
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
+      },
+      {
+        label: 'Hardware und Speicher',
+        anchor: '#performance',
+      },
+      {
+        label: 'Tab-Vervollständigung mit llama.vscode',
+        anchor: '#advanced',
+      },
+      {
+        label: 'Häufige Fehler',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'Häufig gestellte Fragen',
+        anchor: '#faq',
+      },
+      {
+        label: 'Weiterführende Lektüre',
+        anchor: '#related-reading',
+      },
+      {
+        label: 'Quellen',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
           {
-            '@type': 'Question',
-            'name': 'Which model is best for code completions with Ollama?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Qwen2.5-Coder 7B is the best balance of speed and quality, scoring 72% on HumanEval and requiring only 4.7 GB VRAM. For 16 GB+ VRAM, Code Llama 13B (74% HumanEval, 8.5 GB VRAM) improves quality further.',
-            },
+            type: 'one-sentence',
+            text: 'In VS Code führen Sie ein lokales Modell mit Cline (Chat und Agent) und llama.vscode (Tab-Vervollständigung) aus; Grok Build, ehemals Cursor, ist keine lokale Option.',
           },
           {
-            '@type': 'Question',
-            'name': 'Does Cursor support local LLMs natively?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Cursor supports custom OpenAI-compatible endpoints. Set the base URL to http://localhost:11434/v1 and enter any API key (Ollama does not require authentication). Select your Ollama model from the model dropdown and Cursor will route requests to your local model.',
-            },
+            type: 'plain-terms',
+            text: 'Statt Ihren Code an einen Cloud-KI-Dienst zu senden, lassen Sie das Modell auf Ihrem eigenen Rechner laufen. Cline ist eine kostenlose Erweiterung, die Dateien nach Ihrer Freigabe liest und bearbeitet. llama.vscode schlägt beim Tippen Code vor.',
+          },
+        ],
+        items: [
+          'Cline verbindet sich mit Ollama (Port 11434) oder LM Studio (Port 1234); es ist ein Agent, keine Tab-Vervollständigung.',
+          'llama.vscode bietet lokale Tab-Vervollständigung über llama.cpp.',
+          'Cursor heißt jetzt Grok Build. Eigene API-Schlüssel funktionieren nur mit Chat-Modellen, die Tab-Vervollständigung nutzt weiterhin die eingebauten Modelle ([Dokumentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'Continue.dev ist schreibgeschützt und erhält keine Fehlerbehebungen oder Sicherheitsupdates.',
+          'Wählen Sie die Modellgröße nach Ihrem Speicher: Größere Modelle brauchen mehr VRAM oder RAM.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'Wie richtet man Cline mit Ollama in VS Code ein?',
+        content: 'Cline ist ein quelloffener Coding-Agent. Die [Dokumentation zu lokalen Modellen](https://docs.cline.bot/running-models-locally/overview) beschreibt Ollama und LM Studio. **Cline ist seit dem 16. Dezember 2026 [Teil von Replit](https://cline.bot/announcement):** Neue Kontoregistrierungen sind geschlossen, vorhandene Cline-Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, der Quellcode bleibt unter Apache 2.0 verfügbar.',
+        codeBlock: '# 1. Ollama von ollama.com installieren, dann ein Code-Modell laden\nollama pull qwen2.5-coder:7b\n\n# 2. Die Cline-Erweiterung aus dem VS Code Marketplace installieren\n\n# 3. Cline-Einstellungen öffnen und den Anbieter Ollama wählen\n#    Basis-URL: http://localhost:11434\n#    Modell: qwen2.5-coder:7b\n\n# 4. Settings → Features: "Use Compact Prompt" aktivieren',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        title: 'Kann Grok Build (ehemals Cursor) ein lokales Modell nutzen?',
+        content: [
+          '**Grok Build ist der Editor, der früher Cursor hieß; er wurde [am 30. November 2026 umbenannt](https://grok.com/news/cursor-is-now-grok-build).** Ein Setup für lokale Modelle ist nicht dokumentiert.',
+          'Laut der [Dokumentation zu API-Schlüsseln](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) funktionieren eigene Schlüssel nur mit Chat-Modellen, die Tab-Vervollständigung nutzt weiterhin die eingebauten Modelle, und alle Anfragen laufen zur Prompt-Erstellung über die Server von Grok Build.',
+          'Da diese Server die Anfrage stellen, ist `http://localhost:11434` auf Ihrem Rechner für sie nicht erreichbar. Eine [Anleitung eines Nutzers](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e) beschreibt, das Modell über einen öffentlichen Tunnel freizugeben. Auch dann läuft Ihr Code über die Server von Grok Build, und es gibt keine lokale Tab-Vervollständigung. Nutzen Sie diesen Weg daher nicht für Code, der auf Ihrem Rechner bleiben muss.',
+        ],
+      },
+      bestModels: {
+        title: 'Welche Modelle eignen sich für Code?',
+        columns: [
+          'Modell',
+          'Downloadgröße',
+          'Typische Nutzung',
+        ],
+        rows: [
+          {
+            Modell: 'Qwen2.5-Coder 1.5B',
+            'Downloadgröße': '986 MB',
+            'Typische Nutzung': 'Tab-Vervollständigung, sehr wenig Speicher',
           },
           {
-            '@type': 'Question',
-            'name': 'What is the minimum VRAM for usable local code completions?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': '8 GB VRAM is the minimum for usable code completions with a 7B model at Q4_K_M quantization (~4.5 GB). With only 8 GB, you have little headroom. 12 GB or more is recommended for comfortable use with Qwen2.5-Coder 7B or Code Llama 7B.',
-            },
+            Modell: 'Qwen2.5-Coder 3B',
+            'Downloadgröße': '1,9 GB',
+            'Typische Nutzung': 'Tab-Vervollständigung, unter 16 GB VRAM',
           },
           {
-            '@type': 'Question',
-            'name': 'How do I set up Continue.dev in VS Code?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Install the Continue extension from the VS Code marketplace, then configure it to use Ollama: open the Continue sidebar, click the model selector, choose "Ollama" as provider, select your model (e.g., qwen2.5-coder:7b), and save. Continue will connect to Ollama at localhost:11434 automatically.',
-            },
+            Modell: 'Qwen2.5-Coder 7B',
+            'Downloadgröße': '4,7 GB',
+            'Typische Nutzung': 'Üblicher Einstieg',
           },
           {
-            '@type': 'Question',
-            'name': 'Is local code completion faster than cloud?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'No. Cloud completions (GitHub Copilot) are faster due to optimized servers. Local completions have higher latency but zero cost and zero privacy risk.',
-            },
+            Modell: 'Qwen2.5-Coder 14B',
+            'Downloadgröße': '9,0 GB',
+            'Typische Nutzung': 'Mehr Qualität, mehr Speicher',
           },
           {
-            '@type': 'Question',
-            'name': 'Can I use local completions with other IDEs (PyCharm, Neovim)?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes, but setup varies. PyCharm has an Ollama plugin. For Neovim, use cmp-ollama (completion plugin). Always check the IDE community for integrations.',
-            },
+            Modell: 'Code Llama 13B',
+            'Downloadgröße': '7,4 GB',
+            'Typische Nutzung': 'Älteres allgemeines Code-Modell',
           },
           {
-            '@type': 'Question',
-            'name': 'Can I use cloud models in Continue or Cursor?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Configure Continue to use OpenAI, Claude, or Gemini. You can also mix (local for fast, cloud for complex code).',
-            },
+            Modell: 'DeepSeek-Coder 6.7B',
+            'Downloadgröße': '3,8 GB',
+            'Typische Nutzung': 'Älteres Code-Modell',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: 'Welche Hardware und wie viel Speicher brauchen Sie?',
+        content: [
+          '**Wählen Sie das Modell nach dem verfügbaren Speicher.** Die VRAM-Stufen sind die FIM-Voreinstellungen (Fill-in-the-Middle) aus der [README von llama.vscode](https://github.com/ggml-org/llama.vscode), die RAM-Stufen stammen aus der [Cline-Dokumentation](https://docs.cline.bot/running-models-locally/overview). Die Antwortzeit hängt von Hardware, Modell und Kontextlänge ab; probieren Sie Ihr Setup aus, bevor Sie sich darauf verlassen.',
+        ],
+        columns: [
+          'Speicher',
+          'Empfohlener Einstieg',
+        ],
+        rows: [
+          {
+            Speicher: 'Unter 8 GB VRAM',
+            'Empfohlener Einstieg': 'Qwen2.5-Coder 1.5B',
           },
           {
-            '@type': 'Question',
-            'name': 'Does local code completion work offline?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. If you have pulled the model in Ollama, completions work entirely offline.',
-            },
+            Speicher: 'Unter 16 GB VRAM',
+            'Empfohlener Einstieg': 'Qwen2.5-Coder 3B',
           },
           {
-            '@type': 'Question',
-            'name': 'Can I use local LLMs for code review and chat in VS Code?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Yes. Continue.dev provides both tab completion and an inline chat mode. Highlight code in your editor, press Cmd/Ctrl+I, and type a question or instruction. The local model responds within the editor context. This works for code review, refactoring suggestions, and explanation requests.',
-            },
+            Speicher: 'Über 16 GB VRAM',
+            'Empfohlener Einstieg': 'Qwen2.5-Coder 7B',
           },
           {
-            '@type': 'Question',
-            'name': 'What happens if Ollama is not running when I open VS Code?',
-            'acceptedAnswer': {
-              '@type': 'Answer',
-              'text': 'Continue.dev will display a connection error and completions will not appear. Start Ollama with `ollama serve` in a terminal before opening VS Code. On macOS, you can set Ollama to start automatically at login in the Ollama menu bar settings.',
-            },
+            Speicher: 'Über 64 GB VRAM',
+            'Empfohlener Einstieg': 'Qwen-30B-FIM-Voreinstellung',
           },
+          {
+            Speicher: '16–32 GB RAM (Cline)',
+            'Empfohlener Einstieg': 'Kleine oder quantisierte Modelle',
+          },
+          {
+            Speicher: '32–64 GB RAM (Cline)',
+            'Empfohlener Einstieg': 'Mittelgroße Code-Modelle',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'Wie ergänzt man lokale Tab-Vervollständigung mit llama.vscode?',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode) ist eine VS-Code-Erweiterung von ggml-org, die Code aus einem lokalen llama.cpp-Server vorschlägt. Vorschläge übernehmen Sie mit `Tab`. Im Menü lassen sich auch Cloud-Modelle hinzufügen; wählen Sie eine lokale Umgebung, wenn der Code auf Ihrem Rechner bleiben muss.',
+        codeBlock: '# Die Erweiterung llama-vscode installieren, dann llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# Die Zeile passend zu Ihrem VRAM starten\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Was sind häufige Fehler bei der Einrichtung lokaler Code-Vervollständigungen?',
+        items: [
+          '**Tab-Vervollständigung von Cline erwarten.** Cline ist ein Agent. Für Vorschläge beim Tippen nutzen Sie llama.vscode.',
+          '**Ein zu großes Modell für den Speicher wählen.** Lassen Sie Speicher für Editor und Kontext frei; wechseln Sie eine Größe tiefer, wenn Antworten stocken.',
+          '**Einen Editor für lokal halten, weil er den eigenen Schlüssel akzeptiert.** Prüfen Sie, wohin Anfragen laufen, bevor Sie privaten Code senden.',
+          '**Die Prüfung auslassen.** Lesen Sie jede Änderung eines Agenten, bevor Sie sie freigeben.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Häufige Fragen zum lokalen Programmieren in VS Code',
+        faqs: [
+          {
+            q: 'Welches Modell eignet sich als Einstieg für lokales Programmieren mit Ollama?',
+            a: 'Qwen2.5-Coder 7B ist ein üblicher Einstieg; der [Ollama-Download](https://ollama.com/library/qwen2.5-coder) ist 4,7 GB groß. Bei weniger Speicher probieren Sie die Größe 3B (1,9 GB) oder 1.5B.',
+          },
+          {
+            q: 'Unterstützt Cursor (jetzt Grok Build) lokale LLMs nativ?',
+            a: 'Ein Setup für lokale Modelle ist nicht dokumentiert. Eigene Schlüssel funktionieren nur mit Chat-Modellen, die Tab-Vervollständigung nutzt eingebaute Modelle, und Anfragen laufen über die Server von Grok Build ([Dokumentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: 'Bietet Cline Tab-Vervollständigung?',
+            a: 'Cline arbeitet als Agent, der mit Ihrer Freigabe Dateien bearbeitet und Befehle ausführt, nicht als Inline-Vervollständigung. Für lokale Tab-Vervollständigung nutzen Sie llama.vscode.',
+          },
+          {
+            q: 'Wie richte ich Cline mit einem lokalen Modell ein?',
+            a: 'Ollama installieren, ein Code-Modell laden, die Cline-Erweiterung in VS Code installieren, den Anbieter Ollama mit der Basis-URL http://localhost:11434 wählen, das Modell auswählen und Compact Prompt aktivieren.',
+          },
+          {
+            q: 'Kann ich Continue.dev noch nutzen?',
+            a: 'Es läuft noch, ist aber eingestellt: Die letzte Version war v2.0.0 vom 19. Juni 2026, das Repository ist schreibgeschützt, es gibt also keine Fehlerbehebungen oder Sicherheitsupdates.',
+          },
+          {
+            q: 'Was änderte sich mit dem Wechsel von Cline zu Replit?',
+            a: 'Neue Cline-Konten sind seit dem 16. Dezember 2026 nicht mehr möglich, vorhandene Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, der Code bleibt unter Apache 2.0 verfügbar.',
+          },
+          {
+            q: 'Funktioniert lokale Code-Vervollständigung offline?',
+            a: 'Ein heruntergeladenes Modell kann ohne Internetverbindung antworten. Prüfen Sie die Cloud- und Telemetrie-Einstellungen jeder installierten Erweiterung.',
+          },
+          {
+            q: 'Gibt es ein neueres Qwen-Modell als die hier verglichenen?',
+            a: 'Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung; PromptQuorum hat Qwen4-35B-A3B nicht getestet.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Weiterführende Lektüre',
+        items: [
+          '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) -- Vergleich von Coding-Assistenten mit Unterstützung für lokale LLMs.',
+          '[Lokaler LLM-Entwickler-Stack](/de/local-llms/local-llm-developer-stack) -- Vollständiger Stack mit API-Server und Produktions-Monitoring über die IDE-Integration hinaus.',
+          '[Ollama installieren](/de/local-llms/how-to-install-ollama) -- Ollama für Code-Vervollständigungen einrichten.',
+          '[Beste lokale LLMs für Programmierung](/de/local-llms/best-local-llms-for-coding) -- Detaillierter Programmierungs-Modell-Benchmark.',
+          '[How to Install LM Studio](/de/local-llms/how-to-install-lm-studio) -- Welches Werkzeug verwenden.',
+          '[Lokale LLM OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api) -- Code-Vervollständigungs-APIs.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[Cline: Modelle lokal ausführen](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline: Wechsel zu Replit](https://cline.bot/announcement)',
+          '[Grok: Cursor ist jetzt Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build: Dokumentation zu API-Schlüsseln](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[llama.vscode-Repository (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[Warum localhost als Basis-URL in Cursor scheitert (Nutzeranleitung)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Ollama-Bibliothek: qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Continue-Repository (schreibgeschützt)](https://github.com/continuedev/continue)',
+          '[The New Stack: Cursor übernimmt Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
         ],
       },
     },
-    de: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'Lokale LLMs mit VS Code und Cursor: Einrichtung und Best Practices',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-de.webp',
-      seoTitle: 'Lokale LLMs in VS Code & Cursor: Einrichtung 2026',
-      intro: 'Continue.dev ist eingestellt: Cursor hat das Team im Juni 2026 übernommen, das finale Release war v2.0.0 am 19. Juni 2026, und das Repository ist schreibgeschützt. Es läuft weiterhin mit Ollama, erhält aber keine Fehlerbehebungen oder Sicherheitsupdates. Cline (Apache 2.0, aktiv gepflegt) ist die nächste kostenlose Alternative. VS Code und Cursor (ein KI-fokussierter Code-Editor) können beide lokale LLMs für Code-Vervollständigungen und Vorschläge nutzen, über die Continue.dev-Erweiterung (VS Code) oder direkte Integration (Cursor). Stand April 2026 sind lokale Code-Vervollständigungen praktisch für 7B-13B-Modelle und erfordern 8-16 GB RAM. Dieser Leitfaden behandelt Einrichtung, beste Modelle und Performance-Tuning.',
-      metaDescription: 'Lokale LLMs in VS Code mit Continue.dev und Cursor einrichten. Beste Modelle: Qwen-Coder 7B, Code Llama 13B. Performance-Optimierung, Latenz, VRAM-Leitfaden.',
-      publishDate: '2026-04-04',
-      readTime: '10 Min. Lesezeit',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'lokale Code-Vervollständigung',
-      toc: [
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'Performance und VRAM', anchor: '#performance' },
-        { label: 'Erweiterte Konfiguration', anchor: '#advanced' },
-        { label: 'Häufige Fehler', anchor: '#common-mistakes' },
-        { label: 'Häufig gestellte Fragen', anchor: '#faq' },
-        { label: 'Weiterführende Lektüre', anchor: '#related-reading' },
-        { label: 'Quellen', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "VS Code (über die Continue.dev-Erweiterung) und Cursor können beide lokale LLMs wie Qwen2.5-Coder 7B oder Code Llama 13B für private Code-Vervollständigungen nutzen -- läuft vollständig auf Ihrer eigenen GPU, ohne API-Schlüssel oder Cloud-Verbindung." },
-            { type: 'plain-terms', text: "Statt Ihren Code an einen Cloud-KI-Dienst zu senden, können Sie das KI-Modell auf Ihrem eigenen Computer ausführen und mit Ihrem Code-Editor verbinden. VS Code benötigt die kostenlose Continue.dev-Erweiterung; Cursor unterstützt dies nativ. Sie erhalten Autocomplete-ähnliche Vorschläge, ohne dass Ihr Code Ihren Rechner verlässt -- allerdings etwas langsamer als Cloud-Tools wie GitHub Copilot." },
-          ],
-          items: [
-            'VS Code nutzt die Continue.dev-Erweiterung, um sich mit lokalen Modellen zu verbinden (Ollama, LM Studio, vLLM).',
-            'Cursor ist ein VS Code-Fork mit eingebauter lokaler Modellunterstützung. Keine Erweiterung erforderlich.',
-            '**Beste lokale Modelle für Code**: Qwen2.5-Coder 7B, Code Llama 13B oder Mistral Small.',
-            'Erwarten Sie 2-5 Sekunden Vervollständigungslatenz auf Consumer-GPUs mit 7B-Modellen.',
-            'Stand April 2026 sind lokale Code-Completions für Einzelnutzer praktisch, noch nicht produktionsreif für Teams.',
-          ],
-        },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'Wie richten Sie Continue.dev in VS Code ein?',
-          content: 'Continue.dev ist eine VS Code-Erweiterung für lokale und Cloud-Code-Vervollständigung.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-de.svg',
-          imageCaption: 'Fünfstufiger Einrichtungsablauf für Continue.dev in VS Code, von der Installation der Erweiterung über ollama serve bis zur Konfiguration von qwen2.5-coder:7b und der Auslösung von Vervollständigungen mit Tab.',
-          codeBlock: '# 1. Installieren Sie Continue aus dem VS Code Marketplace\n# Suchen Sie nach "Continue" und klicken Sie auf "Installieren"\n\n# 2. Stellen Sie sicher, dass Ollama läuft\nollama serve\n\n# 3. Öffnen Sie Continue-Einstellungen (Strg+Umschalt+P → Continue: Einstellungen öffnen)\n# config.json wird geöffnet\n\n# 4. Konfigurieren Sie für Ihr lokales Modell:\n# Ersetzen Sie die Standard-Einstellungen durch:\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Beginnen Sie zu tippen und drücken Sie Tab für Vervollständigungen\n# Oder Strg+Umschalt+\\ zur manuellen Auslösung von Vervollständigungen',
-          codeLanguage: 'json',
-        },
-        cursor: {
-          title: 'Wie verwenden Sie lokale Modelle in Cursor?',
-          content: [
-            '**Cursor ist ein VS Code-Fork, optimiert für KI-gestützte Programmierung.** Es hat eingebaute Unterstützung für lokale Modelle über Ollama.',
-          ],
-          codeBlock: '# 1. Laden Sie Cursor von cursor.sh herunter\n# 2. Stellen Sie sicher, dass Ollama läuft\nollama serve\n\n# 3. Öffnen Sie Cursor-Einstellungen (Cmd/Strg + ,)\n# 4. Suchen Sie nach "Model" und stellen Sie ein:\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (oder Ihre Wahl)\n#    - API Base: "http://localhost:11434"\n\n# 5. Tippen Sie Code und drücken Sie Tab für Inline-Vervollständigung\n# 6. Strg+K für mehrzeilige Vervollständigung',
-          codeLanguage: 'bash',
-        },
-        bestModels: {
-          title: 'Welche Modelle eignen sich am besten für Code?',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-de.svg',
-          imageCaption: 'Vergleichstabelle von fünf lokalen Coding-Modellen -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small und DeepSeek-Coder 6,7B -- mit HumanEval-Werten, VRAM-Bedarf und Geschwindigkeit für VS Code und Cursor.',
-          content: [
-            '⚠️ **VRAM-Regel**: Haben Sie immer 2-3 GB mehr freien VRAM als das Modell benötigt. Ein 7B-Modell bei Q4 (4,7 GB) benötigt insgesamt 8 GB VRAM bei Ausführung in VS Code oder Cursor.',
-          ],
-          rows: [
-            { 'Modell': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4,7 GB', 'Geschwindigkeit': 'Schnell', 'Beste für': 'Beste Balance, schnellste' },
-            { 'Modell': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4,7 GB', 'Geschwindigkeit': 'Schnell', 'Beste für': 'Allgemeine Programmierung' },
-            { 'Modell': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4,5 GB', 'Geschwindigkeit': 'Sehr schnell', 'Beste für': 'Leichtgewicht, EU-Server' },
-            { 'Modell': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8,5 GB', 'Geschwindigkeit': 'Mittel', 'Beste für': 'Bessere Qualität bei 16GB-Maschinen' },
-            { 'Modell': 'DeepSeek-Coder 6,7B', 'HumanEval': '68%', 'VRAM': '4 GB', 'Geschwindigkeit': 'Schnell', 'Beste für': 'Leichtgewicht-Alternative' },
-          ],
-          columns: ['Modell', 'HumanEval', 'VRAM', 'Geschwindigkeit', 'Beste für'],
-        },
-        performance: {
-          id: 'performance',
-          title: 'Welche Latenz und welchen VRAM sollten Sie erwarten?',
-          content: [
-            '**Vervollständigungslatenz (Zeit bis zum ersten Token) ist kritisch für die IDE-Erfahrung.** Stand April 2026 sind hier typische Zahlen:',
-            '⚠️ **Latenz-Realitätsprüfung**: Lokale Vervollständigungen sind 2-10× langsamer als Cloud. Verwenden Sie lokal für private Arbeiten; verwenden Sie Cloud (Copilot, Claude) für zeitkritische Programmierung.',
-            '💡 **Performance-Tuning**: Reduzieren Sie `contextLength` von 2048 auf 1024 Tokens, um die Latenz zu halbieren. Kompromiss: weniger Codezeilen im Kontext für Vorschläge.',
-          ],
-          rows: [
-            { 'Hardware': 'RTX 4090 GPU', 'Modell': 'Qwen2.5-Coder 7B', 'Latenz': '0,3-0,5 Sekunden', 'Durchsatz': '150 Tokens/Sek' },
-            { 'Hardware': 'RTX 4070 GPU', 'Modell': 'Qwen2.5-Coder 7B', 'Latenz': '0,8-1,5 Sekunden', 'Durchsatz': '80 Tokens/Sek' },
-            { 'Hardware': 'M3 MacBook Pro', 'Modell': 'Qwen2.5-Coder 7B', 'Latenz': '2-3 Sekunden', 'Durchsatz': '20 Tokens/Sek' },
-            { 'Hardware': '8-Kern CPU nur', 'Modell': 'Qwen2.5-Coder 7B', 'Latenz': '5-10 Sekunden', 'Durchsatz': '3 Tokens/Sek' },
-          ],
-          columns: ['Hardware', 'Modell', 'Latenz', 'Durchsatz'],
-          note: '**Hinweis zu Performance-Daten**: Latenz und Durchsatz gemessen mit Qwen2.5-Coder 7B Q4_K_M-Format, Batch-Größe = 1, auf frischem System (keine Hintergrund-Aufgaben). Ihre tatsächliche Performance hängt ab von OS, VRAM-Verfügbarkeit, Quantisierungsformat und gleichzeitiger Last.',
-        },
-        advanced: {
-          id: 'advanced',
-          title: 'Wie konfigurieren Sie Code-Vervollständigungen für Performance?',
-          content: [
-            '**Feinabstimmung der Erfahrung mit diesen Einstellungen:**',
-            '⚠️ **Warnung**: Bei 8GB-Maschinen mit 13B-Modellen können Vervollständigungen 5-10 Sekunden dauern, wodurch die IDE träge wirkt. Bleiben Sie mit 7B-Modellen für flüssige Performance.',
-            '💡 **Pro-Tipp**: Erhöhen Sie `debounceWaitMs` auf 400-500 ms, um Flimmern zu reduzieren und unvollständige Vorschläge zu vermeiden.',
-          ],
-          codeBlock: '# config.json erweiterte Einstellungen\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # Wie viel Code-Kontext senden\n    "maxTokens": 50            # Max Tokens pro Vervollständigung\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Warten vor Anzeige (ms)\n  },\n  # Für schnellere Inferenz kleineren Kontext nutzen:\n  "models": [{\n    "contextLength": 1024      # Kleinerer Kontext = schneller\n  }]\n}\n\n# Für beste Geschwindigkeit auf 8GB-Maschinen:\n# - Verwenden Sie 7B-Modell (nicht 13B)\n# - Setzen Sie maxTokens auf 30\n# - Setzen Sie debounceWaitMs auf 500 (weniger Flimmern)',
-          codeLanguage: 'json',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Was sind häufige Fehler bei der Einrichtung lokaler Code-Vervollständigungen?',
-          items: [
-            '**Keine Debounce-Latenz-Optimierung**: Falls Vervollständigungen sich "langsam" anfühlen, erhöhen Sie debounceWaitMs (z.B. auf 400 ms), um unvollständige Vorschläge zu vermeiden.',
-            '**Verwendung eines für Ihren VRAM zu großen Modells**: Ein 13B-Modell + Editor-Overhead kann 12+ GB verwenden. Bei 8GB-Maschinen bleiben Sie mit 7B-Modellen.',
-            '**Erwartung von Cloud-Level-Code-Qualität**: GPT-5.6 ist deutlich besser bei Code als jedes 7B-Modell. Lokale Vervollständigungen sind 70-80% der Cloud-Qualität.',
-            '**Ausführung von Inferenz auf CPU**: CPU-Vervollständigungen sind unpraktisch (5-10 Sekunden Latenz). GPU ist erforderlich für nutzbare Vervollständigungen.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'FAQ: Lokale Code-Vervollständigung',
-          faqs: [
-            {
-              q: 'Welches Modell ist am besten für Codevervollständigungen mit Ollama?',
-              a: 'Qwen2.5-Coder 7B bietet das beste Verhältnis von Geschwindigkeit und Qualität, mit 72% auf HumanEval und nur 4,7 GB VRAM. Bei 16 GB+ VRAM verbessert Code Llama 13B (74% HumanEval, 8,5 GB VRAM) die Qualität weiter.',
-            },
-            {
-              q: 'Unterstützt Cursor lokale LLMs nativ?',
-              a: 'Ja. Cursor unterstützt benutzerdefinierte OpenAI-kompatible Endpunkte. Setzen Sie die Basis-URL auf http://localhost:11434/v1 und geben Sie einen beliebigen API-Schlüssel ein (Ollama erfordert keine Authentifizierung). Wählen Sie Ihr Ollama-Modell aus dem Modell-Dropdown, und Cursor leitet Anfragen an Ihr lokales Modell weiter.',
-            },
-            {
-              q: 'Wie viel VRAM ist mindestens für nutzbare lokale Codevervollständigungen nötig?',
-              a: '8 GB VRAM sind das Minimum für nutzbare Codevervollständigungen mit einem 7B-Modell bei Q4_K_M-Quantisierung (~4,5 GB). Bei nur 8 GB haben Sie wenig Spielraum. 12 GB oder mehr werden für komfortablen Einsatz mit Qwen2.5-Coder 7B oder Code Llama 7B empfohlen.',
-            },
-            {
-              q: 'Wie richte ich Continue.dev in VS Code ein?',
-              a: 'Installieren Sie die Continue-Erweiterung aus dem VS Code Marketplace, konfigurieren Sie sie dann für Ollama: Öffnen Sie die Continue-Seitenleiste, klicken Sie auf die Modellauswahl, wählen Sie "Ollama" als Provider, wählen Sie Ihr Modell (z. B. qwen2.5-coder:7b) und speichern Sie. Continue verbindet sich automatisch mit Ollama unter localhost:11434.',
-            },
-            {
-              q: 'Kann ich lokale LLMs für Code-Review und Chat in VS Code nutzen?',
-              a: 'Ja. Continue.dev bietet sowohl Tab-Vervollständigung als auch einen Inline-Chat-Modus. Markieren Sie Code in Ihrem Editor, drücken Sie Cmd/Strg+I, und geben Sie eine Frage oder Anweisung ein. Das lokale Modell antwortet im Editor-Kontext. Dies funktioniert für Code-Reviews, Refactoring-Vorschläge und Erklärungsanfragen.',
-            },
-            {
-              q: 'Was passiert, wenn Ollama beim Öffnen von VS Code nicht läuft?',
-              a: 'Continue.dev zeigt einen Verbindungsfehler an, und Vervollständigungen erscheinen nicht. Starten Sie Ollama mit `ollama serve` in einem Terminal, bevor Sie VS Code öffnen. Unter macOS können Sie Ollama in den Ollama-Menüleisteneinstellungen automatisch beim Login starten lassen.',
-            },
-            {
-              q: 'Ist lokale Code-Vervollständigung schneller als Cloud?',
-              a: 'Nein. Cloud-Vervollständigungen (GitHub Copilot) sind schneller wegen optimierter Server. Lokale Vervollständigungen haben höhere Latenz, aber Null-Kosten und Null-Datenschutzrisiko.',
-            },
-            {
-              q: 'Kann ich lokale Vervollständigungen mit anderen IDEs nutzen (PyCharm, Neovim)?',
-              a: 'Ja, aber Setup variiert. PyCharm hat ein Ollama-Plugin. Für Neovim verwenden Sie cmp-ollama (Completion-Plugin). Prüfen Sie immer die IDE-Community auf Integrationen.',
-            },
-            {
-              q: 'Kann ich Cloud-Modelle in Continue oder Cursor verwenden?',
-              a: 'Ja. Konfigurieren Sie Continue für OpenAI, Claude oder Gemini. Sie können auch mischen (lokal für schnell, Cloud für komplexer Code).',
-            },
-            {
-              q: 'Funktioniert lokale Code-Vervollständigung offline?',
-              a: 'Ja. Falls Sie das Modell in Ollama gepullt haben, funktionieren Vervollständigungen vollständig offline.',
-            },
-            { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
-          ],
-        },
-        countrySpecific: {
-          id: 'country-specific-de',
-          title: 'Lokale LLMs für deutsche Entwickler: DSGVO, Cursor und Privacy',
-          content: [
-            'Für deutsche Softwareentwickler ist Cursor ein zweischneidiges Schwert: Leistungsstarke KI-Features, aber Code wird an US-Server übertragen. Bei Projekten mit personenbezogenen Daten, Kundendaten oder vertraulichem Quellcode ist dies nach DSGVO Art. 28 (Auftragsverarbeitung) problematisch ohne entsprechenden DPA mit Anthropic/OpenAI.',
-            'Die datenschutzkonforme Alternative: Continue.dev mit lokalem LLM (Ollama + DeepSeek Coder oder Qwen3-Coder). Kein Code verlässt das Gerät, kein DPA nötig, BSI Grundschutz-kompatibel. Abstriche bei der Modellqualität gegenüber Claude Sonnet 5 sind bei einigen Tasks spürbar, bei anderen nicht.',
-          ],
-          items: [
-            '**DSGVO und Cursor:** Cursor überträgt Code-Snippets zur KI-Verarbeitung. Für Open-Source-Projekte unproblematisch. Für Projekte mit Gesundheits-, Finanz- oder personenbezogenen Daten: Cursor Business mit EU Data Residency-Option prüfen oder auf lokale Alternative wechseln.',
-            '**Continue.dev DE-Konfiguration:** Continue.dev lässt sich vollständig lokal betreiben. `~/.continue/config.json` mit Ollama-Backend: `"provider": "ollama"`, `"model": "qwen2.5-coder:7b"`. Deutsche VS Code Lokalisierung (de-DE) funktioniert problemlos mit Continue.',
-            '**Deutsche Entwickler-Community:** query „cursor ローカルllm" zeigt JA-Signal — DE-Äquivalent: Heise Developer, Golem.de, t3n.de als primäre News-Quellen. GitHub-Stars für Continue.dev (>20k) spiegeln globale Akzeptanz wider.',
-            '**Empfohlene Modelle für Code-Completion (DE-Kontext):** Qwen3-Coder-7B (beste Balance), DeepSeek Coder V2 (stärkste Reasoning-Leistung), Codestral Mamba (schnell auf CPU). Alle via Ollama verfügbar.',
-            '**JetBrains-Nutzer in DE:** Continue.dev unterstützt auch JetBrains IDEs (IntelliJ, WebStorm, PyCharm) — in Deutschland oft beliebter als VS Code, besonders in Java/Kotlin-Shops.',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Weiterführende Lektüre',
-          items: [
-            '[Beste KI-Coding-Assistenten für lokale LLM](/de/local-llms/best-ai-coding-assistant-local-llm) -- Umfassender Vergleich von Cursor, Continue.dev, Cody, Tabnine und Windsurf mit Unterstützung für lokale LLMs.',
-            '[Lokaler LLM-Entwickler-Stack](/de/local-llms/local-llm-developer-stack) -- Vollständiger Stack mit API-Server und Produktions-Monitoring über die IDE-Integration hinaus.',
-            '[Ollama installieren](/de/local-llms/how-to-install-ollama) -- Ollama für Code-Vervollständigungen einrichten.',
-            '[Beste lokale LLMs für Programmierung](/de/local-llms/best-local-llms-for-coding) -- Detaillierter Programmierungs-Modell-Benchmark.',
-            '[How to Install LM Studio](/de/local-llms/how-to-install-lm-studio) -- Welches Werkzeug verwenden.',
-            '[Lokale LLM OpenAI-kompatible API](/de/local-llms/local-llm-openai-compatible-api) -- Code-Vervollständigungs-APIs.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Quellen',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
-        },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'Lokale LLMs mit VS Code und Cursor (jetzt Grok Build): Einrichtung',
+      description: 'Lokales LLM in VS Code mit Cline und llama.vscode: Einrichtung, Modellgrößen, Hardware und was Grok Build (ehemals Cursor) lokal kann und was nicht.',
+      url: 'https://www.promptquorum.com/de/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'Lokale LLMs mit VS Code und Cursor: Einrichtung und Best Practices',
-        'description': 'Lokale LLMs in VS Code mit Continue.dev und Cursor einrichten. Beste Modelle: Qwen-Coder 7B, Code Llama 13B. Performance-Optimierung, Latenz, VRAM-Leitfaden.',
-        'url': 'https://www.promptquorum.com/de/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'de',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Wie man lokale LLMs mit VS Code und Cursor 2026 nutzt',
-        'description': 'Wie man lokale LLMs in VS Code und Cursor für private, schnelle Code-Unterstützung mit PromptQuorum-Integration nutzt.',
-        'url': 'https://www.promptquorum.com/de/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Installieren Sie Continue.dev für VS Code', 'text': 'Installieren Sie die Continue-Erweiterung aus dem VS Code Marketplace und konfigurieren Sie sie, um auf Ihren lokalen Ollama-Server zu zeigen.' },
-          { '@type': 'HowToStep', 'name': 'Konfigurieren Sie Cursor mit lokalem LLM', 'text': 'In Cursor-Einstellungen stellen Sie den KI-Anbieter auf Ihren lokalen Ollama-Endpunkt (http://localhost:11434).' },
-          { '@type': 'HowToStep', 'name': 'Wählen Sie ein Programmierungs-Modell', 'text': 'Verwenden Sie Qwen2.5-Coder 7B oder DeepSeek-Coder für beste lokale Code-Vervollständigungsergebnisse.' },
-          { '@type': 'HowToStep', 'name': 'Testen Sie Prompts mit PromptQuorum', 'text': 'Vergleichen Sie Programmierungs-Prompt-Antworten über mehrere lokale Modelle mit PromptQuorum, um das beste für Ihren Workflow zu finden.' }
-        ]
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'Welches Modell ist am besten für Codevervollständigungen mit Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Qwen2.5-Coder 7B bietet das beste Verhältnis von Geschwindigkeit und Qualität, mit 72% auf HumanEval und nur 4,7 GB VRAM. Bei 16 GB+ VRAM verbessert Code Llama 13B (74% HumanEval, 8,5 GB VRAM) die Qualität weiter.' } },
-          { '@type': 'Question', name: 'Unterstützt Cursor lokale LLMs nativ?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Cursor unterstützt benutzerdefinierte OpenAI-kompatible Endpunkte. Setzen Sie die Basis-URL auf http://localhost:11434/v1 und geben Sie einen beliebigen API-Schlüssel ein (Ollama erfordert keine Authentifizierung). Wählen Sie Ihr Ollama-Modell aus dem Modell-Dropdown, und Cursor leitet Anfragen an Ihr lokales Modell weiter.' } },
-          { '@type': 'Question', name: 'Wie viel VRAM ist mindestens für nutzbare lokale Codevervollständigungen nötig?', acceptedAnswer: { '@type': 'Answer', text: '8 GB VRAM sind das Minimum für nutzbare Codevervollständigungen mit einem 7B-Modell bei Q4_K_M-Quantisierung (~4,5 GB). Bei nur 8 GB haben Sie wenig Spielraum. 12 GB oder mehr werden für komfortablen Einsatz mit Qwen2.5-Coder 7B oder Code Llama 7B empfohlen.' } },
-          { '@type': 'Question', name: 'Wie richte ich Continue.dev in VS Code ein?', acceptedAnswer: { '@type': 'Answer', text: 'Installieren Sie die Continue-Erweiterung aus dem VS Code Marketplace, konfigurieren Sie sie dann für Ollama: Öffnen Sie die Continue-Seitenleiste, klicken Sie auf die Modellauswahl, wählen Sie "Ollama" als Provider, wählen Sie Ihr Modell (z. B. qwen2.5-coder:7b) und speichern Sie. Continue verbindet sich automatisch mit Ollama unter localhost:11434.' } },
-          { '@type': 'Question', name: 'Kann ich lokale LLMs für Code-Review und Chat in VS Code nutzen?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Continue.dev bietet sowohl Tab-Vervollständigung als auch einen Inline-Chat-Modus. Markieren Sie Code in Ihrem Editor, drücken Sie Cmd/Strg+I, und geben Sie eine Frage oder Anweisung ein. Das lokale Modell antwortet im Editor-Kontext. Dies funktioniert für Code-Reviews, Refactoring-Vorschläge und Erklärungsanfragen.' } },
-          { '@type': 'Question', name: 'Was passiert, wenn Ollama beim Öffnen von VS Code nicht läuft?', acceptedAnswer: { '@type': 'Answer', text: 'Continue.dev zeigt einen Verbindungsfehler an, und Vervollständigungen erscheinen nicht. Starten Sie Ollama mit `ollama serve` in einem Terminal, bevor Sie VS Code öffnen. Unter macOS können Sie Ollama in den Ollama-Menüleisteneinstellungen automatisch beim Login starten lassen.' } },
-          { '@type': 'Question', name: 'Ist lokale Code-Vervollständigung schneller als Cloud?', acceptedAnswer: { '@type': 'Answer', text: 'Nein. Cloud-Vervollständigungen (GitHub Copilot) sind schneller wegen optimierter Server. Lokale Vervollständigungen haben höhere Latenz, aber Null-Kosten und Null-Datenschutzrisiko.' } },
-          { '@type': 'Question', name: 'Kann ich lokale Vervollständigungen mit anderen IDEs nutzen (PyCharm, Neovim)?', acceptedAnswer: { '@type': 'Answer', text: 'Ja, aber Setup variiert. PyCharm hat ein Ollama-Plugin. Für Neovim verwenden Sie cmp-ollama (Completion-Plugin). Prüfen Sie immer die IDE-Community auf Integrationen.' } },
-          { '@type': 'Question', name: 'Kann ich Cloud-Modelle in Continue oder Cursor verwenden?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Konfigurieren Sie Continue für OpenAI, Claude oder Gemini. Sie können auch mischen (lokal für schnell, Cloud für komplexer Code).' } },
-          { '@type': 'Question', name: 'Funktioniert lokale Code-Vervollständigung offline?', acceptedAnswer: { '@type': 'Answer', text: 'Ja. Falls Sie das Modell in Ollama gepullt haben, funktionieren Vervollständigungen vollständig offline.' } },
-        ]
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'Lokale LLMs mit VS Code und Cursor: Einrichtung und Best Practices',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'VS Code nutzt die Continue.dev-Erweiterung, um sich mit lokalen Modellen zu verbinden (Ollama, LM Studio, vLLM).' },
-          { '@type': 'ListItem', position: 2, name: 'Cursor ist ein VS Code-Fork mit eingebauter lokaler Modellunterstützung. Keine Erweiterung erforderlich.' },
-          { '@type': 'ListItem', position: 3, name: '**Beste lokale Modelle für Code**: Qwen2.5-Coder 7B, Code Llama 13B oder Mistral Small.' },
-          { '@type': 'ListItem', position: 4, name: 'Erwarten Sie 2-5 Sekunden Vervollständigungslatenz auf Consumer-GPUs mit 7B-Modellen.' },
-          { '@type': 'ListItem', position: 5, name: 'Stand April 2026 sind lokale Code-Completions für Einzelnutzer praktisch, noch nicht produktionsreif für Teams.' },
+      inLanguage: 'de',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
         ],
       },
     },
-    fr: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'LLM Locaux avec VS Code et Cursor : Configuration et Bonnes Pratiques',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-fr.webp',
-      seoTitle: 'LLM Locaux dans VS Code & Cursor : Configuration 2026',
-      intro: 'Continue.dev est arrêté : Cursor a racheté son équipe en juin 2026, la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule. Il fonctionne encore avec Ollama mais ne reçoit ni correctifs ni mises à jour de sécurité. Cline (Apache 2.0, activement maintenu) est l’alternative gratuite la plus proche. VS Code et Cursor (un éditeur de code axé sur l\'IA) peuvent tous deux utiliser des LLM locaux pour les complétions et suggestions de code, via l\'extension Continue.dev (VS Code) ou l\'intégration directe (Cursor). Les complétions de code locales sont pratiques pour les modèles 7B-13B et nécessitent 8-16 Go de RAM. Ce guide couvre la configuration, les meilleurs modèles et l\'optimisation des performances.',
-      metaDescription: 'Configurez les LLM locaux dans VS Code avec Continue.dev et Cursor. Meilleurs modèles : Qwen-Coder 7B, Code Llama 13B. Performance, latence, RAM.',
-      publishDate: '2026-04-04',
-      readTime: '9 min de lecture',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'complétions de code locales',
-      toc: [
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'Performance et RAM', anchor: '#performance' },
-        { label: 'Configuration avancée', anchor: '#advanced' },
-        { label: 'Erreurs courantes', anchor: '#common-mistakes' },
-        { label: 'Questions fréquentes', anchor: '#faq' },
-        { label: 'Lectures connexes', anchor: '#related-reading' },
-        { label: 'Sources', anchor: '#sources' },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'So richten Sie ein lokales Code-Modell in VS Code ein',
+      description: 'Lokales LLM in VS Code mit Cline und llama.vscode: Einrichtung, Modellgrößen, Hardware und was Grok Build (ehemals Cursor) lokal kann und was nicht.',
+      url: 'https://www.promptquorum.com/de/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: 'Ollama installieren und Modell laden',
+          text: 'Ollama installieren und ausführen: ollama pull qwen2.5-coder:7b',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Cline einrichten',
+          text: 'Die Cline-Erweiterung installieren, den Anbieter Ollama mit der Basis-URL http://localhost:11434 wählen und Compact Prompt aktivieren.',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Tab-Vervollständigung ergänzen',
+          text: 'llama.vscode installieren und einen llama.cpp-Server mit der Voreinstellung passend zum VRAM starten.',
+        },
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: "VS Code (via l'extension Continue.dev) et Cursor peuvent tous deux utiliser des LLM locaux comme Qwen2.5-Coder 7B ou Code Llama 13B pour des complétions de code privées, s'exécutant entièrement sur votre propre GPU sans clé API ni connexion cloud." },
-            { type: 'plain-terms', text: "Au lieu d'envoyer votre code à un service d'IA cloud, vous pouvez exécuter le modèle d'IA sur votre propre ordinateur et le connecter à votre éditeur de code. VS Code nécessite l'extension gratuite Continue.dev ; Cursor le prend en charge nativement. Vous obtenez des suggestions type autocomplétion sans que votre code ne quitte votre machine, bien que ce soit un peu plus lent que des outils cloud comme GitHub Copilot." },
-          ],
-          items: [
-            'VS Code utilise l\'extension Continue.dev pour se connecter aux modèles locaux (Ollama, LM Studio, vLLM).',
-            'Cursor est un fork VS Code avec support de modèle local intégré. Aucune extension requise.',
-            '**Meilleurs modèles locaux pour le code** : Qwen2.5-Coder 7B, Code Llama 13B ou Mistral Small.',
-            'Attendez-vous à 2-5 secondes de latence de complétude sur les GPU grand public avec des modèles 7B.',
-            'Les complétions de code locales sont pratiques aujourd\'hui pour un usage personnel, mais pas encore prêtes pour la production en équipe.',
-          ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Welches Modell eignet sich als Einstieg für lokales Programmieren mit Ollama?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7B ist ein üblicher Einstieg; der Ollama-Download ist 4,7 GB groß. Bei weniger Speicher probieren Sie die Größe 3B (1,9 GB) oder 1.5B.',
+          },
         },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'Comment configurer Continue.dev dans VS Code ?',
-          content: 'Continue.dev est une extension VS Code pour les complétions de code locales et cloud.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-fr.svg',
-          imageCaption: 'Flux de configuration en cinq étapes pour Continue.dev dans VS Code, de l\'installation de l\'extension à ollama serve jusqu\'à la configuration de qwen2.5-coder:7b et au déclenchement des complétions avec Tab.',
-          codeBlock: '# 1. Installez Continue depuis la marketplace VS Code\n# Recherchez "Continue" et cliquez sur Installer\n\n# 2. Assurez-vous qu\'Ollama fonctionne\nollama serve\n\n# 3. Ouvrez les paramètres de Continue (Ctrl+Maj+P → Continue: Ouvrir les paramètres)\n# config.json s\'ouvre\n\n# 4. Configurez pour votre modèle local :\n# Remplacez les paramètres par défaut :\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Commencez à coder et appuyez sur Tab pour les complétions\n# Ou Ctrl+Maj+\\ pour déclencher manuellement les complétions',
-          codeLanguage: 'json',
+        {
+          '@type': 'Question',
+          name: 'Unterstützt Cursor (jetzt Grok Build) lokale LLMs nativ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ein Setup für lokale Modelle ist nicht dokumentiert. Eigene Schlüssel funktionieren nur mit Chat-Modellen, die Tab-Vervollständigung nutzt eingebaute Modelle, und Anfragen laufen über die Server von Grok Build (Dokumentation).',
+          },
         },
-        cursor: {
-          title: 'Comment utiliser des modèles locaux dans Cursor ?',
-          content: [
-            '**Cursor est un fork VS Code optimisé pour le codage assisté par IA.** Il dispose du support intégré des modèles locaux via Ollama.',
-          ],
-          codeBlock: '# 1. Téléchargez Cursor depuis cursor.sh\n# 2. Assurez-vous qu\'Ollama fonctionne\nollama serve\n\n# 3. Ouvrez les paramètres de Cursor (Cmd/Ctrl + ,)\n# 4. Recherchez "Model" et définissez :\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (ou votre choix)\n#    - API Base: "http://localhost:11434"\n\n# 5. Tapez du code et appuyez sur Tab pour les complétions inline\n# 6. Ctrl+K pour les complétions multiligne',
-          codeLanguage: 'bash',
+        {
+          '@type': 'Question',
+          name: 'Bietet Cline Tab-Vervollständigung?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Cline arbeitet als Agent, der mit Ihrer Freigabe Dateien bearbeitet und Befehle ausführt, nicht als Inline-Vervollständigung. Für lokale Tab-Vervollständigung nutzen Sie llama.vscode.',
+          },
         },
-        bestModels: {
-          title: 'Quels modèles conviennent le mieux au code ?',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-fr.svg',
-          imageCaption: 'Tableau comparatif de cinq modèles de codage locaux -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small et DeepSeek-Coder 6,7B -- avec scores HumanEval, besoins en RAM et vitesse pour VS Code et Cursor.',
-          content: [
-            '⚠️ **Règle RAM** : Ayez toujours 2-3 Go de RAM libre de plus que ce que le modèle nécessite. Un modèle 7B en Q4 (4,7 Go) nécessite 8 Go de RAM totale lors de l\'exécution dans VS Code ou Cursor.',
-          ],
-          rows: [
-            { 'Modèle': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'RAM': '4,7 Go', 'Vitesse': 'Rapide', 'Meilleur pour': 'Meilleur équilibre, le plus rapide' },
-            { 'Modèle': 'Code Llama 7B', 'HumanEval': '69%', 'RAM': '4,7 Go', 'Vitesse': 'Rapide', 'Meilleur pour': 'Codage général' },
-            { 'Modèle': 'Mistral Small', 'HumanEval': '61%', 'RAM': '4,5 Go', 'Vitesse': 'Très rapide', 'Meilleur pour': 'Léger, serveurs UE' },
-            { 'Modèle': 'Code Llama 13B', 'HumanEval': '74%', 'RAM': '8,5 Go', 'Vitesse': 'Moyen', 'Meilleur pour': 'Meilleure qualité sur 16Go' },
-            { 'Modèle': 'DeepSeek-Coder 6,7B', 'HumanEval': '68%', 'RAM': '4 Go', 'Vitesse': 'Rapide', 'Meilleur pour': 'Alternative légère' },
-          ],
-          columns: ['Modèle', 'HumanEval', 'RAM', 'Vitesse', 'Meilleur pour'],
+        {
+          '@type': 'Question',
+          name: 'Wie richte ich Cline mit einem lokalen Modell ein?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ollama installieren, ein Code-Modell laden, die Cline-Erweiterung in VS Code installieren, den Anbieter Ollama mit der Basis-URL http://localhost:11434 wählen, das Modell auswählen und Compact Prompt aktivieren.',
+          },
         },
-        performance: {
-          id: 'performance',
-          title: 'Quelle latence et quelle RAM devez-vous attendre ?',
-          content: [
-            '**La latence de complétude (temps jusqu\'au premier jeton) est critique pour l\'expérience de l\'IDE.** À partir d\'avril 2026, voici les chiffres typiques :',
-            '⚠️ **Vérification de la réalité de la latence** : Les complétions locales sont 2-10× plus lentes que le cloud. Utilisez le local pour le travail privé ; utilisez le cloud (Copilot, Claude) pour le codage sensible au temps.',
-            '💡 **Optimisation des performances** : Réduisez `contextLength` de 2048 à 1024 jetons pour réduire la latence de moitié. Compromis : moins de lignes de code dans le contexte pour les suggestions.',
-          ],
-          rows: [
-            { 'Matériel': 'RTX 4090 GPU', 'Modèle': 'Qwen2.5-Coder 7B', 'Latence': '0,3-0,5 sec', 'Débit': '150 jetons/sec' },
-            { 'Matériel': 'RTX 4070 GPU', 'Modèle': 'Qwen2.5-Coder 7B', 'Latence': '0,8-1,5 sec', 'Débit': '80 jetons/sec' },
-            { 'Matériel': 'M3 MacBook Pro', 'Modèle': 'Qwen2.5-Coder 7B', 'Latence': '2-3 sec', 'Débit': '20 jetons/sec' },
-            { 'Matériel': 'CPU 8 cœurs uniquement', 'Modèle': 'Qwen2.5-Coder 7B', 'Latence': '5-10 sec', 'Débit': '3 jetons/sec' },
-          ],
-          columns: ['Matériel', 'Modèle', 'Latence', 'Débit'],
-          note: '**Remarque sur les données de performance** : Latence et débit mesurés avec format Qwen2.5-Coder 7B Q4_K_M, taille de lot = 1, sur système frais (pas de tâches en arrière-plan). Vos performances réelles dépendent du SE, de la disponibilité RAM, du format de quantification et de la charge simultanée.',
+        {
+          '@type': 'Question',
+          name: 'Kann ich Continue.dev noch nutzen?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Es läuft noch, ist aber eingestellt: Die letzte Version war v2.0.0 vom 19. Juni 2026, das Repository ist schreibgeschützt, es gibt also keine Fehlerbehebungen oder Sicherheitsupdates.',
+          },
         },
-        advanced: {
-          id: 'advanced',
-          title: 'Comment configurez-vous les complétions de code pour les performances ?',
-          content: [
-            '**Affinez l\'expérience avec ces paramètres :**',
-            '⚠️ **Avertissement** : Sur les machines 8Go avec des modèles 13B, les complétions peuvent prendre 5-10 secondes, ce qui rend l\'IDE peu réactif. Restez avec les modèles 7B pour une performance fluide.',
-            '💡 **Conseil pro** : Augmentez `debounceWaitMs` à 400-500 ms pour réduire le scintillement et éviter d\'afficher des suggestions incomplètes.',
-          ],
-          codeBlock: '# Paramètres avancés config.json\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # Combien de contexte de code envoyer\n    "maxTokens": 50            # Jetons max par complétude\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Attendre avant d\'afficher (ms)\n  },\n  # Pour une inférence plus rapide, utilisez un contexte plus petit :\n  "models": [{\n    "contextLength": 1024      # Contexte plus petit = plus rapide\n  }]\n}\n\n# Pour la meilleure vitesse sur machines 8Go :\n# - Utilisez le modèle 7B (pas 13B)\n# - Réglez maxTokens sur 30\n# - Réglez debounceWaitMs sur 500 (moins de scintillement)',
-          codeLanguage: 'json',
+        {
+          '@type': 'Question',
+          name: 'Was änderte sich mit dem Wechsel von Cline zu Replit?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Neue Cline-Konten sind seit dem 16. Dezember 2026 nicht mehr möglich, vorhandene Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, der Code bleibt unter Apache 2.0 verfügbar.',
+          },
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Quelles sont les erreurs courantes lors de la configuration des complétions de code local ?',
-          items: [
-            '**Ne pas optimiser la latence de debounce** : Si les complétions semblent « lentes », augmentez debounceWaitMs (par exemple à 400 ms) pour éviter les suggestions incomplètes.',
-            '**Utiliser un modèle trop grand pour votre RAM** : Un modèle 13B + surcharge d\'éditeur peut utiliser 12+ Go. Sur les machines 8Go, restez avec les modèles 7B.',
-            '**Attendre une qualité de code au niveau du cloud** : GPT-5.6 est bien meilleur pour le code que n\'importe quel modèle 7B. Les complétions locales représentent 70-80% de la qualité cloud.',
-            '**Exécution de l\'inférence sur CPU** : Les complétions CPU sont impratiques (latence 5-10 secondes). GPU est requis pour les complétions utilisables.',
-          ],
+        {
+          '@type': 'Question',
+          name: 'Funktioniert lokale Code-Vervollständigung offline?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ein heruntergeladenes Modell kann ohne Internetverbindung antworten. Prüfen Sie die Cloud- und Telemetrie-Einstellungen jeder installierten Erweiterung.',
+          },
         },
-        faqSection: {
-          id: 'faq',
-          title: 'FAQ : Complétions de code locales',
-          faqs: [
-            {
-              q: 'Quel modèle est le meilleur pour les complétions de code avec Ollama ?',
-              a: "Qwen2.5-Coder 7B offre le meilleur équilibre entre vitesse et qualité, avec un score de 72 % sur HumanEval et seulement 4,7 Go de VRAM. Avec 16 Go de VRAM ou plus, Code Llama 13B (74 % HumanEval, 8,5 Go de VRAM) améliore encore la qualité.",
-            },
-            {
-              q: 'Cursor prend-il en charge nativement les LLM locaux ?',
-              a: "Oui. Cursor prend en charge les points de terminaison personnalisés compatibles OpenAI. Définissez l'URL de base sur http://localhost:11434/v1 et saisissez n'importe quelle clé API (Ollama ne nécessite pas d'authentification). Sélectionnez votre modèle Ollama dans le menu déroulant des modèles, et Cursor acheminera les requêtes vers votre modèle local.",
-            },
-            {
-              q: 'Quelle est la VRAM minimale pour des complétions de code locales utilisables ?',
-              a: "8 Go de VRAM constituent le minimum pour des complétions utilisables avec un modèle 7B en quantification Q4_K_M (~4,5 Go). Avec seulement 8 Go, la marge est faible. 12 Go ou plus sont recommandés pour un usage confortable avec Qwen2.5-Coder 7B ou Code Llama 7B.",
-            },
-            {
-              q: 'Comment configurer Continue.dev dans VS Code ?',
-              a: "Installez l'extension Continue depuis le VS Code Marketplace, puis configurez-la pour utiliser Ollama : ouvrez la barre latérale Continue, cliquez sur le sélecteur de modèle, choisissez « Ollama » comme fournisseur, sélectionnez votre modèle (par ex. qwen2.5-coder:7b), puis enregistrez. Continue se connectera automatiquement à Ollama sur localhost:11434.",
-            },
-            {
-              q: 'Puis-je utiliser des LLM locaux pour la revue de code et le chat dans VS Code ?',
-              a: "Oui. Continue.dev propose à la fois la complétion par tabulation et un mode de chat en ligne. Sélectionnez du code dans votre éditeur, appuyez sur Cmd/Ctrl+I, puis saisissez une question ou une instruction. Le modèle local répond dans le contexte de l'éditeur. Cela fonctionne pour la revue de code, les suggestions de refactoring et les demandes d'explication.",
-            },
-            {
-              q: "Que se passe-t-il si Ollama n'est pas lancé à l'ouverture de VS Code ?",
-              a: "Continue.dev affichera une erreur de connexion et aucune complétion n'apparaîtra. Démarrez Ollama avec `ollama serve` dans un terminal avant d'ouvrir VS Code. Sur macOS, vous pouvez configurer Ollama pour qu'il démarre automatiquement à la connexion dans les réglages de la barre de menus Ollama.",
-            },
-            {
-              q: 'Les complétions de code locales sont-elles plus rapides que le cloud ?',
-              a: 'Non. Les complétions cloud (GitHub Copilot) sont plus rapides en raison des serveurs optimisés. Les complétions locales ont une latence plus élevée mais zéro coût et zéro risque de confidentialité.',
-            },
-            {
-              q: 'Puis-je utiliser les complétions locales avec d\'autres IDE (PyCharm, Neovim) ?',
-              a: 'Oui, mais la configuration varie. PyCharm a un plugin Ollama. Pour Neovim, utilisez cmp-ollama (plugin de complétions). Vérifiez toujours auprès de la communauté IDE les intégrations.',
-            },
-            {
-              q: 'Puis-je utiliser les modèles cloud dans Continue ou Cursor ?',
-              a: 'Oui. Configurez Continue pour utiliser OpenAI, Claude ou Gemini. Vous pouvez également mélanger (local pour rapide, cloud pour code complexe).',
-            },
-            {
-              q: 'Les complétions de code locales fonctionnent-elles hors ligne ?',
-              a: 'Oui. Si vous avez tiré le modèle dans Ollama, les complétions fonctionnent entièrement hors ligne.',
-            },
-            { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
-          ],
+        {
+          '@type': 'Question',
+          name: 'Gibt es ein neueres Qwen-Modell als die hier verglichenen?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ja. Laut dem offiziellen Qwen4-Repository hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung; PromptQuorum hat Qwen4-35B-A3B nicht getestet.',
+          },
         },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lectures connexes',
-          items: [
-            '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) -- Comparaison complète de Cursor, Continue.dev, Cody, Tabnine et Windsurf avec support LLM local.',
-            '[Stack LLM Développeur Local](/fr/local-llms/local-llm-developer-stack) -- Stack complet avec serveur API et monitoring de production au-delà de l\'intégration IDE.',
-            '[Installer Ollama](/fr/local-llms/how-to-install-ollama) -- Configurer Ollama pour les complétions de code.',
-            '[Meilleurs LLM locaux pour le codage](/fr/local-llms/best-local-llms-for-coding) -- Benchmark détaillé du modèle de codage.',
-            '[How to Install LM Studio](/fr/local-llms/how-to-install-lm-studio) -- Quel outil utiliser.',
-            '[API compatible OpenAI LLM local](/fr/local-llms/local-llm-openai-compatible-api) -- APIs de complétions de code.',
-          ],
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'Lokale LLMs mit VS Code und Cursor (jetzt Grok Build): Einrichtung',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Cline verbindet sich mit Ollama (Port 11434) oder LM Studio (Port 1234); es ist ein Agent, keine Tab-Vervollständigung.',
         },
-        sources: {
-          title: 'Sources',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'llama.vscode bietet lokale Tab-Vervollständigung über llama.cpp.',
         },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Cursor heißt jetzt Grok Build. Eigene API-Schlüssel funktionieren nur mit Chat-Modellen, die Tab-Vervollständigung nutzt weiterhin die eingebauten Modelle (Dokumentation).',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Continue.dev ist schreibgeschützt und erhält keine Fehlerbehebungen oder Sicherheitsupdates.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'Wählen Sie die Modellgröße nach Ihrem Speicher: Größere Modelle brauchen mehr VRAM oder RAM.',
+        },
+      ],
+    },
+  },
+  fr: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: 'LLM locaux avec VS Code et Cursor (devenu Grok Build) : configuration',
+    seoTitle: 'LLM Locaux dans VS Code & Cursor : Configuration 2026',
+    intro: 'Pour une configuration locale dans VS Code, utilisez [Cline](https://docs.cline.bot/running-models-locally/overview) (Apache 2.0) avec Ollama ou LM Studio pour le chat et les tâches d\'agent, et [llama.vscode](https://github.com/ggml-org/llama.vscode) pour la complétion par Tab. Continue.dev est abandonné : son dépôt est en lecture seule et la dernière version était la v2.0.0 du 19 juin 2026. Cursor a été [renommé Grok Build](https://grok.com/news/cursor-is-now-grok-build) le 30 novembre 2026 ; sa complétion Tab et le routage des requêtes restent sur les serveurs de Grok Build. Ce guide couvre la configuration, la taille des modèles et le matériel.',
+    metaDescription: 'LLM local dans VS Code avec Cline et llama.vscode : configuration, tailles de modèles, matériel et limites de Grok Build (ex-Cursor) en local.',
+    publishDate: '2026-04-04',
+    readTime: '9 min de lecture',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'complétions de code locales',
+    toc: [
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LLM Locaux avec VS Code et Cursor : Configuration et Bonnes Pratiques',
-        'description': 'Configurez les LLM locaux dans VS Code avec Continue.dev et Cursor. Meilleurs modèles : Qwen-Coder 7B, Code Llama 13B. Performance, latence, RAM.',
-        'url': 'https://www.promptquorum.com/fr/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'fr',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      {
+        label: 'Matériel et mémoire',
+        anchor: '#performance',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Comment utiliser les LLM locaux avec VS Code et Cursor 2026',
-        'description': 'Comment utiliser les LLM locaux dans VS Code et Cursor pour l\'assistance code privée et rapide avec intégration PromptQuorum.',
-        'url': 'https://www.promptquorum.com/fr/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Installez Continue.dev pour VS Code', 'text': 'Installez l\'extension Continue depuis la marketplace VS Code et configurez-la pour pointer vers votre serveur Ollama local.' },
-          { '@type': 'HowToStep', 'name': 'Configurez Cursor avec LLM local', 'text': 'Dans les paramètres de Cursor, réglez le fournisseur d\'IA sur votre point de terminaison Ollama local (http://localhost:11434).' },
-          { '@type': 'HowToStep', 'name': 'Sélectionnez un modèle de codage', 'text': 'Utilisez Qwen2.5-Coder 7B ou DeepSeek-Coder pour les meilleurs résultats de complétude de code local.' },
-          { '@type': 'HowToStep', 'name': 'Testez les prompts avec PromptQuorum', 'text': 'Comparez les réponses aux prompts de codage sur plusieurs modèles locaux à l\'aide de PromptQuorum pour trouver le meilleur pour votre flux de travail.' }
-        ]
+      {
+        label: 'Complétion Tab avec llama.vscode',
+        anchor: '#advanced',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'Quel modèle est le meilleur pour les complétions de code avec Ollama ?', acceptedAnswer: { '@type': 'Answer', text: "Qwen2.5-Coder 7B offre le meilleur équilibre entre vitesse et qualité, avec un score de 72 % sur HumanEval et seulement 4,7 Go de VRAM. Avec 16 Go de VRAM ou plus, Code Llama 13B (74 % HumanEval, 8,5 Go de VRAM) améliore encore la qualité." } },
-          { '@type': 'Question', name: 'Cursor prend-il en charge nativement les LLM locaux ?', acceptedAnswer: { '@type': 'Answer', text: "Oui. Cursor prend en charge les points de terminaison personnalisés compatibles OpenAI. Définissez l'URL de base sur http://localhost:11434/v1 et saisissez n'importe quelle clé API (Ollama ne nécessite pas d'authentification). Sélectionnez votre modèle Ollama dans le menu déroulant des modèles, et Cursor acheminera les requêtes vers votre modèle local." } },
-          { '@type': 'Question', name: 'Quelle est la VRAM minimale pour des complétions de code locales utilisables ?', acceptedAnswer: { '@type': 'Answer', text: "8 Go de VRAM constituent le minimum pour des complétions utilisables avec un modèle 7B en quantification Q4_K_M (~4,5 Go). Avec seulement 8 Go, la marge est faible. 12 Go ou plus sont recommandés pour un usage confortable avec Qwen2.5-Coder 7B ou Code Llama 7B." } },
-          { '@type': 'Question', name: 'Comment configurer Continue.dev dans VS Code ?', acceptedAnswer: { '@type': 'Answer', text: "Installez l'extension Continue depuis le VS Code Marketplace, puis configurez-la pour utiliser Ollama : ouvrez la barre latérale Continue, cliquez sur le sélecteur de modèle, choisissez « Ollama » comme fournisseur, sélectionnez votre modèle (par ex. qwen2.5-coder:7b), puis enregistrez. Continue se connectera automatiquement à Ollama sur localhost:11434." } },
-          { '@type': 'Question', name: 'Puis-je utiliser des LLM locaux pour la revue de code et le chat dans VS Code ?', acceptedAnswer: { '@type': 'Answer', text: "Oui. Continue.dev propose à la fois la complétion par tabulation et un mode de chat en ligne. Sélectionnez du code dans votre éditeur, appuyez sur Cmd/Ctrl+I, puis saisissez une question ou une instruction. Le modèle local répond dans le contexte de l'éditeur. Cela fonctionne pour la revue de code, les suggestions de refactoring et les demandes d'explication." } },
-          { '@type': 'Question', name: "Que se passe-t-il si Ollama n'est pas lancé à l'ouverture de VS Code ?", acceptedAnswer: { '@type': 'Answer', text: "Continue.dev affichera une erreur de connexion et aucune complétion n'apparaîtra. Démarrez Ollama avec `ollama serve` dans un terminal avant d'ouvrir VS Code. Sur macOS, vous pouvez configurer Ollama pour qu'il démarre automatiquement à la connexion dans les réglages de la barre de menus Ollama." } },
-          { '@type': 'Question', name: 'Les complétions de code locales sont-elles plus rapides que le cloud ?', acceptedAnswer: { '@type': 'Answer', text: 'Non. Les complétions cloud (GitHub Copilot) sont plus rapides en raison des serveurs optimisés. Les complétions locales ont une latence plus élevée mais zéro coût et zéro risque de confidentialité.' } },
-          { '@type': 'Question', name: 'Puis-je utiliser les complétions locales avec d\'autres IDE (PyCharm, Neovim) ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui, mais la configuration varie. PyCharm a un plugin Ollama. Pour Neovim, utilisez cmp-ollama (plugin de complétions). Vérifiez toujours auprès de la communauté IDE les intégrations.' } },
-          { '@type': 'Question', name: 'Puis-je utiliser les modèles cloud dans Continue ou Cursor ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Configurez Continue pour utiliser OpenAI, Claude ou Gemini. Vous pouvez également mélanger (local pour rapide, cloud pour code complexe).' } },
-          { '@type': 'Question', name: 'Les complétions de code locales fonctionnent-elles hors ligne ?', acceptedAnswer: { '@type': 'Answer', text: 'Oui. Si vous avez tiré le modèle dans Ollama, les complétions fonctionnent entièrement hors ligne.' } },
-        ]
+      {
+        label: 'Erreurs courantes',
+        anchor: '#common-mistakes',
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'LLM Locaux avec VS Code et Cursor : Configuration et Bonnes Pratiques',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'VS Code utilise l\'extension Continue.dev pour se connecter aux modèles locaux (Ollama, LM Studio, vLLM).' },
-          { '@type': 'ListItem', position: 2, name: 'Cursor est un fork VS Code avec support de modèle local intégré. Aucune extension requise.' },
-          { '@type': 'ListItem', position: 3, name: '**Meilleurs modèles locaux pour le code** : Qwen2.5-Coder 7B, Code Llama 13B ou Mistral Small.' },
-          { '@type': 'ListItem', position: 4, name: 'Attendez-vous à 2-5 secondes de latence de complétude sur les GPU grand public avec des modèles 7B.' },
-          { '@type': 'ListItem', position: 5, name: 'Les complétions de code locales sont pratiques aujourd\'hui pour un usage personnel, mais pas encore prêtes pour la production en équipe.' },
+      {
+        label: 'Questions fréquentes',
+        anchor: '#faq',
+      },
+      {
+        label: 'Lectures associées',
+        anchor: '#related-reading',
+      },
+      {
+        label: 'Sources',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'Dans VS Code, vous pouvez exécuter un modèle local avec Cline (chat et agent) et llama.vscode (complétion Tab) ; Grok Build, ex-Cursor, n\'est pas une option locale.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Au lieu d\'envoyer votre code à un service d\'IA dans le cloud, vous exécutez le modèle sur votre ordinateur. Cline est une extension gratuite qui lit et modifie des fichiers avec votre accord. llama.vscode propose du code pendant la saisie.',
+          },
+        ],
+        items: [
+          'Cline se connecte à Ollama (port 11434) ou à LM Studio (port 1234) ; c\'est un agent, pas une complétion Tab.',
+          'llama.vscode fournit une complétion Tab locale via llama.cpp.',
+          'Cursor s\'appelle désormais Grok Build. Vos clés API ne fonctionnent qu\'avec les modèles de chat, et la complétion Tab continue d\'utiliser ses modèles intégrés ([documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'Continue.dev est en lecture seule et ne reçoit ni correctifs ni mises à jour de sécurité.',
+          'Choisissez la taille du modèle selon votre mémoire : les modèles plus grands demandent plus de VRAM ou de RAM.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'Comment configurer Cline avec Ollama dans VS Code ?',
+        content: 'Cline est un agent de programmation open source. Sa [documentation sur les modèles locaux](https://docs.cline.bot/running-models-locally/overview) couvre Ollama et LM Studio. **Cline [a rejoint Replit](https://cline.bot/announcement) le 16 décembre 2026 :** les nouvelles inscriptions sont fermées, les crédits Cline et ClinePass existants restent utilisables jusqu\'au 15 janvier 2027, et le code reste disponible sous Apache 2.0.',
+        codeBlock: '# 1. Installez Ollama depuis ollama.com, puis téléchargez un modèle de code\nollama pull qwen2.5-coder:7b\n\n# 2. Installez l\'extension Cline depuis la marketplace VS Code\n\n# 3. Ouvrez les réglages de Cline et choisissez le fournisseur Ollama\n#    URL de base: http://localhost:11434\n#    Modèle: qwen2.5-coder:7b\n\n# 4. Settings → Features : activez "Use Compact Prompt"',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        title: 'Grok Build (ex-Cursor) peut-il utiliser un modèle local ?',
+        content: [
+          '**Grok Build est l\'éditeur anciennement appelé Cursor ; il a été [renommé le 30 novembre 2026](https://grok.com/news/cursor-is-now-grok-build).** Aucune configuration pour modèle local n\'est documentée.',
+          'Selon la [documentation sur les clés API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys), vos clés ne fonctionnent qu\'avec les modèles de chat, la complétion Tab continue d\'utiliser les modèles intégrés, et toutes les requêtes passent par les serveurs de Grok Build pour la construction du prompt.',
+          'Comme ce sont ces serveurs qui envoient la requête, l\'adresse `http://localhost:11434` de votre ordinateur leur est inaccessible. Un [guide d\'utilisateur](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e) décrit l\'exposition du modèle via un tunnel public. Même alors, votre code passe par les serveurs de Grok Build et il n\'y a pas de complétion Tab locale : n\'utilisez pas cette voie pour du code qui doit rester sur votre machine.',
+        ],
+      },
+      bestModels: {
+        title: 'Quels modèles utiliser pour le code ?',
+        columns: [
+          'Modèle',
+          'Taille à télécharger',
+          'Usage typique',
+        ],
+        rows: [
+          {
+            'Modèle': 'Qwen2.5-Coder 1.5B',
+            'Taille à télécharger': '986 MB',
+            'Usage typique': 'Complétion Tab, très peu de mémoire',
+          },
+          {
+            'Modèle': 'Qwen2.5-Coder 3B',
+            'Taille à télécharger': '1,9 GB',
+            'Usage typique': 'Complétion Tab, moins de 16 Go de VRAM',
+          },
+          {
+            'Modèle': 'Qwen2.5-Coder 7B',
+            'Taille à télécharger': '4,7 GB',
+            'Usage typique': 'Point de départ courant',
+          },
+          {
+            'Modèle': 'Qwen2.5-Coder 14B',
+            'Taille à télécharger': '9,0 GB',
+            'Usage typique': 'Plus de qualité, plus de mémoire',
+          },
+          {
+            'Modèle': 'Code Llama 13B',
+            'Taille à télécharger': '7,4 GB',
+            'Usage typique': 'Ancien modèle de code généraliste',
+          },
+          {
+            'Modèle': 'DeepSeek-Coder 6.7B',
+            'Taille à télécharger': '3,8 GB',
+            'Usage typique': 'Ancien modèle de code',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: 'Quel matériel et quelle mémoire faut-il ?',
+        content: [
+          '**Choisissez le modèle selon la mémoire disponible.** Les paliers de VRAM ci-dessous sont les préréglages FIM (fill-in-the-middle) du [README de llama.vscode](https://github.com/ggml-org/llama.vscode) ; les paliers de RAM viennent de la [documentation de Cline](https://docs.cline.bot/running-models-locally/overview). Le temps de réponse dépend du matériel, du modèle et de la longueur du contexte : essayez votre configuration avant de compter dessus.',
+        ],
+        columns: [
+          'Mémoire',
+          'Point de départ suggéré',
+        ],
+        rows: [
+          {
+            'Mémoire': 'Moins de 8 Go de VRAM',
+            'Point de départ suggéré': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            'Mémoire': 'Moins de 16 Go de VRAM',
+            'Point de départ suggéré': 'Qwen2.5-Coder 3B',
+          },
+          {
+            'Mémoire': 'Plus de 16 Go de VRAM',
+            'Point de départ suggéré': 'Qwen2.5-Coder 7B',
+          },
+          {
+            'Mémoire': 'Plus de 64 Go de VRAM',
+            'Point de départ suggéré': 'Préréglage FIM Qwen 30B',
+          },
+          {
+            'Mémoire': '16–32 Go de RAM (Cline)',
+            'Point de départ suggéré': 'Petits modèles ou modèles quantifiés',
+          },
+          {
+            'Mémoire': '32–64 Go de RAM (Cline)',
+            'Point de départ suggéré': 'Modèles de code de taille moyenne',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'Comment ajouter la complétion Tab locale avec llama.vscode ?',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode) est une extension VS Code de ggml-org qui propose du code à partir d\'un serveur llama.cpp local. Acceptez une suggestion avec `Tab`. Son menu permet aussi d\'ajouter des modèles cloud : choisissez un environnement local si le code doit rester sur votre machine.',
+        codeBlock: '# Installez l\'extension llama-vscode, puis llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# Lancez la ligne correspondant à votre VRAM\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Quelles sont les erreurs courantes lors de la configuration des complétions de code local ?',
+        items: [
+          '**Attendre une complétion Tab de Cline.** Cline est un agent. Pour les suggestions en ligne, utilisez llama.vscode.',
+          '**Prendre un modèle trop grand pour la mémoire.** Gardez de la mémoire libre pour l\'éditeur et le contexte ; descendez d\'une taille si les réponses bloquent.',
+          '**Croire qu\'un éditeur est local parce qu\'il accepte votre clé.** Vérifiez le trajet des requêtes avant d\'envoyer du code privé.',
+          '**Sauter la relecture.** Lisez chaque modification proposée par un agent avant de l\'approuver.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Questions fréquentes sur le code en local dans VS Code',
+        faqs: [
+          {
+            q: 'Quel modèle pour débuter en local avec Ollama ?',
+            a: 'Qwen2.5-Coder 7B est un point de départ courant ; son [téléchargement Ollama](https://ollama.com/library/qwen2.5-coder) pèse 4,7 Go. Avec moins de mémoire, essayez la taille 3B (1,9 Go) ou 1.5B.',
+          },
+          {
+            q: 'Cursor (devenu Grok Build) prend-il en charge les LLM locaux nativement ?',
+            a: 'Aucune configuration pour modèle local n\'est documentée. Vos clés ne fonctionnent qu\'avec les modèles de chat, la complétion Tab utilise les modèles intégrés et les requêtes passent par les serveurs de Grok Build ([documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: 'Cline propose-t-il la complétion Tab ?',
+            a: 'Cline fonctionne comme un agent qui modifie des fichiers et exécute des commandes avec votre accord, pas comme une autocomplétion en ligne. Pour la complétion Tab locale, utilisez llama.vscode.',
+          },
+          {
+            q: 'Comment configurer Cline avec un modèle local ?',
+            a: 'Installez Ollama, téléchargez un modèle de code, installez l\'extension Cline dans VS Code, choisissez le fournisseur Ollama avec l\'URL de base http://localhost:11434, sélectionnez le modèle et activez Compact Prompt.',
+          },
+          {
+            q: 'Puis-je encore utiliser Continue.dev ?',
+            a: 'Il fonctionne encore, mais il est abandonné : la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule, donc sans correctifs ni mises à jour de sécurité.',
+          },
+          {
+            q: 'Qu\'a changé l\'arrivée de Cline chez Replit ?',
+            a: 'Les nouvelles inscriptions Cline sont fermées depuis le 16 décembre 2026, les crédits et ClinePass existants restent utilisables jusqu\'au 15 janvier 2027, et le code reste disponible sous Apache 2.0.',
+          },
+          {
+            q: 'La complétion de code locale fonctionne-t-elle hors ligne ?',
+            a: 'Un modèle téléchargé peut répondre sans connexion Internet. Vérifiez les réglages cloud et de télémétrie de chaque extension installée.',
+          },
+          {
+            q: 'Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?',
+            a: 'Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Lectures connexes',
+        items: [
+          '[Meilleur assistant IA de code pour LLM local](/fr/local-llms/best-ai-coding-assistant-local-llm) -- Comparatif des assistants de code compatibles avec les LLM locaux.',
+          '[Stack LLM Développeur Local](/fr/local-llms/local-llm-developer-stack) -- Stack complet avec serveur API et monitoring de production au-delà de l\'intégration IDE.',
+          '[Installer Ollama](/fr/local-llms/how-to-install-ollama) -- Configurer Ollama pour les complétions de code.',
+          '[Meilleurs LLM locaux pour le codage](/fr/local-llms/best-local-llms-for-coding) -- Benchmark détaillé du modèle de codage.',
+          '[How to Install LM Studio](/fr/local-llms/how-to-install-lm-studio) -- Quel outil utiliser.',
+          '[API compatible OpenAI LLM local](/fr/local-llms/local-llm-openai-compatible-api) -- APIs de complétions de code.',
+        ],
+      },
+      sources: {
+        title: 'Sources',
+        items: [
+          '[Cline : exécuter des modèles en local](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline : arrivée chez Replit](https://cline.bot/announcement)',
+          '[Grok : Cursor devient Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build : documentation des clés API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[Dépôt llama.vscode (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[Pourquoi localhost échoue comme URL de base dans Cursor (guide utilisateur)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Bibliothèque Ollama : qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Dépôt Continue (lecture seule)](https://github.com/continuedev/continue)',
+          '[The New Stack : Cursor rachète Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
         ],
       },
     },
-    ja: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'VS CodeとCursorでローカルLLMを使用する：セットアップとベストプラクティス',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-ja.webp',
-      seoTitle: 'VS CodeとCursorでローカルLLMコード補完ガイド：セットアップ 2026',
-      intro: 'Continue.devは提供終了しています。Cursorが2026年6月にチームを買収し、最終リリースは2026年6月19日のv2.0.0で、リポジトリは読み取り専用です。Ollamaでは引き続き動作しますが、修正やセキュリティ更新は提供されません。Cline（Apache 2.0、積極的にメンテナンス）が最も近い無料の代替です。 VS CodeとCursor（AI-firstコードエディタ）の両方は、Continue.dev拡張機能（VS Code）または直接統合（Cursor）を介して、ローカルLLMをコード補完と提案に使用できます。2026年4月現在、ローカルコード補完は7B〜13Bモデルに実用的で、8〜16 GBのRAMが必要です。このガイドではセットアップ、最適なモデル、パフォーマンスチューニングをカバーしています。',
-      metaDescription: 'VS CodeおよびCursorエディタでローカル大言語モデルによるコード補完を実現するための完全セットアップガイド。Continue.dev設定、Cursor統合、最適なモデル選択、パフォーマンスチューニング、VRAM要件。',
-      publishDate: '2026-04-04',
-      readTime: '10分で読める',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'ローカルコード補完',
-      toc: [
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'パフォーマンスとVRAM', anchor: '#performance' },
-        { label: '高度な設定', anchor: '#advanced' },
-        { label: '一般的な間違い', anchor: '#common-mistakes' },
-        { label: 'よくある質問', anchor: '#faq' },
-        { label: '関連情報', anchor: '#related-reading' },
-        { label: 'ソース', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'VS Code（Continue.dev拡張機能経由）とCursorはどちらも、Qwen2.5-Coder 7BやCode Llama 13Bのようなローカルで動作するLLMをプライベートなコード補完に利用できます。APIキーもクラウド接続も不要で、すべて自分のGPU上で実行されます。' },
-            { type: 'plain-terms', text: 'コードをクラウドAIサービスに送信する代わりに、AIモデルを自分のコンピューター上で実行し、コードエディタに接続できます。VS Codeには無料のContinue.dev拡張機能が必要で、Cursorはネイティブに対応しています。コードが自分のマシンから外に出ることなく、オートコンプリート形式の候補が得られますが、GitHub Copilotのようなクラウドツールより多少遅くなります。' },
-          ],
-          items: [
-            'VS CodeはContinue.dev拡張機能を使用してローカルモデル（Ollama、LM Studio、vLLM）に接続します。',
-            'Cursorはビルトインのローカルモデルサポート付きのVS Codeフォークです。拡張機能は不要です。',
-            '**コードの最高のローカルモデル**：Qwen2.5-Coder 7B、Code Llama 13B、またはMistral Small。',
-            '7Bモデルを使用したコンシューマーGPUで2〜5秒の補完レイテンシを予想してください。',
-            '2026年4月現在、ローカルコード補完は個人使用に実用的ですが、チーム向けはまだ本番レベルではありません。',
-          ],
-        },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'VS CodeでContinue.devをセットアップするにはどうすればよいですか？',
-          content: 'Continue.devはローカルおよびクラウドコード補完用のVS Code拡張機能です。',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-ja.svg',
-          imageCaption: 'VS CodeでContinue.devをセットアップする5ステップのフロー。拡張機能のインストールからollama serveの実行、qwen2.5-coder:7bの設定、Tabキーでの補完トリガーまでを示す。',
-          codeBlock: '# 1. VS Code Marketplaceからcontinueをインストール\n# 「Continue」を検索してインストールをクリック\n\n# 2. Ollamaが実行されていることを確認\nollama serve\n\n# 3. Continue設定を開く（Ctrl+Shift+P → Continue：設定を開く）\n# config.jsonが開きます\n\n# 4. ローカルモデルのために設定：\n# デフォルト設定を以下で置き換え：\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. コード入力を開始し、Tabキーで補完\n# または Ctrl+Shift+\\ 補完を手動トリガー',
-          codeLanguage: 'json',
-        },
-        cursor: {
-          title: 'Cursorでローカルモデルを使用するにはどうすればよいですか？',
-          content: [
-            '**CursorはAIアシスト型コーディング向けに最適化されたVS Codeフォークです。** Ollamaを介したローカルモデルのビルトインサポートを備えています。',
-          ],
-          codeBlock: '# 1. cursor.shからCursorダウンロード\n# 2. Ollamaが実行されていることを確認\nollama serve\n\n# 3. Cursor設定を開く（Cmd/Ctrl + ,）\n# 4. 「Model」を検索して設定：\n#    - Model Provider: \"Ollama\"\n#    - Model: \"qwen2.5-coder:7b\" （または選択）\n#    - API Base: \"http://localhost:11434\"\n\n# 5. コード入力し、インライン補完にTab\n# 6. 複数行補完にCtrl+K',
-          codeLanguage: 'bash',
-        },
-        bestModels: {
-          title: 'コードに最適なモデルはどれですか？',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-ja.svg',
-          imageCaption: 'Qwen2.5-Coder 7B、Code Llama 7B/13B、Mistral Small、DeepSeek-Coder 6.7Bという5つのローカルコーディングモデルを、HumanEvalスコア、VRAM要件、速度で比較した表（VS CodeとCursor向け）。',
-          content: [
-            '⚠️ **VRAM規則**：モデルが必要とするVRAMより2〜3 GB多い空きVRAMを常に持つ。Q4のときの7Bモデル（4.7 GB）はVS CodeまたはCursorで実行するときに合計8 GBのVRAMを必要とします。',
-          ],
-          rows: [
-            { 'モデル': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4.7 GB', '速度': '速い', '最適：': '最高のバランス、最速' },
-            { 'モデル': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4.7 GB', '速度': '速い', '最適：': '一般的なコーディング' },
-            { 'モデル': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4.5 GB', '速度': '非常に速い', '最適：': '軽量、EUサーバー' },
-            { 'モデル': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8.5 GB', '速度': '中程度', '最適：': '16GBマシンで品質向上' },
-            { 'モデル': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', 'VRAM': '4 GB', '速度': '速い', '最適：': '軽量代替案' },
-          ],
-          columns: ['モデル', 'HumanEval', 'VRAM', '速度', '最適：'],
-        },
-        performance: {
-          id: 'performance',
-          title: 'どのレイテンシとVRAMを期待すべきですか？',
-          content: [
-            '**補完レイテンシ（最初のトークンまでの時間）はIDE体験に不可欠です。** 2026年4月現在、ここに典型的な数値があります：',
-            '⚠️ **レイテンシ現実チェック**：ローカル補完はクラウドより2〜10倍遅い。プライベート作業にはローカルを使用し、時間に敏感なコーディングにはクラウド（Copilot、Claude）を使用。',
-            '💡 **パフォーマンスチューニング**：`contextLength`を2048から1024トークンに減らしてレイテンシを半分にします。トレード：提案のコンテキストコード行が少なくなる。',
-          ],
-          rows: [
-            { 'ハードウェア': 'RTX 4090 GPU', 'モデル': 'Qwen2.5-Coder 7B', 'レイテンシ': '0.3-0.5秒', 'スループット': '150トークン/秒' },
-            { 'ハードウェア': 'RTX 4070 GPU', 'モデル': 'Qwen2.5-Coder 7B', 'レイテンシ': '0.8-1.5秒', 'スループット': '80トークン/秒' },
-            { 'ハードウェア': 'M3 MacBook Pro', 'モデル': 'Qwen2.5-Coder 7B', 'レイテンシ': '2-3秒', 'スループット': '20トークン/秒' },
-            { 'ハードウェア': '8コアCPUのみ', 'モデル': 'Qwen2.5-Coder 7B', 'レイテンシ': '5-10秒', 'スループット': '3トークン/秒' },
-          ],
-          columns: ['ハードウェア', 'モデル', 'レイテンシ', 'スループット'],
-          note: '**パフォーマンスデータに関する注記**：Qwen2.5-Coder 7B Q4_K_Mフォーマット、バッチサイズ = 1、新規システム（バックグラウンドタスクなし）で測定されたレイテンシとスループット。実際のパフォーマンスはOS、VRAM可用性、量子化形式、および同時負荷に依存します。',
-        },
-        advanced: {
-          id: 'advanced',
-          title: 'パフォーマンスのためにコード補完を設定するにはどうすればよいですか？',
-          content: [
-            'これらの設定で体験を微調整：',
-            '⚠️ **警告**：8GBマシンの13Bモデルでは、補完に5〜10秒かかり、IDEが反応しなくなる可能性があります。スムーズなパフォーマンスのために7Bモデルを使用。',
-            '💡 **プロのヒント**：`debounceWaitMs`を400〜500 msに増やしてちらつきを減らし、不完全な提案を避ける。',
-          ],
-          codeBlock: '# config.json高度な設定\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # 送信するコードコンテキスト\n    "maxTokens": 50            # 補完あたりの最大トークン\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # 表示前待機（ms）\n  },\n  # より高速な推論のために小さいコンテキスト：\n  "models": [{\n    "contextLength": 1024      # 小さいコンテキスト = 高速\n  }]\n}\n\n# 8GBマシンの最高速度：\n# - 7Bモデル使用（13Bでなく）\n# - maxTokensを30に設定\n# - debounceWaitMsを500に設定（ちらつき少なく）',
-          codeLanguage: 'json',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'ローカルコード補完セットアップで何が一般的な間違いですか？',
-          items: [
-            '**Debounceレイテンシを調整しない**：補完が「遅い」と感じたら、debounceWaitMsを増やす（例えば400 ms）して不完全な提案を表示しない。',
-            '**VRAMに対して大きすぎるモデルを使用**：13Bモデル+エディタオーバーヘッドは12+ GB使用できる。8GBマシンでは7Bモデルを使用。',
-            '**クラウドレベルのコード品質を期待**：GPT-5.6はどの7Bモデルよりもコードで大幅に優れている。ローカル補完はクラウド品質の70〜80%。',
-            '**CPUで推論を実行**：CPU補完は非実用的（5〜10秒レイテンシ）。GPUは有用な補完に必要。',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'FAQ：ローカルコード補完',
-          faqs: [
-            {
-              q: 'Ollamaでのコード補完に最適なモデルはどれですか？',
-              a: 'Qwen2.5-Coder 7Bは速度と品質のバランスが最も優れており、HumanEvalで72%のスコア、VRAMはわずか4.7GBです。16GB以上のVRAMがあれば、Code Llama 13B（HumanEval 74%、VRAM 8.5GB）でさらに品質が向上します。',
-            },
-            {
-              q: 'CursorはローカルLLMをネイティブにサポートしていますか？',
-              a: 'はい。CursorはカスタムのOpenAI互換エンドポイントをサポートしています。ベースURLをhttp://localhost:11434/v1に設定し、任意のAPIキーを入力してください（Ollamaは認証を必要としません）。モデルのドロップダウンからOllamaモデルを選択すると、Cursorがリクエストをローカルモデルにルーティングします。',
-            },
-            {
-              q: '実用的なローカルコード補完に最低限必要なVRAMはどれくらいですか？',
-              a: 'Q4_K_M量子化の7Bモデル（約4.5GB）で実用的な補完を行うには、最低8GBのVRAMが必要です。8GBだと余裕がほとんどありません。Qwen2.5-Coder 7BやCode Llama 7Bを快適に使うには12GB以上を推奨します。',
-            },
-            {
-              q: 'VS CodeでContinue.devをセットアップするにはどうすればよいですか？',
-              a: 'VS Code MarketplaceからContinue拡張機能をインストールし、Ollamaを使用するよう設定します。Continueサイドバーを開き、モデルセレクターをクリックし、プロバイダーとして「Ollama」を選択し、モデル（例：qwen2.5-coder:7b）を選択して保存します。Continueは自動的にlocalhost:11434のOllamaに接続します。',
-            },
-            {
-              q: 'VS CodeでコードレビューとチャットにローカルLLMを使えますか？',
-              a: 'はい。Continue.devはタブ補完とインラインチャットモードの両方を提供します。エディタでコードを選択し、Cmd/Ctrl+Iを押して質問や指示を入力すると、ローカルモデルがエディタのコンテキスト内で応答します。これはコードレビュー、リファクタリング提案、説明依頼に使用できます。',
-            },
-            {
-              q: 'VS Codeを開いたときにOllamaが起動していない場合はどうなりますか？',
-              a: 'Continue.devは接続エラーを表示し、補完が表示されなくなります。VS Codeを開く前にターミナルで`ollama serve`を実行してOllamaを起動してください。macOSでは、Ollamaのメニューバー設定でログイン時に自動起動するよう設定できます。',
-            },
-            {
-              q: 'ローカルコード補完はクラウドより速いですか？',
-              a: 'いいえ。クラウド補完（GitHub Copilot）は最適化されたサーバーで速いです。ローカル補完はレイテンシが高いですがゼロコストとゼロプライバシーリスク。',
-            },
-            {
-              q: '他のIDE（PyCharm、Neovim）でローカル補完を使用できますか？',
-              a: 'はい、しかしセットアップは異なる。PyCharmはOllamaプラグインを持つ。Neovimの場合、cmp-ollama（補完プラグイン）を使用。常にIDE コミュニティ統合をチェック。',
-            },
-            {
-              q: 'ContinueまたはCursorでクラウドモデルを使用できますか？',
-              a: 'はい。ContinueをOpenAI、Claude、またはGeminiで使用するように設定。また混合できます（高速ローカル、複雑コード用クラウド）。',
-            },
-            {
-              q: 'ローカルコード補完はオフラインで機能しますか？',
-              a: 'はい。Ollamaでモデルを取得した場合、補完は完全にオフライン機能。',
-            },
-            { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
-          ],
-        },
-        countrySpecific: {
-          id: 'country-specific-ja',
-          title: '日本人開発者のためのローカルLLMコード補完：Cursor vs Continue.dev',
-          content: [
-            'GSCデータによると「cursor ローカルllm」というクエリは8.7% CTRを記録しており、日本の開発者コミュニティがこのトピックを積極的に検索しています。ZennとQiitaには日本語の詳細セットアップ記事が多数あり、Continue.devとOllamaの組み合わせが特に人気です。',
-            'VS Code自体は日本語UIに完全対応（Japanese Language Packプラグイン）。Cursor IDEも日本語UIをサポートしています。ローカルLLMとの組み合わせで、日本語コメント・日本語変数名を含むコードへの補完精度が高まります。',
-          ],
-          items: [
-            '**Zenn/Qiitaの日本語セットアップ記事：** 「Continue.dev Ollama 設定」「Cursor ローカル LLM」などで検索すると実践的な記事が多数ヒット。Zenn（zenn.dev）は技術記事品質が高く、GitHub連携で更新管理されている点が特徴。',
-            '**日本語コード用推奨モデル：** Qwen3-Coder-7B（日本語コメント・文書化に強い）、DeepSeek Coder V2（英語中心だが日本語コンテキストも理解）。日本語変数名やコメントを含むプロジェクトではQwen3-Coderが優位。',
-            '**Continue.dev 日本語設定：** `~/.continue/config.json`のシステムプロンプトに「日本語でコメントを生成してください」と追加すると日本語コード補完の品質が向上。',
-            '**Apple Silicon優位性（日本市場）：** 日本はMacBook M系列の普及率が高い。MLX経由でのコード補完はOllama比で1.5-2倍速い（M2 Pro基準）。ただしContinue.devとの直接MLX統合は未対応 — Ollama経由が現実的。',
-            '**日本語コミュニティ・Discordサーバー：** 「AI開発者JP」「Ollama日本語ユーザー会」などのDiscordサーバーでローカルLLMセットアップの日本語サポートが得られる。',
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '関連情報',
-          items: [
-            '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- Cursor、Continue.dev、Cody、Tabnine、Windsurfの包括的な比較とローカルLLMサポート。',
-            '[ローカルLLM開発スタック](/ja/local-llms/local-llm-developer-stack) -- IDE統合を超えたAPIサーバーと本番モニタリングを含む完全スタック。',
-            '[Ollama をインストール](/ja/local-llms/how-to-install-ollama) -- コード補完用 Ollama セットアップ。',
-            '[コーディング用の最高のローカル LLM](/ja/local-llms/best-local-llms-for-coding) -- 詳細なコーディングモデルベンチマーク。',
-            '[How to Install LM Studio](/ja/local-llms/how-to-install-lm-studio) -- どのツールを使用するか。',
-            '[ローカル LLM OpenAI 互換 API](/ja/local-llms/local-llm-openai-compatible-api) -- コード補完 API。',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'ソース',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
-        },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'LLM locaux avec VS Code et Cursor (devenu Grok Build) : configuration',
+      description: 'LLM local dans VS Code avec Cline et llama.vscode : configuration, tailles de modèles, matériel et limites de Grok Build (ex-Cursor) en local.',
+      url: 'https://www.promptquorum.com/fr/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'VS CodeとCursorでローカルLLMを使用する：セットアップとベストプラクティス',
-        'description': 'VS CodeおよびCursorエディタでローカル大言語モデルによるコード補完を実現するための完全セットアップガイド。Continue.dev設定、Cursor統合、最適なモデル選択、パフォーマンスチューニング、VRAM要件。',
-        'url': 'https://www.promptquorum.com/ja/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'ja',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'VS CodeとCursorで 2026年ローカル LLM を使用する方法',
-        'description': 'VS CodeとCursorでローカルLLMを使用してプライベートで高速なコードアシスタンスを得る方法(PromptQuorum統合)',
-        'url': 'https://www.promptquorum.com/ja/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'VS Code用Continue.devをインストール', 'text': 'VS Code Marketplaceからcontinue拡張をインストールし、ローカルOllamaサーバーをポイントするように設定。' },
-          { '@type': 'HowToStep', 'name': 'ローカルLLMでCursorを設定', 'text': 'Cursor設定でAIプロバイダーをローカルOllamaエンドポイント（http://localhost:11434）に設定。' },
-          { '@type': 'HowToStep', 'name': 'コーディングモデル選択', 'text': 'ローカルコード補完結果を最適にするには、Qwen2.5-Coder 7BまたはDeepSeek-Coderを使用。' },
-          { '@type': 'HowToStep', 'name': 'PromptQuorumでプロンプトテスト', 'text': 'PromptQuorumを使用して複数のローカルモデル全体のコーディングプロンプト応答を比較し、ワークフローに最適なものを見つけ。' }
-        ]
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'Ollamaでのコード補完に最適なモデルはどれですか？', acceptedAnswer: { '@type': 'Answer', text: 'Qwen2.5-Coder 7Bは速度と品質のバランスが最も優れており、HumanEvalで72%のスコア、VRAMはわずか4.7GBです。16GB以上のVRAMがあれば、Code Llama 13B（HumanEval 74%、VRAM 8.5GB）でさらに品質が向上します。' } },
-          { '@type': 'Question', name: 'CursorはローカルLLMをネイティブにサポートしていますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。CursorはカスタムのOpenAI互換エンドポイントをサポートしています。ベースURLをhttp://localhost:11434/v1に設定し、任意のAPIキーを入力してください（Ollamaは認証を必要としません）。モデルのドロップダウンからOllamaモデルを選択すると、Cursorがリクエストをローカルモデルにルーティングします。' } },
-          { '@type': 'Question', name: '実用的なローカルコード補完に最低限必要なVRAMはどれくらいですか？', acceptedAnswer: { '@type': 'Answer', text: 'Q4_K_M量子化の7Bモデル（約4.5GB）で実用的な補完を行うには、最低8GBのVRAMが必要です。8GBだと余裕がほとんどありません。Qwen2.5-Coder 7BやCode Llama 7Bを快適に使うには12GB以上を推奨します。' } },
-          { '@type': 'Question', name: 'VS CodeでContinue.devをセットアップするにはどうすればよいですか？', acceptedAnswer: { '@type': 'Answer', text: 'VS Code MarketplaceからContinue拡張機能をインストールし、Ollamaを使用するよう設定します。Continueサイドバーを開き、モデルセレクターをクリックし、プロバイダーとして「Ollama」を選択し、モデル（例：qwen2.5-coder:7b）を選択して保存します。Continueは自動的にlocalhost:11434のOllamaに接続します。' } },
-          { '@type': 'Question', name: 'VS CodeでコードレビューとチャットにローカルLLMを使えますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。Continue.devはタブ補完とインラインチャットモードの両方を提供します。エディタでコードを選択し、Cmd/Ctrl+Iを押して質問や指示を入力すると、ローカルモデルがエディタのコンテキスト内で応答します。これはコードレビュー、リファクタリング提案、説明依頼に使用できます。' } },
-          { '@type': 'Question', name: 'VS Codeを開いたときにOllamaが起動していない場合はどうなりますか？', acceptedAnswer: { '@type': 'Answer', text: 'Continue.devは接続エラーを表示し、補完が表示されなくなります。VS Codeを開く前にターミナルで`ollama serve`を実行してOllamaを起動してください。macOSでは、Ollamaのメニューバー設定でログイン時に自動起動するよう設定できます。' } },
-          { '@type': 'Question', name: 'ローカルコード補完はクラウドより速いですか？', acceptedAnswer: { '@type': 'Answer', text: 'いいえ。クラウド補完（GitHub Copilot）は最適化されたサーバーで速いです。ローカル補完はレイテンシが高いですがゼロコストとゼロプライバシーリスク。' } },
-          { '@type': 'Question', name: '他のIDE（PyCharm、Neovim）でローカル補完を使用できますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい、しかしセットアップは異なる。PyCharmはOllamaプラグインを持つ。Neovimの場合、cmp-ollama（補完プラグイン）を使用。常にIDEコミュニティ統合をチェック。' } },
-          { '@type': 'Question', name: 'ContinueまたはCursorでクラウドモデルを使用できますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。ContinueをOpenAI、Claude、またはGeminiで使用するように設定。また混合できます（高速ローカル、複雑コード用クラウド）。' } },
-          { '@type': 'Question', name: 'ローカルコード補完はオフラインで機能しますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい。Ollamaでモデルを取得した場合、補完は完全にオフライン機能。' } },
-        ]
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'VS CodeとCursorでローカルLLMを使用する：セットアップとベストプラクティス',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'VS CodeはContinue.dev拡張機能を使用してローカルモデル（Ollama、LM Studio、vLLM）に接続します。' },
-          { '@type': 'ListItem', position: 2, name: 'Cursorはビルトインのローカルモデルサポート付きのVS Codeフォークです。拡張機能は不要です。' },
-          { '@type': 'ListItem', position: 3, name: '**コードの最高のローカルモデル**：Qwen2.5-Coder 7B、Code Llama 13B、またはMistral Small。' },
-          { '@type': 'ListItem', position: 4, name: '7Bモデルを使用したコンシューマーGPUで2〜5秒の補完レイテンシを予想。' },
-          { '@type': 'ListItem', position: 5, name: '2026年4月現在、ローカルコード補完は個人使用に実用的ですが、チーム向けはまだ本番レベルではありません。' },
+      inLanguage: 'fr',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
         ],
       },
     },
-    zh: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'VS Code和Cursor中的本地LLM：设置和最佳实践',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-zh.webp',
-      seoTitle: 'VS Code和Cursor中使用本地大模型实现代码补全的完整教程 2026',
-      intro: 'Continue.dev 已停止：Cursor 于 2026 年 6 月收购了其团队，最终版本为 2026 年 6 月 19 日的 v2.0.0，仓库已设为只读。它仍可配合 Ollama 运行，但不再有修复或安全更新。Cline（Apache 2.0，积极维护）是最接近的免费替代。 VS Code和Cursor（AI优先的代码编辑器）都可以通过Continue.dev扩展（VS Code）或直接集成（Cursor）使用本地LLM进行代码补全和建议。本地代码补全对于7B-13B模型很实用，需要8-16 GB RAM。本指南涵盖设置、最佳模型和性能调整。',
-      metaDescription: '在VS Code和Cursor代码编辑器中使用本地运行的大语言模型实现私密代码补全的完整教程与最佳实践指南。详细讲解Continue.dev扩展的安装配置、Cursor集成方法、最优编码模型推荐、性能优化技巧、显存需求分析、隐私保护措施和完整的零成本高效AI编程助手解决方案步骤。',
-      publishDate: '2026-04-04',
-      readTime: '阅读约10分钟',
-      educationalLevel: 'Intermediate',
-      primaryTerm: '本地代码补全',
-      toc: [
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: '性能和显存', anchor: '#performance' },
-        { label: '高级配置', anchor: '#advanced' },
-        { label: '常见错误', anchor: '#common-mistakes' },
-        { label: '常见问题', anchor: '#faq' },
-        { label: '相关阅读', anchor: '#related-reading' },
-        { label: '源代码', anchor: '#sources' },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'Configurer un modèle de code local dans VS Code',
+      description: 'LLM local dans VS Code avec Cline et llama.vscode : configuration, tailles de modèles, matériel et limites de Grok Build (ex-Cursor) en local.',
+      url: 'https://www.promptquorum.com/fr/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: 'Installer Ollama et télécharger un modèle',
+          text: 'Installez Ollama et lancez : ollama pull qwen2.5-coder:7b',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Configurer Cline',
+          text: 'Installez l\'extension Cline, choisissez le fournisseur Ollama avec l\'URL de base http://localhost:11434 et activez Compact Prompt.',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Ajouter la complétion Tab',
+          text: 'Installez llama.vscode et lancez un serveur llama.cpp avec le préréglage adapté à votre VRAM.',
+        },
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'VS Code（通过Continue.dev扩展）和Cursor都可以使用Qwen2.5-Coder 7B或Code Llama 13B等本地LLM进行私密代码补全，完全在您自己的GPU上运行，无需API密钥或云连接。' },
-            { type: 'plain-terms', text: '您可以在自己的电脑上运行AI模型并连接到代码编辑器，而不是将代码发送给云端AI服务。VS Code需要免费的Continue.dev扩展；Cursor原生支持此功能。您将获得类似自动补全的建议，代码始终不离开您的机器，不过速度会比GitHub Copilot等云端工具稍慢。' },
-          ],
-          items: [
-            'VS Code使用Continue.dev扩展连接到本地模型（Ollama、LM Studio、vLLM）。',
-            'Cursor是一个VS Code分支，具有内置的本地模型支持。无需扩展。',
-            '**最佳代码本地模型**：Qwen2.5-Coder 7B、Code Llama 13B或Mistral Small。',
-            '使用7B模型在消费者GPU上预期2-5秒补全延迟。',
-            '如今本地代码补全对个人使用很实用，但对团队协作还未达到生产级别。',
-          ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Quel modèle pour débuter en local avec Ollama ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7B est un point de départ courant ; son téléchargement Ollama pèse 4,7 Go. Avec moins de mémoire, essayez la taille 3B (1,9 Go) ou 1.5B.',
+          },
         },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: '如何在VS Code中设置Continue.dev？',
-          content: 'Continue.dev是VS Code扩展，用于本地和云代码补全。',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-zh.svg',
-          imageCaption: '在VS Code中设置Continue.dev的五步流程，从安装扩展、运行ollama serve，到配置qwen2.5-coder:7b并按Tab键触发补全。',
-          codeBlock: '# 1. 从VS Code市场安装Continue\n# 搜索"Continue"并单击安装\n\n# 2. 确保Ollama正在运行\nollama serve\n\n# 3. 打开Continue设置（Ctrl+Shift+P → Continue：打开设置）\n# config.json将打开\n\n# 4. 为您的本地模型配置：\n# 用以下内容替换默认设置：\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. 开始键入代码并按Tab获得补全\n# 或Ctrl+Shift+\\ 手动触发补全',
-          codeLanguage: 'json',
+        {
+          '@type': 'Question',
+          name: 'Cursor (devenu Grok Build) prend-il en charge les LLM locaux nativement ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Aucune configuration pour modèle local n\'est documentée. Vos clés ne fonctionnent qu\'avec les modèles de chat, la complétion Tab utilise les modèles intégrés et les requêtes passent par les serveurs de Grok Build (documentation).',
+          },
         },
-        cursor: {
-          title: '如何在Cursor中使用本地模型？',
-          content: [
-            '**Cursor是针对AI辅助编程优化的VS Code分支。** 它具有通过Ollama的本地模型的内置支持。',
-          ],
-          codeBlock: '# 1. 从cursor.sh下载Cursor\n# 2. 确保Ollama正在运行\nollama serve\n\n# 3. 打开Cursor设置（Cmd/Ctrl + ,）\n# 4. 搜索"Model"并设置：\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" （或您的选择）\n#    - API Base: "http://localhost:11434"\n\n# 5. 键入代码并按Tab进行内联补全\n# 6. Ctrl+K进行多行补全',
-          codeLanguage: 'bash',
+        {
+          '@type': 'Question',
+          name: 'Cline propose-t-il la complétion Tab ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Cline fonctionne comme un agent qui modifie des fichiers et exécute des commandes avec votre accord, pas comme une autocomplétion en ligne. Pour la complétion Tab locale, utilisez llama.vscode.',
+          },
         },
-        bestModels: {
-          title: '哪些模型最适合代码？',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-zh.svg',
-          imageCaption: '五个本地编码模型的对比表——Qwen2.5-Coder 7B、Code Llama 7B/13B、Mistral Small和DeepSeek-Coder 6.7B——展示了在VS Code和Cursor中使用的HumanEval分数、显存需求和速度。',
-          content: [
-            '⚠️ **显存规则**：始终拥有比模型需求多2-3 GB的空闲显存。Q4时的7B模型（4.7 GB）在VS Code或Cursor中运行时需要总计8 GB显存。',
-          ],
-          rows: [
-            { '模型': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', '显存': '4.7 GB', '速度': '快速', '最佳用途': '最佳平衡、最快' },
-            { '模型': 'Code Llama 7B', 'HumanEval': '69%', '显存': '4.7 GB', '速度': '快速', '最佳用途': '通用编码' },
-            { '模型': 'Mistral Small', 'HumanEval': '61%', '显存': '4.5 GB', '速度': '非常快', '最佳用途': '轻量、EU服务器' },
-            { '模型': 'Code Llama 13B', 'HumanEval': '74%', '显存': '8.5 GB', '速度': '中等', '最佳用途': '16GB机器质量更好' },
-            { '模型': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', '显存': '4 GB', '速度': '快速', '最佳用途': '轻量替代品' },
-          ],
-          columns: ['模型', 'HumanEval', '显存', '速度', '最佳用途'],
+        {
+          '@type': 'Question',
+          name: 'Comment configurer Cline avec un modèle local ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Installez Ollama, téléchargez un modèle de code, installez l\'extension Cline dans VS Code, choisissez le fournisseur Ollama avec l\'URL de base http://localhost:11434, sélectionnez le modèle et activez Compact Prompt.',
+          },
         },
-        performance: {
-          id: 'performance',
-          title: '您应该期望什么样的延迟和显存？',
-          content: [
-            '**补全延迟（到第一个token的时间）对IDE体验至关重要。** 截至2026年4月，以下是典型数字：',
-            '⚠️ **延迟现实检查**：本地补全比云慢2-10倍。将本地用于私人工作；将云（Copilot、Claude）用于时间敏感编码。',
-            '💡 **性能调优**：将`contextLength`从2048减少到1024个token以将延迟减半。权衡：建议的代码上下文行更少。',
-          ],
-          rows: [
-            { '硬件': 'RTX 4090 GPU', '模型': 'Qwen2.5-Coder 7B', '延迟': '0.3-0.5秒', '吞吐量': '150个token/秒' },
-            { '硬件': 'RTX 4070 GPU', '模型': 'Qwen2.5-Coder 7B', '延迟': '0.8-1.5秒', '吞吐量': '80个token/秒' },
-            { '硬件': 'M3 MacBook Pro', '模型': 'Qwen2.5-Coder 7B', '延迟': '2-3秒', '吞吐量': '20个token/秒' },
-            { '硬件': '8核CPU仅', '模型': 'Qwen2.5-Coder 7B', '延迟': '5-10秒', '吞吐量': '3个token/秒' },
-          ],
-          columns: ['硬件', '模型', '延迟', '吞吐量'],
-          note: '**性能数据说明**：使用Qwen2.5-Coder 7B Q4_K_M格式、批大小 = 1、新鲜系统（无后台任务）测量的延迟和吞吐量。您的实际性能取决于OS、显存可用性、量化格式和并发负载。',
+        {
+          '@type': 'Question',
+          name: 'Puis-je encore utiliser Continue.dev ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Il fonctionne encore, mais il est abandonné : la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule, donc sans correctifs ni mises à jour de sécurité.',
+          },
         },
-        advanced: {
-          id: 'advanced',
-          title: '如何配置代码补全以获得最佳性能？',
-          content: [
-            '使用这些设置微调体验：',
-            '⚠️ **警告**：在具有13B模型的8GB机器上，补全可能需要5-10秒，使IDE感觉无响应。对于流畅性能，使用7B模型。',
-            '💡 **专业提示**：将`debounceWaitMs`增加到400-500毫秒以减少闪烁并避免显示不完整建议。',
-          ],
-          codeBlock: '# config.json高级设置\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # 发送多少代码上下文\n    "maxTokens": 50            # 每次补全最大token\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # 显示前等待（毫秒）\n  },\n  # 对于更快的推理，使用较小的上下文：\n  "models": [{\n    "contextLength": 1024      # 较小的上下文 = 更快\n  }]\n}\n\n# 8GB机器的最佳速度：\n# - 使用7B模型（不是13B）\n# - 将maxTokens设置为30\n# - 将debounceWaitMs设置为500（较少闪烁）',
-          codeLanguage: 'json',
+        {
+          '@type': 'Question',
+          name: 'Qu\'a changé l\'arrivée de Cline chez Replit ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Les nouvelles inscriptions Cline sont fermées depuis le 16 décembre 2026, les crédits et ClinePass existants restent utilisables jusqu\'au 15 janvier 2027, et le code reste disponible sous Apache 2.0.',
+          },
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '设置本地代码补全时有哪些常见错误？',
-          items: [
-            '**不调整去抖延迟**：如果补全感觉"迟缓"，增加debounceWaitMs（例如400毫秒）以避免显示不完整建议。',
-            '**使用对您的显存来说过大的模型**：13B模型+编辑器开销可使用12+ GB。在8GB机器上，使用7B模型。',
-            '**期望云级代码质量**：GPT-5.6在代码方面比任何7B模型好得多。本地补全达到云质量的70-80%。',
-            '**在CPU上运行推理**：CPU补全不实用（5-10秒延迟）。显存对有用补全是必需的。',
-          ],
+        {
+          '@type': 'Question',
+          name: 'La complétion de code locale fonctionne-t-elle hors ligne ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Un modèle téléchargé peut répondre sans connexion Internet. Vérifiez les réglages cloud et de télémétrie de chaque extension installée.',
+          },
         },
-        faqSection: {
-          id: 'faq',
-          title: '常见问题：本地代码补全',
-          faqs: [
-            {
-              q: 'Ollama下哪个模型最适合代码补全？',
-              a: 'Qwen2.5-Coder 7B在速度与质量之间取得最佳平衡，HumanEval得分72%，仅需4.7GB显存。若显存达到16GB以上，Code Llama 13B（HumanEval 74%，显存8.5GB）可进一步提升质量。',
-            },
-            {
-              q: 'Cursor原生支持本地LLM吗？',
-              a: '支持。Cursor支持自定义的OpenAI兼容端点。将基础URL设置为http://localhost:11434/v1，并输入任意API密钥（Ollama不需要身份验证）。从模型下拉菜单中选择你的Ollama模型，Cursor就会将请求路由到你的本地模型。',
-            },
-            {
-              q: '实用的本地代码补全最低需要多少显存？',
-              a: '在Q4_K_M量化下运行7B模型（约4.5GB）实现可用的代码补全，最低需要8GB显存。仅8GB时几乎没有余量。若要流畅使用Qwen2.5-Coder 7B或Code Llama 7B，建议12GB以上显存。',
-            },
-            {
-              q: '如何在VS Code中设置Continue.dev？',
-              a: '从VS Code扩展市场安装Continue扩展，然后配置使用Ollama：打开Continue侧边栏，点击模型选择器，选择"Ollama"作为提供商，选择你的模型（例如qwen2.5-coder:7b），然后保存。Continue会自动连接到localhost:11434上的Ollama。',
-            },
-            {
-              q: '可以在VS Code中用本地LLM进行代码审查和聊天吗？',
-              a: '可以。Continue.dev同时提供Tab补全和内联聊天模式。在编辑器中选中代码，按下Cmd/Ctrl+I，输入问题或指令，本地模型会在编辑器上下文中作答。这适用于代码审查、重构建议和解释请求。',
-            },
-            {
-              q: '打开VS Code时如果Ollama没有运行会怎样？',
-              a: 'Continue.dev会显示连接错误，补全不会出现。请在打开VS Code之前在终端运行`ollama serve`启动Ollama。在macOS上，可以在Ollama菜单栏设置中开启登录时自动启动。',
-            },
-            {
-              q: '本地代码补全比云更快吗？',
-              a: '不。云补全（GitHub Copilot）由于优化的服务器而更快。本地补全具有更高延迟但零成本和零隐私风险。',
-            },
-            {
-              q: '我可以在其他IDE（PyCharm、Neovim）中使用本地补全吗？',
-              a: '可以，但设置有所不同。PyCharm有Ollama插件。对于Neovim，使用cmp-ollama（补全插件）。始终检查IDE社区以了解集成。',
-            },
-            {
-              q: '我可以在Continue或Cursor中使用云模型吗？',
-              a: '可以。配置Continue以使用OpenAI、Claude或Gemini。您也可以混合（本地快速，云复杂代码）。',
-            },
-            {
-              q: '本地代码补全在离线工作吗？',
-              a: '可以。如果您已在Ollama中提取模型，补全完全离线工作。',
-            },
-            { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
-          ],
+        {
+          '@type': 'Question',
+          name: 'Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Oui. Selon le dépôt officiel Qwen4, Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.',
+          },
         },
-        relatedReading: {
-          id: 'related-reading',
-          title: '相关阅读',
-          items: [
-            '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- Cursor、Continue.dev、Cody、Tabnine和Windsurf与本地LLM支持的全面对比。',
-            '[本地LLM开发栈](/zh/local-llms/local-llm-developer-stack) -- 超越IDE集成的完整栈，包含API服务器搭建和生产监控。',
-            '[安装Ollama](/zh/local-llms/how-to-install-ollama) -- 代码补全Ollama设置。',
-            '[编码的最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) -- 详细编码模型基准。',
-            '[How to Install LM Studio](/zh/local-llms/how-to-install-lm-studio) -- 使用哪个工具。',
-            '[本地LLM OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- 代码补全API。',
-          ],
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'LLM locaux avec VS Code et Cursor (devenu Grok Build) : configuration',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Cline se connecte à Ollama (port 11434) ou à LM Studio (port 1234) ; c\'est un agent, pas une complétion Tab.',
         },
-        sources: {
-          id: 'sources',
-          title: '源代码',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'llama.vscode fournit une complétion Tab locale via llama.cpp.',
         },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Cursor s\'appelle désormais Grok Build. Vos clés API ne fonctionnent qu\'avec les modèles de chat, et la complétion Tab continue d\'utiliser ses modèles intégrés (documentation).',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Continue.dev est en lecture seule et ne reçoit ni correctifs ni mises à jour de sécurité.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'Choisissez la taille du modèle selon votre mémoire : les modèles plus grands demandent plus de VRAM ou de RAM.',
+        },
+      ],
+    },
+  },
+  ja: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: 'VS CodeとCursor（現Grok Build）でローカルLLMを使う：設定ガイド',
+    seoTitle: 'VS CodeとCursorでローカルLLMコード補完ガイド：セットアップ 2026',
+    intro: 'VS Codeでローカル環境を作るには、チャットとエージェント作業に[Cline](https://docs.cline.bot/running-models-locally/overview)（Apache 2.0）とOllamaまたはLM Studioを、Tab補完に[llama.vscode](https://github.com/ggml-org/llama.vscode)を使います。Continue.devは開発を終了しました。リポジトリは読み取り専用で、最終版は2026年6月19日のv2.0.0です。Cursorは2026年11月30日に[Grok Buildへ改称](https://grok.com/news/cursor-is-now-grok-build)され、Tab補完とリクエストの経路はGrok Buildのサーバー上のままです。このガイドでは設定、モデルサイズ、ハードウェアを説明します。',
+    metaDescription: 'Clineとllama.vscodeでVS CodeにローカルLLMを導入。設定手順、モデルサイズ、必要なハードウェア、Grok Build（旧Cursor）でローカル利用できる範囲を解説します。',
+    publishDate: '2026-04-04',
+    readTime: '10分で読める',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'ローカルコード補完',
+    toc: [
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
       },
-schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'VS Code和Cursor中的本地LLM：设置和最佳实践',
-        'description': '在VS Code和Cursor代码编辑器中使用本地运行的大语言模型实现私密代码补全的完整教程与最佳实践指南。详细讲解Continue.dev扩展的安装配置、Cursor集成方法、最优编码模型推荐、性能优化技巧、显存需求分析、隐私保护措施和完整的零成本高效AI编程助手解决方案步骤。',
-        'url': 'https://www.promptquorum.com/zh/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'zh',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      {
+        label: 'ハードウェアとメモリ',
+        anchor: '#performance',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': '如何在VS Code和Cursor中使用本地LLM 2026',
-        'description': '如何在VS Code和Cursor中使用本地LLM进行私密、快速的代码帮助（带PromptQuorum集成）。',
-        'url': 'https://www.promptquorum.com/zh/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': '安装VS Code的Continue.dev', 'text': '从VS Code市场安装Continue扩展并将其配置为指向您的本地Ollama服务器。' },
-          { '@type': 'HowToStep', 'name': '在Cursor中配置本地LLM', 'text': '在Cursor设置中，将AI提供程序设置为您的本地Ollama端点（http://localhost:11434）。' },
-          { '@type': 'HowToStep', 'name': '选择编码模型', 'text': '使用Qwen2.5-Coder 7B或DeepSeek-Coder获得最佳本地代码补全结果。' },
-          { '@type': 'HowToStep', 'name': '使用PromptQuorum测试提示', 'text': '使用PromptQuorum比较多个本地模型的编码提示响应，以找到最适合您工作流的模型。' }
-        ]
+      {
+        label: 'llama.vscodeでTab補完',
+        anchor: '#advanced',
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'Ollama下哪个模型最适合代码补全？', acceptedAnswer: { '@type': 'Answer', text: 'Qwen2.5-Coder 7B在速度与质量之间取得最佳平衡，HumanEval得分72%，仅需4.7GB显存。若显存达到16GB以上，Code Llama 13B（HumanEval 74%，显存8.5GB）可进一步提升质量。' } },
-          { '@type': 'Question', name: 'Cursor原生支持本地LLM吗？', acceptedAnswer: { '@type': 'Answer', text: '支持。Cursor支持自定义的OpenAI兼容端点。将基础URL设置为http://localhost:11434/v1，并输入任意API密钥（Ollama不需要身份验证）。从模型下拉菜单中选择你的Ollama模型，Cursor就会将请求路由到你的本地模型。' } },
-          { '@type': 'Question', name: '实用的本地代码补全最低需要多少显存？', acceptedAnswer: { '@type': 'Answer', text: '在Q4_K_M量化下运行7B模型（约4.5GB）实现可用的代码补全，最低需要8GB显存。仅8GB时几乎没有余量。若要流畅使用Qwen2.5-Coder 7B或Code Llama 7B，建议12GB以上显存。' } },
-          { '@type': 'Question', name: '如何在VS Code中设置Continue.dev？', acceptedAnswer: { '@type': 'Answer', text: '从VS Code扩展市场安装Continue扩展，然后配置使用Ollama：打开Continue侧边栏，点击模型选择器，选择"Ollama"作为提供商，选择你的模型（例如qwen2.5-coder:7b），然后保存。Continue会自动连接到localhost:11434上的Ollama。' } },
-          { '@type': 'Question', name: '可以在VS Code中用本地LLM进行代码审查和聊天吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。Continue.dev同时提供Tab补全和内联聊天模式。在编辑器中选中代码，按下Cmd/Ctrl+I，输入问题或指令，本地模型会在编辑器上下文中作答。这适用于代码审查、重构建议和解释请求。' } },
-          { '@type': 'Question', name: '打开VS Code时如果Ollama没有运行会怎样？', acceptedAnswer: { '@type': 'Answer', text: 'Continue.dev会显示连接错误，补全不会出现。请在打开VS Code之前在终端运行`ollama serve`启动Ollama。在macOS上，可以在Ollama菜单栏设置中开启登录时自动启动。' } },
-          { '@type': 'Question', name: '本地代码补全比云更快吗？', acceptedAnswer: { '@type': 'Answer', text: '不。云补全（GitHub Copilot）由于优化的服务器而更快。本地补全具有更高延迟但零成本和零隐私风险。' } },
-          { '@type': 'Question', name: '我可以在其他IDE（PyCharm、Neovim）中使用本地补全吗？', acceptedAnswer: { '@type': 'Answer', text: '可以，但设置有所不同。PyCharm有Ollama插件。对于Neovim，使用cmp-ollama（补全插件）。始终检查IDE社区以了解集成。' } },
-          { '@type': 'Question', name: '我可以在Continue或Cursor中使用云模型吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。配置Continue以使用OpenAI、Claude或Gemini。您也可以混合（本地快速，云复杂代码）。' } },
-          { '@type': 'Question', name: '本地代码补全在离线工作吗？', acceptedAnswer: { '@type': 'Answer', text: '可以。如果您已在Ollama中提取模型，补全完全离线工作。' } },
-        ]
+      {
+        label: 'よくある失敗',
+        anchor: '#common-mistakes',
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'VS Code和Cursor中的本地LLM：设置和最佳实践',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'VS Code使用Continue.dev扩展连接到本地模型（Ollama、LM Studio、vLLM）。' },
-          { '@type': 'ListItem', position: 2, name: 'Cursor是一个VS Code分支，具有内置的本地模型支持。无需扩展。' },
-          { '@type': 'ListItem', position: 3, name: '**最佳代码本地模型**：Qwen2.5-Coder 7B、Code Llama 13B或Mistral Small。' },
-          { '@type': 'ListItem', position: 4, name: '在消费者GPU上使用7B模型时，预期2-5秒补全延迟。' },
-          { '@type': 'ListItem', position: 5, name: '如今本地代码补全对个人使用很实用，但对团队协作还未达到生产级别。' },
+      {
+        label: 'よくある質問',
+        anchor: '#faq',
+      },
+      {
+        label: '関連記事',
+        anchor: '#related-reading',
+      },
+      {
+        label: '情報源',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'VS Codeでは、Cline（チャットとエージェント）とllama.vscode（Tab補完）でローカルモデルを動かせます。旧CursorのGrok Buildはローカル向けの選択肢ではありません。',
+          },
+          {
+            type: 'plain-terms',
+            text: 'コードをクラウドのAIサービスに送る代わりに、モデルを自分のパソコンで動かします。Clineは承認を得てファイルを読み書きする無料の拡張機能です。llama.vscodeは入力中にコードを提案します。',
+          },
+        ],
+        items: [
+          'ClineはOllama（ポート11434）またはLM Studio（ポート1234）に接続します。エージェントであり、Tab補完ではありません。',
+          'llama.vscodeはllama.cppを通じてローカルのTab補完を提供します。',
+          'CursorはGrok Buildになりました。自分のAPIキーはチャットモデルでのみ使え、Tab補完は内蔵モデルを使い続けます（[ドキュメント](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)）。',
+          'Continue.devは読み取り専用で、不具合修正もセキュリティ更新もありません。',
+          'モデルサイズはメモリに合わせて選びます。大きいモデルほど多くのVRAMやRAMが必要です。',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'VS CodeでClineとOllamaを設定するには？',
+        content: 'Clineはオープンソースのコーディングエージェントです。[ローカルモデルのドキュメント](https://docs.cline.bot/running-models-locally/overview)でOllamaとLM Studioが説明されています。**Clineは2026年12月16日に[Replitに加わりました](https://cline.bot/announcement)。** 新規アカウント登録は終了し、既存のClineクレジットとClinePassは2027年1月15日まで利用でき、ソースコードはApache 2.0で公開が続きます。',
+        codeBlock: '# 1. ollama.comからOllamaをインストールし、コード用モデルをダウンロード\nollama pull qwen2.5-coder:7b\n\n# 2. VS CodeマーケットプレイスからCline拡張機能をインストール\n\n# 3. Clineの設定を開き、プロバイダーにOllamaを選択\n#    ベースURL: http://localhost:11434\n#    モデル: qwen2.5-coder:7b\n\n# 4. Settings → Features：「Use Compact Prompt」を有効化',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        title: 'Grok Build（旧Cursor）はローカルモデルを使えますか？',
+        content: [
+          '**Grok Buildは旧称Cursorのエディターで、[2026年11月30日に改称](https://grok.com/news/cursor-is-now-grok-build)されました。** ローカルモデルの設定方法は記載されていません。',
+          '[APIキーのドキュメント](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)によると、自分のキーはチャットモデルでのみ使え、Tab補完は内蔵モデルを使い続け、すべてのリクエストはプロンプト構築のためにGrok Buildのサーバーを経由します。',
+          'リクエストを送るのはこれらのサーバーなので、お使いのパソコンの`http://localhost:11434`には届きません。[ユーザーによる解説](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)では、公開トンネルでモデルを外部に公開する方法が紹介されています。その場合でもコードはGrok Buildのサーバーを通り、ローカルのTab補完はありません。手元に残す必要があるコードには使わないでください。',
+        ],
+      },
+      bestModels: {
+        title: 'コード向けにどのモデルを使えますか？',
+        columns: [
+          'モデル',
+          'ダウンロードサイズ',
+          '主な用途',
+        ],
+        rows: [
+          {
+            'モデル': 'Qwen2.5-Coder 1.5B',
+            'ダウンロードサイズ': '986 MB',
+            '主な用途': 'Tab補完、メモリが非常に少ない場合',
+          },
+          {
+            'モデル': 'Qwen2.5-Coder 3B',
+            'ダウンロードサイズ': '1.9 GB',
+            '主な用途': 'Tab補完、VRAM 16 GB未満',
+          },
+          {
+            'モデル': 'Qwen2.5-Coder 7B',
+            'ダウンロードサイズ': '4.7 GB',
+            '主な用途': '一般的な出発点',
+          },
+          {
+            'モデル': 'Qwen2.5-Coder 14B',
+            'ダウンロードサイズ': '9.0 GB',
+            '主な用途': '品質重視、メモリ多め',
+          },
+          {
+            'モデル': 'Code Llama 13B',
+            'ダウンロードサイズ': '7.4 GB',
+            '主な用途': '古めの汎用コードモデル',
+          },
+          {
+            'モデル': 'DeepSeek-Coder 6.7B',
+            'ダウンロードサイズ': '3.8 GB',
+            '主な用途': '古めのコードモデル',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: '必要なハードウェアとメモリは？',
+        content: [
+          '**使えるメモリに合わせてモデルを選びます。** 下のVRAM区分は[llama.vscodeのREADME](https://github.com/ggml-org/llama.vscode)にあるFIM（穴埋め補完）プリセット、RAM区分は[Clineのドキュメント](https://docs.cline.bot/running-models-locally/overview)によるものです。応答時間はハードウェア、モデル、コンテキスト長で変わるため、頼る前にご自身の環境で試してください。',
+        ],
+        columns: [
+          'メモリ',
+          'おすすめの出発点',
+        ],
+        rows: [
+          {
+            'メモリ': 'VRAM 8 GB未満',
+            'おすすめの出発点': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            'メモリ': 'VRAM 16 GB未満',
+            'おすすめの出発点': 'Qwen2.5-Coder 3B',
+          },
+          {
+            'メモリ': 'VRAM 16 GB超',
+            'おすすめの出発点': 'Qwen2.5-Coder 7B',
+          },
+          {
+            'メモリ': 'VRAM 64 GB超',
+            'おすすめの出発点': 'Qwen 30BのFIMプリセット',
+          },
+          {
+            'メモリ': 'RAM 16～32 GB（Cline）',
+            'おすすめの出発点': '小型または量子化モデル',
+          },
+          {
+            'メモリ': 'RAM 32～64 GB（Cline）',
+            'おすすめの出発点': '中規模のコードモデル',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'llama.vscodeでローカルのTab補完を追加するには？',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode)はggml-orgのVS Code拡張機能で、ローカルのllama.cppサーバーからコードを提案します。提案は`Tab`で確定します。メニューからクラウドモデルも追加できるため、コードを手元に残す必要がある場合はローカルの環境を選んでください。',
+        codeBlock: '# llama-vscode拡張機能を入れてから、llama.cppを入れます\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# VRAMに合う行を実行します\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'ローカルコード補完セットアップで何が一般的な間違いですか？',
+        items: [
+          '**ClineにTab補完を期待する。** Clineはエージェントです。入力中の提案にはllama.vscodeを使います。',
+          '**メモリに対して大きすぎるモデルを使う。** エディターとコンテキストの分を空け、応答が滞る場合はサイズを下げます。',
+          '**自分のキーを受け付けるからローカルだと思い込む。** 非公開コードを送る前にリクエストの経路を確認してください。',
+          '**確認を省く。** エージェントの変更案は承認前にすべて読んでください。',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'VS Codeでのローカル開発に関するよくある質問',
+        faqs: [
+          {
+            q: 'Ollamaでローカル開発を始めるには、どのモデルがよいですか？',
+            a: 'Qwen2.5-Coder 7Bが一般的な出発点です。[Ollamaのダウンロード](https://ollama.com/library/qwen2.5-coder)は4.7 GBです。メモリが少ない場合は3B（1.9 GB）や1.5Bを試してください。',
+          },
+          {
+            q: 'Cursor（現Grok Build）はローカルLLMに標準対応していますか？',
+            a: 'ローカルモデルの設定方法は記載されていません。自分のキーはチャットモデルのみで、Tab補完は内蔵モデルを使い、リクエストはGrok Buildのサーバーを経由します（[ドキュメント](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)）。',
+          },
+          {
+            q: 'ClineにTab補完はありますか？',
+            a: 'Clineは承認を得てファイルを編集しコマンドを実行するエージェントで、インライン補完ではありません。ローカルのTab補完にはllama.vscodeを使います。',
+          },
+          {
+            q: 'Clineをローカルモデルで設定するには？',
+            a: 'Ollamaをインストールしてコード用モデルを取得し、VS CodeにCline拡張機能を入れ、プロバイダーにOllama（ベースURL http://localhost:11434）を選び、モデルを指定してCompact Promptを有効にします。',
+          },
+          {
+            q: 'Continue.devはまだ使えますか？',
+            a: '動作はしますが開発は終了しています。最終版は2026年6月19日のv2.0.0で、リポジトリは読み取り専用のため、修正やセキュリティ更新はありません。',
+          },
+          {
+            q: 'ClineがReplitに加わって何が変わりましたか？',
+            a: '2026年12月16日にClineの新規アカウント登録が終了しました。既存のクレジットとClinePassは2027年1月15日まで利用でき、コードはApache 2.0で公開が続きます。',
+          },
+          {
+            q: 'ローカルのコード補完はオフラインで動きますか？',
+            a: 'ダウンロード済みのモデルはインターネット接続なしで応答できます。インストールした各拡張機能のクラウド設定とテレメトリ設定を確認してください。',
+          },
+          {
+            q: 'ここで比較したものより新しいQwenモデルはありますか？',
+            a: 'はい。[公式のQwen4リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '関連情報',
+        items: [
+          '[ローカルLLM向け最高のAIコーディングアシスタント](/ja/local-llms/best-ai-coding-assistant-local-llm) -- ローカルLLMに対応するコーディングアシスタントの比較。',
+          '[ローカルLLM開発スタック](/ja/local-llms/local-llm-developer-stack) -- IDE統合を超えたAPIサーバーと本番モニタリングを含む完全スタック。',
+          '[Ollama をインストール](/ja/local-llms/how-to-install-ollama) -- コード補完用 Ollama セットアップ。',
+          '[コーディング用の最高のローカル LLM](/ja/local-llms/best-local-llms-for-coding) -- 詳細なコーディングモデルベンチマーク。',
+          '[How to Install LM Studio](/ja/local-llms/how-to-install-lm-studio) -- どのツールを使用するか。',
+          '[ローカル LLM OpenAI 互換 API](/ja/local-llms/local-llm-openai-compatible-api) -- コード補完 API。',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'ソース',
+        items: [
+          '[Cline：モデルをローカルで実行する](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline：Replitへの参加](https://cline.bot/announcement)',
+          '[Grok：CursorはGrok Buildになりました](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build：APIキーのドキュメント](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[llama.vscodeリポジトリ（ggml-org）](https://github.com/ggml-org/llama.vscode)',
+          '[CursorでベースURLにlocalhostを指定できない理由（ユーザー解説）](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Ollamaライブラリ：qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Continueリポジトリ（読み取り専用）](https://github.com/continuedev/continue)',
+          '[The New Stack：CursorがContinueを買収](https://thenewstack.io/cursor-acquires-continue-coding/)',
         ],
       },
     },
-    es: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'LLMs Locales con VS Code y Cursor: Configuración y Mejores Prácticas',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-es.webp',
-      seoTitle: 'LLMs Locales en VS Code y Cursor: Guía de Configuración 2026',
-      intro: 'Continue.dev está descontinuado: Cursor adquirió a su equipo en junio de 2026, la versión final fue la v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura. Aún funciona con Ollama pero no recibe correcciones ni parches de seguridad. Cline (Apache 2.0, mantenido activamente) es la alternativa gratuita más cercana. VS Code y Cursor (un editor de código orientado a la IA) pueden usar LLMs locales para completar y sugerir código, mediante la extensión Continue.dev (VS Code) o la integración directa (Cursor). Las completaciones de código locales son prácticas para modelos 7B-13B y requieren 8-16 GB de RAM. Esta guía cubre la configuración, los mejores modelos y el ajuste del rendimiento.',
-      metaDescription: 'Usa Ollama en VS Code con Continue.dev para completados de código locales sin clave API. Mejores modelos, requisitos de VRAM e integración con Cursor 2026.',
-      publishDate: '2026-04-04',
-      readTime: '10 min de lectura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'completación de código local',
-      toc: [
-        { label: 'Puntos clave', anchor: '#key-takeaways' },
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'Editor Cursor', anchor: '#cursor-editor' },
-        { label: 'Mejores modelos para código', anchor: '#best-models' },
-        { label: 'Rendimiento y VRAM', anchor: '#performance' },
-        { label: 'Configuración avanzada', anchor: '#advanced' },
-        { label: 'Errores comunes', anchor: '#common-mistakes' },
-        { label: 'Preguntas frecuentes', anchor: '#faq' },
-        { label: 'Lecturas relacionadas', anchor: '#related-reading' },
-        { label: 'Fuentes', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'VS Code (mediante la extensión Continue.dev) y Cursor pueden usar LLM locales como Qwen2.5-Coder 7B o Code Llama 13B para completaciones de código privadas, ejecutándose por completo en tu propia GPU sin clave de API ni conexión a la nube.' },
-            { type: 'plain-terms', text: 'En lugar de enviar tu código a un servicio de IA en la nube, puedes ejecutar el modelo de IA en tu propio ordenador y conectarlo a tu editor de código. VS Code necesita la extensión gratuita Continue.dev; Cursor lo admite de forma nativa. Obtienes sugerencias de tipo autocompletado sin que tu código salga de tu máquina, aunque es algo más lento que herramientas en la nube como GitHub Copilot.' },
-          ],
-          items: [
-            'VS Code usa la extensión Continue.dev para conectarse a modelos locales (Ollama, LM Studio, vLLM).',
-            'Cursor es un fork de VS Code con soporte nativo para modelos locales. No necesitas ninguna extensión.',
-            '**Mejores modelos locales para código**: Qwen2.5-Coder 7B, Code Llama 13B o Mistral Small.',
-            'Espera una latencia de completación de 2-5 segundos en GPUs de consumo con modelos 7B.',
-            'Las completaciones de código locales son prácticas hoy para uso personal, pero aún no están listas para producción en equipos.',
-          ],
-        },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: '¿Cómo configurar Continue.dev en VS Code?',
-          content: 'Continue.dev es una extensión de VS Code para completaciones de código locales y en la nube.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-es.svg',
-          imageCaption: 'Flujo de configuración en cinco pasos para Continue.dev en VS Code, desde instalar la extensión y ejecutar ollama serve hasta configurar qwen2.5-coder:7b y activar completaciones con Tab.',
-          codeBlock: '# 1. Install Continue from VS Code marketplace\n# Search "Continue" and click Install\n\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Continue settings (Ctrl+Shift+P → Continue: Open Settings)\n# config.json opens\n\n# 4. Configure for your local model:\n# Replace the default settings with:\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Start typing code and press Tab for completions\n# Or Ctrl+Shift+\\ to manually trigger completions',
-          codeLanguage: 'json',
-        },
-        cursor: {
-          id: 'cursor-editor',
-          title: '¿Cómo usar modelos locales en Cursor?',
-          content: [
-            '**Cursor es un fork de VS Code optimizado para la programación asistida por IA.** Tiene soporte integrado para modelos locales mediante Ollama.',
-          ],
-          codeBlock: '# 1. Download Cursor from cursor.sh\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Cursor Settings (Cmd/Ctrl + ,)\n# 4. Search "Model" and set:\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (or your choice)\n#    - API Base: "http://localhost:11434"\n\n# 5. Type code and press Tab for inline completions\n# 6. Ctrl+K for multi-line completions',
-          codeLanguage: 'bash',
-        },
-        bestModels: {
-          id: 'best-models',
-          title: '¿Qué modelos son los mejores para código?',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-es.svg',
-          imageCaption: 'Tabla comparativa de cinco modelos de código locales -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small y DeepSeek-Coder 6.7B -- con puntuaciones HumanEval, requisitos de VRAM y velocidad para VS Code y Cursor.',
-          content: [
-            '⚠️ **Regla de VRAM**: Ten siempre 2-3 GB de VRAM libre por encima de lo que requiere el modelo. Un modelo 7B en Q4 (4,7 GB) necesita 8 GB de VRAM en total al ejecutarse en VS Code o Cursor.',
-          ],
-          rows: [
-            { 'Modelo': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4,7 GB', 'Velocidad': 'Rápido', 'Ideal para': 'Mejor equilibrio, más veloz' },
-            { 'Modelo': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4,7 GB', 'Velocidad': 'Rápido', 'Ideal para': 'Programación general' },
-            { 'Modelo': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4,5 GB', 'Velocidad': 'Muy rápido', 'Ideal para': 'Ligero, servidores UE' },
-            { 'Modelo': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8,5 GB', 'Velocidad': 'Medio', 'Ideal para': 'Mejor calidad en máquinas de 16 GB' },
-            { 'Modelo': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', 'VRAM': '4 GB', 'Velocidad': 'Rápido', 'Ideal para': 'Alternativa ligera' },
-          ],
-          columns: ['Modelo', 'HumanEval', 'VRAM', 'Velocidad', 'Ideal para'],
-        },
-        performance: {
-          id: 'performance',
-          title: '¿Qué latencia y VRAM debes esperar?',
-          content: [
-            '**La latencia de completación (tiempo hasta el primer token) es fundamental para la experiencia en el IDE.** A partir de abril de 2026, estos son los valores típicos:',
-            '⚠️ **Verificación de realidad de la latencia**: Las completaciones locales son 2-10× más lentas que las de la nube. Usa lo local para trabajo privado; usa la nube (Copilot, Claude) para programación donde el tiempo importa.',
-            '💡 **Optimización del rendimiento**: Reduce `contextLength` de 2048 a 1024 tokens para reducir la latencia a la mitad. La contrapartida: menos líneas de código de contexto para las sugerencias.',
-          ],
-          rows: [
-            { 'Hardware': 'RTX 4090 GPU', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '0,3-0,5 seg', 'Rendimiento': '150 tokens/seg' },
-            { 'Hardware': 'RTX 4070 GPU', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '0,8-1,5 seg', 'Rendimiento': '80 tokens/seg' },
-            { 'Hardware': 'M3 MacBook Pro', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '2-3 seg', 'Rendimiento': '20 tokens/seg' },
-            { 'Hardware': 'CPU de 8 núcleos solo', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '5-10 seg', 'Rendimiento': '3 tokens/seg' },
-          ],
-          columns: ['Hardware', 'Modelo', 'Latencia', 'Rendimiento'],
-          note: '**Nota sobre los datos de rendimiento**: Latencia y rendimiento medidos con el formato Qwen2.5-Coder 7B Q4_K_M, tamaño de lote = 1, en un sistema sin carga (sin tareas en segundo plano). Tu rendimiento real depende del sistema operativo, la disponibilidad de VRAM, el formato de cuantización y la carga concurrente.',
-        },
-        advanced: {
-          id: 'advanced',
-          title: '¿Cómo configurar las completaciones de código para obtener el mejor rendimiento?',
-          content: [
-            'Ajusta la experiencia con estos parámetros:',
-            '⚠️ **Advertencia**: En máquinas de 8 GB con modelos 13B, las completaciones pueden tardar 5-10 segundos, haciendo que el IDE se sienta poco responsivo. Quédate con los modelos 7B para un rendimiento fluido.',
-            '💡 **Consejo profesional**: Aumenta `debounceWaitMs` a 400-500 ms para reducir el parpadeo y evitar mostrar sugerencias incompletas.',
-          ],
-          codeBlock: '# config.json advanced settings\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # How much code context to send\n    "maxTokens": 50            # Max tokens per completion\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Wait before showing completions (ms)\n  },\n  # For faster inference, use smaller context:\n  "models": [{\n    "contextLength": 1024      # Smaller context = faster\n  }]\n}\n\n# For best speed on 8GB machines:\n# - Use 7B model (not 13B)\n# - Set maxTokens to 30\n# - Set debounceWaitMs to 500 (less flickering)',
-          codeLanguage: 'json',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '¿Cuáles son los errores comunes al configurar completaciones de código locales?',
-          items: [
-            '**No ajustar la latencia de debounce**: Si las completaciones se sienten "lentas", aumenta debounceWaitMs (por ejemplo, a 400 ms) para evitar mostrar sugerencias incompletas.',
-            '**Usar un modelo demasiado grande para tu VRAM**: Un modelo 13B más la sobrecarga del editor puede usar más de 12 GB. En máquinas de 8 GB, quédate con modelos 7B.',
-            '**Esperar calidad de código al nivel de la nube**: GPT-5.6 es significativamente mejor en código que cualquier modelo 7B. Las completaciones locales representan el 70-80% de la calidad de la nube.',
-            '**Ejecutar la inferencia en CPU**: Las completaciones en CPU son poco prácticas (latencia de 5-10 segundos). La GPU es necesaria para obtener completaciones utilizables.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Preguntas frecuentes: Completaciones de código locales',
-          faqs: [
-            {
-              q: '¿Qué modelo es mejor para completaciones de código con Ollama?',
-              a: 'Qwen2.5-Coder 7B ofrece el mejor equilibrio entre velocidad y calidad, con un 72% en HumanEval y solo 4,7 GB de VRAM. Con 16 GB de VRAM o más, Code Llama 13B (74% en HumanEval, 8,5 GB de VRAM) mejora aún más la calidad.',
-            },
-            {
-              q: '¿Cursor soporta LLMs locales de forma nativa?',
-              a: 'Sí. Cursor admite endpoints personalizados compatibles con OpenAI. Configura la URL base como http://localhost:11434/v1 e introduce cualquier clave de API (Ollama no requiere autenticación). Selecciona tu modelo de Ollama en el desplegable de modelos y Cursor enviará las solicitudes a tu modelo local.',
-            },
-            {
-              q: '¿Cuál es la VRAM mínima para completaciones de código locales utilizables?',
-              a: '8 GB de VRAM es el mínimo para completaciones utilizables con un modelo 7B en cuantización Q4_K_M (~4,5 GB). Con solo 8 GB tienes poco margen. Se recomiendan 12 GB o más para un uso cómodo con Qwen2.5-Coder 7B o Code Llama 7B.',
-            },
-            {
-              q: '¿Cómo configuro Continue.dev en VS Code?',
-              a: 'Instala la extensión Continue desde el VS Code Marketplace y configúrala para usar Ollama: abre la barra lateral de Continue, haz clic en el selector de modelo, elige "Ollama" como proveedor, selecciona tu modelo (por ejemplo, qwen2.5-coder:7b) y guarda. Continue se conectará automáticamente a Ollama en localhost:11434.',
-            },
-            {
-              q: '¿Puedo usar LLMs locales para revisión de código y chat en VS Code?',
-              a: 'Sí. Continue.dev ofrece tanto completado por tabulación como un modo de chat en línea. Selecciona código en tu editor, pulsa Cmd/Ctrl+I, y escribe una pregunta o instrucción. El modelo local responde dentro del contexto del editor. Funciona para revisión de código, sugerencias de refactorización y solicitudes de explicación.',
-            },
-            {
-              q: '¿Qué ocurre si Ollama no está en ejecución al abrir VS Code?',
-              a: 'Continue.dev mostrará un error de conexión y no aparecerán completaciones. Inicia Ollama con `ollama serve` en una terminal antes de abrir VS Code. En macOS, puedes configurar Ollama para que se inicie automáticamente al iniciar sesión desde los ajustes de la barra de menú de Ollama.',
-            },
-            {
-              q: '¿Las completaciones de código locales son más rápidas que las de la nube?',
-              a: 'No. Las completaciones en la nube (GitHub Copilot) son más rápidas gracias a servidores optimizados. Las completaciones locales tienen mayor latencia, pero tienen coste cero y cero riesgo para la privacidad.',
-            },
-            {
-              q: '¿Puedo usar completaciones locales con otros IDEs (PyCharm, Neovim)?',
-              a: 'Sí, aunque la configuración varía. PyCharm tiene un plugin para Ollama. Para Neovim, usa cmp-ollama (plugin de completaciones). Consulta siempre la comunidad de tu IDE para conocer las integraciones disponibles.',
-            },
-            {
-              q: '¿Puedo usar modelos en la nube en Continue o Cursor?',
-              a: 'Sí. Configura Continue para usar OpenAI, Claude o Gemini. También puedes combinarlos (local para tareas rápidas, nube para código complejo).',
-            },
-            {
-              q: '¿Las completaciones de código locales funcionan sin conexión?',
-              a: 'Sí. Si has descargado el modelo en Ollama, las completaciones funcionan completamente sin conexión.',
-            },
-            { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Lecturas relacionadas',
-          items: [
-            '[Mejor asistente de código IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) -- Comparativa completa de Cursor, Continue.dev, Cody, Tabnine y Windsurf con soporte para LLM local.',
-            '[Stack de desarrollador con LLM local](/es/local-llms/local-llm-developer-stack) -- El stack completo que incluye configuración del servidor API y monitoreo en producción más allá de la integración con el IDE.',
-            '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Configura Ollama para completaciones de código.',
-            '[Mejores LLMs locales para programación](/es/local-llms/best-local-llms-for-coding) -- Benchmark detallado de modelos de código.',
-            '[How to Install LM Studio](/es/local-llms/how-to-install-lm-studio) -- Qué herramienta usar.',
-            '[API compatible con OpenAI para LLM local](/es/local-llms/local-llm-openai-compatible-api) -- APIs para completaciones de código.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fuentes',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
-        },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'VS CodeとCursor（現Grok Build）でローカルLLMを使う：設定ガイド',
+      description: 'Clineとllama.vscodeでVS CodeにローカルLLMを導入。設定手順、モデルサイズ、必要なハードウェア、Grok Build（旧Cursor）でローカル利用できる範囲を解説します。',
+      url: 'https://www.promptquorum.com/ja/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LLMs Locales con VS Code y Cursor: Configuración y Mejores Prácticas',
-        'description': 'Usa Ollama en VS Code con Continue.dev para completados de código locales sin clave API. Mejores modelos, requisitos de VRAM e integración con Cursor 2026.',
-        'url': 'https://www.promptquorum.com/es/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'es',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Cómo usar LLMs locales con VS Code y Cursor 2026',
-        'description': 'Cómo usar LLMs locales en VS Code y Cursor para asistencia de código privada y rápida con integración de PromptQuorum.',
-        'url': 'https://www.promptquorum.com/es/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Instala Continue.dev para VS Code', 'text': 'Instala la extensión Continue desde el marketplace de VS Code y configúrala para que apunte a tu servidor Ollama local.' },
-          { '@type': 'HowToStep', 'name': 'Configura Cursor con LLM local', 'text': 'En los ajustes de Cursor, establece el proveedor de IA como tu endpoint local de Ollama (http://localhost:11434).' },
-          { '@type': 'HowToStep', 'name': 'Selecciona un modelo de código', 'text': 'Usa Qwen2.5-Coder 7B o DeepSeek-Coder para obtener los mejores resultados de completación de código local.' },
-          { '@type': 'HowToStep', 'name': 'Prueba prompts con PromptQuorum', 'text': 'Compara las respuestas a prompts de código en varios modelos locales con PromptQuorum para encontrar el que mejor se adapta a tu flujo de trabajo.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: '¿Qué modelo es mejor para completaciones de código con Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'Qwen2.5-Coder 7B ofrece el mejor equilibrio entre velocidad y calidad, con un 72% en HumanEval y solo 4,7 GB de VRAM. Con 16 GB de VRAM o más, Code Llama 13B (74% en HumanEval, 8,5 GB de VRAM) mejora aún más la calidad.' } },
-          { '@type': 'Question', name: '¿Cursor soporta LLMs locales de forma nativa?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Cursor admite endpoints personalizados compatibles con OpenAI. Configura la URL base como http://localhost:11434/v1 e introduce cualquier clave de API (Ollama no requiere autenticación). Selecciona tu modelo de Ollama en el desplegable de modelos y Cursor enviará las solicitudes a tu modelo local.' } },
-          { '@type': 'Question', name: '¿Cuál es la VRAM mínima para completaciones de código locales utilizables?', acceptedAnswer: { '@type': 'Answer', text: '8 GB de VRAM es el mínimo para completaciones utilizables con un modelo 7B en cuantización Q4_K_M (~4,5 GB). Con solo 8 GB tienes poco margen. Se recomiendan 12 GB o más para un uso cómodo con Qwen2.5-Coder 7B o Code Llama 7B.' } },
-          { '@type': 'Question', name: '¿Cómo configuro Continue.dev en VS Code?', acceptedAnswer: { '@type': 'Answer', text: 'Instala la extensión Continue desde el VS Code Marketplace y configúrala para usar Ollama: abre la barra lateral de Continue, haz clic en el selector de modelo, elige "Ollama" como proveedor, selecciona tu modelo (por ejemplo, qwen2.5-coder:7b) y guarda. Continue se conectará automáticamente a Ollama en localhost:11434.' } },
-          { '@type': 'Question', name: '¿Puedo usar LLMs locales para revisión de código y chat en VS Code?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Continue.dev ofrece tanto completado por tabulación como un modo de chat en línea. Selecciona código en tu editor, pulsa Cmd/Ctrl+I, y escribe una pregunta o instrucción. El modelo local responde dentro del contexto del editor. Funciona para revisión de código, sugerencias de refactorización y solicitudes de explicación.' } },
-          { '@type': 'Question', name: '¿Qué ocurre si Ollama no está en ejecución al abrir VS Code?', acceptedAnswer: { '@type': 'Answer', text: 'Continue.dev mostrará un error de conexión y no aparecerán completaciones. Inicia Ollama con `ollama serve` en una terminal antes de abrir VS Code. En macOS, puedes configurar Ollama para que se inicie automáticamente al iniciar sesión desde los ajustes de la barra de menú de Ollama.' } },
-          { '@type': 'Question', name: '¿Las completaciones de código locales son más rápidas que las de la nube?', acceptedAnswer: { '@type': 'Answer', text: 'No. Las completaciones en la nube (GitHub Copilot) son más rápidas gracias a servidores optimizados. Las completaciones locales tienen mayor latencia, pero tienen coste cero y cero riesgo para la privacidad.' } },
-          { '@type': 'Question', name: '¿Puedo usar completaciones locales con otros IDEs (PyCharm, Neovim)?', acceptedAnswer: { '@type': 'Answer', text: 'Sí, aunque la configuración varía. PyCharm tiene un plugin para Ollama. Para Neovim, usa cmp-ollama (plugin de completaciones). Consulta siempre la comunidad de tu IDE para conocer las integraciones disponibles.' } },
-          { '@type': 'Question', name: '¿Puedo usar modelos en la nube en Continue o Cursor?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Configura Continue para usar OpenAI, Claude o Gemini. También puedes combinarlos (local para tareas rápidas, nube para código complejo).' } },
-          { '@type': 'Question', name: '¿Las completaciones de código locales funcionan sin conexión?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Si has descargado el modelo en Ollama, las completaciones funcionan completamente sin conexión.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'LLMs Locales con VS Code y Cursor: Configuración y Mejores Prácticas',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'VS Code usa la extensión Continue.dev para conectarse a modelos locales (Ollama, LM Studio, vLLM).' },
-          { '@type': 'ListItem', position: 2, name: 'Cursor es un fork de VS Code con soporte nativo para modelos locales. No necesitas ninguna extensión.' },
-          { '@type': 'ListItem', position: 3, name: '**Mejores modelos locales para código**: Qwen2.5-Coder 7B, Code Llama 13B o Mistral Small.' },
-          { '@type': 'ListItem', position: 4, name: 'Espera una latencia de completación de 2-5 segundos en GPUs de consumo con modelos 7B.' },
-          { '@type': 'ListItem', position: 5, name: 'Las completaciones de código locales son prácticas hoy para uso personal, pero aún no están listas para producción en equipos.' },
+      inLanguage: 'ja',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
         ],
       },
     },
-    ar: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'نماذج ⁨LLM⁩ المحلية مع ⁨VS Code⁩ و⁨Cursor⁩: الإعداد وأفضل الممارسات',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-ar.webp',
-      seoTitle: '⁨LLM⁩ محلي في ⁨VS Code⁩ و⁨Cursor⁩: إعداد ⁨Ollama 2026⁩',
-      intro: 'توقف Continue.dev: استحوذت Cursor على فريقه في يونيو 2026، وكان الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط. لا يزال يعمل مع Ollama لكنه لا يتلقى إصلاحات أو تحديثات أمان. Cline (ترخيص Apache 2.0، يُصان بنشاط) هو أقرب بديل مجاني. يستطيع VS Code وCursor (محرر شيفرة موجّه نحو الذكاء الاصطناعي) استخدام نماذج LLM المحلية لإكمال الشيفرة واقتراحها، عبر إضافة Continue.dev (VS Code) أو التكامل المباشر (Cursor). إكمالات الشيفرة المحلية عملية لنماذج 7B-13B وتتطلب 8-16 GB من RAM. يغطي هذا الدليل الإعداد وأفضل النماذج وضبط الأداء.',
-      metaDescription: '⁨Ollama⁩ مع ⁨Continue.dev⁩ في ⁨VS Code⁩ يتيح إكمال الشيفرة محليًا بلا مفتاح ⁨API⁩. أفضل النماذج ⁨2026⁩، متطلبات ⁨VRAM⁩ التفصيلية، وإعداد ⁨Cursor⁩ بخطوات واضحة.',
-      publishDate: '2026-04-04',
-      readTime: '10 دقائق للقراءة',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'إكمال الشيفرة المحلي',
-      toc: [
-        { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'محرر Cursor', anchor: '#cursor-editor' },
-        { label: 'أفضل النماذج للشيفرة', anchor: '#best-models' },
-        { label: 'الأداء وVRAM', anchor: '#performance' },
-        { label: 'الإعداد المتقدم', anchor: '#advanced' },
-        { label: 'أخطاء شائعة', anchor: '#common-mistakes' },
-        { label: 'الأسئلة الشائعة', anchor: '#faq' },
-        { label: 'قراءات ذات صلة', anchor: '#related-reading' },
-        { label: 'المصادر', anchor: '#sources' },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'VS Codeでローカルのコードモデルを設定する方法',
+      description: 'Clineとllama.vscodeでVS CodeにローカルLLMを導入。設定手順、モデルサイズ、必要なハードウェア、Grok Build（旧Cursor）でローカル利用できる範囲を解説します。',
+      url: 'https://www.promptquorum.com/ja/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: 'Ollamaを入れてモデルを取得',
+          text: 'Ollamaをインストールし、ollama pull qwen2.5-coder:7b を実行します。',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Clineを設定',
+          text: 'Cline拡張機能を入れ、プロバイダーにOllama（ベースURL http://localhost:11434）を選び、Compact Promptを有効にします。',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Tab補完を追加',
+          text: 'llama.vscodeを入れ、VRAMに合うプリセットでllama.cppサーバーを起動します。',
+        },
       ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'يمكن لكل من VS Code (عبر إضافة Continue.dev) وCursor استخدام نماذج LLM محلية مثل Qwen2.5-Coder 7B أو Code Llama 13B لإكمال الشيفرة بخصوصية تامة، تعمل بالكامل على بطاقة الرسومات الخاصة بك دون مفتاح API أو اتصال سحابي.' },
-            { type: 'plain-terms', text: 'بدلاً من إرسال شيفرتك إلى خدمة ذكاء اصطناعي سحابية، يمكنك تشغيل نموذج الذكاء الاصطناعي على حاسوبك الخاص وربطه بمحرر الشيفرة. يحتاج VS Code إلى إضافة Continue.dev المجانية؛ بينما يدعم Cursor ذلك بشكل أصلي. تحصل على اقتراحات على غرار الإكمال التلقائي دون أن تغادر شيفرتك جهازك، وإن كان ذلك أبطأ قليلاً من أدوات سحابية مثل GitHub Copilot.' },
-          ],
-          items: [
-            'يستخدم VS Code إضافة Continue.dev للاتصال بالنماذج المحلية (Ollama، LM Studio، vLLM).',
-            'Cursor هو نسخة معدّلة (fork) من VS Code بدعم أصلي للنماذج المحلية. لا تحتاج أي إضافة.',
-            '**أفضل النماذج المحلية للشيفرة**: Qwen2.5-Coder 7B، Code Llama 13B أو Mistral Small.',
-            'توقّع زمن استجابة إكمال 2-5 ثوانٍ على بطاقات GPU استهلاكية مع نماذج 7B.',
-            'إكمالات الشيفرة المحلية عملية اليوم للاستخدام الشخصي، لكنها ليست جاهزة بعد للإنتاج في الفرق.',
-          ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Ollamaでローカル開発を始めるには、どのモデルがよいですか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7Bが一般的な出発点です。Ollamaのダウンロードは4.7 GBです。メモリが少ない場合は3B（1.9 GB）や1.5Bを試してください。',
+          },
         },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'كيف تُعِدّ Continue.dev في VS Code؟',
-          content: 'Continue.dev إضافة لـVS Code لإكمالات الشيفرة المحلية والسحابية.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-ar.svg',
-          imageCaption: 'تدفق إعداد من خمس خطوات لـ Continue.dev في VS Code، من تثبيت الإضافة وتشغيل ollama serve إلى ضبط qwen2.5-coder:7b وتشغيل الإكمالات بمفتاح Tab.',
-          codeBlock: '# 1. Install Continue from VS Code marketplace\n# Search "Continue" and click Install\n\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Continue settings (Ctrl+Shift+P → Continue: Open Settings)\n# config.json opens\n\n# 4. Configure for your local model:\n# Replace the default settings with:\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Start typing code and press Tab for completions\n# Or Ctrl+Shift+\\ to manually trigger completions',
-          codeLanguage: 'json',
+        {
+          '@type': 'Question',
+          name: 'Cursor（現Grok Build）はローカルLLMに標準対応していますか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'ローカルモデルの設定方法は記載されていません。自分のキーはチャットモデルのみで、Tab補完は内蔵モデルを使い、リクエストはGrok Buildのサーバーを経由します（ドキュメント）。',
+          },
         },
-        cursor: {
-          id: 'cursor-editor',
-          title: 'كيف تستخدم النماذج المحلية في Cursor؟',
-          content: [
-            '**Cursor نسخة معدّلة من VS Code محسّنة للبرمجة المدعومة بالذكاء الاصطناعي.** لديه دعم مدمج للنماذج المحلية عبر Ollama.',
-          ],
-          codeBlock: '# 1. Download Cursor from cursor.sh\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Cursor Settings (Cmd/Ctrl + ,)\n# 4. Search "Model" and set:\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (or your choice)\n#    - API Base: "http://localhost:11434"\n\n# 5. Type code and press Tab for inline completions\n# 6. Ctrl+K for multi-line completions',
-          codeLanguage: 'bash',
+        {
+          '@type': 'Question',
+          name: 'ClineにTab補完はありますか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Clineは承認を得てファイルを編集しコマンドを実行するエージェントで、インライン補完ではありません。ローカルのTab補完にはllama.vscodeを使います。',
+          },
         },
-        bestModels: {
-          id: 'best-models',
-          title: 'أي النماذج الأفضل للشيفرة؟',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-ar.svg',
-          imageCaption: 'جدول مقارنة لخمسة نماذج برمجة محلية -- Qwen2.5-Coder 7B وCode Llama 7B/13B وMistral Small وDeepSeek-Coder 6.7B -- يوضح درجات HumanEval ومتطلبات VRAM والسرعة للاستخدام في VS Code وCursor.',
-          content: [
-            '⚠️ **قاعدة VRAM**: احتفظ دائمًا بـ2-3 GB من VRAM متاحة فوق ما يتطلبه النموذج. نموذج 7B في Q4 (4.7 GB) يحتاج 8 GB من VRAM إجمالًا عند التشغيل في VS Code أو Cursor.',
-          ],
-          rows: [
-            { 'Modelo': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4.7 GB', 'Velocidad': 'سريع', 'Ideal para': 'أفضل توازن، الأسرع' },
-            { 'Modelo': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4.7 GB', 'Velocidad': 'سريع', 'Ideal para': 'برمجة عامة' },
-            { 'Modelo': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4.5 GB', 'Velocidad': 'سريع جدًا', 'Ideal para': 'خفيف، خوادم الاتحاد الأوروبي' },
-            { 'Modelo': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8.5 GB', 'Velocidad': 'متوسط', 'Ideal para': 'أفضل جودة على أجهزة 16 GB' },
-            { 'Modelo': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', 'VRAM': '4 GB', 'Velocidad': 'سريع', 'Ideal para': 'بديل خفيف' },
-          ],
-          columns: ['Modelo', 'HumanEval', 'VRAM', 'Velocidad', 'Ideal para'],
+        {
+          '@type': 'Question',
+          name: 'Clineをローカルモデルで設定するには？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ollamaをインストールしてコード用モデルを取得し、VS CodeにCline拡張機能を入れ、プロバイダーにOllama（ベースURL http://localhost:11434）を選び、モデルを指定してCompact Promptを有効にします。',
+          },
         },
-        performance: {
-          id: 'performance',
-          title: 'ما زمن الاستجابة وVRAM الذي يجب توقّعه؟',
-          content: [
-            '**زمن استجابة الإكمال (الوقت حتى الرمز الأول) أساسي لتجربة الـIDE.** اعتبارًا من أبريل 2026، هذه هي القيم النموذجية:',
-            '⚠️ **التحقق الواقعي من زمن الاستجابة**: الإكمالات المحلية أبطأ بـ2-10 مرات من السحابية. استخدم المحلي للعمل الخاص؛ استخدم السحابة (Copilot، Claude) للبرمجة حيث يهمّ الوقت.',
-            '💡 **تحسين الأداء**: قلّل `contextLength` من 2048 إلى 1024 رمزًا لتقليل زمن الاستجابة إلى النصف. المقايضة: عدد أقل من أسطر شيفرة السياق للاقتراحات.',
-          ],
-          rows: [
-            { 'Hardware': 'RTX 4090 GPU', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '0.3-0.5 ثانية', 'Rendimiento': '150 رمز/ث' },
-            { 'Hardware': 'RTX 4070 GPU', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '0.8-1.5 ثانية', 'Rendimiento': '80 رمز/ث' },
-            { 'Hardware': 'M3 MacBook Pro', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '2-3 ثوانٍ', 'Rendimiento': '20 رمز/ث' },
-            { 'Hardware': 'CPU بـ8 أنوية فقط', 'Modelo': 'Qwen2.5-Coder 7B', 'Latencia': '5-10 ثوانٍ', 'Rendimiento': '3 رموز/ث' },
-          ],
-          columns: ['Hardware', 'Modelo', 'Latencia', 'Rendimiento'],
-          note: '**ملاحظة حول بيانات الأداء**: زمن الاستجابة والإنتاجية مقيسان بصيغة Qwen2.5-Coder 7B Q4_K_M، حجم الدفعة = 1، على نظام دون حمل (بلا مهام في الخلفية). يعتمد أداؤك الفعلي على نظام التشغيل وتوافر VRAM وصيغة التكميم والحمل المتزامن.',
+        {
+          '@type': 'Question',
+          name: 'Continue.devはまだ使えますか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '動作はしますが開発は終了しています。最終版は2026年6月19日のv2.0.0で、リポジトリは読み取り専用のため、修正やセキュリティ更新はありません。',
+          },
         },
-        advanced: {
-          id: 'advanced',
-          title: 'كيف تُعِدّ إكمالات الشيفرة للحصول على أفضل أداء؟',
-          content: [
-            'اضبط التجربة بهذه المعاملات:',
-            '⚠️ **تحذير**: على أجهزة 8 GB مع نماذج 13B، قد تستغرق الإكمالات 5-10 ثوانٍ، مما يجعل الـIDE يبدو غير مستجيب. التزم بنماذج 7B لأداء سلس.',
-            '💡 **نصيحة احترافية**: زِد `debounceWaitMs` إلى 400-500 مللي ثانية لتقليل الوميض وتجنّب عرض اقتراحات غير مكتملة.',
-          ],
-          codeBlock: '# config.json advanced settings\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # How much code context to send\n    "maxTokens": 50            # Max tokens per completion\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Wait before showing completions (ms)\n  },\n  # For faster inference, use smaller context:\n  "models": [{\n    "contextLength": 1024      # Smaller context = faster\n  }]\n}\n\n# For best speed on 8GB machines:\n# - Use 7B model (not 13B)\n# - Set maxTokens to 30\n# - Set debounceWaitMs to 500 (less flickering)',
-          codeLanguage: 'json',
+        {
+          '@type': 'Question',
+          name: 'ClineがReplitに加わって何が変わりましたか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '2026年12月16日にClineの新規アカウント登録が終了しました。既存のクレジットとClinePassは2027年1月15日まで利用でき、コードはApache 2.0で公開が続きます。',
+          },
         },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'ما الأخطاء الشائعة عند إعداد إكمالات الشيفرة المحلية؟',
-          items: [
-            '**عدم ضبط زمن استجابة debounce**: إذا بدت الإكمالات "بطيئة"، زِد debounceWaitMs (مثلًا إلى 400 مللي ثانية) لتجنّب عرض اقتراحات غير مكتملة.',
-            '**استخدام نموذج كبير جدًا على VRAM الخاص بك**: نموذج 13B زائد عبء المحرر قد يستخدم أكثر من 12 GB. على أجهزة 8 GB، التزم بنماذج 7B.',
-            '**توقّع جودة شيفرة بمستوى السحابة**: GPT-5.6 أفضل بشكل كبير في الشيفرة من أي نموذج 7B. تمثّل الإكمالات المحلية 70-80% من جودة السحابة.',
-            '**تشغيل الاستدلال على CPU**: الإكمالات على CPU غير عملية (زمن استجابة 5-10 ثوانٍ). GPU ضرورية للحصول على إكمالات قابلة للاستخدام.',
-          ],
+        {
+          '@type': 'Question',
+          name: 'ローカルのコード補完はオフラインで動きますか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'ダウンロード済みのモデルはインターネット接続なしで応答できます。インストールした各拡張機能のクラウド設定とテレメトリ設定を確認してください。',
+          },
         },
-        faqSection: {
-          id: 'faq',
-          title: 'الأسئلة الشائعة: إكمالات الشيفرة المحلية',
-          faqs: [
-            {
-              q: 'ما هو أفضل نموذج لإكمالات الشيفرة مع Ollama؟',
-              a: 'يوفر Qwen2.5-Coder 7B أفضل توازن بين السرعة والجودة، بتحقيقه 72% على HumanEval واحتياجه لـ4.7 جيجابايت فقط من VRAM. مع 16 جيجابايت أو أكثر من VRAM، يحسّن Code Llama 13B (74% على HumanEval، 8.5 جيجابايت VRAM) الجودة أكثر.',
-            },
-            {
-              q: 'هل يدعم Cursor نماذج LLM المحلية بشكل أصلي؟',
-              a: 'نعم. يدعم Cursor نقاط النهاية المخصصة المتوافقة مع OpenAI. اضبط عنوان URL الأساسي على http://localhost:11434/v1 وأدخل أي مفتاح API (لا يتطلب Ollama مصادقة). اختر نموذج Ollama الخاص بك من قائمة النماذج المنسدلة، وسيوجّه Cursor الطلبات إلى نموذجك المحلي.',
-            },
-            {
-              q: 'ما هو الحد الأدنى من VRAM لإكمالات شيفرة محلية قابلة للاستخدام؟',
-              a: '8 جيجابايت من VRAM هو الحد الأدنى لإكمالات قابلة للاستخدام مع نموذج 7B بتكميم Q4_K_M (~4.5 جيجابايت). مع 8 جيجابايت فقط، يكون الهامش ضئيلاً جداً. يُنصح بـ12 جيجابايت أو أكثر للاستخدام المريح مع Qwen2.5-Coder 7B أو Code Llama 7B.',
-            },
-            {
-              q: 'كيف أُعدّ Continue.dev في VS Code؟',
-              a: 'ثبّت إضافة Continue من متجر VS Code، ثم اضبطها لاستخدام Ollama: افتح الشريط الجانبي لـContinue، انقر على محدد النموذج، اختر "Ollama" كمزوّد، اختر نموذجك (مثل qwen2.5-coder:7b)، ثم احفظ. سيتصل Continue تلقائياً بـOllama على localhost:11434.',
-            },
-            {
-              q: 'هل يمكنني استخدام نماذج LLM المحلية لمراجعة الشيفرة والدردشة في VS Code؟',
-              a: 'نعم. يوفر Continue.dev كلاً من إكمال Tab ووضع الدردشة المضمّنة. حدّد شيفرة في المحرر، اضغط Cmd/Ctrl+I، واكتب سؤالاً أو تعليمة. يستجيب النموذج المحلي ضمن سياق المحرر. يعمل هذا لمراجعة الشيفرة، واقتراحات إعادة الهيكلة، وطلبات الشرح.',
-            },
-            {
-              q: 'ماذا يحدث إذا لم يكن Ollama يعمل عند فتح VS Code؟',
-              a: 'سيعرض Continue.dev خطأ اتصال ولن تظهر الإكمالات. شغّل Ollama بالأمر `ollama serve` في الطرفية قبل فتح VS Code. على macOS، يمكنك ضبط Ollama ليبدأ تلقائياً عند تسجيل الدخول من إعدادات شريط قوائم Ollama.',
-            },
-            {
-              q: 'هل إكمالات الشيفرة المحلية أسرع من السحابية؟',
-              a: 'لا. الإكمالات السحابية (GitHub Copilot) أسرع بفضل الخوادم المحسّنة. الإكمالات المحلية ذات زمن استجابة أعلى، لكنها بتكلفة صفرية وصفر خطر على الخصوصية.',
-            },
-            {
-              q: 'هل يمكنني استخدام الإكمالات المحلية مع بيئات IDE أخرى (PyCharm، Neovim)؟',
-              a: 'نعم، رغم أن الإعداد يتفاوت. لدى PyCharm إضافة لـOllama. لـNeovim، استخدم cmp-ollama (إضافة إكمالات). راجع دائمًا مجتمع الـIDE الخاص بك لمعرفة التكاملات المتاحة.',
-            },
-            {
-              q: 'هل يمكنني استخدام النماذج السحابية في Continue أو Cursor؟',
-              a: 'نعم. اضبط Continue لاستخدام OpenAI أو Claude أو Gemini. يمكنك أيضًا الجمع بينها (المحلي للمهام السريعة، السحابة للشيفرة المعقّدة).',
-            },
-            {
-              q: 'هل تعمل إكمالات الشيفرة المحلية دون اتصال؟',
-              a: 'نعم. إذا نزّلت النموذج في Ollama، تعمل الإكمالات دون اتصال بالكامل.',
-            },
-            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
-          ],
+        {
+          '@type': 'Question',
+          name: 'ここで比較したものより新しいQwenモデルはありますか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'はい。公式のQwen4リポジトリによると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。',
+          },
         },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'قراءات ذات صلة',
-          items: [
-            '[أفضل مساعد شيفرة بالذكاء الاصطناعي لـLLM محلي](/ar/local-llms/best-ai-coding-assistant-local-llm) -- مقارنة كاملة لـCursor وContinue.dev وCody وTabnine وWindsurf بدعم LLM محلي.',
-            '[مكدّس المطوّر بـLLM محلي](/ar/local-llms/local-llm-developer-stack) -- المكدّس الكامل الذي يشمل إعداد خادم API والمراقبة في الإنتاج بما يتجاوز التكامل مع الـIDE.',
-            '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- أعِدّ Ollama لإكمالات الشيفرة.',
-            '[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- معيار مفصّل لنماذج الشيفرة.',
-            '[كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio) -- أي أداة تستخدم.',
-            '[واجهة API متوافقة مع OpenAI لـLLM محلي](/ar/local-llms/local-llm-openai-compatible-api) -- واجهات API لإكمالات الشيفرة.',
-          ],
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'VS CodeとCursor（現Grok Build）でローカルLLMを使う：設定ガイド',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'ClineはOllama（ポート11434）またはLM Studio（ポート1234）に接続します。エージェントであり、Tab補完ではありません。',
         },
-        sources: {
-          id: 'sources',
-          title: 'المصادر',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'llama.vscodeはllama.cppを通じてローカルのTab補完を提供します。',
         },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'CursorはGrok Buildになりました。自分のAPIキーはチャットモデルでのみ使え、Tab補完は内蔵モデルを使い続けます（ドキュメント）。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Continue.devは読み取り専用で、不具合修正もセキュリティ更新もありません。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'モデルサイズはメモリに合わせて選びます。大きいモデルほど多くのVRAMやRAMが必要です。',
+        },
+      ],
+    },
+  },
+  zh: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: '在VS Code和Cursor（现Grok Build）中使用本地大模型：设置指南',
+    seoTitle: 'VS Code和Cursor中使用本地大模型实现代码补全的完整教程 2026',
+    intro: '要在VS Code中搭建本地环境，可用[Cline](https://docs.cline.bot/running-models-locally/overview)（Apache 2.0）配合Ollama或LM Studio处理聊天和智能体任务，用[llama.vscode](https://github.com/ggml-org/llama.vscode)实现Tab补全。Continue.dev已停止开发：仓库只读，最后版本是2026年6月19日的v2.0.0。Cursor已于2026年11月30日[更名为Grok Build](https://grok.com/news/cursor-is-now-grok-build)，其Tab补全和请求路由仍在Grok Build服务器上。本指南介绍设置、模型大小和硬件。',
+    metaDescription: '用Cline和llama.vscode在VS Code中运行本地大模型：设置步骤、模型大小、硬件要求，以及Grok Build（原Cursor）在本地能做什么、不能做什么。',
+    publishDate: '2026-04-04',
+    readTime: '阅读约10分钟',
+    educationalLevel: 'Intermediate',
+    primaryTerm: '本地代码补全',
+    toc: [
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'نماذج ⁨LLM⁩ المحلية مع ⁨VS Code⁩ و⁨Cursor⁩: الإعداد وأفضل الممارسات',
-        'description': '⁨Ollama⁩ مع ⁨Continue.dev⁩ في ⁨VS Code⁩ يتيح إكمال الشيفرة محليًا بلا مفتاح ⁨API⁩. أفضل النماذج ⁨2026⁩، متطلبات ⁨VRAM⁩ التفصيلية، وإعداد ⁨Cursor⁩ بخطوات واضحة.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'ar',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      {
+        label: '硬件与内存',
+        anchor: '#performance',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'كيف تستخدم نماذج LLM المحلية مع VS Code وCursor 2026',
-        'description': 'كيف تستخدم نماذج LLM المحلية في VS Code وCursor للحصول على مساعدة شيفرة خاصة وسريعة مع تكامل PromptQuorum.',
-        'url': 'https://www.promptquorum.com/ar/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'ثبّت Continue.dev لـVS Code', 'text': 'ثبّت إضافة Continue من متجر VS Code واضبطها لتوجّه إلى خادم Ollama المحلي.' },
-          { '@type': 'HowToStep', 'name': 'اضبط Cursor مع LLM محلي', 'text': 'في إعدادات Cursor، اضبط مزوّد الذكاء الاصطناعي على نقطة نهاية Ollama المحلية (http://localhost:11434).' },
-          { '@type': 'HowToStep', 'name': 'اختر نموذج شيفرة', 'text': 'استخدم Qwen2.5-Coder 7B أو DeepSeek-Coder للحصول على أفضل نتائج إكمال الشيفرة المحلية.' },
-          { '@type': 'HowToStep', 'name': 'اختبر المطالبات بـPromptQuorum', 'text': 'قارن استجابات مطالبات الشيفرة عبر عدة نماذج محلية بـPromptQuorum لإيجاد الأنسب لسير عملك.' },
+      {
+        label: '用llama.vscode做Tab补全',
+        anchor: '#advanced',
+      },
+      {
+        label: '常见错误',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: '常见问题',
+        anchor: '#faq',
+      },
+      {
+        label: '相关阅读',
+        anchor: '#related-reading',
+      },
+      {
+        label: '资料来源',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: '在VS Code中，你可以用Cline（聊天和智能体）和llama.vscode（Tab补全）运行本地模型；原Cursor的Grok Build不是本地方案。',
+          },
+          {
+            type: 'plain-terms',
+            text: '不把代码发给云端AI服务，而是在自己的电脑上运行模型。Cline是免费扩展，经你批准后读取和修改文件。llama.vscode在你输入时给出代码建议。',
+          },
+        ],
+        items: [
+          'Cline连接Ollama（端口11434）或LM Studio（端口1234）；它是智能体，不是Tab补全。',
+          'llama.vscode通过llama.cpp提供本地Tab补全。',
+          'Cursor现在叫Grok Build。自带API密钥只能用于聊天模型，Tab补全仍使用其内置模型（[文档](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)）。',
+          'Continue.dev仓库只读，不再有错误修复和安全更新。',
+          '按内存选择模型大小：模型越大，需要的显存或内存越多。',
         ],
       },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'ما هو أفضل نموذج لإكمالات الشيفرة مع Ollama؟', acceptedAnswer: { '@type': 'Answer', text: 'يوفر Qwen2.5-Coder 7B أفضل توازن بين السرعة والجودة، بتحقيقه 72% على HumanEval واحتياجه لـ4.7 جيجابايت فقط من VRAM. مع 16 جيجابايت أو أكثر من VRAM، يحسّن Code Llama 13B (74% على HumanEval، 8.5 جيجابايت VRAM) الجودة أكثر.' } },
-          { '@type': 'Question', name: 'هل يدعم Cursor نماذج LLM المحلية بشكل أصلي؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يدعم Cursor نقاط النهاية المخصصة المتوافقة مع OpenAI. اضبط عنوان URL الأساسي على http://localhost:11434/v1 وأدخل أي مفتاح API (لا يتطلب Ollama مصادقة). اختر نموذج Ollama الخاص بك من قائمة النماذج المنسدلة، وسيوجّه Cursor الطلبات إلى نموذجك المحلي.' } },
-          { '@type': 'Question', name: 'ما هو الحد الأدنى من VRAM لإكمالات شيفرة محلية قابلة للاستخدام؟', acceptedAnswer: { '@type': 'Answer', text: '8 جيجابايت من VRAM هو الحد الأدنى لإكمالات قابلة للاستخدام مع نموذج 7B بتكميم Q4_K_M (~4.5 جيجابايت). مع 8 جيجابايت فقط، يكون الهامش ضئيلاً جداً. يُنصح بـ12 جيجابايت أو أكثر للاستخدام المريح مع Qwen2.5-Coder 7B أو Code Llama 7B.' } },
-          { '@type': 'Question', name: 'كيف أُعدّ Continue.dev في VS Code؟', acceptedAnswer: { '@type': 'Answer', text: 'ثبّت إضافة Continue من متجر VS Code، ثم اضبطها لاستخدام Ollama: افتح الشريط الجانبي لـContinue، انقر على محدد النموذج، اختر "Ollama" كمزوّد، اختر نموذجك (مثل qwen2.5-coder:7b)، ثم احفظ. سيتصل Continue تلقائياً بـOllama على localhost:11434.' } },
-          { '@type': 'Question', name: 'هل يمكنني استخدام نماذج LLM المحلية لمراجعة الشيفرة والدردشة في VS Code؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. يوفر Continue.dev كلاً من إكمال Tab ووضع الدردشة المضمّنة. حدّد شيفرة في المحرر، اضغط Cmd/Ctrl+I، واكتب سؤالاً أو تعليمة. يستجيب النموذج المحلي ضمن سياق المحرر. يعمل هذا لمراجعة الشيفرة، واقتراحات إعادة الهيكلة، وطلبات الشرح.' } },
-          { '@type': 'Question', name: 'ماذا يحدث إذا لم يكن Ollama يعمل عند فتح VS Code؟', acceptedAnswer: { '@type': 'Answer', text: 'سيعرض Continue.dev خطأ اتصال ولن تظهر الإكمالات. شغّل Ollama بالأمر `ollama serve` في الطرفية قبل فتح VS Code. على macOS، يمكنك ضبط Ollama ليبدأ تلقائياً عند تسجيل الدخول من إعدادات شريط قوائم Ollama.' } },
-          { '@type': 'Question', name: 'هل إكمالات الشيفرة المحلية أسرع من السحابية؟', acceptedAnswer: { '@type': 'Answer', text: 'لا. الإكمالات السحابية (GitHub Copilot) أسرع بفضل الخوادم المحسّنة. الإكمالات المحلية ذات زمن استجابة أعلى، لكنها بتكلفة صفرية وصفر خطر على الخصوصية.' } },
-          { '@type': 'Question', name: 'هل يمكنني استخدام الإكمالات المحلية مع بيئات IDE أخرى (PyCharm، Neovim)؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم، رغم أن الإعداد يتفاوت. لدى PyCharm إضافة لـOllama. لـNeovim، استخدم cmp-ollama (إضافة إكمالات). راجع دائمًا مجتمع الـIDE الخاص بك لمعرفة التكاملات المتاحة.' } },
-          { '@type': 'Question', name: 'هل يمكنني استخدام النماذج السحابية في Continue أو Cursor؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. اضبط Continue لاستخدام OpenAI أو Claude أو Gemini. يمكنك أيضًا الجمع بينها (المحلي للمهام السريعة، السحابة للشيفرة المعقّدة).' } },
-          { '@type': 'Question', name: 'هل تعمل إكمالات الشيفرة المحلية دون اتصال؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. إذا نزّلت النموذج في Ollama، تعمل الإكمالات دون اتصال بالكامل.' } },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: '如何在VS Code中为Cline配置Ollama？',
+        content: 'Cline是开源编程智能体，其[本地模型文档](https://docs.cline.bot/running-models-locally/overview)涵盖Ollama和LM Studio。**Cline于2026年12月16日[加入Replit](https://cline.bot/announcement)：**新账户注册已关闭，现有Cline额度和ClinePass可使用到2027年1月15日，源代码继续以Apache 2.0提供。',
+        codeBlock: '# 1. 从ollama.com安装Ollama，然后下载代码模型\nollama pull qwen2.5-coder:7b\n\n# 2. 从VS Code扩展市场安装Cline扩展\n\n# 3. 打开Cline设置，选择Ollama提供方\n#    基础URL: http://localhost:11434\n#    模型: qwen2.5-coder:7b\n\n# 4. Settings → Features：开启"Use Compact Prompt"',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        title: 'Grok Build（原Cursor）能使用本地模型吗？',
+        content: [
+          '**Grok Build就是原来的Cursor编辑器，于[2026年11月30日更名](https://grok.com/news/cursor-is-now-grok-build)。** 官方没有提供本地模型的设置说明。',
+          '根据[API密钥文档](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)，自带密钥只能用于聊天模型，Tab补全仍使用内置模型，所有请求都会经过Grok Build服务器以构建提示词。',
+          '由于请求由这些服务器发出，它们无法访问你电脑上的`http://localhost:11434`。一篇[用户教程](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)介绍了通过公网隧道暴露模型的做法。即便如此，代码仍会经过Grok Build服务器，也没有本地Tab补全，因此必须留在本机的代码不要走这条路。',
         ],
       },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'نماذج LLM المحلية مع VS Code وCursor: الإعداد وأفضل الممارسات',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'يستخدم VS Code إضافة Continue.dev للاتصال بالنماذج المحلية (Ollama، LM Studio، vLLM).' },
-          { '@type': 'ListItem', position: 2, name: 'Cursor نسخة معدّلة من VS Code بدعم أصلي للنماذج المحلية. لا تحتاج أي إضافة.' },
-          { '@type': 'ListItem', position: 3, name: '**أفضل النماذج المحلية للشيفرة**: Qwen2.5-Coder 7B، Code Llama 13B أو Mistral Small.' },
-          { '@type': 'ListItem', position: 4, name: 'توقّع زمن استجابة إكمال 2-5 ثوانٍ على بطاقات GPU استهلاكية مع نماذج 7B.' },
-          { '@type': 'ListItem', position: 5, name: 'إكمالات الشيفرة المحلية عملية اليوم للاستخدام الشخصي، لكنها ليست جاهزة بعد للإنتاج في الفرق.' },
+      bestModels: {
+        title: '哪些模型可以用来写代码？',
+        columns: [
+          '模型',
+          '下载大小',
+          '典型用途',
+        ],
+        rows: [
+          {
+            '模型': 'Qwen2.5-Coder 1.5B',
+            '下载大小': '986 MB',
+            '典型用途': 'Tab补全，内存很少',
+          },
+          {
+            '模型': 'Qwen2.5-Coder 3B',
+            '下载大小': '1.9 GB',
+            '典型用途': 'Tab补全，显存低于16 GB',
+          },
+          {
+            '模型': 'Qwen2.5-Coder 7B',
+            '下载大小': '4.7 GB',
+            '典型用途': '常见起点',
+          },
+          {
+            '模型': 'Qwen2.5-Coder 14B',
+            '下载大小': '9.0 GB',
+            '典型用途': '质量更高，占用更多内存',
+          },
+          {
+            '模型': 'Code Llama 13B',
+            '下载大小': '7.4 GB',
+            '典型用途': '较早的通用代码模型',
+          },
+          {
+            '模型': 'DeepSeek-Coder 6.7B',
+            '下载大小': '3.8 GB',
+            '典型用途': '较早的代码模型',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: '需要什么硬件和内存？',
+        content: [
+          '**按可用内存选择模型。** 下面的显存档位是[llama.vscode README](https://github.com/ggml-org/llama.vscode)中的FIM（中间填充）预设，内存档位来自[Cline文档](https://docs.cline.bot/running-models-locally/overview)。响应时间取决于硬件、模型和上下文长度，依赖之前请先在自己的环境中试用。',
+        ],
+        columns: [
+          '内存',
+          '建议起点',
+        ],
+        rows: [
+          {
+            '内存': '显存低于8 GB',
+            '建议起点': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            '内存': '显存低于16 GB',
+            '建议起点': 'Qwen2.5-Coder 3B',
+          },
+          {
+            '内存': '显存超过16 GB',
+            '建议起点': 'Qwen2.5-Coder 7B',
+          },
+          {
+            '内存': '显存超过64 GB',
+            '建议起点': 'Qwen 30B FIM预设',
+          },
+          {
+            '内存': '内存16–32 GB（Cline）',
+            '建议起点': '小型或量化模型',
+          },
+          {
+            '内存': '内存32–64 GB（Cline）',
+            '建议起点': '中等规模代码模型',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: '如何用llama.vscode添加本地Tab补全？',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode)是ggml-org的VS Code扩展，从本地llama.cpp服务器给出代码建议，按`Tab`接受。它的菜单也能添加云端模型，因此如果代码必须留在本机，请选择本地环境。',
+        codeBlock: '# 先安装llama-vscode扩展，再安装llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# 运行与你显存相符的那一行\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: '设置本地代码补全时有哪些常见错误？',
+        items: [
+          '**指望Cline提供Tab补全。** Cline是智能体，行内建议请用llama.vscode。',
+          '**使用超出内存的大模型。** 为编辑器和上下文留出内存；响应卡顿就换小一号。',
+          '**以为能填自带密钥的编辑器就是本地的。** 发送私有代码前先确认请求经过哪里。',
+          '**跳过审查。** 批准之前请阅读智能体提出的每一处修改。',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: '关于在VS Code中本地编程的常见问题',
+        faqs: [
+          {
+            q: '用Ollama做本地编程，从哪个模型开始比较好？',
+            a: 'Qwen2.5-Coder 7B是常见起点，[Ollama下载](https://ollama.com/library/qwen2.5-coder)大小为4.7 GB。内存较少时可试3B（1.9 GB）或1.5B。',
+          },
+          {
+            q: 'Cursor（现Grok Build）原生支持本地大模型吗？',
+            a: '没有提供本地模型的设置说明。自带密钥只能用于聊天模型，Tab补全使用内置模型，请求经过Grok Build服务器（[文档](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)）。',
+          },
+          {
+            q: 'Cline有Tab补全吗？',
+            a: 'Cline是经你批准后编辑文件、执行命令的智能体，不是行内自动补全。本地Tab补全请用llama.vscode。',
+          },
+          {
+            q: '如何让Cline使用本地模型？',
+            a: '安装Ollama并拉取代码模型，在VS Code中安装Cline扩展，选择Ollama提供方（基础URL http://localhost:11434），选定模型并开启Compact Prompt。',
+          },
+          {
+            q: '还能用Continue.dev吗？',
+            a: '仍可运行，但已停止开发：最后版本是2026年6月19日的v2.0.0，仓库只读，不再有修复和安全更新。',
+          },
+          {
+            q: 'Cline加入Replit后有什么变化？',
+            a: '2026年12月16日起Cline新账户注册关闭，现有额度和ClinePass可用到2027年1月15日，代码继续以Apache 2.0提供。',
+          },
+          {
+            q: '本地代码补全能离线使用吗？',
+            a: '已下载的模型无需联网即可响应。请检查所装每个扩展的云端和遥测设置。',
+          },
+          {
+            q: '有比这里比较的模型更新的Qwen模型吗？',
+            a: '有。根据[Qwen4官方仓库](https://github.com/QwenLM/Qwen4)，Qwen于2026年12月4日发布了Qwen4-35B-A3B的开放权重。本页的比较写于该发布之前，PromptQuorum未测试过Qwen4-35B-A3B。',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '相关阅读',
+        items: [
+          '[本地LLM最佳AI编码助手](/zh/local-llms/best-ai-coding-assistant-local-llm) -- 支持本地大模型的编程助手对比。',
+          '[本地LLM开发栈](/zh/local-llms/local-llm-developer-stack) -- 超越IDE集成的完整栈，包含API服务器搭建和生产监控。',
+          '[安装Ollama](/zh/local-llms/how-to-install-ollama) -- 代码补全Ollama设置。',
+          '[编码的最佳本地LLM](/zh/local-llms/best-local-llms-for-coding) -- 详细编码模型基准。',
+          '[How to Install LM Studio](/zh/local-llms/how-to-install-lm-studio) -- 使用哪个工具。',
+          '[本地LLM OpenAI兼容API](/zh/local-llms/local-llm-openai-compatible-api) -- 代码补全API。',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '源代码',
+        items: [
+          '[Cline：在本地运行模型](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline：加入Replit](https://cline.bot/announcement)',
+          '[Grok：Cursor更名为Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build：API密钥文档](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[llama.vscode仓库（ggml-org）](https://github.com/ggml-org/llama.vscode)',
+          '[为什么localhost不能作为Cursor的基础URL（用户教程）](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Ollama模型库：qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Continue仓库（只读）](https://github.com/continuedev/continue)',
+          '[The New Stack：Cursor收购Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
         ],
       },
     },
-    pt: {
-      designSkin: 'hub',
-      theme: 'Tools & Interfaces',
-      title: 'LLMs Locais com VS Code e Cursor: Configuração e Boas Práticas',
-      heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-pt.webp',
-      seoTitle: 'LLMs Locais no VS Code e Cursor: Guia de Configuração 2026',
-      intro: 'O Continue.dev está descontinuado: a Cursor adquiriu a equipe em junho de 2026, a versão final foi a v2.0.0 de 19 de junho de 2026 e o repositório está somente leitura. Ele ainda funciona com o Ollama, mas não recebe correções nem atualizações de segurança. O Cline (Apache 2.0, mantido ativamente) é a alternativa gratuita mais próxima. O VS Code e o Cursor (um editor de código voltado para IA) podem usar LLMs locais para completar e sugerir código, via extensão Continue.dev (VS Code) ou integração direta (Cursor). Os completamentos de código locais são práticos para modelos 7B-13B e exigem 8-16 GB de RAM. Este guia cobre a configuração, os melhores modelos e o ajuste de desempenho.',
-      metaDescription: 'Use o Ollama no VS Code com o Continue.dev para completamentos de código locais sem chave de API. Melhores modelos, requisitos de VRAM e integração com o Cursor 2026.',
-      publishDate: '2026-04-04',
-      readTime: '10 min de leitura',
-      educationalLevel: 'Intermediate',
-      primaryTerm: 'completamento de código local',
-      toc: [
-        { label: 'Pontos principais', anchor: '#key-takeaways' },
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'Editor Cursor', anchor: '#cursor-editor' },
-        { label: 'Melhores modelos para código', anchor: '#best-models' },
-        { label: 'Desempenho e VRAM', anchor: '#performance' },
-        { label: 'Configuração avançada', anchor: '#advanced' },
-        { label: 'Erros comuns', anchor: '#common-mistakes' },
-        { label: 'Perguntas frequentes', anchor: '#faq' },
-        { label: 'Leituras relacionadas', anchor: '#related-reading' },
-        { label: 'Fontes', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'O VS Code (via extensão Continue.dev) e o Cursor podem usar LLMs locais como Qwen2.5-Coder 7B ou Code Llama 13B para completar código com privacidade, rodando inteiramente na sua própria GPU, sem chave de API nem conexão com a nuvem.' },
-            { type: 'plain-terms', text: 'Em vez de enviar seu código para um serviço de IA na nuvem, você pode rodar o modelo de IA no seu próprio computador e conectá-lo ao seu editor de código. O VS Code precisa da extensão gratuita Continue.dev; o Cursor já oferece suporte nativo. Você recebe sugestões no estilo autocompletar sem que seu código saia da sua máquina, embora seja um pouco mais lento que ferramentas na nuvem como o GitHub Copilot.' },
-          ],
-          items: [
-            'O VS Code usa a extensão Continue.dev para se conectar a modelos locais (Ollama, LM Studio, vLLM).',
-            'O Cursor é um fork do VS Code com suporte nativo a modelos locais. Você não precisa de nenhuma extensão.',
-            '**Melhores modelos locais para código**: Qwen2.5-Coder 7B, Code Llama 13B ou Mistral Small.',
-            'Espere uma latência de completamento de 2-5 segundos em GPUs de consumo com modelos 7B.',
-            'Os completamentos de código locais são práticos hoje para uso pessoal, mas ainda não estão prontos para produção em equipes.',
-          ],
-        },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'Como configurar o Continue.dev no VS Code?',
-          content: 'O Continue.dev é uma extensão do VS Code para completamentos de código locais e em nuvem.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-pt.svg',
-          imageCaption: 'Fluxo de configuração em cinco etapas do Continue.dev no VS Code, desde a instalação da extensão e execução do ollama serve até a configuração do qwen2.5-coder:7b e o acionamento de completamentos com Tab.',
-          codeBlock: '# 1. Install Continue from VS Code marketplace\n# Search "Continue" and click Install\n\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Continue settings (Ctrl+Shift+P → Continue: Open Settings)\n# config.json opens\n\n# 4. Configure for your local model:\n# Replace the default settings with:\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Start typing code and press Tab for completions\n# Or Ctrl+Shift+\\ to manually trigger completions',
-          codeLanguage: 'json',
-        },
-        cursor: {
-          id: 'cursor-editor',
-          title: 'Como usar modelos locais no Cursor?',
-          content: [
-            '**O Cursor é um fork do VS Code otimizado para a programação assistida por IA.** Ele tem suporte integrado a modelos locais via Ollama.',
-          ],
-          codeBlock: '# 1. Download Cursor from cursor.sh\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Cursor Settings (Cmd/Ctrl + ,)\n# 4. Search "Model" and set:\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (or your choice)\n#    - API Base: "http://localhost:11434"\n\n# 5. Type code and press Tab for inline completions\n# 6. Ctrl+K for multi-line completions',
-          codeLanguage: 'bash',
-        },
-        bestModels: {
-          id: 'best-models',
-          title: 'Quais modelos são os melhores para código?',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-pt.svg',
-          imageCaption: 'Tabela comparativa de cinco modelos de codificação locais -- Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small e DeepSeek-Coder 6.7B -- com pontuações HumanEval, requisitos de VRAM e velocidade para VS Code e Cursor.',
-          content: [
-            '⚠️ **Regra de VRAM**: Tenha sempre 2-3 GB de VRAM livre acima do que o modelo exige. Um modelo 7B em Q4 (4,7 GB) precisa de 8 GB de VRAM no total ao rodar no VS Code ou no Cursor.',
-          ],
-          rows: [
-            { 'Modelo': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4,7 GB', 'Velocidade': 'Rápido', 'Ideal para': 'Melhor equilíbrio, mais veloz' },
-            { 'Modelo': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4,7 GB', 'Velocidade': 'Rápido', 'Ideal para': 'Programação geral' },
-            { 'Modelo': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4,5 GB', 'Velocidade': 'Muito rápido', 'Ideal para': 'Leve, servidores UE' },
-            { 'Modelo': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8,5 GB', 'Velocidade': 'Médio', 'Ideal para': 'Melhor qualidade em máquinas de 16 GB' },
-            { 'Modelo': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', 'VRAM': '4 GB', 'Velocidade': 'Rápido', 'Ideal para': 'Alternativa leve' },
-          ],
-          columns: ['Modelo', 'HumanEval', 'VRAM', 'Velocidade', 'Ideal para'],
-        },
-        performance: {
-          id: 'performance',
-          title: 'Que latência e VRAM você deve esperar?',
-          content: [
-            '**A latência de completamento (tempo até o primeiro token) é fundamental para a experiência no IDE.** A partir de abril de 2026, estes são os valores típicos:',
-            '⚠️ **Verificação de realidade da latência**: Os completamentos locais são 2-10× mais lentos que os da nuvem. Use o local para trabalho privado; use a nuvem (Copilot, Claude) para programação em que o tempo importa.',
-            '💡 **Otimização do desempenho**: Reduza o `contextLength` de 2048 para 1024 tokens para reduzir a latência pela metade. O contraponto: menos linhas de código de contexto para as sugestões.',
-          ],
-          rows: [
-            { 'Hardware': 'RTX 4090 GPU', 'Modelo': 'Qwen2.5-Coder 7B', 'Latência': '0,3-0,5 seg', 'Vazão': '150 tokens/seg' },
-            { 'Hardware': 'RTX 4070 GPU', 'Modelo': 'Qwen2.5-Coder 7B', 'Latência': '0,8-1,5 seg', 'Vazão': '80 tokens/seg' },
-            { 'Hardware': 'M3 MacBook Pro', 'Modelo': 'Qwen2.5-Coder 7B', 'Latência': '2-3 seg', 'Vazão': '20 tokens/seg' },
-            { 'Hardware': 'CPU de 8 núcleos apenas', 'Modelo': 'Qwen2.5-Coder 7B', 'Latência': '5-10 seg', 'Vazão': '3 tokens/seg' },
-          ],
-          columns: ['Hardware', 'Modelo', 'Latência', 'Vazão'],
-          note: '**Nota sobre os dados de desempenho**: Latência e vazão medidas com o formato Qwen2.5-Coder 7B Q4_K_M, batch size = 1, em um sistema sem carga (sem tarefas em segundo plano). Sua vazão real depende do sistema operacional, da disponibilidade de VRAM, do formato de quantização e da carga concorrente.',
-        },
-        advanced: {
-          id: 'advanced',
-          title: 'Como configurar os completamentos de código para o melhor desempenho?',
-          content: [
-            'Ajuste a experiência com estes parâmetros:',
-            '⚠️ **Aviso**: Em máquinas de 8 GB com modelos 13B, os completamentos podem levar 5-10 segundos, deixando o IDE pouco responsivo. Fique com os modelos 7B para um desempenho fluido.',
-            '💡 **Dica profissional**: Aumente o `debounceWaitMs` para 400-500 ms para reduzir o flicker e evitar mostrar sugestões incompletas.',
-          ],
-          codeBlock: '# config.json advanced settings\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # How much code context to send\n    "maxTokens": 50            # Max tokens per completion\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Wait before showing completions (ms)\n  },\n  # For faster inference, use smaller context:\n  "models": [{\n    "contextLength": 1024      # Smaller context = faster\n  }]\n}\n\n# For best speed on 8GB machines:\n# - Use 7B model (not 13B)\n# - Set maxTokens to 30\n# - Set debounceWaitMs to 500 (less flickering)',
-          codeLanguage: 'json',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: 'Quais são os erros comuns ao configurar completamentos de código locais?',
-          items: [
-            '**Não ajustar a latência de debounce**: Se os completamentos parecerem "lentos", aumente o debounceWaitMs (por exemplo, para 400 ms) para evitar mostrar sugestões incompletas.',
-            '**Usar um modelo grande demais para a sua VRAM**: Um modelo 13B mais o overhead do editor pode usar mais de 12 GB. Em máquinas de 8 GB, fique com modelos 7B.',
-            '**Esperar qualidade de código no nível da nuvem**: O GPT-5.6 é significativamente melhor em código que qualquer modelo 7B. Os completamentos locais representam 70-80% da qualidade da nuvem.',
-            '**Rodar a inferência na CPU**: Os completamentos na CPU são pouco práticos (latência de 5-10 segundos). A GPU é necessária para completamentos utilizáveis.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: 'Perguntas frequentes: Completamentos de código locais',
-          faqs: [
-            {
-              q: 'Qual modelo é melhor para completamentos de código com o Ollama?',
-              a: 'O Qwen2.5-Coder 7B oferece o melhor equilíbrio entre velocidade e qualidade, com 72% no HumanEval e apenas 4,7 GB de VRAM. Com 16 GB de VRAM ou mais, o Code Llama 13B (74% no HumanEval, 8,5 GB de VRAM) melhora ainda mais a qualidade.',
-            },
-            {
-              q: 'O Cursor suporta LLMs locais nativamente?',
-              a: 'Sim. O Cursor suporta endpoints personalizados compatíveis com OpenAI. Defina a URL base como http://localhost:11434/v1 e insira qualquer chave de API (o Ollama não exige autenticação). Selecione seu modelo Ollama no menu suspenso de modelos e o Cursor encaminhará as solicitações para seu modelo local.',
-            },
-            {
-              q: 'Qual é a VRAM mínima para completamentos de código locais utilizáveis?',
-              a: '8 GB de VRAM é o mínimo para completamentos utilizáveis com um modelo 7B em quantização Q4_K_M (~4,5 GB). Com apenas 8 GB, a margem é pequena. Recomenda-se 12 GB ou mais para uso confortável com Qwen2.5-Coder 7B ou Code Llama 7B.',
-            },
-            {
-              q: 'Como configuro o Continue.dev no VS Code?',
-              a: 'Instale a extensão Continue no VS Code Marketplace e configure-a para usar o Ollama: abra a barra lateral do Continue, clique no seletor de modelo, escolha "Ollama" como provedor, selecione seu modelo (por exemplo, qwen2.5-coder:7b) e salve. O Continue se conectará automaticamente ao Ollama em localhost:11434.',
-            },
-            {
-              q: 'Posso usar LLMs locais para revisão de código e chat no VS Code?',
-              a: 'Sim. O Continue.dev oferece tanto o completamento por tabulação quanto um modo de chat inline. Selecione código no seu editor, pressione Cmd/Ctrl+I e digite uma pergunta ou instrução. O modelo local responde dentro do contexto do editor. Isso funciona para revisão de código, sugestões de refatoração e pedidos de explicação.',
-            },
-            {
-              q: 'O que acontece se o Ollama não estiver rodando ao abrir o VS Code?',
-              a: 'O Continue.dev exibirá um erro de conexão e os completamentos não aparecerão. Inicie o Ollama com `ollama serve` em um terminal antes de abrir o VS Code. No macOS, você pode configurar o Ollama para iniciar automaticamente ao fazer login nas configurações da barra de menu do Ollama.',
-            },
-            {
-              q: 'Os completamentos de código locais são mais rápidos que os da nuvem?',
-              a: 'Não. Os completamentos na nuvem (GitHub Copilot) são mais rápidos graças a servidores otimizados. Os completamentos locais têm maior latência, mas têm custo zero e risco zero para a privacidade.',
-            },
-            {
-              q: 'Posso usar completamentos locais com outros IDEs (PyCharm, Neovim)?',
-              a: 'Sim, embora a configuração varie. O PyCharm tem um plugin para o Ollama. Para o Neovim, use o cmp-ollama (plugin de completamentos). Consulte sempre a comunidade do seu IDE para conhecer as integrações disponíveis.',
-            },
-            {
-              q: 'Posso usar modelos em nuvem no Continue ou no Cursor?',
-              a: 'Sim. Configure o Continue para usar OpenAI, Claude ou Gemini. Você também pode combiná-los (local para tarefas rápidas, nuvem para código complexo).',
-            },
-            {
-              q: 'Os completamentos de código locais funcionam offline?',
-              a: 'Sim. Se você baixou o modelo no Ollama, os completamentos funcionam totalmente offline.',
-            },
-            { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: 'Leituras relacionadas',
-          items: [
-            '[Melhor assistente de código com IA para LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) -- Comparativo completo de Cursor, Continue.dev, Cody, Tabnine e Windsurf com suporte a LLM local.',
-            '[Stack de desenvolvedor com LLM local](/pt/local-llms/local-llm-developer-stack) -- O stack completo que inclui configuração do servidor de API e monitoramento em produção, além da integração com o IDE.',
-            '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Configure o Ollama para completamentos de código.',
-            '[Melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) -- Benchmark detalhado de modelos de código.',
-            '[Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio) -- Qual ferramenta usar.',
-            '[API compatível com OpenAI para LLM local](/pt/local-llms/local-llm-openai-compatible-api) -- APIs para completamentos de código.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: 'Fontes',
-          items: [
-            'Continue.dev Team. (2026). "Continue Documentation." [docs.continue.dev/](https://docs.continue.dev/) -- Official setup guide, config.json reference, and local model integration instructions.',
-            'Cursor. (2026). "Cursor Documentation." [docs.cursor.com/](https://docs.cursor.com/) -- Local model configuration, Ollama integration, and inference setup guide.',
-            'Alibaba Qwen Team. (2025). "Qwen3-Coder Technical Report." arXiv:2409.12186. [arxiv.org/abs/2409.12186](https://arxiv.org/abs/2409.12186) -- HumanEval and code generation benchmarks for Qwen3-Coder variants.',
-            'DeepSeek-AI. (2024). "DeepSeek-Coder Technical Paper." arXiv:2401.14196. [arxiv.org/abs/2401.14196](https://arxiv.org/abs/2401.14196) -- Benchmark data and capability analysis for DeepSeek-Coder family.',
-          ],
-        },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: '在VS Code和Cursor（现Grok Build）中使用本地大模型：设置指南',
+      description: '用Cline和llama.vscode在VS Code中运行本地大模型：设置步骤、模型大小、硬件要求，以及Grok Build（原Cursor）在本地能做什么、不能做什么。',
+      url: 'https://www.promptquorum.com/zh/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-      schema: {
-        '@context': 'https://schema.org',
-        '@type': 'TechArticle',
-        'headline': 'LLMs Locais com VS Code e Cursor: Configuração e Boas Práticas',
-        'description': 'Use o Ollama no VS Code com o Continue.dev para completamentos de código locais sem chave de API. Melhores modelos, requisitos de VRAM e integração com o Cursor 2026.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/local-llms-with-vscode-cursor',
-        'datePublished': '2026-04-04',
-        'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-        'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-        'inLanguage': 'pt-BR',
-        'proficiencyLevel': 'Intermediate',
-        'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        'name': 'Como usar LLMs locais com VS Code e Cursor 2026',
-        'description': 'Como usar LLMs locais no VS Code e no Cursor para assistência de código privada e rápida com integração do PromptQuorum.',
-        'url': 'https://www.promptquorum.com/pt/local-llms/local-llms-with-vscode-cursor',
-        'step': [
-          { '@type': 'HowToStep', 'name': 'Instale o Continue.dev para o VS Code', 'text': 'Instale a extensão Continue pelo marketplace do VS Code e configure-a para apontar para o seu servidor Ollama local.' },
-          { '@type': 'HowToStep', 'name': 'Configure o Cursor com LLM local', 'text': 'Nas configurações do Cursor, defina o provedor de IA como o seu endpoint local do Ollama (http://localhost:11434).' },
-          { '@type': 'HowToStep', 'name': 'Selecione um modelo de código', 'text': 'Use Qwen2.5-Coder 7B ou DeepSeek-Coder para obter os melhores resultados de completamento de código local.' },
-          { '@type': 'HowToStep', 'name': 'Teste prompts com o PromptQuorum', 'text': 'Compare as respostas a prompts de código em vários modelos locais com o PromptQuorum para encontrar o que melhor se adapta ao seu fluxo de trabalho.' },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: [
-          { '@type': 'Question', name: 'Qual modelo é melhor para completamentos de código com o Ollama?', acceptedAnswer: { '@type': 'Answer', text: 'O Qwen2.5-Coder 7B oferece o melhor equilíbrio entre velocidade e qualidade, com 72% no HumanEval e apenas 4,7 GB de VRAM. Com 16 GB de VRAM ou mais, o Code Llama 13B (74% no HumanEval, 8,5 GB de VRAM) melhora ainda mais a qualidade.' } },
-          { '@type': 'Question', name: 'O Cursor suporta LLMs locais nativamente?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. O Cursor suporta endpoints personalizados compatíveis com OpenAI. Defina a URL base como http://localhost:11434/v1 e insira qualquer chave de API (o Ollama não exige autenticação). Selecione seu modelo Ollama no menu suspenso de modelos e o Cursor encaminhará as solicitações para seu modelo local.' } },
-          { '@type': 'Question', name: 'Qual é a VRAM mínima para completamentos de código locais utilizáveis?', acceptedAnswer: { '@type': 'Answer', text: '8 GB de VRAM é o mínimo para completamentos utilizáveis com um modelo 7B em quantização Q4_K_M (~4,5 GB). Com apenas 8 GB, a margem é pequena. Recomenda-se 12 GB ou mais para uso confortável com Qwen2.5-Coder 7B ou Code Llama 7B.' } },
-          { '@type': 'Question', name: 'Como configuro o Continue.dev no VS Code?', acceptedAnswer: { '@type': 'Answer', text: 'Instale a extensão Continue no VS Code Marketplace e configure-a para usar o Ollama: abra a barra lateral do Continue, clique no seletor de modelo, escolha "Ollama" como provedor, selecione seu modelo (por exemplo, qwen2.5-coder:7b) e salve. O Continue se conectará automaticamente ao Ollama em localhost:11434.' } },
-          { '@type': 'Question', name: 'Posso usar LLMs locais para revisão de código e chat no VS Code?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. O Continue.dev oferece tanto o completamento por tabulação quanto um modo de chat inline. Selecione código no seu editor, pressione Cmd/Ctrl+I e digite uma pergunta ou instrução. O modelo local responde dentro do contexto do editor. Isso funciona para revisão de código, sugestões de refatoração e pedidos de explicação.' } },
-          { '@type': 'Question', name: 'O que acontece se o Ollama não estiver rodando ao abrir o VS Code?', acceptedAnswer: { '@type': 'Answer', text: 'O Continue.dev exibirá um erro de conexão e os completamentos não aparecerão. Inicie o Ollama com `ollama serve` em um terminal antes de abrir o VS Code. No macOS, você pode configurar o Ollama para iniciar automaticamente ao fazer login nas configurações da barra de menu do Ollama.' } },
-          { '@type': 'Question', name: 'Os completamentos de código locais são mais rápidos que os da nuvem?', acceptedAnswer: { '@type': 'Answer', text: 'Não. Os completamentos na nuvem (GitHub Copilot) são mais rápidos graças a servidores otimizados. Os completamentos locais têm maior latência, mas têm custo zero e risco zero para a privacidade.' } },
-          { '@type': 'Question', name: 'Posso usar completamentos locais com outros IDEs (PyCharm, Neovim)?', acceptedAnswer: { '@type': 'Answer', text: 'Sim, embora a configuração varie. O PyCharm tem um plugin para o Ollama. Para o Neovim, use o cmp-ollama (plugin de completamentos). Consulte sempre a comunidade do seu IDE para conhecer as integrações disponíveis.' } },
-          { '@type': 'Question', name: 'Posso usar modelos em nuvem no Continue ou no Cursor?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Configure o Continue para usar OpenAI, Claude ou Gemini. Você também pode combiná-los (local para tarefas rápidas, nuvem para código complexo).' } },
-          { '@type': 'Question', name: 'Os completamentos de código locais funcionam offline?', acceptedAnswer: { '@type': 'Answer', text: 'Sim. Se você baixou o modelo no Ollama, os completamentos funcionam totalmente offline.' } },
-        ],
-      },
-      itemListSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'ItemList',
-        'name': 'LLMs Locais com VS Code e Cursor: Configuração e Boas Práticas',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'O VS Code usa a extensão Continue.dev para se conectar a modelos locais (Ollama, LM Studio, vLLM).' },
-          { '@type': 'ListItem', position: 2, name: 'O Cursor é um fork do VS Code com suporte nativo a modelos locais. Você não precisa de nenhuma extensão.' },
-          { '@type': 'ListItem', position: 3, name: '**Melhores modelos locais para código**: Qwen2.5-Coder 7B, Code Llama 13B ou Mistral Small.' },
-          { '@type': 'ListItem', position: 4, name: 'Espere uma latência de completamento de 2-5 segundos em GPUs de consumo com modelos 7B.' },
-          { '@type': 'ListItem', position: 5, name: 'Os completamentos de código locais são práticos hoje para uso pessoal, mas ainda não estão prontos para produção em equipes.' },
+      inLanguage: 'zh',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
         ],
       },
     },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: '如何在VS Code中设置本地代码模型',
+      description: '用Cline和llama.vscode在VS Code中运行本地大模型：设置步骤、模型大小、硬件要求，以及Grok Build（原Cursor）在本地能做什么、不能做什么。',
+      url: 'https://www.promptquorum.com/zh/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: '安装Ollama并拉取模型',
+          text: '安装Ollama并运行：ollama pull qwen2.5-coder:7b',
+        },
+        {
+          '@type': 'HowToStep',
+          name: '配置Cline',
+          text: '安装Cline扩展，选择Ollama提供方（基础URL http://localhost:11434），开启Compact Prompt。',
+        },
+        {
+          '@type': 'HowToStep',
+          name: '添加Tab补全',
+          text: '安装llama.vscode，用与你显存相符的预设启动llama.cpp服务器。',
+        },
+      ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '用Ollama做本地编程，从哪个模型开始比较好？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7B是常见起点，Ollama下载大小为4.7 GB。内存较少时可试3B（1.9 GB）或1.5B。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Cursor（现Grok Build）原生支持本地大模型吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '没有提供本地模型的设置说明。自带密钥只能用于聊天模型，Tab补全使用内置模型，请求经过Grok Build服务器（文档）。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Cline有Tab补全吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Cline是经你批准后编辑文件、执行命令的智能体，不是行内自动补全。本地Tab补全请用llama.vscode。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '如何让Cline使用本地模型？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '安装Ollama并拉取代码模型，在VS Code中安装Cline扩展，选择Ollama提供方（基础URL http://localhost:11434），选定模型并开启Compact Prompt。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '还能用Continue.dev吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '仍可运行，但已停止开发：最后版本是2026年6月19日的v2.0.0，仓库只读，不再有修复和安全更新。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Cline加入Replit后有什么变化？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '2026年12月16日起Cline新账户注册关闭，现有额度和ClinePass可用到2027年1月15日，代码继续以Apache 2.0提供。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '本地代码补全能离线使用吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '已下载的模型无需联网即可响应。请检查所装每个扩展的云端和遥测设置。',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '有比这里比较的模型更新的Qwen模型吗？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: '有。根据Qwen4官方仓库，Qwen于2026年12月4日发布了Qwen4-35B-A3B的开放权重。本页的比较写于该发布之前，PromptQuorum未测试过Qwen4-35B-A3B。',
+          },
+        },
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: '在VS Code和Cursor（现Grok Build）中使用本地大模型：设置指南',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Cline连接Ollama（端口11434）或LM Studio（端口1234）；它是智能体，不是Tab补全。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'llama.vscode通过llama.cpp提供本地Tab补全。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Cursor现在叫Grok Build。自带API密钥只能用于聊天模型，Tab补全仍使用其内置模型（文档）。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Continue.dev仓库只读，不再有错误修复和安全更新。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: '按内存选择模型大小：模型越大，需要的显存或内存越多。',
+        },
+      ],
+    },
+  },
+  es: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: 'LLM locales con VS Code y Cursor (ahora Grok Build): guía de configuración',
+    seoTitle: 'LLMs Locales en VS Code y Cursor: Guía de Configuración 2026',
+    intro: 'Para un entorno local en VS Code, usa [Cline](https://docs.cline.bot/running-models-locally/overview) (Apache 2.0) con Ollama o LM Studio para chat y tareas de agente, y [llama.vscode](https://github.com/ggml-org/llama.vscode) para el autocompletado con Tab. Continue.dev está descontinuado: su repositorio es de solo lectura y la última versión fue la v2.0.0 del 19 de junio de 2026. Cursor pasó a llamarse [Grok Build](https://grok.com/news/cursor-is-now-grok-build) el 30 de noviembre de 2026; su autocompletado Tab y el enrutamiento de peticiones siguen en los servidores de Grok Build. Esta guía cubre la configuración, el tamaño de los modelos y el hardware.',
+    metaDescription: 'LLM local en VS Code con Cline y llama.vscode: configuración, tamaños de modelo, hardware y qué puede hacer Grok Build (antes Cursor) en local.',
+    publishDate: '2026-04-04',
+    readTime: '10 min de lectura',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'completación de código local',
+    toc: [
+      {
+        label: 'Puntos clave',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
+      },
+      {
+        label: 'Grok Build (antes Cursor)',
+        anchor: '#cursor-editor',
+      },
+      {
+        label: 'Modelos para código',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Hardware y memoria',
+        anchor: '#performance',
+      },
+      {
+        label: 'Autocompletado Tab con llama.vscode',
+        anchor: '#advanced',
+      },
+      {
+        label: 'Errores comunes',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'Preguntas frecuentes',
+        anchor: '#faq',
+      },
+      {
+        label: 'Lecturas relacionadas',
+        anchor: '#related-reading',
+      },
+      {
+        label: 'Fuentes',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'En VS Code puedes ejecutar un modelo local con Cline (chat y agente) y llama.vscode (autocompletado Tab); Grok Build, antes Cursor, no es una opción local.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'En lugar de enviar tu código a un servicio de IA en la nube, ejecutas el modelo en tu propio equipo. Cline es una extensión gratuita que lee y edita archivos con tu aprobación. llama.vscode sugiere código mientras escribes.',
+          },
+        ],
+        items: [
+          'Cline se conecta a Ollama (puerto 11434) o LM Studio (puerto 1234); es un agente, no un autocompletado Tab.',
+          'llama.vscode ofrece autocompletado Tab local mediante llama.cpp.',
+          'Cursor ahora es Grok Build. Tus claves API solo funcionan con modelos de chat y el autocompletado Tab sigue usando sus modelos integrados ([documentación](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'Continue.dev es de solo lectura y no recibe correcciones ni actualizaciones de seguridad.',
+          'Elige el tamaño del modelo según tu memoria: los modelos grandes necesitan más VRAM o RAM.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: '¿Cómo configurar Cline con Ollama en VS Code?',
+        content: 'Cline es un agente de programación de código abierto. Su [documentación de modelos locales](https://docs.cline.bot/running-models-locally/overview) cubre Ollama y LM Studio. **Cline [se unió a Replit](https://cline.bot/announcement) el 16 de diciembre de 2026:** las altas de cuentas nuevas están cerradas, los créditos de Cline y ClinePass existentes pueden usarse hasta el 15 de enero de 2027 y el código sigue disponible bajo Apache 2.0.',
+        codeBlock: '# 1. Instala Ollama desde ollama.com y descarga un modelo de código\nollama pull qwen2.5-coder:7b\n\n# 2. Instala la extensión Cline desde el marketplace de VS Code\n\n# 3. Abre los ajustes de Cline y elige el proveedor Ollama\n#    URL base: http://localhost:11434\n#    Modelo: qwen2.5-coder:7b\n\n# 4. Settings → Features: activa "Use Compact Prompt"',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        id: 'cursor-editor',
+        title: '¿Puede Grok Build (antes Cursor) usar un modelo local?',
+        content: [
+          '**Grok Build es el editor antes llamado Cursor; [cambió de nombre el 30 de noviembre de 2026](https://grok.com/news/cursor-is-now-grok-build).** No documenta ninguna configuración con modelos locales.',
+          'Según la [documentación de claves API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys), tus claves solo funcionan con modelos de chat, el autocompletado Tab sigue usando los modelos integrados y todas las peticiones pasan por los servidores de Grok Build para construir el prompt.',
+          'Como la petición la hacen esos servidores, `http://localhost:11434` de tu equipo no es accesible para ellos. Una [guía de un usuario](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e) describe cómo exponer el modelo mediante un túnel público. Aun así, tu código pasa por los servidores de Grok Build y no hay autocompletado Tab local, así que no uses esta vía para código que deba quedarse en tu equipo.',
+        ],
+      },
+      bestModels: {
+        id: 'best-models',
+        title: '¿Qué modelos puedes usar para código?',
+        columns: [
+          'Modelo',
+          'Tamaño de descarga',
+          'Uso típico',
+        ],
+        rows: [
+          {
+            Modelo: 'Qwen2.5-Coder 1.5B',
+            'Tamaño de descarga': '986 MB',
+            'Uso típico': 'Autocompletado Tab, muy poca memoria',
+          },
+          {
+            Modelo: 'Qwen2.5-Coder 3B',
+            'Tamaño de descarga': '1,9 GB',
+            'Uso típico': 'Autocompletado Tab, menos de 16 GB de VRAM',
+          },
+          {
+            Modelo: 'Qwen2.5-Coder 7B',
+            'Tamaño de descarga': '4,7 GB',
+            'Uso típico': 'Punto de partida habitual',
+          },
+          {
+            Modelo: 'Qwen2.5-Coder 14B',
+            'Tamaño de descarga': '9,0 GB',
+            'Uso típico': 'Más calidad, más memoria',
+          },
+          {
+            Modelo: 'Code Llama 13B',
+            'Tamaño de descarga': '7,4 GB',
+            'Uso típico': 'Modelo de código general antiguo',
+          },
+          {
+            Modelo: 'DeepSeek-Coder 6.7B',
+            'Tamaño de descarga': '3,8 GB',
+            'Uso típico': 'Modelo de código antiguo',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: '¿Qué hardware y memoria necesitas?',
+        content: [
+          '**Elige el modelo según la memoria disponible.** Los niveles de VRAM son los ajustes FIM (fill-in-the-middle) del [README de llama.vscode](https://github.com/ggml-org/llama.vscode); los de RAM proceden de la [documentación de Cline](https://docs.cline.bot/running-models-locally/overview). El tiempo de respuesta depende del hardware, el modelo y la longitud del contexto, así que prueba tu configuración antes de depender de ella.',
+        ],
+        columns: [
+          'Memoria',
+          'Punto de partida sugerido',
+        ],
+        rows: [
+          {
+            Memoria: 'Menos de 8 GB de VRAM',
+            'Punto de partida sugerido': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            Memoria: 'Menos de 16 GB de VRAM',
+            'Punto de partida sugerido': 'Qwen2.5-Coder 3B',
+          },
+          {
+            Memoria: 'Más de 16 GB de VRAM',
+            'Punto de partida sugerido': 'Qwen2.5-Coder 7B',
+          },
+          {
+            Memoria: 'Más de 64 GB de VRAM',
+            'Punto de partida sugerido': 'Ajuste FIM Qwen 30B',
+          },
+          {
+            Memoria: '16–32 GB de RAM (Cline)',
+            'Punto de partida sugerido': 'Modelos pequeños o cuantizados',
+          },
+          {
+            Memoria: '32–64 GB de RAM (Cline)',
+            'Punto de partida sugerido': 'Modelos de código medianos',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: '¿Cómo añadir autocompletado Tab local con llama.vscode?',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode) es una extensión de VS Code de ggml-org que sugiere código desde un servidor llama.cpp local. Acepta una sugerencia con `Tab`. Su menú también permite añadir modelos en la nube, así que elige un entorno local si el código debe quedarse en tu equipo.',
+        codeBlock: '# Instala la extensión llama-vscode y después llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# Ejecuta la línea que corresponda a tu VRAM\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: '¿Cuáles son los errores comunes al configurar completaciones de código locales?',
+        items: [
+          '**Esperar autocompletado Tab de Cline.** Cline es un agente. Para sugerencias en línea usa llama.vscode.',
+          '**Usar un modelo demasiado grande para tu memoria.** Deja memoria libre para el editor y el contexto; baja de tamaño si las respuestas se atascan.',
+          '**Suponer que un editor es local porque acepta tu clave.** Comprueba por dónde pasan las peticiones antes de enviar código privado.',
+          '**Saltarse la revisión.** Lee cada cambio que proponga un agente antes de aprobarlo.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Preguntas frecuentes sobre programar en local con VS Code',
+        faqs: [
+          {
+            q: '¿Qué modelo es un buen comienzo para programar en local con Ollama?',
+            a: 'Qwen2.5-Coder 7B es un punto de partida habitual; su [descarga en Ollama](https://ollama.com/library/qwen2.5-coder) ocupa 4,7 GB. Con menos memoria, prueba el tamaño 3B (1,9 GB) o 1.5B.',
+          },
+          {
+            q: '¿Cursor (ahora Grok Build) admite LLM locales de forma nativa?',
+            a: 'No documenta ninguna configuración con modelos locales. Tus claves solo funcionan con modelos de chat, el autocompletado Tab usa modelos integrados y las peticiones pasan por los servidores de Grok Build ([documentación](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: '¿Ofrece Cline autocompletado Tab?',
+            a: 'Cline funciona como un agente que edita archivos y ejecuta comandos con tu aprobación, no como autocompletado en línea. Para el autocompletado Tab local usa llama.vscode.',
+          },
+          {
+            q: '¿Cómo configuro Cline con un modelo local?',
+            a: 'Instala Ollama, descarga un modelo de código, instala la extensión Cline en VS Code, elige el proveedor Ollama con la URL base http://localhost:11434, selecciona el modelo y activa Compact Prompt.',
+          },
+          {
+            q: '¿Puedo seguir usando Continue.dev?',
+            a: 'Sigue funcionando, pero está descontinuado: la última versión fue la v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura, sin correcciones ni actualizaciones de seguridad.',
+          },
+          {
+            q: '¿Qué cambió cuando Cline se unió a Replit?',
+            a: 'Las altas de cuentas nuevas de Cline se cerraron el 16 de diciembre de 2026, los créditos y ClinePass existentes pueden usarse hasta el 15 de enero de 2027 y el código sigue disponible bajo Apache 2.0.',
+          },
+          {
+            q: '¿Funciona el autocompletado de código local sin conexión?',
+            a: 'Un modelo descargado puede responder sin conexión a internet. Revisa los ajustes de nube y telemetría de cada extensión que instales.',
+          },
+          {
+            q: '¿Hay un modelo Qwen más reciente que los comparados aquí?',
+            a: 'Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento y PromptQuorum no ha probado Qwen4-35B-A3B.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Lecturas relacionadas',
+        items: [
+          '[Mejor asistente de código IA para LLM local](/es/local-llms/best-ai-coding-assistant-local-llm) -- Comparativa de asistentes de código con soporte para LLM locales.',
+          '[Stack de desarrollador con LLM local](/es/local-llms/local-llm-developer-stack) -- El stack completo que incluye configuración del servidor API y monitoreo en producción más allá de la integración con el IDE.',
+          '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- Configura Ollama para completaciones de código.',
+          '[Mejores LLMs locales para programación](/es/local-llms/best-local-llms-for-coding) -- Benchmark detallado de modelos de código.',
+          '[How to Install LM Studio](/es/local-llms/how-to-install-lm-studio) -- Qué herramienta usar.',
+          '[API compatible con OpenAI para LLM local](/es/local-llms/local-llm-openai-compatible-api) -- APIs para completaciones de código.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Cline: ejecutar modelos en local](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline: incorporación a Replit](https://cline.bot/announcement)',
+          '[Grok: Cursor ahora es Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build: documentación de claves API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[Repositorio de llama.vscode (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[Por qué localhost falla como URL base en Cursor (guía de usuario)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Biblioteca de Ollama: qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Repositorio de Continue (solo lectura)](https://github.com/continuedev/continue)',
+          '[The New Stack: Cursor adquiere Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
+        ],
+      },
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'LLM locales con VS Code y Cursor (ahora Grok Build): guía de configuración',
+      description: 'LLM local en VS Code con Cline y llama.vscode: configuración, tamaños de modelo, hardware y qué puede hacer Grok Build (antes Cursor) en local.',
+      url: 'https://www.promptquorum.com/es/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+      },
+      inLanguage: 'es',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
+        ],
+      },
+    },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'Cómo configurar un modelo de código local en VS Code',
+      description: 'LLM local en VS Code con Cline y llama.vscode: configuración, tamaños de modelo, hardware y qué puede hacer Grok Build (antes Cursor) en local.',
+      url: 'https://www.promptquorum.com/es/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: 'Instalar Ollama y descargar un modelo',
+          text: 'Instala Ollama y ejecuta: ollama pull qwen2.5-coder:7b',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Configurar Cline',
+          text: 'Instala la extensión Cline, elige el proveedor Ollama con la URL base http://localhost:11434 y activa Compact Prompt.',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Añadir autocompletado Tab',
+          text: 'Instala llama.vscode e inicia un servidor llama.cpp con el ajuste que corresponda a tu VRAM.',
+        },
+      ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: '¿Qué modelo es un buen comienzo para programar en local con Ollama?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7B es un punto de partida habitual; su descarga en Ollama ocupa 4,7 GB. Con menos memoria, prueba el tamaño 3B (1,9 GB) o 1.5B.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Cursor (ahora Grok Build) admite LLM locales de forma nativa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No documenta ninguna configuración con modelos locales. Tus claves solo funcionan con modelos de chat, el autocompletado Tab usa modelos integrados y las peticiones pasan por los servidores de Grok Build (documentación).',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Ofrece Cline autocompletado Tab?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Cline funciona como un agente que edita archivos y ejecuta comandos con tu aprobación, no como autocompletado en línea. Para el autocompletado Tab local usa llama.vscode.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Cómo configuro Cline con un modelo local?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Instala Ollama, descarga un modelo de código, instala la extensión Cline en VS Code, elige el proveedor Ollama con la URL base http://localhost:11434, selecciona el modelo y activa Compact Prompt.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Puedo seguir usando Continue.dev?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Sigue funcionando, pero está descontinuado: la última versión fue la v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura, sin correcciones ni actualizaciones de seguridad.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Qué cambió cuando Cline se unió a Replit?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Las altas de cuentas nuevas de Cline se cerraron el 16 de diciembre de 2026, los créditos y ClinePass existentes pueden usarse hasta el 15 de enero de 2027 y el código sigue disponible bajo Apache 2.0.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Funciona el autocompletado de código local sin conexión?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Un modelo descargado puede responder sin conexión a internet. Revisa los ajustes de nube y telemetría de cada extensión que instales.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: '¿Hay un modelo Qwen más reciente que los comparados aquí?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Sí. Según el repositorio oficial de Qwen4, Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento y PromptQuorum no ha probado Qwen4-35B-A3B.',
+          },
+        },
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'LLM locales con VS Code y Cursor (ahora Grok Build): guía de configuración',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Cline se conecta a Ollama (puerto 11434) o LM Studio (puerto 1234); es un agente, no un autocompletado Tab.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'llama.vscode ofrece autocompletado Tab local mediante llama.cpp.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Cursor ahora es Grok Build. Tus claves API solo funcionan con modelos de chat y el autocompletado Tab sigue usando sus modelos integrados (documentación).',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Continue.dev es de solo lectura y no recibe correcciones ni actualizaciones de seguridad.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'Elige el tamaño del modelo según tu memoria: los modelos grandes necesitan más VRAM o RAM.',
+        },
+      ],
+    },
+  },
+  ar: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: 'النماذج المحلية مع VS Code وCursor (الآن Grok Build): دليل الإعداد',
+    seoTitle: '⁨LLM⁩ محلي في ⁨VS Code⁩ و⁨Cursor⁩: إعداد ⁨Ollama 2026⁩',
+    intro: 'لإعداد محلي في VS Code استخدم [Cline](https://docs.cline.bot/running-models-locally/overview) (رخصة Apache 2.0) مع Ollama أو LM Studio للدردشة ومهام الوكيل، و[llama.vscode](https://github.com/ggml-org/llama.vscode) لإكمال الشيفرة بمفتاح Tab. توقف تطوير Continue.dev: مستودعه للقراءة فقط وآخر إصدار هو v2.0.0 في 19 يونيو 2026. وأصبح اسم Cursor هو [Grok Build](https://grok.com/news/cursor-is-now-grok-build) منذ 30 نوفمبر 2026، ويبقى إكمال Tab ومسار الطلبات على خوادم Grok Build. يغطي هذا الدليل الإعداد وأحجام النماذج والعتاد.',
+    metaDescription: 'شغّل نموذجًا محليًا في VS Code عبر Cline وllama.vscode: الإعداد وأحجام النماذج والعتاد وما يستطيعه Grok Build (سابقًا Cursor) محليًا.',
+    publishDate: '2026-04-04',
+    readTime: '10 دقائق للقراءة',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'إكمال الشيفرة المحلي',
+    toc: [
+      {
+        label: 'النقاط الرئيسية',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
+      },
+      {
+        label: 'Grok Build (سابقًا Cursor)',
+        anchor: '#cursor-editor',
+      },
+      {
+        label: 'نماذج للبرمجة',
+        anchor: '#best-models',
+      },
+      {
+        label: 'العتاد والذاكرة',
+        anchor: '#performance',
+      },
+      {
+        label: 'إكمال Tab عبر llama.vscode',
+        anchor: '#advanced',
+      },
+      {
+        label: 'أخطاء شائعة',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'أسئلة شائعة',
+        anchor: '#faq',
+      },
+      {
+        label: 'مقالات ذات صلة',
+        anchor: '#related-reading',
+      },
+      {
+        label: 'المصادر',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'في VS Code يمكنك تشغيل نموذج محلي عبر Cline (دردشة ووكيل) وllama.vscode (إكمال Tab)، أما Grok Build، سابقًا Cursor، فليس خيارًا محليًا.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'بدل إرسال شيفرتك إلى خدمة ذكاء اصطناعي سحابية، تشغّل النموذج على حاسوبك. Cline إضافة مجانية تقرأ الملفات وتعدّلها بعد موافقتك، وllama.vscode يقترح الشيفرة أثناء الكتابة.',
+          },
+        ],
+        items: [
+          'يتصل Cline بـ Ollama (المنفذ 11434) أو LM Studio (المنفذ 1234)؛ وهو وكيل وليس إكمال Tab.',
+          'يوفر llama.vscode إكمال Tab محليًا عبر llama.cpp.',
+          'صار اسم Cursor هو Grok Build. مفاتيح API الخاصة بك تعمل مع نماذج الدردشة فقط، ويستمر إكمال Tab باستخدام نماذجه المدمجة ([التوثيق](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'مستودع Continue.dev للقراءة فقط ولا يتلقى إصلاحات أو تحديثات أمنية.',
+          'اختر حجم النموذج حسب ذاكرتك: النماذج الأكبر تحتاج إلى VRAM أو RAM أكثر.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'كيف تعدّ Cline مع Ollama في VS Code؟',
+        content: 'Cline وكيل برمجة مفتوح المصدر، وتغطي [وثائق النماذج المحلية](https://docs.cline.bot/running-models-locally/overview) الخاصة به Ollama وLM Studio. **[انضم Cline إلى Replit](https://cline.bot/announcement) في 16 ديسمبر 2026:** أُغلق التسجيل للحسابات الجديدة، ويمكن استخدام رصيد Cline وClinePass الحالي حتى 15 يناير 2027، ويبقى الكود المصدري متاحًا برخصة Apache 2.0.',
+        codeBlock: '# 1. ثبّت Ollama من ollama.com ثم نزّل نموذجًا للبرمجة\nollama pull qwen2.5-coder:7b\n\n# 2. ثبّت إضافة Cline من متجر VS Code\n\n# 3. افتح إعدادات Cline واختر مزوّد Ollama\n#    عنوان URL الأساسي: http://localhost:11434\n#    النموذج: qwen2.5-coder:7b\n\n# 4. Settings → Features: فعّل "Use Compact Prompt"',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        id: 'cursor-editor',
+        title: 'هل يستطيع Grok Build (سابقًا Cursor) استخدام نموذج محلي؟',
+        content: [
+          '**Grok Build هو المحرر الذي كان يُسمى Cursor، وقد [تغيّر اسمه في 30 نوفمبر 2026](https://grok.com/news/cursor-is-now-grok-build).** ولا يوثّق أي إعداد للنماذج المحلية.',
+          'وفق [توثيق مفاتيح API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) تعمل مفاتيحك مع نماذج الدردشة فقط، ويستمر إكمال Tab باستخدام النماذج المدمجة، وتمر كل الطلبات عبر خوادم Grok Build لبناء البرومبت.',
+          'ولأن تلك الخوادم هي التي ترسل الطلب، فلا يمكنها الوصول إلى `http://localhost:11434` على حاسوبك. ويصف [دليل كتبه أحد المستخدمين](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e) إتاحة النموذج عبر نفق عام. حتى عندئذ تمر شيفرتك عبر خوادم Grok Build ولا يوجد إكمال Tab محلي، فلا تستخدم هذا الطريق لشيفرة يجب أن تبقى على جهازك.',
+        ],
+      },
+      bestModels: {
+        id: 'best-models',
+        title: 'ما النماذج التي يمكنك استخدامها للبرمجة؟',
+        columns: [
+          'النموذج',
+          'حجم التنزيل',
+          'الاستخدام المعتاد',
+        ],
+        rows: [
+          {
+            'النموذج': 'Qwen2.5-Coder 1.5B',
+            'حجم التنزيل': '986 MB',
+            'الاستخدام المعتاد': 'إكمال Tab بذاكرة قليلة جدًا',
+          },
+          {
+            'النموذج': 'Qwen2.5-Coder 3B',
+            'حجم التنزيل': '1.9 GB',
+            'الاستخدام المعتاد': 'إكمال Tab مع أقل من 16 GB من VRAM',
+          },
+          {
+            'النموذج': 'Qwen2.5-Coder 7B',
+            'حجم التنزيل': '4.7 GB',
+            'الاستخدام المعتاد': 'نقطة بداية شائعة',
+          },
+          {
+            'النموذج': 'Qwen2.5-Coder 14B',
+            'حجم التنزيل': '9.0 GB',
+            'الاستخدام المعتاد': 'جودة أعلى وذاكرة أكثر',
+          },
+          {
+            'النموذج': 'Code Llama 13B',
+            'حجم التنزيل': '7.4 GB',
+            'الاستخدام المعتاد': 'نموذج برمجة عام أقدم',
+          },
+          {
+            'النموذج': 'DeepSeek-Coder 6.7B',
+            'حجم التنزيل': '3.8 GB',
+            'الاستخدام المعتاد': 'نموذج برمجة أقدم',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: 'ما العتاد والذاكرة المطلوبان؟',
+        content: [
+          '**اختر النموذج حسب الذاكرة المتاحة.** فئات VRAM أدناه هي إعدادات FIM (ملء الفراغ في الوسط) في [ملف README الخاص بـ llama.vscode](https://github.com/ggml-org/llama.vscode)، وفئات RAM من [توثيق Cline](https://docs.cline.bot/running-models-locally/overview). يعتمد زمن الاستجابة على العتاد والنموذج وطول السياق، فجرّب إعدادك قبل الاعتماد عليه.',
+        ],
+        columns: [
+          'الذاكرة',
+          'نقطة البداية المقترحة',
+        ],
+        rows: [
+          {
+            'الذاكرة': 'أقل من 8 GB من VRAM',
+            'نقطة البداية المقترحة': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            'الذاكرة': 'أقل من 16 GB من VRAM',
+            'نقطة البداية المقترحة': 'Qwen2.5-Coder 3B',
+          },
+          {
+            'الذاكرة': 'أكثر من 16 GB من VRAM',
+            'نقطة البداية المقترحة': 'Qwen2.5-Coder 7B',
+          },
+          {
+            'الذاكرة': 'أكثر من 64 GB من VRAM',
+            'نقطة البداية المقترحة': 'إعداد FIM لنموذج Qwen 30B',
+          },
+          {
+            'الذاكرة': '16–32 GB من RAM (Cline)',
+            'نقطة البداية المقترحة': 'نماذج صغيرة أو مكمّمة',
+          },
+          {
+            'الذاكرة': '32–64 GB من RAM (Cline)',
+            'نقطة البداية المقترحة': 'نماذج برمجة متوسطة',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'كيف تضيف إكمال Tab المحلي عبر llama.vscode؟',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode) إضافة لـ VS Code من ggml-org تقترح الشيفرة من خادم llama.cpp محلي. اقبل الاقتراح بمفتاح `Tab`. وتتيح قائمتها أيضًا إضافة نماذج سحابية، فاختر بيئة محلية إن وجب بقاء الشيفرة على جهازك.',
+        codeBlock: '# ثبّت إضافة llama-vscode ثم llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# شغّل السطر المناسب لذاكرة VRAM لديك\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'ما الأخطاء الشائعة عند إعداد إكمالات الشيفرة المحلية؟',
+        items: [
+          '**توقع إكمال Tab من Cline.** Cline وكيل؛ للاقتراحات أثناء الكتابة استخدم llama.vscode.',
+          '**استخدام نموذج أكبر من ذاكرتك.** اترك ذاكرة للمحرر والسياق، وانزل حجمًا إذا تعثرت الاستجابات.',
+          '**افتراض أن المحرر محلي لأنه يقبل مفتاحك.** تحقق من مسار الطلبات قبل إرسال شيفرة خاصة.',
+          '**تخطي المراجعة.** اقرأ كل تغيير يقترحه الوكيل قبل الموافقة عليه.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'أسئلة شائعة حول البرمجة محليًا في VS Code',
+        faqs: [
+          {
+            q: 'ما النموذج المناسب للبدء في البرمجة محليًا مع Ollama؟',
+            a: 'Qwen2.5-Coder 7B نقطة بداية شائعة، وحجم [تنزيله من Ollama](https://ollama.com/library/qwen2.5-coder) هو 4.7 GB. ومع ذاكرة أقل جرّب حجم 3B (1.9 GB) أو 1.5B.',
+          },
+          {
+            q: 'هل يدعم Cursor (الآن Grok Build) النماذج المحلية أصلًا؟',
+            a: 'لا يوجد إعداد موثق للنماذج المحلية. مفاتيحك تعمل مع نماذج الدردشة فقط، وإكمال Tab يستخدم النماذج المدمجة، وتمر الطلبات عبر خوادم Grok Build ([التوثيق](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: 'هل يوفر Cline إكمال Tab؟',
+            a: 'يعمل Cline كوكيل يعدّل الملفات وينفّذ الأوامر بعد موافقتك، وليس كإكمال تلقائي أثناء الكتابة. لإكمال Tab المحلي استخدم llama.vscode.',
+          },
+          {
+            q: 'كيف أعدّ Cline مع نموذج محلي؟',
+            a: 'ثبّت Ollama ونزّل نموذج برمجة، ثم ثبّت إضافة Cline في VS Code واختر مزوّد Ollama بعنوان http://localhost:11434 وحدد النموذج وفعّل Compact Prompt.',
+          },
+          {
+            q: 'هل ما زال بإمكاني استخدام Continue.dev؟',
+            a: 'ما زال يعمل لكن تطويره توقف: آخر إصدار v2.0.0 في 19 يونيو 2026 والمستودع للقراءة فقط، فلا إصلاحات ولا تحديثات أمنية.',
+          },
+          {
+            q: 'ما الذي تغيّر بانضمام Cline إلى Replit؟',
+            a: 'أُغلق التسجيل لحسابات Cline الجديدة في 16 ديسمبر 2026، ويمكن استخدام الرصيد وClinePass الحالي حتى 15 يناير 2027، ويبقى الكود متاحًا برخصة Apache 2.0.',
+          },
+          {
+            q: 'هل يعمل إكمال الشيفرة المحلي دون اتصال؟',
+            a: 'النموذج المنزَّل يستطيع الرد دون اتصال بالإنترنت. راجع إعدادات السحابة والقياس عن بُعد في كل إضافة تثبّتها.',
+          },
+          {
+            q: 'هل يوجد نموذج Qwen أحدث من النماذج المقارنة هنا؟',
+            a: 'نعم. وفق [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت المقارنة في هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum نموذج Qwen4-35B-A3B.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'قراءات ذات صلة',
+        items: [
+          '[أفضل مساعد شيفرة بالذكاء الاصطناعي لـLLM محلي](/ar/local-llms/best-ai-coding-assistant-local-llm) -- مقارنة مساعدات البرمجة الداعمة للنماذج المحلية.',
+          '[مكدّس المطوّر بـLLM محلي](/ar/local-llms/local-llm-developer-stack) -- المكدّس الكامل الذي يشمل إعداد خادم API والمراقبة في الإنتاج بما يتجاوز التكامل مع الـIDE.',
+          '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- أعِدّ Ollama لإكمالات الشيفرة.',
+          '[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- معيار مفصّل لنماذج الشيفرة.',
+          '[كيفية تثبيت LM Studio](/ar/local-llms/how-to-install-lm-studio) -- أي أداة تستخدم.',
+          '[واجهة API متوافقة مع OpenAI لـLLM محلي](/ar/local-llms/local-llm-openai-compatible-api) -- واجهات API لإكمالات الشيفرة.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[Cline: تشغيل النماذج محليًا](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline: الانضمام إلى Replit](https://cline.bot/announcement)',
+          '[Grok: أصبح Cursor هو Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build: توثيق مفاتيح API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[مستودع llama.vscode (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[لماذا يفشل localhost كعنوان أساسي في Cursor (دليل مستخدم)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[مكتبة Ollama: qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[مستودع Continue (للقراءة فقط)](https://github.com/continuedev/continue)',
+          '[The New Stack: استحواذ Cursor على Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
+        ],
+      },
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'النماذج المحلية مع VS Code وCursor (الآن Grok Build): دليل الإعداد',
+      description: 'شغّل نموذجًا محليًا في VS Code عبر Cline وllama.vscode: الإعداد وأحجام النماذج والعتاد وما يستطيعه Grok Build (سابقًا Cursor) محليًا.',
+      url: 'https://www.promptquorum.com/ar/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+      },
+      inLanguage: 'ar',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
+        ],
+      },
+    },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'كيفية إعداد نموذج برمجة محلي في VS Code',
+      description: 'شغّل نموذجًا محليًا في VS Code عبر Cline وllama.vscode: الإعداد وأحجام النماذج والعتاد وما يستطيعه Grok Build (سابقًا Cursor) محليًا.',
+      url: 'https://www.promptquorum.com/ar/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: 'ثبّت Ollama ونزّل نموذجًا',
+          text: 'ثبّت Ollama ثم شغّل: ollama pull qwen2.5-coder:7b',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'أعدّ Cline',
+          text: 'ثبّت إضافة Cline واختر مزوّد Ollama بعنوان http://localhost:11434 وفعّل Compact Prompt.',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'أضف إكمال Tab',
+          text: 'ثبّت llama.vscode وشغّل خادم llama.cpp بالإعداد المناسب لذاكرة VRAM.',
+        },
+      ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'ما النموذج المناسب للبدء في البرمجة محليًا مع Ollama؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Qwen2.5-Coder 7B نقطة بداية شائعة، وحجم تنزيله من Ollama هو 4.7 GB. ومع ذاكرة أقل جرّب حجم 3B (1.9 GB) أو 1.5B.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'هل يدعم Cursor (الآن Grok Build) النماذج المحلية أصلًا؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'لا يوجد إعداد موثق للنماذج المحلية. مفاتيحك تعمل مع نماذج الدردشة فقط، وإكمال Tab يستخدم النماذج المدمجة، وتمر الطلبات عبر خوادم Grok Build (التوثيق).',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'هل يوفر Cline إكمال Tab؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'يعمل Cline كوكيل يعدّل الملفات وينفّذ الأوامر بعد موافقتك، وليس كإكمال تلقائي أثناء الكتابة. لإكمال Tab المحلي استخدم llama.vscode.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'كيف أعدّ Cline مع نموذج محلي؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'ثبّت Ollama ونزّل نموذج برمجة، ثم ثبّت إضافة Cline في VS Code واختر مزوّد Ollama بعنوان http://localhost:11434 وحدد النموذج وفعّل Compact Prompt.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'هل ما زال بإمكاني استخدام Continue.dev؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'ما زال يعمل لكن تطويره توقف: آخر إصدار v2.0.0 في 19 يونيو 2026 والمستودع للقراءة فقط، فلا إصلاحات ولا تحديثات أمنية.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'ما الذي تغيّر بانضمام Cline إلى Replit؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'أُغلق التسجيل لحسابات Cline الجديدة في 16 ديسمبر 2026، ويمكن استخدام الرصيد وClinePass الحالي حتى 15 يناير 2027، ويبقى الكود متاحًا برخصة Apache 2.0.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'هل يعمل إكمال الشيفرة المحلي دون اتصال؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'النموذج المنزَّل يستطيع الرد دون اتصال بالإنترنت. راجع إعدادات السحابة والقياس عن بُعد في كل إضافة تثبّتها.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'هل يوجد نموذج Qwen أحدث من النماذج المقارنة هنا؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'نعم. وفق مستودع Qwen4 الرسمي نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت المقارنة في هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum نموذج Qwen4-35B-A3B.',
+          },
+        },
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'النماذج المحلية مع VS Code وCursor (الآن Grok Build): دليل الإعداد',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'يتصل Cline بـ Ollama (المنفذ 11434) أو LM Studio (المنفذ 1234)؛ وهو وكيل وليس إكمال Tab.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'يوفر llama.vscode إكمال Tab محليًا عبر llama.cpp.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'صار اسم Cursor هو Grok Build. مفاتيح API الخاصة بك تعمل مع نماذج الدردشة فقط، ويستمر إكمال Tab باستخدام نماذجه المدمجة (التوثيق).',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'مستودع Continue.dev للقراءة فقط ولا يتلقى إصلاحات أو تحديثات أمنية.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'اختر حجم النموذج حسب ذاكرتك: النماذج الأكبر تحتاج إلى VRAM أو RAM أكثر.',
+        },
+      ],
+    },
+  },
+  pt: {
+    designSkin: 'hub',
+    theme: 'Tools & Interfaces',
+    title: 'LLMs locais com VS Code e Cursor (agora Grok Build): guia de configuração',
+    seoTitle: 'LLMs Locais no VS Code e Cursor: Guia de Configuração 2026',
+    intro: 'Para um ambiente local no VS Code, use o [Cline](https://docs.cline.bot/running-models-locally/overview) (Apache 2.0) com Ollama ou LM Studio para chat e tarefas de agente e o [llama.vscode](https://github.com/ggml-org/llama.vscode) para o autocompletar com Tab. O Continue.dev foi descontinuado: o repositório é somente leitura e a última versão foi a v2.0.0, de 19 de junho de 2026. O Cursor [passou a se chamar Grok Build](https://grok.com/news/cursor-is-now-grok-build) em 30 de novembro de 2026; o autocompletar Tab e o roteamento das requisições continuam nos servidores do Grok Build. Este guia cobre configuração, tamanho dos modelos e hardware.',
+    metaDescription: 'LLM local no VS Code com Cline e llama.vscode: configuração, tamanhos de modelo, hardware e o que o Grok Build (antes Cursor) faz localmente.',
+    publishDate: '2026-04-04',
+    readTime: '10 min de leitura',
+    educationalLevel: 'Intermediate',
+    primaryTerm: 'completamento de código local',
+    toc: [
+      {
+        label: 'Pontos principais',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
+      },
+      {
+        label: 'Grok Build (antes Cursor)',
+        anchor: '#cursor-editor',
+      },
+      {
+        label: 'Modelos para código',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Hardware e memória',
+        anchor: '#performance',
+      },
+      {
+        label: 'Autocompletar Tab com llama.vscode',
+        anchor: '#advanced',
+      },
+      {
+        label: 'Erros comuns',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: 'Perguntas frequentes',
+        anchor: '#faq',
+      },
+      {
+        label: 'Leituras relacionadas',
+        anchor: '#related-reading',
+      },
+      {
+        label: 'Fontes',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'No VS Code você pode rodar um modelo local com o Cline (chat e agente) e o llama.vscode (autocompletar Tab); o Grok Build, antes Cursor, não é uma opção local.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Em vez de enviar seu código a um serviço de IA na nuvem, você roda o modelo no seu próprio computador. O Cline é uma extensão gratuita que lê e edita arquivos com a sua aprovação. O llama.vscode sugere código enquanto você digita.',
+          },
+        ],
+        items: [
+          'O Cline se conecta ao Ollama (porta 11434) ou ao LM Studio (porta 1234); é um agente, não um autocompletar Tab.',
+          'O llama.vscode oferece autocompletar Tab local por meio do llama.cpp.',
+          'O Cursor agora é Grok Build. Suas chaves de API funcionam apenas com modelos de chat, e o autocompletar Tab continua usando os modelos internos ([documentação](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'O Continue.dev é somente leitura e não recebe correções nem atualizações de segurança.',
+          'Escolha o tamanho do modelo conforme a memória: modelos maiores exigem mais VRAM ou RAM.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'Como configurar o Cline com Ollama no VS Code?',
+        content: 'O Cline é um agente de programação de código aberto. A [documentação de modelos locais](https://docs.cline.bot/running-models-locally/overview) cobre Ollama e LM Studio. **O Cline [passou a fazer parte do Replit](https://cline.bot/announcement) em 16 de dezembro de 2026:** novos cadastros estão encerrados, os créditos do Cline e o ClinePass existentes podem ser usados até 15 de janeiro de 2027 e o código continua disponível sob Apache 2.0.',
+        codeBlock: '# 1. Instale o Ollama em ollama.com e baixe um modelo de código\nollama pull qwen2.5-coder:7b\n\n# 2. Instale a extensão Cline pelo marketplace do VS Code\n\n# 3. Abra as configurações do Cline e escolha o provedor Ollama\n#    URL base: http://localhost:11434\n#    Modelo: qwen2.5-coder:7b\n\n# 4. Settings → Features: ative "Use Compact Prompt"',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        id: 'cursor-editor',
+        title: 'O Grok Build (antes Cursor) consegue usar um modelo local?',
+        content: [
+          '**Grok Build é o editor antes chamado Cursor; ele [mudou de nome em 30 de novembro de 2026](https://grok.com/news/cursor-is-now-grok-build).** Não há configuração documentada para modelos locais.',
+          'Segundo a [documentação de chaves de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys), suas chaves funcionam apenas com modelos de chat, o autocompletar Tab continua usando os modelos internos e todas as requisições passam pelos servidores do Grok Build para montar o prompt.',
+          'Como quem faz a requisição são esses servidores, o `http://localhost:11434` do seu computador não é acessível para eles. Um [guia de um usuário](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e) descreve como expor o modelo por um túnel público. Mesmo assim, seu código passa pelos servidores do Grok Build e não há autocompletar Tab local; não use esse caminho para código que precisa ficar na sua máquina.',
+        ],
+      },
+      bestModels: {
+        id: 'best-models',
+        title: 'Quais modelos usar para código?',
+        columns: [
+          'Modelo',
+          'Tamanho do download',
+          'Uso típico',
+        ],
+        rows: [
+          {
+            Modelo: 'Qwen2.5-Coder 1.5B',
+            'Tamanho do download': '986 MB',
+            'Uso típico': 'Autocompletar Tab, pouquíssima memória',
+          },
+          {
+            Modelo: 'Qwen2.5-Coder 3B',
+            'Tamanho do download': '1,9 GB',
+            'Uso típico': 'Autocompletar Tab, menos de 16 GB de VRAM',
+          },
+          {
+            Modelo: 'Qwen2.5-Coder 7B',
+            'Tamanho do download': '4,7 GB',
+            'Uso típico': 'Ponto de partida comum',
+          },
+          {
+            Modelo: 'Qwen2.5-Coder 14B',
+            'Tamanho do download': '9,0 GB',
+            'Uso típico': 'Mais qualidade, mais memória',
+          },
+          {
+            Modelo: 'Code Llama 13B',
+            'Tamanho do download': '7,4 GB',
+            'Uso típico': 'Modelo de código geral mais antigo',
+          },
+          {
+            Modelo: 'DeepSeek-Coder 6.7B',
+            'Tamanho do download': '3,8 GB',
+            'Uso típico': 'Modelo de código mais antigo',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: 'Qual hardware e quanta memória são necessários?',
+        content: [
+          '**Escolha o modelo pela memória disponível.** As faixas de VRAM são os predefinidos FIM (fill-in-the-middle) do [README do llama.vscode](https://github.com/ggml-org/llama.vscode); as faixas de RAM vêm da [documentação do Cline](https://docs.cline.bot/running-models-locally/overview). O tempo de resposta depende do hardware, do modelo e do tamanho do contexto, então teste sua configuração antes de depender dela.',
+        ],
+        columns: [
+          'Memória',
+          'Ponto de partida sugerido',
+        ],
+        rows: [
+          {
+            'Memória': 'Menos de 8 GB de VRAM',
+            'Ponto de partida sugerido': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            'Memória': 'Menos de 16 GB de VRAM',
+            'Ponto de partida sugerido': 'Qwen2.5-Coder 3B',
+          },
+          {
+            'Memória': 'Mais de 16 GB de VRAM',
+            'Ponto de partida sugerido': 'Qwen2.5-Coder 7B',
+          },
+          {
+            'Memória': 'Mais de 64 GB de VRAM',
+            'Ponto de partida sugerido': 'Predefinido FIM Qwen 30B',
+          },
+          {
+            'Memória': '16–32 GB de RAM (Cline)',
+            'Ponto de partida sugerido': 'Modelos pequenos ou quantizados',
+          },
+          {
+            'Memória': '32–64 GB de RAM (Cline)',
+            'Ponto de partida sugerido': 'Modelos de código médios',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'Como adicionar autocompletar Tab local com llama.vscode?',
+        content: 'O [llama.vscode](https://github.com/ggml-org/llama.vscode) é uma extensão do VS Code da ggml-org que sugere código a partir de um servidor llama.cpp local. Aceite uma sugestão com `Tab`. O menu também permite adicionar modelos na nuvem, então escolha um ambiente local se o código precisar ficar na sua máquina.',
+        codeBlock: '# Instale a extensão llama-vscode e depois o llama.cpp\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# Execute a linha que corresponde à sua VRAM\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: 'Quais são os erros comuns ao configurar completamentos de código locais?',
+        items: [
+          '**Esperar autocompletar Tab do Cline.** O Cline é um agente. Para sugestões em linha, use o llama.vscode.',
+          '**Usar um modelo grande demais para a memória.** Deixe memória livre para o editor e o contexto; reduza o tamanho se as respostas travarem.',
+          '**Supor que um editor é local porque aceita sua chave.** Verifique por onde passam as requisições antes de enviar código privado.',
+          '**Pular a revisão.** Leia cada alteração proposta por um agente antes de aprovar.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'Perguntas frequentes sobre programação local no VS Code',
+        faqs: [
+          {
+            q: 'Qual modelo é um bom começo para programar localmente com Ollama?',
+            a: 'O Qwen2.5-Coder 7B é um ponto de partida comum; o [download no Ollama](https://ollama.com/library/qwen2.5-coder) tem 4,7 GB. Com menos memória, experimente o tamanho 3B (1,9 GB) ou 1.5B.',
+          },
+          {
+            q: 'O Cursor (agora Grok Build) suporta LLMs locais nativamente?',
+            a: 'Não há configuração documentada para modelos locais. Suas chaves funcionam apenas com modelos de chat, o autocompletar Tab usa modelos internos e as requisições passam pelos servidores do Grok Build ([documentação](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: 'O Cline oferece autocompletar Tab?',
+            a: 'O Cline funciona como um agente que edita arquivos e executa comandos com a sua aprovação, não como autocompletar em linha. Para autocompletar Tab local, use o llama.vscode.',
+          },
+          {
+            q: 'Como configuro o Cline com um modelo local?',
+            a: 'Instale o Ollama, baixe um modelo de código, instale a extensão Cline no VS Code, escolha o provedor Ollama com a URL base http://localhost:11434, selecione o modelo e ative o Compact Prompt.',
+          },
+          {
+            q: 'Ainda posso usar o Continue.dev?',
+            a: 'Ele ainda funciona, mas foi descontinuado: a última versão foi a v2.0.0, de 19 de junho de 2026, e o repositório é somente leitura, sem correções nem atualizações de segurança.',
+          },
+          {
+            q: 'O que mudou quando o Cline passou para o Replit?',
+            a: 'Os novos cadastros do Cline foram encerrados em 16 de dezembro de 2026, créditos e ClinePass existentes podem ser usados até 15 de janeiro de 2027 e o código continua disponível sob Apache 2.0.',
+          },
+          {
+            q: 'O autocompletar de código local funciona offline?',
+            a: 'Um modelo já baixado pode responder sem conexão com a internet. Verifique as configurações de nuvem e telemetria de cada extensão instalada.',
+          },
+          {
+            q: 'Existe um modelo Qwen mais novo do que os comparados aqui?',
+            a: 'Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Leituras relacionadas',
+        items: [
+          '[Melhor assistente de código com IA para LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) -- Comparação de assistentes de código com suporte a LLMs locais.',
+          '[Stack de desenvolvedor com LLM local](/pt/local-llms/local-llm-developer-stack) -- O stack completo que inclui configuração do servidor de API e monitoramento em produção, além da integração com o IDE.',
+          '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Configure o Ollama para completamentos de código.',
+          '[Melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) -- Benchmark detalhado de modelos de código.',
+          '[Como instalar o LM Studio](/pt/local-llms/how-to-install-lm-studio) -- Qual ferramenta usar.',
+          '[API compatível com OpenAI para LLM local](/pt/local-llms/local-llm-openai-compatible-api) -- APIs para completamentos de código.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Cline: executar modelos localmente](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline: entrada no Replit](https://cline.bot/announcement)',
+          '[Grok: Cursor agora é Grok Build](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build: documentação de chaves de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[Repositório do llama.vscode (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[Por que localhost falha como URL base no Cursor (guia de usuário)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Biblioteca do Ollama: qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Repositório do Continue (somente leitura)](https://github.com/continuedev/continue)',
+          '[The New Stack: Cursor adquire o Continue](https://thenewstack.io/cursor-acquires-continue-coding/)',
+        ],
+      },
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'LLMs locais com VS Code e Cursor (agora Grok Build): guia de configuração',
+      description: 'LLM local no VS Code com Cline e llama.vscode: configuração, tamanhos de modelo, hardware e o que o Grok Build (antes Cursor) faz localmente.',
+      url: 'https://www.promptquorum.com/pt/local-llms/local-llms-with-vscode-cursor',
+      datePublished: '2026-04-04',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+      },
+      inLanguage: 'pt-BR',
+      proficiencyLevel: 'Intermediate',
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: [
+          '.article-intro',
+          '.key-takeaways',
+        ],
+      },
+    },
+    howToSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'HowTo',
+      name: 'Como configurar um modelo de código local no VS Code',
+      description: 'LLM local no VS Code com Cline e llama.vscode: configuração, tamanhos de modelo, hardware e o que o Grok Build (antes Cursor) faz localmente.',
+      url: 'https://www.promptquorum.com/pt/local-llms/local-llms-with-vscode-cursor',
+      step: [
+        {
+          '@type': 'HowToStep',
+          name: 'Instalar o Ollama e baixar um modelo',
+          text: 'Instale o Ollama e execute: ollama pull qwen2.5-coder:7b',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Configurar o Cline',
+          text: 'Instale a extensão Cline, escolha o provedor Ollama com a URL base http://localhost:11434 e ative o Compact Prompt.',
+        },
+        {
+          '@type': 'HowToStep',
+          name: 'Adicionar autocompletar Tab',
+          text: 'Instale o llama.vscode e inicie um servidor llama.cpp com o predefinido adequado à sua VRAM.',
+        },
+      ],
+    },
+    faqSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'Qual modelo é um bom começo para programar localmente com Ollama?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'O Qwen2.5-Coder 7B é um ponto de partida comum; o download no Ollama tem 4,7 GB. Com menos memória, experimente o tamanho 3B (1,9 GB) ou 1.5B.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'O Cursor (agora Grok Build) suporta LLMs locais nativamente?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Não há configuração documentada para modelos locais. Suas chaves funcionam apenas com modelos de chat, o autocompletar Tab usa modelos internos e as requisições passam pelos servidores do Grok Build (documentação).',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'O Cline oferece autocompletar Tab?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'O Cline funciona como um agente que edita arquivos e executa comandos com a sua aprovação, não como autocompletar em linha. Para autocompletar Tab local, use o llama.vscode.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Como configuro o Cline com um modelo local?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Instale o Ollama, baixe um modelo de código, instale a extensão Cline no VS Code, escolha o provedor Ollama com a URL base http://localhost:11434, selecione o modelo e ative o Compact Prompt.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Ainda posso usar o Continue.dev?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ele ainda funciona, mas foi descontinuado: a última versão foi a v2.0.0, de 19 de junho de 2026, e o repositório é somente leitura, sem correções nem atualizações de segurança.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'O que mudou quando o Cline passou para o Replit?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Os novos cadastros do Cline foram encerrados em 16 de dezembro de 2026, créditos e ClinePass existentes podem ser usados até 15 de janeiro de 2027 e o código continua disponível sob Apache 2.0.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'O autocompletar de código local funciona offline?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Um modelo já baixado pode responder sem conexão com a internet. Verifique as configurações de nuvem e telemetria de cada extensão instalada.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Existe um modelo Qwen mais novo do que os comparados aqui?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Sim. Segundo o repositório oficial do Qwen4, a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B.',
+          },
+        },
+      ],
+    },
+    itemListSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'LLMs locais com VS Code e Cursor (agora Grok Build): guia de configuração',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'O Cline se conecta ao Ollama (porta 11434) ou ao LM Studio (porta 1234); é um agente, não um autocompletar Tab.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'O llama.vscode oferece autocompletar Tab local por meio do llama.cpp.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'O Cursor agora é Grok Build. Suas chaves de API funcionam apenas com modelos de chat, e o autocompletar Tab continua usando os modelos internos (documentação).',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'O Continue.dev é somente leitura e não recebe correções nem atualizações de segurança.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'Escolha o tamanho do modelo conforme a memória: modelos maiores exigem mais VRAM ou RAM.',
+        },
+      ],
+    },
+  },
   ko: {
     designSkin: 'hub',
-      freshness_tier: 'annual',
-      theme: 'Tools & Interfaces',
-      title: 'VS Code와 Cursor에서 로컬 LLM 사용하기: 설정 및 모범 사례',
-    heroImage: '/images/local-llms-with-vscode-cursor-overview-hero-ko.webp',
-      seoTitle: 'VS Code와 Cursor에서 로컬 LLM 사용하기: 2026 설정 가이드',
-      intro: 'Continue.dev는 종료되었습니다. Cursor가 2026년 6월 팀을 인수했고, 최종 릴리스는 2026년 6월 19일의 v2.0.0이며, 리포지토리는 읽기 전용입니다. Ollama와는 계속 작동하지만 수정이나 보안 업데이트는 제공되지 않습니다. Cline(Apache 2.0, 활발히 유지보수)이 가장 가까운 무료 대안입니다. VS Code와 Cursor(AI 중심 코드 편집기)는 모두 Continue.dev 확장(VS Code) 또는 직접 통합(Cursor)을 통해 로컬 LLM을 코드 자동 완성 및 제안에 활용할 수 있습니다. 7B~13B 모델에서 로컬 코드 자동 완성이 실용적이며 8~16GB RAM이 필요합니다. 이 가이드는 설정 방법, 최적 모델, 성능 튜닝을 다룹니다.',
-      metaDescription: 'Continue.dev를 통해 Ollama를 VS Code에 연결하여 로컬 코드 자동 완성을 사용하십시오 — API 키 불필요. 2026년 최적 모델, VRAM 요구 사항, Cursor 통합 안내.',
-      publishDate: '2026-04-04',
-      leadAnswerBlock: 'VS Code와 Cursor(AI 중심 코드 편집기)는 모두 Continue.dev 확장(VS Code) 또는 직접 통합(Cursor)을 통해 로컬 LLM을 코드 자동 완성 및 제안에 활용할 수 있습니다.',
-      audience: 'Ollama 또는 LM Studio에 익숙하며 로컬 LLM 워크플로를 최적화하려는 개발자',
-      readTime: '10분 분량',
-      educationalLevel: 'Intermediate',
-      primaryTerm: '로컬 코드 자동 완성',
-      toc: [
-        { label: '핵심 요점', anchor: '#key-takeaways' },
-        { label: 'VS Code + Continue.dev', anchor: '#vscode-continue' },
-        { label: 'Cursor 편집기', anchor: '#cursor-editor' },
-        { label: '코드용 최적 모델', anchor: '#best-models' },
-        { label: '성능 및 VRAM', anchor: '#performance' },
-        { label: '고급 설정', anchor: '#advanced' },
-        { label: '자주 발생하는 실수', anchor: '#common-mistakes' },
-        { label: '자주 묻는 질문', anchor: '#faq' },
-        { label: '관련 자료', anchor: '#related-reading' },
-        { label: '출처', anchor: '#sources' },
-      ],
-      sections: {
-        tldr: {
-          id: 'key-takeaways',
-          isTldr: true,
-          snippetBlocks: [
-            { type: 'one-sentence', text: 'VS Code(Continue.dev 확장 프로그램을 통해)와 Cursor는 모두 Qwen2.5-Coder 7B나 Code Llama 13B 같은 로컬 LLM을 사용해 비공개 코드 완성을 제공하며, API 키나 클라우드 연결 없이 자신의 GPU에서 전부 실행됩니다.' },
-            { type: 'plain-terms', text: '코드를 클라우드 AI 서비스로 보내는 대신, AI 모델을 자신의 컴퓨터에서 실행하고 코드 편집기에 연결할 수 있습니다. VS Code에는 무료 Continue.dev 확장 프로그램이 필요하며, Cursor는 이를 기본적으로 지원합니다. 코드가 내 컴퓨터를 벗어나지 않으면서 자동 완성 방식의 제안을 받을 수 있지만, GitHub Copilot 같은 클라우드 도구보다는 다소 느립니다.' },
-          ],
-          items: [
-            'VS Code는 Continue.dev 확장을 사용하여 로컬 모델(Ollama, LM Studio, vLLM)에 연결합니다.',
-            'Cursor는 VS Code 포크로 로컬 모델 지원이 내장되어 있습니다. 별도 확장이 필요하지 않습니다.',
-            '**코드용 최적 로컬 모델**: Qwen2.5-Coder 7B, Code Llama 13B 또는 Mistral Small.',
-            '7B 모델 기준 소비자 GPU에서 2~5초의 자동 완성 지연을 예상하십시오.',
-            '로컬 코드 자동 완성은 현재 개인 사용에는 실용적이나 팀 프로덕션 환경에는 아직 적합하지 않습니다.',
-          ],
-        },
-        vscodeContinue: {
-          id: 'vscode-continue',
-          title: 'VS Code에서 Continue.dev를 설정하는 방법은 무엇입니까?',
-          content: 'Continue.dev는 로컬 및 클라우드 코드 자동 완성을 위한 VS Code 확장입니다.',
-          image: '/images/local-llms-with-vscode-cursor-continue-setup-flow-ko.svg',
-          imageCaption: 'VS Code에서 Continue.dev를 설정하는 5단계 흐름으로, 확장 설치부터 ollama serve 실행, qwen2.5-coder:7b 구성, Tab 키로 자동 완성 트리거까지 다룬다.',
-          codeBlock: '# 1. Install Continue from VS Code marketplace\n# Search "Continue" and click Install\n\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Continue settings (Ctrl+Shift+P → Continue: Open Settings)\n# config.json opens\n\n# 4. Configure for your local model:\n# Replace the default settings with:\n{\n  "models": [{\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b",\n    "apiBase": "http://localhost:11434"\n  }],\n  "tabAutocompleteModel": {\n    "title": "Ollama",\n    "provider": "ollama",\n    "model": "qwen2.5-coder:7b"\n  }\n}\n\n# 5. Start typing code and press Tab for completions\n# Or Ctrl+Shift+\\ to manually trigger completions',
-          codeLanguage: 'json',
-        },
-        cursor: {
-          id: 'cursor-editor',
-          title: 'Cursor에서 로컬 모델을 사용하는 방법은 무엇입니까?',
-          content: [
-            '**Cursor는 AI 지원 코딩에 최적화된 VS Code 포크입니다.** Ollama를 통한 로컬 모델 지원이 내장되어 있습니다.',
-          ],
-          codeBlock: '# 1. Download Cursor from cursor.sh\n# 2. Make sure Ollama is running\nollama serve\n\n# 3. Open Cursor Settings (Cmd/Ctrl + ,)\n# 4. Search "Model" and set:\n#    - Model Provider: "Ollama"\n#    - Model: "qwen2.5-coder:7b" (or your choice)\n#    - API Base: "http://localhost:11434"\n\n# 5. Type code and press Tab for inline completions\n# 6. Ctrl+K for multi-line completions',
-          codeLanguage: 'bash',
-        },
-        bestModels: {
-          id: 'best-models',
-          title: '코드용으로 가장 적합한 모델은 무엇입니까?',
-          image: '/images/local-llms-with-vscode-cursor-best-coding-models-table-ko.svg',
-          imageCaption: '다섯 개의 로컬 코딩 모델 비교표 — Qwen2.5-Coder 7B, Code Llama 7B/13B, Mistral Small, DeepSeek-Coder 6.7B — VS Code와 Cursor에서 사용할 HumanEval 점수, VRAM 요구 사항, 속도를 보여준다.',
-          rows: [
-            { 'Model': 'Qwen2.5-Coder 7B', 'HumanEval': '72%', 'VRAM': '4.7 GB', 'Speed': '빠름', 'Best For': '최상의 균형, 가장 빠름' },
-            { 'Model': 'Code Llama 7B', 'HumanEval': '69%', 'VRAM': '4.7 GB', 'Speed': '빠름', 'Best For': '일반 코딩' },
-            { 'Model': 'Mistral Small', 'HumanEval': '61%', 'VRAM': '4.5 GB', 'Speed': '매우 빠름', 'Best For': '경량, EU 서버' },
-            { 'Model': 'Code Llama 13B', 'HumanEval': '74%', 'VRAM': '8.5 GB', 'Speed': '보통', 'Best For': '16GB 머신에서 더 높은 품질' },
-            { 'Model': 'DeepSeek-Coder 6.7B', 'HumanEval': '68%', 'VRAM': '4 GB', 'Speed': '빠름', 'Best For': '경량 대안' },
-          ],
-          columns: ['Model', 'HumanEval', 'VRAM', 'Speed', 'Best For'],
-        },
-        performance: {
-          id: 'performance',
-          title: '예상 지연 시간과 VRAM은 얼마입니까?',
-          content: [
-            '**자동 완성 지연 시간(첫 번째 토큰까지의 시간)은 IDE 경험에 매우 중요합니다.** 2026년 4월 기준 대표적인 수치는 다음과 같습니다:',
-          ],
-          rows: [
-            { 'Hardware': 'RTX 4090 GPU', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '0.3~0.5초', 'Throughput': '150 토큰/초' },
-            { 'Hardware': 'RTX 4070 GPU', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '0.8~1.5초', 'Throughput': '80 토큰/초' },
-            { 'Hardware': 'M3 MacBook Pro', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '2~3초', 'Throughput': '20 토큰/초' },
-            { 'Hardware': '8코어 CPU만 사용', 'Model': 'Qwen2.5-Coder 7B', 'Latency': '5~10초', 'Throughput': '3 토큰/초' },
-          ],
-          columns: ['Hardware', 'Model', 'Latency', 'Throughput'],
-        },
-        advanced: {
-          id: 'advanced',
-          title: '코드 자동 완성을 위한 고급 설정',
-          content: '다음 설정으로 경험을 세밀하게 조정하십시오:',
-          codeBlock: '# config.json advanced settings\n{\n  "tabAutocompleteModel": {\n    "contextLength": 2048,     # How much code context to send\n    "maxTokens": 50            # Max tokens per completion\n  },\n  "completionOptions": {\n    "maxContextTokens": 1024,\n    "maxSuggestionsCount": 5,\n    "debounceWaitMs": 200      # Wait before showing completions (ms)\n  },\n  # For faster inference, use smaller context:\n  "models": [{\n    "contextLength": 1024      # Smaller context = faster\n  }]\n}\n\n# For best speed on 8GB machines:\n# - Use 7B model (not 13B)\n# - Set maxTokens to 30\n# - Set debounceWaitMs to 500 (less flickering)',
-          codeLanguage: 'json',
-        },
-        commonMistakes: {
-          id: 'common-mistakes',
-          title: '로컬 코드 자동 완성의 자주 발생하는 실수',
-          items: [
-            '**디바운스 지연 시간 미조정.** 자동 완성이 "느리게" 느껴진다면 debounceWaitMs를 늘리십시오(예: 400ms). 불완전한 제안이 나타나는 것을 방지할 수 있습니다.',
-            '**VRAM에 비해 너무 큰 모델 사용.** 13B 모델과 편집기 오버헤드를 합치면 12GB 이상이 필요할 수 있습니다. 8GB 머신에서는 7B 모델을 사용하십시오.',
-            '**클라우드 수준의 코드 품질 기대.** GPT-5.6는 7B 모델보다 코드 품질이 현저히 높습니다. 로컬 자동 완성은 클라우드 품질의 70~80% 수준입니다.',
-            '**CPU에서 추론 실행.** CPU 자동 완성은 비실용적입니다(5~10초 지연). 실용적인 자동 완성을 위해서는 GPU가 필요합니다.',
-          ],
-        },
-        faqSection: {
-          id: 'faq',
-          title: '로컬 코드 자동 완성에 관한 자주 묻는 질문',
-          faqs: [
-            {
-              q: 'Ollama에서 코드 자동 완성에 가장 적합한 모델은 무엇입니까?',
-              a: 'Qwen2.5-Coder 7B는 속도와 품질의 균형이 가장 뛰어나며, HumanEval에서 72%를 기록하고 VRAM은 4.7GB만 필요합니다. VRAM이 16GB 이상이면 Code Llama 13B(HumanEval 74%, VRAM 8.5GB)로 품질을 더 높일 수 있습니다.',
-            },
-            {
-              q: 'Cursor는 로컬 LLM을 네이티브로 지원합니까?',
-              a: '예. Cursor는 사용자 지정 OpenAI 호환 엔드포인트를 지원합니다. 기본 URL을 http://localhost:11434/v1로 설정하고 아무 API 키나 입력하십시오(Ollama는 인증이 필요하지 않습니다). 모델 드롭다운에서 Ollama 모델을 선택하면 Cursor가 요청을 로컬 모델로 라우팅합니다.',
-            },
-            {
-              q: '사용 가능한 로컬 코드 자동 완성을 위한 최소 VRAM은 얼마입니까?',
-              a: 'Q4_K_M 양자화된 7B 모델(약 4.5GB)로 사용 가능한 자동 완성을 하려면 최소 8GB의 VRAM이 필요합니다. 8GB만 있으면 여유가 거의 없습니다. Qwen2.5-Coder 7B 또는 Code Llama 7B를 편안하게 사용하려면 12GB 이상을 권장합니다.',
-            },
-            {
-              q: 'VS Code에서 Continue.dev를 설정하는 방법은 무엇입니까?',
-              a: 'VS Code 마켓플레이스에서 Continue 확장을 설치한 다음 Ollama를 사용하도록 설정하십시오. Continue 사이드바를 열고 모델 선택기를 클릭하여 공급자로 "Ollama"를 선택하고, 모델(예: qwen2.5-coder:7b)을 선택한 후 저장하십시오. Continue는 localhost:11434의 Ollama에 자동으로 연결됩니다.',
-            },
-            {
-              q: 'VS Code에서 코드 리뷰와 채팅에 로컬 LLM을 사용할 수 있습니까?',
-              a: '예. Continue.dev는 탭 자동 완성과 인라인 채팅 모드를 모두 제공합니다. 에디터에서 코드를 선택하고 Cmd/Ctrl+I를 누른 다음 질문이나 지시를 입력하십시오. 로컬 모델이 에디터 컨텍스트 내에서 응답합니다. 이는 코드 리뷰, 리팩터링 제안, 설명 요청에 사용할 수 있습니다.',
-            },
-            {
-              q: 'VS Code를 열 때 Ollama가 실행 중이 아니면 어떻게 됩니까?',
-              a: 'Continue.dev는 연결 오류를 표시하며 자동 완성이 나타나지 않습니다. VS Code를 열기 전에 터미널에서 `ollama serve`로 Ollama를 시작하십시오. macOS에서는 Ollama 메뉴 바 설정에서 로그인 시 자동 시작하도록 설정할 수 있습니다.',
-            },
-            {
-              q: '로컬 코드 자동 완성이 클라우드보다 빠릅니까?',
-              a: '그렇지 않습니다. 클라우드 자동 완성(GitHub Copilot)은 최적화된 서버 덕분에 더 빠릅니다. 로컬 자동 완성은 지연 시간이 더 길지만 비용이 없고 개인 정보 보호 위험도 없습니다.',
-            },
-            {
-              q: '다른 IDE(PyCharm, Neovim)에서도 로컬 자동 완성을 사용할 수 있습니까?',
-              a: '가능합니다. 단, 설정 방법이 다릅니다. PyCharm에는 Ollama 플러그인이 있습니다. Neovim의 경우 cmp-ollama(자동 완성 플러그인)를 사용하십시오. 각 IDE 커뮤니티에서 통합 방법을 확인하십시오.',
-            },
-            {
-              q: 'Continue나 Cursor에서 클라우드 모델을 사용할 수 있습니까?',
-              a: '가능합니다. Continue를 OpenAI, Claude 또는 Gemini와 함께 사용하도록 설정할 수 있습니다. 빠른 작업에는 로컬, 복잡한 코드에는 클라우드를 혼합하여 사용할 수도 있습니다.',
-            },
-            {
-              q: '로컬 코드 자동 완성은 오프라인에서 작동합니까?',
-              a: '예. Ollama에서 모델을 이미 pull한 경우 자동 완성은 완전히 오프라인으로 동작합니다.',
-            },
-            { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
-          ],
-        },
-        relatedReading: {
-          id: 'related-reading',
-          title: '관련 자료',
-          items: [
-            '[로컬 LLM용 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) -- 로컬 LLM을 지원하는 Cursor, Continue.dev, Cody, Tabnine, Windsurf의 종합 비교.',
-            '[로컬 LLM 개발자 스택](/ko/local-llms/local-llm-developer-stack) -- IDE 통합을 넘어 API 서버 설정 및 프로덕션 모니터링을 포함한 완전한 스택.',
-            '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 코드 자동 완성을 위한 Ollama 설정.',
-            '[코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- 상세한 코딩 모델 벤치마크.',
-            '[Ollama vs LM Studio](/ko/local-llms/ollama-vs-lm-studio) -- 어떤 도구를 사용해야 하는지.',
-            '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 코드 자동 완성 API.',
-          ],
-        },
-        sources: {
-          id: 'sources',
-          title: '출처',
-          items: [
-            'Continue.dev -- continue.dev',
-            'Cursor Editor -- cursor.sh',
-            'Continue GitHub -- github.com/continuedev/continue',
-            'Qwen3-Coder -- github.com/QwenLM/Qwen3-Coder',
-            'IDE 통합은 절반에 불과합니다. 코드 생성을 위한 효과적인 프롬프트 작성은 일반 대화와 다른 마인드셋이 필요합니다. 개발자를 위한 프롬프트 엔지니어링을 알아보십시오: [best prompt engineering IDEs](https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-ides)에서 도구와 기법을 비교합니다.',
-          ],
-        },
+    freshness_tier: 'annual',
+    theme: 'Tools & Interfaces',
+    title: 'VS Code와 Cursor(현 Grok Build)에서 로컬 LLM 쓰기: 설정 가이드',
+    seoTitle: 'VS Code와 Cursor에서 로컬 LLM 사용하기: 2026 설정 가이드',
+    intro: 'VS Code에서 로컬 환경을 만들려면 채팅과 에이전트 작업에는 [Cline](https://docs.cline.bot/running-models-locally/overview)(Apache 2.0)을 Ollama 또는 LM Studio와 함께, Tab 자동 완성에는 [llama.vscode](https://github.com/ggml-org/llama.vscode)를 사용하십시오. Continue.dev는 개발이 중단되었습니다. 저장소는 읽기 전용이며 마지막 버전은 2026년 6월 19일의 v2.0.0입니다. Cursor는 2026년 11월 30일 [Grok Build로 이름이 바뀌었고](https://grok.com/news/cursor-is-now-grok-build), Tab 완성과 요청 경로는 Grok Build 서버에 있습니다. 이 가이드는 설정, 모델 크기, 하드웨어를 다룹니다.',
+    metaDescription: 'Cline과 llama.vscode로 VS Code에서 로컬 LLM 실행: 설정 방법, 모델 크기, 하드웨어, Grok Build(구 Cursor)가 로컬에서 할 수 있는 것과 없는 것.',
+    publishDate: '2026-04-04',
+    leadAnswerBlock: '**VS Code에서는 Cline과 Ollama가 로컬 채팅과 에이전트 작업을 맡고, llama.vscode가 로컬 Tab 완성을 더합니다. Grok Build(구 Cursor)는 로컬 모델 설정 방법을 안내하지 않습니다.**',
+    audience: 'Ollama 또는 LM Studio에 익숙하며 로컬 LLM 워크플로를 최적화하려는 개발자',
+    readTime: '10분 분량',
+    educationalLevel: 'Intermediate',
+    primaryTerm: '로컬 코드 자동 완성',
+    toc: [
+      {
+        label: '핵심 요약',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'VS Code + Cline',
+        anchor: '#vscode-continue',
+      },
+      {
+        label: 'Grok Build(구 Cursor)',
+        anchor: '#cursor-editor',
+      },
+      {
+        label: '코드용 모델',
+        anchor: '#best-models',
+      },
+      {
+        label: '하드웨어와 메모리',
+        anchor: '#performance',
+      },
+      {
+        label: 'llama.vscode로 Tab 완성',
+        anchor: '#advanced',
+      },
+      {
+        label: '흔한 실수',
+        anchor: '#common-mistakes',
+      },
+      {
+        label: '자주 묻는 질문',
+        anchor: '#faq',
+      },
+      {
+        label: '관련 글',
+        anchor: '#related-reading',
+      },
+      {
+        label: '출처',
+        anchor: '#sources',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'key-takeaways',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'VS Code에서는 Cline(채팅·에이전트)과 llama.vscode(Tab 완성)로 로컬 모델을 실행할 수 있으며, 구 Cursor인 Grok Build는 로컬 선택지가 아닙니다.',
+          },
+          {
+            type: 'plain-terms',
+            text: '코드를 클라우드 AI 서비스로 보내는 대신 모델을 내 컴퓨터에서 실행합니다. Cline은 승인을 받아 파일을 읽고 수정하는 무료 확장이고, llama.vscode는 입력 중에 코드를 제안합니다.',
+          },
+        ],
+        items: [
+          'Cline은 Ollama(포트 11434) 또는 LM Studio(포트 1234)에 연결합니다. 에이전트이며 Tab 완성이 아닙니다.',
+          'llama.vscode는 llama.cpp를 통해 로컬 Tab 완성을 제공합니다.',
+          'Cursor는 이제 Grok Build입니다. 개인 API 키는 채팅 모델에서만 동작하고 Tab 완성은 내장 모델을 계속 사용합니다([문서](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          'Continue.dev는 읽기 전용이며 버그 수정이나 보안 업데이트가 없습니다.',
+          '메모리에 맞춰 모델 크기를 고르십시오. 큰 모델일수록 VRAM이나 RAM이 더 필요합니다.',
+        ],
+      },
+      vscodeContinue: {
+        id: 'vscode-continue',
+        title: 'VS Code에서 Cline과 Ollama를 어떻게 설정합니까?',
+        content: 'Cline은 오픈 소스 코딩 에이전트이며 [로컬 모델 문서](https://docs.cline.bot/running-models-locally/overview)에서 Ollama와 LM Studio를 설명합니다. **Cline은 2026년 12월 16일 [Replit에 합류했습니다](https://cline.bot/announcement).** 신규 계정 가입은 중단되었고, 기존 Cline 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며, 소스 코드는 Apache 2.0으로 계속 제공됩니다.',
+        codeBlock: '# 1. ollama.com에서 Ollama를 설치하고 코드 모델을 내려받기\nollama pull qwen2.5-coder:7b\n\n# 2. VS Code 마켓플레이스에서 Cline 확장 설치\n\n# 3. Cline 설정을 열고 Ollama 제공자 선택\n#    기본 URL: http://localhost:11434\n#    모델: qwen2.5-coder:7b\n\n# 4. Settings → Features: "Use Compact Prompt" 켜기',
+        codeLanguage: 'bash',
+      },
+      cursor: {
+        id: 'cursor-editor',
+        title: 'Grok Build(구 Cursor)는 로컬 모델을 쓸 수 있습니까?',
+        content: [
+          '**Grok Build는 이전에 Cursor라 불리던 편집기이며 [2026년 11월 30일에 이름이 바뀌었습니다](https://grok.com/news/cursor-is-now-grok-build).** 로컬 모델 설정 방법은 안내되어 있지 않습니다.',
+          '[API 키 문서](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)에 따르면 개인 키는 채팅 모델에서만 동작하고, Tab 완성은 내장 모델을 계속 사용하며, 모든 요청은 프롬프트 구성을 위해 Grok Build 서버를 거칩니다.',
+          '요청을 보내는 주체가 그 서버이므로 내 컴퓨터의 `http://localhost:11434`에는 접근할 수 없습니다. 한 [사용자 가이드](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)는 공개 터널로 모델을 노출하는 방법을 설명합니다. 그렇게 해도 코드는 Grok Build 서버를 거치고 로컬 Tab 완성은 없으므로, 내 컴퓨터에만 있어야 하는 코드에는 이 방법을 쓰지 마십시오.',
+        ],
+      },
+      bestModels: {
+        id: 'best-models',
+        title: '코드에는 어떤 모델을 쓸 수 있습니까?',
+        columns: [
+          '모델',
+          '다운로드 크기',
+          '일반적 용도',
+        ],
+        rows: [
+          {
+            '모델': 'Qwen2.5-Coder 1.5B',
+            '다운로드 크기': '986 MB',
+            '일반적 용도': 'Tab 완성, 메모리가 아주 적을 때',
+          },
+          {
+            '모델': 'Qwen2.5-Coder 3B',
+            '다운로드 크기': '1.9 GB',
+            '일반적 용도': 'Tab 완성, VRAM 16 GB 미만',
+          },
+          {
+            '모델': 'Qwen2.5-Coder 7B',
+            '다운로드 크기': '4.7 GB',
+            '일반적 용도': '일반적인 출발점',
+          },
+          {
+            '모델': 'Qwen2.5-Coder 14B',
+            '다운로드 크기': '9.0 GB',
+            '일반적 용도': '더 높은 품질, 더 많은 메모리',
+          },
+          {
+            '모델': 'Code Llama 13B',
+            '다운로드 크기': '7.4 GB',
+            '일반적 용도': '오래된 범용 코드 모델',
+          },
+          {
+            '모델': 'DeepSeek-Coder 6.7B',
+            '다운로드 크기': '3.8 GB',
+            '일반적 용도': '오래된 코드 모델',
+          },
+        ],
+      },
+      performance: {
+        id: 'performance',
+        title: '어떤 하드웨어와 메모리가 필요합니까?',
+        content: [
+          '**사용 가능한 메모리에 맞춰 모델을 고르십시오.** 아래 VRAM 구간은 [llama.vscode README](https://github.com/ggml-org/llama.vscode)의 FIM(중간 채우기) 프리셋이며, RAM 구간은 [Cline 문서](https://docs.cline.bot/running-models-locally/overview)에서 가져왔습니다. 응답 시간은 하드웨어, 모델, 컨텍스트 길이에 따라 다르므로 의존하기 전에 직접 환경에서 확인하십시오.',
+        ],
+        columns: [
+          '메모리',
+          '권장 출발점',
+        ],
+        rows: [
+          {
+            '메모리': 'VRAM 8 GB 미만',
+            '권장 출발점': 'Qwen2.5-Coder 1.5B',
+          },
+          {
+            '메모리': 'VRAM 16 GB 미만',
+            '권장 출발점': 'Qwen2.5-Coder 3B',
+          },
+          {
+            '메모리': 'VRAM 16 GB 초과',
+            '권장 출발점': 'Qwen2.5-Coder 7B',
+          },
+          {
+            '메모리': 'VRAM 64 GB 초과',
+            '권장 출발점': 'Qwen 30B FIM 프리셋',
+          },
+          {
+            '메모리': 'RAM 16–32 GB (Cline)',
+            '권장 출발점': '소형 또는 양자화 모델',
+          },
+          {
+            '메모리': 'RAM 32–64 GB (Cline)',
+            '권장 출발점': '중간 크기 코드 모델',
+          },
+        ],
+      },
+      advanced: {
+        id: 'advanced',
+        title: 'llama.vscode로 로컬 Tab 완성을 어떻게 추가합니까?',
+        content: '[llama.vscode](https://github.com/ggml-org/llama.vscode)는 로컬 llama.cpp 서버에서 코드를 제안하는 ggml-org의 VS Code 확장입니다. `Tab`으로 제안을 수락합니다. 메뉴에서 클라우드 모델도 추가할 수 있으므로 코드가 내 컴퓨터에 남아야 한다면 로컬 환경을 선택하십시오.',
+        codeBlock: '# llama-vscode 확장을 설치한 다음 llama.cpp 설치\nbrew install llama.cpp      # macOS\nwinget install llama.cpp    # Windows\n\n# VRAM에 맞는 줄을 실행\nllama serve --fim-qwen-1.5b-default   # VRAM < 8 GB\nllama serve --fim-qwen-3b-default     # VRAM < 16 GB\nllama serve --fim-qwen-7b-default     # VRAM > 16 GB',
+        codeLanguage: 'bash',
+      },
+      commonMistakes: {
+        id: 'common-mistakes',
+        title: '로컬 코드 자동 완성의 자주 발생하는 실수',
+        items: [
+          '**Cline에서 Tab 완성을 기대하기.** Cline은 에이전트입니다. 입력 중 제안은 llama.vscode를 사용하십시오.',
+          '**메모리에 비해 너무 큰 모델 쓰기.** 편집기와 컨텍스트용 메모리를 남기고, 응답이 멈추면 한 단계 작은 모델로 바꾸십시오.',
+          '**개인 키를 받는다고 로컬 편집기라고 여기기.** 비공개 코드를 보내기 전에 요청 경로를 확인하십시오.',
+          '**검토 건너뛰기.** 에이전트가 제안한 변경은 승인 전에 모두 읽으십시오.',
+        ],
+      },
+      faqSection: {
+        id: 'faq',
+        title: 'VS Code 로컬 코딩에 관한 자주 묻는 질문',
+        faqs: [
+          {
+            q: 'Ollama로 로컬 코딩을 시작하기에 좋은 모델은 무엇입니까?',
+            a: 'Qwen2.5-Coder 7B가 일반적인 출발점이며 [Ollama 다운로드](https://ollama.com/library/qwen2.5-coder) 크기는 4.7 GB입니다. 메모리가 적으면 3B(1.9 GB)나 1.5B를 사용해 보십시오.',
+          },
+          {
+            q: 'Cursor(현 Grok Build)는 로컬 LLM을 기본 지원합니까?',
+            a: '로컬 모델 설정 방법은 안내되어 있지 않습니다. 개인 키는 채팅 모델에서만 동작하고 Tab 완성은 내장 모델을 쓰며 요청은 Grok Build 서버를 거칩니다([문서](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)).',
+          },
+          {
+            q: 'Cline은 Tab 완성을 제공합니까?',
+            a: 'Cline은 승인을 받아 파일을 수정하고 명령을 실행하는 에이전트이며 인라인 자동 완성이 아닙니다. 로컬 Tab 완성에는 llama.vscode를 사용하십시오.',
+          },
+          {
+            q: 'Cline을 로컬 모델로 어떻게 설정합니까?',
+            a: 'Ollama를 설치해 코드 모델을 내려받고, VS Code에 Cline 확장을 설치한 뒤 기본 URL http://localhost:11434의 Ollama 제공자를 선택하고 모델을 지정한 다음 Compact Prompt를 켭니다.',
+          },
+          {
+            q: 'Continue.dev를 계속 쓸 수 있습니까?',
+            a: '실행은 되지만 개발이 중단되었습니다. 마지막 버전은 2026년 6월 19일의 v2.0.0이고 저장소가 읽기 전용이라 수정이나 보안 업데이트가 없습니다.',
+          },
+          {
+            q: 'Cline이 Replit에 합류하면서 무엇이 달라졌습니까?',
+            a: '2026년 12월 16일부터 Cline 신규 계정 가입이 중단되었고, 기존 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며, 코드는 Apache 2.0으로 계속 제공됩니다.',
+          },
+          {
+            q: '로컬 코드 완성은 오프라인에서도 동작합니까?',
+            a: '내려받은 모델은 인터넷 연결 없이 응답할 수 있습니다. 설치한 각 확장의 클라우드 및 원격 측정 설정을 확인하십시오.',
+          },
+          {
+            q: '여기서 비교한 것보다 새로운 Qwen 모델이 있습니까?',
+            a: '있습니다. [공식 Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일에 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 전에 작성되었으며, PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.',
+          },
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '관련 자료',
+        items: [
+          '[로컬 LLM용 최고의 AI 코딩 어시스턴트](/ko/local-llms/best-ai-coding-assistant-local-llm) -- 로컬 LLM을 지원하는 코딩 도우미 비교.',
+          '[로컬 LLM 개발자 스택](/ko/local-llms/local-llm-developer-stack) -- IDE 통합을 넘어 API 서버 설정 및 프로덕션 모니터링을 포함한 완전한 스택.',
+          '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 코드 자동 완성을 위한 Ollama 설정.',
+          '[코딩용 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- 상세한 코딩 모델 벤치마크.',
+          '[Ollama vs LM Studio](/ko/local-llms/ollama-vs-lm-studio) -- 어떤 도구를 사용해야 하는지.',
+          '[로컬 LLM OpenAI 호환 API](/ko/local-llms/local-llm-openai-compatible-api) -- 코드 자동 완성 API.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[Cline: 모델을 로컬에서 실행하기](https://docs.cline.bot/running-models-locally/overview)',
+          '[Cline: Replit 합류](https://cline.bot/announcement)',
+          '[Grok: Cursor가 Grok Build가 됨](https://grok.com/news/cursor-is-now-grok-build)',
+          '[Grok Build: API 키 문서](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)',
+          '[llama.vscode 저장소 (ggml-org)](https://github.com/ggml-org/llama.vscode)',
+          '[Cursor에서 localhost를 기본 URL로 쓸 수 없는 이유 (사용자 가이드)](https://dev.to/orchidfiles/why-localhost-doesnt-work-as-openai-base-url-in-cursor-and-how-to-fix-it-589e)',
+          '[Ollama 라이브러리: qwen2.5-coder](https://ollama.com/library/qwen2.5-coder)',
+          '[Continue 저장소 (읽기 전용)](https://github.com/continuedev/continue)',
+          '[The New Stack: Cursor의 Continue 인수](https://thenewstack.io/cursor-acquires-continue-coding/)',
+          'IDE 통합은 절반에 불과합니다. 코드 생성을 위한 효과적인 프롬프트 작성은 일반 대화와 다른 마인드셋이 필요합니다. 개발자를 위한 프롬프트 엔지니어링을 알아보십시오: [best prompt engineering IDEs](https://www.promptquorum.com/prompt-engineering/best-prompt-engineering-ides)에서 도구와 기법을 비교합니다.',
+        ],
       },
     },
-  };
+  },
+}
