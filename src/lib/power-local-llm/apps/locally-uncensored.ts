@@ -46,8 +46,8 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/PurpleDoubleD/locally-uncensored/releases',
   reviewSlug: 'locally-uncensored-review', // dedicated PromptQuorum review
   pqReview: {
-    date: '2026-09-22',
-    version: '3.0.2',
+    date: '2026-12-26',
+    version: '3.1.9', // GitHub release 2026-12-23, checked 2026-12-26 (version check only)
     versionSourceUrl: 'https://github.com/PurpleDoubleD/locally-uncensored/releases',
   },
   founderReviewedDate: '2026-09-22',

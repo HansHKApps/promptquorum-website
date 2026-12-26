@@ -95,3 +95,4 @@ F0056 FIXED
 F0057 FIXED
 best-mac-for-local-ai-2026: DROPPED from the refresh test (HIGH finding F0020 fixed on a held page); src/data/holdout-lock.json does not exist in this worktree, so no void list was edited.
 Note: dateModified NOT moved on the half-2 pages (check:claims not completed). Full risk-checker NOT run. fastest-local-llms gamma slide deck (external) may still show old speed numbers.
+Packet 1 half 2 round 2: all open items from check.md fixed (F0020 ko, F0023/24/27 pictures + deck, F0028, F0032, F0047, F0049, NPU FAQ sentence, Locally Uncensored APK since v3.0.7 + tile version 3.1.9).

@@ -1275,7 +1275,7 @@ snippetBlocks: [
           '**Layla ist die anfängerfreundlichste Android-App für lokale LLMs — sie abstrahiert die Modellverwaltung hinter einem kuratierten Download-Ablauf, benötigt kein Terminal und präsentiert eine polierte Chat-Oberfläche ohne Inferenz-Einstellungen freizulegen.** Der Kompromiss ist eine kleinere Modellauswahl und reine CPU-Inferenz.',
         items: [
           '**Modellbibliothek:** Kuriert, kleinere Auswahl. Layla bietet ein verwaltetes Download-Erlebnis — wählen Sie ein Modell aus der In-App-Bibliothek und es wird automatisch heruntergeladen und konfiguriert. Der Import von benutzerdefinierten GGUF ist keine primäre Funktion.',
-          '**NPU-Nutzung:** Nur CPU-Pfad — weder GPU noch NPU. Dies macht Layla die langsamste der sechs auf Snapdragon 8 Elite (~14 Token/Sek. für Phi-4 Mini), aber konsistent über alle Android-Chipsets.',
+          '**NPU-Nutzung:** Nur CPU-Pfad — weder GPU noch NPU. Damit liegt Layla auf dem Snapdragon 8 Elite hinter den GPU-Apps (~14 Token/Sek. für Phi-4 Mini), aber vor Private AI und Ollama; der Wert ist über alle Android-Chipsets konsistent.',
           '**UI-Qualität:** Höchste der sechs Apps für Erstnutzer. Chat-fokussierte Oberfläche mit klarer Gesprächsverwaltung, keine Einstellungen-Überflutung und glattes Modell-Switching.',
           '**Android Share Sheet:** Unterstützt — Layla kann Text von anderen Apps via Android Share Sheet empfangen, was es zu einer von zwei Apps in diesem Leitfaden macht, die sich in den Standard-Android-Sharing-Workflow integrieren.',
           '**Offline-Zuverlässigkeit:** Gut. Vollständig offline nach Modelldownload. Weniger anfällig für Hintergrund-Kills, da es keinen lokalen Server-Prozess läuft (anders als Ollama via Termux).',
@@ -1749,7 +1749,7 @@ snippetBlocks: [
           },
           {
             q: 'Kann ich lokale KI auf einem Samsung Galaxy S22 betreiben?',
-            a: 'Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B arbeiten bei ~8–16 Token/Sek. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. Das Demo-APK von MLC ist für den Snapdragon 8 Gen 2 gebaut; MLC Chat ist auf dem Snapdragon 8 Gen 1 daher nicht verifiziert.',
+            a: 'Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B arbeiten bei ~8–12 Token/Sek. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. Das Demo-APK von MLC ist für den Snapdragon 8 Gen 2 gebaut; MLC Chat ist auf dem Snapdragon 8 Gen 1 daher nicht verifiziert.',
           },
           {
             q: 'Benötige ich Root mein Telefon für lokale KI?',
@@ -2678,7 +2678,7 @@ snippetBlocks: [
           },
           {
             q: 'Ces applications utilisent-elles le NPU Snapdragon ?',
-            a: 'Non. Aucune des six applications n’utilise le NPU ici. MLC Chat s’exécute sur le GPU mobile (selon la documentation Android de MLC), Maid et PocketPal AI utilisent le GPU Vulkan ou le CPU, les autres le CPU. Les cinq autres applications utilisent CPU ou GPU Vulkan. ',
+            a: 'Non. Aucune des six applications n’utilise le NPU ici. MLC Chat s’exécute sur le GPU mobile (selon la documentation Android de MLC), Maid et PocketPal AI utilisent le GPU Vulkan ou le CPU, les autres le CPU. ',
           },
           {
             q: 'Puis-je exécuter l\'IA locale sur un Samsung Galaxy S22 ?',
@@ -3592,7 +3592,7 @@ snippetBlocks: [
           },
           {
             q: 'これらのアプリは Snapdragon NPU を利用しますか?',
-            a: 'いいえ。ここで扱う6つのアプリはどれも NPU を使いません。MLC Chat はモバイル GPU で実行し（MLC の Android ドキュメントによる）、Maid と PocketPal AI は Vulkan GPU か CPU、残りは CPU を使います。他の 5 つのアプリは CPU または Vulkan GPU を使用。',
+            a: 'いいえ。ここで扱う6つのアプリはどれも NPU を使いません。MLC Chat はモバイル GPU で実行し（MLC の Android ドキュメントによる）、Maid と PocketPal AI は Vulkan GPU か CPU、残りは CPU を使います。',
           },
           {
             q: 'Samsung Galaxy S22 上でローカル AI を実行できますか?',
@@ -4523,11 +4523,11 @@ snippetBlocks: [
           },
           {
             q: '这些应用会使用 Snapdragon NPU 吗？',
-            a: '不使用。这里的6款应用都不使用 NPU。MLC Chat 在移动 GPU 上运行（据 MLC 安卓文档），Maid 和 PocketPal AI 使用 Vulkan GPU 或 CPU，其余使用 CPU。其他5款应用使用 CPU 或 Vulkan GPU。',
+            a: '不使用。这里的6款应用都不使用 NPU。MLC Chat 在移动 GPU 上运行（据 MLC 安卓文档），Maid 和 PocketPal AI 使用 Vulkan GPU 或 CPU，其余使用 CPU。',
           },
           {
             q: '我能在 Samsung Galaxy S22 上运行本地AI吗？',
-            a: '可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 可达约8–16 token/秒。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC 的演示 APK 是为 Snapdragon 8 Gen 2 构建的，因此 MLC Chat 在 Snapdragon 8 Gen 1 上未经验证。',
+            a: '可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 可达约8–12 token/秒。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC 的演示 APK 是为 Snapdragon 8 Gen 2 构建的，因此 MLC Chat 在 Snapdragon 8 Gen 1 上未经验证。',
           },
           {
             q: '运行本地AI需要给手机 root 吗？',
@@ -5433,7 +5433,7 @@ snippetBlocks: [
           },
           {
             q: '¿Estas apps usan el NPU de Snapdragon?',
-            a: 'No. Aquí ninguna de las seis apps usa el NPU. MLC Chat se ejecuta en la GPU móvil (según la documentación de Android de MLC), Maid y PocketPal AI usan la GPU Vulkan o la CPU, y el resto la CPU. Las otras cinco apps usan CPU o GPU Vulkan.',
+            a: 'No. Aquí ninguna de las seis apps usa el NPU. MLC Chat se ejecuta en la GPU móvil (según la documentación de Android de MLC), Maid y PocketPal AI usan la GPU Vulkan o la CPU, y el resto la CPU.',
           },
           {
             q: '¿Puedo ejecutar IA local en un Samsung Galaxy S22?',
@@ -6343,7 +6343,7 @@ snippetBlocks: [
           },
           {
             q: 'Esses apps usam o NPU da Snapdragon?',
-            a: 'Não. Aqui nenhum dos seis apps usa o NPU. O MLC Chat roda na GPU móvel (segundo a documentação Android da MLC), Maid e PocketPal AI usam a GPU Vulkan ou a CPU, e os demais a CPU. Os outros cinco apps usam CPU ou GPU Vulkan.',
+            a: 'Não. Aqui nenhum dos seis apps usa o NPU. O MLC Chat roda na GPU móvel (segundo a documentação Android da MLC), Maid e PocketPal AI usam a GPU Vulkan ou a CPU, e os demais a CPU.',
           },
           {
             q: 'Posso executar IA local em um Samsung Galaxy S22?',
@@ -7253,7 +7253,7 @@ snippetBlocks: [
           },
           {
             q: 'هل تستخدم هذه التطبيقات NPU من Snapdragon؟',
-            a: 'لا. لا يستخدم أي من التطبيقات الستة هنا وحدة NPU. يعمل MLC Chat على GPU الهاتف (بحسب وثائق Android من MLC)، ويستخدم Maid وPocketPal AI وحدة GPU عبر Vulkan أو المعالج، والبقية المعالج. التطبيقات الخمسة الأخرى تستخدم CPU أو GPU Vulkan.',
+            a: 'لا. لا يستخدم أي من التطبيقات الستة هنا وحدة NPU. يعمل MLC Chat على GPU الهاتف (بحسب وثائق Android من MLC)، ويستخدم Maid وPocketPal AI وحدة GPU عبر Vulkan أو المعالج، والبقية المعالج.',
           },
           {
             q: 'هل أستطيع تشغيل ذكاء اصطناعي محلي على Samsung Galaxy S22؟',
@@ -8167,7 +8167,7 @@ snippetBlocks: [
           },
           {
             q: '이 앱들이 Snapdragon NPU를 사용합니까?',
-            a: '아니오. 여기서 다루는 6개 앱은 모두 NPU를 사용하지 않습니다. MLC Chat은 모바일 GPU에서 실행되고(MLC의 Android 문서 기준), Maid와 PocketPal AI는 Vulkan GPU 또는 CPU를, 나머지는 CPU를 사용합니다. 다른 5개 앱은 CPU 또는 GPU Vulkan을 사용합니다.',
+            a: '아니오. 여기서 다루는 6개 앱은 모두 NPU를 사용하지 않습니다. MLC Chat은 모바일 GPU에서 실행되고(MLC의 Android 문서 기준), Maid와 PocketPal AI는 Vulkan GPU 또는 CPU를, 나머지는 CPU를 사용합니다.',
           },
           {
             q: 'Samsung Galaxy S22에서 로컬 AI를 실행할 수 있습니까?',

@@ -5284,7 +5284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac Mini M6는 로컬 LLM에서 얼마나 빠릅니까?',
-            a: '한 건의 독립적인 실제 사용 테스트에서 Mac Mini M6는 LM Studio의 Gemma 3 4B에서 초당 약 53-54 토큰을 생성했으며, Mac Mini M5 Pro는 약 92-93 토큰이었고 첫 토큰까지의 시간은 둘 다 0.5초 미만이었습니다. 토큰 생성은 메모리 대역폭(32GB의 M6는 170GB/s, M5 Pro는 307GB/s)에 의해 제한되므로, 더 큰 모델에서는 M6가 눈에 띄게 느릴 것으로 예상되며, 32GB 한계로 30B와 70B 모델은 제외됩니다. 두 Mac Mini 모두 70B 독립 측정치는 찾지 못했습니다.',
+            a: '한 건의 독립적인 실제 사용 테스트에서 Mac Mini M6는 LM Studio의 Gemma 3 4B에서 초당 약 53-54 토큰을 생성했으며, Mac Mini M5 Pro는 약 92-93 토큰이었고 첫 토큰까지의 시간은 둘 다 0.5초 미만이었습니다. 토큰 생성은 메모리 대역폭(32GB의 M6는 170GB/s, M5 Pro는 307GB/s)에 의해 제한되므로, 더 큰 모델에서는 M6가 눈에 띄게 느릴 것으로 예상되며, 32GB 한계로 70B 모델은 제외되고, 30B-34B는 짧은 컨텍스트에서 아주 빠듯합니다. 두 Mac Mini 모두 70B 독립 측정치는 찾지 못했습니다.',
           },
           {
             q: '로컬 AI용 Mac Studio의 좋은 대안은 무엇입니까?',

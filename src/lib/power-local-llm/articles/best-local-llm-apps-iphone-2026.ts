@@ -2189,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI：LM Studio製の無料MLXアプリ',
         content:
-          '**Locally AIは、LM Studioチームが開発する（掲載上はElement Labs Inc名義）無料のチャットアプリ（掲載情報ではデータ収集なしとされています）で、llama.cppではなくApple独自のMLXフレームワークを基盤としています。** Appleのオンデバイスファウンデーションモデルをチャットインターフェースとして提供する、このガイドで唯一のアプリです。詳しいレビュー：[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)。',
+          '**Locally AIは、LM Studioチームが開発する（掲載上はElement Labs Inc名義）無料のチャットアプリ（掲載情報ではデータ収集なしとされています）で、llama.cppではなくApple独自のMLXフレームワークを基盤としています。** Appleのオンデバイスファウンデーションモデルをチャットインターフェースとして提供する、比較した6つのアプリの中で唯一のアプリです。詳しいレビュー：[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)。',
         items: [
           '**概要：** Apple MLXで推論を行うiOS/iPadOS/macOSアプリ。デスクトップ版LM Studioの開発チームが手がけています。',
           '**インストール：** App Store → "Locally AI"。無料、アプリ内課金の記載なし、アカウント不要（掲載情報による）、オフラインで動作します。',
@@ -2672,7 +2672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '6 GB RAMの旧世代iPhoneでは、2026年においてQwen3 1.7BやSmolLM 2 1.7B（HuggingFace）が妥当な選択です。同じサイズクラスの新しい選択肢として、Qwen3.5 2BとGemma 4 E2Bがあります。これほど小さいモデルは短い回答（1〜3段落）は一貫して生成できますが、複数ステップの推論は苦手です。6 GB iPhoneにPhi-4 Miniをインストールしないでください。名目上は収まりますが、他のアプリがメモリを必要とするとiOSがアプリを強制終了します。表の速度の数値は、Phi-4 Mini、Llama 3.2 3B、Qwen3 1.7Bについて丸めた目安の範囲で、アプリのバージョンや検証日には紐づいていません。Gemma 4とQwen3.5の数値はここにはありません。AppleのiPhone製品ページにはRAMの記載がありません。ここで挙げたRAMの数値は広く報じられている仕様で、18 Proの約12 GBは報道に基づく数値です。',
+            text: '6 GB RAMの旧世代iPhoneでは、2026年においてQwen3 1.7BやSmolLM 2 1.7B（HuggingFace）が妥当な選択です。同じサイズクラスの新しい選択肢として、Qwen3.5 2Bがあります。これほど小さいモデルは短い回答（1〜3段落）は一貫して生成できますが、複数ステップの推論は苦手です。6 GB iPhoneにPhi-4 Miniをインストールしないでください。名目上は収まりますが、他のアプリがメモリを必要とするとiOSがアプリを強制終了します。表の速度の数値は、Phi-4 Mini、Llama 3.2 3B、Qwen3 1.7Bについて丸めた目安の範囲で、アプリのバージョンや検証日には紐づいていません。Gemma 4とQwen3.5の数値はここにはありません。AppleのiPhone製品ページにはRAMの記載がありません。ここで挙げたRAMの数値は広く報じられている仕様で、18 Proの約12 GBは報道に基づく数値です。',
           },
         ],
       },
@@ -5983,7 +5983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: LM Studio의 무료 MLX 앱',
         content:
-          '**Locally AI는 LM Studio 팀이 개발한 (Element Labs Inc 명의로 등록) 무료 채팅 앱(목록에 따르면 데이터를 수집하지 않음)으로, llama.cpp 대신 Apple 자체의 MLX 프레임워크를 기반으로 합니다.** Apple의 기기 내 파운데이션 모델을 채팅 인터페이스로 노출하는 이 가이드의 유일한 앱입니다. 전체 리뷰: [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review).',
+          '**Locally AI는 LM Studio 팀이 개발한 (Element Labs Inc 명의로 등록) 무료 채팅 앱(목록에 따르면 데이터를 수집하지 않음)으로, llama.cpp 대신 Apple 자체의 MLX 프레임워크를 기반으로 합니다.** Apple의 기기 내 파운데이션 모델을 채팅 인터페이스로 노출하는 비교한 여섯 앱 가운데 유일한 앱입니다. 전체 리뷰: [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review).',
         items: [
           '**무엇인가:** 추론에 Apple MLX를 사용하는 iOS/iPadOS/macOS 앱으로, 데스크톱 LM Studio 앱을 만든 팀이 개발합니다.',
           '**설치:** App Store → "Locally AI". 무료, 인앱 구매 없음(목록 기준), 계정 불필요(목록 기준), 오프라인 실행.',
@@ -6934,7 +6934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: app MLX gratuito da LM Studio',
         content:
-          '**O Locally AI é um app de chat gratuito (a ficha diz que não coleta dados), desenvolvido pela equipe da LM Studio (listado em nome da Element Labs Inc) e construído sobre o framework MLX da própria Apple, em vez de llama.cpp.** É o único app aqui que expõe o modelo de base no dispositivo da Apple como interface de chat. Análise completa: [Análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
+          '**O Locally AI é um app de chat gratuito (a ficha diz que não coleta dados), desenvolvido pela equipe da LM Studio (listado em nome da Element Labs Inc) e construído sobre o framework MLX da própria Apple, em vez de llama.cpp.** Entre os seis apps comparados, é o único que expõe o modelo de base no dispositivo da Apple como interface de chat. Análise completa: [Análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
         items: [
           '**O que é:** um app iOS/iPadOS/macOS que usa o Apple MLX para a inferência, desenvolvido pela equipe por trás do app de desktop LM Studio.',
           '**Instalação:** App Store → "Locally AI". Grátis, sem compras dentro do app listadas, sem conta (segundo a ficha), funciona offline.',
@@ -6947,7 +6947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'O Locally AI é o único app deste guia que consegue colocar o próprio modelo de base no dispositivo da Apple atrás de uma janela de chat comum — útil para testar o que o modelo do Apple Intelligence faz sem procurar nos menus das Ferramentas de Escrita. Para a flexibilidade de modelos de terceiros em GGUF, o PocketPal AI ainda tem o catálogo maior.',
+            text: 'Entre os seis apps comparados, o Locally AI é o único que consegue colocar o próprio modelo de base no dispositivo da Apple atrás de uma janela de chat comum — útil para testar o que o modelo do Apple Intelligence faz sem procurar nos menus das Ferramentas de Escrita. Para a flexibilidade de modelos de terceiros em GGUF, o PocketPal AI ainda tem o catálogo maior.',
           },
         ],
       },
