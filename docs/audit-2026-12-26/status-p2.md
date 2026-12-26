@@ -99,3 +99,9 @@ F0153 FIXED
 F0154 FIXED
 F0155 FIXED
 F0156 FIXED
+F0157 FIXED
+F0158 FIXED
+F0159 FIXED (two dated community reports from the project benchmarks file, labelled as not ours)
+F0160 FIXED (seoTitle changed, 9 langs)
+F0161 FIXED
+F0162 FIXED (2,023 replaced by 1,766 open issues without PRs, GitHub API 2026-12-26)

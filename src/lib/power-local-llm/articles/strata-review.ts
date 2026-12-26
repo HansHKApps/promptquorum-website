@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-en.webp',
     title: 'Strata Review: A 125B-Parameter Open Model on a Gaming PC',
-    seoTitle: "Before You Install Strata: the Windows App Is Unsigned",
+    seoTitle: "Strata Review: Check Before You Install",
     intro:
       "Strata is an MIT-licensed engine, desktop app and Terminal tool that runs large open models on your own computer by sharing the work between graphics memory, RAM and the SSD. This review reflects the project’s README, install, model and safety guides and the v0.2.42 release, as checked on 24 December 2026.",
     metaDescription:
@@ -68,7 +68,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'How to Get Started', anchor: 'getting-started' },
       { label: 'Features Confirmed by the Sources', anchor: 'key-features' },
       { label: 'Model Sizes by Memory', anchor: 'model-sizes' },
-      { label: 'Speed: The Project\'s Numbers', anchor: 'speed' },
+      { label: "Speed: Community Reports", anchor: 'speed' },
       { label: 'Privacy and Network Use', anchor: 'privacy' },
       { label: 'Who Should Use It', anchor: 'who-should-use' },
       { label: 'What We Could Not Verify', anchor: 'who-should-not-use' },
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "Maintenance: the repository was created on 24 September 2026 and version 0.2.42 was released on 24 December 2026, so it is very active but only three months old; no stale-project warning applies.",
+          "Maintenance: the repository was created on 24 September 2026 and version 0.2.42 was released on 24 December 2026, so it is very active but only three months old.",
           'License: MIT for Strata itself; each model file carries its own licence.',
           'Cost: free, with no account; support is voluntary.',
           'Installers: the Windows installer is not code-signed yet, per the README.',
@@ -107,13 +107,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Before You Install Strata","content":"**Strata’s chats run through an agent that works with your files, so read its permission modes before the first chat.**","items":["What a quick install does not show: per the [safety notes](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), the default Manual mode reads files and runs look-only commands without asking, and the chat folder does not confine the agent.","Known limit: the [install guide](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) says macOS 15 reads prompts much more slowly on the Qwen engine, and Intel Arc has no desktop installer.","Be careful: the Windows installer is not code-signed, saved API keys for outside services are not encrypted, and the notes say there has been no outside security audit.","Alternatives: [Ollama](/power-local-llm/ollama-review), [KoboldCpp](/power-local-llm/koboldcpp-review) or [llama.cpp](/power-local-llm/llama-cpp-explained).","What this page adds: memory figures for each model family, limits per platform and the permission facts in one place."],"note":"Read on 24 December 2026; PromptQuorum has not installed or tested Strata."},
+      beforeYouInstall: {"id":"before-you-install","title":"Before You Install Strata","content":"**Strata’s chats run through an agent that works with your files, so read its permission modes before the first chat.**","items":["What a quick install does not show: per the [safety notes](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), the default Manual mode reads files and runs look-only commands without asking, and the chat folder does not confine the agent.","Known limit: the [install guide](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) says macOS 15 reads prompts much more slowly on the Qwen engine, and Intel Arc has no desktop installer.","Be careful: the Windows installer is not code-signed, saved API keys for outside services are not encrypted, and the notes say there has been no outside security audit.","Alternatives: [Ollama](/power-local-llm/ollama-review), [KoboldCpp](/power-local-llm/koboldcpp-review) or [llama.cpp](/power-local-llm/llama-cpp-explained)."],"note":"Read on 24 December 2026; PromptQuorum has not installed or tested Strata."},
       overview: {
         id: 'what-is-strata',
         title: 'What Is Strata?',
         content: [
   "**Strata is an inference engine, a desktop app and a Terminal client for running large open models locally.** It is published under the GitHub account Niko1221 and lists several model families, among them Qwen, DeepSeek, Mistral and Meta models.",
   "Per the README, one model pack places its parts on the graphics card, in RAM or on the SSD as needed, so a model can be larger than the graphics memory. The project explains the method in [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md), and the code lives at [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+  "**The 125B model in the title is Qwen3.8-Flash-Next.** [Qwen’s model card](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) gives 125B parameters with 6B active per token. The [model guide](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) lists 37.6 to 54.8 GB of RAM plus graphics memory for the four original packs (Q2_0 to IQ3_S), before what the operating system needs.",
 ],
       },
       getIt: {
@@ -232,9 +233,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: 'Speed: The Project\'s Numbers',
+        title: "Speed: Community Reports",
         content: [
-  "**We quote no speed figures: the README no longer prints speed tables.** The project collects results in its [community benchmarks](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); PromptQuorum has not reproduced any of them.",
+  "**The README no longer prints speed tables, so these are two user reports from the project’s [community benchmarks](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md), not our measurements.** Both run Qwen3.8-Flash-Next. A Radeon VII 16 GB reported 24.7 tokens per second of output at an 8,192-token context (4 December 2026). An RX 9070 XT 16 GB with 31.6 GB RAM, reading model parts from a SATA SSD, reported 80 to 133 tokens per second with a smaller Gyro-S pack, and 119 seconds to the first token on a 120K-token prompt (6 December 2026).",
 ],
       },
       privacy: {
@@ -266,7 +267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Hands-on quality and speed.** PromptQuorum did not run Strata, so answer quality, the speed figures and the claim of matching the full model are the project\'s.',
           '**Privacy and download checks.** The no-telemetry, offline and signed-update statements were not checked against the code or network traffic.',
-          "**Maturity.** The repository dates from 24 September 2026 and showed 2,023 open issues on 24 December 2026; support differs between NVIDIA, AMD, Intel Arc and Mac.",
+          "**Maturity.** The repository dates from 24 September 2026 and showed 1,766 open issues on 26 December 2026 (pull requests not counted); support differs between NVIDIA, AMD, Intel Arc and Mac.",
           "**Model choice.** The README lists its own set of model families and packs; check that the model you want is on it.",
         ],
       },
@@ -378,7 +379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-de.webp',
     title: 'Strata-Rezension: Ein Open-Modell mit 125B Parametern auf dem Gaming-PC',
-    seoTitle: "Vor der Strata-Installation: Windows-App ohne Signatur",
+    seoTitle: "Strata-Test: Vor der Installation prüfen",
     intro:
       "Strata ist eine unter MIT lizenzierte Engine, Desktop-App und Terminal-Anwendung, die große offene Modelle auf dem eigenen Rechner ausführt, indem sie die Arbeit auf Grafikspeicher, RAM und SSD verteilt. Dieser Test gibt README, Installations-, Modell- und Sicherheitsanleitung des Projekts sowie das Release v0.2.42 wieder, Stand 24. Dezember 2026.",
     metaDescription:
@@ -425,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'So gelingt der Einstieg', anchor: 'getting-started' },
       { label: 'Von den Quellen bestätigte Funktionen', anchor: 'key-features' },
       { label: 'Modellgrößen nach Speicher', anchor: 'model-sizes' },
-      { label: 'Geschwindigkeit: Die Zahlen des Projekts', anchor: 'speed' },
+      { label: "Geschwindigkeit: Berichte der Community", anchor: 'speed' },
       { label: 'Datenschutz und Netzwerknutzung', anchor: 'privacy' },
       { label: 'Für wen sich die App eignet', anchor: 'who-should-use' },
       { label: 'Was wir nicht überprüfen konnten', anchor: 'who-should-not-use' },
@@ -451,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "Pflege: Das Repository wurde am 24. September 2026 angelegt, und Version 0.2.42 erschien am 24. Dezember 2026; das Projekt ist also sehr aktiv, aber erst drei Monate alt. Eine Warnung vor einem veralteten Projekt gilt nicht.",
+          "Pflege: Das Repository wurde am 24. September 2026 angelegt, und Version 0.2.42 erschien am 24. Dezember 2026; das Projekt ist also sehr aktiv, aber erst drei Monate alt.",
           'Lizenz: MIT für Strata selbst; jede Modelldatei trägt ihre eigene Lizenz.',
           'Kosten: kostenlos und ohne Konto; Unterstützung ist freiwillig.',
           'Installer: Der Windows-Installer ist laut README noch nicht code-signiert.',
@@ -464,13 +465,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie Strata installieren","content":"**Die Chats in Strata laufen über einen Agenten, der mit Ihren Dateien arbeitet. Lesen Sie daher vor dem ersten Chat die Berechtigungsmodi.**","items":["Was die schnelle Installation nicht zeigt: Laut den [Sicherheitshinweisen](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) liest der Standardmodus Manual Dateien und führt reine Lesebefehle ohne Rückfrage aus; der Chat-Ordner begrenzt den Agenten nicht.","Bekannte Grenze: Laut [Installationsanleitung](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) liest die Qwen-Engine Prompts unter macOS 15 deutlich langsamer, und für Intel Arc gibt es keinen Desktop-Installer.","Vorsicht: Der Windows-Installer ist nicht code-signiert, gespeicherte API-Schlüssel für externe Dienste sind nicht verschlüsselt, und laut den Hinweisen gab es noch kein externes Sicherheitsaudit.","Alternativen: [Ollama](/de/power-local-llm/ollama-review), [KoboldCpp](/de/power-local-llm/koboldcpp-review) oder [llama.cpp](/de/power-local-llm/llama-cpp-explained).","Was diese Seite ergänzt: Speicherangaben je Modellfamilie, Grenzen je Plattform und die Fakten zu den Berechtigungen an einer Stelle."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat Strata nicht installiert oder getestet."},
+      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie Strata installieren","content":"**Die Chats in Strata laufen über einen Agenten, der mit Ihren Dateien arbeitet. Lesen Sie daher vor dem ersten Chat die Berechtigungsmodi.**","items":["Was die schnelle Installation nicht zeigt: Laut den [Sicherheitshinweisen](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) liest der Standardmodus Manual Dateien und führt reine Lesebefehle ohne Rückfrage aus; der Chat-Ordner begrenzt den Agenten nicht.","Bekannte Grenze: Laut [Installationsanleitung](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) liest die Qwen-Engine Prompts unter macOS 15 deutlich langsamer, und für Intel Arc gibt es keinen Desktop-Installer.","Vorsicht: Der Windows-Installer ist nicht code-signiert, gespeicherte API-Schlüssel für externe Dienste sind nicht verschlüsselt, und laut den Hinweisen gab es noch kein externes Sicherheitsaudit.","Alternativen: [Ollama](/de/power-local-llm/ollama-review), [KoboldCpp](/de/power-local-llm/koboldcpp-review) oder [llama.cpp](/de/power-local-llm/llama-cpp-explained)."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat Strata nicht installiert oder getestet."},
       overview: {
         id: 'what-is-strata',
         title: 'Was ist Strata?',
         content: [
   "**Strata ist eine Inferenz-Engine, eine Desktop-App und ein Terminal-Client, um große offene Modelle lokal auszuführen.** Veröffentlicht wird es unter dem GitHub-Konto Niko1221; es listet mehrere Modellfamilien, darunter Modelle von Qwen, DeepSeek, Mistral und Meta.",
   "Laut README verteilt ein Modellpaket seine Teile je nach Bedarf auf Grafikkarte, RAM oder SSD, sodass ein Modell größer sein kann als der Grafikspeicher. Das Projekt erklärt das Verfahren unter [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md); der Code liegt bei [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+  "**Das 125B-Modell aus dem Titel ist Qwen3.8-Flash-Next.** Laut [Modellkarte von Qwen](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) hat es 125 Milliarden Parameter, davon 6 Milliarden je Token aktiv. Die [Modellanleitung](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) nennt für die vier Originalpakete (Q2_0 bis IQ3_S) 37,6 bis 54,8 GB RAM plus Grafikspeicher, zusätzlich zum Bedarf des Betriebssystems.",
 ],
       },
       getIt: {
@@ -589,9 +591,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: 'Geschwindigkeit: Die Zahlen des Projekts',
+        title: "Geschwindigkeit: Berichte der Community",
         content: [
-  "**Wir nennen keine Geschwindigkeitswerte: Die README enthält keine Geschwindigkeitstabellen mehr.** Das Projekt sammelt Ergebnisse in seinen [Community-Benchmarks](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); PromptQuorum hat keine davon nachgemessen.",
+  "**Die README enthält keine Geschwindigkeitstabellen mehr. Die folgenden zwei Nutzerberichte stammen aus den [Community-Benchmarks](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) des Projekts und sind nicht unsere Messungen.** Beide nutzen Qwen3.8-Flash-Next. Eine Radeon VII mit 16 GB meldete 24,7 Tokens pro Sekunde Ausgabe bei 8.192 Tokens Kontext (4. Dezember 2026). Eine RX 9070 XT mit 16 GB und 31,6 GB RAM, die Modellteile von einer SATA-SSD liest, meldete mit dem kleineren Gyro-S-Paket 80 bis 133 Tokens pro Sekunde und 119 Sekunden bis zum ersten Token bei einem 120K-Prompt (6. Dezember 2026).",
 ],
       },
       privacy: {
@@ -623,7 +625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualität und Geschwindigkeit im Praxistest.** PromptQuorum hat Strata nicht ausgeführt; Antwortqualität, die Geschwindigkeitszahlen und die Aussage, dem vollständigen Modell zu entsprechen, stammen daher vom Projekt.',
           '**Datenschutz- und Download-Prüfungen.** Die Aussagen zu fehlender Telemetrie, Offline-Betrieb und signierten Updates wurden nicht anhand von Code oder Netzwerkverkehr geprüft.',
-          "**Reife.** Das Repository stammt vom 24. September 2026 und zeigte am 24. Dezember 2026 2.023 offene Issues; die Unterstützung unterscheidet sich zwischen NVIDIA, AMD, Intel Arc und Mac.",
+          "**Reife.** Das Repository stammt vom 24. September 2026 und zeigte am 26. Dezember 2026 1.766 offene Issues (ohne Pull Requests); die Unterstützung unterscheidet sich zwischen NVIDIA, AMD, Intel Arc und Mac.",
           "**Modellauswahl.** Die README listet eine eigene Auswahl an Modellfamilien und Paketen; prüfen Sie, ob Ihr Wunschmodell dabei ist.",
         ],
       },
@@ -703,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-es.webp',
     title: 'Reseña de Strata: un modelo abierto de 125B en un PC gamer',
-    seoTitle: "Antes de instalar Strata: app de Windows sin firma",
+    seoTitle: "Análisis de Strata: revisa esto antes de instalar",
     intro:
       "Strata es un motor, una aplicación de escritorio y una herramienta de terminal con licencia MIT que ejecuta grandes modelos abiertos en tu propio ordenador repartiendo el trabajo entre la memoria gráfica, la RAM y el SSD. Este análisis recoge el README, las guías de instalación, modelos y seguridad del proyecto y la versión v0.2.42, consultados el 24 de diciembre de 2026.",
     metaDescription:
@@ -750,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cómo empezar', anchor: 'getting-started' },
       { label: 'Funciones confirmadas por las fuentes', anchor: 'key-features' },
       { label: 'Tamaños de modelo según la memoria', anchor: 'model-sizes' },
-      { label: 'Velocidad: las cifras del proyecto', anchor: 'speed' },
+      { label: "Velocidad: informes de la comunidad", anchor: 'speed' },
       { label: 'Privacidad y uso de la red', anchor: 'privacy' },
       { label: 'Para quién es', anchor: 'who-should-use' },
       { label: 'Lo que no pudimos verificar', anchor: 'who-should-not-use' },
@@ -776,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "Mantenimiento: el repositorio se creó el 24 de septiembre de 2026 y la versión 0.2.42 salió el 24 de diciembre de 2026; el proyecto está muy activo pero solo tiene tres meses. No corresponde ningún aviso de proyecto abandonado.",
+          "Mantenimiento: el repositorio se creó el 24 de septiembre de 2026 y la versión 0.2.42 salió el 24 de diciembre de 2026; el proyecto está muy activo pero solo tiene tres meses.",
           'Licencia: MIT para Strata; cada archivo de modelo tiene su propia licencia.',
           'Coste: gratis y sin cuenta; el apoyo es voluntario.',
           'Instaladores: el instalador de Windows aún no está firmado con certificado de código, según el README.',
@@ -789,13 +791,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar Strata","content":"**Los chats de Strata usan un agente que trabaja con tus archivos, así que revisa sus modos de permiso antes del primer chat.**","items":["Lo que no muestra la instalación rápida: según las [notas de seguridad](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), el modo Manual, el predeterminado, lee archivos y ejecuta comandos de solo consulta sin preguntar, y la carpeta del chat no limita al agente.","Límite conocido: la [guía de instalación](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) dice que en macOS 15 el motor Qwen lee los prompts mucho más despacio, y que Intel Arc no tiene instalador de escritorio.","Cuidado: el instalador de Windows no está firmado, las claves de API guardadas para servicios externos no están cifradas y, según las notas, no ha habido auditoría de seguridad externa.","Alternativas: [Ollama](/es/power-local-llm/ollama-review), [KoboldCpp](/es/power-local-llm/koboldcpp-review) o [llama.cpp](/es/power-local-llm/llama-cpp-explained).","Lo que añade esta página: la memoria por familia de modelos, los límites por plataforma y los datos sobre permisos en un solo lugar."],"note":"Consultado el 24 de diciembre de 2026; PromptQuorum no ha instalado ni probado Strata."},
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar Strata","content":"**Los chats de Strata usan un agente que trabaja con tus archivos, así que revisa sus modos de permiso antes del primer chat.**","items":["Lo que no muestra la instalación rápida: según las [notas de seguridad](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), el modo Manual, el predeterminado, lee archivos y ejecuta comandos de solo consulta sin preguntar, y la carpeta del chat no limita al agente.","Límite conocido: la [guía de instalación](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) dice que en macOS 15 el motor Qwen lee los prompts mucho más despacio, y que Intel Arc no tiene instalador de escritorio.","Cuidado: el instalador de Windows no está firmado, las claves de API guardadas para servicios externos no están cifradas y, según las notas, no ha habido auditoría de seguridad externa.","Alternativas: [Ollama](/es/power-local-llm/ollama-review), [KoboldCpp](/es/power-local-llm/koboldcpp-review) o [llama.cpp](/es/power-local-llm/llama-cpp-explained)."],"note":"Consultado el 24 de diciembre de 2026; PromptQuorum no ha instalado ni probado Strata."},
       overview: {
         id: 'what-is-strata',
         title: '¿Qué es Strata?',
         content: [
   "**Strata es un motor de inferencia, una aplicación de escritorio y un cliente de terminal para ejecutar en local grandes modelos abiertos.** Se publica bajo la cuenta de GitHub Niko1221 e incluye varias familias de modelos, entre ellas modelos de Qwen, DeepSeek, Mistral y Meta.",
   "Según el README, un paquete de modelo coloca sus partes en la tarjeta gráfica, en la RAM o en el SSD según haga falta, así que un modelo puede ser mayor que la memoria gráfica. El proyecto explica el método en [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md) y el código está en [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+  "**El modelo de 125B del título es Qwen3.8-Flash-Next.** La [ficha del modelo de Qwen](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) indica 125.000 millones de parámetros, con 6.000 millones activos por token. La [guía de modelos](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) da entre 37,6 y 54,8 GB de RAM más memoria gráfica para los cuatro paquetes originales (Q2_0 a IQ3_S), sin contar lo que necesita el sistema operativo.",
 ],
       },
       getIt: {
@@ -914,9 +917,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: 'Velocidad: las cifras del proyecto',
+        title: "Velocidad: informes de la comunidad",
         content: [
-  "**No citamos cifras de velocidad: el README ya no publica tablas de velocidad.** El proyecto reúne resultados en sus [benchmarks de la comunidad](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); PromptQuorum no ha reproducido ninguno.",
+  "**El README ya no publica tablas de velocidad. Estos son dos informes de usuarios de los [benchmarks de la comunidad](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) del proyecto, no mediciones nuestras.** Ambos usan Qwen3.8-Flash-Next. Una Radeon VII de 16 GB registró 24,7 tokens por segundo de salida con un contexto de 8.192 tokens (4 de diciembre de 2026). Una RX 9070 XT de 16 GB con 31,6 GB de RAM, que lee partes del modelo desde un SSD SATA, registró de 80 a 133 tokens por segundo con el paquete Gyro-S, más pequeño, y 119 segundos hasta el primer token con un prompt de 120K (6 de diciembre de 2026).",
 ],
       },
       privacy: {
@@ -948,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Calidad y velocidad en la práctica.** PromptQuorum no ejecutó Strata, así que la calidad de las respuestas, las cifras de velocidad y la afirmación de igualar al modelo completo son del proyecto.',
           '**Comprobaciones de privacidad y descargas.** Las afirmaciones de ausencia de telemetría, funcionamiento sin conexión y actualizaciones firmadas no se contrastaron con el código ni con el tráfico de red.',
-          "**Madurez.** El repositorio es del 24 de septiembre de 2026 y tenía 2023 incidencias abiertas el 24 de diciembre de 2026; la compatibilidad difiere entre NVIDIA, AMD, Intel Arc y Mac.",
+          "**Madurez.** El repositorio es del 24 de septiembre de 2026 y el 26 de diciembre de 2026 tenía 1766 incidencias abiertas (sin contar pull requests); la compatibilidad difiere entre NVIDIA, AMD, Intel Arc y Mac.",
           "**Elección de modelos.** El README ofrece su propia selección de familias y paquetes; comprueba que esté el modelo que quieres.",
         ],
       },
@@ -1028,7 +1031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-fr.webp',
     title: 'Test de Strata : un modèle ouvert de 125B sur un PC de jeu',
-    seoTitle: "Avant d’installer Strata : appli Windows non signée",
+    seoTitle: "Test de Strata : à vérifier avant d’installer",
     intro:
       "Strata est un moteur, une application de bureau et un outil Terminal sous licence MIT qui fait tourner de grands modèles ouverts sur votre propre ordinateur en répartissant le travail entre la mémoire graphique, la RAM et le SSD. Ce test reprend le README, les guides d’installation, de modèles et de sécurité du projet ainsi que la version v0.2.42, consultés le 24 décembre 2026.",
     metaDescription:
@@ -1075,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Premiers pas', anchor: 'getting-started' },
       { label: 'Fonctions confirmées par les sources', anchor: 'key-features' },
       { label: 'Tailles de modèle selon la mémoire', anchor: 'model-sizes' },
-      { label: 'Vitesse : les chiffres du projet', anchor: 'speed' },
+      { label: "Vitesse : les retours de la communauté", anchor: 'speed' },
       { label: 'Confidentialité et usage du réseau', anchor: 'privacy' },
       { label: 'À qui il s’adresse', anchor: 'who-should-use' },
       { label: 'Ce que nous n’avons pas pu vérifier', anchor: 'who-should-not-use' },
@@ -1101,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "Maintenance : le dépôt a été créé le 24 septembre 2026 et la version 0.2.42 est sortie le 24 décembre 2026 ; le projet est donc très actif mais n’a que trois mois. Aucun avertissement de projet abandonné ne s’applique.",
+          "Maintenance : le dépôt a été créé le 24 septembre 2026 et la version 0.2.42 est sortie le 24 décembre 2026 ; le projet est donc très actif mais n’a que trois mois.",
           'Licence : MIT pour Strata lui-même ; chaque fichier de modèle a sa propre licence.',
           'Coût : gratuit, sans compte ; le soutien financier est volontaire.',
           'Installeurs : l’installeur Windows n’est pas encore signé, selon le README.',
@@ -1114,13 +1117,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer Strata","content":"**Les discussions de Strata passent par un agent qui travaille avec vos fichiers : lisez ses modes d’autorisation avant la première.**","items":["Ce que l’installation rapide ne montre pas : selon les [notes de sécurité](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), le mode Manual, par défaut, lit des fichiers et lance des commandes de simple consultation sans demander, et le dossier de discussion ne limite pas l’agent.","Limite connue : le [guide d’installation](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) indique que sous macOS 15 le moteur Qwen lit les prompts bien plus lentement, et qu’Intel Arc n’a pas d’installateur de bureau.","Prudence : l’installateur Windows n’est pas signé, les clés API enregistrées pour des services externes ne sont pas chiffrées et, selon ces notes, aucun audit de sécurité externe n’a eu lieu.","Alternatives : [Ollama](/fr/power-local-llm/ollama-review), [KoboldCpp](/fr/power-local-llm/koboldcpp-review) ou [llama.cpp](/fr/power-local-llm/llama-cpp-explained).","Ce que cette page apporte : la mémoire par famille de modèles, les limites par plateforme et les faits sur les autorisations au même endroit."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni installé ni testé Strata."},
+      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer Strata","content":"**Les discussions de Strata passent par un agent qui travaille avec vos fichiers : lisez ses modes d’autorisation avant la première.**","items":["Ce que l’installation rapide ne montre pas : selon les [notes de sécurité](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), le mode Manual, par défaut, lit des fichiers et lance des commandes de simple consultation sans demander, et le dossier de discussion ne limite pas l’agent.","Limite connue : le [guide d’installation](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) indique que sous macOS 15 le moteur Qwen lit les prompts bien plus lentement, et qu’Intel Arc n’a pas d’installateur de bureau.","Prudence : l’installateur Windows n’est pas signé, les clés API enregistrées pour des services externes ne sont pas chiffrées et, selon ces notes, aucun audit de sécurité externe n’a eu lieu.","Alternatives : [Ollama](/fr/power-local-llm/ollama-review), [KoboldCpp](/fr/power-local-llm/koboldcpp-review) ou [llama.cpp](/fr/power-local-llm/llama-cpp-explained)."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni installé ni testé Strata."},
       overview: {
         id: 'what-is-strata',
         title: 'Qu’est-ce que Strata ?',
         content: [
   "**Strata est un moteur d’inférence, une application de bureau et un client Terminal pour faire tourner localement de grands modèles ouverts.** Il est publié sous le compte GitHub Niko1221 et répertorie plusieurs familles de modèles, dont des modèles Qwen, DeepSeek, Mistral et Meta.",
   "D’après le README, un pack de modèle place ses parties sur la carte graphique, en RAM ou sur le SSD selon les besoins ; un modèle peut donc dépasser la mémoire graphique. Le projet explique la méthode dans [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md), et le code se trouve sur [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+  "**Le modèle 125B du titre est Qwen3.8-Flash-Next.** La [fiche du modèle de Qwen](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) indique 125 milliards de paramètres, dont 6 milliards actifs par token. Le [guide des modèles](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) donne de 37,6 à 54,8 Go de RAM plus mémoire graphique pour les quatre paquets d’origine (Q2_0 à IQ3_S), hors besoins du système.",
 ],
       },
       getIt: {
@@ -1239,9 +1243,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: 'Vitesse : les chiffres du projet',
+        title: "Vitesse : les retours de la communauté",
         content: [
-  "**Nous ne citons aucune vitesse : le README n’affiche plus de tableaux de vitesse.** Le projet rassemble des résultats dans ses [benchmarks communautaires](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) ; PromptQuorum n’en a reproduit aucun.",
+  "**Le README ne publie plus de tableaux de vitesse. Voici deux retours d’utilisateurs issus des [benchmarks communautaires](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) du projet, et non nos mesures.** Les deux utilisent Qwen3.8-Flash-Next. Une Radeon VII 16 Go a relevé 24,7 tokens par seconde en sortie avec un contexte de 8 192 tokens (4 décembre 2026). Une RX 9070 XT 16 Go avec 31,6 Go de RAM, qui lit des parties du modèle sur un SSD SATA, a relevé 80 à 133 tokens par seconde avec le paquet Gyro-S, plus petit, et 119 secondes avant le premier token sur un prompt de 120K (6 décembre 2026).",
 ],
       },
       privacy: {
@@ -1273,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualité et vitesse en pratique.** PromptQuorum n’a pas exécuté Strata ; la qualité des réponses, les chiffres de vitesse et l’affirmation d’égaler le modèle complet sont donc ceux du projet.',
           '**Confidentialité et téléchargements.** Les déclarations d’absence de télémétrie, de fonctionnement hors ligne et de mises à jour signées n’ont été vérifiées ni dans le code ni dans le trafic réseau.',
-          "**Maturité.** Le dépôt date du 24 septembre 2026 et comptait 2 023 tickets ouverts le 24 décembre 2026 ; la prise en charge diffère entre NVIDIA, AMD, Intel Arc et Mac.",
+          "**Maturité.** Le dépôt date du 24 septembre 2026 et comptait 1 766 tickets ouverts le 26 décembre 2026 (hors pull requests) ; la prise en charge diffère entre NVIDIA, AMD, Intel Arc et Mac.",
           "**Choix des modèles.** Le README propose sa propre sélection de familles et de packs ; vérifiez que le modèle voulu y figure.",
         ],
       },
@@ -1353,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ja.webp',
     title: 'Strataレビュー：ゲーミングPCで動く125Bパラメータのオープンモデル',
-    seoTitle: "Strata導入前に：Windows版は未署名です",
+    seoTitle: "Strataレビュー：導入前の確認点",
     intro:
       "Strataは、MITライセンスのエンジン、デスクトップアプリ、ターミナルツールです。処理をグラフィックスメモリ、RAM、SSDに分担させ、大規模なオープンモデルを自分のコンピュータで動かします。このレビューは、プロジェクトのREADME、インストール・モデル・安全性の各ガイド、v0.2.42リリースを2026年12月24日に確認した内容に基づきます。",
     metaDescription:
@@ -1400,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '始め方', anchor: 'getting-started' },
       { label: '情報源で確認できた機能', anchor: 'key-features' },
       { label: 'メモリ別のモデルサイズ', anchor: 'model-sizes' },
-      { label: '速度：プロジェクトの数値', anchor: 'speed' },
+      { label: "速度：コミュニティの報告", anchor: 'speed' },
       { label: 'プライバシーとネットワーク利用', anchor: 'privacy' },
       { label: '向いている人', anchor: 'who-should-use' },
       { label: '確認できなかった点', anchor: 'who-should-not-use' },
@@ -1426,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "メンテナンス：リポジトリは2026年9月24日に作成され、バージョン0.2.42は2026年12月24日に公開されました。非常に活発ですが、まだ3か月の新しいプロジェクトです。更新停止の警告には該当しません。",
+          "メンテナンス：リポジトリは2026年9月24日に作成され、バージョン0.2.42は2026年12月24日に公開されました。非常に活発ですが、まだ3か月の新しいプロジェクトです。",
           'ライセンス：Strata本体はMITで、各モデルファイルには個別のライセンスが付いています。',
           '費用：無料でアカウントも不要で、支援は任意です。',
           'インストーラー：READMEによれば、Windows用インストーラーにはまだコード署名がありません。',
@@ -1439,13 +1443,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Strataをインストールする前に","content":"**Strataのチャットはあなたのファイルを扱うエージェントを通るため、最初に使う前に権限モードを確認してください。**","items":["かんたん導入では分からないこと：[安全性の説明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)によると、既定のManualモードはファイルの読み取りと参照のみのコマンドを確認なしで実行し、チャットのフォルダーはエージェントの範囲を限定しません。","既知の制限：[インストールガイド](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)によると、macOS 15ではQwenエンジンのプロンプト読み込みが大幅に遅く、Intel Arc向けのデスクトップ版インストーラーはありません。","注意点：Windows版インストーラーは未署名で、外部サービス用に保存したAPIキーは暗号化されず、外部のセキュリティ監査はまだ受けていないと説明されています。","代替候補：[Ollama](/ja/power-local-llm/ollama-review)、[KoboldCpp](/ja/power-local-llm/koboldcpp-review)、[llama.cpp](/ja/power-local-llm/llama-cpp-explained)。","このページで分かること：モデルファミリー別のメモリ、プラットフォームごとの制限、権限に関する事実をまとめています。"],"note":"2026年12月24日に確認しました。PromptQuorumはStrataをインストール・テストしていません。"},
+      beforeYouInstall: {"id":"before-you-install","title":"Strataをインストールする前に","content":"**Strataのチャットはあなたのファイルを扱うエージェントを通るため、最初に使う前に権限モードを確認してください。**","items":["かんたん導入では分からないこと：[安全性の説明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)によると、既定のManualモードはファイルの読み取りと参照のみのコマンドを確認なしで実行し、チャットのフォルダーはエージェントの範囲を限定しません。","既知の制限：[インストールガイド](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)によると、macOS 15ではQwenエンジンのプロンプト読み込みが大幅に遅く、Intel Arc向けのデスクトップ版インストーラーはありません。","注意点：Windows版インストーラーは未署名で、外部サービス用に保存したAPIキーは暗号化されず、外部のセキュリティ監査はまだ受けていないと説明されています。","代替候補：[Ollama](/ja/power-local-llm/ollama-review)、[KoboldCpp](/ja/power-local-llm/koboldcpp-review)、[llama.cpp](/ja/power-local-llm/llama-cpp-explained)。"],"note":"2026年12月24日に確認しました。PromptQuorumはStrataをインストール・テストしていません。"},
       overview: {
         id: 'what-is-strata',
         title: 'Strataとは',
         content: [
   "**Strataは、大規模なオープンモデルをローカルで動かすための推論エンジン、デスクトップアプリ、ターミナルクライアントです。** GitHubアカウントNiko1221で公開され、Qwen、DeepSeek、Mistral、Metaのモデルなど複数のモデルファミリーを掲載しています。",
   "READMEによると、1つのモデルパックは必要に応じて各部分をグラフィックカード、RAM、SSDに配置するため、グラフィックスメモリより大きいモデルも扱えます。仕組みは[How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md)で説明されており、コードは[Niko1221/Strata](https://github.com/Niko1221/Strata)にあります。",
+  "**タイトルの125BモデルはQwen3.8-Flash-Nextです。**[Qwenのモデルカード](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)によると、パラメータは1,250億で、トークンごとに60億が動作します。[モデルガイド](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)は、元の4つのパック（Q2_0〜IQ3_S）にRAMとグラフィックスメモリの合計で37.6〜54.8 GBを挙げています。OSが使う分は別に必要です。",
 ],
       },
       getIt: {
@@ -1564,9 +1569,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: '速度：プロジェクトの数値',
+        title: "速度：コミュニティの報告",
         content: [
-  "**速度の数値は掲載しません。READMEに速度表がなくなったためです。** プロジェクトは結果を[コミュニティベンチマーク](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)にまとめていますが、PromptQuorumは再現していません。",
+  "**READMEは速度表を掲載しなくなりました。以下はプロジェクトの[コミュニティベンチマーク](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)にある利用者の報告2件で、当サイトの測定ではありません。**どちらもQwen3.8-Flash-Nextを使っています。Radeon VII 16 GBは、コンテキスト8,192トークンで出力が毎秒24.7トークンでした（2026年12月4日）。RX 9070 XT 16 GBとRAM 31.6 GBの構成では、モデルの一部をSATA SSDから読み込み、小型のGyro-Sパックで毎秒80〜133トークン、120Kトークンのプロンプトで最初のトークンまで119秒でした（2026年12月6日）。",
 ],
       },
       privacy: {
@@ -1598,7 +1603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**実際の品質と速度。** PromptQuorumはStrataを実行していないため、回答の質、速度の数値、フルモデルに並ぶという主張はプロジェクト側のものです。',
           '**プライバシーとダウンロードの検証。** テレメトリなし、オフライン動作、署名付き更新という説明は、コードやネットワーク通信と照合していません。',
-          "**成熟度。** リポジトリは2026年9月24日作成で、2026年12月24日時点の未解決Issueは2,023件でした。対応状況はNVIDIA、AMD、Intel Arc、Macで異なります。",
+          "**成熟度。** リポジトリは2026年9月24日作成で、2026年12月26日時点の未解決Issueは1,766件でした（プルリクエストを除く）。対応状況はNVIDIA、AMD、Intel Arc、Macで異なります。",
           "**モデルの選択肢。** READMEに掲載されたファミリーとパックが対象です。使いたいモデルがあるか確認してください。",
         ],
       },
@@ -1678,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-pt.webp',
     title: 'Análise do Strata: um modelo aberto de 125B parâmetros em um PC gamer',
-    seoTitle: "Antes de instalar o Strata: app do Windows sem assinatura",
+    seoTitle: "Análise do Strata: o que ver antes de instalar",
     intro:
       "O Strata é um motor, um aplicativo de desktop e uma ferramenta de terminal sob licença MIT que executa grandes modelos abertos no seu próprio computador, dividindo o trabalho entre a memória gráfica, a RAM e o SSD. Esta análise reflete o README, os guias de instalação, modelos e segurança do projeto e a versão v0.2.42, consultados em 24 de dezembro de 2026.",
     metaDescription:
@@ -1725,7 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Como começar', anchor: 'getting-started' },
       { label: 'Recursos confirmados pelas fontes', anchor: 'key-features' },
       { label: 'Tamanhos de modelo por memória', anchor: 'model-sizes' },
-      { label: 'Velocidade: os números do projeto', anchor: 'speed' },
+      { label: "Velocidade: relatos da comunidade", anchor: 'speed' },
       { label: 'Privacidade e uso da rede', anchor: 'privacy' },
       { label: 'Para quem serve', anchor: 'who-should-use' },
       { label: 'O que não conseguimos verificar', anchor: 'who-should-not-use' },
@@ -1751,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "Manutenção: o repositório foi criado em 24 de setembro de 2026 e a versão 0.2.42 saiu em 24 de dezembro de 2026; o projeto está muito ativo, mas tem apenas três meses. Nenhum aviso de projeto abandonado se aplica.",
+          "Manutenção: o repositório foi criado em 24 de setembro de 2026 e a versão 0.2.42 saiu em 24 de dezembro de 2026; o projeto está muito ativo, mas tem apenas três meses.",
           'Licença: MIT para o próprio Strata; cada arquivo de modelo traz a sua licença.',
           'Custo: gratuito, sem conta; o apoio é voluntário.',
           'Instaladores: o instalador do Windows ainda não tem assinatura de código, segundo o README.',
@@ -1764,13 +1769,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o Strata","content":"**As conversas do Strata passam por um agente que trabalha com seus arquivos, então veja os modos de permissão antes da primeira.**","items":["O que a instalação rápida não mostra: segundo as [notas de segurança](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), o modo Manual, o padrão, lê arquivos e executa comandos apenas de consulta sem perguntar, e a pasta da conversa não restringe o agente.","Limite conhecido: o [guia de instalação](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) diz que no macOS 15 o motor Qwen lê prompts bem mais devagar, e que o Intel Arc não tem instalador de desktop.","Cuidado: o instalador para Windows não é assinado, as chaves de API salvas para serviços externos não são criptografadas e, segundo as notas, não houve auditoria de segurança externa.","Alternativas: [Ollama](/pt/power-local-llm/ollama-review), [KoboldCpp](/pt/power-local-llm/koboldcpp-review) ou [llama.cpp](/pt/power-local-llm/llama-cpp-explained).","O que esta página acrescenta: a memória por família de modelos, os limites por plataforma e os fatos sobre permissões em um só lugar."],"note":"Consultado em 24 de dezembro de 2026; a PromptQuorum não instalou nem testou o Strata."},
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o Strata","content":"**As conversas do Strata passam por um agente que trabalha com seus arquivos, então veja os modos de permissão antes da primeira.**","items":["O que a instalação rápida não mostra: segundo as [notas de segurança](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), o modo Manual, o padrão, lê arquivos e executa comandos apenas de consulta sem perguntar, e a pasta da conversa não restringe o agente.","Limite conhecido: o [guia de instalação](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) diz que no macOS 15 o motor Qwen lê prompts bem mais devagar, e que o Intel Arc não tem instalador de desktop.","Cuidado: o instalador para Windows não é assinado, as chaves de API salvas para serviços externos não são criptografadas e, segundo as notas, não houve auditoria de segurança externa.","Alternativas: [Ollama](/pt/power-local-llm/ollama-review), [KoboldCpp](/pt/power-local-llm/koboldcpp-review) ou [llama.cpp](/pt/power-local-llm/llama-cpp-explained)."],"note":"Consultado em 24 de dezembro de 2026; a PromptQuorum não instalou nem testou o Strata."},
       overview: {
         id: 'what-is-strata',
         title: 'O que é o Strata?',
         content: [
   "**O Strata é um motor de inferência, um aplicativo de desktop e um cliente de terminal para rodar localmente grandes modelos abertos.** É publicado na conta do GitHub Niko1221 e lista várias famílias de modelos, entre elas modelos Qwen, DeepSeek, Mistral e Meta.",
   "Segundo o README, um pacote de modelo coloca suas partes na placa de vídeo, na RAM ou no SSD conforme necessário, então um modelo pode ser maior que a memória gráfica. O projeto explica o método em [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md), e o código está em [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+  "**O modelo de 125B do título é o Qwen3.8-Flash-Next.** O [cartão do modelo da Qwen](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) indica 125 bilhões de parâmetros, com 6 bilhões ativos por token. O [guia de modelos](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) lista de 37,6 a 54,8 GB de RAM mais memória gráfica para os quatro pacotes originais (Q2_0 a IQ3_S), fora o que o sistema operacional precisa.",
 ],
       },
       getIt: {
@@ -1889,9 +1895,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: 'Velocidade: os números do projeto',
+        title: "Velocidade: relatos da comunidade",
         content: [
-  "**Não citamos velocidades: o README não traz mais tabelas de velocidade.** O projeto reúne resultados nos [benchmarks da comunidade](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); a PromptQuorum não reproduziu nenhum deles.",
+  "**O README não publica mais tabelas de velocidade. Estes são dois relatos de usuários nos [benchmarks da comunidade](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) do projeto, não medições nossas.** Ambos usam o Qwen3.8-Flash-Next. Uma Radeon VII de 16 GB registrou 24,7 tokens por segundo de saída com contexto de 8.192 tokens (4 de dezembro de 2026). Uma RX 9070 XT de 16 GB com 31,6 GB de RAM, lendo partes do modelo de um SSD SATA, registrou de 80 a 133 tokens por segundo com o pacote menor Gyro-S, e 119 segundos até o primeiro token em um prompt de 120K (6 de dezembro de 2026).",
 ],
       },
       privacy: {
@@ -1923,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualidade e velocidade na prática.** A PromptQuorum não executou o Strata, então a qualidade das respostas, os números de velocidade e a afirmação de igualar o modelo completo são do projeto.',
           '**Verificações de privacidade e de download.** As afirmações de ausência de telemetria, de uso offline e de atualizações assinadas não foram conferidas com o código nem com o tráfego de rede.',
-          "**Maturidade.** O repositório é de 24 de setembro de 2026 e tinha 2.023 issues abertas em 24 de dezembro de 2026; o suporte difere entre NVIDIA, AMD, Intel Arc e Mac.",
+          "**Maturidade.** O repositório é de 24 de setembro de 2026 e tinha 1.766 issues abertas em 26 de dezembro de 2026 (sem contar pull requests); o suporte difere entre NVIDIA, AMD, Intel Arc e Mac.",
           "**Escolha de modelos.** O README oferece sua própria seleção de famílias e pacotes; confira se o modelo desejado está nela.",
         ],
       },
@@ -2003,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ar.webp',
     title: 'مراجعة Strata: نموذج مفتوح بـ 125 مليار معامل على حاسوب ألعاب',
-    seoTitle: "قبل تثبيت Strata: تطبيق Windows غير موقّع",
+    seoTitle: "مراجعة Strata: ما تتحقق منه قبل التثبيت",
     intro:
       "Strata محرك وتطبيق سطح مكتب وأداة طرفية برخصة MIT، يشغّل نماذج مفتوحة كبيرة على حاسوبك الخاص بتوزيع العمل بين ذاكرة الرسوميات والذاكرة العشوائية وقرص SSD. تعكس هذه المراجعة ملف README وأدلة التثبيت والنماذج والأمان الخاصة بالمشروع والإصدار v0.2.42، كما اطّلعنا عليها في 24 ديسمبر 2026.",
     metaDescription:
@@ -2050,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'كيف تبدأ', anchor: 'getting-started' },
       { label: 'الميزات التي أكدتها المصادر', anchor: 'key-features' },
       { label: 'أحجام النموذج بحسب الذاكرة', anchor: 'model-sizes' },
-      { label: 'السرعة: أرقام المشروع', anchor: 'speed' },
+      { label: "السرعة: تقارير المستخدمين", anchor: 'speed' },
       { label: 'الخصوصية واستخدام الشبكة', anchor: 'privacy' },
       { label: 'لمن يناسب', anchor: 'who-should-use' },
       { label: 'ما لم نتمكن من التحقق منه', anchor: 'who-should-not-use' },
@@ -2076,7 +2082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "الصيانة: أُنشئ المستودع في 24 سبتمبر 2026 وصدر الإصدار 0.2.42 في 24 ديسمبر 2026؛ فالمشروع نشط جدًا لكن عمره ثلاثة أشهر فقط، ولا ينطبق عليه تحذير المشروع المهجور.",
+          "الصيانة: أُنشئ المستودع في 24 سبتمبر 2026 وصدر الإصدار 0.2.42 في 24 ديسمبر 2026؛ فالمشروع نشط جدًا لكن عمره ثلاثة أشهر فقط.",
           'الرخصة: MIT لـ Strata نفسه؛ ولكل ملف نموذج رخصته الخاصة.',
           'التكلفة: مجاني ودون حساب؛ والدعم طوعي.',
           'المثبّتات: مثبّت Windows غير موقّع رقميًا بعد، بحسب ملف README.',
@@ -2089,13 +2095,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"قبل تثبيت Strata","content":"**تمر محادثات Strata عبر وكيل يعمل على ملفاتك، لذا اقرأ أوضاع الأذونات قبل أول محادثة.**","items":["ما لا يظهره التثبيت السريع: وفق [ملاحظات الأمان](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)، يقرأ الوضع الافتراضي Manual الملفات وينفّذ أوامر الاطّلاع فقط دون استئذان، ولا يقيّد مجلدُ المحادثة الوكيلَ.","قيد معروف: يذكر [دليل التثبيت](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) أن محرك Qwen يقرأ المطالبات على macOS 15 ببطء أكبر بكثير، وأنه لا يوجد مثبّت سطح مكتب لبطاقات Intel Arc.","احذر: مثبّت Windows غير موقّع رقميًا، ومفاتيح API المحفوظة للخدمات الخارجية غير مشفّرة، وتذكر الملاحظات أنه لم يجرِ تدقيق أمني خارجي.","البدائل: [Ollama](/ar/power-local-llm/ollama-review) أو [KoboldCpp](/ar/power-local-llm/koboldcpp-review) أو [llama.cpp](/ar/power-local-llm/llama-cpp-explained).","ما تضيفه هذه الصفحة: أرقام الذاكرة لكل عائلة نماذج، وقيود كل منصة، وحقائق الأذونات في مكان واحد."],"note":"اطّلعنا عليها في 24 ديسمبر 2026؛ ولم تقم PromptQuorum بتثبيت Strata أو اختباره."},
+      beforeYouInstall: {"id":"before-you-install","title":"قبل تثبيت Strata","content":"**تمر محادثات Strata عبر وكيل يعمل على ملفاتك، لذا اقرأ أوضاع الأذونات قبل أول محادثة.**","items":["ما لا يظهره التثبيت السريع: وفق [ملاحظات الأمان](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)، يقرأ الوضع الافتراضي Manual الملفات وينفّذ أوامر الاطّلاع فقط دون استئذان، ولا يقيّد مجلدُ المحادثة الوكيلَ.","قيد معروف: يذكر [دليل التثبيت](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) أن محرك Qwen يقرأ المطالبات على macOS 15 ببطء أكبر بكثير، وأنه لا يوجد مثبّت سطح مكتب لبطاقات Intel Arc.","احذر: مثبّت Windows غير موقّع رقميًا، ومفاتيح API المحفوظة للخدمات الخارجية غير مشفّرة، وتذكر الملاحظات أنه لم يجرِ تدقيق أمني خارجي.","البدائل: [Ollama](/ar/power-local-llm/ollama-review) أو [KoboldCpp](/ar/power-local-llm/koboldcpp-review) أو [llama.cpp](/ar/power-local-llm/llama-cpp-explained)."],"note":"اطّلعنا عليها في 24 ديسمبر 2026؛ ولم تقم PromptQuorum بتثبيت Strata أو اختباره."},
       overview: {
         id: 'what-is-strata',
         title: 'ما هو Strata؟',
         content: [
   "**Strata محرك استدلال وتطبيق سطح مكتب وعميل طرفي لتشغيل نماذج مفتوحة كبيرة محليًا.** يُنشر تحت حساب GitHub باسم Niko1221، ويسرد عدة عائلات من النماذج، منها نماذج Qwen وDeepSeek وMistral وMeta.",
   "وفق ملف README، توزّع حزمة النموذج أجزاءها على بطاقة الرسوميات أو الذاكرة العشوائية أو قرص SSD حسب الحاجة، لذا يمكن أن يكون النموذج أكبر من ذاكرة الرسوميات. يشرح المشروع الطريقة في [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md)، والشيفرة متاحة في [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+  "**النموذج المذكور في العنوان بحجم 125B هو Qwen3.8-Flash-Next.** تذكر [بطاقة النموذج من Qwen](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) أنه يضم 125 مليار معامل، منها 6 مليارات نشطة لكل رمز. ويحدد [دليل النماذج](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) ما بين 37.6 و54.8 GB من الذاكرة العشوائية مع ذاكرة الرسوميات للحزم الأصلية الأربع (Q2_0 إلى IQ3_S)، إضافة إلى ما يحتاجه نظام التشغيل.",
 ],
       },
       getIt: {
@@ -2214,9 +2221,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: 'السرعة: أرقام المشروع',
+        title: "السرعة: تقارير المستخدمين",
         content: [
-  "**لا نذكر أرقام سرعة: لم يعد ملف README ينشر جداول سرعة.** يجمع المشروع النتائج في [اختبارات المجتمع](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)؛ ولم تُعِد PromptQuorum قياس أي منها.",
+  "**لم يعد ملف README ينشر جداول للسرعة. ما يلي تقريران من مستخدمين ضمن [اختبارات المجتمع](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) التابعة للمشروع، وليسا من قياساتنا.** كلاهما يشغّل Qwen3.8-Flash-Next. سجّلت بطاقة Radeon VII بسعة 16 GB سرعة إخراج 24.7 رمزًا في الثانية مع سياق 8,192 رمزًا (4 ديسمبر 2026). وسجّلت RX 9070 XT بسعة 16 GB مع 31.6 GB من الذاكرة، وهي تقرأ أجزاء من النموذج من قرص SATA SSD، من 80 إلى 133 رمزًا في الثانية مع حزمة Gyro-S الأصغر، و119 ثانية حتى أول رمز لموجّه من 120K رمز (6 ديسمبر 2026).",
 ],
       },
       privacy: {
@@ -2248,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الجودة والسرعة عمليًا.** لم تشغّل PromptQuorum تطبيق Strata، لذا فجودة الإجابات وأرقام السرعة وادعاء مطابقة النموذج الكامل كلها من أقوال المشروع.',
           '**فحوص الخصوصية والتنزيل.** لم تُقارن عبارات غياب القياس عن بُعد والعمل دون اتصال والتحديثات الموقّعة بالشيفرة أو بحركة الشبكة.',
-          "**النضج.** يعود المستودع إلى 24 سبتمبر 2026 وكانت فيه 2023 مشكلة مفتوحة في 24 ديسمبر 2026؛ ويختلف الدعم بين NVIDIA وAMD وIntel Arc وMac.",
+          "**النضج.** يعود المستودع إلى 24 سبتمبر 2026 وكانت فيه 1766 مشكلة مفتوحة في 26 ديسمبر 2026 (دون طلبات السحب)؛ ويختلف الدعم بين NVIDIA وAMD وIntel Arc وMac.",
           "**اختيار النماذج.** يعرض README مجموعته الخاصة من العائلات والحزم؛ تأكّد أن النموذج الذي تريده ضمنها.",
         ],
       },
@@ -2328,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-zh.webp',
     title: 'Strata 评测：在游戏电脑上运行 125B 参数开源模型',
-    seoTitle: "安装 Strata 前须知：Windows 安装包未签名",
+    seoTitle: "Strata 评测：安装前要确认什么",
     intro:
       "Strata 是一款采用 MIT 许可证的引擎、桌面应用和终端工具。它把工作分配给显存、内存和 SSD，让大型开源模型在你自己的电脑上运行。本评测依据项目的 README、安装、模型与安全指南以及 v0.2.42 版本，核对日期为 2026年12月24日。",
     metaDescription:
@@ -2375,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '上手步骤', anchor: 'getting-started' },
       { label: '来源已证实的功能', anchor: 'key-features' },
       { label: '按内存选择模型大小', anchor: 'model-sizes' },
-      { label: '速度：项目方公布的数字', anchor: 'speed' },
+      { label: "速度：社区用户报告", anchor: 'speed' },
       { label: '隐私与网络使用', anchor: 'privacy' },
       { label: '适合哪些人', anchor: 'who-should-use' },
       { label: '我们未能核实的内容', anchor: 'who-should-not-use' },
@@ -2401,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "维护情况：仓库创建于 2026年9月24日，0.2.42 版发布于 2026年12月24日。项目非常活跃，但只有三个月历史，不适用停止维护警告。",
+          "维护情况：仓库创建于 2026年9月24日，0.2.42 版发布于 2026年12月24日。项目非常活跃，但只有三个月历史。",
           '许可证：Strata 本身采用 MIT；每个模型文件各有自己的许可证。',
           '费用：免费，无需账号；支持项目属自愿。',
           '安装程序：据 README，Windows 安装程序尚未代码签名。',
@@ -2414,13 +2421,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"安装 Strata 之前","content":"**Strata 的对话由会处理你文件的代理执行，因此首次对话前请先了解它的权限模式。**","items":["快速安装时看不到的内容：据[安全说明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)，默认的 Manual 模式读取文件和执行只读命令时不会询问，对话文件夹也不会限制代理的访问范围。","已知限制：[安装指南](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)称，在 macOS 15 上 Qwen 引擎读取提示词要慢得多，Intel Arc 也没有桌面安装包。","注意：Windows 安装包没有代码签名，保存的外部服务 API 密钥未加密，且说明称尚未进行过外部安全审计。","替代方案：[Ollama](/zh/power-local-llm/ollama-review)、[KoboldCpp](/zh/power-local-llm/koboldcpp-review) 或 [llama.cpp](/zh/power-local-llm/llama-cpp-explained)。","本页的补充：把各模型系列的内存数字、各平台限制和权限事实汇总在一处。"],"note":"查阅日期：2026年12月24日；PromptQuorum 未安装或测试 Strata。"},
+      beforeYouInstall: {"id":"before-you-install","title":"安装 Strata 之前","content":"**Strata 的对话由会处理你文件的代理执行，因此首次对话前请先了解它的权限模式。**","items":["快速安装时看不到的内容：据[安全说明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)，默认的 Manual 模式读取文件和执行只读命令时不会询问，对话文件夹也不会限制代理的访问范围。","已知限制：[安装指南](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)称，在 macOS 15 上 Qwen 引擎读取提示词要慢得多，Intel Arc 也没有桌面安装包。","注意：Windows 安装包没有代码签名，保存的外部服务 API 密钥未加密，且说明称尚未进行过外部安全审计。","替代方案：[Ollama](/zh/power-local-llm/ollama-review)、[KoboldCpp](/zh/power-local-llm/koboldcpp-review) 或 [llama.cpp](/zh/power-local-llm/llama-cpp-explained)。"],"note":"查阅日期：2026年12月24日；PromptQuorum 未安装或测试 Strata。"},
       overview: {
         id: 'what-is-strata',
         title: 'Strata 是什么？',
         content: [
   "**Strata 是一个用于在本地运行大型开源模型的推理引擎、桌面应用和终端客户端。** 它发布在 GitHub 账号 Niko1221 下，列出多个模型系列，包括 Qwen、DeepSeek、Mistral 和 Meta 的模型。",
   "据 README 介绍，一个模型包会按需要把各部分放在显卡、内存或 SSD 上，因此模型可以大于显存。项目在 [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md) 中说明了原理，代码位于 [Niko1221/Strata](https://github.com/Niko1221/Strata)。",
+  "**标题中的 125B 模型是 Qwen3.8-Flash-Next。**据 [Qwen 模型卡](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)，它有 1250 亿参数，每个 token 激活 60 亿。[模型指南](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)列出四个原版包（Q2_0 至 IQ3_S）需要内存加显存合计 37.6 至 54.8 GB，操作系统占用另计。",
 ],
       },
       getIt: {
@@ -2539,9 +2547,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: '速度：项目方公布的数字',
+        title: "速度：社区用户报告",
         content: [
-  "**本文不引用速度数字：README 已不再列出速度表。** 项目在[社区基准测试](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)中汇总结果，PromptQuorum 未复现其中任何一项。",
+  "**README 已不再列出速度表。以下是项目[社区基准](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)中的两份用户报告，并非本站实测。**两者运行的都是 Qwen3.8-Flash-Next。一张 16 GB 的 Radeon VII 在 8,192 token 上下文下报告输出速度为每秒 24.7 个 token（2026年12月4日）。一台 RX 9070 XT 16 GB、内存 31.6 GB 的机器从 SATA SSD 读取部分模型，使用较小的 Gyro-S 包，报告每秒 80 至 133 个 token，在 120K token 提示词下首个 token 需 119 秒（2026年12月6日）。",
 ],
       },
       privacy: {
@@ -2573,7 +2581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**实际质量与速度。** PromptQuorum 未运行 Strata，因此回答质量、速度数字以及与完整模型相当的说法均来自项目方。',
           '**隐私与下载核查。** 无遥测、可离线和更新签名的说法，未与代码或网络流量对照核实。',
-          "**成熟度。** 仓库建于 2026年9月24日，2026年12月24日时有 2,023 个未关闭 issue；NVIDIA、AMD、Intel Arc 和 Mac 的支持程度不同。",
+          "**成熟度。** 仓库建于 2026年9月24日，2026年12月26日时有 1,766 个未关闭 issue（不含 pull request）；NVIDIA、AMD、Intel Arc 和 Mac 的支持程度不同。",
           "**模型选择。** README 列出的是项目自己的模型系列和模型包；请确认其中有你想用的模型。",
         ],
       },
@@ -2653,7 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ko.webp',
     title: 'Strata 리뷰: 게이밍 PC에서 125B 파라미터 오픈 모델 실행',
-    seoTitle: "Strata 설치 전 확인: Windows 앱은 서명이 없습니다",
+    seoTitle: "Strata 리뷰: 설치 전에 확인할 점",
     intro:
       "Strata는 MIT 라이선스의 엔진, 데스크톱 앱, 터미널 도구입니다. 그래픽 메모리, RAM, SSD에 작업을 나눠 대형 오픈 모델을 내 컴퓨터에서 실행합니다. 이 리뷰는 2026년 12월 24일에 확인한 프로젝트의 README, 설치·모델·안전 가이드와 v0.2.42 릴리스를 바탕으로 합니다.",
     metaDescription:
@@ -2700,7 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '시작하는 방법', anchor: 'getting-started' },
       { label: '출처로 확인된 기능', anchor: 'key-features' },
       { label: '메모리별 모델 크기', anchor: 'model-sizes' },
-      { label: '속도: 프로젝트가 제시한 수치', anchor: 'speed' },
+      { label: "속도: 커뮤니티 보고", anchor: 'speed' },
       { label: '개인정보 보호와 네트워크 사용', anchor: 'privacy' },
       { label: '이런 분께 적합합니다', anchor: 'who-should-use' },
       { label: '확인하지 못한 사항', anchor: 'who-should-not-use' },
@@ -2726,7 +2734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "유지보수: 저장소는 2026년 9월 24일에 만들어졌고 0.2.42 버전은 2026년 12월 24일에 출시되었습니다. 매우 활발하지만 3개월밖에 되지 않은 프로젝트이며, 방치 프로젝트 경고는 해당하지 않습니다.",
+          "유지보수: 저장소는 2026년 9월 24일에 만들어졌고 0.2.42 버전은 2026년 12월 24일에 출시되었습니다. 매우 활발하지만 3개월밖에 되지 않은 프로젝트이며.",
           '라이선스: Strata 자체는 MIT이며, 각 모델 파일에는 자체 라이선스가 있습니다.',
           '비용: 무료이며 계정이 필요 없고, 후원은 자발적입니다.',
           '설치 프로그램: README에 따르면 Windows 설치 프로그램은 아직 코드 서명이 되어 있지 않습니다.',
@@ -2739,13 +2747,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Strata를 설치하기 전에","content":"**Strata의 채팅은 파일을 다루는 에이전트를 거치므로 첫 채팅 전에 권한 모드를 확인하십시오.**","items":["빠른 설치만으로는 알 수 없는 점: [안전 안내](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)에 따르면 기본값인 Manual 모드는 파일 읽기와 조회 전용 명령을 묻지 않고 실행하며, 채팅 폴더가 에이전트의 접근 범위를 제한하지 않습니다.","알려진 제한: [설치 가이드](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)에 따르면 macOS 15에서는 Qwen 엔진의 프롬프트 읽기가 훨씬 느리고, Intel Arc용 데스크톱 설치 파일은 없습니다.","주의: Windows 설치 파일은 코드 서명이 없고, 외부 서비스용으로 저장한 API 키는 암호화되지 않으며, 안내에 따르면 외부 보안 감사를 받은 적이 없습니다.","대안: [Ollama](/ko/power-local-llm/ollama-review), [KoboldCpp](/ko/power-local-llm/koboldcpp-review), [llama.cpp](/ko/power-local-llm/llama-cpp-explained).","이 페이지가 더하는 것: 모델 계열별 메모리 수치, 플랫폼별 제한, 권한 관련 사실을 한곳에 모았습니다."],"note":"2026년 12월 24일에 확인했습니다. PromptQuorum은 Strata를 설치하거나 테스트하지 않았습니다."},
+      beforeYouInstall: {"id":"before-you-install","title":"Strata를 설치하기 전에","content":"**Strata의 채팅은 파일을 다루는 에이전트를 거치므로 첫 채팅 전에 권한 모드를 확인하십시오.**","items":["빠른 설치만으로는 알 수 없는 점: [안전 안내](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)에 따르면 기본값인 Manual 모드는 파일 읽기와 조회 전용 명령을 묻지 않고 실행하며, 채팅 폴더가 에이전트의 접근 범위를 제한하지 않습니다.","알려진 제한: [설치 가이드](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)에 따르면 macOS 15에서는 Qwen 엔진의 프롬프트 읽기가 훨씬 느리고, Intel Arc용 데스크톱 설치 파일은 없습니다.","주의: Windows 설치 파일은 코드 서명이 없고, 외부 서비스용으로 저장한 API 키는 암호화되지 않으며, 안내에 따르면 외부 보안 감사를 받은 적이 없습니다.","대안: [Ollama](/ko/power-local-llm/ollama-review), [KoboldCpp](/ko/power-local-llm/koboldcpp-review), [llama.cpp](/ko/power-local-llm/llama-cpp-explained)."],"note":"2026년 12월 24일에 확인했습니다. PromptQuorum은 Strata를 설치하거나 테스트하지 않았습니다."},
       overview: {
         id: 'what-is-strata',
         title: 'Strata란?',
         content: [
   "**Strata는 대형 오픈 모델을 로컬에서 실행하기 위한 추론 엔진, 데스크톱 앱, 터미널 클라이언트입니다.** GitHub 계정 Niko1221에서 공개하며 Qwen, DeepSeek, Mistral, Meta 모델 등 여러 모델 계열을 제공합니다.",
   "README에 따르면 하나의 모델 팩이 필요에 따라 각 부분을 그래픽 카드, RAM, SSD에 배치하므로 모델이 그래픽 메모리보다 클 수 있습니다. 작동 방식은 [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md)에 설명되어 있고 코드는 [Niko1221/Strata](https://github.com/Niko1221/Strata)에 있습니다.",
+  "**제목의 125B 모델은 Qwen3.8-Flash-Next입니다.** [Qwen 모델 카드](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)에 따르면 파라미터는 1,250억 개이며 토큰마다 60억 개가 활성화됩니다. [모델 가이드](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)는 원본 팩 네 가지(Q2_0~IQ3_S)에 RAM과 그래픽 메모리를 합쳐 37.6~54.8GB를 제시합니다. 운영체제가 쓰는 몫은 별도입니다.",
 ],
       },
       getIt: {
@@ -2864,9 +2873,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       speed: {
         id: 'speed',
-        title: '속도: 프로젝트가 제시한 수치',
+        title: "속도: 커뮤니티 보고",
         content: [
-  "**속도 수치는 싣지 않습니다. README에서 속도 표가 사라졌기 때문입니다.** 프로젝트는 결과를 [커뮤니티 벤치마크](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)에 모으며, PromptQuorum은 어느 것도 재현하지 않았습니다.",
+  "**README에는 더 이상 속도 표가 없습니다. 아래는 프로젝트의 [커뮤니티 벤치마크](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)에 올라온 사용자 보고 두 건이며 당사의 측정이 아닙니다.** 둘 다 Qwen3.8-Flash-Next를 실행했습니다. Radeon VII 16GB는 8,192토큰 컨텍스트에서 초당 24.7토큰의 출력 속도를 보고했습니다(2026년 12월 4일). RAM 31.6GB와 RX 9070 XT 16GB 구성은 모델 일부를 SATA SSD에서 읽으며, 더 작은 Gyro-S 팩으로 초당 80~133토큰, 120K 토큰 프롬프트에서 첫 토큰까지 119초를 보고했습니다(2026년 12월 6일).",
 ],
       },
       privacy: {
@@ -2898,7 +2907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**실사용 품질과 속도.** PromptQuorum은 Strata를 실행하지 않았으므로 답변 품질, 속도 수치, 전체 모델과 동등하다는 주장은 모두 프로젝트 측의 설명입니다.',
           '**개인정보 보호와 다운로드 검증.** 원격 측정 없음, 오프라인 실행, 서명된 업데이트라는 설명은 코드나 네트워크 트래픽과 대조하지 않았습니다.',
-          "**성숙도.** 저장소는 2026년 9월 24일에 만들어졌고 2026년 12월 24일 기준 열린 이슈가 2,023개였습니다. NVIDIA, AMD, Intel Arc, Mac의 지원 수준이 서로 다릅니다.",
+          "**성숙도.** 저장소는 2026년 9월 24일에 만들어졌고 2026년 12월 26일 기준 열린 이슈가 1,766개였습니다(풀 리퀘스트 제외). NVIDIA, AMD, Intel Arc, Mac의 지원 수준이 서로 다릅니다.",
           "**모델 선택.** README는 자체 모델 계열과 팩 목록을 제공합니다. 원하는 모델이 있는지 확인하십시오.",
         ],
       },
