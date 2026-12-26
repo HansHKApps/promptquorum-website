@@ -9,7 +9,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | # | Statement on the page (EN) | Source | Result |
 |---|---|---|---|
 | 1 | Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/releases | changed |
-| 2 | Best Built-In RAG Apps: Chat With PDFs Locally, No Setup | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/releases | changed |
+| 2 | Best Built-In RAG Apps: Chat With PDFs Locally, No Setup | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/releases | removed |
 | 3 | Best local AI apps with built-in RAG: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. | https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs https://lmstudio.ai/app-privacy https://docs.jan.ai/desktop/privacy | changed |
 | 4 | Chat with your PDFs, no Python. | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag | changed |
 | 5 | File types, OCR, telemetry and licenses compared. | https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js https://lmstudio.ai/app-privacy https://docs.jan.ai/desktop/privacy | confirmed |
@@ -108,3 +108,4 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 98 | Best Local AI Apps With Built-In RAG |  | opinion |
 | 99 | AnythingLLM, LM Studio and Jan are local AI apps with built-in RAG: with a local model, you can chat with your PDFs on your own computer, no vector database or Python to set up. | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs https://lmstudio.ai/app-privacy https://docs.jan.ai/desktop/privacy | changed |
 | 100 | AnythingLLM reads the most file types, including scanned PDFs. | https://github.com/Mintplex-Labs/anything-llm/blob/master/collector/utils/constants.js https://github.com/Mintplex-Labs/anything-llm/tree/master/collector/utils/OCRLoader | changed |
+| 101 | Best Built-In RAG Apps: Chat With PDFs Locally, No Python | https://github.com/Mintplex-Labs/anything-llm https://lmstudio.ai/docs/app/basics/rag https://github.com/janhq/jan/blob/main/src-tauri/plugins/tauri-plugin-rag/src/parser.rs | changed |

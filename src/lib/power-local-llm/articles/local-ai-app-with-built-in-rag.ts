@@ -1,4 +1,4 @@
-// Power Local LLM — Best Local AI Apps With Built-In RAG (chat with your files, no setup)
+// Power Local LLM — Best Local AI Apps With Built-In RAG (chat with your files, no vector database or Python)
 // Slug: local-ai-app-with-built-in-rag
 // All 9 locales authored (en/de/fr/ja/zh/es/pt/ar/ko).
 // Desk comparison from official docs and source code; no hands-on test claims.
@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-en.webp',
     title: 'Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files',
-    seoTitle: 'Best Built-In RAG Apps: Chat With PDFs Locally, No Setup',
+    seoTitle: 'Best Built-In RAG Apps: Chat With PDFs Locally, No Python',
     metaDescription: 'Best local AI apps with built-in RAG: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. Chat with your PDFs, no Python.',
     twitterDescription: 'AnythingLLM, LM Studio and Jan can all chat with your documents on your own computer. File types, OCR, telemetry and licenses compared.',
     current_models_mentioned: [
@@ -1540,7 +1540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-ja.webp',
-    title: '内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（セットアップ不要）',
+    title: '内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（ベクトルDB不要）',
     seoTitle: '内蔵RAGアプリおすすめ3選：ローカルでPDFチャット',
     metaDescription: '内蔵RAG対応のローカルAIアプリおすすめ3選。AnythingLLM、Jan、LM Studioを対応形式・OCR・プライバシー・ライセンスで比較。PDFとチャット、Python不要です。',
     twitterDescription: 'AnythingLLM、Jan、LM StudioはPC上で文書とチャットできます。対応形式、OCR、利用データ、ライセンスを比較します。',
@@ -1934,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（セットアップ不要）',
+      headline: '内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（ベクトルDB不要）',
       description: 'AnythingLLM、LM Studio、Janの内蔵文書チャットを、公式ドキュメントとソースコードに基づき対応形式・OCR・プライバシー・ライセンスで比較します。',
       datePublished: '2026-05-07',
       dateModified: '2026-12-26',
@@ -2046,8 +2046,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-zh.webp',
-    title: '内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需配置）',
-    seoTitle: '内置RAG应用推荐3款：本地与PDF对话，无需配置',
+    title: '内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需向量数据库）',
+    seoTitle: '内置RAG应用推荐3款：本地与PDF对话，无需向量数据库',
     metaDescription: '推荐3款内置RAG的本地AI应用：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。在自己的电脑上与PDF对话，无需Python。',
     twitterDescription: 'AnythingLLM、LM Studio和Jan都能在本机与文档对话。对比文件格式、OCR、使用数据和许可证。',
     readTime: '阅读约8分钟',
@@ -2440,7 +2440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需配置）',
+      headline: '内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需向量数据库）',
       description: '依据官方文档和源代码，从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio和Jan的内置文档对话。',
       datePublished: '2026-05-07',
       dateModified: '2026-12-26',
@@ -3576,8 +3576,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-ar.webp',
-    title: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بدون إعداد)',
-    seoTitle: 'أفضل تطبيقات RAG المدمج: دردشة مع PDF محليًا بدون إعداد',
+    title: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بلا Python)',
+    seoTitle: 'أفضل تطبيقات RAG المدمج: دردشة مع PDF محليًا بلا Python',
     metaDescription: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص. بلا Python.',
     twitterDescription: 'تتيح AnythingLLM وLM Studio وJan الدردشة مع مستنداتك على جهازك. مقارنة الصيغ والتعرف الضوئي وبيانات الاستخدام والتراخيص.',
     current_models_mentioned: [
@@ -3983,7 +3983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بدون إعداد)',
+      headline: 'أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بلا Python)',
       description: 'مقارنة الدردشة المدمجة مع المستندات في AnythingLLM وLM Studio وJan: الصيغ وOCR والخصوصية والتراخيص، استناداً إلى الوثائق الرسمية والشيفرة المصدرية.',
       datePublished: '2026-05-07',
       dateModified: '2026-12-26',
@@ -4088,7 +4088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
     heroImage: '/images/local-ai-app-with-built-in-rag-overview-hero-ko.webp',
-    title: '내장 RAG 로컬 AI 앱 추천 3선: 설정 없이 파일과 대화하기',
+    title: '내장 RAG 로컬 AI 앱 추천 3선: 벡터 DB 없이 파일과 대화하기',
     seoTitle: '내장 RAG 앱 추천 3선: 벡터 DB 없이 PDF 채팅',
     metaDescription: '내장 RAG 로컬 AI 앱 3선: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python 없이 PDF와 대화합니다.',
     twitterDescription: 'AnythingLLM, LM Studio, Jan은 내 PC에서 문서와 대화할 수 있습니다. 지원 형식, OCR, 사용 데이터, 라이선스를 비교합니다.',
@@ -4495,7 +4495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '내장 RAG 로컬 AI 앱 추천 3선: 설정 없이 파일과 대화하기',
+      headline: '내장 RAG 로컬 AI 앱 추천 3선: 벡터 DB 없이 파일과 대화하기',
       description: '공식 문서와 소스 코드를 바탕으로 AnythingLLM, LM Studio, Jan의 내장 문서 채팅을 지원 형식, OCR, 개인정보, 라이선스로 비교합니다.',
       datePublished: '2026-05-07',
       dateModified: '2026-12-26',
