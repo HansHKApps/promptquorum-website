@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { dockerDeploy: true, mcp: true },
   lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-22', // GitHub API (latest release v2.3.11 on 2026-12-20 or push, whichever is newer), read 2026-12-22
+  lastUpstreamUpdate: '2026-12-26', // GitHub API latest release v2.3.12 on 2026-12-26, read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/lobehub/lobehub',
-  pqReview: { date: '2026-12-22', version: '2.3.11', versionSourceUrl: 'https://github.com/lobehub/lobehub/releases/tag/v2.3.11' },
+  pqReview: { date: '2026-12-26', version: '2.3.12', versionSourceUrl: 'https://github.com/lobehub/lobehub/releases/tag/v2.3.12' },
 }

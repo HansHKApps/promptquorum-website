@@ -112,7 +112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agent': 'Qoder', 'Support level': 'Native plugin path, per the README' },
           { 'Agent': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Support level': 'Capability-limited adapters installed with ecc install --target' },
         ],
-        note: 'The website lists Claude Code, Codex, Cursor, OpenCode, Kimi Code and GitHub as platforms; the README names the longer adapter list above.',
+        note: 'The website lists Claude Code, Codex, Cursor (now Grok Build), OpenCode, Kimi Code and GitHub as platforms; the README names the longer adapter list above.',
       },
       downloads: {
         id: 'download-links',
@@ -348,7 +348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agent': 'Qoder', 'Unterstützungsgrad': 'Nativer Plugin-Weg laut README' },
           { 'Agent': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Unterstützungsgrad': 'Adapter mit eingeschränktem Funktionsumfang, installiert mit ecc install --target' },
         ],
-        note: 'Die Website nennt Claude Code, Codex, Cursor, OpenCode, Kimi Code und GitHub als Plattformen; das README führt die längere Adapterliste oben auf.',
+        note: 'Die Website nennt Claude Code, Codex, Cursor (jetzt Grok Build), OpenCode, Kimi Code und GitHub als Plattformen; das README führt die längere Adapterliste oben auf.',
       },
       downloads: {
         id: 'download-links',
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agente': 'Qoder', 'Nivel de compatibilidad': 'Vía de plugin nativa, según el README' },
           { 'Agente': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Nivel de compatibilidad': 'Adaptadores con capacidades limitadas, instalados con ecc install --target' },
         ],
-        note: 'El sitio web lista Claude Code, Codex, Cursor, OpenCode, Kimi Code y GitHub como plataformas; el README nombra la lista de adaptadores más larga de arriba.',
+        note: 'El sitio web lista Claude Code, Codex, Cursor (ahora Grok Build), OpenCode, Kimi Code y GitHub como plataformas; el README nombra la lista de adaptadores más larga de arriba.',
       },
       downloads: {
         id: 'download-links',
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agent': 'Qoder', 'Niveau de prise en charge': 'Voie de plugin native, selon le README' },
           { 'Agent': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Niveau de prise en charge': 'Adaptateurs aux capacités limitées, installés avec ecc install --target' },
         ],
-        note: 'Le site cite Claude Code, Codex, Cursor, OpenCode, Kimi Code et GitHub comme plateformes ; le README nomme la liste d\'adaptateurs plus longue ci-dessus.',
+        note: 'Le site cite Claude Code, Codex, Cursor (désormais Grok Build), OpenCode, Kimi Code et GitHub comme plateformes ; le README nomme la liste d\'adaptateurs plus longue ci-dessus.',
       },
       downloads: {
         id: 'download-links',
@@ -1056,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'エージェント': 'Qoder', '対応レベル': 'READMEによるとネイティブのプラグイン経路' },
           { 'エージェント': 'Cursor、OpenCode、Gemini、Zed、GitHub Copilot、Antigravity、Qwen', '対応レベル': 'ecc install --targetでインストールする機能限定のアダプター' },
         ],
-        note: 'サイトはプラットフォームとしてClaude Code、Codex、Cursor、OpenCode、Kimi Code、GitHubを挙げています。上記のより長いアダプター一覧はREADMEに記載されています。',
+        note: 'サイトはプラットフォームとしてClaude Code、Codex、Cursor（現Grok Build）、OpenCode、Kimi Code、GitHubを挙げています。上記のより長いアダプター一覧はREADMEに記載されています。',
       },
       downloads: {
         id: 'download-links',
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '智能体': 'Qoder', '支持程度': '原生插件路径（据 README）' },
           { '智能体': 'Cursor、OpenCode、Gemini、Zed、GitHub Copilot、Antigravity、Qwen', '支持程度': '功能受限的适配器，用 ecc install --target 安装' },
         ],
-        note: '网站将 Claude Code、Codex、Cursor、OpenCode、Kimi Code 和 GitHub 列为平台；上面更长的适配器清单出自 README。',
+        note: '网站将 Claude Code、Codex、Cursor（现名 Grok Build）、OpenCode、Kimi Code 和 GitHub 列为平台；上面更长的适配器清单出自 README。',
       },
       downloads: {
         id: 'download-links',
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Agente': 'Qoder', 'Nível de suporte': 'Caminho de plugin nativo, segundo o README' },
           { 'Agente': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', 'Nível de suporte': 'Adaptadores com recursos limitados, instalados com ecc install --target' },
         ],
-        note: 'O site lista Claude Code, Codex, Cursor, OpenCode, Kimi Code e GitHub como plataformas; o README nomeia a lista de adaptadores mais longa acima.',
+        note: 'O site lista Claude Code, Codex, Cursor (agora Grok Build), OpenCode, Kimi Code e GitHub como plataformas; o README nomeia a lista de adaptadores mais longa acima.',
       },
       downloads: {
         id: 'download-links',
@@ -1764,7 +1764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الوكيل': 'Qoder', 'مستوى الدعم': 'مسار إضافة أصلي بحسب README' },
           { 'الوكيل': 'Cursor وOpenCode وGemini وZed وGitHub Copilot وAntigravity وQwen', 'مستوى الدعم': 'محوّلات محدودة الإمكانات تُثبَّت بالأمر ecc install --target' },
         ],
-        note: 'يدرج الموقع Claude Code وCodex وCursor وOpenCode وKimi Code وGitHub منصات؛ أما قائمة المحوّلات الأطول أعلاه فمصدرها README.',
+        note: 'يدرج الموقع Claude Code وCodex وCursor (أصبح اسمه Grok Build) وOpenCode وKimi Code وGitHub منصات؛ أما قائمة المحوّلات الأطول أعلاه فمصدرها README.',
       },
       downloads: {
         id: 'download-links',
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '에이전트': 'Qoder', '지원 수준': 'README에 따른 네이티브 플러그인 경로' },
           { '에이전트': 'Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen', '지원 수준': 'ecc install --target으로 설치하는 기능 제한 어댑터' },
         ],
-        note: '웹사이트는 Claude Code, Codex, Cursor, OpenCode, Kimi Code, GitHub를 플랫폼으로 나열하며, 위의 더 긴 어댑터 목록은 README에 나와 있습니다.',
+        note: '웹사이트는 Claude Code, Codex, Cursor(현 Grok Build), OpenCode, Kimi Code, GitHub를 플랫폼으로 나열하며, 위의 더 긴 어댑터 목록은 README에 나와 있습니다.',
       },
       downloads: {
         id: 'download-links',

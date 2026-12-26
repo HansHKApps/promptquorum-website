@@ -231,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there a newer Qwen model than the ones compared here?',
-            a: 'Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.',
+            a: 'Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it.',
           },
         ],
       },
@@ -379,7 +379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Is there a newer Qwen model than the ones compared here?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. According to the official Qwen4 repository, Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page\'s comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B.',
+            text: 'Yes. According to the official Qwen4 repository, Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it.',
           },
         },
       ],
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es ein neueres Qwen-Modell als die hier verglichenen?',
-            a: 'Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung; PromptQuorum hat Qwen4-35B-A3B nicht getestet.',
+            a: 'Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet.',
           },
         ],
       },
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Gibt es ein neueres Qwen-Modell als die hier verglichenen?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ja. Laut dem offiziellen Qwen4-Repository hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung; PromptQuorum hat Qwen4-35B-A3B nicht getestet.',
+            text: 'Ja. Laut dem offiziellen Qwen4-Repository hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet.',
           },
         },
       ],
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?',
-            a: 'Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.',
+            a: 'Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé.',
           },
         ],
       },
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Oui. Selon le dépôt officiel Qwen4, Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n\'a pas testé Qwen4-35B-A3B.',
+            text: 'Oui. Selon le dépôt officiel Qwen4, Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé.',
           },
         },
       ],
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ここで比較したものより新しいQwenモデルはありますか？',
-            a: 'はい。[公式のQwen4リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。',
+            a: 'はい。[公式のQwen4リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。',
           },
         ],
       },
@@ -1519,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ここで比較したものより新しいQwenモデルはありますか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'はい。公式のQwen4リポジトリによると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。',
+            text: 'はい。公式のQwen4リポジトリによると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。',
           },
         },
       ],
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '有比这里比较的模型更新的Qwen模型吗？',
-            a: '有。根据[Qwen4官方仓库](https://github.com/QwenLM/Qwen4)，Qwen于2026年12月4日发布了Qwen4-35B-A3B的开放权重。本页的比较写于该发布之前，PromptQuorum未测试过Qwen4-35B-A3B。',
+            a: '有。根据[Qwen4官方仓库](https://github.com/QwenLM/Qwen4)，Qwen于2026年12月4日发布了Qwen4-35B-A3B的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。',
           },
         ],
       },
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '有比这里比较的模型更新的Qwen模型吗？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '有。根据Qwen4官方仓库，Qwen于2026年12月4日发布了Qwen4-35B-A3B的开放权重。本页的比较写于该发布之前，PromptQuorum未测试过Qwen4-35B-A3B。',
+            text: '有。根据Qwen4官方仓库，Qwen于2026年12月4日发布了Qwen4-35B-A3B的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。',
           },
         },
       ],
@@ -2168,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hay un modelo Qwen más reciente que los comparados aquí?',
-            a: 'Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento y PromptQuorum no ha probado Qwen4-35B-A3B.',
+            a: 'Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado.',
           },
         ],
       },
@@ -2315,7 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Hay un modelo Qwen más reciente que los comparados aquí?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sí. Según el repositorio oficial de Qwen4, Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento y PromptQuorum no ha probado Qwen4-35B-A3B.',
+            text: 'Sí. Según el repositorio oficial de Qwen4, Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado.',
           },
         },
       ],
@@ -2573,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يوجد نموذج Qwen أحدث من النماذج المقارنة هنا؟',
-            a: 'نعم. وفق [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت المقارنة في هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum نموذج Qwen4-35B-A3B.',
+            a: 'نعم. وفق [مستودع Qwen4 الرسمي](https://github.com/QwenLM/Qwen4) نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum.',
           },
         ],
       },
@@ -2720,7 +2720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يوجد نموذج Qwen أحدث من النماذج المقارنة هنا؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'نعم. وفق مستودع Qwen4 الرسمي نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت المقارنة في هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum نموذج Qwen4-35B-A3B.',
+            text: 'نعم. وفق مستودع Qwen4 الرسمي نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum.',
           },
         },
       ],
@@ -2978,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe um modelo Qwen mais novo do que os comparados aqui?',
-            a: 'Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B.',
+            a: 'Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou.',
           },
         ],
       },
@@ -3125,7 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Existe um modelo Qwen mais novo do que os comparados aqui?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Sim. Segundo o repositório oficial do Qwen4, a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B.',
+            text: 'Sim. Segundo o repositório oficial do Qwen4, a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou.',
           },
         },
       ],
@@ -3386,7 +3386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '여기서 비교한 것보다 새로운 Qwen 모델이 있습니까?',
-            a: '있습니다. [공식 Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일에 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 전에 작성되었으며, PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다.',
+            a: '있습니다. [공식 Qwen4 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일에 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다.',
           },
         ],
       },

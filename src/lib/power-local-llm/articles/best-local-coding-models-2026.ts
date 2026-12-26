@@ -514,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Are open-source coding models catching up to Claude/GPT?',
             a: 'On routine coding tasks (autocomplete, single-file edits, common refactors), the gap is narrow and continuing to close. On hard multi-step reasoning, large-context whole-repo work, and rare-library usage, the gap remains real. Practical implication: for most interactive editor work, a 24 GB GPU running Qwen3-Coder 30B is "good enough" to replace cloud coding assistants for 70–90% of tasks; the remaining 10–30% is where frontier closed models still pull ahead.',
           },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it." },
         ],
       },
       relatedReading: {
@@ -832,7 +832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Sind diese Modelle für deutsche Mittelstand-Entwickler geeignet?',
             a: 'Ja, sehr. Für deutsche SMEs sind lokale Coding-Modelle ideal: (1) Kosten — kein API-Gebühren, einmalige GPU-Investition. (2) Datenschutz — Qwen3-Coder 30B auf einem 24-GB Desktop hält alten FirmCode 100% on-prem. (3) Unabhängigkeit von US-Cloud — relevant für GDPR-Awareness Firmen. Qwen3-Coder 30B oder StarCoder 2 sind beste Picks für Mittelstand Deployment. Validieren Sie in Ihrer IT-Sicherheits-Politik voraus.',
           },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet." },
         ],
       },
     },
@@ -1271,7 +1271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Quel modèle c\'est meilleur pour code scientifique ?',
             a: 'Qwen3-Coder ou DeepSeek-V3. Qwen a math-training renforcé; DeepSeek aussi. Tous deux sont forts à NumPy, SciPy, JAX, PyTorch utilisation. Kimi K2.7 Code c\'est aussi suffisant, mais non spécialisé.',
           },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé." },
         ],
       },
     },
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'オープンソースコーディングモデルはClaude/GPTに追いついていますか？',
             a: 'ルーティン コーディングタスク向けに（自動補完、単一ファイル編集、一般的なリファクター）、ギャップは狭く、継続的に閉まっています。ハードマルチステップ推論上、大規模コンテキスト全体リポジトリ作業、および希少ライブラリ利用向けには、ギャップは実際のままです。実用的含意：ほとんどのインタラクティブエディタ作業向けには、24GBのGPUでQwen3-Coder 30Bを実行することは「十分」で70～90%のタスク向けクラウドコーディングアシスタントを置き換える；残り10～30%はフロンティア閉じたモデルは依然として前方に引っ張ります。',
           },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -2430,7 +2430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '开放源代码编码模型是否追上Claude/GPT？',
             a: '在例行编码任务上（自动补完、单文件编辑、常见重构），差距狭窄且持续关闭。在硬多步推理、大规模上下文整个存储库工作和罕见库使用上，差距仍然真实。实际含义：对于大多数交互式编辑器工作，在24GB GPU上运行Qwen3-Coder 30B对于70～90%任务"足够好"以替换云编码助手；剩余10～30%是前沿闭源模型仍然拉开。',
           },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。" },
         ],
       },
       relatedReading: {
@@ -2953,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Los modelos de código open source están alcanzando a Claude/GPT?',
             a: 'En tareas de código rutinarias (autocompletado, ediciones de un solo archivo, refactorizaciones comunes), la brecha es estrecha y sigue cerrándose. En razonamiento multistep difícil, trabajo con repositorios completos de gran contexto y uso de bibliotecas poco comunes, la brecha sigue siendo real. Implicación práctica: para la mayoría del trabajo interactivo en el editor, ejecutar Qwen3-Coder 30B en una GPU de 24 GB es "suficientemente bueno" para reemplazar los asistentes de código en la nube en el 70-90 % de las tareas; el 10-30 % restante es donde los modelos cerrados de frontera siguen por delante.',
           },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado." },
         ],
       },
       relatedReading: {
@@ -3603,7 +3603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Os modelos de código open source estão alcançando o Claude/GPT?',
             a: 'Em tarefas de código rotineiras (autocompletar, edições de um único arquivo, refatorações comuns), a diferença é estreita e continua diminuindo. Em raciocínio multietapas difícil, trabalho com repositórios completos de grande contexto e uso de bibliotecas pouco comuns, a diferença ainda é real. Implicação prática: para a maioria do trabalho interativo no editor, executar o Qwen3-Coder 30B em uma GPU de 24 GB é "bom o suficiente" para substituir os assistentes de código na nuvem em 70-90% das tarefas; os 10-30% restantes são onde os modelos fechados de fronteira ainda estão à frente.',
           },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
         ],
       },
       relatedReading: {
@@ -4223,7 +4223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'هل يمكنني ضبط أي من هذه النماذج دقيقاً على قاعدة شيفرتي؟', a: 'جميع الستة تسمح بالضبط الدقيق بموجب تراخيصها المعنية، والأكثر مرونةً منها هي نماذج Apache 2.0 (Qwen3-Coder وDeepSeek-V3 وGranite Code). الضبط الدقيق الفعّال لنموذج 30B يتطلب VRAM أكثر من الاستنتاج — عادةً 80 جيجابايت أو أكثر لـ LoRA، وأكثر للضبط الدقيق الكامل. لمعظم القرّاء، التوليد المعزَّز بالاسترجاع مقابل فهرس قاعدة الشيفرة هو خطوة أولى أفضل من الضبط الدقيق.' },
             { q: 'ما النموذج الذي يدعم أكثر عدد من لغات البرمجة؟', a: 'StarCoder 2 — مجموعة بيانات تدريبه تمتد عبر مئات لغات البرمجة بما فيها اللغات المتخصصة (Lua وHaskell وSolidity وElm وJulia وNim وZig). لقواعد الشيفرة متعددة اللغات أو العمل في لغات أقل شيوعاً، StarCoder 2 15B هو أفضل خيار مفتوح الأوزان رغم أن جودته المطلقة في Python وTypeScript تتأخر عن القادة.' },
             { q: 'هل نماذج البرمجة مفتوحة المصدر تلحق بـ Claude وGPT؟', a: 'في مهام البرمجة الروتينية (الإكمال التلقائي وتحرير ملف واحد وإعادة الهيكلة الشائعة)، الفجوة ضيقة وتستمر في الإغلاق. في الاستنتاج متعدد الخطوات الصعب والعمل على مستودعات واسعة السياق واستخدام المكتبات النادرة، الفجوة لا تزال حقيقية. التداعي العملي: لمعظم أعمال التحرير التفاعلي، تشغيل Qwen3-Coder 30B على معالج رسومات 24 جيجابايت "كافٍ" لاستبدال مساعدي البرمجة السحابيين في 70-90٪ من المهام؛ نسبة الـ 10-30٪ المتبقية هي حيث لا تزال النماذج المغلقة الطليعية تتقدم.' },
-            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+            { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum." },
           ],
       },
       relatedReading: {
@@ -4873,7 +4873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '오픈 소스 코딩 모델이 Claude/GPT를 따라잡고 있습니까?',
             a: '일상적인 코드 작업(자동완성, 단일 파일 편집, 일반적인 리팩토링)에서 격차는 좁고 계속 줄어들고 있습니다. 어렵고 복잡한 멀티스텝 추론, 큰 컨텍스트 전체 저장소 작업, 드물게 사용되는 라이브러리에서 격차는 여전히 실제입니다. 실용적인 의미: 대부분의 에디터 내 대화형 작업에서 24 GB GPU에서 Qwen3-Coder 30B를 실행하는 것은 작업의 70-90%에서 클라우드 코딩 보조 도구를 대체할 "충분히 좋습니다". 나머지 10-30%는 폐쇄 최전선 모델이 여전히 앞서는 부분입니다.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {

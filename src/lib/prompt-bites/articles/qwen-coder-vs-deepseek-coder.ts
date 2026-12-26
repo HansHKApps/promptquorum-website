@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Are both free for commercial use?',
             a: 'Qwen2.5-Coder 14B, Qwen3-Coder 30B and Qwen3.6 27B list Apache 2.0 on their model cards. DeepSeek-Coder-V2 uses the DeepSeek model license, which states that the series supports commercial use. Read the license text before you ship a product.',
           },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it." },
         ],
       },
       relatedReading: {
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Sind beide kostenlos für kommerzielle Nutzung?',
             a: 'Qwen2.5-Coder 14B, Qwen3-Coder 30B und Qwen3.6 27B nennen auf ihren Model Cards Apache 2.0. DeepSeek-Coder-V2 nutzt die DeepSeek-Modelllizenz, die kommerzielle Nutzung der Reihe ausdrücklich unterstützt. Lesen Sie den Lizenztext, bevor Sie ein Produkt ausliefern.',
           },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet." },
         ],
       },
       relatedReading: {
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '¿Ambos son gratuitos para uso comercial?',
             a: 'Qwen2.5-Coder 14B, Qwen3-Coder 30B y Qwen3.6 27B indican Apache 2.0 en sus model cards. DeepSeek-Coder-V2 usa la licencia de modelo de DeepSeek, que afirma que la serie admite uso comercial. Lee el texto de la licencia antes de lanzar un producto.',
           },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado." },
         ],
       },
       relatedReading: {
@@ -432,7 +432,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Os dois são gratuitos para uso comercial?',
             a: 'Qwen2.5-Coder 14B, Qwen3-Coder 30B e Qwen3.6 27B indicam Apache 2.0 nos model cards. O DeepSeek-Coder-V2 usa a licença de modelo da DeepSeek, que afirma que a série permite uso comercial. Leia o texto da licença antes de lançar um produto.',
           },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
         ],
       },
       relatedReading: {
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Les deux sont-ils utilisables gratuitement en usage commercial ?',
             a: 'Qwen2.5-Coder 14B, Qwen3-Coder 30B et Qwen3.6 27B indiquent Apache 2.0 sur leurs model cards. DeepSeek-Coder-V2 utilise la licence de modèle DeepSeek, qui précise que la série autorise l\'usage commercial. Lisez le texte de la licence avant de livrer un produit.',
           },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé." },
         ],
       },
       relatedReading: {
@@ -650,7 +650,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'どちらも商用利用は無料ですか？',
             a: 'Qwen2.5-Coder 14B、Qwen3-Coder 30B、Qwen3.6 27Bは、モデルカードでApache 2.0と記載されています。DeepSeek-Coder-V2はDeepSeekモデルライセンスで、シリーズが商用利用をサポートすると記載されています。製品に組み込む前にライセンス本文を確認してください。',
           },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -759,7 +759,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '两者都可以免费商用吗？',
             a: 'Qwen2.5-Coder 14B、Qwen3-Coder 30B 和 Qwen3.6 27B 在模型卡上标注 Apache 2.0。DeepSeek-Coder-V2 使用 DeepSeek 模型许可证，其中说明该系列支持商业使用。发布产品前请阅读许可证全文。',
           },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。" },
         ],
       },
       relatedReading: {
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'هل كلاهما مجاني للاستخدام التجاري؟',
             a: 'يذكر كل من Qwen2.5-Coder 14B وQwen3-Coder 30B وQwen3.6 27B ترخيص Apache 2.0 في بطاقاته. ويستخدم DeepSeek-Coder-V2 ترخيص نموذج DeepSeek الذي ينص على أن السلسلة تدعم الاستخدام التجاري. اقرأ نص الترخيص قبل إطلاق منتج.',
           },
-          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum." },
         ],
       },
       relatedReading: {
@@ -1005,7 +1005,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '둘 다 상업적 이용이 무료입니까?',
             a: 'Qwen2.5-Coder 14B, Qwen3-Coder 30B, Qwen3.6 27B는 모델 카드에 Apache 2.0을 표시합니다. DeepSeek-Coder-V2는 DeepSeek 모델 라이선스를 사용하며, 이 시리즈가 상업적 이용을 지원한다고 명시합니다. 제품을 출시하기 전에 라이선스 전문을 읽으십시오.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {

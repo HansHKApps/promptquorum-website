@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-26",
   "models": [
     {
       "company": "Supersonic Labs",
@@ -283,7 +283,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://ai.google.dev/gemma/docs",
-      "verified_date": "2026-09-14",
+      "verified_date": "2026-12-26",
       "notes": "CONFIRMED (2026-09-14) via Google's own ai.google.dev/gemma/docs page: 'Gemma 4 released with text, audio and image input and long up to 256K context window', 140+ language support. Resolves the prior cycle's flag ('not yet cross-checked against Google's own Gemma release page'). Also corroborated via AWS Bedrock's Google catalog (31B, 26B-A4B, E2B variants)."
     },
     {
@@ -391,7 +391,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://docs.mistral.ai/models/overview",
-      "verified_date": "2026-09-14",
+      "verified_date": "2026-12-26",
       "notes": "Successor generation to 'Mistral Small' / 'Mistral Small 3.1', which the site mentions 23x under the older name."
     },
     {
@@ -412,11 +412,11 @@
       "model": "Codestral",
       "type": "closed",
       "release_date": "2025-08",
-      "status": "current",
+      "status": "deprecated",
       "superseded_by": null,
       "source_url": "https://docs.mistral.ai/models/overview",
-      "verified_date": "2026-09-14",
-      "notes": "Premier tier, version tag v25.08. Site mentions 'Codestral 22B' (6x) — that's the original 2024 open-weight release; current Codestral is API-only/Premier per Mistral's own docs. Flag any page presenting 22B as 'the current Codestral' for review."
+      "verified_date": "2026-12-26",
+      "notes": "Premier tier, version tag v25.08. Site mentions 'Codestral 22B' (6x) — that's the original 2024 open-weight release; current Codestral is API-only/Premier per Mistral's own docs. Flag any page presenting 22B as 'the current Codestral' for review. Codestral 25.08 deprecated 2026-11-30, retires 2026-12-31."
     },
     {
       "company": "DeepSeek",
@@ -940,11 +940,11 @@
       "model": "Kimi K2.7 Code",
       "type": "open-weight",
       "release_date": "2026-06",
-      "status": "current",
+      "status": "deprecated",
       "superseded_by": null,
-      "source_url": "https://platform.kimi.ai",
-      "verified_date": "2026-09-14",
-      "notes": "Coding-focused agentic model built on Kimi K2.6, per Moonshot AI. Confirmed live on platform.kimi.ai and already used as canonical current content in src/lib/local-llms/articles/top-open-source-models-ollama.ts (refreshed 2026-07-14). This is the entry the Kimi K2.6 record's notes flagged as 'not yet added — check platform.kimi.ai on next cycle'; added here 2026-07-29."
+      "source_url": "https://platform.kimi.ai/docs/models",
+      "verified_date": "2026-12-26",
+      "notes": "Coding-focused agentic model built on Kimi K2.6, per Moonshot AI. Confirmed live on platform.kimi.ai and already used as canonical current content in src/lib/local-llms/articles/top-open-source-models-ollama.ts (refreshed 2026-07-14). This is the entry the Kimi K2.6 record's notes flagged as 'not yet added — check platform.kimi.ai on next cycle'; added here 2026-07-29. No longer available to new API users; deprecation expected late December 2026."
     },
     {
       "company": "Poolside",
@@ -1243,7 +1243,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://deepmind.google/models/gemini/",
-      "verified_date": "2026-09-14",
+      "verified_date": "2026-12-26",
       "notes": "'Best for tackling complex agentic tasks at scale' per Google's own model page (2026-09-14 fetch) -- supersedes Gemini 3.7 Flash. Page still lists 'Gemini 3.5 Pro' as 'coming soon' (unreleased) — do not add until it actually ships."
     },
     {
@@ -1336,11 +1336,11 @@
       "model": "GLM-5.3",
       "type": "open-weight",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://github.com/zai-org/GLM-5",
-      "verified_date": "2026-09-14",
-      "notes": "Z.ai's own README lists GLM-5.3 (and a GLM-5.3-Flash variant) ahead of GLM-5.2, citing a '50% improvement over GLM-5.2' on complex coding and long-horizon tasks. AWS Bedrock's Z.AI catalog still only lists GLM 4.7 / GLM 4.7 Flash / GLM 5 (plain) as of this check — expected cloud-host lag, consistent with this family's established pattern. Re-confirmed current 2026-09-14, no newer GLM version found."
+      "status": "superseded",
+      "superseded_by": "GLM-5.4",
+      "source_url": "https://huggingface.co/zai-org/GLM-5.4",
+      "verified_date": "2026-12-26",
+      "notes": "Z.ai's own README lists GLM-5.3 (and a GLM-5.3-Flash variant) ahead of GLM-5.2, citing a '50% improvement over GLM-5.2' on complex coding and long-horizon tasks. AWS Bedrock's Z.AI catalog still only lists GLM 4.7 / GLM 4.7 Flash / GLM 5 (plain) as of this check — expected cloud-host lag, consistent with this family's established pattern. Re-confirmed current 2026-09-14, no newer GLM version found. GLM-5.4 is the newer flagship."
     },
     {
       "company": "Zhipu AI / Z.ai",
@@ -1363,7 +1363,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://platform.kimi.ai",
-      "verified_date": "2026-11-09",
+      "verified_date": "2026-12-26",
       "notes": "STATUS CHANGED 2026-11-09 from superseded to current: no Moonshot page read (K3 and K3.1 Pro forum posts, GitHub README, Hugging Face org page) says K3 is replaced, deprecated or retired; both models are listed, K3.1 Pro (2026-10-23) is 'the first model in our new K3.1 series' and is newer and more capable. Release date = Moonshot forum announcement post of 2026-07-22 (page extraction, not verbatim). 2.8T total / 104B active, 1M context, API id kimi-k3, 'Kimi K3 License' per the README. TYPE CONFLICT, unresolved: this entry says closed, but Moonshot's GitHub README for Kimi K3 states the weights are released under the Kimi K3 License and a moonshotai/Kimi-K3 repo exists on Hugging Face. Treat as weights-available under a custom license until the owner decides the type label. Earlier note: 'Kimi's most capable flagship model to date' per Moonshot's own platform page, 1M-token context, positioned for software engineering / knowledge work / deep reasoning. Supersedes Kimi K2.6 as the general-purpose flagship. Kimi K2.7 Code (coding-specialist) remains a separate current entry, not superseded by K3. CORRECTION (2026-08-27, same-cycle re-check): confirmed via huggingface.co/moonshotai/Kimi-K3 that K3 ships under a proprietary \"Kimi K3 License\", not open-weight -- unlike K2.6/K2.7 Code. It is NOT a valid local/Ollama substitute for K2.6. Do not treat K2.6 as stale in any local-LLM/Ollama context; K3 supersedes it only as the closed hosted-API flagship."
     },
     {
@@ -1411,7 +1411,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://docs.mistral.ai/models/overview",
-      "verified_date": "2026-09-14",
+      "verified_date": "2026-12-26",
       "notes": "New small-model family per Mistral's own model catalog: Ministral 3 14B, Ministral 3 8B, Ministral 3 3B. Corroborated via AWS Bedrock (Ministral 14B 3.0, Ministral 3 8B, Ministral 3B). Relevant for this site's low-VRAM local-LLM hardware-tier content — not yet checked against any current site mentions this cycle."
     },
     {
@@ -2284,11 +2284,11 @@
       "model": "DeepSeek-V4.1-Flash-1017",
       "type": "open-weight",
       "release_date": "2026-10-17",
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://api-docs.deepseek.com/quick_start/your_first_api_call",
-      "verified_date": "2026-11-09",
-      "notes": "Now serves the deepseek-flash API alias, replacing DeepSeek V4-Flash. Per DeepSeek's own API docs (2026-11-09 fetch); naming follows DeepSeek's snapshot convention (date suffix = Oct 17, 2026). Weights distribution (license/HF/ModelScope) not independently confirmed this cycle -- verify before citing license terms."
+      "status": "superseded",
+      "superseded_by": "DeepSeek-V4.1-Flash-1214",
+      "source_url": "https://api-docs.deepseek.com/updates/",
+      "verified_date": "2026-12-26",
+      "notes": "Now serves the deepseek-flash API alias, replacing DeepSeek V4-Flash. Per DeepSeek's own API docs (2026-11-09 fetch); naming follows DeepSeek's snapshot convention (date suffix = Oct 17, 2026). Weights distribution (license/HF/ModelScope) not independently confirmed this cycle -- verify before citing license terms. API deepseek-flash now serves the 1214 build."
     },
     {
       "company": "Mistral AI",
@@ -3448,11 +3448,11 @@
       "model": "Claude Opus 5.5",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
-      "verified_date": "2026-10-18",
-      "notes": "Confirmed current per Anthropic's own models overview page (2026-10-18 fetch). Pricing: $4/MTok input, $20/MTok output. 1M-token context, 128K max output, knowledge cutoff June 2026, retirement no sooner than 2027-09-22. Supersedes Claude Opus 5."
+      "status": "superseded",
+      "superseded_by": "Claude Opus 5.6",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "verified_date": "2026-12-26",
+      "notes": "Confirmed current per Anthropic's own models overview page (2026-10-18 fetch). Pricing: $4/MTok input, $20/MTok output. 1M-token context, 128K max output, knowledge cutoff June 2026, retirement no sooner than 2027-09-22. Supersedes Claude Opus 5. Listed under all models, no longer under latest models."
     },
     {
       "company": "Anthropic",
@@ -3460,11 +3460,11 @@
       "model": "Claude Sonnet 5.5",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
-      "verified_date": "2026-10-18",
-      "notes": "Confirmed current per Anthropic's own models overview page (2026-10-18 fetch). Pricing: $2/MTok input, $10/MTok output. 1M-token context, 128K max output, knowledge cutoff June 2026, retirement no sooner than 2027-09-28. Supersedes Claude Sonnet 5."
+      "status": "superseded",
+      "superseded_by": "Claude Sonnet 5.6",
+      "source_url": "https://platform.claude.com/docs/en/models/overview",
+      "verified_date": "2026-12-26",
+      "notes": "Confirmed current per Anthropic's own models overview page (2026-10-18 fetch). Pricing: $2/MTok input, $10/MTok output. 1M-token context, 128K max output, knowledge cutoff June 2026, retirement no sooner than 2027-09-28. Supersedes Claude Sonnet 5. Listed under all models, no longer under latest models."
     },
     {
       "company": "Anthropic",
@@ -3475,7 +3475,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
-      "verified_date": "2026-10-18",
+      "verified_date": "2026-12-26",
       "notes": "Confirmed current per Anthropic's own models overview page (2026-10-18 fetch). Pricing: from $0.10/MTok input, from $0.50/MTok output. 1M-token context, 128K max output, knowledge cutoff June 2026, retirement no sooner than 2027-10-07. Supersedes Claude Haiku 4.5 as the fastest/cheapest current Claude tier."
     },
     {
@@ -3499,7 +3499,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://developers.openai.com/api/docs/models",
-      "verified_date": "2026-10-18",
+      "verified_date": "2026-12-26",
       "notes": "Confirmed current per OpenAI's own models docs (2026-10-18 fetch). Cost-optimized tier of the GPT-6 family, $0.10/MTok input, $0.50/MTok output. 1.05M-token context, knowledge cutoff May 2026. Part of the three-tier GPT-6 lineup: Astra (most capable) / Sol (balanced) / Luna (cost-optimized)."
     },
     {
@@ -3511,7 +3511,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://mistral.ai/news/introducing-mistral-large-4",
-      "verified_date": "2026-10-18",
+      "verified_date": "2026-12-26",
       "notes": "Released 2026-10-06 per mistral.ai/news (top item in Research section, 2026-10-18 fetch). Version tag v26.10. Listed as current on docs.mistral.ai/models/overview alongside Mistral Medium 3.5, Mistral Small 4, and the Ministral 3 family. Supersedes Mistral Large 3."
     },
     {
@@ -3532,11 +3532,11 @@
       "model": "Gemini 4 Argon",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://aistudio.google.com/docs/models",
-      "verified_date": "2026-11-09",
-      "notes": "Confirmed as new flagship per Google's own Gemini model page (2026-10-18 fetch): described as 'next era of frontier intelligence, built to solve your hardest problems', rolling out to Google AI Pro and Ultra subscribers. No release date given on the page. Supersedes Gemini 3.1 Pro as the general-purpose flagship. Flash/Flash-Lite/Deep Think tiers were not explicitly listed as superseded by this page — keep them as current until a dedicated API docs page confirms otherwise."
+      "status": "deprecated",
+      "superseded_by": "Gemini 4 Carbon",
+      "source_url": "https://aistudio.google.com/docs/deprecations",
+      "verified_date": "2026-12-26",
+      "notes": "Confirmed as new flagship per Google's own Gemini model page (2026-10-18 fetch): described as 'next era of frontier intelligence, built to solve your hardest problems', rolling out to Google AI Pro and Ultra subscribers. No release date given on the page. Supersedes Gemini 3.1 Pro as the general-purpose flagship. Flash/Flash-Lite/Deep Think tiers were not explicitly listed as superseded by this page — keep them as current until a dedicated API docs page confirms otherwise. Deprecated; requests rerouted to Gemini 4 Carbon from 2026-12-15."
     },
     {
       "company": "Meta",
@@ -3643,7 +3643,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://platform.kimi.ai",
-      "verified_date": "2026-11-09",
+      "verified_date": "2026-12-26",
       "notes": "Release date = Moonshot forum announcement of 2026-10-23 ('the first model in our new K3.1 series', 'our most capable 3T-class open-weight model to date', 1M context; page extraction, not verbatim). A moonshotai/Kimi-K3.1-Pro repo (tag 2.8T) is listed on Hugging Face; its license, active parameters and API id are not on the pages read. K3.1 Pro Highspeed ('2-3x the speed') is announced in the same post. No page says K3 is replaced. TYPE CONFLICT, unresolved: this entry says closed, but Moonshot's GitHub README for Kimi K3 states the weights are released under the Kimi K3 License and a moonshotai/Kimi-K3 repo exists on Hugging Face. Treat as weights-available under a custom license until the owner decides the type label. Earlier note: Moonshot AI's current flagship per platform.kimi.ai (2026-10-25 fetch via agent). 1M-token context, vision input, described as superior to Kimi K3 for software engineering and knowledge work. Kimi K3.1 Pro Highspeed (same model, ~2-3x speed) confirmed as a separate API endpoint. Release date not published. Closed/proprietary license — not open-weight, not a valid Ollama substitute for Kimi K2.6 (same caveat as Kimi K3). Supersedes Kimi K3 as the closed hosted-API flagship."
     },
     {
@@ -3667,7 +3667,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://docs.mistral.ai/models/overview",
-      "verified_date": "2026-10-25",
+      "verified_date": "2026-12-26",
       "notes": "Mistral's current OCR model (version v4.1, Premier tier), per docs.mistral.ai/models/overview (2026-10-25 fetch via agent). Structured OCR with bounding boxes. API-only. First OCR entry in this registry — no prior Mistral OCR entry existed; any older 'Mistral OCR' site mentions likely refer to this or an earlier version of the same product."
     },
     {
@@ -3955,7 +3955,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://www.anthropic.com/news/claude-fable-5-2",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "General-access successor to Claude Fable 5.1; shares underlying model with Claude Mythos 5.2 (access-tier variant)."
     },
     {
@@ -3967,7 +3967,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://www.anthropic.com/news/claude-fable-5-2",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Vetted-access-tier variant of Claude Fable 5.2 (cybersecurity/life-sciences verification programs); same underlying model as Fable 5.2, different access rules."
     },
     {
@@ -3991,7 +3991,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Efficient successor to GPT-6.1 Sol, same release as GPT-6.2 Astra. RE-VERIFIED 2026-11-22: developers.openai.com/api/docs/models (direct fetch) confirms GPT-6.2 Sol as current, $2/$10 MTok, knowledge cutoff July 2026. Original entry (2026-11-19) had HTTP 403 on announcement page; primary API docs page resolved this cycle."
     },
     {
@@ -4003,7 +4003,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Based on Gemini 4 Argon; heavier frontier model for long-horizon/deep-reasoning work. Argon remains current/listed, not superseded."
     },
     {
@@ -4015,7 +4015,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Adapted from Gemini 4 Carbon; fast/everyday-execution sibling model. No full critical-capability assessment required (no material capability gain over Argon)."
     },
     {
@@ -4027,7 +4027,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Adapted from Gemini 4 Carbon; safety evaluated against Hydrogen (comparable) and Argon (no material capability change, Argon critical-capability determination carried forward). Full Safety & Security Report pending at verification time."
     },
     {
@@ -4039,7 +4039,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Successor to Qwen3.8-Max; new Qwen4 MoE architecture, 1M-token context. Flagship weights not open at launch; Alibaba states smaller open-weight Qwen4 models will follow."
     },
     {
@@ -4051,7 +4051,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://developers.openai.com/api/docs/models",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Confirmed current on developers.openai.com/api/docs/models (direct fetch 2026-11-22). Fast and efficient tier of the GPT-6 lineup, $1/$5 MTok. Name-matched successor to GPT-5.6 Terra, closing the LINEAGE_DANGLING flag on that entry. Distinct from GPT-6.2 Astra (flagship, $8/$40) and GPT-6.2 Sol (balanced, $2/$10)."
     },
     {
@@ -4096,11 +4096,11 @@
       "model": "MiniMax M3",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://huggingface.co/MiniMaxAI",
-      "verified_date": "2026-11-22",
-      "notes": "Confirmed on huggingface.co/MiniMaxAI (2026-11-22 fetch). MiniMax's current flagship LLM, 427B multimodal, natively handles text/image/video. Distinct from MiniMax H3 (video generation, already in registry) — M3 is a general-purpose large language model. MiniMax M2/M2.1/M2.5 are earlier superseded generations not yet tracked in this registry. Added as a gap: the registry previously tracked MiniMax only for video generation."
+      "status": "superseded",
+      "superseded_by": "MiniMax M4",
+      "source_url": "https://platform.minimax.io/docs/release-notes/models",
+      "verified_date": "2026-12-26",
+      "notes": "Confirmed on huggingface.co/MiniMaxAI (2026-11-22 fetch). MiniMax's current flagship LLM, 427B multimodal, natively handles text/image/video. Distinct from MiniMax H3 (video generation, already in registry) — M3 is a general-purpose large language model. MiniMax M2/M2.1/M2.5 are earlier superseded generations not yet tracked in this registry. Added as a gap: the registry previously tracked MiniMax only for video generation. MiniMax M4 is the new flagship."
     },
     {
       "company": "MiniMax",
@@ -4135,7 +4135,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://platform.kimi.ai",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Confirmed real on platform.kimi.ai and AWS Bedrock (2026-11-22 cycle). Announced in the same Moonshot forum post as Kimi K3.1 Pro (2026-10-23); same intelligence as K3.1 Pro at approximately 3x speed. Separate API endpoint from K3.1 Pro. Release date = forum announcement date, same as K3.1 Pro. The K3.1 Pro registry entry notes this model but had not added it as its own entry."
     },
     {
@@ -4147,7 +4147,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://mistral.ai/news/magistral",
-      "verified_date": "2026-11-22",
+      "verified_date": "2026-12-26",
       "notes": "Confirmed on mistral.ai/news/magistral (2026-11-22 fetch). Released 2025-06-10. Mistral's first reasoning model in a small form factor, 24B parameters, Apache 2.0. Available on AWS Bedrock as 'Magistral Small 2509' (a date-tagged variant). Co-developed for step-by-step reasoning at a local/edge-deployable size. Added this cycle as a gap — this is an older release that was never entered in the registry."
     },
     {
@@ -4279,7 +4279,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://ai.google.dev/gemini-api/docs/models",
-      "verified_date": "2026-12-06",
+      "verified_date": "2026-12-26",
       "notes": "Real-time multimodal streaming model from the Gemini 4 family (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only. Distinct from Gemini 4 Carbon/Hydrogen/Neon (added prior cycle)."
     },
     {
@@ -4291,7 +4291,7 @@
       "status": "current",
       "superseded_by": null,
       "source_url": "https://ai.google.dev/gemini-api/docs/models",
-      "verified_date": "2026-12-06",
+      "verified_date": "2026-12-26",
       "notes": "Real-time translation variant of Gemini 4 Live (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only."
     },
     {
@@ -4312,11 +4312,11 @@
       "model": "Nano Banana 2.1",
       "type": "closed",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
-      "source_url": "https://ai.google.dev/gemini-api/docs/models",
-      "verified_date": "2026-12-06",
-      "notes": "Image generation model from Google (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only. Family assigned as Imagen pending official family classification."
+      "status": "superseded",
+      "superseded_by": "Nano Banana 3",
+      "source_url": "https://deepmind.google/models/model-cards/",
+      "verified_date": "2026-12-26",
+      "notes": "Image generation model from Google (confirmed ai.google.dev/gemini-api/docs/models, 2026-12-06 fetch). Closed/API-only. Family assigned as Imagen pending official family classification. Newer image model listed 2026-12-08."
     },
     {
       "company": "DeepSeek",
@@ -4338,7 +4338,7 @@
       "release_date": "2026-12-11",
       "status": "current",
       "source_url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
-      "verified_date": "2026-12-18",
+      "verified_date": "2026-12-26",
       "notes": "API id gpt-6.3-astra per the OpenAI model page; release date from press coverage (MacRumors, 2026-12-11)."
     },
     {
@@ -4349,8 +4349,284 @@
       "release_date": "2026-12-03",
       "status": "current",
       "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "verified_date": "2026-12-18",
+      "verified_date": "2026-12-26",
       "notes": "Apache 2.0 per the Hugging Face model card; release_date is the repository creation date."
+    },
+    {
+      "company": "Anthropic",
+      "family": "Claude",
+      "model": "Claude Opus 5.6",
+      "type": "closed",
+      "release_date": "2026-12-21",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "verified_date": "2026-12-26",
+      "notes": "API id claude-opus-5-6."
+    },
+    {
+      "company": "Anthropic",
+      "family": "Claude",
+      "model": "Claude Sonnet 5.6",
+      "type": "closed",
+      "release_date": "2026-12-21",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "verified_date": "2026-12-26",
+      "notes": "API id claude-sonnet-5-6."
+    },
+    {
+      "company": "OpenAI",
+      "family": "GPT",
+      "model": "GPT-6.2 Cyber",
+      "type": "closed",
+      "release_date": "2026-12-21",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "verified_date": "2026-12-26",
+      "notes": "Restricted access (Daybreak)."
+    },
+    {
+      "company": "OpenAI",
+      "family": "GPT",
+      "model": "GPT-Live-1.2",
+      "type": "closed",
+      "release_date": "2026-12-18",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "verified_date": "2026-12-26",
+      "notes": "Voice and video model."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Helium",
+      "type": "closed",
+      "release_date": "2026-12-18",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "verified_date": "2026-12-26",
+      "notes": "Adapted from Gemini 4 Hydrogen."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Decision 2",
+      "type": "closed",
+      "release_date": "2026-12-15",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "verified_date": "2026-12-26",
+      "notes": "Returns probability scores, not text."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Titanium",
+      "type": "closed",
+      "release_date": "2026-12-16",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "verified_date": "2026-12-26",
+      "notes": "Restricted access, cyber defence."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Live 1",
+      "type": "closed",
+      "release_date": "2026-12-16",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://deepmind.google/models/model-cards/",
+      "verified_date": "2026-12-26",
+      "notes": "Live API model."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Live Duplex 1",
+      "type": "closed",
+      "release_date": "2026-12-16",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://deepmind.google/models/model-cards/",
+      "verified_date": "2026-12-26",
+      "notes": "Live API model."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Transcribe 1",
+      "type": "closed",
+      "release_date": "2026-12-10",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://deepmind.google/models/model-cards/",
+      "verified_date": "2026-12-26",
+      "notes": "Speech to text."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Lyria",
+      "model": "Lyria 4",
+      "type": "closed",
+      "release_date": "2026-12-15",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://deepmind.google/models/model-cards/",
+      "verified_date": "2026-12-26",
+      "notes": "Music generation."
+    },
+    {
+      "company": "Google",
+      "family": "Nano Banana",
+      "model": "Nano Banana 3",
+      "type": "closed",
+      "release_date": "2026-12-08",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://deepmind.google/models/model-cards/",
+      "verified_date": "2026-12-26",
+      "notes": "Image model."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "MedGemma",
+      "model": "MedGemma 2",
+      "type": "open-weight",
+      "release_date": "2026-12-03",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "verified_date": "2026-12-26",
+      "notes": "E4B and 26B A4B sizes, built on Gemma 4."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "MedGemma",
+      "model": "MedGemma",
+      "type": "open-weight",
+      "release_date": null,
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://ai.google.dev/gemma/docs/releases",
+      "verified_date": "2026-12-26",
+      "notes": "Family name, used generically; current generation MedGemma 2."
+    },
+    {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Mistral 5 Nano",
+      "type": "open-weight",
+      "release_date": "2026-12-17",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "verified_date": "2026-12-26",
+      "notes": "Public preview; 95B total, 6.7B active."
+    },
+    {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Mistral 5 Flash",
+      "type": "open-weight",
+      "release_date": "2026-12-17",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "verified_date": "2026-12-26",
+      "notes": "Public preview; 422B total, 24.1B active."
+    },
+    {
+      "company": "DeepSeek",
+      "family": "DeepSeek",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "type": "open-weight",
+      "release_date": "2026-12-14",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://api-docs.deepseek.com/updates/",
+      "verified_date": "2026-12-26",
+      "notes": "API name deepseek-flash."
+    },
+    {
+      "company": "MiniMax",
+      "family": "MiniMax",
+      "model": "MiniMax M4",
+      "type": "open-weight",
+      "release_date": "2026-12-03",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://platform.minimax.io/docs/release-notes/models",
+      "verified_date": "2026-12-26",
+      "notes": "New flagship."
+    },
+    {
+      "company": "Zhipu AI / Z.ai",
+      "family": "GLM",
+      "model": "GLM-5.4",
+      "type": "open-weight",
+      "release_date": "2026-12-01",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://huggingface.co/zai-org/GLM-5.4",
+      "verified_date": "2026-12-26",
+      "notes": "Flagship coding and agentic model."
+    },
+    {
+      "company": "Cohere",
+      "family": "Transcribe",
+      "model": "Cohere Transcribe 2",
+      "type": "open-weight",
+      "release_date": "2026-12-07",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.cohere.com/changelog/transcribe-2",
+      "verified_date": "2026-12-26",
+      "notes": "Speech recognition, Apache 2.0."
+    },
+    {
+      "company": "Cohere",
+      "family": "Transcribe",
+      "model": "Cohere Transcribe 2 Nano",
+      "type": "open-weight",
+      "release_date": "2026-12-07",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://docs.cohere.com/changelog/transcribe-2",
+      "verified_date": "2026-12-26",
+      "notes": "Speech recognition, Apache 2.0."
+    },
+    {
+      "company": "Cohere",
+      "family": "Parse",
+      "model": "Cohere Parse 5.1",
+      "type": "closed",
+      "release_date": "2026-12-16",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://cohere.com/blog/parse-5-1",
+      "verified_date": "2026-12-26",
+      "notes": "Document parsing."
+    },
+    {
+      "company": "Microsoft",
+      "family": "MAI",
+      "model": "MAI Transcribe 2.5",
+      "type": "closed",
+      "release_date": "2026-12-03",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://microsoft.ai/blog/",
+      "verified_date": "2026-12-26",
+      "notes": "Speech recognition."
     }
   ],
   "sources": [

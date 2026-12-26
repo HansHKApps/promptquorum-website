@@ -53,6 +53,12 @@
       "action": "refresh",
       "summary": "Weekly retrieval cycle 2026-11-19: added Claude Fable 5.2/Mythos 5.2, GPT-6.2 Astra/Sol, Gemini 4 Carbon/Hydrogen/Neon, Qwen4-Max; superseded Fable 5.1, GPT-6 Astra, GPT-6.1 Sol, Qwen3.8-Max. Diff flags: 10 files mention stale GPT-6 Astra, 6 files GPT-6.1 Sol, 1 file Claude Fable 5.1.",
       "branch": "session/model-registry-refresh-2026-11-19"
+    },
+    {
+      "date": "2026-12-26",
+      "action": "refresh",
+      "summary": "2026-12-26 retrieval: checked official pages/HF orgs of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Meta, Microsoft, Qwen, Z.ai, Moonshot, MiniMax, Cohere for releases since 12-06; added new models, updated superseded/deprecated status. Warn-only model-name backlog not burned down.",
+      "branch": "session/top200-sefh"
     }
   ]
 }

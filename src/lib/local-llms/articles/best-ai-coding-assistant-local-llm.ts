@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does any AI coding tool work fully offline?',
-            a: 'LM Studio can run fully offline ([docs](https://lmstudio.ai/docs/app/offline)). Cloud editors need a connection.',
+            a: 'According to its [documentation](https://lmstudio.ai/docs/app/offline), LM Studio can run without an internet connection. PromptQuorum has not tested a fully offline coding setup. Cloud editors need a connection.',
           },
           {
             q: 'How do I switch from GitHub Copilot to a local alternative?',
@@ -840,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Alguna herramienta de código IA funciona totalmente sin conexión?',
-            a: 'LM Studio puede funcionar totalmente sin conexión ([documentación](https://lmstudio.ai/docs/app/offline)). Los editores en la nube necesitan conexión.',
+            a: 'Según su [documentación](https://lmstudio.ai/docs/app/offline), LM Studio puede funcionar sin conexión a internet. PromptQuorum no ha probado una configuración de programación totalmente sin conexión. Los editores en la nube necesitan conexión.',
           },
           {
             q: '¿Cómo paso de GitHub Copilot a una alternativa local?',
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تعمل أي أداة دون اتصال تمامًا؟',
-            a: 'يمكن تشغيل LM Studio دون اتصال بالكامل ([الوثائق](https://lmstudio.ai/docs/app/offline)). المحررات السحابية تحتاج اتصالًا.',
+            a: 'وفق [وثائقه](https://lmstudio.ai/docs/app/offline)، يمكن تشغيل LM Studio دون اتصال بالإنترنت. لم تختبر PromptQuorum إعداد برمجة يعمل دون اتصال بالكامل. المحررات السحابية تحتاج اتصالًا.',
           },
           {
             q: 'كيف أنتقل من GitHub Copilot إلى بديل محلي؟',
@@ -1769,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Alguma ferramenta de código IA funciona totalmente offline?',
-            a: 'O LM Studio pode rodar totalmente offline ([documentação](https://lmstudio.ai/docs/app/offline)). Editores na nuvem precisam de conexão.',
+            a: 'Segundo a [documentação](https://lmstudio.ai/docs/app/offline), o LM Studio pode rodar sem conexão com a internet. A PromptQuorum não testou uma configuração de programação totalmente offline. Editores na nuvem precisam de conexão.',
           },
           {
             q: 'Como migrar do GitHub Copilot para uma alternativa local?',
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert ein KI-Coding-Werkzeug vollständig offline?',
-            a: 'LM Studio kann vollständig offline laufen ([Dokumentation](https://lmstudio.ai/docs/app/offline)). Cloud-Editoren brauchen eine Verbindung.',
+            a: 'Laut [Dokumentation](https://lmstudio.ai/docs/app/offline) kann LM Studio ohne Internetverbindung laufen. PromptQuorum hat kein vollständig offlinefähiges Coding-Setup getestet. Cloud-Editoren brauchen eine Verbindung.',
           },
           {
             q: 'Wie wechsle ich von GitHub Copilot zu einer lokalen Alternative?',
@@ -2647,7 +2647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un outil de code IA fonctionne-t-il entièrement hors ligne ?',
-            a: 'LM Studio peut fonctionner entièrement hors ligne ([documentation](https://lmstudio.ai/docs/app/offline)). Les éditeurs cloud exigent une connexion.',
+            a: 'Selon sa [documentation](https://lmstudio.ai/docs/app/offline), LM Studio peut fonctionner sans connexion internet. PromptQuorum n\'a pas testé de configuration de programmation entièrement hors ligne. Les éditeurs cloud exigent une connexion.',
           },
           {
             q: 'Comment passer de GitHub Copilot à une alternative locale ?',
@@ -3006,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '完全オフラインで使えるAIコーディングツールはありますか？',
-          a: 'LM Studioは完全オフラインで動かせます（[ドキュメント](https://lmstudio.ai/docs/app/offline)）。クラウドエディタは接続が必要です。',
+          a: '[ドキュメント](https://lmstudio.ai/docs/app/offline)によると、LM Studioはインターネット接続なしで動作します。PromptQuorumは完全オフラインのコーディング環境を検証していません。クラウドエディタは接続が必要です。',
         },
         {
           q: 'GitHub Copilotからローカルの代替へ移るには？',
@@ -3361,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '有能完全离线的AI编程工具吗？',
-          a: 'LM Studio 可完全离线运行（[文档](https://lmstudio.ai/docs/app/offline)）。云编辑器需要联网。',
+          a: '根据[文档](https://lmstudio.ai/docs/app/offline)，LM Studio 可在没有互联网连接的情况下运行。PromptQuorum 未测试完全离线的编程环境。云编辑器需要联网。',
         },
         {
           q: '如何从 GitHub Copilot 换到本地替代方案？',
@@ -3819,7 +3819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '완전 오프라인으로 동작하는 AI 코딩 도구가 있습니까?',
-            a: 'LM Studio는 완전 오프라인으로 실행할 수 있습니다([문서](https://lmstudio.ai/docs/app/offline)). 클라우드 편집기는 연결이 필요합니다.',
+            a: '[문서](https://lmstudio.ai/docs/app/offline)에 따르면 LM Studio는 인터넷 연결 없이 실행할 수 있습니다. PromptQuorum은 완전 오프라인 코딩 환경을 테스트하지 않았습니다. 클라우드 편집기는 연결이 필요합니다.',
           },
           {
             q: 'GitHub Copilot에서 로컬 대안으로 어떻게 전환합니까?',

@@ -340,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B):** a 3B-parameter model trained on about 11 trillion tokens, with a thinking and a non-thinking mode. It was trained with a 64k context and can handle up to 128k at inference using YaRN extrapolation. Official language support: English, French, Spanish, German, Italian and Portuguese. Hugging Face reports it as competitive with the larger Qwen3 4B and Gemma 3 4B on its base-model benchmarks, while noting that Qwen3 4B generally scores highest.',
           '**SmolLM 3 on a phone:** at 3B parameters it sits in the Llama 3.2 3B size class, so expect a Q4_K_M file of roughly 2 GB and the 8 GB-RAM tier from the per-tier table. That is an estimate from parameter count, not a measurement.',
           '**Gemma 3n (E2B and E4B):** the "E" stands for effective parameters. E2B loads over 5 billion raw parameters but, with parameter skipping and per-layer-embedding caching, can run with a memory load of just under 2 billion (1.91B). Gemma 3n accepts text, image and audio input, was trained on over 140 languages, and has a 32K-token context window.',
-          '**Which one to choose:** SmolLM 3 if you want a thinking-mode 3B model for English or a major European language. Gemma 3n if your app supports image or audio input. Otherwise the six models above remain the default of this comparison. Google has since released Gemma 4 E2B/E4B for the same use; see the next section.',
+          '**Which one to choose:** SmolLM 3 if you want a thinking-mode 3B model for English or a major European language. For image or audio input, start with Gemma 4 E2B/E4B, the successor to Gemma 3n (see the next section). Otherwise the six models above remain the default of this comparison.',
         ],
         callouts: [
           {
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B):** un modelo de 3B parámetros entrenado con unos 11 billones de tokens (11 trillion en la escala anglosajona), con modo de razonamiento y modo sin razonamiento. Se entrenó con un contexto de 64k y puede manejar hasta 128k en inferencia mediante extrapolación YaRN. Idiomas oficiales: inglés, francés, español, alemán, italiano y portugués. Hugging Face lo presenta como competitivo frente a los más grandes Qwen3 4B y Gemma 3 4B en sus benchmarks de modelo base, aunque señala que Qwen3 4B suele obtener la puntuación más alta.',
           '**SmolLM 3 en un teléfono:** con 3B parámetros está en la misma clase de tamaño que Llama 3.2 3B, así que cabe esperar un archivo Q4_K_M de unos 2 GB y el nivel de 8 GB de RAM de la tabla por gama. Es una estimación a partir del número de parámetros, no una medición.',
           '**Gemma 3n (E2B y E4B):** la "E" significa parámetros efectivos. E2B carga más de 5.000 millones de parámetros brutos pero, con omisión de parámetros y caché de embeddings por capa, puede funcionar con una carga de memoria de algo menos de 2.000 millones (1,91B). Gemma 3n acepta entrada de texto, imagen y audio, se entrenó en más de 140 idiomas y tiene una ventana de contexto de 32K tokens.',
-          '**Cuál elegir:** SmolLM 3 si quieres un modelo de 3B con modo de razonamiento para inglés o un idioma europeo principal. Gemma 3n si tu app admite entrada de imagen o audio. En cualquier otro caso, los seis modelos anteriores siguen siendo la opción predeterminada. Google ha publicado después Gemma 4 E2B/E4B para el mismo uso; consulta la sección siguiente.',
+          '**Cuál elegir:** SmolLM 3 si quieres un modelo de 3B con modo de razonamiento para inglés o un idioma europeo principal. Para entrada de imagen o audio, empieza con Gemma 4 E2B/E4B, el sucesor de Gemma 3n (consulta la sección siguiente). En cualquier otro caso, los seis modelos anteriores siguen siendo la opción predeterminada.',
         ],
         callouts: [
           {
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B):** modelo de 3B parâmetros treinado com cerca de 11 trilhões de tokens, com modo de raciocínio (thinking) e modo sem raciocínio. Foi treinado com contexto de 64k e consegue chegar a 128k na inferência com extrapolação YaRN. Idiomas oficiais: inglês, francês, espanhol, alemão, italiano e português. O Hugging Face o apresenta como competitivo com o Qwen3 4B e o Gemma 3 4B, maiores, nos benchmarks de modelo base, ressalvando que o Qwen3 4B costuma ter a pontuação mais alta.',
           '**SmolLM 3 no celular:** com 3B parâmetros, ele fica na mesma classe de tamanho do Llama 3.2 3B, então espere um arquivo Q4_K_M de cerca de 2 GB e a faixa de 8 GB de RAM da tabela por gama. É uma estimativa a partir da contagem de parâmetros, não uma medição.',
           '**Gemma 3n (E2B e E4B):** o "E" significa parâmetros efetivos. O E2B carrega mais de 5 bilhões de parâmetros brutos, mas, com parameter skipping e cache de per-layer embeddings, pode rodar com uma carga de memória de pouco menos de 2 bilhões (1,91B). O Gemma 3n aceita entrada de texto, imagem e áudio, foi treinado em mais de 140 idiomas e tem janela de contexto de 32K tokens.',
-          '**Qual escolher:** SmolLM 3 se você quer um modelo 3B com modo de raciocínio para inglês ou um grande idioma europeu. Gemma 3n se o seu app aceita entrada de imagem ou áudio. Fora isso, os seis modelos acima continuam sendo o padrão recomendado. Depois disso, o Google lançou o Gemma 4 E2B/E4B para o mesmo uso; veja a próxima seção.',
+          '**Qual escolher:** SmolLM 3 se você quer um modelo 3B com modo de raciocínio para inglês ou um grande idioma europeu. Para entrada de imagem ou áudio, comece com o Gemma 4 E2B/E4B, o sucessor do Gemma 3n (veja a próxima seção). Fora isso, os seis modelos acima continuam sendo o padrão recomendado.',
         ],
         callouts: [
           {
@@ -2398,7 +2398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B):** ein Modell mit 3B Parametern, trainiert auf etwa 11 Billionen Tokens, mit Thinking- und Non-Thinking-Modus. Es wurde mit 64k Kontext trainiert und kann bei der Inferenz per YaRN-Extrapolation bis zu 128k verarbeiten. Offiziell unterstützte Sprachen: Englisch, Französisch, Spanisch, Deutsch, Italienisch und Portugiesisch. Hugging Face beschreibt es bei den Base-Model-Benchmarks als konkurrenzfähig zu den größeren Modellen Qwen3 4B und Gemma 3 4B und weist darauf hin, dass Qwen3 4B insgesamt am besten abschneidet.',
           '**SmolLM 3 auf dem Smartphone:** mit 3B Parametern liegt es in der Größenklasse von Llama 3.2 3B – erwarten Sie eine Q4_K_M-Datei von grob 2 GB und die 8-GB-RAM-Stufe aus der Tabelle nach Geräteklasse. Das ist eine Schätzung anhand der Parameterzahl, keine Messung.',
           '**Gemma 3n (E2B und E4B):** das „E“ steht für effektive Parameter. E2B lädt über 5 Milliarden Roh-Parameter, kann aber dank Parameter-Skipping und Per-Layer-Embedding-Caching mit einer Speicherlast von knapp unter 2 Milliarden (1,91B) laufen. Gemma 3n nimmt Text-, Bild- und Audioeingabe entgegen, wurde auf über 140 Sprachen trainiert und hat ein Kontextfenster von 32K Tokens.',
-          '**Welches wählen:** SmolLM 3, wenn Sie ein 3B-Modell mit Thinking-Modus für Englisch oder eine große europäische Sprache wollen. Gemma 3n, wenn Ihre App Bild- oder Audioeingabe unterstützt. Ansonsten bleiben die sechs Modelle oben der Standard dieses Vergleichs. Google hat inzwischen Gemma 4 E2B/E4B für denselben Zweck veröffentlicht; siehe den nächsten Abschnitt.',
+          '**Welches wählen:** SmolLM 3, wenn Sie ein 3B-Modell mit Thinking-Modus für Englisch oder eine große europäische Sprache wollen. Für Bild- oder Audioeingabe beginnen Sie mit Gemma 4 E2B/E4B, dem Nachfolger von Gemma 3n (siehe den nächsten Abschnitt). Ansonsten bleiben die sechs Modelle oben der Standard dieses Vergleichs.',
         ],
         callouts: [
           {
@@ -3083,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B) :** un modèle de 3 milliards de paramètres entraîné sur environ 11 billions de tokens, avec un mode réflexion et un mode sans réflexion. Il a été entraîné avec un contexte de 64k et peut aller jusqu\'à 128k à l\'inférence grâce à l\'extrapolation YaRN. Langues officiellement prises en charge : anglais, français, espagnol, allemand, italien et portugais. Hugging Face le présente comme compétitif face aux Qwen3 4B et Gemma 3 4B, plus grands, sur ses benchmarks de modèle de base, tout en précisant que Qwen3 4B obtient en général le meilleur score.',
           '**SmolLM 3 sur téléphone :** avec 3B paramètres, il appartient à la classe de taille de Llama 3.2 3B ; attendez-vous donc à un fichier Q4_K_M d\'environ 2 Go et à la gamme à 8 Go de RAM du tableau par gamme. Il s\'agit d\'une estimation à partir du nombre de paramètres, pas d\'une mesure.',
           '**Gemma 3n (E2B et E4B) :** le « E » signifie paramètres effectifs. E2B charge plus de 5 milliards de paramètres bruts mais, grâce au saut de paramètres et à la mise en cache des embeddings par couche, peut fonctionner avec une charge mémoire d\'un peu moins de 2 milliards (1.91B). Gemma 3n accepte du texte, des images et de l\'audio en entrée, a été entraîné sur plus de 140 langues et dispose d\'une fenêtre de contexte de 32K tokens.',
-          '**Lequel choisir :** SmolLM 3 si vous voulez un modèle 3B à mode réflexion pour l\'anglais ou une grande langue européenne. Gemma 3n si votre application gère l\'entrée image ou audio. Sinon, les six modèles ci-dessus restent le choix éprouvé par défaut. Google a depuis publié Gemma 4 E2B/E4B pour le même usage ; voir la section suivante.',
+          '**Lequel choisir :** SmolLM 3 si vous voulez un modèle 3B à mode réflexion pour l\'anglais ou une grande langue européenne. Pour l\'entrée image ou audio, commencez par Gemma 4 E2B/E4B, le successeur de Gemma 3n (voir la section suivante). Sinon, les six modèles ci-dessus restent le choix éprouvé par défaut.',
         ],
         callouts: [
           {
@@ -3760,7 +3760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3（3B）：** 約11兆トークンで学習された3Bパラメータのモデルで、思考モードと非思考モードを備えています。学習時のコンテキストは64kで、推論時にはYaRNによる外挿で最大128kまで扱えます。公式の対応言語は英語、フランス語、スペイン語、ドイツ語、イタリア語、ポルトガル語です。Hugging Faceは、ベースモデルのベンチマークでより大きなQwen3 4BやGemma 3 4Bと競合する性能だと報告しつつ、Qwen3 4Bが総じて最高スコアだとも述べています。',
           '**スマートフォンでのSmolLM 3：** 3BパラメータはLlama 3.2 3Bと同じサイズクラスなので、Q4_K_Mのファイルは約2 GB、クラス別表の8GB RAM帯が目安になります。これはパラメータ数からの推定であり、実測値ではありません。',
           '**Gemma 3n（E2BとE4B）：** 「E」はeffective parameters（実効パラメータ）を表します。E2Bは50億を超える生のパラメータを読み込みますが、パラメータのスキップとper-layer-embeddingのキャッシュにより、メモリ負荷が20億弱（1.91B）で動作できます。Gemma 3nはテキスト、画像、音声の入力に対応し、140以上の言語で学習され、コンテキストウィンドウは32Kトークンです。',
-          '**どちらを選ぶか：** 英語または主要なヨーロッパ言語で、思考モードのある3Bモデルが欲しいならSmolLM 3。アプリが画像や音声の入力に対応しているならGemma 3n。それ以外は、上記の6モデルが引き続き定番のデフォルトです。なお、Googleはその後、同じ用途向けのGemma 4 E2B/E4Bを公開しています。次のセクションをご覧ください。',
+          '**どちらを選ぶか：** 英語または主要なヨーロッパ言語で、思考モードのある3Bモデルが欲しいならSmolLM 3。画像や音声の入力を使うなら、Gemma 3nの後継であるGemma 4 E2B/E4Bから始めてください（次のセクションを参照）。それ以外は、上記の6モデルが引き続き定番のデフォルトです。',
         ],
         callouts: [
           {
@@ -4437,7 +4437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3（3B）：** 3B参数模型，在约11万亿tokens上训练，具备思考与非思考两种模式。训练上下文为64k，推理时借助YaRN外推可处理最长128k。官方支持语言：英语、法语、西班牙语、德语、意大利语和葡萄牙语。Hugging Face称其在基础模型基准测试中可与更大的Qwen3 4B和Gemma 3 4B相竞争，同时指出Qwen3 4B整体得分通常最高。',
           '**SmolLM 3在手机上：** 3B参数与Llama 3.2 3B属同一体量，因此Q4_K_M文件预计约2 GB，对应档次表中的8GB RAM档。这是根据参数量做出的估算，并非实测。',
           '**Gemma 3n（E2B和E4B）：** "E"代表有效参数（effective parameters）。E2B加载超过50亿原始参数，但借助参数跳过和逐层嵌入缓存，内存占用可低于20亿（1.91B）。Gemma 3n支持文本、图像和音频输入，训练覆盖140多种语言，上下文窗口为32K tokens。',
-          '**如何选择：** 想要用于英语或主要欧洲语言的思考模式3B模型，选SmolLM 3；应用支持图像或音频输入，选Gemma 3n。否则，上述六款模型仍是稳妥的默认选择。Google此后发布了面向同类用途的Gemma 4 E2B/E4B，见下一节。',
+          '**如何选择：** 想要用于英语或主要欧洲语言的思考模式3B模型，选SmolLM 3；需要图像或音频输入时，先选Gemma 3n的继任者Gemma 4 E2B/E4B（见下一节）。否则，上述六款模型仍是稳妥的默认选择。',
         ],
         callouts: [
           {
@@ -5057,7 +5057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B):** نموذج بثلاثة مليارات معامل دُرّب على نحو 11 تريليون رمز، بوضعين: تفكير وبلا تفكير. دُرّب بسياق 64k ويستطيع التعامل مع ما يصل إلى 128k عند الاستدلال باستخدام استقراء YaRN. اللغات المدعومة رسميًا: الإنجليزية والفرنسية والإسبانية والألمانية والإيطالية والبرتغالية. تذكر Hugging Face أنه منافس لنموذجي Qwen3 4B وGemma 3 4B الأكبر في معايير النموذج الأساسي، مع الإشارة إلى أن Qwen3 4B يحقق عمومًا أعلى الدرجات.',
           '**SmolLM 3 على الهاتف:** بثلاثة مليارات معامل يقع في فئة حجم Llama 3.2 3B، فتوقّع ملف Q4_K_M بنحو 2 جيجابايت وفئة ذاكرة 8 جيجابايت من جدول الفئات. هذا تقدير من عدد المعاملات وليس قياسًا.',
           '**Gemma 3n (E2B وE4B):** الحرف "E" يعني المعاملات الفعّالة. يحمّل E2B أكثر من 5 مليارات معامل خام، لكنه بفضل تخطي المعاملات وتخزين تضمينات الطبقات مؤقتًا يستطيع العمل بحمل ذاكرة أقل بقليل من مليارَي معامل (1.91B). يقبل Gemma 3n إدخال النص والصورة والصوت، ودُرّب على أكثر من 140 لغة، وله نافذة سياق 32K رمز.',
-          '**أيهما تختار:** SmolLM 3 إن أردت نموذج 3B بوضع تفكير للإنجليزية أو لغة أوروبية رئيسية. Gemma 3n إن كان تطبيقك يدعم إدخال الصور أو الصوت. وفيما عدا ذلك تبقى النماذج الستة أعلاه الخيار الافتراضي لهذه المقارنة. وقد أصدرت Google لاحقًا Gemma 4 E2B/E4B للاستخدام نفسه؛ راجع القسم التالي.',
+          '**أيهما تختار:** SmolLM 3 إن أردت نموذج 3B بوضع تفكير للإنجليزية أو لغة أوروبية رئيسية. ولإدخال الصور أو الصوت ابدأ بـ Gemma 4 E2B/E4B، خليفة Gemma 3n (راجع القسم التالي). وفيما عدا ذلك تبقى النماذج الستة أعلاه الخيار الافتراضي لهذه المقارنة.',
         ],
         callouts: [
           {
@@ -5703,7 +5703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SmolLM 3 (3B):** 약 11조 토큰으로 훈련된 3B 파라미터 모델로, 사고(thinking) 모드와 비사고 모드를 지원합니다. 64k 컨텍스트로 훈련되었고, 추론 시 YaRN 외삽을 통해 최대 128k까지 처리할 수 있습니다. 공식 지원 언어는 영어, 프랑스어, 스페인어, 독일어, 이탈리아어, 포르투갈어입니다. Hugging Face는 베이스 모델 벤치마크에서 더 큰 Qwen3 4B 및 Gemma 3 4B와 경쟁력 있는 수준이라고 밝히면서, 전반적으로는 Qwen3 4B가 가장 높은 점수를 받는다고 설명합니다.',
           '**폰에서의 SmolLM 3:** 3B 파라미터이므로 Llama 3.2 3B와 같은 크기급에 속합니다. Q4_K_M 파일은 약 2 GB, 등급별 표의 RAM 8GB 구간으로 예상하십시오. 이는 실측이 아니라 파라미터 수에서 추정한 값입니다.',
           '**Gemma 3n (E2B와 E4B):** “E”는 effective(유효) 파라미터를 뜻합니다. E2B는 원시 파라미터 50억 개 이상을 로드하지만, 파라미터 건너뛰기와 레이어별 임베딩 캐싱을 통해 메모리 부하를 20억 개 미만(1.91B)으로 줄여 구동할 수 있습니다. Gemma 3n은 텍스트, 이미지, 오디오 입력을 받고, 140개 이상 언어로 훈련되었으며, 컨텍스트 윈도우는 32K 토큰입니다.',
-          '**어느 것을 선택할까:** 영어나 주요 유럽 언어용 사고 모드 3B 모델을 원하면 SmolLM 3를, 앱이 이미지나 오디오 입력을 지원하면 Gemma 3n을 선택하십시오. 그렇지 않다면 위의 6종이 여전히 안정적인 기본 선택입니다. 이후 Google은 같은 용도의 Gemma 4 E2B/E4B를 출시했습니다. 다음 섹션을 참고하십시오.',
+          '**어느 것을 선택할까:** 영어나 주요 유럽 언어용 사고 모드 3B 모델을 원하면 SmolLM 3를, 이미지나 오디오 입력에는 Gemma 3n의 후속 모델인 Gemma 4 E2B/E4B부터 사용하십시오(다음 섹션 참고). 그렇지 않다면 위의 6종이 여전히 안정적인 기본 선택입니다.',
         ],
         callouts: [
           {
