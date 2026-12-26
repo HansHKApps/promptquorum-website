@@ -521,10 +521,6 @@
       ],
       "images": [
         {
-          "url": "/images/llm-quantization-explained-quant-levels-hero-en.webp",
-          "title": "Quantization levels compared: from Q2_K (highest compression) to Q8_0 (highest quality). Q4_K_M is the recommended standard for most users."
-        },
-        {
           "url": "/images/gguf-format-structure-en.svg",
           "title": "GGUF format contains quantized weights, model metadata (tokenizer, context length), and format version in a single self-contained file."
         },
