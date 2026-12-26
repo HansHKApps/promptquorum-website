@@ -248,3 +248,16 @@ table uses other cards. Older than this branch. On the $1500 lines replace `'RTX
 - Deck "Tom’s 12/21" is a US date form in de/fr; use "21.12." / "21/12".
 - Older than this branch: hardware guide JSON-LD says the RTX 5070 runs at ~90 tok/s, the table says ~80.
 - The round-1 LOWs the worker lists as not done in status-se2.md remain open.
+
+## Round 3 (re-check of ecf501b73)
+
+**RESULT: PASS** for the Round 2 HIGH and MEDIUM.
+
+- All Round 2 replacements are in local-llm-hardware-guide.ts in en, de, fr, es, pt, ar, ja, zh, ko: RTX 5070 $919, RX 9070 XT $999,
+  both named with MSRP in the Tom's warning, "not re-tracked" now lists only RTX 6000 Ada and A100, "dodged the shortage" claims gone.
+  No ~$880 or $820-930 left.
+- Static deck build table (5 languages): $1500 = RTX 5060 Ti 16 GB, $2500 = RTX 5070 Ti; matches the article.
+- No contradiction found from the new prices: tiers still ascend (5060 Ti $829, 5070 $919, 5070 Ti $1,399, 5080 $1,999, 5090 $6,999);
+  the 9070 XT at $999 remains a cheaper alternative to the 16 GB mid tier, which is how the text frames it.
+- The file parses; protected-pages, month drift and test:article-skin pass. No testing wording changed. No full tsc or build.
+- Still open, LOW only: as listed under Round 2.
