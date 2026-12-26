@@ -4,6 +4,7 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { buildOgImageObject } from "@/lib/imageObjectSchema";
+import { authorRef } from '@/lib/author'
 
 const OG_SLUG = 'easiest-local-ai-app-windows-mac-linux';
 
@@ -19,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Easiest Local AI App for Mac, Windows and Linux (2026)',
     seoTitle: 'Easiest Local AI App for Mac, Windows and Linux (2026)',
-    intro: 'LM Studio is the easiest local AI app in 2026 for most people on Windows, Linux and Apple Silicon Macs: install it, pick a model, download it and chat, with no terminal. Jan is the open-source alternative and GPT4All the plainest one. Intel Macs are the exception: LM Studio has no Intel build and Jan no longer runs local models there. This guide compares the three apps, shows how to install each one, including on Linux, and helps you pick a first model for your RAM. On an 8 GB computer, start with Phi-4 Mini (about 2.5 GB) or Llama 3.2 3B (about 2 GB). To pick by type of person instead, see [Best Local AI App for Beginners and Non-Technical Users](/power-local-llm/local-ai-app-non-technical-users); for your device, see the lists for [Best Local AI Apps for Windows](/power-local-llm/best-local-ai-apps-for-windows), [Best Local AI Apps for Linux](/power-local-llm/best-local-ai-apps-for-linux), [Best Local LLM Apps for Mac](/power-local-llm/best-local-llm-apps-mac) and [low-end PCs](/power-local-llm/best-local-ai-app-low-end-pc).',
+    intro: 'LM Studio is the easiest local AI app in 2026 for most people on Windows, Linux and Apple Silicon Macs: install it, pick a model, download it and chat, with no terminal. Jan is the open-source alternative and GPT4All the plainest one. Intel Macs are the exception: LM Studio has no Intel build and Jan no longer runs local models there. This guide compares the three apps, shows how to install each one, including on Linux, and helps you pick a first model for your RAM. On an 8 GB computer, start with Phi-4 Mini (about 2.5 GB) or Llama 3.2 3B (about 2 GB). This page picks by your computer, the simplest install for its operating system; [Best Local AI App for Beginners and Non-Technical Users](/power-local-llm/local-ai-app-non-technical-users) picks by type of person, based on skills and privacy needs, so its first pick can differ. For your device, see the lists for [Best Local AI Apps for Windows](/power-local-llm/best-local-ai-apps-for-windows), [Best Local AI Apps for Linux](/power-local-llm/best-local-ai-apps-for-linux), [Best Local LLM Apps for Mac](/power-local-llm/best-local-llm-apps-mac) and [low-end PCs](/power-local-llm/best-local-ai-app-low-end-pc).',
     metaDescription: 'LM Studio and Jan are among the easiest local AI apps on Apple Silicon Macs, Windows and Linux. Pick by computer, install with no terminal, start small.',
     twitterDescription: 'Easy local AI apps by computer: LM Studio or Jan on Apple Silicon Macs, Windows and Linux, and what Intel Macs can use instead.',
     current_models_mentioned: [
@@ -82,7 +83,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Related Reading', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: 'The slide deck below covers: LM Studio, Jan and GPT4All compared, installation steps for each app, first models by available memory, hardware notes and six FAQ answers. Download the PDF as a reference card.',
+    gammaDescription: 'The slide deck below covers: LM Studio, Jan and GPT4All compared, installation steps for each app, first models by available memory, hardware notes and answers to common questions. Download the PDF as a reference card.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -109,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio:** [lmstudio.ai](https://lmstudio.ai) / Windows (x64 with AVX2, ARM64), macOS 14+ on Apple Silicon (no Intel Mac), Linux (AppImage, .deb). Version 0.4.32, December 19, 2026.',
           '**Jan:** [jan.ai](https://jan.ai) / Windows, macOS 13.6+ on Apple Silicon, Linux (Flathub, .deb, AppImage). Version 0.8.8, October 28, 2026. Apache 2.0.',
-          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64, ARM), macOS 12.6+, Linux x86-64. Version 3.10.0, February 25, 2025; no code push since May 27, 2025. MIT.',
+          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64; the maker\'s requirements page lists ARM PCs as not supported), macOS 12.6+, Linux x86-64. Version 3.10.0, February 25, 2025; no code push since May 27, 2025. MIT.',
           '**RAM guide:** 8 GB for small (about 3B) models, 16 GB for 8B to 14B models, 32 GB or a 24 GB graphics card for models around 27B.',
           '**GPU:** optional for small models. NVIDIA cards and Apple Silicon speed up generation considerably.',
           '**Price:** all three are free to download and use. LM Studio is free but closed source.',
@@ -180,8 +181,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'On Apple Silicon, LM Studio can run both GGUF and MLX versions of a model. A dedicated GPU is not required; with a supported NVIDIA card the app can offload work to it.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-en.webp',
-        imageCaption: 'LM Studio setup in four steps: download the installer, install and open the app, download a model in the Discover tab, then chat.',
       },
       jan: {
         id: 'jan',
@@ -193,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open the Hub to browse models from Hugging Face.',
           'Choose a model marked as fitting your computer, for example Phi-4 Mini or Qwen3 8B, and click Download.',
           'Start a new chat and select the downloaded model.',
-          'Type your message. GGUF files you already have can be added with Import Model.',
+          'Type your message. GGUF files you already have can be added in Settings > Model Providers > Llama.cpp.',
         ],
         callouts: [
           {
@@ -231,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**What it does:** per the maker, chat, code, image generation (12 GB of RAM or more) and reading files. It works offline after the first download unless you use online features.',
           '**Models you already have:** since version 0.1.54 you can use your own .gguf file, or one downloaded with LM Studio, Ollama, Jan or GPT4All ([maker\'s changelog](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**The trade-off:** it is closed source, Windows only and still a 0.x version, while LM Studio, Jan and GPT4All are free. [GreenCube review](/power-local-llm/greencube-review)',
+          '**The trade-off:** per the [maker\'s README](https://github.com/greencube-ai/greencube), the source code is public under a source-available license (not open source). The official installer is Windows only and the app is still a 0.x version, while LM Studio, Jan and GPT4All are free. [GreenCube review](/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -329,7 +328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is the easiest local AI app for a Mac?',
-            a: 'On a Mac with Apple Silicon (M1 or newer), LM Studio is the easiest: it needs macOS 14 or newer, installs by dragging the app into Applications and has a built-in model browser. Jan (macOS 13.6 or newer) is the open-source alternative. Intel Macs are limited: LM Studio has no Intel build, Jan no longer runs local models there, and Ollama lists Intel Macs with CPU only.',
+            a: 'On a Mac with Apple Silicon (M1 or newer), LM Studio is, for most people, the easiest: it needs macOS 14 or newer, installs by dragging the app into Applications and has a built-in model browser. Jan (macOS 13.6 or newer) is the open-source alternative. Intel Macs are limited: LM Studio has no Intel build, Jan no longer runs local models there, and Ollama lists Intel Macs with CPU only.',
           },
           {
             q: 'Is there any cost to running a local AI app?',
@@ -425,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can other devices on my network use the model?',
-            a: 'By default the servers listen only on your own computer. LM Studio and Jan can be configured to accept connections from your local network. Enable that only on a trusted network and use an API key where offered.',
+            a: 'Jan\'s documentation says its server listens by default on 127.0.0.1, which means only on your own computer, and can be changed to accept devices on your local network. LM Studio\'s server can run on localhost or on the network (option Serve on Local Network); its documentation does not state the default. Enable network access only on a trusted network and use an API key where offered.',
           },
           {
             q: 'What is the difference between running on the CPU and on the GPU?',
@@ -527,7 +526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Lokale KI installieren: die einfachsten Apps für Windows, Mac und Linux (2026)',
     seoTitle: 'Lokale KI einfach installieren: Windows, Mac, Linux (2026)',
-    intro: 'Lokale KI installieren geht für die meisten am einfachsten mit LM Studio: unter Windows, Linux und auf Macs mit Apple Silicon installieren Sie die App, laden ein Modell und chatten ohne Terminal. Jan ist die Open-Source-Alternative, GPT4All die schlichteste. Ausnahme Intel-Mac: LM Studio hat keine Intel-Version und Jan führt dort keine lokalen Modelle mehr aus. Dieser Leitfaden vergleicht die drei Apps, zeigt die Installation, auch unter Linux, und hilft bei der Wahl des ersten Modells nach Arbeitsspeicher. Auf einem Rechner mit 8 GB RAM beginnen Sie mit Phi-4 Mini (rund 2,5 GB) oder Llama 3.2 3B (rund 2 GB). Wenn Sie lieber nach Nutzertyp wählen, lesen Sie [Beste lokale KI-App für Einsteiger](/de/power-local-llm/local-ai-app-non-technical-users); für Ihr Gerät gibt es die Listen für [Beste lokale KI-Apps für Windows](/de/power-local-llm/best-local-ai-apps-for-windows), [Beste lokale KI-Apps für Linux](/de/power-local-llm/best-local-ai-apps-for-linux), [Die besten lokalen LLM-Apps für den Mac](/de/power-local-llm/best-local-llm-apps-mac) und [schwache PCs](/de/power-local-llm/best-local-ai-app-low-end-pc).',
+    intro: 'Lokale KI installieren geht für die meisten am einfachsten mit LM Studio: unter Windows, Linux und auf Macs mit Apple Silicon installieren Sie die App, laden ein Modell und chatten ohne Terminal. Jan ist die Open-Source-Alternative, GPT4All die schlichteste. Ausnahme Intel-Mac: LM Studio hat keine Intel-Version und Jan führt dort keine lokalen Modelle mehr aus. Dieser Leitfaden vergleicht die drei Apps, zeigt die Installation, auch unter Linux, und hilft bei der Wahl des ersten Modells nach Arbeitsspeicher. Auf einem Rechner mit 8 GB RAM beginnen Sie mit Phi-4 Mini (rund 2,5 GB) oder Llama 3.2 3B (rund 2 GB). Diese Seite wählt nach Rechner, also die einfachste Installation für das jeweilige Betriebssystem; [Beste lokale KI-App für Einsteiger](/de/power-local-llm/local-ai-app-non-technical-users) wählt nach Nutzertyp, also nach Vorkenntnissen und Datenschutzbedarf, sodass die erste Empfehlung dort abweichen kann. Für Ihr Gerät gibt es die Listen für [Beste lokale KI-Apps für Windows](/de/power-local-llm/best-local-ai-apps-for-windows), [Beste lokale KI-Apps für Linux](/de/power-local-llm/best-local-ai-apps-for-linux), [Die besten lokalen LLM-Apps für den Mac](/de/power-local-llm/best-local-llm-apps-mac) und [schwache PCs](/de/power-local-llm/best-local-ai-app-low-end-pc).',
     metaDescription: 'Lokale KI ohne Terminal installieren: LM Studio und Jan zählen zu den einfachsten Apps für Windows, Linux und Apple-Silicon-Macs. Auswahl nach Rechner.',
     twitterDescription: 'Einfache lokale KI-Apps nach Rechner: LM Studio oder Jan unter Windows, Linux und auf Macs mit Apple Silicon, und was Intel-Macs stattdessen nutzen können.',
     current_models_mentioned: [
@@ -543,23 +542,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'NVIDIA RTX 3060 12 GB',
       'Intel Core i7 mit 16 GB RAM',
     ],
-    audience: 'Nicht-technische Benutzer und Anfänger, die eine lokale AI-Chat-Anwendung auf Windows-PC, Mac oder Linux ausführen möchten — ohne Befehlszeilenerfahrung, ohne Python-Setup und ohne Cloud-Konto erforderlich.',
+    audience: 'Nicht-technische Benutzer und Anfänger, die eine lokale KI-Chat-Anwendung auf Windows-PC, Mac oder Linux ausführen möchten — ohne Befehlszeilenerfahrung, ohne Python-Setup und ohne Cloud-Konto erforderlich.',
     readTime: '14 Min. Lesezeit',
     educationalLevel: 'Beginner',
-    primaryTerm: 'einfachste lokale AI-App',
+    primaryTerm: 'einfachste lokale KI-App',
     targetKeywords: [
-      'einfachste lokale AI-App windows',
-      'einfachste lokale AI-App mac',
+      'einfachste lokale KI-App windows',
+      'einfachste lokale KI-App mac',
       'lm studio vs jan vs gpt4all',
-      'lokale AI ohne Code',
-      'AI lokal ohne Terminal ausführen',
+      'lokale KI ohne Code',
+      'KI lokal ohne Terminal ausführen',
       'beste lokale LLM-App Anfänger',
     ],
     leadAnswerBlock: '**Für die meisten ist LM Studio die einfachste lokale KI-App für Windows, Linux und Macs mit Apple Silicon: installieren, im Discover-Tab ein Modell laden und chatten, ganz ohne Terminal. Jan ist die Open-Source-Alternative. Intel-Macs brauchen einen anderen Weg, und GPT4All hat seit Februar 2025 kein Release mehr.**',
     quickAnswerTop: {
       de: {
         question: 'Welche lokale KI-App lässt sich unter Windows, Mac oder Linux 2026 am einfachsten installieren?',
-        answer: 'Für die meisten ist LM Studio die einfachste lokale KI-App für Windows und Macs mit Apple Silicon: Installationsprogramm laden, App öffnen, im Discover-Tab ein Modell suchen und chatten. Kein Terminal, kein Python, keine Konfiguration. Jan ist die Open-Source-Alternative. GPT4All ist am schlichtesten, hat aber seit Februar 2025 keine neue Version bekommen. Alle drei sind kostenlos und laufen offline, sobald App und Modell heruntergeladen sind.',
+        answer: 'Für die meisten ist LM Studio die einfachste lokale KI-App für Windows und Macs mit Apple Silicon: Installationsprogramm laden, App öffnen, im Discover-Tab ein Modell suchen und chatten. Kein Terminal, kein Python, keine Konfiguration. Jan ist die Open-Source-Alternative. GPT4All ist am schlichtesten, hat aber seit Februar 2025 keine neue Version bekommen. Alle drei sind kostenlos und können offline laufen, sobald App und Modell heruntergeladen sind.',
         bullets: [
           'LM Studio: eingebauter Modellbrowser und Chat; unter macOS ist Apple Silicon nötig.',
           'Jan: Open Source (Apache 2.0); Windows, Apple-Silicon-Mac und Linux (Flathub, .deb, AppImage).',
@@ -590,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Weiterführende Literatur', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: 'Die Präsentation unten behandelt: LM Studio, Jan und GPT4All im Vergleich, die Installationsschritte jeder App, erste Modelle nach Speicher, Hardware-Hinweise und sechs FAQ-Antworten. PDF als Referenzkarte herunterladen.',
+    gammaDescription: 'Die Präsentation unten behandelt: LM Studio, Jan und GPT4All im Vergleich, die Installationsschritte jeder App, erste Modelle nach Speicher, Hardware-Hinweise und Antworten auf häufige Fragen. PDF als Referenzkarte herunterladen.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -617,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio:** [lmstudio.ai](https://lmstudio.ai) / Windows (x64 mit AVX2, ARM64), macOS 14+ auf Apple Silicon (kein Intel-Mac), Linux (AppImage, .deb). Version 0.4.32, 19. Dezember 2026.',
           '**Jan:** [jan.ai](https://jan.ai) / Windows, macOS 13.6+ auf Apple Silicon, Linux (Flathub, .deb, AppImage). Version 0.8.8, 28. Oktober 2026. Apache 2.0.',
-          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64, ARM), macOS 12.6+, Linux x86-64. Version 3.10.0, 25. Februar 2025; letzter Code-Push am 27. Mai 2025. MIT.',
+          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64; laut Systemanforderungen werden ARM-PCs nicht unterstützt), macOS 12.6+, Linux x86-64. Version 3.10.0, 25. Februar 2025; letzter Code-Push am 27. Mai 2025. MIT.',
           '**RAM-Richtwert:** 8 GB für kleine Modelle (etwa 3B), 16 GB für 8B bis 14B, 32 GB oder eine Grafikkarte mit 24 GB für Modelle um 27B.',
           '**GPU:** für kleine Modelle optional. NVIDIA-Karten und Apple Silicon beschleunigen die Ausgabe deutlich.',
           '**Preis:** Alle drei sind kostenlos. LM Studio ist kostenlos, aber Closed Source.',
@@ -688,8 +687,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Auf Apple Silicon kann LM Studio GGUF- und MLX-Versionen eines Modells ausführen. Eine eigene GPU ist nicht nötig; mit einer unterstützten NVIDIA-Karte kann die App Rechenarbeit auslagern.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-de.webp',
-        imageCaption: 'LM Studio in vier Schritten: Installer laden, App installieren und öffnen, im Discover-Tab ein Modell laden, dann chatten.',
       },
       jan: {
         id: 'jan',
@@ -701,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Den Hub öffnen, um Modelle von Hugging Face zu durchsuchen.',
           'Ein als passend markiertes Modell wählen, etwa Phi-4 Mini oder Qwen3 8B, und auf Download klicken.',
           'Einen neuen Chat starten und das geladene Modell auswählen.',
-          'Nachricht schreiben. Vorhandene GGUF-Dateien lassen sich über Import Model hinzufügen.',
+          'Nachricht schreiben. Vorhandene GGUF-Dateien lassen sich unter Settings > Model Providers > Llama.cpp hinzufügen.',
         ],
         callouts: [
           {
@@ -739,7 +736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Was sie kann:** laut Hersteller Chat, Code, Bilderzeugung (ab 12 GB RAM) und das Lesen von Dateien. Nach dem ersten Download läuft sie offline, solange Sie keine Online-Funktionen nutzen.',
           '**Vorhandene Modelle:** Seit Version 0.1.54 können Sie eine eigene .gguf-Datei verwenden oder ein Modell, das Sie mit LM Studio, Ollama, Jan oder GPT4All geladen haben ([Changelog des Herstellers](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**Der Kompromiss:** Die App ist Closed Source, läuft nur unter Windows und ist noch eine 0.x-Version, während LM Studio, Jan und GPT4All kostenlos sind. [GreenCube-Review](/power-local-llm/greencube-review)',
+          '**Der Kompromiss:** Laut [README des Herstellers](https://github.com/greencube-ai/greencube) ist der Quellcode öffentlich, aber unter einer Source-available-Lizenz und nicht Open Source. Der offizielle Installer läuft nur unter Windows und die App ist noch eine 0.x-Version, während LM Studio, Jan und GPT4All kostenlos sind. [GreenCube-Rezension](/de/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -847,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Welche ist die einfachste lokale KI-App für den Mac?',
-            a: 'Auf einem Mac mit Apple Silicon (M1 oder neuer) ist LM Studio am einfachsten: Es braucht macOS 14 oder neuer, wird durch Ziehen in den Ordner „Programme“ installiert und hat einen eingebauten Modellbrowser. Jan (macOS 13.6 oder neuer) ist die Open-Source-Alternative. Intel-Macs sind eingeschränkt: LM Studio hat keine Intel-Version, Jan führt dort keine lokalen Modelle mehr aus, und Ollama nennt Intel-Macs nur mit CPU.',
+            a: 'Auf einem Mac mit Apple Silicon (M1 oder neuer) ist LM Studio für die meisten am einfachsten: Es braucht macOS 14 oder neuer, wird durch Ziehen in den Ordner „Programme“ installiert und hat einen eingebauten Modellbrowser. Jan (macOS 13.6 oder neuer) ist die Open-Source-Alternative. Intel-Macs sind eingeschränkt: LM Studio hat keine Intel-Version, Jan führt dort keine lokalen Modelle mehr aus, und Ollama nennt Intel-Macs nur mit CPU.',
           },
           {
             q: 'Gibt es Kosten für das Ausführen einer lokalen KI-App?',
@@ -943,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Können andere Geräte in meinem Netzwerk das Modell nutzen?',
-            a: 'Standardmäßig lauschen die Server nur auf Ihrem Rechner. LM Studio und Jan lassen sich so einstellen, dass sie Verbindungen aus dem lokalen Netz annehmen. Aktivieren Sie das nur in vertrauenswürdigen Netzen und nutzen Sie, wo möglich, einen API-Schlüssel.',
+            a: 'Laut Dokumentation lauscht der Server von Jan standardmäßig auf 127.0.0.1, also nur auf Ihrem Rechner, und lässt sich so umstellen, dass Geräte im lokalen Netz zugreifen können. Der Server von LM Studio kann auf localhost oder im Netzwerk laufen (Option Serve on Local Network); die Dokumentation nennt den Standardwert nicht. Aktivieren Sie den Netzwerkzugriff nur in vertrauenswürdigen Netzen und nutzen Sie, wo möglich, einen API-Schlüssel.',
           },
           {
             q: 'Was ist der Unterschied zwischen Ausführung auf CPU und GPU?',
@@ -956,13 +953,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Literatur',
         items: [
           '[LM Studio vs Jan vs GPT4All: Vollständiger Vergleich](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — detaillierter Funktions- und Benchmark-Vergleich aller drei Apps.',
-          '[Beste lokale AI-App für Low-End-PCs](/de/power-local-llm/best-local-ai-app-low-end-pc) — Modell- und App-Empfehlungen für Computer mit 8 GB oder weniger RAM.',
+          '[Beste lokale KI-App für Low-End-PCs](/de/power-local-llm/best-local-ai-app-low-end-pc) — Modell- und App-Empfehlungen für Computer mit 8 GB oder weniger RAM.',
           '[Beste lokale KI-App für Einsteiger](/de/power-local-llm/local-ai-app-non-technical-users) — die Auswahl nach Nutzertyp: sechs Apps ohne Terminal, mit Jan an erster Stelle.',
-          '[AI auf einem Tablet ausführen (iPad und Android)](/de/power-local-llm/run-ai-on-tablet-ipad-android) — lokale AI-Optionen für Touch-Screen-Geräte.',
-          '[Lokale RAG auf Ihren PDFs: Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step) — nächster Schritt nach dem Start Ihrer ersten lokalen AI-App: Chatten mit Ihren eigenen Dokumenten.',
+          '[KI auf einem Tablet ausführen (iPad und Android)](/de/power-local-llm/run-ai-on-tablet-ipad-android) — lokale KI-Optionen für Touch-Screen-Geräte.',
+          '[Lokale RAG auf Ihren PDFs: Schritt für Schritt](/de/power-local-llm/local-rag-on-your-pdfs-step-by-step) — nächster Schritt nach dem Start Ihrer ersten lokalen KI-App: Chatten mit Ihren eigenen Dokumenten.',
           '[Ollama installieren: Für Anfänger](/de/local-llms/how-to-install-ollama) — die Befehlszeilens-Alternative zu LM Studio für Entwickler und Power-User.',
           '[Die besten Laptops für lokale LLMs: Kaufberatung 2026](/de/power-local-llm/best-laptop-for-local-llm) -- tragbare Alternative zum Desktop-Setup für lokale LLMs',
-          '[LM Studio im Test](/de/power-local-llm/lm-studio-review): Systemanforderungen und welche Modelle in Ihren Grafikspeicher passen.',
+          '[LM Studio Rezension](/de/power-local-llm/lm-studio-review): Systemanforderungen und welche Modelle in Ihren Grafikspeicher passen.',
           '[Beste lokale KI-Apps für Windows](/de/power-local-llm/best-local-ai-apps-for-windows) — acht Windows-Apps für Chat, Bilder, Sprache und Code.',
           '[Beste lokale KI-Apps für Linux](/de/power-local-llm/best-local-ai-apps-for-linux) — acht Linux-Apps für Chat, Sprache, Bilder und Code.',
           '[Die besten lokalen LLM-Apps für den Mac](/de/power-local-llm/best-local-llm-apps-mac) — Mac-Apps im Vergleich, darunter LM Studio, Ollama und Jan.',
@@ -1037,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@type': 'ItemList',
       inLanguage: 'de',
-      name: 'Drei einfachste lokale AI-Apps 2026',
+      name: 'Drei einfachste lokale KI-Apps 2026',
       description: 'Vergleich von LM Studio, Jan und GPT4All zum Ausführen von Modellen lokal.',
       itemListElement: [
         {
@@ -1070,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Application IA locale la plus facile pour Mac, Windows et Linux (2026)',
     seoTitle: 'IA locale la plus facile : Mac, Windows, Linux (2026)',
-    intro: 'LM Studio est en 2026 l\'application d\'IA locale la plus simple pour la plupart des utilisateurs de Windows, Linux et Mac Apple Silicon : on installe, on télécharge un modèle et on discute, sans terminal. Jan est l\'alternative open source et GPT4All la plus dépouillée. Les Mac Intel font exception : LM Studio n\'a pas de version Intel et Jan n\'y exécute plus de modèles locaux. Ce guide compare les trois applications, détaille leur installation, y compris sous Linux, et aide à choisir un premier modèle selon votre RAM. Sur un ordinateur de 8 Go de RAM, commencez par Phi-4 Mini (environ 2,5 Go) ou Llama 3.2 3B (environ 2 Go). Pour choisir plutôt selon votre profil, lisez [Meilleure application d\'IA locale pour débutants](/fr/power-local-llm/local-ai-app-non-technical-users) ; pour votre appareil, consultez les listes pour [Meilleures applications d\'IA locale pour Windows](/fr/power-local-llm/best-local-ai-apps-for-windows), [Meilleures applications d\'IA locale pour Linux](/fr/power-local-llm/best-local-ai-apps-for-linux), [Meilleures apps LLM locales pour Mac](/fr/power-local-llm/best-local-llm-apps-mac) et [PC modestes](/fr/power-local-llm/best-local-ai-app-low-end-pc).',
+    intro: 'LM Studio est en 2026 l\'application d\'IA locale la plus simple pour la plupart des utilisateurs de Windows, Linux et Mac Apple Silicon : on installe, on télécharge un modèle et on discute, sans terminal. Jan est l\'alternative open source et GPT4All la plus dépouillée. Les Mac Intel font exception : LM Studio n\'a pas de version Intel et Jan n\'y exécute plus de modèles locaux. Ce guide compare les trois applications, détaille leur installation, y compris sous Linux, et aide à choisir un premier modèle selon votre RAM. Sur un ordinateur de 8 Go de RAM, commencez par Phi-4 Mini (environ 2,5 Go) ou Llama 3.2 3B (environ 2 Go). Cette page choisit selon votre ordinateur, c\'est-à-dire l\'installation la plus simple pour son système ; [Meilleure application d\'IA locale pour débutants](/fr/power-local-llm/local-ai-app-non-technical-users) choisit selon le profil, les compétences et les besoins de confidentialité, d\'où une première recommandation qui peut différer. Pour votre appareil, consultez les listes pour [Meilleures applications d\'IA locale pour Windows](/fr/power-local-llm/best-local-ai-apps-for-windows), [Meilleures applications d\'IA locale pour Linux](/fr/power-local-llm/best-local-ai-apps-for-linux), [Meilleures apps LLM locales pour Mac](/fr/power-local-llm/best-local-llm-apps-mac) et [PC modestes](/fr/power-local-llm/best-local-ai-app-low-end-pc).',
     metaDescription: 'LM Studio ou Jan : parmi les apps d\'IA locale les plus faciles sur Mac Apple Silicon, Windows et Linux. Choix selon votre ordinateur, sans terminal.',
     twitterDescription: 'Des applications d\'IA locale faciles selon votre ordinateur : LM Studio ou Jan sur Mac Apple Silicon, Windows et Linux, et l\'alternative pour les Mac Intel.',
     current_models_mentioned: [
@@ -1102,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Quelle application d\'IA locale est la plus facile à installer sous Windows, Mac ou Linux en 2026 ?',
-        answer: 'LM Studio est généralement l\'application d\'IA locale la plus simple sous Windows et sur Mac Apple Silicon : téléchargez l\'installateur, ouvrez-le, cherchez un modèle dans l\'onglet Discover et discutez. Ni terminal, ni Python, ni configuration. Jan est l\'alternative open source. GPT4All est la plus dépouillée, mais n\'a pas eu de nouvelle version depuis février 2025. Les trois sont gratuites et fonctionnent hors ligne une fois l\'application et un modèle téléchargés.',
+        answer: 'LM Studio est généralement l\'application d\'IA locale la plus simple sous Windows et sur Mac Apple Silicon : téléchargez l\'installateur, ouvrez-le, cherchez un modèle dans l\'onglet Discover et discutez. Ni terminal, ni Python, ni configuration. Jan est l\'alternative open source. GPT4All est la plus dépouillée, mais n\'a pas eu de nouvelle version depuis février 2025. Les trois sont gratuites et peuvent fonctionner hors ligne une fois l\'application et un modèle téléchargés.',
         bullets: [
           'LM Studio : navigateur de modèles et chat intégrés ; Apple Silicon requis sous macOS.',
           'Jan : open source (Apache 2.0) ; Windows, Mac Apple Silicon et Linux (Flathub, .deb, AppImage).',
@@ -1133,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: 'Le diaporama ci-dessous couvre : la comparaison de LM Studio, Jan et GPT4All, les étapes d\'installation, les premiers modèles selon la mémoire, le matériel et six réponses FAQ. Téléchargez le PDF comme fiche de référence.',
+    gammaDescription: 'Le diaporama ci-dessous couvre : la comparaison de LM Studio, Jan et GPT4All, les étapes d\'installation, les premiers modèles selon la mémoire, le matériel et des réponses aux questions fréquentes. Téléchargez le PDF comme fiche de référence.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1160,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio :** [lmstudio.ai](https://lmstudio.ai) / Windows (x64 avec AVX2, ARM64), macOS 14+ sur Apple Silicon (pas de Mac Intel), Linux (AppImage, .deb). Version 0.4.32, 19 décembre 2026.',
           '**Jan :** [jan.ai](https://jan.ai) / Windows, macOS 13.6+ sur Apple Silicon, Linux (Flathub, .deb, AppImage). Version 0.8.8, 28 octobre 2026. Apache 2.0.',
-          '**GPT4All :** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64, ARM), macOS 12.6+, Linux x86-64. Version 3.10.0, 25 février 2025 ; dernier envoi de code le 27 mai 2025. MIT.',
+          '**GPT4All :** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64 ; selon la page des exigences de l\'éditeur, les PC ARM ne sont pas pris en charge), macOS 12.6+, Linux x86-64. Version 3.10.0, 25 février 2025 ; dernier envoi de code le 27 mai 2025. MIT.',
           '**Repère RAM :** 8 GB pour les petits modèles (environ 3B), 16 GB pour 8B à 14B, 32 GB ou une carte de 24 GB pour les modèles d\'environ 27B.',
           '**GPU :** facultatif pour les petits modèles. Les cartes NVIDIA et Apple Silicon accélèrent nettement la génération.',
           '**Prix :** les trois sont gratuites. LM Studio est gratuite mais propriétaire.',
@@ -1231,8 +1228,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Sur Apple Silicon, LM Studio exécute les versions GGUF comme MLX d\'un modèle. Un GPU dédié n\'est pas nécessaire ; avec une carte NVIDIA compatible, l\'application peut lui déléguer le calcul.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-fr.webp',
-        imageCaption: 'LM Studio en quatre étapes : télécharger l\'installateur, installer et ouvrir, récupérer un modèle dans Discover, puis discuter.',
       },
       jan: {
         id: 'jan',
@@ -1244,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ouvrez le Hub pour parcourir les modèles de Hugging Face.',
           'Choisissez un modèle indiqué comme adapté à votre machine, par exemple Phi-4 Mini ou Qwen3 8B, puis cliquez sur Download.',
           'Lancez une nouvelle discussion et sélectionnez le modèle téléchargé.',
-          'Écrivez votre message. Vos fichiers GGUF existants s\'ajoutent avec Import Model.',
+          'Écrivez votre message. Vos fichiers GGUF existants s\'ajoutent dans Settings > Model Providers > Llama.cpp.',
         ],
         callouts: [
           {
@@ -1282,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ce qu\'elle fait :** selon l\'éditeur, discussion, code, génération d\'images (à partir de 12 Go de RAM) et lecture de fichiers. Après le premier téléchargement, elle fonctionne hors ligne tant que vous n\'utilisez pas les fonctions en ligne.',
           '**Vos modèles existants :** depuis la version 0.1.54, vous pouvez utiliser votre propre fichier .gguf ou un modèle téléchargé avec LM Studio, Ollama, Jan ou GPT4All ([journal des versions de l\'éditeur](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**La contrepartie :** code fermé, Windows uniquement et encore une version 0.x, alors que LM Studio, Jan et GPT4All sont gratuits. [Avis sur GreenCube](/power-local-llm/greencube-review)',
+          '**La contrepartie :** d\'après le [README de l\'éditeur](https://github.com/greencube-ai/greencube), le code source est public, mais sous une licence « source-available » et non open source. L\'installateur officiel ne fonctionne que sous Windows et l\'application est encore en version 0.x, alors que LM Studio, Jan et GPT4All sont gratuits. [Avis sur GreenCube](/fr/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -1380,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quelle est l\'application d\'IA locale la plus facile sur Mac ?',
-            a: 'Sur un Mac Apple Silicon (M1 ou plus récent), LM Studio est le plus simple : il demande macOS 14 ou plus récent, s\'installe en glissant l\'application dans Applications et propose un navigateur de modèles intégré. Jan (macOS 13.6 ou plus récent) est l\'alternative open source. Les Mac Intel sont limités : LM Studio n\'a pas de version Intel, Jan n\'y exécute plus de modèles locaux, et Ollama ne les mentionne qu\'avec le processeur seul.',
+            a: 'Sur un Mac Apple Silicon (M1 ou plus récent), LM Studio est, pour la plupart des gens, le plus simple : il demande macOS 14 ou plus récent, s\'installe en glissant l\'application dans Applications et propose un navigateur de modèles intégré. Jan (macOS 13.6 ou plus récent) est l\'alternative open source. Les Mac Intel sont limités : LM Studio n\'a pas de version Intel, Jan n\'y exécute plus de modèles locaux, et Ollama ne les mentionne qu\'avec le processeur seul.',
           },
           {
             q: 'L\'utilisation d\'une application d\'IA locale est-elle payante ?',
@@ -1476,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'D\'autres appareils de mon réseau peuvent-ils utiliser le modèle ?',
-            a: 'Par défaut, les serveurs n\'écoutent que sur votre ordinateur. LM Studio et Jan peuvent être réglés pour accepter le réseau local. N\'activez cela que sur un réseau de confiance, avec une clé d\'API si possible.',
+            a: 'Selon sa documentation, le serveur de Jan écoute par défaut sur 127.0.0.1, donc uniquement sur votre ordinateur, et peut être réglé pour accepter les appareils du réseau local. Le serveur de LM Studio peut tourner sur localhost ou sur le réseau (option Serve on Local Network) ; sa documentation n\'indique pas la valeur par défaut. N\'activez l\'accès réseau que sur un réseau de confiance, avec une clé d\'API si possible.',
           },
           {
             q: 'Quelle différence entre exécution sur CPU et sur GPU ?',
@@ -1599,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '最も簡単なローカルAIアプリ：Linux・Mac・Windows対応（2026）',
     seoTitle: 'ローカルAIアプリ簡単導入：Linux・Mac・Windows',
-    intro: '2026年、Windows、Linux、Apple Silicon搭載Macのほとんどの方にとって、最も簡単なローカルAIアプリはLM Studioです。インストールしてモデルをダウンロードすれば、ターミナルなしでチャットできます。オープンソースの代替はJan、最もシンプルなのはGPT4Allです。例外はIntel Macで、LM StudioにはIntel版がなく、JanもローカルモデルをIntel Macでは実行しなくなりました。このガイドでは3つのアプリを比較し、Linuxを含むインストール手順と、RAMに合った最初のモデルの選び方を説明します。RAM 8GBのパソコンでは、Phi-4 Mini（約2.5GB）かLlama 3.2 3B（約2GB）から始めてください。利用者のタイプで選びたい場合は[初心者向けローカルAIアプリ](/ja/power-local-llm/local-ai-app-non-technical-users)を、お使いの機器別には[Windows向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-windows)、[Linux向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-linux)、[Mac向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-mac)、[ロースペックPC](/ja/power-local-llm/best-local-ai-app-low-end-pc)の一覧をご覧ください。',
+    intro: '2026年、Windows、Linux、Apple Silicon搭載Macのほとんどの方にとって、最も簡単なローカルAIアプリはLM Studioです。インストールしてモデルをダウンロードすれば、ターミナルなしでチャットできます。オープンソースの代替はJan、最もシンプルなのはGPT4Allです。例外はIntel Macで、LM StudioにはIntel版がなく、JanもローカルモデルをIntel Macでは実行しなくなりました。このガイドでは3つのアプリを比較し、Linuxを含むインストール手順と、RAMに合った最初のモデルの選び方を説明します。RAM 8GBのパソコンでは、Phi-4 Mini（約2.5GB）かLlama 3.2 3B（約2GB）から始めてください。このページはパソコンの種類（OSごとに最も簡単な導入）で選び、[初心者向けローカルAIアプリ](/ja/power-local-llm/local-ai-app-non-technical-users)は利用者のタイプ（スキルとプライバシーの必要度）で選ぶため、最初のおすすめが異なることがあります。お使いの機器別には[Windows向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-windows)、[Linux向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-linux)、[Mac向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-mac)、[ロースペックPC](/ja/power-local-llm/best-local-ai-app-low-end-pc)の一覧をご覧ください。',
     metaDescription: 'Linux・Apple Silicon搭載Mac・Windowsで無料で使える、簡単なローカルAIアプリ。LM StudioとJanを、お使いのPCに合わせた選び方と導入手順で紹介します。',
     twitterDescription: 'お使いのパソコン別に選ぶ簡単なローカルAIアプリ：Apple Silicon搭載Mac・Windows・LinuxのLM StudioとJan、Intel Macの代替手段も紹介します。',
     current_models_mentioned: [
@@ -1631,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: '2026年、Windows、Mac、Linuxで最も簡単にインストールできるローカルAIアプリはどれですか？',
-        answer: '多くの方にとって、WindowsとApple Silicon搭載Macで最も簡単なのはLM Studioです。インストーラーをダウンロードして開き、Discoverタブでモデルを検索してチャットを始めます。ターミナルもPythonも設定も不要です。Janはオープンソースの代替です。GPT4Allは最もシンプルですが、2025年2月以降新しいバージョンがありません。3つとも無料で、アプリとモデルをダウンロードすればオフラインで動作します。',
+        answer: '多くの方にとって、WindowsとApple Silicon搭載Macで最も簡単なのはLM Studioです。インストーラーをダウンロードして開き、Discoverタブでモデルを検索してチャットを始めます。ターミナルもPythonも設定も不要です。Janはオープンソースの代替です。GPT4Allは最もシンプルですが、2025年2月以降新しいバージョンがありません。3つとも無料で、アプリとモデルをダウンロードすればオフラインで動作させることができます。',
         bullets: [
           'LM Studio：モデルブラウザとチャットを内蔵。macOSではApple Siliconが必要です。',
           'Jan：オープンソース（Apache 2.0）。Windows、Apple Silicon Mac、Linux（Flathub、.deb、AppImage）。',
@@ -1662,7 +1657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '関連読み物', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: '以下のスライドは、LM Studio・Jan・GPT4Allの比較、各アプリの導入手順、メモリ別の最初のモデル、ハードウェアの注意点、FAQ 6問を扱います。参照用にPDFをダウンロードできます。',
+    gammaDescription: '以下のスライドは、LM Studio・Jan・GPT4Allの比較、各アプリの導入手順、メモリ別の最初のモデル、ハードウェアの注意点、よくある質問への回答を扱います。参照用にPDFをダウンロードできます。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1689,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio：**[lmstudio.ai](https://lmstudio.ai) / Windows（AVX2対応x64、ARM64）、Apple Silicon搭載macOS 14以降（Intel Mac非対応）、Linux（AppImage、.deb）。バージョン0.4.32、2026年12月19日。',
           '**Jan：**[jan.ai](https://jan.ai) / Windows、Apple Silicon搭載macOS 13.6以降、Linux（Flathub、.deb、AppImage）。バージョン0.8.8、2026年10月28日。Apache 2.0。',
-          '**GPT4All：**[GitHub](https://github.com/nomic-ai/gpt4all) / Windows（x64、ARM）、macOS 12.6以降、Linux x86-64。バージョン3.10.0、2025年2月25日。最後のコードpushは2025年5月27日。MIT。',
+          '**GPT4All：**[GitHub](https://github.com/nomic-ai/gpt4all) / Windows（x64。システム要件ではARM搭載PCは非対応）、macOS 12.6以降、Linux x86-64。バージョン3.10.0、2025年2月25日。最後のコードpushは2025年5月27日。MIT。',
           '**RAMの目安：**小型モデル（約3B）は8 GB、8B〜14Bは16 GB、27B前後は32 GBか24 GBのグラフィックボード。',
           '**GPU：**小型モデルには必須ではありません。NVIDIA GPUやApple Siliconは生成を大きく高速化します。',
           '**料金：**3つとも無料です。LM Studioは無料ですがクローズドソースです。',
@@ -1760,8 +1755,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Apple SiliconではLM StudioはモデルのGGUF版とMLX版の両方を実行できます。専用GPUは不要で、対応するNVIDIA GPUがあれば処理を任せられます。',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-ja.webp',
-        imageCaption: 'LM Studioの4ステップ：インストーラーを取得し、インストールして開き、Discoverタブでモデルを入手してチャットします。',
       },
       jan: {
         id: 'jan',
@@ -1773,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hubを開き、Hugging Faceのモデルを探します。',
           'お使いのPCに適合すると表示されるモデル（例：Phi-4 MiniやQwen3 8B）を選び、Downloadをクリックします。',
           '新しいチャットを始め、ダウンロードしたモデルを選びます。',
-          'メッセージを入力します。手元のGGUFファイルはImport Modelで追加できます。',
+          'メッセージを入力します。手元のGGUFファイルはSettings > Model Providers > Llama.cppで追加できます。',
         ],
         callouts: [
           {
@@ -1811,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**できること：** 開発元によると、チャット、コード、画像生成（RAM 12GB以上）、ファイルの読み取りができます。初回ダウンロード後は、オンライン機能を使わない限りオフラインで動作します。',
           '**手元のモデルも利用可能：** バージョン0.1.54から、自分の.ggufファイルや、LM Studio、Ollama、Jan、GPT4Allでダウンロードしたモデルを使えます（[開発元の変更履歴](https://blog.greencube.app/blog/changelog/0-1-54)）。',
-          '**注意点：** ソースは非公開でWindows専用、まだ0.x版です。LM Studio、Jan、GPT4Allは無料です。[GreenCubeのレビュー](/power-local-llm/greencube-review)',
+          '**注意点：** [開発元のREADME](https://github.com/greencube-ai/greencube)によると、ソースコードは公開されていますが、オープンソースではなくソース公開（source-available）ライセンスです。公式インストーラーはWindows専用で、まだ0.x版です。LM Studio、Jan、GPT4Allは無料です。[GreenCubeのレビュー](/ja/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -1909,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Macで最も簡単なローカルAIアプリは何ですか？',
-            a: 'Apple Silicon（M1以降）のMacでは、LM Studioが最も簡単です。macOS 14以降が必要で、アプリをApplicationsにドラッグするだけで入り、モデルを探せる機能も内蔵しています。オープンソースの代替はJan（macOS 13.6以降）です。Intel Macは制限があり、LM StudioにはIntel版がなく、Janもローカルモデルを実行しなくなりました。OllamaはIntel MacをCPUのみで対応としています。',
+            a: 'Apple Silicon（M1以降）のMacでは、LM Studioは多くの人にとって最も簡単です。macOS 14以降が必要で、アプリをApplicationsにドラッグするだけで入り、モデルを探せる機能も内蔵しています。オープンソースの代替はJan（macOS 13.6以降）です。Intel Macは制限があり、LM StudioにはIntel版がなく、Janもローカルモデルを実行しなくなりました。OllamaはIntel MacをCPUのみで対応としています。',
           },
           {
             q: 'ローカルAIアプリを使うのに費用はかかりますか？',
@@ -2005,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '同じネットワークの他の機器からモデルを使えますか？',
-            a: '初期設定ではサーバーは手元のPCだけで待ち受けます。LM StudioとJanはローカルネットワークからの接続を許可する設定ができます。信頼できるネットワークでのみ有効にし、可能ならAPIキーを使ってください。',
+            a: 'Janのドキュメントによると、サーバーは初期設定で127.0.0.1（お使いのPCのみ）で待ち受け、設定を変えるとローカルネットワークの機器からも接続できます。LM Studioのサーバーはlocalhostまたはネットワーク上で動かせます（Serve on Local Networkオプション）が、ドキュメントに初期設定は記載されていません。ネットワークからの接続は信頼できるネットワークでのみ有効にし、可能ならAPIキーを使ってください。',
           },
           {
             q: 'CPU実行とGPU実行の違いは何ですか？',
@@ -2042,10 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux',
       inLanguage: 'ja',
       image: buildOgImageObject(OG_SLUG, 'ja'),
-      author: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-      },
+      author: authorRef(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -2132,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '最简单的本地AI应用：Mac、Windows、Linux 选择指南（2026）',
     seoTitle: '最简单的本地AI应用：Mac、Windows、Linux',
-    intro: '2026年，对大多数使用Windows、Linux和Apple Silicon Mac的用户来说，LM Studio是最简单的本地AI应用：安装、下载模型即可聊天，无需终端。Jan是开源替代品，GPT4All界面最朴素。Intel Mac是例外：LM Studio没有Intel版本，Jan也不再在Intel Mac上运行本地模型。本指南比较这三款应用，说明安装方法（包括Linux），并帮你按内存选择第一个模型。RAM 为 8 GB 的电脑建议先用 Phi-4 Mini（约 2.5 GB）或 Llama 3.2 3B（约 2 GB）。如果想按使用者类型来选，请看[适合初学者的本地 AI 应用](/zh/power-local-llm/local-ai-app-non-technical-users)；按设备选择，可参考 [Windows 本地 AI 应用推荐](/zh/power-local-llm/best-local-ai-apps-for-windows)、[最佳 Linux 本地 AI 应用](/zh/power-local-llm/best-local-ai-apps-for-linux)、[Mac 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-mac) 和 [低配 PC](/zh/power-local-llm/best-local-ai-app-low-end-pc) 的榜单。',
+    intro: '2026年，对大多数使用Windows、Linux和Apple Silicon Mac的用户来说，LM Studio是最简单的本地AI应用：安装、下载模型即可聊天，无需终端。Jan是开源替代品，GPT4All界面最朴素。Intel Mac是例外：LM Studio没有Intel版本，Jan也不再在Intel Mac上运行本地模型。本指南比较这三款应用，说明安装方法（包括Linux），并帮你按内存选择第一个模型。RAM 为 8 GB 的电脑建议先用 Phi-4 Mini（约 2.5 GB）或 Llama 3.2 3B（约 2 GB）。本页按电脑选择（各操作系统上最简单的安装方式）；[适合初学者的本地 AI 应用](/zh/power-local-llm/local-ai-app-non-technical-users)按使用者类型（技能和隐私需求）挑选，所以首推的应用可能不同。按设备选择，可参考 [Windows 本地 AI 应用推荐](/zh/power-local-llm/best-local-ai-apps-for-windows)、[最佳 Linux 本地 AI 应用](/zh/power-local-llm/best-local-ai-apps-for-linux)、[Mac 最佳本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-mac) 和 [低配 PC](/zh/power-local-llm/best-local-ai-app-low-end-pc) 的榜单。',
     metaDescription: 'LM Studio 和 Jan 是 Apple Silicon Mac、Windows 和 Linux 上较简单的本地 AI 应用。按你的电脑选择，无需终端即可安装，从小模型开始。',
     twitterDescription: '按电脑选择简单的本地AI应用：Apple Silicon Mac、Windows 和 Linux 上的 LM Studio 或 Jan，以及 Intel Mac 的替代方案。',
     current_models_mentioned: [
@@ -2195,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '相关阅读', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: '以下幻灯片包括：LM Studio、Jan与GPT4All对比、各应用安装步骤、按内存选首个模型、硬件要点和6个常见问题。可下载PDF作为参考卡。',
+    gammaDescription: '以下幻灯片包括：LM Studio、Jan与GPT4All对比、各应用安装步骤、按内存选首个模型、硬件要点和常见问题解答。可下载PDF作为参考卡。',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2222,7 +2212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio：**[lmstudio.ai](https://lmstudio.ai) / Windows（支持AVX2的x64、ARM64）、Apple Silicon上的macOS 14+（不支持Intel Mac）、Linux（AppImage、.deb）。版本0.4.32，2026年12月19日。',
           '**Jan：**[jan.ai](https://jan.ai) / Windows、Apple Silicon上的macOS 13.6+、Linux（Flathub、.deb、AppImage）。版本0.8.8，2026年10月28日。Apache 2.0。',
-          '**GPT4All：**[GitHub](https://github.com/nomic-ai/gpt4all) / Windows（x64、ARM）、macOS 12.6+、Linux x86-64。版本3.10.0，2025年2月25日；最后一次代码推送为2025年5月27日。MIT。',
+          '**GPT4All：**[GitHub](https://github.com/nomic-ai/gpt4all) / Windows（x64；系统要求页面注明不支持 ARM 电脑）、macOS 12.6+、Linux x86-64。版本3.10.0，2025年2月25日；最后一次代码推送为2025年5月27日。MIT。',
           '**内存参考：**小模型（约3B）需8 GB，8B至14B需16 GB，约27B的模型需32 GB或24 GB显卡。',
           '**GPU：**小模型不强制。NVIDIA显卡和Apple Silicon能明显加快生成。',
           '**价格：**三者都免费。LM Studio免费但闭源。',
@@ -2293,8 +2283,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: '在Apple Silicon上，LM Studio可运行模型的GGUF和MLX版本。无需独立显卡；有受支持的NVIDIA显卡时可交给它加速。',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-zh.webp',
-        imageCaption: 'LM Studio四步：下载安装程序、安装并打开、在Discover标签页下载模型、开始聊天。',
       },
       jan: {
         id: 'jan',
@@ -2306,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '打开Hub浏览Hugging Face上的模型。',
           '选择标记为适合你电脑的模型，例如Phi-4 Mini或Qwen3 8B，点击Download。',
           '新建聊天并选择已下载的模型。',
-          '输入消息。已有的GGUF文件可用Import Model添加。',
+          '输入消息。已有的GGUF文件可在 Settings > Model Providers > Llama.cpp 中添加。',
         ],
         callouts: [
           {
@@ -2344,7 +2332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**功能：** 据开发者称，支持聊天、编程、图像生成（需 12 GB 及以上内存）和读取文件。首次下载后，只要不使用联网功能即可离线运行。',
           '**沿用已有模型：** 从 0.1.54 版起，可以使用自己的 .gguf 文件，或用 LM Studio、Ollama、Jan、GPT4All 下载过的模型（[开发者更新日志](https://blog.greencube.app/blog/changelog/0-1-54)）。',
-          '**取舍：** 它是闭源软件、仅支持 Windows，且仍是 0.x 版本，而 LM Studio、Jan 和 GPT4All 是免费的。[GreenCube 评测](/power-local-llm/greencube-review)',
+          '**取舍：** 据[开发者的 README](https://github.com/greencube-ai/greencube)，源代码是公开的，但采用源码可见（source-available）许可证，并非开源。官方安装程序仅支持 Windows，应用仍是 0.x 版本，而 LM Studio、Jan 和 GPT4All 是免费的。[GreenCube 评测](/zh/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -2442,7 +2430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '在 Mac 上最简单的本地 AI 应用是哪一个？',
-            a: '在搭载 Apple Silicon（M1 或更新）的 Mac 上，LM Studio 最简单：需要 macOS 14 或更高版本，把应用拖进“应用程序”即可安装，并内置模型浏览器。开源替代是 Jan（需要 macOS 13.6 或更高版本）。Intel Mac 受限：LM Studio 没有 Intel 版本，Jan 也不再在其上运行本地模型；Ollama 仅列出 Intel Mac 的纯 CPU 运行。',
+            a: '在搭载 Apple Silicon（M1 或更新）的 Mac 上，LM Studio 对大多数人来说最简单：需要 macOS 14 或更高版本，把应用拖进“应用程序”即可安装，并内置模型浏览器。开源替代是 Jan（需要 macOS 13.6 或更高版本）。Intel Mac 受限：LM Studio 没有 Intel 版本，Jan 也不再在其上运行本地模型；Ollama 仅列出 Intel Mac 的纯 CPU 运行。',
           },
           {
             q: '运行本地AI应用要花钱吗？',
@@ -2538,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '局域网内其他设备能使用模型吗？',
-            a: '默认服务器只监听本机。LM Studio和Jan可设置为接受局域网连接。只在可信网络中开启，并尽量使用API密钥。',
+            a: '据Jan的文档，其服务器默认监听127.0.0.1，即仅限本机，可改为允许局域网内的设备连接。LM Studio的服务器可以在localhost或网络上运行（Serve on Local Network选项），其文档未说明默认值。只在可信网络中开启网络访问，并尽量使用API密钥。',
           },
           {
             q: '在CPU和GPU上运行有什么区别？',
@@ -2575,10 +2563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux',
       inLanguage: 'zh',
       image: buildOgImageObject(OG_SLUG, 'zh'),
-      author: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-      },
+      author: authorRef(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -2665,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'La aplicación de IA local más fácil para Mac, Windows y Linux (2026)',
     seoTitle: 'La app de IA local más fácil: Mac, Windows y Linux (2026)',
-    intro: 'LM Studio es en 2026 la app de IA local más fácil para la mayoría en Windows, Linux y Mac con Apple Silicon: la instalas, descargas un modelo y chateas, sin terminal. Jan es la alternativa de código abierto y GPT4All la más sencilla. Los Mac con Intel son la excepción: LM Studio no tiene versión para Intel y Jan ya no ejecuta modelos locales en ellos. Esta guía compara las tres apps, explica cómo instalarlas, también en Linux, y te ayuda a elegir el primer modelo según tu RAM. En un ordenador con 8 GB de RAM, empieza con Phi-4 Mini (unos 2,5 GB) o Llama 3.2 3B (unos 2 GB). Si prefieres elegir según tu perfil, lee [Mejor app de IA local para principiantes](/es/power-local-llm/local-ai-app-non-technical-users); para tu dispositivo, consulta las listas para [Mejores apps de IA local para Windows](/es/power-local-llm/best-local-ai-apps-for-windows), [Mejores apps de IA local para Linux](/es/power-local-llm/best-local-ai-apps-for-linux), [Las mejores apps de LLM local para Mac](/es/power-local-llm/best-local-llm-apps-mac) y [PCs de gama baja](/es/power-local-llm/best-local-ai-app-low-end-pc).',
+    intro: 'LM Studio es en 2026 la app de IA local más fácil para la mayoría en Windows, Linux y Mac con Apple Silicon: la instalas, descargas un modelo y chateas, sin terminal. Jan es la alternativa de código abierto y GPT4All la más sencilla. Los Mac con Intel son la excepción: LM Studio no tiene versión para Intel y Jan ya no ejecuta modelos locales en ellos. Esta guía compara las tres apps, explica cómo instalarlas, también en Linux, y te ayuda a elegir el primer modelo según tu RAM. En un ordenador con 8 GB de RAM, empieza con Phi-4 Mini (unos 2,5 GB) o Llama 3.2 3B (unos 2 GB). Esta página elige según tu ordenador, es decir, la instalación más sencilla en su sistema operativo; [Mejor app de IA local para principiantes](/es/power-local-llm/local-ai-app-non-technical-users) elige según el tipo de persona (conocimientos y privacidad), por eso la primera recomendación puede diferir. Para tu dispositivo, consulta las listas para [Mejores apps de IA local para Windows](/es/power-local-llm/best-local-ai-apps-for-windows), [Mejores apps de IA local para Linux](/es/power-local-llm/best-local-ai-apps-for-linux), [Las mejores apps de LLM local para Mac](/es/power-local-llm/best-local-llm-apps-mac) y [PCs de gama baja](/es/power-local-llm/best-local-ai-app-low-end-pc).',
     metaDescription: 'LM Studio y Jan están entre las apps de IA local más fáciles en Mac con Apple Silicon, Windows y Linux. Elige según tu ordenador, sin terminal.',
     twitterDescription: 'Apps de IA local fáciles según tu ordenador: LM Studio o Jan en Mac con Apple Silicon, Windows y Linux, y qué usar en un Mac con Intel.',
     current_models_mentioned: [
@@ -2697,7 +2682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la app de IA local más fácil de instalar en Windows, Mac o Linux en 2026?',
-        answer: 'LM Studio suele ser la app de IA local más fácil en Windows y Mac con Apple Silicon: descarga el instalador, ábrelo, busca un modelo en la pestaña Discover y empieza a chatear. Sin terminal, sin Python, sin configuración. Jan es la alternativa de código abierto. GPT4All es la más sencilla, pero no publica versiones desde febrero de 2025. Las tres son gratuitas y funcionan sin conexión una vez descargados la app y un modelo.',
+        answer: 'LM Studio suele ser la app de IA local más fácil en Windows y Mac con Apple Silicon: descarga el instalador, ábrelo, busca un modelo en la pestaña Discover y empieza a chatear. Sin terminal, sin Python, sin configuración. Jan es la alternativa de código abierto. GPT4All es la más sencilla, pero no publica versiones desde febrero de 2025. Las tres son gratuitas y pueden funcionar sin conexión una vez descargados la app y un modelo.',
         bullets: [
           'LM Studio: buscador de modelos y chat integrados; en macOS requiere Apple Silicon.',
           'Jan: código abierto (Apache 2.0); Windows, Mac con Apple Silicon y Linux (Flathub, .deb, AppImage).',
@@ -2728,7 +2713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: 'Las diapositivas cubren: la comparación de LM Studio, Jan y GPT4All, los pasos de instalación, los primeros modelos según la memoria, el hardware y seis respuestas frecuentes. Descarga el PDF como ficha de referencia.',
+    gammaDescription: 'Las diapositivas cubren: la comparación de LM Studio, Jan y GPT4All, los pasos de instalación, los primeros modelos según la memoria, el hardware y respuestas a preguntas frecuentes. Descarga el PDF como ficha de referencia.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -2755,7 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio:** [lmstudio.ai](https://lmstudio.ai) / Windows (x64 con AVX2, ARM64), macOS 14+ en Apple Silicon (sin Mac Intel), Linux (AppImage, .deb). Versión 0.4.32, 19 de diciembre de 2026.',
           '**Jan:** [jan.ai](https://jan.ai) / Windows, macOS 13.6+ en Apple Silicon, Linux (Flathub, .deb, AppImage). Versión 0.8.8, 28 de octubre de 2026. Apache 2.0.',
-          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64, ARM), macOS 12.6+, Linux x86-64. Versión 3.10.0, 25 de febrero de 2025; último envío de código el 27 de mayo de 2025. MIT.',
+          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64; la página de requisitos del desarrollador indica que los PC con ARM no son compatibles), macOS 12.6+, Linux x86-64. Versión 3.10.0, 25 de febrero de 2025; último envío de código el 27 de mayo de 2025. MIT.',
           '**Guía de RAM:** 8 GB para modelos pequeños (unos 3B), 16 GB para 8B a 14B, 32 GB o una tarjeta de 24 GB para modelos de unos 27B.',
           '**GPU:** opcional para modelos pequeños. Las tarjetas NVIDIA y Apple Silicon aceleran mucho la generación.',
           '**Precio:** las tres son gratuitas. LM Studio es gratis pero de código cerrado.',
@@ -2826,8 +2811,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'En Apple Silicon, LM Studio ejecuta versiones GGUF y MLX de un modelo. No hace falta GPU dedicada; con una tarjeta NVIDIA compatible la app puede usarla.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-es.webp',
-        imageCaption: 'LM Studio en cuatro pasos: descarga el instalador, instala y abre la app, baja un modelo en Discover y chatea.',
       },
       jan: {
         id: 'jan',
@@ -2839,7 +2822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Abre el Hub para explorar modelos de Hugging Face.',
           'Elige un modelo marcado como apto para tu equipo, por ejemplo Phi-4 Mini o Qwen3 8B, y pulsa Download.',
           'Inicia un chat nuevo y selecciona el modelo descargado.',
-          'Escribe tu mensaje. Los archivos GGUF que ya tengas se añaden con Import Model.',
+          'Escribe tu mensaje. Los archivos GGUF que ya tengas se añaden en Settings > Model Providers > Llama.cpp.',
         ],
         callouts: [
           {
@@ -2877,7 +2860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qué hace:** según el desarrollador, chat, código, generación de imágenes (con 12 GB de RAM o más) y lectura de archivos. Tras la primera descarga funciona sin conexión, salvo que uses funciones en línea.',
           '**Modelos que ya tienes:** desde la versión 0.1.54 puedes usar tu propio archivo .gguf o un modelo descargado con LM Studio, Ollama, Jan o GPT4All ([registro de cambios del desarrollador](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**La contrapartida:** es de código cerrado, solo para Windows y todavía una versión 0.x, mientras que LM Studio, Jan y GPT4All son gratuitos. [Análisis de GreenCube](/power-local-llm/greencube-review)',
+          '**La contrapartida:** según el [README del desarrollador](https://github.com/greencube-ai/greencube), el código fuente es público, pero con una licencia «source-available» y no de código abierto. El instalador oficial es solo para Windows y la app sigue en versión 0.x, mientras que LM Studio, Jan y GPT4All son gratuitos. [Análisis de GreenCube](/es/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -2975,7 +2958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuál es la app de IA local más fácil para Mac?',
-            a: 'En un Mac con Apple Silicon (M1 o posterior), LM Studio es la opción más fácil: requiere macOS 14 o posterior, se instala arrastrando la app a Aplicaciones e incluye un navegador de modelos. Jan (macOS 13.6 o posterior) es la alternativa de código abierto. Los Mac con Intel están limitados: LM Studio no tiene versión para Intel, Jan ya no ejecuta modelos locales allí y Ollama solo los menciona con CPU.',
+            a: 'En un Mac con Apple Silicon (M1 o posterior), LM Studio es, para la mayoría, la opción más fácil: requiere macOS 14 o posterior, se instala arrastrando la app a Aplicaciones e incluye un navegador de modelos. Jan (macOS 13.6 o posterior) es la alternativa de código abierto. Los Mac con Intel están limitados: LM Studio no tiene versión para Intel, Jan ya no ejecuta modelos locales allí y Ollama solo los menciona con CPU.',
           },
           {
             q: '¿Cuesta dinero usar una app de IA local?',
@@ -3071,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden otros equipos de mi red usar el modelo?',
-            a: 'Por defecto los servidores solo escuchan en tu equipo. LM Studio y Jan se pueden configurar para aceptar la red local. Actívalo solo en redes de confianza y usa clave de API cuando exista.',
+            a: 'Según su documentación, el servidor de Jan escucha por defecto en 127.0.0.1, es decir, solo en tu equipo, y se puede cambiar para aceptar dispositivos de la red local. El servidor de LM Studio puede funcionar en localhost o en la red (opción Serve on Local Network); su documentación no indica el valor por defecto. Activa el acceso de red solo en redes de confianza y usa clave de API cuando exista.',
           },
           {
             q: '¿Qué diferencia hay entre ejecutar en CPU y en GPU?',
@@ -3173,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'O aplicativo de IA local mais fácil para Mac, Windows e Linux (2026)',
     seoTitle: 'App de IA local mais fácil: Mac, Windows e Linux (2026)',
-    intro: 'O LM Studio é em 2026 o app de IA local mais fácil para a maioria no Windows, Linux e Macs com Apple Silicon: você instala, baixa um modelo e conversa, sem terminal. O Jan é a alternativa de código aberto e o GPT4All o mais simples. Macs com Intel são a exceção: o LM Studio não tem versão para Intel e o Jan não roda mais modelos locais neles. Este guia compara os três apps, mostra como instalar, inclusive no Linux, e ajuda a escolher o primeiro modelo conforme sua RAM. Em um computador com 8 GB de RAM, comece com o Phi-4 Mini (cerca de 2,5 GB) ou o Llama 3.2 3B (cerca de 2 GB). Se preferir escolher pelo seu perfil, leia [Melhor app de IA local para iniciantes](/pt/power-local-llm/local-ai-app-non-technical-users); para o seu dispositivo, veja as listas para [Melhores apps de IA local para Windows](/pt/power-local-llm/best-local-ai-apps-for-windows), [Melhores apps de IA local para Linux](/pt/power-local-llm/best-local-ai-apps-for-linux), [Melhores apps de LLM local para Mac](/pt/power-local-llm/best-local-llm-apps-mac) e [PCs de baixo desempenho](/pt/power-local-llm/best-local-ai-app-low-end-pc).',
+    intro: 'O LM Studio é em 2026 o app de IA local mais fácil para a maioria no Windows, Linux e Macs com Apple Silicon: você instala, baixa um modelo e conversa, sem terminal. O Jan é a alternativa de código aberto e o GPT4All o mais simples. Macs com Intel são a exceção: o LM Studio não tem versão para Intel e o Jan não roda mais modelos locais neles. Este guia compara os três apps, mostra como instalar, inclusive no Linux, e ajuda a escolher o primeiro modelo conforme sua RAM. Em um computador com 8 GB de RAM, comece com o Phi-4 Mini (cerca de 2,5 GB) ou o Llama 3.2 3B (cerca de 2 GB). Esta página escolhe pelo seu computador, ou seja, a instalação mais simples no sistema operacional dele; [Melhor app de IA local para iniciantes](/pt/power-local-llm/local-ai-app-non-technical-users) escolhe pelo tipo de pessoa (conhecimentos e privacidade), por isso a primeira indicação pode ser diferente. Para o seu dispositivo, veja as listas para [Melhores apps de IA local para Windows](/pt/power-local-llm/best-local-ai-apps-for-windows), [Melhores apps de IA local para Linux](/pt/power-local-llm/best-local-ai-apps-for-linux), [Melhores apps de LLM local para Mac](/pt/power-local-llm/best-local-llm-apps-mac) e [PCs de baixo desempenho](/pt/power-local-llm/best-local-ai-app-low-end-pc).',
     metaDescription: 'LM Studio e Jan estão entre os apps de IA local mais fáceis no Mac com Apple Silicon, Windows e Linux. Escolha pelo seu computador, sem terminal.',
     twitterDescription: 'Apps de IA local fáceis conforme o seu computador: LM Studio ou Jan no Mac com Apple Silicon, Windows e Linux, e o que usar em um Mac com Intel.',
     current_models_mentioned: [
@@ -3205,7 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual é o app de IA local mais fácil de instalar no Windows, Mac ou Linux em 2026?',
-        answer: 'O LM Studio costuma ser o app de IA local mais fácil no Windows e em Macs com Apple Silicon: baixe o instalador, abra, procure um modelo na aba Discover e comece a conversar. Sem terminal, sem Python, sem configuração. O Jan é a alternativa de código aberto. O GPT4All é o mais simples, mas não recebe versões desde fevereiro de 2025. Os três são gratuitos e funcionam offline depois que o app e um modelo são baixados.',
+        answer: 'O LM Studio costuma ser o app de IA local mais fácil no Windows e em Macs com Apple Silicon: baixe o instalador, abra, procure um modelo na aba Discover e comece a conversar. Sem terminal, sem Python, sem configuração. O Jan é a alternativa de código aberto. O GPT4All é o mais simples, mas não recebe versões desde fevereiro de 2025. Os três são gratuitos e podem funcionar offline depois que o app e um modelo são baixados.',
         bullets: [
           'LM Studio: navegador de modelos e chat integrados; no macOS exige Apple Silicon.',
           'Jan: código aberto (Apache 2.0); Windows, Mac com Apple Silicon e Linux (Flathub, .deb, AppImage).',
@@ -3236,7 +3219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: 'Os slides abaixo abordam: a comparação entre LM Studio, Jan e GPT4All, os passos de instalação, os primeiros modelos por memória, o hardware e seis perguntas frequentes. Baixe o PDF como guia rápido.',
+    gammaDescription: 'Os slides abaixo abordam: a comparação entre LM Studio, Jan e GPT4All, os passos de instalação, os primeiros modelos por memória, o hardware e respostas a perguntas frequentes. Baixe o PDF como guia rápido.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3263,7 +3246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio:** [lmstudio.ai](https://lmstudio.ai) / Windows (x64 com AVX2, ARM64), macOS 14+ em Apple Silicon (sem Mac Intel), Linux (AppImage, .deb). Versão 0.4.32, 19 de dezembro de 2026.',
           '**Jan:** [jan.ai](https://jan.ai) / Windows, macOS 13.6+ em Apple Silicon, Linux (Flathub, .deb, AppImage). Versão 0.8.8, 28 de outubro de 2026. Apache 2.0.',
-          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64, ARM), macOS 12.6+, Linux x86-64. Versão 3.10.0, 25 de fevereiro de 2025; último envio de código em 27 de maio de 2025. MIT.',
+          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64; a página de requisitos do desenvolvedor informa que PCs com ARM não são compatíveis), macOS 12.6+, Linux x86-64. Versão 3.10.0, 25 de fevereiro de 2025; último envio de código em 27 de maio de 2025. MIT.',
           '**Guia de RAM:** 8 GB para modelos pequenos (cerca de 3B), 16 GB para 8B a 14B, 32 GB ou placa de vídeo de 24 GB para modelos de cerca de 27B.',
           '**GPU:** opcional para modelos pequenos. Placas NVIDIA e Apple Silicon aceleram bastante a geração.',
           '**Preço:** os três são gratuitos. O LM Studio é grátis, mas de código fechado.',
@@ -3334,8 +3317,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'No Apple Silicon, o LM Studio roda versões GGUF e MLX de um modelo. Não é preciso GPU dedicada; com uma placa NVIDIA compatível o app pode usá-la.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-pt.webp',
-        imageCaption: 'LM Studio em quatro passos: baixar o instalador, instalar e abrir, baixar um modelo na aba Discover e conversar.',
       },
       jan: {
         id: 'jan',
@@ -3347,7 +3328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Abra o Hub para explorar modelos do Hugging Face.',
           'Escolha um modelo marcado como adequado ao seu computador, como Phi-4 Mini ou Qwen3 8B, e clique em Download.',
           'Inicie um novo chat e selecione o modelo baixado.',
-          'Escreva sua mensagem. Arquivos GGUF que você já tem podem ser adicionados com Import Model.',
+          'Escreva sua mensagem. Arquivos GGUF que você já tem podem ser adicionados em Settings > Model Providers > Llama.cpp.',
         ],
         callouts: [
           {
@@ -3385,7 +3366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**O que faz:** segundo o desenvolvedor, chat, código, geração de imagens (com 12 GB de RAM ou mais) e leitura de arquivos. Depois do primeiro download funciona offline, a menos que você use recursos online.',
           '**Modelos que você já tem:** desde a versão 0.1.54 é possível usar seu próprio arquivo .gguf ou um modelo baixado com LM Studio, Ollama, Jan ou GPT4All ([changelog do desenvolvedor](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**A contrapartida:** é de código fechado, só para Windows e ainda uma versão 0.x, enquanto LM Studio, Jan e GPT4All são gratuitos. [Análise do GreenCube](/power-local-llm/greencube-review)',
+          '**A contrapartida:** segundo o [README do desenvolvedor](https://github.com/greencube-ai/greencube), o código-fonte é público, mas sob uma licença “source-available” e não de código aberto. O instalador oficial é só para Windows e o app ainda está na versão 0.x, enquanto LM Studio, Jan e GPT4All são gratuitos. [Análise do GreenCube](/pt/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -3483,7 +3464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qual é o app de IA local mais fácil para Mac?',
-            a: 'Em um Mac com Apple Silicon (M1 ou mais recente), o LM Studio é o mais fácil: exige macOS 14 ou posterior, instala-se arrastando o app para Aplicativos e tem um navegador de modelos integrado. O Jan (macOS 13.6 ou posterior) é a alternativa de código aberto. Os Macs com Intel são limitados: o LM Studio não tem versão para Intel, o Jan não executa mais modelos locais ali e o Ollama os lista apenas com CPU.',
+            a: 'Em um Mac com Apple Silicon (M1 ou mais recente), o LM Studio é, para a maioria, o mais fácil: exige macOS 14 ou posterior, instala-se arrastando o app para Aplicativos e tem um navegador de modelos integrado. O Jan (macOS 13.6 ou posterior) é a alternativa de código aberto. Os Macs com Intel são limitados: o LM Studio não tem versão para Intel, o Jan não executa mais modelos locais ali e o Ollama os lista apenas com CPU.',
           },
           {
             q: 'Há algum custo para usar um app de IA local?',
@@ -3579,7 +3560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Outros aparelhos da minha rede podem usar o modelo?',
-            a: 'Por padrão os servidores escutam apenas no seu computador. LM Studio e Jan podem ser configurados para aceitar a rede local. Ative isso só em redes confiáveis e use chave de API quando houver.',
+            a: 'Segundo a documentação, o servidor do Jan escuta por padrão em 127.0.0.1, ou seja, apenas no seu computador, e pode ser alterado para aceitar dispositivos da rede local. O servidor do LM Studio pode rodar em localhost ou na rede (opção Serve on Local Network); a documentação não informa o padrão. Ative o acesso pela rede só em redes confiáveis e use chave de API quando houver.',
           },
           {
             q: 'Qual a diferença entre rodar na CPU e na GPU?',
@@ -3681,7 +3662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'أسهل تطبيق ذكاء اصطناعي محلي لأنظمة Mac وWindows وLinux (2026)',
     seoTitle: 'أسهل تطبيق ذكاء اصطناعي محلي: Mac وWindows وLinux',
-    intro: 'يُعد LM Studio في 2026 أسهل تطبيق ذكاء اصطناعي محلي لمعظم مستخدمي Windows وLinux وأجهزة Mac بمعالج Apple Silicon: تثبّته وتنزّل نموذجاً وتبدأ المحادثة دون سطر أوامر. Jan هو البديل مفتوح المصدر وGPT4All الأبسط. أجهزة Mac بمعالج Intel استثناء: لا يتوفر LM Studio لها، ولم يعد Jan يشغّل النماذج المحلية عليها. يقارن هذا الدليل التطبيقات الثلاثة ويشرح تثبيتها، بما في ذلك على Linux، ويساعدك في اختيار أول نموذج حسب ذاكرة RAM. على جهاز بذاكرة 8 جيجابايت ابدأ بنموذج Phi-4 Mini (نحو 2.5 جيجابايت) أو Llama 3.2 3B (نحو 2 جيجابايت). وإذا أردت الاختيار بحسب نوع المستخدم فاقرأ [أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين](/ar/power-local-llm/local-ai-app-non-technical-users)؛ ولجهازك راجع قوائم [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Windows](/ar/power-local-llm/best-local-ai-apps-for-windows) و[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Linux](/ar/power-local-llm/best-local-ai-apps-for-linux) و[أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac](/ar/power-local-llm/best-local-llm-apps-mac) و[الأجهزة الضعيفة](/ar/power-local-llm/best-local-ai-app-low-end-pc).',
+    intro: 'يُعد LM Studio في 2026 أسهل تطبيق ذكاء اصطناعي محلي لمعظم مستخدمي Windows وLinux وأجهزة Mac بمعالج Apple Silicon: تثبّته وتنزّل نموذجاً وتبدأ المحادثة دون سطر أوامر. Jan هو البديل مفتوح المصدر وGPT4All الأبسط. أجهزة Mac بمعالج Intel استثناء: لا يتوفر LM Studio لها، ولم يعد Jan يشغّل النماذج المحلية عليها. يقارن هذا الدليل التطبيقات الثلاثة ويشرح تثبيتها، بما في ذلك على Linux، ويساعدك في اختيار أول نموذج حسب ذاكرة RAM. على جهاز بذاكرة 8 جيجابايت ابدأ بنموذج Phi-4 Mini (نحو 2.5 جيجابايت) أو Llama 3.2 3B (نحو 2 جيجابايت). تختار هذه الصفحة بحسب جهازك، أي أسهل تثبيت لنظام التشغيل لديك؛ أما [أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين](/ar/power-local-llm/local-ai-app-non-technical-users) فيختار بحسب نوع المستخدم (مهاراته واحتياجات الخصوصية)، ولذلك قد يختلف أول اختيار فيه. ولجهازك راجع قوائم [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Windows](/ar/power-local-llm/best-local-ai-apps-for-windows) و[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Linux](/ar/power-local-llm/best-local-ai-apps-for-linux) و[أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac](/ar/power-local-llm/best-local-llm-apps-mac) و[الأجهزة الضعيفة](/ar/power-local-llm/best-local-ai-app-low-end-pc).',
     metaDescription: 'LM Studio وJan من أسهل تطبيقات الذكاء الاصطناعي المحلي على Mac بمعالج Apple Silicon وWindows وLinux. اختر حسب جهازك وثبّته بلا طرفية.',
     twitterDescription: 'تطبيقات ذكاء اصطناعي محلي سهلة حسب جهازك: LM Studio أو Jan على Mac بمعالج Apple Silicon وWindows وLinux، وما يمكن استخدامه على Mac بمعالج Intel.',
     current_models_mentioned: [
@@ -3713,7 +3694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'ما أسهل تطبيق ذكاء اصطناعي محلي للتثبيت على Windows أو Mac أو Linux في 2026؟',
-        answer: 'LM Studio هو الأسهل لمعظم الناس على Windows وأجهزة Mac بمعالج Apple Silicon: نزّل المثبّت وافتحه وابحث عن نموذج في تبويب Discover وابدأ المحادثة. لا سطر أوامر ولا Python ولا إعدادات. Jan هو البديل مفتوح المصدر. GPT4All هو الأبسط لكنه لم يصدر إصداراً منذ فبراير 2025. الثلاثة مجانية وتعمل دون إنترنت بعد تنزيل التطبيق ونموذج.',
+        answer: 'LM Studio هو الأسهل لمعظم الناس على Windows وأجهزة Mac بمعالج Apple Silicon: نزّل المثبّت وافتحه وابحث عن نموذج في تبويب Discover وابدأ المحادثة. لا سطر أوامر ولا Python ولا إعدادات. Jan هو البديل مفتوح المصدر. GPT4All هو الأبسط لكنه لم يصدر إصداراً منذ فبراير 2025. الثلاثة مجانية ويمكن أن تعمل دون إنترنت بعد تنزيل التطبيق ونموذج.',
         bullets: [
           'LM Studio: متصفح نماذج ومحادثة مدمجان؛ يتطلب Apple Silicon على macOS.',
           'Jan: مفتوح المصدر (Apache 2.0)؛ Windows وMac بمعالج Apple Silicon وLinux (Flathub و.deb وAppImage).',
@@ -3744,7 +3725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'قراءة ذات صلة', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: 'تغطي الشرائح أدناه: مقارنة LM Studio وJan وGPT4All، وخطوات تثبيت كل تطبيق، وأول النماذج حسب الذاكرة، وملاحظات العتاد، وستة أسئلة شائعة. يمكن تنزيل PDF بطاقةً مرجعية.',
+    gammaDescription: 'تغطي الشرائح أدناه: مقارنة LM Studio وJan وGPT4All، وخطوات تثبيت كل تطبيق، وأول النماذج حسب الذاكرة، وملاحظات العتاد، وإجابات عن الأسئلة الشائعة. يمكن تنزيل PDF بطاقةً مرجعية.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -3771,7 +3752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio:** [lmstudio.ai](https://lmstudio.ai) / Windows (x64 مع AVX2 وARM64)، وmacOS 14+ على Apple Silicon (لا دعم لـ Intel Mac)، وLinux (AppImage و.deb). الإصدار 0.4.32، 19 ديسمبر 2026.',
           '**Jan:** [jan.ai](https://jan.ai) / Windows، وmacOS 13.6+ على Apple Silicon، وLinux (Flathub و.deb وAppImage). الإصدار 0.8.8، 28 أكتوبر 2026. Apache 2.0.',
-          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64 وARM)، وmacOS 12.6+، وLinux x86-64. الإصدار 3.10.0، 25 فبراير 2025؛ آخر دفعة شيفرة في 27 مايو 2025. MIT.',
+          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows (x64؛ تذكر صفحة متطلبات المطوّر أن أجهزة ARM غير مدعومة)، وmacOS 12.6+، وLinux x86-64. الإصدار 3.10.0، 25 فبراير 2025؛ آخر دفعة شيفرة في 27 مايو 2025. MIT.',
           '**دليل RAM:** ‏8 GB للنماذج الصغيرة (نحو 3B)، و16 GB لنماذج 8B إلى 14B، و32 GB أو بطاقة 24 GB لنماذج نحو 27B.',
           '**GPU:** اختيارية للنماذج الصغيرة. بطاقات NVIDIA وApple Silicon تسرّع التوليد كثيراً.',
           '**السعر:** الثلاثة مجانية. LM Studio مجاني لكنه مغلق المصدر.',
@@ -3842,8 +3823,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'على Apple Silicon يشغّل LM Studio نسخ GGUF وMLX من النموذج. لا حاجة إلى بطاقة منفصلة؛ ومع بطاقة NVIDIA مدعومة يمكنه الاستفادة منها.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-ar.webp',
-        imageCaption: 'LM Studio في أربع خطوات: تنزيل المثبّت، ثم التثبيت والفتح، ثم تنزيل نموذج من Discover، ثم المحادثة.',
       },
       jan: {
         id: 'jan',
@@ -3855,7 +3834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'افتح Hub لتصفح نماذج Hugging Face.',
           'اختر نموذجاً مُعلَّماً بأنه يناسب جهازك، مثل Phi-4 Mini أو Qwen3 8B، واضغط Download.',
           'ابدأ محادثة جديدة واختر النموذج المنزَّل.',
-          'اكتب رسالتك. ويمكن إضافة ملفات GGUF الموجودة لديك عبر Import Model.',
+          'اكتب رسالتك. ويمكن إضافة ملفات GGUF الموجودة لديك من Settings > Model Providers > Llama.cpp.',
         ],
         callouts: [
           {
@@ -3893,7 +3872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ما يقدمه:** بحسب المطوّر: الدردشة والبرمجة وتوليد الصور (بذاكرة 12 جيجابايت أو أكثر) وقراءة الملفات. بعد التنزيل الأول يعمل دون اتصال ما لم تستخدم الميزات المتصلة بالإنترنت.',
           '**نماذجك الحالية:** منذ الإصدار 0.1.54 يمكنك استخدام ملف ‎.gguf خاص بك أو نموذج نزّلته عبر LM Studio أو Ollama أو Jan أو GPT4All ([سجل تغييرات المطوّر](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**المقابل:** مغلق المصدر، ويعمل على Windows فقط، ولا يزال إصدار 0.x، بينما LM Studio وJan وGPT4All مجانية. [مراجعة GreenCube](/power-local-llm/greencube-review)',
+          '**المقابل:** بحسب [README لدى المطوّر](https://github.com/greencube-ai/greencube)، الشيفرة المصدرية منشورة للعامة لكن برخصة «متاحة المصدر» (source-available) وليست مفتوحة المصدر. المثبّت الرسمي يعمل على Windows فقط، ولا يزال التطبيق بإصدار 0.x، بينما LM Studio وJan وGPT4All مجانية. [مراجعة GreenCube](/ar/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -3991,7 +3970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما أسهل تطبيق ذكاء اصطناعي محلي على Mac؟',
-            a: 'على Mac بمعالج Apple Silicon (M1 أو أحدث) يُعد LM Studio الأسهل: يتطلب macOS 14 أو أحدث، ويُثبَّت بسحب التطبيق إلى مجلد التطبيقات، ويضم متصفحًا للنماذج. أما Jan (macOS 13.6 أو أحدث) فهو البديل مفتوح المصدر. أجهزة Mac بمعالج Intel محدودة: لا يوجد إصدار Intel من LM Studio، ولم يعد Jan يشغّل النماذج المحلية عليها، ويذكر Ollama أجهزة Intel بالمعالج فقط.',
+            a: 'على Mac بمعالج Apple Silicon (M1 أو أحدث) يُعد LM Studio الأسهل لمعظم الناس: يتطلب macOS 14 أو أحدث، ويُثبَّت بسحب التطبيق إلى مجلد التطبيقات، ويضم متصفحًا للنماذج. أما Jan (macOS 13.6 أو أحدث) فهو البديل مفتوح المصدر. أجهزة Mac بمعالج Intel محدودة: لا يوجد إصدار Intel من LM Studio، ولم يعد Jan يشغّل النماذج المحلية عليها، ويذكر Ollama أجهزة Intel بالمعالج فقط.',
           },
           {
             q: 'هل هناك تكلفة لتشغيل تطبيق ذكاء اصطناعي محلي؟',
@@ -4087,7 +4066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تستطيع أجهزة أخرى في شبكتي استخدام النموذج؟',
-            a: 'افتراضياً تستمع الخوادم على جهازك فقط. يمكن ضبط LM Studio وJan لقبول اتصالات الشبكة المحلية. فعّل ذلك في شبكة موثوقة فقط واستخدم مفتاح API حيث يتوفر.',
+            a: 'بحسب وثائق Jan يستمع خادمه افتراضياً على العنوان 127.0.0.1، أي على جهازك فقط، ويمكن تغييره ليقبل أجهزة الشبكة المحلية. ويمكن تشغيل خادم LM Studio على localhost أو على الشبكة (خيار Serve on Local Network)، ولا تذكر وثائقه القيمة الافتراضية. فعّل الوصول عبر الشبكة في شبكة موثوقة فقط واستخدم مفتاح API حيث يتوفر.',
           },
           {
             q: 'ما الفرق بين التشغيل على CPU وعلى GPU؟',
@@ -4189,7 +4168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Mac, Windows, Linux에서 가장 쉬운 로컬 AI 앱 (2026)',
     seoTitle: '쉬운 로컬 AI 앱: Mac, Windows, Linux (2026)',
-    intro: '2026년 Windows, Linux, Apple Silicon Mac 사용자 대부분에게 가장 쉬운 로컬 AI 앱은 LM Studio입니다. 설치하고 모델을 내려받으면 터미널 없이 바로 대화할 수 있습니다. Jan은 오픈 소스 대안이고 GPT4All은 가장 단순한 앱입니다. Intel Mac은 예외입니다. LM Studio에는 Intel 버전이 없고 Jan도 Intel Mac에서 로컬 모델을 더 이상 실행하지 않습니다. 이 가이드에서는 세 앱을 비교하고 Linux를 포함한 설치 방법과 RAM에 맞는 첫 모델 선택법을 설명합니다. RAM 8GB 컴퓨터라면 Phi-4 Mini(약 2.5GB)나 Llama 3.2 3B(약 2GB)로 시작하세요. 사용자 유형별로 고르고 싶다면 [초보자를 위한 로컬 AI 앱](/ko/power-local-llm/local-ai-app-non-technical-users)을, 기기별로는 [윈도우 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-windows), [Linux용 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-linux), [Mac용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-mac), [저사양 PC](/ko/power-local-llm/best-local-ai-app-low-end-pc) 목록을 보세요.',
+    intro: '2026년 Windows, Linux, Apple Silicon Mac 사용자 대부분에게 가장 쉬운 로컬 AI 앱은 LM Studio입니다. 설치하고 모델을 내려받으면 터미널 없이 바로 대화할 수 있습니다. Jan은 오픈 소스 대안이고 GPT4All은 가장 단순한 앱입니다. Intel Mac은 예외입니다. LM Studio에는 Intel 버전이 없고 Jan도 Intel Mac에서 로컬 모델을 더 이상 실행하지 않습니다. 이 가이드에서는 세 앱을 비교하고 Linux를 포함한 설치 방법과 RAM에 맞는 첫 모델 선택법을 설명합니다. RAM 8GB 컴퓨터라면 Phi-4 Mini(약 2.5GB)나 Llama 3.2 3B(약 2GB)로 시작하세요. 이 페이지는 컴퓨터(운영체제별로 가장 쉬운 설치)에 따라 고르고, [초보자를 위한 로컬 AI 앱](/ko/power-local-llm/local-ai-app-non-technical-users)은 사용자 유형(숙련도와 개인정보 보호 필요)에 따라 고르기 때문에 첫 추천이 다를 수 있습니다. 기기별로는 [윈도우 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-windows), [Linux용 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-linux), [Mac용 로컬 LLM 앱 추천](/ko/power-local-llm/best-local-llm-apps-mac), [저사양 PC](/ko/power-local-llm/best-local-ai-app-low-end-pc) 목록을 보세요.',
     metaDescription: 'Apple Silicon Mac, Windows, Linux에서 쉽게 쓰는 로컬 AI 앱 LM Studio와 Jan을 소개합니다. 컴퓨터에 맞게 고르고 터미널 없이 설치하는 방법을 정리했습니다.',
     twitterDescription: '내 컴퓨터에 맞는 쉬운 로컬 AI 앱: Apple Silicon Mac, Windows, Linux의 LM Studio와 Jan, 그리고 Intel Mac의 대안.',
     current_models_mentioned: [
@@ -4221,7 +4200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '2026년 Windows, Mac, Linux에서 가장 설치하기 쉬운 로컬 AI 앱은 무엇입니까?',
-        answer: '대부분의 사용자에게는 Windows와 Apple Silicon Mac에서 LM Studio가 가장 쉽습니다. 설치 파일을 내려받아 열고 Discover 탭에서 모델을 검색한 뒤 대화를 시작합니다. 터미널, Python, 설정이 필요 없습니다. Jan은 오픈 소스 대안입니다. GPT4All은 가장 단순하지만 2025년 2월 이후 새 버전이 없습니다. 세 앱 모두 무료이며 앱과 모델을 내려받은 뒤에는 오프라인으로 작동합니다.',
+        answer: '대부분의 사용자에게는 Windows와 Apple Silicon Mac에서 LM Studio가 가장 쉽습니다. 설치 파일을 내려받아 열고 Discover 탭에서 모델을 검색한 뒤 대화를 시작합니다. 터미널, Python, 설정이 필요 없습니다. Jan은 오픈 소스 대안입니다. GPT4All은 가장 단순하지만 2025년 2월 이후 새 버전이 없습니다. 세 앱 모두 무료이며 앱과 모델을 내려받은 뒤에는 오프라인으로 작동할 수 있습니다.',
         bullets: [
           'LM Studio: 모델 탐색기와 채팅 내장, macOS에서는 Apple Silicon이 필요합니다.',
           'Jan: 오픈 소스(Apache 2.0). Windows, Apple Silicon Mac, Linux(Flathub, .deb, AppImage).',
@@ -4252,7 +4231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '관련 읽기', anchor: '#related-reading' },
     ],
     gammaEmbedUrl: '/presentations/easiest-local-ai-app-windows-mac-linux-static.html',
-    gammaDescription: '아래 슬라이드는 LM Studio, Jan, GPT4All 비교, 앱별 설치 단계, 메모리별 첫 모델, 하드웨어 참고 사항, FAQ 6개를 다룹니다. PDF를 참고 카드로 내려받을 수 있습니다.',
+    gammaDescription: '아래 슬라이드는 LM Studio, Jan, GPT4All 비교, 앱별 설치 단계, 메모리별 첫 모델, 하드웨어 참고 사항, 자주 묻는 질문에 대한 답을 다룹니다. PDF를 참고 카드로 내려받을 수 있습니다.',
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -4279,7 +4258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LM Studio:** [lmstudio.ai](https://lmstudio.ai) / Windows(AVX2 지원 x64, ARM64), Apple Silicon의 macOS 14+(Intel Mac 미지원), Linux(AppImage, .deb). 버전 0.4.32, 2026년 12월 19일.',
           '**Jan:** [jan.ai](https://jan.ai) / Windows, Apple Silicon의 macOS 13.6+, Linux(Flathub, .deb, AppImage). 버전 0.8.8, 2026년 10월 28일. Apache 2.0.',
-          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows(x64, ARM), macOS 12.6+, Linux x86-64. 버전 3.10.0, 2025년 2월 25일. 마지막 코드 푸시는 2025년 5월 27일. MIT.',
+          '**GPT4All:** [GitHub](https://github.com/nomic-ai/gpt4all) / Windows(x64, 시스템 요구 사항에는 ARM PC가 지원되지 않는다고 나와 있음), macOS 12.6+, Linux x86-64. 버전 3.10.0, 2025년 2월 25일. 마지막 코드 푸시는 2025년 5월 27일. MIT.',
           '**RAM 기준:** 작은 모델(약 3B)은 8 GB, 8B~14B는 16 GB, 27B 안팎은 32 GB 또는 24 GB 그래픽 카드.',
           '**GPU:** 작은 모델에는 필수가 아닙니다. NVIDIA 카드와 Apple Silicon은 생성 속도를 크게 높입니다.',
           '**가격:** 세 앱 모두 무료입니다. LM Studio는 무료지만 비공개 소스입니다.',
@@ -4350,8 +4329,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Apple Silicon에서 LM Studio는 모델의 GGUF와 MLX 버전을 모두 실행합니다. 전용 GPU는 필요 없으며, 지원되는 NVIDIA 카드가 있으면 연산을 맡길 수 있습니다.',
           },
         ],
-        image: '/images/easiest-local-ai-app-setup-steps-hero-ko.webp',
-        imageCaption: 'LM Studio 4단계: 설치 파일 받기, 설치 후 열기, Discover 탭에서 모델 받기, 대화하기.',
       },
       jan: {
         id: 'jan',
@@ -4363,7 +4340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hub를 열어 Hugging Face 모델을 살펴봅니다.',
           '내 컴퓨터에 맞는다고 표시된 모델(예: Phi-4 Mini, Qwen3 8B)을 골라 Download를 누릅니다.',
           '새 채팅을 시작하고 내려받은 모델을 선택합니다.',
-          '메시지를 입력합니다. 이미 있는 GGUF 파일은 Import Model로 추가합니다.',
+          '메시지를 입력합니다. 이미 있는 GGUF 파일은 Settings > Model Providers > Llama.cpp에서 추가합니다.',
         ],
         callouts: [
           {
@@ -4401,7 +4378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**기능:** 개발사에 따르면 채팅, 코딩, 이미지 생성(RAM 12GB 이상), 파일 읽기를 지원합니다. 첫 다운로드 후에는 온라인 기능을 쓰지 않는 한 오프라인으로 동작합니다.',
           '**이미 가진 모델 사용:** 0.1.54 버전부터 직접 가진 .gguf 파일이나 LM Studio, Ollama, Jan, GPT4All로 내려받은 모델을 쓸 수 있습니다([개발사 변경 기록](https://blog.greencube.app/blog/changelog/0-1-54)).',
-          '**감수할 점:** 비공개 소스이고 Windows 전용이며 아직 0.x 버전입니다. 반면 LM Studio, Jan, GPT4All은 무료입니다. [GreenCube 리뷰](/power-local-llm/greencube-review)',
+          '**감수할 점:** [개발사 README](https://github.com/greencube-ai/greencube)에 따르면 소스 코드는 공개되어 있지만 오픈 소스가 아니라 소스 공개(source-available) 라이선스입니다. 공식 설치 파일은 Windows 전용이며 아직 0.x 버전입니다. 반면 LM Studio, Jan, GPT4All은 무료입니다. [GreenCube 리뷰](/ko/power-local-llm/greencube-review)',
         ],
       },
       installLinux: {
@@ -4499,7 +4476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Mac에서 가장 쉬운 로컬 AI 앱은 무엇인가요?',
-            a: 'Apple Silicon(M1 이상) Mac에서는 LM Studio가 가장 쉽습니다. macOS 14 이상이 필요하고, 앱을 응용 프로그램 폴더로 끌어다 놓으면 설치되며 모델 검색 기능이 내장되어 있습니다. 오픈소스 대안은 Jan(macOS 13.6 이상)입니다. Intel Mac은 제한적입니다. LM Studio에는 Intel 버전이 없고 Jan도 로컬 모델을 더 이상 실행하지 않으며, Ollama는 Intel Mac을 CPU 전용으로만 안내합니다.',
+            a: 'Apple Silicon(M1 이상) Mac에서는 LM Studio가 대부분의 사용자에게 가장 쉽습니다. macOS 14 이상이 필요하고, 앱을 응용 프로그램 폴더로 끌어다 놓으면 설치되며 모델 검색 기능이 내장되어 있습니다. 오픈소스 대안은 Jan(macOS 13.6 이상)입니다. Intel Mac은 제한적입니다. LM Studio에는 Intel 버전이 없고 Jan도 로컬 모델을 더 이상 실행하지 않으며, Ollama는 Intel Mac을 CPU 전용으로만 안내합니다.',
           },
           {
             q: '로컬 AI 앱을 쓰는 데 비용이 듭니까?',
@@ -4595,7 +4572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '같은 네트워크의 다른 기기에서 모델을 쓸 수 있습니까?',
-            a: '기본 설정에서는 서버가 내 컴퓨터에서만 접속을 받습니다. LM Studio와 Jan은 로컬 네트워크 접속을 허용하도록 설정할 수 있습니다. 신뢰하는 네트워크에서만 켜고 가능하면 API 키를 사용하십시오.',
+            a: 'Jan 문서에 따르면 서버는 기본적으로 127.0.0.1에서 대기하므로 내 컴퓨터에서만 접속할 수 있으며, 설정을 바꾸면 로컬 네트워크의 기기도 접속할 수 있습니다. LM Studio 서버는 localhost 또는 네트워크에서 실행할 수 있으며(Serve on Local Network 옵션), 문서에는 기본값이 나와 있지 않습니다. 네트워크 접속은 신뢰하는 네트워크에서만 켜고 가능하면 API 키를 사용하십시오.',
           },
           {
             q: 'CPU 실행과 GPU 실행의 차이는 무엇입니까?',
