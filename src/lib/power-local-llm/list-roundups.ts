@@ -74,4 +74,6 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-meeting-notes-apps-for-mac': { cats: ['meeting-notes'], plat: 'mac', exclude: ['blitztext', 'hovor', 'enviouswispr', 'speakoflow', 'loyal-ai', 'openscribe', 'audioscript', 'cicada', 'transcriptionsuite', 'diariz', 'vexa', 'memo-ai', 'perfect-memory'] },
   'best-local-ai-personal-assistants-for-android': { cats: ['personal-assistants'], plat: 'android', exclude: ['nullclaw', 'inbox-zero'] },
   'best-local-ai-personal-assistants-for-iphone': { cats: ['personal-assistants'], plat: 'ios', exclude: ['on-device-ai-translator'] },
+  'best-local-ai-personal-assistants-for-mac': { cats: ['personal-assistants'], plat: 'mac', exclude: ['ai-notebook', 'anarlog', 'backglance', 'better-vault', 'dayflow', 'freestyle', 'humla', 'joebro', 'loyal-ai', 'meetily', 'memmy-agent', 'open-notebook', 'perfect-memory', 'second-me', 'selene', 'siyuan', 'super-agent-party'] },
+  'best-local-ai-personal-assistants-for-windows': { cats: ['personal-assistants'], plat: 'win', exclude: ['ai-notebook', 'anarlog', 'asiden', 'backglance', 'better-vault', 'freestyle', 'joebro', 'loyal-ai', 'meetily', 'memmy-agent', 'open-notebook', 'perfect-memory', 'second-me', 'selene', 'siyuan', 'super-agent-party'] },
 }
