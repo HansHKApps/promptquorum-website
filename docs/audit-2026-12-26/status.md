@@ -18,7 +18,7 @@ refresh guide (section D): propose diff only. One helper at a time; main session
 F0405 FIXED
 F0406 FIXED
 F0407 FIXED
-F0408 FIXED
+F0408 SKIPPED: owner rule, testing claim is real (list restored as on main)
 F0409 FIXED
 F0410 FIXED
 F0411 FIXED
@@ -29,3 +29,4 @@ F0415 FIXED
 F0416 FIXED
 F0417 FIXED
 Unit 0 note: dateModified NOT moved (stays 2026-12-20): 232-line claim-check (Step 0.6) not completed line by line.
+Unit 0 round 2: Cody end of life 2027-01-31 applied, related-link locale prefixes restored, Cline JetBrains plugin marked not open source. check:claims init gives 236 lines, not completed; dateModified unchanged.
