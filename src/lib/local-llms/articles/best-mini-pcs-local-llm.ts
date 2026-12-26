@@ -156,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 or 8 GB', 'Max Model (estimate)': '13B Q4 (16 GB)', 'Fit Check': 'Length varies by maker' },
             { 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Max Model (estimate)': '13B Q4', 'Fit Check': 'Check exact card size' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 or 16 GB', 'Max Model (estimate)': '7B Q4 (8 GB)', 'Fit Check': 'Check exact card size' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 or 16 GB', 'Max Model (estimate)': '13B Q4 (16 GB)', 'Fit Check': 'Check exact card size' },
             { 'GPU': 'RTX 4070', 'VRAM': '12 GB', 'Max Model (estimate)': '13B Q4', 'Fit Check': 'Check exact card size' },
             { 'GPU': 'RTX A4000', 'VRAM': '16 GB', 'Max Model (estimate)': '13B Q4', 'Fit Check': 'Check length and slots' },
           ],
@@ -478,7 +478,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 oder 8 GB', 'Max. Modell (Schätzung)': '13B Q4 (16 GB)', 'Einbauprüfung': 'Länge je nach Hersteller' },
             { 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Max. Modell (Schätzung)': '13B Q4', 'Einbauprüfung': 'Kartenmaße prüfen' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 oder 16 GB', 'Max. Modell (Schätzung)': '7B Q4 (8 GB)', 'Einbauprüfung': 'Kartenmaße prüfen' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 oder 16 GB', 'Max. Modell (Schätzung)': '13B Q4 (16 GB)', 'Einbauprüfung': 'Kartenmaße prüfen' },
             { 'GPU': 'RTX 4070', 'VRAM': '12 GB', 'Max. Modell (Schätzung)': '13B Q4', 'Einbauprüfung': 'Kartenmaße prüfen' },
             { 'GPU': 'RTX A4000', 'VRAM': '16 GB', 'Max. Modell (Schätzung)': '13B Q4', 'Einbauprüfung': 'Länge und Slots prüfen' },
           ],
@@ -806,7 +806,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 ou 8 Go', 'Modèle max. (estimation)': '13B Q4 (16 Go)', 'À vérifier': 'Longueur selon la marque' },
             { 'GPU': 'RTX 5070', 'VRAM': '12 Go', 'Modèle max. (estimation)': '13B Q4', 'À vérifier': 'Dimensions de la carte' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 ou 16 Go', 'Modèle max. (estimation)': '7B Q4 (8 Go)', 'À vérifier': 'Dimensions de la carte' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 ou 16 Go', 'Modèle max. (estimation)': '13B Q4 (16 Go)', 'À vérifier': 'Dimensions de la carte' },
             { 'GPU': 'RTX 4070', 'VRAM': '12 Go', 'Modèle max. (estimation)': '13B Q4', 'À vérifier': 'Dimensions de la carte' },
             { 'GPU': 'RTX A4000', 'VRAM': '16 Go', 'Modèle max. (estimation)': '13B Q4', 'À vérifier': 'Longueur et emplacements' },
           ],
@@ -1147,7 +1147,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16または8GB', '最大モデル（推定）': '13B Q4（16GB）', '装着の確認点': '長さはメーカーにより異なる' },
             { 'GPU': 'RTX 5070', 'VRAM': '12GB', '最大モデル（推定）': '13B Q4', '装着の確認点': 'カード寸法を確認' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8または16GB', '最大モデル（推定）': '7B Q4（8GB）', '装着の確認点': 'カード寸法を確認' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8または16GB', '最大モデル（推定）': '13B Q4（16GB）', '装着の確認点': 'カード寸法を確認' },
             { 'GPU': 'RTX 4070', 'VRAM': '12GB', '最大モデル（推定）': '13B Q4', '装着の確認点': 'カード寸法を確認' },
             { 'GPU': 'RTX A4000', 'VRAM': '16GB', '最大モデル（推定）': '13B Q4', '装着の確認点': '長さとスロット数を確認' },
           ],
@@ -1603,7 +1603,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16GB或8GB', '最大模型（估算）': '13B Q4（16GB）', '装机检查': '长度因厂商而异' },
             { 'GPU': 'RTX 5070', 'VRAM': '12GB', '最大模型（估算）': '13B Q4', '装机检查': '核对显卡尺寸' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8GB或16GB', '最大模型（估算）': '7B Q4（8GB）', '装机检查': '核对显卡尺寸' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8GB或16GB', '最大模型（估算）': '13B Q4（16GB）', '装机检查': '核对显卡尺寸' },
             { 'GPU': 'RTX 4070', 'VRAM': '12GB', '最大模型（估算）': '13B Q4', '装机检查': '核对显卡尺寸' },
             { 'GPU': 'RTX A4000', 'VRAM': '16GB', '最大模型（估算）': '13B Q4', '装机检查': '核对长度和槽位' },
           ],
@@ -2031,7 +2031,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 u 8 GB', 'Modelo máx. (estimación)': '13B Q4 (16 GB)', 'Qué comprobar': 'Longitud según fabricante' },
             { 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Modelo máx. (estimación)': '13B Q4', 'Qué comprobar': 'Medidas de la tarjeta' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 o 16 GB', 'Modelo máx. (estimación)': '7B Q4 (8 GB)', 'Qué comprobar': 'Medidas de la tarjeta' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 o 16 GB', 'Modelo máx. (estimación)': '13B Q4 (16 GB)', 'Qué comprobar': 'Medidas de la tarjeta' },
             { 'GPU': 'RTX 4070', 'VRAM': '12 GB', 'Modelo máx. (estimación)': '13B Q4', 'Qué comprobar': 'Medidas de la tarjeta' },
             { 'GPU': 'RTX A4000', 'VRAM': '16 GB', 'Modelo máx. (estimación)': '13B Q4', 'Qué comprobar': 'Longitud y ranuras' },
           ],
@@ -2353,7 +2353,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 أو 8GB', 'أقصى نموذج (تقدير)': '13B Q4 (‏16GB)', 'ما يجب فحصه': 'الطول يختلف حسب الشركة' },
             { 'GPU': 'RTX 5070', 'VRAM': '12GB', 'أقصى نموذج (تقدير)': '13B Q4', 'ما يجب فحصه': 'أبعاد البطاقة' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 أو 16GB', 'أقصى نموذج (تقدير)': '7B Q4 (‏8GB)', 'ما يجب فحصه': 'أبعاد البطاقة' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 أو 16GB', 'أقصى نموذج (تقدير)': '13B Q4 (‏16GB)', 'ما يجب فحصه': 'أبعاد البطاقة' },
             { 'GPU': 'RTX 4070', 'VRAM': '12GB', 'أقصى نموذج (تقدير)': '13B Q4', 'ما يجب فحصه': 'أبعاد البطاقة' },
             { 'GPU': 'RTX A4000', 'VRAM': '16GB', 'أقصى نموذج (تقدير)': '13B Q4', 'ما يجب فحصه': 'الطول وعدد الفتحات' },
           ],
@@ -2776,7 +2776,7 @@ schema: {
           rows: [
             { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 ou 8 GB', 'Modelo máx. (estimativa)': '13B Q4 (16 GB)', 'O que conferir': 'Comprimento varia por marca' },
             { 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Modelo máx. (estimativa)': '13B Q4', 'O que conferir': 'Medidas da placa' },
-            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 ou 16 GB', 'Modelo máx. (estimativa)': '7B Q4 (8 GB)', 'O que conferir': 'Medidas da placa' },
+            { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 ou 16 GB', 'Modelo máx. (estimativa)': '13B Q4 (16 GB)', 'O que conferir': 'Medidas da placa' },
             { 'GPU': 'RTX 4070', 'VRAM': '12 GB', 'Modelo máx. (estimativa)': '13B Q4', 'O que conferir': 'Medidas da placa' },
             { 'GPU': 'RTX A4000', 'VRAM': '16 GB', 'Modelo máx. (estimativa)': '13B Q4', 'O que conferir': 'Comprimento e slots' },
           ],
@@ -3116,7 +3116,7 @@ schema: {
       rows: [
         { 'GPU': 'RTX 5060 Ti', 'VRAM': '16 또는 8GB', '최대 모델(추정)': '13B Q4(16GB)', '장착 확인 사항': '길이는 제조사마다 다름' },
         { 'GPU': 'RTX 5070', 'VRAM': '12GB', '최대 모델(추정)': '13B Q4', '장착 확인 사항': '카드 크기 확인' },
-        { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 또는 16GB', '최대 모델(추정)': '7B Q4(8GB)', '장착 확인 사항': '카드 크기 확인' },
+        { 'GPU': 'RTX 4060 Ti', 'VRAM': '8 또는 16GB', '최대 모델(추정)': '13B Q4(16GB)', '장착 확인 사항': '카드 크기 확인' },
         { 'GPU': 'RTX 4070', 'VRAM': '12GB', '최대 모델(추정)': '13B Q4', '장착 확인 사항': '카드 크기 확인' },
         { 'GPU': 'RTX A4000', 'VRAM': '16GB', '최대 모델(추정)': '13B Q4', '장착 확인 사항': '길이와 슬롯 확인' },
       ],
