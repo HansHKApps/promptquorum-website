@@ -9,369 +9,414 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
+    originalSource: 'none',
+    nugget: 'none-found',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'Best Local AI Apps for Low-End PCs in 2026 (8GB RAM, No GPU)',
-    seoTitle: 'Best Local AI for Low-End PCs: 8GB RAM, CPU-Only (2026)',
+    title: 'Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)',
+    seoTitle: 'Best Local AI for Low-End PCs: 8 GB RAM, No GPU (2026)',
     metaDescription:
-      'Ollama, Jan, llama.cpp and GPT4All compared on 8 GB RAM, no GPU: community-reported tokens/sec, best model per app and CPU-only speed settings.',
+      'Local AI for a low-end PC: apps and models that fit 8 GB RAM, how to run with no GPU, install routes, file sizes and CPU settings from maker docs.',
     twitterDescription:
-      '4 local AI apps compared for 8 GB RAM laptops with no GPU. Community-reported tokens/sec, best model per app, exact settings, honest verdicts.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
+      'Local AI on 8 GB RAM and no GPU: which apps run, which models fit and which settings help, checked against the makers\' own docs.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
     current_hardware_mentioned: [
-      'Intel Core i3 / Celeron / Pentium (older and Atom-based)',
+      '8 GB RAM, no discrete GPU',
+      'CPU with AVX2 (Intel Haswell or newer, AMD Excavator or newer)',
       'Intel Mac (x86, macOS 14+)',
-      'Intel UHD 620',
-      'Intel Iris Xe',
-      'AMD Ryzen 5 5500U',
-      'Apple M1 8GB',
-      'Intel Core i5-8250U',
+      'Apple Silicon Mac (M1 or newer)',
     ],
     audience:
-      'Owners of 4-to-7-year-old laptops with 8 GB RAM and no discrete GPU choosing their first local AI app.',
-    readTime: '11 min read',
+      'Owners of older or budget PCs with 8 GB RAM and no discrete GPU choosing their first local AI app.',
+    readTime: '13 min read',
     educationalLevel: 'Beginner',
     primaryTerm: 'local AI on low-end PC',
     targetKeywords: [
+      'local ai for low end pc',
+      'low end local ai',
+      'local ai without gpu',
       'local ai 8gb ram',
-      'best local llm low end pc',
-      'local ai no gpu',
-      'local llm cpu only 2026',
-      'local ai old laptop',
+      'local llm for low end pc',
     ],
+    intro:
+      'For other setups, see the best local AI apps for [Windows](/power-local-llm/best-local-ai-apps-for-windows), [Linux](/power-local-llm/best-local-ai-apps-for-linux), [Raspberry Pi](/power-local-llm/best-local-ai-apps-for-raspberry-pi) and [apps you can use at no cost](/power-local-llm/best-free-open-source-local-ai-apps).',
     leadAnswerBlock:
-      '**On an 8 GB RAM laptop with no discrete GPU, four apps run well: Ollama, Jan, llama.cpp, and GPT4All. Pair any of them with Phi-4 Mini Q4 (best balance), SmolLM 2 1.7B Q4 (fastest), or Llama 3.2 1B Q4_0 (smoothest GUI feel) and stay under 6 GB working set. Prefer Jan if you want a maintained GUI.** **Warning: GPT4All has had no update since 27 May 2025 (last release v3.10.0, 25 February 2025), so it may be unmaintained — check before relying on it.**',
+      '**On 8 GB RAM with no GPU, install Jan for a point-and-click app or Ollama for the terminal, and pick a model of about 3B parameters or smaller. [GPT4All](https://github.com/nomic-ai/gpt4all) has had no update since 27 May 2025 and may be unmaintained: check before relying on it.**',
     quickAnswerTop: {
       en: {
-        question: 'Which local AI app runs best on an 8 GB RAM laptop with no GPU?',
+        question: 'Which local AI runs on 8 GB RAM with no GPU?',
         answer:
-          'Pick Ollama if you are comfortable with a terminal — it is the leanest runtime and pairs cleanly with Phi-4 Mini Q4 at 4–8 tok/sec on older Intel CPUs and 8–14 tok/sec on Ryzen 5000 / Intel 12th-gen class hardware. Pick Jan if you want a clean GUI with no command line — it is Apache 2.0, actively released, and the best no-terminal option. Pick llama.cpp directly if you want maximum tokens-per-second from a command-line tool. Pick GPT4All only for one case: a locked-down work laptop where you cannot install drivers or use admin rights — its last release was v3.10.0 in February 2025 and its last code push was 27 May 2025.',
+          'Jan and Ollama both run on the CPU alone. Jan is the point-and-click choice and lists 8 GB RAM as its Windows minimum; Ollama works from the terminal and names no fixed minimum. Choose a model of about 3B parameters or smaller, such as Llama 3.2 3B at 2.0 GB.',
         bullets: [
-          'Ollama — leanest CPU runtime, terminal-driven, pairs best with Phi-4 Mini',
-          'Jan — full GUI, open source (Apache 2.0), Apple Silicon native, best no-terminal pick',
-          'llama.cpp — bare-metal speed, command line, pairs best with SmolLM 2 / Gemma 4 E2B',
-          'GPT4All — no-admin install, but no update since 27 May 2025 (may be unmaintained)',
-          'All four are free, run offline after install, and load standard GGUF model files',
+          'Jan: desktop app, 8 GB RAM minimum on Windows, needs a CPU with AVX2',
+          'Ollama: terminal and desktop app, no fixed RAM minimum, MIT licence',
+          'llama.cpp and llamafile: command-line options that run on the CPU',
+          'GPT4All: no update since 27 May 2025, may be unmaintained',
+          'Model files: Llama 3.2 1B 1.3 GB, Llama 3.2 3B 2.0 GB, Phi-4 Mini 2.5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: 'Key Takeaways', anchor: '#key-takeaways' },
-      { label: 'Comparison Table', anchor: '#comparison-table' },
-      { label: 'Which One Should You Pick?', anchor: '#which-one' },
-      { label: 'Tokens/sec Benchmarks (No Discrete GPU, 8 GB RAM)', anchor: '#cpu-benchmarks' },
-      { label: 'Memory Pressure & Thermal Throttling', anchor: '#memory-thermals' },
-      { label: 'Best Model Per App on 8 GB RAM', anchor: '#best-models' },
-      { label: 'Newer Small Models That Fit 8 GB', anchor: '#newer-small-models' },
-      { label: 'Settings That Buy You More Speed', anchor: '#settings' },
-      { label: 'Integrated Graphics: Worth Using?', anchor: '#igpu' },
-      { label: 'Common Mistakes', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: 'Related Reading', anchor: '#related-reading' },
+      {
+        label: 'Key Takeaways',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'What Runs on a PC With 8 GB RAM',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'How to Run Local AI With No GPU',
+        anchor: '#no-gpu',
+      },
+      {
+        label: 'Apps That Run on 8 GB RAM Without a GPU, Compared',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'Which App to Pick for Your PC',
+        anchor: '#which-one',
+      },
+      {
+        label: 'Models That Fit 8 GB RAM, With File Sizes',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Settings That Help on a Low-End PC',
+        anchor: '#settings',
+      },
+      {
+        label: 'Integrated Graphics: Check Before You Rely on It',
+        anchor: '#igpu',
+      },
+      {
+        label: 'Common Mistakes on 8 GB, No-GPU PCs',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Related Reading',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — leanest CPU runtime in 2026 (v0.40.22), runs as a background server, best app + model combo: Ollama + Phi-4 Mini Q4 at 4–14 tok/sec on 8 GB CPU-only.',
-          '**Jan** — full GUI, Apache 2.0 open source, native on Apple Silicon, lightest GUI app for an 8 GB MacBook Air or M1 Mac mini, and the no-terminal pick now that GPT4All has gone quiet.',
-          '**llama.cpp** — fastest tokens-per-second on identical hardware (5–15% over Ollama, 15–25% over GPT4All) and ships prebuilt binaries (compile it yourself for maximum speed).',
-          '**GPT4All** — still the only GUI app of the four with a no-admin install path, but it has had no update since 27 May 2025 (last release v3.10.0 on 25 February 2025), so it may be unmaintained — treat it as a fallback rather than a first choice.',
-          '**Best model on 8 GB / no-GPU:** Phi-4 Mini 3.8B at Q4_K_M for balance, SmolLM 2 1.7B Q4 for max speed, Llama 3.2 1B Q4_0 for smoothest chat feel.',
-          '**Speed ranking on identical CPU:** llama.cpp > Ollama > Jan > GPT4All. The gap is 15–25%, not 2–3×.',
-          '**Do not run 7B+ models on 8 GB RAM** — context-window pressure plus the operating system itself will trigger swap and crater throughput by 5–10×.',
+          '**8 GB RAM:** [Jan](https://docs.jan.ai/desktop/install/windows) lists 8 GB RAM as its Windows minimum and [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) lists 8 GB for 3B models. [Ollama](https://ollama.com) and llama.cpp name no fixed minimum, so the model file you pick sets the limit.',
+          '**No GPU:** Ollama, Jan, llama.cpp, GPT4All and llamafile can all run on the CPU. Jan needs a CPU with AVX2 on Windows.',
+          '**Start with Jan or Ollama.** Jan is the app to click through. Ollama is the terminal choice, runs on Windows, macOS and Linux, and installs without administrator rights by default.',
+          '**Pick a model of about 3B parameters or smaller.** In the Ollama library Llama 3.2 3B is 2.0 GB, Granite 4.1 3B is 2.1 GB and Phi-4 Mini is 2.5 GB.',
+          '**GPT4All has had no update since 27 May 2025** (last release [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0), 25 February 2025), so it may be unmaintained. Treat it as a fallback.',
+          '**No speed figures on this page**. PromptQuorum has not tested these apps on 8 GB hardware; measure your own PC with `ollama run <model> --verbose` or llama.cpp\'s `llama-bench`.',
+          '**Avoid models whose files nearly fill your RAM.** Gemma 4 E4B is 6.6 GB in the Ollama library, which leaves little room on an 8 GB PC.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: 'What Runs on a PC With 8 GB RAM',
+        content:
+          '**On 8 GB RAM, run a model of about 3 billion parameters or smaller, and keep its file well below 8 GB, because the operating system and your other programs need memory too.** The Ollama library lists the file size of every model, so you can check the fit before you download.',
+        items: [
+          '**What the makers say:** [Jan](https://docs.jan.ai/desktop/install/windows) lists 8 GB RAM as its Windows minimum (16 GB recommended). On a Mac, [Jan\'s docs](https://docs.jan.ai/desktop/install/mac) say 8 GB typically runs models up to 3B comfortably. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) lists 16 GB, or 8 GB for 3B models. [GreenCube](https://greencube.app) says it runs on Windows with 8 GB of RAM or more. Ollama and llama.cpp name no fixed RAM minimum.',
+          '**Start with about 3B parameters or smaller.** In the Ollama library Llama 3.2 3B is 2.0 GB, Granite 4.1 3B is 2.1 GB and Phi-4 Mini (3.8B) is 2.5 GB. The model table below lists more.',
+          '**The file size is only part of the memory.** [Ollama\'s docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) say a larger context length increases the memory a model needs, and on machines with under 24 GiB of VRAM, which includes every PC in this guide, the default context is 4k tokens.',
+          '**Check the fit before you download.** [Jan\'s model Hub](https://docs.jan.ai/desktop/manage-models) labels each model Fits, May be slow or Won\'t fit for your hardware.',
+          '**Check it after loading.** In Ollama, `ollama ps` lists the loaded model with the processor in use and the context length.',
+          '**Treat larger models as try-and-see.** By file size, Granite 4.1 8B is 5.3 GB, Ministral 3 8B is 6.0 GB and Gemma 4 E4B is 6.6 GB in the Ollama library, which takes most of an 8 GB PC before the operating system and context are counted. PromptQuorum has not tested them on 8 GB hardware.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'PromptQuorum has not tested these apps on 8 GB hardware, so this page gives no tokens-per-second figures. The settings section shows how to measure your own PC.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'How to Run Local AI With No GPU',
+        content:
+          '**Every app in this guide can run on the CPU alone; no graphics card is required.** The work is choosing a small model and confirming that the app uses the CPU the way you expect.',
+        items: [
+          '**Ollama:** `ollama ps` shows the processor in use, and per the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) 100% CPU means the model was loaded entirely in system memory. On Intel Macs Ollama runs on the CPU only, per its [macOS docs](https://github.com/ollama/ollama/blob/main/docs/macos.mdx).',
+          '**Jan:** its [docs](https://docs.jan.ai/desktop/manage-models) say the llama.cpp engine runs GGUF models for local inference on CPU or GPU. On Windows it needs an x64 CPU with AVX2, which means Intel Haswell (2013) or newer, or AMD Excavator (2015) or newer, per [Jan\'s Windows requirements](https://docs.jan.ai/desktop/install/windows).',
+          '**llama.cpp:** download a prebuilt binary from the [releases page](https://github.com/ggml-org/llama.cpp/releases), or build it for the CPU with `cmake -B build` and `cmake --build build --config Release` as described in its [build guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md).',
+          '**llamafile:** [Mozilla\'s llamafile](https://github.com/mozilla-ai/llamafile) packs a model and its runtime into one file that runs on most operating systems and CPU architectures with no installation. On Windows, only executables under 4 GB run.',
+          '**GPT4All:** its [system requirements](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) name the Intel Core i3-2100, Pentium 7505, Celeron 6305 and AMD FX-4100 as minimum CPUs.',
+          '**Check for AVX2.** According to [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), Intel Haswell (2013) and newer chips have AVX2 except Celeron and Pentium models, which gained it starting with Tiger Lake (2020). Look up your exact CPU model in the maker\'s specification.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              'If replies are too slow, switch to a smaller model before you change anything else. Llama 3.2 1B is 1.3 GB in the Ollama library.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'How Do Ollama, GPT4All, Jan, and llama.cpp Compare on 8 GB RAM, No GPU?',
+        title: 'Apps That Run on 8 GB RAM Without a GPU, Compared',
         content:
-          'Ranges below are aggregated from llama.cpp upstream benchmark threads, Hugging Face model card numbers, and r/LocalLLaMA test reports on 8 GB integrated-graphics laptops (Intel UHD 620 / Iris Xe / Ryzen 5 5500U vega / Apple M1 8 GB). Reported tokens/sec refer to 200-token generations after model load, default context window 2048 unless noted. PromptQuorum did not run these benchmarks itself. Latest GitHub releases: Ollama v0.40.22 (5 December 2026), Jan v0.8.8 (28 October 2026), GPT4All v3.10.0 (released February 2025; last code push 27 May 2025, so no newer build since).',
+          '**Five apps run on the CPU: Ollama, Jan, llama.cpp, GPT4All and llamafile.** The table uses each maker\'s hardware notes and the app\'s directory record, not speed tests. Latest GitHub releases, checked on 26 December 2026: Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) (24 December 2026), Jan [v0.8.8](https://github.com/janhq/jan/releases) (28 October 2026), llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases) (16 December 2026), GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) (25 February 2025; last code push 27 May 2025).',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On an 8 GB RAM laptop with no dedicated GPU, Ollama with Phi-4 Mini Q4_K_M is the best all-round local AI setup — faster generation than the GUI apps, lowest thermal load, and the widest model library.',
+            text:
+              'On 8 GB RAM with no GPU, Jan (point-and-click) and Ollama (terminal) are the two apps to start with, paired with a model of about 3B parameters or smaller.',
           },
           {
             type: 'plain-terms',
-            text: 'On a low-end PC with 8 GB RAM and no GPU: install Ollama, run `ollama pull phi4-mini`, then `ollama run phi4-mini`. You get 4–14 tokens per second depending on your CPU — slow but usable for tasks where you send a prompt and wait for the response. For a no-terminal alternative, Jan installs like a normal app and curates its model list to models that fit in 8 GB.',
+            text:
+              'Install Jan or Ollama, download a small model such as Llama 3.2 3B (2.0 GB in the Ollama library) and ask a question. In Ollama that is `ollama run llama3.2:3b`. Jan labels each model Fits, May be slow or Won\'t fit for your hardware.',
           },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Apple M1 8 GB consistently outperforms 8 GB x86 laptops across all four apps in this table. If you have access to an Apple Silicon Mac, it is the best low-RAM hardware for local AI — the unified memory architecture lets the CPU and GPU share the same RAM at high bandwidth. That is a speed advantage, not extra capacity: macOS uses part of the 8 GB, so stick to small models such as Phi-4 Mini or SmolLM 2 1.7B and close other apps. 16 GB gives more headroom.',
+            text:
+              'Macs: Jan needs Apple Silicon (M1 or newer) on macOS 13.6 or later and no longer supports Intel Macs. Ollama on macOS needs macOS 14 (Sonoma) or newer and runs on Apple M-series chips with GPU support, or on x86 Macs on the CPU only.',
           },
         ],
-        columns: ['App', 'Min RAM', 'Best model (8GB constraint)', 'Tokens/sec (no dGPU)', 'Heat', 'Verdict'],
+        columns: ['App', 'How you use it', 'Hardware note (maker docs)', 'Licence', 'Verdict'],
         rows: [
           {
-            'App': '[Ollama](https://ollama.com)',
-            'Min RAM': '6 GB',
-            'Best model (8GB constraint)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/sec (no dGPU)': '4–14 tok/s',
-            'Heat': 'Low',
-            'Verdict': 'Best balance — pick first',
+            App: '[Ollama](https://ollama.com)',
+            'How you use it': 'Terminal and desktop app',
+            'Hardware note (maker docs)': 'Windows 10 22H2+, macOS 14+',
+            Licence: 'MIT',
+            Verdict: 'Pick first if you use a terminal',
           },
           {
-            'App': '[Jan](https://jan.ai)',
-            'Min RAM': '8 GB (3B)',
-            'Best model (8GB constraint)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/sec (no dGPU)': '3–11 tok/s',
-            'Heat': 'Medium',
-            'Verdict': 'Best GUI — no-terminal pick',
+            App: '[Jan](https://jan.ai)',
+            'How you use it': 'Desktop app',
+            'Hardware note (maker docs)': '8 GB RAM minimum, CPU with AVX2',
+            Licence: 'Apache 2.0 (variant)',
+            Verdict: 'Pick first if you avoid terminals',
           },
           {
-            'App': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
-            'Min RAM': '4 GB',
-            'Best model (8GB constraint)': 'SmolLM 2 1.7B Q4_K_M',
-            'Tokens/sec (no dGPU)': '5–18 tok/s',
-            'Heat': 'Low',
-            'Verdict': 'Fastest, command line',
+            App: '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            'How you use it': 'Command line',
+            'Hardware note (maker docs)': 'CPU builds; the model sets RAM',
+            Licence: 'MIT',
+            Verdict: 'Most control, most manual',
           },
           {
-            'App': '[GPT4All](https://nomic.ai/gpt4all)',
-            'Min RAM': '8 GB (3B models)',
-            'Best model (8GB constraint)': 'Llama 3.2 1B Q4_0',
-            'Tokens/sec (no dGPU)': '3–10 tok/s',
-            'Heat': 'Low',
-            'Verdict': 'Fallback — no release since Feb 2025',
+            App: '[GPT4All](https://nomic.ai/gpt4all)',
+            'How you use it': 'Desktop app',
+            'Hardware note (maker docs)': '8 GB RAM for 3B models',
+            Licence: 'MIT',
+            Verdict: 'Fallback: no update since 27 May 2025',
+          },
+          {
+            App: '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            'How you use it': 'Command line, one file',
+            'Hardware note (maker docs)': 'Runs without installation',
+            Licence: 'Apache 2.0',
+            Verdict: 'Portable, command line only',
           },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: 'Chart of local AI tokens per second on a low-end PC with 8 GB RAM and no GPU: llama.cpp, Ollama, Jan, GPT4All',
-        imageCaption:
-          'Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, command line), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025).',
       },
       whichOne: {
         id: 'which-one',
-        title: 'Which One Should You Pick?',
+        title: 'Which App to Pick for Your PC',
         content:
-          '**The right app depends on whether you can use a terminal, whether you are on Windows or Mac, and how old your CPU is.** Use this decision shortcut:',
+          '**Pick by whether you use a terminal and which system you run.** Use this shortcut:',
+        columns: ['Your situation', 'Pick'],
         rows: [
           {
-            'Your situation': 'Windows 10 laptop, 8 GB RAM, no terminal experience',
-            'Pick': 'Jan',
+            'Your situation': 'Windows laptop, no terminal',
+            Pick: 'Jan',
           },
           {
-            'Your situation': 'Modern Ryzen / Intel 12th-gen, 8 GB, comfortable with terminal',
-            'Pick': 'Ollama',
+            'Your situation': 'Comfortable with a terminal',
+            Pick: 'Ollama',
           },
           {
-            'Your situation': 'MacBook Air M1 / Mac mini M1 8 GB',
-            'Pick': 'Jan or Ollama',
+            'Your situation': 'Mac with Apple Silicon (M1 or newer)',
+            Pick: 'Jan or Ollama',
           },
           {
-            'Your situation': 'Linux laptop, want maximum tokens/sec',
-            'Pick': 'llama.cpp',
+            'Your situation': 'Intel Mac on macOS 14 or newer',
+            Pick: 'Ollama (CPU only)',
           },
           {
-            'Your situation': '4 GB RAM machine (sub-spec)',
-            'Pick': 'llama.cpp + Llama 3.2 1B Q4_0',
+            'Your situation': 'Linux, want full control of settings',
+            Pick: 'llama.cpp',
           },
           {
-            'Your situation': 'Older Intel Core i5-8250U / i7-7700U class CPU',
-            'Pick': 'Ollama + SmolLM 2 1.7B',
+            'Your situation': 'Work laptop without administrator rights',
+            Pick: 'Ollama (installs in your home folder by default)',
           },
           {
-            'Your situation': 'Intel Mac (2015–2020) on macOS 14 or newer',
-            'Pick': 'Ollama (CPU-only) + SmolLM 2 1.7B',
+            'Your situation': 'PC where you can install nothing',
+            Pick: 'llamafile (one file, no installation)',
           },
           {
-            'Your situation': 'Chromebook with Linux dev mode',
-            'Pick': 'llama.cpp + SmolLM 2',
+            'Your situation': 'Windows PC, no model choice wanted, one payment',
+            Pick: 'GreenCube (paid; not tested by PromptQuorum)',
           },
-          {
-            'Your situation': 'Work laptop where you cannot install drivers',
-            'Pick': 'GPT4All (no driver / no admin rights install)',
-          },
-          { 'Your situation': 'Windows PC, 8 GB, no terminal, do not want to choose a model, happy to pay once', 'Pick': 'GreenCube (paid; not tested by PromptQuorum)' },
         ],
-        columns: ['Your situation', 'Pick'],
         callouts: [
           {
             type: 'tip',
-            text: 'When in doubt, start with Ollama. It runs on every OS, pulls models from a simple `ollama pull [model-name]` command, and exposes an OpenAI-compatible API if you want to integrate other tools later. If the terminal is a dealbreaker, Jan is the right alternative — same models, no command line, and still actively released. Reach for GPT4All only if you cannot get admin rights to install anything else.',
+            text:
+              'When in doubt, start with Ollama if you use a terminal and with Jan if you do not. Both run on the CPU alone.',
           },
         ],
       },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: 'How Fast Is Each App on Real Low-End Hardware?',
+      bestModels: {
+        id: 'best-models',
+        title: 'Models That Fit 8 GB RAM, With File Sizes',
         content:
-          '**Tokens-per-second on representative 8 GB RAM, no-discrete-GPU machines.** Numbers are community-reported ranges from llama.cpp upstream benchmark threads, Hugging Face model card data, and r/LocalLLaMA hardware-tagged tests. Each cell is the typical range across reported runs at default settings; outliers excluded.',
-        columns: ['Hardware', 'Model', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
+          '**The sizes below are the download sizes listed in the Ollama library; leave room for the context length and your other programs.** A smaller quantisation means a smaller file: Phi-4 Mini is 2.5 GB at Q4_K_M, 4.1 GB at Q8_0 and 7.7 GB at FP16.',
+        columns: ['Model', 'Ollama tag', 'File size', 'Context window'],
         rows: [
           {
-            'Hardware': 'Intel Core i5-8250U + UHD 620 (2018 ultraportable)',
-            'Model': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '4–6 tok/s',
-            'GPT4All': '3–5 tok/s',
-            'Jan': '3–5 tok/s',
-            'llama.cpp': '5–7 tok/s',
+            Model: 'Llama 3.2 1B',
+            'Ollama tag': 'llama3.2:1b',
+            'File size': '1.3 GB',
+            'Context window': '128K',
           },
           {
-            'Hardware': 'AMD Ryzen 5 5500U + Vega 7 (2021 budget)',
-            'Model': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '8–11 tok/s',
-            'GPT4All': '6–9 tok/s',
-            'Jan': '7–9 tok/s',
-            'llama.cpp': '9–13 tok/s',
+            Model: 'Llama 3.2 3B',
+            'Ollama tag': 'llama3.2:3b',
+            'File size': '2.0 GB',
+            'Context window': '128K',
           },
           {
-            'Hardware': 'Intel Core Ultra 5 125H + Arc iGPU (2024 mid-range)',
-            'Model': 'Gemma 4 E2B Q4_K_M',
-            'Ollama': '10–14 tok/s',
-            'GPT4All': '8–11 tok/s',
-            'Jan': '9–12 tok/s',
-            'llama.cpp': '12–18 tok/s',
+            Model: 'Phi-4 Mini 3.8B',
+            'Ollama tag': 'phi4-mini',
+            'File size': '2.5 GB',
+            'Context window': '128K',
           },
           {
-            'Hardware': 'Apple M1 8 GB (MacBook Air 2020)',
-            'Model': 'Llama 3.2 1B Q5_K_M',
-            'Ollama': '28–40 tok/s',
-            'GPT4All': '20–30 tok/s',
-            'Jan': '26–38 tok/s',
-            'llama.cpp': '32–48 tok/s',
+            Model: 'SmolLM2 1.7B (Q8_0)',
+            'Ollama tag': 'smollm2:1.7b',
+            'File size': '1.8 GB',
+            'Context window': '8K',
           },
           {
-            'Hardware': 'Apple M1 8 GB',
-            'Model': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '12–18 tok/s',
-            'GPT4All': '9–14 tok/s',
-            'Jan': '11–17 tok/s',
-            'llama.cpp': '14–20 tok/s',
+            Model: 'Qwen3.5 0.8B',
+            'Ollama tag': 'qwen3.5:0.8b',
+            'File size': 'from 1.2 GB',
+            'Context window': '256K',
           },
           {
-            'Hardware': 'Intel Core i5-8250U',
-            'Model': 'SmolLM 2 1.7B Q4_K_M',
-            'Ollama': '10–14 tok/s',
-            'GPT4All': '8–12 tok/s',
-            'Jan': '9–13 tok/s',
-            'llama.cpp': '12–16 tok/s',
+            Model: 'Qwen3.5 2B',
+            'Ollama tag': 'qwen3.5:2b',
+            'File size': 'from 2.7 GB',
+            'Context window': '256K',
+          },
+          {
+            Model: 'Qwen3.5 4B',
+            'Ollama tag': 'qwen3.5:4b',
+            'File size': 'from 3.3 GB',
+            'Context window': '256K',
+          },
+          {
+            Model: 'Granite 4.1 3B',
+            'Ollama tag': 'granite4.1:3b',
+            'File size': '2.1 GB',
+            'Context window': '128K',
+          },
+          {
+            Model: 'Ministral 3 3B',
+            'Ollama tag': 'ministral-3:3b',
+            'File size': '3.0 GB',
+            'Context window': '256K',
+          },
+          {
+            Model: 'Gemma 4 E2B',
+            'Ollama tag': 'gemma4:e2b',
+            'File size': '4.6 GB',
+            'Context window': '128K',
           },
         ],
-        callouts: [
-          {
-            type: 'note',
-            text: 'Apple Silicon dominates this table because the M1 unified memory architecture lets the GPU and CPU share the same RAM at high bandwidth. On x86 laptops without a discrete GPU, integrated graphics is rarely worth the offload overhead — see the iGPU section below.',
-          },
-        ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: 'Why Does 8 GB RAM Feel So Tight, and When Does the Laptop Throttle?',
-        content:
-          '**On 8 GB RAM, the operating system already eats 2.5–3.5 GB before any model loads, leaving 4.5–5.5 GB for the model and its KV cache.** That ceiling is what makes Phi-4 Mini (3.8B Q4 ≈ 2.5 GB) the practical sweet spot and rules out any 7B model at any quantization for sustained use.',
         items: [
-          '**Working set vs. system RAM:** A model file on disk is smaller than its loaded working set. Phi-4 Mini Q4_K_M is ≈ 2.5 GB on disk but ≈ 3.0–3.5 GB in RAM once you add the KV cache for a 2048-token context. Cut the context to 1024 and you save ≈ 400 MB.',
-          '**Swap death:** When working set exceeds physical RAM, macOS and Linux start paging to SSD. Tokens-per-second drops 5–10× and the laptop becomes unresponsive. Watch `vm_stat` (Mac) or `free -h` (Linux) — if swap is climbing during inference, switch to a smaller model immediately.',
-          '**Thermal throttling on ultraportables:** Fanless and single-fan laptops (MacBook Air M1, XPS 13, Surface Laptop Go) hit thermal limits within 3–5 minutes of sustained inference and step CPU clocks down 20–35%. Tokens/sec drops correspondingly.',
-          '**Context length is a memory tax:** Default 4096 context allocates a 4096-token KV cache up front. On 1B models that is 200–300 MB; on 4B models it is 600–900 MB. Cut to 1024 unless you actually need long input.',
-          '**Background apps matter more than CPU model:** A Chrome window with 20 tabs is 1–2 GB. Slack is 400–600 MB. On 8 GB RAM, closing those before loading a 4B model is the biggest single tokens/sec win available.',
+          '**Ollama:** `ollama pull llama3.2:3b`, then `ollama run llama3.2:3b`. Add `--verbose` to show timings.',
+          '**Jan:** open the Hub and check the Fits label, or paste a Hugging Face model ID or link. Jan can also import a GGUF file.',
+          '**llama.cpp:** pass a GGUF file with `-m`, or pull one from Hugging Face with `-hf <user>/<model>`; the quantisation defaults to Q4_K_M.',
+          '**SmolLM2 1.7B:** the default `smollm2:1.7b` tag is a Q8_0 build of 1.8 GB; the Q4_K_M build `smollm2:1.7b-instruct-q4_K_M` is 1.1 GB.',
+          '**Licences:** the Hugging Face model cards for Qwen3.5-4B, Granite 4.1 3B and Ministral 3 3B list Apache 2.0.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Do not load any 7B model on 8 GB RAM, even at Q2. Q2 7B is ≈ 2.5 GB on disk but the working set plus 2048 context lands at ≈ 5.5 GB, which crosses into swap on most Windows / Linux systems. The result is a 5–10× speed drop and frozen UI.',
+            text:
+              'PromptQuorum has not tested any of these models on 8 GB, CPU-only hardware and has not measured their speed. Sizes are from the Ollama library on 26 December 2026.',
           },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: 'RAM budget of a low-end PC with 8 GB for local AI: Phi-4 Mini fits, a 7B Q4 model exceeds RAM and forces swap',
-        imageCaption:
-          '8 GB RAM budget compared: Phi-4 Mini 3.8B Q4 uses ~3 GB OS + ~3.5 GB model/KV cache, leaving ~1.5 GB free, while a 7B Q4 model needs ~9 GB total — 1 GB past the 8 GB ceiling — which forces swap and cuts tokens/sec by 5–10×.',
-      },
-      bestModels: {
-        id: 'best-models',
-        title: 'Which Model and Quantization Should You Load in Each App?',
-        content:
-          '**On 8 GB RAM with no discrete GPU, stay under 4B parameters at Q4_K_M or below.** Q4_K_M is the standard quantization in 2026 — it loses ≈ 1% perplexity vs. FP16, fits in half the RAM, and is the default for most GGUF builds on Hugging Face. Listed by app:',
-        items: [
-          '**Ollama:** `ollama pull phi4-mini` (Phi-4 Mini 3.8B Q4_K_M, ≈ 2.5 GB) is the default recommendation. For max speed, `ollama pull smollm2:1.7b` (≈ 1.8 GB). For chat polish, `ollama pull llama3.2:1b-instruct-q5_K_M` (≈ 0.9 GB).',
-          '**Jan:** Use the curated catalog → "Gemma 4 E2B Instruct Q4_K_M" (≈ 4.6 GB as listed for `gemma4:e2b` on Ollama, Google\'s on-device Gemma 4 variant; tight on 8 GB, so close other apps and cut the context) on Apple Silicon, or "Phi-4 Mini Q4_K_M" on x86. Jan also accepts a Hugging Face URL paste for any GGUF.',
-          '**GPT4All:** Use the in-app model browser → "Llama 3.2 1B Instruct Q4_0" (≈ 0.8 GB) for the lightest install, or "Phi-4 Mini Q4_K_M" if RAM allows. GPT4All defaults are tuned conservatively, so every visible entry runs — but the catalog has not moved since the v3.10.0 build of February 2025, so newer models such as Gemma 4 E2B are not in it.',
-          '**llama.cpp:** Download GGUF directly from Hugging Face — `bartowski/Phi-4-mini-instruct-GGUF`, `bartowski/SmolLM2-1.7B-Instruct-GGUF`, or `bartowski/Llama-3.2-1B-Instruct-GGUF`. Run with `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`.',
-          '**Avoid on 8 GB / no-GPU:** any 7B model at any quantization, any model above Q5_K_M (negligible quality gain, double the RAM cost), and any base model — always pick `-instruct` or `-chat` variants for usable output.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Q4_K_M is not the same as Q4_0. Q4_K_M uses a smarter mixed-precision scheme and is ≈ 5–10% better quality at the same size. Pick Q4_K_M whenever both are available.',
-          },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: 'Which Newer Small Models Fit in 8 GB RAM?',
-        content:
-          '**Several newer small models fit the 8 GB budget by file size, but PromptQuorum has not tested any of them on 8 GB, CPU-only hardware.** File sizes are the default tags listed in the Ollama library; add roughly 0.5–1 GB for the KV cache at a 1024 context.',
-        items: [
-          '**Qwen3.5 (Alibaba Qwen):** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5) is 1.2 GB, `qwen3.5:2b` is 2.7 GB and `qwen3.5:4b` is 3.3 GB. All three list text and image input and a 256K context window, and the Hugging Face model card lists Apache 2.0. Keep the context at 1024 on 8 GB.',
-          '**Granite 4.1 3B (IBM):** [`granite4.1:3b`](https://ollama.com/library/granite4.1) is 2.1 GB with a 128K context window; the Hugging Face model card lists Apache 2.0.',
-          '**Ministral 3 3B (Mistral AI):** [`ministral-3:3b`](https://ollama.com/library/ministral-3) is 3.0 GB with text and image input and a 256K context window; the Hugging Face model card lists Apache 2.0.',
-          '**Gemma 4 E2B and E4B (Google):** [`gemma4:e2b`](https://ollama.com/library/gemma4) is 4.6 GB and `gemma4:e4b` is 6.6 GB on Ollama, so E4B does not fit an 8 GB machine next to the operating system and E2B only just does.',
-          '**How to choose:** start with Phi-4 Mini (2.5 GB). Try Qwen3.5 4B (3.3 GB) or Granite 4.1 3B (2.1 GB) if you want a newer model of similar size, and Qwen3.5 0.8B (1.2 GB) on a 4 GB machine. PromptQuorum has not measured the speed of any of them.',
         ],
       },
       settings: {
         id: 'settings',
-        title: 'What Settings Buy You More Tokens/Sec on Low-End PCs?',
+        title: 'Settings That Help on a Low-End PC',
         content:
-          '**Default settings are tuned for 16 GB RAM and a discrete GPU. On 8 GB CPU-only, two settings matter most:** context length and thread count.',
+          '**On 8 GB RAM without a GPU, context length and thread count are the two settings to check first.** Measure each change on your own PC.',
         items: [
-          '**Context length — the biggest single win.** Cut from 4096 (default) to 1024. In Ollama: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. In llama.cpp: `-c 1024`. RAM saving: 400–900 MB depending on model. Tokens/sec gain: 10–20%.',
-          '**Thread count — match physical cores, not logical.** Older CPUs (i5-8250U, Ryzen 5 5500U) have 4 physical / 8 logical cores. Set threads = 4, not 8. In llama.cpp: `-t 4`. In Ollama: `/set parameter num_thread 4`. Hyperthreading hurts inference because both threads compete for the same FP/SIMD unit.',
-          '**KV cache quantization — set to q8_0 to halve KV RAM.** llama.cpp: `--cache-type-k q8_0 --cache-type-v q8_0`. RAM saving: 150–400 MB at 1024 context, more at higher contexts. Quality impact: imperceptible.',
-          '**Leave mlock off on swappy systems.** Do not pass llama.cpp `--mlock`. On 8 GB systems, locking the model in RAM prevents the OS from making smart caching decisions. Counter-intuitive but consistently faster on Windows 10/11 with 8 GB.',
-          '**Use AVX2 builds explicitly.** Most prebuilt llama.cpp / Ollama binaries auto-detect AVX2 / AVX-512 and switch on the right kernel. If you compiled yourself, pass `-DGGML_AVX2=ON`. AVX-512 detection: `cat /proc/cpuinfo | grep avx512`. AVX-512 buys another 10–15% on supported CPUs (Ice Lake / Tiger Lake / Rocket Lake / Zen 4+).',
+          '**Context length.** On PCs with under 24 GiB of VRAM, Ollama defaults to 4k tokens. Set a lower value with `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, or use the slider in the Ollama app\'s settings. In llama.cpp use `-c 1024`; its default of 0 takes the length from the model.',
+          '**Threads.** llama.cpp sets the CPU thread count with `-t` and defaults to -1. Try a count equal to your physical cores and compare results.',
+          '**KV cache type.** llama.cpp stores the KV cache as f16 by default. `-ctk q8_0 -ctv q8_0` selects the q8_0 type instead.',
+          '**Measure instead of guessing.** `ollama run <model> --verbose` shows timings after each reply, and llama.cpp\'s [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) reports speed in tokens per second for the thread count you choose.',
+          '**Confirm the CPU path.** `ollama ps` shows how the loaded model is split between CPU and GPU.',
+          '**Close other programs before you load a model.** Browsers and chat apps use memory the model could use.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Stack all five tweaks and the gains add up on the same model and same hardware. The single biggest win is the context cut from 4096 → 1024, which also slashes the time-to-first-token on a cold prompt.',
+            text:
+              'Change one setting at a time and re-run the same prompt, so you can see which change helped.',
           },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: 'Is Integrated Graphics Worth Using for Local AI?',
+        title: 'Integrated Graphics: Check Before You Rely on It',
         content:
-          '**On most 8 GB RAM laptops the answer is no — keep inference on the CPU.** Integrated graphics share system RAM, so offloading layers does not give you extra memory; it just adds an offload-overhead penalty. Three exceptions worth knowing:',
+          '**Treat integrated graphics as optional: confirm that the app actually uses it, and stay on the CPU if it does not.** PromptQuorum has not tested integrated-graphics offload.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — yes, always.** The unified memory architecture means the "GPU" sees the same RAM at the same bandwidth as the CPU. Ollama, Jan, and llama.cpp all auto-use Metal acceleration on Mac with no flag needed. This is why an M1 8 GB outruns most 8 GB Windows laptops by 2–3×.',
-          '**Intel Arc iGPU (Meteor Lake / Lunar Lake / Arrow Lake) — sometimes.** Intel Core Ultra chips (Ultra 5 125H, Ultra 7 155H, Ultra 7 258V) ship with an Arc iGPU that supports OpenVINO and SYCL acceleration. llama.cpp with `-DGGML_SYCL=ON` is 30–60% faster than CPU-only on these. Setup is non-trivial.',
-          '**AMD Ryzen 7000/8000 with Radeon 700M/800M iGPU — experimental.** ROCm support on integrated Radeon is partial and finicky in 2026. CPU-only is the safer pick unless you enjoy debugging driver stacks.',
-          '**Older Intel UHD / Iris Plus / AMD Vega — skip.** These iGPUs lack the FP16 throughput and memory bandwidth to beat a modern AVX2 CPU kernel. Stay on CPU.',
+          '**Apple Silicon:** per its [macOS docs](https://github.com/ollama/ollama/blob/main/docs/macos.mdx), Ollama supports CPU and GPU on Apple M-series chips. Jan on a Mac requires Apple Silicon (M1 or newer).',
+          '**Intel Macs:** Ollama supports x86 Macs on the CPU only.',
+          '**Windows and Linux:** Ollama\'s [GPU page](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) covers NVIDIA cards, AMD cards through ROCm, and further GPUs through Vulkan. Look up your exact chip there before you expect GPU use.',
+          '**Jan:** [its Windows requirements](https://docs.jan.ai/desktop/install/windows) list a GPU line of 6 GB VRAM minimum for NVIDIA, AMD or Intel Arc cards, and a CPU with AVX2 for the CPU path.',
+          '**How to check:** load a model, read the processor column of `ollama ps`, and compare the timings you measure on each setup.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'The simplest test to check if your iGPU is worth using: run the same model on CPU-only vs. iGPU-accelerated for 10 generations and compare tokens/sec. On Apple Silicon, iGPU is always faster. On x86 integrated graphics, the answer is device-specific — test rather than assume.',
+            text:
+              'An integrated GPU uses part of the system RAM, so it adds no memory capacity to a PC with 8 GB.',
           },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'Common Mistakes',
+        title: 'Common Mistakes on 8 GB, No-GPU PCs',
         content:
-          '**Five mistakes that kill performance on 8 GB / no-GPU systems**, with the fix for each:',
+          '**Five mistakes to avoid on an 8 GB PC without a GPU, each with a fix:**',
         items: [
-          '**Mistake 1: Loading a 7B model "because Q4 fits on disk."** The disk file is smaller than the loaded working set. 7B Q4 ≈ 4.4 GB on disk, ≈ 5.5–6.5 GB in RAM with a 2048 context, which crosses the 8 GB ceiling and triggers swap. **Fix:** stay at 4B or below. Phi-4 Mini Q4_K_M is the highest-quality model that consistently fits.',
-          '**Mistake 2: Leaving the context window at 4096.** Default 4096 reserves a KV cache that adds 400–900 MB on top of the model. **Fix:** set context to 1024 unless you actually need long input. `OLLAMA_CONTEXT_LENGTH=1024` (Ollama), `-c 1024` (llama.cpp).',
-          '**Mistake 3: Running with Chrome, Slack, and Spotify open.** Each of those eats 0.5–2 GB. On 8 GB RAM, you have ≈ 5 GB after the OS. Background apps push you into swap before the model even loads. **Fix:** close everything except the AI app and a notes window before inference.',
-          '**Mistake 4: Picking Q8_0 "for quality."** On 1B–4B models the quality difference between Q4_K_M and Q8_0 is below human-perceptible threshold for chat use, but Q8 doubles RAM cost and halves tokens/sec. **Fix:** stay on Q4_K_M unless you have a measurable benchmark showing Q8 helps your task.',
-          '**Mistake 5: Assuming a Raspberry Pi 4 is enough.** 4 GB RAM and a 1.5 GHz Cortex-A72 can technically run TinyLlama 1B at 1–3 tok/sec, but the experience is unusable for chat. **Fix:** Raspberry Pi 5 with 8 GB RAM is the realistic ARM SBC floor — and even there, an 8 GB x86 laptop is faster.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'All five mistakes have the same root cause: assuming desktop settings apply to a constrained laptop. Every default (context 4096, Q8 quality, all threads) is tuned for a machine with 16–32 GB RAM and a discrete GPU. On 8 GB CPU-only, you need to actively override the defaults. Think of the settings section in this guide as the "low-end PC preset" — apply all five tweaks before your first run.',
-          },
+          '**Loading a model whose file nearly fills your RAM.** The file is only part of what a running model needs. **Fix:** compare the file size with your RAM, look for Jan\'s Fits label and check `ollama ps` after loading.',
+          '**Leaving the context length at the default.** Ollama starts at 4k tokens on PCs with under 24 GiB of VRAM. **Fix:** lower it with `OLLAMA_CONTEXT_LENGTH`, or with `-c` in llama.cpp, when you do not need long input.',
+          '**Running many programs at once.** Browser tabs and chat apps compete with the model for memory. **Fix:** close them before you load a model.',
+          '**Downloading Q8_0 or FP16 by default.** Phi-4 Mini is 2.5 GB at Q4_K_M and 4.1 GB at Q8_0. **Fix:** start with the smaller build and move up only if the replies are not good enough for your task.',
+          '**Trusting a speed figure from another PC.** CPU, memory and model all change the result, **Fix:** measure your own PC with `--verbose` or `llama-bench`. PromptQuorum has not tested these apps on 8 GB hardware.',
         ],
       },
       faq: {
@@ -379,141 +424,177 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           {
+            q: 'Which local AI runs on a PC with 8 GB RAM and no GPU?',
+            a:
+              'Jan and Ollama are the two to start with. Jan lists 8 GB RAM as its Windows minimum and is the no-terminal choice. Ollama names no fixed RAM minimum and works from the terminal. Pair either with a model of about 3B parameters or smaller, such as Llama 3.2 3B at 2.0 GB in the Ollama library. llama.cpp and llamafile are command-line options, and GPT4All has had no update since 27 May 2025.',
+          },
+          {
+            q: 'Can I run local AI without a GPU?',
+            a:
+              'Yes. Ollama, Jan, llama.cpp, GPT4All and llamafile can all run on the CPU. Use a small model and check with `ollama ps` that it is loaded in system memory (100% CPU). Jan needs a CPU with AVX2 on Windows. PromptQuorum has not tested CPU-only speed, so measure your own PC with `--verbose` or `llama-bench`.',
+          },
+          {
+            q: 'How much RAM do I need for local AI?',
+            a:
+              'It depends on the model. The makers list: Jan 8 GB on Windows, GPT4All 16 GB (8 GB for 3B models) and GreenCube 8 GB. Ollama and llama.cpp name no fixed minimum. A model file such as Phi-4 Mini (2.5 GB) has to fit in RAM next to your operating system, and a longer context length needs more memory.',
+          },
+          {
             q: 'Can I run local AI on 4 GB RAM?',
-            a: 'Yes, but only with sub-2B models like Llama 3.2 1B Q4_0 (≈ 0.8 GB on disk) or SmolLM 2 360M (≈ 0.25 GB on disk). GPT4All\'s own [system requirements](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) list 16 GB RAM (8 GB for 3B models) as the minimum, so 4 GB is below what it officially supports; llama.cpp runs sub-2B models in 4 GB but ships as a command-line binary with no installer minimum. Expect 3–8 tok/sec on a modern CPU and noticeably more sluggish UI behavior because the OS has almost no headroom.',
+            a:
+              'None of the apps above lists 4 GB as a supported setup: Jan, GPT4All and GreenCube name 8 GB as their lowest figure. Ollama and llama.cpp name no minimum, and the smallest models in the table are Qwen3.5 0.8B (from 1.2 GB) and Llama 3.2 1B (1.3 GB). PromptQuorum has not tested any model on 4 GB, so expect trouble.',
           },
           {
-            q: 'Does an old Intel CPU work for local AI?',
-            a: 'Anything with AVX2 (Haswell, 2013, or newer) works in 2026. The practical floor is an Intel Core i5-8250U or older Ryzen 5 2500U, where Phi-4 Mini Q4 runs at 4–6 tok/sec. CPUs without AVX2 (pre-2013 Intel, original AMD Bulldozer) will load but run at 1–2 tok/sec, which is unusable for chat.',
+            q: 'Does an old Intel or AMD CPU work for local AI?',
+            a:
+              'It depends on AVX2. Jan on Windows needs an x64 CPU with AVX2, which means Intel Haswell (2013) or newer, or AMD Excavator (2015) or newer. [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) lists Intel Celeron and Pentium models as exceptions that gained AVX2 starting with Tiger Lake (2020), so check your exact model. GPT4All names the Intel Core i3-2100, Pentium 7505, Celeron 6305 and AMD FX-4100 as minimum CPUs. PromptQuorum has not tested old CPUs.',
           },
           {
-            q: 'Will local AI brick my laptop?',
-            a: 'No. Local inference is a normal user-space process — it cannot damage hardware. The worst-case outcome is the laptop running hot (90–100°C on ultraportables) and throttling, which the firmware protects against automatically. To avoid this, use a cooling pad on prolonged sessions, keep the room under 25°C, and stop inference if the chassis is uncomfortable to touch.',
-          },
-          {
-            q: 'Is integrated graphics enough?',
-            a: 'On Apple Silicon (M1+) it is more than enough — unified memory makes the iGPU effectively a low-end discrete GPU. On Intel Core Ultra (Meteor Lake / Arrow Lake) it can give 30–60% extra speed if you set up SYCL. On older Intel UHD / Iris Plus / AMD Vega, integrated graphics is slower than the CPU and not worth using.',
-          },
-          {
-            q: 'Which model is fastest on CPU only?',
-            a: 'Llama 3.2 1B Q4_0 and SmolLM 2 1.7B Q4_K_M are the fastest usable models. Llama 3.2 1B reaches 25–50 tok/sec on Apple M1 and 12–25 tok/sec on a modern Ryzen / Intel CPU. SmolLM 2 is similar speed with slightly more polished writing. Anything larger than 4B parameters is unlikely to feel fast on CPU-only systems.',
-          },
-          {
-            q: 'Does adding RAM help more than upgrading the CPU?',
-            a: 'On 8 GB systems, going to 16 GB is the single biggest practical upgrade because it unlocks 7B–8B models like Granite 4.1 8B Q4 and Qwen3 8B Q4. CPU upgrades give 20–50% more tokens/sec; the RAM upgrade gives 2–4× quality (jumping from 1B–4B to 7B–8B). If you can do only one, add RAM.',
-          },
-          {
-            q: 'Can I run local AI on a Chromebook?',
-            a: 'Only if Linux dev mode (Crostini) is available. The four apps in this guide all run in the Linux container — llama.cpp compiled from source is the most reliable on ARM Chromebooks, while x86 Chromebooks (Intel-based) work with Ollama or GPT4All. Performance maps to the underlying CPU; an Intel Core i3 / i5 Chromebook behaves like the equivalent Windows laptop.',
+            q: 'Is integrated graphics enough for local AI?',
+            a:
+              'Treat it as optional. Ollama supports Apple M-series GPUs on macOS and lists NVIDIA, AMD (ROCm) and Vulkan GPUs on Windows and Linux; Jan lists 6 GB VRAM minimum for NVIDIA, AMD or Intel Arc cards. Look up your chip in the [Ollama GPU docs](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx), check `ollama ps` to see which processor runs the model, and stay on the CPU if the GPU is not used.',
           },
           {
             q: 'Does Windows 10 still work for local AI in 2026?',
-            a: 'Yes. All four apps support Windows 10 22H2. Ollama, Jan, and GPT4All ship signed Windows installers; llama.cpp ships prebuilt Windows binaries on its GitHub releases. Note that the GPT4All installer you download today is still the February 2025 v3.10.0 build, so prefer Ollama or Jan for a machine you intend to keep using. The end of Windows 10 mainstream support in October 2025 does not prevent installation, and Microsoft\'s consumer [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) program covers enrolled PCs until October 2027; plan a Linux dual-boot or Windows 11 upgrade for later.',
+            a:
+              'Yes. Ollama needs Windows 10 22H2 or newer (Home or Pro) and Jan needs Windows 10 or newer. Microsoft ended support for Windows 10 on 14 October 2025, and its consumer [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) program for enrolled PCs ends on 12 October 2027, so plan an upgrade or a Linux install for later.',
           },
           {
-            q: "What's the cheapest laptop that runs local AI well?",
-            a: 'A used 2021–2022 ThinkPad T14 or Dell Latitude 5430 with 16 GB RAM and a Ryzen 5 5500U or Intel i5-1235U costs €350–450 in 2026 and runs Phi-4 Mini Q4 at 8–14 tok/sec. Cheaper still: any 8 GB Apple M1 MacBook Air at €450–550 used, which beats most x86 laptops on tokens/sec thanks to unified memory.',
-          },
-          {
-            q: 'Is GPT4All still safe to install in 2026?',
-            a: 'It installs and runs fine, but its most recent release is v3.10.0 from 25 February 2025 — roughly 21 months without a new build, and its last code push was 27 May 2025. Practically that means no new model architectures in the bundled catalog and no security patches to the app itself, which matters more on a work machine than a personal one. Treat it as possibly unmaintained and use it only when its one remaining advantage applies — a locked-down laptop where you cannot install anything needing admin rights — and use Jan otherwise.',
+            q: 'Should I still install GPT4All in 2026?',
+            a:
+              'It installs, but its latest release is [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) from 25 February 2025 and its last code push was on 27 May 2025. A project without new releases gets no fixes from its maker, so treat GPT4All as possibly unmaintained and prefer Jan or Ollama on a PC you plan to keep using.',
           },
           {
             q: 'Does local AI run on an Intel Mac with 8 GB RAM?',
-            a: 'Yes, on the CPU only. The official [Ollama macOS requirements](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) list macOS Sonoma (14) or newer on Apple M-series (CPU and GPU) or x86 (CPU only), so an Intel Mac stuck on macOS 13 or older cannot run the current Ollama app. [Jan](https://jan.ai) ships a universal macOS build, and [llama.cpp](https://github.com/ggml-org/llama.cpp) can be compiled on any Intel Mac. Expect speeds closer to the Intel laptop rows in the benchmark table than to the Apple M1 rows, so stay at 1.7B–3.8B models such as SmolLM 2 1.7B Q4_K_M or Phi-4 Mini Q4_K_M.',
+            a:
+              'Yes, with Ollama on the CPU only: its [macOS requirements](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) list macOS Sonoma (14) or newer on Apple M-series or x86 (CPU only). Jan no longer supports Intel-based Macs. llama.cpp can also be built on a Mac. PromptQuorum has not tested speeds on Intel Macs.',
           },
           {
-            q: 'Can an old Core i3, Celeron or Pentium laptop run local AI?',
-            a: 'Sometimes. The deciding factor is the CPU instruction set, not the brand name: Intel Core i3 chips from 2013 (Haswell) onward have AVX2, while first-generation Core i3, Ivy Bridge parts such as the i3-3110M, and Atom-based Celeron / Pentium N-series chips (Gemini Lake, Jasper Lake such as the N6000) do not. Check your exact model on Intel ARK before installing. On a CPU with AVX2 and 8 GB RAM, SmolLM 2 1.7B Q4_K_M or Llama 3.2 1B Q4_K_M is the realistic ceiling. Without AVX2, llama.cpp still runs, but at a speed that is rarely usable for chat.',
+            q: 'Which Ollama setting changes the context length?',
+            a:
+              'Set `OLLAMA_CONTEXT_LENGTH` when you start the server, for example `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, as described in the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). The Ollama app also has a context-length slider in its settings. On PCs with under 24 GiB of VRAM the default is 4k tokens.',
           },
           {
-            q: 'Can I use a Raspberry Pi for local AI?',
-            a: 'A Raspberry Pi 5 with 8 GB RAM runs Llama 3.2 1B Q4 at 4–7 tok/sec — usable but slow. A Pi 4 4 GB caps out at around 2 tok/sec on TinyLlama 1B. For real chat use, an 8 GB x86 laptop or M1 MacBook Air is faster, cheaper used, and easier to set up. Pi makes sense only for embedded, edge, or always-on workloads.',
+            q: 'Which small models fit an 8 GB PC without a GPU?',
+            a:
+              'By file size in the [Ollama library](https://ollama.com/library): Llama 3.2 1B (1.3 GB), Llama 3.2 3B (2.0 GB), Granite 4.1 3B (2.1 GB), Phi-4 Mini (2.5 GB), Ministral 3 3B (3.0 GB) and Qwen3.5 4B (from 3.3 GB). Gemma 4 E2B is 4.6 GB, which is tight. PromptQuorum has not tested them on 8 GB CPU-only hardware, so start with one and measure.',
           },
-          { q: 'Which Ollama environment variables set context length and threads?', a: 'Context length is set with `OLLAMA_CONTEXT_LENGTH`, for example `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, as described in the [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). That FAQ documents no `OLLAMA_NUM_CTX` or `OLLAMA_NUM_THREAD` variable. Set the thread count per session with `/set parameter num_thread 4` inside `ollama run`, or with `"num_thread": 4` in the API options.' },
-          { q: 'Which newer small models run on an 8 GB PC without a GPU?', a: 'By file size, Qwen3.5 0.8B/2B/4B (1.2/2.7/3.3 GB), Granite 4.1 3B (2.1 GB) and Ministral 3 3B (3.0 GB) fit next to the operating system, using the sizes in the [Ollama library](https://ollama.com/library). Gemma 4 E2B is 4.6 GB and is tight. PromptQuorum has not tested these models on 8 GB CPU-only hardware, so start with Phi-4 Mini and compare.' },
+          {
+            q: 'Can I use a Chromebook or a Raspberry Pi for local AI?',
+            a:
+              'Chromebooks that offer Google\'s [Linux development environment](https://support.google.com/chromebook/answer/9145439) can run Linux tools in principle, but PromptQuorum has not tested local AI on a Chromebook. For the Raspberry Pi, see the [best local AI apps for Raspberry Pi](/power-local-llm/best-local-ai-apps-for-raspberry-pi).',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
+          '[Best Local AI Apps for Windows](/power-local-llm/best-local-ai-apps-for-windows) — the pick for each job on a Windows PC.',
+          '[Best Local AI Apps for Linux](/power-local-llm/best-local-ai-apps-for-linux) — how each app installs on a Linux desktop.',
+          '[Best Local AI Apps for Raspberry Pi](/power-local-llm/best-local-ai-apps-for-raspberry-pi) — if your low-end machine is a single-board computer.',
+          '[Best Local AI Apps at No Cost](/power-local-llm/best-free-open-source-local-ai-apps) — apps you can use without paying.',
+          '[Best CPU-Only Local LLM](/local-llms/best-cpu-only-llm) — model-focused list for PCs without a graphics card.',
           '[Easiest Local AI App for Each OS: Windows, Mac, Linux Picks](/power-local-llm/easiest-local-ai-app-windows-mac-linux) — many low-end PC users are on older Windows; this guide picks one app per OS.',
-          '[Best Local LLM Apps for Android in 2026](/power-local-llm/best-local-llm-apps-android) — natural alternative for low-end users with a recent Android phone.',
+          '[Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android) — natural alternative for low-end users with a recent Android phone.',
           '[Replace Zapier With Local AI Agents](/power-local-llm/replace-zapier-with-local-ai-agents) — practical workflow automation for budget users on the same hardware.',
-          '[LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — head-to-head if you also want to consider LM Studio.',
+          '[LM Studio vs Jan vs GPT4All: Which Local AI App Wins](/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — head-to-head if you also want to consider LM Studio.',
           '[Best Budget GPUs for Local LLMs](/local-llms/best-budget-gpus-local-llm) — when you are ready to upgrade out of CPU-only territory.',
           '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) — full hardware authority including RAM, CPU, and GPU trade-offs.',
           '[Power Local LLM Hub](/power-local-llm) — full guide library for the cluster.',
-          '[Best Laptops for Running Local LLMs: Buying Guide 2026](/power-local-llm/best-laptop-for-local-llm) -- portable alternative to a full desktop setup for running LLMs',
+          '[Best Laptops for Running Local LLMs: Buying Guide](/power-local-llm/best-laptop-for-local-llm) -- portable alternative to a full desktop setup for running LLMs',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'headline': 'Best Local AI Apps for Low-End PCs in 2026 (8GB RAM, No GPU)',
-      'description':
-        'Ollama, Jan, llama.cpp, and GPT4All compared on 8 GB RAM laptops with integrated graphics. Community-reported tokens/sec ranges, memory pressure, exact settings.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': {
+      headline: 'Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)',
+      description:
+        'Which local AI apps and models run on a PC with 8 GB RAM and no GPU: Ollama, Jan, llama.cpp, GPT4All and llamafile, with file sizes, install routes and CPU settings from maker docs.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
         '@type': 'Person',
-        'name': 'Hans Kuepper',
-        'url': 'https://www.promptquorum.com/about',
+        name: 'Hans Kuepper',
+        url: 'https://www.promptquorum.com/about',
       },
-      'publisher': {
+      publisher: {
         '@type': 'Organization',
-        'name': 'PromptQuorum',
-        'url': 'https://www.promptquorum.com',
-        'logo': {
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
           '@type': 'ImageObject',
-          'url': 'https://www.promptquorum.com/logo.svg',
+          url: 'https://www.promptquorum.com/logo.svg',
         },
       },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan (local AI app)' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'Local LLM on low-end PC' },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan (local AI app)',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Local LLM on low-end PC',
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': 'Best local AI apps for 8 GB RAM, no-GPU laptops in 2026',
-      'numberOfItems': 4,
-      'itemListElement': [
+      name: 'Local AI apps for PCs with 8 GB RAM and no GPU',
+      numberOfItems: 5,
+      itemListElement: [
         {
           '@type': 'ListItem',
-          'position': 1,
-          'name': 'Ollama',
-          'description':
-            'Leanest CPU runtime; minimum 6 GB RAM; pairs best with Phi-4 Mini Q4_K_M at 4–14 tokens per second on 8 GB CPU-only.',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'Terminal and desktop app for Windows, macOS and Linux; no fixed RAM minimum; runs on the CPU; MIT licence.',
         },
         {
           '@type': 'ListItem',
-          'position': 2,
-          'name': 'Jan',
-          'description':
-            'Open-source GUI (Apache 2.0); minimum 8 GB RAM for 3B models; pairs best with Gemma 4 E2B Q4_K_M at 3–11 tokens per second; best no-terminal pick and lightest GUI on Apple Silicon 8 GB.',
+          position: 2,
+          name: 'Jan',
+          description:
+            'Open-source desktop app; 8 GB RAM minimum on Windows; needs a CPU with AVX2; labels each model Fits, May be slow or Won\'t fit.',
         },
         {
           '@type': 'ListItem',
-          'position': 3,
-          'name': 'llama.cpp',
-          'description':
-            'Bare-metal speed, prebuilt binaries available; minimum 4 GB RAM; pairs best with SmolLM 2 1.7B Q4_K_M at 5–18 tokens per second; fastest on identical hardware.',
+          position: 3,
+          name: 'llama.cpp',
+          description:
+            'Command-line engine with prebuilt binaries and CPU builds; the model file sets the RAM need; MIT licence.',
         },
         {
           '@type': 'ListItem',
-          'position': 4,
-          'name': 'GPT4All',
-          'description':
-            'One-click installer with no admin rights needed; pairs best with Llama 3.2 1B Q4_0 at 3–10 tokens per second; last release v3.10.0, February 2025; no update since 27 May 2025.',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            'Desktop app that lists 8 GB RAM for 3B models; last release v3.10.0 (25 February 2025) and no update since 27 May 2025, so it may be unmaintained.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description:
+            'Single-file runner that needs no installation and runs on most CPU architectures; on Windows only executables under 4 GB run.',
         },
       ],
     },
@@ -546,297 +627,412 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'Beste lokale KI-Apps für leistungsschwache PCs in 2026 (8 GB RAM, ohne GPU)',
-    seoTitle: 'Beste lokale KI für schwache PCs: 8 GB RAM, ohne GPU',
+    title:
+      'Beste lokale KI für leistungsschwache PCs: 8 GB RAM und ohne GPU (2026)',
+    seoTitle: 'Lokale KI ohne GPU: Beste Apps für PCs mit 8 GB RAM (2026)',
     metaDescription:
-      'Ollama, Jan, llama.cpp und GPT4All im Vergleich auf 8 GB RAM ohne GPU: von der Community gemeldete Tokens/Sek., bestes Modell pro App, CPU-Einstellungen.',
+      'Lokale KI auf einem schwachen PC: Apps und Modelle für 8 GB RAM, Betrieb ohne GPU, Installation, Dateigrößen und CPU-Einstellungen laut Herstellerangaben.',
     twitterDescription:
-      '4 lokale KI-Apps im Vergleich für 8-GB-RAM-Laptops ohne GPU. Von der Community gemeldete Tokens/Sek., bestes Modell pro App, exakte Einstellungen, ehrliche Bewertungen.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
+      'Lokale KI mit 8 GB RAM und ohne GPU: welche Apps laufen, welche Modelle passen und welche Einstellungen helfen, geprüft an den Herstellerdokumenten.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
     current_hardware_mentioned: [
-      'Intel UHD 620',
-      'Intel Iris Xe',
-      'AMD Ryzen 5 5500U',
-      'Apple M1 8GB',
-      'Intel Core i5-8250U',
+      '8 GB RAM, keine dedizierte GPU',
+      'CPU mit AVX2 (Intel Haswell oder neuer, AMD Excavator oder neuer)',
+      'Intel-Mac (x86, macOS 14+)',
+      'Apple-Silicon-Mac (M1 oder neuer)',
     ],
     audience:
-      'Besitzer von 4 bis 7 Jahre alten Laptops mit 8 GB RAM ohne dedizierte GPU, die ihre erste lokale KI-App auswählen.',
-    readTime: '11 Min. Lesezeit',
+      'Besitzer älterer oder günstiger PCs mit 8 GB RAM ohne dedizierte GPU, die ihre erste lokale KI-App wählen.',
+    readTime: '12 Min. Lesezeit',
     educationalLevel: 'Beginner',
     primaryTerm: 'lokale KI auf leistungsschwachem PC',
     targetKeywords: [
-      'lokale ki 8gb ram',
-      'beste lokale llm low end pc',
       'lokale ki ohne gpu',
-      'lokales llm cpu only 2026',
-      'lokale ki alter laptop',
+      'lokale ki 8 gb ram',
+      'lokale ki schwacher pc',
+      'beste lokale ki',
+      'lokale ki ohne grafikkarte',
     ],
+    intro:
+      'Für andere Systeme gibt es die besten lokalen KI-Apps für [Windows](/de/power-local-llm/best-local-ai-apps-for-windows), [Linux](/de/power-local-llm/best-local-ai-apps-for-linux), [Raspberry Pi](/de/power-local-llm/best-local-ai-apps-for-raspberry-pi) und [Apps, die Sie ohne Kosten nutzen können](/de/power-local-llm/best-free-open-source-local-ai-apps).',
     leadAnswerBlock:
-      '**Auf einem 8-GB-RAM-Laptop ohne dedizierte GPU laufen vier Apps wirklich gut: Ollama, Jan, llama.cpp und GPT4All. Kombinieren Sie eine davon mit Phi-4 Mini Q4 (beste Balance), SmolLM 2 1.7B Q4 (am schnellsten) oder Llama 3.2 1B Q4_0 (flüssigstes GUI-Gefühl) und bleiben Sie unter 6 GB Working Set. Wählen Sie Jan, wenn Sie ein gepflegtes GUI wollen.** **Warnung: GPT4All hat seit dem 27. Mai 2025 kein Update erhalten (letztes Release v3.10.0 vom 25. Februar 2025) und wird möglicherweise nicht mehr gepflegt — prüfen Sie es, bevor Sie sich darauf verlassen.**',
+      '**Installieren Sie mit 8 GB RAM ohne GPU Jan zum Anklicken oder Ollama im Terminal und wählen Sie ein Modell mit etwa 3B Parametern oder weniger. [GPT4All](https://github.com/nomic-ai/gpt4all) hat seit dem 27. Mai 2025 kein Update erhalten und wird eventuell nicht mehr gepflegt: Prüfen Sie das vorher.**',
     quickAnswerTop: {
       de: {
-        question: 'Welche lokale KI-App läuft am besten auf einem 8-GB-RAM-Laptop ohne GPU?',
+        question: 'Welche lokale KI läuft mit 8 GB RAM ohne GPU?',
         answer:
-          'Wählen Sie Ollama, wenn Sie mit dem Terminal vertraut sind — es ist die schlankste Laufzeitumgebung und harmoniert sauber mit Phi-4 Mini Q4 bei 4–8 Tok/Sek. auf älteren Intel-CPUs und 8–14 Tok/Sek. auf Hardware der Klasse Ryzen 5000 / Intel 12. Generation. Wählen Sie Jan für ein sauberes GUI ohne Kommandozeile — Apache 2.0, aktiv veröffentlicht und die beste terminalfreie Option. Wählen Sie llama.cpp direkt für maximale Tokens-pro-Sekunde, mit einem Kommandozeilen-Tool. Wählen Sie GPT4All nur für einen Fall: ein gesperrter Arbeits-Laptop ohne Admin-Rechte — sein letztes Release war v3.10.0 im Februar 2025, der letzte Code-Push am 27. Mai 2025.',
+          'Jan und Ollama laufen beide allein auf der CPU. Jan ist die Wahl zum Anklicken und nennt 8 GB RAM als Windows-Minimum; Ollama arbeitet im Terminal und nennt kein festes Minimum. Wählen Sie ein Modell mit etwa 3B Parametern oder weniger, etwa Llama 3.2 3B mit 2,0 GB.',
         bullets: [
-          'Ollama — schlankste CPU-Laufzeit, terminalbasiert, harmoniert am besten mit Phi-4 Mini',
-          'Jan — vollständiges GUI, Open Source (Apache 2.0), Apple Silicon nativ, beste terminalfreie Wahl',
-          'llama.cpp — Geschwindigkeit auf Bare-Metal-Niveau, Kommandozeile, harmoniert am besten mit SmolLM 2 / Gemma 4 E2B',
-          'GPT4All — Installation ohne Admin-Rechte, aber kein Update seit dem 27. Mai 2025 (möglicherweise nicht mehr gepflegt)',
-          'Alle vier sind kostenlos, laufen nach der Installation offline und laden Standard-GGUF-Modelldateien',
+          'Jan: Desktop-App, mindestens 8 GB RAM unter Windows, CPU mit AVX2 nötig',
+          'Ollama: Terminal und Desktop-App, kein festes RAM-Minimum, MIT-Lizenz',
+          'llama.cpp und llamafile: Kommandozeilen-Optionen, die auf der CPU laufen',
+          'GPT4All: kein Update seit dem 27. Mai 2025, möglicherweise nicht mehr gepflegt',
+          'Modelldateien: Llama 3.2 1B 1,3 GB, Llama 3.2 3B 2,0 GB, Phi-4 Mini 2,5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: 'Wichtigste Erkenntnisse', anchor: '#key-takeaways' },
-      { label: 'Vergleichstabelle', anchor: '#comparison-table' },
-      { label: 'Welche sollten Sie wählen?', anchor: '#which-one' },
-      { label: 'Tokens/Sek.-Benchmarks (ohne dedizierte GPU, 8 GB RAM)', anchor: '#cpu-benchmarks' },
-      { label: 'Speicherdruck & Thermal Throttling', anchor: '#memory-thermals' },
-      { label: 'Bestes Modell pro App auf 8 GB RAM', anchor: '#best-models' },
-      { label: 'Neuere kleine Modelle für 8 GB', anchor: '#newer-small-models' },
-      { label: 'Einstellungen, die mehr Geschwindigkeit bringen', anchor: '#settings' },
-      { label: 'Integrierte Grafik: Lohnt sich das?', anchor: '#igpu' },
-      { label: 'Häufige Fehler', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: 'Weiterführende Lektüre', anchor: '#related-reading' },
+      {
+        label: 'Zusammenfassung',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'Was auf einem PC mit 8 GB RAM läuft',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'Lokale KI ohne GPU betreiben',
+        anchor: '#no-gpu',
+      },
+      {
+        label: 'Apps für 8 GB RAM ohne GPU im Vergleich',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'Welche App zu Ihrem PC passt',
+        anchor: '#which-one',
+      },
+      {
+        label: 'Modelle für 8 GB RAM mit Dateigrößen',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Einstellungen für schwache PCs',
+        anchor: '#settings',
+      },
+      {
+        label: 'Integrierte Grafik: erst prüfen, dann darauf verlassen',
+        anchor: '#igpu',
+      },
+      {
+        label: 'Häufige Fehler auf PCs mit 8 GB RAM ohne GPU',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Weiterführende Lektüre',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — schlankste CPU-Laufzeit in 2026, läuft als Hintergrundserver, beste App + Modell-Kombination: Ollama + Phi-4 Mini Q4 bei 4–14 Tok/Sek. auf 8 GB CPU-only.',
-          '**Jan** — vollständiges GUI, Apache 2.0 Open Source, nativ auf Apple Silicon, leichteste GUI-App für ein 8-GB-MacBook-Air oder M1 Mac mini.',
-          '**llama.cpp** — schnellste Tokens-pro-Sekunde auf identischer Hardware (5–15 % über Ollama, 15–25 % über GPT4All), und bietet fertige Binärdateien (für maximales Tempo selbst kompilieren).',
-          '**GPT4All** — weiterhin die einzige GUI-App der vier mit Installationspfad ohne Admin-Rechte, doch seit dem 27. Mai 2025 ohne Update (letztes Release v3.10.0 vom 25. Februar 2025), möglicherweise nicht mehr gepflegt — als Rückfalloption behandeln, nicht als erste Wahl.',
-          '**Bestes Modell auf 8 GB / ohne GPU:** Phi-4 Mini 3,8B bei Q4_K_M für Balance, SmolLM 2 1,7B Q4 für maximale Geschwindigkeit, Llama 3.2 1B Q4_0 für flüssigstes Chat-Gefühl.',
-          '**Geschwindigkeitsranking auf identischer CPU:** llama.cpp > Ollama > Jan > GPT4All. Der Abstand beträgt 15–25 %, nicht 2–3×.',
-          '**Führen Sie keine 7B+-Modelle auf 8 GB RAM aus** — Kontextfenster-Druck plus das Betriebssystem selbst lösen Swap aus und brechen den Durchsatz um den Faktor 5–10 ein.',
+          '**8 GB RAM:** [Jan](https://docs.jan.ai/desktop/install/windows) nennt 8 GB RAM als Windows-Minimum, und [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) nennt 8 GB für 3B-Modelle. [Ollama](https://ollama.com) und llama.cpp nennen kein festes Minimum, daher bestimmt die gewählte Modelldatei die Grenze.',
+          '**Ohne GPU:** Ollama, Jan, llama.cpp, GPT4All und llamafile können alle auf der CPU laufen. Jan braucht unter Windows eine CPU mit AVX2.',
+          '**Beginnen Sie mit Jan oder Ollama.** Jan ist die App zum Anklicken. Ollama ist die Terminal-Wahl, läuft unter Windows, macOS und Linux und installiert sich standardmäßig ohne Administratorrechte.',
+          '**Wählen Sie ein Modell mit etwa 3B Parametern oder weniger.** In der Ollama-Bibliothek ist Llama 3.2 3B 2,0 GB groß, Granite 4.1 3B 2,1 GB und Phi-4 Mini 2,5 GB.',
+          '**GPT4All hat seit dem 27. Mai 2025 kein Update erhalten** (letzte Version [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) vom 25. Februar 2025) und wird deshalb möglicherweise nicht mehr gepflegt. Betrachten Sie es nur als Ausweichlösung.',
+          '**Keine Geschwindigkeitswerte auf dieser Seite**. PromptQuorum hat diese Apps nicht auf 8-GB-Hardware getestet; messen Sie Ihren eigenen PC mit `ollama run <model> --verbose` oder mit `llama-bench` von llama.cpp.',
+          '**Meiden Sie Modelle, deren Dateien Ihren RAM fast füllen.** Gemma 4 E4B ist in der Ollama-Bibliothek 6,6 GB groß und lässt auf einem 8-GB-PC wenig Platz.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: 'Was auf einem PC mit 8 GB RAM läuft',
+        content:
+          '**Betreiben Sie mit 8 GB RAM ein Modell mit etwa 3 Milliarden Parametern oder weniger und halten Sie die Datei deutlich unter 8 GB, denn das Betriebssystem und Ihre anderen Programme brauchen ebenfalls Speicher.** Die Ollama-Bibliothek nennt die Dateigröße jedes Modells, sodass Sie die Passung vor dem Download prüfen können.',
+        items: [
+          '**Was die Hersteller sagen:** [Jan](https://docs.jan.ai/desktop/install/windows) nennt 8 GB RAM als Windows-Minimum (16 GB empfohlen). Auf einem Mac führt Jan laut [Jan-Dokumentation](https://docs.jan.ai/desktop/install/mac) mit 8 GB typischerweise Modelle bis 3B problemlos aus. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) nennt 16 GB, für 3B-Modelle 8 GB. [GreenCube](https://greencube.app) läuft laut Hersteller unter Windows mit 8 GB RAM oder mehr. Ollama und llama.cpp nennen kein festes RAM-Minimum.',
+          '**Beginnen Sie mit etwa 3B Parametern oder weniger.** In der Ollama-Bibliothek ist Llama 3.2 3B 2,0 GB groß, Granite 4.1 3B 2,1 GB und Phi-4 Mini (3.8B) 2,5 GB. Die Modelltabelle unten nennt weitere.',
+          '**Die Dateigröße ist nur ein Teil des Speichers.** Laut [Ollama-Dokumentation](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) erhöht eine größere Kontextlänge den Speicherbedarf eines Modells; auf Rechnern mit weniger als 24 GiB VRAM, also auf jedem PC in diesem Ratgeber, beträgt der Standardkontext 4k Tokens.',
+          '**Prüfen Sie die Passung vor dem Download.** Der [Modell-Hub von Jan](https://docs.jan.ai/desktop/manage-models) kennzeichnet jedes Modell für Ihre Hardware mit „Fits“, „May be slow“ oder „Won\'t fit“.',
+          '**Prüfen Sie nach dem Laden.** In Ollama listet `ollama ps` das geladene Modell mit dem verwendeten Prozessor und der Kontextlänge auf.',
+          '**Größere Modelle sind eine Sache des Ausprobierens.** Nach Dateigröße ist Granite 4.1 8B 5,3 GB groß, Ministral 3 8B 6,0 GB und Gemma 4 E4B 6,6 GB (Ollama-Bibliothek). Das belegt den größten Teil eines 8-GB-PCs, bevor Betriebssystem und Kontext mitgezählt sind. PromptQuorum hat sie nicht auf 8-GB-Hardware getestet.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'PromptQuorum hat diese Apps nicht auf 8-GB-Hardware getestet, daher nennt diese Seite keine Tokens-pro-Sekunde-Werte. Der Abschnitt zu den Einstellungen zeigt, wie Sie Ihren eigenen PC messen.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'Lokale KI ohne GPU betreiben',
+        content:
+          '**Jede App in diesem Ratgeber kann allein auf der CPU laufen; eine Grafikkarte ist nicht nötig.** Die Arbeit besteht darin, ein kleines Modell zu wählen und zu prüfen, ob die App die CPU so nutzt, wie Sie es erwarten.',
+        items: [
+          '**Ollama:** `ollama ps` zeigt den verwendeten Prozessor, und laut [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) bedeutet 100% CPU, dass das Modell vollständig im Systemspeicher geladen wurde. Auf Intel-Macs läuft Ollama laut [macOS-Dokumentation](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) nur auf der CPU.',
+          '**Jan:** Laut [Dokumentation](https://docs.jan.ai/desktop/manage-models) führt die llama.cpp-Engine GGUF-Modelle lokal auf CPU oder GPU aus. Unter Windows braucht Jan eine x64-CPU mit AVX2, also Intel Haswell (2013) oder neuer oder AMD Excavator (2015) oder neuer, laut [Jans Windows-Anforderungen](https://docs.jan.ai/desktop/install/windows).',
+          '**llama.cpp:** Laden Sie eine fertige Binärdatei von der [Releases-Seite](https://github.com/ggml-org/llama.cpp/releases) herunter oder bauen Sie es für die CPU mit `cmake -B build` und `cmake --build build --config Release`, wie im [Build-Leitfaden](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) beschrieben.',
+          '**llamafile:** [Mozillas llamafile](https://github.com/mozilla-ai/llamafile) packt ein Modell und seine Laufzeitumgebung in eine einzige Datei, die auf den meisten Betriebssystemen und CPU-Architekturen ohne Installation läuft. Unter Windows laufen nur ausführbare Dateien unter 4 GB.',
+          '**GPT4All:** Die [Systemanforderungen](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) nennen Intel Core i3-2100, Pentium 7505, Celeron 6305 und AMD FX-4100 als Mindest-CPUs.',
+          '**Prüfen Sie auf AVX2.** Laut [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) haben Intel-Chips ab Haswell (2013) AVX2, außer Celeron- und Pentium-Modellen, die es erst ab Tiger Lake (2020) erhielten. Suchen Sie das genaue CPU-Modell in der Spezifikation des Herstellers.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              'Wenn die Antworten zu langsam sind, wechseln Sie zu einem kleineren Modell, bevor Sie etwas anderes ändern. Llama 3.2 1B ist in der Ollama-Bibliothek 1,3 GB groß.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Wie schneiden Ollama, Jan, llama.cpp und GPT4All auf 8 GB RAM ohne GPU im Vergleich ab?',
+        title: 'Apps für 8 GB RAM ohne GPU im Vergleich',
         content:
-          'Die unten angegebenen Bereiche sind aggregiert aus llama.cpp Upstream-Benchmark-Threads, Hugging-Face-Modellkarten und r/LocalLLaMA-Testberichten auf 8-GB-Laptops mit integrierter Grafik (Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8 GB). Die gemeldeten Tokens/Sek. beziehen sich auf 200-Token-Generierungen nach dem Modellladen; PromptQuorum hat diese Benchmarks nicht selbst durchgeführt, Standardkontextfenster 2048, sofern nicht anders angegeben. Neueste GitHub-Releases: Ollama v0.40.22 (5. Dezember 2026), Jan v0.8.8 (28. Oktober 2026), GPT4All v3.10.0 (im Februar 2025 veröffentlicht; letzter Code-Push am 27. Mai 2025).',
+          '**Fünf Apps laufen auf der CPU: Ollama, Jan, llama.cpp, GPT4All und llamafile.** Die Tabelle stützt sich auf die Hardware-Hinweise der Hersteller und den Verzeichniseintrag der App, nicht auf Geschwindigkeitstests. Neueste GitHub-Versionen, geprüft am 26. Dezember 2026: Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) (24. Dezember 2026), Jan [v0.8.8](https://github.com/janhq/jan/releases) (28. Oktober 2026), llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases) (16. Dezember 2026), GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) (25. Februar 2025; letzter Code-Push 27. Mai 2025).',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Auf einem 8-GB-RAM-Laptop ohne dedizierte GPU ist Ollama mit Phi-4 Mini Q4_K_M das beste Allround-Setup für lokale KI — schnellere Generierung als die GUI-Apps, niedrigste Wärmelast und größte Modellbibliothek.',
+            text:
+              'Mit 8 GB RAM und ohne GPU sind Jan (zum Anklicken) und Ollama (Terminal) die beiden Apps für den Einstieg, kombiniert mit einem Modell von etwa 3B Parametern oder weniger.',
           },
           {
             type: 'plain-terms',
-            text: 'Auf einem leistungsschwachen PC mit 8 GB RAM und ohne GPU: Installieren Sie Ollama, führen Sie `ollama pull phi4-mini` aus, dann `ollama run phi4-mini`. Sie erhalten 4–14 Tokens pro Sekunde, je nach CPU — langsam, aber nutzbar für Aufgaben, bei denen Sie einen Prompt absenden und auf die Antwort warten. Für eine Alternative ohne Terminal installiert sich Jan wie eine normale App und kuratiert seine Modellliste auf Modelle, die in 8 GB passen.',
+            text:
+              'Installieren Sie Jan oder Ollama, laden Sie ein kleines Modell wie Llama 3.2 3B (2,0 GB in der Ollama-Bibliothek) herunter und stellen Sie eine Frage. In Ollama lautet der Befehl `ollama run llama3.2:3b`. Jan kennzeichnet jedes Modell für Ihre Hardware mit „Fits“, „May be slow“ oder „Won\'t fit“.',
           },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Apple M1 8 GB übertrifft 8-GB-x86-Laptops konsistent in allen vier Apps dieser Tabelle. Wenn Sie Zugang zu einem Apple-Silicon-Mac haben, ist es die beste Hardware mit wenig RAM für lokale KI — die Unified-Memory-Architektur lässt CPU und GPU denselben RAM mit hoher Bandbreite teilen. Das ist ein Geschwindigkeits-, kein Kapazitätsvorteil: macOS belegt einen Teil der 8 GB, bleiben Sie deshalb bei kleinen Modellen wie Phi-4 Mini oder SmolLM 2 1.7B und schließen Sie andere Apps. 16 GB geben mehr Spielraum.',
+            text:
+              'Macs: Jan braucht Apple Silicon (M1 oder neuer) mit macOS 13.6 oder neuer und unterstützt keine Intel-Macs mehr. Ollama unter macOS braucht macOS 14 (Sonoma) oder neuer und läuft auf Apple-M-Chips mit GPU-Unterstützung oder auf x86-Macs nur auf der CPU.',
           },
         ],
-        columns: ['App', 'Min. RAM', 'Bestes Modell (8-GB-Beschränkung)', 'Tokens/Sek. (ohne dGPU)', 'Wärme', 'Verdikt'],
+        columns: ['App', 'Bedienung', 'Hardware-Hinweis (Herstellerdoku)', 'Lizenz', 'Verdikt'],
         rows: [
           {
-            'App': '[Ollama](https://ollama.com)',
-            'Min. RAM': '6 GB',
-            'Bestes Modell (8-GB-Beschränkung)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/Sek. (ohne dGPU)': '4–14 Tok/Sek.',
-            'Wärme': 'Niedrig',
-            'Verdikt': 'Beste Balance — zuerst wählen',
+            App: '[Ollama](https://ollama.com)',
+            Bedienung: 'Terminal und Desktop-App',
+            'Hardware-Hinweis (Herstellerdoku)': 'Windows 10 22H2+, macOS 14+',
+            Lizenz: 'MIT',
+            Verdikt: 'Erste Wahl mit Terminal',
           },
           {
-            'App': '[Jan](https://jan.ai)',
-            'Min. RAM': '8 GB (3B)',
-            'Bestes Modell (8-GB-Beschränkung)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/Sek. (ohne dGPU)': '3–11 Tok/Sek.',
-            'Wärme': 'Mittel',
-            'Verdikt': 'Bestes GUI — terminalfreie Wahl',
+            App: '[Jan](https://jan.ai)',
+            Bedienung: 'Desktop-App',
+            'Hardware-Hinweis (Herstellerdoku)': 'Mind. 8 GB RAM, CPU mit AVX2',
+            Lizenz: 'Apache 2.0 (Variante)',
+            Verdikt: 'Erste Wahl ohne Terminal',
           },
           {
-            'App': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
-            'Min. RAM': '4 GB',
-            'Bestes Modell (8-GB-Beschränkung)': 'SmolLM 2 1.7B Q4_K_M',
-            'Tokens/Sek. (ohne dGPU)': '5–18 Tok/Sek.',
-            'Wärme': 'Niedrig',
-            'Verdikt': 'Am schnellsten, Kommandozeile',
+            App: '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            Bedienung: 'Kommandozeile',
+            'Hardware-Hinweis (Herstellerdoku)': 'CPU-Builds; Modell bestimmt RAM',
+            Lizenz: 'MIT',
+            Verdikt: 'Viel Kontrolle, viel Handarbeit',
           },
           {
-            'App': '[GPT4All](https://nomic.ai/gpt4all)',
-            'Min. RAM': '8 GB (3B-Modelle)',
-            'Bestes Modell (8-GB-Beschränkung)': 'Llama 3.2 1B Q4_0',
-            'Tokens/Sek. (ohne dGPU)': '3–10 Tok/Sek.',
-            'Wärme': 'Niedrig',
-            'Verdikt': 'Rückfall — kein Update seit Mai 2025',
+            App: '[GPT4All](https://nomic.ai/gpt4all)',
+            Bedienung: 'Desktop-App',
+            'Hardware-Hinweis (Herstellerdoku)': '8 GB RAM für 3B-Modelle',
+            Lizenz: 'MIT',
+            Verdikt: 'Ausweichlösung: kein Update seit 27. Mai 2025',
+          },
+          {
+            App: '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            Bedienung: 'Kommandozeile, eine Datei',
+            'Hardware-Hinweis (Herstellerdoku)': 'Läuft ohne Installation',
+            Lizenz: 'Apache 2.0',
+            Verdikt: 'Portabel, nur Kommandozeile',
           },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: 'Diagramm: lokale KI auf schwachem PC mit 8 GB RAM ohne GPU, Tokens pro Sekunde von llama.cpp, Ollama, Jan und GPT4All',
-        imageCaption:
-          'Tokens/Sek. auf 8 GB RAM ohne GPU: llama.cpp 5–18 Tok/Sek. (am schnellsten, Kommandozeile), Ollama 4–14 Tok/Sek. (beste Balance), Jan 3–11 Tok/Sek. (bestes GUI, Apple Silicon nativ), GPT4All 3–10 Tok/Sek. (kein Update seit Mai 2025).',
       },
       whichOne: {
         id: 'which-one',
-        title: 'Welche sollten Sie wählen?',
+        title: 'Welche App zu Ihrem PC passt',
         content:
-          '**Die richtige App hängt davon ab, ob Sie ein Terminal nutzen können, ob Sie auf Windows oder Mac arbeiten und wie alt Ihre CPU ist.** Verwenden Sie diese Entscheidungs-Abkürzung:',
+          '**Wählen Sie danach, ob Sie ein Terminal nutzen und welches System Sie haben.** Diese Kurzübersicht hilft:',
+        columns: ['Ihre Situation', 'Wahl'],
         rows: [
-          { 'Ihre Situation': 'Windows-10-Laptop, 8 GB RAM, keine Terminal-Erfahrung', 'Wählen': 'Jan' },
-          { 'Ihre Situation': 'Moderner Ryzen / Intel 12. Gen., 8 GB, terminalvertraut', 'Wählen': 'Ollama' },
-          { 'Ihre Situation': 'MacBook Air M1 / Mac mini M1 8 GB', 'Wählen': 'Jan oder Ollama' },
-          { 'Ihre Situation': 'Linux-Laptop, maximale Tokens/Sek. gewünscht', 'Wählen': 'llama.cpp' },
-          { 'Ihre Situation': '4-GB-RAM-Maschine (unter Spezifikation)', 'Wählen': 'llama.cpp + Llama 3.2 1B Q4_0' },
-          { 'Ihre Situation': 'Ältere Intel Core i5-8250U / i7-7700U Klasse CPU', 'Wählen': 'Ollama + SmolLM 2 1.7B' },
-          { 'Ihre Situation': 'Intel-Mac (2015–2020) mit macOS 14 oder neuer', 'Wählen': 'Ollama (nur CPU) + SmolLM 2 1.7B' },
-          { 'Ihre Situation': 'Chromebook mit Linux-Dev-Modus', 'Wählen': 'llama.cpp + SmolLM 2' },
-          { 'Ihre Situation': 'Arbeits-Laptop, auf dem keine Treiber installiert werden dürfen', 'Wählen': 'GPT4All (Installation ohne Treiber / ohne Admin-Rechte)' },
-          { 'Ihre Situation': 'Windows-PC, 8 GB, ohne Terminal, kein Modell selbst wählen, einmalige Zahlung ist in Ordnung', 'Wählen': 'GreenCube (kostenpflichtig; von PromptQuorum nicht getestet)' },
+          {
+            'Ihre Situation': 'Windows-Laptop, kein Terminal',
+            Wahl: 'Jan',
+          },
+          {
+            'Ihre Situation': 'Sie kommen mit dem Terminal klar',
+            Wahl: 'Ollama',
+          },
+          {
+            'Ihre Situation': 'Mac mit Apple Silicon (M1 oder neuer)',
+            Wahl: 'Jan oder Ollama',
+          },
+          {
+            'Ihre Situation': 'Intel-Mac mit macOS 14 oder neuer',
+            Wahl: 'Ollama (nur CPU)',
+          },
+          {
+            'Ihre Situation': 'Linux, volle Kontrolle über Einstellungen',
+            Wahl: 'llama.cpp',
+          },
+          {
+            'Ihre Situation': 'Firmenlaptop ohne Administratorrechte',
+            Wahl: 'Ollama (installiert standardmäßig im Home-Ordner)',
+          },
+          {
+            'Ihre Situation': 'PC, auf dem Sie nichts installieren können',
+            Wahl: 'llamafile (eine Datei, keine Installation)',
+          },
+          {
+            'Ihre Situation': 'Windows-PC, ohne Modellwahl, einmalige Zahlung',
+            Wahl: 'GreenCube (kostenpflichtig; nicht von PromptQuorum getestet)',
+          },
         ],
-        columns: ['Ihre Situation', 'Wählen'],
         callouts: [
           {
             type: 'tip',
-            text: 'Wenn Sie unschlüssig sind, beginnen Sie mit Ollama. Es läuft auf jedem Betriebssystem, lädt Modelle mit einem einfachen `ollama pull [modellname]` und stellt eine OpenAI-kompatible API bereit, falls Sie später andere Tools integrieren möchten. Wenn das Terminal ein Ausschlusskriterium ist, ist Jan die richtige Alternative — gleiche Modelle, keine Kommandozeile und weiterhin aktiv gepflegt. Greifen Sie nur dann zu GPT4All, wenn Sie keine Admin-Rechte für eine andere Installation bekommen.',
+            text:
+              'Im Zweifel starten Sie mit Ollama, wenn Sie ein Terminal nutzen, und mit Jan, wenn nicht. Beide laufen allein auf der CPU.',
           },
         ],
       },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: 'Wie schnell ist jede App auf realer Low-End-Hardware?',
+      bestModels: {
+        id: 'best-models',
+        title: 'Modelle für 8 GB RAM mit Dateigrößen',
         content:
-          '**Tokens-pro-Sekunde auf repräsentativen 8-GB-RAM-Maschinen ohne dedizierte GPU.** Die Zahlen sind von der Community gemeldete Bereiche aus llama.cpp-Upstream-Benchmark-Threads, Hugging-Face-Modellkarten und r/LocalLLaMA-Hardware-getaggten Tests. Jede Zelle ist der typische Bereich über die gemeldeten Läufe bei Standardeinstellungen; Ausreißer ausgeschlossen.',
-        columns: ['Hardware', 'Modell', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
+          '**Die Größen unten sind die in der Ollama-Bibliothek angegebenen Downloadgrößen; lassen Sie Platz für die Kontextlänge und Ihre anderen Programme.** Eine kleinere Quantisierung ergibt eine kleinere Datei: Phi-4 Mini ist mit Q4_K_M 2,5 GB groß, mit Q8_0 4,1 GB und mit FP16 7,7 GB.',
+        columns: ['Modell', 'Ollama-Tag', 'Dateigröße', 'Kontextfenster'],
         rows: [
-          { 'Hardware': 'Intel Core i5-8250U + UHD 620 (2018 Ultraportable)', 'Modell': 'Phi-4 Mini Q4_K_M', 'Ollama': '4–6 Tok/Sek.', 'Jan': '3–5 Tok/Sek.', 'llama.cpp': '5–7 Tok/Sek.', 'GPT4All': '3–5 Tok/Sek.' },
-          { 'Hardware': 'AMD Ryzen 5 5500U + Vega 7 (2021 Budget)', 'Modell': 'Phi-4 Mini Q4_K_M', 'Ollama': '8–11 Tok/Sek.', 'Jan': '7–9 Tok/Sek.', 'llama.cpp': '9–13 Tok/Sek.', 'GPT4All': '6–9 Tok/Sek.' },
-          { 'Hardware': 'Intel Core Ultra 5 125H + Arc iGPU (2024 Mittelklasse)', 'Modell': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10–14 Tok/Sek.', 'Jan': '9–12 Tok/Sek.', 'llama.cpp': '12–18 Tok/Sek.', 'GPT4All': '8–11 Tok/Sek.' },
-          { 'Hardware': 'Apple M1 8 GB (MacBook Air 2020)', 'Modell': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28–40 Tok/Sek.', 'Jan': '26–38 Tok/Sek.', 'llama.cpp': '32–48 Tok/Sek.', 'GPT4All': '20–30 Tok/Sek.' },
-          { 'Hardware': 'Apple M1 8 GB', 'Modell': 'Phi-4 Mini Q4_K_M', 'Ollama': '12–18 Tok/Sek.', 'Jan': '11–17 Tok/Sek.', 'llama.cpp': '14–20 Tok/Sek.', 'GPT4All': '9–14 Tok/Sek.' },
-          { 'Hardware': 'Intel Core i5-8250U', 'Modell': 'SmolLM 2 1.7B Q4_K_M', 'Ollama': '10–14 Tok/Sek.', 'Jan': '9–13 Tok/Sek.', 'llama.cpp': '12–16 Tok/Sek.', 'GPT4All': '8–12 Tok/Sek.' },
-        ],
-        callouts: [
           {
-            type: 'note',
-            text: 'Apple Silicon dominiert diese Tabelle, weil die M1-Unified-Memory-Architektur GPU und CPU denselben RAM mit hoher Bandbreite teilen lässt. Auf x86-Laptops ohne dedizierte GPU lohnt sich integrierte Grafik selten wegen des Offload-Overheads — siehe iGPU-Abschnitt unten.',
+            Modell: 'Llama 3.2 1B',
+            'Ollama-Tag': 'llama3.2:1b',
+            'Dateigröße': '1,3 GB',
+            Kontextfenster: '128K',
+          },
+          {
+            Modell: 'Llama 3.2 3B',
+            'Ollama-Tag': 'llama3.2:3b',
+            'Dateigröße': '2,0 GB',
+            Kontextfenster: '128K',
+          },
+          {
+            Modell: 'Phi-4 Mini 3.8B',
+            'Ollama-Tag': 'phi4-mini',
+            'Dateigröße': '2,5 GB',
+            Kontextfenster: '128K',
+          },
+          {
+            Modell: 'SmolLM2 1.7B (Q8_0)',
+            'Ollama-Tag': 'smollm2:1.7b',
+            'Dateigröße': '1,8 GB',
+            Kontextfenster: '8K',
+          },
+          {
+            Modell: 'Qwen3.5 0.8B',
+            'Ollama-Tag': 'qwen3.5:0.8b',
+            'Dateigröße': 'ab 1,2 GB',
+            Kontextfenster: '256K',
+          },
+          {
+            Modell: 'Qwen3.5 2B',
+            'Ollama-Tag': 'qwen3.5:2b',
+            'Dateigröße': 'ab 2,7 GB',
+            Kontextfenster: '256K',
+          },
+          {
+            Modell: 'Qwen3.5 4B',
+            'Ollama-Tag': 'qwen3.5:4b',
+            'Dateigröße': 'ab 3,3 GB',
+            Kontextfenster: '256K',
+          },
+          {
+            Modell: 'Granite 4.1 3B',
+            'Ollama-Tag': 'granite4.1:3b',
+            'Dateigröße': '2,1 GB',
+            Kontextfenster: '128K',
+          },
+          {
+            Modell: 'Ministral 3 3B',
+            'Ollama-Tag': 'ministral-3:3b',
+            'Dateigröße': '3,0 GB',
+            Kontextfenster: '256K',
+          },
+          {
+            Modell: 'Gemma 4 E2B',
+            'Ollama-Tag': 'gemma4:e2b',
+            'Dateigröße': '4,6 GB',
+            Kontextfenster: '128K',
           },
         ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: 'Warum fühlt sich 8 GB RAM so eng an, und wann drosselt der Laptop?',
-        content:
-          '**Bei 8 GB RAM verbraucht das Betriebssystem bereits 2,5–3,5 GB, bevor irgendein Modell geladen wird, und lässt 4,5–5,5 GB für das Modell und seinen KV-Cache übrig.** Diese Obergrenze macht Phi-4 Mini (3,8B Q4 ≈ 2,5 GB) zum praktischen Sweet Spot und schließt jedes 7B-Modell bei jeder Quantisierung für den Dauerbetrieb aus.',
         items: [
-          '**Working Set vs. System-RAM:** Eine Modelldatei auf der Festplatte ist kleiner als ihr geladener Working Set. Phi-4 Mini Q4_K_M ist ≈ 2,5 GB auf der Festplatte, aber ≈ 3,0–3,5 GB im RAM, sobald der KV-Cache für ein 2048-Token-Kontextfenster hinzukommt. Reduzieren Sie den Kontext auf 1024 und Sie sparen ≈ 400 MB.',
-          '**Swap-Tod:** Wenn der Working Set den physischen RAM übersteigt, beginnen macOS und Linux mit dem Paging auf die SSD. Tokens-pro-Sekunde fallen um den Faktor 5–10 und der Laptop wird unresponsiv. Beobachten Sie `vm_stat` (Mac) oder `free -h` (Linux) — wenn Swap während der Inferenz steigt, wechseln Sie sofort zu einem kleineren Modell.',
-          '**Thermal Throttling auf Ultraportables:** Lüfterlose und Single-Fan-Laptops (MacBook Air M1, XPS 13, Surface Laptop Go) erreichen innerhalb von 3–5 Minuten Dauerbetrieb das thermische Limit und takten die CPU um 20–35 % herunter. Tokens/Sek. fallen entsprechend.',
-          '**Kontextlänge ist eine Speichersteuer:** Standard 4096 Kontext reserviert einen 4096-Token-KV-Cache vorab. Bei 1B-Modellen sind das 200–300 MB; bei 4B-Modellen sind es 600–900 MB. Reduzieren Sie auf 1024, sofern Sie nicht tatsächlich lange Eingaben benötigen.',
-          '**Hintergrund-Apps zählen mehr als das CPU-Modell:** Ein Chrome-Fenster mit 20 Tabs sind 1–2 GB. Slack belegt 400–600 MB. Auf 8 GB RAM ist das Schließen dieser Apps vor dem Laden eines 4B-Modells der größte verfügbare Tokens/Sek.-Gewinn.',
+          '**Ollama:** `ollama pull llama3.2:3b`, dann `ollama run llama3.2:3b`. Mit `--verbose` zeigt Ollama Zeitmessungen an.',
+          '**Jan:** Öffnen Sie den Hub und achten Sie auf die Kennzeichnung „Fits“, oder fügen Sie eine Hugging-Face-Modell-ID oder einen Link ein. Jan kann auch eine GGUF-Datei importieren.',
+          '**llama.cpp:** Übergeben Sie eine GGUF-Datei mit `-m` oder laden Sie eine von Hugging Face mit `-hf <user>/<model>`; die Quantisierung ist standardmäßig Q4_K_M.',
+          '**SmolLM2 1.7B:** Der Standard-Tag `smollm2:1.7b` ist ein Q8_0-Build mit 1,8 GB; der Q4_K_M-Build `smollm2:1.7b-instruct-q4_K_M` ist 1,1 GB groß.',
+          '**Lizenzen:** Die Hugging-Face-Modellkarten von Qwen3.5-4B, Granite 4.1 3B und Ministral 3 3B nennen Apache 2.0.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Laden Sie kein 7B-Modell auf 8 GB RAM, auch nicht bei Q2. Q2 7B sind ≈ 2,5 GB auf der Festplatte, aber Working Set plus 2048 Kontext landen bei ≈ 5,5 GB, was auf den meisten Windows-/Linux-Systemen in den Swap führt. Das Ergebnis ist ein 5–10× Geschwindigkeitsverlust und eine eingefrorene Benutzeroberfläche.',
+            text:
+              'PromptQuorum hat keines dieser Modelle auf 8-GB-Hardware nur mit CPU getestet und ihre Geschwindigkeit nicht gemessen. Die Größen stammen aus der Ollama-Bibliothek vom 26. Dezember 2026.',
           },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: 'RAM-Budget eines PCs mit 8 GB für lokale KI: Phi-4 Mini passt, ein 7B-Q4-Modell löst Swap aus',
-        imageCaption:
-          'Vergleich des 8-GB-RAM-Budgets: Phi-4 Mini 3.8B Q4 nutzt ~3 GB OS + ~3,5 GB Modell/KV-Cache und lässt ~1,5 GB frei, während ein 7B-Q4-Modell ~9 GB insgesamt benötigt — 1 GB über der 8-GB-Grenze — was Swap erzwingt und Tokens/Sek. um 5–10× senkt.',
-      },
-      bestModels: {
-        id: 'best-models',
-        title: 'Welches Modell und welche Quantisierung sollten Sie in jeder App laden?',
-        content:
-          '**Auf 8 GB RAM ohne dedizierte GPU bleiben Sie unter 4B-Parametern bei Q4_K_M oder darunter.** Q4_K_M ist die Standard-Quantisierung in 2026 — sie verliert ≈ 1 % Perplexität gegenüber FP16, passt in halben RAM und ist der Standard für die meisten GGUF-Builds auf Hugging Face. Aufgelistet pro App:',
-        items: [
-          '**Ollama:** `ollama pull phi4-mini` (Phi-4 Mini 3,8B Q4_K_M, ≈ 2,5 GB) ist die Standardempfehlung. Für maximale Geschwindigkeit `ollama pull smollm2:1.7b` (≈ 1,8 GB). Für Chat-Politur `ollama pull llama3.2:1b-instruct-q5_K_M` (≈ 0,9 GB).',
-          '**GPT4All:** Verwenden Sie den App-internen Modellbrowser → "Llama 3.2 1B Instruct Q4_0" (≈ 0,8 GB) für die leichteste Installation oder "Phi-4 Mini Q4_K_M", wenn der RAM es zulässt. GPT4All-Standards sind konservativ abgestimmt, daher läuft jeder sichtbare Eintrag — der Katalog hat sich seit dem Build v3.10.0 vom Februar 2025 jedoch nicht bewegt, neuere Modelle wie Gemma 4 E2B fehlen darin.',
-          '**Jan:** Verwenden Sie den kuratierten Katalog → "Gemma 4 E2B Instruct Q4_K_M" (≈ 4,6 GB laut Ollama-Eintrag `gemma4:e2b`; knapp auf 8 GB, daher andere Apps schließen und den Kontext kürzen) auf Apple Silicon oder "Phi-4 Mini Q4_K_M" auf x86. Jan akzeptiert auch das Einfügen einer Hugging-Face-URL für jedes GGUF.',
-          '**llama.cpp:** Laden Sie GGUF direkt von Hugging Face — `bartowski/Phi-4-mini-instruct-GGUF`, `bartowski/SmolLM2-1.7B-Instruct-GGUF` oder `bartowski/Llama-3.2-1B-Instruct-GGUF`. Ausführen mit `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`.',
-          '**Vermeiden auf 8 GB / ohne GPU:** jedes 7B-Modell bei jeder Quantisierung, jedes Modell über Q5_K_M (vernachlässigbarer Qualitätsgewinn, doppelter RAM-Aufwand) und jedes Basis-Modell — wählen Sie immer `-instruct`- oder `-chat`-Varianten für nutzbare Ausgabe.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Q4_K_M ist nicht dasselbe wie Q4_0. Q4_K_M verwendet ein intelligenteres Mixed-Precision-Schema und ist ≈ 5–10 % besser in der Qualität bei gleicher Größe. Wählen Sie Q4_K_M, wann immer beide verfügbar sind.',
-          },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: 'Welche neueren kleinen Modelle passen in 8 GB RAM?',
-        content:
-          '**Mehrere neuere kleine Modelle passen der Dateigröße nach in das 8-GB-Budget, doch PromptQuorum hat keines davon auf 8-GB-Hardware ohne GPU getestet.** Die Dateigrößen sind die Standard-Tags der Ollama-Bibliothek; rechnen Sie bei 1024 Kontext grob 0,5–1 GB für den KV-Cache dazu.',
-        items: [
-          '**Qwen3.5 (Alibaba Qwen):** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5) hat 1,2 GB, `qwen3.5:2b` 2,7 GB und `qwen3.5:4b` 3,3 GB. Alle drei führen Text- und Bildeingabe sowie ein Kontextfenster von 256K; die Hugging-Face-Modellkarte nennt Apache 2.0. Halten Sie den Kontext auf 8 GB bei 1024.',
-          '**Granite 4.1 3B (IBM):** [`granite4.1:3b`](https://ollama.com/library/granite4.1) hat 2,1 GB und ein Kontextfenster von 128K; die Hugging-Face-Modellkarte nennt Apache 2.0.',
-          '**Ministral 3 3B (Mistral AI):** [`ministral-3:3b`](https://ollama.com/library/ministral-3) hat 3,0 GB, Text- und Bildeingabe und ein Kontextfenster von 256K; die Hugging-Face-Modellkarte nennt Apache 2.0.',
-          '**Gemma 4 E2B und E4B (Google):** [`gemma4:e2b`](https://ollama.com/library/gemma4) hat bei Ollama 4,6 GB und `gemma4:e4b` 6,6 GB; E4B passt also neben dem Betriebssystem nicht in einen 8-GB-Rechner, E2B nur knapp.',
-          '**Auswahl:** Beginnen Sie mit Phi-4 Mini (2,5 GB). Probieren Sie Qwen3.5 4B (3,3 GB) oder Granite 4.1 3B (2,1 GB), wenn Sie ein neueres Modell ähnlicher Größe möchten, und Qwen3.5 0.8B (1,2 GB) auf einem 4-GB-Rechner. PromptQuorum hat die Geschwindigkeit keines dieser Modelle gemessen.',
         ],
       },
       settings: {
         id: 'settings',
-        title: 'Welche Einstellungen bringen mehr Tokens/Sek. auf Low-End-PCs?',
+        title: 'Einstellungen für schwache PCs',
         content:
-          '**Standard-Einstellungen sind auf 16 GB RAM und eine dedizierte GPU abgestimmt. Auf 8 GB CPU-only zählen zwei Stellschrauben am meisten:** Kontextlänge und Thread-Anzahl.',
+          '**Mit 8 GB RAM und ohne GPU sind Kontextlänge und Thread-Anzahl die beiden Einstellungen, die Sie zuerst prüfen sollten.** Messen Sie jede Änderung auf Ihrem eigenen PC.',
         items: [
-          '**Kontextlänge — der größte Einzelgewinn.** Reduzieren Sie von 4096 (Standard) auf 1024. In Ollama: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. In llama.cpp: `-c 1024`. RAM-Ersparnis: 400–900 MB je nach Modell. Tokens/Sek.-Gewinn: 10–20 %.',
-          '**Thread-Anzahl — physische Kerne, nicht logische.** Ältere CPUs (i5-8250U, Ryzen 5 5500U) haben 4 physische / 8 logische Kerne. Setzen Sie Threads = 4, nicht 8. In llama.cpp: `-t 4`. In Ollama: `/set parameter num_thread 4`. Hyperthreading schadet der Inferenz, weil beide Threads um dieselbe FP/SIMD-Einheit konkurrieren.',
-          '**KV-Cache-Quantisierung — auf q8_0 setzen, um den KV-RAM zu halbieren.** llama.cpp: `--cache-type-k q8_0 --cache-type-v q8_0`. RAM-Ersparnis: 150–400 MB bei 1024 Kontext, mehr bei höheren Kontexten. Qualitätsauswirkung: nicht wahrnehmbar.',
-          '**mlock auf Swap-anfälligen Systemen aus lassen.** Übergeben Sie llama.cpp kein `--mlock`. Auf 8-GB-Systemen verhindert das Sperren des Modells im RAM, dass das OS intelligente Caching-Entscheidungen trifft. Kontraintuitiv, aber konsistent schneller auf Windows 10/11 mit 8 GB.',
-          '**AVX2-Builds explizit verwenden.** Die meisten vorgefertigten llama.cpp-/Ollama-Binärdateien erkennen AVX2 / AVX-512 automatisch und wechseln zum richtigen Kernel. Wenn Sie selbst kompiliert haben, übergeben Sie `-DGGML_AVX2=ON`. AVX-512-Erkennung: `cat /proc/cpuinfo | grep avx512`. AVX-512 bringt weitere 10–15 % auf unterstützten CPUs (Ice Lake / Tiger Lake / Rocket Lake / Zen 4+).',
+          '**Kontextlänge.** Auf PCs mit weniger als 24 GiB VRAM verwendet Ollama standardmäßig 4k Tokens. Einen kleineren Wert setzen Sie mit `OLLAMA_CONTEXT_LENGTH=1024 ollama serve` oder mit dem Schieberegler in den Einstellungen der Ollama-App. In llama.cpp verwenden Sie `-c 1024`; der Standardwert 0 übernimmt die Länge aus dem Modell.',
+          '**Threads.** llama.cpp legt die Anzahl der CPU-Threads mit `-t` fest, Standardwert ist -1. Probieren Sie eine Anzahl gleich Ihren physischen Kernen und vergleichen Sie die Ergebnisse.',
+          '**KV-Cache-Typ.** llama.cpp speichert den KV-Cache standardmäßig als f16. Mit `-ctk q8_0 -ctv q8_0` wählen Sie stattdessen den Typ q8_0.',
+          '**Messen statt raten.** `ollama run <model> --verbose` zeigt nach jeder Antwort Zeitmessungen, und [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) von llama.cpp meldet die Geschwindigkeit in Tokens pro Sekunde für die gewählte Thread-Anzahl.',
+          '**Prüfen Sie den CPU-Pfad.** `ollama ps` zeigt, wie das geladene Modell auf CPU und GPU verteilt ist.',
+          '**Schließen Sie andere Programme, bevor Sie ein Modell laden.** Browser und Chat-Apps belegen Speicher, den das Modell nutzen könnte.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Stapeln Sie alle fünf Optimierungen, und die Gewinne addieren sich auf demselben Modell und derselben Hardware. Der größte Einzelgewinn ist der Kontextschnitt von 4096 → 1024, der auch die Time-to-First-Token bei einem kalten Prompt drastisch verkürzt.',
+            text:
+              'Ändern Sie jeweils nur eine Einstellung und führen Sie dieselbe Eingabe erneut aus, damit Sie sehen, welche Änderung geholfen hat.',
           },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: 'Lohnt sich integrierte Grafik für lokale KI?',
+        title: 'Integrierte Grafik: erst prüfen, dann darauf verlassen',
         content:
-          '**Auf den meisten 8-GB-RAM-Laptops lautet die Antwort nein — halten Sie die Inferenz auf der CPU.** Integrierte Grafik teilt sich den System-RAM, daher gibt das Auslagern von Schichten Ihnen keinen zusätzlichen Speicher; es fügt nur eine Offload-Overhead-Strafe hinzu. Drei nennenswerte Ausnahmen:',
+          '**Betrachten Sie integrierte Grafik als optional: Prüfen Sie, ob die App sie tatsächlich nutzt, und bleiben Sie bei der CPU, wenn nicht.** PromptQuorum hat das Auslagern auf integrierte Grafik nicht getestet.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — ja, immer.** Die Unified-Memory-Architektur bedeutet, dass die "GPU" denselben RAM mit derselben Bandbreite wie die CPU sieht. Ollama, Jan und llama.cpp nutzen alle automatisch Metal-Beschleunigung auf dem Mac, ohne Flag. Deshalb übertrifft ein M1 8 GB die meisten 8-GB-Windows-Laptops um den Faktor 2–3.',
-          '**Intel Arc iGPU (Meteor Lake / Lunar Lake / Arrow Lake) — manchmal.** Intel-Core-Ultra-Chips (Ultra 5 125H, Ultra 7 155H, Ultra 7 258V) bringen eine Arc iGPU mit, die OpenVINO und SYCL-Beschleunigung unterstützt. llama.cpp mit `-DGGML_SYCL=ON` ist 30–60 % schneller als CPU-only auf diesen Chips. Die Einrichtung ist nicht trivial.',
-          '**AMD Ryzen 7000/8000 mit Radeon 700M/800M iGPU — experimentell.** ROCm-Support auf integrierter Radeon ist 2026 partiell und heikel. CPU-only ist die sicherere Wahl, sofern Sie nicht gerne Treiber-Stacks debuggen.',
-          '**Ältere Intel UHD / Iris Plus / AMD Vega — überspringen.** Diesen iGPUs fehlen FP16-Durchsatz und Speicherbandbreite, um einen modernen AVX2-CPU-Kernel zu schlagen. Bleiben Sie auf der CPU.',
+          '**Apple Silicon:** Laut [macOS-Dokumentation](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) unterstützt Ollama auf Apple-M-Chips CPU und GPU. Jan auf einem Mac setzt Apple Silicon (M1 oder neuer) voraus.',
+          '**Intel-Macs:** Ollama unterstützt x86-Macs nur mit der CPU.',
+          '**Windows und Linux:** Die [GPU-Seite von Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) behandelt NVIDIA-Karten, AMD-Karten über ROCm und weitere GPUs über Vulkan. Suchen Sie dort Ihren genauen Chip, bevor Sie GPU-Nutzung erwarten.',
+          '**Jan:** [Die Windows-Anforderungen](https://docs.jan.ai/desktop/install/windows) nennen eine GPU-Zeile mit mindestens 6 GB VRAM für NVIDIA-, AMD- oder Intel-Arc-Karten und eine CPU mit AVX2 für den CPU-Pfad.',
+          '**So prüfen Sie es:** Laden Sie ein Modell, lesen Sie die Prozessor-Spalte von `ollama ps` und vergleichen Sie die Messwerte, die Sie mit jeder Einstellung erhalten.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Der einfachste Test, ob sich Ihre iGPU lohnt: Führen Sie dasselbe Modell 10 Generierungen lang CPU-only vs. iGPU-beschleunigt aus und vergleichen Sie Tokens/Sek. Auf Apple Silicon ist die iGPU immer schneller. Auf x86-integrierter Grafik ist die Antwort gerätespezifisch — testen statt annehmen.',
+            text:
+              'Eine integrierte GPU nutzt einen Teil des Arbeitsspeichers, sie schafft also keine zusätzliche Speicherkapazität in einem PC mit 8 GB.',
           },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'Häufige Fehler',
+        title: 'Häufige Fehler auf PCs mit 8 GB RAM ohne GPU',
         content:
-          '**Fünf Fehler, die die Leistung auf 8-GB-/Ohne-GPU-Systemen ruinieren**, mit der Lösung für jeden:',
+          '**Fünf Fehler, die Sie auf einem 8-GB-PC ohne GPU vermeiden sollten, jeweils mit Lösung:**',
         items: [
-          '**Fehler 1: Ein 7B-Modell laden, "weil Q4 auf die Festplatte passt".** Die Festplattendatei ist kleiner als der geladene Working Set. 7B Q4 ≈ 4,4 GB auf der Festplatte, ≈ 5,5–6,5 GB im RAM mit 2048 Kontext, was die 8-GB-Grenze überschreitet und Swap auslöst. **Lösung:** Bleiben Sie bei 4B oder darunter. Phi-4 Mini Q4_K_M ist das qualitativ hochwertigste Modell, das konsistent passt.',
-          '**Fehler 2: Das Kontextfenster auf 4096 belassen.** Standard 4096 reserviert einen KV-Cache, der zusätzlich 400–900 MB belegt. **Lösung:** Setzen Sie den Kontext auf 1024, sofern Sie nicht tatsächlich lange Eingaben benötigen. `OLLAMA_CONTEXT_LENGTH=1024` (Ollama), `-c 1024` (llama.cpp).',
-          '**Fehler 3: Mit Chrome, Slack und Spotify offen ausführen.** Jedes davon belegt 0,5–2 GB. Auf 8 GB RAM haben Sie nach dem OS ≈ 5 GB. Hintergrund-Apps drücken Sie in den Swap, bevor das Modell überhaupt lädt. **Lösung:** Schließen Sie alles außer der KI-App und einem Notiz-Fenster vor der Inferenz.',
-          '**Fehler 4: Q8_0 "für Qualität" wählen.** Auf 1B–4B-Modellen liegt der Qualitätsunterschied zwischen Q4_K_M und Q8_0 unter der menschlich wahrnehmbaren Schwelle für Chat-Nutzung, aber Q8 verdoppelt den RAM-Aufwand und halbiert die Tokens/Sek. **Lösung:** Bleiben Sie bei Q4_K_M, sofern Sie keinen messbaren Benchmark haben, der zeigt, dass Q8 Ihrer Aufgabe hilft.',
-          '**Fehler 5: Annehmen, dass ein Raspberry Pi 4 ausreicht.** 4 GB RAM und ein 1,5-GHz-Cortex-A72 können TinyLlama 1B technisch bei 1–3 Tok/Sek. ausführen, aber das Erlebnis ist für Chat unbrauchbar. **Lösung:** Raspberry Pi 5 mit 8 GB RAM ist die realistische ARM-SBC-Untergrenze — und selbst dort ist ein 8-GB-x86-Laptop schneller.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Alle fünf Fehler haben dieselbe Wurzel: die Annahme, dass Desktop-Einstellungen für einen eingeschränkten Laptop gelten. Jeder Standard (Kontext 4096, Q8-Qualität, alle Threads) ist auf eine Maschine mit 16–32 GB RAM und einer dedizierten GPU abgestimmt. Auf 8 GB CPU-only müssen Sie die Standards aktiv überschreiben. Betrachten Sie den Einstellungen-Abschnitt in dieser Anleitung als das "Low-End-PC-Preset" — wenden Sie alle fünf Optimierungen vor Ihrem ersten Lauf an.',
-          },
+          '**Ein Modell laden, dessen Datei Ihren RAM fast füllt.** Die Datei ist nur ein Teil dessen, was ein laufendes Modell braucht. **Lösung:** Vergleichen Sie die Dateigröße mit Ihrem RAM, achten Sie auf Jans „Fits“-Kennzeichnung und prüfen Sie nach dem Laden `ollama ps`.',
+          '**Die Kontextlänge auf dem Standard belassen.** Ollama startet auf PCs mit weniger als 24 GiB VRAM mit 4k Tokens. **Lösung:** Senken Sie sie mit `OLLAMA_CONTEXT_LENGTH` oder in llama.cpp mit `-c`, wenn Sie keine langen Eingaben brauchen.',
+          '**Viele Programme gleichzeitig laufen lassen.** Browser-Tabs und Chat-Apps konkurrieren mit dem Modell um Speicher. **Lösung:** Schließen Sie sie, bevor Sie ein Modell laden.',
+          '**Standardmäßig Q8_0 oder FP16 herunterladen.** Phi-4 Mini ist mit Q4_K_M 2,5 GB groß und mit Q8_0 4,1 GB. **Lösung:** Beginnen Sie mit dem kleineren Build und steigen Sie nur auf, wenn die Antworten für Ihre Aufgabe nicht reichen.',
+          '**Einem Geschwindigkeitswert von einem anderen PC vertrauen.** CPU, Speicher und Modell verändern das Ergebnis. PromptQuorum hat diese Apps nicht auf 8-GB-Hardware getestet. **Lösung:** Messen Sie Ihren eigenen PC mit `--verbose` oder `llama-bench`.',
         ],
       },
       faq: {
@@ -844,124 +1040,185 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           {
+            q: 'Welche lokale KI läuft auf einem PC mit 8 GB RAM ohne GPU?',
+            a:
+              'Jan und Ollama sind die beiden für den Einstieg. Jan nennt 8 GB RAM als Windows-Minimum und ist die Wahl ohne Terminal. Ollama nennt kein festes RAM-Minimum und arbeitet im Terminal. Kombinieren Sie beide mit einem Modell von etwa 3B Parametern oder weniger, etwa Llama 3.2 3B mit 2,0 GB in der Ollama-Bibliothek. llama.cpp und llamafile sind Kommandozeilen-Optionen, und GPT4All hat seit dem 27. Mai 2025 kein Update erhalten.',
+          },
+          {
+            q: 'Kann ich lokale KI ohne GPU ausführen?',
+            a:
+              'Ja. Ollama, Jan, llama.cpp, GPT4All und llamafile können alle auf der CPU laufen. Verwenden Sie ein kleines Modell und prüfen Sie mit `ollama ps`, dass es im Systemspeicher geladen ist (100% CPU). Jan braucht unter Windows eine CPU mit AVX2. PromptQuorum hat die reine CPU-Geschwindigkeit nicht getestet, messen Sie also Ihren eigenen PC mit `--verbose` oder `llama-bench`.',
+          },
+          {
+            q: 'Wie viel RAM brauche ich für lokale KI?',
+            a:
+              'Das hängt vom Modell ab. Die Hersteller nennen: Jan 8 GB unter Windows, GPT4All 16 GB (8 GB für 3B-Modelle) und GreenCube 8 GB. Ollama und llama.cpp nennen kein festes Minimum. Eine Modelldatei wie Phi-4 Mini (2,5 GB) muss neben Ihrem Betriebssystem in den RAM passen, und eine längere Kontextlänge braucht mehr Speicher.',
+          },
+          {
             q: 'Kann ich lokale KI auf 4 GB RAM ausführen?',
-            a: 'Ja, aber nur mit Sub-2B-Modellen wie Llama 3.2 1B Q4_0 (≈ 0,8 GB auf der Festplatte) oder SmolLM 2 360M (≈ 0,25 GB auf der Festplatte). Die [Systemanforderungen](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) von GPT4All nennen 16 GB RAM (8 GB für 3B-Modelle) als Minimum, 4 GB liegen also unter dem offiziell Unterstützten; llama.cpp läuft mit Sub-2B-Modellen in 4 GB, wird aber als Kommandozeilen-Binary ohne Installer-Minimum ausgeliefert. Erwarten Sie 3–8 Tok/Sek. auf einer modernen CPU und merklich trägeres UI-Verhalten, weil das OS fast keinen Spielraum hat.',
+            a:
+              'Keine der obigen Apps nennt 4 GB als unterstützte Ausstattung: Jan, GPT4All und GreenCube nennen 8 GB als niedrigsten Wert. Ollama und llama.cpp nennen kein Minimum, und die kleinsten Modelle in der Tabelle sind Qwen3.5 0.8B (ab 1,2 GB) und Llama 3.2 1B (1,3 GB). PromptQuorum hat kein Modell auf 4 GB getestet, rechnen Sie also mit Problemen.',
           },
           {
-            q: 'Funktioniert eine alte Intel-CPU für lokale KI?',
-            a: 'Alles mit AVX2 (Haswell, 2013, oder neuer) funktioniert in 2026. Die praktische Untergrenze ist eine Intel Core i5-8250U oder ein älterer Ryzen 5 2500U, wo Phi-4 Mini Q4 bei 4–6 Tok/Sek. läuft. CPUs ohne AVX2 (vor 2013, Intel, Original-AMD-Bulldozer) laden zwar, laufen aber bei 1–2 Tok/Sek., was für Chat unbrauchbar ist.',
+            q: 'Funktioniert eine alte Intel- oder AMD-CPU für lokale KI?',
+            a:
+              'Das hängt von AVX2 ab. Jan braucht unter Windows eine x64-CPU mit AVX2, also Intel Haswell (2013) oder neuer oder AMD Excavator (2015) oder neuer. [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) nennt Intel-Celeron- und Pentium-Modelle als Ausnahmen, die AVX2 erst ab Tiger Lake (2020) erhielten; prüfen Sie also Ihr genaues Modell. GPT4All nennt Intel Core i3-2100, Pentium 7505, Celeron 6305 und AMD FX-4100 als Mindest-CPUs. PromptQuorum hat alte CPUs nicht getestet.',
           },
           {
-            q: 'Beschädigt lokale KI meinen Laptop?',
-            a: 'Nein. Lokale Inferenz ist ein normaler User-Space-Prozess — sie kann keine Hardware beschädigen. Das Worst-Case-Szenario ist, dass der Laptop heiß wird (90–100 °C auf Ultraportables) und drosselt, wovor die Firmware automatisch schützt. Um dies zu vermeiden, verwenden Sie ein Kühlpad bei längeren Sitzungen, halten Sie den Raum unter 25 °C, und stoppen Sie die Inferenz, wenn das Gehäuse unangenehm zu berühren ist.',
-          },
-          {
-            q: 'Reicht integrierte Grafik aus?',
-            a: 'Auf Apple Silicon (M1+) ist sie mehr als ausreichend — Unified Memory macht die iGPU effektiv zu einer Low-End-Diskret-GPU. Auf Intel Core Ultra (Meteor Lake / Arrow Lake) kann sie 30–60 % zusätzliche Geschwindigkeit bringen, wenn Sie SYCL einrichten. Auf älteren Intel UHD / Iris Plus / AMD Vega ist integrierte Grafik langsamer als die CPU und nicht der Mühe wert.',
-          },
-          {
-            q: 'Welches Modell ist am schnellsten auf reiner CPU?',
-            a: 'Llama 3.2 1B Q4_0 und SmolLM 2 1.7B Q4_K_M sind die schnellsten nutzbaren Modelle. Llama 3.2 1B erreicht 25–50 Tok/Sek. auf Apple M1 und 12–25 Tok/Sek. auf einer modernen Ryzen-/Intel-CPU. SmolLM 2 ist ähnlich schnell mit etwas polierterem Schreibstil. Alles über 4B-Parametern fühlt sich auf CPU-only-Systemen wahrscheinlich nicht schnell an.',
-          },
-          {
-            q: 'Hilft mehr RAM mehr als ein CPU-Upgrade?',
-            a: 'Auf 8-GB-Systemen ist der Wechsel zu 16 GB das größte praktische Upgrade, weil es 7B–8B-Modelle wie Granite 4.1 8B Q4 und Qwen3 8B Q4 freischaltet. CPU-Upgrades bringen 20–50 % mehr Tokens/Sek.; das RAM-Upgrade bringt 2–4× Qualität (Sprung von 1B–4B auf 7B–8B). Wenn Sie nur eines tun können, fügen Sie RAM hinzu.',
-          },
-          {
-            q: 'Kann ich lokale KI auf einem Chromebook ausführen?',
-            a: 'Nur wenn der Linux-Dev-Modus (Crostini) verfügbar ist. Die vier Apps in dieser Anleitung laufen alle im Linux-Container — llama.cpp aus dem Quellcode kompiliert ist auf ARM-Chromebooks am zuverlässigsten, während x86-Chromebooks (Intel-basiert) mit Ollama oder GPT4All funktionieren. Die Leistung entspricht der zugrunde liegenden CPU; ein Intel-Core-i3-/i5-Chromebook verhält sich wie der entsprechende Windows-Laptop.',
+            q: 'Reicht integrierte Grafik für lokale KI?',
+            a:
+              'Betrachten Sie sie als optional. Ollama unterstützt Apple-M-GPUs unter macOS und nennt NVIDIA-, AMD- (ROCm) und Vulkan-GPUs unter Windows und Linux; Jan nennt mindestens 6 GB VRAM für NVIDIA-, AMD- oder Intel-Arc-Karten. Suchen Sie Ihren Chip in der [Ollama-GPU-Dokumentation](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx), prüfen Sie mit `ollama ps`, welcher Prozessor das Modell ausführt, und bleiben Sie bei der CPU, wenn die GPU nicht genutzt wird.',
           },
           {
             q: 'Funktioniert Windows 10 noch für lokale KI in 2026?',
-            a: 'Ja. Alle vier Apps unterstützen Windows 10 22H2. Ollama, Jan und GPT4All liefern signierte Windows-Installer; llama.cpp liefert vorgefertigte Windows-Binärdateien in seinen GitHub-Releases. Beachten Sie, dass der GPT4All-Installer, den Sie heute herunterladen, weiterhin der Build v3.10.0 vom Februar 2025 ist — bevorzugen Sie daher Ollama oder Jan für ein Gerät, das Sie länger nutzen wollen. Das Ende des Windows-10-Mainstream-Supports im Oktober 2025 verhindert die Installation nicht, und das Verbraucherprogramm [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) von Microsoft versorgt angemeldete PCs bis Oktober 2027; planen Sie für danach ein Linux-Dual-Boot oder Windows 11 ein.',
+            a:
+              'Ja. Ollama braucht Windows 10 22H2 oder neuer (Home oder Pro), und Jan braucht Windows 10 oder neuer. Microsoft hat den Support für Windows 10 am 14. Oktober 2025 beendet, und das Programm für [erweiterte Sicherheitsupdates](https://www.microsoft.com/en-us/windows/extended-security-updates) für angemeldete Privat-PCs endet am 12. Oktober 2027; planen Sie also später ein Upgrade oder eine Linux-Installation.',
           },
           {
-            q: 'Was ist der günstigste Laptop, der lokale KI gut ausführt?',
-            a: 'Ein gebrauchtes 2021–2022 ThinkPad T14 oder Dell Latitude 5430 mit 16 GB RAM und einem Ryzen 5 5500U oder Intel i5-1235U kostet 350–450 € in 2026 und läuft Phi-4 Mini Q4 bei 8–14 Tok/Sek. Noch günstiger: jedes 8-GB-Apple-M1-MacBook-Air zu 450–550 € gebraucht, das die meisten x86-Laptops bei Tokens/Sek. dank Unified Memory schlägt.',
-          },
-          {
-            q: 'Ist GPT4All 2026 noch bedenkenlos installierbar?',
-            a: 'Es installiert und läuft weiterhin, aber das jüngste Release ist v3.10.0 vom 25. Februar 2025 — also rund 21 Monate ohne neuen Build, der letzte Code-Push stammt vom 27. Mai 2025. Praktisch bedeutet das: keine neuen Modellarchitekturen im mitgelieferten Katalog und keine Sicherheitspatches für die App selbst, was auf einem Firmengerät stärker wiegt als auf einem privaten. Betrachten Sie es als möglicherweise nicht mehr gepflegt und nutzen Sie es nur, wenn sein einziger verbliebener Vorteil greift — ein gesperrter Laptop, auf dem Sie nichts mit Admin-Rechten installieren können — und ansonsten Jan.',
+            q: 'Sollte ich GPT4All 2026 noch installieren?',
+            a:
+              'Es lässt sich installieren, aber die neueste Version ist [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) vom 25. Februar 2025, und der letzte Code-Push war am 27. Mai 2025. Ein Projekt ohne neue Versionen erhält keine Korrekturen vom Hersteller; betrachten Sie GPT4All daher als möglicherweise nicht mehr gepflegt und bevorzugen Sie Jan oder Ollama auf einem PC, den Sie weiter nutzen wollen.',
           },
           {
             q: 'Läuft lokale KI auf einem Intel-Mac mit 8 GB RAM?',
-            a: 'Ja, allerdings nur auf der CPU. Laut den offiziellen [Ollama-Systemanforderungen für macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) wird macOS Sonoma (14) oder neuer vorausgesetzt, auf Apple-M-Chips (CPU und GPU) oder x86 (nur CPU); ein Intel-Mac mit macOS 13 oder älter kann die aktuelle Ollama-App daher nicht ausführen. [Jan](https://jan.ai) liefert einen universellen macOS-Build, und [llama.cpp](https://github.com/ggml-org/llama.cpp) lässt sich auf jedem Intel-Mac kompilieren. Rechnen Sie mit Geschwindigkeiten nahe den Intel-Laptop-Zeilen der Benchmark-Tabelle, nicht den Apple-M1-Zeilen — bleiben Sie bei Modellen von 1,7B bis 3,8B wie SmolLM 2 1.7B Q4_K_M oder Phi-4 Mini Q4_K_M.',
+            a:
+              'Ja, mit Ollama nur auf der CPU: Die [macOS-Anforderungen](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) nennen macOS Sonoma (14) oder neuer auf Apple-M-Chips oder x86 (nur CPU). Jan unterstützt keine Intel-Macs mehr. llama.cpp lässt sich ebenfalls auf einem Mac bauen. PromptQuorum hat Geschwindigkeiten auf Intel-Macs nicht getestet.',
           },
           {
-            q: 'Kann ein älterer Core-i3-, Celeron- oder Pentium-Laptop lokale KI ausführen?',
-            a: 'Manchmal. Entscheidend ist der CPU-Befehlssatz, nicht der Markenname: Intel-Core-i3-Chips ab 2013 (Haswell) beherrschen AVX2, die erste Core-i3-Generation, Ivy-Bridge-Modelle wie der i3-3110M sowie Atom-basierte Celeron-/Pentium-N-Chips (Gemini Lake, Jasper Lake wie der N6000) dagegen nicht. Prüfen Sie Ihr genaues Modell vor der Installation auf Intel ARK. Mit AVX2 und 8 GB RAM sind SmolLM 2 1.7B Q4_K_M oder Llama 3.2 1B Q4_K_M die realistische Obergrenze. Ohne AVX2 läuft llama.cpp zwar noch, aber meist zu langsam für Chat.',
+            q: 'Welche Ollama-Einstellung ändert die Kontextlänge?',
+            a:
+              'Setzen Sie `OLLAMA_CONTEXT_LENGTH`, wenn Sie den Server starten, zum Beispiel `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, wie in der [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) beschrieben. Die Ollama-App hat außerdem einen Schieberegler für die Kontextlänge in den Einstellungen. Auf PCs mit weniger als 24 GiB VRAM beträgt der Standard 4k Tokens.',
           },
           {
-            q: 'Kann ich einen Raspberry Pi für lokale KI verwenden?',
-            a: 'Ein Raspberry Pi 5 mit 8 GB RAM läuft Llama 3.2 1B Q4 bei 4–7 Tok/Sek. — nutzbar, aber langsam. Ein Pi 4 4 GB ist bei rund 2 Tok/Sek. auf TinyLlama 1B begrenzt. Für echte Chat-Nutzung ist ein 8-GB-x86-Laptop oder ein M1 MacBook Air schneller, gebraucht günstiger und einfacher einzurichten. Pi macht nur Sinn für Embedded-, Edge- oder Always-On-Workloads.',
+            q: 'Welche kleinen Modelle passen auf einen 8-GB-PC ohne GPU?',
+            a:
+              'Nach Dateigröße in der [Ollama-Bibliothek](https://ollama.com/library): Llama 3.2 1B (1,3 GB), Llama 3.2 3B (2,0 GB), Granite 4.1 3B (2,1 GB), Phi-4 Mini (2,5 GB), Ministral 3 3B (3,0 GB) und Qwen3.5 4B (ab 3,3 GB). Gemma 4 E2B ist 4,6 GB groß, was knapp ist. PromptQuorum hat sie nicht auf 8-GB-Hardware nur mit CPU getestet, beginnen Sie also mit einem und messen Sie.',
           },
           {
-            q: 'Muss ich bei der Verwendung lokaler KI-Apps die DSGVO beachten?',
-            a: 'Bei rein lokaler Inferenz auf Ihrem Gerät verlassen die verarbeiteten Daten Ihren Endpunkt bei korrekter Konfiguration in der Regel nicht (Telemetrie- und Update-Einstellungen der jeweiligen App prüfen) — das kann Fragen zu Datenresidenz und Auftragsverarbeitung (Art. 28 DSGVO) vereinfachen, weil kein Cloud-Anbieter als Auftragsverarbeiter beteiligt ist. Ob Ihr konkreter Einsatz die DSGVO erfüllt, hängt von Ihrem Gesamtsetup ab und ist keine Rechtsberatung — klären Sie das mit Ihrer Datenschutzbeauftragten oder einer Anwältin. Beachten Sie für den geschäftlichen Einsatz dennoch die BSI-Grundschutz-Kataloge für die Konfiguration der Endgeräte (Festplattenverschlüsselung, Zugriffskontrolle, Update-Management). Wenn Sie sensible Kategorien (Art. 9 DSGVO — Gesundheit, Religion, etc.) verarbeiten, dokumentieren Sie die Verarbeitung im Verzeichnis von Verarbeitungstätigkeiten und führen Sie ggf. eine Datenschutz-Folgenabschätzung durch — die lokale Verarbeitung reduziert das Risiko, ersetzt aber nicht die Dokumentationspflicht.',
+            q: 'Kann ich ein Chromebook oder einen Raspberry Pi für lokale KI nutzen?',
+            a:
+              'Chromebooks mit Googles [Linux-Entwicklungsumgebung](https://support.google.com/chromebook/answer/9145439) können Linux-Tools grundsätzlich ausführen, aber PromptQuorum hat lokale KI auf einem Chromebook nicht getestet. Für den Raspberry Pi siehe die [besten lokalen KI-Apps für den Raspberry Pi](/de/power-local-llm/best-local-ai-apps-for-raspberry-pi).',
           },
-          {
-            q: 'Sind lokale KI-Apps für den deutschen Mittelstand geeignet?',
-            a: 'Das kann sein — besonders dort, wo Cloud-KI an Compliance-Hürden scheitert. Mittelständische Unternehmen in Maschinenbau, Steuerkanzleien, Arztpraxen und Anwaltskanzleien prüfen lokale Modelle, weil Mandanten-, Patienten- und Konstruktionsdaten dabei auf dem eigenen Gerät bleiben können; ob eine konkrete Verarbeitung DSGVO-konform ist, muss im Einzelfall geprüft werden. Beispielkonfiguration für Mittelstand-IT: Ollama oder GPT4All auf einem dedizierten Workstation-PC (16 GB RAM minimum für 7B-Modelle; 32 GB für 13B), BSI-konformer Festplattenverschlüsselung (BitLocker oder LUKS), und einem internen Netzwerksegment ohne Internetzugang während der Inferenz. Für Teams ab 5 Personen lohnt sich die Investition in ein zentrales Ollama-Server-Setup mit Open WebUI als Browser-Frontend.',
-          },
-          { q: 'Welche Ollama-Umgebungsvariablen steuern Kontextlänge und Threads?', a: 'Die Kontextlänge wird mit `OLLAMA_CONTEXT_LENGTH` gesetzt, zum Beispiel `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, wie in den [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) beschrieben. Diese FAQ dokumentiert keine Variablen `OLLAMA_NUM_CTX` oder `OLLAMA_NUM_THREAD`. Die Thread-Zahl setzen Sie pro Sitzung mit `/set parameter num_thread 4` in `ollama run` oder mit `"num_thread": 4` in den API-Optionen.' },
-          { q: 'Welche neueren kleinen Modelle laufen auf einem 8-GB-PC ohne GPU?', a: 'Der Dateigröße nach passen Qwen3.5 0.8B/2B/4B (1,2/2,7/3,3 GB), Granite 4.1 3B (2,1 GB) und Ministral 3 3B (3,0 GB) neben das Betriebssystem, gemäß den Größen in der [Ollama-Bibliothek](https://ollama.com/library). Gemma 4 E2B hat 4,6 GB und ist knapp. PromptQuorum hat diese Modelle nicht auf 8-GB-Hardware ohne GPU getestet; beginnen Sie daher mit Phi-4 Mini und vergleichen Sie.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Weiterführende Lektüre',
         items: [
+          '[Beste lokale KI-Apps für Windows](/de/power-local-llm/best-local-ai-apps-for-windows) — die passende App für jede Aufgabe auf einem Windows-PC.',
+          '[Beste lokale KI-Apps für Linux](/de/power-local-llm/best-local-ai-apps-for-linux) — wie sich jede App auf einem Linux-Desktop installieren lässt.',
+          '[Beste lokale KI-Apps für den Raspberry Pi](/de/power-local-llm/best-local-ai-apps-for-raspberry-pi) — wenn Ihr schwacher Rechner ein Einplatinencomputer ist.',
+          '[Beste lokale KI-Apps ohne Kosten](/de/power-local-llm/best-free-open-source-local-ai-apps) — Apps, die Sie nutzen können, ohne zu bezahlen.',
+          '[Bestes CPU-only-LLM lokal](/de/local-llms/best-cpu-only-llm) — modellorientierte Liste für PCs ohne Grafikkarte.',
           '[Einfachste lokale KI-App pro Betriebssystem: Windows-, Mac-, Linux-Empfehlungen](/de/power-local-llm/easiest-local-ai-app-windows-mac-linux) — viele Low-End-PC-Nutzer sind auf älterem Windows; dieser Leitfaden wählt eine App pro OS.',
-          '[Beste lokale LLM-Apps für Android in 2026](/de/power-local-llm/best-local-llm-apps-android) — natürliche Alternative für Low-End-Nutzer mit einem aktuellen Android-Smartphone.',
+          '[Beste lokale LLM-Apps für Android](/de/power-local-llm/best-local-llm-apps-android) — natürliche Alternative für Low-End-Nutzer mit einem aktuellen Android-Smartphone.',
           '[Zapier durch lokale KI-Agenten ersetzen](/de/power-local-llm/replace-zapier-with-local-ai-agents) — praktische Workflow-Automatisierung für Budget-Nutzer auf derselben Hardware.',
-          '[LM Studio vs Jan vs GPT4All: Welche lokale KI-App gewinnt 2026](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Direktvergleich, falls Sie auch LM Studio in Erwägung ziehen.',
+          '[LM Studio vs Jan vs GPT4All: Welche lokale KI-App gewinnt](/de/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — Direktvergleich, falls Sie auch LM Studio in Erwägung ziehen.',
           '[Beste Budget-GPUs für lokale LLMs](/de/local-llms/best-budget-gpus-local-llm) — wenn Sie bereit sind, das CPU-only-Territorium zu verlassen.',
           '[Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide) — vollständige Hardware-Autorität inklusive RAM-, CPU- und GPU-Trade-offs.',
           '[Power Local LLM Hub](/de/power-local-llm) — vollständige Leitfadenbibliothek für den Cluster.',
-          '[Die besten Laptops für lokale LLMs: Kaufberatung 2026](/de/power-local-llm/best-laptop-for-local-llm) -- tragbare Alternative zum Desktop-Setup für lokale LLMs',
+          '[Die besten Laptops für lokale LLMs: Kaufberatung](/de/power-local-llm/best-laptop-for-local-llm) -- tragbare Alternative zum Desktop-Setup für lokale LLMs',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': 'Beste lokale KI-Apps für leistungsschwache PCs in 2026 (8 GB RAM, ohne GPU)',
-      'description':
-        'Ollama, Jan, llama.cpp und GPT4All im Vergleich auf 8-GB-RAM-Laptops mit integrierter Grafik. Von der Community gemeldete Tokens/Sek., Speicherdruck, exakte Einstellungen.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-      'publisher': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
-        'url': 'https://www.promptquorum.com',
-        'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' },
+      url:
+        'https://www.promptquorum.com/de/power-local-llm/best-local-ai-app-low-end-pc',
+      headline:
+        'Beste lokale KI für leistungsschwache PCs: 8 GB RAM und ohne GPU (2026)',
+      description:
+        'Welche lokalen KI-Apps und Modelle auf einem PC mit 8 GB RAM ohne GPU laufen: Ollama, Jan, llama.cpp, GPT4All und llamafile, mit Dateigrößen, Installationswegen und CPU-Einstellungen aus den Herstellerdokumenten.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan (lokale KI-App)' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'Lokales LLM auf leistungsschwachem PC' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan (lokale KI-App)',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Lokales LLM auf leistungsschwachem PC',
+        },
       ],
-      'speakable': {
+      speakable: {
         '@type': 'SpeakableSpecification',
-        'cssSelector': ['.article-intro', '.key-takeaways'],
+        cssSelector: ['.article-intro', '.key-takeaways'],
       },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': 'Beste lokale KI-Apps für 8-GB-RAM-Laptops ohne GPU in 2026',
-      'numberOfItems': 4,
-      'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': 'Schlankste CPU-Laufzeit; Mindestens 6 GB RAM; harmoniert am besten mit Phi-4 Mini Q4_K_M bei 4–14 Tokens pro Sekunde auf 8 GB CPU-only.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'Open-Source-GUI (Apache 2.0); Mindestens 8 GB RAM für 3B-Modelle; harmoniert am besten mit Gemma 4 E2B Q4_K_M bei 3–11 Tokens pro Sekunde; leichteste GUI auf Apple Silicon 8 GB.' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': 'Bare-Metal-Geschwindigkeit, fertige Binärdateien verfügbar; Mindestens 4 GB RAM; harmoniert am besten mit SmolLM 2 1.7B Q4_K_M bei 5–18 Tokens pro Sekunde; am schnellsten auf identischer Hardware.' },
-        { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': 'One-Click-Installer, keine Admin-Rechte nötig; harmoniert am besten mit Llama 3.2 1B Q4_0 bei 3–10 Tokens pro Sekunde; letztes Release v3.10.0, Februar 2025; kein Update seit 27. Mai 2025.' },
+      name: 'Lokale KI-Apps für PCs mit 8 GB RAM ohne GPU',
+      numberOfItems: 5,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'Terminal und Desktop-App für Windows, macOS und Linux; kein festes RAM-Minimum; läuft auf der CPU; MIT-Lizenz.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Jan',
+          description:
+            'Open-Source-Desktop-App; mindestens 8 GB RAM unter Windows; braucht eine CPU mit AVX2; kennzeichnet jedes Modell mit Fits, May be slow oder Won\'t fit.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'llama.cpp',
+          description:
+            'Kommandozeilen-Engine mit fertigen Binärdateien und CPU-Builds; die Modelldatei bestimmt den RAM-Bedarf; MIT-Lizenz.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            'Desktop-App mit 8 GB RAM für 3B-Modelle; letzte Version v3.10.0 (25. Februar 2025) und kein Update seit 27. Mai 2025, daher möglicherweise nicht mehr gepflegt.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description:
+            'Ein-Datei-Runner ohne Installation, läuft auf den meisten CPU-Architekturen; unter Windows laufen nur ausführbare Dateien unter 4 GB.',
+        },
       ],
     },
     breadcrumbSchema: {
@@ -978,288 +1235,596 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'Meilleures applications d\'IA locale pour PC modestes en 2026 (8 Go RAM, sans GPU)',
-    seoTitle: 'Meilleure IA locale sur PC modeste : 8 Go, sans GPU (2026)',
+    title: 'Meilleure IA locale pour PC modeste : 8 Go de RAM et sans GPU (2026)',
+    seoTitle: 'IA locale sur PC modeste : 8 Go de RAM, sans GPU (2026)',
     metaDescription:
-      'Ollama, Jan, llama.cpp et GPT4All comparés sur PC 8 Go RAM sans carte graphique : tokens/s rapportés par la communauté, meilleur modèle, réglages CPU.',
+      'IA locale sur un PC modeste : applications et modèles pour 8 Go de RAM, fonctionnement sans GPU, installation, tailles de fichiers et réglages CPU.',
     twitterDescription:
-      '4 apps d\'IA locale comparées pour portables 8 Go RAM sans GPU. Tokens/s rapportés par la communauté, réglages exacts, verdicts honnêtes.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
-    current_hardware_mentioned: ['Intel UHD 620', 'Intel Iris Xe', 'AMD Ryzen 5 5500U', 'Apple M1 8GB', 'Intel Core i5-8250U'],
-    audience: 'Propriétaires de portables de 4 à 7 ans avec 8 Go de RAM et sans GPU dédié, choisissant leur première application d\'IA locale.',
-    readTime: '11 min de lecture',
+      'IA locale avec 8 Go de RAM et sans GPU : quelles applications fonctionnent, quels modèles tiennent et quels réglages aident, vérifiés dans les docs des éditeurs.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
+    current_hardware_mentioned: [
+      '8 Go de RAM, sans GPU dédié',
+      'CPU avec AVX2 (Intel Haswell ou plus récent, AMD Excavator ou plus récent)',
+      'Mac Intel (x86, macOS 14+)',
+      'Mac Apple Silicon (M1 ou plus récent)',
+    ],
+    audience:
+      'Propriétaires de PC anciens ou d\'entrée de gamme avec 8 Go de RAM et sans GPU dédié qui choisissent leur première application d\'IA locale.',
+    readTime: '14 min de lecture',
     educationalLevel: 'Beginner',
     primaryTerm: 'IA locale sur PC modeste',
-    targetKeywords: ['ia locale 8go ram', 'meilleur llm local pc modeste', 'ia locale sans gpu', 'llm local cpu seul 2026', 'ia locale ancien portable'],
+    targetKeywords: [
+      'ia locale pc',
+      'ia locale sans gpu',
+      'ia locale 8 go ram',
+      'meilleur ia local',
+      'ia locale pc modeste',
+    ],
+    intro:
+      'Pour d\'autres configurations, voyez les meilleures applications d\'IA locale pour [Windows](/fr/power-local-llm/best-local-ai-apps-for-windows), [Linux](/fr/power-local-llm/best-local-ai-apps-for-linux), [Raspberry Pi](/fr/power-local-llm/best-local-ai-apps-for-raspberry-pi) et [des applications utilisables sans payer](/fr/power-local-llm/best-free-open-source-local-ai-apps).',
     leadAnswerBlock:
-      '**Sur un portable 8 Go RAM sans GPU dédié, quatre applications fonctionnent bien : Ollama, Jan, llama.cpp et GPT4All. Associez-en une à Phi-4 Mini Q4 (meilleur équilibre), SmolLM 2 1.7B Q4 (plus rapide) ou Llama 3.2 1B Q4_0 (sensation GUI la plus fluide) et restez sous 6 Go d\'empreinte mémoire. Préférez Jan si vous voulez une interface graphique maintenue.** **Avertissement : GPT4All n\'a reçu aucune mise à jour depuis le 27 mai 2025 (dernière version v3.10.0, 25 février 2025) et n\'est peut-être plus maintenu — vérifiez avant de vous y fier.**',
+      '**Avec 8 Go de RAM sans GPU, installez Jan pour cliquer ou Ollama pour le terminal, avec un modèle d\'environ 3 milliards de paramètres ou moins. [GPT4All](https://github.com/nomic-ai/gpt4all) n\'est plus mis à jour depuis le 27 mai 2025 et n\'est peut-être plus maintenu : vérifiez avant de vous y fier.**',
     quickAnswerTop: {
       fr: {
-        question: 'Quelle application d\'IA locale fonctionne le mieux sur un portable 8 Go RAM sans GPU ?',
+        question: 'Quelle IA locale fonctionne avec 8 Go de RAM sans GPU ?',
         answer:
-          'Choisissez Ollama si vous êtes à l\'aise avec le terminal — c\'est le runtime le plus léger et il s\'associe proprement à Phi-4 Mini Q4 à 4–8 t/s sur les anciens CPU Intel et 8–14 t/s sur du matériel de classe Ryzen 5000 / Intel 12e gén. Choisissez Jan pour une interface graphique propre sans ligne de commande — Apache 2.0, activement publiée, et la meilleure option sans terminal. Choisissez llama.cpp directement pour le débit maximum en tokens/seconde, avec un outil en ligne de commande. Ne choisissez GPT4All que pour un seul cas : un portable verrouillé sans droits admin — sa dernière version est la v3.10.0 de février 2025 et son dernier commit date du 27 mai 2025.',
+          'Jan et Ollama fonctionnent tous deux avec le seul processeur. Jan est le choix à cliquer et indique 8 Go de RAM comme minimum sous Windows ; Ollama se pilote au terminal et ne donne aucun minimum fixe. Choisissez un modèle d\'environ 3 milliards de paramètres ou moins, comme Llama 3.2 3B (2,0 Go).',
         bullets: [
-          'Ollama — runtime CPU le plus léger, terminal, s\'associe au mieux à Phi-4 Mini',
-          'Jan — interface graphique complète, open source (Apache 2.0), natif Apple Silicon, choix le plus léger sur Mac 8 Go',
-          'llama.cpp — vitesse au plus près du métal, ligne de commande, s\'associe au mieux à SmolLM 2 / Gemma 4 E2B',
-          'GPT4All — installation sans droits admin, mais aucune mise à jour depuis le 27 mai 2025 (peut-être plus maintenu)',
-          'Toutes les quatre sont gratuites, fonctionnent hors ligne après installation, et chargent les fichiers GGUF standards',
+          'Jan : application de bureau, 8 Go de RAM minimum sous Windows, processeur avec AVX2 requis',
+          'Ollama : terminal et application de bureau, aucun minimum de RAM fixe, licence MIT',
+          'llama.cpp et llamafile : options en ligne de commande qui fonctionnent sur le CPU',
+          'GPT4All : aucune mise à jour depuis le 27 mai 2025, peut-être plus maintenu',
+          'Fichiers de modèles : Llama 3.2 1B 1,3 Go, Llama 3.2 3B 2,0 Go, Phi-4 Mini 2,5 Go',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: 'Points clés', anchor: '#key-takeaways' },
-      { label: 'Tableau comparatif', anchor: '#comparison-table' },
-      { label: 'Laquelle choisir ?', anchor: '#which-one' },
-      { label: 'Benchmarks tokens/s (sans GPU dédié, 8 Go RAM)', anchor: '#cpu-benchmarks' },
-      { label: 'Pression mémoire & throttling thermique', anchor: '#memory-thermals' },
-      { label: 'Meilleur modèle par app sur 8 Go RAM', anchor: '#best-models' },
-      { label: 'Modèles récents qui tiennent en 8 Go', anchor: '#newer-small-models' },
-      { label: 'Réglages qui apportent plus de vitesse', anchor: '#settings' },
-      { label: 'Graphiques intégrés : utiles ?', anchor: '#igpu' },
-      { label: 'Erreurs courantes', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: 'Lectures complémentaires', anchor: '#related-reading' },
+      {
+        label: 'Points clés',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'Ce qui tourne sur un PC avec 8 Go de RAM',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'Faire tourner l\'IA locale sans GPU',
+        anchor: '#no-gpu',
+      },
+      {
+        label: 'Applications pour 8 Go de RAM sans GPU, comparées',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'Quelle application choisir pour votre PC',
+        anchor: '#which-one',
+      },
+      {
+        label: 'Modèles pour 8 Go de RAM, avec leur taille',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Réglages utiles sur un PC modeste',
+        anchor: '#settings',
+      },
+      {
+        label: 'Graphiques intégrés : vérifier avant de s\'y fier',
+        anchor: '#igpu',
+      },
+      {
+        label: 'Erreurs courantes sur un PC de 8 Go sans GPU',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Lectures complémentaires',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — runtime CPU le plus léger en 2026, fonctionne en serveur d\'arrière-plan, meilleure combinaison app + modèle : Ollama + Phi-4 Mini Q4 à 4–14 t/s sur 8 Go CPU seul.',
-          '**Jan** — interface graphique complète, open source Apache 2.0, natif Apple Silicon, app GUI la plus légère pour un MacBook Air 8 Go ou Mac mini M1.',
-          '**llama.cpp** — meilleur débit en tokens/seconde sur matériel identique (5–15 % au-dessus d\'Ollama, 15–25 % au-dessus de GPT4All), et fournit des binaires précompilés (compilez vous-même pour la vitesse maximale).',
-          '**GPT4All** — toujours la seule app à interface graphique des quatre avec une installation sans droits admin, mais sans mise à jour depuis le 27 mai 2025 (dernière version v3.10.0 du 25 février 2025), il est peut-être plus maintenu : à traiter comme solution de repli, pas comme premier choix.',
-          '**Meilleur modèle sur 8 Go / sans GPU :** Phi-4 Mini 3.8B en Q4_K_M pour l\'équilibre, SmolLM 2 1.7B Q4 pour la vitesse maximale, Llama 3.2 1B Q4_0 pour la sensation de chat la plus fluide.',
-          '**Classement vitesse sur CPU identique :** llama.cpp > Ollama > Jan > GPT4All. L\'écart est de 15–25 %, pas 2–3×.',
-          '**N\'exécutez pas de modèle 7B+ en 8 Go RAM** — la pression de la fenêtre de contexte plus le système d\'exploitation lui-même déclenchent du swap et écrasent le débit d\'un facteur 5–10.',
+          '**8 Go de RAM :** [Jan](https://docs.jan.ai/desktop/install/windows) indique 8 Go de RAM comme minimum sous Windows et [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indique 8 Go pour les modèles 3B. [Ollama](https://ollama.com) et llama.cpp ne donnent aucun minimum fixe : c\'est le fichier de modèle choisi qui fixe la limite.',
+          '**Sans GPU :** Ollama, Jan, llama.cpp, GPT4All et llamafile peuvent tous fonctionner sur le CPU. Jan exige un processeur avec AVX2 sous Windows.',
+          '**Commencez par Jan ou Ollama.** Jan est l\'application à cliquer. Ollama est le choix du terminal, fonctionne sous Windows, macOS et Linux et s\'installe par défaut sans droits d\'administrateur.',
+          '**Choisissez un modèle d\'environ 3 milliards de paramètres ou moins.** Dans la bibliothèque Ollama, Llama 3.2 3B pèse 2,0 Go, Granite 4.1 3B 2,1 Go et Phi-4 Mini 2,5 Go.',
+          '**GPT4All n\'a plus reçu de mise à jour depuis le 27 mai 2025** (dernière version [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) du 25 février 2025) et n\'est donc peut-être plus maintenu. Considérez-le comme un recours.',
+          '**Aucune valeur de vitesse sur cette page**. PromptQuorum n\'a pas testé ces applications sur du matériel de 8 Go ; mesurez votre propre PC avec `ollama run <model> --verbose` ou avec `llama-bench` de llama.cpp.',
+          '**Évitez les modèles dont le fichier remplit presque votre RAM.** Gemma 4 E4B pèse 6,6 Go dans la bibliothèque Ollama, ce qui laisse peu de place sur un PC de 8 Go.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: 'Ce qui tourne sur un PC avec 8 Go de RAM',
+        content:
+          '**Avec 8 Go de RAM, utilisez un modèle d\'environ 3 milliards de paramètres ou moins et gardez son fichier nettement sous 8 Go, car le système d\'exploitation et vos autres programmes ont aussi besoin de mémoire.** La bibliothèque Ollama indique la taille de fichier de chaque modèle, ce qui permet de vérifier l\'adéquation avant le téléchargement.',
+        items: [
+          '**Ce que disent les éditeurs :** [Jan](https://docs.jan.ai/desktop/install/windows) indique 8 Go de RAM comme minimum sous Windows (16 Go recommandés). Sur un Mac, la [documentation de Jan](https://docs.jan.ai/desktop/install/mac) précise qu\'avec 8 Go on exécute en général sans souci des modèles jusqu\'à 3B. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indique 16 Go, ou 8 Go pour les modèles 3B. [GreenCube](https://greencube.app) annonce fonctionner sous Windows avec 8 Go de RAM ou plus. Ollama et llama.cpp ne donnent aucun minimum de RAM fixe.',
+          '**Commencez avec environ 3 milliards de paramètres ou moins.** Dans la bibliothèque Ollama, Llama 3.2 3B pèse 2,0 Go, Granite 4.1 3B 2,1 Go et Phi-4 Mini (3.8B) 2,5 Go. Le tableau des modèles ci-dessous en liste d\'autres.',
+          '**La taille du fichier n\'est qu\'une partie de la mémoire.** Selon la [documentation d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), une longueur de contexte plus grande augmente la mémoire nécessaire à un modèle ; sur les machines avec moins de 24 GiB de VRAM, donc sur tous les PC de ce guide, le contexte par défaut est de 4k jetons.',
+          '**Vérifiez l\'adéquation avant de télécharger.** Le [Hub de modèles de Jan](https://docs.jan.ai/desktop/manage-models) marque chaque modèle « Fits », « May be slow » ou « Won\'t fit » selon votre matériel.',
+          '**Vérifiez après le chargement.** Dans Ollama, `ollama ps` liste le modèle chargé avec le processeur utilisé et la longueur de contexte.',
+          '**Les modèles plus gros relèvent de l\'essai.** D\'après la taille des fichiers, Granite 4.1 8B pèse 5,3 Go, Ministral 3 8B 6,0 Go et Gemma 4 E4B 6,6 Go (bibliothèque Ollama), ce qui occupe l\'essentiel d\'un PC de 8 Go avant même de compter le système et le contexte. PromptQuorum ne les a pas testés sur du matériel de 8 Go.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'PromptQuorum n\'a pas testé ces applications sur du matériel de 8 Go ; cette page ne donne donc aucune valeur en jetons par seconde. La section sur les réglages montre comment mesurer votre propre PC.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'Faire tourner l\'IA locale sans GPU',
+        content:
+          '**Chaque application de ce guide peut fonctionner avec le seul processeur ; aucune carte graphique n\'est nécessaire.** Le travail consiste à choisir un petit modèle et à vérifier que l\'application utilise bien le CPU comme prévu.',
+        items: [
+          '**Ollama :** `ollama ps` montre le processeur utilisé, et d\'après la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), 100% CPU signifie que le modèle a été chargé entièrement en mémoire système. Sur les Mac Intel, Ollama ne fonctionne que sur le CPU, selon sa [documentation macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx).',
+          '**Jan :** sa [documentation](https://docs.jan.ai/desktop/manage-models) indique que le moteur llama.cpp exécute des modèles GGUF en local sur CPU ou GPU. Sous Windows, il exige un processeur x64 avec AVX2, c\'est-à-dire Intel Haswell (2013) ou plus récent, ou AMD Excavator (2015) ou plus récent, selon les [prérequis Windows de Jan](https://docs.jan.ai/desktop/install/windows).',
+          '**llama.cpp :** téléchargez un binaire précompilé sur la [page des versions](https://github.com/ggml-org/llama.cpp/releases) ou compilez-le pour le CPU avec `cmake -B build` puis `cmake --build build --config Release`, comme décrit dans son [guide de compilation](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md).',
+          '**llamafile :** [llamafile de Mozilla](https://github.com/mozilla-ai/llamafile) regroupe un modèle et son environnement d\'exécution dans un seul fichier qui tourne sur la plupart des systèmes d\'exploitation et architectures de processeur, sans installation. Sous Windows, seuls les exécutables de moins de 4 Go fonctionnent.',
+          '**GPT4All :** ses [prérequis système](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) citent Intel Core i3-2100, Pentium 7505, Celeron 6305 et AMD FX-4100 comme processeurs minimaux.',
+          '**Vérifiez AVX2.** Selon [Wikipédia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), les puces Intel à partir de Haswell (2013) disposent d\'AVX2, sauf les modèles Celeron et Pentium, qui l\'ont obtenu à partir de Tiger Lake (2020). Cherchez le modèle exact de votre processeur dans la fiche technique du fabricant.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              'Si les réponses sont trop lentes, passez à un modèle plus petit avant de modifier quoi que ce soit d\'autre. Llama 3.2 1B pèse 1,3 Go dans la bibliothèque Ollama.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Comment Ollama, Jan, llama.cpp et GPT4All se comparent-ils sur 8 Go RAM sans GPU ?',
+        title: 'Applications pour 8 Go de RAM sans GPU, comparées',
         content:
-          'Les fourchettes ci-dessous sont agrégées depuis les fils de benchmarks llama.cpp upstream, les chiffres des fiches modèles Hugging Face et les rapports de tests r/LocalLLaMA sur des portables 8 Go avec graphiques intégrés (Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8 Go). Les tokens/s rapportés portent sur des générations de 200 tokens après le chargement du modèle ; PromptQuorum n\'a pas exécuté ces benchmarks lui-même, fenêtre de contexte par défaut 2048 sauf mention contraire. Dernières versions GitHub : Ollama v0.40.22 (5 décembre 2026), Jan v0.8.8 (28 octobre 2026), GPT4All v3.10.0 (publiée en février 2025 ; dernier commit le 27 mai 2025).',
+          '**Cinq applications fonctionnent sur le CPU : Ollama, Jan, llama.cpp, GPT4All et llamafile.** Le tableau s\'appuie sur les indications matérielles des éditeurs et sur la fiche de chaque application dans le répertoire, pas sur des tests de vitesse. Dernières versions GitHub, vérifiées le 26 décembre 2026 : Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) (24 décembre 2026), Jan [v0.8.8](https://github.com/janhq/jan/releases) (28 octobre 2026), llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases) (16 décembre 2026), GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) (25 février 2025 ; dernier push de code le 27 mai 2025).',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Sur un portable 8 Go RAM sans GPU dédié, Ollama avec Phi-4 Mini Q4_K_M est la meilleure configuration polyvalente d\'IA locale — génération plus rapide que les apps à interface graphique, charge thermique la plus basse, et bibliothèque de modèles la plus large.' },
-          { type: 'plain-terms', text: 'Sur un PC modeste avec 8 Go RAM et sans GPU : installez Ollama, exécutez `ollama pull phi4-mini`, puis `ollama run phi4-mini`. Vous obtenez 4–14 tokens par seconde selon votre CPU — lent mais utilisable pour des tâches où vous envoyez un prompt et attendez la réponse. Pour une alternative sans terminal, Jan s\'installe comme une application normale et organise sa liste de modèles autour de ceux qui tiennent en 8 Go.' },
+          {
+            type: 'one-sentence',
+            text:
+              'Avec 8 Go de RAM et sans GPU, Jan (à cliquer) et Ollama (terminal) sont les deux applications pour commencer, associées à un modèle d\'environ 3 milliards de paramètres ou moins.',
+          },
+          {
+            type: 'plain-terms',
+            text:
+              'Installez Jan ou Ollama, téléchargez un petit modèle comme Llama 3.2 3B (2,0 Go dans la bibliothèque Ollama) et posez une question. Dans Ollama, la commande est `ollama run llama3.2:3b`. Jan marque chaque modèle « Fits », « May be slow » ou « Won\'t fit » selon votre matériel.',
+          },
         ],
         callouts: [
-          { type: 'note', text: 'Apple M1 8 Go surpasse régulièrement les portables x86 8 Go dans les quatre apps de ce tableau. Si vous avez accès à un Mac Apple Silicon, c\'est le meilleur matériel à faible RAM pour l\'IA locale — l\'architecture à mémoire unifiée permet au CPU et au GPU de partager la même RAM à haute bande passante. C\'est un avantage de vitesse, pas de capacité : macOS occupe une partie des 8 Go, tenez-vous-en donc à de petits modèles comme Phi-4 Mini ou SmolLM 2 1.7B et fermez les autres apps. 16 Go offrent plus de marge.' },
+          {
+            type: 'note',
+            text:
+              'Mac : Jan exige Apple Silicon (M1 ou plus récent) avec macOS 13.6 ou plus récent et ne prend plus en charge les Mac Intel. Ollama sous macOS exige macOS 14 (Sonoma) ou plus récent et fonctionne sur les puces Apple M avec prise en charge du GPU, ou sur les Mac x86 uniquement sur le CPU.',
+          },
         ],
-        columns: ['Application', 'RAM min.', 'Meilleur modèle (contrainte 8 Go)', 'Tokens/s (sans GPU dédié)', 'Chaleur', 'Verdict'],
+        columns: ['Application', 'Utilisation', 'Matériel (docs de l\'éditeur)', 'Licence', 'Verdict'],
         rows: [
-          { 'Application': '[Ollama](https://ollama.com)', 'RAM min.': '6 Go', 'Meilleur modèle (contrainte 8 Go)': 'Phi-4 Mini Q4_K_M', 'Tokens/s (sans GPU dédié)': '4–14 t/s', 'Chaleur': 'Faible', 'Verdict': 'Meilleur équilibre — à choisir en premier' },
-          { 'Application': '[Jan](https://jan.ai)', 'RAM min.': '8 Go (3B)', 'Meilleur modèle (contrainte 8 Go)': 'Phi-4 Mini Q4_K_M', 'Tokens/s (sans GPU dédié)': '3–11 t/s', 'Chaleur': 'Moyenne', 'Verdict': 'Meilleure GUI — choix sans terminal' },
-          { 'Application': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', 'RAM min.': '4 Go', 'Meilleur modèle (contrainte 8 Go)': 'SmolLM 2 1.7B Q4_K_M', 'Tokens/s (sans GPU dédié)': '5–18 t/s', 'Chaleur': 'Faible', 'Verdict': 'Le plus rapide, ligne de commande' },
-          { 'Application': '[GPT4All](https://nomic.ai/gpt4all)', 'RAM min.': '8 Go (modèles 3B)', 'Meilleur modèle (contrainte 8 Go)': 'Llama 3.2 1B Q4_0', 'Tokens/s (sans GPU dédié)': '3–10 t/s', 'Chaleur': 'Faible', 'Verdict': 'Repli — aucune mise à jour depuis mai 2025' },
+          {
+            Application: '[Ollama](https://ollama.com)',
+            Utilisation: 'Terminal et application de bureau',
+            'Matériel (docs de l\'éditeur)': 'Windows 10 22H2+, macOS 14+',
+            Licence: 'MIT',
+            Verdict: '1er choix si vous utilisez un terminal',
+          },
+          {
+            Application: '[Jan](https://jan.ai)',
+            Utilisation: 'Application de bureau',
+            'Matériel (docs de l\'éditeur)': '8 Go de RAM min., CPU avec AVX2',
+            Licence: 'Apache 2.0 (variante)',
+            Verdict: '1er choix sans terminal',
+          },
+          {
+            Application: '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            Utilisation: 'Ligne de commande',
+            'Matériel (docs de l\'éditeur)': 'Builds CPU ; le modèle fixe la RAM',
+            Licence: 'MIT',
+            Verdict: 'Le plus de contrôle, le plus manuel',
+          },
+          {
+            Application: '[GPT4All](https://nomic.ai/gpt4all)',
+            Utilisation: 'Application de bureau',
+            'Matériel (docs de l\'éditeur)': '8 Go de RAM pour les modèles 3B',
+            Licence: 'MIT',
+            Verdict: 'Recours : aucune mise à jour depuis le 27 mai 2025',
+          },
+          {
+            Application: '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            Utilisation: 'Ligne de commande, un seul fichier',
+            'Matériel (docs de l\'éditeur)': 'Fonctionne sans installation',
+            Licence: 'Apache 2.0',
+            Verdict: 'Portable, ligne de commande seule',
+          },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: 'Graphique : IA locale sur PC modeste 8 Go RAM sans GPU, tokens/s de llama.cpp, Ollama, Jan et GPT4All',
-        imageCaption:
-          'Tokens/s sur 8 Go RAM sans GPU : llama.cpp 5–18 t/s (le plus rapide, ligne de commande), Ollama 4–14 t/s (meilleur équilibre), Jan 3–11 t/s (meilleure GUI, natif Apple Silicon), GPT4All 3–10 t/s (aucune mise à jour depuis mai 2025).',
       },
       whichOne: {
         id: 'which-one',
-        title: 'Laquelle choisir ?',
-        content: '**La bonne app dépend de votre aisance avec le terminal, de votre OS (Windows ou Mac) et de l\'âge de votre CPU.** Utilisez ce raccourci de décision :',
-        rows: [
-          { 'Votre situation': 'Portable Windows 10, 8 Go RAM, aucune expérience du terminal', 'Choix': 'Jan' },
-          { 'Votre situation': 'Ryzen moderne / Intel 12e gén., 8 Go, à l\'aise avec le terminal', 'Choix': 'Ollama' },
-          { 'Votre situation': 'MacBook Air M1 / Mac mini M1 8 Go', 'Choix': 'Jan ou Ollama' },
-          { 'Votre situation': 'Portable Linux, débit tokens/s maximal', 'Choix': 'llama.cpp' },
-          { 'Votre situation': 'Machine 4 Go RAM (sous-spec)', 'Choix': 'llama.cpp + Llama 3.2 1B Q4_0' },
-          { 'Votre situation': 'Ancien CPU classe Intel Core i5-8250U / i7-7700U', 'Choix': 'Ollama + SmolLM 2 1.7B' },
-          { 'Votre situation': 'Mac Intel (2015–2020) sous macOS 14 ou plus récent', 'Choix': 'Ollama (CPU seul) + SmolLM 2 1.7B' },
-          { 'Votre situation': 'Chromebook avec mode dev Linux', 'Choix': 'llama.cpp + SmolLM 2' },
-          { 'Votre situation': 'Portable de travail où l\'installation de pilotes est interdite', 'Choix': 'GPT4All (installation sans pilote / sans droits admin)' },
-          { 'Votre situation': 'PC Windows, 8 Go, sans terminal, pas de modèle à choisir, paiement unique accepté', 'Choix': 'GreenCube (payant ; non testé par PromptQuorum)' },
-        ],
+        title: 'Quelle application choisir pour votre PC',
+        content:
+          '**Choisissez selon que vous utilisez un terminal ou non et selon votre système.** Utilisez ce raccourci :',
         columns: ['Votre situation', 'Choix'],
-        callouts: [
-          { type: 'tip', text: 'En cas de doute, commencez par Ollama. Il fonctionne sur tous les OS, télécharge les modèles via une simple commande `ollama pull [nom-du-modèle]` et expose une API compatible OpenAI si vous souhaitez intégrer d\'autres outils plus tard. Si le terminal est rédhibitoire, Jan est l\'alternative — mêmes modèles, sans ligne de commande, et toujours activement publié. Ne recourez à GPT4All que si vous êtes privé de droits admin.' },
-        ],
-      },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: 'Quelle vitesse atteint chaque app sur du matériel modeste réel ?',
-        content: '**Tokens-par-seconde sur des machines représentatives 8 Go RAM sans GPU dédié.** Les chiffres sont des fourchettes communautaires issues des fils de benchmarks llama.cpp upstream, des données de fiches modèles Hugging Face, et des tests r/LocalLLaMA tagués matériel. Chaque cellule est la fourchette typique sur les exécutions rapportées en réglages par défaut ; valeurs aberrantes exclues.',
-        columns: ['Matériel', 'Modèle', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
         rows: [
-          { 'Matériel': 'Intel Core i5-8250U + UHD 620 (ultraportable 2018)', 'Modèle': 'Phi-4 Mini Q4_K_M', 'Ollama': '4–6 t/s', 'Jan': '3–5 t/s', 'llama.cpp': '5–7 t/s', 'GPT4All': '3–5 t/s' },
-          { 'Matériel': 'AMD Ryzen 5 5500U + Vega 7 (entrée de gamme 2021)', 'Modèle': 'Phi-4 Mini Q4_K_M', 'Ollama': '8–11 t/s', 'Jan': '7–9 t/s', 'llama.cpp': '9–13 t/s', 'GPT4All': '6–9 t/s' },
-          { 'Matériel': 'Intel Core Ultra 5 125H + Arc iGPU (milieu de gamme 2024)', 'Modèle': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10–14 t/s', 'Jan': '9–12 t/s', 'llama.cpp': '12–18 t/s', 'GPT4All': '8–11 t/s' },
-          { 'Matériel': 'Apple M1 8 Go (MacBook Air 2020)', 'Modèle': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28–40 t/s', 'Jan': '26–38 t/s', 'llama.cpp': '32–48 t/s', 'GPT4All': '20–30 t/s' },
-          { 'Matériel': 'Apple M1 8 Go', 'Modèle': 'Phi-4 Mini Q4_K_M', 'Ollama': '12–18 t/s', 'Jan': '11–17 t/s', 'llama.cpp': '14–20 t/s', 'GPT4All': '9–14 t/s' },
-          { 'Matériel': 'Intel Core i5-8250U', 'Modèle': 'SmolLM 2 1.7B Q4_K_M', 'Ollama': '10–14 t/s', 'Jan': '9–13 t/s', 'llama.cpp': '12–16 t/s', 'GPT4All': '8–12 t/s' },
+          {
+            'Votre situation': 'Portable Windows, pas de terminal',
+            Choix: 'Jan',
+          },
+          {
+            'Votre situation': 'À l\'aise avec un terminal',
+            Choix: 'Ollama',
+          },
+          {
+            'Votre situation': 'Mac Apple Silicon (M1 ou plus récent)',
+            Choix: 'Jan ou Ollama',
+          },
+          {
+            'Votre situation': 'Mac Intel avec macOS 14 ou plus récent',
+            Choix: 'Ollama (CPU seul)',
+          },
+          {
+            'Votre situation': 'Linux, contrôle total des réglages',
+            Choix: 'llama.cpp',
+          },
+          {
+            'Votre situation': 'Portable pro sans droits d\'administrateur',
+            Choix: 'Ollama (installé par défaut dans votre dossier personnel)',
+          },
+          {
+            'Votre situation': 'PC où vous ne pouvez rien installer',
+            Choix: 'llamafile (un fichier, sans installation)',
+          },
+          {
+            'Votre situation': 'PC Windows, sans choix de modèle, paiement unique',
+            Choix: 'GreenCube (payant ; non testé par PromptQuorum)',
+          },
         ],
         callouts: [
-          { type: 'note', text: 'Apple Silicon domine ce tableau parce que l\'architecture à mémoire unifiée du M1 permet au GPU et au CPU de partager la même RAM à haute bande passante. Sur les portables x86 sans GPU dédié, les graphiques intégrés valent rarement la pénalité d\'offload — voir la section iGPU ci-dessous.' },
+          {
+            type: 'tip',
+            text:
+              'En cas de doute, commencez par Ollama si vous utilisez un terminal et par Jan sinon. Les deux fonctionnent avec le seul CPU.',
+          },
         ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: 'Pourquoi 8 Go RAM est-il aussi étriqué, et quand le portable bride-t-il ?',
-        content: '**Sur 8 Go RAM, le système d\'exploitation consomme déjà 2.5–3.5 Go avant tout chargement de modèle, laissant 4.5–5.5 Go pour le modèle et son cache KV.** Ce plafond fait de Phi-4 Mini (3.8B Q4 ≈ 2.4 Go) le sweet spot pratique et exclut tout modèle 7B à toute quantification pour un usage soutenu. La CNIL recommande explicitement l\'inférence locale lorsque les données traitées sont sensibles (santé, données financières professionnelles, secrets juridiques) — l\'IA locale sur 8 Go RAM est donc à la fois la solution technique et l\'option de conformité par défaut pour les indépendants et TPE françaises.',
-        items: [
-          '**Empreinte mémoire vs RAM système :** un fichier modèle sur disque est plus petit que son empreinte une fois chargé. Phi-4 Mini Q4_K_M est ≈ 2.4 Go sur disque mais ≈ 3.0–3.5 Go en RAM une fois ajouté le cache KV pour un contexte de 2048 tokens. Réduisez le contexte à 1024 et vous économisez ≈ 400 Mo.',
-          '**Mort par swap :** quand l\'empreinte dépasse la RAM physique, macOS et Linux commencent à paginer sur le SSD. Les tokens/s chutent d\'un facteur 5–10 et le portable devient inerte. Surveillez `vm_stat` (Mac) ou `free -h` (Linux) — si le swap monte pendant l\'inférence, basculez immédiatement vers un modèle plus petit.',
-          '**Throttling thermique sur ultraportables :** les portables sans ventilateur ou mono-ventilo (MacBook Air M1, XPS 13, Surface Laptop Go) atteignent les limites thermiques en 3–5 minutes d\'inférence soutenue et abaissent les fréquences CPU de 20–35 %. Les tokens/s chutent en conséquence.',
-          '**La longueur de contexte est une taxe mémoire :** un contexte par défaut de 4096 réserve un cache KV de 4096 tokens d\'avance. Sur un modèle 1B c\'est 200–300 Mo ; sur un 4B c\'est 600–900 Mo. Coupez à 1024 sauf si vous avez vraiment besoin d\'une longue entrée.',
-          '**Les apps en arrière-plan comptent plus que le modèle de CPU :** une fenêtre Chrome avec 20 onglets, c\'est 1–2 Go. Slack, c\'est 400–600 Mo. Sur 8 Go RAM, fermer ces apps avant de charger un modèle 4B est le plus gros gain unitaire de tokens/s disponible.',
-        ],
-        callouts: [
-          { type: 'warning', text: 'Ne chargez aucun modèle 7B sur 8 Go RAM, même en Q2. Q2 7B fait ≈ 2.5 Go sur disque mais l\'empreinte plus 2048 de contexte atterrit à ≈ 5.5 Go, ce qui fait basculer en swap sur la plupart des systèmes Windows / Linux. Résultat : chute de vitesse 5–10× et interface gelée.' },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: 'Budget RAM d\'un PC modeste de 8 Go pour l\'IA locale : Phi-4 Mini tient, un modèle 7B Q4 force le swap',
-        imageCaption:
-          'Budget RAM 8 Go comparé : Phi-4 Mini 3.8B Q4 utilise ~3 Go OS + ~3,5 Go modèle/cache KV, laissant ~1,5 Go libre, tandis qu\'un modèle 7B Q4 nécessite ~9 Go au total — 1 Go au-delà du plafond de 8 Go — ce qui force le swap et réduit les tokens/s de 5–10×.',
       },
       bestModels: {
         id: 'best-models',
-        title: 'Quel modèle et quelle quantification charger dans chaque app ?',
-        content: '**Sur 8 Go RAM sans GPU dédié, restez sous 4B paramètres en Q4_K_M ou inférieur.** Q4_K_M est la quantification standard en 2026 — elle perd ≈ 1 % de perplexité face au FP16, tient en moitié moins de RAM, et c\'est la valeur par défaut pour la plupart des builds GGUF sur Hugging Face. Listé par app :',
+        title: 'Modèles pour 8 Go de RAM, avec leur taille',
+        content:
+          '**Les tailles ci-dessous sont les tailles de téléchargement indiquées dans la bibliothèque Ollama ; laissez de la place pour la longueur de contexte et vos autres programmes.** Une quantification plus petite donne un fichier plus petit : Phi-4 Mini pèse 2,5 Go en Q4_K_M, 4,1 Go en Q8_0 et 7,7 Go en FP16.',
+        columns: ['Modèle', 'Tag Ollama', 'Taille du fichier', 'Fenêtre de contexte'],
+        rows: [
+          {
+            'Modèle': 'Llama 3.2 1B',
+            'Tag Ollama': 'llama3.2:1b',
+            'Taille du fichier': '1,3 Go',
+            'Fenêtre de contexte': '128K',
+          },
+          {
+            'Modèle': 'Llama 3.2 3B',
+            'Tag Ollama': 'llama3.2:3b',
+            'Taille du fichier': '2,0 Go',
+            'Fenêtre de contexte': '128K',
+          },
+          {
+            'Modèle': 'Phi-4 Mini 3.8B',
+            'Tag Ollama': 'phi4-mini',
+            'Taille du fichier': '2,5 Go',
+            'Fenêtre de contexte': '128K',
+          },
+          {
+            'Modèle': 'SmolLM2 1.7B (Q8_0)',
+            'Tag Ollama': 'smollm2:1.7b',
+            'Taille du fichier': '1,8 Go',
+            'Fenêtre de contexte': '8K',
+          },
+          {
+            'Modèle': 'Qwen3.5 0.8B',
+            'Tag Ollama': 'qwen3.5:0.8b',
+            'Taille du fichier': 'dès 1,2 Go',
+            'Fenêtre de contexte': '256K',
+          },
+          {
+            'Modèle': 'Qwen3.5 2B',
+            'Tag Ollama': 'qwen3.5:2b',
+            'Taille du fichier': 'dès 2,7 Go',
+            'Fenêtre de contexte': '256K',
+          },
+          {
+            'Modèle': 'Qwen3.5 4B',
+            'Tag Ollama': 'qwen3.5:4b',
+            'Taille du fichier': 'dès 3,3 Go',
+            'Fenêtre de contexte': '256K',
+          },
+          {
+            'Modèle': 'Granite 4.1 3B',
+            'Tag Ollama': 'granite4.1:3b',
+            'Taille du fichier': '2,1 Go',
+            'Fenêtre de contexte': '128K',
+          },
+          {
+            'Modèle': 'Ministral 3 3B',
+            'Tag Ollama': 'ministral-3:3b',
+            'Taille du fichier': '3,0 Go',
+            'Fenêtre de contexte': '256K',
+          },
+          {
+            'Modèle': 'Gemma 4 E2B',
+            'Tag Ollama': 'gemma4:e2b',
+            'Taille du fichier': '4,6 Go',
+            'Fenêtre de contexte': '128K',
+          },
+        ],
         items: [
-          '**Ollama :** `ollama pull phi4-mini` (Phi-4 Mini 3.8B Q4_K_M, ≈ 2.4 Go) est la recommandation par défaut. Pour la vitesse maximale, `ollama pull smollm2:1.7b` (≈ 1.8 Go). Pour le rendu chat soigné, `ollama pull llama3.2:1b-instruct-q5_K_M` (≈ 0.9 Go).',
-          '**GPT4All :** utilisez le navigateur de modèles intégré → "Llama 3.2 1B Instruct Q4_0" (≈ 0.7 Go) pour l\'installation la plus légère, ou "Phi-4 Mini Q4_K_M" si la RAM le permet. Les valeurs par défaut de GPT4All sont conservatrices, donc chaque entrée visible fonctionne — mais le catalogue n\'a pas bougé depuis le build v3.10.0 de février 2025, et des modèles plus récents comme Gemma 4 E2B n\'y figurent pas.',
-          '**Jan :** utilisez le catalogue curé → "Gemma 4 E2B Instruct Q4_K_M" (≈ 4,6 Go selon la fiche `gemma4:e2b` d\'Ollama ; juste sur 8 Go, donc fermez les autres applications et réduisez le contexte) sur Apple Silicon, ou "Phi-4 Mini Q4_K_M" sur x86. Jan accepte aussi le collage d\'une URL Hugging Face pour n\'importe quel GGUF.',
-          '**llama.cpp :** téléchargez les GGUF directement depuis Hugging Face — `bartowski/Phi-4-mini-instruct-GGUF`, `bartowski/SmolLM2-1.7B-Instruct-GGUF`, ou `bartowski/Llama-3.2-1B-Instruct-GGUF`. Lancez avec `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`.',
-          '**À éviter sur 8 Go / sans GPU :** tout modèle 7B à toute quantification, tout modèle au-dessus de Q5_K_M (gain qualitatif négligeable, double coût RAM), et tout modèle de base — choisissez toujours les variantes `-instruct` ou `-chat` pour une sortie utilisable.',
+          '**Ollama :** `ollama pull llama3.2:3b`, puis `ollama run llama3.2:3b`. Ajoutez `--verbose` pour afficher les temps.',
+          '**Jan :** ouvrez le Hub et regardez la mention « Fits », ou collez l\'identifiant ou le lien d\'un modèle Hugging Face. Jan peut aussi importer un fichier GGUF.',
+          '**llama.cpp :** passez un fichier GGUF avec `-m`, ou récupérez-en un depuis Hugging Face avec `-hf <user>/<model>` ; la quantification est Q4_K_M par défaut.',
+          '**SmolLM2 1.7B :** le tag par défaut `smollm2:1.7b` est une version Q8_0 de 1,8 Go ; la version Q4_K_M `smollm2:1.7b-instruct-q4_K_M` pèse 1,1 Go.',
+          '**Licences :** les fiches Hugging Face de Qwen3.5-4B, Granite 4.1 3B et Ministral 3 3B indiquent Apache 2.0.',
         ],
         callouts: [
-          { type: 'tip', text: 'Q4_K_M n\'est pas la même chose que Q4_0. Q4_K_M utilise un schéma mixte plus intelligent et offre ≈ 5–10 % de qualité supplémentaire à taille égale. Choisissez Q4_K_M chaque fois que les deux sont disponibles.' },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: 'Quels modèles récents et compacts tiennent dans 8 Go de RAM ?',
-        content:
-          '**Plusieurs modèles compacts récents tiennent dans le budget de 8 Go par la taille de fichier, mais PromptQuorum n\'en a testé aucun sur du matériel 8 Go sans GPU.** Les tailles sont celles des tags par défaut de la bibliothèque Ollama ; ajoutez environ 0,5 à 1 Go pour le cache KV avec un contexte de 1024.',
-        items: [
-          '**Qwen3.5 (Alibaba Qwen) :** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5) pèse 1,2 Go, `qwen3.5:2b` 2,7 Go et `qwen3.5:4b` 3,3 Go. Les trois indiquent une entrée texte et image et une fenêtre de contexte de 256K ; la fiche Hugging Face mentionne Apache 2.0. Gardez le contexte à 1024 sur 8 Go.',
-          '**Granite 4.1 3B (IBM) :** [`granite4.1:3b`](https://ollama.com/library/granite4.1) pèse 2,1 Go avec une fenêtre de contexte de 128K ; la fiche Hugging Face mentionne Apache 2.0.',
-          '**Ministral 3 3B (Mistral AI) :** [`ministral-3:3b`](https://ollama.com/library/ministral-3) pèse 3,0 Go, avec entrée texte et image et une fenêtre de contexte de 256K ; la fiche Hugging Face mentionne Apache 2.0.',
-          '**Gemma 4 E2B et E4B (Google) :** [`gemma4:e2b`](https://ollama.com/library/gemma4) pèse 4,6 Go et `gemma4:e4b` 6,6 Go sur Ollama ; E4B ne tient donc pas sur une machine de 8 Go avec le système, et E2B de justesse.',
-          '**Comment choisir :** commencez par Phi-4 Mini (2,5 Go). Essayez Qwen3.5 4B (3,3 Go) ou Granite 4.1 3B (2,1 Go) pour un modèle plus récent de taille voisine, et Qwen3.5 0.8B (1,2 Go) sur une machine de 4 Go. PromptQuorum n\'a mesuré la vitesse d\'aucun d\'entre eux.',
+          {
+            type: 'warning',
+            text:
+              'PromptQuorum n\'a testé aucun de ces modèles sur du matériel de 8 Go sans GPU et n\'a pas mesuré leur vitesse. Les tailles proviennent de la bibliothèque Ollama au 26 décembre 2026.',
+          },
         ],
       },
       settings: {
         id: 'settings',
-        title: 'Quels réglages apportent plus de tokens/s sur PC modestes ?',
-        content: '**Les réglages par défaut sont calibrés pour 16 Go RAM et un GPU dédié. Sur 8 Go CPU seul, deux leviers comptent le plus :** la longueur de contexte et le nombre de threads.',
+        title: 'Réglages utiles sur un PC modeste',
+        content:
+          '**Avec 8 Go de RAM et sans GPU, la longueur de contexte et le nombre de threads sont les deux réglages à vérifier en premier.** Mesurez chaque changement sur votre propre PC.',
         items: [
-          '**Longueur de contexte — le plus gros gain unitaire.** Réduisez de 4096 (par défaut) à 1024. Dans Ollama : `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. Dans llama.cpp : `-c 1024`. Économie RAM : 400–900 Mo selon le modèle. Gain tokens/s : 10–20 %.',
-          '**Nombre de threads — alignez sur les cœurs physiques, pas logiques.** Les anciens CPU (i5-8250U, Ryzen 5 5500U) ont 4 cœurs physiques / 8 logiques. Réglez threads = 4, pas 8. Dans llama.cpp : `-t 4`. Dans Ollama : `/set parameter num_thread 4`. L\'hyperthreading nuit à l\'inférence parce que les deux threads se disputent la même unité FP/SIMD.',
-          '**Quantification du cache KV — réglez sur q8_0 pour diviser par deux la RAM du cache KV.** llama.cpp : `--cache-type-k q8_0 --cache-type-v q8_0`. Économie RAM : 150–400 Mo à 1024 de contexte, plus à des contextes supérieurs. Impact qualité : imperceptible.',
-          '**Laissez mlock désactivé sur les systèmes sujets au swap.** Ne passez pas `--mlock` à llama.cpp. Sur les systèmes 8 Go, verrouiller le modèle en RAM empêche l\'OS de prendre des décisions de cache intelligentes. Contre-intuitif mais constamment plus rapide sur Windows 10/11 avec 8 Go.',
-          '**Utilisez explicitement les builds AVX2.** La plupart des binaires précompilés llama.cpp / Ollama détectent automatiquement AVX2 / AVX-512 et activent le bon kernel. Si vous avez compilé vous-même, passez `-DGGML_AVX2=ON`. Détection AVX-512 : `cat /proc/cpuinfo | grep avx512`. AVX-512 apporte encore 10–15 % sur les CPU compatibles (Ice Lake / Tiger Lake / Rocket Lake / Zen 4+).',
+          '**Longueur de contexte.** Sur les PC avec moins de 24 GiB de VRAM, Ollama utilise 4k jetons par défaut. Réglez une valeur plus basse avec `OLLAMA_CONTEXT_LENGTH=1024 ollama serve` ou avec le curseur dans les réglages de l\'application Ollama. Dans llama.cpp, utilisez `-c 1024` ; sa valeur par défaut 0 reprend la longueur du modèle.',
+          '**Threads.** llama.cpp règle le nombre de threads CPU avec `-t` et utilise -1 par défaut. Essayez un nombre égal à vos cœurs physiques et comparez les résultats.',
+          '**Type de cache KV.** llama.cpp stocke le cache KV en f16 par défaut. `-ctk q8_0 -ctv q8_0` choisit le type q8_0 à la place.',
+          '**Mesurez au lieu de deviner.** `ollama run <model> --verbose` affiche les temps après chaque réponse, et [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) de llama.cpp indique la vitesse en jetons par seconde pour le nombre de threads choisi.',
+          '**Confirmez le chemin CPU.** `ollama ps` montre comment le modèle chargé est réparti entre CPU et GPU.',
+          '**Fermez les autres programmes avant de charger un modèle.** Les navigateurs et les applications de messagerie utilisent de la mémoire que le modèle pourrait utiliser.',
         ],
         callouts: [
-          { type: 'tip', text: 'Empilez les cinq optimisations et les gains s\'additionnent sur le même modèle et le même matériel. Le plus gros gain unitaire est la coupe de contexte de 4096 → 1024, qui réduit aussi drastiquement le time-to-first-token sur un prompt à froid.' },
+          {
+            type: 'tip',
+            text:
+              'Ne changez qu\'un réglage à la fois et relancez la même requête pour voir lequel a aidé.',
+          },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: 'Les graphiques intégrés sont-ils utiles pour l\'IA locale ?',
-        content: '**Sur la plupart des portables 8 Go RAM la réponse est non — gardez l\'inférence sur le CPU.** Les graphiques intégrés partagent la RAM système, donc décharger des couches ne vous donne pas de mémoire supplémentaire ; cela ajoute juste une pénalité d\'overhead d\'offload. Trois exceptions à connaître :',
+        title: 'Graphiques intégrés : vérifier avant de s\'y fier',
+        content:
+          '**Considérez les graphiques intégrés comme facultatifs : vérifiez que l\'application les utilise vraiment et restez sur le CPU sinon.** PromptQuorum n\'a pas testé le déport de calcul sur les graphiques intégrés.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — oui, toujours.** L\'architecture à mémoire unifiée fait que le « GPU » voit la même RAM à la même bande passante que le CPU. Ollama, Jan et llama.cpp utilisent tous automatiquement l\'accélération Metal sur Mac, sans flag. C\'est pourquoi un M1 8 Go dépasse la plupart des portables Windows 8 Go d\'un facteur 2–3.',
-          '**Intel Arc iGPU (Meteor Lake / Lunar Lake / Arrow Lake) — parfois.** Les puces Intel Core Ultra (Ultra 5 125H, Ultra 7 155H, Ultra 7 258V) embarquent un iGPU Arc qui supporte les accélérations OpenVINO et SYCL. llama.cpp avec `-DGGML_SYCL=ON` est 30–60 % plus rapide que CPU seul sur ces puces. La configuration n\'est pas triviale.',
-          '**AMD Ryzen 7000/8000 avec iGPU Radeon 700M/800M — expérimental.** Le support ROCm sur Radeon intégré est partiel et capricieux en 2026. CPU seul est le choix plus sûr sauf si vous aimez déboguer des stacks de pilotes.',
-          '**Intel UHD plus ancien / Iris Plus / AMD Vega — à ignorer.** Ces iGPU manquent du débit FP16 et de la bande passante mémoire pour battre un kernel CPU AVX2 moderne. Restez sur le CPU.',
+          '**Apple Silicon :** selon sa [documentation macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx), Ollama prend en charge le CPU et le GPU sur les puces Apple M. Jan sur Mac exige Apple Silicon (M1 ou plus récent).',
+          '**Mac Intel :** Ollama prend en charge les Mac x86 uniquement sur le CPU.',
+          '**Windows et Linux :** la [page GPU d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) couvre les cartes NVIDIA, les cartes AMD via ROCm et d\'autres GPU via Vulkan. Cherchez-y votre puce exacte avant de compter sur le GPU.',
+          '**Jan :** [ses prérequis Windows](https://docs.jan.ai/desktop/install/windows) listent une ligne GPU de 6 Go de VRAM minimum pour les cartes NVIDIA, AMD ou Intel Arc, et un CPU avec AVX2 pour la voie CPU.',
+          '**Comment vérifier :** chargez un modèle, lisez la colonne du processeur dans `ollama ps` et comparez les temps que vous mesurez avec chaque configuration.',
         ],
         callouts: [
-          { type: 'tip', text: 'Le test le plus simple pour vérifier si votre iGPU vaut le coup : exécutez le même modèle 10 générations en CPU seul puis en accéléré iGPU et comparez les tokens/s. Sur Apple Silicon, l\'iGPU est toujours plus rapide. Sur graphiques intégrés x86, la réponse dépend du matériel — testez plutôt que de supposer.' },
+          {
+            type: 'tip',
+            text:
+              'Un GPU intégré utilise une partie de la RAM système ; il n\'ajoute donc aucune capacité mémoire à un PC de 8 Go.',
+          },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'Erreurs courantes',
-        content: '**Cinq erreurs qui ruinent les performances sur les systèmes 8 Go / sans GPU**, avec la solution pour chacune :',
+        title: 'Erreurs courantes sur un PC de 8 Go sans GPU',
+        content:
+          '**Cinq erreurs à éviter sur un PC de 8 Go sans GPU, chacune avec sa solution :**',
         items: [
-          '**Erreur 1 : charger un modèle 7B « parce que Q4 tient sur le disque ».** Le fichier disque est plus petit que l\'empreinte chargée. 7B Q4 ≈ 4.4 Go sur disque, ≈ 5.5–6.5 Go en RAM avec un contexte de 2048, ce qui dépasse le plafond 8 Go et déclenche le swap. **Solution :** restez à 4B ou moins. Phi-4 Mini Q4_K_M est le modèle le plus haut en qualité qui tient systématiquement.',
-          '**Erreur 2 : laisser la fenêtre de contexte à 4096.** Le défaut 4096 réserve un cache KV qui ajoute 400–900 Mo en plus du modèle. **Solution :** réglez le contexte à 1024 sauf si vous avez vraiment besoin d\'une longue entrée. `OLLAMA_CONTEXT_LENGTH=1024` (Ollama), `-c 1024` (llama.cpp).',
-          '**Erreur 3 : tourner avec Chrome, Slack et Spotify ouverts.** Chacun consomme 0.5–2 Go. Sur 8 Go RAM, il vous reste ≈ 5 Go après l\'OS. Les apps en arrière-plan vous poussent en swap avant même le chargement du modèle. **Solution :** fermez tout sauf l\'app IA et une fenêtre de notes avant l\'inférence.',
-          '**Erreur 4 : choisir Q8_0 « pour la qualité ».** Sur les modèles 1B–4B, la différence de qualité entre Q4_K_M et Q8_0 est sous le seuil humainement perceptible pour le chat, mais Q8 double le coût RAM et divise par deux les tokens/s. **Solution :** restez sur Q4_K_M sauf si vous avez un benchmark mesurable montrant que Q8 aide votre tâche.',
-          '**Erreur 5 : croire qu\'un Raspberry Pi 4 suffit.** 4 Go RAM et un Cortex-A72 1.5 GHz peuvent techniquement faire tourner TinyLlama 1B à 1–3 t/s, mais l\'expérience est inutilisable pour le chat. **Solution :** Raspberry Pi 5 avec 8 Go RAM est le plancher SBC ARM réaliste — et même là, un portable x86 8 Go est plus rapide.',
-        ],
-        callouts: [
-          { type: 'tip', text: 'Les cinq erreurs partagent la même racine : supposer que les réglages de bureau s\'appliquent à un portable contraint. Chaque défaut (contexte 4096, qualité Q8, tous les threads) est calibré pour une machine 16–32 Go RAM avec GPU dédié. Sur 8 Go CPU seul, il faut activement écraser les défauts. Voyez la section réglages comme le « préréglage PC modeste » — appliquez les cinq optimisations avant votre première exécution.' },
+          '**Charger un modèle dont le fichier remplit presque votre RAM.** Le fichier n\'est qu\'une partie de ce dont un modèle en cours d\'exécution a besoin. **Solution :** comparez la taille du fichier à votre RAM, cherchez la mention « Fits » de Jan et vérifiez `ollama ps` après le chargement.',
+          '**Laisser la longueur de contexte par défaut.** Ollama démarre à 4k jetons sur les PC avec moins de 24 GiB de VRAM. **Solution :** réduisez-la avec `OLLAMA_CONTEXT_LENGTH`, ou avec `-c` dans llama.cpp, si vous n\'avez pas besoin de longues entrées.',
+          '**Faire tourner beaucoup de programmes à la fois.** Les onglets de navigateur et les applications de messagerie se disputent la mémoire avec le modèle. **Solution :** fermez-les avant de charger un modèle.',
+          '**Télécharger Q8_0 ou FP16 par défaut.** Phi-4 Mini pèse 2,5 Go en Q4_K_M et 4,1 Go en Q8_0. **Solution :** commencez par la version la plus petite et ne passez à la suivante que si les réponses ne suffisent pas pour votre tâche.',
+          '**Se fier à une valeur de vitesse relevée sur un autre PC.** Le CPU, la mémoire et le modèle changent tous le résultat. PromptQuorum n\'a pas testé ces applications sur du matériel de 8 Go. **Solution :** mesurez votre propre PC avec `--verbose` ou `llama-bench`.',
         ],
       },
       faq: {
         id: 'faq',
         title: 'Questions fréquemment posées',
         faqs: [
-          { q: 'Puis-je faire tourner de l\'IA locale sur 4 Go RAM ?', a: 'Oui, mais uniquement avec des modèles sub-2B comme Llama 3.2 1B Q4_0 (≈ 0.7 Go sur disque) ou SmolLM 2 360M (≈ 0.25 Go sur disque). GPT4All — les [prérequis](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) de GPT4All indiquent 16 Go de RAM (8 Go pour les modèles 3B) comme minimum, donc 4 Go est sous le seuil officiel ; llama.cpp tourne avec des modèles sub-2B en 4 Go, mais se livre en binaire en ligne de commande sans minimum d\'installeur. Comptez 3–8 t/s sur un CPU moderne et un comportement UI nettement plus lent parce que l\'OS n\'a presque aucune marge.' },
-          { q: 'Un ancien CPU Intel fonctionne-t-il pour l\'IA locale ?', a: 'Tout ce qui dispose d\'AVX2 (Haswell, 2013, ou plus récent) fonctionne en 2026. Le plancher pratique est un Intel Core i5-8250U ou un Ryzen 5 2500U plus ancien, où Phi-4 Mini Q4 tourne à 4–6 t/s. Les CPU sans AVX2 (pré-2013 Intel, AMD Bulldozer original) chargeront mais tourneront à 1–2 t/s, ce qui est inutilisable pour le chat.' },
-          { q: 'L\'IA locale va-t-elle abîmer mon portable ?', a: 'Non. L\'inférence locale est un processus utilisateur normal — il ne peut pas endommager le matériel. Le pire scénario est un portable qui chauffe (90–100 °C sur ultraportables) et bride, contre quoi le firmware protège automatiquement. Pour éviter cela, utilisez un tapis de refroidissement sur les sessions prolongées, gardez la pièce sous 25 °C, et arrêtez l\'inférence si le châssis est inconfortable au toucher.' },
-          { q: 'Les graphiques intégrés sont-ils suffisants ?', a: 'Sur Apple Silicon (M1+) ils sont plus que suffisants — la mémoire unifiée fait de l\'iGPU effectivement un GPU dédié bas de gamme. Sur Intel Core Ultra (Meteor Lake / Arrow Lake) ils peuvent apporter 30–60 % de vitesse en plus si vous configurez SYCL. Sur les Intel UHD / Iris Plus / AMD Vega plus anciens, les graphiques intégrés sont plus lents que le CPU et ne valent pas la peine.' },
-          { q: 'Quel modèle est le plus rapide en CPU seul ?', a: 'Llama 3.2 1B Q4_0 et SmolLM 2 1.7B Q4_K_M sont les modèles utilisables les plus rapides. Llama 3.2 1B atteint 25–50 t/s sur Apple M1 et 12–25 t/s sur un CPU Ryzen ou Intel moderne. SmolLM 2 a une vitesse similaire avec un rendu d\'écriture légèrement plus soigné. Tout ce qui dépasse 4B paramètres a peu de chances de paraître rapide sur des systèmes CPU seul.' },
-          { q: 'Ajouter de la RAM aide-t-il plus qu\'un upgrade CPU ?', a: 'Sur les systèmes 8 Go, passer à 16 Go est l\'upgrade pratique le plus important parce qu\'il débloque les modèles 7B–8B comme Granite 4.1 8B Q4 et Qwen3 8B Q4. Les upgrades CPU apportent 20–50 % de tokens/s en plus ; l\'upgrade RAM apporte 2–4× de qualité (saut de 1B–4B à 7B–8B). Si vous ne pouvez faire qu\'un seul changement, ajoutez de la RAM.' },
-          { q: 'Puis-je faire tourner de l\'IA locale sur un Chromebook ?', a: 'Uniquement si le mode dev Linux (Crostini) est disponible. Les quatre apps de ce guide tournent toutes dans le conteneur Linux — llama.cpp compilé depuis les sources est le plus fiable sur les Chromebooks ARM, tandis que les Chromebooks x86 (Intel) fonctionnent avec Ollama ou GPT4All. Les performances suivent le CPU sous-jacent ; un Chromebook Intel Core i3 / i5 se comporte comme le portable Windows équivalent.' },
-          { q: 'Windows 10 fonctionne-t-il toujours pour l\'IA locale en 2026 ?', a: 'Oui. Les quatre apps supportent Windows 10 22H2. Ollama, Jan et GPT4All livrent des installeurs Windows signés ; llama.cpp livre des binaires Windows précompilés sur ses releases GitHub. La fin du support grand public de Windows 10 en octobre 2025 n\'empêche pas l\'installation, et le programme grand public [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) de Microsoft couvre les PC inscrits jusqu\'en octobre 2027 ; prévoyez ensuite un dual-boot Linux ou Windows 11.' },
-          { q: 'Quel est le portable le moins cher qui fait tourner l\'IA locale convenablement ?', a: 'Un ThinkPad T14 ou Dell Latitude 5430 d\'occasion 2021–2022 avec 16 Go RAM et un Ryzen 5 5500U ou Intel i5-1235U coûte 350–450 € en 2026 et fait tourner Phi-4 Mini Q4 à 8–14 t/s. Encore moins cher : tout MacBook Air Apple M1 8 Go d\'occasion à 450–550 €, qui bat la plupart des portables x86 sur les tokens/s grâce à la mémoire unifiée.' },
-          { q: 'GPT4All est-il encore sûr à installer en 2026 ?', a: 'Il s\'installe et fonctionne toujours, mais sa version la plus récente est la v3.10.0 du 25 février 2025 — soit environ 21 mois sans nouveau build, avec un dernier commit le 27 mai 2025. Concrètement : aucune nouvelle architecture de modèle dans le catalogue fourni et aucun correctif de sécurité pour l\'application elle-même, ce qui pèse davantage sur un poste professionnel que personnel. Considérez-le comme possiblement non maintenu et utilisez-le seulement quand son seul avantage restant s\'applique — un portable verrouillé sans droits admin — et Jan sinon.' },
-          { q: 'L\'IA locale fonctionne-t-elle sur un Mac Intel avec 8 Go de RAM ?', a: 'Oui, mais uniquement sur le CPU. Les [prérequis officiels d\'Ollama pour macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) indiquent macOS Sonoma (14) ou plus récent, sur puces Apple M (CPU et GPU) ou x86 (CPU seul) : un Mac Intel resté sous macOS 13 ou plus ancien ne peut donc pas exécuter l\'application Ollama actuelle. [Jan](https://jan.ai) propose une version macOS universelle et [llama.cpp](https://github.com/ggml-org/llama.cpp) se compile sur n\'importe quel Mac Intel. Attendez-vous à des vitesses proches des lignes de portables Intel du tableau de benchmarks, pas de celles de l\'Apple M1 — restez sur des modèles de 1,7B à 3,8B comme SmolLM 2 1.7B Q4_K_M ou Phi-4 Mini Q4_K_M.' },
-          { q: 'Un vieux portable Core i3, Celeron ou Pentium peut-il faire tourner de l\'IA locale ?', a: 'Parfois. Ce qui compte, c\'est le jeu d\'instructions du CPU, pas la marque : les Intel Core i3 à partir de 2013 (Haswell) disposent d\'AVX2, contrairement à la première génération de Core i3, aux modèles Ivy Bridge comme le i3-3110M et aux Celeron / Pentium N à base Atom (Gemini Lake, Jasper Lake comme le N6000). Vérifiez votre modèle exact sur Intel ARK avant d\'installer. Avec AVX2 et 8 Go de RAM, SmolLM 2 1.7B Q4_K_M ou Llama 3.2 1B Q4_K_M est le plafond réaliste. Sans AVX2, llama.cpp fonctionne encore, mais trop lentement pour un usage chat.' },
-          { q: 'Puis-je utiliser un Raspberry Pi pour l\'IA locale ?', a: 'Un Raspberry Pi 5 avec 8 Go RAM fait tourner Llama 3.2 1B Q4 à 4–7 t/s — utilisable mais lent. Un Pi 4 4 Go plafonne autour de 2 t/s sur TinyLlama 1B. Pour un usage chat réel, un portable x86 8 Go ou un MacBook Air M1 est plus rapide, moins cher d\'occasion et plus simple à configurer. Le Pi n\'a de sens que pour les charges embarquées, edge ou always-on.' },
-          { q: 'Quelles variables d\'environnement Ollama règlent la longueur de contexte et les threads ?', a: 'La longueur de contexte se règle avec `OLLAMA_CONTEXT_LENGTH`, par exemple `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, comme décrit dans la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). Cette FAQ ne documente aucune variable `OLLAMA_NUM_CTX` ni `OLLAMA_NUM_THREAD`. Réglez le nombre de threads par session avec `/set parameter num_thread 4` dans `ollama run`, ou avec `"num_thread": 4` dans les options de l\'API.' },
-          { q: 'Quels modèles récents et compacts tournent sur un PC de 8 Go sans GPU ?', a: 'Par la taille de fichier, Qwen3.5 0.8B/2B/4B (1,2/2,7/3,3 Go), Granite 4.1 3B (2,1 Go) et Ministral 3 3B (3,0 Go) tiennent à côté du système, d\'après les tailles de la [bibliothèque Ollama](https://ollama.com/library). Gemma 4 E2B pèse 4,6 Go et reste juste. PromptQuorum n\'a pas testé ces modèles sur du matériel 8 Go sans GPU : commencez par Phi-4 Mini et comparez.' },
+          {
+            q: 'Quelle IA locale fonctionne sur un PC avec 8 Go de RAM sans GPU ?',
+            a:
+              'Jan et Ollama sont les deux pour commencer. Jan indique 8 Go de RAM comme minimum sous Windows et c\'est le choix sans terminal. Ollama ne donne aucun minimum de RAM fixe et se pilote au terminal. Associez l\'un ou l\'autre à un modèle d\'environ 3 milliards de paramètres ou moins, comme Llama 3.2 3B (2,0 Go dans la bibliothèque Ollama). llama.cpp et llamafile sont des options en ligne de commande, et GPT4All n\'a plus reçu de mise à jour depuis le 27 mai 2025.',
+          },
+          {
+            q: 'Puis-je faire tourner de l\'IA locale sans GPU ?',
+            a:
+              'Oui. Ollama, Jan, llama.cpp, GPT4All et llamafile peuvent tous fonctionner sur le CPU. Utilisez un petit modèle et vérifiez avec `ollama ps` qu\'il est chargé en mémoire système (100% CPU). Jan exige un processeur avec AVX2 sous Windows. PromptQuorum n\'a pas testé la vitesse sur CPU seul ; mesurez donc votre propre PC avec `--verbose` ou `llama-bench`.',
+          },
+          {
+            q: 'De combien de RAM ai-je besoin pour l\'IA locale ?',
+            a:
+              'Cela dépend du modèle. Les éditeurs indiquent : Jan 8 Go sous Windows, GPT4All 16 Go (8 Go pour les modèles 3B) et GreenCube 8 Go. Ollama et llama.cpp ne donnent aucun minimum fixe. Un fichier de modèle comme Phi-4 Mini (2,5 Go) doit tenir dans la RAM à côté de votre système d\'exploitation, et une longueur de contexte plus grande demande plus de mémoire.',
+          },
+          {
+            q: 'Puis-je faire tourner de l\'IA locale avec 4 Go de RAM ?',
+            a:
+              'Aucune des applications ci-dessus n\'indique 4 Go comme configuration prise en charge : Jan, GPT4All et GreenCube citent 8 Go comme valeur la plus basse. Ollama et llama.cpp ne donnent aucun minimum, et les plus petits modèles du tableau sont Qwen3.5 0.8B (dès 1,2 Go) et Llama 3.2 1B (1,3 Go). PromptQuorum n\'a testé aucun modèle avec 4 Go ; attendez-vous donc à des difficultés.',
+          },
+          {
+            q: 'Un vieux processeur Intel ou AMD convient-il à l\'IA locale ?',
+            a:
+              'Cela dépend d\'AVX2. Jan exige sous Windows un processeur x64 avec AVX2, c\'est-à-dire Intel Haswell (2013) ou plus récent, ou AMD Excavator (2015) ou plus récent. [Wikipédia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) cite les modèles Intel Celeron et Pentium comme des exceptions qui n\'ont reçu AVX2 qu\'à partir de Tiger Lake (2020) ; vérifiez donc votre modèle exact. GPT4All cite Intel Core i3-2100, Pentium 7505, Celeron 6305 et AMD FX-4100 comme processeurs minimaux. PromptQuorum n\'a pas testé de vieux processeurs.',
+          },
+          {
+            q: 'Les graphiques intégrés suffisent-ils pour l\'IA locale ?',
+            a:
+              'Considérez-les comme facultatifs. Ollama prend en charge les GPU Apple M sous macOS et cite les GPU NVIDIA, AMD (ROCm) et Vulkan sous Windows et Linux ; Jan indique 6 Go de VRAM minimum pour les cartes NVIDIA, AMD ou Intel Arc. Cherchez votre puce dans la [documentation GPU d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx), vérifiez avec `ollama ps` quel processeur exécute le modèle et restez sur le CPU si le GPU n\'est pas utilisé.',
+          },
+          {
+            q: 'Windows 10 fonctionne-t-il encore pour l\'IA locale en 2026 ?',
+            a:
+              'Oui. Ollama exige Windows 10 22H2 ou plus récent (Famille ou Pro) et Jan exige Windows 10 ou plus récent. Microsoft a mis fin au support de Windows 10 le 14 octobre 2025, et son programme de [mises à jour de sécurité étendues](https://www.microsoft.com/en-us/windows/extended-security-updates) pour les PC particuliers inscrits se termine le 12 octobre 2027 ; prévoyez donc une mise à niveau ou une installation de Linux pour plus tard.',
+          },
+          {
+            q: 'Faut-il encore installer GPT4All en 2026 ?',
+            a:
+              'Il s\'installe, mais sa dernière version est [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) du 25 février 2025 et son dernier push de code date du 27 mai 2025. Un projet sans nouvelles versions ne reçoit aucun correctif de son éditeur ; considérez donc GPT4All comme peut-être plus maintenu et préférez Jan ou Ollama sur un PC que vous comptez garder.',
+          },
+          {
+            q: 'L\'IA locale fonctionne-t-elle sur un Mac Intel avec 8 Go de RAM ?',
+            a:
+              'Oui, avec Ollama uniquement sur le CPU : ses [prérequis macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) indiquent macOS Sonoma (14) ou plus récent sur Apple M ou x86 (CPU seul). Jan ne prend plus en charge les Mac Intel. llama.cpp peut aussi être compilé sur un Mac. PromptQuorum n\'a pas testé les vitesses sur Mac Intel.',
+          },
+          {
+            q: 'Quel réglage d\'Ollama modifie la longueur de contexte ?',
+            a:
+              'Définissez `OLLAMA_CONTEXT_LENGTH` au démarrage du serveur, par exemple `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, comme décrit dans la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). L\'application Ollama a aussi un curseur de longueur de contexte dans ses réglages. Sur les PC avec moins de 24 GiB de VRAM, la valeur par défaut est de 4k jetons.',
+          },
+          {
+            q: 'Quels petits modèles tiennent sur un PC de 8 Go sans GPU ?',
+            a:
+              'D\'après la taille des fichiers dans la [bibliothèque Ollama](https://ollama.com/library) : Llama 3.2 1B (1,3 Go), Llama 3.2 3B (2,0 Go), Granite 4.1 3B (2,1 Go), Phi-4 Mini (2,5 Go), Ministral 3 3B (3,0 Go) et Qwen3.5 4B (dès 3,3 Go). Gemma 4 E2B pèse 4,6 Go, ce qui est juste. PromptQuorum ne les a pas testés sur du matériel de 8 Go sans GPU ; commencez donc par un seul et mesurez.',
+          },
+          {
+            q: 'Puis-je utiliser un Chromebook ou un Raspberry Pi pour l\'IA locale ?',
+            a:
+              'Les Chromebook qui proposent l\'[environnement de développement Linux](https://support.google.com/chromebook/answer/9145439) de Google peuvent en principe exécuter des outils Linux, mais PromptQuorum n\'a pas testé l\'IA locale sur un Chromebook. Pour le Raspberry Pi, voyez les [meilleures applications d\'IA locale pour Raspberry Pi](/fr/power-local-llm/best-local-ai-apps-for-raspberry-pi).',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
+          '[Meilleures applications d\'IA locale pour Windows](/fr/power-local-llm/best-local-ai-apps-for-windows) — l\'application adaptée à chaque usage sur un PC Windows.',
+          '[Meilleures applications d\'IA locale pour Linux](/fr/power-local-llm/best-local-ai-apps-for-linux) — comment chaque application s\'installe sur un bureau Linux.',
+          '[Meilleures applications d\'IA locale pour Raspberry Pi](/fr/power-local-llm/best-local-ai-apps-for-raspberry-pi) — si votre machine modeste est un ordinateur monocarte.',
+          '[Meilleures applications d\'IA locale sans frais](/fr/power-local-llm/best-free-open-source-local-ai-apps) — des applications utilisables sans payer.',
+          '[Meilleur LLM local sur CPU seul](/fr/local-llms/best-cpu-only-llm) — liste centrée sur les modèles pour les PC sans carte graphique.',
           '[App d\'IA locale la plus simple par OS : recommandations Windows, Mac, Linux](/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux) — beaucoup d\'utilisateurs de PC modestes sont sur Windows ancien ; ce guide choisit une app par OS.',
-          '[Meilleures apps LLM locales pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android) — alternative naturelle pour les utilisateurs modestes avec un smartphone Android récent.',
+          '[Meilleures apps LLM locales pour Android](/fr/power-local-llm/best-local-llm-apps-android) — alternative naturelle pour les utilisateurs modestes avec un smartphone Android récent.',
           '[Remplacer Zapier par des agents IA locaux](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — automatisation de workflow pratique pour les utilisateurs au budget serré sur le même matériel.',
-          '[LM Studio vs Jan vs GPT4All : quelle app IA locale gagne en 2026](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — face-à-face si vous voulez aussi considérer LM Studio.',
+          '[LM Studio vs Jan vs GPT4All : quelle app IA locale gagne](/fr/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — face-à-face si vous voulez aussi considérer LM Studio.',
           '[Meilleurs GPU à petit budget pour LLM locaux](/fr/local-llms/best-budget-gpus-local-llm) — pour quand vous serez prêt à sortir du territoire CPU seul.',
           '[Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) — autorité matériel complète incluant les arbitrages RAM, CPU et GPU.',
           '[Hub Power Local LLM](/fr/power-local-llm) — bibliothèque de guides complète pour le cluster.',
-          '[Les meilleurs ordinateurs portables pour LLM locaux : guide d\'achat 2026](/fr/power-local-llm/best-laptop-for-local-llm) -- alternative portable à un setup desktop complet pour les LLM locaux',
+          '[Les meilleurs ordinateurs portables pour LLM locaux : guide d\'achat](/fr/power-local-llm/best-laptop-for-local-llm) -- alternative portable à un setup desktop complet pour les LLM locaux',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': 'Meilleures applications d\'IA locale pour PC modestes en 2026 (8 Go RAM, sans GPU)',
-      'description': 'Ollama, Jan, llama.cpp et GPT4All comparés sur des portables 8 Go RAM avec graphiques intégrés. Tokens/s rapportés par la communauté, pression mémoire, réglages exacts.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-      'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com', 'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' } },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan (app IA locale)' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'LLM local sur PC modeste' },
+      url:
+        'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-app-low-end-pc',
+      headline: 'Meilleure IA locale pour PC modeste : 8 Go de RAM et sans GPU (2026)',
+      description:
+        'Quelles applications et quels modèles d\'IA locale fonctionnent sur un PC avec 8 Go de RAM sans GPU : Ollama, Jan, llama.cpp, GPT4All et llamafile, avec tailles de fichiers, voies d\'installation et réglages CPU tirés des docs des éditeurs.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan (app IA locale)',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'LLM local sur PC modeste',
+        },
       ],
-      'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['.article-intro', '.key-takeaways'],
+      },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': 'Meilleures apps d\'IA locale pour portables 8 Go RAM sans GPU en 2026',
-      'numberOfItems': 4,
-      'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': 'Runtime CPU le plus léger ; minimum 6 Go de RAM ; s\'associe au mieux à Phi-4 Mini Q4_K_M à 4–14 tokens par seconde sur 8 Go CPU seul.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'Interface graphique open source (Apache 2.0) ; minimum 8 Go de RAM pour les modèles 3B ; s\'associe au mieux à Gemma 4 E2B Q4_K_M à 3–11 tokens par seconde ; GUI la plus légère sur Apple Silicon 8 Go.' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': 'Vitesse au plus près du métal, binaires précompilés disponibles ; minimum 4 Go RAM ; s\'associe au mieux à SmolLM 2 1.7B Q4_K_M à 5–18 tokens par seconde ; le plus rapide sur matériel identique.' },
-        { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': 'Installeur en un clic, aucun droit admin requis ; s\'associe au mieux à Llama 3.2 1B Q4_0 à 3–10 tokens par seconde ; dernière version v3.10.0, février 2025 ; aucune mise à jour depuis le 27 mai 2025.' },
+      name: 'Applications d\'IA locale pour PC avec 8 Go de RAM sans GPU',
+      numberOfItems: 5,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'Terminal et application de bureau pour Windows, macOS et Linux ; aucun minimum de RAM fixe ; fonctionne sur le CPU ; licence MIT.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Jan',
+          description:
+            'Application de bureau open source ; 8 Go de RAM minimum sous Windows ; exige un processeur avec AVX2 ; marque chaque modèle Fits, May be slow ou Won\'t fit.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'llama.cpp',
+          description:
+            'Moteur en ligne de commande avec binaires précompilés et builds CPU ; le fichier de modèle fixe le besoin en RAM ; licence MIT.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            'Application de bureau indiquant 8 Go de RAM pour les modèles 3B ; dernière version v3.10.0 (25 février 2025) et aucune mise à jour depuis le 27 mai 2025, donc peut-être plus maintenue.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description:
+            'Exécuteur en un seul fichier sans installation, qui tourne sur la plupart des architectures de processeur ; sous Windows, seuls les exécutables de moins de 4 Go fonctionnent.',
+        },
       ],
     },
     breadcrumbSchema: {
@@ -1276,292 +1841,577 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'ロースペックPC向けベストローカルAIアプリ 2026年版（8GB RAM・GPUなし）',
-    seoTitle: '低スペックPC向けローカルAIアプリ：8GB・GPUなし2026',
+    title: '低スペックPC向けローカルAI：8GB RAM・GPUなしで動くアプリとモデル（2026年）',
+    seoTitle: '低スペックPC向けローカルAI｜8GB・GPUなし（2026年）',
     metaDescription:
-      'Ollama、Jan、llama.cpp、GPT4Allを8GB RAM・GPUなしで比較。コミュニティ報告のtok/秒、アプリ別の推奨モデル、CPU専用の速度設定を紹介します。',
-    twitterDescription:
-      '8GB RAM・GPUなしノートPCで動く4つのローカルAIアプリを比較。コミュニティ報告のtok/秒、設定、率直な評価。',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
-    current_hardware_mentioned: ['Intel UHD 620', 'Intel Iris Xe', 'AMD Ryzen 5 5500U', 'Apple M1 8GB', 'Intel Core i5-8250U'],
-    audience: '8GB RAM・専用GPUなしの4〜7年前のノートPCを所有し、初めてローカルAIアプリを選ぶユーザー。',
-    readTime: '11分で読める',
+      '低スペックPCでローカルAIを動かす方法。8GB RAMに収まるアプリとモデル、GPUなしでの使い方、ファイルサイズ、CPU向け設定を提供元の資料で整理しました。',
+    twitterDescription: '8GB RAM・GPUなしのPCでローカルAIを動かす方法。動くアプリ、収まるモデル、効く設定を提供元の公式資料で確認しました。',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
+    current_hardware_mentioned: [
+      '8GB RAM・専用GPUなし',
+      'AVX2対応CPU（Intel Haswell以降、AMD Excavator以降）',
+      'Intel Mac（x86、macOS 14以降）',
+      'Apple Silicon搭載Mac（M1以降）',
+    ],
+    audience: '8GB RAMで専用GPUのない古いPCや低価格PCを使っていて、最初のローカルAIアプリを選ぶ人。',
+    readTime: '13分で読める',
     educationalLevel: 'Beginner',
     primaryTerm: 'ロースペックPC ローカルAI',
-    targetKeywords: ['ローカルai 8gb ram', 'ロースペックpc llm', 'gpuなし ai', 'cpu専用 ローカルllm 2026', '古いノートpc ai'],
+    targetKeywords: ['ローカルai 低スペック', 'ローカルllm 低スペックpc', 'ローカルai 8gb', 'ローカルllm cpuのみ', 'ローカルai gpuなし'],
+    intro:
+      'ほかの環境については、[Windows](/ja/power-local-llm/best-local-ai-apps-for-windows)、[Linux](/ja/power-local-llm/best-local-ai-apps-for-linux)、[Raspberry Pi](/ja/power-local-llm/best-local-ai-apps-for-raspberry-pi)向けのローカルAIアプリ一覧と、[無料で使えるアプリ](/ja/power-local-llm/best-free-open-source-local-ai-apps)の一覧もご覧ください。',
     leadAnswerBlock:
-      '**8GB RAM・専用GPUなしのノートPCで実用的に動くアプリは4つあります：Ollama、Jan、llama.cpp、GPT4All。これらをPhi-4 Mini Q4（バランス最適）、SmolLM 2 1.7B Q4（最速）、またはLlama 3.2 1B Q4_0（GUI体験が最も滑らか）と組み合わせ、ワーキングセットを6GB以下に抑えます。メンテナンスされたGUIが必要ならJanを選んでください。** **警告：GPT4Allは2025年5月27日以降更新がなく（最終リリースは2025年2月25日のv3.10.0）、メンテナンスが終了している可能性があります — 頼る前に確認してください。**',
+      '**8GB RAM・GPUなしなら、クリックで使うJanか、ターミナルで使うOllamaを入れ、約3B（30億）パラメータ以下のモデルを選びます。[GPT4All](https://github.com/nomic-ai/gpt4all)は2025年5月27日以降更新がなく、メンテナンスが止まっている可能性があります。使う前に確認してください。**',
     quickAnswerTop: {
       ja: {
-        question: '8GB RAM・GPUなしのノートPCで一番動くローカルAIアプリは？',
+        question: '8GB RAM・GPUなしで動くローカルAIは？',
         answer:
-          'ターミナルに慣れている方はOllamaを選びます — 最も軽量なランタイムで、Phi-4 Mini Q4と組み合わせて旧Intel CPUで4〜8 tok/秒、Ryzen 5000 / Intel 12世代クラスのハードウェアで8〜14 tok/秒を実現します。コマンドラインを使わずクリーンなGUIが欲しい方はJanを選びます — Apache 2.0で、活発にリリースが続いており、ターミナル不要の最良の選択肢です。GPT4Allは、管理者権限のない業務用ノートPCの場合にのみ選んでください — 最終リリースは2025年2月のv3.10.0、最後のコード更新は2025年5月27日です。最大tok/秒を求め、コマンドラインで使えるならllama.cppを直接選びます。',
+          'JanとOllamaはどちらもCPUだけで動きます。Janはクリックで使えるアプリで、Windowsの最小要件に8GB RAMを挙げています。Ollamaはターミナルで使い、固定の最小要件はありません。モデルは約3B（30億）パラメータ以下から選びます。例えばLlama 3.2 3Bは2.0 GBです。',
         bullets: [
-          'Ollama — 最軽量CPUランタイム、ターミナル駆動、Phi-4 Miniとの相性が最高',
-          'Jan — フルGUI、オープンソース（Apache 2.0）、Apple Siliconネイティブ、8GB Macで最軽量',
-          'llama.cpp — ベアメタル速度、コマンドライン、SmolLM 2 / Gemma 4 E2Bとの相性が最高',
-          'GPT4All — 管理者権限なしでインストール可能だが、2025年5月27日以降更新なし（メンテナンス終了の可能性）',
-          '4つすべて無料、インストール後オフライン動作、標準GGUFモデルファイルをロード',
+          'Jan：デスクトップアプリ、Windowsで最低8GB RAM、AVX2対応CPUが必要',
+          'Ollama：ターミナルとデスクトップアプリ、固定のRAM最小要件なし、MITライセンス',
+          'llama.cppとllamafile：CPUで動くコマンドラインの選択肢',
+          'GPT4All：2025年5月27日以降更新なし、メンテナンス停止の可能性',
+          'モデルファイル：Llama 3.2 1Bは1.3 GB、Llama 3.2 3Bは2.0 GB、Phi-4 Miniは2.5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: '重要ポイント', anchor: '#key-takeaways' },
-      { label: '比較表', anchor: '#comparison-table' },
-      { label: 'どれを選ぶべきか？', anchor: '#which-one' },
-      { label: 'tok/秒ベンチマーク（専用GPUなし、8GB RAM）', anchor: '#cpu-benchmarks' },
-      { label: 'メモリ圧とサーマルスロットリング', anchor: '#memory-thermals' },
-      { label: '8GB RAMでアプリ別ベストモデル', anchor: '#best-models' },
-      { label: '8GBに収まる新しい小型モデル', anchor: '#newer-small-models' },
-      { label: '速度を向上させる設定', anchor: '#settings' },
-      { label: '統合グラフィックスは使う価値がある？', anchor: '#igpu' },
-      { label: 'よくある間違い', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: '関連記事', anchor: '#related-reading' },
+      {
+        label: '重要ポイント',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: '8GB RAMのPCで動くもの',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'GPUなしでローカルAIを動かす方法',
+        anchor: '#no-gpu',
+      },
+      {
+        label: '8GB RAM・GPUなしで動くアプリの比較',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'PCに合うアプリの選び方',
+        anchor: '#which-one',
+      },
+      {
+        label: '8GB RAMに収まるモデルとファイルサイズ',
+        anchor: '#best-models',
+      },
+      {
+        label: '低スペックPCで効く設定',
+        anchor: '#settings',
+      },
+      {
+        label: '統合グラフィックス：使う前に確認する',
+        anchor: '#igpu',
+      },
+      {
+        label: '8GB・GPUなしPCでよくある間違い',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: '関連記事',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — 2026年最軽量のCPUランタイム、バックグラウンドサーバーとして動作、最良のアプリ＋モデル組み合わせ：Ollama + Phi-4 Mini Q4で8GB CPU専用環境にて4〜14 tok/秒。',
-          '**Jan** — フルGUI、Apache 2.0オープンソース、Apple Siliconネイティブ、8GB MacBook AirやM1 Mac mini向けの最軽量GUIアプリ。',
-          '**llama.cpp** — 同一ハードウェアで最速tok/秒（Ollama比5〜15％高速、GPT4All比15〜25％高速）、ビルド済みバイナリもあります（最速を狙うなら自分でコンパイル）。',
-          '**GPT4All** — 管理者権限不要のインストールパスを持つ4つのうち唯一のGUIアプリだが、2025年5月27日以降更新がなく（最終リリースは2025年2月25日のv3.10.0）メンテナンス終了の可能性があるため、第一候補ではなく代替手段として扱うべき。',
-          '**8GB / GPUなしでのベストモデル：** バランス重視ならPhi-4 Mini 3.8B Q4_K_M、最大速度重視ならSmolLM 2 1.7B Q4、最も滑らかなチャット体験ならLlama 3.2 1B Q4_0。',
-          '**同一CPUでの速度ランキング：** llama.cpp > Ollama > Jan > GPT4All。差は15〜25％であり、2〜3倍ではありません。',
-          '**8GB RAMで7B+モデルを実行しないでください** — コンテキストウィンドウ圧とOSそのものがスワップを誘発し、スループットを5〜10倍低下させます。',
+          '**8GB RAM：** [Jan](https://docs.jan.ai/desktop/install/windows)はWindowsの最小要件に8GB RAMを挙げ、[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)は3Bモデル向けに8GBを挙げています。[Ollama](https://ollama.com)とllama.cppは固定の最小要件を示していないため、選ぶモデルファイルが上限を決めます。',
+          '**GPUなし：** Ollama、Jan、llama.cpp、GPT4All、llamafileはいずれもCPUで動かせます。JanはWindowsでAVX2対応CPUが必要です。',
+          '**まずはJanかOllamaから。** Janはクリックで使えるアプリです。Ollamaはターミナル向けで、Windows、macOS、Linuxで動き、標準では管理者権限なしでインストールされます。',
+          '**約3B（30億）パラメータ以下のモデルを選びます。** Ollamaライブラリでは、Llama 3.2 3Bは2.0 GB、Granite 4.1 3Bは2.1 GB、Phi-4 Miniは2.5 GBです。',
+          '**GPT4Allは2025年5月27日以降更新がありません**（最新リリースは2025年2月25日のv3.10.0）。メンテナンスが止まっている可能性があるため、予備として考えてください。',
+          '**このページに速度の数値はありません**。PromptQuorumはこれらのアプリを8GBのハードウェアでテストしていません。`ollama run <model> --verbose`またはllama.cppの`llama-bench`で、お使いのPCを計測してください。',
+          '**ファイルがRAMをほぼ埋めるモデルは避けます。** Gemma 4 E4BはOllamaライブラリで6.6 GBあり、8GBのPCでは余裕がほとんど残りません。',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: '8GB RAMのPCで動くもの',
+        content:
+          '**8GB RAMでは、約30億パラメータ以下のモデルを使い、ファイルは8GBよりかなり小さいものにします。OSやほかのプログラムもメモリを使うためです。** Ollamaライブラリには各モデルのファイルサイズが載っているので、ダウンロード前に収まるかどうか確認できます。',
+        items: [
+          '**提供元の説明：** [Jan](https://docs.jan.ai/desktop/install/windows)はWindowsの最小要件に8GB RAM（推奨は16GB）を挙げています。Macでは、[Janのドキュメント](https://docs.jan.ai/desktop/install/mac)によれば8GBで3Bまでのモデルが通常は快適に動きます。[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)は16GB、3Bモデルなら8GBとしています。[GreenCube](https://greencube.app)は8GB以上のRAMを積んだWindowsで動くとしています。Ollamaとllama.cppは固定のRAM最小要件を示していません。',
+          '**約3Bパラメータ以下から始めます。** Ollamaライブラリでは、Llama 3.2 3Bは2.0 GB、Granite 4.1 3Bは2.1 GB、Phi-4 Mini（3.8B）は2.5 GBです。ほかのモデルは下の表にあります。',
+          '**ファイルサイズはメモリの一部にすぎません。** [Ollamaのドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)によると、コンテキスト長を大きくするとモデルに必要なメモリが増えます。VRAMが24 GiB未満のマシン、つまりこのガイドのすべてのPCでは、既定のコンテキストは4kトークンです。',
+          '**ダウンロード前に収まるか確認します。** [JanのモデルHub](https://docs.jan.ai/desktop/manage-models)は、各モデルをお使いのハードウェア向けに「Fits」「May be slow」「Won\'t fit」で表示します。',
+          '**読み込み後にも確認します。** Ollamaでは`ollama ps`で、読み込んだモデルと使用中のプロセッサ、コンテキスト長を確認できます。',
+          '**大きなモデルは試してみる扱いです。** ファイルサイズでは、Granite 4.1 8Bは5.3 GB、Ministral 3 8Bは6.0 GB、Gemma 4 E4Bは6.6 GBです（Ollamaライブラリ）。OSとコンテキストを数える前に、8GBのPCの大半を使ってしまいます。PromptQuorumは8GBのハードウェアでテストしていません。',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'PromptQuorumはこれらのアプリを8GBのハードウェアでテストしていないため、このページにはトークン毎秒の数値を載せていません。お使いのPCを計測する方法は設定のセクションにあります。',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'GPUなしでローカルAIを動かす方法',
+        content:
+          '**このガイドのアプリはどれもCPUだけで動かせます。グラフィックスカードは不要です。** 必要なのは、小さなモデルを選ぶことと、アプリが想定どおりCPUを使っているか確認することです。',
+        items: [
+          '**Ollama：** `ollama ps`で使用中のプロセッサが分かります。[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)によると、100% CPUはモデルがすべてシステムメモリに読み込まれたことを意味します。Intel Macでは、[macOSのドキュメント](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)のとおりCPUのみで動きます。',
+          '**Jan：** [ドキュメント](https://docs.jan.ai/desktop/manage-models)によると、llama.cppエンジンがGGUFモデルをCPUまたはGPUでローカル実行します。Windowsではx64でAVX2対応のCPU、つまりIntel Haswell（2013年）以降またはAMD Excavator（2015年）以降が必要です（[JanのWindows要件](https://docs.jan.ai/desktop/install/windows)）。',
+          '**llama.cpp：** [リリースページ](https://github.com/ggml-org/llama.cpp/releases)から構築済みバイナリをダウンロードするか、[ビルドガイド](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)のとおり`cmake -B build`と`cmake --build build --config Release`でCPU向けにビルドします。',
+          '**llamafile：** [Mozillaのllamafile](https://github.com/mozilla-ai/llamafile)は、モデルと実行環境を1つのファイルにまとめたもので、ほとんどのOSとCPUアーキテクチャでインストールなしに動きます。Windowsでは4GB未満の実行ファイルのみ動作します。',
+          '**GPT4All：** [システム要件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)では、最小のCPUとしてIntel Core i3-2100、Pentium 7505、Celeron 6305、AMD FX-4100が挙げられています。',
+          '**AVX2を確認します。** [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)によると、IntelはHaswell（2013年）以降のチップにAVX2を備えていますが、CeleronとPentiumのモデルはTiger Lake（2020年）以降です。お使いのCPUの正確な型番は、メーカーの仕様で確認してください。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '応答が遅すぎる場合は、ほかを変える前に小さなモデルへ切り替えてください。Llama 3.2 1BはOllamaライブラリで1.3 GBです。',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Ollama、Jan、llama.cpp、GPT4Allは8GB RAM・GPUなしでどう比較できるか？',
+        title: '8GB RAM・GPUなしで動くアプリの比較',
         content:
-          '以下の範囲はllama.cpp上流ベンチマークスレッド、Hugging Faceモデルカード値、r/LocalLLaMAテストレポート（8GB統合グラフィックスノートPC：Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8GB）から集計したものです。報告されたtok/秒はモデルロード後の200トークン生成に基づきます（PromptQuorum自身が測定したものではありません）。デフォルトコンテキストウィンドウ2048（特記なき場合）。GitHubの最新リリース：Ollama v0.40.22（2026年12月5日）、Jan v0.8.8（2026年10月28日）、GPT4All v3.10.0（2025年2月リリース、最後のコード更新は2025年5月27日）。',
+          '**CPUで動くアプリは5つです：Ollama、Jan、llama.cpp、GPT4All、llamafile。** 表は速度テストではなく、各提供元のハードウェア情報と、各アプリのディレクトリ記録に基づいています。GitHubの最新リリース（2026年12月26日時点）：Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)（2026年12月24日）、Jan [v0.8.8](https://github.com/janhq/jan/releases)（2026年10月28日）、llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases)（2026年12月16日）、GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0)（2025年2月25日、最後のコードpushは2025年5月27日）。',
         snippetBlocks: [
-          { type: 'one-sentence', text: '8GB RAM・専用GPUなしのノートPCでは、Phi-4 Mini Q4_K_Mと組み合わせたOllamaが最良のオールラウンドローカルAIセットアップです — GUIアプリより速い生成、最低の熱負荷、最広のモデルライブラリを備えています。' },
-          { type: 'plain-terms', text: '8GB RAM・GPUなしのロースペックPCでは：Ollamaをインストールし、`ollama pull phi4-mini`を実行、次に`ollama run phi4-mini`を実行します。CPUに応じて4〜14 tok/秒で動作 — 遅いですが、プロンプトを送って回答を待つ用途では実用的です。ターミナル不要の代替手段としては、Janが通常のアプリのようにインストールでき、8GBに収まるモデルにキュレートされたリストを提供します。' },
+          {
+            type: 'one-sentence',
+            text:
+              '8GB RAM・GPUなしでは、Jan（クリック操作）とOllama（ターミナル）の2つから始めて、約3Bパラメータ以下のモデルと組み合わせます。',
+          },
+          {
+            type: 'plain-terms',
+            text:
+              'JanかOllamaをインストールし、Llama 3.2 3B（Ollamaライブラリで2.0 GB）のような小さなモデルをダウンロードして質問します。Ollamaでは`ollama run llama3.2:3b`です。Janは各モデルをお使いのハードウェア向けに「Fits」「May be slow」「Won\'t fit」で表示します。',
+          },
         ],
         callouts: [
-          { type: 'note', text: 'Apple M1 8GBは、この表内のすべての4アプリで8GB x86ノートPCを一貫して上回ります。Apple Silicon Macが利用可能であれば、それは低RAMハードウェアでローカルAIを動かす最良の選択肢です — ユニファイドメモリアーキテクチャによって、CPUとGPUが同じRAMを高帯域で共有できます。これは速度上の利点であって容量が増えるわけではありません。8GBの一部はmacOSが使うため、Phi-4 MiniやSmolLM 2 1.7Bのような小型モデルを選び、他のアプリを閉じてください。16GBなら余裕が増えます。' },
+          {
+            type: 'note',
+            text:
+              'Mac：JanはmacOS 13.6以降のApple Silicon（M1以降）が必要で、Intel Macにはもう対応していません。macOSのOllamaはmacOS 14（Sonoma）以降が必要で、Apple Mシリーズチップ（GPU対応）か、x86 Macで（CPUのみ）動きます。',
+          },
         ],
-        columns: ['アプリ', '最低RAM', 'ベストモデル（8GB制約）', 'tok/秒（dGPUなし）', '発熱', '評価'],
+        columns: ['アプリ', '使い方', 'ハードウェア（提供元資料）', 'ライセンス', '評価'],
         rows: [
-          { 'アプリ': '[Ollama](https://ollama.com)', '最低RAM': '6 GB', 'ベストモデル（8GB制約）': 'Phi-4 Mini Q4_K_M', 'tok/秒（dGPUなし）': '4〜14 tok/秒', '発熱': '低', '評価': 'バランス最良 — 最初に選ぶべき' },
-          { 'アプリ': '[Jan](https://jan.ai)', '最低RAM': '8 GB (3B)', 'ベストモデル（8GB制約）': 'Phi-4 Mini Q4_K_M', 'tok/秒（dGPUなし）': '3〜11 tok/秒', '発熱': '中', '評価': '最良のGUI — ターミナル不要の選択肢' },
-          { 'アプリ': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', '最低RAM': '4 GB', 'ベストモデル（8GB制約）': 'SmolLM 2 1.7B Q4_K_M', 'tok/秒（dGPUなし）': '5〜18 tok/秒', '発熱': '低', '評価': '最速、コマンドライン' },
-          { 'アプリ': '[GPT4All](https://nomic.ai/gpt4all)', '最低RAM': '8 GB（3Bモデル）', 'ベストモデル（8GB制約）': 'Llama 3.2 1B Q4_0', 'tok/秒（dGPUなし）': '3〜10 tok/秒', '発熱': '低', '評価': '代替 — 2025年5月以降更新なし' },
+          {
+            'アプリ': '[Ollama](https://ollama.com)',
+            '使い方': 'ターミナルとデスクトップアプリ',
+            'ハードウェア（提供元資料）': 'Windows 10 22H2以降、macOS 14以降',
+            'ライセンス': 'MIT',
+            '評価': 'ターミナルを使うなら第一候補',
+          },
+          {
+            'アプリ': '[Jan](https://jan.ai)',
+            '使い方': 'デスクトップアプリ',
+            'ハードウェア（提供元資料）': '最低8GB RAM、AVX2対応CPU',
+            'ライセンス': 'Apache 2.0（派生版）',
+            '評価': 'ターミナルなしなら第一候補',
+          },
+          {
+            'アプリ': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            '使い方': 'コマンドライン',
+            'ハードウェア（提供元資料）': 'CPU向けビルド、RAMはモデル次第',
+            'ライセンス': 'MIT',
+            '評価': '自由度は高いが手作業が多い',
+          },
+          {
+            'アプリ': '[GPT4All](https://nomic.ai/gpt4all)',
+            '使い方': 'デスクトップアプリ',
+            'ハードウェア（提供元資料）': '3Bモデルに8GB RAM',
+            'ライセンス': 'MIT',
+            '評価': '予備：2025年5月27日以降更新なし',
+          },
+          {
+            'アプリ': '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            '使い方': 'コマンドライン、1ファイル',
+            'ハードウェア（提供元資料）': 'インストールなしで動作',
+            'ライセンス': 'Apache 2.0',
+            '評価': '持ち運びやすい、コマンドラインのみ',
+          },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: '低スペックPCのローカルAI：8GB RAM・GPUなしでのllama.cpp、Ollama、Jan、GPT4Allのtok/秒比較',
-        imageCaption:
-          '8GB RAM・GPUなしでのtok/秒：llama.cppは5〜18 tok/秒（最速、コマンドライン）、Ollamaは4〜14 tok/秒（バランス最良）、Janは3〜11 tok/秒（最良のGUI、Apple Siliconネイティブ）、GPT4Allは3〜10 tok/秒（2025年5月以降更新なし）。',
       },
       whichOne: {
         id: 'which-one',
-        title: 'どれを選ぶべきか？',
-        content: '**最適なアプリは、ターミナルが使えるか、Windows / Macどちらか、CPUの世代の3点で決まります。** 以下の判断ショートカットを使ってください：',
-        rows: [
-          { '状況': 'Windows 10ノートPC、8GB RAM、ターミナル経験なし', '選択': 'Jan' },
-          { '状況': '最新Ryzen / Intel 12世代、8GB、ターミナルに慣れている', '選択': 'Ollama' },
-          { '状況': 'MacBook Air M1 / Mac mini M1 8GB', '選択': 'Janまたは Ollama' },
-          { '状況': 'Linuxノート、最大tok/秒を求める', '選択': 'llama.cpp' },
-          { '状況': '4GB RAMマシン（仕様未満）', '選択': 'llama.cpp + Llama 3.2 1B Q4_0' },
-          { '状況': '旧Intel Core i5-8250U / i7-7700Uクラス CPU', '選択': 'Ollama + SmolLM 2 1.7B' },
-          { '状況': 'macOS 14以降のIntel Mac（2015〜2020年）', '選択': 'Ollama（CPU専用）+ SmolLM 2 1.7B' },
-          { '状況': 'Linux dev mode対応Chromebook', '選択': 'llama.cpp + SmolLM 2' },
-          { '状況': 'ドライバインストール不可の業務用ノートPC', '選択': 'GPT4All（ドライバ不要 / 管理者権限不要）' },
-          { '状況': 'Windows PC、8GB、ターミナル不要、モデルは選びたくない、買い切りなら支払える', '選択': 'GreenCube（有料、PromptQuorumは未テスト）' },
-        ],
+        title: 'PCに合うアプリの選び方',
+        content: '**ターミナルを使うかどうかと、お使いのシステムで選びます。** 目安は次のとおりです。',
         columns: ['状況', '選択'],
-        callouts: [
-          { type: 'tip', text: '迷ったらOllamaから始めてください。すべてのOSで動作し、`ollama pull [モデル名]`でモデルをダウンロードでき、後で他のツールと統合したい場合のためにOpenAI互換APIを公開しています。ターミナルが使えない場合は、Janが正しい代替肢です — 同じモデル、コマンドライン不要で、今も活発にリリースされています。GPT4Allは、管理者権限が得られない場合にのみ選んでください。' },
-        ],
-      },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: '実際のロースペックハードウェアで各アプリはどれくらい速いか？',
-        content: '**8GB RAM・専用GPUなしの代表的マシンでのtok/秒。** 数値はllama.cpp上流ベンチマークスレッド、Hugging Faceモデルカードデータ、r/LocalLLaMAハードウェアタグ付きテストからのコミュニティ報告範囲です。各セルはデフォルト設定での報告実行の典型範囲（外れ値除外）。',
-        columns: ['ハードウェア', 'モデル', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
         rows: [
-          { 'ハードウェア': 'Intel Core i5-8250U + UHD 620（2018年ウルトラポータブル）', 'モデル': 'Phi-4 Mini Q4_K_M', 'Ollama': '4〜6 tok/秒', 'Jan': '3〜5 tok/秒', 'llama.cpp': '5〜7 tok/秒', 'GPT4All': '3〜5 tok/秒' },
-          { 'ハードウェア': 'AMD Ryzen 5 5500U + Vega 7（2021年エントリー）', 'モデル': 'Phi-4 Mini Q4_K_M', 'Ollama': '8〜11 tok/秒', 'Jan': '7〜9 tok/秒', 'llama.cpp': '9〜13 tok/秒', 'GPT4All': '6〜9 tok/秒' },
-          { 'ハードウェア': 'Intel Core Ultra 5 125H + Arc iGPU（2024年ミドルレンジ）', 'モデル': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10〜14 tok/秒', 'Jan': '9〜12 tok/秒', 'llama.cpp': '12〜18 tok/秒', 'GPT4All': '8〜11 tok/秒' },
-          { 'ハードウェア': 'Apple M1 8GB（MacBook Air 2020）', 'モデル': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28〜40 tok/秒', 'Jan': '26〜38 tok/秒', 'llama.cpp': '32〜48 tok/秒', 'GPT4All': '20〜30 tok/秒' },
-          { 'ハードウェア': 'Apple M1 8GB', 'モデル': 'Phi-4 Mini Q4_K_M', 'Ollama': '12〜18 tok/秒', 'Jan': '11〜17 tok/秒', 'llama.cpp': '14〜20 tok/秒', 'GPT4All': '9〜14 tok/秒' },
-          { 'ハードウェア': 'Intel Core i5-8250U', 'モデル': 'SmolLM 2 1.7B Q4_K_M', 'Ollama': '10〜14 tok/秒', 'Jan': '9〜13 tok/秒', 'llama.cpp': '12〜16 tok/秒', 'GPT4All': '8〜12 tok/秒' },
+          {
+            '状況': 'Windowsノート、ターミナルは使わない',
+            '選択': 'Jan',
+          },
+          {
+            '状況': 'ターミナルに抵抗がない',
+            '選択': 'Ollama',
+          },
+          {
+            '状況': 'Apple Silicon搭載Mac（M1以降）',
+            '選択': 'JanまたはOllama',
+          },
+          {
+            '状況': 'macOS 14以降のIntel Mac',
+            '選択': 'Ollama（CPUのみ）',
+          },
+          {
+            '状況': 'Linuxで設定を細かく制御したい',
+            '選択': 'llama.cpp',
+          },
+          {
+            '状況': '管理者権限のない業務用ノートPC',
+            '選択': 'Ollama（標準でホームフォルダにインストール）',
+          },
+          {
+            '状況': '何もインストールできないPC',
+            '選択': 'llamafile（1ファイル、インストール不要）',
+          },
+          {
+            '状況': 'Windows PC、モデル選びは不要、買い切り希望',
+            '選択': 'GreenCube（有料、PromptQuorumは未テスト）',
+          },
         ],
         callouts: [
-          { type: 'note', text: 'Apple Siliconがこの表で支配的なのは、M1のユニファイドメモリアーキテクチャにより、GPUとCPUが同じRAMを高帯域幅で共有できるためです。専用GPUなしのx86ノートでは、統合グラフィックスはオフロードオーバーヘッドのペナルティに見合わないことがほとんどです — 下のiGPUセクションを参照してください。' },
+          {
+            type: 'tip',
+            text: '迷ったら、ターミナルを使うならOllama、使わないならJanから始めてください。どちらもCPUだけで動きます。',
+          },
         ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: 'なぜ8GB RAMは窮屈に感じるのか、ノートPCはいつスロットルするのか？',
-        content:
-          '**8GB RAMでは、モデルロード前にOSが既に2.5〜3.5GBを消費しており、モデルとそのKVキャッシュに残るのは4.5〜5.5GBです。** この上限により、Phi-4 Mini（3.8B Q4 ≈ 2.5 GB）が実用的なスイートスポットとなり、持続使用ではあらゆる量子化の7Bモデルが除外されます。',
-        items: [
-          '**ワーキングセット vs システムRAM：** ディスク上のモデルファイルはロード後のワーキングセットより小さくなります。Phi-4 Mini Q4_K_Mはディスク上で ≈ 2.5 GBですが、2048トークンコンテキストのKVキャッシュを追加すると、RAM上では ≈ 3.0〜3.5 GBになります。コンテキストを1024に減らすと ≈ 400 MB節約できます。',
-          '**スワップデス：** ワーキングセットが物理RAMを超えると、macOSとLinuxはSSDにページングを開始します。tok/秒は5〜10倍低下し、ノートPCは無反応になります。`vm_stat`（Mac）または`free -h`（Linux）を監視してください — 推論中にスワップが上昇している場合は、即座により小さいモデルに切り替えてください。',
-          '**ウルトラポータブルでのサーマルスロットリング：** ファンレスや単一ファンノート（MacBook Air M1、XPS 13、Surface Laptop Go）は、3〜5分の連続推論で熱限界に到達し、CPUクロックを20〜35％低下させます。tok/秒もそれに応じて低下します。',
-          '**コンテキスト長はメモリ税：** デフォルト4096コンテキストは事前に4096トークンのKVキャッシュを確保します。1Bモデルでは200〜300 MB、4Bモデルでは600〜900 MBです。長い入力が本当に必要でない限り、1024に切り詰めてください。',
-          '**バックグラウンドアプリはCPUモデルより重要：** 20タブのChromeウィンドウは1〜2 GB、Slackは400〜600 MBです。8GB RAMでは、4Bモデルをロードする前にこれらを閉じることが、利用可能な最大のtok/秒の単一ゲインになります。',
-        ],
-        callouts: [
-          { type: 'warning', text: '8GB RAMでは、Q2であっても7Bモデルを一切ロードしないでください。Q2 7Bはディスク上で ≈ 2.5 GBですが、ワーキングセット＋2048コンテキストでは ≈ 5.5 GBに達し、ほとんどのWindows / Linuxシステムでスワップに移行します。結果は5〜10倍の速度低下とフリーズしたUIです。' },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: '低スペックPCのローカルAI向け8GB RAM予算：Phi-4 Miniは収まり、7B Q4はスワップを招く',
-        imageCaption:
-          '8GB RAM予算の比較：Phi-4 Mini 3.8B Q4はOS約3GB＋モデル/KVキャッシュ約3.5GBを使用し約1.5GBが空きますが、7B Q4モデルは合計約9GBが必要で、8GBの上限を1GB超え、スワップを引き起こしてtok/秒を5〜10倍低下させます。',
       },
       bestModels: {
         id: 'best-models',
-        title: '各アプリでどのモデル・量子化をロードすべきか？',
+        title: '8GB RAMに収まるモデルとファイルサイズ',
         content:
-          '**8GB RAM・専用GPUなしでは、Q4_K_M以下で4Bパラメータ未満を維持してください。** Q4_K_Mは2026年の標準量子化です — FP16比でperplexity ≈ 1％減、RAM半分、Hugging Face上のほとんどのGGUFビルドのデフォルト。アプリ別リスト：',
+          '**以下のサイズはOllamaライブラリに載っているダウンロードサイズです。コンテキスト長とほかのプログラム用に余裕を残してください。** 量子化が小さいほどファイルも小さくなります。Phi-4 MiniはQ4_K_Mで2.5 GB、Q8_0で4.1 GB、FP16で7.7 GBです。',
+        columns: ['モデル', 'Ollamaタグ', 'ファイルサイズ', 'コンテキスト長'],
+        rows: [
+          {
+            'モデル': 'Llama 3.2 1B',
+            'Ollamaタグ': 'llama3.2:1b',
+            'ファイルサイズ': '1.3 GB',
+            'コンテキスト長': '128K',
+          },
+          {
+            'モデル': 'Llama 3.2 3B',
+            'Ollamaタグ': 'llama3.2:3b',
+            'ファイルサイズ': '2.0 GB',
+            'コンテキスト長': '128K',
+          },
+          {
+            'モデル': 'Phi-4 Mini 3.8B',
+            'Ollamaタグ': 'phi4-mini',
+            'ファイルサイズ': '2.5 GB',
+            'コンテキスト長': '128K',
+          },
+          {
+            'モデル': 'SmolLM2 1.7B (Q8_0)',
+            'Ollamaタグ': 'smollm2:1.7b',
+            'ファイルサイズ': '1.8 GB',
+            'コンテキスト長': '8K',
+          },
+          {
+            'モデル': 'Qwen3.5 0.8B',
+            'Ollamaタグ': 'qwen3.5:0.8b',
+            'ファイルサイズ': '1.2 GB〜',
+            'コンテキスト長': '256K',
+          },
+          {
+            'モデル': 'Qwen3.5 2B',
+            'Ollamaタグ': 'qwen3.5:2b',
+            'ファイルサイズ': '2.7 GB〜',
+            'コンテキスト長': '256K',
+          },
+          {
+            'モデル': 'Qwen3.5 4B',
+            'Ollamaタグ': 'qwen3.5:4b',
+            'ファイルサイズ': '3.3 GB〜',
+            'コンテキスト長': '256K',
+          },
+          {
+            'モデル': 'Granite 4.1 3B',
+            'Ollamaタグ': 'granite4.1:3b',
+            'ファイルサイズ': '2.1 GB',
+            'コンテキスト長': '128K',
+          },
+          {
+            'モデル': 'Ministral 3 3B',
+            'Ollamaタグ': 'ministral-3:3b',
+            'ファイルサイズ': '3.0 GB',
+            'コンテキスト長': '256K',
+          },
+          {
+            'モデル': 'Gemma 4 E2B',
+            'Ollamaタグ': 'gemma4:e2b',
+            'ファイルサイズ': '4.6 GB',
+            'コンテキスト長': '128K',
+          },
+        ],
         items: [
-          '**Ollama：** `ollama pull phi4-mini`（Phi-4 Mini 3.8B Q4_K_M、≈ 2.5 GB）がデフォルト推奨。最大速度なら`ollama pull smollm2:1.7b`（≈ 1.8 GB）、洗練されたチャットなら`ollama pull llama3.2:1b-instruct-q5_K_M`（≈ 0.9 GB）。',
-          '**GPT4All：** アプリ内モデルブラウザを使用 → 「Llama 3.2 1B Instruct Q4_0」（≈ 0.8 GB）が最軽量インストール、RAMが許せば「Phi-4 Mini Q4_K_M」。GPT4Allのデフォルトは保守的に調整されているため表示される項目はすべて動作しますが、カタログは2025年2月のv3.10.0ビルド以降更新されておらず、Gemma 4 E2Bのような新しいモデルは含まれていません。',
-          '**Jan：** キュレーションされたカタログを使用 → Apple Siliconでは「Gemma 4 E2B Instruct Q4_K_M」（Ollamaの`gemma4:e2b`で≈ 4.6 GB。8GBでは余裕がないため、他のアプリを閉じてコンテキストを短縮）、x86では「Phi-4 Mini Q4_K_M」。JanはあらゆるGGUFのHugging Face URL貼り付けも受け付けます。',
-          '**llama.cpp：** Hugging FaceからGGUFを直接ダウンロード — `bartowski/Phi-4-mini-instruct-GGUF`、`bartowski/SmolLM2-1.7B-Instruct-GGUF`、または`bartowski/Llama-3.2-1B-Instruct-GGUF`。`./llama-cli -m model.gguf -p "..." -c 1024 -t 4`で実行。',
-          '**8GB / GPUなしで避けるべき：** あらゆる量子化の7Bモデル、Q5_K_M超のモデル（品質ゲイン無視できるほど、RAMコスト2倍）、ベースモデル — 使用可能な出力のために常に`-instruct`または`-chat`バリアントを選択してください。',
+          '**Ollama：** `ollama pull llama3.2:3b`のあと`ollama run llama3.2:3b`を実行します。`--verbose`を付けると所要時間が表示されます。',
+          '**Jan：** Hubを開いて「Fits」の表示を確認するか、Hugging FaceのモデルIDやリンクを貼り付けます。GGUFファイルのインポートにも対応しています。',
+          '**llama.cpp：** GGUFファイルは`-m`で指定するか、`-hf <user>/<model>`でHugging Faceから取得します。量子化の既定はQ4_K_Mです。',
+          '**SmolLM2 1.7B：** 既定のタグ`smollm2:1.7b`はQ8_0ビルドで1.8 GBです。Q4_K_Mビルドの`smollm2:1.7b-instruct-q4_K_M`は1.1 GBです。',
+          '**ライセンス：** Qwen3.5-4B、Granite 4.1 3B、Ministral 3 3BのHugging Faceモデルカードには、Apache 2.0と記載されています。',
         ],
         callouts: [
-          { type: 'tip', text: 'Q4_K_MはQ4_0と同じではありません。Q4_K_Mはより賢い混合精度スキームを使用し、同サイズで品質が ≈ 5〜10％良好です。両方が利用可能な場合は常にQ4_K_Mを選択してください。' },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: '8GB RAMに収まる新しい小型モデルはどれですか？',
-        content:
-          '**ファイルサイズの上では、新しい小型モデルのいくつかが8GBの予算に収まりますが、PromptQuorumは8GB・GPUなしのハードウェアでいずれもテストしていません。** サイズはOllamaライブラリのデフォルトタグの値です。コンテキスト1024のKVキャッシュ分として約0.5〜1GBを加えてください。',
-        items: [
-          '**Qwen3.5（Alibaba Qwen）：** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5)は1.2GB、`qwen3.5:2b`は2.7GB、`qwen3.5:4b`は3.3GBです。3つともテキストと画像の入力、256Kのコンテキストウィンドウが記載されており、Hugging FaceのモデルカードにはApache 2.0とあります。8GBではコンテキストを1024に抑えてください。',
-          '**Granite 4.1 3B（IBM）：** [`granite4.1:3b`](https://ollama.com/library/granite4.1)は2.1GBで、コンテキストウィンドウは128Kです。Hugging FaceのモデルカードにはApache 2.0とあります。',
-          '**Ministral 3 3B（Mistral AI）：** [`ministral-3:3b`](https://ollama.com/library/ministral-3)は3.0GBで、テキストと画像の入力、256Kのコンテキストウィンドウに対応します。Hugging FaceのモデルカードにはApache 2.0とあります。',
-          '**Gemma 4 E2BとE4B（Google）：** Ollamaでは[`gemma4:e2b`](https://ollama.com/library/gemma4)が4.6GB、`gemma4:e4b`が6.6GBです。E4Bは8GBマシンでOSと併用できず、E2Bもぎりぎりです。',
-          '**選び方：** まずPhi-4 Mini（2.5GB）から始めます。同程度のサイズで新しいモデルを試すならQwen3.5 4B（3.3GB）またはGranite 4.1 3B（2.1GB）、4GBマシンならQwen3.5 0.8B（1.2GB）です。PromptQuorumはこれらの速度を測定していません。',
+          {
+            type: 'warning',
+            text:
+              'PromptQuorumは、これらのモデルを8GBのCPUのみのハードウェアでテストしておらず、速度も計測していません。サイズは2026年12月26日時点のOllamaライブラリによります。',
+          },
         ],
       },
       settings: {
         id: 'settings',
-        title: 'ロースペックPCでtok/秒を増やす設定は？',
-        content:
-          '**デフォルト設定は16GB RAMと専用GPU向けに調整されています。8GB CPU専用では、2つの設定が最も重要です：** コンテキスト長とスレッド数。',
+        title: '低スペックPCで効く設定',
+        content: '**8GB RAM・GPUなしでは、コンテキスト長とスレッド数をまず確認します。** 変更のたびに、お使いのPCで計測してください。',
         items: [
-          '**コンテキスト長 — 最大の単一ゲイン。** 4096（デフォルト）から1024に削減します。Ollamaでは：`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`。llama.cppでは：`-c 1024`。RAM節約：モデルにより400〜900 MB。tok/秒ゲイン：10〜20％。',
-          '**スレッド数 — 論理コアではなく物理コアに合わせる。** 旧CPU（i5-8250U、Ryzen 5 5500U）は物理4 / 論理8コアです。スレッド = 4に設定し、8にしないでください。llama.cppでは：`-t 4`。Ollamaでは：`/set parameter num_thread 4`。ハイパースレッディングは推論を阻害します。両スレッドが同じFP/SIMDユニットを争うためです。',
-          '**KVキャッシュ量子化 — q8_0に設定してKV RAMを半減。** llama.cpp：`--cache-type-k q8_0 --cache-type-v q8_0`。RAM節約：1024コンテキストで150〜400 MB、より高いコンテキストでさらに多く。品質への影響：知覚不能。',
-          '**スワップしやすいシステムではmlockをオフのままに。** llama.cppに`--mlock`を渡さないでください。8GBシステムでは、モデルをRAMにロックすると、OSがスマートなキャッシュ判断を行うのを妨げます。直感に反しますが、8GBのWindows 10/11では一貫して高速です。',
-          '**AVX2ビルドを明示的に使用。** ほとんどのプリビルドllama.cpp / Ollamaバイナリは、AVX2 / AVX-512を自動検出して正しいカーネルに切り替えます。自分でコンパイルした場合は`-DGGML_AVX2=ON`を渡してください。AVX-512検出：`cat /proc/cpuinfo | grep avx512`。AVX-512は対応CPU（Ice Lake / Tiger Lake / Rocket Lake / Zen 4+）でさらに10〜15％を提供します。',
+          '**コンテキスト長。** VRAMが24 GiB未満のPCでは、Ollamaの既定は4kトークンです。`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`か、Ollamaアプリの設定にあるスライダーで小さい値にできます。llama.cppでは`-c 1024`を使います。既定の0はモデルから長さを取ります。',
+          '**スレッド数。** llama.cppはCPUスレッド数を`-t`で指定し、既定は-1です。物理コア数と同じ値を試し、結果を比べてください。',
+          '**KVキャッシュの型。** llama.cppのKVキャッシュは既定でf16です。`-ctk q8_0 -ctv q8_0`でq8_0型に変えられます。',
+          '**推測せず計測します。** `ollama run <model> --verbose`は各応答のあとに所要時間を表示し、llama.cppの[llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench)は指定したスレッド数でのトークン毎秒の速度を報告します。',
+          '**CPUで動いているか確認します。** `ollama ps`で、読み込んだモデルがCPUとGPUにどう分かれているか分かります。',
+          '**モデルを読み込む前にほかのプログラムを閉じます。** ブラウザやチャットアプリは、モデルが使えるはずのメモリを使います。',
         ],
         callouts: [
-          { type: 'tip', text: '5つの最適化をすべて積み重ねると、同じモデル・同じハードウェアで効果が積み重なります。最大の単一ゲインは4096 → 1024のコンテキスト削減で、コールドプロンプトでのfirst-tokenタイムも大幅に短縮します。' },
+          {
+            type: 'tip',
+            text: '設定は一度に1つだけ変え、同じプロンプトで再実行すると、どの変更が効いたか分かります。',
+          },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: '統合グラフィックスはローカルAIに使う価値があるか？',
+        title: '統合グラフィックス：使う前に確認する',
         content:
-          '**ほとんどの8GB RAMノートPCでは答えはノーです — 推論はCPUに留めてください。** 統合グラフィックスはシステムRAMを共有するため、レイヤーをオフロードしても追加メモリは得られず、オフロードオーバーヘッドのペナルティが追加されるだけです。知っておくべき3つの例外：',
+          '**統合グラフィックスは任意と考え、アプリが実際に使っているか確認し、使っていなければCPUのままにします。** PromptQuorumは統合グラフィックスへのオフロードをテストしていません。',
         items: [
-          '**Apple Silicon（M1/M2/M3/M4）— はい、常に。** ユニファイドメモリアーキテクチャにより、「GPU」はCPUと同じRAMを同じ帯域幅で見ます。Ollama、Jan、llama.cppはすべてMacでフラグなしに自動でMetalアクセラレーションを使用します。これがM1 8GBがほとんどの8GB Windowsノートを2〜3倍上回る理由です。',
-          '**Intel Arc iGPU（Meteor Lake / Lunar Lake / Arrow Lake）— 場合によっては。** Intel Core Ultraチップ（Ultra 5 125H、Ultra 7 155H、Ultra 7 258V）はOpenVINOとSYCLアクセラレーションをサポートするArc iGPUを搭載しています。`-DGGML_SYCL=ON`付きllama.cppは、これらのチップでCPU専用比30〜60％高速。セットアップは簡単ではありません。',
-          '**AMD Ryzen 7000/8000＋Radeon 700M/800M iGPU — 実験的。** 統合RadeonでのROCmサポートは2026年時点で部分的かつ気難しいです。ドライバスタックのデバッグが好きでない限り、CPU専用が安全な選択。',
-          '**旧Intel UHD / Iris Plus / AMD Vega — スキップ。** これらのiGPUは現代AVX2 CPUカーネルを上回るためのFP16スループットとメモリ帯域幅が不足しています。CPUに留まってください。',
+          '**Apple Silicon：** [macOSのドキュメント](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)によると、OllamaはAppleのMシリーズチップでCPUとGPUに対応しています。MacのJanにはApple Silicon（M1以降）が必要です。',
+          '**Intel Mac：** Ollamaはx86 MacをCPUのみで対応します。',
+          '**WindowsとLinux：** [OllamaのGPUページ](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)は、NVIDIAのカード、ROCm経由のAMDのカード、Vulkan経由のその他のGPUを扱っています。GPUの利用を期待する前に、お使いのチップをそこで調べてください。',
+          '**Jan：** [Windowsの要件](https://docs.jan.ai/desktop/install/windows)には、NVIDIA、AMD、Intel Arcのカード向けにVRAM 6GB以上というGPU欄と、CPU側のAVX2が挙げられています。',
+          '**確認方法：** モデルを読み込み、`ollama ps`のプロセッサ欄を読み、それぞれの設定で計測した所要時間を比べます。',
         ],
         callouts: [
-          { type: 'tip', text: 'iGPUが使う価値があるかをチェックする最簡単なテスト：同じモデルをCPU専用 vs iGPUアクセラレートで10回生成し、tok/秒を比較します。Apple SiliconではiGPUが常に高速。x86統合グラフィックスでは答えはデバイス固有 — 仮定せずテストしてください。' },
+          {
+            type: 'tip',
+            text: '統合GPUはシステムRAMの一部を使うため、8GBのPCにメモリ容量は増えません。',
+          },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'よくある間違い',
-        content: '**8GB / GPUなしシステムでパフォーマンスを殺す5つの間違い**、それぞれの対処法付き：',
+        title: '8GB・GPUなしPCでよくある間違い',
+        content: '**8GB・GPUなしのPCで避けたい5つの間違いと、その対処法です。**',
         items: [
-          '**間違い1：「Q4ならディスクに収まるから」と7Bモデルをロード。** ディスクファイルはロード後のワーキングセットより小さくなります。7B Q4はディスク上 ≈ 4.4 GB、2048コンテキストではRAM上 ≈ 5.5〜6.5 GBで、8GB上限を超えてスワップを誘発します。**対処：** 4B以下に留めてください。Phi-4 Mini Q4_K_Mが一貫して収まる最高品質モデルです。',
-          '**間違い2：コンテキストウィンドウを4096のままにする。** デフォルト4096はモデルに加えて400〜900 MBのKVキャッシュを予約します。**対処：** 長い入力が本当に必要でない限り、コンテキストを1024に設定してください。`OLLAMA_CONTEXT_LENGTH=1024`（Ollama）、`-c 1024`（llama.cpp）。',
-          '**間違い3：Chrome、Slack、Spotifyを開いたまま実行。** それぞれ0.5〜2 GBを消費します。8GB RAMでは、OS後に ≈ 5 GBが残ります。バックグラウンドアプリはモデルロード前にスワップに押し込みます。**対処：** 推論前にAIアプリとメモウィンドウ以外をすべて閉じてください。',
-          '**間違い4：「品質のため」Q8_0を選ぶ。** 1B〜4Bモデルでは、Q4_K_MとQ8_0の品質差はチャット用途では人間の知覚閾値を下回りますが、Q8はRAMコストを2倍にしtok/秒を半減します。**対処：** タスクでQ8が役立つことを示す測定可能なベンチマークがない限り、Q4_K_Mに留めてください。',
-          '**間違い5：Raspberry Pi 4で十分と仮定する。** 4 GB RAMと1.5 GHz Cortex-A72は技術的にはTinyLlama 1Bを1〜3 tok/秒で動作させられますが、チャット用途には使い物になりません。**対処：** 8 GB RAM搭載のRaspberry Pi 5が現実的なARM SBCの下限であり、それでも8GB x86ノートPCの方が高速です。',
-        ],
-        callouts: [
-          { type: 'tip', text: '5つの間違いはすべて同じ根本原因を共有します：デスクトップ設定が制約付きノートPCに適用されると仮定すること。すべてのデフォルト（コンテキスト4096、Q8品質、全スレッド）は16〜32 GB RAM・専用GPUのマシン向けに調整されています。8GB CPU専用では、デフォルトを能動的に上書きする必要があります。このガイドの設定セクションを「ロースペックPCプリセット」と考え、最初の実行前に5つの最適化をすべて適用してください。' },
+          '**ファイルがRAMをほぼ埋めるモデルを読み込む。** ファイルは、動作中のモデルが必要とするメモリの一部にすぎません。**対処：** ファイルサイズをRAMと比べ、Janの「Fits」表示を探し、読み込み後に`ollama ps`を確認します。',
+          '**コンテキスト長を既定のままにする。** VRAMが24 GiB未満のPCでは、Ollamaは4kトークンで始まります。**対処：** 長い入力が不要なら、`OLLAMA_CONTEXT_LENGTH`（llama.cppでは`-c`）で小さくします。',
+          '**多くのプログラムを同時に動かす。** ブラウザのタブやチャットアプリは、モデルとメモリを奪い合います。**対処：** モデルを読み込む前に閉じます。',
+          '**既定でQ8_0やFP16をダウンロードする。** Phi-4 MiniはQ4_K_Mで2.5 GB、Q8_0で4.1 GBです。**対処：** 小さいビルドから始め、作業に足りないときだけ上げます。',
+          '**別のPCの速度の数値を信じる。** CPU、メモリ、モデルのすべてが結果を変えます。PromptQuorumはこれらのアプリを8GBのハードウェアでテストしていません。**対処：** `--verbose`か`llama-bench`で自分のPCを計測します。',
         ],
       },
       faq: {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: '4 GB RAMでローカルAIを実行できますか？', a: 'はい、ただしLlama 3.2 1B Q4_0（ディスク上 ≈ 0.8 GB）やSmolLM 2 360M（ディスク上 ≈ 0.25 GB）のような2B未満のモデルに限ります。GPT4Allの[システム要件](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)は最低16 GB RAM（3Bモデルなら8 GB）と記載しており、4 GBは公式サポートを下回ります。llama.cppは2B未満のモデルなら4 GBで動作しますが、インストーラー最低要件を持たないコマンドラインバイナリとして配布されています。最新CPUで3〜8 tok/秒、OSにほぼ余裕がないため、UI動作も明らかに鈍くなります。' },
-          { q: '古いIntel CPUはローカルAIで使えますか？', a: 'AVX2搭載（Haswell、2013年以降）のものは2026年でも動作します。実用的な下限はIntel Core i5-8250Uや旧Ryzen 5 2500Uで、Phi-4 Mini Q4が4〜6 tok/秒で動作します。AVX2非対応CPU（2013年以前のIntel、初代AMD Bulldozer）はロードはできますが1〜2 tok/秒で動作し、チャット用途には使えません。' },
-          { q: 'ローカルAIでノートPCが壊れますか？', a: 'いいえ。ローカル推論は通常のユーザー空間プロセスです — ハードウェアを破損させることはできません。最悪のケースはノートPCが熱くなり（ウルトラポータブルで90〜100°C）スロットルすることで、ファームウェアが自動的に保護します。これを避けるには、長時間セッションで冷却パッドを使用、室温を25°C以下に保ち、シャーシが触って不快なほど熱い場合は推論を停止してください。' },
-          { q: '統合グラフィックスで十分ですか？', a: 'Apple Silicon（M1+）では十分以上です — ユニファイドメモリによりiGPUが事実上低価格専用GPUとして機能します。Intel Core Ultra（Meteor Lake / Arrow Lake）ではSYCLをセットアップすれば30〜60％の追加速度が得られます。旧Intel UHD / Iris Plus / AMD Vegaでは、統合グラフィックスはCPUより遅く、使う価値はありません。' },
-          { q: 'CPU専用で最速のモデルは？', a: 'Llama 3.2 1B Q4_0とSmolLM 2 1.7B Q4_K_Mが最速の使用可能モデルです。Llama 3.2 1BはApple M1で25〜50 tok/秒、最新Ryzenまたは Intel CPUで12〜25 tok/秒に達します。SmolLM 2は同様の速度でやや洗練された執筆を提供します。4Bパラメータを超えるものはCPU専用システムで高速に感じる可能性が低いです。' },
-          { q: 'RAM追加はCPUアップグレードより効果的ですか？', a: '8GBシステムでは、16GBへの移行が最大の実用アップグレードです。Granite 4.1 8B Q4やQwen3 8B Q4のような7B〜8Bモデルがアンロックされるためです。CPUアップグレードは20〜50％多くのtok/秒、RAMアップグレードは2〜4倍の品質（1B〜4Bから7B〜8Bへの飛躍）を提供します。1つしかできない場合は、RAMを追加してください。' },
-          { q: 'Chromebookでローカルai を実行できますか？', a: 'Linux dev mode（Crostini）が利用可能な場合のみ。このガイドの4アプリはすべてLinuxコンテナで動作します — ARM Chromebookではソースからコンパイルしたllama.cppが最も信頼性が高く、x86 Chromebook（Intel）はOllamaやGPT4Allで動作します。パフォーマンスは基となるCPUに対応 — Intel Core i3 / i5 Chromebookは同等のWindowsノートPCのように動作します。' },
-          { q: '2026年でもWindows 10はローカルAIに使えますか？', a: 'はい。4アプリすべてがWindows 10 22H2をサポートします。Ollama、Jan、GPT4Allは署名付きWindowsインストーラーを提供し、llama.cppはGitHubリリースにプリビルドWindowsバイナリを提供します。2025年10月のWindows 10メインストリームサポート終了はインストールを妨げませんが、Microsoftの個人向け[拡張セキュリティ更新プログラム](https://www.microsoft.com/en-us/windows/extended-security-updates)に登録したPCは2027年10月まで保護されます。その後はLinuxデュアルブートやWindows 11への移行を検討してください。' },
-          { q: 'ローカルAIをまともに動かせる最安ノートPCは？', a: '中古2021〜2022年のThinkPad T14またはDell Latitude 5430（16 GB RAM、Ryzen 5 5500UまたはIntel i5-1235U）は2026年に約¥60,000〜80,000で、Phi-4 Mini Q4を8〜14 tok/秒で動作させます。さらに安価：8 GB Apple M1 MacBook Air中古は約¥80,000〜100,000で、ユニファイドメモリにより多くのx86ノートPCをtok/秒で凌駕します。' },
-          { q: '2026年でもGPT4Allをインストールして問題ありませんか？', a: 'インストールも動作も問題ありませんが、最新リリースは2025年2月25日のv3.10.0で、約21か月間新しいビルドが出ておらず、最後のコード更新は2025年5月27日です。実際上は、同梱カタログに新しいモデルアーキテクチャが追加されず、アプリ自体のセキュリティ修正も行われないということで、個人用マシンより業務用マシンで重く効いてきます。管理者権限のないロックされたノートPCという、メンテナンスが終了している可能性がある中で唯一残る利点が当てはまる場合にのみ使い、それ以外はJanを使ってください。' },
-          { q: 'Intel Macの8GB RAMでローカルAIは動きますか？', a: 'はい、ただしCPUのみです。[Ollamaの公式macOS要件](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)は、macOS Sonoma（14）以降で、Apple Mシリーズ（CPUとGPU）またはx86（CPUのみ）と記載しています。そのためmacOS 13以前のIntel Macでは現行のOllamaアプリを実行できません。[Jan](https://jan.ai)はユニバーサルmacOSビルドを提供し、[llama.cpp](https://github.com/ggml-org/llama.cpp)はどのIntel Macでもコンパイルできます。速度はApple M1ではなくベンチマーク表のIntelノートPCの行に近くなるため、SmolLM 2 1.7B Q4_K_MやPhi-4 Mini Q4_K_Mなど1.7B〜3.8Bのモデルにとどめてください。' },
-          { q: '古いCore i3・Celeron・PentiumのノートPCでローカルAIは動きますか？', a: '動く場合もあります。決め手はブランド名ではなくCPUの命令セットです。2013年以降（Haswell）のIntel Core i3はAVX2に対応していますが、第1世代Core i3、i3-3110MなどのIvy Bridge、Atom系のCeleron／Pentium Nシリーズ（Gemini Lake、N6000などのJasper Lake）は対応していません。インストール前にIntel ARKで正確な型番を確認してください。AVX2対応で8GB RAMなら、SmolLM 2 1.7B Q4_K_MかLlama 3.2 1B Q4_K_Mが現実的な上限です。AVX2がない場合、llama.cppは動作しますが、チャット用途には遅すぎることがほとんどです。' },
-          { q: 'Raspberry PiをローカルAIに使えますか？', a: '8 GB RAM搭載のRaspberry Pi 5はLlama 3.2 1B Q4を4〜7 tok/秒で動作 — 使用可能だが遅い。Pi 4 4 GBはTinyLlama 1Bで約2 tok/秒が上限。実際のチャット使用には、8 GB x86ノートPCやM1 MacBook Airの方が高速、中古で安価、セットアップが簡単です。Piは組み込み・エッジ・常時稼働ワークロードでのみ意味があります。' },
-          { q: 'Ollamaのコンテキスト長とスレッド数を設定する環境変数はどれですか？', a: 'コンテキスト長は`OLLAMA_CONTEXT_LENGTH`で設定します。例：`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`。詳細は[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)にあります。このFAQには`OLLAMA_NUM_CTX`や`OLLAMA_NUM_THREAD`という変数の記載はありません。スレッド数は、`ollama run`内で`/set parameter num_thread 4`を実行するか、APIのオプションで`"num_thread": 4`を指定します。' },
-          { q: 'GPUなしの8GB PCで動く新しい小型モデルはどれですか？', a: 'ファイルサイズの上では、Qwen3.5 0.8B/2B/4B（1.2/2.7/3.3GB）、Granite 4.1 3B（2.1GB）、Ministral 3 3B（3.0GB）がOSと併用できます（[Ollamaライブラリ](https://ollama.com/library)のサイズによる）。Gemma 4 E2Bは4.6GBでぎりぎりです。PromptQuorumは8GB・GPUなしのハードウェアでこれらをテストしていないため、まずPhi-4 Miniから始めて比較してください。' },
+          {
+            q: '8GB RAM・GPUなしのPCで動くローカルAIはどれですか？',
+            a:
+              '始めるならJanとOllamaの2つです。JanはWindowsの最小要件に8GB RAMを挙げており、ターミナルなしで使えます。Ollamaは固定のRAM最小要件を示さず、ターミナルで使います。どちらも約3B（30億）パラメータ以下のモデルと組み合わせます。例えばOllamaライブラリで2.0 GBのLlama 3.2 3Bです。llama.cppとllamafileはコマンドライン向けの選択肢で、GPT4Allは2025年5月27日以降更新がありません。',
+          },
+          {
+            q: 'GPUなしでローカルAIを動かせますか？',
+            a:
+              'はい。Ollama、Jan、llama.cpp、GPT4All、llamafileはいずれもCPUで動かせます。小さなモデルを使い、`ollama ps`でシステムメモリに読み込まれていること（100% CPU）を確認してください。JanはWindowsでAVX2対応CPUが必要です。PromptQuorumはCPUのみの速度をテストしていないため、`--verbose`か`llama-bench`でお使いのPCを計測してください。',
+          },
+          {
+            q: 'ローカルAIにはどれくらいのRAMが必要ですか？',
+            a:
+              'モデル次第です。提供元の記載は、JanがWindowsで8GB、GPT4Allが16GB（3Bモデルは8GB）、GreenCubeが8GBです。Ollamaとllama.cppは固定の最小要件を示していません。Phi-4 Mini（2.5 GB）のようなモデルファイルは、OSと並んでRAMに収まる必要があり、コンテキスト長を大きくするとメモリも増えます。',
+          },
+          {
+            q: '4GB RAMでローカルAIを動かせますか？',
+            a:
+              '上のアプリのどれも、4GBを対応環境として挙げていません。Jan、GPT4All、GreenCubeが挙げる最小値は8GBです。Ollamaとllama.cppは最小要件を示しておらず、表で最も小さいモデルはQwen3.5 0.8B（1.2 GBから）とLlama 3.2 1B（1.3 GB）です。PromptQuorumは4GBでどのモデルもテストしていないため、うまく動かない可能性があります。',
+          },
+          {
+            q: '古いIntelやAMDのCPUでもローカルAIは動きますか？',
+            a:
+              'AVX2次第です。JanはWindowsでAVX2対応のx64 CPU、つまりIntel Haswell（2013年）以降またはAMD Excavator（2015年）以降が必要です。[Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)は、IntelのCeleronとPentiumのモデルを例外とし、AVX2を備えたのはTiger Lake（2020年）以降としています。お使いの型番を確認してください。GPT4Allは最小CPUとしてIntel Core i3-2100、Pentium 7505、Celeron 6305、AMD FX-4100を挙げています。PromptQuorumは古いCPUをテストしていません。',
+          },
+          {
+            q: '統合グラフィックスでローカルAIには十分ですか？',
+            a:
+              '任意のものと考えてください。OllamaはmacOSでAppleのMシリーズGPUに対応し、WindowsとLinuxではNVIDIA、AMD（ROCm）、VulkanのGPUを挙げています。JanはNVIDIA、AMD、Intel Arcのカード向けにVRAM 6GB以上を挙げています。[OllamaのGPUドキュメント](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)でお使いのチップを調べ、`ollama ps`でどのプロセッサがモデルを動かしているか確認し、GPUが使われていなければCPUのままにします。',
+          },
+          {
+            q: '2026年でもWindows 10はローカルAIに使えますか？',
+            a:
+              'はい。OllamaはWindows 10 22H2以降（HomeまたはPro）、JanはWindows 10以降が必要です。MicrosoftはWindows 10のサポートを2025年10月14日に終了しており、登録した個人向けPCの[拡張セキュリティ更新](https://www.microsoft.com/en-us/windows/extended-security-updates)プログラムは2027年10月12日に終了します。今後のアップグレードやLinuxの導入を計画してください。',
+          },
+          {
+            q: '2026年でもGPT4Allをインストールすべきですか？',
+            a:
+              'インストールはできますが、最新リリースは2025年2月25日のv3.10.0で、最後のコードpushは2025年5月27日です。新しいリリースのないプロジェクトは、提供元からの修正を受けられません。GPT4Allはメンテナンスが止まっている可能性があるものとして扱い、使い続けるPCにはJanかOllamaを選んでください。',
+          },
+          {
+            q: 'Intel Macの8GB RAMでローカルAIは動きますか？',
+            a:
+              'はい、OllamaならCPUのみで動きます。[macOSの要件](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)には、AppleのMシリーズまたはx86（CPUのみ）でmacOS Sonoma（14）以降と記載されています。JanはもうIntel Macに対応していません。llama.cppもMac上でビルドできます。PromptQuorumはIntel Macでの速度をテストしていません。',
+          },
+          {
+            q: 'Ollamaのどの設定でコンテキスト長を変えられますか？',
+            a:
+              'サーバーの起動時に`OLLAMA_CONTEXT_LENGTH`を設定します。例：`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`（[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)参照）。Ollamaアプリの設定にもコンテキスト長のスライダーがあります。VRAMが24 GiB未満のPCでは、既定は4kトークンです。',
+          },
+          {
+            q: 'GPUなしの8GB PCで動く小さなモデルはどれですか？',
+            a:
+              '[Ollamaライブラリ](https://ollama.com/library)のファイルサイズでは、Llama 3.2 1B（1.3 GB）、Llama 3.2 3B（2.0 GB）、Granite 4.1 3B（2.1 GB）、Phi-4 Mini（2.5 GB）、Ministral 3 3B（3.0 GB）、Qwen3.5 4B（3.3 GBから）です。Gemma 4 E2Bは4.6 GBでぎりぎりです。PromptQuorumは8GBのCPUのみのハードウェアでテストしていないため、1つから始めて計測してください。',
+          },
+          {
+            q: 'ChromebookやRaspberry PiでローカルAIは使えますか？',
+            a:
+              'GoogleのLinux開発環境（[Linux development environment](https://support.google.com/chromebook/answer/9145439)）を使えるChromebookなら、原理的にはLinuxのツールを実行できますが、PromptQuorumはChromebookでのローカルAIをテストしていません。Raspberry Piについては、[Raspberry Pi向けローカルAIアプリ](/ja/power-local-llm/best-local-ai-apps-for-raspberry-pi)をご覧ください。',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          '[Windows向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-windows) — WindowsのPCで用途ごとに選ぶアプリ。',
+          '[Linux向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-linux) — Linuxデスクトップでの各アプリのインストール方法。',
+          '[Raspberry Pi向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-raspberry-pi) — 低スペックな機器がシングルボードコンピューターの場合。',
+          '[無料で使えるローカルAIアプリ](/ja/power-local-llm/best-free-open-source-local-ai-apps) — 料金を払わずに使えるアプリ。',
+          '[CPUのみで動くローカルLLM](/ja/local-llms/best-cpu-only-llm) — グラフィックスカードのないPC向けのモデル中心の一覧。',
           '[OS別最簡ローカルAIアプリ：Windows、Mac、Linuxの推奨](/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux) — ロースペックPCユーザーの多くは旧Windows使用、このガイドはOSごとに1つ選定。',
-          '[2026年Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android) — 最新Android端末を持つロースペックユーザーの自然な代替肢。',
+          '[Android向けベストローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android) — 最新Android端末を持つロースペックユーザーの自然な代替肢。',
           '[ローカルAIエージェントでZapierを置き換える](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — 同じハードウェア上の予算ユーザー向け実用的ワークフロー自動化。',
-          '[LM Studio vs Jan vs GPT4All：2026年に勝つローカルAIアプリは](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — LM Studioも候補に入れる場合の直接比較。',
+          '[LM Studio vs Jan vs GPT4All：勝つローカルAIアプリは](/ja/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — LM Studioも候補に入れる場合の直接比較。',
           '[ローカルLLM向けベスト予算GPU](/ja/local-llms/best-budget-gpus-local-llm) — CPU専用領域から脱却する準備ができた時に。',
-          '[年ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — RAM、CPU、GPUのトレードオフを含むハードウェアの完全な権威。',
+          '[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide) — RAM、CPU、GPUのトレードオフを含むハードウェアの完全な権威。',
           '[Power Local LLMハブ](/ja/power-local-llm) — クラスター完全ガイドライブラリ。',
-          '[ローカルLLM向けノートパソコンのおすすめ：購入ガイド2026](/ja/power-local-llm/best-laptop-for-local-llm) -- ローカルLLMを動かすためのフルデスクトップセットアップに代わるポータブルな選択肢',
+          '[ローカルLLM向けノートパソコンのおすすめ：購入ガイド](/ja/power-local-llm/best-laptop-for-local-llm) -- ローカルLLMを動かすためのフルデスクトップセットアップに代わるポータブルな選択肢',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': '低スペックPC向けローカルAIアプリ：8GB・GPUなし2026',
-      'description': 'Ollama、Jan、llama.cpp、GPT4Allを8GB RAM・統合グラフィックスノートPCで比較。コミュニティ報告のtok/秒、メモリ圧、設定。',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-      'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com', 'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' } },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan（ローカルAIアプリ）' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'ロースペックPCのローカルLLM' },
+      url:
+        'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-app-low-end-pc',
+      headline: '低スペックPC向けローカルAI：8GB RAM・GPUなしで動くアプリとモデル（2026年）',
+      description:
+        '8GB RAM・GPUなしのPCで動くローカルAIアプリとモデル：Ollama、Jan、llama.cpp、GPT4All、llamafileを、提供元の資料に基づくファイルサイズ、インストール方法、CPU設定とともに紹介します。',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan（ローカルAIアプリ）',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'ロースペックPCのローカルLLM',
+        },
       ],
-      'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['.article-intro', '.key-takeaways'],
+      },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': '2026年8GB RAM・GPUなしノートPC向けベストローカルAIアプリ',
-      'numberOfItems': 4,
-      'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '最軽量CPUランタイム；最低6 GB RAM；Phi-4 Mini Q4_K_Mとの組み合わせで8GB CPU専用環境にて4〜14トークン/秒。' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': 'オープンソースGUI（Apache 2.0）；3Bモデルで最低8 GB RAM；Gemma 4 E2B Q4_K_Mとの組み合わせで3〜11トークン/秒；Apple Silicon 8GBで最軽量GUI。' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': 'ベアメタル速度、ビルド済みバイナリあり；最低4 GB RAM；SmolLM 2 1.7B Q4_K_Mとの組み合わせで5〜18トークン/秒；同一ハードウェアで最速。' },
-        { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': '最簡ワンクリックインストーラー；Llama 3.2 1B Q4_0との組み合わせで3〜10トークン/秒；非技術ユーザー向けだが、2025年5月27日以降更新なし。' },
+      name: '8GB RAM・GPUなしのPC向けローカルAIアプリ',
+      numberOfItems: 5,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Ollama',
+          description: 'Windows、macOS、Linux向けのターミナルとデスクトップアプリ。固定のRAM最小要件なし。CPUで動作。MITライセンス。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Jan',
+          description:
+            'オープンソースのデスクトップアプリ。Windowsで最低8GB RAM。AVX2対応CPUが必要。各モデルをFits、May be slow、Won\'t fitで表示。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'llama.cpp',
+          description: '構築済みバイナリとCPU向けビルドを備えたコマンドラインエンジン。必要なRAMはモデルファイル次第。MITライセンス。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            '3Bモデルに8GB RAMを挙げるデスクトップアプリ。最新リリースはv3.10.0（2025年2月25日）で、2025年5月27日以降更新がなく、メンテナンス停止の可能性。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description: 'インストール不要で、ほとんどのCPUアーキテクチャで動く1ファイルの実行環境。Windowsでは4GB未満の実行ファイルのみ動作。',
+        },
       ],
     },
     breadcrumbSchema: {
@@ -1578,292 +2428,571 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: '2026年低配PC最佳本地AI应用（8GB内存，无独立GPU）',
-    seoTitle: '低配PC本地AI应用：8GB内存无GPU（2026）',
+    title: '低配PC本地AI推荐：8GB内存、无GPU可用的应用与模型（2026）',
+    seoTitle: '低配PC本地AI：8GB内存无GPU的应用与模型（2026）',
     metaDescription:
-      'Ollama、Jan、llama.cpp和GPT4All在8GB内存无GPU下的对比：社区报告的tokens/秒、各应用推荐模型、纯CPU提速设置。',
-    twitterDescription:
-      '4款可在8GB内存无GPU笔记本上运行的本地AI应用对比。社区报告的tokens/秒、精确设置、坦诚评测。',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
-    current_hardware_mentioned: ['Intel UHD 620', 'Intel Iris Xe', 'AMD Ryzen 5 5500U', 'Apple M1 8GB', 'Intel Core i5-8250U'],
-    audience: '拥有4至7年旧款笔记本（8GB内存，无独立GPU）选择首个本地AI应用的用户。',
-    readTime: '阅读约11分钟',
+      '低配PC如何运行本地AI：适合8GB内存的Ollama、Jan等应用与模型、无GPU的使用方法、安装途径、文件大小和CPU设置，均依据各开发方的官方文档整理。',
+    twitterDescription: '8GB内存、无GPU的电脑也能运行本地AI：哪些应用能用、哪些模型装得下、哪些设置有帮助，均对照开发方官方文档核实。',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
+    current_hardware_mentioned: [
+      '8GB内存、无独立GPU',
+      '支持AVX2的CPU（Intel Haswell及以后、AMD Excavator及以后）',
+      'Intel Mac（x86，macOS 14及以上）',
+      'Apple芯片Mac（M1及以后）',
+    ],
+    audience: '使用8GB内存、没有独立显卡的旧电脑或入门级电脑，正在挑选第一个本地AI应用的人。',
+    readTime: '阅读约13分钟',
     educationalLevel: 'Beginner',
     primaryTerm: '低配PC本地AI',
-    targetKeywords: ['本地ai 8gb 内存', '低配pc 最佳 llm', '无gpu 本地ai', 'cpu 专用 本地llm 2026', '老笔记本 本地ai'],
+    targetKeywords: ['低配电脑本地ai', '低配pc本地ai', '本地ai 8gb内存', '无显卡本地ai', '本地大模型 低配电脑'],
+    intro:
+      '其他设备请看：适用于 [Windows](/zh/power-local-llm/best-local-ai-apps-for-windows)、[Linux](/zh/power-local-llm/best-local-ai-apps-for-linux)、[Raspberry Pi](/zh/power-local-llm/best-local-ai-apps-for-raspberry-pi) 的本地AI应用榜单，以及[无需付费的本地AI应用](/zh/power-local-llm/best-free-open-source-local-ai-apps)。',
     leadAnswerBlock:
-      '**在8GB内存无独立GPU的笔记本上，有4款应用可以良好运行：Ollama、Jan、llama.cpp和GPT4All。搭配Phi-4 Mini Q4（最佳平衡）、SmolLM 2 1.7B Q4（最快）或Llama 3.2 1B Q4_0（最流畅GUI体验），将工作集控制在6GB以下。如果你需要持续维护的GUI，请选择Jan。** **警告：GPT4All自2025年5月27日起没有任何更新（最后一个版本是2025年2月25日的v3.10.0），可能已不再维护 — 依赖它之前请先确认。**',
+      '**8GB内存、无GPU的电脑，可以安装点击即用的Jan，或终端版的Ollama，再选择约3B（30亿）参数或更小的模型。[GPT4All](https://github.com/nomic-ai/gpt4all)自2025年5月27日起没有更新，可能已停止维护：使用前请先核实。**',
     quickAnswerTop: {
       zh: {
-        question: '8GB内存无GPU笔记本上最佳本地AI应用是什么？',
+        question: '8GB内存、无GPU能运行哪个本地AI？',
         answer:
-          '熟悉终端选择Ollama — 最轻量的运行时，与Phi-4 Mini Q4搭配在旧Intel CPU上达到4–8 tok/秒，在Ryzen 5000 / Intel 12代级硬件上达到8–14 tok/秒。需要简洁GUI且不用命令行选择Jan — Apache 2.0协议，发布活跃，是无终端方案的最佳选择。仅在GPT4All仍占优势的一种情况下选择它：没有管理员权限的受限工作笔记本 — 它的最后一个版本是2025年2月的v3.10.0，最后一次代码提交在2025年5月27日。需要最大tokens/秒且能使用命令行选择llama.cpp。',
+          'Jan和Ollama都只靠CPU即可运行。Jan点击即用，Windows最低要求为8GB内存；Ollama在终端使用，没有固定的最低要求。模型选约3B（30亿）参数或更小的，例如2.0 GB的Llama 3.2 3B。',
         bullets: [
-          'Ollama — 最轻量CPU运行时，终端驱动，与Phi-4 Mini搭配最佳',
-          'Jan — 完整GUI，开源（Apache 2.0），Apple Silicon原生，8GB Mac最轻量选择',
-          'llama.cpp — 裸机速度，命令行，与SmolLM 2 / Gemma 4 E2B搭配最佳',
-          'GPT4All — 无需管理员权限即可安装，但自2025年5月27日起没有更新（可能已不再维护）',
-          '4款全部免费，安装后离线运行，加载标准GGUF模型文件',
+          'Jan：桌面应用，Windows最低8GB内存，需要支持AVX2的CPU',
+          'Ollama：终端和桌面应用，没有固定的内存最低要求，MIT许可证',
+          'llama.cpp和llamafile：可在CPU上运行的命令行选项',
+          'GPT4All：自2025年5月27日起没有更新，可能已停止维护',
+          '模型文件：Llama 3.2 1B为1.3 GB，Llama 3.2 3B为2.0 GB，Phi-4 Mini为2.5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: '核心要点', anchor: '#key-takeaways' },
-      { label: '对比表', anchor: '#comparison-table' },
-      { label: '应该选哪个？', anchor: '#which-one' },
-      { label: 'tokens/秒基准（无独立GPU，8GB内存）', anchor: '#cpu-benchmarks' },
-      { label: '内存压力与热降频', anchor: '#memory-thermals' },
-      { label: '8GB内存下每个应用的最佳模型', anchor: '#best-models' },
-      { label: '适合8GB的较新小模型', anchor: '#newer-small-models' },
-      { label: '提升速度的设置', anchor: '#settings' },
-      { label: '集成显卡值得使用吗？', anchor: '#igpu' },
-      { label: '常见错误', anchor: '#mistakes' },
-      { label: '常见问题', anchor: '#faq' },
-      { label: '相关阅读', anchor: '#related-reading' },
+      {
+        label: '核心要点',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: '8GB内存的电脑能运行什么',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: '没有GPU如何运行本地AI',
+        anchor: '#no-gpu',
+      },
+      {
+        label: '8GB内存、无GPU可用应用对比',
+        anchor: '#comparison-table',
+      },
+      {
+        label: '如何选择适合你电脑的应用',
+        anchor: '#which-one',
+      },
+      {
+        label: '8GB内存装得下的模型及文件大小',
+        anchor: '#best-models',
+      },
+      {
+        label: '适合低配电脑的设置',
+        anchor: '#settings',
+      },
+      {
+        label: '集成显卡：先确认再依赖',
+        anchor: '#igpu',
+      },
+      {
+        label: '8GB内存、无GPU电脑的常见错误',
+        anchor: '#mistakes',
+      },
+      {
+        label: '常见问题',
+        anchor: '#faq',
+      },
+      {
+        label: '相关阅读',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — 2026年最轻量CPU运行时，作为后台服务器运行，最佳应用+模型组合：Ollama + Phi-4 Mini Q4在8GB CPU专用环境下达到4–14 tok/秒。',
-          '**Jan** — 完整GUI，Apache 2.0开源，Apple Silicon原生，8GB MacBook Air或M1 Mac mini的最轻量GUI应用。',
-          '**llama.cpp** — 同硬件最快tokens/秒（比Ollama高5–15%，比GPT4All高15–25%），并提供预编译二进制文件（追求最快速度可自行编译）。',
-          '**GPT4All** — 仍是4款应用中唯一无需管理员权限即可安装的GUI应用，但自2025年5月27日起没有更新（最后一个版本是2025年2月25日的v3.10.0），可能已不再维护，应作为备选而非首选。',
-          '**8GB / 无GPU最佳模型：** 平衡型选Phi-4 Mini 3.8B Q4_K_M，最大速度选SmolLM 2 1.7B Q4，最流畅聊天体验选Llama 3.2 1B Q4_0。',
-          '**同CPU速度排名：** llama.cpp > Ollama > Jan > GPT4All。差距15–25%，不是2–3倍。',
-          '**请勿在8GB内存上运行7B+模型** — 上下文窗口压力加上操作系统本身将触发交换，使吞吐量下降5–10倍。',
+          '**8GB内存：** [Jan](https://docs.jan.ai/desktop/install/windows)把8GB内存列为Windows最低要求，[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)给出3B模型需要8GB。[Ollama](https://ollama.com)和llama.cpp没有给出固定的最低要求，因此你选的模型文件决定上限。',
+          '**无GPU：** Ollama、Jan、llama.cpp、GPT4All和llamafile都可以在CPU上运行。Jan在Windows上需要支持AVX2的CPU。',
+          '**先从Jan或Ollama开始。** Jan是点击即用的应用。Ollama面向终端，支持Windows、macOS和Linux，默认无需管理员权限即可安装。',
+          '**选择约3B（30亿）参数或更小的模型。** 在Ollama模型库中，Llama 3.2 3B为2.0 GB，Granite 4.1 3B为2.1 GB，Phi-4 Mini为2.5 GB。',
+          '**GPT4All自2025年5月27日起没有更新**（最新版本为2025年2月25日发布的v3.10.0），可能已停止维护，只能当作备选。',
+          '**本页没有速度数值。** PromptQuorum没有在8GB硬件上测试这些应用；请用`ollama run <model> --verbose`或llama.cpp的`llama-bench`测量你自己的电脑。',
+          '**避开文件几乎占满内存的模型。** Gemma 4 E4B在Ollama模型库中为6.6 GB，在8GB电脑上几乎没有余量。',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: '8GB内存的电脑能运行什么',
+        content:
+          '**8GB内存下，请使用约30亿参数或更小的模型，并让文件远小于8GB，因为操作系统和其他程序也要占用内存。** Ollama模型库列出了每个模型的文件大小，下载前就能判断是否装得下。',
+        items: [
+          '**开发方怎么说：** [Jan](https://docs.jan.ai/desktop/install/windows)把8GB内存列为Windows最低要求（推荐16GB）。在Mac上，据[Jan文档](https://docs.jan.ai/desktop/install/mac)，8GB内存通常可顺畅运行最多3B的模型。[GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)给出16GB，3B模型为8GB。[GreenCube](https://greencube.app)表示可在8GB或更多内存的Windows上运行。Ollama和llama.cpp没有给出固定的内存最低要求。',
+          '**从约3B参数或更小的模型开始。** 在Ollama模型库中，Llama 3.2 3B为2.0 GB，Granite 4.1 3B为2.1 GB，Phi-4 Mini（3.8B）为2.5 GB。其他模型见下方表格。',
+          '**文件大小只是内存的一部分。** 据[Ollama文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)，更长的上下文会增加模型所需的内存；显存低于24 GiB的机器（也就是本指南中的所有电脑），默认上下文为4k词元。',
+          '**下载前先确认装得下。** [Jan的模型中心](https://docs.jan.ai/desktop/manage-models)会针对你的硬件，把每个模型标记为“Fits”“May be slow”或“Won\'t fit”。',
+          '**加载后再确认。** 在Ollama中，`ollama ps`会列出已加载的模型、使用的处理器和上下文长度。',
+          '**更大的模型属于尝试性质。** 按文件大小，Granite 4.1 8B为5.3 GB，Ministral 3 8B为6.0 GB，Gemma 4 E4B为6.6 GB（Ollama模型库）。这在算上操作系统和上下文之前，就占去8GB电脑的大部分内存。PromptQuorum没有在8GB硬件上测试它们。',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'PromptQuorum没有在8GB硬件上测试这些应用，因此本页不提供每秒词元数。设置部分说明了如何测量你自己的电脑。',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: '没有GPU如何运行本地AI',
+        content: '**本指南中的每个应用都可以只靠CPU运行，不需要显卡。** 要做的是选择小模型，并确认应用按预期使用CPU。',
+        items: [
+          '**Ollama：** `ollama ps`会显示使用的处理器；据[Ollama常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)，100% CPU表示模型已完全加载到系统内存。在Intel Mac上，据[macOS文档](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)，Ollama只在CPU上运行。',
+          '**Jan：** 据[文档](https://docs.jan.ai/desktop/manage-models)，llama.cpp引擎在CPU或GPU上本地运行GGUF模型。在Windows上，Jan需要支持AVX2的x64 CPU，即Intel Haswell（2013年）及以后，或AMD Excavator（2015年）及以后（见[Jan的Windows要求](https://docs.jan.ai/desktop/install/windows)）。',
+          '**llama.cpp：** 从[发布页](https://github.com/ggml-org/llama.cpp/releases)下载预编译二进制文件，或按[构建指南](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)用`cmake -B build`和`cmake --build build --config Release`为CPU编译。',
+          '**llamafile：** [Mozilla的llamafile](https://github.com/mozilla-ai/llamafile)把模型及其运行环境打包成一个文件，无需安装即可在大多数操作系统和CPU架构上运行。在Windows上只能运行小于4GB的可执行文件。',
+          '**GPT4All：** [系统要求](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)列出Intel Core i3-2100、Pentium 7505、Celeron 6305和AMD FX-4100为最低CPU。',
+          '**检查是否支持AVX2。** 据[维基百科](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)，Intel从Haswell（2013年）起的芯片具备AVX2，但Celeron和Pentium型号要到Tiger Lake（2020年）才有。请在制造商的规格中查找你的CPU确切型号。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '如果响应太慢，先换成更小的模型，再改其他设置。Llama 3.2 1B在Ollama模型库中为1.3 GB。',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Ollama、Jan、llama.cpp和GPT4All在8GB内存无GPU上如何对比？',
+        title: '8GB内存、无GPU可用应用对比',
         content:
-          '以下范围汇总自llama.cpp上游基准测试线程、Hugging Face模型卡数据和r/LocalLLaMA在8GB集成显卡笔记本（Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8GB）上的测试报告。所报告的tokens/秒基于模型加载后的200 token生成（并非PromptQuorum自行测得），默认上下文窗口2048（除非另注）。GitHub最新版本：Ollama v0.40.22（2026年12月5日）、Jan v0.8.8（2026年10月28日）、GPT4All v3.10.0（2025年2月发布，最后一次代码提交在2025年5月27日）。',
+          '**有五个应用可在CPU上运行：Ollama、Jan、llama.cpp、GPT4All和llamafile。** 表格依据各开发方的硬件说明和各应用的目录记录，不是速度测试。GitHub最新版本（核实于2026年12月26日）：Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)（2026年12月24日）、Jan [v0.8.8](https://github.com/janhq/jan/releases)（2026年10月28日）、llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases)（2026年12月16日）、GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0)（2025年2月25日；最后一次代码推送为2025年5月27日）。',
         snippetBlocks: [
-          { type: 'one-sentence', text: '在8GB内存无独立GPU的笔记本上，搭配Phi-4 Mini Q4_K_M的Ollama是最佳全能本地AI配置 — 生成速度快于GUI应用、热负载最低、模型库最广。' },
-          { type: 'plain-terms', text: '在8GB内存无GPU的低配PC上：安装Ollama，运行 `ollama pull phi4-mini`，然后 `ollama run phi4-mini`。根据CPU可获得4–14 tokens/秒 — 较慢但适用于发送提示后等待响应的任务。无终端替代方案：Jan像普通应用一样安装，并将模型列表精选为可装入8GB的模型。' },
+          {
+            type: 'one-sentence',
+            text: '8GB内存、无GPU时，Jan（点击操作）和Ollama（终端）是两个入门选择，搭配约3B参数或更小的模型。',
+          },
+          {
+            type: 'plain-terms',
+            text:
+              '安装Jan或Ollama，下载Llama 3.2 3B（Ollama模型库中为2.0 GB）这样的小模型，然后提问。在Ollama中命令是`ollama run llama3.2:3b`。Jan会针对你的硬件，把每个模型标记为“Fits”“May be slow”或“Won\'t fit”。',
+          },
         ],
         callouts: [
-          { type: 'note', text: 'Apple M1 8GB在本表所有4个应用中始终优于8GB x86笔记本。如果可以使用Apple Silicon Mac，它是低内存本地AI硬件的最佳选择 — 统一内存架构让CPU和GPU以高带宽共享同一块内存。这是速度优势，而不是额外容量：macOS会占用8GB中的一部分，因此请使用Phi-4 Mini或SmolLM 2 1.7B这样的小模型，并关闭其他应用。16GB余量更大。' },
+          {
+            type: 'note',
+            text:
+              'Mac：Jan需要macOS 13.6及以上的Apple芯片（M1及以后），不再支持Intel Mac。macOS上的Ollama需要macOS 14（Sonoma）及以上，可在Apple M系列芯片（支持GPU）或x86 Mac（仅CPU）上运行。',
+          },
         ],
-        columns: ['应用', '最低内存', '最佳模型（8GB限制）', 'tokens/秒（无独显）', '发热', '评判'],
+        columns: ['应用', '使用方式', '硬件说明（开发方文档）', '许可证', '评价'],
         rows: [
-          { '应用': '[Ollama](https://ollama.com)', '最低内存': '6 GB', '最佳模型（8GB限制）': 'Phi-4 Mini Q4_K_M', 'tokens/秒（无独显）': '4–14 tok/s', '发热': '低', '评判': '最佳平衡 — 优先选择' },
-          { '应用': '[Jan](https://jan.ai)', '最低内存': '8 GB (3B)', '最佳模型（8GB限制）': 'Phi-4 Mini Q4_K_M', 'tokens/秒（无独显）': '3–11 tok/s', '发热': '中', '评判': '最佳GUI — 无终端首选' },
-          { '应用': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', '最低内存': '4 GB', '最佳模型（8GB限制）': 'SmolLM 2 1.7B Q4_K_M', 'tokens/秒（无独显）': '5–18 tok/s', '发热': '低', '评判': '最快，命令行' },
-          { '应用': '[GPT4All](https://nomic.ai/gpt4all)', '最低内存': '8 GB（3B模型）', '最佳模型（8GB限制）': 'Llama 3.2 1B Q4_0', 'tokens/秒（无独显）': '3–10 tok/s', '发热': '低', '评判': '备选 — 自2025年5月起无更新' },
+          {
+            '应用': '[Ollama](https://ollama.com)',
+            '使用方式': '终端和桌面应用',
+            '硬件说明（开发方文档）': 'Windows 10 22H2及以上，macOS 14及以上',
+            '许可证': 'MIT',
+            '评价': '习惯终端的首选',
+          },
+          {
+            '应用': '[Jan](https://jan.ai)',
+            '使用方式': '桌面应用',
+            '硬件说明（开发方文档）': '最低8GB内存，支持AVX2的CPU',
+            '许可证': 'Apache 2.0（派生版本）',
+            '评价': '不用终端的首选',
+          },
+          {
+            '应用': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            '使用方式': '命令行',
+            '硬件说明（开发方文档）': '可编译为CPU版，内存取决于模型',
+            '许可证': 'MIT',
+            '评价': '自由度高，但需要手动操作',
+          },
+          {
+            '应用': '[GPT4All](https://nomic.ai/gpt4all)',
+            '使用方式': '桌面应用',
+            '硬件说明（开发方文档）': '3B模型需要8GB内存',
+            '许可证': 'MIT',
+            '评价': '备选：自2025年5月27日起没有更新',
+          },
+          {
+            '应用': '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            '使用方式': '命令行，单个文件',
+            '硬件说明（开发方文档）': '无需安装即可运行',
+            '许可证': 'Apache 2.0',
+            '评价': '便于携带，仅命令行',
+          },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: '低配PC本地AI：8GB内存无GPU下llama.cpp、Ollama、Jan、GPT4All的tokens/秒对比图',
-        imageCaption:
-          '8GB内存、无GPU下的tokens/秒：llama.cpp为5–18 tok/s（最快，命令行），Ollama为4–14 tok/s（最佳平衡），Jan为3–11 tok/s（最佳GUI，Apple Silicon原生），GPT4All为3–10 tok/s（自2025年5月起无更新）。',
       },
       whichOne: {
         id: 'which-one',
-        title: '应该选哪个？',
-        content: '**正确的应用取决于您是否能用终端、Windows还是Mac、CPU有多老。** 使用以下决策捷径：',
+        title: '如何选择适合你电脑的应用',
+        content: '**根据你是否使用终端以及你的系统来选择。** 参考如下。',
+        columns: ['情况', '选择'],
         rows: [
-          { '您的情况': 'Windows 10笔记本，8GB内存，无终端经验', '选择': 'Jan' },
-          { '您的情况': '现代Ryzen / Intel 12代，8GB，熟悉终端', '选择': 'Ollama' },
-          { '您的情况': 'MacBook Air M1 / Mac mini M1 8GB', '选择': 'Jan或Ollama' },
-          { '您的情况': 'Linux笔记本，追求最大tokens/秒', '选择': 'llama.cpp' },
-          { '您的情况': '4GB内存机器（低于规格）', '选择': 'llama.cpp + Llama 3.2 1B Q4_0' },
-          { '您的情况': '老旧Intel Core i5-8250U / i7-7700U级CPU', '选择': 'Ollama + SmolLM 2 1.7B' },
-          { '您的情况': 'macOS 14或更新版本的Intel Mac（2015–2020）', '选择': 'Ollama（纯CPU）+ SmolLM 2 1.7B' },
-          { '您的情况': '启用Linux开发模式的Chromebook', '选择': 'llama.cpp + SmolLM 2' },
-          { '您的情况': '无法安装驱动的工作笔记本', '选择': 'GPT4All（无驱动 / 无管理员权限安装）' },
-          { '您的情况': 'Windows 电脑、8 GB、不用终端、不想挑选模型、愿意一次性付费', '选择': 'GreenCube（付费；PromptQuorum 未测试）' },
-        ],
-        columns: ['您的情况', '选择'],
-        callouts: [
-          { type: 'tip', text: '如有疑虑，从Ollama开始。它在所有OS上运行，通过简单的 `ollama pull [模型名]` 命令拉取模型，并暴露OpenAI兼容API以便后续集成其他工具。如果终端是死结，Jan是正确替代 — 同样的模型，无需命令行，并且仍在活跃发布。仅当你拿不到管理员权限时才选择GPT4All。' },
-        ],
-      },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: '每个应用在真实低配硬件上有多快？',
-        content: '**8GB内存无独立GPU代表性机器上的tokens/秒。** 数字是来自llama.cpp上游基准测试线程、Hugging Face模型卡数据和r/LocalLLaMA硬件标记测试的社区报告范围。每个单元格是默认设置下报告运行的典型范围（排除异常值）。',
-        columns: ['硬件', '模型', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
-        rows: [
-          { '硬件': 'Intel Core i5-8250U + UHD 620（2018超便携）', '模型': 'Phi-4 Mini Q4_K_M', 'Ollama': '4–6 tok/s', 'Jan': '3–5 tok/s', 'llama.cpp': '5–7 tok/s', 'GPT4All': '3–5 tok/s' },
-          { '硬件': 'AMD Ryzen 5 5500U + Vega 7（2021入门）', '模型': 'Phi-4 Mini Q4_K_M', 'Ollama': '8–11 tok/s', 'Jan': '7–9 tok/s', 'llama.cpp': '9–13 tok/s', 'GPT4All': '6–9 tok/s' },
-          { '硬件': 'Intel Core Ultra 5 125H + Arc iGPU（2024中端）', '模型': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10–14 tok/s', 'Jan': '9–12 tok/s', 'llama.cpp': '12–18 tok/s', 'GPT4All': '8–11 tok/s' },
-          { '硬件': 'Apple M1 8GB（MacBook Air 2020）', '模型': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28–40 tok/s', 'Jan': '26–38 tok/s', 'llama.cpp': '32–48 tok/s', 'GPT4All': '20–30 tok/s' },
-          { '硬件': 'Apple M1 8GB', '模型': 'Phi-4 Mini Q4_K_M', 'Ollama': '12–18 tok/s', 'Jan': '11–17 tok/s', 'llama.cpp': '14–20 tok/s', 'GPT4All': '9–14 tok/s' },
-          { '硬件': 'Intel Core i5-8250U', '模型': 'SmolLM 2 1.7B Q4_K_M', 'Ollama': '10–14 tok/s', 'Jan': '9–13 tok/s', 'llama.cpp': '12–16 tok/s', 'GPT4All': '8–12 tok/s' },
-        ],
-        callouts: [
-          { type: 'note', text: 'Apple Silicon在此表中占主导地位是因为M1的统一内存架构允许GPU和CPU以高带宽共享相同内存。在无独立GPU的x86笔记本上，集成显卡很少值得卸载开销 — 见下方iGPU部分。' },
-        ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: '为什么8GB内存感觉如此紧张，笔记本何时会降频？',
-        content:
-          '**在8GB内存上，操作系统在加载任何模型前已占用2.5–3.5GB，给模型及其KV缓存留下4.5–5.5GB。** 这一上限使Phi-4 Mini（3.8B Q4 ≈ 2.5 GB）成为实用甜点位，并排除任何量化的7B模型用于持续使用。',
-        items: [
-          '**工作集 vs 系统内存：** 磁盘上的模型文件比加载后的工作集小。Phi-4 Mini Q4_K_M在磁盘上 ≈ 2.5 GB，但加载2048 token上下文的KV缓存后在内存中达到 ≈ 3.0–3.5 GB。将上下文降至1024可节省 ≈ 400 MB。',
-          '**交换死亡：** 当工作集超过物理内存时，macOS和Linux开始向SSD分页。tokens/秒下降5–10倍，笔记本变得无响应。监视 `vm_stat`（Mac）或 `free -h`（Linux）— 如果推理过程中交换上升，立即切换到更小的模型。',
-          '**超便携笔记本上的热降频：** 无风扇和单风扇笔记本（MacBook Air M1、XPS 13、Surface Laptop Go）在持续推理3–5分钟后达到热限制，CPU时钟下降20–35%。tokens/秒相应下降。',
-          '**上下文长度是内存税：** 默认4096上下文预先分配4096 token的KV缓存。在1B模型上是200–300 MB，在4B模型上是600–900 MB。除非确实需要长输入，否则削减到1024。',
-          '**后台应用比CPU型号更重要：** 20个标签页的Chrome窗口是1–2 GB。Slack是400–600 MB。在8GB内存上，加载4B模型前关闭这些应用是可用的最大单项tokens/秒提升。',
+          {
+            '情况': 'Windows笔记本，不用终端',
+            '选择': 'Jan',
+          },
+          {
+            '情况': '不排斥终端',
+            '选择': 'Ollama',
+          },
+          {
+            '情况': 'Apple芯片Mac（M1及以后）',
+            '选择': 'Jan或Ollama',
+          },
+          {
+            '情况': 'macOS 14及以上的Intel Mac',
+            '选择': 'Ollama（仅CPU）',
+          },
+          {
+            '情况': 'Linux，想精细控制设置',
+            '选择': 'llama.cpp',
+          },
+          {
+            '情况': '没有管理员权限的工作电脑',
+            '选择': 'Ollama（默认安装在主目录）',
+          },
+          {
+            '情况': '什么都装不了的电脑',
+            '选择': 'llamafile（单个文件，无需安装）',
+          },
+          {
+            '情况': 'Windows电脑，不想选模型，想一次买断',
+            '选择': 'GreenCube（付费，PromptQuorum未测试）',
+          },
         ],
         callouts: [
-          { type: 'warning', text: '在8GB内存上不要加载任何7B模型，即使是Q2。Q2 7B在磁盘上 ≈ 2.5 GB，但工作集加2048上下文达到 ≈ 5.5 GB，在大多数Windows / Linux系统上越界进入交换。结果是5–10倍速度下降和UI冻结。' },
+          {
+            type: 'tip',
+            text: '拿不准时，会用终端就从Ollama开始，不会用就从Jan开始。两者都只靠CPU即可运行。',
+          },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: '低配PC本地AI的8GB内存预算：Phi-4 Mini可容纳，7B Q4模型会触发交换',
-        imageCaption:
-          '8GB内存预算对比：Phi-4 Mini 3.8B Q4使用约3GB操作系统+约3.5GB模型/KV缓存，剩余约1.5GB空闲，而7B Q4模型总共需要约9GB — 超出8GB上限1GB — 这会触发交换并使tokens/秒下降5–10倍。',
       },
       bestModels: {
         id: 'best-models',
-        title: '每个应用应该加载哪个模型和量化？',
+        title: '8GB内存装得下的模型及文件大小',
         content:
-          '**在8GB内存无独立GPU上，保持在4B参数Q4_K_M或更低。** Q4_K_M是2026年的标准量化 — 相比FP16损失 ≈ 1%困惑度，占用一半内存，是Hugging Face上大多数GGUF构建的默认。按应用列出：',
+          '**以下大小是Ollama模型库列出的下载大小。请为上下文长度和其他程序留出余量。** 量化越小，文件越小。Phi-4 Mini在Q4_K_M下为2.5 GB，Q8_0下为4.1 GB，FP16下为7.7 GB。',
+        columns: ['模型', 'Ollama标签', '文件大小', '上下文长度'],
+        rows: [
+          {
+            '模型': 'Llama 3.2 1B',
+            'Ollama标签': 'llama3.2:1b',
+            '文件大小': '1.3 GB',
+            '上下文长度': '128K',
+          },
+          {
+            '模型': 'Llama 3.2 3B',
+            'Ollama标签': 'llama3.2:3b',
+            '文件大小': '2.0 GB',
+            '上下文长度': '128K',
+          },
+          {
+            '模型': 'Phi-4 Mini 3.8B',
+            'Ollama标签': 'phi4-mini',
+            '文件大小': '2.5 GB',
+            '上下文长度': '128K',
+          },
+          {
+            '模型': 'SmolLM2 1.7B (Q8_0)',
+            'Ollama标签': 'smollm2:1.7b',
+            '文件大小': '1.8 GB',
+            '上下文长度': '8K',
+          },
+          {
+            '模型': 'Qwen3.5 0.8B',
+            'Ollama标签': 'qwen3.5:0.8b',
+            '文件大小': '1.2 GB起',
+            '上下文长度': '256K',
+          },
+          {
+            '模型': 'Qwen3.5 2B',
+            'Ollama标签': 'qwen3.5:2b',
+            '文件大小': '2.7 GB起',
+            '上下文长度': '256K',
+          },
+          {
+            '模型': 'Qwen3.5 4B',
+            'Ollama标签': 'qwen3.5:4b',
+            '文件大小': '3.3 GB起',
+            '上下文长度': '256K',
+          },
+          {
+            '模型': 'Granite 4.1 3B',
+            'Ollama标签': 'granite4.1:3b',
+            '文件大小': '2.1 GB',
+            '上下文长度': '128K',
+          },
+          {
+            '模型': 'Ministral 3 3B',
+            'Ollama标签': 'ministral-3:3b',
+            '文件大小': '3.0 GB',
+            '上下文长度': '256K',
+          },
+          {
+            '模型': 'Gemma 4 E2B',
+            'Ollama标签': 'gemma4:e2b',
+            '文件大小': '4.6 GB',
+            '上下文长度': '128K',
+          },
+        ],
         items: [
-          '**Ollama：** `ollama pull phi4-mini`（Phi-4 Mini 3.8B Q4_K_M，≈ 2.5 GB）是默认推荐。最大速度选 `ollama pull smollm2:1.7b`（≈ 1.8 GB）。聊天精致度选 `ollama pull llama3.2:1b-instruct-q5_K_M`（≈ 0.9 GB）。',
-          '**GPT4All：** 使用应用内模型浏览器 → "Llama 3.2 1B Instruct Q4_0"（≈ 0.8 GB）最轻量安装，或 "Phi-4 Mini Q4_K_M" 如果内存允许。GPT4All默认值经过保守调整，因此每个可见条目都能运行 — 但其目录自2025年2月的v3.10.0构建以来未再更新，Gemma 4 E2B等较新模型并不在其中。',
-          '**Jan：** 使用精选目录 → Apple Silicon上选 "Gemma 4 E2B Instruct Q4_K_M"（Ollama上的`gemma4:e2b`约 4.6 GB；8GB下较紧张，请关闭其他应用并缩短上下文），x86上选 "Phi-4 Mini Q4_K_M"。Jan也接受任意GGUF的Hugging Face URL粘贴。',
-          '**llama.cpp：** 直接从Hugging Face下载GGUF — `bartowski/Phi-4-mini-instruct-GGUF`、`bartowski/SmolLM2-1.7B-Instruct-GGUF` 或 `bartowski/Llama-3.2-1B-Instruct-GGUF`。运行 `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`。',
-          '**8GB / 无GPU上避免：** 任何量化的7B模型，Q5_K_M以上的模型（质量增益微不足道，内存成本翻倍），和任何基础模型 — 始终选择 `-instruct` 或 `-chat` 变体以获得可用输出。',
+          '**Ollama：** 运行`ollama pull llama3.2:3b`，然后运行`ollama run llama3.2:3b`。加上`--verbose`会显示耗时。',
+          '**Jan：** 打开模型中心并查看“Fits”标记，或粘贴Hugging Face的模型ID或链接。也支持导入GGUF文件。',
+          '**llama.cpp：** 用`-m`指定GGUF文件，或用`-hf <user>/<model>`从Hugging Face获取。默认量化为Q4_K_M。',
+          '**SmolLM2 1.7B：** 默认标签`smollm2:1.7b`是Q8_0版本，为1.8 GB；Q4_K_M版本的`smollm2:1.7b-instruct-q4_K_M`为1.1 GB。',
+          '**许可证：** Qwen3.5-4B、Granite 4.1 3B和Ministral 3 3B的Hugging Face模型卡标明为Apache 2.0。',
         ],
         callouts: [
-          { type: 'tip', text: 'Q4_K_M与Q4_0不同。Q4_K_M使用更智能的混合精度方案，相同大小下质量好 ≈ 5–10%。两者都可用时始终选择Q4_K_M。' },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: '哪些较新的小模型能放进8GB内存？',
-        content:
-          '**按文件大小，几款较新的小模型能放进8GB预算，但PromptQuorum没有在8GB、无GPU的硬件上测试过其中任何一款。** 文件大小取自Ollama库的默认标签；上下文为1024时，请再加上约0.5–1 GB的KV缓存。',
-        items: [
-          '**Qwen3.5（阿里巴巴通义千问）：** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5)为1.2 GB，`qwen3.5:2b`为2.7 GB，`qwen3.5:4b`为3.3 GB。三者均列出文本和图像输入以及256K上下文窗口，Hugging Face模型卡标注为Apache 2.0。8GB内存下请将上下文保持在1024。',
-          '**Granite 4.1 3B（IBM）：** [`granite4.1:3b`](https://ollama.com/library/granite4.1)为2.1 GB，上下文窗口128K；Hugging Face模型卡标注为Apache 2.0。',
-          '**Ministral 3 3B（Mistral AI）：** [`ministral-3:3b`](https://ollama.com/library/ministral-3)为3.0 GB，支持文本和图像输入，上下文窗口256K；Hugging Face模型卡标注为Apache 2.0。',
-          '**Gemma 4 E2B和E4B（Google）：** 在Ollama上[`gemma4:e2b`](https://ollama.com/library/gemma4)为4.6 GB，`gemma4:e4b`为6.6 GB；E4B无法与操作系统一起放进8GB机器，E2B也只是勉强。',
-          '**如何选择：** 先从Phi-4 Mini（2.5 GB）开始。想要体积相近的较新模型，可试Qwen3.5 4B（3.3 GB）或Granite 4.1 3B（2.1 GB）；4GB机器可用Qwen3.5 0.8B（1.2 GB）。PromptQuorum没有测量过其中任何一款的速度。',
+          {
+            type: 'warning',
+            text: 'PromptQuorum没有在8GB纯CPU硬件上测试这些模型，也没有测量速度。大小取自2026年12月26日的Ollama模型库。',
+          },
         ],
       },
       settings: {
         id: 'settings',
-        title: '哪些设置能在低配PC上带来更多tokens/秒？',
-        content:
-          '**默认设置针对16GB内存和独立GPU调整。在8GB CPU专用上，两项设置最重要：** 上下文长度和线程数。',
+        title: '适合低配电脑的设置',
+        content: '**8GB内存、无GPU时，先看上下文长度和线程数。** 每改一项，都在你自己的电脑上测量。',
         items: [
-          '**上下文长度 — 最大单项收益。** 从4096（默认）削减到1024。Ollama中：`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`。llama.cpp中：`-c 1024`。内存节省：根据模型400–900 MB。tokens/秒收益：10–20%。',
-          '**线程数 — 匹配物理核心，不是逻辑核心。** 旧CPU（i5-8250U、Ryzen 5 5500U）有4物理 / 8逻辑核心。设置线程 = 4，不是8。llama.cpp中：`-t 4`。Ollama中：`/set parameter num_thread 4`。超线程伤害推理，因为两个线程争夺同一FP/SIMD单元。',
-          '**KV缓存量化 — 设为q8_0以将KV内存减半。** llama.cpp：`--cache-type-k q8_0 --cache-type-v q8_0`。内存节省：1024上下文下150–400 MB，更高上下文更多。质量影响：不可察觉。',
-          '**在易交换系统上保持mlock关闭。** 不要给llama.cpp传 `--mlock`。在8GB系统上，将模型锁定在内存中阻止OS做出智能缓存决策。违反直觉但在8GB Windows 10/11上始终更快。',
-          '**显式使用AVX2构建。** 大多数预构建llama.cpp / Ollama二进制文件自动检测AVX2 / AVX-512并切换到正确的内核。如果自己编译，传递 `-DGGML_AVX2=ON`。AVX-512检测：`cat /proc/cpuinfo | grep avx512`。AVX-512在支持的CPU（Ice Lake / Tiger Lake / Rocket Lake / Zen 4+）上额外提供10–15%。',
+          '**上下文长度。** 显存低于24 GiB的电脑上，Ollama默认为4k词元。可用`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`，或Ollama应用设置中的滑块调小。在llama.cpp中使用`-c 1024`；默认值0表示取自模型。',
+          '**线程数。** llama.cpp用`-t`设置CPU线程数，默认为-1。可以试试与物理核心数相同的值，再比较结果。',
+          '**KV缓存类型。** llama.cpp的KV缓存默认为f16。可用`-ctk q8_0 -ctv q8_0`改为q8_0类型。',
+          '**测量，不要猜。** `ollama run <model> --verbose`会在每次回复后显示耗时，llama.cpp的[llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench)会报告指定线程数下的每秒词元数。',
+          '**确认运行在CPU上。** `ollama ps`会显示已加载的模型在CPU和GPU之间如何分配。',
+          '**加载模型前先关闭其他程序。** 浏览器和聊天应用会占用本可留给模型的内存。',
         ],
         callouts: [
-          { type: 'tip', text: '叠加全部五项调整，同一模型同一硬件上的收益会叠加。最大的单项收益是从4096 → 1024的上下文削减，这也大幅缩短冷启动提示的首token时间。' },
+          {
+            type: 'tip',
+            text: '一次只改一项设置，并用同一个提示词重新运行，就能知道哪项改动有效。',
+          },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: '集成显卡值得用于本地AI吗？',
-        content:
-          '**在大多数8GB内存笔记本上，答案是不 — 将推理保持在CPU上。** 集成显卡共享系统内存，因此卸载层不会给您额外内存；它只是增加卸载开销负担。三个值得知道的例外：',
+        title: '集成显卡：先确认再依赖',
+        content: '**把集成显卡当作可选项：确认应用是否真的在使用它，否则仍以CPU为准。** PromptQuorum没有测试过集成显卡的加速。',
         items: [
-          '**Apple Silicon（M1/M2/M3/M4）— 是，始终。** 统一内存架构意味着 "GPU" 以与CPU相同的带宽看到相同的内存。Ollama、Jan和llama.cpp都在Mac上自动使用Metal加速，无需标志。这就是为什么M1 8GB比大多数8GB Windows笔记本快2–3倍。',
-          '**Intel Arc iGPU（Meteor Lake / Lunar Lake / Arrow Lake）— 有时。** Intel Core Ultra芯片（Ultra 5 125H、Ultra 7 155H、Ultra 7 258V）配备支持OpenVINO和SYCL加速的Arc iGPU。带 `-DGGML_SYCL=ON` 的llama.cpp在这些芯片上比CPU专用快30–60%。设置不平凡。',
-          '**AMD Ryzen 7000/8000配Radeon 700M/800M iGPU — 实验性。** 集成Radeon上的ROCm支持在2026年是部分且挑剔的。除非您喜欢调试驱动栈，否则CPU专用是更安全的选择。',
-          '**老旧Intel UHD / Iris Plus / AMD Vega — 跳过。** 这些iGPU缺乏FP16吞吐量和内存带宽来击败现代AVX2 CPU内核。保持在CPU上。',
+          '**Apple芯片：** 据[macOS文档](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)，Ollama支持Apple M系列芯片的CPU和GPU。Mac上的Jan需要Apple芯片（M1及以后）。',
+          '**Intel Mac：** Ollama在x86 Mac上仅支持CPU。',
+          '**Windows和Linux：** [Ollama的GPU页面](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)涉及NVIDIA显卡、通过ROCm的AMD显卡，以及通过Vulkan的其他GPU。在指望使用GPU之前，请先在那里查询你的芯片。',
+          '**Jan：** [Windows要求](https://docs.jan.ai/desktop/install/windows)列出了面向NVIDIA、AMD和Intel Arc显卡的至少6GB显存的GPU一栏，以及CPU端的AVX2。',
+          '**确认方法：** 加载模型，查看`ollama ps`的处理器一栏，并比较各设置下测得的耗时。',
         ],
         callouts: [
-          { type: 'tip', text: '检查iGPU是否值得使用的最简单测试：在CPU专用与iGPU加速下对同一模型运行10次生成，比较tokens/秒。在Apple Silicon上，iGPU始终更快。在x86集成显卡上，答案是设备特定的 — 测试而不是假设。' },
+          {
+            type: 'tip',
+            text: '集成GPU使用的是系统内存的一部分，因此不会给8GB电脑增加内存容量。',
+          },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: '常见错误',
-        content: '**在8GB / 无GPU系统上扼杀性能的五个错误**，每个都附带修复方案：',
+        title: '8GB内存、无GPU电脑的常见错误',
+        content: '**8GB内存、无GPU的电脑要避免的5个错误及对策。**',
         items: [
-          '**错误1："因为Q4在磁盘上能装下" 加载7B模型。** 磁盘文件比加载后的工作集小。7B Q4在磁盘上 ≈ 4.4 GB，2048上下文下在内存中 ≈ 5.5–6.5 GB，越过8GB上限触发交换。**修复：** 保持在4B或以下。Phi-4 Mini Q4_K_M是始终能装下的最高质量模型。',
-          '**错误2：将上下文窗口保持在4096。** 默认4096在模型之外预留400–900 MB的KV缓存。**修复：** 除非确实需要长输入，否则将上下文设为1024。`OLLAMA_CONTEXT_LENGTH=1024`（Ollama）、`-c 1024`（llama.cpp）。',
-          '**错误3：在Chrome、Slack和Spotify打开的情况下运行。** 每个占用0.5–2 GB。在8GB内存上，OS之后剩 ≈ 5 GB。后台应用在模型加载前就将您推入交换。**修复：** 推理前关闭除AI应用和笔记窗口之外的所有内容。',
-          '**错误4："为质量" 选择Q8_0。** 在1B–4B模型上，Q4_K_M和Q8_0之间的质量差异在聊天用途上低于人类感知阈值，但Q8将内存成本翻倍并将tokens/秒减半。**修复：** 除非您有可衡量的基准显示Q8对您的任务有帮助，否则保持Q4_K_M。',
-          '**错误5：假设Raspberry Pi 4足够。** 4 GB内存和1.5 GHz Cortex-A72在技术上能以1–3 tok/s运行TinyLlama 1B，但聊天体验无法使用。**修复：** 8 GB内存的Raspberry Pi 5是现实的ARM SBC底线 — 即使如此，8GB x86笔记本仍更快。',
-        ],
-        callouts: [
-          { type: 'tip', text: '所有五个错误都有相同的根源：假设桌面设置适用于受限笔记本。每个默认值（上下文4096、Q8质量、所有线程）都针对16–32 GB内存配独立GPU的机器调整。在8GB CPU专用上，您需要主动覆盖默认值。将本指南的设置部分视为 "低配PC预设" — 在首次运行前应用全部五项调整。' },
+          '**加载文件几乎占满内存的模型。** 文件只是运行中的模型所需内存的一部分。**对策：** 把文件大小与内存比较，查看Jan的“Fits”标记，加载后检查`ollama ps`。',
+          '**保持默认的上下文长度。** 在显存低于24 GiB的电脑上，Ollama默认4k词元。**对策：** 不需要长输入时，用`OLLAMA_CONTEXT_LENGTH`（llama.cpp中为`-c`）调小。',
+          '**同时运行很多程序。** 浏览器标签页和聊天应用会与模型争夺内存。**对策：** 加载模型前先关闭它们。',
+          '**默认下载Q8_0或FP16。** Phi-4 Mini在Q4_K_M下为2.5 GB，Q8_0下为4.1 GB。**对策：** 先用较小的版本，只有在任务需要时再升级。',
+          '**相信别人电脑上的速度数值。** CPU、内存和模型都会改变结果。PromptQuorum没有在8GB硬件上测试这些应用。**对策：** 用`--verbose`或`llama-bench`测量你自己的电脑。',
         ],
       },
       faq: {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '能在4GB内存上运行本地AI吗？', a: '可以，但仅限于Llama 3.2 1B Q4_0（磁盘上 ≈ 0.8 GB）或SmolLM 2 360M（磁盘上 ≈ 0.25 GB）等2B以下模型。GPT4All的[系统要求](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)将16 GB内存（3B模型为8 GB）列为最低要求，因此4GB低于官方支持范围；llama.cpp运行2B以下模型可在4GB下运行，但它以命令行二进制文件分发，没有安装程序最低要求。预期现代CPU上3–8 tok/s，UI行为明显迟钝，因为OS几乎没有余量。' },
-          { q: '老旧Intel CPU能用于本地AI吗？', a: '任何带AVX2的（Haswell，2013年或更新）在2026年都可用。实用底线是Intel Core i5-8250U或老旧Ryzen 5 2500U，Phi-4 Mini Q4在其上以4–6 tok/s运行。无AVX2的CPU（2013年前Intel、原版AMD推土机）会加载但以1–2 tok/s运行，聊天用途不可用。' },
-          { q: '本地AI会损坏我的笔记本吗？', a: '不会。本地推理是普通用户空间进程 — 它无法损害硬件。最坏情况是笔记本运行温度高（超便携上90–100°C）和降频，固件自动保护。要避免这种情况，长时间会话使用散热垫，保持房间在25°C以下，如果机身触摸不舒服则停止推理。' },
-          { q: '集成显卡足够吗？', a: '在Apple Silicon（M1+）上绰绰有余 — 统一内存使iGPU实际上是低端独立GPU。在Intel Core Ultra（Meteor Lake / Arrow Lake）上设置SYCL可获得30–60%额外速度。在老旧Intel UHD / Iris Plus / AMD Vega上，集成显卡比CPU慢，不值得使用。' },
-          { q: 'CPU专用最快的模型是什么？', a: 'Llama 3.2 1B Q4_0和SmolLM 2 1.7B Q4_K_M是最快可用模型。Llama 3.2 1B在Apple M1上达到25–50 tok/s，在现代Ryzen或Intel CPU上达到12–25 tok/s。SmolLM 2速度相似，写作稍精致。任何超过4B参数的模型在CPU专用系统上都不太可能感觉快。' },
-          { q: '加内存是否比升级CPU更有帮助？', a: '在8GB系统上，升级到16GB是最大的实用升级，因为它解锁了Granite 4.1 8B Q4和Qwen3 8B Q4等7B–8B模型。CPU升级提供20–50%更多tokens/秒；内存升级提供2–4倍质量（从1B–4B跃升到7B–8B）。如果只能选一个，加内存。' },
-          { q: '能在Chromebook上运行本地AI吗？', a: '仅当Linux开发模式（Crostini）可用。本指南的4个应用都在Linux容器中运行 — 从源码编译的llama.cpp在ARM Chromebook上最可靠，而x86 Chromebook（基于Intel）使用Ollama或GPT4All。性能映射到底层CPU；Intel Core i3 / i5 Chromebook表现类似等效Windows笔记本。' },
-          { q: '2026年Windows 10还能用于本地AI吗？', a: '是的。所有4个应用都支持Windows 10 22H2。Ollama、Jan和GPT4All提供签名的Windows安装程序；llama.cpp在其GitHub发布版中提供预构建Windows二进制文件。2025年10月Windows 10主流支持结束并不阻止安装，微软面向个人用户的[扩展安全更新](https://www.microsoft.com/en-us/windows/extended-security-updates)计划为已注册的电脑提供保护至2027年10月；之后可考虑Linux双启动或升级到Windows 11。' },
-          { q: '能良好运行本地AI的最便宜笔记本是什么？', a: '二手2021–2022 ThinkPad T14或Dell Latitude 5430（16 GB内存，Ryzen 5 5500U或Intel i5-1235U）在2026年售价350–450欧元，运行Phi-4 Mini Q4达8–14 tok/s。更便宜：任何8 GB Apple M1 MacBook Air二手450–550欧元，得益于统一内存在tokens/秒上击败大多数x86笔记本。' },
-          { q: '2026年安装GPT4All还安全吗？', a: '它仍能正常安装和运行，但最新版本是2025年2月25日的v3.10.0 — 已约21个月没有新构建，最后一次代码提交在2025年5月27日。实际影响是：内置目录中不会加入新的模型架构，应用本身也不再获得安全补丁，这在工作机上比在个人机上更值得顾虑。它可能已不再维护，仅当它仅存的一个优势成立时再用它 — 没有管理员权限的受限笔记本 — 其余情况请用Jan。' },
-          { q: 'Intel Mac在8GB内存下能运行本地AI吗？', a: '可以，但只能用CPU。[Ollama官方macOS系统要求](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)列出的是macOS Sonoma（14）或更新版本，支持Apple M系列（CPU和GPU）或x86（仅CPU），因此停留在macOS 13或更早版本的Intel Mac无法运行当前的Ollama应用。[Jan](https://jan.ai)提供通用（universal）macOS版本，[llama.cpp](https://github.com/ggml-org/llama.cpp)可以在任何Intel Mac上编译。速度更接近基准表中的Intel笔记本行，而不是Apple M1行，因此请使用1.7B–3.8B的模型，例如SmolLM 2 1.7B Q4_K_M或Phi-4 Mini Q4_K_M。' },
-          { q: '老款Core i3、Celeron或Pentium笔记本能运行本地AI吗？', a: '有时可以。关键是CPU指令集，而不是品牌名称：2013年起（Haswell）的Intel Core i3支持AVX2，而第一代Core i3、i3-3110M这类Ivy Bridge处理器，以及基于Atom的Celeron / Pentium N系列（Gemini Lake，以及N6000这类Jasper Lake）不支持。安装前请在Intel ARK上核对确切型号。有AVX2且8GB内存时，SmolLM 2 1.7B Q4_K_M或Llama 3.2 1B Q4_K_M是现实的上限。没有AVX2时llama.cpp仍能运行，但速度通常慢到无法聊天。' },
-          { q: '能用Raspberry Pi做本地AI吗？', a: '8 GB内存的Raspberry Pi 5以4–7 tok/s运行Llama 3.2 1B Q4 — 可用但慢。Pi 4 4 GB在TinyLlama 1B上限约2 tok/s。对于真实聊天使用，8 GB x86笔记本或M1 MacBook Air更快、二手更便宜、设置更简单。Pi仅在嵌入式、边缘或常开工作负载中有意义。' },
-          { q: '哪些Ollama环境变量用于设置上下文长度和线程数？', a: '上下文长度通过`OLLAMA_CONTEXT_LENGTH`设置，例如`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`，见[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)。该FAQ中没有记载`OLLAMA_NUM_CTX`或`OLLAMA_NUM_THREAD`变量。线程数可在`ollama run`会话中用`/set parameter num_thread 4`设置，或在API选项中使用`"num_thread": 4`。' },
-          { q: '没有GPU的8GB电脑能运行哪些较新的小模型？', a: '按文件大小，Qwen3.5 0.8B/2B/4B（1.2/2.7/3.3 GB）、Granite 4.1 3B（2.1 GB）和Ministral 3 3B（3.0 GB）可与操作系统一起放下（大小取自[Ollama库](https://ollama.com/library)）。Gemma 4 E2B为4.6 GB，比较勉强。PromptQuorum没有在8GB、无GPU的硬件上测试过这些模型，建议先用Phi-4 Mini再对比。' },
+          {
+            q: '哪个本地AI能在8GB内存、无GPU的电脑上运行？',
+            a:
+              '入门选择是Jan和Ollama。Jan把8GB内存列为Windows最低要求，无需终端；Ollama没有固定的内存最低要求，在终端使用。两者都搭配约3B（30亿）参数或更小的模型，例如Ollama模型库中为2.0 GB的Llama 3.2 3B。llama.cpp和llamafile是命令行选项，GPT4All自2025年5月27日起没有更新。',
+          },
+          {
+            q: '没有GPU能运行本地AI吗？',
+            a:
+              '可以。Ollama、Jan、llama.cpp、GPT4All和llamafile都可以在CPU上运行。请使用小模型，并用`ollama ps`确认已加载到系统内存（100% CPU）。Jan在Windows上需要支持AVX2的CPU。PromptQuorum没有测试纯CPU的速度，请用`--verbose`或`llama-bench`测量你自己的电脑。',
+          },
+          {
+            q: '运行本地AI需要多少内存？',
+            a:
+              '取决于模型。开发方给出的数值是：Jan在Windows上为8GB，GPT4All为16GB（3B模型为8GB），GreenCube为8GB。Ollama和llama.cpp没有给出固定的最低要求。像Phi-4 Mini（2.5 GB）这样的模型文件需要与操作系统一起装进内存，更长的上下文还会增加内存占用。',
+          },
+          {
+            q: '4GB内存能运行本地AI吗？',
+            a:
+              '上述应用都没有把4GB列为支持的配置。Jan、GPT4All和GreenCube列出的最低值是8GB。Ollama和llama.cpp没有给出最低要求，表中最小的模型是Qwen3.5 0.8B（1.2 GB起）和Llama 3.2 1B（1.3 GB）。PromptQuorum没有在4GB上测试任何模型，因此可能运行不顺畅。',
+          },
+          {
+            q: '较旧的Intel或AMD CPU能运行本地AI吗？',
+            a:
+              '取决于AVX2。Jan在Windows上需要支持AVX2的x64 CPU，即Intel Haswell（2013年）及以后，或AMD Excavator（2015年）及以后。[维基百科](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)指出Intel的Celeron和Pentium型号是例外，要到Tiger Lake（2020年）才有AVX2。请核对你的具体型号。GPT4All列出Intel Core i3-2100、Pentium 7505、Celeron 6305和AMD FX-4100为最低CPU。PromptQuorum没有测试旧CPU。',
+          },
+          {
+            q: '集成显卡够用于本地AI吗？',
+            a:
+              '把它当作可选项。Ollama在macOS上支持Apple M系列GPU，在Windows和Linux上列出NVIDIA、AMD（ROCm）和Vulkan GPU。Jan列出面向NVIDIA、AMD和Intel Arc显卡的至少6GB显存。请在[Ollama的GPU文档](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)中查找你的芯片，用`ollama ps`确认由哪个处理器运行模型，如果没有使用GPU，就以CPU为准。',
+          },
+          {
+            q: '2026年还能用Windows 10运行本地AI吗？',
+            a:
+              '可以。Ollama需要Windows 10 22H2或更高版本（家庭版或专业版），Jan需要Windows 10或更高版本。微软已于2025年10月14日结束Windows 10的支持，已注册的个人电脑的[扩展安全更新](https://www.microsoft.com/en-us/windows/extended-security-updates)计划将于2027年10月12日结束。请计划后续升级或改用Linux。',
+          },
+          {
+            q: '2026年还应该安装GPT4All吗？',
+            a:
+              '可以安装，但最新版本是2025年2月25日发布的v3.10.0，最后一次代码推送是2025年5月27日。没有新版本的项目得不到开发方的修复。请把GPT4All视为可能已停止维护，需要长期使用的电脑请选Jan或Ollama。',
+          },
+          {
+            q: '8GB内存的Intel Mac能运行本地AI吗？',
+            a:
+              '可以，使用Ollama仅靠CPU即可。[macOS要求](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)写明：Apple M系列或x86（仅CPU），需要macOS Sonoma（14）及以上。Jan已不再支持Intel Mac。llama.cpp也可以在Mac上编译。PromptQuorum没有测试Intel Mac上的速度。',
+          },
+          {
+            q: 'Ollama的哪个设置可以改变上下文长度？',
+            a:
+              '在启动服务器时设置`OLLAMA_CONTEXT_LENGTH`，例如`OLLAMA_CONTEXT_LENGTH=1024 ollama serve`（见[Ollama常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。Ollama应用的设置中也有上下文长度滑块。显存低于24 GiB的电脑，默认值为4k词元。',
+          },
+          {
+            q: '哪些小模型能在无GPU的8GB电脑上运行？',
+            a:
+              '按[Ollama模型库](https://ollama.com/library)的文件大小：Llama 3.2 1B（1.3 GB）、Llama 3.2 3B（2.0 GB）、Granite 4.1 3B（2.1 GB）、Phi-4 Mini（2.5 GB）、Ministral 3 3B（3.0 GB）、Qwen3.5 4B（3.3 GB起）。Gemma 4 E2B为4.6 GB，比较勉强。PromptQuorum没有在8GB纯CPU硬件上测试，因此请先试一个并自行测量。',
+          },
+          {
+            q: 'Chromebook或Raspberry Pi能使用本地AI吗？',
+            a:
+              '能使用Google的[Linux开发环境](https://support.google.com/chromebook/answer/9145439)的Chromebook，原则上可以运行Linux工具，但PromptQuorum没有测试Chromebook上的本地AI。关于Raspberry Pi，请看[Raspberry Pi本地AI应用榜单](/zh/power-local-llm/best-local-ai-apps-for-raspberry-pi)。',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '相关阅读',
         items: [
+          '[Windows 本地 AI 应用推荐](/zh/power-local-llm/best-local-ai-apps-for-windows) — 按用途为Windows电脑挑选应用。',
+          '[最佳 Linux 本地 AI 应用](/zh/power-local-llm/best-local-ai-apps-for-linux) — 各应用在Linux桌面上的安装方式。',
+          '[最佳 Raspberry Pi 本地 AI 应用](/zh/power-local-llm/best-local-ai-apps-for-raspberry-pi) — 低配设备是单板电脑时。',
+          '[无需付费的本地 AI 应用](/zh/power-local-llm/best-free-open-source-local-ai-apps) — 不用付费就能使用的应用。',
+          '[仅用CPU的本地LLM](/zh/local-llms/best-cpu-only-llm) — 面向没有显卡的电脑，以模型为主的榜单。',
           '[各操作系统最简本地AI应用：Windows、Mac、Linux推荐](/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux) — 许多低配PC用户使用旧Windows，本指南为每个OS选择一个应用。',
-          '[2026年Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android) — 拥有近期Android手机的低配用户的自然替代。',
+          '[Android最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android) — 拥有近期Android手机的低配用户的自然替代。',
           '[用本地AI代理替代Zapier](/zh/power-local-llm/replace-zapier-with-local-ai-agents) — 同硬件上预算用户的实用工作流自动化。',
-          '[LM Studio vs Jan vs GPT4All：2026年哪个本地AI应用胜出](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 如果还想考虑LM Studio的正面对决。',
+          '[LM Studio vs Jan vs GPT4All：哪个本地AI应用胜出](/zh/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — 如果还想考虑LM Studio的正面对决。',
           '[本地LLM最佳预算GPU](/zh/local-llms/best-budget-gpus-local-llm) — 准备好走出CPU专用领域时。',
-          '[年本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — 包括内存、CPU和GPU权衡的完整硬件权威。',
+          '[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide) — 包括内存、CPU和GPU权衡的完整硬件权威。',
           '[Power Local LLM中心](/zh/power-local-llm) — 集群完整指南库。',
-          '[运行本地大语言模型的最佳笔记本电脑：2026 购买指南](/zh/power-local-llm/best-laptop-for-local-llm) -- 运行LLM的桌面装机方案的便携替代选择',
+          '[运行本地大语言模型的最佳笔记本电脑：购买指南](/zh/power-local-llm/best-laptop-for-local-llm) -- 运行LLM的桌面装机方案的便携替代选择',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': '低配PC本地AI应用：8GB内存无GPU（2026）',
-      'description': 'Ollama、Jan、llama.cpp和GPT4All在8GB内存集成显卡笔记本上的对比。社区报告的tokens/秒、内存压力、精确设置。',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Organization', 'name': 'PromptQuorum' },
-      'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com', 'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' } },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan（本地AI应用）' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': '低配PC本地LLM' },
+      url:
+        'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-app-low-end-pc',
+      headline: '低配PC本地AI推荐：8GB内存、无GPU可用的应用与模型（2026）',
+      description:
+        '可在8GB内存、无GPU的电脑上运行的本地AI应用与模型：Ollama、Jan、llama.cpp、GPT4All和llamafile，附依据开发方文档的文件大小、安装方式和CPU设置。',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan（本地AI应用）',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: '低配PC本地LLM',
+        },
       ],
-      'speakable': { '@type': 'SpeakableSpecification', 'cssSelector': ['.article-intro', '.key-takeaways'] },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['.article-intro', '.key-takeaways'],
+      },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': '2026年8GB内存无GPU笔记本最佳本地AI应用',
-      'numberOfItems': 4,
-      'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '最轻量CPU运行时；最低6 GB内存；与Phi-4 Mini Q4_K_M搭配在8GB CPU专用环境下达到4–14 tokens/秒。' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': '开源GUI（Apache 2.0）；3B 模型最低8 GB内存；与Gemma 4 E2B Q4_K_M搭配达3–11 tokens/秒；Apple Silicon 8GB最轻量GUI。' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': '裸机速度，提供预编译二进制文件；最低4 GB内存；与SmolLM 2 1.7B Q4_K_M搭配达5–18 tokens/秒；同硬件最快。' },
-        { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': '最简一键安装程序；与Llama 3.2 1B Q4_0搭配达3–10 tokens/秒；适合非技术用户，但自2025年5月27日起没有更新。' },
+      name: '适用于8GB内存、无GPU电脑的本地AI应用',
+      numberOfItems: 5,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Ollama',
+          description: '适用于Windows、macOS和Linux的终端和桌面应用。没有固定的内存最低要求。可在CPU上运行。MIT许可证。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Jan',
+          description:
+            '开源桌面应用。Windows最低8GB内存。需要支持AVX2的CPU。会把每个模型标记为Fits、May be slow或Won\'t fit。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'llama.cpp',
+          description: '提供预编译二进制文件和CPU构建的命令行引擎。所需内存取决于模型文件。MIT许可证。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'GPT4All',
+          description: '3B模型需要8GB内存的桌面应用。最新版本为v3.10.0（2025年2月25日），自2025年5月27日起没有更新，可能已停止维护。',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description: '无需安装、可在大多数CPU架构上运行的单文件运行环境。在Windows上只能运行小于4GB的可执行文件。',
+        },
       ],
     },
     breadcrumbSchema: {
@@ -1880,366 +3009,410 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'Mejores apps de IA local para PCs de gama baja en 2026 (8 GB RAM, sin GPU)',
-    seoTitle: 'Mejor IA local para PC de pocos recursos: 8 GB sin GPU',
+    title: 'Mejor IA local para PC de pocos recursos: 8 GB de RAM y sin GPU (2026)',
+    seoTitle: 'IA local sin GPU en PC de pocos recursos: 8 GB RAM (2026)',
     metaDescription:
-      'Ollama, Jan, llama.cpp y GPT4All comparados en PC con 8 GB de RAM sin GPU: tokens/s de la comunidad, mejor modelo por app y ajustes para CPU.',
+      'IA local en un PC de bajos recursos: apps y modelos para 8 GB de RAM, uso sin GPU, instalación, tamaños de archivo y ajustes de CPU según el desarrollador.',
     twitterDescription:
-      '4 apps de IA local comparadas para portátiles con 8 GB RAM sin GPU. Tokens/s de la comunidad, configuraciones exactas, veredictos honestos.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
+      'IA local con 8 GB de RAM y sin GPU: qué apps funcionan, qué modelos caben y qué ajustes ayudan, comprobado con la documentación de los desarrolladores.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
     current_hardware_mentioned: [
-      'Intel UHD 620',
-      'Intel Iris Xe',
-      'AMD Ryzen 5 5500U',
-      'Apple M1 8GB',
-      'Intel Core i5-8250U',
+      '8 GB de RAM, sin GPU dedicada',
+      'CPU con AVX2 (Intel Haswell o posterior, AMD Excavator o posterior)',
+      'Mac Intel (x86, macOS 14+)',
+      'Mac con Apple Silicon (M1 o posterior)',
     ],
     audience:
-      'Propietarios de portátiles de 4 a 7 años con 8 GB RAM y sin GPU dedicada que eligen su primera app de IA local.',
-    readTime: '11 min de lectura',
+      'Personas con PC antiguos o de gama económica, con 8 GB de RAM y sin GPU dedicada, que eligen su primera app de IA local.',
+    readTime: '14 min de lectura',
     educationalLevel: 'Beginner',
     primaryTerm: 'IA local en PC de gama baja',
     targetKeywords: [
-      'ia local 8gb ram',
-      'mejor llm local pc gama baja',
       'ia local sin gpu',
-      'llm local solo cpu 2026',
-      'ia local portátil antiguo',
+      'ia local pc',
+      'ia local para pc de bajos recursos',
+      'ia local 8 gb ram',
+      'ia local windows',
     ],
+    intro:
+      'Para otras configuraciones, consulta las mejores apps de IA local para [Windows](/es/power-local-llm/best-local-ai-apps-for-windows), [Linux](/es/power-local-llm/best-local-ai-apps-for-linux), [Raspberry Pi](/es/power-local-llm/best-local-ai-apps-for-raspberry-pi) y [apps que puedes usar sin coste](/es/power-local-llm/best-free-open-source-local-ai-apps).',
     leadAnswerBlock:
-      '**En un portátil con 8 GB RAM y sin GPU dedicada, cuatro apps funcionan bien bien: Ollama, Jan, llama.cpp y GPT4All. Combina cualquiera con Phi-4 Mini Q4 (mejor equilibrio), SmolLM 2 1.7B Q4 (más rápido) o Llama 3.2 1B Q4_0 (experiencia GUI más fluida) y mantén el conjunto de trabajo por debajo de 6 GB. Elige Jan si quieres una GUI mantenida.** **Advertencia: GPT4All no recibe ninguna actualización desde el 27 de mayo de 2025 (última versión v3.10.0, 25 de febrero de 2025), así que puede estar sin mantenimiento — compruébalo antes de depender de ella.**',
+      '**Con 8 GB de RAM y sin GPU, instala Jan (con clics) u Ollama (terminal) y un modelo de unos 3.000 millones de parámetros o menos. [GPT4All](https://github.com/nomic-ai/gpt4all) no se actualiza desde el 27 de mayo de 2025 y puede estar abandonado: compruébalo antes de usarlo.**',
     quickAnswerTop: {
       es: {
-        question: '¿Qué app de IA local funciona mejor en un portátil con 8 GB RAM sin GPU?',
+        question: '¿Qué IA local funciona con 8 GB de RAM sin GPU?',
         answer:
-          'Elige Ollama si te manejas con la terminal — es el runtime más ligero y funciona muy bien con Phi-4 Mini Q4 a 4–8 tok/s en CPUs Intel más antiguas y 8–14 tok/s en hardware de la clase Ryzen 5000 / Intel 12.ª gen. Elige Jan para una GUI limpia sin línea de comandos — es Apache 2.0, se publica de forma activa y es la mejor opción sin terminal. Elige llama.cpp directamente si buscas el máximo de tokens por segundo desde una herramienta de línea de comandos. Elige GPT4All solo en un caso: un portátil corporativo bloqueado sin permisos de administrador — su última versión es la v3.10.0 de febrero de 2025 y su último commit es del 27 de mayo de 2025.',
+          'Jan y Ollama funcionan solo con la CPU. Jan es la opción de clics y pide 8 GB de RAM como mínimo en Windows; Ollama se usa desde la terminal y no indica un mínimo fijo. Elige un modelo de unos 3.000 millones de parámetros o menos, como Llama 3.2 3B con 2,0 GB.',
         bullets: [
-          'Ollama — runtime CPU más ligero, basado en terminal, mejor combinación con Phi-4 Mini',
-          'Jan — GUI completa, código abierto (Apache 2.0), nativa en Apple Silicon, la opción más ligera en Mac con 8 GB',
-          'llama.cpp — velocidad bare-metal, línea de comandos, mejor combinación con SmolLM 2 / Gemma 4 E2B',
-          'GPT4All — instalación sin permisos de admin, pero sin actualizaciones desde el 27 de mayo de 2025 (puede estar sin mantenimiento)',
-          'Las cuatro son gratuitas, funcionan sin conexión tras instalar y cargan archivos de modelo GGUF estándar',
+          'Jan: app de escritorio, mínimo de 8 GB de RAM en Windows, necesita una CPU con AVX2',
+          'Ollama: terminal y app de escritorio, sin mínimo de RAM fijo, licencia MIT',
+          'llama.cpp y llamafile: opciones de línea de comandos que funcionan con la CPU',
+          'GPT4All: sin actualizaciones desde el 27 de mayo de 2025, puede estar abandonado',
+          'Archivos de modelo: Llama 3.2 1B 1,3 GB, Llama 3.2 3B 2,0 GB, Phi-4 Mini 2,5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: 'Puntos clave', anchor: '#key-takeaways' },
-      { label: 'Tabla comparativa', anchor: '#comparison-table' },
-      { label: '¿Cuál deberías elegir?', anchor: '#which-one' },
-      { label: 'Benchmarks de tokens/s (sin GPU dedicada, 8 GB RAM)', anchor: '#cpu-benchmarks' },
-      { label: 'Presión de memoria y throttling térmico', anchor: '#memory-thermals' },
-      { label: 'Mejor modelo por app con 8 GB RAM', anchor: '#best-models' },
-      { label: 'Modelos pequeños recientes para 8 GB', anchor: '#newer-small-models' },
-      { label: 'Configuraciones que dan más velocidad', anchor: '#settings' },
-      { label: 'Gráficos integrados: ¿vale la pena?', anchor: '#igpu' },
-      { label: 'Errores comunes', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: 'Lecturas relacionadas', anchor: '#related-reading' },
+      {
+        label: 'Puntos clave',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'Qué funciona en un PC con 8 GB de RAM',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'Cómo usar IA local sin GPU',
+        anchor: '#no-gpu',
+      },
+      {
+        label: 'Apps para 8 GB de RAM sin GPU, comparadas',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'Qué app elegir para tu PC',
+        anchor: '#which-one',
+      },
+      {
+        label: 'Modelos para 8 GB de RAM y su tamaño de archivo',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Ajustes útiles en un PC de bajos recursos',
+        anchor: '#settings',
+      },
+      {
+        label: 'Gráficos integrados: comprueba antes de confiar',
+        anchor: '#igpu',
+      },
+      {
+        label: 'Errores comunes en PC de 8 GB sin GPU',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Lecturas relacionadas',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — runtime CPU más ligero en 2026, funciona como servidor en segundo plano, mejor combinación app + modelo: Ollama + Phi-4 Mini Q4 a 4–14 tok/s en 8 GB solo CPU.',
-          '**Jan** — GUI completa, código abierto Apache 2.0, nativa en Apple Silicon, la app GUI más ligera para un MacBook Air de 8 GB o Mac mini M1.',
-          '**llama.cpp** — mayor tokens/s en hardware idéntico (5–15% por encima de Ollama, 15–25% por encima de GPT4All), y ofrece binarios precompilados (compílalo tú para la máxima velocidad).',
-          '**GPT4All** — sigue siendo la única app con GUI de las cuatro con instalación sin permisos de admin, pero no recibe actualizaciones desde el 27 de mayo de 2025 (última versión v3.10.0 del 25 de febrero de 2025) y puede estar sin mantenimiento: trátala como alternativa de reserva, no como primera opción.',
-          '**Mejor modelo con 8 GB / sin GPU:** Phi-4 Mini 3.8B en Q4_K_M para equilibrio, SmolLM 2 1.7B Q4 para máxima velocidad, Llama 3.2 1B Q4_0 para la experiencia de chat más fluida.',
-          '**Ranking de velocidad en CPU idéntica:** llama.cpp > Ollama > Jan > GPT4All. La diferencia es del 15–25%, no de 2–3×.',
-          '**No ejecutes modelos de 7B+ en 8 GB RAM** — la presión de la ventana de contexto más el propio sistema operativo activarán el swap y reducirán el throughput entre 5 y 10 veces.',
+          '**8 GB de RAM:** [Jan](https://docs.jan.ai/desktop/install/windows) indica 8 GB de RAM como mínimo en Windows y [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indica 8 GB para modelos de 3B. [Ollama](https://ollama.com) y llama.cpp no indican un mínimo fijo, así que el archivo de modelo que elijas marca el límite.',
+          '**Sin GPU:** Ollama, Jan, llama.cpp, GPT4All y llamafile pueden funcionar todos con la CPU. Jan necesita una CPU con AVX2 en Windows.',
+          '**Empieza con Jan u Ollama.** Jan es la app para ir haciendo clic. Ollama es la opción de terminal, funciona en Windows, macOS y Linux y por defecto se instala sin permisos de administrador.',
+          '**Elige un modelo de unos 3.000 millones de parámetros o menos.** En la biblioteca de Ollama, Llama 3.2 3B ocupa 2,0 GB, Granite 4.1 3B 2,1 GB y Phi-4 Mini 2,5 GB.',
+          '**GPT4All no recibe actualizaciones desde el 27 de mayo de 2025** (última versión [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) del 25 de febrero de 2025), así que puede estar abandonado. Tómalo solo como alternativa de reserva.',
+          '**Esta página no da cifras de velocidad**. PromptQuorum no ha probado estas apps en equipos de 8 GB; mide tu propio PC con `ollama run <model> --verbose` o con `llama-bench` de llama.cpp.',
+          '**Evita modelos cuyo archivo casi llena tu RAM.** Gemma 4 E4B ocupa 6,6 GB en la biblioteca de Ollama, lo que deja poco margen en un PC de 8 GB.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: 'Qué funciona en un PC con 8 GB de RAM',
+        content:
+          '**Con 8 GB de RAM, usa un modelo de unos 3.000 millones de parámetros o menos y mantén su archivo bastante por debajo de 8 GB, porque el sistema operativo y tus otros programas también necesitan memoria.** La biblioteca de Ollama indica el tamaño de archivo de cada modelo, así que puedes comprobar si cabe antes de descargarlo.',
+        items: [
+          '**Lo que dicen los desarrolladores:** [Jan](https://docs.jan.ai/desktop/install/windows) indica 8 GB de RAM como mínimo en Windows (16 GB recomendados). En un Mac, la [documentación de Jan](https://docs.jan.ai/desktop/install/mac) dice que con 8 GB suele ejecutar con comodidad modelos de hasta 3B. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) indica 16 GB, u 8 GB para modelos de 3B. [GreenCube](https://greencube.app) afirma que funciona en Windows con 8 GB de RAM o más. Ollama y llama.cpp no indican un mínimo de RAM fijo.',
+          '**Empieza con unos 3.000 millones de parámetros o menos.** En la biblioteca de Ollama, Llama 3.2 3B ocupa 2,0 GB, Granite 4.1 3B 2,1 GB y Phi-4 Mini (3.8B) 2,5 GB. La tabla de modelos de abajo incluye más.',
+          '**El tamaño del archivo es solo una parte de la memoria.** Según la [documentación de Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), una longitud de contexto mayor aumenta la memoria que necesita un modelo; en equipos con menos de 24 GiB de VRAM, es decir, en todos los PC de esta guía, el contexto por defecto es de 4k tokens.',
+          '**Comprueba si cabe antes de descargar.** El [Hub de modelos de Jan](https://docs.jan.ai/desktop/manage-models) marca cada modelo como “Fits”, “May be slow” o “Won\'t fit” según tu hardware.',
+          '**Compruébalo después de cargarlo.** En Ollama, `ollama ps` muestra el modelo cargado con el procesador en uso y la longitud de contexto.',
+          '**Los modelos más grandes son cuestión de probar.** Por tamaño de archivo, Granite 4.1 8B ocupa 5,3 GB, Ministral 3 8B 6,0 GB y Gemma 4 E4B 6,6 GB (biblioteca de Ollama), lo que consume la mayor parte de un PC de 8 GB antes de contar el sistema y el contexto. PromptQuorum no los ha probado en equipos de 8 GB.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'PromptQuorum no ha probado estas apps en equipos de 8 GB, así que esta página no da cifras de tokens por segundo. La sección de ajustes muestra cómo medir tu propio PC.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'Cómo usar IA local sin GPU',
+        content:
+          '**Todas las apps de esta guía pueden funcionar solo con la CPU; no hace falta tarjeta gráfica.** El trabajo consiste en elegir un modelo pequeño y comprobar que la app usa la CPU como esperas.',
+        items: [
+          '**Ollama:** `ollama ps` muestra el procesador en uso y, según las [preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), 100% CPU significa que el modelo se cargó por completo en la memoria del sistema. En los Mac Intel, Ollama solo funciona con la CPU, según su [documentación de macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx).',
+          '**Jan:** su [documentación](https://docs.jan.ai/desktop/manage-models) dice que el motor llama.cpp ejecuta modelos GGUF en local con CPU o GPU. En Windows necesita una CPU x64 con AVX2, es decir, Intel Haswell (2013) o posterior, o AMD Excavator (2015) o posterior, según los [requisitos de Jan para Windows](https://docs.jan.ai/desktop/install/windows).',
+          '**llama.cpp:** descarga un binario ya compilado de la [página de versiones](https://github.com/ggml-org/llama.cpp/releases) o compílalo para la CPU con `cmake -B build` y `cmake --build build --config Release`, como describe su [guía de compilación](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md).',
+          '**llamafile:** [llamafile de Mozilla](https://github.com/mozilla-ai/llamafile) reúne un modelo y su entorno de ejecución en un solo archivo que funciona en la mayoría de los sistemas operativos y arquitecturas de CPU sin instalación. En Windows, solo se ejecutan archivos de menos de 4 GB.',
+          '**GPT4All:** sus [requisitos del sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) citan Intel Core i3-2100, Pentium 7505, Celeron 6305 y AMD FX-4100 como CPU mínimas.',
+          '**Comprueba AVX2.** Según [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), los chips de Intel desde Haswell (2013) tienen AVX2, salvo los modelos Celeron y Pentium, que lo incorporaron a partir de Tiger Lake (2020). Busca el modelo exacto de tu CPU en la ficha técnica del fabricante.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              'Si las respuestas son demasiado lentas, pasa a un modelo más pequeño antes de cambiar nada más. Llama 3.2 1B ocupa 1,3 GB en la biblioteca de Ollama.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '¿Cómo se comparan Ollama, Jan, llama.cpp y GPT4All en 8 GB RAM sin GPU?',
+        title: 'Apps para 8 GB de RAM sin GPU, comparadas',
         content:
-          'Los rangos a continuación se agregan a partir de hilos de benchmark de llama.cpp upstream, cifras de las fichas de modelos de Hugging Face e informes de pruebas de r/LocalLLaMA en portátiles de 8 GB con gráficos integrados (Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8 GB). Los tokens/s reportados corresponden a generaciones de 200 tokens tras cargar el modelo; PromptQuorum no ejecutó estos benchmarks por sí mismo, ventana de contexto por defecto 2048 salvo indicación. Últimas versiones en GitHub: Ollama v0.40.22 (5 de diciembre de 2026), Jan v0.8.8 (28 de octubre de 2026), GPT4All v3.10.0 (publicada en febrero de 2025; último commit el 27 de mayo de 2025).',
+          '**Cinco apps funcionan con la CPU: Ollama, Jan, llama.cpp, GPT4All y llamafile.** La tabla se basa en las notas de hardware de cada desarrollador y en el registro de la app en el directorio, no en pruebas de velocidad. Últimas versiones en GitHub, comprobadas el 26 de diciembre de 2026: Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) (24 de diciembre de 2026), Jan [v0.8.8](https://github.com/janhq/jan/releases) (28 de octubre de 2026), llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases) (16 de diciembre de 2026), GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) (25 de febrero de 2025; último push de código el 27 de mayo de 2025).',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'En un portátil con 8 GB RAM y sin GPU dedicada, Ollama con Phi-4 Mini Q4_K_M es la mejor configuración de IA local para todo uso — una generación más rápida que las apps con interfaz gráfica, la menor carga térmica y la biblioteca de modelos más amplia.',
+            text:
+              'Con 8 GB de RAM y sin GPU, Jan (de clics) y Ollama (terminal) son las dos apps para empezar, junto con un modelo de unos 3.000 millones de parámetros o menos.',
           },
           {
             type: 'plain-terms',
-            text: 'En un PC de gama baja con 8 GB RAM y sin GPU: instala Ollama, ejecuta `ollama pull phi4-mini` y luego `ollama run phi4-mini`. Obtendrás entre 4 y 14 tokens por segundo según tu CPU — lento pero usable para tareas donde envías un prompt y esperas la respuesta. Para una alternativa sin terminal, GPT4All se instala como una app normal y filtra su lista de modelos a los que caben en 8 GB.',
+            text:
+              'Instala Jan u Ollama, descarga un modelo pequeño como Llama 3.2 3B (2,0 GB en la biblioteca de Ollama) y haz una pregunta. En Ollama el comando es `ollama run llama3.2:3b`. Jan marca cada modelo como “Fits”, “May be slow” o “Won\'t fit” según tu hardware.',
           },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'El Apple M1 con 8 GB supera sistemáticamente a los portátiles x86 con 8 GB en las cuatro apps de esta tabla. Si tienes acceso a un Mac con Apple Silicon, es el mejor hardware de bajo RAM para IA local — la arquitectura de memoria unificada permite que CPU y GPU compartan la misma RAM con gran ancho de banda. Es una ventaja de velocidad, no de capacidad: macOS ocupa parte de los 8 GB, así que usa modelos pequeños como Phi-4 Mini o SmolLM 2 1.7B y cierra otras apps. 16 GB dan más margen.',
+            text:
+              'Mac: Jan necesita Apple Silicon (M1 o posterior) con macOS 13.6 o posterior y ya no admite los Mac Intel. Ollama en macOS necesita macOS 14 (Sonoma) o posterior y funciona en chips Apple de la serie M con compatibilidad con GPU, o en Mac x86 solo con la CPU.',
           },
         ],
-        columns: ['App', 'RAM mín.', 'Mejor modelo (límite 8 GB)', 'Tokens/s (sin GPU dedicada)', 'Calor', 'Veredicto'],
+        columns: ['App', 'Cómo se usa', 'Hardware (docs del desarrollador)', 'Licencia', 'Veredicto'],
         rows: [
           {
-            'App': '[Ollama](https://ollama.com)',
-            'RAM mín.': '6 GB',
-            'Mejor modelo (límite 8 GB)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/s (sin GPU dedicada)': '4–14 tok/s',
-            'Calor': 'Bajo',
-            'Veredicto': 'Mejor equilibrio — primera opción',
+            App: '[Ollama](https://ollama.com)',
+            'Cómo se usa': 'Terminal y app de escritorio',
+            'Hardware (docs del desarrollador)': 'Windows 10 22H2+, macOS 14+',
+            Licencia: 'MIT',
+            Veredicto: 'Primera opción si usas terminal',
           },
           {
-            'App': '[Jan](https://jan.ai)',
-            'RAM mín.': '8 GB (3B)',
-            'Mejor modelo (límite 8 GB)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/s (sin GPU dedicada)': '3–11 tok/s',
-            'Calor': 'Medio',
-            'Veredicto': 'Mejor GUI — opción sin terminal',
+            App: '[Jan](https://jan.ai)',
+            'Cómo se usa': 'App de escritorio',
+            'Hardware (docs del desarrollador)': 'Mín. 8 GB de RAM, CPU con AVX2',
+            Licencia: 'Apache 2.0 (variante)',
+            Veredicto: 'Primera opción sin terminal',
           },
           {
-            'App': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
-            'RAM mín.': '4 GB',
-            'Mejor modelo (límite 8 GB)': 'SmolLM 2 1.7B Q4_K_M',
-            'Tokens/s (sin GPU dedicada)': '5–18 tok/s',
-            'Calor': 'Bajo',
-            'Veredicto': 'La más rápida, línea de comandos',
+            App: '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            'Cómo se usa': 'Línea de comandos',
+            'Hardware (docs del desarrollador)': 'Compilaciones para CPU; el modelo fija la RAM',
+            Licencia: 'MIT',
+            Veredicto: 'Más control, más trabajo manual',
           },
           {
-            'App': '[GPT4All](https://nomic.ai/gpt4all)',
-            'RAM mín.': '8 GB (modelos 3B)',
-            'Mejor modelo (límite 8 GB)': 'Llama 3.2 1B Q4_0',
-            'Tokens/s (sin GPU dedicada)': '3–10 tok/s',
-            'Calor': 'Bajo',
-            'Veredicto': 'Reserva — sin actualizaciones desde mayo 2025',
+            App: '[GPT4All](https://nomic.ai/gpt4all)',
+            'Cómo se usa': 'App de escritorio',
+            'Hardware (docs del desarrollador)': '8 GB de RAM para modelos de 3B',
+            Licencia: 'MIT',
+            Veredicto: 'Reserva: sin actualizar desde el 27 de mayo de 2025',
+          },
+          {
+            App: '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            'Cómo se usa': 'Línea de comandos, un archivo',
+            'Hardware (docs del desarrollador)': 'Funciona sin instalación',
+            Licencia: 'Apache 2.0',
+            Veredicto: 'Portátil, solo línea de comandos',
           },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: 'Gráfico: IA local en PC de pocos recursos con 8 GB RAM sin GPU, tokens/s de llama.cpp, Ollama, Jan y GPT4All',
-        imageCaption:
-          'Tokens/s en 8 GB RAM sin GPU: llama.cpp 5–18 tok/s (la más rápida, línea de comandos), Ollama 4–14 tok/s (mejor equilibrio), Jan 3–11 tok/s (mejor GUI, nativa en Apple Silicon), GPT4All 3–10 tok/s (sin actualizaciones desde mayo 2025).',
       },
       whichOne: {
         id: 'which-one',
-        title: '¿Cuál deberías elegir?',
-        content:
-          '**La app correcta depende de si puedes usar una terminal, si estás en Windows o Mac y cuántos años tiene tu CPU.** Usa este atajo de decisión:',
+        title: 'Qué app elegir para tu PC',
+        content: '**Elige según si usas terminal y qué sistema tienes.** Usa este atajo:',
+        columns: ['Tu situación', 'Elige'],
         rows: [
           {
-            'Tu situación': 'Portátil Windows 10, 8 GB RAM, sin experiencia con terminal',
-            'Elige': 'Jan',
+            'Tu situación': 'Portátil con Windows, sin terminal',
+            Elige: 'Jan',
           },
           {
-            'Tu situación': 'Ryzen moderno / Intel 12.ª gen, 8 GB, cómodo con la terminal',
-            'Elige': 'Ollama',
+            'Tu situación': 'Te manejas bien con la terminal',
+            Elige: 'Ollama',
           },
           {
-            'Tu situación': 'MacBook Air M1 / Mac mini M1 8 GB',
-            'Elige': 'Jan u Ollama',
+            'Tu situación': 'Mac con Apple Silicon (M1 o posterior)',
+            Elige: 'Jan u Ollama',
           },
           {
-            'Tu situación': 'Portátil Linux, quieres el máximo de tokens/s',
-            'Elige': 'llama.cpp',
+            'Tu situación': 'Mac Intel con macOS 14 o posterior',
+            Elige: 'Ollama (solo CPU)',
           },
           {
-            'Tu situación': 'Máquina con 4 GB RAM (por debajo de especificaciones)',
-            'Elige': 'GPT4All + Llama 3.2 1B Q4_0',
+            'Tu situación': 'Linux, control total de los ajustes',
+            Elige: 'llama.cpp',
           },
           {
-            'Tu situación': 'CPU antigua de clase Intel Core i5-8250U / i7-7700U',
-            'Elige': 'Ollama + SmolLM 2 1.7B',
+            'Tu situación': 'Portátil de trabajo sin permisos de administrador',
+            Elige: 'Ollama (se instala por defecto en tu carpeta personal)',
           },
           {
-            'Tu situación': 'Mac Intel (2015–2020) con macOS 14 o posterior',
-            'Elige': 'Ollama (solo CPU) + SmolLM 2 1.7B',
+            'Tu situación': 'PC donde no puedes instalar nada',
+            Elige: 'llamafile (un archivo, sin instalación)',
           },
           {
-            'Tu situación': 'Chromebook con modo desarrollador Linux',
-            'Elige': 'llama.cpp + SmolLM 2',
+            'Tu situación': 'PC con Windows, sin elegir modelo, pago único',
+            Elige: 'GreenCube (de pago; no probado por PromptQuorum)',
           },
-          {
-            'Tu situación': 'Portátil de trabajo donde no puedes instalar drivers',
-            'Elige': 'GPT4All (instalación sin driver / sin derechos de admin)',
-          },
-          { 'Tu situación': 'PC con Windows, 8 GB, sin terminal, sin elegir modelo y con un pago único', 'Elige': 'GreenCube (de pago; no probada por PromptQuorum)' },
         ],
-        columns: ['Tu situación', 'Elige'],
         callouts: [
           {
             type: 'tip',
-            text: 'Ante la duda, empieza con Ollama. Funciona en todos los sistemas operativos, descarga modelos con un sencillo `ollama pull [nombre-del-modelo]` y expone una API compatible con OpenAI si quieres integrar otras herramientas más adelante. Si la terminal es un problema, Jan es la alternativa correcta — mismos modelos, sin línea de comandos.',
+            text:
+              'Si dudas, empieza con Ollama si usas terminal y con Jan si no. Ambas funcionan solo con la CPU.',
           },
         ],
       },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: '¿Qué tan rápida es cada app en hardware de gama baja real?',
+      bestModels: {
+        id: 'best-models',
+        title: 'Modelos para 8 GB de RAM y su tamaño de archivo',
         content:
-          '**Tokens por segundo en máquinas representativas con 8 GB RAM y sin GPU dedicada.** Los números son rangos reportados por la comunidad en hilos de benchmark de llama.cpp upstream, datos de fichas de modelos de Hugging Face y pruebas con etiquetas de hardware de r/LocalLLaMA. Cada celda es el rango típico de las ejecuciones reportadas con configuración por defecto; se excluyen valores atípicos.',
-        columns: ['Hardware', 'Modelo', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
+          '**Los tamaños de abajo son los tamaños de descarga que indica la biblioteca de Ollama; deja margen para la longitud de contexto y tus otros programas.** Una cuantización menor da un archivo menor: Phi-4 Mini ocupa 2,5 GB en Q4_K_M, 4,1 GB en Q8_0 y 7,7 GB en FP16.',
+        columns: ['Modelo', 'Etiqueta de Ollama', 'Tamaño de archivo', 'Ventana de contexto'],
         rows: [
           {
-            'Hardware': 'Intel Core i5-8250U + UHD 620 (ultraportátil 2018)',
-            'Modelo': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '4–6 tok/s',
-            'GPT4All': '3–5 tok/s',
-            'Jan': '3–5 tok/s',
-            'llama.cpp': '5–7 tok/s',
+            Modelo: 'Llama 3.2 1B',
+            'Etiqueta de Ollama': 'llama3.2:1b',
+            'Tamaño de archivo': '1,3 GB',
+            'Ventana de contexto': '128K',
           },
           {
-            'Hardware': 'AMD Ryzen 5 5500U + Vega 7 (gama económica 2021)',
-            'Modelo': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '8–11 tok/s',
-            'GPT4All': '6–9 tok/s',
-            'Jan': '7–9 tok/s',
-            'llama.cpp': '9–13 tok/s',
+            Modelo: 'Llama 3.2 3B',
+            'Etiqueta de Ollama': 'llama3.2:3b',
+            'Tamaño de archivo': '2,0 GB',
+            'Ventana de contexto': '128K',
           },
           {
-            'Hardware': 'Intel Core Ultra 5 125H + Arc iGPU (gama media 2024)',
-            'Modelo': 'Gemma 4 E2B Q4_K_M',
-            'Ollama': '10–14 tok/s',
-            'GPT4All': '8–11 tok/s',
-            'Jan': '9–12 tok/s',
-            'llama.cpp': '12–18 tok/s',
+            Modelo: 'Phi-4 Mini 3.8B',
+            'Etiqueta de Ollama': 'phi4-mini',
+            'Tamaño de archivo': '2,5 GB',
+            'Ventana de contexto': '128K',
           },
           {
-            'Hardware': 'Apple M1 8 GB (MacBook Air 2020)',
-            'Modelo': 'Llama 3.2 1B Q5_K_M',
-            'Ollama': '28–40 tok/s',
-            'GPT4All': '20–30 tok/s',
-            'Jan': '26–38 tok/s',
-            'llama.cpp': '32–48 tok/s',
+            Modelo: 'SmolLM2 1.7B (Q8_0)',
+            'Etiqueta de Ollama': 'smollm2:1.7b',
+            'Tamaño de archivo': '1,8 GB',
+            'Ventana de contexto': '8K',
           },
           {
-            'Hardware': 'Apple M1 8 GB',
-            'Modelo': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '12–18 tok/s',
-            'GPT4All': '9–14 tok/s',
-            'Jan': '11–17 tok/s',
-            'llama.cpp': '14–20 tok/s',
+            Modelo: 'Qwen3.5 0.8B',
+            'Etiqueta de Ollama': 'qwen3.5:0.8b',
+            'Tamaño de archivo': 'desde 1,2 GB',
+            'Ventana de contexto': '256K',
           },
           {
-            'Hardware': 'Intel Core i5-8250U',
-            'Modelo': 'SmolLM 2 1.7B Q4_K_M',
-            'Ollama': '10–14 tok/s',
-            'GPT4All': '8–12 tok/s',
-            'Jan': '9–13 tok/s',
-            'llama.cpp': '12–16 tok/s',
+            Modelo: 'Qwen3.5 2B',
+            'Etiqueta de Ollama': 'qwen3.5:2b',
+            'Tamaño de archivo': 'desde 2,7 GB',
+            'Ventana de contexto': '256K',
+          },
+          {
+            Modelo: 'Qwen3.5 4B',
+            'Etiqueta de Ollama': 'qwen3.5:4b',
+            'Tamaño de archivo': 'desde 3,3 GB',
+            'Ventana de contexto': '256K',
+          },
+          {
+            Modelo: 'Granite 4.1 3B',
+            'Etiqueta de Ollama': 'granite4.1:3b',
+            'Tamaño de archivo': '2,1 GB',
+            'Ventana de contexto': '128K',
+          },
+          {
+            Modelo: 'Ministral 3 3B',
+            'Etiqueta de Ollama': 'ministral-3:3b',
+            'Tamaño de archivo': '3,0 GB',
+            'Ventana de contexto': '256K',
+          },
+          {
+            Modelo: 'Gemma 4 E2B',
+            'Etiqueta de Ollama': 'gemma4:e2b',
+            'Tamaño de archivo': '4,6 GB',
+            'Ventana de contexto': '128K',
           },
         ],
-        callouts: [
-          {
-            type: 'note',
-            text: 'Apple Silicon domina esta tabla porque la arquitectura de memoria unificada del M1 permite que la GPU y la CPU compartan la misma RAM a alto ancho de banda. En portátiles x86 sin GPU dedicada, los gráficos integrados raramente compensan la penalización de overhead del offload — ver la sección iGPU más abajo.',
-          },
-        ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: '¿Por qué 8 GB RAM se siente tan justo y cuándo empieza a limitarse el portátil?',
-        content:
-          '**Con 8 GB RAM, el sistema operativo ya consume 2,5–3,5 GB antes de cargar cualquier modelo, dejando 4,5–5,5 GB para el modelo y su caché KV.** Ese techo convierte a Phi-4 Mini (3.8B Q4 ≈ 2,5 GB) en el punto óptimo práctico y descarta cualquier modelo de 7B con cualquier cuantización para uso sostenido.',
         items: [
-          '**Conjunto de trabajo vs RAM del sistema:** El archivo del modelo en disco es más pequeño que su conjunto de trabajo cargado. Phi-4 Mini Q4_K_M ocupa ≈ 2,5 GB en disco pero ≈ 3,0–3,5 GB en RAM una vez añadido el caché KV para un contexto de 2048 tokens. Recortar el contexto a 1024 ahorra ≈ 400 MB.',
-          '**Muerte por swap:** Cuando el conjunto de trabajo supera la RAM física, macOS y Linux comienzan a paginar en el SSD. Los tokens/s caen entre 5 y 10 veces y el portátil se vuelve irresponsivo. Supervisa `vm_stat` (Mac) o `free -h` (Linux) — si el swap sube durante la inferencia, cambia inmediatamente a un modelo más pequeño.',
-          '**Throttling térmico en ultraportátiles:** Los portátiles sin ventilador o de un solo ventilador (MacBook Air M1, XPS 13, Surface Laptop Go) alcanzan los límites térmicos en 3–5 minutos de inferencia sostenida y reducen los relojes de CPU un 20–35%. Los tokens/s caen de manera proporcional.',
-          '**La longitud de contexto es un impuesto de memoria:** El contexto por defecto de 4096 reserva un caché KV de 4096 tokens de antemano. En modelos de 1B son 200–300 MB; en modelos de 4B son 600–900 MB. Recórtalo a 1024 salvo que realmente necesites entradas largas.',
-          '**Las apps en segundo plano importan más que el modelo de CPU:** Una ventana de Chrome con 20 pestañas ocupa 1–2 GB. Slack ocupa 400–600 MB. Con 8 GB RAM, cerrar esas apps antes de cargar un modelo de 4B es la mayor ganancia individual de tokens/s disponible.',
+          '**Ollama:** `ollama pull llama3.2:3b` y luego `ollama run llama3.2:3b`. Añade `--verbose` para ver los tiempos.',
+          '**Jan:** abre el Hub y fíjate en la marca “Fits”, o pega el identificador o el enlace de un modelo de Hugging Face. Jan también puede importar un archivo GGUF.',
+          '**llama.cpp:** pasa un archivo GGUF con `-m`, o descarga uno de Hugging Face con `-hf <user>/<model>`; la cuantización por defecto es Q4_K_M.',
+          '**SmolLM2 1.7B:** la etiqueta por defecto `smollm2:1.7b` es una versión Q8_0 de 1,8 GB; la versión Q4_K_M `smollm2:1.7b-instruct-q4_K_M` ocupa 1,1 GB.',
+          '**Licencias:** las fichas de Hugging Face de Qwen3.5-4B, Granite 4.1 3B y Ministral 3 3B indican Apache 2.0.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'No cargues ningún modelo de 7B en 8 GB RAM, ni siquiera en Q2. Q2 7B ocupa ≈ 2,5 GB en disco, pero el conjunto de trabajo más 2048 de contexto llega a ≈ 5,5 GB, lo que cruza al swap en la mayoría de sistemas Windows / Linux. El resultado es una caída de velocidad de 5–10× y una interfaz congelada.',
+            text:
+              'PromptQuorum no ha probado ninguno de estos modelos en equipos de 8 GB solo con CPU ni ha medido su velocidad. Los tamaños son de la biblioteca de Ollama del 26 de diciembre de 2026.',
           },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: 'Presupuesto de RAM de un PC con 8 GB para IA local: Phi-4 Mini cabe, un modelo 7B Q4 fuerza el swap',
-        imageCaption:
-          'Presupuesto de RAM de 8 GB comparado: Phi-4 Mini 3.8B Q4 usa ~3 GB de SO + ~3,5 GB de modelo/caché KV, dejando ~1,5 GB libres, mientras que un modelo 7B Q4 necesita ~9 GB en total — 1 GB por encima del límite de 8 GB — lo que fuerza el swap y reduce los tokens/s en 5–10×.',
-      },
-      bestModels: {
-        id: 'best-models',
-        title: '¿Qué modelo y cuantización deberías cargar en cada app?',
-        content:
-          '**Con 8 GB RAM y sin GPU dedicada, mantente por debajo de 4B parámetros en Q4_K_M o menos.** Q4_K_M es la cuantización estándar en 2026 — pierde ≈ 1% de perplejidad frente a FP16, cabe en la mitad de RAM y es el valor por defecto para la mayoría de builds GGUF en Hugging Face. Listado por app:',
-        items: [
-          '**Ollama:** `ollama pull phi4-mini` (Phi-4 Mini 3.8B Q4_K_M, ≈ 2,5 GB) es la recomendación por defecto. Para máxima velocidad, `ollama pull smollm2:1.7b` (≈ 1,8 GB). Para mayor calidad de chat, `ollama pull llama3.2:1b-instruct-q5_K_M` (≈ 0,9 GB).',
-          '**GPT4All:** Usa el navegador de modelos integrado → "Llama 3.2 1B Instruct Q4_0" (≈ 0,8 GB) para la instalación más ligera, o "Phi-4 Mini Q4_K_M" si la RAM lo permite. Los valores por defecto de GPT4All son conservadores, así que toda entrada visible funciona — pero el catálogo no se ha movido desde la compilación v3.10.0 de febrero de 2025 y modelos más recientes como Gemma 4 E2B no aparecen en él.',
-          '**Jan:** Usa el catálogo curado → "Gemma 4 E2B Instruct Q4_K_M" (≈ 4,6 GB según la ficha `gemma4:e2b` de Ollama; justo en 8 GB, así que cierra otras apps y reduce el contexto) en Apple Silicon, o "Phi-4 Mini Q4_K_M" en x86. Jan también acepta pegar una URL de Hugging Face para cualquier GGUF.',
-          '**llama.cpp:** Descarga el GGUF directamente de Hugging Face — `bartowski/Phi-4-mini-instruct-GGUF`, `bartowski/SmolLM2-1.7B-Instruct-GGUF` o `bartowski/Llama-3.2-1B-Instruct-GGUF`. Ejecuta con `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`.',
-          '**Evitar con 8 GB / sin GPU:** cualquier modelo de 7B con cualquier cuantización, cualquier modelo por encima de Q5_K_M (ganancia de calidad insignificante, doble coste de RAM) y cualquier modelo base — elige siempre las variantes `-instruct` o `-chat` para obtener una salida usable.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Q4_K_M no es lo mismo que Q4_0. Q4_K_M utiliza un esquema de precisión mixta más inteligente y tiene ≈ 5–10% más calidad con el mismo tamaño. Elige Q4_K_M siempre que ambas opciones estén disponibles.',
-          },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: '¿Qué modelos pequeños recientes caben en 8 GB de RAM?',
-        content:
-          '**Varios modelos pequeños recientes caben en el presupuesto de 8 GB por tamaño de archivo, pero PromptQuorum no ha probado ninguno en hardware de 8 GB sin GPU.** Los tamaños son los de las etiquetas por defecto de la biblioteca de Ollama; suma unos 0,5–1 GB de caché KV con un contexto de 1024.',
-        items: [
-          '**Qwen3.5 (Alibaba Qwen):** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5) ocupa 1,2 GB, `qwen3.5:2b` 2,7 GB y `qwen3.5:4b` 3,3 GB. Los tres indican entrada de texto e imagen y una ventana de contexto de 256K; la ficha de Hugging Face indica Apache 2.0. Mantén el contexto en 1024 con 8 GB.',
-          '**Granite 4.1 3B (IBM):** [`granite4.1:3b`](https://ollama.com/library/granite4.1) ocupa 2,1 GB con una ventana de contexto de 128K; la ficha de Hugging Face indica Apache 2.0.',
-          '**Ministral 3 3B (Mistral AI):** [`ministral-3:3b`](https://ollama.com/library/ministral-3) ocupa 3,0 GB, con entrada de texto e imagen y ventana de contexto de 256K; la ficha de Hugging Face indica Apache 2.0.',
-          '**Gemma 4 E2B y E4B (Google):** [`gemma4:e2b`](https://ollama.com/library/gemma4) ocupa 4,6 GB y `gemma4:e4b` 6,6 GB en Ollama, así que E4B no cabe en un equipo de 8 GB junto al sistema operativo y E2B apenas.',
-          '**Cómo elegir:** empieza con Phi-4 Mini (2,5 GB). Prueba Qwen3.5 4B (3,3 GB) o Granite 4.1 3B (2,1 GB) si quieres un modelo más reciente de tamaño parecido, y Qwen3.5 0.8B (1,2 GB) en un equipo de 4 GB. PromptQuorum no ha medido la velocidad de ninguno.',
         ],
       },
       settings: {
         id: 'settings',
-        title: '¿Qué configuraciones dan más tokens/s en PCs de gama baja?',
+        title: 'Ajustes útiles en un PC de bajos recursos',
         content:
-          '**Los valores por defecto están ajustados para 16 GB RAM y una GPU dedicada. Con 8 GB solo CPU, dos parámetros son los más importantes:** la longitud de contexto y el número de hilos.',
+          '**Con 8 GB de RAM y sin GPU, la longitud de contexto y el número de hilos son los dos ajustes que conviene revisar primero.** Mide cada cambio en tu propio PC.',
         items: [
-          '**Longitud de contexto — la mayor ganancia individual.** Recorta de 4096 (por defecto) a 1024. En Ollama: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. En llama.cpp: `-c 1024`. Ahorro de RAM: 400–900 MB según el modelo. Ganancia de tokens/s: 10–20%.',
-          '**Número de hilos — ajusta a núcleos físicos, no lógicos.** Las CPUs más antiguas (i5-8250U, Ryzen 5 5500U) tienen 4 físicos / 8 lógicos. Establece hilos = 4, no 8. En llama.cpp: `-t 4`. En Ollama: `/set parameter num_thread 4`. El hyperthreading perjudica la inferencia porque ambos hilos compiten por la misma unidad FP/SIMD.',
-          '**Cuantización de la caché KV — establécela en q8_0 para reducir a la mitad la RAM de KV.** llama.cpp: `--cache-type-k q8_0 --cache-type-v q8_0`. Ahorro de RAM: 150–400 MB a 1024 de contexto, más a contextos mayores. Impacto en calidad: imperceptible.',
-          '**Deja mlock desactivado en sistemas con tendencia al swap.** No pases `--mlock` a llama.cpp. En sistemas de 8 GB, bloquear el modelo en RAM impide que el SO tome decisiones inteligentes de caché. Contraintuitivo pero consistentemente más rápido en Windows 10/11 con 8 GB.',
-          '**Usa builds con AVX2 explícitamente.** La mayoría de los binarios precompilados de llama.cpp / Ollama autodetectan AVX2 / AVX-512 y activan el kernel correcto. Si compilaste tú mismo, pasa `-DGGML_AVX2=ON`. Detección de AVX-512: `cat /proc/cpuinfo | grep avx512`. AVX-512 da otro 10–15% en CPUs compatibles (Ice Lake / Tiger Lake / Rocket Lake / Zen 4+).',
+          '**Longitud de contexto.** En PC con menos de 24 GiB de VRAM, Ollama usa 4k tokens por defecto. Fija un valor menor con `OLLAMA_CONTEXT_LENGTH=1024 ollama serve` o con el control deslizante de los ajustes de la app de Ollama. En llama.cpp usa `-c 1024`; su valor por defecto, 0, toma la longitud del modelo.',
+          '**Hilos.** llama.cpp fija el número de hilos de CPU con `-t` y usa -1 por defecto. Prueba un número igual al de tus núcleos físicos y compara los resultados.',
+          '**Tipo de caché KV.** llama.cpp guarda la caché KV en f16 por defecto. `-ctk q8_0 -ctv q8_0` elige el tipo q8_0 en su lugar.',
+          '**Mide en vez de adivinar.** `ollama run <model> --verbose` muestra tiempos tras cada respuesta, y [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) de llama.cpp indica la velocidad en tokens por segundo para el número de hilos que elijas.',
+          '**Confirma que usa la CPU.** `ollama ps` muestra cómo se reparte el modelo cargado entre CPU y GPU.',
+          '**Cierra otros programas antes de cargar un modelo.** Los navegadores y las apps de mensajería usan memoria que el modelo podría usar.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Aplica los cinco ajustes juntos y normalmente verás entre un 35 y un 55% más de tokens/s en el mismo modelo y el mismo hardware. La mayor ganancia individual es el recorte de contexto de 4096 → 1024, que también reduce drásticamente el tiempo hasta el primer token en un prompt en frío.',
+            text:
+              'Cambia un solo ajuste cada vez y repite la misma petición para ver cuál ayudó.',
           },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: '¿Vale la pena usar los gráficos integrados para IA local?',
+        title: 'Gráficos integrados: comprueba antes de confiar',
         content:
-          '**En la mayoría de portátiles con 8 GB RAM la respuesta es no — mantén la inferencia en la CPU.** Los gráficos integrados comparten la RAM del sistema, por lo que descargar capas no te da memoria extra; solo añade una penalización de overhead por el offload. Tres excepciones que merece la pena conocer:',
+          '**Considera los gráficos integrados como opcionales: confirma que la app los usa de verdad y quédate en la CPU si no es así.** PromptQuorum no ha probado la descarga de cálculo a gráficos integrados.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — sí, siempre.** La arquitectura de memoria unificada hace que la "GPU" vea la misma RAM al mismo ancho de banda que la CPU. Ollama, Jan y llama.cpp usan automáticamente la aceleración Metal en Mac sin ningún flag. Por eso un M1 con 8 GB supera a la mayoría de portátiles Windows con 8 GB por un factor de 2–3×.',
-          '**Intel Arc iGPU (Meteor Lake / Lunar Lake / Arrow Lake) — a veces.** Los chips Intel Core Ultra (Ultra 5 125H, Ultra 7 155H, Ultra 7 258V) incluyen un iGPU Arc que soporta aceleración OpenVINO y SYCL. llama.cpp con `-DGGML_SYCL=ON` es un 30–60% más rápido que solo CPU en estos chips. La configuración no es trivial.',
-          '**AMD Ryzen 7000/8000 con iGPU Radeon 700M/800M — experimental.** El soporte de ROCm en Radeon integrado es parcial y problemático en 2026. Solo CPU es la opción más segura salvo que disfrutes depurando stacks de drivers.',
-          '**Intel UHD / Iris Plus / AMD Vega más antiguos — omítelos.** A estos iGPU les falta el throughput FP16 y el ancho de banda de memoria para superar un kernel CPU AVX2 moderno. Quédate en la CPU.',
+          '**Apple Silicon:** según su [documentación de macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx), Ollama admite CPU y GPU en los chips Apple de la serie M. Jan en un Mac exige Apple Silicon (M1 o posterior).',
+          '**Mac Intel:** Ollama admite los Mac x86 solo con la CPU.',
+          '**Windows y Linux:** la [página de GPU de Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) cubre tarjetas NVIDIA, tarjetas AMD mediante ROCm y otras GPU mediante Vulkan. Busca ahí tu chip exacto antes de esperar uso de GPU.',
+          '**Jan:** [sus requisitos para Windows](https://docs.jan.ai/desktop/install/windows) listan una línea de GPU con 6 GB de VRAM como mínimo para tarjetas NVIDIA, AMD o Intel Arc, y una CPU con AVX2 para la vía de CPU.',
+          '**Cómo comprobarlo:** carga un modelo, mira la columna del procesador de `ollama ps` y compara los tiempos que midas con cada configuración.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'La prueba más sencilla para saber si tu iGPU merece usarse: ejecuta el mismo modelo 10 generaciones solo con CPU y otras 10 con aceleración iGPU y compara tokens/s. En Apple Silicon, el iGPU siempre es más rápido. En gráficos integrados x86, la respuesta depende del dispositivo — prueba en lugar de asumir.',
+            text:
+              'Una GPU integrada usa parte de la RAM del sistema, así que no añade capacidad de memoria a un PC con 8 GB.',
           },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'Errores comunes',
+        title: 'Errores comunes en PC de 8 GB sin GPU',
         content:
-          '**Cinco errores que arruinan el rendimiento en sistemas con 8 GB / sin GPU**, con la solución para cada uno:',
+          '**Cinco errores que evitar en un PC de 8 GB sin GPU, cada uno con su solución:**',
         items: [
-          '**Error 1: Cargar un modelo de 7B "porque Q4 cabe en disco".** El archivo en disco es más pequeño que el conjunto de trabajo cargado. 7B Q4 ≈ 4,4 GB en disco, ≈ 5,5–6,5 GB en RAM con un contexto de 2048, lo que supera el techo de 8 GB y activa el swap. **Solución:** mantente en 4B o menos. Phi-4 Mini Q4_K_M es el modelo de mayor calidad que cabe consistentemente.',
-          '**Error 2: Dejar la ventana de contexto en 4096.** El valor por defecto de 4096 reserva un caché KV que añade 400–900 MB sobre el modelo. **Solución:** establece el contexto en 1024 salvo que realmente necesites entradas largas. `OLLAMA_CONTEXT_LENGTH=1024` (Ollama), `-c 1024` (llama.cpp).',
-          '**Error 3: Ejecutar con Chrome, Slack y Spotify abiertos.** Cada uno consume 0,5–2 GB. Con 8 GB RAM tienes ≈ 5 GB tras el SO. Las apps en segundo plano te empujan al swap antes de que el modelo se cargue siquiera. **Solución:** cierra todo excepto la app de IA y una ventana de notas antes de hacer inferencia.',
-          '**Error 4: Elegir Q8_0 "por calidad".** En modelos de 1B–4B la diferencia de calidad entre Q4_K_M y Q8_0 está por debajo del umbral perceptible para uso en chat, pero Q8 dobla el coste de RAM y reduce a la mitad los tokens/s. **Solución:** quédate en Q4_K_M salvo que tengas un benchmark medible que demuestre que Q8 ayuda en tu tarea.',
-          '**Error 5: Asumir que una Raspberry Pi 4 es suficiente.** 4 GB RAM y un Cortex-A72 a 1,5 GHz pueden técnicamente ejecutar TinyLlama 1B a 1–3 tok/s, pero la experiencia es inutilizable para chat. **Solución:** la Raspberry Pi 5 con 8 GB RAM es el suelo realista de ARM SBC — e incluso así, un portátil x86 con 8 GB es más rápido.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Los cinco errores tienen la misma causa raíz: asumir que la configuración de escritorio aplica a un portátil con recursos limitados. Cada valor por defecto (contexto 4096, calidad Q8, todos los hilos) está ajustado para una máquina con 16–32 GB RAM y una GPU dedicada. Con 8 GB solo CPU, necesitas anular activamente los valores por defecto. Piensa en la sección de configuración de esta guía como el "preset para PC de gama baja" — aplica los cinco ajustes antes de tu primera ejecución.',
-          },
+          '**Cargar un modelo cuyo archivo casi llena tu RAM.** El archivo es solo una parte de lo que necesita un modelo en ejecución. **Solución:** compara el tamaño del archivo con tu RAM, busca la marca “Fits” de Jan y revisa `ollama ps` tras cargarlo.',
+          '**Dejar la longitud de contexto por defecto.** Ollama arranca con 4k tokens en PC con menos de 24 GiB de VRAM. **Solución:** redúcela con `OLLAMA_CONTEXT_LENGTH`, o con `-c` en llama.cpp, cuando no necesites entradas largas.',
+          '**Tener muchos programas abiertos a la vez.** Las pestañas del navegador y las apps de mensajería compiten con el modelo por la memoria. **Solución:** ciérralos antes de cargar un modelo.',
+          '**Descargar Q8_0 o FP16 por defecto.** Phi-4 Mini ocupa 2,5 GB en Q4_K_M y 4,1 GB en Q8_0. **Solución:** empieza con la versión más pequeña y sube solo si las respuestas no bastan para tu tarea.',
+          '**Fiarse de una cifra de velocidad de otro PC.** La CPU, la memoria y el modelo cambian el resultado. PromptQuorum no ha probado estas apps en equipos de 8 GB. **Solución:** mide tu propio PC con `--verbose` o `llama-bench`.',
         ],
       },
       faq: {
@@ -2247,139 +3420,183 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           {
-            q: '¿Puedo ejecutar IA local con 4 GB RAM?',
-            a: 'Sí, pero solo con modelos sub-2B como Llama 3.2 1B Q4_0 (≈ 0,8 GB en disco) o SmolLM 2 360M (≈ 0,25 GB en disco). Los [requisitos del sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) de GPT4All indican 16 GB de RAM (8 GB para modelos 3B) como mínimo, así que 4 GB queda por debajo de lo soportado oficialmente; llama.cpp funciona con modelos sub-2B en 4 GB, pero se distribuye como binario de línea de comandos sin mínimo de instalador. Espera 3–8 tok/s en una CPU moderna y un comportamiento de UI notablemente más lento porque el SO no tiene casi margen.',
+            q: '¿Qué IA local funciona en un PC con 8 GB de RAM sin GPU?',
+            a:
+              'Jan y Ollama son las dos para empezar. Jan indica 8 GB de RAM como mínimo en Windows y es la opción sin terminal. Ollama no indica un mínimo de RAM fijo y se usa desde la terminal. Combina cualquiera de las dos con un modelo de unos 3.000 millones de parámetros o menos, como Llama 3.2 3B con 2,0 GB en la biblioteca de Ollama. llama.cpp y llamafile son opciones de línea de comandos, y GPT4All no recibe actualizaciones desde el 27 de mayo de 2025.',
           },
           {
-            q: '¿Funciona una CPU Intel antigua para IA local?',
-            a: 'Cualquier CPU con AVX2 (Haswell, 2013 o posterior) funciona en 2026. El suelo práctico es un Intel Core i5-8250U o un Ryzen 5 2500U más antiguo, donde Phi-4 Mini Q4 corre a 4–6 tok/s. Las CPUs sin AVX2 (Intel anterior a 2013, AMD Bulldozer original) cargarán pero correrán a 1–2 tok/s, lo que es inutilizable para chat.',
+            q: '¿Puedo usar IA local sin GPU?',
+            a:
+              'Sí. Ollama, Jan, llama.cpp, GPT4All y llamafile pueden funcionar todos con la CPU. Usa un modelo pequeño y comprueba con `ollama ps` que está cargado en la memoria del sistema (100% CPU). Jan necesita una CPU con AVX2 en Windows. PromptQuorum no ha probado la velocidad solo con CPU, así que mide tu propio PC con `--verbose` o `llama-bench`.',
           },
           {
-            q: '¿La IA local puede dañar mi portátil?',
-            a: 'No. La inferencia local es un proceso normal de espacio de usuario — no puede dañar el hardware. El peor escenario es que el portátil se caliente (90–100°C en ultraportátiles) y haga throttling, ante lo cual el firmware protege automáticamente. Para evitarlo, usa una base de refrigeración en sesiones largas, mantén la habitación por debajo de 25°C y detén la inferencia si el chasis resulta incómodo al tacto.',
+            q: '¿Cuánta RAM necesito para IA local?',
+            a:
+              'Depende del modelo. Los desarrolladores indican: Jan 8 GB en Windows, GPT4All 16 GB (8 GB para modelos de 3B) y GreenCube 8 GB. Ollama y llama.cpp no indican un mínimo fijo. Un archivo de modelo como Phi-4 Mini (2,5 GB) tiene que caber en la RAM junto al sistema operativo, y una longitud de contexto mayor necesita más memoria.',
           },
           {
-            q: '¿Son suficientes los gráficos integrados?',
-            a: 'En Apple Silicon (M1+) son más que suficientes — la memoria unificada hace que el iGPU sea efectivamente una GPU dedicada de gama baja. En Intel Core Ultra (Meteor Lake / Arrow Lake) puede dar un 30–60% de velocidad extra si configuras SYCL. En Intel UHD / Iris Plus / AMD Vega más antiguo, los gráficos integrados son más lentos que la CPU y no merece la pena usarlos.',
+            q: '¿Puedo usar IA local con 4 GB de RAM?',
+            a:
+              'Ninguna de las apps anteriores indica 4 GB como configuración admitida: Jan, GPT4All y GreenCube citan 8 GB como su cifra más baja. Ollama y llama.cpp no indican un mínimo, y los modelos más pequeños de la tabla son Qwen3.5 0.8B (desde 1,2 GB) y Llama 3.2 1B (1,3 GB). PromptQuorum no ha probado ningún modelo con 4 GB, así que cuenta con problemas.',
           },
           {
-            q: '¿Qué modelo es más rápido solo con CPU?',
-            a: 'Llama 3.2 1B Q4_0 y SmolLM 2 1.7B Q4_K_M son los modelos usables más rápidos. Llama 3.2 1B alcanza 25–50 tok/s en Apple M1 y 12–25 tok/s en una CPU Ryzen o Intel moderna. SmolLM 2 tiene una velocidad similar con escritura ligeramente más pulida. Cualquier cosa por encima de 4B parámetros es poco probable que se sienta rápida en sistemas solo CPU.',
+            q: '¿Sirve una CPU antigua de Intel o AMD para IA local?',
+            a:
+              'Depende de AVX2. Jan en Windows necesita una CPU x64 con AVX2, es decir, Intel Haswell (2013) o posterior, o AMD Excavator (2015) o posterior. [Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) cita los modelos Intel Celeron y Pentium como excepciones que incorporaron AVX2 a partir de Tiger Lake (2020), así que comprueba tu modelo exacto. GPT4All cita Intel Core i3-2100, Pentium 7505, Celeron 6305 y AMD FX-4100 como CPU mínimas. PromptQuorum no ha probado CPU antiguas.',
           },
           {
-            q: '¿Añadir RAM ayuda más que actualizar la CPU?',
-            a: 'En sistemas de 8 GB, pasar a 16 GB es la actualización práctica más importante porque desbloquea modelos de 7B–8B como Granite 4.1 8B Q4 y Qwen3 8B Q4. Las actualizaciones de CPU dan un 20–50% más de tokens/s; la actualización de RAM da 2–4× más calidad (salto de 1B–4B a 7B–8B). Si solo puedes hacer una cosa, añade RAM.',
+            q: '¿Bastan los gráficos integrados para la IA local?',
+            a:
+              'Considéralos opcionales. Ollama admite las GPU Apple de la serie M en macOS y cita GPU NVIDIA, AMD (ROCm) y Vulkan en Windows y Linux; Jan indica 6 GB de VRAM como mínimo para tarjetas NVIDIA, AMD o Intel Arc. Busca tu chip en la [documentación de GPU de Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx), comprueba con `ollama ps` qué procesador ejecuta el modelo y quédate en la CPU si no se usa la GPU.',
           },
           {
-            q: '¿Puedo ejecutar IA local en un Chromebook?',
-            a: 'Solo si el modo desarrollador Linux (Crostini) está disponible. Las cuatro apps de esta guía funcionan en el contenedor Linux — llama.cpp compilado desde el código fuente es el más fiable en Chromebooks ARM, mientras que los Chromebooks x86 (basados en Intel) funcionan con Ollama o GPT4All. El rendimiento se corresponde con la CPU subyacente; un Chromebook Intel Core i3 / i5 se comporta como el portátil Windows equivalente.',
+            q: '¿Sigue funcionando Windows 10 para IA local en 2026?',
+            a:
+              'Sí. Ollama necesita Windows 10 22H2 o posterior (Home o Pro) y Jan necesita Windows 10 o posterior. Microsoft terminó el soporte de Windows 10 el 14 de octubre de 2025, y su programa de [actualizaciones de seguridad extendidas](https://www.microsoft.com/en-us/windows/extended-security-updates) para PC de consumo inscritos termina el 12 de octubre de 2027; planifica, por tanto, una actualización o una instalación de Linux para más adelante.',
           },
           {
-            q: '¿Windows 10 sigue funcionando para IA local en 2026?',
-            a: 'Sí. Las cuatro apps soportan Windows 10 22H2. Ollama, Jan y GPT4All incluyen instaladores de Windows firmados; llama.cpp ofrece binarios de Windows precompilados en sus releases de GitHub. El fin del soporte general de Windows 10 en octubre de 2025 no impide la instalación, y el programa para particulares [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) de Microsoft cubre los PC inscritos hasta octubre de 2027; para después, planifica un dual-boot con Linux o Windows 11.',
-          },
-          {
-            q: '¿Cuál es el portátil más barato que ejecuta IA local bien?',
-            a: 'Un ThinkPad T14 o Dell Latitude 5430 de segunda mano de 2021–2022 con 16 GB RAM y un Ryzen 5 5500U o Intel i5-1235U cuesta 350–450 € en 2026 y ejecuta Phi-4 Mini Q4 a 8–14 tok/s. Aún más barato: cualquier MacBook Air Apple M1 con 8 GB de segunda mano a 450–550 €, que supera a la mayoría de portátiles x86 en tokens/s gracias a la memoria unificada.',
-          },
-          {
-            q: '¿Sigue siendo recomendable instalar GPT4All en 2026?',
-            a: 'Se instala y funciona sin problemas, pero su versión más reciente es la v3.10.0 del 25 de febrero de 2025, es decir, unos 21 meses sin una compilación nueva, con el último commit el 27 de mayo de 2025. En la práctica eso significa que no llegan arquitecturas de modelo nuevas al catálogo incluido ni parches de seguridad a la propia aplicación, algo que pesa más en un equipo de trabajo que en uno personal. Considérala una app posiblemente sin mantenimiento y úsala solo cuando aplique su única ventaja restante — un portátil bloqueado sin permisos de administrador — y usa Jan en el resto de casos.',
+            q: '¿Conviene seguir instalando GPT4All en 2026?',
+            a:
+              'Se instala, pero su última versión es [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) del 25 de febrero de 2025 y su último push de código fue el 27 de mayo de 2025. Un proyecto sin versiones nuevas no recibe correcciones de sus desarrolladores; trata GPT4All como posiblemente abandonado y prefiere Jan u Ollama en un PC que vayas a seguir usando.',
           },
           {
             q: '¿Funciona la IA local en un Mac Intel con 8 GB de RAM?',
-            a: 'Sí, pero solo con la CPU. Los [requisitos oficiales de Ollama para macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) indican macOS Sonoma (14) o posterior, en chips Apple serie M (CPU y GPU) o x86 (solo CPU), así que un Mac Intel que se haya quedado en macOS 13 o anterior no puede ejecutar la app actual de Ollama. [Jan](https://jan.ai) ofrece una versión universal para macOS y [llama.cpp](https://github.com/ggml-org/llama.cpp) se puede compilar en cualquier Mac Intel. Espera velocidades más cercanas a las filas de portátiles Intel de la tabla de benchmarks que a las del Apple M1, así que quédate con modelos de 1.7B–3.8B como SmolLM 2 1.7B Q4_K_M o Phi-4 Mini Q4_K_M.',
+            a:
+              'Sí, con Ollama y solo con la CPU: sus [requisitos de macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) indican macOS Sonoma (14) o posterior en chips Apple de la serie M o x86 (solo CPU). Jan ya no admite los Mac Intel. llama.cpp también se puede compilar en un Mac. PromptQuorum no ha probado velocidades en Mac Intel.',
           },
           {
-            q: '¿Puede un portátil antiguo con Core i3, Celeron o Pentium ejecutar IA local?',
-            a: 'A veces. Lo que decide es el conjunto de instrucciones de la CPU, no la marca: los Intel Core i3 desde 2013 (Haswell) tienen AVX2, mientras que la primera generación de Core i3, los modelos Ivy Bridge como el i3-3110M y los Celeron / Pentium serie N basados en Atom (Gemini Lake y Jasper Lake, como el N6000) no. Comprueba el modelo exacto en Intel ARK antes de instalar. Con AVX2 y 8 GB de RAM, SmolLM 2 1.7B Q4_K_M o Llama 3.2 1B Q4_K_M es el techo realista. Sin AVX2, llama.cpp funciona, pero a una velocidad que casi nunca sirve para chatear.',
+            q: '¿Qué ajuste de Ollama cambia la longitud de contexto?',
+            a:
+              'Define `OLLAMA_CONTEXT_LENGTH` al iniciar el servidor, por ejemplo `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, como describen las [preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). La app de Ollama también tiene un control deslizante de longitud de contexto en sus ajustes. En PC con menos de 24 GiB de VRAM, el valor por defecto es de 4k tokens.',
           },
           {
-            q: '¿Puedo usar una Raspberry Pi para IA local?',
-            a: 'Una Raspberry Pi 5 con 8 GB RAM ejecuta Llama 3.2 1B Q4 a 4–7 tok/s — usable pero lento. Una Pi 4 con 4 GB se queda en torno a 2 tok/s con TinyLlama 1B. Para uso real en chat, un portátil x86 con 8 GB o un MacBook Air M1 es más rápido, más barato de segunda mano y más fácil de configurar. La Pi tiene sentido solo para cargas de trabajo embebidas, edge o siempre encendidas.',
+            q: '¿Qué modelos pequeños caben en un PC de 8 GB sin GPU?',
+            a:
+              'Por tamaño de archivo en la [biblioteca de Ollama](https://ollama.com/library): Llama 3.2 1B (1,3 GB), Llama 3.2 3B (2,0 GB), Granite 4.1 3B (2,1 GB), Phi-4 Mini (2,5 GB), Ministral 3 3B (3,0 GB) y Qwen3.5 4B (desde 3,3 GB). Gemma 4 E2B ocupa 4,6 GB, lo que va justo. PromptQuorum no los ha probado en equipos de 8 GB solo con CPU, así que empieza con uno y mide.',
           },
-          { q: '¿Qué variables de entorno de Ollama fijan la longitud de contexto y los hilos?', a: 'La longitud de contexto se fija con `OLLAMA_CONTEXT_LENGTH`, por ejemplo `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, como describe la [FAQ de Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). Esa FAQ no documenta variables `OLLAMA_NUM_CTX` ni `OLLAMA_NUM_THREAD`. El número de hilos se fija por sesión con `/set parameter num_thread 4` dentro de `ollama run`, o con `"num_thread": 4` en las opciones de la API.' },
-          { q: '¿Qué modelos pequeños recientes funcionan en un PC de 8 GB sin GPU?', a: 'Por tamaño de archivo, Qwen3.5 0.8B/2B/4B (1,2/2,7/3,3 GB), Granite 4.1 3B (2,1 GB) y Ministral 3 3B (3,0 GB) caben junto al sistema operativo, según los tamaños de la [biblioteca de Ollama](https://ollama.com/library). Gemma 4 E2B ocupa 4,6 GB y va justo. PromptQuorum no ha probado estos modelos en hardware de 8 GB sin GPU, así que empieza con Phi-4 Mini y compara.' },
+          {
+            q: '¿Puedo usar un Chromebook o una Raspberry Pi para IA local?',
+            a:
+              'Los Chromebook que ofrecen el [entorno de desarrollo de Linux](https://support.google.com/chromebook/answer/9145439) de Google pueden en principio ejecutar herramientas de Linux, pero PromptQuorum no ha probado IA local en un Chromebook. Para la Raspberry Pi, consulta las [mejores apps de IA local para Raspberry Pi](/es/power-local-llm/best-local-ai-apps-for-raspberry-pi).',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
+          '[Mejores apps de IA local para Windows](/es/power-local-llm/best-local-ai-apps-for-windows) — la app adecuada para cada tarea en un PC con Windows.',
+          '[Mejores apps de IA local para Linux](/es/power-local-llm/best-local-ai-apps-for-linux) — cómo se instala cada app en un escritorio Linux.',
+          '[Mejores apps de IA local para Raspberry Pi](/es/power-local-llm/best-local-ai-apps-for-raspberry-pi) — si tu equipo modesto es un ordenador de placa única.',
+          '[Mejores apps de IA local sin coste](/es/power-local-llm/best-free-open-source-local-ai-apps) — apps que puedes usar sin pagar.',
+          '[Mejor LLM local solo para CPU](/es/local-llms/best-cpu-only-llm) — lista centrada en modelos para PC sin tarjeta gráfica.',
           '[App de IA local más sencilla por SO: recomendaciones Windows, Mac y Linux](/es/power-local-llm/easiest-local-ai-app-windows-mac-linux) — muchos usuarios de PC de gama baja están en Windows antiguo; esta guía elige una app por SO.',
-          '[Mejores apps LLM locales para Android en 2026](/es/power-local-llm/best-local-llm-apps-android) — alternativa natural para usuarios con recursos limitados que tienen un smartphone Android reciente.',
+          '[Mejores apps LLM locales para Android](/es/power-local-llm/best-local-llm-apps-android) — alternativa natural para usuarios con recursos limitados que tienen un smartphone Android reciente.',
           '[Reemplaza Zapier con agentes de IA local](/es/power-local-llm/replace-zapier-with-local-ai-agents) — automatización de flujos de trabajo práctica para usuarios con presupuesto ajustado en el mismo hardware.',
-          '[LM Studio vs Jan vs GPT4All: cuál gana en 2026](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparativa directa si también quieres considerar LM Studio.',
+          '[LM Studio vs Jan vs GPT4All: cuál gana](/es/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparativa directa si también quieres considerar LM Studio.',
           '[Mejores GPUs económicas para LLMs locales](/es/local-llms/best-budget-gpus-local-llm) — para cuando estés listo para salir del territorio solo CPU.',
           '[Guía de hardware para LLMs locales](/es/local-llms/local-llm-hardware-guide) — guía completa de hardware con análisis de RAM, CPU y GPU.',
           '[Hub Power Local LLM](/es/power-local-llm) — biblioteca completa de guías del cluster.',
-          '[Los mejores portátiles para ejecutar LLMs locales: guía de compra 2026](/es/power-local-llm/best-laptop-for-local-llm) -- alternativa portátil a un setup de escritorio completo para LLMs locales',
+          '[Los mejores portátiles para ejecutar LLMs locales: guía de compra](/es/power-local-llm/best-laptop-for-local-llm) -- alternativa portátil a un setup de escritorio completo para LLMs locales',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': 'Mejores apps de IA local para PCs de gama baja en 2026 (8 GB RAM, sin GPU)',
-      'description':
-        'Ollama, Jan, llama.cpp y GPT4All comparados en portátiles con 8 GB RAM y gráficos integrados. Tokens/s de la comunidad, presión de memoria, configuraciones exactas.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-      'publisher': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
-        'url': 'https://www.promptquorum.com',
-        'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' },
+      url:
+        'https://www.promptquorum.com/es/power-local-llm/best-local-ai-app-low-end-pc',
+      headline: 'Mejor IA local para PC de pocos recursos: 8 GB de RAM y sin GPU (2026)',
+      description:
+        'Qué apps y modelos de IA local funcionan en un PC con 8 GB de RAM sin GPU: Ollama, Jan, llama.cpp, GPT4All y llamafile, con tamaños de archivo, vías de instalación y ajustes de CPU según la documentación de los desarrolladores.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan (app de IA local)' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'LLM local en PC de gama baja' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan (app de IA local)',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'LLM local en PC de gama baja',
+        },
       ],
-      'speakable': {
+      speakable: {
         '@type': 'SpeakableSpecification',
-        'cssSelector': ['.article-intro', '.key-takeaways'],
+        cssSelector: ['.article-intro', '.key-takeaways'],
       },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': 'Mejores apps de IA local para portátiles con 8 GB RAM sin GPU en 2026',
-      'numberOfItems': 4,
-      'itemListElement': [
+      name: 'Apps de IA local para PC con 8 GB de RAM sin GPU',
+      numberOfItems: 5,
+      itemListElement: [
         {
           '@type': 'ListItem',
-          'position': 1,
-          'name': 'Ollama',
-          'description':
-            'Runtime CPU más ligero; mínimo 8 GB RAM para modelos 3B; mejor combinación con Phi-4 Mini Q4_K_M a 4–14 tokens por segundo en 8 GB solo CPU.',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'Terminal y app de escritorio para Windows, macOS y Linux; sin mínimo de RAM fijo; funciona con la CPU; licencia MIT.',
         },
         {
           '@type': 'ListItem',
-          'position': 2,
-          'name': 'Jan',
-          'description':
-            'GUI de código abierto (Apache 2.0); mínimo 8 GB RAM para modelos 3B; mejor combinación con Gemma 4 E2B Q4_K_M a 3–11 tokens por segundo; la GUI más ligera en Apple Silicon con 8 GB.',
+          position: 2,
+          name: 'Jan',
+          description:
+            'App de escritorio de código abierto; mínimo de 8 GB de RAM en Windows; necesita una CPU con AVX2; marca cada modelo como Fits, May be slow o Won\'t fit.',
         },
         {
           '@type': 'ListItem',
-          'position': 3,
-          'name': 'llama.cpp',
-          'description':
-            'Velocidad bare-metal, con binarios precompilados; mínimo 4 GB RAM; mejor combinación con SmolLM 2 1.7B Q4_K_M a 5–18 tokens por segundo; la más rápida en hardware idéntico.',
+          position: 3,
+          name: 'llama.cpp',
+          description:
+            'Motor de línea de comandos con binarios ya compilados y compilaciones para CPU; el archivo de modelo fija la RAM necesaria; licencia MIT.',
         },
         {
           '@type': 'ListItem',
-          'position': 4,
-          'name': 'GPT4All',
-          'description':
-            'Instalador de un clic sin permisos de admin; mejor combinación con Llama 3.2 1B Q4_0 a 3–10 tokens por segundo; última versión v3.10.0, febrero de 2025; sin actualizaciones desde el 27 de mayo de 2025.',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            'App de escritorio que indica 8 GB de RAM para modelos de 3B; última versión v3.10.0 (25 de febrero de 2025) y sin actualizaciones desde el 27 de mayo de 2025, por lo que puede estar abandonada.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description:
+            'Ejecutor de un solo archivo que no necesita instalación y funciona en la mayoría de las arquitecturas de CPU; en Windows solo se ejecutan archivos de menos de 4 GB.',
         },
       ],
     },
@@ -2397,366 +3614,411 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'Melhores apps de IA local para PCs de baixo desempenho em 2026 (8 GB RAM, sem GPU)',
-    seoTitle: 'Melhor IA local para PC fraco: 8 GB de RAM, sem GPU (2026)',
+    title: 'Melhor IA local para PC fraco: 8 GB de RAM e sem GPU (2026)',
+    seoTitle: 'IA local para PC fraco: 8 GB de RAM e sem GPU (2026)',
     metaDescription:
-      'Ollama, Jan, llama.cpp e GPT4All comparados em PCs com 8 GB de RAM sem GPU: tokens/s relatados pela comunidade, melhor modelo por app e ajustes de CPU.',
+      'IA local em um PC fraco: apps e modelos para 8 GB de RAM, uso sem GPU, instalação, tamanhos de arquivo e ajustes de CPU segundo os desenvolvedores.',
     twitterDescription:
-      '4 apps de IA local comparados para notebooks com 8 GB RAM sem GPU. Tokens/s relatados pela comunidade, configurações exatas, veredictos honestos.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
+      'IA local com 8 GB de RAM e sem GPU: quais apps funcionam, quais modelos cabem e quais ajustes ajudam, conferido na documentação dos desenvolvedores.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
     current_hardware_mentioned: [
-      'Intel UHD 620',
-      'Intel Iris Xe',
-      'AMD Ryzen 5 5500U',
-      'Apple M1 8GB',
-      'Intel Core i5-8250U',
+      '8 GB de RAM, sem GPU dedicada',
+      'CPU com AVX2 (Intel Haswell ou mais recente, AMD Excavator ou mais recente)',
+      'Mac Intel (x86, macOS 14+)',
+      'Mac com Apple Silicon (M1 ou mais recente)',
     ],
     audience:
-      'Donos de notebooks de 4 a 7 anos com 8 GB RAM e sem GPU dedicada escolhendo seu primeiro app de IA local.',
-    readTime: '11 min de leitura',
+      'Pessoas com PCs antigos ou de entrada, com 8 GB de RAM e sem GPU dedicada, que escolhem seu primeiro app de IA local.',
+    readTime: '14 min de leitura',
     educationalLevel: 'Beginner',
     primaryTerm: 'IA local em PC de baixo desempenho',
     targetKeywords: [
-      'ia local 8gb ram',
-      'melhor llm local pc baixo desempenho',
+      'ia local para pc fraco',
+      'ia local leve',
       'ia local sem gpu',
-      'llm local só cpu 2026',
-      'ia local notebook antigo',
+      'ia local 8gb ram',
+      'ia local para pc',
     ],
+    intro:
+      'Para outras configurações, veja os melhores apps de IA local para [Windows](/pt/power-local-llm/best-local-ai-apps-for-windows), [Linux](/pt/power-local-llm/best-local-ai-apps-for-linux), [Raspberry Pi](/pt/power-local-llm/best-local-ai-apps-for-raspberry-pi) e [apps que você pode usar sem custo](/pt/power-local-llm/best-free-open-source-local-ai-apps).',
     leadAnswerBlock:
-      '**Em um notebook com 8 GB RAM e sem GPU dedicada, quatro apps rodam bem: Ollama, Jan, llama.cpp e GPT4All. Combine qualquer um deles com Phi-4 Mini Q4 (melhor equilíbrio), SmolLM 2 1.7B Q4 (mais rápido) ou Llama 3.2 1B Q4_0 (sensação de GUI mais fluida) e mantenha o conjunto de trabalho abaixo de 6 GB. Prefira o Jan se você quer uma GUI mantida.** **Aviso: o GPT4All não recebe nenhuma atualização desde 27 de maio de 2025 (última versão v3.10.0, de 25 de fevereiro de 2025) e pode estar sem manutenção — confira antes de depender dele.**',
+      '**Com 8 GB de RAM e sem GPU, instale o Jan (com cliques) ou o Ollama (terminal) e escolha um modelo de cerca de 3 bilhões de parâmetros ou menos. O [GPT4All](https://github.com/nomic-ai/gpt4all) não recebe atualização desde 27 de maio de 2025 e pode estar abandonado: confira antes de usá-lo.**',
     quickAnswerTop: {
       pt: {
-        question: 'Qual app de IA local roda melhor em um notebook com 8 GB RAM sem GPU?',
+        question: 'Qual IA local roda com 8 GB de RAM sem GPU?',
         answer:
-          'Escolha o Ollama se você se vira bem no terminal — é o runtime mais leve e combina muito bem com o Phi-4 Mini Q4 a 4–8 tok/s em CPUs Intel mais antigas e 8–14 tok/s em hardware da classe Ryzen 5000 / Intel 12ª geração. Escolha o Jan se você quer uma GUI limpa sem linha de comando — é Apache 2.0, recebe versões ativamente e é a melhor opção sem terminal. Escolha o GPT4All apenas em um caso: um notebook corporativo bloqueado sem direitos de administrador — sua última versão é a v3.10.0 de fevereiro de 2025 e seu último commit é de 27 de maio de 2025. Escolha o llama.cpp diretamente se você quer o máximo de tokens por segundo em uma ferramenta de linha de comando.',
+          'O Jan e o Ollama rodam só na CPU. O Jan é a opção de cliques e pede 8 GB de RAM como mínimo no Windows; o Ollama funciona no terminal e não informa um mínimo fixo. Escolha um modelo de cerca de 3 bilhões de parâmetros ou menos, como o Llama 3.2 3B, com 2,0 GB.',
         bullets: [
-          'Ollama — runtime de CPU mais leve, baseado em terminal, combina melhor com Phi-4 Mini',
-          'Jan — GUI completa, código aberto (Apache 2.0), nativo em Apple Silicon, a opção mais leve em Mac com 8 GB',
-          'llama.cpp — velocidade bare-metal, linha de comando, combina melhor com SmolLM 2 / Gemma 4 E2B',
-          'GPT4All — instalação sem direitos de admin, mas sem atualizações desde 27 de maio de 2025 (pode estar sem manutenção)',
-          'Os quatro são gratuitos, funcionam offline após a instalação e carregam arquivos de modelo GGUF padrão',
+          'Jan: app de desktop, mínimo de 8 GB de RAM no Windows, exige CPU com AVX2',
+          'Ollama: terminal e app de desktop, sem mínimo de RAM fixo, licença MIT',
+          'llama.cpp e llamafile: opções de linha de comando que rodam na CPU',
+          'GPT4All: sem atualização desde 27 de maio de 2025, pode estar abandonado',
+          'Arquivos de modelo: Llama 3.2 1B 1,3 GB, Llama 3.2 3B 2,0 GB, Phi-4 Mini 2,5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: 'Pontos principais', anchor: '#key-takeaways' },
-      { label: 'Tabela comparativa', anchor: '#comparison-table' },
-      { label: 'Qual você deve escolher?', anchor: '#which-one' },
-      { label: 'Benchmarks de tokens/s (sem GPU dedicada, 8 GB RAM)', anchor: '#cpu-benchmarks' },
-      { label: 'Pressão de memória e throttling térmico', anchor: '#memory-thermals' },
-      { label: 'Melhor modelo por app com 8 GB RAM', anchor: '#best-models' },
-      { label: 'Modelos pequenos recentes para 8 GB', anchor: '#newer-small-models' },
-      { label: 'Configurações que dão mais velocidade', anchor: '#settings' },
-      { label: 'Gráficos integrados: vale a pena?', anchor: '#igpu' },
-      { label: 'Erros comuns', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: 'Leitura relacionada', anchor: '#related-reading' },
+      {
+        label: 'Pontos principais',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'O que roda em um PC com 8 GB de RAM',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'Como rodar IA local sem GPU',
+        anchor: '#no-gpu',
+      },
+      {
+        label: 'Apps para 8 GB de RAM sem GPU, comparados',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'Qual app escolher para o seu PC',
+        anchor: '#which-one',
+      },
+      {
+        label: 'Modelos para 8 GB de RAM e o tamanho dos arquivos',
+        anchor: '#best-models',
+      },
+      {
+        label: 'Ajustes que ajudam em um PC fraco',
+        anchor: '#settings',
+      },
+      {
+        label: 'Gráficos integrados: confira antes de contar com eles',
+        anchor: '#igpu',
+      },
+      {
+        label: 'Erros comuns em PCs de 8 GB sem GPU',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: 'Leitura relacionada',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — runtime de CPU mais leve em 2026, funciona como servidor em segundo plano, melhor combinação app + modelo: Ollama + Phi-4 Mini Q4 a 4–14 tok/s em 8 GB só CPU.',
-          '**Jan** — GUI completa, código aberto Apache 2.0, nativo em Apple Silicon, o app de GUI mais leve para um MacBook Air de 8 GB ou Mac mini M1.',
-          '**llama.cpp** — maior tokens por segundo em hardware idêntico (5–15% acima do Ollama, 15–25% acima do GPT4All), e oferece binários pré-compilados (compile você mesmo para a velocidade máxima).',
-          '**GPT4All** — continua sendo o único app com interface gráfica dos quatro com instalação sem direitos de admin, mas não recebe atualizações desde 27 de maio de 2025 (última versão v3.10.0, de 25 de fevereiro de 2025) e pode estar sem manutenção: trate como alternativa de reserva, não como primeira escolha.',
-          '**Melhor modelo com 8 GB / sem GPU:** Phi-4 Mini 3.8B em Q4_K_M para equilíbrio, SmolLM 2 1.7B Q4 para velocidade máxima, Llama 3.2 1B Q4_0 para a sensação de chat mais fluida.',
-          '**Ranking de velocidade em CPU idêntica:** llama.cpp > Ollama > Jan > GPT4All. A diferença é de 15–25%, não de 2–3×.',
-          '**Não rode modelos de 7B+ em 8 GB RAM** — a pressão da janela de contexto somada ao próprio sistema operacional vai acionar o swap e derrubar o throughput em 5 a 10 vezes.',
+          '**8 GB de RAM:** o [Jan](https://docs.jan.ai/desktop/install/windows) informa 8 GB de RAM como mínimo no Windows e o [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) informa 8 GB para modelos de 3B. O [Ollama](https://ollama.com) e o llama.cpp não informam um mínimo fixo, então o arquivo de modelo que você escolher define o limite.',
+          '**Sem GPU:** Ollama, Jan, llama.cpp, GPT4All e llamafile podem rodar todos na CPU. O Jan exige uma CPU com AVX2 no Windows.',
+          '**Comece pelo Jan ou pelo Ollama.** O Jan é o app para ir clicando. O Ollama é a escolha do terminal, roda em Windows, macOS e Linux e, por padrão, instala sem direitos de administrador.',
+          '**Escolha um modelo de cerca de 3 bilhões de parâmetros ou menos.** Na biblioteca do Ollama, o Llama 3.2 3B tem 2,0 GB, o Granite 4.1 3B tem 2,1 GB e o Phi-4 Mini tem 2,5 GB.',
+          '**O GPT4All não recebe atualização desde 27 de maio de 2025** (última versão [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0), de 25 de fevereiro de 2025) e por isso pode estar abandonado. Trate-o só como reserva.',
+          '**Esta página não traz valores de velocidade**. A PromptQuorum não testou estes apps em equipamentos de 8 GB; meça o seu próprio PC com `ollama run <model> --verbose` ou com o `llama-bench` do llama.cpp.',
+          '**Evite modelos cujo arquivo quase enche a sua RAM.** O Gemma 4 E4B tem 6,6 GB na biblioteca do Ollama, o que deixa pouca folga em um PC de 8 GB.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: 'O que roda em um PC com 8 GB de RAM',
+        content:
+          '**Com 8 GB de RAM, use um modelo de cerca de 3 bilhões de parâmetros ou menos e mantenha o arquivo bem abaixo de 8 GB, porque o sistema operacional e seus outros programas também precisam de memória.** A biblioteca do Ollama informa o tamanho do arquivo de cada modelo, então você pode conferir se ele cabe antes de baixar.',
+        items: [
+          '**O que os desenvolvedores dizem:** o [Jan](https://docs.jan.ai/desktop/install/windows) informa 8 GB de RAM como mínimo no Windows (16 GB recomendados). Em um Mac, a [documentação do Jan](https://docs.jan.ai/desktop/install/mac) diz que, com 8 GB, ele costuma rodar com folga modelos de até 3B. O [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) informa 16 GB, ou 8 GB para modelos de 3B. O [GreenCube](https://greencube.app) diz que roda no Windows com 8 GB de RAM ou mais. O Ollama e o llama.cpp não informam um mínimo de RAM fixo.',
+          '**Comece com cerca de 3 bilhões de parâmetros ou menos.** Na biblioteca do Ollama, o Llama 3.2 3B tem 2,0 GB, o Granite 4.1 3B tem 2,1 GB e o Phi-4 Mini (3.8B) tem 2,5 GB. A tabela de modelos abaixo lista outros.',
+          '**O tamanho do arquivo é só parte da memória.** Segundo a [documentação do Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), um comprimento de contexto maior aumenta a memória de que um modelo precisa; em máquinas com menos de 24 GiB de VRAM, ou seja, em todo PC deste guia, o contexto padrão é de 4k tokens.',
+          '**Confira se cabe antes de baixar.** O [Hub de modelos do Jan](https://docs.jan.ai/desktop/manage-models) marca cada modelo como “Fits”, “May be slow” ou “Won\'t fit” para o seu hardware.',
+          '**Confira depois de carregar.** No Ollama, `ollama ps` lista o modelo carregado com o processador em uso e o comprimento de contexto.',
+          '**Modelos maiores são questão de tentar.** Pelo tamanho do arquivo, o Granite 4.1 8B tem 5,3 GB, o Ministral 3 8B tem 6,0 GB e o Gemma 4 E4B tem 6,6 GB (biblioteca do Ollama), o que ocupa a maior parte de um PC de 8 GB antes de contar o sistema e o contexto. A PromptQuorum não os testou em equipamentos de 8 GB.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'A PromptQuorum não testou estes apps em equipamentos de 8 GB, então esta página não traz valores de tokens por segundo. A seção de ajustes mostra como medir o seu próprio PC.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'Como rodar IA local sem GPU',
+        content:
+          '**Todo app deste guia pode rodar só na CPU; não é preciso placa de vídeo.** O trabalho é escolher um modelo pequeno e conferir se o app usa a CPU como você espera.',
+        items: [
+          '**Ollama:** `ollama ps` mostra o processador em uso e, segundo o [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx), 100% CPU significa que o modelo foi carregado inteiro na memória do sistema. Em Macs Intel, o Ollama roda só na CPU, conforme sua [documentação do macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx).',
+          '**Jan:** sua [documentação](https://docs.jan.ai/desktop/manage-models) diz que o motor llama.cpp executa modelos GGUF localmente na CPU ou na GPU. No Windows ele exige uma CPU x64 com AVX2, ou seja, Intel Haswell (2013) ou mais recente, ou AMD Excavator (2015) ou mais recente, segundo os [requisitos do Jan para Windows](https://docs.jan.ai/desktop/install/windows).',
+          '**llama.cpp:** baixe um binário pronto na [página de versões](https://github.com/ggml-org/llama.cpp/releases) ou compile-o para a CPU com `cmake -B build` e `cmake --build build --config Release`, como descrito no [guia de compilação](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md).',
+          '**llamafile:** o [llamafile da Mozilla](https://github.com/mozilla-ai/llamafile) reúne um modelo e seu ambiente de execução em um único arquivo que roda na maioria dos sistemas operacionais e arquiteturas de CPU, sem instalação. No Windows, só rodam executáveis com menos de 4 GB.',
+          '**GPT4All:** seus [requisitos de sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) citam Intel Core i3-2100, Pentium 7505, Celeron 6305 e AMD FX-4100 como CPUs mínimas.',
+          '**Confira o AVX2.** Segundo a [Wikipédia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions), os chips Intel a partir do Haswell (2013) têm AVX2, exceto os modelos Celeron e Pentium, que o ganharam a partir do Tiger Lake (2020). Procure o modelo exato da sua CPU na especificação do fabricante.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              'Se as respostas forem lentas demais, troque por um modelo menor antes de mudar qualquer outra coisa. O Llama 3.2 1B tem 1,3 GB na biblioteca do Ollama.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Como Ollama, Jan, llama.cpp e GPT4All se comparam em 8 GB RAM, sem GPU?',
+        title: 'Apps para 8 GB de RAM sem GPU, comparados',
         content:
-          'Os intervalos abaixo são agregados a partir de threads de benchmark do llama.cpp upstream, números das fichas de modelos do Hugging Face e relatos de testes do r/LocalLLaMA em notebooks de 8 GB com gráficos integrados (Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8 GB). Os tokens/s relatados correspondem a gerações de 200 tokens após o carregamento do modelo; o PromptQuorum não executou esses benchmarks por conta própria, janela de contexto padrão 2048 salvo indicação. Últimas versões no GitHub: Ollama v0.40.22 (5 de dezembro de 2026), Jan v0.8.8 (28 de outubro de 2026), GPT4All v3.10.0 (lançada em fevereiro de 2025; último commit em 27 de maio de 2025).',
+          '**Cinco apps rodam na CPU: Ollama, Jan, llama.cpp, GPT4All e llamafile.** A tabela usa as notas de hardware de cada desenvolvedor e o registro do app no diretório, não testes de velocidade. Últimas versões no GitHub, conferidas em 26 de dezembro de 2026: Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) (24 de dezembro de 2026), Jan [v0.8.8](https://github.com/janhq/jan/releases) (28 de outubro de 2026), llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases) (16 de dezembro de 2026), GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) (25 de fevereiro de 2025; último push de código em 27 de maio de 2025).',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Em um notebook com 8 GB RAM e sem GPU dedicada, o Ollama com Phi-4 Mini Q4_K_M é a melhor configuração de IA local para todo uso — geração mais rápida que os apps com interface gráfica, a menor carga térmica e a maior biblioteca de modelos.',
+            text:
+              'Com 8 GB de RAM e sem GPU, o Jan (com cliques) e o Ollama (terminal) são os dois apps para começar, junto com um modelo de cerca de 3 bilhões de parâmetros ou menos.',
           },
           {
             type: 'plain-terms',
-            text: 'Em um PC de baixo desempenho com 8 GB RAM e sem GPU: instale o Ollama, rode `ollama pull phi4-mini` e depois `ollama run phi4-mini`. Você obtém de 4 a 14 tokens por segundo dependendo da sua CPU — lento, mas utilizável para tarefas em que você envia um prompt e espera a resposta. Para uma alternativa sem terminal, o Jan se instala como um app normal e filtra sua lista de modelos para os que cabem em 8 GB.',
+            text:
+              'Instale o Jan ou o Ollama, baixe um modelo pequeno como o Llama 3.2 3B (2,0 GB na biblioteca do Ollama) e faça uma pergunta. No Ollama o comando é `ollama run llama3.2:3b`. O Jan marca cada modelo como “Fits”, “May be slow” ou “Won\'t fit” para o seu hardware.',
           },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'O Apple M1 com 8 GB supera consistentemente os notebooks x86 de 8 GB nos quatro apps desta tabela. Se você tem acesso a um Mac com Apple Silicon, é o melhor hardware de baixa RAM para IA local — a arquitetura de memória unificada permite que CPU e GPU compartilhem a mesma RAM com alta largura de banda. É uma vantagem de velocidade, não de capacidade: o macOS ocupa parte dos 8 GB, então use modelos pequenos como Phi-4 Mini ou SmolLM 2 1.7B e feche outros apps. 16 GB dão mais folga.',
+            text:
+              'Macs: o Jan exige Apple Silicon (M1 ou mais recente) com macOS 13.6 ou mais recente e não oferece mais suporte a Macs Intel. O Ollama no macOS exige macOS 14 (Sonoma) ou mais recente e roda em chips Apple da série M com suporte a GPU, ou em Macs x86 apenas na CPU.',
           },
         ],
-        columns: ['App', 'RAM mín.', 'Melhor modelo (limite 8 GB)', 'Tokens/s (sem GPU dedicada)', 'Calor', 'Veredicto'],
+        columns: ['App', 'Como se usa', 'Hardware (docs do desenvolvedor)', 'Licença', 'Veredicto'],
         rows: [
           {
-            'App': '[Ollama](https://ollama.com)',
-            'RAM mín.': '6 GB',
-            'Melhor modelo (limite 8 GB)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/s (sem GPU dedicada)': '4–14 tok/s',
-            'Calor': 'Baixo',
-            'Veredicto': 'Melhor equilíbrio — primeira escolha',
+            App: '[Ollama](https://ollama.com)',
+            'Como se usa': 'Terminal e app de desktop',
+            'Hardware (docs do desenvolvedor)': 'Windows 10 22H2+, macOS 14+',
+            'Licença': 'MIT',
+            Veredicto: 'Primeira opção se você usa terminal',
           },
           {
-            'App': '[Jan](https://jan.ai)',
-            'RAM mín.': '8 GB (3B)',
-            'Melhor modelo (limite 8 GB)': 'Phi-4 Mini Q4_K_M',
-            'Tokens/s (sem GPU dedicada)': '3–11 tok/s',
-            'Calor': 'Médio',
-            'Veredicto': 'Melhor GUI — opção sem terminal',
+            App: '[Jan](https://jan.ai)',
+            'Como se usa': 'App de desktop',
+            'Hardware (docs do desenvolvedor)': 'Mín. 8 GB de RAM, CPU com AVX2',
+            'Licença': 'Apache 2.0 (variante)',
+            Veredicto: 'Primeira opção sem terminal',
           },
           {
-            'App': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
-            'RAM mín.': '4 GB',
-            'Melhor modelo (limite 8 GB)': 'SmolLM 2 1.7B Q4_K_M',
-            'Tokens/s (sem GPU dedicada)': '5–18 tok/s',
-            'Calor': 'Baixo',
-            'Veredicto': 'O mais rápido, linha de comando',
+            App: '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            'Como se usa': 'Linha de comando',
+            'Hardware (docs do desenvolvedor)': 'Builds para CPU; o modelo define a RAM',
+            'Licença': 'MIT',
+            Veredicto: 'Mais controle, mais trabalho manual',
           },
           {
-            'App': '[GPT4All](https://nomic.ai/gpt4all)',
-            'RAM mín.': '8 GB (modelos 3B)',
-            'Melhor modelo (limite 8 GB)': 'Llama 3.2 1B Q4_0',
-            'Tokens/s (sem GPU dedicada)': '3–10 tok/s',
-            'Calor': 'Baixo',
-            'Veredicto': 'Reserva — sem atualizações desde maio de 2025',
+            App: '[GPT4All](https://nomic.ai/gpt4all)',
+            'Como se usa': 'App de desktop',
+            'Hardware (docs do desenvolvedor)': '8 GB de RAM para modelos de 3B',
+            'Licença': 'MIT',
+            Veredicto: 'Reserva: sem atualização desde 27 de maio de 2025',
+          },
+          {
+            App: '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            'Como se usa': 'Linha de comando, um arquivo',
+            'Hardware (docs do desenvolvedor)': 'Roda sem instalação',
+            'Licença': 'Apache 2.0',
+            Veredicto: 'Portátil, só linha de comando',
           },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: 'Gráfico: IA local em PC fraco com 8 GB RAM sem GPU, tokens/s de llama.cpp, Ollama, Jan e GPT4All',
-        imageCaption:
-          'Tokens/s em 8 GB RAM sem GPU: llama.cpp 5–18 tok/s (o mais rápido, linha de comando), Ollama 4–14 tok/s (melhor equilíbrio), Jan 3–11 tok/s (melhor GUI, nativo em Apple Silicon), GPT4All 3–10 tok/s (sem atualizações desde maio de 2025).',
       },
       whichOne: {
         id: 'which-one',
-        title: 'Qual você deve escolher?',
+        title: 'Qual app escolher para o seu PC',
         content:
-          '**O app certo depende de se você consegue usar um terminal, se está no Windows ou no Mac e de quantos anos tem a sua CPU.** Use este atalho de decisão:',
+          '**Escolha conforme você use ou não o terminal e conforme o seu sistema.** Use este atalho:',
+        columns: ['Sua situação', 'Escolha'],
         rows: [
           {
-            'Sua situação': 'Notebook Windows 10, 8 GB RAM, sem experiência com terminal',
-            'Escolha': 'Jan',
+            'Sua situação': 'Notebook com Windows, sem terminal',
+            Escolha: 'Jan',
           },
           {
-            'Sua situação': 'Ryzen moderno / Intel 12ª geração, 8 GB, à vontade com o terminal',
-            'Escolha': 'Ollama',
+            'Sua situação': 'Você se vira bem no terminal',
+            Escolha: 'Ollama',
           },
           {
-            'Sua situação': 'MacBook Air M1 / Mac mini M1 8 GB',
-            'Escolha': 'Jan ou Ollama',
+            'Sua situação': 'Mac com Apple Silicon (M1 ou mais recente)',
+            Escolha: 'Jan ou Ollama',
           },
           {
-            'Sua situação': 'Notebook Linux, quer o máximo de tokens/s',
-            'Escolha': 'llama.cpp',
+            'Sua situação': 'Mac Intel com macOS 14 ou mais recente',
+            Escolha: 'Ollama (só CPU)',
           },
           {
-            'Sua situação': 'Máquina com 4 GB RAM (abaixo das especificações)',
-            'Escolha': 'GPT4All + Llama 3.2 1B Q4_0',
+            'Sua situação': 'Linux, controle total dos ajustes',
+            Escolha: 'llama.cpp',
           },
           {
-            'Sua situação': 'CPU antiga da classe Intel Core i5-8250U / i7-7700U',
-            'Escolha': 'Ollama + SmolLM 2 1.7B',
+            'Sua situação': 'Notebook de trabalho sem direitos de administrador',
+            Escolha: 'Ollama (instala por padrão na sua pasta pessoal)',
           },
           {
-            'Sua situação': 'Mac Intel (2015–2020) com macOS 14 ou posterior',
-            'Escolha': 'Ollama (só CPU) + SmolLM 2 1.7B',
+            'Sua situação': 'PC onde você não pode instalar nada',
+            Escolha: 'llamafile (um arquivo, sem instalação)',
           },
           {
-            'Sua situação': 'Chromebook com modo desenvolvedor Linux',
-            'Escolha': 'llama.cpp + SmolLM 2',
+            'Sua situação': 'PC com Windows, sem escolher modelo, pagamento único',
+            Escolha: 'GreenCube (pago; não testado pela PromptQuorum)',
           },
-          {
-            'Sua situação': 'Notebook de trabalho onde você não pode instalar drivers',
-            'Escolha': 'GPT4All (instalação sem driver / sem direitos de admin)',
-          },
-          { 'Sua situação': 'PC com Windows, 8 GB, sem terminal, sem escolher modelo e com pagamento único', 'Escolha': 'GreenCube (pago; não testado pela PromptQuorum)' },
         ],
-        columns: ['Sua situação', 'Escolha'],
         callouts: [
           {
             type: 'tip',
-            text: 'Na dúvida, comece pelo Ollama. Ele roda em todos os sistemas operacionais, baixa modelos com um simples comando `ollama pull [nome-do-modelo]` e expõe uma API compatível com OpenAI caso você queira integrar outras ferramentas mais tarde. Se o terminal for um problema, o Jan é a alternativa certa — mesmos modelos, sem linha de comando.',
+            text:
+              'Na dúvida, comece pelo Ollama se você usa terminal e pelo Jan se não usa. Os dois rodam só na CPU.',
           },
         ],
       },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: 'Quão rápido é cada app em hardware de baixo desempenho real?',
+      bestModels: {
+        id: 'best-models',
+        title: 'Modelos para 8 GB de RAM e o tamanho dos arquivos',
         content:
-          '**Tokens por segundo em máquinas representativas com 8 GB RAM e sem GPU dedicada.** Os números são intervalos relatados pela comunidade em threads de benchmark do llama.cpp upstream, dados das fichas de modelos do Hugging Face e testes com etiquetas de hardware do r/LocalLLaMA. Cada célula é o intervalo típico das execuções relatadas com configuração padrão; valores atípicos são excluídos.',
-        columns: ['Hardware', 'Modelo', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
+          '**Os tamanhos abaixo são os tamanhos de download informados na biblioteca do Ollama; deixe folga para o comprimento de contexto e seus outros programas.** Uma quantização menor gera um arquivo menor: o Phi-4 Mini tem 2,5 GB em Q4_K_M, 4,1 GB em Q8_0 e 7,7 GB em FP16.',
+        columns: ['Modelo', 'Tag do Ollama', 'Tamanho do arquivo', 'Janela de contexto'],
         rows: [
           {
-            'Hardware': 'Intel Core i5-8250U + UHD 620 (ultraportátil 2018)',
-            'Modelo': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '4–6 tok/s',
-            'GPT4All': '3–5 tok/s',
-            'Jan': '3–5 tok/s',
-            'llama.cpp': '5–7 tok/s',
+            Modelo: 'Llama 3.2 1B',
+            'Tag do Ollama': 'llama3.2:1b',
+            'Tamanho do arquivo': '1,3 GB',
+            'Janela de contexto': '128K',
           },
           {
-            'Hardware': 'AMD Ryzen 5 5500U + Vega 7 (econômico 2021)',
-            'Modelo': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '8–11 tok/s',
-            'GPT4All': '6–9 tok/s',
-            'Jan': '7–9 tok/s',
-            'llama.cpp': '9–13 tok/s',
+            Modelo: 'Llama 3.2 3B',
+            'Tag do Ollama': 'llama3.2:3b',
+            'Tamanho do arquivo': '2,0 GB',
+            'Janela de contexto': '128K',
           },
           {
-            'Hardware': 'Intel Core Ultra 5 125H + Arc iGPU (médio 2024)',
-            'Modelo': 'Gemma 4 E2B Q4_K_M',
-            'Ollama': '10–14 tok/s',
-            'GPT4All': '8–11 tok/s',
-            'Jan': '9–12 tok/s',
-            'llama.cpp': '12–18 tok/s',
+            Modelo: 'Phi-4 Mini 3.8B',
+            'Tag do Ollama': 'phi4-mini',
+            'Tamanho do arquivo': '2,5 GB',
+            'Janela de contexto': '128K',
           },
           {
-            'Hardware': 'Apple M1 8 GB (MacBook Air 2020)',
-            'Modelo': 'Llama 3.2 1B Q5_K_M',
-            'Ollama': '28–40 tok/s',
-            'GPT4All': '20–30 tok/s',
-            'Jan': '26–38 tok/s',
-            'llama.cpp': '32–48 tok/s',
+            Modelo: 'SmolLM2 1.7B (Q8_0)',
+            'Tag do Ollama': 'smollm2:1.7b',
+            'Tamanho do arquivo': '1,8 GB',
+            'Janela de contexto': '8K',
           },
           {
-            'Hardware': 'Apple M1 8 GB',
-            'Modelo': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '12–18 tok/s',
-            'GPT4All': '9–14 tok/s',
-            'Jan': '11–17 tok/s',
-            'llama.cpp': '14–20 tok/s',
+            Modelo: 'Qwen3.5 0.8B',
+            'Tag do Ollama': 'qwen3.5:0.8b',
+            'Tamanho do arquivo': 'a partir de 1,2 GB',
+            'Janela de contexto': '256K',
           },
           {
-            'Hardware': 'Intel Core i5-8250U',
-            'Modelo': 'SmolLM 2 1.7B Q4_K_M',
-            'Ollama': '10–14 tok/s',
-            'GPT4All': '8–12 tok/s',
-            'Jan': '9–13 tok/s',
-            'llama.cpp': '12–16 tok/s',
+            Modelo: 'Qwen3.5 2B',
+            'Tag do Ollama': 'qwen3.5:2b',
+            'Tamanho do arquivo': 'a partir de 2,7 GB',
+            'Janela de contexto': '256K',
+          },
+          {
+            Modelo: 'Qwen3.5 4B',
+            'Tag do Ollama': 'qwen3.5:4b',
+            'Tamanho do arquivo': 'a partir de 3,3 GB',
+            'Janela de contexto': '256K',
+          },
+          {
+            Modelo: 'Granite 4.1 3B',
+            'Tag do Ollama': 'granite4.1:3b',
+            'Tamanho do arquivo': '2,1 GB',
+            'Janela de contexto': '128K',
+          },
+          {
+            Modelo: 'Ministral 3 3B',
+            'Tag do Ollama': 'ministral-3:3b',
+            'Tamanho do arquivo': '3,0 GB',
+            'Janela de contexto': '256K',
+          },
+          {
+            Modelo: 'Gemma 4 E2B',
+            'Tag do Ollama': 'gemma4:e2b',
+            'Tamanho do arquivo': '4,6 GB',
+            'Janela de contexto': '128K',
           },
         ],
-        callouts: [
-          {
-            type: 'note',
-            text: 'O Apple Silicon domina esta tabela porque a arquitetura de memória unificada do M1 permite que a GPU e a CPU compartilhem a mesma RAM com alta largura de banda. Em notebooks x86 sem GPU dedicada, os gráficos integrados raramente compensam a penalidade de overhead do offload — veja a seção iGPU mais abaixo.',
-          },
-        ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: 'Por que 8 GB RAM parece tão apertado e quando o notebook começa a sofrer throttling?',
-        content:
-          '**Com 8 GB RAM, o sistema operacional já consome 2,5–3,5 GB antes de carregar qualquer modelo, deixando 4,5–5,5 GB para o modelo e seu cache KV.** Esse teto é o que torna o Phi-4 Mini (3.8B Q4 ≈ 2,5 GB) o ponto ideal prático e descarta qualquer modelo de 7B com qualquer quantização para uso sustentado.',
         items: [
-          '**Conjunto de trabalho vs. RAM do sistema:** O arquivo do modelo em disco é menor do que seu conjunto de trabalho carregado. O Phi-4 Mini Q4_K_M ocupa ≈ 2,5 GB em disco, mas ≈ 3,0–3,5 GB em RAM depois de adicionar o cache KV para um contexto de 2048 tokens. Corte o contexto para 1024 e você economiza ≈ 400 MB.',
-          '**Morte por swap:** Quando o conjunto de trabalho excede a RAM física, o macOS e o Linux começam a paginar no SSD. Os tokens por segundo caem de 5 a 10 vezes e o notebook fica sem resposta. Monitore o `vm_stat` (Mac) ou `free -h` (Linux) — se o swap subir durante a inferência, troque imediatamente por um modelo menor.',
-          '**Throttling térmico em ultraportáteis:** Notebooks sem ventoinha ou com uma única ventoinha (MacBook Air M1, XPS 13, Surface Laptop Go) atingem os limites térmicos em 3–5 minutos de inferência sustentada e reduzem os clocks da CPU em 20–35%. Os tokens/s caem proporcionalmente.',
-          '**O comprimento do contexto é um imposto de memória:** O contexto padrão de 4096 reserva um cache KV de 4096 tokens antecipadamente. Em modelos de 1B são 200–300 MB; em modelos de 4B são 600–900 MB. Corte para 1024 a menos que você realmente precise de entradas longas.',
-          '**Os apps em segundo plano importam mais do que o modelo da CPU:** Uma janela do Chrome com 20 abas ocupa 1–2 GB. O Slack ocupa 400–600 MB. Com 8 GB RAM, fechar esses apps antes de carregar um modelo de 4B é o maior ganho individual de tokens/s disponível.',
+          '**Ollama:** `ollama pull llama3.2:3b` e depois `ollama run llama3.2:3b`. Adicione `--verbose` para ver os tempos.',
+          '**Jan:** abra o Hub e olhe a marca “Fits”, ou cole o ID ou o link de um modelo do Hugging Face. O Jan também importa um arquivo GGUF.',
+          '**llama.cpp:** passe um arquivo GGUF com `-m`, ou baixe um do Hugging Face com `-hf <user>/<model>`; a quantização padrão é Q4_K_M.',
+          '**SmolLM2 1.7B:** a tag padrão `smollm2:1.7b` é uma versão Q8_0 de 1,8 GB; a versão Q4_K_M `smollm2:1.7b-instruct-q4_K_M` tem 1,1 GB.',
+          '**Licenças:** as fichas do Hugging Face de Qwen3.5-4B, Granite 4.1 3B e Ministral 3 3B indicam Apache 2.0.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'Não carregue nenhum modelo de 7B em 8 GB RAM, nem mesmo em Q2. O Q2 7B ocupa ≈ 2,5 GB em disco, mas o conjunto de trabalho mais 2048 de contexto chega a ≈ 5,5 GB, o que cruza para o swap na maioria dos sistemas Windows / Linux. O resultado é uma queda de velocidade de 5–10× e uma interface congelada.',
+            text:
+              'A PromptQuorum não testou nenhum destes modelos em equipamentos de 8 GB só com CPU nem mediu a velocidade deles. Os tamanhos vêm da biblioteca do Ollama em 26 de dezembro de 2026.',
           },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: 'Orçamento de RAM de um PC com 8 GB para IA local: o Phi-4 Mini cabe, um modelo 7B Q4 força o swap',
-        imageCaption:
-          'Orçamento de RAM de 8 GB comparado: o Phi-4 Mini 3.8B Q4 usa ~3 GB de SO + ~3,5 GB de modelo/cache KV, deixando ~1,5 GB livres, enquanto um modelo 7B Q4 precisa de ~9 GB no total — 1 GB acima do teto de 8 GB — o que força o swap e reduz os tokens/s em 5–10×.',
-      },
-      bestModels: {
-        id: 'best-models',
-        title: 'Qual modelo e quantização você deve carregar em cada app?',
-        content:
-          '**Com 8 GB RAM e sem GPU dedicada, mantenha-se abaixo de 4B parâmetros em Q4_K_M ou menos.** O Q4_K_M é a quantização padrão em 2026 — perde ≈ 1% de perplexidade em relação ao FP16, cabe em metade da RAM e é o padrão para a maioria dos builds GGUF no Hugging Face. Listado por app:',
-        items: [
-          '**Ollama:** `ollama pull phi4-mini` (Phi-4 Mini 3.8B Q4_K_M, ≈ 2,5 GB) é a recomendação padrão. Para velocidade máxima, `ollama pull smollm2:1.7b` (≈ 1,8 GB). Para maior qualidade de chat, `ollama pull llama3.2:1b-instruct-q5_K_M` (≈ 0,9 GB).',
-          '**GPT4All:** Use o navegador de modelos integrado → "Llama 3.2 1B Instruct Q4_0" (≈ 0,8 GB) para a instalação mais leve, ou "Phi-4 Mini Q4_K_M" se a RAM permitir. Os padrões do GPT4All são conservadores, por isso toda entrada visível funciona — mas o catálogo não muda desde a build v3.10.0 de fevereiro de 2025, e modelos mais recentes como o Gemma 4 E2B não aparecem nele.',
-          '**Jan:** Use o catálogo curado → "Gemma 4 E2B Instruct Q4_K_M" (≈ 4,6 GB conforme a listagem `gemma4:e2b` do Ollama; apertado em 8 GB, então feche outros apps e reduza o contexto) em Apple Silicon, ou "Phi-4 Mini Q4_K_M" em x86. O Jan também aceita colar uma URL do Hugging Face para qualquer GGUF.',
-          '**llama.cpp:** Baixe o GGUF diretamente do Hugging Face — `bartowski/Phi-4-mini-instruct-GGUF`, `bartowski/SmolLM2-1.7B-Instruct-GGUF` ou `bartowski/Llama-3.2-1B-Instruct-GGUF`. Rode com `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`.',
-          '**Evite com 8 GB / sem GPU:** qualquer modelo de 7B com qualquer quantização, qualquer modelo acima de Q5_K_M (ganho de qualidade insignificante, custo de RAM dobrado) e qualquer modelo base — escolha sempre as variantes `-instruct` ou `-chat` para obter uma saída utilizável.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Q4_K_M não é o mesmo que Q4_0. O Q4_K_M usa um esquema de precisão mista mais inteligente e tem ≈ 5–10% mais qualidade com o mesmo tamanho. Escolha Q4_K_M sempre que ambas as opções estiverem disponíveis.',
-          },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: 'Quais modelos pequenos recentes cabem em 8 GB de RAM?',
-        content:
-          '**Vários modelos pequenos recentes cabem no orçamento de 8 GB pelo tamanho do arquivo, mas o PromptQuorum não testou nenhum deles em hardware de 8 GB sem GPU.** Os tamanhos são os das tags padrão da biblioteca do Ollama; some cerca de 0,5–1 GB de cache KV com contexto de 1024.',
-        items: [
-          '**Qwen3.5 (Alibaba Qwen):** o [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5) tem 1,2 GB, o `qwen3.5:2b` tem 2,7 GB e o `qwen3.5:4b` tem 3,3 GB. Os três indicam entrada de texto e imagem e janela de contexto de 256K; o model card no Hugging Face indica Apache 2.0. Mantenha o contexto em 1024 com 8 GB.',
-          '**Granite 4.1 3B (IBM):** o [`granite4.1:3b`](https://ollama.com/library/granite4.1) tem 2,1 GB e janela de contexto de 128K; o model card no Hugging Face indica Apache 2.0.',
-          '**Ministral 3 3B (Mistral AI):** o [`ministral-3:3b`](https://ollama.com/library/ministral-3) tem 3,0 GB, com entrada de texto e imagem e janela de contexto de 256K; o model card no Hugging Face indica Apache 2.0.',
-          '**Gemma 4 E2B e E4B (Google):** no Ollama, o [`gemma4:e2b`](https://ollama.com/library/gemma4) tem 4,6 GB e o `gemma4:e4b` tem 6,6 GB; o E4B não cabe em uma máquina de 8 GB junto com o sistema operacional, e o E2B cabe por pouco.',
-          '**Como escolher:** comece pelo Phi-4 Mini (2,5 GB). Experimente o Qwen3.5 4B (3,3 GB) ou o Granite 4.1 3B (2,1 GB) se quiser um modelo mais novo de tamanho parecido, e o Qwen3.5 0.8B (1,2 GB) em uma máquina de 4 GB. O PromptQuorum não mediu a velocidade de nenhum deles.',
         ],
       },
       settings: {
         id: 'settings',
-        title: 'Quais configurações dão mais tokens/s em PCs de baixo desempenho?',
+        title: 'Ajustes que ajudam em um PC fraco',
         content:
-          '**Os valores padrão são ajustados para 16 GB RAM e uma GPU dedicada. Com 8 GB só CPU, dois parâmetros são os mais importantes:** o comprimento de contexto e o número de threads.',
+          '**Com 8 GB de RAM e sem GPU, o comprimento de contexto e o número de threads são os dois ajustes para conferir primeiro.** Meça cada mudança no seu próprio PC.',
         items: [
-          '**Comprimento de contexto — o maior ganho individual.** Corte de 4096 (padrão) para 1024. No Ollama: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. No llama.cpp: `-c 1024`. Economia de RAM: 400–900 MB dependendo do modelo. Ganho de tokens/s: 10–20%.',
-          '**Número de threads — ajuste para núcleos físicos, não lógicos.** CPUs mais antigas (i5-8250U, Ryzen 5 5500U) têm 4 físicos / 8 lógicos. Defina threads = 4, não 8. No llama.cpp: `-t 4`. No Ollama: `/set parameter num_thread 4`. O hyperthreading prejudica a inferência porque ambas as threads competem pela mesma unidade FP/SIMD.',
-          '**Quantização do cache KV — defina como q8_0 para reduzir pela metade a RAM do KV.** llama.cpp: `--cache-type-k q8_0 --cache-type-v q8_0`. Economia de RAM: 150–400 MB com contexto 1024, mais em contextos maiores. Impacto na qualidade: imperceptível.',
-          '**Deixe o mlock desligado em sistemas propensos ao swap.** Não passe `--mlock` ao llama.cpp. Em sistemas de 8 GB, travar o modelo na RAM impede que o SO tome decisões inteligentes de cache. Contraintuitivo, mas consistentemente mais rápido no Windows 10/11 com 8 GB.',
-          '**Use builds com AVX2 explicitamente.** A maioria dos binários pré-compilados do llama.cpp / Ollama detecta automaticamente AVX2 / AVX-512 e ativa o kernel correto. Se você mesmo compilou, passe `-DGGML_AVX2=ON`. Detecção de AVX-512: `cat /proc/cpuinfo | grep avx512`. O AVX-512 dá outros 10–15% em CPUs compatíveis (Ice Lake / Tiger Lake / Rocket Lake / Zen 4+).',
+          '**Comprimento de contexto.** Em PCs com menos de 24 GiB de VRAM, o Ollama usa 4k tokens por padrão. Defina um valor menor com `OLLAMA_CONTEXT_LENGTH=1024 ollama serve` ou com o controle deslizante nos ajustes do app do Ollama. No llama.cpp use `-c 1024`; o padrão 0 toma o comprimento do modelo.',
+          '**Threads.** O llama.cpp define o número de threads da CPU com `-t` e usa -1 por padrão. Teste um número igual ao de núcleos físicos e compare os resultados.',
+          '**Tipo de cache KV.** O llama.cpp guarda o cache KV em f16 por padrão. `-ctk q8_0 -ctv q8_0` escolhe o tipo q8_0 no lugar.',
+          '**Meça em vez de adivinhar.** `ollama run <model> --verbose` mostra tempos após cada resposta, e o [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) do llama.cpp informa a velocidade em tokens por segundo para o número de threads escolhido.',
+          '**Confirme o uso da CPU.** `ollama ps` mostra como o modelo carregado se divide entre CPU e GPU.',
+          '**Feche outros programas antes de carregar um modelo.** Navegadores e apps de mensagens usam memória que o modelo poderia usar.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Aplique os cinco ajustes juntos e normalmente você verá de 35 a 55% mais tokens/s no mesmo modelo e no mesmo hardware. O maior ganho individual é o corte de contexto de 4096 → 1024, que também reduz drasticamente o tempo até o primeiro token em um prompt frio.',
+            text:
+              'Mude um ajuste por vez e repita o mesmo pedido, para ver qual mudança ajudou.',
           },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: 'Vale a pena usar os gráficos integrados para IA local?',
+        title: 'Gráficos integrados: confira antes de contar com eles',
         content:
-          '**Na maioria dos notebooks com 8 GB RAM a resposta é não — mantenha a inferência na CPU.** Os gráficos integrados compartilham a RAM do sistema, então descarregar camadas não dá memória extra; só adiciona uma penalidade de overhead pelo offload. Três exceções que vale a pena conhecer:',
+          '**Trate os gráficos integrados como opcionais: confirme que o app realmente os usa e fique na CPU se não usar.** A PromptQuorum não testou a descarga de cálculo para gráficos integrados.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — sim, sempre.** A arquitetura de memória unificada faz com que a "GPU" enxergue a mesma RAM na mesma largura de banda que a CPU. Ollama, Jan e llama.cpp usam automaticamente a aceleração Metal no Mac sem nenhum flag. É por isso que um M1 com 8 GB supera a maioria dos notebooks Windows de 8 GB por um fator de 2–3×.',
-          '**iGPU Intel Arc (Meteor Lake / Lunar Lake / Arrow Lake) — às vezes.** Os chips Intel Core Ultra (Ultra 5 125H, Ultra 7 155H, Ultra 7 258V) trazem um iGPU Arc que suporta aceleração OpenVINO e SYCL. O llama.cpp com `-DGGML_SYCL=ON` é 30–60% mais rápido do que só CPU nesses chips. A configuração não é trivial.',
-          '**AMD Ryzen 7000/8000 com iGPU Radeon 700M/800M — experimental.** O suporte a ROCm em Radeon integrado é parcial e problemático em 2026. Só CPU é a opção mais segura, a menos que você curta depurar stacks de drivers.',
-          '**Intel UHD / Iris Plus / AMD Vega mais antigos — pule.** A esses iGPUs falta o throughput FP16 e a largura de banda de memória para superar um kernel de CPU AVX2 moderno. Fique na CPU.',
+          '**Apple Silicon:** segundo sua [documentação do macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx), o Ollama oferece suporte a CPU e GPU em chips Apple da série M. O Jan em um Mac exige Apple Silicon (M1 ou mais recente).',
+          '**Macs Intel:** o Ollama oferece suporte a Macs x86 apenas com a CPU.',
+          '**Windows e Linux:** a [página de GPU do Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) cobre placas NVIDIA, placas AMD via ROCm e outras GPUs via Vulkan. Procure ali o seu chip exato antes de esperar uso de GPU.',
+          '**Jan:** [seus requisitos para Windows](https://docs.jan.ai/desktop/install/windows) listam uma linha de GPU com no mínimo 6 GB de VRAM para placas NVIDIA, AMD ou Intel Arc, e uma CPU com AVX2 para o caminho da CPU.',
+          '**Como conferir:** carregue um modelo, leia a coluna do processador em `ollama ps` e compare os tempos que você medir em cada configuração.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'O teste mais simples para saber se vale usar seu iGPU: rode o mesmo modelo por 10 gerações só com CPU e outras 10 com aceleração iGPU e compare os tokens/s. Em Apple Silicon, o iGPU é sempre mais rápido. Em gráficos integrados x86, a resposta depende do dispositivo — teste em vez de presumir.',
+            text:
+              'Uma GPU integrada usa parte da RAM do sistema, então não acrescenta capacidade de memória a um PC com 8 GB.',
           },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'Erros comuns',
+        title: 'Erros comuns em PCs de 8 GB sem GPU',
         content:
-          '**Cinco erros que destroem o desempenho em sistemas com 8 GB / sem GPU**, com a solução para cada um:',
+          '**Cinco erros a evitar em um PC de 8 GB sem GPU, cada um com a solução:**',
         items: [
-          '**Erro 1: Carregar um modelo de 7B "porque o Q4 cabe em disco".** O arquivo em disco é menor do que o conjunto de trabalho carregado. O 7B Q4 ocupa ≈ 4,4 GB em disco, ≈ 5,5–6,5 GB em RAM com um contexto de 2048, o que ultrapassa o teto de 8 GB e aciona o swap. **Solução:** mantenha-se em 4B ou menos. O Phi-4 Mini Q4_K_M é o modelo de maior qualidade que cabe consistentemente.',
-          '**Erro 2: Deixar a janela de contexto em 4096.** O padrão de 4096 reserva um cache KV que adiciona 400–900 MB sobre o modelo. **Solução:** defina o contexto em 1024 a menos que você realmente precise de entradas longas. `OLLAMA_CONTEXT_LENGTH=1024` (Ollama), `-c 1024` (llama.cpp).',
-          '**Erro 3: Rodar com Chrome, Slack e Spotify abertos.** Cada um consome 0,5–2 GB. Com 8 GB RAM, você tem ≈ 5 GB depois do SO. Os apps em segundo plano te empurram para o swap antes mesmo de o modelo carregar. **Solução:** feche tudo, exceto o app de IA e uma janela de notas, antes de fazer inferência.',
-          '**Erro 4: Escolher Q8_0 "pela qualidade".** Em modelos de 1B–4B a diferença de qualidade entre Q4_K_M e Q8_0 está abaixo do limiar perceptível para uso em chat, mas o Q8 dobra o custo de RAM e reduz pela metade os tokens/s. **Solução:** fique em Q4_K_M a menos que você tenha um benchmark mensurável mostrando que o Q8 ajuda na sua tarefa.',
-          '**Erro 5: Presumir que uma Raspberry Pi 4 é suficiente.** 4 GB RAM e um Cortex-A72 de 1,5 GHz podem tecnicamente rodar o TinyLlama 1B a 1–3 tok/s, mas a experiência é inutilizável para chat. **Solução:** a Raspberry Pi 5 com 8 GB RAM é o piso realista de SBC ARM — e mesmo assim, um notebook x86 com 8 GB é mais rápido.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Os cinco erros têm a mesma causa raiz: presumir que a configuração de desktop se aplica a um notebook com recursos limitados. Cada valor padrão (contexto 4096, qualidade Q8, todas as threads) é ajustado para uma máquina com 16–32 GB RAM e uma GPU dedicada. Com 8 GB só CPU, você precisa anular ativamente os valores padrão. Pense na seção de configurações deste guia como o "preset para PC de baixo desempenho" — aplique os cinco ajustes antes da sua primeira execução.',
-          },
+          '**Carregar um modelo cujo arquivo quase enche a sua RAM.** O arquivo é só parte do que um modelo em execução precisa. **Solução:** compare o tamanho do arquivo com a sua RAM, procure a marca “Fits” do Jan e confira `ollama ps` depois de carregar.',
+          '**Deixar o comprimento de contexto no padrão.** O Ollama começa com 4k tokens em PCs com menos de 24 GiB de VRAM. **Solução:** reduza com `OLLAMA_CONTEXT_LENGTH`, ou com `-c` no llama.cpp, quando você não precisar de entradas longas.',
+          '**Rodar muitos programas ao mesmo tempo.** Abas de navegador e apps de mensagens disputam memória com o modelo. **Solução:** feche-os antes de carregar um modelo.',
+          '**Baixar Q8_0 ou FP16 por padrão.** O Phi-4 Mini tem 2,5 GB em Q4_K_M e 4,1 GB em Q8_0. **Solução:** comece com a versão menor e só suba se as respostas não bastarem para a sua tarefa.',
+          '**Confiar em um valor de velocidade de outro PC.** CPU, memória e modelo mudam o resultado. A PromptQuorum não testou estes apps em equipamentos de 8 GB. **Solução:** meça o seu próprio PC com `--verbose` ou `llama-bench`.',
         ],
       },
       faq: {
@@ -2764,139 +4026,183 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           {
-            q: 'Posso rodar IA local com 4 GB RAM?',
-            a: 'Sim, mas apenas com modelos abaixo de 2B como Llama 3.2 1B Q4_0 (≈ 0,8 GB em disco) ou SmolLM 2 360M (≈ 0,25 GB em disco). Os [requisitos de sistema](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) do GPT4All indicam 16 GB de RAM (8 GB para modelos 3B) como mínimo, então 4 GB fica abaixo do oficialmente suportado; o llama.cpp roda modelos sub-2B em 4 GB, mas é distribuído como binário de linha de comando sem mínimo de instalador. Espere 3–8 tok/s em uma CPU moderna e um comportamento de UI visivelmente mais lento porque o SO quase não tem margem.',
+            q: 'Qual IA local roda em um PC com 8 GB de RAM sem GPU?',
+            a:
+              'Jan e Ollama são os dois para começar. O Jan informa 8 GB de RAM como mínimo no Windows e é a escolha sem terminal. O Ollama não informa um mínimo de RAM fixo e funciona no terminal. Combine qualquer um deles com um modelo de cerca de 3 bilhões de parâmetros ou menos, como o Llama 3.2 3B, com 2,0 GB na biblioteca do Ollama. llama.cpp e llamafile são opções de linha de comando, e o GPT4All não recebe atualização desde 27 de maio de 2025.',
           },
           {
-            q: 'Uma CPU Intel antiga funciona para IA local?',
-            a: 'Qualquer CPU com AVX2 (Haswell, 2013 ou posterior) funciona em 2026. O piso prático é um Intel Core i5-8250U ou um Ryzen 5 2500U mais antigo, onde o Phi-4 Mini Q4 roda a 4–6 tok/s. CPUs sem AVX2 (Intel anterior a 2013, AMD Bulldozer original) carregam, mas rodam a 1–2 tok/s, o que é inutilizável para chat.',
+            q: 'Posso rodar IA local sem GPU?',
+            a:
+              'Sim. Ollama, Jan, llama.cpp, GPT4All e llamafile podem rodar todos na CPU. Use um modelo pequeno e confira com `ollama ps` que ele está carregado na memória do sistema (100% CPU). O Jan exige uma CPU com AVX2 no Windows. A PromptQuorum não testou a velocidade só com CPU, então meça o seu próprio PC com `--verbose` ou `llama-bench`.',
           },
           {
-            q: 'A IA local pode danificar meu notebook?',
-            a: 'Não. A inferência local é um processo normal de espaço de usuário — não pode danificar o hardware. O pior cenário é o notebook esquentar (90–100°C em ultraportáteis) e fazer throttling, contra o que o firmware protege automaticamente. Para evitar isso, use uma base de resfriamento em sessões longas, mantenha a sala abaixo de 25°C e pare a inferência se o chassi estiver desconfortável ao toque.',
+            q: 'De quanta RAM preciso para IA local?',
+            a:
+              'Depende do modelo. Os desenvolvedores informam: Jan 8 GB no Windows, GPT4All 16 GB (8 GB para modelos de 3B) e GreenCube 8 GB. Ollama e llama.cpp não informam um mínimo fixo. Um arquivo de modelo como o Phi-4 Mini (2,5 GB) precisa caber na RAM junto com o sistema operacional, e um comprimento de contexto maior exige mais memória.',
           },
           {
-            q: 'Os gráficos integrados são suficientes?',
-            a: 'No Apple Silicon (M1+) são mais do que suficientes — a memória unificada faz do iGPU efetivamente uma GPU dedicada de baixo desempenho. No Intel Core Ultra (Meteor Lake / Arrow Lake) pode dar 30–60% de velocidade extra se você configurar o SYCL. Em Intel UHD / Iris Plus / AMD Vega mais antigo, os gráficos integrados são mais lentos que a CPU e não vale a pena usá-los.',
+            q: 'Posso rodar IA local com 4 GB de RAM?',
+            a:
+              'Nenhum dos apps acima informa 4 GB como configuração com suporte: Jan, GPT4All e GreenCube citam 8 GB como o valor mais baixo. Ollama e llama.cpp não informam mínimo, e os menores modelos da tabela são o Qwen3.5 0.8B (a partir de 1,2 GB) e o Llama 3.2 1B (1,3 GB). A PromptQuorum não testou nenhum modelo com 4 GB, então espere problemas.',
           },
           {
-            q: 'Qual modelo é mais rápido só com CPU?',
-            a: 'Llama 3.2 1B Q4_0 e SmolLM 2 1.7B Q4_K_M são os modelos utilizáveis mais rápidos. O Llama 3.2 1B atinge 25–50 tok/s no Apple M1 e 12–25 tok/s em uma CPU Ryzen ou Intel moderna. O SmolLM 2 tem velocidade semelhante com uma escrita um pouco mais refinada. Qualquer coisa acima de 4B parâmetros dificilmente vai parecer rápida em sistemas só CPU.',
+            q: 'Uma CPU antiga da Intel ou da AMD serve para IA local?',
+            a:
+              'Depende do AVX2. O Jan no Windows exige uma CPU x64 com AVX2, ou seja, Intel Haswell (2013) ou mais recente, ou AMD Excavator (2015) ou mais recente. A [Wikipédia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) cita os modelos Intel Celeron e Pentium como exceções que ganharam AVX2 a partir do Tiger Lake (2020), então confira o seu modelo exato. O GPT4All cita Intel Core i3-2100, Pentium 7505, Celeron 6305 e AMD FX-4100 como CPUs mínimas. A PromptQuorum não testou CPUs antigas.',
           },
           {
-            q: 'Adicionar RAM ajuda mais do que atualizar a CPU?',
-            a: 'Em sistemas de 8 GB, passar para 16 GB é a atualização prática mais importante porque desbloqueia modelos de 7B–8B como Granite 4.1 8B Q4 e Qwen3 8B Q4. As atualizações de CPU dão 20–50% mais tokens/s; a atualização de RAM dá 2–4× mais qualidade (salto de 1B–4B para 7B–8B). Se você só pode fazer uma coisa, adicione RAM.',
-          },
-          {
-            q: 'Posso rodar IA local em um Chromebook?',
-            a: 'Apenas se o modo desenvolvedor Linux (Crostini) estiver disponível. Os quatro apps deste guia funcionam no contêiner Linux — o llama.cpp compilado a partir do código-fonte é o mais confiável em Chromebooks ARM, enquanto os Chromebooks x86 (baseados em Intel) funcionam com Ollama ou GPT4All. O desempenho corresponde à CPU subjacente; um Chromebook Intel Core i3 / i5 se comporta como o notebook Windows equivalente.',
+            q: 'Gráficos integrados bastam para IA local?',
+            a:
+              'Trate-os como opcionais. O Ollama oferece suporte a GPUs Apple da série M no macOS e cita GPUs NVIDIA, AMD (ROCm) e Vulkan no Windows e no Linux; o Jan informa no mínimo 6 GB de VRAM para placas NVIDIA, AMD ou Intel Arc. Procure o seu chip na [documentação de GPU do Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx), confira com `ollama ps` qual processador executa o modelo e fique na CPU se a GPU não for usada.',
           },
           {
             q: 'O Windows 10 ainda funciona para IA local em 2026?',
-            a: 'Sim. Os quatro apps suportam o Windows 10 22H2. Ollama, Jan e GPT4All trazem instaladores de Windows assinados; o llama.cpp oferece binários de Windows pré-compilados em seus releases do GitHub. O fim do suporte geral do Windows 10 em outubro de 2025 não impede a instalação, e o programa para consumidores [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) da Microsoft cobre os PCs inscritos até outubro de 2027; para depois, planeje um dual-boot com Linux ou o Windows 11.',
+            a:
+              'Sim. O Ollama exige Windows 10 22H2 ou mais recente (Home ou Pro) e o Jan exige Windows 10 ou mais recente. A Microsoft encerrou o suporte ao Windows 10 em 14 de outubro de 2025, e o programa de [atualizações de segurança estendidas](https://www.microsoft.com/en-us/windows/extended-security-updates) para PCs de consumidor inscritos termina em 12 de outubro de 2027; planeje, portanto, uma atualização ou uma instalação do Linux para depois.',
           },
           {
-            q: 'Qual é o notebook mais barato que roda IA local bem?',
-            a: 'Um ThinkPad T14 ou Dell Latitude 5430 usado de 2021–2022 com 16 GB RAM e um Ryzen 5 5500U ou Intel i5-1235U custa € 350–450 em 2026 e roda o Phi-4 Mini Q4 a 8–14 tok/s. Ainda mais barato: qualquer MacBook Air Apple M1 com 8 GB usado a € 450–550, que supera a maioria dos notebooks x86 em tokens/s graças à memória unificada.',
+            q: 'Vale a pena instalar o GPT4All em 2026?',
+            a:
+              'Ele instala, mas sua última versão é a [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0), de 25 de fevereiro de 2025, e seu último push de código foi em 27 de maio de 2025. Um projeto sem versões novas não recebe correções dos desenvolvedores; trate o GPT4All como possivelmente abandonado e prefira o Jan ou o Ollama em um PC que você vai continuar usando.',
           },
           {
-            q: 'Ainda vale a pena instalar o GPT4All em 2026?',
-            a: 'Ele instala e roda normalmente, mas sua versão mais recente é a v3.10.0, de 25 de fevereiro de 2025 — cerca de 21 meses sem uma nova build, com o último commit em 27 de maio de 2025. Na prática isso significa nenhuma arquitetura de modelo nova no catálogo embutido e nenhum patch de segurança para o próprio aplicativo, o que pesa mais em uma máquina de trabalho do que em uma pessoal. Considere-o um app possivelmente sem manutenção e use apenas quando a única vantagem restante se aplicar — um notebook bloqueado sem direitos de administrador — e use o Jan nos demais casos.',
+            q: 'A IA local roda em um Mac Intel com 8 GB de RAM?',
+            a:
+              'Sim, com o Ollama apenas na CPU: seus [requisitos do macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) listam macOS Sonoma (14) ou mais recente em chips Apple da série M ou x86 (só CPU). O Jan não oferece mais suporte a Macs Intel. O llama.cpp também pode ser compilado em um Mac. A PromptQuorum não testou velocidades em Macs Intel.',
           },
           {
-            q: 'A IA local funciona em um Mac Intel com 8 GB de RAM?',
-            a: 'Sim, mas apenas na CPU. Os [requisitos oficiais do Ollama para macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) pedem macOS Sonoma (14) ou posterior, em chips Apple série M (CPU e GPU) ou x86 (só CPU); por isso, um Mac Intel preso no macOS 13 ou anterior não consegue rodar o app atual do Ollama. O [Jan](https://jan.ai) oferece uma versão universal para macOS e o [llama.cpp](https://github.com/ggml-org/llama.cpp) pode ser compilado em qualquer Mac Intel. Espere velocidades mais próximas das linhas de notebooks Intel da tabela de benchmarks do que das linhas do Apple M1, então fique em modelos de 1.7B–3.8B, como SmolLM 2 1.7B Q4_K_M ou Phi-4 Mini Q4_K_M.',
+            q: 'Qual ajuste do Ollama muda o comprimento de contexto?',
+            a:
+              'Defina `OLLAMA_CONTEXT_LENGTH` ao iniciar o servidor, por exemplo `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, como descrito no [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). O app do Ollama também tem um controle deslizante de comprimento de contexto nos ajustes. Em PCs com menos de 24 GiB de VRAM, o padrão é de 4k tokens.',
           },
           {
-            q: 'Um notebook antigo com Core i3, Celeron ou Pentium consegue rodar IA local?',
-            a: 'Às vezes. O que decide é o conjunto de instruções da CPU, não a marca: os Intel Core i3 a partir de 2013 (Haswell) têm AVX2, enquanto a primeira geração do Core i3, modelos Ivy Bridge como o i3-3110M e os Celeron / Pentium série N baseados em Atom (Gemini Lake e Jasper Lake, como o N6000) não têm. Confira o modelo exato no Intel ARK antes de instalar. Com AVX2 e 8 GB de RAM, SmolLM 2 1.7B Q4_K_M ou Llama 3.2 1B Q4_K_M é o teto realista. Sem AVX2, o llama.cpp ainda roda, mas em uma velocidade quase sempre inviável para chat.',
+            q: 'Quais modelos pequenos cabem em um PC de 8 GB sem GPU?',
+            a:
+              'Pelo tamanho do arquivo na [biblioteca do Ollama](https://ollama.com/library): Llama 3.2 1B (1,3 GB), Llama 3.2 3B (2,0 GB), Granite 4.1 3B (2,1 GB), Phi-4 Mini (2,5 GB), Ministral 3 3B (3,0 GB) e Qwen3.5 4B (a partir de 3,3 GB). O Gemma 4 E2B tem 4,6 GB, o que é apertado. A PromptQuorum não os testou em equipamentos de 8 GB só com CPU, então comece por um e meça.',
           },
           {
-            q: 'Posso usar uma Raspberry Pi para IA local?',
-            a: 'Uma Raspberry Pi 5 com 8 GB RAM roda o Llama 3.2 1B Q4 a 4–7 tok/s — utilizável, mas lento. Uma Pi 4 de 4 GB fica em torno de 2 tok/s com o TinyLlama 1B. Para uso real em chat, um notebook x86 com 8 GB ou um MacBook Air M1 é mais rápido, mais barato usado e mais fácil de configurar. A Pi faz sentido apenas para cargas de trabalho embarcadas, edge ou sempre ligadas.',
+            q: 'Posso usar um Chromebook ou um Raspberry Pi para IA local?',
+            a:
+              'Chromebooks que oferecem o [ambiente de desenvolvimento do Linux](https://support.google.com/chromebook/answer/9145439) do Google podem, em princípio, executar ferramentas Linux, mas a PromptQuorum não testou IA local em um Chromebook. Para o Raspberry Pi, veja os [melhores apps de IA local para Raspberry Pi](/pt/power-local-llm/best-local-ai-apps-for-raspberry-pi).',
           },
-          { q: 'Quais variáveis de ambiente do Ollama definem o tamanho do contexto e as threads?', a: 'O tamanho do contexto é definido com `OLLAMA_CONTEXT_LENGTH`, por exemplo `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`, conforme a [FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). Essa FAQ não documenta variáveis `OLLAMA_NUM_CTX` nem `OLLAMA_NUM_THREAD`. O número de threads é definido por sessão com `/set parameter num_thread 4` dentro do `ollama run`, ou com `"num_thread": 4` nas opções da API.' },
-          { q: 'Quais modelos pequenos recentes rodam em um PC de 8 GB sem GPU?', a: 'Pelo tamanho do arquivo, Qwen3.5 0.8B/2B/4B (1,2/2,7/3,3 GB), Granite 4.1 3B (2,1 GB) e Ministral 3 3B (3,0 GB) cabem junto com o sistema operacional, conforme os tamanhos da [biblioteca do Ollama](https://ollama.com/library). O Gemma 4 E2B tem 4,6 GB e fica apertado. O PromptQuorum não testou esses modelos em hardware de 8 GB sem GPU; comece pelo Phi-4 Mini e compare.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
+          '[Melhores apps de IA local para Windows](/pt/power-local-llm/best-local-ai-apps-for-windows) — o app certo para cada tarefa em um PC com Windows.',
+          '[Melhores apps de IA local para Linux](/pt/power-local-llm/best-local-ai-apps-for-linux) — como cada app se instala em um desktop Linux.',
+          '[Melhores apps de IA local para Raspberry Pi](/pt/power-local-llm/best-local-ai-apps-for-raspberry-pi) — se a sua máquina simples é um computador de placa única.',
+          '[Melhores apps de IA local sem custo](/pt/power-local-llm/best-free-open-source-local-ai-apps) — apps que você pode usar sem pagar.',
+          '[Melhor LLM local só com CPU](/pt/local-llms/best-cpu-only-llm) — lista focada em modelos para PCs sem placa de vídeo.',
           '[App de IA local mais simples para cada SO: recomendações Windows, Mac e Linux](/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux) — muitos usuários de PC de baixo desempenho estão em Windows antigo; este guia escolhe um app por SO.',
-          '[Melhores apps de LLM local para Android em 2026](/pt/power-local-llm/best-local-llm-apps-android) — alternativa natural para usuários com recursos limitados que têm um smartphone Android recente.',
+          '[Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android) — alternativa natural para usuários com recursos limitados que têm um smartphone Android recente.',
           '[Substitua o Zapier por agentes de IA local](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — automação de fluxos de trabalho prática para usuários com orçamento apertado no mesmo hardware.',
-          '[LM Studio vs Jan vs GPT4All: qual vence em 2026](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparativo direto se você também quiser considerar o LM Studio.',
+          '[LM Studio vs Jan vs GPT4All: qual vence](/pt/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — comparativo direto se você também quiser considerar o LM Studio.',
           '[Melhores GPUs econômicas para LLMs locais](/pt/local-llms/best-budget-gpus-local-llm) — para quando você estiver pronto para sair do território só CPU.',
           '[Guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide) — guia completo de hardware incluindo RAM, CPU e GPU.',
           '[Hub Power Local LLM](/pt/power-local-llm) — biblioteca completa de guias do cluster.',
-          '[Os melhores notebooks para rodar LLMs locais: guia de compra 2026](/pt/power-local-llm/best-laptop-for-local-llm) -- alternativa portátil a um setup de desktop completo para LLMs locais',
+          '[Os melhores notebooks para rodar LLMs locais: guia de compra](/pt/power-local-llm/best-laptop-for-local-llm) -- alternativa portátil a um setup de desktop completo para LLMs locais',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': 'Melhores apps de IA local para PCs de baixo desempenho em 2026 (8 GB RAM, sem GPU)',
-      'description':
-        'Ollama, Jan, llama.cpp e GPT4All comparados em notebooks com 8 GB RAM e gráficos integrados. Tokens/s relatados pela comunidade, pressão de memória, configurações exatas.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-      'publisher': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
-        'url': 'https://www.promptquorum.com',
-        'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' },
+      url:
+        'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-app-low-end-pc',
+      headline: 'Melhor IA local para PC fraco: 8 GB de RAM e sem GPU (2026)',
+      description:
+        'Quais apps e modelos de IA local rodam em um PC com 8 GB de RAM sem GPU: Ollama, Jan, llama.cpp, GPT4All e llamafile, com tamanhos de arquivo, caminhos de instalação e ajustes de CPU segundo a documentação dos desenvolvedores.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan (app de IA local)' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'LLM local em PC de baixo desempenho' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan (app de IA local)',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'LLM local em PC de baixo desempenho',
+        },
       ],
-      'speakable': {
+      speakable: {
         '@type': 'SpeakableSpecification',
-        'cssSelector': ['.article-intro', '.key-takeaways'],
+        cssSelector: ['.article-intro', '.key-takeaways'],
       },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': 'Melhores apps de IA local para notebooks com 8 GB RAM sem GPU em 2026',
-      'numberOfItems': 4,
-      'itemListElement': [
+      name: 'Apps de IA local para PCs com 8 GB de RAM sem GPU',
+      numberOfItems: 5,
+      itemListElement: [
         {
           '@type': 'ListItem',
-          'position': 1,
-          'name': 'Ollama',
-          'description':
-            'Runtime de CPU mais leve; mínimo 8 GB RAM para modelos 3B; combina melhor com Phi-4 Mini Q4_K_M a 4–14 tokens por segundo em 8 GB só CPU.',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'Terminal e app de desktop para Windows, macOS e Linux; sem mínimo de RAM fixo; roda na CPU; licença MIT.',
         },
         {
           '@type': 'ListItem',
-          'position': 2,
-          'name': 'Jan',
-          'description':
-            'GUI de código aberto (Apache 2.0); mínimo 8 GB RAM para modelos 3B; combina melhor com Gemma 4 E2B Q4_K_M a 3–11 tokens por segundo; a GUI mais leve em Apple Silicon com 8 GB.',
+          position: 2,
+          name: 'Jan',
+          description:
+            'App de desktop de código aberto; mínimo de 8 GB de RAM no Windows; exige CPU com AVX2; marca cada modelo como Fits, May be slow ou Won\'t fit.',
         },
         {
           '@type': 'ListItem',
-          'position': 3,
-          'name': 'llama.cpp',
-          'description':
-            'Velocidade bare-metal, com binários pré-compilados; mínimo 4 GB RAM; combina melhor com SmolLM 2 1.7B Q4_K_M a 5–18 tokens por segundo; o mais rápido em hardware idêntico.',
+          position: 3,
+          name: 'llama.cpp',
+          description:
+            'Motor de linha de comando com binários prontos e builds para CPU; o arquivo do modelo define a RAM necessária; licença MIT.',
         },
         {
           '@type': 'ListItem',
-          'position': 4,
-          'name': 'GPT4All',
-          'description':
-            'Instalador de um clique mais simples; combina melhor com Llama 3.2 1B Q4_0 a 3–10 tokens por segundo; recomendado para usuários não técnicos, mas sem atualizações desde 27 de maio de 2025.',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            'App de desktop que informa 8 GB de RAM para modelos de 3B; última versão v3.10.0 (25 de fevereiro de 2025) e sem atualização desde 27 de maio de 2025, portanto pode estar abandonado.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description:
+            'Executor de arquivo único que dispensa instalação e roda na maioria das arquiteturas de CPU; no Windows só rodam executáveis com menos de 4 GB.',
         },
       ],
     },
@@ -2914,366 +4220,410 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: 'أفضل تطبيقات الذكاء الاصطناعي المحلي للأجهزة الضعيفة ⁨2026⁩ (⁨8 GB RAM⁩ بدون ⁨GPU⁩)',
-    seoTitle: 'ذكاء اصطناعي محلي للأجهزة الضعيفة: 8 GB RAM بدون ⁨GPU⁩',
+    title:
+      'أفضل ذكاء اصطناعي محلي للأجهزة الضعيفة: ⁨8 GB RAM⁩ وبدون ⁨GPU⁩ ⁨(2026)⁩',
+    seoTitle: 'ذكاء اصطناعي محلي للأجهزة الضعيفة: ⁨8 GB RAM⁩ بدون ⁨GPU⁩',
     metaDescription:
-      'مقارنة Ollama وJan وllama.cpp وGPT4All على 8 GB RAM بدون GPU: سرعات رموز من تقارير المجتمع، أفضل نموذج لكل تطبيق وإعدادات CPU.',
+      'كيف تشغّل الذكاء الاصطناعي المحلي على جهاز ضعيف: تطبيقات ونماذج تناسب 8 GB RAM، والتشغيل بدون GPU، وأحجام الملفات وإعدادات CPU وفق وثائق المطورين.',
     twitterDescription:
-      'مقارنة 4 تطبيقات للذكاء الاصطناعي المحلي تعمل على أجهزة بـ8 GB RAM بدون GPU. الرموز/ثانية من تقارير المجتمع والإعدادات الدقيقة وتقييمات صادقة.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
+      'الذكاء الاصطناعي المحلي على جهاز بـ8 GB RAM وبدون GPU: التطبيقات التي تعمل والنماذج التي تتسع والإعدادات المفيدة، مع التحقق من وثائق المطورين.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
     current_hardware_mentioned: [
-      'Intel UHD 620',
-      'Intel Iris Xe',
-      'AMD Ryzen 5 5500U',
-      'Apple M1 8GB',
-      'Intel Core i5-8250U',
+      '8 GB RAM بدون GPU مخصصة',
+      'CPU يدعم AVX2 (Intel Haswell أو أحدث، AMD Excavator أو أحدث)',
+      'Mac بمعالج Intel (x86، macOS 14 أو أحدث)',
+      'Mac بمعالج Apple Silicon (M1 أو أحدث)',
     ],
     audience:
-      'أصحاب أجهزة كمبيوتر محمولة عمرها 4-7 سنوات بـ8 GB RAM وبدون GPU مخصصة يختارون أول تطبيق للذكاء الاصطناعي المحلي.',
-    readTime: '11 دقيقة قراءة',
+      'أصحاب أجهزة قديمة أو اقتصادية بذاكرة 8 GB RAM وبدون بطاقة رسوميات مخصصة، ممن يختارون أول تطبيق للذكاء الاصطناعي المحلي.',
+    readTime: '11 دقيقة للقراءة',
     educationalLevel: 'Beginner',
     primaryTerm: 'الذكاء الاصطناعي المحلي على جهاز ضعيف',
     targetKeywords: [
-      'ذكاء اصطناعي محلي 8 جيجابايت RAM',
-      'أفضل LLM محلي على جهاز ضعيف',
-      'ذكاء اصطناعي محلي بدون GPU',
-      'LLM محلي CPU فقط 2026',
-      'ذكاء اصطناعي محلي على لابتوب قديم',
+      'ذكاء اصطناعي محلي للأجهزة الضعيفة',
+      'ذكاء اصطناعي محلي بدون gpu',
+      'ذكاء اصطناعي محلي 8 gb ram',
+      'نموذج لغوي محلي للأجهزة الضعيفة',
+      'تشغيل ذكاء اصطناعي محلي على cpu',
     ],
+    intro:
+      'لأجهزة أخرى، راجع أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام [Windows](/ar/power-local-llm/best-local-ai-apps-for-windows) و[Linux](/ar/power-local-llm/best-local-ai-apps-for-linux) و[Raspberry Pi](/ar/power-local-llm/best-local-ai-apps-for-raspberry-pi)، وكذلك [التطبيقات التي تستخدمها دون تكلفة](/ar/power-local-llm/best-free-open-source-local-ai-apps).',
     leadAnswerBlock:
-      '**على جهاز بـ8 GB RAM وبدون GPU مخصصة، أربعة تطبيقات تعمل بشكل جيد: Ollama وJan وllama.cpp وGPT4All. ادمج أياً منها مع Phi-4 Mini Q4 (أفضل توازن)، أو SmolLM 2 1.7B Q4 (الأسرع)، أو Llama 3.2 1B Q4_0 (أسلسة واجهة مستخدم أفضل) وابقِ مجموعة العمل أقل من 6 GB. اختر Jan إذا أردت واجهة رسومية مُصانة.** **تحذير: لم يتلقَّ GPT4All أي تحديث منذ 27 مايو 2025 (آخر إصدار v3.10.0 بتاريخ 25 فبراير 2025)، وقد يكون متوقفاً عن الصيانة — تحقق منه قبل الاعتماد عليه.**',
+      '**على جهاز بذاكرة 8 GB RAM وبدون GPU، ثبّت Jan إذا أردت تطبيقاً يعمل بالنقر، أو Ollama إذا فضّلت الطرفية، واختر نموذجاً بنحو 3B معامل أو أقل. لم يتلقَّ [GPT4All](https://github.com/nomic-ai/gpt4all) أي تحديث منذ 27 مايو 2025 وقد يكون متوقفاً عن الصيانة: تحقق قبل الاعتماد عليه.**',
     quickAnswerTop: {
       ar: {
-        question: 'أي تطبيق للذكاء الاصطناعي المحلي يعمل بشكل أفضل على جهاز بـ8 GB RAM بدون GPU؟',
+        question: 'أي ذكاء اصطناعي محلي يعمل على 8 GB RAM بدون GPU؟',
         answer:
-          'اختر تطبيق Ollama إذا كنت مرتاحاً للطرفية — هو وقت التشغيل الأخف ويتزاوج بشكل ممتاز مع Phi-4 Mini Q4 بـ4-8 رمز/ثانية على المعالجات Intel القديمة و8-14 رمز/ثانية على أجهزة من فئة Ryzen 5000 / Intel الجيل 12. اختر تطبيق Jan إذا أردت واجهة رسومية نظيفة بدون سطر أوامر — رخصته Apache 2.0، وإصداراته نشطة، وهو أفضل خيار بلا طرفية. واختر تطبيق GPT4All فقط في حالة واحدة ما زال يتفوق فيها: لابتوب عمل مقيّد بلا صلاحيات admin — وآخر إصدار له هو v3.10.0 في فبراير 2025 وآخر تحديث للكود في 27 مايو 2025. اختر llama.cpp مباشرةً إذا أردت أقصى رموز/ثانية وتستطيع استخدام سطر الأوامر.',
+          'يعمل Jan وOllama كلاهما على CPU وحده. Jan تطبيق يعمل بالنقر ويذكر 8 GB RAM حداً أدنى على Windows، أما Ollama فيُستخدم من الطرفية ولا يذكر حداً أدنى ثابتاً. اختر نموذجاً بنحو 3B معامل أو أقل، مثل Llama 3.2 3B بحجم 2.0 GB.',
         bullets: [
-          'Ollama — وقت تشغيل CPU أخف، قائم على الطرفية، يتزاوج بشكل أفضل مع Phi-4 Mini',
-          'Jan — واجهة مستخدم رسومية كاملة، مفتوح المصدر (Apache 2.0)، أصيل على Apple Silicon، الأخف على Mac بـ8 GB',
-          'llama.cpp — سرعة bare-metal، يعمل من سطر الأوامر، يتزاوج بشكل أفضل مع SmolLM 2 / Gemma 4 E2B',
-          'GPT4All — تثبيت بدون صلاحيات admin، لكن دون أي تحديث منذ 27 مايو 2025 (قد يكون متوقفاً عن الصيانة)',
-          'الأربعة مجانية وتعمل offline بعد التثبيت وتُحمِّل ملفات نماذج GGUF القياسية',
+          'Jan: تطبيق سطح مكتب، حد أدنى 8 GB RAM على Windows، ويحتاج CPU يدعم AVX2',
+          'Ollama: الطرفية وتطبيق سطح مكتب، بلا حد أدنى ثابت للذاكرة، ترخيص MIT',
+          'llama.cpp وllamafile: خياران بسطر الأوامر يعملان على CPU',
+          'GPT4All: بلا تحديث منذ 27 مايو 2025، وقد يكون متوقفاً عن الصيانة',
+          'ملفات النماذج: Llama 3.2 1B بحجم 1.3 GB، وLlama 3.2 3B بحجم 2.0 GB، وPhi-4 Mini بحجم 2.5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-      { label: 'جدول المقارنة', anchor: '#comparison-table' },
-      { label: 'أيها يجب أن تختار؟', anchor: '#which-one' },
-      { label: 'معايير الرموز/ثانية (بدون GPU مخصصة، 8 GB RAM)', anchor: '#cpu-benchmarks' },
-      { label: 'ضغط الذاكرة والخنق الحراري', anchor: '#memory-thermals' },
-      { label: 'أفضل نموذج لكل تطبيق مع 8 GB RAM', anchor: '#best-models' },
-      { label: 'نماذج صغيرة أحدث تناسب 8 GB', anchor: '#newer-small-models' },
-      { label: 'إعدادات تُضيف سرعة أكثر', anchor: '#settings' },
-      { label: 'الرسومات المتكاملة: هل تستحق؟', anchor: '#igpu' },
-      { label: 'الأخطاء الشائعة', anchor: '#mistakes' },
-      { label: 'الأسئلة الشائعة', anchor: '#faq' },
-      { label: 'قراءة ذات صلة', anchor: '#related-reading' },
+      {
+        label: 'النقاط الرئيسية',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: 'ما الذي يعمل على جهاز بذاكرة 8 GB RAM',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'كيف تشغّل الذكاء الاصطناعي المحلي بدون GPU',
+        anchor: '#no-gpu',
+      },
+      {
+        label: 'مقارنة تطبيقات 8 GB RAM بدون GPU',
+        anchor: '#comparison-table',
+      },
+      {
+        label: 'كيف تختار التطبيق المناسب لجهازك',
+        anchor: '#which-one',
+      },
+      {
+        label: 'النماذج التي تتسع في 8 GB RAM وأحجام ملفاتها',
+        anchor: '#best-models',
+      },
+      {
+        label: 'إعدادات تفيد الأجهزة الضعيفة',
+        anchor: '#settings',
+      },
+      {
+        label: 'الرسوميات المدمجة: تحقق قبل الاعتماد عليها',
+        anchor: '#igpu',
+      },
+      {
+        label: 'أخطاء شائعة على أجهزة 8 GB RAM بدون GPU',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'الأسئلة الشائعة',
+        anchor: '#faq',
+      },
+      {
+        label: 'قراءة ذات صلة',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**تطبيق Ollama** — وقت تشغيل CPU الأخف في 2026، يعمل كخادم في الخلفية، أفضل زوج تطبيق + نموذج: Ollama + Phi-4 Mini Q4 بـ4-14 رمز/ثانية على 8 GB بـCPU فقط.',
-          '**تطبيق GPT4All** — لا يزال التطبيق الرسومي الوحيد بين الأربعة بتثبيت بدون صلاحيات admin، لكن لا تحديث له منذ 27 مايو 2025 (آخر إصدار v3.10.0 في 25 فبراير 2025) وقد يكون متوقفاً عن الصيانة، لذا تعامل معه كخيار احتياطي لا كخيار أول.',
-          '**تطبيق Jan** — واجهة مستخدم رسومية كاملة، مفتوح المصدر Apache 2.0، أصيل على Apple Silicon، أخف تطبيق GUI لـMacBook Air 8 GB أو Mac mini M1.',
-          '**تطبيق llama.cpp** — أكثر رموز/ثانية على أجهزة متطابقة (5-15% فوق Ollama، 15-25% فوق GPT4All)، ويوفر ملفات ثنائية جاهزة (جمّعه بنفسك لأقصى سرعة).',
-          '**أفضل نموذج مع 8 GB / بدون GPU:** Phi-4 Mini 3.8B بـQ4_K_M للتوازن، SmolLM 2 1.7B Q4 لأقصى سرعة، Llama 3.2 1B Q4_0 لأسلسة دردشة أفضل.',
-          '**ترتيب السرعة على نفس CPU:** llama.cpp > Ollama > Jan > GPT4All. الفرق 15-25%، ليس 2-3×.',
-          '**لا تُشغّل نماذج 7B+ على 8 GB RAM** — ضغط نافذة السياق مضافاً إليه نظام التشغيل نفسه سيُحرّك swap ويُسقط الأداء بمقدار 5-10×.',
+          '**8 GB RAM:** يذكر [Jan](https://docs.jan.ai/desktop/install/windows) ذاكرة 8 GB RAM حداً أدنى على Windows، ويذكر [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) ذاكرة 8 GB لنماذج 3B. أما [Ollama](https://ollama.com) وllama.cpp فلا يذكران حداً أدنى ثابتاً، فيحدد ملف النموذج الذي تختاره السقف.',
+          '**بدون GPU:** يمكن لكل من Ollama وJan وllama.cpp وGPT4All وllamafile العمل على CPU. ويحتاج Jan على Windows إلى CPU يدعم AVX2.',
+          '**ابدأ بـJan أو Ollama.** Jan تطبيق يعمل بالنقر. وOllama للطرفية، ويعمل على Windows وmacOS وLinux، ويُثبَّت افتراضياً دون صلاحيات المسؤول.',
+          '**اختر نموذجاً بنحو 3B معامل أو أقل.** في مكتبة Ollama حجم Llama 3.2 3B هو 2.0 GB، وGranite 4.1 3B هو 2.1 GB، وPhi-4 Mini هو 2.5 GB.',
+          '**لم يتلقَّ GPT4All أي تحديث منذ 27 مايو 2025** (آخر إصدار [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) في 25 فبراير 2025)، وقد يكون متوقفاً عن الصيانة، فاعتبره خياراً احتياطياً فقط.',
+          '**لا توجد أرقام سرعة في هذه الصفحة.** لم تختبر PromptQuorum هذه التطبيقات على عتاد 8 GB؛ قِس جهازك بالأمر `ollama run <model> --verbose` أو `llama-bench` من llama.cpp.',
+          '**تجنب النماذج التي تملأ ملفاتها الذاكرة تقريباً.** حجم Gemma 4 E4B في مكتبة Ollama هو 6.6 GB، ولا يترك سوى هامش ضئيل على جهاز 8 GB.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: 'ما الذي يعمل على جهاز بذاكرة 8 GB RAM',
+        content:
+          '**مع 8 GB RAM، شغّل نموذجاً بنحو 3 مليارات معامل أو أقل، وأبقِ حجم الملف أقل بكثير من 8 GB، لأن نظام التشغيل وبرامجك الأخرى تستهلك الذاكرة أيضاً.** تذكر مكتبة Ollama حجم ملف كل نموذج، فيمكنك التحقق من ملاءمته قبل التنزيل.',
+        items: [
+          '**ما يقوله المطورون:** يذكر [Jan](https://docs.jan.ai/desktop/install/windows) ذاكرة 8 GB RAM حداً أدنى على Windows (والموصى به 16 GB). وعلى Mac، وفق [وثائق Jan](https://docs.jan.ai/desktop/install/mac)، تشغّل ذاكرة 8 GB نماذج حتى 3B عادةً دون مشكلة. ويذكر [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) ذاكرة 16 GB، و8 GB لنماذج 3B. ويقول [GreenCube](https://greencube.app) إنه يعمل على Windows بذاكرة 8 GB أو أكثر. أما Ollama وllama.cpp فلا يذكران حداً أدنى ثابتاً للذاكرة.',
+          '**ابدأ بنحو 3B معامل أو أقل.** في مكتبة Ollama حجم Llama 3.2 3B هو 2.0 GB، وGranite 4.1 3B هو 2.1 GB، وPhi-4 Mini (3.8B) هو 2.5 GB. ويضم الجدول أدناه نماذج أخرى.',
+          '**حجم الملف جزء واحد فقط من الذاكرة.** وفق [وثائق Ollama](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)، يزيد طول السياق الأكبر الذاكرة التي يحتاجها النموذج؛ وعلى الأجهزة ذات VRAM أقل من 24 GiB، أي كل جهاز في هذا الدليل، يكون السياق الافتراضي 4k رمز.',
+          '**تحقق من الملاءمة قبل التنزيل.** يصنّف [مركز نماذج Jan](https://docs.jan.ai/desktop/manage-models) كل نموذج بحسب عتادك إلى «Fits» أو «May be slow» أو «Won\'t fit».',
+          '**تحقق بعد التحميل.** في Ollama يعرض الأمر `ollama ps` النموذج المحمّل والمعالج المستخدم وطول السياق.',
+          '**النماذج الأكبر تجربة بحتة.** بحسب حجم الملف، Granite 4.1 8B بحجم 5.3 GB، وMinistral 3 8B بحجم 6.0 GB، وGemma 4 E4B بحجم 6.6 GB (مكتبة Ollama). وهذا يستهلك معظم جهاز 8 GB قبل احتساب نظام التشغيل والسياق. لم تختبرها PromptQuorum على عتاد 8 GB.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'لم تختبر PromptQuorum هذه التطبيقات على عتاد 8 GB، لذلك لا تذكر هذه الصفحة أرقام tokens في الثانية. يوضح قسم الإعدادات كيف تقيس جهازك بنفسك.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'كيف تشغّل الذكاء الاصطناعي المحلي بدون GPU',
+        content:
+          '**كل تطبيق في هذا الدليل يمكنه العمل على CPU وحده، ولا حاجة إلى بطاقة رسوميات.** المطلوب هو اختيار نموذج صغير والتأكد من أن التطبيق يستخدم CPU كما تتوقع.',
+        items: [
+          '**Ollama:** يعرض `ollama ps` المعالج المستخدم، ووفق [الأسئلة الشائعة لـOllama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) تعني 100% CPU أن النموذج حُمّل بالكامل في ذاكرة النظام. وعلى أجهزة Mac بمعالج Intel يعمل على CPU فقط، كما في [وثائق macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx).',
+          '**Jan:** وفق [الوثائق](https://docs.jan.ai/desktop/manage-models) يشغّل محرك llama.cpp نماذج GGUF محلياً على CPU أو GPU. وعلى Windows يحتاج Jan إلى CPU بمعمارية x64 يدعم AVX2، أي Intel Haswell (2013) أو أحدث أو AMD Excavator (2015) أو أحدث، بحسب [متطلبات Jan لنظام Windows](https://docs.jan.ai/desktop/install/windows).',
+          '**llama.cpp:** نزّل ملفاً تنفيذياً جاهزاً من [صفحة الإصدارات](https://github.com/ggml-org/llama.cpp/releases)، أو ابنِه لـCPU بالأمرين `cmake -B build` و`cmake --build build --config Release` كما في [دليل البناء](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md).',
+          '**llamafile:** يجمع [llamafile من Mozilla](https://github.com/mozilla-ai/llamafile) النموذج وبيئة تشغيله في ملف واحد يعمل دون تثبيت على معظم أنظمة التشغيل ومعماريات CPU. وعلى Windows لا تعمل إلا الملفات التنفيذية الأصغر من 4 GB.',
+          '**GPT4All:** تذكر [متطلبات النظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) المعالجات Intel Core i3-2100 وPentium 7505 وCeleron 6305 وAMD FX-4100 حداً أدنى.',
+          '**تحقق من AVX2.** وفق [ويكيبيديا](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) تتضمن شرائح Intel بدءاً من Haswell (2013) دعم AVX2، باستثناء طرازات Celeron وPentium التي لم تدعمه إلا من Tiger Lake (2020). ابحث عن طراز CPU لديك بدقة في مواصفات الشركة المصنّعة.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              'إذا كانت الاستجابة بطيئة جداً، انتقل إلى نموذج أصغر قبل تغيير أي شيء آخر. حجم Llama 3.2 1B في مكتبة Ollama هو 1.3 GB.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'كيف تتقارن Ollama وJan وllama.cpp وGPT4All على 8 GB RAM بدون GPU؟',
+        title: 'مقارنة تطبيقات 8 GB RAM بدون GPU',
         content:
-          'النطاقات أدناه مُجمَّعة من خيوط معايير llama.cpp الأصلية، وأرقام بطاقات النماذج على Hugging Face، وتقارير الاختبار من r/LocalLLaMA على أجهزة بـ8 GB RAM ورسومات متكاملة (Intel UHD 620 / Iris Xe / Ryzen 5 5500U Vega / Apple M1 8 GB). الرموز/ثانية المُبلَّغ عنها تخص أجيال 200 رمز بعد تحميل النموذج، ولم تُجرِ PromptQuorum هذه المعايير بنفسها، نافذة سياق افتراضية 2048 ما لم يُشار. أحدث إصدارات GitHub: Ollama v0.40.22 (5 ديسمبر 2026) وJan v0.8.8 (28 أكتوبر 2026) وGPT4All v3.10.0 (صدر في فبراير 2025؛ آخر تحديث للكود في 27 مايو 2025).',
+          '**خمسة تطبيقات تعمل على CPU: Ollama وJan وllama.cpp وGPT4All وllamafile.** يستند الجدول إلى إرشادات العتاد من كل مطور وإلى سجل كل تطبيق في الدليل، وليس إلى اختبارات سرعة. أحدث إصدارات GitHub (تم التحقق في 26 ديسمبر 2026): Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) (24 ديسمبر 2026)، وJan [v0.8.8](https://github.com/janhq/jan/releases) (28 أكتوبر 2026)، وllama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases) (16 ديسمبر 2026)، وGPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) (25 فبراير 2025؛ وآخر دفع للشيفرة 27 مايو 2025).',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'على جهاز بـ8 GB RAM وبدون GPU مخصصة، تطبيق Ollama مع Phi-4 Mini Q4_K_M هو أفضل إعداد للذكاء الاصطناعي المحلي لجميع الاستخدامات — توليد أسرع من التطبيقات ذات الواجهة الرسومية وأقل حمل حراري وأكبر مكتبة نماذج.',
+            text:
+              'على 8 GB RAM وبدون GPU، يُعدّ Jan (بالنقر) وOllama (بالطرفية) أفضل تطبيقين للبدء، مع نموذج بنحو 3B معامل أو أقل.',
           },
           {
             type: 'plain-terms',
-            text: 'على جهاز ضعيف بـ8 GB RAM وبدون GPU: ثبّت تطبيق Ollama، ثم نفّذ `ollama pull phi4-mini` و`ollama run phi4-mini`. ستحصل على 4-14 رمزاً في الثانية حسب المعالج — بطيء لكن قابل للاستخدام للمهام التي ترسل فيها موجّهاً وتنتظر الإجابة. للبديل بدون طرفية، يُثبَّت Jan كتطبيق عادي ويُرشّح قائمة النماذج للتي تناسب 8 GB.',
+            text:
+              'ثبّت Jan أو Ollama، ونزّل نموذجاً صغيراً مثل Llama 3.2 3B (بحجم 2.0 GB في مكتبة Ollama)، ثم اطرح سؤالاً. في Ollama الأمر هو `ollama run llama3.2:3b`. ويصنّف Jan كل نموذج بحسب عتادك إلى «Fits» أو «May be slow» أو «Won\'t fit».',
           },
         ],
         callouts: [
           {
             type: 'note',
-            text: 'يتفوق Apple M1 بـ8 GB باستمرار على أجهزة اللابتوب x86 بـ8 GB في التطبيقات الأربعة في هذا الجدول. إذا كان بإمكانك الوصول إلى Mac بـApple Silicon، فهو أفضل أجهزة ذاكرة منخفضة للذكاء الاصطناعي المحلي — تتيح بنية الذاكرة الموحدة لـCPU وGPU مشاركة نفس الذاكرة بعرض نطاق عالٍ. هذه ميزة في السرعة وليست سعة إضافية: يستهلك macOS جزءًا من الـ8 GB، لذا التزم بنماذج صغيرة مثل Phi-4 Mini أو SmolLM 2 1.7B وأغلق التطبيقات الأخرى. تمنح 16 GB هامشًا أوسع.',
+            text:
+              'أجهزة Mac: يحتاج Jan إلى Apple Silicon (M1 أو أحدث) مع macOS 13.6 أو أحدث، ولم يعد يدعم أجهزة Mac بمعالج Intel. ويحتاج Ollama على macOS إلى macOS 14 (Sonoma) أو أحدث، ويعمل على شرائح Apple من سلسلة M (مع دعم GPU) أو على أجهزة x86 (CPU فقط).',
           },
         ],
-        columns: ['التطبيق', 'الحد الأدنى للـRAM', 'أفضل نموذج (حد 8 GB)', 'الرموز/ثانية (بدون GPU مخصصة)', 'الحرارة', 'الحكم'],
+        columns: ['التطبيق', 'طريقة الاستخدام', 'العتاد (وثائق المطور)', 'الترخيص', 'التقييم'],
         rows: [
           {
             'التطبيق': '[Ollama](https://ollama.com)',
-            'الحد الأدنى للـRAM': '6 GB',
-            'أفضل نموذج (حد 8 GB)': 'Phi-4 Mini Q4_K_M',
-            'الرموز/ثانية (بدون GPU مخصصة)': '4-14 رمز/ثانية',
-            'الحرارة': 'منخفضة',
-            'الحكم': 'أفضل توازن — الاختيار الأول',
+            'طريقة الاستخدام': 'الطرفية وتطبيق سطح مكتب',
+            'العتاد (وثائق المطور)': 'Windows 10 22H2 أو أحدث، macOS 14 أو أحدث',
+            'الترخيص': 'MIT',
+            'التقييم': 'الخيار الأول لمن يرتاح للطرفية',
           },
           {
             'التطبيق': '[Jan](https://jan.ai)',
-            'الحد الأدنى للـRAM': '8 GB (3B)',
-            'أفضل نموذج (حد 8 GB)': 'Phi-4 Mini Q4_K_M',
-            'الرموز/ثانية (بدون GPU مخصصة)': '3-11 رمز/ثانية',
-            'الحرارة': 'متوسطة',
-            'الحكم': 'أفضل واجهة رسومية — خيار بلا طرفية',
+            'طريقة الاستخدام': 'تطبيق سطح مكتب',
+            'العتاد (وثائق المطور)': '8 GB RAM كحد أدنى، CPU يدعم AVX2',
+            'الترخيص': 'Apache 2.0 (نسخة مشتقة)',
+            'التقييم': 'الخيار الأول بدون طرفية',
           },
           {
             'التطبيق': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
-            'الحد الأدنى للـRAM': '4 GB',
-            'أفضل نموذج (حد 8 GB)': 'SmolLM 2 1.7B Q4_K_M',
-            'الرموز/ثانية (بدون GPU مخصصة)': '5-18 رمز/ثانية',
-            'الحرارة': 'منخفضة',
-            'الحكم': 'الأسرع إذا جمّعت',
+            'طريقة الاستخدام': 'سطر الأوامر',
+            'العتاد (وثائق المطور)': 'بناء لـCPU، والذاكرة بحسب النموذج',
+            'الترخيص': 'MIT',
+            'التقييم': 'مرونة عالية لكن عمل يدوي أكثر',
           },
           {
             'التطبيق': '[GPT4All](https://nomic.ai/gpt4all)',
-            'الحد الأدنى للـRAM': '8 GB (نماذج 3B)',
-            'أفضل نموذج (حد 8 GB)': 'Llama 3.2 1B Q4_0',
-            'الرموز/ثانية (بدون GPU مخصصة)': '3-10 رمز/ثانية',
-            'الحرارة': 'منخفضة',
-            'الحكم': 'خيار احتياطي — دون تحديث منذ مايو 2025',
+            'طريقة الاستخدام': 'تطبيق سطح مكتب',
+            'العتاد (وثائق المطور)': '8 GB RAM لنماذج 3B',
+            'الترخيص': 'MIT',
+            'التقييم': 'احتياطي: بلا تحديث منذ 27 مايو 2025',
+          },
+          {
+            'التطبيق': '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            'طريقة الاستخدام': 'سطر الأوامر، ملف واحد',
+            'العتاد (وثائق المطور)': 'يعمل دون تثبيت',
+            'الترخيص': 'Apache 2.0',
+            'التقييم': 'سهل النقل، سطر أوامر فقط',
           },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: 'مخطط: الذكاء الاصطناعي المحلي على جهاز ضعيف بـ8 GB RAM بدون GPU، رموز في الثانية لـ llama.cpp وOllama وJan وGPT4All',
-        imageCaption:
-          'الرموز في الثانية على 8 GB RAM بدون GPU: llama.cpp من 5 إلى 18 رمز/ثانية (الأسرع، سطر الأوامر)، Ollama من 4 إلى 14 رمز/ثانية (أفضل توازن)، Jan من 3 إلى 11 رمز/ثانية (أفضل واجهة رسومية، أصلية على Apple Silicon)، GPT4All من 3 إلى 10 رمز/ثانية (أسهل تثبيت).',
       },
       whichOne: {
         id: 'which-one',
-        title: 'أيها يجب أن تختار؟',
-        content:
-          '**التطبيق الصحيح يعتمد على ما إذا كنت تستطيع استخدام طرفية، وعلى Windows أم Mac أنت، وعمر معالجك.** استخدم هذا المختصر للقرار:',
+        title: 'كيف تختار التطبيق المناسب لجهازك',
+        content: '**اختر بحسب استخدامك للطرفية ونظام تشغيلك.** والقاعدة العملية كالتالي.',
+        columns: ['الحالة', 'الاختيار'],
         rows: [
           {
-            'وضعك': 'لابتوب Windows 10، 8 GB RAM، بدون خبرة في الطرفية',
+            'الحالة': 'لابتوب Windows بدون طرفية',
             'الاختيار': 'Jan',
           },
           {
-            'وضعك': 'Ryzen حديث / Intel الجيل 12، 8 GB، مرتاح للطرفية',
+            'الحالة': 'ترتاح للطرفية',
             'الاختيار': 'Ollama',
           },
           {
-            'وضعك': 'MacBook Air M1 / Mac mini M1 8 GB',
+            'الحالة': 'Mac بمعالج Apple Silicon (M1 أو أحدث)',
             'الاختيار': 'Jan أو Ollama',
           },
           {
-            'وضعك': 'لابتوب Linux، أريد أقصى رموز/ثانية',
+            'الحالة': 'Mac بمعالج Intel مع macOS 14 أو أحدث',
+            'الاختيار': 'Ollama (CPU فقط)',
+          },
+          {
+            'الحالة': 'Linux مع رغبة في تحكم دقيق بالإعدادات',
             'الاختيار': 'llama.cpp',
           },
           {
-            'وضعك': 'جهاز بـ4 GB RAM (أقل من الحد الأدنى)',
-            'الاختيار': 'GPT4All + Llama 3.2 1B Q4_0',
+            'الحالة': 'لابتوب عمل بلا صلاحيات المسؤول',
+            'الاختيار': 'Ollama (يُثبَّت افتراضياً في المجلد الشخصي)',
           },
           {
-            'وضعك': 'CPU قديمة من فئة Intel Core i5-8250U / i7-7700U',
-            'الاختيار': 'Ollama + SmolLM 2 1.7B',
+            'الحالة': 'جهاز لا يمكن تثبيت شيء عليه',
+            'الاختيار': 'llamafile (ملف واحد بلا تثبيت)',
           },
           {
-            'وضعك': 'Mac بمعالج Intel (2015–2020) مع macOS 14 أو أحدث',
-            'الاختيار': 'Ollama (CPU فقط) + SmolLM 2 1.7B',
+            'الحالة': 'جهاز Windows، بلا اختيار نماذج، ودفعة واحدة',
+            'الاختيار': 'GreenCube (مدفوع، لم تختبره PromptQuorum)',
           },
-          {
-            'وضعك': 'Chromebook بوضع مطوّر Linux',
-            'الاختيار': 'llama.cpp + SmolLM 2',
-          },
-          {
-            'وضعك': 'لابتوب عمل لا يمكن تثبيت برامج تشغيل عليه',
-            'الاختيار': 'GPT4All (تثبيت بدون برامج تشغيل / بدون صلاحيات admin)',
-          },
-          { 'وضعك': 'حاسوب Windows بذاكرة 8 جيجابايت، دون طرفية، دون اختيار نموذج، مع قبول الدفع مرة واحدة', 'الاختيار': 'GreenCube (مدفوع؛ لم تختبره PromptQuorum)' },
         ],
-        columns: ['وضعك', 'الاختيار'],
         callouts: [
           {
             type: 'tip',
-            text: 'عند الشك، ابدأ بـOllama. يعمل على جميع أنظمة التشغيل، يُنزّل النماذج بأمر `ollama pull [اسم-النموذج]` البسيط، ويكشف API متوافقة مع OpenAI إذا أردت دمج أدوات أخرى لاحقاً. إذا كانت الطرفية مشكلة، فـJan هو البديل الصحيح — نفس النماذج بدون سطر أوامر.',
+            text:
+              'إن ترددت، فابدأ بـOllama إذا كنت ترتاح للطرفية، وإلا فابدأ بـJan. كلاهما يعمل على CPU وحده.',
           },
         ],
       },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: 'ما مدى سرعة كل تطبيق على أجهزة ضعيفة حقيقية؟',
+      bestModels: {
+        id: 'best-models',
+        title: 'النماذج التي تتسع في 8 GB RAM وأحجام ملفاتها',
         content:
-          '**الرموز في الثانية على أجهزة نموذجية بـ8 GB RAM وبدون GPU مخصصة.** الأرقام نطاقات مُبلَّغ عنها من المجتمع في خيوط معايير llama.cpp الأصلية، وبيانات بطاقات النماذج على Hugging Face، واختبارات بعلامات أجهزة من r/LocalLLaMA. كل خلية هي النطاق النموذجي للتشغيلات المُبلَّغ عنها بالإعداد الافتراضي؛ القيم الشاذة مستبعدة.',
-        columns: ['الأجهزة', 'النموذج', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
+          '**الأحجام أدناه هي أحجام التنزيل المدرجة في مكتبة Ollama. اترك هامشاً لطول السياق وللبرامج الأخرى.** كلما صغر التكميم صغر الملف. حجم Phi-4 Mini هو 2.5 GB بتكميم Q4_K_M، و4.1 GB بتكميم Q8_0، و7.7 GB بتكميم FP16.',
+        columns: ['النموذج', 'وسم Ollama', 'حجم الملف', 'طول السياق'],
         rows: [
           {
-            'الأجهزة': 'Intel Core i5-8250U + UHD 620 (أولترابوك 2018)',
-            'النموذج': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '4-6 رمز/ثانية',
-            'GPT4All': '3-5 رمز/ثانية',
-            'Jan': '3-5 رمز/ثانية',
-            'llama.cpp': '5-7 رمز/ثانية',
+            'النموذج': 'Llama 3.2 1B',
+            'وسم Ollama': 'llama3.2:1b',
+            'حجم الملف': '1.3 GB',
+            'طول السياق': '128K',
           },
           {
-            'الأجهزة': 'AMD Ryzen 5 5500U + Vega 7 (اقتصادي 2021)',
-            'النموذج': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '8-11 رمز/ثانية',
-            'GPT4All': '6-9 رمز/ثانية',
-            'Jan': '7-9 رمز/ثانية',
-            'llama.cpp': '9-13 رمز/ثانية',
+            'النموذج': 'Llama 3.2 3B',
+            'وسم Ollama': 'llama3.2:3b',
+            'حجم الملف': '2.0 GB',
+            'طول السياق': '128K',
           },
           {
-            'الأجهزة': 'Intel Core Ultra 5 125H + Arc iGPU (متوسط 2024)',
-            'النموذج': 'Gemma 4 E2B Q4_K_M',
-            'Ollama': '10-14 رمز/ثانية',
-            'GPT4All': '8-11 رمز/ثانية',
-            'Jan': '9-12 رمز/ثانية',
-            'llama.cpp': '12-18 رمز/ثانية',
+            'النموذج': 'Phi-4 Mini 3.8B',
+            'وسم Ollama': 'phi4-mini',
+            'حجم الملف': '2.5 GB',
+            'طول السياق': '128K',
           },
           {
-            'الأجهزة': 'Apple M1 8 GB (MacBook Air 2020)',
-            'النموذج': 'Llama 3.2 1B Q5_K_M',
-            'Ollama': '28-40 رمز/ثانية',
-            'GPT4All': '20-30 رمز/ثانية',
-            'Jan': '26-38 رمز/ثانية',
-            'llama.cpp': '32-48 رمز/ثانية',
+            'النموذج': 'SmolLM2 1.7B (Q8_0)',
+            'وسم Ollama': 'smollm2:1.7b',
+            'حجم الملف': '1.8 GB',
+            'طول السياق': '8K',
           },
           {
-            'الأجهزة': 'Apple M1 8 GB',
-            'النموذج': 'Phi-4 Mini Q4_K_M',
-            'Ollama': '12-18 رمز/ثانية',
-            'GPT4All': '9-14 رمز/ثانية',
-            'Jan': '11-17 رمز/ثانية',
-            'llama.cpp': '14-20 رمز/ثانية',
+            'النموذج': 'Qwen3.5 0.8B',
+            'وسم Ollama': 'qwen3.5:0.8b',
+            'حجم الملف': 'من 1.2 GB',
+            'طول السياق': '256K',
           },
           {
-            'الأجهزة': 'Intel Core i5-8250U',
-            'النموذج': 'SmolLM 2 1.7B Q4_K_M',
-            'Ollama': '10-14 رمز/ثانية',
-            'GPT4All': '8-12 رمز/ثانية',
-            'Jan': '9-13 رمز/ثانية',
-            'llama.cpp': '12-16 رمز/ثانية',
+            'النموذج': 'Qwen3.5 2B',
+            'وسم Ollama': 'qwen3.5:2b',
+            'حجم الملف': 'من 2.7 GB',
+            'طول السياق': '256K',
+          },
+          {
+            'النموذج': 'Qwen3.5 4B',
+            'وسم Ollama': 'qwen3.5:4b',
+            'حجم الملف': 'من 3.3 GB',
+            'طول السياق': '256K',
+          },
+          {
+            'النموذج': 'Granite 4.1 3B',
+            'وسم Ollama': 'granite4.1:3b',
+            'حجم الملف': '2.1 GB',
+            'طول السياق': '128K',
+          },
+          {
+            'النموذج': 'Ministral 3 3B',
+            'وسم Ollama': 'ministral-3:3b',
+            'حجم الملف': '3.0 GB',
+            'طول السياق': '256K',
+          },
+          {
+            'النموذج': 'Gemma 4 E2B',
+            'وسم Ollama': 'gemma4:e2b',
+            'حجم الملف': '4.6 GB',
+            'طول السياق': '128K',
           },
         ],
-        callouts: [
-          {
-            type: 'note',
-            text: 'يهيمن Apple Silicon على هذا الجدول لأن بنية الذاكرة الموحدة في M1 تتيح لـGPU وCPU مشاركة نفس RAM بعرض نطاق ترددي عالٍ. في أجهزة اللابتوب x86 بدون GPU مخصصة، الرسومات المتكاملة نادراً ما تُعوّض عن عقوبة overhead من التفريغ — انظر قسم الرسومات المتكاملة أدناه.',
-          },
-        ],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: 'لماذا يبدو 8 GB RAM ضيقاً جداً ومتى يبدأ الجهاز في الخنق الحراري؟',
-        content:
-          '**مع 8 GB RAM، نظام التشغيل يستهلك 2.5-3.5 GB قبل تحميل أي نموذج، مما يترك 4.5-5.5 GB للنموذج وcache KV الخاص به.** هذا الحد هو ما يجعل Phi-4 Mini (3.8B Q4 ≈ 2.5 GB) نقطة التوازن العملي ويستبعد أي نموذج 7B بأي تكمية للاستخدام المستمر.',
         items: [
-          '**مجموعة العمل مقابل RAM النظام:** ملف النموذج على القرص أصغر من مجموعة عمله المحملة. Phi-4 Mini Q4_K_M يشغل ≈ 2.5 GB على القرص، لكن ≈ 3.0-3.5 GB في RAM بعد إضافة cache KV لسياق 2048 رمزاً. اخفض السياق إلى 1024 وتوفّر ≈ 400 MB.',
-          '**الموت بالـswap:** عندما تتجاوز مجموعة العمل الـRAM الفيزيائية، يبدأ macOS وLinux في الترحيل إلى SSD. ينخفض الرموز/ثانية بمقدار 5-10× ويصبح الجهاز غير مستجيب. راقب `vm_stat` (Mac) أو `free -h` (Linux) — إذا ارتفع الـswap أثناء الاستدلال، انتقل فوراً إلى نموذج أصغر.',
-          '**الخنق الحراري في الأولترابوك:** الأجهزة بدون مراوح أو بمروحة واحدة (MacBook Air M1 وXPS 13 وSurface Laptop Go) تصل إلى حدودها الحرارية خلال 3-5 دقائق من الاستدلال المستمر وتُخفض ترددات CPU بنسبة 20-35%. ينخفض الرموز/ثانية بالتناسب.',
-          '**طول السياق هو ضريبة ذاكرة:** السياق الافتراضي 4096 يحجز cache KV بـ4096 رمزاً مسبقاً. في نماذج 1B هذا 200-300 MB؛ في نماذج 4B هذا 600-900 MB. اقطع إلى 1024 ما لم تحتج فعلاً مدخلات طويلة.',
-          '**التطبيقات الخلفية تؤثر أكثر من طراز CPU:** نافذة Chrome بـ20 علامة تبويب تأخذ 1-2 GB. Slack يأخذ 400-600 MB. مع 8 GB RAM، إغلاق هذه التطبيقات قبل تحميل نموذج 4B هو أكبر مكسب فردي في الرموز/ثانية متاح.',
+          '**Ollama:** شغّل `ollama pull llama3.2:3b` ثم `ollama run llama3.2:3b`. ويعرض الخيار `--verbose` أزمنة التنفيذ.',
+          '**Jan:** افتح المركز وانظر إلى علامة «Fits»، أو الصق معرّف نموذج من Hugging Face أو رابطه. ويدعم أيضاً استيراد ملفات GGUF.',
+          '**llama.cpp:** حدد ملف GGUF بالخيار `-m`، أو اجلبه من Hugging Face بالخيار `-hf <user>/<model>`. والتكميم الافتراضي هو Q4_K_M.',
+          '**SmolLM2 1.7B:** الوسم الافتراضي `smollm2:1.7b` هو نسخة Q8_0 بحجم 1.8 GB، أما نسخة Q4_K_M بالوسم `smollm2:1.7b-instruct-q4_K_M` فحجمها 1.1 GB.',
+          '**الترخيص:** تذكر بطاقات نماذج Hugging Face لـQwen3.5-4B وGranite 4.1 3B وMinistral 3 3B الترخيص Apache 2.0.',
         ],
         callouts: [
           {
             type: 'warning',
-            text: 'لا تُحمِّل أي نموذج 7B على 8 GB RAM، حتى بـQ2. نموذج 7B بـQ2 يشغل ≈ 2.5 GB على القرص، لكن مجموعة العمل مع سياق 2048 تصل إلى ≈ 5.5 GB، مما يتجاوز حد 8 GB في معظم أنظمة Windows / Linux. النتيجة انخفاض سرعة 5-10× وواجهة مجمّدة.',
+            text:
+              'لم تختبر PromptQuorum هذه النماذج على عتاد 8 GB يعمل بـCPU فقط، ولم تقس سرعتها. الأحجام مأخوذة من مكتبة Ollama بتاريخ 26 ديسمبر 2026.',
           },
-        ],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: 'ميزانية RAM لجهاز بـ8 GB للذكاء الاصطناعي المحلي: Phi-4 Mini يتسع، ونموذج 7B Q4 يفرض swap',
-        imageCaption:
-          'مقارنة ميزانية 8 GB RAM: يستخدم Phi-4 Mini 3.8B Q4 نحو 3 GB لنظام التشغيل + نحو 3.5 GB للنموذج وcache KV، تاركاً نحو 1.5 GB حرة، بينما يحتاج نموذج 7B Q4 إلى نحو 9 GB إجمالاً — أي 1 GB فوق حد 8 GB — مما يجبر النظام على الـswap ويخفض الرموز/ثانية بمقدار 5-10×.',
-      },
-      bestModels: {
-        id: 'best-models',
-        title: 'أي نموذج وتكمية يجب تحميله في كل تطبيق؟',
-        content:
-          '**مع 8 GB RAM وبدون GPU مخصصة، ابقَ تحت 4B معامل بـQ4_K_M أو أقل.** Q4_K_M هو التكمية القياسية في 2026 — تفقد ≈ 1% من الـperplexity مقارنةً بـFP16، تناسب نصف الـRAM، وهي القياسية لمعظم builds GGUF على Hugging Face. مُدرَجة حسب التطبيق:',
-        items: [
-          '**Ollama:** `ollama pull phi4-mini` (Phi-4 Mini 3.8B Q4_K_M، ≈ 2.5 GB) هو التوصية القياسية. لأقصى سرعة، `ollama pull smollm2:1.7b` (≈ 1.8 GB). لجودة دردشة أعلى، `ollama pull llama3.2:1b-instruct-q5_K_M` (≈ 0.9 GB).',
-          '**GPT4All:** استخدم متصفح النماذج المدمج → "Llama 3.2 1B Instruct Q4_0" (≈ 0.8 GB) للتثبيت الأخف، أو "Phi-4 Mini Q4_K_M" إذا سمحت الـRAM. إعدادات GPT4All الافتراضية متحفظة لذا يعمل كل عنصر ظاهر — لكن الكتالوج لم يتغيّر منذ إصدار v3.10.0 في فبراير 2025، ولا تظهر فيه نماذج أحدث مثل Gemma 4 E2B.',
-          '**Jan:** استخدم الكتالوج المنتقى → "Gemma 4 E2B Instruct Q4_K_M" (≈ 4.6 GB وفق إدراج `gemma4:e2b` في Ollama؛ ضيق على 8 GB، لذا أغلق التطبيقات الأخرى وقلّص السياق) على Apple Silicon، أو "Phi-4 Mini Q4_K_M" على x86. يقبل Jan أيضاً لصق URL من Hugging Face لأي GGUF.',
-          '**llama.cpp:** نزّل GGUF مباشرةً من Hugging Face — `bartowski/Phi-4-mini-instruct-GGUF` أو `bartowski/SmolLM2-1.7B-Instruct-GGUF` أو `bartowski/Llama-3.2-1B-Instruct-GGUF`. شغّل بـ`./llama-cli -m model.gguf -p "..." -c 1024 -t 4`.',
-          '**تجنّب مع 8 GB / بدون GPU:** أي نموذج 7B بأي تكمية، وأي نموذج فوق Q5_K_M (مكسب جودة هامشي، تكلفة RAM مضاعفة)، وأي نموذج أساسي — اختر دائماً متغيرات `-instruct` أو `-chat` للحصول على مخرجات قابلة للاستخدام.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'Q4_K_M ليست نفس Q4_0. تستخدم Q4_K_M نظام دقة مختلطة أذكى وتُقدّم ≈ 5-10% جودة أعلى بنفس الحجم. اختر Q4_K_M دائماً عندما يتوفر كلا الخيارين.',
-          },
-        ],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: 'ما النماذج الصغيرة الأحدث التي تتسع في 8 GB من الذاكرة؟',
-        content:
-          '**عدة نماذج صغيرة أحدث تتسع في ميزانية 8 GB من حيث حجم الملف، لكن PromptQuorum لم تختبر أياً منها على عتاد بذاكرة 8 GB وبدون GPU.** الأحجام هي للوسوم الافتراضية في مكتبة Ollama؛ أضف نحو 0.5–1 GB لذاكرة KV cache عند سياق 1024.',
-        items: [
-          '**Qwen3.5 (من Alibaba Qwen):** حجم [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5) هو 1.2 GB، و`qwen3.5:2b` هو 2.7 GB، و`qwen3.5:4b` هو 3.3 GB. تذكر الثلاثة إدخال النص والصورة ونافذة سياق 256K، وتذكر بطاقة النموذج على Hugging Face ترخيص Apache 2.0. أبقِ السياق عند 1024 على 8 GB.',
-          '**Granite 4.1 3B (من IBM):** حجم [`granite4.1:3b`](https://ollama.com/library/granite4.1) هو 2.1 GB مع نافذة سياق 128K؛ وتذكر بطاقة النموذج على Hugging Face ترخيص Apache 2.0.',
-          '**Ministral 3 3B (من Mistral AI):** حجم [`ministral-3:3b`](https://ollama.com/library/ministral-3) هو 3.0 GB مع إدخال النص والصورة ونافذة سياق 256K؛ وتذكر بطاقة النموذج على Hugging Face ترخيص Apache 2.0.',
-          '**Gemma 4 E2B وE4B (من Google):** على Ollama حجم [`gemma4:e2b`](https://ollama.com/library/gemma4) هو 4.6 GB وحجم `gemma4:e4b` هو 6.6 GB؛ لذا لا يتسع E4B في جهاز 8 GB مع نظام التشغيل، ويتسع E2B بصعوبة.',
-          '**كيف تختار:** ابدأ بـPhi-4 Mini (2.5 GB). جرّب Qwen3.5 4B (3.3 GB) أو Granite 4.1 3B (2.1 GB) إن أردت نموذجاً أحدث بحجم مماثل، وQwen3.5 0.8B (1.2 GB) على جهاز 4 GB. لم تقِس PromptQuorum سرعة أي منها.',
         ],
       },
       settings: {
         id: 'settings',
-        title: 'ما الإعدادات التي تزيد الرموز/ثانية على الأجهزة الضعيفة؟',
+        title: 'إعدادات تفيد الأجهزة الضعيفة',
         content:
-          '**القيم الافتراضية مضبوطة لـ16 GB RAM وGPU مخصصة. مع 8 GB بـCPU فقط، معاملان هما الأهم:** طول السياق وعدد الخيوط.',
+          '**على 8 GB RAM وبدون GPU، ابدأ بطول السياق وعدد الخيوط.** وقِس جهازك بعد كل تغيير.',
         items: [
-          '**طول السياق — أكبر مكسب فردي.** اخفض من 4096 (افتراضي) إلى 1024. في Ollama: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. في llama.cpp: `-c 1024`. توفير الـRAM: 400-900 MB حسب النموذج. مكسب الرموز/ثانية: 10-20%.',
-          '**عدد الخيوط — اضبط على النوى الفيزيائية لا المنطقية.** المعالجات القديمة (i5-8250U وRyzen 5 5500U) لديها 4 فيزيائية / 8 منطقية. اضبط الخيوط = 4 لا 8. في llama.cpp: `-t 4`. في Ollama: `/set parameter num_thread 4`. Hyperthreading يُضر بالاستدلال لأن كلا الخيطين يتنافسان على نفس وحدة FP/SIMD.',
-          '**تكمية cache KV — اضبط على q8_0 لتقليص RAM بنسبة النصف.** llama.cpp: `--cache-type-k q8_0 --cache-type-v q8_0`. توفير الـRAM: 150-400 MB مع سياق 1024، أكثر مع سياقات أكبر. تأثير الجودة: غير ملحوظ.',
-          '**أبقِ mlock معطّلاً على الأنظمة المعرّضة لـswap.** لا تمرّر `--mlock` إلى llama.cpp. على أنظمة 8 GB، تأمين النموذج في الـRAM يمنع نظام التشغيل من اتخاذ قرارات ذكية للـcache. مُعاكِس للحدس، لكن أسرع باستمرار على Windows 10/11 بـ8 GB.',
-          '**استخدم builds بـAVX2 صراحةً.** معظم ملفات llama.cpp / Ollama الثنائية المُجمَّعة مسبقاً تكتشف AVX2 / AVX-512 تلقائياً وتُفعّل kernel الصحيح. إذا جمّعت بنفسك، مرّر `-DGGML_AVX2=ON`. اكتشاف AVX-512: `cat /proc/cpuinfo | grep avx512`. AVX-512 يُعطي 10-15% إضافية على معالجات متوافقة (Ice Lake / Tiger Lake / Rocket Lake / Zen 4+).',
+          '**طول السياق.** على الأجهزة ذات VRAM أقل من 24 GiB يكون الافتراضي في Ollama هو 4k رمز. يمكنك تقليله بالأمر `OLLAMA_CONTEXT_LENGTH=1024 ollama serve` أو بمنزلق إعدادات تطبيق Ollama. وفي llama.cpp استخدم `-c 1024`؛ والقيمة الافتراضية 0 تأخذ الطول من النموذج.',
+          '**عدد الخيوط.** يحدد llama.cpp عدد خيوط CPU بالخيار `-t`، وقيمته الافتراضية -1. جرّب قيمة تساوي عدد الأنوية الفعلية وقارن النتائج.',
+          '**نوع ذاكرة KV المؤقتة.** ذاكرة KV المؤقتة في llama.cpp افتراضياً من النوع f16. ويمكن تغييرها إلى q8_0 بالخيارين `-ctk q8_0 -ctv q8_0`.',
+          '**قِس ولا تخمّن.** يعرض `ollama run <model> --verbose` أزمنة التنفيذ بعد كل رد، ويعرض [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) من llama.cpp عدد tokens في الثانية بعدد الخيوط الذي تحدده.',
+          '**تحقق من أن العمل على CPU.** يبيّن `ollama ps` كيف يتوزع النموذج المحمّل بين CPU وGPU.',
+          '**أغلق البرامج الأخرى قبل تحميل النموذج.** فالمتصفحات وتطبيقات المحادثة تستهلك ذاكرة كان يمكن أن يستخدمها النموذج.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'طبّق التعديلات الخمسة معاً وتتراكم المكاسب على نفس النموذج ونفس الأجهزة. أكبر مكسب فردي هو تقليص السياق من 4096 إلى 1024، الذي يُقلّص أيضاً وقت أول رمز بشكل كبير في موجّه بارد.',
+            text:
+              'غيّر إعداداً واحداً في كل مرة، وأعد التشغيل بالموجّه نفسه، لتعرف أي تغيير أفاد.',
           },
         ],
       },
       igpu: {
         id: 'igpu',
-        title: 'هل يستحق استخدام الرسومات المتكاملة للذكاء الاصطناعي المحلي؟',
+        title: 'الرسوميات المدمجة: تحقق قبل الاعتماد عليها',
         content:
-          '**في معظم أجهزة اللابتوب بـ8 GB RAM الإجابة لا — ابقَ الاستدلال على CPU.** الرسومات المتكاملة تشترك في RAM النظام، لذا تفريغ الطبقات لا يُعطي ذاكرة إضافية؛ فقط يُضيف عقوبة overhead من التفريغ. ثلاث استثناءات تستحق المعرفة:',
+          '**اعتبر الرسوميات المدمجة أمراً اختيارياً: تحقق من أن التطبيق يستخدمها فعلاً، وإلا فاعتمد على CPU.** لم تختبر PromptQuorum تفريغ العمل إلى الرسوميات المدمجة.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — نعم، دائماً.** بنية الذاكرة الموحدة تجعل "GPU" ترى نفس الـRAM بنفس عرض النطاق الترددي مثل CPU. تستخدم Ollama وJan وllama.cpp تسريع Metal على Mac تلقائياً بدون أي علم. هذا هو سبب تفوق M1 بـ8 GB على معظم أجهزة اللابتوب Windows بـ8 GB بعامل 2-3×.',
-          '**Intel Arc iGPU (Meteor Lake / Lunar Lake / Arrow Lake) — أحياناً.** رقائق Intel Core Ultra (Ultra 5 125H وUltra 7 155H وUltra 7 258V) تأتي بـiGPU Arc يدعم تسريع OpenVINO وSYCL. llama.cpp بـ`-DGGML_SYCL=ON` أسرع بـ30-60% من CPU فقط على هذه الرقائق. الإعداد ليس بسيطاً.',
-          '**AMD Ryzen 7000/8000 بـiGPU Radeon 700M/800M — تجريبي.** دعم ROCm على Radeon المتكامل جزئي وعرضة للمشاكل في 2026. CPU فقط هو الخيار الأأمن ما لم تستمتع بتصحيح أخطاء مكدسات برامج التشغيل.',
-          '**Intel UHD / Iris Plus القديمة / AMD Vega القديمة — تجاهلها.** هذه الرسومات تفتقر إلى إنتاجية FP16 وعرض نطاق الذاكرة للتفوق على kernel CPU الحديثة بـAVX2. ابقَ على CPU.',
+          '**Apple Silicon:** وفق [وثائق macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) يدعم Ollama كلاً من CPU وGPU في شرائح Apple من سلسلة M. ويحتاج Jan على Mac إلى Apple Silicon (M1 أو أحدث).',
+          '**Mac بمعالج Intel:** يدعم Ollama أجهزة x86 على CPU فقط.',
+          '**Windows وLinux:** تتناول [صفحة GPU في Ollama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx) بطاقات NVIDIA، وبطاقات AMD عبر ROCm، وغيرها من وحدات GPU عبر Vulkan. ابحث عن شريحتك هناك قبل أن تتوقع استخدام GPU.',
+          '**Jan:** تذكر [متطلبات Windows](https://docs.jan.ai/desktop/install/windows) بنداً لـGPU بسعة VRAM لا تقل عن 6 GB لبطاقات NVIDIA وAMD وIntel Arc، وAVX2 في جانب CPU.',
+          '**طريقة التحقق:** حمّل نموذجاً، واقرأ عمود المعالج في `ollama ps`، وقارن الأزمنة التي قستها لكل إعداد.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'أبسط اختبار لمعرفة ما إذا كانت رسوماتك المتكاملة تستحق الاستخدام: شغّل نفس النموذج لـ10 أجيال بـCPU فقط وعشرة أخرى بتسريع الرسومات المتكاملة وقارن الرموز/ثانية. على Apple Silicon الرسومات المتكاملة دائماً أسرع. على الرسومات المتكاملة x86 الإجابة تعتمد على الجهاز — اختبر بدل الافتراض.',
+            text:
+              'تستخدم وحدة GPU المدمجة جزءاً من ذاكرة النظام، لذلك لا تزيد سعة الذاكرة على جهاز 8 GB.',
           },
         ],
       },
       mistakes: {
         id: 'mistakes',
-        title: 'الأخطاء الشائعة',
-        content:
-          '**خمسة أخطاء تُدمّر الأداء على أنظمة 8 GB / بدون GPU**، مع الحل لكل منها:',
+        title: 'أخطاء شائعة على أجهزة 8 GB RAM بدون GPU',
+        content: '**خمسة أخطاء تجنبها على جهاز 8 GB RAM بدون GPU، مع الحل.**',
         items: [
-          '**الخطأ 1: تحميل نموذج 7B "لأن Q4 يناسب القرص".** ملف القرص أصغر من مجموعة العمل المحملة. نموذج 7B بـQ4 يشغل ≈ 4.4 GB على القرص، لكن ≈ 5.5-6.5 GB في RAM مع سياق 2048، مما يتجاوز حد 8 GB ويُحرّك swap. **الحل:** ابقَ عند 4B أو أقل. Phi-4 Mini Q4_K_M هو النموذج الأعلى جودة الذي يناسب باستمرار.',
-          '**الخطأ 2: ترك نافذة السياق على 4096.** الافتراضي 4096 يحجز cache KV يُضيف 400-900 MB فوق النموذج. **الحل:** اضبط السياق على 1024 ما لم تحتج مدخلات طويلة فعلاً. `OLLAMA_CONTEXT_LENGTH=1024` (Ollama)، `-c 1024` (llama.cpp).',
-          '**الخطأ 3: التشغيل مع Chrome وSlack وSpotify مفتوحة.** كل منها يستهلك 0.5-2 GB. مع 8 GB RAM، لديك ≈ 5 GB بعد نظام التشغيل. التطبيقات الخلفية تدفعك إلى swap قبل أن يُحمَّل النموذج حتى. **الحل:** أغلق كل شيء إلا تطبيق الذكاء الاصطناعي ونافذة ملاحظات قبل الاستدلال.',
-          '**الخطأ 4: اختيار Q8_0 "من أجل الجودة".** في نماذج 1B-4B الفرق في الجودة بين Q4_K_M وQ8_0 أقل من الحد الملحوظ للاستخدام في الدردشة، لكن Q8 يُضاعف تكلفة الـRAM ويُنصّف الرموز/ثانية. **الحل:** ابقَ على Q4_K_M ما لم يكن لديك معيار قابل للقياس يُظهر أن Q8 يُساعد في مهمتك.',
-          '**الخطأ 5: الافتراض أن Raspberry Pi 4 كافية.** 4 GB RAM ومعالج Cortex-A72 بـ1.5 GHz يمكنهما تقنياً تشغيل TinyLlama 1B بـ1-3 رمز/ثانية، لكن التجربة غير قابلة للاستخدام للدردشة. **الحل:** Raspberry Pi 5 بـ8 GB RAM هو الحد الأدنى الواقعي لـSBC ARM — وحتى حينها، لابتوب x86 بـ8 GB أسرع.',
-        ],
-        callouts: [
-          {
-            type: 'tip',
-            text: 'الأخطاء الخمسة لها نفس السبب الجذري: افتراض أن إعداد سطح المكتب ينطبق على لابتوب ذي موارد محدودة. كل قيمة افتراضية (سياق 4096 وجودة Q8 وجميع الخيوط) مضبوطة لجهاز بـ16-32 GB RAM وGPU مخصصة. مع 8 GB بـCPU فقط، أنت بحاجة للتجاوز النشط للقيم الافتراضية. فكّر في قسم الإعدادات من هذا الدليل باعتباره "إعداد مسبق للأجهزة الضعيفة" — طبّق التعديلات الخمسة قبل أول تشغيل لك.',
-          },
+          '**تحميل نموذج يملأ ملفه الذاكرة تقريباً.** الملف جزء فقط من الذاكرة التي يحتاجها النموذج أثناء التشغيل. **الحل:** قارن حجم الملف بالذاكرة، وابحث عن علامة «Fits» في Jan، وافحص `ollama ps` بعد التحميل.',
+          '**ترك طول السياق على الافتراضي.** على الأجهزة ذات VRAM أقل من 24 GiB يبدأ Ollama بـ4k رمز. **الحل:** قلّله بـ`OLLAMA_CONTEXT_LENGTH` (أو `-c` في llama.cpp) إن لم تحتج إلى مدخلات طويلة.',
+          '**تشغيل برامج كثيرة معاً.** تتنافس علامات تبويب المتصفح وتطبيقات المحادثة مع النموذج على الذاكرة. **الحل:** أغلقها قبل تحميل النموذج.',
+          '**تنزيل Q8_0 أو FP16 افتراضياً.** حجم Phi-4 Mini هو 2.5 GB بتكميم Q4_K_M و4.1 GB بتكميم Q8_0. **الحل:** ابدأ بالنسخة الأصغر، ولا ترفع إلا إذا لم تكفِ لمهمتك.',
+          '**تصديق أرقام سرعة من جهاز آخر.** يغيّر كل من CPU والذاكرة والنموذج النتيجة. لم تختبر PromptQuorum هذه التطبيقات على عتاد 8 GB. **الحل:** قِس جهازك بـ`--verbose` أو `llama-bench`.',
         ],
       },
       faq: {
@@ -3281,139 +4631,185 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           {
-            q: 'هل يمكن تشغيل الذكاء الاصطناعي المحلي بـ4 GB RAM؟',
-            a: 'نعم، لكن فقط مع نماذج أقل من 2B مثل Llama 3.2 1B Q4_0 (≈ 0.8 GB على القرص) أو SmolLM 2 360M (≈ 0.25 GB على القرص). تذكر [متطلبات نظام](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md) GPT4All أن الحد الأدنى هو 16 GB RAM (و8 GB للنماذج 3B)، فـ4 GB أقل من المدعوم رسمياً؛ ويعمل llama.cpp مع النماذج الأقل من 2B ضمن 4 GB لكنه يُوزَّع كملف تنفيذي لسطر الأوامر بلا حد أدنى للمثبّت. توقع 3-8 رمز/ثانية على CPU حديثة وسلوك واجهة أبطأ بوضوح لأن نظام التشغيل لا يترك هامشاً.',
+            q: 'أي ذكاء اصطناعي محلي يعمل على جهاز بذاكرة 8 GB RAM وبدون GPU؟',
+            a:
+              'نقطتا البداية هما Jan وOllama. يذكر Jan ذاكرة 8 GB RAM حداً أدنى على Windows ويعمل دون طرفية؛ ولا يذكر Ollama حداً أدنى ثابتاً للذاكرة ويُستخدم من الطرفية. اقرن أياً منهما بنموذج بنحو 3B معامل أو أقل، مثل Llama 3.2 3B بحجم 2.0 GB في مكتبة Ollama. أما llama.cpp وllamafile فخياران بسطر الأوامر، وGPT4All بلا تحديث منذ 27 مايو 2025.',
           },
           {
-            q: 'هل يعمل معالج Intel قديم للذكاء الاصطناعي المحلي؟',
-            a: 'أي CPU بـAVX2 (Haswell، 2013 أو أحدث) يعمل في 2026. الحد الأدنى العملي هو Intel Core i5-8250U أو Ryzen 5 2500U قديم، حيث يعمل Phi-4 Mini Q4 بـ4-6 رمز/ثانية. المعالجات بدون AVX2 (Intel قبل 2013 وAMD Bulldozer الأصلي) تُحمَّل لكن تعمل بـ1-2 رمز/ثانية مما لا يصلح للدردشة.',
+            q: 'هل يمكن تشغيل الذكاء الاصطناعي المحلي بدون GPU؟',
+            a:
+              'نعم. يمكن لكل من Ollama وJan وllama.cpp وGPT4All وllamafile العمل على CPU. استخدم نموذجاً صغيراً وتأكد بـ`ollama ps` من أنه حُمّل في ذاكرة النظام (100% CPU). ويحتاج Jan على Windows إلى CPU يدعم AVX2. لم تختبر PromptQuorum سرعات CPU فقط، فقِس جهازك بـ`--verbose` أو `llama-bench`.',
           },
           {
-            q: 'هل يمكن للذكاء الاصطناعي المحلي إتلاف جهازي المحمول؟',
-            a: 'لا. الاستدلال المحلي هو عملية مستخدم اعتيادية — لا يمكنه إتلاف الأجهزة. أسوأ سيناريو هو أن يسخن الجهاز (90-100°C في الأولترابوك) ويُخنق، وهو ما تحمي منه البرمجيات الثابتة تلقائياً. لتجنب ذلك، استخدم قاعدة تبريد في الجلسات الطويلة، وابقِ الغرفة أقل من 25°C، وأوقف الاستدلال إذا كان الهيكل غير مريح للمسّ.',
+            q: 'كم ذاكرة RAM يحتاجها الذكاء الاصطناعي المحلي؟',
+            a:
+              'يعتمد ذلك على النموذج. القيم التي يذكرها المطورون: 8 GB لـJan على Windows، و16 GB لـGPT4All (و8 GB لنماذج 3B)، و8 GB لـGreenCube. أما Ollama وllama.cpp فلا يذكران حداً أدنى ثابتاً. ويجب أن يتسع ملف النموذج، مثل Phi-4 Mini (2.5 GB)، في الذاكرة إلى جانب نظام التشغيل، ويزيد طول السياق الأكبر استهلاك الذاكرة.',
           },
           {
-            q: 'هل الرسومات المتكاملة كافية؟',
-            a: 'على Apple Silicon (M1+) هي أكثر من كافية — الذاكرة الموحدة تجعل iGPU فعلياً GPU منخفضة الأداء مخصصة. على Intel Core Ultra (Meteor Lake / Arrow Lake) يمكن أن يُعطي سرعة إضافية 30-60% إذا أعددت SYCL. على Intel UHD / Iris Plus / AMD Vega القديمة، الرسومات المتكاملة أبطأ من CPU ولا تستحق الاستخدام.',
+            q: 'هل يمكن تشغيل الذكاء الاصطناعي المحلي على 4 GB RAM؟',
+            a:
+              'لا يذكر أي من التطبيقات أعلاه ذاكرة 4 GB بيئةً مدعومة. الحد الأدنى الذي يذكره Jan وGPT4All وGreenCube هو 8 GB. ولا يذكر Ollama وllama.cpp حداً أدنى، وأصغر النماذج في الجدول هي Qwen3.5 0.8B (من 1.2 GB) وLlama 3.2 1B (1.3 GB). لم تختبر PromptQuorum أي نموذج على 4 GB، فقد لا يعمل بسلاسة.',
           },
           {
-            q: 'أي نموذج هو الأسرع بـCPU فقط؟',
-            a: 'Llama 3.2 1B Q4_0 وSmolLM 2 1.7B Q4_K_M هما أسرع النماذج القابلة للاستخدام. يصل Llama 3.2 1B إلى 25-50 رمز/ثانية على Apple M1 و12-25 رمز/ثانية على CPU Ryzen أو Intel حديثة. SmolLM 2 بسرعة مشابهة مع كتابة أكثر صقلاً. أي شيء فوق 4B معاملات سيُشعرك بالبطء على أنظمة CPU فقط.',
+            q: 'هل تشغّل معالجات Intel وAMD القديمة الذكاء الاصطناعي المحلي؟',
+            a:
+              'يعتمد ذلك على AVX2. يحتاج Jan على Windows إلى CPU بمعمارية x64 يدعم AVX2، أي Intel Haswell (2013) أو أحدث أو AMD Excavator (2015) أو أحدث. وتشير [ويكيبيديا](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions) إلى أن طرازات Intel Celeron وPentium استثناء، إذ لم تدعم AVX2 إلا من Tiger Lake (2020). تحقق من طراز معالجك بدقة. ويذكر GPT4All المعالجات Intel Core i3-2100 وPentium 7505 وCeleron 6305 وAMD FX-4100 حداً أدنى. لم تختبر PromptQuorum المعالجات القديمة.',
           },
           {
-            q: 'هل إضافة RAM أكثر فائدة من ترقية CPU؟',
-            a: 'على أنظمة 8 GB، الانتقال إلى 16 GB هو أهم ترقية عملية لأنه يُتيح نماذج 7B-8B مثل Granite 4.1 8B Q4 وQwen3 8B Q4. ترقيات CPU تُعطي 20-50% رموز/ثانية إضافية؛ ترقية الـRAM تُعطي 2-4× جودة أعلى (قفزة من 1B-4B إلى 7B-8B). إذا كان بإمكانك فعل شيء واحد فقط، أضف RAM.',
+            q: 'هل تكفي الرسوميات المدمجة للذكاء الاصطناعي المحلي؟',
+            a:
+              'اعتبرها أمراً اختيارياً. يدعم Ollama وحدات GPU من Apple سلسلة M على macOS، ويذكر على Windows وLinux وحدات NVIDIA وAMD (ROCm) وVulkan. ويذكر Jan سعة VRAM لا تقل عن 6 GB لبطاقات NVIDIA وAMD وIntel Arc. ابحث عن شريحتك في [وثائق GPU لـOllama](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)، وتأكد بـ`ollama ps` من المعالج الذي يشغّل النموذج، واعتمد على CPU إن لم تُستخدم GPU.',
           },
           {
-            q: 'هل يمكن تشغيل الذكاء الاصطناعي المحلي على Chromebook؟',
-            a: 'فقط إذا كان وضع مطوّر Linux (Crostini) متاحاً. التطبيقات الأربعة في هذا الدليل تعمل في حاوية Linux — llama.cpp المُجمَّع من الكود المصدري هو الأكثر موثوقية على Chromebooks ARM، بينما Chromebooks x86 (المبنية على Intel) تعمل مع Ollama أو GPT4All. الأداء يتوافق مع CPU الأساسية؛ Chromebook بـIntel Core i3 / i5 يتصرف مثل لابتوب Windows المعادل.',
+            q: 'هل يمكن استخدام Windows 10 للذكاء الاصطناعي المحلي في 2026؟',
+            a:
+              'نعم. يحتاج Ollama إلى Windows 10 22H2 أو أحدث (Home أو Pro)، ويحتاج Jan إلى Windows 10 أو أحدث. أنهت Microsoft دعم Windows 10 في 14 أكتوبر 2025، وينتهي برنامج [التحديثات الأمنية الموسعة](https://www.microsoft.com/en-us/windows/extended-security-updates) للأجهزة الشخصية المسجّلة في 12 أكتوبر 2027. خطط للترقية لاحقاً أو للانتقال إلى Linux.',
           },
           {
-            q: 'هل Windows 10 يعمل للذكاء الاصطناعي المحلي في 2026؟',
-            a: 'نعم. التطبيقات الأربعة تدعم Windows 10 22H2. Ollama وJan وGPT4All يأتون بمثبّتات Windows موقّعة؛ llama.cpp يُقدّم ملفات ثنائية Windows مُجمَّعة مسبقاً في releases الخاصة به على GitHub. انتهاء دعم Windows 10 العام في أكتوبر 2025 لا يمنع التثبيت، ويغطي برنامج [Extended Security Updates](https://www.microsoft.com/en-us/windows/extended-security-updates) للمستهلكين من Microsoft الأجهزة المسجّلة حتى أكتوبر 2027؛ وخطط بعد ذلك لتشغيل مزدوج مع Linux أو الترقية إلى Windows 11.',
-          },
-          {
-            q: 'ما أرخص لابتوب يُشغّل الذكاء الاصطناعي المحلي بشكل جيد؟',
-            a: 'ThinkPad T14 أو Dell Latitude 5430 مستعمل من 2021-2022 بـ16 GB RAM ومعالج Ryzen 5 5500U أو Intel i5-1235U يكلف 350-450 يورو في 2026 ويُشغّل Phi-4 Mini Q4 بـ8-14 رمز/ثانية. أرخص منه: أي MacBook Air بـApple M1 وذاكرة 8 GB مستعمل بـ450-550 يورو، يتفوق على معظم أجهزة اللابتوب x86 في الرموز/ثانية بفضل الذاكرة الموحدة.',
-          },
-          {
-            q: 'هل ما زال تثبيت GPT4All آمناً في 2026؟',
-            a: 'يُثبَّت ويعمل بشكل طبيعي، لكن أحدث إصدار له هو v3.10.0 بتاريخ 25 فبراير 2025 — أي نحو 21 شهراً بلا بناء جديد، وآخر تحديث للكود كان في 27 مايو 2025. عملياً يعني ذلك عدم إضافة معماريات نماذج جديدة إلى الكتالوج المرفق وعدم صدور تصحيحات أمنية للتطبيق نفسه، وهو ما يزن أكثر على جهاز عمل منه على جهاز شخصي. اعتبره تطبيقاً قد يكون متوقفاً عن الصيانة ولا تستخدمه إلا حين تنطبق ميزته المتبقية الوحيدة — لابتوب مقيّد بلا صلاحيات admin — واستخدم Jan فيما عدا ذلك.',
+            q: 'هل يزال تثبيت GPT4All مناسباً في 2026؟',
+            a:
+              'يمكنك تثبيته، لكن آخر إصدار له هو [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0) في 25 فبراير 2025، وآخر دفع للشيفرة كان في 27 مايو 2025. المشروع الذي لا يصدر إصدارات جديدة لا يتلقى إصلاحات من مطوريه. اعتبر GPT4All قد يكون متوقفاً عن الصيانة، واختر Jan أو Ollama للجهاز الذي ستواصل استخدامه.',
           },
           {
             q: 'هل يعمل الذكاء الاصطناعي المحلي على Mac بمعالج Intel وذاكرة 8 GB؟',
-            a: 'نعم، لكن على CPU فقط. تذكر [متطلبات Ollama الرسمية لنظام macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) نظام macOS Sonoma (14) أو أحدث، على شرائح Apple من سلسلة M (CPU وGPU) أو x86 (CPU فقط)، لذا لا يستطيع جهاز Mac بمعالج Intel عالق على macOS 13 أو أقدم تشغيل تطبيق Ollama الحالي. يوفّر [Jan](https://jan.ai) نسخة macOS شاملة (universal)، ويمكن تجميع [llama.cpp](https://github.com/ggml-org/llama.cpp) على أي Mac بمعالج Intel. توقّع سرعات أقرب إلى صفوف لابتوبات Intel في جدول المعايير لا إلى صفوف Apple M1، لذا التزم بنماذج من 1.7B إلى 3.8B مثل SmolLM 2 1.7B Q4_K_M أو Phi-4 Mini Q4_K_M.',
+            a:
+              'نعم، يعمل Ollama على CPU فقط. تذكر [متطلبات macOS](https://github.com/ollama/ollama/blob/main/docs/macos.mdx) شرائح Apple من سلسلة M أو x86 (CPU فقط) مع macOS Sonoma (14) أو أحدث. ولم يعد Jan يدعم أجهزة Mac بمعالج Intel. ويمكن أيضاً بناء llama.cpp على Mac. لم تختبر PromptQuorum السرعة على Mac بمعالج Intel.',
           },
           {
-            q: 'هل يستطيع لابتوب قديم بمعالج Core i3 أو Celeron أو Pentium تشغيل الذكاء الاصطناعي المحلي؟',
-            a: 'أحياناً. العامل الحاسم هو مجموعة تعليمات المعالج لا اسم العلامة: معالجات Intel Core i3 منذ 2013 (Haswell) تدعم AVX2، بينما الجيل الأول من Core i3 وطرازات Ivy Bridge مثل i3-3110M ومعالجات Celeron / Pentium من سلسلة N المبنية على Atom (Gemini Lake وJasper Lake مثل N6000) لا تدعمه. تحقق من الطراز الدقيق على Intel ARK قبل التثبيت. مع AVX2 و8 GB RAM يكون SmolLM 2 1.7B Q4_K_M أو Llama 3.2 1B Q4_K_M هو السقف الواقعي. بدون AVX2 يعمل llama.cpp لكن بسرعة لا تصلح للدردشة في الغالب.',
+            q: 'أي إعداد في Ollama يغيّر طول السياق؟',
+            a:
+              'اضبط `OLLAMA_CONTEXT_LENGTH` عند تشغيل الخادم، مثل `OLLAMA_CONTEXT_LENGTH=1024 ollama serve` (راجع [الأسئلة الشائعة لـOllama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)). وتتضمن إعدادات تطبيق Ollama منزلقاً لطول السياق. وعلى الأجهزة ذات VRAM أقل من 24 GiB تكون القيمة الافتراضية 4k رمز.',
           },
           {
-            q: 'هل يمكن استخدام Raspberry Pi للذكاء الاصطناعي المحلي؟',
-            a: 'Raspberry Pi 5 بـ8 GB RAM تُشغّل Llama 3.2 1B Q4 بـ4-7 رمز/ثانية — قابل للاستخدام لكن بطيء. Pi 4 بـ4 GB تصل إلى نحو 2 رمز/ثانية مع TinyLlama 1B. للاستخدام الفعلي في الدردشة، لابتوب x86 بـ8 GB أو MacBook Air M1 أسرع وأرخص مستعملاً وأسهل في الإعداد. Pi تُفيد فقط لأحمال عمل embedded أو edge أو التي تعمل بشكل دائم.',
+            q: 'ما النماذج الصغيرة التي تعمل على جهاز 8 GB بدون GPU؟',
+            a:
+              'بحسب أحجام الملفات في [مكتبة Ollama](https://ollama.com/library): Llama 3.2 1B (1.3 GB)، وLlama 3.2 3B (2.0 GB)، وGranite 4.1 3B (2.1 GB)، وPhi-4 Mini (2.5 GB)، وMinistral 3 3B (3.0 GB)، وQwen3.5 4B (من 3.3 GB). أما Gemma 4 E2B بحجم 4.6 GB فهامشه ضيق. لم تختبر PromptQuorum على عتاد 8 GB بـCPU فقط، فجرّب نموذجاً واحداً وقِس الأداء بنفسك.',
           },
-          { q: 'ما متغيرات بيئة Ollama التي تضبط طول السياق وعدد الخيوط؟', a: 'يُضبط طول السياق بالمتغير `OLLAMA_CONTEXT_LENGTH`، مثل `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`، كما في [الأسئلة الشائعة لـOllama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx). لا توثّق تلك الأسئلة أي متغير باسم `OLLAMA_NUM_CTX` أو `OLLAMA_NUM_THREAD`. اضبط عدد الخيوط لكل جلسة بالأمر `/set parameter num_thread 4` داخل `ollama run`، أو بالقيمة `"num_thread": 4` في خيارات الـAPI.' },
-          { q: 'ما النماذج الصغيرة الأحدث التي تعمل على حاسوب 8 GB بدون GPU؟', a: 'من حيث حجم الملف، تتسع Qwen3.5 0.8B/2B/4B (1.2/2.7/3.3 GB) وGranite 4.1 3B (2.1 GB) وMinistral 3 3B (3.0 GB) مع نظام التشغيل، وفق الأحجام في [مكتبة Ollama](https://ollama.com/library). حجم Gemma 4 E2B هو 4.6 GB وهو ضيق. لم تختبر PromptQuorum هذه النماذج على عتاد 8 GB بدون GPU، لذا ابدأ بـPhi-4 Mini وقارن.' },
+          {
+            q:
+              'هل يمكن استخدام الذكاء الاصطناعي المحلي على Chromebook أو Raspberry Pi؟',
+            a:
+              'يمكن من حيث المبدأ لأجهزة Chromebook التي تدعم [بيئة تطوير Linux](https://support.google.com/chromebook/answer/9145439) من Google تشغيل أدوات Linux، لكن PromptQuorum لم تختبر الذكاء الاصطناعي المحلي على Chromebook. وبخصوص Raspberry Pi، راجع [تطبيقات الذكاء الاصطناعي المحلي لجهاز Raspberry Pi](/ar/power-local-llm/best-local-ai-apps-for-raspberry-pi).',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'قراءة ذات صلة',
         items: [
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Windows](/ar/power-local-llm/best-local-ai-apps-for-windows) — تطبيقات تُختار بحسب الاستخدام على أجهزة Windows.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Linux](/ar/power-local-llm/best-local-ai-apps-for-linux) — كيفية تثبيت كل تطبيق على سطح مكتب Linux.',
+          '[أفضل تطبيقات الذكاء الاصطناعي المحلي لجهاز Raspberry Pi](/ar/power-local-llm/best-local-ai-apps-for-raspberry-pi) — إذا كان الجهاز الضعيف حاسوباً أحادي اللوحة.',
+          '[تطبيقات الذكاء الاصطناعي المحلي دون تكلفة](/ar/power-local-llm/best-free-open-source-local-ai-apps) — تطبيقات تستخدمها دون دفع.',
+          '[نماذج LLM محلية تعمل على CPU فقط](/ar/local-llms/best-cpu-only-llm) — قائمة تركّز على النماذج للأجهزة بلا بطاقة رسوميات.',
           '[أبسط تطبيق ذكاء اصطناعي محلي لكل نظام تشغيل: توصيات Windows وMac وLinux](/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux) — كثير من مستخدمي الأجهزة الضعيفة على Windows قديم؛ هذا الدليل يختار تطبيقاً لكل نظام تشغيل.',
-          '[أفضل تطبيقات LLM المحلي لنظام Android في 2026](/ar/power-local-llm/best-local-llm-apps-android) — بديل طبيعي للمستخدمين ذوي الموارد المحدودة الذين لديهم هاتف Android حديث.',
+          '[أفضل تطبيقات LLM المحلي لنظام Android](/ar/power-local-llm/best-local-llm-apps-android) — بديل طبيعي للمستخدمين ذوي الموارد المحدودة الذين لديهم هاتف Android حديث.',
           '[استبدل Zapier بعملاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — أتمتة سير العمل العملية للمستخدمين ذوي الميزانية المحدودة على نفس الأجهزة.',
-          '[LM Studio مقابل Jan مقابل GPT4All: أيها يفوز في 2026](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة مباشرة إذا أردت أيضاً النظر في LM Studio.',
+          '[LM Studio مقابل Jan مقابل GPT4All: أيها يفوز](/ar/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — مقارنة مباشرة إذا أردت أيضاً النظر في LM Studio.',
           '[أفضل وحدات معالجة الرسومات الاقتصادية للنماذج اللغوية المحلية](/ar/local-llms/best-budget-gpus-local-llm) — عندما تكون مستعداً للخروج من منطقة CPU فقط.',
           '[دليل أجهزة النماذج اللغوية المحلية](/ar/local-llms/local-llm-hardware-guide) — دليل شامل للأجهزة يشمل RAM وCPU وGPU.',
           '[مركز Power Local LLM](/ar/power-local-llm) — المكتبة الكاملة من الأدلة.',
-          '[أفضل أجهزة الكمبيوتر المحمولة لتشغيل النماذج اللغوية المحلية: دليل الشراء 2026](/ar/power-local-llm/best-laptop-for-local-llm) -- البديل المحمول لإعداد سطح المكتب الكامل لتشغيل النماذج المحلية',
+          '[أفضل أجهزة الكمبيوتر المحمولة لتشغيل النماذج اللغوية المحلية: دليل الشراء](/ar/power-local-llm/best-laptop-for-local-llm) -- البديل المحمول لإعداد سطح المكتب الكامل لتشغيل النماذج المحلية',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': 'أفضل تطبيقات الذكاء الاصطناعي المحلي للأجهزة الضعيفة 2026 (8 GB RAM، بدون GPU)',
-      'description':
-        'مقارنة بين Ollama وJan وllama.cpp وGPT4All على أجهزة كمبيوتر محمولة بـ8 GB RAM ورسومات متكاملة. الرموز/ثانية من تقارير المجتمع وضغط الذاكرة والإعدادات الدقيقة.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-      'publisher': {
-        '@type': 'Organization',
-        'name': 'PromptQuorum',
-        'url': 'https://www.promptquorum.com',
-        'logo': { '@type': 'ImageObject', 'url': 'https://www.promptquorum.com/logo.svg' },
+      url:
+        'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-app-low-end-pc',
+      headline:
+        'أفضل ذكاء اصطناعي محلي للأجهزة الضعيفة: ⁨8 GB RAM⁩ وبدون ⁨GPU⁩ ⁨(2026)⁩',
+      description:
+        'تطبيقات ونماذج الذكاء الاصطناعي المحلي التي تعمل على جهاز بذاكرة 8 GB RAM وبدون GPU: Ollama وJan وllama.cpp وGPT4All وllamafile، مع أحجام الملفات وطرق التثبيت وإعدادات CPU وفق وثائق المطورين.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
       },
-      'proficiencyLevel': 'Beginner',
-      'about': [
-        { '@type': 'Thing', 'name': 'Ollama' },
-        { '@type': 'Thing', 'name': 'GPT4All' },
-        { '@type': 'Thing', 'name': 'Jan (تطبيق الذكاء الاصطناعي المحلي)' },
-        { '@type': 'Thing', 'name': 'llama.cpp' },
-        { '@type': 'Thing', 'name': 'Phi-4 Mini' },
-        { '@type': 'Thing', 'name': 'LLM محلي على جهاز ضعيف' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://www.promptquorum.com/logo.svg',
+        },
+      },
+      proficiencyLevel: 'Beginner',
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'Ollama',
+        },
+        {
+          '@type': 'Thing',
+          name: 'GPT4All',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Jan (تطبيق الذكاء الاصطناعي المحلي)',
+        },
+        {
+          '@type': 'Thing',
+          name: 'llama.cpp',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Phi-4 Mini',
+        },
+        {
+          '@type': 'Thing',
+          name: 'LLM محلي على جهاز ضعيف',
+        },
       ],
-      'speakable': {
+      speakable: {
         '@type': 'SpeakableSpecification',
-        'cssSelector': ['.article-intro', '.key-takeaways'],
+        cssSelector: ['.article-intro', '.key-takeaways'],
       },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': 'أفضل تطبيقات الذكاء الاصطناعي المحلي لأجهزة اللابتوب بـ8 GB RAM بدون GPU في 2026',
-      'numberOfItems': 4,
-      'itemListElement': [
+      name: 'تطبيقات الذكاء الاصطناعي المحلي لأجهزة 8 GB RAM بدون GPU',
+      numberOfItems: 5,
+      itemListElement: [
         {
           '@type': 'ListItem',
-          'position': 1,
-          'name': 'Ollama',
-          'description':
-            'وقت تشغيل CPU الأخف؛ الحد الأدنى 8 GB RAM لنماذج 3B؛ يتزاوج بشكل أفضل مع Phi-4 Mini Q4_K_M بـ4-14 رمز في الثانية على 8 GB بـCPU فقط.',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'تطبيق للطرفية وسطح المكتب على Windows وmacOS وLinux. بلا حد أدنى ثابت للذاكرة. يعمل على CPU. ترخيص MIT.',
         },
         {
           '@type': 'ListItem',
-          'position': 2,
-          'name': 'Jan',
-          'description':
-            'واجهة رسومية مفتوحة المصدر (Apache 2.0)؛ الحد الأدنى 8 GB RAM لنماذج 3B؛ يتزاوج بشكل أفضل مع Gemma 4 E2B Q4_K_M بـ3-11 رمز في الثانية؛ أخف واجهة رسومية على Apple Silicon بـ8 GB.',
+          position: 2,
+          name: 'Jan',
+          description:
+            'تطبيق سطح مكتب مفتوح المصدر. حد أدنى 8 GB RAM على Windows. يحتاج CPU يدعم AVX2. يصنّف كل نموذج إلى Fits أو May be slow أو Won\'t fit.',
         },
         {
           '@type': 'ListItem',
-          'position': 3,
-          'name': 'llama.cpp',
-          'description':
-            'سرعة bare-metal إذا جمّعت؛ الحد الأدنى 4 GB RAM؛ يتزاوج بشكل أفضل مع SmolLM 2 1.7B Q4_K_M بـ5-18 رمز في الثانية؛ الأسرع على أجهزة متطابقة.',
+          position: 3,
+          name: 'llama.cpp',
+          description:
+            'محرك بسطر الأوامر مع ملفات تنفيذية جاهزة وبناء لـCPU. تعتمد الذاكرة المطلوبة على ملف النموذج. ترخيص MIT.',
         },
         {
           '@type': 'ListItem',
-          'position': 4,
-          'name': 'GPT4All',
-          'description':
-            'مثبّت بنقرة واحدة وبدون صلاحيات admin؛ يتزاوج بشكل أفضل مع Llama 3.2 1B Q4_0 بـ3-10 رمز في الثانية؛ آخر إصدار v3.10.0 في فبراير 2025؛ لا تحديث منذ 27 مايو 2025.',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            'تطبيق سطح مكتب يذكر 8 GB RAM لنماذج 3B. آخر إصدار v3.10.0 (25 فبراير 2025)، وبلا تحديث منذ 27 مايو 2025، وقد يكون متوقفاً عن الصيانة.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description:
+            'بيئة تشغيل بملف واحد تعمل دون تثبيت على معظم معماريات CPU. على Windows لا تعمل إلا الملفات التنفيذية الأصغر من 4 GB.',
         },
       ],
     },
@@ -3431,262 +4827,548 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-16',
-    last_full_refresh: '2026-12-12',
-    next_refresh_due: '2027-06-12',
+    dateModified: '2026-12-26',
+    last_full_refresh: '2026-12-26',
+    next_refresh_due: '2027-06-26',
     theme: 'Easiest Desktop Apps',
-    title: '저사양 PC를 위한 최고의 로컬 AI 앱 2026 (8 GB RAM, GPU 없음)',
-    seoTitle: '저사양 PC 로컬 AI 앱: 8 GB, GPU 없음 2026',
+    title: '저사양 PC용 로컬 AI: 8 GB RAM과 GPU 없이 쓰는 앱과 모델 (2026)',
+    seoTitle: '저사양 PC 로컬 AI: 8 GB RAM, GPU 없음 (2026)',
     metaDescription:
-      'Ollama, Jan, llama.cpp, GPT4All을 8 GB RAM·GPU 없는 PC에서 비교합니다. 커뮤니티 보고 토큰/초, 앱별 추천 모델, CPU 속도 설정을 정리했습니다.',
+      '저사양 PC에서 로컬 AI를 쓰는 방법입니다. 8 GB RAM에 맞는 앱과 모델, GPU 없이 실행하는 법, 파일 크기와 CPU 설정을 공식 문서 기준으로 정리했습니다.',
     twitterDescription:
-      'GPU 없는 8 GB RAM 노트북에서 작동하는 로컬 AI 앱 4종 비교. 커뮤니티 보고 토큰/초, 정확한 설정, 솔직한 평가.',
-    current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'SmolLM 2 1.7B', 'Llama 3.2 1B', 'Qwen3 1.7B', 'Qwen3.5 4B', 'Granite 4.1 3B', 'Ministral 3 3B'],
-    current_hardware_mentioned: ['Intel UHD 620', 'Intel Iris Xe', 'AMD Ryzen 5 5500U', 'Apple M1 8GB', 'Intel Core i5-8250U'],
-    audience: '전용 GPU 없이 8 GB RAM만 있는 4~7년 된 노트북 사용자로 처음 로컬 AI 앱을 선택하는 분들.',
-    readTime: '11분 분량',
+      '8 GB RAM, GPU 없는 PC에서 로컬 AI를 돌리는 방법. 실행되는 앱, 들어가는 모델, 도움이 되는 설정을 제작사 공식 문서로 확인했습니다.',
+    current_models_mentioned: [
+      'Phi-4 Mini',
+      'Llama 3.2 3B',
+      'Llama 3.2 1B',
+      'SmolLM 2 1.7B',
+      'Qwen3.5 4B',
+      'Granite 4.1 3B',
+      'Ministral 3 3B',
+      'Gemma 4 E2B',
+    ],
+    current_hardware_mentioned: [
+      '8 GB RAM, 외장 GPU 없음',
+      'AVX2 지원 CPU(Intel Haswell 이후, AMD Excavator 이후)',
+      'Intel Mac(x86, macOS 14 이상)',
+      'Apple 실리콘 Mac(M1 이후)',
+    ],
+    audience: '8 GB RAM에 외장 그래픽카드가 없는 오래된 PC나 보급형 노트북으로 첫 로컬 AI 앱을 고르는 사람.',
+    readTime: '13분 읽기',
     educationalLevel: 'Beginner',
     primaryTerm: '저사양 PC 로컬 AI',
-    targetKeywords: ['로컬 ai 8gb ram', '저사양 pc 최적 로컬 llm', '로컬 ai gpu 없음', '로컬 llm cpu 전용 2026', '구형 노트북 로컬 ai'],
+    targetKeywords: ['저사양 pc 로컬 ai', '로컬 ai gpu 없이', '로컬 ai 8gb ram', '노트북 로컬 ai', '로컬 llm cpu'],
+    intro:
+      '다른 환경은 [Windows](/ko/power-local-llm/best-local-ai-apps-for-windows), [Linux](/ko/power-local-llm/best-local-ai-apps-for-linux), [Raspberry Pi](/ko/power-local-llm/best-local-ai-apps-for-raspberry-pi)용 로컬 AI 앱 목록과 [비용 없이 쓸 수 있는 앱](/ko/power-local-llm/best-free-open-source-local-ai-apps) 목록을 참고하세요.',
     leadAnswerBlock:
-      '**GPU 없이 8 GB RAM만 있는 노트북에서도 잘 작동하는 앱이 네 가지 있습니다: Ollama, Jan, llama.cpp, GPT4All. Phi-4 Mini Q4 (균형), SmolLM 2 1.7B Q4 (속도), Llama 3.2 1B Q4_0 (가장 부드러운 GUI 경험) 중 하나와 조합하고 작업 세트를 6 GB 이하로 유지하십시오. 유지 관리되는 GUI가 필요하다면 Jan을 선택하십시오.** **경고: GPT4All은 2025년 5월 27일 이후 업데이트가 없으며(마지막 릴리스는 2025년 2월 25일 v3.10.0) 유지 관리가 중단되었을 수 있습니다 — 의존하기 전에 확인하십시오.**',
+      '**8 GB RAM에 GPU가 없다면 클릭으로 쓰는 Jan이나 터미널용 Ollama를 설치하고, 약 3B(30억) 파라미터 이하의 모델을 고르세요. [GPT4All](https://github.com/nomic-ai/gpt4all)은 2025년 5월 27일 이후 업데이트가 없어 관리가 중단되었을 수 있으니 사용 전에 확인하세요.**',
     quickAnswerTop: {
       ko: {
-        question: '8 GB RAM, GPU 없는 노트북에서 가장 잘 작동하는 로컬 AI 앱은 무엇인가요?',
+        question: '8 GB RAM, GPU 없이 돌아가는 로컬 AI는?',
         answer:
-          '터미널에 익숙하다면 Ollama를 선택하세요 — 가장 가벼운 런타임이며 Phi-4 Mini Q4와 궁합이 좋아 구형 Intel CPU에서 4~8 토큰/초, Ryzen 5000/Intel 12세대 하드웨어에서 8~14 토큰/초가 나옵니다. 명령줄 없이 깔끔한 GUI를 원한다면 Jan을 선택하십시오 — Apache 2.0 라이선스이며 릴리스가 활발하고, 터미널이 필요 없는 최선의 선택입니다. GPT4All은 아직 우위를 유지하는 한 경우, 즉 관리자 권한이 없는 잠긴 업무용 노트북일 때만 선택하십시오 — 마지막 릴리스는 2025년 2월 v3.10.0이며 마지막 코드 업데이트는 2025년 5월 27일입니다.',
+          'Jan과 Ollama는 둘 다 CPU만으로 실행됩니다. Jan은 클릭으로 쓰는 앱이며 Windows 최소 사양으로 8 GB RAM을 제시하고, Ollama는 터미널에서 쓰며 고정된 최소 사양이 없습니다. 모델은 약 3B(30억) 파라미터 이하로 고르세요. 예를 들어 Llama 3.2 3B는 2.0 GB입니다.',
         bullets: [
-          'Ollama — 가장 가벼운 CPU 런타임, 터미널 기반, Phi-4 Mini와 최고 궁합',
-          'Jan — 완전한 GUI, 오픈소스 (Apache 2.0), Apple Silicon 네이티브, 8 GB Mac에서 가장 가벼운 앱',
-          'llama.cpp — 베어메탈 속도, 명령줄 도구, SmolLM 2 / Gemma 4 E2B와 최고 궁합',
-          'GPT4All — 관리자 권한 없는 설치가 가능하지만 2025년 5월 27일 이후 업데이트 없음(유지 관리 중단 가능성)',
-          '네 앱 모두 무료이며 설치 후 오프라인 작동, 표준 GGUF 모델 파일 로드 가능',
+          'Jan: 데스크톱 앱, Windows 최소 8 GB RAM, AVX2 지원 CPU 필요',
+          'Ollama: 터미널과 데스크톱 앱, 고정된 RAM 최소 사양 없음, MIT 라이선스',
+          'llama.cpp와 llamafile: CPU에서 실행되는 명령줄 선택지',
+          'GPT4All: 2025년 5월 27일 이후 업데이트 없음, 관리 중단 가능성',
+          '모델 파일: Llama 3.2 1B는 1.3 GB, Llama 3.2 3B는 2.0 GB, Phi-4 Mini는 2.5 GB',
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-26',
       },
     },
     toc: [
-      { label: '핵심 요점', anchor: '#key-takeaways' },
-      { label: '비교 표', anchor: '#comparison-table' },
-      { label: '어떤 앱을 선택해야 하나요?', anchor: '#which-one' },
-      { label: '토큰/초 벤치마크 (전용 GPU 없음, 8 GB RAM)', anchor: '#cpu-benchmarks' },
-      { label: '메모리 압박과 열 제한', anchor: '#memory-thermals' },
-      { label: '8 GB RAM에서 앱별 최적 모델', anchor: '#best-models' },
-      { label: '8 GB에 맞는 최신 소형 모델', anchor: '#newer-small-models' },
-      { label: '속도 향상 설정', anchor: '#settings' },
-      { label: '내장 그래픽: 활용할 가치가 있나요?', anchor: '#igpu' },
-      { label: '흔한 실수', anchor: '#mistakes' },
-      { label: 'FAQ', anchor: '#faq' },
-      { label: '관련 읽기', anchor: '#related-reading' },
+      {
+        label: '핵심 요점',
+        anchor: '#key-takeaways',
+      },
+      {
+        label: '8 GB RAM PC에서 실행되는 것',
+        anchor: '#8gb-ram',
+      },
+      {
+        label: 'GPU 없이 로컬 AI를 실행하는 방법',
+        anchor: '#no-gpu',
+      },
+      {
+        label: '8 GB RAM, GPU 없이 쓰는 앱 비교',
+        anchor: '#comparison-table',
+      },
+      {
+        label: '내 PC에 맞는 앱 고르기',
+        anchor: '#which-one',
+      },
+      {
+        label: '8 GB RAM에 들어가는 모델과 파일 크기',
+        anchor: '#best-models',
+      },
+      {
+        label: '저사양 PC에 도움이 되는 설정',
+        anchor: '#settings',
+      },
+      {
+        label: '내장 그래픽: 먼저 확인하고 의지하기',
+        anchor: '#igpu',
+      },
+      {
+        label: '8 GB RAM, GPU 없는 PC의 흔한 실수',
+        anchor: '#mistakes',
+      },
+      {
+        label: 'FAQ',
+        anchor: '#faq',
+      },
+      {
+        label: '관련 읽기',
+        anchor: '#related-reading',
+      },
     ],
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Ollama** — 2026년 가장 가벼운 CPU 런타임, 최고의 앱+모델 조합: Ollama + Phi-4 Mini Q4로 8 GB CPU 전용에서 4~14 토큰/초.',
-          '**Jan** — 완전한 GUI, Apache 2.0 오픈소스, Apple Silicon 네이티브, 8 GB MacBook Air 또는 Mac mini M1에서 가장 가벼운 GUI 앱.',
-          '**llama.cpp** — 동일 하드웨어에서 가장 높은 토큰/초 (Ollama보다 5~15%, GPT4All보다 15~25% 높음), 미리 빌드된 바이너리도 제공합니다(최고 속도를 원하면 직접 빌드).',
-          '**GPT4All** — 여전히 관리자 권한 없는 설치를 지원하는 네 앱 중 유일한 GUI 앱이지만, 2025년 5월 27일 이후 업데이트가 없고(마지막 릴리스는 2025년 2월 25일 v3.10.0) 유지 관리가 중단되었을 수 있으므로 첫 번째 선택이 아니라 대안으로 다루십시오.',
-          '**8 GB / GPU 없음 최적 모델:** 균형을 위한 Phi-4 Mini 3.8B Q4_K_M, 최고 속도를 위한 SmolLM 2 1.7B Q4, 가장 부드러운 채팅 경험을 위한 Llama 3.2 1B Q4_0.',
-          '**CPU 동일 조건 속도 순위:** llama.cpp > Ollama > Jan > GPT4All. 차이는 15~25%이며, 2~3배가 아닙니다.',
-          '**8 GB RAM에서 7B+ 모델 실행 금지** — 컨텍스트 창 압박과 OS 자체가 스왑을 유발해 처리량이 5~10배 떨어집니다.',
+          '**8 GB RAM:** [Jan](https://docs.jan.ai/desktop/install/windows)은 Windows 최소 사양으로 8 GB RAM을 제시하고, [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 3B 모델에 8 GB를 제시합니다. [Ollama](https://ollama.com)와 llama.cpp는 고정된 최소 사양을 밝히지 않으므로, 고른 모델 파일이 한계를 정합니다.',
+          '**GPU 없음:** Ollama, Jan, llama.cpp, GPT4All, llamafile은 모두 CPU에서 실행할 수 있습니다. Jan은 Windows에서 AVX2를 지원하는 CPU가 필요합니다.',
+          '**Jan이나 Ollama로 시작하세요.** Jan은 클릭으로 쓰는 앱입니다. Ollama는 터미널용으로 Windows, macOS, Linux에서 실행되며 기본 설정에서는 관리자 권한 없이 설치됩니다.',
+          '**약 3B(30억) 파라미터 이하의 모델을 고르세요.** Ollama 라이브러리에서 Llama 3.2 3B는 2.0 GB, Granite 4.1 3B는 2.1 GB, Phi-4 Mini는 2.5 GB입니다.',
+          '**GPT4All은 2025년 5월 27일 이후 업데이트가 없습니다**(최신 릴리스는 2025년 2월 25일의 [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0)). 관리가 중단되었을 수 있으므로 예비 선택지로만 보세요.',
+          '**이 페이지에는 속도 수치가 없습니다.** PromptQuorum은 이 앱들을 8 GB 하드웨어에서 테스트하지 않았습니다. `ollama run <model> --verbose`나 llama.cpp의 `llama-bench`로 직접 측정하세요.',
+          '**파일이 RAM을 거의 채우는 모델은 피하세요.** Gemma 4 E4B는 Ollama 라이브러리에서 6.6 GB로, 8 GB PC에는 여유가 거의 남지 않습니다.',
+        ],
+      },
+      ram8gb: {
+        id: '8gb-ram',
+        title: '8 GB RAM PC에서 실행되는 것',
+        content:
+          '**8 GB RAM에서는 약 30억 파라미터 이하의 모델을 쓰고, 파일은 8 GB보다 한참 작게 유지하세요. 운영체제와 다른 프로그램도 메모리를 쓰기 때문입니다.** Ollama 라이브러리에는 모델별 파일 크기가 나와 있어 다운로드 전에 맞는지 확인할 수 있습니다.',
+        items: [
+          '**제작사의 설명:** [Jan](https://docs.jan.ai/desktop/install/windows)은 Windows 최소 사양으로 8 GB RAM(권장 16 GB)을 제시합니다. Mac에서는 [Jan 문서](https://docs.jan.ai/desktop/install/mac)에 따르면 8 GB로 최대 3B 모델이 보통 원활하게 실행됩니다. [GPT4All](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 16 GB, 3B 모델은 8 GB를 제시합니다. [GreenCube](https://greencube.app)는 8 GB 이상 RAM의 Windows에서 실행된다고 밝힙니다. Ollama와 llama.cpp는 고정된 RAM 최소 사양을 밝히지 않습니다.',
+          '**약 3B 파라미터 이하로 시작하세요.** Ollama 라이브러리에서 Llama 3.2 3B는 2.0 GB, Granite 4.1 3B는 2.1 GB, Phi-4 Mini(3.8B)는 2.5 GB입니다. 다른 모델은 아래 표에 있습니다.',
+          '**파일 크기는 메모리의 일부일 뿐입니다.** [Ollama 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)에 따르면 컨텍스트가 길어지면 모델에 필요한 메모리가 늘어납니다. VRAM이 24 GiB 미만인 기기, 즉 이 가이드의 모든 PC에서 기본 컨텍스트는 4k 토큰입니다.',
+          '**다운로드 전에 맞는지 확인하세요.** [Jan의 모델 허브](https://docs.jan.ai/desktop/manage-models)는 각 모델을 내 하드웨어 기준으로 "Fits", "May be slow", "Won\'t fit"으로 표시합니다.',
+          '**불러온 뒤에도 확인하세요.** Ollama에서는 `ollama ps`가 불러온 모델과 사용 중인 프로세서, 컨텍스트 길이를 보여 줍니다.',
+          '**더 큰 모델은 시험 삼아 써 보는 수준입니다.** 파일 크기로 Granite 4.1 8B는 5.3 GB, Ministral 3 8B는 6.0 GB, Gemma 4 E4B는 6.6 GB입니다(Ollama 라이브러리). 운영체제와 컨텍스트를 더하기 전에 8 GB PC의 대부분을 차지합니다. PromptQuorum은 8 GB 하드웨어에서 테스트하지 않았습니다.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'PromptQuorum은 이 앱들을 8 GB 하드웨어에서 테스트하지 않았으므로 이 페이지에는 초당 토큰 수치가 없습니다. 내 PC를 측정하는 방법은 설정 섹션에 있습니다.',
+          },
+        ],
+      },
+      noGpu: {
+        id: 'no-gpu',
+        title: 'GPU 없이 로컬 AI를 실행하는 방법',
+        content:
+          '**이 가이드의 모든 앱은 CPU만으로 실행할 수 있으며 그래픽카드는 필요하지 않습니다.** 작은 모델을 고르고, 앱이 예상대로 CPU를 쓰는지 확인하면 됩니다.',
+        items: [
+          '**Ollama:** `ollama ps`가 사용 중인 프로세서를 보여 주며, [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)에 따르면 100% CPU는 모델이 전부 시스템 메모리에 올라갔다는 뜻입니다. Intel Mac에서는 [macOS 문서](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)대로 CPU만으로 실행됩니다.',
+          '**Jan:** [문서](https://docs.jan.ai/desktop/manage-models)에 따르면 llama.cpp 엔진이 GGUF 모델을 CPU 또는 GPU에서 로컬로 실행합니다. Windows에서는 AVX2를 지원하는 x64 CPU, 즉 Intel Haswell(2013년) 이후 또는 AMD Excavator(2015년) 이후가 필요합니다([Jan의 Windows 요구 사양](https://docs.jan.ai/desktop/install/windows)).',
+          '**llama.cpp:** [릴리스 페이지](https://github.com/ggml-org/llama.cpp/releases)에서 빌드된 바이너리를 내려받거나, [빌드 가이드](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)대로 `cmake -B build`와 `cmake --build build --config Release`로 CPU용으로 빌드합니다.',
+          '**llamafile:** [Mozilla의 llamafile](https://github.com/mozilla-ai/llamafile)은 모델과 실행 환경을 파일 하나로 묶은 것으로, 대부분의 운영체제와 CPU 아키텍처에서 설치 없이 실행됩니다. Windows에서는 4 GB 미만의 실행 파일만 동작합니다.',
+          '**GPT4All:** [시스템 요구 사양](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 최소 CPU로 Intel Core i3-2100, Pentium 7505, Celeron 6305, AMD FX-4100을 제시합니다.',
+          '**AVX2를 확인하세요.** [위키백과](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)에 따르면 Intel은 Haswell(2013년) 이후 칩에 AVX2를 탑재했지만 Celeron과 Pentium 모델은 Tiger Lake(2020년)부터입니다. 내 CPU의 정확한 모델명은 제조사 사양에서 확인하세요.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text:
+              '응답이 너무 느리면 다른 것을 바꾸기 전에 더 작은 모델로 바꿔 보세요. Llama 3.2 1B는 Ollama 라이브러리에서 1.3 GB입니다.',
+          },
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '8 GB RAM, GPU 없음 조건에서 Ollama, Jan, llama.cpp, GPT4All 비교',
-        content: '아래 수치는 llama.cpp 기본 벤치마크 스레드, Hugging Face 모델 카드, r/LocalLLaMA의 8 GB RAM 내장 그래픽 테스트 보고서에서 수집한 것입니다. GitHub 최신 릴리스: Ollama v0.40.22(2026년 12월 5일), Jan v0.8.8(2026년 10월 28일), GPT4All v3.10.0(2025년 2월 릴리스, 마지막 코드 업데이트 2025년 5월 27일).',
+        title: '8 GB RAM, GPU 없이 쓰는 앱 비교',
+        content:
+          '**CPU에서 실행되는 앱은 Ollama, Jan, llama.cpp, GPT4All, llamafile의 다섯 가지입니다.** 표는 속도 테스트가 아니라 각 제작사의 하드웨어 안내와 각 앱의 디렉터리 기록에 근거합니다. GitHub 최신 릴리스(2026년 12월 26일 확인): Ollama [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)(2026년 12월 24일), Jan [v0.8.8](https://github.com/janhq/jan/releases)(2026년 10월 28일), llama.cpp [v1.2.0](https://github.com/ggml-org/llama.cpp/releases)(2026년 12월 16일), GPT4All [v3.10.0](https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0)(2025년 2월 25일, 마지막 코드 푸시 2025년 5월 27일).',
         snippetBlocks: [
-          { type: 'one-sentence', text: '8 GB RAM, 전용 GPU 없는 PC에서 Ollama + Phi-4 Mini Q4_K_M 조합이 로컬 AI에 가장 적합합니다 — GUI 앱보다 빠른 생성 속도, 가장 낮은 발열, 가장 큰 모델 라이브러리.' },
-          { type: 'plain-terms', text: '저사양 8 GB RAM PC: Ollama를 설치하고 `ollama pull phi4-mini`와 `ollama run phi4-mini`를 실행하세요. CPU에 따라 4~14 토큰/초가 나옵니다. 터미널 없는 대안은 Jan을 일반 앱처럼 설치하고 8 GB에 맞는 모델로 필터링하세요.' },
+          {
+            type: 'one-sentence',
+            text:
+              '8 GB RAM에 GPU가 없다면 Jan(클릭으로 사용)과 Ollama(터미널)가 시작하기 좋은 두 앱이며, 약 3B 파라미터 이하의 모델과 함께 쓰세요.',
+          },
+          {
+            type: 'plain-terms',
+            text:
+              'Jan이나 Ollama를 설치하고 Llama 3.2 3B(Ollama 라이브러리에서 2.0 GB) 같은 작은 모델을 내려받아 질문하면 됩니다. Ollama에서는 `ollama run llama3.2:3b`입니다. Jan은 각 모델을 내 하드웨어 기준으로 "Fits", "May be slow", "Won\'t fit"으로 표시합니다.',
+          },
         ],
-        callouts: [{ type: 'note', text: 'Apple M1 8 GB는 통합 메모리 아키텍처 덕분에 모든 앱에서 x86 8 GB 노트북보다 일관되게 성능이 뛰어납니다.' }],
-        columns: ['앱', '최소 RAM', '최적 모델 (8 GB 한도)', '토큰/초 (dGPU 없음)', '발열', '평가'],
+        callouts: [
+          {
+            type: 'note',
+            text:
+              'Mac: Jan은 macOS 13.6 이상의 Apple 실리콘(M1 이후)이 필요하며 Intel Mac은 더 이상 지원하지 않습니다. macOS의 Ollama는 macOS 14(Sonoma) 이상이 필요하며 Apple M 시리즈 칩(GPU 지원) 또는 x86 Mac(CPU만)에서 실행됩니다.',
+          },
+        ],
+        columns: ['앱', '사용 방식', '하드웨어(제작사 문서)', '라이선스', '평가'],
         rows: [
-          { '앱': '[Ollama](https://ollama.com)', '최소 RAM': '6 GB', '최적 모델 (8 GB 한도)': 'Phi-4 Mini Q4_K_M', '토큰/초 (dGPU 없음)': '4~14 토큰/초', '발열': '낮음', '평가': '최고 균형 — 1순위 선택' },
-          { '앱': '[Jan](https://jan.ai)', '최소 RAM': '8 GB (3B)', '최적 모델 (8 GB 한도)': 'Phi-4 Mini Q4_K_M', '토큰/초 (dGPU 없음)': '3~11 토큰/초', '발열': '보통', '평가': '최고의 GUI — 터미널 없는 선택' },
-          { '앱': '[llama.cpp](https://github.com/ggml-org/llama.cpp)', '최소 RAM': '4 GB', '최적 모델 (8 GB 한도)': 'SmolLM 2 1.7B Q4_K_M', '토큰/초 (dGPU 없음)': '5~18 토큰/초', '발열': '낮음', '평가': '빌드하면 가장 빠름' },
-          { '앱': '[GPT4All](https://nomic.ai/gpt4all)', '최소 RAM': '8 GB (3B 모델)', '최적 모델 (8 GB 한도)': 'Llama 3.2 1B Q4_0', '토큰/초 (dGPU 없음)': '3~10 토큰/초', '발열': '낮음', '평가': '대안 — 2025년 5월 이후 업데이트 없음' },
+          {
+            '앱': '[Ollama](https://ollama.com)',
+            '사용 방식': '터미널과 데스크톱 앱',
+            '하드웨어(제작사 문서)': 'Windows 10 22H2 이상, macOS 14 이상',
+            '라이선스': 'MIT',
+            '평가': '터미널이 괜찮다면 1순위',
+          },
+          {
+            '앱': '[Jan](https://jan.ai)',
+            '사용 방식': '데스크톱 앱',
+            '하드웨어(제작사 문서)': '최소 8 GB RAM, AVX2 지원 CPU',
+            '라이선스': 'Apache 2.0(파생 버전)',
+            '평가': '터미널이 싫다면 1순위',
+          },
+          {
+            '앱': '[llama.cpp](https://github.com/ggml-org/llama.cpp)',
+            '사용 방식': '명령줄',
+            '하드웨어(제작사 문서)': 'CPU용 빌드, RAM은 모델에 따라',
+            '라이선스': 'MIT',
+            '평가': '자유도는 높지만 수작업이 많음',
+          },
+          {
+            '앱': '[GPT4All](https://nomic.ai/gpt4all)',
+            '사용 방식': '데스크톱 앱',
+            '하드웨어(제작사 문서)': '3B 모델에 8 GB RAM',
+            '라이선스': 'MIT',
+            '평가': '예비용: 2025년 5월 27일 이후 업데이트 없음',
+          },
+          {
+            '앱': '[llamafile](https://github.com/mozilla-ai/llamafile)',
+            '사용 방식': '명령줄, 파일 하나',
+            '하드웨어(제작사 문서)': '설치 없이 실행',
+            '라이선스': 'Apache 2.0',
+            '평가': '휴대하기 쉬움, 명령줄 전용',
+          },
         ],
-        image: '/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg',
-        imageAlt: '저사양 PC 로컬 AI(8 GB RAM, GPU 없음): 4개 앱의 토큰/초 비교 차트',
-        imageCaption:
-          '8 GB RAM, GPU 없음 기준 토큰/초: llama.cpp 5~18 토큰/초(가장 빠름, 명령줄), Ollama 4~14 토큰/초(최고 균형), Jan 3~11 토큰/초(최고의 GUI, Apple Silicon 네이티브), GPT4All 3~10 토큰/초(2025년 5월 이후 업데이트 없음).',
       },
       whichOne: {
         id: 'which-one',
-        title: '어떤 앱을 선택해야 하나요?',
-        content: '**올바른 앱은 터미널 사용 여부, Windows 또는 Mac 사용 여부, CPU 세대에 따라 달라집니다.**',
-        rows: [
-          { '상황': 'Windows 10 노트북, 8 GB RAM, 터미널 경험 없음', '선택': 'Jan' },
-          { '상황': '최신 Ryzen / Intel 12세대, 8 GB, 터미널 가능', '선택': 'Ollama' },
-          { '상황': 'MacBook Air M1 / Mac mini M1 8 GB', '선택': 'Jan 또는 Ollama' },
-          { '상황': 'Linux 노트북, 최대 토큰/초 원함', '선택': 'llama.cpp' },
-          { '상황': '4 GB RAM 장치 (최소 요건 미달)', '선택': 'llama.cpp + Llama 3.2 1B Q4_0' },
-          { '상황': 'Intel Core i5-8250U / i7-7700U 구형 CPU', '선택': 'Ollama + SmolLM 2 1.7B' },
-          { '상황': 'macOS 14 이상의 Intel Mac (2015~2020년형)', '선택': 'Ollama (CPU 전용) + SmolLM 2 1.7B' },
-          { '상황': 'Linux 개발자 모드 Chromebook', '선택': 'llama.cpp + SmolLM 2' },
-          { '상황': '드라이버 설치 불가 업무용 노트북', '선택': 'GPT4All (관리자 권한 불필요)' },
-          { '상황': 'Windows PC, 8GB, 터미널 없음, 모델 선택 원치 않음, 한 번 결제 가능', '선택': 'GreenCube(유료, PromptQuorum 미테스트)' },
-        ],
+        title: '내 PC에 맞는 앱 고르기',
+        content: '**터미널을 쓸지 여부와 내 시스템에 따라 고르세요.** 기준은 다음과 같습니다.',
         columns: ['상황', '선택'],
-        callouts: [{ type: 'tip', text: '확신이 없다면 Ollama로 시작하세요. 모든 OS에서 작동하며 나중에 OpenAI 호환 API로 다른 도구와 통합할 수 있습니다.' }],
-      },
-      cpuBenchmarks: {
-        id: 'cpu-benchmarks',
-        title: '실제 저사양 하드웨어에서 각 앱은 얼마나 빠른가요?',
-        content: '**8 GB RAM, 전용 GPU 없는 일반적인 하드웨어에서의 토큰/초.**',
-        columns: ['하드웨어', '모델', 'Ollama', 'Jan', 'llama.cpp', 'GPT4All'],
         rows: [
-          { '하드웨어': 'Intel Core i5-8250U + UHD 620 (2018년 울트라북)', '모델': 'Phi-4 Mini Q4_K_M', 'Ollama': '4~6 토큰/초', 'Jan': '3~5 토큰/초', 'llama.cpp': '5~7 토큰/초', 'GPT4All': '3~5 토큰/초' },
-          { '하드웨어': 'AMD Ryzen 5 5500U + Vega 7 (2021년 저가형)', '모델': 'Phi-4 Mini Q4_K_M', 'Ollama': '8~11 토큰/초', 'Jan': '7~9 토큰/초', 'llama.cpp': '9~13 토큰/초', 'GPT4All': '6~9 토큰/초' },
-          { '하드웨어': 'Intel Core Ultra 5 125H + Arc iGPU (2024년 중급)', '모델': 'Gemma 4 E2B Q4_K_M', 'Ollama': '10~14 토큰/초', 'Jan': '9~12 토큰/초', 'llama.cpp': '12~18 토큰/초', 'GPT4All': '8~11 토큰/초' },
-          { '하드웨어': 'Apple M1 8 GB (MacBook Air 2020)', '모델': 'Llama 3.2 1B Q5_K_M', 'Ollama': '28~40 토큰/초', 'Jan': '26~38 토큰/초', 'llama.cpp': '32~48 토큰/초', 'GPT4All': '20~30 토큰/초' },
-          { '하드웨어': 'Apple M1 8 GB', '모델': 'Phi-4 Mini Q4_K_M', 'Ollama': '12~18 토큰/초', 'Jan': '11~17 토큰/초', 'llama.cpp': '14~20 토큰/초', 'GPT4All': '9~14 토큰/초' },
-          { '하드웨어': 'Intel Core i5-8250U', '모델': 'SmolLM 2 1.7B Q4_K_M', 'Ollama': '10~14 토큰/초', 'Jan': '9~13 토큰/초', 'llama.cpp': '12~16 토큰/초', 'GPT4All': '8~12 토큰/초' },
+          {
+            '상황': 'Windows 노트북, 터미널은 쓰지 않음',
+            '선택': 'Jan',
+          },
+          {
+            '상황': '터미널이 괜찮음',
+            '선택': 'Ollama',
+          },
+          {
+            '상황': 'Apple 실리콘 Mac(M1 이후)',
+            '선택': 'Jan 또는 Ollama',
+          },
+          {
+            '상황': 'macOS 14 이상의 Intel Mac',
+            '선택': 'Ollama(CPU만)',
+          },
+          {
+            '상황': 'Linux에서 설정을 세밀하게 제어하고 싶음',
+            '선택': 'llama.cpp',
+          },
+          {
+            '상황': '관리자 권한이 없는 업무용 노트북',
+            '선택': 'Ollama(기본적으로 홈 폴더에 설치)',
+          },
+          {
+            '상황': '아무것도 설치할 수 없는 PC',
+            '선택': 'llamafile(파일 하나, 설치 불필요)',
+          },
+          {
+            '상황': 'Windows PC, 모델 선택 없이 일회성 구매를 원함',
+            '선택': 'GreenCube(유료, PromptQuorum 미테스트)',
+          },
         ],
-        callouts: [{ type: 'note', text: 'Apple Silicon이 이 표를 압도하는 이유는 통합 메모리 아키텍처 덕분에 GPU와 CPU가 동일한 RAM을 고대역폭으로 공유하기 때문입니다.' }],
-      },
-      memoryThermals: {
-        id: 'memory-thermals',
-        title: '8 GB RAM이 왜 빡빡하게 느껴지고 언제 스로틀링이 시작되나요?',
-        content: '**8 GB RAM에서 OS는 모델 로드 전에 2.5~3.5 GB를 차지하며, 모델과 KV 캐시에 4.5~5.5 GB가 남습니다.**',
-        items: [
-          '**작업 세트 대 시스템 RAM:** Phi-4 Mini Q4_K_M은 디스크에서 ≈ 2.5 GB이지만 2048 컨텍스트에서 RAM에서 ≈ 3.0~3.5 GB입니다. 컨텍스트를 1024로 낮추면 ≈ 400 MB를 절약할 수 있습니다.',
-          '**스왑으로 인한 사망:** 작업 세트가 물리적 RAM을 초과하면 토큰/초가 5~10배 떨어집니다.',
-          '**울트라북의 열 스로틀링:** 팬 없는 장치는 지속적 추론 3~5분 만에 CPU 주파수를 20~35% 낮춥니다.',
-          '**컨텍스트 길이는 메모리 세금:** 기본 컨텍스트 4096은 4B 모델에서 600~900 MB KV 캐시를 예약합니다. 실제로 긴 입력이 필요하지 않다면 1024로 낮추세요.',
-          '**배경 앱이 더 큰 영향:** Chrome 탭 20개는 1~2 GB, Slack은 400~600 MB를 차지합니다.',
+        callouts: [
+          {
+            type: 'tip',
+            text: '고민된다면 터미널을 쓸 수 있으면 Ollama, 아니면 Jan으로 시작하세요. 둘 다 CPU만으로 실행됩니다.',
+          },
         ],
-        callouts: [{ type: 'warning', text: '8 GB RAM에서는 Q2로도 7B 모델을 로드하지 마세요. 7B Q2는 2048 컨텍스트에서 ≈ 5.5 GB에 달해 8 GB 한도를 초과합니다.' }],
-        image: '/images/best-local-ai-app-low-end-pc-ram-budget-en.svg',
-        imageAlt: '저사양 PC 로컬 AI의 8 GB RAM 예산: Phi-4 Mini는 들어가고 7B Q4 모델은 스왑을 유발합니다',
-        imageCaption:
-          '8 GB RAM 예산 비교: Phi-4 Mini 3.8B Q4는 OS ~3 GB + 모델/KV 캐시 ~3.5 GB를 사용해 ~1.5 GB가 남지만, 7B Q4 모델은 총 ~9 GB가 필요해 8 GB 한도를 1 GB 초과하여 스왑을 유발하고 토큰/초를 5~10배 떨어뜨립니다.',
       },
       bestModels: {
         id: 'best-models',
-        title: '각 앱에서 어떤 모델과 양자화를 다운로드해야 하나요?',
-        content: '**8 GB RAM, 전용 GPU 없음에서는 Q4_K_M 이하의 4B 매개변수 이하로 유지하세요.**',
-        items: [
-          '**Ollama:** `ollama pull phi4-mini` (Phi-4 Mini 3.8B Q4_K_M, ≈ 2.5 GB). 최고 속도는 `ollama pull smollm2:1.7b` (≈ 1.8 GB).',
-          '**GPT4All:** 내장 모델 브라우저 → "Llama 3.2 1B Instruct Q4_0" (≈ 0.8 GB), RAM이 허용하면 "Phi-4 Mini Q4_K_M". 다만 카탈로그는 2025년 2월 v3.10.0 빌드 이후 갱신되지 않아 Gemma 4 E2B 같은 최신 모델은 포함되어 있지 않습니다.',
-          '**Jan:** 큐레이션된 카탈로그 → Apple Silicon에서 "Gemma 4 E2B Instruct Q4_K_M" (Ollama `gemma4:e2b` 기준 ≈ 4.6 GB, 8 GB에서는 빠듯하므로 다른 앱을 닫고 컨텍스트를 줄이세요), x86에서 "Phi-4 Mini Q4_K_M".',
-          '**llama.cpp:** Hugging Face에서 직접 GGUF 다운로드. `./llama-cli -m model.gguf -p "..." -c 1024 -t 4`로 실행.',
-          '**피할 것:** 어떤 양자화도 7B 모델, Q5_K_M 이상, 기본 모델 — 항상 `-instruct` 변형을 선택하세요.',
-        ],
-        callouts: [{ type: 'tip', text: 'Q4_K_M은 Q4_0과 다릅니다. 같은 크기에서 ≈ 5~10% 더 높은 품질을 제공합니다.' }],
-      },
-      newerModels: {
-        id: 'newer-small-models',
-        title: '8 GB RAM에 들어가는 최신 소형 모델은 무엇입니까?',
+        title: '8 GB RAM에 들어가는 모델과 파일 크기',
         content:
-          '**파일 크기로 보면 최신 소형 모델 몇 가지가 8 GB 예산에 들어가지만, PromptQuorum은 GPU 없는 8 GB 하드웨어에서 이 중 어느 것도 테스트하지 않았습니다.** 크기는 Ollama 라이브러리의 기본 태그 기준이며, 컨텍스트 1024에서 KV 캐시로 약 0.5~1 GB를 더해야 합니다.',
+          '**아래 크기는 Ollama 라이브러리에 표시된 다운로드 크기입니다. 컨텍스트 길이와 다른 프로그램을 위한 여유를 남기세요.** 양자화가 작을수록 파일도 작아집니다. Phi-4 Mini는 Q4_K_M에서 2.5 GB, Q8_0에서 4.1 GB, FP16에서 7.7 GB입니다.',
+        columns: ['모델', 'Ollama 태그', '파일 크기', '컨텍스트 길이'],
+        rows: [
+          {
+            '모델': 'Llama 3.2 1B',
+            'Ollama 태그': 'llama3.2:1b',
+            '파일 크기': '1.3 GB',
+            '컨텍스트 길이': '128K',
+          },
+          {
+            '모델': 'Llama 3.2 3B',
+            'Ollama 태그': 'llama3.2:3b',
+            '파일 크기': '2.0 GB',
+            '컨텍스트 길이': '128K',
+          },
+          {
+            '모델': 'Phi-4 Mini 3.8B',
+            'Ollama 태그': 'phi4-mini',
+            '파일 크기': '2.5 GB',
+            '컨텍스트 길이': '128K',
+          },
+          {
+            '모델': 'SmolLM2 1.7B (Q8_0)',
+            'Ollama 태그': 'smollm2:1.7b',
+            '파일 크기': '1.8 GB',
+            '컨텍스트 길이': '8K',
+          },
+          {
+            '모델': 'Qwen3.5 0.8B',
+            'Ollama 태그': 'qwen3.5:0.8b',
+            '파일 크기': '1.2 GB부터',
+            '컨텍스트 길이': '256K',
+          },
+          {
+            '모델': 'Qwen3.5 2B',
+            'Ollama 태그': 'qwen3.5:2b',
+            '파일 크기': '2.7 GB부터',
+            '컨텍스트 길이': '256K',
+          },
+          {
+            '모델': 'Qwen3.5 4B',
+            'Ollama 태그': 'qwen3.5:4b',
+            '파일 크기': '3.3 GB부터',
+            '컨텍스트 길이': '256K',
+          },
+          {
+            '모델': 'Granite 4.1 3B',
+            'Ollama 태그': 'granite4.1:3b',
+            '파일 크기': '2.1 GB',
+            '컨텍스트 길이': '128K',
+          },
+          {
+            '모델': 'Ministral 3 3B',
+            'Ollama 태그': 'ministral-3:3b',
+            '파일 크기': '3.0 GB',
+            '컨텍스트 길이': '256K',
+          },
+          {
+            '모델': 'Gemma 4 E2B',
+            'Ollama 태그': 'gemma4:e2b',
+            '파일 크기': '4.6 GB',
+            '컨텍스트 길이': '128K',
+          },
+        ],
         items: [
-          '**Qwen3.5 (Alibaba Qwen):** [`qwen3.5:0.8b`](https://ollama.com/library/qwen3.5)는 1.2 GB, `qwen3.5:2b`는 2.7 GB, `qwen3.5:4b`는 3.3 GB입니다. 세 모델 모두 텍스트·이미지 입력과 256K 컨텍스트 창이 표시되어 있으며, Hugging Face 모델 카드에는 Apache 2.0으로 적혀 있습니다. 8 GB에서는 컨텍스트를 1024로 유지하십시오.',
-          '**Granite 4.1 3B (IBM):** [`granite4.1:3b`](https://ollama.com/library/granite4.1)는 2.1 GB이며 컨텍스트 창은 128K입니다. Hugging Face 모델 카드에는 Apache 2.0으로 적혀 있습니다.',
-          '**Ministral 3 3B (Mistral AI):** [`ministral-3:3b`](https://ollama.com/library/ministral-3)는 3.0 GB이며 텍스트·이미지 입력과 256K 컨텍스트 창을 지원합니다. Hugging Face 모델 카드에는 Apache 2.0으로 적혀 있습니다.',
-          '**Gemma 4 E2B와 E4B (Google):** Ollama에서 [`gemma4:e2b`](https://ollama.com/library/gemma4)는 4.6 GB, `gemma4:e4b`는 6.6 GB입니다. E4B는 운영체제와 함께 8 GB 기기에 들어가지 않고, E2B도 간신히 들어갑니다.',
-          '**선택 방법:** Phi-4 Mini(2.5 GB)로 시작하십시오. 비슷한 크기의 더 새로운 모델을 원하면 Qwen3.5 4B(3.3 GB) 또는 Granite 4.1 3B(2.1 GB)를, 4 GB 기기에서는 Qwen3.5 0.8B(1.2 GB)를 시도해 보십시오. PromptQuorum은 이 모델들의 속도를 측정하지 않았습니다.',
+          '**Ollama:** `ollama pull llama3.2:3b` 다음에 `ollama run llama3.2:3b`를 실행하세요. `--verbose`를 붙이면 소요 시간이 표시됩니다.',
+          '**Jan:** 허브를 열어 "Fits" 표시를 확인하거나 Hugging Face 모델 ID나 링크를 붙여 넣으세요. GGUF 파일 가져오기도 지원합니다.',
+          '**llama.cpp:** GGUF 파일은 `-m`으로 지정하거나 `-hf <user>/<model>`로 Hugging Face에서 가져옵니다. 기본 양자화는 Q4_K_M입니다.',
+          '**SmolLM2 1.7B:** 기본 태그 `smollm2:1.7b`는 Q8_0 빌드로 1.8 GB이고, Q4_K_M 빌드인 `smollm2:1.7b-instruct-q4_K_M`은 1.1 GB입니다.',
+          '**라이선스:** Qwen3.5-4B, Granite 4.1 3B, Ministral 3 3B의 Hugging Face 모델 카드에는 Apache 2.0으로 표기되어 있습니다.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text:
+              'PromptQuorum은 이 모델들을 8 GB의 CPU 전용 하드웨어에서 테스트하지 않았고 속도도 측정하지 않았습니다. 크기는 2026년 12월 26일 기준 Ollama 라이브러리를 따랐습니다.',
+          },
         ],
       },
       settings: {
         id: 'settings',
-        title: '저사양 하드웨어에서 더 많은 토큰/초를 얻는 설정은?',
-        content: '**기본값은 16 GB RAM과 전용 GPU에 맞게 설정되어 있습니다. CPU 전용 8 GB에서는 컨텍스트 길이, 배치 크기, 스레드 수가 중요합니다.**',
+        title: '저사양 PC에 도움이 되는 설정',
+        content:
+          '**8 GB RAM에 GPU가 없다면 컨텍스트 길이와 스레드 수부터 살펴보세요.** 하나를 바꿀 때마다 내 PC에서 측정하세요.',
         items: [
-          '**컨텍스트 길이 — 가장 큰 단일 향상.** 기본값 4096에서 1024로 낮추세요. Ollama: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`. llama.cpp: `-c 1024`. 토큰/초 향상: 10~20%.',
-          '**스레드 수 — 물리적 코어로 설정.** llama.cpp: `-t 4`. Ollama: `/set parameter num_thread 4`.',
-          '**KV 캐시 양자화 — q8_0으로 설정.** llama.cpp: `--cache-type-k q8_0 --cache-type-v q8_0`. RAM 절약: 150~400 MB.',
-          '**스왑 취약 시스템에서는 mlock을 끈 채로 두세요.** llama.cpp에 `--mlock`을 넘기지 마세요. Windows 10/11 8 GB에서 일관되게 더 빠릅니다.',
-          '**AVX2 빌드 사용.** 직접 빌드 시 `-DGGML_AVX2=ON`. AVX-512 감지: `cat /proc/cpuinfo | grep avx512`.',
+          '**컨텍스트 길이.** VRAM이 24 GiB 미만인 PC에서 Ollama의 기본값은 4k 토큰입니다. `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`나 Ollama 앱 설정의 슬라이더로 줄일 수 있습니다. llama.cpp에서는 `-c 1024`를 쓰며, 기본값 0은 모델에서 가져옵니다.',
+          '**스레드 수.** llama.cpp는 CPU 스레드 수를 `-t`로 지정하며 기본값은 -1입니다. 물리 코어 수와 같은 값을 시도해 보고 결과를 비교하세요.',
+          '**KV 캐시 유형.** llama.cpp의 KV 캐시는 기본적으로 f16입니다. `-ctk q8_0 -ctv q8_0`으로 q8_0 유형으로 바꿀 수 있습니다.',
+          '**추측하지 말고 측정하세요.** `ollama run <model> --verbose`는 응답마다 소요 시간을 보여 주고, llama.cpp의 [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench)는 지정한 스레드 수에서의 초당 토큰 수를 보고합니다.',
+          '**CPU에서 실행되는지 확인하세요.** `ollama ps`는 불러온 모델이 CPU와 GPU에 어떻게 나뉘어 있는지 보여 줍니다.',
+          '**모델을 불러오기 전에 다른 프로그램을 닫으세요.** 브라우저와 채팅 앱은 모델이 쓸 수 있었을 메모리를 차지합니다.',
         ],
-        callouts: [{ type: 'tip', text: '다섯 가지 조정을 모두 적용하면 동일 모델, 동일 하드웨어에서 효과가 누적됩니다.' }],
+        callouts: [
+          {
+            type: 'tip',
+            text: '한 번에 한 가지 설정만 바꾸고 같은 프롬프트로 다시 실행하면 어떤 변경이 효과가 있었는지 알 수 있습니다.',
+          },
+        ],
       },
       igpu: {
         id: 'igpu',
-        title: '로컬 AI에 내장 그래픽을 사용할 가치가 있나요?',
-        content: '**8 GB RAM 대부분의 노트북에서 대답은 아니오입니다 — CPU에서 추론을 유지하세요.** 세 가지 예외:',
+        title: '내장 그래픽: 먼저 확인하고 의지하기',
+        content:
+          '**내장 그래픽은 선택 사항으로 보고, 앱이 실제로 쓰는지 확인한 다음, 쓰지 않으면 CPU 기준으로 생각하세요.** PromptQuorum은 내장 그래픽 오프로딩을 테스트하지 않았습니다.',
         items: [
-          '**Apple Silicon (M1/M2/M3/M4) — 항상 예.** Ollama, Jan, llama.cpp는 Mac에서 Metal 가속을 자동으로 사용합니다. M1 8 GB가 대부분의 Windows 8 GB 노트북보다 2~3배 빠른 이유입니다.',
-          '**Intel Arc iGPU (Meteor Lake / Arrow Lake) — 가끔.** `-DGGML_SYCL=ON`으로 빌드한 llama.cpp는 30~60% 빠릅니다.',
-          '**AMD Ryzen 7000/8000 iGPU — 실험적.** ROCm 지원이 2026년 불안정합니다.',
-          '**구형 Intel UHD / AMD Vega — 무시.** CPU보다 느립니다.',
+          '**Apple 실리콘:** [macOS 문서](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)에 따르면 Ollama는 Apple M 시리즈 칩의 CPU와 GPU를 지원합니다. Mac의 Jan은 Apple 실리콘(M1 이후)이 필요합니다.',
+          '**Intel Mac:** Ollama는 x86 Mac에서 CPU만 지원합니다.',
+          '**Windows와 Linux:** [Ollama의 GPU 페이지](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)는 NVIDIA 카드, ROCm을 통한 AMD 카드, Vulkan을 통한 기타 GPU를 다룹니다. GPU 사용을 기대하기 전에 그곳에서 내 칩을 찾아보세요.',
+          '**Jan:** [Windows 요구 사양](https://docs.jan.ai/desktop/install/windows)에는 NVIDIA, AMD, Intel Arc 카드용으로 VRAM 6 GB 이상이라는 GPU 항목과 CPU 쪽 AVX2가 나와 있습니다.',
+          '**확인 방법:** 모델을 불러오고 `ollama ps`의 프로세서 열을 읽고, 설정별로 측정한 소요 시간을 비교하세요.',
         ],
-        callouts: [{ type: 'tip', text: 'CPU 전용으로 10번, 내장 그래픽으로 10번 생성 후 토큰/초를 비교하세요.' }],
+        callouts: [
+          {
+            type: 'tip',
+            text: '내장 GPU는 시스템 RAM의 일부를 사용하므로 8 GB PC의 메모리 용량이 늘어나지 않습니다.',
+          },
+        ],
       },
       mistakes: {
         id: 'mistakes',
-        title: '흔한 실수',
-        content: '**8 GB / GPU 없는 시스템에서 성능을 망치는 다섯 가지 실수:**',
+        title: '8 GB RAM, GPU 없는 PC의 흔한 실수',
+        content: '**8 GB RAM에 GPU가 없는 PC에서 피해야 할 다섯 가지 실수와 대처법입니다.**',
         items: [
-          '**실수 1: "Q4가 디스크에 맞으니까" 7B 모델 로드.** 7B Q4는 RAM에서 ≈ 5.5~6.5 GB로 8 GB 한도를 초과합니다. 4B 이하로 유지하세요.',
-          '**실수 2: 컨텍스트 창을 4096으로 둠.** `OLLAMA_CONTEXT_LENGTH=1024` 또는 `-c 1024`로 설정하세요.',
-          '**실수 3: Chrome, Slack 열어둔 채 실행.** 추론 전에 불필요한 앱을 닫으세요.',
-          '**실수 4: "품질을 위해" Q8_0 선택.** 품질 차이는 인식 불가지만 RAM은 두 배 필요합니다. Q4_K_M을 유지하세요.',
-          '**실수 5: Raspberry Pi 4가 충분하다고 가정.** 1~3 토큰/초는 채팅에 사용할 수 없습니다.',
+          '**파일이 RAM을 거의 채우는 모델을 불러오기.** 파일은 실행 중인 모델에 필요한 메모리의 일부일 뿐입니다. **대처:** 파일 크기를 RAM과 비교하고 Jan의 "Fits" 표시를 확인하며 불러온 뒤 `ollama ps`를 보세요.',
+          '**컨텍스트 길이를 기본값으로 두기.** VRAM이 24 GiB 미만인 PC에서 Ollama는 4k 토큰으로 시작합니다. **대처:** 긴 입력이 필요 없다면 `OLLAMA_CONTEXT_LENGTH`(llama.cpp에서는 `-c`)로 줄이세요.',
+          '**많은 프로그램을 동시에 실행하기.** 브라우저 탭과 채팅 앱이 모델과 메모리를 두고 경쟁합니다. **대처:** 모델을 불러오기 전에 닫으세요.',
+          '**기본으로 Q8_0이나 FP16 내려받기.** Phi-4 Mini는 Q4_K_M에서 2.5 GB, Q8_0에서 4.1 GB입니다. **대처:** 작은 빌드로 시작하고 작업에 부족할 때만 올리세요.',
+          '**다른 PC의 속도 수치를 믿기.** CPU, 메모리, 모델이 모두 결과를 바꿉니다. PromptQuorum은 이 앱들을 8 GB 하드웨어에서 테스트하지 않았습니다. **대처:** `--verbose`나 `llama-bench`로 내 PC를 측정하세요.',
         ],
-        callouts: [{ type: 'tip', text: '모든 기본값은 16~32 GB RAM과 전용 GPU를 위한 것입니다. 이 가이드의 설정 섹션을 "저사양 사전 설정"으로 생각하고 첫 실행 전에 모든 조정을 적용하세요.' }],
       },
       faq: {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '4 GB RAM으로 로컬 AI를 실행할 수 있나요?', a: '네, 하지만 Llama 3.2 1B Q4_0 또는 SmolLM 2 360M처럼 2B 미만 모델만 가능합니다. GPT4All의 [시스템 요구 사항](https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-chat/system_requirements.md)은 최소 16 GB RAM(3B 모델은 8 GB)으로 적혀 있어 4 GB는 공식 지원 범위 미만입니다. llama.cpp는 2B 미만 모델이라면 4 GB에서 실행되지만 설치 프로그램 최소 요건이 없는 명령줄 바이너리로 배포됩니다.' },
-          { q: '구형 Intel CPU로 로컬 AI를 실행할 수 있나요?', a: 'AVX2를 지원하는 CPU라면 (Haswell, 2013년 이상) 2026년에도 작동합니다. Intel Core i5-8250U에서 Phi-4 Mini Q4가 4~6 토큰/초로 실행됩니다.' },
-          { q: '로컬 AI가 노트북을 손상시킬 수 있나요?', a: '아니요. 로컬 추론은 일반 사용자 프로세스입니다. 열 스로틀링이 발생해도 펌웨어가 자동으로 보호합니다.' },
-          { q: '내장 그래픽으로 충분한가요?', a: 'Apple Silicon (M1+)에서는 충분합니다. Intel Core Ultra에서는 SYCL 설정으로 30~60% 추가 속도 가능. 구형 Intel UHD에서는 CPU보다 느립니다.' },
-          { q: 'CPU 전용에서 가장 빠른 모델은 무엇인가요?', a: 'Llama 3.2 1B Q4_0과 SmolLM 2 1.7B Q4_K_M. Apple M1에서 25~50 토큰/초, 최신 Ryzen/Intel에서 12~25 토큰/초.' },
-          { q: 'RAM을 더 추가하는 것이 CPU 업그레이드보다 낫나요?', a: '8 GB에서 16 GB로 업그레이드하면 7B~8B 모델이 가능해집니다. 하나만 해야 한다면 RAM을 추가하세요.' },
-          { q: 'Chromebook에서 로컬 AI를 실행할 수 있나요?', a: 'Linux 개발자 모드 (Crostini)가 있으면 가능합니다. ARM Chromebook에서는 llama.cpp가 가장 안정적입니다.' },
-          { q: 'Windows 10이 2026년 로컬 AI에서 작동하나요?', a: '네. 네 앱 모두 Windows 10 22H2를 지원합니다. 일반 지원은 2025년 10월에 종료됐지만, Microsoft의 개인용 [확장 보안 업데이트](https://www.microsoft.com/en-us/windows/extended-security-updates)에 등록한 PC는 2027년 10월까지 보안 업데이트를 받습니다.' },
-          { q: '가장 저렴하게 로컬 AI를 잘 실행하는 노트북은?', a: '2021~2022년형 중고 ThinkPad T14 (16 GB RAM, Ryzen 5 5500U)는 350~450유로에 8~14 토큰/초. Apple M1 중고 MacBook Air도 좋은 선택입니다.' },
-          { q: '2026년에도 GPT4All을 설치해도 괜찮습니까?', a: '설치와 실행은 정상적으로 됩니다. 다만 최신 릴리스가 2025년 2월 25일 v3.10.0으로, 약 21개월간 새 빌드가 없으며 마지막 코드 업데이트는 2025년 5월 27일입니다. 실질적으로는 기본 카탈로그에 새로운 모델 아키텍처가 추가되지 않고 앱 자체의 보안 패치도 제공되지 않는다는 뜻이며, 이는 개인용 기기보다 업무용 기기에서 더 큰 부담이 됩니다. 유지 관리가 중단되었을 수 있는 앱으로 간주하고, 남아 있는 한 가지 장점이 해당될 때만 사용하십시오 — 관리자 권한이 없는 잠긴 노트북 — 그 외에는 Jan을 사용하십시오.' },
-          { q: 'Intel Mac 8 GB RAM에서 로컬 AI를 실행할 수 있나요?', a: '네, 다만 CPU로만 가능합니다. [Ollama의 공식 macOS 요구 사항](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)은 macOS Sonoma(14) 이상, Apple M 시리즈(CPU 및 GPU) 또는 x86(CPU 전용)을 명시하므로, macOS 13 이하에 머문 Intel Mac에서는 현재 Ollama 앱을 실행할 수 없습니다. [Jan](https://jan.ai)은 유니버설 macOS 빌드를 제공하며, [llama.cpp](https://github.com/ggml-org/llama.cpp)는 모든 Intel Mac에서 컴파일할 수 있습니다. 속도는 Apple M1 행이 아니라 벤치마크 표의 Intel 노트북 행에 가깝게 나오므로, SmolLM 2 1.7B Q4_K_M이나 Phi-4 Mini Q4_K_M 같은 1.7B~3.8B 모델을 사용하십시오.' },
-          { q: '오래된 Core i3, Celeron, Pentium 노트북에서 로컬 AI를 실행할 수 있나요?', a: '경우에 따라 가능합니다. 결정 요인은 브랜드명이 아니라 CPU 명령어 세트입니다. 2013년 이후(Haswell) Intel Core i3는 AVX2를 지원하지만, 1세대 Core i3, i3-3110M 같은 Ivy Bridge 모델, Atom 기반 Celeron / Pentium N 시리즈(Gemini Lake, N6000 같은 Jasper Lake)는 지원하지 않습니다. 설치 전에 Intel ARK에서 정확한 모델을 확인하십시오. AVX2가 있고 8 GB RAM이라면 SmolLM 2 1.7B Q4_K_M 또는 Llama 3.2 1B Q4_K_M이 현실적인 상한입니다. AVX2가 없으면 llama.cpp는 실행되지만 대화에 쓰기에는 대체로 너무 느립니다.' },
-          { q: 'Raspberry Pi를 로컬 AI에 사용할 수 있나요?', a: 'Raspberry Pi 5 8 GB는 4~7 토큰/초로 가능하지만 채팅용으로는 중고 x86 노트북이 더 낫습니다.' },
-          { q: 'Ollama에서 컨텍스트 길이와 스레드 수를 설정하는 환경 변수는 무엇입니까?', a: '컨텍스트 길이는 `OLLAMA_CONTEXT_LENGTH`로 설정하며, 예를 들어 `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`입니다. 자세한 내용은 [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)에 있습니다. 이 FAQ에는 `OLLAMA_NUM_CTX`나 `OLLAMA_NUM_THREAD` 변수가 기재되어 있지 않습니다. 스레드 수는 `ollama run` 안에서 `/set parameter num_thread 4`로 설정하거나 API 옵션에서 `"num_thread": 4`로 지정합니다.' },
-          { q: 'GPU 없는 8 GB PC에서 실행되는 최신 소형 모델은 무엇입니까?', a: '파일 크기로 보면 Qwen3.5 0.8B/2B/4B(1.2/2.7/3.3 GB), Granite 4.1 3B(2.1 GB), Ministral 3 3B(3.0 GB)가 운영체제와 함께 들어갑니다([Ollama 라이브러리](https://ollama.com/library)의 크기 기준). Gemma 4 E2B는 4.6 GB로 빠듯합니다. PromptQuorum은 GPU 없는 8 GB 하드웨어에서 이 모델들을 테스트하지 않았으므로, Phi-4 Mini로 시작해 비교하십시오.' },
+          {
+            q: '8 GB RAM, GPU 없는 PC에서 돌아가는 로컬 AI는 무엇인가요?',
+            a:
+              '시작하기 좋은 것은 Jan과 Ollama입니다. Jan은 Windows 최소 사양으로 8 GB RAM을 제시하며 터미널 없이 쓸 수 있고, Ollama는 고정된 RAM 최소 사양이 없고 터미널에서 씁니다. 둘 다 약 3B(30억) 파라미터 이하의 모델과 함께 쓰세요. 예를 들어 Ollama 라이브러리에서 2.0 GB인 Llama 3.2 3B가 있습니다. llama.cpp와 llamafile은 명령줄 선택지이고, GPT4All은 2025년 5월 27일 이후 업데이트가 없습니다.',
+          },
+          {
+            q: 'GPU 없이 로컬 AI를 실행할 수 있나요?',
+            a:
+              '네. Ollama, Jan, llama.cpp, GPT4All, llamafile은 모두 CPU에서 실행할 수 있습니다. 작은 모델을 쓰고 `ollama ps`로 시스템 메모리에 올라갔는지(100% CPU) 확인하세요. Jan은 Windows에서 AVX2를 지원하는 CPU가 필요합니다. PromptQuorum은 CPU 전용 속도를 테스트하지 않았으므로 `--verbose`나 `llama-bench`로 내 PC를 측정하세요.',
+          },
+          {
+            q: '로컬 AI에는 RAM이 얼마나 필요한가요?',
+            a:
+              '모델에 따라 다릅니다. 제작사가 밝힌 수치는 Jan이 Windows에서 8 GB, GPT4All이 16 GB(3B 모델은 8 GB), GreenCube가 8 GB입니다. Ollama와 llama.cpp는 고정된 최소 사양을 밝히지 않습니다. Phi-4 Mini(2.5 GB) 같은 모델 파일은 운영체제와 함께 RAM에 들어가야 하고, 컨텍스트가 길어지면 메모리도 늘어납니다.',
+          },
+          {
+            q: '4 GB RAM으로 로컬 AI를 실행할 수 있나요?',
+            a:
+              '위 앱 중 4 GB를 지원 환경으로 밝힌 곳은 없습니다. Jan, GPT4All, GreenCube가 제시한 최소값은 8 GB입니다. Ollama와 llama.cpp는 최소 사양을 밝히지 않으며, 표에서 가장 작은 모델은 Qwen3.5 0.8B(1.2 GB부터)와 Llama 3.2 1B(1.3 GB)입니다. PromptQuorum은 4 GB에서 어떤 모델도 테스트하지 않았으므로 원활하게 돌아가지 않을 수 있습니다.',
+          },
+          {
+            q: '오래된 Intel이나 AMD CPU에서도 로컬 AI가 실행되나요?',
+            a:
+              'AVX2에 달려 있습니다. Jan은 Windows에서 AVX2를 지원하는 x64 CPU, 즉 Intel Haswell(2013년) 이후 또는 AMD Excavator(2015년) 이후가 필요합니다. [위키백과](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions)는 Intel의 Celeron과 Pentium 모델은 예외로 Tiger Lake(2020년)부터 AVX2가 있다고 설명합니다. 내 CPU 모델명을 확인하세요. GPT4All은 최소 CPU로 Intel Core i3-2100, Pentium 7505, Celeron 6305, AMD FX-4100을 제시합니다. PromptQuorum은 오래된 CPU를 테스트하지 않았습니다.',
+          },
+          {
+            q: '내장 그래픽만으로도 로컬 AI에 충분한가요?',
+            a:
+              '선택 사항으로 보세요. Ollama는 macOS에서 Apple M 시리즈 GPU를 지원하고 Windows와 Linux에서는 NVIDIA, AMD(ROCm), Vulkan GPU를 다룹니다. Jan은 NVIDIA, AMD, Intel Arc 카드용으로 VRAM 6 GB 이상을 제시합니다. [Ollama GPU 문서](https://github.com/ollama/ollama/blob/main/docs/gpu.mdx)에서 내 칩을 찾아보고 `ollama ps`로 어떤 프로세서가 모델을 실행하는지 확인하세요. GPU가 쓰이지 않는다면 CPU 기준으로 생각하세요.',
+          },
+          {
+            q: '2026년에도 Windows 10에서 로컬 AI를 쓸 수 있나요?',
+            a:
+              '네. Ollama는 Windows 10 22H2 이상(Home 또는 Pro), Jan은 Windows 10 이상이 필요합니다. Microsoft는 Windows 10 지원을 2025년 10월 14일에 종료했고, 등록된 개인용 PC의 [확장 보안 업데이트](https://www.microsoft.com/en-us/windows/extended-security-updates) 프로그램은 2027년 10월 12일에 종료됩니다. 이후 업그레이드나 Linux 전환을 계획하세요.',
+          },
+          {
+            q: '2026년에도 GPT4All을 설치해도 되나요?',
+            a:
+              '설치할 수는 있지만, 최신 릴리스는 2025년 2월 25일의 v3.10.0이고 마지막 코드 푸시는 2025년 5월 27일입니다. 새 릴리스가 없는 프로젝트는 제작사의 수정을 받지 못합니다. GPT4All은 관리가 중단되었을 수 있는 앱으로 보고, 계속 쓸 PC에는 Jan이나 Ollama를 고르세요.',
+          },
+          {
+            q: '8 GB RAM의 Intel Mac에서도 로컬 AI가 실행되나요?',
+            a:
+              '네, Ollama는 CPU만으로 실행됩니다. [macOS 요구 사양](https://github.com/ollama/ollama/blob/main/docs/macos.mdx)에는 Apple M 시리즈 또는 x86(CPU만), macOS Sonoma(14) 이상으로 나와 있습니다. Jan은 더 이상 Intel Mac을 지원하지 않습니다. llama.cpp도 Mac에서 빌드할 수 있습니다. PromptQuorum은 Intel Mac에서의 속도를 테스트하지 않았습니다.',
+          },
+          {
+            q: 'Ollama에서 컨텍스트 길이는 어떤 설정으로 바꾸나요?',
+            a:
+              '서버를 시작할 때 `OLLAMA_CONTEXT_LENGTH`를 설정하세요. 예: `OLLAMA_CONTEXT_LENGTH=1024 ollama serve`([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) 참고). Ollama 앱 설정에도 컨텍스트 길이 슬라이더가 있습니다. VRAM이 24 GiB 미만인 PC에서 기본값은 4k 토큰입니다.',
+          },
+          {
+            q: 'GPU 없는 8 GB PC에서 돌아가는 작은 모델은 무엇인가요?',
+            a:
+              '[Ollama 라이브러리](https://ollama.com/library)의 파일 크기 기준으로 Llama 3.2 1B(1.3 GB), Llama 3.2 3B(2.0 GB), Granite 4.1 3B(2.1 GB), Phi-4 Mini(2.5 GB), Ministral 3 3B(3.0 GB), Qwen3.5 4B(3.3 GB부터)가 있습니다. Gemma 4 E2B는 4.6 GB로 빠듯합니다. PromptQuorum은 8 GB CPU 전용 하드웨어에서 테스트하지 않았으므로 하나를 골라 직접 측정하세요.',
+          },
+          {
+            q: 'Chromebook이나 Raspberry Pi에서도 로컬 AI를 쓸 수 있나요?',
+            a:
+              'Google의 [Linux 개발 환경](https://support.google.com/chromebook/answer/9145439)을 쓸 수 있는 Chromebook은 원칙적으로 Linux 도구를 실행할 수 있지만, PromptQuorum은 Chromebook에서의 로컬 AI를 테스트하지 않았습니다. Raspberry Pi는 [Raspberry Pi용 로컬 AI 앱 목록](/ko/power-local-llm/best-local-ai-apps-for-raspberry-pi)을 참고하세요.',
+          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: '관련 읽기',
         items: [
+          '[윈도우 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-windows) — Windows PC에서 용도별로 고르는 앱.',
+          '[Linux용 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-linux) — Linux 데스크톱에서 각 앱을 설치하는 방법.',
+          '[Raspberry Pi용 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-raspberry-pi) — 저사양 기기가 싱글 보드 컴퓨터인 경우.',
+          '[비용 없이 쓸 수 있는 로컬 AI 앱](/ko/power-local-llm/best-free-open-source-local-ai-apps) — 요금을 내지 않고 쓸 수 있는 앱.',
+          '[CPU만으로 돌리는 로컬 LLM](/ko/local-llms/best-cpu-only-llm) — 그래픽카드가 없는 PC를 위한 모델 중심 목록.',
           '[모든 OS에서 가장 쉬운 로컬 AI 앱](/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux)',
-          '[2026년 Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android)',
+          '[Android 최고의 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android)',
           '[Zapier를 로컬 AI 에이전트로 교체](/ko/power-local-llm/replace-zapier-with-local-ai-agents)',
-          '[LM Studio vs Jan vs GPT4All: 2026년 최고의 로컬 AI 앱은](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — LM Studio도 함께 고려하고 싶을 때의 직접 비교',
+          '[LM Studio vs Jan vs GPT4All: 최고의 로컬 AI 앱은](/ko/power-local-llm/lm-studio-vs-jan-vs-gpt4all) — LM Studio도 함께 고려하고 싶을 때의 직접 비교',
           '[로컬 LLM용 최고의 가성비 GPU](/ko/local-llms/best-budget-gpus-local-llm) — CPU 전용 환경에서 벗어날 준비가 되었을 때',
           '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) — RAM, CPU, GPU 간 절충을 다룬 전체 하드웨어 가이드',
           '[Power Local LLM 허브](/ko/power-local-llm)',
-          '[로컬 LLM 실행을 위한 최고의 노트북: 2026년 구매 가이드](/ko/power-local-llm/best-laptop-for-local-llm) -- 로컬 LLM 실행을 위한 데스크톱 풀 셋업의 휴대용 대안',
+          '[로컬 LLM 실행을 위한 최고의 노트북: 구매 가이드](/ko/power-local-llm/best-laptop-for-local-llm) -- 로컬 LLM 실행을 위한 데스크톱 풀 셋업의 휴대용 대안',
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'url': 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-app-low-end-pc',
-      'headline': '저사양 PC를 위한 최고의 로컬 AI 앱 2026 (8 GB RAM, GPU 없음)',
-      'description': 'Ollama, Jan, llama.cpp, GPT4All을 8 GB RAM 내장 그래픽 노트북에서 비교합니다. 커뮤니티 보고 토큰/초, 메모리 압박, 각 앱별 정확한 설정값.',
-      'datePublished': '2026-05-07',
-      'dateModified': '2026-12-12',
-      'inLanguage': 'ko',
-      'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
-      'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
+      url:
+        'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-app-low-end-pc',
+      headline: '저사양 PC용 로컬 AI: 8 GB RAM과 GPU 없이 쓰는 앱과 모델 (2026)',
+      description:
+        '8 GB RAM, GPU 없는 PC에서 실행되는 로컬 AI 앱과 모델: Ollama, Jan, llama.cpp, GPT4All, llamafile을 제작사 문서에 근거한 파일 크기, 설치 방법, CPU 설정과 함께 소개합니다.',
+      datePublished: '2026-05-07',
+      dateModified: '2026-12-26',
+      inLanguage: 'ko',
+      author: {
+        '@type': 'Person',
+        name: 'Hans Kuepper',
+        sameAs: 'https://www.linkedin.com/in/hanskuepper/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+      },
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      'name': '2026년 GPU 없는 8 GB RAM 노트북을 위한 최고의 로컬 AI 앱',
-      'numberOfItems': 4,
-      'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Ollama', 'description': '가장 가벼운 CPU 런타임; 최소 6 GB RAM; Phi-4 Mini Q4_K_M과 8 GB CPU 전용에서 4~14 토큰/초.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Jan', 'description': '오픈소스 GUI (Apache 2.0); 3B 모델 기준 최소 8 GB RAM; Apple Silicon 8 GB 최고 GUI.' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'llama.cpp', 'description': '베어메탈 속도, 사전 빌드 바이너리 제공; 최소 4 GB RAM; SmolLM 2 1.7B Q4_K_M과 5~18 토큰/초.' },
-        { '@type': 'ListItem', 'position': 4, 'name': 'GPT4All', 'description': '가장 간단한 원클릭 설치; Llama 3.2 1B Q4_0과 3~10 토큰/초; 비기술 사용자 권장, 단 2025년 5월 27일 이후 업데이트 없음.' },
+      name: '8 GB RAM, GPU 없는 PC용 로컬 AI 앱',
+      numberOfItems: 5,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Ollama',
+          description:
+            'Windows, macOS, Linux용 터미널 및 데스크톱 앱. 고정된 RAM 최소 사양 없음. CPU에서 실행. MIT 라이선스.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Jan',
+          description:
+            '오픈소스 데스크톱 앱. Windows 최소 8 GB RAM. AVX2 지원 CPU 필요. 각 모델을 Fits, May be slow, Won\'t fit으로 표시.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'llama.cpp',
+          description: '빌드된 바이너리와 CPU용 빌드를 제공하는 명령줄 엔진. 필요한 RAM은 모델 파일에 따라 다름. MIT 라이선스.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'GPT4All',
+          description:
+            '3B 모델에 8 GB RAM을 제시하는 데스크톱 앱. 최신 릴리스는 v3.10.0(2025년 2월 25일)이며 2025년 5월 27일 이후 업데이트가 없어 관리 중단 가능성이 있음.',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'llamafile',
+          description: '설치 없이 대부분의 CPU 아키텍처에서 실행되는 단일 파일 실행 환경. Windows에서는 4 GB 미만의 실행 파일만 동작.',
+        },
       ],
     },
     breadcrumbSchema: {
