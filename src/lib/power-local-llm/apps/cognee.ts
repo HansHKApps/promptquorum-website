@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   // visualBuilder false — the only UI is `cognee-cli -ui`, a graph/data viewer for an existing install, not a workflow builder.
   // agents confirmed via first-party MCP server + Claude Code/Cursor/Cline and LangGraph integrations.
   // multiVector confirmed via built-in (LanceDB, PGVector, Turso/libSQL, Neptune Analytics, ChromaDB) + community adapters (Qdrant, Redis, FalkorDB, Pinecone, Turbopuffer, Milvus, Weaviate): https://docs.cognee.ai/setup-configuration/vector-stores
-  compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
+  compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true, ollama: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-12-04', // GitHub release v1.6.12, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/topoteretes/cognee',

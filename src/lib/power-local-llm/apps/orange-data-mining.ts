@@ -44,6 +44,8 @@ export const app: ToolRecord = {
   verdict: 'Best for learners and researchers who want to try machine learning on their own data without coding; limited because it is not an LLM chat app, some add-on widgets still send data to a server and Windows Smart App Control may block it.',
   hqCountry: 'SI',
   hqCountrySource: 'https://orangedatamining.com/license/', // University of Ljubljana, Slovenia
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, noCode: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-14',
   lastUpstreamUpdateSource: 'https://github.com/biolab/orange3/commits/master',

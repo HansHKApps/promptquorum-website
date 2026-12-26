@@ -40,7 +40,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق مكتبي مجاني بترخيص Apache-2.0 يفرّغ صوت النظام والملفات بمحركات سحابية أو محلية ويراجع النص بالذكاء الاصطناعي',
     ko: '시스템 소리와 파일을 클라우드 또는 로컬 음성 엔진으로 받아쓰고 AI로 검토하는 Apache-2.0 무료 데스크톱 앱',
   },
-  compare: {}, // speaker labels and live streaming depend on cloud providers, so left unstated; apiServer is a transcript API, not a transcription API
+  compare: {  }, // speaker labels and live streaming depend on cloud providers, so left unstated; apiServer is a transcript API, not a transcription API
   reviewSlug: 'delive-review',
   pqReview: {
     date: '2026-12-25',

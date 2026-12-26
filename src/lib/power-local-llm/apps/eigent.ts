@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'eigent-review',
   pqReview: { date: '2026-12-25', version: '1.0.12', versionSourceUrl: 'https://github.com/eigent-ai/eigent/releases' },
-  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true },
+  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, desktopApp: true, cliTool: true },
   verdict: 'Best for people who want agents with a browser and terminal and a choice of local or own-key models; the downloaded desktop app asks for an account, and the setup without a cloud account is a source build with Docker. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22',

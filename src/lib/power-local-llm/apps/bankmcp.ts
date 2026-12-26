@@ -48,6 +48,8 @@ export const app: ToolRecord = {
   reviewSlug: 'bankmcp-review',
   pqReview: { date: '2026-12-25', version: '0.1.16', versionSourceUrl: 'https://github.com/noskillish/bankmcp/releases' },
   verdict: 'Best for people with European bank accounts who already run an MCP client and can manage a small server or a Node package; read-only and open source, but every bank request passes Enable Banking and the maker calls local-model use experimental.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, cliTool: true, dockerDeploy: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-02',
   lastUpstreamUpdateSource: 'https://github.com/noskillish/bankmcp/releases',

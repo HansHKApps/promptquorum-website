@@ -41,6 +41,8 @@ export const app: ToolRecord = {
   reviewSlug: 'ralph-tui-review',
   pqReview: { date: '2026-12-25', version: '0.12.1', versionSourceUrl: 'https://www.npmjs.com/package/ralph-tui' },
   verdict: 'Best for developers who want an unattended task loop around a coding agent they already use; limited by permission prompts being skipped by default, an opt-in sandbox and no built-in model.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, cliTool: true, approvals: false, worktrees: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://www.npmjs.com/package/ralph-tui',

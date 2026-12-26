@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'jestype-review',
   pqReview: { date: '2026-12-25', version: '0.1.12', versionSourceUrl: 'https://github.com/NadiemElSherif/jestype-releases/releases/tag/v0.1.12' },
   verdict: 'Best for Apple Silicon Mac and Windows users who want offline dictation at a one-time price and will check the update terms first; limited by a homepage that lists lifetime updates while the Terms say 12 months, an unsigned Windows installer, closed source and accuracy that PromptQuorum did not test.',
+  compare: { languages: 25, realtime: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-02',
   lastUpstreamUpdateSource: 'https://github.com/NadiemElSherif/jestype-releases/releases/tag/v0.1.12',

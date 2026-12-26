@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     ar: 'مدير إشارات مرجعية قابل للاستضافة الذاتية يحفظ نسخة من كل صفحة تضيفها، مع وسم اختياري بالذكاء الاصطناعي عبر نموذج Ollama محلي أو مزوّد سحابي',
     ko: '북마크한 모든 페이지의 사본을 저장하는 셀프호스팅 가능한 북마크 관리자로, 로컬 Ollama 모델 또는 클라우드 제공업체를 통한 AI 태그 지정을 선택적으로 사용할 수 있습니다',
   },
+  compare: { noteApp: 'Own bookmark manager (web app)', localLlm: true, },
   reviewSlug: 'linkwarden-review',
   pqReview: {
     date: '2026-12-22',

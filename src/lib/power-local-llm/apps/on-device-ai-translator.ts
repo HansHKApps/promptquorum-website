@@ -50,7 +50,7 @@ export const app: ToolRecord = {
   // Each value read from the App Store description and release notes on 2026-10-24; a missing key = not stated, never false.
   // localLlm = on-device LLMs do the translation; voice = two-way voice conversations and continuous listening (1.2 release notes).
   // memory and toolUse stay unset: neither is described.
-  compare: { localLlm: true, voice: true },
+  compare: { localLlm: true, voice: true, localEngine: true },
   lastVerifiedDate: '2026-12-18',
   lastUpstreamUpdate: '2026-10-19', // App Store currentVersionReleaseDate of 1.2 (iTunes lookup, read 2026-10-24, unchanged 2026-12-18)
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/on-device-ai-translator/id6759458075',

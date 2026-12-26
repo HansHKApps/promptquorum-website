@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     ar: 'مسجّل اجتماعات مجاني لنظام Mac ينسخ الصوت ويحدد المتحدثين ويلخّص على الجهاز؛ يحتاج Apple Silicon وmacOS 15، وترخيصه يمنع تقديم منتجات منافسة',
     ko: 'Mac용 무료 회의 녹음 앱으로 기기 안에서 받아쓰기, 화자 구분, 요약을 처리함. Apple Silicon과 macOS 15가 필요하고 라이선스가 경쟁 제품 제공을 금지함',
   },
+  compare: { speakerLabels: true, },
   reviewSlug: 'biscotti-review',
   pqReview: {
     date: '2026-12-26',

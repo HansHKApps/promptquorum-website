@@ -41,7 +41,7 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://locul.ai/about/', // Ertiqah LLC, registered in Delaware, USA
   mcpSupport: true,
-  compare: { localLlm: true, voice: true, memory: true, toolUse: true }, // verified 2026-12-14: help.locul.ai, release notes, privacy (dictation)
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, mcp: true, ollama: true }, // verified 2026-12-14: help.locul.ai, release notes, privacy (dictation)
   verdict: 'Scheduled AI bots with a shared memory on Mac and Windows; closed source, and fully local use needs changed settings.',
   reviewSlug: 'locul-review',
   pqReview: {

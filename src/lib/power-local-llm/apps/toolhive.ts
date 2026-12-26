@@ -57,6 +57,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/stacklok/toolhive-studio/releases/tag/v0.44.1',
   },
   verdict: 'Best for people who want third-party MCP servers contained and managed in one app; requires Docker, Podman or a similar runtime, and desktop telemetry is on until you turn it off.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, dockerDeploy: true, mcpGateway: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/stacklok/toolhive/commits/main',

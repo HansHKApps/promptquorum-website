@@ -44,6 +44,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.6.6', versionSourceUrl: 'https://github.com/talmolab/sleap/releases/tag/v1.6.6' },
   // No compare block: compare-schema.ts has no segment for data-labeling or science-research.
   verdict: 'Best for research labs that track animal pose on their own hardware and can install from a terminal; check the usage-data setting (on by default in the source) and the Clear BSD licence, which grants no patent rights. PromptQuorum has not tested accuracy or speed.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, labelVideo: true, pythonLibrary: true, gpuAccel: true, trainOwn: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-10', // latest commit on develop (52ad6a1); latest release v1.6.6 on 2026-10-20
   lastUpstreamUpdateSource: 'https://github.com/talmolab/sleap',

@@ -46,6 +46,8 @@ export const app: ToolRecord = {
   reviewSlug: 'minuspod-review',
   pqReview: { date: '2026-12-25', version: '2.105.8', versionSourceUrl: 'https://github.com/ttlequals0/MinusPod/releases/tag/v2.105.8' },
   verdict: 'For people who want podcast ads cut before playback and will run the Mac app or Docker and connect an LLM; without an LLM a fresh install usually finds no ads, and a hosted LLM receives transcript text.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/ttlequals0/MinusPod/releases/tag/v2.105.8',

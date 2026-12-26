@@ -61,6 +61,7 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for working photographers who want AI culling, editing and retouching in one desktop app for Mac and Windows, with a flat subscription and, per the maker, processing on their own computer; limited by closed source, cloud use for AI-profile training, Galleries and an AI-improvement upload setting that is on by default outside the EU and UK, a per-device subscription, and speed and quality that PromptQuorum did not test.',
+  compare: { objectRemoval: true, batch: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-21', // Desktop App v.2.26.0 changelog entry, read 2026-12-24
   lastUpstreamUpdateSource: 'https://aftershoot.com/changelog/',

@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/holaboss-ai/holaOS-app/releases/tag/v0.3.0-beta.131',
   pqReview: { date: '2026-12-23', version: '0.2.5', versionSourceUrl: 'https://github.com/holaboss-ai/holaOS-app/releases/tag/v0.2.5' },
-  compare: { evaluations: true, localLlm: true },
+  compare: { evaluations: true, localLlm: true, mcp: true, ollama: true, desktopApp: true, cliTool: true },
   tagline: {
     en: 'Free desktop app and CLI that runs open models through Ollama on your computer and has BenchClub grade the answers on public benchmarks; the GitHub project of the same name describes a local-first agent workspace',
     de: 'Kostenlose Desktop-App mit CLI, die offene Modelle über Ollama auf Ihrem Rechner ausführt und die Antworten von BenchClub auf öffentlichen Benchmarks bewerten lässt; das gleichnamige GitHub-Projekt beschreibt einen lokal ausgerichteten Agenten-Arbeitsplatz',

@@ -45,10 +45,7 @@ export const app: ToolRecord = {
     version: '0.7.8',
     versionSourceUrl: 'https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8',
   },
-  compare: {
-    nvidiaGpu: true,
-    distributed: true,
-  },
+  compare: { nvidiaGpu: true, distributed: true, },
   verdict: 'Best for developers of serving engines and kernels on NVIDIA GPUs; limited to Linux, and pre-built kernel wheels must be reinstalled after every upgrade.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',

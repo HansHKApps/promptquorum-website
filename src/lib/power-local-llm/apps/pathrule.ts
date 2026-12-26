@@ -49,6 +49,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.0.8', versionSourceUrl: 'https://www.npmjs.com/package/@pathrule/cli' },
   // No comparison segment exists for the agent-memory / MCP sub-categories, so no `compare` block.
   verdict: 'Best for developers who switch between coding agents and want project decisions kept per folder; limited by CLI-setup hooks for Claude Code and Codex only, no documented local-model setup and a cloud default that receives prompt text.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, teamSharing: true, managedCloud: true, webUi: true, cliTool: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-10', // v1.0.8 release on npm and GitHub
   lastUpstreamUpdateSource: 'https://www.npmjs.com/package/@pathrule/cli',

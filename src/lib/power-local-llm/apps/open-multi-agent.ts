@@ -48,6 +48,7 @@ export const app: ToolRecord = {
     zh: 'MIT 许可的 TypeScript 智能体团队运行时，带审批关卡，支持本地模型服务器',
     ko: '승인 게이트를 갖춘 MIT 라이선스 TypeScript 에이전트 팀 런타임. 로컬 모델 서버 지원',
   },
+  compare: { localLlm: true, ollama: true, multiAgent: true, mcp: true, toolCalling: true, cliTool: true, approvals: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'open-multi-agent-review',
   pqReview: {
     date: '2026-12-25',

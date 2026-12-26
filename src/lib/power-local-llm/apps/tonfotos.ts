@@ -49,7 +49,7 @@ export const app: ToolRecord = {
     ar: 'برنامج لإدارة أرشيف الصور والفيديو على Windows وmacOS وLinux، يتيح إزالة المكررات وشجرة العائلة والتعرف على الوجوه على حاسوبك الخاص؛ نسخة مجانية أو ترخيص لمرة واحدة',
     ko: 'Windows·macOS·Linux용 사진·동영상 아카이브 관리 소프트웨어로, 중복 제거, 가계도, 내 컴퓨터에서 실행되는 얼굴 인식을 제공하며 무료 버전 또는 일회성 라이선스가 있습니다',
   },
-  compare: {}, // no category-specific attribute confirmed for this segment yet
+  compare: {  }, // no category-specific attribute confirmed for this segment yet
   reviewSlug: 'tonfotos-review',
   pqReview: {
     date: '2026-12-13',

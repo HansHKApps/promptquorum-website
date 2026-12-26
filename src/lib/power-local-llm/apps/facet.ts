@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     ar: 'تقييم وفرز ومعرض صور مستضاف ذاتيًا يعثر على أفضل لقطاتك والصور المتتابعة والمكررة ويجمّع الوجوه على جهازك الخاص، ويُثبَّت عبر Docker أو برنامج نصي',
     ko: '내 컴퓨터에서 최고의 사진, 연사, 중복 사진을 찾고 얼굴을 묶어 주는 셀프 호스팅 사진 점수화·선별·갤러리로, Docker 또는 스크립트로 설치합니다',
   },
+  compare: { localLlm: true, privateDocs: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'facet-review',
   pqReview: {
     date: '2026-11-06',

@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   reviewSlug: 'avibe-review',
   pqReview: { date: '2026-12-25', version: '3.2.14', versionSourceUrl: 'https://github.com/avibe-bot/avibe/releases/tag/v3.2.14' },
   // Comparison attributes from the README, privacy policy and docs on 2026-12-25; a missing key = not stated, never false.
-  compare: { localLlm: true, voice: true, memory: true, toolUse: true }, // README FAQ (own model in Model Hub), voice input, per-Bot memory, real files and commands
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, desktopApp: true, cliTool: true }, // README FAQ (own model in Model Hub), voice input, per-Bot memory, real files and commands
   verdict: 'Best for people who want scheduled, long-running agents on their own computer and already pay for a model plan; a local model works only through a compatible server, and voice input goes through avibe.bot.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

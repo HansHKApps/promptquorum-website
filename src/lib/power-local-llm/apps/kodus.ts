@@ -52,6 +52,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/kodustech/kodus-ai/releases/tag/2.2.30',
   },
   verdict: 'Best for teams that want review comments inside their Git platform and can run a multi-service server; limited by free-plan caps, by the environment-variable step needed for a private local model, and by PromptQuorum not having tested review quality.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, dockerDeploy: true, prReview: true, localDiffReview: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/kodustech/kodus-ai/releases/tag/2.2.30',

@@ -38,6 +38,7 @@ export const app: ToolRecord = {
     ko: 'Apple 온디바이스 모델용 프롬프트 템플릿, 4.99달러 일회성 — Apple Intelligence 필요',
   },
   reviewSlug: 'ai-on-device-review', // dedicated PromptQuorum review — pinned to #1 in the article index
+  compare: { offline: true, importModels: false, modelDownloads: false },
   lastVerifiedDate: '2026-12-13',
   lastUpstreamUpdate: '2025-10-13', // App Store version history, read 2026-12-13
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/ai-on-device/id6753206463',

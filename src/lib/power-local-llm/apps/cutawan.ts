@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/JeremySNR/cutawan/releases/tag/v0.16.1',
   },
   verdict: 'Best for creators who want to cut long videos into captioned clips on their own computer and will check what their chosen AI connection receives; limited by an unsigned, Apple-Silicon-only Mac build, no privacy policy page found and quality and local-setup claims that were not tested.',
+  compare: { captions: true, autoClips: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-09', // GitHub release v0.16.1, read 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/JeremySNR/cutawan/releases/tag/v0.16.1',

@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'مساعد مجاني متاح الاطلاع على شيفرته لأجهزة Mac بمعالج Apple وiPhone وiPad يشغّل النماذج على الجهاز؛ بحث الويب مفعّل افتراضيًا',
     ko: 'Apple 실리콘 Mac, iPhone, iPad에서 모델을 기기 내에서 실행하는 무료 소스 공개형 어시스턴트. 웹 검색은 기본으로 켜짐',
   },
+  compare: { builtInEngine: true, mcp: true, fileChat: true, voice: true, modelDownloads: true, visionInput: true, },
   reviewSlug: 'm1k3-review',
   pqReview: { date: '2026-12-25', version: '1.6.2', versionSourceUrl: 'https://apps.apple.com/us/app/m1k3-local-offline-ai-agent/id6780230835' },
   verdict: 'Best for owners of recent Apple devices who want a free on-device assistant with voice, document search and a local server and will check Settings first; limited by web search being on by default, a 26-or-later OS and Apple silicon requirement, unencrypted knowledge stores and speed, offline and privacy claims PromptQuorum could not check.',

@@ -40,6 +40,7 @@ export const app: ToolRecord = {
     ar: 'قاعدة معرفة محلية مجانية بترخيص MIT تفهرس الملفات والشفرة والمواقع وتجيب باستشهادات من نماذج llama.cpp عبر تطبيق طرفية وCLI وخادم MCP وواجهة REST وبايثون',
     ko: '파일, 코드, 웹사이트를 색인하고 llama.cpp 모델로 인용과 함께 답하는 무료 MIT 로컬 지식 베이스. 터미널 앱, CLI, MCP 서버, REST API, Python 지원',
   },
+  compare: { localLlm: true, dockerDeploy: true, apiServer: true, multiFormat: true, citations: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'lilbee-review',
   pqReview: { date: '2026-12-25', version: '0.6.90b694', versionSourceUrl: 'https://github.com/tobocop2/lilbee/releases' },
   verdict: 'Best for terminal-comfortable users who want cited local answers over their own files and an MCP server for coding agents; it is beta software, so back up files and expect format changes.',

@@ -47,7 +47,7 @@ export const app: ToolRecord = {
     version: '2.0.4',
     versionSourceUrl: 'https://github.com/Open-Less/openless/releases/tag/v2.0.4-tauri',
   },
-  compare: {},
+  compare: {  },
   verdict: 'Best for people who want free, configurable voice input with a local recognition route; limited by non-notarized or unsigned builds, setup work and default settings that should be reviewed.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-21',

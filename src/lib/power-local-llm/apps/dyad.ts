@@ -62,6 +62,8 @@ export const app: ToolRecord = {
   },
   hqCountry: 'US',
   hqCountrySource: 'https://www.dyad.sh/docs/policies/privacy-policy',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, desktopApp: true, livePreview: true, oneClickDeploy: true },
   lastVerifiedDate: '2026-11-18',
   lastUpstreamUpdate: '2026-11-17', // GitHub API: last commit on main 2026-11-17T01:40Z (read 2026-11-18); latest stable release v1.23.0 published 2026-11-09, beta v1.24.0-beta.1 2026-11-13
   lastUpstreamUpdateSource: 'https://github.com/dyad-sh/dyad (last commit 2026-11-17; latest stable release 2026-11-09)',

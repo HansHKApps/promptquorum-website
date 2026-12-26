@@ -52,6 +52,7 @@ export const app: ToolRecord = {
   },
   // No compare block: writing-email has only a hand-listed comparison segment in compare-schema.ts.
   verdict: 'Best for writers who want a free editor with on-device proofreading and optional local rewrites; installers are unsigned, the browser extension needs the 0.11.0 beta and recent bug reports are open.',
+  compare: { summarize: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // newest commit on master (LanguageTool heap fix); latest stable release v0.10.3 is from 2026-08-08
   lastUpstreamUpdateSource: 'https://github.com/AashishH15/Lexicon/commits/master',

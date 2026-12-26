@@ -47,6 +47,8 @@ export const app: ToolRecord = {
   reviewSlug: 'hippo-memory-review',
   pqReview: { date: '2026-12-25', version: '3.39.0', versionSourceUrl: 'https://github.com/kitfunso/hippo-memory/releases/tag/v3.39.0' },
   verdict: 'Best for developers who switch between coding agents and want shared project lessons; limited by a setup that writes hooks and a daily job on the machine and by model features that send memory text to a provider when a key is set; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, captureHooks: true, vectorSearch: true, memoryViewer: true, webUi: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/kitfunso/hippo-memory/releases/tag/v3.39.0',

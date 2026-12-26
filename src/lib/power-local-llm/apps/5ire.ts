@@ -50,12 +50,7 @@ export const app: ToolRecord = {
     ko: '로컬 bge-m3 지식 베이스, 클라우드 제공업체, Ollama를 지원하는 무료 데스크톱 AI 어시스턴트 겸 MCP 클라이언트. 수정 Apache 2.0 라이선스',
   },
   // Comparison (desktop chat): verified 2026-12-22 against README, website and recent commits.
-  compare: {
-    builtInEngine: false, // chat needs a cloud provider or Ollama
-    ollama: true, // website lists Ollama as a provider; recent commits touch Ollama tool calls
-    mcp: true,
-    fileChat: true, // local knowledge base for docx, xlsx, pptx, pdf, txt, csv
-  },
+  compare: { builtInEngine: false, ollama: true, mcp: true, fileChat: true },
   reviewSlug: '5ire-review',
   lastVerifiedDate: '2026-12-22',
 }

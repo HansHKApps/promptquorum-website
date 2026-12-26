@@ -54,6 +54,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/samanhappy/mcphub/releases/tag/v1.4.1',
   },
   verdict: 'Best for people who run several MCP servers from more than one client and want one dashboard; limited by extra services for Smart Routing and a security history that makes prompt updates necessary.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, cliTool: true, dockerDeploy: true, mcpGateway: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/samanhappy/mcphub/commits/main',

@@ -51,7 +51,7 @@ export const app: ToolRecord = {
     ar: 'إضافة Chrome وخادم MCP مجانيان ومفتوحا المصدر يتيحان لتطبيقات مثل Claude Code أو Cursor استخدام متصفحك المسجّل دخوله، ويمكن للوكلاء أيضاً قراءة ملفات جهازك وكتابتها',
     ko: 'Claude Code나 Cursor 같은 AI 앱이 로그인된 내 브라우저를 쓰게 해 주는 무료 오픈소스 Chrome 확장 프로그램과 MCP 서버. 에이전트는 컴퓨터의 파일도 읽고 쓸 수 있습니다',
   },
-  compare: { webBrowsing: true }, // home page and docs, 2026-12-25; missing key = not stated, never false
+  compare: { webBrowsing: true, cliTool: true }, // home page and docs, 2026-12-25; missing key = not stated, never false
   reviewSlug: 'browser-mcp-review',
   pqReview: {
     date: '2026-12-25',

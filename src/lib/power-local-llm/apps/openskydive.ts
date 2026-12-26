@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     ar: 'وكيل مجاني ومفتوح المصدر لسطح المكتب ينقر ويكتب داخل تطبيقاتك من مهمة منطوقة أو مكتوبة، مع أي نموذج بما فيه Ollama أو LM Studio محليًا؛ نسخة ألفا ومثبّتات غير موقّعة',
     ko: '음성이나 글로 전달한 작업을 앱에서 클릭과 입력으로 수행하는 무료 오픈소스 데스크톱 에이전트로, 로컬 Ollama와 LM Studio를 포함한 모든 모델을 지원하며 알파 버전에 설치 파일은 서명이 없음',
   },
+  compare: { localLlm: true, ollama: true },
   reviewSlug: 'openskydive-review',
   pqReview: {
     date: '2026-12-25',

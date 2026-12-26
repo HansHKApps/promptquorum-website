@@ -52,6 +52,8 @@ export const app: ToolRecord = {
   },
   hqCountry: 'US',
   hqCountrySource: 'https://humansignal.com/legal/customer-agreement',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dockerDeploy: true, labelImages: true, labelVideo: true, labelAudio: true, labelText: true, autoLabel: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22', // last substantive commit (GitHub API, 2026-12-25); latest release 1.23.2 on 2026-09-29
   lastUpstreamUpdateSource: 'https://github.com/HumanSignal/label-studio/commits/develop',

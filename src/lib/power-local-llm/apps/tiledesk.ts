@@ -47,7 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'tiledesk-review',
   pqReview: { date: '2026-12-25', version: '3.9.0', versionSourceUrl: 'https://www.npmjs.com/package/@tiledesk/tiledesk-server' },
   // Comparison attributes (workflow-node-builders segment), verified 2026-12-25; missing key = not stated, never false.
-  compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, mcp: true },
+  compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, mcp: true, sharedInbox: true },
   verdict: 'Best for teams that want customer-chat agents with human handoff on their own server and can run a multi-container Docker stack; the Community Compose setup is labelled beta, ships a documented default admin login and is not a local-only setup until you configure your own models.',
   hqCountry: 'IT',
   hqCountrySource: 'https://tiledesk.com/privacy-html/',

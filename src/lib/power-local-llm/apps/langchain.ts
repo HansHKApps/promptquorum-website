@@ -33,6 +33,7 @@ export const app: ToolRecord = {
     ar: 'إطار تطبيقات نماذج لغوية للأغراض العامة',
     ko: '범용 LLM 애플리케이션 프레임워크',
   },
+  compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, toolCalling: true, },
   reviewSlug: 'langchain-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-21', // GitHub API (latest releases langchain==1.7.1 and langchain-core==1.9.6 on 2026-12-21, last push 2026-12-21), read 2026-12-22

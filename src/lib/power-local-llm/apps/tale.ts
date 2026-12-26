@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   },
   hqCountry: 'CH',
   hqCountrySource: 'https://tale.dev/legal/privacy-policy',
+  compare: { dockerDeploy: true, ollama: true, localLlm: true, webUi: true, cliTool: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'tale-review',
   // No compare block: no comparison segment in compare-schema.ts lists Tale by name yet (agents-automation has no segment of its own).
   pqReview: {

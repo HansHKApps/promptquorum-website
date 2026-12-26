@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/spacering-net/codeg/releases/tag/v0.60.0',
   mcpSupport: true, // README "Skills & MCP"; not tested
   pqReview: { date: '2026-12-25', version: '0.60.0', versionSourceUrl: 'https://github.com/spacering-net/codeg/releases/tag/v0.60.0' },
-  compare: { agentMode: true, mcp: true },
+  compare: { agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true, worktrees: true },
   tagline: {
     en: 'Free, open-source (Apache-2.0) workspace that runs coding agents such as Claude Code, Codex and OpenCode together on desktop, your own server or Docker; no model of its own',
     de: 'Kostenloser Open-Source-Arbeitsbereich (Apache-2.0), der Coding-Agenten wie Claude Code, Codex und OpenCode gemeinsam auf dem Desktop, eigenem Server oder per Docker ausführt; ohne eigenes Modell',

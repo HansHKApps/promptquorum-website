@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://www.ifixai.ai/privacy',
   pqReview: { date: '2026-12-25', version: '4.4.0', versionSourceUrl: 'https://github.com/ifixai-ai/iFixAi/releases/tag/v4.4.0' },
   // Comparison attributes: README + testing guide, 2026-12-25; a missing key = not stated, never false.
-  compare: { evaluations: true, localLlm: true },
+  compare: { evaluations: true, localLlm: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/ifixai-ai/iFixAi/commits/main',

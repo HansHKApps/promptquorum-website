@@ -41,6 +41,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'openhands-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: { date: '2026-12-12', version: 'v1.54.0', versionSourceUrl: 'https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0' },
+  compare: { agentMode: true, vscode: false, jetbrains: false, multiAgent: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-12', // GitHub release v1.54.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/OpenHands/OpenHands',

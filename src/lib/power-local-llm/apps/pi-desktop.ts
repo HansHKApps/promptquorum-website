@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/vastsa/PI-Desktop/commits/main',
   mcpSupport: true, // README lists MCP servers; not tested
   pqReview: { date: '2026-12-25', version: '0.25.1', versionSourceUrl: 'https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1' },
-  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true },
+  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, desktopApp: true },
   tagline: {
     en: 'Free, open-source (LGPL-3.0) desktop workspace for AI agents on macOS, Windows and Linux with local or cloud models; plugins are not fully sandboxed',
     de: 'Kostenloser Open-Source-Arbeitsplatz (LGPL-3.0) für KI-Agenten unter macOS, Windows und Linux mit lokalen oder Cloud-Modellen; Plugins sind nicht voll abgeschottet',

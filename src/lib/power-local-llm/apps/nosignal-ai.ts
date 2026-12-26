@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'فلاشة عليها روبوت دردشة محلي دون اتصال وأدلة وخرائط أمريكية تعمل على حاسوبك، والشحن داخل الولايات المتحدة فقط',
     ko: '오프라인 로컬 AI 챗봇, 매뉴얼, 미국 지도를 담아 내 컴퓨터에서 실행하는 USB 스틱, 미국 내 배송만 가능',
   },
+  compare: { builtInEngine: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'nosignal-ai-review',
   verdict: 'Best for US buyers who want a ready-made local AI stick with offline manuals and maps for $29.99; limited by US-only shipping, limited company details, no warranty period found on its pages, and claims PromptQuorum has not tested.',
   lastVerifiedDate: '2026-12-17',

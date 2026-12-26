@@ -53,6 +53,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/Nox-HQ/nox/releases/tag/v1.74.0',
   },
   verdict: 'Best for developers who want rule-based checks for classic and AI-app risks in a build pipeline; set the network behaviour first, because a default scan sends the dependency list to the maker\u2019s service; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, securityScan: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // newest commit on main
   lastUpstreamUpdateSource: 'https://github.com/Nox-HQ/nox/commits/main',

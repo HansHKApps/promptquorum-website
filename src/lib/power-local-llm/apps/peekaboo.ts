@@ -47,7 +47,7 @@ export const app: ToolRecord = {
     version: '4.11.1',
     versionSourceUrl: 'https://github.com/openclaw/Peekaboo/releases',
   },
-  compare: { localLlm: true, ollama: true, webBrowsing: true }, // providers + agent docs, read 2026-12-25
+  compare: { localLlm: true, ollama: true, webBrowsing: true, cliTool: true }, // providers + agent docs, read 2026-12-25
   verdict: 'Best for Mac users who want agents to operate desktop apps and will manage permissions; limited to macOS 15 or later, new configurations point to hosted models, and reliability was not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // newest default-branch commit; release 4.11.1 2026-12-23

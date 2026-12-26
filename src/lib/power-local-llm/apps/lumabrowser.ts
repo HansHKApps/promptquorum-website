@@ -51,6 +51,7 @@ export const app: ToolRecord = {
   verdict: 'Best for people who want local models, chat and a browser in one free app and will read the agent-access warning first; limited by a usage ping that is on by default, connected agents seeing signed-in tabs, Apple Silicon-only Mac builds and a project only a few months old.',
   hqCountry: 'US',
   hqCountrySource: 'https://lumabyte.com/privacy',
+  compare: { fullBrowser: true, ollama: true, mcp: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // latest release 2.3.12 published 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/amurgola/LumaBrowser/releases/tag/2.3.12',

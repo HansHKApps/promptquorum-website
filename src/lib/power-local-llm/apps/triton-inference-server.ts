@@ -49,10 +49,7 @@ export const app: ToolRecord = {
     version: '2.76.0',
     versionSourceUrl: 'https://github.com/triton-inference-server/server/releases/tag/v2.76.0',
   },
-  compare: {
-    nvidiaGpu: true,
-    cpuInference: true,
-  },
+  compare: { nvidiaGpu: true, cpuInference: true, },
   verdict: 'Best for Linux teams serving mixed model types behind their own gateway; current releases have no Windows server, and the server is not meant to be exposed to untrusted networks.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22',

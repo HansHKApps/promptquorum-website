@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/KunAgent/Kun/releases/tag/v0.4.11',
   },
   verdict: 'Best for individuals who want one desktop workbench for code, documents and agent chats that can use Ollama or LM Studio and who accept a noncommercial license; limited by written-permission rules for commercial use, a Chinese-first website, no published hardware requirements and privacy and speed claims PromptQuorum could not check.',
+  compare: { localLlm: true, ollama: true, agentMode: true, memory: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-19', // v0.4.11 release published 2026-12-19, read 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/KunAgent/Kun/releases/tag/v0.4.11',

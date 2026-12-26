@@ -47,7 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'nanoclaw-review',
   pqReview: { date: '2026-12-25', version: '2026.11.0', versionSourceUrl: 'https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0' },
   // Comparison attributes from the README and docs on 2026-12-25; a missing key = not stated, never false.
-  compare: { localLlm: true, ollama: true, memory: true, toolUse: true, codeExecution: true, webBrowsing: true, sandbox: true },
+  compare: { localLlm: true, ollama: true, memory: true, toolUse: true, codeExecution: true, webBrowsing: true, sandbox: true, dockerDeploy: true },
   verdict: 'Best for people comfortable with a terminal who want a small, container-isolated agent in their chat apps and accept Claude or another cloud model as the default; a local Ollama setup is documented but takes manual steps.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',

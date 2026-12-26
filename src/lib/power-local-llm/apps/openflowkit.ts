@@ -39,6 +39,8 @@ export const app: ToolRecord = {
   installEffort: 'hosted',
   installEvidence: 'openflowkit.com and the README (read 2026-12-22): the hosted web app at app.openflowkit.com needs no install or account; docs.openflowkit.com/self-hosting documents docker build + docker run on port 3045 or any static host; the CLI and MCP server run via npx (Node 20.11+). The v2.2.0 release has no downloadable assets and no desktop installers exist.',
   mcpSupport: true, // README: MCP server via `npx -y openflowkit mcp` for Claude Code, Codex, Cursor, VS Code
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, webUi: true, cliTool: true, dockerDeploy: true },
   lastUpstreamUpdate: '2026-11-07',
   lastUpstreamUpdateSource: 'https://github.com/openflowkit/openflowkit/commits/main',
   pqReview: { date: '2026-12-22', version: '2.2.0', versionSourceUrl: 'https://github.com/openflowkit/openflowkit/releases/tag/v2.2.0' },

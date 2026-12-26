@@ -50,11 +50,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/MemTensor/memmy-agent/releases',
   // Attributes read 2026-12-25; a missing key = not stated, never false. voice is not stated in the sources.
-  compare: {
-    localLlm: true, // provider registry defines Ollama, LM Studio, vLLM and OpenVINO Model Server as local providers
-    memory: true, // main function, shared memory stored on the device by default
-    toolUse: true, // terms 8.1/8.3: can manipulate files and run commands
-  },
+  compare: { localLlm: true, memory: true, toolUse: true, mcp: true, ollama: true },
   verdict: 'Best for people who switch between several AI agents and want shared memory on their own computer; use your own model key or a local server if prompts should not pass through the maker, and check the open security report before collecting sensitive histories.',
   lastVerifiedDate: '2026-12-25',
 }

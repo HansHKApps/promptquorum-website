@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/siteboon/claudecodeui',
   mcpSupport: true, // README: MCP configuration synced with ~/.claude; not tested
   pqReview: { date: '2026-12-25', version: '1.37.14', versionSourceUrl: 'https://github.com/siteboon/claudecodeui/releases/tag/v1.37.14' },
-  compare: { agentMode: true, mcp: true },
+  compare: { agentMode: true, mcp: true, desktopApp: true, webUi: true, cliTool: true },
   verdict: 'Best for people who already use Claude Code, Codex, Cursor CLI or OpenCode and want a browser or desktop front end on their own machine; limited by an npm server that listens on all network interfaces unless HOST is set, desktop installers that trail the latest release, and no model of its own.',
   tagline: {
     en: 'Open-source (AGPL-3.0) web and desktop UI for Claude Code, Codex, Cursor CLI and OpenCode that you can run on your own machine; no model of its own, with a paid hosted cloud as an option',

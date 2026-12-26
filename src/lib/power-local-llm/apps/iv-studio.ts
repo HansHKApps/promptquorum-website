@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'استوديو أفلام مجاني بالذكاء الاصطناعي لسطح المكتب بترخيص MIT مع شخصيات متكررة وأصوات وموسيقى ومحرّر، يعمل عبر ComfyUI الخاص بك أو معالج رسوميات سحابي',
     ko: '고정 캐릭터, 목소리, 음악, 편집기를 갖추고 내 ComfyUI 또는 클라우드 GPU로 구동하는 MIT 라이선스의 무료 데스크톱 AI 영화 스튜디오',
   },
+  compare: { inpainting: true, videoGeneration: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'iv-studio-review',
   pqReview: { date: '2026-12-25', version: '1.3.2', versionSourceUrl: 'https://github.com/hollisorg/iv-studio/releases/tag/v1.3.2' },
   verdict: 'Best for Windows users with a 24 GB NVIDIA card (or a cloud GPU account) who want a free all-in-one tool for short AI films and have checked the MiniMax H3 licence for their location; limited by the EU, UK, South Korea and US exclusion, Mac cloud-only rendering and Mac and Linux builds the README says are untried.',

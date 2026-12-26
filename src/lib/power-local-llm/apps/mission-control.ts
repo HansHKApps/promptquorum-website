@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   reviewSlug: 'mission-control-review', // dedicated PromptQuorum review — added 2026-09-19
   pqReview: { date: '2026-09-20', version: 'v2.3.0', versionSourceUrl: 'https://github.com/builderz-labs/mission-control/releases/tag/v2.3.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
-  compare: { dockerDeploy: true, mcp: true },
+  compare: { dockerDeploy: true, mcp: true, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-12-05', // GitHub release v2.4.0, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/builderz-labs/mission-control',

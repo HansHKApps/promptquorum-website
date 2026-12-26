@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     zh: '适用于 iPhone、iPad 和 Mac 的聊天应用，使用下载的开放模型，据开发者称不收集数据；一个模型免费，其余需付费解锁',
     ko: '내려받은 오픈 모델로 대화하는 iPhone·iPad·Mac용 채팅 앱. 제작자에 따르면 데이터를 수집하지 않으며, 모델 하나는 무료이고 나머지는 유료 해제',
   },
+  compare: { builtInEngine: true, modelDownloads: true, },
   reviewSlug: 'privacy-ai-review',
   pqReview: {
     date: '2026-12-26',

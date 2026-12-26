@@ -72,7 +72,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/kizuna-ai-lab/sokuji/releases/tag/v0.59.0',
   },
   // Comparison attributes: each value read in the project's README on 2026-12-23; a missing key = not stated there, never false.
-  compare: { realtime: true, cpuUsable: true }, // README: real-time two-way speech translation; on-device models run on existing CPU and integrated graphics, no expensive GPU needed
+  compare: { realtime: true, cpuUsable: true, localEngine: true }, // README: real-time two-way speech translation; on-device models run on existing CPU and integrated graphics, no expensive GPU needed
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // last commit on main and release v0.59.0 both 2026-12-23 (GitHub, read 2026-12-23)
   lastUpstreamUpdateSource: 'https://github.com/kizuna-ai-lab/sokuji (last commit 2026-12-23; latest release v0.59.0, 2026-12-23)',

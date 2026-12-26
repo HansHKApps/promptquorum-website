@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'talat-review',
   pqReview: { date: '2026-12-25', version: '1.18.0', versionSourceUrl: 'https://talat.app/changelog' },
   verdict: 'Best for Apple silicon Mac and Windows users who want local meeting notes with a one-person licence and will keep the optional cloud summary, sync and remote MCP features off; limited by closed source, a disclosed diagnostic ping, a licence capped at three computers for new purchases and summary quality that PromptQuorum did not test.',
+  compare: { languages: 33, speakerLabels: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-14',
   lastUpstreamUpdateSource: 'https://talat.app/changelog',

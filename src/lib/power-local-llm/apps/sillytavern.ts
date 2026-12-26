@@ -33,6 +33,7 @@ export const app: ToolRecord = {
     ar: 'لعب أدوار ودردشة شخصيات مع lorebooks',
     ko: '로어북이 있는 롤플레이 및 캐릭터 채팅',
   },
+  compare: { lorebooks: true, groupChats: true, ollama: true, customEndpoint: true, multiUser: true, },
   reviewSlug: 'sillytavern-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release 1.19.1 on 2026-11-19, last push 2026-12-11 — newer wins), read 2026-12-12

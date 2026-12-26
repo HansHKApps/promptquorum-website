@@ -50,6 +50,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.sonible.com/pureunmask/',
   },
   verdict: 'Best for people who know which two tracks clash and can route a sidechain in a Mac or Windows DAW; limited by paid closed source, OpenGL 3.2 requirement and undocumented AI; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dawPlugin: true, audioAnalysis: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-20', // maker changelog: 1.1.0 dated 2026-10-20, read 2026-12-25
   lastUpstreamUpdateSource: 'https://www.sonible.com/pureunmask/',

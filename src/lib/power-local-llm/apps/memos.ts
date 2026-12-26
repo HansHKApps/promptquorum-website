@@ -45,6 +45,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.0.36', versionSourceUrl: 'https://github.com/MemTensor/MemOS/releases' },
   // No compare block: compare-schema.ts has no agent-memory segment.
   verdict: 'Best for developers and agent users who want memory they can host and inspect; restrict access, change the default database password and check model addresses before running the server.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, vectorSearch: true, memoryViewer: true, teamSharing: true, managedCloud: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-19', // release memos-local-plugin-v2.0.22
   lastUpstreamUpdateSource: 'https://github.com/MemTensor/MemOS/releases',

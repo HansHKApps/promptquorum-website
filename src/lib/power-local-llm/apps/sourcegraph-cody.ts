@@ -33,6 +33,7 @@ export const app: ToolRecord = {
     ar: 'مساعد كود بالذكاء الاصطناعي مع دعم النماذج المحلية',
     ko: '로컬 모델을 지원하는 AI 코드 어시스턴트',
   },
+  compare: { vscode: true, autocomplete: true, agentMode: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'sourcegraph-cody-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
 }

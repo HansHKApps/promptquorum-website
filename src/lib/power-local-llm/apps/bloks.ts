@@ -95,7 +95,7 @@ export const app: ToolRecord = {
   // Comparison attributes (agent-frameworks segment): verified against the README "Engines and keys" table (Ollama,
   // OpenAI-compatible hosts, "This model can use tools"), the README memory/MCP sections and bloks.dev on 2026-12-24;
   // a missing key means not stated there, never false.
-  compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, mcp: true, toolCalling: true },
+  compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, mcp: true, toolCalling: true, desktopApp: true, approvals: true },
   mcpSupport: true, // README: Bloks is an MCP server for other AI apps, and MCP servers can be attached to an agent
   pqReview: {
     date: '2026-12-24',

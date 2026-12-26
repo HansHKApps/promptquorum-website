@@ -58,6 +58,7 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for Windows photographers who want one program for cataloguing, RAW editing and layers with AI keywording, face recognition, masking and upscaling that ACDSee says run on the PC, and who accept a perpetual licence at $179.99. Limits: closed source, Windows only, activation needs an email address and internet, the four generative tools (image generation, Generative Fill, Generative Edit, AI Remove) use ACDSee\'s cloud, credit terms are unclear, and PromptQuorum did not test anything hands-on.',
+  compare: { upscaling: true, denoise: true, faceTools: true },
   lastVerifiedDate: '2026-10-30',
   lastUpstreamUpdate: '2026-09-16', // release notes, build 20.0.0.4660 (single entry), read 2026-10-30
   lastUpstreamUpdateSource: 'https://www.acdsee.com/en/support/photo-studio-ultimate/release-notes/acuw20en/',

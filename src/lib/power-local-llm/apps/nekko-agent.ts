@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق سطح مكتب مجاني برخصة MIT بخادم نماذج محلي ووكيل ذكاء اصطناعي؛ تقارير الاستخدام والأعطال مفعّلة افتراضيًا عند الإعداد',
     ko: '로컬 모델 서버와 AI 에이전트를 갖춘 MIT 라이선스 무료 데스크톱 앱. 사용 및 충돌 보고서가 설정 시 기본으로 켜져 있음',
   },
+  compare: { desktopApp: true, modelLibrary: true, builtInEngine: true, ollama: true, customEndpoint: true, mcp: true, },
   reviewSlug: 'nekko-agent-review',
   verdict: 'Best for people who want one free, open-source app that runs local models and also works as a coding and task agent with optional online providers; switch off usage and crash reports in setup if unwanted and check the Windows signature, as the project’s own documents disagree. PromptQuorum did not test speed or the connectors.',
   lastVerifiedDate: '2026-12-25',

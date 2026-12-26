@@ -47,6 +47,7 @@ export const app: ToolRecord = {
     ar: 'مولّد عروض تقديمية بالذكاء الاصطناعي مفتوح المصدر (Apache 2.0) يحوّل موجّهًا أو مستندًا إلى عرض PPTX أو PDF قابل للتعديل، باستخدام Ollama أو LM Studio أو نموذج سحابي من اختيارك',
     ko: '프롬프트나 문서를 편집 가능한 PPTX·PDF 슬라이드로 만들어 주는 오픈소스(Apache 2.0) AI 프레젠테이션 생성기로, Ollama, LM Studio 또는 원하는 클라우드 모델을 쓸 수 있습니다',
   },
+  compare: { localLlm: true, dockerDeploy: true, desktopApp: true, apiServer: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'presenton-review',
   pqReview: {
     date: '2026-10-24',

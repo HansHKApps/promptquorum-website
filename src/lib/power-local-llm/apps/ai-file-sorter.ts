@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق سطح مكتب يقترح مجلدات وأسماء ملفات أوضح للملفات غير المنظمة، بنموذج محلي مدمج أو بحسابك الخاص في OpenAI أو Gemini، ولا يغيّر شيئًا قبل موافقتك',
     ko: '흩어진 파일에 대해 폴더와 더 알아보기 쉬운 파일 이름을 제안하는 데스크톱 앱으로, 내장 로컬 모델이나 본인의 OpenAI·Gemini 계정을 사용할 수 있으며 승인하기 전에는 아무것도 바꾸지 않습니다',
   },
+  compare: { localLlm: true, },
   reviewSlug: 'ai-file-sorter-review',
   pqReview: {
     date: '2026-10-28',

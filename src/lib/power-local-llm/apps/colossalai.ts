@@ -30,6 +30,8 @@ export const app: ToolRecord = {
   installEvidence: 'README: pip install colossalai (Linux only) or docker pull hpcaitech/colossalai:0.6.0; checked 2026-12-25',
   // No HQ flag: no privacy policy, terms or imprint found on colossalai.org.
   pqReview: { date: '2026-12-25', version: '0.6.0', versionSourceUrl: 'https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0' },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, multiGpu: true, modelParallel: true, pythonLibrary: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/hpcaitech/ColossalAI/commits/main',

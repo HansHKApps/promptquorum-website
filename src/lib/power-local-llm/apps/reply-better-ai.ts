@@ -47,6 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'reply-better-ai-review',
   pqReview: { date: '2026-12-25', version: '1.8.1', versionSourceUrl: 'https://github.com/dantnan/reply-better-ai/releases/tag/v1.8.1' },
   verdict: 'Best for desktop Chrome or Firefox users who want to polish short messages with a free on-device or local model; the on-device mode lists 22 GB of free disk and the local server needs a CORS setting.',
+  compare: { summarize: true, ollama: true, customEndpoint: true, mcp: false },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-08',
   lastUpstreamUpdateSource: 'https://github.com/dantnan/reply-better-ai/releases/tag/v1.8.1',

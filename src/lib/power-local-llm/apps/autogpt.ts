@@ -42,6 +42,7 @@ export const app: ToolRecord = {
   // does (currently autogpt-platform-beta-v0.8.0). Setting a version here
   // would misattribute the Platform's tag to Classic. Repo-wide stats
   // (stars/issues/push date) verified 2026-09-20 instead — see the article.
+  compare: { localLlm: true, ollama: true },
   lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-12-15', // GitHub API pushed_at 2026-12-15 (newer than latest release autogpt-platform-beta-v0.12.3, 2026-12-09), read 2026-12-15; classic/ itself last touched 2026-12-07
   lastUpstreamUpdateSource: 'https://github.com/Significant-Gravitas/AutoGPT',

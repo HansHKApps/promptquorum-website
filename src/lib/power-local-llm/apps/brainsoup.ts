@@ -45,7 +45,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق سطح مكتب لنظام Windows لإنشاء وكلاء ذكاء اصطناعي وغرف دردشة متعددة الوكلاء؛ بحسب المطوّر يعمل مع النماذج السحابية ومع النماذج المحلية عبر Ollama أو خوادم متوافقة مع OpenAI؛ اشتراك يبدأ من 5 دولارات شهريًا',
     ko: 'AI 에이전트와 멀티 에이전트 채팅방을 만드는 Windows 데스크톱 앱. 개발사에 따르면 클라우드 모델과 함께 Ollama 또는 OpenAI 호환 서버를 통한 로컬 모델도 사용할 수 있음. 구독 월 5달러부터',
   },
-  compare: { builtInEngine: false, ollama: true, customEndpoint: true, fileChat: true },
+  compare: { builtInEngine: false, ollama: true, customEndpoint: true, fileChat: true, desktopApp: true },
   reviewSlug: 'brainsoup-review',
   pqReview: {
     date: '2026-12-24',

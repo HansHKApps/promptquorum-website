@@ -37,13 +37,7 @@ export const app: ToolRecord = {
   installEvidence: 'Checked 2026-12-25: github.com/quo-ai/quo/releases/latest/download/Quo-mac-universal.dmg answers with a file download; the README also lists a Windows setup exe, a Linux AppImage, a browser version and Google Play; a one-line shell install script is offered as well.',
   hqCountry: 'GB',
   hqCountrySource: 'https://quo.computer/privacy/',
-  compare: {
-    builtInEngine: true,
-    ollama: true,
-    mcp: true,
-    fileChat: true,
-    voice: true,
-  },
+  compare: { builtInEngine: true, ollama: true, mcp: true, fileChat: true, voice: true, },
   tagline: {
     en: 'Open-source app that runs open models offline on desktop, in the browser and on Android, with optional paid cloud models and your own API keys; Apache 2.0',
     de: 'Open-Source-App, die offene Modelle offline auf dem Desktop, im Browser und auf Android ausführt, mit optionalen kostenpflichtigen Cloud-Modellen und eigenen API-Schlüsseln; Apache 2.0',

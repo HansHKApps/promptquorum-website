@@ -27,6 +27,8 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['mac', 'win', 'linux'],
   installEvidence: "Checked 2026-12-25: README \"Get started\": curl -fsSL https://leanctx.com/install.sh | sh (macOS, Linux); brew; npm install -g lean-ctx-bin (also Windows); cargo.",
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, mcpServer: true, codeContext: true },
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/yvgude/lean-ctx/releases/tag/v3.12.28',
   pqReview: {"date": "2026-12-25", "version": "3.12.28", "versionSourceUrl": "https://github.com/yvgude/lean-ctx/releases/tag/v3.12.28"},

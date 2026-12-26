@@ -47,6 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'waifu2x-extension-gui-review',
   pqReview: { date: '2026-12-25', version: '3.144.01', versionSourceUrl: 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.01' },
   verdict: 'For Windows users who want one program for upscaling and frame interpolation in personal projects and accept a roughly 1.5 GB download and a custom licence; limited by a Windows-only package, a personal-use-only free licence and no PromptQuorum testing.',
+  compare: { upscaling: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-13',
   lastUpstreamUpdateSource: 'https://github.com/AaronFeng753/Waifu2x-Extension-GUI/releases/tag/v3.144.16-beta',

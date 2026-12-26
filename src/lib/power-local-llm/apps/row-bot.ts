@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's README (raw, 2026-12-22); a missing key = not stated there, never false.
   // localLlm: "models on your own computer (Ollama, LM Studio, vLLM or llama.cpp, or one Row-Bot downloads for you)"; voice: "Talk like a person ... Whisper ... Kokoro";
   // memory: "remembers what matters in a local knowledge graph"; toolUse: "Tools - web search, files, shell, Row-Bot's own browser".
-  compare: { localLlm: true, voice: true, memory: true, toolUse: true },
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, mcp: true, ollama: true },
   mcpSupport: true,
   tagline: {
     en: 'Open-source local-first desktop AI assistant (formerly Thoth) with memory, workflows and approvals; use Ollama or another local server, or a hosted model',

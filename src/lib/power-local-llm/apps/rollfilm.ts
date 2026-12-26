@@ -47,5 +47,6 @@ export const app: ToolRecord = {
     ko: '설명으로 찾는 로컬 검색과 선택형 Immich 동기화를 갖춘 무료 사진 관리·RAW 편집 데스크톱 앱',
   },
   reviewSlug: 'rollfilm-review',
+  compare: { denoise: true },
   lastVerifiedDate: '2026-12-25',
 }

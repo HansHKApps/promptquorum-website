@@ -62,6 +62,7 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for Mac, iPhone and iPad photographers who want one RAW-capable editor with ML-assisted selections, denoising, upscaling and cropping that the maker says are built on Core ML and Apple silicon, under one licence for all devices. Limits: closed source and Apple platforms only, the maker does not state per feature where ML runs or whether the app works offline, the newest App Store version is dated 27 August 2026 (more than 90 days old), and PromptQuorum did not test anything hands-on.',
+  compare: { upscaling: true, denoise: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-08-27', // App Store version history: 3.4.15, "Aug 27" (datetime 2026-08-27), read 2026-12-24
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/photomator-photo-editor/id1444636541',

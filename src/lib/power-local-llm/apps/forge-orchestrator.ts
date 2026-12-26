@@ -48,6 +48,8 @@ export const app: ToolRecord = {
   verdict: 'Best for developers already running two or more coding agents on one repository who want a shared task log in the terminal; it is alpha, its file locks do not block writes, versions before 1.8.8 have security advisories, and PromptQuorum has not tested it.',
   hqCountry: 'US',
   hqCountrySource: 'https://nxtg.ai/legal/privacy-policy',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.8.8',

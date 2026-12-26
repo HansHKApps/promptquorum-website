@@ -5,7 +5,7 @@
 // Notes:
 // - Local/cloud (maker statements): self-host with browser Whisper (Transformers.js), Ollama or LM Studio keeps transcription on the user's hardware;
 //   recordings are pulled from Plaud's cloud; cloud providers (OpenAI, Groq, ElevenLabs etc.) and Hosted Pro (Mynah) are optional. Label hybrid.
-// - compare: the README/site state none of the speech-to-text attributes without qualification (speaker labels only via ElevenLabs/OpenAI cloud models) -> omitted.
+// - compare: only apiServer (read-only API) is set; speaker labels exist only via ElevenLabs/OpenAI cloud models, so the other speech-to-text attributes are omitted.
 // - Hardware: no RAM/VRAM figure stated.
 // - HQ: the hosted service is operated by PERIER sp. z o.o., Szczecin, Poland; terms governed by the laws of Poland (legal constants in the repo).
 // - riffado.com/privacy answered 404 on 2026-12-25; the policy text was read from the repository.
@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     ar: 'أداة تفريغ صوتي مفتوحة المصدر وقابلة للاستضافة الذاتية لأجهزة تسجيل Plaud، مع Whisper في المتصفح أو Ollama أو مزودين سحابيين',
     ko: 'Plaud 녹음기용 오픈소스 전사 도구. 직접 호스팅할 수 있으며 브라우저 Whisper, Ollama, 클라우드를 지원',
   },
+  compare: { apiServer: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'riffado-review',
   verdict: 'Best for owners of a Plaud Note, Note Pro or NotePin who want their transcripts on a server they control and can run Docker; limited to Plaud devices, dependent on Plaud’s cloud and unofficial for Plaud, with an open user report that Ollama rejects the Ogg audio and speaker labels only through cloud models.',
   lastVerifiedDate: '2026-12-25',

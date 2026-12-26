@@ -47,6 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'vapourkit-review',
   pqReview: { date: '2026-12-25', version: '2.1.0', versionSourceUrl: 'https://github.com/Kim2091/vapourkit/releases/tag/v2.1.0' },
   verdict: 'Best for people with a Windows PC and a recent GPU who upscale personal videos and accept non-commercial model licenses; limited by Linux builds that are nightly only, a Ko-fi download page, no privacy or terms page and speed and quality claims PromptQuorum could not check.',
+  compare: { upscaling: true, batch: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-08', // release v2.1.0 (a fix commit followed on 2026-12-10)
   lastUpstreamUpdateSource: 'https://github.com/Kim2091/vapourkit/releases/tag/v2.1.0',

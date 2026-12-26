@@ -59,6 +59,8 @@ export const app: ToolRecord = {
   },
   hqCountry: 'JP',
   hqCountrySource: 'https://labelme.io/privacy-policy',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, labelImages: true, autoLabel: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // GitHub pushed_at 2026-12-23T08:07Z (API, 2026-12-23); latest release v7.11.1 published 2026-11-25
   lastUpstreamUpdateSource: 'https://github.com/wkentaro/labelme (last commit 2026-12-23; latest release v7.11.1 on 2026-11-25)',

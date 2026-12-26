@@ -46,6 +46,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق ملاحظات مجاني لأجهزة iPhone وiPad وMac ينفّذ ذكاءه الاصطناعي على الجهاز بحسب المطوّر؛ يتطلب iOS 26.2 أو macOS 26، وواجهته بالإنجليزية، ولا مزامنة بين الأجهزة',
     ko: '개발자에 따르면 AI를 기기에서 실행하는 iPhone·iPad·Mac용 무료 노트 앱. iOS 26.2 또는 macOS 26 필요, 영어 화면, 기기 간 동기화 없음',
   },
+  compare: { localLlm: true, multiFormat: true, citations: true, desktopApp: true, noteApp: 'Own notes app (iPhone, iPad, Mac)', semanticSearch: true, chatNotes: true, },
   reviewSlug: 'local-ai-notes-review',
   pqReview: { date: '2026-12-26', version: '1.7', versionSourceUrl: 'https://itunes.apple.com/lookup?id=6761732368' },
   mcpSupport: false,

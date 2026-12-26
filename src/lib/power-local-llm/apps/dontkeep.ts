@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق محادثة مجاني لـ iPhone يشغّل نماذج Gemma على الهاتف؛ تضيف السياسة مهلة محو، ويتطلب الإملاء iOS 26',
     ko: 'Gemma 모델을 휴대폰에서 실행하는 무료 iPhone 채팅 앱으로, 방침이 삭제 유예를 덧붙이고 음성 입력에는 iOS 26이 필요함',
   },
+  compare: { offline: true, modelDownloads: true, voice: true, visionInput: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'dontkeep-review',
   pqReview: {
     date: '2026-12-26',

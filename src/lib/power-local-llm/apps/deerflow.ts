@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/bytedance/deer-flow/commits/main',
   mcpSupport: true,
   pqReview: { date: '2026-12-25', version: '2.2.0', versionSourceUrl: 'https://github.com/bytedance/deer-flow/releases/tag/v2.2.0' },
-  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true },
+  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true, mcp: true, webUi: true, cliTool: true },
   tagline: {
     en: 'Open-source (MIT) self-hosted agent harness with sub-agents and sandboxes; tool approval is off by default',
     de: 'Selbst gehostetes Open-Source-Agentensystem (MIT) mit Sub-Agenten und Sandboxes; Werkzeugfreigabe ab Werk aus',

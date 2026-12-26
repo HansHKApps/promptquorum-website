@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'GitHub Releases v3.13.0 (2026-12-10) and smartsub.linxiaodong.com/download list SmartSub_Windows_3.13.0_x64.exe, SmartSub_Mac_3.13.0_arm64.dmg and _x64.dmg, SmartSub_Linux_3.13.0_amd64.deb and _x86_64.AppImage; a Homebrew cask also exists. Checked 2026-12-22.',
-  compare: { cpuUsable: true },
+  compare: { cpuUsable: true, localEngine: true, subtitles: true, ollama: true },
   lastUpstreamUpdate: '2026-12-10',
   lastUpstreamUpdateSource: 'https://github.com/buxuku/SmartSub/releases/tag/v3.13.0',
   pqReview: { date: '2026-12-22', version: '3.13.0', versionSourceUrl: 'https://github.com/buxuku/SmartSub/releases/tag/v3.13.0' },

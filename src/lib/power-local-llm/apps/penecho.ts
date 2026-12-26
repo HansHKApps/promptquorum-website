@@ -39,6 +39,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win'],
   installEvidence: 'penecho.ai/downloads.html and github.com/penecho/penecho/releases/tag/v1.5.1, checked 2026-12-23: macOS 13+ and Windows 10+ desktop installers (assets include PenEcho mac arm64/x64 .dmg and .zip and PenEcho-Setup-1.5.1-win-x64.exe with SHA256SUMS); browser use at penecho.ai needs no install; Linux has no installer asset (npm install -g penecho with Node 22.19+, or run from source).',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, desktopApp: true, webUi: true, cliTool: true },
   lastUpstreamUpdate: '2026-12-03',
   lastUpstreamUpdateSource: 'https://github.com/penecho/penecho/releases/tag/v1.5.1',
   pqReview: { date: '2026-12-23', version: '1.5.1', versionSourceUrl: 'https://github.com/penecho/penecho/releases/tag/v1.5.1' },

@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   reviewSlug: 'marimo-review',
   pqReview: { date: '2026-12-25', version: '0.26.1', versionSourceUrl: 'https://github.com/marimo-team/marimo/releases/tag/0.26.1' },
   mcpSupport: true, // documented as experimental (docs/guides/editor_features/mcp.md), so left out of the compare table
-  compare: { localLlm: true, ollama: true, vscode: true, jetbrains: true, agentMode: true, autocomplete: true }, // docs: ai_completion, llm_providers, installation (VS Code and PyCharm extensions)
+  compare: { localLlm: true, ollama: true, vscode: true, jetbrains: true, agentMode: true, autocomplete: true, mcp: true, webUi: true, cliTool: true }, // docs: ai_completion, llm_providers, installation (VS Code and PyCharm extensions)
   verdict: 'Best for Python data work where you want notebooks stored as plain .py files and AI help from a local model; limited by AI features that need setup, and a Full access chat mode that can run code on your machine without review.',
   hqCountry: 'US',
   hqCountrySource: 'https://marimo.io/pages/legal/terms', // Marimo Inc., governing law State of New York

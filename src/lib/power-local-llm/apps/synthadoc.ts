@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   hqCountry: 'CA',
   hqCountrySource: 'https://axoviq.com/privacy', // privacy policy: Axoviq "is based in Toronto, Canada" (no imprint page exists)
   mcpSupport: true, // README: 12-tool MCP server
+  compare: { localLlm: true, multiFormat: true, citations: true, dockerDeploy: true, apiServer: true, noteApp: 'Obsidian', semanticSearch: true, chatNotes: true, },
   reviewSlug: 'synthadoc-review',
   pqReview: {
     date: '2026-12-25',

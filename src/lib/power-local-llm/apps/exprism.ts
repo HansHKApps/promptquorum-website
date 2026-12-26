@@ -109,7 +109,7 @@ export const app: ToolRecord = {
       ]
     }
   },
-  compare: { noteApp: 'Built-in notes (plain files)', localLlm: true }, // verified 2026-12-15: exprism.app/en/features/local-ai/
+  compare: { noteApp: 'Built-in notes (plain files)', localLlm: true, ollama: true }, // verified 2026-12-15: exprism.app/en/features/local-ai/
   verdict: 'A one-person creator workspace with local AI that works offline; closed source, Early Access, last update September 2026.',
   reviewSlug: 'exprism-review',
   pqReview: {

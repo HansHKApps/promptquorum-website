@@ -43,6 +43,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '3.3.9', versionSourceUrl: 'https://github.com/krillinai/OpenCreator/releases' },
   // No compare block: the speech-to-text comparison attributes are not stated clearly enough by the README to fill them.
   verdict: 'Best for creators who want translation, subtitles and dubbing in one desktop app; limited by usage reporting that is on by default, cloud-dependent generation, no found privacy policy and features PromptQuorum did not test.',
+  compare: { subtitles: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/krillinai/OpenCreator/releases',

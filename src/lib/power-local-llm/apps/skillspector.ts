@@ -28,6 +28,8 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://www.nvidia.com/en-us/about-nvidia/privacy-policy/',
   pqReview: { date: '2026-12-25', version: '2.14.0', versionSourceUrl: 'https://github.com/NVIDIA/SkillSpector/releases/tag/v2.14.0' },
   verdict: 'A free first filter for third-party agent skills; choose the provider or use --no-llm before scanning private files.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, cliTool: true, promptInjection: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-17',
   lastUpstreamUpdateSource: 'https://github.com/NVIDIA/SkillSpector/commits/main',

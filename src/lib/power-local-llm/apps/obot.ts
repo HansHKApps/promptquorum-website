@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/obot-platform/obot/releases/tag/v0.30.0',
   },
   // Comparison attributes read 2026-12-25 from docs.obot.ai v0.30.0 (LLM gateway, model providers, routing and fallbacks).
-  compare: { openaiApi: true, localModels: true, fallback: true },
+  compare: { openaiApi: true, localModels: true, fallback: true, ollama: true, webUi: true, cliTool: true, dockerDeploy: true },
   verdict: 'Best for teams that need to govern model and MCP tool access in one place and can run containers; limited by settings that must be checked for outbound connections, by user limits in the free edition, and by PromptQuorum not having tested it.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18',

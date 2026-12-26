@@ -53,6 +53,8 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://mattermost.com/terms-of-use/',
   verdict: 'Best for organizations already running Mattermost; without a paid license it is a single assistant in direct messages.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, dockerDeploy: true, localLlm: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18', // latest commit on the default branch; release 2.16.0 on 2026-12-17
   lastUpstreamUpdateSource: 'https://github.com/mattermost/mattermost-plugin-agents/commits/master',

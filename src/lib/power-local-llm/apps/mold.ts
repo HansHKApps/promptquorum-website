@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     ar: 'مولّد صور وفيديو مجاني بترخيص MIT مكتوب بلغة Rust لوحدات رسوميات NVIDIA CUDA أو Apple Silicon؛ ومثبّت Windows المنشور للمعالج والمضيفين البعيدين فقط',
     ko: 'NVIDIA CUDA 또는 Apple Silicon GPU용 Rust 기반 무료 MIT 이미지·영상 생성 도구. 공개된 Windows 설치 파일은 CPU와 원격 호스트 전용',
   },
+  compare: { inpainting: true, videoGeneration: true, apiServer: true, },
   reviewSlug: 'mold-review',
   pqReview: { date: '2026-12-25', version: '0.37.0', versionSourceUrl: 'https://github.com/utensils/mold/releases/tag/v0.37.0' },
   mcpSupport: false,

@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/RWKV-APP/RWKV_APP/releases/tag/4.9.4%2B769',
   },
   verdict: 'Best for RWKV enthusiasts who want the project\'s own free app on a phone or computer and accept an early-stage release; limited by an experimental status, a device warning for larger models on older iPhones, no privacy policy read and speed, quality and privacy claims that were not tested.',
+  compare: { builtInEngine: true, voice: true, offline: true, modelDownloads: true, visionInput: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18', // GitHub release 4.9.4+769, read 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/RWKV-APP/RWKV_APP/releases/tag/4.9.4%2B769',

@@ -39,7 +39,7 @@ export const app: ToolRecord = {
     ko: '로컬 Ollama 모델이나 클라우드 LLM으로 전체 책과 문서(EPUB, TXT, SRT)를 번역하며, 서식을 유지하고 중단된 지점부터 이어서 번역한다',
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
-  compare: { localLlm: true, ollama: true },
+  compare: { localLlm: true, ollama: true, localEngine: true, documents: true, subtitles: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-12-09', // GitHub newest activity (release v1.7.2 2026-11-27), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/hydropix/TranslateBooksWithLLMs',

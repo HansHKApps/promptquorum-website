@@ -65,6 +65,7 @@ export const app: ToolRecord = {
   },
   hqCountry: 'US',
   hqCountrySource: 'https://www.genspark.ai/terms',
+  compare: { documentEditor: true, customEndpoint: true, mcp: true },
   lastVerifiedDate: '2026-11-20',
   lastUpstreamUpdate: '2026-11-19', // GitHub API read 2026-11-20: latest release v0.13.615 published 2026-11-19T14:12Z, last push 2026-11-19T14:12Z
   lastUpstreamUpdateSource: 'https://github.com/genspark-ai/genoffice/releases/tag/v0.13.615 (release and last push 2026-11-19)',

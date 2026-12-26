@@ -39,7 +39,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'openbot-review',
   pqReview: { date: '2026-12-25', version: '0.96.4', versionSourceUrl: 'https://github.com/openbot-hub/openbot/releases/tag/v0.96.4' },
-  compare: { localLlm: true, toolUse: true },
+  compare: { localLlm: true, toolUse: true, ollama: true, desktopApp: true, webUi: true },
   verdict: 'Best for noncommercial users who want several agents in one desktop app and will restrict the default full access; commercial use needs a paid licence.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

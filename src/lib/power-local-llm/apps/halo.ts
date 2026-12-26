@@ -48,6 +48,7 @@ export const app: ToolRecord = {
     ar: 'محطة عمل ذكاء اصطناعي مفتوحة المصدر لسطح المكتب للدردشة ووكلاء البرمجة ومتصفح يتحكم فيه الذكاء الاصطناعي ومستندات Office، مع «Digital Humans» دائمين ووصول عن بُعد',
     ko: '채팅, 코딩 에이전트, AI가 조작하는 브라우저, Office 문서를 지원하고 상시 동작하는 "Digital Human"과 원격 접속을 갖춘 오픈소스 데스크톱 AI 워크스테이션',
   },
+  compare: { builtInEngine: false, customEndpoint: true, mcp: true, fileChat: true, multiFormat: true, citations: true, desktopApp: true, codeExecution: true, webBrowsing: true, memory: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; false only where the sources say so; missing key = not stated
   reviewSlug: 'halo-review',
   pqReview: {
     date: '2026-12-19',

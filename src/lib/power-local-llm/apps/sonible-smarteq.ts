@@ -50,6 +50,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.sonible.com/products/smarteq4/',
   },
   verdict: 'Best for people who mix many tracks in a Mac or Windows DAW and want a learned filter curve plus a full manual equalizer; limited by closed source, a paid licence, no support for fully sandboxed DAWs, one plug-in type per group and no published statement on offline use.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dawPlugin: true, audioAnalysis: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-28',
   lastUpstreamUpdateSource: 'https://www.sonible.com/products/smarteq4/',

@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'void-review',
   pqReview: { date: '2026-12-25', version: '0.2.77', versionSourceUrl: 'https://github.com/voideditor/void/releases/tag/v0.2.77' },
   // Comparison attributes from the source code and website on 2026-12-25; a missing key = not stated, never false.
-  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true },
+  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, desktopApp: true },
   verdict: 'Best for developers who want an open-source workspace for several coding agents and accept a Void account; limited by the sign-in requirement, desktop analytics on by default and team sharing defaults, and it is not the earlier VS Code-based Void editor.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // release v0.2.77, GitHub API, read 2026-12-25

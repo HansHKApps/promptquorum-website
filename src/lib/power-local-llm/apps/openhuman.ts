@@ -58,7 +58,7 @@ export const app: ToolRecord = {
   // Comparison attributes (autonomous-agents segment): each value from the project's README and docs, read 2026-12-23; a missing key = not stated there, never false.
   // localLlm/ollama: README "Local models (Ollama, LM Studio, MLX)"; codeExecution: README "shell and coder" native tools; webBrowsing: README "drives a real Chrome browser";
   // memory: README built-in memory recalled every turn; sandbox: README "sandboxed execution (OS jail or Docker)".
-  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true, sandbox: true },
+  compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true, sandbox: true, cliTool: true },
   pqReview: {
     date: '2026-12-23',
     version: '0.64.15',

@@ -45,6 +45,8 @@ export const app: ToolRecord = {
   reviewSlug: 'vibe-trading-review',
   pqReview: { date: '2026-12-25', version: '0.1.21', versionSourceUrl: 'https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.21' },
   verdict: 'Best for technically able users who want to study agent-based financial research on their own machine; broker trading is experimental per the maintainers, and nothing it produces is investment advice.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, dockerDeploy: true, backtesting: true, paperTrading: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/HKUDS/Vibe-Trading/commits/main',

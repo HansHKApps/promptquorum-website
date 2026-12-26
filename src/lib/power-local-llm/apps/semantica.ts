@@ -49,6 +49,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://pypi.org/project/semantica/',
   },
   verdict: 'Best for developers who must reconstruct why an agent acted and can build around a library; it explains the system around the model, not the model’s own reasoning.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23', // default-branch code fixes (release 0.8.0: 2026-12-08)
   lastUpstreamUpdateSource: 'https://github.com/semantica-agi/semantica',

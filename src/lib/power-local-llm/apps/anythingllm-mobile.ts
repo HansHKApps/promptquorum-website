@@ -33,6 +33,7 @@ export const app: ToolRecord = {
     ar: 'وصول عن بُعد إلى مساحة عملك المحلية في AnythingLLM',
     ko: '로컬 AnythingLLM 워크스페이스에 대한 원격 접근',
   },
+  compare: { localLlm: true, citations: true, desktopApp: false, offline: true, modelDownloads: true, },
   reviewSlug: 'anythingllm-mobile-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-08', // GitHub release v1.4.0, read 2026-12-12

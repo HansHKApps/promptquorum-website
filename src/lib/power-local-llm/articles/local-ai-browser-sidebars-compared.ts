@@ -61,14 +61,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**All four can use Ollama, but only if you set it up; several of them use cloud models otherwise.**`,
+    leadAnswerBlock: `**All of them can use Ollama, but only if you set it up; several use cloud models otherwise.**`,
     quickAnswerTop: {
       en: {
         question: `Which local AI browser sidebar should I use?`,
         answer: `To keep your browser habits and add a local model, Brave Leo. For an open-source AI browser with agent and MCP features, BrowserOS. For a Windows or Linux browser with many agent workflows, LastBrowser. For a summary sidebar inside Chrome or Edge, PageGrok.`,
         bullets: [
           `${N} options in one table, from each maker’s website or documentation.`,
-          `Three are complete browsers, one is an extension.`,
+          `Some are complete browsers, others are extensions.`,
           `Cloud models are the default or an option in these products.`,
           `A dash means “not stated”, not “not available”.`,
         ],
@@ -171,9 +171,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `Do these sidebars work fully offline?`, a: `With a local model the answer is generated on your computer, but the page itself still comes from the web. Cloud models send page content to a provider.` },
-          { q: `Which of them are free?`, a: `BrowserOS is listed as free and LastBrowser as free for personal use. Brave Leo and PageGrok have free tiers and paid options.` },
+          { q: `Which of them are free?`, a: `BrowserOS is listed as free and LastBrowser as free for personal use. Brave Leo and PageGrok have free tiers and paid options. The table lists more apps than named here; check the matching column for the rest.` },
           { q: `Is BrowserOS the same as BrowserOS neo?`, a: `No. The maker’s main pages now present BrowserOS neo, a separate browser for coding agents. This table covers the original BrowserOS.` },
-          { q: `Can I use Ollama in all of them?`, a: `All four state Ollama support, which you have to set up yourself.` },
+          { q: `Can I use Ollama in all of them?`, a: `All of them state Ollama support, which you have to set up yourself.` },
           { q: `Is it safe to let an agent use my accounts?`, a: `Treat it as giving someone access to your logged-in browser. Review actions, and avoid banking and other sensitive accounts.` },
           { q: `What does a dash in the comparison table mean?`, a: `The maker’s website, README or store listing does not state that attribute. It does not mean the feature is missing.` },
           { q: `Does “local” mean my files never leave my device?`, a: `Not necessarily. The “Runs” column reflects what the maker documents, and optional online features can send data. Read the data section of the app’s review before processing sensitive files.` },
@@ -253,14 +253,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Alle vier können Ollama nutzen, aber nur wenn Sie es einrichten; sonst verwenden mehrere davon Cloud-Modelle.**`,
+    leadAnswerBlock: `**Alle können Ollama nutzen, aber nur, wenn Sie es einrichten; mehrere nutzen sonst Cloud-Modelle.**`,
     quickAnswerTop: {
       de: {
         question: `Welche KI-Seitenleiste mit lokaler Option sollte ich nehmen?`,
         answer: `Wenn Sie Ihre Browsergewohnheiten behalten wollen: Brave Leo. Für einen quelloffenen KI-Browser mit Agent und MCP: BrowserOS. Für Windows oder Linux mit vielen Agenten-Abläufen: LastBrowser. Für Zusammenfassungen in Chrome oder Edge: PageGrok.`,
         bullets: [
           `${N} Optionen in einer Tabelle, laut Website oder Dokumentation.`,
-          `Drei sind vollständige Browser, eine ist eine Erweiterung.`,
+          `Einige sind vollständige Browser, andere Erweiterungen.`,
           `Cloud-Modelle sind bei diesen Produkten Standard oder Option.`,
           `Ein Strich bedeutet „nicht angegeben“, nicht „nicht vorhanden“.`,
         ],
@@ -363,9 +363,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Funktionieren diese Seitenleisten komplett offline?`, a: `Mit lokalem Modell entsteht die Antwort auf Ihrem Rechner, die Seite selbst kommt aber aus dem Netz. Cloud-Modelle senden Seiteninhalte an einen Anbieter.` },
-          { q: `Welche sind kostenlos?`, a: `BrowserOS ist als kostenlos geführt, LastBrowser als kostenlos für private Nutzung. Brave Leo und PageGrok haben Gratisstufen und bezahlte Optionen.` },
+          { q: `Welche sind kostenlos?`, a: `BrowserOS ist als kostenlos geführt, LastBrowser als kostenlos für private Nutzung. Brave Leo und PageGrok haben Gratisstufen und bezahlte Optionen. Die Tabelle führt mehr Apps auf als hier genannt; die übrigen finden Sie in der passenden Spalte.` },
           { q: `Ist BrowserOS dasselbe wie BrowserOS neo?`, a: `Nein. Die Hauptseiten des Anbieters zeigen inzwischen BrowserOS neo, einen eigenen Browser für Coding-Agenten. Diese Tabelle behandelt das ursprüngliche BrowserOS.` },
-          { q: `Kann ich Ollama in allen nutzen?`, a: `Alle vier nennen Ollama-Unterstützung, die Sie selbst einrichten.` },
+          { q: `Kann ich Ollama in allen nutzen?`, a: `Alle geben Ollama-Unterstützung an; Sie müssen Ollama selbst einrichten.` },
           { q: `Ist es sicher, einen Agenten meine Konten nutzen zu lassen?`, a: `Das ist wie ein Zugang zu Ihrem angemeldeten Browser. Prüfen Sie die Aktionen und meiden Sie Banking und andere sensible Konten.` },
           { q: `Sind diese Seitenleisten DSGVO-tauglich?`, a: `Das lässt sich pauschal nicht sagen. Entscheidend sind Ihre Rechtsgrundlage, das gewählte Modell und bei Cloud-Diensten ein Vertrag zur Auftragsverarbeitung. Dies ist keine Rechtsberatung.` },
           { q: `Eignen sie sich für den deutschen Mittelstand?`, a: `Prüfen Sie Lizenz, zentrale Verwaltung, Datenfluss und Ihre IT-Vorgaben, etwa nach BSI-Grundschutz. Laut Website von LastBrowser braucht die gewerbliche Nutzung eine Lizenz.` },
@@ -447,14 +447,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Les quatre peuvent utiliser Ollama, mais seulement si vous le configurez ; plusieurs emploient sinon des modèles cloud.**`,
+    leadAnswerBlock: `**Tous peuvent utiliser Ollama, mais seulement si vous l’installez ; plusieurs utilisent sinon des modèles cloud.**`,
     quickAnswerTop: {
       fr: {
         question: `Quelle barre latérale IA à option locale choisir ?`,
         answer: `Pour garder vos habitudes : Brave Leo. Pour un navigateur IA libre avec agent et MCP : BrowserOS. Pour Windows ou Linux avec de nombreux scénarios d’agent : LastBrowser. Pour des résumés dans Chrome ou Edge : PageGrok.`,
         bullets: [
           `${N} options dans un tableau, d’après le site ou la documentation.`,
-          `Trois sont des navigateurs complets, une est une extension.`,
+          `Certains sont des navigateurs complets, d’autres des extensions.`,
           `Les modèles cloud sont la valeur par défaut ou une option.`,
           `Un tiret signifie « non indiqué », pas « absent ».`,
         ],
@@ -557,9 +557,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquemment posées`,
         faqs: [
           { q: `Fonctionnent-elles entièrement hors ligne ?`, a: `Avec un modèle local, la réponse est produite sur votre ordinateur, mais la page vient du web. Les modèles cloud envoient son contenu à un fournisseur.` },
-          { q: `Lesquelles sont gratuites ?`, a: `BrowserOS est répertorié comme gratuit, LastBrowser comme gratuit pour un usage personnel. Brave Leo et PageGrok ont des offres gratuites et payantes.` },
+          { q: `Lesquelles sont gratuites ?`, a: `BrowserOS est répertorié comme gratuit, LastBrowser comme gratuit pour un usage personnel. Brave Leo et PageGrok ont des offres gratuites et payantes. Le tableau contient d’autres applications que celles citées ici ; consultez la colonne correspondante pour les autres.` },
           { q: `BrowserOS est-il identique à BrowserOS neo ?`, a: `Non. Les pages principales de l’éditeur présentent désormais BrowserOS neo, un navigateur distinct pour les agents de code. Ce tableau porte sur BrowserOS d’origine.` },
-          { q: `Peut-on utiliser Ollama partout ?`, a: `Les quatre indiquent la prise en charge d’Ollama, à configurer vous-même.` },
+          { q: `Peut-on utiliser Ollama partout ?`, a: `Tous indiquent la prise en charge d’Ollama, que vous devez installer vous-même.` },
           { q: `Un agent peut-il utiliser mes comptes sans risque ?`, a: `C’est donner accès à votre navigateur connecté. Vérifiez ses actions et évitez la banque et les comptes sensibles.` },
           { q: `Que signifie un tiret dans le tableau ?`, a: `Le site, le README ou la fiche de boutique de l’éditeur n’indique pas ce critère. Cela ne veut pas dire que la fonction manque.` },
           { q: `« Local » signifie-t-il que mes fichiers ne quittent jamais mon appareil ?`, a: `Pas forcément. La colonne « Exécution » reflète ce que documente l’éditeur, et des fonctions en ligne facultatives peuvent envoyer des données. Lisez la partie sur les données de la fiche avant de traiter des fichiers sensibles.` },
@@ -639,14 +639,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**4件ともOllamaを使えますが、設定が必要です。設定しなければクラウドのモデルを使うものもあります。**`,
+    leadAnswerBlock: `**すべてOllamaを使えますが、自分で設定した場合に限ります。設定しなければクラウドモデルを使うものも複数あります。**`,
     quickAnswerTop: {
       ja: {
         question: `どのローカル対応AIサイドバーを使えばよいですか？`,
         answer: `普段の使い方を変えたくないならBrave Leo、エージェントとMCPを備えたオープンソースのAIブラウザならBrowserOS、多数のエージェント手順があるWindows・Linux向けならLastBrowser、ChromeやEdgeで要約するならPageGrokです。`,
         bullets: [
           `${N}件を1つの表に整理（提供元のサイトや文書に基づく）。`,
-          `3件はブラウザ本体、1件は拡張機能です。`,
+          `完全なブラウザのものと、拡張機能のものがあります。`,
           `クラウドモデルが標準または選択肢になっています。`,
           `ダッシュは「記載なし」で、「非対応」ではありません。`,
         ],
@@ -750,9 +750,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `完全にオフラインで使えますか？`, a: `ローカルモデルなら回答は自分のPCで生成されますが、ページ自体はネットから取得します。クラウドモデルはページ内容を事業者に送ります。` },
-          { q: `無料なのはどれですか？`, a: `BrowserOSは無料、LastBrowserは個人利用無料として掲載しています。Brave LeoとPageGrokは無料枠と有料の選択肢があります。` },
+          { q: `無料なのはどれですか？`, a: `BrowserOSは無料、LastBrowserは個人利用無料として掲載しています。Brave LeoとPageGrokは無料枠と有料の選択肢があります。表にはここで挙げたもの以外のアプリもあります。残りは該当する列で確認してください。` },
           { q: `BrowserOSとBrowserOS neoは同じですか？`, a: `いいえ。提供元の主なページは現在、コーディングエージェント向けの別ブラウザBrowserOS neoを紹介しています。この表は元のBrowserOSです。` },
-          { q: `どれでもOllamaを使えますか？`, a: `4件ともOllama対応を記載しています。設定は自分で行います。` },
+          { q: `どれでもOllamaを使えますか？`, a: `すべてがOllama対応を記載しており、設定は自分で行います。` },
           { q: `エージェントに自分のアカウントを使わせても安全ですか？`, a: `ログイン済みのブラウザを他人に使わせるのと同じと考えてください。操作を確認し、銀行などの重要なアカウントは避けます。` },
           { q: `比較表のダッシュは何を意味しますか？`, a: `提供元のサイト、README、ストア説明にその項目の記載がないことを示します。機能がないという意味ではありません。` },
           { q: `「ローカル」ならファイルは端末から出ませんか？`, a: `必ずしもそうではありません。「実行」列は提供元の記載に基づくもので、任意のオンライン機能はデータを送信する場合があります。機密ファイルを扱う前にレビューのデータに関する項目を読んでください。` },
@@ -832,14 +832,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**四款都能使用 Ollama，但需要自行设置；否则其中几款会使用云端模型。**`,
+    leadAnswerBlock: `**它们都能使用 Ollama，但需要你自行设置；否则其中几款会使用云端模型。**`,
     quickAnswerTop: {
       zh: {
         question: `我应该用哪款支持本地模型的 AI 侧边栏？`,
         answer: `想保留原有浏览习惯选 Brave Leo；要带智能体和 MCP 的开源 AI 浏览器选 BrowserOS；要在 Windows 或 Linux 上使用大量智能体流程选 LastBrowser；只想在 Chrome 或 Edge 里做摘要选 PageGrok。`,
         bullets: [
           `一张表对比 ${N} 款，信息来自官网或文档。`,
-          `三款是完整浏览器，一款是扩展。`,
+          `有些是完整的浏览器，有些是扩展。`,
           `这些产品默认或可选使用云端模型。`,
           `横线表示“未说明”，并非“没有”。`,
         ],
@@ -942,9 +942,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `这些侧边栏能完全离线吗？`, a: `使用本地模型时回答在你电脑上生成，但网页本身仍来自网络。云端模型会把网页内容发给服务商。` },
-          { q: `哪些是免费的？`, a: `BrowserOS 标记为免费，LastBrowser 个人使用免费；Brave Leo 和 PageGrok 有免费额度和付费选项。` },
+          { q: `哪些是免费的？`, a: `BrowserOS 标记为免费，LastBrowser 个人使用免费；Brave Leo 和 PageGrok 有免费额度和付费选项。表中还有这里未提到的其他应用，请在对应列中查看。` },
           { q: `BrowserOS 和 BrowserOS neo 是一回事吗？`, a: `不是。开发者的主页面现在主推 BrowserOS neo，这是另一款面向编程智能体的浏览器。本表介绍的是原版 BrowserOS。` },
-          { q: `都能用 Ollama 吗？`, a: `四款都写明支持 Ollama，需要自行配置。` },
+          { q: `都能用 Ollama 吗？`, a: `都写明支持 Ollama，但需要你自行设置。` },
           { q: `让智能体使用我的账号安全吗？`, a: `这相当于把已登录的浏览器交给别人。请核查操作，避开网银等敏感账号。` },
           { q: `对比表中的横线是什么意思？`, a: `开发者的网站、README 或应用商店说明没有写明该属性，并不代表没有这项功能。` },
           { q: `“本地”是否意味着我的文件绝不离开设备？`, a: `不一定。“运行方式”列依据开发者的说明，可选的在线功能可能发送数据。处理敏感文件前，请阅读该应用评测中的数据部分。` },
@@ -1024,14 +1024,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Las cuatro pueden usar Ollama, pero solo si lo configuras; si no, varias usan modelos en la nube.**`,
+    leadAnswerBlock: `**Todos pueden usar Ollama, pero solo si lo configuras; varios usan modelos en la nube si no.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué barra lateral de IA con opción local deberías usar?`,
         answer: `Para conservar tus costumbres, Brave Leo. Para un navegador de IA de código abierto con agente y MCP, BrowserOS. Para Windows o Linux con muchos flujos de agente, LastBrowser. Para resúmenes en Chrome o Edge, PageGrok.`,
         bullets: [
           `${N} opciones en una tabla, según el sitio web o la documentación.`,
-          `Tres son navegadores completos y una es una extensión.`,
+          `Algunos son navegadores completos y otros son extensiones.`,
           `Los modelos en la nube son el valor por defecto o una opción.`,
           `Un guion significa «no indicado», no «no disponible».`,
         ],
@@ -1134,9 +1134,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Funcionan totalmente sin conexión?`, a: `Con un modelo local la respuesta se genera en tu equipo, pero la página viene de internet. Los modelos en la nube envían su contenido a un proveedor.` },
-          { q: `¿Cuáles son gratuitas?`, a: `BrowserOS figura como gratuito y LastBrowser como gratuito para uso personal. Brave Leo y PageGrok tienen niveles gratuitos y de pago.` },
+          { q: `¿Cuáles son gratuitas?`, a: `BrowserOS figura como gratuito y LastBrowser como gratuito para uso personal. Brave Leo y PageGrok tienen niveles gratuitos y de pago. La tabla incluye más apps de las citadas aquí; consulta la columna correspondiente para el resto.` },
           { q: `¿BrowserOS es lo mismo que BrowserOS neo?`, a: `No. Las páginas principales del fabricante presentan ahora BrowserOS neo, un navegador aparte para agentes de programación. Esta tabla trata el BrowserOS original.` },
-          { q: `¿Puedo usar Ollama en todas?`, a: `Las cuatro indican compatibilidad con Ollama, que debes configurar.` },
+          { q: `¿Puedo usar Ollama en todas?`, a: `Todas indican compatibilidad con Ollama, que debes configurar tú.` },
           { q: `¿Es seguro que un agente use mis cuentas?`, a: `Es como dar acceso a tu navegador con sesión iniciada. Revisa sus acciones y evita la banca y otras cuentas sensibles.` },
           { q: `¿Qué significa un guion en la tabla?`, a: `El sitio web, el README o la ficha de tienda del fabricante no indica ese atributo. No significa que la función falte.` },
           { q: `¿«Local» significa que mis archivos nunca salen de mi dispositivo?`, a: `No necesariamente. La columna «Ejecución» refleja lo que documenta el fabricante, y las funciones en línea opcionales pueden enviar datos. Lee el apartado sobre datos de la reseña antes de tratar archivos sensibles.` },
@@ -1216,14 +1216,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**As quatro podem usar Ollama, mas só se você configurar; sem isso, várias usam modelos na nuvem.**`,
+    leadAnswerBlock: `**Todos podem usar o Ollama, mas só se você o configurar; vários usam modelos na nuvem caso contrário.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual barra lateral de IA com opção local devo usar?`,
         answer: `Para manter seus hábitos, Brave Leo. Para um navegador de IA de código aberto com agente e MCP, BrowserOS. Para Windows ou Linux com muitos fluxos de agente, LastBrowser. Para resumos no Chrome ou Edge, PageGrok.`,
         bullets: [
           `${N} opções numa tabela, conforme site ou documentação.`,
-          `Três são navegadores completos e uma é extensão.`,
+          `Alguns são navegadores completos e outros são extensões.`,
           `Modelos na nuvem são o padrão ou uma opção.`,
           `Um traço significa “não informado”, não “não tem”.`,
         ],
@@ -1326,9 +1326,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Funcionam totalmente offline?`, a: `Com modelo local a resposta é gerada no seu computador, mas a página vem da internet. Modelos na nuvem enviam o conteúdo a um provedor.` },
-          { q: `Quais são gratuitas?`, a: `O BrowserOS está listado como gratuito e o LastBrowser como gratuito para uso pessoal. Brave Leo e PageGrok têm níveis gratuitos e pagos.` },
+          { q: `Quais são gratuitas?`, a: `O BrowserOS está listado como gratuito e o LastBrowser como gratuito para uso pessoal. Brave Leo e PageGrok têm níveis gratuitos e pagos. A tabela inclui mais apps do que os citados aqui; consulte a coluna correspondente para os demais.` },
           { q: `BrowserOS é o mesmo que BrowserOS neo?`, a: `Não. As páginas principais do fabricante agora apresentam o BrowserOS neo, um navegador separado para agentes de código. Esta tabela trata do BrowserOS original.` },
-          { q: `Posso usar Ollama em todas?`, a: `As quatro informam suporte ao Ollama, que você precisa configurar.` },
+          { q: `Posso usar Ollama em todas?`, a: `Todas informam suporte ao Ollama, que você mesmo precisa configurar.` },
           { q: `É seguro um agente usar minhas contas?`, a: `É como dar acesso ao seu navegador logado. Revise as ações e evite banco e outras contas sensíveis.` },
           { q: `O que significa um traço na tabela?`, a: `O site, o README ou a página na loja do fabricante não informa esse atributo. Não significa que o recurso falte.` },
           { q: `“Local” quer dizer que meus arquivos nunca saem do dispositivo?`, a: `Não necessariamente. A coluna “Execução” reflete o que o fabricante documenta, e recursos on-line opcionais podem enviar dados. Leia a parte sobre dados na análise antes de processar arquivos sensíveis.` },
@@ -1408,14 +1408,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**الأربعة جميعها تستطيع استخدام Ollama، لكن بعد إعداده؛ وبدون ذلك يستخدم عدد منها نماذج سحابية.**`,
+    leadAnswerBlock: `**يمكنها جميعًا استخدام Ollama، لكن فقط إذا أعددته بنفسك؛ وإلا فإن عددًا منها يستخدم نماذج سحابية.**`,
     quickAnswerTop: {
       ar: {
         question: `أي شريط جانبي ذكي بخيار محلي أستخدم؟`,
         answer: `للحفاظ على عاداتك: Brave Leo. ولمتصفح ذكي مفتوح المصدر بوكيل وMCP: BrowserOS. ولمتصفح على Windows أو Linux بمسارات وكلاء كثيرة: LastBrowser. وللتلخيص داخل Chrome أو Edge: PageGrok.`,
         bullets: [
           `${N} خيارات في جدول واحد من موقع المطوّر أو وثائقه.`,
-          `ثلاثة منها متصفحات كاملة وواحد إضافة.`,
+          `بعضها متصفحات كاملة وبعضها إضافات.`,
           `النماذج السحابية هي الافتراضية أو خيار متاح.`,
           `الشرطة تعني «غير مذكور» لا «غير متوفر».`,
         ],
@@ -1518,9 +1518,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `هل تعمل دون اتصال تمامًا؟`, a: `مع نموذج محلي تُنتج الإجابة على حاسوبك، لكن الصفحة نفسها تأتي من الشبكة. أما النماذج السحابية فترسل محتوى الصفحة إلى مزوّد.` },
-          { q: `أيها مجاني؟`, a: `BrowserOS مدرج على أنه مجاني، وLastBrowser مجاني للاستخدام الشخصي. ولدى Brave Leo وPageGrok مستويات مجانية وخيارات مدفوعة.` },
+          { q: `أيها مجاني؟`, a: `BrowserOS مدرج على أنه مجاني، وLastBrowser مجاني للاستخدام الشخصي. ولدى Brave Leo وPageGrok مستويات مجانية وخيارات مدفوعة. يضم الجدول تطبيقات أخرى غير المذكورة هنا؛ راجع العمود المناسب لمعرفة البقية.` },
           { q: `هل BrowserOS هو نفسه BrowserOS neo؟`, a: `لا. تعرض الصفحات الرئيسية للمطوّر الآن BrowserOS neo، وهو متصفح منفصل لوكلاء البرمجة. ويتناول هذا الجدول BrowserOS الأصلي.` },
-          { q: `هل يمكن استخدام Ollama فيها كلها؟`, a: `تذكر الأربعة دعم Ollama، وعليك إعداده بنفسك.` },
+          { q: `هل يمكن استخدام Ollama فيها كلها؟`, a: `تذكر جميعها دعم Ollama، وعليك إعداده بنفسك.` },
           { q: `هل من الآمن أن يستخدم وكيل حساباتي؟`, a: `هذا بمثابة منح الوصول إلى متصفحك المسجّل الدخول. راجع أفعاله وتجنّب المصرف والحسابات الحساسة.` },
           { q: `ماذا تعني الشرطة في جدول المقارنة؟`, a: `أن موقع المطوّر أو ملف README أو صفحة المتجر لا يذكر هذه الخاصية. ولا يعني ذلك أن الميزة غير موجودة.` },
           { q: `هل تعني «محلي» أن ملفاتي لا تغادر جهازي أبدًا؟`, a: `ليس بالضرورة. يعكس عمود «التشغيل» ما يوثّقه المطوّر، وقد ترسل الميزات الاختيارية عبر الإنترنت بيانات. اقرأ قسم البيانات في مراجعة التطبيق قبل معالجة ملفات حساسة.` },
@@ -1600,14 +1600,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**네 제품 모두 Ollama를 쓸 수 있지만 직접 설정해야 하며, 그렇지 않으면 여러 제품이 클라우드 모델을 씁니다.**`,
+    leadAnswerBlock: `**모두 Ollama를 쓸 수 있지만 직접 설정해야 하며, 설정하지 않으면 여러 제품이 클라우드 모델을 씁니다.**`,
     quickAnswerTop: {
       ko: {
         question: `로컬 옵션이 있는 AI 사이드바 중 무엇을 써야 합니까?`,
         answer: `기존 사용 습관을 유지하려면 Brave Leo, 에이전트와 MCP를 갖춘 오픈소스 AI 브라우저는 BrowserOS, 에이전트 작업 흐름이 많은 Windows·Linux용은 LastBrowser, Chrome이나 Edge에서 요약하려면 PageGrok입니다.`,
         bullets: [
           `${N}개를 개발사 웹사이트나 문서 기준으로 정리했습니다.`,
-          `세 개는 완전한 브라우저, 하나는 확장 프로그램입니다.`,
+          `일부는 완전한 브라우저이고, 일부는 확장 프로그램입니다.`,
           `클라우드 모델이 기본값이거나 선택 항목입니다.`,
           `줄표는 “명시 없음”이며 “지원 안 함”이 아닙니다.`,
         ],
@@ -1711,9 +1711,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `완전히 오프라인으로 작동합니까?`, a: `로컬 모델이면 답변은 내 컴퓨터에서 생성되지만 페이지 자체는 웹에서 옵니다. 클라우드 모델은 페이지 내용을 업체로 보냅니다.` },
-          { q: `무료인 것은 무엇입니까?`, a: `BrowserOS는 무료, LastBrowser는 개인용 무료로 등록되어 있습니다. Brave Leo와 PageGrok은 무료 구간과 유료 옵션이 있습니다.` },
+          { q: `무료인 것은 무엇입니까?`, a: `BrowserOS는 무료, LastBrowser는 개인용 무료로 등록되어 있습니다. Brave Leo와 PageGrok은 무료 구간과 유료 옵션이 있습니다. 표에는 여기에 언급한 것 외의 앱도 있습니다. 나머지는 해당 열에서 확인하시기 바랍니다.` },
           { q: `BrowserOS와 BrowserOS neo는 같습니까?`, a: `아닙니다. 개발사의 주요 페이지는 현재 코딩 에이전트용 별도 브라우저인 BrowserOS neo를 소개합니다. 이 표는 원래의 BrowserOS를 다룹니다.` },
-          { q: `모두 Ollama를 쓸 수 있습니까?`, a: `네 제품 모두 Ollama 지원을 명시하며 직접 설정해야 합니다.` },
+          { q: `모두 Ollama를 쓸 수 있습니까?`, a: `모두 Ollama 지원을 명시하며, 설정은 직접 해야 합니다.` },
           { q: `에이전트가 내 계정을 써도 안전합니까?`, a: `로그인된 브라우저를 맡기는 것과 같습니다. 동작을 확인하고 은행 등 민감한 계정은 피하시기 바랍니다.` },
           { q: `비교표의 줄표는 무슨 뜻입니까?`, a: `개발사의 웹사이트, README 또는 스토어 설명에 해당 항목이 명시되어 있지 않다는 뜻입니다. 기능이 없다는 의미는 아닙니다.` },
           { q: `“로컬”이면 파일이 기기를 전혀 벗어나지 않습니까?`, a: `반드시 그렇지는 않습니다. “실행” 열은 개발사의 설명을 반영하며, 선택적 온라인 기능은 데이터를 보낼 수 있습니다. 민감한 파일을 처리하기 전에 해당 리뷰의 데이터 항목을 읽어 보시기 바랍니다.` },

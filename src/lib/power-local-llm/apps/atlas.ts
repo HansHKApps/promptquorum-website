@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.6.0', versionSourceUrl: 'https://github.com/tryatlas/atlas/releases/tag/alpha-0.6.0' },
   // compare (coding-assistants segment): agentMode (Atlas Agent reads, edits files and runs commands). localLlm / ollama are not
   // stated for Atlas itself; MCP support is limited to its memory server, so it is covered in the review only.
-  compare: { agentMode: true },
+  compare: { agentMode: true, desktopApp: true, cliTool: true },
   tagline: {
     en: 'Open-source (Apache-2.0) desktop app and CLI that runs coding agents and links their sessions to commits; its own Atlas Agent needs a synced organization with AI credits',
     de: 'Quelloffene Desktop-App und CLI (Apache-2.0), die Coding-Agenten ausführt und Sitzungen mit Commits verknüpft; der eigene Atlas Agent braucht eine synchronisierte Organisation mit AI-Credits',

@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   reviewSlug: 'libredb-studio-review',
   // Comparison attributes (coding-assistants segment), each from the README on 2026-10-23. vscode/jetbrains are false (a standalone browser/desktop app, not a plugin);
   // autocomplete is left unset: the schema-aware Monaco completion is not stated to be AI inline completion.
-  compare: { localLlm: true, ollama: true, vscode: false, jetbrains: false, agentMode: true, mcp: true },
+  compare: { localLlm: true, ollama: true, vscode: false, jetbrains: false, agentMode: true, mcp: true, naturalQuery: true, databases: true },
   pqReview: {
     date: '2026-12-22',
     version: '2.5.0',

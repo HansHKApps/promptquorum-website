@@ -38,6 +38,7 @@ export const app: ToolRecord = {
   reviewSlug: 'dodari-review',
   pqReview: { date: '2026-12-25', version: '2.1', versionSourceUrl: 'https://github.com/vEduardovich/dodari/releases/tag/v2.1' },
   verdict: 'Suits patient readers who translate whole books between its twelve listed languages; German, Spanish and Portuguese are not targets, the developer reports long run times, the install-with-AI route uses a subscription engine, and PromptQuorum did not test it.',
+  compare: { localEngine: true, documents: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-05', // commit on main adding the translate plugin; release v2.1 is 2026-10-12
   lastUpstreamUpdateSource: 'https://github.com/vEduardovich/dodari/commits/main',

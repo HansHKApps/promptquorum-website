@@ -37,7 +37,8 @@ export const app: ToolRecord = {
     ko: 'Android에서 GGUF 모델을 오프라인으로 실행, 세로 화면 중심 설계, 독립 개발사 Fractal Media Infrastructure 제작',
   },
   reviewSlug: 'chatty-mini-review', // dedicated PromptQuorum review
+  compare: { offline: true, importModels: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-14', // last GitHub push (newer than the Play update of 2026-09-15), read 2026-12-13
+  lastUpstreamUpdate: '2026-12-25', // last GitHub commit on main (docs-only: product overview; latest release v1.0.0-b3 is 2026-08-15), read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/instance001/chatty-mini',
 }

@@ -47,6 +47,7 @@ export const app: ToolRecord = {
   reviewSlug: 'reelsaw-review',
   pqReview: { date: '2026-12-25', version: '0.60.9', versionSourceUrl: 'https://github.com/osbytes/reelsaw/releases/tag/v0.60.9' },
   verdict: 'Best for Docker-comfortable creators who want to cut clips from long videos on their own machine; the docs say a fully local run takes about as long as the video and small local models pick weaker moments.',
+  compare: { captions: true, autoClips: true, mcp: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/osbytes/reelsaw/releases/tag/v0.60.9',

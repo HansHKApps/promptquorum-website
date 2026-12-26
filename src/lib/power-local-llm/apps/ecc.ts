@@ -45,6 +45,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'ecc-review', // dedicated PromptQuorum review - added 2026-10-23
   pqReview: { date: '2026-12-11', version: 'v2.2.3', versionSourceUrl: 'https://github.com/affaan-m/ECC/releases/tag/v2.2.3' },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true },
   lastVerifiedDate: '2026-12-11',
   lastUpstreamUpdate: '2026-12-10', // GitHub API: latest release v2.2.3 on 2026-10-01; last push 2026-12-10 (newer), read 2026-12-11 — 1 day, no stale warning
   lastUpstreamUpdateSource: 'https://github.com/affaan-m/ECC',

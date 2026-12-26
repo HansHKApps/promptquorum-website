@@ -43,7 +43,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق وكلاء مفتوح المصدر (Apache-2.0) لنماذج محلية أو سحابية؛ يقول الفريق إن النسخة الجديدة تتطلب تسجيل الدخول',
     ko: '로컬 또는 클라우드 모델용 오픈 소스(Apache-2.0) 에이전트 앱. 개발팀은 새 버전에 로그인이 필요하다고 설명',
   },
-  compare: { localLlm: true, toolUse: true },
+  compare: { localLlm: true, toolUse: true, mcp: true, ollama: true, desktopApp: true, webUi: true },
   reviewSlug: 'aionui-review',
   verdict: 'Best for people who want a graphical agent app over local or cloud models and accept an account; check the error-reporting code, which can upload app logs, first. PromptQuorum has not tested it.',
   hqCountry: 'US',

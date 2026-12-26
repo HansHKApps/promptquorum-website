@@ -54,6 +54,7 @@ export const app: ToolRecord = {
     version: '3.2.3',
     versionSourceUrl: 'https://github.com/Sentient-OS-Labs/sentient-os/releases/tag/3.2.3',
   },
+  compare: { localLlm: true, voice: true },
   lastVerifiedDate: '2026-12-03',
   lastUpstreamUpdate: '2026-12-02',
   lastUpstreamUpdateSource: 'https://github.com/Sentient-OS-Labs/sentient-os',

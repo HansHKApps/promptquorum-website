@@ -52,9 +52,7 @@ export const app: ToolRecord = {
     version: 'v0.24.3',
     versionSourceUrl: 'https://github.com/hanxiao/omni-macos/releases/tag/v0.24.3',
   },
-  compare: {
-    privateDocs: true,
-  },
+  compare: { privateDocs: true, },
   verdict: 'Best for Apple silicon Mac owners who want to find their own files by meaning on the device; limited to macOS 14 or later, needs a multi-gigabyte model download, and the model weights are licensed for non-commercial use only.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

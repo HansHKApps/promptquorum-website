@@ -48,7 +48,7 @@ export const app: ToolRecord = {
     version: '1.11.7',
     versionSourceUrl: 'https://github.com/hydro13/tandem-browser/releases/tag/v1.11.7',
   },
-  compare: { localLlm: true, ollama: true, webBrowsing: true }, // README and website, 2026-12-25; missing key = not stated, never false
+  compare: { localLlm: true, ollama: true, webBrowsing: true, fullBrowser: true, mcp: true, agentMode: true }, // README and website, 2026-12-25; missing key = not stated, never false
   verdict: 'Best for people who run an AI agent and want it to work beside them in one browser, and accept a developer preview; the 1.11.7 download predates two security fixes that are only in the source, the Windows builds are unsigned, no model is included, and PromptQuorum did not test the app hands-on.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-10', // v1.11.10 source commit/changelog on main

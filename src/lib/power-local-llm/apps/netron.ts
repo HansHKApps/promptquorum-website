@@ -41,6 +41,8 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'On 2026-12-22 the README offered the browser version at netron.app, a macOS .dmg (or brew cask), Linux .deb and .rpm, a Windows .exe (or winget) and `pip install netron`. GitHub release v9.4.1 (2026-12-18) listed Netron-Setup-9.4.1.exe, Netron-9.4.1.dmg, Netron-9.4.1-mac.zip, Netron-9.4.1-amd64.deb and Netron-9.4.1-x86_64.rpm. No account or API key is mentioned.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, webUi: true, cliTool: true },
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/lutzroeder/netron/commits/main (last commit 2026-12-22; latest release v9.4.1, 2026-12-18)',
   pqReview: { date: '2026-12-22', version: '9.4.1', versionSourceUrl: 'https://github.com/lutzroeder/netron/releases/tag/v9.4.1' },

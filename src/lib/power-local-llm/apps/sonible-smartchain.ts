@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.sonible.com/products/smartchain/',
   },
   verdict: 'Best for mixing in a Mac or Windows DAW when you want assisted starting points across one channel strip with session-wide level balancing; limited by closed source, a paid licence, Gate and De-Esser being off in the zero-latency mode, and no published statement on activation or offline use.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { dawPlugin: true, audioAnalysis: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-09-28',
   lastUpstreamUpdateSource: 'https://www.sonible.com/products/smartchain/',

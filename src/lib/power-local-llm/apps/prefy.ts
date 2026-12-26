@@ -48,7 +48,7 @@ export const app: ToolRecord = {
     ar: 'مساحة عمل وكلاء في نسخة تجريبية مغلقة لأنظمة Mac وWindows وLinux وAndroid، تعمل باشتراكات الذكاء الاصطناعي لديك أو بخادم Ollama محلي',
     ko: 'Mac·Windows·Linux·Android용 비공개 베타 에이전트 작업 공간. 보유한 AI 요금제나 로컬 Ollama 서버를 사용합니다',
   },
-  compare: { localLlm: true, memory: true, toolUse: true }, // prefy.com home + /guides/local-llms-with-ollama + /download/linux, 2026-12-25; voice not stated for the app (Telegram voice notes only)
+  compare: { localLlm: true, memory: true, toolUse: true, mcp: true, ollama: true, desktopApp: true, webUi: true, approvals: true }, // prefy.com home + /guides/local-llms-with-ollama + /download/linux, 2026-12-25; voice not stated for the app (Telegram voice notes only)
   reviewSlug: 'prefy-review',
   verdict: 'Best for people who already pay for AI plans and want one agent workspace with approval gates, and who accept a closed beta and a hosted account. Local Ollama models are optional; PromptQuorum has not tested it.',
   hqCountry: 'EE',

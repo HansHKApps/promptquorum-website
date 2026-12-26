@@ -56,6 +56,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/BlackMixture/Mix-Studio/releases/tag/v1.3.1',
   },
   verdict: 'Best for people who already run ComfyUI on a strong NVIDIA GPU and want simpler, phone-friendly controls; it needs Git, Node.js 22 and a working ComfyUI, installs as a Git checkout, can send prompts to remote providers if you pick one, stores saved API keys as plain text, and PromptQuorum has not tested it.',
+  compare: { inpainting: true, videoGeneration: true, lowVram: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // GitHub API 2026-12-25: release v1.3.1
   lastUpstreamUpdateSource: 'https://github.com/BlackMixture/Mix-Studio/releases/tag/v1.3.1',

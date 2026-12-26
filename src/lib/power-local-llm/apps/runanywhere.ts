@@ -35,5 +35,6 @@ export const app: ToolRecord = {
   lastVerifiedDate: null, // TODO: not yet founder-verified
   lastUpstreamUpdate: '2026-11-10', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/RunanywhereAI/runanywhere-sdks',
+  compare: { desktopApp: false, },
   reviewSlug: 'runanywhere-review', // dedicated PromptQuorum review
 }

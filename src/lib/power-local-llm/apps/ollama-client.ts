@@ -43,6 +43,7 @@ export const app: ToolRecord = {
   reviewSlug: 'ollama-client-review',
   pqReview: { date: '2026-12-25', version: '0.15.5', versionSourceUrl: 'https://github.com/Shishir435/ollama-client/releases/tag/0.15.5' },
   verdict: 'Best for Ollama, LM Studio and llama.cpp users who want a full chat client with files and branches in the browser; read the olc install script first and keep the endpoint local if privacy matters.',
+  compare: { fullBrowser: false, ollama: true, customEndpoint: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/Shishir435/ollama-client/releases/tag/0.15.5',

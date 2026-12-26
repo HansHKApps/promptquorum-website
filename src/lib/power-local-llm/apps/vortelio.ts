@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'برنامج ذكاء اصطناعي محلي مفتوح المصدر لنماذج اللغة والصور والصوت بواجهة متوافقة مع Ollama وOpenAI؛ ملف ويندوز غير موقّع',
     ko: 'LLM, 이미지, 음성을 실행하는 오픈소스 로컬 AI 프로그램으로 Ollama와 OpenAI 호환 API 제공. Windows 파일은 미서명',
   },
+  compare: { openaiApi: true, headless: true, builtInEngine: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'vortelio-review',
   verdict: 'Best for terminal-comfortable users who want one open-source program for language, image and speech models with an Ollama- and OpenAI-compatible API; expect an unsigned Windows file, a uv-based setup and a website that lags the repository. PromptQuorum did not test speed or quality.',
   lastVerifiedDate: '2026-12-25',

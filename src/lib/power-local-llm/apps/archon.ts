@@ -45,7 +45,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'archon-review',
   // workflow-builders segment, verified against docs and README on 2026-12-25; no visual builder stated, so unset.
-  compare: { localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true },
+  compare: { localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true, webUi: true, cliTool: true, approvals: true },
   pqReview: {
     date: '2026-12-25',
     version: '0.20.2',

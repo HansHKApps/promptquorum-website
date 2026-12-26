@@ -45,6 +45,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.1.0', versionSourceUrl: 'https://github.com/HUANGCHIHHUNGLeo/claude-real-video/releases' },
   hqCountry: 'TW',
   hqCountrySource: 'https://leoaido.com/operator',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, mcpServer: true },
   lastUpstreamUpdate: '2026-12-13',
   lastUpstreamUpdateSource: 'https://github.com/HUANGCHIHHUNGLeo/claude-real-video/releases',
   verdict: 'Best for people who want an AI agent to work with what is in a video and are comfortable installing Python and ffmpeg; the free MIT core runs locally, but whatever the agent reads can reach its model provider.',

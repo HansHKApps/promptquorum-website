@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/papra-hq/papra/releases/tag/%40papra/app%4026.8.0',
   pqReview: { date: '2026-12-25', version: '26.8.0', versionSourceUrl: 'https://github.com/papra-hq/papra/releases/tag/%40papra/app%4026.8.0' },
   // Verified 2026-12-25 against docs and the extraction library; a missing key = not stated, never false.
-  compare: { inputFormats: 'PDF, images, text, Markdown, CSV, Word, OpenDocument, RTF, PowerPoint, spreadsheets', ocr: true, localLlm: true, privateDocs: true,},
+  compare: { inputFormats: 'PDF, images, text, Markdown, CSV, Word, OpenDocument, RTF, PowerPoint, spreadsheets', ocr: true, localLlm: true, privateDocs: true, },
   verdict: 'Best for Docker users who want a simple searchable document archive with optional local auto-tagging; limited by encryption and AI being off until configured and by open OCR reports.',
   hqCountry: 'FR',
   hqCountrySource: 'https://papra.app/terms-of-service',

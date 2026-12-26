@@ -47,7 +47,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'litgpt-review',
   pqReview: { date: '2026-12-25', version: '0.5.14', versionSourceUrl: 'https://github.com/Lightning-AI/litgpt/releases/tag/v0.5.14' },
-  compare: { loraQlora: true, multiGpu: true, lowVram: true }, // README: LoRA/QLoRA, FSDP multi-GPU, 4-bit/8-bit quantization and low-memory GPUs
+  compare: { loraQlora: true, multiGpu: true, lowVram: true, cliTool: true, pythonLibrary: true }, // README: LoRA/QLoRA, FSDP multi-GPU, 4-bit/8-bit quantization and low-memory GPUs
   verdict: 'Best for developers who want readable model code and one command line from download to serving; limited by a server that asks for no API key by default and a PyPI release behind the newest GitHub release.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-10',

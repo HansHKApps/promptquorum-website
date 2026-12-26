@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق دردشة بالذكاء الاصطناعي المحلي لهاتف iPhone وجهاز iPad يشغّل نموذج Apple المدمج أو نماذج مفتوحة منزّلة ويجيب عن أسئلة حول ملفاتك مع اقتباسات؛ ولا يُعلن سعر الفتح بعد تجربة 14 يومًا',
     ko: 'Apple 내장 모델이나 내려받은 오픈 모델을 실행하고 파일에 관한 질문에 인용과 함께 답하는 iPhone·iPad용 로컬 AI 채팅 앱으로, 14일 체험 후 잠금 해제 가격은 공개되지 않음',
   },
+  compare: { offline: true, importModels: true, modelDownloads: true, voice: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'l3m-review',
   pqReview: {
     date: '2026-12-26',

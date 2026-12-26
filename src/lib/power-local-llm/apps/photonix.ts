@@ -38,6 +38,7 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://photonix.org', github: 'https://github.com/photonixapp/photonix' },
   installEffort: 'terminal-setup',
   installEvidence: 'photonix.org/docs/installing checked 2026-12-22: install Docker and Docker Compose, mkdir photonix, curl the example docker-compose.yml, mkdir -p data/photos, run docker compose up -d, open http://localhost:8888 where a browser wizard creates the admin user and first library; extra users and libraries need command-line manage.py commands. No installer or hosted option found; mobile app links on the website returned 404.',
+  compare: { privateDocs: true },
   lastUpstreamUpdate: '2026-12-21',
   lastUpstreamUpdateSource: 'https://github.com/photonixapp/photonix',
   pqReview: { date: '2026-12-22', version: 'v0.24.0', versionSourceUrl: 'https://github.com/photonixapp/photonix/releases' },

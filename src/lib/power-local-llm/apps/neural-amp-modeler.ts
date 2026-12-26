@@ -26,6 +26,8 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://www.neuralampmodeler.com', github: 'https://github.com/sdatkinson/NeuralAmpModelerPlugin' },
   installEffort: 'installer',
   installEvidence: 'neuralampmodeler.com/gateway: Windows and macOS installer links (Gateway 1.1.2 on Google Drive); plugin release v0.8.2 assets NeuralAmpModeler-v0.8.2-mac.dmg and -win.zip. Checked 2026-12-25.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, dawPlugin: true },
   lastUpstreamUpdate: '2026-12-11',
   lastUpstreamUpdateSource: 'https://www.neuralampmodeler.com/post/gateway-v1-1-is-released',
   pqReview: { date: '2026-12-25', version: '0.8.2', versionSourceUrl: 'https://github.com/sdatkinson/NeuralAmpModelerPlugin/releases/tag/v0.8.2' },

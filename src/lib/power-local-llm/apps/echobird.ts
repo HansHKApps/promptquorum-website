@@ -51,6 +51,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق سطح مكتب يثبّت وكلاء البرمجة بالذكاء الاصطناعي ويصلحهم، ويدير مصادر النماذج والحسابات، ويشغّل نموذجًا محليًا عبر llama.cpp، ويقدّم نقطة نهاية توجيه محلية واحدة؛ ولم يعد مصدر سطح المكتب عامًا بالكامل منذ v6.4.9.',
     ko: 'AI 코딩 에이전트를 설치·복구하고, 모델과 계정 소스를 관리하며, llama.cpp로 로컬 모델을 실행하고, 하나의 로컬 라우팅 엔드포인트를 제공하는 데스크톱 앱입니다. 데스크톱 소스는 v6.4.9 이후 전체가 공개되어 있지 않습니다.',
   },
+  compare: { openaiApi: true, desktopApp: true, fallback: true, localModels: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'echobird-review',
   pqReview: {
     date: '2026-12-25',

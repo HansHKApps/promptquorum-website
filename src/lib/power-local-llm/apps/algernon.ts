@@ -48,6 +48,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/xyproto/algernon/releases/tag/v1.19.4',
   },
   verdict: 'Best for developers who want a single-binary web server with scripting and a simple way to try a local Ollama model from a page; limited by an experimental prompt format, a 10-second Ollama reply limit, a separate Ollama install and public-by-default root paths.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // GitHub release v1.19.4, read 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/xyproto/algernon/releases/tag/v1.19.4',

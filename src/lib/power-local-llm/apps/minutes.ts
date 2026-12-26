@@ -62,7 +62,7 @@ export const app: ToolRecord = {
     ko: '회의, 음성 메모, 받아쓰기를 녹음하고 전사해 Markdown 파일로 저장하며, Claude, Codex 또는 모든 MCP 클라이언트가 검색할 수 있는 무료 MIT 라이선스 앱(제조사에 따르면 유료 등급 없음, 연결하는 클라우드 어시스턴트는 별도 과금)',
   },
   mcpSupport: true, // README and /for-agents: MCP server (npx minutes-mcp) with tools for searching meetings, memos and dictation
-  compare: { realtime: true, speakerLabels: true },
+  compare: { realtime: true, speakerLabels: true, mcp: true, ollama: true, cliTool: true },
   reviewSlug: 'minutes-review',
   pqReview: {
     date: '2026-12-23',

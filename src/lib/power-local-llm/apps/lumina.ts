@@ -48,6 +48,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/lumina-tl/lumina/releases',
   },
   verdict: 'Best for people who translate comic pages on Windows or Linux and want editable results; limited by a translation step that needs a provider you set up (Gemini is the default setting), no macOS build, separate model downloads with their own licences, a young project with one main contributor, and no hands-on testing by PromptQuorum.',
+  compare: { ollama: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/lumina-tl/lumina/commits/master',

@@ -45,6 +45,7 @@ export const app: ToolRecord = {
     ar: 'مساعد ذكاء اصطناعي منزلي تستضيفه بنفسك مع دردشة وأقمار صوتية وأدوات للمنزل الذكي والوسائط؛ بحسب وثائقه يعمل تسجيل الدخول عبر HTTP غير مشفّر داخل شبكتك، وتطبيق Mac يتطلب Apple Silicon',
     ko: '채팅, 음성 위성 기기, 스마트홈과 미디어 생성 도구를 갖춘 자체 호스팅 가정용 AI 비서. 문서에 따르면 로그인은 집 네트워크에서 암호화되지 않은 HTTP로 동작하고 Mac 앱은 Apple Silicon 필요',
   },
+  compare: { localLlm: true, voice: true, toolUse: true, },
   reviewSlug: 'tater-review',
   pqReview: { date: '2026-12-25', version: '3.1.2', versionSourceUrl: 'https://github.com/TaterTotterson/Tater/releases/tag/v3.1.2' },
   mcpSupport: false,

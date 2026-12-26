@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux', 'ios'],
   installEvidence: 'GitHub release v6.5.1 (2026-12-23) assets: .dmg (macOS arm64 and Intel), x64 .exe and portable .exe (Windows), .AppImage (Linux); iOS companion linked from the README and masscode.io/download (not in the EU App Store). Checked 2026-12-25.',
-  compare: { noteApp: 'massCode (own app)', localLlm: true, semanticSearch: true, chatNotes: true }, // AI Assistant guide: Ollama / LM Studio, built-in local semantic search, vault search and edits from chat
+  compare: { noteApp: 'massCode (own app)', localLlm: true, semanticSearch: true, chatNotes: true, ollama: true, desktopApp: true }, // AI Assistant guide: Ollama / LM Studio, built-in local semantic search, vault search and edits from chat
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/massCodeIO/massCode/releases/tag/v6.5.1',
   pqReview: { date: '2026-12-25', version: '6.5.1', versionSourceUrl: 'https://github.com/massCodeIO/massCode/releases/tag/v6.5.1' },

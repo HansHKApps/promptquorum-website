@@ -48,6 +48,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/The-PR-Agent/pr-agent/releases/tag/v0.51.0',
   },
   verdict: 'Best for teams that want an automated first review on pull requests and are willing to configure a model and Git platform access themselves; limited by a default cloud model, by the documentation\'s own caution about older local models, and by PromptQuorum not having tested review quality.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, dockerDeploy: true, prReview: true, localDiffReview: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-21',
   lastUpstreamUpdate: '2026-12-19', // GitHub API pushed_at 2026-12-19T20:57Z; latest release v0.51.0 2026-11-30
   lastUpstreamUpdateSource: 'https://github.com/The-PR-Agent/pr-agent/commits/main (last push 2026-12-19; latest release v0.51.0, 2026-11-30)',

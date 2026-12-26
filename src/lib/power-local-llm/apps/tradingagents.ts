@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'tradingagents-review',
   pqReview: { date: '2026-12-25', version: '1.0.4', versionSourceUrl: 'https://github.com/TauricResearch/TradingAgents/releases' },
-  compare: { localLlm: true, ollama: true, codeExecution: false, memory: true },
+  compare: { localLlm: true, ollama: true, codeExecution: false, memory: true, cliTool: true },
   verdict: 'Best for terminal users who want sourced market research and can accept a data service behind it; a local model covers the model step only, and filings and news need a Tauric API key. Not investment advice; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',

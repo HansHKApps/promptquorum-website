@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'مساحة عمل مجانية لنظام Mac بترخيص GPL-3.0 لـ Claude Code وCodex وOpenCode، بذاكرة مشتركة وقائمة ليلية ووكيل شخصي يستطيع استخدام نماذج محلية؛ تتطلب macOS 26',
     ko: 'Claude Code, Codex, OpenCode용 무료 GPL-3.0 Mac 워크스페이스. 공유 메모리, 야간 대기열, 로컬 모델도 쓰는 개인 에이전트를 갖추었고 macOS 26이 필요',
   },
+  compare: { localLlm: true, voice: true, memory: true, mcp: true, ollama: true, desktopApp: true, worktrees: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'joebro-review',
   pqReview: { date: '2026-12-25', version: '2.0.0', versionSourceUrl: 'https://github.com/joexk1/JoeBro/releases/tag/v2.0.0' },
   mcpSupport: true, // README and changelog: shared project memory and one MCP tool pool across agents

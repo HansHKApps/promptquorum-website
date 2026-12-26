@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/librefang/librefang/releases/tag/v2026.12.18',
   },
   verdict: 'Best for people who want to run scheduled agents on their own machine and connect them to a local Ollama server; limited by a young project (repository created 2026-03-12), a plaintext peer-to-peer wire protocol and maker claims about security layers that PromptQuorum did not test.',
+  compare: { localLlm: true, ollama: true, mcp: true, desktopApp: true, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/librefang/librefang/releases/tag/v2026.12.18',

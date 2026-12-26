@@ -39,6 +39,8 @@ export const app: ToolRecord = {
   reviewSlug: 'code-graph-rag-review',
   pqReview: { date: '2026-12-25', version: 'v0.7.294', versionSourceUrl: 'https://github.com/vitali87/code-graph-rag/releases/tag/v0.7.294' },
   verdict: 'Best for developers who want a local, queryable graph of their code for scripts or an MCP client; limited by static analysis that can link calls wrongly, fast releases and a main branch that has removed the built-in chat assistant.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, mcpServer: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/vitali87/code-graph-rag/commits/main',

@@ -43,6 +43,7 @@ export const app: ToolRecord = {
     ar: 'أداة Rust تتيح للنماذج ووكلاء البرمجة رؤية الشاشة واستخدام الفأرة ولوحة المفاتيح مع دعم Ollama محليًا؛ إصدارات macOS وWindows غير موقّعة',
     ko: '모델과 코딩 에이전트가 화면을 보고 마우스와 키보드를 조작하게 하는 Rust 도구로, 로컬 Ollama를 지원하며 macOS와 Windows 빌드는 서명이 없음',
   },
+  compare: { localLlm: true, ollama: true, memory: true, cliTool: true },
   reviewSlug: 'deskdive-review',
   pqReview: {
     date: '2026-12-25',

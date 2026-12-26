@@ -57,7 +57,7 @@ export const app: ToolRecord = {
     ar: 'استوديو سطح مكتب بترخيص Apache-2.0 يولّد الكلام ويستنسخ الأصوات ويصمّمها ويكتب الأغاني والمقطوعات بنماذج محلية، ويوفّر لوكلاء الذكاء الاصطناعي واجهة CLI وواجهة HTTP API وخادم MCP',
     ko: '로컬 모델로 음성을 생성하고, 목소리를 복제·디자인하며, 노래와 악보를 만들고, AI 에이전트를 위한 CLI·HTTP API·MCP 서버도 제공하는 Apache-2.0 데스크톱 스튜디오',
   },
-  compare: { voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true }, // README/docs read 2026-11-17; languages unset on purpose (model dependent)
+  compare: { voiceCloning: true, streaming: true, cpuUsable: true, apiServer: true, ollama: true, desktopApp: true, cliTool: true, musicGeneration: true, midi: true }, // README/docs read 2026-11-17; languages unset on purpose (model dependent)
   mcpSupport: true, // yovoice serve / in-app local API / `yovoice mcp` expose an MCP server (docs/api.md, docs/cli.md)
   reviewSlug: 'yovoice-review',
   pqReview: {

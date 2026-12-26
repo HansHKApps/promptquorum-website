@@ -41,6 +41,8 @@ export const app: ToolRecord = {
   reviewSlug: 'roborev-review',
   pqReview: { date: '2026-12-25', version: '0.80.0', versionSourceUrl: 'https://github.com/kenn-io/roborev/releases' },
   verdict: 'Best for developers whose AI agents commit often and want each commit checked; a local setup needs a model really stored on the machine (the README example uses a :cloud model), and it is meant for trusted codebases.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, localDiffReview: true, securityScan: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/kenn-io/roborev/releases',

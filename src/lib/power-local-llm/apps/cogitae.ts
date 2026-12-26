@@ -44,6 +44,7 @@ export const app: ToolRecord = {
     ar: 'مساحة عمل ذكاء اصطناعي أصلية لنظام Mac للمحادثة والملفات والوكلاء المجدولين، تشغّل نماذج محلية عبر MLX أو llama.cpp أو مفاتيح API الخاصة بك؛ والنماذج المحلية داخل التطبيق تتطلب Apple Silicon',
     ko: '채팅, 파일, 예약 에이전트를 위한 Mac용 네이티브 AI 워크스페이스로, MLX나 llama.cpp 로컬 모델 또는 직접 입력한 API 키를 쓰며 앱 내 로컬 모델은 Apple 실리콘이 필요함',
   },
+  compare: { builtInEngine: true, mcp: true, fileChat: true, localLlm: true, codeExecution: true, memory: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'cogitae-review',
   pqReview: {
     date: '2026-12-26',

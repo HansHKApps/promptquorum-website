@@ -54,6 +54,8 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://remyndai.com/privacy-policy/', // "M37 Inc. is based in the United States" (International transfers section)
   mcpSupport: true,
   reviewSlug: 'remynd-review',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, cliTool: true },
   lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-12-02',
   lastUpstreamUpdateSource: 'https://remyndai.com/downloaded/ (ReMynd.dmg release artifact, Last-Modified 2026-12-02)',

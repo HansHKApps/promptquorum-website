@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**Multimodal and vision systems extend local LLMs to process images, video, and other non-text inputs.** LLaVA and Ollama vision models (Llama 3.2 Vision, etc.) are the primary options for local vision understanding. These can be combined with text generation for image captioning, visual Q&A, and other vision-language tasks.',
-        columns: ['Tool', 'Link', 'Description', 'License', 'Stars'],
+        columns: ['Tool', 'Link', 'Description', 'License'],
         rows: [
           { 'Tool': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', 'Description': 'Local vision + language model for image understanding', 'License': 'Apache 2.0' },
           { 'Tool': '**Ollama vision models**', 'Link': '[ollama.com](https://ollama.com)', 'Description': 'Vision-capable models via Ollama (Llama 3.2 Vision, LLaVA, etc.)', 'License': 'Various' },
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**Multimodal- und Vision-Systeme erweitern lokale LLMs um die Verarbeitung von Bildern, Video und anderen Nicht-Text-Eingaben.** LLaVA und Ollama Vision-Modelle (Llama 3.2 Vision u. a.) sind die primären Optionen für lokales Bildverständnis. Sie lassen sich mit Textgenerierung kombinieren — für Bildbeschreibungen, visuelle Frage-Antwort-Systeme und andere Vision-Language-Aufgaben.',
-        columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz', 'Sterne'],
+        columns: ['Tool', 'Link', 'Beschreibung', 'Lizenz'],
         rows: [
           { 'Tool': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', 'Beschreibung': 'Lokales Vision-und-Sprache-Modell für Bildverständnis', 'Lizenz': 'Apache 2.0' },
           { 'Tool': '**Ollama Vision-Modelle**', 'Link': '[ollama.com](https://ollama.com)', 'Beschreibung': 'Vision-fähige Modelle via Ollama (Llama 3.2 Vision, LLaVA u. a.)', 'Lizenz': 'Verschiedene' },
@@ -1607,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**Les systèmes multimodaux et de vision étendent les LLM locaux au traitement d\'images, de vidéos et d\'autres entrées non textuelles.** LLaVA et les modèles vision Ollama (Llama 3.2 Vision, etc.) sont les options principales pour la compréhension visuelle locale. Ils peuvent être combinés à la génération de texte pour le sous-titrage d\'images, les questions-réponses visuelles et d\'autres tâches vision-langage.',
-        columns: ['Tool', 'Link', 'Description', 'Licence', 'Étoiles'],
+        columns: ['Tool', 'Link', 'Description', 'Licence'],
         rows: [
           { 'Tool': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', 'Description': 'Modèle local vision + langage pour la compréhension d\'images', 'Licence': 'Apache 2.0' },
           { 'Tool': '**Modèles vision Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Description': 'Modèles avec capacités vision via Ollama (Llama 3.2 Vision, LLaVA, etc.)', 'Licence': 'Divers' },
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**マルチモーダル・ビジョンシステムは、ローカルLLMを画像・動画・その他の非テキスト入力に対応できるよう拡張します。** LLaVAとOllamaビジョンモデル（Llama 3.2 Visionなど）がローカルビジョン理解の主な選択肢です。テキスト生成と組み合わせることで、画像キャプション生成・視覚的Q&Aなどのビジョン言語タスクに活用できます。',
-        columns: ['Tool', 'Link', '概要', 'ライセンス', 'スター'],
+        columns: ['Tool', 'Link', '概要', 'ライセンス'],
         rows: [
           { 'Tool': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', '概要': 'ローカルビジョン + 言語モデル', 'ライセンス': 'Apache 2.0' },
           { 'Tool': '**Ollamaビジョンモデル**', 'Link': '[ollama.com](https://ollama.com)', '概要': 'Ollamaによるローカルビジョン（Llama 3.2 Vision、Llavaなど）', 'ライセンス': '各種' },
@@ -2821,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**多模态与视觉系统将本地LLM的能力扩展到图像、视频等非文本输入。**LLaVA和Ollama视觉模型（Llama 3.2 Vision等）是本地视觉理解的主要选择。可与文本生成结合，用于图像描述、视觉问答等视觉-语言任务。',
-        columns: ['Tool', 'Link', '描述', '许可证', '星标'],
+        columns: ['Tool', 'Link', '描述', '许可证'],
         rows: [
           { 'Tool': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', '描述': '本地视觉+语言模型，用于图像理解', '许可证': 'Apache 2.0' },
           { 'Tool': '**Ollama视觉模型**', 'Link': '[ollama.com](https://ollama.com)', '描述': '通过Ollama运行的视觉模型（Llama 3.2 Vision、LLaVA等）', '许可证': 'Various' },
@@ -3429,7 +3429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**Los sistemas multimodales y de visión extienden los LLM locales para procesar imágenes, video y otras entradas que no son texto.** LLaVA y los modelos de visión de Ollama (Llama 3.2 Vision, etc.) son las principales opciones para comprensión visual local. Se pueden combinar con generación de texto para descripción de imágenes, preguntas y respuestas visuales y otras tareas de visión-lenguaje.',
-        columns: ['Tool', 'Link', 'Descripción', 'Licencia', 'Estrellas'],
+        columns: ['Tool', 'Link', 'Descripción', 'Licencia'],
         rows: [
           { 'Tool': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', 'Descripción': 'Modelo local de visión + lenguaje para comprensión de imágenes', 'Licencia': 'Apache 2.0' },
           { 'Tool': '**Modelos de visión de Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Descripción': 'Modelos con capacidad visual vía Ollama (Llama 3.2 Vision, LLaVA, etc.)', 'Licencia': 'Varios' },
@@ -4051,7 +4051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**Os sistemas multimodais e de visão estendem LLMs locais para processar imagens, vídeo e outras entradas que não são texto.** LLaVA e os modelos de visão do Ollama (Llama 3.2 Vision, etc.) são as principais opções para compreensão visual local. Podem ser combinados com geração de texto para legendagem de imagens, perguntas e respostas visuais e outras tarefas de visão e linguagem.',
-        columns: ['Ferramenta', 'Link', 'Descrição', 'Licença', 'Estrelas'],
+        columns: ['Ferramenta', 'Link', 'Descrição', 'Licença'],
         rows: [
           { 'Ferramenta': '**LLaVA**', 'Link': '[llava-vl.github.io](https://llava-vl.github.io)', 'Descrição': 'Modelo local de visão + linguagem para compreensão de imagens', 'Licença': 'Apache 2.0' },
           { 'Ferramenta': '**Modelos de visão do Ollama**', 'Link': '[ollama.com](https://ollama.com)', 'Descrição': 'Modelos com capacidade visual via Ollama (Llama 3.2 Vision, LLaVA, etc.)', 'Licença': 'Vários' },
@@ -4672,7 +4672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**تُوسِّع أنظمة الوسائط المتعددة والرؤية النماذج اللغوية المحلية لمعالجة الصور والفيديو ومدخلات أخرى غير نصية.** LLaVA ونماذج رؤية Ollama (مثل Llama 3.2 Vision) هما الخياران الأساسيان لفهم الرؤية محلياً. يمكن دمجهما مع توليد النصوص لوصف الصور والأسئلة والأجوبة البصرية ومهام أخرى تجمع الرؤية واللغة.',
-        columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص', 'النجوم'],
+        columns: ['الأداة', 'الرابط', 'الوصف', 'الترخيص'],
         rows: [
           { 'الأداة': '**LLaVA**', 'الرابط': '[llava-vl.github.io](https://llava-vl.github.io)', 'الوصف': 'نموذج رؤية + لغة محلي لفهم الصور', 'الترخيص': 'Apache 2.0' },
           { 'الأداة': '**نماذج رؤية Ollama**', 'الرابط': '[ollama.com](https://ollama.com)', 'الوصف': 'نماذج قادرة على الرؤية عبر Ollama (Llama 3.2 Vision وLLaVA وغيرها)', 'الترخيص': 'متعددة' },
@@ -5297,7 +5297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         content:
           '**멀티모달 및 비전 시스템은 로컬 LLM을 이미지, 영상 및 기타 비텍스트 입력을 처리하도록 확장합니다.** LLaVA와 Ollama 비전 모델(Llama 3.2 Vision 등)이 로컬 비전 이해를 위한 주요 옵션입니다. 텍스트 생성과 결합하면 이미지 캡션 생성, 시각 질의응답 등 다른 비전-언어 작업이 가능합니다.',
-        columns: ['도구', '링크', '설명', '라이선스', '스타'],
+        columns: ['도구', '링크', '설명', '라이선스'],
         rows: [
           { '도구': '**LLaVA**', '링크': '[llava-vl.github.io](https://llava-vl.github.io)', '설명': '이미지 이해를 위한 로컬 비전 + 언어 모델', '라이선스': 'Apache 2.0' },
           { '도구': '**Ollama 비전 모델**', '링크': '[ollama.com](https://ollama.com)', '설명': 'Ollama를 통한 비전 지원 모델(Llama 3.2 Vision, LLaVA 등)', '라이선스': '다양' },

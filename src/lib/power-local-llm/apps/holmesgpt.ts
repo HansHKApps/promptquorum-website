@@ -51,9 +51,7 @@ export const app: ToolRecord = {
     version: '0.50.0',
     versionSourceUrl: 'https://github.com/HolmesGPT/holmesgpt/releases/tag/0.50.0',
   },
-  compare: {
-    codeExecution: true,
-  },
+  compare: { codeExecution: true, },
   verdict: 'Best for SRE teams that want an open incident investigator across many data sources; test local models carefully, since the project calls Ollama support experimental.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',

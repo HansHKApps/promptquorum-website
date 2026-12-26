@@ -44,6 +44,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.1.4', versionSourceUrl: 'https://github.com/kaanncavdar/ratica/releases/tag/v0.1.4' },
   // No compare block: Ratica is not named in the translation segment of compare-schema.ts.
   verdict: 'Best for readers with a text-based PDF book and an NVIDIA GPU with 6 GB or more or an Apple Silicon Mac who want a private, free translation that keeps the page layout; limited by beta status, a first download of about 5 to 6 GB, no support for scanned PDFs, very slow CPU-only translation and speed and quality claims PromptQuorum could not check.',
+  compare: { localEngine: true, documents: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-07', // newest substantive commit on main, read 2026-12-25 (release v0.1.4 is from 2026-10-01)
   lastUpstreamUpdateSource: 'https://github.com/kaanncavdar/ratica/commits/main',

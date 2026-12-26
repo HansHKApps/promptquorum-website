@@ -28,6 +28,8 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://open-codereview.ai', github: 'https://github.com/alibaba/open-code-review' },
   installEffort: 'one-command',
   installEvidence: 'open-codereview.ai installation docs, checked 2026-12-25: `npm install -g @alibaba-group/open-code-review`; install script and static binaries for darwin/linux/windows amd64 and arm64 on release v1.15.1.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, ciPipeline: true },
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/alibaba/open-code-review/commits/main',
   mcpSupport: true, // docs describe MCP servers as external tools; not tested

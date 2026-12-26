@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/PIsberg/llm-fw/releases',
   },
   verdict: 'Best for developers who want a local filter and log in front of agent traffic and will run it in observe mode first; limited by probabilistic detection, a local root certificate and a noncommercial licence; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { cliTool: true, promptInjection: true, secretDetection: true, proxyMode: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23', // GitHub release v0.9.11
   lastUpstreamUpdateSource: 'https://github.com/PIsberg/llm-fw/releases',

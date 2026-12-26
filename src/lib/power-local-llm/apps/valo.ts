@@ -41,7 +41,7 @@ export const app: ToolRecord = {
     ko: 'Claude, Codex, Gemini, Cursor, GLM과 개발사 설명에 따르면 Ollama 로컬 모델까지 함께 쓰는 비공개 소스 데스크톱 작업 공간',
   },
   // Pricing, FAQ and features pages: local models through Ollama; "Code editing and terminal". A missing key = not stated, never false.
-  compare: { localLlm: true, ollama: true, agentMode: true },
+  compare: { localLlm: true, ollama: true, agentMode: true, mcp: true, desktopApp: true },
   reviewSlug: 'valo-review',
   mcpSupport: true, // features page + privacy policy 2026-11-29
   founderReviewedDate: '2026-12-01', // second round of maker fixes integrated 2026-12-01

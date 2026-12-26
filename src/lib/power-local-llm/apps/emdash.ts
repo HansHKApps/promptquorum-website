@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   lastUpstreamUpdateSource: 'https://github.com/generalaction/emdash',
   mcpSupport: true, // README feature list names MCP; not tested
   pqReview: { date: '2026-12-23', version: '1.2.22', versionSourceUrl: 'https://github.com/generalaction/emdash/releases/tag/v1.2.22' },
-  compare: { agentMode: true, mcp: true },
+  compare: { agentMode: true, mcp: true, desktopApp: true, worktrees: true },
   tagline: {
     en: 'Free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs coding agent CLIs such as Claude Code, Codex and OpenCode in parallel git worktrees, locally or over SSH; no model of its own',
     de: 'Kostenlose Open-Source-Desktop-App (Apache-2.0) für macOS, Windows und Linux, die Coding-Agent-CLIs wie Claude Code, Codex und OpenCode parallel in Git-Worktrees ausführt, lokal oder per SSH; ein eigenes Modell gehört nicht dazu',

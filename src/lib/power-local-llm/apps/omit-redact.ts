@@ -43,6 +43,8 @@ export const app: ToolRecord = {
   reviewSlug: 'omit-redact-review',
   pqReview: { date: '2026-12-25', version: '1.0.2', versionSourceUrl: 'https://github.com/ranjandsingh/omit-releases/releases/tag/v1.0.2' },
   verdict: 'Best for people who want to redact files on their own Windows PC and will review every result; limited by unfilled legal fields in the privacy policy and licence, unsigned installers, a beta-only macOS build, names detected in seven European languages only and no independent accuracy check. PromptQuorum did not test it hands-on.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { desktopApp: true, piiRedaction: true, fileRedaction: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-11-01', // macOS beta 0.9.1; Windows 1.0.2 is 2026-10-31
   lastUpstreamUpdateSource: 'https://omitsys.com/releases/',

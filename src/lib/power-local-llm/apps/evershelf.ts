@@ -50,6 +50,7 @@ export const app: ToolRecord = {
     ar: 'مدير مخزن طعام مستضاف ذاتيًا مع مسح الباركود وتتبّع تواريخ الانتهاء وقوائم التسوق، والذكاء الاصطناعي فيه (Gemini أو OpenAI أو خادم Llama خاص بك) اختياري',
     ko: '바코드 스캔, 유통기한 추적, 장보기 목록을 갖춘 셀프 호스팅 식료품 저장실 관리 앱으로, AI(Gemini, OpenAI 또는 직접 운영하는 Llama 서버)는 선택 사항입니다',
   },
+  compare: { ocr: true, apiServer: true, },
   reviewSlug: 'evershelf-review',
   pqReview: {
     date: '2026-12-19',

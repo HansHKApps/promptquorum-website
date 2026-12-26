@@ -38,6 +38,7 @@ export const app: ToolRecord = {
   installEvidence: 'GitHub Releases v0.9.0 (2026-11-25) has Everywhere-Windows-x64-Setup-v0.9.0.exe, a Windows zip, macOS arm64 and x64 .pkg files and Linux .deb, .rpm and .tar.zst; download page lists the same. Checked 2026-12-22.',
   hqCountry: 'US',
   hqCountrySource: 'https://everywhere.sylinko.com/policies/privacy',
+  compare: { localLlm: true, ollama: true, codeExecution: true },
   lastUpstreamUpdate: '2026-12-21',
   lastUpstreamUpdateSource: 'https://github.com/Sylinko/Everywhere/commits/main',
   pqReview: { date: '2026-12-22', version: '0.9.0', versionSourceUrl: 'https://github.com/Sylinko/Everywhere/releases/tag/v0.9.0' },

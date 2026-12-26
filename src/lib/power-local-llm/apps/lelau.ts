@@ -49,6 +49,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://apps.apple.com/us/app/lelau-private-offline-ai/id6782919899',
   },
   verdict: 'Best for iPhone owners who want a free offline assistant that answers from packs on the phone and can use a model they download; limited by a 0.5 to 2.8 GB model download, small-model answers the maker itself says can be wrong, a closed-source app and answer quality PromptQuorum could not check.',
+  compare: { offline: true, modelDownloads: true, voice: true, localLlm: true },
   lastVerifiedDate: '2026-12-26',
   lastUpstreamUpdate: '2026-10-12', // App Store version 1.0.4, currentVersionReleaseDate 2026-10-12, read 2026-12-26
   lastUpstreamUpdateSource: 'https://itunes.apple.com/lookup?id=6782919899',

@@ -70,7 +70,7 @@ export const app: ToolRecord = {
   // Comparison attributes (notes segment), read from memexlab.ai and github.com/memex-lab/memex on 2026-11-18: localLlm (Ollama keeps
   // inference offline) and chatNotes (multi-agent system reads/organizes entries into cards and summaries) are stated; semanticSearch
   // is not explicitly claimed — unset, never false.
-  compare: { noteApp: 'Memex', localLlm: true, chatNotes: true },
+  compare: { noteApp: 'Memex', localLlm: true, chatNotes: true, ollama: true },
   reviewSlug: 'memex-review',
   pqReview: {
     date: '2026-12-23',

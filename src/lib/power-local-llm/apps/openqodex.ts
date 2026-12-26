@@ -53,6 +53,8 @@ export const app: ToolRecord = {
   verdict: 'Best for developers who already use Claude Code or Codex and want a separate reviewer plus scanners on every change before a push, at no licence cost; limited by pre-1.0 changes, by the change still going to the reviewer\'s model service, and by PromptQuorum not having tested review quality.',
   hqCountry: 'US',
   hqCountrySource: 'https://qodex.ai/privacy',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { prReview: true, localDiffReview: true, ciPipeline: true },
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-22', // GitHub API pushed_at 2026-12-22T16:51Z; latest release openqodex@0.31.0 2026-12-17
   lastUpstreamUpdateSource: 'https://github.com/openqodex/openqodex/commits/main (last push 2026-12-22; latest release openqodex@0.31.0, 2026-12-17)',

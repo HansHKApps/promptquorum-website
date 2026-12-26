@@ -43,6 +43,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '7.2.2', versionSourceUrl: 'https://github.com/OpenByteInc/QuantDinger/releases' },
   // No compare block: the finance category has no comparison segment in compare-schema.ts.
   verdict: 'Best for technically confident traders who want a self-hosted research, backtest and execution stack; limited by real money risk, a hosted default model, an AI entry filter that fails open and results PromptQuorum did not test.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { webUi: true, cliTool: true, dockerDeploy: true, backtesting: true, liveTrading: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/OpenByteInc/QuantDinger/releases',

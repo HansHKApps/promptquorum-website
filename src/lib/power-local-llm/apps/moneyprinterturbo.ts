@@ -41,6 +41,7 @@ export const app: ToolRecord = {
   reviewSlug: 'moneyprinterturbo-review',
   pqReview: { date: '2026-12-25', version: '1.3.13', versionSourceUrl: 'https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13' },
   verdict: 'Best for creators and developers who want to automate narrated short videos and will swap the bundled music and review each result; limited by cloud-leaning defaults, an Apple Silicon-only Mac build and unclear rights for part of the default music.',
+  compare: { captions: true, voiceover: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // commits on main 2026-12-25 and release v1.3.13 on 2026-12-15 -> NOT stale
   lastUpstreamUpdateSource: 'https://github.com/harry0703/MoneyPrinterTurbo/commits/main',

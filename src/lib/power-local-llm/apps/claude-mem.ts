@@ -51,6 +51,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/thedotmack/claude-mem/releases',
   },
   verdict: 'Best for daily users of coding agents who want project context to carry over between sessions and will review the settings; limited by a default that has a Claude model write the memory, analytics and self-updates switched on by default, terminal-only installation and a very fast release pace; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, captureHooks: true, managedCloud: true, webUi: true, cliTool: true, agentPlugin: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25', // GitHub release v17.20.5
   lastUpstreamUpdateSource: 'https://github.com/thedotmack/claude-mem/releases',

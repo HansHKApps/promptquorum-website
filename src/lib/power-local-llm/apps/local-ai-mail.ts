@@ -52,9 +52,9 @@ export const app: ToolRecord = {
   },
   // Each value taken from the Play description on 2026-10-11; a missing key = not stated there, never false.
   // localLlm = on-device LLM; voice = voice-dictated prompts. memory and toolUse stay unset: neither is described.
-  compare: { localLlm: true, voice: true },
+  compare: { localLlm: true, voice: true, emailTools: true, summarize: true },
   lastVerifiedDate: '2026-10-11',
-  lastUpstreamUpdate: '2026-10-12', // Google Play updated-on, read 2026-10-16
+  lastUpstreamUpdate: '2026-12-25', // Google Play updated-on, re-read 2026-12-26 (25 Dec 2026, v1.0.17)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=jp.coffeebozu.mailerai',
   reviewSlug: 'local-ai-mail-review',
   pqReview: {

@@ -33,7 +33,7 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://www.nvidia.com/en-us/about-nvidia/privacy-policy/',
   pqReview: { date: '2026-12-25', version: '0.18.0', versionSourceUrl: 'https://github.com/NVIDIA/garak/releases/tag/v0.18.0' },
   // Comparison attributes: README, 2026-12-25; a missing key = not stated, never false.
-  compare: { localLlm: true, evaluations: true },
+  compare: { localLlm: true, evaluations: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/NVIDIA/garak/commits/main',

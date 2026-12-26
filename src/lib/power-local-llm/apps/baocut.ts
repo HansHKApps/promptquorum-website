@@ -30,7 +30,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'baocut.com and GitHub release v3.24.3 build 116: macOS Apple silicon DMG/ZIP (signed, notarised); Windows x64 setup.exe/ZIP in CPU, CUDA and Vulkan builds (unsigned). Checked 2026-12-25 (not downloaded).',
-  compare: { speakerLabels: true, cpuUsable: true, voiceCloning: true },
+  compare: { speakerLabels: true, cpuUsable: true, voiceCloning: true, timeline: true, captions: true, voiceover: true, mcp: true },
   lastUpstreamUpdate: '2026-12-21',
   lastUpstreamUpdateSource: 'https://github.com/jimliu/baocut/commits/main',
   pqReview: { date: '2026-12-25', version: '3.24.3', versionSourceUrl: 'https://github.com/jimliu/baocut/releases/tag/baocut-v3.24.3-build.116' },

@@ -36,6 +36,7 @@ export const app: ToolRecord = {
     ko: '로컬 LLM 채팅용 터미널 래퍼',
   },
   reviewSlug: 'tgpt-review', // dedicated PromptQuorum review — pinned to #1 in the article index
+  compare: { ollama: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2026-12-12', // GitHub last push (latest release v2.17.0 is 2026-12-06), read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/aandrew-me/tgpt',

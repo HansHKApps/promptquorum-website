@@ -44,7 +44,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'loci-ai-review-offline-local-ai', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
-  compare: { offline: true, modelDownloads: true },
+  compare: { offline: true, modelDownloads: true, ollama: true, summarize: true, localLlm: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-21', // Google Play listing app.lociai.loci updated 2026-12-21 (iOS v1.3.45 and Mac App Store v2.1.9: 2026-11-25), read 2026-12-23
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=app.lociai.loci',

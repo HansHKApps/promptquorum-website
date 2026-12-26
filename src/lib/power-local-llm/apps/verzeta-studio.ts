@@ -42,6 +42,7 @@ export const app: ToolRecord = {
     ar: 'دردشة سطح مكتب مفتوحة المصدر يعمل فيها عدة وكلاء ذكاء اصطناعي كفريق؛ ويشغّل إصدار Local AI المنفصل النماذج بمحرك llama.cpp مدمج لا يدعم استدعاء الأدوات',
     ko: '여러 AI 에이전트가 팀으로 일하는 오픈소스 데스크톱 채팅으로, 별도 배포되는 Local AI 에디션은 도구 호출이 안 되는 내장 llama.cpp 엔진으로 모델을 실행함',
   },
+  compare: { builtInEngine: true, ollama: true, customEndpoint: true, desktopApp: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'verzeta-studio-review',
   pqReview: {
     date: '2026-12-26',

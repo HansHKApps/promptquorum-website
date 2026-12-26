@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'headroom-review',
   pqReview: { date: '2026-12-25', version: '0.46.0', versionSourceUrl: 'https://github.com/headroomlabs-ai/headroom/releases' },
-  compare: { openaiApi: true, localModels: true },
+  compare: { openaiApi: true, localModels: true, ollama: true, cliTool: true, dockerDeploy: true },
   verdict: 'Best for agents that read large tool outputs and logs, with hosted or local models; limited by little effect on code and short chats and by an anonymous beacon that is on by default. Savings figures are the maker’s; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',

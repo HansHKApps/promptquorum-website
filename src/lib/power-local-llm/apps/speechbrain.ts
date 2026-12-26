@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   // Comparison attributes (speech-to-text segment): none set. The README lists recipes for diarization and a streaming/real-time
   // goal only under "Future Plans", and states no language count, CPU-only mode or local server, so every key stays unset
   // (not stated, never false). Re-check when the project documents them.
-  compare: {},
+  compare: {  },
   pqReview: {
     date: '2026-12-11',
     version: '1.1.2',

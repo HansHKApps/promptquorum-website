@@ -56,6 +56,8 @@ export const app: ToolRecord = {
     version: '1.0.9',
     versionSourceUrl: 'https://github.com/rowboatlabs/rowboat/releases/tag/v1.0.9',
   },
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true },
   lastVerifiedDate: '2026-12-03',
   lastUpstreamUpdate: '2026-12-03',
   lastUpstreamUpdateSource: 'https://github.com/rowboatlabs/rowboat',

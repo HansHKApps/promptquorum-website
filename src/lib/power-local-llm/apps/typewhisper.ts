@@ -47,6 +47,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق إملاء مفتوح المصدر لأنظمة Mac وWindows وiPhone وAndroid بمحركات صوت محلية ومحركات سحابية اختيارية؛ النواة بترخيص GPLv3 وترخيص Commercial مدفوع للمزامنة وغيرها',
     ko: 'Mac, Windows, iPhone, Android용 오픈소스 받아쓰기 앱. 로컬 음성 엔진과 선택형 클라우드 엔진을 지원하며 코어는 GPLv3, 동기화 등은 유료 Commercial 라이선스',
   },
+  compare: { apiServer: true, },
   reviewSlug: 'typewhisper-review',
   pqReview: { date: '2026-12-25', version: '1.9.0', versionSourceUrl: 'https://www.typewhisper.com/en/changelog/' },
   verdict: 'Best for people who want one open-source dictation app across Mac, Windows, iPhone and Android and start with local engines; sync and learning from corrections need a Commercial license from €5 a month, and the GitHub Windows installer is unsigned.',

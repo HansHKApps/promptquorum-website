@@ -34,7 +34,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '1.1.0', versionSourceUrl: 'https://github.com/basicmachines-co/basic-memory/releases/tag/v1.1.0' },
   mcpSupport: true,
   // Verified 2026-12-25 against the README; a missing key = not stated, never false.
-  compare: { noteApp: 'Obsidian (same Markdown files)', semanticSearch: true,},
+  compare: { noteApp: 'Obsidian (same Markdown files)', semanticSearch: true, mcp: true, webUi: true, cliTool: true },
   verdict: 'Best for people who want assistant memory in readable Markdown files they own; limited by auto-update and usage events being on unless switched off, and by open search and storage reports.',
   hqCountry: 'US',
   hqCountrySource: 'https://basicmemory.com/privacy',

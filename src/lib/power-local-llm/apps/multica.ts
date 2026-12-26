@@ -35,5 +35,6 @@ export const app: ToolRecord = {
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-12-12', // GitHub last push, read 2026-12-12
   lastUpstreamUpdateSource: 'https://github.com/multica-ai/multica',
+  compare: { multiAgent: true, desktopApp: true, webUi: true, cliTool: true }, // verified against the PromptQuorum review article and tile sources on 2026-12-26; missing key = not stated, never false
   reviewSlug: 'multica-review', // dedicated PromptQuorum review
 }

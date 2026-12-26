@@ -48,7 +48,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value taken from the project's own README/site on 2026-11-08; a missing key = not stated there, never false.
   // localLlm and ollama stay unset: the README names Claude Code, Codex and other coding agents and never states local-model or Ollama support.
   // webBrowsing stays unset (it drives phone apps, not a browser); memory and sandbox are not stated.
-  compare: {},
+  compare: {  },
   reviewSlug: 'phone-harness-review',
   mcpSupport: true, // README: hosted MCP endpoint https://mcp.phone-harness.com/mcp (cloud Android and iPhone only for now)
   pqReview: {

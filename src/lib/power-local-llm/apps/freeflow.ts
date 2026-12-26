@@ -46,7 +46,7 @@ export const app: ToolRecord = {
     version: '1.4.0',
     versionSourceUrl: 'https://github.com/zachlatta/freeflow/releases/tag/v1.4.0',
   },
-  compare: {},
+  compare: {  },
   verdict: 'Best for Mac users who want free, readable dictation and accept a cloud provider or run their own; limited by cloud defaults, window screenshots sent for context unless switched off, and keys kept in a settings file.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18',

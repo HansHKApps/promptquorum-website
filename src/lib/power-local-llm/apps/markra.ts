@@ -49,10 +49,7 @@ export const app: ToolRecord = {
     version: '2.14.15',
     versionSourceUrl: 'https://github.com/markrahq/markra/releases/tag/v2.14.15',
   },
-  compare: {
-    noteApp: 'Markra',
-    localLlm: true,
-  },
+  compare: { noteApp: 'Markra', localLlm: true, summarize: true, ollama: true, customEndpoint: true, },
   verdict: 'Best for writers who want a free Markdown editor with AI edits they approve and can connect it to Ollama; turn off the desktop usage statistics first, which are on by default.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

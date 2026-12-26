@@ -46,12 +46,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'mindroom-review',
   pqReview: { date: '2026-12-25', version: '2026.12.696', versionSourceUrl: 'https://github.com/mindroom-ai/mindroom/releases' },
-  compare: {
-    localLlm: true,
-    voice: true,
-    memory: true,
-    toolUse: true,
-  },
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, mcp: true, ollama: true, dockerDeploy: true },
   verdict: 'Agents you chat with like contacts. Decide first whether the hosted relay server is acceptable, or self-host the whole stack.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-25',

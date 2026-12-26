@@ -43,7 +43,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'pictopy-review',
   pqReview: { date: '2026-12-25', version: '1.3.0-beta', versionSourceUrl: 'https://github.com/AOSSIE-Org/PictoPy/releases' },
-  compare: {}, // vision-ocr segment attributes (OCR, multi-image prompts, local API) are not stated by the project
+  compare: {  }, // vision-ocr segment attributes (OCR, multi-image prompts, local API) are not stated by the project
   verdict: 'Best for desktop users who want free on-device face and object search in their photos; limited by two differing current versions (1.2.0 on the website, 1.3.0-beta as the latest release), album sharing whose internet mode passes photos through a third-party relay, and recognition quality PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-18',

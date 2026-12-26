@@ -54,7 +54,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/Huanshere/VideoLingo/releases/tag/v3.2.0',
   },
   // Comparison (speech-to-text segment), verified 2026-12-20 against the README/docs: only the local HTTP API is explicitly stated. Everything else (languages, speaker labels, CPU use) is unstated or qualified, so omitted.
-  compare: { apiServer: true }, // README "HTTP API": `uv run start.py --api`, interactive docs at localhost:8000/docs
+  compare: { apiServer: true, subtitles: true }, // README "HTTP API": `uv run start.py --api`, interactive docs at localhost:8000/docs
   verdict: 'Best for people who want one open-source pipeline from a video to bilingual subtitles and optional dubbing, with local speech recognition, and who can bring their own translation endpoint; limited by a translation step that needs an OpenAI-compatible model returning structured JSON, mostly online voices, several GB of model downloads, and by PromptQuorum not having tested translation or dubbing quality.',
   lastVerifiedDate: '2026-12-20',
   lastUpstreamUpdate: '2026-12-17', // GitHub API pushed_at 2026-12-17T10:56Z; latest release v3.2.0 2026-11-13

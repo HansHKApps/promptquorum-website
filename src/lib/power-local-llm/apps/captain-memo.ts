@@ -47,6 +47,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/kalinbogatzevski/captain-memo/releases',
   },
   verdict: 'Best for developers who run several coding agents and want one memory on their own machine and will choose the summarizer and embedder themselves; limited by cloud defaults in some install paths, an installer that edits other tools\' settings, terminal-only setup, a single author and recall and speed claims PromptQuorum did not test.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, captureHooks: true, vectorSearch: true, cliTool: true, mcpServer: true, agentPlugin: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // release v1.0.2 (changelog 2026-12-24) and newest master commit
   lastUpstreamUpdateSource: 'https://github.com/kalinbogatzevski/captain-memo/releases/tag/v1.0.2',

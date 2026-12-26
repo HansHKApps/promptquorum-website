@@ -118,7 +118,7 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://actnow.dev/audiosmith/changelog',
   },
   // Comparison attributes (text-to-speech segment): each value read from the README and maker site on 2026-12-22; a missing key = not stated, never false.
-  compare: { voiceCloning: true, apiServer: true },
+  compare: { voiceCloning: true, apiServer: true, desktopApp: true, musicGeneration: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-23', // GitHub API 2026-12-24: v0.5.4 release published 2026-12-23T15:26:56Z, pushed_at 2026-12-23; maker changelog dates 0.5.4 to 2026-12-20
   lastUpstreamUpdateSource: 'https://github.com/hehehai/AudioSmith/releases/tag/v0.5.4',

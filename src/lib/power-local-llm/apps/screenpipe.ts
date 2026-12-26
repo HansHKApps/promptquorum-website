@@ -56,6 +56,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق سطح مكتب يسجّل شاشتك وصوتك محليًا ويتيح لك ولوكلاء الذكاء الاصطناعي البحث في هذا السجل عبر خط زمني وواجهة REST API محلية وخادم MCP.',
     ko: '화면과 오디오를 로컬에서 녹화하고, 타임라인, 로컬 REST API, MCP 서버를 통해 사용자와 AI 에이전트가 그 기록을 검색할 수 있게 해 주는 데스크톱 앱입니다.',
   },
+  compare: { localLlm: true, cliTool: true },
   reviewSlug: 'screenpipe-review',
   pqReview: {
     date: '2026-12-19',

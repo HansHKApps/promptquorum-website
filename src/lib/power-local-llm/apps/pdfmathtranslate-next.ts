@@ -45,5 +45,6 @@ export const app: ToolRecord = {
     ko: '논문 PDF용 PDFMathTranslate 2.x 계열. Ollama를 지원하지만 기본 무료 엔진은 온라인입니다',
   },
   reviewSlug: 'pdfmathtranslate-next-review',
+  compare: { documents: true, ollama: true },
   lastVerifiedDate: '2026-12-25',
 }

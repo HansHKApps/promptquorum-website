@@ -55,7 +55,7 @@ export const app: ToolRecord = {
   // Comparison attributes (personal-assistants segment): each value read on the maker's pages 2026-12-24; a missing key = not stated, never false.
   // localLlm: home page "Local models" (Apple Foundation Models, Ollama, LM Studio); voice: Dictation guide (native macOS Dictation, input only);
   // memory: Agentic Mode help ("save and read memories about you"); toolUse: Agentic Mode built-in tools and MCP servers.
-  compare: { localLlm: true, voice: true, memory: true, toolUse: true },
+  compare: { localLlm: true, voice: true, memory: true, toolUse: true, summarize: true, ollama: true, mcp: true },
   reviewSlug: 'kerlig-review',
   pqReview: {
     date: '2026-12-24',

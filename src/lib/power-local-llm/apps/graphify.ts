@@ -41,6 +41,8 @@ export const app: ToolRecord = {
   reviewSlug: 'graphify-review',
   pqReview: { date: '2026-12-25', version: '0.9.133', versionSourceUrl: 'https://github.com/Graphify-Labs/graphify/releases' },
   verdict: 'Best for developers who want a coding assistant to follow how a codebase connects; code parsing is local, but documents and images go to a model that may be in the cloud unless a local backend is set. Benchmarks are the maker’s; not tested by PromptQuorum.',
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { ollama: true, cliTool: true, mcpServer: true, agentPlugin: true, codeContext: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',
   lastUpstreamUpdateSource: 'https://github.com/Graphify-Labs/graphify/releases',

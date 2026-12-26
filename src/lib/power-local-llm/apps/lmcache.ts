@@ -46,11 +46,7 @@ export const app: ToolRecord = {
     version: '0.5.9',
     versionSourceUrl: 'https://github.com/LMCache/LMCache/releases/tag/v0.5.9',
   },
-  compare: {
-    nvidiaGpu: true,
-    amdGpu: true,
-    distributed: true,
-  },
+  compare: { nvidiaGpu: true, amdGpu: true, distributed: true, },
   verdict: 'Best for operators already serving models with vLLM or SGLang who want to reuse prompt cache; limited by usage statistics that are on by default and server authentication that is off without an API key.',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-23',

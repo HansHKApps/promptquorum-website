@@ -27,6 +27,8 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['mac', 'win', 'linux'],
   installEvidence: "Checked 2026-12-25: README Quick Start: pip install \"mcp-memory-service[sqlite]\" (or uv tool install), then memory server / memory launch; Python 3.11+.",
+  // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
+  compare: { mcp: true, ollama: true, captureHooks: true, vectorSearch: true, memoryViewer: true, webUi: true, cliTool: true, dockerDeploy: true, mcpServer: true },
   lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.1.0',
   pqReview: {"date": "2026-12-25", "version": "14.1.0", "versionSourceUrl": "https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.1.0"},

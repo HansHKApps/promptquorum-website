@@ -47,6 +47,7 @@ export const app: ToolRecord = {
     ar: 'مشغّل وموجّه مجاني للنماذج المحلية على ويندوز ولينكس مع نقطة اتصال محلية متوافقة مع OpenAI ومتصفح للنماذج وتوجيه اختياري إلى السحابة بمفتاحك الخاص',
     ko: 'Windows와 Linux용 무료 로컬 모델 러너 겸 라우터. 로컬 OpenAI 호환 엔드포인트, 모델 탐색, 본인 키로 쓰는 선택형 클라우드 라우팅 제공',
   },
+  compare: { openaiApi: true, desktopApp: true, modelLibrary: true, localModels: true, },
   reviewSlug: 'janus-review',
   pqReview: {
     date: '2026-12-25',

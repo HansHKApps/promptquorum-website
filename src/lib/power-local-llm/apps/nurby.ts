@@ -43,6 +43,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.1.0', versionSourceUrl: 'https://github.com/eshpelin/nurby/blob/main/VERSION' },
   // No compare block: Nurby is not named in the cameras-and-smart-home segment of compare-schema.ts.
   verdict: 'Best for self-hosters who want a camera recorder with face and plate recognition and plain-language questions about footage, and who will settle the licence question with the maker; limited by a Docker setup, a local vision model that needs strong hardware, website Terms that differ from the AGPL licence, and privacy and recognition claims PromptQuorum could not check.',
+  compare: { objectDetection: true, recording: true, localLlm: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-15', // newest substantive commit on main, read 2026-12-25 (no release or tag exists)
   lastUpstreamUpdateSource: 'https://github.com/eshpelin/nurby/commits/main',

@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'autoclip-review',
   // ai-video-editing segment, verified against README, website and llms-full.txt on 2026-12-25; timeline/upscaling not stated as such, so unset.
-  compare: { captions: true, autoClips: true, batch: true, mcp: true },
+  compare: { captions: true, autoClips: true, batch: true, mcp: true, ollama: true, webUi: true, cliTool: true, dockerDeploy: true },
   pqReview: {
     date: '2026-12-25',
     version: '1.8.2',
