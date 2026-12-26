@@ -32,11 +32,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       last_seo_review: '2026-11-14',
-      current_models_mentioned: ['Llama 3.1 8B', 'Llama 3.3 70B', 'Qwen3 8B/14B/32B', 'Qwen3.6 27B', 'Qwen3.8 27B', 'DeepSeek-R1', 'Mistral Small 3.1 24B / Small 4', 'Devstral Small 24B', 'Phi-4 Mini', 'Gemma 3 4B', 'Llama 4 Scout/Maverick', 'Kimi K2.6/K2.7 Code', 'GLM-5.3'],
+      current_models_mentioned: ['Llama 3.1 8B', 'Llama 3.3 70B', 'Qwen3 8B/14B/32B', 'Qwen3.6 27B', 'Qwen3.8 27B', 'DeepSeek-R1', 'Mistral Small 3.1 24B / Small 4', 'Devstral Small 2 (24B)', 'Phi-4 Mini', 'Gemma 3 4B', 'Llama 4 Scout/Maverick', 'Kimi K2.6/K2.7 Code', 'GLM-5.3'],
       current_benchmarks_used: ['SWE-bench'],
       current_hardware_mentioned: ['RTX 5060 Ti', 'RTX 5070', 'RTX 5070 Ti', 'RTX 5080', 'RTX 5090', 'RTX 4090 (used)', 'RTX 3090', 'RX 9070 XT', 'DGX Spark', 'Apple M5 Pro/Max', 'Mac mini M6', 'Mac Studio M5 Ultra'],
       theme: 'Hardware & Performance',
-      title: 'Local LLM Hardware: GPU vs Mini PC vs Mac Compared',
+      title: 'Local LLM Hardware: GPU vs Mac Compared',
       seoTitle: 'Local AI Model Hardware Limitations: VRAM by Model Size',
       intro: 'Running a local LLM means matching the model to your GPU\'s VRAM. A 7B model needs about 4-5 GB VRAM at Q4_K_M (the standard rule of thumb: roughly 0.6 GB per billion parameters at 4-bit) or 8-9 GB at Q8, a 14B model needs ~9 GB at Q4_K_M, and most 70B models need ~40 GB -- more than a single RTX 4090 (24 GB) holds. This guide gives the exact hardware requirement per model size, then the best model for 8 GB, 12 GB, 16 GB, and 24 GB VRAM tiers, what it really takes to run 70B (and the far larger GLM-5.3) locally, CPU-only inference on 16 GB system RAM, MacBook 8 GB options, and current GPU prices after this year\'s memory shortage.',
       metaDescription: 'Local AI models are limited by VRAM: 8 GB runs 7B, 12 GB 14B, 16 GB 24B, 24 GB 32B, 70B needs ~40 GB. Table by model size plus 12, 16 and 24 GB limits.',
@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickAnswerTop: {
         en: {
           question: 'What hardware do I need to run a local LLM in 2026?',
-          answer: 'To run a local LLM in 2026 you need at minimum an 8 GB VRAM GPU (NVIDIA RTX 5060 Ti (8 GB variant) or Apple M2) for 7B models, 12 GB for 14B models, 16 GB for 24B models, 24 GB for 32B models, and 40 GB+ for 70B models. Rule of thumb for 4-bit quantization: VRAM in GB ≈ parameters in billions × 0.6 — a 7B model needs roughly 4-5 GB. Apple Silicon (M3/M4/M5) is a strong value option for many users because unified memory lets the GPU use most of the system RAM. Frontier open-weight MoE models like GLM-5.3 (~750B total) are the exception — they need well over 128 GB even at aggressive 2-bit quantization, beyond any single consumer GPU or the 128 GB DGX Spark.',
+          answer: 'To run a local LLM in 2026 you need at minimum an 8 GB VRAM GPU (NVIDIA RTX 5060 Ti (8 GB variant) or a 16 GB Apple Silicon Mac) for 7B models, 12 GB for 14B models, 16 GB for 24B models, 24 GB for 32B models, and 40 GB+ for 70B models. Rule of thumb for 4-bit quantization: VRAM in GB ≈ parameters in billions × 0.6 — a 7B model needs roughly 4-5 GB. Apple Silicon (M3/M4/M5) is a strong value option for many users because unified memory lets the GPU use most of the system RAM. Frontier open-weight MoE models like GLM-5.3 (~750B total) are the exception — they need well over 128 GB even at aggressive 2-bit quantization, beyond any single consumer GPU or the 128 GB DGX Spark.',
           bullets: [
             '7B models (Mistral, Phi-4 Mini): 4-5 GB VRAM at Q4_K_M (8 GB card recommended) — RTX 5060 Ti, RTX 4060, Mac M2',
             '14B models (Qwen3 14B): 12 GB VRAM — RTX 5070, RTX 4070 Ti, Mac M3 Pro',
@@ -116,14 +116,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**7B Q4 rule of thumb**: a 7B model at Q4_K_M quantization needs about 4-5 GB of VRAM (or system RAM for CPU inference) — roughly 0.6 GB per billion parameters at 4-bit.',
             '**VRAM math**: VRAM (GB) ≈ parameters in billions × bits per weight ÷ 8. Example: 70B at 4 bits = 70 × 4 ÷ 8 = 35 GB; real Q4_K_M files average about 4.6 bits per weight, so plan for ~40 GB.',
             '**12 GB VRAM (RTX 4070 Ti)**: Best model: Llama 3.1 8B Q8 (~9 GB, 80 tok/sec). Also: Qwen3 8B (~8 GB, best multilingual + coding). Note: Llama 4 Scout (17B active / 109B total MoE) needs ~55 GB at Q4 and does NOT fit 12 GB.',
-            '**16 GB VRAM (RTX 5080 / RTX 5070 Ti)**: Best model: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/sec). Also: Devstral Small 24B Q4_K_M for agentic coding. Mistral Small 4 (March 2026) is the newer one-model successor that folds in reasoning, vision, and coding.',
+            '**16 GB VRAM (RTX 5080 / RTX 5070 Ti)**: Best model: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/sec). Also: Devstral Small 2 (24B) Q4_K_M for agentic coding. Mistral Small 4 (March 2026) is the newer one-model successor that folds in reasoning, vision, and coding.',
             '**24 GB VRAM (RTX 4090 / RTX 3090)**: Most 70B models at Q4_K_M (~40 GB) do NOT fit. Best option: Qwen3.6 27B Q4_K_M (~16 GB, 77.2% SWE-bench Verified (developer-reported), strong dense coder) or DeepSeek-R1 32B Q4_K_M (~19 GB, 60 tok/sec).',
-            '**CPU-only (16 GB system RAM)**: Llama 3.2 3B Q8 (20 tok/sec) or Phi-4 Mini Q4_K_M (25 tok/sec). An 8 GB RTX 4060 or a 16 GB RTX 5060 Ti (listed from $679 on Amazon US per [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) is 5-10× faster.',
+            '**CPU-only (16 GB system RAM)**: Llama 3.2 3B Q8 (20 tok/sec) or Phi-4 Mini Q4_K_M (25 tok/sec). An 8 GB RTX 4060 or a 16 GB RTX 5060 Ti (listed from ~$840 per [GPU buying guide](/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) is 5-10× faster.',
             '**MacBook on 8 GB RAM**: run 3-4B models only — Phi-4 Mini, Llama 3.2 3B, or Gemma 3 4B at Q4_K_M via llama.cpp/Ollama (Metal). macOS needs at least 8 GB itself, so even these leave almost no room and 7B does not fit; 16 GB (about 8 GB left after macOS) is the practical Mac minimum.',
-            '**Apple M5 Max (128 GB unified)**: runs 70B models at Q4_K_M comfortably (~12-15 tok/sec) in a laptop or Mac Studio — alongside Mac Studio and 128 GB AMD Strix Halo systems that also hold a 70B model. None of these fit GLM-5.3 (needs well over 128 GB even at 2-bit).',
-            '**Current prices**: the GDDR7 shortage has worsened, not eased — the [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source updated 2026-10-15) lists RTX 5090 new retail at around $4,500–4,700 against a $1,999 MSRP and RTX 4090 used sold listings at $2,575–3,010 (median $2,860); these are listing data, not quotes. Budget-conscious buyers should also check AMD\'s RX 9070 XT (16 GB GDDR6, ~$690–740) — GDDR6 has dodged most of the shortage, making it noticeably cheaper than the RTX 5070 Ti at similar VRAM. Buy from in-stock listings; check live prices before purchase.',
+            '**Apple M5 Max (128 GB unified)**: runs 70B models at Q4_K_M comfortably (~9-11 tok/sec) in a laptop or Mac Studio — alongside Mac Studio and 128 GB AMD Strix Halo systems that also hold a 70B model. None of these fit GLM-5.3 (needs well over 128 GB even at 2-bit).',
+            '**Current prices**: the GDDR7 shortage has worsened, not eased — the [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source updated 2026-10-15) lists RTX 5090 new retail at around $4,500–4,700 against a $1,999 MSRP and RTX 4090 used sold listings at $2,575–3,010 (median $2,860); these are listing data, not quotes. Budget-conscious buyers should also check AMD\'s RX 9070 XT (16 GB GDDR6, ~$820–930) — GDDR6 has dodged most of the shortage, making it noticeably cheaper than the RTX 5070 Ti at similar VRAM. Buy from in-stock listings; check live prices before purchase.',
             '**llama.cpp speed tip**: Always set `--n-gpu-layers 99`. This alone can roughly double speed on an RTX 4070 Ti (from ~40 to ~85 tok/sec; approximate, not a PromptQuorum measurement).',
-            '**Quick reference:** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = well over 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU-only 16 GB = 12-28 tok/s (Speeds are approximate and not PromptQuorum measurements; the 186.2 figure is developer-reported.)',
+            '**Quick reference:** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = well over 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU-only 16 GB = 12-28 tok/s (Speeds are approximate and not PromptQuorum measurements; the 186.2 figure is developer-reported.)',
           ],
         },
         requirements: {
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Hardware Limitations of Local AI Models',
           content: [
             '**The hardware limit of a local AI model is memory, not processing power: the model weights plus the context cache must fit in GPU VRAM (or in unified memory on a Mac), and whatever spills over runs on the CPU and system RAM, typically 5-10× slower.** Four limits decide what you can run: VRAM capacity, memory bandwidth, context length and, without a GPU, system RAM.',
-            'The table gives the minimum memory per model size at Q4_K_M, using the figures from this guide. VRAM covers the weights only; add 25-100% for the KV cache depending on context length. The CPU-only column is an estimate: model file size plus about 4 GB for the operating system. For the quality, speed and real-time limits compared with cloud models, see [local LLM vs cloud API trade-offs](/local-llms/local-llm-limitations); for more size-by-size charts, see [how much VRAM a local LLM needs](/local-llms/how-much-vram-local-llm).',
+            'The table gives the minimum memory per model size at Q4_K_M, using the figures from this guide. VRAM covers the weights only; add 25-100% for the KV cache depending on context length. The CPU-only column is an estimate: model file size plus about 4 GB for the operating system. For the quality, speed and real-time limits compared with cloud models, see [local LLM vs cloud API trade-offs](/local-llms/local-llms-vs-cloud-apis); for more size-by-size charts, see [how much VRAM a local LLM needs](/local-llms/how-much-vram-local-llm).',
           ],
           columns: ['Model size', 'Min. VRAM (Q4_K_M)', 'CPU-only RAM (est.)', 'If you have less'],
           rows: [
@@ -191,7 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             '**12 GB (RTX 5070, RTX 3060 12 GB):** runs 7-8B at Q8_0 or 14B at Q4_K_M; 24B and larger do not fit. The 14B leaves only about 3 GB for context. Details: [best models for 12 GB VRAM](#models-12gb).',
             '**16 GB (RTX 5070 Ti, RTX 5080, RX 9070 XT):** runs 24B at Q4_K_M (~14 GB) with little context headroom, or 14B at Q8_0; from 30B up, CPU offload is needed. Details: [best models for 16 GB VRAM](#models-16gb).',
-            '**24 GB (RTX 4090 used, RTX 3090):** runs 27-32B at Q4_K_M or Q5_K_M; 70B only at Q2_K. Details: [which 70B models fit in 24 GB](#models-24gb).',
+            '**24 GB (RTX 4090 used, RTX 3090):** runs 27-32B at Q4_K_M or Q5_K_M; 70B only at Q2_K (about 26 GB) with partial CPU offload. Details: [which 70B models fit in 24 GB](#models-24gb).',
           ],
         },
         bestGPUs: {
@@ -239,28 +239,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**The in-stock choice for local LLMs is the NVIDIA RTX 50-series (Blackwell): 5060 Ti, 5070, 5070 Ti, 5080, 5090.** Used RTX 40-series cards (4060, 4070 Ti, 4090) are still listed; RTX 4090 used sold listings are $2,575–3,010 per the [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source updated 2026-10-15). The GDDR7/memory shortage keeps 50-series cards above MSRP, so treat every figure below as a listing figure, not a quote, and check live listings before buying. Recommendations by use case:',
           ],
           items: [
-            '**For 7B Models (Mistral, Phi-4, Llama 3.1) — Budget:** RTX 5060 Ti 16 GB (listed from $679 on Amazon US per [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) or an 8 GB RTX 4060. Runs any 7B model at Q4_K_M (~4-5 GB). Speed: 50–70 tok/sec. Tier: Budget enthusiasts.',
-            '**For 14B Models (Qwen3 14B, DeepSeek-R1) — Mainstream:** RTX 5070 (12 GB, ~$880). A strong price-to-performance pick among new cards. Qwen3 14B Q4_K_M runs well with headroom. Speed: 85–110 tok/sec. Tier: Mainstream.',
-            '**For 24B Models (Mistral Small, Devstral) — Mid-Range:** RTX 5070 Ti (16 GB, ~$979) or RTX 5080 (16 GB, ~$1,200–1,600). Runs Mistral Small 3.1 24B and Devstral Small 24B Q4_K_M. Speed: 110–150 tok/sec. Tier: Professional developers. Budget alternative: AMD RX 9070 XT (16 GB GDDR6, ~$690–740) — GDDR6 has largely dodged the shortage, so it is listed below the RTX 5070 Ti at similar VRAM, though ROCm\'s local-LLM tool support is narrower than CUDA\'s at the time of the last refresh (check the [ROCm documentation](https://rocm.docs.amd.com)).',
-            '**For 70B Models (Llama 3.3) — High-End:** RTX 5090 (32 GB, $1,999 MSRP but around $4,500–4,700 new retail per the [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), source updated 2026-10-15) fits 70B at Q4_K_M with light CPU offload. A used RTX 4090 (24 GB, used sold listings $2,575–3,010) runs 70B only at Q2_K. For full Q4_K_M, use dual RTX 5090. Speed: 290.0 tok/s on a 7B Q4_0 model (RTX 5090, developer-reported, [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013)). Tier: Research + production.',
+            '**For 7B Models (Mistral, Phi-4, Llama 3.1) — Budget:** RTX 5060 Ti 16 GB (listed from ~$840 per [GPU buying guide](/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) or an 8 GB RTX 4060. Runs any 7B model at Q4_K_M (~4-5 GB). Speed: 50–70 tok/sec. Tier: Budget enthusiasts.',
+            '**For 14B Models (Qwen3 14B, DeepSeek-R1) — Mainstream:** RTX 5070 (12 GB, ~$880). A strong price-to-performance pick among new cards. Qwen3 14B Q4_K_M runs well with headroom. Speed: ~80 tok/sec. Tier: Mainstream.',
+            '**For 24B Models (Mistral Small, Devstral) — Mid-Range:** RTX 5070 Ti (16 GB, ~$979) or RTX 5080 (16 GB, ~$1,200–1,600). Runs Mistral Small 3.1 24B and Devstral Small 2 (24B) Q4_K_M. Speed: 55 tok/sec. Tier: Professional developers. Budget alternative: AMD RX 9070 XT (16 GB GDDR6, ~$820–930) — GDDR6 has largely dodged the shortage, so it is listed below the RTX 5070 Ti at similar VRAM, though ROCm\'s local-LLM tool support is narrower than CUDA\'s at the time of the last refresh (check the [ROCm documentation](https://rocm.docs.amd.com)).',
+            '**For 70B Models (Llama 3.3) — High-End:** RTX 5090 (32 GB, $1,999 MSRP but around $4,500–4,700 new retail per the [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), source updated 2026-10-15) runs 70B at Q4_K_M only with about 8 GB or more offloaded to the CPU, which is much slower. A used RTX 4090 (24 GB, used sold listings $2,575–3,010) runs 70B only at Q2_K (about 26 GB), with partial CPU offload. For full Q4_K_M, use dual RTX 5090. Speed: 290.0 tok/s on a 7B Q4_0 model (RTX 5090, developer-reported, [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013)). Tier: Research + production.',
             '**For GLM-5.3 (~750B MoE) — Extreme:** no single consumer GPU is enough. The 2-bit dynamic GGUF still needs well over 128 GB combined VRAM/RAM. Realistic local paths: a 4× RTX 3090/4090 rig with 192 GB+ system RAM, or a 512 GB Mac Studio (M5 Ultra), both relying on slow CPU/GPU hybrid offload (speed not verified by PromptQuorum).',
             '**A strong value pick in 2026:** a single RTX 5070 Ti or 5080 (16 GB) is the sweet spot — it runs models up to 24B at Q4_K_M, without the street-price premium that currently applies to the RTX 5090. 27-32B models need CPU offload or a 24 GB card.',
-            '**For Apple Users:** Mac M5 Max (up to 128 GB unified memory, from $2,499) runs 70B at Q4_K_M at ~12-15 tok/sec — slower than a multi-GPU desktop, but silent, power-efficient, and portable.',
+            '**For Apple Users:** a Mac Studio M5 Max with 128 GB unified memory ($5,099) runs 70B at Q4_K_M at ~9-11 tok/sec — slower than a multi-GPU desktop, but silent and power-efficient.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': '7-13B models', 'Price': '$679+', 'Speed': '50–70 tok/s', 'Tier': 'Budget' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': '14B models', 'Price': '~$880', 'Speed': '85–110 tok/s', 'Tier': 'Mainstream' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': 'Up to 24B models', 'Price': '~$690–740', 'Speed': '90–130 tok/s', 'Tier': 'Budget alternative' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': 'Up to 24B models', 'Price': '~$979–1,600', 'Speed': '110–150 tok/s', 'Tier': 'Professional' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': '7-13B models', 'Price': '~$840', 'Speed': '50–70 tok/s', 'Tier': 'Budget' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': '14B models', 'Price': '~$880', 'Speed': '~80 tok/s', 'Tier': 'Mainstream' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': 'Up to 24B models', 'Price': '~$820–930', 'Speed': '90–130 tok/s', 'Tier': 'Budget alternative' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': 'Up to 24B models', 'Price': '~$979–1,600', 'Speed': '~55 tok/s', 'Tier': 'Professional' },
             { 'GPU': 'RTX 4090 (24 GB, used)', 'Best For': '32B, 70B (Q2)', 'Price': '~$2,575–3,010', 'Speed': '186.2 tok/s (7B Q4_0)', 'Tier': 'Used' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, light offload)', 'Price': '~$2,000 MSRP (~$4,500–4,700 street)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'High-end' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, partial offload)', 'Price': '~$2,000 MSRP (~$4,500–4,700 street)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'High-end' },
             { 'GPU': 'Dual RTX 5090', 'Best For': '70B (Q4) full', 'Price': '~$9,000–9,400 (2×)', 'Speed': 'not benchmarked here', 'Tier': 'Enterprise' },
-            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': 'from $2,499 (base config)', 'Speed': '~12–15 tok/s (70B)', 'Tier': 'Pro laptop' },
+            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': '$5,099 (Mac Studio)', 'Speed': '~9–11 tok/s (70B)', 'Tier': 'Pro laptop' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', 'Best For': 'GLM-5.3 (2-bit)', 'Price': '~$6,000–12,040 (GPUs)', 'Speed': 'slow (not verified)', 'Tier': 'Extreme MoE' },
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: 'GPU pricing is volatile. The [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source updated 2026-10-15) lists RTX 5090 new retail at around $4,500–4,700 against a $1,999 MSRP (used sold $5,900–6,350), RTX 5080 at $1,200–1,600 against a $999 MSRP, and RTX 4090 used sold listings at $2,575–3,010; the RTX 5060 Ti 16 GB is listed from $679 on Amazon US ([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27). These are listing data, not quotes or offers. Prices for the RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada and A100 are typical listing figures that were not re-tracked here, so always check current listings before buying. The tok/s figures for the RTX 4090 (186.2), RTX 5090 (290.0) and RTX 5070 Ti (176.9) are developer-reported 7B Q4_0 generation speeds from the [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013). AMD\'s GDDR6-based RX 9070 XT is a notable exception: it has largely avoided the price spike. The RTX 5070 Ti\'s future is unclear: card makers reportedly told Hardware Unboxed in January 2026 that NVIDIA plans to discontinue it ([heise, January 15, 2026](https://heise.de/-11142989)), so check stock before planning a build around it. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements. Used RTX 3090 sold listings in the US were $1,500–1,725 (median $1,650; 225 eBay US sold listings, 13–23 November 2026, [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). The 4× RTX 3090/4090 range in the table therefore runs from four used RTX 3090s at $1,500 each to four used RTX 4090s at $3,010 each, GPUs only. All InsiderLLM figures are US-market prices.' },
+            { type: 'warning', text: 'GPU pricing is volatile. The [InsiderLLM GPU price tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source updated 2026-10-15) lists RTX 5090 new retail at around $4,500–4,700 against a $1,999 MSRP (used sold $5,900–6,350), RTX 5080 at $1,200–1,600 against a $999 MSRP, and RTX 4090 used sold listings at $2,575–3,010; the RTX 5060 Ti 16 GB is listed from ~$840 ([GPU buying guide](/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). These are listing data, not quotes or offers. Prices for the RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada and A100 are typical listing figures that were not re-tracked here, so always check current listings before buying. The tok/s figures for the RTX 4090 (186.2), RTX 5090 (290.0) and RTX 5070 Ti (176.9) are developer-reported 7B Q4_0 generation speeds from the [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013). AMD\'s GDDR6-based RX 9070 XT is a notable exception: it has largely avoided the price spike. The RTX 5070 Ti\'s future is unclear: card makers reportedly told Hardware Unboxed in January 2026 that NVIDIA plans to discontinue it ([heise, January 15, 2026](https://heise.de/-11142989)), so check stock before planning a build around it. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements. Used RTX 3090 sold listings in the US were $1,500–1,725 (median $1,650; 225 eBay US sold listings, 13–23 November 2026, [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). The 4× RTX 3090/4090 range in the table therefore runs from four used RTX 3090s at $1,500 each to four used RTX 4090s at $3,010 each, GPUs only. All InsiderLLM figures are US-market prices.' },
           ],
         },
         vramMath: {
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**VRAM requirements depend on three factors: model size (parameters), quantization (bits per weight), and inference mode.** Use this formula to determine if your GPU has enough memory. For an interactive calculator, see the [VRAM calculator for local LLMs](/local-llms/vram-calculator-local-llm).',
             '**Formula:**',
             '```text\nVRAM (GB) = (Model Size × Quantization Bits) ÷ 8\n```',
-            '**Quantization values:** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M = 5 bits, Q4_K_M = 4 bits. The practical sweet spot is Q4_K_M -- it uses 4-bit weights with K-quantization, which generally keeps more quality than the older Q4_0 format at a similar size.',
+            '**Quantization values:** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M ≈ 5.5 bits, Q4_K_M ≈ 4.6 bits. The practical sweet spot is Q4_K_M -- it uses 4-bit weights with K-quantization, which generally keeps more quality than the older Q4_0 format at a similar size.',
           ],
           columns: ['Model', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { type: 'keyPoint', text: '**In one sentence:** VRAM is the GPU\'s dedicated memory pool -- one of the key numbers that determine which AI models you can run locally and at what quality.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-en.webp',
-          imageCaption: 'VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9.1 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware.',
+          imageCaption: 'VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware.',
           imageAlt: 'Local LLM hardware requirements: VRAM calculator formula (model size × bits ÷ 8) for GPU and Mac',
         },
         kvCache: {
@@ -297,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**The VRAM formula (Model Size × Bits ÷ 8) covers model weights only -- KV cache adds significant additional VRAM that most guides ignore.**',
             'The KV cache stores attention state for every token in your context window. It grows linearly with context length and stays in VRAM throughout the session.',
-            '**KV cache VRAM formula:** `KV cache ≈ layers × heads × head_dim × 2 × context_length × 2 bytes`',
+            '**KV cache VRAM formula:** `KV cache ≈ layers × n_kv_heads × head_dim × 2 × context_length × 2 bytes`',
             '**These figures assume fp16 (2 bytes per element) for the K and V tensors.** Quantized KV cache (e.g. `--cache-type-k q8_0` in llama.cpp) uses roughly half the VRAM shown in the table.',
           ],
           columns: ['Model', '4K context', '32K context', '128K context'],
@@ -318,16 +318,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: '**In published community benchmarks, NVIDIA GPUs typically deliver more tokens/sec than AMD cards at comparable prices for local LLM inference.** The sections below each tier give specific model recommendations. For a detailed benchmark comparison, see the [best GPUs for local LLM guide](/local-llms/best-gpus-for-local-llms).',
           columns: ['Tier', 'GPU', 'VRAM', 'Best For', 'Speed'],
           rows: [
-            { 'Tier': 'Budget ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Best For': '7-13B models', 'Speed': '~60 tok/s' },
-            { 'Tier': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Best For': '7-14B models', 'Speed': '~90 tok/s' },
+            { 'Tier': 'Budget (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Best For': '7-13B models', 'Speed': '~60 tok/s' },
+            { 'Tier': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Best For': '7-14B models', 'Speed': '~80 tok/s' },
             { 'Tier': 'Mid (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', 'Best For': '14-24B models', 'Speed': '~110 tok/s' },
             { 'Tier': 'High (~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', 'Best For': '14-24B models', 'Speed': '~130 tok/s' },
-            { 'Tier': 'Top (~$4,500–4,700 street)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Best For': '70B (Q4, light offload)', 'Speed': '290.0 tok/s (7B Q4_0)' },
-            { 'Tier': 'Server ($7,000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', 'Best For': 'Multi-user, 70B+', 'Speed': 'Production' },
+            { 'Tier': 'Top (~$4,500–4,700 street)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Best For': '70B (Q4, partial offload)', 'Speed': '290.0 tok/s (7B Q4_0)' },
+            { 'Tier': 'Server ($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', 'Best For': 'Multi-user, 70B+', 'Speed': 'Production' },
             { 'Tier': 'Desktop AI ($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', 'Best For': 'Large MoE models (not GLM-5.3)', 'Speed': '~3 tok/s (dense 70B)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'The RTX 50-series (Blackwell) is the current NVIDIA consumer generation. The RTX 5090 (32 GB) is the one consumer card in this guide that fits a 70B model at Q4_K_M with light offload, though the worsening memory shortage has pushed street prices far above its $1,999 MSRP.' },
+            { type: 'keyPoint', text: 'The RTX 50-series (Blackwell) is the current NVIDIA consumer generation. The RTX 5090 (32 GB) is the one consumer card in this guide that fits a 70B model at Q4_K_M with partial CPU offload, though the worsening memory shortage has pushed street prices far above its $1,999 MSRP.' },
           ],
         },
         vramTiers: {
@@ -347,12 +347,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Hardware determines which models you can run; prompt engineering determines how well they perform. A well-structured prompt on a 7B model often outperforms a lazy prompt on a 70B model. See the [complete prompt engineering guide](https://www.promptquorum.com/prompt-engineering) for techniques that maximise output quality at any parameter count.',
           ],
           items: [
-            '**8 GB VRAM (RTX 5060 Ti (8 GB variant), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4.7 GB, ~70 tok/s) -- recommended. Qwen3 8B (5 GB, best multilingual + coding). Phi-4 Mini 3.8B (2.3 GB, fastest). Gemma 3 4B (~3 GB, current-gen Google small model, multimodal). Avoid 13B+ models.',
+            '**8 GB VRAM (RTX 5060 Ti (8 GB variant), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4.7 GB, ~70 tok/s) -- recommended. Qwen3 8B (5 GB, best multilingual + coding). Phi-4 Mini 3.8B (2.3 GB, fastest). Gemma 3 4B (~3 GB, previous Google generation before Gemma 4, multimodal). Avoid 13B+ models.',
             '**12 GB VRAM (RTX 4070 Ti, RTX 5070, Intel B770):** Llama 3.1 8B (4.7 GB, fast with headroom). Qwen3 14B Q4_K_M (8.5 GB, better reasoning on budget). Qwen3 8B (5 GB, best multilingual + coding). DeepSeek-R1 8B (5 GB, strong reasoning). Avoid 30B+ and MoE models like Llama 4 Scout (~55 GB at Q4).',
-            '**16 GB VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, strong quality at the tier). Devstral Small 24B Q4_K_M (~16 GB) for agentic coding. Qwen3 14B (9 GB, fast with context headroom). 70B models do not fit at this tier.',
+            '**16 GB VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, strong quality at the tier). Devstral Small 2 (24B) Q4_K_M (~15 GB) for agentic coding. Qwen3 14B (9 GB, fast with context headroom). 70B models do not fit at this tier.',
             '**24 GB VRAM (RTX 4090, RTX 3090):** Qwen 3.6 27B Q4_K_M (~16 GB, 77.2% SWE-bench Verified (developer-reported), strong dense coding model). DeepSeek-R1 32B Q4_K_M (~19 GB, strong reasoning). Qwen3 32B Q5_K_M (~21 GB). Llama 3.3 70B needs 2× 24 GB GPUs at Q4_K_M. Newer: Qwen3.8 27B (18 GB download via Ollama, 256K context).',
-            '**32 GB VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB -- needs minimal CPU offload for last layers). Qwen3 32B (19 GB, fits entirely with 13 GB spare). For agentic coding, the Kimi K2 line (MoE, 1T total / 32B active, Modified MIT) is the heavyweight pick -- Kimi K2.7 Code (June 2026) is the latest, with K2.6 the prior general release; both need quantization and heavy offload at this tier.',
-            '**48+ GB VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, fits entirely). Llama 4 Scout (17B active / 109B total MoE, ~55 GB at Q4 -- best long-context 10M-token / multimodal pick). Llama 4 Maverick (17B active, 400B total, MoE). Llama 3.3 70B Q8_0 (70 GB -- needs 80 GB A100). NVIDIA DGX Spark (128 GB unified) fits every open-weight model up to and including 70B at Q8_0 with 58 GB to spare -- but not the newest frontier MoE models: GLM-5.3 (~750B total) needs well over 128 GB even at aggressive 2-bit quantization, well beyond the DGX Spark or a single 128 GB Mac Studio.',
+            '**32 GB VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB) does not fit: about 8 GB or more must be offloaded to the CPU, which is much slower. Qwen3 32B (19 GB) fits entirely with 13 GB spare.',
+            '**48+ GB VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, fits entirely). Llama 4 Scout (17B active / 109B total MoE, ~55 GB at Q4 -- best long-context 10M-token / multimodal pick). Llama 3.3 70B Q8_0 (70 GB -- needs 80 GB A100). NVIDIA DGX Spark (128 GB unified) fits every open-weight model up to and including 70B at Q8_0 with 58 GB to spare -- but not the newest frontier MoE models: GLM-5.3 (~750B total) needs well over 128 GB even at aggressive 2-bit quantization, well beyond the DGX Spark or a single 128 GB Mac Studio.',
           ],
         },
         calculator: {
@@ -366,21 +366,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Best Local LLMs for 16 GB VRAM',
           content: [
             '**A strong local LLM for a 16 GB VRAM GPU in 2026 is Mistral Small 3.1 24B at Q4_K_M: it uses ~13 GB, runs at 55 tok/sec, and is among the strongest general models that fit with context headroom.** 16 GB cards (NVIDIA RTX 5080, RTX 5070 Ti, RTX 4080 used, or an RTX 4090 laptop) top out at 14-24B models — a 70B model needs ~40 GB and does not fit.',
-            'For agentic coding, Devstral Small 24B Q4_K_M fits at ~16 GB; for reasoning, DeepSeek-R1 14B Q8_0 is the pick. The newer Mistral Small 4 (March 2026) is a single model that folds reasoning, vision, and coding together and is the natural successor as 16 GB-class default. The table below shows what fits and what does not — the "Does NOT fit" rows are the most common mistake 16 GB owners make.',
+            'For agentic coding, Devstral Small 2 (24B) Q4_K_M fits at ~15 GB; for reasoning, DeepSeek-R1 14B Q8_0 is the pick. The newer Mistral Small 4 (March 2026) is a single model that folds reasoning, vision, and coding together and is the natural successor as 16 GB-class default. The table below shows what fits and what does not — the "Does NOT fit" rows are the most common mistake 16 GB owners make.',
           ],
           rows: [
             { 'Model': 'Mistral Small 3.1 24B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~13 GB', 'Speed (RTX 4080)': '55 tok/sec', 'Best For': 'General chat', 'Fits 16 GB?': '✅ Yes' },
-            { 'Model': 'Devstral Small 24B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Agentic coding', 'Fits 16 GB?': '✅ Tight' },
+            { 'Model': 'Devstral Small 2 (24B)', 'Quantization': 'Q4_K_M', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Agentic coding', 'Fits 16 GB?': '✅ Tight' },
             { 'Model': 'Qwen3 14B', 'Quantization': 'Q8_0', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Coding + reasoning', 'Fits 16 GB?': '✅ Yes' },
             { 'Model': 'DeepSeek-R1 14B', 'Quantization': 'Q8_0', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '40 tok/sec', 'Best For': 'Math + analysis', 'Fits 16 GB?': '✅ Yes' },
-            { 'Model': 'Llama 3.1 8B', 'Quantization': 'FP16', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '70 tok/sec', 'Best For': 'Fastest responses', 'Fits 16 GB?': '✅ Tight' },
+            { 'Model': 'Llama 3.1 8B', 'Quantization': 'FP16', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '70 tok/sec', 'Best For': 'Fastest responses', 'Fits 16 GB?': '❌' },
             { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~39 GB', 'Speed (RTX 4080)': '--', 'Best For': '--', 'Fits 16 GB?': '❌ No (needs 39 GB)' },
           ],
           columns: ['Model', 'Quantization', 'VRAM Used', 'Speed (RTX 4080)', 'Best For', 'Fits 16 GB?'],
           callouts: [
-            { type: 'proTip', text: '🏆 A top pick for 16 GB: Mistral Small 3.1 24B Q4_K_M at ~13 GB, 55 tok/sec. For agentic coding, use Devstral Small 24B (Mistral AI, France) at 45 tok/sec. strong reasoning: DeepSeek-R1 14B Q8_0 at 40 tok/sec. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
+            { type: 'proTip', text: '🏆 A top pick for 16 GB: Mistral Small 3.1 24B Q4_K_M at ~13 GB, 55 tok/sec. For agentic coding, use Devstral Small 2 (24B) (Mistral AI, France) at 45 tok/sec. For strong reasoning: DeepSeek-R1 14B Q8_0 at 40 tok/sec. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
             { type: 'warning', text: 'RTX 4090 laptop GPUs have 16 GB VRAM (not 24 GB). They share the same model ceiling as the RTX 4080 desktop.' },
-            { type: 'keyPoint', text: 'When to upgrade to 24 GB (RTX 4090 desktop): only if you need 32B+ models at Q8, or want to run two models simultaneously without reloading.' },
+            { type: 'keyPoint', text: 'When to upgrade to 24 GB (RTX 4090 desktop): only if you need 32B+ models at Q4–Q5, or want to run two models simultaneously without reloading.' },
           ],
         },
         modelsFor12GB: {
@@ -401,14 +401,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           columns: ['Model', 'Quantization', 'VRAM Used', 'Speed (RTX 4070 Ti)', 'Best For', 'Fits 12 GB?'],
           callouts: [
             { type: 'proTip', text: '🏆 A top pick for 12 GB: Llama 3.1 8B Q8_0 at ~9 GB, 80 tok/sec. For better reasoning on the same card, use Qwen3 14B Q4_K_M at ~8.5 GB. Llama 4 Scout does not fit -- its 109B total MoE experts need ~55 GB at Q4. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
-            { type: 'keyPoint', text: 'RTX 3060 12GB is the budget entry point on the used market. It runs all 12 GB models but at ~60-70 tok/sec vs ~80-90 tok/sec on RTX 4070 Ti due to older memory architecture.' },
+            { type: 'keyPoint', text: 'RTX 3060 12GB is the budget entry point on the used market. It runs all 12 GB models but at ~50–70 tok/sec vs ~80-90 tok/sec on RTX 4070 Ti due to older memory architecture.' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: 'Which 70B Models Actually Fit in 24 GB VRAM (RTX 4090)?',
           content: [
-            '**The hardware requirement to run a 70B model locally at usable Q4_K_M quality is ~40 GB of VRAM — so a single 24 GB RTX 4090 is not enough.** Your real options for 70B in 2026 are: 2× RTX 5090 (64 GB combined), an RTX 5090 (32 GB) with light CPU offload, a 48-80 GB server GPU (RTX 6000 Ada / A100), or an Apple M5 Max / 128 GB unified-memory system. The common misconception is that "Q4 is small" — at 70B parameters, even Q4 needs ~40 GB.',
+            '**The hardware requirement to run a 70B model locally at usable Q4_K_M quality is ~40 GB of VRAM — so a single 24 GB RTX 4090 is not enough.** Your real options for 70B in 2026 are: 2× RTX 5090 (64 GB combined), an RTX 5090 (32 GB) with about 8 GB or more offloaded to the CPU (much slower), a 48-80 GB server GPU (RTX 6000 Ada / A100), or an Apple M5 Max / 128 GB unified-memory system. The common misconception is that "Q4 is small" — at 70B parameters, even Q4 needs ~40 GB.',
             'On a single 24 GB card, the better strategy is a 27-32B model, which delivers strong quality and fits comfortably with context headroom. Qwen3.6 27B at Q4_K_M is a strong dense coding model (77.2% SWE-bench Verified (developer-reported)); DeepSeek-R1 32B is a strong reasoning pick. A 24 GB GPU can only hold 70B at Q2_K, where quality drops noticeably. See [how to run 70B models on 24 GB VRAM](/local-llms/run-70b-models-24gb-vram) for offload and dual-GPU techniques. Newer still, Qwen3.8 27B (Ollama `qwen3.8:27b`, an 18 GB download with a 256K context window) is the 27B-class pick in our [best local LLMs ranking](/local-llms/best-local-llms) and fits a 24 GB card.',
             '**If you want 64 GB without building a dual-card rig, single GPUs with 64 GB of VRAM exist and are worth comparing.** At that capacity, a 70B model at Q4_K_M (~40 GB) or Q5 (45 GB+) fits on one card with room left for KV cache and a longer context window. Check each card\'s memory bandwidth, software support (CUDA, ROCm or other), power draw and warranty before buying, because speed and compatibility vary and can differ from a dual RTX 5090 setup. One listing of cards in this class is [Orange Hardwares\' 64 GB graphics card collection](https://www.orangehardwares.com/collections/64-gb-graphics-cards) (vendor-suggested link).',
             '**Disclosure:** Orange Hardwares suggested this link to us. PromptQuorum has no commercial relationship with Orange Hardwares and receives no payment, commission or other compensation for it. The link is labelled "vendor-suggested link" and carries the rel="sponsored" attribute, is not an endorsement, and we have not tested or verified the cards, prices or availability listed there.',
@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Model': 'DeepSeek-R1 32B', 'Quantization': 'Q4_K_M', 'VRAM Required': '~19 GB', 'Fits 24 GB?': '✅ Yes', 'Speed (RTX 4090)': '60 tok/sec', 'Notes': 'strong reasoning, strong overall quality' },
             { 'Model': 'Qwen3 32B', 'Quantization': 'Q5_K_M', 'VRAM Required': '~21 GB', 'Fits 24 GB?': '✅ Yes', 'Speed (RTX 4090)': '55 tok/sec', 'Notes': 'High quality, excellent coding + instruction' },
             { 'Model': 'Qwen3 32B', 'Quantization': 'Q8_0', 'VRAM Required': '~34 GB', 'Fits 24 GB?': '❌ No', 'Speed (RTX 4090)': '--', 'Notes': 'Requires 48 GB GPU' },
-            { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q2_K', 'VRAM Required': '~24 GB', 'Fits 24 GB?': '⚠️ Barely', 'Speed (RTX 4090)': '30 tok/sec', 'Notes': 'Fits but Q2 quality is noticeably degraded' },
+            { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q2_K', 'VRAM Required': '~26 GB', 'Fits 24 GB?': '❌ No', 'Speed (RTX 4090)': '--', 'Notes': 'Needs partial CPU offload; Q2 quality is noticeably degraded' },
             { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q4_K_M', 'VRAM Required': '~39 GB', 'Fits 24 GB?': '❌ No', 'Speed (RTX 4090)': '--', 'Notes': 'Needs 2× RTX 4090 or A100 80 GB' },
           ],
           columns: ['Model', 'Quantization', 'VRAM Required', 'Fits 24 GB?', 'Speed (RTX 4090)', 'Notes'],
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'cpu-inference',
           title: 'Which Models Run Well on 16 GB System RAM Without a GPU?',
           content: [
-            '**Without a GPU, a machine with 16 GB system RAM can run 3B-7B models at 8-20 tokens/sec using CPU inference.** The bottleneck is memory bandwidth, not RAM capacity -- CPUs have far lower bandwidth than GPUs, which is why inference is 5-10× slower.',
+            '**Without a GPU, a machine with 16 GB system RAM can run 3B-7B models at 8–30 tokens/sec using CPU inference.** The bottleneck is memory bandwidth, not RAM capacity -- CPUs have far lower bandwidth than GPUs, which is why inference is 5-10× slower.',
             'On 16 GB system RAM, the practical rule is: model file size + 4 GB OS overhead ≤ 16 GB. A 7B model at Q4_K_M (4.9 GB) fits, but leaves little headroom for long contexts. The table below shows realistic options.',
             'For a complete speed-optimized model guide covering CPU-only, 4 GB, 6 GB, and 8 GB VRAM tiers, see **[Fastest Local LLMs for Low-End PCs](/local-llms/fastest-local-llms-low-end-pcs)**.',
           ],
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           columns: ['Model', 'Quantization', 'RAM Used', 'Speed (Ryzen 9 7950X)', 'Best For', 'Notes'],
           callouts: [
             { type: 'proTip', text: '🏆 Best for 16 GB RAM, no GPU: Phi-4 Mini 3.8B Q4_K_M (2.5 GB, 25 tok/sec). Delivers surprisingly strong coding and reasoning for its size. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
-            { type: 'keyPoint', text: 'CPU vs GPU speed reality: A used NVIDIA RTX 3060 12 GB runs Llama 3.1 8B at 70+ tok/sec -- 5-8× faster than the Ryzen 9 7950X at CPU-only inference. If speed matters, buy a GPU before adding RAM.' },
+            { type: 'keyPoint', text: 'CPU vs GPU speed reality: A used NVIDIA RTX 3060 12 GB runs Llama 3.1 8B at 50–70 tok/sec -- 5-8× faster than the Ryzen 9 7950X at CPU-only inference. If speed matters, buy a GPU before adding RAM.' },
             { type: 'warning', text: 'Running a 7B model on 16 GB RAM with CPU-only leaves fewer than 7 GB for the OS and browser. With long conversation contexts (32k+ tokens), the model file grows beyond its base size and can cause RAM exhaustion. Keep context size under 4096 on 16 GB CPU-only machines.' },
           ],
         },
@@ -502,8 +502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'What Hardware Build Should You Buy?',
           content: '**Building a local LLM machine from scratch means prioritizing GPU first, then CPU and RAM.** Here are three realistic configurations. For multi-GPU builds, see the [multi-GPU local LLM guide](/local-llms/multi-gpu-local-llms). For home automation setups, compact mini PCs are often a better fit than full desktop builds — see the [best Mini PC for Home Assistant with local AI →](/smart-home/best-mini-pc-home-assistant-local-ai). The budget amounts are rough planning figures that were not price-tracked, so check current listings.',
           rows: [
-            { 'Budget': '$1500 (entry)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-13B', 'Cost': 'Realistic' },
-            { 'Budget': '$2500 (solid)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '13-24B', 'Cost': 'Recommended' },
+            { 'Budget': '$1500 (entry)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-14B', 'Cost': 'Realistic' },
+            { 'Budget': '$2500 (solid)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '14-24B', 'Cost': 'Recommended' },
             { 'Budget': '$8,550+ (high-end)', 'GPU': '2× RTX 4090 (used)', 'CPU': 'Ryzen 9 7950X', 'RAM': '128 GB', 'Models': 'Any (70B+)', 'Cost': 'Overkill for personal' },
           ],
           columns: ['Budget', 'GPU', 'CPU', 'RAM', 'Models', 'Cost'],
@@ -514,10 +514,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             'If buying a dedicated GPU is outside your budget, or your laptop is too old to support modern inference engines, **local LLMs may not be cost-effective for you in 2026**.',
             '**Calculate the real cost:**',
-            '- **Local**: upfront hardware (an RTX 5060 Ti 16 GB is listed from $679, an RTX 5090 at around $4,500–4,700 new retail; see the pricing note above) + electricity + maintenance over 2–3 years',
+            '- **Local**: upfront hardware (an RTX 5060 Ti 16 GB is listed from ~$840, an RTX 5090 at around $4,500–4,700 new retail; see the pricing note above) + electricity + maintenance over 2–3 years',
             '- **Cloud**: usage-based API fees (check the provider\'s current price page)',
             'For light users, usage-based cloud APIs are often cheaper and require zero hardware. For heavy users (> 10M tokens/month), local can break even sooner, depending on the hardware you buy, how much you use it and which API you compare against.',
-            '**[Compare full local vs cloud cost and performance trade-offs](https://www.promptquorum.com/local-llms/local-llm-limitations)** to find your break-even point. Many developers discover cloud is cheaper for their actual usage pattern.',
+            '**[Compare full local vs cloud cost and performance trade-offs](https://www.promptquorum.com/local-llms/local-llms-vs-cloud-apis)** to find your break-even point. Many developers discover cloud is cheaper for their actual usage pattern.',
             'Already shopping below the recommended VRAM tiers? See [Best Local AI App for a Low-End PC](/power-local-llm/best-local-ai-app-low-end-pc) for which model and app combinations actually run on 8 GB or less.',
             'Not ready to buy yet? You can also [rent a cloud GPU by the hour](/power-local-llm/best-cloud-gpu-providers) to test a model on a larger card before you spend money on hardware.',
           ],
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           rows: [
             { 'Flag': '--n-gpu-layers 99', 'What It Does': 'Offloads all layers to GPU', 'Impact': '+100-150% speed', 'Default': 'Version-dependent', 'Notes': 'Most important flag -- always set this first' },
             { 'Flag': '--threads [cores]', 'What It Does': 'CPU threads for prompt processing', 'Impact': '+10-15% speed', 'Default': 'All threads (including HT)', 'Notes': 'Try the physical core count first; extra threads often do not help.' },
-            { 'Flag': '--ctx-size 2048', 'What It Does': 'KV cache / context window size', 'Impact': 'Saves 0.5-8 GB VRAM', 'Default': '4096', 'Notes': '2048 = ~0.5 GB extra VRAM. 32768 = ~8 GB extra. Only increase if needed.' },
+            { 'Flag': '--ctx-size 2048', 'What It Does': 'KV cache / context window size', 'Impact': 'Saves 0.5-8 GB VRAM', 'Default': '4096', 'Notes': '2048 = ~0.5 GB extra VRAM. 32768 = ~4 GB extra. Only increase if needed.' },
             { 'Flag': '--n-batch 512', 'What It Does': 'Prompt processing batch size', 'Impact': '+5-10% throughput', 'Default': '512', 'Notes': 'Good default. Increase to 1024 for batch workloads if VRAM allows.' },
             { 'Flag': '--flash-attn', 'What It Does': 'Flash Attention 2 kernel', 'Impact': '-20-30% VRAM at long ctx', 'Default': 'Disabled', 'Notes': 'Available since llama.cpp b2900. Reduces VRAM for contexts > 8k tokens.' },
           ],
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           callouts: [
             { type: 'proTip', text: 'Run `ollama ps` to confirm your model is loaded on GPU. If GPU utilization shows 0% in `nvidia-smi` while generating, drivers are not correctly routing to CUDA. Reinstall NVIDIA CUDA Toolkit and restart Ollama.' },
-            { type: 'keyPoint', text: 'RTX 4070 Ti speed reference (approximate, not a PromptQuorum measurement): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 90-95 tok/sec. These assume --n-gpu-layers 99 and --ctx-size 2048.' },
+            { type: 'keyPoint', text: 'RTX 4070 Ti speed reference (approximate, not a PromptQuorum measurement): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 85 tok/sec. These assume --n-gpu-layers 99 and --ctx-size 2048.' },
             { type: 'warning', text: 'Increasing --ctx-size beyond 8192 on a 12 GB GPU will cause model layer offloading back to CPU if the KV cache exhausts remaining VRAM. If speed drops suddenly on long conversations, reduce context size or use --flash-attn.' },
           ],
         },
@@ -572,17 +572,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Can Mac Hardware Run Local LLMs?',
           content: [
             '**Apple Silicon (M-series) runs local LLMs efficiently using unified memory shared between CPU and GPU.** The base M5 launched October 2025; the M5 Pro and M5 Max followed in March 2026. Apple measures up to 4× faster LLM prompt processing (time-to-first-token) on M5 Pro/Max vs the M4 generation, though token-generation gains are more modest.',
-            'The M5 Max with 128 GB unified memory (up to 614 GB/s) runs 70B models at Q4_K_M comfortably — roughly 12-15 tok/sec — in a laptop or Mac Studio form factor. The M5 Pro (up to 64 GB unified, 307 GB/s) handles 32B models with generous headroom for KV cache and multitasking. Note the M5 Max still falls far short of what GLM-5.3 needs even at 2-bit -- an area where Apple\'s unified memory ceiling matters more than raw speed.',
+            'The M5 Max with 128 GB unified memory (up to 614 GB/s) runs 70B models at Q4_K_M comfortably — roughly 9-11 tok/sec — in a laptop or Mac Studio form factor. The M5 Pro (up to 64 GB unified, 307 GB/s) handles 32B models with generous headroom for KV cache and multitasking. Note the M5 Max still falls far short of what GLM-5.3 needs even at 2-bit -- an area where Apple\'s unified memory ceiling matters more than raw speed.',
             '**Apple refreshed the Mac mini and Mac Studio lineup on August 25, 2026, shipping September 22, 2026.** The Mac mini now comes in M6 (from $899 with 16 GB, up to 32 GB unified memory, up to 170 GB/s) and M5 Pro (from $1,699, 64 GB max, 307 GB/s) configurations. The Mac Studio steps up to M5 Max (from $2,499, 128 GB max) and M5 Ultra (from $5,499 at 96 GB, up to 256 GB or 512 GB in the top configuration -- the 512 GB build became orderable on October 28, 2026, from $22,299). The outgoing M4 Mac mini (from $599) and M4 Pro Mac mini (up to $2,299, 64 GB max), plus the previous Mac Studio M4 Max / M3 Ultra, are now the prior generation.',
-            'The first independent M5 Ultra result we verified (BGR, September 21, 2026; 256 GB model, 4-bit Qwen 3.8 27B in LM Studio) measured about 55 tok/s against about 40 on an M3 Ultra; we found no independent inference figures for the M6, and Apple has not published third-party-verified figures of its own. For the first time, a single Mac can theoretically hold GLM-5.3 (~750B MoE, well over 128 GB at 2-bit) in unified memory: the top-configuration 512 GB Mac Studio M5 Ultra exceeds that footprint with room to spare. Until real-world benchmarks land, a 4× RTX 3090/4090 rig remains the better-documented local path for GLM-5.3-class models.',
+            'The first independent M5 Ultra result we verified (BGR, September 21, 2026; 256 GB model, 4-bit Qwen 3.8 27B in LM Studio) measured about 55 tok/s against about 40 on an M3 Ultra; we found no independent inference figures for the M6, and Apple has not published third-party-verified figures of its own. A single Mac can theoretically hold GLM-5.3 (~750B MoE, well over 128 GB at 2-bit) in unified memory: the top-configuration 512 GB Mac Studio M5 Ultra exceeds that footprint with room to spare. Until real-world benchmarks land, a 4× RTX 3090/4090 rig remains the better-documented local path for GLM-5.3-class models.',
             '**On a MacBook with 8 GB RAM, stick to 3-4B models.** With unified memory shared between the OS and the model, 8 GB realistically fits Phi-4 Mini 3.8B, Llama 3.2 3B, or Gemma 3 4B at Q4_K_M via Ollama or llama.cpp (both use the Metal GPU backend automatically). macOS needs at least 8 GB of it, so even these leave almost no room; a 7B model does not fit at 8 GB and will swap under load. 16 GB (about 8 GB left after macOS) is the practical minimum for 7-8B models on a Mac.',
           ],
           rows: [
             { 'Mac': 'M-series 8 GB (Air / base)', 'GPU Memory': '8 GB unified', 'Best For': '3-4B models (Phi-4 Mini, Gemma 3 4B)', 'Limitation': '7B does not fit; macOS needs 8 GB itself' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'GPU Memory': '18 GB unified', 'Best For': '7-8B models (fast)', 'Limitation': 'Can run 14B slowly' },
             { 'Mac': 'Mac mini M6 (from $899)', 'GPU Memory': '16–32 GB unified, up to 170 GB/s', 'Best For': '7-8B models (16 GB), 14B (32 GB)', 'Limitation': 'No 32B+ headroom' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini, from $1,699)', 'GPU Memory': '64 GB unified, 307 GB/s', 'Best For': '32B models comfortably', 'Limitation': 'Llama 4 Scout (~55 GB at Q4) leaves little headroom' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio, from $2,499)', 'GPU Memory': '128 GB unified, up to 614 GB/s', 'Best For': '70B models at Q4_K_M', 'Limitation': '~12-15 tok/sec on 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'GPU Memory': '64 GB unified, 307 GB/s', 'Best For': '32B models comfortably', 'Limitation': 'Llama 4 Scout (~55 GB at Q4) leaves little headroom' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'GPU Memory': '128 GB unified, up to 614 GB/s', 'Best For': '70B models at Q4_K_M', 'Limitation': '~9-11 tok/sec on 70B' },
             { 'Mac': 'Mac Studio M5 Ultra (from $5,499)', 'GPU Memory': '96-512 GB unified', 'Best For': '70B+ and large MoE capacity', 'Limitation': '512 GB from $22,299 (orderable since Oct 28)' },
           ],
           columns: ['Mac', 'GPU Memory', 'Best For', 'Limitation'],
@@ -595,8 +595,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Consumer (RTX 5090)**: ~$2,000 MSRP (~$4,500–4,700 street), 32 GB VRAM, designed for single-user workloads; sustained 24/7 load may need extra cooling (check the manufacturer\'s specification).',
-            '**Server (RTX 6000 Ada)**: ~$7,000, 48 GB VRAM, designed for 24/7 use, better cooling, error correction.',
-            '**Recommendation**: Start with an RTX 5090. If running 70B models 24/7 for multiple users, upgrade to dual A100 or RTX 6000 Ada.',
+            '**Server, previous generation (RTX 6000 Ada)**: ~$7,000, 48 GB VRAM, designed for 24/7 use, better cooling, error correction. Its newer successor, the RTX PRO 6000 Blackwell, has 96 GB.',
+            '**Recommendation**: Start with an RTX 5090. If running 70B models 24/7 for multiple users, upgrade to dual A100 or RTX PRO 6000 Blackwell.',
           ],
         },
         dgxSpark: {
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'NVIDIA DGX Spark: 128 GB Desktop AI Computer',
           content: [
             '**The NVIDIA DGX Spark ($6,950 since October 2, 2026, up from its $3,999 launch price) is a compact 128 GB desktop AI computer that can hold Llama 3.3 70B at Q8_0 entirely in unified memory.** Apple Mac Studio / MacBook Pro with 128 GB and AMD Strix Halo 128 GB systems can do the same, so it is not unique — but it ships with NVIDIA\'s CUDA software stack.',
-            'Built on the GB10 Grace Blackwell Superchip, the DGX Spark launched in October 2025 with 128 GB LPDDR5x unified memory. Note: its real memory bandwidth is ~273 GB/s, so dense 70B token generation is slow — an independent review by [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) reported roughly 3 tok/sec decode on Llama 3.1 70B (FP8, SGLang). The headline FP4 compute figure does not translate into fast single-stream decoding. The DGX Spark is best suited to large mixture-of-experts models (Llama 4 Scout/Maverick, Kimi K2) where only a fraction of parameters activate per token -- but its 128 GB ceiling is not unlimited: GLM-5.3 (~750B total) needs well over 128 GB even at 2-bit quantization and does not fit a single DGX Spark.',
+            'Built on the GB10 Grace Blackwell Superchip, the DGX Spark launched in October 2025 with 128 GB LPDDR5x unified memory. Note: its real memory bandwidth is ~273 GB/s, so dense 70B token generation is slow — an independent review by [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) reported roughly 3 tok/sec decode on Llama 3.1 70B (FP8, SGLang). The headline FP4 compute figure does not translate into fast single-stream decoding. The DGX Spark is best suited to large mixture-of-experts models (Llama 4 Scout) where only a fraction of parameters activate per token -- but its 128 GB ceiling is not unlimited: GLM-5.3 (~750B total) needs well over 128 GB even at 2-bit quantization and does not fit a single DGX Spark.',
           ],
           columns: ['Spec', 'Value'],
           rows: [
@@ -640,14 +640,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Ignoring power supply and cooling.** NVIDIA lists 450 W board power and 850 W required system power for the [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), and 575 W and 1,000 W for the [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/). Check the PSU rating the card maker recommends, leave headroom and ensure good case airflow. This is not electrical-safety advice.',
             '**Thinking an old GPU will work.** RTX 2080 is roughly 10× slower than RTX 4070 Ti (approximate, not a PromptQuorum measurement). Modern GPU architecture significantly outperforms prior generations.',
             '**Not accounting for KV cache VRAM on top of model weights:** A 7B model at Q4_K_M is 4.7 GB of weights -- but with a 32K context window, the KV cache adds ~4 GB more, totalling ~8.7 GB. On an 8 GB card this causes OOM errors. Always add 25-100% to model size depending on context length.',
-            '**Treating hardware cost as the only cost:** If you cannot afford 16+ GB RAM or a dedicated GPU, cloud APIs can cost less for low-volume use (check current provider prices). See [Local LLM vs Cloud: Cost Analysis](/local-llms/local-llm-limitations) for the full trade-off.',
+            '**Treating hardware cost as the only cost:** If you cannot afford 16+ GB RAM or a dedicated GPU, cloud APIs can cost less for low-volume use (check current provider prices). See [Local LLM vs Cloud: Cost Analysis](/local-llms/local-llms-vs-cloud-apis) for the full trade-off.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: 'What Regional Compliance Rules Apply to Local LLM Hardware?',
           content: [
-            '**EU (GDPR + EU AI Act):** Running LLMs locally keeps all inference data within your infrastructure, which can remove the cross-border transfer question under GDPR Article 44 for the inference step itself. The EU AI Act\'s obligations for stand-alone high-risk AI systems (Annex III) were originally set to apply from August 2, 2026, but a proposed "Digital Omnibus on AI" would move that date to December 2, 2027 (with high-risk AI embedded in regulated products moved to August 2, 2028); the legislative status was still being reported as unsettled at the last refresh, so check the current text on EUR-Lex before relying on either date. The AI Act\'s Article 50 transparency duties still apply on the original schedule. Running inference locally keeps data inside your own infrastructure, which helps with data-residency obligations; whether a deployment is compliant still depends on the overall setup.',
+            '**EU (GDPR + EU AI Act):** Running LLMs locally keeps all inference data within your infrastructure, which can remove the cross-border transfer question under GDPR Article 44 for the inference step itself. The EU AI Act\'s obligations for stand-alone high-risk AI systems (Annex III) were originally set to apply from August 2, 2026; the Digital Omnibus on AI, in force since July 27, 2026, moved that date to December 2, 2027 (high-risk AI embedded in regulated products: August 2, 2028). The AI Act\'s Article 50 transparency duties still apply on the original schedule. Running inference locally keeps data inside your own infrastructure, which helps with data-residency obligations; whether a deployment is compliant still depends on the overall setup.',
             '**Japan (APPI):** Japan\'s 2022 APPI amendment tightened breach-notification and cross-border-transfer rules but does not impose an AI-specific data-minimization requirement (it relies on general purpose-limitation duties). More relevant to AI are Japan\'s 2025 APPI reform package and its first AI law — the AI Promotion Act (in force since June 2025), an innovation-first framework with no penalties. On-premises LLM hardware keeps personal data inside your infrastructure for document processing and customer-support automation.',
             '**China:** China\'s Cyberspace Administration of China (CAC) Interim Measures for Generative AI Services (effective August 2023) require providers with public-opinion influence to complete a CAC security assessment and algorithm filing. Since September 1, 2025, China also mandates labeling of AI-generated content under the CAC labeling Measures and national standard GB 45438-2025. Running local hardware with open-weight models can reduce reliance on API providers for internal enterprise use; whether a deployment meets the Chinese requirements still depends on the overall setup. This section is a general overview, not legal advice; have your specific deployment reviewed by qualified counsel.',
           ],
@@ -658,27 +658,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             { q: 'Can I run a 70B model on a laptop?', a: 'Only with heavy quantization (Q2, 2-bit) and CPU fallback. Impractical. Laptops are suited for 7B models — see [how to run a local LLM on a laptop](/local-llms/local-llm-on-laptop) for RAM tiers and thermals. For 70B, use a desktop with about 48 GB of combined VRAM (for example two 24 GB cards) or a 128 GB unified-memory system.' },
             { q: 'Is RTX 4090 overkill for personal use?', a: 'Not if you run 27-32B models or several smaller models at once. A single 24 GB card does not hold a 70B model at Q4_K_M. For just 7B chat, RTX 4070 Ti suffices. RTX 4090 is a capable option if you want flexibility; check stock and used prices (used sold listings $2,575–3,010 per the InsiderLLM tracker, source updated 2026-10-15).' },
-            { q: 'Should I buy RTX 5090 or wait for RTX 6090?', a: 'RTX 5090 is available (early 2026). RTX 6000 Ada server GPUs are also solid. Unless you have unlimited budget, an RTX 5090 or a used RTX 4090 are strong choices.' },
+            { q: 'Should I buy RTX 5090 or wait for RTX 6090?', a: 'The RTX 5090 is Nvidia\'s current consumer flagship: new retail around $4,500–4,700 against a $1,999 MSRP (InsiderLLM, updated November 27, 2026). Nvidia has not released an RTX 6090, so buy for the models you need now. A used RTX 3090 ($1,500–1,725) is the lower-cost 24 GB option.' },
             { q: 'How does quantization affect quality?', a: 'As a rough community rule of thumb (no PromptQuorum measurement; it varies by model and task): Q8 loses little quality versus FP16, and Q4_K_M typically keeps most of it. For many everyday tasks the difference between Q4 and FP16 is small. Per-model figures are in the perplexity tables of the llama.cpp repository.' },
             { q: 'Can I upgrade GPU later?', a: 'Yes. Start with RTX 4070 Ti now, upgrade to RTX 5090 in 2 years if needed. GPU is the most replaceable component.' },
             { q: 'How much RAM do I need to run a 7B model locally?', a: '8 GB RAM is the absolute minimum for a 7B model. 16 GB is recommended for comfortable use alongside browser and OS. 32 GB gives headroom for larger context windows and multitasking.' },
-            { q: 'Can I run local LLMs on Apple Silicon (M1/M2/M3/M4/M5)?', a: 'Yes. Apple Silicon uses unified memory shared between CPU and GPU. M5 Pro (64 GB, 307 GB/s) runs 32B models well. M5 Max (128 GB, up to 614 GB/s) runs 70B at Q4_K_M at roughly 12-15 tok/sec. On an 8 GB Mac, stick to 3-4B models.' },
+            { q: 'Can I run local LLMs on Apple Silicon (M1/M2/M3/M4/M5)?', a: 'Yes. Apple Silicon uses unified memory shared between CPU and GPU. M5 Pro (64 GB, 307 GB/s) runs 32B models well. M5 Max (128 GB, up to 614 GB/s) runs 70B at Q4_K_M at roughly 9-11 tok/sec. On an 8 GB Mac, stick to 3-4B models.' },
             { q: 'What are the best llama.cpp models for a MacBook with M3 and 8 GB RAM?', a: 'On a MacBook M3 with 8 GB RAM, run 3-4B models at Q4_K_M: Phi-4 Mini 3.8B, Llama 3.2 3B, or Gemma 3 4B. Use Ollama or llama.cpp — both use the Metal GPU backend automatically. A 7B model is borderline and will swap under load; keep context under 4096 tokens. For 7-8B use on a Mac, 16 GB unified memory (about 8 GB left after macOS) is the practical minimum.' },
             { q: 'What CPU is best for local LLMs without a GPU?', a: 'High-core-count CPUs with large L3 cache: AMD Ryzen 9 7950X or Intel Core i9-14900K. Expect 5-15 tokens/sec for 7B models. CPU inference is 5-10× slower than GPU.' },
             { q: 'Does storage speed affect local LLM performance?', a: 'Yes, at model load time. NVMe SSD (3-7 GB/s) loads a 7B model in 2-5 seconds vs. 20-60 seconds on HDD. Inference speed after loading is unaffected by storage.' },
             { q: 'Can I use multiple GPUs to run larger models?', a: 'Yes, via tensor parallelism. Two RTX 5090s (32 GB each) provide 64 GB VRAM, enough for a 70B model at Q4_K_M. Ollama and llama.cpp support multi-GPU via --n-gpu-layers split across cards. If you prefer a single card, GPUs with 64 GB of VRAM can also hold a 70B model at Q4_K_M or Q5 with room for KV cache; compare memory bandwidth and software support first. The 70B section of this guide links to a vendor-suggested listing, with our disclosure.' },
-            { q: 'What are the best local LLMs for 16 GB VRAM in 2026?', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) is a top pick for RTX 5080 / RTX 5070 Ti / RTX 4090 laptop. For agentic coding: Devstral Small 24B Q4_K_M (16 GB, 45 tok/sec). For reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). The newer Mistral Small 4 (March 2026) is the one-model successor. Llama 3.3 70B does not fit -- it requires ~40 GB at Q4_K_M. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
-            { q: 'Can a single RTX 4090 run a 70B model at good quality?', a: 'No -- not at Q4_K_M quality. Llama 3.3 70B at Q4_K_M requires ~39 GB VRAM. The RTX 4090 has 24 GB. You can run it at Q2_K (~24 GB) but quality drops noticeably. Better options: Qwen 3.6 27B Q4_K_M (~16 GB, 77.2% SWE-bench Verified (developer-reported), strong dense coding) or DeepSeek-R1 32B Q4_K_M (~19 GB, strong reasoning).' },
+            { q: 'What are the best local LLMs for 16 GB VRAM in 2026?', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) is a top pick for RTX 5080 / RTX 5070 Ti / RTX 4090 laptop. For agentic coding: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/sec). For reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). The newer Mistral Small 4 (March 2026) is the one-model successor. Llama 3.3 70B does not fit -- it requires ~40 GB at Q4_K_M. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
+            { q: 'Can a single RTX 4090 run a 70B model at good quality?', a: 'No -- not at Q4_K_M quality. Llama 3.3 70B at Q4_K_M requires ~39 GB VRAM. The RTX 4090 has 24 GB. You can run it at Q2_K (~26 GB) but quality drops noticeably. Better options: Qwen 3.6 27B Q4_K_M (~16 GB, 77.2% SWE-bench Verified (developer-reported), strong dense coding) or DeepSeek-R1 32B Q4_K_M (~19 GB, strong reasoning).' },
             { q: 'What is the best local LLM for 16 GB system RAM without a GPU?', a: 'Phi-4 Mini 3.8B Q4_K_M (2.5 GB RAM, ~25 tok/sec on Ryzen 9 7950X) is a good option for CPU-only inference on 16 GB system RAM. Gemma 2 2B Q8 is the fastest at ~28 tok/sec. Llama 3.1 8B Q4_K_M (4.9 GB) also fits but runs at ~12 tok/sec -- slow for interactive use. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
             { q: 'What is the memory rule of thumb for a 7B model at Q4 quantization?', a: 'A 7B model at Q4_K_M quantization needs about 4-5 GB of VRAM (or system RAM for CPU-only inference) -- roughly 0.6 GB per billion parameters at 4-bit precision. This scales linearly: a 14B model needs ~9 GB, a 32B model needs ~19 GB, and a 70B model needs ~40 GB, all at Q4_K_M.' },
             { q: 'What hardware do I need to run GLM-5.3 locally?', a: 'GLM-5.3 (Z.ai; reported figures, not verified by PromptQuorum) is a ~750B-parameter MoE model. Even the most aggressive 2-bit dynamic GGUF needs well over 128 GB of combined VRAM/RAM -- too large for a single RTX 5090 (32 GB), a 128 GB DGX Spark, or a 128 GB Mac Studio. Realistic local paths are a 4× RTX 3090/4090 rig with 192 GB+ system RAM, or a 512 GB Mac Studio (M5 Ultra), both relying on CPU/GPU hybrid offload at slow speeds (not verified by PromptQuorum). For most users, GLM-5.3 is effectively cloud-only.' },
             { q: 'Does more RAM help local LLMs beyond VRAM?', a: 'System RAM supports OS and multitasking but does not increase model capacity beyond GPU VRAM (for GPU-accelerated inference). With a GPU, 16 GB system RAM is sufficient. Without a GPU, 32+ GB RAM helps, but inference speed will be 5-10× slower than GPU-based.' },
-            { q: 'Can you run a 30B parameter model on an RTX 5080 vs Mac Mini M4 Pro?', a: 'RTX 5080 (16 GB VRAM): 30B needs about 19 GB at Q4_K_M, so it does not fully fit and needs partial CPU offload (much slower) or a lower quantization; a 24B model (~14 GB at Q4_K_M) fits at roughly 80-120 tokens/sec. Mac Mini M4 Pro (48 GB unified): 30B runs at Q4_K_M (~19 GB) within the ~40 GB left after macOS, at 20-30 tokens/sec; Q8 (28 GB) also fits but leaves little room for context. RTX 5080 is 4-6× faster but less portable; Mac is energy-efficient but slower. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
-            { q: 'What are the hardware requirements for running a local coding LLM in 2026?', a: 'For good coding performance: a 16 GB GPU such as the RTX 4080 or RTX 5080 with Devstral Small 24B or Mistral Small 3.1 24B at Q4_K_M (tight fit, little context headroom). Minimum: RTX 4070 Ti (12 GB) with Qwen3 14B Q4_K_M; 24B models do not fit in 12 GB. 32B-class models need 24 GB. CPU: 8+ cores. RAM: 16 GB system RAM. 500 GB SSD.' },
-            { q: 'Is an RTX 3060 12GB still worth it for local LLMs in 2026?', a: 'RTX 3060 (12 GB) is dated (2021 architecture). It handles 7B-13B models at Q4 but produces 40-60 tokens/sec. A new RTX 5070 or an RTX 5060 Ti 16 GB (listed from $679 on Amazon US per Wccftech, 2026-01-27) runs 2-3× faster. The RTX 3060 is only worth keeping as a secondary GPU for multi-card setups. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
+            { q: 'Can you run a 30B parameter model on an RTX 5080 vs Mac mini M5 Pro?', a: 'RTX 5080 (16 GB VRAM): 30B needs about 19 GB at Q4_K_M, so it does not fully fit and needs partial CPU offload (much slower) or a lower quantization; a 24B model (~14 GB at Q4_K_M) fits at roughly 80-120 tokens/sec. Mac mini M5 Pro (48 GB unified): 30B runs at Q4_K_M (~19 GB) within the ~40 GB left after macOS, at 20-30 tokens/sec; Q8 (28 GB) also fits but leaves little room for context. RTX 5080 is 4-6× faster but less portable; Mac is energy-efficient but slower. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
+            { q: 'What are the hardware requirements for running a local coding LLM in 2026?', a: 'For good coding performance: a 16 GB GPU such as the RTX 4080 or RTX 5080 with Devstral Small 2 (24B) or Mistral Small 3.1 24B at Q4_K_M (tight fit, little context headroom). Minimum: RTX 4070 Ti (12 GB) with Qwen3 14B Q4_K_M; 24B models do not fit in 12 GB. 32B-class models need 24 GB. CPU: 8+ cores. RAM: 16 GB system RAM. 500 GB SSD.' },
+            { q: 'Is an RTX 3060 12GB still worth it for local LLMs in 2026?', a: 'RTX 3060 (12 GB) is dated (2021 architecture). It handles 7B-13B models at Q4 but produces 50–70 tokens/sec. A new RTX 5070 or an RTX 5060 Ti 16 GB (listed from ~$840 per GPU buying guide, 2026-12-11) runs 2-3× faster. The RTX 3060 is only worth keeping as a secondary GPU for multi-card setups. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
             { q: 'How much VRAM do you need for 7B, 14B, and 32B models?', a: '7-8B models: about 4.7-5 GB at Q4_K_M, 5.7 GB at Q5_K_M, 16 GB at FP16. 14B models: about 9 GB at Q4_K_M and about 28 GB at FP16. 30-32B models: about 19 GB at Q4_K_M, 22 GB at Q5_K_M, 64 GB at FP16. Add 25-100% on top of the weights for the KV cache, depending on context length. Q4_K_M is the recommended quantization level for most hardware.' },
             { q: 'What is the best GPU configuration for enterprise LLM deployment in 2026?', a: 'For enterprise: 2× RTX 5090 (64 GB total VRAM) for redundancy and load distribution, or A100 (80 GB) for multi-tenant systems. RTX 5090 has a $1,999 MSRP (street ~$4,500–4,700); A100 is $10,000+. Docker-based orchestration (vLLM, Ollama Serve) enables multi-model serving and concurrent user handling.' },
-            { q: 'Does an RTX 4070 laptop support LLM quantization?', a: 'Yes. RTX 4070 laptops (8 GB VRAM) support Q4 and Q5 quantization for 7-13B models, typically at roughly 50-70 tokens/sec (approximate, not a PromptQuorum measurement). Higher-end laptops with the RTX 4090 mobile GPU (16 GB) handle up to 24B models. Quantization is essential for laptop inference—without it, only 3-7B models fit in 8 GB VRAM.' },
+            { q: 'Does an RTX 4070 laptop support LLM quantization?', a: 'Yes. RTX 4070 laptops (8 GB VRAM) support Q4 and Q5 quantization for 7-13B models, typically at roughly 50-70 tokens/sec (approximate, not a PromptQuorum measurement). Higher-end laptops with the RTX 4090 mobile GPU (16 GB) handle up to 24B models. Quantization is essential for laptop inference—without it, only ~3B models fit in 8 GB VRAM.' },
             { q: 'What specs should an AI PC have to run local LLMs fully offline?', a: 'Start from VRAM, then system RAM, then CPU cores — in that order, because that is the order in which they stop you. A 16GB-VRAM card covers most models people actually want; 24GB is where 32B-class models stop needing awkward compromises. System RAM matters second, and 32GB is a sensible floor for an AI PC that also does other work. CPU cores matter least for inference, though they decide how fast a model loads. Running fully offline is a software question rather than a hardware one: once the weights are on disk, Ollama and LM Studio can generally both run with networking off (model downloads and update checks still need a connection, and settings differ by version), so this build should not need an internet connection to answer a prompt. The tables above give exact system requirements per model size.' },
             { q: 'Which local LLM runs on an RTX 4060 (8 GB) with 16 GB of system RAM?', a: 'An 8 GB card such as the RTX 4060 runs 7-8B models and smaller: Llama 3.1 8B at Q4_K_M (4.7 GB, about 70 tok/sec) and Qwen3 8B (about 5 GB) fit with headroom, while Phi-4 Mini 3.8B (2.3 GB) and Gemma 3 4B (about 3 GB) are lighter and faster. Avoid 13B and larger models. Keep the context short: a 32K context adds about 4 GB of KV cache to Llama 3.1 8B and can cause out-of-memory errors on 8 GB. With 16 GB of system RAM the GPU does the work; the RAM only has to cover the OS and any CPU fallback. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.' },
           ],
@@ -693,11 +693,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[AMD Ryzen AI Max+ Mini PCs (2026)](/local-llms/best-amd-mini-pc-local-llm) -- Compact systems: 64–128GB unified memory, 50 TOPS NPU for 30–70B models.',
             '[LLM Quantization Explained](/local-llms/llm-quantization-explained) -- Q4_K_M vs Q8_0 VRAM tables and quality trade-offs',
             '[How to Run 70B Models on Consumer Hardware](/local-llms/70b-models-consumer-hardware) -- layer offloading, dual-GPU setup, and performance expectations',
-            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- top-ranked models at each size tier with MMLU and HumanEval benchmarks',
+            '[Best Local LLMs 2026](/local-llms/best-local-llms) -- top-ranked models at each size tier',
             '[How to Install Ollama](/local-llms/how-to-install-ollama) -- set up your hardware in 5 minutes with the recommended runner for any GPU tier',
             '[Local LLM on a Laptop](/local-llms/local-llm-on-laptop) -- thermal management and RAM tips for laptop inference vs desktop builds',
             '[Small Local LLM Models](/local-llms/small-local-llm-models) -- sub-4B models for 4-8 GB VRAM machines that still produce useful outputs',
-            '[Best Local LLMs for Coding 2026](/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek benchmark comparison',
+            '[Best Local LLMs for Coding 2026](/local-llms/best-local-llms-for-coding) — which coding model to run on which hardware',
             '[Prompt Engineering for Local LLMs](/local-llms/prompt-engineering-for-local-models) -- optimize prompts for local model constraints',
             '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) -- improve reasoning quality on DeepSeek-R1 and Qwen3',
             '[Apple Silicon for Local LLMs: Complete Guide](/local-llms/apple-silicon-local-llm-guide) -- M1 to M5 Max: unified memory, Metal GPU, and framework selection by chip tier.',
@@ -707,7 +707,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Best GPU for Local LLM Inference Under $500 (2026)](/local-llms/best-gpu-for-llm-inference-under-500) -- RTX 4060 Ti 16 GB vs RX 7900 GRE: ranked by tok/sec per dollar.',
             '[Best AI Workstation Build for Local LLM (2026)](/power-local-llm/best-workstation-build-local-ai) -- Full component list for 70B inference: GPU, CPU, RAM, PSU.',
             '[DeepSeek v3 Local Hardware Requirements](/prompt-bites/deepseek-v3-local-hardware-requirements) -- Minimum VRAM to run DeepSeek v3 full and quantized variants.',
-            '[Guia de Hardware para LLMs Locais(Português)](/pt/local-llms/local-llm-hardware-guide) — versão em português deste guia',
             '[Best Local Reasoning Model 2026: DeepSeek-R1 Distills Ranked](/local-llms/best-local-reasoning-model-deepseek-r1) — Which DeepSeek-R1 distill fits your hardware tier — 7B to 70B — with benchmarks and Ollama setup.',
             '[MRAM and In-Memory Computing: The Next Leap for On-Device AI?](/local-llms/mram-in-memory-computing-local-ai-2026) -- MRAM and in-memory computing for AI',
             '[Rent a cloud GPU by the hour](/power-local-llm/best-cloud-gpu-providers) -- GPU rental providers compared, for trying a larger card before you buy.',
@@ -732,7 +731,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Tom’s Hardware. (2026). GPU price tracking. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- Current US prices per card against MSRP; prices here are typical street figures, so check live listings.',
             'InsiderLLM. (source updated 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- Listing and sold-listing price ranges for RTX 3090, RTX 4090, RTX 5080 and RTX 5090 against MSRP; tracker data, not quotes or offers. Used RTX 3090 figures: [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), US sold listings, 13–23 November 2026.',
             'llama.cpp contributors. CUDA scoreboard, 7B Q4_0 token generation. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- Developer-reported generation speeds used for the RTX 4090 (186.2), RTX 5090 (290.0) and RTX 5070 Ti (176.9 tok/s) figures; not PromptQuorum measurements.',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16 GB listed from $679 on Amazon US.',
             'Qwen Team. (2026). "Qwen3.6-27B" model card. [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Source of the 77.2% SWE-bench Verified score for Qwen3.6 27B; a developer-reported figure, not a PromptQuorum measurement.',
           ],
         },
@@ -740,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Local LLM Hardware: GPU vs Mini PC vs Mac Compared',
+        'headline': 'Local LLM Hardware: GPU vs Mac Compared',
         'description': 'VRAM and system requirements for local LLMs from 8 GB to 70B models, GPU and Mac recommendations by budget, and current RTX 50-series street prices.',
         'url': 'https://www.promptquorum.com/local-llms/local-llm-hardware-guide',
         'inLanguage': 'en',
@@ -769,7 +767,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'Calculate VRAM needs', 'text': 'Use formula: VRAM (GB) = (Model Size × Quantization Bits) ÷ 8. Example: 70B model at 4 bits = (70 × 4) ÷ 8 = 35 GB; Q4_K_M averages about 4.6 bits per weight, so plan for ~40 GB.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'Choose GPU tier', 'text': 'Match VRAM need to GPU: 8 GB (RTX 4060), 12 GB (RTX 5070), 16 GB (RTX 5080), 24 GB (RTX 4090 or RTX 3090), 48 GB+ (server GPU or two 24 GB cards).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Plan storage', 'text': 'Budget 4-5 GB per 7B model. For 10 models, need 1 TB SSD.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Plan storage', 'text': 'Budget 4-5 GB per 7B model. For 10 or more models, plan a 2 TB SSD.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'Account for KV cache overhead', 'text': 'Add 25% VRAM for 8K context, 100% for 32K context. A 7B model at Q4_K_M (4.7 GB weights) + 32K context (4 GB KV cache) = 8.7 GB total.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Check power supply', 'text': 'Check the recommended PSU rating on the manufacturer spec page for each card and leave headroom; high-end cards such as the RTX 4090 and RTX 5090 need a high-wattage PSU.' },
         ],
@@ -799,7 +797,7 @@ schema: {
             'name': 'Should I buy RTX 5090 or wait for RTX 6090?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5090 is available (early 2026). RTX 6000 Ada server GPUs are also solid. Unless you have unlimited budget, an RTX 5090 or a used RTX 4090 are strong choices.',
+              'text': 'The RTX 5090 is Nvidia\'s current consumer flagship: new retail around $4,500–4,700 against a $1,999 MSRP (InsiderLLM, updated November 27, 2026). Nvidia has not released an RTX 6090, so buy for the models you need now. A used RTX 3090 ($1,500–1,725) is the lower-cost 24 GB option.',
             },
           },
           {
@@ -831,7 +829,7 @@ schema: {
             'name': 'Can I run local LLMs on Apple Silicon (M1/M2/M3/M4/M5)?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. Apple Silicon uses unified memory shared between CPU and GPU. M5 Pro (64 GB, 307 GB/s) runs 32B models well. M5 Max (128 GB, up to 614 GB/s) runs 70B at Q4_K_M at roughly 12-15 tok/sec. On an 8 GB Mac, stick to 3-4B models.',
+              'text': 'Yes. Apple Silicon uses unified memory shared between CPU and GPU. M5 Pro (64 GB, 307 GB/s) runs 32B models well. M5 Max (128 GB, up to 614 GB/s) runs 70B at Q4_K_M at roughly 9-11 tok/sec. On an 8 GB Mac, stick to 3-4B models.',
             },
           },
           {
@@ -871,7 +869,7 @@ schema: {
             'name': 'What are the best local LLMs for 16 GB VRAM in 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) is a top pick for RTX 5080 / RTX 5070 Ti / RTX 4090 laptop. For agentic coding: Devstral Small 24B Q4_K_M (16 GB, 45 tok/sec). For reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). The newer Mistral Small 4 (March 2026) is the one-model successor. Llama 3.3 70B does not fit -- it requires ~40 GB at Q4_K_M. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.',
+              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) is a top pick for RTX 5080 / RTX 5070 Ti / RTX 4090 laptop. For agentic coding: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/sec). For reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). The newer Mistral Small 4 (March 2026) is the one-model successor. Llama 3.3 70B does not fit -- it requires ~40 GB at Q4_K_M. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.',
             },
           },
           {
@@ -879,7 +877,7 @@ schema: {
             'name': 'Can a single RTX 4090 run a 70B model at good quality?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No -- not at Q4_K_M quality. Llama 3.3 70B at Q4_K_M requires ~39 GB VRAM. The RTX 4090 has 24 GB. You can run it at Q2_K (~24 GB) but quality drops noticeably. Better options: Qwen 3.6 27B Q4_K_M (~16 GB, 77.2% SWE-bench Verified (developer-reported), strong dense coding) or DeepSeek-R1 32B Q4_K_M (~19 GB, strong reasoning).',
+              'text': 'No -- not at Q4_K_M quality. Llama 3.3 70B at Q4_K_M requires ~39 GB VRAM. The RTX 4090 has 24 GB. You can run it at Q2_K (~26 GB) but quality drops noticeably. Better options: Qwen 3.6 27B Q4_K_M (~16 GB, 77.2% SWE-bench Verified (developer-reported), strong dense coding) or DeepSeek-R1 32B Q4_K_M (~19 GB, strong reasoning).',
             },
           },
           {
@@ -916,10 +914,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'Can you run a 30B parameter model on an RTX 5080 vs Mac Mini M4 Pro?',
+            'name': 'Can you run a 30B parameter model on an RTX 5080 vs Mac mini M5 Pro?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080 (16 GB VRAM): 30B needs about 19 GB at Q4_K_M, so it does not fully fit and needs partial CPU offload (much slower) or a lower quantization; a 24B model (~14 GB at Q4_K_M) fits at roughly 80-120 tokens/sec. Mac Mini M4 Pro (48 GB unified): 30B runs at Q4_K_M (~19 GB) within the ~40 GB left after macOS, at 20-30 tokens/sec; Q8 (28 GB) also fits but leaves little room for context. RTX 5080 is 4-6× faster but less portable; Mac is energy-efficient but slower. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.',
+              'text': 'RTX 5080 (16 GB VRAM): 30B needs about 19 GB at Q4_K_M, so it does not fully fit and needs partial CPU offload (much slower) or a lower quantization; a 24B model (~14 GB at Q4_K_M) fits at roughly 80-120 tokens/sec. Mac mini M5 Pro (48 GB unified): 30B runs at Q4_K_M (~19 GB) within the ~40 GB left after macOS, at 20-30 tokens/sec; Q8 (28 GB) also fits but leaves little room for context. RTX 5080 is 4-6× faster but less portable; Mac is energy-efficient but slower. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.',
             },
           },
           {
@@ -927,7 +925,7 @@ schema: {
             'name': 'What are the hardware requirements for running a local coding LLM in 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'For good coding performance: a 16 GB GPU such as the RTX 4080 or RTX 5080 with Devstral Small 24B or Mistral Small 3.1 24B at Q4_K_M (tight fit, little context headroom). Minimum: RTX 4070 Ti (12 GB) with Qwen3 14B Q4_K_M; 24B models do not fit in 12 GB. 32B-class models need 24 GB. CPU: 8+ cores. RAM: 16 GB system RAM. 500 GB SSD.',
+              'text': 'For good coding performance: a 16 GB GPU such as the RTX 4080 or RTX 5080 with Devstral Small 2 (24B) or Mistral Small 3.1 24B at Q4_K_M (tight fit, little context headroom). Minimum: RTX 4070 Ti (12 GB) with Qwen3 14B Q4_K_M; 24B models do not fit in 12 GB. 32B-class models need 24 GB. CPU: 8+ cores. RAM: 16 GB system RAM. 500 GB SSD.',
             },
           },
           {
@@ -935,7 +933,7 @@ schema: {
             'name': 'Is an RTX 3060 12GB still worth it for local LLMs in 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 3060 (12 GB) is dated (2021 architecture). It handles 7B-13B models at Q4 but produces 40-60 tokens/sec. A new RTX 5070 or an RTX 5060 Ti 16 GB (listed from $679 on Amazon US per Wccftech, 2026-01-27) runs 2-3× faster. The RTX 3060 is only worth keeping as a secondary GPU for multi-card setups. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.',
+              'text': 'RTX 3060 (12 GB) is dated (2021 architecture). It handles 7B-13B models at Q4 but produces 50–70 tokens/sec. A new RTX 5070 or an RTX 5060 Ti 16 GB (listed from ~$840 per GPU buying guide, 2026-12-11) runs 2-3× faster. The RTX 3060 is only worth keeping as a secondary GPU for multi-card setups. Speeds are approximate figures that vary by setup and are not PromptQuorum measurements.',
             },
           },
           {
@@ -959,7 +957,7 @@ schema: {
             'name': 'Does an RTX 4070 laptop support LLM quantization?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. RTX 4070 laptops (8 GB VRAM) support Q4 and Q5 quantization for 7-13B models, typically at roughly 50-70 tokens/sec (approximate, not a PromptQuorum measurement). Higher-end laptops with the RTX 4090 mobile GPU (16 GB) handle up to 24B models. Quantization is essential for laptop inference—without it, only 3-7B models fit in 8 GB VRAM.',
+              'text': 'Yes. RTX 4070 laptops (8 GB VRAM) support Q4 and Q5 quantization for 7-13B models, typically at roughly 50-70 tokens/sec (approximate, not a PromptQuorum measurement). Higher-end laptops with the RTX 4090 mobile GPU (16 GB) handle up to 24B models. Quantization is essential for laptop inference—without it, only ~3B models fit in 8 GB VRAM.',
             },
           },
           {
@@ -986,12 +984,12 @@ schema: {
         'name': 'GPU Hardware Tiers for Local LLMs',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Budget ($679+)', 'description': 'RTX 5060 Ti with 16 GB VRAM. Runs 7-13B models at ~60 tokens/sec.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Budget (~$840)', 'description': 'RTX 5060 Ti with 16 GB VRAM. Runs 7-13B models at ~60 tokens/sec.' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$880)', 'description': 'RTX 5070 with 12 GB VRAM. Runs 7-14B models at ~90 tokens/sec. Strong price-to-performance.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Mid (~$979)', 'description': 'RTX 5070 Ti with 16 GB VRAM. Runs 14-24B models at ~110 tokens/sec. Solid performance.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'High (~$1,200–1,600)', 'description': 'RTX 5080 with 16 GB VRAM. Runs 14-24B models at ~130 tokens/sec. Recommended.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4,500–4,700 street)', 'description': 'RTX 5090 with 32 GB VRAM. Runs 70B at Q4_K_M with light offload. 290.0 tok/s on a 7B Q4_0 model. Worsening memory shortage keeps street prices far above the $1,999 MSRP.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX 6000 Ada / A100 with 48-80 GB VRAM. Multi-user, 24/7 operation. Enterprise-grade.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4,500–4,700 street)', 'description': 'RTX 5090 with 32 GB VRAM. Runs 70B at Q4_K_M with partial CPU offload. 290.0 tok/s on a 7B Q4_0 model. Worsening memory shortage keeps street prices far above the $1,999 MSRP.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 with 80-96 GB VRAM. Multi-user, 24/7 operation. Enterprise-grade.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Desktop AI ($6,950)', 'description': 'NVIDIA DGX Spark with 128 GB unified memory. Holds large MoE models; dense 70B runs at only ~3 tokens/sec due to ~273 GB/s bandwidth.' },
         ],
       },
@@ -1004,8 +1002,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Local LLM Hardware Guide', 'item': 'https://www.promptquorum.com/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'The slide deck below covers: GPU VRAM tiers for 12/16/24 GB, best models per tier with VRAM usage and approximate speed figures, CPU-only inference on 16 GB RAM, and llama.cpp speed flags for RTX 4070 Ti. Download the PDF as a Local LLM Hardware Guide 2026 reference card.',
     },
     es: {
       designSkin: 'hub',
@@ -1031,7 +1027,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: 'Hardware para LLM locales: GPU vs Mini PC vs Mac comparados',
+      title: 'Hardware para LLM locales: GPU vs Mac comparados',
       seoTitle: 'Hardware para LLM local: límites de VRAM por modelo',
       intro: 'Ejecutar un LLM local significa ajustar el modelo a la VRAM de tu GPU. Un modelo de 7B necesita unos 4-5 GB de VRAM en Q4_K_M (la regla general habitual: aproximadamente 0,6 GB por cada mil millones de parámetros en 4 bits) u 8-9 GB en Q8, un modelo de 14B necesita ~9 GB en Q4_K_M, y la mayoría de los modelos de 70B necesitan ~40 GB -- más de lo que contiene una sola RTX 4090 (24 GB). Esta guía ofrece el requisito de hardware exacto por tamaño de modelo, luego el mejor modelo para los niveles de VRAM de 8 GB, 12 GB, 16 GB y 24 GB, qué hace falta realmente para ejecutar un 70B (y el mucho más grande GLM-5.3) en local, inferencia solo en CPU con 16 GB de RAM del sistema, opciones de MacBook de 8 GB, y los precios actuales de GPU tras la escasez de memoria de este año.',
       metaDescription: 'Límites de hardware de un LLM local: 8 GB ejecutan 7B, 12 GB 14B, 16 GB 24B, 24 GB 32B y 70B pide ~40 GB. Tabla por tamaño y límites de 12, 16 y 24 GB.',
@@ -1057,7 +1053,7 @@ schema: {
       quickAnswerTop: {
         es: {
           question: '¿Qué hardware necesito para ejecutar un LLM local en 2026?',
-          answer: 'Para ejecutar un LLM local en 2026 necesitas como mínimo una GPU con 8 GB de VRAM (NVIDIA RTX 5060 Ti (variante de 8 GB) o Apple M2) para modelos de 7B, 12 GB para modelos de 14B, 16 GB para modelos de 24B, 24 GB para modelos de 32B, y 40 GB+ para modelos de 70B. Regla general para cuantización de 4 bits: VRAM en GB ≈ parámetros en miles de millones × 0,6 — un modelo de 7B necesita aproximadamente 4-5 GB. Apple Silicon (M3/M4/M5) es una opción con buena relación calidad-precio para muchos usuarios, porque la memoria unificada permite a la GPU usar gran parte de la RAM del sistema. Los modelos MoE de pesos abiertos de vanguardia como GLM-5.3 (~750B en total) son la excepción — necesitan mucho más de 128 GB incluso con cuantización agresiva de 2 bits, más allá de lo que ofrece cualquier GPU de consumo individual o el DGX Spark de 128 GB.',
+          answer: 'Para ejecutar un LLM local en 2026 necesitas como mínimo una GPU con 8 GB de VRAM (NVIDIA RTX 5060 Ti (variante de 8 GB) o un Mac con Apple Silicon de 16 GB) para modelos de 7B, 12 GB para modelos de 14B, 16 GB para modelos de 24B, 24 GB para modelos de 32B, y 40 GB+ para modelos de 70B. Regla general para cuantización de 4 bits: VRAM en GB ≈ parámetros en miles de millones × 0,6 — un modelo de 7B necesita aproximadamente 4-5 GB. Apple Silicon (M3/M4/M5) es una opción con buena relación calidad-precio para muchos usuarios, porque la memoria unificada permite a la GPU usar gran parte de la RAM del sistema. Los modelos MoE de pesos abiertos de vanguardia como GLM-5.3 (~750B en total) son la excepción — necesitan mucho más de 128 GB incluso con cuantización agresiva de 2 bits, más allá de lo que ofrece cualquier GPU de consumo individual o el DGX Spark de 128 GB.',
           bullets: [
             'Modelos de 7B (Mistral, Phi-4 Mini): 4-5 GB de VRAM en Q4_K_M (se recomienda tarjeta de 8 GB) — RTX 5060 Ti (variante de 8 GB), RTX 4060, Mac M2',
             'Modelos de 14B (Qwen3 14B): 12 GB de VRAM — RTX 5070, RTX 4070 Ti, Mac M3 Pro',
@@ -1109,14 +1105,14 @@ schema: {
             '**Regla general 7B en Q4**: un modelo de 7B en cuantización Q4_K_M necesita unos 4-5 GB de VRAM (o de RAM del sistema para inferencia por CPU) — aproximadamente 0,6 GB por cada mil millones de parámetros en 4 bits.',
             '**Cálculo de VRAM**: VRAM (GB) ≈ parámetros en miles de millones × bits por peso ÷ 8. Ejemplo: 70B a 4 bits = 70 × 4 ÷ 8 = 35 GB; los archivos Q4_K_M reales promedian unos 4,6 bits por peso, así que cuenta con ~40 GB.',
             '**12 GB de VRAM (RTX 4070 Ti)**: Mejor modelo: Llama 3.1 8B Q8 (~9 GB, 80 tok/seg). También: Qwen3 8B (~8 GB, mejor multilingüe + programación). Nota: Llama 4 Scout (17B activos / 109B totales MoE) necesita ~55 GB en Q4 y NO cabe en 12 GB.',
-            '**16 GB de VRAM (RTX 5080 / RTX 5070 Ti)**: Mejor modelo: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/seg). También: Devstral Small 24B Q4_K_M para programación agéntica. Mistral Small 4 (marzo de 2026) es el sucesor más nuevo de un solo modelo que integra razonamiento, visión y programación.',
+            '**16 GB de VRAM (RTX 5080 / RTX 5070 Ti)**: Mejor modelo: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/seg). También: Devstral Small 2 (24B) Q4_K_M para programación agéntica. Mistral Small 4 (marzo de 2026) es el sucesor más nuevo de un solo modelo que integra razonamiento, visión y programación.',
             '**24 GB de VRAM (RTX 4090 / RTX 3090)**: La mayoría de los modelos de 70B en Q4_K_M (~40 GB) NO caben. Mejor opción: Qwen3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (dato del desarrollador), buen programador denso) o DeepSeek-R1 32B Q4_K_M (~19 GB, 60 tok/seg).',
-            '**Solo CPU (16 GB de RAM del sistema)**: Llama 3.2 3B Q8 (20 tok/seg) o Phi-4 Mini Q4_K_M (25 tok/seg). Una RTX 4060 de 8 GB o una RTX 5060 Ti de 16 GB (en listados desde $679 en Amazon EE. UU. según [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) es 5-10× más rápida.',
+            '**Solo CPU (16 GB de RAM del sistema)**: Llama 3.2 3B Q8 (20 tok/seg) o Phi-4 Mini Q4_K_M (25 tok/seg). Una RTX 4060 de 8 GB o una RTX 5060 Ti de 16 GB (en listados desde ~$840 según [guía de compra de GPU](/es/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) es 5-10× más rápida.',
             '**MacBook con 8 GB de RAM**: ejecuta solo modelos de 3-4B — Phi-4 Mini, Llama 3.2 3B o Gemma 3 4B en Q4_K_M vía llama.cpp/Ollama (Metal). macOS necesita por sí solo al menos 8 GB, así que incluso estos casi no dejan margen y 7B no cabe; 16 GB (unos 8 GB libres tras macOS) es el mínimo práctico en Mac.',
-            '**Apple M5 Max (128 GB unificada)**: ejecuta modelos de 70B en Q4_K_M con comodidad (~12-15 tok/seg) en un portátil o Mac Studio — junto con sistemas Mac Studio y AMD Strix Halo de 128 GB que también albergan un modelo de 70B. Ninguno de ellos cabe con GLM-5.3 (necesita mucho más de 128 GB incluso a 2 bits).',
-            '**Precios actuales**: la escasez de GDDR7 ha empeorado, no se ha aliviado — el [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15) lista la RTX 5090 nueva en torno a $4.500–4.700 frente a un MSRP de $1.999, y la RTX 4090 con ventas de segunda mano listadas a $2.575–3.010 (mediana $2.860); son datos de anuncios, no ofertas. Los compradores con presupuesto ajustado también deberían fijarse en la AMD RX 9070 XT (16 GB GDDR6, ~$690–740) — la GDDR6 ha esquivado la mayor parte de la escasez, lo que la hace notablemente más barata que la RTX 5070 Ti con una VRAM similar. Compra en anuncios con stock disponible; comprueba los precios actuales antes de comprar.',
+            '**Apple M5 Max (128 GB unificada)**: ejecuta modelos de 70B en Q4_K_M con comodidad (~9-11 tok/seg) en un portátil o Mac Studio — junto con sistemas Mac Studio y AMD Strix Halo de 128 GB que también albergan un modelo de 70B. Ninguno de ellos cabe con GLM-5.3 (necesita mucho más de 128 GB incluso a 2 bits).',
+            '**Precios actuales**: la escasez de GDDR7 ha empeorado, no se ha aliviado — el [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15) lista la RTX 5090 nueva en torno a $4.500–4.700 frente a un MSRP de $1.999, y la RTX 4090 con ventas de segunda mano listadas a $2.575–3.010 (mediana $2.860); son datos de anuncios, no ofertas. Los compradores con presupuesto ajustado también deberían fijarse en la AMD RX 9070 XT (16 GB GDDR6, ~$820–930) — la GDDR6 ha esquivado la mayor parte de la escasez, lo que la hace notablemente más barata que la RTX 5070 Ti con una VRAM similar. Compra en anuncios con stock disponible; comprueba los precios actuales antes de comprar.',
             '**Consejo de velocidad de llama.cpp**: Configura siempre `--n-gpu-layers 99`. Esto por sí solo puede duplicar aproximadamente la velocidad en una RTX 4070 Ti (de ~40 a ~85 tok/seg; cifra aproximada, no es una medición de PromptQuorum).',
-            '**Referencia rápida:** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = mucho más de 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | Solo CPU 16 GB = 12-28 tok/s (Las velocidades son aproximadas y no son mediciones de PromptQuorum; la cifra de 186.2 es un dato de desarrolladores.)',
+            '**Referencia rápida:** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = mucho más de 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | Solo CPU 16 GB = 12-28 tok/s (Las velocidades son aproximadas y no son mediciones de PromptQuorum; la cifra de 186.2 es un dato de desarrolladores.)',
           ],
         },
         requirements: {
@@ -1145,7 +1141,7 @@ schema: {
           title: 'Límites de hardware de los modelos de IA locales',
           content: [
             '**El límite de hardware de un modelo de IA local es la memoria, no la potencia de cálculo: los pesos del modelo y la caché de contexto deben caber en la VRAM de la GPU (o en la memoria unificada de un Mac), y lo que se desborda corre en la CPU y la RAM del sistema, normalmente 5-10× más lento.** Cuatro límites deciden qué se puede ejecutar: la capacidad de VRAM, el ancho de banda de memoria, la longitud de contexto y, sin GPU, la RAM del sistema.',
-            'La tabla da la memoria mínima por tamaño de modelo en Q4_K_M, con las cifras de esta guía. La VRAM cubre solo los pesos; añade un 25-100% para la caché KV según la longitud de contexto. La columna de solo CPU es una estimación: tamaño del archivo del modelo más unos 4 GB para el sistema operativo. Para los límites de calidad, velocidad y datos en tiempo real frente a los modelos en la nube, consulta [LLM local frente a API en la nube: compromisos](/es/local-llms/local-llm-limitations); para más tablas por tamaño, consulta [cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm).',
+            'La tabla da la memoria mínima por tamaño de modelo en Q4_K_M, con las cifras de esta guía. La VRAM cubre solo los pesos; añade un 25-100% para la caché KV según la longitud de contexto. La columna de solo CPU es una estimación: tamaño del archivo del modelo más unos 4 GB para el sistema operativo. Para los límites de calidad, velocidad y datos en tiempo real frente a los modelos en la nube, consulta [LLM local frente a API en la nube: compromisos](/es/local-llms/local-llms-vs-cloud-apis); para más tablas por tamaño, consulta [cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm).',
           ],
           columns: ['Tamaño del modelo', 'VRAM mín. (Q4_K_M)', 'RAM solo CPU (estim.)', 'Si tienes menos'],
           rows: [
@@ -1184,7 +1180,7 @@ schema: {
           items: [
             '**12 GB (RTX 5070, RTX 3060 12 GB):** ejecuta 7-8B en Q8_0 o 14B en Q4_K_M; 24B o más no caben. El 14B deja solo unos 3 GB para el contexto. Detalles: [mejores modelos para 12 GB de VRAM](#models-12gb).',
             '**16 GB (RTX 5070 Ti, RTX 5080, RX 9070 XT):** ejecuta 24B en Q4_K_M (~14 GB) con poco margen de contexto, o 14B en Q8_0; desde 30B hace falta offload a CPU. Detalles: [mejores modelos para 16 GB de VRAM](#models-16gb).',
-            '**24 GB (RTX 4090 de segunda mano, RTX 3090):** ejecuta 27-32B en Q4_K_M o Q5_K_M; el 70B solo en Q2_K. Detalles: [qué modelos de 70B caben en 24 GB](#models-24gb).',
+            '**24 GB (RTX 4090 de segunda mano, RTX 3090):** ejecuta 27-32B en Q4_K_M o Q5_K_M; el 70B solo en Q2_K (unos 26 GB) con descarga parcial a CPU. Detalles: [qué modelos de 70B caben en 24 GB](#models-24gb).',
           ],
         },
         bestGPUs: {
@@ -1232,28 +1228,28 @@ schema: {
             '**La opción en stock para LLM locales es la NVIDIA serie RTX 50 (Blackwell): 5060 Ti, 5070, 5070 Ti, 5080, 5090.** Las RTX de la serie 40 (4060, 4070 Ti, 4090) siguen apareciendo de segunda mano; las ventas listadas de la RTX 4090 usada van de $2.575 a 3.010 según el [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15). La escasez de GDDR7/memoria mantiene las tarjetas de la serie 50 por encima del MSRP, así que trata cada cifra de abajo como una cifra de anuncios, no como una oferta, y comprueba los anuncios actuales antes de comprar. Recomendaciones por caso de uso:',
           ],
           items: [
-            '**Para modelos de 7B (Mistral, Phi-4, Llama 3.1) — Económica:** RTX 5060 Ti 16 GB (en listados desde $679 en Amazon EE. UU. según [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) o una RTX 4060 de 8 GB. Ejecuta cualquier modelo de 7B en Q4_K_M (~4-5 GB). Velocidad: 50–70 tok/seg. Nivel: Entusiastas con presupuesto ajustado.',
-            '**Para modelos de 14B (Qwen3 14B, DeepSeek-R1) — Mayoritaria:** RTX 5070 (12 GB, ~$880). Una opción sólida en relación precio-rendimiento entre las tarjetas nuevas. Qwen3 14B Q4_K_M funciona bien con margen. Velocidad: 85–110 tok/seg. Nivel: Gama principal.',
-            '**Para modelos de 24B (Mistral Small, Devstral) — Gama media:** RTX 5070 Ti (16 GB, ~$979) o RTX 5080 (16 GB, ~$1.200–1.600). Ejecuta Mistral Small 3.1 24B y Devstral Small 24B Q4_K_M. Velocidad: 110–150 tok/seg. Nivel: Desarrolladores profesionales. Alternativa económica: AMD RX 9070 XT (16 GB GDDR6, ~$690–740) — la GDDR6 ha esquivado en gran medida la escasez, por lo que figura por debajo de la RTX 5070 Ti con una VRAM similar, aunque el soporte de herramientas de ROCm para LLM local es más limitado que el de CUDA en la última actualización (consulta la [documentación de ROCm](https://rocm.docs.amd.com)).',
-            '**Para modelos de 70B (Llama 3.3) — Gama alta:** RTX 5090 (32 GB, MSRP de $1.999 pero en torno a $4.500–4.700 nueva según el [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fuente actualizada el 2026-10-15) cabe un 70B en Q4_K_M con descarga ligera a CPU. Una RTX 4090 usada (24 GB, ventas de segunda mano listadas a $2.575–3.010) ejecuta un 70B solo en Q2_K. Para Q4_K_M completo, usa RTX 5090 doble. Velocidad: 290.0 tok/s con un modelo 7B Q4_0 (RTX 5090, cifra indicada por desarrolladores, [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Nivel: Investigación + producción.',
+            '**Para modelos de 7B (Mistral, Phi-4, Llama 3.1) — Económica:** RTX 5060 Ti 16 GB (en listados desde ~$840 según [guía de compra de GPU](/es/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) o una RTX 4060 de 8 GB. Ejecuta cualquier modelo de 7B en Q4_K_M (~4-5 GB). Velocidad: 50–70 tok/seg. Nivel: Entusiastas con presupuesto ajustado.',
+            '**Para modelos de 14B (Qwen3 14B, DeepSeek-R1) — Mayoritaria:** RTX 5070 (12 GB, ~$880). Una opción sólida en relación precio-rendimiento entre las tarjetas nuevas. Qwen3 14B Q4_K_M funciona bien con margen. Velocidad: ~80 tok/seg. Nivel: Gama principal.',
+            '**Para modelos de 24B (Mistral Small, Devstral) — Gama media:** RTX 5070 Ti (16 GB, ~$979) o RTX 5080 (16 GB, ~$1.200–1.600). Ejecuta Mistral Small 3.1 24B y Devstral Small 2 (24B) Q4_K_M. Velocidad: 55 tok/seg. Nivel: Desarrolladores profesionales. Alternativa económica: AMD RX 9070 XT (16 GB GDDR6, ~$820–930) — la GDDR6 ha esquivado en gran medida la escasez, por lo que figura por debajo de la RTX 5070 Ti con una VRAM similar, aunque el soporte de herramientas de ROCm para LLM local es más limitado que el de CUDA en la última actualización (consulta la [documentación de ROCm](https://rocm.docs.amd.com)).',
+            '**Para modelos de 70B (Llama 3.3) — Gama alta:** RTX 5090 (32 GB, MSRP de $1.999 pero en torno a $4.500–4.700 nueva según el [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fuente actualizada el 2026-10-15) ejecuta un 70B en Q4_K_M solo descargando unos 8 GB o más a la CPU, mucho más lento. Una RTX 4090 usada (24 GB, ventas de segunda mano listadas a $2.575–3.010) ejecuta un 70B solo en Q2_K (unos 26 GB), con descarga parcial a CPU. Para Q4_K_M completo, usa RTX 5090 doble. Velocidad: 290.0 tok/s con un modelo 7B Q4_0 (RTX 5090, cifra indicada por desarrolladores, [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Nivel: Investigación + producción.',
             '**Para GLM-5.3 (~750B MoE) — Extremo:** ninguna GPU de consumo individual es suficiente. El GGUF dinámico de 2 bits sigue necesitando mucho más de 128 GB combinados de VRAM/RAM. Rutas locales realistas: una configuración con 4× RTX 3090/4090 y 192 GB+ de RAM del sistema, o un Mac Studio de 512 GB (M5 Ultra), ambas mediante descarga híbrida CPU/GPU, a velocidades lentas que PromptQuorum no ha verificado.',
             '**Una opción sólida de relación calidad-precio en 2026:** una sola RTX 5070 Ti o 5080 (16 GB) es el punto óptimo — ejecuta modelos de hasta 24B en Q4_K_M sin el sobreprecio de calle que afecta actualmente a la RTX 5090. Los modelos de 27-32B necesitan descarga a CPU o una tarjeta de 24 GB.',
-            '**Para usuarios de Apple:** el Mac M5 Max (hasta 128 GB de memoria unificada, desde $2.499) ejecuta un 70B en Q4_K_M a ~12-15 tok/seg — más lento que un escritorio multi-GPU, pero silencioso, eficiente energéticamente y portátil.',
+            '**Para usuarios de Apple:** un Mac Studio M5 Max con 128 GB de memoria unificada ($5.099) ejecuta un 70B en Q4_K_M a ~9-11 tok/seg — más lento que un escritorio multi-GPU, pero silencioso y eficiente.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Mejor para': 'Modelos de 7-13B', 'Precio': '$679+', 'Velocidad': '50–70 tok/s', 'Nivel': 'Económica' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'Mejor para': 'Modelos de 14B', 'Precio': '~$880', 'Velocidad': '85–110 tok/s', 'Nivel': 'Mayoritaria' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'Mejor para': 'Modelos de hasta 24B', 'Precio': '~$690–740', 'Velocidad': '90–130 tok/s', 'Nivel': 'Alternativa económica' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Mejor para': 'Modelos de hasta 24B', 'Precio': '~$979–1.600', 'Velocidad': '110–150 tok/s', 'Nivel': 'Profesional' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Mejor para': 'Modelos de 7-13B', 'Precio': '~$840', 'Velocidad': '50–70 tok/s', 'Nivel': 'Económica' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'Mejor para': 'Modelos de 14B', 'Precio': '~$880', 'Velocidad': '~80 tok/s', 'Nivel': 'Mayoritaria' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'Mejor para': 'Modelos de hasta 24B', 'Precio': '~$820–930', 'Velocidad': '90–130 tok/s', 'Nivel': 'Alternativa económica' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Mejor para': 'Modelos de hasta 24B', 'Precio': '~$979–1.600', 'Velocidad': '~55 tok/s', 'Nivel': 'Profesional' },
             { 'GPU': 'RTX 4090 (24 GB, usada)', 'Mejor para': '32B, 70B (Q2)', 'Precio': '~$2.575–3.010', 'Velocidad': '186.2 tok/s (7B Q4_0)', 'Nivel': 'Usada' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'Mejor para': '70B (Q4, descarga ligera)', 'Precio': '~$2.000 MSRP (~$4.500–4.700 de calle)', 'Velocidad': '290.0 tok/s (7B Q4_0)', 'Nivel': 'Gama alta' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'Mejor para': '70B (Q4, descarga parcial)', 'Precio': '~$2.000 MSRP (~$4.500–4.700 de calle)', 'Velocidad': '290.0 tok/s (7B Q4_0)', 'Nivel': 'Gama alta' },
             { 'GPU': 'RTX 5090 doble', 'Mejor para': '70B (Q4) completo', 'Precio': '~$9.000–9.400 (2×)', 'Velocidad': 'sin evaluar aquí', 'Nivel': 'Empresarial' },
-            { 'GPU': 'Mac M5 Max 128GB', 'Mejor para': '70B (Q4)', 'Precio': 'desde $2,499 (config. base)', 'Velocidad': '~12–15 tok/s (70B)', 'Nivel': 'Portátil pro' },
+            { 'GPU': 'Mac M5 Max 128GB', 'Mejor para': '70B (Q4)', 'Precio': '$5,099 (Mac Studio)', 'Velocidad': '~9–11 tok/s (70B)', 'Nivel': 'Portátil pro' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', 'Mejor para': 'GLM-5.3 (2 bits)', 'Precio': '~$6.000–12.040 (GPUs)', 'Velocidad': 'lenta (no verificada)', 'Nivel': 'MoE extremo' },
           ],
           columns: ['GPU', 'Mejor para', 'Precio', 'Velocidad', 'Nivel'],
           callouts: [
-            { type: 'warning', text: 'Los precios de GPU son volátiles. El [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15) lista la RTX 5090 nueva en torno a $4.500–4.700 frente a un MSRP de $1.999 (ventas de segunda mano listadas a $5.900–6.350), la RTX 5080 a $1.200–1.600 frente a un MSRP de $999 y la RTX 4090 con ventas de segunda mano listadas a $2.575–3.010; la RTX 5060 Ti de 16 GB figura desde $679 en Amazon EE. UU. ([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27). Son datos de anuncios, no ofertas ni cotizaciones. Los precios de la RTX 5070, la RTX 5070 Ti, la RX 9070 XT, la RTX 6000 Ada y la A100 son cifras de anuncios típicas que no se han vuelto a seguir aquí, así que comprueba siempre los anuncios actuales antes de comprar. Los precios están en USD; los de tu país pueden variar según impuestos locales. Las cifras de tok/s de la RTX 4090 (186.2), la RTX 5090 (290.0) y la RTX 5070 Ti (176.9) son velocidades de generación 7B Q4_0 indicadas por desarrolladores en la [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). La AMD RX 9070 XT, basada en GDDR6, es una excepción notable: ha evitado en gran medida el pico de precios. El futuro de la RTX 5070 Ti es incierto: los fabricantes de tarjetas habrían dicho a Hardware Unboxed en enero de 2026 que NVIDIA planea descontinuarla ([heise, 15 de enero de 2026](https://heise.de/-11142989)); comprueba el stock antes de planificar un equipo en torno a ella. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum. En EE. UU., las ventas cerradas de RTX 3090 usadas fueron de $1.500–1.725 (mediana $1.650; 225 ventas cerradas en eBay EE. UU., 13–23 de noviembre de 2026, [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Por tanto, el rango de 4× RTX 3090/4090 de la tabla va de cuatro RTX 3090 usadas a $1.500 cada una a cuatro RTX 4090 usadas a $3.010 cada una, solo las GPU. Todas las cifras de InsiderLLM son precios del mercado estadounidense.' },
+            { type: 'warning', text: 'Los precios de GPU son volátiles. El [seguimiento de precios de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fuente actualizada el 2026-10-15) lista la RTX 5090 nueva en torno a $4.500–4.700 frente a un MSRP de $1.999 (ventas de segunda mano listadas a $5.900–6.350), la RTX 5080 a $1.200–1.600 frente a un MSRP de $999 y la RTX 4090 con ventas de segunda mano listadas a $2.575–3.010; la RTX 5060 Ti de 16 GB figura desde ~$840 ([guía de compra de GPU](/es/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Son datos de anuncios, no ofertas ni cotizaciones. Los precios de la RTX 5070, la RTX 5070 Ti, la RX 9070 XT, la RTX 6000 Ada y la A100 son cifras de anuncios típicas que no se han vuelto a seguir aquí, así que comprueba siempre los anuncios actuales antes de comprar. Los precios están en USD; los de tu país pueden variar según impuestos locales. Las cifras de tok/s de la RTX 4090 (186.2), la RTX 5090 (290.0) y la RTX 5070 Ti (176.9) son velocidades de generación 7B Q4_0 indicadas por desarrolladores en la [tabla de resultados CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). La AMD RX 9070 XT, basada en GDDR6, es una excepción notable: ha evitado en gran medida el pico de precios. El futuro de la RTX 5070 Ti es incierto: los fabricantes de tarjetas habrían dicho a Hardware Unboxed en enero de 2026 que NVIDIA planea descontinuarla ([heise, 15 de enero de 2026](https://heise.de/-11142989)); comprueba el stock antes de planificar un equipo en torno a ella. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum. En EE. UU., las ventas cerradas de RTX 3090 usadas fueron de $1.500–1.725 (mediana $1.650; 225 ventas cerradas en eBay EE. UU., 13–23 de noviembre de 2026, [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Por tanto, el rango de 4× RTX 3090/4090 de la tabla va de cuatro RTX 3090 usadas a $1.500 cada una a cuatro RTX 4090 usadas a $3.010 cada una, solo las GPU. Todas las cifras de InsiderLLM son precios del mercado estadounidense. Los precios en tu país pueden variar según impuestos locales.' },
           ],
         },
         vramMath: {
@@ -1263,7 +1259,7 @@ schema: {
             '**Los requisitos de VRAM dependen de tres factores: tamaño del modelo (parámetros), cuantización (bits por peso) y modo de inferencia.** Usa esta fórmula para determinar si tu GPU tiene suficiente memoria. Para una calculadora interactiva, consulta la [calculadora de VRAM para LLM locales](/es/local-llms/vram-calculator-local-llm).',
             '**Fórmula:**',
             '```text\nVRAM (GB) = (Tamaño del modelo × Bits de cuantización) ÷ 8\n```',
-            '**Valores de cuantización:** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M = 5 bits, Q4_K_M = 4 bits. El punto óptimo práctico es Q4_K_M -- usa pesos de 4 bits con K-cuantización, que en general conserva más calidad que el formato Q4_0 más antiguo con un tamaño similar.',
+            '**Valores de cuantización:** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M ≈ 5.5 bits, Q4_K_M ≈ 4.6 bits. El punto óptimo práctico es Q4_K_M -- usa pesos de 4 bits con K-cuantización, que en general conserva más calidad que el formato Q4_0 más antiguo con un tamaño similar.',
           ],
           columns: ['Modelo', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -1281,7 +1277,7 @@ schema: {
             { type: 'keyPoint', text: '**En una frase:** la VRAM es el grupo de memoria dedicada de la GPU -- uno de los números clave que determinan qué modelos de IA puedes ejecutar en local y con qué calidad.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-es.webp',
-          imageCaption: 'Calculadora de VRAM mostrando la fórmula (Tamaño del modelo × Bits) ÷ 8, con ejemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9,1 GB, 70B Q4_K_M = 40 GB. Q4_K_M es el punto óptimo recomendado para la mayoría del hardware.',
+          imageCaption: 'Calculadora de VRAM mostrando la fórmula (Tamaño del modelo × Bits) ÷ 8, con ejemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M es el punto óptimo recomendado para la mayoría del hardware.',
           imageAlt: 'Requisitos de hardware para LLM locales: fórmula de la calculadora de VRAM (tamaño × bits ÷ 8) para GPU y Mac',
         },
         kvCache: {
@@ -1290,7 +1286,7 @@ schema: {
           content: [
             '**La fórmula de VRAM (Tamaño del modelo × Bits ÷ 8) cubre solo los pesos del modelo -- la caché KV añade VRAM adicional significativa que la mayoría de guías ignoran.**',
             'La caché KV almacena el estado de atención de cada token en tu ventana de contexto. Crece linealmente con la longitud del contexto y permanece en VRAM durante toda la sesión.',
-            '**Fórmula de VRAM de la caché KV:** `caché KV ≈ capas × cabezales × dim_cabezal × 2 × longitud_contexto × 2 bytes`',
+            '**Fórmula de VRAM de la caché KV:** `caché KV ≈ capas × n_kv_heads × dim_cabezal × 2 × longitud_contexto × 2 bytes`',
             '**Estas cifras asumen fp16 (2 bytes por elemento) para los tensores K y V.** Una caché KV cuantizada (por ejemplo, `--cache-type-k q8_0` en llama.cpp) usa aproximadamente la mitad de la VRAM mostrada en la tabla.',
           ],
           columns: ['Modelo', 'Contexto 4K', 'Contexto 32K', 'Contexto 128K'],
@@ -1311,16 +1307,16 @@ schema: {
           content: '**En los benchmarks publicados por la comunidad, las GPU NVIDIA suelen ofrecer más tokens/seg que las tarjetas AMD a precios comparables para la inferencia de LLM locales.** Las secciones bajo cada nivel dan recomendaciones de modelos específicas. Para una comparación detallada de benchmarks, consulta la [guía de las mejores GPU para LLM locales](/es/local-llms/best-gpus-for-local-llms).',
           columns: ['Nivel', 'GPU', 'VRAM', 'Mejor para', 'Velocidad'],
           rows: [
-            { 'Nivel': 'Económica ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Mejor para': 'Modelos de 7-13B', 'Velocidad': '~60 tok/s' },
-            { 'Nivel': 'Mayoritaria (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Mejor para': 'Modelos de 7-14B', 'Velocidad': '~90 tok/s' },
+            { 'Nivel': 'Económica (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Mejor para': 'Modelos de 7-13B', 'Velocidad': '~60 tok/s' },
+            { 'Nivel': 'Mayoritaria (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Mejor para': 'Modelos de 7-14B', 'Velocidad': '~80 tok/s' },
             { 'Nivel': 'Media (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', 'Mejor para': 'Modelos de 14-24B', 'Velocidad': '~110 tok/s' },
             { 'Nivel': 'Alta (~$1.200–1.600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', 'Mejor para': 'Modelos de 14-24B', 'Velocidad': '~130 tok/s' },
-            { 'Nivel': 'Tope (~$4.500–4.700 de calle)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Mejor para': '70B (Q4, descarga ligera)', 'Velocidad': '290.0 tok/s (7B Q4_0)' },
-            { 'Nivel': 'Servidor ($7.000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', 'Mejor para': 'Multiusuario, 70B+', 'Velocidad': 'Producción' },
+            { 'Nivel': 'Tope (~$4.500–4.700 de calle)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Mejor para': '70B (Q4, descarga parcial)', 'Velocidad': '290.0 tok/s (7B Q4_0)' },
+            { 'Nivel': 'Servidor ($7.000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', 'Mejor para': 'Multiusuario, 70B+', 'Velocidad': 'Producción' },
             { 'Nivel': 'IA de escritorio ($6.950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', 'Mejor para': 'Modelos MoE grandes (no GLM-5.3)', 'Velocidad': '~3 tok/s (70B denso)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'La serie RTX 50 (Blackwell) es la generación de consumo actual de NVIDIA. La RTX 5090 (32 GB) es la única tarjeta de consumo de esta guía que admite un modelo de 70B en Q4_K_M con descarga ligera, aunque la escasez de memoria, que sigue empeorando, ha empujado los precios de calle muy por encima de su MSRP de $1.999.' },
+            { type: 'keyPoint', text: 'La serie RTX 50 (Blackwell) es la generación de consumo actual de NVIDIA. La RTX 5090 (32 GB) es la única tarjeta de consumo de esta guía que admite un modelo de 70B en Q4_K_M con descarga parcial a CPU, aunque la escasez de memoria, que sigue empeorando, ha empujado los precios de calle muy por encima de su MSRP de $1.999.' },
           ],
         },
         vramTiers: {
@@ -1340,12 +1336,12 @@ schema: {
             'El hardware determina qué modelos puedes ejecutar; la ingeniería de prompts determina lo bien que funcionan. Un prompt bien estructurado en un modelo de 7B a menudo supera a un prompt perezoso en uno de 70B. Consulta la [guía completa de ingeniería de prompts](https://www.promptquorum.com/es/prompt-engineering) para técnicas que maximizan la calidad de salida con cualquier número de parámetros.',
           ],
           items: [
-            '**8 GB de VRAM (RTX 5060 Ti (variante de 8 GB), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4,7 GB, ~70 tok/s) -- recomendado. Qwen3 8B (5 GB, mejor multilingüe + programación). Phi-4 Mini 3.8B (2,3 GB, el más rápido). Gemma 3 4B (~3 GB, modelo pequeño de Google de generación actual, multimodal). Evita modelos de 13B+.',
+            '**8 GB de VRAM (RTX 5060 Ti (variante de 8 GB), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4,7 GB, ~70 tok/s) -- recomendado. Qwen3 8B (5 GB, mejor multilingüe + programación). Phi-4 Mini 3.8B (2,3 GB, el más rápido). Gemma 3 4B (~3 GB, generación anterior de Google, previa a Gemma 4, multimodal). Evita modelos de 13B+.',
             '**12 GB de VRAM (RTX 4070 Ti, RTX 5070, Intel B770):** Llama 3.1 8B (4,7 GB, rápido con margen). Qwen3 14B Q4_K_M (8,5 GB, mejor razonamiento con presupuesto). Qwen3 8B (5 GB, mejor multilingüe + programación). DeepSeek-R1 8B (5 GB, buen razonamiento). Evita modelos de 30B+ y MoE como Llama 4 Scout (~55 GB en Q4).',
-            '**16 GB de VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, buena calidad para el nivel). Devstral Small 24B Q4_K_M (~16 GB) para programación agéntica. Qwen3 14B (9 GB, rápido con margen de contexto). Los modelos de 70B no caben en este nivel.',
+            '**16 GB de VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, buena calidad para el nivel). Devstral Small 2 (24B) Q4_K_M (~15 GB) para programación agéntica. Qwen3 14B (9 GB, rápido con margen de contexto). Los modelos de 70B no caben en este nivel.',
             '**24 GB de VRAM (RTX 4090, RTX 3090):** Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (dato del desarrollador), buen modelo de programación denso). DeepSeek-R1 32B Q4_K_M (~19 GB, buen razonamiento). Qwen3 32B Q5_K_M (~21 GB). Llama 3.3 70B necesita 2× GPU de 24 GB en Q4_K_M. Más reciente: Qwen3.8 27B (descarga de 18 GB con Ollama, contexto de 256K).',
-            '**32 GB de VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB -- necesita una descarga mínima a CPU para las últimas capas). Qwen3 32B (19 GB, cabe entero con 13 GB de sobra). Para programación agéntica, la línea Kimi K2 (MoE, 1T total / 32B activos, MIT modificado) es la opción de peso pesado -- Kimi K2.7 Code (junio de 2026) es la más reciente, con K2.6 como la versión general anterior; ambas necesitan cuantización y descarga intensa en este nivel.',
-            '**48+ GB de VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, cabe entero). Llama 4 Scout (17B activos / 109B totales MoE, ~55 GB en Q4 -- mejor opción de contexto largo de 10M tokens / multimodal). Llama 4 Maverick (17B activos, 400B totales, MoE). Llama 3.3 70B Q8_0 (70 GB -- necesita un A100 de 80 GB). NVIDIA DGX Spark (128 GB unificada) cabe cualquier modelo de pesos abiertos hasta un 70B en Q8_0 inclusive, con 58 GB de sobra -- pero no los modelos MoE de última generación más recientes: GLM-5.3 (~750B en total) necesita mucho más de 128 GB incluso con cuantización agresiva de 2 bits, muy por encima de lo que ofrece el DGX Spark o un solo Mac Studio de 128 GB.',
+            '**32 GB de VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB) no cabe: hay que descargar unos 8 GB o más a la CPU, lo que es mucho más lento. Qwen3 32B (19 GB) cabe entero con 13 GB de sobra.',
+            '**48+ GB de VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, cabe entero). Llama 4 Scout (17B activos / 109B totales MoE, ~55 GB en Q4 -- mejor opción de contexto largo de 10M tokens / multimodal). Llama 3.3 70B Q8_0 (70 GB -- necesita un A100 de 80 GB). NVIDIA DGX Spark (128 GB unificada) cabe cualquier modelo de pesos abiertos hasta un 70B en Q8_0 inclusive, con 58 GB de sobra -- pero no los modelos MoE de última generación más recientes: GLM-5.3 (~750B en total) necesita mucho más de 128 GB incluso con cuantización agresiva de 2 bits, muy por encima de lo que ofrece el DGX Spark o un solo Mac Studio de 128 GB.',
           ],
         },
         calculator: {
@@ -1359,21 +1355,21 @@ schema: {
           title: 'Mejores LLM locales para 16 GB de VRAM',
           content: [
             '**Un LLM local sólido para una GPU con 16 GB de VRAM en 2026 es Mistral Small 3.1 24B en Q4_K_M: usa ~13 GB, funciona a 55 tok/seg, y es uno de los modelos generales más potentes que caben con margen de contexto.** Las tarjetas de 16 GB (NVIDIA RTX 5080, RTX 5070 Ti, RTX 4080 usada, o una RTX 4090 de portátil) llegan como máximo a modelos de 14-24B — un modelo de 70B necesita ~40 GB y no cabe.',
-            'Para programación agéntica, Devstral Small 24B Q4_K_M cabe en ~16 GB; para razonamiento, DeepSeek-R1 14B Q8_0 es la opción. El más nuevo Mistral Small 4 (marzo de 2026) es un solo modelo que integra razonamiento, visión y programación y es el sucesor natural como valor por defecto de la clase de 16 GB. La tabla de abajo muestra qué cabe y qué no — las filas de "NO cabe" son el error más común que cometen los dueños de 16 GB.',
+            'Para programación agéntica, Devstral Small 2 (24B) Q4_K_M cabe en ~15 GB; para razonamiento, DeepSeek-R1 14B Q8_0 es la opción. El más nuevo Mistral Small 4 (marzo de 2026) es un solo modelo que integra razonamiento, visión y programación y es el sucesor natural como valor por defecto de la clase de 16 GB. La tabla de abajo muestra qué cabe y qué no — las filas de "NO cabe" son el error más común que cometen los dueños de 16 GB.',
           ],
           rows: [
             { 'Modelo': 'Mistral Small 3.1 24B', 'Cuantización': 'Q4_K_M', 'VRAM usada': '~13 GB', 'Velocidad (RTX 4080)': '55 tok/seg', 'Mejor para': 'Chat general', '¿Cabe en 16 GB?': '✅ Sí' },
-            { 'Modelo': 'Devstral Small 24B', 'Cuantización': 'Q4_K_M', 'VRAM usada': '~16 GB', 'Velocidad (RTX 4080)': '45 tok/seg', 'Mejor para': 'Programación agéntica', '¿Cabe en 16 GB?': '✅ Justo' },
+            { 'Modelo': 'Devstral Small 2 (24B)', 'Cuantización': 'Q4_K_M', 'VRAM usada': '~15 GB', 'Velocidad (RTX 4080)': '45 tok/seg', 'Mejor para': 'Programación agéntica', '¿Cabe en 16 GB?': '✅ Justo' },
             { 'Modelo': 'Qwen3 14B', 'Cuantización': 'Q8_0', 'VRAM usada': '~15 GB', 'Velocidad (RTX 4080)': '45 tok/seg', 'Mejor para': 'Programación + razonamiento', '¿Cabe en 16 GB?': '✅ Sí' },
             { 'Modelo': 'DeepSeek-R1 14B', 'Cuantización': 'Q8_0', 'VRAM usada': '~15 GB', 'Velocidad (RTX 4080)': '40 tok/seg', 'Mejor para': 'Matemáticas + análisis', '¿Cabe en 16 GB?': '✅ Sí' },
-            { 'Modelo': 'Llama 3.1 8B', 'Cuantización': 'FP16', 'VRAM usada': '~16 GB', 'Velocidad (RTX 4080)': '70 tok/seg', 'Mejor para': 'Respuestas más rápidas', '¿Cabe en 16 GB?': '✅ Justo' },
+            { 'Modelo': 'Llama 3.1 8B', 'Cuantización': 'FP16', 'VRAM usada': '~16 GB', 'Velocidad (RTX 4080)': '70 tok/seg', 'Mejor para': 'Respuestas más rápidas', '¿Cabe en 16 GB?': '❌' },
             { 'Modelo': 'Llama 3.3 70B', 'Cuantización': 'Q4_K_M', 'VRAM usada': '~39 GB', 'Velocidad (RTX 4080)': '--', 'Mejor para': '--', '¿Cabe en 16 GB?': '❌ No (necesita 39 GB)' },
           ],
           columns: ['Modelo', 'Cuantización', 'VRAM usada', 'Velocidad (RTX 4080)', 'Mejor para', '¿Cabe en 16 GB?'],
           callouts: [
-            { type: 'proTip', text: '🏆 Una de las mejores opciones para 16 GB: Mistral Small 3.1 24B Q4_K_M a ~13 GB, 55 tok/seg. Para programación agéntica, usa Devstral Small 24B (Mistral AI, Francia) a 45 tok/seg. buen razonamiento: DeepSeek-R1 14B Q8_0 a 40 tok/seg. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
+            { type: 'proTip', text: '🏆 Una de las mejores opciones para 16 GB: Mistral Small 3.1 24B Q4_K_M a ~13 GB, 55 tok/seg. Para programación agéntica, usa Devstral Small 2 (24B) (Mistral AI, Francia) a 45 tok/seg. Para razonamiento sólido: DeepSeek-R1 14B Q8_0 a 40 tok/seg. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
             { type: 'warning', text: 'Las GPU de portátil RTX 4090 tienen 16 GB de VRAM (no 24 GB). Comparten el mismo techo de modelo que la RTX 4080 de escritorio.' },
-            { type: 'keyPoint', text: 'Cuándo subir a 24 GB (RTX 4090 de escritorio): solo si necesitas modelos de 32B+ en Q8, o quieres ejecutar dos modelos simultáneamente sin recargar.' },
+            { type: 'keyPoint', text: 'Cuándo subir a 24 GB (RTX 4090 de escritorio): solo si necesitas modelos de 32B+ en Q4–Q5, o quieres ejecutar dos modelos simultáneamente sin recargar.' },
           ],
         },
         modelsFor12GB: {
@@ -1394,14 +1390,14 @@ schema: {
           columns: ['Modelo', 'Cuantización', 'VRAM usada', 'Velocidad (RTX 4070 Ti)', 'Mejor para', '¿Cabe en 12 GB?'],
           callouts: [
             { type: 'proTip', text: '🏆 Una de las mejores opciones para 12 GB: Llama 3.1 8B Q8_0 a ~9 GB, 80 tok/seg. Para mejor razonamiento en la misma tarjeta, usa Qwen3 14B Q4_K_M a ~8,5 GB. Llama 4 Scout no cabe -- sus 109B expertos totales MoE necesitan ~55 GB en Q4. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
-            { type: 'keyPoint', text: 'La RTX 3060 12GB es el punto de entrada económico (de segunda mano). Ejecuta todos los modelos de 12 GB pero a ~60-70 tok/seg frente a ~80-90 tok/seg en la RTX 4070 Ti debido a su arquitectura de memoria más antigua.' },
+            { type: 'keyPoint', text: 'La RTX 3060 12GB es el punto de entrada económico (de segunda mano). Ejecuta todos los modelos de 12 GB pero a ~50–70 tok/seg frente a ~80-90 tok/seg en la RTX 4070 Ti debido a su arquitectura de memoria más antigua.' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: '¿Qué modelos de 70B caben realmente en 24 GB de VRAM (RTX 4090)?',
           content: [
-            '**El requisito de hardware para ejecutar un modelo de 70B en local con calidad Q4_K_M utilizable es ~40 GB de VRAM — así que una sola RTX 4090 de 24 GB no es suficiente.** Tus opciones reales para 70B en 2026 son: 2× RTX 5090 (64 GB combinados), una RTX 5090 (32 GB) con descarga ligera a CPU, una GPU de servidor de 48-80 GB (RTX 6000 Ada / A100), o un Apple M5 Max / sistema de memoria unificada de 128 GB. El malentendido común es que "Q4 es pequeño" — con 70B parámetros, incluso Q4 necesita ~40 GB.',
+            '**El requisito de hardware para ejecutar un modelo de 70B en local con calidad Q4_K_M utilizable es ~40 GB de VRAM — así que una sola RTX 4090 de 24 GB no es suficiente.** Tus opciones reales para 70B en 2026 son: 2× RTX 5090 (64 GB combinados), una RTX 5090 (32 GB) descargando unos 8 GB o más a la CPU (mucho más lento), una GPU de servidor de 48-80 GB (RTX 6000 Ada / A100), o un Apple M5 Max / sistema de memoria unificada de 128 GB. El malentendido común es que "Q4 es pequeño" — con 70B parámetros, incluso Q4 necesita ~40 GB.',
             'En una sola tarjeta de 24 GB, la mejor estrategia es un modelo de 27-32B, que ofrece una calidad fuerte y cabe cómodamente con margen de contexto. Qwen3.6 27B en Q4_K_M es un buen modelo de programación denso (77,2% SWE-bench Verified (dato del desarrollador)); DeepSeek-R1 32B es una opción sólida de razonamiento. Una GPU de 24 GB solo puede albergar un 70B en Q2_K, donde la calidad cae notablemente. Consulta [cómo ejecutar modelos de 70B en 24 GB de VRAM](/es/local-llms/run-70b-models-24gb-vram) para técnicas de descarga y GPU dual. Más reciente aún, Qwen3.8 27B (Ollama `qwen3.8:27b`, una descarga de 18 GB con una ventana de contexto de 256K) es la opción de clase 27B en nuestro [ranking de los mejores LLM locales](/es/local-llms/best-local-llms) y cabe en una tarjeta de 24 GB.',
             '**Si quieres 64 GB sin montar un equipo con dos tarjetas, existen GPU individuales con 64 GB de VRAM que vale la pena comparar.** Con esa capacidad, un modelo de 70B en Q4_K_M (~40 GB) o Q5 (45 GB+) cabe en una sola tarjeta y deja margen para el KV cache y una ventana de contexto más larga. Revisa el ancho de banda de memoria, la compatibilidad de software (CUDA, ROCm u otra), el consumo de energía y la garantía de cada tarjeta antes de comprar, porque la velocidad y la compatibilidad varían y pueden diferir de una configuración con dos RTX 5090. Un listado de tarjetas de esta clase es la [colección de tarjetas gráficas de 64 GB de Orange Hardwares](https://www.orangehardwares.com/collections/64-gb-graphics-cards) (enlace sugerido por el proveedor).',
             '**Divulgación:** Orange Hardwares nos sugirió este enlace. PromptQuorum no tiene ninguna relación comercial con Orange Hardwares y no recibe pago, comisión ni otra compensación por él. El enlace está rotulado como «enlace sugerido por el proveedor» y lleva el atributo rel="sponsored", no constituye una recomendación, y no hemos probado ni verificado las tarjetas, los precios ni la disponibilidad que se muestran allí.',
@@ -1411,7 +1407,7 @@ schema: {
             { 'Modelo': 'DeepSeek-R1 32B', 'Cuantización': 'Q4_K_M', 'VRAM requerida': '~19 GB', '¿Cabe en 24 GB?': '✅ Sí', 'Velocidad (RTX 4090)': '60 tok/seg', 'Notas': 'buen razonamiento, fuerte calidad general' },
             { 'Modelo': 'Qwen3 32B', 'Cuantización': 'Q5_K_M', 'VRAM requerida': '~21 GB', '¿Cabe en 24 GB?': '✅ Sí', 'Velocidad (RTX 4090)': '55 tok/seg', 'Notas': 'Alta calidad, excelente programación + instrucciones' },
             { 'Modelo': 'Qwen3 32B', 'Cuantización': 'Q8_0', 'VRAM requerida': '~34 GB', '¿Cabe en 24 GB?': '❌ No', 'Velocidad (RTX 4090)': '--', 'Notas': 'Requiere GPU de 48 GB' },
-            { 'Modelo': 'Llama 3.3 70B', 'Cuantización': 'Q2_K', 'VRAM requerida': '~24 GB', '¿Cabe en 24 GB?': '⚠️ Apenas', 'Velocidad (RTX 4090)': '30 tok/seg', 'Notas': 'Cabe pero la calidad Q2 está notablemente degradada' },
+            { 'Modelo': 'Llama 3.3 70B', 'Cuantización': 'Q2_K', 'VRAM requerida': '~26 GB', '¿Cabe en 24 GB?': '❌ No', 'Velocidad (RTX 4090)': '--', 'Notas': 'Requiere descarga parcial a CPU; la calidad Q2 está notablemente degradada' },
             { 'Modelo': 'Llama 3.3 70B', 'Cuantización': 'Q4_K_M', 'VRAM requerida': '~39 GB', '¿Cabe en 24 GB?': '❌ No', 'Velocidad (RTX 4090)': '--', 'Notas': 'Necesita 2× RTX 4090 o A100 80 GB' },
           ],
           columns: ['Modelo', 'Cuantización', 'VRAM requerida', '¿Cabe en 24 GB?', 'Velocidad (RTX 4090)', 'Notas'],
@@ -1445,7 +1441,7 @@ schema: {
           id: 'cpu-inference',
           title: '¿Qué modelos funcionan bien en 16 GB de RAM del sistema sin GPU?',
           content: [
-            '**Sin GPU, una máquina con 16 GB de RAM del sistema puede ejecutar modelos de 3B-7B a 8-20 tokens/seg usando inferencia por CPU.** El cuello de botella es el ancho de banda de memoria, no la capacidad de RAM -- las CPU tienen un ancho de banda mucho menor que las GPU, por lo que la inferencia es 5-10× más lenta.',
+            '**Sin GPU, una máquina con 16 GB de RAM del sistema puede ejecutar modelos de 3B-7B a 8–30 tokens/seg usando inferencia por CPU.** El cuello de botella es el ancho de banda de memoria, no la capacidad de RAM -- las CPU tienen un ancho de banda mucho menor que las GPU, por lo que la inferencia es 5-10× más lenta.',
             'Con 16 GB de RAM del sistema, la regla práctica es: tamaño del archivo del modelo + 4 GB de sobrecarga del SO ≤ 16 GB. Un modelo de 7B en Q4_K_M (4,9 GB) cabe, pero deja poco margen para contextos largos. La tabla de abajo muestra opciones realistas.',
             'Para una guía completa de modelos optimizados en velocidad que cubre los niveles de solo CPU y de 4 GB, 6 GB y 8 GB de VRAM, consulta **[LLM locales más rápidos para PC de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs)**.',
           ],
@@ -1495,8 +1491,8 @@ schema: {
           title: '¿Qué configuración de hardware deberías comprar?',
           content: '**Construir una máquina para LLM local desde cero significa priorizar la GPU primero, luego la CPU y la RAM.** Aquí tienes tres configuraciones realistas. Para configuraciones multi-GPU, consulta la [guía de LLM local multi-GPU](/es/local-llms/multi-gpu-local-llms). Para configuraciones de domótica, los mini PC compactos suelen ser una mejor opción que las configuraciones de escritorio completas — consulta el [mejor Mini PC para Home Assistant con IA local →](/es/smart-home/best-mini-pc-home-assistant-local-ai). Los importes de presupuesto son cifras orientativas de planificación cuyos precios no se han seguido; consulta las ofertas actuales.',
           rows: [
-            { 'Presupuesto': '$1500 (entrada)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Modelos': '7-13B', 'Coste': 'Realista' },
-            { 'Presupuesto': '$2500 (sólida)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Modelos': '13-24B', 'Coste': 'Recomendada' },
+            { 'Presupuesto': '$1500 (entrada)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Modelos': '7-14B', 'Coste': 'Realista' },
+            { 'Presupuesto': '$2500 (sólida)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Modelos': '14-24B', 'Coste': 'Recomendada' },
             { 'Presupuesto': '$8,550+ (gama alta)', 'GPU': '2× RTX 4090 (usadas)', 'CPU': 'Ryzen 9 7950X', 'RAM': '128 GB', 'Modelos': 'Cualquiera (70B+)', 'Coste': 'Excesiva para uso personal' },
           ],
           columns: ['Presupuesto', 'GPU', 'CPU', 'RAM', 'Modelos', 'Coste'],
@@ -1507,10 +1503,10 @@ schema: {
           content: [
             'Si comprar una GPU dedicada está fuera de tu presupuesto, o tu portátil es demasiado antiguo para soportar los motores de inferencia modernos, **puede que los LLM locales no sean rentables para ti en 2026**.',
             '**Calcula el coste real:**',
-            '- **Local**: hardware inicial (una RTX 5060 Ti de 16 GB figura desde $679 y una RTX 5090 en torno a $4.500–4.700 nueva; consulta la nota de precios anterior) + electricidad + mantenimiento durante 2–3 años',
+            '- **Local**: hardware inicial (una RTX 5060 Ti de 16 GB figura desde ~$840 y una RTX 5090 en torno a $4.500–4.700 nueva; consulta la nota de precios anterior) + electricidad + mantenimiento durante 2–3 años',
             '- **Nube**: tarifas de API según el uso (consulta la página de precios actual del proveedor)',
             'Para usuarios ligeros, las APIs en la nube de pago por uso suelen ser más baratas y no requieren hardware. Para usuarios intensivos (> 10M tokens/mes), lo local puede amortizarse antes, según el hardware que compres, cuánto lo uses y con qué API lo compares.',
-            '**[Compara todos los compromisos de coste y rendimiento entre local y nube](https://www.promptquorum.com/es/local-llms/local-llm-limitations)** para encontrar tu punto de equilibrio. Muchos desarrolladores descubren que la nube es más barata para su patrón de uso real.',
+            '**[Compara todos los compromisos de coste y rendimiento entre local y nube](https://www.promptquorum.com/es/local-llms/local-llms-vs-cloud-apis)** para encontrar tu punto de equilibrio. Muchos desarrolladores descubren que la nube es más barata para su patrón de uso real.',
             '¿Ya estás buscando por debajo de los niveles de VRAM recomendados? Consulta [La mejor app de IA local para un PC de gama baja](/es/power-local-llm/best-local-ai-app-low-end-pc) para saber qué combinaciones de modelo y app funcionan realmente en 8 GB o menos.',
             '¿Todavía no estás listo para comprar? También puedes [alquilar una GPU en la nube por horas](/es/power-local-llm/best-cloud-gpu-providers) para probar un modelo en una tarjeta más grande antes de gastar dinero en hardware.',
           ],
@@ -1524,7 +1520,7 @@ schema: {
           rows: [
             { 'Flag': '--n-gpu-layers 99', 'Qué hace': 'Descarga todas las capas a la GPU', 'Impacto': '+100-150% de velocidad', 'Por defecto': 'Según la versión', 'Notas': 'El flag más importante -- configúralo siempre primero' },
             { 'Flag': '--threads [núcleos]', 'Qué hace': 'Hilos de CPU para el procesamiento de prompts', 'Impacto': '+10-15% de velocidad', 'Por defecto': 'Todos los hilos (incluido HT)', 'Notas': 'Prueba primero con el número de núcleos físicos; añadir más hilos a menudo no ayuda.' },
-            { 'Flag': '--ctx-size 2048', 'Qué hace': 'Tamaño de la caché KV / ventana de contexto', 'Impacto': 'Ahorra 0,5-8 GB de VRAM', 'Por defecto': '4096', 'Notas': '2048 = ~0,5 GB de VRAM extra. 32768 = ~8 GB extra. Auméntalo solo si es necesario.' },
+            { 'Flag': '--ctx-size 2048', 'Qué hace': 'Tamaño de la caché KV / ventana de contexto', 'Impacto': 'Ahorra 0,5-8 GB de VRAM', 'Por defecto': '4096', 'Notas': '2048 = ~0,5 GB de VRAM extra. 32768 = ~4 GB extra. Auméntalo solo si es necesario.' },
             { 'Flag': '--n-batch 512', 'Qué hace': 'Tamaño de lote del procesamiento de prompts', 'Impacto': '+5-10% de rendimiento', 'Por defecto': '512', 'Notas': 'Buen valor por defecto. Auméntalo a 1024 para cargas por lotes si la VRAM lo permite.' },
             { 'Flag': '--flash-attn', 'Qué hace': 'Kernel Flash Attention 2', 'Impacto': '-20-30% de VRAM en ctx largo', 'Por defecto': 'Desactivado', 'Notas': 'Disponible desde llama.cpp b2900. Reduce la VRAM para contextos > 8k tokens.' },
           ],
@@ -1536,7 +1532,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: 'Ejecuta `ollama ps` para confirmar que tu modelo está cargado en la GPU. Si la utilización de GPU muestra 0% en `nvidia-smi` mientras genera, los controladores no están enrutando correctamente a CUDA. Reinstala el NVIDIA CUDA Toolkit y reinicia Ollama.' },
-            { type: 'keyPoint', text: 'Referencia de velocidad de la RTX 4070 Ti (cifras aproximadas, no una medición de PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/seg. Qwen3 8B Q8_0 = 90-95 tok/seg. Esto asume --n-gpu-layers 99 y --ctx-size 2048.' },
+            { type: 'keyPoint', text: 'Referencia de velocidad de la RTX 4070 Ti (cifras aproximadas, no una medición de PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/seg. Qwen3 8B Q8_0 = 85 tok/seg. Esto asume --n-gpu-layers 99 y --ctx-size 2048.' },
             { type: 'warning', text: 'Aumentar --ctx-size más allá de 8192 en una GPU de 12 GB provocará que las capas del modelo se descarguen de vuelta a la CPU si la caché KV agota la VRAM restante. Si la velocidad cae de repente en conversaciones largas, reduce el tamaño de contexto o usa --flash-attn.' },
           ],
         },
@@ -1565,17 +1561,17 @@ schema: {
           title: '¿Puede el hardware Mac ejecutar LLM locales?',
           content: [
             '**Apple Silicon (serie M) ejecuta LLM locales de forma eficiente usando memoria unificada compartida entre la CPU y la GPU.** El M5 base se lanzó en octubre de 2025; el M5 Pro y el M5 Max llegaron en marzo de 2026. Apple mide hasta 4× más rápido el procesamiento de prompts de LLM (tiempo hasta el primer token) en el M5 Pro/Max frente a la generación M4, aunque las mejoras en la generación de tokens son más modestas.',
-            'El M5 Max con 128 GB de memoria unificada (hasta 614 GB/s) ejecuta modelos de 70B en Q4_K_M con comodidad — aproximadamente 12-15 tok/seg — en un formato de portátil o Mac Studio. El M5 Pro (hasta 64 GB unificada, 307 GB/s) maneja modelos de 32B con margen generoso para la caché KV y la multitarea. Ten en cuenta que el M5 Max se queda muy corto frente a lo que necesita GLM-5.3 incluso a 2 bits -- un área donde el techo de memoria unificada de Apple importa más que la velocidad bruta.',
+            'El M5 Max con 128 GB de memoria unificada (hasta 614 GB/s) ejecuta modelos de 70B en Q4_K_M con comodidad — aproximadamente 9-11 tok/seg — en un formato de portátil o Mac Studio. El M5 Pro (hasta 64 GB unificada, 307 GB/s) maneja modelos de 32B con margen generoso para la caché KV y la multitarea. Ten en cuenta que el M5 Max se queda muy corto frente a lo que necesita GLM-5.3 incluso a 2 bits -- un área donde el techo de memoria unificada de Apple importa más que la velocidad bruta.',
             '**Apple renovó la gama Mac mini y Mac Studio el 25 de agosto de 2026, con envíos a partir del 22 de septiembre de 2026.** El Mac mini ahora llega en configuraciones M6 (desde $899 con 16 GB, hasta 32 GB de memoria unificada, hasta 170 GB/s) y M5 Pro (desde $1.699, hasta 64 GB, 307 GB/s). El Mac Studio sube a M5 Max (desde $2.499, hasta 128 GB) y M5 Ultra (desde $5.499 con 96 GB, hasta 256 GB o 512 GB en la configuración máxima -- el modelo de 512 GB se puede pedir desde el 28 de octubre de 2026, desde $22.299). El Mac mini M4 saliente (desde $599) y el Mac mini M4 Pro (hasta $2.299, 64 GB máximo), junto con el Mac Studio M4 Max / M3 Ultra anterior, pasan ahora a ser la generación previa.',
-            'El primer resultado independiente del M5 Ultra que verificamos (BGR, 21 de septiembre de 2026; modelo de 256 GB, Qwen 3.8 27B en 4 bits con LM Studio) midió unos 55 tok/s frente a unos 40 en un M3 Ultra; no hemos encontrado cifras de inferencia independientes para el M6, y Apple no ha publicado cifras propias verificadas por terceros. Por primera vez, un solo Mac puede alojar teóricamente GLM-5.3 (~750B MoE, mucho más de 128 GB en 2 bits) en memoria unificada: la configuración máxima del Mac Studio M5 Ultra de 512 GB supera ese requisito con margen de sobra. Hasta que existan benchmarks reales, una configuración con 4× RTX 3090/4090 sigue siendo la vía local mejor documentada para modelos de la clase GLM-5.3.',
+            'El primer resultado independiente del M5 Ultra que verificamos (BGR, 21 de septiembre de 2026; modelo de 256 GB, Qwen 3.8 27B en 4 bits con LM Studio) midió unos 55 tok/s frente a unos 40 en un M3 Ultra; no hemos encontrado cifras de inferencia independientes para el M6, y Apple no ha publicado cifras propias verificadas por terceros. Un solo Mac puede alojar teóricamente GLM-5.3 (~750B MoE, mucho más de 128 GB en 2 bits) en memoria unificada: la configuración máxima del Mac Studio M5 Ultra de 512 GB supera ese requisito con margen de sobra. Hasta que existan benchmarks reales, una configuración con 4× RTX 3090/4090 sigue siendo la vía local mejor documentada para modelos de la clase GLM-5.3.',
             '**En un MacBook con 8 GB de RAM, limítate a modelos de 3-4B.** Con la memoria unificada compartida entre el SO y el modelo, 8 GB cabe de forma realista Phi-4 Mini 3.8B, Llama 3.2 3B o Gemma 3 4B en Q4_K_M vía Ollama o llama.cpp (ambos usan el backend de GPU Metal automáticamente). macOS necesita al menos 8 GB, así que incluso estos dejan casi sin margen; un modelo de 7B no cabe con 8 GB y hará swap bajo carga. 16 GB (unos 8 GB libres tras macOS) es el mínimo práctico para modelos de 7-8B en un Mac.',
           ],
           rows: [
             { 'Mac': 'Serie M 8 GB (Air / base)', 'Memoria GPU': '8 GB unificada', 'Mejor para': 'Modelos de 3-4B (Phi-4 Mini, Gemma 3 4B)', 'Limitación': '7B no cabe; macOS necesita 8 GB por sí solo' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'Memoria GPU': '18 GB unificada', 'Mejor para': 'Modelos de 7-8B (rápido)', 'Limitación': 'Puede ejecutar 14B lentamente' },
             { 'Mac': 'Mac mini M6 (desde $899)', 'Memoria GPU': '16–32 GB unificada, hasta 170 GB/s', 'Mejor para': 'Modelos de 7-8B (16 GB), 14B (32 GB)', 'Limitación': 'Sin margen para 32B+' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini, desde $1.699)', 'Memoria GPU': '64 GB unificada, 307 GB/s', 'Mejor para': 'Modelos de 32B con comodidad', 'Limitación': 'Llama 4 Scout (~55 GB en Q4) deja poco margen' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio, desde $2.499)', 'Memoria GPU': '128 GB unificada, hasta 614 GB/s', 'Mejor para': 'Modelos de 70B en Q4_K_M', 'Limitación': '~12-15 tok/seg en 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'Memoria GPU': '64 GB unificada, 307 GB/s', 'Mejor para': 'Modelos de 32B con comodidad', 'Limitación': 'Llama 4 Scout (~55 GB en Q4) deja poco margen' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'Memoria GPU': '128 GB unificada, hasta 614 GB/s', 'Mejor para': 'Modelos de 70B en Q4_K_M', 'Limitación': '~9-11 tok/seg en 70B' },
             { 'Mac': 'Mac Studio M5 Ultra (desde $5.499)', 'Memoria GPU': '96-512 GB unificada', 'Mejor para': '70B+ y MoE grandes', 'Limitación': '512 GB desde $22.299 (pedidos desde el 28 oct.)' },
           ],
           columns: ['Mac', 'Memoria GPU', 'Mejor para', 'Limitación'],
@@ -1588,8 +1584,8 @@ schema: {
           ],
           items: [
             '**Consumo (RTX 5090)**: ~$2.000 MSRP (~$4.500–4.700 de calle), 32 GB de VRAM, monousuario, diseñada para cargas de un solo usuario; con carga sostenida 24/7 puede necesitar refrigeración adicional (consulta la especificación del fabricante).',
-            '**Servidor (RTX 6000 Ada)**: ~$7.000, 48 GB de VRAM, diseñada para uso 24/7, mejor refrigeración, corrección de errores.',
-            '**Recomendación**: Empieza con una RTX 5090. Si ejecutas modelos de 70B 24/7 para múltiples usuarios, sube a A100 dual o RTX 6000 Ada.',
+            '**Servidor, generación anterior (RTX 6000 Ada)**: ~$7.000, 48 GB de VRAM, diseñada para uso 24/7, mejor refrigeración, corrección de errores. Su sucesora, la RTX PRO 6000 Blackwell, tiene 96 GB.',
+            '**Recomendación**: Empieza con una RTX 5090. Si ejecutas modelos de 70B 24/7 para múltiples usuarios, sube a A100 dual o RTX PRO 6000 Blackwell.',
           ],
         },
         dgxSpark: {
@@ -1605,7 +1601,7 @@ schema: {
           title: 'NVIDIA DGX Spark: ordenador de IA de escritorio de 128 GB',
           content: [
             '**El NVIDIA DGX Spark ($6.950 desde el 2 de octubre de 2026, frente a su precio de lanzamiento de $3.999) es un ordenador de IA de escritorio compacto de 128 GB que puede albergar Llama 3.3 70B en Q8_0 enteramente en memoria unificada.** Los Apple Mac Studio / MacBook Pro con 128 GB y los sistemas AMD Strix Halo de 128 GB pueden hacer lo mismo, así que no es único — pero viene con la pila de software CUDA de NVIDIA.',
-            'Construido sobre el superchip GB10 Grace Blackwell, el DGX Spark se lanzó en octubre de 2025 con 128 GB de memoria unificada LPDDR5x. Nota: su ancho de banda de memoria real es de ~273 GB/s, así que la generación de tokens de un 70B denso es lenta — una reseña independiente de [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) informó de aproximadamente 3 tok/seg de decodificación en Llama 3.1 70B (FP8, SGLang). La cifra destacada de cómputo FP4 no se traduce en una decodificación de flujo único rápida. El DGX Spark es más adecuado para modelos grandes de mezcla de expertos (Llama 4 Scout/Maverick, Kimi K2) donde solo se activa una fracción de los parámetros por token -- pero su techo de 128 GB no es ilimitado: GLM-5.3 (~750B en total) necesita mucho más de 128 GB incluso con cuantización de 2 bits y no cabe en un solo DGX Spark.',
+            'Construido sobre el superchip GB10 Grace Blackwell, el DGX Spark se lanzó en octubre de 2025 con 128 GB de memoria unificada LPDDR5x. Nota: su ancho de banda de memoria real es de ~273 GB/s, así que la generación de tokens de un 70B denso es lenta — una reseña independiente de [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) informó de aproximadamente 3 tok/seg de decodificación en Llama 3.1 70B (FP8, SGLang). La cifra destacada de cómputo FP4 no se traduce en una decodificación de flujo único rápida. El DGX Spark es más adecuado para modelos grandes de mezcla de expertos (Llama 4 Scout) donde solo se activa una fracción de los parámetros por token -- pero su techo de 128 GB no es ilimitado: GLM-5.3 (~750B en total) necesita mucho más de 128 GB incluso con cuantización de 2 bits y no cabe en un solo DGX Spark.',
           ],
           columns: ['Especificación', 'Valor'],
           rows: [
@@ -1633,14 +1629,14 @@ schema: {
             '**Ignorar la fuente de alimentación y la refrigeración.** NVIDIA indica 450 W de potencia de la tarjeta y 850 W de potencia de sistema requerida para la [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), y 575 W y 1.000 W para la [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/). Consulta la potencia de PSU que recomienda el fabricante de la tarjeta, deja margen y asegura un buen flujo de aire en la caja. Esto no es asesoramiento de seguridad eléctrica.',
             '**Pensar que una GPU antigua servirá.** La RTX 2080 es aproximadamente 10× más lenta que la RTX 4070 Ti (cifra aproximada, no es una medición de PromptQuorum). La arquitectura de GPU moderna supera significativamente a las generaciones anteriores.',
             '**No tener en cuenta la VRAM de la caché KV sobre los pesos del modelo:** Un modelo de 7B en Q4_K_M ocupa 4,7 GB de pesos -- pero con una ventana de contexto de 32K, la caché KV añade ~4 GB más, totalizando ~8,7 GB. En una tarjeta de 8 GB esto provoca errores OOM. Añade siempre un 25-100% al tamaño del modelo según la longitud del contexto.',
-            '**Tratar el coste del hardware como el único coste:** Si no puedes permitirte 16+ GB de RAM o una GPU dedicada, las APIs en la nube pueden costar menos para un uso de bajo volumen (consulta los precios actuales de los proveedores). Consulta [LLM local vs nube: análisis de costes](/es/local-llms/local-llm-limitations) para el compromiso completo.',
+            '**Tratar el coste del hardware como el único coste:** Si no puedes permitirte 16+ GB de RAM o una GPU dedicada, las APIs en la nube pueden costar menos para un uso de bajo volumen (consulta los precios actuales de los proveedores). Consulta [LLM local vs nube: análisis de costes](/es/local-llms/local-llms-vs-cloud-apis) para el compromiso completo.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: '¿Qué normas de cumplimiento regional aplican al hardware para LLM locales?',
           content: [
-            '**UE (RGPD + Reglamento de IA de la UE):** Ejecutar LLM en local mantiene todos los datos de inferencia dentro de tu infraestructura, lo que puede resolver, para el paso de inferencia, la cuestión de la transferencia transfronteriza de datos del Artículo 44 del RGPD. Las obligaciones del Reglamento de IA de la UE para los sistemas de IA de alto riesgo independientes (Anexo III) estaban originalmente previstas para aplicarse desde el 2 de agosto de 2026, pero un "Digital Omnibus sobre IA" propuesto trasladaría esa fecha al 2 de diciembre de 2027 (con la IA de alto riesgo integrada en productos regulados trasladada al 2 de agosto de 2028); en la última actualización su estado legislativo seguía siendo incierto, así que consulta el texto vigente en EUR-Lex antes de apoyarte en cualquiera de las dos fechas. Los deberes de transparencia del Artículo 50 del Reglamento de IA siguen aplicándose en el calendario original. Ejecutar la inferencia en local mantiene los datos dentro de tu propia infraestructura, lo que ayuda con las obligaciones de residencia de datos; que un despliegue cumpla la normativa sigue dependiendo de la configuración global.',
+            '**UE (RGPD + Reglamento de IA de la UE):** Ejecutar LLM en local mantiene todos los datos de inferencia dentro de tu infraestructura, lo que puede resolver, para el paso de inferencia, la cuestión de la transferencia transfronteriza de datos del Artículo 44 del RGPD. Las obligaciones del Reglamento de IA de la UE para los sistemas de IA de alto riesgo independientes (Anexo III) estaban previstas desde el 2 de agosto de 2026; el Digital Omnibus sobre IA, en vigor desde el 27 de julio de 2026, trasladó esa fecha al 2 de diciembre de 2027 (IA de alto riesgo integrada en productos regulados: 2 de agosto de 2028). Los deberes de transparencia del Artículo 50 del Reglamento de IA siguen aplicándose en el calendario original. Ejecutar la inferencia en local mantiene los datos dentro de tu propia infraestructura, lo que ayuda con las obligaciones de residencia de datos; que un despliegue cumpla la normativa sigue dependiendo de la configuración global.',
             '**Japón (APPI):** La enmienda APPI de Japón de 2022 endureció las normas de notificación de brechas y de transferencia transfronteriza, pero no impone un requisito de minimización de datos específico para la IA (se apoya en deberes generales de limitación de finalidad). Más relevantes para la IA son el paquete de reforma APPI de Japón de 2025 y su primera ley de IA — la Ley de Promoción de la IA (en vigor desde junio de 2025), un marco que prioriza la innovación sin sanciones. El hardware LLM on-premise mantiene los datos personales dentro de tu infraestructura para el procesamiento de documentos y la automatización de atención al cliente.',
             '**China:** Las Medidas Provisionales para los Servicios de IA Generativa de la Administración del Ciberespacio de China (CAC) (en vigor desde agosto de 2023) exigen a los proveedores con influencia en la opinión pública completar una evaluación de seguridad de la CAC y un registro de algoritmos. Desde el 1 de septiembre de 2025, China también obliga al etiquetado de contenido generado por IA bajo las Medidas de etiquetado de la CAC y la norma nacional GB 45438-2025. Ejecutar hardware local con modelos de pesos abiertos puede reducir la dependencia de proveedores de API en el uso empresarial interno; que un despliegue cumpla los requisitos sigue dependiendo de la configuración global. Esta sección es un resumen general y no constituye asesoramiento legal; haz revisar tu despliegue concreto por profesionales cualificados.',
           ],
@@ -1651,26 +1647,26 @@ schema: {
           faqs: [
             { q: '¿Puedo ejecutar un modelo de 70B en un portátil?', a: 'Solo con cuantización intensa (Q2, 2 bits) y respaldo en CPU. Poco práctico. Los portátiles son adecuados para modelos de 7B. Para 70B, usa un equipo de sobremesa con unos 48 GB de VRAM combinada (por ejemplo, dos tarjetas de 24 GB) o un sistema con 128 GB de memoria unificada.' },
             { q: '¿Es la RTX 4090 excesiva para uso personal?', a: 'No si ejecutas modelos de 27-32B o varios modelos más pequeños a la vez. Una sola tarjeta de 24 GB no alberga un modelo de 70B en Q4_K_M. Solo para chat de 7B, la RTX 4070 Ti es suficiente. La RTX 4090 es una opción potente si quieres flexibilidad; comprueba el stock y los precios de segunda mano (ventas listadas de la RTX 4090 usada: $2.575–3.010 según el seguimiento de InsiderLLM, fuente actualizada el 2026-10-15).' },
-            { q: '¿Debería comprar la RTX 5090 o esperar a la RTX 6090?', a: 'La RTX 5090 está disponible (principios de 2026). Las GPU de servidor RTX 6000 Ada también son sólidas. A menos que tengas un presupuesto ilimitado, una RTX 5090 o una RTX 4090 de segunda mano son opciones sólidas.' },
+            { q: '¿Debería comprar la RTX 5090 o esperar a la RTX 6090?', a: 'La RTX 5090 es el tope de gama de consumo actual de Nvidia: nueva ronda los $4.500–4.700 frente a un MSRP de $1.999 (InsiderLLM, actualizado el 27 de noviembre de 2026). Nvidia no ha lanzado una RTX 6090, así que compra según los modelos que necesitas hoy. Una RTX 3090 usada ($1.500–1.725) es la opción de 24 GB de menor coste.' },
             { q: '¿Cómo afecta la cuantización a la calidad?', a: 'Como regla práctica de la comunidad (no es una medición de PromptQuorum; depende del modelo y la tarea): Q8 pierde poca calidad frente a FP16 y Q4_K_M suele conservar la mayor parte. En muchas tareas cotidianas la diferencia entre Q4 y FP16 es pequeña. Los valores por modelo figuran en las tablas de perplejidad del repositorio de llama.cpp.' },
             { q: '¿Puedo actualizar la GPU más adelante?', a: 'Sí. Empieza con una RTX 4070 Ti ahora, sube a una RTX 5090 dentro de 2 años si lo necesitas. La GPU es el componente más reemplazable.' },
             { q: '¿Cuánta RAM necesito para ejecutar un modelo de 7B en local?', a: '8 GB de RAM es el mínimo absoluto para un modelo de 7B. 16 GB es lo recomendado para un uso cómodo junto al navegador y el SO. 32 GB da margen para ventanas de contexto más grandes y multitarea.' },
-            { q: '¿Puedo ejecutar LLM locales en Apple Silicon (M1/M2/M3/M4/M5)?', a: 'Sí. Apple Silicon usa memoria unificada compartida entre la CPU y la GPU. El M5 Pro (64 GB, 307 GB/s) ejecuta bien modelos de 32B. El M5 Max (128 GB, hasta 614 GB/s) ejecuta un 70B en Q4_K_M a aproximadamente 12-15 tok/seg. En un Mac de 8 GB, limítate a modelos de 3-4B.' },
+            { q: '¿Puedo ejecutar LLM locales en Apple Silicon (M1/M2/M3/M4/M5)?', a: 'Sí. Apple Silicon usa memoria unificada compartida entre la CPU y la GPU. El M5 Pro (64 GB, 307 GB/s) ejecuta bien modelos de 32B. El M5 Max (128 GB, hasta 614 GB/s) ejecuta un 70B en Q4_K_M a aproximadamente 9-11 tok/seg. En un Mac de 8 GB, limítate a modelos de 3-4B.' },
             { q: '¿Cuáles son los mejores modelos de llama.cpp para un MacBook con M3 y 8 GB de RAM?', a: 'En un MacBook M3 con 8 GB de RAM, ejecuta modelos de 3-4B en Q4_K_M: Phi-4 Mini 3.8B, Llama 3.2 3B o Gemma 3 4B. Usa Ollama o llama.cpp — ambos usan el backend de GPU Metal automáticamente. Un modelo de 7B está al límite y hará swap bajo carga; mantén el contexto por debajo de 4096 tokens. Para usar 7-8B en un Mac, 16 GB de memoria unificada (unos 8 GB libres tras macOS) es el mínimo práctico.' },
             { q: '¿Qué CPU es la mejor para LLM locales sin GPU?', a: 'CPU con alto número de núcleos y gran caché L3: AMD Ryzen 9 7950X o Intel Core i9-14900K. Espera 5-15 tokens/seg para modelos de 7B. La inferencia por CPU es 5-10× más lenta que por GPU.' },
             { q: '¿Afecta la velocidad de almacenamiento al rendimiento del LLM local?', a: 'Sí, en el tiempo de carga del modelo. Un SSD NVMe (3-7 GB/s) carga un modelo de 7B en 2-5 segundos frente a 20-60 segundos en HDD. La velocidad de inferencia tras la carga no se ve afectada por el almacenamiento.' },
             { q: '¿Puedo usar varias GPU para ejecutar modelos más grandes?', a: 'Sí, mediante paralelismo de tensores. Dos RTX 5090 (32 GB cada una) proporcionan 64 GB de VRAM, suficiente para un modelo de 70B en Q4_K_M. Ollama y llama.cpp soportan multi-GPU mediante --n-gpu-layers repartido entre tarjetas. Si prefieres una sola tarjeta, las GPU con 64 GB de VRAM también pueden alojar un modelo de 70B en Q4_K_M o Q5 con margen para el KV cache; compara primero el ancho de banda de memoria y la compatibilidad de software. La sección de 70B de esta guía enlaza a un listado sugerido por un proveedor, junto con nuestra divulgación.' },
-            { q: '¿Cuáles son los mejores LLM locales para 16 GB de VRAM en 2026?', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/seg) es una de las mejores opciones para RTX 5080 / RTX 5070 Ti / RTX 4090 de portátil. Para programación agéntica: Devstral Small 24B Q4_K_M (16 GB, 45 tok/seg). Para razonamiento: DeepSeek-R1 14B (15 GB, 40 tok/seg). El más nuevo Mistral Small 4 (marzo de 2026) es el sucesor de un solo modelo. Llama 3.3 70B no cabe -- requiere ~40 GB en Q4_K_M. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
-            { q: '¿Puede una sola RTX 4090 ejecutar un modelo de 70B con buena calidad?', a: 'No -- no con calidad Q4_K_M. Llama 3.3 70B en Q4_K_M requiere ~39 GB de VRAM. La RTX 4090 tiene 24 GB. Puedes ejecutarlo en Q2_K (~24 GB) pero la calidad cae notablemente. Mejores opciones: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (dato del desarrollador), buena programación densa) o DeepSeek-R1 32B Q4_K_M (~19 GB, buen razonamiento).' },
+            { q: '¿Cuáles son los mejores LLM locales para 16 GB de VRAM en 2026?', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/seg) es una de las mejores opciones para RTX 5080 / RTX 5070 Ti / RTX 4090 de portátil. Para programación agéntica: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/seg). Para razonamiento: DeepSeek-R1 14B (15 GB, 40 tok/seg). El más nuevo Mistral Small 4 (marzo de 2026) es el sucesor de un solo modelo. Llama 3.3 70B no cabe -- requiere ~40 GB en Q4_K_M. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
+            { q: '¿Puede una sola RTX 4090 ejecutar un modelo de 70B con buena calidad?', a: 'No -- no con calidad Q4_K_M. Llama 3.3 70B en Q4_K_M requiere ~39 GB de VRAM. La RTX 4090 tiene 24 GB. Puedes ejecutarlo en Q2_K (~26 GB) pero la calidad cae notablemente. Mejores opciones: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (dato del desarrollador), buena programación densa) o DeepSeek-R1 32B Q4_K_M (~19 GB, buen razonamiento).' },
             { q: '¿Cuál es el mejor LLM local para 16 GB de RAM del sistema sin GPU?', a: 'Phi-4 Mini 3.8B Q4_K_M (2,5 GB de RAM, ~25 tok/seg en Ryzen 9 7950X) es una buena opción para inferencia solo por CPU en 16 GB de RAM del sistema. Gemma 2 2B Q8 es el más rápido a ~28 tok/seg. Llama 3.1 8B Q4_K_M (4,9 GB) también cabe pero funciona a ~12 tok/seg -- lento para uso interactivo. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
             { q: '¿Cuál es la regla general de memoria para un modelo de 7B en cuantización Q4?', a: 'Un modelo de 7B en cuantización Q4_K_M necesita unos 4-5 GB de VRAM (o de RAM del sistema para inferencia solo por CPU) -- aproximadamente 0,6 GB por cada mil millones de parámetros en precisión de 4 bits. Esto escala de forma lineal: un modelo de 14B necesita ~9 GB, uno de 32B necesita ~19 GB, y uno de 70B necesita ~40 GB, todos en Q4_K_M.' },
             { q: '¿Qué hardware necesito para ejecutar GLM-5.3 en local?', a: 'GLM-5.3 (Z.ai; cifras comunicadas, no verificadas por PromptQuorum) es un modelo MoE de ~750B parámetros. Incluso el GGUF dinámico más agresivo de 2 bits necesita mucho más de 128 GB combinados de VRAM/RAM -- demasiado grande para una sola RTX 5090 (32 GB), un DGX Spark de 128 GB o un Mac Studio de 128 GB. Las rutas locales realistas son una configuración con 4× RTX 3090/4090 y 192 GB+ de RAM del sistema, o un Mac Studio de 512 GB (M5 Ultra), ambas mediante descarga híbrida CPU/GPU, a velocidades lentas que PromptQuorum no ha verificado. Para la mayoría de los usuarios, GLM-5.3 es efectivamente solo para la nube.' },
             { q: '¿Ayuda más RAM a los LLM locales más allá de la VRAM?', a: 'La RAM del sistema soporta el SO y la multitarea pero no aumenta la capacidad del modelo más allá de la VRAM de la GPU (para inferencia acelerada por GPU). Con una GPU, 16 GB de RAM del sistema es suficiente. Sin GPU, 32+ GB de RAM ayudan, pero la velocidad de inferencia será 5-10× más lenta que la basada en GPU.' },
-            { q: '¿Puedes ejecutar un modelo de 30B parámetros en una RTX 5080 frente a un Mac Mini M4 Pro?', a: 'RTX 5080 (16 GB de VRAM): 30B necesita unos 19 GB en Q4_K_M, así que no cabe por completo y requiere descarga parcial a la CPU (mucho más lento) o una cuantización menor; un modelo de 24B (~14 GB en Q4_K_M) cabe a unos 80-120 tokens/seg. Mac Mini M4 Pro (48 GB unificada): 30B funciona en Q4_K_M (~19 GB) dentro de los ~40 GB que quedan tras macOS, con 20-30 tokens/seg; Q8 (28 GB) también cabe, pero deja poco margen para el contexto. La RTX 5080 es 4-6× más rápida pero menos portátil; el Mac es eficiente energéticamente pero más lento. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
-            { q: '¿Cuáles son los requisitos de hardware para ejecutar un LLM local de programación en 2026?', a: 'Para un buen rendimiento en programación: una GPU de 16 GB como la RTX 4080 o la RTX 5080 con Devstral Small 24B o Mistral Small 3.1 24B en Q4_K_M (muy justo, con poco margen de contexto). Mínimo: RTX 4070 Ti (12 GB) con Qwen3 14B Q4_K_M; los modelos de 24B no caben en 12 GB. Los modelos de la clase 32B necesitan 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM del sistema. SSD de 500 GB.' },
-            { q: '¿Sigue valiendo la pena una RTX 3060 12GB para LLM locales en 2026?', a: 'La RTX 3060 (12 GB) está anticuada (arquitectura de 2021). Maneja modelos de 7B-13B en Q4 pero produce 40-60 tokens/seg. Una RTX 5070 nueva o una RTX 5060 Ti de 16 GB (en listados desde $679 en Amazon EE. UU. según Wccftech, 2026-01-27) funcionan 2-3× más rápido. La RTX 3060 solo vale la pena conservarla como GPU secundaria para configuraciones multitarjeta. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
+            { q: '¿Puedes ejecutar un modelo de 30B parámetros en una RTX 5080 frente a un Mac mini M5 Pro?', a: 'RTX 5080 (16 GB de VRAM): 30B necesita unos 19 GB en Q4_K_M, así que no cabe por completo y requiere descarga parcial a la CPU (mucho más lento) o una cuantización menor; un modelo de 24B (~14 GB en Q4_K_M) cabe a unos 80-120 tokens/seg. Mac mini M5 Pro (48 GB unificada): 30B funciona en Q4_K_M (~19 GB) dentro de los ~40 GB que quedan tras macOS, con 20-30 tokens/seg; Q8 (28 GB) también cabe, pero deja poco margen para el contexto. La RTX 5080 es 4-6× más rápida pero menos portátil; el Mac es eficiente energéticamente pero más lento. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
+            { q: '¿Cuáles son los requisitos de hardware para ejecutar un LLM local de programación en 2026?', a: 'Para un buen rendimiento en programación: una GPU de 16 GB como la RTX 4080 o la RTX 5080 con Devstral Small 2 (24B) o Mistral Small 3.1 24B en Q4_K_M (muy justo, con poco margen de contexto). Mínimo: RTX 4070 Ti (12 GB) con Qwen3 14B Q4_K_M; los modelos de 24B no caben en 12 GB. Los modelos de la clase 32B necesitan 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM del sistema. SSD de 500 GB.' },
+            { q: '¿Sigue valiendo la pena una RTX 3060 12GB para LLM locales en 2026?', a: 'La RTX 3060 (12 GB) está anticuada (arquitectura de 2021). Maneja modelos de 7B-13B en Q4 pero produce 50–70 tokens/seg. Una RTX 5070 nueva o una RTX 5060 Ti de 16 GB (en listados desde ~$840 según guía de compra de GPU, 2026-12-11) funcionan 2-3× más rápido. La RTX 3060 solo vale la pena conservarla como GPU secundaria para configuraciones multitarjeta. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
             { q: '¿Cuál es la mejor configuración de GPU para el despliegue de LLM empresarial en 2026?', a: 'Para empresa: 2× RTX 5090 (64 GB de VRAM total) para redundancia y distribución de carga, o A100 (80 GB) para sistemas multiinquilino. La RTX 5090 tiene un MSRP de $1.999 (precio de calle ~$4.500–4.700); el A100 cuesta $10.000+. La orquestación basada en Docker (vLLM, Ollama Serve) permite el servicio multimodelo y la gestión concurrente de usuarios.' },
-            { q: '¿Soporta un portátil con RTX 4070 la cuantización de LLM?', a: 'Sí. Los portátiles con RTX 4070 (8 GB de VRAM) soportan cuantización Q4 y Q5 para modelos de 7-13B, normalmente a unos 50-70 tokens/seg (cifra aproximada, no es una medición de PromptQuorum). Los portátiles de gama alta con la GPU móvil RTX 4090 (16 GB) manejan hasta modelos de 24B. La cuantización es esencial para la inferencia en portátil—sin ella, solo caben modelos de 3-7B en 8 GB de VRAM.' },
+            { q: '¿Soporta un portátil con RTX 4070 la cuantización de LLM?', a: 'Sí. Los portátiles con RTX 4070 (8 GB de VRAM) soportan cuantización Q4 y Q5 para modelos de 7-13B, normalmente a unos 50-70 tokens/seg (cifra aproximada, no es una medición de PromptQuorum). Los portátiles de gama alta con la GPU móvil RTX 4090 (16 GB) manejan hasta modelos de 24B. La cuantización es esencial para la inferencia en portátil—sin ella, solo caben modelos de ~3B en 8 GB de VRAM.' },
             { q: '¿Cuánta VRAM necesitas para modelos de 7B, 14B y 32B?', a: 'Modelos de 7-8B: unos 4,7-5 GB en Q4_K_M, 5,7 GB en Q5_K_M, 16 GB en FP16. Modelos de 14B: unos 9 GB en Q4_K_M y unos 28 GB en FP16. Modelos de 30-32B: unos 19 GB en Q4_K_M, 22 GB en Q5_K_M, 64 GB en FP16. Suma entre un 25 % y un 100 % sobre los pesos para la caché KV, según la longitud del contexto. Q4_K_M es el nivel de cuantización recomendado para la mayoría del hardware.' },
             { q: '¿Qué especificaciones debe tener un PC de IA para ejecutar LLM locales totalmente sin conexión?', a: 'Empieza por la VRAM, después la RAM del sistema y por último los núcleos de CPU, en ese orden, porque es el orden en el que te frenan. Una tarjeta con 16 GB de VRAM cubre la mayoría de los modelos que la gente realmente quiere; con 24 GB los modelos de clase 32B dejan de exigir compromisos incómodos. La RAM del sistema es lo segundo que importa, y 32 GB es un mínimo razonable para un PC de IA que también se usa para otras tareas. Los núcleos de CPU importan menos para la inferencia, aunque deciden lo rápido que carga un modelo. Funcionar totalmente sin conexión es una cuestión de software y no de hardware: una vez que los pesos están en el disco, Ollama y LM Studio suelen poder funcionar con la red desactivada (las descargas de modelos y las comprobaciones de actualizaciones sí requieren conexión, y los ajustes varían según la versión), de modo que este equipo no debería necesitar conexión a internet para responder a un prompt. Las tablas anteriores dan los requisitos de sistema exactos por tamaño de modelo.' },
             { q: '¿Qué LLM local funciona en una RTX 4060 (8 GB) con 16 GB de RAM del sistema?', a: 'Una tarjeta de 8 GB como la RTX 4060 ejecuta modelos de 7-8B y más pequeños: Llama 3.1 8B en Q4_K_M (4,7 GB, unos 70 tok/seg) y Qwen3 8B (unos 5 GB) caben con margen, mientras que Phi-4 Mini 3.8B (2,3 GB) y Gemma 3 4B (unos 3 GB) son más ligeros y rápidos. Evita los modelos de 13B o más. Mantén el contexto corto: un contexto de 32K añade unos 4 GB de caché KV a Llama 3.1 8B y puede provocar errores de memoria agotada en 8 GB. Con 16 GB de RAM del sistema, la GPU hace el trabajo; la RAM solo tiene que cubrir el sistema operativo y cualquier recurso a la CPU. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.' },
@@ -1686,11 +1682,11 @@ schema: {
             '[Mini PC AMD Ryzen AI Max+ (2026)](/es/local-llms/best-amd-mini-pc-local-llm) -- Sistemas compactos: 64–128GB de memoria unificada, NPU de 50 TOPS para modelos de 30–70B.',
             '[Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) -- Tablas de VRAM de Q4_K_M vs Q8_0 y compromisos de calidad',
             '[Cómo ejecutar modelos de 70B en hardware de consumo](/es/local-llms/70b-models-consumer-hardware) -- descarga de capas, configuración de GPU dual y expectativas de rendimiento',
-            '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) -- modelos mejor clasificados en cada nivel de tamaño con benchmarks MMLU y HumanEval',
+            '[Mejores LLM locales 2026](/es/local-llms/best-local-llms) -- modelos mejor clasificados en cada nivel de tamaño',
             '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- configura tu hardware en 5 minutos con el ejecutor recomendado para cualquier nivel de GPU',
             '[LLM local en un portátil](/es/local-llms/local-llm-on-laptop) -- gestión térmica y consejos de RAM para inferencia en portátil frente a configuraciones de escritorio',
             '[Modelos LLM locales pequeños](/es/local-llms/small-local-llm-models) -- modelos de menos de 4B para máquinas de 4-8 GB de VRAM que aún producen salidas útiles',
-            '[Mejores LLM locales para programación 2026](/es/local-llms/best-local-llms-for-coding) — comparación de benchmarks Qwen3-Coder vs DeepSeek',
+            '[Mejores LLM locales para programación 2026](/es/local-llms/best-local-llms-for-coding) — qué modelo de programación ejecutar en cada hardware',
             '[Ingeniería de prompts para LLM locales](/es/local-llms/prompt-engineering-for-local-models) -- optimiza prompts para las restricciones de los modelos locales',
             '[Prompting de cadena de pensamiento](/es/prompt-engineering/chain-of-thought-prompting) -- mejora la calidad del razonamiento en DeepSeek-R1 y Qwen3',
             '[Apple Silicon para LLM locales: guía completa](/es/local-llms/apple-silicon-local-llm-guide) -- M1 a M5 Max: memoria unificada, GPU Metal y selección de framework por nivel de chip.',
@@ -1725,7 +1721,6 @@ schema: {
             'Tom’s Hardware. (2026). Seguimiento de precios de GPU. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- Precios actuales en EE. UU. por tarjeta frente al MSRP; los precios de esta guía son cifras de calle típicas, así que comprueba los anuncios actuales.',
             'InsiderLLM. (fuente actualizada el 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- Rangos de precios de anuncios y de ventas listadas de la RTX 3090, RTX 4090, RTX 5080 y RTX 5090 frente al MSRP; datos de seguimiento, no ofertas ni cotizaciones. Cifras de la RTX 3090 usada: [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), ventas cerradas en EE. UU., 13–23 de noviembre de 2026.',
             'Colaboradores de llama.cpp. Tabla de resultados CUDA, generación de tokens 7B Q4_0. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- Velocidades de generación indicadas por desarrolladores, usadas para las cifras de la RTX 4090 (186.2), RTX 5090 (290.0) y RTX 5070 Ti (176.9 tok/s); no son mediciones de PromptQuorum.',
-            'Wccftech. (2026-01-27). Precios de la RTX 5060 Ti de 16 GB. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti de 16 GB listada desde $679 en Amazon EE. UU.',
             'Qwen Team. (2026). Ficha del modelo "Qwen3.6-27B". [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Fuente de la puntuación de 77,2% en SWE-bench Verified de Qwen3.6 27B; es una cifra indicada por el desarrollador, no una medición de PromptQuorum.',
           ],
         },
@@ -1733,7 +1728,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Hardware para LLM locales: GPU vs Mini PC vs Mac comparados',
+        'headline': 'Hardware para LLM locales: GPU vs Mac comparados',
         'description': 'Requisitos de VRAM y de sistema para LLM locales de 8 GB a modelos de 70B, recomendaciones de GPU y Mac por presupuesto y precios de calle actuales de la serie RTX 50.',
         'url': 'https://www.promptquorum.com/es/local-llms/local-llm-hardware-guide',
         'inLanguage': 'es',
@@ -1762,7 +1757,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'Calcular las necesidades de VRAM', 'text': 'Usa la fórmula: VRAM (GB) = (Tamaño del modelo × Bits de cuantización) ÷ 8. Ejemplo: modelo de 70B a 4 bits = (70 × 4) ÷ 8 = 35 GB; Q4_K_M promedia unos 4,6 bits por peso, así que cuenta con ~40 GB.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'Elegir el nivel de GPU', 'text': 'Ajusta la necesidad de VRAM a la GPU: 8 GB (RTX 4060), 12 GB (RTX 5070), 16 GB (RTX 5080), 24 GB (RTX 4090 o RTX 3090), 48 GB+ (GPU de servidor o dos tarjetas de 24 GB).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Planificar el almacenamiento', 'text': 'Presupuesta 4-5 GB por modelo de 7B. Para 10 modelos, necesitas un SSD de 1 TB.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Planificar el almacenamiento', 'text': 'Presupuesta 4-5 GB por modelo de 7B. Para 10 modelos o más, prevé un SSD de 2 TB.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'Tener en cuenta la sobrecarga de la caché KV', 'text': 'Añade un 25% de VRAM para 8K de contexto, 100% para 32K de contexto. Un modelo de 7B en Q4_K_M (4,7 GB de pesos) + 32K de contexto (4 GB de caché KV) = 8,7 GB en total.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Comprobar la fuente de alimentación', 'text': 'Consulta la potencia de PSU recomendada en la ficha del fabricante de cada tarjeta y deja margen; las tarjetas de gama alta como la RTX 4090 y la RTX 5090 necesitan una PSU de alta potencia.' },
         ],
@@ -1792,7 +1787,7 @@ schema: {
             'name': '¿Debería comprar la RTX 5090 o esperar a la RTX 6090?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La RTX 5090 está disponible (principios de 2026). Las GPU de servidor RTX 6000 Ada también son sólidas. A menos que tengas un presupuesto ilimitado, una RTX 5090 o una RTX 4090 de segunda mano son opciones sólidas.',
+              'text': 'La RTX 5090 es el tope de gama de consumo actual de Nvidia: nueva ronda los $4.500–4.700 frente a un MSRP de $1.999 (InsiderLLM, actualizado el 27 de noviembre de 2026). Nvidia no ha lanzado una RTX 6090, así que compra según los modelos que necesitas hoy. Una RTX 3090 usada ($1.500–1.725) es la opción de 24 GB de menor coste.',
             },
           },
           {
@@ -1824,7 +1819,7 @@ schema: {
             'name': '¿Puedo ejecutar LLM locales en Apple Silicon (M1/M2/M3/M4/M5)?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sí. Apple Silicon usa memoria unificada compartida entre la CPU y la GPU. El M5 Pro (64 GB, 307 GB/s) ejecuta bien modelos de 32B. El M5 Max (128 GB, hasta 614 GB/s) ejecuta un 70B en Q4_K_M a aproximadamente 12-15 tok/seg. En un Mac de 8 GB, limítate a modelos de 3-4B.',
+              'text': 'Sí. Apple Silicon usa memoria unificada compartida entre la CPU y la GPU. El M5 Pro (64 GB, 307 GB/s) ejecuta bien modelos de 32B. El M5 Max (128 GB, hasta 614 GB/s) ejecuta un 70B en Q4_K_M a aproximadamente 9-11 tok/seg. En un Mac de 8 GB, limítate a modelos de 3-4B.',
             },
           },
           {
@@ -1864,7 +1859,7 @@ schema: {
             'name': '¿Cuáles son los mejores LLM locales para 16 GB de VRAM en 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/seg) es una de las mejores opciones para RTX 5080 / RTX 5070 Ti / RTX 4090 de portátil. Para programación agéntica: Devstral Small 24B Q4_K_M (16 GB, 45 tok/seg). Para razonamiento: DeepSeek-R1 14B (15 GB, 40 tok/seg). El más nuevo Mistral Small 4 (marzo de 2026) es el sucesor de un solo modelo. Llama 3.3 70B no cabe -- requiere ~40 GB en Q4_K_M. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.',
+              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/seg) es una de las mejores opciones para RTX 5080 / RTX 5070 Ti / RTX 4090 de portátil. Para programación agéntica: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/seg). Para razonamiento: DeepSeek-R1 14B (15 GB, 40 tok/seg). El más nuevo Mistral Small 4 (marzo de 2026) es el sucesor de un solo modelo. Llama 3.3 70B no cabe -- requiere ~40 GB en Q4_K_M. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.',
             },
           },
           {
@@ -1872,7 +1867,7 @@ schema: {
             'name': '¿Puede una sola RTX 4090 ejecutar un modelo de 70B con buena calidad?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No -- no con calidad Q4_K_M. Llama 3.3 70B en Q4_K_M requiere ~39 GB de VRAM. La RTX 4090 tiene 24 GB. Puedes ejecutarlo en Q2_K (~24 GB) pero la calidad cae notablemente. Mejores opciones: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (dato del desarrollador), buena programación densa) o DeepSeek-R1 32B Q4_K_M (~19 GB, buen razonamiento).',
+              'text': 'No -- no con calidad Q4_K_M. Llama 3.3 70B en Q4_K_M requiere ~39 GB de VRAM. La RTX 4090 tiene 24 GB. Puedes ejecutarlo en Q2_K (~26 GB) pero la calidad cae notablemente. Mejores opciones: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (dato del desarrollador), buena programación densa) o DeepSeek-R1 32B Q4_K_M (~19 GB, buen razonamiento).',
             },
           },
           {
@@ -1909,10 +1904,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': '¿Puedes ejecutar un modelo de 30B parámetros en una RTX 5080 frente a un Mac Mini M4 Pro?',
+            'name': '¿Puedes ejecutar un modelo de 30B parámetros en una RTX 5080 frente a un Mac mini M5 Pro?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080 (16 GB de VRAM): 30B necesita unos 19 GB en Q4_K_M, así que no cabe por completo y requiere descarga parcial a la CPU (mucho más lento) o una cuantización menor; un modelo de 24B (~14 GB en Q4_K_M) cabe a unos 80-120 tokens/seg. Mac Mini M4 Pro (48 GB unificada): 30B funciona en Q4_K_M (~19 GB) dentro de los ~40 GB que quedan tras macOS, con 20-30 tokens/seg; Q8 (28 GB) también cabe, pero deja poco margen para el contexto. La RTX 5080 es 4-6× más rápida pero menos portátil; el Mac es eficiente energéticamente pero más lento. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.',
+              'text': 'RTX 5080 (16 GB de VRAM): 30B necesita unos 19 GB en Q4_K_M, así que no cabe por completo y requiere descarga parcial a la CPU (mucho más lento) o una cuantización menor; un modelo de 24B (~14 GB en Q4_K_M) cabe a unos 80-120 tokens/seg. Mac mini M5 Pro (48 GB unificada): 30B funciona en Q4_K_M (~19 GB) dentro de los ~40 GB que quedan tras macOS, con 20-30 tokens/seg; Q8 (28 GB) también cabe, pero deja poco margen para el contexto. La RTX 5080 es 4-6× más rápida pero menos portátil; el Mac es eficiente energéticamente pero más lento. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.',
             },
           },
           {
@@ -1920,7 +1915,7 @@ schema: {
             'name': '¿Cuáles son los requisitos de hardware para ejecutar un LLM local de programación en 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Para un buen rendimiento en programación: una GPU de 16 GB como la RTX 4080 o la RTX 5080 con Devstral Small 24B o Mistral Small 3.1 24B en Q4_K_M (muy justo, con poco margen de contexto). Mínimo: RTX 4070 Ti (12 GB) con Qwen3 14B Q4_K_M; los modelos de 24B no caben en 12 GB. Los modelos de la clase 32B necesitan 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM del sistema. SSD de 500 GB.',
+              'text': 'Para un buen rendimiento en programación: una GPU de 16 GB como la RTX 4080 o la RTX 5080 con Devstral Small 2 (24B) o Mistral Small 3.1 24B en Q4_K_M (muy justo, con poco margen de contexto). Mínimo: RTX 4070 Ti (12 GB) con Qwen3 14B Q4_K_M; los modelos de 24B no caben en 12 GB. Los modelos de la clase 32B necesitan 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM del sistema. SSD de 500 GB.',
             },
           },
           {
@@ -1928,7 +1923,7 @@ schema: {
             'name': '¿Sigue valiendo la pena una RTX 3060 12GB para LLM locales en 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La RTX 3060 (12 GB) está anticuada (arquitectura de 2021). Maneja modelos de 7B-13B en Q4 pero produce 40-60 tokens/seg. Una RTX 5070 nueva o una RTX 5060 Ti de 16 GB (en listados desde $679 en Amazon EE. UU. según Wccftech, 2026-01-27) funcionan 2-3× más rápido. La RTX 3060 solo vale la pena conservarla como GPU secundaria para configuraciones multitarjeta. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.',
+              'text': 'La RTX 3060 (12 GB) está anticuada (arquitectura de 2021). Maneja modelos de 7B-13B en Q4 pero produce 50–70 tokens/seg. Una RTX 5070 nueva o una RTX 5060 Ti de 16 GB (en listados desde ~$840 según guía de compra de GPU, 2026-12-11) funcionan 2-3× más rápido. La RTX 3060 solo vale la pena conservarla como GPU secundaria para configuraciones multitarjeta. Las velocidades son cifras aproximadas que varían según la configuración y no son mediciones de PromptQuorum.',
             },
           },
           {
@@ -1944,7 +1939,7 @@ schema: {
             'name': '¿Soporta un portátil con RTX 4070 la cuantización de LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sí. Los portátiles con RTX 4070 (8 GB de VRAM) soportan cuantización Q4 y Q5 para modelos de 7-13B, normalmente a unos 50-70 tokens/seg (cifra aproximada, no es una medición de PromptQuorum). Los portátiles de gama alta con la GPU móvil RTX 4090 (16 GB) manejan hasta modelos de 24B. La cuantización es esencial para la inferencia en portátil—sin ella, solo caben modelos de 3-7B en 8 GB de VRAM.',
+              'text': 'Sí. Los portátiles con RTX 4070 (8 GB de VRAM) soportan cuantización Q4 y Q5 para modelos de 7-13B, normalmente a unos 50-70 tokens/seg (cifra aproximada, no es una medición de PromptQuorum). Los portátiles de gama alta con la GPU móvil RTX 4090 (16 GB) manejan hasta modelos de 24B. La cuantización es esencial para la inferencia en portátil—sin ella, solo caben modelos de ~3B en 8 GB de VRAM.',
             },
           },
           {
@@ -1979,12 +1974,12 @@ schema: {
         'name': 'Niveles de hardware GPU para LLM locales',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Económica ($679+)', 'description': 'RTX 5060 Ti con 16 GB de VRAM. Ejecuta modelos de 7-13B a ~60 tokens/seg.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Económica (~$840)', 'description': 'RTX 5060 Ti con 16 GB de VRAM. Ejecuta modelos de 7-13B a ~60 tokens/seg.' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Mayoritaria (~$880)', 'description': 'RTX 5070 con 12 GB de VRAM. Ejecuta modelos de 7-14B a ~90 tokens/seg. Buena relación precio-rendimiento.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Media (~$979)', 'description': 'RTX 5070 Ti con 16 GB de VRAM. Ejecuta modelos de 14-24B a ~110 tokens/seg. Rendimiento sólido.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Alta (~$1.200–1.600)', 'description': 'RTX 5080 con 16 GB de VRAM. Ejecuta modelos de 14-24B a ~130 tokens/seg. Recomendada.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Tope (~$4.500–4.700 de calle)', 'description': 'RTX 5090 con 32 GB de VRAM. Ejecuta un 70B en Q4_K_M con descarga ligera. 290.0 tok/s con un modelo 7B Q4_0. La escasez de memoria, que sigue empeorando, mantiene los precios muy por encima del MSRP de $1.999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7.000+)', 'description': 'RTX 6000 Ada / A100 con 48-80 GB de VRAM. Multiusuario, operación 24/7. Grado empresarial.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Tope (~$4.500–4.700 de calle)', 'description': 'RTX 5090 con 32 GB de VRAM. Ejecuta un 70B en Q4_K_M con descarga parcial a CPU. 290.0 tok/s con un modelo 7B Q4_0. La escasez de memoria, que sigue empeorando, mantiene los precios muy por encima del MSRP de $1.999.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7.000+)', 'description': 'RTX PRO 6000 Blackwell / A100 con 80-96 GB de VRAM. Multiusuario, operación 24/7. Grado empresarial.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'IA de escritorio ($6.950)', 'description': 'NVIDIA DGX Spark con 128 GB de memoria unificada. Alberga modelos MoE grandes; un 70B denso funciona a solo ~3 tokens/seg debido a su ancho de banda de ~273 GB/s.' },
         ],
       },
@@ -1997,8 +1992,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Guía de hardware para LLM locales', 'item': 'https://www.promptquorum.com/es/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'La presentación de abajo cubre: niveles de VRAM de GPU para 12/16/24 GB, mejores modelos por nivel con uso de VRAM y cifras aproximadas de velocidad, inferencia solo por CPU en 16 GB de RAM, y flags de velocidad de llama.cpp para la RTX 4070 Ti. Descarga el PDF como tarjeta de referencia de la Guía de hardware para LLM locales 2026.',
     },
     ar: {
       designSkin: 'hub',
@@ -2024,7 +2017,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: 'عتاد ⁨LLM⁩ المحلي: مقارنة بين ⁨GPU⁩ و⁨Mini PC⁩ و⁨Mac⁩',
+      title: 'عتاد LLM المحلي: مقارنة بين GPU وMac',
       seoTitle: 'حدود عتاد ⁨LLM⁩ المحلي: ⁨VRAM⁩ المطلوبة حسب حجم النموذج',
       intro: 'تشغيل LLM محلي يعني مطابقة النموذج مع VRAM الخاص بـ GPU لديك. **قاعدة سريعة:** يحتاج نموذج 7B عند Q4 إلى ~4-5 GB VRAM فقط -- نحو 0.6 GB لكل مليار معامل عند دقة 4-بت. يحتاج نموذج 7B إلى 8-9 GB VRAM عند Q8، ويحتاج نموذج 14B إلى ~9 GB عند Q4_K_M، وتحتاج معظم نماذج 70B إلى ~40 GB -- أكثر مما يحمله RTX 4090 (24 GB) الواحد. يقدم هذا الدليل متطلبات العتاد الدقيقة لكل حجم نموذج، ثم أفضل نموذج لمستويات 8 GB و12 GB و16 GB و24 GB VRAM، وما يتطلبه فعليًا تشغيل 70B (وGLM-5.3 الأكبر بكثير) محليًا، والاستدلال على CPU فقط بذاكرة نظام 16 GB، وخيارات MacBook بسعة 8 GB، وأسعار GPU الحالية بعد نقص الذاكرة هذا العام.',
       metaDescription: 'حدود عتاد ⁨LLM⁩ المحلي هي ⁨VRAM⁩: يشغّل ⁨8 GB⁩ نماذج ⁨7B⁩ و⁨12 GB⁩ نماذج ⁨14B⁩ و⁨16 GB⁩ نماذج ⁨24B⁩، ويحتاج ⁨70B⁩ إلى نحو ⁨40 GB⁩. جدول حسب الحجم.',
@@ -2050,7 +2043,7 @@ schema: {
       quickAnswerTop: {
         ar: {
           question: 'ما العتاد الذي أحتاجه لتشغيل LLM محلي في 2026؟',
-          answer: 'لتشغيل LLM محلي في 2026 تحتاج كحد أدنى إلى GPU بسعة 8 GB VRAM (NVIDIA RTX 5060 Ti (إصدار 8 GB) أو Apple M2) لنماذج 7B، و12 GB لنماذج 14B، و16 GB لنماذج 24B، و24 GB لنماذج 32B، و40 GB+ لنماذج 70B. قاعدة سريعة: نموذج 7B عند Q4 يحتاج ~4-5 GB فقط -- نحو 0.6 GB لكل مليار معامل. تُعد Apple Silicon (M3/M4/M5) خيارًا جيد القيمة لدى كثير من المستخدمين لأن الذاكرة الموحدة تتيح لوحدة GPU استخدام معظم ذاكرة النظام.',
+          answer: 'لتشغيل LLM محلي في 2026 تحتاج كحد أدنى إلى GPU بسعة 8 GB VRAM (NVIDIA RTX 5060 Ti (إصدار 8 GB) أو Mac بشريحة Apple Silicon وذاكرة 16 GB) لنماذج 7B، و12 GB لنماذج 14B، و16 GB لنماذج 24B، و24 GB لنماذج 32B، و40 GB+ لنماذج 70B. قاعدة سريعة: نموذج 7B عند Q4 يحتاج ~4-5 GB فقط -- نحو 0.6 GB لكل مليار معامل. تُعد Apple Silicon (M3/M4/M5) خيارًا جيد القيمة لدى كثير من المستخدمين لأن الذاكرة الموحدة تتيح لوحدة GPU استخدام معظم ذاكرة النظام.',
           bullets: [
             'نماذج 7B (Mistral، Phi-4 Mini): 8 GB VRAM — RTX 5060 Ti (إصدار 8 GB)، RTX 4060، Mac M2',
             'نماذج 14B (Qwen3 14B): 12 GB VRAM — RTX 5070، RTX 4070 Ti، Mac M3 Pro',
@@ -2102,14 +2095,14 @@ schema: {
             '**حساب VRAM**: VRAM (GB) ≈ عدد المعاملات بالمليارات × البتات لكل وزن ÷ 8. مثال: نموذج 70B بـ 4 بتات = 70 × 4 ÷ 8 = 35 GB؛ ويبلغ متوسط ملفات Q4_K_M الفعلية نحو 4.6 بت لكل وزن، لذا خطّط لنحو 40 GB.',
             '**قاعدة 7B عند Q4**: نموذج 7B بتكميم Q4_K_M يحتاج ~4-5 GB VRAM فقط -- نحو 0.6 GB لكل مليار معامل عند دقة 4-بت. يتوسع هذا خطيًا: 14B ≈ 9 GB، 32B ≈ 19 GB، 70B ≈ 40 GB، جميعها عند Q4_K_M.',
             '**12 GB VRAM (RTX 4070 Ti)**: أفضل نموذج: Llama 3.1 8B Q8 (~9 GB، 80 tok/sec). أيضًا: Qwen3 8B (~8 GB، أفضل متعدد اللغات + برمجة). ملاحظة: يحتاج Llama 4 Scout (17B نشط / 109B إجمالي MoE) إلى ~55 GB عند Q4 ولا يتسع في 12 GB.',
-            '**16 GB VRAM (RTX 5080 / RTX 5070 Ti)**: أفضل نموذج: Mistral Small 3.1 24B Q4_K_M (~13 GB، 55 tok/sec). أيضًا: Devstral Small 24B Q4_K_M للبرمجة الوكيلة. يُعد Mistral Small 4 (مارس 2026) الخليفة الأحدث ذو النموذج الواحد الذي يدمج الاستدلال والرؤية والبرمجة.',
+            '**16 GB VRAM (RTX 5080 / RTX 5070 Ti)**: أفضل نموذج: Mistral Small 3.1 24B Q4_K_M (~13 GB، 55 tok/sec). أيضًا: Devstral Small 2 (24B) Q4_K_M للبرمجة الوكيلة. يُعد Mistral Small 4 (مارس 2026) الخليفة الأحدث ذو النموذج الواحد الذي يدمج الاستدلال والرؤية والبرمجة.',
             '**24 GB VRAM (RTX 4090 / RTX 3090)**: معظم نماذج 70B عند Q4_K_M (~40 GB) لا تتسع. أفضل خيار: Qwen3.6 27B Q4_K_M (~16 GB، 77.2% SWE-bench Verified (وفق المطوّر)، مبرمج كثيف قوي) أو DeepSeek-R1 32B Q4_K_M (~19 GB، 60 tok/sec).',
-            '**CPU فقط (ذاكرة نظام 16 GB)**: Llama 3.2 3B Q8 (20 tok/sec) أو Phi-4 Mini Q4_K_M (25 tok/sec). بطاقة RTX 4060 8 GB أو RTX 5060 Ti 16 GB (مُدرجة من $679 على Amazon US وفق [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)، 2026-01-27) أسرع 5-10×.',
+            '**CPU فقط (ذاكرة نظام 16 GB)**: Llama 3.2 3B Q8 (20 tok/sec) أو Phi-4 Mini Q4_K_M (25 tok/sec). بطاقة RTX 4060 8 GB أو RTX 5060 Ti 16 GB (مُدرجة من ~$840 وفق [دليل شراء GPU](/ar/local-llms/best-gpu-buying-guide-local-llm-2026)، 2026-12-11) أسرع 5-10×.',
             '**MacBook بذاكرة 8 GB**: شغّل نماذج 3-4B فقط — Phi-4 Mini أو Llama 3.2 3B أو Gemma 3 4B عند Q4_K_M عبر llama.cpp/Ollama (Metal). يحتاج macOS وحده إلى 8 GB على الأقل، لذا تكاد هذه النماذج لا تترك مساحة ولا يتسع نموذج 7B؛ 16 GB (يبقى نحو 8 GB بعد macOS) هو الحد الأدنى العملي لـ Mac.',
-            '**Apple M5 Max (128 GB موحدة)**: يشغّل نماذج 70B عند Q4_K_M بشكل مريح (~12-15 tok/sec) في حاسوب محمول أو Mac Studio — إلى جانب أنظمة Mac Studio وأنظمة AMD Strix Halo بسعة 128 GB التي تحمل أيضًا نموذج 70B.',
-            '**الأسعار الحالية**: وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (المصدر محدّث في 2026-10-15) يبلغ سعر RTX 5090 الجديد بالتجزئة نحو $4,500–4,700 مقابل MSRP قدره $1,999، وتُباع RTX 4090 المستعملة بين $2,575 و$3,010 (الوسيط $2,860). هذه بيانات إعلانات وليست عروضًا. بديل أرخص إلى حد كبير غير متأثر تقريبًا بالنقص: AMD RX 9070 XT (16 GB GDDR6، ~$690–740). اشترِ من سلسلة RTX 50 المتوفرة في المخزون أو فكّر في بطاقة AMD؛ تحقق من الأسعار الحية قبل الشراء.',
+            '**Apple M5 Max (128 GB موحدة)**: يشغّل نماذج 70B عند Q4_K_M بشكل مريح (~9-11 tok/sec) في حاسوب محمول أو Mac Studio — إلى جانب أنظمة Mac Studio وأنظمة AMD Strix Halo بسعة 128 GB التي تحمل أيضًا نموذج 70B.',
+            '**الأسعار الحالية**: وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (المصدر محدّث في 2026-10-15) يبلغ سعر RTX 5090 الجديد بالتجزئة نحو $4,500–4,700 مقابل MSRP قدره $1,999، وتُباع RTX 4090 المستعملة بين $2,575 و$3,010 (الوسيط $2,860). هذه بيانات إعلانات وليست عروضًا. بديل أرخص إلى حد كبير غير متأثر تقريبًا بالنقص: AMD RX 9070 XT (16 GB GDDR6، ~$820–930). اشترِ من سلسلة RTX 50 المتوفرة في المخزون أو فكّر في بطاقة AMD؛ تحقق من الأسعار الحية قبل الشراء.',
             '**نصيحة سرعة llama.cpp**: اضبط دائمًا `--n-gpu-layers 99`. قد يضاعف هذا وحده السرعة على RTX 4070 Ti تقريبًا (من ~40 إلى ~85 tok/sec؛ رقم تقريبي وليس قياسًا أجرته PromptQuorum).',
-            '**مرجع سريع:** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = أكثر بكثير من 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU فقط 16 GB = 12-28 tok/s (السرعات تقريبية وليست قياسات أجرتها PromptQuorum؛ والرقم 186.2 وفق ما أبلغ به المطوّرون.)',
+            '**مرجع سريع:** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = أكثر بكثير من 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU فقط 16 GB = 12-28 tok/s (السرعات تقريبية وليست قياسات أجرتها PromptQuorum؛ والرقم 186.2 وفق ما أبلغ به المطوّرون.)',
           ],
         },
         requirements: {
@@ -2138,7 +2131,7 @@ schema: {
           title: 'حدود العتاد لنماذج الذكاء الاصطناعي المحلية',
           content: [
             '**حدّ العتاد لنموذج الذكاء الاصطناعي المحلي هو الذاكرة وليس قوة المعالجة: يجب أن تتسع أوزان النموذج وذاكرة السياق المؤقتة داخل VRAM الخاصة بـ GPU (أو الذاكرة الموحدة في Mac)، وما يفيض عنها يعمل على CPU وذاكرة النظام، وعادةً أبطأ بمقدار 5-10 مرات.** أربعة حدود تحدد ما يمكن تشغيله: سعة VRAM، وعرض نطاق الذاكرة، وطول السياق، وذاكرة النظام (RAM) عند غياب GPU.',
-            'يعرض الجدول الحد الأدنى للذاكرة لكل حجم نموذج عند Q4_K_M بالأرقام المستخدمة في هذا الدليل. تشمل VRAM الأوزان فقط؛ أضف 25-100% لذاكرة KV المؤقتة بحسب طول السياق. عمود CPU فقط تقدير: حجم ملف النموذج مضافًا إليه نحو 4 GB لنظام التشغيل. لحدود الجودة والسرعة والمعلومات الفورية مقارنةً بالنماذج السحابية، راجع [LLM المحلي مقابل واجهة API السحابية: المفاضلات](/ar/local-llms/local-llm-limitations)؛ ولمزيد من الجداول حسب الحجم راجع [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm).',
+            'يعرض الجدول الحد الأدنى للذاكرة لكل حجم نموذج عند Q4_K_M بالأرقام المستخدمة في هذا الدليل. تشمل VRAM الأوزان فقط؛ أضف 25-100% لذاكرة KV المؤقتة بحسب طول السياق. عمود CPU فقط تقدير: حجم ملف النموذج مضافًا إليه نحو 4 GB لنظام التشغيل. لحدود الجودة والسرعة والمعلومات الفورية مقارنةً بالنماذج السحابية، راجع [LLM المحلي مقابل واجهة API السحابية: المفاضلات](/ar/local-llms/local-llms-vs-cloud-apis)؛ ولمزيد من الجداول حسب الحجم راجع [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm).',
           ],
           columns: ['حجم النموذج', 'أدنى VRAM (Q4_K_M)', 'RAM بـ CPU فقط (تقدير)', 'إن توفر أقل'],
           rows: [
@@ -2177,7 +2170,7 @@ schema: {
           items: [
             '**12 GB (RTX 5070, RTX 3060 12 GB):** تشغّل 7-8B عند Q8_0 أو 14B عند Q4_K_M؛ ولا يتسع 24B فأكثر. يترك 14B نحو 3 GB فقط للسياق. التفاصيل: [أفضل النماذج لسعة 12 GB من VRAM](#models-12gb).',
             '**16 GB (RTX 5070 Ti, RTX 5080, RX 9070 XT):** تشغّل 24B عند Q4_K_M (~14 GB) بهامش سياق ضئيل، أو 14B عند Q8_0؛ ومن 30B فصاعدًا يلزم التفريغ إلى CPU. التفاصيل: [أفضل النماذج لسعة 16 GB من VRAM](#models-16gb).',
-            '**24 GB (RTX 4090 مستعملة, RTX 3090):** تشغّل 27-32B عند Q4_K_M أو Q5_K_M؛ أما 70B فعند Q2_K فقط. التفاصيل: [أي نماذج 70B تتسع في 24 GB](#models-24gb).',
+            '**24 GB (RTX 4090 مستعملة, RTX 3090):** تشغّل 27-32B عند Q4_K_M أو Q5_K_M؛ أما 70B فعند Q2_K فقط (نحو 26 GB) مع إزاحة جزئية إلى المعالج. التفاصيل: [أي نماذج 70B تتسع في 24 GB](#models-24gb).',
           ],
         },
         bestGPUs: {
@@ -2225,28 +2218,28 @@ schema: {
             '**الخيار المتوفر في المخزون لـ LLM المحلي هو سلسلة NVIDIA RTX 50 (Blackwell): 5060 Ti، 5070، 5070 Ti، 5080، 5090.** لا تزال بطاقات سلسلة RTX 40 المستعملة (4060، 4070 Ti، 4090) مُدرجة؛ وبلغت أسعار RTX 4090 المستعملة المباعة $2,575–3,010 وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (المصدر محدّث في 2026-10-15). يُبقي نقص GDDR7/الذاكرة بطاقات سلسلة 50 فوق MSRP، لذا تعامل مع كل رقم أدناه على أنه رقم إعلانات وليس عرضًا، وتحقق من القوائم الحية قبل الشراء. التوصيات حسب حالة الاستخدام:',
           ],
           items: [
-            '**لنماذج 7B (Mistral، Phi-4، Llama 3.1) — اقتصادية:** RTX 5060 Ti 16 GB (مُدرجة من $679 على Amazon US وفق [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)، 2026-01-27) أو RTX 4060 8 GB. تشغّل أي نموذج 7B عند Q4_K_M. السرعة: 50–70 tok/sec. المستوى: الهواة الاقتصاديون.',
-            '**لنماذج 14B (Qwen3 14B، DeepSeek-R1) — السائد:** RTX 5070 (12 GB، ~$880). خيار قوي من حيث السعر مقابل الأداء بين البطاقات الجديدة. يعمل Qwen3 14B Q4_K_M جيدًا مع هامش. السرعة: 85–110 tok/sec. المستوى: السائد.',
-            '**لنماذج 24B (Mistral Small، Devstral) — المتوسط:** RTX 5070 Ti (16 GB، ~$979) أو RTX 5080 (16 GB، ~$1,200–1,600). تشغّل Mistral Small 3.1 24B وDevstral Small 24B Q4_K_M. السرعة: 110–150 tok/sec. المستوى: المطورون المحترفون. بديل اقتصادي: AMD RX 9070 XT (16 GB GDDR6، ~$690–740) — تجنّبت GDDR6 معظم النقص، لذا تُدرج بسعر أقل من RTX 5070 Ti عند VRAM مماثلة، وإن كان دعم ROCm لأدوات LLM المحلية أضيق من CUDA عند آخر تحديث (راجع [وثائق ROCm](https://rocm.docs.amd.com)).',
-            '**لنماذج 70B (Llama 3.3) — الراقي:** RTX 5090 (32 GB، MSRP قدره $1,999 لكن نحو $4,500–4,700 للجديدة وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، المصدر محدّث في 2026-10-15) يتسع لـ 70B عند Q4_K_M مع إزاحة CPU خفيفة. RTX 4090 مستعملة (24 GB، ~$2,575–3,010) تشغّل 70B فقط عند Q2_K. للحصول على Q4_K_M كامل، استخدم RTX 5090 مزدوجة. السرعة: 290.0 tok/s على نموذج 7B Q4_0 (RTX 5090، بحسب تقارير المطورين، [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). المستوى: البحث + الإنتاج.',
+            '**لنماذج 7B (Mistral، Phi-4، Llama 3.1) — اقتصادية:** RTX 5060 Ti 16 GB (مُدرجة من ~$840 وفق [دليل شراء GPU](/ar/local-llms/best-gpu-buying-guide-local-llm-2026)، 2026-12-11) أو RTX 4060 8 GB. تشغّل أي نموذج 7B عند Q4_K_M. السرعة: 50–70 tok/sec. المستوى: الهواة الاقتصاديون.',
+            '**لنماذج 14B (Qwen3 14B، DeepSeek-R1) — السائد:** RTX 5070 (12 GB، ~$880). خيار قوي من حيث السعر مقابل الأداء بين البطاقات الجديدة. يعمل Qwen3 14B Q4_K_M جيدًا مع هامش. السرعة: ~80 tok/sec. المستوى: السائد.',
+            '**لنماذج 24B (Mistral Small، Devstral) — المتوسط:** RTX 5070 Ti (16 GB، ~$979) أو RTX 5080 (16 GB، ~$1,200–1,600). تشغّل Mistral Small 3.1 24B وDevstral Small 2 (24B) Q4_K_M. السرعة: 55 tok/sec. المستوى: المطورون المحترفون. بديل اقتصادي: AMD RX 9070 XT (16 GB GDDR6، ~$820–930) — تجنّبت GDDR6 معظم النقص، لذا تُدرج بسعر أقل من RTX 5070 Ti عند VRAM مماثلة، وإن كان دعم ROCm لأدوات LLM المحلية أضيق من CUDA عند آخر تحديث (راجع [وثائق ROCm](https://rocm.docs.amd.com)).',
+            '**لنماذج 70B (Llama 3.3) — الراقي:** RTX 5090 (32 GB، MSRP قدره $1,999 لكن نحو $4,500–4,700 للجديدة وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، المصدر محدّث في 2026-10-15) يشغّل 70B عند Q4_K_M فقط بإزاحة نحو 8 GB أو أكثر إلى المعالج، وهو أبطأ بكثير. RTX 4090 مستعملة (24 GB، ~$2,575–3,010) تشغّل 70B فقط عند Q2_K (نحو 26 GB) مع إزاحة جزئية إلى المعالج. للحصول على Q4_K_M كامل، استخدم RTX 5090 مزدوجة. السرعة: 290.0 tok/s على نموذج 7B Q4_0 (RTX 5090، بحسب تقارير المطورين، [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). المستوى: البحث + الإنتاج.',
             '**لـ GLM-5.3 (~750B MoE) — أقصى درجة:** لا توجد بطاقة GPU استهلاكية واحدة كافية. لا يزال GGUF الديناميكي بتكميم 2-بت يحتاج أكثر بكثير من 128 GB VRAM/RAM مجتمعة. المسارات المحلية الواقعية: نظام 4× RTX 3090/4090 بذاكرة نظام 192 GB+، أو Mac Studio بسعة 512 GB (M5 Ultra)، وكلاهما عبر إزاحة هجينة CPU/GPU بسرعات بطيئة لم تتحقق منها PromptQuorum.',
             '**خيار قوي من حيث القيمة في 2026:** بطاقة RTX 5070 Ti أو 5080 (16 GB) واحدة هي النقطة المثالية — تشغّل النماذج حتى 24B عند Q4_K_M دون علاوة سعر السوق التي تطال RTX 5090 حاليًا. أما نماذج 27-32B فتحتاج إلى إزاحة إلى CPU أو إلى بطاقة بسعة 24 GB.',
-            '**لمستخدمي Apple:** Mac M5 Max (حتى 128 GB ذاكرة موحدة، من $2,499) يشغّل 70B عند Q4_K_M بسرعة ~12-15 tok/sec — أبطأ من حاسوب مكتبي متعدد GPU، لكنه صامت وموفر للطاقة ومحمول.',
+            '**لمستخدمي Apple:** جهاز Mac Studio M5 Max بذاكرة موحدة 128 GB ($5,099) يشغّل 70B عند Q4_K_M بسرعة ~9-11 tok/sec — أبطأ من حاسوب مكتبي متعدد GPU، لكنه صامت وموفر للطاقة.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'الأفضل لـ': 'نماذج 7-13B', 'السعر': '$679+', 'السرعة': '50–70 tok/s', 'المستوى': 'اقتصادية' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'الأفضل لـ': 'نماذج 14B', 'السعر': '~$880', 'السرعة': '85–110 tok/s', 'المستوى': 'سائد' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'الأفضل لـ': 'نماذج حتى 24B', 'السعر': '~$979–1,600', 'السرعة': '110–150 tok/s', 'المستوى': 'احترافي' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'الأفضل لـ': 'نماذج حتى 24B', 'السعر': '~$690–740', 'السرعة': '90–130 tok/s', 'المستوى': 'بديل اقتصادي' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'الأفضل لـ': 'نماذج 7-13B', 'السعر': '~$840', 'السرعة': '50–70 tok/s', 'المستوى': 'اقتصادية' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'الأفضل لـ': 'نماذج 14B', 'السعر': '~$880', 'السرعة': '~80 tok/s', 'المستوى': 'سائد' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'الأفضل لـ': 'نماذج حتى 24B', 'السعر': '~$979–1,600', 'السرعة': '~55 tok/s', 'المستوى': 'احترافي' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'الأفضل لـ': 'نماذج حتى 24B', 'السعر': '~$820–930', 'السرعة': '90–130 tok/s', 'المستوى': 'بديل اقتصادي' },
             { 'GPU': 'RTX 4090 (24 GB، مستعملة)', 'الأفضل لـ': '32B، 70B (Q2)', 'السعر': '~$2,575–3,010', 'السرعة': '186.2 tok/s (7B Q4_0)', 'المستوى': 'مستعملة' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'الأفضل لـ': '70B (Q4، إزاحة خفيفة)', 'السعر': '~$2,000 MSRP (~$4,500–4,700 في السوق)', 'السرعة': '290.0 tok/s (7B Q4_0)', 'المستوى': 'راقٍ' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'الأفضل لـ': '70B (Q4، إزاحة جزئية)', 'السعر': '~$2,000 MSRP (~$4,500–4,700 في السوق)', 'السرعة': '290.0 tok/s (7B Q4_0)', 'المستوى': 'راقٍ' },
             { 'GPU': 'RTX 5090 مزدوجة', 'الأفضل لـ': '70B (Q4) كامل', 'السعر': '~$9,000–9,400 (2×)', 'السرعة': 'لم تُقَس هنا', 'المستوى': 'مؤسسي' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', 'الأفضل لـ': 'GLM-5.3 (2-بت)', 'السعر': '~$6,000–12,040 (GPUs)', 'السرعة': 'بطيئة (غير موثقة)', 'المستوى': 'MoE أقصى' },
-            { 'GPU': 'Mac M5 Max 128GB', 'الأفضل لـ': '70B (Q4)', 'السعر': 'من $2,499 (الإعداد الأساسي)', 'السرعة': '~12–15 tok/s (70B)', 'المستوى': 'حاسوب محمول احترافي' },
+            { 'GPU': 'Mac M5 Max 128GB', 'الأفضل لـ': '70B (Q4)', 'السعر': '$5,099 (Mac Studio)', 'السرعة': '~9–11 tok/s (70B)', 'المستوى': 'حاسوب محمول احترافي' },
           ],
           columns: ['GPU', 'الأفضل لـ', 'السعر', 'السرعة', 'المستوى'],
           callouts: [
-            { type: 'warning', text: 'تسعير بطاقات GPU متقلب. وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (المصدر محدّث في 2026-10-15) يبلغ سعر RTX 5090 الجديد بالتجزئة نحو $4,500–4,700 مقابل MSRP قدره $1,999 (المستعملة المباعة $5,900–6,350)، وRTX 5080 بين $1,200 و$1,600 مقابل MSRP قدره $999، وتُباع RTX 4090 المستعملة بين $2,575 و$3,010؛ وRTX 5060 Ti 16 GB مُدرجة من $679 على Amazon US ([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)، 2026-01-27). هذه بيانات إعلانات وليست عروضًا أو اقتباسات. أسعار RTX 5070 وRTX 5070 Ti وRX 9070 XT وRTX 6000 Ada وA100 أرقام إعلانات نموذجية لم تُتتبّع من جديد هنا. أرقام tok/s لـ RTX 4090 (186.2) وRTX 5090 (290.0) وRTX 5070 Ti (176.9) هي سرعات توليد 7B Q4_0 أبلغ عنها المطورون من [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). الاستثناء: AMD RX 9070 XT (16 GB GDDR6، ~$690–740) غير متأثر تقريبًا بالنقص. تحقق دائمًا من القوائم الحالية قبل الشراء. مستقبل RTX 5070 Ti غير واضح: فقد أفادت تقارير بأن مصنّعي البطاقات أبلغوا Hardware Unboxed في يناير 2026 بأن NVIDIA تعتزم إيقافها ([heise، 15 يناير 2026](https://heise.de/-11142989))، لذا تحقق من توفرها قبل بناء جهاز حولها. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum. في الولايات المتحدة، تراوحت أسعار البيع الفعلية لبطاقة RTX 3090 المستعملة بين $1,500–1,725 (الوسيط $1,650؛ 225 عملية بيع مكتملة على eBay الأمريكي، 13–23 نوفمبر 2026، [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). لذا يمتد نطاق 4× RTX 3090/4090 في الجدول من أربع بطاقات RTX 3090 مستعملة بسعر $1,500 للواحدة إلى أربع بطاقات RTX 4090 مستعملة بسعر $3,010 للواحدة، لبطاقات GPU فقط. جميع أرقام InsiderLLM أسعار من السوق الأمريكية.' },
+            { type: 'warning', text: 'تسعير بطاقات GPU متقلب. وفق [متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (المصدر محدّث في 2026-10-15) يبلغ سعر RTX 5090 الجديد بالتجزئة نحو $4,500–4,700 مقابل MSRP قدره $1,999 (المستعملة المباعة $5,900–6,350)، وRTX 5080 بين $1,200 و$1,600 مقابل MSRP قدره $999، وتُباع RTX 4090 المستعملة بين $2,575 و$3,010؛ وRTX 5060 Ti 16 GB مُدرجة من ~$840 ([دليل شراء GPU](/ar/local-llms/best-gpu-buying-guide-local-llm-2026)، 2026-12-11). هذه بيانات إعلانات وليست عروضًا أو اقتباسات. أسعار RTX 5070 وRTX 5070 Ti وRX 9070 XT وRTX 6000 Ada وA100 أرقام إعلانات نموذجية لم تُتتبّع من جديد هنا. أرقام tok/s لـ RTX 4090 (186.2) وRTX 5090 (290.0) وRTX 5070 Ti (176.9) هي سرعات توليد 7B Q4_0 أبلغ عنها المطورون من [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). الاستثناء: AMD RX 9070 XT (16 GB GDDR6، ~$820–930) غير متأثر تقريبًا بالنقص. تحقق دائمًا من القوائم الحالية قبل الشراء. مستقبل RTX 5070 Ti غير واضح: فقد أفادت تقارير بأن مصنّعي البطاقات أبلغوا Hardware Unboxed في يناير 2026 بأن NVIDIA تعتزم إيقافها ([heise، 15 يناير 2026](https://heise.de/-11142989))، لذا تحقق من توفرها قبل بناء جهاز حولها. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum. في الولايات المتحدة، تراوحت أسعار البيع الفعلية لبطاقة RTX 3090 المستعملة بين $1,500–1,725 (الوسيط $1,650؛ 225 عملية بيع مكتملة على eBay الأمريكي، 13–23 نوفمبر 2026، [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). لذا يمتد نطاق 4× RTX 3090/4090 في الجدول من أربع بطاقات RTX 3090 مستعملة بسعر $1,500 للواحدة إلى أربع بطاقات RTX 4090 مستعملة بسعر $3,010 للواحدة، لبطاقات GPU فقط. جميع أرقام InsiderLLM أسعار من السوق الأمريكية.' },
           ],
         },
         vramMath: {
@@ -2256,7 +2249,7 @@ schema: {
             '**تعتمد متطلبات VRAM على ثلاثة عوامل: حجم النموذج (المعاملات)، والتكميم (بتات لكل وزن)، ووضع الاستدلال.** استخدم هذه الصيغة لتحديد ما إذا كان GPU لديك يملك ذاكرة كافية. للحصول على حاسبة تفاعلية، راجع [حاسبة VRAM لـ LLM المحلي](/ar/local-llms/vram-calculator-local-llm).',
             '**الصيغة:**',
             '```text\nVRAM (GB) = (حجم النموذج × بتات التكميم) ÷ 8\n```',
-            '**قيم التكميم:** FP16 = 16 بت، Q8_0 = 8 بت، Q5_K_M = 5 بت، Q4_K_M = 4 بت. النقطة المثالية العملية هي Q4_K_M -- فهي تستخدم أوزانًا 4-بت مع تكميم K، وهو يحافظ عمومًا على جودة أعلى من تنسيق Q4_0 الأقدم بحجم مماثل.',
+            '**قيم التكميم:** FP16 = 16 بت، Q8_0 = 8 بت، Q5_K_M ≈ 5.5 بت، Q4_K_M ≈ 4.6 بت. النقطة المثالية العملية هي Q4_K_M -- فهي تستخدم أوزانًا 4-بت مع تكميم K، وهو يحافظ عمومًا على جودة أعلى من تنسيق Q4_0 الأقدم بحجم مماثل.',
           ],
           columns: ['النموذج', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -2274,7 +2267,7 @@ schema: {
             { type: 'keyPoint', text: '**في جملة واحدة:** VRAM هو مجمع الذاكرة المخصص لـ GPU -- أحد الأرقام الرئيسية التي تحدد أي نماذج ذكاء اصطناعي يمكنك تشغيلها محليًا وبأي جودة.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-ar.webp',
-          imageCaption: 'حاسبة VRAM تُظهر الصيغة (حجم النموذج × البتات) ÷ 8، مع أمثلة: 8B Q4_K_M = 4.7 GB، 13B Q5_K_M = 9.1 GB، 70B Q4_K_M = 40 GB. Q4_K_M هي النقطة المثالية الموصى بها لمعظم العتاد.',
+          imageCaption: 'حاسبة VRAM تُظهر الصيغة (حجم النموذج × البتات) ÷ 8، مع أمثلة: 8B Q4_K_M = 4.7 GB، 13B Q5_K_M = 9 GB، 70B Q4_K_M = 40 GB. Q4_K_M هي النقطة المثالية الموصى بها لمعظم العتاد.',
           imageAlt: 'عتاد LLM المحلي: صيغة حاسبة VRAM (حجم النموذج × البتات ÷ 8) لبطاقات GPU وأجهزة Mac',
         },
         kvCache: {
@@ -2283,7 +2276,7 @@ schema: {
           content: [
             '**صيغة VRAM (حجم النموذج × البتات ÷ 8) تغطي أوزان النموذج فقط -- يضيف KV cache كمية كبيرة إضافية من VRAM التي تتجاهلها معظم الأدلة.**',
             'يخزّن KV cache حالة الانتباه لكل رمز في نافذة السياق لديك. ينمو خطيًا مع طول السياق ويبقى في VRAM طوال الجلسة.',
-            '**صيغة VRAM لـ KV cache:** `KV cache ≈ layers × heads × head_dim × 2 × context_length × 2 bytes`',
+            '**صيغة VRAM لـ KV cache:** `KV cache ≈ layers × n_kv_heads × head_dim × 2 × context_length × 2 bytes`',
             '**تفترض هذه الأرقام دقة fp16 (2 بايت لكل عنصر) لموترات K وV.** يستخدم KV cache المكمَّم (مثل `--cache-type-k q8_0` في llama.cpp) نصف VRAM تقريبًا مقارنة بالأرقام الموضحة في الجدول.',
           ],
           columns: ['النموذج', 'سياق 4K', 'سياق 32K', 'سياق 128K'],
@@ -2304,16 +2297,16 @@ schema: {
           content: '**في اختبارات الأداء التي نشرها المجتمع، تحقق بطاقات NVIDIA عادةً عدد رموز أعلى في الثانية من بطاقات AMD عند أسعار متقاربة في استدلال LLM المحلي.** تقدم الأقسام الخاصة بكل مستوى أدناه توصيات نماذج محددة. للحصول على مقارنة قياس مرجعي مفصلة، راجع [دليل أفضل بطاقات GPU لـ LLM المحلي](/ar/local-llms/best-gpus-for-local-llms).',
           columns: ['المستوى', 'GPU', 'VRAM', 'الأفضل لـ', 'السرعة'],
           rows: [
-            { 'المستوى': 'اقتصادية ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'الأفضل لـ': 'نماذج 7-13B', 'السرعة': '~60 tok/s' },
-            { 'المستوى': 'سائد (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'الأفضل لـ': 'نماذج 7-14B', 'السرعة': '~90 tok/s' },
+            { 'المستوى': 'اقتصادية (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'الأفضل لـ': 'نماذج 7-13B', 'السرعة': '~60 tok/s' },
+            { 'المستوى': 'سائد (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'الأفضل لـ': 'نماذج 7-14B', 'السرعة': '~80 tok/s' },
             { 'المستوى': 'متوسط (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', 'الأفضل لـ': 'نماذج 14-24B', 'السرعة': '~110 tok/s' },
             { 'المستوى': 'عالٍ (~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', 'الأفضل لـ': 'نماذج 14-24B', 'السرعة': '~130 tok/s' },
-            { 'المستوى': 'الأعلى (~$4,500–4,700 في السوق)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'الأفضل لـ': '70B (Q4، إزاحة خفيفة)', 'السرعة': '290.0 tok/s (7B Q4_0)' },
-            { 'المستوى': 'خادم ($7,000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', 'الأفضل لـ': 'متعدد المستخدمين، 70B+', 'السرعة': 'إنتاج' },
+            { 'المستوى': 'الأعلى (~$4,500–4,700 في السوق)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'الأفضل لـ': '70B (Q4، إزاحة جزئية)', 'السرعة': '290.0 tok/s (7B Q4_0)' },
+            { 'المستوى': 'خادم ($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', 'الأفضل لـ': 'متعدد المستخدمين، 70B+', 'السرعة': 'إنتاج' },
             { 'المستوى': 'ذكاء اصطناعي مكتبي ($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', 'الأفضل لـ': 'نماذج MoE كبيرة (لا يشمل GLM-5.3)', 'السرعة': '~3 tok/s (70B كثيف)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'سلسلة RTX 50 (Blackwell) هي الجيل الاستهلاكي الحالي من NVIDIA. RTX 5090 (32 GB) هي البطاقة الاستهلاكية الوحيدة في هذا الدليل التي تستوعب نموذج 70B بصيغة Q4_K_M مع إزاحة خفيفة، رغم أن نقص الذاكرة المتفاقم يبقي أسعار السوق فوق MSRP البالغ $1,999 بكثير.' },
+            { type: 'keyPoint', text: 'سلسلة RTX 50 (Blackwell) هي الجيل الاستهلاكي الحالي من NVIDIA. RTX 5090 (32 GB) هي البطاقة الاستهلاكية الوحيدة في هذا الدليل التي تستوعب نموذج 70B بصيغة Q4_K_M مع إزاحة جزئية إلى المعالج، رغم أن نقص الذاكرة المتفاقم يبقي أسعار السوق فوق MSRP البالغ $1,999 بكثير.' },
           ],
         },
         vramTiers: {
@@ -2333,12 +2326,12 @@ schema: {
             'يحدد العتاد أي النماذج يمكنك تشغيلها؛ وتحدد هندسة الموجهات مدى جودة أدائها. غالبًا ما يتفوق موجه جيد التنظيم على نموذج 7B على موجه كسول على نموذج 70B. راجع [دليل هندسة الموجهات الكامل](https://www.promptquorum.com/ar/prompt-engineering) لتقنيات تزيد جودة المخرجات عند أي عدد معاملات.',
           ],
           items: [
-            '**8 GB VRAM (RTX 5060 Ti (إصدار 8 GB)، RTX 4060، Intel B580):** Llama 3.1 8B Q4_K_M (4.7 GB، ~70 tok/s) -- موصى به. Qwen3 8B (5 GB، أفضل متعدد اللغات + برمجة). Phi-4 Mini 3.8B (2.3 GB، الأسرع). Gemma 3 4B (~3 GB، نموذج Google الصغير الحالي، متعدد الوسائط). تجنب نماذج 13B+.',
+            '**8 GB VRAM (RTX 5060 Ti (إصدار 8 GB)، RTX 4060، Intel B580):** Llama 3.1 8B Q4_K_M (4.7 GB، ~70 tok/s) -- موصى به. Qwen3 8B (5 GB، أفضل متعدد اللغات + برمجة). Phi-4 Mini 3.8B (2.3 GB، الأسرع). Gemma 3 4B (~3 GB، من جيل Google السابق قبل Gemma 4، متعدد الوسائط). تجنب نماذج 13B+.',
             '**12 GB VRAM (RTX 4070 Ti، RTX 5070، Intel B770):** Llama 3.1 8B (4.7 GB، سريع مع هامش). Qwen3 14B Q4_K_M (8.5 GB، استدلال أفضل بميزانية محدودة). Qwen3 8B (5 GB، أفضل متعدد اللغات + برمجة). DeepSeek-R1 8B (5 GB، استدلال قوي). تجنب نماذج 30B+ وMoE مثل Llama 4 Scout (~55 GB عند Q4).',
-            '**16 GB VRAM (RTX 4080، RTX 5070 Ti، RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB، جودة قوية في المستوى). Devstral Small 24B Q4_K_M (~16 GB) للبرمجة الوكيلة. Qwen3 14B (9 GB، سريع مع هامش سياق). نماذج 70B لا تتسع في هذا المستوى.',
+            '**16 GB VRAM (RTX 4080، RTX 5070 Ti، RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB، جودة قوية في المستوى). Devstral Small 2 (24B) Q4_K_M (~15 GB) للبرمجة الوكيلة. Qwen3 14B (9 GB، سريع مع هامش سياق). نماذج 70B لا تتسع في هذا المستوى.',
             '**24 GB VRAM (RTX 4090، RTX 3090):** Qwen 3.6 27B Q4_K_M (~16 GB، 77.2% SWE-bench Verified (وفق المطوّر)، نموذج برمجة كثيف قوي). DeepSeek-R1 32B Q4_K_M (~19 GB، استدلال قوي). Qwen3 32B Q5_K_M (~21 GB). يحتاج Llama 3.3 70B إلى بطاقتي GPU بسعة 24 GB عند Q4_K_M. الأحدث: Qwen3.8 27B (تنزيل 18 GB عبر Ollama، سياق 256K).',
-            '**32 GB VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB -- يحتاج إزاحة CPU طفيفة للطبقات الأخيرة). Qwen3 32B (19 GB، يتسع بالكامل مع 13 GB فائضة). للبرمجة الوكيلة، خط Kimi K2 (MoE، 1T إجمالي / 32B نشط، Modified MIT) هو الاختيار الثقيل -- Kimi K2.7 Code (يونيو 2026) هو الأحدث، مع K2.6 الإصدار العام السابق؛ كلاهما يحتاج تكميمًا وإزاحة ثقيلة في هذا المستوى.',
-            '**48+ GB VRAM (RTX 6000 Ada، A100، DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB، يتسع بالكامل). Llama 4 Scout (17B نشط / 109B إجمالي MoE، ~55 GB عند Q4 -- أفضل اختيار للسياق الطويل 10M رمز / متعدد الوسائط). Llama 4 Maverick (17B نشط، 400B إجمالي، MoE). Llama 3.3 70B Q8_0 (70 GB -- يحتاج A100 بسعة 80 GB). NVIDIA DGX Spark (128 GB موحدة) يتسع لكل نموذج مفتوح الأوزان حتى 70B عند Q8_0 مع 58 GB فائضة -- لكن ليس لأحدث نماذج MoE الطليعية: يحتاج GLM-5.3 (~750B إجمالي) إلى أكثر بكثير من 128 GB حتى عند تكميم 2-بت شديد، وهو ما يتجاوز بكثير سعة DGX Spark أو Mac Studio واحد بسعة 128 GB.',
+            '**32 GB VRAM (RTX 5090):** نموذج Llama 3.3 70B Q4_K_M (40 GB) لا يتسع: يجب إزاحة نحو 8 GB أو أكثر إلى المعالج، وهذا أبطأ بكثير. يتسع Qwen3 32B (19 GB) بالكامل مع 13 GB فائضة.',
+            '**48+ GB VRAM (RTX 6000 Ada، A100، DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB، يتسع بالكامل). Llama 4 Scout (17B نشط / 109B إجمالي MoE، ~55 GB عند Q4 -- أفضل اختيار للسياق الطويل 10M رمز / متعدد الوسائط). Llama 3.3 70B Q8_0 (70 GB -- يحتاج A100 بسعة 80 GB). NVIDIA DGX Spark (128 GB موحدة) يتسع لكل نموذج مفتوح الأوزان حتى 70B عند Q8_0 مع 58 GB فائضة -- لكن ليس لأحدث نماذج MoE الطليعية: يحتاج GLM-5.3 (~750B إجمالي) إلى أكثر بكثير من 128 GB حتى عند تكميم 2-بت شديد، وهو ما يتجاوز بكثير سعة DGX Spark أو Mac Studio واحد بسعة 128 GB.',
           ],
         },
         calculator: {
@@ -2352,21 +2345,21 @@ schema: {
           title: 'أفضل نماذج LLM المحلية لـ 16 GB VRAM',
           content: [
             '**نموذج LLM محلي قوي لبطاقة GPU بسعة 16 GB VRAM في 2026 هو Mistral Small 3.1 24B عند Q4_K_M: يستخدم ~13 GB، ويعمل بسرعة 55 tok/sec، وهو من أقوى النماذج العامة التي تتسع مع هامش سياق.** تصل بطاقات 16 GB (NVIDIA RTX 5080، RTX 5070 Ti، RTX 4080 مستعملة، أو RTX 4090 لحاسوب محمول) إلى حد أقصى من نماذج 14-24B — يحتاج نموذج 70B إلى ~40 GB ولا يتسع.',
-            'للبرمجة الوكيلة، يتسع Devstral Small 24B Q4_K_M عند ~16 GB؛ وللاستدلال، DeepSeek-R1 14B Q8_0 هو الاختيار. يُعد Mistral Small 4 الأحدث (مارس 2026) نموذجًا واحدًا يدمج الاستدلال والرؤية والبرمجة معًا وهو الخليفة الطبيعي كافتراضي لفئة 16 GB. يُظهر الجدول أدناه ما يتسع وما لا يتسع — صفوف "لا يتسع" هي الخطأ الأكثر شيوعًا الذي يرتكبه أصحاب بطاقات 16 GB.',
+            'للبرمجة الوكيلة، يتسع Devstral Small 2 (24B) Q4_K_M عند ~15 GB؛ وللاستدلال، DeepSeek-R1 14B Q8_0 هو الاختيار. يُعد Mistral Small 4 الأحدث (مارس 2026) نموذجًا واحدًا يدمج الاستدلال والرؤية والبرمجة معًا وهو الخليفة الطبيعي كافتراضي لفئة 16 GB. يُظهر الجدول أدناه ما يتسع وما لا يتسع — صفوف "لا يتسع" هي الخطأ الأكثر شيوعًا الذي يرتكبه أصحاب بطاقات 16 GB.',
           ],
           rows: [
             { 'النموذج': 'Mistral Small 3.1 24B', 'التكميم': 'Q4_K_M', 'VRAM المستخدم': '~13 GB', 'السرعة (RTX 4080)': '55 tok/sec', 'الأفضل لـ': 'محادثة عامة', 'يتسع في 16 GB؟': '✅ نعم' },
-            { 'النموذج': 'Devstral Small 24B', 'التكميم': 'Q4_K_M', 'VRAM المستخدم': '~16 GB', 'السرعة (RTX 4080)': '45 tok/sec', 'الأفضل لـ': 'برمجة وكيلة', 'يتسع في 16 GB؟': '✅ ضيق' },
+            { 'النموذج': 'Devstral Small 2 (24B)', 'التكميم': 'Q4_K_M', 'VRAM المستخدم': '~15 GB', 'السرعة (RTX 4080)': '45 tok/sec', 'الأفضل لـ': 'برمجة وكيلة', 'يتسع في 16 GB؟': '✅ ضيق' },
             { 'النموذج': 'Qwen3 14B', 'التكميم': 'Q8_0', 'VRAM المستخدم': '~15 GB', 'السرعة (RTX 4080)': '45 tok/sec', 'الأفضل لـ': 'برمجة + استدلال', 'يتسع في 16 GB؟': '✅ نعم' },
             { 'النموذج': 'DeepSeek-R1 14B', 'التكميم': 'Q8_0', 'VRAM المستخدم': '~15 GB', 'السرعة (RTX 4080)': '40 tok/sec', 'الأفضل لـ': 'رياضيات + تحليل', 'يتسع في 16 GB؟': '✅ نعم' },
-            { 'النموذج': 'Llama 3.1 8B', 'التكميم': 'FP16', 'VRAM المستخدم': '~16 GB', 'السرعة (RTX 4080)': '70 tok/sec', 'الأفضل لـ': 'أسرع الردود', 'يتسع في 16 GB؟': '✅ ضيق' },
+            { 'النموذج': 'Llama 3.1 8B', 'التكميم': 'FP16', 'VRAM المستخدم': '~16 GB', 'السرعة (RTX 4080)': '70 tok/sec', 'الأفضل لـ': 'أسرع الردود', 'يتسع في 16 GB؟': '❌' },
             { 'النموذج': 'Llama 3.3 70B', 'التكميم': 'Q4_K_M', 'VRAM المستخدم': '~39 GB', 'السرعة (RTX 4080)': '--', 'الأفضل لـ': '--', 'يتسع في 16 GB؟': '❌ لا (يحتاج 39 GB)' },
           ],
           columns: ['النموذج', 'التكميم', 'VRAM المستخدم', 'السرعة (RTX 4080)', 'الأفضل لـ', 'يتسع في 16 GB؟'],
           callouts: [
-            { type: 'proTip', text: '🏆 من أفضل الخيارات لـ 16 GB: Mistral Small 3.1 24B Q4_K_M عند ~13 GB، 55 tok/sec. للبرمجة الوكيلة، استخدم Devstral Small 24B (Mistral AI، فرنسا) بسرعة 45 tok/sec. استدلال قوي: DeepSeek-R1 14B Q8_0 بسرعة 40 tok/sec. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
+            { type: 'proTip', text: '🏆 من أفضل الخيارات لـ 16 GB: Mistral Small 3.1 24B Q4_K_M عند ~13 GB، 55 tok/sec. للبرمجة الوكيلة، استخدم Devstral Small 2 (24B) (Mistral AI، فرنسا) بسرعة 45 tok/sec. وللاستدلال القوي: DeepSeek-R1 14B Q8_0 بسرعة 40 tok/sec. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
             { type: 'warning', text: 'تملك بطاقات RTX 4090 للحاسوب المحمول 16 GB VRAM (وليس 24 GB). تشترك في نفس سقف النموذج مع RTX 4080 المكتبية.' },
-            { type: 'keyPoint', text: 'متى تترقى إلى 24 GB (RTX 4090 مكتبية): فقط إذا كنت تحتاج نماذج 32B+ عند Q8، أو تريد تشغيل نموذجين في آن واحد دون إعادة تحميل.' },
+            { type: 'keyPoint', text: 'متى تترقى إلى 24 GB (RTX 4090 مكتبية): فقط إذا كنت تحتاج نماذج 32B+ عند Q4–Q5، أو تريد تشغيل نموذجين في آن واحد دون إعادة تحميل.' },
           ],
         },
         modelsFor12GB: {
@@ -2387,14 +2380,14 @@ schema: {
           columns: ['النموذج', 'التكميم', 'VRAM المستخدم', 'السرعة (RTX 4070 Ti)', 'الأفضل لـ', 'يتسع في 12 GB؟'],
           callouts: [
             { type: 'proTip', text: '🏆 من أفضل الخيارات لـ 12 GB: Llama 3.1 8B Q8_0 عند ~9 GB، 80 tok/sec. لاستدلال أفضل على نفس البطاقة، استخدم Qwen3 14B Q4_K_M عند ~8.5 GB. لا يتسع Llama 4 Scout -- خبراؤه الإجمالية 109B MoE يحتاجون ~55 GB عند Q4. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
-            { type: 'keyPoint', text: 'RTX 3060 12GB هي نقطة الدخول الاقتصادية (في سوق المستعمل). تشغّل جميع نماذج 12 GB لكن بسرعة ~60-70 tok/sec مقابل ~80-90 tok/sec على RTX 4070 Ti بسبب بنية الذاكرة الأقدم.' },
+            { type: 'keyPoint', text: 'RTX 3060 12GB هي نقطة الدخول الاقتصادية (في سوق المستعمل). تشغّل جميع نماذج 12 GB لكن بسرعة ~50–70 tok/sec مقابل ~80-90 tok/sec على RTX 4070 Ti بسبب بنية الذاكرة الأقدم.' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: 'أي نماذج 70B تتسع فعليًا في 24 GB VRAM (RTX 4090)؟',
           content: [
-            '**متطلب العتاد لتشغيل نموذج 70B محليًا بجودة Q4_K_M قابلة للاستخدام هو ~40 GB من VRAM — لذا فإن RTX 4090 الواحدة بسعة 24 GB ليست كافية.** خياراتك الحقيقية لـ 70B في 2026 هي: 2× RTX 5090 (64 GB مجتمعة)، أو RTX 5090 (32 GB) مع إزاحة CPU خفيفة، أو GPU خادم بسعة 48-80 GB (RTX 6000 Ada / A100)، أو نظام Apple M5 Max / ذاكرة موحدة 128 GB. الاعتقاد الخاطئ الشائع هو أن "Q4 صغير" — عند 70B معامل، حتى Q4 يحتاج ~40 GB.',
+            '**متطلب العتاد لتشغيل نموذج 70B محليًا بجودة Q4_K_M قابلة للاستخدام هو ~40 GB من VRAM — لذا فإن RTX 4090 الواحدة بسعة 24 GB ليست كافية.** خياراتك الحقيقية لـ 70B في 2026 هي: 2× RTX 5090 (64 GB مجتمعة)، أو RTX 5090 (32 GB) مع إزاحة نحو 8 GB أو أكثر إلى المعالج (أبطأ بكثير)، أو GPU خادم بسعة 48-80 GB (RTX 6000 Ada / A100)، أو نظام Apple M5 Max / ذاكرة موحدة 128 GB. الاعتقاد الخاطئ الشائع هو أن "Q4 صغير" — عند 70B معامل، حتى Q4 يحتاج ~40 GB.',
             'على بطاقة 24 GB واحدة، الاستراتيجية الأفضل هي نموذج 27-32B، الذي يقدم جودة قوية ويتسع بشكل مريح مع هامش سياق. Qwen3.6 27B عند Q4_K_M هو نموذج برمجة كثيف قوي (77.2% SWE-bench Verified (وفق المطوّر))؛ وDeepSeek-R1 32B خيار قوي للاستدلال. يمكن لبطاقة GPU بسعة 24 GB أن تحمل 70B فقط عند Q2_K، حيث تنخفض الجودة بشكل ملحوظ. راجع [كيفية تشغيل نماذج 70B على 24 GB VRAM](/ar/local-llms/run-70b-models-24gb-vram) لتقنيات الإزاحة وثنائية GPU. والأحدث منهما Qwen3.8 27B (في Ollama بالاسم `qwen3.8:27b`، تنزيل بحجم 18 GB ونافذة سياق 256K)، وهو اختيار فئة 27B في [ترتيب أفضل نماذج LLM المحلية](/ar/local-llms/best-local-llms) لدينا، ويتسع في بطاقة 24 GB.',
             '**إذا كنت ترغب في 64 GB دون بناء منظومة ببطاقتين، فهناك وحدات GPU منفردة بسعة 64 GB من VRAM تستحق المقارنة.** عند هذه السعة، يمكن لنموذج 70B بصيغة Q4_K_M (حوالي 40 GB) أو Q5 (45 GB وأكثر) أن يعمل على بطاقة واحدة مع مساحة متبقية لـ KV cache ونافذة سياق أطول. تحقق من عرض النطاق الترددي للذاكرة ودعم البرمجيات (CUDA أو ROCm أو غيرهما) واستهلاك الطاقة والضمان لكل بطاقة قبل الشراء، لأن السرعة والتوافق يختلفان وقد يختلفان عن إعداد مزدوج من RTX 5090. من القوائم التي تضم بطاقات من هذه الفئة [مجموعة بطاقات الرسوميات بسعة 64 GB لدى Orange Hardwares](https://www.orangehardwares.com/collections/64-gb-graphics-cards) (رابط اقترحه المورّد).',
             '**إفصاح:** اقترحت علينا Orange Hardwares هذا الرابط. لا تربط PromptQuorum أي علاقة تجارية بـ Orange Hardwares ولا تتلقى أي مبلغ أو عمولة أو تعويض آخر مقابله. الرابط معنون بعبارة «رابط اقترحه المورّد» ويحمل السمة rel="sponsored"، وليس توصية، ولم نختبر البطاقات أو الأسعار أو التوفر المدرجة هناك ولم نتحقق منها.',
@@ -2404,7 +2397,7 @@ schema: {
             { 'النموذج': 'DeepSeek-R1 32B', 'التكميم': 'Q4_K_M', 'VRAM المطلوب': '~19 GB', 'يتسع في 24 GB؟': '✅ نعم', 'السرعة (RTX 4090)': '60 tok/sec', 'ملاحظات': 'استدلال قوي، جودة إجمالية قوية' },
             { 'النموذج': 'Qwen3 32B', 'التكميم': 'Q5_K_M', 'VRAM المطلوب': '~21 GB', 'يتسع في 24 GB؟': '✅ نعم', 'السرعة (RTX 4090)': '55 tok/sec', 'ملاحظات': 'جودة عالية، برمجة + اتباع تعليمات ممتاز' },
             { 'النموذج': 'Qwen3 32B', 'التكميم': 'Q8_0', 'VRAM المطلوب': '~34 GB', 'يتسع في 24 GB؟': '❌ لا', 'السرعة (RTX 4090)': '--', 'ملاحظات': 'يتطلب GPU بسعة 48 GB' },
-            { 'النموذج': 'Llama 3.3 70B', 'التكميم': 'Q2_K', 'VRAM المطلوب': '~24 GB', 'يتسع في 24 GB؟': '⚠️ بالكاد', 'السرعة (RTX 4090)': '30 tok/sec', 'ملاحظات': 'يتسع لكن جودة Q2 منخفضة بشكل ملحوظ' },
+            { 'النموذج': 'Llama 3.3 70B', 'التكميم': 'Q2_K', 'VRAM المطلوب': '~26 GB', 'يتسع في 24 GB؟': '❌ لا', 'السرعة (RTX 4090)': '--', 'ملاحظات': 'يتطلب إزاحة جزئية إلى المعالج؛ وجودة Q2 منخفضة بشكل ملحوظ' },
             { 'النموذج': 'Llama 3.3 70B', 'التكميم': 'Q4_K_M', 'VRAM المطلوب': '~39 GB', 'يتسع في 24 GB؟': '❌ لا', 'السرعة (RTX 4090)': '--', 'ملاحظات': 'يحتاج 2× RTX 4090 أو A100 80 GB' },
           ],
           columns: ['النموذج', 'التكميم', 'VRAM المطلوب', 'يتسع في 24 GB؟', 'السرعة (RTX 4090)', 'ملاحظات'],
@@ -2438,7 +2431,7 @@ schema: {
           id: 'cpu-inference',
           title: 'أي النماذج تعمل جيدًا على ذاكرة نظام 16 GB دون GPU؟',
           content: [
-            '**بدون GPU، يمكن لجهاز بذاكرة نظام 16 GB تشغيل نماذج 3B-7B بسرعة 8-20 رمز/ثانية باستخدام استدلال CPU.** عنق الزجاجة هو عرض نطاق الذاكرة، وليس سعة الذاكرة -- تملك المعالجات عرض نطاق أقل بكثير من بطاقات GPU، ولهذا يكون الاستدلال أبطأ 5-10×.',
+            '**بدون GPU، يمكن لجهاز بذاكرة نظام 16 GB تشغيل نماذج 3B-7B بسرعة 8–30 رمز/ثانية باستخدام استدلال CPU.** عنق الزجاجة هو عرض نطاق الذاكرة، وليس سعة الذاكرة -- تملك المعالجات عرض نطاق أقل بكثير من بطاقات GPU، ولهذا يكون الاستدلال أبطأ 5-10×.',
             'على ذاكرة نظام 16 GB، القاعدة العملية هي: حجم ملف النموذج + 4 GB حمل نظام التشغيل ≤ 16 GB. يتسع نموذج 7B عند Q4_K_M (4.9 GB)، لكنه يترك هامشًا ضئيلًا للسياقات الطويلة. يُظهر الجدول أدناه خيارات واقعية حاليًا.',
             'للحصول على دليل نماذج كامل محسّن للسرعة يغطي CPU فقط ومستويات 4 GB و6 GB و8 GB VRAM، راجع **[أسرع نماذج LLM المحلية لأجهزة الكمبيوتر الضعيفة](/ar/local-llms/fastest-local-llms-low-end-pcs)**.',
           ],
@@ -2452,7 +2445,7 @@ schema: {
           columns: ['النموذج', 'التكميم', 'الذاكرة المستخدمة', 'السرعة (Ryzen 9 7950X)', 'الأفضل لـ', 'ملاحظات'],
           callouts: [
             { type: 'proTip', text: '🏆 الأفضل لـ 16 GB ذاكرة، بدون GPU: Phi-4 Mini 3.8B Q4_K_M (2.5 GB، 25 tok/sec). يقدم برمجة واستدلالًا قويين بشكل مفاجئ بالنسبة لحجمه. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
-            { type: 'keyPoint', text: 'واقع سرعة CPU مقابل GPU: تشغّل NVIDIA RTX 3060 12 GB مستعملة نموذج Llama 3.1 8B بسرعة 70+ tok/sec -- أسرع 5-8× من Ryzen 9 7950X في الاستدلال على CPU فقط. إذا كانت السرعة مهمة، اشترِ GPU قبل إضافة ذاكرة.' },
+            { type: 'keyPoint', text: 'واقع سرعة CPU مقابل GPU: تشغّل NVIDIA RTX 3060 12 GB مستعملة نموذج Llama 3.1 8B بسرعة 50–70 tok/sec -- أسرع 5-8× من Ryzen 9 7950X في الاستدلال على CPU فقط. إذا كانت السرعة مهمة، اشترِ GPU قبل إضافة ذاكرة.' },
             { type: 'warning', text: 'تشغيل نموذج 7B على ذاكرة 16 GB بـ CPU فقط يترك أقل من 7 GB لنظام التشغيل والمتصفح. مع سياقات محادثة طويلة (32k+ رمز)، ينمو ملف النموذج إلى ما يتجاوز حجمه الأساسي وقد يسبب استنفاد الذاكرة. أبقِ حجم السياق دون 4096 على أجهزة CPU فقط بذاكرة 16 GB.' },
           ],
         },
@@ -2488,8 +2481,8 @@ schema: {
           title: 'أي تجميعة عتاد ينبغي أن تشتري؟',
           content: '**بناء جهاز LLM محلي من الصفر يعني إعطاء الأولوية لـ GPU أولًا، ثم CPU والذاكرة.** إليك ثلاثة تكوينات واقعية. لتجميعات متعددة GPU، راجع [دليل LLM المحلي متعدد GPU](/ar/local-llms/multi-gpu-local-llms). لإعدادات أتمتة المنزل، غالبًا ما تكون أجهزة Mini PC المدمجة أنسب من تجميعات الحاسوب المكتبي الكاملة — راجع [أفضل Mini PC لـ Home Assistant بذكاء اصطناعي محلي →](/ar/smart-home/best-mini-pc-home-assistant-local-ai). مبالغ الميزانية أرقام تخطيطية تقريبية لم تُتابَع أسعارها، لذا راجع العروض الحالية.',
           rows: [
-            { 'الميزانية': '$1500 (مدخل)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'الذاكرة': '16 GB', 'النماذج': '7-13B', 'التكلفة': 'واقعي' },
-            { 'الميزانية': '$2500 (متين)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'الذاكرة': '32 GB', 'النماذج': '13-24B', 'التكلفة': 'موصى به' },
+            { 'الميزانية': '$1500 (مدخل)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'الذاكرة': '16 GB', 'النماذج': '7-14B', 'التكلفة': 'واقعي' },
+            { 'الميزانية': '$2500 (متين)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'الذاكرة': '32 GB', 'النماذج': '14-24B', 'التكلفة': 'موصى به' },
             { 'الميزانية': '$8,550+ (راقٍ)', 'GPU': '2× RTX 4090 (مستعملة)', 'CPU': 'Ryzen 9 7950X', 'الذاكرة': '128 GB', 'النماذج': 'أي (70B+)', 'التكلفة': 'مبالغ فيه للاستخدام الشخصي' },
           ],
           columns: ['الميزانية', 'GPU', 'CPU', 'الذاكرة', 'النماذج', 'التكلفة'],
@@ -2500,10 +2493,10 @@ schema: {
           content: [
             'إذا كان شراء GPU مخصصة خارج ميزانيتك، أو كان حاسوبك المحمول قديمًا جدًا لدعم محركات الاستدلال الحديثة، **فقد لا تكون نماذج LLM المحلية فعّالة من حيث التكلفة لك في 2026**.',
             '**احسب التكلفة الحقيقية:**',
-            '- **محلي**: عتاد مقدمًا (RTX 5060 Ti 16 GB مُدرجة من $679، وRTX 5090 الجديدة بنحو $4,500–4,700؛ راجع ملاحظة الأسعار أعلاه) + كهرباء + صيانة على مدى 2–3 سنوات',
+            '- **محلي**: عتاد مقدمًا (RTX 5060 Ti 16 GB مُدرجة من ~$840، وRTX 5090 الجديدة بنحو $4,500–4,700؛ راجع ملاحظة الأسعار أعلاه) + كهرباء + صيانة على مدى 2–3 سنوات',
             '- **سحابي**: رسوم API حسب الاستخدام (راجع صفحة الأسعار الحالية لدى المزوّد)',
             'للمستخدمين الخفيفين، غالبًا ما تكون واجهات API السحابية المدفوعة حسب الاستخدام أرخص ولا تتطلب أي عتاد. للمستخدمين الثقيلين (> 10M رمز/شهر)، قد يتعادل المحلي أبكر، بحسب العتاد المشترى ومقدار الاستخدام وواجهة API التي تقارن بها.',
-            '**[قارن مفاضلات التكلفة والأداء الكاملة بين المحلي والسحابي](https://www.promptquorum.com/ar/local-llms/local-llm-limitations)** لإيجاد نقطة التعادل الخاصة بك. يكتشف الكثير من المطورين أن السحابة أرخص لنمط استخدامهم الفعلي.',
+            '**[قارن مفاضلات التكلفة والأداء الكاملة بين المحلي والسحابي](https://www.promptquorum.com/ar/local-llms/local-llms-vs-cloud-apis)** لإيجاد نقطة التعادل الخاصة بك. يكتشف الكثير من المطورين أن السحابة أرخص لنمط استخدامهم الفعلي.',
             'هل تتسوق بالفعل دون مستويات VRAM الموصى بها؟ راجع [أفضل تطبيق ذكاء اصطناعي محلي لجهاز كمبيوتر ضعيف](/ar/power-local-llm/best-local-ai-app-low-end-pc) لمعرفة أي مجموعات نماذج وتطبيقات تعمل فعليًا على 8 GB أو أقل.',
             'لست مستعدًا للشراء بعد؟ يمكنك أيضًا [استئجار GPU سحابية بالساعة](/ar/power-local-llm/best-cloud-gpu-providers) لاختبار نموذج على بطاقة أكبر قبل إنفاق المال على العتاد.',
           ],
@@ -2517,7 +2510,7 @@ schema: {
           rows: [
             { 'العلامة': '--n-gpu-layers 99', 'ما تفعله': 'تزيح جميع الطبقات إلى GPU', 'التأثير': '+100-150% سرعة', 'الافتراضي': 'يختلف حسب الإصدار', 'ملاحظات': 'أهم علامة -- اضبطها دائمًا أولًا' },
             { 'العلامة': '--threads [cores]', 'ما تفعله': 'خيوط CPU لمعالجة الموجه', 'التأثير': '+10-15% سرعة', 'الافتراضي': 'جميع الخيوط (بما في ذلك HT)', 'ملاحظات': 'جرّب أولًا عدد الأنوية الفيزيائية؛ فالخيوط الإضافية لا تفيد في كثير من الأحيان.' },
-            { 'العلامة': '--ctx-size 2048', 'ما تفعله': 'حجم KV cache / نافذة السياق', 'التأثير': 'يوفر 0.5-8 GB VRAM', 'الافتراضي': '4096', 'ملاحظات': '2048 = ~0.5 GB VRAM إضافي. 32768 = ~8 GB إضافي. زِدها فقط عند الحاجة.' },
+            { 'العلامة': '--ctx-size 2048', 'ما تفعله': 'حجم KV cache / نافذة السياق', 'التأثير': 'يوفر 0.5-8 GB VRAM', 'الافتراضي': '4096', 'ملاحظات': '2048 = ~0.5 GB VRAM إضافي. 32768 = ~4 GB إضافي. زِدها فقط عند الحاجة.' },
             { 'العلامة': '--n-batch 512', 'ما تفعله': 'حجم دفعة معالجة الموجه', 'التأثير': '+5-10% إنتاجية', 'الافتراضي': '512', 'ملاحظات': 'افتراضي جيد. زِدها إلى 1024 لأعباء العمل الدفعية إذا سمح VRAM.' },
             { 'العلامة': '--flash-attn', 'ما تفعله': 'نواة Flash Attention 2', 'التأثير': '-20-30% VRAM عند السياق الطويل', 'الافتراضي': 'معطّل', 'ملاحظات': 'متوفر منذ llama.cpp b2900. يقلل VRAM للسياقات > 8k رمز.' },
           ],
@@ -2529,7 +2522,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: 'شغّل `ollama ps` للتأكد من تحميل نموذجك على GPU. إذا أظهر استخدام GPU نسبة 0% في `nvidia-smi` أثناء التوليد، فإن التعريفات لا توجّه بشكل صحيح إلى CUDA. أعد تثبيت NVIDIA CUDA Toolkit وأعد تشغيل Ollama.' },
-            { type: 'keyPoint', text: 'مرجع سرعة RTX 4070 Ti (أرقام تقريبية وليست قياسًا أجرته PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 90-95 tok/sec. تفترض هذه --n-gpu-layers 99 و--ctx-size 2048.' },
+            { type: 'keyPoint', text: 'مرجع سرعة RTX 4070 Ti (أرقام تقريبية وليست قياسًا أجرته PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 85 tok/sec. تفترض هذه --n-gpu-layers 99 و--ctx-size 2048.' },
             { type: 'warning', text: 'زيادة --ctx-size إلى ما يتجاوز 8192 على GPU بسعة 12 GB سيسبب إعادة إزاحة طبقة النموذج إلى CPU إذا استنفد KV cache بقية VRAM. إذا انخفضت السرعة فجأة في المحادثات الطويلة، قلّل حجم السياق أو استخدم --flash-attn.' },
           ],
         },
@@ -2558,17 +2551,17 @@ schema: {
           title: 'هل يمكن لعتاد Mac تشغيل نماذج LLM المحلية؟',
           content: [
             '**تشغّل Apple Silicon (سلسلة M) نماذج LLM المحلية بكفاءة باستخدام ذاكرة موحدة مشتركة بين CPU وGPU.** أُطلق M5 الأساسي في أكتوبر 2025؛ وتبعه M5 Pro وM5 Max في مارس 2026. تقيس Apple معالجة موجهات LLM أسرع حتى 4× (زمن أول رمز) على M5 Pro/Max مقابل جيل M4، رغم أن مكاسب توليد الرموز أكثر تواضعًا.',
-            'يشغّل M5 Max بذاكرة موحدة 128 GB (حتى 614 GB/s) نماذج 70B عند Q4_K_M بشكل مريح — نحو 12-15 tok/sec — في حاسوب محمول أو بشكل Mac Studio. يتعامل M5 Pro (حتى 64 GB موحدة، 307 GB/s) مع نماذج 32B بهامش سخي لـ KV cache وتعدد المهام. يُلاحَظ أن M5 Max لا يزال بعيدًا كل البعد عن احتياجات GLM-5.3 حتى عند تكميم 2-بت -- وهذا مجال تكون فيه سعة الذاكرة الموحدة لدى Apple أهم من السرعة الخام.',
+            'يشغّل M5 Max بذاكرة موحدة 128 GB (حتى 614 GB/s) نماذج 70B عند Q4_K_M بشكل مريح — نحو 9-11 tok/sec — في حاسوب محمول أو بشكل Mac Studio. يتعامل M5 Pro (حتى 64 GB موحدة، 307 GB/s) مع نماذج 32B بهامش سخي لـ KV cache وتعدد المهام. يُلاحَظ أن M5 Max لا يزال بعيدًا كل البعد عن احتياجات GLM-5.3 حتى عند تكميم 2-بت -- وهذا مجال تكون فيه سعة الذاكرة الموحدة لدى Apple أهم من السرعة الخام.',
             '**جدّدت Apple تشكيلة Mac mini وMac Studio في 2026-08-25، مع الشحن اعتبارًا من 2026-09-22.** يأتي Mac mini الآن بإصدارَي M6 (من $899 بذاكرة 16 GB، وحتى 32 GB ذاكرة موحدة، وحتى 170 GB/s) وM5 Pro (من $1,699، حتى 64 GB، 307 GB/s). ويرتقي Mac Studio إلى M5 Max (من $2,499، حتى 128 GB) وM5 Ultra (من $5,499 بذاكرة 96 GB، وحتى 256 GB أو 512 GB في أعلى تكوين -- علمًا أن نسخة 512 GB صارت متاحة للطلب منذ 28 أكتوبر 2026 بسعر يبدأ من $22,299). أصبح Mac mini M4 السابق (من $599) وMac mini M4 Pro (حتى $2,299، بحد أقصى 64 GB)، إلى جانب Mac Studio M4 Max / M3 Ultra السابق، هي الجيل السابق الآن.',
-            'أول نتيجة مستقلة لـ M5 Ultra تحققنا منها (BGR، 21 سبتمبر 2026؛ طراز 256 GB، نموذج Qwen 3.8 27B بتكميم 4-بت في LM Studio) سجلت نحو 55 tok/s مقابل نحو 40 على M3 Ultra؛ ولم نجد أرقام استدلال مستقلة لشريحة M6، ولم تنشر Apple أرقامًا خاصة بها موثقة من جهات خارجية. ولأول مرة، يمكن نظريًا لجهاز Mac واحد استيعاب GLM-5.3 (~750B MoE، أكثر بكثير من 128 GB عند تكميم 2-بت) في الذاكرة الموحدة: يتجاوز أعلى تكوين لـ Mac Studio M5 Ultra بسعة 512 GB هذا المتطلب بهامش واسع. وإلى حين ظهور قياسات أداء واقعية، يظل نظام 4× RTX 3090/4090 هو المسار المحلي الأفضل توثيقًا لنماذج من فئة GLM-5.3.',
+            'أول نتيجة مستقلة لـ M5 Ultra تحققنا منها (BGR، 21 سبتمبر 2026؛ طراز 256 GB، نموذج Qwen 3.8 27B بتكميم 4-بت في LM Studio) سجلت نحو 55 tok/s مقابل نحو 40 على M3 Ultra؛ ولم نجد أرقام استدلال مستقلة لشريحة M6، ولم تنشر Apple أرقامًا خاصة بها موثقة من جهات خارجية. ويمكن نظريًا لجهاز Mac واحد استيعاب GLM-5.3 (~750B MoE، أكثر بكثير من 128 GB عند تكميم 2-بت) في الذاكرة الموحدة: يتجاوز أعلى تكوين لـ Mac Studio M5 Ultra بسعة 512 GB هذا المتطلب بهامش واسع. وإلى حين ظهور قياسات أداء واقعية، يظل نظام 4× RTX 3090/4090 هو المسار المحلي الأفضل توثيقًا لنماذج من فئة GLM-5.3.',
             '**على MacBook بذاكرة 8 GB، التزم بنماذج 3-4B.** مع ذاكرة موحدة مشتركة بين نظام التشغيل والنموذج، يتسع 8 GB واقعيًا لـ Phi-4 Mini 3.8B أو Llama 3.2 3B أو Gemma 3 4B عند Q4_K_M عبر Ollama أو llama.cpp (كلاهما يستخدم خلفية Metal GPU تلقائيًا). يحتاج macOS إلى 8 GB على الأقل، لذا تكاد هذه النماذج لا تترك مساحة؛ ولا يتسع نموذج 7B عند 8 GB وسيستخدم التبديل تحت الحمل. 16 GB (يبقى نحو 8 GB بعد macOS) هو الحد الأدنى العملي لنماذج 7-8B على Mac.',
           ],
           rows: [
             { 'Mac': 'سلسلة M بذاكرة 8 GB (Air / أساسي)', 'ذاكرة GPU': '8 GB موحدة', 'الأفضل لـ': 'نماذج 3-4B (Phi-4 Mini، Gemma 3 4B)', 'القيد': '7B لا يتسع؛ macOS وحده يحتاج إلى 8 GB' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'ذاكرة GPU': '18 GB موحدة', 'الأفضل لـ': 'نماذج 7-8B (سريع)', 'القيد': 'يمكن تشغيل 14B ببطء' },
             { 'Mac': 'Mac mini M6 (من $899)', 'ذاكرة GPU': '16–32 GB موحدة، حتى 170 GB/s', 'الأفضل لـ': 'نماذج 7-8B (16 GB)، 14B (32 GB)', 'القيد': 'لا هامش لنماذج 32B+' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini، من $1,699)', 'ذاكرة GPU': '64 GB موحدة، 307 GB/s', 'الأفضل لـ': 'نماذج 32B بشكل مريح', 'القيد': 'Llama 4 Scout (نحو 55 GB عند Q4) يترك هامشًا ضئيلًا' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio، من $2,499)', 'ذاكرة GPU': '128 GB موحدة، حتى 614 GB/s', 'الأفضل لـ': 'نماذج 70B عند Q4_K_M', 'القيد': '~12-15 tok/sec على 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'ذاكرة GPU': '64 GB موحدة، 307 GB/s', 'الأفضل لـ': 'نماذج 32B بشكل مريح', 'القيد': 'Llama 4 Scout (نحو 55 GB عند Q4) يترك هامشًا ضئيلًا' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'ذاكرة GPU': '128 GB موحدة، حتى 614 GB/s', 'الأفضل لـ': 'نماذج 70B عند Q4_K_M', 'القيد': '~9-11 tok/sec على 70B' },
             { 'Mac': 'Mac Studio M5 Ultra (من $5,499)', 'ذاكرة GPU': '96-512 GB موحدة', 'الأفضل لـ': '70B+ ونماذج MoE كبيرة', 'القيد': '512 GB من $22,299 (للطلب منذ 28 أكتوبر)' },
           ],
           columns: ['Mac', 'ذاكرة GPU', 'الأفضل لـ', 'القيد'],
@@ -2581,8 +2574,8 @@ schema: {
           ],
           items: [
             '**استهلاكي (RTX 5090)**: ~$2,000 MSRP (~$4,500–4,700 في السوق حاليًا)، 32 GB VRAM، مصممة لمستخدم واحد؛ وقد تحتاج تبريدًا إضافيًا عند الحمل المستمر على مدار الساعة (راجع مواصفات المصنّع).',
-            '**خادم (RTX 6000 Ada)**: ~$7,000، 48 GB VRAM، مصمم للاستخدام 24/7، تبريد أفضل، تصحيح أخطاء.',
-            '**التوصية**: ابدأ بـ RTX 5090. إذا كنت تشغّل نماذج 70B على مدار 24/7 لمستخدمين متعددين، رقِّ إلى A100 مزدوجة أو RTX 6000 Ada.',
+            '**خادم من الجيل السابق (RTX 6000 Ada)**: ~$7,000، 48 GB VRAM، مصمم للاستخدام 24/7، تبريد أفضل، تصحيح أخطاء. أما خليفتها الأحدث RTX PRO 6000 Blackwell فبسعة 96 GB.',
+            '**التوصية**: ابدأ بـ RTX 5090. إذا كنت تشغّل نماذج 70B على مدار 24/7 لمستخدمين متعددين، رقِّ إلى A100 مزدوجة أو RTX PRO 6000 Blackwell.',
           ],
         },
         dgxSpark: {
@@ -2598,7 +2591,7 @@ schema: {
           title: 'NVIDIA DGX Spark: حاسوب ذكاء اصطناعي مكتبي بسعة 128 GB',
           content: [
             '**NVIDIA DGX Spark ($6,950 منذ 2 أكتوبر 2026، ارتفاعًا من سعر إطلاقه $3,999) هو حاسوب ذكاء اصطناعي مكتبي مدمج بسعة 128 GB يمكنه حمل Llama 3.3 70B عند Q8_0 بالكامل في الذاكرة الموحدة.** يمكن لأجهزة Apple Mac Studio / MacBook Pro بسعة 128 GB وأنظمة AMD Strix Halo 128 GB فعل الشيء نفسه، لذا فهو ليس فريدًا — لكنه يأتي مع مجموعة برامج CUDA من NVIDIA -- لكن سقفه البالغ 128 GB ليس غير محدود: يحتاج GLM-5.3 (~750B إجمالي) إلى أكثر بكثير من 128 GB حتى عند تكميم 2-بت ولا يتسع في DGX Spark واحد.',
-            'مبني على شريحة GB10 Grace Blackwell Superchip الفائقة، أُطلق DGX Spark في أكتوبر 2025 بذاكرة موحدة 128 GB LPDDR5x. ملاحظة: عرض نطاق ذاكرته الحقيقي هو ~273 GB/s، لذا فإن توليد رموز 70B الكثيف بطيء — أفادت مراجعة مستقلة من [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) بنحو 3 tok/sec في فك التشفير على Llama 3.1 70B (FP8، SGLang). لا يترجم رقم حساب FP4 البارز إلى فك تشفير سريع لتيار واحد. يُعد DGX Spark الأنسب لنماذج خليط الخبراء الكبيرة (Llama 4 Scout/Maverick، Kimi K2) حيث يُفعّل جزء فقط من المعاملات لكل رمز.',
+            'مبني على شريحة GB10 Grace Blackwell Superchip الفائقة، أُطلق DGX Spark في أكتوبر 2025 بذاكرة موحدة 128 GB LPDDR5x. ملاحظة: عرض نطاق ذاكرته الحقيقي هو ~273 GB/s، لذا فإن توليد رموز 70B الكثيف بطيء — أفادت مراجعة مستقلة من [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) بنحو 3 tok/sec في فك التشفير على Llama 3.1 70B (FP8، SGLang). لا يترجم رقم حساب FP4 البارز إلى فك تشفير سريع لتيار واحد. يُعد DGX Spark الأنسب لنماذج خليط الخبراء الكبيرة (Llama 4 Scout) حيث يُفعّل جزء فقط من المعاملات لكل رمز.',
           ],
           columns: ['المواصفة', 'القيمة'],
           rows: [
@@ -2626,14 +2619,14 @@ schema: {
             '**تجاهل مصدر الطاقة والتبريد.** تذكر NVIDIA أن قدرة اللوحة 450 W وأن قدرة النظام المطلوبة 850 W لبطاقة [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)، و575 W و1,000 W لبطاقة [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/). راجع قدرة PSU التي توصي بها الشركة المصنّعة للبطاقة واترك هامشًا، مع تدفق هواء جيد داخل الصندوق. هذه ليست نصيحة للسلامة الكهربائية.',
             '**الاعتقاد بأن GPU قديمة ستعمل.** RTX 2080 أبطأ بنحو 10× من RTX 4070 Ti (رقم تقريبي وليس قياسًا أجرته PromptQuorum). تتفوق بنية GPU الحديثة بشكل كبير على الأجيال السابقة.',
             '**عدم احتساب VRAM لـ KV cache فوق أوزان النموذج:** نموذج 7B عند Q4_K_M هو 4.7 GB من الأوزان -- لكن مع نافذة سياق 32K، يضيف KV cache ~4 GB أخرى، بإجمالي ~8.7 GB. على بطاقة 8 GB يسبب هذا أخطاء OOM. أضف دائمًا 25-100% إلى حجم النموذج حسب طول السياق.',
-            '**معاملة تكلفة العتاد كالتكلفة الوحيدة:** إذا لم تستطع تحمل 16+ GB ذاكرة أو GPU مخصصة، قد تكلّف واجهات API السحابية أقل في الاستخدام منخفض الحجم (راجع أسعار المزوّدين الحالية). راجع [LLM المحلي مقابل السحابي: تحليل التكلفة](/ar/local-llms/local-llm-limitations) للمفاضلة الكاملة.',
+            '**معاملة تكلفة العتاد كالتكلفة الوحيدة:** إذا لم تستطع تحمل 16+ GB ذاكرة أو GPU مخصصة، قد تكلّف واجهات API السحابية أقل في الاستخدام منخفض الحجم (راجع أسعار المزوّدين الحالية). راجع [LLM المحلي مقابل السحابي: تحليل التكلفة](/ar/local-llms/local-llms-vs-cloud-apis) للمفاضلة الكاملة.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: 'ما قواعد الامتثال الإقليمية التي تنطبق على عتاد LLM المحلي؟',
           content: [
-            '**الاتحاد الأوروبي (GDPR + قانون الذكاء الاصطناعي الأوروبي):** يبقي تشغيل نماذج LLM محليًا جميع بيانات الاستدلال داخل بنيتك التحتية، ما قد يزيل، في خطوة الاستدلال نفسها، مسألة نقل البيانات عبر الحدود بموجب المادة 44 من GDPR. كانت التزامات قانون الذكاء الاصطناعي الأوروبي لأنظمة الذكاء الاصطناعي عالية المخاطر المستقلة (الملحق III) محددة أصلًا لتطبق من 2 أغسطس 2026، لكن مقترحًا باسم "Digital Omnibus on AI" سيؤجل ذلك التاريخ إلى 2 ديسمبر 2027 (مع تأجيل الذكاء الاصطناعي عالي المخاطر المضمّن في منتجات منظمة إلى 2 أغسطس 2028)؛ وكانت حالته التشريعية ما تزال تُذكر على أنها غير محسومة عند آخر تحديث، لذا راجع النص النافذ على EUR-Lex قبل الاعتماد على أي من التاريخين. لا تزال واجبات الشفافية في المادة 50 من القانون تنطبق وفق الجدول الأصلي. يُبقي تشغيل الاستدلال محليًا البيانات داخل بنيتك التحتية، مما يساعد في التزامات إقامة البيانات؛ ويظل امتثال أي نشر مرهونًا بالإعداد الكلي.',
+            '**الاتحاد الأوروبي (GDPR + قانون الذكاء الاصطناعي الأوروبي):** يبقي تشغيل نماذج LLM محليًا جميع بيانات الاستدلال داخل بنيتك التحتية، ما قد يزيل، في خطوة الاستدلال نفسها، مسألة نقل البيانات عبر الحدود بموجب المادة 44 من GDPR. كانت التزامات قانون الذكاء الاصطناعي الأوروبي لأنظمة الذكاء الاصطناعي عالية المخاطر المستقلة (الملحق III) محددة لتطبق من 2 أغسطس 2026؛ لكن Digital Omnibus on AI، النافذ منذ 27 يوليو 2026، أجّل ذلك التاريخ إلى 2 ديسمبر 2027 (والذكاء الاصطناعي عالي المخاطر المضمّن في منتجات منظمة: 2 أغسطس 2028). لا تزال واجبات الشفافية في المادة 50 من القانون تنطبق وفق الجدول الأصلي. يُبقي تشغيل الاستدلال محليًا البيانات داخل بنيتك التحتية، مما يساعد في التزامات إقامة البيانات؛ ويظل امتثال أي نشر مرهونًا بالإعداد الكلي.',
             '**اليابان (APPI):** شدّد تعديل APPI لعام 2022 في اليابان قواعد الإخطار بالخروقات والنقل عبر الحدود لكنه لا يفرض متطلب تقليل بيانات خاصًا بالذكاء الاصطناعي (يعتمد على واجبات تحديد الغرض العامة). الأكثر صلة بالذكاء الاصطناعي هي حزمة إصلاح APPI لعام 2025 في اليابان وأول قانون ذكاء اصطناعي لها — قانون تعزيز الذكاء الاصطناعي (ساري منذ يونيو 2025)، إطار يضع الابتكار أولًا دون عقوبات. يبقي عتاد LLM المحلي البيانات الشخصية داخل بنيتك التحتية لمعالجة المستندات وأتمتة دعم العملاء.',
             '**الصين:** تتطلب التدابير المؤقتة لخدمات الذكاء الاصطناعي التوليدي الصادرة عن إدارة الفضاء السيبراني الصينية (CAC) (سارية من أغسطس 2023) من المزودين ذوي التأثير على الرأي العام إكمال تقييم أمني من CAC وتسجيل الخوارزمية. منذ 1 سبتمبر 2025، تفرض الصين أيضًا وسم المحتوى المولّد بالذكاء الاصطناعي بموجب تدابير الوسم من CAC والمعيار الوطني GB 45438-2025. قد يقلل تشغيل عتاد محلي بنماذج مفتوحة الأوزان من الاعتماد على مزودي API في الاستخدام المؤسسي الداخلي، ويظل امتثال أي نشر مرهونًا بالإعداد الكلي. هذا القسم نظرة عامة ولا يُعد استشارة قانونية؛ اطلب من مختصين مؤهلين مراجعة نشرك المحدد.',
           ],
@@ -2644,27 +2637,27 @@ schema: {
           faqs: [
             { q: 'هل يمكنني تشغيل نموذج 70B على حاسوب محمول؟', a: 'فقط مع تكميم ثقيل (Q2، 2-بت) واحتياط CPU. غير عملي. الحواسيب المحمولة مناسبة لنماذج 7B. لتشغيل 70B، استخدم حاسوبًا مكتبيًا بنحو 48 GB من VRAM مجتمعة (مثل بطاقتين بسعة 24 GB) أو نظامًا بذاكرة موحدة سعتها 128 GB.' },
             { q: 'هل RTX 4090 مبالغ فيها للاستخدام الشخصي؟', a: 'ليس إذا كنت تشغّل نماذج 27-32B أو عدة نماذج أصغر في آن واحد. البطاقة الواحدة بسعة 24 GB لا تتسع لنموذج 70B عند Q4_K_M. لمجرد محادثة 7B، تكفي RTX 4070 Ti. RTX 4090 خيار قوي إذا أردت مرونة؛ لكنها موقوفة، فتحقق من المخزون وأسعار المستعمل.' },
-            { q: 'هل أشتري RTX 5090 أم أنتظر RTX 6090؟', a: 'RTX 5090 متوفرة (أوائل 2026). بطاقات RTX 6000 Ada للخوادم متينة أيضًا. ما لم تكن لديك ميزانية غير محدودة، فإن RTX 5090 أو RTX 4090 مستعملة خياران قويان.' },
+            { q: 'هل أشتري RTX 5090 أم أنتظر RTX 6090؟', a: 'بطاقة RTX 5090 هي الرائدة الحالية لدى Nvidia للمستهلكين: سعر الجديدة نحو $4,500–4,700 مقابل MSRP قدره $1,999 (InsiderLLM، تحديث 27 نوفمبر 2026). لم تطرح Nvidia بطاقة RTX 6090، فاشترِ حسب النماذج التي تحتاجها الآن. بطاقة RTX 3090 مستعملة ($1,500–1,725) هي خيار 24 GB الأقل تكلفة.' },
             { q: 'كيف يؤثر التكميم على الجودة؟', a: 'كقاعدة تقريبية متداولة في المجتمع (وليست قياسًا أجرته PromptQuorum، وتختلف حسب النموذج والمهمة): يفقد Q8 جودة قليلة مقارنة بـ FP16، وغالبًا ما يحتفظ Q4_K_M بمعظمها. في كثير من المهام اليومية يكون الفرق بين Q4 وFP16 صغيرًا. تجد القيم لكل نموذج في جداول perplexity في مستودع llama.cpp.' },
             { q: 'هل يمكنني ترقية GPU لاحقًا؟', a: 'نعم. ابدأ بـ RTX 4070 Ti الآن، ورقِّ إلى RTX 5090 خلال سنتين إذا لزم الأمر. GPU هو أكثر المكونات قابلية للاستبدال.' },
             { q: 'كم أحتاج من الذاكرة لتشغيل نموذج 7B محليًا؟', a: '8 GB ذاكرة هو الحد الأدنى المطلق لنموذج 7B. يُوصى بـ 16 GB للاستخدام المريح إلى جانب المتصفح ونظام التشغيل. يمنح 32 GB هامشًا لنوافذ سياق أكبر وتعدد المهام.' },
-            { q: 'هل يمكنني تشغيل نماذج LLM المحلية على Apple Silicon (M1/M2/M3/M4/M5)؟', a: 'نعم. تستخدم Apple Silicon ذاكرة موحدة مشتركة بين CPU وGPU. يشغّل M5 Pro (64 GB، 307 GB/s) نماذج 32B جيدًا. يشغّل M5 Max (128 GB، حتى 614 GB/s) نماذج 70B عند Q4_K_M بسرعة نحو 12-15 tok/sec. على Mac بذاكرة 8 GB، التزم بنماذج 3-4B.' },
+            { q: 'هل يمكنني تشغيل نماذج LLM المحلية على Apple Silicon (M1/M2/M3/M4/M5)؟', a: 'نعم. تستخدم Apple Silicon ذاكرة موحدة مشتركة بين CPU وGPU. يشغّل M5 Pro (64 GB، 307 GB/s) نماذج 32B جيدًا. يشغّل M5 Max (128 GB، حتى 614 GB/s) نماذج 70B عند Q4_K_M بسرعة نحو 9-11 tok/sec. على Mac بذاكرة 8 GB، التزم بنماذج 3-4B.' },
             { q: 'ما أفضل نماذج llama.cpp لـ MacBook بمعالج M3 وذاكرة 8 GB؟', a: 'على MacBook M3 بذاكرة 8 GB، شغّل نماذج 3-4B عند Q4_K_M: Phi-4 Mini 3.8B أو Llama 3.2 3B أو Gemma 3 4B. استخدم Ollama أو llama.cpp — كلاهما يستخدم خلفية Metal GPU تلقائيًا. نموذج 7B على الحافة وسيستخدم التبديل تحت الحمل؛ أبقِ السياق دون 4096 رمزًا. لاستخدام نماذج 7-8B على Mac، 16 GB ذاكرة موحدة (يبقى نحو 8 GB بعد macOS) هو الحد الأدنى العملي.' },
             { q: 'أي CPU هو الأفضل لنماذج LLM المحلية دون GPU؟', a: 'معالجات عالية عدد الأنوية بذاكرة L3 كبيرة: AMD Ryzen 9 7950X أو Intel Core i9-14900K. توقّع 5-15 رمز/ثانية لنماذج 7B. استدلال CPU أبطأ 5-10× من GPU.' },
             { q: 'هل تؤثر سرعة التخزين على أداء LLM المحلي؟', a: 'نعم، عند وقت تحميل النموذج. يحمّل NVMe SSD (3-7 GB/s) نموذج 7B في 2-5 ثوانٍ مقابل 20-60 ثانية على HDD. سرعة الاستدلال بعد التحميل لا تتأثر بالتخزين.' },
             { q: 'هل يمكنني استخدام بطاقات GPU متعددة لتشغيل نماذج أكبر؟', a: 'نعم، عبر التوازي الموتري. توفر بطاقتا RTX 5090 (32 GB لكل منهما) 64 GB VRAM، تكفي لنموذج 70B عند Q4_K_M. يدعم Ollama وllama.cpp تعدد GPU عبر --n-gpu-layers موزّعة على البطاقات. إذا كنت تفضل بطاقة واحدة، فيمكن لوحدات GPU بسعة 64 GB من VRAM أيضًا استيعاب نموذج 70B بصيغة Q4_K_M أو Q5 مع مساحة متبقية لـ KV cache؛ قارن أولًا عرض النطاق الترددي للذاكرة ودعم البرمجيات. يحتوي قسم 70B في هذا الدليل على رابط لقائمة اقترحها أحد الموردين، مع إفصاحنا.' },
-            { q: 'ما أفضل نماذج LLM المحلية لـ 16 GB VRAM في 2026؟', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB، 55 tok/sec) هو من أفضل الخيارات لـ RTX 5080 / RTX 5070 Ti / RTX 4090 لحاسوب محمول. للبرمجة الوكيلة: Devstral Small 24B Q4_K_M (16 GB، 45 tok/sec). للاستدلال: DeepSeek-R1 14B (15 GB، 40 tok/sec). يُعد Mistral Small 4 الأحدث (مارس 2026) الخليفة ذا النموذج الواحد. لا يتسع Llama 3.3 70B -- يتطلب ~40 GB عند Q4_K_M. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
-            { q: 'هل يمكن لـ RTX 4090 واحدة تشغيل نموذج 70B بجودة جيدة؟', a: 'لا -- ليس بجودة Q4_K_M. يتطلب Llama 3.3 70B عند Q4_K_M ~39 GB VRAM. تملك RTX 4090 سعة 24 GB. يمكنك تشغيله عند Q2_K (~24 GB) لكن الجودة تنخفض بشكل ملحوظ. خيارات أفضل: Qwen 3.6 27B Q4_K_M (~16 GB، 77.2% SWE-bench Verified (وفق المطوّر)، برمجة كثيفة قوية) أو DeepSeek-R1 32B Q4_K_M (~19 GB، استدلال قوي).' },
+            { q: 'ما أفضل نماذج LLM المحلية لـ 16 GB VRAM في 2026؟', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB، 55 tok/sec) هو من أفضل الخيارات لـ RTX 5080 / RTX 5070 Ti / RTX 4090 لحاسوب محمول. للبرمجة الوكيلة: Devstral Small 2 (24B) Q4_K_M (16 GB، 45 tok/sec). للاستدلال: DeepSeek-R1 14B (15 GB، 40 tok/sec). يُعد Mistral Small 4 الأحدث (مارس 2026) الخليفة ذا النموذج الواحد. لا يتسع Llama 3.3 70B -- يتطلب ~40 GB عند Q4_K_M. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
+            { q: 'هل يمكن لـ RTX 4090 واحدة تشغيل نموذج 70B بجودة جيدة؟', a: 'لا -- ليس بجودة Q4_K_M. يتطلب Llama 3.3 70B عند Q4_K_M ~39 GB VRAM. تملك RTX 4090 سعة 24 GB. يمكنك تشغيله عند Q2_K (~26 GB) لكن الجودة تنخفض بشكل ملحوظ. خيارات أفضل: Qwen 3.6 27B Q4_K_M (~16 GB، 77.2% SWE-bench Verified (وفق المطوّر)، برمجة كثيفة قوية) أو DeepSeek-R1 32B Q4_K_M (~19 GB، استدلال قوي).' },
             { q: 'ما أفضل نموذج LLM محلي لذاكرة نظام 16 GB دون GPU؟', a: 'Phi-4 Mini 3.8B Q4_K_M (2.5 GB ذاكرة، ~25 tok/sec على Ryzen 9 7950X) خيار جيد للاستدلال على CPU فقط بذاكرة نظام 16 GB. Gemma 2 2B Q8 هو الأسرع عند ~28 tok/sec. يتسع Llama 3.1 8B Q4_K_M (4.9 GB) أيضًا لكنه يعمل بسرعة ~12 tok/sec -- بطيء للاستخدام التفاعلي. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
             { q: 'ما قاعدة الذاكرة العملية لنموذج 7B بتكميم Q4؟', a: 'نموذج 7B بتكميم Q4_K_M يحتاج نحو 4-5 GB من VRAM (أو ذاكرة النظام للاستدلال على CPU فقط) -- تقريبًا 0.6 GB لكل مليار معامل عند دقة 4-بت. يتوسع هذا خطيًا: نموذج 14B يحتاج ~9 GB، ونموذج 32B يحتاج ~19 GB، ونموذج 70B يحتاج ~40 GB، جميعها عند Q4_K_M.' },
             { q: 'ما العتاد الذي أحتاجه لتشغيل GLM-5.3 محليًا؟', a: 'GLM-5.3 (من Z.ai؛ أرقام مُبلَّغ عنها لم تتحقق منها PromptQuorum) هو نموذج MoE بـ~750B معامل. حتى GGUF الديناميكي الأكثر عدوانية بتكميم 2-بت يحتاج أكثر بكثير من 128 GB من VRAM/RAM مجتمعة -- أكبر من أن تتسع في RTX 5090 واحدة (32 GB)، أو DGX Spark بسعة 128 GB، أو Mac Studio بسعة 128 GB. المسارات المحلية الواقعية هي نظام 4× RTX 3090/4090 بذاكرة نظام 192 GB+، أو Mac Studio بسعة 512 GB (M5 Ultra)، وكلاهما عبر إزاحة هجينة CPU/GPU بسرعات بطيئة لم تتحقق منها PromptQuorum. بالنسبة لمعظم المستخدمين، GLM-5.3 هو عمليًا نموذج سحابي فقط.' },
             { q: 'هل تساعد ذاكرة أكثر نماذج LLM المحلية إلى ما يتجاوز VRAM؟', a: 'تدعم ذاكرة النظام نظام التشغيل وتعدد المهام لكنها لا تزيد سعة النموذج إلى ما يتجاوز VRAM الخاص بـ GPU (للاستدلال المسرّع بـ GPU). مع GPU، 16 GB ذاكرة نظام كافية. بدون GPU، تساعد 32+ GB ذاكرة، لكن سرعة الاستدلال ستكون أبطأ 5-10× من القائمة على GPU.' },
-            { q: 'هل يمكنك تشغيل نموذج بـ 30B معامل على RTX 5080 مقابل Mac Mini M4 Pro؟', a: 'RTX 5080 (16 GB VRAM): يحتاج 30B نحو 19 GB عند Q4_K_M، لذا لا يتسع بالكامل ويتطلب تفريغًا جزئيًا إلى CPU (أبطأ بكثير) أو تكميمًا أدنى؛ أما نموذج 24B (~14 GB عند Q4_K_M) فيتسع بسرعة نحو 80-120 رمز/ثانية. Mac Mini M4 Pro (48 GB موحدة): يعمل 30B عند Q4_K_M (~19 GB) ضمن نحو 40 GB المتبقية بعد macOS، بسرعة 20-30 رمز/ثانية؛ أما Q8 (28 GB) فيتسع أيضًا لكنه يترك مساحة محدودة للسياق. RTX 5080 أسرع 4-6× لكنها أقل قابلية للحمل؛ Mac موفر للطاقة لكنه أبطأ. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
-            { q: 'ما متطلبات العتاد لتشغيل LLM برمجة محلي في 2026؟', a: 'لأداء برمجة جيد: GPU بسعة 16 GB مثل RTX 4080 أو RTX 5080 مع Devstral Small 24B أو Mistral Small 3.1 24B عند Q4_K_M (يتسع بالكاد مع هامش سياق ضئيل). الحد الأدنى: RTX 4070 Ti (12 GB) مع Qwen3 14B Q4_K_M؛ نماذج 24B لا تتسع في 12 GB. نماذج فئة 32B تحتاج 24 GB. CPU: 8+ أنوية. الذاكرة: 16 GB ذاكرة نظام. SSD بسعة 500 GB.' },
-            { q: 'هل لا تزال RTX 3060 12GB تستحق العناء لنماذج LLM المحلية في 2026؟', a: 'RTX 3060 (12 GB) قديمة (بنية 2021). تتعامل مع نماذج 7B-13B عند Q4 لكنها تنتج 40-60 رمز/ثانية. RTX 5070 جديدة أو RTX 5060 Ti 16 GB (مُدرجة من $679 على Amazon US وفق Wccftech، 2026-01-27) تعمل أسرع 2-3×. RTX 3060 تستحق الاحتفاظ بها فقط كـ GPU ثانوية لإعدادات متعددة البطاقات. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
+            { q: 'هل يمكنك تشغيل نموذج بـ 30B معامل على RTX 5080 مقابل Mac mini M5 Pro؟', a: 'RTX 5080 (16 GB VRAM): يحتاج 30B نحو 19 GB عند Q4_K_M، لذا لا يتسع بالكامل ويتطلب تفريغًا جزئيًا إلى CPU (أبطأ بكثير) أو تكميمًا أدنى؛ أما نموذج 24B (~14 GB عند Q4_K_M) فيتسع بسرعة نحو 80-120 رمز/ثانية. Mac mini M5 Pro (48 GB موحدة): يعمل 30B عند Q4_K_M (~19 GB) ضمن نحو 40 GB المتبقية بعد macOS، بسرعة 20-30 رمز/ثانية؛ أما Q8 (28 GB) فيتسع أيضًا لكنه يترك مساحة محدودة للسياق. RTX 5080 أسرع 4-6× لكنها أقل قابلية للحمل؛ Mac موفر للطاقة لكنه أبطأ. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
+            { q: 'ما متطلبات العتاد لتشغيل LLM برمجة محلي في 2026؟', a: 'لأداء برمجة جيد: GPU بسعة 16 GB مثل RTX 4080 أو RTX 5080 مع Devstral Small 2 (24B) أو Mistral Small 3.1 24B عند Q4_K_M (يتسع بالكاد مع هامش سياق ضئيل). الحد الأدنى: RTX 4070 Ti (12 GB) مع Qwen3 14B Q4_K_M؛ نماذج 24B لا تتسع في 12 GB. نماذج فئة 32B تحتاج 24 GB. CPU: 8+ أنوية. الذاكرة: 16 GB ذاكرة نظام. SSD بسعة 500 GB.' },
+            { q: 'هل لا تزال RTX 3060 12GB تستحق العناء لنماذج LLM المحلية في 2026؟', a: 'RTX 3060 (12 GB) قديمة (بنية 2021). تتعامل مع نماذج 7B-13B عند Q4 لكنها تنتج 50–70 رمز/ثانية. RTX 5070 جديدة أو RTX 5060 Ti 16 GB (مُدرجة من ~$840 وفق دليل شراء GPU، 2026-12-11) تعمل أسرع 2-3×. RTX 3060 تستحق الاحتفاظ بها فقط كـ GPU ثانوية لإعدادات متعددة البطاقات. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
             { q: 'كم تحتاج من VRAM لنماذج 7B و14B و32B؟', a: 'نماذج 7-8B: نحو 4.7-5 GB عند Q4_K_M، و5.7 GB عند Q5_K_M، و16 GB عند FP16. نماذج 14B: نحو 9 GB عند Q4_K_M ونحو 28 GB عند FP16. نماذج 30-32B: نحو 19 GB عند Q4_K_M، و22 GB عند Q5_K_M، و64 GB عند FP16. أضف 25-100% فوق الأوزان لـ KV cache بحسب طول السياق. Q4_K_M هو مستوى التكميم الموصى به لمعظم العتاد.' },
             { q: 'ما أفضل تكوين GPU لنشر LLM المؤسسي في 2026؟', a: 'للمؤسسات: 2× RTX 5090 (64 GB إجمالي VRAM) للتكرار وتوزيع الحمل، أو A100 (80 GB) للأنظمة متعددة المستأجرين. سعر RTX 5090 المعلن $1,999 (~$4,500–4,700 في السوق)؛ A100 بسعر $10,000+. التنسيق القائم على Docker (vLLM، Ollama Serve) يمكّن خدمة نماذج متعددة ومعالجة مستخدمين متزامنين.' },
-            { q: 'هل يدعم حاسوب RTX 4070 المحمول تكميم LLM؟', a: 'نعم. تدعم حواسيب RTX 4070 المحمولة (8 GB VRAM) تكميم Q4 وQ5 لنماذج 7-13B، عادةً بسرعة تقارب 50-70 رمز/ثانية (رقم تقريبي وليس قياسًا أجرته PromptQuorum). الحواسيب المحمولة الراقية بـ GPU RTX 4090 المحمول (16 GB) تتعامل مع نماذج حتى 24B. التكميم أساسي لاستدلال الحاسوب المحمول—بدونه، تتسع نماذج 3-7B فقط في 8 GB VRAM.' },
+            { q: 'هل يدعم حاسوب RTX 4070 المحمول تكميم LLM؟', a: 'نعم. تدعم حواسيب RTX 4070 المحمولة (8 GB VRAM) تكميم Q4 وQ5 لنماذج 7-13B، عادةً بسرعة تقارب 50-70 رمز/ثانية (رقم تقريبي وليس قياسًا أجرته PromptQuorum). الحواسيب المحمولة الراقية بـ GPU RTX 4090 المحمول (16 GB) تتعامل مع نماذج حتى 24B. التكميم أساسي لاستدلال الحاسوب المحمول—بدونه، تتسع نماذج ~3B فقط في 8 GB VRAM.' },
             { q: 'ما نموذج LLM المحلي الذي يعمل على RTX 4060 (8 GB) مع ذاكرة نظام 16 GB؟', a: 'تشغّل بطاقة بسعة 8 GB مثل RTX 4060 نماذج 7-8B وما دونها: يتسع Llama 3.1 8B عند Q4_K_M (4.7 GB، نحو 70 tok/sec) وQwen3 8B (نحو 5 GB) مع هامش جيد، بينما Phi-4 Mini 3.8B (2.3 GB) وGemma 3 4B (نحو 3 GB) أخف وأسرع. تجنّب نماذج 13B وما فوقها. أبقِ السياق قصيرًا: سياق 32K يضيف نحو 4 GB من KV cache إلى Llama 3.1 8B وقد يسبب أخطاء نفاد الذاكرة على 8 GB. ومع ذاكرة نظام 16 GB تتولى الـ GPU العمل؛ ولا تحتاج الذاكرة إلا لتغطية نظام التشغيل وأي تراجع إلى CPU. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.' },
             { q: 'ما المواصفات التي ينبغي أن يتوفر عليها حاسوب ذكاء اصطناعي لتشغيل نماذج LLM المحلية دون اتصال بالإنترنت بالكامل؟', a: 'ابدأ بـ VRAM ثم ذاكرة النظام ثم أنوية CPU، بهذا الترتيب، لأنه الترتيب الذي تصبح به عائقًا أمامك. تغطي بطاقة بسعة 16 GB VRAM معظم النماذج التي يريدها الناس فعلًا؛ وعند 24 GB لا تحتاج نماذج فئة 32B إلى تنازلات محرجة. تأتي ذاكرة النظام ثانيًا، و32 GB حد أدنى معقول لحاسوب ذكاء اصطناعي يؤدي مهام أخرى أيضًا. أما أنوية CPU فهي الأقل أهمية للاستدلال، وإن كانت تحدد سرعة تحميل النموذج. والعمل دون اتصال بالكامل مسألة برمجيات لا عتاد: فبعد وضع الأوزان على القرص يمكن لـ Ollama وLM Studio عمومًا العمل مع تعطيل الشبكة (أما تنزيل النماذج وفحص التحديثات فيحتاجان إلى اتصال، وتختلف الإعدادات حسب الإصدار)، ولذلك ينبغي ألا يحتاج هذا التجميع إلى اتصال بالإنترنت للرد على موجه. وتعطي الجداول أعلاه متطلبات النظام الدقيقة لكل حجم نموذج.' },
           ],
@@ -2679,11 +2672,11 @@ schema: {
             '[أجهزة AMD Ryzen AI Max+ Mini PC (2026)](/ar/local-llms/best-amd-mini-pc-local-llm) -- أنظمة مدمجة: ذاكرة موحدة 64–128GB، NPU بقدرة 50 TOPS لنماذج 30–70B.',
             '[شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) -- جداول VRAM لـ Q4_K_M مقابل Q8_0 ومفاضلات الجودة',
             '[كيفية تشغيل نماذج 70B على العتاد الاستهلاكي](/ar/local-llms/70b-models-consumer-hardware) -- إزاحة الطبقات، إعداد ثنائي GPU، وتوقعات الأداء',
-            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- النماذج الأعلى تصنيفًا في كل مستوى حجم مع قياسات MMLU وHumanEval',
+            '[أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms) -- النماذج الأعلى تصنيفًا في كل مستوى حجم',
             '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- جهّز عتادك في 5 دقائق مع المشغّل الموصى به لأي مستوى GPU',
             '[LLM محلي على حاسوب محمول](/ar/local-llms/local-llm-on-laptop) -- إدارة حرارية ونصائح ذاكرة لاستدلال الحاسوب المحمول مقابل التجميعات المكتبية',
             '[نماذج LLM المحلية الصغيرة](/ar/local-llms/small-local-llm-models) -- نماذج دون 4B لأجهزة 4-8 GB VRAM التي لا تزال تنتج مخرجات مفيدة',
-            '[أفضل نماذج LLM المحلية للبرمجة 2026](/ar/local-llms/best-local-llms-for-coding) — مقارنة قياسية بين Qwen3-Coder وDeepSeek',
+            '[أفضل نماذج LLM المحلية للبرمجة 2026](/ar/local-llms/best-local-llms-for-coding) — أي نموذج برمجة تشغّله على أي عتاد',
             '[هندسة الموجهات لنماذج LLM المحلية](/ar/local-llms/prompt-engineering-for-local-models) -- حسّن الموجهات لقيود النماذج المحلية',
             '[موجهات سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) -- حسّن جودة الاستدلال على DeepSeek-R1 وQwen3',
             '[Apple Silicon لنماذج LLM المحلية: الدليل الكامل](/ar/local-llms/apple-silicon-local-llm-guide) -- من M1 إلى M5 Max: الذاكرة الموحدة، Metal GPU، واختيار الإطار حسب مستوى الشريحة.',
@@ -2718,7 +2711,6 @@ schema: {
             'Tom’s Hardware. (2026). تتبّع أسعار GPU. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- الأسعار الحالية في الولايات المتحدة لكل بطاقة مقابل MSRP؛ الأسعار في هذا الدليل أرقام سوق نموذجية، فتحقق من الإعلانات الحالية.',
             'InsiderLLM. (المصدر محدّث في 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- نطاقات أسعار الإعلانات والإعلانات المباعة لـ RTX 3090 وRTX 4090 وRTX 5080 وRTX 5090 مقابل MSRP؛ بيانات متتبّع وليست عروضًا أو اقتباسات. أرقام RTX 3090 المستعملة: [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)، مبيعات مكتملة في الولايات المتحدة، 13–23 نوفمبر 2026.',
             'llama.cpp contributors. لوحة نتائج CUDA، توليد رموز 7B Q4_0. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- سرعات توليد أبلغ عنها المطورون استُخدمت لأرقام RTX 4090 (186.2) وRTX 5090 (290.0) وRTX 5070 Ti (176.9 tok/s)؛ وليست قياسات أجرتها PromptQuorum.',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16 GB مُدرجة من $679 على Amazon US.',
             'Qwen Team. (2026). بطاقة النموذج "Qwen3.6-27B". [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- مصدر نتيجة 77.2% في SWE-bench Verified لنموذج Qwen3.6 27B؛ رقم أعلنه المطوّر وليس قياسًا أجرته PromptQuorum.',
           ],
         },
@@ -2726,7 +2718,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'عتاد ⁨LLM⁩ المحلي: مقارنة بين ⁨GPU⁩ و⁨Mini PC⁩ و⁨Mac⁩',
+        'headline': 'عتاد LLM المحلي: مقارنة بين GPU وMac',
         'description': 'متطلبات VRAM والنظام لنماذج LLM المحلية من 8 GB إلى نماذج 70B، وتوصيات GPU وMac حسب الميزانية، وأسعار السوق الحالية لسلسلة RTX 50.',
         'url': 'https://www.promptquorum.com/ar/local-llms/local-llm-hardware-guide',
         'inLanguage': 'ar',
@@ -2755,7 +2747,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'احسب احتياجات VRAM', 'text': 'استخدم الصيغة: VRAM (GB) = (حجم النموذج × بتات التكميم) ÷ 8. مثال: نموذج 70B بـ 4 بتات = (70 × 4) ÷ 8 = 35 GB؛ ومتوسط Q4_K_M نحو 4.6 بت لكل وزن، لذا خطّط لنحو 40 GB.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'اختر مستوى GPU', 'text': 'طابق احتياج VRAM مع GPU: 8 GB (RTX 4060)، 12 GB (RTX 5070)، 16 GB (RTX 5080)، 24 GB (RTX 4090 أو RTX 3090)، 48 GB+ (GPU خادم أو بطاقتان بسعة 24 GB).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'خطط للتخزين', 'text': 'خصّص 4-5 GB لكل نموذج 7B. لـ 10 نماذج، تحتاج SSD بسعة 1 TB.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'خطط للتخزين', 'text': 'خصّص 4-5 GB لكل نموذج 7B. لـ 10 نماذج أو أكثر خطّط لـ SSD بسعة 2 TB.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'احتسب حمل KV cache الزائد', 'text': 'أضف 25% VRAM لسياق 8K، و100% لسياق 32K. نموذج 7B عند Q4_K_M (4.7 GB أوزان) + سياق 32K (4 GB KV cache) = 8.7 GB إجمالًا.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'تحقق من مصدر الطاقة', 'text': 'راجع قدرة PSU الموصى بها في صفحة مواصفات الشركة المصنّعة لكل بطاقة واترك هامشًا؛ تحتاج البطاقات المتقدمة مثل RTX 4090 وRTX 5090 إلى PSU عالية القدرة.' },
         ],
@@ -2785,7 +2777,7 @@ schema: {
             'name': 'هل أشتري RTX 5090 أم أنتظر RTX 6090؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5090 متوفرة (أوائل 2026). بطاقات RTX 6000 Ada للخوادم متينة أيضًا. ما لم تكن لديك ميزانية غير محدودة، فإن RTX 5090 أو RTX 4090 مستعملة خياران قويان.',
+              'text': 'بطاقة RTX 5090 هي الرائدة الحالية لدى Nvidia للمستهلكين: سعر الجديدة نحو $4,500–4,700 مقابل MSRP قدره $1,999 (InsiderLLM، تحديث 27 نوفمبر 2026). لم تطرح Nvidia بطاقة RTX 6090، فاشترِ حسب النماذج التي تحتاجها الآن. بطاقة RTX 3090 مستعملة ($1,500–1,725) هي خيار 24 GB الأقل تكلفة.',
             },
           },
           {
@@ -2817,7 +2809,7 @@ schema: {
             'name': 'هل يمكنني تشغيل نماذج LLM المحلية على Apple Silicon (M1/M2/M3/M4/M5)؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'نعم. تستخدم Apple Silicon ذاكرة موحدة مشتركة بين CPU وGPU. يشغّل M5 Pro (64 GB، 307 GB/s) نماذج 32B جيدًا. يشغّل M5 Max (128 GB، حتى 614 GB/s) نماذج 70B عند Q4_K_M بسرعة نحو 12-15 tok/sec. على Mac بذاكرة 8 GB، التزم بنماذج 3-4B.',
+              'text': 'نعم. تستخدم Apple Silicon ذاكرة موحدة مشتركة بين CPU وGPU. يشغّل M5 Pro (64 GB، 307 GB/s) نماذج 32B جيدًا. يشغّل M5 Max (128 GB، حتى 614 GB/s) نماذج 70B عند Q4_K_M بسرعة نحو 9-11 tok/sec. على Mac بذاكرة 8 GB، التزم بنماذج 3-4B.',
             },
           },
           {
@@ -2857,7 +2849,7 @@ schema: {
             'name': 'ما أفضل نماذج LLM المحلية لـ 16 GB VRAM في 2026؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB، 55 tok/sec) هو من أفضل الخيارات لـ RTX 5080 / RTX 5070 Ti / RTX 4090 لحاسوب محمول. للبرمجة الوكيلة: Devstral Small 24B Q4_K_M (16 GB، 45 tok/sec). للاستدلال: DeepSeek-R1 14B (15 GB، 40 tok/sec). يُعد Mistral Small 4 الأحدث (مارس 2026) الخليفة ذا النموذج الواحد. لا يتسع Llama 3.3 70B -- يتطلب ~40 GB عند Q4_K_M. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.',
+              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB، 55 tok/sec) هو من أفضل الخيارات لـ RTX 5080 / RTX 5070 Ti / RTX 4090 لحاسوب محمول. للبرمجة الوكيلة: Devstral Small 2 (24B) Q4_K_M (16 GB، 45 tok/sec). للاستدلال: DeepSeek-R1 14B (15 GB، 40 tok/sec). يُعد Mistral Small 4 الأحدث (مارس 2026) الخليفة ذا النموذج الواحد. لا يتسع Llama 3.3 70B -- يتطلب ~40 GB عند Q4_K_M. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.',
             },
           },
           {
@@ -2865,7 +2857,7 @@ schema: {
             'name': 'هل يمكن لـ RTX 4090 واحدة تشغيل نموذج 70B بجودة جيدة؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'لا -- ليس بجودة Q4_K_M. يتطلب Llama 3.3 70B عند Q4_K_M ~39 GB VRAM. تملك RTX 4090 سعة 24 GB. يمكنك تشغيله عند Q2_K (~24 GB) لكن الجودة تنخفض بشكل ملحوظ. خيارات أفضل: Qwen 3.6 27B Q4_K_M (~16 GB، 77.2% SWE-bench Verified (وفق المطوّر)، برمجة كثيفة قوية) أو DeepSeek-R1 32B Q4_K_M (~19 GB، استدلال قوي).',
+              'text': 'لا -- ليس بجودة Q4_K_M. يتطلب Llama 3.3 70B عند Q4_K_M ~39 GB VRAM. تملك RTX 4090 سعة 24 GB. يمكنك تشغيله عند Q2_K (~26 GB) لكن الجودة تنخفض بشكل ملحوظ. خيارات أفضل: Qwen 3.6 27B Q4_K_M (~16 GB، 77.2% SWE-bench Verified (وفق المطوّر)، برمجة كثيفة قوية) أو DeepSeek-R1 32B Q4_K_M (~19 GB، استدلال قوي).',
             },
           },
           {
@@ -2902,10 +2894,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'هل يمكنك تشغيل نموذج بـ 30B معامل على RTX 5080 مقابل Mac Mini M4 Pro؟',
+            'name': 'هل يمكنك تشغيل نموذج بـ 30B معامل على RTX 5080 مقابل Mac mini M5 Pro؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080 (16 GB VRAM): يحتاج 30B نحو 19 GB عند Q4_K_M، لذا لا يتسع بالكامل ويتطلب تفريغًا جزئيًا إلى CPU (أبطأ بكثير) أو تكميمًا أدنى؛ أما نموذج 24B (~14 GB عند Q4_K_M) فيتسع بسرعة نحو 80-120 رمز/ثانية. Mac Mini M4 Pro (48 GB موحدة): يعمل 30B عند Q4_K_M (~19 GB) ضمن نحو 40 GB المتبقية بعد macOS، بسرعة 20-30 رمز/ثانية؛ أما Q8 (28 GB) فيتسع أيضًا لكنه يترك مساحة محدودة للسياق. RTX 5080 أسرع 4-6× لكنها أقل قابلية للحمل؛ Mac موفر للطاقة لكنه أبطأ. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.',
+              'text': 'RTX 5080 (16 GB VRAM): يحتاج 30B نحو 19 GB عند Q4_K_M، لذا لا يتسع بالكامل ويتطلب تفريغًا جزئيًا إلى CPU (أبطأ بكثير) أو تكميمًا أدنى؛ أما نموذج 24B (~14 GB عند Q4_K_M) فيتسع بسرعة نحو 80-120 رمز/ثانية. Mac mini M5 Pro (48 GB موحدة): يعمل 30B عند Q4_K_M (~19 GB) ضمن نحو 40 GB المتبقية بعد macOS، بسرعة 20-30 رمز/ثانية؛ أما Q8 (28 GB) فيتسع أيضًا لكنه يترك مساحة محدودة للسياق. RTX 5080 أسرع 4-6× لكنها أقل قابلية للحمل؛ Mac موفر للطاقة لكنه أبطأ. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.',
             },
           },
           {
@@ -2913,7 +2905,7 @@ schema: {
             'name': 'ما متطلبات العتاد لتشغيل LLM برمجة محلي في 2026؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'لأداء برمجة جيد: GPU بسعة 16 GB مثل RTX 4080 أو RTX 5080 مع Devstral Small 24B أو Mistral Small 3.1 24B عند Q4_K_M (يتسع بالكاد مع هامش سياق ضئيل). الحد الأدنى: RTX 4070 Ti (12 GB) مع Qwen3 14B Q4_K_M؛ نماذج 24B لا تتسع في 12 GB. نماذج فئة 32B تحتاج 24 GB. CPU: 8+ أنوية. الذاكرة: 16 GB ذاكرة نظام. SSD بسعة 500 GB.',
+              'text': 'لأداء برمجة جيد: GPU بسعة 16 GB مثل RTX 4080 أو RTX 5080 مع Devstral Small 2 (24B) أو Mistral Small 3.1 24B عند Q4_K_M (يتسع بالكاد مع هامش سياق ضئيل). الحد الأدنى: RTX 4070 Ti (12 GB) مع Qwen3 14B Q4_K_M؛ نماذج 24B لا تتسع في 12 GB. نماذج فئة 32B تحتاج 24 GB. CPU: 8+ أنوية. الذاكرة: 16 GB ذاكرة نظام. SSD بسعة 500 GB.',
             },
           },
           {
@@ -2921,7 +2913,7 @@ schema: {
             'name': 'هل لا تزال RTX 3060 12GB تستحق العناء لنماذج LLM المحلية في 2026؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 3060 (12 GB) قديمة (بنية 2021). تتعامل مع نماذج 7B-13B عند Q4 لكنها تنتج 40-60 رمز/ثانية. RTX 5070 جديدة أو RTX 5060 Ti 16 GB (مُدرجة من $679 على Amazon US وفق Wccftech، 2026-01-27) تعمل أسرع 2-3×. RTX 3060 تستحق الاحتفاظ بها فقط كـ GPU ثانوية لإعدادات متعددة البطاقات. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.',
+              'text': 'RTX 3060 (12 GB) قديمة (بنية 2021). تتعامل مع نماذج 7B-13B عند Q4 لكنها تنتج 50–70 رمز/ثانية. RTX 5070 جديدة أو RTX 5060 Ti 16 GB (مُدرجة من ~$840 وفق دليل شراء GPU، 2026-12-11) تعمل أسرع 2-3×. RTX 3060 تستحق الاحتفاظ بها فقط كـ GPU ثانوية لإعدادات متعددة البطاقات. السرعات أرقام تقريبية تختلف باختلاف الإعداد وليست قياسات أجرتها PromptQuorum.',
             },
           },
           {
@@ -2945,7 +2937,7 @@ schema: {
             'name': 'هل يدعم حاسوب RTX 4070 المحمول تكميم LLM؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'نعم. تدعم حواسيب RTX 4070 المحمولة (8 GB VRAM) تكميم Q4 وQ5 لنماذج 7-13B، عادةً بسرعة تقارب 50-70 رمز/ثانية (رقم تقريبي وليس قياسًا أجرته PromptQuorum). الحواسيب المحمولة الراقية بـ GPU RTX 4090 المحمول (16 GB) تتعامل مع نماذج حتى 24B. التكميم أساسي لاستدلال الحاسوب المحمول—بدونه، تتسع نماذج 3-7B فقط في 8 GB VRAM.',
+              'text': 'نعم. تدعم حواسيب RTX 4070 المحمولة (8 GB VRAM) تكميم Q4 وQ5 لنماذج 7-13B، عادةً بسرعة تقارب 50-70 رمز/ثانية (رقم تقريبي وليس قياسًا أجرته PromptQuorum). الحواسيب المحمولة الراقية بـ GPU RTX 4090 المحمول (16 GB) تتعامل مع نماذج حتى 24B. التكميم أساسي لاستدلال الحاسوب المحمول—بدونه، تتسع نماذج ~3B فقط في 8 GB VRAM.',
             },
           },
           {
@@ -2972,12 +2964,12 @@ schema: {
         'name': 'مستويات عتاد GPU لنماذج LLM المحلية',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'اقتصادية ($679+)', 'description': 'RTX 5060 Ti بسعة 16 GB VRAM. تشغّل نماذج 7-13B بسرعة ~60 رمز/ثانية.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'اقتصادية (~$840)', 'description': 'RTX 5060 Ti بسعة 16 GB VRAM. تشغّل نماذج 7-13B بسرعة ~60 رمز/ثانية.' },
           { '@type': 'ListItem', 'position': 2, 'name': 'سائد (~$880)', 'description': 'RTX 5070 بسعة 12 GB VRAM. تشغّل نماذج 7-14B بسرعة ~90 رمز/ثانية. سعر مقابل أداء قوي.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'متوسط (~$979)', 'description': 'RTX 5070 Ti بسعة 16 GB VRAM. تشغّل نماذج 14-24B بسرعة ~110 رمز/ثانية. أداء متين.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'عالٍ (~$1,200–1,600)', 'description': 'RTX 5080 بسعة 16 GB VRAM. تشغّل نماذج 14-24B بسرعة ~130 رمز/ثانية. موصى به.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'الأعلى (~$4,500–4,700 في السوق)', 'description': 'RTX 5090 بسعة 32 GB VRAM. تشغّل 70B عند Q4_K_M بإزاحة خفيفة. 290.0 tok/s على نموذج 7B Q4_0. نقص الذاكرة المتفاقم يبقي الأسعار فوق MSRP البالغ $1,999 بكثير.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'خادم ($7,000+)', 'description': 'RTX 6000 Ada / A100 بسعة 48-80 GB VRAM. متعدد المستخدمين، تشغيل 24/7. من فئة المؤسسات.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'الأعلى (~$4,500–4,700 في السوق)', 'description': 'RTX 5090 بسعة 32 GB VRAM. تشغّل 70B عند Q4_K_M بإزاحة جزئية إلى المعالج. 290.0 tok/s على نموذج 7B Q4_0. نقص الذاكرة المتفاقم يبقي الأسعار فوق MSRP البالغ $1,999 بكثير.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'خادم ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 بسعة 80-96 GB VRAM. متعدد المستخدمين، تشغيل 24/7. من فئة المؤسسات.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'ذكاء اصطناعي مكتبي ($6,950)', 'description': 'NVIDIA DGX Spark بذاكرة موحدة 128 GB. يحمل نماذج MoE كبيرة؛ يعمل 70B الكثيف بسرعة ~3 رمز/ثانية فقط بسبب عرض نطاق ~273 GB/s.' },
         ],
       },
@@ -2990,8 +2982,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Local LLM Hardware Guide', 'item': 'https://www.promptquorum.com/ar/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'تغطي شرائح العرض أدناه: مستويات GPU VRAM لـ 12/16/24 GB، أفضل النماذج لكل مستوى مع استخدام VRAM وأرقام سرعة تقريبية، الاستدلال على CPU فقط بذاكرة 16 GB، وعلامات سرعة llama.cpp لـ RTX 4070 Ti. نزّل ملف PDF كبطاقة مرجعية لدليل عتاد LLM المحلي 2026.',
     },
     pt: {
       designSkin: 'hub',
@@ -3017,7 +3007,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: 'Hardware para LLM Local: GPU vs Mini PC vs Mac Comparados',
+      title: 'Hardware para LLM Local: GPU vs Mac Comparados',
       seoTitle: 'Hardware para LLM local: limites de VRAM por modelo',
       intro: 'Rodar um LLM local significa combinar o modelo com a VRAM da sua GPU. Um modelo 7B precisa de cerca de 4-5 GB de VRAM em Q4_K_M (regra prática padrão: aproximadamente 0,6 GB por bilhão de parâmetros em 4 bits) ou 8-9 GB em Q8, um modelo 14B precisa de ~9 GB em Q4_K_M, e a maioria dos modelos 70B precisa de ~40 GB -- mais do que uma única RTX 4090 (24 GB) comporta. Este guia traz o requisito exato de hardware por tamanho de modelo, depois o melhor modelo para as faixas de 8 GB, 12 GB, 16 GB e 24 GB de VRAM, o que realmente é preciso para rodar 70B (e o muito maior GLM-5.3) localmente, inferência apenas em CPU com 16 GB de RAM do sistema, opções de MacBook com 8 GB, e os preços atuais de GPU após a escassez de memória deste ano.',
       metaDescription: 'Limites de hardware de um LLM local: 8 GB rodam 7B, 12 GB 14B, 16 GB 24B, 24 GB 32B e o 70B pede ~40 GB. Tabela por tamanho e limites de 12, 16 e 24 GB.',
@@ -3043,7 +3033,7 @@ schema: {
       quickAnswerTop: {
         pt: {
           question: 'Que hardware eu preciso para rodar um LLM local em 2026?',
-          answer: 'Para rodar um LLM local em 2026 você precisa, no mínimo, de uma GPU com 8 GB de VRAM (NVIDIA RTX 5060 Ti (variante de 8 GB) ou Apple M2) para modelos 7B, 12 GB para modelos 14B, 16 GB para modelos 24B, 24 GB para modelos 32B, e 40 GB+ para modelos 70B. Regra prática para quantização de 4 bits: VRAM em GB ≈ parâmetros em bilhões × 0,6 — um modelo 7B precisa de cerca de 4-5 GB. O Apple Silicon (M3/M4/M5) é uma opção de bom custo-benefício para muitos usuários, pois a memória unificada permite que a GPU use a maior parte da RAM do sistema. Modelos MoE de fronteira e pesos abertos como o GLM-5.3 (~750B no total) são a exceção — precisam de bem mais de 128 GB mesmo em quantização agressiva de 2 bits, além de qualquer GPU de consumo única ou da DGX Spark de 128 GB.',
+          answer: 'Para rodar um LLM local em 2026 você precisa, no mínimo, de uma GPU com 8 GB de VRAM (NVIDIA RTX 5060 Ti (variante de 8 GB) ou um Mac Apple Silicon com 16 GB) para modelos 7B, 12 GB para modelos 14B, 16 GB para modelos 24B, 24 GB para modelos 32B, e 40 GB+ para modelos 70B. Regra prática para quantização de 4 bits: VRAM em GB ≈ parâmetros em bilhões × 0,6 — um modelo 7B precisa de cerca de 4-5 GB. O Apple Silicon (M3/M4/M5) é uma opção de bom custo-benefício para muitos usuários, pois a memória unificada permite que a GPU use a maior parte da RAM do sistema. Modelos MoE de fronteira e pesos abertos como o GLM-5.3 (~750B no total) são a exceção — precisam de bem mais de 128 GB mesmo em quantização agressiva de 2 bits, além de qualquer GPU de consumo única ou da DGX Spark de 128 GB.',
           bullets: [
             'Modelos 7B (Mistral, Phi-4 Mini): 4-5 GB de VRAM em Q4_K_M (placa de 8 GB recomendada) — RTX 5060 Ti (variante de 8 GB), RTX 4060, Mac M2',
             'Modelos 14B (Qwen3 14B): 12 GB de VRAM — RTX 5070, RTX 4070 Ti, Mac M3 Pro',
@@ -3095,14 +3085,14 @@ schema: {
             '**Regra prática 7B em Q4**: um modelo 7B em quantização Q4_K_M precisa de cerca de 4-5 GB de VRAM (ou RAM do sistema para inferência por CPU) — aproximadamente 0,6 GB por bilhão de parâmetros em 4 bits.',
             '**Cálculo de VRAM**: VRAM (GB) ≈ parâmetros em bilhões × bits por peso ÷ 8. Exemplo: 70B a 4 bits = 70 × 4 ÷ 8 = 35 GB; arquivos Q4_K_M reais têm em média cerca de 4,6 bits por peso, então planeje ~40 GB.',
             '**12 GB de VRAM (RTX 4070 Ti)**: Melhor modelo: Llama 3.1 8B Q8 (~9 GB, 80 tok/sec). Também: Qwen3 8B (~8 GB, melhor em multilíngue + codificação). Nota: o Llama 4 Scout (17B ativos / 109B total MoE) precisa de ~55 GB em Q4 e NÃO cabe em 12 GB.',
-            '**16 GB de VRAM (RTX 5080 / RTX 5070 Ti)**: Melhor modelo: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/sec). Também: Devstral Small 24B Q4_K_M para codificação agêntica. O Mistral Small 4 (março de 2026) é o sucessor mais novo de modelo único que integra raciocínio, visão e codificação.',
+            '**16 GB de VRAM (RTX 5080 / RTX 5070 Ti)**: Melhor modelo: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/sec). Também: Devstral Small 2 (24B) Q4_K_M para codificação agêntica. O Mistral Small 4 (março de 2026) é o sucessor mais novo de modelo único que integra raciocínio, visão e codificação.',
             '**24 GB de VRAM (RTX 4090 / RTX 3090)**: A maioria dos modelos 70B em Q4_K_M (~40 GB) NÃO cabe. Melhor opção: Qwen3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (informado pelo desenvolvedor), bom codificador denso) ou DeepSeek-R1 32B Q4_K_M (~19 GB, 60 tok/sec).',
-            '**Apenas CPU (16 GB de RAM do sistema)**: Llama 3.2 3B Q8 (20 tok/sec) ou Phi-4 Mini Q4_K_M (25 tok/sec). Uma RTX 4060 de 8 GB ou uma RTX 5060 Ti de 16 GB (listada a partir de $679 na Amazon EUA, segundo a [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) é 5-10× mais rápida.',
+            '**Apenas CPU (16 GB de RAM do sistema)**: Llama 3.2 3B Q8 (20 tok/sec) ou Phi-4 Mini Q4_K_M (25 tok/sec). Uma RTX 4060 de 8 GB ou uma RTX 5060 Ti de 16 GB (listada a partir de ~$840, segundo a [guia de compra de GPU](/pt/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) é 5-10× mais rápida.',
             '**MacBook com 8 GB de RAM**: rode apenas modelos 3-4B — Phi-4 Mini, Llama 3.2 3B ou Gemma 3 4B em Q4_K_M via llama.cpp/Ollama (Metal). o próprio macOS precisa de pelo menos 8 GB, então até esses deixam quase nenhuma folga e o 7B não cabe; 16 GB (cerca de 8 GB livres depois do macOS) é o mínimo prático no Mac.',
-            '**Apple M5 Max (128 GB unificada)**: roda modelos 70B em Q4_K_M confortavelmente (~12-15 tok/sec) em um laptop ou Mac Studio — junto com o Mac Studio e os sistemas AMD Strix Halo de 128 GB que também comportam um modelo 70B. Nenhum deles comporta o GLM-5.3 (precisa de bem mais de 128 GB mesmo em 2 bits).',
-            '**Preços atuais**: a escassez de GDDR7 piorou, não melhorou — o [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fonte atualizada em 2026-10-15) lista a RTX 5090 nova em torno de $4.500–4.700 contra um MSRP de $1.999, e a RTX 4090 com vendas de usados listadas a $2.575–3.010 (mediana $2.860); são dados de anúncios, não ofertas. Compradores com orçamento apertado também devem considerar a RX 9070 XT da AMD (16 GB GDDR6, ~$690–740) — a GDDR6 escapou da maior parte da escassez, o que a deixa listada abaixo da RTX 5070 Ti com VRAM similar. Compre de anúncios em estoque; verifique os preços ao vivo antes da compra.',
+            '**Apple M5 Max (128 GB unificada)**: roda modelos 70B em Q4_K_M confortavelmente (~9-11 tok/sec) em um laptop ou Mac Studio — junto com o Mac Studio e os sistemas AMD Strix Halo de 128 GB que também comportam um modelo 70B. Nenhum deles comporta o GLM-5.3 (precisa de bem mais de 128 GB mesmo em 2 bits).',
+            '**Preços atuais**: a escassez de GDDR7 piorou, não melhorou — o [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fonte atualizada em 2026-10-15) lista a RTX 5090 nova em torno de $4.500–4.700 contra um MSRP de $1.999, e a RTX 4090 com vendas de usados listadas a $2.575–3.010 (mediana $2.860); são dados de anúncios, não ofertas. Compradores com orçamento apertado também devem considerar a RX 9070 XT da AMD (16 GB GDDR6, ~$820–930) — a GDDR6 escapou da maior parte da escassez, o que a deixa listada abaixo da RTX 5070 Ti com VRAM similar. Compre de anúncios em estoque; verifique os preços ao vivo antes da compra.',
             '**Dica de velocidade do llama.cpp**: Sempre defina `--n-gpu-layers 99`. Só isso pode dobrar aproximadamente a velocidade em uma RTX 4070 Ti (de ~40 para ~85 tok/sec; valor aproximado, não é uma medição da PromptQuorum).',
-            '**Referência rápida:** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = bem mais de 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | Apenas CPU 16 GB = 12-28 tok/s (As velocidades são aproximadas e não são medições da PromptQuorum; o valor 186.2 é informado por desenvolvedores.)',
+            '**Referência rápida:** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = bem mais de 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | Apenas CPU 16 GB = 12-28 tok/s (As velocidades são aproximadas e não são medições da PromptQuorum; o valor 186.2 é informado por desenvolvedores.)',
           ],
         },
         requirements: {
@@ -3131,7 +3121,7 @@ schema: {
           title: 'Limites de hardware dos modelos de IA locais',
           content: [
             '**O limite de hardware de um modelo de IA local é a memória, não o poder de processamento: os pesos do modelo e o cache de contexto precisam caber na VRAM da GPU (ou na memória unificada de um Mac), e o que sobra roda na CPU e na RAM do sistema, normalmente 5-10× mais devagar.** Quatro limites decidem o que dá para rodar: capacidade de VRAM, largura de banda da memória, tamanho do contexto e, sem GPU, a RAM do sistema.',
-            'A tabela mostra a memória mínima por tamanho de modelo em Q4_K_M, com os números deste guia. A VRAM cobre só os pesos; some 25-100% para o cache KV conforme o tamanho do contexto. A coluna só CPU é uma estimativa: tamanho do arquivo do modelo mais cerca de 4 GB para o sistema operacional. Para os limites de qualidade, velocidade e dados em tempo real frente a modelos na nuvem, veja [LLM local vs API na nuvem: trade-offs](/pt/local-llms/local-llm-limitations); para mais tabelas por tamanho, veja [quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm).',
+            'A tabela mostra a memória mínima por tamanho de modelo em Q4_K_M, com os números deste guia. A VRAM cobre só os pesos; some 25-100% para o cache KV conforme o tamanho do contexto. A coluna só CPU é uma estimativa: tamanho do arquivo do modelo mais cerca de 4 GB para o sistema operacional. Para os limites de qualidade, velocidade e dados em tempo real frente a modelos na nuvem, veja [LLM local vs API na nuvem: trade-offs](/pt/local-llms/local-llms-vs-cloud-apis); para mais tabelas por tamanho, veja [quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm).',
           ],
           columns: ['Tamanho do modelo', 'VRAM mín. (Q4_K_M)', 'RAM só CPU (estim.)', 'Se você tiver menos'],
           rows: [
@@ -3170,7 +3160,7 @@ schema: {
           items: [
             '**12 GB (RTX 5070, RTX 3060 12 GB):** roda 7-8B em Q8_0 ou 14B em Q4_K_M; 24B ou maior não cabe. O 14B deixa só uns 3 GB para o contexto. Detalhes: [melhores modelos para 12 GB de VRAM](#models-12gb).',
             '**16 GB (RTX 5070 Ti, RTX 5080, RX 9070 XT):** roda 24B em Q4_K_M (~14 GB) com pouca folga de contexto, ou 14B em Q8_0; a partir de 30B é preciso offload na CPU. Detalhes: [melhores modelos para 16 GB de VRAM](#models-16gb).',
-            '**24 GB (RTX 4090 usada, RTX 3090):** roda 27-32B em Q4_K_M ou Q5_K_M; o 70B só em Q2_K. Detalhes: [quais modelos de 70B cabem em 24 GB](#models-24gb).',
+            '**24 GB (RTX 4090 usada, RTX 3090):** roda 27-32B em Q4_K_M ou Q5_K_M; o 70B só em Q2_K (cerca de 26 GB) com offload parcial para a CPU. Detalhes: [quais modelos de 70B cabem em 24 GB](#models-24gb).',
           ],
         },
         bestGPUs: {
@@ -3218,28 +3208,28 @@ schema: {
             '**A escolha disponível em estoque para LLMs locais é a NVIDIA RTX série 50 (Blackwell): 5060 Ti, 5070, 5070 Ti, 5080, 5090.** Placas RTX série 40 (4060, 4070 Ti, 4090) ainda aparecem no mercado de usados; as vendas listadas da RTX 4090 usada vão de $2.575 a 3.010 segundo o [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fonte atualizada em 2026-10-15). A escassez de GDDR7/memória mantém as placas da série 50 acima do MSRP, então trate cada valor abaixo como um valor de anúncio, não como uma oferta, e verifique os anúncios ao vivo antes de comprar. Recomendações por caso de uso:',
           ],
           items: [
-            '**Para Modelos 7B (Mistral, Phi-4, Llama 3.1) — Econômica:** RTX 5060 Ti 16 GB (listada a partir de $679 na Amazon EUA, segundo a [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) ou uma RTX 4060 de 8 GB. Roda qualquer modelo 7B em Q4_K_M (~4-5 GB). Velocidade: 50–70 tok/sec. Faixa: Entusiastas econômicos.',
-            '**Para Modelos 14B (Qwen3 14B, DeepSeek-R1) — Mainstream:** RTX 5070 (12 GB, ~$880). Uma opção sólida de custo-benefício entre as placas novas. O Qwen3 14B Q4_K_M roda bem com folga. Velocidade: 85–110 tok/sec. Faixa: Mainstream.',
-            '**Para Modelos 24B (Mistral Small, Devstral) — Intermediária:** RTX 5070 Ti (16 GB, ~$979) ou RTX 5080 (16 GB, ~$1,200–1,600). Roda Mistral Small 3.1 24B e Devstral Small 24B Q4_K_M. Velocidade: 110–150 tok/sec. Faixa: Desenvolvedores profissionais. Alternativa econômica: AMD RX 9070 XT (16 GB GDDR6, ~$690–740) — a GDDR6 escapou em grande parte da escassez, então ela aparece listada abaixo da RTX 5070 Ti com VRAM similar, embora o suporte de ferramentas do ROCm para LLM local seja mais limitado que o do CUDA na última atualização (consulte a [documentação do ROCm](https://rocm.docs.amd.com)).',
-            '**Para Modelos 70B (Llama 3.3) — Topo de Linha:** RTX 5090 (32 GB, MSRP de $1.999 mas em torno de $4.500–4.700 nova segundo o [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fonte atualizada em 2026-10-15) comporta 70B em Q4_K_M com leve offload de CPU. Uma RTX 4090 usada (24 GB, vendas de usados listadas a $2.575–3.010) roda 70B apenas em Q2_K. Para Q4_K_M completo, use RTX 5090 dupla. Velocidade: 290.0 tok/s com um modelo 7B Q4_0 (RTX 5090, valor informado por desenvolvedores, [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Faixa: Pesquisa + produção.',
+            '**Para Modelos 7B (Mistral, Phi-4, Llama 3.1) — Econômica:** RTX 5060 Ti 16 GB (listada a partir de ~$840, segundo a [guia de compra de GPU](/pt/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) ou uma RTX 4060 de 8 GB. Roda qualquer modelo 7B em Q4_K_M (~4-5 GB). Velocidade: 50–70 tok/sec. Faixa: Entusiastas econômicos.',
+            '**Para Modelos 14B (Qwen3 14B, DeepSeek-R1) — Mainstream:** RTX 5070 (12 GB, ~$880). Uma opção sólida de custo-benefício entre as placas novas. O Qwen3 14B Q4_K_M roda bem com folga. Velocidade: ~80 tok/sec. Faixa: Mainstream.',
+            '**Para Modelos 24B (Mistral Small, Devstral) — Intermediária:** RTX 5070 Ti (16 GB, ~$979) ou RTX 5080 (16 GB, ~$1,200–1,600). Roda Mistral Small 3.1 24B e Devstral Small 2 (24B) Q4_K_M. Velocidade: 55 tok/sec. Faixa: Desenvolvedores profissionais. Alternativa econômica: AMD RX 9070 XT (16 GB GDDR6, ~$820–930) — a GDDR6 escapou em grande parte da escassez, então ela aparece listada abaixo da RTX 5070 Ti com VRAM similar, embora o suporte de ferramentas do ROCm para LLM local seja mais limitado que o do CUDA na última atualização (consulte a [documentação do ROCm](https://rocm.docs.amd.com)).',
+            '**Para Modelos 70B (Llama 3.3) — Topo de Linha:** RTX 5090 (32 GB, MSRP de $1.999 mas em torno de $4.500–4.700 nova segundo o [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fonte atualizada em 2026-10-15) roda 70B em Q4_K_M apenas com cerca de 8 GB ou mais em offload para a CPU, bem mais lento. Uma RTX 4090 usada (24 GB, vendas de usados listadas a $2.575–3.010) roda 70B apenas em Q2_K (cerca de 26 GB), com offload parcial para a CPU. Para Q4_K_M completo, use RTX 5090 dupla. Velocidade: 290.0 tok/s com um modelo 7B Q4_0 (RTX 5090, valor informado por desenvolvedores, [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Faixa: Pesquisa + produção.',
             '**Para GLM-5.3 (~750B MoE) — Extrema:** nenhuma GPU de consumo única é suficiente. O GGUF dinâmico de 2 bits ainda precisa de bem mais de 128 GB combinados de VRAM/RAM. Caminhos locais realistas: uma configuração com 4× RTX 3090/4090 e 192 GB+ de RAM do sistema, ou um Mac Studio de 512 GB (M5 Ultra), ambos via offload híbrido CPU/GPU, em velocidades lentas não verificadas pela PromptQuorum.',
             '**Uma opção sólida de custo-benefício em 2026:** uma única RTX 5070 Ti ou 5080 (16 GB) é o ponto ideal — roda modelos de até 24B em Q4_K_M sem o sobrepreço de rua que hoje afeta a RTX 5090. Modelos de 27-32B precisam de offload para a CPU ou de uma placa de 24 GB.',
-            '**Para Usuários Apple:** o Mac M5 Max (até 128 GB de memória unificada, a partir de $2.499) roda 70B em Q4_K_M a ~12-15 tok/sec — mais lento que um desktop com múltiplas GPUs, mas silencioso, eficiente em energia e portátil.',
+            '**Para Usuários Apple:** um Mac Studio M5 Max com 128 GB de memória unificada ($5.099) roda 70B em Q4_K_M a ~9-11 tok/sec — mais lento que um desktop com várias GPUs, mas silencioso e eficiente.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Melhor Para': 'modelos 7-13B', 'Preço': '$679+', 'Velocidade': '50–70 tok/s', 'Faixa': 'Econômica' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'Melhor Para': 'modelos 14B', 'Preço': '~$880', 'Velocidade': '85–110 tok/s', 'Faixa': 'Mainstream' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'Melhor Para': 'modelos até 24B', 'Preço': '~$690–740', 'Velocidade': '90–130 tok/s', 'Faixa': 'Alternativa econômica' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Melhor Para': 'modelos até 24B', 'Preço': '~$979–1,600', 'Velocidade': '110–150 tok/s', 'Faixa': 'Profissional' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Melhor Para': 'modelos 7-13B', 'Preço': '~$840', 'Velocidade': '50–70 tok/s', 'Faixa': 'Econômica' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'Melhor Para': 'modelos 14B', 'Preço': '~$880', 'Velocidade': '~80 tok/s', 'Faixa': 'Mainstream' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'Melhor Para': 'modelos até 24B', 'Preço': '~$820–930', 'Velocidade': '90–130 tok/s', 'Faixa': 'Alternativa econômica' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Melhor Para': 'modelos até 24B', 'Preço': '~$979–1,600', 'Velocidade': '~55 tok/s', 'Faixa': 'Profissional' },
             { 'GPU': 'RTX 4090 (24 GB, usada)', 'Melhor Para': '32B, 70B (Q2)', 'Preço': '~$2,575–3,010', 'Velocidade': '186.2 tok/s (7B Q4_0)', 'Faixa': 'Usada' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'Melhor Para': '70B (Q4, leve offload)', 'Preço': '~$2,000 MSRP (~$4,500–4,700 de rua)', 'Velocidade': '290.0 tok/s (7B Q4_0)', 'Faixa': 'Topo de linha' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'Melhor Para': '70B (Q4, offload parcial)', 'Preço': '~$2,000 MSRP (~$4,500–4,700 de rua)', 'Velocidade': '290.0 tok/s (7B Q4_0)', 'Faixa': 'Topo de linha' },
             { 'GPU': 'RTX 5090 dupla', 'Melhor Para': '70B (Q4) completo', 'Preço': '~$9,000–9,400 (2×)', 'Velocidade': 'não avaliada aqui', 'Faixa': 'Empresarial' },
-            { 'GPU': 'Mac M5 Max 128GB', 'Melhor Para': '70B (Q4)', 'Preço': 'a partir de $2,499 (config. base)', 'Velocidade': '~12–15 tok/s (70B)', 'Faixa': 'Laptop pro' },
+            { 'GPU': 'Mac M5 Max 128GB', 'Melhor Para': '70B (Q4)', 'Preço': '$5,099 (Mac Studio)', 'Velocidade': '~9–11 tok/s (70B)', 'Faixa': 'Laptop pro' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', 'Melhor Para': 'GLM-5.3 (2-bit)', 'Preço': '~$6,000–12,040 (GPUs)', 'Velocidade': 'lenta (não verificada)', 'Faixa': 'MoE extrema' },
           ],
           columns: ['GPU', 'Melhor Para', 'Preço', 'Velocidade', 'Faixa'],
           callouts: [
-            { type: 'warning', text: 'Os preços de GPU são voláteis. O [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fonte atualizada em 2026-10-15) lista a RTX 5090 nova em torno de $4.500–4.700 contra um MSRP de $1.999 (vendas de usados listadas a $5.900–6.350), a RTX 5080 a $1.200–1.600 contra um MSRP de $999 e a RTX 4090 com vendas de usados listadas a $2.575–3.010; a RTX 5060 Ti de 16 GB aparece a partir de $679 na Amazon EUA ([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27). São dados de anúncios, não ofertas nem cotações. Os preços da RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada e A100 são valores de anúncios típicos que não foram rastreados novamente aqui, então sempre verifique os anúncios atuais antes de comprar. Os preços estão em USD; os preços no Brasil podem variar bastante devido a impostos de importação. Os valores de tok/s da RTX 4090 (186.2), RTX 5090 (290.0) e RTX 5070 Ti (176.9) são velocidades de geração 7B Q4_0 informadas por desenvolvedores no [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). A RX 9070 XT da AMD, baseada em GDDR6, é uma exceção notável: ela escapou em grande parte do salto de preços. O futuro da RTX 5070 Ti é incerto: fabricantes de placas teriam dito ao Hardware Unboxed em janeiro de 2026 que a NVIDIA planeja descontinuá-la ([heise, 15 de janeiro de 2026](https://heise.de/-11142989)); verifique o estoque antes de planejar uma montagem em torno dela. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum. Nos EUA, as vendas concluídas de RTX 3090 usadas ficaram em $1.500–1.725 (mediana $1.650; 225 vendas concluídas no eBay dos EUA, 13–23 de novembro de 2026, [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Assim, a faixa de 4× RTX 3090/4090 na tabela vai de quatro RTX 3090 usadas a $1.500 cada até quatro RTX 4090 usadas a $3.010 cada, só as GPUs. Todos os números da InsiderLLM são preços do mercado dos EUA.' },
+            { type: 'warning', text: 'Os preços de GPU são voláteis. O [rastreador de preços da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (fonte atualizada em 2026-10-15) lista a RTX 5090 nova em torno de $4.500–4.700 contra um MSRP de $1.999 (vendas de usados listadas a $5.900–6.350), a RTX 5080 a $1.200–1.600 contra um MSRP de $999 e a RTX 4090 com vendas de usados listadas a $2.575–3.010; a RTX 5060 Ti de 16 GB aparece a partir de ~$840 ([guia de compra de GPU](/pt/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). São dados de anúncios, não ofertas nem cotações. Os preços da RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada e A100 são valores de anúncios típicos que não foram rastreados novamente aqui, então sempre verifique os anúncios atuais antes de comprar. Os preços estão em USD; os preços no Brasil podem variar bastante devido a impostos de importação. Os valores de tok/s da RTX 4090 (186.2), RTX 5090 (290.0) e RTX 5070 Ti (176.9) são velocidades de geração 7B Q4_0 informadas por desenvolvedores no [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). A RX 9070 XT da AMD, baseada em GDDR6, é uma exceção notável: ela escapou em grande parte do salto de preços. O futuro da RTX 5070 Ti é incerto: fabricantes de placas teriam dito ao Hardware Unboxed em janeiro de 2026 que a NVIDIA planeja descontinuá-la ([heise, 15 de janeiro de 2026](https://heise.de/-11142989)); verifique o estoque antes de planejar uma montagem em torno dela. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum. Nos EUA, as vendas concluídas de RTX 3090 usadas ficaram em $1.500–1.725 (mediana $1.650; 225 vendas concluídas no eBay dos EUA, 13–23 de novembro de 2026, [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Assim, a faixa de 4× RTX 3090/4090 na tabela vai de quatro RTX 3090 usadas a $1.500 cada até quatro RTX 4090 usadas a $3.010 cada, só as GPUs. Todos os números da InsiderLLM são preços do mercado dos EUA.' },
           ],
         },
         vramMath: {
@@ -3249,7 +3239,7 @@ schema: {
             '**Os requisitos de VRAM dependem de três fatores: tamanho do modelo (parâmetros), quantização (bits por peso) e modo de inferência.** Use esta fórmula para determinar se a sua GPU tem memória suficiente. Para uma calculadora interativa, veja a [calculadora de VRAM para LLMs locais](/pt/local-llms/vram-calculator-local-llm).',
             '**Fórmula:**',
             '```text\nVRAM (GB) = (Tamanho do Modelo × Bits de Quantização) ÷ 8\n```',
-            '**Valores de quantização:** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M = 5 bits, Q4_K_M = 4 bits. O ponto ideal prático é o Q4_K_M -- ele usa pesos de 4 bits com K-quantização, que em geral preserva mais qualidade que o formato Q4_0 mais antigo com tamanho semelhante.',
+            '**Valores de quantização:** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M ≈ 5.5 bits, Q4_K_M ≈ 4.6 bits. O ponto ideal prático é o Q4_K_M -- ele usa pesos de 4 bits com K-quantização, que em geral preserva mais qualidade que o formato Q4_0 mais antigo com tamanho semelhante.',
           ],
           columns: ['Modelo', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -3267,7 +3257,7 @@ schema: {
             { type: 'keyPoint', text: '**Em uma frase:** a VRAM é o pool de memória dedicado da GPU -- um dos números-chave que determinam quais modelos de IA você pode rodar localmente e com qual qualidade.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-pt.webp',
-          imageCaption: 'Calculadora de VRAM mostrando a fórmula (Tamanho do Modelo × Bits) ÷ 8, com exemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9,1 GB, 70B Q4_K_M = 40 GB. O Q4_K_M é o ponto ideal recomendado para a maioria dos hardwares.',
+          imageCaption: 'Calculadora de VRAM mostrando a fórmula (Tamanho do Modelo × Bits) ÷ 8, com exemplos: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. O Q4_K_M é o ponto ideal recomendado para a maioria dos hardwares.',
           imageAlt: 'Requisitos de hardware para LLM local: fórmula da calculadora de VRAM (tamanho × bits ÷ 8) para placa de vídeo e Mac',
         },
         kvCache: {
@@ -3276,7 +3266,7 @@ schema: {
           content: [
             '**A fórmula de VRAM (Tamanho do Modelo × Bits ÷ 8) cobre apenas os pesos do modelo -- o cache KV adiciona uma VRAM significativa que a maioria dos guias ignora.**',
             'O cache KV armazena o estado de atenção para cada token na sua janela de contexto. Ele cresce linearmente com o comprimento do contexto e permanece na VRAM durante toda a sessão.',
-            '**Fórmula de VRAM do cache KV:** `cache KV ≈ camadas × cabeças × head_dim × 2 × comprimento_do_contexto × 2 bytes`',
+            '**Fórmula de VRAM do cache KV:** `cache KV ≈ camadas × n_kv_heads × head_dim × 2 × comprimento_do_contexto × 2 bytes`',
             '**Esses valores assumem fp16 (2 bytes por elemento) para os tensores K e V.** Um cache KV quantizado (por exemplo, `--cache-type-k q8_0` no llama.cpp) usa aproximadamente metade da VRAM mostrada na tabela.',
           ],
           columns: ['Modelo', 'contexto 4K', 'contexto 32K', 'contexto 128K'],
@@ -3297,12 +3287,12 @@ schema: {
           content: '**Nos benchmarks publicados pela comunidade, as GPUs NVIDIA costumam entregar mais tokens/sec do que as placas AMD em faixas de preço comparáveis na inferência de LLM local.** As seções abaixo de cada faixa trazem recomendações de modelos específicos. Para uma comparação detalhada de benchmarks, veja o [guia das melhores GPUs para LLM local](/pt/local-llms/best-gpus-for-local-llms).',
           columns: ['Faixa', 'GPU', 'VRAM', 'Melhor Para', 'Velocidade'],
           rows: [
-            { 'Faixa': 'Econômica ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Melhor Para': 'modelos 7-13B', 'Velocidade': '~60 tok/s' },
-            { 'Faixa': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Melhor Para': 'modelos 7-14B', 'Velocidade': '~90 tok/s' },
+            { 'Faixa': 'Econômica (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Melhor Para': 'modelos 7-13B', 'Velocidade': '~60 tok/s' },
+            { 'Faixa': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Melhor Para': 'modelos 7-14B', 'Velocidade': '~80 tok/s' },
             { 'Faixa': 'Intermediária (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', 'Melhor Para': 'modelos 14-24B', 'Velocidade': '~110 tok/s' },
             { 'Faixa': 'Alta (~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', 'Melhor Para': 'modelos 14-24B', 'Velocidade': '~130 tok/s' },
-            { 'Faixa': 'Topo (~$4,500–4,700 de rua)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Melhor Para': '70B (Q4, leve offload)', 'Velocidade': '290.0 tok/s (7B Q4_0)' },
-            { 'Faixa': 'Servidor ($7,000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', 'Melhor Para': 'Multiusuário, 70B+', 'Velocidade': 'Produção' },
+            { 'Faixa': 'Topo (~$4,500–4,700 de rua)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Melhor Para': '70B (Q4, offload parcial)', 'Velocidade': '290.0 tok/s (7B Q4_0)' },
+            { 'Faixa': 'Servidor ($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', 'Melhor Para': 'Multiusuário, 70B+', 'Velocidade': 'Produção' },
             { 'Faixa': 'IA de Desktop ($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', 'Melhor Para': 'Grandes modelos MoE (não o GLM-5.3)', 'Velocidade': '~3 tok/s (70B denso)' },
           ],
           callouts: [
@@ -3326,12 +3316,12 @@ schema: {
             'O hardware determina quais modelos você pode rodar; a engenharia de prompt determina o quão bem eles se saem. Um prompt bem estruturado em um modelo 7B muitas vezes supera um prompt preguiçoso em um modelo 70B. Veja o [guia completo de engenharia de prompt](https://www.promptquorum.com/pt/prompt-engineering) para técnicas que maximizam a qualidade da saída em qualquer contagem de parâmetros.',
           ],
           items: [
-            '**8 GB de VRAM (RTX 5060 Ti (variante de 8 GB), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4,7 GB, ~70 tok/s) -- recomendado. Qwen3 8B (5 GB, melhor em multilíngue + codificação). Phi-4 Mini 3.8B (2,3 GB, mais rápido). Gemma 3 4B (~3 GB, modelo pequeno atual do Google, multimodal). Evite modelos 13B+.',
+            '**8 GB de VRAM (RTX 5060 Ti (variante de 8 GB), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4,7 GB, ~70 tok/s) -- recomendado. Qwen3 8B (5 GB, melhor em multilíngue + codificação). Phi-4 Mini 3.8B (2,3 GB, mais rápido). Gemma 3 4B (~3 GB, geração anterior do Google, antes do Gemma 4, multimodal). Evite modelos 13B+.',
             '**12 GB de VRAM (RTX 4070 Ti, RTX 5070, Intel B770):** Llama 3.1 8B (4,7 GB, rápido com folga). Qwen3 14B Q4_K_M (8,5 GB, melhor raciocínio com orçamento limitado). Qwen3 8B (5 GB, melhor em multilíngue + codificação). DeepSeek-R1 8B (5 GB, bom raciocínio). Evite modelos 30B+ e MoE como o Llama 4 Scout (~55 GB em Q4).',
-            '**16 GB de VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, boa qualidade na faixa). Devstral Small 24B Q4_K_M (~16 GB) para codificação agêntica. Qwen3 14B (9 GB, rápido com folga de contexto). Modelos 70B não cabem nesta faixa.',
+            '**16 GB de VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, boa qualidade na faixa). Devstral Small 2 (24B) Q4_K_M (~15 GB) para codificação agêntica. Qwen3 14B (9 GB, rápido com folga de contexto). Modelos 70B não cabem nesta faixa.',
             '**24 GB de VRAM (RTX 4090, RTX 3090):** Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (informado pelo desenvolvedor), bom modelo de codificação denso). DeepSeek-R1 32B Q4_K_M (~19 GB, bom raciocínio). Qwen3 32B Q5_K_M (~21 GB). O Llama 3.3 70B precisa de 2× GPUs de 24 GB em Q4_K_M. Mais recente: Qwen3.8 27B (download de 18 GB via Ollama, contexto de 256K).',
-            '**32 GB de VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB -- precisa de offload mínimo de CPU para as últimas camadas). Qwen3 32B (19 GB, cabe inteiro com 13 GB sobrando). Para codificação agêntica, a linha Kimi K2 (MoE, 1T total / 32B ativos, MIT Modificada) é a escolha pesada -- o Kimi K2.7 Code (junho de 2026) é o mais recente, com o K2.6 sendo o lançamento geral anterior; ambos precisam de quantização e offload pesado nesta faixa.',
-            '**48+ GB de VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, cabe inteiro). Llama 4 Scout (17B ativos / 109B total MoE, ~55 GB em Q4 -- melhor escolha de contexto longo de 10M tokens / multimodal). Llama 4 Maverick (17B ativos, 400B total, MoE). Llama 3.3 70B Q8_0 (70 GB -- precisa de A100 de 80 GB). A NVIDIA DGX Spark (128 GB unificada) comporta todo modelo de pesos abertos até e incluindo 70B em Q8_0 com 58 GB de sobra -- mas não os modelos MoE de fronteira mais novos: o GLM-5.3 (~750B no total) precisa de bem mais de 128 GB mesmo em quantização agressiva de 2 bits, bem além da DGX Spark ou de um único Mac Studio de 128 GB.',
+            '**32 GB de VRAM (RTX 5090):** o Llama 3.3 70B Q4_K_M (40 GB) não cabe: é preciso fazer offload de cerca de 8 GB ou mais para a CPU, bem mais lento. O Qwen3 32B (19 GB) cabe inteiro com 13 GB sobrando.',
+            '**48+ GB de VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, cabe inteiro). Llama 4 Scout (17B ativos / 109B total MoE, ~55 GB em Q4 -- melhor escolha de contexto longo de 10M tokens / multimodal). Llama 3.3 70B Q8_0 (70 GB -- precisa de A100 de 80 GB). A NVIDIA DGX Spark (128 GB unificada) comporta todo modelo de pesos abertos até e incluindo 70B em Q8_0 com 58 GB de sobra -- mas não os modelos MoE de fronteira mais novos: o GLM-5.3 (~750B no total) precisa de bem mais de 128 GB mesmo em quantização agressiva de 2 bits, bem além da DGX Spark ou de um único Mac Studio de 128 GB.',
           ],
         },
         calculator: {
@@ -3345,21 +3335,21 @@ schema: {
           title: 'Melhores LLMs Locais para 16 GB de VRAM',
           content: [
             '**Um LLM local forte para uma GPU de 16 GB de VRAM em 2026 é o Mistral Small 3.1 24B em Q4_K_M: ele usa ~13 GB, roda a 55 tok/sec, e é um dos modelos gerais mais fortes que cabem com folga de contexto.** Placas de 16 GB (NVIDIA RTX 5080, RTX 5070 Ti, RTX 4080 usada, ou uma RTX 4090 de laptop) chegam ao teto em modelos 14-24B — um modelo 70B precisa de ~40 GB e não cabe.',
-            'Para codificação agêntica, o Devstral Small 24B Q4_K_M cabe em ~16 GB; para raciocínio, o DeepSeek-R1 14B Q8_0 é a escolha. O mais novo Mistral Small 4 (março de 2026) é um modelo único que integra raciocínio, visão e codificação e é o sucessor natural como padrão da classe de 16 GB. A tabela abaixo mostra o que cabe e o que não cabe — as linhas "NÃO cabe" são o erro mais comum que os donos de 16 GB cometem.',
+            'Para codificação agêntica, o Devstral Small 2 (24B) Q4_K_M cabe em ~15 GB; para raciocínio, o DeepSeek-R1 14B Q8_0 é a escolha. O mais novo Mistral Small 4 (março de 2026) é um modelo único que integra raciocínio, visão e codificação e é o sucessor natural como padrão da classe de 16 GB. A tabela abaixo mostra o que cabe e o que não cabe — as linhas "NÃO cabe" são o erro mais comum que os donos de 16 GB cometem.',
           ],
           rows: [
             { 'Modelo': 'Mistral Small 3.1 24B', 'Quantização': 'Q4_K_M', 'VRAM Usada': '~13 GB', 'Velocidade (RTX 4080)': '55 tok/sec', 'Melhor Para': 'Chat geral', 'Cabe em 16 GB?': '✅ Sim' },
-            { 'Modelo': 'Devstral Small 24B', 'Quantização': 'Q4_K_M', 'VRAM Usada': '~16 GB', 'Velocidade (RTX 4080)': '45 tok/sec', 'Melhor Para': 'Codificação agêntica', 'Cabe em 16 GB?': '✅ Apertado' },
+            { 'Modelo': 'Devstral Small 2 (24B)', 'Quantização': 'Q4_K_M', 'VRAM Usada': '~15 GB', 'Velocidade (RTX 4080)': '45 tok/sec', 'Melhor Para': 'Codificação agêntica', 'Cabe em 16 GB?': '✅ Apertado' },
             { 'Modelo': 'Qwen3 14B', 'Quantização': 'Q8_0', 'VRAM Usada': '~15 GB', 'Velocidade (RTX 4080)': '45 tok/sec', 'Melhor Para': 'Codificação + raciocínio', 'Cabe em 16 GB?': '✅ Sim' },
             { 'Modelo': 'DeepSeek-R1 14B', 'Quantização': 'Q8_0', 'VRAM Usada': '~15 GB', 'Velocidade (RTX 4080)': '40 tok/sec', 'Melhor Para': 'Matemática + análise', 'Cabe em 16 GB?': '✅ Sim' },
-            { 'Modelo': 'Llama 3.1 8B', 'Quantização': 'FP16', 'VRAM Usada': '~16 GB', 'Velocidade (RTX 4080)': '70 tok/sec', 'Melhor Para': 'Respostas mais rápidas', 'Cabe em 16 GB?': '✅ Apertado' },
+            { 'Modelo': 'Llama 3.1 8B', 'Quantização': 'FP16', 'VRAM Usada': '~16 GB', 'Velocidade (RTX 4080)': '70 tok/sec', 'Melhor Para': 'Respostas mais rápidas', 'Cabe em 16 GB?': '❌' },
             { 'Modelo': 'Llama 3.3 70B', 'Quantização': 'Q4_K_M', 'VRAM Usada': '~39 GB', 'Velocidade (RTX 4080)': '--', 'Melhor Para': '--', 'Cabe em 16 GB?': '❌ Não (precisa de 39 GB)' },
           ],
           columns: ['Modelo', 'Quantização', 'VRAM Usada', 'Velocidade (RTX 4080)', 'Melhor Para', 'Cabe em 16 GB?'],
           callouts: [
-            { type: 'proTip', text: '🏆 Uma das melhores opções para 16 GB: Mistral Small 3.1 24B Q4_K_M a ~13 GB, 55 tok/sec. Para codificação agêntica, use o Devstral Small 24B (Mistral AI, França) a 45 tok/sec. bom raciocínio: DeepSeek-R1 14B Q8_0 a 40 tok/sec. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
+            { type: 'proTip', text: '🏆 Uma das melhores opções para 16 GB: Mistral Small 3.1 24B Q4_K_M a ~13 GB, 55 tok/sec. Para codificação agêntica, use o Devstral Small 2 (24B) (Mistral AI, França) a 45 tok/sec. Para raciocínio forte: DeepSeek-R1 14B Q8_0 a 40 tok/sec. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
             { type: 'warning', text: 'As GPUs RTX 4090 de laptop têm 16 GB de VRAM (não 24 GB). Elas compartilham o mesmo teto de modelos da RTX 4080 de desktop.' },
-            { type: 'keyPoint', text: 'Quando migrar para 24 GB (RTX 4090 desktop): apenas se você precisar de modelos 32B+ em Q8, ou quiser rodar dois modelos simultaneamente sem recarregar.' },
+            { type: 'keyPoint', text: 'Quando migrar para 24 GB (RTX 4090 desktop): apenas se você precisar de modelos 32B+ em Q4–Q5, ou quiser rodar dois modelos simultaneamente sem recarregar.' },
           ],
         },
         modelsFor12GB: {
@@ -3380,14 +3370,14 @@ schema: {
           columns: ['Modelo', 'Quantização', 'VRAM Usada', 'Velocidade (RTX 4070 Ti)', 'Melhor Para', 'Cabe em 12 GB?'],
           callouts: [
             { type: 'proTip', text: '🏆 Uma das melhores opções para 12 GB: Llama 3.1 8B Q8_0 a ~9 GB, 80 tok/sec. Para melhor raciocínio na mesma placa, use o Qwen3 14B Q4_K_M a ~8,5 GB. O Llama 4 Scout não cabe -- seus 109B experts MoE no total precisam de ~55 GB em Q4. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
-            { type: 'keyPoint', text: 'A RTX 3060 12GB é o ponto de entrada econômico (no mercado de usados). Ela roda todos os modelos de 12 GB, mas a ~60-70 tok/sec vs ~80-90 tok/sec na RTX 4070 Ti, devido à arquitetura de memória mais antiga.' },
+            { type: 'keyPoint', text: 'A RTX 3060 12GB é o ponto de entrada econômico (no mercado de usados). Ela roda todos os modelos de 12 GB, mas a ~50–70 tok/sec vs ~80-90 tok/sec na RTX 4070 Ti, devido à arquitetura de memória mais antiga.' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: 'Quais Modelos 70B Realmente Cabem em 24 GB de VRAM (RTX 4090)?',
           content: [
-            '**O requisito de hardware para rodar um modelo 70B localmente com qualidade Q4_K_M utilizável é de ~40 GB de VRAM — então uma única RTX 4090 de 24 GB não é suficiente.** Suas opções reais para 70B em 2026 são: 2× RTX 5090 (64 GB combinados), uma RTX 5090 (32 GB) com leve offload de CPU, uma GPU de servidor de 48-80 GB (RTX 6000 Ada / A100), ou um Apple M5 Max / sistema com 128 GB de memória unificada. O equívoco comum é achar que "Q4 é pequeno" — com 70B de parâmetros, até o Q4 precisa de ~40 GB.',
+            '**O requisito de hardware para rodar um modelo 70B localmente com qualidade Q4_K_M utilizável é de ~40 GB de VRAM — então uma única RTX 4090 de 24 GB não é suficiente.** Suas opções reais para 70B em 2026 são: 2× RTX 5090 (64 GB combinados), uma RTX 5090 (32 GB) com cerca de 8 GB ou mais em offload para a CPU (bem mais lento), uma GPU de servidor de 48-80 GB (RTX 6000 Ada / A100), ou um Apple M5 Max / sistema com 128 GB de memória unificada. O equívoco comum é achar que "Q4 é pequeno" — com 70B de parâmetros, até o Q4 precisa de ~40 GB.',
             'Em uma única placa de 24 GB, a melhor estratégia é um modelo 27-32B, que entrega forte qualidade e cabe confortavelmente com folga de contexto. O Qwen3.6 27B em Q4_K_M é um bom modelo de codificação denso (77,2% SWE-bench Verified (informado pelo desenvolvedor)); o DeepSeek-R1 32B é uma escolha forte de raciocínio. Uma GPU de 24 GB só comporta 70B em Q2_K, onde a qualidade cai visivelmente. Veja [como rodar modelos 70B em 24 GB de VRAM](/pt/local-llms/run-70b-models-24gb-vram) para técnicas de offload e dual-GPU. Mais recente ainda, o Qwen3.8 27B (Ollama `qwen3.8:27b`, um download de 18 GB com janela de contexto de 256K) é a escolha da classe 27B em nosso [ranking dos melhores LLMs locais](/pt/local-llms/best-local-llms) e cabe em uma placa de 24 GB.',
             '**Se você quer 64 GB sem montar um equipamento com duas placas, existem GPUs individuais com 64 GB de VRAM que vale a pena comparar.** Com essa capacidade, um modelo de 70B em Q4_K_M (~40 GB) ou Q5 (45 GB+) cabe em uma única placa, com folga para o KV cache e uma janela de contexto maior. Verifique a largura de banda de memória, o suporte de software (CUDA, ROCm ou outro), o consumo de energia e a garantia de cada placa antes de comprar, pois a velocidade e a compatibilidade variam e podem diferir de uma configuração com duas RTX 5090. Uma lista de placas dessa categoria é a [coleção de placas de vídeo de 64 GB da Orange Hardwares](https://www.orangehardwares.com/collections/64-gb-graphics-cards) (link sugerido pelo fornecedor).',
             '**Divulgação:** A Orange Hardwares nos sugeriu este link. A PromptQuorum não tem nenhuma relação comercial com a Orange Hardwares e não recebe pagamento, comissão ou outra compensação por ele. O link está rotulado como "link sugerido pelo fornecedor" e traz o atributo rel="sponsored", não é uma recomendação, e nós não testamos nem verificamos as placas, os preços ou a disponibilidade listados lá.',
@@ -3397,7 +3387,7 @@ schema: {
             { 'Modelo': 'DeepSeek-R1 32B', 'Quantização': 'Q4_K_M', 'VRAM Necessária': '~19 GB', 'Cabe em 24 GB?': '✅ Sim', 'Velocidade (RTX 4090)': '60 tok/sec', 'Notas': 'bom raciocínio, forte qualidade geral' },
             { 'Modelo': 'Qwen3 32B', 'Quantização': 'Q5_K_M', 'VRAM Necessária': '~21 GB', 'Cabe em 24 GB?': '✅ Sim', 'Velocidade (RTX 4090)': '55 tok/sec', 'Notas': 'Alta qualidade, excelente codificação + instrução' },
             { 'Modelo': 'Qwen3 32B', 'Quantização': 'Q8_0', 'VRAM Necessária': '~34 GB', 'Cabe em 24 GB?': '❌ Não', 'Velocidade (RTX 4090)': '--', 'Notas': 'Requer GPU de 48 GB' },
-            { 'Modelo': 'Llama 3.3 70B', 'Quantização': 'Q2_K', 'VRAM Necessária': '~24 GB', 'Cabe em 24 GB?': '⚠️ Mal', 'Velocidade (RTX 4090)': '30 tok/sec', 'Notas': 'Cabe, mas a qualidade do Q2 é visivelmente degradada' },
+            { 'Modelo': 'Llama 3.3 70B', 'Quantização': 'Q2_K', 'VRAM Necessária': '~26 GB', 'Cabe em 24 GB?': '❌ Não', 'Velocidade (RTX 4090)': '--', 'Notas': 'Exige offload parcial para a CPU; a qualidade do Q2 é visivelmente degradada' },
             { 'Modelo': 'Llama 3.3 70B', 'Quantização': 'Q4_K_M', 'VRAM Necessária': '~39 GB', 'Cabe em 24 GB?': '❌ Não', 'Velocidade (RTX 4090)': '--', 'Notas': 'Precisa de 2× RTX 4090 ou A100 80 GB' },
           ],
           columns: ['Modelo', 'Quantização', 'VRAM Necessária', 'Cabe em 24 GB?', 'Velocidade (RTX 4090)', 'Notas'],
@@ -3431,7 +3421,7 @@ schema: {
           id: 'cpu-inference',
           title: 'Quais Modelos Rodam Bem em 16 GB de RAM do Sistema Sem uma GPU?',
           content: [
-            '**Sem uma GPU, uma máquina com 16 GB de RAM do sistema pode rodar modelos 3B-7B a 8-20 tokens/sec usando inferência por CPU.** O gargalo é a largura de banda de memória, não a capacidade de RAM -- as CPUs têm largura de banda muito menor que as GPUs, e é por isso que a inferência é 5-10× mais lenta.',
+            '**Sem uma GPU, uma máquina com 16 GB de RAM do sistema pode rodar modelos 3B-7B a 8–30 tokens/sec usando inferência por CPU.** O gargalo é a largura de banda de memória, não a capacidade de RAM -- as CPUs têm largura de banda muito menor que as GPUs, e é por isso que a inferência é 5-10× mais lenta.',
             'Com 16 GB de RAM do sistema, a regra prática é: tamanho do arquivo do modelo + 4 GB de sobrecarga do SO ≤ 16 GB. Um modelo 7B em Q4_K_M (4,9 GB) cabe, mas deixa pouca folga para contextos longos. A tabela abaixo mostra opções realistas.',
             'Para um guia completo de modelos otimizados para velocidade cobrindo as faixas de apenas CPU, 4 GB, 6 GB e 8 GB de VRAM, veja **[LLMs Locais Mais Rápidos para PCs de Baixo Desempenho](/pt/local-llms/fastest-local-llms-low-end-pcs)**.',
           ],
@@ -3445,7 +3435,7 @@ schema: {
           columns: ['Modelo', 'Quantização', 'RAM Usada', 'Velocidade (Ryzen 9 7950X)', 'Melhor Para', 'Notas'],
           callouts: [
             { type: 'proTip', text: '🏆 Melhor para 16 GB de RAM, sem GPU: Phi-4 Mini 3.8B Q4_K_M (2,5 GB, 25 tok/sec). Entrega codificação e raciocínio surpreendentemente fortes para o seu tamanho. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
-            { type: 'keyPoint', text: 'Realidade de velocidade CPU vs GPU: Uma NVIDIA RTX 3060 12 GB usada roda o Llama 3.1 8B a 70+ tok/sec -- 5-8× mais rápido que o Ryzen 9 7950X em inferência apenas por CPU. Se a velocidade importa, compre uma GPU antes de adicionar RAM.' },
+            { type: 'keyPoint', text: 'Realidade de velocidade CPU vs GPU: Uma NVIDIA RTX 3060 12 GB usada roda o Llama 3.1 8B a 50–70 tok/sec -- 5-8× mais rápido que o Ryzen 9 7950X em inferência apenas por CPU. Se a velocidade importa, compre uma GPU antes de adicionar RAM.' },
             { type: 'warning', text: 'Rodar um modelo 7B em 16 GB de RAM apenas por CPU deixa menos de 7 GB para o SO e o navegador. Com contextos de conversa longos (32k+ tokens), o arquivo do modelo cresce além do seu tamanho base e pode causar esgotamento de RAM. Mantenha o tamanho do contexto abaixo de 4096 em máquinas de 16 GB apenas por CPU.' },
           ],
         },
@@ -3481,8 +3471,8 @@ schema: {
           title: 'Qual Montagem de Hardware Você Deve Comprar?',
           content: '**Montar uma máquina para LLM local do zero significa priorizar a GPU primeiro, depois a CPU e a RAM.** Aqui estão três configurações realistas. Para montagens com múltiplas GPUs, veja o [guia de LLM local com múltiplas GPUs](/pt/local-llms/multi-gpu-local-llms). Para configurações de automação residencial, mini PCs compactos costumam ser mais adequados que montagens de desktop completas — veja o [melhor Mini PC para Home Assistant com IA local →](/pt/smart-home/best-mini-pc-home-assistant-local-ai). Os valores de orçamento são estimativas de planejamento cujos preços não foram acompanhados; confira as ofertas atuais.',
           rows: [
-            { 'Orçamento': '$1500 (entrada)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Modelos': '7-13B', 'Custo': 'Realista' },
-            { 'Orçamento': '$2500 (sólida)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Modelos': '13-24B', 'Custo': 'Recomendada' },
+            { 'Orçamento': '$1500 (entrada)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Modelos': '7-14B', 'Custo': 'Realista' },
+            { 'Orçamento': '$2500 (sólida)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Modelos': '14-24B', 'Custo': 'Recomendada' },
             { 'Orçamento': '$8,550+ (topo de linha)', 'GPU': '2× RTX 4090 (usadas)', 'CPU': 'Ryzen 9 7950X', 'RAM': '128 GB', 'Modelos': 'Qualquer (70B+)', 'Custo': 'Exagero para uso pessoal' },
           ],
           columns: ['Orçamento', 'GPU', 'CPU', 'RAM', 'Modelos', 'Custo'],
@@ -3493,10 +3483,10 @@ schema: {
           content: [
             'Se comprar uma GPU dedicada está fora do seu orçamento, ou seu laptop é antigo demais para suportar motores de inferência modernos, **os LLMs locais podem não ser custo-efetivos para você em 2026**.',
             '**Calcule o custo real:**',
-            '- **Local**: hardware inicial (uma RTX 5060 Ti de 16 GB aparece a partir de $679 e uma RTX 5090 em torno de $4.500–4.700 nova; veja a nota de preços acima) + eletricidade + manutenção ao longo de 2–3 anos',
+            '- **Local**: hardware inicial (uma RTX 5060 Ti de 16 GB aparece a partir de ~$840 e uma RTX 5090 em torno de $4.500–4.700 nova; veja a nota de preços acima) + eletricidade + manutenção ao longo de 2–3 anos',
             '- **Nuvem**: tarifas de API conforme o uso (confira a página de preços atual do provedor)',
             'Para usuários leves, as APIs de nuvem pagas por uso costumam sair mais baratas e exigem zero hardware. Para usuários pesados (> 10M tokens/mês), o local pode se pagar mais cedo, dependendo do hardware que você comprar, do quanto usar e da API com que você compara.',
-            '**[Compare os trade-offs completos de custo e desempenho de local vs nuvem](https://www.promptquorum.com/pt/local-llms/local-llm-limitations)** para encontrar o seu ponto de equilíbrio. Muitos desenvolvedores descobrem que a nuvem é mais barata para o seu padrão de uso real.',
+            '**[Compare os trade-offs completos de custo e desempenho de local vs nuvem](https://www.promptquorum.com/pt/local-llms/local-llms-vs-cloud-apis)** para encontrar o seu ponto de equilíbrio. Muitos desenvolvedores descobrem que a nuvem é mais barata para o seu padrão de uso real.',
             'Já está procurando abaixo das faixas de VRAM recomendadas? Veja [Melhor App de IA Local para um PC de Baixo Desempenho](/pt/power-local-llm/best-local-ai-app-low-end-pc) para saber quais combinações de modelo e app realmente rodam em 8 GB ou menos.',
             'Ainda não está pronto para comprar? Você também pode [alugar uma GPU na nuvem por hora](/pt/power-local-llm/best-cloud-gpu-providers) para testar um modelo em uma placa maior antes de gastar com hardware.',
           ],
@@ -3510,7 +3500,7 @@ schema: {
           rows: [
             { 'Flag': '--n-gpu-layers 99', 'O Que Faz': 'Descarrega todas as camadas para a GPU', 'Impacto': '+100-150% de velocidade', 'Padrão': 'Varia conforme a versão', 'Notas': 'Flag mais importante -- sempre defina esta primeiro' },
             { 'Flag': '--threads [núcleos]', 'O Que Faz': 'Threads de CPU para processamento do prompt', 'Impacto': '+10-15% de velocidade', 'Padrão': 'Todas as threads (incluindo HT)', 'Notas': 'Teste primeiro o número de núcleos físicos; threads extras muitas vezes não ajudam.' },
-            { 'Flag': '--ctx-size 2048', 'O Que Faz': 'Tamanho do cache KV / janela de contexto', 'Impacto': 'Economiza 0,5-8 GB de VRAM', 'Padrão': '4096', 'Notas': '2048 = ~0,5 GB de VRAM extra. 32768 = ~8 GB extra. Só aumente se necessário.' },
+            { 'Flag': '--ctx-size 2048', 'O Que Faz': 'Tamanho do cache KV / janela de contexto', 'Impacto': 'Economiza 0,5-8 GB de VRAM', 'Padrão': '4096', 'Notas': '2048 = ~0,5 GB de VRAM extra. 32768 = ~4 GB extra. Só aumente se necessário.' },
             { 'Flag': '--n-batch 512', 'O Que Faz': 'Tamanho do lote de processamento do prompt', 'Impacto': '+5-10% de throughput', 'Padrão': '512', 'Notas': 'Bom padrão. Aumente para 1024 em cargas de trabalho em lote se a VRAM permitir.' },
             { 'Flag': '--flash-attn', 'O Que Faz': 'Kernel Flash Attention 2', 'Impacto': '-20-30% de VRAM em contexto longo', 'Padrão': 'Desativado', 'Notas': 'Disponível desde o llama.cpp b2900. Reduz a VRAM para contextos > 8k tokens.' },
           ],
@@ -3522,7 +3512,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: 'Rode `ollama ps` para confirmar que seu modelo está carregado na GPU. Se a utilização da GPU mostrar 0% no `nvidia-smi` durante a geração, os drivers não estão roteando corretamente para o CUDA. Reinstale o NVIDIA CUDA Toolkit e reinicie o Ollama.' },
-            { type: 'keyPoint', text: 'Referência de velocidade da RTX 4070 Ti (valores aproximados, não uma medição da PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 90-95 tok/sec. Estes assumem --n-gpu-layers 99 e --ctx-size 2048.' },
+            { type: 'keyPoint', text: 'Referência de velocidade da RTX 4070 Ti (valores aproximados, não uma medição da PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 85 tok/sec. Estes assumem --n-gpu-layers 99 e --ctx-size 2048.' },
             { type: 'warning', text: 'Aumentar o --ctx-size além de 8192 em uma GPU de 12 GB fará com que as camadas do modelo voltem a ser descarregadas para a CPU se o cache KV esgotar a VRAM restante. Se a velocidade cair de repente em conversas longas, reduza o tamanho do contexto ou use --flash-attn.' },
           ],
         },
@@ -3551,17 +3541,17 @@ schema: {
           title: 'O Hardware Mac Pode Rodar LLMs Locais?',
           content: [
             '**O Apple Silicon (série M) roda LLMs locais com eficiência usando memória unificada compartilhada entre CPU e GPU.** O M5 base foi lançado em outubro de 2025; o M5 Pro e o M5 Max vieram em março de 2026. A Apple mede um processamento de prompt de LLM (tempo-até-o-primeiro-token) até 4× mais rápido no M5 Pro/Max vs a geração M4, embora os ganhos na geração de tokens sejam mais modestos.',
-            'O M5 Max com 128 GB de memória unificada (até 614 GB/s) roda modelos 70B em Q4_K_M confortavelmente — cerca de 12-15 tok/sec — em formato de laptop ou Mac Studio. O M5 Pro (até 64 GB unificada, 307 GB/s) lida com modelos 32B com folga generosa para cache KV e multitarefa. Vale notar que o M5 Max ainda fica bem aquém do que o GLM-5.3 precisa mesmo em 2 bits -- uma área em que o teto de memória unificada da Apple pesa mais que a velocidade bruta.',
+            'O M5 Max com 128 GB de memória unificada (até 614 GB/s) roda modelos 70B em Q4_K_M confortavelmente — cerca de 9-11 tok/sec — em formato de laptop ou Mac Studio. O M5 Pro (até 64 GB unificada, 307 GB/s) lida com modelos 32B com folga generosa para cache KV e multitarefa. Vale notar que o M5 Max ainda fica bem aquém do que o GLM-5.3 precisa mesmo em 2 bits -- uma área em que o teto de memória unificada da Apple pesa mais que a velocidade bruta.',
             '**A Apple renovou a linha Mac mini e Mac Studio em 25 de agosto de 2026, com envios a partir de 22 de setembro de 2026.** O Mac mini agora vem nas configurações M6 (a partir de $899 com 16 GB, até 32 GB de memória unificada, até 170 GB/s) e M5 Pro (a partir de $1.699, até 64 GB, 307 GB/s). O Mac Studio sobe para M5 Max (a partir de $2.499, até 128 GB) e M5 Ultra (a partir de $5.499 com 96 GB, até 256 GB ou 512 GB na configuração máxima -- a versão de 512 GB está disponível para pedido desde 28 de outubro de 2026, a partir de $22.299). O Mac mini M4 anterior (a partir de $599) e o Mac mini M4 Pro (até $2.299, 64 GB no máximo), junto com o Mac Studio M4 Max / M3 Ultra anterior, agora são a geração antiga.',
-            'O primeiro resultado independente do M5 Ultra que verificamos (BGR, 21 de setembro de 2026; modelo de 256 GB, Qwen 3.8 27B em 4 bits no LM Studio) mediu cerca de 55 tok/s contra cerca de 40 em um M3 Ultra; não encontramos números de inferência independentes para o M6, e a Apple não publicou números próprios verificados por terceiros. Pela primeira vez, um único Mac pode comportar teoricamente o GLM-5.3 (~750B MoE, bem mais de 128 GB em 2 bits) em memória unificada: a configuração máxima do Mac Studio M5 Ultra de 512 GB supera essa necessidade com folga. Até que existam benchmarks reais, uma configuração com 4× RTX 3090/4090 continua sendo o caminho local mais bem documentado para modelos da classe GLM-5.3.',
+            'O primeiro resultado independente do M5 Ultra que verificamos (BGR, 21 de setembro de 2026; modelo de 256 GB, Qwen 3.8 27B em 4 bits no LM Studio) mediu cerca de 55 tok/s contra cerca de 40 em um M3 Ultra; não encontramos números de inferência independentes para o M6, e a Apple não publicou números próprios verificados por terceiros. Um único Mac pode comportar teoricamente o GLM-5.3 (~750B MoE, bem mais de 128 GB em 2 bits) em memória unificada: a configuração máxima do Mac Studio M5 Ultra de 512 GB supera essa necessidade com folga. Até que existam benchmarks reais, uma configuração com 4× RTX 3090/4090 continua sendo o caminho local mais bem documentado para modelos da classe GLM-5.3.',
             '**Em um MacBook com 8 GB de RAM, fique com modelos 3-4B.** Com a memória unificada compartilhada entre o SO e o modelo, 8 GB comporta realisticamente o Phi-4 Mini 3.8B, o Llama 3.2 3B ou o Gemma 3 4B em Q4_K_M via Ollama ou llama.cpp (ambos usam o backend de GPU Metal automaticamente). O macOS precisa de pelo menos 8 GB, então até esses deixam quase nenhuma folga; um modelo 7B não cabe com 8 GB e fará swap sob carga. 16 GB (cerca de 8 GB livres depois do macOS) é o mínimo prático para modelos 7-8B em um Mac.',
           ],
           rows: [
             { 'Mac': 'Série M 8 GB (Air / base)', 'Memória de GPU': '8 GB unificada', 'Melhor Para': 'modelos 3-4B (Phi-4 Mini, Gemma 3 4B)', 'Limitação': '7B não cabe; o macOS sozinho precisa de 8 GB' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'Memória de GPU': '18 GB unificada', 'Melhor Para': 'modelos 7-8B (rápido)', 'Limitação': 'Pode rodar 14B lentamente' },
             { 'Mac': 'Mac mini M6 (a partir de $899)', 'Memória de GPU': '16–32 GB unificada, até 170 GB/s', 'Melhor Para': 'modelos 7-8B (16 GB), 14B (32 GB)', 'Limitação': 'Sem folga para 32B+' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini, a partir de $1.699)', 'Memória de GPU': '64 GB unificada, 307 GB/s', 'Melhor Para': 'modelos 32B confortavelmente', 'Limitação': 'O Llama 4 Scout (~55 GB em Q4) deixa pouca folga' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio, a partir de $2.499)', 'Memória de GPU': '128 GB unificada, até 614 GB/s', 'Melhor Para': 'modelos 70B em Q4_K_M', 'Limitação': '~12-15 tok/sec em 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'Memória de GPU': '64 GB unificada, 307 GB/s', 'Melhor Para': 'modelos 32B confortavelmente', 'Limitação': 'O Llama 4 Scout (~55 GB em Q4) deixa pouca folga' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'Memória de GPU': '128 GB unificada, até 614 GB/s', 'Melhor Para': 'modelos 70B em Q4_K_M', 'Limitação': '~9-11 tok/sec em 70B' },
             { 'Mac': 'Mac Studio M5 Ultra (a partir de $5.499)', 'Memória de GPU': '96-512 GB unificada', 'Melhor Para': '70B+ e MoE grandes', 'Limitação': '512 GB a partir de $22.299 (pedidos desde 28 out.)' },
           ],
           columns: ['Mac', 'Memória de GPU', 'Melhor Para', 'Limitação'],
@@ -3574,8 +3564,8 @@ schema: {
           ],
           items: [
             '**Consumidor (RTX 5090)**: ~$2,000 MSRP (~$4,500–4,700 de rua), 32 GB de VRAM, monousuário, projetada para cargas de um único usuário; sob carga contínua 24/7 pode precisar de refrigeração adicional (consulte a especificação do fabricante).',
-            '**Servidor (RTX 6000 Ada)**: ~$7,000, 48 GB de VRAM, projetada para uso 24/7, melhor refrigeração, correção de erros.',
-            '**Recomendação**: Comece com uma RTX 5090. Se for rodar modelos 70B 24/7 para múltiplos usuários, migre para A100 dupla ou RTX 6000 Ada.',
+            '**Servidor, geração anterior (RTX 6000 Ada)**: ~$7,000, 48 GB de VRAM, projetada para uso 24/7, melhor refrigeração, correção de erros. Sua sucessora, a RTX PRO 6000 Blackwell, tem 96 GB.',
+            '**Recomendação**: Comece com uma RTX 5090. Se for rodar modelos 70B 24/7 para múltiplos usuários, migre para A100 dupla ou RTX PRO 6000 Blackwell.',
           ],
         },
         dgxSpark: {
@@ -3591,7 +3581,7 @@ schema: {
           title: 'NVIDIA DGX Spark: Computador de IA de Desktop com 128 GB',
           content: [
             '**A NVIDIA DGX Spark ($6,950 desde 2 de outubro de 2026, acima do preço de lançamento de $3,999) é um computador de IA de desktop compacto com 128 GB que pode comportar o Llama 3.3 70B em Q8_0 inteiramente na memória unificada.** O Apple Mac Studio / MacBook Pro com 128 GB e os sistemas AMD Strix Halo de 128 GB podem fazer o mesmo, então ela não é única — mas vem com a pilha de software CUDA da NVIDIA.',
-            'Construída sobre o Superchip GB10 Grace Blackwell, a DGX Spark foi lançada em outubro de 2025 com 128 GB de memória unificada LPDDR5x. Nota: sua largura de banda de memória real é de ~273 GB/s, então a geração de tokens em 70B denso é lenta — uma análise independente da [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) relatou cerca de 3 tok/sec de decodificação no Llama 3.1 70B (FP8, SGLang). A cifra de destaque de computação FP4 não se traduz em decodificação de fluxo único rápida. A DGX Spark é mais adequada para grandes modelos mixture-of-experts (Llama 4 Scout/Maverick, Kimi K2) onde apenas uma fração dos parâmetros é ativada por token -- mas o seu teto de 128 GB não é ilimitado: o GLM-5.3 (~750B no total) precisa de bem mais de 128 GB mesmo em quantização de 2 bits e não cabe em uma única DGX Spark.',
+            'Construída sobre o Superchip GB10 Grace Blackwell, a DGX Spark foi lançada em outubro de 2025 com 128 GB de memória unificada LPDDR5x. Nota: sua largura de banda de memória real é de ~273 GB/s, então a geração de tokens em 70B denso é lenta — uma análise independente da [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) relatou cerca de 3 tok/sec de decodificação no Llama 3.1 70B (FP8, SGLang). A cifra de destaque de computação FP4 não se traduz em decodificação de fluxo único rápida. A DGX Spark é mais adequada para grandes modelos mixture-of-experts (Llama 4 Scout) onde apenas uma fração dos parâmetros é ativada por token -- mas o seu teto de 128 GB não é ilimitado: o GLM-5.3 (~750B no total) precisa de bem mais de 128 GB mesmo em quantização de 2 bits e não cabe em uma única DGX Spark.',
           ],
           columns: ['Especificação', 'Valor'],
           rows: [
@@ -3619,14 +3609,14 @@ schema: {
             '**Ignorar a fonte de alimentação e a refrigeração.** A NVIDIA informa 450 W de potência da placa e 850 W de potência de sistema exigida para a [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), e 575 W e 1.000 W para a [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/). Confira a potência de PSU recomendada pelo fabricante da placa, deixe folga e garanta bom fluxo de ar no gabinete. Isto não é aconselhamento de segurança elétrica.',
             '**Achar que uma GPU antiga vai funcionar.** A RTX 2080 é cerca de 10× mais lenta que a RTX 4070 Ti (valor aproximado, não é uma medição da PromptQuorum). A arquitetura de GPU moderna supera significativamente as gerações anteriores.',
             '**Não contabilizar a VRAM do cache KV além dos pesos do modelo:** Um modelo 7B em Q4_K_M tem 4,7 GB de pesos -- mas com uma janela de contexto de 32K, o cache KV adiciona ~4 GB a mais, totalizando ~8,7 GB. Em uma placa de 8 GB isso causa erros de OOM. Sempre adicione 25-100% ao tamanho do modelo dependendo do comprimento do contexto.',
-            '**Tratar o custo do hardware como o único custo:** Se você não pode pagar 16+ GB de RAM ou uma GPU dedicada, as APIs de nuvem podem custar menos em uso de baixo volume (confira os preços atuais dos provedores). Veja [LLM Local vs Nuvem: Análise de Custo](/pt/local-llms/local-llm-limitations) para o trade-off completo.',
+            '**Tratar o custo do hardware como o único custo:** Se você não pode pagar 16+ GB de RAM ou uma GPU dedicada, as APIs de nuvem podem custar menos em uso de baixo volume (confira os preços atuais dos provedores). Veja [LLM Local vs Nuvem: Análise de Custo](/pt/local-llms/local-llms-vs-cloud-apis) para o trade-off completo.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: 'Quais Regras de Conformidade Regional se Aplicam ao Hardware de LLM Local?',
           content: [
-            '**UE (GDPR + Lei de IA da UE):** Rodar LLMs localmente mantém todos os dados de inferência dentro da sua infraestrutura, o que pode afastar, na etapa de inferência, a questão da transferência transfronteiriça de dados sob o Artigo 44 do GDPR. As obrigações da Lei de IA da UE para sistemas de IA autônomos de alto risco (Anexo III) estavam originalmente previstas para se aplicar a partir de 2 de agosto de 2026, mas um "Digital Omnibus on AI" proposto deslocaria essa data para 2 de dezembro de 2027 (com a IA de alto risco embutida em produtos regulados deslocada para 2 de agosto de 2028); na última atualização seu status legislativo ainda era incerto, então consulte o texto vigente no EUR-Lex antes de confiar em qualquer uma das datas. Os deveres de transparência do Artigo 50 da Lei de IA ainda se aplicam no cronograma original. Executar a inferência localmente mantém os dados dentro da sua própria infraestrutura, o que ajuda nas obrigações de residência de dados; a conformidade de uma implantação continua dependendo da configuração como um todo.',
+            '**UE (GDPR + Lei de IA da UE):** Rodar LLMs localmente mantém todos os dados de inferência dentro da sua infraestrutura, o que pode afastar, na etapa de inferência, a questão da transferência transfronteiriça de dados sob o Artigo 44 do GDPR. As obrigações da Lei de IA da UE para sistemas de IA autônomos de alto risco (Anexo III) estavam previstas a partir de 2 de agosto de 2026; o Digital Omnibus on AI, em vigor desde 27 de julho de 2026, adiou essa data para 2 de dezembro de 2027 (IA de alto risco embutida em produtos regulados: 2 de agosto de 2028). Os deveres de transparência do Artigo 50 da Lei de IA ainda se aplicam no cronograma original. Executar a inferência localmente mantém os dados dentro da sua própria infraestrutura, o que ajuda nas obrigações de residência de dados; a conformidade de uma implantação continua dependendo da configuração como um todo.',
             '**Japão (APPI):** A emenda de 2022 da APPI do Japão endureceu as regras de notificação de violação e de transferência transfronteiriça, mas não impõe um requisito de minimização de dados específico para IA (ela se apoia nos deveres gerais de limitação de finalidade). Mais relevantes para a IA são o pacote de reforma da APPI de 2025 do Japão e sua primeira lei de IA — a Lei de Promoção de IA (em vigor desde junho de 2025), um marco que prioriza a inovação e sem penalidades. O hardware de LLM on-premises mantém os dados pessoais dentro da sua infraestrutura para processamento de documentos e automação de suporte ao cliente.',
             '**China:** As Medidas Provisórias para Serviços de IA Generativa da Administração do Ciberespaço da China (CAC) (em vigor desde agosto de 2023) exigem que provedores com influência sobre a opinião pública concluam uma avaliação de segurança da CAC e um registro de algoritmo. Desde 1º de setembro de 2025, a China também exige a rotulagem de conteúdo gerado por IA sob as Medidas de rotulagem da CAC e o padrão nacional GB 45438-2025. Rodar hardware local com modelos de pesos abertos pode reduzir a dependência de provedores de API no uso empresarial interno; a conformidade de uma implantação continua dependendo da configuração como um todo. Esta seção é uma visão geral e não constitui aconselhamento jurídico; peça a profissionais qualificados que revisem a sua implantação específica.',
           ],
@@ -3637,27 +3627,27 @@ schema: {
           faqs: [
             { q: 'Posso rodar um modelo 70B em um laptop?', a: 'Apenas com quantização pesada (Q2, 2 bits) e fallback de CPU. Impraticável. Laptops são adequados para modelos 7B. Para 70B, use um desktop com cerca de 48 GB de VRAM combinada (por exemplo, duas placas de 24 GB) ou um sistema com 128 GB de memória unificada.' },
             { q: 'A RTX 4090 é exagero para uso pessoal?', a: 'Não se você rodar modelos de 27-32B ou vários modelos menores ao mesmo tempo. Uma única placa de 24 GB não comporta um modelo 70B em Q4_K_M. Para apenas chat 7B, a RTX 4070 Ti é suficiente. A RTX 4090 é uma opção capaz se você quiser flexibilidade; confira estoque e preços de usados (vendas listadas da RTX 4090 usada: $2.575–3.010 segundo o rastreador da InsiderLLM, fonte atualizada em 2026-10-15).' },
-            { q: 'Devo comprar a RTX 5090 ou esperar pela RTX 6090?', a: 'A RTX 5090 está disponível (início de 2026). As GPUs de servidor RTX 6000 Ada também são sólidas. A menos que você tenha orçamento ilimitado, uma RTX 5090 ou uma RTX 4090 usada são escolhas sólidas.' },
+            { q: 'Devo comprar a RTX 5090 ou esperar pela RTX 6090?', a: 'A RTX 5090 é o topo de linha atual da Nvidia para consumidores: nova custa cerca de $4.500–4.700, contra um MSRP de $1.999 (InsiderLLM, atualizado em 27 de novembro de 2026). A Nvidia não lançou uma RTX 6090, então compre para os modelos que você precisa hoje. Uma RTX 3090 usada ($1.500–1.725) é a opção de 24 GB de menor custo.' },
             { q: 'Como a quantização afeta a qualidade?', a: 'Como regra prática da comunidade (não é uma medição da PromptQuorum; varia conforme o modelo e a tarefa): o Q8 perde pouca qualidade em relação ao FP16 e o Q4_K_M costuma manter a maior parte. Valores por modelo estão nas tabelas de perplexidade do repositório do llama.cpp. Em muitas tarefas do dia a dia, a diferença entre Q4 e FP16 é pequena, mas varia conforme o modelo e a tarefa.' },
             { q: 'Posso atualizar a GPU depois?', a: 'Sim. Comece com a RTX 4070 Ti agora, migre para a RTX 5090 em 2 anos se necessário. A GPU é o componente mais substituível.' },
             { q: 'De quanta RAM eu preciso para rodar um modelo 7B localmente?', a: '8 GB de RAM é o mínimo absoluto para um modelo 7B. 16 GB é recomendado para uso confortável junto com o navegador e o SO. 32 GB dá folga para janelas de contexto maiores e multitarefa.' },
-            { q: 'Posso rodar LLMs locais no Apple Silicon (M1/M2/M3/M4/M5)?', a: 'Sim. O Apple Silicon usa memória unificada compartilhada entre CPU e GPU. O M5 Pro (64 GB, 307 GB/s) roda modelos 32B bem. O M5 Max (128 GB, até 614 GB/s) roda 70B em Q4_K_M a cerca de 12-15 tok/sec. Em um Mac de 8 GB, fique com modelos 3-4B.' },
+            { q: 'Posso rodar LLMs locais no Apple Silicon (M1/M2/M3/M4/M5)?', a: 'Sim. O Apple Silicon usa memória unificada compartilhada entre CPU e GPU. O M5 Pro (64 GB, 307 GB/s) roda modelos 32B bem. O M5 Max (128 GB, até 614 GB/s) roda 70B em Q4_K_M a cerca de 9-11 tok/sec. Em um Mac de 8 GB, fique com modelos 3-4B.' },
             { q: 'Quais são os melhores modelos llama.cpp para um MacBook com M3 e 8 GB de RAM?', a: 'Em um MacBook M3 com 8 GB de RAM, rode modelos 3-4B em Q4_K_M: Phi-4 Mini 3.8B, Llama 3.2 3B ou Gemma 3 4B. Use Ollama ou llama.cpp — ambos usam o backend de GPU Metal automaticamente. Um modelo 7B fica no limite e fará swap sob carga; mantenha o contexto abaixo de 4096 tokens. Para usar 7-8B em um Mac, 16 GB de memória unificada (cerca de 8 GB livres depois do macOS) é o mínimo prático.' },
             { q: 'Qual CPU é melhor para LLMs locais sem uma GPU?', a: 'CPUs com alta contagem de núcleos e grande cache L3: AMD Ryzen 9 7950X ou Intel Core i9-14900K. Espere 5-15 tokens/sec para modelos 7B. A inferência por CPU é 5-10× mais lenta que por GPU.' },
             { q: 'A velocidade do armazenamento afeta o desempenho do LLM local?', a: 'Sim, no momento de carregar o modelo. Um SSD NVMe (3-7 GB/s) carrega um modelo 7B em 2-5 segundos vs. 20-60 segundos em HDD. A velocidade de inferência após o carregamento não é afetada pelo armazenamento.' },
             { q: 'Posso usar múltiplas GPUs para rodar modelos maiores?', a: 'Sim, via paralelismo de tensores. Duas RTX 5090 (32 GB cada) fornecem 64 GB de VRAM, suficiente para um modelo 70B em Q4_K_M. O Ollama e o llama.cpp suportam multi-GPU via --n-gpu-layers dividido entre as placas. Se você prefere uma única placa, GPUs com 64 GB de VRAM também podem comportar um modelo de 70B em Q4_K_M ou Q5 com folga para o KV cache; compare primeiro a largura de banda de memória e o suporte de software. A seção de 70B deste guia aponta para uma lista sugerida por um fornecedor, junto com a nossa divulgação.' },
-            { q: 'Quais são os melhores LLMs locais para 16 GB de VRAM em 2026?', a: 'O Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) é uma das melhores opções para a RTX 5080 / RTX 5070 Ti / RTX 4090 de laptop. Para codificação agêntica: Devstral Small 24B Q4_K_M (16 GB, 45 tok/sec). Para raciocínio: DeepSeek-R1 14B (15 GB, 40 tok/sec). O mais novo Mistral Small 4 (março de 2026) é o sucessor de modelo único. O Llama 3.3 70B não cabe -- ele requer ~40 GB em Q4_K_M. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
-            { q: 'Uma única RTX 4090 pode rodar um modelo 70B com boa qualidade?', a: 'Não -- não com qualidade Q4_K_M. O Llama 3.3 70B em Q4_K_M requer ~39 GB de VRAM. A RTX 4090 tem 24 GB. Você pode rodá-lo em Q2_K (~24 GB), mas a qualidade cai visivelmente. Melhores opções: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (informado pelo desenvolvedor), boa codificação densa) ou DeepSeek-R1 32B Q4_K_M (~19 GB, bom raciocínio).' },
+            { q: 'Quais são os melhores LLMs locais para 16 GB de VRAM em 2026?', a: 'O Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) é uma das melhores opções para a RTX 5080 / RTX 5070 Ti / RTX 4090 de laptop. Para codificação agêntica: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/sec). Para raciocínio: DeepSeek-R1 14B (15 GB, 40 tok/sec). O mais novo Mistral Small 4 (março de 2026) é o sucessor de modelo único. O Llama 3.3 70B não cabe -- ele requer ~40 GB em Q4_K_M. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
+            { q: 'Uma única RTX 4090 pode rodar um modelo 70B com boa qualidade?', a: 'Não -- não com qualidade Q4_K_M. O Llama 3.3 70B em Q4_K_M requer ~39 GB de VRAM. A RTX 4090 tem 24 GB. Você pode rodá-lo em Q2_K (~26 GB), mas a qualidade cai visivelmente. Melhores opções: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (informado pelo desenvolvedor), boa codificação densa) ou DeepSeek-R1 32B Q4_K_M (~19 GB, bom raciocínio).' },
             { q: 'Qual é o melhor LLM local para 16 GB de RAM do sistema sem uma GPU?', a: 'O Phi-4 Mini 3.8B Q4_K_M (2,5 GB de RAM, ~25 tok/sec no Ryzen 9 7950X) é uma boa opção para inferência apenas por CPU em 16 GB de RAM do sistema. O Gemma 2 2B Q8 é o mais rápido a ~28 tok/sec. O Llama 3.1 8B Q4_K_M (4,9 GB) também cabe, mas roda a ~12 tok/sec -- lento para uso interativo. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
             { q: 'Qual é a regra prática de memória para um modelo 7B em quantização Q4?', a: 'Um modelo 7B em quantização Q4_K_M precisa de cerca de 4-5 GB de VRAM (ou RAM do sistema para inferência apenas por CPU) -- aproximadamente 0,6 GB por bilhão de parâmetros em precisão de 4 bits. Isso escala linearmente: um modelo 14B precisa de ~9 GB, um modelo 32B precisa de ~19 GB, e um modelo 70B precisa de ~40 GB, todos em Q4_K_M.' },
             { q: 'Que hardware eu preciso para rodar o GLM-5.3 localmente?', a: 'O GLM-5.3 (Z.ai; números divulgados, não verificados pela PromptQuorum) é um modelo MoE de ~750B de parâmetros. Mesmo o GGUF dinâmico mais agressivo, de 2 bits, precisa de bem mais de 128 GB de VRAM/RAM combinadas -- grande demais para uma única RTX 5090 (32 GB), uma DGX Spark de 128 GB ou um Mac Studio de 128 GB. Caminhos locais realistas são uma configuração com 4× RTX 3090/4090 e 192 GB+ de RAM do sistema, ou um Mac Studio de 512 GB (M5 Ultra), ambos via offload híbrido CPU/GPU, em velocidades lentas não verificadas pela PromptQuorum. Para a maioria dos usuários, o GLM-5.3 é, na prática, apenas para nuvem.' },
             { q: 'Mais RAM ajuda os LLMs locais além da VRAM?', a: 'A RAM do sistema dá suporte ao SO e à multitarefa, mas não aumenta a capacidade do modelo além da VRAM da GPU (para inferência acelerada por GPU). Com uma GPU, 16 GB de RAM do sistema é suficiente. Sem uma GPU, 32+ GB de RAM ajuda, mas a velocidade de inferência será 5-10× mais lenta que a baseada em GPU.' },
-            { q: 'Você pode rodar um modelo de 30B parâmetros em uma RTX 5080 vs Mac Mini M4 Pro?', a: 'RTX 5080 (16 GB de VRAM): 30B precisa de cerca de 19 GB em Q4_K_M, então não cabe por completo e exige offload parcial para a CPU (bem mais lento) ou uma quantização menor; um modelo 24B (~14 GB em Q4_K_M) cabe a cerca de 80-120 tokens/sec. Mac Mini M4 Pro (48 GB unificada): 30B roda em Q4_K_M (~19 GB) dentro dos ~40 GB que sobram depois do macOS, com 20-30 tokens/sec; Q8 (28 GB) também cabe, mas deixa pouca folga para o contexto. A RTX 5080 é 4-6× mais rápida mas menos portátil; o Mac é eficiente em energia mas mais lento. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
-            { q: 'Quais são os requisitos de hardware para rodar um LLM de codificação local em 2026?', a: 'Para bom desempenho em programação: uma GPU de 16 GB, como a RTX 4080 ou a RTX 5080, com Devstral Small 24B ou Mistral Small 3.1 24B em Q4_K_M (cabe apertado, com pouca folga de contexto). Mínimo: RTX 4070 Ti (12 GB) com Qwen3 14B Q4_K_M; modelos 24B não cabem em 12 GB. Modelos da classe 32B precisam de 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM do sistema. SSD de 500 GB.' },
-            { q: 'Uma RTX 3060 12GB ainda vale a pena para LLMs locais em 2026?', a: 'A RTX 3060 (12 GB) está datada (arquitetura de 2021). Ela lida com modelos 7B-13B em Q4 mas produz 40-60 tokens/sec. Uma RTX 5070 nova ou uma RTX 5060 Ti de 16 GB (listada a partir de $679 na Amazon EUA, segundo a Wccftech, 2026-01-27) roda 2-3× mais rápido. A RTX 3060 só vale a pena manter como GPU secundária para configurações com múltiplas placas. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
+            { q: 'Você pode rodar um modelo de 30B parâmetros em uma RTX 5080 vs Mac mini M5 Pro?', a: 'RTX 5080 (16 GB de VRAM): 30B precisa de cerca de 19 GB em Q4_K_M, então não cabe por completo e exige offload parcial para a CPU (bem mais lento) ou uma quantização menor; um modelo 24B (~14 GB em Q4_K_M) cabe a cerca de 80-120 tokens/sec. Mac mini M5 Pro (48 GB unificada): 30B roda em Q4_K_M (~19 GB) dentro dos ~40 GB que sobram depois do macOS, com 20-30 tokens/sec; Q8 (28 GB) também cabe, mas deixa pouca folga para o contexto. A RTX 5080 é 4-6× mais rápida mas menos portátil; o Mac é eficiente em energia mas mais lento. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
+            { q: 'Quais são os requisitos de hardware para rodar um LLM de codificação local em 2026?', a: 'Para bom desempenho em programação: uma GPU de 16 GB, como a RTX 4080 ou a RTX 5080, com Devstral Small 2 (24B) ou Mistral Small 3.1 24B em Q4_K_M (cabe apertado, com pouca folga de contexto). Mínimo: RTX 4070 Ti (12 GB) com Qwen3 14B Q4_K_M; modelos 24B não cabem em 12 GB. Modelos da classe 32B precisam de 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM do sistema. SSD de 500 GB.' },
+            { q: 'Uma RTX 3060 12GB ainda vale a pena para LLMs locais em 2026?', a: 'A RTX 3060 (12 GB) está datada (arquitetura de 2021). Ela lida com modelos 7B-13B em Q4 mas produz 50–70 tokens/sec. Uma RTX 5070 nova ou uma RTX 5060 Ti de 16 GB (listada a partir de ~$840, segundo a guia de compra de GPU, 2026-12-11) roda 2-3× mais rápido. A RTX 3060 só vale a pena manter como GPU secundária para configurações com múltiplas placas. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
             { q: 'De quanta VRAM você precisa para modelos 7B, 14B e 32B?', a: 'Modelos 7-8B: cerca de 4,7-5 GB em Q4_K_M, 5,7 GB em Q5_K_M, 16 GB em FP16. Modelos 14B: cerca de 9 GB em Q4_K_M e cerca de 28 GB em FP16. Modelos 30-32B: cerca de 19 GB em Q4_K_M, 22 GB em Q5_K_M, 64 GB em FP16. Some de 25% a 100% sobre os pesos para o cache KV, conforme o tamanho do contexto. O Q4_K_M é o nível de quantização recomendado para a maioria do hardware.' },
             { q: 'Qual é a melhor configuração de GPU para implantação empresarial de LLM em 2026?', a: 'Para empresas: 2× RTX 5090 (64 GB de VRAM no total) para redundância e distribuição de carga, ou A100 (80 GB) para sistemas multi-inquilino. A RTX 5090 tem MSRP de $1,999 (preço de rua ~$4,500–4,700); a A100 custa $10,000+. A orquestração baseada em Docker (vLLM, Ollama Serve) permite servir múltiplos modelos e lidar com usuários simultâneos.' },
-            { q: 'Um laptop com RTX 4070 suporta quantização de LLM?', a: 'Sim. Laptops com RTX 4070 (8 GB de VRAM) suportam quantização Q4 e Q5 para modelos 7-13B, normalmente a cerca de 50-70 tokens/sec (valor aproximado, não é uma medição da PromptQuorum). Laptops topo de linha com a GPU móvel RTX 4090 (16 GB) lidam com modelos de até 24B. A quantização é essencial para a inferência em laptop—sem ela, apenas modelos 3-7B cabem em 8 GB de VRAM.' },
+            { q: 'Um laptop com RTX 4070 suporta quantização de LLM?', a: 'Sim. Laptops com RTX 4070 (8 GB de VRAM) suportam quantização Q4 e Q5 para modelos 7-13B, normalmente a cerca de 50-70 tokens/sec (valor aproximado, não é uma medição da PromptQuorum). Laptops topo de linha com a GPU móvel RTX 4090 (16 GB) lidam com modelos de até 24B. A quantização é essencial para a inferência em laptop—sem ela, apenas modelos ~3B cabem em 8 GB de VRAM.' },
             { q: 'Quais especificações um PC de IA deve ter para rodar LLMs locais totalmente offline?', a: 'Comece pela VRAM, depois a RAM do sistema e por último os núcleos da CPU, nessa ordem, porque é a ordem em que eles limitam você. Uma placa de vídeo com 16 GB de VRAM cobre a maioria dos modelos que as pessoas realmente querem; com 24 GB, os modelos da classe 32B deixam de exigir concessões incômodas. A RAM do sistema importa em segundo lugar, e 32 GB é um piso sensato para um PC de IA que também faz outras tarefas. Os núcleos da CPU importam menos para a inferência, embora decidam a rapidez com que um modelo carrega. Rodar totalmente offline é uma questão de software, não de hardware: depois que os pesos estão no disco, o Ollama e o LM Studio geralmente conseguem funcionar com a rede desligada (downloads de modelos e verificações de atualização ainda exigem conexão, e as configurações variam conforme a versão), então essa montagem não deveria precisar de conexão com a internet para responder a um prompt. As tabelas acima dão os requisitos de sistema exatos por tamanho de modelo.' },
             { q: 'Qual LLM local roda em uma RTX 4060 (8 GB) com 16 GB de RAM do sistema?', a: 'Uma placa de vídeo de 8 GB como a RTX 4060 roda modelos 7-8B e menores: o Llama 3.1 8B em Q4_K_M (4,7 GB, cerca de 70 tok/sec) e o Qwen3 8B (cerca de 5 GB) cabem com folga, enquanto o Phi-4 Mini 3.8B (2,3 GB) e o Gemma 3 4B (cerca de 3 GB) são mais leves e rápidos. Evite modelos 13B ou maiores. Mantenha o contexto curto: um contexto de 32K adiciona cerca de 4 GB de cache KV ao Llama 3.1 8B e pode causar erros de falta de memória em 8 GB. Com 16 GB de RAM do sistema, quem faz o trabalho é a GPU; a RAM só precisa cobrir o SO e qualquer recurso à CPU. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.' },
           ],
@@ -3672,11 +3662,11 @@ schema: {
             '[Mini PCs AMD Ryzen AI Max+ (2026)](/pt/local-llms/best-amd-mini-pc-local-llm) -- Sistemas compactos: 64–128GB de memória unificada, NPU de 50 TOPS para modelos 30–70B.',
             '[Quantização de LLM Explicada](/pt/local-llms/llm-quantization-explained) -- Tabelas de VRAM Q4_K_M vs Q8_0 e trade-offs de qualidade',
             '[Como Rodar Modelos 70B em Hardware de Consumo](/pt/local-llms/70b-models-consumer-hardware) -- offload de camadas, configuração dual-GPU e expectativas de desempenho',
-            '[Melhores LLMs Locais 2026](/pt/local-llms/best-local-llms) -- modelos mais bem classificados em cada faixa de tamanho com benchmarks MMLU e HumanEval',
+            '[Melhores LLMs Locais 2026](/pt/local-llms/best-local-llms) -- modelos mais bem classificados em cada faixa de tamanho',
             '[Como Instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- configure seu hardware em 5 minutos com o runner recomendado para qualquer faixa de GPU',
             '[LLM Local em um Laptop](/pt/local-llms/local-llm-on-laptop) -- gestão térmica e dicas de RAM para inferência em laptop vs montagens de desktop',
             '[Modelos de LLM Local Pequenos](/pt/local-llms/small-local-llm-models) -- modelos abaixo de 4B para máquinas de 4-8 GB de VRAM que ainda produzem saídas úteis',
-            '[Melhores LLMs Locais para Codificação 2026](/pt/local-llms/best-local-llms-for-coding) — comparação de benchmarks Qwen3-Coder vs DeepSeek',
+            '[Melhores LLMs Locais para Codificação 2026](/pt/local-llms/best-local-llms-for-coding) — qual modelo de código rodar em cada hardware',
             '[Engenharia de Prompt para LLMs Locais](/pt/local-llms/prompt-engineering-for-local-models) -- otimize prompts para as restrições de modelos locais',
             '[Prompting de Cadeia de Pensamento](/pt/prompt-engineering/chain-of-thought-prompting) -- melhore a qualidade do raciocínio no DeepSeek-R1 e no Qwen3',
             '[Apple Silicon para LLMs Locais: Guia Completo](/pt/local-llms/apple-silicon-local-llm-guide) -- M1 ao M5 Max: memória unificada, GPU Metal e seleção de framework por faixa de chip.',
@@ -3711,7 +3701,6 @@ schema: {
             'Tom’s Hardware. (2026). Monitoramento de preços de GPU. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- Preços atuais nos EUA por placa em relação ao MSRP; os preços deste guia são valores de rua típicos, então verifique os anúncios atuais.',
             'InsiderLLM. (fonte atualizada em 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- Faixas de preços de anúncios e de vendas listadas de RTX 3090, RTX 4090, RTX 5080 e RTX 5090 em relação ao MSRP; dados de rastreamento, não ofertas nem cotações. Números da RTX 3090 usada: [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), vendas concluídas nos EUA, 13–23 de novembro de 2026.',
             'Colaboradores do llama.cpp. Placar CUDA, geração de tokens 7B Q4_0. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- Velocidades de geração informadas por desenvolvedores, usadas para os valores da RTX 4090 (186.2), RTX 5090 (290.0) e RTX 5070 Ti (176.9 tok/s); não são medições da PromptQuorum.',
-            'Wccftech. (2026-01-27). Preços da RTX 5060 Ti de 16 GB. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti de 16 GB listada a partir de $679 na Amazon EUA.',
             'Qwen Team. (2026). Ficha do modelo "Qwen3.6-27B". [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Fonte da pontuação de 77,2% no SWE-bench Verified do Qwen3.6 27B; é um valor informado pelo desenvolvedor, não uma medição da PromptQuorum.',
           ],
         },
@@ -3719,7 +3708,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Hardware para LLM Local: GPU vs Mini PC vs Mac Comparados',
+        'headline': 'Hardware para LLM Local: GPU vs Mac Comparados',
         'description': 'Requisitos de VRAM e de sistema para LLMs locais de 8 GB a modelos 70B, recomendações de GPU e Mac por orçamento e preços de rua atuais da série RTX 50.',
         'url': 'https://www.promptquorum.com/pt/local-llms/local-llm-hardware-guide',
         'datePublished': '2026-04-04',
@@ -3748,7 +3737,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'Calcule as necessidades de VRAM', 'text': 'Use a fórmula: VRAM (GB) = (Tamanho do Modelo × Bits de Quantização) ÷ 8. Exemplo: modelo 70B a 4 bits = (70 × 4) ÷ 8 = 35 GB; o Q4_K_M tem em média cerca de 4,6 bits por peso, então planeje ~40 GB.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'Escolha a faixa de GPU', 'text': 'Combine a necessidade de VRAM com a GPU: 8 GB (RTX 4060), 12 GB (RTX 5070), 16 GB (RTX 5080), 24 GB (RTX 4090 ou RTX 3090), 48 GB+ (GPU de servidor ou duas placas de 24 GB).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Planeje o armazenamento', 'text': 'Reserve 4-5 GB por modelo 7B. Para 10 modelos, precisa de um SSD de 1 TB.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Planeje o armazenamento', 'text': 'Reserve 4-5 GB por modelo 7B. Para 10 modelos ou mais, planeje um SSD de 2 TB.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'Contabilize a sobrecarga do cache KV', 'text': 'Adicione 25% de VRAM para contexto de 8K, 100% para contexto de 32K. Um modelo 7B em Q4_K_M (4,7 GB de pesos) + contexto de 32K (4 GB de cache KV) = 8,7 GB no total.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Verifique a fonte de alimentação', 'text': 'Confira a potência de PSU recomendada na ficha do fabricante de cada placa e deixe folga; placas topo de linha como a RTX 4090 e a RTX 5090 exigem uma PSU de alta potência.' },
         ],
@@ -3778,7 +3767,7 @@ schema: {
             'name': 'Devo comprar a RTX 5090 ou esperar pela RTX 6090?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'A RTX 5090 está disponível (início de 2026). As GPUs de servidor RTX 6000 Ada também são sólidas. A menos que você tenha orçamento ilimitado, uma RTX 5090 ou uma RTX 4090 usada são escolhas sólidas.',
+              'text': 'A RTX 5090 é o topo de linha atual da Nvidia para consumidores: nova custa cerca de $4.500–4.700, contra um MSRP de $1.999 (InsiderLLM, atualizado em 27 de novembro de 2026). A Nvidia não lançou uma RTX 6090, então compre para os modelos que você precisa hoje. Uma RTX 3090 usada ($1.500–1.725) é a opção de 24 GB de menor custo.',
             },
           },
           {
@@ -3810,7 +3799,7 @@ schema: {
             'name': 'Posso rodar LLMs locais no Apple Silicon (M1/M2/M3/M4/M5)?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sim. O Apple Silicon usa memória unificada compartilhada entre CPU e GPU. O M5 Pro (64 GB, 307 GB/s) roda modelos 32B bem. O M5 Max (128 GB, até 614 GB/s) roda 70B em Q4_K_M a cerca de 12-15 tok/sec. Em um Mac de 8 GB, fique com modelos 3-4B.',
+              'text': 'Sim. O Apple Silicon usa memória unificada compartilhada entre CPU e GPU. O M5 Pro (64 GB, 307 GB/s) roda modelos 32B bem. O M5 Max (128 GB, até 614 GB/s) roda 70B em Q4_K_M a cerca de 9-11 tok/sec. Em um Mac de 8 GB, fique com modelos 3-4B.',
             },
           },
           {
@@ -3850,7 +3839,7 @@ schema: {
             'name': 'Quais são os melhores LLMs locais para 16 GB de VRAM em 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'O Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) é uma das melhores opções para a RTX 5080 / RTX 5070 Ti / RTX 4090 de laptop. Para codificação agêntica: Devstral Small 24B Q4_K_M (16 GB, 45 tok/sec). Para raciocínio: DeepSeek-R1 14B (15 GB, 40 tok/sec). O mais novo Mistral Small 4 (março de 2026) é o sucessor de modelo único. O Llama 3.3 70B não cabe -- ele requer ~40 GB em Q4_K_M. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.',
+              'text': 'O Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) é uma das melhores opções para a RTX 5080 / RTX 5070 Ti / RTX 4090 de laptop. Para codificação agêntica: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/sec). Para raciocínio: DeepSeek-R1 14B (15 GB, 40 tok/sec). O mais novo Mistral Small 4 (março de 2026) é o sucessor de modelo único. O Llama 3.3 70B não cabe -- ele requer ~40 GB em Q4_K_M. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.',
             },
           },
           {
@@ -3858,7 +3847,7 @@ schema: {
             'name': 'Uma única RTX 4090 pode rodar um modelo 70B com boa qualidade?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Não -- não com qualidade Q4_K_M. O Llama 3.3 70B em Q4_K_M requer ~39 GB de VRAM. A RTX 4090 tem 24 GB. Você pode rodá-lo em Q2_K (~24 GB), mas a qualidade cai visivelmente. Melhores opções: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (informado pelo desenvolvedor), boa codificação densa) ou DeepSeek-R1 32B Q4_K_M (~19 GB, bom raciocínio).',
+              'text': 'Não -- não com qualidade Q4_K_M. O Llama 3.3 70B em Q4_K_M requer ~39 GB de VRAM. A RTX 4090 tem 24 GB. Você pode rodá-lo em Q2_K (~26 GB), mas a qualidade cai visivelmente. Melhores opções: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2% SWE-bench Verified (informado pelo desenvolvedor), boa codificação densa) ou DeepSeek-R1 32B Q4_K_M (~19 GB, bom raciocínio).',
             },
           },
           {
@@ -3895,10 +3884,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'Você pode rodar um modelo de 30B parâmetros em uma RTX 5080 vs Mac Mini M4 Pro?',
+            'name': 'Você pode rodar um modelo de 30B parâmetros em uma RTX 5080 vs Mac mini M5 Pro?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080 (16 GB de VRAM): 30B precisa de cerca de 19 GB em Q4_K_M, então não cabe por completo e exige offload parcial para a CPU (bem mais lento) ou uma quantização menor; um modelo 24B (~14 GB em Q4_K_M) cabe a cerca de 80-120 tokens/sec. Mac Mini M4 Pro (48 GB unificada): 30B roda em Q4_K_M (~19 GB) dentro dos ~40 GB que sobram depois do macOS, com 20-30 tokens/sec; Q8 (28 GB) também cabe, mas deixa pouca folga para o contexto. A RTX 5080 é 4-6× mais rápida mas menos portátil; o Mac é eficiente em energia mas mais lento. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.',
+              'text': 'RTX 5080 (16 GB de VRAM): 30B precisa de cerca de 19 GB em Q4_K_M, então não cabe por completo e exige offload parcial para a CPU (bem mais lento) ou uma quantização menor; um modelo 24B (~14 GB em Q4_K_M) cabe a cerca de 80-120 tokens/sec. Mac mini M5 Pro (48 GB unificada): 30B roda em Q4_K_M (~19 GB) dentro dos ~40 GB que sobram depois do macOS, com 20-30 tokens/sec; Q8 (28 GB) também cabe, mas deixa pouca folga para o contexto. A RTX 5080 é 4-6× mais rápida mas menos portátil; o Mac é eficiente em energia mas mais lento. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.',
             },
           },
           {
@@ -3906,7 +3895,7 @@ schema: {
             'name': 'Quais são os requisitos de hardware para rodar um LLM de codificação local em 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Para bom desempenho em programação: uma GPU de 16 GB, como a RTX 4080 ou a RTX 5080, com Devstral Small 24B ou Mistral Small 3.1 24B em Q4_K_M (cabe apertado, com pouca folga de contexto). Mínimo: RTX 4070 Ti (12 GB) com Qwen3 14B Q4_K_M; modelos 24B não cabem em 12 GB. Modelos da classe 32B precisam de 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM do sistema. SSD de 500 GB.',
+              'text': 'Para bom desempenho em programação: uma GPU de 16 GB, como a RTX 4080 ou a RTX 5080, com Devstral Small 2 (24B) ou Mistral Small 3.1 24B em Q4_K_M (cabe apertado, com pouca folga de contexto). Mínimo: RTX 4070 Ti (12 GB) com Qwen3 14B Q4_K_M; modelos 24B não cabem em 12 GB. Modelos da classe 32B precisam de 24 GB. CPU: 8+ núcleos. RAM: 16 GB de RAM do sistema. SSD de 500 GB.',
             },
           },
           {
@@ -3914,7 +3903,7 @@ schema: {
             'name': 'Uma RTX 3060 12GB ainda vale a pena para LLMs locais em 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'A RTX 3060 (12 GB) está datada (arquitetura de 2021). Ela lida com modelos 7B-13B em Q4 mas produz 40-60 tokens/sec. Uma RTX 5070 nova ou uma RTX 5060 Ti de 16 GB (listada a partir de $679 na Amazon EUA, segundo a Wccftech, 2026-01-27) roda 2-3× mais rápido. A RTX 3060 só vale a pena manter como GPU secundária para configurações com múltiplas placas. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.',
+              'text': 'A RTX 3060 (12 GB) está datada (arquitetura de 2021). Ela lida com modelos 7B-13B em Q4 mas produz 50–70 tokens/sec. Uma RTX 5070 nova ou uma RTX 5060 Ti de 16 GB (listada a partir de ~$840, segundo a guia de compra de GPU, 2026-12-11) roda 2-3× mais rápido. A RTX 3060 só vale a pena manter como GPU secundária para configurações com múltiplas placas. As velocidades são valores aproximados que variam conforme a configuração e não são medições da PromptQuorum.',
             },
           },
           {
@@ -3938,7 +3927,7 @@ schema: {
             'name': 'Um laptop com RTX 4070 suporta quantização de LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sim. Laptops com RTX 4070 (8 GB de VRAM) suportam quantização Q4 e Q5 para modelos 7-13B, normalmente a cerca de 50-70 tokens/sec (valor aproximado, não é uma medição da PromptQuorum). Laptops topo de linha com a GPU móvel RTX 4090 (16 GB) lidam com modelos de até 24B. A quantização é essencial para a inferência em laptop—sem ela, apenas modelos 3-7B cabem em 8 GB de VRAM.',
+              'text': 'Sim. Laptops com RTX 4070 (8 GB de VRAM) suportam quantização Q4 e Q5 para modelos 7-13B, normalmente a cerca de 50-70 tokens/sec (valor aproximado, não é uma medição da PromptQuorum). Laptops topo de linha com a GPU móvel RTX 4090 (16 GB) lidam com modelos de até 24B. A quantização é essencial para a inferência em laptop—sem ela, apenas modelos ~3B cabem em 8 GB de VRAM.',
             },
           },
           {
@@ -3965,12 +3954,12 @@ schema: {
         'name': 'Faixas de Hardware de GPU para LLMs Locais',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Econômica ($679+)', 'description': 'RTX 5060 Ti com 16 GB de VRAM. Roda modelos 7-13B a ~60 tokens/sec.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Econômica (~$840)', 'description': 'RTX 5060 Ti com 16 GB de VRAM. Roda modelos 7-13B a ~60 tokens/sec.' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$880)', 'description': 'RTX 5070 com 12 GB de VRAM. Roda modelos 7-14B a ~90 tokens/sec. Bom custo-benefício.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Intermediária (~$979)', 'description': 'RTX 5070 Ti com 16 GB de VRAM. Roda modelos 14-24B a ~110 tokens/sec. Desempenho sólido.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Alta (~$1,200–1,600)', 'description': 'RTX 5080 com 16 GB de VRAM. Roda modelos 14-24B a ~130 tokens/sec. Recomendada.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Topo (~$4,500–4,700 de rua)', 'description': 'RTX 5090 com 32 GB de VRAM. Roda 70B em Q4_K_M com leve offload. 290.0 tok/s com um modelo 7B Q4_0. A escassez de memória, que continua piorando, mantém os preços bem acima do MSRP de $1,999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7,000+)', 'description': 'RTX 6000 Ada / A100 com 48-80 GB de VRAM. Multiusuário, operação 24/7. Nível empresarial.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Topo (~$4,500–4,700 de rua)', 'description': 'RTX 5090 com 32 GB de VRAM. Roda 70B em Q4_K_M com offload parcial para a CPU. 290.0 tok/s com um modelo 7B Q4_0. A escassez de memória, que continua piorando, mantém os preços bem acima do MSRP de $1,999.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Servidor ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 com 80-96 GB de VRAM. Multiusuário, operação 24/7. Nível empresarial.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'IA de Desktop ($6,950)', 'description': 'NVIDIA DGX Spark com 128 GB de memória unificada. Comporta grandes modelos MoE; 70B denso roda a apenas ~3 tokens/sec devido à largura de banda de ~273 GB/s.' },
         ],
       },
@@ -3983,8 +3972,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Guia de Hardware para LLM Local', 'item': 'https://www.promptquorum.com/pt/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'O slide deck abaixo cobre: faixas de VRAM de GPU para 12/16/24 GB, melhores modelos por faixa com uso de VRAM e números aproximados de velocidade, inferência apenas por CPU em 16 GB de RAM, e flags de velocidade do llama.cpp para a RTX 4070 Ti. Baixe o PDF como cartão de referência do Guia de Hardware para LLM Local 2026.',
     },
     de: {
       designSkin: 'hub',
@@ -4010,7 +3997,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: 'Lokale-LLM-Hardware: GPU vs. Mini-PC vs. Mac im Vergleich',
+      title: 'Lokale-LLM-Hardware: GPU vs. Mac im Vergleich',
       seoTitle: 'Lokale LLM Hardware: VRAM-Grenzen nach Modellgröße',
       intro: 'Ein lokales LLM zu betreiben bedeutet, das Modell auf den VRAM deiner GPU abzustimmen. Braucht ein 7B-Modell bei Q4_K_M etwa 4-5 GB VRAM (Faustregel: rund 0,6 GB pro Milliarde Parameter bei 4-Bit) oder 8-9 GB bei Q8, ein 14B-Modell ~9 GB bei Q4_K_M und die meisten 70B-Modelle benötigen ~40 GB -- mehr, als eine einzelne RTX 4090 (24 GB) fasst. Dieser Leitfaden nennt die exakte Hardware-Anforderung pro Modellgröße, dann das beste Modell für die VRAM-Stufen 8 GB, 12 GB, 16 GB und 24 GB, was es wirklich braucht, um 70B (und das weit größere GLM-5.3) lokal zu betreiben, CPU-only-Inferenz auf 16 GB Arbeitsspeicher, MacBook-8-GB-Optionen und die aktuellen GPU-Preise nach der diesjährigen Speicherknappheit.',
       metaDescription: 'Lokale LLM Hardware: 8 GB VRAM reichen für 7B, 12 GB für 14B, 16 GB für 24B, 24 GB für 32B, 70B braucht ~40 GB. Tabelle nach Modellgröße und GPU-Grenzen.',
@@ -4038,7 +4025,7 @@ schema: {
       quickAnswerTop: {
         de: {
           question: 'Welche Hardware brauche ich, um 2026 ein lokales LLM zu betreiben?',
-          answer: 'Um 2026 ein lokales LLM zu betreiben, brauchst du mindestens eine GPU mit 8 GB VRAM (NVIDIA RTX 5060 Ti (8-GB-Variante) oder Apple M2) für 7B-Modelle, 12 GB für 14B-Modelle, 16 GB für 24B-Modelle, 24 GB für 32B-Modelle und 40 GB+ für 70B-Modelle. Faustregel für 4-Bit-Quantisierung: VRAM in GB ≈ Parameter in Milliarden × 0,6 -- ein 7B-Modell braucht demnach rund 4-5 GB. Apple Silicon (M3/M4/M5) ist für viele Nutzer eine preislich attraktive Option, weil der Unified Memory der GPU den Großteil des Arbeitsspeichers zugänglich macht. Grenzsetzende Open-Weight-MoE-Modelle wie GLM-5.3 (~750B gesamt) sind die Ausnahme -- sie brauchen deutlich über 128 GB selbst bei aggressiver 2-Bit-Quantisierung, mehr als jede einzelne Consumer-GPU oder der 128-GB-DGX-Spark fasst.',
+          answer: 'Um 2026 ein lokales LLM zu betreiben, brauchst du mindestens eine GPU mit 8 GB VRAM (NVIDIA RTX 5060 Ti (8-GB-Variante) oder ein Apple-Silicon-Mac mit 16 GB) für 7B-Modelle, 12 GB für 14B-Modelle, 16 GB für 24B-Modelle, 24 GB für 32B-Modelle und 40 GB+ für 70B-Modelle. Faustregel für 4-Bit-Quantisierung: VRAM in GB ≈ Parameter in Milliarden × 0,6 -- ein 7B-Modell braucht demnach rund 4-5 GB. Apple Silicon (M3/M4/M5) ist für viele Nutzer eine preislich attraktive Option, weil der Unified Memory der GPU den Großteil des Arbeitsspeichers zugänglich macht. Grenzsetzende Open-Weight-MoE-Modelle wie GLM-5.3 (~750B gesamt) sind die Ausnahme -- sie brauchen deutlich über 128 GB selbst bei aggressiver 2-Bit-Quantisierung, mehr als jede einzelne Consumer-GPU oder der 128-GB-DGX-Spark fasst.',
           bullets: [
             '7B-Modelle (Mistral, Phi-4 Mini): 4-5 GB VRAM bei Q4_K_M (8-GB-Karte empfohlen) — RTX 5060 Ti (8-GB-Variante), RTX 4060, Mac M2',
             '14B-Modelle (Qwen3 14B): 12 GB VRAM — RTX 5070, RTX 4070 Ti, Mac M3 Pro',
@@ -4090,14 +4077,14 @@ schema: {
             '**7B-Q4-Faustregel**: Ein 7B-Modell bei Q4_K_M-Quantisierung braucht etwa 4-5 GB VRAM (oder Arbeitsspeicher bei CPU-Inferenz) -- rund 0,6 GB pro Milliarde Parameter bei 4-Bit.',
             '**VRAM-Berechnung**: VRAM (GB) ≈ Parameter in Milliarden × Bits pro Gewicht ÷ 8. Beispiel: 70B bei 4 Bit = 70 × 4 ÷ 8 = 35 GB; echte Q4_K_M-Dateien haben im Schnitt etwa 4,6 Bit pro Gewicht, plane also ~40 GB ein.',
             '**12 GB VRAM (RTX 4070 Ti)**: Bestes Modell: Llama 3.1 8B Q8 (~9 GB, 80 tok/sec). Auch: Qwen3 8B (~8 GB, bestes mehrsprachig + Coding). Hinweis: Llama 4 Scout (17B aktiv / 109B gesamt MoE) braucht ~55 GB bei Q4 und passt NICHT in 12 GB.',
-            '**16 GB VRAM (RTX 5080 / RTX 5070 Ti)**: Bestes Modell: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/sec). Auch: Devstral Small 24B Q4_K_M für agentisches Coding. Mistral Small 4 (März 2026) ist der neuere Ein-Modell-Nachfolger, der Reasoning, Vision und Coding vereint.',
+            '**16 GB VRAM (RTX 5080 / RTX 5070 Ti)**: Bestes Modell: Mistral Small 3.1 24B Q4_K_M (~13 GB, 55 tok/sec). Auch: Devstral Small 2 (24B) Q4_K_M für agentisches Coding. Mistral Small 4 (März 2026) ist der neuere Ein-Modell-Nachfolger, der Reasoning, Vision und Coding vereint.',
             '**24 GB VRAM (RTX 4090 / RTX 3090)**: Die meisten 70B-Modelle bei Q4_K_M (~40 GB) passen NICHT. Beste Option: Qwen3.6 27B Q4_K_M (~16 GB, 77,2 % SWE-bench Verified (Herstellerangabe), starker dichter Coder) oder DeepSeek-R1 32B Q4_K_M (~19 GB, 60 tok/sec).',
-            '**CPU-only (16 GB Arbeitsspeicher)**: Llama 3.2 3B Q8 (20 tok/sec) oder Phi-4 Mini Q4_K_M (25 tok/sec). Eine RTX 4060 8 GB oder eine RTX 5060 Ti 16 GB (ab $679 bei Amazon US gelistet, laut [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) ist 5-10x schneller.',
+            '**CPU-only (16 GB Arbeitsspeicher)**: Llama 3.2 3B Q8 (20 tok/sec) oder Phi-4 Mini Q4_K_M (25 tok/sec). Eine RTX 4060 8 GB oder eine RTX 5060 Ti 16 GB (ab ~$840 gelistet, laut [GPU-Kaufberatung](/de/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) ist 5-10x schneller.',
             '**MacBook mit 8 GB RAM**: nur 3-4B-Modelle ausführen — Phi-4 Mini, Llama 3.2 3B oder Gemma 3 4B bei Q4_K_M über llama.cpp/Ollama (Metal). macOS selbst braucht mindestens 8 GB, daher bleibt auch hier kaum Spielraum und 7B passt nicht; 16 GB (rund 8 GB frei nach macOS) ist das praktische Mac-Minimum.',
-            '**Apple M5 Max (128 GB unified)**: betreibt 70B-Modelle bei Q4_K_M bequem (~12-15 tok/sec) in einem Laptop oder Mac Studio — neben Mac Studio und 128-GB-AMD-Strix-Halo-Systemen, die ebenfalls ein 70B-Modell fassen. Keines davon fasst GLM-5.3 (braucht deutlich über 128 GB selbst bei 2-Bit).',
-            '**Aktuelle Preise**: Die GDDR7-Knappheit hat sich verschärft statt entspannt -- laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15) liegt die RTX 5090 im Neuhandel bei rund $4.500–4.700 gegenüber einer UVP von $1.999, und gebraucht verkaufte RTX 4090 liegen bei $2.575–3.010 (Median $2.860); das sind Listendaten, keine Angebote. Budgetbewusste Käufer sollten auch AMDs RX 9070 XT prüfen (16 GB GDDR6, ~$690–740) -- GDDR6 ist der Knappheit weitgehend entgangen, wodurch sie bei ähnlichem VRAM deutlich günstiger ist als die RTX 5070 Ti. Kaufe aus lieferbaren Angeboten; prüfe vor dem Kauf die Live-Preise.',
+            '**Apple M5 Max (128 GB unified)**: betreibt 70B-Modelle bei Q4_K_M bequem (~9-11 tok/sec) in einem Laptop oder Mac Studio — neben Mac Studio und 128-GB-AMD-Strix-Halo-Systemen, die ebenfalls ein 70B-Modell fassen. Keines davon fasst GLM-5.3 (braucht deutlich über 128 GB selbst bei 2-Bit).',
+            '**Aktuelle Preise**: Die GDDR7-Knappheit hat sich verschärft statt entspannt -- laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15) liegt die RTX 5090 im Neuhandel bei rund $4.500–4.700 gegenüber einer UVP von $1.999, und gebraucht verkaufte RTX 4090 liegen bei $2.575–3.010 (Median $2.860); das sind Listendaten, keine Angebote. Budgetbewusste Käufer sollten auch AMDs RX 9070 XT prüfen (16 GB GDDR6, ~$820–930) -- GDDR6 ist der Knappheit weitgehend entgangen, wodurch sie bei ähnlichem VRAM deutlich günstiger ist als die RTX 5070 Ti. Kaufe aus lieferbaren Angeboten; prüfe vor dem Kauf die Live-Preise.',
             '**llama.cpp-Geschwindigkeitstipp**: Setze immer `--n-gpu-layers 99`. Allein das kann die Geschwindigkeit auf einer RTX 4070 Ti etwa verdoppeln (von ~40 auf ~85 tok/sec; ungefährer Wert, keine Messung von PromptQuorum).',
-            '**Kurzreferenz:** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-Bit = deutlich über 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU-only 16 GB = 12-28 tok/s (Die Geschwindigkeiten sind ungefähre Werte und keine Messungen von PromptQuorum; 186.2 ist eine Entwicklerangabe.)',
+            '**Kurzreferenz:** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-Bit = deutlich über 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU-only 16 GB = 12-28 tok/s (Die Geschwindigkeiten sind ungefähre Werte und keine Messungen von PromptQuorum; 186.2 ist eine Entwicklerangabe.)',
           ],
         },
         requirements: {
@@ -4126,7 +4113,7 @@ schema: {
           title: 'Hardware-Grenzen lokaler KI-Modelle',
           content: [
             '**Die Hardware-Grenze eines lokalen KI-Modells ist der Speicher, nicht die Rechenleistung: Modellgewichte und Kontext-Cache müssen in den GPU-VRAM passen (auf dem Mac in den Unified Memory), und was überläuft, läuft auf CPU und Arbeitsspeicher, meist 5-10× langsamer.** Vier Grenzen entscheiden, was läuft: VRAM-Kapazität, Speicherbandbreite, Kontextlänge und ohne GPU der Arbeitsspeicher (RAM).',
-            'Die Tabelle zeigt den Mindestspeicher je Modellgröße bei Q4_K_M, mit den Werten aus diesem Leitfaden. Der VRAM-Wert umfasst nur die Gewichte; je nach Kontextlänge kommen 25-100 % für den KV-Cache hinzu. Die CPU-only-Spalte ist eine Schätzung: Modelldatei plus rund 4 GB fürs Betriebssystem. Zu den Grenzen bei Qualität, Geschwindigkeit und Echtzeitwissen im Vergleich zu Cloud-Modellen siehe [Lokale LLMs vs. Cloud-API: Abwägungen](/de/local-llms/local-llm-limitations); weitere Tabellen nach Modellgröße bietet [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm).',
+            'Die Tabelle zeigt den Mindestspeicher je Modellgröße bei Q4_K_M, mit den Werten aus diesem Leitfaden. Der VRAM-Wert umfasst nur die Gewichte; je nach Kontextlänge kommen 25-100 % für den KV-Cache hinzu. Die CPU-only-Spalte ist eine Schätzung: Modelldatei plus rund 4 GB fürs Betriebssystem. Zu den Grenzen bei Qualität, Geschwindigkeit und Echtzeitwissen im Vergleich zu Cloud-Modellen siehe [Lokale LLMs vs. Cloud-API: Abwägungen](/de/local-llms/local-llms-vs-cloud-apis); weitere Tabellen nach Modellgröße bietet [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm).',
           ],
           columns: ['Modellgröße', 'Min. VRAM (Q4_K_M)', 'RAM nur CPU (geschätzt)', 'Bei weniger Speicher'],
           rows: [
@@ -4165,7 +4152,7 @@ schema: {
           items: [
             '**12 GB (RTX 5070, RTX 3060 12 GB):** führt 7-8B bei Q8_0 oder 14B bei Q4_K_M aus; 24B und größer passen nicht. Das 14B-Modell lässt nur etwa 3 GB für den Kontext. Details: [Beste Modelle für 12 GB VRAM](#models-12gb).',
             '**16 GB (RTX 5070 Ti, RTX 5080, RX 9070 XT):** führt 24B bei Q4_K_M (~14 GB) mit wenig Kontextreserve oder 14B bei Q8_0 aus; ab 30B ist CPU-Offload nötig. Details: [Beste Modelle für 16 GB VRAM](#models-16gb).',
-            '**24 GB (RTX 4090 gebraucht, RTX 3090):** führt 27-32B bei Q4_K_M oder Q5_K_M aus; 70B nur bei Q2_K. Details: [Welche 70B-Modelle in 24 GB passen](#models-24gb).',
+            '**24 GB (RTX 4090 gebraucht, RTX 3090):** führt 27-32B bei Q4_K_M oder Q5_K_M aus; 70B nur bei Q2_K (etwa 26 GB) mit teilweisem CPU-Offload. Details: [Welche 70B-Modelle in 24 GB passen](#models-24gb).',
           ],
         },
         bestGPUs: {
@@ -4213,28 +4200,28 @@ schema: {
             '**Die lieferbare Wahl für lokale LLMs ist die NVIDIA RTX-50-Serie (Blackwell): 5060 Ti, 5070, 5070 Ti, 5080, 5090.** Gebrauchte Karten der RTX-40-Serie (4060, 4070 Ti, 4090) werden weiterhin angeboten; gebraucht verkaufte RTX 4090 lagen bei $2.575–3.010 laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15). Die GDDR7-/Speicherknappheit hält die 50-Serie-Karten über der UVP; behandle daher jede Zahl unten als Listenwert, nicht als Angebot, und prüfe Live-Angebote vor dem Kauf. Empfehlungen nach Anwendungsfall:',
           ],
           items: [
-            '**Für 7B-Modelle (Mistral, Phi-4, Llama 3.1) — Budget:** RTX 5060 Ti 16 GB (ab $679 bei Amazon US gelistet, laut [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) oder eine RTX 4060 mit 8 GB. Betreibt jedes 7B-Modell bei Q4_K_M (~4-5 GB). Geschwindigkeit: 50–70 tok/sec. Stufe: Budget-Enthusiasten.',
-            '**Für 14B-Modelle (Qwen3 14B, DeepSeek-R1) — Mainstream:** RTX 5070 (12 GB, ~$880). Starkes Preis-Leistungs-Verhältnis unter den Neukarten. Qwen3 14B Q4_K_M läuft gut mit Reserve. Geschwindigkeit: 85–110 tok/sec. Stufe: Mainstream.',
-            '**Für 24B-Modelle (Mistral Small, Devstral) — Mittelklasse:** RTX 5070 Ti (16 GB, ~$979) oder RTX 5080 (16 GB, ~$1.200–1.600). Betreibt Mistral Small 3.1 24B und Devstral Small 24B Q4_K_M. Geschwindigkeit: 110–150 tok/sec. Stufe: Professionelle Entwickler. Budget-Alternative: AMD RX 9070 XT (16 GB GDDR6, ~$690–740) — GDDR6 ist der Knappheit weitgehend entgangen, wodurch sie bei ähnlichem VRAM unter der RTX 5070 Ti gelistet ist, auch wenn die ROCm-Werkzeugunterstützung für lokale LLMs zum Zeitpunkt der letzten Aktualisierung schmaler ist als bei CUDA (siehe [ROCm-Dokumentation](https://rocm.docs.amd.com)).',
-            '**Für 70B-Modelle (Llama 3.3) — High-End:** RTX 5090 (32 GB, $1.999 UVP, aber im Neuhandel rund $4.500–4.700 laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Quelle aktualisiert 2026-10-15) fasst 70B bei Q4_K_M mit leichtem CPU-Offload. Eine gebrauchte RTX 4090 (24 GB, gebraucht verkaufte Angebote $2.575–3.010) betreibt 70B nur bei Q2_K. Für volles Q4_K_M nutze Dual RTX 5090. Geschwindigkeit: 290,0 tok/s bei einem 7B-Q4_0-Modell (RTX 5090, von Entwicklern gemeldet, [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Stufe: Forschung + Produktion.',
+            '**Für 7B-Modelle (Mistral, Phi-4, Llama 3.1) — Budget:** RTX 5060 Ti 16 GB (ab ~$840 gelistet, laut [GPU-Kaufberatung](/de/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) oder eine RTX 4060 mit 8 GB. Betreibt jedes 7B-Modell bei Q4_K_M (~4-5 GB). Geschwindigkeit: 50–70 tok/sec. Stufe: Budget-Enthusiasten.',
+            '**Für 14B-Modelle (Qwen3 14B, DeepSeek-R1) — Mainstream:** RTX 5070 (12 GB, ~$880). Starkes Preis-Leistungs-Verhältnis unter den Neukarten. Qwen3 14B Q4_K_M läuft gut mit Reserve. Geschwindigkeit: ~80 tok/sec. Stufe: Mainstream.',
+            '**Für 24B-Modelle (Mistral Small, Devstral) — Mittelklasse:** RTX 5070 Ti (16 GB, ~$979) oder RTX 5080 (16 GB, ~$1.200–1.600). Betreibt Mistral Small 3.1 24B und Devstral Small 2 (24B) Q4_K_M. Geschwindigkeit: 55 tok/sec. Stufe: Professionelle Entwickler. Budget-Alternative: AMD RX 9070 XT (16 GB GDDR6, ~$820–930) — GDDR6 ist der Knappheit weitgehend entgangen, wodurch sie bei ähnlichem VRAM unter der RTX 5070 Ti gelistet ist, auch wenn die ROCm-Werkzeugunterstützung für lokale LLMs zum Zeitpunkt der letzten Aktualisierung schmaler ist als bei CUDA (siehe [ROCm-Dokumentation](https://rocm.docs.amd.com)).',
+            '**Für 70B-Modelle (Llama 3.3) — High-End:** RTX 5090 (32 GB, $1.999 UVP, aber im Neuhandel rund $4.500–4.700 laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Quelle aktualisiert 2026-10-15) betreibt 70B bei Q4_K_M nur mit etwa 8 GB oder mehr CPU-Offload und dadurch deutlich langsamer. Eine gebrauchte RTX 4090 (24 GB, gebraucht verkaufte Angebote $2.575–3.010) betreibt 70B nur bei Q2_K (etwa 26 GB) mit teilweisem CPU-Offload. Für volles Q4_K_M nutze Dual RTX 5090. Geschwindigkeit: 290,0 tok/s bei einem 7B-Q4_0-Modell (RTX 5090, von Entwicklern gemeldet, [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Stufe: Forschung + Produktion.',
             '**Für GLM-5.3 (~750B MoE) — Extrem:** keine einzelne Consumer-GPU reicht aus. Die 2-Bit-dynamische GGUF braucht weiterhin deutlich über 128 GB kombinierten VRAM/RAM. Realistische lokale Wege: ein 4×-RTX-3090/4090-Rig mit 192 GB+ Arbeitsspeicher oder ein Mac Studio mit 512 GB (M5 Ultra), beide über CPU/GPU-Hybrid-Offload bei geringer, von PromptQuorum nicht überprüfter Geschwindigkeit.',
             '**Ein starkes Preis-Leistungs-Verhältnis 2026:** eine einzelne RTX 5070 Ti oder 5080 (16 GB) ist der Sweetspot — sie betreibt Modelle bis 24B bei Q4_K_M ohne den Straßenpreis-Aufschlag, der derzeit auf die RTX 5090 entfällt. 27-32B-Modelle brauchen CPU-Offload oder eine 24-GB-Karte.',
-            '**Für Apple-Nutzer:** Mac M5 Max (bis 128 GB Unified Memory, ab $2.499) betreibt 70B bei Q4_K_M mit ~12-15 tok/sec — langsamer als ein Multi-GPU-Desktop, aber leise, energieeffizient und mobil.',
+            '**Für Apple-Nutzer:** Ein Mac Studio M5 Max mit 128 GB Unified Memory ($5.099) betreibt 70B bei Q4_K_M mit ~9-11 tok/sec — langsamer als ein Multi-GPU-Desktop, aber leise und energieeffizient.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': '7-13B-Modelle', 'Price': '$679+', 'Speed': '50–70 tok/s', 'Tier': 'Budget' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': '14B-Modelle', 'Price': '~$880', 'Speed': '85–110 tok/s', 'Tier': 'Mainstream' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': 'Modelle bis 24B', 'Price': '~$690–740', 'Speed': '90–130 tok/s', 'Tier': 'Budget-Alternative' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': 'Modelle bis 24B', 'Price': '~$979–1.600', 'Speed': '110–150 tok/s', 'Tier': 'Professional' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': '7-13B-Modelle', 'Price': '~$840', 'Speed': '50–70 tok/s', 'Tier': 'Budget' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': '14B-Modelle', 'Price': '~$880', 'Speed': '~80 tok/s', 'Tier': 'Mainstream' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': 'Modelle bis 24B', 'Price': '~$820–930', 'Speed': '90–130 tok/s', 'Tier': 'Budget-Alternative' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': 'Modelle bis 24B', 'Price': '~$979–1.600', 'Speed': '~55 tok/s', 'Tier': 'Professional' },
             { 'GPU': 'RTX 4090 (24 GB, gebraucht)', 'Best For': '32B, 70B (Q2)', 'Price': '~$2.575–3.010', 'Speed': '186.2 tok/s (7B Q4_0)', 'Tier': 'Gebraucht' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, leichter Offload)', 'Price': '~$2.000 UVP (~$4.500–4.700 Straße)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'High-End' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, Teil-Offload)', 'Price': '~$2.000 UVP (~$4.500–4.700 Straße)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'High-End' },
             { 'GPU': 'Dual RTX 5090', 'Best For': '70B (Q4) voll', 'Price': '~$9.000–9.400 (2×)', 'Speed': 'hier nicht gemessen', 'Tier': 'Enterprise' },
-            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': 'ab $2,499 (Basiskonfig.)', 'Speed': '~12–15 tok/s (70B)', 'Tier': 'Pro-Laptop' },
+            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': '$5,099 (Mac Studio)', 'Speed': '~9–11 tok/s (70B)', 'Tier': 'Pro-Laptop' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', 'Best For': 'GLM-5.3 (2-Bit)', 'Price': '~$6.000–12.040 (GPUs)', 'Speed': 'langsam (nicht überprüft)', 'Tier': 'Extreme MoE' },
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: 'Die Preisgestaltung ist volatil. Laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15) liegt die RTX 5090 im Neuhandel bei rund $4.500–4.700 gegenüber einer UVP von $1.999 (gebraucht verkauft $5.900–6.350), die RTX 5080 bei $1.200–1.600 gegenüber einer UVP von $999, und gebraucht verkaufte RTX 4090 liegen bei $2.575–3.010; die RTX 5060 Ti 16 GB ist ab $679 bei Amazon US gelistet ([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27). Das sind Listendaten, keine Angebote oder Zitate. Die Preise für RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada und A100 sind typische Listenwerte, die hier nicht neu erfasst wurden; prüfe vor dem Kauf stets die aktuellen Angebote. Die tok/s-Werte für RTX 4090 (186,2), RTX 5090 (290,0) und RTX 5070 Ti (176,9) sind von Entwicklern gemeldete Generierungsgeschwindigkeiten (7B Q4_0) aus dem [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). AMDs GDDR6-basierte RX 9070 XT ist eine bemerkenswerte Ausnahme: Sie ist dem Preisanstieg weitgehend entgangen. Die Zukunft der RTX 5070 Ti ist unklar: Kartenhersteller sollen Hardware Unboxed im Januar 2026 gesagt haben, dass NVIDIA sie einstellen will ([heise, 15. Januar 2026](https://heise.de/-11142989)); Verfügbarkeit prüfen, bevor ein Build darauf aufgebaut wird. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum. In den USA lagen die Verkaufspreise gebrauchter RTX 3090 bei $1.500–1.725 (Median $1.650; 225 abgeschlossene Verkäufe auf eBay US, 13.–23. November 2026, [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Die Spanne für 4× RTX 3090/4090 in der Tabelle reicht deshalb von vier gebrauchten RTX 3090 zu je $1.500 bis zu vier gebrauchten RTX 4090 zu je $3.010, nur die GPUs. Alle InsiderLLM-Angaben sind US-Marktpreise.' },
+            { type: 'warning', text: 'Die Preisgestaltung ist volatil. Laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Quelle aktualisiert 2026-10-15) liegt die RTX 5090 im Neuhandel bei rund $4.500–4.700 gegenüber einer UVP von $1.999 (gebraucht verkauft $5.900–6.350), die RTX 5080 bei $1.200–1.600 gegenüber einer UVP von $999, und gebraucht verkaufte RTX 4090 liegen bei $2.575–3.010; die RTX 5060 Ti 16 GB ist ab ~$840 gelistet ([GPU-Kaufberatung](/de/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Das sind Listendaten, keine Angebote oder Zitate. Die Preise für RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada und A100 sind typische Listenwerte, die hier nicht neu erfasst wurden; prüfe vor dem Kauf stets die aktuellen Angebote. Die tok/s-Werte für RTX 4090 (186,2), RTX 5090 (290,0) und RTX 5070 Ti (176,9) sind von Entwicklern gemeldete Generierungsgeschwindigkeiten (7B Q4_0) aus dem [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013). AMDs GDDR6-basierte RX 9070 XT ist eine bemerkenswerte Ausnahme: Sie ist dem Preisanstieg weitgehend entgangen. Die Zukunft der RTX 5070 Ti ist unklar: Kartenhersteller sollen Hardware Unboxed im Januar 2026 gesagt haben, dass NVIDIA sie einstellen will ([heise, 15. Januar 2026](https://heise.de/-11142989)); Verfügbarkeit prüfen, bevor ein Build darauf aufgebaut wird. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum. In den USA lagen die Verkaufspreise gebrauchter RTX 3090 bei $1.500–1.725 (Median $1.650; 225 abgeschlossene Verkäufe auf eBay US, 13.–23. November 2026, [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Die Spanne für 4× RTX 3090/4090 in der Tabelle reicht deshalb von vier gebrauchten RTX 3090 zu je $1.500 bis zu vier gebrauchten RTX 4090 zu je $3.010, nur die GPUs. Alle InsiderLLM-Angaben sind US-Marktpreise. Preise in US-Dollar; die Preise in Deutschland können abweichen.' },
           ],
         },
         vramMath: {
@@ -4244,7 +4231,7 @@ schema: {
             '**Die VRAM-Anforderungen hängen von drei Faktoren ab: Modellgröße (Parameter), Quantisierung (Bits pro Gewicht) und Inferenzmodus.** Nutze diese Formel, um festzustellen, ob deine GPU genug Speicher hat. Für einen interaktiven Rechner siehe den [VRAM-Rechner für lokale LLMs](/de/local-llms/vram-calculator-local-llm).',
             '**Formel:**',
             '```text\nVRAM (GB) = (Modellgroesse × Quantisierungsbits) ÷ 8\n```',
-            '**Quantisierungswerte:** FP16 = 16 Bit, Q8_0 = 8 Bit, Q5_K_M = 5 Bit, Q4_K_M = 4 Bit. Der praktische Sweetspot ist Q4_K_M -- es nutzt 4-Bit-Gewichte mit K-Quantisierung, die bei ähnlicher Größe in der Regel mehr Qualität erhält als das ältere Q4_0-Format.',
+            '**Quantisierungswerte:** FP16 = 16 Bit, Q8_0 = 8 Bit, Q5_K_M ≈ 5.5 Bit, Q4_K_M ≈ 4.6 Bit. Der praktische Sweetspot ist Q4_K_M -- es nutzt 4-Bit-Gewichte mit K-Quantisierung, die bei ähnlicher Größe in der Regel mehr Qualität erhält als das ältere Q4_0-Format.',
           ],
           columns: ['Modell', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -4262,7 +4249,7 @@ schema: {
             { type: 'keyPoint', text: '**In einem Satz:** VRAM ist der dedizierte Speicherpool der GPU -- eine der entscheidenden Zahlen, die bestimmen, welche KI-Modelle du lokal und in welcher Qualität ausführen kannst.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-de.webp',
-          imageCaption: 'VRAM-Rechner mit der Formel (Modellgröße × Bits) ÷ 8, mit Beispielen: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9,1 GB, 70B Q4_K_M = 40 GB. Q4_K_M ist der empfohlene Sweetspot für die meiste Hardware.',
+          imageCaption: 'VRAM-Rechner mit der Formel (Modellgröße × Bits) ÷ 8, mit Beispielen: 8B Q4_K_M = 4,7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M ist der empfohlene Sweetspot für die meiste Hardware.',
           imageAlt: 'Hardware-Anforderungen für lokale LLMs: VRAM-Rechner mit der Formel (Modellgröße × Bits) ÷ 8 für GPU und Mac',
         },
         kvCache: {
@@ -4271,7 +4258,7 @@ schema: {
           content: [
             '**Die VRAM-Formel (Modellgröße × Bits ÷ 8) deckt nur die Modellgewichte ab -- der KV-Cache fügt erheblichen zusätzlichen VRAM hinzu, den die meisten Leitfäden ignorieren.**',
             'Der KV-Cache speichert den Attention-Zustand für jedes Token in deinem Kontextfenster. Er wächst linear mit der Kontextlänge und bleibt während der gesamten Sitzung im VRAM.',
-            '**KV-Cache-VRAM-Formel:** `KV-Cache ≈ Layer × Heads × head_dim × 2 × Kontextlaenge × 2 Byte`',
+            '**KV-Cache-VRAM-Formel:** `KV-Cache ≈ Layer × n_kv_heads × head_dim × 2 × Kontextlaenge × 2 Byte`',
             '**Diese Werte gehen von fp16 (2 Byte pro Element) für die K- und V-Tensoren aus.** Ein quantisierter KV-Cache (z. B. `--cache-type-k q8_0` in llama.cpp) benötigt etwa die Hälfte des in der Tabelle gezeigten VRAM.',
           ],
           columns: ['Modell', '4K Kontext', '32K Kontext', '128K Kontext'],
@@ -4292,16 +4279,16 @@ schema: {
           content: '**In veröffentlichten Community-Benchmarks erreichen NVIDIA-GPUs bei vergleichbaren Preisen typischerweise mehr Token/sec als AMD-Karten bei lokaler LLM-Inferenz.** Die Abschnitte unter jeder Stufe geben konkrete Modellempfehlungen. Für einen detaillierten Benchmark-Vergleich siehe den [Leitfaden zu den besten GPUs für lokale LLMs](/de/local-llms/best-gpus-for-local-llms).',
           columns: ['Stufe', 'GPU', 'VRAM', 'Best For', 'Geschwindigkeit'],
           rows: [
-            { 'Stufe': 'Budget ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Best For': '7-13B-Modelle', 'Geschwindigkeit': '~60 tok/s' },
-            { 'Stufe': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Best For': '7-14B-Modelle', 'Geschwindigkeit': '~90 tok/s' },
+            { 'Stufe': 'Budget (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Best For': '7-13B-Modelle', 'Geschwindigkeit': '~60 tok/s' },
+            { 'Stufe': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Best For': '7-14B-Modelle', 'Geschwindigkeit': '~80 tok/s' },
             { 'Stufe': 'Mittel (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', 'Best For': '14-24B-Modelle', 'Geschwindigkeit': '~110 tok/s' },
             { 'Stufe': 'Hoch (~$1.200–1.600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', 'Best For': '14-24B-Modelle', 'Geschwindigkeit': '~130 tok/s' },
-            { 'Stufe': 'Top (~$4.500–4.700 Straße)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Best For': '70B (Q4, leichter Offload)', 'Geschwindigkeit': '290.0 tok/s (7B Q4_0)' },
-            { 'Stufe': 'Server ($7.000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', 'Best For': 'Multi-User, 70B+', 'Geschwindigkeit': 'Produktion' },
+            { 'Stufe': 'Top (~$4.500–4.700 Straße)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Best For': '70B (Q4, Teil-Offload)', 'Geschwindigkeit': '290.0 tok/s (7B Q4_0)' },
+            { 'Stufe': 'Server ($7.000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', 'Best For': 'Multi-User, 70B+', 'Geschwindigkeit': 'Produktion' },
             { 'Stufe': 'Desktop-KI ($6.950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', 'Best For': 'Große MoE-Modelle (nicht GLM-5.3)', 'Geschwindigkeit': '~3 tok/s (dichtes 70B)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'Die RTX-50-Serie (Blackwell) ist die aktuelle NVIDIA-Consumer-Generation. Die RTX 5090 (32 GB) ist die einzige Consumer-Karte in diesem Leitfaden, die ein 70B-Modell bei Q4_K_M mit leichtem Offload aufnimmt, auch wenn die sich verschärfende Speicherknappheit die Straßenpreise weit über ihre UVP von $1.999 getrieben hat.' },
+            { type: 'keyPoint', text: 'Die RTX-50-Serie (Blackwell) ist die aktuelle NVIDIA-Consumer-Generation. Die RTX 5090 (32 GB) ist die einzige Consumer-Karte in diesem Leitfaden, die ein 70B-Modell bei Q4_K_M mit teilweisem CPU-Offload aufnimmt, auch wenn die sich verschärfende Speicherknappheit die Straßenpreise weit über ihre UVP von $1.999 getrieben hat.' },
           ],
         },
         vramTiers: {
@@ -4321,12 +4308,12 @@ schema: {
             'Die Hardware bestimmt, welche Modelle du ausführen kannst; das Prompt Engineering bestimmt, wie gut sie performen. Ein gut strukturierter Prompt auf einem 7B-Modell übertrifft oft einen nachlässigen Prompt auf einem 70B-Modell. Siehe den [vollständigen Prompt-Engineering-Leitfaden](https://www.promptquorum.com/de/prompt-engineering) für Techniken, die die Ausgabequalität bei jeder Parameterzahl maximieren.',
           ],
           items: [
-            '**8 GB VRAM (RTX 5060 Ti (8-GB-Variante), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4.7 GB, ~70 tok/s) -- empfohlen. Qwen3 8B (5 GB, bestes mehrsprachig + Coding). Phi-4 Mini 3.8B (2.3 GB, am schnellsten). Gemma 3 4B (~3 GB, aktuelles kleines Google-Modell, multimodal). Vermeide 13B+-Modelle.',
+            '**8 GB VRAM (RTX 5060 Ti (8-GB-Variante), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M (4.7 GB, ~70 tok/s) -- empfohlen. Qwen3 8B (5 GB, bestes mehrsprachig + Coding). Phi-4 Mini 3.8B (2.3 GB, am schnellsten). Gemma 3 4B (~3 GB, vorherige Google-Generation vor Gemma 4, multimodal). Vermeide 13B+-Modelle.',
             '**12 GB VRAM (RTX 4070 Ti, RTX 5070, Intel B770):** Llama 3.1 8B (4.7 GB, schnell mit Reserve). Qwen3 14B Q4_K_M (8.5 GB, besseres Reasoning fürs Budget). Qwen3 8B (5 GB, bestes mehrsprachig + Coding). DeepSeek-R1 8B (5 GB, starkes Reasoning). Vermeide 30B+- und MoE-Modelle wie Llama 4 Scout (~55 GB bei Q4).',
-            '**16 GB VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, starke Qualität in der Stufe). Devstral Small 24B Q4_K_M (~16 GB) für agentisches Coding. Qwen3 14B (9 GB, schnell mit Kontextreserve). 70B-Modelle passen in dieser Stufe nicht.',
+            '**16 GB VRAM (RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M (14 GB, starke Qualität in der Stufe). Devstral Small 2 (24B) Q4_K_M (~15 GB) für agentisches Coding. Qwen3 14B (9 GB, schnell mit Kontextreserve). 70B-Modelle passen in dieser Stufe nicht.',
             '**24 GB VRAM (RTX 4090, RTX 3090):** Qwen 3.6 27B Q4_K_M (~16 GB, 77,2 % SWE-bench Verified (Herstellerangabe), starkes dichtes Coding-Modell). DeepSeek-R1 32B Q4_K_M (~19 GB, starkes Reasoning). Qwen3 32B Q5_K_M (~21 GB). Llama 3.3 70B braucht 2x 24-GB-GPUs bei Q4_K_M. Neuer: Qwen3.8 27B (18-GB-Download über Ollama, 256K Kontext).',
-            '**32 GB VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB -- braucht minimalen CPU-Offload für die letzten Layer). Qwen3 32B (19 GB, passt vollständig mit 13 GB Reserve). Für agentisches Coding ist die Kimi-K2-Linie (MoE, 1T gesamt / 32B aktiv, Modified MIT) die Schwergewichtswahl -- Kimi K2.7 Code (Juni 2026) ist die neueste, mit K2.6 als vorheriger allgemeiner Veröffentlichung; beide brauchen in dieser Stufe Quantisierung und starken Offload.',
-            '**48+ GB VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, passt vollständig). Llama 4 Scout (17B aktiv / 109B gesamt MoE, ~55 GB bei Q4 -- beste Wahl für langen Kontext 10M-Token / multimodal). Llama 4 Maverick (17B aktiv, 400B gesamt, MoE). Llama 3.3 70B Q8_0 (70 GB -- braucht 80-GB-A100). NVIDIA DGX Spark (128 GB unified) fasst jedes Open-Weight-Modell bis einschließlich 70B bei Q8_0 mit 58 GB Reserve -- aber nicht die neuesten Frontier-MoE-Modelle: GLM-5.3 (~750B gesamt) braucht deutlich über 128 GB selbst bei aggressiver 2-Bit-Quantisierung, weit über dem DGX Spark oder einem einzelnen 128-GB-Mac-Studio.',
+            '**32 GB VRAM (RTX 5090):** Llama 3.3 70B Q4_K_M (40 GB) passt nicht: Rund 8 GB oder mehr müssen auf die CPU ausgelagert werden, was deutlich langsamer ist. Qwen3 32B (19 GB) passt vollständig mit 13 GB Reserve.',
+            '**48+ GB VRAM (RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M (40 GB, passt vollständig). Llama 4 Scout (17B aktiv / 109B gesamt MoE, ~55 GB bei Q4 -- beste Wahl für langen Kontext 10M-Token / multimodal). Llama 3.3 70B Q8_0 (70 GB -- braucht 80-GB-A100). NVIDIA DGX Spark (128 GB unified) fasst jedes Open-Weight-Modell bis einschließlich 70B bei Q8_0 mit 58 GB Reserve -- aber nicht die neuesten Frontier-MoE-Modelle: GLM-5.3 (~750B gesamt) braucht deutlich über 128 GB selbst bei aggressiver 2-Bit-Quantisierung, weit über dem DGX Spark oder einem einzelnen 128-GB-Mac-Studio.',
           ],
         },
         calculator: {
@@ -4340,21 +4327,21 @@ schema: {
           title: 'Beste lokale LLMs für 16 GB VRAM',
           content: [
             '**Ein starkes lokales LLM für eine GPU mit 16 GB VRAM ist im Jahr 2026 Mistral Small 3.1 24B bei Q4_K_M: Es nutzt ~13 GB, läuft mit 55 tok/sec und gehört zu den stärksten Allzweckmodellen, die mit Kontextreserve passen.** 16-GB-Karten (NVIDIA RTX 5080, RTX 5070 Ti, RTX 4080 gebraucht oder eine RTX-4090-Laptop) gehen maximal bis 14-24B-Modelle — ein 70B-Modell braucht ~40 GB und passt nicht.',
-            'Für agentisches Coding passt Devstral Small 24B Q4_K_M bei ~16 GB; für Reasoning ist DeepSeek-R1 14B Q8_0 die Wahl. Das neuere Mistral Small 4 (März 2026) ist ein einzelnes Modell, das Reasoning, Vision und Coding vereint, und der natürliche Nachfolger als Standard der 16-GB-Klasse. Die Tabelle unten zeigt, was passt und was nicht — die Zeilen "Passt NICHT" sind der häufigste Fehler, den 16-GB-Besitzer machen.',
+            'Für agentisches Coding passt Devstral Small 2 (24B) Q4_K_M bei ~15 GB; für Reasoning ist DeepSeek-R1 14B Q8_0 die Wahl. Das neuere Mistral Small 4 (März 2026) ist ein einzelnes Modell, das Reasoning, Vision und Coding vereint, und der natürliche Nachfolger als Standard der 16-GB-Klasse. Die Tabelle unten zeigt, was passt und was nicht — die Zeilen "Passt NICHT" sind der häufigste Fehler, den 16-GB-Besitzer machen.',
           ],
           rows: [
             { 'Modell': 'Mistral Small 3.1 24B', 'Quantisierung': 'Q4_K_M', 'VRAM genutzt': '~13 GB', 'Geschwindigkeit (RTX 4080)': '55 tok/sec', 'Best For': 'Allgemeiner Chat', 'Passt 16 GB?': '✅ Ja' },
-            { 'Modell': 'Devstral Small 24B', 'Quantisierung': 'Q4_K_M', 'VRAM genutzt': '~16 GB', 'Geschwindigkeit (RTX 4080)': '45 tok/sec', 'Best For': 'Agentisches Coding', 'Passt 16 GB?': '✅ Knapp' },
+            { 'Modell': 'Devstral Small 2 (24B)', 'Quantisierung': 'Q4_K_M', 'VRAM genutzt': '~15 GB', 'Geschwindigkeit (RTX 4080)': '45 tok/sec', 'Best For': 'Agentisches Coding', 'Passt 16 GB?': '✅ Knapp' },
             { 'Modell': 'Qwen3 14B', 'Quantisierung': 'Q8_0', 'VRAM genutzt': '~15 GB', 'Geschwindigkeit (RTX 4080)': '45 tok/sec', 'Best For': 'Coding + Reasoning', 'Passt 16 GB?': '✅ Ja' },
             { 'Modell': 'DeepSeek-R1 14B', 'Quantisierung': 'Q8_0', 'VRAM genutzt': '~15 GB', 'Geschwindigkeit (RTX 4080)': '40 tok/sec', 'Best For': 'Mathe + Analyse', 'Passt 16 GB?': '✅ Ja' },
-            { 'Modell': 'Llama 3.1 8B', 'Quantisierung': 'FP16', 'VRAM genutzt': '~16 GB', 'Geschwindigkeit (RTX 4080)': '70 tok/sec', 'Best For': 'Schnellste Antworten', 'Passt 16 GB?': '✅ Knapp' },
+            { 'Modell': 'Llama 3.1 8B', 'Quantisierung': 'FP16', 'VRAM genutzt': '~16 GB', 'Geschwindigkeit (RTX 4080)': '70 tok/sec', 'Best For': 'Schnellste Antworten', 'Passt 16 GB?': '❌' },
             { 'Modell': 'Llama 3.3 70B', 'Quantisierung': 'Q4_K_M', 'VRAM genutzt': '~39 GB', 'Geschwindigkeit (RTX 4080)': '--', 'Best For': '--', 'Passt 16 GB?': '❌ Nein (braucht 39 GB)' },
           ],
           columns: ['Modell', 'Quantisierung', 'VRAM genutzt', 'Geschwindigkeit (RTX 4080)', 'Best For', 'Passt 16 GB?'],
           callouts: [
-            { type: 'proTip', text: '🏆 Eine Top-Wahl für 16 GB: Mistral Small 3.1 24B Q4_K_M bei ~13 GB, 55 tok/sec. Für agentisches Coding nutze Devstral Small 24B (Mistral AI, Frankreich) mit 45 tok/sec. starkes Reasoning: DeepSeek-R1 14B Q8_0 mit 40 tok/sec. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
+            { type: 'proTip', text: '🏆 Eine Top-Wahl für 16 GB: Mistral Small 3.1 24B Q4_K_M bei ~13 GB, 55 tok/sec. Für agentisches Coding nutze Devstral Small 2 (24B) (Mistral AI, Frankreich) mit 45 tok/sec. Für starkes Reasoning: DeepSeek-R1 14B Q8_0 mit 40 tok/sec. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
             { type: 'warning', text: 'RTX-4090-Laptop-GPUs haben 16 GB VRAM (nicht 24 GB). Sie teilen sich dieselbe Modellobergrenze wie die RTX-4080-Desktop.' },
-            { type: 'keyPoint', text: 'Wann auf 24 GB aufrüsten (RTX-4090-Desktop): nur wenn du 32B+-Modelle bei Q8 brauchst oder zwei Modelle gleichzeitig ohne Neuladen ausführen willst.' },
+            { type: 'keyPoint', text: 'Wann auf 24 GB aufrüsten (RTX-4090-Desktop): nur wenn du 32B+-Modelle bei Q4–Q5 brauchst oder zwei Modelle gleichzeitig ohne Neuladen ausführen willst.' },
           ],
         },
         modelsFor12GB: {
@@ -4375,14 +4362,14 @@ schema: {
           columns: ['Modell', 'Quantisierung', 'VRAM genutzt', 'Geschwindigkeit (RTX 4070 Ti)', 'Best For', 'Passt 12 GB?'],
           callouts: [
             { type: 'proTip', text: '🏆 Eine Top-Wahl für 12 GB: Llama 3.1 8B Q8_0 bei ~9 GB, 80 tok/sec. Für besseres Reasoning auf derselben Karte nutze Qwen3 14B Q4_K_M bei ~8,5 GB. Llama 4 Scout passt nicht -- seine 109B MoE-Experten brauchen ~55 GB bei Q4. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
-            { type: 'keyPoint', text: 'RTX 3060 12GB ist der Budget-Einstieg auf dem Gebrauchtmarkt. Sie betreibt alle 12-GB-Modelle, aber mit ~60-70 tok/sec gegenüber ~80-90 tok/sec auf der RTX 4070 Ti aufgrund der älteren Speicherarchitektur.' },
+            { type: 'keyPoint', text: 'RTX 3060 12GB ist der Budget-Einstieg auf dem Gebrauchtmarkt. Sie betreibt alle 12-GB-Modelle, aber mit ~50–70 tok/sec gegenüber ~80-90 tok/sec auf der RTX 4070 Ti aufgrund der älteren Speicherarchitektur.' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: 'Welche 70B-Modelle passen tatsächlich in 24 GB VRAM (RTX 4090)?',
           content: [
-            '**Die Hardware-Anforderung, um ein 70B-Modell lokal in brauchbarer Q4_K_M-Qualität zu betreiben, beträgt ~40 GB VRAM — eine einzelne 24-GB-RTX-4090 reicht also nicht.** Deine realen Optionen für 70B im Jahr 2026 sind: 2x RTX 5090 (64 GB kombiniert), eine RTX 5090 (32 GB) mit leichtem CPU-Offload, eine Server-GPU mit 48-80 GB (RTX 6000 Ada / A100) oder ein Apple M5 Max / 128-GB-Unified-Memory-System. Das häufige Missverständnis ist, dass "Q4 klein ist" — bei 70B Parametern braucht selbst Q4 ~40 GB.',
+            '**Die Hardware-Anforderung, um ein 70B-Modell lokal in brauchbarer Q4_K_M-Qualität zu betreiben, beträgt ~40 GB VRAM — eine einzelne 24-GB-RTX-4090 reicht also nicht.** Deine realen Optionen für 70B im Jahr 2026 sind: 2x RTX 5090 (64 GB kombiniert), eine RTX 5090 (32 GB) mit etwa 8 GB oder mehr CPU-Offload (deutlich langsamer), eine Server-GPU mit 48-80 GB (RTX 6000 Ada / A100) oder ein Apple M5 Max / 128-GB-Unified-Memory-System. Das häufige Missverständnis ist, dass "Q4 klein ist" — bei 70B Parametern braucht selbst Q4 ~40 GB.',
             'Auf einer einzelnen 24-GB-Karte ist die bessere Strategie ein 27-32B-Modell, das starke Qualität liefert und bequem mit Kontextreserve passt. Qwen3.6 27B bei Q4_K_M ist ein starkes dichtes Coding-Modell (77,2 % SWE-bench Verified (Herstellerangabe)); DeepSeek-R1 32B ist eine starke Reasoning-Wahl. Eine 24-GB-GPU kann 70B nur bei Q2_K fassen, wo die Qualität merklich fällt. Siehe [wie man 70B-Modelle auf 24 GB VRAM betreibt](/de/local-llms/run-70b-models-24gb-vram) für Offload- und Dual-GPU-Techniken. Noch neuer ist Qwen3.8 27B (Ollama `qwen3.8:27b`, ein 18-GB-Download mit 256K Kontextfenster); es ist die Wahl der 27B-Klasse in unserem [Ranking der besten lokalen LLMs](/de/local-llms/best-local-llms) und passt auf eine 24-GB-Karte.',
             '**Wenn Sie 64 GB ohne Dual-Karten-Aufbau wünschen: Es gibt einzelne GPUs mit 64 GB VRAM, die einen Vergleich wert sind.** Bei dieser Kapazität passt ein 70B-Modell in Q4_K_M (~40 GB) oder Q5 (45 GB+) auf eine einzelne Karte, mit Reserve für den KV cache und ein längeres Kontextfenster. Prüfen Sie vor dem Kauf Speicherbandbreite, Software-Unterstützung (CUDA, ROCm oder andere), Leistungsaufnahme und Garantie der jeweiligen Karte, denn Geschwindigkeit und Kompatibilität variieren und können von einem Dual-RTX-5090-Setup abweichen. Eine Übersicht über Karten dieser Klasse bietet die [64-GB-Grafikkarten-Kollektion von Orange Hardwares](https://www.orangehardwares.com/collections/64-gb-graphics-cards) (vom Anbieter vorgeschlagener Link).',
             '**Offenlegung:** Orange Hardwares hat uns diesen Link vorgeschlagen. PromptQuorum hat keine geschäftliche Beziehung zu Orange Hardwares und erhält dafür weder eine Zahlung noch eine Provision oder sonstige Vergütung. Der Link ist mit „vom Anbieter vorgeschlagener Link“ beschriftet und trägt das Attribut rel="sponsored", stellt keine Empfehlung dar, und wir haben die dort aufgeführten Karten, Preise oder die Verfügbarkeit weder getestet noch überprüft.',
@@ -4392,7 +4379,7 @@ schema: {
             { 'Modell': 'DeepSeek-R1 32B', 'Quantisierung': 'Q4_K_M', 'VRAM benötigt': '~19 GB', 'Passt 24 GB?': '✅ Ja', 'Geschwindigkeit (RTX 4090)': '60 tok/sec', 'Anmerkungen': 'starkes Reasoning, starke Gesamtqualität' },
             { 'Modell': 'Qwen3 32B', 'Quantisierung': 'Q5_K_M', 'VRAM benötigt': '~21 GB', 'Passt 24 GB?': '✅ Ja', 'Geschwindigkeit (RTX 4090)': '55 tok/sec', 'Anmerkungen': 'Hohe Qualität, exzellentes Coding + Instruction' },
             { 'Modell': 'Qwen3 32B', 'Quantisierung': 'Q8_0', 'VRAM benötigt': '~34 GB', 'Passt 24 GB?': '❌ Nein', 'Geschwindigkeit (RTX 4090)': '--', 'Anmerkungen': 'Erfordert 48-GB-GPU' },
-            { 'Modell': 'Llama 3.3 70B', 'Quantisierung': 'Q2_K', 'VRAM benötigt': '~24 GB', 'Passt 24 GB?': '⚠️ Gerade so', 'Geschwindigkeit (RTX 4090)': '30 tok/sec', 'Anmerkungen': 'Passt, aber Q2-Qualität ist merklich verschlechtert' },
+            { 'Modell': 'Llama 3.3 70B', 'Quantisierung': 'Q2_K', 'VRAM benötigt': '~26 GB', 'Passt 24 GB?': '❌ Nein', 'Geschwindigkeit (RTX 4090)': '--', 'Anmerkungen': 'Braucht teilweisen CPU-Offload; Q2-Qualität ist merklich schlechter' },
             { 'Modell': 'Llama 3.3 70B', 'Quantisierung': 'Q4_K_M', 'VRAM benötigt': '~39 GB', 'Passt 24 GB?': '❌ Nein', 'Geschwindigkeit (RTX 4090)': '--', 'Anmerkungen': 'Braucht 2x RTX 4090 oder A100 80 GB' },
           ],
           columns: ['Modell', 'Quantisierung', 'VRAM benötigt', 'Passt 24 GB?', 'Geschwindigkeit (RTX 4090)', 'Anmerkungen'],
@@ -4426,7 +4413,7 @@ schema: {
           id: 'cpu-inference',
           title: 'Welche Modelle laufen gut auf 16 GB Arbeitsspeicher ohne GPU?',
           content: [
-            '**Ohne GPU kann ein Rechner mit 16 GB Arbeitsspeicher 3B-7B-Modelle mit 8-20 Token/sec über CPU-Inferenz ausführen.** Der Engpass ist die Speicherbandbreite, nicht die RAM-Kapazität -- CPUs haben weit niedrigere Bandbreite als GPUs, weshalb die Inferenz 5-10x langsamer ist.',
+            '**Ohne GPU kann ein Rechner mit 16 GB Arbeitsspeicher 3B-7B-Modelle mit 8–30 Token/sec über CPU-Inferenz ausführen.** Der Engpass ist die Speicherbandbreite, nicht die RAM-Kapazität -- CPUs haben weit niedrigere Bandbreite als GPUs, weshalb die Inferenz 5-10x langsamer ist.',
             'Auf 16 GB Arbeitsspeicher lautet die praktische Regel: Modelldateigröße + 4 GB Betriebssystem-Overhead ≤ 16 GB. Ein 7B-Modell bei Q4_K_M (4,9 GB) passt, lässt aber wenig Reserve für lange Kontexte. Die Tabelle unten zeigt realistische Optionen.',
             'Für einen vollständigen, geschwindigkeitsoptimierten Modellleitfaden, der CPU-only, 4 GB, 6 GB und 8 GB VRAM-Stufen abdeckt, siehe **[Schnellste lokale LLMs für schwache PCs](/de/local-llms/fastest-local-llms-low-end-pcs)**.',
           ],
@@ -4440,7 +4427,7 @@ schema: {
           columns: ['Modell', 'Quantisierung', 'RAM genutzt', 'Geschwindigkeit (Ryzen 9 7950X)', 'Best For', 'Anmerkungen'],
           callouts: [
             { type: 'proTip', text: '🏆 Bestes für 16 GB RAM, keine GPU: Phi-4 Mini 3.8B Q4_K_M (2,5 GB, 25 tok/sec). Liefert überraschend starkes Coding und Reasoning für seine Größe. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
-            { type: 'keyPoint', text: 'CPU- vs. GPU-Geschwindigkeit in der Realität: Eine gebrauchte NVIDIA RTX 3060 12 GB betreibt Llama 3.1 8B mit 70+ tok/sec -- 5-8x schneller als der Ryzen 9 7950X bei CPU-only-Inferenz. Wenn Geschwindigkeit zählt, kaufe eine GPU, bevor du RAM ergänzt.' },
+            { type: 'keyPoint', text: 'CPU- vs. GPU-Geschwindigkeit in der Realität: Eine gebrauchte NVIDIA RTX 3060 12 GB betreibt Llama 3.1 8B mit 50–70 tok/sec -- 5-8x schneller als der Ryzen 9 7950X bei CPU-only-Inferenz. Wenn Geschwindigkeit zählt, kaufe eine GPU, bevor du RAM ergänzt.' },
             { type: 'warning', text: 'Ein 7B-Modell auf 16 GB RAM mit CPU-only auszuführen lässt weniger als 7 GB für Betriebssystem und Browser. Bei langen Gesprächskontexten (32k+ Token) wächst die Modelldatei über ihre Basisgröße hinaus und kann RAM-Erschöpfung verursachen. Halte die Kontextgröße auf 16-GB-CPU-only-Rechnern unter 4096.' },
           ],
         },
@@ -4476,8 +4463,8 @@ schema: {
           title: 'Welchen Hardware-Build solltest du kaufen?',
           content: '**Einen lokalen LLM-Rechner von Grund auf zu bauen bedeutet, zuerst die GPU zu priorisieren, dann CPU und RAM.** Hier sind drei realistische Konfigurationen. Für Multi-GPU-Builds siehe den [Multi-GPU-Leitfaden für lokale LLMs](/de/local-llms/multi-gpu-local-llms). Für Heimautomatisierungs-Setups passen kompakte Mini-PCs oft besser als vollwertige Desktop-Builds — siehe den [besten Mini-PC für Home Assistant mit lokaler KI →](/de/smart-home/best-mini-pc-home-assistant-local-ai). Die Budgetbeträge sind grobe Planungswerte ohne Preisbeobachtung; prüfe aktuelle Angebote.',
           rows: [
-            { 'Budget': '$1500 (Einstieg)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-13B', 'Cost': 'Realistisch' },
-            { 'Budget': '$2500 (solide)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '13-24B', 'Cost': 'Empfohlen' },
+            { 'Budget': '$1500 (Einstieg)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-14B', 'Cost': 'Realistisch' },
+            { 'Budget': '$2500 (solide)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '14-24B', 'Cost': 'Empfohlen' },
             { 'Budget': '$8,550+ (High-End)', 'GPU': '2× RTX 4090 (gebraucht)', 'CPU': 'Ryzen 9 7950X', 'RAM': '128 GB', 'Models': 'Beliebig (70B+)', 'Cost': 'Überdimensioniert für privat' },
           ],
           columns: ['Budget', 'GPU', 'CPU', 'RAM', 'Models', 'Cost'],
@@ -4488,10 +4475,10 @@ schema: {
           content: [
             'Wenn der Kauf einer dedizierten GPU außerhalb deines Budgets liegt oder dein Laptop zu alt ist, um moderne Inferenz-Engines zu unterstützen, **sind lokale LLMs für dich 2026 möglicherweise nicht kosteneffizient**.',
             '**Berechne die echten Kosten:**',
-            '- **Lokal**: Hardware im Voraus (eine RTX 5060 Ti 16 GB ist ab $679 gelistet, eine RTX 5090 liegt im Neuhandel bei rund $4.500–4.700; siehe den Preishinweis oben) + Strom + Wartung über 2–3 Jahre',
+            '- **Lokal**: Hardware im Voraus (eine RTX 5060 Ti 16 GB ist ab ~$840 gelistet, eine RTX 5090 liegt im Neuhandel bei rund $4.500–4.700; siehe den Preishinweis oben) + Strom + Wartung über 2–3 Jahre',
             '- **Cloud**: nutzungsabhängige API-Gebühren (aktuelle Preisseite des Anbieters prüfen)',
             'Für Gelegenheitsnutzer sind nutzungsabhängige Cloud-APIs oft günstiger und erfordern keine Hardware. Für Vielnutzer (> 10M Token/Monat) kann sich lokal früher amortisieren, abhängig von der gekauften Hardware, der Nutzung und der verglichenen API.',
-            '**[Vergleiche die vollständigen Kosten- und Leistungsabwägungen lokal vs. Cloud](https://www.promptquorum.com/de/local-llms/local-llm-limitations)**, um deinen Break-even-Punkt zu finden. Viele Entwickler stellen fest, dass die Cloud für ihr tatsächliches Nutzungsverhalten günstiger ist.',
+            '**[Vergleiche die vollständigen Kosten- und Leistungsabwägungen lokal vs. Cloud](https://www.promptquorum.com/de/local-llms/local-llms-vs-cloud-apis)**, um deinen Break-even-Punkt zu finden. Viele Entwickler stellen fest, dass die Cloud für ihr tatsächliches Nutzungsverhalten günstiger ist.',
             'Du suchst bereits unterhalb der empfohlenen VRAM-Stufen? Siehe [Beste lokale KI-App für einen schwachen PC](/de/power-local-llm/best-local-ai-app-low-end-pc), welche Modell- und App-Kombinationen tatsächlich auf 8 GB oder weniger laufen.',
             'Noch nicht bereit zu kaufen? Sie können auch [eine Cloud-GPU stundenweise mieten](/de/power-local-llm/best-cloud-gpu-providers), um ein Modell auf einer größeren Karte zu testen, bevor Sie Geld in Hardware investieren.',
           ],
@@ -4505,7 +4492,7 @@ schema: {
           rows: [
             { 'Flag': '--n-gpu-layers 99', 'What It Does': 'Lagert alle Layer auf die GPU aus', 'Impact': '+100-150 % Geschwindigkeit', 'Default': 'Versionsabhängig', 'Notes': 'Wichtigstes Flag -- setze dies immer zuerst' },
             { 'Flag': '--threads [cores]', 'What It Does': 'CPU-Threads für die Prompt-Verarbeitung', 'Impact': '+10-15 % Geschwindigkeit', 'Default': 'Alle Threads (inkl. HT)', 'Notes': 'Teste zuerst die Zahl der physischen Kerne; zusätzliche Threads bringen oft nichts.' },
-            { 'Flag': '--ctx-size 2048', 'What It Does': 'KV-Cache- / Kontextfenstergröße', 'Impact': 'Spart 0,5-8 GB VRAM', 'Default': '4096', 'Notes': '2048 = ~0,5 GB zusätzlicher VRAM. 32768 = ~8 GB zusätzlich. Nur bei Bedarf erhöhen.' },
+            { 'Flag': '--ctx-size 2048', 'What It Does': 'KV-Cache- / Kontextfenstergröße', 'Impact': 'Spart 0,5-8 GB VRAM', 'Default': '4096', 'Notes': '2048 = ~0,5 GB zusätzlicher VRAM. 32768 = ~4 GB zusätzlich. Nur bei Bedarf erhöhen.' },
             { 'Flag': '--n-batch 512', 'What It Does': 'Batch-Größe der Prompt-Verarbeitung', 'Impact': '+5-10 % Durchsatz', 'Default': '512', 'Notes': 'Guter Standard. Für Batch-Workloads auf 1024 erhöhen, falls der VRAM reicht.' },
             { 'Flag': '--flash-attn', 'What It Does': 'Flash-Attention-2-Kernel', 'Impact': '-20-30 % VRAM bei langem Kontext', 'Default': 'Deaktiviert', 'Notes': 'Verfügbar seit llama.cpp b2900. Reduziert VRAM für Kontexte > 8k Token.' },
           ],
@@ -4517,7 +4504,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: 'Führe `ollama ps` aus, um zu bestätigen, dass dein Modell auf der GPU geladen ist. Wenn die GPU-Auslastung in `nvidia-smi` während der Generierung 0 % zeigt, leiten die Treiber nicht korrekt zu CUDA. Installiere das NVIDIA CUDA Toolkit neu und starte Ollama neu.' },
-            { type: 'keyPoint', text: 'RTX-4070-Ti-Geschwindigkeitsreferenz (ungefähre Werte, keine Messung von PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 90-95 tok/sec. Diese setzen --n-gpu-layers 99 und --ctx-size 2048 voraus.' },
+            { type: 'keyPoint', text: 'RTX-4070-Ti-Geschwindigkeitsreferenz (ungefähre Werte, keine Messung von PromptQuorum): Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 85 tok/sec. Diese setzen --n-gpu-layers 99 und --ctx-size 2048 voraus.' },
             { type: 'warning', text: '--ctx-size über 8192 auf einer 12-GB-GPU zu erhöhen, verursacht eine Rückverlagerung der Modell-Layer auf die CPU, wenn der KV-Cache den verbleibenden VRAM erschöpft. Wenn die Geschwindigkeit bei langen Gesprächen plötzlich fällt, reduziere die Kontextgröße oder nutze --flash-attn.' },
           ],
         },
@@ -4546,17 +4533,17 @@ schema: {
           title: 'Kann Mac-Hardware lokale LLMs ausführen?',
           content: [
             '**Apple Silicon (M-Serie) betreibt lokale LLMs effizient mit Unified Memory, der zwischen CPU und GPU geteilt wird.** Der Basis-M5 erschien im Oktober 2025; M5 Pro und M5 Max folgten im März 2026. Apple misst bis zu 4x schnellere LLM-Prompt-Verarbeitung (Time-to-First-Token) auf M5 Pro/Max gegenüber der M4-Generation, wobei die Zuwächse bei der Token-Generierung bescheidener ausfallen.',
-            'Der M5 Max mit 128 GB Unified Memory (bis zu 614 GB/s) betreibt 70B-Modelle bei Q4_K_M bequem — etwa 12-15 tok/sec — im Laptop- oder Mac-Studio-Formfaktor. Der M5 Pro (bis zu 64 GB unified, 307 GB/s) bewältigt 32B-Modelle mit großzügiger Reserve für KV-Cache und Multitasking. Beachte, dass der M5 Max den Bedarf von GLM-5.3 selbst bei 2-Bit noch weit verfehlt -- ein Bereich, in dem Apples Unified-Memory-Obergrenze mehr zählt als reine Geschwindigkeit.',
+            'Der M5 Max mit 128 GB Unified Memory (bis zu 614 GB/s) betreibt 70B-Modelle bei Q4_K_M bequem — etwa 9-11 tok/sec — im Laptop- oder Mac-Studio-Formfaktor. Der M5 Pro (bis zu 64 GB unified, 307 GB/s) bewältigt 32B-Modelle mit großzügiger Reserve für KV-Cache und Multitasking. Beachte, dass der M5 Max den Bedarf von GLM-5.3 selbst bei 2-Bit noch weit verfehlt -- ein Bereich, in dem Apples Unified-Memory-Obergrenze mehr zählt als reine Geschwindigkeit.',
             '**Apple hat die Mac-mini- und Mac-Studio-Reihe am 25. August 2026 aufgefrischt, Auslieferung ab 22. September 2026.** Der Mac mini kommt jetzt in den Konfigurationen M6 (ab $899 mit 16 GB, bis zu 32 GB Unified Memory, bis zu 170 GB/s) und M5 Pro (ab $1.699, bis zu 64 GB, 307 GB/s). Der Mac Studio steigt auf M5 Max (ab $2.499, bis zu 128 GB) und M5 Ultra (ab $5.499 mit 96 GB, bis zu 256 GB oder 512 GB in der Top-Konfiguration -- das 512-GB-Modell ist seit dem 28. Oktober 2026 bestellbar, ab $22.299). Der bisherige M4 Mac mini (ab $599) und der M4 Pro Mac mini (bis $2.299, maximal 64 GB) sowie der vorherige Mac Studio M4 Max / M3 Ultra sind jetzt die Vorgängergeneration.',
-            'Das erste unabhängige M5-Ultra-Ergebnis, das wir geprüft haben (BGR, 21. September 2026; 256-GB-Modell, Qwen 3.8 27B in 4 Bit mit LM Studio), lag bei rund 55 tok/s gegenüber rund 40 auf einem M3 Ultra; für den M6 haben wir keine unabhängigen Inferenzwerte gefunden, und Apple hat keine eigenen, von Dritten verifizierten Werte veröffentlicht. Erstmals kann ein einzelner Mac GLM-5.3 (~750B MoE, deutlich über 128 GB bei 2-Bit) theoretisch im Unified Memory unterbringen: Die Top-Konfiguration des Mac Studio M5 Ultra mit 512 GB übertrifft diesen Bedarf mit deutlichem Spielraum. Bis reale Benchmarks vorliegen, bleibt ein 4x-RTX-3090/4090-Rig der besser dokumentierte lokale Weg für Modelle der GLM-5.3-Klasse.',
+            'Das erste unabhängige M5-Ultra-Ergebnis, das wir geprüft haben (BGR, 21. September 2026; 256-GB-Modell, Qwen 3.8 27B in 4 Bit mit LM Studio), lag bei rund 55 tok/s gegenüber rund 40 auf einem M3 Ultra; für den M6 haben wir keine unabhängigen Inferenzwerte gefunden, und Apple hat keine eigenen, von Dritten verifizierten Werte veröffentlicht. Ein einzelner Mac kann GLM-5.3 (~750B MoE, deutlich über 128 GB bei 2-Bit) theoretisch im Unified Memory unterbringen: Die Top-Konfiguration des Mac Studio M5 Ultra mit 512 GB übertrifft diesen Bedarf mit deutlichem Spielraum. Bis reale Benchmarks vorliegen, bleibt ein 4x-RTX-3090/4090-Rig der besser dokumentierte lokale Weg für Modelle der GLM-5.3-Klasse.',
             '**Auf einem MacBook mit 8 GB RAM bleib bei 3-4B-Modellen.** Da der Unified Memory zwischen Betriebssystem und Modell geteilt wird, passen in 8 GB realistisch Phi-4 Mini 3.8B, Llama 3.2 3B oder Gemma 3 4B bei Q4_K_M über Ollama oder llama.cpp (beide nutzen automatisch das Metal-GPU-Backend). macOS braucht mindestens 8 GB, daher bleibt auch hier kaum Spielraum; ein 7B-Modell passt bei 8 GB nicht und swappt unter Last. 16 GB (rund 8 GB frei nach macOS) ist das praktische Minimum für 7-8B-Modelle auf einem Mac.',
           ],
           rows: [
             { 'Mac': 'M-Serie 8 GB (Air / Basis)', 'GPU Memory': '8 GB unified', 'Best For': '3-4B-Modelle (Phi-4 Mini, Gemma 3 4B)', 'Limitation': '7B passt nicht; macOS braucht selbst 8 GB' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'GPU Memory': '18 GB unified', 'Best For': '7-8B-Modelle (schnell)', 'Limitation': 'Kann 14B langsam ausführen' },
             { 'Mac': 'Mac mini M6 (ab $899)', 'GPU Memory': '16–32 GB unified, bis zu 170 GB/s', 'Best For': '7-8B-Modelle (16 GB), 14B (32 GB)', 'Limitation': 'Kein Spielraum für 32B+' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini, ab $1.699)', 'GPU Memory': '64 GB unified, 307 GB/s', 'Best For': '32B-Modelle bequem', 'Limitation': 'Llama 4 Scout (~55 GB bei Q4) lässt wenig Reserve' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio, ab $2.499)', 'GPU Memory': '128 GB unified, bis zu 614 GB/s', 'Best For': '70B-Modelle bei Q4_K_M', 'Limitation': '~12-15 tok/sec bei 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'GPU Memory': '64 GB unified, 307 GB/s', 'Best For': '32B-Modelle bequem', 'Limitation': 'Llama 4 Scout (~55 GB bei Q4) lässt wenig Reserve' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'GPU Memory': '128 GB unified, bis zu 614 GB/s', 'Best For': '70B-Modelle bei Q4_K_M', 'Limitation': '~9-11 tok/sec bei 70B' },
             { 'Mac': 'Mac Studio M5 Ultra (ab $5.499)', 'GPU Memory': '96-512 GB unified', 'Best For': '70B+ und große MoE-Modelle', 'Limitation': '512 GB ab $22.299 (bestellbar seit 28. Okt.)' },
           ],
           columns: ['Mac', 'GPU Memory', 'Best For', 'Limitation'],
@@ -4569,8 +4556,8 @@ schema: {
           ],
           items: [
             '**Consumer (RTX 5090)**: ~$2.000 UVP (~$4.500–4.700 Straße), 32 GB VRAM, Einzelnutzer, für Einzelnutzer ausgelegt; bei Dauerlast rund um die Uhr kann zusätzliche Kühlung nötig sein (Herstellerangaben prüfen).',
-            '**Server (RTX 6000 Ada)**: ~$7.000, 48 GB VRAM, ausgelegt für 24/7-Betrieb, bessere Kühlung, Fehlerkorrektur.',
-            '**Empfehlung**: Beginne mit einer RTX 5090. Wenn du 70B-Modelle 24/7 für mehrere Nutzer betreibst, rüstest du auf Dual A100 oder RTX 6000 Ada auf.',
+            '**Server, vorherige Generation (RTX 6000 Ada)**: ~$7.000, 48 GB VRAM, ausgelegt für 24/7-Betrieb, bessere Kühlung, Fehlerkorrektur. Der Nachfolger RTX PRO 6000 Blackwell hat 96 GB.',
+            '**Empfehlung**: Beginne mit einer RTX 5090. Wenn du 70B-Modelle 24/7 für mehrere Nutzer betreibst, rüstest du auf Dual A100 oder RTX PRO 6000 Blackwell auf.',
           ],
         },
         dgxSpark: {
@@ -4586,7 +4573,7 @@ schema: {
           title: 'NVIDIA DGX Spark: 128-GB-Desktop-KI-Computer',
           content: [
             '**Der NVIDIA DGX Spark ($6.950 seit dem 2. Oktober 2026, hoch vom Startpreis $3.999) ist ein kompakter 128-GB-Desktop-KI-Computer, der Llama 3.3 70B bei Q8_0 vollständig im Unified Memory halten kann.** Apple Mac Studio / MacBook Pro mit 128 GB und AMD-Strix-Halo-128-GB-Systeme können dasselbe, er ist also nicht einzigartig — aber er kommt mit NVIDIAs CUDA-Software-Stack.',
-            'Gebaut auf dem GB10 Grace Blackwell Superchip, erschien der DGX Spark im Oktober 2025 mit 128 GB LPDDR5x Unified Memory. Hinweis: seine reale Speicherbandbreite beträgt ~273 GB/s, daher ist die Token-Generierung bei dichtem 70B langsam — ein unabhängiger Testbericht von [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) nennt rund 3 tok/sec Decoding bei Llama 3.1 70B (FP8, SGLang). Die Schlagzeilen-FP4-Rechenleistung übersetzt sich nicht in schnelles Single-Stream-Decoding. Der DGX Spark eignet sich am besten für große Mixture-of-Experts-Modelle (Llama 4 Scout/Maverick, Kimi K2), bei denen nur ein Bruchteil der Parameter pro Token aktiviert -- aber seine 128-GB-Obergrenze ist nicht unbegrenzt: GLM-5.3 (~750B gesamt) braucht deutlich über 128 GB selbst bei 2-Bit-Quantisierung und passt nicht in einen einzelnen DGX Spark.',
+            'Gebaut auf dem GB10 Grace Blackwell Superchip, erschien der DGX Spark im Oktober 2025 mit 128 GB LPDDR5x Unified Memory. Hinweis: seine reale Speicherbandbreite beträgt ~273 GB/s, daher ist die Token-Generierung bei dichtem 70B langsam — ein unabhängiger Testbericht von [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) nennt rund 3 tok/sec Decoding bei Llama 3.1 70B (FP8, SGLang). Die Schlagzeilen-FP4-Rechenleistung übersetzt sich nicht in schnelles Single-Stream-Decoding. Der DGX Spark eignet sich am besten für große Mixture-of-Experts-Modelle (Llama 4 Scout), bei denen nur ein Bruchteil der Parameter pro Token aktiviert -- aber seine 128-GB-Obergrenze ist nicht unbegrenzt: GLM-5.3 (~750B gesamt) braucht deutlich über 128 GB selbst bei 2-Bit-Quantisierung und passt nicht in einen einzelnen DGX Spark.',
           ],
           columns: ['Spec', 'Wert'],
           rows: [
@@ -4614,14 +4601,14 @@ schema: {
             '**Netzteil und Kühlung ignorieren.** NVIDIA nennt für die [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) 450 W Board-Leistung und 850 W erforderliche Systemleistung, für die [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 575 W und 1.000 W. Prüfe die vom Kartenhersteller empfohlene Netzteilleistung, plane Reserve ein und sorge für gute Gehäuse-Luftströmung. Dies ist keine Beratung zur elektrischen Sicherheit.',
             '**Denken, eine alte GPU funktioniert.** Die RTX 2080 ist etwa 10x langsamer als die RTX 4070 Ti (ungefährer Wert, keine Messung von PromptQuorum). Moderne GPU-Architektur übertrifft frühere Generationen deutlich.',
             '**Den KV-Cache-VRAM nicht zusätzlich zu den Modellgewichten einrechnen:** Ein 7B-Modell bei Q4_K_M umfasst 4,7 GB Gewichte -- aber mit einem 32K-Kontextfenster fügt der KV-Cache ~4 GB mehr hinzu, insgesamt ~8,7 GB. Auf einer 8-GB-Karte verursacht das OOM-Fehler. Füge je nach Kontextlänge immer 25-100 % zur Modellgröße hinzu.',
-            '**Hardwarekosten als einzige Kosten behandeln:** Wenn du dir 16+ GB RAM oder eine dedizierte GPU nicht leisten kannst, können Cloud-APIs bei geringem Volumen weniger kosten (aktuelle Anbieterpreise prüfen). Siehe [Lokales LLM vs. Cloud: Kostenanalyse](/de/local-llms/local-llm-limitations) für die vollständige Abwägung.',
+            '**Hardwarekosten als einzige Kosten behandeln:** Wenn du dir 16+ GB RAM oder eine dedizierte GPU nicht leisten kannst, können Cloud-APIs bei geringem Volumen weniger kosten (aktuelle Anbieterpreise prüfen). Siehe [Lokales LLM vs. Cloud: Kostenanalyse](/de/local-llms/local-llms-vs-cloud-apis) für die vollständige Abwägung.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: 'Welche regionalen Compliance-Regeln gelten für lokale LLM-Hardware?',
           content: [
-            '**EU (DSGVO + EU AI Act):** LLMs lokal zu betreiben hält alle Inferenzdaten innerhalb deiner Infrastruktur und kann für den Inferenzschritt selbst die Frage der grenzüberschreitenden Datenübermittlung nach DSGVO Artikel 44 entschärfen. Die Pflichten des EU AI Act für eigenständige Hochrisiko-KI-Systeme (Anhang III) sollten ursprünglich ab dem 2. August 2026 gelten, doch ein vorgeschlagenes "Digital Omnibus on AI" würde dieses Datum auf den 2. Dezember 2027 verschieben (mit in regulierten Produkten eingebetteter Hochrisiko-KI auf den 2. August 2028); der Gesetzgebungsstand wurde bei der letzten Aktualisierung noch als offen berichtet, prüfen Sie daher den aktuellen Text auf EUR-Lex, bevor Sie sich auf eines der Daten stützen. Die Transparenzpflichten nach Artikel 50 des AI Act gelten weiterhin nach dem ursprünglichen Zeitplan. Lokale Inferenz hält die Daten in der eigenen Infrastruktur, was bei Datenresidenz-Pflichten hilft; ob ein Einsatz konform ist, hängt weiterhin vom Gesamtaufbau ab.',
+            '**EU (DSGVO + EU AI Act):** LLMs lokal zu betreiben hält alle Inferenzdaten innerhalb deiner Infrastruktur und kann für den Inferenzschritt selbst die Frage der grenzüberschreitenden Datenübermittlung nach DSGVO Artikel 44 entschärfen. Die Pflichten des EU AI Act für eigenständige Hochrisiko-KI-Systeme (Anhang III) sollten ursprünglich ab dem 2. August 2026 gelten; der Digital Omnibus on AI, in Kraft seit dem 27. Juli 2026, hat diesen Termin auf den 2. Dezember 2027 verschoben (in regulierte Produkte eingebettete Hochrisiko-KI: 2. August 2028). Die Transparenzpflichten nach Artikel 50 des AI Act gelten weiterhin nach dem ursprünglichen Zeitplan. Lokale Inferenz hält die Daten in der eigenen Infrastruktur, was bei Datenresidenz-Pflichten hilft; ob ein Einsatz konform ist, hängt weiterhin vom Gesamtaufbau ab.',
             '**Japan (APPI):** Japans APPI-Novelle von 2022 verschärfte die Regeln zu Datenpannen-Meldungen und grenzüberschreitenden Übermittlungen, schreibt aber keine KI-spezifische Datenminimierung vor (sie stützt sich auf allgemeine Zweckbindungspflichten). Relevanter für KI sind Japans APPI-Reformpaket 2025 und sein erstes KI-Gesetz — das KI-Förderungsgesetz (in Kraft seit Juni 2025), ein innovationsfreundlicher Rahmen ohne Strafen. On-Premises-LLM-Hardware hält personenbezogene Daten für Dokumentenverarbeitung und Kundensupport-Automatisierung innerhalb deiner Infrastruktur.',
             '**China:** Die vorläufigen Maßnahmen der chinesischen Cyberspace Administration of China (CAC) für generative KI-Dienste (gültig ab August 2023) verlangen von Anbietern mit Einfluss auf die öffentliche Meinung, eine CAC-Sicherheitsbewertung und Algorithmus-Meldung abzuschließen. Seit dem 1. September 2025 schreibt China zudem die Kennzeichnung KI-generierter Inhalte nach den CAC-Kennzeichnungsmaßnahmen und dem nationalen Standard GB 45438-2025 vor. Lokale Hardware mit Open-Weight-Modellen zu betreiben kann bei internem Unternehmenseinsatz die Abhängigkeit von API-Anbietern verringern; ob ein Einsatz die chinesischen Anforderungen erfüllt, hängt weiterhin vom Gesamtaufbau ab. Dieser Abschnitt ist ein allgemeiner Überblick und keine Rechtsberatung; lass deinen konkreten Einsatz von qualifizierten Fachleuten prüfen.',
           ],
@@ -4632,27 +4619,27 @@ schema: {
           faqs: [
             { q: 'Kann ich ein 70B-Modell auf einem Laptop ausführen?', a: 'Nur mit starker Quantisierung (Q2, 2-Bit) und CPU-Ausweich. Unpraktisch. Laptops eignen sich für 7B-Modelle. Für 70B nutze einen Desktop mit rund 48 GB kombiniertem VRAM (etwa zwei 24-GB-Karten) oder ein System mit 128 GB Unified Memory.' },
             { q: 'Ist die RTX 4090 für den privaten Gebrauch überdimensioniert?', a: 'Nicht, wenn du 27-32B-Modelle oder mehrere kleinere Modelle gleichzeitig betreibst. Eine einzelne 24-GB-Karte fasst kein 70B-Modell bei Q4_K_M. Für reinen 7B-Chat reicht die RTX 4070 Ti. Die RTX 4090 ist eine leistungsfähige Option, wenn du Flexibilität willst; prüfe Verfügbarkeit und Gebrauchtpreise (gebraucht verkaufte Angebote $2.575–3.010 laut InsiderLLM-Tracker, Quelle aktualisiert 2026-10-15).' },
-            { q: 'Soll ich die RTX 5090 kaufen oder auf die RTX 6090 warten?', a: 'Die RTX 5090 ist verfügbar (Anfang 2026). RTX-6000-Ada-Server-GPUs sind ebenfalls solide. Sofern du kein unbegrenztes Budget hast, sind eine RTX 5090 oder eine gebrauchte RTX 4090 starke Optionen.' },
+            { q: 'Soll ich die RTX 5090 kaufen oder auf die RTX 6090 warten?', a: 'Die RTX 5090 ist Nvidias aktuelles Consumer-Flaggschiff: neu rund $4.500–4.700 bei einer UVP von $1.999 (InsiderLLM, Stand 27. November 2026). Eine RTX 6090 hat Nvidia nicht veröffentlicht, kaufe also nach den Modellen, die du jetzt brauchst. Eine gebrauchte RTX 3090 ($1.500–1.725) ist die günstigere 24-GB-Option.' },
             { q: 'Wie beeinflusst die Quantisierung die Qualität?', a: 'Als grobe Faustregel aus der Community (keine Messung von PromptQuorum; abhängig von Modell und Aufgabe): Q8 verliert gegenüber FP16 kaum Qualität, Q4_K_M behält meist den größten Teil. Bei vielen alltäglichen Aufgaben ist der Unterschied zwischen Q4 und FP16 gering. Modellspezifische Werte zeigen die Perplexity-Tabellen im llama.cpp-Repository.' },
             { q: 'Kann ich die GPU später aufrüsten?', a: 'Ja. Beginne jetzt mit der RTX 4070 Ti, rüstest in 2 Jahren bei Bedarf auf die RTX 5090 auf. Die GPU ist die am leichtesten austauschbare Komponente.' },
             { q: 'Wie viel RAM brauche ich, um ein 7B-Modell lokal auszuführen?', a: '8 GB RAM ist das absolute Minimum für ein 7B-Modell. 16 GB werden für bequeme Nutzung neben Browser und Betriebssystem empfohlen. 32 GB geben Reserve für größere Kontextfenster und Multitasking.' },
-            { q: 'Kann ich lokale LLMs auf Apple Silicon (M1/M2/M3/M4/M5) ausführen?', a: 'Ja. Apple Silicon nutzt Unified Memory, der zwischen CPU und GPU geteilt wird. Der M5 Pro (64 GB, 307 GB/s) betreibt 32B-Modelle gut. Der M5 Max (128 GB, bis zu 614 GB/s) betreibt 70B bei Q4_K_M mit rund 12-15 tok/sec. Auf einem 8-GB-Mac bleib bei 3-4B-Modellen.' },
+            { q: 'Kann ich lokale LLMs auf Apple Silicon (M1/M2/M3/M4/M5) ausführen?', a: 'Ja. Apple Silicon nutzt Unified Memory, der zwischen CPU und GPU geteilt wird. Der M5 Pro (64 GB, 307 GB/s) betreibt 32B-Modelle gut. Der M5 Max (128 GB, bis zu 614 GB/s) betreibt 70B bei Q4_K_M mit rund 9-11 tok/sec. Auf einem 8-GB-Mac bleib bei 3-4B-Modellen.' },
             { q: 'Was sind die besten llama.cpp-Modelle für ein MacBook mit M3 und 8 GB RAM?', a: 'Auf einem MacBook M3 mit 8 GB RAM führe 3-4B-Modelle bei Q4_K_M aus: Phi-4 Mini 3.8B, Llama 3.2 3B oder Gemma 3 4B. Nutze Ollama oder llama.cpp — beide nutzen automatisch das Metal-GPU-Backend. Ein 7B-Modell ist grenzwertig und swappt unter Last; halte den Kontext unter 4096 Token. Für 7-8B-Nutzung auf einem Mac ist 16 GB Unified Memory (rund 8 GB frei nach macOS) das praktische Minimum.' },
             { q: 'Welche CPU ist die beste für lokale LLMs ohne GPU?', a: 'CPUs mit hoher Kernzahl und großem L3-Cache: AMD Ryzen 9 7950X oder Intel Core i9-14900K. Erwarte 5-15 Token/sec für 7B-Modelle. CPU-Inferenz ist 5-10x langsamer als GPU.' },
             { q: 'Beeinflusst die Speichergeschwindigkeit die Leistung lokaler LLMs?', a: 'Ja, beim Modellladen. Eine NVMe-SSD (3-7 GB/s) lädt ein 7B-Modell in 2-5 Sekunden gegenüber 20-60 Sekunden auf einer HDD. Die Inferenzgeschwindigkeit nach dem Laden ist vom Speicher unbeeinflusst.' },
             { q: 'Kann ich mehrere GPUs nutzen, um größere Modelle auszuführen?', a: 'Ja, via Tensor-Parallelismus. Zwei RTX 5090 (je 32 GB) liefern 64 GB VRAM, genug für ein 70B-Modell bei Q4_K_M. Ollama und llama.cpp unterstützen Multi-GPU via --n-gpu-layers, aufgeteilt auf die Karten. Wenn Sie eine einzelne Karte bevorzugen, können auch GPUs mit 64 GB VRAM ein 70B-Modell in Q4_K_M oder Q5 mit Reserve für den KV cache aufnehmen; vergleichen Sie zuerst Speicherbandbreite und Software-Unterstützung. Der 70B-Abschnitt dieses Leitfadens verlinkt auf eine vom Anbieter vorgeschlagene Übersicht, zusammen mit unserer Offenlegung.' },
-            { q: 'Was sind die besten lokalen LLMs für 16 GB VRAM im Jahr 2026?', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) ist eine Top-Wahl für RTX 5080 / RTX 5070 Ti / RTX-4090-Laptop. Für agentisches Coding: Devstral Small 24B Q4_K_M (16 GB, 45 tok/sec). Für Reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). Das neuere Mistral Small 4 (März 2026) ist der Ein-Modell-Nachfolger. Llama 3.3 70B passt nicht -- es braucht ~40 GB bei Q4_K_M. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
-            { q: 'Kann eine einzelne RTX 4090 ein 70B-Modell in guter Qualität ausführen?', a: 'Nein -- nicht in Q4_K_M-Qualität. Llama 3.3 70B bei Q4_K_M braucht ~39 GB VRAM. Die RTX 4090 hat 24 GB. Du kannst es bei Q2_K (~24 GB) ausführen, aber die Qualität fällt merklich. Bessere Optionen: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2 % SWE-bench Verified (Herstellerangabe), starkes dichtes Coding) oder DeepSeek-R1 32B Q4_K_M (~19 GB, starkes Reasoning).' },
+            { q: 'Was sind die besten lokalen LLMs für 16 GB VRAM im Jahr 2026?', a: 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) ist eine Top-Wahl für RTX 5080 / RTX 5070 Ti / RTX-4090-Laptop. Für agentisches Coding: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/sec). Für Reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). Das neuere Mistral Small 4 (März 2026) ist der Ein-Modell-Nachfolger. Llama 3.3 70B passt nicht -- es braucht ~40 GB bei Q4_K_M. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
+            { q: 'Kann eine einzelne RTX 4090 ein 70B-Modell in guter Qualität ausführen?', a: 'Nein -- nicht in Q4_K_M-Qualität. Llama 3.3 70B bei Q4_K_M braucht ~39 GB VRAM. Die RTX 4090 hat 24 GB. Du kannst es bei Q2_K (~26 GB) ausführen, aber die Qualität fällt merklich. Bessere Optionen: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2 % SWE-bench Verified (Herstellerangabe), starkes dichtes Coding) oder DeepSeek-R1 32B Q4_K_M (~19 GB, starkes Reasoning).' },
             { q: 'Was ist das beste lokale LLM für 16 GB Arbeitsspeicher ohne GPU?', a: 'Phi-4 Mini 3.8B Q4_K_M (2,5 GB RAM, ~25 tok/sec auf Ryzen 9 7950X) ist eine gute Option für CPU-only-Inferenz auf 16 GB Arbeitsspeicher. Gemma 2 2B Q8 ist am schnellsten mit ~28 tok/sec. Llama 3.1 8B Q4_K_M (4,9 GB) passt ebenfalls, läuft aber mit ~12 tok/sec -- langsam für interaktive Nutzung. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
             { q: 'Was ist die Speicher-Faustregel für ein 7B-Modell bei Q4-Quantisierung?', a: 'Ein 7B-Modell bei Q4_K_M-Quantisierung braucht etwa 4-5 GB VRAM (oder Arbeitsspeicher bei CPU-only-Inferenz) -- rund 0,6 GB pro Milliarde Parameter bei 4-Bit-Präzision. Das skaliert linear: ein 14B-Modell braucht ~9 GB, ein 32B-Modell braucht ~19 GB und ein 70B-Modell braucht ~40 GB, jeweils bei Q4_K_M.' },
             { q: 'Welche Hardware brauche ich, um GLM-5.3 lokal zu betreiben?', a: 'GLM-5.3 (Z.ai; berichtete Angaben, von PromptQuorum nicht überprüft) ist ein 750-Milliarden-Parameter-MoE-Modell (ca.). Selbst die aggressivste 2-Bit-dynamische GGUF braucht deutlich über 128 GB kombinierten VRAM/RAM -- zu groß für eine einzelne RTX 5090 (32 GB), einen 128-GB-DGX-Spark oder einen 128-GB-Mac-Studio. Realistische lokale Wege sind ein 4×-RTX-3090/4090-Rig mit 192 GB+ Arbeitsspeicher oder ein Mac Studio mit 512 GB (M5 Ultra), beide über CPU/GPU-Hybrid-Offload bei geringer, von PromptQuorum nicht überprüfter Geschwindigkeit. Für die meisten Nutzer ist GLM-5.3 faktisch nur in der Cloud sinnvoll nutzbar.' },
             { q: 'Hilft mehr RAM lokalen LLMs über den VRAM hinaus?', a: 'Der Arbeitsspeicher unterstützt Betriebssystem und Multitasking, erhöht aber nicht die Modellkapazität über den GPU-VRAM hinaus (bei GPU-beschleunigter Inferenz). Mit einer GPU reichen 16 GB Arbeitsspeicher. Ohne GPU helfen 32+ GB RAM, aber die Inferenzgeschwindigkeit ist 5-10x langsamer als GPU-basiert.' },
-            { q: 'Kann man ein 30B-Parameter-Modell auf einer RTX 5080 vs. Mac Mini M4 Pro ausführen?', a: 'RTX 5080 (16 GB VRAM): 30B braucht bei Q4_K_M etwa 19 GB, passt also nicht vollständig und erfordert teilweises CPU-Offloading (deutlich langsamer) oder eine niedrigere Quantisierung; ein 24B-Modell (~14 GB bei Q4_K_M) passt mit etwa 80-120 Token/sec. Mac Mini M4 Pro (48 GB unified): 30B läuft bei Q4_K_M (~19 GB) innerhalb der rund 40 GB, die nach macOS übrig bleiben, mit 20-30 Token/sec; Q8 (28 GB) passt ebenfalls, lässt aber wenig Platz für den Kontext. Die RTX 5080 ist 4-6x schneller, aber weniger mobil; der Mac ist energieeffizient, aber langsamer. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
-            { q: 'Was sind die Hardware-Anforderungen, um 2026 ein lokales Coding-LLM zu betreiben?', a: 'Für gute Coding-Leistung: eine 16-GB-GPU wie die RTX 4080 oder RTX 5080 mit Devstral Small 24B oder Mistral Small 3.1 24B bei Q4_K_M (passt knapp, wenig Kontextreserve). Minimum: RTX 4070 Ti (12 GB) mit Qwen3 14B Q4_K_M; 24B-Modelle passen nicht in 12 GB. Modelle der 32B-Klasse brauchen 24 GB. CPU: 8+ Kerne. RAM: 16 GB Arbeitsspeicher. 500 GB SSD.' },
-            { q: 'Lohnt sich eine RTX 3060 12GB 2026 noch für lokale LLMs?', a: 'Die RTX 3060 (12 GB) ist veraltet (Architektur von 2021). Sie bewältigt 7B-13B-Modelle bei Q4, liefert aber 40-60 Token/sec. Eine neue RTX 5070 oder eine RTX 5060 Ti 16 GB (ab $679 bei Amazon US gelistet, laut Wccftech, 2026-01-27) läuft 2-3x schneller. Die RTX 3060 lohnt sich nur, um sie als sekundäre GPU für Multi-Karten-Setups zu behalten. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
+            { q: 'Kann man ein 30B-Parameter-Modell auf einer RTX 5080 vs. Mac mini M5 Pro ausführen?', a: 'RTX 5080 (16 GB VRAM): 30B braucht bei Q4_K_M etwa 19 GB, passt also nicht vollständig und erfordert teilweises CPU-Offloading (deutlich langsamer) oder eine niedrigere Quantisierung; ein 24B-Modell (~14 GB bei Q4_K_M) passt mit etwa 80-120 Token/sec. Mac mini M5 Pro (48 GB unified): 30B läuft bei Q4_K_M (~19 GB) innerhalb der rund 40 GB, die nach macOS übrig bleiben, mit 20-30 Token/sec; Q8 (28 GB) passt ebenfalls, lässt aber wenig Platz für den Kontext. Die RTX 5080 ist 4-6x schneller, aber weniger mobil; der Mac ist energieeffizient, aber langsamer. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
+            { q: 'Was sind die Hardware-Anforderungen, um 2026 ein lokales Coding-LLM zu betreiben?', a: 'Für gute Coding-Leistung: eine 16-GB-GPU wie die RTX 4080 oder RTX 5080 mit Devstral Small 2 (24B) oder Mistral Small 3.1 24B bei Q4_K_M (passt knapp, wenig Kontextreserve). Minimum: RTX 4070 Ti (12 GB) mit Qwen3 14B Q4_K_M; 24B-Modelle passen nicht in 12 GB. Modelle der 32B-Klasse brauchen 24 GB. CPU: 8+ Kerne. RAM: 16 GB Arbeitsspeicher. 500 GB SSD.' },
+            { q: 'Lohnt sich eine RTX 3060 12GB 2026 noch für lokale LLMs?', a: 'Die RTX 3060 (12 GB) ist veraltet (Architektur von 2021). Sie bewältigt 7B-13B-Modelle bei Q4, liefert aber 50–70 Token/sec. Eine neue RTX 5070 oder eine RTX 5060 Ti 16 GB (ab ~$840 gelistet, laut GPU-Kaufberatung, 2026-12-11) läuft 2-3x schneller. Die RTX 3060 lohnt sich nur, um sie als sekundäre GPU für Multi-Karten-Setups zu behalten. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
             { q: 'Wie viel VRAM brauchen 7B-, 14B- und 32B-Modelle?', a: '7-8B-Modelle: rund 4,7-5 GB bei Q4_K_M, 5,7 GB bei Q5_K_M, 16 GB bei FP16. 14B-Modelle: rund 9 GB bei Q4_K_M und rund 28 GB bei FP16. 30-32B-Modelle: rund 19 GB bei Q4_K_M, 22 GB bei Q5_K_M, 64 GB bei FP16. Je nach Kontextlänge kommen 25-100 % für den KV-Cache auf die Gewichte hinzu. Q4_K_M ist die empfohlene Quantisierungsstufe für die meiste Hardware.' },
             { q: 'Was ist die beste GPU-Konfiguration für Enterprise-LLM-Deployment 2026?', a: 'Für Enterprise: 2× RTX 5090 (64 GB VRAM gesamt) für Redundanz und Lastverteilung oder A100 (80 GB) für Multi-Tenant-Systeme. Die RTX 5090 hat eine UVP von $1.999 (Straßenpreis ~$4.500–4.700); die A100 $10.000+. Docker-basierte Orchestrierung (vLLM, Ollama Serve) ermöglicht Multi-Modell-Serving und gleichzeitige Nutzerbedienung.' },
-            { q: 'Unterstützt ein RTX-4070-Laptop LLM-Quantisierung?', a: 'Ja. RTX-4070-Laptops (8 GB VRAM) unterstützen Q4- und Q5-Quantisierung für 7-13B-Modelle, typischerweise mit etwa 50-70 Token/sec (ungefährer Wert, keine Messung von PromptQuorum). Höherwertige Laptops mit der RTX-4090-Mobile-GPU (16 GB) bewältigen bis zu 24B-Modelle. Quantisierung ist für Laptop-Inferenz unerlässlich—ohne sie passen nur 3-7B-Modelle in 8 GB VRAM.' },
+            { q: 'Unterstützt ein RTX-4070-Laptop LLM-Quantisierung?', a: 'Ja. RTX-4070-Laptops (8 GB VRAM) unterstützen Q4- und Q5-Quantisierung für 7-13B-Modelle, typischerweise mit etwa 50-70 Token/sec (ungefährer Wert, keine Messung von PromptQuorum). Höherwertige Laptops mit der RTX-4090-Mobile-GPU (16 GB) bewältigen bis zu 24B-Modelle. Quantisierung ist für Laptop-Inferenz unerlässlich—ohne sie passen nur ~3B-Modelle in 8 GB VRAM.' },
             { q: 'Welches lokale LLM läuft auf einer RTX 4060 (8 GB) mit 16 GB Arbeitsspeicher?', a: 'Eine 8-GB-Karte wie die RTX 4060 betreibt 7-8B-Modelle und kleinere: Llama 3.1 8B bei Q4_K_M (4,7 GB, rund 70 tok/sec) und Qwen3 8B (rund 5 GB) passen mit Reserve, Phi-4 Mini 3.8B (2,3 GB) und Gemma 3 4B (rund 3 GB) sind leichter und schneller. Modelle ab 13B sind zu vermeiden. Der Kontext sollte kurz bleiben: Ein 32K-Kontext fügt Llama 3.1 8B rund 4 GB KV-Cache hinzu und kann auf 8 GB zu Speicherfehlern (OOM) führen. Bei 16 GB Arbeitsspeicher übernimmt die GPU die Arbeit; der Arbeitsspeicher muss nur das Betriebssystem und einen möglichen CPU-Fallback abdecken. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.' },
             { q: 'Welche Spezifikationen sollte ein KI-PC haben, um lokale LLMs vollständig offline auszuführen?', a: 'Entscheidend ist die Reihenfolge VRAM, Arbeitsspeicher, CPU-Kerne — in dieser Reihenfolge werden sie zum Engpass. Eine Karte mit 16 GB VRAM deckt die meisten Modelle ab, die man tatsächlich nutzen will; bei 24 GB brauchen Modelle der 32B-Klasse keine unbequemen Kompromisse mehr. Der Arbeitsspeicher kommt an zweiter Stelle, und 32 GB sind eine sinnvolle Untergrenze für einen KI-PC, der auch andere Aufgaben erledigt. Die CPU-Kerne spielen für die Inferenz die geringste Rolle, bestimmen aber, wie schnell ein Modell geladen wird. Ob vollständig offline gearbeitet werden kann, ist eine Software- und keine Hardwarefrage: Liegen die Gewichte auf der Platte, können Ollama und LM Studio in der Regel auch bei abgeschaltetem Netzwerk laufen (Modell-Downloads und Update-Prüfungen benötigen weiterhin eine Verbindung, und die Einstellungen unterscheiden sich je nach Version), sodass dieser Aufbau keine Internetverbindung brauchen sollte, um einen Prompt zu beantworten. Die Tabellen oben nennen die genauen Systemanforderungen je Modellgröße.' },
           ],
@@ -4667,11 +4654,11 @@ schema: {
             '[AMD Ryzen AI Max+ Mini-PCs (2026)](/de/local-llms/best-amd-mini-pc-local-llm) -- Kompakte Systeme: 64–128GB Unified Memory, 50 TOPS NPU für 30–70B-Modelle.',
             '[LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) -- Q4_K_M vs. Q8_0 VRAM-Tabellen und Qualitätsabwägungen',
             '[Wie man 70B-Modelle auf Consumer-Hardware betreibt](/de/local-llms/70b-models-consumer-hardware) -- Layer-Offloading, Dual-GPU-Setup und Leistungserwartungen',
-            '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) -- top-gerankte Modelle in jeder Größenstufe mit MMLU- und HumanEval-Benchmarks',
+            '[Beste lokale LLMs 2026](/de/local-llms/best-local-llms) -- top-gerankte Modelle in jeder Größenstufe',
             '[Wie man Ollama installiert](/de/local-llms/how-to-install-ollama) -- richte deine Hardware in 5 Minuten mit dem empfohlenen Runner für jede GPU-Stufe ein',
             '[Lokales LLM auf einem Laptop](/de/local-llms/local-llm-on-laptop) -- Thermomanagement und RAM-Tipps für Laptop-Inferenz vs. Desktop-Builds',
             '[Kleine lokale LLM-Modelle](/de/local-llms/small-local-llm-models) -- sub-4B-Modelle für 4-8 GB VRAM-Rechner, die dennoch nützliche Ausgaben liefern',
-            '[Beste lokale LLMs fürs Coding 2026](/de/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs. DeepSeek Benchmark-Vergleich',
+            '[Beste lokale LLMs fürs Coding 2026](/de/local-llms/best-local-llms-for-coding) — welches Coding-Modell auf welcher Hardware läuft',
             '[Prompt Engineering für lokale LLMs](/de/local-llms/prompt-engineering-for-local-models) -- optimiere Prompts für die Einschränkungen lokaler Modelle',
             '[Chain-of-Thought-Prompting](/de/prompt-engineering/chain-of-thought-prompting) -- verbessere die Reasoning-Qualität bei DeepSeek-R1 und Qwen3',
             '[Apple Silicon für lokale LLMs: Vollständiger Leitfaden](/de/local-llms/apple-silicon-local-llm-guide) -- M1 bis M5 Max: Unified Memory, Metal-GPU und Framework-Auswahl nach Chip-Stufe.',
@@ -4706,7 +4693,6 @@ schema: {
             'Tom’s Hardware. (2026). GPU-Preisverfolgung. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- Aktuelle US-Preise je Karte im Vergleich zur UVP; die Preise in diesem Leitfaden sind typische Straßenpreise, daher aktuelle Angebote prüfen.',
             'InsiderLLM. (Quelle aktualisiert 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- Preisspannen für Angebote und verkaufte Angebote von RTX 3090, RTX 4090, RTX 5080 und RTX 5090 gegenüber der UVP; Tracker-Daten, keine Angebote oder Zitate. Werte zur gebrauchten RTX 3090: [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), abgeschlossene US-Verkäufe, 13.–23. November 2026.',
             'llama.cpp-Mitwirkende. CUDA-Scoreboard, Token-Generierung 7B Q4_0. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- Von Entwicklern gemeldete Generierungsgeschwindigkeiten für die Werte RTX 4090 (186,2), RTX 5090 (290,0) und RTX 5070 Ti (176,9 tok/s); keine Messungen von PromptQuorum.',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16 GB ab $679 bei Amazon US gelistet.',
             'Qwen Team. (2026). Modellkarte "Qwen3.6-27B". [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Quelle des SWE-bench-Verified-Werts von 77,2 % für Qwen3.6 27B; eine Herstellerangabe, keine Messung von PromptQuorum.',
           ],
         },
@@ -4714,7 +4700,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Lokale-LLM-Hardware: GPU vs. Mini-PC vs. Mac im Vergleich',
+        'headline': 'Lokale-LLM-Hardware: GPU vs. Mac im Vergleich',
         'description': 'VRAM- und Systemanforderungen für lokale LLMs von 8 GB bis 70B, GPU- und Mac-Empfehlungen nach Budget und aktuelle Straßenpreise der RTX-50-Serie.',
         'url': 'https://www.promptquorum.com/de/local-llms/local-llm-hardware-guide',
         'inLanguage': 'de',
@@ -4743,7 +4729,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'VRAM-Bedarf berechnen', 'text': 'Nutze die Formel: VRAM (GB) = (Modellgröße × Quantisierungsbits) ÷ 8. Beispiel: 70B-Modell bei 4 Bit = (70 × 4) ÷ 8 = 35 GB; Q4_K_M hat im Schnitt etwa 4,6 Bit pro Gewicht, plane also ~40 GB ein.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'GPU-Stufe wählen', 'text': 'Stimme den VRAM-Bedarf auf die GPU ab: 8 GB (RTX 4060), 12 GB (RTX 5070), 16 GB (RTX 5080), 24 GB (RTX 4090 oder RTX 3090), 48 GB+ (Server-GPU oder zwei 24-GB-Karten).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Speicher planen', 'text': 'Rechne 4-5 GB pro 7B-Modell. Für 10 Modelle brauchst du eine 1-TB-SSD.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Speicher planen', 'text': 'Rechne 4-5 GB pro 7B-Modell. Für 10 oder mehr Modelle brauchst du eine 2-TB-SSD.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'KV-Cache-Overhead einrechnen', 'text': 'Füge 25 % VRAM für 8K-Kontext hinzu, 100 % für 32K-Kontext. Ein 7B-Modell bei Q4_K_M (4,7 GB Gewichte) + 32K-Kontext (4 GB KV-Cache) = 8,7 GB insgesamt.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Netzteil prüfen', 'text': 'Prüfe die empfohlene Netzteilleistung auf der Datenblatt-Seite des Herstellers und plane Reserve ein; High-End-Karten wie die RTX 4090 und RTX 5090 brauchen ein leistungsstarkes Netzteil.' },
         ],
@@ -4773,7 +4759,7 @@ schema: {
             'name': 'Soll ich die RTX 5090 kaufen oder auf die RTX 6090 warten?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die RTX 5090 ist verfügbar (Anfang 2026). RTX-6000-Ada-Server-GPUs sind ebenfalls solide. Sofern du kein unbegrenztes Budget hast, sind eine RTX 5090 oder eine gebrauchte RTX 4090 starke Optionen.',
+              'text': 'Die RTX 5090 ist Nvidias aktuelles Consumer-Flaggschiff: neu rund $4.500–4.700 bei einer UVP von $1.999 (InsiderLLM, Stand 27. November 2026). Eine RTX 6090 hat Nvidia nicht veröffentlicht, kaufe also nach den Modellen, die du jetzt brauchst. Eine gebrauchte RTX 3090 ($1.500–1.725) ist die günstigere 24-GB-Option.',
             },
           },
           {
@@ -4805,7 +4791,7 @@ schema: {
             'name': 'Kann ich lokale LLMs auf Apple Silicon (M1/M2/M3/M4/M5) ausführen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja. Apple Silicon nutzt Unified Memory, der zwischen CPU und GPU geteilt wird. Der M5 Pro (64 GB, 307 GB/s) betreibt 32B-Modelle gut. Der M5 Max (128 GB, bis zu 614 GB/s) betreibt 70B bei Q4_K_M mit rund 12-15 tok/sec. Auf einem 8-GB-Mac bleib bei 3-4B-Modellen.',
+              'text': 'Ja. Apple Silicon nutzt Unified Memory, der zwischen CPU und GPU geteilt wird. Der M5 Pro (64 GB, 307 GB/s) betreibt 32B-Modelle gut. Der M5 Max (128 GB, bis zu 614 GB/s) betreibt 70B bei Q4_K_M mit rund 9-11 tok/sec. Auf einem 8-GB-Mac bleib bei 3-4B-Modellen.',
             },
           },
           {
@@ -4845,7 +4831,7 @@ schema: {
             'name': 'Was sind die besten lokalen LLMs für 16 GB VRAM im Jahr 2026?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) ist eine Top-Wahl für RTX 5080 / RTX 5070 Ti / RTX-4090-Laptop. Für agentisches Coding: Devstral Small 24B Q4_K_M (16 GB, 45 tok/sec). Für Reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). Das neuere Mistral Small 4 (März 2026) ist der Ein-Modell-Nachfolger. Llama 3.3 70B passt nicht -- es braucht ~40 GB bei Q4_K_M. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.',
+              'text': 'Mistral Small 3.1 24B Q4_K_M (13 GB, 55 tok/sec) ist eine Top-Wahl für RTX 5080 / RTX 5070 Ti / RTX-4090-Laptop. Für agentisches Coding: Devstral Small 2 (24B) Q4_K_M (16 GB, 45 tok/sec). Für Reasoning: DeepSeek-R1 14B (15 GB, 40 tok/sec). Das neuere Mistral Small 4 (März 2026) ist der Ein-Modell-Nachfolger. Llama 3.3 70B passt nicht -- es braucht ~40 GB bei Q4_K_M. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.',
             },
           },
           {
@@ -4853,7 +4839,7 @@ schema: {
             'name': 'Kann eine einzelne RTX 4090 ein 70B-Modell in guter Qualität ausführen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Nein -- nicht in Q4_K_M-Qualität. Llama 3.3 70B bei Q4_K_M braucht ~39 GB VRAM. Die RTX 4090 hat 24 GB. Du kannst es bei Q2_K (~24 GB) ausführen, aber die Qualität fällt merklich. Bessere Optionen: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2 % SWE-bench Verified (Herstellerangabe), starkes dichtes Coding) oder DeepSeek-R1 32B Q4_K_M (~19 GB, starkes Reasoning).',
+              'text': 'Nein -- nicht in Q4_K_M-Qualität. Llama 3.3 70B bei Q4_K_M braucht ~39 GB VRAM. Die RTX 4090 hat 24 GB. Du kannst es bei Q2_K (~26 GB) ausführen, aber die Qualität fällt merklich. Bessere Optionen: Qwen 3.6 27B Q4_K_M (~16 GB, 77,2 % SWE-bench Verified (Herstellerangabe), starkes dichtes Coding) oder DeepSeek-R1 32B Q4_K_M (~19 GB, starkes Reasoning).',
             },
           },
           {
@@ -4890,10 +4876,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'Kann man ein 30B-Parameter-Modell auf einer RTX 5080 vs. Mac Mini M4 Pro ausführen?',
+            'name': 'Kann man ein 30B-Parameter-Modell auf einer RTX 5080 vs. Mac mini M5 Pro ausführen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080 (16 GB VRAM): 30B braucht bei Q4_K_M etwa 19 GB, passt also nicht vollständig und erfordert teilweises CPU-Offloading (deutlich langsamer) oder eine niedrigere Quantisierung; ein 24B-Modell (~14 GB bei Q4_K_M) passt mit etwa 80-120 Token/sec. Mac Mini M4 Pro (48 GB unified): 30B läuft bei Q4_K_M (~19 GB) innerhalb der rund 40 GB, die nach macOS übrig bleiben, mit 20-30 Token/sec; Q8 (28 GB) passt ebenfalls, lässt aber wenig Platz für den Kontext. Die RTX 5080 ist 4-6x schneller, aber weniger mobil; der Mac ist energieeffizient, aber langsamer. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.',
+              'text': 'RTX 5080 (16 GB VRAM): 30B braucht bei Q4_K_M etwa 19 GB, passt also nicht vollständig und erfordert teilweises CPU-Offloading (deutlich langsamer) oder eine niedrigere Quantisierung; ein 24B-Modell (~14 GB bei Q4_K_M) passt mit etwa 80-120 Token/sec. Mac mini M5 Pro (48 GB unified): 30B läuft bei Q4_K_M (~19 GB) innerhalb der rund 40 GB, die nach macOS übrig bleiben, mit 20-30 Token/sec; Q8 (28 GB) passt ebenfalls, lässt aber wenig Platz für den Kontext. Die RTX 5080 ist 4-6x schneller, aber weniger mobil; der Mac ist energieeffizient, aber langsamer. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.',
             },
           },
           {
@@ -4901,7 +4887,7 @@ schema: {
             'name': 'Was sind die Hardware-Anforderungen, um 2026 ein lokales Coding-LLM zu betreiben?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Für gute Coding-Leistung: eine 16-GB-GPU wie die RTX 4080 oder RTX 5080 mit Devstral Small 24B oder Mistral Small 3.1 24B bei Q4_K_M (passt knapp, wenig Kontextreserve). Minimum: RTX 4070 Ti (12 GB) mit Qwen3 14B Q4_K_M; 24B-Modelle passen nicht in 12 GB. Modelle der 32B-Klasse brauchen 24 GB. CPU: 8+ Kerne. RAM: 16 GB Arbeitsspeicher. 500 GB SSD.',
+              'text': 'Für gute Coding-Leistung: eine 16-GB-GPU wie die RTX 4080 oder RTX 5080 mit Devstral Small 2 (24B) oder Mistral Small 3.1 24B bei Q4_K_M (passt knapp, wenig Kontextreserve). Minimum: RTX 4070 Ti (12 GB) mit Qwen3 14B Q4_K_M; 24B-Modelle passen nicht in 12 GB. Modelle der 32B-Klasse brauchen 24 GB. CPU: 8+ Kerne. RAM: 16 GB Arbeitsspeicher. 500 GB SSD.',
             },
           },
           {
@@ -4909,7 +4895,7 @@ schema: {
             'name': 'Lohnt sich eine RTX 3060 12GB 2026 noch für lokale LLMs?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Die RTX 3060 (12 GB) ist veraltet (Architektur von 2021). Sie bewältigt 7B-13B-Modelle bei Q4, liefert aber 40-60 Token/sec. Eine neue RTX 5070 oder eine RTX 5060 Ti 16 GB (ab $679 bei Amazon US gelistet, laut Wccftech, 2026-01-27) läuft 2-3x schneller. Die RTX 3060 lohnt sich nur, um sie als sekundäre GPU für Multi-Karten-Setups zu behalten. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.',
+              'text': 'Die RTX 3060 (12 GB) ist veraltet (Architektur von 2021). Sie bewältigt 7B-13B-Modelle bei Q4, liefert aber 50–70 Token/sec. Eine neue RTX 5070 oder eine RTX 5060 Ti 16 GB (ab ~$840 gelistet, laut GPU-Kaufberatung, 2026-12-11) läuft 2-3x schneller. Die RTX 3060 lohnt sich nur, um sie als sekundäre GPU für Multi-Karten-Setups zu behalten. Die Geschwindigkeiten sind ungefähre Werte, hängen vom Setup ab und sind keine Messungen von PromptQuorum.',
             },
           },
           {
@@ -4933,7 +4919,7 @@ schema: {
             'name': 'Unterstützt ein RTX-4070-Laptop LLM-Quantisierung?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja. RTX-4070-Laptops (8 GB VRAM) unterstützen Q4- und Q5-Quantisierung für 7-13B-Modelle, typischerweise mit etwa 50-70 Token/sec (ungefährer Wert, keine Messung von PromptQuorum). Höherwertige Laptops mit der RTX-4090-Mobile-GPU (16 GB) bewältigen bis zu 24B-Modelle. Quantisierung ist für Laptop-Inferenz unerlässlich—ohne sie passen nur 3-7B-Modelle in 8 GB VRAM.',
+              'text': 'Ja. RTX-4070-Laptops (8 GB VRAM) unterstützen Q4- und Q5-Quantisierung für 7-13B-Modelle, typischerweise mit etwa 50-70 Token/sec (ungefährer Wert, keine Messung von PromptQuorum). Höherwertige Laptops mit der RTX-4090-Mobile-GPU (16 GB) bewältigen bis zu 24B-Modelle. Quantisierung ist für Laptop-Inferenz unerlässlich—ohne sie passen nur ~3B-Modelle in 8 GB VRAM.',
             },
           },
           {
@@ -4960,12 +4946,12 @@ schema: {
         'name': 'GPU-Hardware-Stufen für lokale LLMs',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Budget ($679+)', 'description': 'RTX 5060 Ti mit 16 GB VRAM. Betreibt 7-13B-Modelle mit ~60 Token/sec.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Budget (~$840)', 'description': 'RTX 5060 Ti mit 16 GB VRAM. Betreibt 7-13B-Modelle mit ~60 Token/sec.' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$880)', 'description': 'RTX 5070 mit 12 GB VRAM. Betreibt 7-14B-Modelle mit ~90 Token/sec. Starkes Preis-Leistungs-Verhältnis.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Mittel (~$979)', 'description': 'RTX 5070 Ti mit 16 GB VRAM. Betreibt 14-24B-Modelle mit ~110 Token/sec. Solide Leistung.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Hoch (~$1.200–1.600)', 'description': 'RTX 5080 mit 16 GB VRAM. Betreibt 14-24B-Modelle mit ~130 Token/sec. Empfohlen.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4.500–4.700 Straße)', 'description': 'RTX 5090 mit 32 GB VRAM. Betreibt 70B bei Q4_K_M mit leichtem Offload. 290,0 tok/s bei einem 7B-Q4_0-Modell. Die sich verschärfende Speicherknappheit hält die Preise bei mehr als dem Doppelten der UVP von $1.999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7.000+)', 'description': 'RTX 6000 Ada / A100 mit 48-80 GB VRAM. Multi-User, 24/7-Betrieb. Enterprise-Klasse.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4.500–4.700 Straße)', 'description': 'RTX 5090 mit 32 GB VRAM. Betreibt 70B bei Q4_K_M mit teilweisem CPU-Offload. 290,0 tok/s bei einem 7B-Q4_0-Modell. Die sich verschärfende Speicherknappheit hält die Preise bei mehr als dem Doppelten der UVP von $1.999.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7.000+)', 'description': 'RTX PRO 6000 Blackwell / A100 mit 80-96 GB VRAM. Multi-User, 24/7-Betrieb. Enterprise-Klasse.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Desktop-KI ($6.950)', 'description': 'NVIDIA DGX Spark mit 128 GB Unified Memory. Hält große MoE-Modelle; dichtes 70B läuft aufgrund der ~273 GB/s Bandbreite nur mit ~3 Token/sec.' },
         ],
       },
@@ -4978,8 +4964,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Lokale-LLM-Hardware-Leitfaden', 'item': 'https://www.promptquorum.com/de/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'Das Foliendeck unten behandelt: GPU-VRAM-Stufen für 12/16/24 GB, beste Modelle pro Stufe mit VRAM-Nutzung und ungefähren Geschwindigkeitswerten, CPU-only-Inferenz auf 16 GB RAM und llama.cpp-Geschwindigkeits-Flags für die RTX 4070 Ti. Lade das PDF als Referenzkarte zum Lokale-LLM-Hardware-Leitfaden 2026 herunter.',
     },
     fr: {
       designSkin: 'hub',
@@ -5005,7 +4989,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: 'Matériel pour LLM local : GPU, mini PC et Mac comparés',
+      title: 'Matériel pour LLM local : GPU et Mac comparés',
       seoTitle: 'Matériel LLM local : limites de VRAM par taille de modèle',
       intro: 'Faire tourner un LLM local consiste à adapter le modèle à la VRAM de votre GPU. Règle empirique pour un 7B en Q4 : comptez 4-5 Go de VRAM, soit environ 0,6 Go par milliard de paramètres en 4 bits. Un modèle 7B nécessite 8-9 Go de VRAM en Q8, un modèle 14B environ 9 Go en Q4_K_M, et la plupart des modèles 70B ont besoin d\'environ 40 Go -- soit plus que ce que contient une seule RTX 4090 (24 Go). Ce guide donne le besoin matériel exact par taille de modèle, puis le meilleur modèle pour les paliers de VRAM de 8 Go, 12 Go, 16 Go et 24 Go, ce qu\'il faut vraiment pour faire tourner du 70B (et le bien plus grand GLM-5.3) en local, l\'inférence CPU seul sur 16 Go de RAM système, les options MacBook 8 Go, et les prix GPU actuels après la pénurie de mémoire de cette année.',
       metaDescription: 'Un LLM local est limité par la VRAM : 8 Go pour 7B, 12 Go pour 14B, 16 Go pour 24B, 24 Go pour 32B, ~40 Go pour 70B. Tableau par taille de modèle.',
@@ -5031,7 +5015,7 @@ schema: {
       quickAnswerTop: {
         fr: {
           question: 'Quel matériel faut-il pour faire tourner un LLM local en 2026 ?',
-          answer: 'Pour faire tourner un LLM local en 2026, il faut au minimum un GPU de 8 Go de VRAM (NVIDIA RTX 5060 Ti (variante 8 Go) ou Apple M2) pour les modèles 7B, 12 Go pour les modèles 14B, 16 Go pour les modèles 24B, 24 Go pour les modèles 32B, et 40 Go+ pour les modèles 70B. Règle empirique : ~0,6 Go de VRAM par milliard de paramètres en Q4. Apple Silicon (M3/M4/M5) offre un bon rapport qualité-prix pour de nombreux utilisateurs, car la mémoire unifiée permet au GPU d\'exploiter l\'essentiel de la RAM.',
+          answer: 'Pour faire tourner un LLM local en 2026, il faut au minimum un GPU de 8 Go de VRAM (NVIDIA RTX 5060 Ti (variante 8 Go) ou un Mac Apple Silicon 16 Go) pour les modèles 7B, 12 Go pour les modèles 14B, 16 Go pour les modèles 24B, 24 Go pour les modèles 32B, et 40 Go+ pour les modèles 70B. Règle empirique : ~0,6 Go de VRAM par milliard de paramètres en Q4. Apple Silicon (M3/M4/M5) offre un bon rapport qualité-prix pour de nombreux utilisateurs, car la mémoire unifiée permet au GPU d\'exploiter l\'essentiel de la RAM.',
           bullets: [
             'Modèles 7B (Mistral, Phi-4 Mini) : 8 Go VRAM — RTX 5060 Ti (variante 8 Go), RTX 4060, Mac M2',
             'Modèles 14B (Qwen3 14B) : 12 Go VRAM — RTX 5070, RTX 4070 Ti, Mac M3 Pro',
@@ -5083,14 +5067,14 @@ schema: {
           items: [
             '**Calcul de VRAM** : VRAM (Go) ≈ paramètres en milliards x bits par poids / 8. Exemple : 70B à 4 bits = 70 x 4 / 8 = 35 Go ; les vrais fichiers Q4_K_M font en moyenne environ 4,6 bits par poids, prévoyez donc ~40 Go.',
             '**12 Go de VRAM (RTX 4070 Ti)** : meilleur modèle : Llama 3.1 8B Q8 (~9 Go, 80 tok/sec). Également : Qwen3 8B (~8 Go, meilleur multilingue + codage). Note : Llama 4 Scout (17B actifs / 109B total MoE) nécessite ~55 Go en Q4 et NE tient PAS dans 12 Go.',
-            '**16 Go de VRAM (RTX 5080 / RTX 5070 Ti)** : meilleur modèle : Mistral Small 3.1 24B Q4_K_M (~13 Go, 55 tok/sec). Également : Devstral Small 24B Q4_K_M pour le codage agentique. Mistral Small 4 (mars 2026) est le successeur tout-en-un plus récent qui intègre raisonnement, vision et codage.',
+            '**16 Go de VRAM (RTX 5080 / RTX 5070 Ti)** : meilleur modèle : Mistral Small 3.1 24B Q4_K_M (~13 Go, 55 tok/sec). Également : Devstral Small 2 (24B) Q4_K_M pour le codage agentique. Mistral Small 4 (mars 2026) est le successeur tout-en-un plus récent qui intègre raisonnement, vision et codage.',
             '**24 Go de VRAM (RTX 4090 / RTX 3090)** : la plupart des modèles 70B en Q4_K_M (~40 Go) NE tiennent PAS. Meilleure option : Qwen3.6 27B Q4_K_M (~16 Go, 77,2 % SWE-bench Verified (valeur communiquée par le développeur), bon codeur dense) ou DeepSeek-R1 32B Q4_K_M (~19 Go, 60 tok/sec).',
-            '**CPU seul (16 Go de RAM système)** : Llama 3.2 3B Q8 (20 tok/sec) ou Phi-4 Mini Q4_K_M (25 tok/sec). Une RTX 4060 8 Go ou une RTX 5060 Ti 16 Go (à partir de $679 sur Amazon US selon [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) est 5-10x plus rapide.',
+            '**CPU seul (16 Go de RAM système)** : Llama 3.2 3B Q8 (20 tok/sec) ou Phi-4 Mini Q4_K_M (25 tok/sec). Une RTX 4060 8 Go ou une RTX 5060 Ti 16 Go (à partir de ~$840 selon [guide d\'achat GPU](/fr/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) est 5-10x plus rapide.',
             '**MacBook avec 8 Go de RAM** : faites tourner uniquement des modèles 3-4B — Phi-4 Mini, Llama 3.2 3B ou Gemma 3 4B en Q4_K_M via llama.cpp/Ollama (Metal). macOS a lui-même besoin d\'au moins 8 Go, donc il ne reste presque aucune marge et le 7B ne tient pas ; 16 Go (environ 8 Go libres après macOS) est le minimum pratique sur Mac.',
-            '**Apple M5 Max (128 Go unifiés)** : fait tourner les modèles 70B en Q4_K_M confortablement (~12-15 tok/sec) dans un portable ou un Mac Studio — aux cotes du Mac Studio et des systèmes AMD Strix Halo 128 Go qui contiennent aussi un modèle 70B.',
-            '**Prix actuels** : selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15), la RTX 5090 neuve se situe autour de $4,500–4,700 contre un prix conseillé de $1,999, et les RTX 4090 d\'occasion vendues entre $2,575 et $3,010 (médiane $2,860) ; ce sont des données d\'annonces, pas des offres. La AMD RX 9070 XT (16 Go GDDR6, ~$690–740) est une alternative moins chère largement épargnée par la pénurie de GDDR7.',
+            '**Apple M5 Max (128 Go unifiés)** : fait tourner les modèles 70B en Q4_K_M confortablement (~9-11 tok/sec) dans un portable ou un Mac Studio — aux cotes du Mac Studio et des systèmes AMD Strix Halo 128 Go qui contiennent aussi un modèle 70B.',
+            '**Prix actuels** : selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15), la RTX 5090 neuve se situe autour de $4,500–4,700 contre un prix conseillé de $1,999, et les RTX 4090 d\'occasion vendues entre $2,575 et $3,010 (médiane $2,860) ; ce sont des données d\'annonces, pas des offres. La AMD RX 9070 XT (16 Go GDDR6, ~$820–930) est une alternative moins chère largement épargnée par la pénurie de GDDR7.',
             '**Astuce vitesse llama.cpp** : réglez toujours `--n-gpu-layers 99`. Cela peut à lui seul doubler la vitesse sur une RTX 4070 Ti (de ~40 à ~85 tok/sec ; valeur approximative, pas une mesure de PromptQuorum).',
-            '**Référence rapide :** 7B@Q4_K_M = 4-5 Go | 70B@Q4_K_M = 40 Go | GLM-5.3@2-bit = bien plus de 128 Go | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU seul 16 Go = 12-28 tok/s (Les vitesses sont approximatives et ne sont pas des mesures de PromptQuorum ; la valeur 186.2 est communiquée par des développeurs.)',
+            '**Référence rapide :** 7B@Q4_K_M ≈ 4.6-5 Go | 70B@Q4_K_M = 40 Go | GLM-5.3@2-bit = bien plus de 128 Go | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU seul 16 Go = 12-28 tok/s (Les vitesses sont approximatives et ne sont pas des mesures de PromptQuorum ; la valeur 186.2 est communiquée par des développeurs.)',
           ],
         },
         requirements: {
@@ -5119,7 +5103,7 @@ schema: {
           title: 'Limites matérielles des modèles d\'IA locaux',
           content: [
             '**La limite matérielle d\'un modèle d\'IA local est la mémoire, pas la puissance de calcul : les poids du modèle et le cache de contexte doivent tenir dans la VRAM du GPU (ou dans la mémoire unifiée d\'un Mac), et tout ce qui déborde tourne sur le CPU et la RAM, en général 5 à 10 fois plus lentement.** Quatre limites décident de ce qui tourne : la capacité de VRAM, la bande passante mémoire, la longueur de contexte et, sans GPU, la RAM système.',
-            'Le tableau donne la mémoire minimale par taille de modèle en Q4_K_M, avec les chiffres de ce guide. La VRAM ne couvre que les poids ; ajoutez 25 à 100 % pour le cache KV selon la longueur de contexte. La colonne CPU seul est une estimation : taille du fichier modèle plus environ 4 Go pour le système d\'exploitation. Pour les limites de qualité, de vitesse et de données en temps réel face aux modèles cloud, voir [LLM local ou API cloud : les compromis](/fr/local-llms/local-llm-limitations) ; pour d\'autres tableaux par taille, voir [combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm).',
+            'Le tableau donne la mémoire minimale par taille de modèle en Q4_K_M, avec les chiffres de ce guide. La VRAM ne couvre que les poids ; ajoutez 25 à 100 % pour le cache KV selon la longueur de contexte. La colonne CPU seul est une estimation : taille du fichier modèle plus environ 4 Go pour le système d\'exploitation. Pour les limites de qualité, de vitesse et de données en temps réel face aux modèles cloud, voir [LLM local ou API cloud : les compromis](/fr/local-llms/local-llms-vs-cloud-apis) ; pour d\'autres tableaux par taille, voir [combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm).',
           ],
           columns: ['Taille du modèle', 'VRAM min. (Q4_K_M)', 'RAM CPU seul (estim.)', 'Si vous en avez moins'],
           rows: [
@@ -5158,7 +5142,7 @@ schema: {
           items: [
             '**12 Go (RTX 5070, RTX 3060 12 Go) :** exécute du 7-8B en Q8_0 ou du 14B en Q4_K_M ; 24B et au-delà ne tiennent pas. Le 14B ne laisse qu\'environ 3 Go pour le contexte. Détails : [meilleurs modèles pour 12 Go de VRAM](#models-12gb).',
             '**16 Go (RTX 5070 Ti, RTX 5080, RX 9070 XT) :** exécute du 24B en Q4_K_M (~14 Go) avec peu de marge de contexte, ou du 14B en Q8_0 ; à partir de 30B, un déport CPU est nécessaire. Détails : [meilleurs modèles pour 16 Go de VRAM](#models-16gb).',
-            '**24 Go (RTX 4090 d\'occasion, RTX 3090) :** exécute du 27-32B en Q4_K_M ou Q5_K_M ; le 70B seulement en Q2_K. Détails : [quels modèles 70B tiennent dans 24 Go](#models-24gb).',
+            '**24 Go (RTX 4090 d\'occasion, RTX 3090) :** exécute du 27-32B en Q4_K_M ou Q5_K_M ; le 70B seulement en Q2_K (environ 26 Go) avec un déport partiel sur le CPU. Détails : [quels modèles 70B tiennent dans 24 Go](#models-24gb).',
           ],
         },
         bestGPUs: {
@@ -5206,28 +5190,28 @@ schema: {
             '**Le choix disponible pour les LLM locaux est la série NVIDIA RTX 50 (Blackwell) : 5060 Ti, 5070, 5070 Ti, 5080, 5090.** Les cartes de la série RTX 40 (4060, 4070 Ti, 4090) restent annoncées d\'occasion ; les RTX 4090 d\'occasion vendues se situent entre $2,575 et $3,010 selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15). La pénurie de GDDR7/mémoire maintient les cartes de la série 50 au-dessus du prix conseillé ; traitez donc chaque chiffre ci-dessous comme une valeur d\'annonce, pas comme une offre, et vérifiez les annonces en direct avant d\'acheter. Recommandations par cas d\'usage :',
           ],
           items: [
-            '**Pour les modèles 7B (Mistral, Phi-4, Llama 3.1) — Économique :** RTX 5060 Ti 16 Go (à partir de $679 sur Amazon US selon [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27) ou une RTX 4060 8 Go. Fait tourner tout modèle 7B en Q4_K_M. Vitesse : 50-70 tok/sec. Palier : passionnés à budget serre.',
-            '**Pour les modèles 14B (Qwen3 14B, DeepSeek-R1) — Grand public :** RTX 5070 (12 Go, ~$880). Un très bon rapport prix-performance parmi les cartes neuves. Qwen3 14B Q4_K_M tourne bien avec de la marge. Vitesse : 85-110 tok/sec. Palier : cœur de gamme.',
-            '**Pour les modèles 24B (Mistral Small, Devstral) — Milieu de gamme :** RTX 5070 Ti (16 Go, ~$979) ou RTX 5080 (16 Go, ~$1,200–1,600). Fait tourner Mistral Small 3.1 24B et Devstral Small 24B Q4_K_M. Vitesse : 110-150 tok/sec. Palier : développeurs professionnels. Alternative budget : la AMD RX 9070 XT (16 Go, ~$690–740) fait aussi tourner cette classe de modèles et reste largement épargnée par la pénurie de GDDR7.',
-            '**Pour les modèles 70B (Llama 3.3) — Haut de gamme :** RTX 5090 (32 Go, prix conseillé $1,999 mais environ $4,500–4,700 neuve selon [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), source mise à jour le 2026-10-15) accueille le 70B en Q4_K_M avec un léger déport CPU. Une RTX 4090 d\'occasion (24 Go, ventes d\'occasion $2,575–3,010) ne fait tourner le 70B qu\'en Q2_K. Pour le Q4_K_M complet, utilisez une double RTX 5090. Vitesse : 290.0 tok/s sur un modèle 7B Q4_0 (RTX 5090, rapporté par des développeurs, [tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Palier : recherche + production.',
+            '**Pour les modèles 7B (Mistral, Phi-4, Llama 3.1) — Économique :** RTX 5060 Ti 16 Go (à partir de ~$840 selon [guide d\'achat GPU](/fr/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11) ou une RTX 4060 8 Go. Fait tourner tout modèle 7B en Q4_K_M. Vitesse : 50-70 tok/sec. Palier : passionnés à budget serre.',
+            '**Pour les modèles 14B (Qwen3 14B, DeepSeek-R1) — Grand public :** RTX 5070 (12 Go, ~$880). Un très bon rapport prix-performance parmi les cartes neuves. Qwen3 14B Q4_K_M tourne bien avec de la marge. Vitesse : ~80 tok/sec. Palier : cœur de gamme.',
+            '**Pour les modèles 24B (Mistral Small, Devstral) — Milieu de gamme :** RTX 5070 Ti (16 Go, ~$979) ou RTX 5080 (16 Go, ~$1,200–1,600). Fait tourner Mistral Small 3.1 24B et Devstral Small 2 (24B) Q4_K_M. Vitesse : 55 tok/sec. Palier : développeurs professionnels. Alternative budget : la AMD RX 9070 XT (16 Go, ~$820–930) fait aussi tourner cette classe de modèles et reste largement épargnée par la pénurie de GDDR7.',
+            '**Pour les modèles 70B (Llama 3.3) — Haut de gamme :** RTX 5090 (32 Go, prix conseillé $1,999 mais environ $4,500–4,700 neuve selon [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), source mise à jour le 2026-10-15) ne fait tourner le 70B en Q4_K_M qu\'avec environ 8 Go ou plus déportés sur le CPU, bien plus lentement. Une RTX 4090 d\'occasion (24 Go, ventes d\'occasion $2,575–3,010) ne fait tourner le 70B qu\'en Q2_K (environ 26 Go), avec un déport partiel sur le CPU. Pour le Q4_K_M complet, utilisez une double RTX 5090. Vitesse : 290.0 tok/s sur un modèle 7B Q4_0 (RTX 5090, rapporté par des développeurs, [tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Palier : recherche + production.',
             '**Un très bon rapport qualité-prix en 2026 :** une seule RTX 5070 Ti ou 5080 (16 Go) est le point idéal — elle fait tourner les modèles jusqu\'à 24B en Q4_K_M sans la prime de prix de rue qui touche actuellement la RTX 5090. Les modèles 27-32B demandent un déport CPU ou une carte de 24 Go.',
-            '**Pour les utilisateurs Apple :** le Mac M5 Max (jusqu\'à 128 Go de mémoire unifiée, à partir de $2,499) fait tourner le 70B en Q4_K_M à ~12-15 tok/sec — plus lent qu\'un bureau multi-GPU, mais silencieux, économe en énergie et portable.',
+            '**Pour les utilisateurs Apple :** un Mac Studio M5 Max avec 128 Go de mémoire unifiée (5 099 $) fait tourner le 70B en Q4_K_M à ~9-11 tok/sec — plus lent qu\'un PC multi-GPU, mais silencieux et économe.',
             '**Pour GLM-5.3 (~750B MoE) — Extreme :** aucun GPU grand public seul ne suffit. Le GGUF dynamique en 2 bits nécessite encore bien plus de 128 Go de VRAM/RAM combinées. Chemins locaux réalistes : un rig 4x RTX 3090/4090 avec 192 Go+ de RAM système, ou un Mac Studio 512 Go (M5 Ultra), les deux via un déport hybride CPU/GPU, à faible vitesse non vérifiée par PromptQuorum.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': 'modèles 7-13B', 'Price': '$679+', 'Speed': '50-70 tok/s', 'Tier': 'Économique' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': 'modèles 14B', 'Price': '~$880', 'Speed': '85-110 tok/s', 'Tier': 'Grand public' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': 'modèles jusqu\'à 24B', 'Price': '~$690–740', 'Speed': '90-130 tok/s', 'Tier': 'Alternative budget' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': 'modèles jusqu\'à 24B', 'Price': '~$979-1,600', 'Speed': '110-150 tok/s', 'Tier': 'Professionnel' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': 'modèles 7-13B', 'Price': '~$840', 'Speed': '50-70 tok/s', 'Tier': 'Économique' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': 'modèles 14B', 'Price': '~$880', 'Speed': '~80 tok/s', 'Tier': 'Grand public' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': 'modèles jusqu\'à 24B', 'Price': '~$820–930', 'Speed': '90-130 tok/s', 'Tier': 'Alternative budget' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': 'modèles jusqu\'à 24B', 'Price': '~$979-1,600', 'Speed': '~55 tok/s', 'Tier': 'Professionnel' },
             { 'GPU': 'RTX 4090 (24 GB, occasion)', 'Best For': '32B, 70B (Q2)', 'Price': '~$2,575–3,010', 'Speed': '186.2 tok/s (7B Q4_0)', 'Tier': 'Occasion' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, léger déport)', 'Price': '~$2,000 conseillé (~$4,500-4,700 rue)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'Haut de gamme' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, déport partiel)', 'Price': '~$2,000 conseillé (~$4,500-4,700 rue)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'Haut de gamme' },
             { 'GPU': 'Double RTX 5090', 'Best For': '70B (Q4) complet', 'Price': '~$9,000-9,400 (2×)', 'Speed': 'non mesuré ici', 'Tier': 'Entreprise' },
             { 'GPU': '4x RTX 3090/4090 + 192GB RAM', 'Best For': 'GLM-5.3 (2-bit)', 'Price': '~$6,000-12,040 (GPUs)', 'Speed': 'lente (non vérifiée)', 'Tier': 'MoE extreme' },
-            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': 'dès $2,499 (config. de base)', 'Speed': '~12-15 tok/s (70B)', 'Tier': 'Portable pro' },
+            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': '$5,099 (Mac Studio)', 'Speed': '~9-11 tok/s (70B)', 'Tier': 'Portable pro' },
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: 'Les prix des GPU sont volatils. Selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15), la RTX 5090 neuve se situe autour de $4,500–4,700 contre un prix conseillé de $1,999 (vendue d\'occasion $5,900–6,350), la RTX 5080 entre $1,200 et $1,600 contre $999, et les RTX 4090 d\'occasion vendues entre $2,575 et $3,010 ; la RTX 5060 Ti 16 Go est annoncée à partir de $679 sur Amazon US ([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27). Ce sont des données d\'annonces, pas des offres ni des citations. Les prix des RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada et A100 sont des valeurs d\'annonce typiques non re-suivies ici. Les valeurs tok/s des RTX 4090 (186.2), RTX 5090 (290.0) et RTX 5070 Ti (176.9) sont des vitesses de génération 7B Q4_0 rapportées par des développeurs ([tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Exception notable : la AMD RX 9070 XT (GDDR6) a largement évité la flambée des prix. Vérifiez toujours les annonces actuelles avant d\'acheter. L\'avenir de la RTX 5070 Ti est incertain : des fabricants de cartes auraient indiqué à Hardware Unboxed en janvier 2026 que NVIDIA prévoit de l\'arrêter ([heise, 15 janvier 2026](https://heise.de/-11142989)) ; vérifiez le stock avant de bâtir une configuration autour d\'elle. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum. Aux États-Unis, les ventes conclues de RTX 3090 d\'occasion se situaient à $1,500–1,725 (médiane $1,650 ; 225 ventes conclues sur eBay US, 13–23 novembre 2026, [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). La fourchette 4× RTX 3090/4090 du tableau va donc de quatre RTX 3090 d\'occasion à $1,500 pièce à quatre RTX 4090 d\'occasion à $3,010 pièce, GPU seuls. Tous les chiffres InsiderLLM sont des prix du marché américain.' },
+            { type: 'warning', text: 'Les prix des GPU sont volatils. Selon le [suivi de prix InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (source mise à jour le 2026-10-15), la RTX 5090 neuve se situe autour de $4,500–4,700 contre un prix conseillé de $1,999 (vendue d\'occasion $5,900–6,350), la RTX 5080 entre $1,200 et $1,600 contre $999, et les RTX 4090 d\'occasion vendues entre $2,575 et $3,010 ; la RTX 5060 Ti 16 Go est annoncée à partir de ~$840 ([guide d\'achat GPU](/fr/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). Ce sont des données d\'annonces, pas des offres ni des citations. Les prix des RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada et A100 sont des valeurs d\'annonce typiques non re-suivies ici. Les valeurs tok/s des RTX 4090 (186.2), RTX 5090 (290.0) et RTX 5070 Ti (176.9) sont des vitesses de génération 7B Q4_0 rapportées par des développeurs ([tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013)). Exception notable : la AMD RX 9070 XT (GDDR6) a largement évité la flambée des prix. Vérifiez toujours les annonces actuelles avant d\'acheter. L\'avenir de la RTX 5070 Ti est incertain : des fabricants de cartes auraient indiqué à Hardware Unboxed en janvier 2026 que NVIDIA prévoit de l\'arrêter ([heise, 15 janvier 2026](https://heise.de/-11142989)) ; vérifiez le stock avant de bâtir une configuration autour d\'elle. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum. Aux États-Unis, les ventes conclues de RTX 3090 d\'occasion se situaient à $1,500–1,725 (médiane $1,650 ; 225 ventes conclues sur eBay US, 13–23 novembre 2026, [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). La fourchette 4× RTX 3090/4090 du tableau va donc de quatre RTX 3090 d\'occasion à $1,500 pièce à quatre RTX 4090 d\'occasion à $3,010 pièce, GPU seuls. Tous les chiffres InsiderLLM sont des prix du marché américain. Prix en dollars US ; les prix en France peuvent varier.' },
           ],
         },
         vramMath: {
@@ -5237,7 +5221,7 @@ schema: {
             '**Les besoins en VRAM dépendent de trois facteurs : la taille du modèle (paramètres), la quantification (bits par poids) et le mode d\'inférence.** Utilisez cette formule pour déterminer si votre GPU dispose d\'assez de mémoire. Pour un calculateur interactif, voir le [calculateur de VRAM pour LLM locaux](/fr/local-llms/vram-calculator-local-llm).',
             '**Formule :**',
             '```text\nVRAM (Go) = (taille du modèle x bits de quantification) / 8\n```',
-            '**Valeurs de quantification :** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M = 5 bits, Q4_K_M = 4 bits. Le point idéal pratique est Q4_K_M -- il utilise des poids 4 bits avec quantification K, qui préserve en général mieux la qualité que l\'ancien format Q4_0 à taille comparable.',
+            '**Valeurs de quantification :** FP16 = 16 bits, Q8_0 = 8 bits, Q5_K_M ≈ 5.5 bits, Q4_K_M ≈ 4.6 bits. Le point idéal pratique est Q4_K_M -- il utilise des poids 4 bits avec quantification K, qui préserve en général mieux la qualité que l\'ancien format Q4_0 à taille comparable.',
           ],
           columns: ['Modèle', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -5255,7 +5239,7 @@ schema: {
             { type: 'keyPoint', text: '**En une phrase :** la VRAM est le pool mémoire dédié du GPU -- l\'un des chiffres clés qui déterminent quels modèles d\'IA vous pouvez faire tourner en local et à quelle qualité.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-fr.webp',
-          imageCaption: 'Calculateur de VRAM montrant la formule (taille du modèle x bits) / 8, avec exemples : 8B Q4_K_M = 4,7 Go, 13B Q5_K_M = 9,1 Go, 70B Q4_K_M = 40 Go. Q4_K_M est le point idéal recommandé pour la plupart du matériel.',
+          imageCaption: 'Calculateur de VRAM montrant la formule (taille du modèle x bits) / 8, avec exemples : 8B Q4_K_M = 4,7 Go, 13B Q5_K_M = 9 Go, 70B Q4_K_M = 40 Go. Q4_K_M est le point idéal recommandé pour la plupart du matériel.',
           imageAlt: 'Besoins en matériel pour LLM local : calculatrice de VRAM selon la formule (taille × bits) ÷ 8 pour GPU et Mac',
         },
         kvCache: {
@@ -5264,7 +5248,7 @@ schema: {
           content: [
             '**La formule de VRAM (taille du modèle x bits / 8) ne couvre que les poids du modèle -- le cache KV ajoute une VRAM supplémentaire importante que la plupart des guides ignorent.**',
             'Le cache KV stocke l\'état d\'attention de chaque token de votre fenêtre de contexte. Il croit linéairement avec la longueur du contexte et reste en VRAM pendant toute la session.',
-            '**Formule de VRAM du cache KV :** `cache KV ≈ couches x tetes x dim_tete x 2 x longueur_contexte x 2 octets`',
+            '**Formule de VRAM du cache KV :** `cache KV ≈ couches x n_kv_heads x dim_tete x 2 x longueur_contexte x 2 octets`',
             '**Ces chiffres supposent du fp16 (2 octets par élément) pour les tenseurs K et V.** Un cache KV quantifie (par ex. `--cache-type-k q8_0` dans llama.cpp) utilise environ la moitié de la VRAM indiquée dans le tableau.',
           ],
           columns: ['Modèle', 'contexte 4K', 'contexte 32K', 'contexte 128K'],
@@ -5285,12 +5269,12 @@ schema: {
           content: '**Dans les benchmarks publiés par la communauté, les GPU NVIDIA offrent généralement plus de tokens/sec que les cartes AMD à prix comparable pour l\'inférence LLM locale.** Les sections sous chaque palier donnent des recommandations de modèles précises. Pour une comparaison détaillée de benchmarks, voir le [guide des meilleurs GPU pour LLM local](/fr/local-llms/best-gpus-for-local-llms).',
           columns: ['Tier', 'GPU', 'VRAM', 'Best For', 'Speed'],
           rows: [
-            { 'Tier': 'Économique ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Best For': 'modèles 7-13B', 'Speed': '~60 tok/s' },
-            { 'Tier': 'Grand public (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Best For': 'modèles 7-14B', 'Speed': '~90 tok/s' },
+            { 'Tier': 'Économique (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', 'Best For': 'modèles 7-13B', 'Speed': '~60 tok/s' },
+            { 'Tier': 'Grand public (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', 'Best For': 'modèles 7-14B', 'Speed': '~80 tok/s' },
             { 'Tier': 'Milieu (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', 'Best For': 'modèles 14-24B', 'Speed': '~110 tok/s' },
             { 'Tier': 'Élevé (~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', 'Best For': 'modèles 14-24B', 'Speed': '~130 tok/s' },
-            { 'Tier': 'Sommet (~$4,500-4,700 rue)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Best For': '70B (Q4, léger déport)', 'Speed': '290.0 tok/s (7B Q4_0)' },
-            { 'Tier': 'Serveur ($7,000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', 'Best For': 'Multi-utilisateur, 70B+', 'Speed': 'Production' },
+            { 'Tier': 'Sommet (~$4,500-4,700 rue)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', 'Best For': '70B (Q4, déport partiel)', 'Speed': '290.0 tok/s (7B Q4_0)' },
+            { 'Tier': 'Serveur ($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', 'Best For': 'Multi-utilisateur, 70B+', 'Speed': 'Production' },
             { 'Tier': 'IA de bureau ($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', 'Best For': 'Grands modèles MoE (pas GLM-5.3)', 'Speed': '~3 tok/s (70B dense)' },
           ],
           callouts: [
@@ -5314,12 +5298,12 @@ schema: {
             'Le matériel détermine quels modèles vous pouvez exécuter ; l\'ingénierie de prompt détermine leur efficacité. Un prompt bien structure sur un modèle 7B surpasse souvent un prompt paresseux sur un modèle 70B. Voir le [guide complet de l\'ingénierie de prompt](https://www.promptquorum.com/fr/prompt-engineering) pour des techniques qui maximisent la qualité de sortie quel que soit le nombre de paramètres.',
           ],
           items: [
-            '**8 Go de VRAM (RTX 5060 Ti (variante 8 Go), RTX 4060, Intel B580) :** Llama 3.1 8B Q4_K_M (4,7 Go, ~70 tok/s) -- recommandé. Qwen3 8B (5 Go, meilleur multilingue + codage). Phi-4 Mini 3.8B (2,3 Go, le plus rapide). Gemma 3 4B (~3 Go, petit modèle Google de génération actuelle, multimodal). Évitez les modèles 13B+.',
+            '**8 Go de VRAM (RTX 5060 Ti (variante 8 Go), RTX 4060, Intel B580) :** Llama 3.1 8B Q4_K_M (4,7 Go, ~70 tok/s) -- recommandé. Qwen3 8B (5 Go, meilleur multilingue + codage). Phi-4 Mini 3.8B (2,3 Go, le plus rapide). Gemma 3 4B (~3 Go, génération Google précédente, antérieure à Gemma 4, multimodal). Évitez les modèles 13B+.',
             '**12 Go de VRAM (RTX 4070 Ti, RTX 5070, Intel B770) :** Llama 3.1 8B (4,7 Go, rapide avec de la marge). Qwen3 14B Q4_K_M (8,5 Go, meilleur raisonnement à budget serre). Qwen3 8B (5 Go, meilleur multilingue + codage). DeepSeek-R1 8B (5 Go, raisonnement solide). Évitez les modèles 30B+ et MoE comme Llama 4 Scout (~55 Go en Q4).',
-            '**16 Go de VRAM (RTX 4080, RTX 5070 Ti, RTX 5080) :** Mistral Small 3.1 24B Q4_K_M (14 Go, bonne qualité pour ce palier). Devstral Small 24B Q4_K_M (~16 Go) pour le codage agentique. Qwen3 14B (9 Go, rapide avec marge de contexte). Les modèles 70B ne tiennent pas dans ce palier.',
+            '**16 Go de VRAM (RTX 4080, RTX 5070 Ti, RTX 5080) :** Mistral Small 3.1 24B Q4_K_M (14 Go, bonne qualité pour ce palier). Devstral Small 2 (24B) Q4_K_M (~16 Go) pour le codage agentique. Qwen3 14B (9 Go, rapide avec marge de contexte). Les modèles 70B ne tiennent pas dans ce palier.',
             '**24 Go de VRAM (RTX 4090, RTX 3090) :** Qwen 3.6 27B Q4_K_M (~16 Go, 77,2 % SWE-bench Verified (valeur communiquée par le développeur), bon modèle de codage dense). DeepSeek-R1 32B Q4_K_M (~19 Go, raisonnement solide). Qwen3 32B Q5_K_M (~21 Go). Llama 3.3 70B nécessite 2x GPU de 24 Go en Q4_K_M. Plus récent : Qwen3.8 27B (téléchargement de 18 Go via Ollama, contexte de 256K).',
-            '**32 Go de VRAM (RTX 5090) :** Llama 3.3 70B Q4_K_M (40 Go -- nécessite un déport CPU minimal pour les dernières couches). Qwen3 32B (19 Go, tient entièrement avec 13 Go de réserve). Pour le codage agentique, la gamme Kimi K2 (MoE, 1T total / 32B actifs, MIT modifie) est le choix poids lourd -- Kimi K2.7 Code (juin 2026) est le plus récent, K2.6 étant la version générale précédente ; les deux nécessitent quantification et déport important à ce palier.',
-            '**48+ Go de VRAM (RTX 6000 Ada, A100, DGX Spark) :** Llama 3.3 70B Q4_K_M (40 Go, tient entièrement). Llama 4 Scout (17B actifs / 109B total MoE, ~55 Go en Q4 -- meilleur choix long contexte 10M tokens / multimodal). Llama 4 Maverick (17B actifs, 400B total, MoE). Llama 3.3 70B Q8_0 (70 Go -- nécessite une A100 de 80 Go). Le NVIDIA DGX Spark (128 Go unifiés) accueille tout modèle à poids ouverts jusqu\'au 70B en Q8_0 inclus avec 58 Go de réserve -- mais pas les tout derniers modèles MoE de pointe : GLM-5.3 (~750B au total) nécessite bien plus de 128 Go même en quantification agressive 2 bits, bien au-delà du DGX Spark ou d\'un seul Mac Studio 128 Go.',
+            '**32 Go de VRAM (RTX 5090) :** Llama 3.3 70B Q4_K_M (40 Go) ne tient pas : environ 8 Go ou plus doivent être déportés sur le CPU, ce qui est bien plus lent. Qwen3 32B (19 Go) tient entièrement avec 13 Go de réserve.',
+            '**48+ Go de VRAM (RTX 6000 Ada, A100, DGX Spark) :** Llama 3.3 70B Q4_K_M (40 Go, tient entièrement). Llama 4 Scout (17B actifs / 109B total MoE, ~55 Go en Q4 -- meilleur choix long contexte 10M tokens / multimodal). Llama 3.3 70B Q8_0 (70 Go -- nécessite une A100 de 80 Go). Le NVIDIA DGX Spark (128 Go unifiés) accueille tout modèle à poids ouverts jusqu\'au 70B en Q8_0 inclus avec 58 Go de réserve -- mais pas les tout derniers modèles MoE de pointe : GLM-5.3 (~750B au total) nécessite bien plus de 128 Go même en quantification agressive 2 bits, bien au-delà du DGX Spark ou d\'un seul Mac Studio 128 Go.',
           ],
         },
         calculator: {
@@ -5333,21 +5317,21 @@ schema: {
           title: 'Meilleurs LLM locaux pour 16 Go de VRAM',
           content: [
             '**Un bon LLM local pour un GPU de 16 Go de VRAM en 2026 est Mistral Small 3.1 24B en Q4_K_M : il utilise ~13 Go, tourne à 55 tok/sec et fait partie des modèles généralistes les plus performants qui tiennent avec de la marge de contexte.** Les cartes de 16 Go (NVIDIA RTX 5080, RTX 5070 Ti, RTX 4080 d\'occasion ou une RTX 4090 de portable) plafonnent aux modèles 14-24B — un modèle 70B nécessite ~40 Go et ne tient pas.',
-            'Pour le codage agentique, Devstral Small 24B Q4_K_M tient à ~16 Go ; pour le raisonnement, DeepSeek-R1 14B Q8_0 est le choix. Le Mistral Small 4 plus récent (mars 2026) est un modèle unique qui intègre raisonnement, vision et codage et est le successeur naturel comme défaut de la classe 16 Go. Le tableau ci-dessous montre ce qui tient et ce qui ne tient pas — les lignes « Ne tient PAS » sont l\'erreur la plus courante des propriétaires de 16 Go.',
+            'Pour le codage agentique, Devstral Small 2 (24B) Q4_K_M tient à ~16 Go ; pour le raisonnement, DeepSeek-R1 14B Q8_0 est le choix. Le Mistral Small 4 plus récent (mars 2026) est un modèle unique qui intègre raisonnement, vision et codage et est le successeur naturel comme défaut de la classe 16 Go. Le tableau ci-dessous montre ce qui tient et ce qui ne tient pas — les lignes « Ne tient PAS » sont l\'erreur la plus courante des propriétaires de 16 Go.',
           ],
           rows: [
             { 'Model': 'Mistral Small 3.1 24B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~13 GB', 'Speed (RTX 4080)': '55 tok/sec', 'Best For': 'Discussion générale', 'Fits 16 GB?': '✅ Oui' },
-            { 'Model': 'Devstral Small 24B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Codage agentique', 'Fits 16 GB?': '✅ Juste' },
+            { 'Model': 'Devstral Small 2 (24B)', 'Quantization': 'Q4_K_M', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Codage agentique', 'Fits 16 GB?': '✅ Juste' },
             { 'Model': 'Qwen3 14B', 'Quantization': 'Q8_0', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Codage + raisonnement', 'Fits 16 GB?': '✅ Oui' },
             { 'Model': 'DeepSeek-R1 14B', 'Quantization': 'Q8_0', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '40 tok/sec', 'Best For': 'Maths + analyse', 'Fits 16 GB?': '✅ Oui' },
-            { 'Model': 'Llama 3.1 8B', 'Quantization': 'FP16', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '70 tok/sec', 'Best For': 'Réponses les plus rapides', 'Fits 16 GB?': '✅ Juste' },
+            { 'Model': 'Llama 3.1 8B', 'Quantization': 'FP16', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '70 tok/sec', 'Best For': 'Réponses les plus rapides', 'Fits 16 GB?': '❌' },
             { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~39 GB', 'Speed (RTX 4080)': '--', 'Best For': '--', 'Fits 16 GB?': '❌ Non (nécessite 39 GB)' },
           ],
           columns: ['Model', 'Quantization', 'VRAM Used', 'Speed (RTX 4080)', 'Best For', 'Fits 16 GB?'],
           callouts: [
-            { type: 'proTip', text: '🏆 Un excellent choix pour 16 Go : Mistral Small 3.1 24B Q4_K_M à ~13 Go, 55 tok/sec. Pour le codage agentique, utilisez Devstral Small 24B (Mistral AI, France) à 45 tok/sec. raisonnement solide : DeepSeek-R1 14B Q8_0 à 40 tok/sec. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
+            { type: 'proTip', text: '🏆 Un excellent choix pour 16 Go : Mistral Small 3.1 24B Q4_K_M à ~13 Go, 55 tok/sec. Pour le codage agentique, utilisez Devstral Small 2 (24B) (Mistral AI, France) à 45 tok/sec. Pour un raisonnement solide : DeepSeek-R1 14B Q8_0 à 40 tok/sec. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
             { type: 'warning', text: 'Les GPU RTX 4090 de portable ont 16 Go de VRAM (pas 24 Go). Ils partagent le même plafond de modèles que la RTX 4080 de bureau.' },
-            { type: 'keyPoint', text: 'Quand passer à 24 Go (RTX 4090 de bureau) : uniquement si vous avez besoin de modèles 32B+ en Q8, ou voulez faire tourner deux modèles simultanement sans rechargement.' },
+            { type: 'keyPoint', text: 'Quand passer à 24 Go (RTX 4090 de bureau) : uniquement si vous avez besoin de modèles 32B+ en Q4–Q5, ou voulez faire tourner deux modèles simultanement sans rechargement.' },
           ],
         },
         modelsFor12GB: {
@@ -5368,14 +5352,14 @@ schema: {
           columns: ['Model', 'Quantization', 'VRAM Used', 'Speed (RTX 4070 Ti)', 'Best For', 'Fits 12 GB?'],
           callouts: [
             { type: 'proTip', text: '🏆 Un excellent choix pour 12 Go : Llama 3.1 8B Q8_0 à ~9 Go, 80 tok/sec. Pour un meilleur raisonnement sur la même carte, utilisez Qwen3 14B Q4_K_M à ~8,5 Go. Llama 4 Scout ne tient pas -- ses 109B experts MoE au total nécessitent ~55 Go en Q4. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
-            { type: 'keyPoint', text: 'La RTX 3060 12 Go est le point d\'entrée économique sur le marché de l\'occasion. Elle fait tourner tous les modèles 12 Go mais à ~60-70 tok/sec contre ~80-90 tok/sec sur RTX 4070 Ti en raison d\'une architecture mémoire plus ancienne.' },
+            { type: 'keyPoint', text: 'La RTX 3060 12 Go est le point d\'entrée économique sur le marché de l\'occasion. Elle fait tourner tous les modèles 12 Go mais à ~50–70 tok/sec contre ~80-90 tok/sec sur RTX 4070 Ti en raison d\'une architecture mémoire plus ancienne.' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: 'Quels modèles 70B tiennent vraiment dans 24 Go de VRAM (RTX 4090) ?',
           content: [
-            '**Le besoin matériel pour faire tourner un modèle 70B en local à une qualité Q4_K_M utilisable est de ~40 Go de VRAM — donc une seule RTX 4090 de 24 Go ne suffit pas.** Vos vraies options pour le 70B en 2026 sont : 2x RTX 5090 (64 Go combinés), une RTX 5090 (32 Go) avec un léger déport CPU, un GPU serveur de 48-80 Go (RTX 6000 Ada / A100), ou un Apple M5 Max / système à 128 Go de mémoire unifiée. L\'idée fausse courante est que « Q4 est petit » — à 70B paramètres, même Q4 nécessite ~40 Go.',
+            '**Le besoin matériel pour faire tourner un modèle 70B en local à une qualité Q4_K_M utilisable est de ~40 Go de VRAM — donc une seule RTX 4090 de 24 Go ne suffit pas.** Vos vraies options pour le 70B en 2026 sont : 2x RTX 5090 (64 Go combinés), une RTX 5090 (32 Go) avec environ 8 Go ou plus déportés sur le CPU (bien plus lent), un GPU serveur de 48-80 Go (RTX 6000 Ada / A100), ou un Apple M5 Max / système à 128 Go de mémoire unifiée. L\'idée fausse courante est que « Q4 est petit » — à 70B paramètres, même Q4 nécessite ~40 Go.',
             'Sur une seule carte de 24 Go, la meilleure stratégie est un modèle 27-32B, qui offre une forte qualité et tient confortablement avec de la marge de contexte. Qwen3.6 27B en Q4_K_M est un bon modèle de codage dense (77,2 % SWE-bench Verified (valeur communiquée par le développeur)) ; DeepSeek-R1 32B est un choix solide pour le raisonnement. Un GPU de 24 Go ne peut accueillir le 70B qu\'en Q2_K, ou la qualité chute nettement. Voir [comment faire tourner des modèles 70B sur 24 Go de VRAM](/fr/local-llms/run-70b-models-24gb-vram) pour les techniques de déport et multi-GPU. Plus récent encore, Qwen3.8 27B (Ollama `qwen3.8:27b`, un téléchargement de 18 Go avec une fenêtre de contexte de 256K) est le choix de la classe 27B dans notre [classement des meilleurs LLM locaux](/fr/local-llms/best-local-llms) et tient sur une carte de 24 Go.',
             '**Si vous souhaitez 64 Go sans monter une configuration à deux cartes, il existe des GPU uniques dotés de 64 Go de VRAM qui méritent d\'être comparés.** À cette capacité, un modèle 70B en Q4_K_M (~40 Go) ou en Q5 (45 Go+) tient sur une seule carte, avec de la marge pour le KV cache et une fenêtre de contexte plus longue. Vérifiez la bande passante mémoire, la prise en charge logicielle (CUDA, ROCm ou autre), la consommation électrique et la garantie de chaque carte avant d\'acheter, car la vitesse et la compatibilité varient et peuvent différer d\'une configuration à deux RTX 5090. Un exemple de liste de cartes de cette catégorie est la [collection de cartes graphiques 64 Go d\'Orange Hardwares](https://www.orangehardwares.com/collections/64-gb-graphics-cards) (lien suggéré par le fournisseur).',
             '**Transparence :** Orange Hardwares nous a suggéré ce lien. PromptQuorum n\'entretient aucune relation commerciale avec Orange Hardwares et ne reçoit ni paiement, ni commission, ni autre contrepartie à ce titre. Le lien est libellé « lien suggéré par le fournisseur » et porte l\'attribut rel="sponsored", ne constitue pas une recommandation, et nous n\'avons ni testé ni vérifié les cartes, les prix ou la disponibilité qui y figurent.',
@@ -5385,7 +5369,7 @@ schema: {
             { 'Model': 'DeepSeek-R1 32B', 'Quantization': 'Q4_K_M', 'VRAM Required': '~19 GB', 'Fits 24 GB?': '✅ Oui', 'Speed (RTX 4090)': '60 tok/sec', 'Notes': 'raisonnement solide, forte qualité globale' },
             { 'Model': 'Qwen3 32B', 'Quantization': 'Q5_K_M', 'VRAM Required': '~21 GB', 'Fits 24 GB?': '✅ Oui', 'Speed (RTX 4090)': '55 tok/sec', 'Notes': 'Haute qualité, excellent codage + instruction' },
             { 'Model': 'Qwen3 32B', 'Quantization': 'Q8_0', 'VRAM Required': '~34 GB', 'Fits 24 GB?': '❌ Non', 'Speed (RTX 4090)': '--', 'Notes': 'Nécessite un GPU de 48 GB' },
-            { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q2_K', 'VRAM Required': '~24 GB', 'Fits 24 GB?': '⚠️ Tout juste', 'Speed (RTX 4090)': '30 tok/sec', 'Notes': 'Tient mais la qualité Q2 est nettement dégradée' },
+            { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q2_K', 'VRAM Required': '~26 GB', 'Fits 24 GB?': '❌ Non', 'Speed (RTX 4090)': '--', 'Notes': 'Déport CPU partiel nécessaire ; qualité Q2 nettement dégradée' },
             { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q4_K_M', 'VRAM Required': '~39 GB', 'Fits 24 GB?': '❌ Non', 'Speed (RTX 4090)': '--', 'Notes': 'Nécessite 2x RTX 4090 ou A100 80 GB' },
           ],
           columns: ['Model', 'Quantization', 'VRAM Required', 'Fits 24 GB?', 'Speed (RTX 4090)', 'Notes'],
@@ -5419,7 +5403,7 @@ schema: {
           id: 'cpu-inference',
           title: 'Quels modèles tournent bien sur 16 Go de RAM système sans GPU ?',
           content: [
-            '**Sans GPU, une machine avec 16 Go de RAM système peut faire tourner des modèles 3B-7B à 8-20 tokens/sec via l\'inférence CPU.** Le goulot d\'étranglement est la bande passante mémoire, pas la capacité de RAM -- les CPU ont une bande passante bien inférieure aux GPU, ce qui explique une inférence 5-10x plus lente.',
+            '**Sans GPU, une machine avec 16 Go de RAM système peut faire tourner des modèles 3B-7B à 8–30 tokens/sec via l\'inférence CPU.** Le goulot d\'étranglement est la bande passante mémoire, pas la capacité de RAM -- les CPU ont une bande passante bien inférieure aux GPU, ce qui explique une inférence 5-10x plus lente.',
             'Sur 16 Go de RAM système, la règle pratique est : taille du fichier de modèle + 4 Go de surcharge OS ≤ 16 Go. Un modèle 7B en Q4_K_M (4,9 Go) tient, mais laisse peu de marge pour les contextes longs. Le tableau ci-dessous montre les options réalistes.',
             'Pour un guide complet de modèles optimisés en vitesse couvrant les paliers CPU seul, 4 Go, 6 Go et 8 Go de VRAM, voir **[Les LLM locaux les plus rapides pour PC d\'entrée de gamme](/fr/local-llms/fastest-local-llms-low-end-pcs)**.',
           ],
@@ -5433,7 +5417,7 @@ schema: {
           columns: ['Model', 'Quantization', 'RAM Used', 'Speed (Ryzen 9 7950X)', 'Best For', 'Notes'],
           callouts: [
             { type: 'proTip', text: '🏆 Meilleur pour 16 Go de RAM, sans GPU : Phi-4 Mini 3.8B Q4_K_M (2,5 Go, 25 tok/sec). Offre un codage et un raisonnement étonnamment solides pour sa taille. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
-            { type: 'keyPoint', text: 'Réalité vitesse CPU vs GPU : une NVIDIA RTX 3060 12 Go d\'occasion fait tourner Llama 3.1 8B à 70+ tok/sec -- 5-8x plus vite que le Ryzen 9 7950X en inférence CPU seul. Si la vitesse compte, achetez un GPU avant d\'ajouter de la RAM.' },
+            { type: 'keyPoint', text: 'Réalité vitesse CPU vs GPU : une NVIDIA RTX 3060 12 Go d\'occasion fait tourner Llama 3.1 8B à 50–70 tok/sec -- 5-8x plus vite que le Ryzen 9 7950X en inférence CPU seul. Si la vitesse compte, achetez un GPU avant d\'ajouter de la RAM.' },
             { type: 'warning', text: 'Faire tourner un modèle 7B sur 16 Go de RAM en CPU seul laisse moins de 7 Go pour l\'OS et le navigateur. Avec de longs contextes de conversation (32k+ tokens), le fichier de modèle grossit au-delà de sa taille de base et peut provoquer un épuisement de la RAM. Maintenez la taille du contexte sous 4096 sur les machines CPU seul de 16 Go.' },
           ],
         },
@@ -5469,8 +5453,8 @@ schema: {
           title: 'Quelle configuration matérielle acheter ?',
           content: '**Construire une machine LLM locale de zéro signifie privilégier le GPU d\'abord, puis le CPU et la RAM.** Voici trois configurations réalistes. Pour les configurations multi-GPU, voir le [guide LLM local multi-GPU](/fr/local-llms/multi-gpu-local-llms). Pour les installations domotiques, les mini PC compacts conviennent souvent mieux que les tours de bureau completes — voir le [meilleur mini PC pour Home Assistant avec IA locale →](/fr/smart-home/best-mini-pc-home-assistant-local-ai). Les montants des budgets sont des ordres de grandeur dont les prix n\'ont pas été suivis ; vérifiez les offres actuelles.',
           rows: [
-            { 'Budget': '$1500 (entrée)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-13B', 'Cost': 'Réaliste' },
-            { 'Budget': '$2500 (solide)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '13-24B', 'Cost': 'Recommandé' },
+            { 'Budget': '$1500 (entrée)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-14B', 'Cost': 'Réaliste' },
+            { 'Budget': '$2500 (solide)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '14-24B', 'Cost': 'Recommandé' },
             { 'Budget': '$8,550+ (haut de gamme)', 'GPU': '2× RTX 4090 (d\'occasion)', 'CPU': 'Ryzen 9 7950X', 'RAM': '128 GB', 'Models': 'Tous (70B+)', 'Cost': 'Excessif pour usage personnel' },
           ],
           columns: ['Budget', 'GPU', 'CPU', 'RAM', 'Models', 'Cost'],
@@ -5481,10 +5465,10 @@ schema: {
           content: [
             'Si l\'achat d\'un GPU dédié dépasse votre budget, ou si votre portable est trop ancien pour prendre en charge les moteurs d\'inférence modernes, **les LLM locaux ne seront peut-être pas rentables pour vous en 2026**.',
             '**Calculez le coût réel :**',
-            '- **Local** : matériel initial (une RTX 5060 Ti 16 Go est annoncée à partir de $679, une RTX 5090 neuve autour de $4,500–4,700 ; voir la note de prix ci-dessus) + électricité + maintenance sur 2-3 ans',
+            '- **Local** : matériel initial (une RTX 5060 Ti 16 Go est annoncée à partir de ~$840, une RTX 5090 neuve autour de $4,500–4,700 ; voir la note de prix ci-dessus) + électricité + maintenance sur 2-3 ans',
             '- **Cloud** : frais d\'API à l\'usage (consultez la page tarifaire actuelle du fournisseur)',
             'Pour les utilisateurs légers, les API cloud facturées à l\'usage sont souvent moins chères et ne nécessitent aucun matériel. Pour les utilisateurs intensifs (> 10M tokens/mois), le local peut être rentabilisé plus tôt, selon le matériel acheté, l\'usage et l\'API comparée.',
-            '**[Comparez tous les compromis coût et performance local vs cloud](https://www.promptquorum.com/fr/local-llms/local-llm-limitations)** pour trouver votre point d\'équilibre. Beaucoup de développeurs découvrent que le cloud est moins cher pour leur usage réel.',
+            '**[Comparez tous les compromis coût et performance local vs cloud](https://www.promptquorum.com/fr/local-llms/local-llms-vs-cloud-apis)** pour trouver votre point d\'équilibre. Beaucoup de développeurs découvrent que le cloud est moins cher pour leur usage réel.',
             'Vous achetez déjà en dessous des paliers de VRAM recommandés ? Voir [Meilleure appli IA locale pour un PC d\'entrée de gamme](/fr/power-local-llm/best-local-ai-app-low-end-pc) pour savoir quelles combinaisons de modèle et d\'appli tournent vraiment sur 8 Go ou moins.',
             'Pas encore prêt à acheter ? Vous pouvez aussi [louer un GPU cloud à l\'heure](/fr/power-local-llm/best-cloud-gpu-providers) pour tester un modèle sur une carte plus puissante avant d\'investir dans du matériel.',
           ],
@@ -5498,7 +5482,7 @@ schema: {
           rows: [
             { 'Flag': '--n-gpu-layers 99', 'What It Does': 'Déporte toutes les couches sur le GPU', 'Impact': '+100-150 % de vitesse', 'Default': 'Selon la version', 'Notes': 'Drapeau le plus important -- réglez-le toujours en premier' },
             { 'Flag': '--threads [cores]', 'What It Does': 'Threads CPU pour le traitement du prompt', 'Impact': '+10-15 % de vitesse', 'Default': 'Tous les threads (HT inclus)', 'Notes': 'Essayez d\'abord le nombre de cœurs physiques ; des threads supplémentaires n\'aident souvent pas.' },
-            { 'Flag': '--ctx-size 2048', 'What It Does': 'Taille du cache KV / fenêtre de contexte', 'Impact': 'Économise 0,5-8 Go de VRAM', 'Default': '4096', 'Notes': '2048 = ~0,5 Go de VRAM en plus. 32768 = ~8 Go en plus. N\'augmentez que si nécessaire.' },
+            { 'Flag': '--ctx-size 2048', 'What It Does': 'Taille du cache KV / fenêtre de contexte', 'Impact': 'Économise 0,5-8 Go de VRAM', 'Default': '4096', 'Notes': '2048 = ~0,5 Go de VRAM en plus. 32768 = ~4 Go en plus. N\'augmentez que si nécessaire.' },
             { 'Flag': '--n-batch 512', 'What It Does': 'Taille de lot du traitement du prompt', 'Impact': '+5-10 % de débit', 'Default': '512', 'Notes': 'Bon défaut. Augmentez à 1024 pour les charges par lots si la VRAM le permet.' },
             { 'Flag': '--flash-attn', 'What It Does': 'Noyau Flash Attention 2', 'Impact': '-20-30 % de VRAM en contexte long', 'Default': 'Désactivé', 'Notes': 'Disponible depuis llama.cpp b2900. Réduit la VRAM pour les contextes > 8k tokens.' },
           ],
@@ -5510,7 +5494,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: 'Lancez `ollama ps` pour confirmer que votre modèle est charge sur le GPU. Si l\'utilisation du GPU affiche 0 % dans `nvidia-smi` pendant la génération, les pilotes ne routent pas correctement vers CUDA. Réinstallez le NVIDIA CUDA Toolkit et redémarrez Ollama.' },
-            { type: 'keyPoint', text: 'Référence vitesse RTX 4070 Ti (valeurs approximatives, pas une mesure de PromptQuorum) : Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 90-95 tok/sec. Cela suppose --n-gpu-layers 99 et --ctx-size 2048.' },
+            { type: 'keyPoint', text: 'Référence vitesse RTX 4070 Ti (valeurs approximatives, pas une mesure de PromptQuorum) : Llama 3.1 8B Q4_K_M = 85-95 tok/sec. Qwen3 8B Q8_0 = 85 tok/sec. Cela suppose --n-gpu-layers 99 et --ctx-size 2048.' },
             { type: 'warning', text: 'Augmenter --ctx-size au-delà de 8192 sur un GPU de 12 Go provoquera un redéport des couches du modèle vers le CPU si le cache KV épuisé la VRAM restante. Si la vitesse chute soudainement sur de longues conversations, réduisez la taille du contexte ou utilisez --flash-attn.' },
           ],
         },
@@ -5539,9 +5523,9 @@ schema: {
           title: 'Le matériel Mac peut-il faire tourner des LLM locaux ?',
           content: [
             '**Apple Silicon (série M) fait tourner les LLM locaux efficacement grâce à la mémoire unifiée partagée entre CPU et GPU.** Le M5 de base est sorti en octobre 2025 ; les M5 Pro et M5 Max ont suivi en mars 2026. Apple mesure jusqu\'à 4x plus de rapidité dans le traitement de prompt LLM (temps jusqu\'au premier token) sur M5 Pro/Max par rapport à la génération M4, bien que les gains de génération de tokens soient plus modestes.',
-            'Le M5 Max avec 128 Go de mémoire unifiée (jusqu\'à 614 Go/s) fait tourner les modèles 70B en Q4_K_M confortablement — environ 12-15 tok/sec — dans un portable ou un Mac Studio. Le M5 Pro (jusqu\'à 64 Go unifiés, 307 Go/s) gère les modèles 32B avec une marge généreuse pour le cache KV et le multitache.',
-            '**Apple a renouvelé la gamme Mac mini et Mac Studio le 25 août 2026, avec des livraisons à partir du 22 septembre 2026.** Le Mac mini se décline désormais en M6 (à partir de 899 $ avec 16 Go, jusqu\'à 32 Go de mémoire unifiée, jusqu\'à 170 Go/s) et M5 Pro (à partir de 1 699 $, jusqu\'à 64 Go, 307 Go/s). Le Mac Studio monte en gamme avec le M5 Max (à partir de 2 499 $, jusqu\'à 128 Go) et le M5 Ultra (à partir de 5 499 $ pour 96 Go, jusqu\'à 256 Go ou 512 Go en configuration maximale -- le modèle 512 Go est commandable depuis le 28 octobre 2026, à partir de 22 299 $). Le Mac mini M4 sortant (à partir de 599 $) et le Mac mini M4 Pro (jusqu\'à 2 299 $, 64 Go max), ainsi que le précédent Mac Studio M4 Max / M3 Ultra, appartiennent désormais à la génération précédente.',
-            'Le premier résultat indépendant du M5 Ultra que nous avons vérifié (BGR, 21 septembre 2026 ; modèle 256 Go, Qwen 3.8 27B en 4 bits sous LM Studio) mesure environ 55 tok/s contre environ 40 sur un M3 Ultra ; nous n\'avons trouvé aucun chiffre d\'inférence indépendant pour le M6, et Apple n\'a publié aucun chiffre propre vérifié par un tiers. Pour la première fois, un seul Mac peut théoriquement contenir GLM-5.3 (~750B MoE, bien plus de 128 Go en 2 bits) en mémoire unifiée : la configuration maximale du Mac Studio M5 Ultra à 512 Go dépasse largement ce besoin. En attendant des benchmarks réels, un rig 4x RTX 3090/4090 reste la voie locale la mieux documentée pour les modèles de la classe GLM-5.3.',
+            'Le M5 Max avec 128 Go de mémoire unifiée (jusqu\'à 614 Go/s) fait tourner les modèles 70B en Q4_K_M confortablement — environ 9-11 tok/sec — dans un portable ou un Mac Studio. Le M5 Pro (jusqu\'à 64 Go unifiés, 307 Go/s) gère les modèles 32B avec une marge généreuse pour le cache KV et le multitache.',
+            '**Apple a renouvelé la gamme Mac mini et Mac Studio le 25 août 2026, avec des livraisons à partir du 22 septembre 2026.** Le Mac mini se décline désormais en M6 (à partir de 899 $ avec 16 Go, jusqu\'à 32 Go de mémoire unifiée, jusqu\'à 170 Go/s) et M5 Pro (à partir de 1 699 $, jusqu\'à 64 Go, 307 Go/s). Le Mac Studio monte en gamme avec le M5 Max (à partir de 2 499 $, jusqu\'à 128 Go) et le M5 Ultra (à partir de 5 499 $ pour 96 Go, jusqu\'à 256 Go ou 512 Go en configuration maximale -- le modèle 512 Go est commandable depuis le 28 octobre 2026, à partir de 22 299 $). Le Mac mini M4 sortant (à partir de 599 $) et le Mac mini M5 Pro (jusqu\'à 2 299 $, 64 Go max), ainsi que le précédent Mac Studio M4 Max / M3 Ultra, appartiennent désormais à la génération précédente.',
+            'Le premier résultat indépendant du M5 Ultra que nous avons vérifié (BGR, 21 septembre 2026 ; modèle 256 Go, Qwen 3.8 27B en 4 bits sous LM Studio) mesure environ 55 tok/s contre environ 40 sur un M3 Ultra ; nous n\'avons trouvé aucun chiffre d\'inférence indépendant pour le M6, et Apple n\'a publié aucun chiffre propre vérifié par un tiers. Un seul Mac peut théoriquement contenir GLM-5.3 (~750B MoE, bien plus de 128 Go en 2 bits) en mémoire unifiée : la configuration maximale du Mac Studio M5 Ultra à 512 Go dépasse largement ce besoin. En attendant des benchmarks réels, un rig 4x RTX 3090/4090 reste la voie locale la mieux documentée pour les modèles de la classe GLM-5.3.',
             '**Sur un MacBook avec 8 Go de RAM, tenez-vous-en aux modèles 3-4B.** Avec la mémoire unifiée partagée entre l\'OS et le modèle, 8 Go accueille de façon réaliste Phi-4 Mini 3.8B, Llama 3.2 3B ou Gemma 3 4B en Q4_K_M via Ollama ou llama.cpp (les deux utilisent le backend GPU Metal automatiquement). macOS a besoin d\'au moins 8 Go, donc il ne reste presque aucune marge ; un modèle 7B ne tient pas dans 8 Go et fera du swap sous charge. 16 Go (environ 8 Go libres après macOS) est le minimum pratique pour les modèles 7-8B sur un Mac.',
             'A noter : même le M5 Max reste très loin de ce que nécessite GLM-5.3, même en 2 bits -- un domaine ou le plafond de mémoire unifiée d\'Apple compte plus que la vitesse brute.',
           ],
@@ -5549,8 +5533,8 @@ schema: {
             { 'Mac': 'Série M 8 GB (Air / base)', 'GPU Memory': '8 GB unifiés', 'Best For': 'modèles 3-4B (Phi-4 Mini, Gemma 3 4B)', 'Limitation': '7B ne tient pas ; macOS a besoin de 8 Go' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'GPU Memory': '18 GB unifiés', 'Best For': 'modèles 7-8B (rapide)', 'Limitation': 'Peut faire tourner du 14B lentement' },
             { 'Mac': 'Mac mini M6 (à partir de 899 $)', 'GPU Memory': '16–32 GB unifiés, jusqu\'à 170 GB/s', 'Best For': 'modèles 7-8B (16 Go), 14B (32 Go)', 'Limitation': 'Pas de marge pour 32B+' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini, à partir de 1 699 $)', 'GPU Memory': '64 GB unifiés, 307 GB/s', 'Best For': 'modèles 32B confortablement', 'Limitation': 'Llama 4 Scout (~55 Go en Q4) laisse peu de marge' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio, à partir de 2 499 $)', 'GPU Memory': '128 GB unifiés, jusqu\'à 614 GB/s', 'Best For': 'modèles 70B en Q4_K_M', 'Limitation': '~12-15 tok/sec sur 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'GPU Memory': '64 GB unifiés, 307 GB/s', 'Best For': 'modèles 32B confortablement', 'Limitation': 'Llama 4 Scout (~55 Go en Q4) laisse peu de marge' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'GPU Memory': '128 GB unifiés, jusqu\'à 614 GB/s', 'Best For': 'modèles 70B en Q4_K_M', 'Limitation': '~9-11 tok/sec sur 70B' },
             { 'Mac': 'Mac Studio M5 Ultra (à partir de 5 499 $)', 'GPU Memory': '96-512 GB unifiés', 'Best For': '70B+ et gros modèles MoE', 'Limitation': '512 Go dès 22 299 $ (commandable depuis le 28 oct.)' },
           ],
           columns: ['Mac', 'GPU Memory', 'Best For', 'Limitation'],
@@ -5563,8 +5547,8 @@ schema: {
           ],
           items: [
             '**Grand public (RTX 5090)** : ~$2,000 prix conseillé (~$4,500-4,700 en rue), 32 Go de VRAM, mono-utilisateur, conçue pour des charges mono-utilisateur ; sous charge soutenue 24/7, un refroidissement supplémentaire peut être nécessaire (voir la fiche technique du constructeur).',
-            '**Serveur (RTX 6000 Ada)** : ~$7,000, 48 Go de VRAM, conçu pour un usage 24h/24, meilleur refroidissement, correction d\'erreurs.',
-            '**Recommandation** : commencez par une RTX 5090. Si vous faites tourner des modèles 70B 24h/24 pour plusieurs utilisateurs, passez à une double A100 ou RTX 6000 Ada.',
+            '**Serveur, génération précédente (RTX 6000 Ada)** : ~$7,000, 48 Go de VRAM, conçu pour un usage 24h/24, meilleur refroidissement, correction d\'erreurs. Son successeur, la RTX PRO 6000 Blackwell, offre 96 Go.',
+            '**Recommandation** : commencez par une RTX 5090. Si vous faites tourner des modèles 70B 24h/24 pour plusieurs utilisateurs, passez à une double A100 ou à la RTX PRO 6000 Blackwell (96 Go).',
           ],
         },
         dgxSpark: {
@@ -5580,7 +5564,7 @@ schema: {
           title: 'NVIDIA DGX Spark : ordinateur IA de bureau de 128 Go',
           content: [
             '**Le NVIDIA DGX Spark ($6,950 depuis le 2 octobre 2026, contre $3,999 à son lancement) est un ordinateur IA de bureau compact de 128 Go qui peut contenir entièrement Llama 3.3 70B en Q8_0 en mémoire unifiée -- mais son plafond de 128 Go n\'est pas illimité : GLM-5.3 (~750B au total) nécessite bien plus de 128 Go même en quantification 2 bits et ne tient pas dans un seul DGX Spark.** Les Apple Mac Studio / MacBook Pro à 128 Go et les systèmes AMD Strix Halo 128 Go peuvent faire de même pour le 70B, il n\'est donc pas unique — mais il est livre avec la pile logicielle CUDA de NVIDIA.',
-            'Construit sur le superpuce GB10 Grâce Blackwell, le DGX Spark est sorti en octobre 2025 avec 128 Go de mémoire unifiée LPDDR5x. Note : sa bande passante mémoire réelle est d\'environ 273 Go/s, donc la génération de tokens en 70B dense est lente — un test indépendant de [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) rapporte environ 3 tok/sec en décodage sur Llama 3.1 70B (FP8, SGLang). Le chiffre de calcul FP4 affiche en titre ne se traduit pas par un décodage rapide en flux unique. Le DGX Spark convient mieux aux grands modèles mixture-of-experts (Llama 4 Scout/Maverick, Kimi K2) ou seule une fraction des paramètres s\'active par token.',
+            'Construit sur le superpuce GB10 Grâce Blackwell, le DGX Spark est sorti en octobre 2025 avec 128 Go de mémoire unifiée LPDDR5x. Note : sa bande passante mémoire réelle est d\'environ 273 Go/s, donc la génération de tokens en 70B dense est lente — un test indépendant de [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) rapporte environ 3 tok/sec en décodage sur Llama 3.1 70B (FP8, SGLang). Le chiffre de calcul FP4 affiche en titre ne se traduit pas par un décodage rapide en flux unique. Le DGX Spark convient mieux aux grands modèles mixture-of-experts (Llama 4 Scout) ou seule une fraction des paramètres s\'active par token.',
           ],
           columns: ['Spec', 'Value'],
           rows: [
@@ -5608,14 +5592,14 @@ schema: {
             '**Ignorer l\'alimentation et le refroidissement.** NVIDIA indique 450 W de puissance de carte et 850 W de puissance système requise pour la [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), et 575 W et 1 000 W pour la [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/). Vérifiez la puissance d\'alimentation recommandée par le fabricant de la carte, prévoyez de la marge et un bon flux d\'air dans le boîtier. Ceci n\'est pas un conseil de sécurité électrique.',
             '**Penser qu\'un vieux GPU fera l\'affaire.** La RTX 2080 est environ 10x plus lente que la RTX 4070 Ti (valeur approximative, pas une mesure de PromptQuorum). L\'architecture GPU moderne surpasse nettement les générations précédentes.',
             '**Ne pas tenir compte de la VRAM du cache KV en plus des poids du modèle :** un modèle 7B en Q4_K_M représente 4,7 Go de poids -- mais avec une fenêtre de contexte de 32K, le cache KV ajoute ~4 Go de plus, soit ~8,7 Go au total. Sur une carte de 8 Go cela provoque des erreurs OOM. Ajoutez toujours 25-100 % à la taille du modèle selon la longueur du contexte.',
-            '**Considérer le coût du matériel comme le seul coût :** si vous ne pouvez pas vous offrir 16 Go+ de RAM ou un GPU dédié, les API cloud peuvent coûter moins cher pour un faible volume (consultez les tarifs actuels des fournisseurs). Voir [LLM local vs cloud : analyse des coûts](/fr/local-llms/local-llm-limitations) pour le compromis complet.',
+            '**Considérer le coût du matériel comme le seul coût :** si vous ne pouvez pas vous offrir 16 Go+ de RAM ou un GPU dédié, les API cloud peuvent coûter moins cher pour un faible volume (consultez les tarifs actuels des fournisseurs). Voir [LLM local vs cloud : analyse des coûts](/fr/local-llms/local-llms-vs-cloud-apis) pour le compromis complet.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: 'Quelles règles de conformité régionales s\'appliquent au matériel LLM local ?',
           content: [
-            '**UE (RGPD + règlement IA de l\'UE) :** faire tourner des LLM en local maintient toutes les données d\'inférence dans votre infrastructure, ce qui peut écarter, pour l\'étape d\'inférence elle-même, la question du transfert transfrontalier de données au titre de l\'article 44 du RGPD. Les obligations du règlement IA de l\'UE pour les systèmes d\'IA à haut risque autonomes (annexe III) devaient initialement s\'appliquer à partir du 2 août 2026, mais un « Digital Omnibus on AI » proposé reporterait cette date au 2 décembre 2027 (l\'IA à haut risque intégrée dans des produits réglementés étant reportée au 2 août 2028) ; son statut législatif était encore signalé comme non tranché lors de la dernière mise à jour, vérifiez donc le texte en vigueur sur EUR-Lex avant de vous appuyer sur l\'une ou l\'autre date. Les obligations de transparence de l\'article 50 du règlement IA s\'appliquent toujours selon le calendrier initial. L\'inférence locale garde les données dans votre propre infrastructure, ce qui facilite le respect des obligations de résidence des données ; la conformité d\'un déploiement dépend toujours de l\'ensemble de la configuration.',
+            '**UE (RGPD + règlement IA de l\'UE) :** faire tourner des LLM en local maintient toutes les données d\'inférence dans votre infrastructure, ce qui peut écarter, pour l\'étape d\'inférence elle-même, la question du transfert transfrontalier de données au titre de l\'article 44 du RGPD. Les obligations du règlement IA de l\'UE pour les systèmes d\'IA à haut risque autonomes (annexe III) devaient initialement s\'appliquer à partir du 2 août 2026 ; le Digital Omnibus on AI, en vigueur depuis le 27 juillet 2026, a reporté cette date au 2 décembre 2027 (IA à haut risque intégrée dans des produits réglementés : 2 août 2028). Les obligations de transparence de l\'article 50 du règlement IA s\'appliquent toujours selon le calendrier initial. L\'inférence locale garde les données dans votre propre infrastructure, ce qui facilite le respect des obligations de résidence des données ; la conformité d\'un déploiement dépend toujours de l\'ensemble de la configuration.',
             '**Japon (APPI) :** la réforme APPI de 2022 du Japon a renforce les règles de notification de violation et de transfert transfrontalier mais n\'impose pas d\'exigence de minimisation des données spécifique à l\'IA (elle s\'appuie sur les obligations générales de limitation de finalité). Plus pertinents pour l\'IA sont le paquet de réforme APPI 2025 du Japon et sa première loi sur l\'IA — la loi de promotion de l\'IA (en vigueur depuis juin 2025), un cadre privilégiant l\'innovation sans sanctions. Le matériel LLM sur site garde les données personnelles dans votre infrastructure pour le traitement de documents et l\'automatisation du support client.',
             '**Chine :** les mesures intérimaires pour les services d\'IA générative de la Cyberspace Administration of China (CAC) (en vigueur en août 2023) exigent des fournisseurs ayant une influence sur l\'opinion publique de réaliser une évaluation de sécurité CAC et un dépôt d\'algorithme. Depuis le 1er septembre 2025, la Chine impose aussi l\'étiquetage des contenus générés par IA au titre des mesures d\'étiquetage de la CAC et de la norme nationale GB 45438-2025. Faire tourner du matériel local avec des modèles à poids ouverts peut réduire la dépendance aux fournisseurs d\'API pour un usage interne en entreprise ; la conformité d\'un déploiement dépend toujours de l\'ensemble de la configuration. Cette section est un aperçu général et ne constitue pas un conseil juridique ; faites examiner votre déploiement précis par des professionnels qualifiés.',
           ],
@@ -5626,27 +5610,27 @@ schema: {
           faqs: [
             { q: 'Puis-je faire tourner un modèle 70B sur un portable ?', a: 'Uniquement avec une quantification lourde (Q2, 2 bits) et un repli CPU. Peu pratique. Les portables conviennent aux modèles 7B. Pour le 70B, utilisez un ordinateur de bureau avec environ 48 Go de VRAM cumulée (par exemple deux cartes de 24 Go) ou un système à 128 Go de mémoire unifiée.' },
             { q: 'La RTX 4090 est-elle excessive pour un usage personnel ?', a: 'Pas si vous faites tourner des modèles 27-32B ou plusieurs petits modèles en même temps. Une seule carte de 24 Go ne contient pas un modèle 70B en Q4_K_M. Pour de la simple discussion 7B, une RTX 4070 Ti suffit. La RTX 4090 est une option solide si vous voulez de la flexibilité ; vérifiez le stock et les prix d\'occasion (ventes d\'occasion $2,575–3,010 selon le suivi InsiderLLM, source mise à jour le 2026-10-15).' },
-            { q: 'Dois-je acheter une RTX 5090 ou attendre la RTX 6090 ?', a: 'La RTX 5090 est disponible (début 2026). Les GPU serveur RTX 6000 Ada sont aussi solides. À moins d\'avoir un budget illimité, une RTX 5090 ou une RTX 4090 d\'occasion sont de solides choix.' },
+            { q: 'Dois-je acheter une RTX 5090 ou attendre la RTX 6090 ?', a: 'La RTX 5090 est le haut de gamme grand public actuel de Nvidia : neuve autour de 4 500 à 4 700 $ pour un prix conseillé de 1 999 $ (InsiderLLM, mise à jour du 27 novembre 2026). Nvidia n\'a pas sorti de RTX 6090 : achetez pour les modèles dont vous avez besoin aujourd\'hui. Une RTX 3090 d\'occasion (1 500 à 1 725 $) est l\'option 24 Go la moins chère.' },
             { q: 'Comment la quantification affecte-t-elle la qualité ?', a: 'À titre de règle empirique communautaire (pas une mesure de PromptQuorum ; variable selon le modèle et la tâche) : Q8 perd peu de qualité par rapport à FP16 et Q4_K_M en conserve généralement l\'essentiel. Pour de nombreuses tâches courantes, la différence entre Q4 et FP16 reste faible. Les valeurs par modèle figurent dans les tableaux de perplexité du dépôt llama.cpp.' },
             { q: 'Puis-je mettre à niveau le GPU plus tard ?', a: 'Oui. Commencez avec une RTX 4070 Ti maintenant, passez à une RTX 5090 dans 2 ans si besoin. Le GPU est le composant le plus remplaçable.' },
             { q: 'De combien de RAM ai-je besoin pour faire tourner un modèle 7B en local ?', a: '8 Go de RAM est le minimum absolu pour un modèle 7B. 16 Go est recommandé pour un usage confortable aux cotes du navigateur et de l\'OS. 32 Go offre de la marge pour des fenêtres de contexte plus grandes et le multitache.' },
-            { q: 'Puis-je faire tourner des LLM locaux sur Apple Silicon (M1/M2/M3/M4/M5) ?', a: 'Oui. Apple Silicon utilise une mémoire unifiée partagée entre CPU et GPU. Le M5 Pro (64 Go, 307 Go/s) fait bien tourner les modèles 32B. Le M5 Max (128 Go, jusqu\'à 614 Go/s) fait tourner le 70B en Q4_K_M à environ 12-15 tok/sec. Sur un Mac de 8 Go, tenez-vous-en aux modèles 3-4B.' },
+            { q: 'Puis-je faire tourner des LLM locaux sur Apple Silicon (M1/M2/M3/M4/M5) ?', a: 'Oui. Apple Silicon utilise une mémoire unifiée partagée entre CPU et GPU. Le M5 Pro (64 Go, 307 Go/s) fait bien tourner les modèles 32B. Le M5 Max (128 Go, jusqu\'à 614 Go/s) fait tourner le 70B en Q4_K_M à environ 9-11 tok/sec. Sur un Mac de 8 Go, tenez-vous-en aux modèles 3-4B.' },
             { q: 'Quels sont les meilleurs modèles llama.cpp pour un MacBook avec M3 et 8 Go de RAM ?', a: 'Sur un MacBook M3 avec 8 Go de RAM, faites tourner des modèles 3-4B en Q4_K_M : Phi-4 Mini 3.8B, Llama 3.2 3B ou Gemma 3 4B. Utilisez Ollama ou llama.cpp — les deux utilisent le backend GPU Metal automatiquement. Un modèle 7B est limité et fera du swap sous charge ; maintenez le contexte sous 4096 tokens. Pour utiliser des modèles 7-8B sur un Mac, 16 Go de mémoire unifiée (environ 8 Go libres après macOS) est le minimum pratique.' },
             { q: 'Quel CPU est le meilleur pour les LLM locaux sans GPU ?', a: 'Des CPU à grand nombre de cœurs avec un grand cache L3 : AMD Ryzen 9 7950X ou Intel Core i9-14900K. Comptez 5-15 tokens/sec pour les modèles 7B. L\'inférence CPU est 5-10x plus lente que le GPU.' },
             { q: 'La vitesse de stockage affecte-t-elle les performances du LLM local ?', a: 'Oui, au moment du chargement du modèle. Un SSD NVMe (3-7 Go/s) charge un modèle 7B en 2-5 secondes contre 20-60 secondes sur un disque dur. La vitesse d\'inférence après chargement n\'est pas affectée par le stockage.' },
             { q: 'Puis-je utiliser plusieurs GPU pour faire tourner des modèles plus grands ?', a: 'Oui, via le parallélisme tensoriel. Deux RTX 5090 (32 Go chacune) offrent 64 Go de VRAM, assez pour un modèle 70B en Q4_K_M. Ollama et llama.cpp prennent en charge le multi-GPU via --n-gpu-layers réparti sur les cartes. Si vous préférez une seule carte, les GPU dotés de 64 Go de VRAM peuvent aussi contenir un modèle 70B en Q4_K_M ou en Q5 avec de la marge pour le KV cache ; comparez d\'abord la bande passante mémoire et la prise en charge logicielle. La section 70B de ce guide renvoie vers une liste suggérée par un fournisseur, accompagnée de notre mention de transparence.' },
-            { q: 'Quels sont les meilleurs LLM locaux pour 16 Go de VRAM en 2026 ?', a: 'Mistral Small 3.1 24B Q4_K_M (13 Go, 55 tok/sec) est un bon choix pour RTX 5080 / RTX 5070 Ti / RTX 4090 de portable. Pour le codage agentique : Devstral Small 24B Q4_K_M (16 Go, 45 tok/sec). Pour le raisonnement : DeepSeek-R1 14B (15 Go, 40 tok/sec). Le Mistral Small 4 plus récent (mars 2026) est le successeur tout-en-un. Llama 3.3 70B ne tient pas -- il nécessite ~40 Go en Q4_K_M. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
-            { q: 'Une seule RTX 4090 peut-elle faire tourner un modèle 70B à bonne qualité ?', a: 'Non -- pas à la qualité Q4_K_M. Llama 3.3 70B en Q4_K_M nécessite ~39 Go de VRAM. La RTX 4090 a 24 Go. Vous pouvez le faire tourner en Q2_K (~24 Go) mais la qualité chute nettement. Meilleures options : Qwen 3.6 27B Q4_K_M (~16 Go, 77,2 % SWE-bench Verified (valeur communiquée par le développeur), bon codage dense) ou DeepSeek-R1 32B Q4_K_M (~19 Go, raisonnement solide).' },
+            { q: 'Quels sont les meilleurs LLM locaux pour 16 Go de VRAM en 2026 ?', a: 'Mistral Small 3.1 24B Q4_K_M (13 Go, 55 tok/sec) est un bon choix pour RTX 5080 / RTX 5070 Ti / RTX 4090 de portable. Pour le codage agentique : Devstral Small 2 (24B) Q4_K_M (16 Go, 45 tok/sec). Pour le raisonnement : DeepSeek-R1 14B (15 Go, 40 tok/sec). Le Mistral Small 4 plus récent (mars 2026) est le successeur tout-en-un. Llama 3.3 70B ne tient pas -- il nécessite ~40 Go en Q4_K_M. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
+            { q: 'Une seule RTX 4090 peut-elle faire tourner un modèle 70B à bonne qualité ?', a: 'Non -- pas à la qualité Q4_K_M. Llama 3.3 70B en Q4_K_M nécessite ~39 Go de VRAM. La RTX 4090 a 24 Go. Vous pouvez le faire tourner en Q2_K (~26 Go) mais la qualité chute nettement. Meilleures options : Qwen 3.6 27B Q4_K_M (~16 Go, 77,2 % SWE-bench Verified (valeur communiquée par le développeur), bon codage dense) ou DeepSeek-R1 32B Q4_K_M (~19 Go, raisonnement solide).' },
             { q: 'Quel est le meilleur LLM local pour 16 Go de RAM système sans GPU ?', a: 'Phi-4 Mini 3.8B Q4_K_M (2,5 Go de RAM, ~25 tok/sec sur Ryzen 9 7950X) est une bonne option pour l\'inférence CPU seul sur 16 Go de RAM système. Gemma 2 2B Q8 est le plus rapide à ~28 tok/sec. Llama 3.1 8B Q4_K_M (4,9 Go) tient aussi mais tourne à ~12 tok/sec -- lent pour un usage interactif. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
             { q: 'Quelle est la règle de mémoire pour un modèle 7B en quantification Q4 ?', a: 'Un modèle 7B en quantification Q4_K_M nécessite environ 4-5 Go de VRAM (ou de RAM système pour l\'inférence CPU seul) -- soit environ 0,6 Go par milliard de paramètres à 4 bits. Cela s\'échelonné linéairement : un modèle 14B nécessite ~9 Go, un modèle 32B nécessite ~19 Go, et un modèle 70B nécessite ~40 Go, tous en Q4_K_M.' },
             { q: 'Quel matériel faut-il pour faire tourner GLM-5.3 en local ?', a: 'GLM-5.3 (Z.ai ; chiffres rapportés, non vérifiés par PromptQuorum) est un modèle MoE de ~750B de paramètres. Même le GGUF dynamique le plus agressif en 2 bits nécessite bien plus de 128 Go de VRAM/RAM combinées -- trop grand pour une seule RTX 5090 (32 Go), un DGX Spark de 128 Go ou un Mac Studio de 128 Go. Les chemins locaux réalistes sont un rig 4x RTX 3090/4090 avec 192 Go+ de RAM système, ou un Mac Studio 512 Go (M5 Ultra), les deux via un déport hybride CPU/GPU, à faible vitesse non vérifiée par PromptQuorum. Pour la plupart des utilisateurs, GLM-5.3 est de facto réservé au cloud.' },
             { q: 'Plus de RAM aide-t-il les LLM locaux au-delà de la VRAM ?', a: 'La RAM système prend en charge l\'OS et le multitache mais n\'augmente pas la capacité du modèle au-delà de la VRAM du GPU (pour l\'inférence accélérée par GPU). Avec un GPU, 16 Go de RAM système suffisent. Sans GPU, 32 Go+ de RAM aident, mais la vitesse d\'inférence sera 5-10x plus lente que sur GPU.' },
-            { q: 'Peut-on faire tourner un modèle de 30B paramètres sur une RTX 5080 vs un Mac Mini M4 Pro ?', a: 'RTX 5080 (16 Go de VRAM) : 30B nécessite environ 19 Go en Q4_K_M, il ne tient donc pas entièrement et demande un déchargement partiel vers le CPU (bien plus lent) ou une quantification plus basse ; un modèle 24B (~14 Go en Q4_K_M) tient à environ 80-120 tokens/sec. Mac Mini M4 Pro (48 Go unifiés) : 30B tourne en Q4_K_M (~19 Go) dans les ~40 Go restants après macOS, à 20-30 tokens/sec ; le Q8 (28 Go) tient aussi, mais laisse peu de marge pour le contexte. La RTX 5080 est 4-6x plus rapide mais moins portable ; le Mac est économe en énergie mais plus lent. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
-            { q: 'Quels sont les besoins matériels pour faire tourner un LLM de codage local en 2026 ?', a: 'Pour de bonnes performances en codage : un GPU de 16 Go comme la RTX 4080 ou la RTX 5080 avec Devstral Small 24B ou Mistral Small 3.1 24B en Q4_K_M (ça tient de justesse, avec peu de marge de contexte). Minimum : RTX 4070 Ti (12 Go) avec Qwen3 14B Q4_K_M ; les modèles 24B ne tiennent pas dans 12 Go. Les modèles de classe 32B demandent 24 Go. CPU : 8+ cœurs. RAM : 16 Go de RAM système. SSD de 500 Go.' },
-            { q: 'Une RTX 3060 12 Go vaut-elle encore le coup pour les LLM locaux en 2026 ?', a: 'La RTX 3060 (12 Go) est datée (architecture 2021). Elle gère les modèles 7B-13B en Q4 mais produit 40-60 tokens/sec. Une RTX 5070 neuve ou une RTX 5060 Ti 16 Go (à partir de $679 sur Amazon US selon Wccftech, 2026-01-27) tourne 2-3x plus vite. La RTX 3060 ne vaut le coup qu\'en GPU secondaire pour les configurations multi-cartes. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
+            { q: 'Peut-on faire tourner un modèle de 30B paramètres sur une RTX 5080 vs un Mac mini M5 Pro ?', a: 'RTX 5080 (16 Go de VRAM) : 30B nécessite environ 19 Go en Q4_K_M, il ne tient donc pas entièrement et demande un déchargement partiel vers le CPU (bien plus lent) ou une quantification plus basse ; un modèle 24B (~14 Go en Q4_K_M) tient à environ 80-120 tokens/sec. Mac mini M5 Pro (48 Go unifiés) : 30B tourne en Q4_K_M (~19 Go) dans les ~40 Go restants après macOS, à 20-30 tokens/sec ; le Q8 (28 Go) tient aussi, mais laisse peu de marge pour le contexte. La RTX 5080 est 4-6x plus rapide mais moins portable ; le Mac est économe en énergie mais plus lent. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
+            { q: 'Quels sont les besoins matériels pour faire tourner un LLM de codage local en 2026 ?', a: 'Pour de bonnes performances en codage : un GPU de 16 Go comme la RTX 4080 ou la RTX 5080 avec Devstral Small 2 (24B) ou Mistral Small 3.1 24B en Q4_K_M (ça tient de justesse, avec peu de marge de contexte). Minimum : RTX 4070 Ti (12 Go) avec Qwen3 14B Q4_K_M ; les modèles 24B ne tiennent pas dans 12 Go. Les modèles de classe 32B demandent 24 Go. CPU : 8+ cœurs. RAM : 16 Go de RAM système. SSD de 500 Go.' },
+            { q: 'Une RTX 3060 12 Go vaut-elle encore le coup pour les LLM locaux en 2026 ?', a: 'La RTX 3060 (12 Go) est datée (architecture 2021). Elle gère les modèles 7B-13B en Q4 mais produit 50–70 tokens/sec. Une RTX 5070 neuve ou une RTX 5060 Ti 16 Go (à partir de ~$840 selon guide d\'achat GPU, 2026-12-11) tourne 2-3x plus vite. La RTX 3060 ne vaut le coup qu\'en GPU secondaire pour les configurations multi-cartes. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
             { q: 'De combien de VRAM avez-vous besoin pour les modèles 7B, 14B et 32B ?', a: 'Modèles 7-8B : environ 4,7-5 Go en Q4_K_M, 5,7 Go en Q5_K_M, 16 Go en FP16. Modèles 14B : environ 9 Go en Q4_K_M et environ 28 Go en FP16. Modèles 30-32B : environ 19 Go en Q4_K_M, 22 Go en Q5_K_M, 64 Go en FP16. Ajoutez 25 à 100 % aux poids pour le cache KV, selon la longueur du contexte. Q4_K_M est le niveau de quantification recommandé pour la plupart des matériels.' },
             { q: 'Quelle est la meilleure configuration de GPU pour un déploiement LLM en entreprise en 2026 ?', a: 'Pour l\'entreprise : 2× RTX 5090 (64 Go de VRAM au total) pour la redondance et la répartition de charge, ou A100 (80 Go) pour les systèmes multi-locataires. La RTX 5090 a un prix conseillé de $1,999 (~$4,500-4,700 en rue) ; l\'A100 coûte $10,000+. L\'orchestration basée sur Docker (vLLM, Ollama Serve) permet le service multi-modèles et la gestion d\'utilisateurs simultanés.' },
-            { q: 'Une RTX 4070 de portable prend-elle en charge la quantification LLM ?', a: 'Oui. Les portables RTX 4070 (8 Go de VRAM) prennent en charge la quantification Q4 et Q5 pour les modèles 7-13B, en général à environ 50-70 tokens/sec (valeur approximative, pas une mesure de PromptQuorum). Les portables haut de gamme avec le GPU mobile RTX 4090 (16 Go) gèrent jusqu\'aux modèles 24B. La quantification est essentielle pour l\'inférence sur portable — sans elle, seuls les modèles 3-7B tiennent dans 8 Go de VRAM.' },
+            { q: 'Une RTX 4070 de portable prend-elle en charge la quantification LLM ?', a: 'Oui. Les portables RTX 4070 (8 Go de VRAM) prennent en charge la quantification Q4 et Q5 pour les modèles 7-13B, en général à environ 50-70 tokens/sec (valeur approximative, pas une mesure de PromptQuorum). Les portables haut de gamme avec le GPU mobile RTX 4090 (16 Go) gèrent jusqu\'aux modèles 24B. La quantification est essentielle pour l\'inférence sur portable — sans elle, seuls les modèles ~3B tiennent dans 8 Go de VRAM.' },
             { q: 'Quelles caractéristiques un PC IA doit-il avoir pour exécuter des LLM locaux entièrement hors ligne ?', a: 'Partez de la VRAM, puis de la RAM système, puis des cœurs CPU — dans cet ordre, car c\'est l\'ordre dans lequel ils vous limitent. Une carte de 16 Go de VRAM couvre la plupart des modèles que l\'on veut réellement utiliser ; avec 24 Go, les modèles de la classe 32B n\'imposent plus de compromis gênants. La RAM système compte en second, et 32 Go est un plancher raisonnable pour un PC IA qui sert aussi à d\'autres tâches. Les cœurs CPU comptent le moins pour l\'inférence, même s\'ils déterminent la vitesse de chargement d\'un modèle. Fonctionner entièrement hors ligne relève du logiciel plutôt que du matériel : une fois les poids sur le disque, Ollama et LM Studio peuvent en général tous deux fonctionner sans réseau (le téléchargement des modèles et la recherche de mises à jour exigent toujours une connexion, et les réglages varient selon la version), de sorte que cette configuration ne devrait pas avoir besoin d\'une connexion internet pour répondre à un prompt. Les tableaux ci-dessus donnent les besoins système exacts par taille de modèle.' },
             { q: 'Quel LLM local tourne sur une RTX 4060 (8 Go) avec 16 Go de RAM système ?', a: 'Une carte de 8 Go comme la RTX 4060 fait tourner les modèles 7-8B et plus petits : Llama 3.1 8B en Q4_K_M (4,7 Go, environ 70 tok/sec) et Qwen3 8B (environ 5 Go) tiennent avec de la marge, tandis que Phi-4 Mini 3.8B (2,3 Go) et Gemma 3 4B (environ 3 Go) sont plus légers et plus rapides. Évitez les modèles 13B et plus. Gardez un contexte court : un contexte de 32K ajoute environ 4 Go de cache KV à Llama 3.1 8B et peut provoquer des erreurs de mémoire saturée sur 8 Go. Avec 16 Go de RAM système, c\'est le GPU qui travaille ; la RAM doit seulement couvrir l\'OS et un éventuel repli sur le CPU. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.' },
           ],
@@ -5661,11 +5645,11 @@ schema: {
             '[Mini PC AMD Ryzen AI Max+ (2026)](/fr/local-llms/best-amd-mini-pc-local-llm) -- Systèmes compacts : 64-128 Go de mémoire unifiée, NPU 50 TOPS pour modèles 30-70B.',
             '[La quantification LLM expliquée](/fr/local-llms/llm-quantization-explained) -- Tableaux de VRAM Q4_K_M vs Q8_0 et compromis de qualité',
             '[Comment faire tourner des modèles 70B sur du matériel grand public](/fr/local-llms/70b-models-consumer-hardware) -- déport de couches, configuration double GPU et attentes de performance',
-            '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) -- modèles les mieux classes à chaque palier de taille avec benchmarks MMLU et HumanEval',
+            '[Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms) -- modèles les mieux classés à chaque palier de taille',
             '[Comment installer Ollama](/fr/local-llms/how-to-install-ollama) -- configurez votre matériel en 5 minutes avec le runner recommandé pour tout palier de GPU',
             '[LLM local sur un portable](/fr/local-llms/local-llm-on-laptop) -- gestion thermique et conseils RAM pour l\'inférence sur portable vs builds de bureau',
             '[Petits modèles LLM locaux](/fr/local-llms/small-local-llm-models) -- modèles sous 4B pour machines à 4-8 Go de VRAM qui produisent encore des sorties utiles',
-            '[Meilleurs LLM locaux pour le codage 2026](/fr/local-llms/best-local-llms-for-coding) — comparaison de benchmarks Qwen3-Coder vs DeepSeek',
+            '[Meilleurs LLM locaux pour le codage 2026](/fr/local-llms/best-local-llms-for-coding) — quel modèle de code faire tourner sur quel matériel',
             '[Ingénierie de prompt pour LLM locaux](/fr/local-llms/prompt-engineering-for-local-models) -- optimisez les prompts pour les contraintes des modèles locaux',
             '[Prompt en chaîne de pensée](/fr/prompt-engineering/chain-of-thought-prompting) -- améliorez la qualité de raisonnement sur DeepSeek-R1 et Qwen3',
             '[Apple Silicon pour LLM locaux : guide complet](/fr/local-llms/apple-silicon-local-llm-guide) -- du M1 au M5 Max : mémoire unifiée, GPU Metal et choix de framework par palier de puce.',
@@ -5700,7 +5684,6 @@ schema: {
             'Tom’s Hardware. (2026). Suivi des prix des GPU. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- Prix américains actuels par carte face au prix conseillé ; les prix de ce guide sont des prix de rue typiques, vérifiez donc les annonces actuelles.',
             'InsiderLLM. (source mise à jour le 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- Fourchettes de prix d\'annonces et de ventes listées des RTX 3090, RTX 4090, RTX 5080 et RTX 5090 face au prix conseillé ; données de suivi, pas des offres ni des citations. Chiffres de la RTX 3090 d\'occasion : [guide InsiderLLM des GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), ventes conclues aux États-Unis, 13–23 novembre 2026.',
             'Contributeurs de llama.cpp. Tableau CUDA, génération de tokens 7B Q4_0. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- Vitesses de génération rapportées par des développeurs pour les valeurs RTX 4090 (186.2), RTX 5090 (290.0) et RTX 5070 Ti (176.9 tok/s) ; pas des mesures de PromptQuorum.',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16 Go annoncée à partir de $679 sur Amazon US.',
             'Qwen Team. (2026). Fiche du modèle « Qwen3.6-27B ». [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Source du score de 77,2 % sur SWE-bench Verified pour Qwen3.6 27B ; une valeur communiquée par le développeur, pas une mesure de PromptQuorum.',
           ],
         },
@@ -5708,7 +5691,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'Matériel pour LLM local : GPU, mini PC et Mac comparés',
+        'headline': 'Matériel pour LLM local : GPU et Mac comparés',
         'description': 'Besoins en VRAM et en système pour les LLM locaux de 8 Go aux modèles 70B, recommandations GPU et Mac selon le budget et prix de rue actuels de la série RTX 50.',
         'url': 'https://www.promptquorum.com/fr/local-llms/local-llm-hardware-guide',
         'datePublished': '2026-04-04',
@@ -5737,7 +5720,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'Calculer les besoins en VRAM', 'text': 'Utilisez la formule : VRAM (Go) = (taille du modèle x bits de quantification) / 8. Exemple : modèle 70B à 4 bits = (70 x 4) / 8 = 35 Go ; Q4_K_M fait en moyenne environ 4,6 bits par poids, prévoyez donc ~40 Go.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'Choisir le palier de GPU', 'text': 'Adaptez le besoin en VRAM au GPU : 8 Go (RTX 4060), 12 Go (RTX 5070), 16 Go (RTX 5080), 24 Go (RTX 4090 ou RTX 3090), 48 Go+ (GPU serveur ou deux cartes de 24 Go).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'Planifier le stockage', 'text': 'Comptez 4-5 Go par modèle 7B. Pour 10 modèles, il faut un SSD de 1 To.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'Planifier le stockage', 'text': 'Comptez 4-5 Go par modèle 7B. Pour 10 modèles ou plus, il faut un SSD de 2 To.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'Tenir compte de la surcharge du cache KV', 'text': 'Ajoutez 25 % de VRAM pour un contexte de 8K, 100 % pour 32K. Un modèle 7B en Q4_K_M (4,7 Go de poids) + contexte 32K (4 Go de cache KV) = 8,7 Go au total.' },
           { '@type': 'HowToStep', 'position': 5, 'name': 'Vérifier l\'alimentation', 'text': 'Vérifiez la puissance d\'alimentation recommandée sur la fiche technique du fabricant de chaque carte et prévoyez de la marge ; les cartes haut de gamme comme la RTX 4090 et la RTX 5090 exigent une alimentation de forte puissance.' },
         ],
@@ -5767,7 +5750,7 @@ schema: {
             'name': 'Dois-je acheter une RTX 5090 ou attendre la RTX 6090 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La RTX 5090 est disponible (début 2026). Les GPU serveur RTX 6000 Ada sont aussi solides. À moins d\'avoir un budget illimité, une RTX 5090 ou une RTX 4090 d\'occasion sont de solides choix.',
+              'text': 'La RTX 5090 est le haut de gamme grand public actuel de Nvidia : neuve autour de 4 500 à 4 700 $ pour un prix conseillé de 1 999 $ (InsiderLLM, mise à jour du 27 novembre 2026). Nvidia n\'a pas sorti de RTX 6090 : achetez pour les modèles dont vous avez besoin aujourd\'hui. Une RTX 3090 d\'occasion (1 500 à 1 725 $) est l\'option 24 Go la moins chère.',
             },
           },
           {
@@ -5799,7 +5782,7 @@ schema: {
             'name': 'Puis-je faire tourner des LLM locaux sur Apple Silicon (M1/M2/M3/M4/M5) ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Oui. Apple Silicon utilise une mémoire unifiée partagée entre CPU et GPU. Le M5 Pro (64 Go, 307 Go/s) fait bien tourner les modèles 32B. Le M5 Max (128 Go, jusqu\'à 614 Go/s) fait tourner le 70B en Q4_K_M à environ 12-15 tok/sec. Sur un Mac de 8 Go, tenez-vous-en aux modèles 3-4B.',
+              'text': 'Oui. Apple Silicon utilise une mémoire unifiée partagée entre CPU et GPU. Le M5 Pro (64 Go, 307 Go/s) fait bien tourner les modèles 32B. Le M5 Max (128 Go, jusqu\'à 614 Go/s) fait tourner le 70B en Q4_K_M à environ 9-11 tok/sec. Sur un Mac de 8 Go, tenez-vous-en aux modèles 3-4B.',
             },
           },
           {
@@ -5839,7 +5822,7 @@ schema: {
             'name': 'Quels sont les meilleurs LLM locaux pour 16 Go de VRAM en 2026 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M (13 Go, 55 tok/sec) est un bon choix pour RTX 5080 / RTX 5070 Ti / RTX 4090 de portable. Pour le codage agentique : Devstral Small 24B Q4_K_M (16 Go, 45 tok/sec). Pour le raisonnement : DeepSeek-R1 14B (15 Go, 40 tok/sec). Le Mistral Small 4 plus récent (mars 2026) est le successeur tout-en-un. Llama 3.3 70B ne tient pas -- il nécessite ~40 Go en Q4_K_M. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.',
+              'text': 'Mistral Small 3.1 24B Q4_K_M (13 Go, 55 tok/sec) est un bon choix pour RTX 5080 / RTX 5070 Ti / RTX 4090 de portable. Pour le codage agentique : Devstral Small 2 (24B) Q4_K_M (16 Go, 45 tok/sec). Pour le raisonnement : DeepSeek-R1 14B (15 Go, 40 tok/sec). Le Mistral Small 4 plus récent (mars 2026) est le successeur tout-en-un. Llama 3.3 70B ne tient pas -- il nécessite ~40 Go en Q4_K_M. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.',
             },
           },
           {
@@ -5847,7 +5830,7 @@ schema: {
             'name': 'Une seule RTX 4090 peut-elle faire tourner un modèle 70B à bonne qualité ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Non -- pas à la qualité Q4_K_M. Llama 3.3 70B en Q4_K_M nécessite ~39 Go de VRAM. La RTX 4090 a 24 Go. Vous pouvez le faire tourner en Q2_K (~24 Go) mais la qualité chute nettement. Meilleures options : Qwen 3.6 27B Q4_K_M (~16 Go, 77,2 % SWE-bench Verified (valeur communiquée par le développeur), bon codage dense) ou DeepSeek-R1 32B Q4_K_M (~19 Go, raisonnement solide).',
+              'text': 'Non -- pas à la qualité Q4_K_M. Llama 3.3 70B en Q4_K_M nécessite ~39 Go de VRAM. La RTX 4090 a 24 Go. Vous pouvez le faire tourner en Q2_K (~26 Go) mais la qualité chute nettement. Meilleures options : Qwen 3.6 27B Q4_K_M (~16 Go, 77,2 % SWE-bench Verified (valeur communiquée par le développeur), bon codage dense) ou DeepSeek-R1 32B Q4_K_M (~19 Go, raisonnement solide).',
             },
           },
           {
@@ -5884,10 +5867,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'Peut-on faire tourner un modèle de 30B paramètres sur une RTX 5080 vs un Mac Mini M4 Pro ?',
+            'name': 'Peut-on faire tourner un modèle de 30B paramètres sur une RTX 5080 vs un Mac mini M5 Pro ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080 (16 Go de VRAM) : 30B nécessite environ 19 Go en Q4_K_M, il ne tient donc pas entièrement et demande un déchargement partiel vers le CPU (bien plus lent) ou une quantification plus basse ; un modèle 24B (~14 Go en Q4_K_M) tient à environ 80-120 tokens/sec. Mac Mini M4 Pro (48 Go unifiés) : 30B tourne en Q4_K_M (~19 Go) dans les ~40 Go restants après macOS, à 20-30 tokens/sec ; le Q8 (28 Go) tient aussi, mais laisse peu de marge pour le contexte. La RTX 5080 est 4-6x plus rapide mais moins portable ; le Mac est économe en énergie mais plus lent. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.',
+              'text': 'RTX 5080 (16 Go de VRAM) : 30B nécessite environ 19 Go en Q4_K_M, il ne tient donc pas entièrement et demande un déchargement partiel vers le CPU (bien plus lent) ou une quantification plus basse ; un modèle 24B (~14 Go en Q4_K_M) tient à environ 80-120 tokens/sec. Mac mini M5 Pro (48 Go unifiés) : 30B tourne en Q4_K_M (~19 Go) dans les ~40 Go restants après macOS, à 20-30 tokens/sec ; le Q8 (28 Go) tient aussi, mais laisse peu de marge pour le contexte. La RTX 5080 est 4-6x plus rapide mais moins portable ; le Mac est économe en énergie mais plus lent. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.',
             },
           },
           {
@@ -5895,7 +5878,7 @@ schema: {
             'name': 'Quels sont les besoins matériels pour faire tourner un LLM de codage local en 2026 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Pour de bonnes performances en codage : un GPU de 16 Go comme la RTX 4080 ou la RTX 5080 avec Devstral Small 24B ou Mistral Small 3.1 24B en Q4_K_M (ça tient de justesse, avec peu de marge de contexte). Minimum : RTX 4070 Ti (12 Go) avec Qwen3 14B Q4_K_M ; les modèles 24B ne tiennent pas dans 12 Go. Les modèles de classe 32B demandent 24 Go. CPU : 8+ cœurs. RAM : 16 Go de RAM système. SSD de 500 Go.',
+              'text': 'Pour de bonnes performances en codage : un GPU de 16 Go comme la RTX 4080 ou la RTX 5080 avec Devstral Small 2 (24B) ou Mistral Small 3.1 24B en Q4_K_M (ça tient de justesse, avec peu de marge de contexte). Minimum : RTX 4070 Ti (12 Go) avec Qwen3 14B Q4_K_M ; les modèles 24B ne tiennent pas dans 12 Go. Les modèles de classe 32B demandent 24 Go. CPU : 8+ cœurs. RAM : 16 Go de RAM système. SSD de 500 Go.',
             },
           },
           {
@@ -5903,7 +5886,7 @@ schema: {
             'name': 'Une RTX 3060 12 Go vaut-elle encore le coup pour les LLM locaux en 2026 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La RTX 3060 (12 Go) est datée (architecture 2021). Elle gère les modèles 7B-13B en Q4 mais produit 40-60 tokens/sec. Une RTX 5070 neuve ou une RTX 5060 Ti 16 Go (à partir de $679 sur Amazon US selon Wccftech, 2026-01-27) tourne 2-3x plus vite. La RTX 3060 ne vaut le coup qu\'en GPU secondaire pour les configurations multi-cartes. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.',
+              'text': 'La RTX 3060 (12 Go) est datée (architecture 2021). Elle gère les modèles 7B-13B en Q4 mais produit 50–70 tokens/sec. Une RTX 5070 neuve ou une RTX 5060 Ti 16 Go (à partir de ~$840 selon guide d\'achat GPU, 2026-12-11) tourne 2-3x plus vite. La RTX 3060 ne vaut le coup qu\'en GPU secondaire pour les configurations multi-cartes. Les vitesses sont des valeurs approximatives qui varient selon la configuration et ne sont pas des mesures de PromptQuorum.',
             },
           },
           {
@@ -5927,7 +5910,7 @@ schema: {
             'name': 'Une RTX 4070 de portable prend-elle en charge la quantification LLM ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Oui. Les portables RTX 4070 (8 Go de VRAM) prennent en charge la quantification Q4 et Q5 pour les modèles 7-13B, en général à environ 50-70 tokens/sec (valeur approximative, pas une mesure de PromptQuorum). Les portables haut de gamme avec le GPU mobile RTX 4090 (16 Go) gèrent jusqu\'aux modèles 24B. La quantification est essentielle pour l\'inférence sur portable — sans elle, seuls les modèles 3-7B tiennent dans 8 Go de VRAM.',
+              'text': 'Oui. Les portables RTX 4070 (8 Go de VRAM) prennent en charge la quantification Q4 et Q5 pour les modèles 7-13B, en général à environ 50-70 tokens/sec (valeur approximative, pas une mesure de PromptQuorum). Les portables haut de gamme avec le GPU mobile RTX 4090 (16 Go) gèrent jusqu\'aux modèles 24B. La quantification est essentielle pour l\'inférence sur portable — sans elle, seuls les modèles ~3B tiennent dans 8 Go de VRAM.',
             },
           },
           {
@@ -5954,12 +5937,12 @@ schema: {
         'name': 'Paliers de matériel GPU pour LLM locaux',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Économique ($679+)', 'description': 'RTX 5060 Ti avec 16 Go de VRAM. Fait tourner les modèles 7-13B à ~60 tokens/sec.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Économique (~$840)', 'description': 'RTX 5060 Ti avec 16 Go de VRAM. Fait tourner les modèles 7-13B à ~60 tokens/sec.' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Grand public (~$880)', 'description': 'RTX 5070 avec 12 Go de VRAM. Fait tourner les modèles 7-14B à ~90 tokens/sec. Très bon rapport prix-performance.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Milieu (~$979)', 'description': 'RTX 5070 Ti avec 16 Go de VRAM. Fait tourner les modèles 14-24B à ~110 tokens/sec. Performance solide.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Élevé (~$1,200–1,600)', 'description': 'RTX 5080 avec 16 Go de VRAM. Fait tourner les modèles 14-24B à ~130 tokens/sec. Recommandé.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Sommet (~$4,500-4,700 rue)', 'description': 'RTX 5090 avec 32 Go de VRAM. Fait tourner le 70B en Q4_K_M avec un léger déport. 290.0 tok/s sur un modèle 7B Q4_0. La pénurie de mémoire qui s\'aggrave maintient les prix bien au-dessus du prix conseillé de $1,999.' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Serveur ($7,000+)', 'description': 'RTX 6000 Ada / A100 avec 48-80 Go de VRAM. Multi-utilisateur, fonctionnement 24h/24. De classe entreprise.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Sommet (~$4,500-4,700 rue)', 'description': 'RTX 5090 avec 32 Go de VRAM. Fait tourner le 70B en Q4_K_M avec un déport partiel sur le CPU. 290.0 tok/s sur un modèle 7B Q4_0. La pénurie de mémoire qui s\'aggrave maintient les prix bien au-dessus du prix conseillé de $1,999.' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Serveur ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100 avec 80-96 Go de VRAM. Multi-utilisateur, fonctionnement 24h/24. De classe entreprise.' },
           { '@type': 'ListItem', 'position': 7, 'name': 'IA de bureau ($6,950)', 'description': 'NVIDIA DGX Spark avec 128 Go de mémoire unifiée. Contient de grands modèles MoE ; le 70B dense ne tourne qu\'a ~3 tokens/sec en raison d\'une bande passante de ~273 Go/s.' },
         ],
       },
@@ -5972,8 +5955,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'Guide du matériel LLM local', 'item': 'https://www.promptquorum.com/fr/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: 'Le diaporama ci-dessous couvre : les paliers de VRAM GPU pour 12/16/24 Go, les meilleurs modèles par palier avec utilisation de VRAM et chiffres de vitesse approximatifs, l\'inférence CPU seul sur 16 Go de RAM, et les drapeaux de vitesse llama.cpp pour RTX 4070 Ti. Téléchargez le PDF comme fiche de référence du guide du matériel LLM local 2026.',
     },
     ja: {
       designSkin: 'hub',
@@ -5999,7 +5980,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: 'ローカルLLMハードウェア：GPU vs ミニPC vs Mac 比較',
+      title: 'ローカルLLMハードウェア：GPU vs Mac 比較',
       seoTitle: 'ローカルLLMハードウェア要件：VRAM別の限界',
       intro: 'ローカルLLMを実行するということは、モデルをGPUのVRAMに合わせることを意味します。7BモデルはQ4_K_Mで約4〜5 GBのVRAM（標準的な目安：4ビットでパラメータ10億あたり約0.6 GB）またはQ8で8〜9 GB、14BモデルはQ4_K_Mで約9 GB、そしてほとんどの70Bモデルは約40 GB（単一のRTX 4090の24 GBを超える）を必要とします。本ガイドでは、モデルサイズごとの正確なハードウェア要件を示し、続いて8 GB、12 GB、16 GB、24 GBの各VRAMティアに最適なモデル、70B（そしてはるかに巨大なGLM-5.3）をローカルで実行するために実際に必要なもの、システムRAM 16 GBでのCPUのみの推論、MacBook 8 GBの選択肢、そして今年のメモリ不足を経た現在のGPU価格を解説します。',
       metaDescription: 'ローカルLLMの限界はVRAMです。8 GBで7B、12 GBで14B、16 GBで24B、24 GBで32B、70Bは約40 GB。モデルサイズ別の表と12・16・24 GB GPUの限界も解説。',
@@ -6027,7 +6008,7 @@ schema: {
       quickAnswerTop: {
         ja: {
           question: '2026年にローカルLLMを実行するのに必要なハードウェアは？',
-          answer: '2026年にローカルLLMを実行するには、7Bモデルの場合は最低8 GB VRAM GPU（NVIDIA RTX 5060 Ti（8 GBモデル）またはApple M2）、14Bモデルの場合は12 GB、24Bモデルの場合は16 GB、32Bモデルの場合は24 GB、70Bモデルの場合は40 GB以上が必要です。4ビット量子化の目安：VRAM（GB）≈ パラメータ数（billion）× 0.6 — 7Bモデルならおよそ4〜5 GBです。Apple Silicon（M3/M4/M5）は、ユニファイドメモリによりGPUがシステムメモリの大部分を使えるため、多くのユーザーにとってコストパフォーマンスの高い選択肢です。GLM-5.3（合計~750B）のようなフロンティア級のオープンウェイトMoEモデルは例外で、積極的な2ビット量子化でも128 GB超を必要とし、単一のコンシューマーGPUや128 GBのDGX Sparkを超えます。',
+          answer: '2026年にローカルLLMを実行するには、7Bモデルの場合は最低8 GB VRAM GPU（NVIDIA RTX 5060 Ti（8 GBモデル）または16 GBのApple Silicon Mac）、14Bモデルの場合は12 GB、24Bモデルの場合は16 GB、32Bモデルの場合は24 GB、70Bモデルの場合は40 GB以上が必要です。4ビット量子化の目安：VRAM（GB）≈ パラメータ数（billion）× 0.6 — 7Bモデルならおよそ4〜5 GBです。Apple Silicon（M3/M4/M5）は、ユニファイドメモリによりGPUがシステムメモリの大部分を使えるため、多くのユーザーにとってコストパフォーマンスの高い選択肢です。GLM-5.3（合計~750B）のようなフロンティア級のオープンウェイトMoEモデルは例外で、積極的な2ビット量子化でも128 GB超を必要とし、単一のコンシューマーGPUや128 GBのDGX Sparkを超えます。',
           bullets: [
             '7B モデル（Mistral、Phi-4 Mini）：Q4_K_Mで4〜5 GB VRAM（8 GBカード推奨） — RTX 5060 Ti（8 GBモデル）、RTX 4060、Mac M2',
             '14B モデル（Qwen3 14B）：12 GB VRAM — RTX 5070、RTX 4070 Ti、Mac M3 Pro',
@@ -6079,14 +6060,14 @@ schema: {
             '**7B Q4の目安**：Q4_K_M量子化の7Bモデルは約4〜5 GBのVRAM（またはCPU推論の場合はシステムRAM）を必要とします — 4ビットでパラメータ10億あたり約0.6 GBです。',
             '**VRAM計算**：VRAM (GB) ≈ パラメータ数（十億単位）× 1重みあたりのビット数 ÷ 8。例：70Bを4ビットで = 70 × 4 ÷ 8 = 35 GB。実際のQ4_K_Mファイルは1重みあたり平均約4.6ビットのため、約40 GBを見込んでください。',
             '**12 GB VRAM（RTX 4070 Ti）**：ベストモデル：Llama 3.1 8B Q8（約9 GB、80 tok/sec）。また：Qwen3 8B（約8 GB、多言語＋コーディング最良）。注：Llama 4 Scout（17Bアクティブ／109B合計 MoE）はQ4で約55 GBを必要とし、12 GBには収まりません。',
-            '**16 GB VRAM（RTX 5080 / RTX 5070 Ti）**：ベストモデル：Mistral Small 3.1 24B Q4_K_M（約13 GB、55 tok/sec）。また：エージェント型コーディング向けのDevstral Small 24B Q4_K_M。Mistral Small 4（2026年3月）は、推論・ビジョン・コーディングを統合した新しい単一モデルの後継です。',
+            '**16 GB VRAM（RTX 5080 / RTX 5070 Ti）**：ベストモデル：Mistral Small 3.1 24B Q4_K_M（約13 GB、55 tok/sec）。また：エージェント型コーディング向けのDevstral Small 2 (24B) Q4_K_M。Mistral Small 4（2026年3月）は、推論・ビジョン・コーディングを統合した新しい単一モデルの後継です。',
             '**24 GB VRAM（RTX 4090 / RTX 3090）**：ほとんどの70BモデルはQ4_K_M（約40 GB）では収まりません。ベストな選択肢：Qwen3.6 27B Q4_K_M（約16 GB、77.2% SWE-bench Verified（開発元の報告値）、有力な密結合コーダー）またはDeepSeek-R1 32B Q4_K_M（約19 GB、60 tok/sec）。',
-            '**CPUのみ（システムRAM 16 GB）**：Llama 3.2 3B Q8（20 tok/sec）またはPhi-4 Mini Q4_K_M（25 tok/sec）。RTX 4060 8 GBまたはRTX 5060 Ti 16 GB（[Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)によるとAmazon USで$679から掲載、2026-01-27）なら5〜10倍高速です。',
+            '**CPUのみ（システムRAM 16 GB）**：Llama 3.2 3B Q8（20 tok/sec）またはPhi-4 Mini Q4_K_M（25 tok/sec）。RTX 4060 8 GBまたはRTX 5060 Ti 16 GB（[GPU購入ガイド](/ja/local-llms/best-gpu-buying-guide-local-llm-2026)によると~$840から掲載、2026-12-11）なら5〜10倍高速です。',
             '**RAM 8 GBのMacBook**：3〜4Bモデルのみ実行可能 — Phi-4 Mini、Llama 3.2 3B、またはGemma 3 4BをQ4_K_Mでllama.cpp/Ollama（Metal）経由で。macOS自体が最低8 GBを必要とするため、これらでも余裕はほとんどなく7Bは収まりません。16 GB（macOS分を除いて約8 GB）がMacの実用的な最小値です。',
-            '**Apple M5 Max（128 GBユニファイド）**：ラップトップまたはMac Studioで70BモデルをQ4_K_Mで快適に実行（約12〜15 tok/sec） — Mac Studioや、同じく70Bモデルを保持できる128 GB AMD Strix Haloシステムと並んで。',
-            '**現在の価格**：[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると、RTX 5090の新品販売価格は約$4,500〜4,700でMSRPは$1,999、中古の成約済みRTX 4090は$2,575〜3,010（中央値$2,860）です。これらは出品データであり、見積りではありません。予算重視の購入者はAMDのRX 9070 XT（16 GB GDDR6、約$690〜740）もチェックしましょう — GDDR6は不足の影響をほとんど受けておらず、GDDR7不足の影響を大きく受けていない分、割安な代替になっています。在庫のあるRTX 50シリーズから購入し、購入前にライブ価格を確認してください。',
+            '**Apple M5 Max（128 GBユニファイド）**：ラップトップまたはMac Studioで70BモデルをQ4_K_Mで快適に実行（約9〜11 tok/sec） — Mac Studioや、同じく70Bモデルを保持できる128 GB AMD Strix Haloシステムと並んで。',
+            '**現在の価格**：[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると、RTX 5090の新品販売価格は約$4,500〜4,700でMSRPは$1,999、中古の成約済みRTX 4090は$2,575〜3,010（中央値$2,860）です。これらは出品データであり、見積りではありません。予算重視の購入者はAMDのRX 9070 XT（16 GB GDDR6、約$820–930）もチェックしましょう — GDDR6は不足の影響をほとんど受けておらず、GDDR7不足の影響を大きく受けていない分、割安な代替になっています。在庫のあるRTX 50シリーズから購入し、購入前にライブ価格を確認してください。',
             '**llama.cpp速度のヒント**：常に `--n-gpu-layers 99` を設定してください。これだけでRTX 4070 Tiの速度が約40から約85 tok/secへほぼ倍増する場合があります（概算値で、PromptQuorumの実測ではありません）。',
-            '**クイックリファレンス：** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = 128 GB超 | RTX 4070 Ti = 約80 tok/s | RTX 4090 = 186.2 tok/s（7B Q4_0） | CPUのみ16 GB = 12〜28 tok/s（速度は概算値でPromptQuorumの実測ではありません。186.2は開発者の報告値です。）',
+            '**クイックリファレンス：** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = 128 GB超 | RTX 4070 Ti = 約80 tok/s | RTX 4090 = 186.2 tok/s（7B Q4_0） | CPUのみ16 GB = 12〜28 tok/s（速度は概算値でPromptQuorumの実測ではありません。186.2は開発者の報告値です。）',
           ],
         },
         requirements: {
@@ -6115,7 +6096,7 @@ schema: {
           title: 'ローカルAIモデルのハードウェア上の限界',
           content: [
             '**ローカルAIモデルのハードウェア上の限界は、演算性能ではなくメモリです。モデルの重みとコンテキストのキャッシュがGPUのVRAM（Macではユニファイドメモリ）に収まる必要があり、あふれた分はCPUとシステムRAMで処理されるため、通常5〜10倍遅くなります。** 動かせるモデルを決める限界は4つあります。VRAM容量、メモリ帯域、コンテキスト長、そしてGPUがない場合のシステムRAMです。',
-            'この表は、本ガイドの数値を使って、Q4_K_Mでのモデルサイズ別の最小メモリを示します。VRAMは重みのみの値で、コンテキスト長に応じてKVキャッシュ分として25〜100%を加えてください。CPUのみの列は推定値で、モデルファイルのサイズにOS用の約4 GBを足したものです。クラウドモデルと比べた品質・速度・リアルタイム情報の限界については[ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llm-limitations)、サイズ別の表は[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)をご覧ください。',
+            'この表は、本ガイドの数値を使って、Q4_K_Mでのモデルサイズ別の最小メモリを示します。VRAMは重みのみの値で、コンテキスト長に応じてKVキャッシュ分として25〜100%を加えてください。CPUのみの列は推定値で、モデルファイルのサイズにOS用の約4 GBを足したものです。クラウドモデルと比べた品質・速度・リアルタイム情報の限界については[ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)、サイズ別の表は[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)をご覧ください。',
           ],
           columns: ['モデルサイズ', '最小VRAM（Q4_K_M）', 'CPUのみのRAM（推定）', 'メモリが足りない場合'],
           rows: [
@@ -6154,7 +6135,7 @@ schema: {
           items: [
             '**12 GB（RTX 5070、RTX 3060 12 GB）：** 7〜8BはQ8_0、14BはQ4_K_Mで動作します。24B以上は収まりません。14Bではコンテキスト用に約3 GBしか残りません。詳細は[12 GB VRAMに最適なモデル](#models-12gb)をご覧ください。',
             '**16 GB（RTX 5070 Ti、RTX 5080、RX 9070 XT）：** 24BをQ4_K_M（~14 GB）で動かせますが、コンテキストの余裕は小さくなります。14BならQ8_0です。30B以上はCPUオフロードが必要です。詳細は[16 GB VRAMに最適なモデル](#models-16gb)をご覧ください。',
-            '**24 GB（中古RTX 4090、RTX 3090）：** 27〜32BをQ4_K_MまたはQ5_K_Mで動かせます。70BはQ2_Kのみです。詳細は[24 GBに収まる70Bモデル](#models-24gb)をご覧ください。',
+            '**24 GB（中古RTX 4090、RTX 3090）：** 27〜32BをQ4_K_MまたはQ5_K_Mで動かせます。70BはQ2_K（約26 GB）を一部CPUオフロードする場合のみです。詳細は[24 GBに収まる70Bモデル](#models-24gb)をご覧ください。',
           ],
         },
         bestGPUs: {
@@ -6202,28 +6183,28 @@ schema: {
             '**ローカルLLM向けの在庫がある選択肢はNVIDIA RTX 50シリーズ（Blackwell）：5060 Ti、5070、5070 Ti、5080、5090です。** RTX 40シリーズ（4060、4070 Ti、4090）の中古品は引き続き出品されており、中古の成約済みRTX 4090は[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると$2,575〜3,010です。GDDR7／メモリ不足により50シリーズのカードはMSRPを上回っているため、以下の各数値は出品データであり見積りではないものとして扱い、購入前にライブの出品を確認してください。用途別の推奨：',
           ],
           items: [
-            '**7Bモデル（Mistral、Phi-4、Llama 3.1）向け — 予算重視：** RTX 5060 Ti 16 GB（[Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)によるとAmazon USで$679から掲載、2026-01-27）またはRTX 4060 8 GB。あらゆる7BモデルをQ4_K_M（約4〜5 GB）で実行。速度：50〜70 tok/sec。ティア：予算重視の愛好家。',
-            '**14Bモデル（Qwen3 14B、DeepSeek-R1）向け — メインストリーム：** RTX 5070（12 GB、約$880）。新品の中で価格対性能に優れたカード。Qwen3 14B Q4_K_Mが余裕をもって良好に動作します。速度：85〜110 tok/sec。ティア：メインストリーム。',
-            '**24Bモデル（Mistral Small、Devstral）向け — ミドルレンジ：** RTX 5070 Ti（16 GB、約$979）またはRTX 5080（16 GB、約$1,200–1,600）。Mistral Small 3.1 24BおよびDevstral Small 24B Q4_K_Mを実行。速度：110〜150 tok/sec。ティア：プロの開発者。予算重視の代替：AMD RX 9070 XT（16 GB GDDR6、約$690〜740） — GDDR6はほぼ不足の影響を受けていないため、同程度のVRAMでRTX 5070 Tiより低い価格で掲載されています。ただしROCmのローカルLLM向けツールのサポートは、最終更新時点ではCUDAより限定的です（[ROCmドキュメント](https://rocm.docs.amd.com)を確認してください）。',
-            '**70Bモデル（Llama 3.3）向け — ハイエンド：** RTX 5090（32 GB、MSRPは$1,999、[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)によると新品販売価格は約$4,500〜4,700、情報源の更新日2026-10-15）は軽いCPUオフロードで70BをQ4_K_Mで収めます。中古のRTX 4090（24 GB、中古の成約済み$2,575–3,010）は70BをQ2_Kでのみ実行可能。完全なQ4_K_MにはデュアルRTX 5090を使用。速度：7B Q4_0モデルで290.0 tok/s（RTX 5090、開発者報告、[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)）。ティア：研究＋本番。',
+            '**7Bモデル（Mistral、Phi-4、Llama 3.1）向け — 予算重視：** RTX 5060 Ti 16 GB（[GPU購入ガイド](/ja/local-llms/best-gpu-buying-guide-local-llm-2026)によると~$840から掲載、2026-12-11）またはRTX 4060 8 GB。あらゆる7BモデルをQ4_K_M（約4〜5 GB）で実行。速度：50〜70 tok/sec。ティア：予算重視の愛好家。',
+            '**14Bモデル（Qwen3 14B、DeepSeek-R1）向け — メインストリーム：** RTX 5070（12 GB、約$880）。新品の中で価格対性能に優れたカード。Qwen3 14B Q4_K_Mが余裕をもって良好に動作します。速度：~80 tok/sec。ティア：メインストリーム。',
+            '**24Bモデル（Mistral Small、Devstral）向け — ミドルレンジ：** RTX 5070 Ti（16 GB、約$979）またはRTX 5080（16 GB、約$1,200–1,600）。Mistral Small 3.1 24BおよびDevstral Small 2 (24B) Q4_K_Mを実行。速度：55 tok/sec。ティア：プロの開発者。予算重視の代替：AMD RX 9070 XT（16 GB GDDR6、約$820–930） — GDDR6はほぼ不足の影響を受けていないため、同程度のVRAMでRTX 5070 Tiより低い価格で掲載されています。ただしROCmのローカルLLM向けツールのサポートは、最終更新時点ではCUDAより限定的です（[ROCmドキュメント](https://rocm.docs.amd.com)を確認してください）。',
+            '**70Bモデル（Llama 3.3）向け — ハイエンド：** RTX 5090（32 GB、MSRPは$1,999、[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)によると新品販売価格は約$4,500〜4,700、情報源の更新日2026-10-15）は70BのQ4_K_Mは約8 GB以上をCPUにオフロードしないと実行できず、大幅に遅くなります。中古のRTX 4090（24 GB、中古の成約済み$2,575–3,010）は70BはQ2_K（約26 GB）を一部CPUオフロードする場合のみ実行可能。完全なQ4_K_MにはデュアルRTX 5090を使用。速度：7B Q4_0モデルで290.0 tok/s（RTX 5090、開発者報告、[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)）。ティア：研究＋本番。',
             '**GLM-5.3（~750B MoE）向け — エクストリーム：** 単一のコンシューマーGPUでは足りません。2ビットのダイナミックGGUFでも128 GB超の合計VRAM/RAMが必要です。現実的なローカル構成は、192 GB以上のシステムRAMを搭載した4× RTX 3090/4090構成、または512 GBのMac Studio（M5 Ultra）で、いずれもCPU/GPUハイブリッドオフロード経由となり、速度は低く、PromptQuorumでは未検証です。',
             '**2026年のコスパに優れた有力な選択肢：** 単一のRTX 5070 TiまたはRTX 5080（16 GB）がスイートスポットです — RTX 5090に現在上乗せされている実勢価格のプレミアムなしに、24BまでのモデルをQ4_K_Mで実行します。27〜32BモデルにはCPUオフロードか24 GBカードが必要です。',
-            '**Appleユーザー向け：** Mac M5 Max（最大128 GBユニファイドメモリ、$2,499から）は70BをQ4_K_Mで約12〜15 tok/secで実行します — マルチGPUデスクトップより遅いですが、静かで電力効率が良く、持ち運び可能です。',
+            '**Appleユーザー向け：** 128 GBユニファイドメモリのMac Studio M5 Max（$5,099）は70BをQ4_K_Mで約9〜11 tok/secで実行します。マルチGPUデスクトップより遅いものの、静かで省電力です。',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': '7-13B models', 'Price': '$679+', 'Speed': '50–70 tok/s', 'Tier': 'Budget' },
-            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': '14B models', 'Price': '~$880', 'Speed': '85–110 tok/s', 'Tier': 'Mainstream' },
-            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': '24Bまで', 'Price': '~$690–740', 'Speed': '90–130 tok/s', 'Tier': 'Budget alternative' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': '24Bまで', 'Price': '~$979–1,600', 'Speed': '110–150 tok/s', 'Tier': 'Professional' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', 'Best For': '7-13B models', 'Price': '~$840', 'Speed': '50–70 tok/s', 'Tier': 'Budget' },
+            { 'GPU': 'RTX 5070 (12 GB)', 'Best For': '14B models', 'Price': '~$880', 'Speed': '~80 tok/s', 'Tier': 'Mainstream' },
+            { 'GPU': 'RX 9070 XT (16 GB)', 'Best For': '24Bまで', 'Price': '~$820–930', 'Speed': '90–130 tok/s', 'Tier': 'Budget alternative' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', 'Best For': '24Bまで', 'Price': '~$979–1,600', 'Speed': '~55 tok/s', 'Tier': 'Professional' },
             { 'GPU': 'RTX 4090 (24 GB, used)', 'Best For': '32B, 70B (Q2)', 'Price': '~$2,575–3,010', 'Speed': '186.2 tok/s (7B Q4_0)', 'Tier': 'Used' },
-            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, light offload)', 'Price': '~$2,000 MSRP (~$4,500–4,700 street)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'High-end' },
+            { 'GPU': 'RTX 5090 (32 GB)', 'Best For': '70B (Q4, partial offload)', 'Price': '~$2,000 MSRP (~$4,500–4,700 street)', 'Speed': '290.0 tok/s (7B Q4_0)', 'Tier': 'High-end' },
             { 'GPU': 'Dual RTX 5090', 'Best For': '70B (Q4) full', 'Price': '~$9,000–9,400 (2×)', 'Speed': 'ここでは未測定', 'Tier': 'Enterprise' },
-            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': '$2,499から（基本構成）', 'Speed': '~12–15 tok/s (70B)', 'Tier': 'Pro laptop' },
+            { 'GPU': 'Mac M5 Max 128GB', 'Best For': '70B (Q4)', 'Price': '$5,099 (Mac Studio)', 'Speed': '~9–11 tok/s (70B)', 'Tier': 'Pro laptop' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', 'Best For': 'GLM-5.3 (2-bit)', 'Price': '~$6,000–12,040 (GPUs)', 'Speed': 'slow (not verified)', 'Tier': 'Extreme MoE' },
           ],
           columns: ['GPU', 'Best For', 'Price', 'Speed', 'Tier'],
           callouts: [
-            { type: 'warning', text: '現在の価格は変動が激しい状況です。[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると、RTX 5090の新品販売価格は約$4,500〜4,700でMSRPは$1,999（中古の成約済み$5,900〜6,350）、RTX 5080は$1,200〜1,600でMSRPは$999、中古の成約済みRTX 4090は$2,575〜3,010です。RTX 5060 Ti 16 GBはAmazon USで$679から掲載されています（[Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)、2026-01-27）。これらは出品データであり、見積りや引用ではありません。RTX 5070、RTX 5070 Ti、RX 9070 XT、RTX 6000 Ada、A100の価格は、ここで再追跡していない典型的な出品価格です。購入前に必ず現在の出品を確認してください。RTX 4090（186.2）、RTX 5090（290.0）、RTX 5070 Ti（176.9）のtok/s値は、[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)の開発者報告による7B Q4_0生成速度です。AMDのGDDR6ベースのRX 9070 XTは注目すべき例外で、価格急騰をほぼ回避しています。 RTX 5070 Tiの先行きは不透明です。カードメーカーが2026年1月にHardware Unboxedへ、NVIDIAが同製品を終了する予定だと伝えたと報じられています（[heise、2026年1月15日](https://heise.de/-11142989)）。この製品を軸に構成を組む前に、在庫を確認してください。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。 米国では、中古RTX 3090の成約価格は$1,500〜1,725でした（中央値$1,650、eBay米国の成約225件、2026年11月13〜23日、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。そのため表の4× RTX 3090/4090の価格帯は、中古RTX 3090を1枚$1,500で4枚そろえる場合から、中古RTX 4090を1枚$3,010で4枚そろえる場合までで、GPUのみの金額です。InsiderLLMの数値はすべて米国市場の価格です。' },
+            { type: 'warning', text: '現在の価格は変動が激しい状況です。[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（情報源の更新日2026-10-15）によると、RTX 5090の新品販売価格は約$4,500〜4,700でMSRPは$1,999（中古の成約済み$5,900〜6,350）、RTX 5080は$1,200〜1,600でMSRPは$999、中古の成約済みRTX 4090は$2,575〜3,010です。RTX 5060 Ti 16 GBは~$840から掲載されています（[GPU購入ガイド](/ja/local-llms/best-gpu-buying-guide-local-llm-2026)、2026-12-11）。これらは出品データであり、見積りや引用ではありません。RTX 5070、RTX 5070 Ti、RX 9070 XT、RTX 6000 Ada、A100の価格は、ここで再追跡していない典型的な出品価格です。購入前に必ず現在の出品を確認してください。RTX 4090（186.2）、RTX 5090（290.0）、RTX 5070 Ti（176.9）のtok/s値は、[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)の開発者報告による7B Q4_0生成速度です。AMDのGDDR6ベースのRX 9070 XTは注目すべき例外で、価格急騰をほぼ回避しています。 RTX 5070 Tiの先行きは不透明です。カードメーカーが2026年1月にHardware Unboxedへ、NVIDIAが同製品を終了する予定だと伝えたと報じられています（[heise、2026年1月15日](https://heise.de/-11142989)）。この製品を軸に構成を組む前に、在庫を確認してください。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。 米国では、中古RTX 3090の成約価格は$1,500〜1,725でした（中央値$1,650、eBay米国の成約225件、2026年11月13〜23日、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。そのため表の4× RTX 3090/4090の価格帯は、中古RTX 3090を1枚$1,500で4枚そろえる場合から、中古RTX 4090を1枚$3,010で4枚そろえる場合までで、GPUのみの金額です。InsiderLLMの数値はすべて米国市場の価格です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。' },
           ],
         },
         vramMath: {
@@ -6233,7 +6214,7 @@ schema: {
             '**VRAM要件は3つの要素に依存します：モデルサイズ（パラメータ）、量子化（重みあたりのビット数）、推論モード。** GPUに十分なメモリがあるか判断するには、この計算式を使ってください。インタラクティブな計算機については、[ローカルLLM向けVRAM計算機](/ja/local-llms/vram-calculator-local-llm)を参照してください。',
             '**計算式：**',
             '```text\nVRAM (GB) = (Model Size × Quantization Bits) ÷ 8\n```',
-            '**量子化の値：** FP16 = 16ビット、Q8_0 = 8ビット、Q5_K_M = 5ビット、Q4_K_M = 4ビット。実用的なスイートスポットはQ4_K_Mです — 4ビットの重みとK量子化を使用し、同程度のサイズであれば、古いQ4_0形式より品質を保ちやすいのが一般的です。',
+            '**量子化の値：** FP16 = 16ビット、Q8_0 = 8ビット、Q5_K_M ≈ 5.5ビット、Q4_K_M ≈ 4.6ビット。実用的なスイートスポットはQ4_K_Mです — 4ビットの重みとK量子化を使用し、同程度のサイズであれば、古いQ4_0形式より品質を保ちやすいのが一般的です。',
           ],
           columns: ['モデル', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -6251,7 +6232,7 @@ schema: {
             { type: 'keyPoint', text: '**一文で言うと：** VRAMはGPU専用のメモリプールであり、どのAIモデルをローカルで、どの品質で実行できるかを決定する主要な数値の一つです。' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-ja.webp',
-          imageCaption: '計算式（モデルサイズ × ビット数）÷ 8 を示すVRAM計算機、例付き：8B Q4_K_M = 4.7 GB、13B Q5_K_M = 9.1 GB、70B Q4_K_M = 40 GB。Q4_K_Mはほとんどのハードウェアで推奨されるスイートスポットです。',
+          imageCaption: '計算式（モデルサイズ × ビット数）÷ 8 を示すVRAM計算機、例付き：8B Q4_K_M = 4.7 GB、13B Q5_K_M = 9 GB、70B Q4_K_M = 40 GB。Q4_K_Mはほとんどのハードウェアで推奨されるスイートスポットです。',
           imageAlt: 'ローカルLLMハードウェア：GPU・Mac向けVRAM計算式（モデルサイズ×ビット数÷8）',
         },
         kvCache: {
@@ -6260,7 +6241,7 @@ schema: {
           content: [
             '**VRAM計算式（モデルサイズ × ビット数 ÷ 8）はモデルの重みのみをカバーします — KVキャッシュは、ほとんどのガイドが無視する大きな追加VRAMを加えます。**',
             'KVキャッシュは、コンテキストウィンドウ内のすべてのトークンのアテンション状態を保存します。コンテキスト長に応じて線形に増加し、セッション中ずっとVRAMに残ります。',
-            '**KVキャッシュのVRAM計算式：** `KV cache ≈ layers × heads × head_dim × 2 × context_length × 2 bytes`',
+            '**KVキャッシュのVRAM計算式：** `KV cache ≈ layers × n_kv_heads × head_dim × 2 × context_length × 2 bytes`',
             '**これらの数値は、KテンソルとVテンソルにfp16（要素あたり2バイト）を使用していることを前提としています。** 量子化されたKVキャッシュ（llama.cppの `--cache-type-k q8_0` など）は、表の値のおよそ半分のVRAMで済みます。',
           ],
           columns: ['モデル', '4Kコンテキスト', '32Kコンテキスト', '128Kコンテキスト'],
@@ -6281,16 +6262,16 @@ schema: {
           content: '**コミュニティが公開しているベンチマークでは、同程度の価格帯でNVIDIA GPUの方がAMDのカードよりローカルLLM推論の1秒あたりのトークン数が多くなる傾向があります。** 各ティアのセクションでは、具体的なモデルの推奨を示します。詳細なベンチマーク比較については、[ローカルLLM向けベストGPUガイド](/ja/local-llms/best-gpus-for-local-llms)を参照してください。',
           columns: ['ティア', 'GPU', 'VRAM', '最適な用途', '速度'],
           rows: [
-            { 'ティア': 'Budget ($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', '最適な用途': '7-13B models', '速度': '~60 tok/s' },
-            { 'ティア': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', '最適な用途': '7-14B models', '速度': '~90 tok/s' },
+            { 'ティア': 'Budget (~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16 GB', '最適な用途': '7-13B models', '速度': '~60 tok/s' },
+            { 'ティア': 'Mainstream (~$880)', 'GPU': 'RTX 5070', 'VRAM': '12 GB', '最適な用途': '7-14B models', '速度': '~80 tok/s' },
             { 'ティア': 'Mid (~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16 GB', '最適な用途': '14-24B models', '速度': '~110 tok/s' },
             { 'ティア': 'High (~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16 GB', '最適な用途': '14-24B models', '速度': '~130 tok/s' },
-            { 'ティア': 'Top (~$4,500–4,700 street)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', '最適な用途': '70B (Q4, light offload)', '速度': '290.0 tok/s (7B Q4_0)' },
-            { 'ティア': 'Server ($7,000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48-80 GB', '最適な用途': 'Multi-user, 70B+', '速度': 'Production' },
+            { 'ティア': 'Top (~$4,500–4,700 street)', 'GPU': 'RTX 5090', 'VRAM': '32 GB', '最適な用途': '70B (Q4, partial offload)', '速度': '290.0 tok/s (7B Q4_0)' },
+            { 'ティア': 'Server ($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80-96 GB', '最適な用途': 'Multi-user, 70B+', '速度': 'Production' },
             { 'ティア': 'Desktop AI ($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128 GB', '最適な用途': 'Large MoE models (not GLM-5.3)', '速度': '~3 tok/s (dense 70B)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'RTX 50シリーズ（Blackwell）はNVIDIAの現行コンシューマー世代です — RTX 5090（32 GB）は、このガイドで70BモデルをQ4_K_Mで軽いオフロードのみで収められる唯一のコンシューマー向けカードですが、悪化するメモリ不足により実勢価格は$1,999のMSRPを大きく上回る水準まで上昇しています。' },
+            { type: 'keyPoint', text: 'RTX 50シリーズ（Blackwell）はNVIDIAの現行コンシューマー世代です — RTX 5090（32 GB）は、このガイドで70BモデルをQ4_K_Mで一部CPUオフロードを使って扱える唯一のコンシューマー向けカードですが、悪化するメモリ不足により実勢価格は$1,999のMSRPを大きく上回る水準まで上昇しています。' },
           ],
         },
         vramTiers: {
@@ -6310,12 +6291,12 @@ schema: {
             'ハードウェアはどのモデルを実行できるかを決定し、プロンプトエンジニアリングはそれらがどれだけうまく機能するかを決定します。7Bモデルでのよく構成されたプロンプトは、しばしば70Bモデルでの雑なプロンプトを上回ります。あらゆるパラメータ数で出力品質を最大化する手法については、[完全なプロンプトエンジニアリングガイド](https://www.promptquorum.com/ja/prompt-engineering)を参照してください。',
           ],
           items: [
-            '**8 GB VRAM（RTX 5060 Ti（8 GBモデル）、RTX 4060、Intel B580）：** Llama 3.1 8B Q4_K_M（4.7 GB、約70 tok/s） — 推奨。Qwen3 8B（5 GB、多言語＋コーディング最良）。Phi-4 Mini 3.8B（2.3 GB、最速）。Gemma 3 4B（約3 GB、現行世代のGoogle小型モデル、マルチモーダル）。13B以上のモデルは避けましょう。',
+            '**8 GB VRAM（RTX 5060 Ti（8 GBモデル）、RTX 4060、Intel B580）：** Llama 3.1 8B Q4_K_M（4.7 GB、約70 tok/s） — 推奨。Qwen3 8B（5 GB、多言語＋コーディング最良）。Phi-4 Mini 3.8B（2.3 GB、最速）。Gemma 3 4B（約3 GB、Gemma 4より前の世代のGoogle小型モデル、マルチモーダル）。13B以上のモデルは避けましょう。',
             '**12 GB VRAM（RTX 4070 Ti、RTX 5070、Intel B770）：** Llama 3.1 8B（4.7 GB、余裕をもって高速）。Qwen3 14B Q4_K_M（8.5 GB、予算内でより良い推論）。Qwen3 8B（5 GB、多言語＋コーディング最良）。DeepSeek-R1 8B（5 GB、推論に強い）。30B以上やLlama 4 Scout（Q4で約55 GB）のようなMoEモデルは避けましょう。',
-            '**16 GB VRAM（RTX 4080、RTX 5070 Ti、RTX 5080）：** Mistral Small 3.1 24B Q4_K_M（14 GB、このティアで高品質）。エージェント型コーディング向けのDevstral Small 24B Q4_K_M（約16 GB）。Qwen3 14B（9 GB、コンテキストの余裕をもって高速）。このティアには70Bモデルは収まりません。',
+            '**16 GB VRAM（RTX 4080、RTX 5070 Ti、RTX 5080）：** Mistral Small 3.1 24B Q4_K_M（14 GB、このティアで高品質）。エージェント型コーディング向けのDevstral Small 2 (24B) Q4_K_M（約16 GB）。Qwen3 14B（9 GB、コンテキストの余裕をもって高速）。このティアには70Bモデルは収まりません。',
             '**24 GB VRAM（RTX 4090、RTX 3090）：** Qwen 3.6 27B Q4_K_M（約16 GB、77.2% SWE-bench Verified（開発元の報告値）、有力な密結合コーディングモデル）。DeepSeek-R1 32B Q4_K_M（約19 GB、推論に強い）。Qwen3 32B Q5_K_M（約21 GB）。Llama 3.3 70BはQ4_K_Mで2× 24 GB GPUを必要とします。 より新しい選択肢：Qwen3.8 27B（Ollama経由で18 GBのダウンロード、256Kコンテキスト）。',
-            '**32 GB VRAM（RTX 5090）：** Llama 3.3 70B Q4_K_M（40 GB — 最後のレイヤーに最小限のCPUオフロードが必要）。Qwen3 32B（19 GB、13 GBの余裕をもって完全に収まる）。エージェント型コーディングには、Kimi K2系列（MoE、1T合計／32Bアクティブ、Modified MIT）がヘビー級の選択肢です — Kimi K2.7 Code（2026年6月）が最新で、K2.6が以前の汎用リリースです。どちらもこのティアでは量子化と大量のオフロードが必要です。',
-            '**48 GB以上 VRAM（RTX 6000 Ada、A100、DGX Spark）：** Llama 3.3 70B Q4_K_M（40 GB、完全に収まる）。Llama 4 Scout（17Bアクティブ／109B合計 MoE、Q4で約55 GB — 最良のロングコンテキスト10Mトークン／マルチモーダルの選択肢）。Llama 4 Maverick（17Bアクティブ、400B合計、MoE）。Llama 3.3 70B Q8_0（70 GB — 80 GB A100が必要）。NVIDIA DGX Spark（128 GBユニファイド）は、Q8_0での70Bまでのすべてのオープンウェイトモデルを58 GBの余裕をもって収めます — ただし最新のフロンティア級MoEモデルは別です：GLM-5.3（合計~750B）は積極的な2ビット量子化でも128 GB超を必要とし、DGX Sparkや単一の128 GB Mac Studioを大きく超えます。',
+            '**32 GB VRAM（RTX 5090）：** Llama 3.3 70B Q4_K_M（40 GB）は収まりません。約8 GB以上をCPUにオフロードする必要があり、大幅に遅くなります。Qwen3 32B（19 GB）は13 GBの余裕をもって完全に収まります。',
+            '**48 GB以上 VRAM（RTX 6000 Ada、A100、DGX Spark）：** Llama 3.3 70B Q4_K_M（40 GB、完全に収まる）。Llama 4 Scout（17Bアクティブ／109B合計 MoE、Q4で約55 GB — 最良のロングコンテキスト10Mトークン／マルチモーダルの選択肢）。Llama 3.3 70B Q8_0（70 GB — 80 GB A100が必要）。NVIDIA DGX Spark（128 GBユニファイド）は、Q8_0での70Bまでのすべてのオープンウェイトモデルを58 GBの余裕をもって収めます — ただし最新のフロンティア級MoEモデルは別です：GLM-5.3（合計~750B）は積極的な2ビット量子化でも128 GB超を必要とし、DGX Sparkや単一の128 GB Mac Studioを大きく超えます。',
           ],
         },
         calculator: {
@@ -6329,21 +6310,21 @@ schema: {
           title: '16 GB VRAM向けベストローカルLLM',
           content: [
             '**2026年に16 GB VRAM GPU向けの有力なローカルLLMはMistral Small 3.1 24BのQ4_K_Mです：約13 GBを使用し、55 tok/secで動作し、コンテキストの余裕をもって収まる最も強力な汎用モデルの一つです。** 16 GBカード（NVIDIA RTX 5080、RTX 5070 Ti、中古のRTX 4080、またはRTX 4090ラップトップ）は14〜24Bモデルが上限です — 70Bモデルは約40 GBを必要とし、収まりません。',
-            'エージェント型コーディングには、Devstral Small 24B Q4_K_Mが約16 GBで収まります。推論には、DeepSeek-R1 14B Q8_0が選択肢です。新しいMistral Small 4（2026年3月）は、推論・ビジョン・コーディングを統合した単一モデルで、16 GBクラスのデフォルトとして自然な後継です。下記の表は何が収まり何が収まらないかを示します — 「収まらない」行は16 GBオーナーが最もよく犯す間違いです。',
+            'エージェント型コーディングには、Devstral Small 2 (24B) Q4_K_Mが約16 GBで収まります。推論には、DeepSeek-R1 14B Q8_0が選択肢です。新しいMistral Small 4（2026年3月）は、推論・ビジョン・コーディングを統合した単一モデルで、16 GBクラスのデフォルトとして自然な後継です。下記の表は何が収まり何が収まらないかを示します — 「収まらない」行は16 GBオーナーが最もよく犯す間違いです。',
           ],
           rows: [
             { 'Model': 'Mistral Small 3.1 24B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~13 GB', 'Speed (RTX 4080)': '55 tok/sec', 'Best For': 'General chat', 'Fits 16 GB?': '✅ はい' },
-            { 'Model': 'Devstral Small 24B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Agentic coding', 'Fits 16 GB?': '✅ ぎりぎり' },
+            { 'Model': 'Devstral Small 2 (24B)', 'Quantization': 'Q4_K_M', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Agentic coding', 'Fits 16 GB?': '✅ ぎりぎり' },
             { 'Model': 'Qwen3 14B', 'Quantization': 'Q8_0', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '45 tok/sec', 'Best For': 'Coding + reasoning', 'Fits 16 GB?': '✅ はい' },
             { 'Model': 'DeepSeek-R1 14B', 'Quantization': 'Q8_0', 'VRAM Used': '~15 GB', 'Speed (RTX 4080)': '40 tok/sec', 'Best For': 'Math + analysis', 'Fits 16 GB?': '✅ はい' },
-            { 'Model': 'Llama 3.1 8B', 'Quantization': 'FP16', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '70 tok/sec', 'Best For': 'Fastest responses', 'Fits 16 GB?': '✅ ぎりぎり' },
+            { 'Model': 'Llama 3.1 8B', 'Quantization': 'FP16', 'VRAM Used': '~16 GB', 'Speed (RTX 4080)': '70 tok/sec', 'Best For': 'Fastest responses', 'Fits 16 GB?': '❌' },
             { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q4_K_M', 'VRAM Used': '~39 GB', 'Speed (RTX 4080)': '--', 'Best For': '--', 'Fits 16 GB?': '❌ いいえ（39 GBが必要）' },
           ],
           columns: ['Model', 'Quantization', 'VRAM Used', 'Speed (RTX 4080)', 'Best For', 'Fits 16 GB?'],
           callouts: [
-            { type: 'proTip', text: '🏆 16 GB向けの有力な選択肢：Mistral Small 3.1 24B Q4_K_M、約13 GB、55 tok/sec。エージェント型コーディングには、Devstral Small 24B（Mistral AI、フランス）を45 tok/secで使用。推論なら：DeepSeek-R1 14B Q8_0、40 tok/sec。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
+            { type: 'proTip', text: '🏆 16 GB向けの有力な選択肢：Mistral Small 3.1 24B Q4_K_M、約13 GB、55 tok/sec。エージェント型コーディングには、Devstral Small 2 (24B)（Mistral AI、フランス）を45 tok/secで使用。高い推論性能なら：DeepSeek-R1 14B Q8_0、40 tok/sec。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
             { type: 'warning', text: 'RTX 4090ラップトップGPUは16 GB VRAM（24 GBではない）です。RTX 4080デスクトップと同じモデル上限を共有します。' },
-            { type: 'keyPoint', text: '24 GB（RTX 4090デスクトップ）にアップグレードすべき時：32B以上のモデルをQ8で実行する必要がある場合、または再ロードせずに2つのモデルを同時に実行したい場合のみ。' },
+            { type: 'keyPoint', text: '24 GB（RTX 4090デスクトップ）にアップグレードすべき時：32B以上のモデルをQ4–Q5で実行する必要がある場合、または再ロードせずに2つのモデルを同時に実行したい場合のみ。' },
           ],
         },
         modelsFor12GB: {
@@ -6364,14 +6345,14 @@ schema: {
           columns: ['Model', 'Quantization', 'VRAM Used', 'Speed (RTX 4070 Ti)', 'Best For', 'Fits 12 GB?'],
           callouts: [
             { type: 'proTip', text: '🏆 12 GB向けの有力な選択肢：Llama 3.1 8B Q8_0、約9 GB、80 tok/sec。同じカードでより良い推論には、Qwen3 14B Q4_K_Mを約8.5 GBで使用。Llama 4 Scoutは収まりません — 109B合計のMoEエキスパートがQ4で約55 GBを必要とします。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
-            { type: 'keyPoint', text: 'RTX 3060 12GBは予算重視のエントリーポイント（中古市場）です。すべての12 GBモデルを実行しますが、古いメモリアーキテクチャのため、RTX 4070 Tiの約80〜90 tok/secに対して約60〜70 tok/secです。' },
+            { type: 'keyPoint', text: 'RTX 3060 12GBは予算重視のエントリーポイント（中古市場）です。すべての12 GBモデルを実行しますが、古いメモリアーキテクチャのため、RTX 4070 Tiの約80〜90 tok/secに対して約50–70 tok/secです。' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: 'どの70Bモデルが実際に24 GB VRAM（RTX 4090）に収まるか？',
           content: [
-            '**70Bモデルを実用的なQ4_K_M品質でローカルに実行するためのハードウェア要件は約40 GBのVRAMです — したがって単一の24 GB RTX 4090では不十分です。** 2026年における70Bの現実的な選択肢は：2× RTX 5090（合計64 GB）、軽いCPUオフロードを伴うRTX 5090（32 GB）、48〜80 GBのサーバーGPU（RTX 6000 Ada / A100）、またはApple M5 Max / 128 GBユニファイドメモリシステムです。よくある誤解は「Q4は小さい」というものですが — 70Bパラメータでは、Q4でさえ約40 GBを必要とします。',
+            '**70Bモデルを実用的なQ4_K_M品質でローカルに実行するためのハードウェア要件は約40 GBのVRAMです — したがって単一の24 GB RTX 4090では不十分です。** 2026年における70Bの現実的な選択肢は：2× RTX 5090（合計64 GB）、約8 GB以上をCPUにオフロードするRTX 5090（32 GB、大幅に低速）、48〜80 GBのサーバーGPU（RTX 6000 Ada / A100）、またはApple M5 Max / 128 GBユニファイドメモリシステムです。よくある誤解は「Q4は小さい」というものですが — 70Bパラメータでは、Q4でさえ約40 GBを必要とします。',
             '単一の24 GBカードでは、より良い戦略は27〜32Bモデルであり、強力な品質を提供し、コンテキストの余裕をもって快適に収まります。Qwen3.6 27BのQ4_K_Mは有力な密結合コーディングモデル（77.2% SWE-bench Verified（開発元の報告値））であり、DeepSeek-R1 32Bは推論向けの有力な選択肢です。24 GB GPUは70BをQ2_Kでのみ保持でき、そこでは品質が著しく低下します。オフロードとデュアルGPUの手法については、[24 GB VRAMで70Bモデルを実行する方法](/ja/local-llms/run-70b-models-24gb-vram)を参照してください。 さらに新しいQwen3.8 27B（Ollamaでは`qwen3.8:27b`、ダウンロードサイズ18 GB、256Kのコンテキストウィンドウ）は、当サイトの[ベストローカルLLMランキング](/ja/local-llms/best-local-llms)における27Bクラスの推奨モデルで、24 GBカードに収まります。',
             '**デュアルカード構成を組まずに 64 GB を確保したい場合、VRAM 64 GB を搭載した単体 GPU も存在し、比較する価値があります。** この容量であれば、Q4_K_M の 70B モデル（約 40 GB）や Q5（45 GB 以上）も 1 枚のカードに収まり、KV cache とより長いコンテキストウィンドウの余裕も残ります。速度や互換性はカードごとに異なり、RTX 5090 の 2 枚構成とは差が出ることもあるため、購入前に各カードのメモリ帯域幅、ソフトウェア対応（CUDA、ROCm など）、消費電力、保証を確認してください。このクラスのカードを一覧できる例として、[Orange Hardwares の 64 GB グラフィックスカード コレクション](https://www.orangehardwares.com/collections/64-gb-graphics-cards)（ベンダー提案のリンク）があります。',
             '**開示：** このリンクは Orange Hardwares から提案されたものです。PromptQuorum は Orange Hardwares との間に商業的な関係はなく、このリンクに関して支払い、手数料、その他の報酬を一切受け取っていません。リンクには「ベンダー提案のリンク」と表示し、rel="sponsored"属性を付けています。これは推奨ではなく、同ページに掲載されているカード、価格、在庫状況について、当サイトは動作確認も検証も行っていません。',
@@ -6381,7 +6362,7 @@ schema: {
             { 'Model': 'DeepSeek-R1 32B', 'Quantization': 'Q4_K_M', 'VRAM Required': '~19 GB', 'Fits 24 GB?': '✅ はい', 'Speed (RTX 4090)': '60 tok/sec', 'Notes': 'Strong reasoning, strong overall quality' },
             { 'Model': 'Qwen3 32B', 'Quantization': 'Q5_K_M', 'VRAM Required': '~21 GB', 'Fits 24 GB?': '✅ はい', 'Speed (RTX 4090)': '55 tok/sec', 'Notes': 'High quality, excellent coding + instruction' },
             { 'Model': 'Qwen3 32B', 'Quantization': 'Q8_0', 'VRAM Required': '~34 GB', 'Fits 24 GB?': '❌ いいえ', 'Speed (RTX 4090)': '--', 'Notes': 'Requires 48 GB GPU' },
-            { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q2_K', 'VRAM Required': '~24 GB', 'Fits 24 GB?': '⚠️ かろうじて', 'Speed (RTX 4090)': '30 tok/sec', 'Notes': 'Fits but Q2 quality is noticeably degraded' },
+            { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q2_K', 'VRAM Required': '~26 GB', 'Fits 24 GB?': '❌ 不可', 'Speed (RTX 4090)': '--', 'Notes': '一部CPUオフロードが必要。Q2の品質は明らかに低下' },
             { 'Model': 'Llama 3.3 70B', 'Quantization': 'Q4_K_M', 'VRAM Required': '~39 GB', 'Fits 24 GB?': '❌ いいえ', 'Speed (RTX 4090)': '--', 'Notes': 'Needs 2× RTX 4090 or A100 80 GB' },
           ],
           columns: ['Model', 'Quantization', 'VRAM Required', 'Fits 24 GB?', 'Speed (RTX 4090)', 'Notes'],
@@ -6415,7 +6396,7 @@ schema: {
           id: 'cpu-inference',
           title: 'GPUなしのシステムRAM 16 GBでどのモデルが良く動作するか？',
           content: [
-            '**GPUなしでも、システムRAM 16 GBのマシンはCPU推論を使って3B〜7Bモデルを8〜20トークン/秒で実行できます。** ボトルネックはメモリ帯域幅であり、RAM容量ではありません — CPUはGPUよりはるかに低い帯域幅しか持たず、これが推論が5〜10倍遅い理由です。',
+            '**GPUなしでも、システムRAM 16 GBのマシンはCPU推論を使って3B〜7Bモデルを8–30トークン/秒で実行できます。** ボトルネックはメモリ帯域幅であり、RAM容量ではありません — CPUはGPUよりはるかに低い帯域幅しか持たず、これが推論が5〜10倍遅い理由です。',
             'システムRAM 16 GBでは、実用的なルールは：モデルファイルサイズ + 4 GBのOSオーバーヘッド ≤ 16 GBです。7BモデルのQ4_K_M（4.9 GB）は収まりますが、長いコンテキストには余裕がほとんど残りません。下記の表は時点の現実的な選択肢を示します。',
             'CPUのみ、4 GB、6 GB、8 GB VRAMの各ティアをカバーする速度最適化モデルの完全ガイドについては、**[ローエンドPC向け最速ローカルLLM](/ja/local-llms/fastest-local-llms-low-end-pcs)**を参照してください。',
           ],
@@ -6465,8 +6446,8 @@ schema: {
           title: 'どのハードウェア構成を購入すべきか？',
           content: '**ローカルLLMマシンをゼロから構築するということは、まずGPUを優先し、次にCPUとRAMを優先することを意味します。** ここに3つの現実的な構成を示します。マルチGPU構成については、[マルチGPUローカルLLMガイド](/ja/local-llms/multi-gpu-local-llms)を参照してください。ホームオートメーションのセットアップでは、フルデスクトップ構成よりコンパクトなミニPCの方が適していることが多いです — [ローカルAI付きHome Assistant向けベストミニPC →](/ja/smart-home/best-mini-pc-home-assistant-local-ai)を参照してください。予算額は価格を追跡していない大まかな計画用の目安です。最新の出品を確認してください。',
           rows: [
-            { 'Budget': '$1500 (entry)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-13B', 'Cost': 'Realistic' },
-            { 'Budget': '$2500 (solid)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '13-24B', 'Cost': 'Recommended' },
+            { 'Budget': '$1500 (entry)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16 GB', 'Models': '7-14B', 'Cost': 'Realistic' },
+            { 'Budget': '$2500 (solid)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32 GB', 'Models': '14-24B', 'Cost': 'Recommended' },
             { 'Budget': '$8,550+ (high-end)', 'GPU': '2× RTX 4090（中古）', 'CPU': 'Ryzen 9 7950X', 'RAM': '128 GB', 'Models': 'Any (70B+)', 'Cost': 'Overkill for personal' },
           ],
           columns: ['Budget', 'GPU', 'CPU', 'RAM', 'Models', 'Cost'],
@@ -6477,10 +6458,10 @@ schema: {
           content: [
             '専用GPUの購入が予算を超える場合、またはラップトップが古すぎて最新の推論エンジンをサポートできない場合、**ローカルLLMは2026年のあなたにとって費用対効果が良くないかもしれません**。',
             '**実際のコストを計算しましょう：**',
-            '- **ローカル**：前払いハードウェア（RTX 5060 Ti 16 GBは$679から掲載、RTX 5090の新品販売価格は約$4,500〜4,700。上記の価格に関する注記を参照） + 電気代 + 2〜3年にわたるメンテナンス',
+            '- **ローカル**：前払いハードウェア（RTX 5060 Ti 16 GBは~$840から掲載、RTX 5090の新品販売価格は約$4,500〜4,700。上記の価格に関する注記を参照） + 電気代 + 2〜3年にわたるメンテナンス',
             '- **クラウド**：利用量に応じたAPI料金（提供事業者の現行の料金ページを確認してください）',
             'ライトユーザーの場合、従量課金のクラウドAPIの方が安く済むことが多く、ハードウェアも不要です。ヘビーユーザー（月1,000万トークン超）の場合、ローカルは、購入するハードウェア、利用量、比較するAPIによって、より早く損益分岐点に達する場合があります。',
-            '損益分岐点を見つけるには、**[ローカル vs クラウドのコストと性能のトレードオフを完全比較](https://www.promptquorum.com/ja/local-llms/local-llm-limitations)**してください。多くの開発者は、実際の利用パターンではクラウドの方が安いことに気づきます。',
+            '損益分岐点を見つけるには、**[ローカル vs クラウドのコストと性能のトレードオフを完全比較](https://www.promptquorum.com/ja/local-llms/local-llms-vs-cloud-apis)**してください。多くの開発者は、実際の利用パターンではクラウドの方が安いことに気づきます。',
             'すでに推奨VRAMティアを下回るものを検討中ですか？8 GB以下で実際に動作するモデルとアプリの組み合わせについては、[ローエンドPC向けベストローカルAIアプリ](/ja/power-local-llm/best-local-ai-app-low-end-pc)を参照してください。',
             'まだ購入する段階でない場合は、[クラウドGPUを時間単位でレンタル](/ja/power-local-llm/best-cloud-gpu-providers)して、ハードウェアに投資する前に大きなカードでモデルを試すこともできます。',
           ],
@@ -6494,7 +6475,7 @@ schema: {
           rows: [
             { 'Flag': '--n-gpu-layers 99', 'What It Does': 'Offloads all layers to GPU', 'Impact': '+100-150% speed', 'Default': 'バージョンによる', 'Notes': 'Most important flag -- always set this first' },
             { 'Flag': '--threads [cores]', 'What It Does': 'CPU threads for prompt processing', 'Impact': '+10-15% speed', 'Default': 'All threads (including HT)', 'Notes': 'まず物理コア数で試してください。スレッドを増やしても効果がないことが多いです。' },
-            { 'Flag': '--ctx-size 2048', 'What It Does': 'KV cache / context window size', 'Impact': 'Saves 0.5-8 GB VRAM', 'Default': '4096', 'Notes': '2048 = ~0.5 GB extra VRAM. 32768 = ~8 GB extra. Only increase if needed.' },
+            { 'Flag': '--ctx-size 2048', 'What It Does': 'KV cache / context window size', 'Impact': 'Saves 0.5-8 GB VRAM', 'Default': '4096', 'Notes': '2048 = ~0.5 GB extra VRAM. 32768 = ~4 GB extra. Only increase if needed.' },
             { 'Flag': '--n-batch 512', 'What It Does': 'Prompt processing batch size', 'Impact': '+5-10% throughput', 'Default': '512', 'Notes': 'Good default. Increase to 1024 for batch workloads if VRAM allows.' },
             { 'Flag': '--flash-attn', 'What It Does': 'Flash Attention 2 kernel', 'Impact': '-20-30% VRAM at long ctx', 'Default': 'Disabled', 'Notes': 'Available since llama.cpp b2900. Reduces VRAM for contexts > 8k tokens.' },
           ],
@@ -6506,7 +6487,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: '`ollama ps` を実行して、モデルがGPUにロードされていることを確認しましょう。生成中に `nvidia-smi` でGPU使用率が0%と表示される場合、ドライバーがCUDAに正しくルーティングしていません。NVIDIA CUDA Toolkitを再インストールし、Ollamaを再起動してください。' },
-            { type: 'keyPoint', text: 'RTX 4070 Ti速度リファレンス（概算値で、PromptQuorumの実測ではありません）：Llama 3.1 8B Q4_K_M = 85〜95 tok/sec。Qwen3 8B Q8_0 = 90〜95 tok/sec。これらは --n-gpu-layers 99 と --ctx-size 2048 を前提とします。' },
+            { type: 'keyPoint', text: 'RTX 4070 Ti速度リファレンス（概算値で、PromptQuorumの実測ではありません）：Llama 3.1 8B Q4_K_M = 85〜95 tok/sec。Qwen3 8B Q8_0 = 85 tok/sec。これらは --n-gpu-layers 99 と --ctx-size 2048 を前提とします。' },
             { type: 'warning', text: '12 GB GPUで --ctx-size を8192を超えて増やすと、KVキャッシュが残りのVRAMを使い果たした場合にモデルレイヤーがCPUにオフロードされて戻ります。長い会話で速度が突然低下した場合は、コンテキストサイズを減らすか --flash-attn を使用してください。' },
           ],
         },
@@ -6535,17 +6516,17 @@ schema: {
           title: 'MacハードウェアはローカルLLMを実行できるか？',
           content: [
             '**Apple Silicon（Mシリーズ）は、CPUとGPU間で共有されるユニファイドメモリを使用してローカルLLMを効率的に実行します。** ベースのM5は2025年10月に発売され、M5 ProとM5 Maxは2026年3月に続きました。AppleはM5 Pro/MaxでM4世代に対してLLMのプロンプト処理（最初のトークンまでの時間）が最大4倍速いと測定していますが、トークン生成の向上はより控えめです。',
-            '128 GBユニファイドメモリ（最大614 GB/s）を備えたM5 Maxは、ラップトップまたはMac Studioフォームファクタで70BモデルをQ4_K_Mで快適に — およそ12〜15 tok/secで — 実行します。M5 Pro（最大64 GBユニファイド、307 GB/s）は、KVキャッシュとマルチタスクのための十分な余裕をもって32Bモデルを扱います。M5 Maxでも、2ビット量子化であってもGLM-5.3が必要とする容量には遠く及ばないことに注意してください — ここではAppleのユニファイドメモリの上限が、生の速度以上に重要になります。',
+            '128 GBユニファイドメモリ（最大614 GB/s）を備えたM5 Maxは、ラップトップまたはMac Studioフォームファクタで70BモデルをQ4_K_Mで快適に — およそ9〜11 tok/secで — 実行します。M5 Pro（最大64 GBユニファイド、307 GB/s）は、KVキャッシュとマルチタスクのための十分な余裕をもって32Bモデルを扱います。M5 Maxでも、2ビット量子化であってもGLM-5.3が必要とする容量には遠く及ばないことに注意してください — ここではAppleのユニファイドメモリの上限が、生の速度以上に重要になります。',
             '**Appleは2026年8月25日にMac miniとMac Studioのラインアップを刷新し、2026年9月22日から出荷を開始しました。** Mac miniは現在、M6（$899から（16 GB）、ユニファイドメモリ最大32 GB、最大170 GB/s）とM5 Pro（$1,699から、最大64 GB、307 GB/s）の構成になっています。Mac StudioはM5 Max（$2,499から、最大128 GB）とM5 Ultra（96 GBで$5,499から、最上位構成では256 GBまたは512 GBまで — 512 GB構成は2026年10月28日に注文受付が始まり、$22,299から）にアップグレードされました。従来のM4 Mac mini（$599から）とM4 Pro Mac mini（最大$2,299、64 GBまで）、および従来のMac Studio M4 Max/M3 Ultraは、現在は旧世代となっています。',
-            '確認できたM5 Ultraの最初の独立した測定結果（BGR、2026年9月21日、256 GBモデル、LM Studioで4ビットのQwen 3.8 27B）は約55 tok/sで、M3 Ultraの約40 tok/sを上回りました。M6については独立した推論性能値を確認できておらず、Apple自身も第三者検証済みの数値を公表していません。初めて、単一のMacがGLM-5.3（~750B MoE、2ビットで128 GB超）を理論上ユニファイドメモリに収められるようになりました：最上位構成の512 GB Mac Studio M5 Ultraは、この必要量を十分な余裕をもって上回ります。実際のベンチマークが登場するまでは、4× RTX 3090/4090構成がGLM-5.3クラスのモデルにとって、より裏付けのあるローカル手段のままです。',
+            '確認できたM5 Ultraの最初の独立した測定結果（BGR、2026年9月21日、256 GBモデル、LM Studioで4ビットのQwen 3.8 27B）は約55 tok/sで、M3 Ultraの約40 tok/sを上回りました。M6については独立した推論性能値を確認できておらず、Apple自身も第三者検証済みの数値を公表していません。単一のMacでもGLM-5.3（~750B MoE、2ビットで128 GB超）を理論上ユニファイドメモリに収められます：最上位構成の512 GB Mac Studio M5 Ultraは、この必要量を十分な余裕をもって上回ります。実際のベンチマークが登場するまでは、4× RTX 3090/4090構成がGLM-5.3クラスのモデルにとって、より裏付けのあるローカル手段のままです。',
             '**RAM 8 GBのMacBookでは、3〜4Bモデルにとどめましょう。** OSとモデルの間で共有されるユニファイドメモリでは、8 GBは現実的にPhi-4 Mini 3.8B、Llama 3.2 3B、またはGemma 3 4BをQ4_K_MでOllamaまたはllama.cpp経由で収めます（どちらも自動的にMetal GPUバックエンドを使用）。macOSが最低8 GBを必要とするため、これらでも余裕はほとんどありません。7Bモデルは8 GBには収まらず、負荷時にスワップします。16 GB（macOS分を除いて約8 GB）がMacで7〜8Bモデルを使うための実用的な最小値です。',
           ],
           rows: [
             { 'Mac': 'M-series 8 GB (Air / base)', 'GPU Memory': '8 GB unified', 'Best For': '3-4B models (Phi-4 Mini, Gemma 3 4B)', 'Limitation': '7B does not fit; macOS needs 8 GB itself' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'GPU Memory': '18 GB unified', 'Best For': '7-8B models (fast)', 'Limitation': 'Can run 14B slowly' },
             { 'Mac': 'Mac mini M6（$899から）', 'GPU Memory': '16〜32 GB unified, up to 170 GB/s', 'Best For': '7-8B models (16 GB), 14B (32 GB)', 'Limitation': 'No 32B+ headroom' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini、$1,699から)', 'GPU Memory': '64 GB unified, 307 GB/s', 'Best For': '32B models comfortably', 'Limitation': 'Llama 4 Scout（Q4で約55 GB）は余裕がわずか' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio、$2,499から)', 'GPU Memory': '128 GB unified, up to 614 GB/s', 'Best For': '70B models at Q4_K_M', 'Limitation': '~12-15 tok/sec on 70B' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'GPU Memory': '64 GB unified, 307 GB/s', 'Best For': '32B models comfortably', 'Limitation': 'Llama 4 Scout（Q4で約55 GB）は余裕がわずか' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'GPU Memory': '128 GB unified, up to 614 GB/s', 'Best For': '70B models at Q4_K_M', 'Limitation': '~9-11 tok/sec on 70B' },
             { 'Mac': 'Mac Studio M5 Ultra（$5,499から）', 'GPU Memory': '96-512 GB unified', 'Best For': '70B+ and large MoE', 'Limitation': '512GB: $22,299から（10/28に受付開始）' },
           ],
           columns: ['Mac', 'GPU Memory', 'Best For', 'Limitation'],
@@ -6558,8 +6539,8 @@ schema: {
           ],
           items: [
             '**コンシューマー（RTX 5090）**：MSRP約$2,000（時点の実勢約$4,500〜4,700）、32 GB VRAM、シングルユーザー向けの設計で、24時間365日の持続負荷では追加の冷却が必要になる場合があります（メーカーの仕様を確認してください）。',
-            '**サーバー（RTX 6000 Ada）**：約$7,000、48 GB VRAM、24時間365日の使用向けに設計、より良い冷却、エラー訂正。',
-            '**推奨**：RTX 5090から始めましょう。複数ユーザー向けに70Bモデルを24時間365日実行する場合は、デュアルA100またはRTX 6000 Adaにアップグレードしてください。',
+            '**サーバー、前世代（RTX 6000 Ada）**：約$7,000、48 GB VRAM、24時間365日の使用向けに設計、より良い冷却、エラー訂正。後継のRTX PRO 6000 Blackwellは96 GBです。',
+            '**推奨**：RTX 5090から始めましょう。複数ユーザー向けに70Bモデルを24時間365日実行する場合は、デュアルA100またはRTX PRO 6000 Blackwellにアップグレードしてください。',
           ],
         },
         dgxSpark: {
@@ -6575,7 +6556,7 @@ schema: {
           title: 'NVIDIA DGX Spark：128 GBデスクトップAIコンピュータ',
           content: [
             '**NVIDIA DGX Spark（2026年10月2日以降$6,950、発売価格$3,999から上昇）は、Llama 3.3 70BをQ8_0で完全にユニファイドメモリに収められるコンパクトな128 GBデスクトップAIコンピュータです。** 128 GBのApple Mac Studio / MacBook ProやAMD Strix Halo 128 GBシステムも同じことができるため、唯一無二ではありません — しかしNVIDIAのCUDAソフトウェアスタックが付属します。',
-            'GB10 Grace Blackwell Superchipに基づいて構築されたDGX Sparkは、128 GB LPDDR5xユニファイドメモリを搭載して2025年10月に発売されました。注：その実メモリ帯域幅は約273 GB/sなので、密結合の70Bのトークン生成は遅いです — [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/)の独立レビューは、Llama 3.1 70B（FP8、SGLang）のデコードでおよそ3 tok/secと報告しています。FP4計算の目玉数値は高速なシングルストリームデコードには変換されません。DGX Sparkは、トークンごとにパラメータの一部のみがアクティブになる大規模なmixture-of-expertsモデル（Llama 4 Scout/Maverick、Kimi K2）に最も適しています — ただし128 GBという上限は無制限ではありません：GLM-5.3（合計~750B）は2ビット量子化でも128 GB超を必要とし、単一のDGX Sparkには収まりません。',
+            'GB10 Grace Blackwell Superchipに基づいて構築されたDGX Sparkは、128 GB LPDDR5xユニファイドメモリを搭載して2025年10月に発売されました。注：その実メモリ帯域幅は約273 GB/sなので、密結合の70Bのトークン生成は遅いです — [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/)の独立レビューは、Llama 3.1 70B（FP8、SGLang）のデコードでおよそ3 tok/secと報告しています。FP4計算の目玉数値は高速なシングルストリームデコードには変換されません。DGX Sparkは、トークンごとにパラメータの一部のみがアクティブになる大規模なmixture-of-expertsモデル（Llama 4 Scout）に最も適しています — ただし128 GBという上限は無制限ではありません：GLM-5.3（合計~750B）は2ビット量子化でも128 GB超を必要とし、単一のDGX Sparkには収まりません。',
           ],
           columns: ['Spec', 'Value'],
           rows: [
@@ -6603,14 +6584,14 @@ schema: {
             '**電源と冷却を無視する。** NVIDIAは[RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)についてボード電力450 W・必要システム電力850 W、[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)についてボード電力575 W・必要システム電力1,000 Wと記載しています。カードメーカーが推奨するPSU容量を確認し、余裕を持たせ、ケース内のエアフローも確保してください。これは電気安全に関するアドバイスではありません。',
             '**古いGPUで動くと考える。** RTX 2080はRTX 4070 Tiより約10倍遅くなります（概算値で、PromptQuorumの実測ではありません）。最新のGPUアーキテクチャは前世代を大幅に上回ります。',
             '**モデルの重みに加えてKVキャッシュのVRAMを考慮しない：** 7BモデルのQ4_K_Mは重みで4.7 GBですが — 32Kコンテキストウィンドウでは、KVキャッシュが約4 GBを追加し、合計約8.7 GBになります。8 GBのカードではこれがOOMエラーを引き起こします。コンテキスト長に応じて常にモデルサイズに25〜100%を加えてください。',
-            '**ハードウェアコストを唯一のコストとして扱う：** 16 GB以上のRAMや専用GPUを買う余裕がない場合、低ボリュームの利用ではクラウドAPIの方が安くつく場合があります（提供事業者の現行料金を確認してください）。完全なトレードオフについては[ローカルLLM vs クラウド：コスト分析](/ja/local-llms/local-llm-limitations)を参照してください。',
+            '**ハードウェアコストを唯一のコストとして扱う：** 16 GB以上のRAMや専用GPUを買う余裕がない場合、低ボリュームの利用ではクラウドAPIの方が安くつく場合があります（提供事業者の現行料金を確認してください）。完全なトレードオフについては[ローカルLLM vs クラウド：コスト分析](/ja/local-llms/local-llms-vs-cloud-apis)を参照してください。',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: 'ローカルLLMハードウェアにはどの地域別コンプライアンスルールが適用されるか？',
           content: [
-            '**EU（GDPR + EU AI法）：** LLMをローカルで実行すると、すべての推論データがあなたのインフラ内に保たれ、推論処理そのものについては、GDPR第44条に基づく越境データ転送の問題を回避できる場合があります。スタンドアロンの高リスクAIシステム（附属書III）に対するEU AI法の義務は当初2026年8月2日から適用される予定でしたが、提案中の「AIに関するデジタル・オムニバス」はその日付を2027年12月2日に延期する内容です（規制対象製品に組み込まれた高リスクAIは2028年8月2日）。最終更新時点では立法上の状況はまだ流動的と報じられているため、いずれの日付も、EUR-Lexで現行の条文を確認してから参照してください。AI法第50条の透明性義務は依然として当初のスケジュールで適用されます。ローカルで推論を実行するとデータを自社のインフラ内にとどめられ、データレジデンシーの義務への対応に役立ちますが、導入が適合するかどうかは全体の構成次第です。',
+            '**EU（GDPR + EU AI法）：** LLMをローカルで実行すると、すべての推論データがあなたのインフラ内に保たれ、推論処理そのものについては、GDPR第44条に基づく越境データ転送の問題を回避できる場合があります。スタンドアロンの高リスクAIシステム（附属書III）に対するEU AI法の義務は当初2026年8月2日から適用される予定でしたが、2026年7月27日に発効したDigital Omnibus on AIにより2027年12月2日に延期されました（規制対象製品に組み込まれる高リスクAIは2028年8月2日）。AI法第50条の透明性義務は依然として当初のスケジュールで適用されます。ローカルで推論を実行するとデータを自社のインフラ内にとどめられ、データレジデンシーの義務への対応に役立ちますが、導入が適合するかどうかは全体の構成次第です。',
             '**日本（個人情報保護法）：** 日本の2022年の個人情報保護法改正は、漏洩通知と越境転送のルールを厳格化しましたが、AI固有のデータ最小化要件は課していません（一般的な目的制限義務に依拠）。AIにより関連するのは、日本の2025年の個人情報保護法改正パッケージと初のAI法 — AI推進法（2025年6月施行）であり、これは罰則のないイノベーション優先の枠組みです。オンプレミスのLLMハードウェアは、文書処理やカスタマーサポートの自動化のために個人データをあなたのインフラ内に保ちます。',
             '**中国：** 中国のインターネット情報弁公室（CAC）の生成AIサービス暫定弁法（2023年8月施行）は、世論への影響力を持つ提供者にCACセキュリティ評価とアルゴリズム届出の完了を求めます。2025年9月1日以降、中国はCACラベリング弁法および国家標準GB 45438-2025に基づき、AI生成コンテンツのラベリングも義務付けています。オープンウェイトモデルでローカルハードウェアを実行すると、社内の企業利用でAPI提供事業者への依存を減らせる場合がありますが、導入が要件に適合するかどうかは全体の構成次第です。本セクションは一般的な概要であり、法的助言ではありません。具体的な導入については、有資格の専門家にご確認ください。',
           ],
@@ -6621,27 +6602,27 @@ schema: {
           faqs: [
             { q: 'ラップトップで70Bモデルを実行できますか？', a: '重い量子化（Q2、2ビット）とCPUフォールバックがある場合のみ。非実用的です。ラップトップは7Bモデルに適しています。70Bには、合計約48 GBのVRAM（例：24 GBカード2枚）を備えたデスクトップか、128 GBのユニファイドメモリを搭載したシステムを使ってください。' },
             { q: '個人利用にRTX 4090はオーバースペックですか？', a: '27〜32Bモデルや複数の小型モデルを同時に実行するなら、過剰ではありません。24 GBカード1枚には、Q4_K_Mの70Bモデルは収まりません。7Bチャットだけなら、RTX 4070 Tiで十分です。柔軟性が欲しいなら、RTX 4090は有力な選択肢ですが、在庫と中古価格を確認してください（中古の成約済み$2,575〜3,010、InsiderLLMトラッカー、情報源の更新日2026-10-15）。' },
-            { q: 'RTX 5090を買うべきか、RTX 6090を待つべきか？', a: 'RTX 5090は入手可能です（2026年初頭）。RTX 6000 AdaサーバーGPUも堅実です。無制限の予算がない限り、RTX 5090や中古のRTX 4090は有力な選択肢です。' },
+            { q: 'RTX 5090を買うべきか、RTX 6090を待つべきか？', a: 'RTX 5090はNvidiaの現行コンシューマー向け最上位で、新品は約$4,500〜4,700（MSRP $1,999、InsiderLLM、2026年11月27日更新）です。NvidiaはRTX 6090を発売していないため、今必要なモデルに合わせて購入してください。より安い24 GBの選択肢は中古のRTX 3090（$1,500〜1,725）です。' },
             { q: '量子化は品質にどう影響しますか？', a: 'コミュニティの大まかな目安です（PromptQuorumの実測ではなく、モデルやタスクで変わります）：Q8はFP16に比べて品質低下が小さく、Q4_K_Mでも多くの場合は大部分が保たれます。日常的な多くのタスクでは、Q4とFP16の差は小さい傾向があります。モデル別の数値はllama.cppリポジトリのパープレキシティ表を参照してください。' },
             { q: '後でGPUをアップグレードできますか？', a: 'はい。今はRTX 4070 Tiから始め、必要なら2年後にRTX 5090にアップグレードしましょう。GPUは最も交換しやすいコンポーネントです。' },
             { q: '7Bモデルをローカルで実行するにはどれだけのRAMが必要ですか？', a: '8 GB RAMが7Bモデルの絶対的な最小値です。ブラウザやOSと並んで快適に使うには16 GBを推奨します。32 GBはより大きなコンテキストウィンドウとマルチタスクのための余裕を与えます。' },
-            { q: 'Apple Silicon（M1/M2/M3/M4/M5）でローカルLLMを実行できますか？', a: 'はい。Apple SiliconはCPUとGPU間で共有されるユニファイドメモリを使用します。M5 Pro（64 GB、307 GB/s）は32Bモデルを良く実行します。M5 Max（128 GB、最大614 GB/s）は70BをQ4_K_Mでおよそ12〜15 tok/secで実行します。8 GBのMacでは、3〜4Bモデルにとどめましょう。' },
+            { q: 'Apple Silicon（M1/M2/M3/M4/M5）でローカルLLMを実行できますか？', a: 'はい。Apple SiliconはCPUとGPU間で共有されるユニファイドメモリを使用します。M5 Pro（64 GB、307 GB/s）は32Bモデルを良く実行します。M5 Max（128 GB、最大614 GB/s）は70BをQ4_K_Mでおよそ9〜11 tok/secで実行します。8 GBのMacでは、3〜4Bモデルにとどめましょう。' },
             { q: 'M3と8 GB RAMのMacBookに最適なllama.cppモデルは何ですか？', a: 'M3と8 GB RAMのMacBookでは、3〜4BモデルをQ4_K_Mで実行しましょう：Phi-4 Mini 3.8B、Llama 3.2 3B、またはGemma 3 4B。OllamaまたはllamaCpp（どちらも自動的にMetal GPUバックエンドを使用）を使用してください。7Bモデルはぎりぎりで負荷時にスワップします。コンテキストを4096トークン未満に保ってください。Macで7〜8Bを使うには、16 GBユニファイドメモリ（macOS分を除いて約8 GB）が実用的な最小値です。' },
             { q: 'GPUなしでローカルLLMに最適なCPUは何ですか？', a: '大きなL3キャッシュを備えた高コア数のCPU：AMD Ryzen 9 7950XまたはIntel Core i9-14900K。7Bモデルで5〜15トークン/秒を見込めます。CPU推論はGPUより5〜10倍遅いです。' },
             { q: 'ストレージ速度はローカルLLMの性能に影響しますか？', a: 'はい、モデルのロード時に。NVMe SSD（3〜7 GB/s）は7Bモデルを2〜5秒でロードします（HDDでは20〜60秒）。ロード後の推論速度はストレージの影響を受けません。' },
             { q: '複数のGPUを使ってより大きなモデルを実行できますか？', a: 'はい、テンソル並列を介して。2つのRTX 5090（各32 GB）は64 GBのVRAMを提供し、Q4_K_Mでの70Bモデルに十分です。Ollamaとllama.cppは --n-gpu-layers をカード間で分割することでマルチGPUをサポートします。 1 枚のカードを希望する場合、VRAM 64 GB の GPU でも、KV cache の余裕を残したまま Q4_K_M または Q5 の 70B モデルを載せられる可能性があります。まずメモリ帯域幅とソフトウェア対応を比較してください。本ガイドの 70B セクションでは、ベンダーから提案された一覧へのリンクを、開示文とともに掲載しています。' },
-            { q: '2026年に16 GB VRAMに最適なローカルLLMは何ですか？', a: 'Mistral Small 3.1 24B Q4_K_M（13 GB、55 tok/sec）が、RTX 5080 / RTX 5070 Ti / RTX 4090ラップトップ向けの有力な選択肢です。エージェント型コーディングには：Devstral Small 24B Q4_K_M（16 GB、45 tok/sec）。推論には：DeepSeek-R1 14B（15 GB、40 tok/sec）。新しいMistral Small 4（2026年3月）は単一モデルの後継です。Llama 3.3 70Bは収まりません — Q4_K_Mで約40 GBを必要とします。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
-            { q: '単一のRTX 4090は70Bモデルを良い品質で実行できますか？', a: 'いいえ — Q4_K_M品質では無理です。Llama 3.3 70BのQ4_K_Mは約39 GBのVRAMを必要とします。RTX 4090は24 GBです。Q2_K（約24 GB）で実行できますが、品質が著しく低下します。より良い選択肢：Qwen 3.6 27B Q4_K_M（約16 GB、77.2% SWE-bench Verified（開発元の報告値）、有力な密結合コーディング）またはDeepSeek-R1 32B Q4_K_M（約19 GB、推論に強い）。' },
+            { q: '2026年に16 GB VRAMに最適なローカルLLMは何ですか？', a: 'Mistral Small 3.1 24B Q4_K_M（13 GB、55 tok/sec）が、RTX 5080 / RTX 5070 Ti / RTX 4090ラップトップ向けの有力な選択肢です。エージェント型コーディングには：Devstral Small 2 (24B) Q4_K_M（16 GB、45 tok/sec）。推論には：DeepSeek-R1 14B（15 GB、40 tok/sec）。新しいMistral Small 4（2026年3月）は単一モデルの後継です。Llama 3.3 70Bは収まりません — Q4_K_Mで約40 GBを必要とします。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
+            { q: '単一のRTX 4090は70Bモデルを良い品質で実行できますか？', a: 'いいえ — Q4_K_M品質では無理です。Llama 3.3 70BのQ4_K_Mは約39 GBのVRAMを必要とします。RTX 4090は24 GBです。Q2_K（約26 GB）で実行できますが、品質が著しく低下します。より良い選択肢：Qwen 3.6 27B Q4_K_M（約16 GB、77.2% SWE-bench Verified（開発元の報告値）、有力な密結合コーディング）またはDeepSeek-R1 32B Q4_K_M（約19 GB、推論に強い）。' },
             { q: 'GPUなしの16 GBシステムRAMに最適なローカルLLMは何ですか？', a: 'Phi-4 Mini 3.8B Q4_K_M（2.5 GB RAM、Ryzen 9 7950Xで約25 tok/sec）が、16 GBシステムRAMでのCPUのみの推論に適した選択肢の一つです。Gemma 2 2B Q8が約28 tok/secで最速です。Llama 3.1 8B Q4_K_M（4.9 GB）も収まりますが約12 tok/secで動作します — インタラクティブな利用には遅いです。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
             { q: 'Q4量子化の7Bモデルにおけるメモリの目安は何ですか？', a: 'Q4_K_M量子化の7Bモデルは約4〜5 GBのVRAM（CPUのみの推論の場合はシステムRAM）を必要とします — 4ビット精度でパラメータ10億あたりおよそ0.6 GBです。これは線形にスケールします：14Bモデルは約9 GB、32Bモデルは約19 GB、70Bモデルは約40 GBを必要とします（すべてQ4_K_Mの場合）。' },
             { q: 'GLM-5.3をローカルで実行するにはどのようなハードウェアが必要ですか？', a: 'GLM-5.3（Z.ai。報じられた数値で、PromptQuorumは未検証）は~750Bパラメータのmixture-of-expertsモデルです。最も積極的な2ビットのダイナミックGGUFでも128 GB超の合計VRAM/RAMが必要で、単一のRTX 5090（32 GB）、128 GBのDGX Spark、128 GBのMac Studioのいずれにも大きすぎます。現実的なローカル構成は、192 GB以上のシステムRAMを搭載した4× RTX 3090/4090構成、または512 GBのMac Studio（M5 Ultra）で、いずれもCPU/GPUハイブリッドオフロード経由となり、速度は低く、PromptQuorumでは未検証です。ほとんどのユーザーにとって、GLM-5.3は事実上クラウド専用です。' },
             { q: 'VRAMを超えて、より多くのRAMはローカルLLMに役立ちますか？', a: 'システムRAMはOSとマルチタスクをサポートしますが、GPU VRAMを超えてモデル容量を増やすことはありません（GPUアクセラレーション推論の場合）。GPUがあれば、16 GBシステムRAMで十分です。GPUがなければ、32 GB以上のRAMが役立ちますが、推論速度はGPUベースより5〜10倍遅くなります。' },
-            { q: 'RTX 5080とMac Mini M4 Proで30Bパラメータモデルを実行できますか？', a: 'RTX 5080（16 GB VRAM）：30BはQ4_K_Mで約19 GBが必要なため完全には収まらず、CPUへの部分オフロード（大幅に低速）かより低い量子化が必要です。24Bモデル（Q4_K_Mで約14 GB）なら約80〜120トークン/秒で収まります。Mac Mini M4 Pro（48 GBユニファイド）：30BはQ4_K_M（約19 GB）で、macOS分を除いた約40 GBの範囲内に収まり、20〜30トークン/秒で動作します。Q8（28 GB）も収まりますが、コンテキスト用の余裕はほとんど残りません。RTX 5080は4〜6倍高速ですが携帯性が低く、Macはエネルギー効率が良いものの低速です。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
-            { q: '2026年にローカルコーディングLLMを実行するためのハードウェア要件は何ですか？', a: '良いコーディング性能のために：RTX 4080やRTX 5080などの16 GB GPUで、Devstral Small 24BまたはMistral Small 3.1 24BをQ4_K_Mで使います（ぎりぎりで、コンテキストの余裕はわずかです）。最小：RTX 4070 Ti（12 GB）でQwen3 14B Q4_K_M。24Bモデルは12 GBに収まりません。32Bクラスのモデルには24 GBが必要です。CPU：8コア以上。RAM：16 GBシステムRAM。500 GB SSD。' },
-            { q: 'RTX 3060 12GBは2026年もローカルLLMに値しますか？', a: 'RTX 3060（12 GB）は古い（2021年アーキテクチャ）です。7B〜13BモデルをQ4で扱いますが40〜60トークン/秒を生み出します。新品のRTX 5070またはRTX 5060 Ti 16 GB（Amazon USで$679から掲載、Wccftech、2026-01-27）は2〜3倍高速です。RTX 3060はマルチカード構成のセカンダリGPUとしてのみ保持する価値があります。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
+            { q: 'RTX 5080とMac mini M5 Proで30Bパラメータモデルを実行できますか？', a: 'RTX 5080（16 GB VRAM）：30BはQ4_K_Mで約19 GBが必要なため完全には収まらず、CPUへの部分オフロード（大幅に低速）かより低い量子化が必要です。24Bモデル（Q4_K_Mで約14 GB）なら約80〜120トークン/秒で収まります。Mac mini M5 Pro（48 GBユニファイド）：30BはQ4_K_M（約19 GB）で、macOS分を除いた約40 GBの範囲内に収まり、20〜30トークン/秒で動作します。Q8（28 GB）も収まりますが、コンテキスト用の余裕はほとんど残りません。RTX 5080は4〜6倍高速ですが携帯性が低く、Macはエネルギー効率が良いものの低速です。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
+            { q: '2026年にローカルコーディングLLMを実行するためのハードウェア要件は何ですか？', a: '良いコーディング性能のために：RTX 4080やRTX 5080などの16 GB GPUで、Devstral Small 2 (24B)またはMistral Small 3.1 24BをQ4_K_Mで使います（ぎりぎりで、コンテキストの余裕はわずかです）。最小：RTX 4070 Ti（12 GB）でQwen3 14B Q4_K_M。24Bモデルは12 GBに収まりません。32Bクラスのモデルには24 GBが必要です。CPU：8コア以上。RAM：16 GBシステムRAM。500 GB SSD。' },
+            { q: 'RTX 3060 12GBは2026年もローカルLLMに値しますか？', a: 'RTX 3060（12 GB）は古い（2021年アーキテクチャ）です。7B〜13BモデルをQ4で扱いますが50–70トークン/秒を生み出します。新品のRTX 5070またはRTX 5060 Ti 16 GB（~$840から掲載、GPU購入ガイド、2026-12-11）は2〜3倍高速です。RTX 3060はマルチカード構成のセカンダリGPUとしてのみ保持する価値があります。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
             { q: '7B、14B、32BモデルにはどれだけのVRAMが必要ですか？', a: '7〜8Bモデル：Q4_K_Mで約4.7〜5 GB、Q5_K_Mで5.7 GB、FP16で16 GB。14Bモデル：Q4_K_Mで約9 GB、FP16で約28 GB。30〜32Bモデル：Q4_K_Mで約19 GB、Q5_K_Mで22 GB、FP16で64 GB。コンテキスト長に応じて、重みに加えてKVキャッシュ用に25〜100%を上乗せしてください。Q4_K_Mは、ほとんどのハードウェアに推奨される量子化レベルです。' },
             { q: '2026年のエンタープライズLLMデプロイに最適なGPU構成は何ですか？', a: 'エンタープライズ向け：冗長性と負荷分散のための2× RTX 5090（合計64 GB VRAM）、またはマルチテナントシステム向けのA100（80 GB）。RTX 5090のMSRPは$1,999（実勢約$4,500〜4,700）、A100は$10,000以上。Dockerベースのオーケストレーション（vLLM、Ollama Serve）はマルチモデルサービングと同時ユーザー処理を可能にします。' },
-            { q: 'RTX 4070ラップトップはLLM量子化をサポートしますか？', a: 'はい。RTX 4070ラップトップ（8 GB VRAM）は7〜13BモデルのQ4およびQ5量子化を通常およそ50〜70トークン/秒（概算値で、PromptQuorumの実測ではありません）でサポートします。RTX 4090モバイルGPU（16 GB）を搭載した上位ラップトップは24Bまでのモデルを扱います。量子化はラップトップ推論に不可欠です — それなしでは8 GB VRAMに3〜7Bモデルしか収まりません。' },
+            { q: 'RTX 4070ラップトップはLLM量子化をサポートしますか？', a: 'はい。RTX 4070ラップトップ（8 GB VRAM）は7〜13BモデルのQ4およびQ5量子化を通常およそ50〜70トークン/秒（概算値で、PromptQuorumの実測ではありません）でサポートします。RTX 4090モバイルGPU（16 GB）を搭載した上位ラップトップは24Bまでのモデルを扱います。量子化はラップトップ推論に不可欠です — それなしでは8 GB VRAMに~3Bモデルしか収まりません。' },
             { q: 'ローカルLLMを完全オフラインで動かすAI PCには、どのようなスペックが必要ですか？', a: 'まずVRAM、次にシステムRAM、最後にCPUコアの順に考えてください。この順番で制約になるためです。VRAM 16 GBのカードなら、多くの人が実際に使いたいモデルをカバーできます。24 GBあれば、32Bクラスのモデルでも無理な妥協が不要になります。システムRAMは2番目に重要で、他の作業も行うAI PCなら32 GBが妥当な下限です。CPUコアは推論への影響が最も小さいものの、モデルの読み込み速度を左右します。完全オフラインで動かせるかどうかはハードウェアではなくソフトウェアの問題です。重みファイルがディスクにあれば、OllamaとLM Studioはどちらも、通常はネットワークを切った状態でも動作させられます（モデルのダウンロードやアップデート確認には接続が必要で、設定はバージョンによって異なります）。そのため、この構成はプロンプトに答えるためにインターネット接続を必要としないはずです。モデルサイズごとの正確なシステム要件は、上の表をご覧ください。' },
             { q: 'RTX 4060（8 GB）とシステムRAM 16 GBで動くローカルLLMは何ですか？', a: 'RTX 4060のような8 GBカードでは、7〜8Bクラス以下のモデルが動きます。Llama 3.1 8BのQ4_K_M（4.7 GB、約70 tok/sec）とQwen3 8B（約5 GB）は余裕を持って収まり、Phi-4 Mini 3.8B（2.3 GB）とGemma 3 4B（約3 GB）はさらに軽量で高速です。13B以上のモデルは避けてください。コンテキストは短めに保ちましょう。32Kのコンテキストを使うと、Llama 3.1 8Bに約4 GBのKVキャッシュが加わり、8 GBではメモリ不足エラーの原因になります。システムRAMが16 GBの場合、処理を担うのはGPUで、RAMはOSとCPUフォールバックをまかなえれば十分です。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。' },
           ],
@@ -6656,11 +6637,11 @@ schema: {
             '[AMD Ryzen AI Max+ ミニPC（2026）](/ja/local-llms/best-amd-mini-pc-local-llm) -- コンパクトなシステム：64〜128GBユニファイドメモリ、30〜70Bモデル向けの50 TOPS NPU。',
             '[LLM量子化の解説](/ja/local-llms/llm-quantization-explained) -- Q4_K_M vs Q8_0のVRAM表と品質トレードオフ',
             '[コンシューマーハードウェアで70Bモデルを実行する方法](/ja/local-llms/70b-models-consumer-hardware) -- レイヤーオフロード、デュアルGPUセットアップ、性能の期待値',
-            '[ベストローカルLLM 2026](/ja/local-llms/best-local-llms) -- MMLUとHumanEvalのベンチマーク付き、各サイズティアの上位モデル',
+            '[ベストローカルLLM 2026](/ja/local-llms/best-local-llms) -- 各サイズティアの上位モデル',
             '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) -- 任意のGPUティア向けの推奨ランナーで5分でハードウェアをセットアップ',
             '[ラップトップでのローカルLLM](/ja/local-llms/local-llm-on-laptop) -- ラップトップ推論 vs デスクトップ構成のためのサーマル管理とRAMのヒント',
             '[小型ローカルLLMモデル](/ja/local-llms/small-local-llm-models) -- 有用な出力を生み出す4〜8 GB VRAMマシン向けの4B未満モデル',
-            '[コーディング向けベストローカルLLM 2026](/ja/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeekベンチマーク比較',
+            '[コーディング向けベストローカルLLM 2026](/ja/local-llms/best-local-llms-for-coding) — どのハードウェアでどのコーディングモデルを動かすか',
             '[ローカルLLM向けプロンプトエンジニアリング](/ja/local-llms/prompt-engineering-for-local-models) -- ローカルモデルの制約に合わせてプロンプトを最適化',
             '[Chain-of-Thoughtプロンプティング](/ja/prompt-engineering/chain-of-thought-prompting) -- DeepSeek-R1とQwen3で推論品質を向上',
             '[ローカルLLM向けApple Silicon：完全ガイド](/ja/local-llms/apple-silicon-local-llm-guide) -- M1からM5 Maxまで：ユニファイドメモリ、Metal GPU、チップティア別のフレームワーク選択。',
@@ -6696,7 +6677,6 @@ schema: {
             'Tom’s Hardware. (2026). GPU価格トラッキング. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- カードごとの米国現在価格とMSRPの比較。本ガイドの価格は一般的な実勢価格のため、最新の掲載を確認してください。',
             'InsiderLLM. (情報源の更新日2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- RTX 3090、RTX 4090、RTX 5080、RTX 5090の出品価格および成約済み価格の範囲とMSRPの比較。トラッカーデータであり、見積りや引用ではありません。 中古RTX 3090の数値：[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)、米国の成約価格、2026年11月13〜23日。',
             'llama.cpp contributors. CUDAスコアボード、7B Q4_0トークン生成. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- RTX 4090（186.2）、RTX 5090（290.0）、RTX 5070 Ti（176.9 tok/s）の値に用いた開発者報告の生成速度。PromptQuorumの実測ではありません。',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16 GBはAmazon USで$679から掲載。',
             'Qwen Team. (2026). 「Qwen3.6-27B」モデルカード. [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Qwen3.6 27BのSWE-bench Verifiedスコア77.2%の出典。開発元が報告した数値であり、PromptQuorumの実測ではありません。',
           ],
         },
@@ -6704,7 +6684,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': 'ローカルLLMハードウェア：GPU vs ミニPC vs Mac 比較',
+        'headline': 'ローカルLLMハードウェア：GPU vs Mac 比較',
         'description': '8 GBから70BモデルまでのローカルLLMに必要なVRAMとシステム要件、予算別のGPU・Mac推奨、RTX 50シリーズの現在の実勢価格。',
         'url': 'https://www.promptquorum.com/ja/local-llms/local-llm-hardware-guide',
         'inLanguage': 'ja',
@@ -6733,7 +6713,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'VRAM要件を計算する', 'text': '計算式を使用：VRAM (GB) = (Model Size × Quantization Bits) ÷ 8。例：4ビットでの70Bモデル = (70 × 4) ÷ 8 = 35 GB。Q4_K_Mは1重みあたり平均約4.6ビットのため、約40 GBを見込んでください。' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'GPUティアを選ぶ', 'text': 'VRAM要件をGPUに合わせます：8 GB（RTX 4060）、12 GB（RTX 5070）、16 GB（RTX 5080）、24 GB（RTX 4090またはRTX 3090）、48 GB以上（サーバーGPU、または24 GBカード2枚）。' },
-          { '@type': 'HowToStep', 'position': 3, 'name': 'ストレージを計画する', 'text': '7Bモデルごとに4〜5 GBを確保。10モデルには1 TB SSDが必要。' },
+          { '@type': 'HowToStep', 'position': 3, 'name': 'ストレージを計画する', 'text': '7Bモデルごとに4〜5 GBを確保。10モデル以上なら2 TB SSDを用意。' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'KVキャッシュのオーバーヘッドを考慮する', 'text': '8Kコンテキストには25%、32Kコンテキストには100%のVRAMを追加。7BモデルのQ4_K_M（4.7 GBの重み）+ 32Kコンテキスト（4 GBのKVキャッシュ）= 合計8.7 GB。' },
           { '@type': 'HowToStep', 'position': 5, 'name': '電源を確認する', 'text': 'カードごとにメーカーの仕様ページで推奨PSU容量を確認し、余裕を持たせます。RTX 4090やRTX 5090などのハイエンドカードには大容量PSUが必要です。' },
         ],
@@ -6763,7 +6743,7 @@ schema: {
             'name': 'RTX 5090を買うべきか、RTX 6090を待つべきか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5090は入手可能です（2026年初頭）。RTX 6000 AdaサーバーGPUも堅実です。無制限の予算がない限り、RTX 5090や中古のRTX 4090は有力な選択肢です。',
+              'text': 'RTX 5090はNvidiaの現行コンシューマー向け最上位で、新品は約$4,500〜4,700（MSRP $1,999、InsiderLLM、2026年11月27日更新）です。NvidiaはRTX 6090を発売していないため、今必要なモデルに合わせて購入してください。より安い24 GBの選択肢は中古のRTX 3090（$1,500〜1,725）です。',
             },
           },
           {
@@ -6795,7 +6775,7 @@ schema: {
             'name': 'Apple Silicon（M1/M2/M3/M4/M5）でローカルLLMを実行できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい。Apple SiliconはCPUとGPU間で共有されるユニファイドメモリを使用します。M5 Pro（64 GB、307 GB/s）は32Bモデルを良く実行します。M5 Max（128 GB、最大614 GB/s）は70BをQ4_K_Mでおよそ12〜15 tok/secで実行します。8 GBのMacでは、3〜4Bモデルにとどめましょう。',
+              'text': 'はい。Apple SiliconはCPUとGPU間で共有されるユニファイドメモリを使用します。M5 Pro（64 GB、307 GB/s）は32Bモデルを良く実行します。M5 Max（128 GB、最大614 GB/s）は70BをQ4_K_Mでおよそ9〜11 tok/secで実行します。8 GBのMacでは、3〜4Bモデルにとどめましょう。',
             },
           },
           {
@@ -6835,7 +6815,7 @@ schema: {
             'name': '2026年に16 GB VRAMに最適なローカルLLMは何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M（13 GB、55 tok/sec）が、RTX 5080 / RTX 5070 Ti / RTX 4090ラップトップ向けの有力な選択肢です。エージェント型コーディングには：Devstral Small 24B Q4_K_M（16 GB、45 tok/sec）。推論には：DeepSeek-R1 14B（15 GB、40 tok/sec）。新しいMistral Small 4（2026年3月）は単一モデルの後継です。Llama 3.3 70Bは収まりません — Q4_K_Mで約40 GBを必要とします。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。',
+              'text': 'Mistral Small 3.1 24B Q4_K_M（13 GB、55 tok/sec）が、RTX 5080 / RTX 5070 Ti / RTX 4090ラップトップ向けの有力な選択肢です。エージェント型コーディングには：Devstral Small 2 (24B) Q4_K_M（16 GB、45 tok/sec）。推論には：DeepSeek-R1 14B（15 GB、40 tok/sec）。新しいMistral Small 4（2026年3月）は単一モデルの後継です。Llama 3.3 70Bは収まりません — Q4_K_Mで約40 GBを必要とします。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。',
             },
           },
           {
@@ -6843,7 +6823,7 @@ schema: {
             'name': '単一のRTX 4090は70Bモデルを良い品質で実行できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'いいえ — Q4_K_M品質では無理です。Llama 3.3 70BのQ4_K_Mは約39 GBのVRAMを必要とします。RTX 4090は24 GBです。Q2_K（約24 GB）で実行できますが、品質が著しく低下します。より良い選択肢：Qwen 3.6 27B Q4_K_M（約16 GB、77.2% SWE-bench Verified（開発元の報告値）、有力な密結合コーディング）またはDeepSeek-R1 32B Q4_K_M（約19 GB、推論に強い）。',
+              'text': 'いいえ — Q4_K_M品質では無理です。Llama 3.3 70BのQ4_K_Mは約39 GBのVRAMを必要とします。RTX 4090は24 GBです。Q2_K（約26 GB）で実行できますが、品質が著しく低下します。より良い選択肢：Qwen 3.6 27B Q4_K_M（約16 GB、77.2% SWE-bench Verified（開発元の報告値）、有力な密結合コーディング）またはDeepSeek-R1 32B Q4_K_M（約19 GB、推論に強い）。',
             },
           },
           {
@@ -6880,10 +6860,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'RTX 5080とMac Mini M4 Proで30Bパラメータモデルを実行できますか？',
+            'name': 'RTX 5080とMac mini M5 Proで30Bパラメータモデルを実行できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080（16 GB VRAM）：30BはQ4_K_Mで約19 GBが必要なため完全には収まらず、CPUへの部分オフロード（大幅に低速）かより低い量子化が必要です。24Bモデル（Q4_K_Mで約14 GB）なら約80〜120トークン/秒で収まります。Mac Mini M4 Pro（48 GBユニファイド）：30BはQ4_K_M（約19 GB）で、macOS分を除いた約40 GBの範囲内に収まり、20〜30トークン/秒で動作します。Q8（28 GB）も収まりますが、コンテキスト用の余裕はほとんど残りません。RTX 5080は4〜6倍高速ですが携帯性が低く、Macはエネルギー効率が良いものの低速です。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。',
+              'text': 'RTX 5080（16 GB VRAM）：30BはQ4_K_Mで約19 GBが必要なため完全には収まらず、CPUへの部分オフロード（大幅に低速）かより低い量子化が必要です。24Bモデル（Q4_K_Mで約14 GB）なら約80〜120トークン/秒で収まります。Mac mini M5 Pro（48 GBユニファイド）：30BはQ4_K_M（約19 GB）で、macOS分を除いた約40 GBの範囲内に収まり、20〜30トークン/秒で動作します。Q8（28 GB）も収まりますが、コンテキスト用の余裕はほとんど残りません。RTX 5080は4〜6倍高速ですが携帯性が低く、Macはエネルギー効率が良いものの低速です。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。',
             },
           },
           {
@@ -6891,7 +6871,7 @@ schema: {
             'name': '2026年にローカルコーディングLLMを実行するためのハードウェア要件は何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '良いコーディング性能のために：RTX 4080やRTX 5080などの16 GB GPUで、Devstral Small 24BまたはMistral Small 3.1 24BをQ4_K_Mで使います（ぎりぎりで、コンテキストの余裕はわずかです）。最小：RTX 4070 Ti（12 GB）でQwen3 14B Q4_K_M。24Bモデルは12 GBに収まりません。32Bクラスのモデルには24 GBが必要です。CPU：8コア以上。RAM：16 GBシステムRAM。500 GB SSD。',
+              'text': '良いコーディング性能のために：RTX 4080やRTX 5080などの16 GB GPUで、Devstral Small 2 (24B)またはMistral Small 3.1 24BをQ4_K_Mで使います（ぎりぎりで、コンテキストの余裕はわずかです）。最小：RTX 4070 Ti（12 GB）でQwen3 14B Q4_K_M。24Bモデルは12 GBに収まりません。32Bクラスのモデルには24 GBが必要です。CPU：8コア以上。RAM：16 GBシステムRAM。500 GB SSD。',
             },
           },
           {
@@ -6899,7 +6879,7 @@ schema: {
             'name': 'RTX 3060 12GBは2026年もローカルLLMに値しますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 3060（12 GB）は古い（2021年アーキテクチャ）です。7B〜13BモデルをQ4で扱いますが40〜60トークン/秒を生み出します。新品のRTX 5070またはRTX 5060 Ti 16 GB（Amazon USで$679から掲載、Wccftech、2026-01-27）は2〜3倍高速です。RTX 3060はマルチカード構成のセカンダリGPUとしてのみ保持する価値があります。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。',
+              'text': 'RTX 3060（12 GB）は古い（2021年アーキテクチャ）です。7B〜13BモデルをQ4で扱いますが50–70トークン/秒を生み出します。新品のRTX 5070またはRTX 5060 Ti 16 GB（~$840から掲載、GPU購入ガイド、2026-12-11）は2〜3倍高速です。RTX 3060はマルチカード構成のセカンダリGPUとしてのみ保持する価値があります。 速度は環境によって変わる概算値で、PromptQuorumの実測ではありません。',
             },
           },
           {
@@ -6923,7 +6903,7 @@ schema: {
             'name': 'RTX 4070ラップトップはLLM量子化をサポートしますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい。RTX 4070ラップトップ（8 GB VRAM）は7〜13BモデルのQ4およびQ5量子化を通常およそ50〜70トークン/秒（概算値で、PromptQuorumの実測ではありません）でサポートします。RTX 4090モバイルGPU（16 GB）を搭載した上位ラップトップは24Bまでのモデルを扱います。量子化はラップトップ推論に不可欠です — それなしでは8 GB VRAMに3〜7Bモデルしか収まりません。',
+              'text': 'はい。RTX 4070ラップトップ（8 GB VRAM）は7〜13BモデルのQ4およびQ5量子化を通常およそ50〜70トークン/秒（概算値で、PromptQuorumの実測ではありません）でサポートします。RTX 4090モバイルGPU（16 GB）を搭載した上位ラップトップは24Bまでのモデルを扱います。量子化はラップトップ推論に不可欠です — それなしでは8 GB VRAMに~3Bモデルしか収まりません。',
             },
           },
           {
@@ -6950,12 +6930,12 @@ schema: {
         'name': 'ローカルLLM向けGPUハードウェアティア',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Budget ($679+)', 'description': 'RTX 5060 Ti、16 GB VRAM。7〜13Bモデルを約60トークン/秒で実行。' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Budget (~$840)', 'description': 'RTX 5060 Ti、16 GB VRAM。7〜13Bモデルを約60トークン/秒で実行。' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Mainstream (~$880)', 'description': 'RTX 5070、12 GB VRAM。7〜14Bモデルを約90トークン/秒で実行。価格対性能に優れています。' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Mid (~$979)', 'description': 'RTX 5070 Ti、16 GB VRAM。14〜24Bモデルを約110トークン/秒で実行。堅実な性能。' },
           { '@type': 'ListItem', 'position': 4, 'name': 'High (~$1,200–1,600)', 'description': 'RTX 5080、16 GB VRAM。14〜24Bモデルを約130トークン/秒で実行。推奨。' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4,500–4,700 street)', 'description': 'RTX 5090、32 GB VRAM。軽いオフロードで70BをQ4_K_Mで実行。7B Q4_0モデルで290.0 tok/s。悪化するメモリ不足により価格は$1,999のMSRPを大きく上回る水準のままです。' },
-          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX 6000 Ada / A100、48〜80 GB VRAM。マルチユーザー、24時間365日運用。エンタープライズグレード。' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Top (~$4,500–4,700 street)', 'description': 'RTX 5090、32 GB VRAM。一部CPUオフロードで70BをQ4_K_Mで実行。7B Q4_0モデルで290.0 tok/s。悪化するメモリ不足により価格は$1,999のMSRPを大きく上回る水準のままです。' },
+          { '@type': 'ListItem', 'position': 6, 'name': 'Server ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100、80〜96 GB VRAM。マルチユーザー、24時間365日運用。エンタープライズグレード。' },
           { '@type': 'ListItem', 'position': 7, 'name': 'Desktop AI ($6,950)', 'description': 'NVIDIA DGX Spark、128 GBユニファイドメモリ。大規模MoEモデルを保持。密結合の70Bは約273 GB/sの帯域幅のため約3トークン/秒でのみ動作。' },
         ],
       },
@@ -6968,8 +6948,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': 'ローカルLLMハードウェアガイド', 'item': 'https://www.promptquorum.com/ja/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: '以下のスライドデッキは次をカバーします：12/16/24 GB向けのGPU VRAMティア、VRAM使用量とおおよその速度の数値付きの各ティアのベストモデル、16 GB RAMでのCPUのみの推論、そしてRTX 4070 Ti向けのllama.cpp速度フラグ。PDFを2026年ローカルLLMハードウェアガイドのリファレンスカードとしてダウンロードしてください。',
     },
     zh: {
       designSkin: 'hub',
@@ -6995,7 +6973,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: '本地LLM硬件：GPU vs 迷你PC vs Mac 对比',
+      title: '本地LLM硬件：GPU vs Mac 对比',
       seoTitle: '本地大模型硬件要求：显存限制与12–24GB显卡',
       intro: '运行本地LLM意味着将模型与GPU的显存相匹配。一个7B模型在Q4_K_M下大约需要4-5 GB显存（标准经验法则：4位精度下每十亿参数约0.6 GB），在Q8下需要8-9 GB，14B模型在Q4_K_M下需要约9 GB，而大多数70B模型需要约40 GB——超过单张RTX 4090（24 GB）的容量。本指南给出每种模型规模的精确硬件要求，然后是8 GB、12 GB、16 GB和24 GB显存档位的最佳模型，本地运行70B（以及规模大得多的GLM-5.3）真正需要什么，16 GB系统内存上的纯CPU推理，MacBook 8 GB的选项，以及今年内存短缺之后的当前GPU价格。',
       metaDescription: '本地大模型的硬件瓶颈是显存：8 GB跑7B，12 GB跑14B，16 GB跑24B，24 GB跑32B，70B约需40 GB。附模型规模对照表及12、16、24 GB显卡上下文限制。',
@@ -7021,7 +6999,7 @@ schema: {
       quickAnswerTop: {
         zh: {
           question: '2026年运行本地LLM需要什么硬件？',
-          answer: '在2026年运行本地LLM，运行7B模型至少需要一张8 GB显存的GPU（NVIDIA RTX 5060 Ti（8 GB 版）或Apple M2），14B模型需要12 GB，24B模型需要16 GB，32B模型需要24 GB，70B模型需要40 GB以上。4位量化经验法则：显存（GB）≈ 参数（十亿）× 0.6——一个7B模型大约需要4-5 GB。Apple Silicon（M3/M4/M5）的统一内存让 GPU 可使用大部分系统内存，对许多用户来说是性价比较高的选择。GLM-5.3等前沿开放权重MoE模型（总计~750B）是例外——即使采用激进的2-bit量化也需要远超 128 GB，超出任何单张消费级GPU或128 GB DGX Spark的能力。',
+          answer: '在2026年运行本地LLM，运行7B模型至少需要一张8 GB显存的GPU（NVIDIA RTX 5060 Ti（8 GB 版）或16 GB的Apple Silicon Mac），14B模型需要12 GB，24B模型需要16 GB，32B模型需要24 GB，70B模型需要40 GB以上。4位量化经验法则：显存（GB）≈ 参数（十亿）× 0.6——一个7B模型大约需要4-5 GB。Apple Silicon（M3/M4/M5）的统一内存让 GPU 可使用大部分系统内存，对许多用户来说是性价比较高的选择。GLM-5.3等前沿开放权重MoE模型（总计~750B）是例外——即使采用激进的2-bit量化也需要远超 128 GB，超出任何单张消费级GPU或128 GB DGX Spark的能力。',
           bullets: [
             '7B 模型（Mistral、Phi-4 Mini）：Q4_K_M 下 4-5 GB 显存（建议使用 8 GB 显卡）— RTX 5060 Ti（8 GB 版）、RTX 4060、Mac M2',
             '14B 模型（Qwen3 14B）：12 GB 显存 — RTX 5070、RTX 4070 Ti、Mac M3 Pro',
@@ -7073,14 +7051,14 @@ schema: {
             '**7B Q4 经验法则**：Q4_K_M 量化下的 7B 模型大约需要 4-5 GB 显存（纯CPU推理则为系统内存）——4位精度下每十亿参数约 0.6 GB。',
             '**显存计算**：显存 (GB) ≈ 参数量（十亿）× 每权重比特数 ÷ 8。示例：70B 按 4 比特 = 70 × 4 ÷ 8 = 35 GB；实际的 Q4_K_M 文件平均约 4.6 比特/权重，因此请按约 40 GB 规划。',
             '**12 GB 显存（RTX 4070 Ti）**：最佳模型：Llama 3.1 8B Q8（~9 GB，80 tok/sec）。另外：Qwen3 8B（~8 GB，最佳多语言+编程）。注意：Llama 4 Scout（17B 激活 / 109B 总 MoE）在 Q4 下需要约 55 GB，无法装入 12 GB。',
-            '**16 GB 显存（RTX 5080 / RTX 5070 Ti）**：最佳模型：Mistral Small 3.1 24B Q4_K_M（~13 GB，55 tok/sec）。另外：用于智能体编程的 Devstral Small 24B Q4_K_M。Mistral Small 4（2026年3月）是更新的单一模型后继者，融合了推理、视觉和编程。',
+            '**16 GB 显存（RTX 5080 / RTX 5070 Ti）**：最佳模型：Mistral Small 3.1 24B Q4_K_M（~13 GB，55 tok/sec）。另外：用于智能体编程的 Devstral Small 2 (24B) Q4_K_M。Mistral Small 4（2026年3月）是更新的单一模型后继者，融合了推理、视觉和编程。',
             '**24 GB 显存（RTX 4090 / RTX 3090）**：大多数 70B 模型在 Q4_K_M 下（~40 GB）无法装入。最佳选择：Qwen3.6 27B Q4_K_M（~16 GB，77.2% SWE-bench Verified（开发方报告值），出色的稠密编程模型）或 DeepSeek-R1 32B Q4_K_M（~19 GB，60 tok/sec）。',
-            '**纯CPU（16 GB 系统内存）**：Llama 3.2 3B Q8（20 tok/sec）或 Phi-4 Mini Q4_K_M（25 tok/sec）。RTX 4060 8 GB 或 RTX 5060 Ti 16 GB（据 [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)，Amazon US 起价 $679，2026-01-27）要快 5-10 倍。',
+            '**纯CPU（16 GB 系统内存）**：Llama 3.2 3B Q8（20 tok/sec）或 Phi-4 Mini Q4_K_M（25 tok/sec）。RTX 4060 8 GB 或 RTX 5060 Ti 16 GB（据 [GPU选购指南](/zh/local-llms/best-gpu-buying-guide-local-llm-2026)，起价 ~$840，2026-12-11）要快 5-10 倍。',
             '**8 GB 内存的 MacBook**：只能运行 3-4B 模型 — 通过 llama.cpp/Ollama（Metal）运行 Q4_K_M 下的 Phi-4 Mini、Llama 3.2 3B 或 Gemma 3 4B。macOS 本身至少需要 8 GB，因此即使这些模型也几乎没有余量，7B 无法装入；16 GB（扣除 macOS 后约剩 8 GB）是实用的 Mac 最低配置。',
-            '**Apple M5 Max（128 GB 统一内存）**：在笔记本或 Mac Studio 中可舒适地运行 Q4_K_M 下的 70B 模型（~12-15 tok/sec）——与同样能容纳 70B 模型的 Mac Studio 和 128 GB AMD Strix Halo 系统并列。以上均无法容纳 GLM-5.3（即使 2-bit 量化也需要远超 128 GB）。',
-            '**价格**：据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（来源更新于 2026-10-15），RTX 5090 新品零售价约 $4,500–4,700，MSRP 为 $1,999；二手成交的 RTX 4090 为 $2,575–3,010（中位数 $2,860）。这些是挂牌数据，不是报价。预算有限的买家可关注 AMD RX 9070 XT（16 GB GDDR6，约 690-740 美元）——GDDR6 基本躲过了此次短缺，价格明显低于同显存的 RTX 5070 Ti。从有货的渠道购买；购买前查看实时价格。',
+            '**Apple M5 Max（128 GB 统一内存）**：在笔记本或 Mac Studio 中可舒适地运行 Q4_K_M 下的 70B 模型（~9-11 tok/sec）——与同样能容纳 70B 模型的 Mac Studio 和 128 GB AMD Strix Halo 系统并列。以上均无法容纳 GLM-5.3（即使 2-bit 量化也需要远超 128 GB）。',
+            '**价格**：据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（来源更新于 2026-10-15），RTX 5090 新品零售价约 $4,500–4,700，MSRP 为 $1,999；二手成交的 RTX 4090 为 $2,575–3,010（中位数 $2,860）。这些是挂牌数据，不是报价。预算有限的买家可关注 AMD RX 9070 XT（16 GB GDDR6，约 820–930 美元）——GDDR6 基本躲过了此次短缺，价格明显低于同显存的 RTX 5070 Ti。从有货的渠道购买；购买前查看实时价格。',
             '**llama.cpp 速度提示**：始终设置 `--n-gpu-layers 99`。仅此一项就可能让 RTX 4070 Ti 的速度从约 40 提升到约 85 tok/sec，接近翻倍（近似值，并非 PromptQuorum 的实测）。',
-            '**快速参考：** 7B@Q4_K_M = 4-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = 远超 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | 纯CPU 16 GB = 12-28 tok/s（速度为近似值，并非 PromptQuorum 实测；186.2 为开发者报告值。）',
+            '**快速参考：** 7B@Q4_K_M ≈ 4.6-5 GB | 70B@Q4_K_M = 40 GB | GLM-5.3@2-bit = 远超 128 GB | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | 纯CPU 16 GB = 12-28 tok/s（速度为近似值，并非 PromptQuorum 实测；186.2 为开发者报告值。）',
           ],
         },
         requirements: {
@@ -7109,7 +7087,7 @@ schema: {
           title: '本地AI模型的硬件限制',
           content: [
             '**本地AI模型的硬件限制在于内存，而不是算力：模型权重和上下文缓存必须装进GPU显存（Mac上是统一内存），装不下的部分会转到CPU和系统内存运行，速度通常慢5-10倍。** 决定能运行什么的有四个限制：显存容量、内存带宽、上下文长度，以及没有GPU时的系统内存。',
-            '下表按本指南的数据，给出Q4_K_M下各模型规模所需的最低内存。显存只包含权重，还要按上下文长度再加25-100%作为KV缓存。仅CPU一列是估算值：模型文件大小加上操作系统约4 GB。与云端模型相比在质量、速度和实时信息方面的限制，请见[本地LLM与云端API的取舍](/zh/local-llms/local-llm-limitations)；更多按规模划分的表格，请见[本地LLM需要多少显存](/zh/local-llms/how-much-vram-local-llm)。',
+            '下表按本指南的数据，给出Q4_K_M下各模型规模所需的最低内存。显存只包含权重，还要按上下文长度再加25-100%作为KV缓存。仅CPU一列是估算值：模型文件大小加上操作系统约4 GB。与云端模型相比在质量、速度和实时信息方面的限制，请见[本地LLM与云端API的取舍](/zh/local-llms/local-llms-vs-cloud-apis)；更多按规模划分的表格，请见[本地LLM需要多少显存](/zh/local-llms/how-much-vram-local-llm)。',
           ],
           columns: ['模型规模', '最低显存（Q4_K_M）', '仅CPU内存（估算）', '内存不足时'],
           rows: [
@@ -7148,7 +7126,7 @@ schema: {
           items: [
             '**12 GB（RTX 5070、RTX 3060 12 GB）：** 可运行Q8_0的7-8B或Q4_K_M的14B；24B及以上装不下。14B只给上下文留下约3 GB。详见[12 GB显存最佳模型](#models-12gb)。',
             '**16 GB（RTX 5070 Ti、RTX 5080、RX 9070 XT）：** 可运行Q4_K_M的24B（~14 GB），但上下文余量很小；或Q8_0的14B；30B以上需要CPU卸载。详见[16 GB显存最佳模型](#models-16gb)。',
-            '**24 GB（二手RTX 4090、RTX 3090）：** 可运行Q4_K_M或Q5_K_M的27-32B；70B只能用Q2_K。详见[24 GB能装下哪些70B模型](#models-24gb)。',
+            '**24 GB（二手RTX 4090、RTX 3090）：** 可运行Q4_K_M或Q5_K_M的27-32B；70B只能用Q2_K（约26 GB）并部分卸载到CPU。详见[24 GB能装下哪些70B模型](#models-24gb)。',
           ],
         },
         bestGPUs: {
@@ -7196,28 +7174,28 @@ schema: {
             '**用于本地LLM的有货选择是 NVIDIA RTX 50 系列（Blackwell）：5060 Ti、5070、5070 Ti、5080、5090。** RTX 40 系列（4060、4070 Ti、4090）的二手卡仍有挂牌；据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（来源更新于 2026-10-15），二手成交的 RTX 4090 为 $2,575–3,010。GDDR7/内存短缺使 50 系列卡片高于 MSRP，因此请将下面的每个数字视为挂牌数据而非报价，购买前查看实时报价。按使用场景的推荐：',
           ],
           items: [
-            '**用于 7B 模型（Mistral、Phi-4、Llama 3.1）— 预算型：** RTX 5060 Ti 16 GB（据 [Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)，Amazon US 起价 $679，2026-01-27）或 RTX 4060 8 GB。可在 Q4_K_M（~4-5 GB）下运行任何 7B 模型。速度：50–70 tok/sec。档位：预算型爱好者。',
-            '**用于 14B 模型（Qwen3 14B、DeepSeek-R1）— 主流型：** RTX 5070（12 GB，~$880）。新卡中性价比较高的选择。Qwen3 14B Q4_K_M 运行良好且有余量。速度：85–110 tok/sec。档位：主流。',
-            '**用于 24B 模型（Mistral Small、Devstral）— 中端型：** RTX 5070 Ti（16 GB，~$979）或 RTX 5080（16 GB，~$1,200–1,600）。可运行 Mistral Small 3.1 24B 和 Devstral Small 24B Q4_K_M。速度：110–150 tok/sec。档位：专业开发者。预算替代方案：AMD RX 9070 XT（16 GB GDDR6，~$690–740）——GDDR6 基本躲过了短缺，因此在相近显存下挂牌价低于 RTX 5070 Ti，不过在最近一次更新时，ROCm 的本地LLM工具支持范围比 CUDA 更窄（请查阅 [ROCm 文档](https://rocm.docs.amd.com)）。',
-            '**用于 70B 模型（Llama 3.3）— 高端型：** RTX 5090（32 GB，MSRP $1,999，据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，新品零售价约 $4,500–4,700，来源更新于 2026-10-15）在轻度 CPU 卸载下可容纳 Q4_K_M 的 70B。二手 RTX 4090（24 GB，二手成交 $2,575–3,010）仅能在 Q2_K 下运行 70B。要完整运行 Q4_K_M，请使用双 RTX 5090。速度：7B Q4_0 模型下 290.0 tok/s（RTX 5090，开发者报告，[llama.cpp CUDA 排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013)）。档位：研究 + 生产。',
+            '**用于 7B 模型（Mistral、Phi-4、Llama 3.1）— 预算型：** RTX 5060 Ti 16 GB（据 [GPU选购指南](/zh/local-llms/best-gpu-buying-guide-local-llm-2026)，起价 ~$840，2026-12-11）或 RTX 4060 8 GB。可在 Q4_K_M（~4-5 GB）下运行任何 7B 模型。速度：50–70 tok/sec。档位：预算型爱好者。',
+            '**用于 14B 模型（Qwen3 14B、DeepSeek-R1）— 主流型：** RTX 5070（12 GB，~$880）。新卡中性价比较高的选择。Qwen3 14B Q4_K_M 运行良好且有余量。速度：~80 tok/sec。档位：主流。',
+            '**用于 24B 模型（Mistral Small、Devstral）— 中端型：** RTX 5070 Ti（16 GB，~$979）或 RTX 5080（16 GB，~$1,200–1,600）。可运行 Mistral Small 3.1 24B 和 Devstral Small 2 (24B) Q4_K_M。速度：55 tok/sec。档位：专业开发者。预算替代方案：AMD RX 9070 XT（16 GB GDDR6，~$820–930）——GDDR6 基本躲过了短缺，因此在相近显存下挂牌价低于 RTX 5070 Ti，不过在最近一次更新时，ROCm 的本地LLM工具支持范围比 CUDA 更窄（请查阅 [ROCm 文档](https://rocm.docs.amd.com)）。',
+            '**用于 70B 模型（Llama 3.3）— 高端型：** RTX 5090（32 GB，MSRP $1,999，据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，新品零售价约 $4,500–4,700，来源更新于 2026-10-15）运行 Q4_K_M 的 70B 需把约 8 GB 或更多卸载到 CPU，速度慢很多。二手 RTX 4090（24 GB，二手成交 $2,575–3,010）仅能在 Q2_K（约 26 GB）下并部分卸载到 CPU 运行 70B。要完整运行 Q4_K_M，请使用双 RTX 5090。速度：7B Q4_0 模型下 290.0 tok/s（RTX 5090，开发者报告，[llama.cpp CUDA 排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013)）。档位：研究 + 生产。',
             '**用于 GLM-5.3（~750B MoE）— 极限型：** 没有任何单张消费级 GPU 足够。2-bit 动态 GGUF 仍需要远超 128 GB 的显存/内存总和。现实的本地方案：4× RTX 3090/4090 配 192 GB+ 系统内存的主机，或 512 GB 的 Mac Studio（M5 Ultra），两者都依赖 CPU/GPU 混合卸载，速度较慢，且未经 PromptQuorum 核实。',
             '**2026年性价比较高的选择：** 单张 RTX 5070 Ti 或 5080（16 GB）是甜点选择——它可在 Q4_K_M 下运行最高 24B 的模型，且没有目前 RTX 5090 的街价溢价。27–32B 模型需要 CPU 卸载或 24 GB 显卡。',
-            '**Apple 用户：** Mac M5 Max（最高 128 GB 统一内存，起价 $2,499）可在 ~12-15 tok/sec 下运行 Q4_K_M 的 70B——比多 GPU 台式机慢，但静音、节能且便携。',
+            '**Apple 用户：** 配备128 GB统一内存的 Mac Studio M5 Max（$5,099）可在约9-11 tok/sec下运行Q4_K_M的70B——比多GPU台式机慢，但安静节能。',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16 GB)', '最适合': '7-13B 模型', '价格': '$679+', '速度': '50–70 tok/s', '档位': '预算型' },
-            { 'GPU': 'RTX 5070 (12 GB)', '最适合': '14B 模型', '价格': '~$880', '速度': '85–110 tok/s', '档位': '主流型' },
-            { 'GPU': 'RX 9070 XT (16 GB)', '最适合': '最高 24B 模型', '价格': '~$690–740', '速度': '90–130 tok/s', '档位': '预算替代方案' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', '最适合': '最高 24B 模型', '价格': '~$979–1,600', '速度': '110–150 tok/s', '档位': '专业型' },
+            { 'GPU': 'RTX 5060 Ti (16 GB)', '最适合': '7-13B 模型', '价格': '~$840', '速度': '50–70 tok/s', '档位': '预算型' },
+            { 'GPU': 'RTX 5070 (12 GB)', '最适合': '14B 模型', '价格': '~$880', '速度': '~80 tok/s', '档位': '主流型' },
+            { 'GPU': 'RX 9070 XT (16 GB)', '最适合': '最高 24B 模型', '价格': '~$820–930', '速度': '90–130 tok/s', '档位': '预算替代方案' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16 GB)', '最适合': '最高 24B 模型', '价格': '~$979–1,600', '速度': '~55 tok/s', '档位': '专业型' },
             { 'GPU': 'RTX 4090 (24 GB, 二手)', '最适合': '32B, 70B (Q2)', '价格': '~$2,575–3,010', '速度': '186.2 tok/s (7B Q4_0)', '档位': '二手' },
-            { 'GPU': 'RTX 5090 (32 GB)', '最适合': '70B (Q4, 轻度卸载)', '价格': '~$2,000 MSRP（街价 ~$4,500–4,700）', '速度': '290.0 tok/s (7B Q4_0)', '档位': '高端型' },
+            { 'GPU': 'RTX 5090 (32 GB)', '最适合': '70B (Q4, 部分卸载)', '价格': '~$2,000 MSRP（街价 ~$4,500–4,700）', '速度': '290.0 tok/s (7B Q4_0)', '档位': '高端型' },
             { 'GPU': 'Dual RTX 5090', '最适合': '70B (Q4) 完整', '价格': '~$9,000–9,400 (2×)', '速度': '此处未测', '档位': '企业级' },
-            { 'GPU': 'Mac M5 Max 128GB', '最适合': '70B (Q4)', '价格': '$2,499 起（基础配置）', '速度': '~12–15 tok/s (70B)', '档位': '专业笔记本' },
+            { 'GPU': 'Mac M5 Max 128GB', '最适合': '70B (Q4)', '价格': '$5,099 (Mac Studio)', '速度': '~9–11 tok/s (70B)', '档位': '专业笔记本' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', '最适合': 'GLM-5.3 (2-bit)', '价格': '~$6,000–12,040 (GPUs)', '速度': '较慢（未核实）', '档位': '极限 MoE' },
           ],
           columns: ['GPU', '最适合', '价格', '速度', '档位'],
           callouts: [
-            { type: 'warning', text: 'GPU 价格波动剧烈。据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（来源更新于 2026-10-15），RTX 5090 新品零售价约 $4,500–4,700，MSRP 为 $1,999（二手成交 $5,900–6,350）；RTX 5080 为 $1,200–1,600，MSRP 为 $999；二手成交的 RTX 4090 为 $2,575–3,010。RTX 5060 Ti 16 GB 在 Amazon US 起价 $679（[Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)，2026-01-27）。这些是挂牌数据，不是报价或要约。RTX 5070、RTX 5070 Ti、RX 9070 XT、RTX 6000 Ada 和 A100 的价格是此处未重新追踪的典型挂牌价；购买前请始终查看当前报价。RTX 4090（186.2）、RTX 5090（290.0）和 RTX 5070 Ti（176.9）的 tok/s 数值是 [llama.cpp CUDA 排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013) 中开发者报告的 7B Q4_0 生成速度。AMD 基于 GDDR6 的 RX 9070 XT 是一个明显的例外：它基本未受此次涨价影响。 RTX 5070 Ti 的前景不明朗：据报道，显卡厂商在 2026 年 1 月告诉 Hardware Unboxed，NVIDIA 计划停产该型号（[heise，2026 年 1 月 15 日](https://heise.de/-11142989)），因此围绕它配机前请先确认库存。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。美国市场二手 RTX 3090 成交价为 $1,500–1,725（中位数 $1,650；eBay 美国站 225 笔成交，2026 年 11 月 13–23 日，[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。因此表中 4× RTX 3090/4090 的价格区间，下限是四张单价 $1,500 的二手 RTX 3090，上限是四张单价 $3,010 的二手 RTX 4090，仅含 GPU。InsiderLLM 的所有数字均为美国市场价格。' },
+            { type: 'warning', text: 'GPU 价格波动剧烈。据 [InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（来源更新于 2026-10-15），RTX 5090 新品零售价约 $4,500–4,700，MSRP 为 $1,999（二手成交 $5,900–6,350）；RTX 5080 为 $1,200–1,600，MSRP 为 $999；二手成交的 RTX 4090 为 $2,575–3,010。RTX 5060 Ti 16 GB 起价 ~$840（[GPU选购指南](/zh/local-llms/best-gpu-buying-guide-local-llm-2026)，2026-12-11）。这些是挂牌数据，不是报价或要约。RTX 5070、RTX 5070 Ti、RX 9070 XT、RTX 6000 Ada 和 A100 的价格是此处未重新追踪的典型挂牌价；购买前请始终查看当前报价。RTX 4090（186.2）、RTX 5090（290.0）和 RTX 5070 Ti（176.9）的 tok/s 数值是 [llama.cpp CUDA 排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013) 中开发者报告的 7B Q4_0 生成速度。AMD 基于 GDDR6 的 RX 9070 XT 是一个明显的例外：它基本未受此次涨价影响。 RTX 5070 Ti 的前景不明朗：据报道，显卡厂商在 2026 年 1 月告诉 Hardware Unboxed，NVIDIA 计划停产该型号（[heise，2026 年 1 月 15 日](https://heise.de/-11142989)），因此围绕它配机前请先确认库存。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。美国市场二手 RTX 3090 成交价为 $1,500–1,725（中位数 $1,650；eBay 美国站 225 笔成交，2026 年 11 月 13–23 日，[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。因此表中 4× RTX 3090/4090 的价格区间，下限是四张单价 $1,500 的二手 RTX 3090，上限是四张单价 $3,010 的二手 RTX 4090，仅含 GPU。InsiderLLM 的所有数字均为美国市场价格。' },
           ],
         },
         vramMath: {
@@ -7227,7 +7205,7 @@ schema: {
             '**显存要求取决于三个因素：模型大小（参数）、量化（每个权重的位数）和推理模式。** 使用此公式判断你的 GPU 是否有足够内存。要使用交互式计算器，请参见[本地LLM的显存计算器](/zh/local-llms/vram-calculator-local-llm)。',
             '**公式：**',
             '```text\nVRAM (GB) = (Model Size × Quantization Bits) ÷ 8\n```',
-            '**量化值：** FP16 = 16 位，Q8_0 = 8 位，Q5_K_M = 5 位，Q4_K_M = 4 位。实际的甜点是 Q4_K_M——它使用 4 位权重和 K 量化，在体积相近时，它通常比旧的 Q4_0 格式保留更多质量。',
+            '**量化值：** FP16 = 16 位，Q8_0 = 8 位，Q5_K_M ≈ 5.5 位，Q4_K_M ≈ 4.6 位。实际的甜点是 Q4_K_M——它使用 4 位权重和 K 量化，在体积相近时，它通常比旧的 Q4_0 格式保留更多质量。',
           ],
           columns: ['模型', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -7245,7 +7223,7 @@ schema: {
             { type: 'keyPoint', text: '**一句话：** 显存是 GPU 的专用内存池——它是决定你可以在本地运行哪些 AI 模型以及以何种质量运行的关键数字之一。' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-zh.webp',
-          imageCaption: '显存计算器展示公式 (Model Size × Bits) ÷ 8，示例：8B Q4_K_M = 4.7 GB，13B Q5_K_M = 9.1 GB，70B Q4_K_M = 40 GB。Q4_K_M 是大多数硬件推荐的甜点。',
+          imageCaption: '显存计算器展示公式 (Model Size × Bits) ÷ 8，示例：8B Q4_K_M = 4.7 GB，13B Q5_K_M = 9 GB，70B Q4_K_M = 40 GB。Q4_K_M 是大多数硬件推荐的甜点。',
           imageAlt: '本地LLM硬件：GPU与Mac的VRAM计算公式（模型大小×位数÷8）',
         },
         kvCache: {
@@ -7254,7 +7232,7 @@ schema: {
           content: [
             '**显存公式（Model Size × Bits ÷ 8）只涵盖模型权重——KV 缓存增加了大多数指南忽略的可观额外显存。**',
             'KV 缓存为上下文窗口中的每个 token 存储注意力状态。它随上下文长度线性增长，并在整个会话期间保留在显存中。',
-            '**KV 缓存显存公式：** `KV cache ≈ layers × heads × head_dim × 2 × context_length × 2 bytes`',
+            '**KV 缓存显存公式：** `KV cache ≈ layers × n_kv_heads × head_dim × 2 × context_length × 2 bytes`',
             '**这些数字假设 K 和 V 张量使用 fp16（每个元素 2 字节）。** 量化后的 KV 缓存（例如 llama.cpp 中的 `--cache-type-k q8_0`）所需显存约为表中数值的一半。',
           ],
           columns: ['模型', '4K 上下文', '32K 上下文', '128K 上下文'],
@@ -7275,16 +7253,16 @@ schema: {
           content: '**根据社区公开的基准测试，在价格相近时，NVIDIA GPU 在本地LLM推理中通常比 AMD 显卡有更高的每秒 token 数。** 下面每个档位的小节给出具体的模型推荐。要查看详细的基准对比，请参见[本地LLM最佳GPU指南](/zh/local-llms/best-gpus-for-local-llms)。',
           columns: ['档位', 'GPU', '显存', '最适合', '速度'],
           rows: [
-            { '档位': '预算型 ($679+)', 'GPU': 'RTX 5060 Ti', '显存': '16 GB', '最适合': '7-13B 模型', '速度': '~60 tok/s' },
-            { '档位': '主流型 (~$880)', 'GPU': 'RTX 5070', '显存': '12 GB', '最适合': '7-14B 模型', '速度': '~90 tok/s' },
+            { '档位': '预算型 (~$840)', 'GPU': 'RTX 5060 Ti', '显存': '16 GB', '最适合': '7-13B 模型', '速度': '~60 tok/s' },
+            { '档位': '主流型 (~$880)', 'GPU': 'RTX 5070', '显存': '12 GB', '最适合': '7-14B 模型', '速度': '~80 tok/s' },
             { '档位': '中端 (~$979)', 'GPU': 'RTX 5070 Ti', '显存': '16 GB', '最适合': '14-24B 模型', '速度': '~110 tok/s' },
             { '档位': '高端 (~$1,200–1,600)', 'GPU': 'RTX 5080', '显存': '16 GB', '最适合': '14-24B 模型', '速度': '~130 tok/s' },
-            { '档位': '顶级 (街价 ~$4,500–4,700)', 'GPU': 'RTX 5090', '显存': '32 GB', '最适合': '70B (Q4, 轻度卸载)', '速度': '290.0 tok/s (7B Q4_0)' },
-            { '档位': '服务器 ($7,000+)', 'GPU': 'RTX 6000 Ada / A100', '显存': '48-80 GB', '最适合': '多用户, 70B+', '速度': '生产级' },
+            { '档位': '顶级 (街价 ~$4,500–4,700)', 'GPU': 'RTX 5090', '显存': '32 GB', '最适合': '70B (Q4, 部分卸载)', '速度': '290.0 tok/s (7B Q4_0)' },
+            { '档位': '服务器 ($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', '显存': '80-96 GB', '最适合': '多用户, 70B+', '速度': '生产级' },
             { '档位': '桌面AI ($6,950)', 'GPU': 'NVIDIA DGX Spark', '显存': '128 GB', '最适合': '大型 MoE 模型（不含 GLM-5.3）', '速度': '~3 tok/s (稠密 70B)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'RTX 50 系列（Blackwell）是 NVIDIA 当前的消费级世代。RTX 5090（32 GB）是本指南中唯一能以轻度卸载容纳 Q4_K_M 70B 模型的消费级显卡，尽管持续恶化的内存短缺已使街价远高于其 $1,999 MSRP。' },
+            { type: 'keyPoint', text: 'RTX 50 系列（Blackwell）是 NVIDIA 当前的消费级世代。RTX 5090（32 GB）是本指南中唯一能以部分 CPU 卸载容纳 Q4_K_M 70B 模型的消费级显卡，尽管持续恶化的内存短缺已使街价远高于其 $1,999 MSRP。' },
           ],
         },
         vramTiers: {
@@ -7304,12 +7282,12 @@ schema: {
             '硬件决定你能运行哪些模型；提示工程决定它们的表现如何。7B 模型上结构良好的提示常常胜过 70B 模型上的草率提示。参见[完整的提示工程指南](https://www.promptquorum.com/zh/prompt-engineering)，了解在任意参数量下最大化输出质量的技巧。',
           ],
           items: [
-            '**8 GB 显存（RTX 5060 Ti（8 GB 版）、RTX 4060、Intel B580）：** Llama 3.1 8B Q4_K_M（4.7 GB，~70 tok/s）——推荐。Qwen3 8B（5 GB，最佳多语言+编程）。Phi-4 Mini 3.8B（2.3 GB，最快）。Gemma 3 4B（~3 GB，当前世代 Google 小模型，多模态）。避免 13B+ 模型。',
+            '**8 GB 显存（RTX 5060 Ti（8 GB 版）、RTX 4060、Intel B580）：** Llama 3.1 8B Q4_K_M（4.7 GB，~70 tok/s）——推荐。Qwen3 8B（5 GB，最佳多语言+编程）。Phi-4 Mini 3.8B（2.3 GB，最快）。Gemma 3 4B（~3 GB，Gemma 4 之前的上一代 Google 小模型，多模态）。避免 13B+ 模型。',
             '**12 GB 显存（RTX 4070 Ti、RTX 5070、Intel B770）：** Llama 3.1 8B（4.7 GB，快速且有余量）。Qwen3 14B Q4_K_M（8.5 GB，预算内更好的推理）。Qwen3 8B（5 GB，最佳多语言+编程）。DeepSeek-R1 8B（5 GB，推理出色）。避免 30B+ 和 MoE 模型，如 Llama 4 Scout（Q4 下 ~55 GB）。',
-            '**16 GB 显存（RTX 4080、RTX 5070 Ti、RTX 5080）：** Mistral Small 3.1 24B Q4_K_M（14 GB，该档位质量较好）。用于智能体编程的 Devstral Small 24B Q4_K_M（~16 GB）。Qwen3 14B（9 GB，快速且有上下文余量）。该档位装不下 70B 模型。',
+            '**16 GB 显存（RTX 4080、RTX 5070 Ti、RTX 5080）：** Mistral Small 3.1 24B Q4_K_M（14 GB，该档位质量较好）。用于智能体编程的 Devstral Small 2 (24B) Q4_K_M（~15 GB）。Qwen3 14B（9 GB，快速且有上下文余量）。该档位装不下 70B 模型。',
             '**24 GB 显存（RTX 4090、RTX 3090）：** Qwen 3.6 27B Q4_K_M（~16 GB，77.2% SWE-bench Verified（开发方报告值），出色的稠密编程模型）。DeepSeek-R1 32B Q4_K_M（~19 GB，推理出色）。Qwen3 32B Q5_K_M（~21 GB）。Llama 3.3 70B 在 Q4_K_M 下需要 2× 24 GB GPU。 更新的选择：Qwen3.8 27B（通过 Ollama 下载 18 GB，256K 上下文）。',
-            '**32 GB 显存（RTX 5090）：** Llama 3.3 70B Q4_K_M（40 GB——最后几层需要少量 CPU 卸载）。Qwen3 32B（19 GB，完整装入并剩余 13 GB）。对于智能体编程，Kimi K2 系列（MoE，1T 总 / 32B 激活，Modified MIT）是重量级选择——Kimi K2.7 Code（2026年6月）是最新版本，K2.6 是此前的通用版本；两者在该档位都需要量化和大量卸载。',
-            '**48+ GB 显存（RTX 6000 Ada、A100、DGX Spark）：** Llama 3.3 70B Q4_K_M（40 GB，完整装入）。Llama 4 Scout（17B 激活 / 109B 总 MoE，Q4 下 ~55 GB——最佳长上下文 10M-token / 多模态选择）。Llama 4 Maverick（17B 激活，400B 总，MoE）。Llama 3.3 70B Q8_0（70 GB——需要 80 GB A100）。NVIDIA DGX Spark（128 GB 统一内存）可装入每一个开放权重模型，直至并包括 Q8_0 下的 70B，并剩余 58 GB——但装不下最新的前沿 MoE 模型：GLM-5.3（~750B 总参数）即使采用激进的 2-bit 量化也需要远超 128 GB，远超 DGX Spark 或单台 128 GB Mac Studio 的容量。',
+            '**32 GB 显存（RTX 5090）：** Llama 3.3 70B Q4_K_M（40 GB）装不下：需要把约8 GB或更多卸载到CPU，速度会慢很多。Qwen3 32B（19 GB）可完整装入并剩余13 GB。',
+            '**48+ GB 显存（RTX 6000 Ada、A100、DGX Spark）：** Llama 3.3 70B Q4_K_M（40 GB，完整装入）。Llama 4 Scout（17B 激活 / 109B 总 MoE，Q4 下 ~55 GB——最佳长上下文 10M-token / 多模态选择）。Llama 3.3 70B Q8_0（70 GB——需要 80 GB A100）。NVIDIA DGX Spark（128 GB 统一内存）可装入每一个开放权重模型，直至并包括 Q8_0 下的 70B，并剩余 58 GB——但装不下最新的前沿 MoE 模型：GLM-5.3（~750B 总参数）即使采用激进的 2-bit 量化也需要远超 128 GB，远超 DGX Spark 或单台 128 GB Mac Studio 的容量。',
           ],
         },
         calculator: {
@@ -7323,21 +7301,21 @@ schema: {
           title: '16 GB显存的最佳本地LLM',
           content: [
             '**2026年 16 GB 显存 GPU 的有力本地LLM之一是 Q4_K_M 下的 Mistral Small 3.1 24B：它使用约 13 GB，以 55 tok/sec 运行，是装入后仍有上下文余量的最强通用模型之一。** 16 GB 卡（NVIDIA RTX 5080、RTX 5070 Ti、二手 RTX 4080 或 RTX 4090 笔记本）上限为 14-24B 模型——70B 模型需要约 40 GB，无法装入。',
-            '对于智能体编程，Devstral Small 24B Q4_K_M 可在约 16 GB 下装入；对于推理，DeepSeek-R1 14B Q8_0 是首选。更新的 Mistral Small 4（2026年3月）是将推理、视觉和编程融为一体的单一模型，是 16 GB 级默认的自然后继者。下表显示什么能装入、什么不能——"无法装入"行是 16 GB 用户最常犯的错误。',
+            '对于智能体编程，Devstral Small 2 (24B) Q4_K_M 可在约 16 GB 下装入；对于推理，DeepSeek-R1 14B Q8_0 是首选。更新的 Mistral Small 4（2026年3月）是将推理、视觉和编程融为一体的单一模型，是 16 GB 级默认的自然后继者。下表显示什么能装入、什么不能——"无法装入"行是 16 GB 用户最常犯的错误。',
           ],
           rows: [
             { '模型': 'Mistral Small 3.1 24B', '量化': 'Q4_K_M', '使用显存': '~13 GB', '速度 (RTX 4080)': '55 tok/sec', '最适合': '通用聊天', '是否装入 16 GB？': '✅ 是' },
-            { '模型': 'Devstral Small 24B', '量化': 'Q4_K_M', '使用显存': '~16 GB', '速度 (RTX 4080)': '45 tok/sec', '最适合': '智能体编程', '是否装入 16 GB？': '✅ 勉强' },
+            { '模型': 'Devstral Small 2 (24B)', '量化': 'Q4_K_M', '使用显存': '~15 GB', '速度 (RTX 4080)': '45 tok/sec', '最适合': '智能体编程', '是否装入 16 GB？': '✅ 勉强' },
             { '模型': 'Qwen3 14B', '量化': 'Q8_0', '使用显存': '~15 GB', '速度 (RTX 4080)': '45 tok/sec', '最适合': '编程+推理', '是否装入 16 GB？': '✅ 是' },
             { '模型': 'DeepSeek-R1 14B', '量化': 'Q8_0', '使用显存': '~15 GB', '速度 (RTX 4080)': '40 tok/sec', '最适合': '数学+分析', '是否装入 16 GB？': '✅ 是' },
-            { '模型': 'Llama 3.1 8B', '量化': 'FP16', '使用显存': '~16 GB', '速度 (RTX 4080)': '70 tok/sec', '最适合': '最快响应', '是否装入 16 GB？': '✅ 勉强' },
+            { '模型': 'Llama 3.1 8B', '量化': 'FP16', '使用显存': '~16 GB', '速度 (RTX 4080)': '70 tok/sec', '最适合': '最快响应', '是否装入 16 GB？': '❌' },
             { '模型': 'Llama 3.3 70B', '量化': 'Q4_K_M', '使用显存': '~39 GB', '速度 (RTX 4080)': '--', '最适合': '--', '是否装入 16 GB？': '❌ 否（需要 39 GB）' },
           ],
           columns: ['模型', '量化', '使用显存', '速度 (RTX 4080)', '最适合', '是否装入 16 GB？'],
           callouts: [
-            { type: 'proTip', text: '🏆 16 GB 的有力之选：Mistral Small 3.1 24B Q4_K_M，约 13 GB，55 tok/sec。对于智能体编程，使用 Devstral Small 24B（Mistral AI，法国），45 tok/sec。推理出色：DeepSeek-R1 14B Q8_0，40 tok/sec。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
+            { type: 'proTip', text: '🏆 16 GB 的有力之选：Mistral Small 3.1 24B Q4_K_M，约 13 GB，55 tok/sec。对于智能体编程，使用 Devstral Small 2 (24B)（Mistral AI，法国），45 tok/sec。如需出色推理：DeepSeek-R1 14B Q8_0，40 tok/sec。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
             { type: 'warning', text: 'RTX 4090 笔记本 GPU 有 16 GB 显存（不是 24 GB）。它们与 RTX 4080 台式机共享相同的模型上限。' },
-            { type: 'keyPoint', text: '何时升级到 24 GB（RTX 4090 台式机）：仅当你需要 Q8 下的 32B+ 模型，或想同时运行两个模型而无需重新加载时。' },
+            { type: 'keyPoint', text: '何时升级到 24 GB（RTX 4090 台式机）：仅当你需要 Q4–Q5 下的 32B+ 模型，或想同时运行两个模型而无需重新加载时。' },
           ],
         },
         modelsFor12GB: {
@@ -7358,14 +7336,14 @@ schema: {
           columns: ['模型', '量化', '使用显存', '速度 (RTX 4070 Ti)', '最适合', '是否装入 12 GB？'],
           callouts: [
             { type: 'proTip', text: '🏆 12 GB 的有力之选：Llama 3.1 8B Q8_0，约 9 GB，80 tok/sec。同一张卡上要获得更好的推理，使用 Qwen3 14B Q4_K_M，约 8.5 GB。Llama 4 Scout 无法装入——其 109B 总 MoE 专家在 Q4 下需要约 55 GB。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
-            { type: 'keyPoint', text: 'RTX 3060 12GB 是预算入门点（二手市场）。它能运行所有 12 GB 模型，但由于较旧的内存架构，速度为 ~60-70 tok/sec，而 RTX 4070 Ti 为 ~80-90 tok/sec。' },
+            { type: 'keyPoint', text: 'RTX 3060 12GB 是预算入门点（二手市场）。它能运行所有 12 GB 模型，但由于较旧的内存架构，速度为 ~50–70 tok/sec，而 RTX 4070 Ti 为 ~80-90 tok/sec。' },
           ],
         },
         modelsFor24GB: {
           id: 'models-24gb',
           title: '哪些70B模型真正能装入24 GB显存（RTX 4090）？',
           content: [
-            '**以可用的 Q4_K_M 质量在本地运行 70B 模型的硬件要求是约 40 GB 显存——因此单张 24 GB 的 RTX 4090 不够用。** 2026年运行 70B 的真正选择是：2× RTX 5090（合计 64 GB）、配轻度 CPU 卸载的 RTX 5090（32 GB）、48-80 GB 的服务器 GPU（RTX 6000 Ada / A100），或 Apple M5 Max / 128 GB 统一内存系统。常见的误解是"Q4 很小"——在 70B 参数下，即使 Q4 也需要约 40 GB。',
+            '**以可用的 Q4_K_M 质量在本地运行 70B 模型的硬件要求是约 40 GB 显存——因此单张 24 GB 的 RTX 4090 不够用。** 2026年运行 70B 的真正选择是：2× RTX 5090（合计 64 GB）、把约 8 GB 以上卸载到 CPU 的 RTX 5090（32 GB，慢很多）、48-80 GB 的服务器 GPU（RTX 6000 Ada / A100），或 Apple M5 Max / 128 GB 统一内存系统。常见的误解是"Q4 很小"——在 70B 参数下，即使 Q4 也需要约 40 GB。',
             '在单张 24 GB 卡上，更好的策略是 27-32B 模型，它提供强劲质量并能舒适装入且有上下文余量。Q4_K_M 下的 Qwen3.6 27B 是出色的稠密编程模型（77.2% SWE-bench Verified（开发方报告值））；DeepSeek-R1 32B 是出色的推理选择。24 GB GPU 只能在 Q2_K 下容纳 70B，此时质量明显下降。参见[如何在 24 GB 显存上运行 70B 模型](/zh/local-llms/run-70b-models-24gb-vram)，了解卸载和双 GPU 技巧。 更新的 Qwen3.8 27B（Ollama 中为 `qwen3.8:27b`，下载大小 18 GB，上下文窗口 256K）是我们[最佳本地 LLM 排名](/zh/local-llms/best-local-llms)中 27B 级别的推荐模型，可装入 24 GB 显卡。',
             '**如果想在不搭建双卡平台的情况下获得 64 GB 显存，市面上有单张配备 64 GB VRAM 的 GPU，值得比较。** 在这一容量下，Q4_K_M 量化的 70B 模型（约 40 GB）或 Q5（45 GB 以上）可以放进一张卡，并为 KV cache 和更长的上下文窗口留出余量。购买前请核对每张卡的显存带宽、软件支持（CUDA、ROCm 或其他）、功耗和保修，因为速度和兼容性各不相同，也可能与双 RTX 5090 方案存在差异。此类显卡的一份清单是 [Orange Hardwares 的 64 GB 显卡合集](https://www.orangehardwares.com/collections/64-gb-graphics-cards)（厂商推荐的链接）。',
             '**披露声明：** 该链接由 Orange Hardwares 向我们推荐。PromptQuorum 与 Orange Hardwares 没有商业关系，也不会因此链接收取任何付款、佣金或其他报酬。该链接标注为“厂商推荐的链接”并带有 rel="sponsored" 属性，并不构成推荐，我们也未对该页面列出的显卡、价格或库存情况进行测试或核实。',
@@ -7375,7 +7353,7 @@ schema: {
             { '模型': 'DeepSeek-R1 32B', '量化': 'Q4_K_M', '所需显存': '~19 GB', '是否装入 24 GB？': '✅ 是', '速度 (RTX 4090)': '60 tok/sec', '备注': '推理能力强，综合质量强劲' },
             { '模型': 'Qwen3 32B', '量化': 'Q5_K_M', '所需显存': '~21 GB', '是否装入 24 GB？': '✅ 是', '速度 (RTX 4090)': '55 tok/sec', '备注': '高质量，出色的编程+指令' },
             { '模型': 'Qwen3 32B', '量化': 'Q8_0', '所需显存': '~34 GB', '是否装入 24 GB？': '❌ 否', '速度 (RTX 4090)': '--', '备注': '需要 48 GB GPU' },
-            { '模型': 'Llama 3.3 70B', '量化': 'Q2_K', '所需显存': '~24 GB', '是否装入 24 GB？': '⚠️ 勉强', '速度 (RTX 4090)': '30 tok/sec', '备注': '可装入但 Q2 质量明显下降' },
+            { '模型': 'Llama 3.3 70B', '量化': 'Q2_K', '所需显存': '~26 GB', '是否装入 24 GB？': '❌ 否', '速度 (RTX 4090)': '--', '备注': '需部分卸载到CPU；Q2质量明显下降' },
             { '模型': 'Llama 3.3 70B', '量化': 'Q4_K_M', '所需显存': '~39 GB', '是否装入 24 GB？': '❌ 否', '速度 (RTX 4090)': '--', '备注': '需要 2× RTX 4090 或 A100 80 GB' },
           ],
           columns: ['模型', '量化', '所需显存', '是否装入 24 GB？', '速度 (RTX 4090)', '备注'],
@@ -7409,7 +7387,7 @@ schema: {
           id: 'cpu-inference',
           title: '哪些模型在无GPU的16 GB系统内存上运行良好？',
           content: [
-            '**无 GPU 时，配备 16 GB 系统内存的机器可以使用 CPU 推理以 8-20 tokens/sec 运行 3B-7B 模型。** 瓶颈是内存带宽，而非内存容量——CPU 的带宽远低于 GPU，这就是推理慢 5-10 倍的原因。',
+            '**无 GPU 时，配备 16 GB 系统内存的机器可以使用 CPU 推理以 8–30 tokens/sec 运行 3B-7B 模型。** 瓶颈是内存带宽，而非内存容量——CPU 的带宽远低于 GPU，这就是推理慢 5-10 倍的原因。',
             '在 16 GB 系统内存上，实用法则是：模型文件大小 + 4 GB 操作系统开销 ≤ 16 GB。Q4_K_M 下的 7B 模型（4.9 GB）可装入，但为长上下文留下的余量很少。下表显示现实可行的选择。',
             '要查看涵盖纯CPU、4 GB、6 GB 和 8 GB 显存档位的完整速度优化模型指南，请参见 **[低端PC最快本地LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)**。',
           ],
@@ -7423,7 +7401,7 @@ schema: {
           columns: ['模型', '量化', '使用内存', '速度 (Ryzen 9 7950X)', '最适合', '备注'],
           callouts: [
             { type: 'proTip', text: '🏆 16 GB 内存、无 GPU 最佳：Phi-4 Mini 3.8B Q4_K_M（2.5 GB，25 tok/sec）。以其体量提供出人意料的强劲编程和推理能力。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
-            { type: 'keyPoint', text: 'CPU vs GPU 速度现实：二手 NVIDIA RTX 3060 12 GB 以 70+ tok/sec 运行 Llama 3.1 8B——比纯CPU推理的 Ryzen 9 7950X 快 5-8 倍。如果速度重要，先买 GPU 再加内存。' },
+            { type: 'keyPoint', text: 'CPU vs GPU 速度现实：二手 NVIDIA RTX 3060 12 GB 以 50–70 tok/sec 运行 Llama 3.1 8B——比纯CPU推理的 Ryzen 9 7950X 快 5-8 倍。如果速度重要，先买 GPU 再加内存。' },
             { type: 'warning', text: '在 16 GB 内存上以纯CPU运行 7B 模型，为操作系统和浏览器留下的内存不到 7 GB。在长对话上下文（32k+ token）下，模型文件会超出其基础大小并可能导致内存耗尽。在 16 GB 纯CPU机器上将上下文大小保持在 4096 以下。' },
           ],
         },
@@ -7459,8 +7437,8 @@ schema: {
           title: '你应该购买什么硬件配置？',
           content: '**从零构建本地LLM机器意味着优先考虑 GPU，然后是 CPU 和内存。** 这里有三种现实配置。对于多 GPU 配置，参见[多GPU本地LLM指南](/zh/local-llms/multi-gpu-local-llms)。对于家庭自动化配置，紧凑型迷你PC通常比完整台式机配置更合适——参见[配本地AI的Home Assistant最佳迷你PC →](/zh/smart-home/best-mini-pc-home-assistant-local-ai)。预算金额只是粗略的规划数字，未做价格追踪，请查看当前挂牌价。',
           rows: [
-            { '预算': '$1500 (入门)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', '内存': '16 GB', '模型': '7-13B', '成本': '现实' },
-            { '预算': '$2500 (稳健)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', '内存': '32 GB', '模型': '13-24B', '成本': '推荐' },
+            { '预算': '$1500 (入门)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', '内存': '16 GB', '模型': '7-14B', '成本': '现实' },
+            { '预算': '$2500 (稳健)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', '内存': '32 GB', '模型': '14-24B', '成本': '推荐' },
             { '预算': '$8,550+ (高端)', 'GPU': '2× RTX 4090（二手）', 'CPU': 'Ryzen 9 7950X', '内存': '128 GB', '模型': '任意 (70B+)', '成本': '个人用过剩' },
           ],
           columns: ['预算', 'GPU', 'CPU', '内存', '模型', '成本'],
@@ -7471,10 +7449,10 @@ schema: {
           content: [
             '如果购买独立 GPU 超出你的预算，或你的笔记本太旧无法支持现代推理引擎，**本地LLM在2026年对你来说可能并不划算**。',
             '**计算真实成本：**',
-            '- **本地**：前期硬件（RTX 5060 Ti 16 GB 起价 $679，RTX 5090 新品零售价约 $4,500–4,700；见上方价格说明） + 电费 + 2–3 年的维护',
+            '- **本地**：前期硬件（RTX 5060 Ti 16 GB 起价 ~$840，RTX 5090 新品零售价约 $4,500–4,700；见上方价格说明） + 电费 + 2–3 年的维护',
             '- **云端**：按用量计费的 API 费用（请查看提供商当前的价格页面）',
             '对于轻度用户，按量计费的云端 API 通常更便宜，且无需硬件。对于重度用户（每月 > 10M token），本地可能更早回本，取决于所购硬件、使用量以及所比较的 API。',
-            '**[对比完整的本地 vs 云端成本和性能权衡](https://www.promptquorum.com/zh/local-llms/local-llm-limitations)**，找到你的盈亏平衡点。许多开发者发现，对于其实际使用模式，云端更便宜。',
+            '**[对比完整的本地 vs 云端成本和性能权衡](https://www.promptquorum.com/zh/local-llms/local-llms-vs-cloud-apis)**，找到你的盈亏平衡点。许多开发者发现，对于其实际使用模式，云端更便宜。',
             '已经在推荐显存档位以下选购？参见[低端PC最佳本地AI应用](/zh/power-local-llm/best-local-ai-app-low-end-pc)，了解哪些模型和应用组合真正能在 8 GB 或更少上运行。',
             '还没准备好购买？也可以先[按小时租用云GPU](/zh/power-local-llm/best-cloud-gpu-providers)，在投入硬件之前用更大的显卡测试模型。',
           ],
@@ -7488,7 +7466,7 @@ schema: {
           rows: [
             { '标志': '--n-gpu-layers 99', '作用': '将所有层卸载到 GPU', '影响': '+100-150% 速度', '默认': '视版本而定', '备注': '最重要的标志——始终首先设置此项' },
             { '标志': '--threads [cores]', '作用': '用于提示处理的 CPU 线程', '影响': '+10-15% 速度', '默认': '所有线程（含超线程）', '备注': '先按物理核心数设置；增加线程往往没有帮助。' },
-            { '标志': '--ctx-size 2048', '作用': 'KV 缓存 / 上下文窗口大小', '影响': '节省 0.5-8 GB 显存', '默认': '4096', '备注': '2048 = ~0.5 GB 额外显存。32768 = ~8 GB 额外。仅在需要时增加。' },
+            { '标志': '--ctx-size 2048', '作用': 'KV 缓存 / 上下文窗口大小', '影响': '节省 0.5-8 GB 显存', '默认': '4096', '备注': '2048 = ~0.5 GB 额外显存。32768 = ~4 GB 额外。仅在需要时增加。' },
             { '标志': '--n-batch 512', '作用': '提示处理批大小', '影响': '+5-10% 吞吐量', '默认': '512', '备注': '良好默认值。如显存允许，批处理工作负载增至 1024。' },
             { '标志': '--flash-attn', '作用': 'Flash Attention 2 内核', '影响': '长上下文下 -20-30% 显存', '默认': '禁用', '备注': '自 llama.cpp b2900 起可用。为 > 8k token 的上下文减少显存。' },
           ],
@@ -7500,7 +7478,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: '运行 `ollama ps` 确认你的模型加载在 GPU 上。如果生成时 `nvidia-smi` 中 GPU 利用率显示 0%，说明驱动未正确路由到 CUDA。重新安装 NVIDIA CUDA Toolkit 并重启 Ollama。' },
-            { type: 'keyPoint', text: 'RTX 4070 Ti 速度参考（近似值，并非 PromptQuorum 实测）：Llama 3.1 8B Q4_K_M = 85-95 tok/sec。Qwen3 8B Q8_0 = 90-95 tok/sec。这些假设 --n-gpu-layers 99 和 --ctx-size 2048。' },
+            { type: 'keyPoint', text: 'RTX 4070 Ti 速度参考（近似值，并非 PromptQuorum 实测）：Llama 3.1 8B Q4_K_M = 85-95 tok/sec。Qwen3 8B Q8_0 = 85 tok/sec。这些假设 --n-gpu-layers 99 和 --ctx-size 2048。' },
             { type: 'warning', text: '在 12 GB GPU 上将 --ctx-size 增加到 8192 以上，如果 KV 缓存耗尽剩余显存，会导致模型层卸载回 CPU。如果长对话时速度突然下降，请减小上下文大小或使用 --flash-attn。' },
           ],
         },
@@ -7529,17 +7507,17 @@ schema: {
           title: 'Mac硬件能运行本地LLM吗？',
           content: [
             '**Apple Silicon（M 系列）使用 CPU 和 GPU 共享的统一内存高效运行本地LLM。** 基础 M5 于 2025 年 10 月发布；M5 Pro 和 M5 Max 于 2026 年 3 月跟进。Apple 测得 M5 Pro/Max 相比 M4 世代的 LLM 提示处理（首 token 时间）快达 4 倍，尽管 token 生成的提升更为温和。',
-            '配备 128 GB 统一内存（高达 614 GB/s）的 M5 Max 可在笔记本或 Mac Studio 形态中舒适地运行 Q4_K_M 下的 70B 模型——大约 12-15 tok/sec。M5 Pro（高达 64 GB 统一内存，307 GB/s）处理 32B 模型并为 KV 缓存和多任务留有充裕余量。需要注意的是，M5 Max 即使在 2-bit 量化下也远远无法满足 GLM-5.3 的需求——这是一个 Apple 统一内存上限比原始速度更重要的领域。',
+            '配备 128 GB 统一内存（高达 614 GB/s）的 M5 Max 可在笔记本或 Mac Studio 形态中舒适地运行 Q4_K_M 下的 70B 模型——大约 9-11 tok/sec。M5 Pro（高达 64 GB 统一内存，307 GB/s）处理 32B 模型并为 KV 缓存和多任务留有充裕余量。需要注意的是，M5 Max 即使在 2-bit 量化下也远远无法满足 GLM-5.3 的需求——这是一个 Apple 统一内存上限比原始速度更重要的领域。',
             '**Apple 于 2026 年 8 月 25 日更新了 Mac mini 和 Mac Studio 阵容，自 2026 年 9 月 22 日起开始发货。** Mac mini 现在提供 M6（起售价 $899，配 16 GB，统一内存最高 32 GB，最高 170 GB/s）和 M5 Pro（起售价 $1,699，最高 64 GB，307 GB/s）配置。Mac Studio 升级为 M5 Max（起售价 $2,499，最高 128 GB）和 M5 Ultra（96 GB 起售价 $5,499，顶配可达 256 GB 或 512 GB——512 GB 版本自 2026 年 10 月 28 日起可下单，起售价 $22,299）。此前的 M4 Mac mini（起售价 $599）和 M4 Pro Mac mini（最高 $2,299，最多 64 GB），以及此前的 Mac Studio M4 Max / M3 Ultra，现在已是上一代产品。',
-            '我们核实到的首个 M5 Ultra 独立测试结果（BGR，2026 年 9 月 21 日；256 GB 型号，LM Studio 中 4-bit 的 Qwen 3.8 27B）约为 55 tok/s，而 M3 Ultra 约为 40 tok/s；M6 目前没有找到独立的推理数据，Apple 自己也未公布经第三方验证的数据。首次出现的情况是：单台 Mac 理论上可以在统一内存中容纳 GLM-5.3（~750B MoE，2-bit 下远超 128 GB）：顶配的 512 GB Mac Studio M5 Ultra 大幅超出这一需求。在真实基准测试出现之前，对于 GLM-5.3 级别的模型，4× RTX 3090/4090 主机仍是文档更完善的本地方案。',
+            '我们核实到的首个 M5 Ultra 独立测试结果（BGR，2026 年 9 月 21 日；256 GB 型号，LM Studio 中 4-bit 的 Qwen 3.8 27B）约为 55 tok/s，而 M3 Ultra 约为 40 tok/s；M6 目前没有找到独立的推理数据，Apple 自己也未公布经第三方验证的数据。单台 Mac 理论上可以在统一内存中容纳 GLM-5.3（~750B MoE，2-bit 下远超 128 GB）：顶配的 512 GB Mac Studio M5 Ultra 大幅超出这一需求。在真实基准测试出现之前，对于 GLM-5.3 级别的模型，4× RTX 3090/4090 主机仍是文档更完善的本地方案。',
             '**在 8 GB 内存的 MacBook 上，坚持使用 3-4B 模型。** 由于统一内存在操作系统和模型之间共享，8 GB 实际上能容纳通过 Ollama 或 llama.cpp（两者都自动使用 Metal GPU 后端）运行 Q4_K_M 的 Phi-4 Mini 3.8B、Llama 3.2 3B 或 Gemma 3 4B。macOS 至少需要 8 GB，因此即使这些模型也几乎没有余量；7B 模型无法装入 8 GB，且在负载下会交换。16 GB（扣除 macOS 后约剩 8 GB）是 Mac 上 7-8B 模型的实用最低配置。',
           ],
           rows: [
             { 'Mac': 'M-series 8 GB (Air / base)', 'GPU内存': '8 GB 统一', '最适合': '3-4B 模型 (Phi-4 Mini, Gemma 3 4B)', '局限': '7B 无法装入；macOS 本身需要 8 GB' },
             { 'Mac': 'M3 Pro MacBook Pro 16"', 'GPU内存': '18 GB 统一', '最适合': '7-8B 模型（快速）', '局限': '可缓慢运行 14B' },
             { 'Mac': 'Mac mini M6（起售价 $899）', 'GPU内存': '16–32 GB 统一, 最高 170 GB/s', '最适合': '7-8B 模型（16 GB），14B（32 GB）', '局限': '没有 32B+ 的余量' },
-            { 'Mac': 'M5 Pro（MacBook Pro / Mac mini，起售价 $1,699）', 'GPU内存': '64 GB 统一, 307 GB/s', '最适合': '舒适运行 32B 模型', '局限': 'Llama 4 Scout（Q4 约 55 GB）余量很少' },
-            { 'Mac': 'M5 Max（MacBook Pro / Studio，起售价 $2,499）', 'GPU内存': '128 GB 统一, 高达 614 GB/s', '最适合': 'Q4_K_M 下的 70B 模型', '局限': '70B 上 ~12-15 tok/sec' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'GPU内存': '64 GB 统一, 307 GB/s', '最适合': '舒适运行 32B 模型', '局限': 'Llama 4 Scout（Q4 约 55 GB）余量很少' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'GPU内存': '128 GB 统一, 高达 614 GB/s', '最适合': 'Q4_K_M 下的 70B 模型', '局限': '70B 上 ~9-11 tok/sec' },
             { 'Mac': 'Mac Studio M5 Ultra（起售价 $5,499）', 'GPU内存': '96-512 GB 统一', '最适合': '70B+ 及大型 MoE 模型', '局限': '512GB 起售价 $22,299（10月28日起可下单）' },
           ],
           columns: ['Mac', 'GPU内存', '最适合', '局限'],
@@ -7552,8 +7530,8 @@ schema: {
           ],
           items: [
             '**消费级（RTX 5090）**：~$2,000 MSRP（街价 ~$4,500–4,700），32 GB 显存，为单用户负载设计；在 24/7 持续负载下可能需要额外散热（请查阅厂商规格）。',
-            '**服务器级（RTX 6000 Ada）**：~$7,000，48 GB 显存，专为 24/7 使用设计，更好的散热，纠错。',
-            '**推荐**：从 RTX 5090 起步。如果为多用户 24/7 运行 70B 模型，升级到双 A100 或 RTX 6000 Ada。',
+            '**服务器级，上一代（RTX 6000 Ada）**：~$7,000，48 GB 显存，专为 24/7 使用设计，更好的散热，纠错。其继任型号RTX PRO 6000 Blackwell配备96 GB。',
+            '**推荐**：从 RTX 5090 起步。如果为多用户 24/7 运行 70B 模型，升级到双 A100 或 RTX PRO 6000 Blackwell。',
           ],
         },
         dgxSpark: {
@@ -7569,7 +7547,7 @@ schema: {
           title: 'NVIDIA DGX Spark：128 GB桌面AI计算机',
           content: [
             '**NVIDIA DGX Spark（自2026年10月2日起为 $6,950，高于其 $3,999 的发布价）是一台紧凑的 128 GB 桌面 AI 计算机，可将 Llama 3.3 70B 在 Q8_0 下完整保存在统一内存中。** 配备 128 GB 的 Apple Mac Studio / MacBook Pro 和 AMD Strix Halo 128 GB 系统也能做到，因此它并非独一无二——但它搭载 NVIDIA 的 CUDA 软件栈。',
-            '基于 GB10 Grace Blackwell Superchip 构建，DGX Spark 于 2025 年 10 月发布，配备 128 GB LPDDR5x 统一内存。注意：其真实内存带宽约为 273 GB/s，因此稠密 70B 的 token 生成很慢——[LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) 的独立评测报告称，Llama 3.1 70B（FP8，SGLang）解码约 3 tok/sec。标称的 FP4 计算数字并不转化为快速的单流解码。DGX Spark 最适合大型混合专家模型（Llama 4 Scout/Maverick、Kimi K2），其中每个 token 仅激活一小部分参数——但其 128 GB 上限并非无限：GLM-5.3（~750B 总参数）即使在 2-bit 量化下也需要远超 128 GB，单台 DGX Spark 无法容纳。',
+            '基于 GB10 Grace Blackwell Superchip 构建，DGX Spark 于 2025 年 10 月发布，配备 128 GB LPDDR5x 统一内存。注意：其真实内存带宽约为 273 GB/s，因此稠密 70B 的 token 生成很慢——[LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/) 的独立评测报告称，Llama 3.1 70B（FP8，SGLang）解码约 3 tok/sec。标称的 FP4 计算数字并不转化为快速的单流解码。DGX Spark 最适合大型混合专家模型（Llama 4 Scout），其中每个 token 仅激活一小部分参数——但其 128 GB 上限并非无限：GLM-5.3（~750B 总参数）即使在 2-bit 量化下也需要远超 128 GB，单台 DGX Spark 无法容纳。',
           ],
           columns: ['规格', '数值'],
           rows: [
@@ -7597,14 +7575,14 @@ schema: {
             '**忽视电源和散热。** NVIDIA 标注 [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) 的板卡功耗为 450 W、所需系统功率为 850 W，[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 为 575 W 和 1,000 W。请查看显卡厂商推荐的电源功率并留出余量，同时保证良好的机箱风道。这不是电气安全建议。',
             '**以为旧 GPU 能用。** RTX 2080 比 RTX 4070 Ti 约慢 10 倍（近似值，并非 PromptQuorum 实测）。现代 GPU 架构显著优于前几代。',
             '**未在模型权重之上计入 KV 缓存显存：** Q4_K_M 下的 7B 模型权重为 4.7 GB——但加上 32K 上下文窗口，KV 缓存再增加约 4 GB，总计约 8.7 GB。在 8 GB 卡上这会导致 OOM 错误。始终根据上下文长度在模型大小上增加 25-100%。',
-            '**将硬件成本视为唯一成本：** 如果你买不起 16+ GB 内存或专用 GPU，对于低用量，云端 API 的成本可能更低（请查看提供商的当前价格）。完整权衡参见[本地LLM vs 云端：成本分析](/zh/local-llms/local-llm-limitations)。',
+            '**将硬件成本视为唯一成本：** 如果你买不起 16+ GB 内存或专用 GPU，对于低用量，云端 API 的成本可能更低（请查看提供商的当前价格）。完整权衡参见[本地LLM vs 云端：成本分析](/zh/local-llms/local-llms-vs-cloud-apis)。',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: '哪些区域合规规则适用于本地LLM硬件？',
           content: [
-            '**欧盟（GDPR + 欧盟AI法案）：** 在本地运行 LLM 将所有推理数据保留在你的基础设施内，有可能在推理环节本身避开 GDPR 第 44 条下的跨境数据传输问题。欧盟 AI 法案对独立高风险 AI 系统（附件 III）的义务原定于 2026 年 8 月 2 日起适用，但一项拟议中的"AI 数字综合法案"将把该日期推迟至 2027 年 12 月 2 日（嵌入受监管产品中的高风险 AI 推迟至 2028 年 8 月 2 日）；截至最近一次更新，其立法状态仍被报道为未定，因此请在引用任一日期前先到 EUR-Lex 查阅现行文本。AI 法案第 50 条的透明度义务仍按原计划适用。在本地运行推理可使数据保留在自有基础设施内，有助于满足数据驻留义务；部署是否合规仍取决于整体配置。',
+            '**欧盟（GDPR + 欧盟AI法案）：** 在本地运行 LLM 将所有推理数据保留在你的基础设施内，有可能在推理环节本身避开 GDPR 第 44 条下的跨境数据传输问题。欧盟 AI 法案对独立高风险 AI 系统（附件 III）的义务原定于 2026 年 8 月 2 日起适用；2026 年 7 月 27 日生效的 Digital Omnibus on AI 将该日期推迟到 2027 年 12 月 2 日（嵌入受监管产品的高风险 AI 为 2028 年 8 月 2 日）。AI 法案第 50 条的透明度义务仍按原计划适用。在本地运行推理可使数据保留在自有基础设施内，有助于满足数据驻留义务；部署是否合规仍取决于整体配置。',
             '**日本（APPI）：** 日本 2022 年的 APPI 修订收紧了违规通知和跨境传输规则，但未施加 AI 特定的数据最小化要求（它依赖一般的目的限制义务）。与 AI 更相关的是日本 2025 年的 APPI 改革方案及其首部 AI 法律——AI 促进法（自 2025 年 6 月起生效），这是一个以创新为先、无处罚的框架。本地 LLM 硬件将个人数据保留在你的基础设施内，用于文档处理和客户支持自动化。',
             '**中国：** 中国国家互联网信息办公室（CAC）的《生成式人工智能服务管理暂行办法》（2023 年 8 月生效）要求具有舆论影响力的提供者完成 CAC 安全评估和算法备案。自 2025 年 9 月 1 日起，根据 CAC 标识办法和国家标准 GB 45438-2025，中国还强制要求对 AI 生成内容进行标识。使用开放权重模型在本地硬件上运行，在内部企业使用场景中可能降低对 API 提供方的依赖；部署是否合规仍取决于整体配置。本节为一般性概述，不构成法律建议；具体部署请交由具备资质的专业人士审核。',
           ],
@@ -7615,27 +7593,27 @@ schema: {
           faqs: [
             { q: '我能在笔记本上运行 70B 模型吗？', a: '只能通过重度量化（Q2，2 位）和 CPU 回退。不切实际。笔记本适合 7B 模型。运行 70B 请使用合计约 48 GB 显存的台式机（例如两张 24 GB 显卡），或 128 GB 统一内存系统。' },
             { q: 'RTX 4090 对个人使用是过剩吗？', a: '如果你运行 27–32B 模型或同时运行多个较小模型，就不算过度。单张 24 GB 显卡装不下 Q4_K_M 的 70B 模型。仅用于 7B 聊天，RTX 4070 Ti 就足够。如果你想要灵活性，RTX 4090 是一个能力很强的选择，请留意库存和二手价格（二手成交 $2,575–3,010，InsiderLLM 追踪，来源更新于 2026-10-15）。' },
-            { q: '我应该买 RTX 5090 还是等 RTX 6090？', a: 'RTX 5090 已上市（2026 年初）。RTX 6000 Ada 服务器 GPU 也很稳健。除非你有无限预算，RTX 5090 或二手 RTX 4090 都是不错的选择。' },
+            { q: '我应该买 RTX 5090 还是等 RTX 6090？', a: 'RTX 5090是Nvidia目前的消费级旗舰：新品零售价约$4,500–4,700，建议零售价$1,999（InsiderLLM，2026年11月27日更新）。Nvidia尚未发布RTX 6090，请按当前需要的模型购买。二手RTX 3090（$1,500–1,725）是成本更低的24 GB选择。' },
             { q: '量化如何影响质量？', a: '这是社区的粗略经验法则（并非 PromptQuorum 的实测，且因模型和任务而异）：Q8 相比 FP16 质量损失很小，Q4_K_M 通常也能保留大部分质量。在许多日常任务中，Q4 与 FP16 的差距较小。各模型的具体数值请参见 llama.cpp 仓库中的困惑度表。' },
             { q: '我以后能升级 GPU 吗？', a: '能。现在从 RTX 4070 Ti 起步，如有需要 2 年后升级到 RTX 5090。GPU 是最易更换的组件。' },
             { q: '在本地运行 7B 模型需要多少内存？', a: '8 GB 内存是 7B 模型的绝对最低。16 GB 推荐用于与浏览器和操作系统一起的舒适使用。32 GB 为更大的上下文窗口和多任务提供余量。' },
-            { q: '我能在 Apple Silicon（M1/M2/M3/M4/M5）上运行本地LLM吗？', a: '能。Apple Silicon 使用 CPU 和 GPU 共享的统一内存。M5 Pro（64 GB，307 GB/s）能很好地运行 32B 模型。M5 Max（128 GB，高达 614 GB/s）以大约 12-15 tok/sec 运行 Q4_K_M 下的 70B。在 8 GB Mac 上，坚持使用 3-4B 模型。' },
+            { q: '我能在 Apple Silicon（M1/M2/M3/M4/M5）上运行本地LLM吗？', a: '能。Apple Silicon 使用 CPU 和 GPU 共享的统一内存。M5 Pro（64 GB，307 GB/s）能很好地运行 32B 模型。M5 Max（128 GB，高达 614 GB/s）以大约 9-11 tok/sec 运行 Q4_K_M 下的 70B。在 8 GB Mac 上，坚持使用 3-4B 模型。' },
             { q: '配 M3 和 8 GB 内存的 MacBook 最佳 llama.cpp 模型是什么？', a: '在配 8 GB 内存的 MacBook M3 上，运行 Q4_K_M 下的 3-4B 模型：Phi-4 Mini 3.8B、Llama 3.2 3B 或 Gemma 3 4B。使用 Ollama 或 llama.cpp——两者都自动使用 Metal GPU 后端。7B 模型处于临界且在负载下会交换；将上下文保持在 4096 token 以下。在 Mac 上使用 7-8B，16 GB 统一内存（扣除 macOS 后约剩 8 GB）是实际最低。' },
             { q: '无 GPU 时本地LLM最佳的 CPU 是什么？', a: '高核心数且大 L3 缓存的 CPU：AMD Ryzen 9 7950X 或 Intel Core i9-14900K。7B 模型预期 5-15 tokens/sec。CPU 推理比 GPU 慢 5-10 倍。' },
             { q: '存储速度会影响本地LLM性能吗？', a: '会，在模型加载时。NVMe SSD（3-7 GB/s）在 2-5 秒内加载 7B 模型，而 HDD 需 20-60 秒。加载后的推理速度不受存储影响。' },
             { q: '我能用多个 GPU 运行更大的模型吗？', a: '能，通过张量并行。两张 RTX 5090（各 32 GB）提供 64 GB 显存，足以运行 Q4_K_M 下的 70B 模型。Ollama 和 llama.cpp 通过跨卡拆分 --n-gpu-layers 支持多 GPU。 如果您更倾向于单张显卡，配备 64 GB VRAM 的 GPU 同样可以容纳 Q4_K_M 或 Q5 量化的 70B 模型，并为 KV cache 留出余量；请先比较显存带宽和软件支持。本指南的 70B 部分链接到一份由厂商推荐的清单，并附有我们的披露声明。' },
-            { q: '2026 年 16 GB 显存最佳本地LLM是什么？', a: 'Mistral Small 3.1 24B Q4_K_M（13 GB，55 tok/sec）是 RTX 5080 / RTX 5070 Ti / RTX 4090 笔记本的有力之选。对于智能体编程：Devstral Small 24B Q4_K_M（16 GB，45 tok/sec）。对于推理：DeepSeek-R1 14B（15 GB，40 tok/sec）。更新的 Mistral Small 4（2026 年 3 月）是单一模型后继者。Llama 3.3 70B 无法装入——它在 Q4_K_M 下需要约 40 GB。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
-            { q: '单张 RTX 4090 能以良好质量运行 70B 模型吗？', a: '不能——在 Q4_K_M 质量下不行。Llama 3.3 70B 在 Q4_K_M 下需要约 39 GB 显存。RTX 4090 有 24 GB。你可以在 Q2_K（~24 GB）下运行它，但质量明显下降。更好的选择：Qwen 3.6 27B Q4_K_M（~16 GB，77.2% SWE-bench Verified（开发方报告值），出色的稠密编程）或 DeepSeek-R1 32B Q4_K_M（~19 GB，推理出色）。' },
+            { q: '2026 年 16 GB 显存最佳本地LLM是什么？', a: 'Mistral Small 3.1 24B Q4_K_M（13 GB，55 tok/sec）是 RTX 5080 / RTX 5070 Ti / RTX 4090 笔记本的有力之选。对于智能体编程：Devstral Small 2 (24B) Q4_K_M（16 GB，45 tok/sec）。对于推理：DeepSeek-R1 14B（15 GB，40 tok/sec）。更新的 Mistral Small 4（2026 年 3 月）是单一模型后继者。Llama 3.3 70B 无法装入——它在 Q4_K_M 下需要约 40 GB。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
+            { q: '单张 RTX 4090 能以良好质量运行 70B 模型吗？', a: '不能——在 Q4_K_M 质量下不行。Llama 3.3 70B 在 Q4_K_M 下需要约 39 GB 显存。RTX 4090 有 24 GB。你可以在 Q2_K（~26 GB）下运行它，但质量明显下降。更好的选择：Qwen 3.6 27B Q4_K_M（~16 GB，77.2% SWE-bench Verified（开发方报告值），出色的稠密编程）或 DeepSeek-R1 32B Q4_K_M（~19 GB，推理出色）。' },
             { q: '无 GPU 时 16 GB 系统内存最佳本地LLM是什么？', a: 'Phi-4 Mini 3.8B Q4_K_M（2.5 GB 内存，在 Ryzen 9 7950X 上 ~25 tok/sec）是 16 GB 系统内存上纯CPU推理的合适选择之一。Gemma 2 2B Q8 最快，约 28 tok/sec。Llama 3.1 8B Q4_K_M（4.9 GB）也能装入，但以约 12 tok/sec 运行——交互使用较慢。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
             { q: '7B模型在Q4量化下的内存经验法则是什么？', a: 'Q4_K_M 量化下的 7B 模型大约需要 4-5 GB 显存（纯CPU推理则为系统内存）——在4位精度下大约每十亿参数 0.6 GB。这个规律呈线性扩展：14B 模型需要约 9 GB，32B 模型需要约 19 GB，70B 模型需要约 40 GB，均以 Q4_K_M 计算。' },
             { q: '运行 GLM-5.3 本地需要什么硬件？', a: 'GLM-5.3（Z.ai；以下为外界报道的数据，未经 PromptQuorum 核实）是一个 ~750B 参数的 MoE 模型。即使是最激进的 2-bit 动态 GGUF 也需要远超 128 GB 的显存/内存总和——对单张 RTX 5090（32 GB）、128 GB 的 DGX Spark 或 128 GB 的 Mac Studio 而言都太大。现实的本地方案是 4× RTX 3090/4090 配 192 GB+ 系统内存的主机，或 512 GB 的 Mac Studio（M5 Ultra），两者都依赖 CPU/GPU 混合卸载，速度较慢，且未经 PromptQuorum 核实。对大多数用户而言，GLM-5.3 实际上只能靠云端运行。' },
             { q: '除显存外更多内存对本地LLM有帮助吗？', a: '系统内存支持操作系统和多任务，但不会增加超出 GPU 显存的模型容量（对于 GPU 加速推理）。有 GPU 时，16 GB 系统内存就足够。无 GPU 时，32+ GB 内存有帮助，但推理速度会比基于 GPU 的慢 5-10 倍。' },
-            { q: '你能在 RTX 5080 vs Mac Mini M4 Pro 上运行 30B 参数模型吗？', a: 'RTX 5080（16 GB 显存）：30B 在 Q4_K_M 下约需 19 GB，无法完整装入，需要部分卸载到 CPU（明显更慢）或使用更低的量化；24B 模型（Q4_K_M 下约 14 GB）可装入，速度约 80-120 tokens/sec。Mac Mini M4 Pro（48 GB 统一）：30B 在 Q4_K_M（约 19 GB）下可装入扣除 macOS 后剩余的约 40 GB，以 20-30 tokens/sec 运行；Q8（28 GB）也能装入，但为上下文留下的余量很小。RTX 5080 快 4-6 倍但便携性较差；Mac 节能但更慢。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
-            { q: '2026 年运行本地编程LLM的硬件要求是什么？', a: '要获得良好的编程性能：使用 RTX 4080 或 RTX 5080 等 16 GB 显卡，以 Q4_K_M 运行 Devstral Small 24B 或 Mistral Small 3.1 24B（勉强装下，上下文余量很少）。最低：RTX 4070 Ti（12 GB）配 Qwen3 14B Q4_K_M；24B 模型装不进 12 GB。32B 级模型需要 24 GB。CPU：8+ 核。内存：16 GB 系统内存。500 GB SSD。' },
-            { q: '2026 年 RTX 3060 12GB 对本地LLM还值得吗？', a: 'RTX 3060（12 GB）已过时（2021 架构）。它在 Q4 下处理 7B-13B 模型，但产出 40-60 tokens/sec。全新 RTX 5070 或 RTX 5060 Ti 16 GB（Amazon US 起价 $679，Wccftech，2026-01-27）快 2-3 倍。RTX 3060 仅在多卡配置中作为辅助 GPU 时才值得保留。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
+            { q: '你能在 RTX 5080 vs Mac mini M5 Pro 上运行 30B 参数模型吗？', a: 'RTX 5080（16 GB 显存）：30B 在 Q4_K_M 下约需 19 GB，无法完整装入，需要部分卸载到 CPU（明显更慢）或使用更低的量化；24B 模型（Q4_K_M 下约 14 GB）可装入，速度约 80-120 tokens/sec。Mac mini M5 Pro（48 GB 统一）：30B 在 Q4_K_M（约 19 GB）下可装入扣除 macOS 后剩余的约 40 GB，以 20-30 tokens/sec 运行；Q8（28 GB）也能装入，但为上下文留下的余量很小。RTX 5080 快 4-6 倍但便携性较差；Mac 节能但更慢。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
+            { q: '2026 年运行本地编程LLM的硬件要求是什么？', a: '要获得良好的编程性能：使用 RTX 4080 或 RTX 5080 等 16 GB 显卡，以 Q4_K_M 运行 Devstral Small 2 (24B) 或 Mistral Small 3.1 24B（勉强装下，上下文余量很少）。最低：RTX 4070 Ti（12 GB）配 Qwen3 14B Q4_K_M；24B 模型装不进 12 GB。32B 级模型需要 24 GB。CPU：8+ 核。内存：16 GB 系统内存。500 GB SSD。' },
+            { q: '2026 年 RTX 3060 12GB 对本地LLM还值得吗？', a: 'RTX 3060（12 GB）已过时（2021 架构）。它在 Q4 下处理 7B-13B 模型，但产出 50–70 tokens/sec。全新 RTX 5070 或 RTX 5060 Ti 16 GB（起价 ~$840，GPU选购指南，2026-12-11）快 2-3 倍。RTX 3060 仅在多卡配置中作为辅助 GPU 时才值得保留。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
             { q: '7B、14B 和 32B 模型需要多少显存？', a: '7-8B 模型：Q4_K_M 下约 4.7-5 GB，Q5_K_M 下 5.7 GB，FP16 下 16 GB。14B 模型：Q4_K_M 下约 9 GB，FP16 下约 28 GB。30-32B 模型：Q4_K_M 下约 19 GB，Q5_K_M 下 22 GB，FP16 下 64 GB。KV 缓存需要在权重之外按上下文长度额外预留 25-100%。Q4_K_M 是大多数硬件推荐的量化级别。' },
             { q: '2026 年企业级LLM部署的最佳 GPU 配置是什么？', a: '对于企业：2× RTX 5090（合计 64 GB 显存）用于冗余和负载分配，或 A100（80 GB）用于多租户系统。RTX 5090 的 MSRP 为 $1,999（街价 ~$4,500–4,700）；A100 为 $10,000+。基于 Docker 的编排（vLLM、Ollama Serve）支持多模型服务和并发用户处理。' },
-            { q: 'RTX 4070 笔记本支持 LLM 量化吗？', a: '支持。RTX 4070 笔记本（8 GB 显存）支持 7-13B 模型的 Q4 和 Q5 量化，通常约为 50-70 tokens/sec（近似值，并非 PromptQuorum 实测）。配 RTX 4090 移动 GPU（16 GB）的高端笔记本可处理高至 24B 的模型。量化对笔记本推理至关重要——没有它，8 GB 显存只能装入 3-7B 模型。' },
+            { q: 'RTX 4070 笔记本支持 LLM 量化吗？', a: '支持。RTX 4070 笔记本（8 GB 显存）支持 7-13B 模型的 Q4 和 Q5 量化，通常约为 50-70 tokens/sec（近似值，并非 PromptQuorum 实测）。配 RTX 4090 移动 GPU（16 GB）的高端笔记本可处理高至 24B 的模型。量化对笔记本推理至关重要——没有它，8 GB 显存只能装入 ~3B 模型。' },
             { q: 'RTX 4060（8 GB）搭配 16 GB 系统内存能运行哪些本地 LLM？', a: 'RTX 4060 这类 8 GB 显卡可运行 7-8B 及更小的模型：Llama 3.1 8B（Q4_K_M，4.7 GB，约 70 tok/sec）和 Qwen3 8B（约 5 GB）能留出余量，Phi-4 Mini 3.8B（2.3 GB）和 Gemma 3 4B（约 3 GB）更轻更快。请避开 13B 及以上的模型。上下文要保持较短：32K 上下文会给 Llama 3.1 8B 额外增加约 4 GB 的 KV 缓存，在 8 GB 显存上可能导致内存不足错误。配备 16 GB 系统内存时由 GPU 完成计算，内存只需满足操作系统和可能的 CPU 回退即可。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。' },
             { q: '要完全离线运行本地 LLM，AI PC 应具备哪些配置？', a: '依次考虑显存、系统内存、CPU 核心——因为它们按这个顺序成为瓶颈。16GB 显存的显卡能覆盖大多数人真正想用的模型；到了 24GB，32B 级别的模型就不再需要别扭的折中。系统内存排第二，对于还要兼顾其他工作的 AI PC，32GB 是合理的下限。CPU 核心对推理影响最小，但决定模型加载的速度。能否完全离线运行是软件问题而非硬件问题：权重文件存放在磁盘后，Ollama 和 LM Studio 通常都可以在断网状态下运行（下载模型和检查更新仍需联网，具体设置因版本而异），因此这套配置回答提示词时应当不需要联网。上面的表格给出了各模型规模的具体系统要求。' },
           ],
@@ -7650,11 +7628,11 @@ schema: {
             '[AMD Ryzen AI Max+ 迷你PC（2026）](/zh/local-llms/best-amd-mini-pc-local-llm) -- 紧凑系统：64–128GB 统一内存，50 TOPS NPU，用于 30–70B 模型。',
             '[LLM量化详解](/zh/local-llms/llm-quantization-explained) -- Q4_K_M vs Q8_0 显存表和质量权衡',
             '[如何在消费级硬件上运行 70B 模型](/zh/local-llms/70b-models-consumer-hardware) -- 层卸载、双 GPU 配置和性能预期',
-            '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) -- 各规模档位排名最高的模型，附 MMLU 和 HumanEval 基准',
+            '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) -- 各规模档位排名最高的模型',
             '[如何安装 Ollama](/zh/local-llms/how-to-install-ollama) -- 用任意 GPU 档位的推荐运行器在 5 分钟内配置好你的硬件',
             '[笔记本上的本地LLM](/zh/local-llms/local-llm-on-laptop) -- 笔记本推理 vs 台式机配置的散热管理和内存提示',
             '[小型本地LLM模型](/zh/local-llms/small-local-llm-models) -- 用于 4-8 GB 显存机器、仍能产生有用输出的 4B 以下模型',
-            '[2026年最佳编程本地LLM](/zh/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek 基准对比',
+            '[2026年最佳编程本地LLM](/zh/local-llms/best-local-llms-for-coding) — 哪种硬件适合运行哪个编程模型',
             '[本地LLM的提示工程](/zh/local-llms/prompt-engineering-for-local-models) -- 针对本地模型约束优化提示',
             '[思维链提示](/zh/prompt-engineering/chain-of-thought-prompting) -- 提升 DeepSeek-R1 和 Qwen3 的推理质量',
             '[本地LLM的Apple Silicon：完整指南](/zh/local-llms/apple-silicon-local-llm-guide) -- M1 到 M5 Max：统一内存、Metal GPU，以及按芯片档位的框架选择。',
@@ -7689,7 +7667,6 @@ schema: {
             'Tom’s Hardware. (2026). GPU 价格追踪. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- 各显卡当前美国价格与 MSRP 对比；本指南中的价格为典型街价，请以最新报价为准。',
             'InsiderLLM. (来源更新于 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- RTX 3090、RTX 4090、RTX 5080 和 RTX 5090 的挂牌价与二手成交价区间及 MSRP 对比；追踪数据，不是报价或要约。 二手 RTX 3090 数据：[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)，美国成交价，2026 年 11 月 13–23 日。',
             'llama.cpp contributors. CUDA 排行榜，7B Q4_0 token 生成. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- RTX 4090（186.2）、RTX 5090（290.0）和 RTX 5070 Ti（176.9 tok/s）数值所用的开发者报告生成速度；并非 PromptQuorum 实测。',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16 GB 在 Amazon US 起价 $679。',
             'Qwen Team. (2026). "Qwen3.6-27B" 模型卡. [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Qwen3.6 27B 在 SWE-bench Verified 上 77.2% 得分的出处；该数值由开发方报告，并非 PromptQuorum 实测。',
           ],
         },
@@ -7697,7 +7674,7 @@ schema: {
 schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': '本地LLM硬件：GPU vs 迷你PC vs Mac 对比',
+        'headline': '本地LLM硬件：GPU vs Mac 对比',
         'description': '从 8 GB 到 70B 模型的本地 LLM 显存与系统要求、按预算划分的 GPU 和 Mac 推荐，以及 RTX 50 系列当前街价。',
         'url': 'https://www.promptquorum.com/zh/local-llms/local-llm-hardware-guide',
         'inLanguage': 'zh',
@@ -7726,7 +7703,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': '计算显存需求', 'text': '使用公式：VRAM (GB) = (Model Size × Quantization Bits) ÷ 8。示例：4 比特的 70B 模型 = (70 × 4) ÷ 8 = 35 GB；Q4_K_M 平均约 4.6 比特/权重，因此请按约 40 GB 规划。' },
           { '@type': 'HowToStep', 'position': 2, 'name': '选择 GPU 档位', 'text': '将显存需求与 GPU 匹配：8 GB（RTX 4060）、12 GB（RTX 5070）、16 GB（RTX 5080）、24 GB（RTX 4090 或 RTX 3090）、48 GB 以上（服务器 GPU 或两张 24 GB 显卡）。' },
-          { '@type': 'HowToStep', 'position': 3, 'name': '规划存储', 'text': '每个 7B 模型预算 4-5 GB。对于 10 个模型，需要 1 TB SSD。' },
+          { '@type': 'HowToStep', 'position': 3, 'name': '规划存储', 'text': '每个 7B 模型预算 4-5 GB。10 个及以上模型请准备 2 TB SSD。' },
           { '@type': 'HowToStep', 'position': 4, 'name': '计入 KV 缓存开销', 'text': '为 8K 上下文增加 25% 显存，为 32K 上下文增加 100%。Q4_K_M 下的 7B 模型（4.7 GB 权重）+ 32K 上下文（4 GB KV 缓存）= 总共 8.7 GB。' },
           { '@type': 'HowToStep', 'position': 5, 'name': '检查电源', 'text': '请在厂商规格页查看每张显卡推荐的电源功率并留出余量；RTX 4090、RTX 5090 等高端显卡需要大功率电源。' },
         ],
@@ -7756,7 +7733,7 @@ schema: {
             'name': '我应该买 RTX 5090 还是等 RTX 6090？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5090 已上市（2026 年初）。RTX 6000 Ada 服务器 GPU 也很稳健。除非你有无限预算，RTX 5090 或二手 RTX 4090 都是不错的选择。',
+              'text': 'RTX 5090是Nvidia目前的消费级旗舰：新品零售价约$4,500–4,700，建议零售价$1,999（InsiderLLM，2026年11月27日更新）。Nvidia尚未发布RTX 6090，请按当前需要的模型购买。二手RTX 3090（$1,500–1,725）是成本更低的24 GB选择。',
             },
           },
           {
@@ -7788,7 +7765,7 @@ schema: {
             'name': '我能在 Apple Silicon（M1/M2/M3/M4/M5）上运行本地LLM吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '能。Apple Silicon 使用 CPU 和 GPU 共享的统一内存。M5 Pro（64 GB，307 GB/s）能很好地运行 32B 模型。M5 Max（128 GB，高达 614 GB/s）以大约 12-15 tok/sec 运行 Q4_K_M 下的 70B。在 8 GB Mac 上，坚持使用 3-4B 模型。',
+              'text': '能。Apple Silicon 使用 CPU 和 GPU 共享的统一内存。M5 Pro（64 GB，307 GB/s）能很好地运行 32B 模型。M5 Max（128 GB，高达 614 GB/s）以大约 9-11 tok/sec 运行 Q4_K_M 下的 70B。在 8 GB Mac 上，坚持使用 3-4B 模型。',
             },
           },
           {
@@ -7828,7 +7805,7 @@ schema: {
             'name': '2026 年 16 GB 显存最佳本地LLM是什么？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M（13 GB，55 tok/sec）是 RTX 5080 / RTX 5070 Ti / RTX 4090 笔记本的有力之选。对于智能体编程：Devstral Small 24B Q4_K_M（16 GB，45 tok/sec）。对于推理：DeepSeek-R1 14B（15 GB，40 tok/sec）。更新的 Mistral Small 4（2026 年 3 月）是单一模型后继者。Llama 3.3 70B 无法装入——它在 Q4_K_M 下需要约 40 GB。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。',
+              'text': 'Mistral Small 3.1 24B Q4_K_M（13 GB，55 tok/sec）是 RTX 5080 / RTX 5070 Ti / RTX 4090 笔记本的有力之选。对于智能体编程：Devstral Small 2 (24B) Q4_K_M（16 GB，45 tok/sec）。对于推理：DeepSeek-R1 14B（15 GB，40 tok/sec）。更新的 Mistral Small 4（2026 年 3 月）是单一模型后继者。Llama 3.3 70B 无法装入——它在 Q4_K_M 下需要约 40 GB。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。',
             },
           },
           {
@@ -7836,7 +7813,7 @@ schema: {
             'name': '单张 RTX 4090 能以良好质量运行 70B 模型吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '不能——在 Q4_K_M 质量下不行。Llama 3.3 70B 在 Q4_K_M 下需要约 39 GB 显存。RTX 4090 有 24 GB。你可以在 Q2_K（~24 GB）下运行它，但质量明显下降。更好的选择：Qwen 3.6 27B Q4_K_M（~16 GB，77.2% SWE-bench Verified（开发方报告值），出色的稠密编程）或 DeepSeek-R1 32B Q4_K_M（~19 GB，推理出色）。',
+              'text': '不能——在 Q4_K_M 质量下不行。Llama 3.3 70B 在 Q4_K_M 下需要约 39 GB 显存。RTX 4090 有 24 GB。你可以在 Q2_K（~26 GB）下运行它，但质量明显下降。更好的选择：Qwen 3.6 27B Q4_K_M（~16 GB，77.2% SWE-bench Verified（开发方报告值），出色的稠密编程）或 DeepSeek-R1 32B Q4_K_M（~19 GB，推理出色）。',
             },
           },
           {
@@ -7873,10 +7850,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': '你能在 RTX 5080 vs Mac Mini M4 Pro 上运行 30B 参数模型吗？',
+            'name': '你能在 RTX 5080 vs Mac mini M5 Pro 上运行 30B 参数模型吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080（16 GB 显存）：30B 在 Q4_K_M 下约需 19 GB，无法完整装入，需要部分卸载到 CPU（明显更慢）或使用更低的量化；24B 模型（Q4_K_M 下约 14 GB）可装入，速度约 80-120 tokens/sec。Mac Mini M4 Pro（48 GB 统一）：30B 在 Q4_K_M（约 19 GB）下可装入扣除 macOS 后剩余的约 40 GB，以 20-30 tokens/sec 运行；Q8（28 GB）也能装入，但为上下文留下的余量很小。RTX 5080 快 4-6 倍但便携性较差；Mac 节能但更慢。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。',
+              'text': 'RTX 5080（16 GB 显存）：30B 在 Q4_K_M 下约需 19 GB，无法完整装入，需要部分卸载到 CPU（明显更慢）或使用更低的量化；24B 模型（Q4_K_M 下约 14 GB）可装入，速度约 80-120 tokens/sec。Mac mini M5 Pro（48 GB 统一）：30B 在 Q4_K_M（约 19 GB）下可装入扣除 macOS 后剩余的约 40 GB，以 20-30 tokens/sec 运行；Q8（28 GB）也能装入，但为上下文留下的余量很小。RTX 5080 快 4-6 倍但便携性较差；Mac 节能但更慢。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。',
             },
           },
           {
@@ -7884,7 +7861,7 @@ schema: {
             'name': '2026 年运行本地编程LLM的硬件要求是什么？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '要获得良好的编程性能：使用 RTX 4080 或 RTX 5080 等 16 GB 显卡，以 Q4_K_M 运行 Devstral Small 24B 或 Mistral Small 3.1 24B（勉强装下，上下文余量很少）。最低：RTX 4070 Ti（12 GB）配 Qwen3 14B Q4_K_M；24B 模型装不进 12 GB。32B 级模型需要 24 GB。CPU：8+ 核。内存：16 GB 系统内存。500 GB SSD。',
+              'text': '要获得良好的编程性能：使用 RTX 4080 或 RTX 5080 等 16 GB 显卡，以 Q4_K_M 运行 Devstral Small 2 (24B) 或 Mistral Small 3.1 24B（勉强装下，上下文余量很少）。最低：RTX 4070 Ti（12 GB）配 Qwen3 14B Q4_K_M；24B 模型装不进 12 GB。32B 级模型需要 24 GB。CPU：8+ 核。内存：16 GB 系统内存。500 GB SSD。',
             },
           },
           {
@@ -7892,7 +7869,7 @@ schema: {
             'name': '2026 年 RTX 3060 12GB 对本地LLM还值得吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 3060（12 GB）已过时（2021 架构）。它在 Q4 下处理 7B-13B 模型，但产出 40-60 tokens/sec。全新 RTX 5070 或 RTX 5060 Ti 16 GB（Amazon US 起价 $679，Wccftech，2026-01-27）快 2-3 倍。RTX 3060 仅在多卡配置中作为辅助 GPU 时才值得保留。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。',
+              'text': 'RTX 3060（12 GB）已过时（2021 架构）。它在 Q4 下处理 7B-13B 模型，但产出 50–70 tokens/sec。全新 RTX 5070 或 RTX 5060 Ti 16 GB（起价 ~$840，GPU选购指南，2026-12-11）快 2-3 倍。RTX 3060 仅在多卡配置中作为辅助 GPU 时才值得保留。 速度为近似值，会因配置而异，并非 PromptQuorum 实测。',
             },
           },
           {
@@ -7916,7 +7893,7 @@ schema: {
             'name': 'RTX 4070 笔记本支持 LLM 量化吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '支持。RTX 4070 笔记本（8 GB 显存）支持 7-13B 模型的 Q4 和 Q5 量化，通常约为 50-70 tokens/sec（近似值，并非 PromptQuorum 实测）。配 RTX 4090 移动 GPU（16 GB）的高端笔记本可处理高至 24B 的模型。量化对笔记本推理至关重要——没有它，8 GB 显存只能装入 3-7B 模型。',
+              'text': '支持。RTX 4070 笔记本（8 GB 显存）支持 7-13B 模型的 Q4 和 Q5 量化，通常约为 50-70 tokens/sec（近似值，并非 PromptQuorum 实测）。配 RTX 4090 移动 GPU（16 GB）的高端笔记本可处理高至 24B 的模型。量化对笔记本推理至关重要——没有它，8 GB 显存只能装入 ~3B 模型。',
             },
           },
           {
@@ -7943,12 +7920,12 @@ schema: {
         'name': 'GPU Hardware Tiers for Local LLMs',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': '预算型 ($679+)', 'description': 'RTX 5060 Ti，16 GB 显存。以 ~60 tokens/sec 运行 7-13B 模型。' },
+          { '@type': 'ListItem', 'position': 1, 'name': '预算型 (~$840)', 'description': 'RTX 5060 Ti，16 GB 显存。以 ~60 tokens/sec 运行 7-13B 模型。' },
           { '@type': 'ListItem', 'position': 2, 'name': '主流型 (~$880)', 'description': 'RTX 5070，12 GB 显存。以 ~90 tokens/sec 运行 7-14B 模型。性价比较高。' },
           { '@type': 'ListItem', 'position': 3, 'name': '中端 (~$979)', 'description': 'RTX 5070 Ti，16 GB 显存。以 ~110 tokens/sec 运行 14-24B 模型。稳健性能。' },
           { '@type': 'ListItem', 'position': 4, 'name': '高端 (~$1,200–1,600)', 'description': 'RTX 5080，16 GB 显存。以 ~130 tokens/sec 运行 14-24B 模型。推荐。' },
-          { '@type': 'ListItem', 'position': 5, 'name': '顶级 (街价 ~$4,500–4,700)', 'description': 'RTX 5090，32 GB 显存。以轻度卸载运行 Q4_K_M 下的 70B。7B Q4_0 模型下 290.0 tok/s。持续恶化的内存短缺使价格远高于 $1,999 MSRP。' },
-          { '@type': 'ListItem', 'position': 6, 'name': '服务器 ($7,000+)', 'description': 'RTX 6000 Ada / A100，48-80 GB 显存。多用户，24/7 运行。企业级。' },
+          { '@type': 'ListItem', 'position': 5, 'name': '顶级 (街价 ~$4,500–4,700)', 'description': 'RTX 5090，32 GB 显存。以部分 CPU 卸载运行 Q4_K_M 下的 70B。7B Q4_0 模型下 290.0 tok/s。持续恶化的内存短缺使价格远高于 $1,999 MSRP。' },
+          { '@type': 'ListItem', 'position': 6, 'name': '服务器 ($7,000+)', 'description': 'RTX PRO 6000 Blackwell / A100，80-96 GB 显存。多用户，24/7 运行。企业级。' },
           { '@type': 'ListItem', 'position': 7, 'name': '桌面AI ($6,950)', 'description': 'NVIDIA DGX Spark，128 GB 统一内存。容纳大型 MoE 模型；由于 ~273 GB/s 带宽，稠密 70B 仅以 ~3 tokens/sec 运行。' },
         ],
       },
@@ -7961,8 +7938,6 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': '本地LLM硬件指南', 'item': 'https://www.promptquorum.com/zh/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: '下面的幻灯片涵盖：12/16/24 GB 的 GPU 显存档位、每档位最佳模型及其显存使用和大致速度数据、16 GB 内存上的纯CPU推理，以及 RTX 4070 Ti 的 llama.cpp 速度标志。下载 PDF 作为 2026 年本地LLM硬件指南参考卡。',
     },
   ko: {
     designSkin: 'hub',
@@ -7988,7 +7963,7 @@ schema: {
       lastFactChecked: '2026-11-22',
       dateModified: '2026-11-27',
       theme: 'Hardware & Performance',
-      title: '로컬 LLM 하드웨어: GPU vs 미니 PC vs Mac 비교',
+      title: '로컬 LLM 하드웨어: GPU vs Mac 비교',
       seoTitle: '로컬 LLM 컴퓨터 사양: VRAM별 모델 한계 총정리',
       intro: '로컬 LLM을 실행하려면 GPU의 VRAM을 실행하려는 모델에 맞게 설정해야 합니다. 기본 경험 법칙: 7B 모델은 Q4_K_M에서 약 4~5GB VRAM이 필요합니다(4비트 기준 파라미터 10억 개당 약 0.6GB). 7B 모델은 Q8에서 8~9GB VRAM이 필요하고, 14B 모델은 Q4_K_M에서 약 9GB, 대부분의 70B 모델은 약 40GB가 필요합니다. 이는 단일 RTX 4090(24GB)의 용량을 초과합니다. 이 가이드는 12GB, 16GB, 24GB VRAM 티어별 모델 권장 사항, 70B(그리고 훨씬 더 큰 GLM-5.3)를 로컬에서 실행하는 데 실제로 필요한 것, 16GB 시스템 RAM에서의 CPU 전용 추론, RTX 4070 Ti에서의 llama.cpp 속도 설정, 그리고 완전한 하드웨어 빌드 구성을 다룹니다.',
       metaDescription: '로컬 LLM의 한계는 VRAM입니다. 8GB는 7B, 12GB는 14B, 16GB는 24B, 24GB는 32B, 70B는 약 40GB가 필요합니다. 모델 크기별 표와 GPU별 한계를 정리했습니다.',
@@ -8016,7 +7991,7 @@ schema: {
       quickAnswerTop: {
         ko: {
           question: '2026년에 로컬 LLM을 실행하려면 어떤 하드웨어가 필요합니까?',
-          answer: '2026년에 로컬 LLM을 실행하려면 최소한 7B 모델에는 8GB VRAM GPU(NVIDIA RTX 5060 Ti(8GB 모델) 또는 Apple M2), 14B 모델에는 12GB, 24B 모델에는 16GB, 32B 모델에는 24GB, 70B 모델에는 40GB 이상이 필요합니다. 4비트 양자화 경험 법칙: VRAM(GB) ≈ 파라미터 수(십억 단위) × 0.6 — 7B 모델은 약 4~5GB면 됩니다. 통합 메모리 덕분에 GPU가 시스템 메모리 대부분을 사용할 수 있어, Apple Silicon(M3/M4/M5)은 많은 사용자에게 가성비가 좋은 선택지입니다. GLM-5.3(총 ~750B)와 같은 최신 오픈 가중치 MoE 모델은 예외입니다 — 공격적인 2비트 양자화에서도 128GB 초과가 필요하며, 단일 소비자용 GPU나 128GB DGX Spark로도 부족합니다.',
+          answer: '2026년에 로컬 LLM을 실행하려면 최소한 7B 모델에는 8GB VRAM GPU(NVIDIA RTX 5060 Ti(8GB 모델) 또는 16GB Apple Silicon Mac), 14B 모델에는 12GB, 24B 모델에는 16GB, 32B 모델에는 24GB, 70B 모델에는 40GB 이상이 필요합니다. 4비트 양자화 경험 법칙: VRAM(GB) ≈ 파라미터 수(십억 단위) × 0.6 — 7B 모델은 약 4~5GB면 됩니다. 통합 메모리 덕분에 GPU가 시스템 메모리 대부분을 사용할 수 있어, Apple Silicon(M3/M4/M5)은 많은 사용자에게 가성비가 좋은 선택지입니다. GLM-5.3(총 ~750B)와 같은 최신 오픈 가중치 MoE 모델은 예외입니다 — 공격적인 2비트 양자화에서도 128GB 초과가 필요하며, 단일 소비자용 GPU나 128GB DGX Spark로도 부족합니다.',
           bullets: [
             '7B 모델(Mistral, Phi-4 Mini): Q4_K_M에서 4~5GB VRAM(8GB 카드 권장) — RTX 5060 Ti(8GB 모델), RTX 4060, Mac M2',
             '14B 모델(Qwen3 14B): 12GB VRAM — RTX 5070, RTX 4070 Ti, Mac M3 Pro',
@@ -8067,14 +8042,14 @@ schema: {
             '**7B Q4 경험 법칙**: 7B 모델은 Q4_K_M 양자화에서 약 4~5GB VRAM(또는 CPU 추론 시 시스템 RAM)이 필요합니다 — 4비트 기준 파라미터 10억 개당 약 0.6GB입니다.',
             '**VRAM 계산**: VRAM (GB) ≈ 파라미터 수(십억 단위) × 가중치당 비트 수 ÷ 8. 예: 70B @ 4비트 = 70 × 4 ÷ 8 = 35GB. 실제 Q4_K_M 파일은 가중치당 평균 약 4.6비트이므로 ~40GB를 예상하십시오.',
             '**12GB VRAM(RTX 4070 Ti)**: 추천 모델: Llama 3.1 8B Q8(~9GB, 80 tok/sec). 또한: Qwen3 8B(~8GB, 최고 다국어 + 코딩). 참고: Llama 4 Scout(17B 활성 / 109B 총 MoE)는 Q4에서 ~55GB가 필요하며 12GB에서는 실행 불가.',
-            '**16GB VRAM(RTX 5080 / RTX 5070 Ti)**: 추천 모델: Mistral Small 3.1 24B Q4_K_M(~13GB, 55 tok/sec). 에이전트 코딩에는 Devstral Small 24B Q4_K_M도 가능. Mistral Small 4(2026년 3월)는 추론, 비전, 코딩을 하나로 합친 후속 모델입니다.',
+            '**16GB VRAM(RTX 5080 / RTX 5070 Ti)**: 추천 모델: Mistral Small 3.1 24B Q4_K_M(~13GB, 55 tok/sec). 에이전트 코딩에는 Devstral Small 2 (24B) Q4_K_M도 가능. Mistral Small 4(2026년 3월)는 추론, 비전, 코딩을 하나로 합친 후속 모델입니다.',
             '**24GB VRAM(RTX 4090 / RTX 3090)**: 대부분의 70B 모델은 Q4_K_M(~40GB)로 맞지 않습니다. 최적 선택: Qwen3.6 27B Q4_K_M(~16GB, SWE-bench Verified 77.2%(개발사 보고), 우수한 밀집 코딩 모델) 또는 DeepSeek-R1 32B Q4_K_M(~19GB, 60 tok/sec).',
-            '**CPU 전용(16GB 시스템 RAM)**: Llama 3.2 3B Q8(20 tok/sec) 또는 Phi-4 Mini Q4_K_M(25 tok/sec). RTX 4060 8GB 또는 RTX 5060 Ti 16GB([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)에 따르면 Amazon US $679부터 등록, 2026-01-27)는 5~10배 더 빠릅니다.',
+            '**CPU 전용(16GB 시스템 RAM)**: Llama 3.2 3B Q8(20 tok/sec) 또는 Phi-4 Mini Q4_K_M(25 tok/sec). RTX 4060 8GB 또는 RTX 5060 Ti 16GB([GPU 구매 가이드](/ko/local-llms/best-gpu-buying-guide-local-llm-2026)에 따르면 ~$840부터 등록, 2026-12-11)는 5~10배 더 빠릅니다.',
             '**8GB RAM MacBook**: 3~4B 모델만 실행하십시오 — Phi-4 Mini, Llama 3.2 3B, Gemma 3 4B를 llama.cpp/Ollama(Metal)에서 Q4_K_M으로. macOS 자체에 최소 8GB가 필요하므로 이 모델들도 여유가 거의 없고 7B는 들어가지 않으며, Mac에서는 16GB(macOS 제외 약 8GB 남음)가 현실적인 최소 사양입니다.',
-            '**Apple M5 Max(128GB 통합)**: 노트북 또는 Mac Studio에서 70B 모델을 Q4_K_M으로 편안하게 실행합니다(~12~15 tok/sec). 128GB Mac Studio와 128GB AMD Strix Halo 시스템도 70B 모델을 담을 수 있습니다. 이 중 어느 것도 GLM-5.3(2비트에서도 128GB 초과 필요)은 담지 못합니다.',
-            '**현재 가격**: [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 RTX 5090 신품 소매가는 약 $4,500~4,700(MSRP $1,999)이고, 중고 체결 RTX 4090은 $2,575~3,010(중앙값 $2,860)입니다. 이는 매물 데이터이며 견적이 아닙니다. 예산이 부족하다면 AMD RX 9070 XT(16GB GDDR6, ~$690~740)도 확인하십시오 — GDDR6는 공급 부족의 영향을 대체로 피해 비슷한 VRAM의 RTX 5070 Ti보다 눈에 띄게 저렴합니다. 재고가 있는 매물에서 구매하고 구매 전에 실시간 가격을 확인하십시오.',
+            '**Apple M5 Max(128GB 통합)**: 노트북 또는 Mac Studio에서 70B 모델을 Q4_K_M으로 편안하게 실행합니다(~9~11 tok/sec). 128GB Mac Studio와 128GB AMD Strix Halo 시스템도 70B 모델을 담을 수 있습니다. 이 중 어느 것도 GLM-5.3(2비트에서도 128GB 초과 필요)은 담지 못합니다.',
+            '**현재 가격**: [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 RTX 5090 신품 소매가는 약 $4,500~4,700(MSRP $1,999)이고, 중고 체결 RTX 4090은 $2,575~3,010(중앙값 $2,860)입니다. 이는 매물 데이터이며 견적이 아닙니다. 예산이 부족하다면 AMD RX 9070 XT(16GB GDDR6, ~$820–930)도 확인하십시오 — GDDR6는 공급 부족의 영향을 대체로 피해 비슷한 VRAM의 RTX 5070 Ti보다 눈에 띄게 저렴합니다. 재고가 있는 매물에서 구매하고 구매 전에 실시간 가격을 확인하십시오.',
             '**llama.cpp 속도 팁**: 항상 `--n-gpu-layers 99`를 설정하십시오. 이 설정만으로 RTX 4070 Ti에서 속도가 ~40에서 ~85 tok/sec로 거의 두 배가 될 수 있습니다(대략적인 수치이며 PromptQuorum의 실측이 아닙니다).',
-            '**빠른 참조:** 7B@Q4_K_M = 4~5GB | 70B@Q4_K_M = 40GB | GLM-5.3@2-bit = 128GB 초과 | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU 전용 16GB = 12~28 tok/s (속도는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다. 186.2는 개발자 보고 수치입니다.)',
+            '**빠른 참조:** 7B@Q4_K_M ≈ 4.6~5GB | 70B@Q4_K_M = 40GB | GLM-5.3@2-bit = 128GB 초과 | RTX 4070 Ti = ~80 tok/s | RTX 4090 = 186.2 tok/s (7B Q4_0) | CPU 전용 16GB = 12~28 tok/s (속도는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다. 186.2는 개발자 보고 수치입니다.)',
           ],
         },
         requirements: {
@@ -8103,7 +8078,7 @@ schema: {
           title: '로컬 AI 모델의 하드웨어 한계',
           content: [
             '로컬 AI 모델의 하드웨어 한계는 연산 성능이 아니라 메모리입니다. 모델 가중치와 컨텍스트 캐시가 GPU VRAM(Mac에서는 통합 메모리)에 들어가야 하며, 넘치는 부분은 CPU와 시스템 RAM에서 처리되어 보통 5~10배 느려집니다. 실행 가능 여부를 결정하는 한계는 네 가지입니다. VRAM 용량, 메모리 대역폭, 컨텍스트 길이, 그리고 GPU가 없을 때의 시스템 RAM입니다.',
-            '아래 표는 이 가이드의 수치를 사용해 Q4_K_M 기준 모델 크기별 최소 메모리를 보여 줍니다. VRAM은 가중치만 포함한 값이며, 컨텍스트 길이에 따라 KV 캐시용으로 25~100%를 더해야 합니다. CPU 전용 열은 추정치로, 모델 파일 크기에 운영체제용 약 4GB를 더한 값입니다. 클라우드 모델과 비교한 품질·속도·실시간 정보의 한계는 [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llm-limitations)를, 크기별 표는 [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참고하십시오.',
+            '아래 표는 이 가이드의 수치를 사용해 Q4_K_M 기준 모델 크기별 최소 메모리를 보여 줍니다. VRAM은 가중치만 포함한 값이며, 컨텍스트 길이에 따라 KV 캐시용으로 25~100%를 더해야 합니다. CPU 전용 열은 추정치로, 모델 파일 크기에 운영체제용 약 4GB를 더한 값입니다. 클라우드 모델과 비교한 품질·속도·실시간 정보의 한계는 [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis)를, 크기별 표는 [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참고하십시오.',
           ],
           columns: ['모델 크기', '최소 VRAM (Q4_K_M)', 'CPU 전용 RAM (추정)', '메모리가 부족하면'],
           rows: [
@@ -8142,7 +8117,7 @@ schema: {
           items: [
             '**12GB (RTX 5070, RTX 3060 12GB):** 7~8B는 Q8_0, 14B는 Q4_K_M으로 실행됩니다. 24B 이상은 들어가지 않으며, 14B는 컨텍스트용으로 약 3GB만 남습니다. 자세한 내용은 [12GB VRAM 최적 모델](#models-12gb)을 참조하십시오.',
             '**16GB (RTX 5070 Ti, RTX 5080, RX 9070 XT):** 24B를 Q4_K_M(~14GB)으로 실행할 수 있으나 컨텍스트 여유는 적습니다. 14B는 Q8_0으로 가능하며 30B 이상은 CPU 오프로드가 필요합니다. 자세한 내용은 [16GB VRAM 최적 모델](#models-16gb)을 참조하십시오.',
-            '**24GB (중고 RTX 4090, RTX 3090):** 27~32B를 Q4_K_M 또는 Q5_K_M으로 실행합니다. 70B는 Q2_K에서만 가능합니다. 자세한 내용은 [24GB에 들어가는 70B 모델](#models-24gb)을 참조하십시오.',
+            '**24GB (중고 RTX 4090, RTX 3090):** 27~32B를 Q4_K_M 또는 Q5_K_M으로 실행합니다. 70B는 Q2_K(약 26GB)를 일부 CPU 오프로드할 때만 가능합니다. 자세한 내용은 [24GB에 들어가는 70B 모델](#models-24gb)을 참조하십시오.',
           ],
         },
         bestGPUs: {
@@ -8190,28 +8165,28 @@ schema: {
             '**로컬 LLM에 가장 현실적인 선택은 NVIDIA RTX 50 시리즈(Blackwell)입니다: 5060 Ti, 5070, 5070 Ti, 5080, 5090.** RTX 40 시리즈(4060, 4070 Ti, 4090) 중고 카드는 계속 매물로 나와 있으며, 중고 체결 RTX 4090은 [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 $2,575~3,010입니다. GDDR7/메모리 공급 부족으로 50 시리즈는 MSRP를 웃돌고 있으므로, 아래 모든 수치는 견적이 아닌 매물 수치로 보고 구매 전에 실시간 매물을 확인하십시오. 사용 목적별 추천:',
           ],
           items: [
-            '**7B 모델(Mistral, Phi-4, Llama 3.1)용 — 예산형:** RTX 5060 Ti 16GB([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/)에 따르면 Amazon US $679부터 등록, 2026-01-27) 또는 RTX 4060 8GB. Q4_K_M(~4~5GB)로 모든 7B 모델을 실행합니다. 속도: 50~70 tok/sec. 티어: 예산형 애호가.',
-            '**14B 모델(Qwen3 14B, DeepSeek-R1)용 — 메인스트림:** RTX 5070(12GB, ~$880). 신품 중 가격 대비 성능이 뛰어난 선택. Qwen3 14B Q4_K_M을 여유 있게 실행합니다. 속도: 85~110 tok/sec. 티어: 메인스트림.',
-            '**24B 모델(Mistral Small, Devstral)용 — 중급:** RTX 5070 Ti(16GB, ~$979) 또는 RTX 5080(16GB, ~$1,200–1,600). Mistral Small 3.1 24B와 Devstral Small 24B Q4_K_M을 실행합니다. 속도: 110~150 tok/sec. 티어: 전문 개발자. 예산형 대안: AMD RX 9070 XT(16GB GDDR6, ~$690~740) — GDDR6는 공급 부족을 대체로 피해 비슷한 VRAM의 RTX 5070 Ti보다 낮은 가격으로 등록되어 있지만, ROCm의 로컬 LLM 도구 지원 범위는 최종 갱신 시점에 CUDA보다 좁습니다([ROCm 문서](https://rocm.docs.amd.com) 참고).',
-            '**70B 모델(Llama 3.3)용 — 고급:** RTX 5090(32GB, MSRP $1,999, [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)에 따르면 신품 소매가 약 $4,500~4,700, 출처 갱신일 2026-10-15)은 경량 CPU 오프로드로 Q4_K_M에서 70B를 담습니다. 중고 RTX 4090(24GB, 중고 체결 $2,575–3,010)은 Q2_K에서만 70B를 실행합니다. 전체 Q4_K_M에는 듀얼 RTX 5090을 사용하십시오. 속도: 7B Q4_0 모델에서 290.0 tok/s(RTX 5090, 개발자 보고, [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)). 티어: 연구 + 프로덕션.',
+            '**7B 모델(Mistral, Phi-4, Llama 3.1)용 — 예산형:** RTX 5060 Ti 16GB([GPU 구매 가이드](/ko/local-llms/best-gpu-buying-guide-local-llm-2026)에 따르면 ~$840부터 등록, 2026-12-11) 또는 RTX 4060 8GB. Q4_K_M(~4~5GB)로 모든 7B 모델을 실행합니다. 속도: 50~70 tok/sec. 티어: 예산형 애호가.',
+            '**14B 모델(Qwen3 14B, DeepSeek-R1)용 — 메인스트림:** RTX 5070(12GB, ~$880). 신품 중 가격 대비 성능이 뛰어난 선택. Qwen3 14B Q4_K_M을 여유 있게 실행합니다. 속도: ~80 tok/sec. 티어: 메인스트림.',
+            '**24B 모델(Mistral Small, Devstral)용 — 중급:** RTX 5070 Ti(16GB, ~$979) 또는 RTX 5080(16GB, ~$1,200–1,600). Mistral Small 3.1 24B와 Devstral Small 2 (24B) Q4_K_M을 실행합니다. 속도: 55 tok/sec. 티어: 전문 개발자. 예산형 대안: AMD RX 9070 XT(16GB GDDR6, ~$820–930) — GDDR6는 공급 부족을 대체로 피해 비슷한 VRAM의 RTX 5070 Ti보다 낮은 가격으로 등록되어 있지만, ROCm의 로컬 LLM 도구 지원 범위는 최종 갱신 시점에 CUDA보다 좁습니다([ROCm 문서](https://rocm.docs.amd.com) 참고).',
+            '**70B 모델(Llama 3.3)용 — 고급:** RTX 5090(32GB, MSRP $1,999, [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)에 따르면 신품 소매가 약 $4,500~4,700, 출처 갱신일 2026-10-15)은 Q4_K_M 70B는 약 8GB 이상을 CPU로 오프로드해야 실행되며 훨씬 느립니다. 중고 RTX 4090(24GB, 중고 체결 $2,575–3,010)은 Q2_K(약 26GB)를 일부 CPU 오프로드할 때만 70B를 실행합니다. 전체 Q4_K_M에는 듀얼 RTX 5090을 사용하십시오. 속도: 7B Q4_0 모델에서 290.0 tok/s(RTX 5090, 개발자 보고, [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)). 티어: 연구 + 프로덕션.',
             '**GLM-5.3(~750B MoE)용 — 익스트림:** 단일 소비자용 GPU로는 부족합니다. 2비트 동적 GGUF조차 VRAM/RAM 합계 128GB 초과가 필요합니다. 현실적인 로컬 경로: 192GB 이상 시스템 RAM을 갖춘 4× RTX 3090/4090 조합, 또는 512GB Mac Studio(M5 Ultra) — 둘 다 CPU/GPU 하이브리드 오프로드에 의존하며 속도는 느리고 PromptQuorum이 검증하지 않았습니다.',
             '**2026년 가성비 좋은 유력한 선택:** 단일 RTX 5070 Ti 또는 5080(16GB)이 최적점입니다 — 현재 RTX 5090에 붙어 있는 실거래가 프리미엄 없이 Q4_K_M에서 24B까지의 모델을 실행합니다. 27~32B 모델에는 CPU 오프로드나 24GB 카드가 필요합니다.',
-            '**Apple 사용자:** Mac M5 Max(최대 128GB 통합 메모리, $2,499부터)는 Q4_K_M에서 70B를 ~12~15 tok/sec로 실행합니다 — 멀티 GPU 데스크톱보다 느리지만 조용하고 전력 효율이 좋으며 휴대할 수 있습니다.',
+            '**Apple 사용자:** 통합 메모리 128GB의 Mac Studio M5 Max($5,099)는 Q4_K_M 70B를 약 9~11 tok/sec로 실행합니다. 멀티 GPU 데스크톱보다 느리지만 조용하고 전력 효율이 좋습니다.',
           ],
           rows: [
-            { 'GPU': 'RTX 5060 Ti (16GB)', '최적 용도': '7~13B 모델', '가격': '$679+', '속도': '50~70 tok/s', '티어': '예산형' },
-            { 'GPU': 'RTX 5070 (12GB)', '최적 용도': '14B 모델', '가격': '~$880', '속도': '85~110 tok/s', '티어': '메인스트림' },
-            { 'GPU': 'RX 9070 XT (16GB)', '최적 용도': '최대 24B 모델', '가격': '~$690~740', '속도': '90~130 tok/s', '티어': '예산형 대안' },
-            { 'GPU': 'RTX 5070 Ti / 5080 (16GB)', '최적 용도': '최대 24B 모델', '가격': '~$979~1,600', '속도': '110~150 tok/s', '티어': '전문가용' },
+            { 'GPU': 'RTX 5060 Ti (16GB)', '최적 용도': '7~13B 모델', '가격': '~$840', '속도': '50~70 tok/s', '티어': '예산형' },
+            { 'GPU': 'RTX 5070 (12GB)', '최적 용도': '14B 모델', '가격': '~$880', '속도': '~80 tok/s', '티어': '메인스트림' },
+            { 'GPU': 'RX 9070 XT (16GB)', '최적 용도': '최대 24B 모델', '가격': '~$820–930', '속도': '90~130 tok/s', '티어': '예산형 대안' },
+            { 'GPU': 'RTX 5070 Ti / 5080 (16GB)', '최적 용도': '최대 24B 모델', '가격': '~$979~1,600', '속도': '~55 tok/s', '티어': '전문가용' },
             { 'GPU': 'RTX 4090 (24GB, 중고)', '최적 용도': '32B, 70B (Q2)', '가격': '~$2,575–3,010', '속도': '186.2 tok/s (7B Q4_0)', '티어': '중고' },
-            { 'GPU': 'RTX 5090 (32GB)', '최적 용도': '70B (Q4, 경량 오프로드)', '가격': '~$2,000 MSRP (실거래가 ~$4,500~4,700)', '속도': '290.0 tok/s (7B Q4_0)', '티어': '하이엔드' },
+            { 'GPU': 'RTX 5090 (32GB)', '최적 용도': '70B (Q4, 부분 오프로드)', '가격': '~$2,000 MSRP (실거래가 ~$4,500~4,700)', '속도': '290.0 tok/s (7B Q4_0)', '티어': '하이엔드' },
             { 'GPU': '듀얼 RTX 5090', '최적 용도': '70B (Q4) 전체', '가격': '~$9,000~9,400 (2×)', '속도': '여기서는 미측정', '티어': '엔터프라이즈' },
-            { 'GPU': 'Mac M5 Max 128GB', '최적 용도': '70B (Q4)', '가격': '$2,499부터(기본 구성)', '속도': '~12~15 tok/s (70B)', '티어': '프로 노트북' },
+            { 'GPU': 'Mac M5 Max 128GB', '최적 용도': '70B (Q4)', '가격': '$5,099 (Mac Studio)', '속도': '~9~11 tok/s (70B)', '티어': '프로 노트북' },
             { 'GPU': '4× RTX 3090/4090 + 192GB RAM', '최적 용도': 'GLM-5.3 (2-bit)', '가격': '~$6,000~12,040 (GPUs)', '속도': '느림(미검증)', '티어': '익스트림 MoE' },
           ],
           columns: ['GPU', '최적 용도', '가격', '속도', '티어'],
           callouts: [
-            { type: 'warning', text: 'GPU 가격은 변동이 큽니다. [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 RTX 5090 신품 소매가는 약 $4,500~4,700(MSRP $1,999, 중고 체결 $5,900~6,350), RTX 5080은 $1,200~1,600(MSRP $999), 중고 체결 RTX 4090은 $2,575~3,010입니다. RTX 5060 Ti 16GB는 Amazon US에서 $679부터 등록되어 있습니다([Wccftech](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/), 2026-01-27). 이는 매물 데이터이며 견적이나 인용이 아닙니다. RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada, A100의 가격은 여기서 다시 추적하지 않은 일반적인 매물 수치이므로 구매 전에 항상 현재 매물을 확인하십시오. RTX 4090(186.2), RTX 5090(290.0), RTX 5070 Ti(176.9)의 tok/s 수치는 [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)에 개발자가 보고한 7B Q4_0 생성 속도입니다. GDDR6 기반 AMD RX 9070 XT는 가격 급등을 대체로 피한 주목할 만한 예외입니다. RTX 5070 Ti의 앞날은 불투명합니다. 카드 제조사들이 2026년 1월 Hardware Unboxed에 NVIDIA가 이 제품을 단종할 계획이라고 전했다고 보도되었습니다([heise, 2026년 1월 15일](https://heise.de/-11142989)). 이 카드를 중심으로 구성하기 전에 재고를 확인하십시오. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다. 미국에서 중고 RTX 3090의 체결가는 $1,500~1,725였습니다(중앙값 $1,650, eBay 미국 체결 225건, 2026년 11월 13~23일, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). 따라서 표의 4× RTX 3090/4090 가격 범위는 중고 RTX 3090 4장(장당 $1,500)부터 중고 RTX 4090 4장(장당 $3,010)까지이며, GPU 가격만 포함합니다. InsiderLLM의 모든 수치는 미국 시장 가격입니다.' },
+            { type: 'warning', text: 'GPU 가격은 변동이 큽니다. [InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(출처 갱신일 2026-10-15)에 따르면 RTX 5090 신품 소매가는 약 $4,500~4,700(MSRP $1,999, 중고 체결 $5,900~6,350), RTX 5080은 $1,200~1,600(MSRP $999), 중고 체결 RTX 4090은 $2,575~3,010입니다. RTX 5060 Ti 16GB는 ~$840부터 등록되어 있습니다([GPU 구매 가이드](/ko/local-llms/best-gpu-buying-guide-local-llm-2026), 2026-12-11). 이는 매물 데이터이며 견적이나 인용이 아닙니다. RTX 5070, RTX 5070 Ti, RX 9070 XT, RTX 6000 Ada, A100의 가격은 여기서 다시 추적하지 않은 일반적인 매물 수치이므로 구매 전에 항상 현재 매물을 확인하십시오. RTX 4090(186.2), RTX 5090(290.0), RTX 5070 Ti(176.9)의 tok/s 수치는 [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)에 개발자가 보고한 7B Q4_0 생성 속도입니다. GDDR6 기반 AMD RX 9070 XT는 가격 급등을 대체로 피한 주목할 만한 예외입니다. RTX 5070 Ti의 앞날은 불투명합니다. 카드 제조사들이 2026년 1월 Hardware Unboxed에 NVIDIA가 이 제품을 단종할 계획이라고 전했다고 보도되었습니다([heise, 2026년 1월 15일](https://heise.de/-11142989)). 이 카드를 중심으로 구성하기 전에 재고를 확인하십시오. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다. 미국에서 중고 RTX 3090의 체결가는 $1,500~1,725였습니다(중앙값 $1,650, eBay 미국 체결 225건, 2026년 11월 13~23일, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). 따라서 표의 4× RTX 3090/4090 가격 범위는 중고 RTX 3090 4장(장당 $1,500)부터 중고 RTX 4090 4장(장당 $3,010)까지이며, GPU 가격만 포함합니다. InsiderLLM의 모든 수치는 미국 시장 가격입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.' },
           ],
         },
         vramMath: {
@@ -8221,7 +8196,7 @@ schema: {
             '**VRAM 요구 사항은 세 가지 요소에 따라 달라집니다: 모델 크기(파라미터 수), 양자화(가중치당 비트 수), 그리고 추론 모드.** 아래 공식을 사용하여 GPU 메모리가 충분한지 확인하십시오. 인터랙티브 계산기는 [로컬 LLM VRAM 계산기](/ko/local-llms/vram-calculator-local-llm)를 참조하십시오.',
             '**공식:**',
             '```text\nVRAM (GB) = (모델 크기 × 양자화 비트 수) ÷ 8\n```',
-            '**양자화 값:** FP16 = 16비트, Q8_0 = 8비트, Q5_K_M = 5비트, Q4_K_M = 4비트. 실용적인 최적 지점은 Q4_K_M입니다 — K 양자화 방식의 4비트 가중치를 사용하며, 비슷한 크기에서 구형 Q4_0 포맷보다 대체로 품질을 더 잘 유지합니다.',
+            '**양자화 값:** FP16 = 16비트, Q8_0 = 8비트, Q5_K_M ≈ 5.5비트, Q4_K_M ≈ 4.6비트. 실용적인 최적 지점은 Q4_K_M입니다 — K 양자화 방식의 4비트 가중치를 사용하며, 비슷한 크기에서 구형 Q4_0 포맷보다 대체로 품질을 더 잘 유지합니다.',
           ],
           columns: ['모델', 'FP16', 'Q8_0', 'Q5_K_M', 'Q4_K_M'],
           rows: [
@@ -8239,7 +8214,7 @@ schema: {
             { type: 'keyPoint', text: '**한 문장 요약:** VRAM은 GPU의 전용 메모리 풀입니다 — 어떤 AI 모델을 로컬에서 어떤 품질로 실행할 수 있는지를 결정하는 핵심 수치 중 하나입니다.' },
           ],
           image: '/images/local-llm-hardware-guide-2026-vram-formula-hero-ko.webp',
-          imageCaption: 'VRAM 계산기: 공식 (모델 크기 × 비트 수) ÷ 8, 예시 — 8B Q4_K_M = 4.7GB, 13B Q5_K_M = 9.1GB, 70B Q4_K_M = 40GB. Q4_K_M이 대부분의 하드웨어에서 권장되는 최적 지점입니다.',
+          imageCaption: 'VRAM 계산기: 공식 (모델 크기 × 비트 수) ÷ 8, 예시 — 8B Q4_K_M = 4.7GB, 13B Q5_K_M = 9GB, 70B Q4_K_M = 40GB. Q4_K_M이 대부분의 하드웨어에서 권장되는 최적 지점입니다.',
           imageAlt: '로컬 LLM 하드웨어: GPU와 Mac을 위한 VRAM 계산 공식(모델 크기 × 비트 수 ÷ 8)',
         },
         kvCache: {
@@ -8248,7 +8223,7 @@ schema: {
           content: [
             '**VRAM 공식(모델 크기 × 비트 수 ÷ 8)은 모델 가중치만 포함합니다 — KV 캐시는 대부분의 가이드가 무시하는 추가적인 VRAM을 상당히 소비합니다.**',
             'KV 캐시는 컨텍스트 창의 모든 토큰에 대한 어텐션 상태를 저장합니다. 컨텍스트 길이에 비례하여 선형으로 증가하며 세션 전체 동안 VRAM에 유지됩니다.',
-            '**KV 캐시 VRAM 공식:** `KV 캐시 ≈ 레이어 수 × 헤드 수 × 헤드 차원 × 2 × 컨텍스트 길이 × 2바이트`',
+            '**KV 캐시 VRAM 공식:** `KV 캐시 ≈ 레이어 수 × n_kv_heads × 헤드 차원 × 2 × 컨텍스트 길이 × 2바이트`',
             '**이 수치는 K 및 V 텐서에 fp16(요소당 2바이트)을 사용한다고 가정합니다.** 양자화된 KV 캐시(예: llama.cpp의 `--cache-type-k q8_0`)는 표에 표시된 값의 약 절반의 VRAM을 사용합니다.',
           ],
           columns: ['모델', '4K 컨텍스트', '32K 컨텍스트', '128K 컨텍스트'],
@@ -8269,16 +8244,16 @@ schema: {
           content: '**커뮤니티가 공개한 벤치마크에서는 비슷한 가격대에서 NVIDIA GPU가 AMD 카드보다 로컬 LLM 추론의 초당 토큰 수가 더 높은 경향이 있습니다.** 아래 각 티어에서 구체적인 모델 권장 사항을 확인하십시오. 자세한 벤치마크 비교는 [로컬 LLM 최고 GPU 가이드](/ko/local-llms/best-gpus-for-local-llms)를 참조하십시오.',
           columns: ['티어', 'GPU', 'VRAM', '최적 용도', '속도'],
           rows: [
-            { '티어': '예산형($679+)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16GB', '최적 용도': '7~13B 모델', '속도': '~60 tok/s' },
-            { '티어': '메인스트림(~$880)', 'GPU': 'RTX 5070', 'VRAM': '12GB', '최적 용도': '7~14B 모델', '속도': '~90 tok/s' },
+            { '티어': '예산형(~$840)', 'GPU': 'RTX 5060 Ti', 'VRAM': '16GB', '최적 용도': '7~13B 모델', '속도': '~60 tok/s' },
+            { '티어': '메인스트림(~$880)', 'GPU': 'RTX 5070', 'VRAM': '12GB', '최적 용도': '7~14B 모델', '속도': '~80 tok/s' },
             { '티어': '중급(~$979)', 'GPU': 'RTX 5070 Ti', 'VRAM': '16GB', '최적 용도': '14~24B 모델', '속도': '~110 tok/s' },
             { '티어': '고급(~$1,200–1,600)', 'GPU': 'RTX 5080', 'VRAM': '16GB', '최적 용도': '14~24B 모델', '속도': '~130 tok/s' },
-            { '티어': '최상급(~$4,500~4,700 실거래가)', 'GPU': 'RTX 5090', 'VRAM': '32GB', '최적 용도': '70B (Q4, 경량 오프로드)', '속도': '290.0 tok/s (7B Q4_0)' },
-            { '티어': '서버($7,000+)', 'GPU': 'RTX 6000 Ada / A100', 'VRAM': '48~80GB', '최적 용도': '다중 사용자, 70B+', '속도': '프로덕션' },
+            { '티어': '최상급(~$4,500~4,700 실거래가)', 'GPU': 'RTX 5090', 'VRAM': '32GB', '최적 용도': '70B (Q4, 부분 오프로드)', '속도': '290.0 tok/s (7B Q4_0)' },
+            { '티어': '서버($7,000+)', 'GPU': 'RTX PRO 6000 Blackwell / A100', 'VRAM': '80~96GB', '최적 용도': '다중 사용자, 70B+', '속도': '프로덕션' },
             { '티어': '데스크톱 AI($6,950)', 'GPU': 'NVIDIA DGX Spark', 'VRAM': '128GB', '최적 용도': '대형 MoE 모델 (GLM-5.3 제외)', '속도': '~3 tok/s (밀집 70B)' },
           ],
           callouts: [
-            { type: 'keyPoint', text: 'RTX 50 시리즈(Blackwell)가 NVIDIA의 현재 소비자용 세대입니다. RTX 5090(32GB)은 이 가이드에서 70B 모델을 Q4_K_M으로 가벼운 오프로드만으로 담을 수 있는 유일한 소비자용 카드이지만, 악화되는 메모리 공급 부족으로 실거래가가 MSRP $1,999를 크게 웃도는 수준으로 올랐습니다.' },
+            { type: 'keyPoint', text: 'RTX 50 시리즈(Blackwell)가 NVIDIA의 현재 소비자용 세대입니다. RTX 5090(32GB)은 이 가이드에서 70B 모델을 Q4_K_M으로 일부 CPU 오프로드를 사용해 담을 수 있는 유일한 소비자용 카드이지만, 악화되는 메모리 공급 부족으로 실거래가가 MSRP $1,999를 크게 웃도는 수준으로 올랐습니다.' },
           ],
         },
         vramTiers: {
@@ -8298,12 +8273,12 @@ schema: {
             '하드웨어가 실행 가능한 모델을 결정하고, 프롬프트 엔지니어링이 성능 수준을 결정합니다. 7B 모델에서 잘 구조화된 프롬프트는 70B 모델의 부주의한 프롬프트를 능가하는 경우가 많습니다. 파라미터 수에 상관없이 출력 품질을 최대화하는 기법은 [완전한 프롬프트 엔지니어링 가이드](https://www.promptquorum.com/prompt-engineering)를 참조하십시오.',
           ],
           items: [
-            '**8GB VRAM(RTX 5060 Ti(8GB 모델), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M(4.7GB, ~70 tok/s) -- 권장. Qwen3 8B(5GB, 최고 다국어 + 코딩). Phi-4 Mini 3.8B(2.3GB, 가장 빠름). Gemma 3 4B(~3GB, 현세대 Google 소형 모델, 멀티모달). 13B+ 모델은 피하십시오.',
+            '**8GB VRAM(RTX 5060 Ti(8GB 모델), RTX 4060, Intel B580):** Llama 3.1 8B Q4_K_M(4.7GB, ~70 tok/s) -- 권장. Qwen3 8B(5GB, 최고 다국어 + 코딩). Phi-4 Mini 3.8B(2.3GB, 가장 빠름). Gemma 3 4B(~3GB, Gemma 4 이전 세대의 Google 소형 모델, 멀티모달). 13B+ 모델은 피하십시오.',
             '**12GB VRAM(RTX 4070 Ti, RTX 5070, Intel B770):** Llama 3.1 8B(4.7GB, 여유 있는 빠른 실행). Qwen3 14B Q4_K_M(8.5GB, 예산 내 더 나은 추론). Qwen3 8B(5GB, 최고 다국어 + 코딩). DeepSeek-R1 8B(5GB, 강력한 추론). 30B+ 및 Llama 4 Scout 같은 MoE 모델(Q4에서 ~55GB)은 피하십시오.',
-            '**16GB VRAM(RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M(14GB, 이 티어에서 품질이 우수). 에이전트 코딩에는 Devstral Small 24B Q4_K_M(~16GB). Qwen3 14B(9GB, 컨텍스트 여유와 빠른 실행). 이 티어에는 70B 모델이 들어가지 않습니다.',
+            '**16GB VRAM(RTX 4080, RTX 5070 Ti, RTX 5080):** Mistral Small 3.1 24B Q4_K_M(14GB, 이 티어에서 품질이 우수). 에이전트 코딩에는 Devstral Small 2 (24B) Q4_K_M(~16GB). Qwen3 14B(9GB, 컨텍스트 여유와 빠른 실행). 이 티어에는 70B 모델이 들어가지 않습니다.',
             '**24GB VRAM(RTX 4090, RTX 3090):** Qwen 3.6 27B Q4_K_M(~16GB, SWE-bench Verified 77.2%(개발사 보고), 우수한 밀집 코딩 모델). DeepSeek-R1 32B Q4_K_M(~19GB, 강력한 추론). Qwen3 32B Q5_K_M(~21GB). Llama 3.3 70B는 Q4_K_M에서 2× 24GB GPU가 필요합니다. 더 최신: Qwen3.8 27B(Ollama 다운로드 18GB, 256K 컨텍스트).',
-            '**32GB VRAM(RTX 5090):** Llama 3.3 70B Q4_K_M(40GB -- 마지막 레이어에서 최소한의 CPU 오프로드 필요). Qwen3 32B(19GB, 13GB 여유로 완전히 수용). 에이전트 코딩에는 Kimi K2 계열(MoE, 총 1T / 활성 32B, Modified MIT)이 헤비급 선택입니다 -- Kimi K2.7 Code(2026년 6월)가 최신이며 K2.6이 이전 일반 릴리스입니다. 둘 다 이 티어에서는 양자화와 대량 오프로드가 필요합니다.',
-            '**48GB+ VRAM(RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M(40GB, 완전히 수용). Llama 4 Scout(17B 활성 / 109B 총 MoE, Q4에서 ~55GB -- 최고의 장문 컨텍스트 10M 토큰 / 멀티모달 선택). Llama 4 Maverick(17B 활성, 총 400B, MoE). Llama 3.3 70B Q8_0(70GB -- 80GB A100 필요). NVIDIA DGX Spark(128GB 통합)는 Q8_0에서 70B까지 포함한 모든 오픈 가중치 모델을 58GB 여유로 수용합니다 -- 그러나 가장 최신 프론티어 MoE 모델은 예외입니다: GLM-5.3(총 ~750B)는 공격적인 2비트 양자화에서도 128GB 초과가 필요하여 DGX Spark나 단일 128GB Mac Studio로도 수용할 수 없습니다.',
+            '**32GB VRAM(RTX 5090):** Llama 3.3 70B Q4_K_M(40GB)은 들어가지 않습니다. 약 8GB 이상을 CPU로 오프로드해야 하며 훨씬 느려집니다. Qwen3 32B(19GB)는 13GB 여유를 두고 완전히 들어갑니다.',
+            '**48GB+ VRAM(RTX 6000 Ada, A100, DGX Spark):** Llama 3.3 70B Q4_K_M(40GB, 완전히 수용). Llama 4 Scout(17B 활성 / 109B 총 MoE, Q4에서 ~55GB -- 최고의 장문 컨텍스트 10M 토큰 / 멀티모달 선택). Llama 3.3 70B Q8_0(70GB -- 80GB A100 필요). NVIDIA DGX Spark(128GB 통합)는 Q8_0에서 70B까지 포함한 모든 오픈 가중치 모델을 58GB 여유로 수용합니다 -- 그러나 가장 최신 프론티어 MoE 모델은 예외입니다: GLM-5.3(총 ~750B)는 공격적인 2비트 양자화에서도 128GB 초과가 필요하여 DGX Spark나 단일 128GB Mac Studio로도 수용할 수 없습니다.',
           ],
         },
         calculator: {
@@ -8317,21 +8292,21 @@ schema: {
           title: '16GB VRAM에서 가장 잘 실행되는 로컬 LLM은?',
           content: [
             '**16GB VRAM GPU(NVIDIA RTX 4080, RTX 5080, 또는 RTX 4090 노트북)에서 실용적인 상한선은 14~24B 모델입니다.** Q4_K_M의 Mistral Small 3.1 24B가 전체적으로 가장 유력한 선택지 중 하나입니다: 13GB VRAM 사용, 55 tok/sec 실행(대략적인 수치이며 PromptQuorum의 실측이 아닙니다).',
-            'Devstral Small 24B Q4_K_M은 ~16GB에서 실행되며 에이전트 코딩에 쓰이는 모델입니다. 아래 표는 어떤 모델이 맞는지, 맞지 않는지 보여줍니다. "맞지 않음" 행은 의도적으로 포함되었습니다 — 이것이 16GB 소유자들이 가장 자주 저지르는 실수입니다.',
+            'Devstral Small 2 (24B) Q4_K_M은 ~16GB에서 실행되며 에이전트 코딩에 쓰이는 모델입니다. 아래 표는 어떤 모델이 맞는지, 맞지 않는지 보여줍니다. "맞지 않음" 행은 의도적으로 포함되었습니다 — 이것이 16GB 소유자들이 가장 자주 저지르는 실수입니다.',
           ],
           rows: [
             { '모델': 'Mistral Small 3.1 24B', '양자화': 'Q4_K_M', 'VRAM 사용': '~13GB', '속도(RTX 4080)': '55 tok/sec', '최적 용도': '일반 채팅', '16GB 적합?': '✅ 예' },
-            { '모델': 'Devstral Small 24B', '양자화': 'Q4_K_M', 'VRAM 사용': '~16GB', '속도(RTX 4080)': '45 tok/sec', '최적 용도': '에이전트 코딩', '16GB 적합?': '✅ 빠듯함' },
+            { '모델': 'Devstral Small 2 (24B)', '양자화': 'Q4_K_M', 'VRAM 사용': '~16GB', '속도(RTX 4080)': '45 tok/sec', '최적 용도': '에이전트 코딩', '16GB 적합?': '✅ 빠듯함' },
             { '모델': 'Qwen3 14B', '양자화': 'Q8_0', 'VRAM 사용': '~15GB', '속도(RTX 4080)': '45 tok/sec', '최적 용도': '코딩 + 추론', '16GB 적합?': '✅ 예' },
             { '모델': 'DeepSeek-R1 14B', '양자화': 'Q8_0', 'VRAM 사용': '~15GB', '속도(RTX 4080)': '40 tok/sec', '최적 용도': '수학 + 분석', '16GB 적합?': '✅ 예' },
-            { '모델': 'Llama 3.1 8B', '양자화': 'FP16', 'VRAM 사용': '~16GB', '속도(RTX 4080)': '70 tok/sec', '최적 용도': '가장 빠른 응답', '16GB 적합?': '✅ 빠듯함' },
+            { '모델': 'Llama 3.1 8B', '양자화': 'FP16', 'VRAM 사용': '~16GB', '속도(RTX 4080)': '70 tok/sec', '최적 용도': '가장 빠른 응답', '16GB 적합?': '❌' },
             { '모델': 'Llama 3.3 70B', '양자화': 'Q4_K_M', 'VRAM 사용': '~39GB', '속도(RTX 4080)': '--', '최적 용도': '--', '16GB 적합?': '❌ 아니오(39GB 필요)' },
           ],
           columns: ['모델', '양자화', 'VRAM 사용', '속도(RTX 4080)', '최적 용도', '16GB 적합?'],
           callouts: [
-            { type: 'proTip', text: '🏆 16GB 유력한 선택: Mistral Small 3.1 24B Q4_K_M(~13GB, 55 tok/sec). 에이전트 코딩에는 Devstral Small 24B(Mistral AI, 프랑스)(45 tok/sec). 강력한 추론: DeepSeek-R1 14B Q8_0(40 tok/sec). 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.' },
+            { type: 'proTip', text: '🏆 16GB 유력한 선택: Mistral Small 3.1 24B Q4_K_M(~13GB, 55 tok/sec). 에이전트 코딩에는 Devstral Small 2 (24B)(Mistral AI, 프랑스)(45 tok/sec). 강력한 추론이 필요하면: DeepSeek-R1 14B Q8_0(40 tok/sec). 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.' },
             { type: 'warning', text: 'RTX 4090 노트북 GPU는 24GB가 아닌 16GB VRAM을 탑재합니다. RTX 4080 데스크톱과 동일한 모델 상한선을 공유합니다.' },
-            { type: 'keyPoint', text: '24GB(RTX 4090 데스크톱)로 업그레이드할 시점: Q8에서 32B+ 모델이 필요하거나 다시 로드하지 않고 두 모델을 동시에 실행하고자 할 때만 해당됩니다.' },
+            { type: 'keyPoint', text: '24GB(RTX 4090 데스크톱)로 업그레이드할 시점: Q4–Q5에서 32B+ 모델이 필요하거나 다시 로드하지 않고 두 모델을 동시에 실행하고자 할 때만 해당됩니다.' },
           ],
         },
         modelsFor12GB: {
@@ -8352,7 +8327,7 @@ schema: {
           columns: ['모델', '양자화', 'VRAM 사용', '속도(RTX 4070 Ti)', '최적 용도', '12GB 적합?'],
           callouts: [
             { type: 'proTip', text: '🏆 12GB 유력한 선택: Llama 3.1 8B Q8_0(~9GB, 80 tok/sec). 같은 카드에서 더 나은 추론을 원한다면 Qwen3 14B Q4_K_M(~8.5GB). Llama 4 Scout는 맞지 않습니다 — 109B 총 MoE 전문가는 Q4에서 ~55GB가 필요합니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.' },
-            { type: 'keyPoint', text: 'RTX 3060 12GB는 예산 진입점(중고 시장)입니다. 모든 12GB 모델을 실행하지만 구형 메모리 아키텍처로 인해 RTX 4070 Ti의 ~80~90 tok/sec에 비해 ~60~70 tok/sec 속도를 냅니다.' },
+            { type: 'keyPoint', text: 'RTX 3060 12GB는 예산 진입점(중고 시장)입니다. 모든 12GB 모델을 실행하지만 구형 메모리 아키텍처로 인해 RTX 4070 Ti의 ~80~90 tok/sec에 비해 ~50–70 tok/sec 속도를 냅니다.' },
           ],
         },
         modelsFor24GB: {
@@ -8369,7 +8344,7 @@ schema: {
             { '모델': 'DeepSeek-R1 32B', '양자화': 'Q4_K_M', 'VRAM 필요': '~19GB', '24GB 적합?': '✅ 예', '속도(RTX 4090)': '60 tok/sec', '비고': '강력한 추론, 전반적으로 강력한 품질' },
             { '모델': 'Qwen3 32B', '양자화': 'Q5_K_M', 'VRAM 필요': '~21GB', '24GB 적합?': '✅ 예', '속도(RTX 4090)': '55 tok/sec', '비고': '고품질, 우수한 코딩 + 지시 따르기' },
             { '모델': 'Qwen3 32B', '양자화': 'Q8_0', 'VRAM 필요': '~34GB', '24GB 적합?': '❌ 아니오', '속도(RTX 4090)': '--', '비고': '48GB GPU 필요' },
-            { '모델': 'Llama 3.3 70B', '양자화': 'Q2_K', 'VRAM 필요': '~24GB', '24GB 적합?': '⚠️ 겨우', '속도(RTX 4090)': '30 tok/sec', '비고': '맞지만 Q2 품질이 눈에 띄게 저하됨' },
+            { '모델': 'Llama 3.3 70B', '양자화': 'Q2_K', 'VRAM 필요': '~26GB', '24GB 적합?': '❌ 불가', '속도(RTX 4090)': '--', '비고': '일부 CPU 오프로드 필요. Q2 품질이 눈에 띄게 저하됨' },
             { '모델': 'Llama 3.3 70B', '양자화': 'Q4_K_M', 'VRAM 필요': '~39GB', '24GB 적합?': '❌ 아니오', '속도(RTX 4090)': '--', '비고': '2× RTX 4090 또는 A100 80GB 필요' },
           ],
           columns: ['모델', '양자화', 'VRAM 필요', '24GB 적합?', '속도(RTX 4090)', '비고'],
@@ -8403,7 +8378,7 @@ schema: {
           id: 'cpu-inference',
           title: 'GPU 없이 16GB 시스템 RAM에서 잘 실행되는 모델은?',
           content: [
-            '**GPU 없이 16GB 시스템 RAM이 있는 컴퓨터에서는 CPU 추론으로 3B~7B 모델을 초당 8~20 토큰으로 실행할 수 있습니다.** 병목 현상은 RAM 용량이 아닌 메모리 대역폭입니다 — CPU는 GPU보다 훨씬 낮은 대역폭을 가지고 있어 추론이 5~10배 느린 이유입니다.',
+            '**GPU 없이 16GB 시스템 RAM이 있는 컴퓨터에서는 CPU 추론으로 3B~7B 모델을 초당 8–30 토큰으로 실행할 수 있습니다.** 병목 현상은 RAM 용량이 아닌 메모리 대역폭입니다 — CPU는 GPU보다 훨씬 낮은 대역폭을 가지고 있어 추론이 5~10배 느린 이유입니다.',
             '16GB 시스템 RAM에서 실용적인 규칙은: 모델 파일 크기 + 4GB OS 오버헤드 ≤ 16GB. Q4_K_M의 7B 모델(4.9GB)은 맞지만 긴 컨텍스트를 위한 여유 공간이 거의 없습니다. 아래 표는 현실적인 옵션을 보여줍니다.',
             'CPU 전용, 4GB, 6GB, 8GB VRAM 티어별 완전한 속도 최적화 모델 가이드는 **[저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs)**을 참조하십시오.',
           ],
@@ -8417,7 +8392,7 @@ schema: {
           columns: ['모델', '양자화', 'RAM 사용', '속도(Ryzen 9 7950X)', '최적 용도', '비고'],
           callouts: [
             { type: 'proTip', text: '🏆 GPU 없는 16GB RAM 최고 선택: Phi-4 Mini 3.8B Q4_K_M(2.5GB, 25 tok/sec). 크기에 비해 놀랍도록 강력한 코딩 및 추론을 제공합니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.' },
-            { type: 'keyPoint', text: 'CPU vs GPU 속도 현실: 중고 NVIDIA RTX 3060 12GB는 Llama 3.1 8B를 70+ tok/sec로 실행합니다 — CPU 전용 추론에서 Ryzen 9 7950X보다 5~8배 빠릅니다. 속도가 중요하다면 RAM 추가 전에 GPU를 구매하십시오.' },
+            { type: 'keyPoint', text: 'CPU vs GPU 속도 현실: 중고 NVIDIA RTX 3060 12GB는 Llama 3.1 8B를 50–70 tok/sec로 실행합니다 — CPU 전용 추론에서 Ryzen 9 7950X보다 5~8배 빠릅니다. 속도가 중요하다면 RAM 추가 전에 GPU를 구매하십시오.' },
             { type: 'warning', text: 'CPU 전용으로 16GB RAM에서 7B 모델을 실행하면 OS와 브라우저를 위한 여유 공간이 7GB 미만이 됩니다. 긴 대화 컨텍스트(32k+ 토큰)에서 모델 파일은 기본 크기를 초과하여 RAM 부족을 유발할 수 있습니다. 16GB CPU 전용 컴퓨터에서는 컨텍스트 크기를 4096 이하로 유지하십시오.' },
           ],
         },
@@ -8453,8 +8428,8 @@ schema: {
           title: '어떤 하드웨어 빌드를 구매해야 합니까?',
           content: '**로컬 LLM 컴퓨터를 처음부터 구축한다면 GPU를 우선순위에 두고 그다음 CPU와 RAM을 선택하십시오.** 세 가지 현실적인 구성이 있습니다. 멀티 GPU 빌드에 대해서는 [멀티 GPU 로컬 LLM 가이드](/ko/local-llms/multi-gpu-local-llms)를 참조하십시오. 홈 자동화 설정에서는 컴팩트 미니 PC가 전체 데스크톱 빌드보다 더 적합한 경우가 많습니다 — [로컬 AI가 탑재된 Home Assistant용 최고의 미니 PC →](/ko/smart-home/best-mini-pc-home-assistant-local-ai)를 참조하십시오. 예산 금액은 가격을 추적하지 않은 대략적인 계획용 수치이므로 최신 매물을 확인하십시오.',
           rows: [
-            { '예산': '$1500 (입문)', 'GPU': 'RTX 4070 Ti', 'CPU': 'i7 13700', 'RAM': '16GB', '모델': '7~13B', '평가': '현실적' },
-            { '예산': '$2500 (탄탄)', 'GPU': 'RTX 4080', 'CPU': 'i7 14700K', 'RAM': '32GB', '모델': '13~24B', '평가': '권장' },
+            { '예산': '$1500 (입문)', 'GPU': 'RTX 5060 Ti 16 GB', 'CPU': 'i7 13700', 'RAM': '16GB', '모델': '7~13B', '평가': '현실적' },
+            { '예산': '$2500 (탄탄)', 'GPU': 'RTX 5070 Ti', 'CPU': 'i7 14700K', 'RAM': '32GB', '모델': '13~24B', '평가': '권장' },
             { '예산': '$8,550+ (고급)', 'GPU': '2× RTX 4090 (중고)', 'CPU': 'Ryzen 9 7950X', 'RAM': '128GB', '모델': '모든 모델(70B+)', '평가': '개인용으로는 과도함' },
           ],
           columns: ['예산', 'GPU', 'CPU', 'RAM', '모델', '평가'],
@@ -8465,10 +8440,10 @@ schema: {
           content: [
             '전용 GPU 구매가 예산 범위를 벗어나거나 노트북이 너무 오래되어 최신 추론 엔진을 지원하지 못한다면, **2026년에 로컬 LLM은 비용 효율적이지 않을 수 있습니다**.',
             '**실제 비용 계산:**',
-            '- **로컬**: 2~3년에 걸쳐 초기 하드웨어 비용(RTX 5060 Ti 16GB는 $679부터 등록, RTX 5090 신품 소매가는 약 $4,500~4,700, 위의 가격 안내 참고) + 전기료 + 유지보수',
+            '- **로컬**: 2~3년에 걸쳐 초기 하드웨어 비용(RTX 5060 Ti 16GB는 ~$840부터 등록, RTX 5090 신품 소매가는 약 $4,500~4,700, 위의 가격 안내 참고) + 전기료 + 유지보수',
             '- **클라우드**: 사용량에 따른 API 요금(제공업체의 최신 요금 페이지를 확인하십시오)',
             '가벼운 사용자에게는 종량제 클라우드 API가 더 저렴한 경우가 많으며 하드웨어가 필요 없습니다. 헤비 사용자(월 1,000만 토큰 초과)의 경우 로컬은 구매한 하드웨어, 사용량, 비교 대상 API에 따라 더 빨리 손익분기점에 도달할 수 있습니다.',
-            '**[로컬 vs 클라우드 전체 비용 및 성능 트레이드오프 비교](https://www.promptquorum.com/local-llms/local-llm-limitations)**를 통해 손익분기점을 찾으십시오. 많은 개발자들이 실제 사용 패턴에서는 클라우드가 더 저렴하다는 것을 발견합니다.',
+            '**[로컬 vs 클라우드 전체 비용 및 성능 트레이드오프 비교](https://www.promptquorum.com/local-llms/local-llms-vs-cloud-apis)**를 통해 손익분기점을 찾으십시오. 많은 개발자들이 실제 사용 패턴에서는 클라우드가 더 저렴하다는 것을 발견합니다.',
             '권장 VRAM 티어 이하에서 쇼핑하고 계십니까? [저사양 PC용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-ai-app-low-end-pc)에서 8GB 이하에서 실제로 실행되는 모델 및 앱 조합을 확인하십시오.',
             '아직 구매할 준비가 되지 않았다면, 하드웨어에 비용을 쓰기 전에 [클라우드 GPU를 시간 단위로 대여](/ko/power-local-llm/best-cloud-gpu-providers)하여 더 큰 카드에서 모델을 테스트할 수도 있습니다.',
           ],
@@ -8482,7 +8457,7 @@ schema: {
           rows: [
             { '플래그': '--n-gpu-layers 99', '기능': '모든 레이어를 GPU로 오프로드', '효과': '+100~150% 속도', '기본값': '버전에 따라 다름', '비고': '가장 중요한 플래그 — 항상 먼저 설정하십시오' },
             { '플래그': '--threads [코어 수]', '기능': '프롬프트 처리를 위한 CPU 스레드', '효과': '+10~15% 속도', '기본값': '모든 스레드(HT 포함)', '비고': '먼저 물리 코어 수로 시험하십시오. 스레드를 늘려도 효과가 없는 경우가 많습니다.' },
-            { '플래그': '--ctx-size 2048', '기능': 'KV 캐시 / 컨텍스트 창 크기', '효과': '0.5~8GB VRAM 절약', '기본값': '4096', '비고': '2048 = ~0.5GB 추가 VRAM. 32768 = ~8GB 추가. 필요한 경우에만 늘리십시오.' },
+            { '플래그': '--ctx-size 2048', '기능': 'KV 캐시 / 컨텍스트 창 크기', '효과': '0.5~4 GB VRAM 절약', '기본값': '4096', '비고': '2048 = ~0.5GB 추가 VRAM. 32768 = ~4 GB 추가. 필요한 경우에만 늘리십시오.' },
             { '플래그': '--n-batch 512', '기능': '프롬프트 처리 배치 크기', '효과': '+5~10% 처리량', '기본값': '512', '비고': '좋은 기본값. VRAM이 허용한다면 배치 작업에는 1024로 늘리십시오.' },
             { '플래그': '--flash-attn', '기능': 'Flash Attention 2 커널', '효과': '긴 컨텍스트에서 VRAM -20~30%', '기본값': '비활성화', '비고': 'llama.cpp b2900부터 사용 가능. 8k+ 토큰 컨텍스트에서 VRAM을 줄입니다.' },
           ],
@@ -8494,7 +8469,7 @@ schema: {
           ],
           callouts: [
             { type: 'proTip', text: '`ollama ps`를 실행하여 모델이 GPU에 로드되었는지 확인하십시오. 생성 중 `nvidia-smi`에서 GPU 사용률이 0%로 표시된다면 드라이버가 CUDA로 올바르게 라우팅되지 않는 것입니다. NVIDIA CUDA Toolkit를 재설치하고 Ollama를 재시작하십시오.' },
-            { type: 'keyPoint', text: 'RTX 4070 Ti 속도 참조(대략적인 수치, PromptQuorum의 실측 아님): Llama 3.1 8B Q4_K_M = 85~95 tok/sec. Qwen3 8B Q8_0 = 90~95 tok/sec. 이 수치는 --n-gpu-layers 99 및 --ctx-size 2048 기준입니다.' },
+            { type: 'keyPoint', text: 'RTX 4070 Ti 속도 참조(대략적인 수치, PromptQuorum의 실측 아님): Llama 3.1 8B Q4_K_M = 85~95 tok/sec. Qwen3 8B Q8_0 = 85 tok/sec. 이 수치는 --n-gpu-layers 99 및 --ctx-size 2048 기준입니다.' },
             { type: 'warning', text: '12GB GPU에서 --ctx-size를 8192 이상으로 늘리면 KV 캐시가 나머지 VRAM을 소진할 경우 모델 레이어가 다시 CPU로 오프로드됩니다. 긴 대화에서 속도가 갑자기 떨어진다면 컨텍스트 크기를 줄이거나 --flash-attn을 사용하십시오.' },
           ],
         },
@@ -8523,15 +8498,15 @@ schema: {
           title: 'Mac 하드웨어로 로컬 LLM을 실행할 수 있습니까?',
           content: [
             '**Apple Silicon(M 시리즈)은 CPU와 GPU 간에 공유되는 통합 메모리를 사용하여 로컬 LLM을 효율적으로 실행합니다.** Apple은 M5 Pro/Max에서 M4 세대 대비 LLM 프롬프트 처리(첫 토큰까지의 시간)가 최대 4배 빠르다고 밝히고 있으나, 토큰 생성 속도의 향상 폭은 이보다 작습니다.',
-            '128GB 통합 메모리를 갖춘 M5 Max는 노트북 또는 Mac Studio에서 Q4_K_M 기준 70B 모델을 약 12~15 tok/sec로 편안하게 실행합니다(근사치이며 PromptQuorum의 실측이 아닙니다). 다중 GPU 데스크톱보다는 느립니다. 64GB 통합 메모리를 갖춘 M5 Pro는 KV 캐시와 멀티태스킹을 위한 넉넉한 여유 공간으로 32B 모델을 처리합니다. 다만 M5 Max조차 2비트에서도 128GB 초과가 필요한 GLM-5.3에는 여전히 크게 못 미칩니다 -- 이 영역에서는 속도보다 Apple의 통합 메모리 상한선이 더 중요한 제약입니다.',
+            '128GB 통합 메모리를 갖춘 M5 Max는 노트북 또는 Mac Studio에서 Q4_K_M 기준 70B 모델을 약 9~11 tok/sec로 편안하게 실행합니다(근사치이며 PromptQuorum의 실측이 아닙니다). 다중 GPU 데스크톱보다는 느립니다. 64GB 통합 메모리를 갖춘 M5 Pro는 KV 캐시와 멀티태스킹을 위한 넉넉한 여유 공간으로 32B 모델을 처리합니다. 다만 M5 Max조차 2비트에서도 128GB 초과가 필요한 GLM-5.3에는 여전히 크게 못 미칩니다 -- 이 영역에서는 속도보다 Apple의 통합 메모리 상한선이 더 중요한 제약입니다.',
             '**Apple은 2026년 8월 25일 Mac mini와 Mac Studio 라인업을 새로 선보였으며, 2026년 9월 22일부터 출하됩니다.** Mac mini는 이제 M6($899부터(16GB), 통합 메모리 최대 32GB, 최대 170GB/s)와 M5 Pro($1,699부터, 최대 64GB, 307GB/s) 구성으로 제공됩니다. Mac Studio는 M5 Max($2,499부터, 최대 128GB)와 M5 Ultra(96GB 기준 $5,499부터, 최상위 구성에서는 256GB 또는 512GB까지 — 512GB 모델은 2026년 10월 28일부터 주문할 수 있으며 $22,299부터 시작)로 상위 등급이 확장되었습니다. 기존의 M4 Mac mini($599부터)와 M4 Pro Mac mini(최대 $2,299, 최대 64GB), 그리고 이전 Mac Studio M4 Max/M3 Ultra는 이제 이전 세대 제품입니다.',
-            '저희가 확인한 최초의 M5 Ultra 독립 측정 결과(BGR, 2026년 9월 21일, 256GB 모델, LM Studio에서 4비트 Qwen 3.8 27B)는 약 55 tok/s로, M3 Ultra의 약 40 tok/s보다 높았습니다. M6에 대해서는 독립적인 추론 수치를 찾지 못했으며, Apple도 제3자가 검증한 자체 수치를 공개하지 않았습니다. 처음으로 단일 Mac이 이론적으로 GLM-5.3(~750B MoE, 2비트에서 128GB 초과)를 통합 메모리에 담을 수 있게 되었습니다: 최상위 구성인 512GB Mac Studio M5 Ultra는 이 요구량을 여유롭게 상회합니다. 실제 벤치마크가 나오기 전까지는 4× RTX 3090/4090 구성이 GLM-5.3급 모델을 위한 더 검증된 로컬 경로로 남아 있습니다.',
+            '저희가 확인한 최초의 M5 Ultra 독립 측정 결과(BGR, 2026년 9월 21일, 256GB 모델, LM Studio에서 4비트 Qwen 3.8 27B)는 약 55 tok/s로, M3 Ultra의 약 40 tok/s보다 높았습니다. M6에 대해서는 독립적인 추론 수치를 찾지 못했으며, Apple도 제3자가 검증한 자체 수치를 공개하지 않았습니다. 단일 Mac도 이론적으로 GLM-5.3(~750B MoE, 2비트에서 128GB 초과)를 통합 메모리에 담을 수 있습니다: 최상위 구성인 512GB Mac Studio M5 Ultra는 이 요구량을 여유롭게 상회합니다. 실제 벤치마크가 나오기 전까지는 4× RTX 3090/4090 구성이 GLM-5.3급 모델을 위한 더 검증된 로컬 경로로 남아 있습니다.',
           ],
           rows: [
             { 'Mac': 'M3 MacBook Pro 16"', 'GPU 메모리': '18GB 통합', '최적 용도': '7B 모델(빠름)', '제한': '13B는 느리게 실행 가능' },
             { 'Mac': 'Mac mini M6($899부터)', 'GPU 메모리': '16~32GB 통합, 최대 170GB/s', '최적 용도': '7~8B 모델(16GB), 14B(32GB)', '제한': '32B 이상은 여유 없음' },
-            { 'Mac': 'M5 Pro (MacBook Pro / Mac mini, $1,699부터)', 'GPU 메모리': '64GB 통합, 307GB/s', '최적 용도': '30B 모델 편안하게', '제한': 'Llama 4 Scout(Q4에서 약 55GB)는 여유가 적음' },
-            { 'Mac': 'M5 Max (MacBook Pro / Studio, $2,499부터)', 'GPU 메모리': '128GB 통합, 최대 614GB/s', '최적 용도': 'Q4_K_M에서 70B 모델', '제한': 'Q4_K_M 70B에서 약 12~15 tok/sec, 다중 GPU 데스크톱보다 느림' },
+            { 'Mac': 'M5 Pro 64 GB (Mac mini, $2,699)', 'GPU 메모리': '64GB 통합, 307GB/s', '최적 용도': '30B 모델 편안하게', '제한': 'Llama 4 Scout(Q4에서 약 55GB)는 여유가 적음' },
+            { 'Mac': 'M5 Max 128 GB (Mac Studio, $5,099)', 'GPU 메모리': '128GB 통합, 최대 614GB/s', '최적 용도': 'Q4_K_M에서 70B 모델', '제한': 'Q4_K_M 70B에서 약 9~11 tok/sec, 다중 GPU 데스크톱보다 느림' },
             { 'Mac': 'Mac Studio M5 Ultra($5,499부터)', 'GPU 메모리': '96~512GB 통합', '최적 용도': '70B+ 및 대형 MoE 모델', '제한': '512GB는 $22,299부터(10월 28일 주문 시작)' },
           ],
           columns: ['Mac', 'GPU 메모리', '최적 용도', '제한'],
@@ -8544,8 +8519,8 @@ schema: {
           ],
           items: [
             '**소비자용(RTX 5090)**: MSRP ~$2,000(실거래가 ~$4,500~4,700), 32GB VRAM, 단일 사용자 워크로드용으로 설계되었으며, 24시간 지속 부하에서는 추가 냉각이 필요할 수 있습니다(제조사 사양을 확인하십시오).',
-            '**서버급(RTX 6000 Ada)**: ~$7,000, 48GB VRAM, 24/7 사용 설계, 더 나은 냉각, 오류 정정.',
-            '**권장 사항**: RTX 5090으로 시작하십시오. 다중 사용자를 위해 24/7로 70B 모델을 실행한다면 듀얼 A100 또는 RTX 6000 Ada로 업그레이드하십시오.',
+            '**서버급, 이전 세대(RTX 6000 Ada)**: ~$7,000, 48GB VRAM, 24/7 사용 설계, 더 나은 냉각, 오류 정정. 후속 모델인 RTX PRO 6000 Blackwell은 96GB입니다.',
+            '**권장 사항**: RTX 5090으로 시작하십시오. 다중 사용자를 위해 24/7로 70B 모델을 실행한다면 듀얼 A100 또는 RTX PRO 6000 Blackwell로 업그레이드하십시오.',
           ],
         },
         dgxSpark: {
@@ -8561,7 +8536,7 @@ schema: {
           title: 'NVIDIA DGX Spark: 128GB 데스크톱 AI 컴퓨터',
           content: [
             '**NVIDIA DGX Spark(2026년 10월 2일부터 $6,950, 출시가 $3,999에서 상승)는 Llama 3.3 70B를 Q8_0으로 통합 메모리에 완전히 담을 수 있는 소형 128GB 데스크톱 AI 컴퓨터입니다.** 128GB를 갖춘 Apple Mac Studio / MacBook Pro와 AMD Strix Halo 128GB 시스템도 같은 일을 할 수 있으므로 유일한 제품은 아니지만, NVIDIA의 CUDA 소프트웨어 스택과 함께 출시됩니다.',
-            'GB10 Grace Blackwell 슈퍼칩 기반의 DGX Spark는 2025년 10월 128GB LPDDR5x 통합 메모리를 탑재하고 출시되었습니다. 참고: 실제 메모리 대역폭은 약 273GB/s이므로 밀집형 70B 토큰 생성은 느립니다. [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/)의 독립 리뷰는 Llama 3.1 70B(FP8, SGLang) 디코딩에서 대략 3 tok/sec를 보고했습니다. 헤드라인 FP4 연산 수치는 빠른 단일 스트림 디코딩으로 이어지지 않습니다. DGX Spark는 토큰당 일부 파라미터만 활성화되는 대형 MoE 모델(Llama 4 Scout/Maverick, Kimi K2)에 가장 적합합니다. 다만 128GB라는 상한도 무제한은 아닙니다. GLM-5.3(총 ~750B)은 공격적인 2비트 양자화에서도 128GB 초과가 필요하여 단일 DGX Spark에는 맞지 않습니다.',
+            'GB10 Grace Blackwell 슈퍼칩 기반의 DGX Spark는 2025년 10월 128GB LPDDR5x 통합 메모리를 탑재하고 출시되었습니다. 참고: 실제 메모리 대역폭은 약 273GB/s이므로 밀집형 70B 토큰 생성은 느립니다. [LMSYS](https://lmsys.org/blog/2025-10-13-nvidia-dgx-spark/)의 독립 리뷰는 Llama 3.1 70B(FP8, SGLang) 디코딩에서 대략 3 tok/sec를 보고했습니다. 헤드라인 FP4 연산 수치는 빠른 단일 스트림 디코딩으로 이어지지 않습니다. DGX Spark는 토큰당 일부 파라미터만 활성화되는 대형 MoE 모델(Llama 4 Scout)에 가장 적합합니다. 다만 128GB라는 상한도 무제한은 아닙니다. GLM-5.3(총 ~750B)은 공격적인 2비트 양자화에서도 128GB 초과가 필요하여 단일 DGX Spark에는 맞지 않습니다.',
           ],
           columns: ['사양', '값'],
           rows: [
@@ -8589,14 +8564,14 @@ schema: {
             '**전원 공급 장치와 냉각을 무시하는 것.** NVIDIA는 [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)의 보드 전력을 450 W(필요 시스템 전력 850 W), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)을 575 W(필요 시스템 전력 1,000 W)로 명시합니다. 카드 제조사가 권장하는 PSU 용량을 확인하고 여유를 두며, 케이스 냉각도 충분히 확보하십시오. 이는 전기 안전에 대한 조언이 아닙니다.',
             '**구형 GPU가 작동할 것이라고 생각하는 것.** RTX 2080은 RTX 4070 Ti보다 대략 10배 느립니다(대략적인 수치이며 PromptQuorum의 실측이 아닙니다). 최신 GPU 아키텍처는 이전 세대보다 현저히 뛰어납니다.',
             '**모델 가중치 외에도 KV 캐시 VRAM을 고려하지 않는 것:** Q4_K_M의 7B 모델은 4.7GB 가중치입니다 — 하지만 32K 컨텍스트 창을 추가하면 KV 캐시가 ~4GB를 더 추가하여 총 ~8.7GB가 됩니다. 8GB 카드에서는 OOM 오류가 발생합니다. 컨텍스트 길이에 따라 항상 모델 크기에 25~100%를 추가하십시오.',
-            '**하드웨어 비용만을 유일한 비용으로 처리하는 것:** 16GB+ RAM 또는 전용 GPU를 구매할 여유가 없다면 저볼륨 사용에서는 클라우드 API가 더 저렴할 수 있습니다(제공업체의 최신 요금을 확인하십시오). 전체 트레이드오프는 [로컬 LLM vs 클라우드: 비용 분석](/ko/local-llms/local-llm-limitations)을 참조하십시오.',
+            '**하드웨어 비용만을 유일한 비용으로 처리하는 것:** 16GB+ RAM 또는 전용 GPU를 구매할 여유가 없다면 저볼륨 사용에서는 클라우드 API가 더 저렴할 수 있습니다(제공업체의 최신 요금을 확인하십시오). 전체 트레이드오프는 [로컬 LLM vs 클라우드: 비용 분석](/ko/local-llms/local-llms-vs-cloud-apis)을 참조하십시오.',
           ],
         },
         regionalContext: {
           id: 'regional-context',
           title: '로컬 LLM 하드웨어에 적용되는 지역별 규제 규칙은 무엇입니까?',
           content: [
-            '**EU(GDPR + EU AI Act):** 로컬에서 LLM을 실행하면 모든 추론 데이터가 귀하의 인프라 내에 유지되어 추론 단계 자체에서는 GDPR 제44조에 따른 국경 간 데이터 전송 문제를 피할 수 있습니다. EU AI Act의 독립형 고위험 AI 시스템(부속서 III) 의무는 원래 2026년 8월 2일부터 적용될 예정이었으나, 제안된 "Digital Omnibus on AI"는 그 날짜를 2027년 12월 2일로 미루는 내용입니다(규제 대상 제품에 내장된 고위험 AI는 2028년 8월 2일). 최종 갱신 시점에는 입법 상태가 아직 확정되지 않은 것으로 보도되었으므로, 어느 날짜든 EUR-Lex에서 현행 조문을 확인한 뒤 참고하십시오. AI Act 제50조 투명성 의무는 원래 일정대로 적용됩니다. 로컬에서 추론을 실행하면 데이터가 자체 인프라 안에 머물러 데이터 거주 의무를 이행하는 데 도움이 되지만, 배포가 규정을 준수하는지는 여전히 전체 구성에 달려 있습니다.',
+            '**EU(GDPR + EU AI Act):** 로컬에서 LLM을 실행하면 모든 추론 데이터가 귀하의 인프라 내에 유지되어 추론 단계 자체에서는 GDPR 제44조에 따른 국경 간 데이터 전송 문제를 피할 수 있습니다. EU AI Act의 독립형 고위험 AI 시스템(부속서 III) 의무는 원래 2026년 8월 2일부터 적용될 예정이었으나, 2026년 7월 27일 발효된 Digital Omnibus on AI에 따라 2027년 12월 2일로 연기되었습니다(규제 대상 제품에 내장된 고위험 AI는 2028년 8월 2일). AI Act 제50조 투명성 의무는 원래 일정대로 적용됩니다. 로컬에서 추론을 실행하면 데이터가 자체 인프라 안에 머물러 데이터 거주 의무를 이행하는 데 도움이 되지만, 배포가 규정을 준수하는지는 여전히 전체 구성에 달려 있습니다.',
             '**일본(APPI):** 일본의 2022년 APPI 개정은 유출 통지와 국경 간 이전 규칙을 강화했지만, AI에 특화된 데이터 최소화 요구 사항을 부과하지는 않습니다(일반적인 목적 제한 의무에 의존). AI와 더 관련이 깊은 것은 2025년 APPI 개혁 패키지와 일본 최초의 AI법인 AI 촉진법(2025년 6월 시행)으로, 처벌 규정이 없는 혁신 우선 체계입니다. 온프레미스 LLM 하드웨어는 문서 처리와 고객 지원 자동화에서 개인정보를 귀하의 인프라 내에 유지합니다.',
             '**중국:** 중국 국가인터넷정보판공실(CAC)의 생성형 AI 서비스 임시 조치(2023년 8월 시행)는 여론에 영향을 미치는 제공자에게 CAC 보안 평가와 알고리즘 등록 완료를 요구합니다. 2025년 9월 1일부터 중국은 CAC 표시 조치와 국가 표준 GB 45438-2025에 따라 AI 생성 콘텐츠의 표시도 의무화합니다. 오픈 가중치 모델로 로컬 하드웨어를 실행하면 내부 기업 사용에서 API 제공자에 대한 의존을 줄일 수 있지만, 배포가 규정을 준수하는지는 여전히 전체 구성에 달려 있습니다. 이 섹션은 일반적인 개요이며 법률 자문이 아닙니다. 구체적인 배포는 자격을 갖춘 전문가의 검토를 받으십시오.',
           ],
@@ -8615,7 +8590,7 @@ schema: {
             },
             {
               q: 'RTX 5090을 구매해야 합니까, 아니면 RTX 6090을 기다려야 합니까?',
-              a: 'RTX 5090은 사용 가능합니다(2026년 초). RTX 6000 Ada 서버 GPU도 훌륭합니다. 무제한 예산이 없다면 RTX 5090이나 중고 RTX 4090이 유력한 선택지입니다.',
+              a: 'RTX 5090은 Nvidia의 현행 소비자용 최상위 모델로, 신품 소매가는 약 $4,500~4,700이며 MSRP는 $1,999입니다(InsiderLLM, 2026년 11월 27일 갱신). Nvidia는 RTX 6090을 출시하지 않았으므로 지금 필요한 모델에 맞춰 구매하십시오. 더 저렴한 24GB 선택지는 중고 RTX 3090($1,500~1,725)입니다.',
             },
             {
               q: '양자화는 품질에 어떤 영향을 줍니까?',
@@ -8631,7 +8606,7 @@ schema: {
             },
             {
               q: 'Apple Silicon(M1/M2/M3/M4/M5)에서 로컬 LLM을 실행할 수 있습니까?',
-              a: '가능합니다. Apple Silicon은 CPU와 GPU 간에 공유되는 통합 메모리를 사용합니다. M5 Pro(64GB, 307GB/s)는 30B 모델을 잘 실행합니다. M5 Max(128GB, 최대 614GB/s)는 Q4_K_M에서 70B를 약 12~15 tok/sec로 실행할 수 있으며, 다중 GPU 데스크톱보다는 느리지만 조용하고 전력 효율이 좋습니다.',
+              a: '가능합니다. Apple Silicon은 CPU와 GPU 간에 공유되는 통합 메모리를 사용합니다. M5 Pro(64GB, 307GB/s)는 30B 모델을 잘 실행합니다. M5 Max(128GB, 최대 614GB/s)는 Q4_K_M에서 70B를 약 9~11 tok/sec로 실행할 수 있으며, 다중 GPU 데스크톱보다는 느리지만 조용하고 전력 효율이 좋습니다.',
             },
             {
               q: 'GPU 없이 로컬 LLM에 가장 적합한 CPU는 무엇입니까?',
@@ -8647,11 +8622,11 @@ schema: {
             },
             {
               q: '2026년에 16GB VRAM에 최적화된 로컬 LLM은 무엇입니까?',
-              a: 'Mistral Small 3.1 24B Q4_K_M(13GB, 55 tok/sec)이 RTX 4080 / RTX 5080 / RTX 4090 노트북에 유력한 선택입니다. 에이전트 코딩에는: Devstral Small 24B Q4_K_M(16GB, 45 tok/sec). 추론에는: DeepSeek-R1 14B(15GB, 40 tok/sec). Llama 3.3 70B는 맞지 않습니다 — Q4_K_M에서 39GB가 필요합니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
+              a: 'Mistral Small 3.1 24B Q4_K_M(13GB, 55 tok/sec)이 RTX 4080 / RTX 5080 / RTX 4090 노트북에 유력한 선택입니다. 에이전트 코딩에는: Devstral Small 2 (24B) Q4_K_M(16GB, 45 tok/sec). 추론에는: DeepSeek-R1 14B(15GB, 40 tok/sec). Llama 3.3 70B는 맞지 않습니다 — Q4_K_M에서 39GB가 필요합니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
             },
             {
               q: '단일 RTX 4090에서 70B 모델을 좋은 품질로 실행할 수 있습니까?',
-              a: '아니오 — Q4_K_M 품질로는 불가능합니다. Llama 3.3 70B Q4_K_M은 ~39GB VRAM이 필요합니다. RTX 4090은 24GB입니다. Q2_K(~24GB)로 실행할 수 있지만 품질이 눈에 띄게 저하됩니다. 더 나은 선택: Qwen 3.6 27B Q4_K_M(~16GB, SWE-bench Verified 77.2%(개발사 보고), 우수한 밀집 코딩) 또는 DeepSeek-R1 32B Q4_K_M(~19GB, 강력한 추론).',
+              a: '아니오 — Q4_K_M 품질로는 불가능합니다. Llama 3.3 70B Q4_K_M은 ~39GB VRAM이 필요합니다. RTX 4090은 24GB입니다. Q2_K(~26 GB)로 실행할 수 있지만 품질이 눈에 띄게 저하됩니다. 더 나은 선택: Qwen 3.6 27B Q4_K_M(~16GB, SWE-bench Verified 77.2%(개발사 보고), 우수한 밀집 코딩) 또는 DeepSeek-R1 32B Q4_K_M(~19GB, 강력한 추론).',
             },
             {
               q: 'GPU 없이 16GB 시스템 RAM에서 가장 좋은 로컬 LLM은 무엇입니까?',
@@ -8674,16 +8649,16 @@ schema: {
               a: '시스템 RAM은 운영체제와 멀티태스킹을 뒷받침하지만, GPU 가속 추론에서는 GPU VRAM을 넘어서는 모델 용량을 늘려 주지 않습니다. GPU가 있다면 16GB 시스템 RAM으로 충분합니다. GPU가 없다면 32GB 이상의 RAM이 도움이 되지만, 추론 속도는 GPU 기반보다 5~10배 느립니다.',
             },
             {
-              q: 'RTX 5080과 Mac Mini M4 Pro에서 30B 파라미터 모델을 실행할 수 있습니까?',
-              a: 'RTX 5080(16GB VRAM): 30B는 Q4_K_M에서 약 19GB가 필요해 완전히 들어가지 않으며, CPU로의 부분 오프로드(훨씬 느림)나 더 낮은 양자화가 필요합니다. 24B 모델(Q4_K_M에서 약 14GB)은 초당 약 80~120 토큰으로 들어갑니다. Mac Mini M4 Pro(통합 48GB): 30B는 Q4_K_M(약 19GB)으로 macOS 제외 후 남는 약 40GB 안에서 실행되며 초당 20~30 토큰을 냅니다. Q8(28GB)도 들어가지만 컨텍스트용 여유는 많지 않습니다. RTX 5080이 4~6배 빠르지만 휴대성은 떨어지고, Mac은 에너지 효율이 좋지만 더 느립니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
+              q: 'RTX 5080과 Mac mini M5 Pro에서 30B 파라미터 모델을 실행할 수 있습니까?',
+              a: 'RTX 5080(16GB VRAM): 30B는 Q4_K_M에서 약 19GB가 필요해 완전히 들어가지 않으며, CPU로의 부분 오프로드(훨씬 느림)나 더 낮은 양자화가 필요합니다. 24B 모델(Q4_K_M에서 약 14GB)은 초당 약 80~120 토큰으로 들어갑니다. Mac mini M5 Pro(통합 48GB): 30B는 Q4_K_M(약 19GB)으로 macOS 제외 후 남는 약 40GB 안에서 실행되며 초당 20~30 토큰을 냅니다. Q8(28GB)도 들어가지만 컨텍스트용 여유는 많지 않습니다. RTX 5080이 4~6배 빠르지만 휴대성은 떨어지고, Mac은 에너지 효율이 좋지만 더 느립니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
             },
             {
               q: '2026년에 로컬 코딩 LLM을 실행하기 위한 하드웨어 요구 사항은 무엇입니까?',
-              a: '좋은 코딩 성능을 위해서는 RTX 4080이나 RTX 5080 같은 16GB GPU에서 Devstral Small 24B 또는 Mistral Small 3.1 24B를 Q4_K_M으로 사용하십시오(빠듯하게 들어가며 컨텍스트 여유가 적습니다). 최소 사양: RTX 4070 Ti(12GB)에 Qwen3 14B Q4_K_M. 24B 모델은 12GB에 들어가지 않습니다. 32B급 모델에는 24GB가 필요합니다. CPU: 8코어 이상. RAM: 16GB 시스템 RAM. SSD 500GB.',
+              a: '좋은 코딩 성능을 위해서는 RTX 4080이나 RTX 5080 같은 16GB GPU에서 Devstral Small 2 (24B) 또는 Mistral Small 3.1 24B를 Q4_K_M으로 사용하십시오(빠듯하게 들어가며 컨텍스트 여유가 적습니다). 최소 사양: RTX 4070 Ti(12GB)에 Qwen3 14B Q4_K_M. 24B 모델은 12GB에 들어가지 않습니다. 32B급 모델에는 24GB가 필요합니다. CPU: 8코어 이상. RAM: 16GB 시스템 RAM. SSD 500GB.',
             },
             {
               q: 'RTX 3060 12GB는 2026년에도 로컬 LLM에 쓸 만합니까?',
-              a: 'RTX 3060(12GB)은 구형(2021년 아키텍처)입니다. 7B~13B 모델을 Q4로 처리하지만 초당 40~60 토큰을 냅니다. 신품 RTX 5070 또는 RTX 5060 Ti 16GB(Amazon US $679부터 등록, Wccftech, 2026-01-27)는 2~3배 빠릅니다. RTX 3060은 멀티 카드 구성의 보조 GPU로만 보관할 가치가 있습니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
+              a: 'RTX 3060(12GB)은 구형(2021년 아키텍처)입니다. 7B~13B 모델을 Q4로 처리하지만 초당 50–70 토큰을 냅니다. 신품 RTX 5070 또는 RTX 5060 Ti 16GB(~$840부터 등록, GPU 구매 가이드, 2026-12-11)는 2~3배 빠릅니다. RTX 3060은 멀티 카드 구성의 보조 GPU로만 보관할 가치가 있습니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
             },
             {
               q: '7B, 14B, 32B 모델에는 VRAM이 얼마나 필요합니까?',
@@ -8695,7 +8670,7 @@ schema: {
             },
             {
               q: 'RTX 4070 노트북은 LLM 양자화를 지원합니까?',
-              a: '예. RTX 4070 노트북(8GB VRAM)은 7~13B 모델에 대해 Q4 및 Q5 양자화를 지원하며 대체로 초당 50~70 토큰 정도를 냅니다(대략적인 수치이며 PromptQuorum의 실측이 아닙니다). RTX 4090 모바일 GPU(16GB)를 탑재한 고사양 노트북은 최대 24B 모델을 처리합니다. 노트북 추론에는 양자화가 필수이며, 양자화 없이는 8GB VRAM에 3~7B 모델만 들어갑니다.',
+              a: '예. RTX 4070 노트북(8GB VRAM)은 7~13B 모델에 대해 Q4 및 Q5 양자화를 지원하며 대체로 초당 50~70 토큰 정도를 냅니다(대략적인 수치이며 PromptQuorum의 실측이 아닙니다). RTX 4090 모바일 GPU(16GB)를 탑재한 고사양 노트북은 최대 24B 모델을 처리합니다. 노트북 추론에는 양자화가 필수이며, 양자화 없이는 8GB VRAM에 약 3B 모델만 들어갑니다.',
             },
             {
               q: 'AI PC로 로컬 LLM을 완전 오프라인에서 실행하려면 어떤 사양이 필요합니까?',
@@ -8717,11 +8692,11 @@ schema: {
             '[AMD Ryzen AI Max+ 미니 PC (2026)](/ko/local-llms/best-amd-mini-pc-local-llm) -- 컴팩트 시스템: 64~128GB 통합 메모리, 50 TOPS NPU — 30~70B 모델용.',
             '[LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) -- Q4_K_M vs Q8_0 VRAM 표와 품질 트레이드오프',
             '[소비자 하드웨어에서 70B 모델 실행하는 방법](/ko/local-llms/70b-models-consumer-hardware) -- 레이어 오프로딩, 듀얼 GPU 설정, 성능 기대치',
-            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) -- MMLU 및 HumanEval 벤치마크와 함께 각 크기 티어에서 최상위 모델',
+            '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) -- 각 크기 티어의 최상위 모델',
             '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 모든 GPU 티어에 권장되는 러너로 5분 만에 하드웨어 설정',
             '[노트북에서의 로컬 LLM](/ko/local-llms/local-llm-on-laptop) -- 데스크톱 빌드 대비 노트북 추론을 위한 열 관리 및 RAM 팁',
             '[소형 로컬 LLM 모델](/ko/local-llms/small-local-llm-models) -- 유용한 출력을 생성하는 4~8GB VRAM 컴퓨터용 4B 미만 모델',
-            '[2026년 코딩을 위한 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — Qwen3-Coder vs DeepSeek 벤치마크 비교',
+            '[2026년 코딩을 위한 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) — 어떤 하드웨어에서 어떤 코딩 모델을 실행할지',
             '[로컬 LLM을 위한 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models) -- 로컬 모델 제약에 맞게 프롬프트 최적화',
             '[Chain-of-Thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) -- DeepSeek-R1 및 Qwen3에서 추론 품질 향상',
             '[Apple Silicon 로컬 LLM 완전 가이드](/ko/local-llms/apple-silicon-local-llm-guide) -- M1부터 M5 Max까지: 통합 메모리, Metal GPU, 칩 티어별 프레임워크 선택.',
@@ -8759,7 +8734,6 @@ schema: {
             'Tom’s Hardware. (2026). GPU 가격 추적. [www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking](https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking) -- 카드별 현재 미국 가격과 MSRP 비교. 이 가이드의 가격은 일반적인 실거래가이므로 최신 매물을 확인하십시오.',
             'InsiderLLM. (출처 갱신일 2026-10-15). NVIDIA GPU prices rising. [insiderllm.com/guides/nvidia-gpu-prices-rising/](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- RTX 3090, RTX 4090, RTX 5080, RTX 5090의 매물 가격 및 중고 체결 가격 범위와 MSRP 비교. 트래커 데이터이며 견적이나 인용이 아닙니다. 중고 RTX 3090 수치: [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), 미국 체결가, 2026년 11월 13~23일.',
             'llama.cpp contributors. CUDA 스코어보드, 7B Q4_0 토큰 생성. [github.com/ggml-org/llama.cpp/discussions/15013](https://github.com/ggml-org/llama.cpp/discussions/15013) -- RTX 4090(186.2), RTX 5090(290.0), RTX 5070 Ti(176.9 tok/s) 수치에 사용한 개발자 보고 생성 속도. PromptQuorum 실측이 아닙니다.',
-            'Wccftech. (2026-01-27). RTX 5060 Ti 16 GB retail prices. [wccftech.com](https://wccftech.com/gamers-ditch-geforce-rtx-5060-ti-16-gb-as-the-gpu-soars-in-price-significantly/) -- RTX 5060 Ti 16GB는 Amazon US에서 $679부터 등록.',
             'Qwen Team. (2026). "Qwen3.6-27B" 모델 카드. [huggingface.co/Qwen/Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) -- Qwen3.6 27B의 SWE-bench Verified 77.2% 수치의 출처입니다. 개발사가 보고한 수치이며 PromptQuorum의 실측이 아닙니다.',
           ],
         },
@@ -8771,7 +8745,7 @@ schema: {
         'step': [
           { '@type': 'HowToStep', 'position': 1, 'name': 'VRAM 필요량 계산', 'text': '공식 사용: VRAM (GB) = (모델 크기 × 양자화 비트 수) ÷ 8. 예: 4비트의 70B 모델 = (70 × 4) ÷ 8 = 35GB. Q4_K_M은 가중치당 평균 약 4.6비트이므로 ~40GB를 예상하십시오.' },
           { '@type': 'HowToStep', 'position': 2, 'name': 'GPU 티어 선택', 'text': 'VRAM 필요량에 맞는 GPU를 선택하십시오: 8GB(RTX 4060), 12GB(RTX 5070), 16GB(RTX 5080), 24GB(RTX 4090 또는 RTX 3090), 48GB 이상(서버용 GPU 또는 24GB 카드 2장).' },
-          { '@type': 'HowToStep', 'position': 3, 'name': '스토리지 계획', 'text': '7B 모델당 4~5GB를 예산으로 잡으십시오. 모델 10개를 저장하려면 1TB SSD가 필요합니다.' },
+          { '@type': 'HowToStep', 'position': 3, 'name': '스토리지 계획', 'text': '7B 모델당 4~5GB를 예산으로 잡으십시오. 모델 10개 이상이면 2TB SSD를 준비하십시오.' },
           { '@type': 'HowToStep', 'position': 4, 'name': 'KV 캐시 오버헤드 반영', 'text': '8K 컨텍스트에는 VRAM을 25% 추가하고, 32K 컨텍스트에는 100% 추가하십시오. Q4_K_M의 7B 모델(가중치 4.7GB) + 32K 컨텍스트(KV 캐시 4GB) = 총 8.7GB.' },
           { '@type': 'HowToStep', 'position': 5, 'name': '전원 공급 장치 확인', 'text': '각 카드의 제조사 사양 페이지에서 권장 PSU 용량을 확인하고 여유를 두십시오. RTX 4090, RTX 5090 같은 고급 카드는 고용량 PSU가 필요합니다.' },
         ],
@@ -8782,19 +8756,19 @@ schema: {
         'name': '로컬 LLM을 위한 GPU 하드웨어 티어',
         'numberOfItems': 7,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': '예산형($679+)', 'description': '16GB VRAM의 RTX 5060 Ti. 7~13B 모델을 ~60 tok/sec로 실행.' },
+          { '@type': 'ListItem', 'position': 1, 'name': '예산형(~$840)', 'description': '16GB VRAM의 RTX 5060 Ti. 7~13B 모델을 ~60 tok/sec로 실행.' },
           { '@type': 'ListItem', 'position': 2, 'name': '메인스트림(~$880)', 'description': '12GB VRAM의 RTX 5070. 7~14B 모델을 ~90 tok/sec로 실행. 가격 대비 성능이 뛰어난 선택.' },
           { '@type': 'ListItem', 'position': 3, 'name': '중급(~$979)', 'description': '16GB VRAM의 RTX 5070 Ti. 14~24B 모델을 ~110 tok/sec로 실행. 안정적인 성능.' },
           { '@type': 'ListItem', 'position': 4, 'name': '고급(~$1,200–1,600)', 'description': '16GB VRAM의 RTX 5080. 14~24B 모델을 ~130 tok/sec로 실행. 추천.' },
-          { '@type': 'ListItem', 'position': 5, 'name': '최상급(~$4,500~4,700 실거래가)', 'description': '32GB VRAM의 RTX 5090. 경량 오프로드로 Q4_K_M에서 70B를 실행. 7B Q4_0 모델에서 290.0 tok/s. 공급 부족 심화로 가격이 MSRP $1,999를 크게 웃도는 수준으로 유지되고 있습니다.' },
-          { '@type': 'ListItem', 'position': 6, 'name': '서버($7,000+)', 'description': '48~80GB VRAM의 RTX 6000 Ada / A100. 다중 사용자, 24/7 운영. 엔터프라이즈급.' },
+          { '@type': 'ListItem', 'position': 5, 'name': '최상급(~$4,500~4,700 실거래가)', 'description': '32GB VRAM의 RTX 5090. 일부 CPU 오프로드로 Q4_K_M에서 70B를 실행. 7B Q4_0 모델에서 290.0 tok/s. 공급 부족 심화로 가격이 MSRP $1,999를 크게 웃도는 수준으로 유지되고 있습니다.' },
+          { '@type': 'ListItem', 'position': 6, 'name': '서버($7,000+)', 'description': '80~96GB VRAM의 RTX PRO 6000 Blackwell / A100. 다중 사용자, 24/7 운영. 엔터프라이즈급.' },
           { '@type': 'ListItem', 'position': 7, 'name': '데스크톱 AI($6,950)', 'description': '128GB 통합 메모리의 NVIDIA DGX Spark. 대형 MoE 모델을 수용하지만, 밀집형 70B는 ~273GB/s 대역폭 제약으로 인해 ~3 tok/sec에 그칩니다.' },
         ],
       },
       schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        'headline': '로컬 LLM 하드웨어: GPU vs 미니 PC vs Mac 비교',
+        'headline': '로컬 LLM 하드웨어: GPU vs Mac 비교',
         'description': '8GB부터 70B 모델까지 로컬 LLM에 필요한 VRAM과 시스템 요구 사항, 예산별 GPU·Mac 추천, RTX 50 시리즈 현재 시세.',
         'url': 'https://www.promptquorum.com/ko/local-llms/local-llm-hardware-guide',
         'inLanguage': 'ko',
@@ -8841,7 +8815,7 @@ schema: {
             'name': 'RTX 5090을 구매해야 합니까, 아니면 RTX 6090을 기다려야 합니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5090은 사용 가능합니다(2026년 초). RTX 6000 Ada 서버 GPU도 훌륭합니다. 무제한 예산이 없다면 RTX 5090이나 중고 RTX 4090이 유력한 선택지입니다.',
+              'text': 'RTX 5090은 Nvidia의 현행 소비자용 최상위 모델로, 신품 소매가는 약 $4,500~4,700이며 MSRP는 $1,999입니다(InsiderLLM, 2026년 11월 27일 갱신). Nvidia는 RTX 6090을 출시하지 않았으므로 지금 필요한 모델에 맞춰 구매하십시오. 더 저렴한 24GB 선택지는 중고 RTX 3090($1,500~1,725)입니다.',
             },
           },
           {
@@ -8873,7 +8847,7 @@ schema: {
             'name': 'Apple Silicon(M1/M2/M3/M4/M5)에서 로컬 LLM을 실행할 수 있습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '가능합니다. Apple Silicon은 CPU와 GPU 간에 공유되는 통합 메모리를 사용합니다. M5 Pro(64GB, 307GB/s)는 30B 모델을 잘 실행합니다. M5 Max(128GB, 최대 614GB/s)는 Q4_K_M에서 70B를 약 12~15 tok/sec로 실행할 수 있으며, 다중 GPU 데스크톱보다는 느리지만 조용하고 전력 효율이 좋습니다.',
+              'text': '가능합니다. Apple Silicon은 CPU와 GPU 간에 공유되는 통합 메모리를 사용합니다. M5 Pro(64GB, 307GB/s)는 30B 모델을 잘 실행합니다. M5 Max(128GB, 최대 614GB/s)는 Q4_K_M에서 70B를 약 9~11 tok/sec로 실행할 수 있으며, 다중 GPU 데스크톱보다는 느리지만 조용하고 전력 효율이 좋습니다.',
             },
           },
           {
@@ -8905,7 +8879,7 @@ schema: {
             'name': '2026년에 16GB VRAM에 최적화된 로컬 LLM은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Mistral Small 3.1 24B Q4_K_M(13GB, 55 tok/sec)이 RTX 4080 / RTX 5080 / RTX 4090 노트북에 유력한 선택입니다. 에이전트 코딩에는: Devstral Small 24B Q4_K_M(16GB, 45 tok/sec). 추론에는: DeepSeek-R1 14B(15GB, 40 tok/sec). Llama 3.3 70B는 맞지 않습니다 — Q4_K_M에서 39GB가 필요합니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
+              'text': 'Mistral Small 3.1 24B Q4_K_M(13GB, 55 tok/sec)이 RTX 4080 / RTX 5080 / RTX 4090 노트북에 유력한 선택입니다. 에이전트 코딩에는: Devstral Small 2 (24B) Q4_K_M(16GB, 45 tok/sec). 추론에는: DeepSeek-R1 14B(15GB, 40 tok/sec). Llama 3.3 70B는 맞지 않습니다 — Q4_K_M에서 39GB가 필요합니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
             },
           },
           {
@@ -8913,7 +8887,7 @@ schema: {
             'name': '단일 RTX 4090에서 70B 모델을 좋은 품질로 실행할 수 있습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '아니오 — Q4_K_M 품질로는 불가능합니다. Llama 3.3 70B Q4_K_M은 ~39GB VRAM이 필요합니다. RTX 4090은 24GB입니다. Q2_K(~24GB)로 실행할 수 있지만 품질이 눈에 띄게 저하됩니다. 더 나은 선택: Qwen 3.6 27B Q4_K_M(~16GB, SWE-bench Verified 77.2%(개발사 보고), 우수한 밀집 코딩) 또는 DeepSeek-R1 32B Q4_K_M(~19GB, 강력한 추론).',
+              'text': '아니오 — Q4_K_M 품질로는 불가능합니다. Llama 3.3 70B Q4_K_M은 ~39GB VRAM이 필요합니다. RTX 4090은 24GB입니다. Q2_K(~26 GB)로 실행할 수 있지만 품질이 눈에 띄게 저하됩니다. 더 나은 선택: Qwen 3.6 27B Q4_K_M(~16GB, SWE-bench Verified 77.2%(개발사 보고), 우수한 밀집 코딩) 또는 DeepSeek-R1 32B Q4_K_M(~19GB, 강력한 추론).',
             },
           },
           {
@@ -8958,10 +8932,10 @@ schema: {
           },
           {
             '@type': 'Question',
-            'name': 'RTX 5080과 Mac Mini M4 Pro에서 30B 파라미터 모델을 실행할 수 있습니까?',
+            'name': 'RTX 5080과 Mac mini M5 Pro에서 30B 파라미터 모델을 실행할 수 있습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 5080(16GB VRAM): 30B는 Q4_K_M에서 약 19GB가 필요해 완전히 들어가지 않으며, CPU로의 부분 오프로드(훨씬 느림)나 더 낮은 양자화가 필요합니다. 24B 모델(Q4_K_M에서 약 14GB)은 초당 약 80~120 토큰으로 들어갑니다. Mac Mini M4 Pro(통합 48GB): 30B는 Q4_K_M(약 19GB)으로 macOS 제외 후 남는 약 40GB 안에서 실행되며 초당 20~30 토큰을 냅니다. Q8(28GB)도 들어가지만 컨텍스트용 여유는 많지 않습니다. RTX 5080이 4~6배 빠르지만 휴대성은 떨어지고, Mac은 에너지 효율이 좋지만 더 느립니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
+              'text': 'RTX 5080(16GB VRAM): 30B는 Q4_K_M에서 약 19GB가 필요해 완전히 들어가지 않으며, CPU로의 부분 오프로드(훨씬 느림)나 더 낮은 양자화가 필요합니다. 24B 모델(Q4_K_M에서 약 14GB)은 초당 약 80~120 토큰으로 들어갑니다. Mac mini M5 Pro(통합 48GB): 30B는 Q4_K_M(약 19GB)으로 macOS 제외 후 남는 약 40GB 안에서 실행되며 초당 20~30 토큰을 냅니다. Q8(28GB)도 들어가지만 컨텍스트용 여유는 많지 않습니다. RTX 5080이 4~6배 빠르지만 휴대성은 떨어지고, Mac은 에너지 효율이 좋지만 더 느립니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
             },
           },
           {
@@ -8969,7 +8943,7 @@ schema: {
             'name': '2026년에 로컬 코딩 LLM을 실행하기 위한 하드웨어 요구 사항은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '좋은 코딩 성능을 위해서는 RTX 4080이나 RTX 5080 같은 16GB GPU에서 Devstral Small 24B 또는 Mistral Small 3.1 24B를 Q4_K_M으로 사용하십시오(빠듯하게 들어가며 컨텍스트 여유가 적습니다). 최소 사양: RTX 4070 Ti(12GB)에 Qwen3 14B Q4_K_M. 24B 모델은 12GB에 들어가지 않습니다. 32B급 모델에는 24GB가 필요합니다. CPU: 8코어 이상. RAM: 16GB 시스템 RAM. SSD 500GB.',
+              'text': '좋은 코딩 성능을 위해서는 RTX 4080이나 RTX 5080 같은 16GB GPU에서 Devstral Small 2 (24B) 또는 Mistral Small 3.1 24B를 Q4_K_M으로 사용하십시오(빠듯하게 들어가며 컨텍스트 여유가 적습니다). 최소 사양: RTX 4070 Ti(12GB)에 Qwen3 14B Q4_K_M. 24B 모델은 12GB에 들어가지 않습니다. 32B급 모델에는 24GB가 필요합니다. CPU: 8코어 이상. RAM: 16GB 시스템 RAM. SSD 500GB.',
             },
           },
           {
@@ -8977,7 +8951,7 @@ schema: {
             'name': 'RTX 3060 12GB는 2026년에도 로컬 LLM에 쓸 만합니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'RTX 3060(12GB)은 구형(2021년 아키텍처)입니다. 7B~13B 모델을 Q4로 처리하지만 초당 40~60 토큰을 냅니다. 신품 RTX 5070 또는 RTX 5060 Ti 16GB(Amazon US $679부터 등록, Wccftech, 2026-01-27)는 2~3배 빠릅니다. RTX 3060은 멀티 카드 구성의 보조 GPU로만 보관할 가치가 있습니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
+              'text': 'RTX 3060(12GB)은 구형(2021년 아키텍처)입니다. 7B~13B 모델을 Q4로 처리하지만 초당 50–70 토큰을 냅니다. 신품 RTX 5070 또는 RTX 5060 Ti 16GB(~$840부터 등록, GPU 구매 가이드, 2026-12-11)는 2~3배 빠릅니다. RTX 3060은 멀티 카드 구성의 보조 GPU로만 보관할 가치가 있습니다. 속도는 환경에 따라 달라지는 대략적인 수치이며 PromptQuorum의 실측이 아닙니다.',
             },
           },
           {
@@ -9001,7 +8975,7 @@ schema: {
             'name': 'RTX 4070 노트북은 LLM 양자화를 지원합니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '예. RTX 4070 노트북(8GB VRAM)은 7~13B 모델에 대해 Q4 및 Q5 양자화를 지원하며 대체로 초당 50~70 토큰 정도를 냅니다(대략적인 수치이며 PromptQuorum의 실측이 아닙니다). RTX 4090 모바일 GPU(16GB)를 탑재한 고사양 노트북은 최대 24B 모델을 처리합니다. 노트북 추론에는 양자화가 필수이며, 양자화 없이는 8GB VRAM에 3~7B 모델만 들어갑니다.',
+              'text': '예. RTX 4070 노트북(8GB VRAM)은 7~13B 모델에 대해 Q4 및 Q5 양자화를 지원하며 대체로 초당 50~70 토큰 정도를 냅니다(대략적인 수치이며 PromptQuorum의 실측이 아닙니다). RTX 4090 모바일 GPU(16GB)를 탑재한 고사양 노트북은 최대 24B 모델을 처리합니다. 노트북 추론에는 양자화가 필수이며, 양자화 없이는 8GB VRAM에 약 3B 모델만 들어갑니다.',
             },
           },
           {
@@ -9031,7 +9005,5 @@ schema: {
           { '@type': 'ListItem', 'position': 3, 'name': '로컬 LLM 하드웨어 가이드', 'item': 'https://www.promptquorum.com/ko/local-llms/local-llm-hardware-guide' },
         ],
       },
-      gammaEmbedUrl: '/presentations/local-llm-hardware-guide-2026-static.html',
-      gammaDescription: '아래 슬라이드 자료는 12/16/24GB GPU VRAM 티어, 티어별 최적 모델과 VRAM 사용량 및 대략적인 속도 수치, 16GB RAM에서의 CPU 전용 추론, RTX 4070 Ti용 llama.cpp 속도 플래그를 다룹니다. PDF는 로컬 LLM 하드웨어 가이드 2026 참고 카드로 다운로드하십시오.',
     },
   };
