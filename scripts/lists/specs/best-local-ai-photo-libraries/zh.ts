@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**带自由文本搜索的付费桌面应用，适用于Mac或Windows：**{app:excire-foto}。**仅限Windows，带人脸识别：**{app:photolife}。',
       '**按含义查找Android手机上的文件：**{app:media-search}。',
       '**表格中的更多选择：**{app:mylio-photos}（手机与桌面应用）、{app:tonfotos} 和 {app:pictopy}（桌面）以及 {app:facet}（自托管的评分与筛选）。',
+      '**只看某一种系统：**[Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) 和 [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[本地AI应用目录](/directory)：浏览全部本地AI应用，并按类别筛选。',
       '[本地图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：并排比较图像生成、视觉、OCR和照片库工具的指南。',
+      '[本地 AI 照片库对比](/power-local-llm/local-ai-photo-libraries-compared)：按类型整理本地 AI 照片库应用，并对比人脸和场景分析的运行位置、手机应用、导入与 RAW 支持的指南。',
       '[最佳本地AI搜索应用](/power-local-llm/best-local-ai-search-apps)：按含义搜索文件、笔记和网页的应用选择清单。',
       '[最佳本地AI图像生成应用](/power-local-llm/best-local-image-generation-apps)：相反的方向，从文字提示生成新图片。',
+      '[Mac本地AI照片管理应用推荐](/power-local-llm/best-local-ai-photo-libraries-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows本地AI照片管理应用推荐](/power-local-llm/best-local-ai-photo-libraries-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

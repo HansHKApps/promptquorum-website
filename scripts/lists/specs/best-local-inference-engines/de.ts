@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**Smartphone, Raspberry Pi oder anderes Edge-Gerät:** {app:litert-lm} oder {app:mlc-llm}.',
       '**Mehrere Computer als einer:** {app:exo}.',
       '**Eine API im OpenAI-Format vor mehreren Backends:** {app:localai}.',
+      '**Nur ein Betriebssystem:** Für [Mac](/power-local-llm/best-local-inference-engines-for-mac) und [Windows](/power-local-llm/best-local-inference-engines-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -172,6 +173,8 @@ export const copy: ListCopy = {
       '[Lokale KI-Engines im Vergleich](/local-llms/local-ai-engines-compared): ein ausführlicherer Vergleich von acht Engines nach Hardware, Modellgröße und Anwendung.',
       '[llama.cpp vs. Ollama vs. vLLM](/local-llms/llamacpp-vs-ollama-vs-vllm): ein direkter Vergleich dreier weit verbreiteter Engines.',
       '[MLX vs. Ollama vs. llama.cpp auf dem Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): welche Engine für Apple Silicon passt.',
+      '[Beste lokale LLM-Inferenz-Engines für den Mac](/power-local-llm/best-local-inference-engines-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale LLM-Inferenz-Engines für Windows](/power-local-llm/best-local-inference-engines-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

@@ -544,6 +544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A paid desktop app with free-text search, on Mac or Windows:** ${reviewLink('excire-foto', 'en')}. **Windows only, with face recognition:** ${reviewLink('photolife', 'en')}.`,
           `**Finding files on an Android phone by meaning:** ${reviewLink('media-search', 'en')}.`,
           `**More options in the table:** ${reviewLink('mylio-photos', 'en')} (phone and desktop apps), ${reviewLink('tonfotos', 'en')} and ${reviewLink('pictopy', 'en')} (desktop) and ${reviewLink('facet', 'en')} (self-hosted scoring and culling).`,
+          `**One operating system only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) and [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
       },
       pick_immich: {
@@ -691,8 +692,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Local AI app directory](/directory): browse all local AI apps and filter by category.`,
           `[Local Image, Video and Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that compares image generation, vision, OCR and photo library tools side by side.`,
+          `[Local AI Photo Library Apps Compared](/power-local-llm/local-ai-photo-libraries-compared): the guide that sorts local AI photo library apps into kinds and compares where face and scene analysis runs, which have phone apps, how they import photos and how they handle RAW files.`,
           `[Best Local AI Search Apps](/power-local-llm/best-local-ai-search-apps): the pick list for searching files, notes and the web by meaning.`,
           `[Best Local AI Image Generator Apps](/power-local-llm/best-local-image-generation-apps): the opposite direction, from a text prompt to new pictures.`,
+          `[Best Local AI Photo Library Apps for Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac): a separate list for Mac with its own picks.`,
+          `[Best Local AI Photo Library Apps for Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows): a separate list for Windows with its own picks.`,
         ],
       },
     },
@@ -814,6 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Kostenpflichtige Desktop-App mit Freitextsuche, für Mac oder Windows:** ${reviewLink('excire-foto', 'de')}. **Nur Windows, mit Gesichtserkennung:** ${reviewLink('photolife', 'de')}.`,
           `**Dateien auf einem Android-Smartphone nach Bedeutung finden:** ${reviewLink('media-search', 'de')}.`,
           `**Weitere Optionen in der Tabelle:** ${reviewLink('mylio-photos', 'de')} (Smartphone- und Desktop-Apps), ${reviewLink('tonfotos', 'de')} und ${reviewLink('pictopy', 'de')} (Desktop) sowie ${reviewLink('facet', 'de')} (selbst gehostetes Bewerten und Aussortieren).`,
+          `**Nur ein Betriebssystem:** Für [Mac](/de/power-local-llm/best-local-ai-photo-libraries-for-mac) und [Windows](/de/power-local-llm/best-local-ai-photo-libraries-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
       pick_immich: {
@@ -961,8 +966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Verzeichnis lokaler KI-Apps](/de/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           `[Lokale Bild-, Video- und Vision-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-images-video-compared): der Leitfaden, der Bildgenerierung, Vision, OCR und Fotobibliotheks-Werkzeuge nebeneinanderstellt.`,
+          `[Lokale KI-Fotoverwaltung im Vergleich](/de/power-local-llm/local-ai-photo-libraries-compared): der Leitfaden, der lokale KI-Fotoverwaltungs-Apps nach Art sortiert und vergleicht, wo die Gesichts- und Motivanalyse läuft, ob es Smartphone-Apps gibt, wie sie Fotos importieren und wie sie mit RAW-Dateien umgehen.`,
           `[Beste lokale KI-Suchapps](/de/power-local-llm/best-local-ai-search-apps): die Auswahlliste für die Suche nach Dateien, Notizen und Web nach Bedeutung.`,
           `[Beste lokale KI-Bildgenerator-Apps](/de/power-local-llm/best-local-image-generation-apps): die Gegenrichtung, vom Textprompt zu neuen Bildern.`,
+          `[Beste lokale Fotoverwaltung für den Mac](/de/power-local-llm/best-local-ai-photo-libraries-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.`,
+          `[Beste lokale Fotoverwaltung für Windows](/de/power-local-llm/best-local-ai-photo-libraries-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.`,
         ],
       },
     },
@@ -1084,6 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Application de bureau payante avec recherche en texte libre, sur Mac ou Windows :** ${reviewLink('excire-foto', 'fr')}. **Windows seulement, avec reconnaissance faciale :** ${reviewLink('photolife', 'fr')}.`,
           `**Retrouver des fichiers sur un téléphone Android par le sens :** ${reviewLink('media-search', 'fr')}.`,
           `**D’autres options dans le tableau :** ${reviewLink('mylio-photos', 'fr')} (applications mobiles et de bureau), ${reviewLink('tonfotos', 'fr')} et ${reviewLink('pictopy', 'fr')} (bureau) ainsi que ${reviewLink('facet', 'fr')} (notation et tri auto-hébergés).`,
+          `**Un seul système :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-ai-photo-libraries-for-mac) et [Windows](/fr/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
       },
       pick_immich: {
@@ -1231,8 +1240,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Répertoire des applications d’IA locale](/fr/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.`,
           `[Outils locaux d’image, de vidéo et de vision comparés](/fr/power-local-llm/local-llm-images-video-compared) : le guide qui compare côte à côte génération d’images, vision, OCR et outils de photothèque.`,
+          `[Photothèques IA locales comparées](/fr/power-local-llm/local-ai-photo-libraries-compared) : le guide qui classe les photothèques IA locales par type et compare où l’analyse des visages et des scènes s’exécute, la présence d’applications mobiles, l’import des photos et la prise en charge des fichiers RAW.`,
           `[Meilleures applications de recherche IA locales](/fr/power-local-llm/best-local-ai-search-apps) : la liste de choix pour chercher fichiers, notes et web par le sens.`,
           `[Meilleures applications locales de génération d’images](/fr/power-local-llm/best-local-image-generation-apps) : le sens inverse, du prompt texte à de nouvelles images.`,
+          `[Meilleures photothèques IA locales pour Mac](/fr/power-local-llm/best-local-ai-photo-libraries-for-mac) : une liste distincte pour Mac, avec ses propres choix.`,
+          `[Meilleures photothèques IA locales pour Windows](/fr/power-local-llm/best-local-ai-photo-libraries-for-windows) : une liste distincte pour Windows, avec ses propres choix.`,
         ],
       },
     },
@@ -1354,6 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**自由文検索のある有料デスクトップアプリ（Mac・Windows）：**${reviewLink('excire-foto', 'ja')}。**Windows専用で、顔認識あり：**${reviewLink('photolife', 'ja')}。`,
           `**Androidスマホ内のファイルを意味で探す：**${reviewLink('media-search', 'ja')}。`,
           `**表にあるその他の選択肢：**${reviewLink('mylio-photos', 'ja')}（スマホとデスクトップのアプリ）、${reviewLink('tonfotos', 'ja')}と${reviewLink('pictopy', 'ja')}（デスクトップ）、${reviewLink('facet', 'ja')}（セルフホストのスコアリングと選別）。`,
+          `**特定のOSだけ：**[Mac](/ja/power-local-llm/best-local-ai-photo-libraries-for-mac)と[Windows](/ja/power-local-llm/best-local-ai-photo-libraries-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
       pick_immich: {
@@ -1501,8 +1514,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[ローカルAIアプリのディレクトリ](/ja/directory)：すべてのローカルAIアプリをカテゴリ別に絞り込んで探せます。`,
           `[ローカルの画像・動画・ビジョンツール比較](/ja/power-local-llm/local-llm-images-video-compared)：画像生成、ビジョン、OCR、写真ライブラリのツールを並べて比較するガイドです。`,
+          `[ローカルAI写真管理アプリ比較](/ja/power-local-llm/local-ai-photo-libraries-compared)：ローカルAI写真管理アプリを種類別に整理し、顔とシーンの解析が動く場所、スマホアプリの有無、インポート、RAWの扱いを比べるガイドです。`,
           `[ローカルAI検索アプリおすすめ](/ja/power-local-llm/best-local-ai-search-apps)：ファイル、メモ、Webを意味で検索するアプリの選び方です。`,
           `[ローカル画像生成アプリおすすめ](/ja/power-local-llm/best-local-image-generation-apps)：逆方向の用途で、テキストのプロンプトから新しい画像を作るアプリです。`,
+          `[Mac向けローカルAI写真管理アプリおすすめ](/ja/power-local-llm/best-local-ai-photo-libraries-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。`,
+          `[Windows向けローカルAI写真管理アプリおすすめ](/ja/power-local-llm/best-local-ai-photo-libraries-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。`,
         ],
       },
     },
@@ -1624,6 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**带自由文本搜索的付费桌面应用，适用于Mac或Windows：**${reviewLink('excire-foto', 'zh')}。**仅限Windows，带人脸识别：**${reviewLink('photolife', 'zh')}。`,
           `**按含义查找Android手机上的文件：**${reviewLink('media-search', 'zh')}。`,
           `**表格中的更多选择：**${reviewLink('mylio-photos', 'zh')}（手机与桌面应用）、${reviewLink('tonfotos', 'zh')} 和 ${reviewLink('pictopy', 'zh')}（桌面）以及 ${reviewLink('facet', 'zh')}（自托管的评分与筛选）。`,
+          `**只看某一种系统：**[Mac](/zh/power-local-llm/best-local-ai-photo-libraries-for-mac) 和 [Windows](/zh/power-local-llm/best-local-ai-photo-libraries-for-windows) 各有一份单独的列表，有各自的推荐。`,
         ],
       },
       pick_immich: {
@@ -1771,8 +1788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[本地AI应用目录](/zh/directory)：浏览全部本地AI应用，并按类别筛选。`,
           `[本地图像、视频与视觉工具对比](/zh/power-local-llm/local-llm-images-video-compared)：并排比较图像生成、视觉、OCR和照片库工具的指南。`,
+          `[本地 AI 照片库对比](/zh/power-local-llm/local-ai-photo-libraries-compared)：按类型整理本地 AI 照片库应用，并对比人脸和场景分析的运行位置、手机应用、导入与 RAW 支持的指南。`,
           `[最佳本地AI搜索应用](/zh/power-local-llm/best-local-ai-search-apps)：按含义搜索文件、笔记和网页的应用选择清单。`,
           `[最佳本地AI图像生成应用](/zh/power-local-llm/best-local-image-generation-apps)：相反的方向，从文字提示生成新图片。`,
+          `[Mac本地AI照片管理应用推荐](/zh/power-local-llm/best-local-ai-photo-libraries-for-mac)：单独的 Mac 列表，有各自的推荐。`,
+          `[Windows本地AI照片管理应用推荐](/zh/power-local-llm/best-local-ai-photo-libraries-for-windows)：单独的 Windows 列表，有各自的推荐。`,
         ],
       },
     },
@@ -1894,6 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**App de escritorio de pago con búsqueda en texto libre, en Mac o Windows:** ${reviewLink('excire-foto', 'es')}. **Solo Windows, con reconocimiento facial:** ${reviewLink('photolife', 'es')}.`,
           `**Encontrar archivos en un móvil Android por significado:** ${reviewLink('media-search', 'es')}.`,
           `**Más opciones en la tabla:** ${reviewLink('mylio-photos', 'es')} (apps de móvil y escritorio), ${reviewLink('tonfotos', 'es')} y ${reviewLink('pictopy', 'es')} (escritorio) y ${reviewLink('facet', 'es')} (puntuación y selección autoalojadas).`,
+          `**Si solo usas un sistema operativo:** hay una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-ai-photo-libraries-for-mac) y [Windows](/es/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
       },
       pick_immich: {
@@ -2041,8 +2062,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Directorio de apps de IA local](/es/directory): explora todas las apps de IA local y filtra por categoría.`,
           `[Herramientas locales de imagen, vídeo y visión comparadas](/es/power-local-llm/local-llm-images-video-compared): la guía que compara lado a lado generación de imágenes, visión, OCR y herramientas de biblioteca de fotos.`,
+          `[Bibliotecas de fotos con IA local comparadas](/es/power-local-llm/local-ai-photo-libraries-compared): la guía que clasifica las bibliotecas de fotos con IA local por tipo y compara dónde se analizan las caras y las escenas, si tienen apps móviles, cómo importan las fotos y cómo tratan los archivos RAW.`,
           `[Mejores apps de búsqueda con IA local](/es/power-local-llm/best-local-ai-search-apps): la lista de opciones para buscar archivos, notas y la web por significado.`,
           `[Mejores apps locales de generación de imágenes](/es/power-local-llm/best-local-image-generation-apps): la dirección contraria, de un prompt de texto a imágenes nuevas.`,
+          `[Mejores apps de biblioteca de fotos con IA local para Mac](/es/power-local-llm/best-local-ai-photo-libraries-for-mac): una lista aparte para Mac, con sus propias opciones.`,
+          `[Mejores apps de biblioteca de fotos con IA local para Windows](/es/power-local-llm/best-local-ai-photo-libraries-for-windows): una lista aparte para Windows, con sus propias opciones.`,
         ],
       },
     },
@@ -2164,6 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**App desktop pago com busca em texto livre, no Mac ou no Windows:** ${reviewLink('excire-foto', 'pt')}. **Só Windows, com reconhecimento facial:** ${reviewLink('photolife', 'pt')}.`,
           `**Encontrar arquivos em um celular Android por significado:** ${reviewLink('media-search', 'pt')}.`,
           `**Mais opções na tabela:** ${reviewLink('mylio-photos', 'pt')} (apps de celular e desktop), ${reviewLink('tonfotos', 'pt')} e ${reviewLink('pictopy', 'pt')} (desktop) e ${reviewLink('facet', 'pt')} (pontuação e seleção auto-hospedadas).`,
+          `**Se você usa só um sistema operacional:** há uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-ai-photo-libraries-for-mac) e [Windows](/pt/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
       },
       pick_immich: {
@@ -2311,8 +2336,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Diretório de apps de IA local](/pt/directory): explore todos os apps de IA local e filtre por categoria.`,
           `[Ferramentas locais de imagem, vídeo e visão comparadas](/pt/power-local-llm/local-llm-images-video-compared): o guia que compara lado a lado geração de imagens, visão, OCR e ferramentas de biblioteca de fotos.`,
+          `[Bibliotecas de fotos com IA local comparadas](/pt/power-local-llm/local-ai-photo-libraries-compared): o guia que organiza as bibliotecas de fotos com IA local por tipo e compara onde rostos e cenas são analisados, se têm apps de celular, como importam as fotos e como tratam arquivos RAW.`,
           `[Melhores apps de busca com IA local](/pt/power-local-llm/best-local-ai-search-apps): a lista de opções para buscar arquivos, notas e a web por significado.`,
           `[Melhores apps locais de geração de imagens](/pt/power-local-llm/best-local-image-generation-apps): a direção oposta, de um prompt de texto a imagens novas.`,
+          `[Melhores apps de biblioteca de fotos com IA local para Mac](/pt/power-local-llm/best-local-ai-photo-libraries-for-mac): uma lista separada para Mac, com opções próprias.`,
+          `[Melhores apps de biblioteca de fotos com IA local para Windows](/pt/power-local-llm/best-local-ai-photo-libraries-for-windows): uma lista separada para Windows, com opções próprias.`,
         ],
       },
     },
@@ -2434,6 +2462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تطبيق مكتبي مدفوع مع بحث بالنص الحر على Mac أو Windows:** ${reviewLink('excire-foto', 'ar')}. **Windows فقط مع تعرف على الوجوه:** ${reviewLink('photolife', 'ar')}.`,
           `**العثور على ملفات في هاتف Android بحسب المعنى:** ${reviewLink('media-search', 'ar')}.`,
           `**خيارات أخرى في الجدول:** ${reviewLink('mylio-photos', 'ar')} (تطبيقات للهاتف وسطح المكتب) و${reviewLink('tonfotos', 'ar')} و${reviewLink('pictopy', 'ar')} (سطح المكتب) و${reviewLink('facet', 'ar')} (تقييم وفرز مستضافان ذاتيا).`,
+          `**نظام تشغيل واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-ai-photo-libraries-for-mac) و[Windows](/ar/power-local-llm/best-local-ai-photo-libraries-for-windows).`,
         ],
       },
       pick_immich: {
@@ -2581,8 +2610,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory): تصفح جميع تطبيقات الذكاء الاصطناعي المحلي وصفّها بحسب الفئة.`,
           `[مقارنة أدوات الصور والفيديو والرؤية المحلية](/ar/power-local-llm/local-llm-images-video-compared): الدليل الذي يقارن جنبا إلى جنب بين توليد الصور والرؤية وOCR وأدوات مكتبات الصور.`,
+          `[مقارنة تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي](/ar/power-local-llm/local-ai-photo-libraries-compared): الدليل الذي يصنّف تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي حسب النوع ويقارن مكان تحليل الوجوه والمشاهد ووجود تطبيقات للهاتف وطريقة استيراد الصور والتعامل مع ملفات RAW.`,
           `[أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-ai-search-apps): قائمة الاختيار للبحث في الملفات والملاحظات والويب بحسب المعنى.`,
           `[أفضل تطبيقات توليد الصور المحلية](/ar/power-local-llm/best-local-image-generation-apps): الاتجاه المعاكس، من وصف نصي إلى صور جديدة.`,
+          `[أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Mac](/ar/power-local-llm/best-local-ai-photo-libraries-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.`,
+          `[أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Windows](/ar/power-local-llm/best-local-ai-photo-libraries-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.`,
         ],
       },
     },
@@ -2704,6 +2736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**자유 문장 검색이 되는 유료 데스크톱 앱, Mac 또는 Windows:** ${reviewLink('excire-foto', 'ko')}. **Windows 전용, 얼굴 인식 포함:** ${reviewLink('photolife', 'ko')}.`,
           `**Android 휴대폰의 파일을 의미로 찾기:** ${reviewLink('media-search', 'ko')}.`,
           `**표에 있는 다른 선택지:** ${reviewLink('mylio-photos', 'ko')} (휴대폰·데스크톱 앱), ${reviewLink('tonfotos', 'ko')}와 ${reviewLink('pictopy', 'ko')} (데스크톱), ${reviewLink('facet', 'ko')} (셀프호스팅 점수 매기기와 선별).`,
+          `**한 가지 운영체제만 쓸 때:** [Mac](/ko/power-local-llm/best-local-ai-photo-libraries-for-mac)과 [Windows](/ko/power-local-llm/best-local-ai-photo-libraries-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
       pick_immich: {
@@ -2851,8 +2884,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 필터링할 수 있습니다.`,
           `[로컬 이미지·영상·비전 도구 비교](/ko/power-local-llm/local-llm-images-video-compared): 이미지 생성, 비전, OCR, 사진 라이브러리 도구를 나란히 비교하는 가이드입니다.`,
+          `[로컬 AI 사진 관리 앱 비교](/ko/power-local-llm/local-ai-photo-libraries-compared): 로컬 AI 사진 관리 앱을 유형별로 나누고 얼굴과 장면 분석이 실행되는 위치, 스마트폰 앱 유무, 사진 가져오기, RAW 처리를 비교하는 가이드입니다.`,
           `[로컬 AI 검색 앱 추천](/ko/power-local-llm/best-local-ai-search-apps): 파일, 메모, 웹을 의미로 검색하는 앱의 선택 목록입니다.`,
           `[로컬 이미지 생성 앱 추천](/ko/power-local-llm/best-local-image-generation-apps): 반대 방향으로, 텍스트 프롬프트에서 새 이미지를 만드는 앱입니다.`,
+          `[Mac 로컬 AI 사진 관리 앱 추천](/ko/power-local-llm/best-local-ai-photo-libraries-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.`,
+          `[Windows 로컬 AI 사진 관리 앱 추천](/ko/power-local-llm/best-local-ai-photo-libraries-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.`,
         ],
       },
     },

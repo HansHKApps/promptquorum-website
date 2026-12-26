@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**スマートフォン、Raspberry Pi、その他のエッジ機器：**{app:litert-lm}または{app:mlc-llm}。',
       '**複数のコンピューターを1台のように使う：**{app:exo}。',
       '**複数のバックエンドの前に置くOpenAI形式のAPI：**{app:localai}。',
+      '**特定のOSだけ：**[Mac](/power-local-llm/best-local-inference-engines-for-mac)と[Windows](/power-local-llm/best-local-inference-engines-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -172,6 +173,8 @@ export const copy: ListCopy = {
       '[ローカルAIエンジン比較](/local-llms/local-ai-engines-compared)：8つのエンジンを、ハードウェア、モデルサイズ、用途別に詳しく比べた記事です。',
       '[llama.cpp・Ollama・vLLMの比較](/local-llms/llamacpp-vs-ollama-vs-vllm)：広く使われている3つのエンジンを直接比べた記事です。',
       '[MacでのMLX・Ollama・llama.cppの比較](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)：Apple Siliconで使うエンジンの選び方です。',
+      '[Mac向けローカルLLM推論エンジンおすすめ](/power-local-llm/best-local-inference-engines-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルLLM推論エンジンおすすめ](/power-local-llm/best-local-inference-engines-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

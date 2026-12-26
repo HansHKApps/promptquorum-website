@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**O computador inteiro, com um app de desktop:** {app:local-operator} (Mac, Windows, Linux). **Só um Mac:** {app:peekaboo}.',
       '**Apps de desktop do Windows ou do Linux, controlados por um agente de programação que você já usa:** {app:cua}; {app:usecomputer} e {app:deskdive} são opções de linha de comando na tabela.',
       '**Um celular Android:** {app:mika}. **A mesma entrada de dados várias vezes:** {app:openadapt}.',
+      '**Se você usa um Mac:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-computer-use-agents-for-mac).',
     ],
   },
   picks: [
@@ -165,10 +166,12 @@ export const copy: ListCopy = {
     items: [
       '[Diretório de apps de IA local](/directory): explore todos os apps de IA local e filtre por categoria.',
       '[Assistentes de programação, agentes e ferramentas de fluxo de trabalho locais comparados](/power-local-llm/local-llm-code-development-compared): o guia que compara assistentes de programação, frameworks de agentes e agentes autônomos lado a lado.',
+      '[Agentes de IA local para computador e navegador comparados](/power-local-llm/local-ai-computer-use-agents-compared): o guia que organiza os agentes de IA local para computador e navegador por tipo e compara o que eles veem, quais permissões precisam, o que perguntam antes de agir e em quais plataformas rodam.',
       '[Barras laterais de navegador com IA local comparadas](/power-local-llm/local-ai-browser-sidebars-compared): a comparação de barras laterais de IA para navegador que podem usar o Ollama, para perguntas sobre a página em que você está.',
       '[Melhores agentes de IA local](/power-local-llm/best-local-ai-agents): a lista irmã para agentes que executam tarefas de vários passos no seu computador ou servidor.',
       '[Melhores servidores MCP e skills para IA local](/power-local-llm/best-local-mcp-servers): a lista irmã de servidores MCP e skills, com um que dá a um agente de programação acesso ao navegador.',
       '[Segurança de IA agêntica: identidade e controles de acesso](/power-local-llm/agentic-ai-security-identity-access): quais controles de acesso resistem quando um agente tem credenciais permanentes e permissão de escrita.',
+      '[Melhores agentes de IA local para controlar um Mac](/power-local-llm/best-local-computer-use-agents-for-mac): uma lista separada para Mac, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

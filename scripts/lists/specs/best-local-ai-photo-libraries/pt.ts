@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**App desktop pago com busca em texto livre, no Mac ou no Windows:** {app:excire-foto}. **Só Windows, com reconhecimento facial:** {app:photolife}.',
       '**Encontrar arquivos em um celular Android por significado:** {app:media-search}.',
       '**Mais opções na tabela:** {app:mylio-photos} (apps de celular e desktop), {app:tonfotos} e {app:pictopy} (desktop) e {app:facet} (pontuação e seleção auto-hospedadas).',
+      '**Se você usa só um sistema operacional:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) e [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[Diretório de apps de IA local](/directory): explore todos os apps de IA local e filtre por categoria.',
       '[Ferramentas locais de imagem, vídeo e visão comparadas](/power-local-llm/local-llm-images-video-compared): o guia que compara lado a lado geração de imagens, visão, OCR e ferramentas de biblioteca de fotos.',
+      '[Bibliotecas de fotos com IA local comparadas](/power-local-llm/local-ai-photo-libraries-compared): o guia que organiza as bibliotecas de fotos com IA local por tipo e compara onde rostos e cenas são analisados, se têm apps de celular, como importam as fotos e como tratam arquivos RAW.',
       '[Melhores apps de busca com IA local](/power-local-llm/best-local-ai-search-apps): a lista de opções para buscar arquivos, notas e a web por significado.',
       '[Melhores apps locais de geração de imagens](/power-local-llm/best-local-image-generation-apps): a direção oposta, de um prompt de texto a imagens novas.',
+      '[Melhores apps de biblioteca de fotos com IA local para Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de biblioteca de fotos com IA local para Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows): uma lista separada para Windows, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

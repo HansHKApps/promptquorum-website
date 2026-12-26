@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**스마트폰, Raspberry Pi, 기타 엣지 기기:** {app:litert-lm} 또는 {app:mlc-llm}.',
       '**여러 컴퓨터를 하나처럼 사용:** {app:exo}.',
       '**여러 백엔드 앞에 놓는 OpenAI 형식 API:** {app:localai}.',
+      '**한 가지 운영체제만 쓸 때:** [Mac](/power-local-llm/best-local-inference-engines-for-mac)과 [Windows](/power-local-llm/best-local-inference-engines-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -172,6 +173,8 @@ export const copy: ListCopy = {
       '[로컬 AI 엔진 비교](/local-llms/local-ai-engines-compared): 엔진 8개를 하드웨어, 모델 크기, 작업 부하별로 더 자세히 비교한 글입니다.',
       '[llama.cpp, Ollama, vLLM 비교](/local-llms/llamacpp-vs-ollama-vs-vllm): 널리 쓰이는 엔진 3개를 직접 비교한 글입니다.',
       '[Mac에서의 MLX, Ollama, llama.cpp 비교](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): Apple Silicon에서 어떤 엔진을 쓸지 다룹니다.',
+      '[Mac용 로컬 LLM 추론 엔진 추천](/power-local-llm/best-local-inference-engines-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 LLM 추론 엔진 추천](/power-local-llm/best-local-inference-engines-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

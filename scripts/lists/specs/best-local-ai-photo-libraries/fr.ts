@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Application de bureau payante avec recherche en texte libre, sur Mac ou Windows :** {app:excire-foto}. **Windows seulement, avec reconnaissance faciale :** {app:photolife}.',
       '**Retrouver des fichiers sur un téléphone Android par le sens :** {app:media-search}.',
       '**D’autres options dans le tableau :** {app:mylio-photos} (applications mobiles et de bureau), {app:tonfotos} et {app:pictopy} (bureau) ainsi que {app:facet} (notation et tri auto-hébergés).',
+      '**Un seul système :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) et [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[Répertoire des applications d’IA locale](/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.',
       '[Outils locaux d’image, de vidéo et de vision comparés](/power-local-llm/local-llm-images-video-compared) : le guide qui compare côte à côte génération d’images, vision, OCR et outils de photothèque.',
+      '[Photothèques IA locales comparées](/power-local-llm/local-ai-photo-libraries-compared) : le guide qui classe les photothèques IA locales par type et compare où l’analyse des visages et des scènes s’exécute, la présence d’applications mobiles, l’import des photos et la prise en charge des fichiers RAW.',
       '[Meilleures applications de recherche IA locales](/power-local-llm/best-local-ai-search-apps) : la liste de choix pour chercher fichiers, notes et web par le sens.',
       '[Meilleures applications locales de génération d’images](/power-local-llm/best-local-image-generation-apps) : le sens inverse, du prompt texte à de nouvelles images.',
+      '[Meilleures photothèques IA locales pour Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures photothèques IA locales pour Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

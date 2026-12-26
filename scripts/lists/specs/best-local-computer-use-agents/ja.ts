@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**デスクトップアプリでパソコン全体を操作：**{app:local-operator}（Mac、Windows、Linux）。**Macのみ：**{app:peekaboo}。',
       '**すでに使っているコーディングエージェントでWindowsやLinuxのデスクトップアプリを操作：**{app:cua}。{app:usecomputer}と{app:deskdive}は表にあるコマンドラインの選択肢です。',
       '**Androidスマートフォン：**{app:mika}。**同じデータ入力の繰り返し：**{app:openadapt}。',
+      '**Macで使う場合：**[Mac](/power-local-llm/best-local-computer-use-agents-for-mac)には、独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -165,10 +166,12 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込めます。',
       '[ローカルのコーディングアシスタント・エージェント・ワークフローツール比較](/power-local-llm/local-llm-code-development-compared)：コーディングアシスタント、エージェントフレームワーク、自律型エージェントを並べて比較するガイドです。',
+      '[ローカルAIのPC・ブラウザ操作エージェント比較](/power-local-llm/local-ai-computer-use-agents-compared)：ローカルAIのPC・ブラウザ操作エージェントを種類別に整理し、何を見るか、必要な権限、実行前の確認、対応プラットフォームを比べるガイドです。',
       '[ローカルAIブラウザサイドバー比較](/power-local-llm/local-ai-browser-sidebars-compared)：Ollamaを使えるブラウザのAIサイドバーを比べ、今見ているページについて質問する用途向けです。',
       '[ローカルAIエージェントのおすすめ](/power-local-llm/best-local-ai-agents)：パソコンやサーバーで複数ステップの作業を行うエージェント向けの姉妹リストです。',
       '[ローカルAI向けMCPサーバーとスキルのおすすめ](/power-local-llm/best-local-mcp-servers)：MCPサーバーとスキルの姉妹リストで、コーディングエージェントにブラウザへのアクセスを与えるものも含みます。',
       '[エージェント型AIのセキュリティ：IDとアクセス制御](/power-local-llm/agentic-ai-security-identity-access)：エージェントが常時使える認証情報と書き込み権限を持つとき、どのアクセス制御が有効かを扱います。',
+      '[ローカルAIでMacを操作するエージェントおすすめ](/power-local-llm/best-local-computer-use-agents-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

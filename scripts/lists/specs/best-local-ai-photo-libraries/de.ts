@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**Kostenpflichtige Desktop-App mit Freitextsuche, für Mac oder Windows:** {app:excire-foto}. **Nur Windows, mit Gesichtserkennung:** {app:photolife}.',
       '**Dateien auf einem Android-Smartphone nach Bedeutung finden:** {app:media-search}.',
       '**Weitere Optionen in der Tabelle:** {app:mylio-photos} (Smartphone- und Desktop-Apps), {app:tonfotos} und {app:pictopy} (Desktop) sowie {app:facet} (selbst gehostetes Bewerten und Aussortieren).',
+      '**Nur ein Betriebssystem:** Für [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) und [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Bild-, Video- und Vision-Werkzeuge im Vergleich](/power-local-llm/local-llm-images-video-compared): der Leitfaden, der Bildgenerierung, Vision, OCR und Fotobibliotheks-Werkzeuge nebeneinanderstellt.',
+      '[Lokale KI-Fotoverwaltung im Vergleich](/power-local-llm/local-ai-photo-libraries-compared): der Leitfaden, der lokale KI-Fotoverwaltungs-Apps nach Art sortiert und vergleicht, wo die Gesichts- und Motivanalyse läuft, ob es Smartphone-Apps gibt, wie sie Fotos importieren und wie sie mit RAW-Dateien umgehen.',
       '[Beste lokale KI-Suchapps](/power-local-llm/best-local-ai-search-apps): die Auswahlliste für die Suche nach Dateien, Notizen und Web nach Bedeutung.',
       '[Beste lokale KI-Bildgenerator-Apps](/power-local-llm/best-local-image-generation-apps): die Gegenrichtung, vom Textprompt zu neuen Bildern.',
+      '[Beste lokale Fotoverwaltung für den Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale Fotoverwaltung für Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

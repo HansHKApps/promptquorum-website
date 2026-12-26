@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**手机、树莓派或其他边缘设备：**{app:litert-lm} 或 {app:mlc-llm}。',
       '**把几台电脑合成一台：**{app:exo}。',
       '**挡在多种后端前面的 OpenAI 格式 API：**{app:localai}。',
+      '**只看某一种系统：**[Mac](/power-local-llm/best-local-inference-engines-for-mac) 和 [Windows](/power-local-llm/best-local-inference-engines-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -172,6 +173,8 @@ export const copy: ListCopy = {
       '[本地 AI 引擎对比](/local-llms/local-ai-engines-compared)：按硬件、模型大小和工作负载对8款引擎做的更详细对比。',
       '[llama.cpp、Ollama 与 vLLM 对比](/local-llms/llamacpp-vs-ollama-vs-vllm)：对三款常用引擎做的直接对比。',
       '[Mac 上的 MLX、Ollama 与 llama.cpp 对比](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)：在 Apple Silicon 上该用哪款引擎。',
+      '[Mac 本地大模型推理引擎推荐](/power-local-llm/best-local-inference-engines-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 本地大模型推理引擎推荐](/power-local-llm/best-local-inference-engines-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

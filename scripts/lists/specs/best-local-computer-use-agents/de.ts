@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Der ganze Computer, mit einer Desktop-App:** {app:local-operator} (Mac, Windows, Linux). **Nur ein Mac:** {app:peekaboo}.',
       '**Desktop-Apps unter Windows oder Linux, gesteuert von einem Coding-Agenten, den Sie schon nutzen:** {app:cua}; {app:usecomputer} und {app:deskdive} sind Kommandozeilen-Optionen in der Tabelle.',
       '**Ein Android-Smartphone:** {app:mika}. **Immer dieselbe Dateneingabe:** {app:openadapt}.',
+      '**Auf dem Mac:** Für den [Mac](/power-local-llm/best-local-computer-use-agents-for-mac) gibt es eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -165,10 +166,12 @@ export const copy: ListCopy = {
     items: [
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich](/power-local-llm/local-llm-code-development-compared): der Leitfaden, der Coding-Assistenten, Agenten-Frameworks und autonome Agenten nebeneinanderstellt.',
+      '[Lokale Computer-Use-Agenten im Vergleich](/power-local-llm/local-ai-computer-use-agents-compared): der Leitfaden, der lokale Computer-Use-Agenten nach Art sortiert und vergleicht, was sie sehen, welche Berechtigungen sie brauchen, was sie vor einer Aktion nachfragen und auf welchen Plattformen sie laufen.',
       '[Lokale KI-Browser-Seitenleisten im Vergleich](/power-local-llm/local-ai-browser-sidebars-compared): der Vergleich von KI-Seitenleisten im Browser, die Ollama nutzen können, für Fragen zur Seite, auf der Sie sind.',
       '[Beste lokale KI-Agenten](/power-local-llm/best-local-ai-agents): die Schwesterliste für Agenten, die mehrstufige Aufgaben auf Ihrem Computer oder Server erledigen.',
       '[Beste MCP-Server und Skills für lokale KI](/power-local-llm/best-local-mcp-servers): die Schwesterliste für MCP-Server und Skills, darunter einer, der einem Coding-Agenten Browser-Zugriff gibt.',
       '[Agentic AI Security: Identität und Zugriffskontrollen](/power-local-llm/agentic-ai-security-identity-access): welche Zugriffskontrollen greifen, wenn ein Agent dauerhafte Zugangsdaten und Schreibrechte hat.',
+      '[Beste lokale KI-Agenten für den Mac](/power-local-llm/best-local-computer-use-agents-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

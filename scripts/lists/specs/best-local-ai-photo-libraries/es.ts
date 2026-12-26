@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**App de escritorio de pago con búsqueda en texto libre, en Mac o Windows:** {app:excire-foto}. **Solo Windows, con reconocimiento facial:** {app:photolife}.',
       '**Encontrar archivos en un móvil Android por significado:** {app:media-search}.',
       '**Más opciones en la tabla:** {app:mylio-photos} (apps de móvil y escritorio), {app:tonfotos} y {app:pictopy} (escritorio) y {app:facet} (puntuación y selección autoalojadas).',
+      '**Si solo usas un sistema operativo:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) y [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
       '[Herramientas locales de imagen, vídeo y visión comparadas](/power-local-llm/local-llm-images-video-compared): la guía que compara lado a lado generación de imágenes, visión, OCR y herramientas de biblioteca de fotos.',
+      '[Bibliotecas de fotos con IA local comparadas](/power-local-llm/local-ai-photo-libraries-compared): la guía que clasifica las bibliotecas de fotos con IA local por tipo y compara dónde se analizan las caras y las escenas, si tienen apps móviles, cómo importan las fotos y cómo tratan los archivos RAW.',
       '[Mejores apps de búsqueda con IA local](/power-local-llm/best-local-ai-search-apps): la lista de opciones para buscar archivos, notas y la web por significado.',
       '[Mejores apps locales de generación de imágenes](/power-local-llm/best-local-image-generation-apps): la dirección contraria, de un prompt de texto a imágenes nuevas.',
+      '[Mejores apps de biblioteca de fotos con IA local para Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores apps de biblioteca de fotos con IA local para Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows): una lista aparte para Windows, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

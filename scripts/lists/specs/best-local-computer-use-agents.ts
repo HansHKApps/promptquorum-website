@@ -54,6 +54,7 @@ export const en: ListCopy = {
       '**Your whole computer, with a desktop app:** {app:local-operator} (Mac, Windows, Linux). **A Mac only:** {app:peekaboo}.',
       '**Windows or Linux desktop apps, driven by a coding agent you already use:** {app:cua}; {app:usecomputer} and {app:deskdive} are command-line options in the table.',
       '**An Android phone:** {app:mika}. **The same data entry over and over:** {app:openadapt}.',
+      '**On a Mac:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-computer-use-agents-for-mac).',
     ],
   },
   picks: [
@@ -176,10 +177,12 @@ export const en: ListCopy = {
     items: [
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Coding Assistants, Agents & Workflow Tools Compared](/power-local-llm/local-llm-code-development-compared): the guide that compares coding assistants, agent frameworks and autonomous agents side by side.',
+      '[Local AI Computer-Use Agents Compared](/power-local-llm/local-ai-computer-use-agents-compared): the guide that sorts local AI computer-use agents by kind and compares what they see, which permissions they need, what they ask before they act and which platforms they run on.',
       '[Local AI Browser Sidebars Compared](/power-local-llm/local-ai-browser-sidebars-compared): the comparison of AI browser sidebars that can use Ollama, for questions about the page you are on.',
       '[Best Local AI Agents](/power-local-llm/best-local-ai-agents): the sibling list for agents that carry out multi-step tasks on your computer or server.',
       '[Best MCP Servers and Skills for Local AI](/power-local-llm/best-local-mcp-servers): the sibling list for MCP servers and skills, including one that gives a coding agent browser access.',
       '[Agentic AI Security: Identity and Access Controls](/power-local-llm/agentic-ai-security-identity-access): which access controls hold up when an agent has standing credentials and write access.',
+      '[Best Local AI Computer-Use Agents for Mac](/power-local-llm/best-local-computer-use-agents-for-mac): a separate list for Mac with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

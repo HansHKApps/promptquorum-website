@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**데스크톱 앱으로 컴퓨터 전체:** {app:local-operator}(Mac, Windows, Linux). **Mac 전용:** {app:peekaboo}.',
       '**이미 쓰고 있는 코딩 에이전트가 Windows·Linux 데스크톱 앱을 조작하게 하려면:** {app:cua}. {app:usecomputer}와 {app:deskdive}는 표에 있는 명령줄 옵션입니다.',
       '**Android 스마트폰:** {app:mika}. **같은 입력 작업을 반복:** {app:openadapt}.',
+      '**Mac을 쓸 때:** [Mac](/power-local-llm/best-local-computer-use-agents-for-mac)용으로는 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -165,10 +166,12 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 카테고리별로 살펴보고 필터링할 수 있습니다.',
       '[로컬 코딩 도우미, 에이전트, 워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 도우미, 에이전트 프레임워크, 자율 에이전트를 나란히 비교한 가이드입니다.',
+      '[로컬 AI 컴퓨터·브라우저 에이전트 비교](/power-local-llm/local-ai-computer-use-agents-compared): 로컬 AI 컴퓨터·브라우저 에이전트를 유형별로 나누고 무엇을 보는지, 어떤 권한이 필요한지, 실행 전에 무엇을 묻는지, 어느 플랫폼에서 돌아가는지 비교하는 가이드입니다.',
       '[로컬 AI 브라우저 사이드바 비교](/power-local-llm/local-ai-browser-sidebars-compared): 지금 보고 있는 페이지에 대한 질문을 위해 Ollama를 쓸 수 있는 브라우저 사이드바를 비교합니다.',
       '[추천 로컬 AI 에이전트](/power-local-llm/best-local-ai-agents): 내 컴퓨터나 서버에서 여러 단계의 작업을 처리하는 에이전트를 다룬 자매 목록입니다.',
       '[추천 로컬 AI MCP 서버와 스킬](/power-local-llm/best-local-mcp-servers): 코딩 에이전트에게 브라우저 접근을 주는 서버를 포함한 MCP 서버와 스킬의 자매 목록입니다.',
       '[에이전틱 AI 보안: 신원과 접근 제어](/power-local-llm/agentic-ai-security-identity-access): 에이전트가 상시 자격 증명과 쓰기 권한을 가질 때 어떤 접근 제어가 유효한지 다룹니다.',
+      '[로컬 AI로 Mac을 조작하는 컴퓨터 사용 에이전트 추천](/power-local-llm/best-local-computer-use-agents-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

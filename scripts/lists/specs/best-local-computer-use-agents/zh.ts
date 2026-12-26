@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**用桌面应用操控整台电脑：**{app:local-operator}（Mac、Windows、Linux）。**仅限 Mac：**{app:peekaboo}。',
       '**由你已在用的编程智能体驱动 Windows 或 Linux 桌面应用：**{app:cua}；{app:usecomputer} 和 {app:deskdive} 是表中的命令行选项。',
       '**安卓手机：**{app:mika}。**反复做同样的数据录入：**{app:openadapt}。',
+      '**用 Mac 的话：**[Mac](/power-local-llm/best-local-computer-use-agents-for-mac) 有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -165,10 +166,12 @@ export const copy: ListCopy = {
     items: [
       '[本地AI应用目录](/directory)：浏览所有本地AI应用，并按类别筛选。',
       '[本地编程助手、智能体与工作流工具对比](/power-local-llm/local-llm-code-development-compared)：并排比较编程助手、智能体框架和自主智能体的指南。',
+      '[本地AI电脑与浏览器智能体对比](/power-local-llm/local-ai-computer-use-agents-compared)：按类型整理本地 AI 电脑与浏览器智能体，并对比它们能看到什么、需要哪些权限、执行前会询问什么、运行在哪些平台的指南。',
       '[本地AI浏览器侧边栏对比](/power-local-llm/local-ai-browser-sidebars-compared)：比较能使用 Ollama 的AI浏览器侧边栏，适合就当前页面提问。',
       '[本地AI智能体推荐](/power-local-llm/best-local-ai-agents)：面向在你的电脑或服务器上执行多步骤任务的智能体的姊妹清单。',
       '[本地AI的 MCP 服务器与技能推荐](/power-local-llm/best-local-mcp-servers)：MCP 服务器和技能的姊妹清单，其中包括一个给编程智能体提供浏览器访问的。',
       '[智能体AI安全：身份与访问控制](/power-local-llm/agentic-ai-security-identity-access)：当智能体拥有长期凭据和写入权限时，哪些访问控制真正有效。',
+      '[本地AI操控Mac的智能体推荐](/power-local-llm/best-local-computer-use-agents-for-mac)：单独的 Mac 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

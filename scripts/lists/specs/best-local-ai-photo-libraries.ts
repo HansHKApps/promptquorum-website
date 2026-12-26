@@ -55,6 +55,7 @@ export const en: ListCopy = {
       '**A paid desktop app with free-text search, on Mac or Windows:** {app:excire-foto}. **Windows only, with face recognition:** {app:photolife}.',
       '**Finding files on an Android phone by meaning:** {app:media-search}.',
       '**More options in the table:** {app:mylio-photos} (phone and desktop apps), {app:tonfotos} and {app:pictopy} (desktop) and {app:facet} (self-hosted scoring and culling).',
+      '**One operating system only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) and [Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).',
     ],
   },
   picks: [
@@ -177,8 +178,11 @@ export const en: ListCopy = {
     items: [
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Image, Video and Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that compares image generation, vision, OCR and photo library tools side by side.',
+      '[Local AI Photo Library Apps Compared](/power-local-llm/local-ai-photo-libraries-compared): the guide that sorts local AI photo library apps into kinds and compares where face and scene analysis runs, which have phone apps, how they import photos and how they handle RAW files.',
       '[Best Local AI Search Apps](/power-local-llm/best-local-ai-search-apps): the pick list for searching files, notes and the web by meaning.',
       '[Best Local AI Image Generator Apps](/power-local-llm/best-local-image-generation-apps): the opposite direction, from a text prompt to new pictures.',
+      '[Best Local AI Photo Library Apps for Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Photo Library Apps for Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

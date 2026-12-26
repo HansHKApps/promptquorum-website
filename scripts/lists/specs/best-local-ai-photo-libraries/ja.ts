@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**自由文検索のある有料デスクトップアプリ（Mac・Windows）：**{app:excire-foto}。**Windows専用で、顔認識あり：**{app:photolife}。',
       '**Androidスマホ内のファイルを意味で探す：**{app:media-search}。',
       '**表にあるその他の選択肢：**{app:mylio-photos}（スマホとデスクトップのアプリ）、{app:tonfotos}と{app:pictopy}（デスクトップ）、{app:facet}（セルフホストのスコアリングと選別）。',
+      '**特定のOSだけ：**[Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac)と[Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリのディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリ別に絞り込んで探せます。',
       '[ローカルの画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像生成、ビジョン、OCR、写真ライブラリのツールを並べて比較するガイドです。',
+      '[ローカルAI写真管理アプリ比較](/power-local-llm/local-ai-photo-libraries-compared)：ローカルAI写真管理アプリを種類別に整理し、顔とシーンの解析が動く場所、スマホアプリの有無、インポート、RAWの扱いを比べるガイドです。',
       '[ローカルAI検索アプリおすすめ](/power-local-llm/best-local-ai-search-apps)：ファイル、メモ、Webを意味で検索するアプリの選び方です。',
       '[ローカル画像生成アプリおすすめ](/power-local-llm/best-local-image-generation-apps)：逆方向の用途で、テキストのプロンプトから新しい画像を作るアプリです。',
+      '[Mac向けローカルAI写真管理アプリおすすめ](/power-local-llm/best-local-ai-photo-libraries-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAI写真管理アプリおすすめ](/power-local-llm/best-local-ai-photo-libraries-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

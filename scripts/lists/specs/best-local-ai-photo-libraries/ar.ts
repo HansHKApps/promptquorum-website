@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**تطبيق مكتبي مدفوع مع بحث بالنص الحر على Mac أو Windows:** {app:excire-foto}. **Windows فقط مع تعرف على الوجوه:** {app:photolife}.',
       '**العثور على ملفات في هاتف Android بحسب المعنى:** {app:media-search}.',
       '**خيارات أخرى في الجدول:** {app:mylio-photos} (تطبيقات للهاتف وسطح المكتب) و{app:tonfotos} و{app:pictopy} (سطح المكتب) و{app:facet} (تقييم وفرز مستضافان ذاتيا).',
+      '**نظام تشغيل واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac) و[Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows).',
     ],
   },
   picks: [
@@ -166,8 +167,11 @@ export const copy: ListCopy = {
     items: [
       '[دليل تطبيقات الذكاء الاصطناعي المحلي](/directory): تصفح جميع تطبيقات الذكاء الاصطناعي المحلي وصفّها بحسب الفئة.',
       '[مقارنة أدوات الصور والفيديو والرؤية المحلية](/power-local-llm/local-llm-images-video-compared): الدليل الذي يقارن جنبا إلى جنب بين توليد الصور والرؤية وOCR وأدوات مكتبات الصور.',
+      '[مقارنة تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-photo-libraries-compared): الدليل الذي يصنّف تطبيقات مكتبة الصور بالذكاء الاصطناعي المحلي حسب النوع ويقارن مكان تحليل الوجوه والمشاهد ووجود تطبيقات للهاتف وطريقة استيراد الصور والتعامل مع ملفات RAW.',
       '[أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-search-apps): قائمة الاختيار للبحث في الملفات والملاحظات والويب بحسب المعنى.',
       '[أفضل تطبيقات توليد الصور المحلية](/power-local-llm/best-local-image-generation-apps): الاتجاه المعاكس، من وصف نصي إلى صور جديدة.',
+      '[أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Mac](/power-local-llm/best-local-ai-photo-libraries-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Windows](/power-local-llm/best-local-ai-photo-libraries-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

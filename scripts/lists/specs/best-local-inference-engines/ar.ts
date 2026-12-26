@@ -47,6 +47,7 @@ export const copy: ListCopy = {
       '**الهاتف أو Raspberry Pi أو جهاز طرفي آخر:** {app:litert-lm} أو {app:mlc-llm}.',
       '**عدة حواسيب تعمل كحاسوب واحد:** {app:exo}.',
       '**API بصيغة OpenAI أمام عدة واجهات خلفية:** {app:localai}.',
+      '**نظام تشغيل واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-inference-engines-for-mac) و[Windows](/power-local-llm/best-local-inference-engines-for-windows).',
     ],
   },
   picks: [
@@ -172,6 +173,8 @@ export const copy: ListCopy = {
       '[مقارنة محركات الذكاء الاصطناعي المحلي](/local-llms/local-ai-engines-compared): مقارنة أطول لثمانية محركات حسب العتاد وحجم النموذج وحمل العمل.',
       '[مقارنة llama.cpp وOllama وvLLM](/local-llms/llamacpp-vs-ollama-vs-vllm): مقارنة مباشرة بين ثلاثة محركات واسعة الاستخدام.',
       '[مقارنة MLX وOllama وllama.cpp على جهاز Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): أي محرك تستخدم على Apple Silicon.',
+      '[أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك](/power-local-llm/best-local-inference-engines-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل محركات استدلال النماذج اللغوية المحلية على ويندوز](/power-local-llm/best-local-inference-engines-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',
