@@ -123,4 +123,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-offline-translation-apps-open-source': { cats: ['translation'], openSource: true, exclude: ['rikai-translate', 'dodari'] },
   'local-ai-computer-use-agents-compared': { cats: ['computer-browser-agents'], columns: ['interfaces'] },
   'local-ai-terminal-coding-agents-compared': { cats: ['terminal-coding-agents'], columns: ['interfaces'] },
+  'local-llm-routers-gateways-compared': { cats: ['routers-gateways'], columns: ['interfaces'] },
 }
