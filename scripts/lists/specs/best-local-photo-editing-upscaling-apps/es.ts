@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**Montar un flujo repetible de escalado, restauración de rostros y eliminación de fondos:** {app:chainner}.',
       '**Un editor para Mac e iPad:** {app:pixelmator-pro}.',
       '**Recortar fondos:** {app:unbagrnd}; en iPhone, la tabla final también lista {app:ai-cutoutwerk}.',
+      '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) y [Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows).',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[Herramientas locales de imagen, vídeo y visión comparadas](/power-local-llm/local-llm-images-video-compared): la guía que compara las herramientas de generación de imágenes y vídeo con las de visión y OCR, tarea por tarea.',
       '[Edición de fotos y escalado con IA local: apps comparadas](/power-local-llm/local-ai-photo-editing-upscaling-compared): la tabla de funciones lado a lado para escalado, reducción de ruido, eliminación de fondos, complementos, precio y licencia.',
       '[Mejores generadores de imágenes con IA local](/power-local-llm/best-local-image-generation-apps): la dirección contraria, crear imágenes nuevas a partir de texto en lugar de cambiar fotos que ya tienes.',
+      '[Mejores apps locales de edición y ampliación de fotos con IA para Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Las mejores apps locales de edición y escalado de fotos para Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

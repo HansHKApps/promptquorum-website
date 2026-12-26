@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone、iPad、Android：**表に{app:conjure}、{app:genva}、{app:localpix}、{app:sdai}が載っています。',
       '**AUTOMATIC1111、Fooocus、DiffusionBee：**{app:automatic1111-webui}、{app:fooocus}、{app:diffusionbee}は今でもよく知られた名前ですが、ディレクトリ記録では3か月以上更新がないため、表には警告が付いています。{app:stability-matrix}は、AUTOMATIC1111とFooocusをインストールできるインターフェースとして挙げています。',
       '**アプリではなくモデルを探す場合（FLUX、Stable Diffusion 3.5、Qwen-Image）：**モデルファミリーをライセンスとビデオメモリで比較した[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。',
+      '**特定の端末だけ：**[Mac](/power-local-llm/best-local-image-generation-apps-for-mac)には、独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -176,6 +177,7 @@ export const copy: ListCopy = {
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込めます。',
       '[ローカルの画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像・動画の生成ツールとビジョン・OCRツールを、用途ごとに比較するガイドです。',
       '[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)：FLUX、Stable Diffusion 3.5、Qwen-Imageのモデル比較で、ライセンス条件、VRAMの目安、クラウドサービスを扱います。',
+      '[Mac向けローカル画像生成AIアプリおすすめ](/power-local-llm/best-local-image-generation-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

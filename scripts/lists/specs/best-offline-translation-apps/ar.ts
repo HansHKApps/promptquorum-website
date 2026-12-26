@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**الآيفون:** {app:on-device-ai-translator}.',
       '**خادم ترجمة خاص بك أو سكربتاتك:** {app:libretranslate} لواجهة ويب وAPI، و{app:argos-translate} لـPython وسطر الأوامر.',
       '**المانغا أو الروايات المرئية أو ملفات الترجمة المصاحبة لمكتبة وسائط:** هذه مهام أضيق، مثل {app:koharu} للمانغا و{app:lunatranslator} للروايات المرئية و{app:lingarr} لملفات الترجمة المصاحبة؛ ويضم الجدول المزيد.',
+      '**قوائم أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-offline-translation-apps-for-mac) و[Windows](/power-local-llm/best-offline-translation-apps-for-windows) و[التطبيقات مفتوحة المصدر](/power-local-llm/best-offline-translation-apps-open-source).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[مقارنة تطبيقات الترجمة بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-translation-apps-compared): الدليل الذي يقارن تطبيقات الترجمة بحسب الميزات الموثّقة والسعر والترخيص، من صفحات الويب إلى ملفات الترجمة المصاحبة والألعاب.',
       '[مقارنة محلّلات PDF المحلية](/power-local-llm/local-pdf-parsers-compared): لاستخراج النص من المستندات قبل ترجمتها.',
       '[أفضل نموذج لغوي محلي للترجمة](/prompt-bites/best-local-llm-for-translation): أي النماذج المحلية تترجم بحسب زوج اللغتين والترخيص، وهي الخطوة التالية إن شغّلت نموذجًا بنفسك.',
+      '[أفضل تطبيقات الترجمة دون اتصال لجهاز Mac](/power-local-llm/best-offline-translation-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات الترجمة دون اتصال لنظام Windows](/power-local-llm/best-offline-translation-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل تطبيقات الترجمة دون اتصال مفتوحة المصدر](/power-local-llm/best-offline-translation-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone、iPad 或 Android：**表格中列出了 {app:conjure}、{app:genva}、{app:localpix} 和 {app:sdai}。',
       '**AUTOMATIC1111、Fooocus 或 DiffusionBee：**{app:automatic1111-webui}、{app:fooocus} 和 {app:diffusionbee} 仍是人们熟悉的名字，但目录记录显示它们已超过三个月没有更新，因此表格中带有警告。{app:stability-matrix} 把 AUTOMATIC1111 和 Fooocus 列在它可安装的界面中。',
       '**要找模型而不是应用（FLUX、Stable Diffusion 3.5、Qwen-Image）：**请看按许可证和显存对比各模型系列的[本地 AI 图像生成与云端对比](/power-local-llm/local-ai-image-generation-vs-cloud)。',
+      '**只看某一种设备：**[Mac](/power-local-llm/best-local-image-generation-apps-for-mac) 有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -176,6 +177,7 @@ export const copy: ListCopy = {
       '[本地 AI 应用目录](/directory)：浏览所有本地 AI 应用，并按类别筛选。',
       '[本地图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：按用途逐项对比图像和视频生成工具以及视觉和 OCR 工具的指南。',
       '[本地 AI 图像生成与云端对比](/power-local-llm/local-ai-image-generation-vs-cloud)：FLUX、Stable Diffusion 3.5 和 Qwen-Image 的模型对比，包含许可证条款、显存需求和云服务。',
+      '[Mac 本地 AI 绘图应用推荐](/power-local-llm/best-local-image-generation-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

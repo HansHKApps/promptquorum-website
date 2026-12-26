@@ -55,6 +55,7 @@ export const en: ListCopy = {
       '**An iPhone:** {app:on-device-ai-translator}.',
       '**Your own translation server or scripts:** {app:libretranslate} for a web interface and API, {app:argos-translate} for Python and the command line.',
       '**Manga, visual novels or subtitle files for a media library:** these are narrower jobs, for example {app:koharu} for manga, {app:lunatranslator} for visual novels and {app:lingarr} for subtitle files; the table lists more.',
+      '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-offline-translation-apps-for-mac), [Windows](/power-local-llm/best-offline-translation-apps-for-windows) and [open-source apps](/power-local-llm/best-offline-translation-apps-open-source).',
     ],
   },
   picks: [
@@ -178,6 +179,9 @@ export const en: ListCopy = {
       '[Local AI Translation Apps Compared](/power-local-llm/local-ai-translation-apps-compared): the guide that compares translation apps by documented features, price and licence, from web pages to subtitle files and games.',
       '[Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared): for extracting text from documents before you translate them.',
       '[Best Local LLM for Translation Tasks](/prompt-bites/best-local-llm-for-translation): which local models translate by language pair and licence, the next step if you run a model yourself.',
+      '[Best Offline Translation Apps for Mac](/power-local-llm/best-offline-translation-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Offline Translation Apps for Windows](/power-local-llm/best-offline-translation-apps-for-windows): a separate list for Windows with its own picks.',
+      '[Best Open-Source Offline Translation Apps](/power-local-llm/best-offline-translation-apps-open-source): a separate list for open-source apps with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

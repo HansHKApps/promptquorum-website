@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Um iPhone:** {app:on-device-ai-translator}.',
       '**Seu próprio servidor de tradução ou seus scripts:** {app:libretranslate} para uma interface web e uma API, {app:argos-translate} para Python e a linha de comando.',
       '**Mangá, visual novels ou arquivos de legenda para uma mediateca:** são tarefas mais restritas, por exemplo {app:koharu} para mangá, {app:lunatranslator} para visual novels e {app:lingarr} para arquivos de legenda; a tabela traz mais.',
+      '**Se você quer algo mais específico:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-offline-translation-apps-for-mac), [Windows](/power-local-llm/best-offline-translation-apps-for-windows) e [apps de código aberto](/power-local-llm/best-offline-translation-apps-open-source).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[Apps de tradução com IA local comparados](/power-local-llm/local-ai-translation-apps-compared): o guia que compara apps de tradução por recursos documentados, preço e licença, de páginas web a arquivos de legenda e jogos.',
       '[Analisadores de PDF locais comparados](/power-local-llm/local-pdf-parsers-compared): para extrair o texto dos documentos antes de traduzi-los.',
       '[O melhor LLM local para tradução](/prompt-bites/best-local-llm-for-translation): quais modelos locais traduzem por par de idiomas e licença, o próximo passo se você roda um modelo por conta própria.',
+      '[Melhores apps de tradução offline para Mac](/power-local-llm/best-offline-translation-apps-for-mac): uma lista separada para Mac, com opções próprias.',
+      '[Melhores apps de tradução offline para Windows](/power-local-llm/best-offline-translation-apps-for-windows): uma lista separada para Windows, com opções próprias.',
+      '[Melhores apps de tradução offline de código aberto](/power-local-llm/best-offline-translation-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**iPhone：**{app:on-device-ai-translator}。',
       '**自分の翻訳サーバーやスクリプト：**WebインターフェースとAPIが欲しければ{app:libretranslate}、Pythonとコマンドラインなら{app:argos-translate}。',
       '**マンガ、ビジュアルノベル、メディアライブラリ向けの字幕ファイル：**これらはより限られた用途です。たとえばマンガは{app:koharu}、ビジュアルノベルは{app:lunatranslator}、字幕ファイルは{app:lingarr}です。日本語と英語だけを双方向に訳すなら、{app:rikai-translate}（日本語と英語のオフライン翻訳モデル）もあり、表にはさらに載せています。',
+      '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-offline-translation-apps-for-mac)、[Windows](/power-local-llm/best-offline-translation-apps-for-windows)、[オープンソース](/power-local-llm/best-offline-translation-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[ローカルAI翻訳アプリ比較](/power-local-llm/local-ai-translation-apps-compared)：Webページから字幕ファイル、ゲームまで、翻訳アプリを文書化された機能、価格、ライセンスで比較するガイドです。',
       '[ローカルPDFパーサー比較](/power-local-llm/local-pdf-parsers-compared)：翻訳の前に文書からテキストを取り出すためのガイドです。',
       '[翻訳に最適なローカルLLM](/prompt-bites/best-local-llm-for-translation)：言語の組み合わせとライセンスで見たローカルモデルの翻訳。自分でモデルを動かす場合の次のステップです。',
+      '[Mac向けオフライン翻訳アプリおすすめ](/power-local-llm/best-offline-translation-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けオフライン翻訳アプリおすすめ](/power-local-llm/best-offline-translation-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのオフライン翻訳アプリおすすめ](/power-local-llm/best-offline-translation-apps-open-source)：オープンソースのアプリに絞った別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

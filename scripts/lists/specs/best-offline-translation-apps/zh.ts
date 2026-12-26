@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**iPhone：**{app:on-device-ai-translator}。',
       '**自己的翻译服务器或脚本：**要网页界面和 API 用 {app:libretranslate}，要 Python 和命令行用 {app:argos-translate}。',
       '**漫画、视觉小说或媒体库的字幕文件：**这些是更窄的用途，例如漫画用 {app:koharu}，视觉小说用 {app:lunatranslator}，字幕文件用 {app:lingarr}；表格中还有更多。',
+      '**更窄的列表：**[Mac](/power-local-llm/best-offline-translation-apps-for-mac)、[Windows](/power-local-llm/best-offline-translation-apps-for-windows) 和 [开源软件](/power-local-llm/best-offline-translation-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[本地 AI 翻译应用对比](/power-local-llm/local-ai-translation-apps-compared)：按文档记载的功能、价格和许可证对比翻译应用的指南，范围从网页到字幕文件和游戏。',
       '[本地 PDF 解析器对比](/power-local-llm/local-pdf-parsers-compared)：翻译之前，先从文档中提取文本。',
       '[最适合翻译的本地大模型](/prompt-bites/best-local-llm-for-translation)：按语言组合和许可证看哪些本地模型适合翻译，是自己运行模型时的下一步。',
+      '[Mac 离线翻译软件推荐](/power-local-llm/best-offline-translation-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 离线翻译软件推荐](/power-local-llm/best-offline-translation-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
+      '[开源离线翻译软件推荐](/power-local-llm/best-offline-translation-apps-open-source)：单独的开源软件列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

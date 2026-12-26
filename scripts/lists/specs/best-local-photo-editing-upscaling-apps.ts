@@ -57,6 +57,7 @@ export const en: ListCopy = {
       '**Build a repeatable pipeline of upscaling, face restoration and background removal:** {app:chainner}.',
       '**One editor for Mac and iPad:** {app:pixelmator-pro}.',
       '**Cut out backgrounds:** {app:unbagrnd}; on an iPhone, the table at the end also lists {app:ai-cutoutwerk}.',
+      '**One device only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) and [Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows).',
     ],
   },
   picks: [
@@ -189,6 +190,8 @@ export const en: ListCopy = {
       '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared): the guide that compares image and video generation tools with vision and OCR tools, one job at a time.',
       '[Local AI Photo Editing and Upscaling Apps Compared](/power-local-llm/local-ai-photo-editing-upscaling-compared): the side-by-side feature table for upscaling, noise reduction, background removal, plug-ins, price and licence.',
       '[Best Local AI Image Generator Apps](/power-local-llm/best-local-image-generation-apps): the other direction, making new images from text instead of changing photos you already have.',
+      '[Best Local AI Photo Editing and Upscaling Apps for Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac): a separate list for Mac with its own picks.',
+      '[Best Local AI Photo Editing and Upscaling Apps for Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows): a separate list for Windows with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Un iPhone:** {app:on-device-ai-translator}.',
       '**Tu propio servidor de traducción o tus scripts:** {app:libretranslate} para una interfaz web y una API, {app:argos-translate} para Python y la línea de comandos.',
       '**Manga, novelas visuales o archivos de subtítulos para una mediateca:** son tareas más acotadas, por ejemplo {app:koharu} para manga, {app:lunatranslator} para novelas visuales y {app:lingarr} para archivos de subtítulos; la tabla incluye más.',
+      '**Si buscas algo más concreto:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-offline-translation-apps-for-mac), [Windows](/power-local-llm/best-offline-translation-apps-for-windows) y [apps de código abierto](/power-local-llm/best-offline-translation-apps-open-source).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[Apps de traducción con IA local comparadas](/power-local-llm/local-ai-translation-apps-compared): la guía que compara apps de traducción por funciones documentadas, precio y licencia, desde páginas web hasta archivos de subtítulos y juegos.',
       '[Analizadores de PDF locales comparados](/power-local-llm/local-pdf-parsers-compared): para extraer el texto de los documentos antes de traducirlos.',
       '[El mejor LLM local para traducir](/prompt-bites/best-local-llm-for-translation): qué modelos locales traducen por par de idiomas y licencia, el siguiente paso si ejecutas un modelo tú mismo.',
+      '[Mejores apps de traducción sin conexión para Mac](/power-local-llm/best-offline-translation-apps-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores apps de traducción sin conexión para Windows](/power-local-llm/best-offline-translation-apps-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores apps de traducción de código abierto sin conexión](/power-local-llm/best-offline-translation-apps-open-source): una lista aparte para apps de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

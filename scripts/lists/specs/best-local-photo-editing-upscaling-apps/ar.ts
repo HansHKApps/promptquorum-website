@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**بناء مسار قابل للتكرار يجمع رفع الدقة واستعادة الوجوه وإزالة الخلفية:** {app:chainner}.',
       '**محرر واحد لـ Mac وiPad:** {app:pixelmator-pro}.',
       '**قص الخلفيات:** {app:unbagrnd}؛ وعلى iPhone يضم الجدول الأخير أيضًا {app:ai-cutoutwerk}.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) و[Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows).',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[مقارنة أدوات الصور والفيديو والرؤية المحلية](/power-local-llm/local-llm-images-video-compared): الدليل الذي يقارن أدوات توليد الصور والفيديو بأدوات الرؤية والتعرف الضوئي على الحروف، مهمة بمهمة.',
       '[تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-photo-editing-upscaling-compared): جدول الميزات جنبًا إلى جنب لرفع الدقة وإزالة التشويش وإزالة الخلفية والإضافات والسعر والرخصة.',
       '[أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-image-generation-apps): الاتجاه المعاكس، أي إنشاء صور جديدة من نص بدل تعديل صور موجودة لديك.',
+      '[أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل تطبيقات الذكاء الاصطناعي المحلي لتحرير الصور وتكبيرها على Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

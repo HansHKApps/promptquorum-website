@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**Construire une chaîne reproductible d’upscaling, de restauration de visages et de suppression d’arrière-plan :** {app:chainner}.',
       '**Un seul éditeur pour Mac et iPad :** {app:pixelmator-pro}.',
       '**Détourer des arrière-plans :** {app:unbagrnd} ; sur iPhone, le tableau final liste aussi {app:ai-cutoutwerk}.',
+      '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) et [Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows).',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[Outils locaux d’image, de vidéo et de vision : comparatif](/power-local-llm/local-llm-images-video-compared) : le guide qui compare les outils de génération d’images et de vidéos avec les outils de vision et d’OCR, tâche par tâche.',
       '[Retouche photo et upscaling par IA locale : comparatif](/power-local-llm/local-ai-photo-editing-upscaling-compared) : le tableau de fonctions côte à côte pour l’upscaling, le débruitage, la suppression d’arrière-plan, les modules, le prix et la licence.',
       '[Meilleurs générateurs d’images IA locaux](/power-local-llm/best-local-image-generation-apps) : le sens inverse, créer de nouvelles images à partir d’un texte au lieu de modifier des photos existantes.',
+      '[Meilleures applications locales de retouche photo et d’upscaling pour Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications locales de retouche photo et d’upscaling pour Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

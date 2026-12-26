@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**아이폰:** {app:on-device-ai-translator}.',
       '**직접 운영하는 번역 서버나 스크립트:** 웹 인터페이스와 API가 필요하면 {app:libretranslate}, 파이썬과 명령줄이면 {app:argos-translate}.',
       '**만화, 비주얼 노벨, 미디어 라이브러리용 자막 파일:** 더 좁은 용도입니다. 예를 들어 만화는 {app:koharu}, 비주얼 노벨은 {app:lunatranslator}, 자막 파일은 {app:lingarr}이며, 표에 더 많은 앱이 있습니다.',
+      '**더 좁힌 목록:** [Mac](/power-local-llm/best-offline-translation-apps-for-mac), [Windows](/power-local-llm/best-offline-translation-apps-for-windows), [오픈소스](/power-local-llm/best-offline-translation-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[로컬 AI 번역 앱 비교](/power-local-llm/local-ai-translation-apps-compared): 웹 페이지부터 자막 파일과 게임까지, 번역 앱을 문서화된 기능, 가격, 라이선스로 비교하는 가이드입니다.',
       '[로컬 PDF 파서 비교](/power-local-llm/local-pdf-parsers-compared): 번역하기 전에 문서에서 텍스트를 추출하려는 경우를 위한 가이드입니다.',
       '[번역 작업에 맞는 최고의 로컬 LLM](/prompt-bites/best-local-llm-for-translation): 언어 조합과 라이선스별로 본 로컬 모델의 번역으로, 모델을 직접 실행할 때의 다음 단계입니다.',
+      '[Mac용 오프라인 번역 앱 추천](/power-local-llm/best-offline-translation-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 오프라인 번역 앱 추천](/power-local-llm/best-offline-translation-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 오프라인 번역 앱 추천](/power-local-llm/best-offline-translation-apps-open-source): 오픈소스 앱 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

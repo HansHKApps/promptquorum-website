@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**搭建可重复的放大、人脸修复和去背景流程：**{app:chainner}。',
       '**一款同时支持 Mac 和 iPad 的编辑器：**{app:pixelmator-pro}。',
       '**抠出背景：**{app:unbagrnd}；iPhone 上，文末的表格还列出了 {app:ai-cutoutwerk}。',
+      '**只看某一种设备：**[Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) 和 [Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[本地图像、视频与视觉工具对比](/power-local-llm/local-llm-images-video-compared)：按任务对比图像和视频生成工具与视觉、OCR 工具的指南。',
       '[本地 AI 照片编辑与画质放大应用对比](/power-local-llm/local-ai-photo-editing-upscaling-compared)：并排列出放大、降噪、去背景、插件、价格和许可证的功能表。',
       '[本地 AI 图像生成应用推荐 8 款](/power-local-llm/best-local-image-generation-apps)：相反的方向，根据文字生成新图片，而不是修改已有的照片。',
+      '[Mac 本地 AI 照片编辑与放大应用推荐](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',
+      '[Windows 本地 AI 照片编辑与放大应用推荐](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows)：单独的 Windows 列表，有各自的推荐。',
     ],
   },
   breadcrumbHome: '首页',

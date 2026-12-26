@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Un iPhone :** {app:on-device-ai-translator}.',
       '**Votre propre serveur de traduction ou vos scripts :** {app:libretranslate} pour une interface web et une API, {app:argos-translate} pour Python et la ligne de commande.',
       '**Manga, romans visuels ou fichiers de sous-titres pour une médiathèque :** ce sont des tâches plus étroites, par exemple {app:koharu} pour les manga, {app:lunatranslator} pour les romans visuels et {app:lingarr} pour les fichiers de sous-titres ; le tableau en liste d’autres.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-offline-translation-apps-for-mac), [Windows](/power-local-llm/best-offline-translation-apps-for-windows) et les [applications open source](/power-local-llm/best-offline-translation-apps-open-source).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[Applications de traduction d’IA locale comparées](/power-local-llm/local-ai-translation-apps-compared) : le guide qui compare les applications de traduction selon les fonctions documentées, le prix et la licence, des pages web aux fichiers de sous-titres et aux jeux.',
       '[Analyseurs de PDF locaux comparés](/power-local-llm/local-pdf-parsers-compared) : pour extraire le texte des documents avant de les traduire.',
       '[Le meilleur LLM local pour la traduction](/prompt-bites/best-local-llm-for-translation) : quels modèles locaux traduisent par paire de langues et par licence, l’étape suivante si vous faites tourner un modèle vous-même.',
+      '[Meilleures applications de traduction hors ligne pour Mac](/power-local-llm/best-offline-translation-apps-for-mac) : une liste distincte pour Mac, avec ses propres choix.',
+      '[Meilleures applications de traduction hors ligne pour Windows](/power-local-llm/best-offline-translation-apps-for-windows) : une liste distincte pour Windows, avec ses propres choix.',
+      '[Meilleures applications de traduction open source hors ligne](/power-local-llm/best-offline-translation-apps-open-source) : une liste distincte pour les applications open source, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',

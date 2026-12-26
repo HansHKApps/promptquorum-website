@@ -45,6 +45,7 @@ export const copy: ListCopy = {
       '**Ein iPhone:** {app:on-device-ai-translator}.',
       '**Ein eigener Übersetzungsserver oder eigene Skripte:** {app:libretranslate} mit Weboberfläche und API, {app:argos-translate} für Python und die Kommandozeile.',
       '**Manga, Visual Novels oder Untertitel-Dateien für eine Mediathek:** Das sind engere Aufgaben, etwa {app:koharu} für Manga, {app:lunatranslator} für Visual Novels und {app:lingarr} für Untertitel-Dateien; die Tabelle führt weitere auf.',
+      '**Eine engere Auswahl:** Für den [Mac](/power-local-llm/best-offline-translation-apps-for-mac), für [Windows](/power-local-llm/best-offline-translation-apps-for-windows) und für [Open-Source-Apps](/power-local-llm/best-offline-translation-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[Lokale KI-Übersetzungs-Apps im Vergleich](/power-local-llm/local-ai-translation-apps-compared): der Leitfaden, der Übersetzungs-Apps nach dokumentierten Funktionen, Preis und Lizenz vergleicht, von Webseiten bis zu Untertitel-Dateien und Spielen.',
       '[Lokale PDF-Parser im Vergleich](/power-local-llm/local-pdf-parsers-compared): zum Auslesen von Text aus Dokumenten, bevor Sie sie übersetzen.',
       '[Das beste lokale LLM für Übersetzungen](/prompt-bites/best-local-llm-for-translation): welche lokalen Modelle nach Sprachpaar und Lizenz übersetzen, der nächste Schritt, wenn Sie selbst ein Modell betreiben.',
+      '[Beste Offline-Übersetzungs-Apps für den Mac](/power-local-llm/best-offline-translation-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste Offline-Übersetzungs-Apps für Windows](/power-local-llm/best-offline-translation-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
+      '[Beste Open-Source-Offline-Übersetzungs-Apps](/power-local-llm/best-offline-translation-apps-open-source): eine eigene Liste für Open-Source-Apps mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

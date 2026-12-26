@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**アップスケール、顔の修復、背景削除をつなぐ繰り返し用パイプラインを作る：**{app:chainner}。',
       '**MacとiPadで使える1本のエディター：**{app:pixelmator-pro}。',
       '**背景を切り抜く：**{app:unbagrnd}。iPhoneでは、末尾の表に{app:ai-cutoutwerk}も載っています。',
+      '**特定の端末だけ：**[Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)と[Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[ローカル画像・動画・ビジョンツール比較](/power-local-llm/local-llm-images-video-compared)：画像・動画の生成ツールとビジョン・OCRツールを、用途ごとに比較するガイドです。',
       '[ローカルAI写真編集・アップスケールアプリ比較](/power-local-llm/local-ai-photo-editing-upscaling-compared)：アップスケール、ノイズ除去、背景削除、プラグイン、価格、ライセンスを並べて比べる機能表です。',
       '[ローカル画像生成AIアプリおすすめ8選](/power-local-llm/best-local-image-generation-apps)：既存の写真を変えるのではなく、テキストから新しい画像を作る逆方向のリストです。',
+      '[Mac向けローカルAI写真編集・高画質化アプリおすすめ](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windows向けローカルAI写真編集・高画質化アプリおすすめ](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

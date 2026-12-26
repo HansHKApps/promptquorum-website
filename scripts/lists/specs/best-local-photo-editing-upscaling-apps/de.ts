@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**Eine wiederholbare Pipeline aus Upscaling, Gesichtsrestaurierung und Hintergrundentfernung bauen:** {app:chainner}.',
       '**Ein Editor für Mac und iPad:** {app:pixelmator-pro}.',
       '**Hintergründe freistellen:** {app:unbagrnd}; für das iPhone führt die Tabelle am Ende zusätzlich {app:ai-cutoutwerk} auf.',
+      '**Nur ein bestimmtes Gerät:** Für den [Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) und für [Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[Lokale KI für Bild, Video und Vision im Vergleich](/power-local-llm/local-llm-images-video-compared): der Leitfaden, der Bild- und Videoerzeugung mit Vision- und OCR-Werkzeugen aufgabenweise vergleicht.',
       '[Lokale KI-Apps für Fotobearbeitung und Upscaling im Vergleich](/power-local-llm/local-ai-photo-editing-upscaling-compared): die Funktionstabelle zu Upscaling, Entrauschen, Hintergrundentfernung, Plug-ins, Preis und Lizenz.',
       '[Beste lokale KI-Bildgenerator-Apps](/power-local-llm/best-local-image-generation-apps): die Gegenrichtung, neue Bilder aus Text zu erzeugen, statt vorhandene Fotos zu verändern.',
+      '[Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren unter Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

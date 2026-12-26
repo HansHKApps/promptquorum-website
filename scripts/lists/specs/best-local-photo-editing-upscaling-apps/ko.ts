@@ -46,6 +46,7 @@ export const copy: ListCopy = {
       '**확대, 얼굴 복원, 배경 제거를 이어 반복 사용 가능한 파이프라인 구성:** {app:chainner}.',
       '**Mac과 iPad에서 쓰는 편집기 하나:** {app:pixelmator-pro}.',
       '**배경 제거:** {app:unbagrnd}. iPhone에서는 끝의 표에 {app:ai-cutoutwerk}도 나와 있습니다.',
+      '**한 가지 기기만 쓸 때:** [Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)과 [Windows](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -178,6 +179,8 @@ export const copy: ListCopy = {
       '[로컬 이미지·영상·비전 도구 비교](/power-local-llm/local-llm-images-video-compared): 이미지·영상 생성 도구와 비전·OCR 도구를 작업별로 비교하는 가이드입니다.',
       '[로컬 AI 사진 편집·업스케일링 앱 비교](/power-local-llm/local-ai-photo-editing-upscaling-compared): 업스케일링, 노이즈 제거, 배경 제거, 플러그인, 가격, 라이선스를 나란히 비교하는 기능 표입니다.',
       '[로컬 AI 이미지 생성 앱 추천 8선](/power-local-llm/best-local-image-generation-apps): 이미 가진 사진을 바꾸는 대신 텍스트로 새 이미지를 만드는 반대 방향의 목록입니다.',
+      '[Mac용 로컬 AI 사진 편집·업스케일 앱 추천](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 사진 편집·업스케일링 앱 추천](/power-local-llm/best-local-photo-editing-upscaling-apps-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone أو iPad أو Android:** يسرد الجدول {app:conjure} و{app:genva} و{app:localpix} و{app:sdai}.',
       '**AUTOMATIC1111 أو Fooocus أو DiffusionBee:** تبقى {app:automatic1111-webui} و{app:fooocus} و{app:diffusionbee} أسماء معروفة، لكن سجلات الدليل لا تُظهر لها تحديثًا منذ أكثر من ثلاثة أشهر، لذلك يحمل الجدول تحذيرًا. ويذكر {app:stability-matrix} AUTOMATIC1111 وFooocus ضمن الواجهات التي يثبّتها.',
       '**نموذج لا تطبيق (FLUX وStable Diffusion 3.5 وQwen-Image):** راجع [توليد الصور بالذكاء الاصطناعي المحلي مقابل السحابة](/power-local-llm/local-ai-image-generation-vs-cloud) الذي يقارن عائلات النماذج بحسب الرخصة وذاكرة الفيديو.',
+      '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لجهاز [Mac](/power-local-llm/best-local-image-generation-apps-for-mac).',
     ],
   },
   picks: [
@@ -176,6 +177,7 @@ export const copy: ListCopy = {
       '[دليل تطبيقات الذكاء الاصطناعي المحلي](/directory): تصفّح جميع تطبيقات الذكاء الاصطناعي المحلي وصنّفها بحسب الفئة.',
       '[مقارنة أدوات الصور والفيديو والرؤية المحلية](/power-local-llm/local-llm-images-video-compared): الدليل الذي يقارن أدوات توليد الصور والفيديو بأدوات الرؤية والتعرف الضوئي على الحروف، مهمة بعد أخرى.',
       '[توليد الصور بالذكاء الاصطناعي المحلي مقابل السحابة](/power-local-llm/local-ai-image-generation-vs-cloud): مقارنة نماذج FLUX وStable Diffusion 3.5 وQwen-Image مع شروط الرخص واحتياجات VRAM والخدمات السحابية.',
+      '[أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac](/power-local-llm/best-local-image-generation-apps-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

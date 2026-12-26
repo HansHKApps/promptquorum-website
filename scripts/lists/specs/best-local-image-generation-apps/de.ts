@@ -44,6 +44,7 @@ export const copy: ListCopy = {
       '**iPhone, iPad oder Android:** Die Tabelle führt {app:conjure}, {app:genva}, {app:localpix} und {app:sdai} auf.',
       '**AUTOMATIC1111, Fooocus oder DiffusionBee:** {app:automatic1111-webui}, {app:fooocus} und {app:diffusionbee} sind weiterhin bekannte Namen, doch laut Verzeichnis gab es seit mehr als drei Monaten kein Update, deshalb trägt die Tabelle eine Warnung. {app:stability-matrix} nennt AUTOMATIC1111 und Fooocus unter den Oberflächen, die es installiert.',
       '**Ein Modell statt einer App (FLUX, Stable Diffusion 3.5, Qwen-Image):** siehe [Lokale KI-Bilder vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud), das Modellfamilien nach Lizenz und Grafikspeicher vergleicht.',
+      '**Nur ein bestimmtes Gerät:** Für den [Mac](/power-local-llm/best-local-image-generation-apps-for-mac) gibt es eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -176,6 +177,7 @@ export const copy: ListCopy = {
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Bild-, Video- und Vision-Werkzeuge im Vergleich](/power-local-llm/local-llm-images-video-compared): der Leitfaden, der Werkzeuge zur Bild- und Videoerzeugung mit Vision- und OCR-Werkzeugen vergleicht, eine Aufgabe nach der anderen.',
       '[Lokale KI-Bilder vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud): der Modellvergleich für FLUX, Stable Diffusion 3.5 und Qwen-Image mit Lizenzbedingungen, VRAM-Bedarf und Cloud-Diensten.',
+      '[Beste lokale KI-Bildgenerator-Apps für den Mac](/power-local-llm/best-local-image-generation-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',
