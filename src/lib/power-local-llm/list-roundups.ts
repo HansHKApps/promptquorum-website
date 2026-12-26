@@ -97,4 +97,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-inference-engines-for-mac': { cats: ['inference-engines'], plat: 'mac', exclude: ['loci-ai', 'roboflow-inference', 'cog', 'ramen'] },
   'best-local-inference-engines-for-windows': { cats: ['inference-engines'], plat: 'win', exclude: ['loci-ai', 'roboflow-inference', 'cog', 'ramen'] },
   'best-local-ai-photo-libraries-for-mac': { cats: ['photo-libraries'], plat: 'mac', exclude: ['pictaria-server', 'pixafind'] },
+  'local-ai-meeting-notes-apps-compared': { cats: ['meeting-notes'], columns: ['interfaces'] },
 }
