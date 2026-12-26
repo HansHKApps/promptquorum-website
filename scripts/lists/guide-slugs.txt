@@ -1,0 +1,15 @@
+local-ai-agents-compared
+local-ai-personal-assistants-compared
+local-mcp-servers-compared
+local-ai-search-apps-compared
+local-ai-notes-apps-compared
+local-ai-meeting-notes-apps-compared
+local-ai-dictation-apps-compared
+local-ai-speech-to-text-apps-compared
+local-ai-computer-use-agents-compared
+local-ai-terminal-coding-agents-compared
+local-llm-routers-gateways-compared
+local-ai-agent-memory-compared
+local-ai-multi-agent-orchestration-compared
+local-ai-photo-libraries-compared
+local-ai-subtitles-dubbing-compared

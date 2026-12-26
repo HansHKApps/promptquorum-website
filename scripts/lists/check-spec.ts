@@ -38,6 +38,10 @@ async function main() {
     same(c.mistakes.items.length, en.mistakes.items.length, 'mistakes'); same(c.how.items.length, en.how.items.length, 'how items'); same(c.which.items.length, en.which.items.length, 'which items')
     if (c.picks.map((p) => p.slug).join() !== en.picks.map((p) => p.slug).join()) errs.push(`${l}: pick slugs/order differ from en`)
     const b = B(l)
+    if (['en', 'de', 'fr', 'es', 'pt'].includes(l)) {
+      const words = c.leadAnswerBlock.replace(/\{app:[a-z0-9-]+\}/g, 'App').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim().split(/\s+/).length
+      if (words < 25 || words > 50) errs.push(`${l} leadAnswerBlock is ${words} words (above-fold rule: 25-50)`)
+    }
     for (const [f, v, r] of [['seoTitle', c.seoTitle, b.t], ['metaDescription', c.metaDescription, b.d]] as const) if (v.length < r[0]! || v.length > r[1]!) errs.push(`${l} ${f} is ${v.length} chars, budget ${r[0]}-${r[1]}`)
     if (!c.labels?.facts) errs.push(`${l}: labels missing`)
   }

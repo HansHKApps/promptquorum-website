@@ -36,6 +36,10 @@ async function main() {
     same(c.faq.faqs.length, en.faq.faqs.length, 'faqs'); same(c.tldr.items.length, en.tldr.items.length, 'tldr items'); same(c.kinds.items.length, en.kinds.items.length, 'kinds items')
     same(c.differ.items.length, en.differ.items.length, 'differ items'); same(c.read.items.length, en.read.items.length, 'read items'); same(c.limits.items.length, en.limits.items.length, 'limits items')
     const b = B(l)
+    if (['en', 'de', 'fr', 'es', 'pt'].includes(l)) {
+      const words = c.leadAnswerBlock.replace(/\{app:[a-z0-9-]+\}/g, 'App').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim().split(/\s+/).length
+      if (words < 25 || words > 50) errs.push(`${l} leadAnswerBlock is ${words} words (above-fold rule: 25-50)`)
+    }
     for (const [f, v, r] of [['seoTitle', c.seoTitle, b.t], ['metaDescription', c.metaDescription, b.d]] as const) if (v.length < r[0]! || v.length > r[1]!) errs.push(`${l} ${f} is ${v.length} chars, budget ${r[0]}-${r[1]}`)
   }
   if (en.kinds.items.length < 3 || en.kinds.items.length > 8) warns.push(`kinds: ${en.kinds.items.length} (expected 3-8)`)
@@ -68,7 +72,7 @@ async function main() {
   }
 
   const known = new Map<string, Set<string>>([['power-local-llm', keys('src/lib/power-local-llm/slugs.ts')], ['local-llms', keys('src/lib/local-llms/slugs.ts')], ['prompt-bites', keys('src/lib/prompt-bites/slugs.ts')]])
-  const planned = new Set(readdirSync('scripts/lists/specs').filter((x) => x.endsWith('.ts')).map((x) => x.slice(0, -3)))
+  const planned = new Set([...readdirSync('scripts/lists/specs').filter((x) => x.endsWith('.ts')).map((x) => x.slice(0, -3)), ...readFileSync('scripts/lists/guide-slugs.txt', 'utf8').split('\n').filter(Boolean)])
   const links = [...strings(spec.copy.en).join('\n').matchAll(/\]\((\/[^)\s#]*)/g)].map((m) => m[1]!)
   for (const u of new Set(links)) {
     const m = /^\/(power-local-llm|local-llms|prompt-bites)\/([a-z0-9-]+)$/.exec(u)
@@ -77,8 +81,10 @@ async function main() {
     if (!known.get(m[1]!)!.has(m[2]!) && !(m[1] === 'power-local-llm' && planned.has(m[2]!))) errs.push(`link target does not exist: ${u}`)
     if (held.includes(`/${m[2]}"`) || held.includes(`"${m[2]}"`)) info.push(`links to a held/frozen page (one-way link is fine, never edit that page): ${u}`)
   }
-  if (!known.get('power-local-llm')!.has(spec.listSlug)) errs.push(`listSlug "${spec.listSlug}" does not exist`)
-  if (!links.includes(`/power-local-llm/${spec.listSlug}`)) errs.push(`the guide must link its list page /power-local-llm/${spec.listSlug}`)
+  if (spec.listSlug) {
+    if (!known.get('power-local-llm')!.has(spec.listSlug)) errs.push(`listSlug "${spec.listSlug}" does not exist`)
+    if (!links.includes(`/power-local-llm/${spec.listSlug}`)) errs.push(`the guide must link its list page /power-local-llm/${spec.listSlug}`)
+  }
   if (!known.get('power-local-llm')!.has(spec.guideSlug)) errs.push(`guideSlug "${spec.guideSlug}" does not exist`)
   if (!links.includes(`/power-local-llm/${spec.guideSlug}`)) warns.push(`related links do not include the umbrella guide /power-local-llm/${spec.guideSlug}`)
   const hub = readFileSync('src/lib/power-local-llm/page-helpers.tsx', 'utf8').split('\n')

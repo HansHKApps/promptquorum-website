@@ -78,4 +78,12 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-personal-assistants-for-windows': { cats: ['personal-assistants'], plat: 'win', exclude: ['ai-notebook', 'anarlog', 'asiden', 'backglance', 'better-vault', 'freestyle', 'joebro', 'loyal-ai', 'meetily', 'memmy-agent', 'open-notebook', 'perfect-memory', 'second-me', 'selene', 'siyuan', 'super-agent-party'] },
   'best-local-ai-meeting-notes-apps-for-windows': { cats: ['meeting-notes'], plat: 'win', exclude: ['audioscript', 'blitztext', 'hex', 'hovor', 'voibe', 'loyal-ai', 'openscribe', 'cicada', 'vexa', 'diariz'] },
   'best-local-ai-meeting-notes-apps-open-source': { cats: ['meeting-notes'], openSource: true, include: ['meetily', 'anarlog', 'humla', 'doodlenote', 'shiyin'], exclude: ['audioscript', 'cicada', 'openscribe', 'hex', 'blitztext', 'enviouswispr', 'transcriptionsuite'] },
+  'best-local-mcp-servers-for-mac': { cats: ['mcp-servers-skills'], plat: 'mac' },
+  'best-local-mcp-servers-for-windows': { cats: ['mcp-servers-skills'], plat: 'win' },
+  'best-local-mcp-servers-for-linux': { cats: ['mcp-servers-skills'], plat: 'linux', exclude: ['5ire', 'autoclip', 'cozyclay', 'kelivo', 'kition', 'masscode', 'minutes', 'mirobody', 'next-ai-draw-io', 'nowen-note', 'openchatcut', 'openhuman', 'openwork', 'papersgpt', 'pygpt', 'quantdinger', 'solomd', 'trendradar', 'yovoice'] },
+  'best-local-mcp-servers-offline': { cats: ['mcp-servers-skills'], localOnly: true, include: ['uteke'], exclude: ['loci-ai', 'yovoice'] },
+  'best-local-chat-with-documents-apps-for-android': { cats: ['document-pdf-chat'], plat: 'android', include: ['kernelai', 'off-grid-ai'], exclude: ['solomd', 'synaplan'] },
+  'best-local-chat-with-documents-apps-for-mac': { cats: ['document-pdf-chat'], plat: 'mac', exclude: ['presenton', 'genoffice', 'guaardvark', 'stratosort', 'rag-assistant-for-zotero', 'synthadoc', 'stella', 'return-editor', 'newelle', 'solomd', 'local-ai-notes', 'morphik-core', 'openrag', 'quivr'] },
+  'best-local-chat-with-documents-apps-for-windows': { cats: ['document-pdf-chat'], plat: 'win', exclude: ['presenton', 'genoffice', 'guaardvark', 'stratosort', 'rag-assistant-for-zotero', 'synthadoc', 'stella', 'return-editor', 'solomd', 'morphik-core', 'openrag'] },
+  'local-ai-speech-to-text-apps-compared': { cats: ['speech-to-text'], columns: ['interfaces'] },
 }
