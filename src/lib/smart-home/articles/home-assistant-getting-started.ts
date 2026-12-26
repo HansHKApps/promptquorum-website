@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'For hardware sizing including a local LLM, see [best hardware for a local smart home](/smart-home/best-hardware-for-local-smart-home).',
           'Raspberry Pi: flash the card with Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Use a microSD card of at least 32 GB (A2 recommended) and an Ethernet cable for the installation.',
           'Home Assistant Installer, a desktop app for Windows, macOS, and Linux that writes HAOS to an SD card or a mini PC drive, is in beta (1.0.0-beta.2, December 2, 2026). It erases the target drive; PromptQuorum has not tested it. [Installer releases](https://github.com/home-assistant/installer/releases).',
-          'Security: run Home Assistant 2026.12.2 or later, released on December 11, 2026 to fix critical vulnerabilities. [Home Assistant blog](https://www.home-assistant.io/blog/).',
+          'Security: run Home Assistant 2026.12.2 or later, released on December 10, 2026 to fix critical vulnerabilities. [Home Assistant blog](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لتحديد حجم الأجهزة بما في ذلك نموذج LLM محلي، راجع [أفضل أجهزة المنزل الذكي المحلي](/ar/smart-home/best-hardware-for-local-smart-home).',
           'Raspberry Pi: اكتب البطاقة باستخدام Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). استخدم بطاقة microSD بسعة 32 GB على الأقل (يُفضّل A2) وكابل Ethernet أثناء التثبيت.',
           'تطبيق Home Assistant Installer لسطح المكتب على Windows وmacOS وLinux يكتب HAOS على بطاقة SD أو قرص mini PC، وهو في المرحلة التجريبية (1.0.0-beta.2، 2 ديسمبر 2026). يمسح القرص الهدف، ولم يختبره PromptQuorum. [إصدارات أداة التثبيت](https://github.com/home-assistant/installer/releases).',
-          'الأمان: استخدم Home Assistant 2026.12.2 أو أحدث، الصادر في 11 ديسمبر 2026 لإصلاح ثغرات خطيرة. [مدونة Home Assistant](https://www.home-assistant.io/blog/).',
+          'الأمان: استخدم Home Assistant 2026.12.2 أو أحدث، الصادر في 10 ديسمبر 2026 لإصلاح ثغرات خطيرة. [مدونة Home Assistant](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Für die Hardware-Dimensionierung inklusive eines lokalen LLM siehe [beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home).',
           'Raspberry Pi: Beschreiben Sie die Karte mit dem Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Nutzen Sie eine microSD-Karte mit mindestens 32 GB (A2 empfohlen) und für die Installation ein Ethernet-Kabel.',
           'Der Home Assistant Installer, eine Desktop-App für Windows, macOS und Linux, die HAOS auf eine SD-Karte oder das Laufwerk eines Mini-PCs schreibt, ist in der Beta (1.0.0-beta.2, 2. Dezember 2026). Er löscht das Ziellaufwerk; PromptQuorum hat ihn nicht getestet. [Installer-Releases](https://github.com/home-assistant/installer/releases).',
-          'Sicherheit: Nutzen Sie Home Assistant 2026.12.2 oder neuer, veröffentlicht am 11. Dezember 2026 gegen kritische Sicherheitslücken. [Home-Assistant-Blog](https://www.home-assistant.io/blog/).',
+          'Sicherheit: Nutzen Sie Home Assistant 2026.12.2 oder neuer, veröffentlicht am 10. Dezember 2026 gegen kritische Sicherheitslücken. [Home-Assistant-Blog](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -747,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para el dimensionado de hardware incluyendo un LLM local, consulta [mejor hardware para un smart home local](/es/smart-home/best-hardware-for-local-smart-home).',
           'Raspberry Pi: graba la tarjeta con Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Usa una microSD de al menos 32 GB (se recomienda A2) y un cable Ethernet para la instalación.',
           'Home Assistant Installer, una app de escritorio para Windows, macOS y Linux que graba HAOS en una tarjeta SD o en el disco de un mini PC, está en beta (1.0.0-beta.2, 2 de diciembre de 2026). Borra la unidad de destino; PromptQuorum no la ha probado. [Versiones del instalador](https://github.com/home-assistant/installer/releases).',
-          'Seguridad: usa Home Assistant 2026.12.2 o posterior, publicado el 11 de diciembre de 2026 para corregir vulnerabilidades críticas. [Blog de Home Assistant](https://www.home-assistant.io/blog/).',
+          'Seguridad: usa Home Assistant 2026.12.2 o posterior, publicado el 10 de diciembre de 2026 para corregir vulnerabilidades críticas. [Blog de Home Assistant](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -961,7 +961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 LLM을 포함한 하드웨어 규모 산정은 [로컬 스마트 홈을 위한 최고의 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home)를 참조하십시오.',
           'Raspberry Pi: Raspberry Pi Imager로 카드를 굽습니다(Other specific-purpose OS → Home automation → Home Assistant). 32 GB 이상의 microSD 카드(A2 권장)와 설치용 이더넷 케이블을 사용하십시오.',
           'HAOS를 SD 카드나 미니 PC 드라이브에 기록하는 Windows, macOS, Linux용 데스크톱 앱 Home Assistant Installer는 베타입니다(1.0.0-beta.2, 2026년 12월 2일). 대상 드라이브는 지워지며 PromptQuorum은 테스트하지 않았습니다. [설치 프로그램 릴리스](https://github.com/home-assistant/installer/releases).',
-          '보안: 2026년 12월 11일에 치명적 취약점을 수정해 배포된 Home Assistant 2026.12.2 이상을 사용하십시오. [Home Assistant 블로그](https://www.home-assistant.io/blog/).',
+          '보안: 2026년 12월 10일에 치명적 취약점을 수정해 배포된 Home Assistant 2026.12.2 이상을 사용하십시오. [Home Assistant 블로그](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pour le dimensionnement matériel incluant un LLM local, voir [meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home).',
           'Raspberry Pi : flashez la carte avec Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Utilisez une microSD d\'au moins 32 Go (A2 recommandée) et un câble Ethernet pour l\'installation.',
           'Home Assistant Installer, une application de bureau pour Windows, macOS et Linux qui écrit HAOS sur une carte SD ou le disque d\'un mini-PC, est en bêta (1.0.0-beta.2, 2 décembre 2026). Elle efface le disque cible ; PromptQuorum ne l\'a pas testée. [Versions de l\'installateur](https://github.com/home-assistant/installer/releases).',
-          'Sécurité : utilisez Home Assistant 2026.12.2 ou plus récent, publié le 11 décembre 2026 pour corriger des failles critiques. [Blog Home Assistant](https://www.home-assistant.io/blog/).',
+          'Sécurité : utilisez Home Assistant 2026.12.2 ou plus récent, publié le 10 décembre 2026 pour corriger des failles critiques. [Blog Home Assistant](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカルLLMを含むハードウェアのサイズ選びは[ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home)を参照。',
           'Raspberry Pi：Raspberry Pi Imager でカードに書き込みます（Other specific-purpose OS → Home automation → Home Assistant）。32 GB以上のmicroSDカード（A2推奨）と、インストール用の有線LANケーブルを用意します。',
           'Windows・macOS・Linux向けのデスクトップアプリ Home Assistant Installer（HAOSをSDカードやミニPCのドライブに書き込む）はベータ版です（1.0.0-beta.2、2026年12月2日）。書き込み先は消去されます。PromptQuorum は検証していません。[インストーラーのリリース](https://github.com/home-assistant/installer/releases)。',
-          'セキュリティ：2026年12月11日公開の Home Assistant 2026.12.2 以降を使ってください。重大な脆弱性が修正されています。[Home Assistant ブログ](https://www.home-assistant.io/blog/)。',
+          'セキュリティ：2026年12月10日公開の Home Assistant 2026.12.2 以降を使ってください。重大な脆弱性が修正されています。[Home Assistant ブログ](https://www.home-assistant.io/blog/)。',
         ],
       },
       installDesktop: {
@@ -1604,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Para o dimensionamento de hardware incluindo um LLM local, veja [melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home).',
           'Raspberry Pi: grave o cartão com o Raspberry Pi Imager (Other specific-purpose OS → Home automation → Home Assistant). Use um microSD de pelo menos 32 GB (A2 recomendado) e um cabo Ethernet na instalação.',
           'O Home Assistant Installer, um app de desktop para Windows, macOS e Linux que grava o HAOS em um cartão SD ou no disco de um mini PC, está em beta (1.0.0-beta.2, 2 de dezembro de 2026). Ele apaga a unidade de destino; o PromptQuorum não o testou. [Versões do instalador](https://github.com/home-assistant/installer/releases).',
-          'Segurança: use o Home Assistant 2026.12.2 ou mais recente, lançado em 11 de dezembro de 2026 para corrigir vulnerabilidades críticas. [Blog do Home Assistant](https://www.home-assistant.io/blog/).',
+          'Segurança: use o Home Assistant 2026.12.2 ou mais recente, lançado em 10 de dezembro de 2026 para corrigir vulnerabilidades críticas. [Blog do Home Assistant](https://www.home-assistant.io/blog/).',
         ],
       },
       installDesktop: {
@@ -1818,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '关于含本地 LLM 的硬件规模选择，参见[本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home)。',
           'Raspberry Pi：用 Raspberry Pi Imager 写卡（Other specific-purpose OS → Home automation → Home Assistant）。使用至少 32 GB 的 microSD 卡（建议 A2），安装时接网线。',
           'Home Assistant Installer 是面向 Windows、macOS 和 Linux 的桌面应用，可把 HAOS 写入 SD 卡或迷你 PC 的硬盘，目前为测试版（1.0.0-beta.2，2026 年 12 月 2 日）。它会清空目标磁盘；PromptQuorum 尚未测试。[安装器版本发布](https://github.com/home-assistant/installer/releases)。',
-          '安全：请使用 2026.12.2 或更高版本的 Home Assistant，该版本于 2026 年 12 月 11 日发布，修复了严重漏洞。[Home Assistant 博客](https://www.home-assistant.io/blog/)。',
+          '安全：请使用 2026.12.2 或更高版本的 Home Assistant，该版本于 2026 年 12 月 10 日发布，修复了严重漏洞。[Home Assistant 博客](https://www.home-assistant.io/blog/)。',
         ],
       },
       installDesktop: {
