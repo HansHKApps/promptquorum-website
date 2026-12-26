@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Small models (2–4B parameters, quantized): usable on most phones from the last few years with 4 GB+ of free RAM.',
-          'Mid-size models (7–8B parameters, quantized): recommended device RAM of 8 GB or more for acceptable responsiveness.',
+          'Mid-size models (7–8B parameters, quantized): need 6–8 GB or more of free RAM, so the device needs more total RAM than that.',
           'Storage: budget several gigabytes of free device storage per downloaded model file.',
           'Faster inference: an Apple Silicon iPhone/iPad (Metal acceleration) or a recent Android device with a supported Qualcomm Hexagon NPU will outperform older or budget hardware running CPU-only.',
         ],
@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much RAM does PocketPal AI need?',
-            a: 'This depends on the model you choose, not a fixed app requirement. As general guidance for quantized GGUF models on phones, 2–4B parameter models typically need 3–4 GB of free RAM, and 7–8B parameter models typically need 8 GB or more. Larger devices with more RAM can run larger, more capable models.',
+            a: 'This depends on the model you choose, not a fixed app requirement. As general guidance for quantized GGUF models on phones, 2–4B parameter models typically need 3–4 GB of free RAM, and 7–8B parameter models typically need 6–8 GB or more of free RAM. Larger devices with more RAM can run larger, more capable models.',
           },
           {
             q: 'Does PocketPal AI require an internet connection?',
@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'PocketPal AI earns its place among mobile local-AI apps by being genuinely free, genuinely open source, and genuinely flexible about which model it runs — three things that are each individually rare, and rarer still combined, in this category. It is not the most polished app in this space: users manage their own model downloads, the interface trades some guidance for flexibility, and no support agreement is offered on the pages we read. Choose PocketPal AI if you want to run an open-weight model on your own phone with no subscription and no vendor lock-in, and you are comfortable picking a model sized for your device yourself. Choose a paid, curated app like Private LLM or Loci instead if you would rather trade some cost and openness for a more guided setup and dedicated support across more platforms.',
+          'PocketPal AI earns its place among mobile local-AI apps by being genuinely free, genuinely open source, and genuinely flexible about which model it runs — three things that are each individually rare, and rarer still combined, in this category. It is not the most polished app in this space: users manage their own model downloads, the interface trades some guidance for flexibility, and no support agreement is offered on the pages we read. Choose PocketPal AI if you want to run an open-weight model on your own phone with no subscription and no vendor lock-in, and you are comfortable picking a model sized for your device yourself. Choose a curated app like Loci (free) or Private LLM (paid) instead if you would rather trade some openness for a more guided setup.',
       },
       sources: {
         id: 'sources',
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Kleine Modelle (2–4B Parameter, quantisiert): auf den meisten Handys der letzten Jahre mit 4 GB+ freiem RAM nutzbar.',
-          'Mittelgroße Modelle (7–8B Parameter, quantisiert): empfohlener Geräte-RAM von 8 GB oder mehr für akzeptable Reaktionsfähigkeit.',
+          'Mittelgroße Modelle (7–8B Parameter, quantisiert): benötigen 6–8 GB oder mehr freien RAM, der Geräte-RAM insgesamt muss also darüber liegen.',
           'Speicherplatz: mehrere Gigabyte freien Gerätespeicher pro heruntergeladener Modelldatei einplanen.',
           'Schnellere Inferenz: ein iPhone/iPad mit Apple Silicon (Metal-Beschleunigung) oder ein aktuelles Android-Gerät mit unterstützter Qualcomm-Hexagon-NPU übertrifft ältere oder günstigere Hardware im reinen CPU-Betrieb.',
         ],
@@ -819,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viel RAM benötigt PocketPal AI?',
-            a: 'Das hängt vom gewählten Modell ab, nicht von einer festen App-Anforderung. Als allgemeine Richtgröße für quantisierte GGUF-Modelle auf Handys benötigen 2–4B-Parameter-Modelle typischerweise 3–4 GB freien RAM, 7–8B-Parameter-Modelle typischerweise 8 GB oder mehr. Geräte mit mehr RAM können größere, leistungsfähigere Modelle ausführen.',
+            a: 'Das hängt vom gewählten Modell ab, nicht von einer festen App-Anforderung. Als allgemeine Richtgröße für quantisierte GGUF-Modelle auf Handys benötigen 2–4B-Parameter-Modelle typischerweise 3–4 GB freien RAM, 7–8B-Parameter-Modelle typischerweise 6–8 GB oder mehr freien RAM. Geräte mit mehr RAM können größere, leistungsfähigere Modelle ausführen.',
           },
           {
             q: 'Benötigt PocketPal AI eine Internetverbindung?',
@@ -847,7 +847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'PocketPal AI verdient seinen Platz unter den mobilen lokalen KI-Apps, weil es wirklich kostenlos, wirklich quelloffen und wirklich flexibel bei der Wahl des ausgeführten Modells ist — drei Eigenschaften, die jede für sich schon selten sind, kombiniert erst recht, in dieser Kategorie. Die App ist nicht die ausgereifteste in diesem Bereich: Nutzer verwalten ihre Modell-Downloads selbst, die Oberfläche tauscht etwas Führung gegen Flexibilität, und auf den von uns gelesenen Seiten wird kein Supportvertrag angeboten. Entscheiden Sie sich für PocketPal AI, wenn Sie ein offenes Modell auf Ihrem eigenen Handy ohne Abo und ohne Anbieterbindung ausführen möchten und bereit sind, ein zu Ihrem Gerät passendes Modell selbst auszuwählen. Entscheiden Sie sich stattdessen für eine kostenpflichtige, kuratierte App wie Private LLM oder Loci, wenn Sie etwas Kosten und Offenheit gegen ein geführteres Setup und dedizierten Support über mehr Plattformen eintauschen möchten.',
+          'PocketPal AI verdient seinen Platz unter den mobilen lokalen KI-Apps, weil es wirklich kostenlos, wirklich quelloffen und wirklich flexibel bei der Wahl des ausgeführten Modells ist — drei Eigenschaften, die jede für sich schon selten sind, kombiniert erst recht, in dieser Kategorie. Die App ist nicht die ausgereifteste in diesem Bereich: Nutzer verwalten ihre Modell-Downloads selbst, die Oberfläche tauscht etwas Führung gegen Flexibilität, und auf den von uns gelesenen Seiten wird kein Supportvertrag angeboten. Entscheiden Sie sich für PocketPal AI, wenn Sie ein offenes Modell auf Ihrem eigenen Handy ohne Abo und ohne Anbieterbindung ausführen möchten und bereit sind, ein zu Ihrem Gerät passendes Modell selbst auszuwählen. Entscheiden Sie sich stattdessen für eine kuratierte App wie Loci (kostenlos) oder Private LLM (kostenpflichtig), wenn Sie etwas Offenheit gegen ein geführteres Setup eintauschen möchten.',
       },
       sources: {
         id: 'sources',
@@ -1156,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Petits modèles (2 à 4 milliards de paramètres, quantifiés) : utilisables sur la plupart des téléphones récents avec 4 Go ou plus de RAM libre.',
-          'Modèles de taille moyenne (7 à 8 milliards de paramètres, quantifiés) : RAM d\'appareil recommandée de 8 Go ou plus pour une réactivité acceptable.',
+          'Modèles de taille moyenne (7 à 8 milliards de paramètres, quantifiés) : 6 à 8 Go ou plus de RAM libre nécessaires, donc la RAM totale de l\'appareil doit être supérieure.',
           'Stockage : prévoyez plusieurs gigaoctets d\'espace de stockage libre par fichier de modèle téléchargé.',
           'Inférence plus rapide : un iPhone/iPad Apple Silicon (accélération Metal) ou un appareil Android récent doté d\'un NPU Qualcomm Hexagon compatible surpassera un matériel plus ancien ou d\'entrée de gamme en exécution CPU seule.',
         ],
@@ -1265,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Combien de RAM PocketPal AI nécessite-t-elle ?',
-            a: 'Cela dépend du modèle choisi, pas d\'une exigence fixe de l\'application. Comme repère général pour les modèles GGUF quantifiés sur téléphone, les modèles de 2 à 4 milliards de paramètres nécessitent typiquement 3 à 4 Go de RAM libre, et les modèles de 7 à 8 milliards de paramètres typiquement 8 Go ou plus. Les appareils avec plus de RAM peuvent exécuter des modèles plus grands et plus performants.',
+            a: 'Cela dépend du modèle choisi, pas d\'une exigence fixe de l\'application. Comme repère général pour les modèles GGUF quantifiés sur téléphone, les modèles de 2 à 4 milliards de paramètres nécessitent typiquement 3 à 4 Go de RAM libre, et les modèles de 7 à 8 milliards de paramètres typiquement 6 à 8 Go ou plus de RAM libre. Les appareils avec plus de RAM peuvent exécuter des modèles plus grands et plus performants.',
           },
           {
             q: 'PocketPal AI nécessite-t-elle une connexion internet ?',
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'PocketPal AI mérite sa place parmi les applications d\'IA locale mobiles en étant réellement gratuite, réellement open source et réellement flexible quant au modèle qu\'elle exécute — trois qualités chacune individuellement rares, et encore plus rarement réunies, dans cette catégorie. Ce n’est pas l’application la plus aboutie du secteur : les utilisateurs gèrent eux-mêmes leurs téléchargements, l’interface échange un peu de guidage contre de la flexibilité, et les pages consultées ne proposent aucun contrat de support. Choisissez PocketPal AI si vous voulez exécuter un modèle ouvert sur votre propre téléphone sans abonnement ni dépendance à un fournisseur, et que vous êtes à l\'aise pour choisir vous-même un modèle adapté à votre appareil. Choisissez plutôt une application payante et sélectionnée comme Private LLM ou Loci si vous préférez échanger un peu de coût et d\'ouverture contre une prise en main plus guidée et un support dédié sur davantage de plateformes.',
+          'PocketPal AI mérite sa place parmi les applications d\'IA locale mobiles en étant réellement gratuite, réellement open source et réellement flexible quant au modèle qu\'elle exécute — trois qualités chacune individuellement rares, et encore plus rarement réunies, dans cette catégorie. Ce n’est pas l’application la plus aboutie du secteur : les utilisateurs gèrent eux-mêmes leurs téléchargements, l’interface échange un peu de guidage contre de la flexibilité, et les pages consultées ne proposent aucun contrat de support. Choisissez PocketPal AI si vous voulez exécuter un modèle ouvert sur votre propre téléphone sans abonnement ni dépendance à un fournisseur, et que vous êtes à l\'aise pour choisir vous-même un modèle adapté à votre appareil. Choisissez plutôt une application sélectionnée comme Loci (gratuite) ou Private LLM (payante) si vous préférez échanger un peu d\'ouverture contre une prise en main plus guidée.',
       },
       sources: {
         id: 'sources',
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelos pequeños (2.000-4.000 millones de parámetros, cuantizados): usables en la mayoría de teléfonos de los últimos años con 4 GB o más de RAM libre.',
-          'Modelos medianos (7.000-8.000 millones de parámetros, cuantizados): RAM de dispositivo recomendada de 8 GB o más para una respuesta aceptable.',
+          'Modelos medianos (7.000-8.000 millones de parámetros, cuantizados): necesitan 6-8 GB o más de RAM libre, así que la RAM total del dispositivo debe ser mayor.',
           'Almacenamiento: prevé varios gigabytes de almacenamiento libre por cada archivo de modelo descargado.',
           'Inferencia más rápida: un iPhone/iPad con Apple Silicon (aceleración Metal) o un dispositivo Android reciente con NPU Qualcomm Hexagon compatible superará a hardware más antiguo o económico ejecutando solo por CPU.',
         ],
@@ -1711,7 +1711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánta RAM necesita PocketPal AI?',
-            a: 'Eso depende del modelo elegido, no de un requisito fijo de la app. Como orientación general para modelos GGUF cuantizados en teléfonos, los modelos de 2.000 a 4.000 millones de parámetros suelen necesitar 3-4 GB de RAM libre, y los de 7.000 a 8.000 millones suelen necesitar 8 GB o más. Los dispositivos con más RAM pueden ejecutar modelos más grandes y capaces.',
+            a: 'Eso depende del modelo elegido, no de un requisito fijo de la app. Como orientación general para modelos GGUF cuantizados en teléfonos, los modelos de 2.000 a 4.000 millones de parámetros suelen necesitar 3-4 GB de RAM libre, y los de 7.000 a 8.000 millones suelen necesitar 6-8 GB o más de RAM libre. Los dispositivos con más RAM pueden ejecutar modelos más grandes y capaces.',
           },
           {
             q: '¿PocketPal AI necesita conexión a internet?',
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'PocketPal AI se gana su lugar entre las apps de IA local para móviles al ser genuinamente gratuita, genuinamente de código abierto y genuinamente flexible respecto al modelo que ejecuta — tres cualidades cada una poco comunes por sí sola, y aún más raras combinadas, en esta categoría. No es la app más pulida de este espacio: los usuarios gestionan sus propias descargas, la interfaz cambia algo de guía por flexibilidad, y en las páginas que leímos no se ofrece contrato de soporte. Elige PocketPal AI si quieres ejecutar un modelo abierto en tu propio teléfono sin suscripción ni dependencia de un proveedor, y te sientes cómodo eligiendo tú mismo un modelo adecuado a tu dispositivo. Elige en su lugar una app de pago y seleccionada como Private LLM o Loci si prefieres cambiar algo de coste y apertura por una configuración más guiada y soporte dedicado en más plataformas.',
+          'PocketPal AI se gana su lugar entre las apps de IA local para móviles al ser genuinamente gratuita, genuinamente de código abierto y genuinamente flexible respecto al modelo que ejecuta — tres cualidades cada una poco comunes por sí sola, y aún más raras combinadas, en esta categoría. No es la app más pulida de este espacio: los usuarios gestionan sus propias descargas, la interfaz cambia algo de guía por flexibilidad, y en las páginas que leímos no se ofrece contrato de soporte. Elige PocketPal AI si quieres ejecutar un modelo abierto en tu propio teléfono sin suscripción ni dependencia de un proveedor, y te sientes cómodo eligiendo tú mismo un modelo adecuado a tu dispositivo. Elige en su lugar una app seleccionada como Loci (gratis) o Private LLM (de pago) si prefieres cambiar algo de apertura por una configuración más guiada.',
       },
       sources: {
         id: 'sources',
@@ -2048,7 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '小型モデル（2〜4Bパラメータ、量子化済み）：ここ数年に発売された空きRAM 4GB以上の大半のスマートフォンで利用可能。',
-          '中型モデル（7〜8Bパラメータ、量子化済み）：許容できる応答性のために推奨される端末RAMは8GB以上。',
+          '中型モデル（7〜8Bパラメータ、量子化済み）：許容できる応答性のために必要な空きRAMは6〜8GB以上のため、端末の総RAMはそれより多い必要があります。',
           'ストレージ：ダウンロードしたモデルファイルごとに数ギガバイトの空き容量を見込んでおく。',
           'より高速な推論：Apple Silicon搭載のiPhone/iPad（Metal高速化）や、対応するQualcomm Hexagon NPUを搭載した最近のAndroid端末は、CPUのみで実行する古い機種や低価格機種より優れた性能を発揮する。',
         ],
@@ -2157,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PocketPal AIにはどれくらいのRAMが必要ですか？',
-            a: 'これはアプリの固定要件ではなく、選択するモデルによって異なります。スマートフォン上の量子化GGUFモデルの一般的な目安として、2〜4Bパラメータモデルは通常3〜4GBの空きRAM、7〜8Bパラメータモデルは通常8GB以上が必要です。RAMが多い端末ほど、より大きく高性能なモデルを実行できます。',
+            a: 'これはアプリの固定要件ではなく、選択するモデルによって異なります。スマートフォン上の量子化GGUFモデルの一般的な目安として、2〜4Bパラメータモデルは通常3〜4GBの空きRAM、7〜8Bパラメータモデルは通常6〜8GB以上の空きRAMが必要です。RAMが多い端末ほど、より大きく高性能なモデルを実行できます。',
           },
           {
             q: 'PocketPal AIにはインターネット接続が必要ですか？',
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'PocketPal AIは、本当に無料で、本当にオープンソースで、実行するモデルについて本当に柔軟であるという点で、モバイルのローカルAIアプリの中で確かな地位を築いています。この3つはそれぞれ単独でも珍しく、このカテゴリーで組み合わさっているのはさらに珍しいことです。この分野で最も洗練されたアプリというわけではありません。ユーザーは自分でモデルのダウンロードを管理する必要があり、インターフェースはある程度のガイドを柔軟性と引き換えにしており、確認したページではサポート契約は提供されていません。サブスクリプションやベンダーロックインなしに自分のスマートフォンでオープンウェイトモデルを動かしたく、自分の端末に合ったモデルを自分で選ぶことに抵抗がないなら、PocketPal AIを選んでください。多少の費用や開放性を犠牲にしてでも、より多くのプラットフォームでよりガイドされたセットアップと専任サポートを求めるなら、Private LLMやLociのような有料でキュレーションされたアプリを代わりに選んでください。',
+          'PocketPal AIは、本当に無料で、本当にオープンソースで、実行するモデルについて本当に柔軟であるという点で、モバイルのローカルAIアプリの中で確かな地位を築いています。この3つはそれぞれ単独でも珍しく、このカテゴリーで組み合わさっているのはさらに珍しいことです。この分野で最も洗練されたアプリというわけではありません。ユーザーは自分でモデルのダウンロードを管理する必要があり、インターフェースはある程度のガイドを柔軟性と引き換えにしており、確認したページではサポート契約は提供されていません。サブスクリプションやベンダーロックインなしに自分のスマートフォンでオープンウェイトモデルを動かしたく、自分の端末に合ったモデルを自分で選ぶことに抵抗がないなら、PocketPal AIを選んでください。ある程度の開放性を手放してでも、よりガイドされたセットアップを求めるなら、Loci（無料）やPrivate LLM（有料）のようなキュレーションされたアプリを代わりに選んでください。',
       },
       sources: {
         id: 'sources',
@@ -2495,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelos pequenos (2-4B parâmetros, quantizados): utilizáveis na maioria dos celulares dos últimos anos com 4 GB ou mais de RAM livre.',
-          'Modelos médios (7-8B parâmetros, quantizados): RAM de dispositivo recomendada de 8 GB ou mais para uma responsividade aceitável.',
+          'Modelos médios (7-8B parâmetros, quantizados): precisam de 6-8 GB ou mais de RAM livre, então a RAM total do aparelho precisa ser maior.',
           'Armazenamento: reserve vários gigabytes de espaço livre por arquivo de modelo baixado.',
           'Inferência mais rápida: um iPhone/iPad com Apple Silicon (aceleração Metal) ou um dispositivo Android recente com NPU Qualcomm Hexagon compatível supera hardware mais antigo ou de entrada rodando apenas com CPU.',
         ],
@@ -2604,7 +2604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanta RAM o PocketPal AI precisa?',
-            a: 'Isso depende do modelo escolhido, não de um requisito fixo do app. Como orientação geral para modelos GGUF quantizados em celulares, modelos de 2-4B parâmetros geralmente precisam de 3-4 GB de RAM livre, e modelos de 7-8B parâmetros geralmente precisam de 8 GB ou mais. Dispositivos com mais RAM podem rodar modelos maiores e mais capazes.',
+            a: 'Isso depende do modelo escolhido, não de um requisito fixo do app. Como orientação geral para modelos GGUF quantizados em celulares, modelos de 2-4B parâmetros geralmente precisam de 3-4 GB de RAM livre, e modelos de 7-8B parâmetros geralmente precisam de 6-8 GB ou mais de RAM livre. Dispositivos com mais RAM podem rodar modelos maiores e mais capazes.',
           },
           {
             q: 'O PocketPal AI precisa de conexão com a internet?',
@@ -2632,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O PocketPal AI conquista seu lugar entre os apps de IA local móveis por ser genuinamente gratuito, genuinamente de código aberto e genuinamente flexível quanto ao modelo que executa — três qualidades individualmente raras, e ainda mais raras combinadas, nessa categoria. Não é o app mais polido do setor: os usuários gerenciam seus próprios downloads, a interface troca um pouco de orientação por flexibilidade, e as páginas que lemos não oferecem contrato de suporte. Escolha o PocketPal AI se quiser rodar um modelo aberto no seu próprio celular sem assinatura e sem dependência de um fornecedor, e estiver confortável em escolher você mesmo um modelo adequado ao seu dispositivo. Escolha, em vez disso, um app pago e curado como Private LLM ou Loci se preferir trocar um pouco de custo e abertura por uma configuração mais guiada e suporte dedicado em mais plataformas.',
+          'O PocketPal AI conquista seu lugar entre os apps de IA local móveis por ser genuinamente gratuito, genuinamente de código aberto e genuinamente flexível quanto ao modelo que executa — três qualidades individualmente raras, e ainda mais raras combinadas, nessa categoria. Não é o app mais polido do setor: os usuários gerenciam seus próprios downloads, a interface troca um pouco de orientação por flexibilidade, e as páginas que lemos não oferecem contrato de suporte. Escolha o PocketPal AI se quiser rodar um modelo aberto no seu próprio celular sem assinatura e sem dependência de um fornecedor, e estiver confortável em escolher você mesmo um modelo adequado ao seu dispositivo. Escolha, em vez disso, um app curado como Loci (gratuito) ou Private LLM (pago) se preferir trocar um pouco de abertura por uma configuração mais guiada.',
       },
       sources: {
         id: 'sources',
@@ -2941,7 +2941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'النماذج الصغيرة (2-4 مليارات معلمة، مكمّمة): قابلة للاستخدام على معظم الهواتف من السنوات الأخيرة مع 4 غيغابايت أو أكثر من ذاكرة الوصول العشوائي الحرة.',
-          'النماذج المتوسطة (7-8 مليارات معلمة، مكمّمة): يُنصح بذاكرة وصول عشوائي للجهاز بحجم 8 غيغابايت أو أكثر لاستجابة مقبولة.',
+          'النماذج المتوسطة (7-8 مليارات معلمة، مكمّمة): تحتاج إلى 6-8 غيغابايت أو أكثر من الذاكرة الحرة، لذا يجب أن تكون ذاكرة الجهاز الإجمالية أكبر من ذلك.',
           'التخزين: خطّط لعدة غيغابايتات من مساحة التخزين الحرة لكل ملف نموذج تم تنزيله.',
           'استدلال أسرع: يتفوّق جهاز iPhone/iPad مزوّد بشريحة Apple Silicon (تسريع Metal) أو جهاز Android حديث بشريحة Qualcomm Hexagon NPU متوافقة على الأجهزة الأقدم أو الاقتصادية التي تعمل بالمعالج فقط.',
         ],
@@ -3050,7 +3050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم ذاكرة وصول عشوائي (RAM) يحتاجها PocketPal AI؟',
-            a: 'يعتمد ذلك على النموذج الذي تختاره، وليس على متطلب ثابت للتطبيق. كإرشاد عام لنماذج GGUF المكمّمة على الهواتف، تحتاج النماذج من 2 إلى 4 مليارات معلمة عادةً إلى 3-4 غيغابايت من ذاكرة الوصول العشوائي الحرة، وتحتاج النماذج من 7 إلى 8 مليارات معلمة عادةً إلى 8 غيغابايت أو أكثر. يمكن للأجهزة ذات ذاكرة الوصول العشوائي الأكبر تشغيل نماذج أكبر وأكثر قدرة.',
+            a: 'يعتمد ذلك على النموذج الذي تختاره، وليس على متطلب ثابت للتطبيق. كإرشاد عام لنماذج GGUF المكمّمة على الهواتف، تحتاج النماذج من 2 إلى 4 مليارات معلمة عادةً إلى 3-4 غيغابايت من ذاكرة الوصول العشوائي الحرة، وتحتاج النماذج من 7 إلى 8 مليارات معلمة عادةً إلى 6-8 غيغابايت أو أكثر من الذاكرة الحرة. يمكن للأجهزة ذات ذاكرة الوصول العشوائي الأكبر تشغيل نماذج أكبر وأكثر قدرة.',
           },
           {
             q: 'هل يحتاج PocketPal AI إلى اتصال بالإنترنت؟',
@@ -3078,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'يستحق PocketPal AI مكانته بين تطبيقات الذكاء الاصطناعي المحلية للهواتف لكونه مجانيًا حقًا ومفتوح المصدر حقًا ومرنًا حقًا فيما يخص النموذج الذي يشغّله — وهي ثلاث صفات نادرة كل منها على حدة، بل أكثر ندرة عند اجتماعها في هذه الفئة. إنه ليس التطبيق الأكثر صقلًا في هذا المجال: يدير المستخدمون تنزيلات النماذج بأنفسهم، وتستبدل الواجهة بعض التوجيه بالمرونة، ولا تعرض الصفحات التي قرأناها أي عقد دعم. اختر PocketPal AI إذا كنت تريد تشغيل نموذج مفتوح على هاتفك الخاص دون اشتراك ودون ارتباط بمزوّد، وتشعر بالارتياح لاختيار نموذج يناسب جهازك بنفسك. واختر بدلًا من ذلك تطبيقًا مدفوعًا ومنتقًى مثل Private LLM أو Loci إذا كنت تفضّل استبدال بعض التكلفة والانفتاح بإعداد أكثر توجيهًا ودعم مخصص عبر منصات أكثر.',
+          'يستحق PocketPal AI مكانته بين تطبيقات الذكاء الاصطناعي المحلية للهواتف لكونه مجانيًا حقًا ومفتوح المصدر حقًا ومرنًا حقًا فيما يخص النموذج الذي يشغّله — وهي ثلاث صفات نادرة كل منها على حدة، بل أكثر ندرة عند اجتماعها في هذه الفئة. إنه ليس التطبيق الأكثر صقلًا في هذا المجال: يدير المستخدمون تنزيلات النماذج بأنفسهم، وتستبدل الواجهة بعض التوجيه بالمرونة، ولا تعرض الصفحات التي قرأناها أي عقد دعم. اختر PocketPal AI إذا كنت تريد تشغيل نموذج مفتوح على هاتفك الخاص دون اشتراك ودون ارتباط بمزوّد، وتشعر بالارتياح لاختيار نموذج يناسب جهازك بنفسك. واختر بدلًا من ذلك تطبيقًا منتقًى مثل Loci (مجاني) أو Private LLM (مدفوع) إذا كنت تفضّل استبدال بعض الانفتاح بإعداد أكثر توجيهًا.',
       },
       sources: {
         id: 'sources',
@@ -3387,7 +3387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '小型模型（20-40 亿参数，量化）：在近几年推出、空闲内存 4GB 以上的大多数手机上可用。',
-          '中型模型（70-80 亿参数，量化）：为获得可接受的响应速度，建议设备内存达到 8GB 或以上。',
+          '中型模型（70-80 亿参数，量化）：需要 6–8GB 或以上的可用内存，因此设备总内存要高于这个数值。',
           '存储：为每个下载的模型文件预留数 GB 的空闲存储空间。',
           '更快的推理速度：搭载 Apple 芯片的 iPhone/iPad（Metal 加速）或搭载兼容高通 Hexagon NPU 的较新 Android 设备，在仅使用 CPU 运行时会优于较旧或入门级硬件。',
         ],
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PocketPal AI 需要多少内存？',
-            a: '这取决于你选择的模型，而非应用的固定要求。作为手机上量化 GGUF 模型的一般参考，20 亿到 40 亿参数模型通常需要 3-4GB 空闲内存，70 亿到 80 亿参数模型通常需要 8GB 或以上。内存更大的设备可以运行更大、更强的模型。',
+            a: '这取决于你选择的模型，而非应用的固定要求。作为手机上量化 GGUF 模型的一般参考，20 亿到 40 亿参数模型通常需要 3-4GB 空闲内存，70 亿到 80 亿参数模型通常需要 6–8GB 或以上的空闲内存。内存更大的设备可以运行更大、更强的模型。',
           },
           {
             q: 'PocketPal AI 需要联网吗？',
@@ -3524,7 +3524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'PocketPal AI 之所以能在移动端本地 AI 应用中占有一席之地，是因为它真正免费、真正开源，并且在可运行模型的选择上真正灵活——这三点在这一类别中各自都很罕见，同时具备则更加少见。它并非该领域打磨得最精致的应用：用户需要自行管理模型下载，界面在灵活性与引导性之间有所取舍，我们读到的页面上也没有提供支持合同。如果你想在自己的手机上运行开放权重模型，不想要订阅、也不想被供应商绑定，并且愿意自己选择适合设备的模型，那么 PocketPal AI 是合适的选择。如果你更愿意用一些费用和开放性来换取更有引导性的设置流程以及跨更多平台的专属支持，那么应改选 Private LLM 或 Loci 这类付费精选应用。',
+          'PocketPal AI 之所以能在移动端本地 AI 应用中占有一席之地，是因为它真正免费、真正开源，并且在可运行模型的选择上真正灵活——这三点在这一类别中各自都很罕见，同时具备则更加少见。它并非该领域打磨得最精致的应用：用户需要自行管理模型下载，界面在灵活性与引导性之间有所取舍，我们读到的页面上也没有提供支持合同。如果你想在自己的手机上运行开放权重模型，不想要订阅、也不想被供应商绑定，并且愿意自己选择适合设备的模型，那么 PocketPal AI 是合适的选择。如果你更愿意用部分开放性来换取更有引导性的设置流程，可以改选 Loci（免费）或 Private LLM（付费）这类精选应用。',
       },
       sources: {
         id: 'sources',
@@ -3834,7 +3834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '소형 모델(20~40억 매개변수, 양자화됨): 최근 몇 년 사이 출시된 여유 RAM 4GB 이상의 대부분 스마트폰에서 사용 가능.',
-          '중형 모델(70~80억 매개변수, 양자화됨): 만족스러운 응답성을 위해 기기 RAM 8GB 이상 권장.',
+          '중형 모델(70~80억 매개변수, 양자화됨): 6~8GB 이상의 여유 RAM이 필요하므로 기기의 전체 RAM은 이보다 커야 함.',
           '저장 공간: 다운로드한 모델 파일당 여러 기가바이트의 여유 저장 공간을 확보해 두어야 합니다.',
           '더 빠른 추론: Apple 실리콘을 탑재한 iPhone/iPad(Metal 가속)나 호환되는 Qualcomm Hexagon NPU를 탑재한 최신 Android 기기는 CPU만으로 실행하는 구형 또는 보급형 하드웨어보다 뛰어난 성능을 냅니다.',
         ],
@@ -3943,7 +3943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PocketPal AI에는 얼마나 많은 RAM이 필요합니까?',
-            a: '이는 앱의 고정 요구사항이 아니라 선택한 모델에 따라 달라집니다. 스마트폰의 양자화된 GGUF 모델에 대한 일반적인 기준으로, 20~40억 매개변수 모델은 일반적으로 3~4GB의 여유 RAM이, 70~80억 매개변수 모델은 일반적으로 8GB 이상이 필요합니다. RAM이 더 많은 기기는 더 크고 성능이 좋은 모델을 실행할 수 있습니다.',
+            a: '이는 앱의 고정 요구사항이 아니라 선택한 모델에 따라 달라집니다. 스마트폰의 양자화된 GGUF 모델에 대한 일반적인 기준으로, 20~40억 매개변수 모델은 일반적으로 3~4GB의 여유 RAM이, 70~80억 매개변수 모델은 일반적으로 6~8GB 이상의 여유 RAM이 필요합니다. RAM이 더 많은 기기는 더 크고 성능이 좋은 모델을 실행할 수 있습니다.',
           },
           {
             q: 'PocketPal AI는 인터넷 연결이 필요합니까?',
@@ -3971,7 +3971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'PocketPal AI는 진정으로 무료이고, 진정으로 오픈소스이며, 실행하는 모델에 대해 진정으로 유연하다는 점에서 모바일 로컬 AI 앱 중에서 나름의 입지를 갖고 있습니다. 이 세 가지 특성은 각각만으로도 드물고, 이 카테고리에서 함께 갖추기는 더욱 드뭅니다. 이 분야에서 가장 완성도 높은 앱은 아닙니다. 사용자는 모델 다운로드를 직접 관리해야 하고, 인터페이스는 어느 정도의 안내를 유연성과 맞바꾸며, 확인한 페이지에는 지원 계약이 제공되지 않습니다. 구독료나 공급업체 종속 없이 자신의 스마트폰에서 오픈 웨이트 모델을 실행하고 싶고, 자신의 기기에 맞는 모델을 직접 선택하는 데 거리낌이 없다면 PocketPal AI를 선택하세요. 비용과 개방성을 어느 정도 포기하더라도 더 많은 플랫폼에서 더 안내된 설정과 전담 지원을 원한다면, Private LLM이나 Loci 같은 유료 큐레이션 앱을 대신 선택하세요.',
+          'PocketPal AI는 진정으로 무료이고, 진정으로 오픈소스이며, 실행하는 모델에 대해 진정으로 유연하다는 점에서 모바일 로컬 AI 앱 중에서 나름의 입지를 갖고 있습니다. 이 세 가지 특성은 각각만으로도 드물고, 이 카테고리에서 함께 갖추기는 더욱 드뭅니다. 이 분야에서 가장 완성도 높은 앱은 아닙니다. 사용자는 모델 다운로드를 직접 관리해야 하고, 인터페이스는 어느 정도의 안내를 유연성과 맞바꾸며, 확인한 페이지에는 지원 계약이 제공되지 않습니다. 구독료나 공급업체 종속 없이 자신의 스마트폰에서 오픈 웨이트 모델을 실행하고 싶고, 자신의 기기에 맞는 모델을 직접 선택하는 데 거리낌이 없다면 PocketPal AI를 선택하세요. 개방성을 어느 정도 포기하더라도 더 안내된 설정을 원한다면, Loci(무료)나 Private LLM(유료) 같은 큐레이션 앱을 대신 선택하세요.',
       },
       sources: {
         id: 'sources',
