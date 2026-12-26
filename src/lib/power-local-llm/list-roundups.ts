@@ -98,4 +98,6 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-inference-engines-for-windows': { cats: ['inference-engines'], plat: 'win', exclude: ['loci-ai', 'roboflow-inference', 'cog', 'ramen'] },
   'best-local-ai-photo-libraries-for-mac': { cats: ['photo-libraries'], plat: 'mac', exclude: ['pictaria-server', 'pixafind'] },
   'local-ai-meeting-notes-apps-compared': { cats: ['meeting-notes'], columns: ['interfaces'] },
+  'best-local-ocr-apps-for-mac': { cats: ['vision-ocr', 'ocr-document-parsing'], plat: 'mac', exclude: ['ai-file-sorter', 'digikam', 'ente-photos', 'excire-foto', 'facet', 'home-gallery', 'idefics', 'librephotos', 'llava', 'local-lens', 'mylio-photos', 'orcah-studio', 'photoprism', 'pictaria-server', 'pictopy', 'pixlstash', 'roboflow-inference', 'tonfotos', 'trailsnap'] },
+  'best-local-ocr-apps-for-windows': { cats: ['vision-ocr', 'ocr-document-parsing'], plat: 'win', exclude: ['acdsee-photo-studio-ultimate', 'ai-file-sorter', 'digikam', 'ente-photos', 'excire-foto', 'facet', 'home-gallery', 'idefics', 'librephotos', 'llava', 'local-lens', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'roboflow-inference', 'tonfotos', 'trailsnap'] },
 }

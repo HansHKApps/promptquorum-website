@@ -1122,6 +1122,8 @@ const HUB_THEMES: Array<{
       'best-local-chat-with-documents-apps-for-android',
       'best-local-ai-search-apps',
       'local-pdf-parsers-compared',
+      'best-local-ocr-apps-for-windows',
+      'best-local-ocr-apps-for-mac',
       'best-local-ai-notes-apps-for-mac',
       'best-local-ocr-apps',
       'best-local-ai-notes-apps',
