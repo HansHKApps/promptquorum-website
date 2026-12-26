@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI is a free, MIT-licensed, ComfyUI-backed web interface for Stable Diffusion and FLUX built specifically to run across multiple GPUs and multiple users from a single shared install.** It was originally released by Stability AI as "StableSwarmUI" and became fully independent — with no ongoing Stability AI involvement — as "SwarmUI" under maintainer Alex "mcmonkey" Goodwin in June 2024. Under the hood it runs [ComfyUI](https://github.com/comfy-org/ComfyUI) as its inference engine, so it inherits ComfyUI\'s model support (Stable Diffusion, SDXL, SD 3.5, FLUX) while presenting a simpler form-based Generate tab on top of it. Readers with one GPU and no need for multi-user access are usually better served by [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) or [Fooocus](https://github.com/lllyasviel/Fooocus).',
+      '**SwarmUI is a free, MIT-licensed, ComfyUI-backed web interface for Stable Diffusion and FLUX built specifically to run across multiple GPUs and multiple users from a single shared install.** It was originally released by Stability AI as "StableSwarmUI" and became fully independent — with no ongoing Stability AI involvement — as "SwarmUI" under maintainer Alex "mcmonkey" Goodwin in June 2024. Under the hood it runs [ComfyUI](https://github.com/comfy-org/ComfyUI) as its inference engine, so it inherits ComfyUI\'s model support (Stable Diffusion, SDXL, SD 3.5, FLUX) while presenting a simpler form-based Generate tab on top of it. Readers with one GPU and no need for multi-user access are usually better served by [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) or [Fooocus](https://github.com/lllyasviel/Fooocus). Fooocus is built on Stable Diffusion XL only and receives bug fixes only, so it does not run FLUX or SD 3.5.',
     quickAnswerTop: {
       en: {
         question: 'What is SwarmUI, and is it still made by Stability AI?',
@@ -91,10 +91,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Current repository: [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI); the old repository was at Stability-AI/StableSwarmUI.',
           'SwarmUI runs [ComfyUI](https://github.com/comfy-org/ComfyUI) as its backend inference engine — it does not replace ComfyUI\'s generation code, it wraps it in a friendlier Generate tab while still exposing the raw node graph.',
           'It supports every model ComfyUI supports, including Stable Diffusion 1.5/XL, Stable Diffusion 3.5, and FLUX; exact model coverage tracks ComfyUI\'s own updates.',
-          'Best for readers with multiple GPUs or shared/team access who want ComfyUI\'s model support without building a node graph from scratch for every job; single-GPU casual users are usually better served by AUTOMATIC1111 or Fooocus.',
+          'Best for readers with multiple GPUs or shared/team access who want ComfyUI\'s model support without building a node graph from scratch for every job; single-GPU casual users are usually better served by AUTOMATIC1111 or Fooocus. Fooocus is built on Stable Diffusion XL only and receives bug fixes only, so it does not run FLUX or SD 3.5.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Before You Install SwarmUI","content":"**SwarmUI has user accounts, but the project says it is not yet recommended for opening to the public.**","items":["What the headline does not say: the [sharing guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) says SwarmUI is only validated as safe for friends and family. Public access is not recommended without your own security checks.","Be careful: the [Advanced Usage guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) says not to host publicly without an authentication layer in front, and calls the built-in multi-user handling experimental.","Old name, old code: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) stopped being maintained in June 2024. Install from [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternatives: [ComfyUI](/power-local-llm/comfyui-review) for one user and full node control, [InvokeAI](/power-local-llm/invokeai-review) for a canvas, [Fooocus](/power-local-llm/fooocus-review) for the fewest settings.","What this page adds: the rename history, the multi-GPU setup and a comparison with ComfyUI, checked against the project files."],"note":"Read on 24 December 2026; PromptQuorum has not tested SwarmUI or audited its security."},
+      beforeYouInstall: {"id":"before-you-install","title":"Before You Install SwarmUI","content":"**SwarmUI has user accounts, but the project says it is not yet recommended for opening to the public.**","items":["What the headline does not say: the [sharing guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) says SwarmUI is only validated as safe for friends and family. Public access is not recommended without your own security checks.","Be careful: the [Advanced Usage guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) says not to host publicly without an authentication layer in front, and calls the built-in multi-user handling experimental.","Old name, old code: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) stopped being maintained in June 2024. Install from [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternatives: [ComfyUI](/power-local-llm/comfyui-review) for one user and full node control, [InvokeAI](/power-local-llm/invokeai-review) for a canvas, [Fooocus](/power-local-llm/fooocus-review) for the fewest settings (SDXL only, bug fixes only).","What this page adds: the rename history, the multi-GPU setup and a comparison with ComfyUI, checked against the project files."],"note":"Read on 24 December 2026; PromptQuorum has not tested SwarmUI or audited its security."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'What SwarmUI Is',
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**Multi-GPU support is the feature the project is named for.** SwarmUI can run one ComfyUI backend per available GPU on a machine (or across multiple machines on a network) and load-balance incoming generation jobs across all of them — useful for large batch/grid generations, or for a household or small team sharing a multi-GPU workstation instead of each person needing their own dedicated card.',
-          '**Multi-user support** adds login accounts, per-user model access controls, and a shared job queue, so a single SwarmUI install can serve several people without each running a separate copy of the software or fighting over one GPU\'s queue. Neither AUTOMATIC1111\'s Stable Diffusion WebUI nor stock ComfyUI ships this kind of built-in multi-user account system — both are designed around a single local user.',
+          '**Multi-user support** adds login accounts, per-user model access controls, and a shared job queue, so a single SwarmUI install can serve several people without each running a separate copy of the software or fighting over one GPU\'s queue. Neither AUTOMATIC1111\'s Stable Diffusion WebUI nor stock ComfyUI ships this kind of built-in multi-user account system — both are designed around a single local user. The project calls this multi-user handling experimental and validated only for friends and family; do not expose it publicly without an authentication layer.',
           'This combination is what makes SwarmUI a meaningfully different tool from single-GPU, single-user apps rather than just "ComfyUI with a nicer skin": the job-distribution and account layers solve a real coordination problem that only shows up once you have more than one GPU or more than one person who wants to generate images on the same hardware.',
         ],
       },
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pricing and License',
         content: [
           '**SwarmUI is free and open source under the MIT License — there is no paid tier, subscription, or hosted version sold by the project itself.** You pay only for your own hardware and electricity, the same as any self-hosted tool.',
-          'The MIT License is permissive: it allows commercial use, modification, and redistribution with attribution, and carries no revenue cap or registration requirement of the kind that applies to some of the models you might run through it (for example, Stability AI\'s Community License on SD 3.5 requires registration above certain revenue). SwarmUI\'s own license does not impose that — but the license of whatever model checkpoint you load still applies independently, since SwarmUI does not change a model\'s own licensing terms.',
+          'The MIT License is permissive: it allows commercial use, modification, and redistribution with attribution, and carries no revenue cap or registration requirement of the kind that applies to some of the models you might run through it (for example, Stability AI\'s Community License on SD 3.5 requires registration for commercial use, and above US$1 million in annual revenue an Enterprise License). SwarmUI\'s own license does not impose that — but the license of whatever model checkpoint you load still applies independently, since SwarmUI does not change a model\'s own licensing terms.',
           'Because there is no official hosted SwarmUI service, "pricing" for this tool is entirely about the hardware you already own or choose to buy — there is no membership tier to compare, unlike Stability AI\'s own hosted API and membership plans covered in the [Stable Diffusion Review](/power-local-llm/stable-diffusion-review#pricing).',
         ],
         note: 'License terms can change between releases — confirm the current license text in the `LICENSE` file at the [SwarmUI GitHub repository](https://github.com/mcmonkeyprojects/SwarmUI) before a commercial deployment decision. This is not legal advice.',
@@ -250,8 +250,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Option': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            'Best for': 'Polished, professional-feeling single-user creative workflow with a unified canvas',
-            'Multi-GPU/multi-user': 'No — single-user focus',
+            'Best for': 'Creative work on a unified canvas',
+            'Multi-GPU/multi-user': 'Multi-user mode with separate accounts; not built around multi-GPU',
             'Architecture': 'Own inference pipeline',
             'Key trade-off': 'Smaller node/extension ecosystem than ComfyUI; not built around multi-GPU distribution',
           },
@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Best for': 'Fastest path to a first good image with the fewest settings to configure',
             'Multi-GPU/multi-user': 'No — single-user, minimal-configuration design',
             'Architecture': 'Own simplified inference pipeline built on Stable Diffusion',
-            'Key trade-off': 'Deliberately limited configurability in exchange for simplicity; not aimed at multi-GPU setups',
+            'Key trade-off': 'Deliberately limited configurability in exchange for simplicity; not aimed at multi-GPU setups. Fooocus is built on Stable Diffusion XL only and receives bug fixes only, so it does not run FLUX or SD 3.5.',
           },
         ],
         note: 'This is a positioning summary, not a benchmark ranking — see the [Stable Diffusion Review](/power-local-llm/stable-diffusion-review) for license and VRAM detail on the underlying models these UIs all run, and [Local AI Image Generation vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud) for a broader local-vs-cloud comparison.',
@@ -280,10 +280,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use SwarmUI',
         items: [
-          '**Casual single-GPU user who just wants the simplest possible first image.** [Fooocus](https://github.com/lllyasviel/Fooocus) has fewer settings and a shorter path to a first result; SwarmUI\'s multi-GPU/multi-user layer is unused overhead for a single casual user.',
+          '**Casual single-GPU user who just wants the simplest possible first image.** [Fooocus](https://github.com/lllyasviel/Fooocus) has fewer settings and a shorter path to a first result; SwarmUI\'s multi-GPU/multi-user layer is unused overhead for a single casual user. Fooocus is built on Stable Diffusion XL only and receives bug fixes only, so it does not run FLUX or SD 3.5.',
           '**Reader who wants the single largest extension/custom-script ecosystem for a form-based UI.** [AUTOMATIC1111\'s Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) has a longer track record and larger extension catalog for that specific use case.',
           '**Reader who wants full manual node-graph control without any wrapping layer.** Use [ComfyUI](https://github.com/comfy-org/ComfyUI) directly rather than through SwarmUI if you never want the simplified Generate tab at all.',
-          '**Reader who wants a single-user, unified-canvas creative tool with a more polished built-in editor.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) targets that use case more directly than SwarmUI\'s multi-GPU/multi-user focus.',
+          '**Reader who wants a unified-canvas creative tool with a more polished built-in editor.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) targets that use case more directly and also offers a multi-user mode; SwarmUI\'s focus is multi-GPU routing.',
           '**Reader who mistakenly expects an official Stability AI product or support channel.** SwarmUI has had no ongoing Stability AI affiliation since June 2024 — support comes from the independent maintainer and community, not from Stability AI.',
         ],
       },
@@ -317,13 +317,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can multiple people use SwarmUI at the same time?',
-            a: 'Yes. SwarmUI has built-in multi-user support with separate login accounts, per-user model access controls, and a shared job queue, so several people can generate images from one shared install without a separate copy of the software each.',
+            a: 'Yes. SwarmUI has built-in multi-user support with separate login accounts, per-user model access controls, and a shared job queue, so several people can generate images from one shared install without a separate copy of the software each. The project calls this multi-user handling experimental and validated only for friends and family; do not expose it publicly without an authentication layer.',
           },
           {
             q: 'Where do I download SwarmUI?',
             a: 'The current, maintained repository is [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) on GitHub. The older Stability-AI/StableSwarmUI repository reflects the discontinued, pre-June-2024 version and is not the actively developed codebase.',
           },
-          { q: "What is the latest version of StableSwarmUI?", a: "The latest release of StableSwarmUI on GitHub is 0.9.8-Beta, published on 6 February 2026, according to the [project Releases page](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of SwarmUI (formerly StableSwarmUI)?", a: "The latest release of SwarmUI on GitHub is 0.9.8-Beta, published on 6 February 2026, according to the [project Releases page](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum has not tested this version." },
           { q: "When did SwarmUI last receive an update?", a: "The most recent commit to the maintained repository was made on 24 December 2026 (the changes that day include support for ACE Music Flash), according to the [SwarmUI commit history](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). The project is under active development and shows no stale-maintenance warning. The latest tagged release is 0.9.8-Beta from 6 February 2026, and the README calls the project \"Almost-Release\" status. PromptQuorum has not tested these versions." },
           { q: "Does SwarmUI run on macOS?", a: "Only partly. The [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI) says it runs only on Macs with M-series Apple silicon processors (M1, M2 and later). Windows and Linux are the documented main platforms, and on Windows 10 you may need to install git and the .NET 8 SDK first. PromptQuorum has not tested SwarmUI on macOS." },
           { q: "Which newer models does SwarmUI list as supported?", a: "The [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI) names Krea 2, Stable Diffusion and Flux among its image models, MiniMax H3, Wan and LTX-2 among its video models, and ACE-Step among the audio models. Coverage keeps changing, so check the [model support docs](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md) before relying on one model. PromptQuorum has not tested these models in SwarmUI." },
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'SwarmUI earns a specific, narrow recommendation: it is the clearest option for readers who have more than one GPU, or more than one person, wanting to share a single Stable Diffusion / FLUX install — a coordination problem that AUTOMATIC1111, Fooocus, and stock ComfyUI simply do not address. Its ComfyUI-backend architecture means it inherits that project\'s model support and node-graph power without forcing every routine job through a node graph, at the cost of depending on ComfyUI\'s own compatibility underneath. The project\'s history is worth knowing honestly: it began as Stability AI\'s "StableSwarmUI," Stability AI stopped maintaining it, and the original developer carried it forward independently as "SwarmUI" in June 2024 — there is no ongoing Stability AI affiliation today. Readers with a single GPU and no multi-user need are usually better served by Fooocus for simplicity or AUTOMATIC1111 for its larger single-user extension ecosystem; readers who want SwarmUI\'s specific multi-GPU or multi-user capability should get it from the current, maintained [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) repository, not the old Stability-AI one.',
+          'SwarmUI earns a specific, narrow recommendation: it is the clearest option for readers who have more than one GPU, or more than one person, wanting to share a single Stable Diffusion / FLUX install — a coordination problem that AUTOMATIC1111, Fooocus, and stock ComfyUI simply do not address. Its ComfyUI-backend architecture means it inherits that project\'s model support and node-graph power without forcing every routine job through a node graph, at the cost of depending on ComfyUI\'s own compatibility underneath. The project\'s history is worth knowing honestly: it began as Stability AI\'s "StableSwarmUI," Stability AI stopped maintaining it, and the original developer carried it forward independently as "SwarmUI" in June 2024 — there is no ongoing Stability AI affiliation today. Readers with a single GPU and no multi-user need are usually better served by Fooocus for simplicity or AUTOMATIC1111 for its larger single-user extension ecosystem; readers who want SwarmUI\'s specific multi-GPU or multi-user capability should get it from the current, maintained [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) repository, not the old Stability-AI one. The project calls this multi-user handling experimental and validated only for friends and family; do not expose it publicly without an authentication layer. Fooocus is built on Stable Diffusion XL only and receives bug fixes only, so it does not run FLUX or SD 3.5.',
       },
       sources: {
         id: 'sources',
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI ist eine kostenlose, MIT-lizenzierte, auf ComfyUI basierende Weboberfläche für Stable Diffusion und FLUX, die speziell für den Betrieb über mehrere GPUs und mehrere Nutzer aus einer gemeinsamen Installation gebaut wurde.** Es wurde ursprünglich von Stability AI als „StableSwarmUI" veröffentlicht und wurde im Juni 2024 unter dem Maintainer Alex „mcmonkey" Goodwin als „SwarmUI" vollständig unabhängig — ohne laufende Beteiligung von Stability AI. Unter der Haube läuft [ComfyUI](https://github.com/comfy-org/ComfyUI) als Inferenz-Engine, wodurch SwarmUI die Modellunterstützung von ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) übernimmt und gleichzeitig einen einfacheren formularbasierten „Generate"-Tab obendrauf anbietet. Leser mit nur einer GPU und ohne Multi-User-Bedarf sind meist mit [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) oder [Fooocus](https://github.com/lllyasviel/Fooocus) besser bedient.',
+      '**SwarmUI ist eine kostenlose, MIT-lizenzierte, auf ComfyUI basierende Weboberfläche für Stable Diffusion und FLUX, die speziell für den Betrieb über mehrere GPUs und mehrere Nutzer aus einer gemeinsamen Installation gebaut wurde.** Es wurde ursprünglich von Stability AI als „StableSwarmUI" veröffentlicht und wurde im Juni 2024 unter dem Maintainer Alex „mcmonkey" Goodwin als „SwarmUI" vollständig unabhängig — ohne laufende Beteiligung von Stability AI. Unter der Haube läuft [ComfyUI](https://github.com/comfy-org/ComfyUI) als Inferenz-Engine, wodurch SwarmUI die Modellunterstützung von ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) übernimmt und gleichzeitig einen einfacheren formularbasierten „Generate"-Tab obendrauf anbietet. Leser mit nur einer GPU und ohne Multi-User-Bedarf sind meist mit [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) oder [Fooocus](https://github.com/lllyasviel/Fooocus) besser bedient. Fooocus basiert ausschließlich auf Stable Diffusion XL und erhält nur noch Fehlerkorrekturen; FLUX und SD 3.5 führt es also nicht aus.',
     quickAnswerTop: {
       de: {
         question: 'Was ist SwarmUI, und wird es noch von Stability AI entwickelt?',
@@ -437,10 +437,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aktuelles Repository: [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI); das alte Repository lag bei Stability-AI/StableSwarmUI.',
           'SwarmUI betreibt [ComfyUI](https://github.com/comfy-org/ComfyUI) als Backend-Inferenz-Engine — es ersetzt nicht den Generierungscode von ComfyUI, sondern umhüllt ihn mit einem freundlicheren „Generate"-Tab, während der rohe Node-Graph weiterhin zugänglich bleibt.',
           'Es unterstützt jedes Modell, das ComfyUI unterstützt, einschließlich Stable Diffusion 1.5/XL, Stable Diffusion 3.5 und FLUX; die genaue Modellabdeckung folgt den eigenen Updates von ComfyUI.',
-          'Am besten geeignet für Leser mit mehreren GPUs oder gemeinsamem/Team-Zugriff, die ComfyUIs Modellunterstützung nutzen wollen, ohne jeden Auftrag als Node-Graph aufzubauen; Einzel-GPU-Gelegenheitsnutzer sind meist mit AUTOMATIC1111 oder Fooocus besser bedient.',
+          'Am besten geeignet für Leser mit mehreren GPUs oder gemeinsamem/Team-Zugriff, die ComfyUIs Modellunterstützung nutzen wollen, ohne jeden Auftrag als Node-Graph aufzubauen; Einzel-GPU-Gelegenheitsnutzer sind meist mit AUTOMATIC1111 oder Fooocus besser bedient. Fooocus basiert ausschließlich auf Stable Diffusion XL und erhält nur noch Fehlerkorrekturen; FLUX und SD 3.5 führt es also nicht aus.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie SwarmUI installieren","content":"**SwarmUI hat Benutzerkonten, doch laut Projekt ist eine öffentliche Freigabe noch nicht empfohlen.**","items":["Was die Kurzbeschreibung nicht sagt: Laut der [Anleitung zum Teilen](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) ist SwarmUI nur für Freunde und Familie als sicher geprüft. Öffentlicher Zugang wird ohne eigene Sicherheitsprüfung nicht empfohlen.","Vorsicht: Der [Advanced-Usage-Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) rät, nicht ohne vorgeschaltete Authentifizierung öffentlich zu hosten, und nennt die eingebaute Mehrbenutzerverwaltung experimentell.","Alter Name, alter Code: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) wird seit Juni 2024 nicht mehr gepflegt. Installieren Sie aus [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternativen: [ComfyUI](/de/power-local-llm/comfyui-review) für eine Person mit voller Node-Kontrolle, [InvokeAI](/de/power-local-llm/invokeai-review) für eine Canvas-Oberfläche, [Fooocus](/de/power-local-llm/fooocus-review) für wenige Einstellungen.","Was diese Seite ergänzt: die Umbenennung, das Multi-GPU-Setup und den Vergleich mit ComfyUI, geprüft an den Projektdateien."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat SwarmUI weder getestet noch auf Sicherheit geprüft."},
+      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie SwarmUI installieren","content":"**SwarmUI hat Benutzerkonten, doch laut Projekt ist eine öffentliche Freigabe noch nicht empfohlen.**","items":["Was die Kurzbeschreibung nicht sagt: Laut der [Anleitung zum Teilen](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) ist SwarmUI nur für Freunde und Familie als sicher geprüft. Öffentlicher Zugang wird ohne eigene Sicherheitsprüfung nicht empfohlen.","Vorsicht: Der [Advanced-Usage-Guide](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) rät, nicht ohne vorgeschaltete Authentifizierung öffentlich zu hosten, und nennt die eingebaute Mehrbenutzerverwaltung experimentell.","Alter Name, alter Code: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) wird seit Juni 2024 nicht mehr gepflegt. Installieren Sie aus [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternativen: [ComfyUI](/de/power-local-llm/comfyui-review) für eine Person mit voller Node-Kontrolle, [InvokeAI](/de/power-local-llm/invokeai-review) für eine Canvas-Oberfläche, [Fooocus](/de/power-local-llm/fooocus-review) für wenige Einstellungen (nur SDXL, nur Fehlerkorrekturen).","Was diese Seite ergänzt: die Umbenennung, das Multi-GPU-Setup und den Vergleich mit ComfyUI, geprüft an den Projektdateien."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat SwarmUI weder getestet noch auf Sicherheit geprüft."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'Was SwarmUI ist',
@@ -517,7 +517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**Multi-GPU-Unterstützung ist das Feature, nach dem das Projekt benannt ist.** SwarmUI kann pro verfügbarer GPU auf einer Maschine (oder über mehrere Maschinen in einem Netzwerk) je ein ComfyUI-Backend betreiben und eingehende Generierungsaufträge über alle verteilen — nützlich für große Batch-/Grid-Generierungen oder für einen Haushalt bzw. ein kleines Team, das sich eine Multi-GPU-Workstation teilt, statt dass jede Person eine eigene dedizierte Karte braucht.',
-          '**Multi-User-Unterstützung** ergänzt Login-Konten, nutzerbezogene Modellzugriffskontrollen und eine gemeinsame Job-Warteschlange, sodass eine einzige SwarmUI-Installation mehrere Personen bedienen kann, ohne dass jede eine separate Kopie der Software betreibt oder sich um die Warteschlange einer einzelnen GPU streitet. Weder AUTOMATIC1111s Stable Diffusion WebUI noch das Standard-ComfyUI liefern ein solches eingebautes Multi-User-Kontosystem mit — beide sind auf einen einzelnen lokalen Nutzer ausgelegt.',
+          '**Multi-User-Unterstützung** ergänzt Login-Konten, nutzerbezogene Modellzugriffskontrollen und eine gemeinsame Job-Warteschlange, sodass eine einzige SwarmUI-Installation mehrere Personen bedienen kann, ohne dass jede eine separate Kopie der Software betreibt oder sich um die Warteschlange einer einzelnen GPU streitet. Weder AUTOMATIC1111s Stable Diffusion WebUI noch das Standard-ComfyUI liefern ein solches eingebautes Multi-User-Kontosystem mit — beide sind auf einen einzelnen lokalen Nutzer ausgelegt. Das Projekt nennt diese Mehrbenutzerverwaltung experimentell und nur für Freunde und Familie geprüft; stellen Sie sie nicht ohne vorgeschaltete Authentifizierung öffentlich bereit.',
           'Diese Kombination macht SwarmUI zu einem eigenständig anderen Tool als Single-GPU-, Single-User-Apps und nicht nur zu „ComfyUI mit hübscherer Oberfläche": Die Job-Verteilungs- und Konten-Schicht löst ein reales Koordinationsproblem, das erst auftritt, sobald man mehr als eine GPU oder mehr als eine Person hat, die auf derselben Hardware Bilder generieren möchte.',
         ],
       },
@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preise und Lizenz',
         content: [
           '**SwarmUI ist kostenlos und quelloffen unter der MIT-Lizenz — es gibt keine kostenpflichtige Stufe, kein Abonnement und keine vom Projekt selbst verkaufte gehostete Version.** Sie zahlen nur für Ihre eigene Hardware und den Strom, wie bei jedem selbst gehosteten Tool.',
-          'Die MIT-Lizenz ist permissiv: Sie erlaubt kommerzielle Nutzung, Modifikation und Weiterverbreitung mit Namensnennung und enthält keine Umsatzgrenze oder Registrierungspflicht, wie sie für manche Modelle gilt, die Sie darüber ausführen könnten (zum Beispiel erfordert Stability AIs Community License für SD 3.5 eine Registrierung oberhalb bestimmter Umsatzgrenzen). Die eigene Lizenz von SwarmUI schreibt das nicht vor — aber die Lizenz des jeweils geladenen Modell-Checkpoints gilt weiterhin unabhängig davon, da SwarmUI die Lizenzbedingungen eines Modells nicht verändert.',
+          'Die MIT-Lizenz ist permissiv: Sie erlaubt kommerzielle Nutzung, Modifikation und Weiterverbreitung mit Namensnennung und enthält keine Umsatzgrenze oder Registrierungspflicht, wie sie für manche Modelle gilt, die Sie darüber ausführen könnten (zum Beispiel erfordert Stability AIs Community License für SD 3.5 eine Registrierung für die kommerzielle Nutzung und ab 1 Million US-Dollar Jahresumsatz eine Enterprise-Lizenz). Die eigene Lizenz von SwarmUI schreibt das nicht vor — aber die Lizenz des jeweils geladenen Modell-Checkpoints gilt weiterhin unabhängig davon, da SwarmUI die Lizenzbedingungen eines Modells nicht verändert.',
           'Da es keinen offiziellen gehosteten SwarmUI-Dienst gibt, dreht sich „Preise" für dieses Tool ausschließlich um die Hardware, die Sie bereits besitzen oder kaufen möchten — es gibt keine Mitgliedschaftsstufe zum Vergleich, anders als bei Stability AIs eigenen gehosteten API- und Mitgliedschaftsplänen, die im [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review#pricing) behandelt werden.',
         ],
         note: 'Lizenzbedingungen können sich zwischen Releases ändern — prüfen Sie den aktuellen Lizenztext in der `LICENSE`-Datei im [SwarmUI-GitHub-Repository](https://github.com/mcmonkeyprojects/SwarmUI), bevor Sie eine kommerzielle Einsatzentscheidung treffen. Dies ist keine Rechtsberatung.',
@@ -596,8 +596,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Option': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            'Am besten für': 'Ausgereifter, professionell wirkender Single-User-Kreativ-Workflow mit einheitlicher Leinwand',
-            'Multi-GPU/Multi-User': 'Nein — Fokus auf Single-User',
+            'Am besten für': 'Kreativarbeit auf einer einheitlichen Leinwand',
+            'Multi-GPU/Multi-User': 'Mehrbenutzermodus mit getrennten Konten; nicht auf Multi-GPU ausgelegt',
             'Architektur': 'Eigene Inferenz-Pipeline',
             'Wichtigster Kompromiss': 'Kleineres Node-/Erweiterungs-Ökosystem als ComfyUI; nicht auf Multi-GPU-Verteilung ausgelegt',
           },
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Am besten für': 'Schnellster Weg zu einem ersten guten Bild mit den wenigsten zu konfigurierenden Einstellungen',
             'Multi-GPU/Multi-User': 'Nein — Single-User, minimal-konfigurierbares Design',
             'Architektur': 'Eigene vereinfachte, auf Stable Diffusion aufbauende Inferenz-Pipeline',
-            'Wichtigster Kompromiss': 'Bewusst eingeschränkte Konfigurierbarkeit zugunsten von Einfachheit; nicht auf Multi-GPU-Setups ausgelegt',
+            'Wichtigster Kompromiss': 'Bewusst eingeschränkte Konfigurierbarkeit zugunsten von Einfachheit; nicht auf Multi-GPU-Setups ausgelegt. Fooocus basiert ausschließlich auf Stable Diffusion XL und erhält nur noch Fehlerkorrekturen; FLUX und SD 3.5 führt es also nicht aus.',
           },
         ],
         note: 'Dies ist eine Einordnung, keine Benchmark-Rangliste — siehe den [Stable-Diffusion-Rezension](/de/power-local-llm/stable-diffusion-review) für Lizenz- und VRAM-Details zu den zugrunde liegenden Modellen, die alle diese Oberflächen ausführen, und [Lokale KI-Bildgenerierung vs. Cloud](/de/power-local-llm/local-ai-image-generation-vs-cloud) für einen breiteren Vergleich von lokal und Cloud.',
@@ -626,10 +626,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Für wen sich SwarmUI nicht eignet',
         items: [
-          '**Gelegenheitsnutzer mit einer GPU, der einfach nur das erste Bild mit möglichst wenig Aufwand will.** [Fooocus](https://github.com/lllyasviel/Fooocus) hat weniger Einstellungen und einen kürzeren Weg zum ersten Ergebnis; SwarmUIs Multi-GPU-/Multi-User-Schicht ist für einen einzelnen Gelegenheitsnutzer ungenutzter Ballast.',
+          '**Gelegenheitsnutzer mit einer GPU, der einfach nur das erste Bild mit möglichst wenig Aufwand will.** [Fooocus](https://github.com/lllyasviel/Fooocus) hat weniger Einstellungen und einen kürzeren Weg zum ersten Ergebnis; SwarmUIs Multi-GPU-/Multi-User-Schicht ist für einen einzelnen Gelegenheitsnutzer ungenutzter Ballast. Fooocus basiert ausschließlich auf Stable Diffusion XL und erhält nur noch Fehlerkorrekturen; FLUX und SD 3.5 führt es also nicht aus.',
           '**Leser, der das größte Erweiterungs-/Skript-Ökosystem für eine formularbasierte UI möchte.** [AUTOMATIC1111s Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) hat eine längere Erfolgsbilanz und einen größeren Erweiterungskatalog für diesen speziellen Anwendungsfall.',
           '**Leser, der volle manuelle Node-Graph-Kontrolle ohne jede umhüllende Schicht möchte.** Nutzen Sie [ComfyUI](https://github.com/comfy-org/ComfyUI) direkt statt über SwarmUI, wenn Sie den vereinfachten „Generate"-Tab überhaupt nicht wollen.',
-          '**Leser, der ein Single-User-Kreativ-Tool mit einheitlicher Leinwand und einem ausgefeilteren eingebauten Editor möchte.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) zielt direkter auf diesen Anwendungsfall ab als SwarmUIs Fokus auf Multi-GPU/Multi-User.',
+          '**Leser, der ein Kreativ-Tool mit einheitlicher Leinwand und einem ausgefeilteren eingebauten Editor möchte.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) zielt direkter auf diesen Anwendungsfall ab und bietet ebenfalls einen Mehrbenutzermodus; SwarmUI setzt den Schwerpunkt auf die Multi-GPU-Verteilung.',
           '**Leser, der fälschlich ein offizielles Stability-AI-Produkt oder einen Stability-AI-Support-Kanal erwartet.** SwarmUI hat seit Juni 2024 keine laufende Zugehörigkeit zu Stability AI mehr — Support kommt vom unabhängigen Maintainer und der Community, nicht von Stability AI.',
         ],
       },
@@ -663,13 +663,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Können mehrere Personen SwarmUI gleichzeitig nutzen?',
-            a: 'Ja. SwarmUI verfügt über eingebaute Multi-User-Unterstützung mit getrennten Login-Konten, nutzerbezogenen Modellzugriffskontrollen und einer gemeinsamen Job-Warteschlange, sodass mehrere Personen über eine gemeinsame Installation Bilder generieren können, ohne jeweils eine eigene Kopie der Software zu benötigen.',
+            a: 'Ja. SwarmUI verfügt über eingebaute Multi-User-Unterstützung mit getrennten Login-Konten, nutzerbezogenen Modellzugriffskontrollen und einer gemeinsamen Job-Warteschlange, sodass mehrere Personen über eine gemeinsame Installation Bilder generieren können, ohne jeweils eine eigene Kopie der Software zu benötigen. Das Projekt nennt diese Mehrbenutzerverwaltung experimentell und nur für Freunde und Familie geprüft; stellen Sie sie nicht ohne vorgeschaltete Authentifizierung öffentlich bereit.',
           },
           {
             q: 'Wo kann ich SwarmUI herunterladen?',
             a: 'Das aktuelle, gepflegte Repository ist [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) auf GitHub. Das ältere Repository Stability-AI/StableSwarmUI spiegelt die eingestellte Version von vor Juni 2024 wider und ist nicht die aktiv entwickelte Codebasis.',
           },
-          { q: "Was ist die neueste Version von StableSwarmUI?", a: "Die neueste Version von StableSwarmUI auf GitHub ist 0.9.8-Beta, veröffentlicht am 6. Februar 2026, laut der [Releases-Seite des Projekts](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von SwarmUI (früher StableSwarmUI)?", a: "Die neueste Version von SwarmUI auf GitHub ist 0.9.8-Beta, veröffentlicht am 6. Februar 2026, laut der [Releases-Seite des Projekts](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum hat diese Version nicht getestet." },
           { q: "Wann hat SwarmUI zuletzt ein Update erhalten?", a: "Der jüngste Commit im gepflegten Repository stammt vom 24. Dezember 2026 (zu den Änderungen des Tages gehört die Unterstützung für ACE Music Flash), laut dem [Commit-Verlauf von SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). Das Projekt wird aktiv weiterentwickelt, eine Warnung wegen fehlender Pflege ist nicht nötig. Das neueste getaggte Release ist 0.9.8-Beta vom 6. Februar 2026, und das README beschreibt den Projektstatus als „Almost-Release“. PromptQuorum hat diese Versionen nicht getestet." },
           { q: "Läuft SwarmUI unter macOS?", a: "Nur eingeschränkt. Laut [SwarmUI-README](https://github.com/mcmonkeyprojects/SwarmUI) läuft es nur auf Macs mit Apple-Silicon-Prozessoren der M-Serie (M1, M2 und neuer). Windows und Linux sind die dokumentierten Hauptplattformen, und unter Windows 10 müssen Sie unter Umständen zuerst git und das .NET-8-SDK installieren. PromptQuorum hat SwarmUI unter macOS nicht getestet." },
           { q: "Welche neueren Modelle nennt SwarmUI als unterstützt?", a: "Das [SwarmUI-README](https://github.com/mcmonkeyprojects/SwarmUI) nennt unter den Bildmodellen Krea 2, Stable Diffusion und Flux, unter den Videomodellen MiniMax H3, Wan und LTX-2 sowie unter den Audiomodellen ACE-Step. Die Abdeckung ändert sich laufend, prüfen Sie daher die [Dokumentation zur Modellunterstützung](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md), bevor Sie sich auf ein Modell verlassen. PromptQuorum hat diese Modelle in SwarmUI nicht getestet." },
@@ -680,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'SwarmUI verdient eine spezifische, eng gefasste Empfehlung: Es ist die klarste Option für Leser mit mehr als einer GPU oder mehr als einer Person, die sich eine einzige Stable-Diffusion-/FLUX-Installation teilen möchten — ein Koordinationsproblem, das AUTOMATIC1111, Fooocus und Standard-ComfyUI schlicht nicht adressieren. Seine ComfyUI-Backend-Architektur bedeutet, dass es die Modellunterstützung und Node-Graph-Leistungsfähigkeit dieses Projekts übernimmt, ohne jeden Routine-Auftrag durch einen Node-Graph zu zwingen — auf Kosten der Abhängigkeit von ComfyUIs eigener Kompatibilität darunter. Die Geschichte des Projekts sollte man ehrlich kennen: Es begann als Stability AIs „StableSwarmUI", Stability AI stellte die Pflege ein, und der ursprüngliche Entwickler führte es im Juni 2024 unabhängig weiter als „SwarmUI" — heute besteht keine laufende Zugehörigkeit zu Stability AI mehr. Leser mit einer einzelnen GPU und ohne Multi-User-Bedarf sind meist mit Fooocus wegen der Einfachheit oder mit AUTOMATIC1111 wegen des größeren Single-User-Erweiterungs-Ökosystems besser bedient; Leser, die SwarmUIs spezifische Multi-GPU- oder Multi-User-Fähigkeit wollen, sollten es aus dem aktuellen, gepflegten Repository [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) beziehen, nicht aus dem alten Stability-AI-Repository.',
+          'SwarmUI verdient eine spezifische, eng gefasste Empfehlung: Es ist die klarste Option für Leser mit mehr als einer GPU oder mehr als einer Person, die sich eine einzige Stable-Diffusion-/FLUX-Installation teilen möchten — ein Koordinationsproblem, das AUTOMATIC1111, Fooocus und Standard-ComfyUI schlicht nicht adressieren. Seine ComfyUI-Backend-Architektur bedeutet, dass es die Modellunterstützung und Node-Graph-Leistungsfähigkeit dieses Projekts übernimmt, ohne jeden Routine-Auftrag durch einen Node-Graph zu zwingen — auf Kosten der Abhängigkeit von ComfyUIs eigener Kompatibilität darunter. Die Geschichte des Projekts sollte man ehrlich kennen: Es begann als Stability AIs „StableSwarmUI", Stability AI stellte die Pflege ein, und der ursprüngliche Entwickler führte es im Juni 2024 unabhängig weiter als „SwarmUI" — heute besteht keine laufende Zugehörigkeit zu Stability AI mehr. Leser mit einer einzelnen GPU und ohne Multi-User-Bedarf sind meist mit Fooocus wegen der Einfachheit oder mit AUTOMATIC1111 wegen des größeren Single-User-Erweiterungs-Ökosystems besser bedient; Leser, die SwarmUIs spezifische Multi-GPU- oder Multi-User-Fähigkeit wollen, sollten es aus dem aktuellen, gepflegten Repository [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) beziehen, nicht aus dem alten Stability-AI-Repository. Das Projekt nennt diese Mehrbenutzerverwaltung experimentell und nur für Freunde und Familie geprüft; stellen Sie sie nicht ohne vorgeschaltete Authentifizierung öffentlich bereit. Fooocus basiert ausschließlich auf Stable Diffusion XL und erhält nur noch Fehlerkorrekturen; FLUX und SD 3.5 führt es also nicht aus.',
       },
       sources: {
         id: 'sources',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI es una interfaz web gratuita, con licencia MIT y basada en ComfyUI para Stable Diffusion y FLUX, construida específicamente para funcionar en varias GPU y con varios usuarios desde una única instalación compartida.** Fue publicada originalmente por Stability AI como "StableSwarmUI" y se volvió totalmente independiente —sin participación continua de Stability AI— como "SwarmUI" bajo el mantenedor Alex "mcmonkey" Goodwin en junio de 2024. Por debajo ejecuta [ComfyUI](https://github.com/comfy-org/ComfyUI) como motor de inferencia, por lo que hereda el soporte de modelos de ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) mientras presenta una pestaña "Generate" más simple basada en formularios. Los lectores con una sola GPU y sin necesidad de acceso multiusuario suelen estar mejor servidos con [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) o [Fooocus](https://github.com/lllyasviel/Fooocus).',
+      '**SwarmUI es una interfaz web gratuita, con licencia MIT y basada en ComfyUI para Stable Diffusion y FLUX, construida específicamente para funcionar en varias GPU y con varios usuarios desde una única instalación compartida.** Fue publicada originalmente por Stability AI como "StableSwarmUI" y se volvió totalmente independiente —sin participación continua de Stability AI— como "SwarmUI" bajo el mantenedor Alex "mcmonkey" Goodwin en junio de 2024. Por debajo ejecuta [ComfyUI](https://github.com/comfy-org/ComfyUI) como motor de inferencia, por lo que hereda el soporte de modelos de ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) mientras presenta una pestaña "Generate" más simple basada en formularios. Los lectores con una sola GPU y sin necesidad de acceso multiusuario suelen estar mejor servidos con [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) o [Fooocus](https://github.com/lllyasviel/Fooocus). Fooocus se basa solo en Stable Diffusion XL y únicamente recibe correcciones de errores, por lo que no ejecuta FLUX ni SD 3.5.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es SwarmUI, y sigue siendo desarrollado por Stability AI?',
@@ -783,10 +783,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Repositorio actual: [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI); el repositorio antiguo estaba en Stability-AI/StableSwarmUI.',
           'SwarmUI ejecuta [ComfyUI](https://github.com/comfy-org/ComfyUI) como motor de inferencia backend — no reemplaza el código de generación de ComfyUI, lo envuelve en una pestaña "Generate" más amigable mientras el grafo de nodos sigue expuesto.',
           'Soporta todos los modelos que soporta ComfyUI, incluyendo Stable Diffusion 1.5/XL, Stable Diffusion 3.5 y FLUX; la cobertura exacta de modelos sigue las propias actualizaciones de ComfyUI.',
-          'Ideal para lectores con varias GPU o acceso compartido/en equipo que quieren el soporte de modelos de ComfyUI sin construir cada flujo de trabajo como un grafo de nodos; los usuarios casuales con una sola GPU suelen estar mejor servidos con AUTOMATIC1111 o Fooocus.',
+          'Ideal para lectores con varias GPU o acceso compartido/en equipo que quieren el soporte de modelos de ComfyUI sin construir cada flujo de trabajo como un grafo de nodos; los usuarios casuales con una sola GPU suelen estar mejor servidos con AUTOMATIC1111 o Fooocus. Fooocus se basa solo en Stable Diffusion XL y únicamente recibe correcciones de errores, por lo que no ejecuta FLUX ni SD 3.5.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar SwarmUI","content":"**SwarmUI tiene cuentas de usuario, pero el proyecto todavía no recomienda abrirlo al público.**","items":["Lo que el titular no dice: la [guía para compartir](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) indica que SwarmUI solo está validado como seguro para amigos y familia. No se recomienda el acceso público sin tus propias comprobaciones de seguridad.","Precaución: la [guía Advanced Usage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) pide no alojarlo en público sin una capa de autenticación delante y llama experimental a la gestión multiusuario integrada.","Nombre antiguo, código antiguo: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) dejó de mantenerse en junio de 2024. Instala desde [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternativas: [ComfyUI](/es/power-local-llm/comfyui-review) para un solo usuario con control por nodos, [InvokeAI](/es/power-local-llm/invokeai-review) para un lienzo, [Fooocus](/es/power-local-llm/fooocus-review) para el mínimo de ajustes.","Lo que añade esta página: la historia del cambio de nombre, la configuración multi-GPU y la comparación con ComfyUI, comprobadas en los archivos del proyecto."],"note":"Leído el 24 de diciembre de 2026; PromptQuorum no ha probado SwarmUI ni auditado su seguridad."},
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar SwarmUI","content":"**SwarmUI tiene cuentas de usuario, pero el proyecto todavía no recomienda abrirlo al público.**","items":["Lo que el titular no dice: la [guía para compartir](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) indica que SwarmUI solo está validado como seguro para amigos y familia. No se recomienda el acceso público sin tus propias comprobaciones de seguridad.","Precaución: la [guía Advanced Usage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) pide no alojarlo en público sin una capa de autenticación delante y llama experimental a la gestión multiusuario integrada.","Nombre antiguo, código antiguo: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) dejó de mantenerse en junio de 2024. Instala desde [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternativas: [ComfyUI](/es/power-local-llm/comfyui-review) para un solo usuario con control por nodos, [InvokeAI](/es/power-local-llm/invokeai-review) para un lienzo, [Fooocus](/es/power-local-llm/fooocus-review) para el mínimo de ajustes (solo SDXL, solo correcciones).","Lo que añade esta página: la historia del cambio de nombre, la configuración multi-GPU y la comparación con ComfyUI, comprobadas en los archivos del proyecto."],"note":"Leído el 24 de diciembre de 2026; PromptQuorum no ha probado SwarmUI ni auditado su seguridad."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'Qué es SwarmUI',
@@ -863,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**El soporte multi-GPU es la característica que da nombre al proyecto.** SwarmUI puede ejecutar un backend de ComfyUI por cada GPU disponible en una máquina (o entre varias máquinas en red) y balancear la carga de los trabajos de generación entrantes entre todas ellas — útil para generaciones grandes por lotes/grid, o para un hogar o equipo pequeño que comparte una estación de trabajo multi-GPU en lugar de que cada persona necesite su propia tarjeta dedicada.',
-          '**El soporte multiusuario** añade cuentas de inicio de sesión, controles de acceso a modelos por usuario y una cola de trabajos compartida, de modo que una sola instalación de SwarmUI puede atender a varias personas sin que cada una ejecute una copia separada del software o compita por la cola de una sola GPU. Ni Stable Diffusion WebUI de AUTOMATIC1111 ni ComfyUI de fábrica traen este tipo de sistema de cuentas multiusuario integrado — ambos están diseñados en torno a un único usuario local.',
+          '**El soporte multiusuario** añade cuentas de inicio de sesión, controles de acceso a modelos por usuario y una cola de trabajos compartida, de modo que una sola instalación de SwarmUI puede atender a varias personas sin que cada una ejecute una copia separada del software o compita por la cola de una sola GPU. Ni Stable Diffusion WebUI de AUTOMATIC1111 ni ComfyUI de fábrica traen este tipo de sistema de cuentas multiusuario integrado — ambos están diseñados en torno a un único usuario local. El proyecto llama experimental a esta gestión multiusuario y solo la da por validada para amigos y familia; no la expongas en público sin una capa de autenticación.',
           'Esta combinación es lo que hace de SwarmUI una herramienta significativamente distinta de las apps de una sola GPU y un solo usuario, y no solo "ComfyUI con una piel más bonita": la capa de distribución de trabajos y cuentas resuelve un problema de coordinación real que solo aparece cuando tienes más de una GPU o más de una persona que quiere generar imágenes en el mismo hardware.',
         ],
       },
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Precio y licencia',
         content: [
           '**SwarmUI es gratuito y de código abierto bajo la licencia MIT — no hay un nivel de pago, suscripción ni versión alojada vendida por el propio proyecto.** Solo pagas por tu propio hardware y electricidad, igual que con cualquier herramienta autoalojada.',
-          'La licencia MIT es permisiva: permite uso comercial, modificación y redistribución con atribución, y no impone un límite de ingresos ni un requisito de registro como el que aplica a algunos de los modelos que podrías ejecutar a través de ella (por ejemplo, la Community License de Stability AI para SD 3.5 exige registro por encima de ciertos ingresos). La propia licencia de SwarmUI no impone eso — pero la licencia del checkpoint de modelo que cargues sigue aplicando de forma independiente, ya que SwarmUI no cambia los términos de licencia propios de un modelo.',
+          'La licencia MIT es permisiva: permite uso comercial, modificación y redistribución con atribución, y no impone un límite de ingresos ni un requisito de registro como el que aplica a algunos de los modelos que podrías ejecutar a través de ella (por ejemplo, la Community License de Stability AI para SD 3.5 exige registro para el uso comercial y, por encima de 1 millón de USD de ingresos anuales, una licencia Enterprise). La propia licencia de SwarmUI no impone eso — pero la licencia del checkpoint de modelo que cargues sigue aplicando de forma independiente, ya que SwarmUI no cambia los términos de licencia propios de un modelo.',
           'Como no existe un servicio oficial de SwarmUI alojado, el "precio" de esta herramienta gira enteramente en torno al hardware que ya posees o decides comprar — no hay un nivel de membresía que comparar, a diferencia de los propios planes de API alojada y membresía de Stability AI cubiertos en la [Reseña de Stable Diffusion](/es/power-local-llm/stable-diffusion-review#pricing).',
         ],
         note: 'Los términos de la licencia pueden cambiar entre versiones — confirma el texto actual de la licencia en el archivo `LICENSE` del [repositorio de GitHub de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) antes de una decisión de despliegue comercial. Esto no es asesoría legal.',
@@ -942,8 +942,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opción': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            'Mejor para': 'Flujo de trabajo creativo de un solo usuario, pulido y de aspecto profesional, con lienzo unificado',
-            'Multi-GPU/multiusuario': 'No — enfoque en un solo usuario',
+            'Mejor para': 'Trabajo creativo sobre un lienzo unificado',
+            'Multi-GPU/multiusuario': 'Modo multiusuario con cuentas separadas; no está pensado para multi-GPU',
             'Arquitectura': 'Canalización de inferencia propia',
             'Principal contrapartida': 'Ecosistema de nodos/extensiones más pequeño que ComfyUI; no construido en torno a distribución multi-GPU',
           },
@@ -952,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Mejor para': 'Camino más rápido a una primera buena imagen con la menor cantidad de ajustes que configurar',
             'Multi-GPU/multiusuario': 'No — diseño de un solo usuario y configuración mínima',
             'Arquitectura': 'Canalización de inferencia propia y simplificada construida sobre Stable Diffusion',
-            'Principal contrapartida': 'Configurabilidad deliberadamente limitada a cambio de simplicidad; no orientada a configuraciones multi-GPU',
+            'Principal contrapartida': 'Configurabilidad deliberadamente limitada a cambio de simplicidad; no orientada a configuraciones multi-GPU. Fooocus se basa solo en Stable Diffusion XL y únicamente recibe correcciones de errores, por lo que no ejecuta FLUX ni SD 3.5.',
           },
         ],
         note: 'Esto es un resumen de posicionamiento, no un ranking de benchmarks — consulta la [Reseña de Stable Diffusion](/es/power-local-llm/stable-diffusion-review) para detalles de licencia y VRAM de los modelos subyacentes que ejecutan todas estas interfaces, y [Generación local de imágenes con IA vs. la nube](/es/power-local-llm/local-ai-image-generation-vs-cloud) para una comparación más amplia entre lo local y la nube.',
@@ -972,10 +972,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'A quién no le conviene SwarmUI',
         items: [
-          '**Usuario casual de una sola GPU que solo quiere la primera imagen lo más simple posible.** [Fooocus](https://github.com/lllyasviel/Fooocus) tiene menos ajustes y un camino más corto a un primer resultado; la capa multi-GPU/multiusuario de SwarmUI es sobrecarga no utilizada para un solo usuario casual.',
+          '**Usuario casual de una sola GPU que solo quiere la primera imagen lo más simple posible.** [Fooocus](https://github.com/lllyasviel/Fooocus) tiene menos ajustes y un camino más corto a un primer resultado; la capa multi-GPU/multiusuario de SwarmUI es sobrecarga no utilizada para un solo usuario casual. Fooocus se basa solo en Stable Diffusion XL y únicamente recibe correcciones de errores, por lo que no ejecuta FLUX ni SD 3.5.',
           '**Lector que quiere el ecosistema de extensiones/scripts más grande para una interfaz basada en formularios.** [Stable Diffusion WebUI de AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) tiene una trayectoria más larga y un catálogo de extensiones más grande para ese caso de uso específico.',
           '**Lector que quiere control manual completo del grafo de nodos sin ninguna capa envolvente.** Usa [ComfyUI](https://github.com/comfy-org/ComfyUI) directamente en lugar de a través de SwarmUI si nunca quieres la pestaña "Generate" simplificada.',
-          '**Lector que quiere una herramienta creativa de un solo usuario con lienzo unificado y un editor integrado más pulido.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) apunta más directamente a ese caso de uso que el enfoque multi-GPU/multiusuario de SwarmUI.',
+          '**Lector que quiere una herramienta creativa con lienzo unificado y un editor integrado más pulido.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) apunta más directamente a ese caso de uso y también ofrece un modo multiusuario; SwarmUI se centra en el reparto multi-GPU.',
           '**Lector que espera erróneamente un producto oficial de Stability AI o un canal de soporte de Stability AI.** SwarmUI no tiene afiliación continua con Stability AI desde junio de 2024 — el soporte proviene del mantenedor independiente y la comunidad, no de Stability AI.',
         ],
       },
@@ -1009,13 +1009,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden varias personas usar SwarmUI al mismo tiempo?',
-            a: 'Sí. SwarmUI tiene soporte multiusuario integrado con cuentas de inicio de sesión separadas, controles de acceso a modelos por usuario y una cola de trabajos compartida, de modo que varias personas pueden generar imágenes desde una sola instalación compartida sin necesitar cada una su propia copia del software.',
+            a: 'Sí. SwarmUI tiene soporte multiusuario integrado con cuentas de inicio de sesión separadas, controles de acceso a modelos por usuario y una cola de trabajos compartida, de modo que varias personas pueden generar imágenes desde una sola instalación compartida sin necesitar cada una su propia copia del software. El proyecto llama experimental a esta gestión multiusuario y solo la da por validada para amigos y familia; no la expongas en público sin una capa de autenticación.',
           },
           {
             q: '¿Dónde descargo SwarmUI?',
             a: 'El repositorio actual y mantenido es [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) en GitHub. El repositorio más antiguo Stability-AI/StableSwarmUI refleja la versión descontinuada anterior a junio de 2024 y no es la base de código en desarrollo activo.',
           },
-          { q: "¿Cuál es la última versión de StableSwarmUI?", a: "La última versión de StableSwarmUI en GitHub es la 0.9.8-Beta, publicada el 6 de febrero de 2026, según la [página de Releases del proyecto](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de SwarmUI (antes StableSwarmUI)?", a: "La última versión de SwarmUI en GitHub es la 0.9.8-Beta, publicada el 6 de febrero de 2026, según la [página de Releases del proyecto](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum no ha probado esta versión." },
           { q: "¿Cuándo recibió SwarmUI su última actualización?", a: "El commit más reciente del repositorio mantenido es del 24 de diciembre de 2026 (entre los cambios de ese día está la compatibilidad con ACE Music Flash), según el [historial de commits de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). El proyecto se desarrolla activamente y no requiere advertencia por falta de mantenimiento. La última versión etiquetada es la 0.9.8-Beta del 6 de febrero de 2026, y el README describe el estado del proyecto como \"Almost-Release\". PromptQuorum no ha probado estas versiones." },
           { q: "¿SwarmUI funciona en macOS?", a: "Solo en parte. Según el [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), solo funciona en Mac con procesadores Apple silicon de la serie M (M1, M2 y posteriores). Windows y Linux son las plataformas principales documentadas, y en Windows 10 puede que tengas que instalar antes git y el SDK de .NET 8. PromptQuorum no ha probado SwarmUI en macOS." },
           { q: "¿Qué modelos más recientes indica SwarmUI como compatibles?", a: "El [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) menciona Krea 2, Stable Diffusion y Flux entre los modelos de imagen, MiniMax H3, Wan y LTX-2 entre los de vídeo y ACE-Step entre los de audio. La cobertura cambia con frecuencia, así que consulta la [documentación de compatibilidad de modelos](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md) antes de depender de un modelo. PromptQuorum no ha probado estos modelos en SwarmUI." },
@@ -1026,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'SwarmUI se gana una recomendación específica y acotada: es la opción más clara para lectores que tienen más de una GPU, o más de una persona, que quieren compartir una única instalación de Stable Diffusion / FLUX — un problema de coordinación que AUTOMATIC1111, Fooocus y el ComfyUI de fábrica simplemente no abordan. Su arquitectura basada en el backend de ComfyUI significa que hereda el soporte de modelos y la potencia del grafo de nodos de ese proyecto sin forzar cada trabajo rutinario a pasar por un grafo de nodos, a costa de depender de la propia compatibilidad de ComfyUI por debajo. Vale la pena conocer la historia del proyecto con honestidad: comenzó como el "StableSwarmUI" de Stability AI, Stability AI dejó de mantenerlo, y el desarrollador original lo llevó adelante de forma independiente como "SwarmUI" en junio de 2024 — hoy no existe afiliación continua con Stability AI. Los lectores con una sola GPU y sin necesidad multiusuario suelen estar mejor servidos con Fooocus por su simplicidad o con AUTOMATIC1111 por su ecosistema de extensiones de un solo usuario más grande; los lectores que quieran la capacidad específica multi-GPU o multiusuario de SwarmUI deberían obtenerla del repositorio actual y mantenido [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), no del antiguo repositorio de Stability AI.',
+          'SwarmUI se gana una recomendación específica y acotada: es la opción más clara para lectores que tienen más de una GPU, o más de una persona, que quieren compartir una única instalación de Stable Diffusion / FLUX — un problema de coordinación que AUTOMATIC1111, Fooocus y el ComfyUI de fábrica simplemente no abordan. Su arquitectura basada en el backend de ComfyUI significa que hereda el soporte de modelos y la potencia del grafo de nodos de ese proyecto sin forzar cada trabajo rutinario a pasar por un grafo de nodos, a costa de depender de la propia compatibilidad de ComfyUI por debajo. Vale la pena conocer la historia del proyecto con honestidad: comenzó como el "StableSwarmUI" de Stability AI, Stability AI dejó de mantenerlo, y el desarrollador original lo llevó adelante de forma independiente como "SwarmUI" en junio de 2024 — hoy no existe afiliación continua con Stability AI. Los lectores con una sola GPU y sin necesidad multiusuario suelen estar mejor servidos con Fooocus por su simplicidad o con AUTOMATIC1111 por su ecosistema de extensiones de un solo usuario más grande; los lectores que quieran la capacidad específica multi-GPU o multiusuario de SwarmUI deberían obtenerla del repositorio actual y mantenido [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), no del antiguo repositorio de Stability AI. El proyecto llama experimental a esta gestión multiusuario y solo la da por validada para amigos y familia; no la expongas en público sin una capa de autenticación. Fooocus se basa solo en Stable Diffusion XL y únicamente recibe correcciones de errores, por lo que no ejecuta FLUX ni SD 3.5.',
       },
       sources: {
         id: 'sources',
@@ -1084,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI est une interface web gratuite, sous licence MIT et adossée à ComfyUI pour Stable Diffusion et FLUX, spécifiquement conçue pour fonctionner sur plusieurs GPU et avec plusieurs utilisateurs depuis une seule installation partagée.** Elle a été publiée à l\'origine par Stability AI sous le nom « StableSwarmUI » et est devenue totalement indépendante — sans implication continue de Stability AI — sous le nom « SwarmUI », sous la direction du mainteneur Alex « mcmonkey » Goodwin, en juin 2024. En coulisses, elle exécute [ComfyUI](https://github.com/comfy-org/ComfyUI) comme moteur d\'inférence, héritant ainsi de la prise en charge des modèles de ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) tout en présentant un onglet « Generate » plus simple, basé sur des formulaires. Les lecteurs disposant d\'un seul GPU et sans besoin d\'accès multi-utilisateurs sont généralement mieux servis par [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ou [Fooocus](https://github.com/lllyasviel/Fooocus).',
+      '**SwarmUI est une interface web gratuite, sous licence MIT et adossée à ComfyUI pour Stable Diffusion et FLUX, spécifiquement conçue pour fonctionner sur plusieurs GPU et avec plusieurs utilisateurs depuis une seule installation partagée.** Elle a été publiée à l\'origine par Stability AI sous le nom « StableSwarmUI » et est devenue totalement indépendante — sans implication continue de Stability AI — sous le nom « SwarmUI », sous la direction du mainteneur Alex « mcmonkey » Goodwin, en juin 2024. En coulisses, elle exécute [ComfyUI](https://github.com/comfy-org/ComfyUI) comme moteur d\'inférence, héritant ainsi de la prise en charge des modèles de ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) tout en présentant un onglet « Generate » plus simple, basé sur des formulaires. Les lecteurs disposant d\'un seul GPU et sans besoin d\'accès multi-utilisateurs sont généralement mieux servis par [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ou [Fooocus](https://github.com/lllyasviel/Fooocus). Fooocus repose uniquement sur Stable Diffusion XL et ne reçoit plus que des corrections de bugs : il n’exécute donc ni FLUX ni SD 3.5.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que SwarmUI, et est-il toujours développé par Stability AI ?',
@@ -1129,10 +1129,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dépôt actuel : [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) ; l\'ancien dépôt se trouvait chez Stability-AI/StableSwarmUI.',
           'SwarmUI exécute [ComfyUI](https://github.com/comfy-org/ComfyUI) comme moteur d\'inférence backend — il ne remplace pas le code de génération de ComfyUI, il l\'enveloppe dans un onglet « Generate » plus convivial tout en laissant le graphe de nœuds brut accessible.',
           'Il prend en charge tous les modèles pris en charge par ComfyUI, y compris Stable Diffusion 1.5/XL, Stable Diffusion 3.5 et FLUX ; la couverture exacte des modèles suit les propres mises à jour de ComfyUI.',
-          'Idéal pour les lecteurs disposant de plusieurs GPU ou d\'un accès partagé/en équipe qui veulent la prise en charge des modèles de ComfyUI sans construire chaque flux de travail comme un graphe de nœuds ; les utilisateurs occasionnels avec un seul GPU sont généralement mieux servis par AUTOMATIC1111 ou Fooocus.',
+          'Idéal pour les lecteurs disposant de plusieurs GPU ou d\'un accès partagé/en équipe qui veulent la prise en charge des modèles de ComfyUI sans construire chaque flux de travail comme un graphe de nœuds ; les utilisateurs occasionnels avec un seul GPU sont généralement mieux servis par AUTOMATIC1111 ou Fooocus. Fooocus repose uniquement sur Stable Diffusion XL et ne reçoit plus que des corrections de bugs : il n’exécute donc ni FLUX ni SD 3.5.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer SwarmUI","content":"**SwarmUI propose des comptes utilisateurs, mais le projet ne recommande pas encore de l’ouvrir au public.**","items":["Ce que l’accroche ne dit pas : le [guide de partage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) indique que SwarmUI n’est validé comme sûr que pour la famille et les amis. L’accès public est déconseillé sans vos propres vérifications de sécurité.","Prudence : le [guide Advanced Usage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) déconseille tout hébergement public sans couche d’authentification devant et qualifie la gestion multi-utilisateur intégrée d’expérimentale.","Ancien nom, ancien code : [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) n’est plus maintenu depuis juin 2024. Installez depuis [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternatives : [ComfyUI](/fr/power-local-llm/comfyui-review) pour un seul utilisateur avec les nœuds, [InvokeAI](/fr/power-local-llm/invokeai-review) pour un canevas, [Fooocus](/fr/power-local-llm/fooocus-review) pour un minimum de réglages.","Ce que cette page ajoute : l’histoire du changement de nom, la configuration multi-GPU et la comparaison avec ComfyUI, vérifiées dans les fichiers du projet."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni testé SwarmUI ni audité sa sécurité."},
+      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer SwarmUI","content":"**SwarmUI propose des comptes utilisateurs, mais le projet ne recommande pas encore de l’ouvrir au public.**","items":["Ce que l’accroche ne dit pas : le [guide de partage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) indique que SwarmUI n’est validé comme sûr que pour la famille et les amis. L’accès public est déconseillé sans vos propres vérifications de sécurité.","Prudence : le [guide Advanced Usage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) déconseille tout hébergement public sans couche d’authentification devant et qualifie la gestion multi-utilisateur intégrée d’expérimentale.","Ancien nom, ancien code : [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) n’est plus maintenu depuis juin 2024. Installez depuis [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternatives : [ComfyUI](/fr/power-local-llm/comfyui-review) pour un seul utilisateur avec les nœuds, [InvokeAI](/fr/power-local-llm/invokeai-review) pour un canevas, [Fooocus](/fr/power-local-llm/fooocus-review) pour un minimum de réglages (SDXL uniquement, corrections de bugs seulement).","Ce que cette page ajoute : l’histoire du changement de nom, la configuration multi-GPU et la comparaison avec ComfyUI, vérifiées dans les fichiers du projet."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni testé SwarmUI ni audité sa sécurité."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'Qu\'est-ce que SwarmUI',
@@ -1209,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**La prise en charge multi-GPU est la fonctionnalité qui donne son nom au projet.** SwarmUI peut exécuter un backend ComfyUI par GPU disponible sur une machine (ou sur plusieurs machines en réseau) et équilibrer la charge des tâches de génération entrantes sur l\'ensemble — utile pour les générations par lots/grilles importantes, ou pour un foyer ou une petite équipe partageant une station de travail multi-GPU plutôt que chaque personne ait besoin de sa propre carte dédiée.',
-          '**La prise en charge multi-utilisateurs** ajoute des comptes de connexion, des contrôles d\'accès aux modèles par utilisateur et une file d\'attente de tâches partagée, de sorte qu\'une seule installation de SwarmUI peut servir plusieurs personnes sans que chacune exécute une copie séparée du logiciel ou se dispute la file d\'attente d\'un seul GPU. Ni Stable Diffusion WebUI d\'AUTOMATIC1111 ni ComfyUI de base ne proposent ce type de système de comptes multi-utilisateurs intégré — les deux sont conçus autour d\'un seul utilisateur local.',
+          '**La prise en charge multi-utilisateurs** ajoute des comptes de connexion, des contrôles d\'accès aux modèles par utilisateur et une file d\'attente de tâches partagée, de sorte qu\'une seule installation de SwarmUI peut servir plusieurs personnes sans que chacune exécute une copie séparée du logiciel ou se dispute la file d\'attente d\'un seul GPU. Ni Stable Diffusion WebUI d\'AUTOMATIC1111 ni ComfyUI de base ne proposent ce type de système de comptes multi-utilisateurs intégré — les deux sont conçus autour d\'un seul utilisateur local. Le projet qualifie cette gestion multi-utilisateur d’expérimentale et ne la valide que pour les amis et la famille ; ne l’exposez pas publiquement sans couche d’authentification.',
           'Cette combinaison est ce qui fait de SwarmUI un outil sensiblement différent des applications mono-GPU, mono-utilisateur, et pas seulement « ComfyUI avec une plus belle interface » : la couche de distribution des tâches et de gestion des comptes résout un véritable problème de coordination qui n\'apparaît que dès que vous avez plus d\'un GPU ou plus d\'une personne souhaitant générer des images sur le même matériel.',
         ],
       },
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Tarifs et licence',
         content: [
           '**SwarmUI est gratuit et open source sous licence MIT — il n\'existe aucun palier payant, abonnement ou version hébergée vendue par le projet lui-même.** Vous ne payez que pour votre propre matériel et votre électricité, comme pour tout outil auto-hébergé.',
-          'La licence MIT est permissive : elle autorise l\'usage commercial, la modification et la redistribution avec attribution, et n\'impose aucun plafond de revenus ni obligation d\'enregistrement du type de ceux qui s\'appliquent à certains modèles que vous pourriez exécuter via elle (par exemple, la Community License de Stability AI pour SD 3.5 exige un enregistrement au-delà d\'un certain revenu). La licence propre de SwarmUI n\'impose pas cela — mais la licence du checkpoint de modèle chargé continue de s\'appliquer indépendamment, car SwarmUI ne modifie pas les conditions de licence propres à un modèle.',
+          'La licence MIT est permissive : elle autorise l\'usage commercial, la modification et la redistribution avec attribution, et n\'impose aucun plafond de revenus ni obligation d\'enregistrement du type de ceux qui s\'appliquent à certains modèles que vous pourriez exécuter via elle (par exemple, la Community License de Stability AI pour SD 3.5 exige un enregistrement pour l’usage commercial et, au-delà de 1 million de dollars US de revenu annuel, une licence Enterprise). La licence propre de SwarmUI n\'impose pas cela — mais la licence du checkpoint de modèle chargé continue de s\'appliquer indépendamment, car SwarmUI ne modifie pas les conditions de licence propres à un modèle.',
           'Comme il n\'existe pas de service SwarmUI officiel hébergé, le « tarif » de cet outil se résume entièrement au matériel que vous possédez déjà ou choisissez d\'acheter — il n\'y a pas de palier d\'abonnement à comparer, contrairement aux propres plans d\'API hébergée et d\'abonnement de Stability AI abordés dans l\'[avis Stable Diffusion](/fr/power-local-llm/stable-diffusion-review#pricing).',
         ],
         note: 'Les conditions de licence peuvent changer d\'une version à l\'autre — confirmez le texte de licence actuel dans le fichier `LICENSE` du [dépôt GitHub de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) avant toute décision de déploiement commercial. Ceci n\'est pas un conseil juridique.',
@@ -1288,8 +1288,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Option': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            'Idéal pour': 'Flux de travail créatif mono-utilisateur soigné, à l\'aspect professionnel, avec un canevas unifié',
-            'Multi-GPU/multi-utilisateurs': 'Non — orienté mono-utilisateur',
+            'Idéal pour': 'Travail créatif sur une toile unifiée',
+            'Multi-GPU/multi-utilisateurs': 'Mode multi-utilisateur avec comptes séparés ; non conçu pour le multi-GPU',
             'Architecture': 'Pipeline d\'inférence propre',
             'Principal compromis': 'Écosystème de nœuds/extensions plus restreint que ComfyUI ; pas conçu autour de la distribution multi-GPU',
           },
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Idéal pour': 'Chemin le plus rapide vers une première bonne image avec le moins de réglages à configurer',
             'Multi-GPU/multi-utilisateurs': 'Non — conception mono-utilisateur, configuration minimale',
             'Architecture': 'Pipeline d\'inférence simplifié propre construit sur Stable Diffusion',
-            'Principal compromis': 'Configurabilité délibérément limitée en échange de la simplicité ; non destiné aux configurations multi-GPU',
+            'Principal compromis': 'Configurabilité délibérément limitée en échange de la simplicité ; non destiné aux configurations multi-GPU. Fooocus repose uniquement sur Stable Diffusion XL et ne reçoit plus que des corrections de bugs : il n’exécute donc ni FLUX ni SD 3.5.',
           },
         ],
         note: 'Ceci est un positionnement, pas un classement de benchmarks — voir l\'[avis Stable Diffusion](/fr/power-local-llm/stable-diffusion-review) pour le détail de licence et de VRAM des modèles sous-jacents que ces interfaces exécutent toutes, et [Génération locale d\'images IA vs. cloud](/fr/power-local-llm/local-ai-image-generation-vs-cloud) pour une comparaison plus large entre local et cloud.',
@@ -1318,10 +1318,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'À qui SwarmUI ne convient pas',
         items: [
-          '**Utilisateur occasionnel mono-GPU qui veut simplement la première image la plus simple possible.** [Fooocus](https://github.com/lllyasviel/Fooocus) a moins de réglages et un chemin plus court vers un premier résultat ; la couche multi-GPU/multi-utilisateurs de SwarmUI est une surcharge inutilisée pour un seul utilisateur occasionnel.',
+          '**Utilisateur occasionnel mono-GPU qui veut simplement la première image la plus simple possible.** [Fooocus](https://github.com/lllyasviel/Fooocus) a moins de réglages et un chemin plus court vers un premier résultat ; la couche multi-GPU/multi-utilisateurs de SwarmUI est une surcharge inutilisée pour un seul utilisateur occasionnel. Fooocus repose uniquement sur Stable Diffusion XL et ne reçoit plus que des corrections de bugs : il n’exécute donc ni FLUX ni SD 3.5.',
           '**Lecteur voulant le plus grand écosystème d\'extensions/scripts pour une interface basée sur des formulaires.** [Stable Diffusion WebUI d\'AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) a un historique plus long et un catalogue d\'extensions plus vaste pour ce cas d\'usage précis.',
           '**Lecteur voulant un contrôle manuel complet du graphe de nœuds sans aucune couche d\'enveloppe.** Utilisez [ComfyUI](https://github.com/comfy-org/ComfyUI) directement plutôt que via SwarmUI si vous ne voulez jamais de l\'onglet « Generate » simplifié.',
-          '**Lecteur voulant un outil créatif mono-utilisateur avec canevas unifié et un éditeur intégré plus soigné.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) cible ce cas d\'usage plus directement que l\'orientation multi-GPU/multi-utilisateurs de SwarmUI.',
+          '**Lecteur qui souhaite un outil créatif à toile unifiée avec un éditeur intégré plus abouti.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) vise plus directement cet usage et propose aussi un mode multi-utilisateur ; SwarmUI met l’accent sur la répartition multi-GPU.',
           '**Lecteur s\'attendant à tort à un produit officiel Stability AI ou à un canal de support Stability AI.** SwarmUI n\'a plus aucune affiliation continue avec Stability AI depuis juin 2024 — le support vient du mainteneur indépendant et de la communauté, pas de Stability AI.',
         ],
       },
@@ -1355,13 +1355,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Plusieurs personnes peuvent-elles utiliser SwarmUI en même temps ?',
-            a: 'Oui. SwarmUI dispose d\'une prise en charge multi-utilisateurs intégrée avec des comptes de connexion séparés, des contrôles d\'accès aux modèles par utilisateur et une file d\'attente de tâches partagée, de sorte que plusieurs personnes peuvent générer des images depuis une seule installation partagée sans que chacune ait besoin de sa propre copie du logiciel.',
+            a: 'Oui. SwarmUI dispose d\'une prise en charge multi-utilisateurs intégrée avec des comptes de connexion séparés, des contrôles d\'accès aux modèles par utilisateur et une file d\'attente de tâches partagée, de sorte que plusieurs personnes peuvent générer des images depuis une seule installation partagée sans que chacune ait besoin de sa propre copie du logiciel. Le projet qualifie cette gestion multi-utilisateur d’expérimentale et ne la valide que pour les amis et la famille ; ne l’exposez pas publiquement sans couche d’authentification.',
           },
           {
             q: 'Où puis-je télécharger SwarmUI ?',
             a: 'Le dépôt actuel et maintenu est [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) sur GitHub. L\'ancien dépôt Stability-AI/StableSwarmUI reflète la version abandonnée d\'avant juin 2024 et n\'est pas la base de code activement développée.',
           },
-          { q: "Quelle est la dernière version de StableSwarmUI ?", a: "La dernière version de StableSwarmUI sur GitHub est la 0.9.8-Beta, publiée le 6 février 2026, selon la [page des Releases du projet](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de SwarmUI (anciennement StableSwarmUI) ?", a: "La dernière version de SwarmUI sur GitHub est la 0.9.8-Beta, publiée le 6 février 2026, selon la [page des Releases du projet](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). PromptQuorum n'a pas testé cette version." },
           { q: "Quand SwarmUI a-t-il reçu sa dernière mise à jour ?", a: "Le commit le plus récent du dépôt maintenu date du 24 décembre 2026 (les changements du jour incluent la prise en charge d’ACE Music Flash), d'après l'[historique des commits de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). Le projet est activement développé et n'appelle aucun avertissement d'absence de maintenance. La dernière version étiquetée est la 0.9.8-Beta du 6 février 2026, et le README décrit le statut du projet comme « Almost-Release ». PromptQuorum n'a pas testé ces versions." },
           { q: "SwarmUI fonctionne-t-il sous macOS ?", a: "Seulement en partie. D'après le [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), il ne fonctionne que sur les Mac équipés de processeurs Apple silicon de la série M (M1, M2 et suivants). Windows et Linux sont les plateformes principales documentées, et sous Windows 10 vous devrez peut-être installer d'abord git et le SDK .NET 8. PromptQuorum n'a pas testé SwarmUI sous macOS." },
           { q: "Quels modèles récents SwarmUI indique-t-il comme pris en charge ?", a: "Le [README de SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) cite Krea 2, Stable Diffusion et Flux parmi les modèles d'image, MiniMax H3, Wan et LTX-2 parmi les modèles vidéo et ACE-Step parmi les modèles audio. La couverture évolue en permanence : consultez la [documentation sur la prise en charge des modèles](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md) avant de vous reposer sur un modèle. PromptQuorum n'a pas testé ces modèles dans SwarmUI." },
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'SwarmUI mérite une recommandation précise et ciblée : c\'est l\'option la plus claire pour les lecteurs disposant de plus d\'un GPU, ou de plus d\'une personne, souhaitant partager une seule installation Stable Diffusion / FLUX — un problème de coordination qu\'AUTOMATIC1111, Fooocus et ComfyUI de base n\'abordent tout simplement pas. Son architecture adossée à ComfyUI signifie qu\'elle hérite de la prise en charge des modèles et de la puissance du graphe de nœuds de ce projet sans forcer chaque tâche routinière à passer par un graphe de nœuds, au prix d\'une dépendance à la compatibilité propre de ComfyUI en dessous. L\'histoire du projet mérite d\'être connue honnêtement : il a démarré comme le « StableSwarmUI » de Stability AI, Stability AI a cessé de le maintenir, et le développeur d\'origine l\'a poursuivi de manière indépendante sous le nom « SwarmUI » en juin 2024 — aucune affiliation continue avec Stability AI n\'existe aujourd\'hui. Les lecteurs avec un seul GPU et sans besoin multi-utilisateurs sont généralement mieux servis par Fooocus pour sa simplicité ou par AUTOMATIC1111 pour son plus grand écosystème d\'extensions mono-utilisateur ; les lecteurs souhaitant la capacité multi-GPU ou multi-utilisateurs spécifique de SwarmUI devraient l\'obtenir depuis le dépôt actuel et maintenu [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), pas depuis l\'ancien dépôt de Stability AI.',
+          'SwarmUI mérite une recommandation précise et ciblée : c\'est l\'option la plus claire pour les lecteurs disposant de plus d\'un GPU, ou de plus d\'une personne, souhaitant partager une seule installation Stable Diffusion / FLUX — un problème de coordination qu\'AUTOMATIC1111, Fooocus et ComfyUI de base n\'abordent tout simplement pas. Son architecture adossée à ComfyUI signifie qu\'elle hérite de la prise en charge des modèles et de la puissance du graphe de nœuds de ce projet sans forcer chaque tâche routinière à passer par un graphe de nœuds, au prix d\'une dépendance à la compatibilité propre de ComfyUI en dessous. L\'histoire du projet mérite d\'être connue honnêtement : il a démarré comme le « StableSwarmUI » de Stability AI, Stability AI a cessé de le maintenir, et le développeur d\'origine l\'a poursuivi de manière indépendante sous le nom « SwarmUI » en juin 2024 — aucune affiliation continue avec Stability AI n\'existe aujourd\'hui. Les lecteurs avec un seul GPU et sans besoin multi-utilisateurs sont généralement mieux servis par Fooocus pour sa simplicité ou par AUTOMATIC1111 pour son plus grand écosystème d\'extensions mono-utilisateur ; les lecteurs souhaitant la capacité multi-GPU ou multi-utilisateurs spécifique de SwarmUI devraient l\'obtenir depuis le dépôt actuel et maintenu [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), pas depuis l\'ancien dépôt de Stability AI. Le projet qualifie cette gestion multi-utilisateur d’expérimentale et ne la valide que pour les amis et la famille ; ne l’exposez pas publiquement sans couche d’authentification. Fooocus repose uniquement sur Stable Diffusion XL et ne reçoit plus que des corrections de bugs : il n’exécute donc ni FLUX ni SD 3.5.',
       },
       sources: {
         id: 'sources',
@@ -1430,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUIは、Stable DiffusionとFLUX向けの無料・MITライセンス・ComfyUIベースのWeb UIで、複数のGPUと複数のユーザーを1つの共有インストールから運用するために特別に作られています。** もともとはStability AIが「StableSwarmUI」として公開しましたが、2024年6月にメンテナーのAlex「mcmonkey」Goodwin氏のもとで「SwarmUI」として完全に独立し、それ以降Stability AIの継続的な関与はありません。内部では[ComfyUI](https://github.com/comfy-org/ComfyUI)を推論エンジンとして実行するため、ComfyUIのモデル対応(Stable Diffusion、SDXL、SD 3.5、FLUX)を引き継ぎながら、その上にシンプルなフォーム形式の「Generate」タブを提供します。GPUが1台のみでマルチユーザーアクセスが不要な読者は、通常[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)や[Fooocus](https://github.com/lllyasviel/Fooocus)の方が適しています。',
+      '**SwarmUIは、Stable DiffusionとFLUX向けの無料・MITライセンス・ComfyUIベースのWeb UIで、複数のGPUと複数のユーザーを1つの共有インストールから運用するために特別に作られています。** もともとはStability AIが「StableSwarmUI」として公開しましたが、2024年6月にメンテナーのAlex「mcmonkey」Goodwin氏のもとで「SwarmUI」として完全に独立し、それ以降Stability AIの継続的な関与はありません。内部では[ComfyUI](https://github.com/comfy-org/ComfyUI)を推論エンジンとして実行するため、ComfyUIのモデル対応(Stable Diffusion、SDXL、SD 3.5、FLUX)を引き継ぎながら、その上にシンプルなフォーム形式の「Generate」タブを提供します。GPUが1台のみでマルチユーザーアクセスが不要な読者は、通常[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)や[Fooocus](https://github.com/lllyasviel/Fooocus)の方が適しています。FooocusはStable Diffusion XL専用で、現在はバグ修正のみのため、FLUXやSD 3.5は実行できません。',
     quickAnswerTop: {
       ja: {
         question: 'SwarmUIとは何ですか、また現在もStability AIが開発していますか?',
@@ -1475,10 +1475,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '現在のリポジトリ:[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)。旧リポジトリはStability-AI/StableSwarmUIにありました。',
           'SwarmUIはバックエンドの推論エンジンとして[ComfyUI](https://github.com/comfy-org/ComfyUI)を実行します — ComfyUIの生成コードを置き換えるのではなく、より使いやすい「Generate」タブでラップしつつ、生のノードグラフも引き続き公開しています。',
           'Stable Diffusion 1.5/XL、Stable Diffusion 3.5、FLUXを含む、ComfyUIが対応するすべてのモデルに対応しています。正確なモデル対応範囲はComfyUI自体の更新に追随します。',
-          '複数のGPUや共有・チームアクセスを持ち、すべての作業をノードグラフとして組み立てずにComfyUIのモデル対応を利用したい読者に最適です。GPU1台のカジュアルユーザーは通常AUTOMATIC1111やFooocusの方が適しています。',
+          '複数のGPUや共有・チームアクセスを持ち、すべての作業をノードグラフとして組み立てずにComfyUIのモデル対応を利用したい読者に最適です。GPU1台のカジュアルユーザーは通常AUTOMATIC1111やFooocusの方が適しています。FooocusはStable Diffusion XL専用で、現在はバグ修正のみのため、FLUXやSD 3.5は実行できません。',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"SwarmUIをインストールする前に","content":"**SwarmUIにはユーザーアカウントがありますが、プロジェクトは一般公開をまだ推奨していません。**","items":["見出しに出ない点：[共有ガイド](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md)によると、SwarmUIは友人や家族向けにのみ安全性が確認されています。自分でセキュリティを検証せずに一般公開することは推奨されていません。","注意：[Advanced Usageガイド](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md)は、前段に認証の仕組みを置かずに公開ホスティングしないよう求め、内蔵のマルチユーザー機能を実験的としています。","旧名称と旧コード：[Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)は2024年6月に保守を終了しました。[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)から導入してください。","代替：1人でノードを細かく扱うなら[ComfyUI](/ja/power-local-llm/comfyui-review)、キャンバスなら[InvokeAI](/ja/power-local-llm/invokeai-review)、設定を最小にするなら[Fooocus](/ja/power-local-llm/fooocus-review)です。","このページで追加している内容：名称変更の経緯、マルチGPUの設定、ComfyUIとの比較をプロジェクトの資料で確認しています。"],"note":"2026年12月24日に確認。PromptQuorumはSwarmUIのテストもセキュリティ監査も行っていません。"},
+      beforeYouInstall: {"id":"before-you-install","title":"SwarmUIをインストールする前に","content":"**SwarmUIにはユーザーアカウントがありますが、プロジェクトは一般公開をまだ推奨していません。**","items":["見出しに出ない点：[共有ガイド](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md)によると、SwarmUIは友人や家族向けにのみ安全性が確認されています。自分でセキュリティを検証せずに一般公開することは推奨されていません。","注意：[Advanced Usageガイド](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md)は、前段に認証の仕組みを置かずに公開ホスティングしないよう求め、内蔵のマルチユーザー機能を実験的としています。","旧名称と旧コード：[Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)は2024年6月に保守を終了しました。[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)から導入してください。","代替：1人でノードを細かく扱うなら[ComfyUI](/ja/power-local-llm/comfyui-review)、キャンバスなら[InvokeAI](/ja/power-local-llm/invokeai-review)、設定を最小にするなら[Fooocus](/ja/power-local-llm/fooocus-review)です（SDXL専用、バグ修正のみ）。","このページで追加している内容：名称変更の経緯、マルチGPUの設定、ComfyUIとの比較をプロジェクトの資料で確認しています。"],"note":"2026年12月24日に確認。PromptQuorumはSwarmUIのテストもセキュリティ監査も行っていません。"},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'SwarmUIとは',
@@ -1555,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**マルチGPU対応は、プロジェクト名の由来となった機能です。** SwarmUIは、マシン上の利用可能なGPUごとに(または複数マシンのネットワークにまたがって)ComfyUIバックエンドを1つずつ実行し、受信した生成ジョブをすべてに負荷分散できます — 大規模なバッチ/グリッド生成に便利で、あるいは各自が専用カードを必要とする代わりにマルチGPUワークステーションを共有する家庭や小規模チームにも便利です。',
-          '**マルチユーザー対応** は、ログインアカウント、ユーザーごとのモデルアクセス制御、共有ジョブキューを追加し、1つのSwarmUIインストールで複数人に対応できるようにします。各人がソフトウェアの別コピーを実行したり、1つのGPUのキューを奪い合ったりする必要はありません。AUTOMATIC1111のStable Diffusion WebUIも標準のComfyUIも、このような内蔵マルチユーザーアカウントシステムを備えていません — どちらも単一のローカルユーザーを前提に設計されています。',
+          '**マルチユーザー対応** は、ログインアカウント、ユーザーごとのモデルアクセス制御、共有ジョブキューを追加し、1つのSwarmUIインストールで複数人に対応できるようにします。各人がソフトウェアの別コピーを実行したり、1つのGPUのキューを奪い合ったりする必要はありません。AUTOMATIC1111のStable Diffusion WebUIも標準のComfyUIも、このような内蔵マルチユーザーアカウントシステムを備えていません — どちらも単一のローカルユーザーを前提に設計されています。プロジェクトはこのマルチユーザー機能を実験的とし、友人や家族向けにのみ安全性を確認しています。認証レイヤーなしで公開しないでください。',
           'この組み合わせこそが、SwarmUIを単なる「見た目の良いComfyUI」ではなく、シングルGPU・シングルユーザーのアプリとは実質的に異なるツールにしている理由です。ジョブ分散とアカウントのレイヤーは、複数のGPUや同じハードウェアで画像を生成したい複数人が存在する場合にのみ現れる、現実の調整問題を解決します。',
         ],
       },
@@ -1600,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '料金とライセンス',
         content: [
           '**SwarmUIはMITライセンスのもとで無料かつオープンソースです — プロジェクト自体が販売する有料プラン、サブスクリプション、ホスト版は存在しません。** 他のセルフホスト型ツールと同様に、支払うのは自分のハードウェアと電気代だけです。',
-          'MITライセンスはパーミッシブです。商用利用、改変、帰属表示付きの再配布を許可し、それを通じて実行する可能性のある一部のモデルに適用されるような収益上限や登録義務(例えば、Stability AIのSD 3.5向けCommunity Licenseは一定の収益を超えると登録を要求します)を課しません。SwarmUI自体のライセンスはそれを課しませんが、読み込んだモデルチェックポイント自体のライセンスは引き続き独立して適用されます。SwarmUIはモデル自体のライセンス条件を変更しないためです。',
+          'MITライセンスはパーミッシブです。商用利用、改変、帰属表示付きの再配布を許可し、それを通じて実行する可能性のある一部のモデルに適用されるような収益上限や登録義務(例えば、Stability AIのSD 3.5向けCommunity Licenseでは商用利用には登録が必要で、年間売上が100万米ドルを超える場合はEnterpriseライセンスが必要です)を課しません。SwarmUI自体のライセンスはそれを課しませんが、読み込んだモデルチェックポイント自体のライセンスは引き続き独立して適用されます。SwarmUIはモデル自体のライセンス条件を変更しないためです。',
           '公式のホスト型SwarmUIサービスは存在しないため、このツールの「料金」はすべて、すでに所有しているか購入を選ぶハードウェアに関わるものです — [Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review#pricing)で扱ったStability AI自身のホスト型APIやメンバーシッププランとは異なり、比較すべき会員プランは存在しません。',
         ],
         note: 'ライセンス条件はリリースごとに変わる可能性があります — 商用導入の判断を下す前に、[SwarmUIのGitHubリポジトリ](https://github.com/mcmonkeyprojects/SwarmUI)の`LICENSE`ファイルにある現行のライセンス文言を確認してください。これは法的助言ではありません。',
@@ -1634,8 +1634,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '選択肢': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            '最適な用途': '統一キャンバスを備えた、洗練されたプロフェッショナルな雰囲気のシングルユーザー創作ワークフロー',
-            'マルチGPU/マルチユーザー': 'いいえ — シングルユーザー重視',
+            '最適な用途': '統合キャンバスでの創作作業',
+            'マルチGPU/マルチユーザー': 'アカウントを分けるマルチユーザーモードあり。マルチGPU向けの設計ではない',
             'アーキテクチャ': '独自の推論パイプライン',
             '主なトレードオフ': 'ComfyUIよりノード/拡張機能エコシステムが小さい。マルチGPU分散を前提に構築されていない',
           },
@@ -1644,7 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '最適な用途': '設定項目が最も少なく、最初の良い画像に最速でたどり着ける',
             'マルチGPU/マルチユーザー': 'いいえ — シングルユーザー、最小限の設定を前提とした設計',
             'アーキテクチャ': 'Stable Diffusion上に構築された独自の簡略化された推論パイプライン',
-            '主なトレードオフ': 'シンプルさと引き換えに意図的に設定の自由度を制限。マルチGPU構成を対象としていない',
+            '主なトレードオフ': 'シンプルさと引き換えに意図的に設定の自由度を制限。マルチGPU構成を対象としていない。FooocusはStable Diffusion XL専用で、現在はバグ修正のみのため、FLUXやSD 3.5は実行できません。',
           },
         ],
         note: 'これはベンチマークによる順位付けではなく、位置づけの要約です — これらのUIがすべて実行する基盤モデルのライセンスとVRAMの詳細については[Stable Diffusionレビュー](/ja/power-local-llm/stable-diffusion-review)を、ローカルとクラウドのより広い比較については[ローカルAI画像生成 vs. クラウド](/ja/power-local-llm/local-ai-image-generation-vs-cloud)を参照してください。',
@@ -1664,10 +1664,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'SwarmUIが向いていない人',
         items: [
-          '**シングルGPUのカジュアルユーザーで、可能な限りシンプルな最初の1枚が欲しいだけの人。** [Fooocus](https://github.com/lllyasviel/Fooocus)は設定が少なく、最初の結果までの道のりが短いです。SwarmUIのマルチGPU/マルチユーザーレイヤーは、1人のカジュアルユーザーにとっては使われないオーバーヘッドです。',
+          '**シングルGPUのカジュアルユーザーで、可能な限りシンプルな最初の1枚が欲しいだけの人。** [Fooocus](https://github.com/lllyasviel/Fooocus)は設定が少なく、最初の結果までの道のりが短いです。SwarmUIのマルチGPU/マルチユーザーレイヤーは、1人のカジュアルユーザーにとっては使われないオーバーヘッドです。FooocusはStable Diffusion XL専用で、現在はバグ修正のみのため、FLUXやSD 3.5は実行できません。',
           '**フォーム形式UI向けに最大級の拡張機能/カスタムスクリプトエコシステムを求める読者。** [AUTOMATIC1111のStable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)は、その特定のユースケースにおいてより長い実績とより大きな拡張機能カタログを持っています。',
           '**ラップ層を一切介さない、ノードグラフの完全な手動制御を求める読者。** 簡略化された「Generate」タブが全く不要な場合は、SwarmUI経由ではなく[ComfyUI](https://github.com/comfy-org/ComfyUI)を直接使用してください。',
-          '**統一キャンバスとより洗練された内蔵エディタを備えたシングルユーザー向け創作ツールを求める読者。** [InvokeAI](https://github.com/invoke-ai/InvokeAI)は、SwarmUIのマルチGPU/マルチユーザー重視よりも、その用途により直接的に対応しています。',
+          '**統合キャンバスと、より洗練された内蔵エディターを持つ創作ツールを求める人。** [InvokeAI](https://github.com/invoke-ai/InvokeAI)のほうがこの用途に直接向いており、マルチユーザーモードもあります。SwarmUIの重点はマルチGPUへの振り分けです。',
           '**公式のStability AI製品やStability AIのサポート窓口を誤って期待している読者。** SwarmUIは2024年6月以降Stability AIとの継続的な提携関係を持っていません — サポートはStability AIからではなく、独立したメンテナーとコミュニティから提供されます。',
         ],
       },
@@ -1701,13 +1701,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '複数人が同時にSwarmUIを使用できますか?',
-            a: 'はい。SwarmUIには、別々のログインアカウント、ユーザーごとのモデルアクセス制御、共有ジョブキューを備えた内蔵のマルチユーザー対応があり、それぞれがソフトウェアの独自のコピーを必要とすることなく、複数人が1つの共有インストールから画像を生成できます。',
+            a: 'はい。SwarmUIには、別々のログインアカウント、ユーザーごとのモデルアクセス制御、共有ジョブキューを備えた内蔵のマルチユーザー対応があり、それぞれがソフトウェアの独自のコピーを必要とすることなく、複数人が1つの共有インストールから画像を生成できます。プロジェクトはこのマルチユーザー機能を実験的とし、友人や家族向けにのみ安全性を確認しています。認証レイヤーなしで公開しないでください。',
           },
           {
             q: 'SwarmUIはどこからダウンロードできますか?',
             a: '現在維持されているリポジトリは、GitHub上の[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)です。古いStability-AI/StableSwarmUIリポジトリは2024年6月以前の廃止済みバージョンを反映したものであり、積極的に開発されているコードベースではありません。',
           },
-          { q: "StableSwarmUIの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)によれば、GitHub上のStableSwarmUIの最新リリースは0.9.8-Betaで、2026年2月6日に公開されています。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "SwarmUI（旧StableSwarmUI）の最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)によれば、GitHub上のSwarmUIの最新リリースは0.9.8-Betaで、2026年2月6日に公開されています。PromptQuorumはこのバージョンをテストしていません。" },
           { q: "SwarmUIの最終更新はいつですか？", a: "[SwarmUIのコミット履歴](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)によると、メンテナンスされているリポジトリの最新コミットは2026年12月24日で、この日の変更にはACE Music Flashへの対応が含まれます。プロジェクトは活発に開発されており、メンテナンス停止の警告は不要です。最新のタグ付きリリースは2026年2月6日の0.9.8-Betaで、READMEはプロジェクトの状態を「Almost-Release」としています。PromptQuorumはこれらのバージョンをテストしていません。" },
           { q: "SwarmUIはmacOSで動作しますか？", a: "部分的にのみ動作します。[SwarmUIのREADME](https://github.com/mcmonkeyprojects/SwarmUI)によると、M1、M2以降のMシリーズApple siliconを搭載したMacでのみ動作します。ドキュメント上の主要プラットフォームはWindowsとLinuxで、Windows 10では先にgitと.NET 8 SDKのインストールが必要な場合があります。PromptQuorumはmacOS上のSwarmUIをテストしていません。" },
           { q: "SwarmUIが対応モデルとして挙げている新しいモデルは何ですか？", a: "[SwarmUIのREADME](https://github.com/mcmonkeyprojects/SwarmUI)は、画像モデルとしてKrea 2、Stable Diffusion、Flux、動画モデルとしてMiniMax H3、Wan、LTX-2、音声モデルとしてACE-Stepを挙げています。対応状況は常に変わるため、特定のモデルに頼る前に[モデル対応のドキュメント](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)を確認してください。PromptQuorumはSwarmUIでこれらのモデルをテストしていません。" },
@@ -1718,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'SwarmUIは、特定の狭い範囲での推奨に値します。すなわち、複数のGPU、または複数の人が1つのStable Diffusion/FLUXインストールを共有したいと考える読者にとって最も明確な選択肢であり、これはAUTOMATIC1111、Fooocus、標準のComfyUIが単純に対応していない調整の問題です。ComfyUIバックエンドアーキテクチャにより、すべての通常のジョブをノードグラフに通すことを強制せずに、そのプロジェクトのモデル対応とノードグラフの強力さを引き継いでいますが、その代償として内部のComfyUI自体の互換性に依存しています。このプロジェクトの経緯は正直に知っておく価値があります。それはStability AIの「StableSwarmUI」として始まり、Stability AIがメンテナンスを停止し、元の開発者が2024年6月に「SwarmUI」として独立してそれを引き継ぎました — 現在はStability AIとの継続的な提携関係はありません。GPU1台でマルチユーザーの必要がない読者は、シンプルさを求めるならFooocus、より大きなシングルユーザー向け拡張機能エコシステムを求めるならAUTOMATIC1111の方が通常適しています。SwarmUI特有のマルチGPUまたはマルチユーザー機能を求める読者は、Stability AIの旧リポジトリではなく、現在維持されている[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)リポジトリから入手すべきです。',
+          'SwarmUIは、特定の狭い範囲での推奨に値します。すなわち、複数のGPU、または複数の人が1つのStable Diffusion/FLUXインストールを共有したいと考える読者にとって最も明確な選択肢であり、これはAUTOMATIC1111、Fooocus、標準のComfyUIが単純に対応していない調整の問題です。ComfyUIバックエンドアーキテクチャにより、すべての通常のジョブをノードグラフに通すことを強制せずに、そのプロジェクトのモデル対応とノードグラフの強力さを引き継いでいますが、その代償として内部のComfyUI自体の互換性に依存しています。このプロジェクトの経緯は正直に知っておく価値があります。それはStability AIの「StableSwarmUI」として始まり、Stability AIがメンテナンスを停止し、元の開発者が2024年6月に「SwarmUI」として独立してそれを引き継ぎました — 現在はStability AIとの継続的な提携関係はありません。GPU1台でマルチユーザーの必要がない読者は、シンプルさを求めるならFooocus、より大きなシングルユーザー向け拡張機能エコシステムを求めるならAUTOMATIC1111の方が通常適しています。SwarmUI特有のマルチGPUまたはマルチユーザー機能を求める読者は、Stability AIの旧リポジトリではなく、現在維持されている[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)リポジトリから入手すべきです。プロジェクトはこのマルチユーザー機能を実験的とし、友人や家族向けにのみ安全性を確認しています。認証レイヤーなしで公開しないでください。FooocusはStable Diffusion XL専用で、現在はバグ修正のみのため、FLUXやSD 3.5は実行できません。',
       },
       sources: {
         id: 'sources',
@@ -1776,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**O SwarmUI é uma interface web gratuita, com licença MIT e apoiada no ComfyUI para Stable Diffusion e FLUX, construída especificamente para funcionar em várias GPUs e com vários usuários a partir de uma única instalação compartilhada.** Ele foi originalmente lançado pela Stability AI como "StableSwarmUI" e se tornou totalmente independente — sem envolvimento contínuo da Stability AI — como "SwarmUI", sob o mantenedor Alex "mcmonkey" Goodwin, em junho de 2024. Por baixo, ele executa o [ComfyUI](https://github.com/comfy-org/ComfyUI) como mecanismo de inferência, herdando assim o suporte a modelos do ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) enquanto apresenta uma aba "Generate" mais simples, baseada em formulário. Leitores com apenas uma GPU e sem necessidade de acesso multiusuário geralmente são mais bem atendidos pelo [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ou pelo [Fooocus](https://github.com/lllyasviel/Fooocus).',
+      '**O SwarmUI é uma interface web gratuita, com licença MIT e apoiada no ComfyUI para Stable Diffusion e FLUX, construída especificamente para funcionar em várias GPUs e com vários usuários a partir de uma única instalação compartilhada.** Ele foi originalmente lançado pela Stability AI como "StableSwarmUI" e se tornou totalmente independente — sem envolvimento contínuo da Stability AI — como "SwarmUI", sob o mantenedor Alex "mcmonkey" Goodwin, em junho de 2024. Por baixo, ele executa o [ComfyUI](https://github.com/comfy-org/ComfyUI) como mecanismo de inferência, herdando assim o suporte a modelos do ComfyUI (Stable Diffusion, SDXL, SD 3.5, FLUX) enquanto apresenta uma aba "Generate" mais simples, baseada em formulário. Leitores com apenas uma GPU e sem necessidade de acesso multiusuário geralmente são mais bem atendidos pelo [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) ou pelo [Fooocus](https://github.com/lllyasviel/Fooocus). O Fooocus é baseado apenas no Stable Diffusion XL e só recebe correções de bugs, portanto não roda FLUX nem SD 3.5.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o SwarmUI, e ele ainda é feito pela Stability AI?',
@@ -1821,10 +1821,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Repositório atual: [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI); o repositório antigo ficava em Stability-AI/StableSwarmUI.',
           'O SwarmUI executa o [ComfyUI](https://github.com/comfy-org/ComfyUI) como mecanismo de inferência de backend — ele não substitui o código de geração do ComfyUI, mas o envolve em uma aba "Generate" mais amigável, mantendo o grafo de nós bruto acessível.',
           'Suporta todos os modelos que o ComfyUI suporta, incluindo Stable Diffusion 1.5/XL, Stable Diffusion 3.5 e FLUX; a cobertura exata de modelos acompanha as próprias atualizações do ComfyUI.',
-          'Ideal para leitores com várias GPUs ou acesso compartilhado/em equipe que querem o suporte a modelos do ComfyUI sem construir cada fluxo de trabalho como um grafo de nós; usuários casuais com uma única GPU geralmente são mais bem atendidos pelo AUTOMATIC1111 ou pelo Fooocus.',
+          'Ideal para leitores com várias GPUs ou acesso compartilhado/em equipe que querem o suporte a modelos do ComfyUI sem construir cada fluxo de trabalho como um grafo de nós; usuários casuais com uma única GPU geralmente são mais bem atendidos pelo AUTOMATIC1111 ou pelo Fooocus. O Fooocus é baseado apenas no Stable Diffusion XL e só recebe correções de bugs, portanto não roda FLUX nem SD 3.5.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o SwarmUI","content":"**O SwarmUI tem contas de usuário, mas o projeto ainda não recomenda abri-lo ao público.**","items":["O que a chamada não diz: o [guia de compartilhamento](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) informa que o SwarmUI só é validado como seguro para amigos e família. O acesso público não é recomendado sem suas próprias verificações de segurança.","Cuidado: o [guia Advanced Usage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) pede para não hospedar em público sem uma camada de autenticação à frente e chama de experimental o controle multiusuário integrado.","Nome antigo, código antigo: o [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) deixou de ser mantido em junho de 2024. Instale a partir de [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternativas: [ComfyUI](/pt/power-local-llm/comfyui-review) para um único usuário com controle por nós, [InvokeAI](/pt/power-local-llm/invokeai-review) para um canvas, [Fooocus](/pt/power-local-llm/fooocus-review) para o mínimo de ajustes.","O que esta página acrescenta: a história da mudança de nome, a configuração multi-GPU e a comparação com o ComfyUI, conferidas nos arquivos do projeto."],"note":"Lido em 24 de dezembro de 2026; a PromptQuorum não testou o SwarmUI nem auditou sua segurança."},
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o SwarmUI","content":"**O SwarmUI tem contas de usuário, mas o projeto ainda não recomenda abri-lo ao público.**","items":["O que a chamada não diz: o [guia de compartilhamento](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) informa que o SwarmUI só é validado como seguro para amigos e família. O acesso público não é recomendado sem suas próprias verificações de segurança.","Cuidado: o [guia Advanced Usage](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) pede para não hospedar em público sem uma camada de autenticação à frente e chama de experimental o controle multiusuário integrado.","Nome antigo, código antigo: o [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) deixou de ser mantido em junho de 2024. Instale a partir de [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","Alternativas: [ComfyUI](/pt/power-local-llm/comfyui-review) para um único usuário com controle por nós, [InvokeAI](/pt/power-local-llm/invokeai-review) para um canvas, [Fooocus](/pt/power-local-llm/fooocus-review) para o mínimo de ajustes (somente SDXL, apenas correções).","O que esta página acrescenta: a história da mudança de nome, a configuração multi-GPU e a comparação com o ComfyUI, conferidas nos arquivos do projeto."],"note":"Lido em 24 de dezembro de 2026; a PromptQuorum não testou o SwarmUI nem auditou sua segurança."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'O que é o SwarmUI',
@@ -1901,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**O suporte a múltiplas GPUs é o recurso que dá nome ao projeto.** O SwarmUI pode executar um backend do ComfyUI por GPU disponível em uma máquina (ou entre várias máquinas em rede) e balancear a carga dos trabalhos de geração recebidos entre todas elas — útil para gerações grandes em lote/grade, ou para uma casa ou equipe pequena que compartilha uma estação de trabalho multi-GPU em vez de cada pessoa precisar de sua própria placa dedicada.',
-          '**O suporte multiusuário** adiciona contas de login, controles de acesso a modelos por usuário e uma fila de trabalhos compartilhada, de modo que uma única instalação do SwarmUI pode atender várias pessoas sem que cada uma execute uma cópia separada do software ou dispute a fila de uma única GPU. Nem o Stable Diffusion WebUI do AUTOMATIC1111 nem o ComfyUI padrão trazem esse tipo de sistema de contas multiusuário embutido — ambos são projetados em torno de um único usuário local.',
+          '**O suporte multiusuário** adiciona contas de login, controles de acesso a modelos por usuário e uma fila de trabalhos compartilhada, de modo que uma única instalação do SwarmUI pode atender várias pessoas sem que cada uma execute uma cópia separada do software ou dispute a fila de uma única GPU. Nem o Stable Diffusion WebUI do AUTOMATIC1111 nem o ComfyUI padrão trazem esse tipo de sistema de contas multiusuário embutido — ambos são projetados em torno de um único usuário local. O projeto chama essa gestão multiusuário de experimental e só a valida para amigos e família; não a exponha publicamente sem uma camada de autenticação.',
           'Essa combinação é o que torna o SwarmUI uma ferramenta significativamente diferente de aplicativos de GPU única e usuário único, e não apenas "ComfyUI com uma interface mais bonita": a camada de distribuição de trabalhos e contas resolve um problema real de coordenação que só aparece quando você tem mais de uma GPU ou mais de uma pessoa querendo gerar imagens no mesmo hardware.',
         ],
       },
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preço e licença',
         content: [
           '**O SwarmUI é gratuito e de código aberto sob a licença MIT — não há plano pago, assinatura ou versão hospedada vendida pelo próprio projeto.** Você paga apenas pelo seu próprio hardware e eletricidade, como em qualquer ferramenta autogerenciada.',
-          'A licença MIT é permissiva: permite uso comercial, modificação e redistribuição com atribuição, e não impõe um teto de receita ou exigência de registro como o que se aplica a alguns dos modelos que você poderia executar através dela (por exemplo, a Community License da Stability AI para o SD 3.5 exige registro acima de determinada receita). A própria licença do SwarmUI não impõe isso — mas a licença do checkpoint de modelo que você carregar continua a se aplicar de forma independente, já que o SwarmUI não altera os termos de licença próprios de um modelo.',
+          'A licença MIT é permissiva: permite uso comercial, modificação e redistribuição com atribuição, e não impõe um teto de receita ou exigência de registro como o que se aplica a alguns dos modelos que você poderia executar através dela (por exemplo, a Community License da Stability AI para o SD 3.5 exige registro para uso comercial e, acima de US$ 1 milhão de receita anual, uma licença Enterprise). A própria licença do SwarmUI não impõe isso — mas a licença do checkpoint de modelo que você carregar continua a se aplicar de forma independente, já que o SwarmUI não altera os termos de licença próprios de um modelo.',
           'Como não existe um serviço oficial do SwarmUI hospedado, o "preço" desta ferramenta gira inteiramente em torno do hardware que você já possui ou decide comprar — não há plano de associação para comparar, diferente dos próprios planos de API hospedada e de associação da Stability AI abordados na [Análise do Stable Diffusion](/pt/power-local-llm/stable-diffusion-review#pricing).',
         ],
         note: 'Os termos de licença podem mudar entre lançamentos — confirme o texto de licença atual no arquivo `LICENSE` do [repositório GitHub do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) antes de uma decisão de implantação comercial. Isso não é aconselhamento jurídico.',
@@ -1980,8 +1980,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Opção': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            'Melhor para': 'Fluxo de trabalho criativo de usuário único, polido e com aparência profissional, com tela unificada',
-            'Multi-GPU/multiusuário': 'Não — foco em usuário único',
+            'Melhor para': 'Trabalho criativo em uma tela unificada',
+            'Multi-GPU/multiusuário': 'Modo multiusuário com contas separadas; não é voltado para multi-GPU',
             'Arquitetura': 'Pipeline de inferência próprio',
             'Principal trade-off': 'Ecossistema de nós/extensões menor que o do ComfyUI; não construído em torno de distribuição multi-GPU',
           },
@@ -1990,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Melhor para': 'Caminho mais rápido para uma primeira boa imagem com o menor número de configurações',
             'Multi-GPU/multiusuário': 'Não — design de usuário único e configuração mínima',
             'Arquitetura': 'Pipeline de inferência simplificado próprio, construído sobre o Stable Diffusion',
-            'Principal trade-off': 'Configurabilidade deliberadamente limitada em troca de simplicidade; não voltado a configurações multi-GPU',
+            'Principal trade-off': 'Configurabilidade deliberadamente limitada em troca de simplicidade; não voltado a configurações multi-GPU. O Fooocus é baseado apenas no Stable Diffusion XL e só recebe correções de bugs, portanto não roda FLUX nem SD 3.5.',
           },
         ],
         note: 'Este é um resumo de posicionamento, não um ranking de benchmarks — veja a [Análise do Stable Diffusion](/pt/power-local-llm/stable-diffusion-review) para detalhes de licença e VRAM dos modelos subjacentes que todas essas interfaces executam, e [Geração local de imagens com IA vs. nuvem](/pt/power-local-llm/local-ai-image-generation-vs-cloud) para uma comparação mais ampla entre local e nuvem.',
@@ -2010,10 +2010,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Para quem o SwarmUI não é indicado',
         items: [
-          '**Usuário casual de GPU única que só quer a primeira imagem da forma mais simples possível.** O [Fooocus](https://github.com/lllyasviel/Fooocus) tem menos configurações e um caminho mais curto até um primeiro resultado; a camada multi-GPU/multiusuário do SwarmUI é uma sobrecarga não utilizada para um único usuário casual.',
+          '**Usuário casual de GPU única que só quer a primeira imagem da forma mais simples possível.** O [Fooocus](https://github.com/lllyasviel/Fooocus) tem menos configurações e um caminho mais curto até um primeiro resultado; a camada multi-GPU/multiusuário do SwarmUI é uma sobrecarga não utilizada para um único usuário casual. O Fooocus é baseado apenas no Stable Diffusion XL e só recebe correções de bugs, portanto não roda FLUX nem SD 3.5.',
           '**Leitor que quer o maior ecossistema de extensões/scripts personalizados para uma interface baseada em formulário.** O [Stable Diffusion WebUI do AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) tem um histórico mais longo e um catálogo de extensões maior para esse caso de uso específico.',
           '**Leitor que quer controle manual total do grafo de nós sem nenhuma camada envolvente.** Use o [ComfyUI](https://github.com/comfy-org/ComfyUI) diretamente em vez de através do SwarmUI se você nunca quiser a aba "Generate" simplificada.',
-          '**Leitor que quer uma ferramenta criativa de usuário único com tela unificada e um editor embutido mais polido.** O [InvokeAI](https://github.com/invoke-ai/InvokeAI) atende esse caso de uso de forma mais direta do que o foco multi-GPU/multiusuário do SwarmUI.',
+          '**Leitor que quer uma ferramenta criativa com tela unificada e um editor integrado mais refinado.** [InvokeAI](https://github.com/invoke-ai/InvokeAI) atende esse caso de uso de forma mais direta e também oferece um modo multiusuário; o foco do SwarmUI é a distribuição multi-GPU.',
           '**Leitor que espera erroneamente um produto oficial da Stability AI ou um canal de suporte da Stability AI.** O SwarmUI não tem afiliação contínua com a Stability AI desde junho de 2024 — o suporte vem do mantenedor independente e da comunidade, não da Stability AI.',
         ],
       },
@@ -2047,13 +2047,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Várias pessoas podem usar o SwarmUI ao mesmo tempo?',
-            a: 'Sim. O SwarmUI tem suporte multiusuário embutido, com contas de login separadas, controles de acesso a modelos por usuário e uma fila de trabalhos compartilhada, de modo que várias pessoas podem gerar imagens a partir de uma única instalação compartilhada sem precisar cada uma de sua própria cópia do software.',
+            a: 'Sim. O SwarmUI tem suporte multiusuário embutido, com contas de login separadas, controles de acesso a modelos por usuário e uma fila de trabalhos compartilhada, de modo que várias pessoas podem gerar imagens a partir de uma única instalação compartilhada sem precisar cada uma de sua própria cópia do software. O projeto chama essa gestão multiusuário de experimental e só a valida para amigos e família; não a exponha publicamente sem uma camada de autenticação.',
           },
           {
             q: 'Onde eu baixo o SwarmUI?',
             a: 'O repositório atual e mantido é o [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) no GitHub. O repositório mais antigo Stability-AI/StableSwarmUI reflete a versão descontinuada anterior a junho de 2024 e não é a base de código em desenvolvimento ativo.',
           },
-          { q: "Qual é a versão mais recente do StableSwarmUI?", a: "A versão mais recente do StableSwarmUI no GitHub é a 0.9.8-Beta, publicada em 6 de fevereiro de 2026, segundo a [página de Releases do projeto](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do SwarmUI (antes StableSwarmUI)?", a: "A versão mais recente do SwarmUI no GitHub é a 0.9.8-Beta, publicada em 6 de fevereiro de 2026, segundo a [página de Releases do projeto](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). A PromptQuorum não testou esta versão." },
           { q: "Quando o SwarmUI recebeu sua última atualização?", a: "O commit mais recente do repositório mantido é de 24 de dezembro de 2026 (entre as mudanças do dia está o suporte ao ACE Music Flash), segundo o [histórico de commits do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). O projeto está em desenvolvimento ativo e não exige aviso de falta de manutenção. A versão etiquetada mais recente é a 0.9.8-Beta, de 6 de fevereiro de 2026, e o README descreve o status do projeto como \"Almost-Release\". A PromptQuorum não testou essas versões." },
           { q: "O SwarmUI roda no macOS?", a: "Só em parte. Segundo o [README do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), ele roda apenas em Macs com processadores Apple silicon da série M (M1, M2 e posteriores). Windows e Linux são as plataformas principais documentadas, e no Windows 10 você pode precisar instalar antes o git e o SDK do .NET 8. A PromptQuorum não testou o SwarmUI no macOS." },
           { q: "Quais modelos mais recentes o SwarmUI lista como compatíveis?", a: "O [README do SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) cita Krea 2, Stable Diffusion e Flux entre os modelos de imagem, MiniMax H3, Wan e LTX-2 entre os de vídeo e ACE-Step entre os de áudio. A cobertura muda com frequência, então consulte a [documentação de suporte a modelos](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md) antes de depender de um modelo. A PromptQuorum não testou esses modelos no SwarmUI." },
@@ -2064,7 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O SwarmUI merece uma recomendação específica e restrita: é a opção mais clara para leitores que têm mais de uma GPU, ou mais de uma pessoa, querendo compartilhar uma única instalação de Stable Diffusion / FLUX — um problema de coordenação que o AUTOMATIC1111, o Fooocus e o ComfyUI padrão simplesmente não resolvem. Sua arquitetura baseada no backend do ComfyUI significa que ele herda o suporte a modelos e o poder do grafo de nós desse projeto, sem forçar cada trabalho de rotina a passar por um grafo de nós, ao custo de depender da própria compatibilidade do ComfyUI por baixo. Vale conhecer a história do projeto com honestidade: ele começou como o "StableSwarmUI" da Stability AI, a Stability AI parou de mantê-lo, e o desenvolvedor original o levou adiante de forma independente como "SwarmUI" em junho de 2024 — hoje não há afiliação contínua com a Stability AI. Leitores com uma única GPU e sem necessidade multiusuário geralmente são mais bem atendidos pelo Fooocus pela simplicidade, ou pelo AUTOMATIC1111 pelo ecossistema de extensões de usuário único maior; leitores que querem a capacidade específica multi-GPU ou multiusuário do SwarmUI devem obtê-la do repositório atual e mantido [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), não do repositório arquivado da Stability AI.',
+          'O SwarmUI merece uma recomendação específica e restrita: é a opção mais clara para leitores que têm mais de uma GPU, ou mais de uma pessoa, querendo compartilhar uma única instalação de Stable Diffusion / FLUX — um problema de coordenação que o AUTOMATIC1111, o Fooocus e o ComfyUI padrão simplesmente não resolvem. Sua arquitetura baseada no backend do ComfyUI significa que ele herda o suporte a modelos e o poder do grafo de nós desse projeto, sem forçar cada trabalho de rotina a passar por um grafo de nós, ao custo de depender da própria compatibilidade do ComfyUI por baixo. Vale conhecer a história do projeto com honestidade: ele começou como o "StableSwarmUI" da Stability AI, a Stability AI parou de mantê-lo, e o desenvolvedor original o levou adiante de forma independente como "SwarmUI" em junho de 2024 — hoje não há afiliação contínua com a Stability AI. Leitores com uma única GPU e sem necessidade multiusuário geralmente são mais bem atendidos pelo Fooocus pela simplicidade, ou pelo AUTOMATIC1111 pelo ecossistema de extensões de usuário único maior; leitores que querem a capacidade específica multi-GPU ou multiusuário do SwarmUI devem obtê-la do repositório atual e mantido [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI), não do repositório arquivado da Stability AI. O projeto chama essa gestão multiusuário de experimental e só a valida para amigos e família; não a exponha publicamente sem uma camada de autenticação. O Fooocus é baseado apenas no Stable Diffusion XL e só recebe correções de bugs, portanto não roda FLUX nem SD 3.5.',
       },
       sources: {
         id: 'sources',
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI هو واجهة ويب مجانية مرخّصة بموجب MIT وقائمة على ComfyUI لـ Stable Diffusion وFLUX، مُصممة خصيصًا للعمل عبر عدة وحدات GPU ومع عدة مستخدمين من تثبيت واحد مشترك.** أصدرته Stability AI في الأصل باسم "StableSwarmUI"، وأصبح مستقلًا تمامًا — دون أي مشاركة مستمرة من Stability AI — تحت اسم "SwarmUI" بقيادة المشرف Alex "mcmonkey" Goodwin في يونيو 2024. في الخلفية، يشغّل [ComfyUI](https://github.com/comfy-org/ComfyUI) كمحرك استدلال، ما يجعله يرث دعم النماذج من ComfyUI (Stable Diffusion وSDXL وSD 3.5 وFLUX) بينما يقدّم تبويب "Generate" أبسط قائم على النماذج. القراء الذين لديهم وحدة GPU واحدة فقط ولا يحتاجون إلى وصول متعدد المستخدمين عادةً ما يكونون في وضع أفضل مع [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) أو [Fooocus](https://github.com/lllyasviel/Fooocus).',
+      '**SwarmUI هو واجهة ويب مجانية مرخّصة بموجب MIT وقائمة على ComfyUI لـ Stable Diffusion وFLUX، مُصممة خصيصًا للعمل عبر عدة وحدات GPU ومع عدة مستخدمين من تثبيت واحد مشترك.** أصدرته Stability AI في الأصل باسم "StableSwarmUI"، وأصبح مستقلًا تمامًا — دون أي مشاركة مستمرة من Stability AI — تحت اسم "SwarmUI" بقيادة المشرف Alex "mcmonkey" Goodwin في يونيو 2024. في الخلفية، يشغّل [ComfyUI](https://github.com/comfy-org/ComfyUI) كمحرك استدلال، ما يجعله يرث دعم النماذج من ComfyUI (Stable Diffusion وSDXL وSD 3.5 وFLUX) بينما يقدّم تبويب "Generate" أبسط قائم على النماذج. القراء الذين لديهم وحدة GPU واحدة فقط ولا يحتاجون إلى وصول متعدد المستخدمين عادةً ما يكونون في وضع أفضل مع [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) أو [Fooocus](https://github.com/lllyasviel/Fooocus). يعتمد Fooocus على Stable Diffusion XL فقط ولا يتلقى سوى إصلاحات الأخطاء، لذا لا يشغّل FLUX ولا SD 3.5.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو SwarmUI، وهل ما زالت Stability AI تطوّره؟',
@@ -2167,10 +2167,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المستودع الحالي: [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)؛ كان المستودع القديم في Stability-AI/StableSwarmUI.',
           'يشغّل SwarmUI [ComfyUI](https://github.com/comfy-org/ComfyUI) كمحرك استدلال خلفي — فهو لا يستبدل كود التوليد الخاص بـ ComfyUI، بل يُغلّفه بتبويب "Generate" أكثر سهولة مع إبقاء رسم العقد الخام متاحًا.',
           'يدعم كل النماذج التي يدعمها ComfyUI، بما في ذلك Stable Diffusion 1.5/XL وStable Diffusion 3.5 وFLUX؛ تتبع تغطية النماذج الدقيقة تحديثات ComfyUI نفسه.',
-          'الأنسب للقراء الذين لديهم عدة وحدات GPU أو وصول مشترك/جماعي ويريدون دعم نماذج ComfyUI دون بناء كل سير عمل كرسم عقد؛ المستخدمون العاديون بوحدة GPU واحدة عادةً ما يكونون في وضع أفضل مع AUTOMATIC1111 أو Fooocus.',
+          'الأنسب للقراء الذين لديهم عدة وحدات GPU أو وصول مشترك/جماعي ويريدون دعم نماذج ComfyUI دون بناء كل سير عمل كرسم عقد؛ المستخدمون العاديون بوحدة GPU واحدة عادةً ما يكونون في وضع أفضل مع AUTOMATIC1111 أو Fooocus. يعتمد Fooocus على Stable Diffusion XL فقط ولا يتلقى سوى إصلاحات الأخطاء، لذا لا يشغّل FLUX ولا SD 3.5.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"قبل أن تثبّت SwarmUI","content":"**يوفّر SwarmUI حسابات للمستخدمين، لكن المشروع لا يوصي بعد بفتحه للعامة.**","items":["ما لا يقوله العنوان: يذكر [دليل المشاركة](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) أن SwarmUI مُتحقَّق من أمانه للأصدقاء والعائلة فقط، ولا يُنصح بإتاحته للعامة دون فحوص أمنية تجريها بنفسك.","احذر: ينصح [دليل الاستخدام المتقدم](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) بعدم استضافته علنًا دون طبقة مصادقة أمامه، ويصف إدارة المستخدمين المتعددين المدمجة بأنها تجريبية.","اسم قديم وشيفرة قديمة: توقفت صيانة [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) في يونيو 2024. ثبّت من [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","البدائل: [ComfyUI](/ar/power-local-llm/comfyui-review) لمستخدم واحد مع تحكم كامل بالعقد، و[InvokeAI](/ar/power-local-llm/invokeai-review) للوحة الرسم، و[Fooocus](/ar/power-local-llm/fooocus-review) لأقل عدد من الإعدادات.","ما تضيفه هذه الصفحة: قصة تغيير الاسم، وإعداد البطاقات المتعددة، والمقارنة مع ComfyUI، بعد مراجعتها في ملفات المشروع."],"note":"قُرئ في 24 ديسمبر 2026؛ لم تختبر PromptQuorum أداة SwarmUI ولم تدقق أمانها."},
+      beforeYouInstall: {"id":"before-you-install","title":"قبل أن تثبّت SwarmUI","content":"**يوفّر SwarmUI حسابات للمستخدمين، لكن المشروع لا يوصي بعد بفتحه للعامة.**","items":["ما لا يقوله العنوان: يذكر [دليل المشاركة](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) أن SwarmUI مُتحقَّق من أمانه للأصدقاء والعائلة فقط، ولا يُنصح بإتاحته للعامة دون فحوص أمنية تجريها بنفسك.","احذر: ينصح [دليل الاستخدام المتقدم](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) بعدم استضافته علنًا دون طبقة مصادقة أمامه، ويصف إدارة المستخدمين المتعددين المدمجة بأنها تجريبية.","اسم قديم وشيفرة قديمة: توقفت صيانة [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) في يونيو 2024. ثبّت من [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI).","البدائل: [ComfyUI](/ar/power-local-llm/comfyui-review) لمستخدم واحد مع تحكم كامل بالعقد، و[InvokeAI](/ar/power-local-llm/invokeai-review) للوحة الرسم، و[Fooocus](/ar/power-local-llm/fooocus-review) لأقل عدد من الإعدادات (SDXL فقط وإصلاحات أخطاء فقط).","ما تضيفه هذه الصفحة: قصة تغيير الاسم، وإعداد البطاقات المتعددة، والمقارنة مع ComfyUI، بعد مراجعتها في ملفات المشروع."],"note":"قُرئ في 24 ديسمبر 2026؛ لم تختبر PromptQuorum أداة SwarmUI ولم تدقق أمانها."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'ما هو SwarmUI',
@@ -2247,7 +2247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**دعم عدة وحدات GPU هو الميزة التي سُمي المشروع باسمها.** يمكن لـ SwarmUI تشغيل خلفية ComfyUI واحدة لكل وحدة GPU متاحة على جهاز (أو عبر عدة أجهزة في شبكة) وموازنة تحميل مهام التوليد الواردة عبرها جميعًا — وهو مفيد للتوليدات الكبيرة بالدُفعات/الشبكات، أو لأسرة أو فريق صغير يشترك في محطة عمل متعددة GPU بدلاً من احتياج كل شخص لبطاقته المخصصة الخاصة.',
-          '**دعم عدة المستخدمين** يضيف حسابات تسجيل دخول وضوابط وصول إلى النماذج لكل مستخدم وقائمة انتظار مهام مشتركة، بحيث يمكن لتثبيت SwarmUI واحد خدمة عدة أشخاص دون أن يشغّل كل منهم نسخة منفصلة من البرنامج أو يتنافسون على قائمة انتظار وحدة GPU واحدة. لا يقدّم Stable Diffusion WebUI من AUTOMATIC1111 ولا ComfyUI الأساسي هذا النوع من نظام الحسابات متعدد المستخدمين المدمج — كلاهما مصمم حول مستخدم محلي واحد.',
+          '**دعم عدة المستخدمين** يضيف حسابات تسجيل دخول وضوابط وصول إلى النماذج لكل مستخدم وقائمة انتظار مهام مشتركة، بحيث يمكن لتثبيت SwarmUI واحد خدمة عدة أشخاص دون أن يشغّل كل منهم نسخة منفصلة من البرنامج أو يتنافسون على قائمة انتظار وحدة GPU واحدة. لا يقدّم Stable Diffusion WebUI من AUTOMATIC1111 ولا ComfyUI الأساسي هذا النوع من نظام الحسابات متعدد المستخدمين المدمج — كلاهما مصمم حول مستخدم محلي واحد. يصف المشروع إدارة المستخدمين المتعددين هذه بأنها تجريبية ولم يتحقق من أمانها إلا للأصدقاء والعائلة؛ فلا تعرضها للعامة دون طبقة مصادقة.',
           'هذا المزيج هو ما يجعل SwarmUI أداة مختلفة بشكل جوهري عن تطبيقات وحدة GPU الواحدة والمستخدم الواحد، وليس مجرد "ComfyUI بواجهة أجمل": فطبقة توزيع المهام والحسابات تحل مشكلة تنسيق حقيقية لا تظهر إلا عندما يكون لديك أكثر من وحدة GPU واحدة أو أكثر من شخص واحد يريد توليد صور على نفس العتاد.',
         ],
       },
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'السعر والترخيص',
         content: [
           '**SwarmUI مجاني ومفتوح المصدر بموجب ترخيص MIT — لا توجد فئة مدفوعة أو اشتراك أو نسخة مستضافة يبيعها المشروع نفسه.** تدفع فقط مقابل عتادك وكهربائك، تمامًا مثل أي أداة ذاتية الاستضافة.',
-          'ترخيص MIT تساهلي: يسمح بالاستخدام التجاري والتعديل وإعادة التوزيع مع نسبة الفضل، ولا يفرض سقفًا للإيرادات أو شرط تسجيل من النوع الذي ينطبق على بعض النماذج التي قد تشغّلها عبره (على سبيل المثال، تتطلب Community License من Stability AI لـ SD 3.5 تسجيلًا فوق إيرادات معينة). ترخيص SwarmUI نفسه لا يفرض ذلك — لكن ترخيص أي نقطة تفتيش نموذج تحمّلها يظل ساريًا بشكل مستقل، لأن SwarmUI لا يغيّر شروط ترخيص النموذج الخاصة به.',
+          'ترخيص MIT تساهلي: يسمح بالاستخدام التجاري والتعديل وإعادة التوزيع مع نسبة الفضل، ولا يفرض سقفًا للإيرادات أو شرط تسجيل من النوع الذي ينطبق على بعض النماذج التي قد تشغّلها عبره (على سبيل المثال، تتطلب Community License من Stability AI لـ SD 3.5: التسجيل للاستخدام التجاري، ويتطلب ترخيص Enterprise إذا تجاوزت الإيرادات السنوية مليون دولار أمريكي). ترخيص SwarmUI نفسه لا يفرض ذلك — لكن ترخيص أي نقطة تفتيش نموذج تحمّلها يظل ساريًا بشكل مستقل، لأن SwarmUI لا يغيّر شروط ترخيص النموذج الخاصة به.',
           'بما أنه لا توجد خدمة SwarmUI مستضافة رسمية، فإن "سعر" هذه الأداة يدور بالكامل حول العتاد الذي تملكه بالفعل أو تختار شراءه — لا توجد فئة عضوية للمقارنة، على عكس خطط API المستضافة والعضوية الخاصة بـ Stability AI نفسها والمُغطاة في [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review#pricing).',
         ],
         note: 'يمكن أن تتغير شروط الترخيص بين الإصدارات — تأكد من نص الترخيص الحالي في ملف `LICENSE` في [مستودع SwarmUI على GitHub](https://github.com/mcmonkeyprojects/SwarmUI) قبل اتخاذ قرار نشر تجاري. هذا ليس استشارة قانونية.',
@@ -2326,8 +2326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخيار': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            'الأنسب لـ': 'سير عمل إبداعي أنيق ذو طابع احترافي للمستخدم الواحد مع لوحة موحّدة',
-            'عدة GPU/عدة مستخدمين': 'لا — تركيز على المستخدم الواحد',
+            'الأنسب لـ': 'العمل الإبداعي على لوحة موحّدة',
+            'عدة GPU/عدة مستخدمين': 'وضع متعدد المستخدمين بحسابات منفصلة؛ غير مبني حول تعدد وحدات GPU',
             'البنية': 'خط أنابيب استدلال خاص به',
             'المقايضة الرئيسية': 'نظام إيكولوجي للعقد/الإضافات أصغر من ComfyUI؛ غير مبني حول توزيع عبر عدة GPU',
           },
@@ -2336,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الأنسب لـ': 'أسرع طريق إلى أول صورة جيدة بأقل عدد من الإعدادات المطلوبة',
             'عدة GPU/عدة مستخدمين': 'لا — تصميم للمستخدم الواحد بحد أدنى من الإعدادات',
             'البنية': 'خط أنابيب استدلال مبسّط خاص به مبني على Stable Diffusion',
-            'المقايضة الرئيسية': 'قابلية تكوين محدودة عمدًا مقابل البساطة؛ غير موجّه لإعدادات عدة GPU',
+            'المقايضة الرئيسية': 'قابلية تكوين محدودة عمدًا مقابل البساطة؛ غير موجّه لإعدادات عدة GPU. يعتمد Fooocus على Stable Diffusion XL فقط ولا يتلقى سوى إصلاحات الأخطاء، لذا لا يشغّل FLUX ولا SD 3.5.',
           },
         ],
         note: 'هذا ملخص تموضع، وليس ترتيبًا قائمًا على اختبارات أداء — راجع [مراجعة Stable Diffusion](/ar/power-local-llm/stable-diffusion-review) لتفاصيل الترخيص وVRAM للنماذج الأساسية التي تشغّلها كل هذه الواجهات، و[توليد الصور المحلي بالذكاء الاصطناعي مقابل السحابة](/ar/power-local-llm/local-ai-image-generation-vs-cloud) لمقارنة أوسع بين المحلي والسحابي.',
@@ -2356,10 +2356,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'من لا يجب أن يستخدم SwarmUI',
         items: [
-          '**المستخدم العادي بوحدة GPU واحدة الذي يريد فقط أبسط صورة أولى ممكنة.** لدى [Fooocus](https://github.com/lllyasviel/Fooocus) إعدادات أقل ومسار أقصر للحصول على أول نتيجة؛ طبقة SwarmUI متعددة GPU/متعددة المستخدمين هي عبء غير مستخدم لمستخدم عادي واحد.',
+          '**المستخدم العادي بوحدة GPU واحدة الذي يريد فقط أبسط صورة أولى ممكنة.** لدى [Fooocus](https://github.com/lllyasviel/Fooocus) إعدادات أقل ومسار أقصر للحصول على أول نتيجة؛ طبقة SwarmUI متعددة GPU/متعددة المستخدمين هي عبء غير مستخدم لمستخدم عادي واحد. يعتمد Fooocus على Stable Diffusion XL فقط ولا يتلقى سوى إصلاحات الأخطاء، لذا لا يشغّل FLUX ولا SD 3.5.',
           '**القارئ الذي يريد أكبر نظام إيكولوجي للإضافات/النصوص المخصصة لواجهة قائمة على النماذج.** لدى [Stable Diffusion WebUI من AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) سجل أطول وكتالوج إضافات أكبر لهذه الحالة المحددة.',
           '**القارئ الذي يريد تحكمًا يدويًا كاملًا في رسم العقد دون أي طبقة تغليف.** استخدم [ComfyUI](https://github.com/comfy-org/ComfyUI) مباشرة بدلاً من عبر SwarmUI إذا كنت لا تريد أبدًا تبويب "Generate" المبسّط.',
-          '**القارئ الذي يريد أداة إبداعية للمستخدم الواحد بلوحة موحّدة ومحرر مدمج أكثر أناقة.** يستهدف [InvokeAI](https://github.com/invoke-ai/InvokeAI) هذه الحالة بشكل مباشر أكثر من تركيز SwarmUI على عدة GPU/عدة مستخدمين.',
+          '**القارئ الذي يريد أداة إبداعية بلوحة موحّدة ومحرر مدمج أكثر صقلًا.** يستهدف [InvokeAI](https://github.com/invoke-ai/InvokeAI) هذا الاستخدام مباشرة أكثر، ويوفّر أيضًا وضعًا متعدد المستخدمين؛ أما تركيز SwarmUI فهو توزيع العمل على عدة وحدات GPU.',
           '**القارئ الذي يتوقع خطأً منتجًا رسميًا من Stability AI أو قناة دعم من Stability AI.** لا يوجد لدى SwarmUI انتماء مستمر إلى Stability AI منذ يونيو 2024 — يأتي الدعم من المشرف المستقل والمجتمع، وليس من Stability AI.',
         ],
       },
@@ -2393,13 +2393,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن لعدة أشخاص استخدام SwarmUI في نفس الوقت؟',
-            a: 'نعم. يتمتع SwarmUI بدعم مدمج متعدد المستخدمين مع حسابات تسجيل دخول منفصلة، وضوابط وصول إلى النماذج لكل مستخدم، وقائمة انتظار مهام مشتركة، بحيث يمكن لعدة أشخاص توليد الصور من تثبيت مشترك واحد دون أن يحتاج كل منهم إلى نسخته الخاصة من البرنامج.',
+            a: 'نعم. يتمتع SwarmUI بدعم مدمج متعدد المستخدمين مع حسابات تسجيل دخول منفصلة، وضوابط وصول إلى النماذج لكل مستخدم، وقائمة انتظار مهام مشتركة، بحيث يمكن لعدة أشخاص توليد الصور من تثبيت مشترك واحد دون أن يحتاج كل منهم إلى نسخته الخاصة من البرنامج. يصف المشروع إدارة المستخدمين المتعددين هذه بأنها تجريبية ولم يتحقق من أمانها إلا للأصدقاء والعائلة؛ فلا تعرضها للعامة دون طبقة مصادقة.',
           },
           {
             q: 'من أين أُحمّل SwarmUI؟',
             a: 'المستودع الحالي والمُصان هو [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) على GitHub. يعكس المستودع الأقدم Stability-AI/StableSwarmUI النسخة المتوقفة قبل يونيو 2024، وليس قاعدة الكود قيد التطوير النشط.',
           },
-          { q: "ما أحدث إصدار من StableSwarmUI؟", a: "أحدث إصدار من StableSwarmUI على GitHub هو 0.9.8-Beta، نُشر في 6 فبراير 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من SwarmUI (StableSwarmUI سابقًا)؟", a: "أحدث إصدار من SwarmUI على GitHub هو 0.9.8-Beta، نُشر في 6 فبراير 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta). لم تختبر PromptQuorum هذا الإصدار." },
           { q: "متى تلقى SwarmUI آخر تحديث؟", a: "يعود أحدث commit في المستودع الذي تجري صيانته إلى 24 ديسمبر 2026 (تشمل تغييرات ذلك اليوم دعم ACE Music Flash)، وفقًا لـ[سجل commits الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI/commits/master). المشروع قيد التطوير النشط ولا يستدعي تحذيرًا من توقف الصيانة. أحدث إصدار موسوم هو 0.9.8-Beta بتاريخ 6 فبراير 2026، ويصف ملف README حالة المشروع بأنها \"Almost-Release\". لم تختبر PromptQuorum هذه الإصدارات." },
           { q: "هل يعمل SwarmUI على macOS؟", a: "جزئيًا فقط. وفقًا لـ[ملف README الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)، يعمل فقط على أجهزة Mac المزودة بمعالجات Apple silicon من سلسلة M (M1 وM2 وما بعدهما). المنصتان الرئيسيتان الموثقتان هما Windows وLinux، وعلى Windows 10 قد تحتاج إلى تثبيت git وحزمة .NET 8 SDK أولًا. لم تختبر PromptQuorum تشغيل SwarmUI على macOS." },
           { q: "ما النماذج الأحدث التي يذكر SwarmUI أنها مدعومة؟", a: "يذكر [ملف README الخاص بـ SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) نماذج الصور Krea 2 وStable Diffusion وFlux، ونماذج الفيديو MiniMax H3 وWan وLTX-2، ونموذج الصوت ACE-Step. يتغير نطاق الدعم باستمرار، لذا راجع [وثائق دعم النماذج](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md) قبل الاعتماد على نموذج بعينه. لم تختبر PromptQuorum هذه النماذج في SwarmUI." },
@@ -2410,7 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'يستحق SwarmUI توصية محددة وضيقة النطاق: فهو الخيار الأوضح للقراء الذين لديهم أكثر من وحدة GPU واحدة، أو أكثر من شخص واحد، يريدون مشاركة تثبيت واحد لـ Stable Diffusion / FLUX — وهي مشكلة تنسيق لا يعالجها AUTOMATIC1111 وFooocus وComfyUI الأساسي ببساطة. تعني بنيته القائمة على خلفية ComfyUI أنه يرث دعم النماذج وقوة رسم العقد من ذلك المشروع دون إجبار كل مهمة روتينية على المرور عبر رسم عقد، على حساب الاعتماد على توافق ComfyUI نفسه في الخلفية. يستحق تاريخ المشروع أن يُعرف بصدق: بدأ باسم "StableSwarmUI" الخاص بـ Stability AI، وتوقفت Stability AI عن صيانته، وواصله المطوّر الأصلي بشكل مستقل باسم "SwarmUI" في يونيو 2024 — لا يوجد اليوم انتماء مستمر إلى Stability AI. القراء الذين لديهم وحدة GPU واحدة ولا يحتاجون إلى تعدد المستخدمين عادةً ما يكونون في وضع أفضل مع Fooocus لبساطته، أو مع AUTOMATIC1111 لنظامه الإيكولوجي الأكبر للإضافات للمستخدم الواحد؛ أما القراء الذين يريدون قدرة SwarmUI المحددة على عدة GPU أو عدة مستخدمين فيجب أن يحصلوا عليه من المستودع الحالي والمُصان [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)، وليس من مستودع Stability AI القديم.',
+          'يستحق SwarmUI توصية محددة وضيقة النطاق: فهو الخيار الأوضح للقراء الذين لديهم أكثر من وحدة GPU واحدة، أو أكثر من شخص واحد، يريدون مشاركة تثبيت واحد لـ Stable Diffusion / FLUX — وهي مشكلة تنسيق لا يعالجها AUTOMATIC1111 وFooocus وComfyUI الأساسي ببساطة. تعني بنيته القائمة على خلفية ComfyUI أنه يرث دعم النماذج وقوة رسم العقد من ذلك المشروع دون إجبار كل مهمة روتينية على المرور عبر رسم عقد، على حساب الاعتماد على توافق ComfyUI نفسه في الخلفية. يستحق تاريخ المشروع أن يُعرف بصدق: بدأ باسم "StableSwarmUI" الخاص بـ Stability AI، وتوقفت Stability AI عن صيانته، وواصله المطوّر الأصلي بشكل مستقل باسم "SwarmUI" في يونيو 2024 — لا يوجد اليوم انتماء مستمر إلى Stability AI. القراء الذين لديهم وحدة GPU واحدة ولا يحتاجون إلى تعدد المستخدمين عادةً ما يكونون في وضع أفضل مع Fooocus لبساطته، أو مع AUTOMATIC1111 لنظامه الإيكولوجي الأكبر للإضافات للمستخدم الواحد؛ أما القراء الذين يريدون قدرة SwarmUI المحددة على عدة GPU أو عدة مستخدمين فيجب أن يحصلوا عليه من المستودع الحالي والمُصان [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)، وليس من مستودع Stability AI القديم. يصف المشروع إدارة المستخدمين المتعددين هذه بأنها تجريبية ولم يتحقق من أمانها إلا للأصدقاء والعائلة؛ فلا تعرضها للعامة دون طبقة مصادقة. يعتمد Fooocus على Stable Diffusion XL فقط ولا يتلقى سوى إصلاحات الأخطاء، لذا لا يشغّل FLUX ولا SD 3.5.',
       },
       sources: {
         id: 'sources',
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI是一款免费、MIT许可、基于ComfyUI构建的Stable Diffusion与FLUX网页界面,专为从单一共享安装中跨多个GPU和多个用户运行而设计。** 它最初由Stability AI以"StableSwarmUI"之名发布,并在维护者Alex "mcmonkey" Goodwin的主导下,于2024年6月完全独立为"SwarmUI"——此后不再有Stability AI的持续参与。在底层,它运行[ComfyUI](https://github.com/comfy-org/ComfyUI)作为推理引擎,因此继承了ComfyUI的模型支持(Stable Diffusion、SDXL、SD 3.5、FLUX),同时在其上呈现更简单的表单式"Generate"标签页。只有一个GPU、不需要多用户访问的读者,通常更适合使用[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)或[Fooocus](https://github.com/lllyasviel/Fooocus)。',
+      '**SwarmUI是一款免费、MIT许可、基于ComfyUI构建的Stable Diffusion与FLUX网页界面,专为从单一共享安装中跨多个GPU和多个用户运行而设计。** 它最初由Stability AI以"StableSwarmUI"之名发布,并在维护者Alex "mcmonkey" Goodwin的主导下,于2024年6月完全独立为"SwarmUI"——此后不再有Stability AI的持续参与。在底层,它运行[ComfyUI](https://github.com/comfy-org/ComfyUI)作为推理引擎,因此继承了ComfyUI的模型支持(Stable Diffusion、SDXL、SD 3.5、FLUX),同时在其上呈现更简单的表单式"Generate"标签页。只有一个GPU、不需要多用户访问的读者,通常更适合使用[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)或[Fooocus](https://github.com/lllyasviel/Fooocus)。Fooocus 仅基于 Stable Diffusion XL，且只再做错误修复，因此无法运行 FLUX 或 SD 3.5。',
     quickAnswerTop: {
       zh: {
         question: 'SwarmUI是什么?它现在还是Stability AI开发的吗?',
@@ -2513,10 +2513,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '当前仓库:[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI);旧仓库位于Stability-AI/StableSwarmUI。',
           'SwarmUI运行[ComfyUI](https://github.com/comfy-org/ComfyUI)作为后端推理引擎——它并未取代ComfyUI的生成代码,而是用更友好的"Generate"标签页将其包裹起来,同时原始节点图依然可直接访问。',
           '它支持ComfyUI支持的所有模型,包括Stable Diffusion 1.5/XL、Stable Diffusion 3.5和FLUX;确切的模型覆盖范围随ComfyUI自身的更新而变化。',
-          '最适合拥有多个GPU或共享/团队访问权限、希望利用ComfyUI的模型支持却不想把每个工作流都搭建成节点图的读者;只有单个GPU的普通用户通常更适合AUTOMATIC1111或Fooocus。',
+          '最适合拥有多个GPU或共享/团队访问权限、希望利用ComfyUI的模型支持却不想把每个工作流都搭建成节点图的读者;只有单个GPU的普通用户通常更适合AUTOMATIC1111或Fooocus。Fooocus 仅基于 Stable Diffusion XL，且只再做错误修复，因此无法运行 FLUX 或 SD 3.5。',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"安装 SwarmUI 之前","content":"**SwarmUI 提供用户账户，但项目方目前并不建议向公众开放。**","items":["标题没说的部分：[共享指南](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) 称 SwarmUI 只在亲友使用场景下经过安全验证；未经你自行做安全检查，不建议向公众开放。","注意：[Advanced Usage 指南](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) 要求不要在没有前置身份验证层的情况下公开托管，并把内置的多用户管理称为实验性功能。","旧名称、旧代码：[Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) 已于 2024 年 6 月停止维护。请从 [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) 安装。","替代方案：单人使用且要完整节点控制用 [ComfyUI](/zh/power-local-llm/comfyui-review)，画布界面用 [InvokeAI](/zh/power-local-llm/invokeai-review)，想要最少设置用 [Fooocus](/zh/power-local-llm/fooocus-review)。","本页补充的内容：改名经过、多 GPU 设置以及与 ComfyUI 的对比，均对照项目文件核实。"],"note":"2026 年 12 月 24 日读取；PromptQuorum 未测试 SwarmUI，也未审计其安全性。"},
+      beforeYouInstall: {"id":"before-you-install","title":"安装 SwarmUI 之前","content":"**SwarmUI 提供用户账户，但项目方目前并不建议向公众开放。**","items":["标题没说的部分：[共享指南](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md) 称 SwarmUI 只在亲友使用场景下经过安全验证；未经你自行做安全检查，不建议向公众开放。","注意：[Advanced Usage 指南](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md) 要求不要在没有前置身份验证层的情况下公开托管，并把内置的多用户管理称为实验性功能。","旧名称、旧代码：[Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI) 已于 2024 年 6 月停止维护。请从 [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) 安装。","替代方案：单人使用且要完整节点控制用 [ComfyUI](/zh/power-local-llm/comfyui-review)，画布界面用 [InvokeAI](/zh/power-local-llm/invokeai-review)，想要最少设置用 [Fooocus](/zh/power-local-llm/fooocus-review)（仅限 SDXL，仅修复错误）。","本页补充的内容：改名经过、多 GPU 设置以及与 ComfyUI 的对比，均对照项目文件核实。"],"note":"2026 年 12 月 24 日读取；PromptQuorum 未测试 SwarmUI，也未审计其安全性。"},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'SwarmUI是什么',
@@ -2593,7 +2593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**多GPU支持正是这个项目名称的由来。** SwarmUI可以为一台机器上每个可用的GPU(或跨网络中的多台机器)运行一个ComfyUI后端,并将传入的生成任务在所有后端之间做负载均衡——这对大批量/网格生成很有用,也方便一个家庭或小团队共用一台多GPU工作站,而不必让每个人都配备自己专用的显卡。',
-          '**多用户支持** 增加了登录账户、按用户划分的模型访问控制和共享任务队列,使一个SwarmUI安装就能服务多个人,而不必让每个人各自运行一份软件副本,或争抢单个GPU的队列。无论是AUTOMATIC1111的Stable Diffusion WebUI还是原生ComfyUI,都没有这种内置的多用户账户系统——两者都是围绕单一本地用户设计的。',
+          '**多用户支持** 增加了登录账户、按用户划分的模型访问控制和共享任务队列,使一个SwarmUI安装就能服务多个人,而不必让每个人各自运行一份软件副本,或争抢单个GPU的队列。无论是AUTOMATIC1111的Stable Diffusion WebUI还是原生ComfyUI,都没有这种内置的多用户账户系统——两者都是围绕单一本地用户设计的。项目称这套多用户功能尚属实验性质，仅验证过可供亲友安全使用；没有身份验证层时请勿对公网开放。',
           '这种组合正是让SwarmUI与单GPU、单用户应用有实质区别的原因,而不只是"外观更好看的ComfyUI":任务分发和账户这一层,解决了一个只有在拥有多个GPU、或有多人想在同一硬件上生成图像时才会出现的真实协调问题。',
         ],
       },
@@ -2638,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '价格与许可证',
         content: [
           '**SwarmUI在MIT许可证下免费且开源——项目本身不出售任何付费套餐、订阅或托管版本。** 你只需为自己的硬件和电费付费,和任何自托管工具一样。',
-          'MIT许可证是宽松式的:它允许商业使用、修改和附带署名的再分发,不像你可能通过它运行的某些模型那样设有收入上限或注册要求(例如,Stability AI针对SD 3.5的Community License要求超过一定收入后必须注册)。SwarmUI自身的许可证并不施加这类限制——但你所加载的模型检查点自身的许可证依然独立适用,因为SwarmUI不会改变模型自身的许可证条款。',
+          'MIT许可证是宽松式的:它允许商业使用、修改和附带署名的再分发,不像你可能通过它运行的某些模型那样设有收入上限或注册要求(例如,Stability AI针对SD 3.5的Community License规定：商业使用需要注册，年收入超过 100 万美元时需要 Enterprise 许可证)。SwarmUI自身的许可证并不施加这类限制——但你所加载的模型检查点自身的许可证依然独立适用,因为SwarmUI不会改变模型自身的许可证条款。',
           '由于不存在官方的托管SwarmUI服务,这款工具的"价格"完全取决于你已拥有或选择购买的硬件——没有可比较的会员套餐,这与[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review#pricing)中介绍的Stability AI自身的托管API和会员计划不同。',
         ],
         note: '许可证条款可能随版本变化——在做出商业部署决定之前,请在[SwarmUI的GitHub仓库](https://github.com/mcmonkeyprojects/SwarmUI)的`LICENSE`文件中确认当前的许可证文本。本文不构成法律建议。',
@@ -2672,8 +2672,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '选项': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            '最适合': '打磨精细、专业感强、带统一画布的单用户创作工作流',
-            '多GPU/多用户': '否——聚焦单用户',
+            '最适合': '在统一画布上进行创作',
+            '多GPU/多用户': '提供独立账户的多用户模式；并非围绕多 GPU 设计',
             '架构': '自有推理管线',
             '主要权衡': '节点/扩展生态系统比ComfyUI小;并非围绕多GPU分发而设计',
           },
@@ -2682,7 +2682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '最适合': '用最少的设置项、最快得到第一张满意的图像',
             '多GPU/多用户': '否——单用户、极简配置的设计',
             '架构': '基于Stable Diffusion构建的自有简化推理管线',
-            '主要权衡': '为换取简洁性而刻意限制可配置性;不面向多GPU配置',
+            '主要权衡': '为换取简洁性而刻意限制可配置性;不面向多GPU配置。Fooocus 仅基于 Stable Diffusion XL，且只再做错误修复，因此无法运行 FLUX 或 SD 3.5。',
           },
         ],
         note: '这是一份定位总结,而非基准测试排名——关于这些界面所运行的底层模型在许可证和VRAM方面的详细比较,请参阅[Stable Diffusion评测](/zh/power-local-llm/stable-diffusion-review);关于本地与云端更全面的比较,请参阅[本地AI图像生成对比云端](/zh/power-local-llm/local-ai-image-generation-vs-cloud)。',
@@ -2702,10 +2702,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '哪些人不适合使用SwarmUI',
         items: [
-          '**只想用最简单方式得到第一张图像的单GPU普通用户。** [Fooocus](https://github.com/lllyasviel/Fooocus)的设置项更少,通往第一个结果的路径更短;对单个普通用户而言,SwarmUI的多GPU/多用户功能层是用不上的额外开销。',
+          '**只想用最简单方式得到第一张图像的单GPU普通用户。** [Fooocus](https://github.com/lllyasviel/Fooocus)的设置项更少,通往第一个结果的路径更短;对单个普通用户而言,SwarmUI的多GPU/多用户功能层是用不上的额外开销。Fooocus 仅基于 Stable Diffusion XL，且只再做错误修复，因此无法运行 FLUX 或 SD 3.5。',
           '**希望获得表单式界面中最大扩展/自定义脚本生态系统的读者。** [AUTOMATIC1111的Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)在这一特定用例上有更长的历史记录和更大的扩展目录。',
           '**希望完全手动控制节点图、不想经过任何包装层的读者。** 如果你完全不需要简化的"Generate"标签页,请直接使用[ComfyUI](https://github.com/comfy-org/ComfyUI),而非通过SwarmUI。',
-          '**希望使用带统一画布、内置编辑器更精良的单用户创作工具的读者。** [InvokeAI](https://github.com/invoke-ai/InvokeAI)比SwarmUI偏重多GPU/多用户的方向,更直接地满足这一用例。',
+          '**想要统一画布创作工具和更精致内置编辑器的读者。** [InvokeAI](https://github.com/invoke-ai/InvokeAI) 更直接面向这一用途，也提供多用户模式；SwarmUI 的重点是多 GPU 任务分配。',
           '**错误地期待获得官方Stability AI产品或Stability AI支持渠道的读者。** 自2024年6月以来,SwarmUI与Stability AI之间不存在任何持续的隶属关系——支持来自独立维护者和社区,而非Stability AI。',
         ],
       },
@@ -2739,13 +2739,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '多人可以同时使用SwarmUI吗?',
-            a: '可以。SwarmUI内置多用户支持,具备独立的登录账户、按用户划分的模型访问控制和共享任务队列,使多人可以从一个共享安装中生成图像,而不需要每个人都拥有自己独立的软件副本。',
+            a: '可以。SwarmUI内置多用户支持,具备独立的登录账户、按用户划分的模型访问控制和共享任务队列,使多人可以从一个共享安装中生成图像,而不需要每个人都拥有自己独立的软件副本。项目称这套多用户功能尚属实验性质，仅验证过可供亲友安全使用；没有身份验证层时请勿对公网开放。',
           },
           {
             q: '在哪里可以下载SwarmUI?',
             a: '当前维护的仓库是GitHub上的[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)。较旧的Stability-AI/StableSwarmUI仓库反映的是2024年6月之前已停止维护的版本,并非当前积极开发的代码库。',
           },
-          { q: "StableSwarmUI的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)，StableSwarmUI在GitHub上的最新版本为0.9.8-Beta，发布于2026年2月6日。PromptQuorum未测试此版本。" },
+          { q: "SwarmUI（原名 StableSwarmUI）的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)，SwarmUI在GitHub上的最新版本为0.9.8-Beta，发布于2026年2月6日。PromptQuorum未测试此版本。" },
           { q: "SwarmUI最近一次更新是什么时候？", a: "根据[SwarmUI提交历史](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)，受维护仓库的最新提交日期为2026年12月24日（当天的改动包括对 ACE Music Flash 的支持）。该项目正在积极开发，无需显示停止维护警告。最新的带标签版本是2026年2月6日的0.9.8-Beta，README将项目状态描述为“Almost-Release”。PromptQuorum未测试这些版本。" },
           { q: "SwarmUI能在macOS上运行吗？", a: "只能部分运行。根据[SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)，它仅支持搭载M系列Apple silicon处理器（M1、M2及更新型号）的Mac。文档中的主要平台是Windows和Linux；在Windows 10上，您可能需要先安装git和.NET 8 SDK。PromptQuorum未在macOS上测试SwarmUI。" },
           { q: "SwarmUI列出了哪些较新的受支持模型？", a: "[SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)在图像模型中列出了Krea 2、Stable Diffusion和Flux，在视频模型中列出了MiniMax H3、Wan和LTX-2，在音频模型中列出了ACE-Step。支持范围不断变化，因此在依赖某个模型之前，请先查看[模型支持文档](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)。PromptQuorum未在SwarmUI中测试这些模型。" },
@@ -2756,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '总评',
         content:
-          'SwarmUI值得获得一个具体而有限定条件的推荐:对于拥有多个GPU、或多人想共用一个Stable Diffusion / FLUX安装的读者来说,它是最清晰的选择——这是AUTOMATIC1111、Fooocus和原生ComfyUI根本没有解决的协调问题。它基于ComfyUI后端的架构,意味着它继承了该项目的模型支持和节点图能力,却不强迫每一个日常任务都通过节点图来完成,代价是依赖底层ComfyUI自身的兼容性。这个项目的历史值得如实了解:它始于Stability AI的"StableSwarmUI",Stability AI停止了维护,原开发者在2024年6月以"SwarmUI"之名独立将其延续下去——如今与Stability AI之间不存在任何持续的隶属关系。只有单个GPU、不需要多用户功能的读者,通常更适合追求简洁的Fooocus,或者拥有更大单用户扩展生态系统的AUTOMATIC1111;而想要SwarmUI特有的多GPU或多用户能力的读者,应当从当前维护的[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)仓库获取,而非旧的Stability AI仓库。',
+          'SwarmUI值得获得一个具体而有限定条件的推荐:对于拥有多个GPU、或多人想共用一个Stable Diffusion / FLUX安装的读者来说,它是最清晰的选择——这是AUTOMATIC1111、Fooocus和原生ComfyUI根本没有解决的协调问题。它基于ComfyUI后端的架构,意味着它继承了该项目的模型支持和节点图能力,却不强迫每一个日常任务都通过节点图来完成,代价是依赖底层ComfyUI自身的兼容性。这个项目的历史值得如实了解:它始于Stability AI的"StableSwarmUI",Stability AI停止了维护,原开发者在2024年6月以"SwarmUI"之名独立将其延续下去——如今与Stability AI之间不存在任何持续的隶属关系。只有单个GPU、不需要多用户功能的读者,通常更适合追求简洁的Fooocus,或者拥有更大单用户扩展生态系统的AUTOMATIC1111;而想要SwarmUI特有的多GPU或多用户能力的读者,应当从当前维护的[mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)仓库获取,而非旧的Stability AI仓库。项目称这套多用户功能尚属实验性质，仅验证过可供亲友安全使用；没有身份验证层时请勿对公网开放。Fooocus 仅基于 Stable Diffusion XL，且只再做错误修复，因此无法运行 FLUX 或 SD 3.5。',
       },
       sources: {
         id: 'sources',
@@ -2814,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion 1.5', 'Stable Diffusion XL 1.0', 'Stable Diffusion 3.5', 'FLUX.1 dev', 'FLUX.1 schnell'],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'NVIDIA RTX 4090'],
     leadAnswerBlock:
-      '**SwarmUI는 하나의 공유 설치 환경에서 여러 GPU와 여러 사용자를 운영하도록 특별히 설계된, 무료이며 MIT 라이선스를 따르는 ComfyUI 기반 Stable Diffusion·FLUX 웹 UI입니다.** 원래 Stability AI가 "StableSwarmUI"라는 이름으로 출시했으나, 2024년 6월 유지관리자 Alex "mcmonkey" Goodwin의 주도 아래 "SwarmUI"로 완전히 독립했으며 — 이후 Stability AI의 지속적인 관여는 없습니다. 내부적으로는 [ComfyUI](https://github.com/comfy-org/ComfyUI)를 추론 엔진으로 실행하므로 ComfyUI의 모델 지원(Stable Diffusion, SDXL, SD 3.5, FLUX)을 그대로 물려받으면서도, 그 위에 더 단순한 폼 기반 "Generate" 탭을 제공합니다. GPU가 하나뿐이고 멀티 유저 접근이 필요 없는 독자라면 보통 [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)이나 [Fooocus](https://github.com/lllyasviel/Fooocus)가 더 적합합니다.',
+      '**SwarmUI는 하나의 공유 설치 환경에서 여러 GPU와 여러 사용자를 운영하도록 특별히 설계된, 무료이며 MIT 라이선스를 따르는 ComfyUI 기반 Stable Diffusion·FLUX 웹 UI입니다.** 원래 Stability AI가 "StableSwarmUI"라는 이름으로 출시했으나, 2024년 6월 유지관리자 Alex "mcmonkey" Goodwin의 주도 아래 "SwarmUI"로 완전히 독립했으며 — 이후 Stability AI의 지속적인 관여는 없습니다. 내부적으로는 [ComfyUI](https://github.com/comfy-org/ComfyUI)를 추론 엔진으로 실행하므로 ComfyUI의 모델 지원(Stable Diffusion, SDXL, SD 3.5, FLUX)을 그대로 물려받으면서도, 그 위에 더 단순한 폼 기반 "Generate" 탭을 제공합니다. GPU가 하나뿐이고 멀티 유저 접근이 필요 없는 독자라면 보통 [AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)이나 [Fooocus](https://github.com/lllyasviel/Fooocus)가 더 적합합니다. Fooocus는 Stable Diffusion XL 전용이며 버그 수정만 이루어지므로 FLUX나 SD 3.5는 실행하지 못합니다.',
     quickAnswerTop: {
       ko: {
         question: 'SwarmUI란 무엇이며, 지금도 Stability AI가 만들고 있습니까?',
@@ -2859,10 +2859,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '현재 저장소: [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI); 기존 저장소는 Stability-AI/StableSwarmUI에 있었습니다.',
           'SwarmUI는 백엔드 추론 엔진으로 [ComfyUI](https://github.com/comfy-org/ComfyUI)를 실행합니다 — ComfyUI의 생성 코드를 대체하는 것이 아니라, 더 친숙한 "Generate" 탭으로 감싸면서도 원시 노드 그래프는 그대로 접근 가능하게 유지합니다.',
           'Stable Diffusion 1.5/XL, Stable Diffusion 3.5, FLUX를 포함해 ComfyUI가 지원하는 모든 모델을 지원합니다. 정확한 모델 지원 범위는 ComfyUI 자체의 업데이트를 따릅니다.',
-          '여러 GPU 또는 공유·팀 접근 환경을 갖추고, 모든 워크플로를 노드 그래프로 직접 구성하지 않고도 ComfyUI의 모델 지원을 활용하려는 독자에게 가장 적합합니다. GPU 한 대만 사용하는 일반 사용자는 보통 AUTOMATIC1111이나 Fooocus가 더 적합합니다.',
+          '여러 GPU 또는 공유·팀 접근 환경을 갖추고, 모든 워크플로를 노드 그래프로 직접 구성하지 않고도 ComfyUI의 모델 지원을 활용하려는 독자에게 가장 적합합니다. GPU 한 대만 사용하는 일반 사용자는 보통 AUTOMATIC1111이나 Fooocus가 더 적합합니다. Fooocus는 Stable Diffusion XL 전용이며 버그 수정만 이루어지므로 FLUX나 SD 3.5는 실행하지 못합니다.',
         ],
       },
-      beforeYouInstall: {"id":"before-you-install","title":"SwarmUI를 설치하기 전에","content":"**SwarmUI에는 사용자 계정 기능이 있지만, 프로젝트는 아직 일반 공개를 권장하지 않습니다.**","items":["제목에 드러나지 않는 점: [공유 가이드](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md)에 따르면 SwarmUI는 친구와 가족 사용에 대해서만 안전성이 검증되었습니다. 직접 보안 점검을 하지 않은 일반 공개는 권장되지 않습니다.","주의: [Advanced Usage 가이드](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md)는 앞단에 인증 계층 없이 공개 호스팅하지 말라고 안내하며, 내장 다중 사용자 관리를 실험적 기능으로 설명합니다.","이전 이름, 이전 코드: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)는 2024년 6월에 유지보수가 끝났습니다. [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)에서 설치하십시오.","대안: 혼자 노드를 세밀하게 다루려면 [ComfyUI](/ko/power-local-llm/comfyui-review), 캔버스 화면은 [InvokeAI](/ko/power-local-llm/invokeai-review), 설정을 최소화하려면 [Fooocus](/ko/power-local-llm/fooocus-review)입니다.","이 페이지가 더하는 것: 이름 변경 경위, 멀티 GPU 설정, ComfyUI와의 비교를 프로젝트 파일로 확인했습니다."],"note":"2026년 12월 24일 확인. PromptQuorum은 SwarmUI를 테스트하거나 보안을 감사하지 않았습니다."},
+      beforeYouInstall: {"id":"before-you-install","title":"SwarmUI를 설치하기 전에","content":"**SwarmUI에는 사용자 계정 기능이 있지만, 프로젝트는 아직 일반 공개를 권장하지 않습니다.**","items":["제목에 드러나지 않는 점: [공유 가이드](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Sharing%20Your%20Swarm.md)에 따르면 SwarmUI는 친구와 가족 사용에 대해서만 안전성이 검증되었습니다. 직접 보안 점검을 하지 않은 일반 공개는 권장되지 않습니다.","주의: [Advanced Usage 가이드](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Advanced%20Usage.md)는 앞단에 인증 계층 없이 공개 호스팅하지 말라고 안내하며, 내장 다중 사용자 관리를 실험적 기능으로 설명합니다.","이전 이름, 이전 코드: [Stability-AI/StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI)는 2024년 6월에 유지보수가 끝났습니다. [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)에서 설치하십시오.","대안: 혼자 노드를 세밀하게 다루려면 [ComfyUI](/ko/power-local-llm/comfyui-review), 캔버스 화면은 [InvokeAI](/ko/power-local-llm/invokeai-review), 설정을 최소화하려면 [Fooocus](/ko/power-local-llm/fooocus-review)입니다(SDXL 전용, 버그 수정만).","이 페이지가 더하는 것: 이름 변경 경위, 멀티 GPU 설정, ComfyUI와의 비교를 프로젝트 파일로 확인했습니다."],"note":"2026년 12월 24일 확인. PromptQuorum은 SwarmUI를 테스트하거나 보안을 감사하지 않았습니다."},
       whatIsSwarmUI: {
         id: 'what-is-swarmui',
         title: 'SwarmUI란 무엇인가',
@@ -2939,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         content: [
           '**멀티 GPU 지원은 이 프로젝트의 이름이 유래한 기능입니다.** SwarmUI는 한 컴퓨터에서 사용 가능한 GPU마다(또는 네트워크상의 여러 컴퓨터에 걸쳐) ComfyUI 백엔드를 하나씩 실행하고, 들어오는 생성 작업을 모든 백엔드에 걸쳐 부하 분산할 수 있습니다 — 대규모 배치·그리드 생성에 유용하며, 각자가 전용 카드를 갖출 필요 없이 가정이나 소규모 팀이 멀티 GPU 워크스테이션을 공유하는 데도 유용합니다.',
-          '**멀티 유저 지원**은 로그인 계정, 사용자별 모델 접근 제어, 공유 작업 대기열을 추가하여, 하나의 SwarmUI 설치 환경으로 여러 사람을 지원할 수 있게 합니다. 각자가 소프트웨어의 별도 사본을 실행하거나 단일 GPU의 대기열을 두고 경쟁할 필요가 없습니다. AUTOMATIC1111의 Stable Diffusion WebUI도, 기본 ComfyUI도 이런 종류의 내장 멀티 유저 계정 시스템을 제공하지 않습니다 — 둘 다 단일 로컬 사용자를 중심으로 설계되어 있습니다.',
+          '**멀티 유저 지원**은 로그인 계정, 사용자별 모델 접근 제어, 공유 작업 대기열을 추가하여, 하나의 SwarmUI 설치 환경으로 여러 사람을 지원할 수 있게 합니다. 각자가 소프트웨어의 별도 사본을 실행하거나 단일 GPU의 대기열을 두고 경쟁할 필요가 없습니다. AUTOMATIC1111의 Stable Diffusion WebUI도, 기본 ComfyUI도 이런 종류의 내장 멀티 유저 계정 시스템을 제공하지 않습니다 — 둘 다 단일 로컬 사용자를 중심으로 설계되어 있습니다. 프로젝트는 이 다중 사용자 기능이 실험적이며 친구와 가족이 쓰는 경우에 한해 안전성을 확인했다고 밝힙니다. 인증 계층 없이 공개하지 마세요.',
           '이러한 조합이야말로 SwarmUI를 단일 GPU·단일 사용자 앱과 실질적으로 다른 도구로 만드는 요인이며, 단순히 "더 예쁜 ComfyUI"가 아닙니다. 작업 분산과 계정 계층은 하나 이상의 GPU 또는 같은 하드웨어에서 이미지를 생성하려는 하나 이상의 사람이 있을 때에만 나타나는 실질적인 조율 문제를 해결합니다.',
         ],
       },
@@ -2984,7 +2984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '가격과 라이선스',
         content: [
           '**SwarmUI는 MIT 라이선스 아래 무료이며 오픈소스입니다 — 프로젝트 자체가 판매하는 유료 등급, 구독, 호스팅 버전은 존재하지 않습니다.** 다른 자체 호스팅 도구와 마찬가지로, 지불하는 것은 자신의 하드웨어와 전기 요금뿐입니다.',
-          'MIT 라이선스는 허용적입니다. 상업적 사용, 수정, 저작자 표시를 조건으로 한 재배포를 허용하며, 이를 통해 실행할 수도 있는 일부 모델에 적용되는 것과 같은 수익 상한이나 등록 요건을 부과하지 않습니다(예를 들어, Stability AI의 SD 3.5용 Community License는 일정 수익을 초과하면 등록을 요구합니다). SwarmUI 자체의 라이선스는 그런 조건을 부과하지 않지만, 로드하는 모델 체크포인트 자체의 라이선스는 여전히 독립적으로 적용됩니다. SwarmUI는 모델 자체의 라이선스 조건을 변경하지 않기 때문입니다.',
+          'MIT 라이선스는 허용적입니다. 상업적 사용, 수정, 저작자 표시를 조건으로 한 재배포를 허용하며, 이를 통해 실행할 수도 있는 일부 모델에 적용되는 것과 같은 수익 상한이나 등록 요건을 부과하지 않습니다(예를 들어, Stability AI의 SD 3.5용 Community License는 상업적 사용 시 등록이 필요하며, 연 매출이 100만 달러를 넘으면 Enterprise 라이선스가 필요합니다). SwarmUI 자체의 라이선스는 그런 조건을 부과하지 않지만, 로드하는 모델 체크포인트 자체의 라이선스는 여전히 독립적으로 적용됩니다. SwarmUI는 모델 자체의 라이선스 조건을 변경하지 않기 때문입니다.',
           '공식 호스팅 SwarmUI 서비스가 존재하지 않기 때문에, 이 도구의 "가격"은 전적으로 이미 보유했거나 구매하기로 한 하드웨어에 관한 것입니다 — [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review#pricing)에서 다룬 Stability AI 자체의 호스팅 API 및 멤버십 플랜과 달리, 비교할 멤버십 등급이 없습니다.',
         ],
         note: '라이선스 조건은 릴리스마다 달라질 수 있습니다 — 상업적 배포를 결정하기 전에 [SwarmUI GitHub 저장소](https://github.com/mcmonkeyprojects/SwarmUI)의 `LICENSE` 파일에서 현재 라이선스 문구를 확인하세요. 이는 법률 자문이 아닙니다.',
@@ -3018,8 +3018,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '옵션': '[InvokeAI](https://github.com/invoke-ai/InvokeAI)',
-            '최적 대상': '통합 캔버스를 갖춘, 정교하고 전문가다운 느낌의 단일 사용자 창작 워크플로',
-            '멀티 GPU/멀티 유저': '미지원 — 단일 사용자에 초점',
+            '최적 대상': '통합 캔버스에서의 창작 작업',
+            '멀티 GPU/멀티 유저': '계정이 분리된 다중 사용자 모드 제공, 다중 GPU 중심 설계는 아님',
             '아키텍처': '자체 추론 파이프라인',
             '주요 트레이드오프': 'ComfyUI보다 작은 노드·확장 기능 생태계; 멀티 GPU 분산을 중심으로 설계되지 않음',
           },
@@ -3028,7 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '최적 대상': '설정 항목이 가장 적으면서 가장 빠르게 첫 번째 만족스러운 이미지를 얻는 방법',
             '멀티 GPU/멀티 유저': '미지원 — 단일 사용자, 최소 구성 설계',
             '아키텍처': 'Stable Diffusion 위에 구축된 자체 단순화된 추론 파이프라인',
-            '주요 트레이드오프': '단순함을 위해 의도적으로 제한된 구성 가능성; 멀티 GPU 구성을 대상으로 하지 않음',
+            '주요 트레이드오프': '단순함을 위해 의도적으로 제한된 구성 가능성; 멀티 GPU 구성을 대상으로 하지 않음. Fooocus는 Stable Diffusion XL 전용이며 버그 수정만 이루어지므로 FLUX나 SD 3.5는 실행하지 못합니다.',
           },
         ],
         note: '이는 벤치마크 순위가 아니라 포지셔닝 요약입니다 — 이 모든 UI가 실행하는 기반 모델의 라이선스와 VRAM에 대한 자세한 내용은 [Stable Diffusion 리뷰](/ko/power-local-llm/stable-diffusion-review)를, 로컬과 클라우드의 더 폭넓은 비교는 [로컬 AI 이미지 생성 대 클라우드](/ko/power-local-llm/local-ai-image-generation-vs-cloud)를 참조하십시오.',
@@ -3048,10 +3048,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'SwarmUI가 적합하지 않은 사용자',
         items: [
-          '**가능한 한 단순하게 첫 이미지 하나만 원하는 단일 GPU 일반 사용자.** [Fooocus](https://github.com/lllyasviel/Fooocus)는 설정 항목이 더 적고 첫 결과까지의 경로가 더 짧습니다. SwarmUI의 멀티 GPU/멀티 유저 계층은 단일 일반 사용자에게는 사용되지 않는 오버헤드입니다.',
+          '**가능한 한 단순하게 첫 이미지 하나만 원하는 단일 GPU 일반 사용자.** [Fooocus](https://github.com/lllyasviel/Fooocus)는 설정 항목이 더 적고 첫 결과까지의 경로가 더 짧습니다. SwarmUI의 멀티 GPU/멀티 유저 계층은 단일 일반 사용자에게는 사용되지 않는 오버헤드입니다. Fooocus는 Stable Diffusion XL 전용이며 버그 수정만 이루어지므로 FLUX나 SD 3.5는 실행하지 못합니다.',
           '**폼 기반 UI에서 가장 큰 확장 기능·커스텀 스크립트 생태계를 원하는 독자.** [AUTOMATIC1111의 Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)는 그 특정 용도에서 더 오랜 실적과 더 큰 확장 기능 카탈로그를 가지고 있습니다.',
           '**어떤 감싸는 계층도 없이 노드 그래프에 대한 완전한 수동 제어를 원하는 독자.** 단순화된 "Generate" 탭이 전혀 필요 없다면 SwarmUI를 통하지 않고 [ComfyUI](https://github.com/comfy-org/ComfyUI)를 직접 사용하세요.',
-          '**통합 캔버스와 더 정교한 내장 편집기를 갖춘 단일 사용자용 창작 도구를 원하는 독자.** [InvokeAI](https://github.com/invoke-ai/InvokeAI)는 SwarmUI의 멀티 GPU/멀티 유저 중심 접근보다 그 용도에 더 직접적으로 맞습니다.',
+          '**통합 캔버스와 더 다듬어진 내장 편집기를 갖춘 창작 도구를 원하는 독자.** [InvokeAI](https://github.com/invoke-ai/InvokeAI)가 이 용도에 더 직접적으로 맞으며 다중 사용자 모드도 제공합니다. SwarmUI의 중점은 다중 GPU 작업 분배입니다.',
           '**공식 Stability AI 제품이나 Stability AI 지원 채널을 잘못 기대하는 독자.** SwarmUI는 2024년 6월 이후 Stability AI와 지속적인 제휴 관계가 없습니다 — 지원은 Stability AI가 아니라 독립적인 유지관리자와 커뮤니티에서 제공됩니다.',
         ],
       },
@@ -3085,13 +3085,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '여러 사람이 동시에 SwarmUI를 사용할 수 있습니까?',
-            a: '예. SwarmUI는 별도의 로그인 계정, 사용자별 모델 접근 제어, 공유 작업 대기열을 갖춘 내장 멀티 유저 지원 기능이 있어, 각자 소프트웨어의 자체 사본이 필요 없이 여러 사람이 하나의 공유 설치 환경에서 이미지를 생성할 수 있습니다.',
+            a: '예. SwarmUI는 별도의 로그인 계정, 사용자별 모델 접근 제어, 공유 작업 대기열을 갖춘 내장 멀티 유저 지원 기능이 있어, 각자 소프트웨어의 자체 사본이 필요 없이 여러 사람이 하나의 공유 설치 환경에서 이미지를 생성할 수 있습니다. 프로젝트는 이 다중 사용자 기능이 실험적이며 친구와 가족이 쓰는 경우에 한해 안전성을 확인했다고 밝힙니다. 인증 계층 없이 공개하지 마세요.',
           },
           {
             q: 'SwarmUI는 어디에서 다운로드합니까?',
             a: '현재 유지관리되는 저장소는 GitHub의 [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)입니다. 더 오래된 Stability-AI/StableSwarmUI 저장소는 2024년 6월 이전에 중단된 버전을 반영하며, 현재 활발히 개발되는 코드베이스가 아닙니다.',
           },
-          { q: "StableSwarmUI의 최신 버전은 무엇입니까?", a: "프로젝트의 [Releases 페이지](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)에 따르면 GitHub의 StableSwarmUI 최신 릴리스는 2026년 2월 6일에 공개된 0.9.8-Beta입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "SwarmUI(구 StableSwarmUI)의 최신 버전은 무엇입니까?", a: "프로젝트의 [Releases 페이지](https://github.com/mcmonkeyprojects/SwarmUI/releases/tag/0.9.8-Beta)에 따르면 GitHub의 SwarmUI 최신 릴리스는 2026년 2월 6일에 공개된 0.9.8-Beta입니다. PromptQuorum은 이 버전을 테스트하지 않았습니다." },
           { q: "SwarmUI는 마지막으로 언제 업데이트되었습니까?", a: "[SwarmUI 커밋 기록](https://github.com/mcmonkeyprojects/SwarmUI/commits/master)에 따르면 관리되고 있는 저장소의 가장 최근 커밋은 2026년 12월 24일이며, 이날 변경 사항에는 ACE Music Flash 지원이 포함됩니다. 프로젝트는 활발히 개발되고 있어 유지보수 중단 경고는 필요하지 않습니다. 가장 최근의 태그 릴리스는 2026년 2월 6일의 0.9.8-Beta이며, README는 프로젝트 상태를 \"Almost-Release\"로 설명합니다. PromptQuorum은 이 버전들을 테스트하지 않았습니다." },
           { q: "SwarmUI는 macOS에서 실행됩니까?", a: "부분적으로만 실행됩니다. [SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)에 따르면 M1, M2 이후의 M 시리즈 Apple silicon 프로세서를 탑재한 Mac에서만 실행됩니다. 문서화된 주요 플랫폼은 Windows와 Linux이며, Windows 10에서는 먼저 git과 .NET 8 SDK를 설치해야 할 수 있습니다. PromptQuorum은 macOS에서 SwarmUI를 테스트하지 않았습니다." },
           { q: "SwarmUI가 지원 모델로 꼽는 최신 모델은 무엇입니까?", a: "[SwarmUI README](https://github.com/mcmonkeyprojects/SwarmUI)는 이미지 모델로 Krea 2, Stable Diffusion, Flux를, 영상 모델로 MiniMax H3, Wan, LTX-2를, 오디오 모델로 ACE-Step을 꼽습니다. 지원 범위는 계속 바뀌므로 특정 모델에 의존하기 전에 [모델 지원 문서](https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Model%20Support.md)를 확인하세요. PromptQuorum은 SwarmUI에서 이 모델들을 테스트하지 않았습니다." },
@@ -3102,7 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평',
         content:
-          'SwarmUI는 구체적이고 제한된 범위의 추천을 받을 만합니다. GPU가 두 개 이상이거나, 여러 사람이 하나의 Stable Diffusion / FLUX 설치 환경을 공유하려는 독자에게는 가장 명확한 선택지이며 — 이는 AUTOMATIC1111, Fooocus, 기본 ComfyUI가 전혀 다루지 않는 조율 문제입니다. ComfyUI 백엔드 기반 아키텍처 덕분에 SwarmUI는 모든 일상적인 작업을 노드 그래프로 강제하지 않으면서도 해당 프로젝트의 모델 지원과 노드 그래프의 강력함을 물려받지만, 그 대가로 내부 ComfyUI 자체의 호환성에 의존하게 됩니다. 이 프로젝트의 역사는 정직하게 알아둘 가치가 있습니다. Stability AI의 "StableSwarmUI"로 시작했고, Stability AI가 유지관리를 중단했으며, 원 개발자가 2024년 6월 "SwarmUI"라는 이름으로 독립적으로 이를 이어갔습니다 — 오늘날 Stability AI와의 지속적인 제휴 관계는 없습니다. GPU가 하나뿐이고 멀티 유저가 필요 없는 독자는 보통 단순함을 원한다면 Fooocus, 더 큰 단일 사용자 확장 기능 생태계를 원한다면 AUTOMATIC1111이 더 적합합니다. SwarmUI 특유의 멀티 GPU 또는 멀티 유저 기능을 원하는 독자는 이전 Stability AI 저장소가 아니라 현재 유지관리되는 [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) 저장소에서 받아야 합니다.',
+          'SwarmUI는 구체적이고 제한된 범위의 추천을 받을 만합니다. GPU가 두 개 이상이거나, 여러 사람이 하나의 Stable Diffusion / FLUX 설치 환경을 공유하려는 독자에게는 가장 명확한 선택지이며 — 이는 AUTOMATIC1111, Fooocus, 기본 ComfyUI가 전혀 다루지 않는 조율 문제입니다. ComfyUI 백엔드 기반 아키텍처 덕분에 SwarmUI는 모든 일상적인 작업을 노드 그래프로 강제하지 않으면서도 해당 프로젝트의 모델 지원과 노드 그래프의 강력함을 물려받지만, 그 대가로 내부 ComfyUI 자체의 호환성에 의존하게 됩니다. 이 프로젝트의 역사는 정직하게 알아둘 가치가 있습니다. Stability AI의 "StableSwarmUI"로 시작했고, Stability AI가 유지관리를 중단했으며, 원 개발자가 2024년 6월 "SwarmUI"라는 이름으로 독립적으로 이를 이어갔습니다 — 오늘날 Stability AI와의 지속적인 제휴 관계는 없습니다. GPU가 하나뿐이고 멀티 유저가 필요 없는 독자는 보통 단순함을 원한다면 Fooocus, 더 큰 단일 사용자 확장 기능 생태계를 원한다면 AUTOMATIC1111이 더 적합합니다. SwarmUI 특유의 멀티 GPU 또는 멀티 유저 기능을 원하는 독자는 이전 Stability AI 저장소가 아니라 현재 유지관리되는 [mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) 저장소에서 받아야 합니다. 프로젝트는 이 다중 사용자 기능이 실험적이며 친구와 가족이 쓰는 경우에 한해 안전성을 확인했다고 밝힙니다. 인증 계층 없이 공개하지 마세요. Fooocus는 Stable Diffusion XL 전용이며 버그 수정만 이루어지므로 FLUX나 SD 3.5는 실행하지 못합니다.',
       },
       sources: {
         id: 'sources',
