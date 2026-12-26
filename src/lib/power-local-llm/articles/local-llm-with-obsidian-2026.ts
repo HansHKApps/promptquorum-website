@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4 changed how local setup works.** You add Ollama under Settings → Copilot → BYOK with `http://localhost:11434/v1`. The old in-plugin vault index is gone; search by meaning now runs through the separate Miyo app.',
           '**The Smart Connections index does not travel with Obsidian Sync.** It is stored in `.smart-env/`, and Obsidian Sync skips folders that start with a dot, so each device builds its own index.',
           '**Text Generator and Local GPT cover text work.** Text Generator runs Markdown templates; Local GPT runs actions on selected text from a context menu or command palette.',
-          '**Vault scale (with nomic-embed-text through Ollama):** 1K notes index in ~2 min, 5K in ~10 min, 10K in ~25 min, 20K in ~75 min on Mac M3 Pro. Times with the built-in Smart Connections model will differ.',
+          '**Vault scale (nomic-embed-text through Ollama, measured with the earlier Copilot vault search):** 1K notes index in ~2 min, 5K in ~10 min, 10K in ~25 min, 20K in ~75 min on Mac M3 Pro. Smart Connections times will differ.',
           '**Models:** Llama 3.2 3B or Phi-4 Mini for light chat, a tool-capable model such as Qwen3.5 4B for agent chat, and nomic-embed-text (768 dim) or bge-m3 (for non-English notes) where a plugin asks for an Ollama embedding model.',
         ],
       },
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**What it does:** shows a Connections view with notes that are semantically related to the current note, plus a Lookup view for searching the vault by meaning.',
           '**Install:** Settings → Community plugins → Browse → "Smart Connections" → Install + Enable. Author: Brian Petro.',
           '**Model setup:** none needed for the default local model. You can change the embedding model in the Smart Environment settings; using Ollama as the embedding provider is listed as a Pro feature.',
-          '**First-run indexing:** with nomic-embed-text through Ollama on a Mac M3 Pro: 1K notes ~2 min, 5K notes ~10 min, 10K notes ~25 min, 20K notes ~75 min. The built-in model will give different times. Later edits re-index only what changed.',
+          '**First-run indexing:** measured with the earlier Copilot vault search (nomic-embed-text through Ollama, Mac M3 Pro): 1K notes ~2 min, 5K notes ~10 min, 10K notes ~25 min, 20K notes ~75 min. Smart Connections will give different times. Later edits re-index only what changed.',
           '**Storage:** the index lives in `.smart-env/` inside the vault. Obsidian Sync does not sync this hidden folder, so each device builds its own.',
           '**Last update:** version 4.7.2 was released on 6 August 2026 and the project received code updates up to 30 November 2026.',
         ],
@@ -395,13 +395,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vault Scale: 1K, 5K, 10K, 20K Notes',
         content:
           '**Indexing time grows with vault size, and the first index is the slow part.** The numbers below are measured on Mac M3 Pro (16 GB unified memory) with `nomic-embed-text` embeddings and Llama 3.2 3B chat, using the earlier Copilot in-plugin vault search. Smart Connections 4 and Copilot 4 work differently by default, so treat the table as a guide to scale.',
-        columns: ['Vault size', 'Smart Connections initial index', 'Re-index per change', 'Chat latency (Copilot)', 'Notes'],
+        columns: ['Vault size', 'Initial index (earlier Copilot search)', 'Re-index per change', 'Chat latency (Copilot)', 'Notes'],
         rows: [
-          { 'Vault size': '1,000 notes', 'Smart Connections initial index': '~2 min', 'Re-index per change': '<1 sec', 'Chat latency (Copilot)': '~1–2 sec first token', 'Notes': 'Comfortable on any modern hardware.' },
-          { 'Vault size': '5,000 notes', 'Smart Connections initial index': '~10 min', 'Re-index per change': '<1 sec', 'Chat latency (Copilot)': '~1–2 sec first token', 'Notes': 'Sweet spot for most knowledge workers.' },
-          { 'Vault size': '10,000 notes', 'Smart Connections initial index': '~25 min', 'Re-index per change': '~1–2 sec', 'Chat latency (Copilot)': '~2–3 sec first token (vault QA retrieval adds ~500 ms)', 'Notes': 'Still fully usable; consider splitting if you notice slowdowns.' },
-          { 'Vault size': '20,000 notes', 'Smart Connections initial index': '~75 min', 'Re-index per change': '~2–4 sec', 'Chat latency (Copilot)': '~3–5 sec first token', 'Notes': 'Plan for an overnight initial index. Disk usage of `.smart-env/` ~800 MB–1.2 GB.' },
-          { 'Vault size': '50,000+ notes', 'Smart Connections initial index': '4–8 hours', 'Re-index per change': '~5–10 sec', 'Chat latency (Copilot)': '~5–10 sec first token', 'Notes': 'Edge of practical. Consider sub-vaults, or mxbai-embed-large if quality matters more than speed.' },
+          { 'Vault size': '1,000 notes', 'Initial index (earlier Copilot search)': '~2 min', 'Re-index per change': '<1 sec', 'Chat latency (Copilot)': '~1–2 sec first token', 'Notes': 'Comfortable on any modern hardware.' },
+          { 'Vault size': '5,000 notes', 'Initial index (earlier Copilot search)': '~10 min', 'Re-index per change': '<1 sec', 'Chat latency (Copilot)': '~1–2 sec first token', 'Notes': 'Sweet spot for most knowledge workers.' },
+          { 'Vault size': '10,000 notes', 'Initial index (earlier Copilot search)': '~25 min', 'Re-index per change': '~1–2 sec', 'Chat latency (Copilot)': '~2–3 sec first token', 'Notes': 'Still fully usable; consider splitting if you notice slowdowns.' },
+          { 'Vault size': '20,000 notes', 'Initial index (earlier Copilot search)': '~75 min', 'Re-index per change': '~2–4 sec', 'Chat latency (Copilot)': '~3–5 sec first token', 'Notes': 'Plan for an overnight initial index. Index disk usage ~800 MB–1.2 GB (earlier Copilot search).' },
+          { 'Vault size': '50,000+ notes', 'Initial index (earlier Copilot search)': '4–8 hours', 'Re-index per change': '~5–10 sec', 'Chat latency (Copilot)': '~5–10 sec first token', 'Notes': 'Edge of practical. Consider sub-vaults, or mxbai-embed-large if quality matters more than speed.' },
         ],
         callouts: [
           {
@@ -459,7 +459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can plugins handle a 10,000-note vault?',
-            a: 'Yes. With nomic-embed-text through Ollama on a Mac M3 Pro, the initial Smart Connections index took ~25 minutes for 10,000 notes, with ~1–2 seconds per change afterwards. At 20,000 notes plan for ~75 minutes, and at 50,000+ notes for 4–8 hours or a split into several vaults. The built-in model will give different times.',
+            a: 'Yes. With nomic-embed-text through Ollama on a Mac M3 Pro, the initial index measured with the earlier Copilot vault search took ~25 minutes for 10,000 notes, with ~1–2 seconds per change afterwards. At 20,000 notes plan for ~75 minutes, and at 50,000+ notes for 4–8 hours or a split into several vaults. Smart Connections will give different times.',
           },
           {
             q: 'Do these plugins sync to mobile?',
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4 hat die lokale Einrichtung verändert.** Ollama fügen Sie unter Settings → Copilot → BYOK mit `http://localhost:11434/v1` hinzu. Der frühere Vault-Index im Plugin entfällt; die Suche nach Bedeutung läuft jetzt über die separate App Miyo.',
           '**Der Index von Smart Connections wandert nicht mit Obsidian Sync.** Er liegt in `.smart-env/`, und Obsidian Sync überspringt Ordner, die mit einem Punkt beginnen — jedes Gerät baut seinen eigenen Index.',
           '**Text Generator und Local GPT decken die Textarbeit ab.** Text Generator führt Markdown-Vorlagen aus; Local GPT führt Aktionen auf markiertem Text über Kontextmenü oder Befehlspalette aus.',
-          '**Vault-Größe (mit nomic-embed-text über Ollama):** 1.000 Notizen ~2 Min., 5.000 ~10 Min., 10.000 ~25 Min., 20.000 ~75 Min. auf einem Mac M3 Pro. Mit dem eingebauten Modell von Smart Connections weichen die Zeiten ab.',
+          '**Vault-Größe (nomic-embed-text über Ollama, gemessen mit der früheren Copilot-Vault-Suche):** 1.000 Notizen ~2 Min., 5.000 ~10 Min., 10.000 ~25 Min., 20.000 ~75 Min. auf einem Mac M3 Pro. Die Zeiten mit Smart Connections weichen ab.',
           '**Modelle:** Llama 3.2 3B oder Phi-4 Mini für leichten Chat, ein werkzeugfähiges Modell wie Qwen3.5 4B für Agenten-Chat, nomic-embed-text (768 Dim.) oder bge-m3 (für nicht-englische Notizen), wo ein Plugin ein Ollama-Embedding-Modell verlangt.',
         ],
       },
@@ -744,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Funktion:** eine Connections-Ansicht mit semantisch verwandten Notizen und eine Lookup-Ansicht für die Suche nach Bedeutung im Vault.',
           '**Installation:** Settings → Community plugins → Browse → „Smart Connections" → Install + Enable. Autor: Brian Petro.',
           '**Modell:** Für das lokale Standardmodell ist nichts einzurichten. Das Embedding-Modell ändern Sie in den Smart-Environment-Einstellungen; Ollama als Embedding-Anbieter ist als Pro-Funktion aufgeführt.',
-          '**Erster Index:** mit nomic-embed-text über Ollama auf einem Mac M3 Pro: 1.000 Notizen ~2 Min., 5.000 ~10 Min., 10.000 ~25 Min., 20.000 ~75 Min. Mit dem eingebauten Modell weichen die Zeiten ab. Spätere Änderungen indexieren nur das Geänderte.',
+          '**Erster Index:** gemessen mit der früheren Copilot-Vault-Suche (nomic-embed-text über Ollama, Mac M3 Pro): 1.000 Notizen ~2 Min., 5.000 ~10 Min., 10.000 ~25 Min., 20.000 ~75 Min. Mit Smart Connections weichen die Zeiten ab. Spätere Änderungen indexieren nur das Geänderte.',
           '**Speicherort:** Der Index liegt in `.smart-env/` im Vault. Obsidian Sync synchronisiert diesen versteckten Ordner nicht, jedes Gerät baut seinen eigenen.',
           '**Letztes Update:** Version 4.7.2 erschien am 6. August 2026; Code-Updates gab es bis zum 30. November 2026.',
         ],
@@ -911,13 +911,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vault-Größe: 1K, 5K, 10K, 20K Notizen',
         content:
           '**Die Indexierungszeit wächst mit der Vault-Größe, und der erste Index ist der langsame Teil.** Die Werte unten wurden auf einem Mac M3 Pro (16 GB Unified Memory) mit `nomic-embed-text`-Embeddings und Llama 3.2 3B im Chat gemessen, mit der früheren Vault-Suche im Copilot-Plugin. Smart Connections 4 und Copilot 4 arbeiten standardmäßig anders; lesen Sie die Tabelle als Anhaltspunkt für die Größenordnung.',
-        columns: ['Vault-Größe', 'Smart Connections Erstindex', 'Re-Indizierung pro Änderung', 'Chat-Latenz (Copilot)', 'Hinweise'],
+        columns: ['Vault-Größe', 'Erstindex (frühere Copilot-Suche)', 'Re-Indizierung pro Änderung', 'Chat-Latenz (Copilot)', 'Hinweise'],
         rows: [
-          { 'Vault-Größe': '1.000 Notizen', 'Smart Connections Erstindex': 'ca. 2 Min.', 'Re-Indizierung pro Änderung': '<1 Sek.', 'Chat-Latenz (Copilot)': 'ca. 1–2 Sek. erstes Token', 'Hinweise': 'Auf jeder modernen Hardware komfortabel.' },
-          { 'Vault-Größe': '5.000 Notizen', 'Smart Connections Erstindex': 'ca. 10 Min.', 'Re-Indizierung pro Änderung': '<1 Sek.', 'Chat-Latenz (Copilot)': 'ca. 1–2 Sek. erstes Token', 'Hinweise': 'Idealbereich für die meisten Wissensarbeiter.' },
-          { 'Vault-Größe': '10.000 Notizen', 'Smart Connections Erstindex': 'ca. 25 Min.', 'Re-Indizierung pro Änderung': 'ca. 1–2 Sek.', 'Chat-Latenz (Copilot)': 'ca. 2–3 Sek. erstes Token (Vault-QA-Retrieval ergänzt ca. 500 ms)', 'Hinweise': 'Weiterhin voll nutzbar; bei spürbaren Verzögerungen ein Splitten erwägen.' },
-          { 'Vault-Größe': '20.000 Notizen', 'Smart Connections Erstindex': 'ca. 75 Min.', 'Re-Indizierung pro Änderung': 'ca. 2–4 Sek.', 'Chat-Latenz (Copilot)': 'ca. 3–5 Sek. erstes Token', 'Hinweise': 'Erstindex über Nacht einplanen. Plattenverbrauch von `.smart-env/` ca. 800 MB–1,2 GB.' },
-          { 'Vault-Größe': '50.000+ Notizen', 'Smart Connections Erstindex': '4–8 Std.', 'Re-Indizierung pro Änderung': 'ca. 5–10 Sek.', 'Chat-Latenz (Copilot)': 'ca. 5–10 Sek. erstes Token', 'Hinweise': 'Praktische Grenze. Sub-Vaults oder mxbai-embed-large erwägen, wenn Qualität vor Tempo geht.' },
+          { 'Vault-Größe': '1.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 2 Min.', 'Re-Indizierung pro Änderung': '<1 Sek.', 'Chat-Latenz (Copilot)': 'ca. 1–2 Sek. erstes Token', 'Hinweise': 'Auf jeder modernen Hardware komfortabel.' },
+          { 'Vault-Größe': '5.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 10 Min.', 'Re-Indizierung pro Änderung': '<1 Sek.', 'Chat-Latenz (Copilot)': 'ca. 1–2 Sek. erstes Token', 'Hinweise': 'Idealbereich für die meisten Wissensarbeiter.' },
+          { 'Vault-Größe': '10.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 25 Min.', 'Re-Indizierung pro Änderung': 'ca. 1–2 Sek.', 'Chat-Latenz (Copilot)': 'ca. 2–3 Sek. erstes Token', 'Hinweise': 'Weiterhin voll nutzbar; bei spürbaren Verzögerungen ein Splitten erwägen.' },
+          { 'Vault-Größe': '20.000 Notizen', 'Erstindex (frühere Copilot-Suche)': 'ca. 75 Min.', 'Re-Indizierung pro Änderung': 'ca. 2–4 Sek.', 'Chat-Latenz (Copilot)': 'ca. 3–5 Sek. erstes Token', 'Hinweise': 'Erstindex über Nacht einplanen. Plattenverbrauch des Index ca. 800 MB–1,2 GB (frühere Copilot-Suche).' },
+          { 'Vault-Größe': '50.000+ Notizen', 'Erstindex (frühere Copilot-Suche)': '4–8 Std.', 'Re-Indizierung pro Änderung': 'ca. 5–10 Sek.', 'Chat-Latenz (Copilot)': 'ca. 5–10 Sek. erstes Token', 'Hinweise': 'Praktische Grenze. Sub-Vaults oder mxbai-embed-large erwägen, wenn Qualität vor Tempo geht.' },
         ],
         callouts: [
           {
@@ -975,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Bewältigen die Plugins einen Vault mit 10.000 Notizen?',
-            a: 'Ja. Mit nomic-embed-text über Ollama auf einem Mac M3 Pro dauerte der erste Smart-Connections-Index für 10.000 Notizen ~25 Minuten, danach ~1–2 Sekunden pro Änderung. Bei 20.000 Notizen planen Sie ~75 Minuten ein, ab 50.000 Notizen 4–8 Stunden oder eine Aufteilung in mehrere Vaults. Mit dem eingebauten Modell weichen die Zeiten ab.',
+            a: 'Ja. Mit nomic-embed-text über Ollama auf einem Mac M3 Pro dauerte der erste Index mit der früheren Copilot-Vault-Suche für 10.000 Notizen ~25 Minuten, danach ~1–2 Sekunden pro Änderung. Bei 20.000 Notizen planen Sie ~75 Minuten ein, ab 50.000 Notizen 4–8 Stunden oder eine Aufteilung in mehrere Vaults. Mit Smart Connections weichen die Zeiten ab.',
           },
           {
             q: 'Synchronisieren diese Plugins auf das Smartphone?',
@@ -1130,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4 a changé la configuration locale.** Ajoutez Ollama dans Settings → Copilot → BYOK avec `http://localhost:11434/v1`. L\'ancien index interne du plugin a disparu ; la recherche par le sens passe désormais par l\'application Miyo.',
           '**L\'index de Smart Connections ne suit pas avec Obsidian Sync.** Il est dans `.smart-env/`, et Obsidian Sync ignore les dossiers commençant par un point : chaque appareil construit le sien.',
           '**Text Generator et Local GPT couvrent le travail sur le texte.** Text Generator exécute des modèles Markdown ; Local GPT agit sur le texte sélectionné via un menu contextuel ou une palette de commandes.',
-          '**Taille du vault (avec nomic-embed-text via Ollama) :** 1 000 notes ~2 min, 5 000 ~10 min, 10 000 ~25 min, 20 000 ~75 min sur un Mac M3 Pro. Les durées avec le modèle intégré de Smart Connections diffèrent.',
+          '**Taille du vault (nomic-embed-text via Ollama, mesuré avec l\'ancienne recherche de vault de Copilot) :** 1 000 notes ~2 min, 5 000 ~10 min, 10 000 ~25 min, 20 000 ~75 min sur un Mac M3 Pro. Les durées avec Smart Connections diffèrent.',
           '**Modèles :** Llama 3.2 3B ou Phi-4 Mini pour un chat léger, un modèle compatible avec les outils comme Qwen3.5 4B pour le chat agent, nomic-embed-text (768 dim.) ou bge-m3 (notes non anglaises) quand un plugin demande un modèle d\'embedding Ollama.',
         ],
       },
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fonction :** une vue Connections avec les notes sémantiquement proches, et une vue Lookup pour chercher par le sens dans le vault.',
           '**Installation :** Settings → Community plugins → Browse → « Smart Connections » → Install + Enable. Auteur : Brian Petro.',
           '**Modèle :** rien à configurer pour le modèle local par défaut. Le modèle d\'embedding se change dans les réglages Smart Environment ; Ollama comme fournisseur d\'embedding est listé comme fonction Pro.',
-          '**Premier index :** avec nomic-embed-text via Ollama sur un Mac M3 Pro : 1 000 notes ~2 min, 5 000 ~10 min, 10 000 ~25 min, 20 000 ~75 min. Le modèle intégré donnera d\'autres durées. Ensuite, seules les modifications sont réindexées.',
+          '**Premier index :** mesuré avec l\'ancienne recherche de vault de Copilot (nomic-embed-text via Ollama, Mac M3 Pro) : 1 000 notes ~2 min, 5 000 ~10 min, 10 000 ~25 min, 20 000 ~75 min. Smart Connections donnera d\'autres durées. Ensuite, seules les modifications sont réindexées.',
           '**Stockage :** l\'index est dans `.smart-env/` dans le vault. Obsidian Sync ne synchronise pas ce dossier caché : chaque appareil construit le sien.',
           '**Dernière mise à jour :** la version 4.7.2 date du 6 août 2026 et le code a été mis à jour jusqu\'au 30 novembre 2026.',
         ],
@@ -1427,13 +1427,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Taille du Vault : 1K, 5K, 10K, 20K Notes',
         content:
           '**La durée d\'indexation croît avec la taille du vault, et le premier index est l\'étape lente.** Les valeurs ci-dessous ont été mesurées sur un Mac M3 Pro (16 Go de mémoire unifiée) avec les embeddings `nomic-embed-text` et le chat Llama 3.2 3B, avec l\'ancienne recherche de vault intégrée à Copilot. Smart Connections 4 et Copilot 4 fonctionnent autrement par défaut : lisez le tableau comme un ordre de grandeur.',
-        columns: ['Taille du vault', 'Index initial Smart Connections', 'Réindexation par changement', 'Latence de chat (Copilot)', 'Notes'],
+        columns: ['Taille du vault', 'Index initial (ancienne recherche Copilot)', 'Réindexation par changement', 'Latence de chat (Copilot)', 'Notes'],
         rows: [
-          { 'Taille du vault': '1 000 notes', 'Index initial Smart Connections': '~2 min', 'Réindexation par changement': '<1 sec', 'Latence de chat (Copilot)': '~1–2 sec premier token', 'Notes': 'Confortable sur n\'importe quel matériel moderne.' },
-          { 'Taille du vault': '5 000 notes', 'Index initial Smart Connections': '~10 min', 'Réindexation par changement': '<1 sec', 'Latence de chat (Copilot)': '~1–2 sec premier token', 'Notes': 'Cible idéale pour la plupart des travailleurs du savoir.' },
-          { 'Taille du vault': '10 000 notes', 'Index initial Smart Connections': '~25 min', 'Réindexation par changement': '~1–2 sec', 'Latence de chat (Copilot)': '~2–3 sec premier token (retrieval QA vault ajoute ~500 ms)', 'Notes': 'Toujours entièrement utilisable ; envisagez de diviser si vous remarquez des ralentissements.' },
-          { 'Taille du vault': '20 000 notes', 'Index initial Smart Connections': '~75 min', 'Réindexation par changement': '~2–4 sec', 'Latence de chat (Copilot)': '~3–5 sec premier token', 'Notes': 'Planifiez l\'index initial pendant la nuit. Utilisation disque de `.smart-env/` ~800 MB–1,2 GB.' },
-          { 'Taille du vault': '50 000+ notes', 'Index initial Smart Connections': '4–8 h', 'Réindexation par changement': '~5–10 sec', 'Latence de chat (Copilot)': '~5–10 sec premier token', 'Notes': 'Limite pratique. Envisagez des sous-vaults ou mxbai-embed-large si la qualité prime.' },
+          { 'Taille du vault': '1 000 notes', 'Index initial (ancienne recherche Copilot)': '~2 min', 'Réindexation par changement': '<1 sec', 'Latence de chat (Copilot)': '~1–2 sec premier token', 'Notes': 'Confortable sur n\'importe quel matériel moderne.' },
+          { 'Taille du vault': '5 000 notes', 'Index initial (ancienne recherche Copilot)': '~10 min', 'Réindexation par changement': '<1 sec', 'Latence de chat (Copilot)': '~1–2 sec premier token', 'Notes': 'Cible idéale pour la plupart des travailleurs du savoir.' },
+          { 'Taille du vault': '10 000 notes', 'Index initial (ancienne recherche Copilot)': '~25 min', 'Réindexation par changement': '~1–2 sec', 'Latence de chat (Copilot)': '~2–3 sec premier token', 'Notes': 'Toujours entièrement utilisable ; envisagez de diviser si vous remarquez des ralentissements.' },
+          { 'Taille du vault': '20 000 notes', 'Index initial (ancienne recherche Copilot)': '~75 min', 'Réindexation par changement': '~2–4 sec', 'Latence de chat (Copilot)': '~3–5 sec premier token', 'Notes': 'Planifiez l\'index initial pendant la nuit. Utilisation disque de l\'index ~800 MB–1,2 GB (ancienne recherche Copilot).' },
+          { 'Taille du vault': '50 000+ notes', 'Index initial (ancienne recherche Copilot)': '4–8 h', 'Réindexation par changement': '~5–10 sec', 'Latence de chat (Copilot)': '~5–10 sec premier token', 'Notes': 'Limite pratique. Envisagez des sous-vaults ou mxbai-embed-large si la qualité prime.' },
         ],
         callouts: [
           {
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les plugins peuvent-ils gérer un vault de 10 000 notes ?',
-            a: 'Oui. Avec nomic-embed-text via Ollama sur un Mac M3 Pro, le premier index Smart Connections a pris ~25 minutes pour 10 000 notes, puis ~1 à 2 secondes par modification. À 20 000 notes, comptez ~75 minutes ; à partir de 50 000, 4 à 8 heures ou une division en plusieurs vaults. Le modèle intégré donnera d\'autres durées.',
+            a: 'Oui. Avec nomic-embed-text via Ollama sur un Mac M3 Pro, le premier index, mesuré avec l\'ancienne recherche de vault de Copilot, a pris ~25 minutes pour 10 000 notes, puis ~1 à 2 secondes par modification. À 20 000 notes, comptez ~75 minutes ; à partir de 50 000, 4 à 8 heures ou une division en plusieurs vaults. Smart Connections donnera d\'autres durées.',
           },
           {
             q: 'Ces plugins se synchronisent-ils sur mobile ?',
@@ -1646,7 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4でローカル設定が変わりました。** Settings → Copilot → BYOKで`http://localhost:11434/v1`のOllamaを追加します。以前のプラグイン内索引は廃止され、意味検索はMiyoアプリを使います。',
           '**Smart Connectionsの索引はObsidian Syncで移りません。** `.smart-env/`に保存され、Obsidian Syncはドットで始まるフォルダを同期しないため、端末ごとに作成します。',
           '**テキスト作業はText GeneratorとLocal GPTが担います。** Text GeneratorはMarkdownテンプレートを実行し、Local GPTは右クリックメニューやコマンドパレットから選択テキストに操作します。',
-          '**ボルト規模（Ollamaのnomic-embed-text使用時）：** Mac M3 Proで1,000ノート約2分、5,000で約10分、10,000で約25分、20,000で約75分。Smart Connectionsの内蔵モデルでは時間が異なります。',
+          '**ボルト規模（Ollamaのnomic-embed-textを使い、旧CopilotのVault検索で測定）：** Mac M3 Proで1,000ノート約2分、5,000で約10分、10,000で約25分、20,000で約75分。Smart Connectionsでは時間が異なります。',
           '**モデル：** 軽いチャットはLlama 3.2 3BかPhi-4 Mini、エージェントチャットはQwen3.5 4Bなどのツール対応モデル、Ollama埋め込みを求めるプラグインにはnomic-embed-text（768次元）か、英語以外のノートならbge-m3。',
         ],
       },
@@ -1776,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**機能：** 意味の近いノートを示すConnectionsビューと、意味でボルトを検索するLookupビュー。',
           '**導入：** Settings → Community plugins → Browse → "Smart Connections" → Install + Enable。作者はBrian Petro。',
           '**モデル：** 既定のローカルモデルは設定不要です。埋め込みモデルはSmart Environment設定で変更できます。Ollamaを埋め込みプロバイダーにする機能はPro扱いです。',
-          '**初回索引：** Ollamaのnomic-embed-textをMac M3 Proで使った場合、1,000ノート約2分、5,000で約10分、10,000で約25分、20,000で約75分。内蔵モデルでは異なります。以後は変更分のみ再索引します。',
+          '**初回索引：** 旧CopilotのVault検索で測定（Ollamaのnomic-embed-text、Mac M3 Pro）：1,000ノート約2分、5,000で約10分、10,000で約25分、20,000で約75分。Smart Connectionsでは異なります。以後は変更分のみ再索引します。',
           '**保存先：** 索引はボルト内の`.smart-env/`です。Obsidian Syncはこの隠しフォルダを同期しないため、端末ごとに作ります。',
           '**最終更新：** バージョン4.7.2は2026年8月6日公開で、コードは2026年11月30日まで更新されています。',
         ],
@@ -1943,13 +1943,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ボルトスケール: 1K、5K、10K、20Kノート',
         content:
           '**索引時間はボルトの規模とともに増え、時間がかかるのは初回です。** 下の値はMac M3 Pro（16 GBユニファイドメモリ）で`nomic-embed-text`埋め込みとLlama 3.2 3Bチャット、旧CopilotのプラグインVault検索を使って測定しました。Smart Connections 4とCopilot 4は既定の仕組みが異なるため、規模感の目安として見てください。',
-        columns: ['ボルトサイズ', 'Smart Connections初回インデックス', '変更ごと再インデックス', 'チャットレイテンシ (Copilot)', 'ノート'],
+        columns: ['ボルトサイズ', '初回インデックス（旧Copilot検索）', '変更ごと再インデックス', 'チャットレイテンシ (Copilot)', 'ノート'],
         rows: [
-          { 'ボルトサイズ': '1,000ノート', 'Smart Connections初回インデックス': '~2分', '変更ごと再インデックス': '<1秒', 'チャットレイテンシ (Copilot)': '~1-2秒最初トークン', 'ノート': 'モダンハードウェアで快適。' },
-          { 'ボルトサイズ': '5,000ノート', 'Smart Connections初回インデックス': '~10分', '変更ごと再インデックス': '<1秒', 'チャットレイテンシ (Copilot)': '~1-2秒最初トークン', 'ノート': 'ほとんどのナレッジワーカーのスイートスポット。' },
-          { 'ボルトサイズ': '10,000ノート', 'Smart Connections初回インデックス': '~25分', '変更ごと再インデックス': '~1-2秒', 'チャットレイテンシ (Copilot)': '~2-3秒最初トークン (vault QA検索は~500ms追加)', 'ノート': 'まだ完全に使用可能; 速度低下を気づいたら分割を考慮。' },
-          { 'ボルトサイズ': '20,000ノート', 'Smart Connections初回インデックス': '~75分', '変更ごと再インデックス': '~2-4秒', 'チャットレイテンシ (Copilot)': '~3-5秒最初トークン', 'ノート': '初回インデックスを夜間に計画します。`.smart-env/` ディスク使用量 ~800MB-1.2GB。' },
-          { 'ボルトサイズ': '50,000+ノート', 'Smart Connections初回インデックス': '4-8時間', '変更ごと再インデックス': '~5-10秒', 'チャットレイテンシ (Copilot)': '~5-10秒最初トークン', 'ノート': '実用的限界。品質が速度より重要な場合はサブボルトまたはmxbai-embed-largeへのアップグレードを考慮。' },
+          { 'ボルトサイズ': '1,000ノート', '初回インデックス（旧Copilot検索）': '~2分', '変更ごと再インデックス': '<1秒', 'チャットレイテンシ (Copilot)': '~1-2秒最初トークン', 'ノート': 'モダンハードウェアで快適。' },
+          { 'ボルトサイズ': '5,000ノート', '初回インデックス（旧Copilot検索）': '~10分', '変更ごと再インデックス': '<1秒', 'チャットレイテンシ (Copilot)': '~1-2秒最初トークン', 'ノート': 'ほとんどのナレッジワーカーのスイートスポット。' },
+          { 'ボルトサイズ': '10,000ノート', '初回インデックス（旧Copilot検索）': '~25分', '変更ごと再インデックス': '~1-2秒', 'チャットレイテンシ (Copilot)': '~2-3秒最初トークン', 'ノート': 'まだ完全に使用可能; 速度低下を気づいたら分割を考慮。' },
+          { 'ボルトサイズ': '20,000ノート', '初回インデックス（旧Copilot検索）': '~75分', '変更ごと再インデックス': '~2-4秒', 'チャットレイテンシ (Copilot)': '~3-5秒最初トークン', 'ノート': '初回インデックスを夜間に計画します。インデックスのディスク使用量 ~800MB-1.2GB（旧Copilot検索）。' },
+          { 'ボルトサイズ': '50,000+ノート', '初回インデックス（旧Copilot検索）': '4-8時間', '変更ごと再インデックス': '~5-10秒', 'チャットレイテンシ (Copilot)': '~5-10秒最初トークン', 'ノート': '実用的限界。品質が速度より重要な場合はサブボルトまたはmxbai-embed-largeへのアップグレードを考慮。' },
         ],
         callouts: [
           {
@@ -2007,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'プラグインは10,000ノートボルトを処理できますか?',
-            a: 'はい。Mac M3 ProでOllamaのnomic-embed-textを使うと、10,000ノートの初回索引は約25分、以後の変更は約1〜2秒でした。20,000ノートは約75分、50,000以上は4〜8時間かかるか分割を検討します。内蔵モデルでは時間が異なります。',
+            a: 'はい。Mac M3 ProでOllamaのnomic-embed-textを使うと、旧CopilotのVault検索で測定した10,000ノートの初回索引は約25分、以後の変更は約1〜2秒でした。20,000ノートは約75分、50,000以上は4〜8時間かかるか分割を検討します。Smart Connectionsでは時間が異なります。',
           },
           {
             q: 'これらプラグインはモバイルに同期しますか?',
@@ -2162,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4 改变了本地设置方式。** 在 Settings → Copilot → BYOK 中以 `http://localhost:11434/v1` 添加 Ollama。插件内的旧索引已取消，语义搜索改由 Miyo 应用提供。',
           '**Obsidian Sync 不会带走 Smart Connections 的索引。** 索引存放在 `.smart-env/`，Obsidian Sync 跳过以点开头的文件夹，因此各设备要自行建立。',
           '**文本工作由 Text Generator 和 Local GPT 承担。** Text Generator 运行 Markdown 模板；Local GPT 通过右键菜单或命令面板处理选中文本。',
-          '**库规模（使用 Ollama 的 nomic-embed-text）：** 在 Mac M3 Pro 上，1,000 篇约 2 分钟，5,000 篇约 10 分钟，10,000 篇约 25 分钟，20,000 篇约 75 分钟。使用 Smart Connections 内置模型时耗时不同。',
+          '**库规模（Ollama 的 nomic-embed-text，使用旧版 Copilot 库搜索测得）：** 在 Mac M3 Pro 上，1,000 篇约 2 分钟，5,000 篇约 10 分钟，10,000 篇约 25 分钟，20,000 篇约 75 分钟。使用 Smart Connections 时耗时不同。',
           '**模型：** 轻量聊天用 Llama 3.2 3B 或 Phi-4 Mini，智能体聊天用 Qwen3.5 4B 等支持工具的模型；插件要求 Ollama 嵌入模型时用 nomic-embed-text（768 维）或适合非英文笔记的 bge-m3。',
         ],
       },
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**功能：** Connections 视图显示语义相关的笔记，Lookup 视图按语义搜索整个库。',
           '**安装：** Settings → Community plugins → Browse → "Smart Connections" → Install + Enable。作者 Brian Petro。',
           '**模型：** 默认本地模型无需配置。嵌入模型可在 Smart Environment 设置中更换；用 Ollama 作嵌入提供方列为 Pro 功能。',
-          '**首次索引：** 在 Mac M3 Pro 上经 Ollama 使用 nomic-embed-text：1,000 篇约 2 分钟，5,000 篇约 10 分钟，10,000 篇约 25 分钟，20,000 篇约 75 分钟。内置模型耗时不同。之后只重新索引改动部分。',
+          '**首次索引：** 使用旧版 Copilot 库搜索测得（Ollama 的 nomic-embed-text，Mac M3 Pro）：1,000 篇约 2 分钟，5,000 篇约 10 分钟，10,000 篇约 25 分钟，20,000 篇约 75 分钟。Smart Connections 耗时不同。之后只重新索引改动部分。',
           '**存储：** 索引在库内的 `.smart-env/`。Obsidian Sync 不同步这个隐藏文件夹，各设备自行建立。',
           '**最近更新：** 4.7.2 版发布于 2026 年 8 月 6 日，代码更新持续到 2026 年 11 月 30 日。',
         ],
@@ -2459,13 +2459,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '库规模：1K、5K、10K、20K 笔记',
         content:
           '**索引时间随库规模增长，最慢的是首次索引。** 下表数据在 Mac M3 Pro（16 GB 统一内存）上测得，使用 `nomic-embed-text` 嵌入、Llama 3.2 3B 聊天和旧版 Copilot 插件内库搜索。Smart Connections 4 与 Copilot 4 的默认方式不同，请把表格当作量级参考。',
-        columns: ['库大小', 'Smart Connections 初始索引', '每个更改重新索引', '聊天延迟（Copilot）', '笔记'],
+        columns: ['库大小', '初始索引（旧版 Copilot 搜索）', '每个更改重新索引', '聊天延迟（Copilot）', '笔记'],
         rows: [
-          { '库大小': '1,000 笔记', 'Smart Connections 初始索引': '约 2 分钟', '每个更改重新索引': '<1 秒', '聊天延迟（Copilot）': '约 1–2 秒首个令牌', '笔记': '在任何现代硬件上舒适。' },
-          { '库大小': '5,000 笔记', 'Smart Connections 初始索引': '约 10 分钟', '每个更改重新索引': '<1 秒', '聊天延迟（Copilot）': '约 1–2 秒首个令牌', '笔记': '大多数知识工作者的最佳点。' },
-          { '库大小': '10,000 笔记', 'Smart Connections 初始索引': '约 25 分钟', '每个更改重新索引': '约 1–2 秒', '聊天延迟（Copilot）': '约 2–3 秒首个令牌（库 QA 检索增加约 500 毫秒）', '笔记': '仍然完全可用；如果注意到放慢，考虑拆分。' },
-          { '库大小': '20,000 笔记', 'Smart Connections 初始索引': '约 75 分钟', '每个更改重新索引': '约 2–4 秒', '聊天延迟（Copilot）': '约 3–5 秒首个令牌', '笔记': '计划夜间初始索引。`.smart-env/` 的磁盘使用量约 800 MB–1.2 GB。' },
-          { '库大小': '50,000+ 笔记', 'Smart Connections 初始索引': '4–8 小时', '每个更改重新索引': '约 5–10 秒', '聊天延迟（Copilot）': '约 5–10 秒首个令牌', '笔记': '实用边缘。考虑子库或升级到 mxbai-embed-large 以获得准确性，如果质量重于速度。' },
+          { '库大小': '1,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 2 分钟', '每个更改重新索引': '<1 秒', '聊天延迟（Copilot）': '约 1–2 秒首个令牌', '笔记': '在任何现代硬件上舒适。' },
+          { '库大小': '5,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 10 分钟', '每个更改重新索引': '<1 秒', '聊天延迟（Copilot）': '约 1–2 秒首个令牌', '笔记': '大多数知识工作者的最佳点。' },
+          { '库大小': '10,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 25 分钟', '每个更改重新索引': '约 1–2 秒', '聊天延迟（Copilot）': '约 2–3 秒首个令牌', '笔记': '仍然完全可用；如果注意到放慢，考虑拆分。' },
+          { '库大小': '20,000 笔记', '初始索引（旧版 Copilot 搜索）': '约 75 分钟', '每个更改重新索引': '约 2–4 秒', '聊天延迟（Copilot）': '约 3–5 秒首个令牌', '笔记': '计划夜间初始索引。索引磁盘使用量约 800 MB–1.2 GB（旧版 Copilot 搜索）。' },
+          { '库大小': '50,000+ 笔记', '初始索引（旧版 Copilot 搜索）': '4–8 小时', '每个更改重新索引': '约 5–10 秒', '聊天延迟（Copilot）': '约 5–10 秒首个令牌', '笔记': '实用边缘。考虑子库或升级到 mxbai-embed-large 以获得准确性，如果质量重于速度。' },
         ],
         callouts: [
           {
@@ -2523,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '插件能处理 10000 条笔记的库吗？',
-            a: '可以。在 Mac M3 Pro 上经 Ollama 使用 nomic-embed-text，10,000 篇笔记首次索引约 25 分钟，之后每次改动约 1–2 秒。20,000 篇约需 75 分钟，50,000 篇以上需 4–8 小时，或拆分为多个库。内置模型耗时不同。',
+            a: '可以。在 Mac M3 Pro 上经 Ollama 使用 nomic-embed-text，用旧版 Copilot 库搜索测得，10,000 篇笔记首次索引约 25 分钟，之后每次改动约 1–2 秒。20,000 篇约需 75 分钟，50,000 篇以上需 4–8 小时，或拆分为多个库。Smart Connections 耗时不同。',
           },
           {
             q: '这些插件能同步到移动设备吗？',
@@ -2678,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4 cambió la configuración local.** Añade Ollama en Settings → Copilot → BYOK con `http://localhost:11434/v1`. El antiguo índice interno del plugin ya no existe; la búsqueda por significado pasa por la app Miyo.',
           '**El índice de Smart Connections no viaja con Obsidian Sync.** Está en `.smart-env/`, y Obsidian Sync omite las carpetas que empiezan por punto: cada dispositivo crea el suyo.',
           '**Text Generator y Local GPT cubren el trabajo con texto.** Text Generator ejecuta plantillas Markdown; Local GPT actúa sobre texto seleccionado desde un menú contextual o una paleta de comandos.',
-          '**Tamaño del vault (con nomic-embed-text en Ollama):** 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min en un Mac M3 Pro. Con el modelo integrado de Smart Connections los tiempos varían.',
+          '**Tamaño del vault (nomic-embed-text en Ollama, medido con la antigua búsqueda de Copilot):** 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min en un Mac M3 Pro. Con Smart Connections los tiempos varían.',
           '**Modelos:** Llama 3.2 3B o Phi-4 Mini para chat ligero, un modelo compatible con herramientas como Qwen3.5 4B para el chat de agentes, y nomic-embed-text (768 dim.) o bge-m3 (notas que no estén en inglés) cuando un plugin pida un modelo de embeddings de Ollama.',
         ],
       },
@@ -2808,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qué hace:** una vista Connections con notas semánticamente cercanas y una vista Lookup para buscar por significado en el vault.',
           '**Instalación:** Settings → Community plugins → Browse → «Smart Connections» → Install + Enable. Autor: Brian Petro.',
           '**Modelo:** el modelo local por defecto no requiere configuración. El modelo de embeddings se cambia en los ajustes de Smart Environment; usar Ollama como proveedor de embeddings figura como función Pro.',
-          '**Primer índice:** con nomic-embed-text en Ollama sobre un Mac M3 Pro: 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min. El modelo integrado dará otros tiempos. Después solo se reindexa lo cambiado.',
+          '**Primer índice:** medido con la antigua búsqueda de Copilot (nomic-embed-text en Ollama, Mac M3 Pro): 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min. Smart Connections dará otros tiempos. Después solo se reindexa lo cambiado.',
           '**Almacenamiento:** el índice vive en `.smart-env/` dentro del vault. Obsidian Sync no sincroniza esta carpeta oculta, así que cada dispositivo crea el suyo.',
           '**Última actualización:** la versión 4.7.2 salió el 6 de agosto de 2026 y el código recibió cambios hasta el 30 de noviembre de 2026.',
         ],
@@ -2975,13 +2975,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Escala del vault: 1K, 5K, 10K, 20K notas',
         content:
           '**El tiempo de indexación crece con el tamaño del vault y el primer índice es la parte lenta.** Las cifras siguientes se midieron en un Mac M3 Pro (16 GB de memoria unificada) con embeddings `nomic-embed-text` y chat Llama 3.2 3B, usando la antigua búsqueda interna de Copilot. Smart Connections 4 y Copilot 4 funcionan de otra forma por defecto: toma la tabla como orden de magnitud.',
-        columns: ['Tamaño del vault', 'Índice inicial de Smart Connections', 'Reindexación por cambio', 'Latencia de chat (Copilot)', 'Notas'],
+        columns: ['Tamaño del vault', 'Índice inicial (antigua búsqueda Copilot)', 'Reindexación por cambio', 'Latencia de chat (Copilot)', 'Notas'],
         rows: [
-          { 'Tamaño del vault': '1.000 notas', 'Índice inicial de Smart Connections': '~2 min', 'Reindexación por cambio': '<1 seg', 'Latencia de chat (Copilot)': '~1–2 seg primer token', 'Notas': 'Cómodo en cualquier hardware moderno.' },
-          { 'Tamaño del vault': '5.000 notas', 'Índice inicial de Smart Connections': '~10 min', 'Reindexación por cambio': '<1 seg', 'Latencia de chat (Copilot)': '~1–2 seg primer token', 'Notas': 'Punto óptimo para la mayoría de trabajadores del conocimiento.' },
-          { 'Tamaño del vault': '10.000 notas', 'Índice inicial de Smart Connections': '~25 min', 'Reindexación por cambio': '~1–2 seg', 'Latencia de chat (Copilot)': '~2–3 seg primer token (recuperación vault QA agrega ~500 ms)', 'Notas': 'Aún completamente usable; considera dividir si notas ralentizaciones.' },
-          { 'Tamaño del vault': '20.000 notas', 'Índice inicial de Smart Connections': '~75 min', 'Reindexación por cambio': '~2–4 seg', 'Latencia de chat (Copilot)': '~3–5 seg primer token', 'Notas': 'Planifica el índice inicial de noche. Uso de disco de `.smart-env/` ~800 MB–1,2 GB.' },
-          { 'Tamaño del vault': '50.000+ notas', 'Índice inicial de Smart Connections': '4–8 horas', 'Reindexación por cambio': '~5–10 seg', 'Latencia de chat (Copilot)': '~5–10 seg primer token', 'Notas': 'Al límite de lo práctico. Considera sub-vaults o mxbai-embed-large si priorizas la precisión.' },
+          { 'Tamaño del vault': '1.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~2 min', 'Reindexación por cambio': '<1 seg', 'Latencia de chat (Copilot)': '~1–2 seg primer token', 'Notas': 'Cómodo en cualquier hardware moderno.' },
+          { 'Tamaño del vault': '5.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~10 min', 'Reindexación por cambio': '<1 seg', 'Latencia de chat (Copilot)': '~1–2 seg primer token', 'Notas': 'Punto óptimo para la mayoría de trabajadores del conocimiento.' },
+          { 'Tamaño del vault': '10.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~25 min', 'Reindexación por cambio': '~1–2 seg', 'Latencia de chat (Copilot)': '~2–3 seg primer token', 'Notas': 'Aún completamente usable; considera dividir si notas ralentizaciones.' },
+          { 'Tamaño del vault': '20.000 notas', 'Índice inicial (antigua búsqueda Copilot)': '~75 min', 'Reindexación por cambio': '~2–4 seg', 'Latencia de chat (Copilot)': '~3–5 seg primer token', 'Notas': 'Planifica el índice inicial de noche. Uso de disco del índice ~800 MB–1,2 GB (antigua búsqueda de Copilot).' },
+          { 'Tamaño del vault': '50.000+ notas', 'Índice inicial (antigua búsqueda Copilot)': '4–8 horas', 'Reindexación por cambio': '~5–10 seg', 'Latencia de chat (Copilot)': '~5–10 seg primer token', 'Notas': 'Al límite de lo práctico. Considera sub-vaults o mxbai-embed-large si priorizas la precisión.' },
         ],
         callouts: [
           {
@@ -3039,7 +3039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden los plugins manejar un vault de 10.000 notas?',
-            a: 'Sí. Con nomic-embed-text en Ollama sobre un Mac M3 Pro, el primer índice de Smart Connections tardó ~25 minutos para 10.000 notas y luego ~1–2 segundos por cambio. Con 20.000 notas cuenta ~75 minutos; a partir de 50.000, de 4 a 8 horas o divide el vault. El modelo integrado dará otros tiempos.',
+            a: 'Sí. Con nomic-embed-text en Ollama sobre un Mac M3 Pro, el primer índice, medido con la antigua búsqueda de Copilot, tardó ~25 minutos para 10.000 notas y luego ~1–2 segundos por cambio. Con 20.000 notas cuenta ~75 minutos; a partir de 50.000, de 4 a 8 horas o divide el vault. Smart Connections dará otros tiempos.',
           },
           {
             q: '¿Estos plugins se sincronizan al móvil?',
@@ -3225,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Copilot 4 mudou a configuração local.** Adicione o Ollama em Settings → Copilot → BYOK com `http://localhost:11434/v1`. O antigo índice interno do plugin acabou; a busca por significado passa pelo app Miyo.',
           '**O índice do Smart Connections não vai junto no Obsidian Sync.** Ele fica em `.smart-env/`, e o Obsidian Sync ignora pastas que começam com ponto: cada dispositivo cria o seu.',
           '**Text Generator e Local GPT cobrem o trabalho com texto.** O Text Generator executa modelos em Markdown; o Local GPT age sobre texto selecionado por um menu de contexto ou paleta de comandos.',
-          '**Tamanho do vault (com nomic-embed-text no Ollama):** 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min em um Mac M3 Pro. Com o modelo embutido do Smart Connections os tempos mudam.',
+          '**Tamanho do vault (nomic-embed-text no Ollama, medido com a antiga busca do Copilot):** 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min em um Mac M3 Pro. Com o Smart Connections os tempos mudam.',
           '**Modelos:** Llama 3.2 3B ou Phi-4 Mini para chat leve, um modelo compatível com ferramentas como Qwen3.5 4B para chat com agentes, e nomic-embed-text (768 dim.) ou bge-m3 (notas que não são em inglês) quando um plugin pedir um modelo de embeddings do Ollama.',
         ],
       },
@@ -3355,7 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O que faz:** uma visão Connections com notas semanticamente próximas e uma visão Lookup para buscar por significado no vault.',
           '**Instalação:** Settings → Community plugins → Browse → "Smart Connections" → Install + Enable. Autor: Brian Petro.',
           '**Modelo:** nada a configurar no modelo local padrão. O modelo de embeddings pode ser trocado nas configurações do Smart Environment; usar o Ollama como provedor de embeddings aparece como recurso Pro.',
-          '**Primeiro índice:** com nomic-embed-text no Ollama em um Mac M3 Pro: 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min. O modelo embutido dará tempos diferentes. Depois só o que mudou é reindexado.',
+          '**Primeiro índice:** medido com a antiga busca do Copilot (nomic-embed-text no Ollama, Mac M3 Pro): 1.000 notas ~2 min, 5.000 ~10 min, 10.000 ~25 min, 20.000 ~75 min. O Smart Connections dará tempos diferentes. Depois só o que mudou é reindexado.',
           '**Armazenamento:** o índice fica em `.smart-env/` dentro do vault. O Obsidian Sync não sincroniza essa pasta oculta, então cada dispositivo cria o seu.',
           '**Última atualização:** a versão 4.7.2 saiu em 6 de agosto de 2026 e o código recebeu alterações até 30 de novembro de 2026.',
         ],
@@ -3522,13 +3522,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Escala do vault: 1K, 5K, 10K, 20K notas',
         content:
           '**O tempo de indexação cresce com o tamanho do vault, e o primeiro índice é a parte lenta.** Os valores abaixo foram medidos em um Mac M3 Pro (16 GB de memória unificada) com embeddings `nomic-embed-text` e chat Llama 3.2 3B, usando a antiga busca interna do Copilot. Smart Connections 4 e Copilot 4 funcionam de outro modo por padrão: leia a tabela como ordem de grandeza.',
-        columns: ['Tamanho do vault', 'Índice inicial do Smart Connections', 'Reindexação por alteração', 'Latência de chat (Copilot)', 'Notas'],
+        columns: ['Tamanho do vault', 'Índice inicial (antiga busca do Copilot)', 'Reindexação por alteração', 'Latência de chat (Copilot)', 'Notas'],
         rows: [
-          { 'Tamanho do vault': '1.000 notas', 'Índice inicial do Smart Connections': '~2 min', 'Reindexação por alteração': '<1 seg', 'Latência de chat (Copilot)': '~1–2 seg primeiro token', 'Notas': 'Confortável em qualquer hardware moderno.' },
-          { 'Tamanho do vault': '5.000 notas', 'Índice inicial do Smart Connections': '~10 min', 'Reindexação por alteração': '<1 seg', 'Latência de chat (Copilot)': '~1–2 seg primeiro token', 'Notas': 'Ponto ideal para a maioria dos trabalhadores do conhecimento.' },
-          { 'Tamanho do vault': '10.000 notas', 'Índice inicial do Smart Connections': '~25 min', 'Reindexação por alteração': '~1–2 seg', 'Latência de chat (Copilot)': '~2–3 seg primeiro token (a recuperação do vault QA adiciona ~500 ms)', 'Notas': 'Ainda totalmente utilizável; considere dividir se notar lentidões.' },
-          { 'Tamanho do vault': '20.000 notas', 'Índice inicial do Smart Connections': '~75 min', 'Reindexação por alteração': '~2–4 seg', 'Latência de chat (Copilot)': '~3–5 seg primeiro token', 'Notas': 'Planeje o índice inicial durante a noite. Uso de disco de `.smart-env/` ~800 MB–1,2 GB.' },
-          { 'Tamanho do vault': '50.000+ notas', 'Índice inicial do Smart Connections': '4–8 horas', 'Reindexação por alteração': '~5–10 seg', 'Latência de chat (Copilot)': '~5–10 seg primeiro token', 'Notas': 'No limite do prático. Considere sub-vaults ou mxbai-embed-large se a precisão for prioridade.' },
+          { 'Tamanho do vault': '1.000 notas', 'Índice inicial (antiga busca do Copilot)': '~2 min', 'Reindexação por alteração': '<1 seg', 'Latência de chat (Copilot)': '~1–2 seg primeiro token', 'Notas': 'Confortável em qualquer hardware moderno.' },
+          { 'Tamanho do vault': '5.000 notas', 'Índice inicial (antiga busca do Copilot)': '~10 min', 'Reindexação por alteração': '<1 seg', 'Latência de chat (Copilot)': '~1–2 seg primeiro token', 'Notas': 'Ponto ideal para a maioria dos trabalhadores do conhecimento.' },
+          { 'Tamanho do vault': '10.000 notas', 'Índice inicial (antiga busca do Copilot)': '~25 min', 'Reindexação por alteração': '~1–2 seg', 'Latência de chat (Copilot)': '~2–3 seg primeiro token', 'Notas': 'Ainda totalmente utilizável; considere dividir se notar lentidões.' },
+          { 'Tamanho do vault': '20.000 notas', 'Índice inicial (antiga busca do Copilot)': '~75 min', 'Reindexação por alteração': '~2–4 seg', 'Latência de chat (Copilot)': '~3–5 seg primeiro token', 'Notas': 'Planeje o índice inicial durante a noite. Uso de disco do índice ~800 MB–1,2 GB (antiga busca do Copilot).' },
+          { 'Tamanho do vault': '50.000+ notas', 'Índice inicial (antiga busca do Copilot)': '4–8 horas', 'Reindexação por alteração': '~5–10 seg', 'Latência de chat (Copilot)': '~5–10 seg primeiro token', 'Notas': 'No limite do prático. Considere sub-vaults ou mxbai-embed-large se a precisão for prioridade.' },
         ],
         callouts: [
           {
@@ -3586,7 +3586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os plugins conseguem lidar com um vault de 10.000 notas?',
-            a: 'Sim. Com nomic-embed-text no Ollama em um Mac M3 Pro, o primeiro índice do Smart Connections levou ~25 minutos para 10.000 notas e depois ~1–2 segundos por alteração. Com 20.000 notas, conte ~75 minutos; a partir de 50.000, de 4 a 8 horas ou divida o vault. O modelo embutido dará outros tempos.',
+            a: 'Sim. Com nomic-embed-text no Ollama em um Mac M3 Pro, o primeiro índice, medido com a antiga busca do Copilot, levou ~25 minutos para 10.000 notas e depois ~1–2 segundos por alteração. Com 20.000 notas, conte ~75 minutos; a partir de 50.000, de 4 a 8 horas ou divida o vault. O Smart Connections dará outros tempos.',
           },
           {
             q: 'Esses plugins sincronizam para o móvel?',
@@ -3754,7 +3754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**غيّر Copilot 4 طريقة الإعداد المحلي.** أضف Ollama في Settings → Copilot → BYOK بالعنوان `http://localhost:11434/v1`. أُلغي فهرس المخزن القديم داخل الملحق، وصار البحث بالمعنى عبر تطبيق Miyo.',
           '**فهرس Smart Connections لا ينتقل مع Obsidian Sync.** يُحفظ في `.smart-env/`، وObsidian Sync يتخطى المجلدات التي تبدأ بنقطة، فيبني كل جهاز فهرسه.',
           '**يغطي Text Generator وLocal GPT العمل على النص.** يشغّل الأول قوالب Markdown، ويعمل الثاني على النص المحدد من قائمة السياق أو لوحة الأوامر.',
-          '**حجم المخزن (مع nomic-embed-text عبر Ollama):** على Mac M3 Pro تستغرق 1,000 ملاحظة نحو دقيقتين، و5,000 نحو 10 دقائق، و10,000 نحو 25 دقيقة، و20,000 نحو 75 دقيقة. تختلف الأزمنة مع النموذج المدمج في Smart Connections.',
+          '**حجم المخزن (nomic-embed-text عبر Ollama، قيس ببحث المخزن القديم في Copilot):** على Mac M3 Pro تستغرق 1,000 ملاحظة نحو دقيقتين، و5,000 نحو 10 دقائق، و10,000 نحو 25 دقيقة، و20,000 نحو 75 دقيقة. تختلف الأزمنة مع Smart Connections.',
           '**النماذج:** Llama 3.2 3B أو Phi-4 Mini للدردشة الخفيفة، ونموذج يدعم الأدوات مثل Qwen3.5 4B لدردشة الوكلاء، وnomic-embed-text (768 بُعدًا) أو bge-m3 (للملاحظات غير الإنجليزية) حين يطلب ملحق نموذج تضمين من Ollama.',
         ],
       },
@@ -3884,7 +3884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ما يفعله:** عرض Connections للملاحظات القريبة دلاليًا، وعرض Lookup للبحث بالمعنى في المخزن.',
           '**التثبيت:** Settings → Community plugins → Browse → "Smart Connections" → Install + Enable. المطور: Brian Petro.',
           '**النموذج:** لا يحتاج النموذج المحلي الافتراضي إلى إعداد. يمكن تغيير نموذج التضمين من إعدادات Smart Environment، واستخدام Ollama كمزود تضمين مدرج كميزة Pro.',
-          '**الفهرسة الأولى:** مع nomic-embed-text عبر Ollama على Mac M3 Pro: 1,000 ملاحظة نحو دقيقتين، و5,000 نحو 10 دقائق، و10,000 نحو 25 دقيقة، و20,000 نحو 75 دقيقة. يعطي النموذج المدمج أزمنة مختلفة. بعدها تُعاد فهرسة التغييرات فقط.',
+          '**الفهرسة الأولى:** قيست ببحث المخزن القديم في Copilot (nomic-embed-text عبر Ollama، على Mac M3 Pro): 1,000 ملاحظة نحو دقيقتين، و5,000 نحو 10 دقائق، و10,000 نحو 25 دقيقة، و20,000 نحو 75 دقيقة. يعطي Smart Connections أزمنة مختلفة. بعدها تُعاد فهرسة التغييرات فقط.',
           '**التخزين:** الفهرس في `.smart-env/` داخل المخزن. لا يزامن Obsidian Sync هذا المجلد المخفي، فيبني كل جهاز فهرسه.',
           '**آخر تحديث:** صدر الإصدار 4.7.2 في 6 أغسطس 2026 واستمر تحديث الشيفرة حتى 30 نوفمبر 2026.',
         ],
@@ -4051,13 +4051,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'حجم المخزن: 1K و5K و10K و20K ملاحظة',
         content:
           '**يزداد زمن الفهرسة مع حجم المخزن، والبطء في الفهرسة الأولى.** قيست الأرقام أدناه على Mac M3 Pro (ذاكرة موحدة 16 GB) مع تضمين `nomic-embed-text` ودردشة Llama 3.2 3B وبحث المخزن الداخلي القديم في Copilot. يعمل Smart Connections 4 وCopilot 4 بشكل مختلف افتراضيًا، فاعتبر الجدول دليلًا على المقياس فقط.',
-        columns: ['حجم المخزن', 'الفهرس الأولي لـ Smart Connections', 'إعادة الفهرسة بالتغيير', 'زمن استجابة الدردشة (Copilot)', 'ملاحظات'],
+        columns: ['حجم المخزن', 'الفهرس الأولي (بحث Copilot القديم)', 'إعادة الفهرسة بالتغيير', 'زمن استجابة الدردشة (Copilot)', 'ملاحظات'],
         rows: [
-          { 'حجم المخزن': '1,000 ملاحظة', 'الفهرس الأولي لـ Smart Connections': '~2 دقيقة', 'إعادة الفهرسة بالتغيير': '<1 ثانية', 'زمن استجابة الدردشة (Copilot)': '~1–2 ثانية للرمز الأول', 'ملاحظات': 'مريح على أي جهاز حديث.' },
-          { 'حجم المخزن': '5,000 ملاحظة', 'الفهرس الأولي لـ Smart Connections': '~10 دقائق', 'إعادة الفهرسة بالتغيير': '<1 ثانية', 'زمن استجابة الدردشة (Copilot)': '~1–2 ثانية للرمز الأول', 'ملاحظات': 'النقطة المثالية لمعظم العمال المعرفيين.' },
-          { 'حجم المخزن': '10,000 ملاحظة', 'الفهرس الأولي لـ Smart Connections': '~25 دقيقة', 'إعادة الفهرسة بالتغيير': '~1–2 ثانية', 'زمن استجابة الدردشة (Copilot)': '~2–3 ثوانٍ للرمز الأول (استرجاع vault QA يُضيف ~500 مللي ثانية)', 'ملاحظات': 'لا يزال قابلاً للاستخدام تماماً؛ فكّر في التقسيم إن لاحظت تباطؤاً.' },
-          { 'حجم المخزن': '20,000 ملاحظة', 'الفهرس الأولي لـ Smart Connections': '~75 دقيقة', 'إعادة الفهرسة بالتغيير': '~2–4 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~3–5 ثوانٍ للرمز الأول', 'ملاحظات': 'خطّط للفهرس الأولي ليلاً. استخدام القرص لـ `.smart-env/` ~800 ميغابايت–1.2 غيغابايت.' },
-          { 'حجم المخزن': '50,000+ ملاحظة', 'الفهرس الأولي لـ Smart Connections': '4–8 ساعات', 'إعادة الفهرسة بالتغيير': '~5–10 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~5–10 ثوانٍ للرمز الأول', 'ملاحظات': 'عند حدود العملي. فكّر في المخازن الفرعية أو ترقّ إلى mxbai-embed-large إن كانت الدقة أهم من السرعة.' },
+          { 'حجم المخزن': '1,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~2 دقيقة', 'إعادة الفهرسة بالتغيير': '<1 ثانية', 'زمن استجابة الدردشة (Copilot)': '~1–2 ثانية للرمز الأول', 'ملاحظات': 'مريح على أي جهاز حديث.' },
+          { 'حجم المخزن': '5,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~10 دقائق', 'إعادة الفهرسة بالتغيير': '<1 ثانية', 'زمن استجابة الدردشة (Copilot)': '~1–2 ثانية للرمز الأول', 'ملاحظات': 'النقطة المثالية لمعظم العمال المعرفيين.' },
+          { 'حجم المخزن': '10,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~25 دقيقة', 'إعادة الفهرسة بالتغيير': '~1–2 ثانية', 'زمن استجابة الدردشة (Copilot)': '~2–3 ثوانٍ للرمز الأول', 'ملاحظات': 'لا يزال قابلاً للاستخدام تماماً؛ فكّر في التقسيم إن لاحظت تباطؤاً.' },
+          { 'حجم المخزن': '20,000 ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '~75 دقيقة', 'إعادة الفهرسة بالتغيير': '~2–4 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~3–5 ثوانٍ للرمز الأول', 'ملاحظات': 'خطّط للفهرس الأولي ليلاً. استخدام القرص للفهرس ~800 ميغابايت–1.2 غيغابايت (بحث Copilot القديم).' },
+          { 'حجم المخزن': '50,000+ ملاحظة', 'الفهرس الأولي (بحث Copilot القديم)': '4–8 ساعات', 'إعادة الفهرسة بالتغيير': '~5–10 ثوانٍ', 'زمن استجابة الدردشة (Copilot)': '~5–10 ثوانٍ للرمز الأول', 'ملاحظات': 'عند حدود العملي. فكّر في المخازن الفرعية أو ترقّ إلى mxbai-embed-large إن كانت الدقة أهم من السرعة.' },
         ],
         callouts: [
           {
@@ -4115,7 +4115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تستطيع الملحقات التعامل مع مخزن من 10,000 ملاحظة؟',
-            a: 'نعم. مع nomic-embed-text عبر Ollama على Mac M3 Pro استغرق الفهرس الأول لـ 10,000 ملاحظة نحو 25 دقيقة ثم نحو 1–2 ثانية لكل تغيير. عند 20,000 ملاحظة خطط لنحو 75 دقيقة، وعند 50,000 فأكثر 4–8 ساعات أو قسّم المخزن. يعطي النموذج المدمج أزمنة مختلفة.',
+            a: 'نعم. مع nomic-embed-text عبر Ollama على Mac M3 Pro استغرق الفهرس الأول، المقيس ببحث المخزن القديم في Copilot، لـ 10,000 ملاحظة نحو 25 دقيقة ثم نحو 1–2 ثانية لكل تغيير. عند 20,000 ملاحظة خطط لنحو 75 دقيقة، وعند 50,000 فأكثر 4–8 ساعات أو قسّم المخزن. يعطي Smart Connections أزمنة مختلفة.',
           },
           {
             q: 'هل تتزامن هذه الملحقات على الجوّال؟',
@@ -4283,7 +4283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Copilot 4에서 로컬 설정 방식이 바뀌었습니다.** Settings → Copilot → BYOK에서 `http://localhost:11434/v1`로 Ollama를 추가합니다. 플러그인 내부 색인은 없어졌고 의미 검색은 Miyo 앱을 사용합니다.',
           '**Smart Connections 색인은 Obsidian Sync로 옮겨지지 않습니다.** `.smart-env/`에 저장되며 Obsidian Sync는 점으로 시작하는 폴더를 건너뛰므로 기기마다 만듭니다.',
           '**텍스트 작업은 Text Generator와 Local GPT가 담당합니다.** Text Generator는 Markdown 템플릿을 실행하고, Local GPT는 우클릭 메뉴나 명령 팔레트로 선택 텍스트를 처리합니다.',
-          '**보관함 규모(Ollama의 nomic-embed-text 기준):** Mac M3 Pro에서 1,000개 약 2분, 5,000개 약 10분, 10,000개 약 25분, 20,000개 약 75분. Smart Connections 내장 모델은 시간이 다릅니다.',
+          '**보관함 규모(Ollama의 nomic-embed-text, 이전 Copilot 보관함 검색으로 측정):** Mac M3 Pro에서 1,000개 약 2분, 5,000개 약 10분, 10,000개 약 25분, 20,000개 약 75분. Smart Connections는 시간이 다릅니다.',
           '**모델:** 가벼운 채팅은 Llama 3.2 3B나 Phi-4 Mini, 에이전트 채팅은 Qwen3.5 4B 같은 도구 지원 모델, Ollama 임베딩을 요구하는 플러그인에는 nomic-embed-text(768차원) 또는 영어 외 노트용 bge-m3.',
         ],
       },
@@ -4413,7 +4413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**기능:** 의미가 가까운 노트를 보여주는 Connections 보기와 의미로 검색하는 Lookup 보기.',
           '**설치:** Settings → Community plugins → Browse → "Smart Connections" → Install + Enable. 제작자 Brian Petro.',
           '**모델:** 기본 로컬 모델은 설정이 필요 없습니다. 임베딩 모델은 Smart Environment 설정에서 바꿀 수 있으며, Ollama를 임베딩 제공자로 쓰는 것은 Pro 기능으로 안내됩니다.',
-          '**첫 색인:** Mac M3 Pro에서 Ollama의 nomic-embed-text 사용 시 1,000개 약 2분, 5,000개 약 10분, 10,000개 약 25분, 20,000개 약 75분. 내장 모델은 시간이 다릅니다. 이후에는 변경분만 다시 색인합니다.',
+          '**첫 색인:** 이전 Copilot 보관함 검색으로 측정(Ollama의 nomic-embed-text, Mac M3 Pro): 1,000개 약 2분, 5,000개 약 10분, 10,000개 약 25분, 20,000개 약 75분. Smart Connections는 시간이 다릅니다. 이후에는 변경분만 다시 색인합니다.',
           '**저장 위치:** 색인은 보관함의 `.smart-env/`에 있습니다. Obsidian Sync는 이 숨김 폴더를 동기화하지 않아 기기마다 만듭니다.',
           '**최근 업데이트:** 4.7.2 버전은 2026년 8월 6일에 나왔고 코드는 2026년 11월 30일까지 갱신되었습니다.',
         ],
@@ -4580,13 +4580,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '보관함 규모: 1K, 5K, 10K, 20K 노트',
         content:
           '**색인 시간은 보관함 크기에 따라 늘며 가장 느린 것은 첫 색인입니다.** 아래 수치는 Mac M3 Pro(16 GB 통합 메모리)에서 `nomic-embed-text` 임베딩과 Llama 3.2 3B 채팅, 이전 Copilot의 내부 보관함 검색으로 측정했습니다. Smart Connections 4와 Copilot 4는 기본 방식이 다르므로 규모 감각용으로 보십시오.',
-        columns: ['보관함 크기', 'Smart Connections 초기 인덱스', '변경당 재인덱싱', '채팅 지연(Copilot)', '참고사항'],
+        columns: ['보관함 크기', '초기 인덱스(이전 Copilot 검색)', '변경당 재인덱싱', '채팅 지연(Copilot)', '참고사항'],
         rows: [
-          { '보관함 크기': '1,000 노트', 'Smart Connections 초기 인덱스': '약 2분', '변경당 재인덱싱': '1초 미만', '채팅 지연(Copilot)': '첫 번째 토큰 약 1~2초', '참고사항': '모든 최신 하드웨어에서 편안함.' },
-          { '보관함 크기': '5,000 노트', 'Smart Connections 초기 인덱스': '약 10분', '변경당 재인덱싱': '1초 미만', '채팅 지연(Copilot)': '첫 번째 토큰 약 1~2초', '참고사항': '대부분의 지식 노동자에게 최적.' },
-          { '보관함 크기': '10,000 노트', 'Smart Connections 초기 인덱스': '약 25분', '변경당 재인덱싱': '약 1~2초', '채팅 지연(Copilot)': '첫 번째 토큰 약 2~3초(보관함 QA 검색이 약 500ms 추가)', '참고사항': '여전히 완전히 사용 가능; 느려짐이 느껴지면 분리 고려.' },
-          { '보관함 크기': '20,000 노트', 'Smart Connections 초기 인덱스': '약 75분', '변경당 재인덱싱': '약 2~4초', '채팅 지연(Copilot)': '첫 번째 토큰 약 3~5초', '참고사항': '초기 인덱스는 밤에 실행하십시오. `.smart-env/` 디스크 사용량 약 800MB~1.2GB.' },
-          { '보관함 크기': '50,000개 이상 노트', 'Smart Connections 초기 인덱스': '4~8시간', '변경당 재인덱싱': '약 5~10초', '채팅 지연(Copilot)': '첫 번째 토큰 약 5~10초', '참고사항': '실용적 한계. 하위 보관함 고려 또는 정확도가 속도보다 중요하면 mxbai-embed-large로 업그레이드.' },
+          { '보관함 크기': '1,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 2분', '변경당 재인덱싱': '1초 미만', '채팅 지연(Copilot)': '첫 번째 토큰 약 1~2초', '참고사항': '모든 최신 하드웨어에서 편안함.' },
+          { '보관함 크기': '5,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 10분', '변경당 재인덱싱': '1초 미만', '채팅 지연(Copilot)': '첫 번째 토큰 약 1~2초', '참고사항': '대부분의 지식 노동자에게 최적.' },
+          { '보관함 크기': '10,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 25분', '변경당 재인덱싱': '약 1~2초', '채팅 지연(Copilot)': '첫 번째 토큰 약 2~3초', '참고사항': '여전히 완전히 사용 가능; 느려짐이 느껴지면 분리 고려.' },
+          { '보관함 크기': '20,000 노트', '초기 인덱스(이전 Copilot 검색)': '약 75분', '변경당 재인덱싱': '약 2~4초', '채팅 지연(Copilot)': '첫 번째 토큰 약 3~5초', '참고사항': '초기 인덱스는 밤에 실행하십시오. 인덱스 디스크 사용량 약 800MB~1.2GB(이전 Copilot 검색).' },
+          { '보관함 크기': '50,000개 이상 노트', '초기 인덱스(이전 Copilot 검색)': '4~8시간', '변경당 재인덱싱': '약 5~10초', '채팅 지연(Copilot)': '첫 번째 토큰 약 5~10초', '참고사항': '실용적 한계. 하위 보관함 고려 또는 정확도가 속도보다 중요하면 mxbai-embed-large로 업그레이드.' },
         ],
         callouts: [
           {
@@ -4644,7 +4644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '플러그인이 10,000개 노트 보관함을 처리할 수 있습니까?',
-            a: '가능합니다. Mac M3 Pro에서 Ollama의 nomic-embed-text를 쓰면 10,000개 노트의 첫 색인이 약 25분, 이후 변경당 약 1~2초였습니다. 20,000개는 약 75분, 50,000개 이상은 4~8시간 또는 분할을 검토하십시오. 내장 모델은 시간이 다릅니다.',
+            a: '가능합니다. Mac M3 Pro에서 Ollama의 nomic-embed-text를 쓰면 이전 Copilot 보관함 검색으로 측정한 10,000개 노트의 첫 색인이 약 25분, 이후 변경당 약 1~2초였습니다. 20,000개는 약 75분, 50,000개 이상은 4~8시간 또는 분할을 검토하십시오. Smart Connections는 시간이 다릅니다.',
           },
           {
             q: '이 플러그인들이 모바일에 동기화됩니까?',

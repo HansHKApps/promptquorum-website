@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "テスト理由",
-      "テスターのGoogle Search Consoleデータで、Draw Thingsは過去28日間のクリック数で4位でした（順位の集計範囲は未記録）。日本語でのクリック数は英語を上回り、3位は韓国語、4位は中国語でした。",
-      "tester-estimate"
-    ],
-    [
       "目的",
       "ノートには明記されていません。ノートから導いた内容：24 GBのMacにDraw Thingsをインストールし、モデルを動かして画像を生成し、実際の作業を1つ試す（PromptQuorumのヒーロー画像）。",
       "assumption"
@@ -152,7 +147,7 @@
       "未テスト。"
     ]
   ],
-  "scores_note": "スコアは、以下の根拠から導いた案です（1 = 不良、5 = 非常に良い）。確定はテスターが行います。",
+  "scores_note": "スコアは暫定で、以下の根拠から導いたものです（1 = 不良、5 = 非常に良い）。",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "テスターのハンズオンノート、2026年10月6日開始（オリジナル文書。元ノートのPDFは追加予定）。",
+    "テスターのハンズオンノート、2026年10月6日開始（オリジナル文書）。",
     "Mac App Storeの掲載情報とdrawthings.ai/pricing。テスターが閲覧し、貼り付けたもの。",
     "ChatGPTによる企業調査。テスターが貼り付けたもの。その中で引用されている情報源：Ars Technica、ToolJunction、Product Hunt、Swift Package Index、Medium。",
     "24 GBのMac向けモデルに関するPerplexityの回答。テスターが貼り付けたもの。"
@@ -1323,8 +1318,8 @@
     "label_intro": "すべての記述にラベルが付いています：",
     "legend_link": "ラベルの意味",
     "disclosure_label": "開示事項。",
-    "raw_notes": "元ノートのPDF：",
-    "to_be_added": "追加予定",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "このテストを形作った6つの場面",
     "see_context": "文脈の中で見る",
     "story_h": "テストの経過",
@@ -1384,7 +1379,7 @@
     "gallery_h": "テストからのその他の画像",
     "legend_h": "ラベルの見方",
     "sources_h": "出典",
-    "footer_line": "テストID {id} · テスト標準 v{version} · 元ノートのPDF：追加予定",
+    "footer_line": "テストID {id} · テスト標準 v{version}",
     "crumb_home": "ホーム",
     "crumb_directory": "ディレクトリ",
     "crumb_test": "{app} ハンズオンテスト",
