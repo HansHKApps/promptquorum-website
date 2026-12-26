@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LobeHub-Rezension (früher LobeChat): Agenten-Workspace mit Desktop-Apps und Self-Hosting',
     seoTitle: 'LobeHub-Rezension (früher LobeChat): Agenten-Workspace',
     intro:
-      '[LobeHub](https://lobehub.com), früher LobeChat, ist ein Open-Source-KI-Workspace, dessen Quellcode unter [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub) liegt. Es begann als selbst gehostete Chat-Oberfläche und beschreibt sich heute als Plattform für die Zusammenarbeit von Agenten: Sie bauen Agenten, fassen sie zu Teams zusammen und lassen sie nach Zeitplan arbeiten. Diese Rezension behandelt den heutigen Funktionsumfang, die Betriebsarten, die Nutzung lokaler Modelle, die Lizenz und die Tarife. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+      '[LobeHub](https://lobehub.com), früher LobeChat, ist ein Open-Source-KI-Workspace, dessen Quellcode unter [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub) liegt. Es begann als selbst gehostete Chat-Oberfläche und beschreibt sich heute als Plattform für die Zusammenarbeit von Agenten: Sie bauen Agenten, fassen sie zu Teams zusammen und lassen sie nach Zeitplan arbeiten. Diese Rezension behandelt den heutigen Funktionsumfang, die Betriebsarten, die Nutzung lokaler Modelle, die Lizenz und die Tarife.',
     metaDescription:
       'Rezension von LobeHub, dem umbenannten LobeChat: Desktop-Apps für macOS, Windows und Linux, Cloud-Dienst, Docker-Hosting, Ollama-Anbindung und Tarife.',
     twitterDescription:
@@ -529,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "Tarif": "Pro", "Preis": "100 $ pro Monat (90 $ bei jährlicher Zahlung)", "Enthalten": "Höherer Tarif mit separatem Wochenlimit für Spitzenmodelle, 20 GB Dateien" },
           { "Tarif": "Max", "Preis": "200 $ pro Monat (180 $ bei jährlicher Zahlung)", "Enthalten": "Größter Einzeltarif, 50 GB Dateien" },
         ],
-        note: "Preise laut lobehub.com/pricing.md, geprüft am 11. Dezember 2026. Zusätzlich berechnet LobeHub 0,01 $ je abgeschlossener Agentenaufgabe und verkauft Zusatzguthaben. Enterprise-Preise auf Anfrage; prüfen Sie vor dem Kauf die Abrechnung in der App. Beim Self-Hosting rechnen die verbundenen Modellanbieter direkt mit Ihnen ab.",
+        note: "Preise laut lobehub.com/pricing.md, geprüft am 11. Dezember 2026. Zusätzlich berechnet LobeHub 0,01 $ je abgeschlossener Agentenaufgabe und verkauft Zusatzguthaben. Enterprise-Preise auf Anfrage; prüfen Sie vor dem Kauf die Abrechnung in der App. Beim Self-Hosting rechnen die verbundenen Modellanbieter direkt mit Ihnen ab. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
       },
       license: {
         id: 'license',
@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de LobeHub (antes LobeChat): espacio de agentes con apps de escritorio y autoalojamiento',
     seoTitle: 'Reseña de LobeHub (antes LobeChat): espacio de agentes',
     intro:
-      '[LobeHub](https://lobehub.com), antes LobeChat, es un espacio de trabajo de IA de código abierto cuyo código fuente está en [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Empezó como una interfaz de chat autoalojada y hoy se describe como una plataforma de colaboración entre agentes: creas agentes, los agrupas en equipos y los dejas trabajar según un horario. Esta reseña cubre lo que hace hoy, dónde se ejecuta, si funcionan los modelos locales, la licencia y los planes. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+      '[LobeHub](https://lobehub.com), antes LobeChat, es un espacio de trabajo de IA de código abierto cuyo código fuente está en [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Empezó como una interfaz de chat autoalojada y hoy se describe como una plataforma de colaboración entre agentes: creas agentes, los agrupas en equipos y los dejas trabajar según un horario. Esta reseña cubre lo que hace hoy, dónde se ejecuta, si funcionan los modelos locales, la licencia y los planes.',
     metaDescription:
       'Reseña de LobeHub, el LobeChat renombrado: apps para macOS, Windows y Linux, servicio en la nube, autoalojamiento con Docker, Ollama y planes de pago.',
     twitterDescription:
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "Plan": "Pro", "Precio": "100 $ al mes (90 $ con pago anual)", "Qué incluye": "Plan superior con un límite semanal aparte para los modelos punteros, 20 GB de archivos" },
           { "Plan": "Max", "Precio": "200 $ al mes (180 $ con pago anual)", "Qué incluye": "El mayor plan individual, 50 GB de archivos" },
         ],
-        note: "Precios de lobehub.com/pricing.md, consultados el 11 de diciembre de 2026. LobeHub cobra además 0,01 $ por cada tarea de agente terminada y vende recargas. Enterprise se contrata por contacto; revisa la facturación en la app antes de comprar. En un servidor propio, los proveedores de modelos que conectes te cobran directamente.",
+        note: "Precios de lobehub.com/pricing.md, consultados el 11 de diciembre de 2026. LobeHub cobra además 0,01 $ por cada tarea de agente terminada y vende recargas. Enterprise se contrata por contacto; revisa la facturación en la app antes de comprar. En un servidor propio, los proveedores de modelos que conectes te cobran directamente. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.",
       },
       license: {
         id: 'license',
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test de LobeHub (ex-LobeChat) : espace d\'agents avec applications de bureau et auto-hébergement',
     seoTitle: 'Test de LobeHub (ex-LobeChat) : espace de travail d\'agents',
     intro:
-      '[LobeHub](https://lobehub.com), anciennement LobeChat, est un espace de travail IA open source dont le code source se trouve sur [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Il a débuté comme interface de chat auto-hébergée et se présente aujourd\'hui comme une plateforme de collaboration entre agents : vous créez des agents, vous les regroupez en équipes et vous les faites travailler selon un calendrier. Ce test couvre ce qu\'il fait aujourd\'hui, où il fonctionne, l\'usage des modèles locaux, la licence et les offres. Prix en dollars US ; les prix en France peuvent varier.',
+      '[LobeHub](https://lobehub.com), anciennement LobeChat, est un espace de travail IA open source dont le code source se trouve sur [github.com/lobehub/lobehub](https://github.com/lobehub/lobehub). Il a débuté comme interface de chat auto-hébergée et se présente aujourd\'hui comme une plateforme de collaboration entre agents : vous créez des agents, vous les regroupez en équipes et vous les faites travailler selon un calendrier. Ce test couvre ce qu\'il fait aujourd\'hui, où il fonctionne, l\'usage des modèles locaux, la licence et les offres.',
     metaDescription:
       'Test de LobeHub, le LobeChat rebaptisé : applications macOS, Windows et Linux, service cloud, auto-hébergement Docker, prise en charge d\'Ollama et offres.',
     twitterDescription:
@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { "Offre": "Pro", "Prix": "100 $ par mois (90 $ en paiement annuel)", "Contenu": "Offre supérieure avec une limite hebdomadaire distincte pour les modèles haut de gamme, 20 Go de fichiers" },
           { "Offre": "Max", "Prix": "200 $ par mois (180 $ en paiement annuel)", "Contenu": "Plus grande offre individuelle, 50 Go de fichiers" },
         ],
-        note: "Prix issus de lobehub.com/pricing.md, vérifiés le 11 décembre 2026. LobeHub facture aussi 0,01 $ par tâche d’agent terminée et vend des recharges. Offre Enterprise sur demande ; vérifiez la facturation dans l’application avant d’acheter. En auto-hébergement, les fournisseurs de modèles connectés vous facturent directement.",
+        note: "Prix issus de lobehub.com/pricing.md, vérifiés le 11 décembre 2026. LobeHub facture aussi 0,01 $ par tâche d’agent terminée et vend des recharges. Offre Enterprise sur demande ; vérifiez la facturation dans l’application avant d’acheter. En auto-hébergement, les fournisseurs de modèles connectés vous facturent directement. Prix en dollars US ; les prix en France peuvent varier.",
       },
       license: {
         id: 'license',

@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Comment LM Studio, Jan et GPT4All se comparent en 2026 ?',
-        content: 'Comparaison des fonctionnalités de LM Studio, Jan et GPT4All.',
+        content: 'Comparaison des fonctionnalités de LM Studio, Jan et GPT4All. Prix en dollars US ; les prix en France peuvent varier.',
         rows: [
           { 'Critère': 'Idéal pour', 'LM Studio': 'Power users', 'Jan': 'Vie privée', 'GPT4All': 'Débutants' },
           { 'Critère': 'Chat avec fichiers locaux', 'LM Studio': 'Oui (joindre au chat)', 'Jan': 'Oui (joindre au chat)', 'GPT4All': 'Oui (LocalDocs)' },
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Como o LM Studio, o Jan e o GPT4All se comparam em 2026?',
-        content: 'Comparação de recursos do LM Studio, Jan e GPT4All.',
+        content: 'Comparação de recursos do LM Studio, Jan e GPT4All. Preços em dólares; os preços no Brasil podem variar.',
         rows: [
           { 'Criterion': 'Ideal para', 'LM Studio': 'Usuários avançados', 'Jan': 'Usuários de privacidade', 'GPT4All': 'Iniciantes' },
           { 'Criterion': 'Chat com arquivos locais', 'LM Studio': 'Sim (anexar no chat)', 'Jan': 'Sim (anexar no chat)', 'GPT4All': 'Sim (LocalDocs)' },

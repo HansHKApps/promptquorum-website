@@ -12,7 +12,7 @@
       "newName": "Grok Build",
       "hard": [
         {
-          "re": "Cursor[- ]?Pro(?!-vs)|Cursor'?s? Pro (tier|plan)",
+          "re": "Cursor[- ]?Pro(?![\\w-])|Cursor'?s? Pro (tier|plan)",
           "why": "Cursor Pro tier is not on grok.com/pricing; Plus/Premium are the plans"
         },
         {
@@ -110,7 +110,7 @@
       "newName": "Cody (end of life 2027-01-31)",
       "hard": [
         {
-          "re": "\\$59/|59 \\$/|59 US\\$|US\\$ ?59(?![\\d.,])",
+          "re": "\\$59/|59 \\$/|59 US\\$|US\\$ ?59(?!\\d|[.,]\\d)",
           "why": "Cody per-user price not on sourcegraph.com/pricing (Enterprise only, from $16K/year)"
         }
       ],

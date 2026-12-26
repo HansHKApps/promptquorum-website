@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '初心者向けローカルAIアプリ6つ：ターミナルなし、すぐに使える',
     seoTitle: 'ターミナル不要でローカルAIを始める方法（2026年版）：初心者が実際に10分で使えた6アプリ完全レビュー',
-    intro: 'Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも10分以内に導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。GPT4Allは4クリックで会話でき、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM Desktopは文書チャット、LM StudioはApple Silicon搭載MacでのMLXモデルに対応します。価格は米ドル表記です。価格は地域や販売店により異なります。',
+    intro: 'Jan、GPT4All、Atomic Chat、Msty、AnythingLLM Desktop、LM Studioは、技術に詳しくない人でも10分以内に導入して会話できる6つのローカルAIアプリです。ターミナル、Python、Dockerは不要です。GPT4Allは4クリックで会話でき、Janは解析データの収集前に確認し、Atomic Chatはスマホ本体でモデルを動かすiPhone・Android版を備え、Mstyは分割画面、AnythingLLM Desktopは文書チャット、LM StudioはApple Silicon搭載MacでのMLXモデルに対応します。',
     metaDescription: 'ターミナルコマンドなし、Pythonなし、Dockerなし。初心者が10分以内で導入できるローカルAIアプリを6つ厳選。実際の非技術ユーザーで動作検証。Windows・Mac・Linux対応。',
     twitterDescription: 'ターミナルを開かずに動作するローカルAIアプリ6つ。初心者ペルソナ別に分類。2026年5月にテスト済み。',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       greencube: {
         id: 'greencube',
         title: 'Windows向けの有料の選択肢：GreenCube',
-        content: '**GreenCubeは有料のWindowsアプリで、開発元によるとPCに合ったモデルを選び、自動でセットアップします。** 価格は買い切りで19.99ユーロ（19.99米ドル）、Windows 10または11とRAM 8GB以上が必要で、モデルのダウンロードには最初に一度サインインします。最新版は0.1.54（2026年12月11日）です。PromptQuorumはインストールもテストもしていません。',
+        content: '**GreenCubeは有料のWindowsアプリで、開発元によるとPCに合ったモデルを選び、自動でセットアップします。** 価格は買い切りで19.99ユーロ（19.99米ドル）、Windows 10または11とRAM 8GB以上が必要で、モデルのダウンロードには最初に一度サインインします。最新版は0.1.54（2026年12月11日）です。PromptQuorumはインストールもテストもしていません。価格は米ドル表記です。価格は地域や販売店により異なります。',
         items: [
           '**できること：** 開発元によると、チャット、コード、画像生成（RAM 12GB以上）、ファイルの読み取りができます。初回ダウンロード後は、オンライン機能を使わない限りオフラインで動作します。',
           '**手元のモデルも利用可能：** バージョン0.1.54から、自分の.ggufファイルや、LM Studio、Ollama、Jan、GPT4Allでダウンロードしたモデルを使えます（[開発元の変更履歴](https://blog.greencube.app/blog/changelog/0-1-54)）。',
@@ -3494,7 +3494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     slug: 'local-ai-app-non-technical-users',
     title: '비전문가를 위한 로컬 AI: 터미널 없이 바로 작동하는 앱 6가지',
     seoTitle: '터미널 없이 작동하는 로컬 AI 앱 6가지 (2026)',
-    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 10분 안에 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. GPT4All은 4번 클릭으로 대화를 시작하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·Android 앱을 제공합니다. Msty는 분할 화면, AnythingLLM Desktop은 문서 채팅, LM Studio는 Apple Silicon Mac의 MLX 모델을 지원합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+    intro: 'Jan, GPT4All, Atomic Chat, Msty, AnythingLLM Desktop, LM Studio는 비전문가도 10분 안에 설치해 대화할 수 있는 로컬 AI 앱 여섯 가지입니다. 터미널, Python, Docker가 필요 없습니다. GPT4All은 4번 클릭으로 대화를 시작하고, Jan은 분석 데이터를 수집하기 전에 동의를 구하며, Atomic Chat은 휴대폰에서 직접 모델을 실행하는 iPhone·Android 앱을 제공합니다. Msty는 분할 화면, AnythingLLM Desktop은 문서 채팅, LM Studio는 Apple Silicon Mac의 MLX 모델을 지원합니다.',
     metaDescription: '터미널 없음, Python 없음, Docker 없음: 비전문가도 10분 안에 설치할 수 있는 로컬 AI 앱 6가지. 2026년 실제 초보자와 함께 테스트 완료.',
     twitterDescription: '터미널을 한 번도 열지 않고 작동하는 로컬 AI 앱 6가지 — 초보자 프로필별 순위. 2026년 5월 테스트 완료.',
     current_models_mentioned: ['Llama 3.2 3B', 'Phi-4 Mini', 'Gemma 4 E2B', 'Qwen3 4B'],
@@ -3729,7 +3729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       greencube: {
         id: 'greencube',
         title: 'Windows용 유료 선택지: GreenCube',
-        content: '**GreenCube는 유료 Windows 앱으로, 개발사에 따르면 PC에 맞는 모델을 고르고 스스로 설정합니다.** 가격은 한 번만 내는 19.99유로(19.99달러)이며, Windows 10 또는 11과 8GB 이상의 RAM이 필요하고, 모델을 내려받으려면 한 번 로그인해야 합니다. 최신 버전은 0.1.54(2026년 12월 11일)입니다. PromptQuorum은 설치하거나 테스트하지 않았습니다.',
+        content: '**GreenCube는 유료 Windows 앱으로, 개발사에 따르면 PC에 맞는 모델을 고르고 스스로 설정합니다.** 가격은 한 번만 내는 19.99유로(19.99달러)이며, Windows 10 또는 11과 8GB 이상의 RAM이 필요하고, 모델을 내려받으려면 한 번 로그인해야 합니다. 최신 버전은 0.1.54(2026년 12월 11일)입니다. PromptQuorum은 설치하거나 테스트하지 않았습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         items: [
           '**기능:** 개발사에 따르면 채팅, 코딩, 이미지 생성(RAM 12GB 이상), 파일 읽기를 지원합니다. 첫 다운로드 후에는 온라인 기능을 쓰지 않는 한 오프라인으로 동작합니다.',
           '**이미 가진 모델 사용:** 0.1.54 버전부터 직접 가진 .gguf 파일이나 LM Studio, Ollama, Jan, GPT4All로 내려받은 모델을 쓸 수 있습니다([개발사 변경 기록](https://blog.greencube.app/blog/changelog/0-1-54)).',

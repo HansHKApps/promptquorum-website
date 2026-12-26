@@ -1915,7 +1915,7 @@ schema: {
       theme: 'Hardware Setups',
       title: 'Mejores mini PCs para LLMs locales 2026: Mac Mini M6, M5 Pro y Framework Desktop comparados',
       seoTitle: 'Mejores mini PC para LLM locales 2026: Mac mini y más',
-      intro: '**Qué modelos locales puede ejecutar un mini PC lo decide sobre todo la memoria, más que el tamaño de la caja.** En la gama Mac mini que Apple anunció el 25 de agosto de 2026, el M6 parte de $899 y se queda en 32 GB, mientras que el M5 Pro parte de $1,699 con 24 GB y llega a 64 GB. Con 64 GB, el M5 Pro parte de $2,699 (precios de EE. UU.), y esa es la memoria que conviene prever para un modelo de 70B en Q4. El Framework Desktop de 128 GB en kit DIY (sin SSD ni sistema operativo) figuraba a $3,449 y sin stock el 22 de octubre de 2026, frente a $1,999 en junio ([ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/)). Para modelos de unos 7B a 13B, la otra vía es un PC pequeño con una tarjeta gráfica de escritorio; su precio depende de los componentes, así que no citamos ninguno. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+      intro: '**Qué modelos locales puede ejecutar un mini PC lo decide sobre todo la memoria, más que el tamaño de la caja.** En la gama Mac mini que Apple anunció el 25 de agosto de 2026, el M6 parte de $899 y se queda en 32 GB, mientras que el M5 Pro parte de $1,699 con 24 GB y llega a 64 GB. Con 64 GB, el M5 Pro parte de $2,699 (precios de EE. UU.), y esa es la memoria que conviene prever para un modelo de 70B en Q4. El Framework Desktop de 128 GB en kit DIY (sin SSD ni sistema operativo) figuraba a $3,449 y sin stock el 22 de octubre de 2026, frente a $1,999 en junio ([ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/)). Para modelos de unos 7B a 13B, la otra vía es un PC pequeño con una tarjeta gráfica de escritorio; su precio depende de los componentes, así que no citamos ninguno.',
       metaDescription: 'Mac mini M6 llega a 32 GB; el M5 Pro de 64 GB parte de $2,699. Framework 128 GB: $3,449 en kit DIY, con unos 4–6 tok/s citados para 70B en Q4.',
       heroImage: '/images/best-mini-pcs-local-llm-platform-value-hero-es.webp',
       publishDate: '2026-04-05',
@@ -1971,7 +1971,7 @@ schema: {
         'mac-mini': {
           id: 'mac-mini',
           title: 'Mac Mini: opciones M6, M5 Pro y generación anterior',
-          content: '**Apple anunció un nuevo Mac mini el 25 de agosto de 2026: M6 desde $899 (16 GB de base, hasta 32 GB) y M5 Pro desde $1,699 (24 GB de base, hasta 64 GB), disponibles desde el 22 de septiembre** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). El M4 y el M4 Pro son la generación anterior. Apple afirma que el M6 ofrece hasta un 40% más de rendimiento de CPU y hasta 4 veces más rendimiento de IA que el Mac mini M4; son cifras de la propia Apple.',
+          content: '**Apple anunció un nuevo Mac mini el 25 de agosto de 2026: M6 desde $899 (16 GB de base, hasta 32 GB) y M5 Pro desde $1,699 (24 GB de base, hasta 64 GB), disponibles desde el 22 de septiembre** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). El M4 y el M4 Pro son la generación anterior. Apple afirma que el M6 ofrece hasta un 40% más de rendimiento de CPU y hasta 4 veces más rendimiento de IA que el Mac mini M4; son cifras de la propia Apple. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           columns: ['Configuración Mac mini', 'Tope de memoria', '7B Q4 tok/s', '70B Q4 tok/s', 'Precio'],
           rows: [
             { 'Configuración Mac mini': 'M4 (16 GB), gen. anterior', 'Tope de memoria': '16 GB', '7B Q4 tok/s': '~18–22 (estimación)', '70B Q4 tok/s': 'No cabe', 'Precio': '$599 de salida' },
@@ -2660,7 +2660,7 @@ schema: {
       theme: 'Hardware Setups',
       title: 'Melhores mini PCs para LLMs locais 2026: Mac Mini M6, M5 Pro e Framework Desktop comparados',
       seoTitle: 'Melhores mini PCs para LLMs locais 2026: Mac mini',
-      intro: '**O que define quais modelos locais um mini PC consegue rodar é principalmente a memória, mais do que o tamanho do gabinete.** Na linha Mac mini anunciada pela Apple em 25 de agosto de 2026, o M6 parte de US$ 899 e para em 32 GB, enquanto o M5 Pro parte de US$ 1.699 com 24 GB e chega a 64 GB. Com 64 GB, o M5 Pro parte de US$ 2.699 (preços dos EUA; os preços no Brasil podem ser bem diferentes), e essa é a memória a prever para um modelo de 70B em Q4. O Framework Desktop de 128 GB em kit DIY (sem SSD e sem sistema operacional) estava listado por US$ 3.449 e fora de estoque em 22 de outubro de 2026, contra US$ 1.999 em junho ([ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/)). Para modelos de cerca de 7B a 13B, o outro caminho é um PC pequeno com placa de vídeo de desktop; o preço depende das peças, por isso não citamos nenhum. Preços em dólares; os preços no Brasil podem variar.',
+      intro: '**O que define quais modelos locais um mini PC consegue rodar é principalmente a memória, mais do que o tamanho do gabinete.** Na linha Mac mini anunciada pela Apple em 25 de agosto de 2026, o M6 parte de US$ 899 e para em 32 GB, enquanto o M5 Pro parte de US$ 1.699 com 24 GB e chega a 64 GB. Com 64 GB, o M5 Pro parte de US$ 2.699 (preços dos EUA; os preços no Brasil podem ser bem diferentes), e essa é a memória a prever para um modelo de 70B em Q4. O Framework Desktop de 128 GB em kit DIY (sem SSD e sem sistema operacional) estava listado por US$ 3.449 e fora de estoque em 22 de outubro de 2026, contra US$ 1.999 em junho ([ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/)). Para modelos de cerca de 7B a 13B, o outro caminho é um PC pequeno com placa de vídeo de desktop; o preço depende das peças, por isso não citamos nenhum.',
       metaDescription: 'Mac mini M6 vai até 32 GB; o M5 Pro de 64 GB parte de US$ 2.699. Framework 128 GB: US$ 3.449 em kit DIY, com cerca de 4–6 tok/s citados em 70B Q4.',
       heroImage: '/images/best-mini-pcs-local-llm-platform-value-hero-pt.webp',
       publishDate: '2026-04-05',
@@ -2716,7 +2716,7 @@ schema: {
         'mac-mini': {
           id: 'mac-mini',
           title: 'Mac Mini: opções M6, M5 Pro e geração anterior',
-          content: '**A Apple anunciou um novo Mac mini em 25 de agosto de 2026: M6 a partir de US$ 899 (16 GB de base, até 32 GB) e M5 Pro a partir de US$ 1.699 (24 GB de base, até 64 GB), disponíveis a partir de 22 de setembro** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). O M4 e o M4 Pro são a geração anterior. A Apple afirma que o M6 tem desempenho de CPU até 40% maior e desempenho de IA até 4 vezes maior que o Mac mini M4; são números da própria Apple.',
+          content: '**A Apple anunciou um novo Mac mini em 25 de agosto de 2026: M6 a partir de US$ 899 (16 GB de base, até 32 GB) e M5 Pro a partir de US$ 1.699 (24 GB de base, até 64 GB), disponíveis a partir de 22 de setembro** ([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). O M4 e o M4 Pro são a geração anterior. A Apple afirma que o M6 tem desempenho de CPU até 40% maior e desempenho de IA até 4 vezes maior que o Mac mini M4; são números da própria Apple. Preços em dólares; os preços no Brasil podem variar.',
           columns: ['Configuração Mac mini', 'Teto de memória', '7B Q4 tok/s', '70B Q4 tok/s', 'Preço'],
           rows: [
             { 'Configuração Mac mini': 'M4 (16 GB), geração anterior', 'Teto de memória': '16 GB', '7B Q4 tok/s': '~18–22 (estimativa)', '70B Q4 tok/s': 'Não cabe', 'Preço': 'US$ 599 no lançamento' },
@@ -3000,7 +3000,7 @@ schema: {
   theme: '하드웨어 설정',
   title: '로컬 LLM 미니 PC 추천 2026: 맥미니 M6, M5 Pro, Framework Desktop 비교',
   seoTitle: '로컬 LLM용 미니 PC 추천 2026: 맥미니 M6·M5 Pro',
-  intro: '**미니 PC에서 어떤 로컬 모델을 구동할 수 있는지는 케이스 크기보다 주로 메모리가 결정합니다.** Apple이 2026년 8월 25일에 발표한 Mac mini 제품군에서 M6는 $899부터 시작해 최대 32GB이고, M5 Pro는 24GB $1,699부터 최대 64GB까지입니다. 64GB M5 Pro는 $2,699부터이며(미국 가격), 70B 모델을 Q4로 구동하려면 이 정도 메모리를 계획하셔야 합니다. 128GB Framework Desktop DIY(SSD·OS 미포함)는 2026년 10월 22일 기준 $3,449에 표시되었고 품절이었으며, 6월에는 $1,999였습니다([ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/)). 약 7B–13B 모델이라면 데스크톱 그래픽 카드를 넣은 소형 PC도 방법입니다. 가격은 부품 구성에 따라 달라지므로 이 페이지에서는 제시하지 않습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+  intro: '**미니 PC에서 어떤 로컬 모델을 구동할 수 있는지는 케이스 크기보다 주로 메모리가 결정합니다.** Apple이 2026년 8월 25일에 발표한 Mac mini 제품군에서 M6는 $899부터 시작해 최대 32GB이고, M5 Pro는 24GB $1,699부터 최대 64GB까지입니다. 64GB M5 Pro는 $2,699부터이며(미국 가격), 70B 모델을 Q4로 구동하려면 이 정도 메모리를 계획하셔야 합니다. 128GB Framework Desktop DIY(SSD·OS 미포함)는 2026년 10월 22일 기준 $3,449에 표시되었고 품절이었으며, 6월에는 $1,999였습니다([ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-395-mini-pc-comparison/)). 약 7B–13B 모델이라면 데스크톱 그래픽 카드를 넣은 소형 PC도 방법입니다. 가격은 부품 구성에 따라 달라지므로 이 페이지에서는 제시하지 않습니다.',
   metaDescription: 'Mac mini M6는 최대 32GB, M5 Pro 64GB는 $2,699부터입니다. Framework 128GB DIY는 $3,449 표시, 70B Q4는 약 4–6 tok/s로 인용됩니다.',
   heroImage: '/images/best-mini-pcs-local-llm-platform-value-hero-ko.webp',
   publishDate: '2026-04-05',
@@ -3056,7 +3056,7 @@ schema: {
     'mac-mini': {
       id: 'mac-mini',
       title: 'Mac Mini: M6, M5 Pro, 이전 세대 옵션',
-      content: '**Apple은 2026년 8월 25일 새 Mac mini를 발표했습니다. M6는 $899부터(기본 16GB, 최대 32GB), M5 Pro는 $1,699부터(기본 24GB, 최대 64GB)이며, 9월 22일부터 판매한다고 발표했습니다**([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). M4와 M4 Pro는 이전 세대입니다. Apple은 M6가 M4 Mac mini보다 CPU 성능이 최대 40%, AI 성능이 최대 4배 빠르다고 밝혔습니다. 이는 Apple 자체 수치입니다.',
+      content: '**Apple은 2026년 8월 25일 새 Mac mini를 발표했습니다. M6는 $899부터(기본 16GB, 최대 32GB), M5 Pro는 $1,699부터(기본 24GB, 최대 64GB)이며, 9월 22일부터 판매한다고 발표했습니다**([Apple Newsroom](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)). M4와 M4 Pro는 이전 세대입니다. Apple은 M6가 M4 Mac mini보다 CPU 성능이 최대 40%, AI 성능이 최대 4배 빠르다고 밝혔습니다. 이는 Apple 자체 수치입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       columns: ['Mac mini 구성', '메모리 상한', '7B Q4 tok/s', '70B Q4 tok/s', '미국 가격'],
       rows: [
         { 'Mac mini 구성': 'M4(16GB), 이전 세대', '메모리 상한': '16GB', '7B Q4 tok/s': '약 18–22(추정)', '70B Q4 tok/s': '구동 불가', '미국 가격': '출시가 $599' },

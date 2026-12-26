@@ -920,7 +920,7 @@ generate(model, tokenizer, prompt=prompt, max_tokens=200, verbose=True)`,
       ultraProjections: {
         id: 'ultra-projections',
         title: 'M5 Ultra: preço e velocidade estimada',
-        content: 'O Mac Studio M5 Ultra começa em US$ 5.499 com 96 GB (preço dos EUA), disponível a partir de 22 de setembro de 2026. O MacRumors informou em 28 de outubro de 2026 que a configuração de 512 GB podia ser encomendada a partir de US$ 22.299 ([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). As velocidades abaixo são estimativas calculadas pelo mesmo método, não medições. Preços em dólares; os preços no Brasil podem variar.',
+        content: 'O Mac Studio M5 Ultra começa em US$ 5.499 com 96 GB (preço dos EUA), disponível a partir de 22 de setembro de 2026. O MacRumors informou em 28 de outubro de 2026 que a configuração de 512 GB podia ser encomendada a partir de US$ 22.299 ([MacRumors](https://www.macrumors.com/2026/10/28/mac-studio-m5-ultra-512gb-ram/)). As velocidades abaixo são estimativas calculadas pelo mesmo método, não medições.',
         columns: ['Especificação', 'M5 Ultra'],
         rows: [
           { 'Especificação': 'Memória unificada máx.', 'M5 Ultra': '512 GB' },

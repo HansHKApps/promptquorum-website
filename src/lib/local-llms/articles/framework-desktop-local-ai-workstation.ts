@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Framework Desktop für lokale KI: Spezifikationen, Preis und Fazit',
     seoTitle: 'Framework Desktop für lokale KI: Specs, Preis und Fazit',
     intro:
-      'Der Framework Desktop ist ein Mini-ITX-PC mit 4,5 Litern Volumen von Framework Computer, der mit bis zu 192 GB aufgelötetem LPDDR5X-Speicher kommt, den sich CPU und GPU teilen. Das Modell mit 192 GB nutzt den Ryzen AI Max+ PRO 495 und kostet ab 6.799 $ als DIY Edition; das Modell mit 128 GB und Ryzen AI Max+ 395 kostet 3.449 $. Diese Seite ist eine Zusammenfassung aus Spezifikationen und Belegen: PromptQuorum hat das Gerät nicht getestet, und in den von uns gefundenen Quellen war kein unabhängiger Benchmark des Modells mit 192 GB erschienen. Framework hat eigene Geschwindigkeitswerte veröffentlicht, die unten zusammengefasst sind. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+      'Der Framework Desktop ist ein Mini-ITX-PC mit 4,5 Litern Volumen von Framework Computer, der mit bis zu 192 GB aufgelötetem LPDDR5X-Speicher kommt, den sich CPU und GPU teilen. Das Modell mit 192 GB nutzt den Ryzen AI Max+ PRO 495 und kostet ab 6.799 $ als DIY Edition; das Modell mit 128 GB und Ryzen AI Max+ 395 kostet 3.449 $. Diese Seite ist eine Zusammenfassung aus Spezifikationen und Belegen: PromptQuorum hat das Gerät nicht getestet, und in den von uns gefundenen Quellen war kein unabhängiger Benchmark des Modells mit 192 GB erschienen. Framework hat eigene Geschwindigkeitswerte veröffentlicht, die unten zusammengefasst sind.',
     metaDescription:
       'Framework Desktop für lokale KI: 192 GB mit Ryzen AI Max+ PRO 495 ab 6.799 $, Modell mit 128 GB 3.449 $. Specs, belegte Preise und Berichte.',
     twitterDescription:
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Konfiguration': '192 GB PRO 495, nur Mainboard', 'US-Preis (gesehen)': '6.469 $', 'Quelle und Datum': 'Mainboard-Seite von Framework, 2026-10-31, geschätzte Summe ohne Steuern', 'Status': 'Limited Batch 3 (Dezember); EU-Seite zeigt alle Chargen als ausverkauft' },
           { 'Konfiguration': '128 GB Ryzen AI Max+ 395', 'US-Preis (gesehen)': '3.449 $', 'Quelle und Datum': 'Phoronix 2026-09-30', 'Status': 'Aktuelles Modell' },
         ],
-        note: 'Frameworks Ankündigung beschrieb eine erste Charge und nannte Preis und Zeitpunkt weiterer Chargen abhängig von Speicherkosten und -versorgung; inzwischen sind weitere Chargen hinzugekommen. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Chargen 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als ausverkauft. Eine vollständig erstattbare Anzahlung reserviert ein Gerät (US-Mainboard-Seite: 100 $), und eine 30-tägige Rückgabegarantie ist aufgeführt. Den aktuellen Konfigurator finden Sie beim [Framework Desktop](https://frame.work/desktop).',
+        note: 'Frameworks Ankündigung beschrieb eine erste Charge und nannte Preis und Zeitpunkt weiterer Chargen abhängig von Speicherkosten und -versorgung; inzwischen sind weitere Chargen hinzugekommen. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Chargen 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als ausverkauft. Eine vollständig erstattbare Anzahlung reserviert ein Gerät (US-Mainboard-Seite: 100 $), und eine 30-tägige Rückgabegarantie ist aufgeführt. Den aktuellen Konfigurator finden Sie beim [Framework Desktop](https://frame.work/desktop). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       evidence: {
         id: 'evidence',
@@ -484,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Framework Desktop pour l'IA locale : caractéristiques, prix et verdict",
     seoTitle: "Framework Desktop pour l'IA locale : specs, prix, verdict",
     intro:
-      "Le Framework Desktop est un PC Mini-ITX de 4.5 litres de Framework Computer, proposé avec jusqu'à 192 Go de mémoire LPDDR5X soudée partagée entre le CPU et le GPU. Le modèle de 192 Go utilise le Ryzen AI Max+ PRO 495 et coûte à partir de $6,799 en édition DIY ; le modèle de 128 Go avec Ryzen AI Max+ 395 coûte $3,449. Cette page est une synthèse de caractéristiques et de preuves : PromptQuorum n'a pas testé la machine, et aucun benchmark indépendant du modèle de 192 Go n'était paru dans les sources que nous avons trouvées. Framework a publié ses propres mesures de vitesse, résumées ci-dessous. Prix en dollars US ; les prix en France peuvent varier.",
+      "Le Framework Desktop est un PC Mini-ITX de 4.5 litres de Framework Computer, proposé avec jusqu'à 192 Go de mémoire LPDDR5X soudée partagée entre le CPU et le GPU. Le modèle de 192 Go utilise le Ryzen AI Max+ PRO 495 et coûte à partir de $6,799 en édition DIY ; le modèle de 128 Go avec Ryzen AI Max+ 395 coûte $3,449. Cette page est une synthèse de caractéristiques et de preuves : PromptQuorum n'a pas testé la machine, et aucun benchmark indépendant du modèle de 192 Go n'était paru dans les sources que nous avons trouvées. Framework a publié ses propres mesures de vitesse, résumées ci-dessous.",
     metaDescription:
       "Framework Desktop pour l'IA locale : 192 Go Ryzen AI Max+ PRO 495 dès $6,799, modèle 128 Go à $3,449. Specs, prix sourcés, ce que montrent les rapports.",
     twitterDescription:
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '192 Go PRO 495, carte mère seule', 'Prix US relevé': '$6,469', 'Source et date': 'Page carte mère de Framework, 2026-10-31, total estimé hors taxes', 'Statut': 'Lot limité 3 (décembre) ; la page UE indique tous les lots épuisés' },
           { 'Configuration': '128 Go Ryzen AI Max+ 395', 'Prix US relevé': '$3,449', 'Source et date': 'Phoronix 2026-09-30', 'Statut': 'Modèle actuel' },
         ],
-        note: 'L\'annonce de Framework décrivait un premier lot et précisait que le prix et le calendrier des lots suivants dépendent du coût et de l\'approvisionnement en mémoire ; d\'autres lots ont depuis été ajoutés. Les pages européennes de la boutique indiquent au 2026-12-12 les lots 1 et 2 comme expédiés et le lot 3, annoncé pour décembre, comme épuisé. Un acompte entièrement remboursable réserve une unité (page carte mère US : 100 $), et une garantie de retour de 30 jours est indiquée. Voir le configurateur sur [Framework Desktop](https://frame.work/desktop).',
+        note: 'L\'annonce de Framework décrivait un premier lot et précisait que le prix et le calendrier des lots suivants dépendent du coût et de l\'approvisionnement en mémoire ; d\'autres lots ont depuis été ajoutés. Les pages européennes de la boutique indiquent au 2026-12-12 les lots 1 et 2 comme expédiés et le lot 3, annoncé pour décembre, comme épuisé. Un acompte entièrement remboursable réserve une unité (page carte mère US : 100 $), et une garantie de retour de 30 jours est indiquée. Voir le configurateur sur [Framework Desktop](https://frame.work/desktop). Prix en dollars US ; les prix en France peuvent varier.',
       },
       evidence: {
         id: 'evidence',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ローカルAI向けFramework Desktop: 仕様・価格・評価',
     seoTitle: 'Framework Desktop ローカルAI：仕様と価格',
     intro:
-      'Framework Desktopは、Framework Computerが提供する容量4.5リットルのMini-ITX PCで、CPUとGPUが共有する最大192GBのLPDDR5Xメモリをはんだ付けで搭載します。192GB版はRyzen AI Max+ PRO 495を使い、DIY Editionは$6,799から。128GBのRyzen AI Max+ 395版は$3,449です。このページは仕様と根拠をまとめたもので、PromptQuorumはこのマシンをテストしておらず、確認できた情報源には192GB版の独立したベンチマークもありませんでした。Framework自身が公表した速度の数値は、下にまとめています。価格は米ドル表記です。価格は地域や販売店により異なります。',
+      'Framework Desktopは、Framework Computerが提供する容量4.5リットルのMini-ITX PCで、CPUとGPUが共有する最大192GBのLPDDR5Xメモリをはんだ付けで搭載します。192GB版はRyzen AI Max+ PRO 495を使い、DIY Editionは$6,799から。128GBのRyzen AI Max+ 395版は$3,449です。このページは仕様と根拠をまとめたもので、PromptQuorumはこのマシンをテストしておらず、確認できた情報源には192GB版の独立したベンチマークもありませんでした。Framework自身が公表した速度の数値は、下にまとめています。',
     metaDescription:
       'ローカルAI向けFramework Desktop。192GB版（PRO 495）は$6,799から、128GB版は$3,449。仕様、出典付き価格、報道の内容、見送るべき人を整理。',
     twitterDescription:
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成': '192GB PRO 495、マザーボードのみ', '米国価格': '$6,469', '情報源と日付': 'Frameworkのメインボードページ、2026-10-31、税抜きの見積合計', '状況': '限定バッチ3（12月）；EUページは全バッチ完売と表示' },
           { '構成': '128GB Ryzen AI Max+ 395', '米国価格': '$3,449', '情報源と日付': 'Phoronix 2026-09-30', '状況': '現行モデル' },
         ],
-        note: 'Frameworkの発表は最初の1バッチについてのもので、以降のバッチの価格と時期はメモリのコストと供給次第としています。その後、追加のバッチが加わりました。2026-12-12時点の欧州ストアでは、バッチ1と2は出荷済み、12月予定のバッチ3は完売と表示されています。全額返金可能な予約金で確保でき（米国のメインボードページでは$100）、30日間の返品保証があります。最新の構成は[Framework Desktop](https://frame.work/desktop)を参照してください。',
+        note: 'Frameworkの発表は最初の1バッチについてのもので、以降のバッチの価格と時期はメモリのコストと供給次第としています。その後、追加のバッチが加わりました。2026-12-12時点の欧州ストアでは、バッチ1と2は出荷済み、12月予定のバッチ3は完売と表示されています。全額返金可能な予約金で確保でき（米国のメインボードページでは$100）、30日間の返品保証があります。最新の構成は[Framework Desktop](https://frame.work/desktop)を参照してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       evidence: {
         id: 'evidence',
@@ -1177,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Framework Desktop para IA local: especificaciones, precio y veredicto',
     seoTitle: 'Framework Desktop para IA local: specs, precio y veredicto',
     intro:
-      'El Framework Desktop es un PC Mini-ITX de 4.5 litros de Framework Computer que llega con hasta 192 GB de memoria LPDDR5X soldada compartida entre CPU y GPU. El modelo de 192 GB usa el Ryzen AI Max+ PRO 495 y cuesta desde $6,799 como DIY Edition; el modelo de 128 GB con Ryzen AI Max+ 395 cuesta $3,449. Esta página es un resumen de especificaciones y evidencias: PromptQuorum no ha probado la máquina y en las fuentes que encontramos no había aparecido ningún benchmark independiente del modelo de 192 GB. Framework ha publicado sus propias cifras de velocidad, resumidas más abajo. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+      'El Framework Desktop es un PC Mini-ITX de 4.5 litros de Framework Computer que llega con hasta 192 GB de memoria LPDDR5X soldada compartida entre CPU y GPU. El modelo de 192 GB usa el Ryzen AI Max+ PRO 495 y cuesta desde $6,799 como DIY Edition; el modelo de 128 GB con Ryzen AI Max+ 395 cuesta $3,449. Esta página es un resumen de especificaciones y evidencias: PromptQuorum no ha probado la máquina y en las fuentes que encontramos no había aparecido ningún benchmark independiente del modelo de 192 GB. Framework ha publicado sus propias cifras de velocidad, resumidas más abajo.',
     metaDescription:
       'Framework Desktop para IA local: 192 GB con PRO 495 desde $6,799, modelo de 128 GB a $3,449. Specs, precios con fuentes y qué muestran los informes.',
     twitterDescription:
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': '192 GB PRO 495, solo Mainboard', 'Precio en EE. UU.': '$6,469', 'Fuente y fecha': 'Página de placa base de Framework, 2026-10-31, total estimado sin impuestos', 'Estado': 'Lote limitado 3 (diciembre); la página UE muestra todo agotado' },
           { 'Configuración': '128 GB Ryzen AI Max+ 395', 'Precio en EE. UU.': '$3,449', 'Fuente y fecha': 'Phoronix 2026-09-30', 'Estado': 'Modelo actual' },
         ],
-        note: 'El anuncio de Framework describía un primer lote y decía que el precio y las fechas de los siguientes dependen del coste y suministro de memoria; desde entonces se han añadido más lotes. Las páginas europeas de la tienda muestran el 2026-12-12 los lotes 1 y 2 como enviados y el lote 3, anunciado para diciembre, como agotado. Un depósito totalmente reembolsable reserva una unidad (página de placa base de EE. UU.: 100 $) y figura una garantía de devolución de 30 días. Consulta el configurador en [Framework Desktop](https://frame.work/desktop).',
+        note: 'El anuncio de Framework describía un primer lote y decía que el precio y las fechas de los siguientes dependen del coste y suministro de memoria; desde entonces se han añadido más lotes. Las páginas europeas de la tienda muestran el 2026-12-12 los lotes 1 y 2 como enviados y el lote 3, anunciado para diciembre, como agotado. Un depósito totalmente reembolsable reserva una unidad (página de placa base de EE. UU.: 100 $) y figura una garantía de devolución de 30 días. Consulta el configurador en [Framework Desktop](https://frame.work/desktop). Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
       },
       evidence: {
         id: 'evidence',
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '로컬 AI용 Framework Desktop: 사양, 가격, 평가',
     seoTitle: '로컬 AI용 Framework Desktop 사양·가격',
     intro:
-      'Framework Desktop은 Framework Computer의 4.5리터 Mini-ITX PC로, CPU와 GPU가 공유하는 납땜식 LPDDR5X 메모리를 최대 192GB까지 탑재할 수 있습니다. 192GB 모델은 Ryzen AI Max+ PRO 495를 사용하며 DIY Edition 기준 $6,799부터이고, 128GB Ryzen AI Max+ 395 모델은 $3,449입니다. 이 페이지는 사양과 근거를 정리한 글입니다. PromptQuorum은 이 기기를 테스트하지 않았으며, 저희가 찾은 출처에는 192GB 모델의 독립 벤치마크가 아직 없었습니다. Framework가 직접 공개한 속도 수치는 아래에 정리했습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+      'Framework Desktop은 Framework Computer의 4.5리터 Mini-ITX PC로, CPU와 GPU가 공유하는 납땜식 LPDDR5X 메모리를 최대 192GB까지 탑재할 수 있습니다. 192GB 모델은 Ryzen AI Max+ PRO 495를 사용하며 DIY Edition 기준 $6,799부터이고, 128GB Ryzen AI Max+ 395 모델은 $3,449입니다. 이 페이지는 사양과 근거를 정리한 글입니다. PromptQuorum은 이 기기를 테스트하지 않았으며, 저희가 찾은 출처에는 192GB 모델의 독립 벤치마크가 아직 없었습니다. Framework가 직접 공개한 속도 수치는 아래에 정리했습니다.',
     metaDescription:
       '로컬 AI용 Framework Desktop: 192GB Ryzen AI Max+ PRO 495는 $6,799부터, 128GB는 $3,449. 사양, 출처 표기 가격, 피해야 할 경우.',
     twitterDescription:
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '192GB PRO 495, 메인보드만', '미국 가격': '$6,469', '출처 및 날짜': 'Framework 메인보드 페이지, 2026-10-31, 세금 제외 예상 합계', '상태': '한정 배치 3(12월); EU 페이지는 전 배치 매진 표시' },
           { '구성': '128GB Ryzen AI Max+ 395', '미국 가격': '$3,449', '출처 및 날짜': 'Phoronix 2026-09-30', '상태': '현행 모델' },
         ],
-        note: 'Framework 발표는 첫 배치에 관한 것이며, 이후 배치의 가격과 시점은 메모리 비용과 공급에 달려 있다고 밝혔으며, 이후 추가 배치가 더해졌습니다. 2026-12-12 기준 유럽 스토어에는 배치 1과 2가 배송 완료, 12월 예정 배치 3이 매진으로 표시됩니다. 전액 환불 가능한 예약금으로 확보할 수 있고(미국 메인보드 페이지: $100), 30일 반품 보증이 명시되어 있습니다. 최신 구성은 [Framework Desktop](https://frame.work/desktop)에서 확인하십시오.',
+        note: 'Framework 발표는 첫 배치에 관한 것이며, 이후 배치의 가격과 시점은 메모리 비용과 공급에 달려 있다고 밝혔으며, 이후 추가 배치가 더해졌습니다. 2026-12-12 기준 유럽 스토어에는 배치 1과 2가 배송 완료, 12월 예정 배치 3이 매진으로 표시됩니다. 전액 환불 가능한 예약금으로 확보할 수 있고(미국 메인보드 페이지: $100), 30일 반품 보증이 명시되어 있습니다. 최신 구성은 [Framework Desktop](https://frame.work/desktop)에서 확인하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       },
       evidence: {
         id: 'evidence',

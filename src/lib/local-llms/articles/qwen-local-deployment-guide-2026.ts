@@ -779,7 +779,7 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'affiliate-picks',
         title: '¿Qué hardware deberías comprar para desplegar Qwen3?',
         content: [
-          '**Primero haz coincidir tu nivel de Qwen objetivo con la VRAM necesaria y luego compra la tarjeta más barata que la cubra — pagar por más VRAM de la que tu modelo necesita es una forma fácil de gastar de más.** Las recomendaciones siguientes corresponden directamente a la tabla de hardware anterior: económico → RTX 4060, gama media → RTX 4070 Super, gama alta → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, uso continuo → un mini PC. Los precios del hardware se han movido en 2026, así que comprueba el precio actual antes de comprar.',
+          '**Primero haz coincidir tu nivel de Qwen objetivo con la VRAM necesaria y luego compra la tarjeta más barata que la cubra — pagar por más VRAM de la que tu modelo necesita es una forma fácil de gastar de más.** Las recomendaciones siguientes corresponden directamente a la tabla de hardware anterior: económico → RTX 4060, gama media → RTX 4070 Super, gama alta → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, uso continuo → un mini PC. Los precios del hardware se han movido en 2026, así que comprueba el precio actual antes de comprar. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
         callouts: [
           { type: 'tip', text: 'Sáltate esta sección si ya tienes una GPU con 8 GB o más de VRAM — ejecuta primero Qwen3 8B en lo que ya tienes. Compra hardware nuevo solo cuando llegues a ese límite y quieras un modelo más grande.' },
@@ -1582,7 +1582,7 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'affiliate-picks',
         title: 'Qual hardware comprar para implantar o Qwen3?',
         content: [
-          '**Primeiro, ajuste o nível de Qwen desejado à VRAM necessária e depois compre a placa mais barata que atenda esse requisito — pagar por mais VRAM do que o modelo precisa é um jeito fácil de gastar demais.** As recomendações abaixo correspondem diretamente à tabela de hardware acima: econômico → RTX 4060, médio porte → RTX 4070 Super, alto desempenho → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, uso contínuo → um mini PC. Os preços de hardware têm oscilado em 2026, então confirme o preço atual antes de comprar.',
+          '**Primeiro, ajuste o nível de Qwen desejado à VRAM necessária e depois compre a placa mais barata que atenda esse requisito — pagar por mais VRAM do que o modelo precisa é um jeito fácil de gastar demais.** As recomendações abaixo correspondem diretamente à tabela de hardware acima: econômico → RTX 4060, médio porte → RTX 4070 Super, alto desempenho → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, uso contínuo → um mini PC. Os preços de hardware têm oscilado em 2026, então confirme o preço atual antes de comprar. Preços em dólares; os preços no Brasil podem variar.',
         ],
         callouts: [
           { type: 'tip', text: 'Pule esta seção se você já tem uma GPU com 8 GB de VRAM ou mais — primeiro execute o Qwen3 8B no que você já possui. Só compre hardware novo quando atingir esse limite e quiser um modelo maior.' },
@@ -2053,7 +2053,7 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'affiliate-picks',
         title: 'Quel matériel acheter pour déployer Qwen3 ?',
         content: [
-          '**Faites d\'abord correspondre votre niveau Qwen cible à la VRAM nécessaire, puis achetez la carte la moins chère qui atteint ce seuil — payer pour plus de VRAM que ce dont votre modèle a besoin est une façon facile de trop dépenser.** Les choix ci-dessous correspondent directement au tableau matériel ci-dessus : entrée de gamme → RTX 4060, milieu de gamme → RTX 4070 Super, haut de gamme → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, usage permanent → un mini-PC. Les prix du matériel ont bougé en 2026 : vérifiez le prix actuel avant d\'acheter.',
+          '**Faites d\'abord correspondre votre niveau Qwen cible à la VRAM nécessaire, puis achetez la carte la moins chère qui atteint ce seuil — payer pour plus de VRAM que ce dont votre modèle a besoin est une façon facile de trop dépenser.** Les choix ci-dessous correspondent directement au tableau matériel ci-dessus : entrée de gamme → RTX 4060, milieu de gamme → RTX 4070 Super, haut de gamme → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, usage permanent → un mini-PC. Les prix du matériel ont bougé en 2026 : vérifiez le prix actuel avant d\'acheter. Prix en dollars US ; les prix en France peuvent varier.',
         ],
         callouts: [
           { type: 'tip', text: 'Passez cette section si vous possédez déjà un GPU avec 8 Go de VRAM ou plus — exécutez d\'abord Qwen3 8B sur ce que vous avez. N\'achetez du nouveau matériel qu\'une fois ce plafond atteint et si vous voulez un modèle plus grand.' },
@@ -2458,7 +2458,7 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'affiliate-picks',
         title: 'Welche Hardware sollten Sie für Qwen3-Deployment kaufen?',
         content: [
-          '**Ordnen Sie zuerst Ihre Ziel-Qwen-Stufe dem passenden VRAM zu und kaufen Sie dann die günstigste Karte, die diese Anforderung erfüllt — wer mehr VRAM bezahlt, als das Modell benötigt, gibt leicht zu viel aus.** Die folgenden Empfehlungen entsprechen direkt der obigen Hardware-Tabelle: Einsteiger → RTX 4060, Mittelklasse → RTX 4070 Super, High-End → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, Dauerbetrieb → ein Mini-PC. Hardwarepreise haben sich 2026 stark bewegt; prüfen Sie deshalb vor dem Kauf den aktuellen Preis.',
+          '**Ordnen Sie zuerst Ihre Ziel-Qwen-Stufe dem passenden VRAM zu und kaufen Sie dann die günstigste Karte, die diese Anforderung erfüllt — wer mehr VRAM bezahlt, als das Modell benötigt, gibt leicht zu viel aus.** Die folgenden Empfehlungen entsprechen direkt der obigen Hardware-Tabelle: Einsteiger → RTX 4060, Mittelklasse → RTX 4070 Super, High-End → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, Dauerbetrieb → ein Mini-PC. Hardwarepreise haben sich 2026 stark bewegt; prüfen Sie deshalb vor dem Kauf den aktuellen Preis. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         ],
         callouts: [
           { type: 'tip', text: 'Überspringen Sie diesen Abschnitt, wenn Sie bereits eine GPU mit 8 GB+ VRAM besitzen — betreiben Sie zunächst Qwen3 8B auf vorhandener Hardware. Kaufen Sie erst neue Hardware, wenn Sie diese Grenze erreicht haben und ein größeres Modell möchten.' },
@@ -2946,7 +2946,7 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'affiliate-picks',
         title: 'Qwen3デプロイにはどのハードウェアを買うべきか？',
         content: [
-          '**まず目標とするQwenの階層に必要なVRAMを確認し、それをクリアする最も安いカードを選びましょう。モデルに必要な量以上のVRAMに支払うと、無駄な出費になりがちです。** 以下のおすすめは上記のハードウェア表に直接対応しています：エントリー → RTX 4060、ミドルレンジ → RTX 4070 Super、ハイエンド → RTX 3090/4090、Apple Silicon → Mac mini M5 Pro、常時稼働 → mini PC。2026年はハードウェア価格が変動しているため、購入前に最新価格をご確認ください。',
+          '**まず目標とするQwenの階層に必要なVRAMを確認し、それをクリアする最も安いカードを選びましょう。モデルに必要な量以上のVRAMに支払うと、無駄な出費になりがちです。** 以下のおすすめは上記のハードウェア表に直接対応しています：エントリー → RTX 4060、ミドルレンジ → RTX 4070 Super、ハイエンド → RTX 3090/4090、Apple Silicon → Mac mini M5 Pro、常時稼働 → mini PC。2026年はハードウェア価格が変動しているため、購入前に最新価格をご確認ください。価格は米ドル表記です。価格は地域や販売店により異なります。',
         ],
         callouts: [
           { type: 'tip', text: 'すでにVRAM 8GB以上のGPUをお持ちの場合は、このセクションは読み飛ばして構いません — まずは手持ちのハードウェアでQwen3 8Bを動かしてみてください。その上限に達し、より大きなモデルが必要になってから新しいハードウェアを検討してください。' },
@@ -3892,7 +3892,7 @@ curl http://localhost:11434/v1/chat/completions \\
         id: 'affiliate-picks',
         title: 'Qwen3 배포를 위해 어떤 하드웨어를 구매해야 합니까?',
         content: [
-          '**먼저 목표로 하는 Qwen 티어를 VRAM에 맞추고, 그 기준을 충족하는 가장 저렴한 카드를 구매하십시오 — 모델에 필요한 것보다 많은 VRAM에 비용을 지불하는 것이 과소비로 이어지기 쉽습니다.** 아래 추천 목록은 위 하드웨어 표와 그대로 대응됩니다: 보급형 → RTX 4060, 중급 → RTX 4070 Super, 고급 → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, 상시 가동용 → 미니 PC. 2026년에는 하드웨어 가격이 변동해 왔으므로 구매 전 실제 판매 가격을 확인하십시오.',
+          '**먼저 목표로 하는 Qwen 티어를 VRAM에 맞추고, 그 기준을 충족하는 가장 저렴한 카드를 구매하십시오 — 모델에 필요한 것보다 많은 VRAM에 비용을 지불하는 것이 과소비로 이어지기 쉽습니다.** 아래 추천 목록은 위 하드웨어 표와 그대로 대응됩니다: 보급형 → RTX 4060, 중급 → RTX 4070 Super, 고급 → RTX 3090/4090, Apple Silicon → Mac mini M5 Pro, 상시 가동용 → 미니 PC. 2026년에는 하드웨어 가격이 변동해 왔으므로 구매 전 실제 판매 가격을 확인하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         ],
         callouts: [
           { type: 'tip', text: '이미 8 GB 이상 VRAM의 GPU를 보유하고 계신다면 이 섹션을 건너뛰십시오 — 먼저 보유한 하드웨어에서 Qwen3 8B를 실행해 보십시오. 그 한계에 도달하고 더 큰 모델을 원할 때만 새 하드웨어를 구매하십시오.' },

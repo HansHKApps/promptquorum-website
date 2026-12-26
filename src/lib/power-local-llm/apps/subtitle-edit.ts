@@ -48,7 +48,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'subtitle-edit-review',
   pqReview: {
-    date: '2026-10-24',
+    date: '2026-12-26',
     version: '5.5.0',
     versionSourceUrl: 'https://github.com/SubtitleEdit/subtitleedit/releases/tag/v5.5.0',
   },

@@ -1504,7 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: '最も簡単なローカルAIアプリ Windows、Mac、Linux (2026)',
     seoTitle: '最も簡単なローカルAIアプリ：Windows・Mac・Linux（2026）',
-    intro: '2026年、Windows、Linux、Apple Silicon搭載Macのほとんどの方にとって、最も簡単なローカルAIアプリはLM Studioです。インストールしてモデルをダウンロードすれば、ターミナルなしでチャットできます。オープンソースの代替はJan、最もシンプルなのはGPT4Allです。例外はIntel Macで、LM StudioにはIntel版がなく、JanもローカルモデルをIntel Macでは実行しなくなりました。このガイドでは3つのアプリを比較し、Linuxを含むインストール手順と、RAMに合った最初のモデルの選び方を説明します。価格は米ドル表記です。価格は地域や販売店により異なります。',
+    intro: '2026年、Windows、Linux、Apple Silicon搭載Macのほとんどの方にとって、最も簡単なローカルAIアプリはLM Studioです。インストールしてモデルをダウンロードすれば、ターミナルなしでチャットできます。オープンソースの代替はJan、最もシンプルなのはGPT4Allです。例外はIntel Macで、LM StudioにはIntel版がなく、JanもローカルモデルをIntel Macでは実行しなくなりました。このガイドでは3つのアプリを比較し、Linuxを含むインストール手順と、RAMに合った最初のモデルの選び方を説明します。',
     metaDescription: 'LM StudioのApple Silicon・Windows・Linux対応：モデル、システム要件、導入手順。ターミナル不要。Jan・GPT4Allと比較、2026年版。',
     heroImage: '/images/easiest-local-ai-app-comparison-table-hero-ja.webp',
     twitterDescription: 'LM StudioのApple Silicon・Windows・Linux対応：モデル、システム要件、導入手順。ターミナル不要。Jan・GPT4Allと比較、2026年版。',
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       greencube: {
         id: 'greencube',
         title: 'Windows向けの有料の選択肢：GreenCube',
-        content: '**GreenCubeは有料のWindowsアプリで、開発元によるとPCに合ったモデルを選び、自動でセットアップします。** 価格は買い切りで19.99ユーロ（19.99米ドル）、Windows 10または11とRAM 8GB以上が必要で、モデルのダウンロードには最初に一度サインインします。最新版は0.1.54（2026年12月11日）です。PromptQuorumはインストールもテストもしていません。',
+        content: '**GreenCubeは有料のWindowsアプリで、開発元によるとPCに合ったモデルを選び、自動でセットアップします。** 価格は買い切りで19.99ユーロ（19.99米ドル）、Windows 10または11とRAM 8GB以上が必要で、モデルのダウンロードには最初に一度サインインします。最新版は0.1.54（2026年12月11日）です。PromptQuorumはインストールもテストもしていません。価格は米ドル表記です。価格は地域や販売店により異なります。',
         items: [
           '**できること：** 開発元によると、チャット、コード、画像生成（RAM 12GB以上）、ファイルの読み取りができます。初回ダウンロード後は、オンライン機能を使わない限りオフラインで動作します。',
           '**手元のモデルも利用可能：** バージョン0.1.54から、自分の.ggufファイルや、LM Studio、Ollama、Jan、GPT4Allでダウンロードしたモデルを使えます（[開発元の変更履歴](https://blog.greencube.app/blog/changelog/0-1-54)）。',
@@ -3939,7 +3939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Easiest Desktop Apps',
     title: 'Windows, Mac, Linux에서 가장 쉬운 로컬 AI 앱 (2026)',
     seoTitle: 'Windows, Mac, Linux에서 가장 쉬운 로컬 AI 앱 (2026)',
-    intro: '2026년 Windows, Linux, Apple Silicon Mac 사용자 대부분에게 가장 쉬운 로컬 AI 앱은 LM Studio입니다. 설치하고 모델을 내려받으면 터미널 없이 바로 대화할 수 있습니다. Jan은 오픈 소스 대안이고 GPT4All은 가장 단순한 앱입니다. Intel Mac은 예외입니다. LM Studio에는 Intel 버전이 없고 Jan도 Intel Mac에서 로컬 모델을 더 이상 실행하지 않습니다. 이 가이드에서는 세 앱을 비교하고 Linux를 포함한 설치 방법과 RAM에 맞는 첫 모델 선택법을 설명합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+    intro: '2026년 Windows, Linux, Apple Silicon Mac 사용자 대부분에게 가장 쉬운 로컬 AI 앱은 LM Studio입니다. 설치하고 모델을 내려받으면 터미널 없이 바로 대화할 수 있습니다. Jan은 오픈 소스 대안이고 GPT4All은 가장 단순한 앱입니다. Intel Mac은 예외입니다. LM Studio에는 Intel 버전이 없고 Jan도 Intel Mac에서 로컬 모델을 더 이상 실행하지 않습니다. 이 가이드에서는 세 앱을 비교하고 Linux를 포함한 설치 방법과 RAM에 맞는 첫 모델 선택법을 설명합니다.',
     metaDescription: 'LM Studio의 Apple Silicon, Windows, Linux 지원 모델과 시스템 요구 사항, 설정 방법. 터미널 불필요. Jan, GPT4All과 비교, 2026년.',
     heroImage: '/images/easiest-local-ai-app-comparison-table-hero-ko.webp',
     twitterDescription: 'LM Studio의 Apple Silicon, Windows, Linux 지원 모델과 시스템 요구 사항, 설정 방법. 터미널 불필요. Jan, GPT4All과 비교, 2026년.',
@@ -4128,7 +4128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       greencube: {
         id: 'greencube',
         title: 'Windows용 유료 선택지: GreenCube',
-        content: '**GreenCube는 유료 Windows 앱으로, 개발사에 따르면 PC에 맞는 모델을 고르고 스스로 설정합니다.** 가격은 한 번만 내는 19.99유로(19.99달러)이며, Windows 10 또는 11과 8GB 이상의 RAM이 필요하고, 모델을 내려받으려면 한 번 로그인해야 합니다. 최신 버전은 0.1.54(2026년 12월 11일)입니다. PromptQuorum은 설치하거나 테스트하지 않았습니다.',
+        content: '**GreenCube는 유료 Windows 앱으로, 개발사에 따르면 PC에 맞는 모델을 고르고 스스로 설정합니다.** 가격은 한 번만 내는 19.99유로(19.99달러)이며, Windows 10 또는 11과 8GB 이상의 RAM이 필요하고, 모델을 내려받으려면 한 번 로그인해야 합니다. 최신 버전은 0.1.54(2026년 12월 11일)입니다. PromptQuorum은 설치하거나 테스트하지 않았습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         items: [
           '**기능:** 개발사에 따르면 채팅, 코딩, 이미지 생성(RAM 12GB 이상), 파일 읽기를 지원합니다. 첫 다운로드 후에는 온라인 기능을 쓰지 않는 한 오프라인으로 동작합니다.',
           '**이미 가진 모델 사용:** 0.1.54 버전부터 직접 가진 .gguf 파일이나 LM Studio, Ollama, Jan, GPT4All로 내려받은 모델을 쓸 수 있습니다([개발사 변경 기록](https://blog.greencube.app/blog/changelog/0-1-54)).',

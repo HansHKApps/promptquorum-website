@@ -462,7 +462,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Top 3 modelos Ollama para RTX 3060 12 GB',
         content: [
-          'Em setembro de 2026, <strong>a RTX 3060 12 GB continua a melhor GPU custo-benefício para rodar modelos de 6–12 GB localmente.</strong> Seus 12 GB de VRAM cabem em qualquer modelo abaixo de 10 GB em quantização Q4, incluindo as gerações atuais de Qwen3 e Phi-4. Mesmo numa placa de segunda mão, você obtém 30–40 tokens por segundo nos modelos recomendados abaixo. Preços em dólares; os preços no Brasil podem variar.',
+          'Em setembro de 2026, <strong>a RTX 3060 12 GB continua a melhor GPU custo-benefício para rodar modelos de 6–12 GB localmente.</strong> Seus 12 GB de VRAM cabem em qualquer modelo abaixo de 10 GB em quantização Q4, incluindo as gerações atuais de Qwen3 e Phi-4. Mesmo numa placa de segunda mão, você obtém 30–40 tokens por segundo nos modelos recomendados abaixo.',
           'Os três modelos abaixo funcionam com Ollama sem configuração. Os valores de velocidade são com contexto padrão de 2048 tokens em um PC desktop sem offload de CPU.',
         ],
         columns: ['Modelo', 'VRAM usada', 'Velocidade'],
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'A RTX 3060 12 GB é boa para LLMs locais?',
-            a: 'Sim — é a melhor relação custo-benefício neste nível de VRAM. A capacidade de 12 GB permite modelos 14B em Q4, que placas de 8 GB não conseguem executar. O preço de segunda mão é tipicamente $280–$350.',
+            a: 'Sim — é a melhor relação custo-benefício neste nível de VRAM. A capacidade de 12 GB permite modelos 14B em Q4, que placas de 8 GB não conseguem executar. O preço de segunda mão é tipicamente $280–$350. Preços em dólares; os preços no Brasil podem variar.',
           },
           {
             q: 'Qual quantização usar na RTX 3060 12 GB?',
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Top 3 modelos Ollama para RTX 3060 12 GB',
         content: [
-          'A septiembre de 2026, <strong>la RTX 3060 12 GB sigue siendo la GPU con mejor relación calidad-precio para ejecutar modelos de 6–12 GB localmente.</strong> Sus 12 GB de VRAM ejecutan cualquier modelo bajo 10 GB en cuantización Q4, incluidas las generaciones actuales de Qwen3 y Phi-4. Incluso en una tarjeta de segunda mano, obtienes 30–40 tokens por segundo en los modelos recomendados a continuación. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+          'A septiembre de 2026, <strong>la RTX 3060 12 GB sigue siendo la GPU con mejor relación calidad-precio para ejecutar modelos de 6–12 GB localmente.</strong> Sus 12 GB de VRAM ejecutan cualquier modelo bajo 10 GB en cuantización Q4, incluidas las generaciones actuales de Qwen3 y Phi-4. Incluso en una tarjeta de segunda mano, obtienes 30–40 tokens por segundo en los modelos recomendados a continuación.',
           'Los tres modelos siguientes funcionan con Ollama sin configuración. Las cifras de velocidad son con contexto predeterminado de 2048 tokens en un PC de escritorio sin offloading a CPU.',
         ],
         columns: ['Modelo', 'VRAM usada', 'Velocidad'],
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Es buena la RTX 3060 12 GB para LLMs locales?',
-            a: 'Sí — es la mejor relación calidad-precio en este rango de VRAM. La capacidad de 12 GB permite modelos 14B en Q4, que las tarjetas de 8 GB no pueden ejecutar. El precio de segunda mano suele ser $280–$350.',
+            a: 'Sí — es la mejor relación calidad-precio en este rango de VRAM. La capacidad de 12 GB permite modelos 14B en Q4, que las tarjetas de 8 GB no pueden ejecutar. El precio de segunda mano suele ser $280–$350. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           },
           {
             q: '¿Qué cuantización usar en RTX 3060 12 GB?',
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'RTX 3060 12 GB 최적 Ollama 모델 Top 3',
         content: [
-          '2026년 9월 기준, <strong>RTX 3060 12 GB는 여전히 6–12B 모델을 로컬에서 실행하는 데 가장 가성비 좋은 GPU입니다.</strong> 12 GB VRAM은 현재의 Qwen3 및 Phi-4 세대를 포함해 Q4 양자화로 10 GB 미만의 모든 모델을 실행할 수 있습니다. 중고 카드에서도 아래 추천 모델로 초당 30–40 토큰을 얻을 수 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+          '2026년 9월 기준, <strong>RTX 3060 12 GB는 여전히 6–12B 모델을 로컬에서 실행하는 데 가장 가성비 좋은 GPU입니다.</strong> 12 GB VRAM은 현재의 Qwen3 및 Phi-4 세대를 포함해 Q4 양자화로 10 GB 미만의 모든 모델을 실행할 수 있습니다. 중고 카드에서도 아래 추천 모델로 초당 30–40 토큰을 얻을 수 있습니다.',
           '아래 세 모델은 모두 Ollama에서 별도 설정 없이 바로 실행됩니다. 속도 수치는 CPU 오프로드 없는 데스크탑 PC에서 기본 2048 토큰 컨텍스트 기준입니다.',
         ],
         columns: ['모델', 'VRAM 사용량', '속도'],
@@ -745,7 +745,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RTX 3060 12 GB는 로컬 LLM에 적합합니까?',
-            a: '예 — 이 VRAM 등급에서 최고의 가성비를 제공합니다. 12 GB 용량은 Q4 기준 14B 모델을 실행할 수 있으며, 8 GB 카드로는 불가능합니다. 중고 가격은 보통 $280–$350입니다.',
+            a: '예 — 이 VRAM 등급에서 최고의 가성비를 제공합니다. 12 GB 용량은 Q4 기준 14B 모델을 실행할 수 있으며, 8 GB 카드로는 불가능합니다. 중고 가격은 보통 $280–$350입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
           },
           {
             q: 'RTX 3060 12 GB에서 어떤 양자화를 사용해야 합니까?',

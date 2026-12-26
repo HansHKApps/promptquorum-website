@@ -244,7 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec EVO-X2: Preis, Specs, 128 GB gelistet 3.499,99 $',
     seoTitle: 'GMKtec EVO-X2: Preis, Specs, 128 GB gelistet 3.499,99 $',
     intro:
-      'Der GMKtec EVO-X2 ist ein Mini-PC mit AMD Ryzen AI Max+ 395 und bis zu 128 GB aufgelötetem LPDDR5X-8000. Im US-Shop von GMKtec kostete am 2026-11-14 das Modell mit 64 GB / 1 TB 2.199,99 $, die Modelle mit 128 GB kosteten 3.499,99 $ (1 TB) oder 3.649,99 $ (2 TB), jeweils neben einem höheren regulären Preis angezeigt. PromptQuorum hat dieses Gerät nicht getestet; die Seite stützt sich auf die Herstellerangaben und Berichte Dritter. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+      'Der GMKtec EVO-X2 ist ein Mini-PC mit AMD Ryzen AI Max+ 395 und bis zu 128 GB aufgelötetem LPDDR5X-8000. Im US-Shop von GMKtec kostete am 2026-11-14 das Modell mit 64 GB / 1 TB 2.199,99 $, die Modelle mit 128 GB kosteten 3.499,99 $ (1 TB) oder 3.649,99 $ (2 TB), jeweils neben einem höheren regulären Preis angezeigt. PromptQuorum hat dieses Gerät nicht getestet; die Seite stützt sich auf die Herstellerangaben und Berichte Dritter.',
     metaDescription:
       'GMKtec EVO-X2 mit Ryzen AI Max+ 395: 2.199,99 $ für 64 GB, 3.499,99 bis 3.649,99 $ für 128 GB im US-Shop von GMKtec, dazu alle Specs und Alternativen.',
     twitterDescription:
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Konfiguration': '128 GB / 2 TB (Amazon)', 'US-Preis': '3.649 $', 'Quelle und Datum': '[Notebookcheck](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html), 2026-07-18', 'Status': 'Amazon-Angebot zum Zeitpunkt des Berichts, laut Notebookcheck' },
           { 'Konfiguration': '128 GB (Marktstart, China)', 'US-Preis': '14.999 CNY (etwa 2.060 $)', 'Quelle und Datum': '[Notebookcheck](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html), 2025-04-07', 'Status': 'Früherer Vorbestellpreis in China, kein US-Preis' },
         ],
-        note: 'Wir haben die öffentlichen Produktdaten von GMKtec gelesen, nicht die gerenderte Seite, und „verfügbar“ ist die Markierung des Shops, keine Bestandsgarantie. Der Angebotspreis von 2.199,99 $ gilt für das Modell mit 64 GB, nicht für eine Konfiguration mit 128 GB. Einen geprüften Euro-Preis haben wir nicht gefunden; die EU-Varianten nennen in den Daten dieselben USD-Beträge, daher zeigen wir nur USD.',
+        note: 'Wir haben die öffentlichen Produktdaten von GMKtec gelesen, nicht die gerenderte Seite, und „verfügbar“ ist die Markierung des Shops, keine Bestandsgarantie. Der Angebotspreis von 2.199,99 $ gilt für das Modell mit 64 GB, nicht für eine Konfiguration mit 128 GB. Einen geprüften Euro-Preis haben wir nicht gefunden; die EU-Varianten nennen in den Daten dieselben USD-Beträge, daher zeigen wir nur USD. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       evidence: {
         id: 'evidence',
@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec EVO-X2 : prix et specs, 128 Go affiché $3,499.99',
     seoTitle: 'GMKtec EVO-X2 : prix et specs, 128 Go affiché $3,499.99',
     intro:
-      'Le GMKtec EVO-X2 est un mini-PC avec AMD Ryzen AI Max+ 395 et jusqu\'à 128 Go de LPDDR5X-8000 soudée. Sur la boutique US de GMKtec, le 2026-11-14, le modèle 64 Go / 1 To coûtait $2,199.99 et les modèles 128 Go $3,499.99 (1 To) ou $3,649.99 (2 To), chacun affiché face à un prix normal plus élevé. PromptQuorum n\'a pas testé cette machine ; la page repose sur la fiche du fabricant et des rapports de tiers. Prix en dollars US ; les prix en France peuvent varier.',
+      'Le GMKtec EVO-X2 est un mini-PC avec AMD Ryzen AI Max+ 395 et jusqu\'à 128 Go de LPDDR5X-8000 soudée. Sur la boutique US de GMKtec, le 2026-11-14, le modèle 64 Go / 1 To coûtait $2,199.99 et les modèles 128 Go $3,499.99 (1 To) ou $3,649.99 (2 To), chacun affiché face à un prix normal plus élevé. PromptQuorum n\'a pas testé cette machine ; la page repose sur la fiche du fabricant et des rapports de tiers.',
     metaDescription:
       'GMKtec EVO-X2 avec Ryzen AI Max+ 395 : $2,199.99 en 64 Go, $3,499.99 à $3,649.99 en 128 Go sur la boutique US de GMKtec, avec specs et alternatives.',
     twitterDescription:
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '128 Go / 2 To (Amazon)', 'Prix US relevé': '$3,649', 'Source et date': '[Notebookcheck](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html), 2026-07-18', 'Statut': 'Annonce Amazon au moment de la rédaction, selon Notebookcheck' },
           { 'Configuration': '128 Go (lancement, Chine)', 'Prix US relevé': 'CNY 14,999 (environ $2,060)', 'Source et date': '[Notebookcheck](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html), 2025-04-07', 'Statut': 'Ancien prix de précommande en Chine, pas un prix américain' },
         ],
-        note: 'Nous avons lu les données produit publiques de GMKtec et non la page rendue ; « disponible » est l\'indicateur de la boutique, pas une garantie de stock. Le prix promotionnel de $2,199.99 concerne le modèle 64 Go, pas une configuration 128 Go. Nous n\'avons trouvé aucun prix en euros vérifié ; les variantes UE affichent les mêmes montants en USD dans les données, nous n\'indiquons donc que l\'USD.',
+        note: 'Nous avons lu les données produit publiques de GMKtec et non la page rendue ; « disponible » est l\'indicateur de la boutique, pas une garantie de stock. Le prix promotionnel de $2,199.99 concerne le modèle 64 Go, pas une configuration 128 Go. Nous n\'avons trouvé aucun prix en euros vérifié ; les variantes UE affichent les mêmes montants en USD dans les données, nous n\'indiquons donc que l\'USD. Prix en dollars US ; les prix en France peuvent varier.',
       },
       evidence: {
         id: 'evidence',
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec EVO-X2の価格と仕様｜128GB版を比較',
     seoTitle: 'GMKtec EVO-X2の価格と仕様｜128GB版を比較',
     intro:
-      'GMKtec EVO-X2は、AMD Ryzen AI Max+ 395と最大128GBのはんだ付けLPDDR5X-8000を搭載したミニPCです。GMKtec米国ストアでは2026-11-14時点で、64GB / 1TBモデルが$2,199.99、128GBモデルが$3,499.99（1TB）または$3,649.99（2TB）で、いずれも高めの通常価格と並べて表示されていました。PromptQuorumはこのマシンをテストしておらず、本ページはメーカー仕様と第三者の報告に基づいています。価格は米ドル表記です。価格は地域や販売店により異なります。',
+      'GMKtec EVO-X2は、AMD Ryzen AI Max+ 395と最大128GBのはんだ付けLPDDR5X-8000を搭載したミニPCです。GMKtec米国ストアでは2026-11-14時点で、64GB / 1TBモデルが$2,199.99、128GBモデルが$3,499.99（1TB）または$3,649.99（2TB）で、いずれも高めの通常価格と並べて表示されていました。PromptQuorumはこのマシンをテストしておらず、本ページはメーカー仕様と第三者の報告に基づいています。',
     metaDescription:
       'GMKtec EVO-X2（Ryzen AI Max+ 395）の価格は64GBが$2,199.99、128GBが$3,499.99〜$3,649.99（GMKtec米国ストア）。仕様と代替機も整理します。',
     twitterDescription:
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成': '128GB / 2TB（Amazon）', '米国価格': '$3,649', '情報源と日付': '[Notebookcheck](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html)、2026-07-18', '状況': 'Notebookcheckによると、執筆時点のAmazon掲載価格' },
           { '構成': '128GB（発売時、中国）', '米国価格': 'CNY 14,999（約$2,060）', '情報源と日付': '[Notebookcheck](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html)、2025-04-07', '状況': '過去の中国での予約価格で、米国価格ではない' },
         ],
-        note: '確認したのはレンダリング後のページではなくGMKtecの公開製品データで、「購入可能」はストア自身のフラグであり在庫保証ではありません。$2,199.99のセール価格は64GBモデルのもので、128GB構成のものではありません。検証済みのユーロ価格は見つからず、EU向け構成もデータ上は同じUSD金額のため、USDのみ掲載しています。',
+        note: '確認したのはレンダリング後のページではなくGMKtecの公開製品データで、「購入可能」はストア自身のフラグであり在庫保証ではありません。$2,199.99のセール価格は64GBモデルのもので、128GB構成のものではありません。検証済みのユーロ価格は見つからず、EU向け構成もデータ上は同じUSD金額のため、USDのみ掲載しています。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       evidence: {
         id: 'evidence',
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec EVO-X2: precio y specs, 128 GB listado a $3,499.99',
     seoTitle: 'GMKtec EVO-X2: precio y specs, 128 GB listado a $3,499.99',
     intro:
-      'El GMKtec EVO-X2 es un mini PC con AMD Ryzen AI Max+ 395 y hasta 128 GB de LPDDR5X-8000 soldada. En la tienda de EE. UU. de GMKtec, el 2026-11-14, el modelo de 64 GB / 1 TB costaba $2,199.99 y los de 128 GB costaban $3,499.99 (1 TB) o $3,649.99 (2 TB), cada uno mostrado junto a un precio normal más alto. PromptQuorum no ha probado esta máquina; la página se apoya en la especificación del fabricante y en informes de terceros. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+      'El GMKtec EVO-X2 es un mini PC con AMD Ryzen AI Max+ 395 y hasta 128 GB de LPDDR5X-8000 soldada. En la tienda de EE. UU. de GMKtec, el 2026-11-14, el modelo de 64 GB / 1 TB costaba $2,199.99 y los de 128 GB costaban $3,499.99 (1 TB) o $3,649.99 (2 TB), cada uno mostrado junto a un precio normal más alto. PromptQuorum no ha probado esta máquina; la página se apoya en la especificación del fabricante y en informes de terceros.',
     metaDescription:
       'GMKtec EVO-X2 con Ryzen AI Max+ 395: $2,199.99 con 64 GB y de $3,499.99 a $3,649.99 con 128 GB en la tienda de EE. UU. de GMKtec, más specs y alternativas.',
     twitterDescription:
@@ -1248,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': '128 GB / 2 TB (Amazon)', 'Precio EE. UU.': '$3,649', 'Fuente y fecha': '[Notebookcheck](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html), 2026-07-18', 'Estado': 'Anuncio de Amazon en el momento de redactar, según Notebookcheck' },
           { 'Configuración': '128 GB (lanzamiento, China)', 'Precio EE. UU.': 'CNY 14,999 (unos $2,060)', 'Fuente y fecha': '[Notebookcheck](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html), 2025-04-07', 'Estado': 'Precio histórico de reserva en China, no un precio de EE. UU.' },
         ],
-        note: 'Leímos los datos de producto públicos de GMKtec y no la página renderizada; «disponible» es la marca de la propia tienda, no una garantía de existencias. El precio de oferta de $2,199.99 corresponde al modelo de 64 GB, no a una configuración de 128 GB. No encontramos un precio en euros verificado; las variantes de la UE muestran en los datos los mismos importes en USD, por eso solo indicamos USD.',
+        note: 'Leímos los datos de producto públicos de GMKtec y no la página renderizada; «disponible» es la marca de la propia tienda, no una garantía de existencias. El precio de oferta de $2,199.99 corresponde al modelo de 64 GB, no a una configuración de 128 GB. No encontramos un precio en euros verificado; las variantes de la UE muestran en los datos los mismos importes en USD, por eso solo indicamos USD. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
       },
       evidence: {
         id: 'evidence',
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec EVO-X2 가격: 128GB 게시 $3,499.99',
     seoTitle: 'GMKtec EVO-X2 가격: 128GB 게시 $3,499.99',
     intro:
-      'GMKtec EVO-X2는 AMD Ryzen AI Max+ 395와 최대 128GB 온보드 LPDDR5X-8000을 탑재한 미니 PC입니다. GMKtec 미국 스토어에서 2026-11-14에 64GB / 1TB 모델은 $2,199.99, 128GB 모델은 $3,499.99(1TB) 또는 $3,649.99(2TB)였으며, 모두 더 높은 정가와 함께 표시되었습니다. PromptQuorum은 이 기기를 직접 테스트하지 않았으며, 이 페이지는 제조사 사양과 제3자 보도에 근거합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+      'GMKtec EVO-X2는 AMD Ryzen AI Max+ 395와 최대 128GB 온보드 LPDDR5X-8000을 탑재한 미니 PC입니다. GMKtec 미국 스토어에서 2026-11-14에 64GB / 1TB 모델은 $2,199.99, 128GB 모델은 $3,499.99(1TB) 또는 $3,649.99(2TB)였으며, 모두 더 높은 정가와 함께 표시되었습니다. PromptQuorum은 이 기기를 직접 테스트하지 않았으며, 이 페이지는 제조사 사양과 제3자 보도에 근거합니다.',
     metaDescription:
       'GMKtec EVO-X2(Ryzen AI Max+ 395) 가격: 미국 스토어 64GB $2,199.99, 128GB $3,499.99~$3,649.99. 전체 사양과 대안을 정리했습니다.',
     twitterDescription:
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '128GB / 2TB (Amazon)', '미국 가격': '$3,649', '출처 및 날짜': '[Notebookcheck](https://www.notebookcheck.net/GMKtec-releases-cheaper-AMD-Strix-Halo-desktop-with-128-GB-RAM-and-96-GB-VRAM.1345433.0.html), 2026-07-18', '상태': 'Notebookcheck에 따르면 작성 시점의 Amazon 목록' },
           { '구성': '128GB (출시, 중국)', '미국 가격': 'CNY 14,999 (약 $2,060)', '출처 및 날짜': '[Notebookcheck](https://www.notebookcheck.net/Strix-Halo-GMKtec-EVO-X2-mini-PC-launches-with-a-hefty-price-tag.994291.0.html), 2025-04-07', '상태': '과거 중국 사전 주문 가격이며 미국 가격이 아님' },
         ],
-        note: '렌더링된 페이지가 아니라 GMKtec의 공개 제품 데이터를 읽었으며, \'구매 가능\'은 스토어 자체의 표시일 뿐 재고 보장이 아닙니다. $2,199.99 할인가는 64GB 모델의 가격이며 128GB 구성의 가격이 아닙니다. 검증된 유로 가격은 찾지 못했고, EU 변종도 데이터상 같은 USD 금액을 표시하므로 USD만 표기합니다.',
+        note: '렌더링된 페이지가 아니라 GMKtec의 공개 제품 데이터를 읽었으며, \'구매 가능\'은 스토어 자체의 표시일 뿐 재고 보장이 아닙니다. $2,199.99 할인가는 64GB 모델의 가격이며 128GB 구성의 가격이 아닙니다. 검증된 유로 가격은 찾지 못했고, EU 변종도 데이터상 같은 USD 금액을 표시하므로 USD만 표기합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       },
       evidence: {
         id: 'evidence',

@@ -618,7 +618,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'UM890 Pro ejecuta modelos 7B en la CPU; el ancho de banda limita 7B Q4 a unos 20 tok/s y la velocidad real es menor',
           'AOOSTAR GEM12 Pro + eGPU OCuLink desbloquea aceleración GPU sin PC de escritorio',
           'Mac Mini: el M5 Pro de 64 GB deja espacio de sobra para modelos 30B; el M6 base llega hasta 32 GB; ambos a la venta desde el 22 de septiembre de 2026',
-          'Beelink SER8 es la entrada más barata, unos $450, con 32 GB de RAM para 7B y 13B Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+          'Beelink SER8 es la entrada más barata, unos $450, con 32 GB de RAM para 7B y 13B. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
       
         snippetBlocks: [
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'UM890 Pro executa modelos 7B na CPU; a largura de banda limita o 7B Q4 a cerca de 20 tok/s e a velocidade real é menor',
           'AOOSTAR GEM12 Pro + eGPU OCuLink desbloqueia aceleração de GPU sem PC de mesa',
           'Mac Mini: o M5 Pro de 64 GB deixa bastante espaço para modelos 30B; o M6 básico chega a 32 GB; ambos disponíveis desde 22 de setembro de 2026',
-          'Beelink SER8 é a entrada mais barata, cerca de $450, com 32 GB de RAM para 7B e 13B Preços em dólares; os preços no Brasil podem variar.',
+          'Beelink SER8 é a entrada mais barata, cerca de $450, com 32 GB de RAM para 7B e 13B. Preços em dólares; os preços no Brasil podem variar.',
         ],
       
         snippetBlocks: [

@@ -1906,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Beste GPUs für lokale LLMs 2026: VRAM-Stufen, Geschwindigkeit und Preise",
     heroImage: "/images/best-gpus-for-local-llms-overview-hero-de.webp",
     seoTitle: "Beste GPU für lokale LLMs 2026: VRAM, Tempo & Preis",
-    intro: "Wählen Sie die GPU für lokale LLMs zuerst nach VRAM aus, danach nach Speichergeschwindigkeit und aktuellem Preis. In von Entwicklern gemeldeten llama.cpp-Ergebnissen erzeugt ein 7B-Modell mit Q4_0 auf einer RTX 5070 Ti mit 16 GB 176,9 Token/s und auf einer RTX 4090 mit 24 GB 186,2 Token/s – die VRAM-Stufe zählt also mehr als das Flaggschiff-Etikett. Die erfassten Neuwarenpreise liegen weit über der Marktstart-UVP; daher steht bei jeder Karte die Benchmark-Quelle und die beobachtete Preisspanne. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
+    intro: "Wählen Sie die GPU für lokale LLMs zuerst nach VRAM aus, danach nach Speichergeschwindigkeit und aktuellem Preis. In von Entwicklern gemeldeten llama.cpp-Ergebnissen erzeugt ein 7B-Modell mit Q4_0 auf einer RTX 5070 Ti mit 16 GB 176,9 Token/s und auf einer RTX 4090 mit 24 GB 186,2 Token/s – die VRAM-Stufe zählt also mehr als das Flaggschiff-Etikett. Die erfassten Neuwarenpreise liegen weit über der Marktstart-UVP; daher steht bei jeder Karte die Benchmark-Quelle und die beobachtete Preisspanne.",
     metaDescription: "In Community-Tests mit llama.cpp läuft ein 7B-Modell mit 177 Token/s auf einer RTX 5070 Ti und 186 auf einer RTX 4090. GPUs nach VRAM, Tempo und Preis.",
     publishDate: "2026-04-04",
     dateModified: "2026-11-28",
@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "gpu-tiers",
         title: "GPU-Stufen nach VRAM, Geschwindigkeit und beobachtetem Preis",
         content: [
-          "Die Tabelle zeigt jede GPU mit VRAM, der von Entwicklern gemeldeten llama.cpp-Generierungsgeschwindigkeit bei einem 7B-Modell mit Q4_0 und der US-Preisspanne aus den unten genannten Quellen. Die Geschwindigkeiten sind keine Messungen von PromptQuorum; größere Modelle oder längerer Kontext laufen langsamer.",
+          "Die Tabelle zeigt jede GPU mit VRAM, der von Entwicklern gemeldeten llama.cpp-Generierungsgeschwindigkeit bei einem 7B-Modell mit Q4_0 und der US-Preisspanne aus den unten genannten Quellen. Die Geschwindigkeiten sind keine Messungen von PromptQuorum; größere Modelle oder längerer Kontext laufen langsamer. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
           "Die Geschwindigkeit ist die Token-Generierung (tg128) für Llama 2 7B Q4_0 mit `llama-bench -ngl 99` und ohne Flash Attention, entnommen der von Nutzern eingereichten [llama.cpp-CUDA-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/15013); der Wert der RX 7900 XTX stammt aus der [llama.cpp-Vulkan-Tabelle](https://github.com/ggml-org/llama.cpp/discussions/10879). Jeder US-Preis nennt seine Grundlage. „Verkauft“ sind abgeschlossene US-eBay-Verkäufe laut InsiderLLM ([Gebraucht-GPU-Ratgeber](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/): RTX 3060, 17.–26. November 2026; RTX 3090, 13.–23. November; [Preistracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/): RTX 4090, Oktober; RTX 5090, 6.–25. November). „Ab“ ist der niedrigste Angebotspreis einer neuen Karte am 21. Dezember 2026 ([Tom's Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)). „Amazon“ ist der Neupreis bei Amazon US, der Gebraucht-Median der RX 7900 XTX ein Angebotspreis bei eBay US, beides Stand 7. November ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)). Angebots- und Verkaufspreise sind nicht gleichwertig, und keiner ist ein Angebot oder eine Zusage; prüfen Sie die aktuellen Listings.",
         ],
         rows: [
@@ -2375,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: "Meilleurs GPU pour LLM locaux en 2026 : paliers de VRAM, vitesse et prix",
     heroImage: "/images/best-gpus-for-local-llms-overview-hero-fr.webp",
     seoTitle: "Meilleur GPU pour LLM local 2026 : VRAM, vitesse, prix",
-    intro: "Choisissez le GPU pour vos LLM locaux d’abord selon la VRAM, puis selon la vitesse mémoire et le prix actuel. Dans les résultats llama.cpp rapportés par des développeurs, un modèle 7B en Q4_0 génère 176.9 tokens/s sur une RTX 5070 Ti de 16 Go et 186.2 tokens/s sur une RTX 4090 de 24 Go : le palier de VRAM compte plus que l’étiquette haut de gamme. Les prix relevés pour les cartes neuves sont très supérieurs au prix de lancement conseillé ; chaque carte est donc associée à sa source de benchmark et à sa fourchette de prix observée. Prix en dollars US ; les prix en France peuvent varier.",
+    intro: "Choisissez le GPU pour vos LLM locaux d’abord selon la VRAM, puis selon la vitesse mémoire et le prix actuel. Dans les résultats llama.cpp rapportés par des développeurs, un modèle 7B en Q4_0 génère 176.9 tokens/s sur une RTX 5070 Ti de 16 Go et 186.2 tokens/s sur une RTX 4090 de 24 Go : le palier de VRAM compte plus que l’étiquette haut de gamme. Les prix relevés pour les cartes neuves sont très supérieurs au prix de lancement conseillé ; chaque carte est donc associée à sa source de benchmark et à sa fourchette de prix observée.",
     metaDescription: "Dans les tests communautaires llama.cpp, un modèle 7B tourne à 177 tok/s sur une RTX 5070 Ti et 186 sur une RTX 4090. GPU comparés : VRAM, vitesse, prix.",
     publishDate: "2026-04-04",
     dateModified: "2026-11-28",
@@ -2486,7 +2486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Palier 12 Go : LLM locaux d’entrée de gamme",
         content: [
           "**RTX 5070 (12 Go) :** 127.5 tok/s sur le test 7B (rapporté par des développeurs). NVIDIA indique une puissance graphique totale de 250 W pour la [RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/). Convient aux modèles denses jusqu’à environ 14B en Q4 (estimation).",
-          "**RTX 3060 (12 Go), d’occasion :** 75.6 tok/s sur le même test. Plus lente, mais avec les mêmes 12 Go de capacité ; d’occasion, elle s’est vendue 310–350 $ US (médiane 330 $ US ; 209 ventes sur eBay États-Unis, 17-26 novembre 2026) selon le [guide des GPU d’occasion d’InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/).",
+          "**RTX 3060 (12 Go), d’occasion :** 75.6 tok/s sur le même test. Plus lente, mais avec les mêmes 12 Go de capacité ; d’occasion, elle s’est vendue 310–350 $ US (médiane 330 $ US ; 209 ventes sur eBay États-Unis, 17-26 novembre 2026) selon le [guide des GPU d’occasion d’InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/). Prix en dollars US ; les prix en France peuvent varier.",
           "**Cartes de 8 Go :** une RTX 4060 Ti (8 Go) atteint 63.9 tok/s, mais 8 Go limitent à des modèles d’environ 7–8B en Q4 avec un contexte court (estimation). Préférez 12 Go ou plus.",
         ],
       },

@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini PC': 'GMKtec EVO-X2', 'Memoria': '64 GB o 128 GB', 'Precio (USD)': '$2.199,99 / $3.499,99–3.649,99', 'Fuente del precio': 'Tienda EE. UU. GMKtec, 2026-12-05 / 2026-11-14' },
           { 'Mini PC': 'AOOSTAR NEX', 'Memoria': '64 GB, SSD 1 TB', 'Precio (USD)': '$1.999', 'Fuente del precio': 'Banner de la tienda AOOSTAR, 2026-12-05' },
         ],
-        note: 'Los precios son de tiendas de EE. UU. en USD en las fechas indicadas, sin convertir a otros países; los impuestos y los costos de importación los cambian. El precio de Beelink es su precio de reserva de 2025; confirma el precio actual antes de comprar.',
+        note: 'Los precios son de tiendas de EE. UU. en USD en las fechas indicadas, sin convertir a otros países; los impuestos y los costos de importación los cambian. El precio de Beelink es su precio de reserva de 2025; confirma el precio actual antes de comprar. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'minisforum-ms-s1-max': {
         id: 'minisforum-ms-s1-max',
         title: 'Minisforum MS-S1 MAX: 128 GB con doble 10GbE',
-        content: 'El MS-S1 MAX se lanzó con 128 GB de memoria y un SSD de 2 TB. En mayo de 2026 se añadió una versión de 64 GB con el mismo SSD, a un precio de lanzamiento de $2.639 ([Notebookcheck](https://www.notebookcheck.net/Powerful-Minisforum-MS-S1-Max-mini-PC-gets-a-lower-priced-64GB-RAM-config.1303111.0.html), 22 de mayo de 2026); la tienda de Minisforum solo mostraba la de 128 GB en la consulta del 2026-12-26. Para esa versión indicaba $2.919,90, agotada el 2026-12-05. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+        content: 'El MS-S1 MAX se lanzó con 128 GB de memoria y un SSD de 2 TB. En mayo de 2026 se añadió una versión de 64 GB con el mismo SSD, a un precio de lanzamiento de $2.639 ([Notebookcheck](https://www.notebookcheck.net/Powerful-Minisforum-MS-S1-Max-mini-PC-gets-a-lower-priced-64GB-RAM-config.1303111.0.html), 22 de mayo de 2026); la tienda de Minisforum solo mostraba la de 128 GB en la consulta del 2026-12-26. Para esa versión indicaba $2.919,90, agotada el 2026-12-05.',
         items: [
           '**Chip:** AMD Ryzen AI Max+ 395 con gráficos Radeon 8060S.',
           '**Memoria:** hasta 128 GB de LPDDR5x-8000, cuatro canales; en mayo de 2026 se añadió una versión de 64 GB.',
@@ -1040,7 +1040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini PC': 'GMKtec EVO-X2', 'Memória': '64 GB ou 128 GB', 'Preço (USD)': 'US$ 2.199,99 / US$ 3.499,99–3.649,99', 'Fonte do preço': 'Loja EUA GMKtec, 2026-12-05 / 2026-11-14' },
           { 'Mini PC': 'AOOSTAR NEX', 'Memória': '64 GB, SSD 1 TB', 'Preço (USD)': 'US$ 1.999', 'Fonte do preço': 'Banner da loja AOOSTAR, 2026-12-05' },
         ],
-        note: 'Os preços são de lojas dos EUA em USD nas datas indicadas, sem conversão para outros países; impostos e custos de importação os alteram, e no Brasil eles podem variar bastante. O preço da Beelink é o de pré-venda de 2025; confirme o preço atual antes de comprar.',
+        note: 'Os preços são de lojas dos EUA em USD nas datas indicadas, sem conversão para outros países; impostos e custos de importação os alteram, e no Brasil eles podem variar bastante. O preço da Beelink é o de pré-venda de 2025; confirme o preço atual antes de comprar. Preços em dólares; os preços no Brasil podem variar.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -1068,7 +1068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'minisforum-ms-s1-max': {
         id: 'minisforum-ms-s1-max',
         title: 'Minisforum MS-S1 MAX: 128 GB com 10GbE duplo',
-        content: 'O MS-S1 MAX foi lançado com 128 GB de memória e SSD de 2 TB. Em maio de 2026 foi adicionada uma versão de 64 GB com o mesmo SSD, com preço de lançamento de US$ 2.639 ([Notebookcheck](https://www.notebookcheck.net/Powerful-Minisforum-MS-S1-Max-mini-PC-gets-a-lower-priced-64GB-RAM-config.1303111.0.html), 22 de maio de 2026); a loja da Minisforum mostrava apenas a versão de 128 GB na consulta de 2026-12-26. O preço dela na loja era US$ 2.919,90, exibida como esgotada em 2026-12-05. Preços em dólares; os preços no Brasil podem variar.',
+        content: 'O MS-S1 MAX foi lançado com 128 GB de memória e SSD de 2 TB. Em maio de 2026 foi adicionada uma versão de 64 GB com o mesmo SSD, com preço de lançamento de US$ 2.639 ([Notebookcheck](https://www.notebookcheck.net/Powerful-Minisforum-MS-S1-Max-mini-PC-gets-a-lower-priced-64GB-RAM-config.1303111.0.html), 22 de maio de 2026); a loja da Minisforum mostrava apenas a versão de 128 GB na consulta de 2026-12-26. O preço dela na loja era US$ 2.919,90, exibida como esgotada em 2026-12-05.',
         items: [
           '**Chip:** AMD Ryzen AI Max+ 395 com gráficos Radeon 8060S.',
           '**Memória:** até 128 GB de LPDDR5x-8000, quad-channel; em maio de 2026 foi adicionada uma versão de 64 GB.',
@@ -1285,7 +1285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Bester AMD-Mini-PC für lokale LLMs 2026: Ryzen AI Max+ 395 im Vergleich',
     seoTitle: 'AMD-Mini-PC für lokale LLMs 2026: Ryzen AI Max+ 395',
     metaDescription: 'Bester AMD-Mini-PC für lokale LLMs: MS-S1 MAX, GTR9 Pro, EVO-X2, AOOSTAR NEX. Belegte Tokens/s, Preise mit Datum, 128 GB gemeinsamer Speicher.',
-    intro: '**AMD-Mini-PCs mit Ryzen AI Max+ 395 teilen 64–128 GB Speicher zwischen CPU und GPU und laden deshalb Modelle, die in keine 24-GB-Grafikkarte passen; die Geschwindigkeit hängt aber vom Modelltyp ab: Ein dichtes 70B-Modell lief mit etwa 5 Tokens pro Sekunde, Mixture-of-Experts-Modelle mit 34–78 Tokens pro Sekunde in veröffentlichten llama.cpp-Tests.** Vier hier verglichene Mini-PCs nutzen diesen Chip: Minisforum MS-S1 MAX, Beelink GTR9 Pro, GMKtec EVO-X2 und AOOSTAR NEX. Die Preise haben sich stark verändert, deshalb steht bei jedem Preis die Quelle samt Abrufdatum. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+    intro: '**AMD-Mini-PCs mit Ryzen AI Max+ 395 teilen 64–128 GB Speicher zwischen CPU und GPU und laden deshalb Modelle, die in keine 24-GB-Grafikkarte passen; die Geschwindigkeit hängt aber vom Modelltyp ab: Ein dichtes 70B-Modell lief mit etwa 5 Tokens pro Sekunde, Mixture-of-Experts-Modelle mit 34–78 Tokens pro Sekunde in veröffentlichten llama.cpp-Tests.** Vier hier verglichene Mini-PCs nutzen diesen Chip: Minisforum MS-S1 MAX, Beelink GTR9 Pro, GMKtec EVO-X2 und AOOSTAR NEX. Die Preise haben sich stark verändert, deshalb steht bei jedem Preis die Quelle samt Abrufdatum.',
     heroImage: '/images/best-amd-mini-pc-local-llm-2026-comparison-hero-de.webp',
     publishDate: '2026-05-17',
     dateModified: '2026-12-05',
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini-PC': 'GMKtec EVO-X2', 'Speicher': '64 GB oder 128 GB', 'Preis (USD)': '2.199,99 $ / 3.499,99–3.649,99 $', 'Preisquelle': 'GMKtec-US-Shop, 2026-12-05 / 2026-11-14' },
           { 'Mini-PC': 'AOOSTAR NEX', 'Speicher': '64 GB, 1 TB SSD', 'Preis (USD)': '1.999 $', 'Preisquelle': 'Banner im AOOSTAR-Shop, 2026-12-05' },
         ],
-        note: 'Die Preise sind US-Shop-Preise in USD am genannten Abrufdatum und nicht in andere Währungen umgerechnet; Steuern und Einfuhrkosten verändern sie. Der Beelink-Preis ist der Vorbestellpreis von 2025; prüfen Sie den aktuellen Preis vor dem Kauf.',
+        note: 'Die Preise sind US-Shop-Preise in USD am genannten Abrufdatum und nicht in andere Währungen umgerechnet; Steuern und Einfuhrkosten verändern sie. Der Beelink-Preis ist der Vorbestellpreis von 2025; prüfen Sie den aktuellen Preis vor dem Kauf. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleur mini PC AMD pour LLM locaux 2026 : Ryzen AI Max+ 395 comparés',
     seoTitle: 'Mini PC AMD pour LLM locaux 2026 : Ryzen AI Max+ 395',
     metaDescription: 'Meilleur mini PC AMD pour LLM locaux : MS-S1 MAX, GTR9 Pro, EVO-X2, AOOSTAR NEX. Tok/s sourcés, prix datés, 128 Go de mémoire partagée et réglages.',
-    intro: '**Les mini PC AMD Ryzen AI Max+ 395 partagent 64–128 Go de mémoire entre le CPU et le GPU : ils chargent des modèles qu\'aucune carte graphique de 24 Go ne contient, mais la vitesse dépend du type de modèle. Un modèle dense de 70B a tourné à environ 5 tokens par seconde, les modèles à mélange d\'experts à 34–78 tokens par seconde dans des tests llama.cpp publiés.** Quatre mini PC comparés ici utilisent cette puce : Minisforum MS-S1 MAX, Beelink GTR9 Pro, GMKtec EVO-X2 et AOOSTAR NEX. Les prix ont fortement varié ; chaque prix ci-dessous indique donc sa source et sa date de consultation. Prix en dollars US ; les prix en France peuvent varier.',
+    intro: '**Les mini PC AMD Ryzen AI Max+ 395 partagent 64–128 Go de mémoire entre le CPU et le GPU : ils chargent des modèles qu\'aucune carte graphique de 24 Go ne contient, mais la vitesse dépend du type de modèle. Un modèle dense de 70B a tourné à environ 5 tokens par seconde, les modèles à mélange d\'experts à 34–78 tokens par seconde dans des tests llama.cpp publiés.** Quatre mini PC comparés ici utilisent cette puce : Minisforum MS-S1 MAX, Beelink GTR9 Pro, GMKtec EVO-X2 et AOOSTAR NEX. Les prix ont fortement varié ; chaque prix ci-dessous indique donc sa source et sa date de consultation.',
     heroImage: '/images/best-amd-mini-pc-local-llm-2026-comparison-hero-fr.webp',
     publishDate: '2026-05-17',
     dateModified: '2026-12-05',
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini PC': 'GMKtec EVO-X2', 'Mémoire': '64 Go ou 128 Go', 'Prix (USD)': '2 199,99 $ / 3 499,99–3 649,99 $', 'Source du prix': 'Boutique US GMKtec, 2026-12-05 / 2026-11-14' },
           { 'Mini PC': 'AOOSTAR NEX', 'Mémoire': '64 Go, SSD 1 To', 'Prix (USD)': '1 999 $', 'Source du prix': 'Bannière boutique AOOSTAR, 2026-12-05' },
         ],
-        note: 'Les prix sont ceux des boutiques américaines en USD aux dates indiquées, sans conversion pour d\'autres pays ; taxes et frais d\'importation les modifient. Le prix Beelink est son prix de précommande de 2025 ; vérifiez le prix actuel avant d\'acheter.',
+        note: 'Les prix sont ceux des boutiques américaines en USD aux dates indiquées, sans conversion pour d\'autres pays ; taxes et frais d\'importation les modifient. Le prix Beelink est son prix de précommande de 2025 ; vérifiez le prix actuel avant d\'acheter. Prix en dollars US ; les prix en France peuvent varier.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ローカルLLM向けAMDミニPC2026：AI Max+ 395比較',
     seoTitle: 'ローカルLLM用AMDミニPC2026：AI Max+ 395',
     metaDescription: 'ローカルLLM向けAMDミニPCを比較：MS-S1 MAX、GTR9 Pro、EVO-X2、AOOSTAR NEX。出典付きのtok/s、日付入りの価格、128GBメモリを整理。',
-    intro: '**AMD Ryzen AI Max+ 395搭載ミニPCは、64〜128GBのメモリをCPUとGPUで共有するため、24GBのグラフィックスカードに収まらないモデルも読み込めます。ただし速度はモデルの種類で変わり、公開されたllama.cppのテストでは、密な70Bモデルが毎秒約5トークン、Mixture of Expertsモデルが毎秒34〜78トークンでした。** ここで比較する、このチップを使うミニPCは、Minisforum MS-S1 MAX、Beelink GTR9 Pro、GMKtec EVO-X2、AOOSTAR NEXの4つです。価格は大きく変動しているため、以下の価格には出典と確認日を付けています。価格は米ドル表記です。価格は地域や販売店により異なります。',
+    intro: '**AMD Ryzen AI Max+ 395搭載ミニPCは、64〜128GBのメモリをCPUとGPUで共有するため、24GBのグラフィックスカードに収まらないモデルも読み込めます。ただし速度はモデルの種類で変わり、公開されたllama.cppのテストでは、密な70Bモデルが毎秒約5トークン、Mixture of Expertsモデルが毎秒34〜78トークンでした。** ここで比較する、このチップを使うミニPCは、Minisforum MS-S1 MAX、Beelink GTR9 Pro、GMKtec EVO-X2、AOOSTAR NEXの4つです。価格は大きく変動しているため、以下の価格には出典と確認日を付けています。',
     heroImage: '/images/best-amd-mini-pc-local-llm-2026-comparison-hero-ja.webp',
     publishDate: '2026-05-17',
     dateModified: '2026-12-05',
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ミニPC': 'GMKtec EVO-X2', 'メモリ': '64GBまたは128GB', '価格（USD）': '2,199.99ドル / 3,499.99〜3,649.99ドル', '価格の出典': 'GMKtec米国ストア、2026-12-05 / 2026-11-14' },
           { 'ミニPC': 'AOOSTAR NEX', 'メモリ': '64GB、SSD 1TB', '価格（USD）': '1,999ドル', '価格の出典': 'AOOSTARストアのバナー、2026-12-05' },
         ],
-        note: '価格は表示した日付に確認した米国ストアのUSD価格で、他国向けには換算していません。税や輸入費用で変わります。Beelinkの価格は2025年の予約価格です。購入前に最新価格を確認してください。',
+        note: '価格は表示した日付に確認した米国ストアのUSD価格で、他国向けには換算していません。税や輸入費用で変わります。Beelinkの価格は2025年の予約価格です。購入前に最新価格を確認してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -2595,7 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '미니 PC': 'GMKtec EVO-X2', '메모리': '64GB 또는 128GB', '가격(USD)': '$2,199.99 / $3,499.99–3,649.99', '가격 출처': 'GMKtec 미국 스토어, 2026-12-05 / 2026-11-14' },
           { '미니 PC': 'AOOSTAR NEX', '메모리': '64GB, SSD 1TB', '가격(USD)': '$1,999', '가격 출처': 'AOOSTAR 스토어 배너, 2026-12-05' },
         ],
-        note: '가격은 표시한 날짜에 확인한 미국 스토어의 USD 가격이며 다른 나라 기준으로 환산하지 않았습니다. 세금과 수입 비용에 따라 달라집니다. Beelink 가격은 2025년 예약 가격이므로 구매 전에 현재 가격을 확인하십시오.',
+        note: '가격은 표시한 날짜에 확인한 미국 스토어의 USD 가격이며 다른 나라 기준으로 환산하지 않았습니다. 세금과 수입 비용에 따라 달라집니다. Beelink 가격은 2025년 예약 가격이므로 구매 전에 현재 가격을 확인하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -2623,7 +2623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'minisforum-ms-s1-max': {
         id: 'minisforum-ms-s1-max',
         title: 'Minisforum MS-S1 MAX: 128GB와 10GbE 2개',
-        content: 'MS-S1 MAX는 128GB 메모리와 2TB SSD로 출시되었습니다. 2026년 5월 같은 SSD의 64GB 버전이 출시가 $2,639에 추가되었습니다([Notebookcheck](https://www.notebookcheck.net/Powerful-Minisforum-MS-S1-Max-mini-PC-gets-a-lower-priced-64GB-RAM-config.1303111.0.html), 2026년 5월 22일). 2026-12-26 확인 시 Minisforum 스토어에는 128GB 버전만 있었습니다. 해당 버전의 스토어 가격은 $2,919.90이었고 2026-12-05에는 품절로 표시되었습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+        content: 'MS-S1 MAX는 128GB 메모리와 2TB SSD로 출시되었습니다. 2026년 5월 같은 SSD의 64GB 버전이 출시가 $2,639에 추가되었습니다([Notebookcheck](https://www.notebookcheck.net/Powerful-Minisforum-MS-S1-Max-mini-PC-gets-a-lower-priced-64GB-RAM-config.1303111.0.html), 2026년 5월 22일). 2026-12-26 확인 시 Minisforum 스토어에는 128GB 버전만 있었습니다. 해당 버전의 스토어 가격은 $2,919.90이었고 2026-12-05에는 품절로 표시되었습니다.',
         items: [
           '**칩:** Radeon 8060S 그래픽의 AMD Ryzen AI Max+ 395.',
           '**메모리:** 최대 128GB LPDDR5x-8000, 쿼드 채널. 2026년 5월에 64GB 버전이 추가되었습니다.',

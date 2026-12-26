@@ -2320,7 +2320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'melhor hub casa inteligente japão',
     ],
     leadAnswerBlock:
-      "**O Home Assistant Green (US$ 199/€179) é o melhor hub de casa inteligente no geral para 2026 se você quer controle local máximo e espaço para IA local — ele roda a plataforma Home Assistant de verdade, mas vem sem rádio Zigbee/Thread/Z-Wave embutido, então reserve orçamento para um dongle USB extra.** O Hubitat Elevation C-8 Pro (US$ 184,95, confirmado em hubitat.com em 18/10/2026 — ligeiramente abaixo dos US$ 188,95 citados em agosto; envia apenas para os 48 estados contíguos dos EUA) é a melhor escolha se você quer automação local tipo eletrodoméstico sem manter um sistema estilo Linux. O Homey Pro (US$ 449) é a melhor solução premium tudo-em-um para compradores dispostos a pagar cerca de 2,3 vezes o preço do Home Assistant Green pelo conjunto de rádios embutidos mais amplo e a menor configuração DIY. O Aqara Hub M3 (PMSR US$ 219,99, geralmente ~US$ 159,99 em promoção) serve para famílias já investidas no ecossistema Aqara. O IKEA DIRIGERA (US$ 139,99) é o ponto de entrada genuíno mais barato, com seu próprio guia dedicado neste site. Preços em dólares; os preços no Brasil podem variar.",
+      "**O Home Assistant Green (US$ 199/€179) é o melhor hub de casa inteligente no geral para 2026 se você quer controle local máximo e espaço para IA local — ele roda a plataforma Home Assistant de verdade, mas vem sem rádio Zigbee/Thread/Z-Wave embutido, então reserve orçamento para um dongle USB extra.** O Hubitat Elevation C-8 Pro (US$ 184,95, confirmado em hubitat.com em 18/10/2026 — ligeiramente abaixo dos US$ 188,95 citados em agosto; envia apenas para os 48 estados contíguos dos EUA) é a melhor escolha se você quer automação local tipo eletrodoméstico sem manter um sistema estilo Linux. O Homey Pro (US$ 449) é a melhor solução premium tudo-em-um para compradores dispostos a pagar cerca de 2,3 vezes o preço do Home Assistant Green pelo conjunto de rádios embutidos mais amplo e a menor configuração DIY. O Aqara Hub M3 (PMSR US$ 219,99, geralmente ~US$ 159,99 em promoção) serve para famílias já investidas no ecossistema Aqara. O IKEA DIRIGERA (US$ 139,99) é o ponto de entrada genuíno mais barato, com seu próprio guia dedicado neste site.",
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor hub de casa inteligente para controle local em 2026?',
@@ -2369,7 +2369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'O Home Assistant Green (US$ 199/€179) é o melhor hub de casa inteligente no geral para controle local e potencial de IA local em 2026, com o Hubitat Elevation C-8 Pro (US$ 184,95) como alternativa mais simples sem trabalho manual e o Homey Pro (US$ 449) como opção premium tudo-em-um.' },
+      { type: 'one-sentence', content: 'O Home Assistant Green (US$ 199/€179) é o melhor hub de casa inteligente no geral para controle local e potencial de IA local em 2026, com o Hubitat Elevation C-8 Pro (US$ 184,95) como alternativa mais simples sem trabalho manual e o Homey Pro (US$ 449) como opção premium tudo-em-um. Preços em dólares; os preços no Brasil podem variar.' },
       { type: 'plain-terms', content: 'Um hub de casa inteligente é a caixa que conversa com seus dispositivos e executa suas automações sem precisar de internet. Este guia compara cinco modelos atuais — quais protocolos eles suportam de fábrica, quanto custam hoje e qual perfil de compra realmente combina com cada um — sem afirmar que a PromptQuorum testou algum deles.' },
     ],
     sections: {
@@ -3452,7 +3452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '日本向け スマートホームハブ おすすめ',
     ],
     leadAnswerBlock:
-      '**最大限のローカル制御とローカルAIの余地を望むなら、Home Assistant Green（$199/€179）が2026年の総合ベストのスマートホームハブだ——本物のHome Assistantプラットフォームを実行するが、Zigbee/Thread/Z-Wave無線が内蔵されていないため、追加でUSBドングルの予算を見込む必要がある。** Linux風システムを維持せずに家電のようなローカルオートメーションが欲しいなら、Hubitat Elevation C-8 Pro（$184.95）が最良の選択だ。Homey Pro（$449）は、最も幅広い内蔵無線セットと最小限のDIY設定のためにHome Assistant Greenの約2.3倍の価格を払う買い手にとって最良のプレミアム・オールインワンだ。Aqara Hub M3（希望小売価格$219.99、セール時はしばしば約$159.99）は、すでにAqaraエコシステムに深く投資している家庭に向いている。IKEA DIRIGERA（$139.99）は最も安価な本物の入門選択肢で、このサイトに専用の詳細ガイドがある。価格は米ドル表記です。価格は地域や販売店により異なります。',
+      '**最大限のローカル制御とローカルAIの余地を望むなら、Home Assistant Green（$199/€179）が2026年の総合ベストのスマートホームハブだ——本物のHome Assistantプラットフォームを実行するが、Zigbee/Thread/Z-Wave無線が内蔵されていないため、追加でUSBドングルの予算を見込む必要がある。** Linux風システムを維持せずに家電のようなローカルオートメーションが欲しいなら、Hubitat Elevation C-8 Pro（$184.95）が最良の選択だ。Homey Pro（$449）は、最も幅広い内蔵無線セットと最小限のDIY設定のためにHome Assistant Greenの約2.3倍の価格を払う買い手にとって最良のプレミアム・オールインワンだ。Aqara Hub M3（希望小売価格$219.99、セール時はしばしば約$159.99）は、すでにAqaraエコシステムに深く投資している家庭に向いている。IKEA DIRIGERA（$139.99）は最も安価な本物の入門選択肢で、このサイトに専用の詳細ガイドがある。',
     quickAnswerTop: {
       ja: {
         question: '2026年、ローカル制御向けの最良のスマートホームハブは何ですか？',
@@ -3501,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '2026年、ローカル制御とローカルAIの可能性において総合ベストのスマートホームハブはHome Assistant Green（$199/€179）であり、Hubitat Elevation C-8 Pro（$184.95）は手間のかからないよりシンプルな代替、Homey Pro（$449）はプレミアム・オールインワンの選択肢だ。' },
+      { type: 'one-sentence', content: '2026年、ローカル制御とローカルAIの可能性において総合ベストのスマートホームハブはHome Assistant Green（$199/€179）であり、Hubitat Elevation C-8 Pro（$184.95）は手間のかからないよりシンプルな代替、Homey Pro（$449）はプレミアム・オールインワンの選択肢だ。価格は米ドル表記です。価格は地域や販売店により異なります。' },
       { type: 'plain-terms', content: 'スマートホームハブとは、インターネットを必要とせずにあなたのデバイスと会話し、オートメーションを実行する箱のことだ。本ガイドは現行の5製品を比較する——標準でどのプロトコルに対応するか、今いくらするか、それぞれが実際にどの購入プロファイルに合うか——ただしPromptQuorumがそのいずれかをテストしたとは主張しない。' },
     ],
     sections: {
@@ -4018,7 +4018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '일본 스마트홈 허브 추천',
     ],
     leadAnswerBlock:
-      '**최대한의 로컬 제어와 로컬 AI 여지를 원한다면 Home Assistant Green($199/€179)이 2026년 종합 최고의 스마트홈 허브다 — 실제 Home Assistant 플랫폼을 실행하지만 Zigbee/Thread/Z-Wave 무선이 내장되어 있지 않으므로 USB 동글 예산을 추가로 잡아야 한다.** Linux 방식 시스템을 유지하지 않고 가전제품 같은 로컬 자동화를 원한다면 Hubitat Elevation C-8 Pro($184.95)가 최선의 선택이다. Homey Pro($449)는 가장 폭넓은 내장 무선 세트와 최소한의 DIY 설정을 위해 Home Assistant Green 가격의 약 2.3배를 지불할 의향이 있는 구매자에게 최고의 프리미엄 올인원이다. Aqara Hub M3(권장 소비자가 $219.99, 세일 시 보통 ~$159.99)는 이미 Aqara 생태계에 깊이 투자한 가정에 적합하다. IKEA DIRIGERA($139.99)는 가장 저렴한 진짜 진입점이며, 이 사이트에 전용 가이드가 있다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+      '**최대한의 로컬 제어와 로컬 AI 여지를 원한다면 Home Assistant Green($199/€179)이 2026년 종합 최고의 스마트홈 허브다 — 실제 Home Assistant 플랫폼을 실행하지만 Zigbee/Thread/Z-Wave 무선이 내장되어 있지 않으므로 USB 동글 예산을 추가로 잡아야 한다.** Linux 방식 시스템을 유지하지 않고 가전제품 같은 로컬 자동화를 원한다면 Hubitat Elevation C-8 Pro($184.95)가 최선의 선택이다. Homey Pro($449)는 가장 폭넓은 내장 무선 세트와 최소한의 DIY 설정을 위해 Home Assistant Green 가격의 약 2.3배를 지불할 의향이 있는 구매자에게 최고의 프리미엄 올인원이다. Aqara Hub M3(권장 소비자가 $219.99, 세일 시 보통 ~$159.99)는 이미 Aqara 생태계에 깊이 투자한 가정에 적합하다. IKEA DIRIGERA($139.99)는 가장 저렴한 진짜 진입점이며, 이 사이트에 전용 가이드가 있다.',
     quickAnswerTop: {
       ko: {
         question: '2026년 로컬 제어를 위한 최고의 스마트홈 허브는 무엇인가요?',
@@ -4067,7 +4067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant Green($199/€179)은 2026년 로컬 제어와 로컬 AI 잠재력 면에서 종합 최고의 스마트홈 허브이며, Hubitat Elevation C-8 Pro($184.95)는 수고가 적은 더 단순한 대안, Homey Pro($449)는 프리미엄 올인원 옵션이다.' },
+      { type: 'one-sentence', content: 'Home Assistant Green($199/€179)은 2026년 로컬 제어와 로컬 AI 잠재력 면에서 종합 최고의 스마트홈 허브이며, Hubitat Elevation C-8 Pro($184.95)는 수고가 적은 더 단순한 대안, Homey Pro($449)는 프리미엄 올인원 옵션이다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.' },
       { type: 'plain-terms', content: '스마트홈 허브는 인터넷 없이도 당신의 기기와 대화하고 자동화를 실행하는 상자다. 이 가이드는 현재 판매 중인 다섯 가지 제품을 비교한다 — 기본으로 어떤 프로토콜을 지원하는지, 지금 얼마인지, 각각 실제로 어떤 구매 프로필에 맞는지 — 다만 PromptQuorum이 그중 어느 것도 테스트했다고 주장하지는 않는다.' },
     ],
     sections: {

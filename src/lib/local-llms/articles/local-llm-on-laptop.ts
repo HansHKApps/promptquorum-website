@@ -1043,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Getting Started",
     "title": "Lokales LLM auf dem Laptop: Was auf 8 GB, 16 GB und Apple Silicon läuft (2026)",
     "seoTitle": "Lokales LLM auf Laptop (2026): 8 GB, 16 GB, Apple Silicon",
-    "intro": "Sie können ein lokales LLM auf einem Laptop mit 8 GB RAM ausführen: Ein 3B–4B-Modell mit Q4_K_M läuft bei Dual-Channel-RAM mit geschätzten 15–30 tok/s, ein Laptop mit 16 GB schafft 8B-Modelle mit geschätzten 8–15 tok/s. Apple Silicon ist schneller, weil der Unified Memory mehr Bandbreite bietet. Die Geschwindigkeiten sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen; Temperatur und Akku begrenzen, wie lange ein Laptop sie durchhält. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
+    "intro": "Sie können ein lokales LLM auf einem Laptop mit 8 GB RAM ausführen: Ein 3B–4B-Modell mit Q4_K_M läuft bei Dual-Channel-RAM mit geschätzten 15–30 tok/s, ein Laptop mit 16 GB schafft 8B-Modelle mit geschätzten 8–15 tok/s. Apple Silicon ist schneller, weil der Unified Memory mehr Bandbreite bietet. Die Geschwindigkeiten sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen; Temperatur und Akku begrenzen, wie lange ein Laptop sie durchhält.",
     "metaDescription": "Lokales LLM auf dem Laptop: Was in 8 GB, 16 GB und Apple Silicon passt, geschätzte tok/s aus der Speicherbandbreite sowie Thermik, Akku und Quantisierung.",
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-de.webp",
     "twitterDescription": "Lokales LLM auf dem Laptop: 8 GB RAM schaffen ein 3B–4B-Modell mit gesch. 15–30 tok/s, 16 GB ein 8B-Modell mit gesch. 8–15 tok/s. Schätzungen aus der Speicherbandbreite, keine Labortests.",
@@ -1972,7 +1972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Getting Started",
     "title": "LLM local sur ordinateur portable : ce qui tourne avec 8 GB, 16 GB et Apple Silicon (2026)",
     "seoTitle": "LLM local sur portable (2026) : 8 GB, 16 GB, Apple Silicon",
-    "intro": "Vous pouvez faire tourner un LLM local sur un portable avec 8 GB de RAM : un modèle 3B–4B en Q4_K_M atteint 15–30 tok/s estimés en RAM dual-channel, et un portable de 16 GB fait tourner des modèles 8B à 8–15 tok/s estimés. Apple Silicon est plus rapide, car sa mémoire unifiée offre plus de bande passante. Ces vitesses sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire ; la chaleur et la batterie limitent la durée pendant laquelle un portable les maintient. Prix en dollars US ; les prix en France peuvent varier.",
+    "intro": "Vous pouvez faire tourner un LLM local sur un portable avec 8 GB de RAM : un modèle 3B–4B en Q4_K_M atteint 15–30 tok/s estimés en RAM dual-channel, et un portable de 16 GB fait tourner des modèles 8B à 8–15 tok/s estimés. Apple Silicon est plus rapide, car sa mémoire unifiée offre plus de bande passante. Ces vitesses sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire ; la chaleur et la batterie limitent la durée pendant laquelle un portable les maintient.",
     "metaDescription": "LLM local sur portable : ce qui tient dans 8 GB, 16 GB et Apple Silicon, tok/s estimés d'après la bande passante mémoire, chaleur et batterie.",
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-fr.webp",
     "twitterDescription": "LLM local sur portable : 8 GB de RAM font tourner un modèle 3B–4B à 15–30 tok/s est., 16 GB un 8B à 8–15 tok/s est. Estimations tirées de la bande passante mémoire, pas de tests en labo.",
@@ -2901,7 +2901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Getting Started",
     "title": "ノートパソコンでローカルLLMを動かす：メモリ8GBと16GBとMacの目安（2026）",
     "seoTitle": "ノートパソコンのローカルLLM：メモリ8GBと16GBの目安",
-    "intro": "RAM 8 GBのノートPCでもローカルLLMは動きます。Q4_K_Mの3B–4Bモデルはデュアルチャネル RAMで推定15–30 tok/s、16 GBのノートPCなら8Bモデルが推定8–15 tok/sです。Apple Siliconはユニファイドメモリの帯域が広いため、より高速です。速度はメモリ帯域から導いたPromptQuorumの推定値で、実験室での実測値ではありません。発熱とバッテリーにより、ノートPCが速度を維持できる時間は限られます。価格は米ドル表記です。価格は地域や販売店により異なります。",
+    "intro": "RAM 8 GBのノートPCでもローカルLLMは動きます。Q4_K_Mの3B–4Bモデルはデュアルチャネル RAMで推定15–30 tok/s、16 GBのノートPCなら8Bモデルが推定8–15 tok/sです。Apple Siliconはユニファイドメモリの帯域が広いため、より高速です。速度はメモリ帯域から導いたPromptQuorumの推定値で、実験室での実測値ではありません。発熱とバッテリーにより、ノートPCが速度を維持できる時間は限られます。",
     "metaDescription": "ノートPCで動くローカルLLMを、8GB・16GB・Apple Silicon別に解説。メモリ帯域から求めた推定tok/s、発熱、バッテリー、量子化もまとめます。",
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ja.webp",
     "twitterDescription": "ノートPCのローカルLLM：RAM 8 GBなら3B–4Bモデルが推定15–30 tok/s、16 GBなら8Bが推定8–15 tok/s。数値はメモリ帯域からの推定で、実測ではありません。",
@@ -5385,7 +5385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Portátil frente a sobremesa para LLMs locales 2026](/es/local-llms/laptop-vs-desktop-local-llm) -- Guía de compra: comparación de rendimiento, análisis de costes y qué plataforma elegir.",
           "[MLX frente a Ollama frente a llama.cpp en Mac 2026](/es/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Comparación de frameworks para Apple Silicon: velocidad, tiempo de configuración y ventajas e inconvenientes del ecosistema.",
           "[La forma más barata de ejecutar un modelo de 70B en local](/es/prompt-bites/cheapest-way-to-run-70b-model-locally) -- Cuándo un portátil puede con 70B: Q3_K_S en un M3 Max frente a descarga a la CPU.",
-          "[Mejor GPU para inferencia de LLM local por menos de $500 (2026)](/es/local-llms/best-gpu-for-llm-inference-under-500) -- Ruta de ampliación con eGPU para MacBook y portátiles con Windows. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.",
+          "[Mejor GPU para inferencia de LLM local por menos de $500 (2026)](/es/local-llms/best-gpu-for-llm-inference-under-500) -- Ruta de ampliación con eGPU para MacBook y portátiles con Windows.",
           "[Mejores LLMs locales solo con CPU 2026](/es/local-llms/best-cpu-only-llm) -- tok/s estimados según el tamaño del archivo del modelo para equipos sin GPU.",
           "[LLMs locales más rápidos para PCs de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs) -- Opciones para 4–16 GB de RAM, solo CPU o iGPU."
         ]
@@ -6314,7 +6314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Notebook vs Desktop Para LLMs Locais 2026](/pt/local-llms/laptop-vs-desktop-local-llm) -- Guia de compra: comparação de desempenho, análise de custo e qual plataforma comprar.",
           "[MLX vs Ollama vs llama.cpp no Mac 2026](/pt/local-llms/mlx-vs-ollama-vs-llama-cpp-mac) -- Comparação de frameworks para Apple Silicon: velocidade, tempo de configuração e trade-offs de ecossistema.",
           "[A Forma Mais Barata de Rodar um Modelo 70B Localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally) -- Quando um notebook aguenta um 70B: Q3_K_S no M3 Max vs offloading para CPU.",
-          "[Melhor GPU Para Inferência de LLM Local Por Menos de $500 (2026)](/pt/local-llms/best-gpu-for-llm-inference-under-500) -- Caminho de upgrade com eGPU para MacBook e notebooks Windows. Preços em dólares; os preços no Brasil podem variar.",
+          "[Melhor GPU Para Inferência de LLM Local Por Menos de $500 (2026)](/pt/local-llms/best-gpu-for-llm-inference-under-500) -- Caminho de upgrade com eGPU para MacBook e notebooks Windows.",
           "[Melhores LLMs Locais Somente CPU 2026](/pt/local-llms/best-cpu-only-llm) -- tok/s estimados por tamanho de arquivo do modelo para máquinas sem GPU.",
           "[LLMs Locais Mais Rápidos Para PCs Básicos](/pt/local-llms/fastest-local-llms-low-end-pcs) -- Escolhas para 4–16 GB de RAM, somente CPU ou iGPU."
         ]
@@ -7543,7 +7543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Getting Started",
     "title": "노트북에서 로컬 LLM 실행하기: 메모리 8GB, 16GB, 애플 실리콘 (2026)",
     "seoTitle": "노트북에서 로컬 LLM 실행: 메모리 8GB와 16GB, 맥북 기준",
-    "intro": "RAM 8 GB 노트북에서도 로컬 LLM을 실행할 수 있습니다. Q4_K_M 3B–4B 모델은 듀얼 채널 RAM에서 추정 15–30 tok/s로 동작하고, 16 GB 노트북은 8B 모델을 추정 8–15 tok/s로 실행합니다. Apple Silicon은 통합 메모리의 대역폭이 더 넓어 더 빠릅니다. 속도는 메모리 대역폭에서 산출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다. 노트북이 이 속도를 얼마나 오래 유지하는지는 발열과 배터리에 따라 제한됩니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.",
+    "intro": "RAM 8 GB 노트북에서도 로컬 LLM을 실행할 수 있습니다. Q4_K_M 3B–4B 모델은 듀얼 채널 RAM에서 추정 15–30 tok/s로 동작하고, 16 GB 노트북은 8B 모델을 추정 8–15 tok/s로 실행합니다. Apple Silicon은 통합 메모리의 대역폭이 더 넓어 더 빠릅니다. 속도는 메모리 대역폭에서 산출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다. 노트북이 이 속도를 얼마나 오래 유지하는지는 발열과 배터리에 따라 제한됩니다.",
     "metaDescription": "노트북 로컬 LLM: 8 GB, 16 GB, Apple Silicon에서 실행되는 모델과 메모리 대역폭 기반 추정 tok/s, 발열, 배터리, 양자화까지 정리했습니다.",
     "heroImage": "/images/local-llm-on-laptop-ram-tiers-hero-ko.webp",
     "twitterDescription": "노트북 로컬 LLM: RAM 8 GB는 3B–4B 모델을 추정 15–30 tok/s, 16 GB는 8B를 추정 8–15 tok/s로 실행합니다. 메모리 대역폭 기반 추정이며 실측이 아닙니다.",

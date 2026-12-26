@@ -1375,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Minisforum MS-S1 MAX',
             tagline: 'ワークステーション志向の設計',
             verdict:
-              'Ryzen AI Max+ 395に128GBのLPDDR5x-8000、デュアル10GbE、USB4 v2、PCIe x16拡張スロットを備え、2Uラックマウントにも対応します。2026年12月13日時点で、米国ストアは128GB/2TBモデルを$3,959のセール価格で掲載していました。192GBのMS-S1 MAX-P495は売り切れと表示されていました。',
+              'Ryzen AI Max+ 395に128GBのLPDDR5x-8000、デュアル10GbE、USB4 v2、PCIe x16拡張スロットを備え、2Uラックマウントにも対応します。2026年12月13日時点で、米国ストアは128GB/2TBモデルを$3,959のセール価格で掲載していました。192GBのMS-S1 MAX-P495は売り切れと表示されていました。価格は米ドル表記です。価格は地域や販売店により異なります。',
             pros: [
               'このクラスでは珍しい、デュアル10GbEと拡張スロット',
               'オフィスやラボ向けのラックマウント対応',
@@ -1469,7 +1469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX SparkはDGX Sparkとは別の製品',
         content: [
           '**RTX SparkはWindowsのノートPCと小型デスクトップ向けのNVIDIA製チップで、ASUS、Dell、MSIは2026年11月18日からデスクトップを販売しています。**最上位構成は20コアのArmベースGrace CPU、6,144基のCUDAコアを持つBlackwell GPU、最大128GBのユニファイドメモリです。[NVIDIAによると](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/)、最大120Bパラメータのローカルモデルを実行できます。',
-          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)は、MSI EdgeMesa N AI+を$4,399（64GB）と$7,499（128GB）、ASUS ProArt GR1Xを$4,499からと報じています。DGX Sparkと違い、DGX OSではなくWindows 11で動作します。Strix Haloとの独立した比較テストは見つからず、PromptQuorumもテストしていません。価格は米ドル表記です。価格は地域や販売店により異なります。',
+          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)は、MSI EdgeMesa N AI+を$4,399（64GB）と$7,499（128GB）、ASUS ProArt GR1Xを$4,499からと報じています。DGX Sparkと違い、DGX OSではなくWindows 11で動作します。Strix Haloとの独立した比較テストは見つからず、PromptQuorumもテストしていません。',
         ],
       },
       intel: {
@@ -3340,7 +3340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             name: 'Minisforum MS-S1 MAX',
             tagline: '워크스테이션 지향 설계',
             verdict:
-              'LPDDR5x-8000 128GB를 탑재한 Ryzen AI Max+ 395 기기로, 듀얼 10GbE, USB4 v2, PCIe x16 확장 슬롯을 갖추었고 2U 랙 마운트를 지원합니다. 2026년 12월 13일 미국 스토어는 128GB / 2TB 모델을 $3,959에 할인 판매했습니다. 192GB MS-S1 MAX-P495는 품절로 표시되었습니다.',
+              'LPDDR5x-8000 128GB를 탑재한 Ryzen AI Max+ 395 기기로, 듀얼 10GbE, USB4 v2, PCIe x16 확장 슬롯을 갖추었고 2U 랙 마운트를 지원합니다. 2026년 12월 13일 미국 스토어는 128GB / 2TB 모델을 $3,959에 할인 판매했습니다. 192GB MS-S1 MAX-P495는 품절로 표시되었습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
             pros: [
               '이 범주에서는 드문 듀얼 10GbE와 확장 슬롯',
               '사무실이나 연구실용 랙 마운트 옵션',
@@ -3434,7 +3434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RTX Spark는 DGX Spark와 다른 제품',
         content: [
           '**RTX Spark는 Windows 노트북과 소형 데스크톱용 NVIDIA 칩이며, ASUS, Dell, MSI는 2026년 11월 18일부터 데스크톱을 판매합니다.** 최상위 구성은 Arm 기반 20코어 Grace CPU, CUDA 코어 6,144개의 Blackwell GPU, 최대 128GB 통합 메모리입니다. [NVIDIA에 따르면](https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/) 최대 120B 파라미터의 로컬 모델을 실행합니다.',
-          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)은 MSI EdgeMesa N AI+를 $4,399(64GB)와 $7,499(128GB), ASUS ProArt GR1X를 $4,499부터로 보도했습니다. DGX Spark와 달리 DGX OS가 아닌 Windows 11로 동작합니다. Strix Halo와의 독립 비교 테스트는 찾지 못했으며 PromptQuorum도 테스트하지 않았습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+          '[The Next Web](https://thenextweb.com/news/nvidia-rtx-spark-compact-desktops-asus-dell-msi-local-ai)은 MSI EdgeMesa N AI+를 $4,399(64GB)와 $7,499(128GB), ASUS ProArt GR1X를 $4,499부터로 보도했습니다. DGX Spark와 달리 DGX OS가 아닌 Windows 11로 동작합니다. Strix Halo와의 독립 비교 테스트는 찾지 못했으며 PromptQuorum도 테스트하지 않았습니다.',
         ],
       },
       intel: {

@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**The output of any AI coding session is only as good as the instruction you give — a vague prompt produces vague code, a structured prompt gives the model far more to work with.** Large Language Models (LLMs) — the class of neural networks behind GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon — do not "understand" your project; they predict the next most likely token based on patterns learned from billions of lines of code.',
             'This means your prompt is an architectural contract, not a casual question. When you specify the programming language, expected inputs/outputs, and edge cases to handle, you consistently receive code closer to production-ready.',
-            'These prompting techniques apply identically to local coding stacks. To replace a cloud assistant with an open-source pairing of Continue.dev (discontinued) + Ollama + Qwen3-Coder, see [Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm).',
+            'These prompting techniques apply identically to local coding stacks. To replace a cloud assistant with an open-source pairing of Cline + Ollama + Qwen3-Coder, see [Replace GitHub Copilot With a Local LLM](/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Best for': 'Work inside your current IDE',
             },
             {
-              'Tool': '[Cursor](https://cursor.com)',
+              'Tool': '[Cursor (Grok Build)](https://cursor.com)',
               'Rules file': '`.cursor/rules`',
               'How it gets context': 'Project indexing',
               'Best for': 'Teams wanting an AI-native editor',
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Der Output jeder KI-Programmier-Session ist nur so gut wie die Anweisung, die du gibst — ein vager Prompt erzeugt vagen Code, ein strukturierter Prompt gibt dem Modell deutlich mehr Anhaltspunkte.** Large Language Models (LLMs) — die Klasse neuronaler Netzwerke hinter GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon — "verstehen" Ihr Projekt nicht; sie sagen das nächste wahrscheinlichste Token basierend auf Mustern vorher, die sie aus Milliarden Codezeilen gelernt haben.',
             'Das bedeutet, Ihr Prompt ist ein Architektur-Vertrag, keine beiläufige Frage. Wenn Sie die Programmiersprache, erwartete Eingaben/Ausgaben und Edge Cases spezifizieren, die Sie handhaben wollen, erhalten Sie durchgehend Code, der näher an Production-Ready ist.',
             'In einem Satz: Die Aufgabe des Entwicklers hat sich verschoben von "jede Zeile schreiben" zu "Anweisungen schreiben, die eine KI ausführt" — die Fähigkeit ist Prompt Engineering, nicht Schreibgeschwindigkeit.',
-            'Diese Prompting-Techniken gelten genauso für lokale Coding-Stacks. Um einen Cloud-Assistenten durch das Open-Source-Trio Continue.dev (eingestellt) + Ollama + Qwen3-Coder zu ersetzen, siehe [GitHub Copilot durch ein lokales LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm).',
+            'Diese Prompting-Techniken gelten genauso für lokale Coding-Stacks. Um einen Cloud-Assistenten durch das Open-Source-Trio Cline + Ollama + Qwen3-Coder zu ersetzen, siehe [GitHub Copilot durch ein lokales LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -1339,7 +1339,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Herramienta', 'Archivo de reglas', 'Cómo obtiene contexto', 'Ideal para'],
           rows: [
             { 'Herramienta': '[GitHub Copilot](https://github.com/features/copilot)', 'Archivo de reglas': '`.github/copilot-instructions.md`', 'Cómo obtiene contexto': 'Archivos abiertos e índice del repositorio', 'Ideal para': 'Trabajar en tu IDE actual' },
-            { 'Herramienta': '[Cursor](https://cursor.com)', 'Archivo de reglas': '`.cursor/rules`', 'Cómo obtiene contexto': 'Indexación del proyecto', 'Ideal para': 'Equipos que quieren un editor con IA' },
+            { 'Herramienta': '[Cursor (Grok Build)](https://cursor.com)', 'Archivo de reglas': '`.cursor/rules`', 'Cómo obtiene contexto': 'Indexación del proyecto', 'Ideal para': 'Equipos que quieren un editor con IA' },
             { 'Herramienta': '[Claude Code (Anthropic)](https://claude.com/product/claude-code)', 'Archivo de reglas': '`CLAUDE.md`', 'Cómo obtiene contexto': 'Lee y busca archivos cuando los necesita', 'Ideal para': 'Backend, refactorizar varios archivos' },
             { 'Herramienta': '[Devin (Cognition AI)](https://devin.ai)', 'Archivo de reglas': '`AGENTS.md`, conocimiento guardado', 'Cómo obtiene contexto': 'Trabaja en su propio entorno', 'Ideal para': 'Tareas del ticket al pull request' },
             { 'Herramienta': '[Qwen Code (Alibaba)](https://github.com/QwenLM/qwen-code)', 'Archivo de reglas': '`QWEN.md`', 'Cómo obtiene contexto': 'Lee archivos desde la terminal', 'Ideal para': 'Código abierto, modelos locales' },
@@ -1735,7 +1735,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['الأداة', 'ملف القواعد', 'مصدر السياق', 'الأنسب لـ'],
           rows: [
             { 'الأداة': '[GitHub Copilot](https://github.com/features/copilot)', 'ملف القواعد': '`.github/copilot-instructions.md`', 'مصدر السياق': 'الملفات المفتوحة وفهرس المستودع', 'الأنسب لـ': 'العمل في بيئتك الحالية' },
-            { 'الأداة': '[Cursor](https://cursor.com)', 'ملف القواعد': '`.cursor/rules`', 'مصدر السياق': 'فهرسة المشروع', 'الأنسب لـ': 'فرق تريد محرراً قائماً على الذكاء' },
+            { 'الأداة': '[Cursor (Grok Build)](https://cursor.com)', 'ملف القواعد': '`.cursor/rules`', 'مصدر السياق': 'فهرسة المشروع', 'الأنسب لـ': 'فرق تريد محرراً قائماً على الذكاء' },
             { 'الأداة': '[Claude Code (Anthropic)](https://claude.com/product/claude-code)', 'ملف القواعد': '`CLAUDE.md`', 'مصدر السياق': 'يقرأ الملفات ويبحث فيها عند الحاجة', 'الأنسب لـ': 'الخلفية وإعادة هيكلة عدة ملفات' },
             { 'الأداة': '[Devin (Cognition AI)](https://devin.ai)', 'ملف القواعد': '`AGENTS.md` ومعرفة محفوظة', 'مصدر السياق': 'يعمل في بيئته الخاصة', 'الأنسب لـ': 'من المهمة إلى طلب الدمج' },
             { 'الأداة': '[Qwen Code (Alibaba)](https://github.com/QwenLM/qwen-code)', 'ملف القواعد': '`QWEN.md`', 'مصدر السياق': 'يقرأ الملفات من الطرفية', 'الأنسب لـ': 'المصدر المفتوح والنماذج المحلية' },
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Ferramenta', 'Arquivo de regras', 'Como obtém contexto', 'Melhor para'],
           rows: [
             { 'Ferramenta': '[GitHub Copilot](https://github.com/features/copilot)', 'Arquivo de regras': '`.github/copilot-instructions.md`', 'Como obtém contexto': 'Arquivos abertos e índice do repositório', 'Melhor para': 'Trabalhar no IDE atual' },
-            { 'Ferramenta': '[Cursor](https://cursor.com)', 'Arquivo de regras': '`.cursor/rules`', 'Como obtém contexto': 'Indexação do projeto', 'Melhor para': 'Equipes que querem um editor com IA' },
+            { 'Ferramenta': '[Cursor (Grok Build)](https://cursor.com)', 'Arquivo de regras': '`.cursor/rules`', 'Como obtém contexto': 'Indexação do projeto', 'Melhor para': 'Equipes que querem um editor com IA' },
             { 'Ferramenta': '[Claude Code (Anthropic)](https://claude.com/product/claude-code)', 'Arquivo de regras': '`CLAUDE.md`', 'Como obtém contexto': 'Lê e busca arquivos quando precisa', 'Melhor para': 'Backend, refatoração de vários arquivos' },
             { 'Ferramenta': '[Devin (Cognition AI)](https://devin.ai)', 'Arquivo de regras': '`AGENTS.md`, conhecimento salvo', 'Como obtém contexto': 'Trabalha em ambiente próprio', 'Melhor para': 'Do ticket ao pull request' },
             { 'Ferramenta': '[Qwen Code (Alibaba)](https://github.com/QwenLM/qwen-code)', 'Arquivo de regras': '`QWEN.md`', 'Como obtém contexto': 'Lê arquivos pelo terminal', 'Melhor para': 'Código aberto, modelos locais' },
@@ -2508,7 +2508,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**La sortie de toute session de codage IA est aussi bonne que l\'instruction que vous donnez — un prompt vague produit du code vague, un prompt structuré donne au modèle bien plus d\'éléments pour travailler.** Les modèles de langage de grande taille (LLM) — la classe de réseaux de neurones derrière GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon — ne « comprennent » pas votre projet ; ils prédisent le token le plus probable basé sur les patterns appris de milliards de lignes de code.',
             'Cela signifie que votre prompt est un contrat architectural, pas une question improvisée. Quand vous précisez le langage de programmation, les entrées/sorties attendues et les cas limites à gérer, vous recevez systématiquement du code plus proche d\'être prêt pour la production.',
             'En une phrase : Le rôle du développeur s\'est déplacé de l\'écriture de chaque ligne à l\'écriture d\'instructions qu\'une IA exécute — la compétence est l\'ingénierie des prompts, pas la vitesse de frappe.',
-            'Ces techniques de prompting s\'appliquent à l\'identique aux stacks de code locales. Pour remplacer un assistant cloud par le couple open-source Continue.dev (abandonné) + Ollama + Qwen3-Coder, voir [Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm).',
+            'Ces techniques de prompting s\'appliquent à l\'identique aux stacks de code locales. Pour remplacer un assistant cloud par le couple open-source Cline + Ollama + Qwen3-Coder, voir [Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm).',
           ],
         },
         modelComparison: {
@@ -2617,7 +2617,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Idéal pour': 'Rester dans votre IDE actuel',
             },
             {
-              'Outil': '[Cursor](https://cursor.com)',
+              'Outil': '[Cursor (Grok Build)](https://cursor.com)',
               'Fichier de règles': '`.cursor/rules`',
               'Source du contexte': 'Indexation du projet',
               'Idéal pour': 'Équipes voulant un éditeur IA natif',
@@ -3039,7 +3039,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**AI コーディングセッションの出力は、提供する指示と同等です。曖昧なプロンプトは曖昧なコード、構造化されたプロンプトはモデルにはるかに多くの手がかりを与えます。** 大規模言語モデル（LLM）はプロジェクトを「理解」しません。代わりに、数十億行のコードから学んだパターンに基づいて、次の最も可能性の高いトークンを予測します。',
             'つまり、プロンプトは気軽な質問ではなく、アーキテクチャ契約です。プログラミング言語、期待される入力/出力、処理するエッジケースを指定すると、本番環境対応に近いコードが一貫して得られます。',
             '一文で言うと：開発者のジョブは「すべての行を書く」から「AI が実行する指示を書く」にシフトしました。スキルはプロンプトエンジニアリング、キーボード速度ではありません。',
-            'これらのプロンプト技法はローカルのコーディングスタックにもそのまま当てはまります。クラウドアシスタントをオープンソースの Continue.dev（開発終了） + Ollama + Qwen3-Coder で置き換える方法は、[GitHub Copilot をローカル LLM で置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm)を参照してください。',
+            'これらのプロンプト技法はローカルのコーディングスタックにもそのまま当てはまります。クラウドアシスタントをオープンソースの Cline + Ollama + Qwen3-Coder で置き換える方法は、[GitHub Copilot をローカル LLM で置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm)を参照してください。',
           ],
         },
         modelComparison: {
@@ -3116,7 +3116,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['ツール', 'ルールファイル', '文脈の取得方法', '向いている用途'],
           rows: [
             { 'ツール': '[GitHub Copilot](https://github.com/features/copilot)', 'ルールファイル': '`.github/copilot-instructions.md`', '文脈の取得方法': '開いたファイルとリポジトリの索引', '向いている用途': '今のIDEのまま使う' },
-            { 'ツール': '[Cursor](https://cursor.com)', 'ルールファイル': '`.cursor/rules`', '文脈の取得方法': 'プロジェクトのインデックス化', '向いている用途': 'AIネイティブなエディタを使うチーム' },
+            { 'ツール': '[Cursor (Grok Build)](https://cursor.com)', 'ルールファイル': '`.cursor/rules`', '文脈の取得方法': 'プロジェクトのインデックス化', '向いている用途': 'AIネイティブなエディタを使うチーム' },
             { 'ツール': '[Claude Code（Anthropic）](https://claude.com/product/claude-code)', 'ルールファイル': '`CLAUDE.md`', '文脈の取得方法': '必要に応じてファイルを検索して読む', '向いている用途': 'バックエンド、複数ファイルの改修' },
             { 'ツール': '[Devin（Cognition AI）](https://devin.ai)', 'ルールファイル': '`AGENTS.md`、保存した知識', '文脈の取得方法': '専用の環境で作業', '向いている用途': 'チケットからプルリクエストまで' },
             { 'ツール': '[Qwen Code（Alibaba）](https://github.com/QwenLM/qwen-code)', 'ルールファイル': '`QWEN.md`', '文脈の取得方法': '端末からファイルを読む', '向いている用途': 'オープンソース、ローカルモデル' },
@@ -3532,7 +3532,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**任何AI编码会话的输出质量只取决于你给出的指令 — 模糊的提示词会产生模糊的代码，结构化的提示词则能给模型提供多得多的依据。** 大语言模型（LLM） — GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon等神经网络类别 — 不"理解"你的项目；它们根据从数十亿行代码学习到的模式预测下一个最可能的token。',
             '这意味着你的提示词是一个架构合约，而不是随意的问题。当你指定编程语言、预期的输入/输出和要处理的边界情况时，你始终会收到更接近生产就绪的代码。',
             '一句话：开发人员的工作已经从编写每一行代码转变为编写AI执行的指令 — 这种技能是提示工程，而不是打字速度。',
-            '这些提示技巧同样适用于本地编码栈。要用 Continue.dev（已停止开发） + Ollama + Qwen3-Coder 这套开源组合替代云端助手，请参阅[用本地 LLM 替代 GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm)。',
+            '这些提示技巧同样适用于本地编码栈。要用 Cline + Ollama + Qwen3-Coder 这套开源组合替代云端助手，请参阅[用本地 LLM 替代 GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm)。',
           ],
         },
         modelComparison: {
@@ -3640,7 +3640,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               '适合': '继续使用现有IDE',
             },
             {
-              '工具': '[Cursor](https://cursor.com)',
+              '工具': '[Cursor (Grok Build)](https://cursor.com)',
               '规则文件': '`.cursor/rules`',
               '上下文来源': '项目索引',
               '适合': '想用AI原生编辑器的团队',
@@ -4043,7 +4043,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**AI 코딩 세션의 출력은 제공하는 지시만큼만 좋습니다 — 모호한 프롬프트는 모호한 코드를 생성하고, 구조화된 프롬프트는 모델에 훨씬 많은 단서를 줍니다.** 대형 언어 모델(LLM) — GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon를 뒷받침하는 신경망 계열 — 은 사용자의 프로젝트를 "이해"하지 않습니다. 수십억 줄의 코드에서 학습한 패턴을 기반으로 다음으로 가장 가능성 있는 토큰을 예측합니다.',
             '이는 프롬프트가 단순한 질문이 아닌 아키텍처 계약임을 의미합니다. 프로그래밍 언어, 예상 입출력, 처리할 엣지 케이스를 명시하면 프로덕션에 더 가까운 코드를 일관되게 받을 수 있습니다.',
             '한 문장으로: 개발자의 역할은 모든 줄을 직접 작성하는 것에서 AI가 실행하는 지시를 작성하는 것으로 전환되었습니다 — 필요한 기술은 키보딩 속도가 아닌 프롬프트 엔지니어링입니다.',
-            '이러한 프롬프팅 기법은 로컬 코딩 스택에도 동일하게 적용됩니다. Continue.dev(개발 중단) + Ollama + Qwen3-Coder의 오픈 소스 조합으로 클라우드 보조 도구를 대체하려면 [GitHub Copilot을 로컬 LLM으로 교체하기](/ko/power-local-llm/replace-github-copilot-with-local-llm)를 참조하십시오.',
+            '이러한 프롬프팅 기법은 로컬 코딩 스택에도 동일하게 적용됩니다. Cline + Ollama + Qwen3-Coder의 오픈 소스 조합으로 클라우드 보조 도구를 대체하려면 [GitHub Copilot을 로컬 LLM으로 교체하기](/ko/power-local-llm/replace-github-copilot-with-local-llm)를 참조하십시오.',
           ],
         },
         modelComparison: {
@@ -4150,7 +4150,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
               '적합한 용도': '현재 IDE에서 작업',
             },
             {
-              '도구': '[Cursor](https://cursor.com)',
+              '도구': '[Cursor (Grok Build)](https://cursor.com)',
               '규칙 파일': '`.cursor/rules`',
               '컨텍스트 수집': '프로젝트 색인',
               '적합한 용도': 'AI 전용 편집기를 원하는 팀',

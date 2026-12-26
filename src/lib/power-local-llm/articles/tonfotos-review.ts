@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Tonfotos-Rezension: Fotomanager mit lokaler Gesichtserkennung',
     seoTitle: 'Tonfotos-Rezension: Fotomanager, lokale Gesichtserkennung',
     intro:
-      'Tonfotos ist ein nicht quelloffener Foto- und Video-Archivmanager für Windows, macOS und Linux, dessen Gesichtserkennung laut Hersteller auf Ihrem eigenen Computer läuft. Es gibt eine kostenlose Version und unbefristete Bezahllizenzen. Diese Rezension stützt sich auf Website, Dokumentation, Datenschutzerklärung und Entwicklerforum von Tonfotos sowie auf die Installationsdateien. Geprüft wurde Version 1.17.3; das letzte App-Update stammt vom 9. Dezember 2026. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+      'Tonfotos ist ein nicht quelloffener Foto- und Video-Archivmanager für Windows, macOS und Linux, dessen Gesichtserkennung laut Hersteller auf Ihrem eigenen Computer läuft. Es gibt eine kostenlose Version und unbefristete Bezahllizenzen. Diese Rezension stützt sich auf Website, Dokumentation, Datenschutzerklärung und Entwicklerforum von Tonfotos sowie auf die Installationsdateien. Geprüft wurde Version 1.17.3; das letzte App-Update stammt vom 9. Dezember 2026.',
     metaDescription:
       'Tonfotos-Rezension: Fotomanager für Windows, Mac und Linux, dessen Gesichtserkennung laut Hersteller lokal läuft. Gratis-Version, unbefristete Lizenzen.',
     twitterDescription:
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de Tonfotos: gestor de fotos con reconocimiento facial local',
     seoTitle: 'Reseña de Tonfotos: fotos con reconocimiento facial local',
     intro:
-      'Tonfotos es un gestor de archivo de fotos y vídeos de código cerrado para Windows, macOS y Linux cuyo reconocimiento facial, según su fabricante, se ejecuta en tu propio ordenador. Tiene una versión gratuita y licencias de pago perpetuas. Esta reseña se basa en el sitio web, la documentación, la política de privacidad y el foro del desarrollador de Tonfotos, además de los propios instaladores. La versión revisada es la 1.17.3; la última actualización de la app es del 9 de diciembre de 2026. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+      'Tonfotos es un gestor de archivo de fotos y vídeos de código cerrado para Windows, macOS y Linux cuyo reconocimiento facial, según su fabricante, se ejecuta en tu propio ordenador. Tiene una versión gratuita y licencias de pago perpetuas. Esta reseña se basa en el sitio web, la documentación, la política de privacidad y el foro del desarrollador de Tonfotos, además de los propios instaladores. La versión revisada es la 1.17.3; la última actualización de la app es del 9 de diciembre de 2026.',
     metaDescription:
       'Reseña de Tonfotos: gestor de fotos para Windows, Mac y Linux con reconocimiento facial local, según su fabricante. Versión gratuita y licencias perpetuas.',
     twitterDescription:
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Fabricante: Andrey Isaev, empresario individual registrado en Ereván, Armenia, según la política de privacidad.',
-          'Coste: una licencia gratuita sin límite de tiempo, con un máximo de 12 personas etiquetadas, y dos licencias de pago perpetuas (Personal 59 USD, Family 159 USD).',
+          'Coste: una licencia gratuita sin límite de tiempo, con un máximo de 12 personas etiquetadas, y dos licencias de pago perpetuas (Personal 59 USD, Family 159 USD). Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           'Instalación: instaladores normales para cada sistema operativo; no hace falta terminal.',
           'Alcance: gestión de archivos de fotos y vídeos con reconocimiento facial; no se describe ningún asistente de chat ni modelo de lenguaje.',
           'Mantenimiento: el desarrollador anunció la versión 1.17.3 el 9 de diciembre de 2026; la página de descarga sigue mostrando un número de versión provisional.',
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Test de Tonfotos : gestionnaire de photos à reconnaissance faciale locale',
     seoTitle: 'Test de Tonfotos : photos et reconnaissance faciale locale',
     intro:
-      'Tonfotos est un gestionnaire d’archives photo et vidéo à code fermé pour Windows, macOS et Linux dont la reconnaissance faciale, selon son éditeur, s’exécute sur votre propre ordinateur. Il propose une version gratuite et des licences payantes perpétuelles. Ce test s’appuie sur le site, la documentation, la politique de confidentialité et le forum du développeur de Tonfotos, ainsi que sur les installateurs eux-mêmes. La version testée est la 1.17.3 ; la dernière mise à jour de l’application date du 9 décembre 2026. Prix en dollars US ; les prix en France peuvent varier.',
+      'Tonfotos est un gestionnaire d’archives photo et vidéo à code fermé pour Windows, macOS et Linux dont la reconnaissance faciale, selon son éditeur, s’exécute sur votre propre ordinateur. Il propose une version gratuite et des licences payantes perpétuelles. Ce test s’appuie sur le site, la documentation, la politique de confidentialité et le forum du développeur de Tonfotos, ainsi que sur les installateurs eux-mêmes. La version testée est la 1.17.3 ; la dernière mise à jour de l’application date du 9 décembre 2026.',
     metaDescription:
       'Test de Tonfotos : gestionnaire photo pour Windows, Mac et Linux, reconnaissance faciale locale selon l’éditeur. Version gratuite, licences perpétuelles.',
     twitterDescription:
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Éditeur : Andrey Isaev, entrepreneur individuel enregistré à Erevan, en Arménie, d’après la politique de confidentialité.',
-          'Coût : une licence gratuite sans limite de durée, plafonnée à 12 personnes identifiées, et deux licences payantes perpétuelles (Personal 59 $US, Family 159 $US).',
+          'Coût : une licence gratuite sans limite de durée, plafonnée à 12 personnes identifiées, et deux licences payantes perpétuelles (Personal 59 $US, Family 159 $US). Prix en dollars US ; les prix en France peuvent varier.',
           'Installation : des installateurs ordinaires pour chaque système d’exploitation ; aucun terminal n’est nécessaire.',
           'Périmètre : gestion d’archives photo et vidéo avec reconnaissance faciale ; aucun assistant de chat ni modèle de langage n’est décrit.',
           'Maintenance : le développeur a annoncé la version 1.17.3 le 9 décembre 2026 ; la page de téléchargement affiche toujours un numéro de version provisoire.',
@@ -1170,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Tonfotosレビュー：ローカル顔認識の写真管理ソフト',
     seoTitle: 'Tonfotosレビュー：ローカル顔認識の写真管理ソフト',
     intro:
-      'Tonfotosは、Windows・macOS・Linux向けのクローズドソースの写真・動画アーカイブ管理ソフトです。顔認識は、開発元によれば自分のコンピューター上で動作します。無料版と買い切り型の有料ライセンスがあります。このレビューは、Tonfotosの公式サイト、ドキュメント、プライバシーポリシー、開発者フォーラムとインストーラー本体に基づいています。対象バージョンは1.17.3で、アプリの最終更新日は2026年12月9日です。価格は米ドル表記です。価格は地域や販売店により異なります。',
+      'Tonfotosは、Windows・macOS・Linux向けのクローズドソースの写真・動画アーカイブ管理ソフトです。顔認識は、開発元によれば自分のコンピューター上で動作します。無料版と買い切り型の有料ライセンスがあります。このレビューは、Tonfotosの公式サイト、ドキュメント、プライバシーポリシー、開発者フォーラムとインストーラー本体に基づいています。対象バージョンは1.17.3で、アプリの最終更新日は2026年12月9日です。',
     metaDescription:
       'Tonfotosレビュー：Windows・Mac・Linux向け写真管理ソフト。開発元によれば顔認識はローカルで動作。無料版と買い切りライセンスあり。',
     twitterDescription:
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'プライバシーポリシー', '入手方法': '[Tonfotosのプライバシーポリシー](https://tonfotos.com/legal/privacy-policy/)（2024年9月11日公開）' },
           { '項目': 'ソースコード', '入手方法': 'なし：プロプライエタリソフトウェア' },
         ],
-        note: '対象バージョン：1.17.3（macOS Intel版・Windows版・Linux版インストーラーは2026年12月9日付。Apple silicon版は2026年11月12日付の1.17.2のままでした）。ダウンロードページは仮の表示「Version 0.0.0」です。価格はトップページと購入ページに米ドルで記載されており、チェックアウトの通貨はPromptQuorumでは確認していません。Windowsでは、GPUによる顔検出にCUDA対応のグラフィックスカードと別のプラグインインストーラー（TonfotosCudaPlugin.msi）が必要です。',
+        note: '対象バージョン：1.17.3（macOS Intel版・Windows版・Linux版インストーラーは2026年12月9日付。Apple silicon版は2026年11月12日付の1.17.2のままでした）。ダウンロードページは仮の表示「Version 0.0.0」です。価格はトップページと購入ページに米ドルで記載されており、チェックアウトの通貨はPromptQuorumでは確認していません。Windowsでは、GPUによる顔検出にCUDA対応のグラフィックスカードと別のプラグインインストーラー（TonfotosCudaPlugin.msi）が必要です。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       features: {
         id: 'key-features',
@@ -2286,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Tonfotos 리뷰: 로컬 얼굴 인식 사진 관리',
     seoTitle: 'Tonfotos 리뷰: 로컬 얼굴 인식 사진 관리 프로그램',
     intro:
-      'Tonfotos는 Windows, macOS, Linux용 비공개 소스 사진·동영상 아카이브 관리 프로그램으로, 개발사에 따르면 얼굴 인식이 내 컴퓨터에서 실행됩니다. 무료 버전과 일회성 구매 유료 라이선스가 있습니다. 이 리뷰는 Tonfotos 웹사이트, 문서, 개인정보 처리방침, 개발자 포럼과 설치 파일 자체를 바탕으로 합니다. 확인한 버전은 1.17.3이며, 앱의 마지막 업데이트 날짜는 2026년 12월 9일입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+      'Tonfotos는 Windows, macOS, Linux용 비공개 소스 사진·동영상 아카이브 관리 프로그램으로, 개발사에 따르면 얼굴 인식이 내 컴퓨터에서 실행됩니다. 무료 버전과 일회성 구매 유료 라이선스가 있습니다. 이 리뷰는 Tonfotos 웹사이트, 문서, 개인정보 처리방침, 개발자 포럼과 설치 파일 자체를 바탕으로 합니다. 확인한 버전은 1.17.3이며, 앱의 마지막 업데이트 날짜는 2026년 12월 9일입니다.',
     metaDescription:
       'Tonfotos 리뷰: Windows·Mac·Linux용 사진 관리 프로그램. 개발사에 따르면 얼굴 인식이 로컬에서 실행됩니다. 무료 버전과 영구 라이선스 제공.',
     twitterDescription:
@@ -2357,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '개발자: Andrey Isaev. 개인정보 처리방침에 따르면 아르메니아 예레반에 등록된 개인 사업자입니다.',
-          '비용: 기간 제한이 없고 태그 인원이 12명까지인 무료 라이선스와 영구 유료 라이선스 두 가지(Personal 59달러, Family 159달러, 미국 달러)가 있습니다.',
+          '비용: 기간 제한이 없고 태그 인원이 12명까지인 무료 라이선스와 영구 유료 라이선스 두 가지(Personal 59달러, Family 159달러, 미국 달러)가 있습니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
           '설치: 운영 체제별 일반 설치 프로그램이며 터미널이 필요 없습니다.',
           '범위: 얼굴 인식을 갖춘 사진·동영상 아카이브 관리이며, 채팅 어시스턴트나 언어 모델은 설명되어 있지 않습니다.',
           '유지 관리: 개발자는 2026년 12월 9일에 버전 1.17.3을 공지했습니다. 다운로드 페이지에는 여전히 임시 버전 번호가 표시됩니다.',

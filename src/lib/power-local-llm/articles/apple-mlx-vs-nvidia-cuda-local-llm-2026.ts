@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Warum dieser Vergleich 2026 wichtig ist',
-        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $6.999 bei einer UVP von $1.999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+        content: '[Apple Silicon](/de/local-llms/apple-silicon-local-llm-guide) M5 bietet bis zu 128GB Unified Memory beim M5 Max und bis zu 512GB beim M5 Ultra, genug für große Modelle auf einem Gerät. NVIDIAs RTX 5090 hat 32GB GDDR7 VRAM und kostet neu im US-Handel rund $6.999 bei einer UVP von $1.999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), geprüft am 27.11.2026). Beide Architekturen konkurrieren um dieselben Open-Weight-Modelle.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Im Jahr 2026 repräsentieren Apple Silicon und NVIDIA Discrete GPUs zwei völlig unterschiedliche Hardware-Philosophien für den lokalen Betrieb großer Sprachmodelle.' },
           { type: 'plain-terms', text: 'Bei Apple teilen sich CPU, GPU und RAM denselben Speicher-Pool — ein Mac Studio mit 128GB kann ein 70B Modell auf einmal laden. NVIDIA nutzt separaten VRAM; eine einzelne RTX 4090 (24GB) kann ein 70B Modell überhaupt nicht laden.' },
@@ -858,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Stromverbrauch: Apples veröffentlichter Höchstwert ist niedriger',
-        content: 'Apple veröffentlicht an der Steckdose gemessene [Leerlauf- und Höchstwerte](https://support.apple.com/en-us/102027) für den Mac Studio: maximal 200 W beim getesteten M5-Max-Modell, gegenüber 450 W Board-Leistung allein für eine RTX-4090-Karte. Bei 8 Stunden täglich und $0,15/kWh entspräche der Betrieb an diesen Höchstwerten während dieser 8 Stunden etwa $88 vs. $197 im Jahr, ohne den restlichen PC.',
+        content: 'Apple veröffentlicht an der Steckdose gemessene [Leerlauf- und Höchstwerte](https://support.apple.com/en-us/102027) für den Mac Studio: maximal 200 W beim getesteten M5-Max-Modell, gegenüber 450 W Board-Leistung allein für eine RTX-4090-Karte. Bei 8 Stunden täglich und $0,15/kWh entspräche der Betrieb an diesen Höchstwerten während dieser 8 Stunden etwa $88 vs. $197 im Jahr, ohne den restlichen PC. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Die veröffentlichten Höchstwerte sind 200 W für den gesamten Mac Studio M5 Max und 450 W allein für eine RTX-4090-Karte; bei 8 Stunden täglich und $0,15/kWh sind das etwa $88 vs. $197 im Jahr (450 W × 2.920 h = 1.314 kWh × $0,15).' },
           { type: 'plain-terms', text: 'Das sind Obergrenzen. Beim Ausführen eines LLM kann die Aufnahme bei beiden Systemen deutlich niedriger sein; wir haben sie nicht gemessen.' },
@@ -1192,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Pourquoi cette comparaison est importante en 2026',
-        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $6,999, contre un prix conseillé de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts. Prix en dollars US ; les prix en France peuvent varier.',
+        content: '[Apple Silicon](/fr/local-llms/apple-silicon-local-llm-guide) M5 propose jusqu\'à 128Go de mémoire unifiée sur M5 Max et jusqu\'à 512Go sur M5 Ultra, de quoi héberger de grands modèles sur une seule machine. La RTX 5090 de NVIDIA a 32Go de VRAM GDDR7 et se vend neuve aux États-Unis autour de $6,999, contre un prix conseillé de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consulté le 27/11/2026). Les deux architectures se disputent les mêmes modèles à poids ouverts.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon et les GPU discrets NVIDIA représentent deux philosophies matérielles complètement différentes pour faire tourner des grands modèles de langage en local.' },
           { type: 'plain-terms', text: 'Avec Apple, CPU, GPU et RAM partagent le même pool mémoire — un Mac Studio 128Go peut charger un modèle 70B d\'un coup. NVIDIA utilise une VRAM séparée ; une seule RTX 4090 (24Go) ne peut pas du tout charger un modèle 70B.' },
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consommation : le maximum publié par Apple est plus bas',
-        content: 'Apple publie les [puissances au repos et maximales](https://support.apple.com/en-us/102027) du Mac Studio, mesurées à la prise : 200 W au maximum pour le modèle M5 Max testé, contre 450 W de puissance de carte pour une RTX 4090 seule. À 8 heures par jour et $0.15/kWh, un fonctionnement à ces maximums pendant ces 8 heures coûterait environ $88 contre $197 par an, sans le reste du PC.',
+        content: 'Apple publie les [puissances au repos et maximales](https://support.apple.com/en-us/102027) du Mac Studio, mesurées à la prise : 200 W au maximum pour le modèle M5 Max testé, contre 450 W de puissance de carte pour une RTX 4090 seule. À 8 heures par jour et $0.15/kWh, un fonctionnement à ces maximums pendant ces 8 heures coûterait environ $88 contre $197 par an, sans le reste du PC. Prix en dollars US ; les prix en France peuvent varier.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Les maximums publiés sont de 200 W pour tout le Mac Studio M5 Max et de 450 W pour une carte RTX 4090 seule ; à 8 heures par jour et $0.15/kWh, cela fait environ $88 contre $197 par an (450 W × 2 920 h = 1 314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'Ce sont des plafonds. La consommation réelle pendant l\'exécution d\'un LLM peut être bien plus basse sur les deux systèmes ; nous ne l\'avons pas mesurée.' },
@@ -1760,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026年にこの比較が重要な理由',
-        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、2026年12月21日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。価格は米ドル表記です。価格は地域や販売店により異なります。',
+        content: '[Apple Silicon](/ja/local-llms/apple-silicon-local-llm-guide)のM5世代は、M5 Maxで最大128GB、M5 Ultraで最大512GBのユニファイドメモリを選べ、大型モデルを1台に載せられます。NVIDIAのRTX 5090は32GBのGDDR7 VRAMを搭載し、米国の新品小売価格はMSRP $1,999に対して約$6,999です（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、2026年12月21日確認）。2つのアーキテクチャは同じオープンウェイトモデルの実行を競っています。',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026年、Apple SiliconとNVIDIA Discrete GPUはローカルで大規模言語モデルを実行するための二つの全く異なるハードウェア哲学を代表しています。' },
           { type: 'plain-terms', text: 'Appleでは、CPU、GPU、RAMが同じメモリプールを共有—128GBのMac Studioは一度に70Bモデルをロードできます。NVIDIAは別のVRAMを使用；単一のRTX 4090（24GB）は70Bモデルを全くロードできません。' },
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '消費電力：Appleの公表最大値のほうが低い',
-        content: 'AppleはMac Studioのコンセント実測の[アイドル時と最大消費電力](https://support.apple.com/en-us/102027)を公開しています。テストされたM5 Maxモデルは最大200 W、RTX 4090はカード単体のボード電力が450 Wです。1日8時間、$0.15/kWhでこの8時間を最大値で動かすと、年間約$88と$197になります（PCの他の部品は含みません）。',
+        content: 'AppleはMac Studioのコンセント実測の[アイドル時と最大消費電力](https://support.apple.com/en-us/102027)を公開しています。テストされたM5 Maxモデルは最大200 W、RTX 4090はカード単体のボード電力が450 Wです。1日8時間、$0.15/kWhでこの8時間を最大値で動かすと、年間約$88と$197になります（PCの他の部品は含みません）。価格は米ドル表記です。価格は地域や販売店により異なります。',
         snippetBlocks: [
           { type: 'one-sentence', text: '公表最大値はMac Studio M5 Max全体で200 W、RTX 4090カード単体で450 Wです。1日8時間、$0.15/kWhでは年間約$88対$197です（450 W × 2,920 h = 1,314 kWh × $0.15）。' },
           { type: 'plain-terms', text: 'これは上限値です。LLM実行中の実際の消費電力はどちらもずっと低い可能性があり、当サイトでは計測していません。' },
@@ -2933,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por qué esta comparativa importa en 2026',
-        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $6,999, frente a un PVP de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+        content: '[Apple Silicon](/es/local-llms/apple-silicon-local-llm-guide) M5 ofrece hasta 128GB de memoria unificada en M5 Max y hasta 512GB en M5 Ultra, suficiente para alojar modelos grandes en un solo equipo. La RTX 5090 de NVIDIA tiene 32GB de VRAM GDDR7 y se vende nueva en tiendas de EE. UU. por unos $6,999, frente a un PVP de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado el 27/11/2026). Ambas arquitecturas compiten por los mismos modelos de pesos abiertos.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'En 2026, Apple Silicon y las GPU discretas de NVIDIA representan dos filosofías de hardware completamente distintas para correr grandes modelos de lenguaje en local.' },
           { type: 'plain-terms', text: 'Con Apple, CPU, GPU y RAM comparten el mismo pool de memoria — un Mac Studio de 128GB puede cargar un modelo de 70B de una sola vez. NVIDIA usa VRAM separada; una sola RTX 4090 (24GB) no puede cargar un modelo de 70B en absoluto.' },
@@ -3093,7 +3093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: 'Consumo eléctrico: el máximo publicado por Apple es menor',
-        content: 'Apple publica el [consumo en reposo y máximo](https://support.apple.com/en-us/102027) del Mac Studio medido en el enchufe: 200 W como máximo en el modelo M5 Max probado, frente a 450 W de potencia de placa de una sola tarjeta RTX 4090. A 8 horas al día y $0.15/kWh, funcionar a esos máximos durante esas 8 horas costaría unos $88 vs $197 al año, sin contar el resto del PC.',
+        content: 'Apple publica el [consumo en reposo y máximo](https://support.apple.com/en-us/102027) del Mac Studio medido en el enchufe: 200 W como máximo en el modelo M5 Max probado, frente a 450 W de potencia de placa de una sola tarjeta RTX 4090. A 8 horas al día y $0.15/kWh, funcionar a esos máximos durante esas 8 horas costaría unos $88 vs $197 al año, sin contar el resto del PC. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Los máximos publicados son 200 W para todo el Mac Studio M5 Max y 450 W para una tarjeta RTX 4090 sola; a 8 horas al día y $0.15/kWh son unos $88 vs $197 al año (450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: 'Son límites superiores. El consumo real al ejecutar un LLM puede ser bastante menor en ambos sistemas, y no lo hemos medido.' },
@@ -3543,7 +3543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: 'Por que esta comparação importa em 2026',
-        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $6,999, ante um preço sugerido de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos. Preços em dólares; os preços no Brasil podem variar.',
+        content: 'O [Apple Silicon](/pt/local-llms/apple-silicon-local-llm-guide) M5 oferece até 128GB de memória unificada no M5 Max e até 512GB no M5 Ultra, o suficiente para modelos grandes em uma única máquina. A RTX 5090 da NVIDIA tem 32GB de VRAM GDDR7 e é vendida nova no varejo dos EUA por cerca de $6,999, ante um preço sugerido de $1,999 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), consultado em 27/11/2026). As duas arquiteturas disputam os mesmos modelos de pesos abertos.',
         snippetBlocks: [
           { type: 'one-sentence', text: 'Em 2026, o Apple Silicon e as GPUs discretas da NVIDIA representam duas filosofias de hardware completamente diferentes para rodar grandes modelos de linguagem localmente.' },
           { type: 'plain-terms', text: 'Com a Apple, CPU, GPU e RAM compartilham o mesmo pool de memória — um Mac Studio de 128GB pode carregar um modelo de 70B de uma só vez. A NVIDIA usa VRAM separada; uma única RTX 4090 (24GB) não consegue carregar um modelo de 70B de jeito nenhum.' },
@@ -4764,7 +4764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       intro: {
         id: 'intro',
         title: '2026년에 이 비교가 중요한 이유',
-        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+        content: '[Apple Silicon](/ko/local-llms/apple-silicon-local-llm-guide) M5 계열은 M5 Max에서 최대 128GB, M5 Ultra에서 최대 512GB의 통합 메모리를 제공해 대형 모델을 한 대에 담을 수 있습니다. NVIDIA RTX 5090은 32GB GDDR7 VRAM을 탑재했으며 미국 신품 소매가는 MSRP $1,999 대비 약 $6,999입니다([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 2026-12-21 확인). 두 아키텍처는 동일한 오픈 웨이트 모델 실행을 두고 경쟁합니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '2026년 현재, Apple Silicon과 NVIDIA 이산 GPU는 로컬에서 대규모 언어 모델을 실행하기 위한 두 가지 완전히 다른 하드웨어 철학을 나타냅니다.' },
           { type: 'plain-terms', text: 'Apple에서는 CPU, GPU, RAM이 동일한 메모리 풀을 공유합니다 — 128GB Mac Studio는 70B 모델을 한 번에 로드할 수 있습니다. NVIDIA는 별도의 VRAM을 사용합니다; 단일 RTX 4090(24GB)은 70B 모델을 전혀 로드할 수 없습니다.' },
@@ -4924,7 +4924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       power: {
         id: 'power',
         title: '전력 소비: Apple이 공개한 최대값이 더 낮음',
-        content: 'Apple은 콘센트에서 측정한 Mac Studio의 [유휴 및 최대 소비전력](https://support.apple.com/en-us/102027)을 공개합니다. 테스트한 M5 Max 모델은 최대 200 W이고, RTX 4090은 카드 단독 보드 전력이 450 W입니다. 하루 8시간, $0.15/kWh로 그 8시간 동안 이 최대값으로 실행하면 연간 약 $88 대 $197이며, 나머지 PC 부품은 제외한 값입니다.',
+        content: 'Apple은 콘센트에서 측정한 Mac Studio의 [유휴 및 최대 소비전력](https://support.apple.com/en-us/102027)을 공개합니다. 테스트한 M5 Max 모델은 최대 200 W이고, RTX 4090은 카드 단독 보드 전력이 450 W입니다. 하루 8시간, $0.15/kWh로 그 8시간 동안 이 최대값으로 실행하면 연간 약 $88 대 $197이며, 나머지 PC 부품은 제외한 값입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         snippetBlocks: [
           { type: 'one-sentence', text: '공개된 최대값은 Mac Studio M5 Max 전체 200 W, RTX 4090 카드 단독 450 W입니다. 하루 8시간, $0.15/kWh 기준 연간 약 $88 대 $197입니다(450 W × 2,920 h = 1,314 kWh × $0.15).' },
           { type: 'plain-terms', text: '이는 상한값입니다. LLM 실행 중 실제 소비전력은 두 시스템 모두 훨씬 낮을 수 있으며, 저희는 측정하지 않았습니다.' },

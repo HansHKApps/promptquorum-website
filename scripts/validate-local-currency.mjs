@@ -56,10 +56,10 @@ export const CURRENCY = {
 export const FALLBACK_NOTE = {
   de: /Preise in Deutschland (?:können|koennen) (?:abweichen|variieren)|Preise (?:können|koennen) (?:je nach Region |regional )?(?:abweichen|variieren)|nicht in (?:der )?EU erhältlich/i,
   fr: /prix (?:en France|locaux|dans votre pays) (?:peuvent|pourraient) (?:varier|différer)|non disponible en (?:UE|EU)/i,
-  es: /Los precios en tu país pueden variar|precios locales pueden variar/i,
-  ja: /価格は(?:地域|販売店|為替)[^。\n]{0,24}(?:異なり|変動)|日本非対応|日本(?:未発売|では販売されていません)/,
-  pt: /Os preços no Brasil podem variar|preços no Brasil (?:podem|devem) (?:variar|ser consultados)/i,
-  ko: /한국(?:에서의| 내)?\s?(?:가격|판매가)[^.\n]{0,30}(?:다를|달라질|다릅니다|차이)/,
+  es: /Los precios en tu país pueden variar|precios locales pueden variar|precios pueden variar según (?:tu|su|el) país/i,
+  ja: /価格は(?:地域|販売店|為替)[^。\n]{0,24}(?:異なり|変動)|日本(?:での価格は|では)異なる場合|日本非対応|日本(?:未発売|では販売されていません)/,
+  pt: /Os preços no Brasil podem variar|preços no Brasil (?:podem|devem) (?:variar|ser consultados)|no Brasil(?: os preços)? podem variar/i,
+  ko: /한국(?:에서의| 내)?\s?(?:가격|판매가)[^.\n]{0,30}(?:다를|달라질|다릅니다|차이)|국가별로 다를 수/,
 }
 
 const SKIP_KEYS = new Set(['codeBlock', 'code', 'codeLanguage', 'command', 'commands', 'href', 'url', 'slug', 'canonicalSlug', 'id', 'anchor', 'heroImage'])

@@ -75,7 +75,7 @@ export const app: ToolRecord = {
   // a missing key means not stated there, never false.
   compare: { agentMode: true, desktopApp: true, cliTool: true, worktrees: true },
   pqReview: {
-    date: '2026-12-12',
+    date: '2026-12-26',
     version: '1.4.323',
     versionSourceUrl: 'https://github.com/stablyai/orca/releases',
   },

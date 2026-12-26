@@ -2498,7 +2498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'GMKtec G3 Plus N150 리뷰(2026): RAM 확장이 가능한 Home Assistant + 로컬 AI용 미니PC?',
     seoTitle: 'GMKtec G3 Plus N150 리뷰 2026: HA 미니PC',
     intro:
-      'GMKtec NucBox G3 Plus(Intel N150, 싱글 채널 DDR4로 32 GB까지 확장 가능)는 로컬 우선 스마트홈을 위해 설계된 엔트리급 미니PC입니다. 2026년 12월 13일 기준 GMKtec 미국 공식 스토어는 16 GB / 512 GB 구성을 $329.99(정상가 $439.99)로 표시했습니다. 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 스토어의 컬렉션 페이지는 재고 있음으로 표시했습니다(미국 스토어 가격이며 국가별 가격은 다를 수 있습니다). 이 제품은 Home Assistant와 소형 로컬 모델을 실행하며, 일부 경쟁 제품 대비 실질적인 강점이 있습니다. RAM이 납땜형이 아니라 교체 가능한 SO-DIMM이라는 점입니다. 이 리뷰는 제조사 및 독립 출처를 대조해 사양을 검증하고, 로컬 LLM 속도에 대한 현실적인 기대치를 제시하며, Beelink EQ14 및 Ryzen급 상위 제품과 직접 비교해 점수를 매깁니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
+      'GMKtec NucBox G3 Plus(Intel N150, 싱글 채널 DDR4로 32 GB까지 확장 가능)는 로컬 우선 스마트홈을 위해 설계된 엔트리급 미니PC입니다. 2026년 12월 13일 기준 GMKtec 미국 공식 스토어는 16 GB / 512 GB 구성을 $329.99(정상가 $439.99)로 표시했습니다. 상품 페이지는 해당 옵션을 품절 또는 구매 불가로 표시했지만 스토어의 컬렉션 페이지는 재고 있음으로 표시했습니다(미국 스토어 가격이며 국가별 가격은 다를 수 있습니다). 이 제품은 Home Assistant와 소형 로컬 모델을 실행하며, 일부 경쟁 제품 대비 실질적인 강점이 있습니다. RAM이 납땜형이 아니라 교체 가능한 SO-DIMM이라는 점입니다. 이 리뷰는 제조사 및 독립 출처를 대조해 사양을 검증하고, 로컬 LLM 속도에 대한 현실적인 기대치를 제시하며, Beelink EQ14 및 Ryzen급 상위 제품과 직접 비교해 점수를 매깁니다.',
     metaDescription:
       'GMKtec G3 Plus N150 리뷰 2026: 공식 스토어 가격, 스코어카드, 구성 가이드, EQ14와의 직접 비교. RAM 확장이 가능한 Home Assistant 미니PC입니다.',
     twitterDescription:
@@ -2620,7 +2620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평 — 누구에게 적합한가',
         content:
-          '**저전력 Home Assistant 미니PC를 원하고 32 GB까지 지원하는 교체 가능한 RAM 슬롯을 중시한다면 GMKtec G3 Plus를 구매하십시오.** 16 GB / 512 GB 공식 스토어 가격 $329.99 기준으로 Beelink EQ14의 $389보다 저렴하며 RAM 상한도 더 높습니다. 다만 이는 할인가이며, 정상가 $439.99는 EQ14의 $389보다 비쌉니다. 빠른 로컬 어시스턴트는 기대하지 마십시오 — 싱글 채널 DDR4를 탑재한 Intel N150은 소형 모델만 처리합니다.\n\n**G3 Plus가 다른 이유: 확장 가능한 RAM.** G3 Plus는 교체 가능한 DDR4 SO-DIMM을 사용하며 최대 32 GB를 지원합니다. 이는 Home Assistant 서버에서 중요한 부분입니다. 설정이 커지면서 같은 기기로 더 많은 애드온, 데이터베이스, 조금 더 긴 로컬 AI 컨텍스트를 나중에 감당할 수 있기 때문입니다 — 새 기기를 구매하지 않고도 말입니다.\n\n**GMKtec G3 Plus는 최고의 로컬 AI 컴퓨터가 아닙니다. 로컬 AI도 함께 실행할 수 있는, 저전력 Home Assistant 컴퓨터 중 우수한 제품입니다.** 네트워크 포트 두 개가 필요하다면 Beelink EQ14가 그 용도에 더 나은 허브입니다. 진짜 로컬 AI 속도가 필요하다면 SER8 같은 Ryzen 제품으로 올라가십시오.',
+          '**저전력 Home Assistant 미니PC를 원하고 32 GB까지 지원하는 교체 가능한 RAM 슬롯을 중시한다면 GMKtec G3 Plus를 구매하십시오.** 16 GB / 512 GB 공식 스토어 가격 $329.99 기준으로 Beelink EQ14의 $389보다 저렴하며 RAM 상한도 더 높습니다. 다만 이는 할인가이며, 정상가 $439.99는 EQ14의 $389보다 비쌉니다. 빠른 로컬 어시스턴트는 기대하지 마십시오 — 싱글 채널 DDR4를 탑재한 Intel N150은 소형 모델만 처리합니다.\n\n**G3 Plus가 다른 이유: 확장 가능한 RAM.** G3 Plus는 교체 가능한 DDR4 SO-DIMM을 사용하며 최대 32 GB를 지원합니다. 이는 Home Assistant 서버에서 중요한 부분입니다. 설정이 커지면서 같은 기기로 더 많은 애드온, 데이터베이스, 조금 더 긴 로컬 AI 컨텍스트를 나중에 감당할 수 있기 때문입니다 — 새 기기를 구매하지 않고도 말입니다.\n\n**GMKtec G3 Plus는 최고의 로컬 AI 컴퓨터가 아닙니다. 로컬 AI도 함께 실행할 수 있는, 저전력 Home Assistant 컴퓨터 중 우수한 제품입니다.** 네트워크 포트 두 개가 필요하다면 Beelink EQ14가 그 용도에 더 나은 허브입니다. 진짜 로컬 AI 속도가 필요하다면 SER8 같은 Ryzen 제품으로 올라가십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         affiliateLinks: [
           { label: '현재 가격 확인 — GMKtec G3 Plus', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '$329.99(미국 공식 스토어 가격, 16 GB / 512 GB)' },
         ],
