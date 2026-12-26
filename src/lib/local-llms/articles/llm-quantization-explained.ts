@@ -190,9 +190,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M: Which 4-Bit Format Is Better?',
-          content: '**Choose Q4_K_M over Q4_0. Both average 4 bits per weight, but Q4_K_M is a K-quant that stores the most sensitive layers at 6-bit, recovering 5–8% quality at the same ~4.5 GB footprint for a 7B model.** Q4_0 is the original uniform 4-bit format from early llama.cpp and exists today only for legacy compatibility. There is no size or speed reason to pick Q4_0 when Q4_K_M is available.',
+          content: '**Choose Q4_K_M over Q4_0. Both average 4 bits per weight, but Q4_K_M is a K-quant that stores the most sensitive layers at 6-bit, giving better quality at a similar ~4.5 GB footprint for a 7B model.** Q4_0 is the original uniform 4-bit format from early llama.cpp and exists today only for legacy compatibility. There is no size or speed reason to pick Q4_0 when Q4_K_M is available.',
           rows: [
-            { 'Format': 'Q4_0', 'Method': 'Uniform 4-bit (legacy)', 'RAM (7B)': '~4.0 GB', 'Quality': '~5–8% worse than Q4_K_M', 'Pick When': 'Only if Q4_K_M is unavailable' },
+            { 'Format': 'Q4_0', 'Method': 'Uniform 4-bit (legacy)', 'RAM (7B)': '~4.0 GB', 'Quality': 'Worse than Q4_K_M', 'Pick When': 'Only if Q4_K_M is unavailable' },
             { 'Format': 'Q4_K_M', 'Method': 'K-quant, mixed 4/6-bit', 'RAM (7B)': '~4.5 GB', 'Quality': '1–3% loss vs FP16', 'Pick When': 'Default for almost everyone' },
           ],
           columns: ['Format', 'Method', 'RAM (7B)', 'Quality', 'Pick When'],
@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'common-mistakes',
           title: 'What Are the Common Mistakes with LLM Quantization?',
           items: [
-            '**Downloading Q4_0 instead of Q4_K_M** -- Q4_0 is an older quantization method without K-Quant improvements. Q4_K_M is 5-8% better quality at the same RAM footprint. When both are available, always choose Q4_K_M.',
+            '**Downloading Q4_0 instead of Q4_K_M** -- Q4_0 is an older quantization method without K-Quant improvements. Q4_K_M gives better quality at a similar RAM footprint. When both are available, always choose Q4_K_M.',
             '**Assuming higher quantization always means worse quality** -- Higher Q number = more bits = better quality. Q8_0 is better than Q4_K_M. Q5_K_M is better than Q4_K_M. A Q4_K_M 70B model will outperform a Q8_0 7B model on most tasks.',
             '**Not checking RAM headroom before loading a model** -- The model size is not the only RAM consumer. OS, browser, and other applications use RAM too. On an 8 GB machine, a 4.5 GB Q4_K_M 7B model leaves only 3.5 GB for everything else. Rule: model file size + 2 GB OS overhead (8 GB on a Mac, because macOS needs at least 8 GB of the unified memory) + 1 GB headroom = minimum required RAM.',
           ],
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What is the difference between Q4_K_M and Q4_0?',
-              a: 'Q4_K_M and Q4_0 are both 4-bit quantization, but they use different algorithms. Q4_0 is the original uniform 4-bit format from early llama.cpp. Q4_K_M is a K-Quant introduced in 2023 -- it groups weights into blocks and applies mixed precision within each block, recovering 5-8% quality at the same RAM footprint. When you see both on Hugging Face, always choose Q4_K_M. Q4_0 only exists for legacy compatibility.',
+              a: 'Q4_K_M and Q4_0 are both 4-bit quantization, but they use different algorithms. Q4_0 is the original uniform 4-bit format from early llama.cpp. Q4_K_M is a K-Quant introduced in 2023 -- it groups weights into blocks and applies mixed precision within each block, which gives better quality at a similar RAM footprint. When you see both on Hugging Face, always choose Q4_K_M. Q4_0 only exists for legacy compatibility.',
             },
             {
               q: 'What is imatrix quantization?',
@@ -730,7 +730,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'What is the difference between Q4_K_M and Q4_0?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M and Q4_0 are both 4-bit quantization but use different algorithms. Q4_0 is the original uniform 4-bit format. Q4_K_M is a K-Quant that groups weights into blocks and applies mixed precision, recovering 5-8% quality at the same RAM footprint. When both are available on Hugging Face, always choose Q4_K_M. Q4_0 exists only for legacy compatibility.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M and Q4_0 are both 4-bit quantization but use different algorithms. Q4_0 is the original uniform 4-bit format. Q4_K_M is a K-Quant that groups weights into blocks and applies mixed precision, which gives better quality at a similar RAM footprint. When both are available on Hugging Face, always choose Q4_K_M. Q4_0 exists only for legacy compatibility.' },
           },
           {
             '@type': 'Question',
@@ -938,9 +938,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M: ¿qué formato de 4 bits es mejor?',
-          content: '**Elige Q4_K_M sobre Q4_0. Ambos promedian 4 bits por peso, pero Q4_K_M es un K-quant que almacena las capas más sensibles a 6 bits, recuperando un 5–8% de calidad con la misma huella de ~4,5 GB para un modelo 7B.** Q4_0 es el formato uniforme de 4 bits original de los primeros llama.cpp y hoy existe solo por compatibilidad heredada. No hay razón de tamaño ni de velocidad para elegir Q4_0 cuando Q4_K_M está disponible.',
+          content: '**Elige Q4_K_M sobre Q4_0. Ambos promedian 4 bits por peso, pero Q4_K_M es un K-quant que almacena las capas más sensibles a 6 bits, con mejor calidad y una huella similar, ~4,5 GB para un modelo 7B.** Q4_0 es el formato uniforme de 4 bits original de los primeros llama.cpp y hoy existe solo por compatibilidad heredada. No hay razón de tamaño ni de velocidad para elegir Q4_0 cuando Q4_K_M está disponible.',
           rows: [
-            { 'Formato': 'Q4_0', 'Método': 'Uniforme de 4 bits (heredado)', 'RAM (7B)': '~4,0 GB', 'Calidad': '~5–8% peor que Q4_K_M', 'Elige cuando': 'Solo si Q4_K_M no está disponible' },
+            { 'Formato': 'Q4_0', 'Método': 'Uniforme de 4 bits (heredado)', 'RAM (7B)': '~4,0 GB', 'Calidad': 'Peor que Q4_K_M', 'Elige cuando': 'Solo si Q4_K_M no está disponible' },
             { 'Formato': 'Q4_K_M', 'Método': 'K-quant, mixto 4/6 bits', 'RAM (7B)': '~4,5 GB', 'Calidad': 'Pérdida del 1–3% vs FP16', 'Elige cuando': 'Predeterminado para casi todos' },
           ],
           columns: ['Formato', 'Método', 'RAM (7B)', 'Calidad', 'Elige cuando'],
@@ -1171,7 +1171,7 @@ schema: {
           id: 'common-mistakes',
           title: '¿Cuáles son los errores comunes con la cuantización de LLM?',
           items: [
-            '**Descargar Q4_0 en vez de Q4_K_M** — Q4_0 es un método de cuantización más antiguo sin las mejoras de K-Quant. Q4_K_M es un 5-8% mejor en calidad con el mismo uso de RAM. Cuando ambos estén disponibles, elige siempre Q4_K_M.',
+            '**Descargar Q4_0 en vez de Q4_K_M** — Q4_0 es un método de cuantización más antiguo sin las mejoras de K-Quant. Q4_K_M ofrece mejor calidad con un uso de RAM similar. Cuando ambos estén disponibles, elige siempre Q4_K_M.',
             '**Asumir que mayor cuantización siempre significa peor calidad** — Mayor número Q = más bits = mejor calidad. Q8_0 es mejor que Q4_K_M. Q5_K_M es mejor que Q4_K_M. Un modelo Q4_K_M de 70B superará a un modelo Q8_0 de 7B en la mayoría de tareas.',
             '**No verificar el espacio libre de RAM antes de cargar un modelo** — El tamaño del modelo no es el único consumidor de RAM. El SO, el navegador y otras aplicaciones también usan RAM. En una máquina de 8 GB, un modelo 7B Q4_K_M de 4,5 GB deja solo 3,5 GB para todo lo demás. Regla: tamaño del archivo del modelo + 2 GB de overhead del SO (8 GB en un Mac, porque macOS necesita al menos 8 GB de la memoria unificada) + 1 GB de margen = RAM mínima requerida.',
           ],
@@ -1243,7 +1243,7 @@ schema: {
             },
             {
               q: '¿Cuál es la diferencia entre Q4_K_M y Q4_0?',
-              a: 'Q4_K_M y Q4_0 son ambas cuantización de 4 bits, pero usan algoritmos diferentes. Q4_0 es el formato uniforme de 4 bits original de los primeros llama.cpp. Q4_K_M es un K-Quant introducido en 2023 — agrupa los pesos en bloques y aplica precisión mixta dentro de cada bloque, recuperando un 5-8% de calidad con el mismo uso de RAM. Cuando veas ambos en Hugging Face, elige siempre Q4_K_M. Q4_0 solo existe por compatibilidad heredada.',
+              a: 'Q4_K_M y Q4_0 son ambas cuantización de 4 bits, pero usan algoritmos diferentes. Q4_0 es el formato uniforme de 4 bits original de los primeros llama.cpp. Q4_K_M es un K-Quant introducido en 2023 — agrupa los pesos en bloques y aplica precisión mixta dentro de cada bloque, lo que da mejor calidad con un uso de RAM similar. Cuando veas ambos en Hugging Face, elige siempre Q4_K_M. Q4_0 solo existe por compatibilidad heredada.',
             },
             {
               q: '¿Hay diferencia de calidad entre modelos Q4_K_M de diferentes proveedores en Hugging Face?',
@@ -1427,7 +1427,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿Cuál es la diferencia entre Q4_K_M y Q4_0?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M y Q4_0 son ambas cuantización de 4 bits pero usan algoritmos diferentes. Q4_0 es el formato uniforme de 4 bits original. Q4_K_M es un K-Quant que agrupa pesos en bloques y aplica precisión mixta, recuperando un 5-8% de calidad con el mismo uso de RAM. Cuando ambos estén disponibles en Hugging Face, elige siempre Q4_K_M. Q4_0 existe solo por compatibilidad heredada.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M y Q4_0 son ambas cuantización de 4 bits pero usan algoritmos diferentes. Q4_0 es el formato uniforme de 4 bits original. Q4_K_M es un K-Quant que agrupa pesos en bloques y aplica precisión mixta, lo que da mejor calidad con un uso de RAM similar. Cuando ambos estén disponibles en Hugging Face, elige siempre Q4_K_M. Q4_0 existe solo por compatibilidad heredada.' },
           },
           {
             '@type': 'Question',
@@ -1635,9 +1635,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 مقابل Q4_K_M: أي صيغة 4 بت أفضل؟',
-          content: '**اختر Q4_K_M بدلاً من Q4_0. كلاهما يبلغ متوسطه 4 بت لكل وزن، لكن Q4_K_M هي K-Quant تخزّن الطبقات الأكثر حساسية بـ 6 بت، مستعيدةً 5-8% من الجودة بنفس البصمة البالغة ~4.5 GB لنموذج 7B.** Q4_0 هي صيغة 4 بت الموحدة الأصلية من llama.cpp المبكر وتوجد اليوم فقط للتوافق القديم. لا يوجد سبب يتعلق بالحجم أو السرعة لاختيار Q4_0 عند توفر Q4_K_M.',
+          content: '**اختر Q4_K_M بدلاً من Q4_0. كلاهما يبلغ متوسطه 4 بت لكل وزن، لكن Q4_K_M هي K-Quant تخزّن الطبقات الأكثر حساسية بـ 6 بت، فتعطي جودة أفضل ببصمة مماثلة تبلغ ~4.5 GB لنموذج 7B.** Q4_0 هي صيغة 4 بت الموحدة الأصلية من llama.cpp المبكر وتوجد اليوم فقط للتوافق القديم. لا يوجد سبب يتعلق بالحجم أو السرعة لاختيار Q4_0 عند توفر Q4_K_M.',
           rows: [
-            { 'الصيغة': 'Q4_0', 'الطريقة': '4 بت موحد (قديم)', 'RAM (7B)': '~4.0 GB', 'الجودة': 'أسوأ بنحو 5-8% من Q4_K_M', 'متى تختار': 'فقط إذا لم تتوفر Q4_K_M' },
+            { 'الصيغة': 'Q4_0', 'الطريقة': '4 بت موحد (قديم)', 'RAM (7B)': '~4.0 GB', 'الجودة': 'أسوأ من Q4_K_M', 'متى تختار': 'فقط إذا لم تتوفر Q4_K_M' },
             { 'الصيغة': 'Q4_K_M', 'الطريقة': 'K-Quant، 4/6 بت مختلط', 'RAM (7B)': '~4.5 GB', 'الجودة': 'فقدان 1-3% مقارنةً بـ FP16', 'متى تختار': 'الافتراضي لمعظم المستخدمين' },
           ],
           columns: ['الصيغة', 'الطريقة', 'RAM (7B)', 'الجودة', 'متى تختار'],
@@ -1867,7 +1867,7 @@ schema: {
           id: 'common-mistakes',
           title: 'ما الأخطاء الشائعة مع تكميم LLM؟',
           items: [
-            '**تنزيل Q4_0 بدلاً من Q4_K_M** — Q4_0 طريقة تكميم أقدم دون تحسينات K-Quant. Q4_K_M أفضل بنسبة 5-8% في الجودة بنفس استخدام RAM. عند توفر كليهما، اختر دائماً Q4_K_M.',
+            '**تنزيل Q4_0 بدلاً من Q4_K_M** — Q4_0 طريقة تكميم أقدم دون تحسينات K-Quant. Q4_K_M يعطي جودة أفضل باستخدام RAM مماثل. عند توفر كليهما، اختر دائماً Q4_K_M.',
             '**افتراض أن تكميماً أعلى يعني دائماً جودة أسوأ** — رقم Q أعلى = بتات أكثر = جودة أفضل. Q8_0 أفضل من Q4_K_M. Q5_K_M أفضل من Q4_K_M. نموذج Q4_K_M بحجم 70B سيتفوق على نموذج Q8_0 بحجم 7B في معظم المهام.',
             '**عدم التحقق من مساحة RAM الحرة قبل تحميل نموذج** — حجم النموذج ليس المستهلك الوحيد لـ RAM. نظام التشغيل والمتصفح والتطبيقات الأخرى تستخدم RAM أيضاً. على جهاز بسعة 8 GB، نموذج 7B Q4_K_M بحجم 4.5 GB يترك 3.5 GB فقط لكل شيء آخر. القاعدة: حجم ملف النموذج + 2 GB عبء نظام التشغيل (8 GB على جهاز Mac، لأن macOS يحتاج إلى 8 GB على الأقل من الذاكرة الموحدة) + 1 GB هامش = الحد الأدنى المطلوب من RAM.',
           ],
@@ -1939,7 +1939,7 @@ schema: {
             },
             {
               q: 'ما الفرق بين Q4_K_M وQ4_0؟',
-              a: 'Q4_K_M وQ4_0 كلاهما تكميم بـ 4 بت لكنهما يستخدمان خوارزميات مختلفة. Q4_0 هي صيغة 4 بت الموحدة الأصلية من llama.cpp المبكر. Q4_K_M هي K-Quant قُدِّمت عام 2023 — تجمّع الأوزان في كتل وتطبّق دقة مختلطة داخل كل كتلة، مستعيدةً 5-8% من الجودة بنفس استخدام RAM. عند رؤية كليهما على Hugging Face، اختر دائماً Q4_K_M. يوجد Q4_0 فقط للتوافق القديم.',
+              a: 'Q4_K_M وQ4_0 كلاهما تكميم بـ 4 بت لكنهما يستخدمان خوارزميات مختلفة. Q4_0 هي صيغة 4 بت الموحدة الأصلية من llama.cpp المبكر. Q4_K_M هي K-Quant قُدِّمت عام 2023 — تجمّع الأوزان في كتل وتطبّق دقة مختلطة داخل كل كتلة، فتعطي جودة أفضل باستخدام RAM مماثل. عند رؤية كليهما على Hugging Face، اختر دائماً Q4_K_M. يوجد Q4_0 فقط للتوافق القديم.',
             },
             {
               q: 'هل هناك فرق جودة بين نماذج Q4_K_M من مزوّدين مختلفين على Hugging Face؟',
@@ -2123,7 +2123,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'ما الفرق بين Q4_K_M وQ4_0؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M وQ4_0 كلاهما تكميم بـ 4 بت لكنهما يستخدمان خوارزميات مختلفة. Q4_0 هي صيغة 4 بت الموحدة الأصلية. Q4_K_M هي K-Quant تجمّع الأوزان في كتل وتطبّق دقة مختلطة، مستعيدةً 5-8% من الجودة بنفس استخدام RAM. عند توفر كليهما على Hugging Face، اختر دائماً Q4_K_M. يوجد Q4_0 فقط للتوافق القديم.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M وQ4_0 كلاهما تكميم بـ 4 بت لكنهما يستخدمان خوارزميات مختلفة. Q4_0 هي صيغة 4 بت الموحدة الأصلية. Q4_K_M هي K-Quant تجمّع الأوزان في كتل وتطبّق دقة مختلطة، فتعطي جودة أفضل باستخدام RAM مماثل. عند توفر كليهما على Hugging Face، اختر دائماً Q4_K_M. يوجد Q4_0 فقط للتوافق القديم.' },
           },
           {
             '@type': 'Question',
@@ -2360,7 +2360,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Qual é a diferença entre Q4_K_M e Q4_0?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M e Q4_0 são ambas quantização de 4 bits, mas usam algoritmos diferentes. Q4_0 é o formato uniforme de 4 bits original. Q4_K_M é um K-Quant que agrupa os pesos em blocos e aplica precisão mista, recuperando 5-8% de qualidade com o mesmo tamanho de RAM. Escolha sempre Q4_K_M quando ambos estiverem disponíveis no Hugging Face; Q4_0 existe apenas por compatibilidade legada.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M e Q4_0 são ambas quantização de 4 bits, mas usam algoritmos diferentes. Q4_0 é o formato uniforme de 4 bits original. Q4_K_M é um K-Quant que agrupa os pesos em blocos e aplica precisão mista, o que dá melhor qualidade com um tamanho de RAM parecido. Escolha sempre Q4_K_M quando ambos estiverem disponíveis no Hugging Face; Q4_0 existe apenas por compatibilidade legada.' },
           },
           {
             '@type': 'Question',
@@ -2516,9 +2516,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M: qual formato de 4 bits é melhor?',
-          content: '**Escolha Q4_K_M em vez de Q4_0. Ambos têm média de 4 bits por peso, mas Q4_K_M é um K-quant que armazena as camadas mais sensíveis em 6 bits, recuperando 5–8% de qualidade com a mesma pegada de ~4,5 GB para um modelo 7B.** Q4_0 é o formato uniforme de 4 bits original do llama.cpp inicial e existe hoje apenas por compatibilidade legada. Não há razão de tamanho ou velocidade para escolher Q4_0 quando Q4_K_M está disponível.',
+          content: '**Escolha Q4_K_M em vez de Q4_0. Ambos têm média de 4 bits por peso, mas Q4_K_M é um K-quant que armazena as camadas mais sensíveis em 6 bits, com melhor qualidade e uma pegada parecida, ~4,5 GB para um modelo 7B.** Q4_0 é o formato uniforme de 4 bits original do llama.cpp inicial e existe hoje apenas por compatibilidade legada. Não há razão de tamanho ou velocidade para escolher Q4_0 quando Q4_K_M está disponível.',
           rows: [
-            { 'Formato': 'Q4_0', 'Método': 'Uniforme de 4 bits (legado)', 'RAM (7B)': '~4,0 GB', 'Qualidade': '~5–8% pior que Q4_K_M', 'Quando usar': 'Apenas se Q4_K_M não estiver disponível' },
+            { 'Formato': 'Q4_0', 'Método': 'Uniforme de 4 bits (legado)', 'RAM (7B)': '~4,0 GB', 'Qualidade': 'Pior que Q4_K_M', 'Quando usar': 'Apenas se Q4_K_M não estiver disponível' },
             { 'Formato': 'Q4_K_M', 'Método': 'K-quant, misto 4/6 bits', 'RAM (7B)': '~4,5 GB', 'Qualidade': 'Perda de 1–3% vs FP16', 'Quando usar': 'Padrão para quase todos' },
           ],
           columns: ['Formato', 'Método', 'RAM (7B)', 'Qualidade', 'Quando usar'],
@@ -2747,7 +2747,7 @@ schema: {
           id: 'common-mistakes',
           title: 'Quais são os erros comuns com quantização de LLM?',
           items: [
-            '**Baixar Q4_0 em vez de Q4_K_M** — Q4_0 é um método de quantização mais antigo sem melhorias K-Quant. Q4_K_M é 5–8% melhor em qualidade com o mesmo tamanho de RAM. Quando ambos estiverem disponíveis, sempre escolha Q4_K_M.',
+            '**Baixar Q4_0 em vez de Q4_K_M** — Q4_0 é um método de quantização mais antigo sem melhorias K-Quant. Q4_K_M oferece melhor qualidade com um tamanho de RAM parecido. Quando ambos estiverem disponíveis, sempre escolha Q4_K_M.',
             '**Assumir que quantização maior sempre significa pior qualidade** — Número Q maior = mais bits = melhor qualidade. Q8_0 é melhor que Q4_K_M. Q5_K_M é melhor que Q4_K_M. Um modelo 70B em Q4_K_M superará um modelo 7B em Q8_0 na maioria das tarefas.',
             '**Não verificar o headroom de RAM antes de carregar um modelo** — O tamanho do modelo não é o único consumidor de RAM. SO, navegador e outros aplicativos também usam RAM. Regra: tamanho do arquivo de modelo + 2 GB overhead do SO (8 GB em um Mac, porque o macOS precisa de pelo menos 8 GB da memória unificada) + 1 GB de headroom = RAM mínima necessária.',
           ],
@@ -2805,7 +2805,7 @@ schema: {
             { q: 'Posso quantizar um modelo eu mesmo em vez de baixar uma versão pré-quantizada?', a: 'Sim — llama.cpp inclui um binário `quantize` que converte arquivos GGUF para qualquer nível de quantização suportado. O processo leva 5–30 minutos dependendo do tamanho do modelo. A maioria dos usuários deve baixar arquivos GGUF pré-quantizados do Hugging Face em vez de quantizar eles mesmos, já que os resultados são equivalentes.' },
             { q: 'A quantização afeta a janela de contexto do modelo?', a: 'Não — a quantização afeta apenas a precisão dos pesos do modelo, não o comprimento do contexto. Um modelo Llama 3.1 8B suporta 128K tokens seja em Q4_K_M ou FP16. No entanto, processar contextos mais longos exige mais RAM independentemente da quantização — processar um contexto de 64K tokens com um modelo 7B Q4_K_M pode exigir 10+ GB de RAM.' },
             { q: 'Qual é a diferença entre quantização GGUF e GPTQ?', a: 'GGUF (formato llama.cpp) e GPTQ são duas abordagens diferentes. GGUF usa K-Quants e roda em CPU e GPU. GPTQ é executado principalmente em GPU e requer PyTorch. Para inferência local com Ollama, LM Studio ou Jan AI, GGUF é o formato correto. GPTQ é usado com frameworks de inferência focados em GPU como GPTQModel e vLLM.' },
-            { q: 'Qual é a diferença entre Q4_K_M e Q4_0?', a: 'Q4_K_M e Q4_0 são ambas quantização de 4 bits, mas usam algoritmos diferentes. Q4_0 é o formato uniforme de 4 bits original do llama.cpp inicial. Q4_K_M é um K-Quant introduzido em 2023 — agrupa os pesos em blocos e aplica precisão mista dentro de cada bloco, recuperando 5-8% de qualidade com o mesmo tamanho de RAM. Quando você vir ambos no Hugging Face, escolha sempre Q4_K_M. Q4_0 existe apenas por compatibilidade legada.' },
+            { q: 'Qual é a diferença entre Q4_K_M e Q4_0?', a: 'Q4_K_M e Q4_0 são ambas quantização de 4 bits, mas usam algoritmos diferentes. Q4_0 é o formato uniforme de 4 bits original do llama.cpp inicial. Q4_K_M é um K-Quant introduzido em 2023 — agrupa os pesos em blocos e aplica precisão mista dentro de cada bloco, o que dá melhor qualidade com um tamanho de RAM parecido. Quando você vir ambos no Hugging Face, escolha sempre Q4_K_M. Q4_0 existe apenas por compatibilidade legada.' },
             { q: 'Há diferença de qualidade entre modelos Q4_K_M de diferentes provedores no Hugging Face?', a: 'O algoritmo de quantização é padronizado no llama.cpp, então quantizações Q4_K_M do mesmo modelo base devem ser quase idênticas independentemente de quem criou o arquivo GGUF. No entanto, alguns provedores aplicam ajustes adicionais (quantização imatrix) que melhoram a qualidade. Arquivos descritos como quantizados com "imat" ou "importance matrix" costumam ter qualidade maior no mesmo número de bits.' },
             { q: 'O que é quantização imatrix?', a: 'A quantização imatrix (matriz de importância) usa dados de calibração para atribuir níveis de precisão diferentes a pesos diferentes, com base na importância deles para a saída do modelo. Pesos que mais afetam as previsões são quantizados com mais bits; pesos menos importantes usam menos bits. Resultado: melhor qualidade no mesmo número de bits em comparação com a quantização uniforme. A documentação de quantização do llama.cpp indica que um arquivo imatrix adequado pode minimizar a perda de precisão da quantização.' },
             { q: 'Qual é a diferença entre Q4_K_M e Q4_K_S?', a: 'Ambos são K-quants de 4 bits; o K_M (Medium) mantém mais camadas sensíveis em precisão mais alta que o K_S (Small). Em um modelo 7B, o Q4_K_M tem cerca de 4,5 GB e o Q4_K_S cerca de 4,1 GB. Como regra prática, a perda total de qualidade é de cerca de 4–6% no Q4_K_S contra 1–3% no Q4_K_M. Use Q4_K_M, a menos que essas poucas centenas de megabytes decidam se o modelo cabe.' },
@@ -2978,9 +2978,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M: Welches 4-Bit-Format ist besser?',
-          content: '**Wählen Sie Q4_K_M statt Q4_0. Beide haben durchschnittlich 4 Bits pro Gewicht, aber Q4_K_M ist ein K-Quant, das die empfindlichsten Schichten mit 6 Bit speichert und so bei gleichem Fußabdruck von ~4,5 GB für ein 7B-Modell 5–8% Qualität zurückgewinnt.** Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus den frühen Tagen von llama.cpp und existiert heute nur noch aus Gründen der Abwärtskompatibilität. Es gibt keinen Grund hinsichtlich Größe oder Geschwindigkeit, Q4_0 zu wählen, wenn Q4_K_M verfügbar ist.',
+          content: '**Wählen Sie Q4_K_M statt Q4_0. Beide haben durchschnittlich 4 Bits pro Gewicht, aber Q4_K_M ist ein K-Quant, das die empfindlichsten Schichten mit 6 Bit speichert und so bei ähnlichem Fußabdruck von ~4,5 GB für ein 7B-Modell bessere Qualität liefert.** Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus den frühen Tagen von llama.cpp und existiert heute nur noch aus Gründen der Abwärtskompatibilität. Es gibt keinen Grund hinsichtlich Größe oder Geschwindigkeit, Q4_0 zu wählen, wenn Q4_K_M verfügbar ist.',
           rows: [
-            { 'Format': 'Q4_0', 'Methode': 'Einheitlich 4-Bit (Legacy)', 'RAM (7B)': '~4.0 GB', 'Qualität': '~5–8% schlechter als Q4_K_M', 'Wählen wenn': 'Nur wenn Q4_K_M nicht verfügbar ist' },
+            { 'Format': 'Q4_0', 'Methode': 'Einheitlich 4-Bit (Legacy)', 'RAM (7B)': '~4.0 GB', 'Qualität': 'Schlechter als Q4_K_M', 'Wählen wenn': 'Nur wenn Q4_K_M nicht verfügbar ist' },
             { 'Format': 'Q4_K_M', 'Methode': 'K-Quant, gemischt 4/6-Bit', 'RAM (7B)': '~4.5 GB', 'Qualität': '1–3% Verlust gegenüber FP16', 'Wählen wenn': 'Standard für fast alle' },
           ],
           columns: ['Format', 'Methode', 'RAM (7B)', 'Qualität', 'Wählen wenn'],
@@ -3202,7 +3202,7 @@ schema: {
           id: 'common-mistakes',
           title: 'Was sind die häufigen Fehler bei LLM-Quantisierung?',
           items: [
-            '**Q4_0 statt Q4_K_M herunterladen** -- Q4_0 ist eine ältere Quantisierungsmethode ohne K-Quant-Verbesserungen. Q4_K_M ist 5-8% bessere Qualität beim gleichen RAM-Fußabdruck. Wenn beide auf Hugging Face verfügbar sind, wählen Sie immer Q4_K_M.',
+            '**Q4_0 statt Q4_K_M herunterladen** -- Q4_0 ist eine ältere Quantisierungsmethode ohne K-Quant-Verbesserungen. Q4_K_M liefert bessere Qualität bei ähnlichem RAM-Fußabdruck. Wenn beide auf Hugging Face verfügbar sind, wählen Sie immer Q4_K_M.',
             '**Annahme, dass höhere Quantisierung immer schlechtere Qualität bedeutet** -- Die Zahlen sind kontraintuitiv: höhere Q-Zahl = mehr Bits = bessere Qualität. Q8_0 ist besser als Q4_K_M. Q5_K_M ist besser als Q4_K_M. Das "höher = bessere Qualität"-Regel gilt innerhalb des gleichen Modells. Der Vergleich über Modelle hinweg ist anders -- ein Q4_K_M 70B-Modell wird bei den meisten Aufgaben ein Q8_0 7B-Modell outperformen.',
             '**Nicht den RAM-Puffer vor dem Laden eines Modells überprüfen** -- Die Modellgröße ist nicht der einzige RAM-Verbraucher. OS, Browser und andere Anwendungen nutzen auch RAM. Bei einer 8-GB-Maschine lässt ein 4,5-GB-Q4_K_M 7B-Modell nur 3,5 GB für alles andere -- was eng ist. Schließen Sie Browser vor dem Laden von 7B-Modellen auf 8-GB-Maschinen. Faustregel: Modell-Dateigröße + 2 GB OS-Overhead (auf einem Mac 8 GB, da macOS mindestens 8 GB des Unified Memory benötigt) + 1 GB Puffer = erforderlicher RAM.',
           ],
@@ -3275,7 +3275,7 @@ schema: {
               q: 'Gibt es einen Qualitätsunterschied zwischen Q4_K_M-Modellen von verschiedenen Anbietern auf Hugging Face?',
               a: 'Der Quantisierungsalgorithmus ist in llama.cpp standardisiert, daher sollten Q4_K_M-Quantisierungen des gleichen Basismodells unabhängig vom Ersteller der GGUF-Datei nahezu identisch sein. Einige Anbieter wenden jedoch zusätzliche Anpassungen an (imatrix-Quantisierung), die die Qualität verbessern. Dateien, die als "imat" oder "importance matrix" quantisiert beschrieben sind, sind im Allgemeinen höhere Qualität bei gleicher Bitanzahl.',
             },
-            { q: 'Was ist der Unterschied zwischen Q4_K_M und Q4_0?', a: 'Q4_K_M und Q4_0 sind beides 4-Bit-Quantisierungen, verwenden aber unterschiedliche Verfahren. Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus frühen llama.cpp-Versionen. Q4_K_M ist ein 2023 eingeführter K-Quant: Er fasst Gewichte zu Blöcken zusammen und nutzt innerhalb jedes Blocks gemischte Präzision, was bei gleichem RAM-Bedarf 5–8 % Qualität zurückgewinnt. Wenn Sie beide auf Hugging Face sehen, wählen Sie immer Q4_K_M. Q4_0 gibt es nur noch aus Kompatibilitätsgründen.' },
+            { q: 'Was ist der Unterschied zwischen Q4_K_M und Q4_0?', a: 'Q4_K_M und Q4_0 sind beides 4-Bit-Quantisierungen, verwenden aber unterschiedliche Verfahren. Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus frühen llama.cpp-Versionen. Q4_K_M ist ein 2023 eingeführter K-Quant: Er fasst Gewichte zu Blöcken zusammen und nutzt innerhalb jedes Blocks gemischte Präzision, was bei ähnlichem RAM-Bedarf bessere Qualität liefert. Wenn Sie beide auf Hugging Face sehen, wählen Sie immer Q4_K_M. Q4_0 gibt es nur noch aus Kompatibilitätsgründen.' },
             {
               q: 'Was ist imatrix-Quantisierung?',
               a: 'Imatrix-Quantisierung (Importance Matrix) verwendet Kalibrierungsdaten, um verschiedenen Gewichten unterschiedliche Präzisionsstufen basierend auf ihrer Wichtigkeit für die Modellausgabe zuzuweisen. Gewichte, die Vorhersagen am meisten beeinflussen, werden mit mehr Bits quantisiert; weniger wichtige Gewichte verwenden weniger Bits. Ergebnis: bessere Qualität bei gleicher Bitanzahl im Vergleich zu einheitlicher Quantisierung. Die llama.cpp-Dokumentation zur Quantisierung weist darauf hin, dass eine geeignete imatrix-Datei den Genauigkeitsverlust der Quantisierung minimieren kann.',
@@ -3495,7 +3495,7 @@ schema: {
             'name': 'Gibt es einen Qualitätsunterschied zwischen Q4_K_M-Modellen von verschiedenen Anbietern auf Hugging Face?',
             'acceptedAnswer': { '@type': 'Answer', 'text': 'Der Quantisierungsalgorithmus ist in llama.cpp standardisiert, daher sollten Q4_K_M-Quantisierungen nahezu identisch sein.' },
           },
-          { '@type': 'Question', 'name': 'Was ist der Unterschied zwischen Q4_K_M und Q4_0?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M und Q4_0 sind beides 4-Bit-Quantisierungen, verwenden aber unterschiedliche Verfahren. Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus frühen llama.cpp-Versionen. Q4_K_M ist ein 2023 eingeführter K-Quant: Er fasst Gewichte zu Blöcken zusammen und nutzt innerhalb jedes Blocks gemischte Präzision, was bei gleichem RAM-Bedarf 5–8 % Qualität zurückgewinnt. Wenn Sie beide auf Hugging Face sehen, wählen Sie immer Q4_K_M. Q4_0 gibt es nur noch aus Kompatibilitätsgründen.' } },
+          { '@type': 'Question', 'name': 'Was ist der Unterschied zwischen Q4_K_M und Q4_0?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M und Q4_0 sind beides 4-Bit-Quantisierungen, verwenden aber unterschiedliche Verfahren. Q4_0 ist das ursprüngliche einheitliche 4-Bit-Format aus frühen llama.cpp-Versionen. Q4_K_M ist ein 2023 eingeführter K-Quant: Er fasst Gewichte zu Blöcken zusammen und nutzt innerhalb jedes Blocks gemischte Präzision, was bei ähnlichem RAM-Bedarf bessere Qualität liefert. Wenn Sie beide auf Hugging Face sehen, wählen Sie immer Q4_K_M. Q4_0 gibt es nur noch aus Kompatibilitätsgründen.' } },
           {
             '@type': 'Question',
             'name': 'Was ist imatrix-Quantisierung?',
@@ -3711,7 +3711,7 @@ schema: {
           title: 'Q4_0 vs Q4_K_M : quel format 4 bits est meilleur ?',
           content: '**Choisissez Q4_K_M plutôt que Q4_0. Les deux font en moyenne 4 bits par poids, mais Q4_K_M est un K-quant qui stocke les couches les plus sensibles en 6 bits, récupérant 5 à 8% de qualité pour le même encombrement d\'environ 4.5 GB sur un modèle 7B.** Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp et n\'existe aujourd\'hui que pour la compatibilité héritée. Aucune raison de taille ou de vitesse ne justifie Q4_0 lorsque Q4_K_M est disponible.',
           rows: [
-            { 'Format': 'Q4_0', 'Méthode': '4 bits uniforme (hérité)', 'RAM (7B)': '~4.0 GB', 'Qualité': '~5–8% pire que Q4_K_M', 'À choisir quand': 'Uniquement si Q4_K_M est indisponible' },
+            { 'Format': 'Q4_0', 'Méthode': '4 bits uniforme (hérité)', 'RAM (7B)': '~4.0 GB', 'Qualité': 'Moins bonne que Q4_K_M', 'À choisir quand': 'Uniquement si Q4_K_M est indisponible' },
             { 'Format': 'Q4_K_M', 'Méthode': 'K-quant, 4/6 bits mixte', 'RAM (7B)': '~4.5 GB', 'Qualité': '1–3% de perte vs FP16', 'À choisir quand': 'Par défaut pour presque tout le monde' },
           ],
           columns: ['Format', 'Méthode', 'RAM (7B)', 'Qualité', 'À choisir quand'],
@@ -3927,7 +3927,7 @@ schema: {
           id: 'common-mistakes',
           title: 'Quelles sont les erreurs courantes avec la quantification LLM ?',
           items: [
-            '**Télécharger Q4_0 au lieu de Q4_K_M** -- Q4_0 est une méthode de quantification plus ancienne sans améliorations K-Quant. Q4_K_M est 5-8% meilleure qualité au même encombrement de RAM. Choisissez toujours Q4_K_M lorsque les deux sont disponibles.',
+            '**Télécharger Q4_0 au lieu de Q4_K_M** -- Q4_0 est une méthode de quantification plus ancienne sans améliorations K-Quant. Q4_K_M offre une meilleure qualité pour un encombrement RAM comparable. Choisissez toujours Q4_K_M lorsque les deux sont disponibles.',
             '**Supposer qu\'une quantification plus élevée signifie toujours une pire qualité** -- Les chiffres sont contre-intuitifs : nombre Q plus élevé = plus de bits = meilleure qualité. Q8_0 est meilleur que Q4_K_M. Un modèle 70B Q4_K_M surpassera un modèle 7B Q8_0 sur la plupart des tâches.',
             '**Ne pas vérifier l\'espace RAM avant de charger un modèle** -- La taille du modèle n\'est pas le seul consommateur de RAM. L\'OS, le navigateur et les autres applications utilisent aussi RAM. Sur une machine 8 GB, un modèle 4.5 GB Q4_K_M 7B ne laisse que 3.5 GB pour le reste -- ce qui est serré. Fermez les navigateurs avant de charger les modèles 7B sur les machines 8 GB. Règle : taille du fichier modèle + 2 GB surcharge OS (8 GB sur un Mac, car macOS réserve au moins 8 GB de la mémoire unifiée) + 1 GB marge = RAM requise minimum.',
           ],
@@ -3973,7 +3973,7 @@ schema: {
             { q: 'La quantification affecte-t-elle la fenêtre de contexte du modèle ?', a: 'Non -- la quantification n\'affecte que la précision des poids du modèle, pas la longueur du contexte. Un modèle Llama 3.1 8B prend en charge 128K tokens, qu\'il soit quantifié en Q4_K_M ou exécuté en FP16. Cependant, traiter des contextes plus longs nécessite plus de RAM indépendamment de la quantification.' },
             { q: 'Quelle est la différence entre la quantification GGUF et GPTQ ?', a: 'GGUF (format llama.cpp) et GPTQ sont deux approches différentes. GGUF utilise K-Quants et s\'exécute sur CPU et GPU. GPTQ s\'exécute surtout sur GPU et nécessite PyTorch. Pour l\'inférence locale avec Ollama, LM Studio ou Jan AI, GGUF est le format correct. GPTQ est utilisé avec des frameworks d\'inférence GPU comme GPTQModel et vLLM.' },
             { q: 'Y a-t-il une différence de qualité entre les modèles Q4_K_M de différents fournisseurs sur Hugging Face ?', a: 'L\'algorithme de quantification est standardisé dans llama.cpp, donc les quantifications Q4_K_M du même modèle de base devraient être pratiquement identiques indépendamment du créateur du fichier GGUF. Cependant, certains fournisseurs appliquent des ajustements supplémentaires (quantification imatrix) qui améliorent la qualité.' },
-            { q: 'Quelle est la différence entre Q4_K_M et Q4_0 ?', a: 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui récupère 5-8% de qualité à empreinte RAM égale. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' },
+            { q: 'Quelle est la différence entre Q4_K_M et Q4_0 ?', a: 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui donne une meilleure qualité à empreinte RAM comparable. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' },
             { q: 'Qu\'est-ce que la quantification imatrix ?', a: 'La quantification imatrix (matrice d\'importance) utilise les données d\'étalonnage pour assigner différents niveaux de précision aux poids selon leur importance pour la sortie du modèle. Les poids qui affectent le plus les prédictions sont quantifiés avec plus de bits ; les poids moins importants utilisent moins de bits. Résultat : meilleure qualité au même nombre de bits par rapport à la quantification uniforme.' },
             { q: 'Quelle est la différence entre Q4_K_M et Q4_K_S ?', a: 'Les deux sont des K-quants 4 bits ; K_M (Medium) conserve plus de couches sensibles en précision supérieure que K_S (Small). Pour un modèle 7B, Q4_K_M pèse environ 4.5 GB et Q4_K_S environ 4.1 GB. En ordre de grandeur, la perte totale de qualité est d\'environ 4–6% pour Q4_K_S contre 1–3% pour Q4_K_M. Prenez Q4_K_M, sauf si ces quelques centaines de mégaoctets décident si le modèle tient.' },
             { q: 'Quelle est la différence entre Q8_0 et Q8_K_XL ?', a: 'Q8_0 est la quantification 8 bits standard de llama.cpp -- chaque poids en 8 bits, environ 7.7 GB pour un modèle 7B, moins de 0.5% de perte de qualité par rapport à FP16. Q8_K_XL n\'est pas un type natif de llama.cpp ; c\'est une variante GGUF "Dynamic" d\'Unsloth qui conserve une base 8 bits mais upcaste les couches les plus sensibles (embeddings, attention, sortie) en 16 bits, rapprochant la qualité du FP16 complet pour une taille de fichier légèrement supérieure. Q8_0 étant déjà pratiquement sans perte pour la plupart des utilisateurs, Q8_K_XL n\'aide que si vous avez besoin de la dernière fraction de pourcent de précision et disposez de VRAM en réserve. Les tailles de fichier varient selon le modèle -- vérifiez la taille dans LM Studio ou sur Hugging Face avant le téléchargement.' },
@@ -4182,7 +4182,7 @@ schema: {
               'text': 'L\'algorithme de quantification est standardisé dans llama.cpp, donc les quantifications Q4_K_M du même modèle de base devraient être pratiquement identiques indépendamment du créateur du fichier GGUF. Cependant, certains fournisseurs appliquent des ajustements supplémentaires (quantification imatrix) qui améliorent la qualité.',
             },
           },
-          { '@type': 'Question', 'name': 'Quelle est la différence entre Q4_K_M et Q4_0 ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui récupère 5-8% de qualité à empreinte RAM égale. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' } },
+          { '@type': 'Question', 'name': 'Quelle est la différence entre Q4_K_M et Q4_0 ?', 'acceptedAnswer': { '@type': 'Answer', 'text': 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui donne une meilleure qualité à empreinte RAM comparable. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' } },
           {
             '@type': 'Question',
             'name': 'Qu\'est-ce que la quantification imatrix ?',
@@ -4416,9 +4416,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M：どちらの4ビット形式が優れているか',
-          content: '**Q4_0よりQ4_K_Mを選んでください。どちらも平均4ビット/重みですが、Q4_K_Mは最も感度の高いレイヤーを6ビットで保存するK-quantで、7Bモデルで同じ約4.5GBのフットプリントのまま品質を5～8%回復します。** Q4_0は初期のllama.cpp由来の元々の均一4ビット形式で、現在はレガシー互換性のためだけに存在します。Q4_K_Mが利用可能なら、Q4_0を選ぶサイズ・速度上の理由はありません。',
+          content: '**Q4_0よりQ4_K_Mを選んでください。どちらも平均4ビット/重みですが、Q4_K_Mは最も感度の高いレイヤーを6ビットで保存するK-quantで、7Bモデルで同じ約4.5GBという近いフットプリントで、より高い品質が得られます。** Q4_0は初期のllama.cpp由来の元々の均一4ビット形式で、現在はレガシー互換性のためだけに存在します。Q4_K_Mが利用可能なら、Q4_0を選ぶサイズ・速度上の理由はありません。',
           rows: [
-            { '形式': 'Q4_0', '方式': '均一4ビット（レガシー）', 'RAM (7B)': '約4.0GB', '品質': 'Q4_K_Mより約5～8%劣る', '選ぶ場面': 'Q4_K_Mが利用できない場合のみ' },
+            { '形式': 'Q4_0', '方式': '均一4ビット（レガシー）', 'RAM (7B)': '約4.0GB', '品質': 'Q4_K_Mより劣る', '選ぶ場面': 'Q4_K_Mが利用できない場合のみ' },
             { '形式': 'Q4_K_M', '方式': 'K-quant、4/6ビット混合', 'RAM (7B)': '約4.5GB', '品質': 'FP16比1～3%低下', '選ぶ場面': 'ほぼ全員のデフォルト' },
           ],
           columns: ['形式', '方式', 'RAM (7B)', '品質', '選ぶ場面'],
@@ -4633,7 +4633,7 @@ schema: {
           id: 'common-mistakes',
           title: 'LLM量子化でよくある間違い',
           items: [
-            '**Q4_K_MではなくQ4_0をダウンロード** -- Q4_0は古い量子化法で、K-Quant改善がありません。Q4_K_Mは同じRAMフットプリントで5～8%優れた品質です。両方が利用可能な場合は、常にQ4_K_Mを選択してください。',
+            '**Q4_K_MではなくQ4_0をダウンロード** -- Q4_0は古い量子化法で、K-Quant改善がありません。Q4_K_Mは同程度のRAMフットプリントでより高い品質です。両方が利用可能な場合は、常にQ4_K_Mを選択してください。',
             '**より高い量子化は常により悪い品質を意味すると仮定** -- より高いQ数=より多くのビット=より良い品質。Q8_0はQ4_K_Mより優れています。Q5_K_MはQ4_K_Mより優れています。Q4_K_M 70BモデルはほとんどのタスクでQ8_0 7Bモデルを上回ります。',
             '**モデルを読み込む前にRAMヘッドルームをチェックしない** -- モデルサイズは唯一のRAM消費者ではありません。OS、ブラウザ、その他のアプリケーションもRAMを使用します。8GBマシンでは、4.5GB Q4_K_M 7Bモデルは他のすべてに3.5GBしか残しません。ルール：モデルファイルサイズ + 2GB OSオーバーヘッド（MacではmacOSが統合メモリのうち最低8GBを必要とするため8GB）+ 1GBヘッドルーム = 必要最小限RAM。',
           ],
@@ -4679,7 +4679,7 @@ schema: {
             { q: '量子化はモデルのコンテキストウィンドウに影響しますか？', a: 'いいえ -- 量子化はモデル重み精度にのみ影響し、コンテキスト長には影響しません。Llama 3.1 8Bモデルは、Q4_K_Mに量子化されてもFP16で実行されても128Kトークンをサポートします。ただし、より長いコンテキストを処理するには、量子化に関わらずより多くのRAMが必要です -- Q4_K_M 7Bモデルで64Kトークンコンテキストを処理すると、10GB以上のRAMが必要になることもあります。' },
             { q: 'GGUF量子化とGPTQ量子化の違いは何ですか？', a: 'GGUF（llama.cpp形式）とGPTQは2つの異なる量子化アプローチです。GGUFはK-QuantsとCPU/GPUの両方で実行されます。GPTQは主にGPUで実行し、PyTorchが必要です。Ollama、LM Studio、またはJan AIでのローカル推論にはGGUFが正しい形式です。GPTQはGPTQModelやvLLMなどのGPU指向推論フレームワークで使用されます。' },
             { q: 'Hugging Faceの異なるプロバイダーからのQ4_K_Mモデルには品質の違いがありますか？', a: '量子化アルゴリズムはllama.cppで標準化されているため、同じベースモデルのQ4_K_M量子化は、GGUFファイルを作成した人に関わらず、ほぼ同一である必要があります。ただし、一部のプロバイダーは追加の調整（imatrix量子化）を適用し、品質を向上させます。「imat」または「importance matrix」として説明されているファイルは、通常、同じビット数でより高い品質を持っています。' },
-            { q: 'Q4_K_MとQ4_0の違いは何ですか？', a: 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同じRAM使用量で5〜8%の品質を取り戻します。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' },
+            { q: 'Q4_K_MとQ4_0の違いは何ですか？', a: 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同程度のRAM使用量でより高い品質が得られます。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' },
             { q: 'imatrix量子化とは何ですか？', a: 'Imatrix（重要度行列）量子化は、キャリブレーションデータを使用して、異なる精度レベルを異なる重みに割り当てます。予測に最も影響する重みはより多くのビットで量子化され、あまり重要でない重みはより少ないビットを使用します。結果：均一量子化と比較して、同じビット数でより良い品質。llama.cppの量子化ドキュメントによると、適切なimatrixファイルを使うと量子化による精度低下を抑えられます。' },
             { q: 'Q4_K_MとQ4_K_Sの違いは何ですか？', a: 'どちらも4ビットのK-quantsで、K_M（中）はK_S（小）より多くの重要なレイヤーを高い精度で保持します。7Bモデルでは、Q4_K_Mは約4.5GB、Q4_K_Sは約4.1GBです。目安として、全体の品質低下はQ4_K_Sが約4～6%、Q4_K_Mが1～3%です。その数百MBでモデルが収まるかどうかが決まる場合を除き、Q4_K_Mを使ってください。' },
             { q: 'Q8_0とQ8_K_XLの違いは何ですか？', a: 'Q8_0は標準的なllama.cppの8ビット量子化です -- すべての重みを8ビットで保持し、7Bモデルで約7.7GB、FP16比の品質低下は0.5%未満です。Q8_K_XLは標準のllama.cppタイプではなく、Unslothの「Dynamic」GGUFバリアントです。8ビットのベースを保ちつつ最も感度の高いレイヤー（埋め込み、アテンション、出力）を16ビットにアップキャストし、ファイルサイズをやや大きくする代わりに品質をフルFP16に近づけます。Q8_0はすでにほとんどのユーザーにとって実質的にロスレスなので、Q8_K_XLは最後の数分の1パーセントの精度が必要で、VRAMに余裕がある場合にのみ役立ちます。ファイルサイズはモデルによって異なります -- ダウンロード前にLM StudioまたはHugging Faceでサイズを確認してください。' },
@@ -4888,7 +4888,7 @@ schema: {
               'text': '量子化アルゴリズムはllama.cppで標準化されているため、同じベースモデルのQ4_K_M量子化は、GGUFファイルを作成した人に関わらず、ほぼ同一である必要があります。ただし、一部のプロバイダーは追加の調整（imatrix量子化）を適用し、品質を向上させます。「imat」または「importance matrix」として説明されているファイルは、通常、同じビット数でより高い品質を持っています。',
             },
           },
-          { '@type': 'Question', 'name': 'Q4_K_MとQ4_0の違いは何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同じRAM使用量で5〜8%の品質を取り戻します。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' } },
+          { '@type': 'Question', 'name': 'Q4_K_MとQ4_0の違いは何ですか？', 'acceptedAnswer': { '@type': 'Answer', 'text': 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同程度のRAM使用量でより高い品質が得られます。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' } },
           {
             '@type': 'Question',
             'name': 'imatrix量子化とは何ですか？',
@@ -5122,9 +5122,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M：哪种4位格式更好？',
-          content: '**请选择Q4_K_M而非Q4_0。两者平均都是每权重4位，但Q4_K_M是一种K-quant，它将最敏感的层以6位存储，在7B模型相同的约4.5 GB占用下恢复了5～8%的质量。** Q4_0是早期llama.cpp的原始统一4位格式，如今仅为兼容旧版而存在。当Q4_K_M可用时，没有任何大小或速度上的理由去选择Q4_0。',
+          content: '**请选择Q4_K_M而非Q4_0。两者平均都是每权重4位，但Q4_K_M是一种K-quant，它将最敏感的层以6位存储，在7B模型相同的约4.5 GB这一相近占用下提供更好的质量。** Q4_0是早期llama.cpp的原始统一4位格式，如今仅为兼容旧版而存在。当Q4_K_M可用时，没有任何大小或速度上的理由去选择Q4_0。',
           rows: [
-            { '格式': 'Q4_0', '方法': '统一4位（旧版）', 'RAM (7B)': '~4.0 GB', '质量': '比Q4_K_M差约5～8%', '选择时机': '仅当Q4_K_M不可用时' },
+            { '格式': 'Q4_0', '方法': '统一4位（旧版）', 'RAM (7B)': '~4.0 GB', '质量': '比Q4_K_M差', '选择时机': '仅当Q4_K_M不可用时' },
             { '格式': 'Q4_K_M', '方法': 'K-quant，混合4/6位', 'RAM (7B)': '~4.5 GB', '质量': '相比FP16损失1～3%', '选择时机': '几乎所有人的默认选择' },
           ],
           columns: ['格式', '方法', 'RAM (7B)', '质量', '选择时机'],
@@ -5339,7 +5339,7 @@ schema: {
           id: 'common-mistakes',
           title: '大语言模型量化中的常见错误',
           items: [
-            '**下载Q4_0而不是Q4_K_M**----Q4_0是不具有K-Quant改进的较旧量化方法。Q4_K_M在相同RAM占用下质量好5～8%。当两者都可用时，始终选择Q4_K_M。',
+            '**下载Q4_0而不是Q4_K_M**----Q4_0是不具有K-Quant改进的较旧量化方法。Q4_K_M在相近RAM占用下质量更好。当两者都可用时，始终选择Q4_K_M。',
             '**假设更高的量化始终意味着更差的质量**----更高的Q数=更多位=更好的质量。Q8_0优于Q4_K_M。Q5_K_M优于Q4_K_M。Q4_K_M 70B模型在大多数任务上优于Q8_0 7B模型。',
             '**在加载模型前不检查RAM余量**----模型大小不是唯一的RAM消费者。操作系统、浏览器和其他应用也消耗RAM。在8GB机器上，4.5GB Q4_K_M 7B模型仅为其他所有内容留下3.5GB。规则：模型文件大小 + 2GB OS开销（Mac上为8GB，因为macOS至少需要8GB统一内存）+ 1GB余量 = 最小所需RAM。',
           ],
@@ -5385,7 +5385,7 @@ schema: {
             { q: '量化会影响模型的上下文窗口吗？', a: '不会----量化仅影响模型权重精度，不影响上下文长度。Llama 3.1 8B模型支持128K代币，无论是量化到Q4_K_M还是在FP16下运行。但是，处理更长的上下文需要更多RAM，不管量化如何----用Q4_K_M 7B模型处理64K代币上下文可能需要10GB+RAM。' },
             { q: 'GGUF和GPTQ量化有什么区别？', a: 'GGUF（llama.cpp格式）和GPTQ是两种不同的量化方法。GGUF使用K-Quants并在CPU和GPU上运行。GPTQ主要在GPU上运行且需要PyTorch。对于Ollama、LM Studio或Jan AI的本地推理，GGUF是正确的格式。GPTQ用于GPTQModel和vLLM等GPU专注推理框架。' },
             { q: 'Hugging Face上不同提供者的Q4_K_M模型质量有区别吗？', a: '量化算法在llama.cpp中是标准化的，所以同一基础模型的Q4_K_M量化无论谁创建GGUF文件都应该几乎相同。但是，一些提供者应用了额外的调整（imatrix量化）来改进质量。标记为"imat"或"importance matrix"量化的文件通常在相同比特数下质量更高。' },
-            { q: 'Q4_K_M和Q4_0有什么区别？', a: '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相同内存占用下找回5-8%的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' },
+            { q: 'Q4_K_M和Q4_0有什么区别？', a: '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相近内存占用下提供更好的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' },
             { q: '什么是imatrix量化？', a: 'Imatrix（重要性矩阵）量化使用校准数据为不同权重分配不同的精度级别，基于其对模型输出的重要性。最影响预测的权重用更多位量化；不太重要的权重使用更少的位。结果：与均匀量化相比，相同比特数的质量更好。llama.cpp的量化文档指出，合适的imatrix文件可以降低量化带来的精度损失。' },
             { q: 'Q4_K_M和Q4_K_S有什么区别？', a: '两者都是4位K-quant；K_M（中等）比K_S（小）让更多敏感层保持较高精度。对于7B模型，Q4_K_M约4.5 GB，Q4_K_S约4.1 GB。按经验值，Q4_K_S的总质量损失约4～6%，Q4_K_M为1～3%。除非这几百MB决定模型能否装下，否则使用Q4_K_M。' },
             { q: 'Q8_0和Q8_K_XL有什么区别？', a: 'Q8_0是标准的llama.cpp 8位量化----每个权重8位，7B模型约7.7 GB，相比FP16质量损失不足0.5%。Q8_K_XL不是llama.cpp的原生类型；它是Unsloth的"Dynamic"GGUF变体，保留8位基础，但将最敏感的层（嵌入层、注意力层、输出层）上采样到16位，以略大的文件大小将质量推向接近完整FP16。Q8_0对大多数用户而言已几乎无损，因此只有当您需要最后零点几个百分点的精度且有富余VRAM时，Q8_K_XL才有帮助。文件大小因模型而异----下载前请在LM Studio或Hugging Face上查看大小。' },
@@ -5585,7 +5585,7 @@ schema: {
               'text': '量化算法在llama.cpp中是标准化的，所以同一基础模型的Q4_K_M量化无论谁创建GGUF文件都应该几乎相同。但是，一些提供者应用了额外的调整（imatrix量化）来改进质量。标记为"imat"或"importance matrix"量化的文件通常在相同比特数下质量更高。',
             },
           },
-          { '@type': 'Question', 'name': 'Q4_K_M和Q4_0有什么区别？', 'acceptedAnswer': { '@type': 'Answer', 'text': '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相同内存占用下找回5-8%的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' } },
+          { '@type': 'Question', 'name': 'Q4_K_M和Q4_0有什么区别？', 'acceptedAnswer': { '@type': 'Answer', 'text': '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相近内存占用下提供更好的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' } },
           {
             '@type': 'Question',
             'name': '什么是imatrix量化？',
@@ -5830,7 +5830,7 @@ schema: {
             'name': 'Q4_K_M과 Q4_0의 차이점은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Q4_K_M과 Q4_0은 둘 다 4비트 양자화이지만 서로 다른 알고리즘을 사용합니다. Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식입니다. Q4_K_M은 2023년에 도입된 K-퀀트로, 가중치를 블록으로 그룹화하고 각 블록 내에서 혼합 정밀도를 적용하여 동일한 RAM 사용량으로 5-8%의 품질을 회복합니다. Hugging Face에서 두 가지를 모두 볼 경우 항상 Q4_K_M을 선택하십시오. Q4_0은 레거시 호환성을 위해서만 존재합니다.',
+              'text': 'Q4_K_M과 Q4_0은 둘 다 4비트 양자화이지만 서로 다른 알고리즘을 사용합니다. Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식입니다. Q4_K_M은 2023년에 도입된 K-퀀트로, 가중치를 블록으로 그룹화하고 각 블록 내에서 혼합 정밀도를 적용하여 비슷한 RAM 사용량으로 더 나은 품질을 제공합니다. Hugging Face에서 두 가지를 모두 볼 경우 항상 Q4_K_M을 선택하십시오. Q4_0은 레거시 호환성을 위해서만 존재합니다.',
             },
           },
           {
@@ -6078,9 +6078,9 @@ schema: {
         compareQ40Q4KM: {
           id: 'q4-0-vs-q4-k-m',
           title: 'Q4_0 vs Q4_K_M: 어떤 4비트 형식이 더 나은가?',
-          content: '**Q4_0 대신 Q4_K_M을 선택하십시오. 둘 다 가중치당 평균 4비트를 사용하지만, Q4_K_M은 가장 민감한 레이어를 6비트로 저장하는 K-퀀트로, 7B 모델 기준 동일한 약 4.5 GB 용량에서 5–8%의 품질을 회복합니다.** Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식이며, 오늘날에는 레거시 호환성을 위해서만 존재합니다. Q4_K_M을 사용할 수 있다면 Q4_0을 선택할 크기나 속도상의 이유는 없습니다.',
+          content: '**Q4_0 대신 Q4_K_M을 선택하십시오. 둘 다 가중치당 평균 4비트를 사용하지만, Q4_K_M은 가장 민감한 레이어를 6비트로 저장하는 K-퀀트로, 7B 모델 기준 동일한 약 4.5 GB의 비슷한 용량에서 더 나은 품질을 제공합니다.** Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식이며, 오늘날에는 레거시 호환성을 위해서만 존재합니다. Q4_K_M을 사용할 수 있다면 Q4_0을 선택할 크기나 속도상의 이유는 없습니다.',
           rows: [
-            { '형식': 'Q4_0', '방식': '균일 4비트 (레거시)', 'RAM (7B)': '~4.0 GB', '품질': 'Q4_K_M보다 약 5–8% 낮음', '선택 시기': 'Q4_K_M을 사용할 수 없을 때만' },
+            { '형식': 'Q4_0', '방식': '균일 4비트 (레거시)', 'RAM (7B)': '~4.0 GB', '품질': 'Q4_K_M보다 낮음', '선택 시기': 'Q4_K_M을 사용할 수 없을 때만' },
             { '형식': 'Q4_K_M', '방식': 'K-퀀트, 4/6비트 혼합', 'RAM (7B)': '~4.5 GB', '품질': 'FP16 대비 1–3% 손실', '선택 시기': '거의 모든 사용자에게 기본값' },
           ],
           columns: ['형식', '방식', 'RAM (7B)', '품질', '선택 시기'],
@@ -6311,7 +6311,7 @@ schema: {
           id: 'common-mistakes',
           title: 'LLM 양자화에서 흔히 발생하는 실수는 무엇입니까?',
           items: [
-            '**Q4_K_M 대신 Q4_0 다운로드** — Q4_0은 K-퀀트 개선이 없는 구형 양자화 방법입니다. Q4_K_M은 동일한 RAM 사용량에서 5–8% 더 나은 품질을 제공합니다. 두 가지가 모두 제공될 때는 항상 Q4_K_M을 선택하십시오.',
+            '**Q4_K_M 대신 Q4_0 다운로드** — Q4_0은 K-퀀트 개선이 없는 구형 양자화 방법입니다. Q4_K_M은 비슷한 RAM 사용량에서 더 나은 품질을 제공합니다. 두 가지가 모두 제공될 때는 항상 Q4_K_M을 선택하십시오.',
             '**양자화 번호가 높을수록 항상 품질이 낮다는 오해** — Q 번호가 높을수록 비트가 많고 품질이 더 좋습니다. Q8_0이 Q4_K_M보다 좋습니다. Q5_K_M이 Q4_K_M보다 좋습니다. Q4_K_M으로 양자화된 70B 모델은 대부분의 작업에서 Q8_0 7B 모델을 능가합니다.',
             '**모델 로드 전 RAM 여유 공간 미확인** — 모델 크기가 유일한 RAM 소비원이 아닙니다. OS, 브라우저 및 기타 애플리케이션도 RAM을 사용합니다. 8 GB 머신에서 4.5 GB Q4_K_M 7B 모델은 나머지 모든 작업에 3.5 GB만 남깁니다. 원칙: 모델 파일 크기 + 2 GB OS 오버헤드(Mac에서는 macOS에 통합 메모리 중 최소 8 GB가 필요하므로 8 GB) + 1 GB 여유 공간 = 최소 필요 RAM.',
           ],
@@ -6357,7 +6357,7 @@ schema: {
             { q: '미리 양자화된 버전을 다운로드하는 대신 직접 모델을 양자화할 수 있습니까?', a: '그렇습니다 — llama.cpp에는 GGUF 파일을 지원하는 모든 양자화 수준으로 변환하는 `quantize` 바이너리가 포함되어 있습니다. 프로세스는 모델 크기에 따라 5–30분이 소요됩니다. 결과는 동등하므로 대부분의 사용자는 직접 양자화하는 것보다 Hugging Face에서 미리 양자화된 GGUF 파일을 다운로드하는 것을 권장합니다.' },
             { q: '양자화가 모델의 컨텍스트 창에 영향을 줍니까?', a: '아닙니다 — 양자화는 모델 가중치 정밀도에만 영향을 미치며 컨텍스트 길이에는 영향을 주지 않습니다. Llama 3.1 8B 모델은 Q4_K_M으로 양자화되든 FP16으로 실행되든 128K 토큰을 지원합니다. 그러나 양자화에 관계없이 긴 컨텍스트를 처리하려면 더 많은 RAM이 필요합니다 — Q4_K_M 7B 모델로 64K 토큰 컨텍스트를 처리하면 10+ GB RAM이 필요할 수 있습니다.' },
             { q: 'GGUF와 GPTQ 양자화의 차이점은 무엇입니까?', a: 'GGUF(llama.cpp 형식)와 GPTQ는 두 가지 다른 양자화 방식입니다. GGUF는 K-퀀트를 사용하며 CPU와 GPU에서 모두 실행됩니다. GPTQ는 주로 GPU에서 실행되며 PyTorch가 필요합니다. Ollama, LM Studio, Jan AI를 이용한 로컬 추론에는 GGUF가 올바른 형식입니다. GPTQ는 GPTQModel 및 vLLM 같은 GPU 중심 추론 프레임워크에서 사용됩니다.' },
-            { q: 'Q4_K_M과 Q4_0의 차이점은 무엇입니까?', a: 'Q4_K_M과 Q4_0은 둘 다 4비트 양자화이지만 서로 다른 알고리즘을 사용합니다. Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식입니다. Q4_K_M은 2023년에 도입된 K-퀀트로, 가중치를 블록으로 그룹화하고 각 블록 내에서 혼합 정밀도를 적용하여 동일한 RAM 사용량으로 5-8%의 품질을 회복합니다. Hugging Face에서 두 가지를 모두 볼 경우 항상 Q4_K_M을 선택하십시오. Q4_0은 레거시 호환성을 위해서만 존재합니다.' },
+            { q: 'Q4_K_M과 Q4_0의 차이점은 무엇입니까?', a: 'Q4_K_M과 Q4_0은 둘 다 4비트 양자화이지만 서로 다른 알고리즘을 사용합니다. Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식입니다. Q4_K_M은 2023년에 도입된 K-퀀트로, 가중치를 블록으로 그룹화하고 각 블록 내에서 혼합 정밀도를 적용하여 비슷한 RAM 사용량으로 더 나은 품질을 제공합니다. Hugging Face에서 두 가지를 모두 볼 경우 항상 Q4_K_M을 선택하십시오. Q4_0은 레거시 호환성을 위해서만 존재합니다.' },
             { q: 'Hugging Face의 다른 제공자가 만든 Q4_K_M 모델 간에 품질 차이가 있습니까?', a: '양자화 알고리즘은 llama.cpp에서 표준화되어 있으므로, 동일한 기본 모델의 Q4_K_M 양자화는 GGUF 파일을 누가 만들었는지에 관계없이 거의 동일합니다. 그러나 일부 제공자는 imatrix 양자화를 적용하여 동일한 비트 수에서 품질을 향상시킵니다. "imat" 또는 "importance matrix"로 설명된 파일은 일반적으로 동일한 비트 수에서 더 높은 품질을 제공합니다.' },
             { q: '이매트릭스(imatrix) 양자화란 무엇입니까?', a: 'imatrix(중요도 행렬) 양자화는 교정 데이터를 사용하여 모델 출력에 미치는 중요도에 따라 가중치에 서로 다른 정밀도 수준을 할당합니다. 예측에 가장 큰 영향을 미치는 가중치는 더 많은 비트로 양자화되고, 덜 중요한 가중치는 더 적은 비트를 사용합니다. 결과: 균일 양자화 대비 동일한 비트 수에서 더 나은 품질. llama.cpp 양자화 문서에 따르면 적절한 imatrix 파일을 사용하면 양자화로 인한 정확도 손실을 줄일 수 있습니다.' },
             { q: 'Q4_K_M과 Q4_K_S의 차이점은 무엇입니까?', a: '둘 다 4비트 K-quant이며, K_M(미디엄)은 K_S(스몰)보다 더 많은 민감한 레이어를 높은 정밀도로 유지합니다. 7B 모델 기준 Q4_K_M은 약 4.5 GB, Q4_K_S는 약 4.1 GB입니다. 대략적인 기준으로 총 품질 손실은 Q4_K_S가 약 4–6%, Q4_K_M이 1–3%입니다. 그 몇백 MB가 모델이 들어가는지를 좌우하는 경우가 아니라면 Q4_K_M을 사용하십시오.' },
