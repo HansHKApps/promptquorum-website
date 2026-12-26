@@ -37,4 +37,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-workflow-builders': { cats: ['workflow-node-builders'] },
   'best-local-ai-writing-apps': { cats: ['writing-email'] },
   'best-local-ai-video-editing-apps': { cats: ['video-editing'] },
+  'best-local-ai-music-audio-apps': { cats: ['music-audio', 'stem-separation-cleanup'] },
+  'best-local-video-generation-apps': { cats: ['video-generation'] },
+  'best-local-voice-cloning-apps': { cats: ['voice-cloning'] },
 }
