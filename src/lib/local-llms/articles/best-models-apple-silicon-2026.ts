@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           { type: 'tip', text: '**Indie Developer (Mac Mini M5 Pro 64GB, from $2,699 with 15-core CPU/512GB, per [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios), 25 Aug 2026)**\n- Coding: DeepSeek Coder V2 Lite 16B (Q4, 8.9 GB)\n- Writing: Llama 3.1 8B Q8 (8.5 GB) for docs and emails\n- Both can be loaded together with `OLLAMA_MAX_LOADED_MODELS=2`; `OLLAMA_KEEP_ALIVE` sets how long they stay loaded\n- Costs: no per-token fee for local use; hardware and electricity still cost money' },
           { type: 'tip', text: '**Privacy-Focused Professional (MacBook Pro M5 Pro 48GB)**\n- Primary: Llama 3.1 8B Q8 for general work\n- Sensitive: Qwen3 14B Q4 for legal/medical/financial docs\n- Travel: works offline once the models are downloaded\n- Inference runs locally; the app may still check for updates unless configured otherwise\n- General information, not legal, medical or financial advice; a qualified person decides' },
-          { type: 'tip', text: '**Researcher / ML Engineer (Mac Studio M5 Max 128GB; $2,499 buys the 36GB base, so 128GB costs more)**\n- Primary: Llama 3.3 70B Q5 (50 GB)\n- Specialized: Qwen3.6 27B Q4 for non-English research\n- Coding: DeepSeek Coder V2 16B\n- Vision: Llama 3.2 Vision 11B for paper figures\n- The four downloads total about 87 GB before context; whether all stay loaded at once depends on context length and the macOS GPU memory limit' },
+          { type: 'tip', text: '**Researcher / ML Engineer (Mac Studio M5 Max 128GB; $2,499 buys the 36GB base, so 128GB costs more)**\n- Primary: Llama 3.3 70B Q5 (50 GB)\n- Specialized: Qwen3.6 27B Q4 for non-English research\n- Coding: DeepSeek Coder V2 16B\n- Vision: Llama 3.2 Vision 11B for paper figures\n- The four downloads total about 85 GB before context; whether all stay loaded at once depends on context length and the macOS GPU memory limit' },
           { type: 'tip', text: '**Family AI Server (Mac Mini M5 Pro 64GB, always-on)**\n- Voice assistant: Llama 3.1 8B + Whisper + Piper\n- RAG: family document Q&A with embeddings\n- Coding help for family members via REST API\n- Costs: hardware plus electricity; we have not measured power use' },
         ],
       },
@@ -150,7 +150,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # 64 GB Mac
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # 128 GB Mac
@@ -267,7 +267,7 @@ ollama pull aya-expanse:32b         # translation`,
           { 'Modelo': 'Mixtral 8x7B', 'Tamaño de descarga en Ollama': 'Q4_0 26 GB / Q8 50 GB', 'Ficha oficial': '[mixtral](https://ollama.com/library/mixtral)' },
           { 'Modelo': 'Llama 3.3 70B', 'Tamaño de descarga en Ollama': 'Q4_K_M 43 GB / Q8 75 GB', 'Ficha oficial': '[llama3.3](https://ollama.com/library/llama3.3)' },
         ],
-        note: 'Esta página no publica puntuaciones de benchmarks. PromptQuorum no ha evaluado estos modelos y no disponemos de una única fuente verificable que los pruebe todos en las mismas condiciones. Lee las notas de benchmarks en la ficha del fabricante del modelo, comprueba qué versión y ajustes se probaron y prueba los modelos con tus propios prompts. Tamaños comprobados el 28-11-2026.',
+        note: 'Esta página no publica puntuaciones de benchmarks. PromptQuorum no ha evaluado estos modelos y no disponemos de una única fuente verificable que los pruebe todos en las mismas condiciones. Lee las notas de benchmarks en la ficha del fabricante del modelo, comprueba qué versión y ajustes se probaron y prueba los modelos con tus propios prompts. Tamaños comprobados el 28-11-2026. En Ollama hay además modelos abiertos más recientes que no aparecen en esta tabla: [Qwen3.6](https://ollama.com/library/qwen3.6) 27B (18 GB) y 35B-A3B (23 GB), y [Gemma 4](https://ollama.com/library/gemma4) 12B (7,7 GB), 26B (16 GB) y 31B (19 GB). PromptQuorum no los ha comparado en un Mac con estas elecciones.',
         image: '',
         imageCaption: '',
       },
@@ -295,7 +295,7 @@ ollama pull aya-expanse:32b         # translation`,
         callouts: [
           { type: 'tip', text: '**Desarrollador independiente (Mac Mini M5 Pro 64 GB, desde $2,699 con CPU de 15 núcleos/512 GB, según [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios), 25 ago 2026)**\n- Programación: DeepSeek Coder V2 Lite 16B (Q4, 8,9 GB)\n- Escritura: Llama 3.1 8B Q8 (8,5 GB) para documentación y correos\n- Ambos pueden cargarse a la vez con `OLLAMA_MAX_LOADED_MODELS=2`; `OLLAMA_KEEP_ALIVE` define cuánto tiempo siguen cargados\n- Costes: sin tarifa por token en uso local; el hardware y la electricidad siguen costando dinero\n- Los precios pueden variar según tu país.' },
           { type: 'tip', text: '**Profesional con enfoque en privacidad (MacBook Pro M5 Pro 48 GB)**\n- Principal: Llama 3.1 8B Q8 para trabajo general\n- Sensible: Qwen3 14B Q4 para documentos legales/médicos/financieros\n- Viajes: funciona sin conexión una vez descargados los modelos\n- La inferencia se ejecuta en local; la aplicación puede seguir buscando actualizaciones salvo que la configures de otro modo\n- Información general, no asesoramiento legal, médico ni financiero; decide una persona cualificada' },
-          { type: 'tip', text: '**Investigador / Ingeniero ML (Mac Studio M5 Max 128 GB; por $2,499 es la base de 36 GB, así que 128 GB cuesta más)**\n- Principal: Llama 3.3 70B Q5 (50 GB)\n- Especializado: Qwen3.6 27B Q4 para investigación en otros idiomas\n- Programación: DeepSeek Coder V2 16B\n- Visión: Llama 3.2 Vision 11B para figuras de artículos\n- Las cuatro descargas suman unos 87 GB sin contexto; que sigan cargadas a la vez depende de la longitud del contexto y del límite de memoria de GPU de macOS\n- Los precios pueden variar según tu país.' },
+          { type: 'tip', text: '**Investigador / Ingeniero ML (Mac Studio M5 Max 128 GB; por $2,499 es la base de 36 GB, así que 128 GB cuesta más)**\n- Principal: Llama 3.3 70B Q5 (50 GB)\n- Especializado: Qwen3.6 27B Q4 para investigación en otros idiomas\n- Programación: DeepSeek Coder V2 16B\n- Visión: Llama 3.2 Vision 11B para figuras de artículos\n- Las cuatro descargas suman unos 85 GB sin contexto; que sigan cargadas a la vez depende de la longitud del contexto y del límite de memoria de GPU de macOS\n- Los precios pueden variar según tu país.' },
           { type: 'tip', text: '**Servidor de IA familiar (Mac Mini M5 Pro 64 GB, siempre encendido)**\n- Asistente de voz: Llama 3.1 8B + Whisper + Piper\n- RAG: preguntas y respuestas sobre documentos familiares con embeddings\n- Ayuda de programación para miembros de la familia vía REST API\n- Costes: hardware y electricidad; no hemos medido el consumo' },
         ],
       },
@@ -337,7 +337,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # Mac 64 GB
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # Mac 128 GB
@@ -489,7 +489,7 @@ ollama pull aya-expanse:32b         # traducción`,
         callouts: [
           { type: 'tip', text: '**مطوّر مستقل (Mac Mini M5 Pro 64 GB، من 2,699 دولارًا بمعالج 15 نواة و512 GB، وفق [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios)، 25 أغسطس 2026)**\n- البرمجة: DeepSeek Coder V2 Lite 16B ‏(Q4، 8.9 GB)\n- الكتابة: Llama 3.1 8B Q8 (8.5 GB) للتوثيق والبريد\n- يمكن تحميل النموذجين معًا عبر `OLLAMA_MAX_LOADED_MODELS=2`، ويحدد `OLLAMA_KEEP_ALIVE` مدة بقائهما محمّلين\n- التكاليف: لا رسوم لكل token عند الاستخدام المحلي، لكن العتاد والكهرباء يكلفان مالًا\n- قد تختلف الأسعار حسب بلدك.' },
           { type: 'tip', text: '**محترف يهتم بالخصوصية (MacBook Pro M5 Pro 48 GB)**\n- الأساسي: Llama 3.1 8B Q8 للعمل العام\n- الحساس: Qwen3 14B Q4 للمستندات القانونية/الطبية/المالية\n- السفر: يعمل دون اتصال بعد تنزيل النماذج\n- يعمل الاستدلال محلياً؛ وقد يظل التطبيق يتحقق من التحديثات ما لم تضبطه بخلاف ذلك\n- معلومات عامة وليست نصيحة قانونية أو طبية أو مالية؛ والقرار لشخص مؤهل' },
-          { type: 'tip', text: '**باحث / مهندس ML (Mac Studio M5 Max 128 GB؛ سعر 2,499 دولارًا للطراز الأساسي 36 GB، و128 GB أغلى)**\n- الأساسي: Llama 3.3 70B Q5 (50 GB)\n- المتخصص: Qwen3.6 27B Q4 للبحث بلغات أخرى\n- البرمجة: DeepSeek Coder V2 16B\n- الرؤية: Llama 3.2 Vision 11B لأشكال المقالات\n- مجموع التنزيلات الأربعة نحو 87 GB قبل احتساب السياق؛ ويتوقف إبقاؤها محمّلة معًا على طول السياق وحد ذاكرة GPU في macOS\n- قد تختلف الأسعار حسب بلدك.' },
+          { type: 'tip', text: '**باحث / مهندس ML (Mac Studio M5 Max 128 GB؛ سعر 2,499 دولارًا للطراز الأساسي 36 GB، و128 GB أغلى)**\n- الأساسي: Llama 3.3 70B Q5 (50 GB)\n- المتخصص: Qwen3.6 27B Q4 للبحث بلغات أخرى\n- البرمجة: DeepSeek Coder V2 16B\n- الرؤية: Llama 3.2 Vision 11B لأشكال المقالات\n- مجموع التنزيلات الأربعة نحو 85 GB قبل احتساب السياق؛ ويتوقف إبقاؤها محمّلة معًا على طول السياق وحد ذاكرة GPU في macOS\n- قد تختلف الأسعار حسب بلدك.' },
           { type: 'tip', text: '**خادم ذكاء اصطناعي عائلي (Mac Mini M5 Pro 64 GB، دائم التشغيل)**\n- مساعد صوتي: Llama 3.1 8B + Whisper + Piper\n- RAG: أسئلة وأجوبة حول مستندات العائلة بالتضمينات\n- مساعدة برمجية لأفراد العائلة عبر REST API\n- التكاليف: العتاد والكهرباء؛ لم نقِس استهلاك الطاقة' },
         ],
       },
@@ -531,7 +531,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # Mac 64 GB
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # Mac 128 GB
@@ -668,7 +668,7 @@ ollama pull aya-expanse:32b         # translation`,
           { 'Modelo': 'Mixtral 8x7B', 'Tamanho do download no Ollama': 'Q4_0 26 GB / Q8 50 GB', 'Página oficial': '[mixtral](https://ollama.com/library/mixtral)' },
           { 'Modelo': 'Llama 3.3 70B', 'Tamanho do download no Ollama': 'Q4_K_M 43 GB / Q8 75 GB', 'Página oficial': '[llama3.3](https://ollama.com/library/llama3.3)' },
         ],
-        note: 'Esta página não lista notas de benchmarks. A PromptQuorum não avaliou esses modelos, e não temos uma única fonte verificável que teste todos nas mesmas condições. Leia as notas de benchmark na ficha do fabricante do modelo, confira qual versão e quais ajustes foram testados e experimente os modelos com seus próprios prompts. Tamanhos conferidos em 28/11/2026.',
+        note: 'Esta página não lista notas de benchmarks. A PromptQuorum não avaliou esses modelos, e não temos uma única fonte verificável que teste todos nas mesmas condições. Leia as notas de benchmark na ficha do fabricante do modelo, confira qual versão e quais ajustes foram testados e experimente os modelos com seus próprios prompts. Tamanhos conferidos em 28/11/2026. No Ollama também há modelos abertos mais novos que não estão nesta tabela: [Qwen3.6](https://ollama.com/library/qwen3.6) 27B (18 GB) e 35B-A3B (23 GB), e [Gemma 4](https://ollama.com/library/gemma4) 12B (7,7 GB), 26B (16 GB) e 31B (19 GB). A PromptQuorum não os comparou com estas escolhas em um Mac.',
         image: '',
         imageCaption: '',
       },
@@ -696,7 +696,7 @@ ollama pull aya-expanse:32b         # translation`,
         callouts: [
           { type: 'tip', text: '**Desenvolvedor independente (Mac Mini M5 Pro 64 GB, a partir de US$ 2.699 com CPU de 15 núcleos/512 GB, segundo o [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios), 25 ago 2026)**\n- Programação: DeepSeek Coder V2 Lite 16B (Q4, 8,9 GB)\n- Escrita: Llama 3.1 8B Q8 (8,5 GB) para documentação e e-mails\n- Os dois podem ficar carregados juntos com `OLLAMA_MAX_LOADED_MODELS=2`; `OLLAMA_KEEP_ALIVE` define por quanto tempo\n- Custos: sem cobrança por token no uso local; hardware e energia continuam custando dinheiro\n- Os preços variam conforme o país.' },
           { type: 'tip', text: '**Profissional focado em privacidade (MacBook Pro M5 Pro 48 GB)**\n- Principal: Llama 3.1 8B Q8 para trabalho geral\n- Sensível: Qwen3 14B Q4 para documentos jurídicos/médicos/financeiros\n- Viagens: funciona offline depois que os modelos são baixados\n- A inferência roda localmente; o app ainda pode verificar atualizações, a menos que você o configure de outra forma\n- Informação geral, não é aconselhamento jurídico, médico ou financeiro; quem decide é um profissional qualificado' },
-          { type: 'tip', text: '**Pesquisador / Engenheiro de ML (Mac Studio M5 Max 128 GB; US$ 2.499 é a base de 36 GB, então 128 GB custa mais)**\n- Principal: Llama 3.3 70B Q5 (50 GB)\n- Especializado: Qwen3.6 27B Q4 para pesquisa em outros idiomas\n- Programação: DeepSeek Coder V2 16B\n- Visão: Llama 3.2 Vision 11B para figuras de artigos\n- Os quatro downloads somam cerca de 87 GB sem contar o contexto; mantê-los carregados ao mesmo tempo depende do tamanho do contexto e do limite de memória de GPU do macOS\n- Os preços variam conforme o país.' },
+          { type: 'tip', text: '**Pesquisador / Engenheiro de ML (Mac Studio M5 Max 128 GB; US$ 2.499 é a base de 36 GB, então 128 GB custa mais)**\n- Principal: Llama 3.3 70B Q5 (50 GB)\n- Especializado: Qwen3.6 27B Q4 para pesquisa em outros idiomas\n- Programação: DeepSeek Coder V2 16B\n- Visão: Llama 3.2 Vision 11B para figuras de artigos\n- Os quatro downloads somam cerca de 85 GB sem contar o contexto; mantê-los carregados ao mesmo tempo depende do tamanho do contexto e do limite de memória de GPU do macOS\n- Os preços variam conforme o país.' },
           { type: 'tip', text: '**Servidor de IA familiar (Mac Mini M5 Pro 64 GB, sempre ligado)**\n- Assistente de voz: Llama 3.1 8B + Whisper + Piper\n- RAG: perguntas e respostas sobre documentos da família com embeddings\n- Ajuda de programação para os familiares via REST API\n- Custos: hardware e energia; não medimos o consumo' },
         ],
       },
@@ -738,7 +738,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # Mac 64 GB
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # Mac 128 GB
@@ -873,7 +873,7 @@ ollama pull aya-expanse:32b         # tradução`,
           { 'Modell': 'Mixtral 8x7B', 'Ollama-Downloadgröße': 'Q4_0 26 GB / Q8 50 GB', 'Offizieller Eintrag': '[mixtral](https://ollama.com/library/mixtral)' },
           { 'Modell': 'Llama 3.3 70B', 'Ollama-Downloadgröße': 'Q4_K_M 43 GB / Q8 75 GB', 'Offizieller Eintrag': '[llama3.3](https://ollama.com/library/llama3.3)' },
         ],
-        note: 'Diese Seite nennt keine Benchmark-Werte. PromptQuorum hat diese Modelle nicht gebenchmarkt, und uns liegt keine einzelne überprüfbare Quelle vor, die alle unter gleichen Bedingungen testet. Lesen Sie die Benchmark-Angaben auf der Modellkarte des Herstellers, prüfen Sie getestete Version und Einstellungen und probieren Sie die Modelle mit eigenen Prompts aus. Größen geprüft am 28.11.2026.',
+        note: 'Diese Seite nennt keine Benchmark-Werte. PromptQuorum hat diese Modelle nicht gebenchmarkt, und uns liegt keine einzelne überprüfbare Quelle vor, die alle unter gleichen Bedingungen testet. Lesen Sie die Benchmark-Angaben auf der Modellkarte des Herstellers, prüfen Sie getestete Version und Einstellungen und probieren Sie die Modelle mit eigenen Prompts aus. Größen geprüft am 28.11.2026. Auf Ollama gibt es außerdem neuere offene Modelle, die nicht in dieser Tabelle stehen: [Qwen3.6](https://ollama.com/library/qwen3.6) 27B (18 GB) und 35B-A3B (23 GB) sowie [Gemma 4](https://ollama.com/library/gemma4) 12B (7,7 GB), 26B (16 GB) und 31B (19 GB). PromptQuorum hat sie auf einem Mac nicht mit dieser Auswahl verglichen.',
         image: '',
         imageCaption: '',
       },
@@ -901,7 +901,7 @@ ollama pull aya-expanse:32b         # tradução`,
         callouts: [
           { type: 'tip', text: '**Indie-Entwickler (Mac Mini M5 Pro 64 GB, ab 2.699 $ mit 15-Kern-CPU/512 GB, laut [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios), 25.08.2026)**\n- Programmierung: DeepSeek Coder V2 Lite 16B (Q4, 8,9 GB)\n- Texte: Llama 3.1 8B Q8 (8,5 GB) für Dokumentation und E-Mails\n- Beide lassen sich mit `OLLAMA_MAX_LOADED_MODELS=2` gemeinsam laden; `OLLAMA_KEEP_ALIVE` legt fest, wie lange sie geladen bleiben\n- Kosten: keine Token-Gebühr bei lokaler Nutzung; Hardware und Strom kosten weiterhin Geld' },
           { type: 'tip', text: '**Datenschutzbewusster Profi (MacBook Pro M5 Pro 48 GB)**\n- Hauptmodell: Llama 3.1 8B Q8 für allgemeine Arbeit\n- Sensibel: Qwen3 14B Q4 für rechtliche/medizinische/finanzielle Dokumente\n- Reisen: funktioniert offline, sobald die Modelle heruntergeladen sind\n- Die Inferenz läuft lokal; die App kann dennoch nach Updates suchen, sofern nicht anders konfiguriert\n- Allgemeine Informationen, keine Rechts-, Medizin- oder Finanzberatung; die Entscheidung trifft eine qualifizierte Person' },
-          { type: 'tip', text: '**Forscher / ML-Ingenieur (Mac Studio M5 Max 128 GB; 2.499 $ kostet die US-Basis mit 36 GB, 128 GB sind teurer)**\n- Primär: Llama 3.3 70B Q5 (50 GB)\n- Spezialisiert: Qwen3.6 27B Q4 für nicht-englische Forschung\n- Programmierung: DeepSeek Coder V2 16B\n- Vision: Llama 3.2 Vision 11B für Abbildungen in Fachartikeln\n- Die vier Downloads ergeben zusammen rund 87 GB ohne Kontext; ob alle gleichzeitig geladen bleiben, hängt von der Kontextlänge und dem GPU-Speicherlimit von macOS ab' },
+          { type: 'tip', text: '**Forscher / ML-Ingenieur (Mac Studio M5 Max 128 GB; 2.499 $ kostet die US-Basis mit 36 GB, 128 GB sind teurer)**\n- Primär: Llama 3.3 70B Q5 (50 GB)\n- Spezialisiert: Qwen3.6 27B Q4 für nicht-englische Forschung\n- Programmierung: DeepSeek Coder V2 16B\n- Vision: Llama 3.2 Vision 11B für Abbildungen in Fachartikeln\n- Die vier Downloads ergeben zusammen rund 85 GB ohne Kontext; ob alle gleichzeitig geladen bleiben, hängt von der Kontextlänge und dem GPU-Speicherlimit von macOS ab' },
           { type: 'tip', text: '**Familien-KI-Server (Mac Mini M5 Pro 64 GB, dauerhaft aktiv)**\n- Sprachassistent: Llama 3.1 8B + Whisper + Piper\n- RAG: Fragen und Antworten zu Familiendokumenten mit Embeddings\n- Programmierhilfe für Familienmitglieder via REST API\n- Kosten: Hardware und Strom; den Stromverbrauch haben wir nicht gemessen' },
         ],
       },
@@ -943,7 +943,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # 64 GB Mac
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # 128 GB Mac
@@ -978,7 +978,7 @@ ollama pull aya-expanse:32b         # Übersetzung`,
           { q: 'Kann ich zwei verschiedene Modelle gleichzeitig ausführen?', a: 'Ja, `OLLAMA_MAX_LOADED_MODELS=2` in der Umgebungsvariablen setzen. 64 GB kann 8B + 27B gleichzeitig ausführen.' },
           { q: 'Welches Modell eignet sich am besten für Anfänger?', a: 'Llama 3.1 8B ist ein praktischer Einstieg: Es wird breit unterstützt, und der Q4_K_M-Download ist 4,9 GB groß. Ein Mac mit 16 GB lässt Platz für macOS und Kontext.' },
           { q: 'Ist Mixtral 8x7B schneller als Llama 8B?', a: 'Darauf sollten Sie nicht zählen. Mixtral 8x7B ist ein deutlich größerer Download (26 GB bei Q4 in Ollama gegenüber 4,9 GB für Llama 3.1 8B Q4). [Laut Mistral](https://mistral.ai/news/mixtral-of-experts/) nutzt es 12,9 Mrd. Parameter pro Token – immer noch mehr als 8B. Bei ähnlicher Quantisierung ist daher zu erwarten, dass das 8B-Modell schneller ist. PromptQuorum hat das nicht gemessen. Welches besser ist, hängt von der Aufgabe ab.' },
-          { q: 'Was ist das beste lokale LLM im Jahr 2026?', a: 'Für die meisten Benutzer auf Apple Silicon: Qwen3 (jede Größe, die auf Ihren Mac passt) ist eine starke Wahl, und Llama 3.3 70B ist eine weitere starke Option für 128-GB-Macs. Für 16 GB: Phi-4 ist eine leistungsfähige kleine Option.' },
+          { q: 'Was ist das beste lokale LLM im Jahr 2026?', a: 'Für die meisten Benutzer auf Apple Silicon: Qwen3 (jede Größe, die auf Ihren Mac passt) ist eine starke Wahl, und Llama 3.3 70B ist eine weitere starke Option für 128-GB-Macs. Für 16 GB: Phi-4 ist eine leistungsfähige kleine Option. Neuere Releases wie Qwen3.6 und Gemma 4 lohnen ebenfalls einen Test mit Ihren eigenen Aufgaben.' },
           { q: 'Kann ich Llama 3.1 405B auf einem Mac ausführen?', a: 'Nur mit sehr viel vereinigtem Speicher. Die Q4-Downloads von Llama 3.1 405B in Ollama sind rund 229–243 GB groß, weit über dem Maximum von 128 GB beim M5 Max. 256 GB lassen für Kontext und macOS zu wenig Platz, praktisch ist daher ein Mac Studio mit 512 GB nötig: eine frühere 512-GB-Konfiguration oder der M5 Ultra, für den Apple 512 GB aufführt (angekündigt am 25. August 2026; die 512-GB-Konfiguration war für Ende Oktober 2026 angekündigt). 5.499 $ ist der Startpreis des M5 Ultra mit 96 GB, 512 GB kosten also mehr. Wir haben 405B nicht auf einem Mac getestet.' },
           { q: 'Ist Qwen besser als Llama für den lokalen Einsatz?', a: 'Das hängt von Aufgabe und Modellgröße ab. Vergleichen Sie die Modellkarten, prüfen Sie die jeweilige Lizenz und testen Sie beide mit eigenen Prompts. PromptQuorum hat keinen direkten Vergleichstest durchgeführt.' },
           { q: 'Was ist das kleinste Modell, das wirklich nützlich ist?', a: 'Phi-4 Mini mit 3,8B Parametern. Für Chat und Fragen & Antworten ist es für seine Größe leistungsfähig. Für Programmierung oder komplexes Reasoning zu Llama 3.1 8B oder Qwen3 14B wechseln.' },
@@ -1067,7 +1067,7 @@ ollama pull aya-expanse:32b         # Übersetzung`,
           { 'Modèle': 'Mixtral 8x7B', 'Taille du téléchargement Ollama': 'Q4_0 26 Go / Q8 50 Go', 'Fiche officielle': '[mixtral](https://ollama.com/library/mixtral)' },
           { 'Modèle': 'Llama 3.3 70B', 'Taille du téléchargement Ollama': 'Q4_K_M 43 Go / Q8 75 Go', 'Fiche officielle': '[llama3.3](https://ollama.com/library/llama3.3)' },
         ],
-        note: 'Cette page ne publie aucun score de benchmark. PromptQuorum n\'a pas évalué ces modèles et nous ne disposons d\'aucune source unique et vérifiable qui les teste tous dans les mêmes conditions. Lisez les indications de benchmark sur la fiche de l\'éditeur du modèle, vérifiez la version et les réglages testés, puis essayez les modèles avec vos propres prompts. Tailles vérifiées le 28/11/2026.',
+        note: 'Cette page ne publie aucun score de benchmark. PromptQuorum n\'a pas évalué ces modèles et nous ne disposons d\'aucune source unique et vérifiable qui les teste tous dans les mêmes conditions. Lisez les indications de benchmark sur la fiche de l\'éditeur du modèle, vérifiez la version et les réglages testés, puis essayez les modèles avec vos propres prompts. Tailles vérifiées le 28/11/2026. Ollama propose aussi des modèles ouverts plus récents absents de ce tableau : [Qwen3.6](https://ollama.com/library/qwen3.6) 27B (18 Go) et 35B-A3B (23 Go), ainsi que [Gemma 4](https://ollama.com/library/gemma4) 12B (7,7 Go), 26B (16 Go) et 31B (19 Go). PromptQuorum ne les a pas comparés à ces choix sur un Mac.',
         image: '',
         imageCaption: '',
       },
@@ -1095,7 +1095,7 @@ ollama pull aya-expanse:32b         # Übersetzung`,
         callouts: [
           { type: 'tip', text: '**Développeur indépendant (Mac Mini M5 Pro 64 Go, dès 2 699 $ avec CPU 15 cœurs/512 Go, selon [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios), 25 août 2026)**\n- Programmation : DeepSeek Coder V2 Lite 16B (Q4, 8,9 Go)\n- Rédaction : Llama 3.1 8B Q8 (8,5 Go) pour docs et e-mails\n- Les deux peuvent être chargés ensemble avec `OLLAMA_MAX_LOADED_MODELS=2` ; `OLLAMA_KEEP_ALIVE` règle leur durée de maintien en mémoire\n- Coûts : pas de frais au token en local ; le matériel et l\'électricité coûtent toujours de l\'argent' },
           { type: 'tip', text: '**Professionnel soucieux de la confidentialité (MacBook Pro M5 Pro 48 Go)**\n- Principal : Llama 3.1 8B Q8 pour le travail général\n- Sensible : Qwen3 14B Q4 pour documents juridiques/médicaux/financiers\n- Voyage : fonctionne hors ligne une fois les modèles téléchargés\n- L\'inférence s\'exécute en local ; l\'application peut tout de même rechercher des mises à jour sauf configuration contraire\n- Informations générales, pas un conseil juridique, médical ou financier ; la décision revient à une personne qualifiée' },
-          { type: 'tip', text: '**Chercheur / Ingénieur ML (Mac Studio M5 Max 128 Go ; 2 499 $ est la base 36 Go aux États-Unis, 128 Go coûtent plus cher)**\n- Principal : Llama 3.3 70B Q5 (50 Go)\n- Spécialisé : Qwen3.6 27B Q4 pour la recherche non anglophone\n- Programmation : DeepSeek Coder V2 16B\n- Vision : Llama 3.2 Vision 11B pour les figures d\'articles\n- Les quatre téléchargements totalisent environ 87 Go hors contexte ; leur maintien simultané en mémoire dépend de la longueur du contexte et de la limite de mémoire GPU de macOS' },
+          { type: 'tip', text: '**Chercheur / Ingénieur ML (Mac Studio M5 Max 128 Go ; 2 499 $ est la base 36 Go aux États-Unis, 128 Go coûtent plus cher)**\n- Principal : Llama 3.3 70B Q5 (50 Go)\n- Spécialisé : Qwen3.6 27B Q4 pour la recherche non anglophone\n- Programmation : DeepSeek Coder V2 16B\n- Vision : Llama 3.2 Vision 11B pour les figures d\'articles\n- Les quatre téléchargements totalisent environ 85 Go hors contexte ; leur maintien simultané en mémoire dépend de la longueur du contexte et de la limite de mémoire GPU de macOS' },
           { type: 'tip', text: '**Serveur IA familial (Mac Mini M5 Pro 64 Go, toujours allumé)**\n- Assistant vocal : Llama 3.1 8B + Whisper + Piper\n- RAG : questions-réponses sur les documents familiaux avec embeddings\n- Aide à la programmation pour les membres de la famille via REST API\n- Coûts : matériel et électricité ; nous n\'avons pas mesuré la consommation' },
         ],
       },
@@ -1137,7 +1137,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # Mac 64 Go
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # Mac 128 Go
@@ -1172,7 +1172,7 @@ ollama pull aya-expanse:32b         # traduction`,
           { q: 'Puis-je exécuter deux modèles différents simultanément ?', a: 'Oui, définir `OLLAMA_MAX_LOADED_MODELS=2` dans l\'environnement. 64 Go peut exécuter 8B + 27B simultanément.' },
           { q: 'Quel modèle convient le mieux aux débutants ?', a: 'Llama 3.1 8B est un point de départ pratique : il est largement pris en charge et le téléchargement Q4_K_M pèse 4,9 Go. Un Mac de 16 Go laisse de la marge pour macOS et le contexte.' },
           { q: 'Mixtral 8x7B est-il plus rapide que Llama 8B ?', a: 'N\'y comptez pas. Mixtral 8x7B est un téléchargement bien plus gros (26 Go en Q4 dans Ollama, contre 4,9 Go pour Llama 3.1 8B Q4). [Selon Mistral](https://mistral.ai/news/mixtral-of-experts/), il utilise 12,9 milliards de paramètres par token, soit toujours plus que 8B ; à quantification comparable, attendez-vous donc à ce que le modèle 8B soit plus rapide. PromptQuorum ne l\'a pas mesuré. Le meilleur des deux dépend de la tâche.' },
-          { q: 'Quel est le meilleur LLM local en 2026 ?', a: 'Pour la plupart des utilisateurs sur Apple Silicon : Qwen3 (toute taille tenant sur votre Mac) est un choix solide, et Llama 3.3 70B est une autre option solide pour les Mac 128 Go. Pour 16 Go : Phi-4 est une option compacte et capable.' },
+          { q: 'Quel est le meilleur LLM local en 2026 ?', a: 'Pour la plupart des utilisateurs sur Apple Silicon : Qwen3 (toute taille tenant sur votre Mac) est un choix solide, et Llama 3.3 70B est une autre option solide pour les Mac 128 Go. Pour 16 Go : Phi-4 est une option compacte et capable. Des versions plus récentes comme Qwen3.6 et Gemma 4 méritent aussi d\'être testées sur vos propres tâches.' },
           { q: 'Puis-je exécuter Llama 3.1 405B sur un Mac ?', a: 'Uniquement avec une très grande mémoire unifiée. Les téléchargements Q4 de Llama 3.1 405B dans Ollama pèsent environ 229 à 243 Go, bien au-delà des 128 Go maximum du M5 Max. Avec 256 Go, il reste trop peu de place pour le contexte et macOS ; en pratique, il faut un Mac Studio de 512 Go : une ancienne configuration 512 Go, ou le M5 Ultra, pour lequel Apple indique 512 Go (annoncé le 25 août 2026 ; la configuration 512 Go était annoncée pour fin octobre 2026). 5 499 $ est le prix de départ du M5 Ultra avec 96 Go : 512 Go coûtent donc plus cher. Nous n\'avons pas testé le 405B sur un Mac.' },
           { q: 'Qwen est-il meilleur que Llama pour un usage local ?', a: 'Cela dépend de la tâche et de la taille du modèle. Comparez les fiches, vérifiez chaque licence et testez les deux avec vos propres prompts. PromptQuorum n\'a pas réalisé de test comparatif direct.' },
           { q: 'Quel est le plus petit modèle vraiment utile ?', a: 'Phi-4 Mini à 3,8B paramètres. Pour le chat et les Q&R, il est capable pour sa taille. Pour la programmation ou le raisonnement complexe, passer à Llama 3.1 8B ou [Qwen3 14B](/fr/local-llms/qwen-vs-llama-vs-mistral).' },
@@ -1287,7 +1287,7 @@ ollama pull aya-expanse:32b         # traduction`,
         callouts: [
           { type: 'tip', text: '**インディー開発者（Mac Mini M5 Pro 64GB、15コアCPU・512GB構成は2,699ドルから（[Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios)、2026年8月25日））**\n- コーディング：DeepSeek Coder V2 Lite 16B（Q4、8.9 GB）\n- 執筆：Llama 3.1 8B Q8（8.5 GB）でドキュメントとメール\n- `OLLAMA_MAX_LOADED_MODELS=2`で両モデルを同時にロードできます。保持時間は`OLLAMA_KEEP_ALIVE`で設定します\n- コスト：ローカル利用にトークン課金はありませんが、機器代と電気代はかかります' },
           { type: 'tip', text: '**プライバシー重視のプロ（MacBook Pro M5 Pro 48GB）**\n- メイン：一般業務にLlama 3.1 8B Q8\n- 機密：法律/医療/金融文書にQwen3 14B Q4\n- 出張：モデルのダウンロード後はオフラインで動作\n- 推論はローカルで実行されますが、設定によってはアプリが更新確認を行う場合があります\n- 一般的な情報であり、法律・医療・金融上の助言ではありません。判断は有資格者が行ってください' },
-          { type: 'tip', text: '**研究者 / MLエンジニア（Mac Studio M5 Max 128GB。米国の2,499ドルは36GBの基本構成で、128GBはより高価）**\n- メイン：Llama 3.3 70B Q5（50 GB）\n- 専門：非英語研究にQwen3.6 27B Q4\n- コーディング：DeepSeek Coder V2 16B\n- ビジョン：論文の図のためLlama 3.2 Vision 11B\n- 4つのダウンロードはコンテキストを除いて合計約87 GBです。すべてを同時に保持できるかは、コンテキスト長とmacOSのGPUメモリ上限によります' },
+          { type: 'tip', text: '**研究者 / MLエンジニア（Mac Studio M5 Max 128GB。米国の2,499ドルは36GBの基本構成で、128GBはより高価）**\n- メイン：Llama 3.3 70B Q5（50 GB）\n- 専門：非英語研究にQwen3.6 27B Q4\n- コーディング：DeepSeek Coder V2 16B\n- ビジョン：論文の図のためLlama 3.2 Vision 11B\n- 4つのダウンロードはコンテキストを除いて合計約85 GBです。すべてを同時に保持できるかは、コンテキスト長とmacOSのGPUメモリ上限によります' },
           { type: 'tip', text: '**家族用AIサーバー（Mac Mini M5 Pro 64GB、常時稼働）**\n- 音声アシスタント：Llama 3.1 8B + Whisper + Piper\n- RAG：埋め込みによる家族文書Q&A\n- REST API経由で家族のコーディング支援\n- コスト：機器代と電気代がかかります。消費電力は測定していません' },
         ],
       },
@@ -1329,7 +1329,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # 64 GB Mac
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # 128 GB Mac
@@ -1364,7 +1364,7 @@ ollama pull aya-expanse:32b         # 翻訳`,
           { q: '2つの異なるモデルを同時に実行できますか？', a: 'はい、`OLLAMA_MAX_LOADED_MODELS=2`を環境変数に設定します。64GBで8B + 27Bを同時実行できます。' },
           { q: '初心者に最適なモデルはどれですか？', a: 'Llama 3.1 8Bは実用的な出発点です。対応ツールが多く、Q4_K_Mのダウンロードは4.9 GBです。16GBのMacならmacOSとコンテキスト用の余裕があります。' },
           { q: 'Mixtral 8x7BはLlama 8Bより高速ですか？', a: '期待しないほうがよいでしょう。Mixtral 8x7Bはダウンロードがかなり大きいモデルです（OllamaのQ4で26 GB、Llama 3.1 8B Q4は4.9 GB）。[Mistralによると](https://mistral.ai/news/mixtral-of-experts/)トークンごとに使うのは129億パラメータで、8Bより多いため、同程度の量子化なら8Bのほうが速いと考えられます。PromptQuorumは測定していません。どちらが優れているかはタスク次第です。' },
-          { q: '2026年のベストローカルLLMは何ですか？', a: 'Apple Silicon上のほとんどのユーザーに：Qwen3（Macに収まる任意のサイズ）は有力な選択肢で、128GB MacではLlama 3.3 70Bも有力です。16GBの場合：Phi-4は小型ながら有能な選択肢です。' },
+          { q: '2026年のベストローカルLLMは何ですか？', a: 'Apple Silicon上のほとんどのユーザーに：Qwen3（Macに収まる任意のサイズ）は有力な選択肢で、128GB MacではLlama 3.3 70Bも有力です。16GBの場合：Phi-4は小型ながら有能な選択肢です。Qwen3.6やGemma 4などの新しいリリースも、ご自身のタスクで試す価値があります。' },
           { q: 'MacでLlama 3.1 405Bを実行できますか？', a: '非常に大容量のユニファイドメモリが必要です。OllamaのLlama 3.1 405BのQ4ダウンロードは約229–243 GBで、M5 Maxの上限128GBを大きく超えます。256GBではコンテキストとmacOSの余裕がほとんど残らないため、実用上は512GBのMac Studioが必要です。従来の512GB構成か、Appleが512GBを掲載しているM5 Ultraです（2026年8月25日発表、512GB構成は2026年10月下旬の予定と発表）。5,499ドルは96GBのM5 Ultraの開始価格で、512GBはさらに高価です。Macで405Bを動かすテストはしていません。' },
           { q: 'ローカル使用ではQwenはLlamaより優れていますか？', a: 'タスクとモデルサイズによります。モデルカードを比較し、それぞれのライセンスを確認して、ご自身のプロンプトで両方を試してください。PromptQuorumは直接の比較テストを実施していません。' },
           { q: '実際に役立つ最小のモデルは何ですか？', a: 'Phi-4 Mini（3.8Bパラメータ）。チャットやQ&Aでは、サイズの割に有能です。コーディングや複雑な推論はLlama 3.1 8Bや[Qwen3 14B](/ja/local-llms/qwen-vs-llama-vs-mistral)に進んでください。' },
@@ -1479,7 +1479,7 @@ ollama pull aya-expanse:32b         # 翻訳`,
         callouts: [
           { type: 'tip', text: '**独立开发者（Mac Mini M5 Pro 64GB，15核CPU/512GB配置$2,699起，见[Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios)，2026年8月25日）**\n- 编程：DeepSeek Coder V2 Lite 16B（Q4，8.9 GB）\n- 写作：Llama 3.1 8B Q8（8.5 GB）用于文档和邮件\n- 用`OLLAMA_MAX_LOADED_MODELS=2`可同时加载两个模型；保留时长由`OLLAMA_KEEP_ALIVE`设置\n- 成本：本地使用不按token收费，但硬件和电费仍需花钱' },
           { type: 'tip', text: '**注重隐私的专业人士（MacBook Pro M5 Pro 48GB）**\n- 主要：Llama 3.1 8B Q8用于一般工作\n- 敏感：Qwen3 14B Q4用于法律/医疗/金融文档\n- 出行：模型下载完成后可离线工作\n- 推理在本地运行；除非另行配置，应用仍可能检查更新\n- 以上为一般性信息，不构成法律、医疗或金融建议；请由合格人员作出决定' },
-          { type: 'tip', text: '**研究员/ML工程师（Mac Studio M5 Max 128GB；$2,499是36GB基础款价格，128GB更贵）**\n- 主要：Llama 3.3 70B Q5（50 GB）\n- 专用：Qwen3.6 27B Q4用于非英语研究\n- 编程：DeepSeek Coder V2 16B\n- 视觉：Llama 3.2 Vision 11B处理论文图表\n- 四个模型的下载合计约87 GB（不含上下文）；能否同时保持加载，取决于上下文长度和macOS的GPU内存上限' },
+          { type: 'tip', text: '**研究员/ML工程师（Mac Studio M5 Max 128GB；$2,499是36GB基础款价格，128GB更贵）**\n- 主要：Llama 3.3 70B Q5（50 GB）\n- 专用：Qwen3.6 27B Q4用于非英语研究\n- 编程：DeepSeek Coder V2 16B\n- 视觉：Llama 3.2 Vision 11B处理论文图表\n- 四个模型的下载合计约85 GB（不含上下文）；能否同时保持加载，取决于上下文长度和macOS的GPU内存上限' },
           { type: 'tip', text: '**家庭AI服务器（Mac Mini M5 Pro 64GB，始终在线）**\n- 语音助手：Llama 3.1 8B + Whisper + Piper\n- RAG：用嵌入进行家庭文档问答\n- 通过REST API为家庭成员提供编程帮助\n- 成本：硬件加电费；我们没有测量功耗' },
         ],
       },
@@ -1521,7 +1521,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # 64 GB Mac
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # 128 GB Mac
@@ -1556,7 +1556,7 @@ ollama pull aya-expanse:32b         # 翻译`,
           { q: '我可以同时运行两个不同的模型吗？', a: '是的，在环境中设置`OLLAMA_MAX_LOADED_MODELS=2`。64GB可以同时运行8B + 27B。' },
           { q: '哪个模型最适合初学者？', a: 'Llama 3.1 8B是实用的起点：支持广泛，Q4_K_M下载为4.9 GB。16GB的Mac能为macOS和上下文留出余量。' },
           { q: 'Mixtral 8x7B比Llama 8B快吗？', a: '不要指望如此。Mixtral 8x7B的下载大得多（Ollama中Q4为26 GB，而Llama 3.1 8B Q4为4.9 GB）。[Mistral表示](https://mistral.ai/news/mixtral-of-experts/)它每个token使用129亿参数，仍多于8B，因此在相近量化下，可预期8B模型更快。PromptQuorum没有实测过。哪个更好取决于具体任务。' },
-          { q: '2026年最好的本地LLM是什么？', a: '对于Apple Silicon上的大多数用户：Qwen3（任何适合你Mac的大小）是不错的选择，128GB Mac上Llama 3.3 70B也是不错的选项。16GB：Phi-4是一个小巧而能干的选择。' },
+          { q: '2026年最好的本地LLM是什么？', a: '对于Apple Silicon上的大多数用户：Qwen3（任何适合你Mac的大小）是不错的选择，128GB Mac上Llama 3.3 70B也是不错的选项。16GB：Phi-4是一个小巧而能干的选择。Qwen3.6、Gemma 4等更新的版本也值得用你自己的任务试一试。' },
           { q: '我可以在Mac上运行Llama 3.1 405B吗？', a: '只有统一内存非常大才行。Ollama中Llama 3.1 405B的Q4下载约229–243 GB，远超M5 Max的128GB上限。256GB留给上下文和macOS的空间太少，实际使用需要512GB的Mac Studio：早期的512GB配置，或苹果列有512GB选项的M5 Ultra（2026年8月25日发布，512GB配置当时称将于2026年10月下旬推出）。$5,499是96GB版M5 Ultra的起售价，512GB更贵。我们没有在Mac上测试过405B。' },
           { q: 'Qwen在本地使用上比Llama好吗？', a: '取决于任务和模型大小。请比较模型卡，确认各自的许可证，并用你自己的提示词试用两者。PromptQuorum没有做过直接对比测试。' },
           { q: '实际有用的最小模型是什么？', a: 'Phi-4 Mini，3.8B参数。对于聊天和问答，就其体量而言表现不错。编程或复杂推理请选择Llama 3.1 8B或[Qwen3 14B](/zh/local-llms/qwen-vs-llama-vs-mistral)。' },
@@ -1677,7 +1677,7 @@ ollama pull aya-expanse:32b         # 翻译`,
         callouts: [
           { type: 'tip', text: '**인디 개발자 (Mac Mini M5 Pro 64GB, 15코어 CPU/512GB 구성 $2,699부터, [Daring Fireball](https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios) 2026년 8월 25일)**\n- 코딩: DeepSeek Coder V2 Lite 16B (Q4, 8.9 GB)\n- 글쓰기: 문서 및 이메일용 Llama 3.1 8B Q8 (8.5 GB)\n- `OLLAMA_MAX_LOADED_MODELS=2`로 두 모델을 함께 로드할 수 있으며, 유지 시간은 `OLLAMA_KEEP_ALIVE`로 정합니다\n- 비용: 로컬 사용에는 토큰 요금이 없지만 하드웨어와 전기 비용은 듭니다' },
           { type: 'tip', text: '**개인정보 보호 중심 전문가 (MacBook Pro M5 Pro 48GB)**\n- 주요: 일반 업무용 Llama 3.1 8B Q8\n- 민감 업무: 법률/의료/금융 문서용 Qwen3 14B Q4\n- 이동 중: 모델을 내려받은 뒤에는 오프라인에서 동작합니다\n- 추론은 로컬에서 실행되지만, 설정에 따라 앱이 업데이트를 확인할 수 있습니다\n- 일반 정보이며 법률·의료·금융 자문이 아닙니다. 판단은 자격을 갖춘 전문가가 합니다' },
-          { type: 'tip', text: '**연구자 / ML 엔지니어 (Mac Studio M5 Max 128GB. $2,499는 36GB 기본형 가격이며 128GB는 더 비쌉니다)**\n- 주요: Llama 3.3 70B Q5 (50 GB)\n- 전문: 비영어권 연구용 Qwen3.6 27B Q4\n- 코딩: DeepSeek Coder V2 16B\n- 비전: 논문 그림 분석용 Llama 3.2 Vision 11B\n- 네 모델의 다운로드는 컨텍스트를 제외하고 합계 약 87 GB입니다. 모두 동시에 유지할 수 있는지는 컨텍스트 길이와 macOS GPU 메모리 한도에 따라 다릅니다' },
+          { type: 'tip', text: '**연구자 / ML 엔지니어 (Mac Studio M5 Max 128GB. $2,499는 36GB 기본형 가격이며 128GB는 더 비쌉니다)**\n- 주요: Llama 3.3 70B Q5 (50 GB)\n- 전문: 비영어권 연구용 Qwen3.6 27B Q4\n- 코딩: DeepSeek Coder V2 16B\n- 비전: 논문 그림 분석용 Llama 3.2 Vision 11B\n- 네 모델의 다운로드는 컨텍스트를 제외하고 합계 약 85 GB입니다. 모두 동시에 유지할 수 있는지는 컨텍스트 길이와 macOS GPU 메모리 한도에 따라 다릅니다' },
           { type: 'tip', text: '**가정용 AI 서버 (Mac Mini M5 Pro 64GB, 상시 가동)**\n- 음성 어시스턴트: Llama 3.1 8B + Whisper + Piper\n- RAG: 임베딩을 활용한 가족 문서 Q&A\n- REST API를 통한 가족 구성원 코딩 지원\n- 비용: 하드웨어와 전기 요금이 듭니다. 소비 전력은 측정하지 않았습니다' },
         ],
       },
@@ -1719,7 +1719,7 @@ ollama pull qwen3:14b
 ollama pull mistral-small
 
 # 64 GB Mac
-ollama pull qwen3:32b
+ollama pull qwen3.6:27b
 ollama pull mixtral:8x7b
 
 # 128 GB Mac
