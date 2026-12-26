@@ -90,11 +90,6 @@
       "observed"
     ],
     [
-      "Anlass des Tests",
-      "Draw Things lag in den Google-Search-Console-Daten des Testers über die letzten 28 Tage bei den Klicks auf Platz 4 (Bezugsrahmen des Rankings nicht erfasst). Japanischsprachige Klicks übertrafen englischsprachige; Koreanisch lag an dritter, Chinesisch an vierter Stelle.",
-      "tester-estimate"
-    ],
-    [
       "Ziel",
       "In den Notizen nicht angegeben. Aus ihnen abgeleitet: Draw Things auf einem Mac mit 24 GB installieren, ein Modell zum Laufen bringen, Bilder erzeugen und eine reale Aufgabe ausprobieren (ein Hero-Bild für PromptQuorum).",
       "assumption"
@@ -152,7 +147,7 @@
       "Nicht getestet."
     ]
   ],
-  "scores_note": "Die Bewertungen sind Vorschläge, abgeleitet aus den untenstehenden Belegen (1 = schlecht, 5 = sehr gut). Die Bestätigung liegt beim Tester.",
+  "scores_note": "Die Bewertungen sind vorläufig und aus den untenstehenden Belegen abgeleitet (1 = schlecht, 5 = sehr gut).",
   "tldr": [
     [
       "tester-estimate",
@@ -877,7 +872,7 @@
     ]
   ],
   "sources": [
-    "Hands-on-Notizen des Testers, begonnen am 6. Oktober 2026 (Originaldokument; PDF der Rohnotizen folgt).",
+    "Hands-on-Notizen des Testers, begonnen am 6. Oktober 2026 (Originaldokument).",
     "Mac-App-Store-Eintrag und drawthings.ai/pricing, wie vom Tester gesehen und eingefügt.",
     "ChatGPT-Unternehmensrecherche, wie vom Tester eingefügt. Darin genannte Quellen: Ars Technica, ToolJunction, Product Hunt, Swift Package Index, Medium.",
     "Perplexity-Antwort zu Modellen für einen Mac mit 24 GB, wie vom Tester eingefügt."
@@ -1323,8 +1318,8 @@
     "label_intro": "Jede Aussage trägt eine Kennzeichnung:",
     "legend_link": "Was die Kennzeichnungen bedeuten",
     "disclosure_label": "Offenlegung.",
-    "raw_notes": "PDF der Rohnotizen:",
-    "to_be_added": "folgt",
+    "raw_notes": "",
+    "to_be_added": "",
     "moments_h": "Sechs Momente, die diesen Test geprägt haben",
     "see_context": "Im Zusammenhang ansehen",
     "story_h": "Wie der Test verlief",
@@ -1384,7 +1379,7 @@
     "gallery_h": "Mehr aus dem Test",
     "legend_h": "So lesen Sie die Kennzeichnungen",
     "sources_h": "Quellen",
-    "footer_line": "Test-ID {id} · Teststandard v{version} · PDF der Rohnotizen: folgt",
+    "footer_line": "Test-ID {id} · Teststandard v{version}",
     "crumb_home": "Startseite",
     "crumb_directory": "Verzeichnis",
     "crumb_test": "{app} Praxistest",

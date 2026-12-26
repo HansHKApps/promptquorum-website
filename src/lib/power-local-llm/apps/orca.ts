@@ -81,6 +81,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for developers who already pay for Claude Code, Codex or another CLI coding agent and want to run several in parallel on one repository, each in its own git worktree, with line-level diff review and a phone companion — weaker fit for anyone who wants models to run on their own hardware by default (Orca ships no model; local-model support depends on the connected agent) or who needs a long track record (the repository dates from March 2026 and ships near-daily releases).',
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-12', // github.com/stablyai/orca/releases/tag/v1.4.308, published 2026-12-12; checked 2026-12-12
-  lastUpstreamUpdateSource: 'https://github.com/stablyai/orca/releases/tag/v1.4.308',
+  lastUpstreamUpdate: '2026-12-25', // github.com/stablyai/orca/releases/tag/v1.4.323, published 2026-12-25; checked 2026-12-26
+  lastUpstreamUpdateSource: 'https://github.com/stablyai/orca/releases/tag/v1.4.323',
 }

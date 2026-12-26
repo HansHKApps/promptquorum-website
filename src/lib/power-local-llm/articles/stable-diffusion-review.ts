@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Where do I download Stable Diffusion?',
-            a: 'SD 3.5 and SDXL weights are on [Hugging Face](https://huggingface.co/stabilityai) under the stabilityai organization. SD 1.5 is available from the community-maintained [stable-diffusion-v1-5 repository](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Stability AI no longer lists public SD 2.x repositories on Hugging Face. Inference code is on GitHub at [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). You also need a UI such as AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus.',
+            a: 'SD 3.5 and SDXL weights are on [Hugging Face](https://huggingface.co/stabilityai) under the stabilityai organization. SD 1.5 is available from the community-maintained [stable-diffusion-v1-5 repository](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Stability AI no longer lists public SD 2.x repositories on Hugging Face. Inference code is on GitHub: [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5) for SD 3 and SD 3.5, and [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) for SDXL. You also need a UI such as AUTOMATIC1111, ComfyUI, InvokeAI, or Fooocus.',
           },
           {
             q: 'Is Stable Diffusion better than FLUX or Midjourney?',
@@ -323,7 +323,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License, CompVis/stable-diffusion on GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): full license text for SD 1.x.',
           '[Stability AI models on Hugging Face](https://huggingface.co/stabilityai): official SDXL and SD 3.x weights.',
           '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): prohibited uses of Stability AI technology.',
-          '[stability-ai/generative-models on GitHub](https://github.com/Stability-AI/generative-models) — Stability AI\'s current generative model codebase, including SD 3.x.',
+          '[stability-ai/sd3.5 on GitHub](https://github.com/Stability-AI/sd3.5) — Stability AI’s inference code for SD 3.5 and SD 3.',
+          '[stability-ai/generative-models on GitHub](https://github.com/Stability-AI/generative-models) — Stability AI’s code base for SDXL and its video models.',
           '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): parameter counts, release dates, and Medium VRAM figure.',
           '[NVIDIA: TensorRT and Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): SD 3.5 Large VRAM at FP16 and FP8.',
           '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): DALL-E API retirement.',
@@ -608,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wo lade ich Stable Diffusion herunter?',
-            a: 'Die Gewichte für SD 3.5 und SDXL liegen auf [Hugging Face](https://huggingface.co/stabilityai) unter stabilityai. SD 1.5 gibt es im von der Community gepflegten [Repository stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Öffentliche SD-2.x-Repositories führt Stability AI auf Hugging Face nicht mehr. Der Inferenz-Code liegt auf GitHub unter [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Zusätzlich brauchen Sie eine UI wie AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus.',
+            a: 'Die Gewichte für SD 3.5 und SDXL liegen auf [Hugging Face](https://huggingface.co/stabilityai) unter stabilityai. SD 1.5 gibt es im von der Community gepflegten [Repository stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Öffentliche SD-2.x-Repositories führt Stability AI auf Hugging Face nicht mehr. Der Inferenz-Code liegt auf GitHub: [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5) für SD 3 und SD 3.5, [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) für SDXL. Zusätzlich brauchen Sie eine UI wie AUTOMATIC1111, ComfyUI, InvokeAI oder Fooocus.',
           },
           {
             q: 'Ist Stable Diffusion besser als FLUX oder Midjourney?',
@@ -656,7 +657,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License, CompVis/stable-diffusion auf GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): vollständiger Lizenztext für SD 1.x.',
           '[Modelle von Stability AI auf Hugging Face](https://huggingface.co/stabilityai): offizielle SDXL- und SD-3.x-Gewichte.',
           '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): verbotene Nutzungen der Stability-AI-Technologie.',
-          '[stability-ai/generative-models auf GitHub](https://github.com/Stability-AI/generative-models) — aktuelle generative Modell-Codebasis von Stability AI, einschließlich SD 3.x.',
+          '[stability-ai/sd3.5 auf GitHub](https://github.com/Stability-AI/sd3.5) — Inferenz-Code von Stability AI für SD 3.5 und SD 3.',
+          '[stability-ai/generative-models auf GitHub](https://github.com/Stability-AI/generative-models) — Codebasis von Stability AI für SDXL und die Videomodelle.',
           '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): Parameterzahlen, Release-Daten und VRAM-Angabe zu Medium.',
           '[NVIDIA: TensorRT und Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM von SD 3.5 Large bei FP16 und FP8.',
           '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): Abschaltung der DALL-E-API.',
@@ -941,7 +943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Dónde descargo Stable Diffusion?',
-            a: 'Los pesos de SD 3.5 y SDXL están en [Hugging Face](https://huggingface.co/stabilityai) bajo stabilityai. SD 1.5 está en el [repositorio stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantenido por la comunidad. Stability AI ya no lista repositorios públicos de SD 2.x en Hugging Face. El código de inferencia está en GitHub en [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Además necesitas una interfaz como AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus.',
+            a: 'Los pesos de SD 3.5 y SDXL están en [Hugging Face](https://huggingface.co/stabilityai) bajo stabilityai. SD 1.5 está en el [repositorio stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantenido por la comunidad. Stability AI ya no lista repositorios públicos de SD 2.x en Hugging Face. El código de inferencia está en GitHub: [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5) para SD 3 y SD 3.5, y [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) para SDXL. Además necesitas una interfaz como AUTOMATIC1111, ComfyUI, InvokeAI o Fooocus.',
           },
           {
             q: '¿Stable Diffusion es mejor que FLUX o Midjourney?',
@@ -989,7 +991,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License, CompVis/stable-diffusion en GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): texto completo de la licencia de SD 1.x.',
           '[Modelos de Stability AI en Hugging Face](https://huggingface.co/stabilityai): pesos oficiales de SDXL y SD 3.x.',
           '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): usos prohibidos de la tecnología de Stability AI.',
-          '[stability-ai/generative-models en GitHub](https://github.com/Stability-AI/generative-models) — base de código de modelos generativos actual de Stability AI, incluido SD 3.x.',
+          '[stability-ai/sd3.5 en GitHub](https://github.com/Stability-AI/sd3.5) — código de inferencia de Stability AI para SD 3.5 y SD 3.',
+          '[stability-ai/generative-models en GitHub](https://github.com/Stability-AI/generative-models) — base de código de Stability AI para SDXL y sus modelos de vídeo.',
           '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): parámetros, fechas y VRAM de Medium.',
           '[NVIDIA: TensorRT y Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM de SD 3.5 Large en FP16 y FP8.',
           '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): retirada de la API de DALL-E.',
@@ -1274,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Où télécharger Stable Diffusion ?',
-            a: 'Les poids de SD 3.5 et SDXL sont sur [Hugging Face](https://huggingface.co/stabilityai) sous stabilityai. SD 1.5 est disponible dans le [dépôt stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) maintenu par la communauté. Stability AI ne liste plus de dépôts SD 2.x publics sur Hugging Face. Le code d\'inférence est sur GitHub : [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Il faut aussi une interface comme AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus.',
+            a: 'Les poids de SD 3.5 et SDXL sont sur [Hugging Face](https://huggingface.co/stabilityai) sous stabilityai. SD 1.5 est disponible dans le [dépôt stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) maintenu par la communauté. Stability AI ne liste plus de dépôts SD 2.x publics sur Hugging Face. Le code d’inférence est sur GitHub : [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5) pour SD 3 et SD 3.5, et [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) pour SDXL. Il faut aussi une interface comme AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus.',
           },
           {
             q: 'Stable Diffusion est-il meilleur que FLUX ou Midjourney ?',
@@ -1322,7 +1325,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License, CompVis/stable-diffusion sur GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE) : texte complet de la licence de SD 1.x.',
           '[Modèles Stability AI sur Hugging Face](https://huggingface.co/stabilityai) : poids officiels SDXL et SD 3.x.',
           '[Stability AI : Acceptable Use Policy](https://stability.ai/use-policy) : usages interdits de la technologie Stability AI.',
-          '[stability-ai/generative-models sur GitHub](https://github.com/Stability-AI/generative-models) — base de code des modèles génératifs actuels de Stability AI, incluant SD 3.x.',
+          '[stability-ai/sd3.5 sur GitHub](https://github.com/Stability-AI/sd3.5) — code d’inférence de Stability AI pour SD 3.5 et SD 3.',
+          '[stability-ai/generative-models sur GitHub](https://github.com/Stability-AI/generative-models) — base de code de Stability AI pour SDXL et ses modèles vidéo.',
           '[Stability AI : Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5) : paramètres, dates et VRAM de Medium.',
           '[NVIDIA : TensorRT et Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices) : VRAM de SD 3.5 Large en FP16 et FP8.',
           '[OpenAI : Deprecations](https://developers.openai.com/api/docs/deprecations) : retrait de l\'API DALL-E.',
@@ -1607,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Stable Diffusionはどこでダウンロードできますか?',
-            a: 'SD 3.5とSDXLの重みは[Hugging Face](https://huggingface.co/stabilityai)のstabilityaiにあります。SD 1.5はコミュニティ管理の[stable-diffusion-v1-5リポジトリ](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)から入手できます。Stability AIのSD 2.x公開リポジトリは現在Hugging Faceにありません。推論コードはGitHubの[Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)にあります。別途AUTOMATIC1111、ComfyUI、InvokeAI、FooocusなどのUIが必要です。',
+            a: 'SD 3.5とSDXLの重みは[Hugging Face](https://huggingface.co/stabilityai)のstabilityaiにあります。SD 1.5はコミュニティ管理の[stable-diffusion-v1-5リポジトリ](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)から入手できます。Stability AIのSD 2.x公開リポジトリは現在Hugging Faceにありません。推論コードはGitHubにあり、SD 3とSD 3.5は[Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5)、SDXLは[Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)です。別途AUTOMATIC1111、ComfyUI、InvokeAI、FooocusなどのUIが必要です。',
           },
           {
             q: 'Stable DiffusionはFLUXやMidjourneyより優れていますか?',
@@ -1655,7 +1659,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License(GitHubのCompVis/stable-diffusion)](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE):SD 1.xのライセンス全文。',
           '[Hugging FaceのStability AIモデル](https://huggingface.co/stabilityai):SDXLとSD 3.xの公式の重み。',
           '[Stability AI:Acceptable Use Policy](https://stability.ai/use-policy):Stability AI技術の禁止用途。',
-          '[GitHub上のstability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SD 3.xを含むStability AIの現行の生成モデルコードベース。',
+          '[GitHub上のstability-ai/sd3.5](https://github.com/Stability-AI/sd3.5) — SD 3.5とSD 3向けのStability AIの推論コード。',
+          '[GitHub上のstability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SDXLと動画モデル向けのStability AIのコードベース。',
           '[Stability AI:Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5):パラメータ数、公開日、MediumのVRAM。',
           '[NVIDIA:TensorRTとStable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices):SD 3.5 LargeのFP16とFP8のVRAM。',
           '[OpenAI:Deprecations](https://developers.openai.com/api/docs/deprecations):DALL-E APIの提供終了。',
@@ -1940,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Onde baixo o Stable Diffusion?',
-            a: 'Os pesos do SD 3.5 e do SDXL estão no [Hugging Face](https://huggingface.co/stabilityai) em stabilityai. O SD 1.5 está no [repositório stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantido pela comunidade. A Stability AI não lista mais repositórios públicos do SD 2.x no Hugging Face. O código de inferência está no GitHub em [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). Você também precisa de uma interface como AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus.',
+            a: 'Os pesos do SD 3.5 e do SDXL estão no [Hugging Face](https://huggingface.co/stabilityai) em stabilityai. O SD 1.5 está no [repositório stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantido pela comunidade. A Stability AI não lista mais repositórios públicos do SD 2.x no Hugging Face. O código de inferência está no GitHub: [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5) para SD 3 e SD 3.5, e [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) para SDXL. Você também precisa de uma interface como AUTOMATIC1111, ComfyUI, InvokeAI ou Fooocus.',
           },
           {
             q: 'O Stable Diffusion é melhor que o FLUX ou o Midjourney?',
@@ -1988,7 +1993,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License, CompVis/stable-diffusion no GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): texto completo da licença do SD 1.x.',
           '[Modelos da Stability AI no Hugging Face](https://huggingface.co/stabilityai): pesos oficiais de SDXL e SD 3.x.',
           '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): usos proibidos da tecnologia da Stability AI.',
-          '[stability-ai/generative-models no GitHub](https://github.com/Stability-AI/generative-models) — base de código atual de modelos generativos da Stability AI, incluindo SD 3.x.',
+          '[stability-ai/sd3.5 no GitHub](https://github.com/Stability-AI/sd3.5) — código de inferência da Stability AI para SD 3.5 e SD 3.',
+          '[stability-ai/generative-models no GitHub](https://github.com/Stability-AI/generative-models) — base de código da Stability AI para o SDXL e os modelos de vídeo.',
           '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): parâmetros, datas e VRAM do Medium.',
           '[NVIDIA: TensorRT e Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM do SD 3.5 Large em FP16 e FP8.',
           '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): desativação da API do DALL-E.',
@@ -2273,7 +2279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'من أين أحمّل Stable Diffusion؟',
-            a: 'أوزان SD 3.5 وSDXL متاحة على [Hugging Face](https://huggingface.co/stabilityai) تحت stabilityai. ويتوفر SD 1.5 في [مستودع stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) الذي يديره المجتمع. لم تعد Stability AI تعرض مستودعات عامة لـ SD 2.x على Hugging Face. شيفرة الاستدلال على GitHub في [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models). وتحتاج أيضاً إلى واجهة مثل AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus.',
+            a: 'أوزان SD 3.5 وSDXL متاحة على [Hugging Face](https://huggingface.co/stabilityai) تحت stabilityai. ويتوفر SD 1.5 في [مستودع stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) الذي يديره المجتمع. لم تعد Stability AI تعرض مستودعات عامة لـ SD 2.x على Hugging Face. شيفرة الاستدلال على GitHub: المستودع [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5) لـ SD 3 وSD 3.5، والمستودع [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models) لـ SDXL. وتحتاج أيضاً إلى واجهة مثل AUTOMATIC1111 أو ComfyUI أو InvokeAI أو Fooocus.',
           },
           {
             q: 'هل Stable Diffusion أفضل من FLUX أو Midjourney؟',
@@ -2321,7 +2327,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ترخيص CreativeML Open RAIL-M، مستودع CompVis/stable-diffusion على GitHub](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): النص الكامل لترخيص SD 1.x.',
           '[نماذج Stability AI على Hugging Face](https://huggingface.co/stabilityai): الأوزان الرسمية لـ SDXL وSD 3.x.',
           '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): الاستخدامات المحظورة لتقنية Stability AI.',
-          '[stability-ai/generative-models على GitHub](https://github.com/Stability-AI/generative-models) — قاعدة كود النماذج التوليدية الحالية لدى Stability AI، بما في ذلك SD 3.x.',
+          '[stability-ai/sd3.5 على GitHub](https://github.com/Stability-AI/sd3.5) — شيفرة الاستدلال من Stability AI لـ SD 3.5 وSD 3.',
+          '[stability-ai/generative-models على GitHub](https://github.com/Stability-AI/generative-models) — قاعدة شيفرة Stability AI لـ SDXL ونماذج الفيديو.',
           '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): عدد المعاملات والتواريخ وVRAM لـ Medium.',
           '[NVIDIA: TensorRT وStable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): VRAM لـ SD 3.5 Large بدقة FP16 وFP8.',
           '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): إيقاف DALL-E API.',
@@ -2606,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '在哪里可以下载Stable Diffusion?',
-            a: 'SD 3.5 和 SDXL 权重在 [Hugging Face](https://huggingface.co/stabilityai) 的 stabilityai 下。SD 1.5 可从社区维护的 [stable-diffusion-v1-5 仓库](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)获取。Stability AI 在 Hugging Face 上已不再列出公开的 SD 2.x 仓库。推理代码在 GitHub 的 [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)。另外还需要 AUTOMATIC1111、ComfyUI、InvokeAI 或 Fooocus 等界面。',
+            a: 'SD 3.5 和 SDXL 权重在 [Hugging Face](https://huggingface.co/stabilityai) 的 stabilityai 下。SD 1.5 可从社区维护的 [stable-diffusion-v1-5 仓库](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)获取。Stability AI 在 Hugging Face 上已不再列出公开的 SD 2.x 仓库。推理代码在 GitHub 上：SD 3 和 SD 3.5 见 [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5)，SDXL 见 [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)。另外还需要 AUTOMATIC1111、ComfyUI、InvokeAI 或 Fooocus 等界面。',
           },
           {
             q: 'Stable Diffusion比FLUX或Midjourney更好吗?',
@@ -2654,7 +2661,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M 许可（GitHub 上的 CompVis/stable-diffusion）](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE)：SD 1.x 许可全文。',
           '[Hugging Face 上的 Stability AI 模型](https://huggingface.co/stabilityai)：SDXL 和 SD 3.x 官方权重。',
           '[Stability AI：Acceptable Use Policy](https://stability.ai/use-policy)：Stability AI 技术的禁止用途。',
-          '[GitHub上的stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — Stability AI当前的生成模型代码库,包括SD 3.x。',
+          '[GitHub上的stability-ai/sd3.5](https://github.com/Stability-AI/sd3.5) — Stability AI面向SD 3.5和SD 3的推理代码。',
+          '[GitHub上的stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — Stability AI面向SDXL及视频模型的代码库。',
           '[Stability AI：Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5)：参数量、发布日期和 Medium 显存。',
           '[NVIDIA：TensorRT 与 Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices)：SD 3.5 Large 在 FP16 与 FP8 下的显存。',
           '[OpenAI：Deprecations](https://developers.openai.com/api/docs/deprecations)：DALL-E API 停用。',
@@ -2939,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Stable Diffusion은 어디에서 다운로드하나요?',
-            a: 'SD 3.5와 SDXL 가중치는 [Hugging Face](https://huggingface.co/stabilityai)의 stabilityai에 있습니다. SD 1.5는 커뮤니티가 관리하는 [stable-diffusion-v1-5 저장소](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)에서 받을 수 있습니다. Stability AI는 Hugging Face에 SD 2.x 공개 저장소를 더 이상 두고 있지 않습니다. 추론 코드는 GitHub의 [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)에 있습니다. AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 UI도 필요합니다.',
+            a: 'SD 3.5와 SDXL 가중치는 [Hugging Face](https://huggingface.co/stabilityai)의 stabilityai에 있습니다. SD 1.5는 커뮤니티가 관리하는 [stable-diffusion-v1-5 저장소](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)에서 받을 수 있습니다. Stability AI는 Hugging Face에 SD 2.x 공개 저장소를 더 이상 두고 있지 않습니다. 추론 코드는 GitHub에 있습니다. SD 3와 SD 3.5는 [Stability-AI/sd3.5](https://github.com/Stability-AI/sd3.5), SDXL은 [Stability-AI/generative-models](https://github.com/Stability-AI/generative-models)입니다. AUTOMATIC1111, ComfyUI, InvokeAI, Fooocus 같은 UI도 필요합니다.',
           },
           {
             q: 'Stable Diffusion은 FLUX나 Midjourney보다 나은가요?',
@@ -2987,7 +2995,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CreativeML Open RAIL-M License(GitHub의 CompVis/stable-diffusion)](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE): SD 1.x 라이선스 전문.',
           '[Hugging Face의 Stability AI 모델](https://huggingface.co/stabilityai): SDXL 및 SD 3.x 공식 가중치.',
           '[Stability AI: Acceptable Use Policy](https://stability.ai/use-policy): Stability AI 기술의 금지 용도.',
-          '[GitHub의 stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SD 3.x를 포함한 Stability AI의 현재 생성 모델 코드베이스.',
+          '[GitHub의 stability-ai/sd3.5](https://github.com/Stability-AI/sd3.5) — SD 3.5와 SD 3용 Stability AI 추론 코드.',
+          '[GitHub의 stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SDXL과 비디오 모델용 Stability AI 코드베이스.',
           '[Stability AI: Introducing Stable Diffusion 3.5](https://stability.ai/news-updates/introducing-stable-diffusion-3-5): 파라미터 수, 출시일, Medium VRAM.',
           '[NVIDIA: TensorRT와 Stable Diffusion 3.5](https://blogs.nvidia.com/blog/rtx-ai-garage-gtc-paris-tensorrt-rtx-nim-microservices): SD 3.5 Large의 FP16 및 FP8 VRAM.',
           '[OpenAI: Deprecations](https://developers.openai.com/api/docs/deprecations): DALL-E API 종료.',

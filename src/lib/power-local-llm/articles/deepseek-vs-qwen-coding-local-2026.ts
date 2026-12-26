@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     educationalLevel: 'Advanced',
-    audience: 'Developers choosing a local coding LLM — running Continue.dev, Cline, or Cursor with a local model backend for autocomplete, code review, and refactoring.',
+    audience: 'Developers choosing a local coding LLM — running Cline or Aider with a local model backend for code review and refactoring.',
     readTime: '14 min read',
     primaryTerm: 'DeepSeek vs Qwen coding',
     targetKeywords: [
@@ -130,7 +130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Model Overview: Current Open-Weight Coding Models',
         content: [
           '**Qwen3.8-27B is the only current model checked here that fits consumer hardware; every DeepSeek V4 build is server-class.** Parameters, licences and weights sizes below come from the Hugging Face model cards and file listings (sizes are the summed safetensors files, checked 2026-10-20) and from Ollama\'s tag pages.',
-          'Context: DeepSeek published V4 as a preview on 2026-04-24 and later released V4-Flash-0731, V4-Pro-0813, V4.1-Flash and a minor update V4.1-Flash-1017; Qwen published Qwen3.6 in April 2026 and Qwen3.8 in August 2026. DeepSeek-V4-Pro (Preview) is 1.6T parameters with 49B active (864.7 GB). Qwen also lists a 2.4T-parameter Qwen3.8 model, which is far beyond local use. We found no smaller Qwen3.8 MoE, so Qwen3.6-35B-A3B stays in the table. "HF" means the figure comes from Hugging Face metadata; its total can include non-language components.',
+          'Context: DeepSeek published V4 as a preview on 2026-04-24 and later released V4-Flash-0731, V4-Pro-0813, V4.1-Flash and a minor update V4.1-Flash-1017; Qwen published Qwen3.6 in April 2026 and Qwen3.8 in August 2026. DeepSeek has since released V4.1-Flash-1214, which its API serves under the name deepseek-flash; the tables here list no results for it. DeepSeek-V4-Pro (Preview) is 1.6T parameters with 49B active (864.7 GB). Qwen also lists a 2.4T-parameter Qwen3.8 model, which is far beyond local use. We found no smaller Qwen3.8 MoE. The newer Qwen4-35B-A3B, released on 4 December 2026, is not part of these tables, so Qwen3.6-35B-A3B stays in them. "HF" means the figure comes from Hugging Face metadata; its total can include non-language components.',
         ],
         columns: [
           'Model',
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '1': '35B MoE, 3B active',
             '2': 'Apache-2.0',
             '3': '71.9 GB (BF16)',
-            '4': 'Ollama 24 GB (Q4_K_M); tight on 24 GB',
+            '4': 'Ollama 23 GB (Q4_K_M); tight on 24 GB',
           },
           {
             '0': 'Qwen3.6-27B',
@@ -310,9 +310,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '0': 'Qwen3.6-35B-A3B, Q4_K_M',
-            '1': '24 GB (Ollama)',
-            '2': '1.0',
-            '3': 'No headroom left',
+            '1': '23 GB (Ollama)',
+            '2': '0.96',
+            '3': 'About 1 GB left: tight',
           },
           {
             '0': 'Qwen3.8-Flash-Next',
@@ -365,99 +365,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'previous-generation',
         title: 'Previous Generation: Qwen2.5-Coder vs DeepSeek-Coder-V2 (History)',
         content: 'Earlier versions of this page compared Qwen2.5-Coder 32B with DeepSeek-Coder-V2, DeepSeek-V3 and DeepSeek-R1-Distill-Qwen-32B. Those models are the previous generation; the figures are kept here only as history. HumanEval measures single-function Python generation and is a much easier benchmark than the ones in the table above, so these numbers must not be compared with them.',
-        columns: [
-          'Model',
-          'Terminal-Bench',
-          'SWE-bench',
-          'LiveCodeBench',
-          'DeepSWE 1.1',
-        ],
+        columns: ['Model', 'HumanEval', 'LiveCodeBench', 'Source'],
         rows: [
-          {
-            '0': 'Qwen3.8-27B (Qwen)',
-            '1': '2.1: 73.0',
-            '2': 'Pro: 61.7',
-            '3': 'v6: 90.3',
-            '4': '42.2',
-          },
-          {
-            '0': 'Qwen3.8-Flash-Next (Qwen)',
-            '1': '–',
-            '2': 'Pro: 62.5',
-            '3': 'v6: 91.9',
-            '4': '58.7',
-          },
-          {
-            '0': 'Qwen3.6-27B (Qwen)',
-            '1': '2.0: 59.3',
-            '2': 'Verified: 77.2 / Pro: 53.5',
-            '3': 'v6: 83.9',
-            '4': '–',
-          },
-          {
-            '0': 'Qwen3.6-35B-A3B (Qwen)',
-            '1': '2.0: 51.5',
-            '2': 'Verified: 73.4 / Pro: 49.5',
-            '3': 'v6: 80.4',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash (DeepSeek)',
-            '1': '2.1: 90.6',
-            '2': '–',
-            '3': '–',
-            '4': '74.2',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash-1017 (DeepSeek)',
-            '1': '4.0: 42.3',
-            '2': '–',
-            '3': '–',
-            '4': '77.0',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro-0813 (DeepSeek)',
-            '1': '2.1: 87.9',
-            '2': '–',
-            '3': '–',
-            '4': '62.7',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash-0731 (DeepSeek)',
-            '1': '2.1: 82.7',
-            '2': '–',
-            '3': '–',
-            '4': '54.4',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro Max, Preview (DeepSeek)',
-            '1': '2.0: 67.9',
-            '2': 'Verified: 80.6 / Pro: 55.4',
-            '3': '93.5',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash Max, Preview (DeepSeek)',
-            '1': '2.0: 56.9',
-            '2': 'Verified: 79.0 / Pro: 52.6',
-            '3': '91.6',
-            '4': '–',
-          },
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92.7%', '2': '31.4%', '3': 'Qwen tech report' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88.4%', '2': '18.2%', '3': 'Qwen tech report' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85.4%', '2': '27.9%', '3': 'Qwen tech report' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81.1%', '2': '16.3%', '3': 'Qwen tech report' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': 'n/a', '2': '57.2%*', '3': 'DeepSeek model card' },
         ],
-        note: 'Sources: the [Qwen2.5-Coder Technical Report](https://arxiv.org/abs/2409.12186) (pass@1 as published by Qwen) and the [DeepSeek-R1-Distill-Qwen-32B model card](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 under a different evaluation protocol, so the starred value is not comparable with the other rows). PromptQuorum did not run these benchmarks.',
+        note: 'Sources: the [Qwen2.5-Coder Technical Report](https://arxiv.org/abs/2409.12186) (pass@1 as published by Qwen) and the [DeepSeek-R1-Distill-Qwen-32B model card](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 under a different evaluation protocol, so the starred value is not comparable with the other rows). PromptQuorum did not run these benchmarks. The Qwen report gives no figure for DeepSeek-V3.',
       },
       ideIntegration: {
         id: 'ide-integration',
-        title: 'IDE Integration: Continue.dev, Cline, and Cursor Local Mode',
-        content: '**Both model families work with Continue.dev, Cline and Cursor\'s local-model mode through an OpenAI-compatible endpoint.** Qwen3.8-27B runs locally through Ollama; DeepSeek V4 is normally reached through DeepSeek\'s hosted API or an Ollama cloud tag.',
+        title: 'IDE Integration: Cline and Aider with a Local Model',
+        content: '**Both model families work with Cline and Aider through Ollama or an OpenAI-compatible endpoint.** Qwen3.8-27B runs locally through Ollama; DeepSeek V4 is normally reached through DeepSeek’s hosted API or an Ollama cloud tag. Continue.dev is discontinued (final release 2.0.0, June 2026). Cline has been acquired by Replit and its Apache-2.0 code remains available. Cursor has been renamed Grok Build; check its current documentation before relying on a local model there.',
         numberedItems: [
           {
             title: 'Install Ollama and pull the model: ollama pull qwen3.8:27b',
             whyItMatters: 'Ollama runs the GPU inference and exposes an API on port 11434.',
           },
           {
-            title: 'In the Continue.dev config.json set the provider to "ollama" and the model to "qwen3.8:27b"',
-            whyItMatters: 'This points Continue.dev at your local Ollama instance instead of a cloud API.',
+            title: 'For Aider: set OLLAMA_API_BASE to http://127.0.0.1:11434 and start it with aider --model ollama_chat/qwen3.8:27b',
+            whyItMatters: 'Aider then sends your code to the local Ollama instance; give Ollama a larger context window than its default.',
           },
           {
             title: 'For Cline: set baseUrl to http://localhost:11434/v1 and apiKey to "ollama"',
@@ -504,11 +433,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'see-also',
         title: 'Related Guides',
         items: [
-          'Qwen production deployment guide: /power-local-llm/qwen-local-deployment-complete-guide',
-          'Continue.dev vs Cline vs Aider comparison: /power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'Replace GitHub Copilot with local LLM: /power-local-llm/replace-github-copilot-with-local-llm',
-          'Best local coding models 2026: /power-local-llm/best-local-coding-models-2026',
-          'Best local reasoning model 2026 — for reasoning (not coding) distills, this is the guide: /local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Continue.dev vs Cline vs Aider comparison (Continue.dev is discontinued)](/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[Replace GitHub Copilot with local LLM](/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[Best local coding models 2026](/power-local-llm/best-local-coding-models-2026)',
+          '[Best local reasoning model 2026 — for reasoning (not coding) distills, this is the guide](/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[Best IDE Plugins for Local LLMs in 2026 (VS Code & JetBrains)](/power-local-llm/best-local-llm-ide-plugins-2026) -- VS Code and JetBrains plugins for connecting local coding models',
           '[Qwen Local Deployment: Complete Production Guide 2026](/power-local-llm/qwen-local-deployment-complete-guide) -- deploy the Qwen coding model as a persistent local server',
         ],
@@ -539,9 +467,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Are DeepSeek-V3, R1 and Qwen2.5-Coder still current?',
-            a: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1 and Qwen3.8; for the 35B-A3B MoE size we found no Qwen3.8 successor in Qwen\'s Hugging Face listing, so Qwen3.6-35B-A3B is shown.',
+            a: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3B). For the 35B-A3B MoE size, this comparison shows Qwen3.6-35B-A3B.',
           },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it. Ollama lists it at 37 GB, more than one 24 GB card holds." },
         ],
       },
       updateLog: {
@@ -552,8 +480,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026-07-01: Corrected HumanEval standings — Qwen2.5-Coder 32B leads at ~88.4% vs DeepSeek-Coder-V2-Lite ~83.5%. Clarified DeepSeek-Coder as runner-up (repo-level / fill-in-the-middle edge). Added CodeLlama and Llama 3 as legacy reference points.',
           '2026-08-27: Refreshed hardware price estimates and updated all 8 language versions (DE, ES, FR, JA, ZH, PT, AR, KO).',
           '2026-10-19: Added the previous-generation notice (DeepSeek-V4 and Qwen3.6 are newer and were not re-tested); corrected DeepSeek-V3 from 236B to 671B parameters (37B active; Ollama lists deepseek-v3 at 404 GB); replaced the outdated V3 API price with current DeepSeek API prices; labeled the V3/R1 API results as previous generation; added a FAQ on whether V3 is still current. Replaced the unsourced HumanEval/LiveCodeBench/SWE-bench table with figures traced to the Qwen2.5-Coder technical report and the DeepSeek-R1 model card (SWE-bench column removed); corrected the HumanEval headline to 92.7% vs 81.1% (the earlier 88.4% vs 83.5% could not be traced to its source); removed the unsourced RTX 4090 price and discontinuation claim; marked the electricity and amortization figures as illustrative.',
-          '2026-10-20: Rebuilt around the current generation. Replaced the previous-generation verdict with vendor-published numbers for Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 and DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash and V4.1-Flash-1017) from the Hugging Face model cards, plus weights sizes (Hugging Face) and Ollama tag sizes, all checked 2026-10-20. Removed the unmeasured speed table and the editorial per-language winners; moved the Qwen2.5-Coder / DeepSeek-V3 comparison to a history section; replaced the price-based API FAQ with a price-free one; the affiliate GPU link now points to an RTX 4090 24 GB search.',
-          '2026-10-20: Rebuilt around the current generation. Replaced the previous-generation verdict with vendor-published numbers for Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 and DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash and V4.1-Flash-1017) from the Hugging Face model cards, plus weights sizes (Hugging Face) and Ollama tag sizes, all checked 2026-10-20. Removed the unmeasured speed table and the editorial per-language winners; moved the Qwen2.5-Coder / DeepSeek-V3 comparison to a history section; replaced the price-based API FAQ with a price-free one; the affiliate GPU link now points to an RTX 4090 24 GB search.',
           '2026-10-20: Rebuilt around the current generation. Replaced the previous-generation verdict with vendor-published numbers for Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 and DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash and V4.1-Flash-1017) from the Hugging Face model cards, plus weights sizes (Hugging Face) and Ollama tag sizes, all checked 2026-10-20. Removed the unmeasured speed table and the editorial per-language winners; moved the Qwen2.5-Coder / DeepSeek-V3 comparison to a history section; replaced the price-based API FAQ with a price-free one; the affiliate GPU link now points to an RTX 4090 24 GB search.',
           'Next review scheduled: 2027-04-20',
         ],
@@ -608,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Are DeepSeek-V3, R1 and Qwen2.5-Coder still current?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1 and Qwen3.8; for the 35B-A3B MoE size we found no Qwen3.8 successor in Qwen\'s Hugging Face listing, so Qwen3.6-35B-A3B is shown.',
+            text: 'No. They are the previous generation and appear only in the history section. DeepSeek\'s API names deepseek-chat and deepseek-reasoner (V3/R1 era) were scheduled for retirement on 2026-07-24. The current open generations are DeepSeek V4 / V4.1, Qwen3.8 and, since 4 December 2026, Qwen4 (Qwen4-35B-A3B). For the 35B-A3B MoE size, this comparison shows Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -627,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Qwen3.6-35B-A3B: 24 GB in Ollama (Q4_K_M)',
+          name: 'Qwen3.6-35B-A3B: 23 GB in Ollama (Q4_K_M)',
         },
         {
           '@type': 'ListItem',
@@ -696,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription: 'DeepSeek V4 y Qwen3.8 comparados para coding local con benchmarks publicados por cada proveedor, tamaños de pesos en Hugging Face y etiquetas de Ollama. Qué cabe en una GPU de 24 GB y qué es nivel servidor.',
     affiliateDisclosure: true,
     educationalLevel: 'Advanced',
-    audience: 'Desarrolladores que eligen un LLM de coding local — usando Continue.dev, Cline o Cursor con un backend de modelo local para autocompletado, revisión de código y refactoring.',
+    audience: 'Desarrolladores que eligen un LLM de coding local, usando Cline o Aider con un backend de modelo local para revisión de código y refactoring.',
     readTime: '14 min de lectura',
     primaryTerm: 'DeepSeek vs Qwen coding',
     targetKeywords: [
@@ -803,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Descripción de modelos: modelos de coding abiertos actuales',
         content: [
           '**Qwen3.8-27B es el único modelo actual comprobado aquí que cabe en hardware de consumo; todas las versiones de DeepSeek V4 son de nivel servidor.** Los parámetros, licencias y tamaños de pesos de abajo proceden de las fichas de modelo y de los listados de archivos de Hugging Face (los tamaños son la suma de los archivos safetensors, comprobados el 2026-10-20) y de las páginas de etiquetas de Ollama.',
-          'Contexto: DeepSeek publicó V4 como vista previa el 2026-04-24 y después lanzó V4-Flash-0731, V4-Pro-0813, V4.1-Flash y una actualización menor, V4.1-Flash-1017; Qwen publicó Qwen3.6 en abril de 2026 y Qwen3.8 en agosto de 2026. DeepSeek-V4-Pro (Preview) tiene 1.6T de parámetros con 49B activos (864.7 GB). Qwen también lista un modelo Qwen3.8 de 2.4T de parámetros, muy por encima de lo que se puede usar en local. No encontramos un Qwen3.8 MoE más pequeño, por eso Qwen3.6-35B-A3B sigue en la tabla. "HF" indica que la cifra procede de los metadatos de Hugging Face; su total puede incluir componentes que no son de lenguaje.',
+          'Contexto: DeepSeek publicó V4 como vista previa el 2026-04-24 y después lanzó V4-Flash-0731, V4-Pro-0813, V4.1-Flash y una actualización menor, V4.1-Flash-1017; Qwen publicó Qwen3.6 en abril de 2026 y Qwen3.8 en agosto de 2026. Después DeepSeek publicó V4.1-Flash-1214, que su API sirve con el nombre deepseek-flash; las tablas de aquí no incluyen resultados suyos. DeepSeek-V4-Pro (Preview) tiene 1.6T de parámetros con 49B activos (864.7 GB). Qwen también lista un modelo Qwen3.8 de 2.4T de parámetros, muy por encima de lo que se puede usar en local. No encontramos un Qwen3.8 MoE más pequeño. El más reciente Qwen4-35B-A3B, publicado el 4 de diciembre de 2026, no forma parte de estas tablas, por eso Qwen3.6-35B-A3B sigue en ellas. "HF" indica que la cifra procede de los metadatos de Hugging Face; su total puede incluir componentes que no son de lenguaje.',
         ],
         columns: [
           'Modelo',
@@ -825,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '1': '35B MoE, 3B activos',
             '2': 'Apache-2.0',
             '3': '71.9 GB (BF16)',
-            '4': 'Ollama 24 GB (Q4_K_M); justo en 24 GB',
+            '4': 'Ollama 23 GB (Q4_K_M); justo en 24 GB',
           },
           {
             '0': 'Qwen3.6-27B',
@@ -983,9 +909,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '0': 'Qwen3.6-35B-A3B, Q4_K_M',
-            '1': '24 GB (Ollama)',
-            '2': '1.0',
-            '3': 'Sin margen libre',
+            '1': '23 GB (Ollama)',
+            '2': '0.96',
+            '3': 'Queda cerca de 1 GB: muy justo',
           },
           {
             '0': 'Qwen3.8-Flash-Next',
@@ -1038,99 +964,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'previous-generation',
         title: 'Generación anterior: Qwen2.5-Coder vs DeepSeek-Coder-V2 (historial)',
         content: 'Versiones anteriores de esta página comparaban Qwen2.5-Coder 32B con DeepSeek-Coder-V2, DeepSeek-V3 y DeepSeek-R1-Distill-Qwen-32B. Esos modelos son la generación anterior; las cifras se conservan aquí solo como historial. HumanEval mide la generación de funciones sueltas en Python y es un benchmark mucho más fácil que los de la tabla anterior, por lo que no se deben comparar con ellos.',
-        columns: [
-          'Modelo',
-          'Terminal-Bench',
-          'SWE-bench',
-          'LiveCodeBench',
-          'DeepSWE 1.1',
-        ],
+        columns: ['Modelo', 'HumanEval', 'LiveCodeBench', 'Fuente'],
         rows: [
-          {
-            '0': 'Qwen3.8-27B (Qwen)',
-            '1': '2.1: 73.0',
-            '2': 'Pro: 61.7',
-            '3': 'v6: 90.3',
-            '4': '42.2',
-          },
-          {
-            '0': 'Qwen3.8-Flash-Next (Qwen)',
-            '1': '–',
-            '2': 'Pro: 62.5',
-            '3': 'v6: 91.9',
-            '4': '58.7',
-          },
-          {
-            '0': 'Qwen3.6-27B (Qwen)',
-            '1': '2.0: 59.3',
-            '2': 'Verified: 77.2 / Pro: 53.5',
-            '3': 'v6: 83.9',
-            '4': '–',
-          },
-          {
-            '0': 'Qwen3.6-35B-A3B (Qwen)',
-            '1': '2.0: 51.5',
-            '2': 'Verified: 73.4 / Pro: 49.5',
-            '3': 'v6: 80.4',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash (DeepSeek)',
-            '1': '2.1: 90.6',
-            '2': '–',
-            '3': '–',
-            '4': '74.2',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash-1017 (DeepSeek)',
-            '1': '4.0: 42.3',
-            '2': '–',
-            '3': '–',
-            '4': '77.0',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro-0813 (DeepSeek)',
-            '1': '2.1: 87.9',
-            '2': '–',
-            '3': '–',
-            '4': '62.7',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash-0731 (DeepSeek)',
-            '1': '2.1: 82.7',
-            '2': '–',
-            '3': '–',
-            '4': '54.4',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro Max, Preview (DeepSeek)',
-            '1': '2.0: 67.9',
-            '2': 'Verified: 80.6 / Pro: 55.4',
-            '3': '93.5',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash Max, Preview (DeepSeek)',
-            '1': '2.0: 56.9',
-            '2': 'Verified: 79.0 / Pro: 52.6',
-            '3': '91.6',
-            '4': '–',
-          },
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92,7 %', '2': '31,4 %', '3': 'Informe técnico de Qwen' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88,4 %', '2': '18,2 %', '3': 'Informe técnico de Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85,4 %', '2': '27,9 %', '3': 'Informe técnico de Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81,1 %', '2': '16,3 %', '3': 'Informe técnico de Qwen' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': 'n/d', '2': '57,2 %*', '3': 'Ficha del modelo DeepSeek' },
         ],
-        note: 'Fuentes: el [informe técnico de Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 según lo publicado por Qwen) y la [ficha de DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 con otro protocolo de evaluación, por lo que el valor con asterisco no es comparable con las demás filas). PromptQuorum no ejecutó estos benchmarks.',
+        note: 'Fuentes: el [informe técnico de Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 según lo publicado por Qwen) y la [ficha de DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 con otro protocolo de evaluación, por lo que el valor con asterisco no es comparable con las demás filas). PromptQuorum no ejecutó estos benchmarks. El informe de Qwen no da ninguna cifra para DeepSeek-V3.',
       },
       ideIntegration: {
         id: 'ide-integration',
-        title: 'Integración en el IDE: Continue.dev, Cline y Cursor Local Mode',
-        content: '**Ambas familias de modelos funcionan con Continue.dev, Cline y el modo de modelo local de Cursor mediante un endpoint compatible con OpenAI.** Qwen3.8-27B se ejecuta en local con Ollama; a DeepSeek V4 normalmente se accede mediante la API alojada de DeepSeek o una etiqueta cloud de Ollama.',
+        title: 'Integración en el IDE: Cline y Aider con un modelo local',
+        content: '**Ambas familias de modelos funcionan con Cline y Aider mediante Ollama o un endpoint compatible con OpenAI.** Qwen3.8-27B se ejecuta en local con Ollama; a DeepSeek V4 normalmente se accede mediante la API alojada de DeepSeek o una etiqueta cloud de Ollama. Continue.dev está descontinuado (última versión 2.0.0, junio de 2026). Replit ha adquirido Cline y su código Apache-2.0 sigue disponible. Cursor ha pasado a llamarse Grok Build; consulta su documentación actual antes de contar con un modelo local allí.',
         numberedItems: [
           {
             title: 'Instala Ollama y descarga el modelo: ollama pull qwen3.8:27b',
             whyItMatters: 'Ollama gestiona la inferencia en GPU y expone una API en el puerto 11434.',
           },
           {
-            title: 'En el config.json de Continue.dev, configura el proveedor como "ollama" y el modelo como "qwen3.8:27b"',
-            whyItMatters: 'Esto apunta Continue.dev a tu instancia local de Ollama en lugar de a una API en la nube.',
+            title: 'Para Aider: define OLLAMA_API_BASE como http://127.0.0.1:11434 e inícialo con aider --model ollama_chat/qwen3.8:27b',
+            whyItMatters: 'Así Aider envía tu código a la instancia local de Ollama; amplía la ventana de contexto de Ollama respecto al valor por defecto.',
           },
           {
             title: 'Para Cline: configura baseUrl como http://localhost:11434/v1 y apiKey como "ollama"',
@@ -1177,11 +1032,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'see-also',
         title: 'Guías relacionadas',
         items: [
-          'Guía de despliegue de Qwen en producción: /es/power-local-llm/qwen-local-deployment-complete-guide',
-          'Comparativa Continue.dev vs Cline vs Aider: /es/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'Reemplaza GitHub Copilot con un LLM local: /es/power-local-llm/replace-github-copilot-with-local-llm',
-          'Mejores modelos de coding local 2026: /es/power-local-llm/best-local-coding-models-2026',
-          'Mejor modelo de razonamiento local 2026 — para distills de razonamiento (no de código): /es/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Comparativa Continue.dev vs Cline vs Aider (Continue.dev está descontinuado)](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[Reemplaza GitHub Copilot con un LLM local](/es/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[Mejores modelos de coding local 2026](/es/power-local-llm/best-local-coding-models-2026)',
+          '[Mejor modelo de razonamiento local 2026 — para distills de razonamiento (no de código)](/es/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[Mejores plugins IDE para LLMs locales en 2026 (VS Code y JetBrains)](/es/power-local-llm/best-local-llm-ide-plugins-2026) -- plugins de VS Code y JetBrains para conectar modelos de coding locales',
           '[Despliegue Local de Qwen: Guía Completa de Producción 2026](/es/power-local-llm/qwen-local-deployment-complete-guide) -- desplegar el modelo de coding Qwen como servidor local persistente',
         ],
@@ -1212,9 +1066,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Siguen vigentes DeepSeek-V3, R1 y Qwen2.5-Coder?',
-            a: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1 y Qwen3.8; para el tamaño MoE 35B-A3B no encontramos un sucesor Qwen3.8 en el listado de Qwen en Hugging Face, por eso se muestra Qwen3.6-35B-A3B.',
+            a: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2026, Qwen4 (Qwen4-35B-A3B). Para el tamaño MoE 35B-A3B, esta comparación muestra Qwen3.6-35B-A3B.',
           },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado. Ollama lo lista con 37 GB, más de lo que cabe en una tarjeta de 24 GB." },
         ],
       },
       updateLog: {
@@ -1225,8 +1079,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026-07-01: Corregida la clasificación de HumanEval — Qwen2.5-Coder 32B lidera con ~88,4 % frente al ~83,5 % de DeepSeek-Coder-V2-Lite. Aclarado que DeepSeek-Coder queda segundo (ventaja a nivel de repo / fill-in-the-middle). Añadidos CodeLlama y Llama 3 como puntos de referencia heredados.',
           '2026-08-27: Actualización de las estimaciones de precios de hardware y de las 8 versiones de idioma (DE, ES, FR, JA, ZH, PT, AR, KO).',
           '2026-10-19: Se añadió el aviso de generación anterior (DeepSeek-V4 y Qwen3.6 son más recientes y no se volvieron a probar); se corrigió DeepSeek-V3 de 236B a 671B parámetros (37B activos; Ollama lista deepseek-v3 con 404 GB); se sustituyó el precio obsoleto de la API de V3 por los precios actuales de la API de DeepSeek; se etiquetaron los resultados de API de V3/R1 como generación anterior; se añadió una pregunta frecuente sobre si V3 sigue vigente. Se sustituyó la tabla sin fuente de HumanEval/LiveCodeBench/SWE-bench por cifras trazables al informe técnico de Qwen2.5-Coder y a la ficha de DeepSeek-R1 (columna SWE-bench eliminada); se corrigió el titular de HumanEval a 92,7 % vs 81,1 % (el 88,4 % vs 83,5 % anterior no se pudo rastrear hasta su fuente); se eliminó el precio sin fuente de la RTX 4090 y la afirmación de discontinuación; las cifras de electricidad y amortización se marcaron como ilustrativas.',
-          '2026-10-20: Reconstruida en torno a la generación actual. Se sustituyó el veredicto de la generación anterior por cifras publicadas por los proveedores para Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 y DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash y V4.1-Flash-1017) a partir de las fichas de modelo de Hugging Face, más los tamaños de pesos (Hugging Face) y de etiquetas de Ollama, todo comprobado el 2026-10-20. Se eliminaron la tabla de velocidad sin medir y los ganadores editoriales por lenguaje; la comparación Qwen2.5-Coder / DeepSeek-V3 pasó a una sección de historial; la pregunta frecuente de la API basada en precios se sustituyó por una sin precios; el enlace de afiliado de GPU ahora apunta a una búsqueda de RTX 4090 24 GB.',
-          '2026-10-20: Reconstruida en torno a la generación actual. Se sustituyó el veredicto de la generación anterior por cifras publicadas por los proveedores para Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 y DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash y V4.1-Flash-1017) a partir de las fichas de modelo de Hugging Face, más los tamaños de pesos (Hugging Face) y de etiquetas de Ollama, todo comprobado el 2026-10-20. Se eliminaron la tabla de velocidad sin medir y los ganadores editoriales por lenguaje; la comparación Qwen2.5-Coder / DeepSeek-V3 pasó a una sección de historial; la pregunta frecuente de la API basada en precios se sustituyó por una sin precios; el enlace de afiliado de GPU ahora apunta a una búsqueda de RTX 4090 24 GB.',
           '2026-10-20: Reconstruida en torno a la generación actual. Se sustituyó el veredicto de la generación anterior por cifras publicadas por los proveedores para Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 y DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash y V4.1-Flash-1017) a partir de las fichas de modelo de Hugging Face, más los tamaños de pesos (Hugging Face) y de etiquetas de Ollama, todo comprobado el 2026-10-20. Se eliminaron la tabla de velocidad sin medir y los ganadores editoriales por lenguaje; la comparación Qwen2.5-Coder / DeepSeek-V3 pasó a una sección de historial; la pregunta frecuente de la API basada en precios se sustituyó por una sin precios; el enlace de afiliado de GPU ahora apunta a una búsqueda de RTX 4090 24 GB.',
           'Próxima revisión programada: 2027-04-20',
         ],
@@ -1281,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Siguen vigentes DeepSeek-V3, R1 y Qwen2.5-Coder?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1 y Qwen3.8; para el tamaño MoE 35B-A3B no encontramos un sucesor Qwen3.8 en el listado de Qwen en Hugging Face, por eso se muestra Qwen3.6-35B-A3B.',
+            text: 'No. Son la generación anterior y aparecen solo en la sección de historial. Los nombres de API deepseek-chat y deepseek-reasoner de DeepSeek (era V3/R1) estaban programados para retirarse el 2026-07-24. Las generaciones abiertas actuales son DeepSeek V4 / V4.1, Qwen3.8 y, desde el 4 de diciembre de 2026, Qwen4 (Qwen4-35B-A3B). Para el tamaño MoE 35B-A3B, esta comparación muestra Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -1300,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Qwen3.6-35B-A3B: 24 GB en Ollama (Q4_K_M)',
+          name: 'Qwen3.6-35B-A3B: 23 GB en Ollama (Q4_K_M)',
         },
         {
           '@type': 'ListItem',
@@ -1369,7 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription: '벤더가 직접 공개한 벤치마크, Hugging Face 가중치 크기, Ollama 태그만으로 DeepSeek V4와 Qwen3.8을 로컬 코딩 관점에서 비교합니다. 24 GB GPU에 들어가는 모델과 서버급 모델을 구분합니다.',
     affiliateDisclosure: true,
     educationalLevel: 'Advanced',
-    audience: 'Continue.dev, Cline 또는 Cursor와 로컬 모델 백엔드를 사용하여 자동 완성, 코드 리뷰, 리팩터링을 수행하는 개발자 중 로컬 코딩 LLM을 선택하는 분.',
+    audience: 'Cline 또는 Aider를 로컬 모델 백엔드와 함께 사용해 코드 리뷰와 리팩터링을 하는 개발자 중 로컬 코딩 LLM을 선택하는 분.',
     readTime: '14분 분량',
     primaryTerm: 'DeepSeek vs Qwen 코딩',
     targetKeywords: [
@@ -1476,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '모델 개요: 현행 오픈 웨이트 코딩 모델',
         content: [
           '**이 목록에서 확인한 바로는 소비자용 하드웨어에 들어가는 현행 모델은 Qwen3.8-27B뿐이며, DeepSeek V4는 모든 빌드가 서버급입니다.** 아래 파라미터, 라이선스, 가중치 크기는 Hugging Face 모델 카드와 파일 목록(safetensors 파일 크기의 합계, 2026-10-20 확인) 및 Ollama 태그 페이지를 근거로 합니다.',
-          '배경: DeepSeek은 2026-04-24에 V4를 프리뷰로 공개한 뒤 V4-Flash-0731, V4-Pro-0813, V4.1-Flash, 그리고 소규모 업데이트인 V4.1-Flash-1017을 내놓았습니다. Qwen은 2026년 4월에 Qwen3.6을, 2026년 8월에 Qwen3.8을 공개했습니다. DeepSeek-V4-Pro(Preview)는 1.6T 파라미터에 활성 49B(864.7 GB)입니다. Qwen은 2.4T 파라미터의 Qwen3.8 모델도 공개했으나 로컬 사용 범위를 크게 벗어납니다. 더 작은 Qwen3.8 MoE는 찾지 못해 Qwen3.6-35B-A3B를 표에 유지했습니다. "HF"는 Hugging Face 메타데이터 기준 수치이며, 총합에는 언어 모델 외 구성 요소가 포함될 수 있습니다.',
+          '배경: DeepSeek은 2026-04-24에 V4를 프리뷰로 공개한 뒤 V4-Flash-0731, V4-Pro-0813, V4.1-Flash, 그리고 소규모 업데이트인 V4.1-Flash-1017을 내놓았습니다. Qwen은 2026년 4월에 Qwen3.6을, 2026년 8월에 Qwen3.8을 공개했습니다. 이후 DeepSeek은 V4.1-Flash-1214를 출시했으며, API에서는 deepseek-flash라는 이름으로 제공됩니다. 이 페이지의 표에는 해당 결과가 없습니다. DeepSeek-V4-Pro(Preview)는 1.6T 파라미터에 활성 49B(864.7 GB)입니다. Qwen은 2.4T 파라미터의 Qwen3.8 모델도 공개했으나 로컬 사용 범위를 크게 벗어납니다. 더 작은 Qwen3.8 MoE는 찾지 못했습니다. 2026년 12월 4일에 공개된 최신 Qwen4-35B-A3B는 이 표에 포함되지 않아 Qwen3.6-35B-A3B를 그대로 두었습니다. "HF"는 Hugging Face 메타데이터 기준 수치이며, 총합에는 언어 모델 외 구성 요소가 포함될 수 있습니다.',
         ],
         columns: [
           '모델',
@@ -1498,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '1': '35B MoE, 활성 3B',
             '2': 'Apache-2.0',
             '3': '71.9 GB (BF16)',
-            '4': 'Ollama 24 GB(Q4_K_M), 24 GB에서 여유 없음',
+            '4': 'Ollama 23 GB(Q4_K_M), 24 GB에서 빠듯함',
           },
           {
             '0': 'Qwen3.6-27B',
@@ -1656,9 +1508,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '0': 'Qwen3.6-35B-A3B, Q4_K_M',
-            '1': '24 GB (Ollama)',
-            '2': '1.0',
-            '3': '여유 없음',
+            '1': '23 GB (Ollama)',
+            '2': '0.96',
+            '3': '약 1 GB 남음: 빠듯함',
           },
           {
             '0': 'Qwen3.8-Flash-Next',
@@ -1711,99 +1563,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'previous-generation',
         title: '이전 세대: Qwen2.5-Coder vs DeepSeek-Coder-V2(기록)',
         content: '이전 버전의 이 페이지는 Qwen2.5-Coder 32B를 DeepSeek-Coder-V2, DeepSeek-V3, DeepSeek-R1-Distill-Qwen-32B와 비교했습니다. 이 모델들은 이전 세대이며 수치는 기록용으로만 남겼습니다. HumanEval은 단일 함수 Python 생성을 측정하는 훨씬 쉬운 벤치마크이므로 위 표의 수치와 비교해서는 안 됩니다.',
-        columns: [
-          '모델',
-          'Terminal-Bench',
-          'SWE-bench',
-          'LiveCodeBench',
-          'DeepSWE 1.1',
-        ],
+        columns: ['모델', 'HumanEval', 'LiveCodeBench', '출처'],
         rows: [
-          {
-            '0': 'Qwen3.8-27B (Qwen)',
-            '1': '2.1: 73.0',
-            '2': 'Pro: 61.7',
-            '3': 'v6: 90.3',
-            '4': '42.2',
-          },
-          {
-            '0': 'Qwen3.8-Flash-Next (Qwen)',
-            '1': '–',
-            '2': 'Pro: 62.5',
-            '3': 'v6: 91.9',
-            '4': '58.7',
-          },
-          {
-            '0': 'Qwen3.6-27B (Qwen)',
-            '1': '2.0: 59.3',
-            '2': 'Verified: 77.2 / Pro: 53.5',
-            '3': 'v6: 83.9',
-            '4': '–',
-          },
-          {
-            '0': 'Qwen3.6-35B-A3B (Qwen)',
-            '1': '2.0: 51.5',
-            '2': 'Verified: 73.4 / Pro: 49.5',
-            '3': 'v6: 80.4',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash (DeepSeek)',
-            '1': '2.1: 90.6',
-            '2': '–',
-            '3': '–',
-            '4': '74.2',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash-1017 (DeepSeek)',
-            '1': '4.0: 42.3',
-            '2': '–',
-            '3': '–',
-            '4': '77.0',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro-0813 (DeepSeek)',
-            '1': '2.1: 87.9',
-            '2': '–',
-            '3': '–',
-            '4': '62.7',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash-0731 (DeepSeek)',
-            '1': '2.1: 82.7',
-            '2': '–',
-            '3': '–',
-            '4': '54.4',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro Max, Preview (DeepSeek)',
-            '1': '2.0: 67.9',
-            '2': 'Verified: 80.6 / Pro: 55.4',
-            '3': '93.5',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash Max, Preview (DeepSeek)',
-            '1': '2.0: 56.9',
-            '2': 'Verified: 79.0 / Pro: 52.6',
-            '3': '91.6',
-            '4': '–',
-          },
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92.7%', '2': '31.4%', '3': 'Qwen 기술 보고서' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88.4%', '2': '18.2%', '3': 'Qwen 기술 보고서' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85.4%', '2': '27.9%', '3': 'Qwen 기술 보고서' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81.1%', '2': '16.3%', '3': 'Qwen 기술 보고서' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': '해당 없음', '2': '57.2%*', '3': 'DeepSeek 모델 카드' },
         ],
-        note: '출처: [Qwen2.5-Coder 기술 보고서](https://arxiv.org/abs/2409.12186)(Qwen이 공개한 pass@1)와 [DeepSeek-R1-Distill-Qwen-32B 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)(다른 평가 프로토콜의 LiveCodeBench 57.2이므로 별표 값은 다른 행과 비교할 수 없음). PromptQuorum은 이 벤치마크를 실행하지 않았습니다.',
+        note: '출처: [Qwen2.5-Coder 기술 보고서](https://arxiv.org/abs/2409.12186)(Qwen이 공개한 pass@1)와 [DeepSeek-R1-Distill-Qwen-32B 모델 카드](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)(다른 평가 프로토콜의 LiveCodeBench 57.2이므로 별표 값은 다른 행과 비교할 수 없음). PromptQuorum은 이 벤치마크를 실행하지 않았습니다. Qwen 보고서에는 DeepSeek-V3 수치가 없습니다.',
       },
       ideIntegration: {
         id: 'ide-integration',
-        title: 'IDE 통합: Continue.dev, Cline, Cursor 로컬 모드',
-        content: '**두 모델 계열 모두 OpenAI 호환 엔드포인트를 통해 Continue.dev, Cline, Cursor 로컬 모델 모드와 함께 사용할 수 있습니다.** Qwen3.8-27B는 Ollama로 로컬에서 실행하며, DeepSeek V4는 보통 DeepSeek 호스팅 API 또는 Ollama 클라우드 태그로 이용합니다.',
+        title: 'IDE 통합: 로컬 모델과 함께 쓰는 Cline과 Aider',
+        content: '**두 모델 계열 모두 Ollama 또는 OpenAI 호환 엔드포인트를 통해 Cline, Aider와 함께 사용할 수 있습니다.** Qwen3.8-27B는 Ollama로 로컬에서 실행하며, DeepSeek V4는 보통 DeepSeek 호스팅 API 또는 Ollama 클라우드 태그로 이용합니다. Continue.dev는 개발이 중단되었습니다(마지막 버전 2.0.0, 2026년 6월). Cline은 Replit에 인수되었으며 Apache-2.0 코드는 계속 제공됩니다. Cursor는 Grok Build로 이름이 바뀌었으니, 로컬 모델을 쓰기 전에 현재 문서를 확인하세요.',
         numberedItems: [
           {
             title: 'Ollama를 설치하고 모델을 받습니다: ollama pull qwen3.8:27b',
             whyItMatters: 'Ollama가 GPU 추론을 처리하고 11434 포트에 API를 제공합니다.',
           },
           {
-            title: 'Continue.dev config.json에서 provider를 "ollama", model을 "qwen3.8:27b"로 설정합니다',
-            whyItMatters: '클라우드 API 대신 로컬 Ollama 인스턴스를 사용하도록 지정합니다.',
+            title: 'Aider의 경우: OLLAMA_API_BASE를 http://127.0.0.1:11434로 설정하고 aider --model ollama_chat/qwen3.8:27b로 실행합니다',
+            whyItMatters: '이렇게 하면 Aider가 코드를 로컬 Ollama 인스턴스로 보냅니다. Ollama의 컨텍스트 창은 기본값보다 크게 설정하세요.',
           },
           {
             title: 'Cline에서는 baseUrl을 http://localhost:11434/v1, apiKey를 "ollama"로 설정합니다',
@@ -1850,11 +1631,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'see-also',
         title: '관련 가이드',
         items: [
-          'Qwen 프로덕션 배포 가이드: /ko/power-local-llm/qwen-local-deployment-complete-guide',
-          'Continue.dev vs Cline vs Aider 비교: /ko/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'GitHub Copilot을 로컬 LLM으로 교체: /ko/power-local-llm/replace-github-copilot-with-local-llm',
-          '2026 최고 로컬 코딩 모델: /ko/power-local-llm/best-local-coding-models-2026',
-          '2026년 최고의 로컬 추론 모델 — 추론용 Distill(코딩 아님) 가이드: /ko/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Continue.dev vs Cline vs Aider 비교 (Continue.dev는 개발 중단)](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[GitHub Copilot을 로컬 LLM으로 교체](/ko/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[2026 최고 로컬 코딩 모델](/ko/power-local-llm/best-local-coding-models-2026)',
+          '[2026년 최고의 로컬 추론 모델 — 추론용 Distill(코딩 아님) 가이드](/ko/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[2026년 최고의 로컬 LLM IDE 플러그인 5선](/ko/power-local-llm/best-local-llm-ide-plugins-2026) -- 로컬 코딩 모델을 연결하는 VS Code 및 JetBrains 플러그인',
           '[Qwen 로컬 배포 완전 가이드 2026: 프로덕션 서버 구축](/ko/power-local-llm/qwen-local-deployment-complete-guide) -- Qwen 코딩 모델을 영구 로컬 서버로 배포하기',
         ],
@@ -1885,9 +1665,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3, R1, Qwen2.5-Coder는 아직 현행 모델입니까?',
-            a: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1과 Qwen3.8입니다. 35B-A3B MoE 크기는 Hugging Face의 Qwen 목록에서 Qwen3.8 후속 모델을 찾지 못해 Qwen3.6-35B-A3B를 표시했습니다.',
+            a: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 35B-A3B MoE 크기에서 이 비교는 Qwen3.6-35B-A3B를 표시합니다.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다. Ollama에는 37 GB로 올라 있어 24 GB 그래픽카드 한 장에는 들어가지 않습니다." },
         ],
       },
       updateLog: {
@@ -1897,8 +1677,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026-05-26: 최초 게시. 속도 수치는 참고용 추정치입니다.',
           '2026-07-01: HumanEval 순위 정정 — Qwen2.5-Coder 32B가 약 88.4%로 DeepSeek-Coder-V2-Lite의 약 83.5%를 앞섭니다. DeepSeek-Coder를 준우승(repo-level / fill-in-the-middle 우세)으로 명확화. CodeLlama와 Llama 3를 구형 기준점으로 추가.',
           '2026-10-19: 이전 세대 안내 추가(DeepSeek-V4와 Qwen3.6은 더 최신이며 다시 테스트하지 않음); DeepSeek-V3를 236B에서 671B 파라미터로 정정(활성 37B, Ollama의 deepseek-v3는 404 GB); 오래된 V3 API 가격을 현재 DeepSeek API 가격으로 교체; V3/R1 API 결과를 이전 세대로 표시; V3가 아직 현행인지 묻는 FAQ 추가. 출처 없는 HumanEval/LiveCodeBench/SWE-bench 표를 Qwen2.5-Coder 기술 보고서와 DeepSeek-R1 모델 카드로 추적 가능한 수치로 교체했습니다(SWE-bench 열 삭제). HumanEval 핵심 수치를 92.7% 대 81.1%로 정정했습니다(이전의 88.4% 대 83.5%는 출처를 추적할 수 없었습니다). 출처 없는 RTX 4090 가격과 단종 주장을 삭제했고, 전기료와 상각 수치는 설명용으로 표시했습니다.',
-          '2026-10-20: 현행 세대 기준으로 재구성했습니다. 이전 세대 판정을 Hugging Face 모델 카드의 Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6, DeepSeek V4(Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash, V4.1-Flash-1017) 벤더 공개 수치로 교체하고, Hugging Face 가중치 크기와 Ollama 태그 크기를 추가했습니다(모두 2026-10-20 확인). 측정하지 않은 속도 표와 언어별 편집 판정을 삭제했고, Qwen2.5-Coder / DeepSeek-V3 비교는 기록 섹션으로 옮겼으며, 가격 기반 API FAQ를 가격 없는 내용으로 바꾸고, 제휴 GPU 링크를 RTX 4090 24 GB 검색으로 변경했습니다.',
-          '2026-10-20: 현행 세대 기준으로 재구성했습니다. 이전 세대 판정을 Hugging Face 모델 카드의 Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6, DeepSeek V4(Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash, V4.1-Flash-1017) 벤더 공개 수치로 교체하고, Hugging Face 가중치 크기와 Ollama 태그 크기를 추가했습니다(모두 2026-10-20 확인). 측정하지 않은 속도 표와 언어별 편집 판정을 삭제했고, Qwen2.5-Coder / DeepSeek-V3 비교는 기록 섹션으로 옮겼으며, 가격 기반 API FAQ를 가격 없는 내용으로 바꾸고, 제휴 GPU 링크를 RTX 4090 24 GB 검색으로 변경했습니다.',
           '2026-10-20: 현행 세대 기준으로 재구성했습니다. 이전 세대 판정을 Hugging Face 모델 카드의 Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6, DeepSeek V4(Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash, V4.1-Flash-1017) 벤더 공개 수치로 교체하고, Hugging Face 가중치 크기와 Ollama 태그 크기를 추가했습니다(모두 2026-10-20 확인). 측정하지 않은 속도 표와 언어별 편집 판정을 삭제했고, Qwen2.5-Coder / DeepSeek-V3 비교는 기록 섹션으로 옮겼으며, 가격 기반 API FAQ를 가격 없는 내용으로 바꾸고, 제휴 GPU 링크를 RTX 4090 24 GB 검색으로 변경했습니다.',
           '다음 검토 예정: 2027-04-20',
         ],
@@ -1953,7 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3, R1, Qwen2.5-Coder는 아직 현행 모델입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1과 Qwen3.8입니다. 35B-A3B MoE 크기는 Hugging Face의 Qwen 목록에서 Qwen3.8 후속 모델을 찾지 못해 Qwen3.6-35B-A3B를 표시했습니다.',
+            text: '아닙니다. 이전 세대이며 기록 섹션에만 나옵니다. DeepSeek의 API 이름 deepseek-chat과 deepseek-reasoner(V3/R1 시기)는 2026-07-24에 종료될 예정이었습니다. 현행 오픈 세대는 DeepSeek V4 / V4.1, Qwen3.8, 그리고 2026년 12월 4일부터 Qwen4(Qwen4-35B-A3B)입니다. 35B-A3B MoE 크기에서 이 비교는 Qwen3.6-35B-A3B를 표시합니다.',
           },
         },
       ],
@@ -1972,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Qwen3.6-35B-A3B: Ollama 24 GB(Q4_K_M)',
+          name: 'Qwen3.6-35B-A3B: Ollama 23 GB(Q4_K_M)',
         },
         {
           '@type': 'ListItem',
@@ -2054,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     educationalLevel: 'Advanced',
-    audience: 'Entwickler, die ein lokales Coding-LLM für Continue.dev, Cline oder Cursor Local Mode suchen.',
+    audience: 'Entwickler, die ein lokales Coding-LLM für Cline oder Aider suchen.',
     leadAnswerBlock: '**Kein Hersteller hat einen Coding-Vergleich unter gleichen Bedingungen veröffentlicht; diese Seite stellt deshalb die Werte beider Hersteller nebeneinander und kürt keinen Benchmark-Sieger. Wenn Ihr Code auf Ihrem Rechner bleiben muss, ist Qwen3.8-27B (Apache-2.0) das einzige der hier geprüften aktuellen Modelle (2026-10-20) mit offiziellem Build in Verbrauchergröße: Ollama führt es mit 18 GB (Q4_K_M). Die aktuellen offenen Modelle von DeepSeek (V4-Flash, V4.1-Flash, V4-Pro) stehen unter MIT-Lizenz, ihre Gewichte umfassen auf Hugging Face jedoch etwa 160 bis 893 GB und sind damit Server-Klasse; die offiziellen DeepSeek-V4-Einträge bei Ollama sind reine Cloud-Einträge (geprüft am 2026-10-20). Werbung: Affiliate-Links zu Hardware und Cloud-Diensten auf dieser Seite können Provision generieren.**',
     quickAnswerTop: {
       de: {
@@ -2101,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deepseek-v4-update',
         title: 'Aktuelle Generation: Modelle, Hardware und veröffentlichte Benchmarks',
         content: [
-          '**Qwen3.8-27B ist das einzige der hier geprüften aktuellen Modelle in Verbrauchergröße; jeder DeepSeek-V4-Build ist Server-Klasse.** Qwen3.8-27B: 27B dicht (28B mit Vision), Apache-2.0, 55,6 GB BF16 auf Hugging Face, 18 GB in Ollama (Q4_K_M, 256K Kontextfenster). Qwen3.6-35B-A3B (35B MoE, 3B aktiv, Apache-2.0): 71,9 GB BF16, in Ollama 24 GB (Q4_K_M) – auf einer 24-GB-Karte ohne Reserve. DeepSeek: V4-Flash (Preview) 284B MoE mit 13B aktiv, 159,6 GB; V4-Flash-0731 166,9 GB; V4.1-Flash 510,3 GB; V4-Pro-0813 892,7 GB – alle MIT-Lizenz. Größen sind die Summe der safetensors-Dateien auf Hugging Face bzw. die Ollama-Tag-Größen (geprüft am 2026-10-20). Qwen3.8-Flash-Next (125B MoE, 6B aktiv, Lizenz qwen-community-1.0, 360,0 GB) ist ebenfalls Server-Klasse; ein kleineres Qwen3.8-MoE haben wir nicht gefunden.',
+          '**Qwen3.8-27B ist das einzige der hier geprüften aktuellen Modelle in Verbrauchergröße; jeder DeepSeek-V4-Build ist Server-Klasse.** Qwen3.8-27B: 27B dicht (28B mit Vision), Apache-2.0, 55,6 GB BF16 auf Hugging Face, 18 GB in Ollama (Q4_K_M, 256K Kontextfenster). Qwen3.6-35B-A3B (35B MoE, 3B aktiv, Apache-2.0): 71,9 GB BF16, in Ollama 23 GB (Q4_K_M) – auf einer 24-GB-Karte sehr knapp. DeepSeek: V4-Flash (Preview) 284B MoE mit 13B aktiv, 159,6 GB; V4-Flash-0731 166,9 GB; V4.1-Flash 510,3 GB; V4-Pro-0813 892,7 GB – alle MIT-Lizenz. Größen sind die Summe der safetensors-Dateien auf Hugging Face bzw. die Ollama-Tag-Größen (geprüft am 2026-10-20). Qwen3.8-Flash-Next (125B MoE, 6B aktiv, Lizenz qwen-community-1.0, 360,0 GB) ist ebenfalls Server-Klasse; ein kleineres Qwen3.8-MoE haben wir nicht gefunden. Das neuere Qwen4-35B-A3B vom 4. Dezember 2026 ist nicht Teil dieses Vergleichs. Inzwischen hat DeepSeek V4.1-Flash-1214 veröffentlicht, das die API unter dem Namen deepseek-flash bereitstellt; die Tabellen hier enthalten dafür keine Werte.',
           '**Hardware-Rechnung:** Die Gewichtsgröße geteilt durch 24 GB ergibt grob die Zahl der nötigen 24-GB-Karten: 0,75 für Qwen3.8-27B (Q4_K_M), 6,7 für DeepSeek-V4-Flash, 7,0 für V4-Flash-0731, 21,3 für V4.1-Flash und 37,2 für V4-Pro-0813 – nur Gewichte, ohne KV-Cache und Laufzeit, der reale Bedarf ist höher. Eine 16-GB-Karte fasst den 18-GB-Build nicht im VRAM. Geschwindigkeit und maximalen Kontext haben wir nicht gemessen und nennen keine tok/s-Werte. Die offiziellen Ollama-Einträge deepseek-v4-pro und deepseek-v4.1-flash führen nur Cloud-Tags.',
           '**Jeder Wert in der Tabelle stammt vom in der Zeile genannten Hersteller; die Benchmarks unterscheiden sich in Version, Harness, Reasoning-Aufwand und Sampling und sind daher nicht direkt vergleichbar.** „–“ bedeutet: nicht auf der eigenen Karte des Modells aufgeführt. PromptQuorum hat keinen davon ausgeführt.',
         ],
@@ -2186,15 +1964,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Quellen (Hugging-Face-Model-Cards, geprüft am 2026-10-20): [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next), [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash), [V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017), [V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813), [V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731), [V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash), [V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro). Die Setups unterscheiden sich. Qwen3.8-27B: Terminal-Bench 2.1 mit dem Terminus-Harness, SWE-bench Pro auf einem bereinigten Aufgabensatz mit dem Claude-Code-Harness. Qwen3.6: Terminal-Bench 2.0 mit 3 Stunden Zeitlimit und Mittel aus 5 Läufen. DeepSeek V4.1-Flash und V4-Pro-0813: maximaler Reasoning-Aufwand (DeepSWE bei V4.1-Flash mit dem mini-SWE-Harness; V4-Pro-0813 mit DeepSeek Harness im Minimalmodus); die Zeile V4.1-Flash-1017 ist Terminal-Bench 4.0 mit dem Claude-Code-Harness; die Preview-Zeilen nutzen den maximalen Reasoning-Modus und nennen die LiveCodeBench-Version nicht. Terminal-Bench 2.0, 2.1 und 4.0 sind verschiedene Versionen mit unterschiedlicher Punkteskala, und SWE-bench Verified und Pro sind unterschiedliche Aufgabensätze. Die Karten von V4.1 und V4-0813 führen weder LiveCodeBench noch SWE-bench auf.',
       },
+      previousGeneration: {
+        id: 'previous-generation',
+        title: 'Vorgängergeneration: Qwen2.5-Coder vs DeepSeek-Coder-V2 (Historie)',
+        content: 'Frühere Fassungen dieser Seite verglichen Qwen2.5-Coder 32B mit DeepSeek-Coder-V2, DeepSeek-V3 und DeepSeek-R1-Distill-Qwen-32B. Diese Modelle sind die Vorgängergeneration; die Werte stehen hier nur als Historie. HumanEval misst die Erzeugung einzelner Python-Funktionen und ist ein deutlich leichterer Benchmark als die in der Tabelle oben, die Zahlen dürfen daher nicht mit jenen verglichen werden.',
+        columns: ['Modell', 'HumanEval', 'LiveCodeBench', 'Quelle'],
+        rows: [
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92,7 %', '2': '31,4 %', '3': 'Technischer Bericht von Qwen' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88,4 %', '2': '18,2 %', '3': 'Technischer Bericht von Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85,4 %', '2': '27,9 %', '3': 'Technischer Bericht von Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81,1 %', '2': '16,3 %', '3': 'Technischer Bericht von Qwen' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': 'k. A.', '2': '57,2 %*', '3': 'DeepSeek-Model-Card' },
+        ],
+        note: 'Quellen: der [technische Bericht zu Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 laut Veröffentlichung von Qwen) und die [Model Card von DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57,2 nach anderem Evaluationsprotokoll, der Wert mit Stern ist deshalb nicht mit den anderen Zeilen vergleichbar). PromptQuorum hat diese Benchmarks nicht ausgeführt. Der Qwen-Bericht nennt keinen Wert für DeepSeek-V3.',
+      },
       internalLinks: {
         id: 'see-also',
         title: 'Verwandte Anleitungen',
         items: [
-          'Qwen-Produktions-Deployment-Leitfaden: /de/power-local-llm/qwen-local-deployment-complete-guide',
-          'Continue.dev vs. Cline vs. Aider Vergleich: /de/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'GitHub Copilot durch lokales LLM ersetzen: /de/power-local-llm/replace-github-copilot-with-local-llm',
-          'Beste lokale Coding-Modelle 2026: /de/power-local-llm/best-local-coding-models-2026',
-          'Bestes lokales Reasoning-Modell 2026 — für Reasoning-Distills (nicht Coding): /de/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Continue.dev vs. Cline vs. Aider Vergleich (Continue.dev ist eingestellt)](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[GitHub Copilot durch lokales LLM ersetzen](/de/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[Beste lokale Coding-Modelle 2026](/de/power-local-llm/best-local-coding-models-2026)',
+          '[Bestes lokales Reasoning-Modell 2026 — für Reasoning-Distills (nicht Coding)](/de/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[Beste IDE-Plugins für lokale LLMs 2026 (VS Code & JetBrains)](/de/power-local-llm/best-local-llm-ide-plugins-2026) -- VS Code- und JetBrains-Plugins für lokale Coding-Modelle',
           '[Qwen Lokales Deployment: Vollständiger Produktionsleitfaden 2026](/de/power-local-llm/qwen-local-deployment-complete-guide) -- Qwen-Coding-Modell als persistenten lokalen Server deployen',
         ],
@@ -2225,9 +2016,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind DeepSeek-V3, R1 und Qwen2.5-Coder noch aktuell?',
-            a: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1 und Qwen3.8; für die Größe 35B-A3B (MoE) fanden wir in Qwens Hugging-Face-Liste keinen Qwen3.8-Nachfolger, daher steht Qwen3.6-35B-A3B in der Tabelle.',
+            a: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1, Qwen3.8 und seit dem 4. Dezember 2026 Qwen4 (Qwen4-35B-A3B). Für die Größe 35B-A3B (MoE) zeigt dieser Vergleich Qwen3.6-35B-A3B.',
           },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet. Ollama führt es mit 37 GB, mehr als in eine 24-GB-Karte passt." },
         ],
       },
     },
@@ -2280,7 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Sind DeepSeek-V3, R1 und Qwen2.5-Coder noch aktuell?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1 und Qwen3.8; für die Größe 35B-A3B (MoE) fanden wir in Qwens Hugging-Face-Liste keinen Qwen3.8-Nachfolger, daher steht Qwen3.6-35B-A3B in der Tabelle.',
+            text: 'Nein. Sie sind die Vorgängergeneration; die älteren HumanEval- und LiveCodeBench-Werte (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) sind nur noch Historie und mit den Werten oben nicht vergleichbar. Die API-Namen deepseek-chat und deepseek-reasoner (V3/R1-Ära) waren zur Abschaltung am 2026-07-24 vorgesehen. Aktuelle offene Generationen sind DeepSeek V4 / V4.1, Qwen3.8 und seit dem 4. Dezember 2026 Qwen4 (Qwen4-35B-A3B). Für die Größe 35B-A3B (MoE) zeigt dieser Vergleich Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -2288,7 +2079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     howToSchema: {
       '@context': 'https://schema.org',
       '@type': 'HowTo',
-      name: 'Qwen3.8 oder DeepSeek V4 in Continue.dev, Cline oder Cursor Local Mode einrichten',
+      name: 'Qwen3.8 oder DeepSeek V4 mit Cline oder Aider einrichten',
       step: [
         {
           '@type': 'HowToStep',
@@ -2298,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'HowToStep',
           position: 2,
-          name: 'In der Continue.dev config.json den Provider auf "ollama" und das Modell auf "qwen3.8:27b" setzen',
+          name: 'Für Aider: OLLAMA_API_BASE auf http://127.0.0.1:11434 setzen und mit aider --model ollama_chat/qwen3.8:27b starten',
         },
         {
           '@type': 'HowToStep',
@@ -2366,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     educationalLevel: 'Advanced',
-    audience: 'Développeurs choisissant un LLM de coding local pour Continue.dev, Cline ou Cursor en mode local.',
+    audience: 'Développeurs choisissant un LLM de coding local pour Cline ou Aider.',
     leadAnswerBlock: '**Aucun éditeur n\'a publié de comparaison de coding à conditions identiques ; cette page place donc les chiffres de chacun côte à côte et ne désigne pas de vainqueur. Si votre code doit rester sur votre machine, Qwen3.8-27B (Apache-2.0) est le seul des modèles actuels vérifiés ici (2026-10-20) disposant d\'un build officiel de taille grand public : Ollama le liste à 18 GB (Q4_K_M). Les modèles ouverts actuels de DeepSeek (V4-Flash, V4.1-Flash, V4-Pro) sont sous licence MIT, mais leurs poids pèsent environ 160 à 893 GB sur Hugging Face, soit la classe serveur, et les entrées officielles DeepSeek V4 d\'Ollama sont réservées au cloud (vérifié le 2026-10-20).**',
     quickAnswerTop: {
       fr: {
@@ -2413,7 +2204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deepseek-v4-update',
         title: 'Génération actuelle : modèles, matériel et benchmarks publiés',
         content: [
-          '**Qwen3.8-27B est le seul des modèles actuels vérifiés ici de taille grand public ; tous les builds DeepSeek V4 sont de classe serveur.** Qwen3.8-27B : 27B dense (28B avec vision), Apache-2.0, 55.6 GB en BF16 sur Hugging Face, 18 GB dans Ollama (Q4_K_M, fenêtre de contexte de 256K). Qwen3.6-35B-A3B (35B MoE, 3B actifs, Apache-2.0) : 71.9 GB en BF16, 24 GB dans Ollama (Q4_K_M), sans marge sur une carte de 24 GB. DeepSeek : V4-Flash (Preview) 284B MoE dont 13B actifs, 159.6 GB ; V4-Flash-0731 166.9 GB ; V4.1-Flash 510.3 GB ; V4-Pro-0813 892.7 GB, tous sous licence MIT. Les tailles sont la somme des fichiers safetensors sur Hugging Face ou les tailles des tags Ollama (vérifié le 2026-10-20). Qwen3.8-Flash-Next (125B MoE, 6B actifs, licence qwen-community-1.0, 360.0 GB) relève aussi de la classe serveur ; nous n\'avons pas trouvé de Qwen3.8 MoE plus petit.',
+          '**Qwen3.8-27B est le seul des modèles actuels vérifiés ici de taille grand public ; tous les builds DeepSeek V4 sont de classe serveur.** Qwen3.8-27B : 27B dense (28B avec vision), Apache-2.0, 55.6 GB en BF16 sur Hugging Face, 18 GB dans Ollama (Q4_K_M, fenêtre de contexte de 256K). Qwen3.6-35B-A3B (35B MoE, 3B actifs, Apache-2.0) : 71.9 GB en BF16, 23 GB dans Ollama (Q4_K_M), très juste sur une carte de 24 GB. DeepSeek : V4-Flash (Preview) 284B MoE dont 13B actifs, 159.6 GB ; V4-Flash-0731 166.9 GB ; V4.1-Flash 510.3 GB ; V4-Pro-0813 892.7 GB, tous sous licence MIT. Les tailles sont la somme des fichiers safetensors sur Hugging Face ou les tailles des tags Ollama (vérifié le 2026-10-20). Qwen3.8-Flash-Next (125B MoE, 6B actifs, licence qwen-community-1.0, 360.0 GB) relève aussi de la classe serveur ; nous n\'avons pas trouvé de Qwen3.8 MoE plus petit. Le plus récent Qwen4-35B-A3B, du 4 décembre 2026, ne fait pas partie de cette comparaison. DeepSeek a depuis publié V4.1-Flash-1214, que son API propose sous le nom deepseek-flash ; les tableaux de cette page n’en donnent aucun résultat.',
           '**Calcul matériel :** la taille des poids divisée par 24 GB donne le nombre approximatif de cartes de 24 GB nécessaires : 0.75 pour Qwen3.8-27B (Q4_K_M), 6.7 pour DeepSeek-V4-Flash, 7.0 pour V4-Flash-0731, 21.3 pour V4.1-Flash et 37.2 pour V4-Pro-0813 – poids seuls, hors cache KV et exécution, donc le besoin réel est supérieur. Une carte de 16 GB ne peut pas contenir le build de 18 GB en VRAM. Nous n\'avons mesuré ni la vitesse ni le contexte maximal et ne publions aucune valeur en tok/s. Les entrées officielles Ollama deepseek-v4-pro et deepseek-v4.1-flash ne listent que des tags cloud.',
           '**Chaque valeur du tableau est celle publiée par l\'éditeur indiqué sur la ligne ; les benchmarks diffèrent par la version, le harness, l\'effort de raisonnement et l\'échantillonnage, et ne sont donc pas directement comparables.** « – » signifie que le benchmark ne figure pas sur la fiche propre du modèle. PromptQuorum n\'en a exécuté aucun.',
         ],
@@ -2498,15 +2289,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'Sources (fiches de modèle Hugging Face, vérifiées le 2026-10-20) : [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next), [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash), [V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017), [V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813), [V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731), [V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash), [V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro). Les configurations diffèrent. Qwen3.8-27B : Terminal-Bench 2.1 avec le harness Terminus et SWE-bench Pro sur un jeu de tâches affiné avec le harness Claude Code. Qwen3.6 : Terminal-Bench 2.0 avec 3 heures de délai et moyenne de 5 exécutions. DeepSeek V4.1-Flash et V4-Pro-0813 : effort de raisonnement maximal (DeepSWE de V4.1-Flash avec le harness mini-SWE ; V4-Pro-0813 avec DeepSeek Harness en mode minimal) ; la ligne V4.1-Flash-1017 correspond à Terminal-Bench 4.0 avec le harness Claude Code ; les lignes Preview utilisent le mode de raisonnement maximal et n\'indiquent pas la version de LiveCodeBench. Terminal-Bench 2.0, 2.1 et 4.0 sont des versions distinctes aux échelles de score différentes, et SWE-bench Verified et Pro sont des jeux de tâches différents. Les fiches V4.1 et V4-0813 ne listent ni LiveCodeBench ni SWE-bench.',
       },
+      previousGeneration: {
+        id: 'previous-generation',
+        title: 'Génération précédente : Qwen2.5-Coder vs DeepSeek-Coder-V2 (historique)',
+        content: 'Les versions antérieures de cette page comparaient Qwen2.5-Coder 32B à DeepSeek-Coder-V2, DeepSeek-V3 et DeepSeek-R1-Distill-Qwen-32B. Ces modèles forment la génération précédente ; les chiffres ne sont conservés ici qu’à titre historique. HumanEval mesure la génération de fonctions Python isolées et est un benchmark bien plus facile que ceux du tableau ci-dessus ; ces chiffres ne doivent donc pas leur être comparés.',
+        columns: ['Modèle', 'HumanEval', 'LiveCodeBench', 'Source'],
+        rows: [
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92,7 %', '2': '31,4 %', '3': 'Rapport technique Qwen' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88,4 %', '2': '18,2 %', '3': 'Rapport technique Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85,4 %', '2': '27,9 %', '3': 'Rapport technique Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81,1 %', '2': '16,3 %', '3': 'Rapport technique Qwen' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': 'n. d.', '2': '57,2 %*', '3': 'Fiche du modèle DeepSeek' },
+        ],
+        note: 'Sources : le [rapport technique Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 tel que publié par Qwen) et la [fiche du modèle DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57,2 selon un autre protocole d’évaluation : la valeur marquée d’un astérisque n’est donc pas comparable aux autres lignes). PromptQuorum n’a pas exécuté ces benchmarks. Le rapport de Qwen ne donne aucun chiffre pour DeepSeek-V3.',
+      },
       internalLinks: {
         id: 'see-also',
         title: 'Guides associés',
         items: [
-          'Guide de déploiement Qwen en production : /fr/power-local-llm/qwen-local-deployment-complete-guide',
-          'Comparatif Continue.dev vs Cline vs Aider : /fr/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'Remplacer GitHub Copilot par un LLM local : /fr/power-local-llm/replace-github-copilot-with-local-llm',
-          'Meilleurs modèles de coding local 2026 : /fr/power-local-llm/best-local-coding-models-2026',
-          'Meilleur modèle de raisonnement local 2026 — pour les distills de raisonnement (pas de code) : /fr/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Comparatif Continue.dev vs Cline vs Aider (Continue.dev est abandonné)](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[Meilleurs modèles de coding local 2026](/fr/power-local-llm/best-local-coding-models-2026)',
+          '[Meilleur modèle de raisonnement local 2026 — pour les distills de raisonnement (pas de code)](/fr/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[Meilleurs plugins IDE pour LLMs locaux 2026 (VS Code & JetBrains)](/fr/power-local-llm/best-local-llm-ide-plugins-2026) -- plugins VS Code et JetBrains pour modèles de coding locaux',
           '[Déploiement Local de Qwen : Guide Complet de Production 2026](/fr/power-local-llm/qwen-local-deployment-complete-guide) -- déployer le modèle de coding Qwen comme serveur local persistant',
         ],
@@ -2537,9 +2341,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3, R1 et Qwen2.5-Coder sont-ils encore d\'actualité ?',
-            a: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1 et Qwen3.8 ; pour la taille MoE 35B-A3B, nous n\'avons trouvé aucun successeur Qwen3.8 dans la liste Hugging Face de Qwen, d\'où la présence de Qwen3.6-35B-A3B.',
+            a: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1, Qwen3.8 et, depuis le 4 décembre 2026, Qwen4 (Qwen4-35B-A3B). Pour la taille MoE 35B-A3B, cette comparaison montre Qwen3.6-35B-A3B.',
           },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé. Ollama l’affiche à 37 GB, plus que ne peut contenir une carte de 24 GB." },
         ],
       },
     },
@@ -2592,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3, R1 et Qwen2.5-Coder sont-ils encore d\'actualité ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1 et Qwen3.8 ; pour la taille MoE 35B-A3B, nous n\'avons trouvé aucun successeur Qwen3.8 dans la liste Hugging Face de Qwen, d\'où la présence de Qwen3.6-35B-A3B.',
+            text: 'Non. Ils constituent la génération précédente ; leurs anciens chiffres HumanEval et LiveCodeBench (Qwen2.5-Coder 32B, DeepSeek-Coder-V2, DeepSeek-R1-Distill-Qwen-32B) ne subsistent qu\'à titre d\'historique et ne sont pas comparables aux valeurs ci-dessus. Les noms d\'API deepseek-chat et deepseek-reasoner (ère V3/R1) devaient être arrêtés le 2026-07-24. Les générations ouvertes actuelles sont DeepSeek V4 / V4.1, Qwen3.8 et, depuis le 4 décembre 2026, Qwen4 (Qwen4-35B-A3B). Pour la taille MoE 35B-A3B, cette comparaison montre Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -2600,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     howToSchema: {
       '@context': 'https://schema.org',
       '@type': 'HowTo',
-      name: 'Configurer Qwen3.8 ou DeepSeek V4 dans Continue.dev, Cline ou Cursor Local Mode',
+      name: 'Configurer Qwen3.8 ou DeepSeek V4 avec Cline ou Aider',
       step: [
         {
           '@type': 'HowToStep',
@@ -2610,7 +2414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'HowToStep',
           position: 2,
-          name: 'Dans le config.json de Continue.dev, définir le provider sur "ollama" et le modèle sur "qwen3.8:27b"',
+          name: 'Pour Aider : définir OLLAMA_API_BASE sur http://127.0.0.1:11434 et le lancer avec aider --model ollama_chat/qwen3.8:27b',
         },
         {
           '@type': 'HowToStep',
@@ -2678,7 +2482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     educationalLevel: 'Advanced',
-    audience: 'Continue.dev、Cline、Cursor Local ModeでローカルLLMを使用する開発者。',
+    audience: 'ClineやAiderでローカルLLMを使用する開発者。',
     leadAnswerBlock: '**両社とも同一条件のコーディング比較を公表していないため、このページは各社が自ら公表した数値を並べるだけで、ベンチマークの勝者は決めません。コードを手元のマシンから出せない場合、確認した範囲（2026-10-20）では、この2社の現行モデルで一般消費者向けサイズの公式ビルドがあるのはQwen3.8-27B（Apache-2.0）のみで、Ollamaでは18GB（Q4_K_M）と表示されています。DeepSeekの現行オープンウェイトモデル（V4-Flash、V4.1-Flash、V4-Pro）はMITライセンスですが、Hugging Face上の重みは約160〜893GBでサーバー級であり、OllamaのDeepSeek V4公式エントリはクラウド専用です（2026-10-20確認）。**',
     quickAnswerTop: {
       ja: {
@@ -2725,7 +2529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'deepseek-v4-update',
         title: '現行世代：モデル、ハードウェア、公表ベンチマーク',
         content: [
-          '**確認した範囲では、一般消費者向けサイズの現行モデルはQwen3.8-27Bのみで、DeepSeek V4はどのビルドもサーバー級です。** Qwen3.8-27B：27B dense（ビジョン込みで28B）、Apache-2.0、Hugging FaceでBF16 55.6GB、Ollamaで18GB（Q4_K_M、コンテキストウィンドウ256K）。Qwen3.6-35B-A3B（35B MoE、アクティブ3B、Apache-2.0）：BF16 71.9GB、OllamaでQ4_K_M 24GBで、24GBカードでは余裕がありません。DeepSeek：V4-Flash（Preview）は284B MoE（アクティブ13B）で159.6GB、V4-Flash-0731は166.9GB、V4.1-Flashは510.3GB、V4-Pro-0813は892.7GBで、すべてMITライセンスです。サイズはHugging FaceのsafetensorsファイルまたはOllamaタグの合計です（2026-10-20確認）。Qwen3.8-Flash-Next（125B MoE、アクティブ6B、ライセンスqwen-community-1.0、360.0GB）もサーバー級です。より小さなQwen3.8 MoEは見つかりませんでした。',
+          '**確認した範囲では、一般消費者向けサイズの現行モデルはQwen3.8-27Bのみで、DeepSeek V4はどのビルドもサーバー級です。** Qwen3.8-27B：27B dense（ビジョン込みで28B）、Apache-2.0、Hugging FaceでBF16 55.6GB、Ollamaで18GB（Q4_K_M、コンテキストウィンドウ256K）。Qwen3.6-35B-A3B（35B MoE、アクティブ3B、Apache-2.0）：BF16 71.9GB、OllamaでQ4_K_M 23GBで、24GBカードでは余裕がほとんどありません。DeepSeek：V4-Flash（Preview）は284B MoE（アクティブ13B）で159.6GB、V4-Flash-0731は166.9GB、V4.1-Flashは510.3GB、V4-Pro-0813は892.7GBで、すべてMITライセンスです。サイズはHugging FaceのsafetensorsファイルまたはOllamaタグの合計です（2026-10-20確認）。Qwen3.8-Flash-Next（125B MoE、アクティブ6B、ライセンスqwen-community-1.0、360.0GB）もサーバー級です。より小さなQwen3.8 MoEは見つかりませんでした。2026年12月4日公開の新しいQwen4-35B-A3Bは、この比較には含まれていません。その後DeepSeekはV4.1-Flash-1214を公開しており、APIではdeepseek-flashという名前で提供されています。このページの表にはその結果は含まれていません。',
           '**ハードウェアの計算：** 重みサイズを24GBで割ると必要な24GBカードのおおよその枚数になります。Qwen3.8-27B（Q4_K_M）は0.75、DeepSeek-V4-Flashは6.7、V4-Flash-0731は7.0、V4.1-Flashは21.3、V4-Pro-0813は37.2です。重みのみの計算でKVキャッシュとランタイムを含まないため、実際の必要量はこれより大きくなります。16GBカードでは18GBビルドをVRAMに載せられません。速度や最大コンテキストは測定しておらず、tok/sの数値は掲載しません。Ollamaの公式エントリdeepseek-v4-proとdeepseek-v4.1-flashはクラウドタグのみです。',
           '**表の数値はすべて行に示した各社の公表値です。ベンチマークはバージョン、ハーネス、推論強度、サンプリングが異なるため、直接比較できません。**「–」はそのモデル自身のカードに掲載がないことを示します。PromptQuorumはいずれも実行していません。',
         ],
@@ -2810,15 +2614,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '出典（Hugging Faceモデルカード、2026-10-20確認）：[Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next), [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash), [V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017), [V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813), [V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731), [V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash), [V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)。設定は異なります。Qwen3.8-27BはTerminusハーネスのTerminal-Bench 2.1と、精査済みタスクセットにClaude CodeハーネスをかけたSWE-bench Proです。Qwen3.6は3時間の制限と5回平均のTerminal-Bench 2.0です。DeepSeek V4.1-FlashとV4-Pro-0813は最大推論強度です（V4.1-FlashのDeepSWEはmini-SWEハーネス、V4-Pro-0813はDeepSeek Harnessの最小モード）。V4.1-Flash-1017の行はClaude CodeハーネスのTerminal-Bench 4.0で、Previewの行は最大推論モードかつLiveCodeBenchのバージョン非記載です。Terminal-Bench 2.0、2.1、4.0はスコアの尺度が異なる別バージョンで、SWE-bench VerifiedとProは別のタスクセットです。V4.1とV4-0813のカードにはLiveCodeBenchとSWE-benchの掲載がありません。',
       },
+      previousGeneration: {
+        id: 'previous-generation',
+        title: '前世代：Qwen2.5-Coder vs DeepSeek-Coder-V2（履歴）',
+        content: 'このページの以前の版では、Qwen2.5-Coder 32BをDeepSeek-Coder-V2、DeepSeek-V3、DeepSeek-R1-Distill-Qwen-32Bと比較していました。これらは前世代のモデルで、数値は履歴としてのみ掲載しています。HumanEvalは単一のPython関数の生成を測るもので、上の表のベンチマークよりずっと易しいため、両者の数値を比較してはいけません。',
+        columns: ['モデル', 'HumanEval', 'LiveCodeBench', '出典'],
+        rows: [
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92.7%', '2': '31.4%', '3': 'Qwen技術レポート' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88.4%', '2': '18.2%', '3': 'Qwen技術レポート' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85.4%', '2': '27.9%', '3': 'Qwen技術レポート' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81.1%', '2': '16.3%', '3': 'Qwen技術レポート' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': '記載なし', '2': '57.2%*', '3': 'DeepSeekモデルカード' },
+        ],
+        note: '出典：[Qwen2.5-Coder技術レポート](https://arxiv.org/abs/2409.12186)（Qwen公表のpass@1）と、[DeepSeek-R1-Distill-Qwen-32Bのモデルカード](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)（LiveCodeBench 57.2。評価手順が異なるため、アスタリスク付きの値は他の行と比較できません）。PromptQuorumはこれらのベンチマークを実行していません。QwenのレポートにはDeepSeek-V3の数値はありません。',
+      },
       internalLinks: {
         id: 'see-also',
         title: '関連ガイド',
         items: [
-          'Qwenプロダクション・デプロイメントガイド: /ja/power-local-llm/qwen-local-deployment-complete-guide',
-          'Continue.dev vs Cline vs Aider 比較: /ja/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'GitHub CopilotをローカルLLMに置き換える: /ja/power-local-llm/replace-github-copilot-with-local-llm',
-          '最高のローカルコーディングモデル2026: /ja/power-local-llm/best-local-coding-models-2026',
-          'ローカル推論モデル最良2026年版 — 推論Distill（コーディングでない）向け: /ja/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Continue.dev vs Cline vs Aider 比較（Continue.devは開発終了）](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[GitHub CopilotをローカルLLMに置き換える](/ja/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[最高のローカルコーディングモデル2026](/ja/power-local-llm/best-local-coding-models-2026)',
+          '[ローカル推論モデル最良2026年版 — 推論Distill（コーディングでない）向け](/ja/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[ローカルLLM向けIDEプラグインおすすめ2026年版（VS Code・JetBrains）](/ja/power-local-llm/best-local-llm-ide-plugins-2026) -- ローカルコーディングモデルを接続するVS Code・JetBrainsプラグイン',
           '[Qwenローカルデプロイ完全ガイド2026：Docker・APIサーバー・マルチGPU](/ja/power-local-llm/qwen-local-deployment-complete-guide) -- Qwenコーディングモデルを永続的なローカルサーバーとしてデプロイ',
         ],
@@ -2849,9 +2666,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3、R1、Qwen2.5-Coderはまだ現行モデルですか？',
-            a: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1とQwen3.8です。35B-A3Bサイズ（MoE）についてはHugging FaceのQwen一覧にQwen3.8の後継が見つからなかったため、Qwen3.6-35B-A3Bを掲載しています。',
+            a: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。35B-A3Bサイズ（MoE）については、この比較はQwen3.6-35B-A3Bを掲載しています。',
           },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。Ollamaでは37GBと掲載されており、24GBカード1枚には収まりません。" },
         ],
       },
     },
@@ -2904,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3、R1、Qwen2.5-Coderはまだ現行モデルですか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1とQwen3.8です。35B-A3Bサイズ（MoE）についてはHugging FaceのQwen一覧にQwen3.8の後継が見つからなかったため、Qwen3.6-35B-A3Bを掲載しています。',
+            text: 'いいえ。旧世代であり、履歴としてのみ残しています。旧世代のHumanEvalとLiveCodeBenchの数値（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）は上記の数値と比較できません。APIネームdeepseek-chatとdeepseek-reasoner（V3/R1時代）は2026-07-24に終了予定でした。現行のオープン世代はDeepSeek V4 / V4.1、Qwen3.8、そして2026年12月4日からのQwen4（Qwen4-35B-A3B）です。35B-A3Bサイズ（MoE）については、この比較はQwen3.6-35B-A3Bを掲載しています。',
           },
         },
       ],
@@ -2912,7 +2729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     howToSchema: {
       '@context': 'https://schema.org',
       '@type': 'HowTo',
-      name: 'Continue.dev、Cline、Cursor Local ModeでQwen3.8またはDeepSeek V4を設定する',
+      name: 'ClineまたはAiderでQwen3.8やDeepSeek V4を設定する',
       step: [
         {
           '@type': 'HowToStep',
@@ -2922,7 +2739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'HowToStep',
           position: 2,
-          name: 'Continue.devのconfig.jsonでproviderを"ollama"、modelを"qwen3.8:27b"に設定する',
+          name: 'Aiderの場合：OLLAMA_API_BASEをhttp://127.0.0.1:11434に設定し、aider --model ollama_chat/qwen3.8:27bで起動する',
         },
         {
           '@type': 'HowToStep',
@@ -2990,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     ],
     educationalLevel: 'Advanced',
-    audience: '使用Continue.dev、Cline或Cursor本地模式的开发者，寻找最佳本地编程LLM。',
+    audience: '使用Cline或Aider、寻找最佳本地编程LLM的开发者。',
     leadAnswerBlock: '**两家厂商都没有公布条件一致的编程对比，因此本页只把各家自己公布的数据并列展示，不宣布基准测试的胜者。如果代码必须留在本机，在我们核查的范围内（2026-10-20），这一组中唯一提供消费级大小官方构建的现行模型是Qwen3.8-27B（Apache-2.0），Ollama标注为18GB（Q4_K_M）。DeepSeek现行的开放权重模型（V4-Flash、V4.1-Flash、V4-Pro）采用MIT许可证，但在Hugging Face上的权重约为160至893GB，属于服务器级，且Ollama上DeepSeek V4的官方条目仅限云端（2026-10-20核查）。**',
     quickAnswerTop: {
       zh: {
@@ -3037,7 +2854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'benchmarks',
         title: '现行一代：模型、硬件与公布的基准测试',
         content: [
-          '**Qwen3.8-27B是本次核查范围内唯一的消费级大小现行模型；DeepSeek V4的所有构建都属于服务器级。** Qwen3.8-27B：27B稠密（含视觉模块为28B），Apache-2.0，Hugging Face上BF16为55.6GB，Ollama上为18GB（Q4_K_M，上下文窗口256K）。Qwen3.6-35B-A3B（35B MoE，激活3B，Apache-2.0）：BF16为71.9GB，Ollama Q4_K_M为24GB，在24GB显卡上没有余量。DeepSeek：V4-Flash（Preview）为284B MoE、激活13B，159.6GB；V4-Flash-0731为166.9GB；V4.1-Flash为510.3GB；V4-Pro-0813为892.7GB，均为MIT许可证。大小为Hugging Face上safetensors文件之和或Ollama标签大小（2026-10-20核查）。Qwen3.8-Flash-Next（125B MoE，激活6B，许可证qwen-community-1.0，360.0GB）同样属于服务器级；我们没有找到更小的Qwen3.8 MoE。',
+          '**Qwen3.8-27B是本次核查范围内唯一的消费级大小现行模型；DeepSeek V4的所有构建都属于服务器级。** Qwen3.8-27B：27B稠密（含视觉模块为28B），Apache-2.0，Hugging Face上BF16为55.6GB，Ollama上为18GB（Q4_K_M，上下文窗口256K）。Qwen3.6-35B-A3B（35B MoE，激活3B，Apache-2.0）：BF16为71.9GB，Ollama Q4_K_M为23GB，在24GB显卡上余量很小。DeepSeek：V4-Flash（Preview）为284B MoE、激活13B，159.6GB；V4-Flash-0731为166.9GB；V4.1-Flash为510.3GB；V4-Pro-0813为892.7GB，均为MIT许可证。大小为Hugging Face上safetensors文件之和或Ollama标签大小（2026-10-20核查）。Qwen3.8-Flash-Next（125B MoE，激活6B，许可证qwen-community-1.0，360.0GB）同样属于服务器级；我们没有找到更小的Qwen3.8 MoE。2026年12月4日发布的更新型号Qwen4-35B-A3B不在本次对比之内。此后DeepSeek发布了V4.1-Flash-1214，其API以deepseek-flash名称提供；本页表格未列出它的结果。',
           '**硬件估算：** 将权重大小除以24GB，即可粗略得到所需的24GB显卡数量：Qwen3.8-27B（Q4_K_M）为0.75，DeepSeek-V4-Flash为6.7，V4-Flash-0731为7.0，V4.1-Flash为21.3，V4-Pro-0813为37.2。这只计算权重，不含KV缓存和运行时开销，实际需求更高。16GB显卡无法在显存中装下18GB的构建。我们没有测量速度和最大上下文，也不提供tok/s数值。Ollama官方条目deepseek-v4-pro和deepseek-v4.1-flash只有云端标签。',
           '**表中每个数值均为该行所列厂商公布的结果；各基准测试在版本、测试框架、推理强度和采样设置上不同，因此不能直接比较。**“–”表示该模型自己的卡片上没有该基准测试。PromptQuorum没有运行其中任何一项。',
         ],
@@ -3122,15 +2939,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '来源（Hugging Face模型卡，2026-10-20核查）：[Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next), [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), [Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash), [V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017), [V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813), [V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731), [V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash), [V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)。测试设置各不相同。Qwen3.8-27B：Terminal-Bench 2.1使用Terminus框架，SWE-bench Pro使用精简任务集并采用Claude Code框架。Qwen3.6：Terminal-Bench 2.0，3小时超时，取5次运行平均。DeepSeek V4.1-Flash与V4-Pro-0813：最大推理强度（V4.1-Flash的DeepSWE使用mini-SWE框架；V4-Pro-0813使用DeepSeek Harness最小模式）；V4.1-Flash-1017一行为采用Claude Code框架的Terminal-Bench 4.0；Preview各行使用最大推理模式，且未说明LiveCodeBench版本。Terminal-Bench 2.0、2.1和4.0是评分尺度不同的不同版本，SWE-bench Verified与Pro是不同的任务集。V4.1和V4-0813的卡片未列出LiveCodeBench和SWE-bench。',
       },
+      previousGeneration: {
+        id: 'previous-generation',
+        title: '上一代：Qwen2.5-Coder vs DeepSeek-Coder-V2（历史数据）',
+        content: '本页早期版本曾将Qwen2.5-Coder 32B与DeepSeek-Coder-V2、DeepSeek-V3和DeepSeek-R1-Distill-Qwen-32B进行对比。这些模型属于上一代，相关数据仅作历史保留。HumanEval衡量单个Python函数的生成，比上表中的基准测试容易得多，因此这些数字不能与上表比较。',
+        columns: ['模型', 'HumanEval', 'LiveCodeBench', '来源'],
+        rows: [
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92.7%', '2': '31.4%', '3': 'Qwen技术报告' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88.4%', '2': '18.2%', '3': 'Qwen技术报告' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85.4%', '2': '27.9%', '3': 'Qwen技术报告' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81.1%', '2': '16.3%', '3': 'Qwen技术报告' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': '无', '2': '57.2%*', '3': 'DeepSeek模型卡' },
+        ],
+        note: '来源：[Qwen2.5-Coder技术报告](https://arxiv.org/abs/2409.12186)（Qwen公布的pass@1）以及[DeepSeek-R1-Distill-Qwen-32B模型卡](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)（LiveCodeBench 57.2，评测协议不同，因此带星号的数值不能与其他行直接比较）。PromptQuorum未运行这些基准测试。Qwen的报告没有给出DeepSeek-V3的数值。',
+      },
       internalLinks: {
         id: 'see-also',
         title: '相关指南',
         items: [
-          'Qwen本地部署生产指南: /zh/power-local-llm/qwen-local-deployment-complete-guide',
-          'Continue.dev vs Cline vs Aider比较: /zh/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          '用本地LLM替换GitHub Copilot: /zh/power-local-llm/replace-github-copilot-with-local-llm',
-          '2026年最佳本地编程模型: /zh/power-local-llm/best-local-coding-models-2026',
-          '2026年最佳本地推理模型 — 推理Distill（非编程）指南: /zh/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Continue.dev vs Cline vs Aider比较（Continue.dev已停止开发）](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[用本地LLM替换GitHub Copilot](/zh/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[2026年最佳本地编程模型](/zh/power-local-llm/best-local-coding-models-2026)',
+          '[2026年最佳本地推理模型 — 推理Distill（非编程）指南](/zh/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[2026年本地LLM最佳IDE插件推荐（VS Code & JetBrains）](/zh/power-local-llm/best-local-llm-ide-plugins-2026) -- 连接本地编程模型的VS Code和JetBrains插件',
           '[Qwen本地部署完整指南2026：Docker、API服务器、多GPU配置](/zh/power-local-llm/qwen-local-deployment-complete-guide) -- 将Qwen编程模型部署为持久化本地服务器',
         ],
@@ -3161,9 +2991,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3、R1和Qwen2.5-Coder还是现行模型吗？',
-            a: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1和Qwen3.8；对于35B-A3B（MoE）规格，我们在Hugging Face的Qwen列表中没有找到Qwen3.8的后继型号，因此展示Qwen3.6-35B-A3B。',
+            a: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。在35B-A3B（MoE）规格上，本次对比展示的是Qwen3.6-35B-A3B。',
           },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。Ollama列出的大小为37GB，超出单张24GB显卡的容量。" },
         ],
       },
     },
@@ -3216,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3、R1和Qwen2.5-Coder还是现行模型吗？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1和Qwen3.8；对于35B-A3B（MoE）规格，我们在Hugging Face的Qwen列表中没有找到Qwen3.8的后继型号，因此展示Qwen3.6-35B-A3B。',
+            text: '不是。它们属于上一代，早期的HumanEval和LiveCodeBench数据（Qwen2.5-Coder 32B、DeepSeek-Coder-V2、DeepSeek-R1-Distill-Qwen-32B）仅作历史保留，不能与上面的数值比较。API名称deepseek-chat和deepseek-reasoner（V3/R1时代）原定于2026-07-24停用。现行的开放世代是DeepSeek V4 / V4.1、Qwen3.8，以及自2026年12月4日起的Qwen4（Qwen4-35B-A3B）。在35B-A3B（MoE）规格上，本次对比展示的是Qwen3.6-35B-A3B。',
           },
         },
       ],
@@ -3224,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     howToSchema: {
       '@context': 'https://schema.org',
       '@type': 'HowTo',
-      name: '在Continue.dev、Cline或Cursor Local Mode中配置Qwen3.8或DeepSeek V4',
+      name: '在Cline或Aider中配置Qwen3.8或DeepSeek V4',
       step: [
         {
           '@type': 'HowToStep',
@@ -3234,7 +3064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'HowToStep',
           position: 2,
-          name: '在Continue.dev的config.json中将provider设为"ollama"，model设为"qwen3.8:27b"',
+          name: '使用Aider时：将OLLAMA_API_BASE设为http://127.0.0.1:11434，并用aider --model ollama_chat/qwen3.8:27b启动',
         },
         {
           '@type': 'HowToStep',
@@ -3289,7 +3119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription: 'DeepSeek V4 e Qwen3.8 comparados para codificação local com benchmarks publicados pelos próprios fornecedores, tamanhos de pesos no Hugging Face e tags do Ollama. O que cabe em uma GPU de 24 GB e o que é nível servidor.',
     affiliateDisclosure: true,
     educationalLevel: 'Advanced',
-    audience: 'Desenvolvedores escolhendo um LLM de codificação local — usando Continue.dev, Cline ou Cursor com um backend de modelo local para autocompletar, revisão de código e refatoração.',
+    audience: 'Desenvolvedores escolhendo um LLM de codificação local, usando Cline ou Aider com um backend de modelo local para revisão de código e refatoração.',
     readTime: '14 min de leitura',
     primaryTerm: 'DeepSeek vs Qwen coding',
     targetKeywords: [
@@ -3396,7 +3226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Visão geral dos modelos: modelos abertos de codificação atuais',
         content: [
           '**O Qwen3.8-27B é o único modelo atual verificado aqui que cabe em hardware de consumidor; todas as versões do DeepSeek V4 são de nível servidor.** Parâmetros, licenças e tamanhos de pesos abaixo vêm dos model cards e das listas de arquivos do Hugging Face (os tamanhos são a soma dos arquivos safetensors, verificados em 2026-10-20) e das páginas de tags do Ollama.',
-          'Contexto: a DeepSeek publicou o V4 como prévia em 2026-04-24 e depois lançou V4-Flash-0731, V4-Pro-0813, V4.1-Flash e uma atualização menor, V4.1-Flash-1017; a Qwen publicou o Qwen3.6 em abril de 2026 e o Qwen3.8 em agosto de 2026. O DeepSeek-V4-Pro (Preview) tem 1.6T de parâmetros com 49B ativos (864.7 GB). A Qwen também lista um modelo Qwen3.8 de 2.4T de parâmetros, muito além do uso local. Não encontramos um Qwen3.8 MoE menor, por isso o Qwen3.6-35B-A3B continua na tabela. "HF" indica que o valor vem dos metadados do Hugging Face; o total pode incluir componentes que não são de linguagem.',
+          'Contexto: a DeepSeek publicou o V4 como prévia em 2026-04-24 e depois lançou V4-Flash-0731, V4-Pro-0813, V4.1-Flash e uma atualização menor, V4.1-Flash-1017; a Qwen publicou o Qwen3.6 em abril de 2026 e o Qwen3.8 em agosto de 2026. Depois a DeepSeek lançou o V4.1-Flash-1214, que a API dela oferece com o nome deepseek-flash; as tabelas daqui não trazem resultados dele. O DeepSeek-V4-Pro (Preview) tem 1.6T de parâmetros com 49B ativos (864.7 GB). A Qwen também lista um modelo Qwen3.8 de 2.4T de parâmetros, muito além do uso local. Não encontramos um Qwen3.8 MoE menor. O mais novo Qwen4-35B-A3B, lançado em 4 de dezembro de 2026, não faz parte destas tabelas, por isso o Qwen3.6-35B-A3B continua nelas. "HF" indica que o valor vem dos metadados do Hugging Face; o total pode incluir componentes que não são de linguagem.',
         ],
         columns: [
           'Modelo',
@@ -3418,7 +3248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '1': '35B MoE, 3B ativos',
             '2': 'Apache-2.0',
             '3': '71.9 GB (BF16)',
-            '4': 'Ollama 24 GB (Q4_K_M); no limite em 24 GB',
+            '4': 'Ollama 23 GB (Q4_K_M); no limite em 24 GB',
           },
           {
             '0': 'Qwen3.6-27B',
@@ -3576,9 +3406,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '0': 'Qwen3.6-35B-A3B, Q4_K_M',
-            '1': '24 GB (Ollama)',
-            '2': '1.0',
-            '3': 'Sem folga',
+            '1': '23 GB (Ollama)',
+            '2': '0.96',
+            '3': 'Sobra cerca de 1 GB: apertado',
           },
           {
             '0': 'Qwen3.8-Flash-Next',
@@ -3631,99 +3461,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'previous-generation',
         title: 'Geração anterior: Qwen2.5-Coder vs DeepSeek-Coder-V2 (histórico)',
         content: 'Versões anteriores desta página comparavam o Qwen2.5-Coder 32B com o DeepSeek-Coder-V2, o DeepSeek-V3 e o DeepSeek-R1-Distill-Qwen-32B. Esses modelos são a geração anterior; os números ficam aqui apenas como histórico. O HumanEval mede a geração de funções isoladas em Python e é um benchmark muito mais fácil que os da tabela acima, por isso não deve ser comparado com eles.',
-        columns: [
-          'Modelo',
-          'Terminal-Bench',
-          'SWE-bench',
-          'LiveCodeBench',
-          'DeepSWE 1.1',
-        ],
+        columns: ['Modelo', 'HumanEval', 'LiveCodeBench', 'Fonte'],
         rows: [
-          {
-            '0': 'Qwen3.8-27B (Qwen)',
-            '1': '2.1: 73.0',
-            '2': 'Pro: 61.7',
-            '3': 'v6: 90.3',
-            '4': '42.2',
-          },
-          {
-            '0': 'Qwen3.8-Flash-Next (Qwen)',
-            '1': '–',
-            '2': 'Pro: 62.5',
-            '3': 'v6: 91.9',
-            '4': '58.7',
-          },
-          {
-            '0': 'Qwen3.6-27B (Qwen)',
-            '1': '2.0: 59.3',
-            '2': 'Verified: 77.2 / Pro: 53.5',
-            '3': 'v6: 83.9',
-            '4': '–',
-          },
-          {
-            '0': 'Qwen3.6-35B-A3B (Qwen)',
-            '1': '2.0: 51.5',
-            '2': 'Verified: 73.4 / Pro: 49.5',
-            '3': 'v6: 80.4',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash (DeepSeek)',
-            '1': '2.1: 90.6',
-            '2': '–',
-            '3': '–',
-            '4': '74.2',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash-1017 (DeepSeek)',
-            '1': '4.0: 42.3',
-            '2': '–',
-            '3': '–',
-            '4': '77.0',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro-0813 (DeepSeek)',
-            '1': '2.1: 87.9',
-            '2': '–',
-            '3': '–',
-            '4': '62.7',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash-0731 (DeepSeek)',
-            '1': '2.1: 82.7',
-            '2': '–',
-            '3': '–',
-            '4': '54.4',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro Max, Preview (DeepSeek)',
-            '1': '2.0: 67.9',
-            '2': 'Verified: 80.6 / Pro: 55.4',
-            '3': '93.5',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash Max, Preview (DeepSeek)',
-            '1': '2.0: 56.9',
-            '2': 'Verified: 79.0 / Pro: 52.6',
-            '3': '91.6',
-            '4': '–',
-          },
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92,7%', '2': '31,4%', '3': 'Relatório técnico da Qwen' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88,4%', '2': '18,2%', '3': 'Relatório técnico da Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85,4%', '2': '27,9%', '3': 'Relatório técnico da Qwen' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81,1%', '2': '16,3%', '3': 'Relatório técnico da Qwen' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': 'n/d', '2': '57,2%*', '3': 'Ficha do modelo DeepSeek' },
         ],
-        note: 'Fontes: o [relatório técnico do Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 conforme publicado pela Qwen) e o [model card do DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 com outro protocolo de avaliação, então o valor com asterisco não é comparável com as demais linhas). A PromptQuorum não executou esses benchmarks.',
+        note: 'Fontes: o [relatório técnico do Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 conforme publicado pela Qwen) e o [model card do DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (LiveCodeBench 57.2 com outro protocolo de avaliação, então o valor com asterisco não é comparável com as demais linhas). A PromptQuorum não executou esses benchmarks. O relatório da Qwen não traz número para o DeepSeek-V3.',
       },
       ideIntegration: {
         id: 'ide-integration',
-        title: 'Integração com IDE: Continue.dev, Cline e Cursor Local Mode',
-        content: '**As duas famílias de modelos funcionam com Continue.dev, Cline e o modo de modelo local do Cursor por meio de um endpoint compatível com OpenAI.** O Qwen3.8-27B roda localmente pelo Ollama; o DeepSeek V4 normalmente é acessado pela API hospedada da DeepSeek ou por uma tag cloud do Ollama.',
+        title: 'Integração com IDE: Cline e Aider com um modelo local',
+        content: '**As duas famílias de modelos funcionam com Cline e Aider pelo Ollama ou por um endpoint compatível com OpenAI.** O Qwen3.8-27B roda localmente pelo Ollama; o DeepSeek V4 normalmente é acessado pela API hospedada da DeepSeek ou por uma tag cloud do Ollama. O Continue.dev foi descontinuado (última versão 2.0.0, junho de 2026). O Cline foi adquirido pela Replit e o código Apache-2.0 continua disponível. O Cursor passou a se chamar Grok Build; consulte a documentação atual antes de contar com um modelo local nele.',
         numberedItems: [
           {
             title: 'Instale o Ollama e baixe o modelo: ollama pull qwen3.8:27b',
             whyItMatters: 'O Ollama cuida da inferência na GPU e expõe uma API na porta 11434.',
           },
           {
-            title: 'No config.json do Continue.dev, defina o provider como "ollama" e o modelo como "qwen3.8:27b"',
-            whyItMatters: 'Isso aponta o Continue.dev para a sua instância local do Ollama em vez de uma API na nuvem.',
+            title: 'Para o Aider: defina OLLAMA_API_BASE como http://127.0.0.1:11434 e inicie com aider --model ollama_chat/qwen3.8:27b',
+            whyItMatters: 'Assim o Aider envia seu código para a instância local do Ollama; use uma janela de contexto maior que a padrão do Ollama.',
           },
           {
             title: 'Para o Cline: defina baseUrl como http://localhost:11434/v1 e apiKey como "ollama"',
@@ -3770,11 +3529,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'see-also',
         title: 'Guias relacionados',
         items: [
-          'Guia de implantação do Qwen em produção: /pt/power-local-llm/qwen-local-deployment-complete-guide',
-          'Comparação Continue.dev vs Cline vs Aider: /pt/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'Substitua o GitHub Copilot por um LLM local: /pt/power-local-llm/replace-github-copilot-with-local-llm',
-          'Melhores modelos de codificação local 2026: /pt/power-local-llm/best-local-coding-models-2026',
-          'Melhor modelo de raciocínio local 2026 — para distills de raciocínio (não de código): /pt/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[Comparação Continue.dev vs Cline vs Aider (o Continue.dev foi descontinuado)](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[Substitua o GitHub Copilot por um LLM local](/pt/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[Melhores modelos de codificação local 2026](/pt/power-local-llm/best-local-coding-models-2026)',
+          '[Melhor modelo de raciocínio local 2026 — para distills de raciocínio (não de código)](/pt/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[Melhores plugins de IDE para LLMs locais em 2026 (VS Code e JetBrains)](/pt/power-local-llm/best-local-llm-ide-plugins-2026) -- plugins de VS Code e JetBrains para conectar modelos de coding locais',
           '[Implantação Local do Qwen: Guia Completo de Produção 2026](/pt/power-local-llm/qwen-local-deployment-complete-guide) -- implantar o modelo de coding Qwen como servidor local persistente',
         ],
@@ -3805,9 +3563,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'DeepSeek-V3, R1 e Qwen2.5-Coder ainda são atuais?',
-            a: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1 e Qwen3.8; para o tamanho MoE 35B-A3B não encontramos um sucessor Qwen3.8 na listagem da Qwen no Hugging Face, por isso o Qwen3.6-35B-A3B é mostrado.',
+            a: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwen4-35B-A3B). Para o tamanho MoE 35B-A3B, esta comparação mostra o Qwen3.6-35B-A3B.',
           },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou. O Ollama o lista com 37 GB, mais do que cabe em uma placa de 24 GB." },
         ],
       },
       updateLog: {
@@ -3817,8 +3575,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026-05-26: Publicação inicial. Os números de velocidade são estimativas orientativas.',
           '2026-07-01: Classificação do HumanEval corrigida — Qwen2.5-Coder 32B lidera com ~88,4% vs DeepSeek-Coder-V2-Lite ~83,5%. DeepSeek-Coder esclarecido como vice-líder (vantagem em nível de repositório / fill-in-the-middle). CodeLlama e Llama 3 adicionados como pontos de referência legados.',
           '2026-10-19: Adicionado o aviso de geração anterior (DeepSeek-V4 e Qwen3.6 são mais novos e não foram testados novamente); corrigido o DeepSeek-V3 de 236B para 671B de parâmetros (37B ativos; o Ollama lista o deepseek-v3 com 404 GB); substituído o preço desatualizado da API do V3 pelos preços atuais da API da DeepSeek; resultados de API do V3/R1 rotulados como geração anterior; adicionada uma pergunta frequente sobre o V3 ainda ser atual. A tabela sem fonte de HumanEval/LiveCodeBench/SWE-bench foi substituída por números rastreáveis ao relatório técnico do Qwen2.5-Coder e à ficha do DeepSeek-R1 (coluna SWE-bench removida); o destaque do HumanEval foi corrigido para 92,7% vs 81,1% (o 88,4% vs 83,5% anterior não pôde ser rastreado até a fonte); o preço sem fonte da RTX 4090 e a alegação de descontinuação foram removidos; os números de eletricidade e amortização foram marcados como ilustrativos.',
-          '2026-10-20: Reconstruída em torno da geração atual. O veredito da geração anterior foi substituído por números publicados pelos fornecedores para Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 e DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash e V4.1-Flash-1017) a partir dos model cards do Hugging Face, mais tamanhos de pesos (Hugging Face) e de tags do Ollama, tudo verificado em 2026-10-20. Foram removidos a tabela de velocidade não medida e os vencedores editoriais por linguagem; a comparação Qwen2.5-Coder / DeepSeek-V3 passou para uma seção de histórico; a pergunta frequente da API baseada em preços foi substituída por uma sem preços; o link de afiliado de GPU agora aponta para uma busca por RTX 4090 24 GB.',
-          '2026-10-20: Reconstruída em torno da geração atual. O veredito da geração anterior foi substituído por números publicados pelos fornecedores para Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 e DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash e V4.1-Flash-1017) a partir dos model cards do Hugging Face, mais tamanhos de pesos (Hugging Face) e de tags do Ollama, tudo verificado em 2026-10-20. Foram removidos a tabela de velocidade não medida e os vencedores editoriais por linguagem; a comparação Qwen2.5-Coder / DeepSeek-V3 passou para uma seção de histórico; a pergunta frequente da API baseada em preços foi substituída por uma sem preços; o link de afiliado de GPU agora aponta para uma busca por RTX 4090 24 GB.',
           '2026-10-20: Reconstruída em torno da geração atual. O veredito da geração anterior foi substituído por números publicados pelos fornecedores para Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen3.6 e DeepSeek V4 (Preview, V4-Flash-0731, V4-Pro-0813, V4.1-Flash e V4.1-Flash-1017) a partir dos model cards do Hugging Face, mais tamanhos de pesos (Hugging Face) e de tags do Ollama, tudo verificado em 2026-10-20. Foram removidos a tabela de velocidade não medida e os vencedores editoriais por linguagem; a comparação Qwen2.5-Coder / DeepSeek-V3 passou para uma seção de histórico; a pergunta frequente da API baseada em preços foi substituída por uma sem preços; o link de afiliado de GPU agora aponta para uma busca por RTX 4090 24 GB.',
           'Próxima revisão agendada: 2027-04-20',
         ],
@@ -3873,7 +3629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'DeepSeek-V3, R1 e Qwen2.5-Coder ainda são atuais?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1 e Qwen3.8; para o tamanho MoE 35B-A3B não encontramos um sucessor Qwen3.8 na listagem da Qwen no Hugging Face, por isso o Qwen3.6-35B-A3B é mostrado.',
+            text: 'Não. São a geração anterior e aparecem apenas na seção de histórico. Os nomes de API deepseek-chat e deepseek-reasoner da DeepSeek (era V3/R1) estavam programados para ser desativados em 2026-07-24. As gerações abertas atuais são DeepSeek V4 / V4.1, Qwen3.8 e, desde 4 de dezembro de 2026, Qwen4 (Qwen4-35B-A3B). Para o tamanho MoE 35B-A3B, esta comparação mostra o Qwen3.6-35B-A3B.',
           },
         },
       ],
@@ -3892,7 +3648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Qwen3.6-35B-A3B: 24 GB no Ollama (Q4_K_M)',
+          name: 'Qwen3.6-35B-A3B: 23 GB no Ollama (Q4_K_M)',
         },
         {
           '@type': 'ListItem',
@@ -3961,7 +3717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     twitterDescription: 'مقارنة DeepSeek V4 وQwen3.8 للبرمجة المحلية بالاعتماد على اختبارات نشرتها الشركتان وأحجام الأوزان في Hugging Face ووسوم Ollama. ما يناسب بطاقة GPU بسعة 24 GB وما يحتاج إلى خادم.',
     affiliateDisclosure: true,
     educationalLevel: 'Advanced',
-    audience: 'المطورون الذين يختارون نموذجاً لغوياً محلياً للبرمجة — باستخدام Continue.dev أو Cline أو Cursor مع خلفية نموذج محلي للإكمال التلقائي ومراجعة الكود وإعادة الهيكلة.',
+    audience: 'المطورون الذين يختارون نموذجاً لغوياً محلياً للبرمجة باستخدام Cline أو Aider مع خلفية نموذج محلي لمراجعة الكود وإعادة الهيكلة.',
     readTime: '14 دقائق قراءة',
     primaryTerm: 'DeepSeek مقابل Qwen للبرمجة',
     targetKeywords: [
@@ -4068,7 +3824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'نظرة عامة على النماذج: نماذج البرمجة المفتوحة الحالية',
         content: [
           '**Qwen3.8-27B هو النموذج الحالي الوحيد بين ما تحققنا منه هنا الذي يناسب عتاد المستهلك؛ أما كل إصدارات DeepSeek V4 فبمستوى الخوادم.** المعاملات والتراخيص وأحجام الأوزان أدناه مأخوذة من بطاقات النماذج وقوائم الملفات في Hugging Face (الأحجام هي مجموع ملفات safetensors، وتم التحقق منها في 2026-10-20) ومن صفحات وسوم Ollama.',
-          'السياق: نشرت DeepSeek الإصدار V4 كمعاينة في 2026-04-24، ثم أصدرت V4-Flash-0731 وV4-Pro-0813 وV4.1-Flash وتحديثاً طفيفاً هو V4.1-Flash-1017؛ ونشرت Qwen الإصدار Qwen3.6 في أبريل 2026 والإصدار Qwen3.8 في أغسطس 2026. ويبلغ DeepSeek-V4-Pro (Preview) نحو 1.6T معامل منها 49B نشطة (864.7 GB). كما تدرج Qwen نموذج Qwen3.8 بحجم 2.4T معامل، وهو أكبر بكثير من أي استخدام محلي. لم نجد نموذج Qwen3.8 MoE أصغر، لذلك بقي Qwen3.6-35B-A3B في الجدول. ويعني "HF" أن الرقم من بيانات Hugging Face الوصفية، وقد يشمل مجموعه مكونات غير لغوية.',
+          'السياق: نشرت DeepSeek الإصدار V4 كمعاينة في 2026-04-24، ثم أصدرت V4-Flash-0731 وV4-Pro-0813 وV4.1-Flash وتحديثاً طفيفاً هو V4.1-Flash-1017؛ ونشرت Qwen الإصدار Qwen3.6 في أبريل 2026 والإصدار Qwen3.8 في أغسطس 2026. وأصدرت DeepSeek بعد ذلك V4.1-Flash-1214 الذي تقدمه واجهتها البرمجية باسم deepseek-flash، ولا تتضمن جداول هذه الصفحة نتائج له. ويبلغ DeepSeek-V4-Pro (Preview) نحو 1.6T معامل منها 49B نشطة (864.7 GB). كما تدرج Qwen نموذج Qwen3.8 بحجم 2.4T معامل، وهو أكبر بكثير من أي استخدام محلي. لم نجد نموذج Qwen3.8 MoE أصغر. أما Qwen4-35B-A3B الأحدث، الصادر في 4 ديسمبر 2026، فليس ضمن هذه الجداول، لذلك بقي Qwen3.6-35B-A3B فيها. ويعني "HF" أن الرقم من بيانات Hugging Face الوصفية، وقد يشمل مجموعه مكونات غير لغوية.',
         ],
         columns: [
           'النموذج',
@@ -4090,7 +3846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '1': '35B MoE، منها 3B نشطة',
             '2': 'Apache-2.0',
             '3': '71.9 GB (BF16)',
-            '4': 'Ollama 24 GB (Q4_K_M)؛ بلا هامش في 24 GB',
+            '4': 'Ollama 23 GB (Q4_K_M)؛ هامش ضيق في 24 GB',
           },
           {
             '0': 'Qwen3.6-27B',
@@ -4248,9 +4004,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '0': 'Qwen3.6-35B-A3B, Q4_K_M',
-            '1': '24 GB (Ollama)',
-            '2': '1.0',
-            '3': 'لا هامش متبقٍ',
+            '1': '23 GB (Ollama)',
+            '2': '0.96',
+            '3': 'يتبقى نحو 1 GB: هامش ضيق',
           },
           {
             '0': 'Qwen3.8-Flash-Next',
@@ -4303,99 +4059,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'previous-generation',
         title: 'الجيل السابق: Qwen2.5-Coder مقابل DeepSeek-Coder-V2 (سجل تاريخي)',
         content: 'كانت الإصدارات السابقة من هذه الصفحة تقارن Qwen2.5-Coder 32B مع DeepSeek-Coder-V2 وDeepSeek-V3 وDeepSeek-R1-Distill-Qwen-32B. هذه النماذج جيل سابق، وتُحفظ الأرقام هنا كسجل تاريخي فقط. يقيس HumanEval توليد دوال بايثون منفردة وهو اختبار أسهل بكثير من اختبارات الجدول أعلاه، فلا ينبغي مقارنته بها.',
-        columns: [
-          'النموذج',
-          'Terminal-Bench',
-          'SWE-bench',
-          'LiveCodeBench',
-          'DeepSWE 1.1',
-        ],
+        columns: ['النموذج', 'HumanEval', 'LiveCodeBench', 'المصدر'],
         rows: [
-          {
-            '0': 'Qwen3.8-27B (Qwen)',
-            '1': '2.1: 73.0',
-            '2': 'Pro: 61.7',
-            '3': 'v6: 90.3',
-            '4': '42.2',
-          },
-          {
-            '0': 'Qwen3.8-Flash-Next (Qwen)',
-            '1': '–',
-            '2': 'Pro: 62.5',
-            '3': 'v6: 91.9',
-            '4': '58.7',
-          },
-          {
-            '0': 'Qwen3.6-27B (Qwen)',
-            '1': '2.0: 59.3',
-            '2': 'Verified: 77.2 / Pro: 53.5',
-            '3': 'v6: 83.9',
-            '4': '–',
-          },
-          {
-            '0': 'Qwen3.6-35B-A3B (Qwen)',
-            '1': '2.0: 51.5',
-            '2': 'Verified: 73.4 / Pro: 49.5',
-            '3': 'v6: 80.4',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash (DeepSeek)',
-            '1': '2.1: 90.6',
-            '2': '–',
-            '3': '–',
-            '4': '74.2',
-          },
-          {
-            '0': 'DeepSeek-V4.1-Flash-1017 (DeepSeek)',
-            '1': '4.0: 42.3',
-            '2': '–',
-            '3': '–',
-            '4': '77.0',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro-0813 (DeepSeek)',
-            '1': '2.1: 87.9',
-            '2': '–',
-            '3': '–',
-            '4': '62.7',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash-0731 (DeepSeek)',
-            '1': '2.1: 82.7',
-            '2': '–',
-            '3': '–',
-            '4': '54.4',
-          },
-          {
-            '0': 'DeepSeek-V4-Pro Max, Preview (DeepSeek)',
-            '1': '2.0: 67.9',
-            '2': 'Verified: 80.6 / Pro: 55.4',
-            '3': '93.5',
-            '4': '–',
-          },
-          {
-            '0': 'DeepSeek-V4-Flash Max, Preview (DeepSeek)',
-            '1': '2.0: 56.9',
-            '2': 'Verified: 79.0 / Pro: 52.6',
-            '3': '91.6',
-            '4': '–',
-          },
+          { '0': 'Qwen2.5-Coder 32B-Instruct', '1': '92.7%', '2': '31.4%', '3': 'التقرير التقني لـQwen' },
+          { '0': 'Qwen2.5-Coder 7B-Instruct', '1': '88.4%', '2': '18.2%', '3': 'التقرير التقني لـQwen' },
+          { '0': 'DeepSeek-Coder-V2-Instruct', '1': '85.4%', '2': '27.9%', '3': 'التقرير التقني لـQwen' },
+          { '0': 'DeepSeek-Coder-V2-Lite-Instruct', '1': '81.1%', '2': '16.3%', '3': 'التقرير التقني لـQwen' },
+          { '0': 'DeepSeek-R1-Distill-Qwen-32B', '1': 'غير متاح', '2': '57.2%*', '3': 'بطاقة نموذج DeepSeek' },
         ],
-        note: 'المصادر: [التقرير التقني لـ Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 كما نشرته Qwen) و[بطاقة نموذج DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (قيمة LiveCodeBench 57.2 ببروتوكول تقييم مختلف، فالقيمة ذات النجمة لا تقارن بالصفوف الأخرى). لم تُجرِ PromptQuorum هذه الاختبارات.',
+        note: 'المصادر: [التقرير التقني لـ Qwen2.5-Coder](https://arxiv.org/abs/2409.12186) (pass@1 كما نشرته Qwen) و[بطاقة نموذج DeepSeek-R1-Distill-Qwen-32B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) (قيمة LiveCodeBench 57.2 ببروتوكول تقييم مختلف، فالقيمة ذات النجمة لا تقارن بالصفوف الأخرى). لم تُجرِ PromptQuorum هذه الاختبارات. ولا يقدم تقرير Qwen أي رقم لـ DeepSeek-V3.',
       },
       ideIntegration: {
         id: 'ide-integration',
-        title: 'التكامل مع بيئة التطوير: Continue.dev وCline وCursor Local Mode',
-        content: '**تعمل العائلتان مع Continue.dev وCline ووضع النموذج المحلي في Cursor عبر واجهة متوافقة مع OpenAI.** يعمل Qwen3.8-27B محلياً عبر Ollama؛ أما DeepSeek V4 فيُستخدم عادةً عبر واجهة DeepSeek المستضافة أو عبر وسم سحابي في Ollama.',
+        title: 'التكامل مع بيئة التطوير: Cline وAider مع نموذج محلي',
+        content: '**تعمل العائلتان مع Cline وAider عبر Ollama أو عبر واجهة متوافقة مع OpenAI.** يعمل Qwen3.8-27B محلياً عبر Ollama؛ أما DeepSeek V4 فيُستخدم عادةً عبر واجهة DeepSeek المستضافة أو عبر وسم سحابي في Ollama. توقف تطوير Continue.dev (الإصدار الأخير 2.0.0 في يونيو 2026). استحوذت Replit على Cline، وما زالت شيفرته برخصة Apache-2.0 متاحة. وتغيّر اسم Cursor إلى Grok Build؛ راجع وثائقه الحالية قبل الاعتماد على نموذج محلي فيه.',
         numberedItems: [
           {
             title: 'ثبّت Ollama وحمّل النموذج: ollama pull qwen3.8:27b',
             whyItMatters: 'يتولى Ollama الاستدلال على GPU ويوفر واجهة برمجية على المنفذ 11434.',
           },
           {
-            title: 'في ملف config.json الخاص بـ Continue.dev اضبط provider على "ollama" وmodel على "qwen3.8:27b"',
-            whyItMatters: 'يوجّه هذا Continue.dev إلى نسخة Ollama المحلية بدلاً من واجهة سحابية.',
+            title: 'بالنسبة إلى Aider: اضبط OLLAMA_API_BASE على http://127.0.0.1:11434 وشغّله بالأمر aider --model ollama_chat/qwen3.8:27b',
+            whyItMatters: 'بهذا يرسل Aider شيفرتك إلى نسخة Ollama المحلية؛ استخدم نافذة سياق أكبر من القيمة الافتراضية في Ollama.',
           },
           {
             title: 'في Cline: اضبط baseUrl على http://localhost:11434/v1 وapiKey على "ollama"',
@@ -4442,11 +4127,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'see-also',
         title: 'أدلة ذات صلة',
         items: [
-          'دليل نشر Qwen للإنتاج: /ar/power-local-llm/qwen-local-deployment-complete-guide',
-          'مقارنة Continue.dev مقابل Cline مقابل Aider: /ar/power-local-llm/continue-dev-vs-cline-vs-aider-local',
-          'استبدال GitHub Copilot بنموذج لغوي محلي: /ar/power-local-llm/replace-github-copilot-with-local-llm',
-          'أفضل نماذج البرمجة المحلية 2026: /ar/power-local-llm/best-local-coding-models-2026',
-          'أفضل نموذج استدلال محلي 2026 — لـ distills الاستدلال (وليس البرمجة): /ar/local-llms/best-local-reasoning-model-deepseek-r1',
+          '[مقارنة Continue.dev مقابل Cline مقابل Aider (توقف تطوير Continue.dev)](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local)',
+          '[استبدال GitHub Copilot بنموذج لغوي محلي](/ar/power-local-llm/replace-github-copilot-with-local-llm)',
+          '[أفضل نماذج البرمجة المحلية 2026](/ar/power-local-llm/best-local-coding-models-2026)',
+          '[أفضل نموذج استدلال محلي 2026 — لـ distills الاستدلال (وليس البرمجة)](/ar/local-llms/best-local-reasoning-model-deepseek-r1)',
           '[أفضل إضافات IDE لنماذج LLM المحلية في 2026 (VS Code وJetBrains)](/ar/power-local-llm/best-local-llm-ide-plugins-2026) -- إضافات VS Code وJetBrains لتوصيل نماذج البرمجة المحلية',
           '[نشر Qwen محليًا: الدليل الكامل للإنتاج 2026](/ar/power-local-llm/qwen-local-deployment-complete-guide) -- نشر نموذج البرمجة Qwen كخادم محلي دائم',
         ],
@@ -4477,9 +4161,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ما زال DeepSeek-V3 وR1 وQwen2.5-Coder حالياً؟',
-            a: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8؛ ولحجم 35B-A3B من نوع MoE لم نجد خليفة Qwen3.8 في قائمة Qwen على Hugging Face، لذلك يُعرض Qwen3.6-35B-A3B.',
+            a: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). وتعرض هذه المقارنة Qwen3.6-35B-A3B لحجم 35B-A3B من نوع MoE.',
           },
-          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum. ويدرجه Ollama بحجم 37 GB، أي أكثر مما تتسع له بطاقة واحدة بسعة 24 GB." },
         ],
       },
       updateLog: {
@@ -4489,8 +4173,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026-05-26: النشر الأولي. أرقام السرعة تقديرات إرشادية.',
           '2026-07-01: تصحيح ترتيب HumanEval — يتصدّر Qwen2.5-Coder 32B بنحو ~88.4% مقابل DeepSeek-Coder-V2-Lite ~83.5%. توضيح أن DeepSeek-Coder هو الوصيف (تقدّم في مستوى المستودع / ملء الوسط). إضافة CodeLlama وLlama 3 كنقاط مرجعية قديمة.',
           '2026-10-19: إضافة تنبيه الجيل السابق (DeepSeek-V4 وQwen3.6 أحدث ولم يُعاد اختبارهما)؛ تصحيح حجم DeepSeek-V3 من 236B إلى 671B معامل (37B نشطة؛ يدرج Ollama النموذج deepseek-v3 بحجم 404 GB)؛ استبدال سعر API القديم لـ V3 بأسعار API الحالية لدى DeepSeek؛ وسم نتائج API الخاصة بـ V3/R1 بأنها من الجيل السابق؛ إضافة سؤال شائع حول ما إذا كان V3 ما زال الحالي. استُبدل جدول HumanEval/LiveCodeBench/SWE-bench غير الموثَّق بأرقام يمكن تتبعها إلى التقرير التقني لـQwen2.5-Coder وبطاقة نموذج DeepSeek-R1 (حُذف عمود SWE-bench)؛ وصُحِّح عنوان HumanEval إلى 92.7% مقابل 81.1% (تعذّر تتبع الرقمين السابقين 88.4% مقابل 83.5% إلى مصدرهما)؛ وحُذف سعر RTX 4090 غير الموثَّق وادعاء إيقاف الإنتاج؛ ووُسمت أرقام الكهرباء والاستهلاك بأنها توضيحية.',
-          '2026-10-20: أُعيد بناء الصفحة حول الجيل الحالي. استُبدل حكم الجيل السابق بأرقام نشرتها الشركات لـ Qwen3.8-27B وQwen3.8-Flash-Next وQwen3.6 وDeepSeek V4 (Preview وV4-Flash-0731 وV4-Pro-0813 وV4.1-Flash وV4.1-Flash-1017) من بطاقات نماذج Hugging Face، مع أحجام الأوزان (Hugging Face) وأحجام وسوم Ollama، وكلها تم التحقق منها في 2026-10-20. حُذف جدول السرعة غير المقيس والفائزون التحريريون بحسب لغة البرمجة، ونُقلت مقارنة Qwen2.5-Coder / DeepSeek-V3 إلى قسم سجل تاريخي، واستُبدل سؤال تكلفة الواجهة القائم على الأسعار بسؤال بلا أسعار، وصار رابط GPU التابع يشير إلى بحث RTX 4090 24 GB.',
-          '2026-10-20: أُعيد بناء الصفحة حول الجيل الحالي. استُبدل حكم الجيل السابق بأرقام نشرتها الشركات لـ Qwen3.8-27B وQwen3.8-Flash-Next وQwen3.6 وDeepSeek V4 (Preview وV4-Flash-0731 وV4-Pro-0813 وV4.1-Flash وV4.1-Flash-1017) من بطاقات نماذج Hugging Face، مع أحجام الأوزان (Hugging Face) وأحجام وسوم Ollama، وكلها تم التحقق منها في 2026-10-20. حُذف جدول السرعة غير المقيس والفائزون التحريريون بحسب لغة البرمجة، ونُقلت مقارنة Qwen2.5-Coder / DeepSeek-V3 إلى قسم سجل تاريخي، واستُبدل سؤال تكلفة الواجهة القائم على الأسعار بسؤال بلا أسعار، وصار رابط GPU التابع يشير إلى بحث RTX 4090 24 GB.',
           '2026-10-20: أُعيد بناء الصفحة حول الجيل الحالي. استُبدل حكم الجيل السابق بأرقام نشرتها الشركات لـ Qwen3.8-27B وQwen3.8-Flash-Next وQwen3.6 وDeepSeek V4 (Preview وV4-Flash-0731 وV4-Pro-0813 وV4.1-Flash وV4.1-Flash-1017) من بطاقات نماذج Hugging Face، مع أحجام الأوزان (Hugging Face) وأحجام وسوم Ollama، وكلها تم التحقق منها في 2026-10-20. حُذف جدول السرعة غير المقيس والفائزون التحريريون بحسب لغة البرمجة، ونُقلت مقارنة Qwen2.5-Coder / DeepSeek-V3 إلى قسم سجل تاريخي، واستُبدل سؤال تكلفة الواجهة القائم على الأسعار بسؤال بلا أسعار، وصار رابط GPU التابع يشير إلى بحث RTX 4090 24 GB.',
           'المراجعة التالية المجدولة: 2027-04-20',
         ],
@@ -4545,7 +4227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل ما زال DeepSeek-V3 وR1 وQwen2.5-Coder حالياً؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8؛ ولحجم 35B-A3B من نوع MoE لم نجد خليفة Qwen3.8 في قائمة Qwen على Hugging Face، لذلك يُعرض Qwen3.6-35B-A3B.',
+            text: 'لا. فهي الجيل السابق وتظهر فقط في قسم السجل التاريخي. وكان من المقرر إيقاف اسمي الواجهة deepseek-chat وdeepseek-reasoner لدى DeepSeek (حقبة V3/R1) في 2026-07-24. والأجيال المفتوحة الحالية هي DeepSeek V4 / V4.1 وQwen3.8 ومنذ 4 ديسمبر 2026 أيضًا Qwen4 (Qwen4-35B-A3B). وتعرض هذه المقارنة Qwen3.6-35B-A3B لحجم 35B-A3B من نوع MoE.',
           },
         },
       ],
@@ -4564,7 +4246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Qwen3.6-35B-A3B: ‏24 GB في Ollama (Q4_K_M)',
+          name: 'Qwen3.6-35B-A3B: ‏23 GB في Ollama (Q4_K_M)',
         },
         {
           '@type': 'ListItem',

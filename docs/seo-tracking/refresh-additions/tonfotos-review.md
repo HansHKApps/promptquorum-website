@@ -346,3 +346,14 @@
 - [라이선스 업그레이드](https://community.tonfotos.com/d/872) — 개발자 답변, 2026년 6월.
 - [라이선스 토큰 갱신](https://community.tonfotos.com/d/467) — 개발자 답변, 2024년 9월.
 - [macOS Intel용 설치 파일](https://cdn.tonfotos.com/distribution/tonfotos/release/latest/darwin/x64/tonfotos.dmg) — 앱 번들에서 버전 1.17.3을 읽음, 파일 날짜 2026년 12월 9일.
+
+## 2026-12-26 (vs HEAD)
+- Three things reach outside according to the sources. The app regularly connects to the developer\'s server to check for updates and manage the license. According to the home page, anonymous usage statistics and automatic updates are always on in the Free licence; paid licences can switch both off in
+- Nach den Quellen gelangen drei Dinge nach außen. Die App verbindet sich regelmäßig mit dem Server des Entwicklers, um Updates zu prüfen und die Lizenz zu verwalten. Laut Startseite sind anonyme Nutzungsstatistik und automatische Updates in der kostenlosen Lizenz immer aktiv; Bezahllizenzen können be
+- Según las fuentes, tres cosas salen al exterior. La app se conecta con regularidad al servidor del desarrollador para comprobar actualizaciones y gestionar la licencia. Según la página de inicio, en la licencia gratuita las estadísticas de uso anónimas y las actualizaciones automáticas están siempre
+- D’après les sources, trois éléments sortent de l’ordinateur. L’application se connecte régulièrement au serveur du développeur pour vérifier les mises à jour et gérer la licence. Selon la page d’accueil, les statistiques d’usage anonymes et les mises à jour automatiques sont toujours actives avec la
+- 情報源によれば、外部に出るものが3つあります。1つ目は、アプリが更新の確認とライセンスの管理のために開発者のサーバーへ定期的に接続することです。2つ目は匿名の利用統計です。トップページによると、無料ライセンスでは統計と自動更新が常に有効です。有料ライセンスでは設定 > 詳細設定で両方を無効にできます。3つ目はクラッシュレポートで、プライバシーポリシーによれば、タグ付けされた人物の名前、ファイル名とフォルダー名、タグ、アルバムが含まれることがあります。写真は、サポートに送った場合にのみ端末の外に出ます。
+- Segundo as fontes, três coisas saem do computador. O app se conecta regularmente ao servidor do desenvolvedor para verificar atualizações e gerenciar a licença. Segundo a página inicial, na licença gratuita as estatísticas de uso anônimas e as atualizações automáticas ficam sempre ativas; as licença
+- بحسب المصادر، تخرج ثلاثة أشياء إلى الخارج. أولًا، يتصل التطبيق بانتظام بخادم المطوّر للتحقق من التحديثات وإدارة الترخيص. ثانيًا، بحسب الصفحة الرئيسية، تظل إحصاءات الاستخدام المجهولة والتحديثات التلقائية مفعّلة دائمًا في الترخيص المجاني، ويمكن للتراخيص المدفوعة إيقافهما من التفضيلات > متقدم. ثالثًا، 
+- 据资料，有三类内容会离开你的电脑。第一，应用会定期连接开发者的服务器来检查更新和管理授权。第二，首页称，免费授权下匿名使用统计和自动更新始终开启；付费授权可在 偏好设置 > 高级 中将两者关闭。第三，隐私政策称崩溃报告可能包含已标注人物的姓名、文件和文件夹名称、标签和相册，并称只有你主动发给技术支持时，照片才会离开设备。
+- 출처에 따르면 외부로 나가는 것은 세 가지입니다. 첫째, 앱은 업데이트 확인과 라이선스 관리를 위해 개발자의 서버에 정기적으로 접속합니다. 둘째, 홈페이지에 따르면 무료 라이선스에서는 익명 사용 통계와 자동 업데이트가 항상 켜져 있으며, 유료 라이선스는 환경설정 > 고급에서 둘 다 끌 수 있습니다. 셋째, 개인정보 처리방침에 따르면 충돌 보고서에 태그된 인물의 이름, 파일과 폴더 이름, 태그, 앨범이 포함될 수 있으며, 사진은 사용자가 지원을 위해 보낼 때만 기기를 떠납니다.

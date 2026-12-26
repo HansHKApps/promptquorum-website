@@ -5,10 +5,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     title: 'Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-26',
+    originalSource: 'none',
     seoTitle: 'Local AI for Coding 2026: Best Assistant, Agent and IDE',
     metaDescription: 'What local AI should you use for coding? Cline is free, open source and runs with Ollama or LM Studio. Compare Grok Build (Cursor), Cody, Tabnine and Devin.',
-    intro: '**For a local setup, choose Cline (free, Apache 2.0) with Ollama or LM Studio.** Cline joined Replit on December 16, 2026: new Cline account sign-ups are closed, the source code stays on GitHub, and local models need no account or API key ([announcement](https://cline.bot/announcement)). Grok Build, formerly Cursor (from $8/month), is a polished cloud editor with built-in Tab completion but documents no local-model setup. Sourcegraph Cody reaches end of life on January 31, 2027 ([announcement](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), so it is not a new purchase. Tabnine, now owned by Tricentis, documents Enterprise plans only, including private installation. Devin Desktop, formerly Windsurf (free tier, Pro $20/month), documents hosted models. Continue.dev still runs against Ollama but is read-only and receives no fixes. This guide compares these tools for developers who want Ollama, LM Studio or llama.cpp, not only cloud APIs: price, local setup, IDE support and privacy.',
+    intro: '**For a local setup, choose Cline (free, Apache 2.0) with Ollama or LM Studio.** Cline announced on December 16, 2026 that it is joining Replit: new Cline account sign-ups are closed, the source code stays on GitHub, and local models need no account or API key ([announcement](https://cline.bot/announcement)). Grok Build, formerly Cursor (from $8/month), is a cloud editor with Tab completion but documents no local-model setup. Sourcegraph Cody reaches end of life on January 31, 2027 ([announcement](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), so it is not a new purchase. Tabnine, now owned by Tricentis, documents Enterprise plans only, including private installation. Devin Desktop, formerly Windsurf (free tier, Pro $20/month), documents no Ollama or LM Studio option. Continue.dev lists Ollama as a provider but is read-only and no longer maintained. This guide compares these tools for developers who want Ollama, LM Studio or llama.cpp, not only cloud APIs: price, local setup, IDE support and privacy.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
@@ -19,13 +20,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Which AI coding assistant works best with local LLMs?',
-        answer: 'Cline is the free pick for local-first developers: it is open source (Apache 2.0), its documentation covers Ollama and LM Studio, and local models need no account or API key. It joined Replit on December 16, 2026 and closed new account sign-ups. Grok Build (formerly Cursor), Devin Desktop (formerly Windsurf) and similar cloud editors document no fully local setup. Continue.dev still works with Ollama but is read-only.',
+        answer: 'Cline is the free pick for local-first developers: it is open source (Apache 2.0), its documentation covers Ollama and LM Studio, and local models need no account or API key. It announced on December 16, 2026 that it is joining Replit and closed new account sign-ups. Grok Build (formerly Cursor), Devin Desktop (formerly Windsurf) and similar cloud editors document no fully local setup. Continue.dev lists Ollama as a provider but is read-only.',
         bullets: [
           'Cline: free, Apache 2.0, Ollama and LM Studio documented',
           'Grok Build (formerly Cursor): from $8/month, cloud-based, no local-model setup documented',
           'Sourcegraph Cody: end of life January 31, 2027',
           'Tabnine: Enterprise plans only, SaaS or private installation',
-          'Devin Desktop (formerly Windsurf): free tier, Pro $20/month, hosted models',
+          'Devin Desktop (formerly Windsurf): free tier, Pro $20/month, no Ollama or LM Studio option documented',
         ],
       },
     },
@@ -48,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: 'Product Status',
-        content: 'Continue.dev is discontinued (Cursor acquired its team; final release June 19, 2026). Cursor was [renamed Grok Build](https://grok.com/news/cursor-is-now-grok-build) on November 30, 2026. Windsurf was [renamed Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) on June 2, 2026. Cline [joined Replit](https://cline.bot/announcement) on December 16, 2026. Sourcegraph Cody Free and Pro ended on July 23, 2025. Tricentis acquired Tabnine (announced July 30, 2026). Sourcegraph Cody reaches end of life on January 31, 2027 ([announcement](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), so it is not a new purchase.',
+        content: 'Continue.dev is discontinued (the project says it joined Cursor; its repository is read-only). Cursor was [renamed Grok Build](https://grok.com/news/cursor-is-now-grok-build) on November 30, 2026. Windsurf was [renamed Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) on June 2, 2026. Cline [announced on December 16, 2026](https://cline.bot/announcement) that it is joining Replit. Sourcegraph Cody Free and Pro ended on July 23, 2025. Tricentis acquired Tabnine (announced July 30, 2026). Sourcegraph Cody reaches end of life on January 31, 2027 ([announcement](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), so it is not a new purchase.',
         callouts: [
           {
             type: '📋 Verified Data',
@@ -68,19 +69,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 BEST LOCAL-FIRST PICK: Cline',
-            text: 'Why: free, Apache 2.0, documented with Ollama and LM Studio. VS Code extension, JetBrains plugin, CLI and desktop app. It works as an agent that edits files and runs commands with your approval, not as inline autocomplete. Cline joined Replit on December 16, 2026 and closed new account sign-ups; local models need no account. PromptQuorum has not tested Cline with the models in this guide.',
+            text: 'Why: free, Apache 2.0, documented with Ollama and LM Studio. VS Code extension, JetBrains plugin, CLI and desktop app. It works as an agent that edits files and runs commands with your approval, not as inline autocomplete. Cline announced on December 16, 2026 that it is joining Replit and closed new account sign-ups; local models need no account. PromptQuorum has not tested Cline with the models in this guide.',
           },
           {
             type: '💎 EDITOR WITH BUILT-IN AUTOCOMPLETE: Grok Build (formerly Cursor)',
-            text: 'Why: from $8/month for a complete AI editor with Tab completion. It is cloud-based: requests pass through its servers and no local-model setup is documented.',
+            text: 'Why: from $8/month for a cloud AI editor with Tab completion. It is cloud-based: requests pass through its servers and no local-model setup is documented.',
           },
           {
             type: '🔒 FOR PRIVATE INSTALLATION: Tabnine',
-            text: 'Why: Tabnine documents an Enterprise private installation on premises or in a VPC, with models trained on permissively licensed code. Price on request.',
+            text: 'Why: Tabnine documents an Enterprise private installation on premises or in a VPC. No public price.',
           },
           {
             type: '🔁 FORMER WINDSURF USERS: Devin Desktop',
-            text: 'Why: free tier and Pro at $20/month. The vendor documents hosted models and no Ollama or LM Studio option.',
+            text: 'Why: free tier and Pro at $20/month. The vendor documents no Ollama or LM Studio option.',
           },
         ],
       },
@@ -91,7 +92,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Code can stay on your machine',
           'No per-request fee for a local model (hardware cost aside)',
-          'Works offline once the model is downloaded',
           'No network round-trip to a cloud model',
           'No vendor usage limits on local inference',
         ],
@@ -144,13 +144,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Price: 'Enterprise; ends 2027-01-31',
             'Local LLM': '⚠️ Admin-configured endpoints',
             IDEs: 'VS Code, JetBrains, Visual Studio',
-            'Open Source': '⚠️ Archived snapshot only',
+            'Open Source': '⚠️ Not stated',
             'Team Features': '✅ Yes',
-            'Best For': 'Existing customers only',
+            'Best For': 'Not for new projects',
           },
           {
             Tool: '[Tabnine](https://docs.tabnine.com)',
-            Price: 'Enterprise, on request',
+            Price: 'Enterprise; no public price',
             'Local LLM': '✅ Private installation',
             IDEs: 'VS Code, JetBrains, Eclipse, Visual Studio',
             'Open Source': '❌ Closed',
@@ -180,17 +180,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev: Legacy Option for Existing Setups',
-        content: '**Continue.dev is discontinued: Cursor (now Grok Build) acquired its team in June 2026, the final release was v2.0.0 on June 19, 2026, and the repository is read-only. It still runs against Ollama but receives no fixes or security updates.**\n\nContinue is an open-source coding agent that treated local models as a first-class target. If you already use it, it keeps working against your Ollama or LM Studio endpoint. Start new projects with another tool, for example Cline.\n\n### Specifications\n- **Price:** Free\n- **License:** Apache 2.0\n- **Interfaces:** VS Code extension, JetBrains plugin, CLI\n- **Local models:** Ollama, LM Studio, llama.cpp, vLLM, OpenAI-compatible endpoints\n- **Maintenance:** none; the [repository README](https://github.com/continuedev/continue) says it is read-only\n\n### Avoid if\nYou start a new project or need security updates.',
+        content: '**Continue.dev is discontinued: the project says it joined Cursor (now Grok Build), and its repository is read-only. It lists Ollama as a provider but is no longer maintained, so no fixes are expected.**\n\nContinue is an open-source coding agent whose documentation lists Ollama, LM Studio and llama.cpp as model providers. Start new projects with another tool, for example Cline.\n\n### Specifications\n- **Price:** Free\n- **License:** Apache 2.0\n- **Interfaces:** VS Code extension, JetBrains plugin, CLI\n- **Local models:** Ollama, LM Studio, llama.cpp\n- **Maintenance:** none; the [repository README](https://github.com/continuedev/continue) says it is read-only\n\n### Avoid if\nYou start a new project or need security updates.',
         items: [
           'Free and open source (Apache 2.0)',
-          'Ollama, LM Studio, llama.cpp, vLLM',
-          'Works offline with local models',
+          'Ollama, LM Studio, llama.cpp',
           'Repository is read-only',
-          'No fixes or security updates after v2.0.0',
+          'No longer maintained (repository read-only)',
           'Free alternative: Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline: Free Local-First Option', content: 'Cline is an open-source coding agent for VS Code, JetBrains IDEs, the terminal and a desktop app. It creates and edits files, runs commands and uses tools with your approval ([README](https://github.com/cline/cline)). Its [local models documentation](https://docs.cline.bot/running-models-locally/overview) covers Ollama and LM Studio.\n\n**Cline joined Replit on December 16, 2026.** According to the [announcement](https://cline.bot/announcement), new account sign-ups are closed, existing Cline credits and ClinePass can be used until January 15, 2027, and the source code stays on GitHub under Apache 2.0. Local models need no account or API key.\n\n### Specifications\n- **Price:** Free and open source\n- **License:** Apache 2.0 The JetBrains plugin is not open source ([README](https://github.com/cline/cline)).\n- **Latest VS Code release checked:** v4.1.30, December 16, 2026\n- **Interfaces:** VS Code extension, JetBrains plugin, CLI, desktop app (macOS and Windows)\n- **Local models:** Ollama and LM Studio, per the Cline docs\n\n### Strengths\n- Open source, documented local setup\n- Human approval for file edits and commands\n\n### Weaknesses\n- Agent workflow rather than inline Tab autocomplete\n- Local models need enough memory and context for agent tasks\n- The long-term development pace after the move to Replit is not known\n\n### Best for\nDevelopers who want a free assistant that runs against a local model.\n\n### Avoid if\nYou mainly want inline autocomplete.', items: [
+      clineSection: { id: 'cline', title: 'Cline: Free Local-First Option', content: 'Cline is an open-source coding agent for VS Code, JetBrains IDEs, the terminal and a desktop app. It creates and edits files, runs commands and uses tools with your approval ([README](https://github.com/cline/cline)). Its [local models documentation](https://docs.cline.bot/running-models-locally/overview) covers Ollama and LM Studio.\n\n**Cline announced on December 16, 2026 that it is joining Replit.** According to the [announcement](https://cline.bot/announcement), new account sign-ups are closed, existing Cline credits and ClinePass can be used until January 15, 2027, and the source code stays on GitHub under Apache 2.0. Local models need no account or API key.\n\n### Specifications\n- **Price:** Free and open source\n- **License:** Apache 2.0 The JetBrains plugin is not open source ([README](https://github.com/cline/cline)).\n- **Latest VS Code release checked:** v4.1.30, December 16, 2026\n- **Interfaces:** VS Code extension, JetBrains plugin, CLI, desktop app (macOS and Windows)\n- **Local models:** Ollama and LM Studio, per the Cline docs\n\n### Strengths\n- Open source, documented local setup\n- Human approval for file edits and commands\n\n### Weaknesses\n- Agent workflow rather than inline Tab autocomplete\n- Local models need enough memory and context for agent tasks\n- The long-term development pace after the move to Replit is not known\n\n### Best for\nDevelopers who want a free assistant that runs against a local model.\n\n### Avoid if\nYou mainly want inline autocomplete.', items: [
         'Free, Apache 2.0',
         'Joined Replit; new account sign-ups closed',
         'VS Code, JetBrains, CLI and desktop app',
@@ -200,21 +199,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build (formerly Cursor): Editor with Built-In Autocomplete',
-        content: 'Grok Build is the AI code editor formerly called Cursor; SpaceXSI [renamed it on November 30, 2026](https://grok.com/news/cursor-is-now-grok-build). It offers Tab completion, agents and a terminal interface.\n\nIt is not a local option. The [API key documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) says your own keys (OpenAI, Anthropic, Google, Azure, AWS Bedrock) work only with chat models, Tab completion keeps using built-in models, and all requests are routed through Grok Build\'s servers. We found no documented setting for an Ollama or LM Studio endpoint.\n\n### Specifications\n- **Price:** Free (limited), Plus $8, Premium $30, Super $100, Ultra $200 per month ([pricing](https://grok.com/pricing))\n- **Models:** Plus includes Grok Build\'s own models only; third-party models and own API keys need Premium or higher, billed separately ([plans](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Local models:** none documented\n- **Open source:** closed\n\n### Strengths\n- Complete editor with built-in Tab completion\n- Little configuration needed\n\n### Weaknesses\n- Cloud-based; no fully local setup\n- Closed source\n\n### Best for\nDevelopers who want a finished cloud editor and accept that code is processed on vendor servers.\n\n### Avoid if\nYour code must stay on your machine or you want open source.',
+        content: 'Grok Build is the AI code editor formerly called Cursor; SpaceXSI [renamed it on November 30, 2026](https://grok.com/news/cursor-is-now-grok-build). It offers Tab completion, agents and a terminal interface.\n\nIt is not a local option. The [API key documentation](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) says your own keys (OpenAI, Anthropic, Google, Azure, AWS Bedrock) work only with chat models, Tab completion keeps using built-in models, and all requests are routed through Grok Build\'s servers. We found no documented setting for an Ollama or LM Studio endpoint.\n\n### Specifications\n- **Price:** Free (limited), Plus $8, Premium $30, Super $100, Ultra $200 per month ([pricing](https://grok.com/pricing))\n- **Models:** Plus includes Grok Build\'s own models only; Plus excludes your own API keys; third-party models need Premium or higher, billed separately ([plans](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Local models:** none documented\n\n### Strengths\n- Complete editor with built-in Tab completion\n- Little configuration needed\n\n### Weaknesses\n- Cloud-based; no fully local setup\n\n### Best for\nDevelopers who want a finished cloud editor and accept that code is processed on vendor servers.\n\n### Avoid if\nYour code must stay on your machine or you want open source.',
         items: [
           'Formerly Cursor, renamed November 30, 2026',
           'From $8/month (limited free plan)',
           'Built-in Tab completion',
-          'Own API keys: Premium and higher, chat models only',
+          'Own API keys: not on Plus, chat models only',
           'No local-model setup documented',
-          'Closed source',
           'Requests pass through vendor servers',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: End of Life in 2027',
-        content: '**Sourcegraph Cody reaches end of life on January 31, 2027**, Sourcegraph [announced on November 9, 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Do not buy or set it up as a new tool. Cody Free and Cody Pro already ended on July 23, 2025; until the end date Cody was sold as part of Sourcegraph Enterprise.\n\nCody uses codebase-wide context from Sourcegraph search, which helps with large refactorings and multi-file changes. Administrators can [configure models](https://sourcegraph.com/docs/cody/enterprise/model-configuration) with their own keys or an OpenAI-compatible endpoint. The older [Ollama setup](https://sourcegraph.com/docs/cody/capabilities/ollama) was experimental and tied to the discontinued Free and Pro plans.\n\n### Specifications\n- **Status:** end of life on January 31, 2027\n- **IDE support:** VS Code, JetBrains, Visual Studio\n- **Models:** vendor models such as Claude and Gemini, or administrator-configured providers ([list](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **Deployment:** single-tenant cloud or self-hosted\n\n### Strengths\n- Codebase-wide context\n- Enterprise admin and security controls\n\n### Weaknesses\n- No plan for individuals\n- Local models only through administrator setup\n\n### Best for\nExisting customers planning their move before the end date.\n\n### Avoid if\nYou are choosing a new tool.',
+        content: '**Sourcegraph Cody reaches end of life on January 31, 2027**, Sourcegraph [announced on November 9, 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Do not buy or set it up as a new tool. Cody Free and Cody Pro already ended on July 23, 2025; until the end date Cody was sold as part of Sourcegraph Enterprise.\n\nCody uses codebase-wide context from Sourcegraph search, which helps with large refactorings and multi-file changes. Administrators can [configure models](https://sourcegraph.com/docs/cody/enterprise/model-configuration) with their own keys or an OpenAI-compatible endpoint. The older [Ollama setup](https://sourcegraph.com/docs/cody/capabilities/ollama) was experimental and tied to the discontinued Free and Pro plans.\n\n### Specifications\n- **Status:** end of life on January 31, 2027\n- **IDE support:** VS Code, JetBrains, Visual Studio\n- **Models:** vendor models such as Claude and Gemini, or administrator-configured providers ([list](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### Strengths\n- Codebase-wide context\n- Enterprise admin and security controls\n\n### Weaknesses\n- No plan for individuals\n- Local models only through administrator setup\n\n### Best for\nExisting customers planning their move before the end date.\n\n### Avoid if\nYou are choosing a new tool.',
         items: [
           'End of life January 31, 2027',
           'Not a new purchase',
@@ -228,36 +226,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine: Private Installation for Enterprises',
-        content: 'Tricentis [announced on July 30, 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) that it acquired Tabnine. Tabnine\'s [documentation](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) lists two plans, Enterprise (SaaS) and Enterprise (private installation). We found no current public price, and the free Basic plan ended in April 2025.\n\nTabnine offers code completions, chat and an agent. Its documentation says its models are trained only on permissively licensed open-source code, and private installations can run on premises or in a VPC.\n\n### Specifications\n- **Price:** Enterprise, on request\n- **IDE support:** VS Code, JetBrains IDEs, Eclipse, Visual Studio\n- **Local models:** private installation with private model endpoints\n- **Compliance:** the documentation states SOC 2 and GDPR compliance\n- **Open source:** closed\n\n### Strengths\n- Private installation keeps code on your infrastructure\n- Completions, chat and agent\n\n### Weaknesses\n- No individual or free plan documented\n- Private installation needs your own infrastructure\n\n### Best for\nRegulated organizations that need a private installation.\n\n### Avoid if\nYou are an individual developer looking for a free local setup.',
+        content: 'Tricentis [announced on July 30, 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) that it acquired Tabnine. Tabnine\'s [documentation](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) lists two plans, Enterprise (SaaS) and Enterprise (private installation). We found no current public price.\n\nIts documentation says private installations can run on premises or in a VPC.\n\n### Specifications\n- **Price:** no public price\n- **IDE support:** VS Code, JetBrains IDEs, Eclipse, Visual Studio\n- **Local models:** private installation (on premises or VPC)\n\n### Strengths\n- Private installation keeps code on your infrastructure\n\n### Weaknesses\n- No individual or free plan documented\n- Private installation needs your own infrastructure\n\n### Best for\nRegulated organizations that need a private installation.\n\n### Avoid if\nYou are an individual developer looking for a free local setup.',
         items: [
           'Enterprise plans only',
           'SaaS or private installation',
           'Owned by Tricentis since 2026',
-          'Completions, chat and agent',
-          'Models trained on permissively licensed code',
-          'SOC 2 stated in vendor documentation',
-          'No free plan',
+          'No free plan documented',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop (formerly Windsurf)',
-        content: '**Windsurf is now [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renamed June 2, 2026).** The [product page](https://devin.ai/desktop) lists Free at $0, Pro at $20, Max at $200 and Teams at $80 per month. Codeium, the earlier name of Windsurf, is the same product line.\n\nThe vendor\'s product and model pages document hosted models; we found no Ollama or LM Studio option there, so we do not count it as a local tool.\n\n### Specifications\n- **Price:** Free, or $20/month Pro\n- **Local models:** none documented\n- **Open source:** closed\n\n### Best for\nFormer Windsurf or Codeium users who want an IDE with hosted agents.\n\n### Avoid if\nYou need a local model (see Cline).',
+        content: '**Windsurf is now [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renamed June 2, 2026).** The [product page](https://devin.ai/desktop) lists Free at $0, Pro at $20, Max at $200 and Teams at $80 per month.\n\nThe vendor\'s product and model pages document no Ollama or LM Studio option, so we do not count it as a local tool.\n\n### Specifications\n- **Price:** Free, or $20/month Pro\n- **Local models:** none documented\n\n### Best for\nFormer Windsurf users who want an IDE with hosted agents.\n\n### Avoid if\nYou need a local model (see Cline).',
         items: [
           'Free tier and $20/month Pro',
-          'Formerly Windsurf, before that Codeium',
+          'Formerly Windsurf',
           'No local-model setup documented',
-          'Closed source',
           'Not tested by PromptQuorum',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: 'Local LLM Integration Depth',
-        content: 'Not all "local LLM support" is the same. This section states what each vendor documents.\n\n**Cline: documented local setup.** Ollama and LM Studio are providers in Cline, which recommends turning on Compact Prompt and keeping tasks focused ([docs](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: local-first, frozen.** Local support stays at the final release.\n\n**Grok Build (formerly Cursor): none documented.** Own API keys cover hosted providers, for chat models only.\n\n**Sourcegraph Cody: administrator setup.** Enterprise admins can point models at an OpenAI-compatible endpoint.\n\n**Tabnine: private installation.** Enterprise customers can use private model endpoints.\n\n**Devin Desktop: none documented.**\n\n**GitHub Copilot: chat models in VS Code.** VS Code can add models from providers such as Ollama ([docs](https://code.visualstudio.com/docs/agent-customization/language-models)); inline completions with local models are not documented there.',
+        content: 'Not all "local LLM support" is the same. This section states what each vendor documents.\n\n**Cline: documented local setup.** Ollama and LM Studio are providers in Cline, which recommends turning on Compact Prompt and keeping tasks focused ([docs](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: frozen.** Its documentation lists Ollama, LM Studio and llama.cpp as providers; development has stopped.\n\n**Grok Build (formerly Cursor): none documented.** Own API keys cover hosted providers, for chat models only.\n\n**Sourcegraph Cody: administrator setup.** Enterprise admins can point models at an OpenAI-compatible endpoint.\n\n**Tabnine: private installation.** Private installations run on your infrastructure.\n\n**Devin Desktop: none documented.**\n\n**GitHub Copilot: chat models in VS Code.** VS Code can add models from providers such as Ollama ([docs](https://code.visualstudio.com/docs/agent-customization/language-models)); inline completions with local models are not documented there.',
         items: [
           'Cline: Ollama and LM Studio documented',
-          'Continue.dev: local-first design, frozen',
+          'Continue.dev: frozen, repository read-only',
           'Grok Build: no local setup documented',
           'Cody: administrator-configured endpoints (ends January 31, 2027)',
           'Tabnine: private installation',
@@ -278,7 +272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. Codebase-wide refactoring → Cline.** Its [README](https://github.com/cline/cline) describes coordinated changes across files.',
           '**8. VS Code and JetBrains in one team → Cline (free) or Tabnine (Enterprise).**',
           '**9. Want to try before paying → Cline (free) or Devin Desktop (free tier).**',
-          '**10. Used Windsurf or Codeium before → Devin Desktop (formerly Windsurf).** Hosted models, not a local setup.',
+          '**10. Used Windsurf before → Devin Desktop (formerly Windsurf).** Hosted models, not a local setup.',
         ],
       },
       quickStartSection: {
@@ -287,12 +281,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'This guide sets up Cline with a local model in VS Code, following the [Cline documentation](https://docs.cline.bot/running-models-locally/overview). The documentation suggests small or quantized models for 16–32 GB of RAM and mid-size coding models for 32–64 GB. Cline can also recommend and download a model for your hardware under Settings → Local Models.',
         items: [
           '**Step 1: Install Ollama.** Download it from ollama.com for macOS, Windows (native app) or Linux and run the installer.',
-          '**Step 2: Verify Ollama.** Open a terminal and run `ollama --version`.',
+          '**Step 2: Verify Ollama.** Open a terminal and run `ollama ls`; an empty list is fine.',
           '**Step 3: Pull a coding model.** Run `ollama pull qwen2.5-coder:14b` (about 9 GB). Choose a smaller tag if your machine has less memory.',
           '**Step 4: Test the model.** Run `ollama run qwen2.5-coder:14b "Write a Python hello world"`.',
           '**Step 5: Check the server.** Run `curl http://localhost:11434/api/tags`; your model should be listed.',
           '**Step 6: Install Cline in VS Code.** Press Cmd+Shift+X or Ctrl+Shift+X, type "Cline" and click Install.',
-          '**Step 7: Open Cline.** Click the Cline icon in the sidebar and open its settings.',
+          '**Step 7: Open Cline.** Open its settings.',
           '**Step 8: Select the provider.** Choose Ollama, keep the base URL `http://localhost:11434` and select your model.',
           '**Step 9: Turn on Compact Prompt.** In Cline Settings → Features, enable "Use Compact Prompt".',
           '**Step 10: Run a small task.** For example "write a function that reverses a string". Review and approve the changes, and start a new task when the context grows large.',
@@ -304,10 +298,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Understanding what each tool sends to servers is critical for regulated work. A local or self-hosted setup limits what leaves your machine but does not by itself establish GDPR or HIPAA compliance.',
         items: [
           '**Cline with a local model.** Inference stays on your machine. PromptQuorum has not audited Cline\'s network behavior, so check its telemetry setting.',
-          '**Continue.dev.** Local inference stays on your machine, but the read-only project receives no security updates.',
+          '**Continue.dev.** Local inference stays on your machine, but the project is no longer maintained.',
           '**Grok Build (formerly Cursor).** Requests are routed through its servers, also with your own API key. Check its privacy settings.',
-          '**Sourcegraph Cody.** Code context goes to your Sourcegraph instance and to the configured model provider; single-tenant and self-hosted deployments exist.',
-          '**Tabnine.** The SaaS plan processes code in Tabnine\'s cloud; the private installation runs on your infrastructure.',
+          '**Sourcegraph Cody.** Code context goes to your Sourcegraph instance and to the configured model provider.',
+          '**Tabnine.** Tabnine documents a SaaS plan and a private installation; ask the vendor where code is processed under each.',
           '**GitHub Copilot and Devin Desktop.** Hosted models process your code on vendor servers. A local model added to Copilot Chat in VS Code runs on your machine.',
         ],
       },
@@ -343,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there a free alternative to Continue.dev?',
-            a: 'Cline is the closest free, open-source alternative: Apache 2.0, latest VS Code release v4.1.30 (December 16, 2026), documented with Ollama and LM Studio. It joined Replit that day, so watch how releases continue.',
+            a: 'Cline is the closest free, open-source alternative: Apache 2.0, latest VS Code release v4.1.30 (December 16, 2026), documented with Ollama and LM Studio. It announced joining Replit that day, so watch how releases continue.',
           },
           {
             q: 'Which AI coding assistant has the best local LLM support?',
@@ -351,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Continue.dev still free and maintained?',
-            a: 'It is still free and open source and still runs against Ollama, but its [repository](https://github.com/continuedev/continue) is read-only. The final release was v2.0.0 on June 19, 2026.',
+            a: 'It is free and open source and its documentation lists Ollama as a provider, but its [repository](https://github.com/continuedev/continue) is read-only.',
           },
           {
             q: 'Can I use Cursor with Ollama or LM Studio?',
@@ -367,7 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What\'s the difference between Grok Build (formerly Cursor) and Cline?',
-            a: 'Grok Build is a closed, cloud-based editor with Tab completion, from $8/month. Cline is a free, open-source agent that you can point at Ollama or LM Studio.',
+            a: 'Grok Build is a cloud-based editor with Tab completion, from $8/month. Cline is a free, open-source agent that you can point at Ollama or LM Studio.',
           },
           {
             q: 'Is Tabnine self-hosted worth the enterprise cost?',
@@ -379,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much VRAM do I need for local AI code completion?',
-            a: 'As a guide: 8 GB for 7B models, 12 GB for 14B models and 24 GB for about 30B models. Running on the CPU works but is much slower.',
+            a: 'As a guide, the Ollama library lists Qwen2.5-Coder 7B at 4.7 GB, 14B at 9 GB and Qwen3-Coder 30B at 19 GB; leave extra room for the context window. Running on the CPU works but is much slower.',
           },
           {
             q: 'Does Continue.dev work in JetBrains IDEs?',
@@ -387,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How does Devin Desktop (formerly Windsurf) compare to Grok Build (formerly Cursor)?',
-            a: 'Both are closed editors with a free tier. Devin Desktop Pro costs $20/month; Grok Build starts at $8/month. Neither documents a local-model setup.',
+            a: 'Both offer a free tier. Devin Desktop Pro costs $20/month; Grok Build starts at $8/month. Neither documents a local-model setup.',
           },
           {
             q: 'Is local LLM code completion fast enough for real-time autocomplete?',
@@ -395,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can my company audit Cursor (now Grok Build) or Cody for data privacy?',
-            a: 'Both vendors publish security documentation, and Sourcegraph Enterprise includes admin and security controls. Ask each vendor for current audit reports. Cody reaches end of life on January 31, 2027.',
+            a: 'Sourcegraph Enterprise lists admin and security controls. Ask each vendor for current audit reports. Cody reaches end of life on January 31, 2027.',
           },
           {
             q: 'What\'s the best coding model to run locally in 2026?',
@@ -407,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does any AI coding tool work fully offline?',
-            a: 'Cline with a local Ollama model works offline once the model is downloaded; so does the unmaintained Continue.dev. Cloud editors need a connection.',
+            a: 'According to its [documentation](https://lmstudio.ai/docs/app/offline), LM Studio can run without an internet connection. PromptQuorum has not tested a fully offline coding setup. Cloud editors need a connection.',
           },
           {
             q: 'How do I switch from GitHub Copilot to a local alternative?',
@@ -454,23 +448,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Mejor asistente de código IA para LLM local 2026: Cline vs Grok Build (Cursor) vs Cody comparados',
     seoTitle: 'Mejor asistente de código IA e IDE para LLM local 2026',
     metaDescription: '¿Qué IA local usar para programar? Cline es gratis, de código abierto y funciona con Ollama o LM Studio. Compara Grok Build (Cursor), Cody, Tabnine y Devin.',
-    intro: '**Para una configuración local, elige Cline (gratis, Apache 2.0) con Ollama o LM Studio.** Cline se unió a Replit el 16 de diciembre de 2026: ya no se pueden crear cuentas nuevas de Cline, el código fuente sigue en GitHub y los modelos locales no necesitan cuenta ni clave API ([anuncio](https://cline.bot/announcement)). Grok Build, antes Cursor (desde $8/mes), es un editor en la nube pulido con autocompletado Tab integrado, pero no documenta ninguna configuración con modelos locales. Sourcegraph Cody llega al final de su vida útil el 31 de enero de 2027 ([anuncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), así que no conviene contratarlo ahora. Tabnine, ahora propiedad de Tricentis, solo documenta planes Enterprise, incluida la instalación privada. Devin Desktop, antes Windsurf (nivel gratuito, Pro $20/mes), documenta modelos alojados. Continue.dev todavía funciona con Ollama, pero está en modo de solo lectura y no recibe correcciones. Esta guía compara estas herramientas para desarrolladores que quieren Ollama, LM Studio o llama.cpp, no solo APIs en la nube: precio, configuración local, IDE y privacidad.',
+    intro: '**Para una configuración local, elige Cline (gratis, Apache 2.0) con Ollama o LM Studio.** Cline anunció el 16 de diciembre de 2026 que se une a Replit: ya no se pueden crear cuentas nuevas de Cline, el código fuente sigue en GitHub y los modelos locales no necesitan cuenta ni clave API ([anuncio](https://cline.bot/announcement)). Grok Build, antes Cursor (desde $8/mes), es un editor en la nube con autocompletado Tab, pero no documenta ninguna configuración con modelos locales. Sourcegraph Cody llega al final de su vida útil el 31 de enero de 2027 ([anuncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), así que no conviene contratarlo ahora. Tabnine, ahora propiedad de Tricentis, solo documenta planes Enterprise, incluida la instalación privada. Devin Desktop, antes Windsurf (nivel gratuito, Pro $20/mes), no documenta ninguna opción de Ollama ni de LM Studio. Continue.dev enumera Ollama como proveedor, pero está en modo de solo lectura y ya no se mantiene. Esta guía compara estas herramientas para desarrolladores que quieren Ollama, LM Studio o llama.cpp, no solo APIs en la nube: precio, configuración local, IDE y privacidad.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Cline es la opción gratuita y de código abierto para programar con un modelo local mediante Ollama o LM Studio.** Estado de los productos: Continue.dev está en solo lectura, Cursor ahora es Grok Build, Windsurf ahora es Devin Desktop, Cline se unió a Replit y Cody deja de existir el 31 de enero de 2027.',
+    leadAnswerBlock: '**Cline es la opción gratuita y de código abierto para programar con un modelo local mediante Ollama o LM Studio.** Estado de los productos: Continue.dev está en solo lectura, Cursor ahora es Grok Build, Windsurf ahora es Devin Desktop, Cline anunció que se une a Replit y Cody deja de existir el 31 de enero de 2027.',
     quickAnswerTop: {
       es: {
         question: '¿Qué asistente de código IA funciona mejor con LLM locales?',
-        answer: 'Cline es la opción gratuita para quien prioriza lo local: es de código abierto (Apache 2.0), su documentación cubre Ollama y LM Studio, y los modelos locales no necesitan cuenta ni clave API. Se unió a Replit el 16 de diciembre de 2026 y cerró el registro de cuentas nuevas. Grok Build (antes Cursor), Devin Desktop (antes Windsurf) y editores en la nube similares no documentan una configuración totalmente local. Continue.dev aún funciona con Ollama, pero está en solo lectura.',
+        answer: 'Cline es la opción gratuita para quien prioriza lo local: es de código abierto (Apache 2.0), su documentación cubre Ollama y LM Studio, y los modelos locales no necesitan cuenta ni clave API. Anunció el 16 de diciembre de 2026 que se une a Replit y cerró el registro de cuentas nuevas. Grok Build (antes Cursor), Devin Desktop (antes Windsurf) y editores en la nube similares no documentan una configuración totalmente local. Continue.dev enumera Ollama como proveedor, pero está en solo lectura.',
         bullets: [
           'Cline: gratis, Apache 2.0, Ollama y LM Studio documentados',
           'Grok Build (antes Cursor): desde $8/mes, basado en la nube, sin configuración local documentada',
           'Sourcegraph Cody: fin de vida el 31 de enero de 2027',
           'Tabnine: solo planes Enterprise, SaaS o instalación privada',
-          'Devin Desktop (antes Windsurf): nivel gratuito, Pro $20/mes, modelos alojados',
+          'Devin Desktop (antes Windsurf): nivel gratuito, Pro $20/mes, sin opción de Ollama ni LM Studio documentada',
         ],
       },
     },
@@ -493,7 +487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: 'Estado de los productos',
-        content: 'Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final el 19 de junio de 2026). Cursor [pasó a llamarse Grok Build](https://grok.com/news/cursor-is-now-grok-build) el 30 de noviembre de 2026. Windsurf [pasó a llamarse Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) el 2 de junio de 2026. Cline [se unió a Replit](https://cline.bot/announcement) el 16 de diciembre de 2026. Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025. Tricentis adquirió Tabnine (anunciado el 30 de julio de 2026). Sourcegraph Cody llega al final de su vida útil el 31 de enero de 2027 ([anuncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), así que no conviene contratarlo ahora.',
+        content: 'Continue.dev está descontinuado (Cursor adquirió a su equipo; versión final el 19 de junio de 2026). Cursor [pasó a llamarse Grok Build](https://grok.com/news/cursor-is-now-grok-build) el 30 de noviembre de 2026. Windsurf [pasó a llamarse Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) el 2 de junio de 2026. Cline [anunció el 16 de diciembre de 2026](https://cline.bot/announcement) que se une a Replit. Sourcegraph Cody Free y Pro terminaron el 23 de julio de 2025. Tricentis adquirió Tabnine (anunciado el 30 de julio de 2026). Sourcegraph Cody llega al final de su vida útil el 31 de enero de 2027 ([anuncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), así que no conviene contratarlo ahora.',
         callouts: [
           {
             type: '📋 Datos verificados',
@@ -513,19 +507,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 MEJOR OPCIÓN LOCAL: Cline',
-            text: 'Por qué: gratis, Apache 2.0, documentado con Ollama y LM Studio. Extensión de VS Code, plugin de JetBrains, CLI y app de escritorio. Funciona como un agente que edita archivos y ejecuta comandos con tu aprobación, no como autocompletado en línea. Se unió a Replit el 16 de diciembre de 2026 y cerró las cuentas nuevas; los modelos locales no necesitan cuenta. PromptQuorum no ha probado Cline con los modelos de esta guía.',
+            text: 'Por qué: gratis, Apache 2.0, documentado con Ollama y LM Studio. Extensión de VS Code, plugin de JetBrains, CLI y app de escritorio. Funciona como un agente que edita archivos y ejecuta comandos con tu aprobación, no como autocompletado en línea. Anunció el 16 de diciembre de 2026 que se une a Replit y cerró las cuentas nuevas; los modelos locales no necesitan cuenta. PromptQuorum no ha probado Cline con los modelos de esta guía.',
           },
           {
             type: '💎 EDITOR CON AUTOCOMPLETADO INTEGRADO: Grok Build (antes Cursor)',
-            text: 'Por qué: desde $8/mes, un editor de IA completo con autocompletado Tab. Funciona en la nube: las peticiones pasan por sus servidores y no hay configuración de modelos locales documentada.',
+            text: 'Por qué: desde $8/mes, un editor de IA en la nube con autocompletado Tab. Funciona en la nube: las peticiones pasan por sus servidores y no hay configuración de modelos locales documentada.',
           },
           {
             type: '🔒 PARA INSTALACIÓN PRIVADA: Tabnine',
-            text: 'Por qué: documenta una instalación privada Enterprise en tus servidores o en una VPC, con modelos entrenados con código de licencia permisiva. Precio a consultar.',
+            text: 'Por qué: documenta una instalación privada Enterprise en tus servidores o en una VPC, con modelos entrenados con código de licencia permisiva. Sin precio público.',
           },
           {
             type: '🔁 ANTIGUOS USUARIOS DE WINDSURF: Devin Desktop',
-            text: 'Por qué: nivel gratuito y Pro a $20/mes. El proveedor documenta modelos alojados y ninguna opción de Ollama o LM Studio.',
+            text: 'Por qué: nivel gratuito y Pro a $20/mes. El proveedor no documenta ninguna opción de Ollama ni de LM Studio.',
           },
         ],
       },
@@ -536,7 +530,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'El código puede quedarse en tu equipo',
           'Sin coste por petición con un modelo local (aparte del hardware)',
-          'Funciona sin conexión una vez descargado el modelo',
           'Sin viaje de red a un modelo en la nube',
           'Sin límites de uso del proveedor en la inferencia local',
         ],
@@ -589,13 +582,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Precio: 'Enterprise; termina 2027-01-31',
             'LLM local': '⚠️ Endpoints configurados por el administrador',
             IDE: 'VS Code, JetBrains, Visual Studio',
-            'Código abierto': '⚠️ Solo una copia archivada',
+            'Código abierto': '⚠️ No indicado',
             'Funciones de equipo': '✅ Sí',
-            'Ideal para': 'Solo clientes actuales',
+            'Ideal para': 'No para proyectos nuevos',
           },
           {
             Herramienta: '[Tabnine](https://docs.tabnine.com)',
-            Precio: 'Enterprise, a consultar',
+            Precio: 'Enterprise; sin precio público',
             'LLM local': '✅ Instalación privada',
             IDE: 'VS Code, JetBrains, Eclipse, Visual Studio',
             'Código abierto': '❌ Cerrado',
@@ -625,17 +618,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev: opción heredada para instalaciones existentes',
-        content: '**Continue.dev está descontinuado: Cursor (ahora Grok Build) adquirió a su equipo en junio de 2026, la versión final fue v2.0.0 del 19 de junio de 2026 y el repositorio es de solo lectura. Todavía funciona con Ollama, pero no recibe correcciones ni actualizaciones de seguridad.**\n\nContinue es un agente de código abierto que trató los modelos locales como objetivo principal. Si ya lo usas, sigue funcionando con tu endpoint de Ollama o LM Studio. Para proyectos nuevos usa otra herramienta, por ejemplo Cline.\n\n### Especificaciones\n- **Precio:** gratis\n- **Licencia:** Apache 2.0\n- **Interfaces:** extensión de VS Code, plugin de JetBrains, CLI\n- **Modelos locales:** Ollama, LM Studio, llama.cpp, vLLM, endpoints compatibles con OpenAI\n- **Mantenimiento:** ninguno; el [README del repositorio](https://github.com/continuedev/continue) indica que es de solo lectura\n\n### Evítalo si\nEmpiezas un proyecto nuevo o necesitas actualizaciones de seguridad.',
+        content: '**Continue.dev está descontinuado: el proyecto dice que se unió a Cursor (ahora Grok Build) y su repositorio es de solo lectura. Enumera Ollama como proveedor, pero ya no se mantiene, así que no se esperan correcciones.**\n\nContinue es un agente de código abierto cuya documentación enumera Ollama, LM Studio y llama.cpp como proveedores de modelos. Para proyectos nuevos usa otra herramienta, por ejemplo Cline.\n\n### Especificaciones\n- **Precio:** gratis\n- **Licencia:** Apache 2.0\n- **Interfaces:** extensión de VS Code, plugin de JetBrains, CLI\n- **Modelos locales:** Ollama, LM Studio, llama.cpp\n- **Mantenimiento:** ninguno; el [README del repositorio](https://github.com/continuedev/continue) indica que es de solo lectura\n\n### Evítalo si\nEmpiezas un proyecto nuevo o necesitas actualizaciones de seguridad.',
         items: [
           'Gratis y de código abierto (Apache 2.0)',
-          'Ollama, LM Studio, llama.cpp, vLLM',
-          'Funciona sin conexión con modelos locales',
+          'Ollama, LM Studio, llama.cpp',
           'El repositorio es de solo lectura',
-          'Sin correcciones ni parches tras v2.0.0',
+          'Ya no se mantiene (repositorio de solo lectura)',
           'Alternativa gratuita: Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline: opción local gratuita', content: 'Cline es un agente de código abierto para VS Code, los IDE de JetBrains, la terminal y una app de escritorio. Crea y edita archivos, ejecuta comandos y usa herramientas con tu aprobación ([README](https://github.com/cline/cline)). Su [documentación de modelos locales](https://docs.cline.bot/running-models-locally/overview) cubre Ollama y LM Studio.\n\n**Cline se unió a Replit el 16 de diciembre de 2026.** Según el [anuncio](https://cline.bot/announcement), el registro de cuentas nuevas está cerrado, los créditos de Cline y ClinePass existentes pueden usarse hasta el 15 de enero de 2027 y el código fuente sigue en GitHub bajo Apache 2.0. Los modelos locales no necesitan cuenta ni clave API.\n\n### Especificaciones\n- **Precio:** gratis y de código abierto\n- **Licencia:** Apache 2.0 El plugin de JetBrains no es de código abierto ([README](https://github.com/cline/cline)).\n- **Última versión de VS Code revisada:** v4.1.30, 16 de diciembre de 2026\n- **Interfaces:** extensión de VS Code, plugin de JetBrains, CLI, app de escritorio (macOS y Windows)\n- **Modelos locales:** Ollama y LM Studio, según la documentación de Cline\n\n### Puntos fuertes\n- Código abierto y configuración local documentada\n- Aprobación humana para cambios de archivos y comandos\n\n### Puntos débiles\n- Trabaja como agente, no como autocompletado Tab en línea\n- Los modelos locales necesitan memoria y contexto suficientes para tareas de agente\n- No se sabe cuál será el ritmo de desarrollo tras el paso a Replit\n\n### Ideal para\nQuienes quieren un asistente gratuito con un modelo local.\n\n### Evítalo si\nLo que más quieres es autocompletado en línea.', items: [
+      clineSection: { id: 'cline', title: 'Cline: opción local gratuita', content: 'Cline es un agente de código abierto para VS Code, los IDE de JetBrains, la terminal y una app de escritorio. Crea y edita archivos, ejecuta comandos y usa herramientas con tu aprobación ([README](https://github.com/cline/cline)). Su [documentación de modelos locales](https://docs.cline.bot/running-models-locally/overview) cubre Ollama y LM Studio.\n\n**Cline anunció el 16 de diciembre de 2026 que se une a Replit.** Según el [anuncio](https://cline.bot/announcement), el registro de cuentas nuevas está cerrado, los créditos de Cline y ClinePass existentes pueden usarse hasta el 15 de enero de 2027 y el código fuente sigue en GitHub bajo Apache 2.0. Los modelos locales no necesitan cuenta ni clave API.\n\n### Especificaciones\n- **Precio:** gratis y de código abierto\n- **Licencia:** Apache 2.0 El plugin de JetBrains no es de código abierto ([README](https://github.com/cline/cline)).\n- **Última versión de VS Code revisada:** v4.1.30, 16 de diciembre de 2026\n- **Interfaces:** extensión de VS Code, plugin de JetBrains, CLI, app de escritorio (macOS y Windows)\n- **Modelos locales:** Ollama y LM Studio, según la documentación de Cline\n\n### Puntos fuertes\n- Código abierto y configuración local documentada\n- Aprobación humana para cambios de archivos y comandos\n\n### Puntos débiles\n- Trabaja como agente, no como autocompletado Tab en línea\n- Los modelos locales necesitan memoria y contexto suficientes para tareas de agente\n- No se sabe cuál será el ritmo de desarrollo tras el paso a Replit\n\n### Ideal para\nQuienes quieren un asistente gratuito con un modelo local.\n\n### Evítalo si\nLo que más quieres es autocompletado en línea.', items: [
         'Gratis, Apache 2.0',
         'Unido a Replit; sin cuentas nuevas',
         'VS Code, JetBrains, CLI y app de escritorio',
@@ -645,21 +637,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build (antes Cursor): editor con autocompletado integrado',
-        content: 'Grok Build es el editor de código con IA que antes se llamaba Cursor; SpaceXSI [le cambió el nombre el 30 de noviembre de 2026](https://grok.com/news/cursor-is-now-grok-build). Ofrece autocompletado Tab, agentes y una interfaz de terminal.\n\nNo es una opción local. La [documentación de claves API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) indica que tus propias claves (OpenAI, Anthropic, Google, Azure, AWS Bedrock) solo funcionan con modelos de chat, el autocompletado Tab sigue usando modelos integrados y todas las peticiones pasan por los servidores de Grok Build. No encontramos ningún ajuste documentado para un endpoint de Ollama o LM Studio.\n\n### Especificaciones\n- **Precio:** Free (limitado), Plus $8, Premium $30, Super $100, Ultra $200 al mes ([precios](https://grok.com/pricing))\n- **Modelos:** Plus incluye solo los modelos propios de Grok Build; los modelos de terceros y las claves propias requieren Premium o superior y se facturan aparte ([planes](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Modelos locales:** sin documentar\n- **Código abierto:** no\n\n### Puntos fuertes\n- Editor completo con autocompletado Tab integrado\n- Poca configuración\n\n### Puntos débiles\n- Basado en la nube; sin configuración totalmente local\n- Código cerrado\n\n### Ideal para\nQuienes quieren un editor en la nube terminado y aceptan que el código se procese en servidores del proveedor.\n\n### Evítalo si\nTu código debe quedarse en tu equipo o quieres código abierto.',
+        content: 'Grok Build es el editor de código con IA que antes se llamaba Cursor; SpaceXSI [le cambió el nombre el 30 de noviembre de 2026](https://grok.com/news/cursor-is-now-grok-build). Ofrece autocompletado Tab, agentes y una interfaz de terminal.\n\nNo es una opción local. La [documentación de claves API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) indica que tus propias claves (OpenAI, Anthropic, Google, Azure, AWS Bedrock) solo funcionan con modelos de chat, el autocompletado Tab sigue usando modelos integrados y todas las peticiones pasan por los servidores de Grok Build. No encontramos ningún ajuste documentado para un endpoint de Ollama o LM Studio.\n\n### Especificaciones\n- **Precio:** Free (limitado), Plus $8, Premium $30, Super $100, Ultra $200 al mes ([precios](https://grok.com/pricing))\n- **Modelos:** Plus incluye solo los modelos propios de Grok Build; Plus excluye las claves API propias; los modelos de terceros requieren Premium o superior y se facturan aparte ([planes](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Modelos locales:** sin documentar\n\n### Puntos fuertes\n- Editor completo con autocompletado Tab\n- Poca configuración\n\n### Puntos débiles\n- Basado en la nube; sin configuración totalmente local\n\n### Ideal para\nQuienes quieren un editor en la nube terminado y aceptan que el código se procese en servidores del proveedor.\n\n### Evítalo si\nTu código debe quedarse en tu equipo o quieres código abierto.',
         items: [
           'Antes Cursor, renombrado el 30 de noviembre de 2026',
           'Desde $8/mes (plan gratuito limitado)',
-          'Autocompletado Tab integrado',
-          'Claves propias: Premium o superior, solo chat',
+          'Autocompletado Tab',
+          'Claves propias: no en Plus, solo modelos de chat',
           'Sin configuración local documentada',
-          'Código cerrado',
           'Las peticiones pasan por servidores del proveedor',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: fin de vida en 2027',
-        content: '**Sourcegraph Cody llega al final de su vida útil el 31 de enero de 2027**, según [anunció Sourcegraph el 9 de noviembre de 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). No lo contrates ni lo configures como herramienta nueva. Cody Free y Cody Pro ya terminaron el 23 de julio de 2025; hasta la fecha final, Cody se vendía como parte de Sourcegraph Enterprise.\n\nCody usa contexto de toda la base de código desde la búsqueda de Sourcegraph, útil en refactorizaciones grandes y cambios en varios archivos. Los administradores pueden [configurar modelos](https://sourcegraph.com/docs/cody/enterprise/model-configuration) con sus propias claves o con un endpoint compatible con OpenAI. La antigua [configuración con Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) era experimental y estaba ligada a los planes Free y Pro ya descontinuados.\n\n### Especificaciones\n- **Estado:** fin de vida el 31 de enero de 2027\n- **IDE:** VS Code, JetBrains, Visual Studio\n- **Modelos:** modelos de proveedores como Claude y Gemini, o proveedores configurados por el administrador ([lista](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **Despliegue:** nube de un solo inquilino o autoalojado\n\n### Puntos fuertes\n- Contexto de toda la base de código\n- Controles de administración y seguridad empresarial\n\n### Puntos débiles\n- Sin plan individual\n- Modelos locales solo mediante configuración del administrador\n\n### Ideal para\nClientes actuales que preparan su cambio antes de la fecha final.\n\n### Evítalo si\nEstás eligiendo una herramienta nueva.',
+        content: '**Sourcegraph Cody llega al final de su vida útil el 31 de enero de 2027**, según [anunció Sourcegraph el 9 de noviembre de 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). No lo contrates ni lo configures como herramienta nueva. Cody Free y Cody Pro ya terminaron el 23 de julio de 2025; hasta la fecha final, Cody se vendía como parte de Sourcegraph Enterprise.\n\nCody usa contexto de toda la base de código desde la búsqueda de Sourcegraph, útil en refactorizaciones grandes y cambios en varios archivos. Los administradores pueden [configurar modelos](https://sourcegraph.com/docs/cody/enterprise/model-configuration) con sus propias claves o con un endpoint compatible con OpenAI. La antigua [configuración con Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) era experimental y estaba ligada a los planes Free y Pro ya descontinuados.\n\n### Especificaciones\n- **Estado:** fin de vida el 31 de enero de 2027\n- **IDE:** VS Code, JetBrains, Visual Studio\n- **Modelos:** modelos de proveedores como Claude y Gemini, o proveedores configurados por el administrador ([lista](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### Puntos fuertes\n- Contexto de toda la base de código\n- Controles de administración y seguridad empresarial\n\n### Puntos débiles\n- Sin plan individual\n- Modelos locales solo mediante configuración del administrador\n\n### Ideal para\nClientes actuales que preparan su cambio antes de la fecha final.\n\n### Evítalo si\nEstás eligiendo una herramienta nueva.',
         items: [
           'Fin de vida el 31 de enero de 2027',
           'No es una compra nueva',
@@ -673,36 +664,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine: instalación privada para empresas',
-        content: 'Tricentis [anunció el 30 de julio de 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) la adquisición de Tabnine. La [documentación](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) de Tabnine enumera dos planes, Enterprise (SaaS) y Enterprise (instalación privada). No encontramos un precio público actual, y el plan gratuito Basic terminó en abril de 2025.\n\nTabnine ofrece autocompletado, chat y un agente. Según su documentación, sus modelos se entrenan solo con código abierto de licencia permisiva y las instalaciones privadas funcionan en local o en una VPC.\n\n### Especificaciones\n- **Precio:** Enterprise, a consultar\n- **IDE:** VS Code, IDE de JetBrains, Eclipse, Visual Studio\n- **Modelos locales:** instalación privada con endpoints de modelos privados\n- **Cumplimiento:** la documentación declara SOC 2 y RGPD\n- **Código abierto:** no\n\n### Puntos fuertes\n- La instalación privada mantiene el código en tu infraestructura\n- Autocompletado, chat y agente\n\n### Puntos débiles\n- Sin plan individual ni gratuito documentado\n- La instalación privada necesita infraestructura propia\n\n### Ideal para\nOrganizaciones reguladas que necesitan instalación privada.\n\n### Evítalo si\nEres un desarrollador individual que busca una configuración local gratuita.',
+        content: 'Tricentis [anunció el 30 de julio de 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) la adquisición de Tabnine. La [documentación](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) de Tabnine enumera dos planes, Enterprise (SaaS) y Enterprise (instalación privada). No encontramos un precio público actual.\n\nSegún su documentación, las instalaciones privadas pueden funcionar en instalaciones propias o en una VPC.\n\n### Especificaciones\n- **Precio:** sin precio público\n- **IDE:** VS Code, IDE de JetBrains, Eclipse, Visual Studio\n- **Modelos locales:** instalación privada (en instalaciones propias o VPC)\n\n### Puntos fuertes\n- La instalación privada mantiene el código en tu infraestructura\n\n### Puntos débiles\n- Sin plan individual ni gratuito documentado\n- La instalación privada necesita infraestructura propia\n\n### Ideal para\nOrganizaciones reguladas que necesitan instalación privada.\n\n### Evítalo si\nEres un desarrollador individual que busca una configuración local gratuita.',
         items: [
           'Solo planes Enterprise',
           'SaaS o instalación privada',
           'Propiedad de Tricentis desde 2026',
-          'Autocompletado, chat y agente',
           'Modelos entrenados con código de licencia permisiva',
-          'SOC 2 según la documentación del proveedor',
-          'Sin plan gratuito',
+          'Sin plan gratuito documentado',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop (antes Windsurf)',
-        content: '**Windsurf ahora es [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renombrado el 2 de junio de 2026).** La [página del producto](https://devin.ai/desktop) indica Free a $0, Pro a $20, Max a $200 y Teams a $80 al mes. Codeium, el nombre anterior de Windsurf, es la misma línea de producto.\n\nLas páginas de producto y modelos del proveedor documentan modelos alojados; no encontramos allí opción de Ollama o LM Studio, así que no lo contamos como herramienta local.\n\n### Especificaciones\n- **Precio:** gratis o Pro a $20/mes\n- **Modelos locales:** sin documentar\n- **Código abierto:** no\n\n### Ideal para\nAntiguos usuarios de Windsurf o Codeium que quieren un IDE con agentes alojados.\n\n### Evítalo si\nNecesitas un modelo local (ver Cline).',
+        content: '**Windsurf ahora es [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renombrado el 2 de junio de 2026).** La [página del producto](https://devin.ai/desktop) indica Free a $0, Pro a $20, Max a $200 y Teams a $80 al mes.\n\nLas páginas de producto y modelos del proveedor no documentan ninguna opción de Ollama ni de LM Studio; así que no lo contamos como herramienta local.\n\n### Especificaciones\n- **Precio:** gratis o Pro a $20/mes\n- **Modelos locales:** sin documentar\n\n### Ideal para\nAntiguos usuarios de Windsurf que quieren un IDE con agentes alojados.\n\n### Evítalo si\nNecesitas un modelo local (ver Cline).',
         items: [
           'Nivel gratuito y Pro a $20/mes',
-          'Antes Windsurf, y antes Codeium',
+          'Antes Windsurf',
           'Sin configuración local documentada',
-          'Código cerrado',
           'No probado por PromptQuorum',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: 'Profundidad de la integración con LLM local',
-        content: 'No todo el «soporte de LLM local» es igual. Aquí se indica lo que documenta cada proveedor.\n\n**Cline: configuración local documentada.** Ollama y LM Studio son proveedores en Cline, que recomienda activar Compact Prompt y mantener tareas acotadas ([documentación](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: diseñado para local, congelado.** El soporte local queda como en la versión final.\n\n**Grok Build (antes Cursor): sin documentar.** Las claves propias cubren proveedores alojados y solo modelos de chat.\n\n**Sourcegraph Cody: configuración del administrador.** Los administradores Enterprise pueden apuntar los modelos a un endpoint compatible con OpenAI.\n\n**Tabnine: instalación privada.** Los clientes Enterprise pueden usar endpoints de modelos privados.\n\n**Devin Desktop: sin documentar.**\n\n**GitHub Copilot: modelos de chat en VS Code.** VS Code permite añadir modelos de proveedores como Ollama ([documentación](https://code.visualstudio.com/docs/agent-customization/language-models)); allí no se documenta el autocompletado en línea con modelos locales.',
+        content: 'No todo el «soporte de LLM local» es igual. Aquí se indica lo que documenta cada proveedor.\n\n**Cline: configuración local documentada.** Ollama y LM Studio son proveedores en Cline, que recomienda activar Compact Prompt y mantener tareas acotadas ([documentación](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: congelado.** Su documentación enumera Ollama, LM Studio y llama.cpp como proveedores; el desarrollo se ha detenido.\n\n**Grok Build (antes Cursor): sin documentar.** Las claves propias cubren proveedores alojados y solo modelos de chat.\n\n**Sourcegraph Cody: configuración del administrador.** Los administradores Enterprise pueden apuntar los modelos a un endpoint compatible con OpenAI.\n\n**Tabnine: instalación privada.** Las instalaciones privadas funcionan en tu infraestructura.\n\n**Devin Desktop: sin documentar.**\n\n**GitHub Copilot: modelos de chat en VS Code.** VS Code permite añadir modelos de proveedores como Ollama ([documentación](https://code.visualstudio.com/docs/agent-customization/language-models)); allí no se documenta el autocompletado en línea con modelos locales.',
         items: [
           'Cline: Ollama y LM Studio documentados',
-          'Continue.dev: pensado para local, congelado',
+          'Continue.dev: congelado, repositorio de solo lectura',
           'Grok Build: sin configuración local documentada',
           'Cody: endpoints configurados por el administrador (termina el 31 de enero de 2027)',
           'Tabnine: instalación privada',
@@ -723,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. Refactorización de toda la base de código → Cline.** Su [README](https://github.com/cline/cline) describe cambios coordinados entre archivos.',
           '**8. VS Code y JetBrains en el mismo equipo → Cline (gratis) o Tabnine (Enterprise).**',
           '**9. Probar antes de pagar → Cline (gratis) o Devin Desktop (nivel gratuito).**',
-          '**10. Usabas Windsurf o Codeium → Devin Desktop (antes Windsurf).** Modelos alojados, no es una configuración local.',
+          '**10. Usabas Windsurf → Devin Desktop (antes Windsurf).** Modelos alojados, no es una configuración local.',
         ],
       },
       quickStartSection: {
@@ -732,12 +720,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Esta guía configura Cline con un modelo local en VS Code siguiendo la [documentación de Cline](https://docs.cline.bot/running-models-locally/overview). La documentación sugiere modelos pequeños o cuantizados para 16–32 GB de RAM y modelos de código medianos para 32–64 GB. En Settings → Local Models, Cline también puede recomendar y descargar un modelo para tu hardware.',
         items: [
           '**Paso 1: Instala Ollama.** Descárgalo de ollama.com para macOS, Windows (app nativa) o Linux y ejecuta el instalador.',
-          '**Paso 2: Comprueba Ollama.** Abre una terminal y ejecuta `ollama --version`.',
+          '**Paso 2: Comprueba Ollama.** Abre una terminal y ejecuta `ollama ls`.',
           '**Paso 3: Descarga un modelo de código.** Ejecuta `ollama pull qwen2.5-coder:14b` (unos 9 GB). Elige una etiqueta más pequeña si tienes menos memoria.',
           '**Paso 4: Prueba el modelo.** Ejecuta `ollama run qwen2.5-coder:14b "Write a Python hello world"`.',
           '**Paso 5: Comprueba el servidor.** Ejecuta `curl http://localhost:11434/api/tags`; tu modelo debe aparecer.',
           '**Paso 6: Instala Cline en VS Code.** Pulsa Cmd+Shift+X o Ctrl+Shift+X, escribe «Cline» y haz clic en Install.',
-          '**Paso 7: Abre Cline.** Haz clic en el icono de Cline en la barra lateral y abre los ajustes.',
+          '**Paso 7: Abre Cline.** Abre sus ajustes.',
           '**Paso 8: Elige el proveedor.** Selecciona Ollama, mantén la URL base `http://localhost:11434` y elige tu modelo.',
           '**Paso 9: Activa Compact Prompt.** En Cline Settings → Features, activa «Use Compact Prompt».',
           '**Paso 10: Ejecuta una tarea pequeña.** Por ejemplo «write a function that reverses a string». Revisa y aprueba los cambios y empieza una tarea nueva cuando el contexto crezca.',
@@ -749,10 +737,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Saber qué envía cada herramienta a los servidores es clave en trabajos regulados. Una configuración local o autoalojada limita lo que sale de tu equipo, pero por sí sola no garantiza el cumplimiento del RGPD o de HIPAA.',
         items: [
           '**Cline con modelo local.** La inferencia se queda en tu equipo. PromptQuorum no ha auditado el tráfico de red de Cline; revisa su ajuste de telemetría.',
-          '**Continue.dev.** La inferencia local se queda en tu equipo, pero el proyecto de solo lectura no recibe parches de seguridad.',
+          '**Continue.dev.** La inferencia local se queda en tu equipo, pero el proyecto ya no se mantiene.',
           '**Grok Build (antes Cursor).** Las peticiones pasan por sus servidores, también con tu propia clave API. Revisa sus ajustes de privacidad.',
-          '**Sourcegraph Cody.** El contexto del código va a tu instancia de Sourcegraph y al proveedor de modelos configurado; existen despliegues de un solo inquilino y autoalojados.',
-          '**Tabnine.** El plan SaaS procesa el código en la nube de Tabnine; la instalación privada funciona en tu infraestructura.',
+          '**Sourcegraph Cody.** El contexto del código va a tu instancia de Sourcegraph y al proveedor de modelos configurado.',
+          '**Tabnine.** Tabnine documenta un plan SaaS y una instalación privada; pregunta al proveedor dónde se procesa el código en cada una.',
           '**GitHub Copilot y Devin Desktop.** Los modelos alojados procesan tu código en servidores del proveedor. Un modelo local añadido a Copilot Chat se ejecuta en tu equipo.',
         ],
       },
@@ -788,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hay una alternativa gratuita a Continue.dev?',
-            a: 'Cline es la alternativa gratuita y abierta más cercana: Apache 2.0, última versión para VS Code v4.1.30 (16 de diciembre de 2026), documentado con Ollama y LM Studio. Ese día se unió a Replit; conviene observar cómo siguen las versiones.',
+            a: 'Cline es la alternativa gratuita y abierta más cercana: Apache 2.0, última versión para VS Code v4.1.30 (16 de diciembre de 2026), documentado con Ollama y LM Studio. Ese día anunció su unión a Replit; conviene observar cómo siguen las versiones.',
           },
           {
             q: '¿Qué asistente tiene el mejor soporte de LLM local?',
@@ -796,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Continue.dev sigue siendo gratis y mantenido?',
-            a: 'Sigue siendo gratis y abierto y funciona con Ollama, pero su [repositorio](https://github.com/continuedev/continue) es de solo lectura. La versión final fue v2.0.0 del 19 de junio de 2026.',
+            a: 'Es gratis y abierto y su documentación enumera Ollama como proveedor, pero su [repositorio](https://github.com/continuedev/continue) es de solo lectura.',
           },
           {
             q: '¿Puedo usar Cursor con Ollama o LM Studio?',
@@ -812,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué diferencia hay entre Grok Build (antes Cursor) y Cline?',
-            a: 'Grok Build es un editor cerrado en la nube con autocompletado Tab, desde $8/mes. Cline es un agente gratuito y abierto que puedes apuntar a Ollama o LM Studio.',
+            a: 'Grok Build es un editor en la nube con autocompletado Tab, desde $8/mes. Cline es un agente gratuito y abierto que puedes apuntar a Ollama o LM Studio.',
           },
           {
             q: '¿Vale la pena el coste empresarial de Tabnine autoalojado?',
@@ -824,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánta VRAM necesito para autocompletado con IA local?',
-            a: 'Como guía: 8 GB para modelos 7B, 12 GB para 14B y 24 GB para modelos de unos 30B. En CPU también funciona, pero mucho más lento.',
+            a: 'Como guía, la biblioteca de Ollama indica Qwen2.5-Coder 7B con 4,7 GB, 14B con 9 GB y Qwen3-Coder 30B con 19 GB; deja margen extra para la ventana de contexto. En CPU también funciona, pero mucho más lento.',
           },
           {
             q: '¿Continue.dev funciona en los IDE de JetBrains?',
@@ -832,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿En qué se diferencian Devin Desktop (antes Windsurf) y Grok Build (antes Cursor)?',
-            a: 'Ambos son editores cerrados con nivel gratuito. Devin Desktop Pro cuesta $20/mes; Grok Build empieza en $8/mes. Ninguno documenta configuración local.',
+            a: 'Ambos ofrecen un nivel gratuito. Devin Desktop Pro cuesta $20/mes; Grok Build empieza en $8/mes. Ninguno documenta configuración local.',
           },
           {
             q: '¿El autocompletado local es lo bastante rápido para tiempo real?',
@@ -840,7 +828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puede mi empresa auditar Cursor (ahora Grok Build) o Cody en privacidad?',
-            a: 'Ambos proveedores publican documentación de seguridad y Sourcegraph Enterprise incluye controles de administración y seguridad. Pide a cada uno sus informes actuales. Cody termina el 31 de enero de 2027.',
+            a: 'Sourcegraph Enterprise indica controles de administración y seguridad. Pide a cada uno sus informes actuales. Cody termina el 31 de enero de 2027.',
           },
           {
             q: '¿Cuál es el mejor modelo de código local en 2026?',
@@ -852,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Alguna herramienta de código IA funciona totalmente sin conexión?',
-            a: 'Cline con un modelo local de Ollama funciona sin conexión tras descargar el modelo, igual que el ya no mantenido Continue.dev. Los editores en la nube necesitan conexión.',
+            a: 'Según su [documentación](https://lmstudio.ai/docs/app/offline), LM Studio puede funcionar sin conexión a internet. PromptQuorum no ha probado una configuración de programación totalmente sin conexión. Los editores en la nube necesitan conexión.',
           },
           {
             q: '¿Cómo paso de GitHub Copilot a una alternativa local?',
@@ -925,22 +913,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل مساعد كود بالذكاء الاصطناعي لـ LLM المحلي 2026: Cline مقابل Grok Build (Cursor) مقابل Cody',
     seoTitle: 'أفضل مساعد برمجة وبيئة تطوير لـ LLM المحلي 2026',
     metaDescription: 'أي ذكاء اصطناعي محلي تستخدم للبرمجة؟ Cline مجاني ومفتوح المصدر ويعمل مع Ollama أو LM Studio. قارن Grok Build (Cursor) وCody وTabnine وDevin.',
-    intro: '**للإعداد المحلي اختر Cline (مجاني، Apache 2.0) مع Ollama أو LM Studio.** انضم Cline إلى Replit في 16 ديسمبر 2026: لم يعد ممكنًا إنشاء حسابات Cline جديدة، ويبقى الكود المصدري على GitHub، ولا تحتاج النماذج المحلية إلى حساب أو مفتاح API ([الإعلان](https://cline.bot/announcement)). أما Grok Build، المعروف سابقًا باسم Cursor (من 8 دولارات/شهر)، فهو محرر سحابي متقن مع إكمال Tab مدمج، لكنه لا يوثّق أي إعداد لنموذج محلي. ينتهي عمر Sourcegraph Cody في 31 يناير 2027 ([الإعلان](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence))، لذا لا يُنصح بشرائه الآن. Tabnine، المملوك الآن لشركة Tricentis، لا يوثّق سوى خطط المؤسسات، ومنها التثبيت الخاص. ويوثّق Devin Desktop، المعروف سابقًا باسم Windsurf (طبقة مجانية، وPro بـ 20 دولارًا/شهر)، نماذج مستضافة. ولا يزال Continue.dev يعمل مع Ollama لكنه للقراءة فقط ولا يتلقى إصلاحات. يقارن هذا الدليل هذه الأدوات للمطورين الذين يريدون Ollama أو LM Studio أو llama.cpp لا واجهات سحابية فقط: السعر والإعداد المحلي ودعم IDE والخصوصية.',
+    intro: '**للإعداد المحلي اختر Cline (مجاني، Apache 2.0) مع Ollama أو LM Studio.** أعلن Cline في 16 ديسمبر 2026 انضمامه إلى Replit: لم يعد ممكنًا إنشاء حسابات Cline جديدة، ويبقى الكود المصدري على GitHub، ولا تحتاج النماذج المحلية إلى حساب أو مفتاح API ([الإعلان](https://cline.bot/announcement)). أما Grok Build، المعروف سابقًا باسم Cursor (من 8 دولارات/شهر)، فهو محرر سحابي مع إكمال Tab، لكنه لا يوثّق أي إعداد لنموذج محلي. ينتهي عمر Sourcegraph Cody في 31 يناير 2027 ([الإعلان](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence))، لذا لا يُنصح بشرائه الآن. Tabnine، المملوك الآن لشركة Tricentis، لا يوثّق سوى خطط المؤسسات، ومنها التثبيت الخاص. ولا يوثّق Devin Desktop، المعروف سابقًا باسم Windsurf (طبقة مجانية، وPro بـ 20 دولارًا/شهر)، أي خيار لـ Ollama أو LM Studio. ويسرد Continue.dev ‏Ollama مزوّدًا لكنه للقراءة فقط ولم يعد يُصان. يقارن هذا الدليل هذه الأدوات للمطورين الذين يريدون Ollama أو LM Studio أو llama.cpp لا واجهات سحابية فقط: السعر والإعداد المحلي ودعم IDE والخصوصية.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-12',
     educationalLevel: 'Intermediate',
-    leadAnswerBlock: '**Cline هو الخيار المجاني مفتوح المصدر للبرمجة بنموذج محلي عبر Ollama أو LM Studio.** حالة المنتجات: Continue.dev للقراءة فقط، وCursor أصبح Grok Build، وWindsurf أصبح Devin Desktop، وCline انضم إلى Replit، وينتهي عمر Cody في 31 يناير 2027.',
+    leadAnswerBlock: '**Cline هو الخيار المجاني مفتوح المصدر للبرمجة بنموذج محلي عبر Ollama أو LM Studio.** حالة المنتجات: Continue.dev للقراءة فقط، وCursor أصبح Grok Build، وWindsurf أصبح Devin Desktop، وCline أعلن انضمامه إلى Replit، وينتهي عمر Cody في 31 يناير 2027.',
     quickAnswerTop: {
       question: 'أي مساعد كود بالذكاء الاصطناعي يعمل أفضل مع نماذج LLM المحلية؟',
-      answer: 'Cline هو الخيار المجاني لمن يضع المحلي أولًا: مفتوح المصدر (Apache 2.0)، وتغطي وثائقه Ollama وLM Studio، ولا تحتاج النماذج المحلية إلى حساب أو مفتاح API. انضم إلى Replit في 16 ديسمبر 2026 وأغلق تسجيل الحسابات الجديدة. ولا يوثّق Grok Build (Cursor سابقًا) وDevin Desktop (Windsurf سابقًا) والمحررات السحابية المشابهة إعدادًا محليًا كاملًا. لا يزال Continue.dev يعمل مع Ollama لكنه للقراءة فقط.',
+      answer: 'Cline هو الخيار المجاني لمن يضع المحلي أولًا: مفتوح المصدر (Apache 2.0)، وتغطي وثائقه Ollama وLM Studio، ولا تحتاج النماذج المحلية إلى حساب أو مفتاح API. أعلن في 16 ديسمبر 2026 انضمامه إلى Replit وأغلق تسجيل الحسابات الجديدة. ولا يوثّق Grok Build (Cursor سابقًا) وDevin Desktop (Windsurf سابقًا) والمحررات السحابية المشابهة إعدادًا محليًا كاملًا. يسرد Continue.dev ‏Ollama مزوّدًا لكنه للقراءة فقط.',
       bullets: [
         'Cline: مجاني، Apache 2.0، Ollama وLM Studio موثَّقان',
         'Grok Build (Cursor سابقًا): من 8 دولارات/شهر، سحابي، دون إعداد محلي موثَّق',
         'Sourcegraph Cody: ينتهي عمره في 31 يناير 2027',
         'Tabnine: خطط المؤسسات فقط، SaaS أو تثبيت خاص',
-        'Devin Desktop (Windsurf سابقًا): طبقة مجانية، Pro بـ 20 دولارًا/شهر، نماذج مستضافة',
+        'Devin Desktop (Windsurf سابقًا): طبقة مجانية، Pro بـ 20 دولارًا/شهر، دون خيار Ollama أو LM Studio موثَّق',
       ],
     },
     sections: {
@@ -962,7 +950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: 'حالة المنتجات',
-        content: 'توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026). [أعيدت تسمية Cursor إلى Grok Build](https://grok.com/news/cursor-is-now-grok-build) في 30 نوفمبر 2026. و[أعيدت تسمية Windsurf إلى Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) في 2 يونيو 2026. و[انضم Cline إلى Replit](https://cline.bot/announcement) في 16 ديسمبر 2026. انتهى Sourcegraph Cody Free وPro في 23 يوليو 2025. واستحوذت Tricentis على Tabnine (أُعلن في 30 يوليو 2026). ينتهي عمر Sourcegraph Cody في 31 يناير 2027 ([الإعلان](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence))، لذا لا يُنصح بشرائه الآن.',
+        content: 'توقف Continue.dev (استحوذت Cursor على فريقه؛ الإصدار الأخير في 19 يونيو 2026). [أعيدت تسمية Cursor إلى Grok Build](https://grok.com/news/cursor-is-now-grok-build) في 30 نوفمبر 2026. و[أعيدت تسمية Windsurf إلى Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) في 2 يونيو 2026. و[أعلن Cline في 16 ديسمبر 2026](https://cline.bot/announcement) انضمامه إلى Replit. انتهى Sourcegraph Cody Free وPro في 23 يوليو 2025. واستحوذت Tricentis على Tabnine (أُعلن في 30 يوليو 2026). ينتهي عمر Sourcegraph Cody في 31 يناير 2027 ([الإعلان](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence))، لذا لا يُنصح بشرائه الآن.',
         callouts: [
           {
             type: '📋 بيانات مُتحقَّقة',
@@ -982,19 +970,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 أفضل خيار محلي: Cline',
-            text: 'السبب: مجاني، Apache 2.0، موثَّق مع Ollama وLM Studio. إضافة VS Code وإضافة JetBrains وCLI وتطبيق سطح المكتب. يعمل كوكيل يعدّل الملفات وينفّذ الأوامر بموافقتك، لا كإكمال تلقائي داخل السطر. انضم إلى Replit في 16 ديسمبر 2026 وأغلق الحسابات الجديدة؛ والنماذج المحلية لا تحتاج حسابًا. لم تختبر PromptQuorum ‏Cline مع نماذج هذا الدليل.',
+            text: 'السبب: مجاني، Apache 2.0، موثَّق مع Ollama وLM Studio. إضافة VS Code وإضافة JetBrains وCLI وتطبيق سطح المكتب. يعمل كوكيل يعدّل الملفات وينفّذ الأوامر بموافقتك، لا كإكمال تلقائي داخل السطر. أعلن في 16 ديسمبر 2026 انضمامه إلى Replit وأغلق الحسابات الجديدة؛ والنماذج المحلية لا تحتاج حسابًا. لم تختبر PromptQuorum ‏Cline مع نماذج هذا الدليل.',
           },
           {
             type: '💎 محرر بإكمال تلقائي مدمج: Grok Build (Cursor سابقًا)',
-            text: 'السبب: من 8 دولارات/شهر تحصل على محرر ذكاء اصطناعي كامل مع إكمال Tab. وهو سحابي: تمر الطلبات عبر خوادمه ولا يوجد إعداد موثَّق لنموذج محلي.',
+            text: 'السبب: من 8 دولارات/شهر تحصل على محرر ذكاء اصطناعي سحابي مع إكمال Tab. وهو سحابي: تمر الطلبات عبر خوادمه ولا يوجد إعداد موثَّق لنموذج محلي.',
           },
           {
             type: '🔒 للتثبيت الخاص: Tabnine',
-            text: 'السبب: يوثّق تثبيتًا خاصًا للمؤسسات محليًا أو في VPC، بنماذج مدرَّبة على كود بتراخيص متساهلة. السعر عند الطلب.',
+            text: 'السبب: يوثّق تثبيتًا خاصًا للمؤسسات محليًا أو في VPC، بنماذج مدرَّبة على كود بتراخيص متساهلة. لا سعر معلن.',
           },
           {
             type: '🔁 لمستخدمي Windsurf السابقين: Devin Desktop',
-            text: 'السبب: طبقة مجانية وPro بـ 20 دولارًا/شهر. يوثّق المورّد نماذج مستضافة دون خيار Ollama أو LM Studio.',
+            text: 'السبب: طبقة مجانية وPro بـ 20 دولارًا/شهر. لا يوثّق المورّد أي خيار لـ Ollama أو LM Studio.',
           },
         ],
       },
@@ -1005,7 +993,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'يمكن أن يبقى الكود على جهازك',
           'لا رسوم لكل طلب مع النموذج المحلي (عدا العتاد)',
-          'يعمل دون اتصال بعد تنزيل النموذج',
           'لا رحلة شبكية إلى نموذج سحابي',
           'لا حدود استخدام من المورّد عند الاستدلال المحلي',
         ],
@@ -1058,13 +1045,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'السعر': 'للمؤسسات؛ ينتهي 2027-01-31',
             'LLM محلي': '⚠️ نقاط نهاية يضبطها المسؤول',
             'بيئات التطوير': 'VS Code وJetBrains وVisual Studio',
-            'مفتوح المصدر': '⚠️ نسخة مؤرشفة فقط',
+            'مفتوح المصدر': '⚠️ غير مذكور',
             'ميزات الفرق': '✅ نعم',
-            'الأنسب لـ': 'العملاء الحاليون فقط',
+            'الأنسب لـ': 'ليس للمشاريع الجديدة',
           },
           {
             'الأداة': '[Tabnine](https://docs.tabnine.com)',
-            'السعر': 'Enterprise، عند الطلب',
+            'السعر': 'Enterprise؛ لا سعر معلن',
             'LLM محلي': '✅ تثبيت خاص',
             'بيئات التطوير': 'VS Code وJetBrains وEclipse وVisual Studio',
             'مفتوح المصدر': '❌ مغلق',
@@ -1094,17 +1081,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev: خيار قديم للتثبيتات القائمة',
-        content: '**توقف Continue.dev: استحوذت Cursor (Grok Build حاليًا) على فريقه في يونيو 2026، وكان الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط. لا يزال يعمل مع Ollama لكنه لا يتلقى إصلاحات ولا تحديثات أمنية.**\n\nContinue وكيل كود مفتوح المصدر جعل النماذج المحلية أولوية. إن كنت تستخدمه فسيستمر في العمل مع نقطة نهاية Ollama أو LM Studio لديك. وللمشاريع الجديدة استخدم أداة أخرى مثل Cline.\n\n### المواصفات\n- **السعر:** مجاني\n- **الترخيص:** Apache 2.0\n- **الواجهات:** إضافة VS Code وإضافة JetBrains وCLI\n- **النماذج المحلية:** Ollama وLM Studio وllama.cpp وvLLM ونقاط متوافقة مع OpenAI\n- **الصيانة:** لا توجد؛ يذكر [README المستودع](https://github.com/continuedev/continue) أنه للقراءة فقط\n\n### تجنّبه إذا\nكنت تبدأ مشروعًا جديدًا أو تحتاج تحديثات أمنية.',
+        content: '**توقف Continue.dev: يقول المشروع إنه انضم إلى Cursor (Grok Build حاليًا)، ومستودعه للقراءة فقط. يسرد Ollama مزوّدًا لكنه لم يعد يُصان، لذا لا يُتوقع صدور إصلاحات.**\n\nContinue وكيل كود مفتوح المصدر تسرد وثائقه Ollama وLM Studio وllama.cpp مزوّدين للنماذج. وللمشاريع الجديدة استخدم أداة أخرى مثل Cline.\n\n### المواصفات\n- **السعر:** مجاني\n- **الترخيص:** Apache 2.0\n- **الواجهات:** إضافة VS Code وإضافة JetBrains وCLI\n- **النماذج المحلية:** Ollama وLM Studio وllama.cpp\n- **الصيانة:** لا توجد؛ يذكر [README المستودع](https://github.com/continuedev/continue) أنه للقراءة فقط\n\n### تجنّبه إذا\nكنت تبدأ مشروعًا جديدًا أو تحتاج تحديثات أمنية.',
         items: [
           'مجاني ومفتوح المصدر (Apache 2.0)',
-          'Ollama وLM Studio وllama.cpp وvLLM',
-          'يعمل دون اتصال مع النماذج المحلية',
+          'Ollama وLM Studio وllama.cpp',
           'المستودع للقراءة فقط',
-          'لا إصلاحات بعد v2.0.0',
+          'لم يعد يُصان (المستودع للقراءة فقط)',
           'البديل المجاني: Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline: خيار محلي مجاني', content: 'Cline وكيل كود مفتوح المصدر لـ VS Code وبيئات JetBrains والطرفية وتطبيق سطح المكتب. ينشئ الملفات ويعدّلها وينفّذ الأوامر ويستخدم الأدوات بموافقتك ([README](https://github.com/cline/cline)). وتغطي [وثائق النماذج المحلية](https://docs.cline.bot/running-models-locally/overview) ‏Ollama وLM Studio.\n\n**انضم Cline إلى Replit في 16 ديسمبر 2026.** ووفق [الإعلان](https://cline.bot/announcement) أُغلق التسجيل للحسابات الجديدة، ويمكن استخدام أرصدة Cline وClinePass الحالية حتى 15 يناير 2027، ويبقى الكود المصدري على GitHub بترخيص Apache 2.0. لا تحتاج النماذج المحلية إلى حساب أو مفتاح API.\n\n### المواصفات\n- **السعر:** مجاني ومفتوح المصدر\n- **الترخيص:** Apache 2.0 إضافة JetBrains ليست مفتوحة المصدر ([README](https://github.com/cline/cline)).\n- **أحدث إصدار VS Code تم التحقق منه:** v4.1.30 بتاريخ 16 ديسمبر 2026\n- **الواجهات:** إضافة VS Code وإضافة JetBrains وCLI وتطبيق مكتبي (macOS وWindows)\n- **النماذج المحلية:** Ollama وLM Studio حسب وثائق Cline\n\n### نقاط القوة\n- مفتوح المصدر وإعداد محلي موثَّق\n- موافقة بشرية على تعديل الملفات والأوامر\n\n### نقاط الضعف\n- يعمل كوكيل لا كإكمال Tab داخل السطر\n- تحتاج النماذج المحلية ذاكرة وسياقًا كافيين لمهام الوكيل\n- لا يُعرف بعد إيقاع التطوير بعد الانتقال إلى Replit\n\n### الأنسب لـ\nمن يريد مساعدًا مجانيًا يعمل مع نموذج محلي.\n\n### تجنّبه إذا\nكان ما تريده أساسًا هو الإكمال داخل السطر.', items: [
+      clineSection: { id: 'cline', title: 'Cline: خيار محلي مجاني', content: 'Cline وكيل كود مفتوح المصدر لـ VS Code وبيئات JetBrains والطرفية وتطبيق سطح المكتب. ينشئ الملفات ويعدّلها وينفّذ الأوامر ويستخدم الأدوات بموافقتك ([README](https://github.com/cline/cline)). وتغطي [وثائق النماذج المحلية](https://docs.cline.bot/running-models-locally/overview) ‏Ollama وLM Studio.\n\n**أعلن Cline في 16 ديسمبر 2026 انضمامه إلى Replit.** ووفق [الإعلان](https://cline.bot/announcement) أُغلق التسجيل للحسابات الجديدة، ويمكن استخدام أرصدة Cline وClinePass الحالية حتى 15 يناير 2027، ويبقى الكود المصدري على GitHub بترخيص Apache 2.0. لا تحتاج النماذج المحلية إلى حساب أو مفتاح API.\n\n### المواصفات\n- **السعر:** مجاني ومفتوح المصدر\n- **الترخيص:** Apache 2.0 إضافة JetBrains ليست مفتوحة المصدر ([README](https://github.com/cline/cline)).\n- **أحدث إصدار VS Code تم التحقق منه:** v4.1.30 بتاريخ 16 ديسمبر 2026\n- **الواجهات:** إضافة VS Code وإضافة JetBrains وCLI وتطبيق مكتبي (macOS وWindows)\n- **النماذج المحلية:** Ollama وLM Studio حسب وثائق Cline\n\n### نقاط القوة\n- مفتوح المصدر وإعداد محلي موثَّق\n- موافقة بشرية على تعديل الملفات والأوامر\n\n### نقاط الضعف\n- يعمل كوكيل لا كإكمال Tab داخل السطر\n- تحتاج النماذج المحلية ذاكرة وسياقًا كافيين لمهام الوكيل\n- لا يُعرف بعد إيقاع التطوير بعد الانتقال إلى Replit\n\n### الأنسب لـ\nمن يريد مساعدًا مجانيًا يعمل مع نموذج محلي.\n\n### تجنّبه إذا\nكان ما تريده أساسًا هو الإكمال داخل السطر.', items: [
         'مجاني، Apache 2.0',
         'انضم إلى Replit؛ لا حسابات جديدة',
         'VS Code وJetBrains وCLI وتطبيق مكتبي',
@@ -1114,21 +1100,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build (Cursor سابقًا): محرر بإكمال تلقائي مدمج',
-        content: 'Grok Build هو محرر الكود بالذكاء الاصطناعي الذي كان يُسمّى Cursor؛ وقد [أعادت SpaceXSI تسميته في 30 نوفمبر 2026](https://grok.com/news/cursor-is-now-grok-build). يوفّر إكمال Tab ووكلاء وواجهة طرفية.\n\nليس خيارًا محليًا. تذكر [وثائق مفاتيح API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) أن مفاتيحك (OpenAI وAnthropic وGoogle وAzure وAWS Bedrock) تعمل مع نماذج المحادثة فقط، وأن إكمال Tab يستمر باستخدام النماذج المدمجة، وأن كل الطلبات تمر عبر خوادم Grok Build. ولم نجد إعدادًا موثَّقًا لنقطة نهاية Ollama أو LM Studio.\n\n### المواصفات\n- **السعر:** Free (محدود)، Plus بـ 8 دولارات، Premium بـ 30، Super بـ 100، Ultra بـ 200 دولار شهريًا ([الأسعار](https://grok.com/pricing))\n- **النماذج:** تشمل Plus نماذج Grok Build الخاصة فقط؛ وتتطلب نماذج الأطراف الثالثة ومفاتيحك خطة Premium أو أعلى وتُحتسب منفصلة ([الخطط](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **النماذج المحلية:** غير موثَّقة\n- **مفتوح المصدر:** لا\n\n### نقاط القوة\n- محرر كامل مع إكمال Tab مدمج\n- إعداد قليل\n\n### نقاط الضعف\n- سحابي؛ دون إعداد محلي كامل\n- مغلق المصدر\n\n### الأنسب لـ\nمن يريد محررًا سحابيًا جاهزًا ويقبل معالجة الكود على خوادم المورّد.\n\n### تجنّبه إذا\nكان يجب أن يبقى الكود على جهازك أو أردت مصدرًا مفتوحًا.',
+        content: 'Grok Build هو محرر الكود بالذكاء الاصطناعي الذي كان يُسمّى Cursor؛ وقد [أعادت SpaceXSI تسميته في 30 نوفمبر 2026](https://grok.com/news/cursor-is-now-grok-build). يوفّر إكمال Tab ووكلاء وواجهة طرفية.\n\nليس خيارًا محليًا. تذكر [وثائق مفاتيح API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) أن مفاتيحك (OpenAI وAnthropic وGoogle وAzure وAWS Bedrock) تعمل مع نماذج المحادثة فقط، وأن إكمال Tab يستمر باستخدام النماذج المدمجة، وأن كل الطلبات تمر عبر خوادم Grok Build. ولم نجد إعدادًا موثَّقًا لنقطة نهاية Ollama أو LM Studio.\n\n### المواصفات\n- **السعر:** Free (محدود)، Plus بـ 8 دولارات، Premium بـ 30، Super بـ 100، Ultra بـ 200 دولار شهريًا ([الأسعار](https://grok.com/pricing))\n- **النماذج:** تشمل Plus نماذج Grok Build الخاصة فقط؛ ولا تشمل Plus مفاتيح API الخاصة بك؛ وتتطلب نماذج الأطراف الثالثة خطة Premium أو أعلى وتُحتسب منفصلة ([الخطط](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **النماذج المحلية:** غير موثَّقة\n\n### نقاط القوة\n- محرر كامل مع إكمال Tab\n- إعداد قليل\n\n### نقاط الضعف\n- سحابي؛ دون إعداد محلي كامل\n\n### الأنسب لـ\nمن يريد محررًا سحابيًا جاهزًا ويقبل معالجة الكود على خوادم المورّد.\n\n### تجنّبه إذا\nكان يجب أن يبقى الكود على جهازك أو أردت مصدرًا مفتوحًا.',
         items: [
           'كان Cursor، وأعيدت تسميته في 30 نوفمبر 2026',
           'من 8 دولارات/شهر (خطة مجانية محدودة)',
-          'إكمال Tab مدمج',
-          'مفاتيحك: Premium أو أعلى، للمحادثة فقط',
+          'إكمال Tab',
+          'مفاتيحك: ليست ضمن Plus، ولنماذج المحادثة فقط',
           'دون إعداد محلي موثَّق',
-          'مغلق المصدر',
           'تمر الطلبات عبر خوادم المورّد',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: نهاية العمر في 2027',
-        content: '**ينتهي عمر Sourcegraph Cody في 31 يناير 2027**، كما [أعلنت Sourcegraph في 9 نوفمبر 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). لا تشترِه ولا تُعدّه كأداة جديدة. انتهت خطتا Cody Free وCody Pro في 23 يوليو 2025؛ وحتى تاريخ الانتهاء كان Cody يُباع ضمن Sourcegraph Enterprise.\n\nيستخدم Cody سياق قاعدة الكود كاملة عبر بحث Sourcegraph، ما يفيد في إعادة الهيكلة الكبيرة والتغييرات متعددة الملفات. ويمكن للمسؤولين [ضبط النماذج](https://sourcegraph.com/docs/cody/enterprise/model-configuration) بمفاتيحهم أو بنقطة نهاية متوافقة مع OpenAI. أما [إعداد Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) القديم فكان تجريبيًا ومرتبطًا بخطتي Free وPro المتوقفتين.\n\n### المواصفات\n- **الحالة:** نهاية العمر في 31 يناير 2027\n- **بيئات التطوير:** VS Code وJetBrains وVisual Studio\n- **النماذج:** نماذج مورّدين مثل Claude وGemini أو مزوّدون يضبطهم المسؤول ([القائمة](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **النشر:** سحابة أحادية المستأجر أو استضافة ذاتية\n\n### نقاط القوة\n- سياق على مستوى قاعدة الكود\n- ضوابط إدارية وأمنية للمؤسسات\n\n### نقاط الضعف\n- لا خطة للأفراد\n- النماذج المحلية عبر إعداد المسؤول فقط\n\n### الأنسب لـ\nالعملاء الحاليين الذين يخططون للانتقال قبل تاريخ الانتهاء.\n\n### تجنّبه إذا\nكنت تختار أداة جديدة.',
+        content: '**ينتهي عمر Sourcegraph Cody في 31 يناير 2027**، كما [أعلنت Sourcegraph في 9 نوفمبر 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). لا تشترِه ولا تُعدّه كأداة جديدة. انتهت خطتا Cody Free وCody Pro في 23 يوليو 2025؛ وحتى تاريخ الانتهاء كان Cody يُباع ضمن Sourcegraph Enterprise.\n\nيستخدم Cody سياق قاعدة الكود كاملة عبر بحث Sourcegraph، ما يفيد في إعادة الهيكلة الكبيرة والتغييرات متعددة الملفات. ويمكن للمسؤولين [ضبط النماذج](https://sourcegraph.com/docs/cody/enterprise/model-configuration) بمفاتيحهم أو بنقطة نهاية متوافقة مع OpenAI. أما [إعداد Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) القديم فكان تجريبيًا ومرتبطًا بخطتي Free وPro المتوقفتين.\n\n### المواصفات\n- **الحالة:** نهاية العمر في 31 يناير 2027\n- **بيئات التطوير:** VS Code وJetBrains وVisual Studio\n- **النماذج:** نماذج مورّدين مثل Claude وGemini أو مزوّدون يضبطهم المسؤول ([القائمة](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### نقاط القوة\n- سياق على مستوى قاعدة الكود\n- ضوابط إدارية وأمنية للمؤسسات\n\n### نقاط الضعف\n- لا خطة للأفراد\n- النماذج المحلية عبر إعداد المسؤول فقط\n\n### الأنسب لـ\nالعملاء الحاليين الذين يخططون للانتقال قبل تاريخ الانتهاء.\n\n### تجنّبه إذا\nكنت تختار أداة جديدة.',
         items: [
           'نهاية العمر في 31 يناير 2027',
           'ليس خيارًا لشراء جديد',
@@ -1142,36 +1127,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine: تثبيت خاص للمؤسسات',
-        content: '[أعلنت Tricentis في 30 يوليو 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) استحواذها على Tabnine. وتسرد [وثائق](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) ‏Tabnine خطتين: Enterprise (SaaS) وEnterprise (تثبيت خاص). لم نجد سعرًا معلنًا حاليًا، وانتهت خطة Basic المجانية في أبريل 2025.\n\nيوفّر Tabnine إكمال الكود والمحادثة ووكيلًا. ووفق وثائقه تُدرَّب نماذجه على كود مفتوح المصدر بتراخيص متساهلة فقط، ويمكن تشغيل التثبيت الخاص محليًا أو في VPC.\n\n### المواصفات\n- **السعر:** Enterprise عند الطلب\n- **بيئات التطوير:** VS Code وبيئات JetBrains وEclipse وVisual Studio\n- **النماذج المحلية:** تثبيت خاص بنقاط نماذج خاصة\n- **الامتثال:** تذكر الوثائق SOC 2 وGDPR\n- **مفتوح المصدر:** لا\n\n### نقاط القوة\n- يبقي التثبيت الخاص الكود على بنيتك\n- إكمال ومحادثة ووكيل\n\n### نقاط الضعف\n- لا توجد خطة فردية أو مجانية موثَّقة\n- يتطلب التثبيت الخاص بنية تحتية خاصة\n\n### الأنسب لـ\nالمؤسسات المنظَّمة التي تحتاج تثبيتًا خاصًا.\n\n### تجنّبه إذا\nكنت مطورًا فرديًا يبحث عن إعداد محلي مجاني.',
+        content: '[أعلنت Tricentis في 30 يوليو 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) استحواذها على Tabnine. وتسرد [وثائق](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) ‏Tabnine خطتين: Enterprise (SaaS) وEnterprise (تثبيت خاص). لم نجد سعرًا معلنًا حاليًا.\n\nووفق وثائقه يمكن تشغيل التثبيت الخاص في منشآتك أو في VPC.\n\n### المواصفات\n- **السعر:** لا سعر معلن\n- **بيئات التطوير:** VS Code وبيئات JetBrains وEclipse وVisual Studio\n- **النماذج المحلية:** تثبيت خاص (في منشآتك أو VPC)\n\n### نقاط القوة\n- يبقي التثبيت الخاص الكود على بنيتك\n\n### نقاط الضعف\n- لا توجد خطة فردية أو مجانية موثَّقة\n- يتطلب التثبيت الخاص بنية تحتية خاصة\n\n### الأنسب لـ\nالمؤسسات المنظَّمة التي تحتاج تثبيتًا خاصًا.\n\n### تجنّبه إذا\nكنت مطورًا فرديًا يبحث عن إعداد محلي مجاني.',
         items: [
           'خطط المؤسسات فقط',
           'SaaS أو تثبيت خاص',
           'مملوك لـ Tricentis منذ 2026',
-          'إكمال ومحادثة ووكيل',
           'نماذج مدرَّبة على كود بتراخيص متساهلة',
-          'SOC 2 حسب وثائق المورّد',
-          'لا خطة مجانية',
+          'لا خطة مجانية موثَّقة',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop (Windsurf سابقًا)',
-        content: '**أصبح Windsurf الآن [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (أعيدت تسميته في 2 يونيو 2026).** تذكر [صفحة المنتج](https://devin.ai/desktop) ‏Free بـ 0 دولار وPro بـ 20 وMax بـ 200 وTeams بـ 80 دولارًا شهريًا. وCodeium، الاسم السابق لـ Windsurf، هو خط المنتج نفسه.\n\nتوثّق صفحات المنتج والنماذج لدى المورّد نماذج مستضافة؛ ولم نجد فيها خيار Ollama أو LM Studio، لذا لا نعدّه أداة محلية.\n\n### المواصفات\n- **السعر:** مجاني أو Pro بـ 20 دولارًا/شهر\n- **النماذج المحلية:** غير موثَّقة\n- **مفتوح المصدر:** لا\n\n### الأنسب لـ\nمستخدمي Windsurf أو Codeium السابقين الذين يريدون بيئة تطوير مع وكلاء مستضافين.\n\n### تجنّبه إذا\nكنت تحتاج نموذجًا محليًا (انظر Cline).',
+        content: '**أصبح Windsurf الآن [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (أعيدت تسميته في 2 يونيو 2026).** تذكر [صفحة المنتج](https://devin.ai/desktop) ‏Free بـ 0 دولار وPro بـ 20 وMax بـ 200 وTeams بـ 80 دولارًا شهريًا.\n\nلا توثّق صفحات المنتج والنماذج لدى المورّد أي خيار لـ Ollama أو LM Studio، لذا لا نعدّه أداة محلية.\n\n### المواصفات\n- **السعر:** مجاني أو Pro بـ 20 دولارًا/شهر\n- **النماذج المحلية:** غير موثَّقة\n\n### الأنسب لـ\nمستخدمي Windsurf السابقين الذين يريدون بيئة تطوير مع وكلاء مستضافين.\n\n### تجنّبه إذا\nكنت تحتاج نموذجًا محليًا (انظر Cline).',
         items: [
           'طبقة مجانية وPro بـ 20 دولارًا/شهر',
-          'كان Windsurf وقبله Codeium',
+          'كان سابقًا Windsurf',
           'دون إعداد محلي موثَّق',
-          'مغلق المصدر',
           'لم تختبره PromptQuorum',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: 'عمق تكامل LLM المحلي',
-        content: 'ليس كل «دعم LLM محلي» متساويًا. فيما يلي ما يوثّقه كل مورّد.\n\n**Cline: إعداد محلي موثَّق.** ‏Ollama وLM Studio مزوّدان في Cline، وينصح بتفعيل Compact Prompt وإبقاء المهام محددة ([الوثائق](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: محلي أولًا لكنه مجمَّد.** يبقى الدعم المحلي كما في الإصدار الأخير.\n\n**Grok Build (Cursor سابقًا): غير موثَّق.** مفاتيحك تغطي مزوّدين مستضافين ولنماذج المحادثة فقط.\n\n**Sourcegraph Cody: إعداد المسؤول.** يمكن لمسؤولي Enterprise توجيه النماذج إلى نقطة متوافقة مع OpenAI.\n\n**Tabnine: تثبيت خاص.** يمكن لعملاء Enterprise استخدام نقاط نماذج خاصة.\n\n**Devin Desktop: غير موثَّق.**\n\n**GitHub Copilot: نماذج محادثة في VS Code.** يتيح VS Code إضافة نماذج من مزوّدين مثل Ollama ([الوثائق](https://code.visualstudio.com/docs/agent-customization/language-models))؛ ولا يُوثَّق هناك الإكمال داخل السطر بنماذج محلية.',
+        content: 'ليس كل «دعم LLM محلي» متساويًا. فيما يلي ما يوثّقه كل مورّد.\n\n**Cline: إعداد محلي موثَّق.** ‏Ollama وLM Studio مزوّدان في Cline، وينصح بتفعيل Compact Prompt وإبقاء المهام محددة ([الوثائق](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: مجمَّد.** تسرد وثائقه Ollama وLM Studio وllama.cpp مزوّدين؛ وقد توقف التطوير.\n\n**Grok Build (Cursor سابقًا): غير موثَّق.** مفاتيحك تغطي مزوّدين مستضافين ولنماذج المحادثة فقط.\n\n**Sourcegraph Cody: إعداد المسؤول.** يمكن لمسؤولي Enterprise توجيه النماذج إلى نقطة متوافقة مع OpenAI.\n\n**Tabnine: تثبيت خاص.** تعمل التثبيتات الخاصة على بنيتك.\n\n**Devin Desktop: غير موثَّق.**\n\n**GitHub Copilot: نماذج محادثة في VS Code.** يتيح VS Code إضافة نماذج من مزوّدين مثل Ollama ([الوثائق](https://code.visualstudio.com/docs/agent-customization/language-models))؛ ولا يُوثَّق هناك الإكمال داخل السطر بنماذج محلية.',
         items: [
           'Cline: ‏Ollama وLM Studio موثَّقان',
-          'Continue.dev: محلي أولًا ومجمَّد',
+          'Continue.dev: مجمَّد، والمستودع للقراءة فقط',
           'Grok Build: لا إعداد محلي موثَّق',
           'Cody: نقاط نهاية يضبطها المسؤول (ينتهي في 31 يناير 2027)',
           'Tabnine: تثبيت خاص',
@@ -1192,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. إعادة هيكلة قاعدة الكود كاملة ← Cline.** يصف ملف [README](https://github.com/cline/cline) تغييرات منسقة عبر الملفات.',
           '**8. VS Code وJetBrains في الفريق نفسه ← Cline (مجاني) أو Tabnine (Enterprise).**',
           '**9. التجربة قبل الدفع ← Cline (مجاني) أو Devin Desktop (الطبقة المجانية).**',
-          '**10. كنت تستخدم Windsurf أو Codeium ← Devin Desktop (‏Windsurf سابقًا).** نماذج مستضافة، لا إعداد محلي.',
+          '**10. كنت تستخدم Windsurf ← Devin Desktop (‏Windsurf سابقًا).** نماذج مستضافة، لا إعداد محلي.',
         ],
       },
       quickStartSection: {
@@ -1201,12 +1183,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'يُعدّ هذا الدليل Cline مع نموذج محلي في VS Code وفق [وثائق Cline](https://docs.cline.bot/running-models-locally/overview). وتقترح الوثائق نماذج صغيرة أو مكمَّمة مع 16–32 GB من الذاكرة، ونماذج كود متوسطة مع 32–64 GB. ويمكن لـ Cline أيضًا من Settings → Local Models أن يوصي بنموذج يناسب عتادك وينزّله.',
         items: [
           '**الخطوة 1: ثبّت Ollama.** نزّله من ollama.com لنظام macOS أو Windows (تطبيق أصلي) أو Linux وشغّل المثبّت.',
-          '**الخطوة 2: تحقق من Ollama.** افتح الطرفية ونفّذ `ollama --version`.',
+          '**الخطوة 2: تحقق من Ollama.** افتح الطرفية ونفّذ `ollama ls`.',
           '**الخطوة 3: نزّل نموذج كود.** نفّذ `ollama pull qwen2.5-coder:14b` (نحو 9 GB). اختر وسمًا أصغر إن كانت ذاكرتك أقل.',
           '**الخطوة 4: اختبر النموذج.** نفّذ `ollama run qwen2.5-coder:14b "Write a Python hello world"`.',
           '**الخطوة 5: تحقق من الخادم.** نفّذ `curl http://localhost:11434/api/tags`؛ يجب أن يظهر نموذجك.',
           '**الخطوة 6: ثبّت Cline في VS Code.** اضغط Cmd+Shift+X أو Ctrl+Shift+X واكتب "Cline" ثم اضغط Install.',
-          '**الخطوة 7: افتح Cline.** اضغط أيقونة Cline في الشريط الجانبي وافتح الإعدادات.',
+          '**الخطوة 7: افتح Cline.** افتح إعداداته.',
           '**الخطوة 8: اختر المزوّد.** حدّد Ollama وأبقِ عنوان URL الأساسي `http://localhost:11434` واختر نموذجك.',
           '**الخطوة 9: فعّل Compact Prompt.** من Cline Settings → Features فعّل "Use Compact Prompt".',
           '**الخطوة 10: نفّذ مهمة صغيرة.** مثل "write a function that reverses a string". راجع التغييرات ووافق عليها وابدأ مهمة جديدة عندما يكبر السياق.',
@@ -1218,10 +1200,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'معرفة ما ترسله كل أداة إلى الخوادم أمر حاسم في العمل المنظَّم. الإعداد المحلي أو المستضاف ذاتيًا يحدّ مما يغادر جهازك لكنه لا يثبت وحده الامتثال لـ GDPR أو HIPAA.',
         items: [
           '**Cline مع نموذج محلي.** يبقى الاستدلال على جهازك. لم تدقّق PromptQuorum سلوك Cline الشبكي؛ راجع إعداد القياس عن بُعد.',
-          '**Continue.dev.** يبقى الاستدلال المحلي على جهازك، لكن المشروع للقراءة فقط ولا يتلقى تحديثات أمنية.',
+          '**Continue.dev.** يبقى الاستدلال المحلي على جهازك، لكن المشروع لم يعد يُصان.',
           '**Grok Build (Cursor سابقًا).** تمر الطلبات عبر خوادمه حتى مع مفتاحك. راجع إعدادات الخصوصية.',
-          '**Sourcegraph Cody.** يذهب سياق الكود إلى نسخة Sourcegraph لديك وإلى مزوّد النماذج المضبوط؛ وتتوفر عمليات نشر أحادية المستأجر وذاتية الاستضافة.',
-          '**Tabnine.** تعالج خطة SaaS الكود في سحابة Tabnine؛ أما التثبيت الخاص فيعمل على بنيتك.',
+          '**Sourcegraph Cody.** يذهب سياق الكود إلى نسخة Sourcegraph لديك وإلى مزوّد النماذج المضبوط.',
+          '**Tabnine.** يوثّق Tabnine خطة SaaS وتثبيتًا خاصًا؛ اسأل المورّد أين تُعالَج الشيفرة في كل منهما.',
           '**GitHub Copilot وDevin Desktop.** تعالج النماذج المستضافة الكود على خوادم المورّد. أما نموذج محلي مضاف إلى Copilot Chat فيعمل على جهازك.',
         ],
       },
@@ -1257,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يوجد بديل مجاني لـ Continue.dev؟',
-            a: 'Cline هو أقرب بديل مجاني مفتوح المصدر: Apache 2.0، أحدث إصدار VS Code هو v4.1.30 (16 ديسمبر 2026)، موثَّق مع Ollama وLM Studio. انضم إلى Replit في اليوم نفسه، فتابع استمرار الإصدارات.',
+            a: 'Cline هو أقرب بديل مجاني مفتوح المصدر: Apache 2.0، أحدث إصدار VS Code هو v4.1.30 (16 ديسمبر 2026)، موثَّق مع Ollama وLM Studio. أعلن انضمامه إلى Replit في اليوم نفسه، فتابع استمرار الإصدارات.',
           },
           {
             q: 'أي مساعد يدعم LLM المحلي بشكل أفضل؟',
@@ -1265,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل لا يزال Continue.dev مجانيًا ومُصانًا؟',
-            a: 'لا يزال مجانيًا ومفتوح المصدر ويعمل مع Ollama، لكن [مستودعه](https://github.com/continuedev/continue) للقراءة فقط. الإصدار الأخير v2.0.0 في 19 يونيو 2026.',
+            a: 'هو مجاني ومفتوح المصدر وتسرد وثائقه Ollama مزوّدًا، لكن [مستودعه](https://github.com/continuedev/continue) للقراءة فقط.',
           },
           {
             q: 'هل يمكنني استخدام Cursor مع Ollama أو LM Studio؟',
@@ -1281,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الفرق بين Grok Build (Cursor سابقًا) وCline؟',
-            a: 'Grok Build محرر سحابي مغلق مع إكمال Tab من 8 دولارات/شهر. أما Cline فوكيل مجاني مفتوح المصدر يمكنك توجيهه إلى Ollama أو LM Studio.',
+            a: 'Grok Build محرر سحابي مع إكمال Tab من 8 دولارات/شهر. أما Cline فوكيل مجاني مفتوح المصدر يمكنك توجيهه إلى Ollama أو LM Studio.',
           },
           {
             q: 'هل تستحق استضافة Tabnine الذاتية تكلفة المؤسسات؟',
@@ -1293,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم VRAM أحتاج للإكمال المحلي؟',
-            a: 'تقريبًا: 8 GB لنماذج 7B، و12 GB لنماذج 14B، و24 GB لنحو 30B. يعمل على CPU لكنه أبطأ بكثير.',
+            a: 'للاسترشاد: تذكر مكتبة Ollama أن Qwen2.5-Coder 7B بحجم 4.7 GB، و14B بحجم 9 GB، وQwen3-Coder 30B بحجم 19 GB؛ واترك هامشًا إضافيًا لنافذة السياق. يعمل على CPU لكنه أبطأ بكثير.',
           },
           {
             q: 'هل يعمل Continue.dev في بيئات JetBrains؟',
@@ -1301,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف يقارن Devin Desktop (Windsurf سابقًا) بـ Grok Build (Cursor سابقًا)؟',
-            a: 'كلاهما محرر مغلق بطبقة مجانية. يكلف Devin Desktop Pro ‏20 دولارًا/شهر، ويبدأ Grok Build من 8 دولارات/شهر. ولا يوثّق أي منهما إعدادًا محليًا.',
+            a: 'لكل منهما طبقة مجانية. يكلف Devin Desktop Pro ‏20 دولارًا/شهر، ويبدأ Grok Build من 8 دولارات/شهر. ولا يوثّق أي منهما إعدادًا محليًا.',
           },
           {
             q: 'هل الإكمال المحلي سريع بما يكفي للوقت الحقيقي؟',
@@ -1309,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن لشركتي تدقيق Cursor (Grok Build حاليًا) أو Cody؟',
-            a: 'ينشر المورّدان وثائق أمنية، ويتضمن Sourcegraph Enterprise ضوابط إدارية وأمنية. اطلب من كل منهما تقارير التدقيق الحالية. وينتهي عمر Cody في 31 يناير 2027.',
+            a: 'يذكر Sourcegraph Enterprise ضوابط إدارية وأمنية. اطلب من كل منهما تقارير التدقيق الحالية. وينتهي عمر Cody في 31 يناير 2027.',
           },
           {
             q: 'ما أفضل نموذج كود محلي في 2026؟',
@@ -1321,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تعمل أي أداة دون اتصال تمامًا؟',
-            a: 'يعمل Cline مع نموذج Ollama محلي دون اتصال بعد التنزيل، وكذلك Continue.dev غير المُصان. المحررات السحابية تحتاج اتصالًا.',
+            a: 'وفق [وثائقه](https://lmstudio.ai/docs/app/offline)، يمكن تشغيل LM Studio دون اتصال بالإنترنت. لم تختبر PromptQuorum إعداد برمجة يعمل دون اتصال بالكامل. المحررات السحابية تحتاج اتصالًا.',
           },
           {
             q: 'كيف أنتقل من GitHub Copilot إلى بديل محلي؟',
@@ -1393,10 +1375,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     designSkin: 'hub',
     title: 'Melhor assistente de código IA para LLM local 2026: Cline vs Grok Build (Cursor) vs Cody comparados',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-26',
     seoTitle: 'Melhor assistente de código IA e IDE para LLM local 2026',
     metaDescription: 'Qual IA local usar para programar? O Cline é grátis, open source e roda com Ollama ou LM Studio. Compare Grok Build (Cursor), Cody, Tabnine e Devin.',
-    intro: '**Para uma configuração local, escolha o Cline (grátis, Apache 2.0) com Ollama ou LM Studio.** O Cline passou a fazer parte da Replit em 16 de dezembro de 2026: não é mais possível criar contas novas, o código-fonte continua no GitHub e modelos locais não exigem conta nem chave de API ([anúncio](https://cline.bot/announcement)). O Grok Build, antigo Cursor (a partir de US$ 8/mês), é um editor na nuvem bem acabado com autocompletar Tab integrado, mas não documenta configuração com modelos locais. O Sourcegraph Cody chega ao fim de vida em 31 de janeiro de 2027 ([anúncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), portanto não vale contratá-lo agora. Tabnine, agora da Tricentis, documenta apenas planos Enterprise, incluindo instalação privada. O Devin Desktop, antigo Windsurf (nível grátis, Pro US$ 20/mês), documenta modelos hospedados. O Continue.dev ainda funciona com o Ollama, mas está somente para leitura e não recebe correções. Este guia compara as ferramentas para quem quer Ollama, LM Studio ou llama.cpp, não apenas APIs na nuvem: preço, configuração local, IDEs e privacidade.',
+    intro: '**Para uma configuração local, escolha o Cline (grátis, Apache 2.0) com Ollama ou LM Studio.** O Cline anunciou em 16 de dezembro de 2026 que está passando a fazer parte da Replit: não é mais possível criar contas novas, o código-fonte continua no GitHub e modelos locais não exigem conta nem chave de API ([anúncio](https://cline.bot/announcement)). O Grok Build, antigo Cursor (a partir de US$ 8/mês), é um editor na nuvem com autocompletar Tab, mas não documenta configuração com modelos locais. O Sourcegraph Cody chega ao fim de vida em 31 de janeiro de 2027 ([anúncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), portanto não vale contratá-lo agora. Tabnine, agora da Tricentis, documenta apenas planos Enterprise, incluindo instalação privada. O Devin Desktop, antigo Windsurf (nível grátis, Pro US$ 20/mês), documenta nenhuma opção de Ollama ou LM Studio. O Continue.dev lista o Ollama como provedor, mas está somente para leitura e não é mais mantido. Este guia compara as ferramentas para quem quer Ollama, LM Studio ou llama.cpp, não apenas APIs na nuvem: preço, configuração local, IDEs e privacidade.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
@@ -1406,13 +1388,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual assistente de código IA funciona melhor com LLMs locais?',
-        answer: 'O Cline é a opção grátis para quem prioriza o local: é open source (Apache 2.0), a documentação cobre Ollama e LM Studio, e modelos locais não exigem conta nem chave de API. Ele entrou para a Replit em 16 de dezembro de 2026 e fechou novas contas. Grok Build (antigo Cursor), Devin Desktop (antigo Windsurf) e editores na nuvem semelhantes não documentam uma configuração totalmente local. O Continue.dev ainda funciona com o Ollama, mas somente para leitura.',
+        answer: 'O Cline é a opção grátis para quem prioriza o local: é open source (Apache 2.0), a documentação cobre Ollama e LM Studio, e modelos locais não exigem conta nem chave de API. Ele anunciou em 16 de dezembro de 2026 que está passando a fazer parte da Replit e fechou novas contas. Grok Build (antigo Cursor), Devin Desktop (antigo Windsurf) e editores na nuvem semelhantes não documentam uma configuração totalmente local. O Continue.dev lista o Ollama como provedor, mas é somente para leitura.',
         bullets: [
           'Cline: grátis, Apache 2.0, Ollama e LM Studio documentados',
           'Grok Build (antigo Cursor): a partir de US$ 8/mês, na nuvem, sem configuração local documentada',
           'Sourcegraph Cody: fim de vida em 31 de janeiro de 2027',
           'Tabnine: apenas planos Enterprise, SaaS ou instalação privada',
-          'Devin Desktop (antigo Windsurf): nível grátis, Pro US$ 20/mês, modelos hospedados',
+          'Devin Desktop (antigo Windsurf): nível grátis, Pro US$ 20/mês, nenhuma opção de Ollama ou LM Studio documentada',
         ],
       },
     },
@@ -1435,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: 'Status dos produtos',
-        content: 'O Continue.dev foi descontinuado (a Cursor contratou a equipe; versão final em 19 de junho de 2026). O Cursor [passou a se chamar Grok Build](https://grok.com/news/cursor-is-now-grok-build) em 30 de novembro de 2026. O Windsurf [passou a se chamar Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) em 2 de junho de 2026. O Cline [entrou para a Replit](https://cline.bot/announcement) em 16 de dezembro de 2026. Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025. A Tricentis adquiriu o Tabnine (anunciado em 30 de julho de 2026). O Sourcegraph Cody chega ao fim de vida em 31 de janeiro de 2027 ([anúncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), portanto não vale contratá-lo agora.',
+        content: 'O Continue.dev foi descontinuado (a Cursor contratou a equipe; versão final em 19 de junho de 2026). O Cursor [passou a se chamar Grok Build](https://grok.com/news/cursor-is-now-grok-build) em 30 de novembro de 2026. O Windsurf [passou a se chamar Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) em 2 de junho de 2026. O Cline [anunciou em 16 de dezembro de 2026](https://cline.bot/announcement) que está passando a fazer parte da Replit. Sourcegraph Cody Free e Pro terminaram em 23 de julho de 2025. A Tricentis adquiriu o Tabnine (anunciado em 30 de julho de 2026). O Sourcegraph Cody chega ao fim de vida em 31 de janeiro de 2027 ([anúncio](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)), portanto não vale contratá-lo agora.',
         callouts: [
           {
             type: '📋 Dados verificados',
@@ -1450,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 MELHOR OPÇÃO LOCAL: Cline',
-            text: 'Por quê: grátis, Apache 2.0, documentado com Ollama e LM Studio. Extensão para VS Code, plugin JetBrains, CLI e app desktop. Funciona como um agente que edita arquivos e executa comandos com sua aprovação, não como autocompletar em linha. Entrou para a Replit em 16 de dezembro de 2026 e fechou novas contas; modelos locais não exigem conta. A PromptQuorum não testou o Cline com os modelos deste guia.',
+            text: 'Por quê: grátis, Apache 2.0, documentado com Ollama e LM Studio. Extensão para VS Code, plugin JetBrains, CLI e app desktop. Funciona como um agente que edita arquivos e executa comandos com sua aprovação, não como autocompletar em linha. Anunciou em 16 de dezembro de 2026 que está passando a fazer parte da Replit e fechou novas contas; modelos locais não exigem conta. A PromptQuorum não testou o Cline com os modelos deste guia.',
           },
           {
             type: '💎 EDITOR COM AUTOCOMPLETAR INTEGRADO: Grok Build (antigo Cursor)',
@@ -1458,11 +1440,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '🔒 PARA INSTALAÇÃO PRIVADA: Tabnine',
-            text: 'Por quê: documenta instalação privada Enterprise local ou em VPC, com modelos treinados em código de licença permissiva. Preço sob consulta.',
+            text: 'Por quê: documenta instalação privada Enterprise local ou em VPC. Sem preço público.',
           },
           {
             type: '🔁 EX-USUÁRIOS DO WINDSURF: Devin Desktop',
-            text: 'Por quê: nível grátis e Pro a US$ 20/mês. O fornecedor documenta modelos hospedados e nenhuma opção de Ollama ou LM Studio.',
+            text: 'Por quê: nível grátis e Pro a US$ 20/mês. O fornecedor não documenta opção de Ollama ou LM Studio.',
           },
         ],
       },
@@ -1473,7 +1455,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O código pode ficar na sua máquina',
           'Sem custo por solicitação com modelo local (fora o hardware)',
-          'Funciona offline depois de baixar o modelo',
           'Sem ida e volta pela rede até a nuvem',
           'Sem limites de uso do fornecedor na inferência local',
         ],
@@ -1526,13 +1507,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Preço': 'Enterprise; termina 2027-01-31',
             'LLM local': '⚠️ Endpoints configurados pelo administrador',
             IDEs: 'VS Code, JetBrains, Visual Studio',
-            'Open source': '⚠️ Apenas uma cópia arquivada',
+            'Open source': '⚠️ Não informado',
             'Recursos de equipe': '✅ Sim',
-            'Melhor para': 'Apenas clientes atuais',
+            'Melhor para': 'Não para projetos novos',
           },
           {
             Ferramenta: '[Tabnine](https://docs.tabnine.com)',
-            'Preço': 'Enterprise, sob consulta',
+            'Preço': 'Enterprise; sem preço público',
             'LLM local': '✅ Instalação privada',
             IDEs: 'VS Code, JetBrains, Eclipse, Visual Studio',
             'Open source': '❌ Fechado',
@@ -1567,17 +1548,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev: opção legada para instalações existentes',
-        content: '**O Continue.dev foi descontinuado: a Cursor (agora Grok Build) contratou a equipe em junho de 2026, a versão final foi a v2.0.0 de 19 de junho de 2026 e o repositório é somente leitura. Ainda funciona com o Ollama, mas não recebe correções nem atualizações de segurança.**\n\nO Continue é um agente de código open source que tratava modelos locais como prioridade. Se você já o usa, ele continua funcionando com seu endpoint do Ollama ou LM Studio. Para projetos novos, use outra ferramenta, como o Cline.\n\n### Especificações\n- **Preço:** grátis\n- **Licença:** Apache 2.0\n- **Interfaces:** extensão do VS Code, plugin JetBrains, CLI\n- **Modelos locais:** Ollama, LM Studio, llama.cpp, vLLM, endpoints compatíveis com OpenAI\n- **Manutenção:** nenhuma; o [README do repositório](https://github.com/continuedev/continue) informa que é somente leitura\n\n### Evite se\nVocê vai começar um projeto novo ou precisa de atualizações de segurança.',
+        content: '**O Continue.dev foi descontinuado: o projeto diz que passou para a Cursor (agora Grok Build) e seu repositório é somente leitura. Lista o Ollama como provedor, mas não é mais mantido, então não se esperam correções.**\n\nO Continue é um agente de código open source cuja documentação lista Ollama, LM Studio e llama.cpp como provedores de modelos. Para projetos novos, use outra ferramenta, como o Cline.\n\n### Especificações\n- **Preço:** grátis\n- **Licença:** Apache 2.0\n- **Interfaces:** extensão do VS Code, plugin JetBrains, CLI\n- **Modelos locais:** Ollama, LM Studio, llama.cpp\n- **Manutenção:** nenhuma; o [README do repositório](https://github.com/continuedev/continue) informa que é somente leitura\n\n### Evite se\nVocê vai começar um projeto novo ou precisa de atualizações de segurança.',
         items: [
           'Grátis e open source (Apache 2.0)',
-          'Ollama, LM Studio, llama.cpp, vLLM',
-          'Funciona offline com modelos locais',
+          'Ollama, LM Studio, llama.cpp',
           'Repositório somente leitura',
-          'Sem correções após a v2.0.0',
+          'Não é mais mantido (repositório somente leitura)',
           'Alternativa grátis: Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline: opção local grátis', content: 'O Cline é um agente de código open source para VS Code, IDEs JetBrains, terminal e um app desktop. Ele cria e edita arquivos, executa comandos e usa ferramentas com sua aprovação ([README](https://github.com/cline/cline)). A [documentação de modelos locais](https://docs.cline.bot/running-models-locally/overview) cobre Ollama e LM Studio.\n\n**O Cline entrou para a Replit em 16 de dezembro de 2026.** Segundo o [anúncio](https://cline.bot/announcement), novas contas estão fechadas, créditos do Cline e o ClinePass existentes podem ser usados até 15 de janeiro de 2027 e o código-fonte continua no GitHub sob Apache 2.0. Modelos locais não exigem conta nem chave de API.\n\n### Especificações\n- **Preço:** grátis e open source\n- **Licença:** Apache 2.0 O plugin para JetBrains não é open source ([README](https://github.com/cline/cline)).\n- **Última versão do VS Code verificada:** v4.1.30, 16 de dezembro de 2026\n- **Interfaces:** extensão do VS Code, plugin JetBrains, CLI, app desktop (macOS e Windows)\n- **Modelos locais:** Ollama e LM Studio, segundo a documentação do Cline\n\n### Pontos fortes\n- Open source, configuração local documentada\n- Aprovação humana para edições e comandos\n\n### Pontos fracos\n- Funciona como agente, não como autocompletar Tab em linha\n- Modelos locais precisam de memória e contexto suficientes para tarefas de agente\n- Não se sabe o ritmo de desenvolvimento após a ida para a Replit\n\n### Melhor para\nQuem quer um assistente grátis com modelo local.\n\n### Evite se\nVocê quer principalmente autocompletar em linha.', items: [
+      clineSection: { id: 'cline', title: 'Cline: opção local grátis', content: 'O Cline é um agente de código open source para VS Code, IDEs JetBrains, terminal e um app desktop. Ele cria e edita arquivos, executa comandos e usa ferramentas com sua aprovação ([README](https://github.com/cline/cline)). A [documentação de modelos locais](https://docs.cline.bot/running-models-locally/overview) cobre Ollama e LM Studio.\n\n**O Cline anunciou em 16 de dezembro de 2026 que está passando a fazer parte da Replit.** Segundo o [anúncio](https://cline.bot/announcement), novas contas estão fechadas, créditos do Cline e o ClinePass existentes podem ser usados até 15 de janeiro de 2027 e o código-fonte continua no GitHub sob Apache 2.0. Modelos locais não exigem conta nem chave de API.\n\n### Especificações\n- **Preço:** grátis e open source\n- **Licença:** Apache 2.0 O plugin para JetBrains não é open source ([README](https://github.com/cline/cline)).\n- **Última versão do VS Code verificada:** v4.1.30, 16 de dezembro de 2026\n- **Interfaces:** extensão do VS Code, plugin JetBrains, CLI, app desktop (macOS e Windows)\n- **Modelos locais:** Ollama e LM Studio, segundo a documentação do Cline\n\n### Pontos fortes\n- Open source, configuração local documentada\n- Aprovação humana para edições e comandos\n\n### Pontos fracos\n- Funciona como agente, não como autocompletar Tab em linha\n- Modelos locais precisam de memória e contexto suficientes para tarefas de agente\n- Não se sabe o ritmo de desenvolvimento após a ida para a Replit\n\n### Melhor para\nQuem quer um assistente grátis com modelo local.\n\n### Evite se\nVocê quer principalmente autocompletar em linha.', items: [
         'Grátis, Apache 2.0',
         'Agora na Replit; sem contas novas',
         'VS Code, JetBrains, CLI e app desktop',
@@ -1587,21 +1567,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build (antigo Cursor): editor com autocompletar integrado',
-        content: 'O Grok Build é o editor de código com IA que se chamava Cursor; a SpaceXSI [mudou o nome em 30 de novembro de 2026](https://grok.com/news/cursor-is-now-grok-build). Oferece autocompletar Tab, agentes e uma interface de terminal.\n\nNão é uma opção local. A [documentação de chaves de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) informa que suas chaves (OpenAI, Anthropic, Google, Azure, AWS Bedrock) funcionam apenas com modelos de chat, o autocompletar Tab continua usando modelos internos e todas as solicitações passam pelos servidores do Grok Build. Não encontramos ajuste documentado para um endpoint do Ollama ou LM Studio.\n\n### Especificações\n- **Preço:** Free (limitado), Plus US$ 8, Premium US$ 30, Super US$ 100, Ultra US$ 200 por mês ([preços](https://grok.com/pricing))\n- **Modelos:** o Plus inclui apenas os modelos próprios do Grok Build; modelos de terceiros e chaves próprias exigem Premium ou superior e são cobrados à parte ([planos](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Modelos locais:** não documentados\n- **Open source:** não\n\n### Pontos fortes\n- Editor completo com autocompletar Tab integrado\n- Pouca configuração\n\n### Pontos fracos\n- Baseado na nuvem; sem configuração totalmente local\n- Código fechado\n\n### Melhor para\nQuem quer um editor na nuvem pronto e aceita que o código seja processado nos servidores do fornecedor.\n\n### Evite se\nSeu código precisa ficar na sua máquina ou você quer open source.',
+        content: 'O Grok Build é o editor de código com IA que se chamava Cursor; a SpaceXSI [mudou o nome em 30 de novembro de 2026](https://grok.com/news/cursor-is-now-grok-build). Oferece autocompletar Tab, agentes e uma interface de terminal.\n\nNão é uma opção local. A [documentação de chaves de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) informa que suas chaves (OpenAI, Anthropic, Google, Azure, AWS Bedrock) funcionam apenas com modelos de chat, o autocompletar Tab continua usando modelos internos e todas as solicitações passam pelos servidores do Grok Build. Não encontramos ajuste documentado para um endpoint do Ollama ou LM Studio.\n\n### Especificações\n- **Preço:** Free (limitado), Plus US$ 8, Premium US$ 30, Super US$ 100, Ultra US$ 200 por mês ([preços](https://grok.com/pricing))\n- **Modelos:** o Plus inclui apenas os modelos próprios do Grok Build; o Plus exclui chaves de API próprias; modelos de terceiros exigem Premium ou superior e são cobrados à parte ([planos](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Modelos locais:** não documentados\n\n### Pontos fortes\n- Editor completo com autocompletar Tab integrado\n- Pouca configuração\n\n### Pontos fracos\n- Baseado na nuvem; sem configuração totalmente local\n\n### Melhor para\nQuem quer um editor na nuvem pronto e aceita que o código seja processado nos servidores do fornecedor.\n\n### Evite se\nSeu código precisa ficar na sua máquina ou você quer open source.',
         items: [
           'Antigo Cursor, renomeado em 30 de novembro de 2026',
           'A partir de US$ 8/mês (plano grátis limitado)',
           'Autocompletar Tab integrado',
-          'Chaves próprias: Premium ou superior, só chat',
+          'Chaves próprias: não no Plus, só chat',
           'Sem configuração local documentada',
-          'Código fechado',
           'Solicitações passam pelos servidores do fornecedor',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: fim de vida em 2027',
-        content: '**O Sourcegraph Cody chega ao fim de vida em 31 de janeiro de 2027**, como a [Sourcegraph anunciou em 9 de novembro de 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Não o contrate nem o configure como ferramenta nova. O Cody Free e o Cody Pro já terminaram em 23 de julho de 2025; até a data final, o Cody era vendido como parte do Sourcegraph Enterprise.\n\nO Cody usa o contexto de toda a base de código pela busca da Sourcegraph, o que ajuda em grandes refatorações e mudanças em vários arquivos. Administradores podem [configurar modelos](https://sourcegraph.com/docs/cody/enterprise/model-configuration) com chaves próprias ou um endpoint compatível com OpenAI. A antiga [configuração com Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) era experimental e ligada aos planos Free e Pro descontinuados.\n\n### Especificações\n- **Status:** fim de vida em 31 de janeiro de 2027\n- **IDEs:** VS Code, JetBrains, Visual Studio\n- **Modelos:** modelos de fornecedores como Claude e Gemini, ou provedores configurados pelo administrador ([lista](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **Implantação:** nuvem single-tenant ou auto-hospedada\n\n### Pontos fortes\n- Contexto de toda a base de código\n- Controles de administração e segurança corporativos\n\n### Pontos fracos\n- Sem plano individual\n- Modelos locais só via configuração do administrador\n\n### Ideal para\nClientes atuais que planejam a mudança antes da data final.\n\n### Evite se\nVocê está escolhendo uma ferramenta nova.',
+        content: '**O Sourcegraph Cody chega ao fim de vida em 31 de janeiro de 2027**, como a [Sourcegraph anunciou em 9 de novembro de 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Não o contrate nem o configure como ferramenta nova. O Cody Free e o Cody Pro já terminaram em 23 de julho de 2025; até a data final, o Cody era vendido como parte do Sourcegraph Enterprise.\n\nO Cody usa o contexto de toda a base de código pela busca da Sourcegraph, o que ajuda em grandes refatorações e mudanças em vários arquivos. Administradores podem [configurar modelos](https://sourcegraph.com/docs/cody/enterprise/model-configuration) com chaves próprias ou um endpoint compatível com OpenAI. A antiga [configuração com Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) era experimental e ligada aos planos Free e Pro descontinuados.\n\n### Especificações\n- **Status:** fim de vida em 31 de janeiro de 2027\n- **IDEs:** VS Code, JetBrains, Visual Studio\n- **Modelos:** modelos de fornecedores como Claude e Gemini, ou provedores configurados pelo administrador ([lista](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### Pontos fortes\n- Contexto de toda a base de código\n- Controles de administração e segurança corporativos\n\n### Pontos fracos\n- Sem plano individual\n- Modelos locais só via configuração do administrador\n\n### Ideal para\nClientes atuais que planejam a mudança antes da data final.\n\n### Evite se\nVocê está escolhendo uma ferramenta nova.',
         items: [
           'Fim de vida em 31 de janeiro de 2027',
           'Não é uma nova compra',
@@ -1615,36 +1594,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine: instalação privada para empresas',
-        content: 'A Tricentis [anunciou em 30 de julho de 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) a aquisição do Tabnine. A [documentação](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) do Tabnine lista dois planos, Enterprise (SaaS) e Enterprise (instalação privada). Não encontramos preço público atual, e o plano grátis Basic terminou em abril de 2025.\n\nO Tabnine oferece autocompletar, chat e um agente. Segundo a documentação, os modelos são treinados apenas em código open source de licença permissiva, e instalações privadas rodam localmente ou em VPC.\n\n### Especificações\n- **Preço:** Enterprise, sob consulta\n- **IDEs:** VS Code, IDEs JetBrains, Eclipse, Visual Studio\n- **Modelos locais:** instalação privada com endpoints de modelos privados\n- **Conformidade:** a documentação declara SOC 2 e GDPR\n- **Open source:** não\n\n### Pontos fortes\n- A instalação privada mantém o código na sua infraestrutura\n- Autocompletar, chat e agente\n\n### Pontos fracos\n- Sem plano individual ou grátis documentado\n- A instalação privada exige infraestrutura própria\n\n### Melhor para\nOrganizações reguladas que precisam de instalação privada.\n\n### Evite se\nVocê é um desenvolvedor individual buscando uma configuração local grátis.',
+        content: 'A Tricentis [anunciou em 30 de julho de 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) a aquisição do Tabnine. A [documentação](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) do Tabnine lista dois planos, Enterprise (SaaS) e Enterprise (instalação privada). Não encontramos preço público atual.\n\nSegundo a documentação, instalações privadas rodam no local (on premises) ou em VPC.\n\n### Especificações\n- **Preço:** sem preço público\n- **IDEs:** VS Code, IDEs JetBrains, Eclipse, Visual Studio\n- **Modelos locais:** instalação privada (no local ou em VPC)\n\n### Pontos fortes\n- A instalação privada mantém o código na sua infraestrutura\n\n### Pontos fracos\n- Sem plano individual ou grátis documentado\n- A instalação privada exige infraestrutura própria\n\n### Melhor para\nOrganizações reguladas que precisam de instalação privada.\n\n### Evite se\nVocê é um desenvolvedor individual buscando uma configuração local grátis.',
         items: [
           'Apenas planos Enterprise',
           'SaaS ou instalação privada',
           'Da Tricentis desde 2026',
-          'Autocompletar, chat e agente',
-          'Modelos treinados em código de licença permissiva',
-          'SOC 2 segundo a documentação do fornecedor',
-          'Sem plano grátis',
+          'Sem plano grátis documentado',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop (antigo Windsurf)',
-        content: '**O Windsurf agora é o [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renomeado em 2 de junho de 2026).** A [página do produto](https://devin.ai/desktop) lista Free por US$ 0, Pro por US$ 20, Max por US$ 200 e Teams por US$ 80 por mês. Codeium, o nome anterior do Windsurf, é a mesma linha de produto.\n\nAs páginas de produto e de modelos do fornecedor documentam modelos hospedados; não encontramos opção de Ollama ou LM Studio, então não o contamos como ferramenta local.\n\n### Especificações\n- **Preço:** grátis ou Pro a US$ 20/mês\n- **Modelos locais:** não documentados\n- **Open source:** não\n\n### Melhor para\nEx-usuários do Windsurf ou Codeium que querem um IDE com agentes hospedados.\n\n### Evite se\nVocê precisa de um modelo local (veja o Cline).',
+        content: '**O Windsurf agora é o [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renomeado em 2 de junho de 2026).** A [página do produto](https://devin.ai/desktop) lista Free por US$ 0, Pro por US$ 20, Max por US$ 200 e Teams por US$ 80 por mês.\n\nAs páginas de produto e de modelos do fornecedor não documentam opção de Ollama ou LM Studio, então não o contamos como ferramenta local.\n\n### Especificações\n- **Preço:** grátis ou Pro a US$ 20/mês\n- **Modelos locais:** não documentados\n\n### Melhor para\nEx-usuários do Windsurf que querem um IDE com agentes hospedados.\n\n### Evite se\nVocê precisa de um modelo local (veja o Cline).',
         items: [
           'Nível grátis e Pro a US$ 20/mês',
-          'Antes Windsurf, antes disso Codeium',
+          'Antes Windsurf',
           'Sem configuração local documentada',
-          'Código fechado',
           'Não testado pela PromptQuorum',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: 'Profundidade da integração com LLM local',
-        content: 'Nem todo "suporte a LLM local" é igual. Veja o que cada fornecedor documenta.\n\n**Cline: configuração local documentada.** Ollama e LM Studio são provedores no Cline, que recomenda ativar o Compact Prompt e manter tarefas focadas ([documentação](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: pensado para local, congelado.** O suporte local fica como na versão final.\n\n**Grok Build (antigo Cursor): não documentado.** Chaves próprias cobrem provedores hospedados e apenas modelos de chat.\n\n**Sourcegraph Cody: configuração do administrador.** Admins Enterprise podem apontar modelos para um endpoint compatível com OpenAI.\n\n**Tabnine: instalação privada.** Clientes Enterprise podem usar endpoints de modelos privados.\n\n**Devin Desktop: não documentado.**\n\n**GitHub Copilot: modelos de chat no VS Code.** O VS Code permite adicionar modelos de provedores como o Ollama ([documentação](https://code.visualstudio.com/docs/agent-customization/language-models)); o autocompletar em linha com modelos locais não está documentado ali.',
+        content: 'Nem todo "suporte a LLM local" é igual. Veja o que cada fornecedor documenta.\n\n**Cline: configuração local documentada.** Ollama e LM Studio são provedores no Cline, que recomenda ativar o Compact Prompt e manter tarefas focadas ([documentação](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: congelado.** A documentação lista Ollama, LM Studio e llama.cpp como provedores; o desenvolvimento parou.\n\n**Grok Build (antigo Cursor): não documentado.** Chaves próprias cobrem provedores hospedados e apenas modelos de chat.\n\n**Sourcegraph Cody: configuração do administrador.** Admins Enterprise podem apontar modelos para um endpoint compatível com OpenAI.\n\n**Tabnine: instalação privada.** Instalações privadas rodam na sua infraestrutura.\n\n**Devin Desktop: não documentado.**\n\n**GitHub Copilot: modelos de chat no VS Code.** O VS Code permite adicionar modelos de provedores como o Ollama ([documentação](https://code.visualstudio.com/docs/agent-customization/language-models)); o autocompletar em linha com modelos locais não está documentado ali.',
         items: [
           'Cline: Ollama e LM Studio documentados',
-          'Continue.dev: pensado para local, congelado',
+          'Continue.dev: congelado, repositório somente leitura',
           'Grok Build: sem configuração local documentada',
           'Cody: endpoints configurados pelo administrador (termina em 31 de janeiro de 2027)',
           'Tabnine: instalação privada',
@@ -1665,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. Refatoração em toda a base de código → Cline.** O [README](https://github.com/cline/cline) descreve mudanças coordenadas entre arquivos.',
           '**8. VS Code e JetBrains na mesma equipe → Cline (grátis) ou Tabnine (Enterprise).**',
           '**9. Testar antes de pagar → Cline (grátis) ou Devin Desktop (nível grátis).**',
-          '**10. Usava Windsurf ou Codeium → Devin Desktop (antigo Windsurf).** Modelos hospedados, não é configuração local.',
+          '**10. Usava Windsurf → Devin Desktop (antigo Windsurf).** Modelos hospedados, não é configuração local.',
         ],
       },
       quickStartSection: {
@@ -1674,12 +1649,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Este guia configura o Cline com um modelo local no VS Code, seguindo a [documentação do Cline](https://docs.cline.bot/running-models-locally/overview). Ela sugere modelos pequenos ou quantizados para 16–32 GB de RAM e modelos de código médios para 32–64 GB. Em Settings → Local Models, o Cline também pode recomendar e baixar um modelo para o seu hardware.',
         items: [
           '**Passo 1: instale o Ollama.** Baixe em ollama.com para macOS, Windows (app nativo) ou Linux e execute o instalador.',
-          '**Passo 2: verifique o Ollama.** Abra um terminal e rode `ollama --version`.',
+          '**Passo 2: verifique o Ollama.** Abra um terminal e rode `ollama ls`.',
           '**Passo 3: baixe um modelo de código.** Rode `ollama pull qwen2.5-coder:14b` (cerca de 9 GB). Escolha uma tag menor se tiver menos memória.',
           '**Passo 4: teste o modelo.** Rode `ollama run qwen2.5-coder:14b "Write a Python hello world"`.',
           '**Passo 5: verifique o servidor.** Rode `curl http://localhost:11434/api/tags`; seu modelo deve aparecer.',
           '**Passo 6: instale o Cline no VS Code.** Pressione Cmd+Shift+X ou Ctrl+Shift+X, digite "Cline" e clique em Install.',
-          '**Passo 7: abra o Cline.** Clique no ícone do Cline na barra lateral e abra as configurações.',
+          '**Passo 7: abra o Cline.** Abra as configurações dele.',
           '**Passo 8: escolha o provedor.** Selecione Ollama, mantenha a URL base `http://localhost:11434` e escolha o modelo.',
           '**Passo 9: ative o Compact Prompt.** Em Cline Settings → Features, ative "Use Compact Prompt".',
           '**Passo 10: rode uma tarefa pequena.** Por exemplo "write a function that reverses a string". Revise e aprove as mudanças e comece uma nova tarefa quando o contexto crescer.',
@@ -1691,10 +1666,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Saber o que cada ferramenta envia a servidores é essencial em trabalho regulado. Uma configuração local ou auto-hospedada limita o que sai da máquina, mas sozinha não garante conformidade com a LGPD, o GDPR ou a HIPAA.',
         items: [
           '**Cline com modelo local.** A inferência fica na sua máquina. A PromptQuorum não auditou o tráfego de rede do Cline; confira a configuração de telemetria.',
-          '**Continue.dev.** A inferência local fica na sua máquina, mas o projeto somente leitura não recebe correções de segurança.',
+          '**Continue.dev.** A inferência local fica na sua máquina, mas o projeto não é mais mantido.',
           '**Grok Build (antigo Cursor).** As solicitações passam pelos servidores, mesmo com sua própria chave de API. Confira as opções de privacidade.',
-          '**Sourcegraph Cody.** O contexto do código vai para sua instância Sourcegraph e o provedor de modelos configurado; há implantações single-tenant e auto-hospedadas.',
-          '**Tabnine.** O plano SaaS processa o código na nuvem do Tabnine; a instalação privada roda na sua infraestrutura.',
+          '**Sourcegraph Cody.** O contexto do código vai para sua instância Sourcegraph e o provedor de modelos configurado.',
+          '**Tabnine.** O Tabnine documenta um plano SaaS e uma instalação privada; pergunte ao fornecedor onde o código é processado em cada um.',
           '**GitHub Copilot e Devin Desktop.** Modelos hospedados processam seu código em servidores do fornecedor. Um modelo local adicionado ao Copilot Chat roda na sua máquina.',
         ],
       },
@@ -1730,7 +1705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe uma alternativa grátis ao Continue.dev?',
-            a: 'O Cline é a alternativa grátis e open source mais próxima: Apache 2.0, última versão para VS Code v4.1.30 (16 de dezembro de 2026), documentado com Ollama e LM Studio. Nesse dia ele entrou para a Replit; acompanhe as próximas versões.',
+            a: 'O Cline é a alternativa grátis e open source mais próxima: Apache 2.0, última versão para VS Code v4.1.30 (16 de dezembro de 2026), documentado com Ollama e LM Studio. Nesse dia ele anunciou que está passando a fazer parte da Replit; acompanhe as próximas versões.',
           },
           {
             q: 'Qual assistente tem o melhor suporte a LLM local?',
@@ -1738,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Continue.dev ainda é grátis e mantido?',
-            a: 'Continua grátis, open source e funciona com o Ollama, mas o [repositório](https://github.com/continuedev/continue) é somente leitura. A versão final foi a v2.0.0 de 19 de junho de 2026.',
+            a: 'É grátis e open source e sua documentação lista o Ollama como provedor, mas o [repositório](https://github.com/continuedev/continue) é somente leitura.',
           },
           {
             q: 'Posso usar o Cursor com Ollama ou LM Studio?',
@@ -1754,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual a diferença entre Grok Build (antigo Cursor) e Cline?',
-            a: 'O Grok Build é um editor fechado na nuvem com autocompletar Tab, a partir de US$ 8/mês. O Cline é um agente grátis e open source que você pode apontar para Ollama ou LM Studio.',
+            a: 'O Grok Build é um editor na nuvem com autocompletar Tab, a partir de US$ 8/mês. O Cline é um agente grátis e open source que você pode apontar para Ollama ou LM Studio.',
           },
           {
             q: 'O Tabnine auto-hospedado vale o custo corporativo?',
@@ -1766,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'De quanta VRAM preciso para autocompletar com IA local?',
-            a: 'Como referência: 8 GB para modelos 7B, 12 GB para 14B e 24 GB para cerca de 30B. Na CPU também funciona, mas bem mais devagar.',
+            a: 'Como referência, a biblioteca do Ollama lista o Qwen2.5-Coder 7B com 4.7 GB, o 14B com 9 GB e o Qwen3-Coder 30B com 19 GB; deixe folga extra para a janela de contexto. Na CPU também funciona, mas bem mais devagar.',
           },
           {
             q: 'O Continue.dev funciona em IDEs JetBrains?',
@@ -1774,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como o Devin Desktop (antigo Windsurf) se compara ao Grok Build (antigo Cursor)?',
-            a: 'Ambos são editores fechados com nível grátis. O Devin Desktop Pro custa US$ 20/mês; o Grok Build começa em US$ 8/mês. Nenhum documenta configuração local.',
+            a: 'Ambos têm nível grátis. O Devin Desktop Pro custa US$ 20/mês; o Grok Build começa em US$ 8/mês. Nenhum documenta configuração local.',
           },
           {
             q: 'O autocompletar local é rápido o bastante para tempo real?',
@@ -1782,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minha empresa pode auditar o Cursor (agora Grok Build) ou o Cody?',
-            a: 'Os dois fornecedores publicam documentação de segurança, e o Sourcegraph Enterprise inclui controles de administração e segurança. Peça os relatórios atuais a cada um. O Cody termina em 31 de janeiro de 2027.',
+            a: 'O Sourcegraph Enterprise lista controles de administração e segurança. Peça os relatórios atuais a cada um. O Cody termina em 31 de janeiro de 2027.',
           },
           {
             q: 'Qual é o melhor modelo de código local em 2026?',
@@ -1794,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Alguma ferramenta de código IA funciona totalmente offline?',
-            a: 'O Cline com um modelo local do Ollama funciona offline depois do download, assim como o Continue.dev, sem manutenção. Editores na nuvem precisam de conexão.',
+            a: 'Segundo a [documentação](https://lmstudio.ai/docs/app/offline), o LM Studio pode rodar sem conexão com a internet. A PromptQuorum não testou uma configuração de programação totalmente offline. Editores na nuvem precisam de conexão.',
           },
           {
             q: 'Como migrar do GitHub Copilot para uma alternativa local?',
@@ -1843,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Bester KI-Coding-Assistent für lokale LLMs 2026: Cline vs Grok Build (Cursor) vs Cody im Vergleich',
     seoTitle: 'Beste KI-Coding-Assistenten & IDEs für Local LLM 2026',
     metaDescription: 'Welche lokale KI zum Programmieren? Cline ist gratis, Open Source und läuft mit Ollama oder LM Studio. Grok Build (Cursor), Cody, Tabnine, Devin im Vergleich.',
-    intro: '**Für ein lokales Setup wählen Sie Cline (kostenlos, Apache 2.0) mit Ollama oder LM Studio.** Cline gehört seit dem 16. Dezember 2026 zu Replit: Neue Cline-Konten lassen sich nicht mehr anlegen, der Quellcode bleibt auf GitHub, und lokale Modelle brauchen weder Konto noch API-Schlüssel ([Ankündigung](https://cline.bot/announcement)). Grok Build, früher Cursor (ab 8 $/Monat), ist ein ausgereifter Cloud-Editor mit integrierter Tab-Vervollständigung, dokumentiert aber kein Setup für lokale Modelle. Sourcegraph Cody wird am 31. Januar 2027 eingestellt ([Ankündigung](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) und ist daher keine Neuanschaffung mehr. Tabnine, inzwischen Teil von Tricentis, dokumentiert nur Enterprise-Tarife, darunter die private Installation. Devin Desktop, früher Windsurf (kostenlose Stufe, Pro 20 $/Monat), dokumentiert gehostete Modelle. Continue.dev läuft noch mit Ollama, ist aber schreibgeschützt und erhält keine Korrekturen. Dieser Leitfaden vergleicht die Werkzeuge für Entwickler, die Ollama, LM Studio oder llama.cpp nutzen wollen und nicht nur Cloud-APIs: Preis, lokales Setup, IDE-Unterstützung und Datenschutz.',
+    intro: '**Für ein lokales Setup wählen Sie Cline (kostenlos, Apache 2.0) mit Ollama oder LM Studio.** Cline hat am 16. Dezember 2026 angekündigt, zu Replit zu wechseln: Neue Cline-Konten lassen sich nicht mehr anlegen, der Quellcode bleibt auf GitHub, und lokale Modelle brauchen weder Konto noch API-Schlüssel ([Ankündigung](https://cline.bot/announcement)). Grok Build, früher Cursor (ab 8 $/Monat), ist ein Cloud-Editor mit Tab-Vervollständigung, dokumentiert aber kein Setup für lokale Modelle. Sourcegraph Cody wird am 31. Januar 2027 eingestellt ([Ankündigung](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) und ist daher keine Neuanschaffung mehr. Tabnine, inzwischen Teil von Tricentis, dokumentiert nur Enterprise-Tarife, darunter die private Installation. Devin Desktop, früher Windsurf (kostenlose Stufe, Pro 20 $/Monat), dokumentiert keine Option für Ollama oder LM Studio. Continue.dev nennt Ollama als Anbieter, ist aber schreibgeschützt und wird nicht mehr gepflegt. Dieser Leitfaden vergleicht die Werkzeuge für Entwickler, die Ollama, LM Studio oder llama.cpp nutzen wollen und nicht nur Cloud-APIs: Preis, lokales Setup, IDE-Unterstützung und Datenschutz.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
@@ -1853,13 +1828,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Welcher KI-Coding-Assistent funktioniert am besten mit lokalen LLMs?',
-        answer: 'Cline ist die kostenlose Wahl für Local-First-Entwickler: Es ist Open Source (Apache 2.0), die Dokumentation deckt Ollama und LM Studio ab, und lokale Modelle brauchen weder Konto noch API-Schlüssel. Cline gehört seit dem 16. Dezember 2026 zu Replit und nimmt keine neuen Konten mehr an. Grok Build (früher Cursor), Devin Desktop (früher Windsurf) und ähnliche Cloud-Editoren dokumentieren kein vollständig lokales Setup. Continue.dev funktioniert noch mit Ollama, ist aber schreibgeschützt.',
+        answer: 'Cline ist die kostenlose Wahl für Local-First-Entwickler: Es ist Open Source (Apache 2.0), die Dokumentation deckt Ollama und LM Studio ab, und lokale Modelle brauchen weder Konto noch API-Schlüssel. Cline hat am 16. Dezember 2026 angekündigt, zu Replit zu wechseln, und nimmt keine neuen Konten mehr an. Grok Build (früher Cursor), Devin Desktop (früher Windsurf) und ähnliche Cloud-Editoren dokumentieren kein vollständig lokales Setup. Continue.dev nennt Ollama als Anbieter, ist aber schreibgeschützt.',
         bullets: [
           'Cline: kostenlos, Apache 2.0, Ollama und LM Studio dokumentiert',
           'Grok Build (früher Cursor): ab 8 $/Monat, cloudbasiert, kein lokales Setup dokumentiert',
           'Sourcegraph Cody: Einstellung am 31. Januar 2027',
           'Tabnine: nur Enterprise-Tarife, SaaS oder private Installation',
-          'Devin Desktop (früher Windsurf): kostenlose Stufe, Pro 20 $/Monat, gehostete Modelle',
+          'Devin Desktop (früher Windsurf): kostenlose Stufe, Pro 20 $/Monat, keine Option für Ollama oder LM Studio dokumentiert',
         ],
       },
     },
@@ -1882,7 +1857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: 'Produktstatus',
-        content: 'Continue.dev ist eingestellt (Cursor hat das Team übernommen; letzte Version am 19. Juni 2026). Cursor wurde am 30. November 2026 [in Grok Build umbenannt](https://grok.com/news/cursor-is-now-grok-build). Windsurf wurde am 2. Juni 2026 [in Devin Desktop umbenannt](https://devin.ai/blog/windsurf-is-now-devin-desktop). Cline gehört seit dem 16. Dezember 2026 [zu Replit](https://cline.bot/announcement). Sourcegraph Cody Free und Pro endeten am 23. Juli 2025. Tricentis hat Tabnine übernommen (angekündigt am 30. Juli 2026). Sourcegraph Cody wird am 31. Januar 2027 eingestellt ([Ankündigung](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) und ist daher keine Neuanschaffung mehr.',
+        content: 'Continue.dev ist eingestellt (Cursor hat das Team übernommen; letzte Version am 19. Juni 2026). Cursor wurde am 30. November 2026 [in Grok Build umbenannt](https://grok.com/news/cursor-is-now-grok-build). Windsurf wurde am 2. Juni 2026 [in Devin Desktop umbenannt](https://devin.ai/blog/windsurf-is-now-devin-desktop). Cline hat am 16. Dezember 2026 [angekündigt](https://cline.bot/announcement), zu Replit zu wechseln. Sourcegraph Cody Free und Pro endeten am 23. Juli 2025. Tricentis hat Tabnine übernommen (angekündigt am 30. Juli 2026). Sourcegraph Cody wird am 31. Januar 2027 eingestellt ([Ankündigung](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) und ist daher keine Neuanschaffung mehr.',
         callouts: [
           {
             type: '📋 Geprüfte Daten',
@@ -1902,7 +1877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 BESTE LOCAL-FIRST-WAHL: Cline',
-            text: 'Warum: kostenlos, Apache 2.0, mit Ollama und LM Studio dokumentiert. VS-Code-Erweiterung, JetBrains-Plugin, CLI und Desktop-App. Cline arbeitet als Agent, der mit Ihrer Zustimmung Dateien bearbeitet und Befehle ausführt, nicht als Inline-Autovervollständigung. Cline gehört seit dem 16. Dezember 2026 zu Replit und nimmt keine neuen Konten mehr an; lokale Modelle brauchen kein Konto. PromptQuorum hat Cline nicht mit den Modellen dieses Leitfadens getestet.',
+            text: 'Warum: kostenlos, Apache 2.0, mit Ollama und LM Studio dokumentiert. VS-Code-Erweiterung, JetBrains-Plugin, CLI und Desktop-App. Cline arbeitet als Agent, der mit Ihrer Zustimmung Dateien bearbeitet und Befehle ausführt, nicht als Inline-Autovervollständigung. Cline hat am 16. Dezember 2026 angekündigt, zu Replit zu wechseln, und nimmt keine neuen Konten mehr an; lokale Modelle brauchen kein Konto. PromptQuorum hat Cline nicht mit den Modellen dieses Leitfadens getestet.',
           },
           {
             type: '💎 EDITOR MIT INTEGRIERTER VERVOLLSTÄNDIGUNG: Grok Build (früher Cursor)',
@@ -1910,11 +1885,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: '🔒 FÜR PRIVATE INSTALLATION: Tabnine',
-            text: 'Warum: Tabnine dokumentiert eine private Enterprise-Installation im eigenen Rechenzentrum oder in einer VPC, mit Modellen, die auf permissiv lizenziertem Code trainiert sind. Preis auf Anfrage.',
+            text: 'Warum: Tabnine dokumentiert eine private Enterprise-Installation im eigenen Rechenzentrum oder in einer VPC. Kein öffentlicher Preis.',
           },
           {
             type: '🔁 FRÜHERE WINDSURF-NUTZER: Devin Desktop',
-            text: 'Warum: kostenlose Stufe und Pro für 20 $/Monat. Der Anbieter dokumentiert gehostete Modelle und keine Option für Ollama oder LM Studio.',
+            text: 'Warum: kostenlose Stufe und Pro für 20 $/Monat. Der Anbieter dokumentiert keine Option für Ollama oder LM Studio.',
           },
         ],
       },
@@ -1925,7 +1900,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Code kann auf Ihrem Rechner bleiben',
           'Keine Gebühr pro Anfrage beim lokalen Modell (abgesehen von der Hardware)',
-          'Funktioniert offline, sobald das Modell geladen ist',
           'Kein Netzwerkumweg zu einem Cloud-Modell',
           'Keine Nutzungsgrenzen des Anbieters bei lokaler Inferenz',
         ],
@@ -1978,13 +1952,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Preis: 'Enterprise; endet 2027-01-31',
             'Lokales LLM': '⚠️ Vom Admin konfigurierte Endpunkte',
             IDEs: 'VS Code, JetBrains, Visual Studio',
-            'Open Source': '⚠️ Nur archivierter Stand',
+            'Open Source': '⚠️ Nicht angegeben',
             'Team-Funktionen': '✅ Ja',
-            'Am besten für': 'Nur Bestandskunden',
+            'Am besten für': 'Nicht für neue Projekte',
           },
           {
             Werkzeug: '[Tabnine](https://docs.tabnine.com)',
-            Preis: 'Enterprise, auf Anfrage',
+            Preis: 'Enterprise; kein öffentlicher Preis',
             'Lokales LLM': '✅ Private Installation',
             IDEs: 'VS Code, JetBrains, Eclipse, Visual Studio',
             'Open Source': '❌ Proprietär',
@@ -2014,17 +1988,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev: Altlösung für bestehende Installationen',
-        content: '**Continue.dev ist eingestellt: Cursor (jetzt Grok Build) hat das Team im Juni 2026 übernommen, die letzte Version war v2.0.0 vom 19. Juni 2026, und das Repository ist schreibgeschützt. Es läuft noch mit Ollama, erhält aber keine Korrekturen oder Sicherheitsupdates.**\n\nContinue ist ein Open-Source-Coding-Agent, für den lokale Modelle erste Priorität hatten. Wer ihn bereits nutzt, kann weiter mit seinem Ollama- oder LM-Studio-Endpunkt arbeiten. Neue Projekte sollten ein anderes Werkzeug nutzen, etwa Cline.\n\n### Spezifikationen\n- **Preis:** kostenlos\n- **Lizenz:** Apache 2.0\n- **Oberflächen:** VS-Code-Erweiterung, JetBrains-Plugin, CLI\n- **Lokale Modelle:** Ollama, LM Studio, llama.cpp, vLLM, OpenAI-kompatible Endpunkte\n- **Pflege:** keine; laut [README](https://github.com/continuedev/continue) schreibgeschützt\n\n### Nicht geeignet, wenn\nSie ein neues Projekt beginnen oder Sicherheitsupdates brauchen.',
+        content: '**Continue.dev ist eingestellt: laut Projekt ist es zu Cursor (jetzt Grok Build) gewechselt, und das Repository ist schreibgeschützt. Es nennt Ollama als Anbieter, wird aber nicht mehr gepflegt, daher sind keine Korrekturen zu erwarten.**\n\nContinue ist ein Open-Source-Coding-Agent, dessen Dokumentation Ollama, LM Studio und llama.cpp als Modellanbieter nennt. Neue Projekte sollten ein anderes Werkzeug nutzen, etwa Cline.\n\n### Spezifikationen\n- **Preis:** kostenlos\n- **Lizenz:** Apache 2.0\n- **Oberflächen:** VS-Code-Erweiterung, JetBrains-Plugin, CLI\n- **Lokale Modelle:** Ollama, LM Studio, llama.cpp\n- **Pflege:** keine; laut [README](https://github.com/continuedev/continue) schreibgeschützt\n\n### Nicht geeignet, wenn\nSie ein neues Projekt beginnen oder Sicherheitsupdates brauchen.',
         items: [
           'Kostenlos und Open Source (Apache 2.0)',
-          'Ollama, LM Studio, llama.cpp, vLLM',
-          'Offline nutzbar mit lokalen Modellen',
+          'Ollama, LM Studio, llama.cpp',
           'Repository ist schreibgeschützt',
-          'Keine Korrekturen oder Sicherheitsupdates nach v2.0.0',
+          'Nicht mehr gepflegt (Repository schreibgeschützt)',
           'Kostenlose Alternative: Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline: Kostenlose Local-First-Option', content: 'Cline ist ein Open-Source-Coding-Agent für VS Code, JetBrains-IDEs, das Terminal und eine Desktop-App. Er erstellt und bearbeitet Dateien, führt Befehle aus und nutzt Werkzeuge mit Ihrer Zustimmung ([README](https://github.com/cline/cline)). Die [Dokumentation zu lokalen Modellen](https://docs.cline.bot/running-models-locally/overview) deckt Ollama und LM Studio ab.\n\n**Cline gehört seit dem 16. Dezember 2026 zu Replit.** Laut [Ankündigung](https://cline.bot/announcement) sind neue Konten nicht mehr möglich, vorhandene Cline-Guthaben und ClinePass lassen sich bis zum 15. Januar 2027 nutzen, und der Quellcode bleibt unter Apache 2.0 auf GitHub. Lokale Modelle brauchen weder Konto noch API-Schlüssel.\n\n### Spezifikationen\n- **Preis:** kostenlos und Open Source\n- **Lizenz:** Apache 2.0 Das JetBrains-Plugin ist nicht Open Source ([README](https://github.com/cline/cline)).\n- **Zuletzt geprüfte VS-Code-Version:** v4.1.30, 16. Dezember 2026\n- **Oberflächen:** VS-Code-Erweiterung, JetBrains-Plugin, CLI, Desktop-App (macOS und Windows)\n- **Lokale Modelle:** Ollama und LM Studio laut Cline-Dokumentation\n\n### Stärken\n- Open Source, lokales Setup dokumentiert\n- Zustimmung durch den Menschen bei Dateiänderungen und Befehlen\n\n### Schwächen\n- Agenten-Arbeitsweise statt Inline-Tab-Vervollständigung\n- Lokale Modelle brauchen für Agentenaufgaben genug Speicher und Kontext\n- Wie schnell die Entwicklung nach dem Wechsel zu Replit weitergeht, ist nicht bekannt\n\n### Am besten für\nEntwickler, die einen kostenlosen Assistenten mit lokalem Modell suchen.\n\n### Nicht geeignet, wenn\nSie vor allem Inline-Vervollständigung wollen.', items: [
+      clineSection: { id: 'cline', title: 'Cline: Kostenlose Local-First-Option', content: 'Cline ist ein Open-Source-Coding-Agent für VS Code, JetBrains-IDEs, das Terminal und eine Desktop-App. Er erstellt und bearbeitet Dateien, führt Befehle aus und nutzt Werkzeuge mit Ihrer Zustimmung ([README](https://github.com/cline/cline)). Die [Dokumentation zu lokalen Modellen](https://docs.cline.bot/running-models-locally/overview) deckt Ollama und LM Studio ab.\n\n**Cline hat am 16. Dezember 2026 angekündigt, zu Replit zu wechseln.** Laut [Ankündigung](https://cline.bot/announcement) sind neue Konten nicht mehr möglich, vorhandene Cline-Guthaben und ClinePass lassen sich bis zum 15. Januar 2027 nutzen, und der Quellcode bleibt unter Apache 2.0 auf GitHub. Lokale Modelle brauchen weder Konto noch API-Schlüssel.\n\n### Spezifikationen\n- **Preis:** kostenlos und Open Source\n- **Lizenz:** Apache 2.0 Das JetBrains-Plugin ist nicht Open Source ([README](https://github.com/cline/cline)).\n- **Zuletzt geprüfte VS-Code-Version:** v4.1.30, 16. Dezember 2026\n- **Oberflächen:** VS-Code-Erweiterung, JetBrains-Plugin, CLI, Desktop-App (macOS und Windows)\n- **Lokale Modelle:** Ollama und LM Studio laut Cline-Dokumentation\n\n### Stärken\n- Open Source, lokales Setup dokumentiert\n- Zustimmung durch den Menschen bei Dateiänderungen und Befehlen\n\n### Schwächen\n- Agenten-Arbeitsweise statt Inline-Tab-Vervollständigung\n- Lokale Modelle brauchen für Agentenaufgaben genug Speicher und Kontext\n- Wie schnell die Entwicklung nach dem Wechsel zu Replit weitergeht, ist nicht bekannt\n\n### Am besten für\nEntwickler, die einen kostenlosen Assistenten mit lokalem Modell suchen.\n\n### Nicht geeignet, wenn\nSie vor allem Inline-Vervollständigung wollen.', items: [
         'Kostenlos, Apache 2.0',
         'Teil von Replit; keine neuen Konten',
         'VS Code, JetBrains, CLI und Desktop-App',
@@ -2034,21 +2007,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build (früher Cursor): Editor mit integrierter Vervollständigung',
-        content: 'Grok Build ist der KI-Code-Editor, der früher Cursor hieß; SpaceXSI hat ihn [am 30. November 2026 umbenannt](https://grok.com/news/cursor-is-now-grok-build). Er bietet Tab-Vervollständigung, Agenten und eine Terminal-Oberfläche.\n\nEr ist keine lokale Option. Laut [Dokumentation zu API-Schlüsseln](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) funktionieren eigene Schlüssel (OpenAI, Anthropic, Google, Azure, AWS Bedrock) nur mit Chat-Modellen, die Tab-Vervollständigung nutzt weiter die eingebauten Modelle, und alle Anfragen laufen über die Server von Grok Build. Eine dokumentierte Einstellung für einen Ollama- oder LM-Studio-Endpunkt haben wir nicht gefunden.\n\n### Spezifikationen\n- **Preis:** Free (begrenzt), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $ pro Monat ([Preise](https://grok.com/pricing))\n- **Modelle:** Plus enthält nur die eigenen Modelle von Grok Build; Fremdmodelle und eigene API-Schlüssel erfordern Premium oder höher und werden separat abgerechnet ([Tarife](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Lokale Modelle:** nicht dokumentiert\n- **Open Source:** nein\n\n### Stärken\n- Vollständiger Editor mit integrierter Tab-Vervollständigung\n- Wenig Konfiguration nötig\n\n### Schwächen\n- Cloudbasiert; kein vollständig lokales Setup\n- Proprietär\n\n### Am besten für\nEntwickler, die einen fertigen Cloud-Editor wollen und die Verarbeitung auf Anbieterservern akzeptieren.\n\n### Nicht geeignet, wenn\nIhr Code auf Ihrem Rechner bleiben muss oder Sie Open Source wollen.',
+        content: 'Grok Build ist der KI-Code-Editor, der früher Cursor hieß; SpaceXSI hat ihn [am 30. November 2026 umbenannt](https://grok.com/news/cursor-is-now-grok-build). Er bietet Tab-Vervollständigung, Agenten und eine Terminal-Oberfläche.\n\nEr ist keine lokale Option. Laut [Dokumentation zu API-Schlüsseln](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) funktionieren eigene Schlüssel (OpenAI, Anthropic, Google, Azure, AWS Bedrock) nur mit Chat-Modellen, die Tab-Vervollständigung nutzt weiter die eingebauten Modelle, und alle Anfragen laufen über die Server von Grok Build. Eine dokumentierte Einstellung für einen Ollama- oder LM-Studio-Endpunkt haben wir nicht gefunden.\n\n### Spezifikationen\n- **Preis:** Free (begrenzt), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $ pro Monat ([Preise](https://grok.com/pricing))\n- **Modelle:** Plus enthält nur die eigenen Modelle von Grok Build; Plus schließt eigene API-Schlüssel aus; Fremdmodelle erfordern Premium oder höher und werden separat abgerechnet ([Tarife](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Lokale Modelle:** nicht dokumentiert\n\n### Stärken\n- Vollständiger Editor mit integrierter Tab-Vervollständigung\n- Wenig Konfiguration nötig\n\n### Schwächen\n- Cloudbasiert; kein vollständig lokales Setup\n\n### Am besten für\nEntwickler, die einen fertigen Cloud-Editor wollen und die Verarbeitung auf Anbieterservern akzeptieren.\n\n### Nicht geeignet, wenn\nIhr Code auf Ihrem Rechner bleiben muss oder Sie Open Source wollen.',
         items: [
           'Früher Cursor, umbenannt am 30. November 2026',
           'Ab 8 $/Monat (begrenzter Gratistarif)',
           'Integrierte Tab-Vervollständigung',
-          'Eigene API-Schlüssel: ab Premium, nur Chat-Modelle',
+          'Eigene API-Schlüssel: nicht im Plus, nur Chat-Modelle',
           'Kein lokales Modell-Setup dokumentiert',
-          'Proprietär',
           'Anfragen laufen über Server des Anbieters',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: Einstellung 2027',
-        content: '**Sourcegraph Cody wird am 31. Januar 2027 eingestellt**, wie [Sourcegraph am 9. November 2026 angekündigt hat](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Kaufen oder richten Sie es nicht als neues Werkzeug ein. Cody Free und Cody Pro endeten bereits am 23. Juli 2025; bis zum Enddatum wurde Cody als Teil von Sourcegraph Enterprise verkauft.\n\nCody nutzt Kontext über die gesamte Codebasis aus der Sourcegraph-Suche, was bei großen Refactorings und dateiübergreifenden Änderungen hilft. Administratoren können [Modelle konfigurieren](https://sourcegraph.com/docs/cody/enterprise/model-configuration), mit eigenen Schlüsseln oder einem OpenAI-kompatiblen Endpunkt. Das ältere [Ollama-Setup](https://sourcegraph.com/docs/cody/capabilities/ollama) war experimentell und an die eingestellten Tarife Free und Pro gebunden.\n\n### Spezifikationen\n- **Status:** Einstellung am 31. Januar 2027\n- **IDEs:** VS Code, JetBrains, Visual Studio\n- **Modelle:** Anbietermodelle wie Claude und Gemini oder vom Administrator konfigurierte Anbieter ([Liste](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **Betrieb:** Single-Tenant-Cloud oder selbst gehostet\n\n### Stärken\n- Kontext über die gesamte Codebasis\n- Administrations- und Sicherheitsfunktionen für Unternehmen\n\n### Schwächen\n- Kein Tarif für Einzelpersonen\n- Lokale Modelle nur über Administrator-Konfiguration\n\n### Am besten für\nBestandskunden, die ihren Wechsel vor dem Enddatum planen.\n\n### Nicht geeignet, wenn\nSie ein neues Werkzeug auswählen.',
+        content: '**Sourcegraph Cody wird am 31. Januar 2027 eingestellt**, wie [Sourcegraph am 9. November 2026 angekündigt hat](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Kaufen oder richten Sie es nicht als neues Werkzeug ein. Cody Free und Cody Pro endeten bereits am 23. Juli 2025; bis zum Enddatum wurde Cody als Teil von Sourcegraph Enterprise verkauft.\n\nCody nutzt Kontext über die gesamte Codebasis aus der Sourcegraph-Suche, was bei großen Refactorings und dateiübergreifenden Änderungen hilft. Administratoren können [Modelle konfigurieren](https://sourcegraph.com/docs/cody/enterprise/model-configuration), mit eigenen Schlüsseln oder einem OpenAI-kompatiblen Endpunkt. Das ältere [Ollama-Setup](https://sourcegraph.com/docs/cody/capabilities/ollama) war experimentell und an die eingestellten Tarife Free und Pro gebunden.\n\n### Spezifikationen\n- **Status:** Einstellung am 31. Januar 2027\n- **IDEs:** VS Code, JetBrains, Visual Studio\n- **Modelle:** Anbietermodelle wie Claude und Gemini oder vom Administrator konfigurierte Anbieter ([Liste](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### Stärken\n- Kontext über die gesamte Codebasis\n- Administrations- und Sicherheitsfunktionen für Unternehmen\n\n### Schwächen\n- Kein Tarif für Einzelpersonen\n- Lokale Modelle nur über Administrator-Konfiguration\n\n### Am besten für\nBestandskunden, die ihren Wechsel vor dem Enddatum planen.\n\n### Nicht geeignet, wenn\nSie ein neues Werkzeug auswählen.',
         items: [
           'Einstellung am 31. Januar 2027',
           'Keine Neuanschaffung',
@@ -2062,36 +2034,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine: Private Installation für Unternehmen',
-        content: 'Tricentis hat [am 30. Juli 2026 angekündigt](https://www.tricentis.com/news/tricentis-acquires-tabnine), Tabnine übernommen zu haben. Die [Dokumentation](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) von Tabnine nennt zwei Tarife, Enterprise (SaaS) und Enterprise (private Installation). Einen aktuellen öffentlichen Preis haben wir nicht gefunden, und der kostenlose Basic-Tarif endete im April 2025.\n\nTabnine bietet Codevervollständigung, Chat und einen Agenten. Laut Dokumentation sind die Modelle ausschließlich auf permissiv lizenziertem Open-Source-Code trainiert, und private Installationen laufen lokal oder in einer VPC.\n\n### Spezifikationen\n- **Preis:** Enterprise, auf Anfrage\n- **IDEs:** VS Code, JetBrains-IDEs, Eclipse, Visual Studio\n- **Lokale Modelle:** private Installation mit privaten Modell-Endpunkten\n- **Compliance:** laut Dokumentation SOC 2 und DSGVO-konform\n- **Open Source:** nein\n\n### Stärken\n- Private Installation hält den Code in der eigenen Infrastruktur\n- Vervollständigung, Chat und Agent\n\n### Schwächen\n- Kein Einzel- oder Gratistarif dokumentiert\n- Private Installation braucht eigene Infrastruktur\n\n### Am besten für\nRegulierte Organisationen mit Bedarf an privater Installation.\n\n### Nicht geeignet, wenn\nSie als Einzelentwickler ein kostenloses lokales Setup suchen.',
+        content: 'Tricentis hat [am 30. Juli 2026 angekündigt](https://www.tricentis.com/news/tricentis-acquires-tabnine), Tabnine übernommen zu haben. Die [Dokumentation](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) von Tabnine nennt zwei Tarife, Enterprise (SaaS) und Enterprise (private Installation). Einen aktuellen öffentlichen Preis haben wir nicht gefunden.\n\nLaut Dokumentation laufen private Installationen on premises oder in einer VPC.\n\n### Spezifikationen\n- **Preis:** kein öffentlicher Preis\n- **IDEs:** VS Code, JetBrains-IDEs, Eclipse, Visual Studio\n- **Lokale Modelle:** private Installation (on premises oder VPC)\n\n### Stärken\n- Private Installation hält den Code in der eigenen Infrastruktur\n\n### Schwächen\n- Kein Einzel- oder Gratistarif dokumentiert\n- Private Installation braucht eigene Infrastruktur\n\n### Am besten für\nRegulierte Organisationen mit Bedarf an privater Installation.\n\n### Nicht geeignet, wenn\nSie als Einzelentwickler ein kostenloses lokales Setup suchen.',
         items: [
           'Nur Enterprise-Tarife',
           'SaaS oder private Installation',
           'Seit 2026 Teil von Tricentis',
-          'Vervollständigung, Chat und Agent',
-          'Modelle auf permissiv lizenziertem Code trainiert',
-          'SOC 2 laut Herstellerdokumentation',
-          'Kein Gratistarif',
+          'Kein Gratistarif dokumentiert',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop (früher Windsurf)',
-        content: '**Windsurf heißt jetzt [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (umbenannt am 2. Juni 2026).** Die [Produktseite](https://devin.ai/desktop) nennt Free für 0 $, Pro für 20 $, Max für 200 $ und Teams für 80 $ pro Monat. Codeium, der frühere Name von Windsurf, ist dieselbe Produktlinie.\n\nDie Produkt- und Modellseiten des Anbieters dokumentieren gehostete Modelle; eine Option für Ollama oder LM Studio haben wir dort nicht gefunden, deshalb zählen wir das Werkzeug nicht als lokal.\n\n### Spezifikationen\n- **Preis:** kostenlos oder 20 $/Monat (Pro)\n- **Lokale Modelle:** nicht dokumentiert\n- **Open Source:** nein\n\n### Am besten für\nFrühere Windsurf- oder Codeium-Nutzer, die eine IDE mit gehosteten Agenten wollen.\n\n### Nicht geeignet, wenn\nSie ein lokales Modell brauchen (siehe Cline).',
+        content: '**Windsurf heißt jetzt [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (umbenannt am 2. Juni 2026).** Die [Produktseite](https://devin.ai/desktop) nennt Free für 0 $, Pro für 20 $, Max für 200 $ und Teams für 80 $ pro Monat.\n\nDie Produkt- und Modellseiten des Anbieters dokumentieren keine Option für Ollama oder LM Studio haben wir dort nicht gefunden, deshalb zählen wir das Werkzeug nicht als lokal.\n\n### Spezifikationen\n- **Preis:** kostenlos oder 20 $/Monat (Pro)\n- **Lokale Modelle:** nicht dokumentiert\n\n### Am besten für\nFrühere Windsurf-Nutzer, die eine IDE mit gehosteten Agenten wollen.\n\n### Nicht geeignet, wenn\nSie ein lokales Modell brauchen (siehe Cline).',
         items: [
           'Kostenlose Stufe und Pro für 20 $/Monat',
-          'Früher Windsurf, davor Codeium',
+          'Früher Windsurf',
           'Kein lokales Modell-Setup dokumentiert',
-          'Proprietär',
           'Von PromptQuorum nicht getestet',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: 'Tiefe der lokalen LLM-Integration',
-        content: 'Nicht jede „lokale LLM-Unterstützung" ist gleich. Hier steht, was die Anbieter dokumentieren.\n\n**Cline: dokumentiertes lokales Setup.** Ollama und LM Studio sind Anbieter in Cline; empfohlen werden der Compact Prompt und eng umrissene Aufgaben ([Dokumentation](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: local-first, eingefroren.** Die lokale Unterstützung bleibt auf dem Stand der letzten Version.\n\n**Grok Build (früher Cursor): nicht dokumentiert.** Eigene API-Schlüssel gelten für gehostete Anbieter und nur für Chat-Modelle.\n\n**Sourcegraph Cody: Administrator-Setup.** Enterprise-Admins können Modelle auf einen OpenAI-kompatiblen Endpunkt lenken.\n\n**Tabnine: private Installation.** Enterprise-Kunden können private Modell-Endpunkte nutzen.\n\n**Devin Desktop: nicht dokumentiert.**\n\n**GitHub Copilot: Chat-Modelle in VS Code.** VS Code kann Modelle von Anbietern wie Ollama einbinden ([Dokumentation](https://code.visualstudio.com/docs/agent-customization/language-models)); Inline-Vervollständigung mit lokalen Modellen ist dort nicht dokumentiert.',
+        content: 'Nicht jede „lokale LLM-Unterstützung" ist gleich. Hier steht, was die Anbieter dokumentieren.\n\n**Cline: dokumentiertes lokales Setup.** Ollama und LM Studio sind Anbieter in Cline; empfohlen werden der Compact Prompt und eng umrissene Aufgaben ([Dokumentation](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: eingefroren.** Die Dokumentation nennt Ollama, LM Studio und llama.cpp als Anbieter; die Entwicklung ist gestoppt.\n\n**Grok Build (früher Cursor): nicht dokumentiert.** Eigene API-Schlüssel gelten für gehostete Anbieter und nur für Chat-Modelle.\n\n**Sourcegraph Cody: Administrator-Setup.** Enterprise-Admins können Modelle auf einen OpenAI-kompatiblen Endpunkt lenken.\n\n**Tabnine: private Installation.** Private Installationen laufen in Ihrer Infrastruktur.\n\n**Devin Desktop: nicht dokumentiert.**\n\n**GitHub Copilot: Chat-Modelle in VS Code.** VS Code kann Modelle von Anbietern wie Ollama einbinden ([Dokumentation](https://code.visualstudio.com/docs/agent-customization/language-models)); Inline-Vervollständigung mit lokalen Modellen ist dort nicht dokumentiert.',
         items: [
           'Cline: Ollama und LM Studio dokumentiert',
-          'Continue.dev: local-first, eingefroren',
+          'Continue.dev: eingefroren, Repository schreibgeschützt',
           'Grok Build: kein lokales Setup dokumentiert',
           'Cody: vom Administrator konfigurierte Endpunkte (endet am 31. Januar 2027)',
           'Tabnine: private Installation',
@@ -2112,7 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. Refactoring über die ganze Codebasis → Cline.** Die [README](https://github.com/cline/cline) beschreibt abgestimmte Änderungen über mehrere Dateien.',
           '**8. VS Code und JetBrains im selben Team → Cline (kostenlos) oder Tabnine (Enterprise).**',
           '**9. Vor dem Bezahlen testen → Cline (kostenlos) oder Devin Desktop (kostenlose Stufe).**',
-          '**10. Bisher Windsurf oder Codeium genutzt → Devin Desktop (früher Windsurf).** Gehostete Modelle, kein lokales Setup.',
+          '**10. Bisher Windsurf genutzt → Devin Desktop (früher Windsurf).** Gehostete Modelle, kein lokales Setup.',
         ],
       },
       quickStartSection: {
@@ -2121,12 +2089,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Diese Anleitung richtet Cline mit einem lokalen Modell in VS Code ein, nach der [Cline-Dokumentation](https://docs.cline.bot/running-models-locally/overview). Die Dokumentation empfiehlt kleine oder quantisierte Modelle für 16–32 GB RAM und mittelgroße Coding-Modelle für 32–64 GB. Unter Settings → Local Models kann Cline auch ein passendes Modell für Ihre Hardware vorschlagen und herunterladen.',
         items: [
           '**Schritt 1: Ollama installieren.** Laden Sie es von ollama.com für macOS, Windows (native App) oder Linux herunter und starten Sie das Installationsprogramm.',
-          '**Schritt 2: Ollama prüfen.** Öffnen Sie ein Terminal und führen Sie `ollama --version` aus.',
+          '**Schritt 2: Ollama prüfen.** Öffnen Sie ein Terminal und führen Sie `ollama ls` aus.',
           '**Schritt 3: Coding-Modell laden.** Führen Sie `ollama pull qwen2.5-coder:14b` aus (etwa 9 GB). Wählen Sie bei weniger Speicher eine kleinere Variante.',
           '**Schritt 4: Modell testen.** Führen Sie `ollama run qwen2.5-coder:14b "Write a Python hello world"` aus.',
           '**Schritt 5: Server prüfen.** Führen Sie `curl http://localhost:11434/api/tags` aus; Ihr Modell sollte aufgelistet sein.',
           '**Schritt 6: Cline in VS Code installieren.** Drücken Sie Cmd+Shift+X oder Strg+Shift+X, geben Sie „Cline" ein und klicken Sie auf Install.',
-          '**Schritt 7: Cline öffnen.** Klicken Sie auf das Cline-Symbol in der Seitenleiste und öffnen Sie die Einstellungen.',
+          '**Schritt 7: Cline öffnen.** Öffnen Sie dessen Einstellungen.',
           '**Schritt 8: Anbieter wählen.** Wählen Sie Ollama, behalten Sie die Basis-URL `http://localhost:11434` und wählen Sie Ihr Modell.',
           '**Schritt 9: Compact Prompt aktivieren.** Aktivieren Sie unter Cline Settings → Features „Use Compact Prompt".',
           '**Schritt 10: Eine kleine Aufgabe ausführen.** Zum Beispiel „write a function that reverses a string". Prüfen und bestätigen Sie die Änderungen und starten Sie eine neue Aufgabe, wenn der Kontext groß wird.',
@@ -2138,10 +2106,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Für regulierte Arbeit ist entscheidend, was jedes Werkzeug an Server sendet. Ein lokales oder selbst gehostetes Setup begrenzt, was Ihren Rechner verlässt, stellt aber allein noch keine DSGVO- oder HIPAA-Konformität her.',
         items: [
           '**Cline mit lokalem Modell.** Die Inferenz bleibt auf Ihrem Rechner. PromptQuorum hat das Netzwerkverhalten von Cline nicht geprüft; kontrollieren Sie die Telemetrie-Einstellung.',
-          '**Continue.dev.** Lokale Inferenz bleibt auf Ihrem Rechner, das schreibgeschützte Projekt erhält aber keine Sicherheitsupdates.',
+          '**Continue.dev.** Lokale Inferenz bleibt auf Ihrem Rechner, das Projekt wird aber nicht mehr gepflegt.',
           '**Grok Build (früher Cursor).** Anfragen laufen über die Server des Anbieters, auch mit eigenem API-Schlüssel. Prüfen Sie die Datenschutzeinstellungen.',
-          '**Sourcegraph Cody.** Code-Kontext geht an Ihre Sourcegraph-Instanz und den konfigurierten Modellanbieter; Single-Tenant- und selbst gehostete Varianten existieren.',
-          '**Tabnine.** Beim SaaS-Tarif wird Code in der Cloud von Tabnine verarbeitet; die private Installation läuft in Ihrer Infrastruktur.',
+          '**Sourcegraph Cody.** Code-Kontext geht an Ihre Sourcegraph-Instanz und den konfigurierten Modellanbieter.',
+          '**Tabnine.** Tabnine dokumentiert einen SaaS-Tarif und eine private Installation; fragen Sie den Anbieter, wo der Code jeweils verarbeitet wird.',
           '**GitHub Copilot und Devin Desktop.** Gehostete Modelle verarbeiten Ihren Code auf Servern des Anbieters. Ein in Copilot Chat eingebundenes lokales Modell läuft auf Ihrem Rechner.',
         ],
       },
@@ -2177,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es eine kostenlose Alternative zu Continue.dev?',
-            a: 'Cline ist die nächstliegende kostenlose Open-Source-Alternative: Apache 2.0, neueste VS-Code-Version v4.1.30 (16. Dezember 2026), mit Ollama und LM Studio dokumentiert. Am selben Tag ging Cline zu Replit; beobachten Sie, wie die Releases weitergehen.',
+            a: 'Cline ist die nächstliegende kostenlose Open-Source-Alternative: Apache 2.0, neueste VS-Code-Version v4.1.30 (16. Dezember 2026), mit Ollama und LM Studio dokumentiert. Am selben Tag kündigte Cline den Wechsel zu Replit an; beobachten Sie, wie die Releases weitergehen.',
           },
           {
             q: 'Welcher KI-Coding-Assistent unterstützt lokale LLMs am besten?',
@@ -2185,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Continue.dev noch kostenlos und gepflegt?',
-            a: 'Es ist weiter kostenlos, Open Source und läuft mit Ollama, aber das [Repository](https://github.com/continuedev/continue) ist schreibgeschützt. Die letzte Version war v2.0.0 vom 19. Juni 2026.',
+            a: 'Es ist kostenlos und Open Source, und die Dokumentation nennt Ollama als Anbieter, aber das [Repository](https://github.com/continuedev/continue) ist schreibgeschützt.',
           },
           {
             q: 'Kann ich Cursor mit Ollama oder LM Studio nutzen?',
@@ -2201,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was unterscheidet Grok Build (früher Cursor) von Cline?',
-            a: 'Grok Build ist ein proprietärer, cloudbasierter Editor mit Tab-Vervollständigung ab 8 $/Monat. Cline ist ein kostenloser Open-Source-Agent, den Sie auf Ollama oder LM Studio richten können.',
+            a: 'Grok Build ist ein cloudbasierter Editor mit Tab-Vervollständigung ab 8 $/Monat. Cline ist ein kostenloser Open-Source-Agent, den Sie auf Ollama oder LM Studio richten können.',
           },
           {
             q: 'Lohnt sich Tabnine selbst gehostet trotz Enterprise-Kosten?',
@@ -2213,7 +2181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viel VRAM brauche ich für lokale KI-Codevervollständigung?',
-            a: 'Als Richtwert: 8 GB für 7B-Modelle, 12 GB für 14B-Modelle und 24 GB für etwa 30B-Modelle. Auf der CPU geht es auch, aber deutlich langsamer.',
+            a: 'Als Richtwert nennt die Ollama-Bibliothek für Qwen2.5-Coder 7B 4.7 GB, für 14B 9 GB und für Qwen3-Coder 30B 19 GB; planen Sie zusätzlichen Platz für das Kontextfenster ein. Auf der CPU geht es auch, aber deutlich langsamer.',
           },
           {
             q: 'Funktioniert Continue.dev in JetBrains-IDEs?',
@@ -2221,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie unterscheidet sich Devin Desktop (früher Windsurf) von Grok Build (früher Cursor)?',
-            a: 'Beide sind proprietäre Editoren mit kostenloser Stufe. Devin Desktop Pro kostet 20 $/Monat, Grok Build beginnt bei 8 $/Monat. Keiner dokumentiert ein lokales Modell-Setup.',
+            a: 'Beide haben eine kostenlose Stufe. Devin Desktop Pro kostet 20 $/Monat, Grok Build beginnt bei 8 $/Monat. Keiner dokumentiert ein lokales Modell-Setup.',
           },
           {
             q: 'Ist lokale Codevervollständigung schnell genug für Echtzeit?',
@@ -2229,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann mein Unternehmen Cursor (jetzt Grok Build) oder Cody auf Datenschutz prüfen?',
-            a: 'Beide Anbieter veröffentlichen Sicherheitsdokumentation, und Sourcegraph Enterprise bietet Administrations- und Sicherheitsfunktionen. Fragen Sie jeweils nach aktuellen Prüfberichten. Cody endet am 31. Januar 2027.',
+            a: 'Sourcegraph Enterprise nennt Administrations- und Sicherheitsfunktionen. Fragen Sie jeweils nach aktuellen Prüfberichten. Cody endet am 31. Januar 2027.',
           },
           {
             q: 'Welches ist 2026 das beste lokale Coding-Modell?',
@@ -2241,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert ein KI-Coding-Werkzeug vollständig offline?',
-            a: 'Cline mit lokalem Ollama-Modell funktioniert offline, sobald das Modell geladen ist, ebenso das ungepflegte Continue.dev. Cloud-Editoren brauchen eine Verbindung.',
+            a: 'Laut [Dokumentation](https://lmstudio.ai/docs/app/offline) kann LM Studio ohne Internetverbindung laufen. PromptQuorum hat kein vollständig offlinefähiges Coding-Setup getestet. Cloud-Editoren brauchen eine Verbindung.',
           },
           {
             q: 'Wie wechsle ich von GitHub Copilot zu einer lokalen Alternative?',
@@ -2288,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleur assistant IA de code pour LLM local 2026 : Cline vs Grok Build (Cursor) vs Cody comparés',
     seoTitle: 'Meilleur assistant IA de code et IDE pour Local LLM 2026',
     metaDescription: 'Quelle IA locale pour coder ? Cline est gratuit, open source et fonctionne avec Ollama ou LM Studio. Comparez Grok Build (Cursor), Cody, Tabnine et Devin.',
-    intro: '**Pour une installation locale, choisissez Cline (gratuit, Apache 2.0) avec Ollama ou LM Studio.** Cline a rejoint Replit le 16 décembre 2026 : la création de nouveaux comptes est fermée, le code source reste sur GitHub et les modèles locaux ne demandent ni compte ni clé API ([annonce](https://cline.bot/announcement)). Grok Build, ex-Cursor (dès 8 $/mois), est un éditeur cloud abouti avec complétion Tab intégrée, mais ne documente aucune configuration de modèle local. Sourcegraph Cody arrive en fin de vie le 31 janvier 2027 ([annonce](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) : ce n\'est donc plus un achat à envisager. Tabnine, désormais détenu par Tricentis, ne documente que des offres Enterprise, dont l\'installation privée. Devin Desktop, ex-Windsurf (offre gratuite, Pro 20 $/mois), documente des modèles hébergés. Continue.dev fonctionne encore avec Ollama, mais il est en lecture seule et ne reçoit plus de correctifs. Ce guide compare ces outils pour les développeurs qui veulent Ollama, LM Studio ou llama.cpp, et pas seulement des API cloud : prix, installation locale, IDE et confidentialité.',
+    intro: '**Pour une installation locale, choisissez Cline (gratuit, Apache 2.0) avec Ollama ou LM Studio.** Cline a annoncé le 16 décembre 2026 rejoindre Replit : la création de nouveaux comptes est fermée, le code source reste sur GitHub et les modèles locaux ne demandent ni compte ni clé API ([annonce](https://cline.bot/announcement)). Grok Build, ex-Cursor (dès 8 $/mois), est un éditeur cloud avec complétion Tab, mais ne documente aucune configuration de modèle local. Sourcegraph Cody arrive en fin de vie le 31 janvier 2027 ([annonce](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) : ce n\'est donc plus un achat à envisager. Tabnine, désormais détenu par Tricentis, ne documente que des offres Enterprise, dont l\'installation privée. Devin Desktop, ex-Windsurf (offre gratuite, Pro 20 $/mois), ne documente aucune option Ollama ni LM Studio. Continue.dev liste Ollama comme fournisseur, mais il est en lecture seule et n\'est plus maintenu. Ce guide compare ces outils pour les développeurs qui veulent Ollama, LM Studio ou llama.cpp, et pas seulement des API cloud : prix, installation locale, IDE et confidentialité.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
@@ -2298,13 +2266,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Quel assistant IA de code fonctionne le mieux avec les LLM locaux ?',
-        answer: 'Cline est le choix gratuit pour qui privilégie le local : open source (Apache 2.0), sa documentation couvre Ollama et LM Studio, et les modèles locaux ne demandent ni compte ni clé API. Il a rejoint Replit le 16 décembre 2026 et fermé les nouvelles inscriptions. Grok Build (ex-Cursor), Devin Desktop (ex-Windsurf) et les éditeurs cloud similaires ne documentent aucune installation entièrement locale. Continue.dev fonctionne encore avec Ollama, mais en lecture seule.',
+        answer: 'Cline est le choix gratuit pour qui privilégie le local : open source (Apache 2.0), sa documentation couvre Ollama et LM Studio, et les modèles locaux ne demandent ni compte ni clé API. Il a annoncé le 16 décembre 2026 rejoindre Replit et fermé les nouvelles inscriptions. Grok Build (ex-Cursor), Devin Desktop (ex-Windsurf) et les éditeurs cloud similaires ne documentent aucune installation entièrement locale. Continue.dev liste Ollama comme fournisseur, mais est en lecture seule.',
         bullets: [
           'Cline : gratuit, Apache 2.0, Ollama et LM Studio documentés',
           'Grok Build (ex-Cursor) : dès 8 $/mois, basé sur le cloud, aucune installation locale documentée',
           'Sourcegraph Cody : fin de vie le 31 janvier 2027',
           'Tabnine : offres Enterprise uniquement, SaaS ou installation privée',
-          'Devin Desktop (ex-Windsurf) : offre gratuite, Pro 20 $/mois, modèles hébergés',
+          'Devin Desktop (ex-Windsurf) : offre gratuite, Pro 20 $/mois, aucune option Ollama ni LM Studio documentée',
         ],
       },
     },
@@ -2327,7 +2295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: 'Statut des produits',
-        content: 'Continue.dev est abandonné (Cursor a repris son équipe ; dernière version le 19 juin 2026). Cursor a été [renommé Grok Build](https://grok.com/news/cursor-is-now-grok-build) le 30 novembre 2026. Windsurf a été [renommé Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) le 2 juin 2026. Cline [a rejoint Replit](https://cline.bot/announcement) le 16 décembre 2026. Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025. Tricentis a racheté Tabnine (annonce du 30 juillet 2026). Sourcegraph Cody arrive en fin de vie le 31 janvier 2027 ([annonce](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) : ce n\'est donc plus un achat à envisager.',
+        content: 'Continue.dev est abandonné (Cursor a repris son équipe ; dernière version le 19 juin 2026). Cursor a été [renommé Grok Build](https://grok.com/news/cursor-is-now-grok-build) le 30 novembre 2026. Windsurf a été [renommé Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) le 2 juin 2026. Cline [a annoncé le 16 décembre 2026](https://cline.bot/announcement) rejoindre Replit. Sourcegraph Cody Free et Pro ont pris fin le 23 juillet 2025. Tricentis a racheté Tabnine (annonce du 30 juillet 2026). Sourcegraph Cody arrive en fin de vie le 31 janvier 2027 ([annonce](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) : ce n\'est donc plus un achat à envisager.',
         callouts: [
           {
             type: '📋 Données vérifiées',
@@ -2347,19 +2315,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 MEILLEUR CHOIX LOCAL : Cline',
-            text: 'Pourquoi : gratuit, Apache 2.0, documenté avec Ollama et LM Studio. Extension VS Code, plugin JetBrains, CLI et application de bureau. Il agit comme un agent qui modifie des fichiers et exécute des commandes avec votre accord, et non comme une complétion en ligne. Il a rejoint Replit le 16 décembre 2026 et fermé les nouvelles inscriptions ; les modèles locaux ne demandent aucun compte. PromptQuorum n\'a pas testé Cline avec les modèles de ce guide.',
+            text: 'Pourquoi : gratuit, Apache 2.0, documenté avec Ollama et LM Studio. Extension VS Code, plugin JetBrains, CLI et application de bureau. Il agit comme un agent qui modifie des fichiers et exécute des commandes avec votre accord, et non comme une complétion en ligne. Il a annoncé le 16 décembre 2026 rejoindre Replit et fermé les nouvelles inscriptions ; les modèles locaux ne demandent aucun compte. PromptQuorum n\'a pas testé Cline avec les modèles de ce guide.',
           },
           {
             type: '💎 ÉDITEUR AVEC COMPLÉTION INTÉGRÉE : Grok Build (ex-Cursor)',
-            text: 'Pourquoi : dès 8 $/mois, un éditeur IA complet avec complétion Tab. Il est basé sur le cloud : les requêtes passent par ses serveurs et aucune configuration de modèle local n\'est documentée.',
+            text: 'Pourquoi : dès 8 $/mois, un éditeur IA cloud avec complétion Tab. Il est basé sur le cloud : les requêtes passent par ses serveurs et aucune configuration de modèle local n\'est documentée.',
           },
           {
             type: '🔒 POUR UNE INSTALLATION PRIVÉE : Tabnine',
-            text: 'Pourquoi : documente une installation privée Enterprise sur site ou en VPC, avec des modèles entraînés sur du code sous licence permissive. Prix sur demande.',
+            text: 'Pourquoi : documente une installation privée Enterprise sur site ou en VPC. Pas de prix public.',
           },
           {
             type: '🔁 ANCIENS UTILISATEURS DE WINDSURF : Devin Desktop',
-            text: 'Pourquoi : offre gratuite et Pro à 20 $/mois. L\'éditeur documente des modèles hébergés et aucune option Ollama ou LM Studio.',
+            text: 'Pourquoi : offre gratuite et Pro à 20 $/mois. L\'éditeur ne documente aucune option Ollama ni LM Studio.',
           },
         ],
       },
@@ -2370,7 +2338,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Le code peut rester sur votre machine',
           'Aucun coût par requête avec un modèle local (hors matériel)',
-          'Fonctionne hors ligne une fois le modèle téléchargé',
           'Pas d\'aller-retour réseau vers un modèle cloud',
           'Pas de limites d\'usage d\'éditeur en inférence locale',
         ],
@@ -2423,13 +2390,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Prix: 'Enterprise ; fin le 2027-01-31',
             'LLM local': '⚠️ Points de terminaison configurés par l\'administrateur',
             IDE: 'VS Code, JetBrains, Visual Studio',
-            'Open source': '⚠️ Copie archivée uniquement',
+            'Open source': '⚠️ Non précisé',
             'Fonctions d\'équipe': '✅ Oui',
-            'Idéal pour': 'Clients actuels uniquement',
+            'Idéal pour': 'Pas pour les nouveaux projets',
           },
           {
             Outil: '[Tabnine](https://docs.tabnine.com)',
-            Prix: 'Enterprise, sur demande',
+            Prix: 'Enterprise ; pas de prix public',
             'LLM local': '✅ Installation privée',
             IDE: 'VS Code, JetBrains, Eclipse, Visual Studio',
             'Open source': '❌ Fermé',
@@ -2459,17 +2426,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev : option héritée pour les installations existantes',
-        content: '**Continue.dev est abandonné : Cursor (désormais Grok Build) a repris son équipe en juin 2026, la dernière version était la v2.0.0 du 19 juin 2026 et le dépôt est en lecture seule. Il fonctionne encore avec Ollama mais ne reçoit ni correctifs ni mises à jour de sécurité.**\n\nContinue est un agent de code open source qui plaçait les modèles locaux au premier plan. Si vous l\'utilisez déjà, il continue de fonctionner avec votre point de terminaison Ollama ou LM Studio. Pour un nouveau projet, choisissez un autre outil, par exemple Cline.\n\n### Caractéristiques\n- **Prix :** gratuit\n- **Licence :** Apache 2.0\n- **Interfaces :** extension VS Code, plugin JetBrains, CLI\n- **Modèles locaux :** Ollama, LM Studio, llama.cpp, vLLM, points de terminaison compatibles OpenAI\n- **Maintenance :** aucune ; le [README du dépôt](https://github.com/continuedev/continue) indique qu\'il est en lecture seule\n\n### À éviter si\nVous démarrez un nouveau projet ou avez besoin de correctifs de sécurité.',
+        content: '**Continue.dev est abandonné : le projet indique avoir rejoint Cursor (désormais Grok Build), et son dépôt est en lecture seule. Il liste Ollama comme fournisseur mais n\'est plus maintenu : aucun correctif n\'est à attendre.**\n\nContinue est un agent de code open source dont la documentation liste Ollama, LM Studio et llama.cpp comme fournisseurs de modèles. Pour un nouveau projet, choisissez un autre outil, par exemple Cline.\n\n### Caractéristiques\n- **Prix :** gratuit\n- **Licence :** Apache 2.0\n- **Interfaces :** extension VS Code, plugin JetBrains, CLI\n- **Modèles locaux :** Ollama, LM Studio, llama.cpp\n- **Maintenance :** aucune ; le [README du dépôt](https://github.com/continuedev/continue) indique qu\'il est en lecture seule\n\n### À éviter si\nVous démarrez un nouveau projet ou avez besoin de correctifs de sécurité.',
         items: [
           'Gratuit et open source (Apache 2.0)',
-          'Ollama, LM Studio, llama.cpp, vLLM',
-          'Fonctionne hors ligne avec des modèles locaux',
+          'Ollama, LM Studio, llama.cpp',
           'Dépôt en lecture seule',
-          'Aucun correctif après la v2.0.0',
+          'N\'est plus maintenu (dépôt en lecture seule)',
           'Alternative gratuite : Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline : option locale gratuite', content: 'Cline est un agent de code open source pour VS Code, les IDE JetBrains, le terminal et une application de bureau. Il crée et modifie des fichiers, exécute des commandes et utilise des outils avec votre accord ([README](https://github.com/cline/cline)). Sa [documentation sur les modèles locaux](https://docs.cline.bot/running-models-locally/overview) couvre Ollama et LM Studio.\n\n**Cline a rejoint Replit le 16 décembre 2026.** Selon l\'[annonce](https://cline.bot/announcement), les nouvelles inscriptions sont fermées, les crédits Cline et le ClinePass existants restent utilisables jusqu\'au 15 janvier 2027 et le code source reste sur GitHub sous Apache 2.0. Les modèles locaux ne demandent ni compte ni clé API.\n\n### Caractéristiques\n- **Prix :** gratuit et open source\n- **Licence :** Apache 2.0 Le plugin JetBrains n\'est pas open source ([README](https://github.com/cline/cline)).\n- **Dernière version VS Code vérifiée :** v4.1.30, 16 décembre 2026\n- **Interfaces :** extension VS Code, plugin JetBrains, CLI, application de bureau (macOS et Windows)\n- **Modèles locaux :** Ollama et LM Studio, selon la documentation Cline\n\n### Points forts\n- Open source, installation locale documentée\n- Validation humaine des modifications et des commandes\n\n### Points faibles\n- Fonctionne en agent plutôt qu\'en complétion Tab en ligne\n- Les modèles locaux exigent assez de mémoire et de contexte pour les tâches d\'agent\n- Le rythme de développement après l\'arrivée chez Replit n\'est pas connu\n\n### Idéal pour\nLes développeurs qui veulent un assistant gratuit avec un modèle local.\n\n### À éviter si\nVous voulez surtout de la complétion en ligne.', items: [
+      clineSection: { id: 'cline', title: 'Cline : option locale gratuite', content: 'Cline est un agent de code open source pour VS Code, les IDE JetBrains, le terminal et une application de bureau. Il crée et modifie des fichiers, exécute des commandes et utilise des outils avec votre accord ([README](https://github.com/cline/cline)). Sa [documentation sur les modèles locaux](https://docs.cline.bot/running-models-locally/overview) couvre Ollama et LM Studio.\n\n**Cline a annoncé le 16 décembre 2026 rejoindre Replit.** Selon l\'[annonce](https://cline.bot/announcement), les nouvelles inscriptions sont fermées, les crédits Cline et le ClinePass existants restent utilisables jusqu\'au 15 janvier 2027 et le code source reste sur GitHub sous Apache 2.0. Les modèles locaux ne demandent ni compte ni clé API.\n\n### Caractéristiques\n- **Prix :** gratuit et open source\n- **Licence :** Apache 2.0 Le plugin JetBrains n\'est pas open source ([README](https://github.com/cline/cline)).\n- **Dernière version VS Code vérifiée :** v4.1.30, 16 décembre 2026\n- **Interfaces :** extension VS Code, plugin JetBrains, CLI, application de bureau (macOS et Windows)\n- **Modèles locaux :** Ollama et LM Studio, selon la documentation Cline\n\n### Points forts\n- Open source, installation locale documentée\n- Validation humaine des modifications et des commandes\n\n### Points faibles\n- Fonctionne en agent plutôt qu\'en complétion Tab en ligne\n- Les modèles locaux exigent assez de mémoire et de contexte pour les tâches d\'agent\n- Le rythme de développement après l\'arrivée chez Replit n\'est pas connu\n\n### Idéal pour\nLes développeurs qui veulent un assistant gratuit avec un modèle local.\n\n### À éviter si\nVous voulez surtout de la complétion en ligne.', items: [
         'Gratuit, Apache 2.0',
         'A rejoint Replit ; plus de nouveaux comptes',
         'VS Code, JetBrains, CLI et application',
@@ -2479,21 +2445,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build (ex-Cursor) : éditeur avec complétion intégrée',
-        content: 'Grok Build est l\'éditeur de code IA auparavant appelé Cursor ; SpaceXSI l\'a [renommé le 30 novembre 2026](https://grok.com/news/cursor-is-now-grok-build). Il propose la complétion Tab, des agents et une interface terminal.\n\nCe n\'est pas une option locale. La [documentation sur les clés API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) indique que vos propres clés (OpenAI, Anthropic, Google, Azure, AWS Bedrock) ne fonctionnent qu\'avec les modèles de chat, que la complétion Tab continue d\'utiliser les modèles intégrés et que toutes les requêtes passent par les serveurs de Grok Build. Nous n\'avons trouvé aucun réglage documenté pour un point de terminaison Ollama ou LM Studio.\n\n### Caractéristiques\n- **Prix :** Free (limité), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $ par mois ([tarifs](https://grok.com/pricing))\n- **Modèles :** Plus n\'inclut que les modèles propres de Grok Build ; les modèles tiers et vos clés API exigent Premium ou plus et sont facturés à part ([offres](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Modèles locaux :** non documentés\n- **Open source :** non\n\n### Points forts\n- Éditeur complet avec complétion Tab intégrée\n- Peu de configuration\n\n### Points faibles\n- Basé sur le cloud ; pas d\'installation entièrement locale\n- Code fermé\n\n### Idéal pour\nCeux qui veulent un éditeur cloud prêt à l\'emploi et acceptent que le code soit traité sur les serveurs de l\'éditeur.\n\n### À éviter si\nVotre code doit rester sur votre machine ou vous voulez de l\'open source.',
+        content: 'Grok Build est l\'éditeur de code IA auparavant appelé Cursor ; SpaceXSI l\'a [renommé le 30 novembre 2026](https://grok.com/news/cursor-is-now-grok-build). Il propose la complétion Tab, des agents et une interface terminal.\n\nCe n\'est pas une option locale. La [documentation sur les clés API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) indique que vos propres clés (OpenAI, Anthropic, Google, Azure, AWS Bedrock) ne fonctionnent qu\'avec les modèles de chat, que la complétion Tab continue d\'utiliser les modèles intégrés et que toutes les requêtes passent par les serveurs de Grok Build. Nous n\'avons trouvé aucun réglage documenté pour un point de terminaison Ollama ou LM Studio.\n\n### Caractéristiques\n- **Prix :** Free (limité), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $ par mois ([tarifs](https://grok.com/pricing))\n- **Modèles :** Plus n\'inclut que les modèles propres de Grok Build ; Plus exclut vos propres clés API ; les modèles tiers exigent Premium ou plus et sont facturés à part ([offres](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **Modèles locaux :** non documentés\n\n### Points forts\n- Éditeur complet avec complétion Tab intégrée\n- Peu de configuration\n\n### Points faibles\n- Basé sur le cloud ; pas d\'installation entièrement locale\n\n### Idéal pour\nCeux qui veulent un éditeur cloud prêt à l\'emploi et acceptent que le code soit traité sur les serveurs de l\'éditeur.\n\n### À éviter si\nVotre code doit rester sur votre machine ou vous voulez de l\'open source.',
         items: [
           'Ex-Cursor, renommé le 30 novembre 2026',
           'Dès 8 $/mois (offre gratuite limitée)',
           'Complétion Tab intégrée',
-          'Clés API propres : Premium ou plus, chat uniquement',
+          'Clés API propres : pas sur Plus, chat uniquement',
           'Aucune installation locale documentée',
-          'Code fermé',
           'Les requêtes passent par les serveurs de l\'éditeur',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody : fin de vie en 2027',
-        content: '**Sourcegraph Cody arrive en fin de vie le 31 janvier 2027**, comme [Sourcegraph l\'a annoncé le 9 novembre 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Ne l\'achetez pas et ne l\'installez pas comme nouvel outil. Cody Free et Cody Pro ont déjà pris fin le 23 juillet 2025 ; jusqu\'à la date de fin, Cody était vendu avec Sourcegraph Enterprise.\n\nCody exploite le contexte de toute la base de code via la recherche Sourcegraph, utile pour les grands refactorings et les changements multi-fichiers. Les administrateurs peuvent [configurer les modèles](https://sourcegraph.com/docs/cody/enterprise/model-configuration) avec leurs propres clés ou un point de terminaison compatible OpenAI. L\'ancienne [configuration Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) était expérimentale et liée aux offres Free et Pro abandonnées.\n\n### Caractéristiques\n- **Statut :** fin de vie le 31 janvier 2027\n- **IDE :** VS Code, JetBrains, Visual Studio\n- **Modèles :** modèles d\'éditeurs comme Claude et Gemini, ou fournisseurs configurés par l\'administrateur ([liste](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **Déploiement :** cloud mono-locataire ou auto-hébergé\n\n### Points forts\n- Contexte sur toute la base de code\n- Contrôles d\'administration et de sécurité d\'entreprise\n\n### Points faibles\n- Aucune offre individuelle\n- Modèles locaux uniquement via configuration d\'administrateur\n\n### Idéal pour\nLes clients actuels qui préparent leur migration avant la date de fin.\n\n### À éviter si\nVous choisissez un nouvel outil.',
+        content: '**Sourcegraph Cody arrive en fin de vie le 31 janvier 2027**, comme [Sourcegraph l\'a annoncé le 9 novembre 2026](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence). Ne l\'achetez pas et ne l\'installez pas comme nouvel outil. Cody Free et Cody Pro ont déjà pris fin le 23 juillet 2025 ; jusqu\'à la date de fin, Cody était vendu avec Sourcegraph Enterprise.\n\nCody exploite le contexte de toute la base de code via la recherche Sourcegraph, utile pour les grands refactorings et les changements multi-fichiers. Les administrateurs peuvent [configurer les modèles](https://sourcegraph.com/docs/cody/enterprise/model-configuration) avec leurs propres clés ou un point de terminaison compatible OpenAI. L\'ancienne [configuration Ollama](https://sourcegraph.com/docs/cody/capabilities/ollama) était expérimentale et liée aux offres Free et Pro abandonnées.\n\n### Caractéristiques\n- **Statut :** fin de vie le 31 janvier 2027\n- **IDE :** VS Code, JetBrains, Visual Studio\n- **Modèles :** modèles d\'éditeurs comme Claude et Gemini, ou fournisseurs configurés par l\'administrateur ([liste](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### Points forts\n- Contexte sur toute la base de code\n- Contrôles d\'administration et de sécurité d\'entreprise\n\n### Points faibles\n- Aucune offre individuelle\n- Modèles locaux uniquement via configuration d\'administrateur\n\n### Idéal pour\nLes clients actuels qui préparent leur migration avant la date de fin.\n\n### À éviter si\nVous choisissez un nouvel outil.',
         items: [
           'Fin de vie le 31 janvier 2027',
           'Pas un nouvel achat',
@@ -2507,36 +2472,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine : installation privée pour les entreprises',
-        content: 'Tricentis a [annoncé le 30 juillet 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) avoir racheté Tabnine. La [documentation](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) de Tabnine liste deux offres, Enterprise (SaaS) et Enterprise (installation privée). Nous n\'avons pas trouvé de prix public actuel, et l\'offre gratuite Basic a pris fin en avril 2025.\n\nTabnine propose la complétion, le chat et un agent. Selon sa documentation, ses modèles sont entraînés uniquement sur du code open source sous licence permissive, et les installations privées fonctionnent sur site ou en VPC.\n\n### Caractéristiques\n- **Prix :** Enterprise, sur demande\n- **IDE :** VS Code, IDE JetBrains, Eclipse, Visual Studio\n- **Modèles locaux :** installation privée avec points de terminaison de modèles privés\n- **Conformité :** la documentation déclare SOC 2 et RGPD\n- **Open source :** non\n\n### Points forts\n- L\'installation privée garde le code sur votre infrastructure\n- Complétion, chat et agent\n\n### Points faibles\n- Aucune offre individuelle ni gratuite documentée\n- L\'installation privée exige votre propre infrastructure\n\n### Idéal pour\nLes organisations réglementées qui ont besoin d\'une installation privée.\n\n### À éviter si\nVous êtes un développeur individuel cherchant une installation locale gratuite.',
+        content: 'Tricentis a [annoncé le 30 juillet 2026](https://www.tricentis.com/news/tricentis-acquires-tabnine) avoir racheté Tabnine. La [documentation](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans) de Tabnine liste deux offres, Enterprise (SaaS) et Enterprise (installation privée). Nous n\'avons pas trouvé de prix public actuel.\n\nSelon sa documentation, les installations privées fonctionnent sur site ou en VPC.\n\n### Caractéristiques\n- **Prix :** pas de prix public\n- **IDE :** VS Code, IDE JetBrains, Eclipse, Visual Studio\n- **Modèles locaux :** installation privée (sur site ou VPC)\n\n### Points forts\n- L\'installation privée garde le code sur votre infrastructure\n\n### Points faibles\n- Aucune offre individuelle ni gratuite documentée\n- L\'installation privée exige votre propre infrastructure\n\n### Idéal pour\nLes organisations réglementées qui ont besoin d\'une installation privée.\n\n### À éviter si\nVous êtes un développeur individuel cherchant une installation locale gratuite.',
         items: [
           'Offres Enterprise uniquement',
           'SaaS ou installation privée',
           'Détenu par Tricentis depuis 2026',
-          'Complétion, chat et agent',
-          'Modèles entraînés sur du code sous licence permissive',
-          'SOC 2 selon la documentation de l\'éditeur',
-          'Pas d\'offre gratuite',
+          'Aucune offre gratuite documentée',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop (ex-Windsurf)',
-        content: '**Windsurf s\'appelle désormais [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renommé le 2 juin 2026).** La [page produit](https://devin.ai/desktop) indique Free à 0 $, Pro à 20 $, Max à 200 $ et Teams à 80 $ par mois. Codeium, l\'ancien nom de Windsurf, est la même gamme.\n\nLes pages produit et modèles de l\'éditeur documentent des modèles hébergés ; nous n\'y avons trouvé aucune option Ollama ou LM Studio, nous ne le comptons donc pas comme outil local.\n\n### Caractéristiques\n- **Prix :** gratuit ou Pro à 20 $/mois\n- **Modèles locaux :** non documentés\n- **Open source :** non\n\n### Idéal pour\nLes anciens utilisateurs de Windsurf ou Codeium qui veulent un IDE avec agents hébergés.\n\n### À éviter si\nVous avez besoin d\'un modèle local (voir Cline).',
+        content: '**Windsurf s\'appelle désormais [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop) (renommé le 2 juin 2026).** La [page produit](https://devin.ai/desktop) indique Free à 0 $, Pro à 20 $, Max à 200 $ et Teams à 80 $ par mois.\n\nLes pages produit et modèles de l\'éditeur ne documentent aucune option Ollama ni LM Studio ; nous ne le comptons donc pas comme outil local.\n\n### Caractéristiques\n- **Prix :** gratuit ou Pro à 20 $/mois\n- **Modèles locaux :** non documentés\n\n### Idéal pour\nLes anciens utilisateurs de Windsurf qui veulent un IDE avec agents hébergés.\n\n### À éviter si\nVous avez besoin d\'un modèle local (voir Cline).',
         items: [
           'Offre gratuite et Pro à 20 $/mois',
-          'Ex-Windsurf, auparavant Codeium',
+          'Ex-Windsurf',
           'Aucune installation locale documentée',
-          'Code fermé',
           'Non testé par PromptQuorum',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: 'Profondeur de l\'intégration LLM local',
-        content: 'Tous les « supports de LLM local » ne se valent pas. Voici ce que chaque éditeur documente.\n\n**Cline : installation locale documentée.** Ollama et LM Studio sont des fournisseurs dans Cline, qui recommande d\'activer Compact Prompt et de garder des tâches ciblées ([documentation](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev : pensé pour le local, figé.** Le support local reste celui de la dernière version.\n\n**Grok Build (ex-Cursor) : non documenté.** Les clés API propres couvrent des fournisseurs hébergés et les seuls modèles de chat.\n\n**Sourcegraph Cody : configuration d\'administrateur.** Les administrateurs Enterprise peuvent pointer les modèles vers un point de terminaison compatible OpenAI.\n\n**Tabnine : installation privée.** Les clients Enterprise peuvent utiliser des points de terminaison de modèles privés.\n\n**Devin Desktop : non documenté.**\n\n**GitHub Copilot : modèles de chat dans VS Code.** VS Code permet d\'ajouter des modèles de fournisseurs comme Ollama ([documentation](https://code.visualstudio.com/docs/agent-customization/language-models)) ; la complétion en ligne avec des modèles locaux n\'y est pas documentée.',
+        content: 'Tous les « supports de LLM local » ne se valent pas. Voici ce que chaque éditeur documente.\n\n**Cline : installation locale documentée.** Ollama et LM Studio sont des fournisseurs dans Cline, qui recommande d\'activer Compact Prompt et de garder des tâches ciblées ([documentation](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev : figé.** Sa documentation liste Ollama, LM Studio et llama.cpp comme fournisseurs ; le développement est arrêté.\n\n**Grok Build (ex-Cursor) : non documenté.** Les clés API propres couvrent des fournisseurs hébergés et les seuls modèles de chat.\n\n**Sourcegraph Cody : configuration d\'administrateur.** Les administrateurs Enterprise peuvent pointer les modèles vers un point de terminaison compatible OpenAI.\n\n**Tabnine : installation privée.** Les installations privées tournent sur votre infrastructure.\n\n**Devin Desktop : non documenté.**\n\n**GitHub Copilot : modèles de chat dans VS Code.** VS Code permet d\'ajouter des modèles de fournisseurs comme Ollama ([documentation](https://code.visualstudio.com/docs/agent-customization/language-models)) ; la complétion en ligne avec des modèles locaux n\'y est pas documentée.',
         items: [
           'Cline : Ollama et LM Studio documentés',
-          'Continue.dev : pensé pour le local, figé',
+          'Continue.dev : figé, dépôt en lecture seule',
           'Grok Build : aucune installation locale documentée',
           'Cody : points de terminaison configurés par l\'administrateur (fin le 31 janvier 2027)',
           'Tabnine : installation privée',
@@ -2557,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. Refactoring à l\'échelle de la base de code → Cline.** Son [README](https://github.com/cline/cline) décrit des modifications coordonnées entre fichiers.',
           '**8. VS Code et JetBrains dans la même équipe → Cline (gratuit) ou Tabnine (Enterprise).**',
           '**9. Essayer avant de payer → Cline (gratuit) ou Devin Desktop (offre gratuite).**',
-          '**10. Ancien utilisateur de Windsurf ou Codeium → Devin Desktop (ex-Windsurf).** Modèles hébergés, pas une installation locale.',
+          '**10. Ancien utilisateur de Windsurf → Devin Desktop (ex-Windsurf).** Modèles hébergés, pas une installation locale.',
         ],
       },
       quickStartSection: {
@@ -2566,12 +2527,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Ce guide configure Cline avec un modèle local dans VS Code, selon la [documentation de Cline](https://docs.cline.bot/running-models-locally/overview). Elle conseille des modèles petits ou quantifiés pour 16–32 Go de RAM et des modèles de code moyens pour 32–64 Go. Sous Settings → Local Models, Cline peut aussi recommander et télécharger un modèle adapté à votre matériel.',
         items: [
           '**Étape 1 : installez Ollama.** Téléchargez-le sur ollama.com pour macOS, Windows (application native) ou Linux et lancez l\'installeur.',
-          '**Étape 2 : vérifiez Ollama.** Ouvrez un terminal et exécutez `ollama --version`.',
+          '**Étape 2 : vérifiez Ollama.** Ouvrez un terminal et exécutez `ollama ls`.',
           '**Étape 3 : téléchargez un modèle de code.** Exécutez `ollama pull qwen2.5-coder:14b` (environ 9 Go). Prenez une variante plus petite si vous avez moins de mémoire.',
           '**Étape 4 : testez le modèle.** Exécutez `ollama run qwen2.5-coder:14b "Write a Python hello world"`.',
           '**Étape 5 : vérifiez le serveur.** Exécutez `curl http://localhost:11434/api/tags` ; votre modèle doit apparaître.',
           '**Étape 6 : installez Cline dans VS Code.** Appuyez sur Cmd+Shift+X ou Ctrl+Shift+X, tapez « Cline » et cliquez sur Install.',
-          '**Étape 7 : ouvrez Cline.** Cliquez sur l\'icône Cline dans la barre latérale et ouvrez les réglages.',
+          '**Étape 7 : ouvrez Cline.** Ouvrez ses réglages.',
           '**Étape 8 : choisissez le fournisseur.** Sélectionnez Ollama, gardez l\'URL de base `http://localhost:11434` et choisissez votre modèle.',
           '**Étape 9 : activez Compact Prompt.** Dans Cline Settings → Features, activez « Use Compact Prompt ».',
           '**Étape 10 : lancez une petite tâche.** Par exemple « write a function that reverses a string ». Relisez et approuvez les changements, puis démarrez une nouvelle tâche quand le contexte grossit.',
@@ -2583,10 +2544,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Savoir ce que chaque outil envoie aux serveurs est essentiel pour un travail réglementé. Une installation locale ou auto-hébergée limite ce qui sort de votre machine, mais n\'établit pas à elle seule la conformité au RGPD ou à HIPAA.',
         items: [
           '**Cline avec un modèle local.** L\'inférence reste sur votre machine. PromptQuorum n\'a pas audité le trafic réseau de Cline ; vérifiez son réglage de télémétrie.',
-          '**Continue.dev.** L\'inférence locale reste sur votre machine, mais le projet en lecture seule ne reçoit plus de correctifs de sécurité.',
+          '**Continue.dev.** L\'inférence locale reste sur votre machine, mais le projet n\'est plus maintenu.',
           '**Grok Build (ex-Cursor).** Les requêtes passent par ses serveurs, même avec votre propre clé API. Vérifiez ses réglages de confidentialité.',
-          '**Sourcegraph Cody.** Le contexte de code va vers votre instance Sourcegraph et le fournisseur de modèles configuré ; des déploiements mono-locataire et auto-hébergés existent.',
-          '**Tabnine.** L\'offre SaaS traite le code dans le cloud de Tabnine ; l\'installation privée tourne sur votre infrastructure.',
+          '**Sourcegraph Cody.** Le contexte de code va vers votre instance Sourcegraph et le fournisseur de modèles configuré.',
+          '**Tabnine.** Tabnine documente une offre SaaS et une installation privée ; demandez à l\'éditeur où le code est traité dans chacune.',
           '**GitHub Copilot et Devin Desktop.** Les modèles hébergés traitent votre code sur les serveurs de l\'éditeur. Un modèle local ajouté à Copilot Chat tourne sur votre machine.',
         ],
       },
@@ -2622,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il une alternative gratuite à Continue.dev ?',
-            a: 'Cline est l\'alternative gratuite et open source la plus proche : Apache 2.0, dernière version VS Code v4.1.30 (16 décembre 2026), documentée avec Ollama et LM Studio. Il a rejoint Replit ce jour-là ; surveillez la suite des versions.',
+            a: 'Cline est l\'alternative gratuite et open source la plus proche : Apache 2.0, dernière version VS Code v4.1.30 (16 décembre 2026), documentée avec Ollama et LM Studio. Il a annoncé rejoindre Replit ce jour-là ; surveillez la suite des versions.',
           },
           {
             q: 'Quel assistant a le meilleur support de LLM local ?',
@@ -2630,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Continue.dev est-il encore gratuit et maintenu ?',
-            a: 'Il reste gratuit, open source et fonctionne avec Ollama, mais son [dépôt](https://github.com/continuedev/continue) est en lecture seule. La dernière version était la v2.0.0 du 19 juin 2026.',
+            a: 'Il est gratuit et open source, et sa documentation liste Ollama comme fournisseur, mais son [dépôt](https://github.com/continuedev/continue) est en lecture seule.',
           },
           {
             q: 'Puis-je utiliser Cursor avec Ollama ou LM Studio ?',
@@ -2646,7 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle différence entre Grok Build (ex-Cursor) et Cline ?',
-            a: 'Grok Build est un éditeur cloud fermé avec complétion Tab, dès 8 $/mois. Cline est un agent gratuit et open source que vous pouvez pointer vers Ollama ou LM Studio.',
+            a: 'Grok Build est un éditeur cloud avec complétion Tab, dès 8 $/mois. Cline est un agent gratuit et open source que vous pouvez pointer vers Ollama ou LM Studio.',
           },
           {
             q: 'Tabnine auto-hébergé vaut-il son coût d\'entreprise ?',
@@ -2658,7 +2619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'De combien de VRAM ai-je besoin pour la complétion locale ?',
-            a: 'À titre indicatif : 8 Go pour les modèles 7B, 12 Go pour les 14B et 24 Go pour environ 30B. Le CPU fonctionne aussi, mais bien plus lentement.',
+            a: 'À titre indicatif, la bibliothèque Ollama indique Qwen2.5-Coder 7B à 4.7 Go, 14B à 9 Go et Qwen3-Coder 30B à 19 Go ; prévoyez de la marge pour la fenêtre de contexte. Le CPU fonctionne aussi, mais bien plus lentement.',
           },
           {
             q: 'Continue.dev fonctionne-t-il dans les IDE JetBrains ?',
@@ -2666,7 +2627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Devin Desktop (ex-Windsurf) face à Grok Build (ex-Cursor) ?',
-            a: 'Deux éditeurs fermés avec une offre gratuite. Devin Desktop Pro coûte 20 $/mois ; Grok Build démarre à 8 $/mois. Aucun ne documente d\'installation locale.',
+            a: 'Deux éditeurs avec une offre gratuite. Devin Desktop Pro coûte 20 $/mois ; Grok Build démarre à 8 $/mois. Aucun ne documente d\'installation locale.',
           },
           {
             q: 'La complétion locale est-elle assez rapide en temps réel ?',
@@ -2674,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mon entreprise peut-elle auditer Cursor (désormais Grok Build) ou Cody ?',
-            a: 'Les deux éditeurs publient une documentation de sécurité, et Sourcegraph Enterprise inclut des contrôles d\'administration et de sécurité. Demandez à chacun ses rapports d\'audit actuels. Cody s\'arrête le 31 janvier 2027.',
+            a: 'Sourcegraph Enterprise indique des contrôles d\'administration et de sécurité. Demandez à chacun ses rapports d\'audit actuels. Cody s\'arrête le 31 janvier 2027.',
           },
           {
             q: 'Quel est le meilleur modèle de code local en 2026 ?',
@@ -2686,7 +2647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un outil de code IA fonctionne-t-il entièrement hors ligne ?',
-            a: 'Cline avec un modèle Ollama local fonctionne hors ligne une fois le modèle téléchargé, tout comme Continue.dev, non maintenu. Les éditeurs cloud exigent une connexion.',
+            a: 'Selon sa [documentation](https://lmstudio.ai/docs/app/offline), LM Studio peut fonctionner sans connexion internet. PromptQuorum n\'a pas testé de configuration de programmation entièrement hors ligne. Les éditeurs cloud exigent une connexion.',
           },
           {
             q: 'Comment passer de GitHub Copilot à une alternative locale ?',
@@ -2733,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年ローカルLLM対応AIコーディングアシスタント比較：Cline対Grok Build（Cursor）対Cody',
     seoTitle: '2026年ローカルLLM対応の最高のAIコーディングアシスタント5選',
     metaDescription: 'プログラミングに使うローカルAIは？ Clineは無料のオープンソースで、OllamaやLM Studioで動きます。Grok Build（Cursor）、Cody、Tabnine、Devinと比較します。',
-    intro: '**ローカル環境ならOllamaかLM Studioと組み合わせるCline（無料、Apache 2.0）を選んでください。** Clineは2026年12月16日にReplitに合流しました。新規アカウント登録は停止され、ソースコードはGitHubに残り、ローカルモデルにはアカウントもAPIキーも不要です（[発表](https://cline.bot/announcement)）。旧CursorのGrok Build（月額$8から）はTab補完を内蔵した完成度の高いクラウドエディタですが、ローカルモデルの設定は文書化されていません。Sourcegraph Codyは2027年1月31日に提供を終了するため（[発表](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）、新規導入は勧められません。Tricentis傘下になったTabnineは、プライベートインストールを含むEnterpriseプランのみを文書化しています。旧WindsurfのDevin Desktop（無料枠、Proは月額$20）はホスト型モデルを文書化しています。Continue.devは今もOllamaで動きますが、読み取り専用で修正は提供されません。本ガイドは、クラウドAPIだけでなくOllama、LM Studio、llama.cppを使いたい開発者向けに、価格、ローカル設定、IDE対応、プライバシーを比較します。',
+    intro: '**ローカル環境ならOllamaかLM Studioと組み合わせるCline（無料、Apache 2.0）を選んでください。** Clineは2026年12月16日にReplitへの合流を発表しました。新規アカウント登録は停止され、ソースコードはGitHubに残り、ローカルモデルにはアカウントもAPIキーも不要です（[発表](https://cline.bot/announcement)）。旧CursorのGrok Build（月額$8から）はTab補完付きのクラウドエディタですが、ローカルモデルの設定は文書化されていません。Sourcegraph Codyは2027年1月31日に提供を終了するため（[発表](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）、新規導入は勧められません。Tricentis傘下になったTabnineは、プライベートインストールを含むEnterpriseプランのみを文書化しています。旧WindsurfのDevin Desktop（無料枠、Proは月額$20）はOllamaやLM Studioの選択肢を文書化していません。Continue.devはOllamaをプロバイダーとして挙げていますが、読み取り専用で保守されていません。本ガイドは、クラウドAPIだけでなくOllama、LM Studio、llama.cppを使いたい開発者向けに、価格、ローカル設定、IDE対応、プライバシーを比較します。',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
@@ -2743,13 +2704,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMに最も向くAIコーディングアシスタントはどれですか？',
-        answer: 'ローカル重視の開発者にはClineが無料の選択肢です。オープンソース（Apache 2.0）で、ドキュメントはOllamaとLM Studioに対応し、ローカルモデルにはアカウントもAPIキーも不要です。2026年12月16日にReplitに合流し、新規登録は停止しました。Grok Build（旧Cursor）、Devin Desktop（旧Windsurf）などのクラウドエディタは、完全ローカルの設定を文書化していません。Continue.devは今もOllamaで動きますが読み取り専用です。',
+        answer: 'ローカル重視の開発者にはClineが無料の選択肢です。オープンソース（Apache 2.0）で、ドキュメントはOllamaとLM Studioに対応し、ローカルモデルにはアカウントもAPIキーも不要です。2026年12月16日にReplitへの合流を発表し、新規登録は停止しました。Grok Build（旧Cursor）、Devin Desktop（旧Windsurf）などのクラウドエディタは、完全ローカルの設定を文書化していません。Continue.devはOllamaをプロバイダーとして挙げていますが、読み取り専用です。',
         bullets: [
           'Cline：無料、Apache 2.0、OllamaとLM Studioに対応',
           'Grok Build（旧Cursor）：月額$8から、クラウド型、ローカル設定の文書なし',
           'Sourcegraph Cody：2027年1月31日に提供終了',
           'Tabnine：Enterpriseプランのみ、SaaSまたはプライベートインストール',
-          'Devin Desktop（旧Windsurf）：無料枠、Proは月額$20、ホスト型モデル',
+          'Devin Desktop（旧Windsurf）：無料枠、Proは月額$20、OllamaやLM Studioの選択肢は文書なし',
         ],
       },
     },
@@ -2769,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [],
       },
-      updateNotice: { id: 'update-notice', title: '製品状況', content: 'Continue.devは提供終了です（Cursorがチームを獲得、最終版は2026年6月19日）。Cursorは2026年11月30日に[Grok Buildに名称変更](https://grok.com/news/cursor-is-now-grok-build)しました。Windsurfは2026年6月2日に[Devin Desktopに名称変更](https://devin.ai/blog/windsurf-is-now-devin-desktop)しました。Clineは2026年12月16日に[Replitに合流](https://cline.bot/announcement)しました。Sourcegraph Cody FreeとProは2025年7月23日に終了しました。TricentisはTabnineを買収しました（2026年7月30日発表）。Sourcegraph Codyは2027年1月31日に提供を終了するため（[発表](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）、新規導入は勧められません。', callouts: [
+      updateNotice: { id: 'update-notice', title: '製品状況', content: 'Continue.devは提供終了です（Cursorがチームを獲得、最終版は2026年6月19日）。Cursorは2026年11月30日に[Grok Buildに名称変更](https://grok.com/news/cursor-is-now-grok-build)しました。Windsurfは2026年6月2日に[Devin Desktopに名称変更](https://devin.ai/blog/windsurf-is-now-devin-desktop)しました。Clineは2026年12月16日に[Replitへの合流を発表](https://cline.bot/announcement)しました。Sourcegraph Cody FreeとProは2025年7月23日に終了しました。TricentisはTabnineを買収しました（2026年7月30日発表）。Sourcegraph Codyは2027年1月31日に提供を終了するため（[発表](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）、新規導入は勧められません。', callouts: [
         {
           type: '📋 確認済みデータ',
           text: 'Cline：新規登録は停止されています。既存のClineクレジットとClinePassは2027年1月15日まで利用でき、コードはApache 2.0で公開が続きます。ローカルモデルの実行にアカウントは不要です。',
@@ -2779,25 +2740,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdictBox: { id: 'verdict-picks', title: '🏆 おすすめ', content: '優先事項ごとの4つの選択肢です。', callouts: [
         {
           type: '🥇 ローカル重視の本命：Cline',
-          text: '理由：無料、Apache 2.0で、OllamaとLM Studioに対応します。VS Code拡張、JetBrainsプラグイン、CLI、デスクトップアプリがあります。インライン補完ではなく、承認を得てファイル編集やコマンド実行を行うエージェントです。2026年12月16日にReplitに合流し新規登録を停止しましたが、ローカルモデルにアカウントは不要です。PromptQuorumは本ガイドのモデルでClineをテストしていません。',
+          text: '理由：無料、Apache 2.0で、OllamaとLM Studioに対応します。VS Code拡張、JetBrainsプラグイン、CLI、デスクトップアプリがあります。インライン補完ではなく、承認を得てファイル編集やコマンド実行を行うエージェントです。2026年12月16日にReplitへの合流を発表し新規登録を停止しましたが、ローカルモデルにアカウントは不要です。PromptQuorumは本ガイドのモデルでClineをテストしていません。',
         },
         {
           type: '💎 補完内蔵エディタ：Grok Build（旧Cursor）',
-          text: '理由：月額$8からTab補完付きの完成したAIエディタが使えます。クラウド型で、リクエストは同社サーバーを経由し、ローカルモデルの設定は文書化されていません。',
+          text: '理由：月額$8からTab補完付きのクラウド型AIエディタが使えます。クラウド型で、リクエストは同社サーバーを経由し、ローカルモデルの設定は文書化されていません。',
         },
         {
           type: '🔒 プライベート導入向け：Tabnine',
-          text: '理由：オンプレミスやVPCでのEnterpriseプライベートインストールを文書化しており、モデルは寛容ライセンスのコードで学習されています。価格は問い合わせです。',
+          text: '理由：オンプレミスやVPCでのEnterpriseプライベートインストールを文書化しています。公開価格はありません。',
         },
         {
           type: '🔁 旧Windsurfユーザー向け：Devin Desktop',
-          text: '理由：無料枠とProの月額$20があります。文書化されているのはホスト型モデルで、OllamaやLM Studioの選択肢はありません。',
+          text: '理由：無料枠とProの月額$20があります。OllamaやLM Studioの選択肢は文書化されていません。',
         },
       ] },
       whyLocalLlmMatters: { id: 'why-local-llm', title: 'AIコーディングアシスタントにローカルLLM対応が必要な理由', content: '多くの比較は基本的な点を見落とします。標準設定のGitHub CopilotやGrok Buildのようなクラウドツールは、コードを第三者のサーバーに送って処理します。独自コード、NDA下の業務、規制業界では大きな問題になり得ます。\n\nローカルモデルを重視する理由は4つあります。\n\n**プライバシー。** ローカルモデルなら推論は手元のマシンで行われます。\n\n**コスト。** クラウドツールは席単位や使用量で課金され、利用上限があります。ローカルモデルは機材さえあればリクエストごとの料金がかかりません。\n\n**オフライン。** ローカルモデルはインターネットなしで使えます。\n\n**レイテンシ。** クラウドモデルへの通信の往復がありません。速度は機材とモデルに依存し、PromptQuorumは本ガイドのツールの遅延を測定していません。', items: [
         'コードを手元に置いたままにできる',
         'ローカルモデルはリクエスト課金なし（機材費を除く）',
-        'モデル取得後はオフラインで動作',
         'クラウドモデルへの通信往復がない',
         'ローカル推論にはベンダーの利用上限がない',
       ] },
@@ -2843,13 +2803,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '価格': '企業向け・2027-01-31終了',
           'ローカルLLM': '⚠️ 管理者が設定するエンドポイント',
           IDE: 'VS Code、JetBrains、Visual Studio',
-          'オープンソース': '⚠️ アーカイブ版のみ',
+          'オープンソース': '⚠️ 記載なし',
           'チーム機能': '✅ あり',
-          '向いている用途': '既存の顧客のみ',
+          '向いている用途': '新規プロジェクトには不向き',
         },
         {
           'ツール': '[Tabnine](https://docs.tabnine.com)',
-          '価格': 'Enterprise、要問い合わせ',
+          '価格': 'Enterprise、公開価格なし',
           'ローカルLLM': '✅ プライベート導入',
           IDE: 'VS Code、JetBrains、Eclipse、Visual Studio',
           'オープンソース': '❌ 非公開',
@@ -2875,31 +2835,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '向いている用途': 'GitHubユーザー',
         },
       ] },
-      continueSection: { id: 'continue-dev', title: 'Continue.dev：既存環境向けの旧来の選択肢', content: '**Continue.devは提供終了です。Cursor（現Grok Build）が2026年6月にチームを獲得し、最終版は2026年6月19日のv2.0.0で、リポジトリは読み取り専用です。今もOllamaで動きますが、修正やセキュリティ更新はありません。**\n\nContinueはローカルモデルを重視したオープンソースのコーディングエージェントです。すでに使っている場合はOllamaやLM Studioのエンドポイントで引き続き動きます。新規プロジェクトではClineなど別のツールを使ってください。\n\n### 仕様\n- **価格：** 無料\n- **ライセンス：** Apache 2.0\n- **インターフェース：** VS Code拡張、JetBrainsプラグイン、CLI\n- **ローカルモデル：** Ollama、LM Studio、llama.cpp、vLLM、OpenAI互換エンドポイント\n- **保守：** なし。[README](https://github.com/continuedev/continue)に読み取り専用と記載\n\n### 避けるべき場合\n新規プロジェクトを始める、またはセキュリティ更新が必要な場合。', items: [
+      continueSection: { id: 'continue-dev', title: 'Continue.dev：既存環境向けの旧来の選択肢', content: '**Continue.devは提供終了です。プロジェクトはCursor（現Grok Build）に合流したとしており、リポジトリは読み取り専用です。Ollamaをプロバイダーとして挙げていますが保守されておらず、修正は期待できません。**\n\nContinueは、ドキュメントでOllama、LM Studio、llama.cppをモデルプロバイダーとして挙げているオープンソースのコーディングエージェントです。新規プロジェクトではClineなど別のツールを使ってください。\n\n### 仕様\n- **価格：** 無料\n- **ライセンス：** Apache 2.0\n- **インターフェース：** VS Code拡張、JetBrainsプラグイン、CLI\n- **ローカルモデル：** Ollama、LM Studio、llama.cpp\n- **保守：** なし。[README](https://github.com/continuedev/continue)に読み取り専用と記載\n\n### 避けるべき場合\n新規プロジェクトを始める、またはセキュリティ更新が必要な場合。', items: [
         '無料のオープンソース（Apache 2.0）',
-        'Ollama、LM Studio、llama.cpp、vLLM',
-        'ローカルモデルでオフライン動作',
+        'Ollama、LM Studio、llama.cpp',
         'リポジトリは読み取り専用',
-        'v2.0.0以降の修正なし',
+        '保守終了（リポジトリは読み取り専用）',
         '無料の代替はCline',
       ] },
-      clineSection: { id: 'cline', title: 'Cline：無料のローカル重視の選択肢', content: 'ClineはVS Code、JetBrains系IDE、ターミナル、デスクトップアプリで使えるオープンソースのコーディングエージェントです。承認を得てファイル作成・編集、コマンド実行、ツール利用を行います（[README](https://github.com/cline/cline)）。[ローカルモデルのドキュメント](https://docs.cline.bot/running-models-locally/overview)はOllamaとLM Studioに対応します。\n\n**Clineは2026年12月16日にReplitに合流しました。** [発表](https://cline.bot/announcement)によると新規登録は停止、既存のClineクレジットとClinePassは2027年1月15日まで利用でき、ソースコードはApache 2.0でGitHubに残ります。ローカルモデルにアカウントやAPIキーは不要です。\n\n### 仕様\n- **価格：** 無料、オープンソース\n- **ライセンス：** Apache 2.0 JetBrainsプラグインはオープンソースではありません（[README](https://github.com/cline/cline)）。\n- **確認した最新VS Code版：** v4.1.30（2026年12月16日）\n- **インターフェース：** VS Code拡張、JetBrainsプラグイン、CLI、デスクトップアプリ（macOSとWindows）\n- **ローカルモデル：** ClineドキュメントによればOllamaとLM Studio\n\n### 強み\n- オープンソースでローカル設定が文書化されている\n- ファイル編集とコマンドは人の承認が必要\n\n### 弱み\n- インラインのTab補完ではなくエージェント型\n- ローカルモデルはエージェント作業に十分なメモリとコンテキストが必要\n- Replit合流後の開発ペースは不明\n\n### 向いている人\nローカルモデルで使える無料アシスタントがほしい開発者。\n\n### 避けるべき場合\nインライン補完を最優先する場合。', items: [
+      clineSection: { id: 'cline', title: 'Cline：無料のローカル重視の選択肢', content: 'ClineはVS Code、JetBrains系IDE、ターミナル、デスクトップアプリで使えるオープンソースのコーディングエージェントです。承認を得てファイル作成・編集、コマンド実行、ツール利用を行います（[README](https://github.com/cline/cline)）。[ローカルモデルのドキュメント](https://docs.cline.bot/running-models-locally/overview)はOllamaとLM Studioに対応します。\n\n**Clineは2026年12月16日にReplitへの合流を発表しました。** [発表](https://cline.bot/announcement)によると新規登録は停止、既存のClineクレジットとClinePassは2027年1月15日まで利用でき、ソースコードはApache 2.0でGitHubに残ります。ローカルモデルにアカウントやAPIキーは不要です。\n\n### 仕様\n- **価格：** 無料、オープンソース\n- **ライセンス：** Apache 2.0 JetBrainsプラグインはオープンソースではありません（[README](https://github.com/cline/cline)）。\n- **確認した最新VS Code版：** v4.1.30（2026年12月16日）\n- **インターフェース：** VS Code拡張、JetBrainsプラグイン、CLI、デスクトップアプリ（macOSとWindows）\n- **ローカルモデル：** ClineドキュメントによればOllamaとLM Studio\n\n### 強み\n- オープンソースでローカル設定が文書化されている\n- ファイル編集とコマンドは人の承認が必要\n\n### 弱み\n- インラインのTab補完ではなくエージェント型\n- ローカルモデルはエージェント作業に十分なメモリとコンテキストが必要\n- Replit合流後の開発ペースは不明\n\n### 向いている人\nローカルモデルで使える無料アシスタントがほしい開発者。\n\n### 避けるべき場合\nインライン補完を最優先する場合。', items: [
         '無料、Apache 2.0',
         'Replitに合流、新規登録は停止',
         'VS Code、JetBrains、CLI、デスクトップ',
         'OllamaとLM Studioに対応',
         '承認型エージェントでインライン補完ではない',
       ] },
-      cursorSection: { id: 'cursor', title: 'Grok Build（旧Cursor）：補完内蔵のエディタ', content: 'Grok Buildは旧称CursorのAIコードエディタで、SpaceXSIが[2026年11月30日に名称変更](https://grok.com/news/cursor-is-now-grok-build)しました。Tab補完、エージェント、ターミナル画面があります。\n\nローカルの選択肢ではありません。[APIキーのドキュメント](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)によると、独自キー（OpenAI、Anthropic、Google、Azure、AWS Bedrock）はチャットモデルのみに使え、Tab補完は内蔵モデルのままで、全リクエストはGrok Buildのサーバーを経由します。OllamaやLM Studioのエンドポイントを指定する文書化された設定は見つかりませんでした。\n\n### 仕様\n- **価格：** Free（制限あり）、Plus $8、Premium $30、Super $100、Ultra $200（いずれも月額、[料金](https://grok.com/pricing)）\n- **モデル：** PlusはGrok Build独自モデルのみ。他社モデルと独自APIキーはPremium以上が必要で別料金（[プラン](https://docs.grok.com/build/agents-window/models-and-pricing)）\n- **ローカルモデル：** 文書なし\n- **オープンソース：** いいえ\n\n### 強み\n- Tab補完内蔵の完成したエディタ\n- 設定が少ない\n\n### 弱み\n- クラウド型で完全ローカル構成は不可\n- ソース非公開\n\n### 向いている人\n完成したクラウドエディタを求め、ベンダーのサーバーでのコード処理を受け入れる開発者。\n\n### 避けるべき場合\nコードを手元に置く必要がある、またはオープンソースを望む場合。', items: [
+      cursorSection: { id: 'cursor', title: 'Grok Build（旧Cursor）：補完内蔵のエディタ', content: 'Grok Buildは旧称CursorのAIコードエディタで、SpaceXSIが[2026年11月30日に名称変更](https://grok.com/news/cursor-is-now-grok-build)しました。Tab補完、エージェント、ターミナル画面があります。\n\nローカルの選択肢ではありません。[APIキーのドキュメント](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)によると、独自キー（OpenAI、Anthropic、Google、Azure、AWS Bedrock）はチャットモデルのみに使え、Tab補完は内蔵モデルのままで、全リクエストはGrok Buildのサーバーを経由します。OllamaやLM Studioのエンドポイントを指定する文書化された設定は見つかりませんでした。\n\n### 仕様\n- **価格：** Free（制限あり）、Plus $8、Premium $30、Super $100、Ultra $200（いずれも月額、[料金](https://grok.com/pricing)）\n- **モデル：** PlusはGrok Build独自モデルのみで、独自APIキーは使えません。他社モデルはPremium以上が必要で別料金（[プラン](https://docs.grok.com/build/agents-window/models-and-pricing)）\n- **ローカルモデル：** 文書なし\n\n### 強み\n- Tab補完内蔵のエディタ\n- 設定が少ない\n\n### 弱み\n- クラウド型で完全ローカル構成は不可\n\n### 向いている人\n完成したクラウドエディタを求め、ベンダーのサーバーでのコード処理を受け入れる開発者。\n\n### 避けるべき場合\nコードを手元に置く必要がある、またはオープンソースを望む場合。', items: [
         '旧Cursor、2026年11月30日に名称変更',
         '月額$8から（制限付き無料枠あり）',
         'Tab補完を内蔵',
-        '独自APIキーはPremium以上、チャットのみ',
+        '独自APIキー：Plusは不可、チャットのみ',
         'ローカル設定の文書なし',
-        'ソース非公開',
         'リクエストはベンダーのサーバーを経由',
       ] },
-      codySection: { id: 'cody', title: 'Sourcegraph Cody：2027年に提供終了', content: '**Sourcegraph Codyは2027年1月31日に提供を終了します**（[2026年11月9日のSourcegraphの発表](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）。新しいツールとして購入・導入しないでください。Cody FreeとCody Proは2025年7月23日にすでに終了しており、終了日まではSourcegraph Enterpriseの一部として販売されていました。\n\nCodyはSourcegraph検索によるコードベース全体のコンテキストを使い、大規模なリファクタリングや複数ファイルの変更に役立ちます。管理者は独自キーやOpenAI互換エンドポイントで[モデルを設定](https://sourcegraph.com/docs/cody/enterprise/model-configuration)できます。以前の[Ollama設定](https://sourcegraph.com/docs/cody/capabilities/ollama)は実験的で、終了したFreeとProに紐づくものでした。\n\n### 仕様\n- **状況：** 2027年1月31日に提供終了\n- **IDE：** VS Code、JetBrains、Visual Studio\n- **モデル：** ClaudeやGeminiなどのベンダーモデル、または管理者設定のプロバイダー（[一覧](https://sourcegraph.com/docs/cody/capabilities/supported-models)）\n- **導入形態：** シングルテナントクラウドまたはセルフホスト\n\n### 強み\n- コードベース全体のコンテキスト\n- 企業向けの管理・セキュリティ機能\n\n### 弱み\n- 個人向けプランがない\n- ローカルモデルは管理者設定のみ\n\n### 向いている人\n終了日までに移行を計画する既存の顧客。\n\n### 向いていない人\n新しいツールを選んでいる人。', items: [
+      codySection: { id: 'cody', title: 'Sourcegraph Cody：2027年に提供終了', content: '**Sourcegraph Codyは2027年1月31日に提供を終了します**（[2026年11月9日のSourcegraphの発表](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）。新しいツールとして購入・導入しないでください。Cody FreeとCody Proは2025年7月23日にすでに終了しており、終了日まではSourcegraph Enterpriseの一部として販売されていました。\n\nCodyはSourcegraph検索によるコードベース全体のコンテキストを使い、大規模なリファクタリングや複数ファイルの変更に役立ちます。管理者は独自キーやOpenAI互換エンドポイントで[モデルを設定](https://sourcegraph.com/docs/cody/enterprise/model-configuration)できます。以前の[Ollama設定](https://sourcegraph.com/docs/cody/capabilities/ollama)は実験的で、終了したFreeとProに紐づくものでした。\n\n### 仕様\n- **状況：** 2027年1月31日に提供終了\n- **IDE：** VS Code、JetBrains、Visual Studio\n- **モデル：** ClaudeやGeminiなどのベンダーモデル、または管理者設定のプロバイダー（[一覧](https://sourcegraph.com/docs/cody/capabilities/supported-models)）\n\n### 強み\n- コードベース全体のコンテキスト\n- 企業向けの管理・セキュリティ機能\n\n### 弱み\n- 個人向けプランがない\n- ローカルモデルは管理者設定のみ\n\n### 向いている人\n終了日までに移行を計画する既存の顧客。\n\n### 向いていない人\n新しいツールを選んでいる人。', items: [
         '2027年1月31日に提供終了',
         '新規導入の対象外',
         'コードベース全体のコンテキスト',
@@ -2908,25 +2866,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '管理者がモデルのエンドポイントを設定',
         'FreeとProは2025年7月23日に終了',
       ] },
-      tabnineSection: { id: 'tabnine', title: 'Tabnine：企業向けプライベートインストール', content: 'Tricentisは[2026年7月30日にTabnineの買収を発表](https://www.tricentis.com/news/tricentis-acquires-tabnine)しました。Tabnineの[ドキュメント](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans)にはEnterprise（SaaS）とEnterprise（プライベートインストール）の2プランがあります。現在の公開価格は確認できず、無料のBasicプランは2025年4月に終了しました。\n\nTabnineはコード補完、チャット、エージェントを提供します。ドキュメントによると、モデルは寛容ライセンスのオープンソースコードのみで学習され、プライベートインストールはオンプレミスやVPCで動きます。\n\n### 仕様\n- **価格：** Enterprise、要問い合わせ\n- **IDE：** VS Code、JetBrains系、Eclipse、Visual Studio\n- **ローカルモデル：** プライベートモデルエンドポイントを使うプライベート導入\n- **コンプライアンス：** ドキュメントはSOC 2とGDPRを記載\n- **オープンソース：** いいえ\n\n### 強み\n- プライベート導入ならコードを自社基盤に保てる\n- 補完、チャット、エージェント\n\n### 弱み\n- 個人向け・無料プランの文書なし\n- プライベート導入には自社インフラが必要\n\n### 向いている人\nプライベート導入が必要な規制業界の組織。\n\n### 避けるべき場合\n無料のローカル構成を探す個人開発者。', items: [
+      tabnineSection: { id: 'tabnine', title: 'Tabnine：企業向けプライベートインストール', content: 'Tricentisは[2026年7月30日にTabnineの買収を発表](https://www.tricentis.com/news/tricentis-acquires-tabnine)しました。Tabnineの[ドキュメント](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans)にはEnterprise（SaaS）とEnterprise（プライベートインストール）の2プランがあります。現在の公開価格は確認できませんでした。\n\nドキュメントによると、プライベートインストールはオンプレミスやVPCで動きます。\n\n### 仕様\n- **価格：** 公開価格なし\n- **IDE：** VS Code、JetBrains系、Eclipse、Visual Studio\n- **ローカルモデル：** プライベート導入（オンプレミスまたはVPC）\n\n### 強み\n- プライベート導入ならコードを自社基盤に保てる\n\n### 弱み\n- 個人向け・無料プランの文書なし\n- プライベート導入には自社インフラが必要\n\n### 向いている人\nプライベート導入が必要な規制業界の組織。\n\n### 避けるべき場合\n無料のローカル構成を探す個人開発者。', items: [
         'Enterpriseプランのみ',
         'SaaSまたはプライベート導入',
         '2026年からTricentis傘下',
-        '補完、チャット、エージェント',
-        '寛容ライセンスのコードで学習',
-        'ドキュメントはSOC 2を記載',
-        '無料プランなし',
+        '無料プランの文書なし',
       ] },
-      windsurfSection: { id: 'windsurf', title: 'Devin Desktop（旧Windsurf）', content: '**Windsurfは[Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)に名称変更されました（2026年6月2日）。** [製品ページ](https://devin.ai/desktop)にはFree $0、Pro $20、Max $200、Teams $80（月額）とあります。Windsurfの旧名Codeiumも同じ製品ラインです。\n\n同社の製品・モデルのページはホスト型モデルを文書化しており、OllamaやLM Studioの選択肢は見つからなかったため、ローカルツールには数えません。\n\n### 仕様\n- **価格：** 無料、またはProが月額$20\n- **ローカルモデル：** 文書なし\n- **オープンソース：** いいえ\n\n### 向いている人\nホスト型エージェントを使うIDEがほしい旧Windsurf／Codeiumユーザー。\n\n### 避けるべき場合\nローカルモデルが必要な場合（Clineを参照）。', items: [
+      windsurfSection: { id: 'windsurf', title: 'Devin Desktop（旧Windsurf）', content: '**Windsurfは[Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)に名称変更されました（2026年6月2日）。** [製品ページ](https://devin.ai/desktop)にはFree $0、Pro $20、Max $200、Teams $80（月額）とあります。\n\n同社の製品・モデルのページにはOllamaやLM Studioの選択肢が文書化されておらず見つからなかったため、ローカルツールには数えません。\n\n### 仕様\n- **価格：** 無料、またはProが月額$20\n- **ローカルモデル：** 文書なし\n\n### 向いている人\nホスト型エージェントを使うIDEがほしい旧Windsurfユーザー。\n\n### 避けるべき場合\nローカルモデルが必要な場合（Clineを参照）。', items: [
         '無料枠とProが月額$20',
-        '旧Windsurf、その前はCodeium',
+        '旧Windsurf',
         'ローカル設定の文書なし',
-        'ソース非公開',
         'PromptQuorumは未テスト',
       ] },
-      localLlmIntegration: { id: 'local-llm-integration', title: 'ローカルLLM連携の深さ', content: '「ローカルLLM対応」は一様ではありません。各社が文書化している内容を示します。\n\n**Cline：ローカル設定が文書化されています。** OllamaとLM Studioがプロバイダーで、Compact Promptを有効にしタスクを絞ることを推奨しています（[ドキュメント](https://docs.cline.bot/running-models-locally/overview)）。\n\n**Continue.dev：ローカル重視の設計だが凍結。** 対応は最終版の状態のままです。\n\n**Grok Build（旧Cursor）：文書なし。** 独自キーはホスト型プロバイダー向けで、チャットモデルのみです。\n\n**Sourcegraph Cody：管理者設定。** Enterprise管理者はOpenAI互換エンドポイントを指定できます。\n\n**Tabnine：プライベート導入。** Enterprise顧客はプライベートモデルエンドポイントを使えます。\n\n**Devin Desktop：文書なし。**\n\n**GitHub Copilot：VS Codeのチャットモデル。** VS CodeはOllamaなどのプロバイダーのモデルを追加できます（[ドキュメント](https://code.visualstudio.com/docs/agent-customization/language-models)）。ローカルモデルでのインライン補完は文書化されていません。', items: [
+      localLlmIntegration: { id: 'local-llm-integration', title: 'ローカルLLM連携の深さ', content: '「ローカルLLM対応」は一様ではありません。各社が文書化している内容を示します。\n\n**Cline：ローカル設定が文書化されています。** OllamaとLM Studioがプロバイダーで、Compact Promptを有効にしタスクを絞ることを推奨しています（[ドキュメント](https://docs.cline.bot/running-models-locally/overview)）。\n\n**Continue.dev：凍結。** ドキュメントはOllama、LM Studio、llama.cppをプロバイダーとして挙げていますが、開発は止まっています。\n\n**Grok Build（旧Cursor）：文書なし。** 独自キーはホスト型プロバイダー向けで、チャットモデルのみです。\n\n**Sourcegraph Cody：管理者設定。** Enterprise管理者はOpenAI互換エンドポイントを指定できます。\n\n**Tabnine：プライベート導入。** プライベート導入は自社基盤で動きます。\n\n**Devin Desktop：文書なし。**\n\n**GitHub Copilot：VS Codeのチャットモデル。** VS CodeはOllamaなどのプロバイダーのモデルを追加できます（[ドキュメント](https://code.visualstudio.com/docs/agent-customization/language-models)）。ローカルモデルでのインライン補完は文書化されていません。', items: [
         'Cline：OllamaとLM Studioに対応',
-        'Continue.dev：ローカル重視だが凍結',
+        'Continue.dev：凍結、リポジトリは読み取り専用',
         'Grok Build：ローカル設定の文書なし',
         'Cody：管理者設定のエンドポイント（2027年1月31日終了）',
         'Tabnine：プライベート導入',
@@ -2942,26 +2896,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '**7. コードベース全体のリファクタリング → Cline。** [README](https://github.com/cline/cline)は複数ファイルにまたがる整合的な変更を説明しています。',
         '**8. 同じチームでVS CodeとJetBrains → Cline（無料）かTabnine（Enterprise）。**',
         '**9. 支払う前に試したい → Cline（無料）かDevin Desktop（無料枠）。**',
-        '**10. WindsurfやCodeiumを使っていた → Devin Desktop（旧Windsurf）。** ホスト型モデルでローカル構成ではありません。',
+        '**10. Windsurfを使っていた → Devin Desktop（旧Windsurf）。** ホスト型モデルでローカル構成ではありません。',
       ] },
       quickStartSection: { id: 'quick-start', title: 'ローカルLLMの設定：Cline + Ollama（10ステップ）', content: '[Clineのドキュメント](https://docs.cline.bot/running-models-locally/overview)に沿ってVS CodeでClineをローカルモデルに接続します。ドキュメントはRAM 16〜32 GBなら小型または量子化モデル、32〜64 GBなら中型のコーディングモデルを推奨します。Settings → Local Modelsから機材に合うモデルの提案とダウンロードもできます。', items: [
         '**ステップ1：Ollamaをインストール。** ollama.comからmacOS、Windows（ネイティブアプリ）、Linux版を入手して実行します。',
-        '**ステップ2：Ollamaを確認。** ターミナルで`ollama --version`を実行します。',
+        '**ステップ2：Ollamaを確認。** ターミナルで`ollama ls`を実行します。',
         '**ステップ3：コーディングモデルを取得。** `ollama pull qwen2.5-coder:14b`を実行します（約9 GB）。メモリが少なければ小さいタグを選びます。',
         '**ステップ4：モデルを試す。** `ollama run qwen2.5-coder:14b "Write a Python hello world"`を実行します。',
         '**ステップ5：サーバーを確認。** `curl http://localhost:11434/api/tags`を実行し、モデルが一覧にあることを確かめます。',
         '**ステップ6：VS CodeにClineを導入。** Cmd+Shift+XまたはCtrl+Shift+Xを押し、「Cline」と入力してInstallをクリックします。',
-        '**ステップ7：Clineを開く。** サイドバーのClineアイコンから設定を開きます。',
+        '**ステップ7：Clineを開く。** その設定を開きます。',
         '**ステップ8：プロバイダーを選ぶ。** Ollamaを選び、ベースURLは`http://localhost:11434`のままでモデルを指定します。',
         '**ステップ9：Compact Promptを有効化。** Cline Settings → Featuresで「Use Compact Prompt」をオンにします。',
         '**ステップ10：小さなタスクを実行。** 例：「write a function that reverses a string」。変更を確認して承認し、コンテキストが大きくなったら新しいタスクを始めます。',
       ] },
       privacySection: { id: 'privacy-enterprise', title: 'プライバシーと企業利用の考慮点', content: '規制業務では各ツールがサーバーに何を送るかの理解が重要です。ローカルやセルフホスト構成は外部に出る情報を抑えますが、それだけでGDPRやHIPAAの準拠にはなりません。', items: [
         '**ローカルモデルのCline。** 推論は手元に残ります。PromptQuorumはClineの通信を監査していないため、テレメトリ設定を確認してください。',
-        '**Continue.dev。** ローカル推論は手元に残りますが、読み取り専用のためセキュリティ更新はありません。',
+        '**Continue.dev。** ローカル推論は手元に残りますが、プロジェクトは保守されていません。',
         '**Grok Build（旧Cursor）。** 独自APIキーでもリクエストは同社サーバーを経由します。プライバシー設定を確認してください。',
-        '**Sourcegraph Cody。** コードのコンテキストは自社のSourcegraphと設定したモデルプロバイダーに送られます。シングルテナントとセルフホストがあります。',
-        '**Tabnine。** SaaSプランはTabnineのクラウドで処理し、プライベート導入は自社基盤で動きます。',
+        '**Sourcegraph Cody。** コードのコンテキストは自社のSourcegraphと設定したモデルプロバイダーに送られます。',
+        '**Tabnine。** TabnineはSaaSプランとプライベート導入を文書化しています。それぞれでコードがどこで処理されるかはベンダーに確認してください。',
         '**GitHub CopilotとDevin Desktop。** ホスト型モデルはベンダーのサーバーでコードを処理します。Copilot Chatに追加したローカルモデルは手元で動きます。',
       ] },
       contrarySection: { id: 'contrarian-take', title: '逆の視点：ローカルのコーディング支援が向かない場合', content: 'ローカルが常に正解とは限りません。次の場合はクラウドも検討してください。\n\n**機材が足りない。** ローカルのコーディングモデルはメモリを必要とします。専用GPUのないRAM 8 GBのノートPCではクラウドが現実的です。\n\n**コードがすでに公開されている。** オープンソースではプライバシーの重要度が下がり、無料のクラウドプランで足りることがあります。\n\n**最強のモデルが必要。** 難問では大型クラウドモデルが勝る可能性があります。PromptQuorumはここで比較していないため、自分の課題で試してください。\n\n**設定の手間が重要。** クラウドはログインで使えますが、ローカルはモデル取得と設定が必要です。\n\n**ニッチな言語を使う。** 依存する前に自分のコードでローカルモデルを試してください。', items: [] },
@@ -2988,7 +2942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Continue.devに代わる無料のツールはありますか？',
-          a: '最も近い無料のオープンソース代替はClineです。Apache 2.0、VS Code最新版はv4.1.30（2026年12月16日）で、OllamaとLM Studioに対応します。同日Replitに合流したため、今後のリリースを確認してください。',
+          a: '最も近い無料のオープンソース代替はClineです。Apache 2.0、VS Code最新版はv4.1.30（2026年12月16日）で、OllamaとLM Studioに対応します。同日Replitへの合流を発表したため、今後のリリースを確認してください。',
         },
         {
           q: 'ローカルLLM対応が最も充実しているのはどれですか？',
@@ -2996,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Continue.devは今も無料で保守されていますか？',
-          a: '無料のオープンソースでOllamaでも動きますが、[リポジトリ](https://github.com/continuedev/continue)は読み取り専用です。最終版は2026年6月19日のv2.0.0です。',
+          a: '無料のオープンソースで、ドキュメントはOllamaをプロバイダーとして挙げていますが、[リポジトリ](https://github.com/continuedev/continue)は読み取り専用です。',
         },
         {
           q: 'CursorはOllamaやLM Studioで使えますか？',
@@ -3012,7 +2966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Grok Build（旧Cursor）とClineの違いは何ですか？',
-          a: 'Grok BuildはTab補完を備えた非公開のクラウドエディタで月額$8からです。Clineは無料のオープンソースエージェントで、OllamaやLM Studioを指定できます。',
+          a: 'Grok BuildはTab補完を備えたクラウドエディタで月額$8からです。Clineは無料のオープンソースエージェントで、OllamaやLM Studioを指定できます。',
         },
         {
           q: 'Tabnineのセルフホストは企業向けの費用に見合いますか？',
@@ -3024,7 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'ローカルのAI補完にはどれくらいのVRAMが必要ですか？',
-          a: '目安は7Bで8 GB、14Bで12 GB、約30Bで24 GBです。CPUでも動きますが大幅に遅くなります。',
+          a: '目安として、OllamaライブラリではQwen2.5-Coder 7Bが4.7 GB、14Bが9 GB、Qwen3-Coder 30Bが19 GBです。コンテキスト分の余裕も見込んでください。CPUでも動きますが大幅に遅くなります。',
         },
         {
           q: 'Continue.devはJetBrains系IDEで使えますか？',
@@ -3032,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Devin Desktop（旧Windsurf）とGrok Build（旧Cursor）はどう違いますか？',
-          a: 'どちらも無料枠のある非公開のエディタです。Devin Desktop Proは月額$20、Grok Buildは月額$8からです。どちらもローカル設定は文書化されていません。',
+          a: 'どちらも無料枠があります。Devin Desktop Proは月額$20、Grok Buildは月額$8からです。どちらもローカル設定は文書化されていません。',
         },
         {
           q: 'ローカルのコード補完はリアルタイムに十分な速さですか？',
@@ -3040,7 +2994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '会社でCursor（現Grok Build）やCodyのプライバシーを監査できますか？',
-          a: '両社はセキュリティ文書を公開し、Sourcegraph Enterpriseには管理・セキュリティ機能があります。各社に現行の監査報告を求めてください。Codyは2027年1月31日に提供を終了します。',
+          a: 'Sourcegraph Enterpriseには管理・セキュリティ機能が記載されています。各社に現行の監査報告を求めてください。Codyは2027年1月31日に提供を終了します。',
         },
         {
           q: '2026年にローカルで動かす最適なコーディングモデルは？',
@@ -3052,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '完全オフラインで使えるAIコーディングツールはありますか？',
-          a: 'ローカルのOllamaモデルを使うClineはモデル取得後オフラインで動きます。保守されていないContinue.devも同様です。クラウドエディタは接続が必要です。',
+          a: '[ドキュメント](https://lmstudio.ai/docs/app/offline)によると、LM Studioはインターネット接続なしで動作します。PromptQuorumは完全オフラインのコーディング環境を検証していません。クラウドエディタは接続が必要です。',
         },
         {
           q: 'GitHub Copilotからローカルの代替へ移るには？',
@@ -3094,9 +3048,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年本地LLM AI编程助手对比：Cline vs Grok Build（Cursor）vs Cody',
     seoTitle: '5款本地LLM编程助手完整对比2026 | 隐私、成本、功能解读',
     metaDescription: '编程该用哪款本地AI？Cline 免费开源，可配合 Ollama 或 LM Studio 运行。对比 Grok Build（原 Cursor）、Cody、Tabnine 和 Devin。',
-    intro: '**想要本地方案，请选择配合 Ollama 或 LM Studio 使用的 Cline（免费、Apache 2.0）。** Cline 于 2026 年 12 月 16 日加入 Replit：新账户注册已关闭，源代码仍在 GitHub 上，本地模型无需账户或 API 密钥（[公告](https://cline.bot/announcement)）。原 Cursor 的 Grok Build（每月 $8 起）是带内置 Tab 补全的成熟云编辑器，但未记载任何本地模型配置。Sourcegraph Cody 将于 2027 年 1 月 31 日停止服务（[公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)），因此不建议新购。现属 Tricentis 的 Tabnine 只记载企业版方案，包括私有化部署。原 Windsurf 的 Devin Desktop（有免费层，Pro 每月 $20）记载的是托管模型。Continue.dev 仍可配合 Ollama 运行，但已为只读，不再获得修复。本指南面向希望使用 Ollama、LM Studio 或 llama.cpp 而非仅云端 API 的开发者，比较价格、本地配置、IDE 支持和隐私。',
+    intro: '**想要本地方案，请选择配合 Ollama 或 LM Studio 使用的 Cline（免费、Apache 2.0）。** Cline 于 2026 年 12 月 16 日宣布加入 Replit：新账户注册已关闭，源代码仍在 GitHub 上，本地模型无需账户或 API 密钥（[公告](https://cline.bot/announcement)）。原 Cursor 的 Grok Build（每月 $8 起）是带 Tab 补全的云编辑器，但未记载任何本地模型配置。Sourcegraph Cody 将于 2027 年 1 月 31 日停止服务（[公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)），因此不建议新购。现属 Tricentis 的 Tabnine 只记载企业版方案，包括私有化部署。原 Windsurf 的 Devin Desktop（有免费层，Pro 每月 $20）未记载 Ollama 或 LM Studio 选项。Continue.dev 将 Ollama 列为提供方，但已为只读，不再维护。本指南面向希望使用 Ollama、LM Studio 或 llama.cpp 而非仅云端 API 的开发者，比较价格、本地配置、IDE 支持和隐私。',
     publishDate: '2026-05-18',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-26',
     readTime: '8 分钟',
     educationalLevel: 'Intermediate',
     primaryTerm: 'local LLM AI coding assistant',
@@ -3105,13 +3059,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     leadAnswerBlock: '**用 Ollama 或 LM Studio 运行本地模型编程，免费开源的首选是 Cline。** 产品状态：Continue.dev 为只读；Cursor 更名为 Grok Build；Windsurf 更名为 Devin Desktop；Cline 已加入 Replit；Cody 将于 2027 年 1 月 31 日停止服务。',
     quickAnswerTop: {
       question: '哪款AI编程助手最适合本地LLM？',
-      answer: '对本地优先的开发者，Cline 是免费首选：开源（Apache 2.0），文档涵盖 Ollama 和 LM Studio，本地模型无需账户或 API 密钥。它于 2026 年 12 月 16 日加入 Replit 并关闭新账户注册。Grok Build（原 Cursor）、Devin Desktop（原 Windsurf）等云编辑器未记载完全本地的配置。Continue.dev 仍可配合 Ollama 使用，但为只读。',
+      answer: '对本地优先的开发者，Cline 是免费首选：开源（Apache 2.0），文档涵盖 Ollama 和 LM Studio，本地模型无需账户或 API 密钥。它于 2026 年 12 月 16 日宣布加入 Replit，并关闭了新账户注册。Grok Build（原 Cursor）、Devin Desktop（原 Windsurf）等云编辑器未记载完全本地的配置。Continue.dev 将 Ollama 列为提供方，但为只读。',
       bullets: [
         'Cline：免费、Apache 2.0、记载支持 Ollama 和 LM Studio',
         'Grok Build（原 Cursor）：每月 $8 起，基于云端，未记载本地配置',
         'Sourcegraph Cody：2027 年 1 月 31 日停止服务',
         'Tabnine：仅企业版方案，SaaS 或私有化部署',
-        'Devin Desktop（原 Windsurf）：免费层，Pro 每月 $20，托管模型',
+        'Devin Desktop（原 Windsurf）：免费层，Pro 每月 $20，未记载 Ollama 或 LM Studio 选项',
       ],
     },
     sections: {
@@ -3130,7 +3084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [],
       },
-      updateNotice: { id: 'update-notice', title: '产品状态', content: 'Continue.dev 已停止开发（Cursor 吸纳其团队；最终版本为 2026 年 6 月 19 日）。Cursor 于 2026 年 11 月 30 日[更名为 Grok Build](https://grok.com/news/cursor-is-now-grok-build)。Windsurf 于 2026 年 6 月 2 日[更名为 Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)。Cline 于 2026 年 12 月 16 日[加入 Replit](https://cline.bot/announcement)。Sourcegraph Cody Free 和 Pro 于 2025 年 7 月 23 日终止。Tricentis 收购了 Tabnine（2026 年 7 月 30 日宣布）。Sourcegraph Cody 将于 2027 年 1 月 31 日停止服务（[公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)），因此不建议新购。', callouts: [
+      updateNotice: { id: 'update-notice', title: '产品状态', content: 'Continue.dev 已停止开发（Cursor 吸纳其团队；最终版本为 2026 年 6 月 19 日）。Cursor 于 2026 年 11 月 30 日[更名为 Grok Build](https://grok.com/news/cursor-is-now-grok-build)。Windsurf 于 2026 年 6 月 2 日[更名为 Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)。Cline 于 2026 年 12 月 16 日[宣布](https://cline.bot/announcement)加入 Replit。Sourcegraph Cody Free 和 Pro 于 2025 年 7 月 23 日终止。Tricentis 收购了 Tabnine（2026 年 7 月 30 日宣布）。Sourcegraph Cody 将于 2027 年 1 月 31 日停止服务（[公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)），因此不建议新购。', callouts: [
         {
           type: '📋 已核实数据',
           text: 'Cline：新账户注册已关闭，现有 Cline 积分和 ClinePass 可使用至 2027 年 1 月 15 日，代码仍以 Apache 2.0 提供。运行本地模型无需账户。',
@@ -3140,25 +3094,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdictBox: { id: 'verdict-picks', title: '🏆 我们的推荐', content: '针对四种不同优先级的四个选择。', callouts: [
         {
           type: '🥇 本地优先首选：Cline',
-          text: '理由：免费、Apache 2.0，文档支持 Ollama 和 LM Studio。提供 VS Code 扩展、JetBrains 插件、CLI 和桌面应用。它是在你批准后编辑文件、执行命令的智能体，而非行内自动补全。2026 年 12 月 16 日加入 Replit 并关闭新账户；本地模型无需账户。PromptQuorum 未用本指南中的模型测试 Cline。',
+          text: '理由：免费、Apache 2.0，文档支持 Ollama 和 LM Studio。提供 VS Code 扩展、JetBrains 插件、CLI 和桌面应用。它是在你批准后编辑文件、执行命令的智能体，而非行内自动补全。2026 年 12 月 16 日宣布加入 Replit，并关闭新账户；本地模型无需账户。PromptQuorum 未用本指南中的模型测试 Cline。',
         },
         {
           type: '💎 内置补全的编辑器：Grok Build（原 Cursor）',
-          text: '理由：每月 $8 起即可获得带 Tab 补全的完整AI编辑器。它基于云端：请求经过其服务器，且未记载本地模型配置。',
+          text: '理由：每月 $8 起即可获得带 Tab 补全的云端AI编辑器。它基于云端：请求经过其服务器，且未记载本地模型配置。',
         },
         {
           type: '🔒 私有化部署：Tabnine',
-          text: '理由：记载了本地或 VPC 中的企业私有化部署，模型基于宽松许可代码训练。价格需询价。',
+          text: '理由：记载了本地或 VPC 中的企业私有化部署，模型基于宽松许可代码训练。无公开价格。',
         },
         {
           type: '🔁 原 Windsurf 用户：Devin Desktop',
-          text: '理由：有免费层，Pro 每月 $20。厂商记载的是托管模型，没有 Ollama 或 LM Studio 选项。',
+          text: '理由：有免费层，Pro 每月 $20。厂商未记载 Ollama 或 LM Studio 选项。',
         },
       ] },
       whyLocalLlmMatters: { id: 'why-local-llm', title: '为什么AI编程助手需要本地LLM支持', content: '多数对比忽略了一个基本点：默认配置下的 GitHub Copilot 或 Grok Build 这类云端工具会把代码发送到第三方服务器处理。对专有代码、保密协议项目或受监管行业，这可能无法接受。\n\n重视本地模型有四个原因：\n\n**隐私。** 使用本地模型时，推理在你的机器上完成。\n\n**成本。** 云端工具按席位或用量计费且有限额。拥有硬件后，本地模型不按请求收费。\n\n**离线。** 本地模型无需联网即可运行。\n\n**延迟。** 无需往返云端模型。速度取决于硬件和模型；PromptQuorum 未测量本指南工具的延迟。', items: [
         '代码可以留在你的机器上',
         '本地模型不按请求收费（硬件成本除外）',
-        '模型下载后可离线运行',
         '无需往返云端模型',
         '本地推理没有厂商用量限制',
       ] },
@@ -3204,13 +3157,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '价格': '企业版；2027-01-31 终止',
           '本地LLM': '⚠️ 管理员配置端点',
           IDE: 'VS Code、JetBrains、Visual Studio',
-          '开源': '⚠️ 仅有归档快照',
+          '开源': '⚠️ 未说明',
           '团队功能': '✅ 有',
-          '适合': '仅限现有客户',
+          '适合': '不适合新项目',
         },
         {
           '工具': '[Tabnine](https://docs.tabnine.com)',
-          '价格': 'Enterprise，询价',
+          '价格': 'Enterprise；无公开价格',
           '本地LLM': '✅ 私有化部署',
           IDE: 'VS Code、JetBrains、Eclipse、Visual Studio',
           '开源': '❌ 闭源',
@@ -3236,31 +3189,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '适合': 'GitHub 用户',
         },
       ] },
-      continueSection: { id: 'continue-dev', title: 'Continue.dev：现有安装的遗留选项', content: '**Continue.dev 已停止开发：Cursor（现 Grok Build）于 2026 年 6 月吸纳其团队，最终版本为 2026 年 6 月 19 日的 v2.0.0，仓库已只读。它仍可配合 Ollama 运行，但不再获得修复或安全更新。**\n\nContinue 是把本地模型作为首要目标的开源编程智能体。如果你已在使用，它仍可连接你的 Ollama 或 LM Studio 端点。新项目请选择其他工具，例如 Cline。\n\n### 规格\n- **价格：** 免费\n- **许可证：** Apache 2.0\n- **界面：** VS Code 扩展、JetBrains 插件、CLI\n- **本地模型：** Ollama、LM Studio、llama.cpp、vLLM、OpenAI 兼容端点\n- **维护：** 无；[仓库 README](https://github.com/continuedev/continue) 说明其为只读\n\n### 不适合\n启动新项目或需要安全更新的情况。', items: [
+      continueSection: { id: 'continue-dev', title: 'Continue.dev：现有安装的遗留选项', content: '**Continue.dev 已停止开发：项目称其已并入 Cursor（现 Grok Build），仓库已只读。它将 Ollama 列为提供方，但已不再维护，因此预计不会有修复。**\n\nContinue 是开源编程智能体，其文档将 Ollama、LM Studio 和 llama.cpp 列为模型提供方。新项目请选择其他工具，例如 Cline。\n\n### 规格\n- **价格：** 免费\n- **许可证：** Apache 2.0\n- **界面：** VS Code 扩展、JetBrains 插件、CLI\n- **本地模型：** Ollama、LM Studio、llama.cpp\n- **维护：** 无；[仓库 README](https://github.com/continuedev/continue) 说明其为只读\n\n### 不适合\n启动新项目或需要安全更新的情况。', items: [
         '免费开源（Apache 2.0）',
-        'Ollama、LM Studio、llama.cpp、vLLM',
-        '本地模型可离线运行',
+        'Ollama、LM Studio、llama.cpp',
         '仓库只读',
-        'v2.0.0 之后无修复',
+        '不再维护（仓库只读）',
         '免费替代：Cline',
       ] },
-      clineSection: { id: 'cline', title: 'Cline：免费的本地优先选项', content: 'Cline 是适用于 VS Code、JetBrains IDE、终端和桌面应用的开源编程智能体。它在你批准后创建和编辑文件、执行命令、使用工具（[README](https://github.com/cline/cline)）。其[本地模型文档](https://docs.cline.bot/running-models-locally/overview)涵盖 Ollama 和 LM Studio。\n\n**Cline 于 2026 年 12 月 16 日加入 Replit。** 根据[公告](https://cline.bot/announcement)，新账户注册已关闭，现有 Cline 积分和 ClinePass 可使用至 2027 年 1 月 15 日，源代码以 Apache 2.0 保留在 GitHub。本地模型无需账户或 API 密钥。\n\n### 规格\n- **价格：** 免费开源\n- **许可证：** Apache 2.0 JetBrains 插件并不开源（[README](https://github.com/cline/cline)）。\n- **已核查的最新 VS Code 版本：** v4.1.30（2026 年 12 月 16 日）\n- **界面：** VS Code 扩展、JetBrains 插件、CLI、桌面应用（macOS 和 Windows）\n- **本地模型：** 依 Cline 文档为 Ollama 和 LM Studio\n\n### 优点\n- 开源，本地配置有文档\n- 文件修改和命令需人工批准\n\n### 缺点\n- 是智能体工作流而非行内 Tab 补全\n- 本地模型做智能体任务需要足够内存和上下文\n- 加入 Replit 后的长期开发节奏尚不明确\n\n### 适合\n想用免费助手配本地模型的开发者。\n\n### 不适合\n主要想要行内补全的情况。', items: [
+      clineSection: { id: 'cline', title: 'Cline：免费的本地优先选项', content: 'Cline 是适用于 VS Code、JetBrains IDE、终端和桌面应用的开源编程智能体。它在你批准后创建和编辑文件、执行命令、使用工具（[README](https://github.com/cline/cline)）。其[本地模型文档](https://docs.cline.bot/running-models-locally/overview)涵盖 Ollama 和 LM Studio。\n\n**Cline 于 2026 年 12 月 16 日宣布加入 Replit。** 根据[公告](https://cline.bot/announcement)，新账户注册已关闭，现有 Cline 积分和 ClinePass 可使用至 2027 年 1 月 15 日，源代码以 Apache 2.0 保留在 GitHub。本地模型无需账户或 API 密钥。\n\n### 规格\n- **价格：** 免费开源\n- **许可证：** Apache 2.0 JetBrains 插件并不开源（[README](https://github.com/cline/cline)）。\n- **已核查的最新 VS Code 版本：** v4.1.30（2026 年 12 月 16 日）\n- **界面：** VS Code 扩展、JetBrains 插件、CLI、桌面应用（macOS 和 Windows）\n- **本地模型：** 依 Cline 文档为 Ollama 和 LM Studio\n\n### 优点\n- 开源，本地配置有文档\n- 文件修改和命令需人工批准\n\n### 缺点\n- 是智能体工作流而非行内 Tab 补全\n- 本地模型做智能体任务需要足够内存和上下文\n- 加入 Replit 后的长期开发节奏尚不明确\n\n### 适合\n想用免费助手配本地模型的开发者。\n\n### 不适合\n主要想要行内补全的情况。', items: [
         '免费、Apache 2.0',
-        '已加入 Replit；停止新账户注册',
+        '宣布加入 Replit；停止新账户注册',
         'VS Code、JetBrains、CLI 和桌面应用',
         '记载支持 Ollama 和 LM Studio',
         '需批准的智能体，非行内补全',
       ] },
-      cursorSection: { id: 'cursor', title: 'Grok Build（原 Cursor）：内置补全的编辑器', content: 'Grok Build 是原名 Cursor 的AI代码编辑器；SpaceXSI 于 [2026 年 11 月 30 日将其更名](https://grok.com/news/cursor-is-now-grok-build)。它提供 Tab 补全、智能体和终端界面。\n\n它不是本地方案。[API 密钥文档](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)指出：自有密钥（OpenAI、Anthropic、Google、Azure、AWS Bedrock）仅适用于对话模型，Tab 补全仍使用内置模型，所有请求都经由 Grok Build 服务器。我们未找到设置 Ollama 或 LM Studio 端点的文档。\n\n### 规格\n- **价格：** Free（有限）、Plus $8、Premium $30、Super $100、Ultra $200（每月，[价格](https://grok.com/pricing)）\n- **模型：** Plus 仅含 Grok Build 自有模型；第三方模型和自有 API 密钥需 Premium 及以上并单独计费（[方案](https://docs.grok.com/build/agents-window/models-and-pricing)）\n- **本地模型：** 无文档\n- **开源：** 否\n\n### 优点\n- 带内置 Tab 补全的完整编辑器\n- 几乎无需配置\n\n### 缺点\n- 基于云端，无法完全本地\n- 闭源\n\n### 适合\n想要成品云编辑器并接受代码在厂商服务器处理的开发者。\n\n### 不适合\n代码必须留在本机或要求开源的情况。', items: [
+      cursorSection: { id: 'cursor', title: 'Grok Build（原 Cursor）：内置补全的编辑器', content: 'Grok Build 是原名 Cursor 的AI代码编辑器；SpaceXSI 于 [2026 年 11 月 30 日将其更名](https://grok.com/news/cursor-is-now-grok-build)。它提供 Tab 补全、智能体和终端界面。\n\n它不是本地方案。[API 密钥文档](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)指出：自有密钥（OpenAI、Anthropic、Google、Azure、AWS Bedrock）仅适用于对话模型，Tab 补全仍使用内置模型，所有请求都经由 Grok Build 服务器。我们未找到设置 Ollama 或 LM Studio 端点的文档。\n\n### 规格\n- **价格：** Free（有限）、Plus $8、Premium $30、Super $100、Ultra $200（每月，[价格](https://grok.com/pricing)）\n- **模型：** Plus 仅含 Grok Build 自有模型；Plus 不含自有 API 密钥；第三方模型和自有 API 密钥需 Premium 及以上并单独计费（[方案](https://docs.grok.com/build/agents-window/models-and-pricing)）\n- **本地模型：** 无文档\n\n### 优点\n- 带内置 Tab 补全的完整编辑器\n- 几乎无需配置\n\n### 缺点\n- 基于云端，无法完全本地\n\n### 适合\n想要成品云编辑器并接受代码在厂商服务器处理的开发者。\n\n### 不适合\n代码必须留在本机或要求开源的情况。', items: [
         '原 Cursor，2026 年 11 月 30 日更名',
         '每月 $8 起（免费层有限）',
         '内置 Tab 补全',
-        '自有密钥：Premium 及以上，仅对话模型',
+        '自有密钥：Plus 不含，仅对话模型',
         '未记载本地模型配置',
-        '闭源',
         '请求经过厂商服务器',
       ] },
-      codySection: { id: 'cody', title: 'Sourcegraph Cody：2027 年停止服务', content: '**Sourcegraph Cody 将于 2027 年 1 月 31 日停止服务**（[Sourcegraph 2026 年 11 月 9 日公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）。请勿将其作为新工具购买或部署。Cody Free 和 Cody Pro 已于 2025 年 7 月 23 日结束；在终止日期之前，Cody 作为 Sourcegraph Enterprise 的一部分销售。\n\nCody 通过 Sourcegraph 搜索利用整个代码库的上下文，适合大规模重构和多文件修改。管理员可用自有密钥或 OpenAI 兼容端点[配置模型](https://sourcegraph.com/docs/cody/enterprise/model-configuration)。旧的 [Ollama 配置](https://sourcegraph.com/docs/cody/capabilities/ollama)是实验性的，且绑定已终止的 Free 和 Pro 方案。\n\n### 规格\n- **状态：** 2027 年 1 月 31 日停止服务\n- **IDE：** VS Code、JetBrains、Visual Studio\n- **模型：** Claude、Gemini 等厂商模型，或管理员配置的提供方（[列表](https://sourcegraph.com/docs/cody/capabilities/supported-models)）\n- **部署：** 单租户云或自托管\n\n### 优点\n- 全代码库上下文\n- 企业管理与安全控制\n\n### 缺点\n- 没有个人方案\n- 本地模型只能由管理员配置\n\n### 适合\n在终止日期前规划迁移的现有客户。\n\n### 不适合\n正在挑选新工具的人。', items: [
+      codySection: { id: 'cody', title: 'Sourcegraph Cody：2027 年停止服务', content: '**Sourcegraph Cody 将于 2027 年 1 月 31 日停止服务**（[Sourcegraph 2026 年 11 月 9 日公告](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)）。请勿将其作为新工具购买或部署。Cody Free 和 Cody Pro 已于 2025 年 7 月 23 日结束；在终止日期之前，Cody 作为 Sourcegraph Enterprise 的一部分销售。\n\nCody 通过 Sourcegraph 搜索利用整个代码库的上下文，适合大规模重构和多文件修改。管理员可用自有密钥或 OpenAI 兼容端点[配置模型](https://sourcegraph.com/docs/cody/enterprise/model-configuration)。旧的 [Ollama 配置](https://sourcegraph.com/docs/cody/capabilities/ollama)是实验性的，且绑定已终止的 Free 和 Pro 方案。\n\n### 规格\n- **状态：** 2027 年 1 月 31 日停止服务\n- **IDE：** VS Code、JetBrains、Visual Studio\n- **模型：** Claude、Gemini 等厂商模型，或管理员配置的提供方（[列表](https://sourcegraph.com/docs/cody/capabilities/supported-models)）\n\n### 优点\n- 全代码库上下文\n- 企业管理与安全控制\n\n### 缺点\n- 没有个人方案\n- 本地模型只能由管理员配置\n\n### 适合\n在终止日期前规划迁移的现有客户。\n\n### 不适合\n正在挑选新工具的人。', items: [
         '2027 年 1 月 31 日停止服务',
         '不建议新购',
         '全代码库上下文',
@@ -3269,25 +3220,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '管理员配置模型端点',
         'Free 与 Pro 于 2025 年 7 月 23 日终止',
       ] },
-      tabnineSection: { id: 'tabnine', title: 'Tabnine：面向企业的私有化部署', content: 'Tricentis [于 2026 年 7 月 30 日宣布](https://www.tricentis.com/news/tricentis-acquires-tabnine)收购 Tabnine。Tabnine [文档](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans)列出两种方案：Enterprise（SaaS）和 Enterprise（私有化部署）。我们未找到当前公开价格，免费的 Basic 方案已于 2025 年 4 月终止。\n\nTabnine 提供代码补全、对话和智能体。依其文档，模型仅用宽松许可的开源代码训练，私有化部署可运行在本地或 VPC。\n\n### 规格\n- **价格：** Enterprise，询价\n- **IDE：** VS Code、JetBrains、Eclipse、Visual Studio\n- **本地模型：** 使用私有模型端点的私有化部署\n- **合规：** 文档声明 SOC 2 与 GDPR\n- **开源：** 否\n\n### 优点\n- 私有化部署让代码留在自有基础设施\n- 补全、对话和智能体\n\n### 缺点\n- 未记载个人或免费方案\n- 私有化部署需要自有基础设施\n\n### 适合\n需要私有化部署的受监管组织。\n\n### 不适合\n寻找免费本地方案的个人开发者。', items: [
+      tabnineSection: { id: 'tabnine', title: 'Tabnine：面向企业的私有化部署', content: 'Tricentis [于 2026 年 7 月 30 日宣布](https://www.tricentis.com/news/tricentis-acquires-tabnine)收购 Tabnine。Tabnine [文档](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans)列出两种方案：Enterprise（SaaS）和 Enterprise（私有化部署）。我们未找到当前公开价格。\n\n依其文档，私有化部署可运行在本地或 VPC。\n\n### 规格\n- **价格：** 无公开价格\n- **IDE：** VS Code、JetBrains、Eclipse、Visual Studio\n- **本地模型：** 私有化部署（本地或 VPC）\n\n### 优点\n- 私有化部署让代码留在自有基础设施\n\n### 缺点\n- 未记载个人或免费方案\n- 私有化部署需要自有基础设施\n\n### 适合\n需要私有化部署的受监管组织。\n\n### 不适合\n寻找免费本地方案的个人开发者。', items: [
         '仅企业版方案',
         'SaaS 或私有化部署',
         '2026 年起归 Tricentis 所有',
-        '补全、对话和智能体',
         '模型基于宽松许可代码训练',
-        '厂商文档声明 SOC 2',
-        '无免费方案',
+        '未记载免费方案',
       ] },
-      windsurfSection: { id: 'windsurf', title: 'Devin Desktop（原 Windsurf）', content: '**Windsurf 现已更名为 [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)（2026 年 6 月 2 日）。** [产品页](https://devin.ai/desktop)列出 Free $0、Pro $20、Max $200、Teams $80（每月）。Windsurf 的旧名 Codeium 属同一产品线。\n\n厂商的产品与模型页面记载的是托管模型；未找到 Ollama 或 LM Studio 选项，因此我们不将其算作本地工具。\n\n### 规格\n- **价格：** 免费，或 Pro 每月 $20\n- **本地模型：** 无文档\n- **开源：** 否\n\n### 适合\n想要带托管智能体 IDE 的原 Windsurf 或 Codeium 用户。\n\n### 不适合\n需要本地模型的情况（见 Cline）。', items: [
+      windsurfSection: { id: 'windsurf', title: 'Devin Desktop（原 Windsurf）', content: '**Windsurf 现已更名为 [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)（2026 年 6 月 2 日）。** [产品页](https://devin.ai/desktop)列出 Free $0、Pro $20、Max $200、Teams $80（每月）。\n\n厂商的产品与模型页面中未找到 Ollama 或 LM Studio 选项，因此我们不将其算作本地工具。\n\n### 规格\n- **价格：** 免费，或 Pro 每月 $20\n- **本地模型：** 无文档\n\n### 适合\n想要带托管智能体 IDE 的原 Windsurf 用户。\n\n### 不适合\n需要本地模型的情况（见 Cline）。', items: [
         '免费层与每月 $20 的 Pro',
-        '原 Windsurf，更早为 Codeium',
+        '原 Windsurf',
         '未记载本地模型配置',
-        '闭源',
         'PromptQuorum 未测试',
       ] },
-      localLlmIntegration: { id: 'local-llm-integration', title: '本地LLM集成深度', content: '“支持本地LLM”并不都一样。以下为各厂商文档记载的内容。\n\n**Cline：有本地配置文档。** Ollama 和 LM Studio 是 Cline 的提供方，建议开启 Compact Prompt 并让任务保持聚焦（[文档](https://docs.cline.bot/running-models-locally/overview)）。\n\n**Continue.dev：本地优先但已冻结。** 本地支持停留在最终版本。\n\n**Grok Build（原 Cursor）：无文档。** 自有密钥面向托管提供方，且仅限对话模型。\n\n**Sourcegraph Cody：管理员配置。** Enterprise 管理员可将模型指向 OpenAI 兼容端点。\n\n**Tabnine：私有化部署。** 企业客户可使用私有模型端点。\n\n**Devin Desktop：无文档。**\n\n**GitHub Copilot：VS Code 中的对话模型。** VS Code 可添加 Ollama 等提供方的模型（[文档](https://code.visualstudio.com/docs/agent-customization/language-models)）；未记载用本地模型做行内补全。', items: [
+      localLlmIntegration: { id: 'local-llm-integration', title: '本地LLM集成深度', content: '“支持本地LLM”并不都一样。以下为各厂商文档记载的内容。\n\n**Cline：有本地配置文档。** Ollama 和 LM Studio 是 Cline 的提供方，建议开启 Compact Prompt 并让任务保持聚焦（[文档](https://docs.cline.bot/running-models-locally/overview)）。\n\n**Continue.dev：已冻结。** 其文档将 Ollama、LM Studio 和 llama.cpp 列为提供方；开发已停止。\n\n**Grok Build（原 Cursor）：无文档。** 自有密钥面向托管提供方，且仅限对话模型。\n\n**Sourcegraph Cody：管理员配置。** Enterprise 管理员可将模型指向 OpenAI 兼容端点。\n\n**Tabnine：私有化部署。** 私有化部署运行在你自己的基础设施上。\n\n**Devin Desktop：无文档。**\n\n**GitHub Copilot：VS Code 中的对话模型。** VS Code 可添加 Ollama 等提供方的模型（[文档](https://code.visualstudio.com/docs/agent-customization/language-models)）；未记载用本地模型做行内补全。', items: [
         'Cline：记载支持 Ollama 和 LM Studio',
-        'Continue.dev：本地优先但已冻结',
+        'Continue.dev：已冻结，仓库只读',
         'Grok Build：未记载本地配置',
         'Cody：管理员配置端点（2027 年 1 月 31 日终止）',
         'Tabnine：私有化部署',
@@ -3303,26 +3251,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '**7. 全代码库重构 → Cline。** 其 [README](https://github.com/cline/cline) 说明它能跨文件协调修改。',
         '**8. 同一团队同时用 VS Code 和 JetBrains → Cline（免费）或 Tabnine（Enterprise）。**',
         '**9. 付费前先试用 → Cline（免费）或 Devin Desktop（免费层）。**',
-        '**10. 用过 Windsurf 或 Codeium → Devin Desktop（原 Windsurf）。** 托管模型，并非本地方案。',
+        '**10. 用过 Windsurf → Devin Desktop（原 Windsurf）。** 托管模型，并非本地方案。',
       ] },
       quickStartSection: { id: 'quick-start', title: '本地LLM配置：Cline + Ollama（10 步指南）', content: '本指南按照 [Cline 文档](https://docs.cline.bot/running-models-locally/overview)在 VS Code 中为 Cline 配置本地模型。文档建议 16–32 GB 内存使用小型或量化模型，32–64 GB 使用中型编程模型。也可在 Settings → Local Models 中让 Cline 按硬件推荐并下载模型。', items: [
         '**第 1 步：安装 Ollama。** 从 ollama.com 下载 macOS、Windows（原生应用）或 Linux 版本并运行安装程序。',
-        '**第 2 步：验证 Ollama。** 打开终端执行 `ollama --version`。',
+        '**第 2 步：验证 Ollama。** 打开终端执行 `ollama ls`。',
         '**第 3 步：拉取编程模型。** 执行 `ollama pull qwen2.5-coder:14b`（约 9 GB）。内存较少可选更小标签。',
         '**第 4 步：测试模型。** 执行 `ollama run qwen2.5-coder:14b "Write a Python hello world"`。',
         '**第 5 步：检查服务。** 执行 `curl http://localhost:11434/api/tags`，列表中应有你的模型。',
         '**第 6 步：在 VS Code 中安装 Cline。** 按 Cmd+Shift+X 或 Ctrl+Shift+X，输入“Cline”并点击 Install。',
-        '**第 7 步：打开 Cline。** 点击侧边栏的 Cline 图标并打开设置。',
+        '**第 7 步：打开 Cline。** 打开其设置。',
         '**第 8 步：选择提供方。** 选 Ollama，基础 URL 保持 `http://localhost:11434`，选择模型。',
         '**第 9 步：开启 Compact Prompt。** 在 Cline Settings → Features 中启用“Use Compact Prompt”。',
         '**第 10 步：运行一个小任务。** 例如“write a function that reverses a string”。查看并批准修改，上下文变大时开启新任务。',
       ] },
       privacySection: { id: 'privacy-enterprise', title: '隐私与企业考量', content: '对受监管工作，了解每款工具向服务器发送什么至关重要。本地或自托管配置能限制离开本机的数据，但本身并不代表符合 GDPR 或 HIPAA。', items: [
         '**Cline 配本地模型。** 推理留在本机。PromptQuorum 未审计 Cline 的网络行为，请检查其遥测设置。',
-        '**Continue.dev。** 本地推理留在本机，但只读项目不再获得安全更新。',
+        '**Continue.dev。** 本地推理留在本机，但该项目已不再维护。',
         '**Grok Build（原 Cursor）。** 即使使用自有 API 密钥，请求仍经其服务器。请检查隐私设置。',
-        '**Sourcegraph Cody。** 代码上下文发送到你的 Sourcegraph 实例和所配置的模型提供方；支持单租户与自托管部署。',
-        '**Tabnine。** SaaS 方案在 Tabnine 云端处理代码；私有化部署运行在你的基础设施上。',
+        '**Sourcegraph Cody。** 代码上下文发送到你的 Sourcegraph 实例和所配置的模型提供方。',
+        '**Tabnine。** Tabnine 记载了 SaaS 方案和私有化部署；请向厂商确认两种方案下代码在哪里处理。',
         '**GitHub Copilot 与 Devin Desktop。** 托管模型在厂商服务器处理代码。添加到 Copilot Chat 的本地模型在你的机器上运行。',
       ] },
       contrarySection: { id: 'contrarian-take', title: '反向观点：何时不适合用本地编程助手', content: '本地助手并非总是答案。以下情况可考虑云端工具：\n\n**硬件不足。** 本地编程模型需要内存；8 GB 内存且无独立 GPU 的普通笔记本上，云端通常更实际。\n\n**代码本就公开。** 开源工作对隐私要求较低，免费云方案可能足够。\n\n**需要最强模型。** 大型云模型处理难题可能更好。PromptQuorum 未在此比较，请用你的任务测试。\n\n**看重配置时间。** 云工具登录即可用，本地方案需下载模型并配置。\n\n**使用小众语言。** 依赖之前先用自己的代码测试本地模型。', items: [] },
@@ -3349,7 +3297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '有免费的 Continue.dev 替代品吗？',
-          a: '最接近的免费开源替代是 Cline：Apache 2.0，最新 VS Code 版本 v4.1.30（2026 年 12 月 16 日），记载支持 Ollama 和 LM Studio。当天它加入了 Replit，请留意后续发布。',
+          a: '最接近的免费开源替代是 Cline：Apache 2.0，最新 VS Code 版本 v4.1.30（2026 年 12 月 16 日），记载支持 Ollama 和 LM Studio。当天它宣布加入 Replit，请留意后续发布。',
         },
         {
           q: '哪款助手本地LLM支持最好？',
@@ -3357,7 +3305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Continue.dev 还免费且在维护吗？',
-          a: '仍免费开源并可配合 Ollama，但其[仓库](https://github.com/continuedev/continue)已只读。最终版本为 2026 年 6 月 19 日的 v2.0.0。',
+          a: '它免费开源，文档将 Ollama 列为提供方，但其[仓库](https://github.com/continuedev/continue)已只读。',
         },
         {
           q: '能在 Ollama 或 LM Studio 上使用 Cursor 吗？',
@@ -3373,7 +3321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Grok Build（原 Cursor）与 Cline 有何区别？',
-          a: 'Grok Build 是闭源云编辑器，带 Tab 补全，每月 $8 起。Cline 是免费开源智能体，可指向 Ollama 或 LM Studio。',
+          a: 'Grok Build 是云编辑器，带 Tab 补全，每月 $8 起。Cline 是免费开源智能体，可指向 Ollama 或 LM Studio。',
         },
         {
           q: 'Tabnine 自托管值得企业级费用吗？',
@@ -3385,7 +3333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '本地AI代码补全需要多少显存？',
-          a: '参考：7B 需 8 GB，14B 需 12 GB，约 30B 需 24 GB。CPU 也能运行但慢很多。',
+          a: '参考：Ollama 库列出 Qwen2.5-Coder 7B 为 4.7 GB、14B 为 9 GB，Qwen3-Coder 30B 为 19 GB；还需为上下文窗口留出额外空间。CPU 也能运行但慢很多。',
         },
         {
           q: 'Continue.dev 能在 JetBrains IDE 中使用吗？',
@@ -3393,7 +3341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Devin Desktop（原 Windsurf）与 Grok Build（原 Cursor）如何比较？',
-          a: '两者都是带免费层的闭源编辑器。Devin Desktop Pro 每月 $20，Grok Build 每月 $8 起。两者都未记载本地配置。',
+          a: '两者都带免费层。Devin Desktop Pro 每月 $20，Grok Build 每月 $8 起。两者都未记载本地配置。',
         },
         {
           q: '本地代码补全够实时吗？',
@@ -3401,7 +3349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '公司能审计 Cursor（现 Grok Build）或 Cody 的隐私吗？',
-          a: '两家都发布安全文档，Sourcegraph Enterprise 含管理与安全控制。请向各厂商索取当前审计报告。Cody 将于 2027 年 1 月 31 日停止服务。',
+          a: 'Sourcegraph Enterprise 列出管理与安全控制。请向各厂商索取当前审计报告。Cody 将于 2027 年 1 月 31 日停止服务。',
         },
         {
           q: '2026 年最好的本地编程模型是什么？',
@@ -3413,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '有能完全离线的AI编程工具吗？',
-          a: '配本地 Ollama 模型的 Cline 在模型下载后可离线运行，不再维护的 Continue.dev 也可以。云编辑器需要联网。',
+          a: '根据[文档](https://lmstudio.ai/docs/app/offline)，LM Studio 可在没有互联网连接的情况下运行。PromptQuorum 未测试完全离线的编程环境。云编辑器需要联网。',
         },
         {
           q: '如何从 GitHub Copilot 换到本地替代方案？',
@@ -3479,7 +3427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '로컬 LLM용 AI 코딩 어시스턴트 2026: Cline vs Grok Build(Cursor) vs Cody 비교',
     seoTitle: '로컬 LLM용 최고의 AI 코딩 어시스턴트 & IDE 2026',
     metaDescription: '코딩에 어떤 로컬 AI를 써야 할까요? Cline은 무료 오픈소스이며 Ollama·LM Studio로 동작합니다. Grok Build(Cursor), Cody, Tabnine, Devin을 비교합니다.',
-    intro: '**로컬 구성이라면 Ollama 또는 LM Studio와 함께 Cline(무료, Apache 2.0)을 선택하십시오.** Cline은 2026년 12월 16일 Replit에 합류했습니다. 신규 계정 가입은 중단되었고 소스 코드는 GitHub에 남아 있으며 로컬 모델에는 계정이나 API 키가 필요 없습니다([발표](https://cline.bot/announcement)). 옛 Cursor인 Grok Build(월 $8부터)는 Tab 자동완성이 내장된 완성도 높은 클라우드 편집기이지만 로컬 모델 설정은 문서화되어 있지 않습니다. Sourcegraph Cody는 2027년 1월 31일에 서비스가 종료되므로([공지](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) 새로 도입하지 않는 것이 좋습니다. Tabnine은 프라이빗 설치를 포함한 Enterprise 요금제만 문서화합니다. 옛 Windsurf인 Devin Desktop(무료 등급, Pro 월 $20)은 호스팅 모델을 문서화합니다. Continue.dev는 아직 Ollama에서 동작하지만 읽기 전용이며 수정이 제공되지 않습니다. 이 가이드는 클라우드 API뿐 아니라 Ollama, LM Studio, llama.cpp를 원하는 개발자를 위해 가격, 로컬 설정, IDE 지원, 개인정보 보호를 비교합니다.',
+    intro: '**로컬 구성이라면 Ollama 또는 LM Studio와 함께 Cline(무료, Apache 2.0)을 선택하십시오.** Cline은 2026년 12월 16일 Replit 합류를 발표했습니다. 신규 계정 가입은 중단되었고 소스 코드는 GitHub에 남아 있으며 로컬 모델에는 계정이나 API 키가 필요 없습니다([발표](https://cline.bot/announcement)). 옛 Cursor인 Grok Build(월 $8부터)는 Tab 자동완성을 제공하는 클라우드 편집기이지만 로컬 모델 설정은 문서화되어 있지 않습니다. Sourcegraph Cody는 2027년 1월 31일에 서비스가 종료되므로([공지](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) 새로 도입하지 않는 것이 좋습니다. Tabnine은 프라이빗 설치를 포함한 Enterprise 요금제만 문서화합니다. 옛 Windsurf인 Devin Desktop(무료 등급, Pro 월 $20)은 Ollama나 LM Studio 옵션을 문서화하지 않습니다. Continue.dev는 Ollama를 공급자로 나열하지만 읽기 전용이며 더 이상 유지보수되지 않습니다. 이 가이드는 클라우드 API뿐 아니라 Ollama, LM Studio, llama.cpp를 원하는 개발자를 위해 가격, 로컬 설정, IDE 지원, 개인정보 보호를 비교합니다.',
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
@@ -3489,13 +3437,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM에 가장 잘 맞는 AI 코딩 어시스턴트는 무엇입니까?',
-        answer: '로컬 우선 개발자에게 Cline이 무료 선택지입니다. 오픈소스(Apache 2.0)이며 문서가 Ollama와 LM Studio를 다루고 로컬 모델에는 계정이나 API 키가 필요 없습니다. 2026년 12월 16일 Replit에 합류했고 신규 가입을 중단했습니다. Grok Build(옛 Cursor), Devin Desktop(옛 Windsurf) 같은 클라우드 편집기는 완전 로컬 설정을 문서화하지 않습니다. Continue.dev는 Ollama에서 여전히 동작하지만 읽기 전용입니다.',
+        answer: '로컬 우선 개발자에게 Cline이 무료 선택지입니다. 오픈소스(Apache 2.0)이며 문서가 Ollama와 LM Studio를 다루고 로컬 모델에는 계정이나 API 키가 필요 없습니다. 2026년 12월 16일 Replit 합류를 발표했고 신규 가입을 중단했습니다. Grok Build(옛 Cursor), Devin Desktop(옛 Windsurf) 같은 클라우드 편집기는 완전 로컬 설정을 문서화하지 않습니다. Continue.dev는 Ollama를 공급자로 나열하지만 읽기 전용입니다.',
         bullets: [
           'Cline: 무료, Apache 2.0, Ollama와 LM Studio 문서화',
           'Grok Build(옛 Cursor): 월 $8부터, 클라우드 기반, 로컬 설정 문서 없음',
           'Sourcegraph Cody: 2027년 1월 31일 서비스 종료',
           'Tabnine: Enterprise 요금제만, SaaS 또는 프라이빗 설치',
-          'Devin Desktop(옛 Windsurf): 무료 등급, Pro 월 $20, 호스팅 모델',
+          'Devin Desktop(옛 Windsurf): 무료 등급, Pro 월 $20, Ollama·LM Studio 옵션 문서 없음',
         ],
       },
     },
@@ -3518,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       updateNotice: {
         id: 'update-notice',
         title: '제품 상태',
-        content: 'Continue.dev는 개발이 종료되었습니다(Cursor가 팀을 인수, 최종 릴리스는 2026년 6월 19일). Cursor는 2026년 11월 30일 [Grok Build로 이름이 바뀌었습니다](https://grok.com/news/cursor-is-now-grok-build). Windsurf는 2026년 6월 2일 [Devin Desktop으로 이름이 바뀌었습니다](https://devin.ai/blog/windsurf-is-now-devin-desktop). Cline은 2026년 12월 16일 [Replit에 합류했습니다](https://cline.bot/announcement). Sourcegraph Cody Free와 Pro는 2025년 7월 23일 종료되었습니다. Tricentis가 Tabnine을 인수했습니다(2026년 7월 30일 발표). Sourcegraph Cody는 2027년 1월 31일에 서비스가 종료되므로([공지](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) 새로 도입하지 않는 것이 좋습니다.',
+        content: 'Continue.dev는 개발이 종료되었습니다(Cursor가 팀을 인수, 최종 릴리스는 2026년 6월 19일). Cursor는 2026년 11월 30일 [Grok Build로 이름이 바뀌었습니다](https://grok.com/news/cursor-is-now-grok-build). Windsurf는 2026년 6월 2일 [Devin Desktop으로 이름이 바뀌었습니다](https://devin.ai/blog/windsurf-is-now-devin-desktop). Cline은 2026년 12월 16일 Replit 합류를 [발표했습니다](https://cline.bot/announcement). Sourcegraph Cody Free와 Pro는 2025년 7월 23일 종료되었습니다. Tricentis가 Tabnine을 인수했습니다(2026년 7월 30일 발표). Sourcegraph Cody는 2027년 1월 31일에 서비스가 종료되므로([공지](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)) 새로 도입하지 않는 것이 좋습니다.',
         callouts: [
           {
             type: '📋 확인된 데이터',
@@ -3538,19 +3486,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: '🥇 로컬 우선 1순위: Cline',
-            text: '이유: 무료, Apache 2.0이며 Ollama와 LM Studio가 문서화되어 있습니다. VS Code 확장, JetBrains 플러그인, CLI, 데스크톱 앱을 제공합니다. 인라인 자동완성이 아니라 승인을 받아 파일을 편집하고 명령을 실행하는 에이전트입니다. 2026년 12월 16일 Replit에 합류해 신규 가입을 중단했으며 로컬 모델에는 계정이 필요 없습니다. PromptQuorum은 이 가이드의 모델로 Cline을 테스트하지 않았습니다.',
+            text: '이유: 무료, Apache 2.0이며 Ollama와 LM Studio가 문서화되어 있습니다. VS Code 확장, JetBrains 플러그인, CLI, 데스크톱 앱을 제공합니다. 인라인 자동완성이 아니라 승인을 받아 파일을 편집하고 명령을 실행하는 에이전트입니다. 2026년 12월 16일 Replit 합류를 발표하고 신규 가입을 중단했으며 로컬 모델에는 계정이 필요 없습니다. PromptQuorum은 이 가이드의 모델로 Cline을 테스트하지 않았습니다.',
           },
           {
             type: '💎 자동완성 내장 편집기: Grok Build(옛 Cursor)',
-            text: '이유: 월 $8부터 Tab 자동완성을 갖춘 완성된 AI 편집기를 씁니다. 클라우드 기반이라 요청이 업체 서버를 거치며 로컬 모델 설정은 문서화되어 있지 않습니다.',
+            text: '이유: 월 $8부터 Tab 자동완성을 갖춘 클라우드 AI 편집기를 씁니다. 클라우드 기반이라 요청이 업체 서버를 거치며 로컬 모델 설정은 문서화되어 있지 않습니다.',
           },
           {
             type: '🔒 프라이빗 설치: Tabnine',
-            text: '이유: 온프레미스나 VPC의 기업용 프라이빗 설치가 문서화되어 있고 모델은 허용적 라이선스 코드로 학습됩니다. 가격은 문의해야 합니다.',
+            text: '이유: 온프레미스나 VPC의 기업용 프라이빗 설치가 문서화되어 있고 모델은 허용적 라이선스 코드로 학습됩니다. 공개 가격은 없습니다.',
           },
           {
             type: '🔁 기존 Windsurf 사용자: Devin Desktop',
-            text: '이유: 무료 등급과 Pro 월 $20입니다. 업체는 호스팅 모델을 문서화하며 Ollama나 LM Studio 옵션은 없습니다.',
+            text: '이유: 무료 등급과 Pro 월 $20입니다. 업체는 Ollama나 LM Studio 옵션을 문서화하지 않습니다.',
           },
         ],
       },
@@ -3561,7 +3509,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '코드를 내 컴퓨터에 둘 수 있음',
           '로컬 모델은 요청당 비용 없음(하드웨어 제외)',
-          '모델을 내려받으면 오프라인 동작',
           '클라우드 모델까지의 왕복 없음',
           '로컬 추론에는 업체 사용 한도 없음',
         ],
@@ -3614,13 +3561,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '가격': '기업용; 2027-01-31 종료',
             '로컬 LLM': '⚠️ 관리자 설정 엔드포인트',
             IDE: 'VS Code, JetBrains, Visual Studio',
-            '오픈소스': '⚠️ 보관된 스냅샷만 공개',
+            '오픈소스': '⚠️ 명시 없음',
             '팀 기능': '✅ 있음',
-            '적합한 용도': '기존 고객만',
+            '적합한 용도': '신규 프로젝트에는 부적합',
           },
           {
             '도구': '[Tabnine](https://docs.tabnine.com)',
-            '가격': 'Enterprise, 문의',
+            '가격': 'Enterprise; 공개 가격 없음',
             '로컬 LLM': '✅ 프라이빗 설치',
             IDE: 'VS Code, JetBrains, Eclipse, Visual Studio',
             '오픈소스': '❌ 비공개',
@@ -3650,19 +3597,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       continueSection: {
         id: 'continue-dev',
         title: 'Continue.dev: 기존 설치를 위한 구식 선택지',
-        content: '**Continue.dev는 개발이 종료되었습니다. Cursor(현 Grok Build)가 2026년 6월 팀을 인수했고 최종 릴리스는 2026년 6월 19일의 v2.0.0이며 저장소는 읽기 전용입니다. Ollama에서 여전히 동작하지만 수정이나 보안 업데이트가 없습니다.**\n\nContinue는 로컬 모델을 우선한 오픈소스 코딩 에이전트입니다. 이미 사용 중이라면 Ollama나 LM Studio 엔드포인트로 계속 쓸 수 있습니다. 새 프로젝트에는 Cline 같은 다른 도구를 쓰십시오.\n\n### 사양\n- **가격:** 무료\n- **라이선스:** Apache 2.0\n- **인터페이스:** VS Code 확장, JetBrains 플러그인, CLI\n- **로컬 모델:** Ollama, LM Studio, llama.cpp, vLLM, OpenAI 호환 엔드포인트\n- **유지보수:** 없음. [저장소 README](https://github.com/continuedev/continue)에 읽기 전용으로 명시\n\n### 피해야 할 경우\n새 프로젝트를 시작하거나 보안 업데이트가 필요한 경우.',
+        content: '**Continue.dev는 개발이 종료되었습니다. 프로젝트는 Cursor(현 Grok Build)에 합류했다고 밝혔으며 저장소는 읽기 전용입니다. Ollama를 공급자로 나열하지만 더 이상 유지보수되지 않아 수정은 기대할 수 없습니다.**\n\nContinue는 문서에서 Ollama, LM Studio, llama.cpp를 모델 공급자로 나열하는 오픈소스 코딩 에이전트입니다. 새 프로젝트에는 Cline 같은 다른 도구를 쓰십시오.\n\n### 사양\n- **가격:** 무료\n- **라이선스:** Apache 2.0\n- **인터페이스:** VS Code 확장, JetBrains 플러그인, CLI\n- **로컬 모델:** Ollama, LM Studio, llama.cpp\n- **유지보수:** 없음. [저장소 README](https://github.com/continuedev/continue)에 읽기 전용으로 명시\n\n### 피해야 할 경우\n새 프로젝트를 시작하거나 보안 업데이트가 필요한 경우.',
         items: [
           '무료 오픈소스(Apache 2.0)',
-          'Ollama, LM Studio, llama.cpp, vLLM',
-          '로컬 모델로 오프라인 동작',
+          'Ollama, LM Studio, llama.cpp',
           '저장소는 읽기 전용',
-          'v2.0.0 이후 수정 없음',
+          '더 이상 유지보수되지 않음(저장소 읽기 전용)',
           '무료 대안: Cline',
         ],
       },
-      clineSection: { id: 'cline', title: 'Cline: 무료 로컬 우선 선택지', content: 'Cline은 VS Code, JetBrains IDE, 터미널, 데스크톱 앱에서 쓰는 오픈소스 코딩 에이전트입니다. 승인을 받아 파일을 만들고 편집하며 명령을 실행하고 도구를 사용합니다([README](https://github.com/cline/cline)). [로컬 모델 문서](https://docs.cline.bot/running-models-locally/overview)는 Ollama와 LM Studio를 다룹니다.\n\n**Cline은 2026년 12월 16일 Replit에 합류했습니다.** [발표](https://cline.bot/announcement)에 따르면 신규 가입은 중단되었고 기존 Cline 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며 소스 코드는 Apache 2.0으로 GitHub에 남습니다. 로컬 모델에는 계정이나 API 키가 필요 없습니다.\n\n### 사양\n- **가격:** 무료 오픈소스\n- **라이선스:** Apache 2.0 JetBrains 플러그인은 오픈소스가 아닙니다([README](https://github.com/cline/cline)).\n- **확인한 최신 VS Code 릴리스:** v4.1.30(2026년 12월 16일)\n- **인터페이스:** VS Code 확장, JetBrains 플러그인, CLI, 데스크톱 앱(macOS·Windows)\n- **로컬 모델:** Cline 문서 기준 Ollama와 LM Studio\n\n### 장점\n- 오픈소스이며 로컬 설정이 문서화됨\n- 파일 편집과 명령은 사람의 승인이 필요\n\n### 단점\n- 인라인 Tab 자동완성이 아닌 에이전트 방식\n- 로컬 모델은 에이전트 작업에 충분한 메모리와 컨텍스트가 필요\n- Replit 합류 이후의 개발 속도는 알 수 없음\n\n### 적합한 대상\n로컬 모델로 쓰는 무료 어시스턴트를 원하는 개발자.\n\n### 피해야 할 경우\n인라인 자동완성이 가장 중요한 경우.', items: [
+      clineSection: { id: 'cline', title: 'Cline: 무료 로컬 우선 선택지', content: 'Cline은 VS Code, JetBrains IDE, 터미널, 데스크톱 앱에서 쓰는 오픈소스 코딩 에이전트입니다. 승인을 받아 파일을 만들고 편집하며 명령을 실행하고 도구를 사용합니다([README](https://github.com/cline/cline)). [로컬 모델 문서](https://docs.cline.bot/running-models-locally/overview)는 Ollama와 LM Studio를 다룹니다.\n\n**Cline은 2026년 12월 16일 Replit 합류를 발표했습니다.** [발표](https://cline.bot/announcement)에 따르면 신규 가입은 중단되었고 기존 Cline 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며 소스 코드는 Apache 2.0으로 GitHub에 남습니다. 로컬 모델에는 계정이나 API 키가 필요 없습니다.\n\n### 사양\n- **가격:** 무료 오픈소스\n- **라이선스:** Apache 2.0 JetBrains 플러그인은 오픈소스가 아닙니다([README](https://github.com/cline/cline)).\n- **확인한 최신 VS Code 릴리스:** v4.1.30(2026년 12월 16일)\n- **인터페이스:** VS Code 확장, JetBrains 플러그인, CLI, 데스크톱 앱(macOS·Windows)\n- **로컬 모델:** Cline 문서 기준 Ollama와 LM Studio\n\n### 장점\n- 오픈소스이며 로컬 설정이 문서화됨\n- 파일 편집과 명령은 사람의 승인이 필요\n\n### 단점\n- 인라인 Tab 자동완성이 아닌 에이전트 방식\n- 로컬 모델은 에이전트 작업에 충분한 메모리와 컨텍스트가 필요\n- Replit 합류 이후의 개발 속도는 알 수 없음\n\n### 적합한 대상\n로컬 모델로 쓰는 무료 어시스턴트를 원하는 개발자.\n\n### 피해야 할 경우\n인라인 자동완성이 가장 중요한 경우.', items: [
         '무료, Apache 2.0',
-        'Replit 합류, 신규 가입 중단',
+        'Replit 합류 발표, 신규 가입 중단',
         'VS Code, JetBrains, CLI, 데스크톱',
         'Ollama와 LM Studio 문서화',
         '승인형 에이전트, 인라인 자동완성 아님',
@@ -3670,21 +3616,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       cursorSection: {
         id: 'cursor',
         title: 'Grok Build(옛 Cursor): 자동완성 내장 편집기',
-        content: 'Grok Build는 이전에 Cursor로 불린 AI 코드 편집기로, SpaceXSI가 [2026년 11월 30일 이름을 바꿨습니다](https://grok.com/news/cursor-is-now-grok-build). Tab 자동완성, 에이전트, 터미널 화면을 제공합니다.\n\n로컬 선택지가 아닙니다. [API 키 문서](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)에 따르면 자체 키(OpenAI, Anthropic, Google, Azure, AWS Bedrock)는 채팅 모델에만 쓰이고 Tab 자동완성은 내장 모델을 계속 사용하며 모든 요청이 Grok Build 서버를 거칩니다. Ollama나 LM Studio 엔드포인트를 지정하는 문서화된 설정은 찾지 못했습니다.\n\n### 사양\n- **가격:** Free(제한), Plus $8, Premium $30, Super $100, Ultra $200(월, [요금](https://grok.com/pricing))\n- **모델:** Plus는 Grok Build 자체 모델만 포함. 타사 모델과 자체 API 키는 Premium 이상이며 별도 과금([요금제](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **로컬 모델:** 문서 없음\n- **오픈소스:** 아니오\n\n### 장점\n- Tab 자동완성이 내장된 완성형 편집기\n- 설정이 거의 필요 없음\n\n### 단점\n- 클라우드 기반이라 완전 로컬 구성 불가\n- 소스 비공개\n\n### 적합한 대상\n완성된 클라우드 편집기를 원하고 업체 서버에서의 코드 처리를 받아들이는 개발자.\n\n### 피해야 할 경우\n코드가 내 컴퓨터에 남아야 하거나 오픈소스를 원하는 경우.',
+        content: 'Grok Build는 이전에 Cursor로 불린 AI 코드 편집기로, SpaceXSI가 [2026년 11월 30일 이름을 바꿨습니다](https://grok.com/news/cursor-is-now-grok-build). Tab 자동완성, 에이전트, 터미널 화면을 제공합니다.\n\n로컬 선택지가 아닙니다. [API 키 문서](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)에 따르면 자체 키(OpenAI, Anthropic, Google, Azure, AWS Bedrock)는 채팅 모델에만 쓰이고 Tab 자동완성은 내장 모델을 계속 사용하며 모든 요청이 Grok Build 서버를 거칩니다. Ollama나 LM Studio 엔드포인트를 지정하는 문서화된 설정은 찾지 못했습니다.\n\n### 사양\n- **가격:** Free(제한), Plus $8, Premium $30, Super $100, Ultra $200(월, [요금](https://grok.com/pricing))\n- **모델:** Plus는 Grok Build 자체 모델만 포함하며 자체 API 키는 제외. 타사 모델과 자체 API 키는 Premium 이상이며 별도 과금([요금제](https://docs.grok.com/build/agents-window/models-and-pricing))\n- **로컬 모델:** 문서 없음\n\n### 장점\n- Tab 자동완성이 내장된 완성형 편집기\n- 설정이 거의 필요 없음\n\n### 단점\n- 클라우드 기반이라 완전 로컬 구성 불가\n\n### 적합한 대상\n완성된 클라우드 편집기를 원하고 업체 서버에서의 코드 처리를 받아들이는 개발자.\n\n### 피해야 할 경우\n코드가 내 컴퓨터에 남아야 하거나 오픈소스를 원하는 경우.',
         items: [
           '옛 Cursor, 2026년 11월 30일 개명',
           '월 $8부터(제한된 무료 등급)',
           'Tab 자동완성 내장',
-          '자체 API 키: Premium 이상, 채팅 전용',
+          '자체 API 키: Plus 불가, 채팅 전용',
           '로컬 설정 문서 없음',
-          '소스 비공개',
           '요청이 업체 서버를 거침',
         ],
       },
       codySection: {
         id: 'cody',
         title: 'Sourcegraph Cody: 2027년 서비스 종료',
-        content: '**Sourcegraph Cody는 2027년 1월 31일에 서비스가 종료됩니다**([2026년 11월 9일 Sourcegraph 공지](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)). 새 도구로 구매하거나 설정하지 마십시오. Cody Free와 Cody Pro는 2025년 7월 23일에 이미 종료되었으며, 종료일까지 Cody는 Sourcegraph Enterprise의 일부로 판매되었습니다.\n\nCody는 Sourcegraph 검색으로 코드베이스 전체 컨텍스트를 사용해 대규모 리팩터링과 다중 파일 변경에 도움이 됩니다. 관리자는 자체 키나 OpenAI 호환 엔드포인트로 [모델을 구성](https://sourcegraph.com/docs/cody/enterprise/model-configuration)할 수 있습니다. 이전의 [Ollama 설정](https://sourcegraph.com/docs/cody/capabilities/ollama)은 실험적이었고 종료된 Free·Pro 요금제에 묶여 있었습니다.\n\n### 사양\n- **상태:** 2027년 1월 31일 서비스 종료\n- **IDE:** VS Code, JetBrains, Visual Studio\n- **모델:** Claude, Gemini 등 업체 모델 또는 관리자가 구성한 공급자([목록](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n- **배포:** 싱글 테넌트 클라우드 또는 자체 호스팅\n\n### 장점\n- 코드베이스 전체 컨텍스트\n- 기업용 관리·보안 기능\n\n### 단점\n- 개인 요금제 없음\n- 로컬 모델은 관리자 설정으로만 가능\n\n### 적합한 대상\n종료일 전에 이전을 계획하는 기존 고객.\n\n### 피해야 하는 경우\n새 도구를 고르는 경우.',
+        content: '**Sourcegraph Cody는 2027년 1월 31일에 서비스가 종료됩니다**([2026년 11월 9일 Sourcegraph 공지](https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence)). 새 도구로 구매하거나 설정하지 마십시오. Cody Free와 Cody Pro는 2025년 7월 23일에 이미 종료되었으며, 종료일까지 Cody는 Sourcegraph Enterprise의 일부로 판매되었습니다.\n\nCody는 Sourcegraph 검색으로 코드베이스 전체 컨텍스트를 사용해 대규모 리팩터링과 다중 파일 변경에 도움이 됩니다. 관리자는 자체 키나 OpenAI 호환 엔드포인트로 [모델을 구성](https://sourcegraph.com/docs/cody/enterprise/model-configuration)할 수 있습니다. 이전의 [Ollama 설정](https://sourcegraph.com/docs/cody/capabilities/ollama)은 실험적이었고 종료된 Free·Pro 요금제에 묶여 있었습니다.\n\n### 사양\n- **상태:** 2027년 1월 31일 서비스 종료\n- **IDE:** VS Code, JetBrains, Visual Studio\n- **모델:** Claude, Gemini 등 업체 모델 또는 관리자가 구성한 공급자([목록](https://sourcegraph.com/docs/cody/capabilities/supported-models))\n\n### 장점\n- 코드베이스 전체 컨텍스트\n- 기업용 관리·보안 기능\n\n### 단점\n- 개인 요금제 없음\n- 로컬 모델은 관리자 설정으로만 가능\n\n### 적합한 대상\n종료일 전에 이전을 계획하는 기존 고객.\n\n### 피해야 하는 경우\n새 도구를 고르는 경우.',
         items: [
           '2027년 1월 31일 서비스 종료',
           '신규 도입 대상 아님',
@@ -3698,36 +3643,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tabnineSection: {
         id: 'tabnine',
         title: 'Tabnine: 기업용 프라이빗 설치',
-        content: 'Tricentis는 [2026년 7월 30일 Tabnine 인수를 발표](https://www.tricentis.com/news/tricentis-acquires-tabnine)했습니다. Tabnine [문서](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans)에는 Enterprise(SaaS)와 Enterprise(프라이빗 설치) 두 요금제가 있습니다. 현재 공개 가격은 확인하지 못했으며 무료 Basic 요금제는 2025년 4월 종료되었습니다.\n\nTabnine은 코드 자동완성, 채팅, 에이전트를 제공합니다. 문서에 따르면 모델은 허용적 라이선스의 오픈소스 코드로만 학습되며 프라이빗 설치는 온프레미스나 VPC에서 동작합니다.\n\n### 사양\n- **가격:** Enterprise, 문의\n- **IDE:** VS Code, JetBrains, Eclipse, Visual Studio\n- **로컬 모델:** 프라이빗 모델 엔드포인트를 쓰는 프라이빗 설치\n- **컴플라이언스:** 문서에 SOC 2와 GDPR 명시\n- **오픈소스:** 아니오\n\n### 장점\n- 프라이빗 설치는 코드를 자체 인프라에 유지\n- 자동완성, 채팅, 에이전트\n\n### 단점\n- 개인·무료 요금제 문서 없음\n- 프라이빗 설치에는 자체 인프라 필요\n\n### 적합한 대상\n프라이빗 설치가 필요한 규제 산업 조직.\n\n### 피해야 할 경우\n무료 로컬 구성을 찾는 개인 개발자.',
+        content: 'Tricentis는 [2026년 7월 30일 Tabnine 인수를 발표](https://www.tricentis.com/news/tricentis-acquires-tabnine)했습니다. Tabnine [문서](https://docs.tabnine.com/main/welcome/readme/tabnine-subscription-plans)에는 Enterprise(SaaS)와 Enterprise(프라이빗 설치) 두 요금제가 있습니다. 현재 공개 가격은 확인하지 못했습니다.\n\n문서에 따르면 프라이빗 설치는 온프레미스나 VPC에서 동작합니다.\n\n### 사양\n- **가격:** 공개 가격 없음\n- **IDE:** VS Code, JetBrains, Eclipse, Visual Studio\n- **로컬 모델:** 프라이빗 설치(온프레미스 또는 VPC)\n\n### 장점\n- 프라이빗 설치는 코드를 자체 인프라에 유지\n\n### 단점\n- 개인·무료 요금제 문서 없음\n- 프라이빗 설치에는 자체 인프라 필요\n\n### 적합한 대상\n프라이빗 설치가 필요한 규제 산업 조직.\n\n### 피해야 할 경우\n무료 로컬 구성을 찾는 개인 개발자.',
         items: [
           'Enterprise 요금제만',
           'SaaS 또는 프라이빗 설치',
           '2026년부터 Tricentis 소유',
-          '자동완성, 채팅, 에이전트',
           '허용적 라이선스 코드로 학습',
-          '업체 문서에 SOC 2 명시',
-          '무료 요금제 없음',
+          '무료 요금제 문서 없음',
         ],
       },
       windsurfSection: {
         id: 'windsurf',
         title: 'Devin Desktop(옛 Windsurf)',
-        content: '**Windsurf는 이제 [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)입니다(2026년 6월 2일 개명).** [제품 페이지](https://devin.ai/desktop)에는 Free $0, Pro $20, Max $200, Teams $80(월)이 나와 있습니다. Windsurf의 옛 이름 Codeium도 같은 제품군입니다.\n\n업체의 제품·모델 페이지는 호스팅 모델을 문서화하며 Ollama나 LM Studio 옵션은 찾지 못해 로컬 도구로 분류하지 않습니다.\n\n### 사양\n- **가격:** 무료 또는 Pro 월 $20\n- **로컬 모델:** 문서 없음\n- **오픈소스:** 아니오\n\n### 적합한 대상\n호스팅 에이전트 IDE를 원하는 기존 Windsurf·Codeium 사용자.\n\n### 피해야 할 경우\n로컬 모델이 필요한 경우(Cline 참조).',
+        content: '**Windsurf는 이제 [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop)입니다(2026년 6월 2일 개명).** [제품 페이지](https://devin.ai/desktop)에는 Free $0, Pro $20, Max $200, Teams $80(월)이 나와 있습니다.\n\n업체의 제품·모델 페이지에서 Ollama나 LM Studio 옵션은 찾지 못해 로컬 도구로 분류하지 않습니다.\n\n### 사양\n- **가격:** 무료 또는 Pro 월 $20\n- **로컬 모델:** 문서 없음\n\n### 적합한 대상\n호스팅 에이전트 IDE를 원하는 기존 Windsurf 사용자.\n\n### 피해야 할 경우\n로컬 모델이 필요한 경우(Cline 참조).',
         items: [
           '무료 등급과 Pro 월 $20',
-          '옛 Windsurf, 그 전에는 Codeium',
+          '옛 Windsurf',
           '로컬 설정 문서 없음',
-          '소스 비공개',
           'PromptQuorum 미테스트',
         ],
       },
       localLlmIntegration: {
         id: 'local-llm-integration',
         title: '로컬 LLM 통합 깊이',
-        content: '“로컬 LLM 지원”은 다 같지 않습니다. 업체가 문서화한 내용입니다.\n\n**Cline: 로컬 설정 문서화.** Ollama와 LM Studio가 공급자이며 Compact Prompt를 켜고 작업을 좁게 유지하라고 권장합니다([문서](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: 로컬 우선 설계이나 동결.** 로컬 지원은 최종 릴리스에 머뭅니다.\n\n**Grok Build(옛 Cursor): 문서 없음.** 자체 키는 호스팅 공급자용이며 채팅 모델에만 해당합니다.\n\n**Sourcegraph Cody: 관리자 설정.** Enterprise 관리자는 OpenAI 호환 엔드포인트를 지정할 수 있습니다.\n\n**Tabnine: 프라이빗 설치.** Enterprise 고객은 프라이빗 모델 엔드포인트를 쓸 수 있습니다.\n\n**Devin Desktop: 문서 없음.**\n\n**GitHub Copilot: VS Code의 채팅 모델.** VS Code는 Ollama 같은 공급자의 모델을 추가할 수 있습니다([문서](https://code.visualstudio.com/docs/agent-customization/language-models)). 로컬 모델의 인라인 자동완성은 문서화되어 있지 않습니다.',
+        content: '“로컬 LLM 지원”은 다 같지 않습니다. 업체가 문서화한 내용입니다.\n\n**Cline: 로컬 설정 문서화.** Ollama와 LM Studio가 공급자이며 Compact Prompt를 켜고 작업을 좁게 유지하라고 권장합니다([문서](https://docs.cline.bot/running-models-locally/overview)).\n\n**Continue.dev: 동결.** 문서는 Ollama, LM Studio, llama.cpp를 공급자로 나열하며 개발은 중단되었습니다.\n\n**Grok Build(옛 Cursor): 문서 없음.** 자체 키는 호스팅 공급자용이며 채팅 모델에만 해당합니다.\n\n**Sourcegraph Cody: 관리자 설정.** Enterprise 관리자는 OpenAI 호환 엔드포인트를 지정할 수 있습니다.\n\n**Tabnine: 프라이빗 설치.** 프라이빗 설치는 자체 인프라에서 동작합니다.\n\n**Devin Desktop: 문서 없음.**\n\n**GitHub Copilot: VS Code의 채팅 모델.** VS Code는 Ollama 같은 공급자의 모델을 추가할 수 있습니다([문서](https://code.visualstudio.com/docs/agent-customization/language-models)). 로컬 모델의 인라인 자동완성은 문서화되어 있지 않습니다.',
         items: [
           'Cline: Ollama와 LM Studio 문서화',
-          'Continue.dev: 로컬 우선이나 동결',
+          'Continue.dev: 동결, 저장소 읽기 전용',
           'Grok Build: 로컬 설정 문서 없음',
           'Cody: 관리자 구성 엔드포인트 (2027년 1월 31일 종료)',
           'Tabnine: 프라이빗 설치',
@@ -3748,7 +3690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**7. 코드베이스 전체 리팩터링 → Cline.** [README](https://github.com/cline/cline)는 여러 파일에 걸친 조율된 변경을 설명합니다.',
           '**8. 한 팀이 VS Code와 JetBrains 사용 → Cline(무료) 또는 Tabnine(Enterprise).**',
           '**9. 결제 전에 써보기 → Cline(무료) 또는 Devin Desktop(무료 등급).**',
-          '**10. Windsurf나 Codeium 사용자 → Devin Desktop(옛 Windsurf).** 호스팅 모델이며 로컬 구성이 아닙니다.',
+          '**10. Windsurf 사용자 → Devin Desktop(옛 Windsurf).** 호스팅 모델이며 로컬 구성이 아닙니다.',
         ],
       },
       quickStartSection: {
@@ -3757,12 +3699,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '[Cline 문서](https://docs.cline.bot/running-models-locally/overview)에 따라 VS Code의 Cline을 로컬 모델에 연결합니다. 문서는 RAM 16~32 GB에는 소형 또는 양자화 모델, 32~64 GB에는 중형 코딩 모델을 권장합니다. Settings → Local Models에서 Cline이 하드웨어에 맞는 모델을 추천하고 내려받을 수도 있습니다.',
         items: [
           '**1단계: Ollama 설치.** ollama.com에서 macOS, Windows(네이티브 앱), Linux용을 내려받아 설치합니다.',
-          '**2단계: Ollama 확인.** 터미널에서 `ollama --version`을 실행합니다.',
+          '**2단계: Ollama 확인.** 터미널에서 `ollama ls`을 실행합니다.',
           '**3단계: 코딩 모델 내려받기.** `ollama pull qwen2.5-coder:14b`를 실행합니다(약 9 GB). 메모리가 적으면 더 작은 태그를 고릅니다.',
           '**4단계: 모델 시험.** `ollama run qwen2.5-coder:14b "Write a Python hello world"`를 실행합니다.',
           '**5단계: 서버 확인.** `curl http://localhost:11434/api/tags`를 실행해 모델이 목록에 있는지 확인합니다.',
           '**6단계: VS Code에 Cline 설치.** Cmd+Shift+X 또는 Ctrl+Shift+X를 누르고 "Cline"을 입력한 뒤 Install을 클릭합니다.',
-          '**7단계: Cline 열기.** 사이드바의 Cline 아이콘을 눌러 설정을 엽니다.',
+          '**7단계: Cline 열기.** 설정을 엽니다.',
           '**8단계: 공급자 선택.** Ollama를 고르고 기본 URL `http://localhost:11434`를 유지한 채 모델을 선택합니다.',
           '**9단계: Compact Prompt 켜기.** Cline Settings → Features에서 "Use Compact Prompt"를 켭니다.',
           '**10단계: 작은 작업 실행.** 예: "write a function that reverses a string". 변경 내용을 검토·승인하고 컨텍스트가 커지면 새 작업을 시작합니다.',
@@ -3774,10 +3716,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '규제 업무에서는 각 도구가 서버로 무엇을 보내는지 아는 것이 중요합니다. 로컬 또는 자체 호스팅 구성은 외부로 나가는 정보를 줄이지만 그 자체로 GDPR이나 HIPAA 준수를 보장하지 않습니다.',
         items: [
           '**로컬 모델을 쓰는 Cline.** 추론은 내 컴퓨터에 남습니다. PromptQuorum은 Cline의 네트워크 동작을 감사하지 않았으므로 텔레메트리 설정을 확인하십시오.',
-          '**Continue.dev.** 로컬 추론은 내 컴퓨터에 남지만 읽기 전용 프로젝트라 보안 업데이트가 없습니다.',
+          '**Continue.dev.** 로컬 추론은 내 컴퓨터에 남지만 프로젝트가 더 이상 유지보수되지 않습니다.',
           '**Grok Build(옛 Cursor).** 자체 API 키를 써도 요청이 업체 서버를 거칩니다. 개인정보 설정을 확인하십시오.',
-          '**Sourcegraph Cody.** 코드 컨텍스트는 자체 Sourcegraph 인스턴스와 구성한 모델 공급자에게 전달됩니다. 싱글 테넌트와 자체 호스팅이 있습니다.',
-          '**Tabnine.** SaaS 요금제는 Tabnine 클라우드에서 처리하고 프라이빗 설치는 자체 인프라에서 동작합니다.',
+          '**Sourcegraph Cody.** 코드 컨텍스트는 자체 Sourcegraph 인스턴스와 구성한 모델 공급자에게 전달됩니다.',
+          '**Tabnine.** Tabnine은 SaaS 요금제와 프라이빗 설치를 문서화합니다. 각각에서 코드가 어디서 처리되는지 업체에 확인하십시오.',
           '**GitHub Copilot과 Devin Desktop.** 호스팅 모델은 업체 서버에서 코드를 처리합니다. Copilot Chat에 추가한 로컬 모델은 내 컴퓨터에서 실행됩니다.',
         ],
       },
@@ -3813,7 +3755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Continue.dev를 대신할 무료 도구가 있습니까?',
-            a: '가장 가까운 무료 오픈소스 대안은 Cline입니다. Apache 2.0이며 최신 VS Code 릴리스는 v4.1.30(2026년 12월 16일)이고 Ollama와 LM Studio가 문서화되어 있습니다. 같은 날 Replit에 합류했으므로 이후 릴리스를 지켜보십시오.',
+            a: '가장 가까운 무료 오픈소스 대안은 Cline입니다. Apache 2.0이며 최신 VS Code 릴리스는 v4.1.30(2026년 12월 16일)이고 Ollama와 LM Studio가 문서화되어 있습니다. 같은 날 Replit 합류를 발표했으므로 이후 릴리스를 지켜보십시오.',
           },
           {
             q: '로컬 LLM 지원이 가장 좋은 어시스턴트는 무엇입니까?',
@@ -3821,7 +3763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Continue.dev는 여전히 무료이며 유지보수됩니까?',
-            a: '무료 오픈소스이며 Ollama에서 동작하지만 [저장소](https://github.com/continuedev/continue)는 읽기 전용입니다. 최종 릴리스는 2026년 6월 19일의 v2.0.0입니다.',
+            a: '무료 오픈소스이며 문서가 Ollama를 공급자로 나열하지만 [저장소](https://github.com/continuedev/continue)는 읽기 전용입니다.',
           },
           {
             q: 'Cursor를 Ollama나 LM Studio와 함께 쓸 수 있습니까?',
@@ -3837,7 +3779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Grok Build(옛 Cursor)와 Cline의 차이는 무엇입니까?',
-            a: 'Grok Build는 Tab 자동완성을 갖춘 비공개 클라우드 편집기로 월 $8부터입니다. Cline은 Ollama나 LM Studio를 지정할 수 있는 무료 오픈소스 에이전트입니다.',
+            a: 'Grok Build는 Tab 자동완성을 갖춘 클라우드 편집기로 월 $8부터입니다. Cline은 Ollama나 LM Studio를 지정할 수 있는 무료 오픈소스 에이전트입니다.',
           },
           {
             q: 'Tabnine 자체 호스팅은 기업 비용만큼 가치가 있습니까?',
@@ -3849,7 +3791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 AI 자동완성에 VRAM이 얼마나 필요합니까?',
-            a: '참고로 7B는 8 GB, 14B는 12 GB, 약 30B는 24 GB입니다. CPU도 동작하지만 훨씬 느립니다.',
+            a: '참고로 Ollama 라이브러리는 Qwen2.5-Coder 7B를 4.7 GB, 14B를 9 GB, Qwen3-Coder 30B를 19 GB로 표시합니다. 컨텍스트 창을 위한 여유도 남겨 두십시오. CPU도 동작하지만 훨씬 느립니다.',
           },
           {
             q: 'Continue.dev는 JetBrains IDE에서 동작합니까?',
@@ -3857,7 +3799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Devin Desktop(옛 Windsurf)과 Grok Build(옛 Cursor)는 어떻게 다릅니까?',
-            a: '둘 다 무료 등급이 있는 비공개 편집기입니다. Devin Desktop Pro는 월 $20, Grok Build는 월 $8부터입니다. 둘 다 로컬 설정은 문서화하지 않습니다.',
+            a: '둘 다 무료 등급이 있습니다. Devin Desktop Pro는 월 $20, Grok Build는 월 $8부터입니다. 둘 다 로컬 설정은 문서화하지 않습니다.',
           },
           {
             q: '로컬 코드 자동완성은 실시간에 충분히 빠릅니까?',
@@ -3865,7 +3807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '회사에서 Cursor(현 Grok Build)나 Cody의 개인정보 보호를 감사할 수 있습니까?',
-            a: '두 업체 모두 보안 문서를 공개하며 Sourcegraph Enterprise에는 관리·보안 기능이 있습니다. 각 업체에 최신 감사 보고서를 요청하십시오. Cody는 2027년 1월 31일에 서비스가 종료됩니다.',
+            a: 'Sourcegraph Enterprise는 관리·보안 기능을 제공한다고 밝힙니다. 각 업체에 최신 감사 보고서를 요청하십시오. Cody는 2027년 1월 31일에 서비스가 종료됩니다.',
           },
           {
             q: '2026년 로컬에서 실행하기 가장 좋은 코딩 모델은 무엇입니까?',
@@ -3877,7 +3819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '완전 오프라인으로 동작하는 AI 코딩 도구가 있습니까?',
-            a: '로컬 Ollama 모델을 쓰는 Cline은 모델을 내려받으면 오프라인으로 동작하며 유지보수가 중단된 Continue.dev도 같습니다. 클라우드 편집기는 연결이 필요합니다.',
+            a: '[문서](https://lmstudio.ai/docs/app/offline)에 따르면 LM Studio는 인터넷 연결 없이 실행할 수 있습니다. PromptQuorum은 완전 오프라인 코딩 환경을 테스트하지 않았습니다. 클라우드 편집기는 연결이 필요합니다.',
           },
           {
             q: 'GitHub Copilot에서 로컬 대안으로 어떻게 전환합니까?',

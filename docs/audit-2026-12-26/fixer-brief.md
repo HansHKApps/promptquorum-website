@@ -21,7 +21,7 @@ Checklist, answer one line per item in your final report (done + evidence, or no
 10. If dateModified moved: npm run check:claims is required by the build gate. Run `npm run check:claims -- init <file>`; if it cannot be
     completed honestly (every line re-checked with a source), do NOT move dateModified and say so.
 11. Run `npm run seo:log` only if its help shows it is needed for this change; report the command used.
-12. Held-out pages (docs/audit-2026-12-26/status.md lists them): touch only the HIGH findings named for them.
+12. Held-out pages and frozen control pages in docs/tests/protected-pages.json (pairs[].hold in src/data/seo-holdout.json, including their pictures and decks): do not touch at all, HIGH findings included. Record them as "SKIPPED: held page".
 13. Type-check the files you changed (npx tsc --noEmit -p . 2>&1 | grep <file>) and report.
 14. Commit only the files you changed: git commit --only <paths>, message "fix(audit): <page(s)> (F-numbers)".
 15. Append one line per F-number to docs/audit-2026-12-26/status.md: "F0000 FIXED" or "F0000 SKIPPED: reason", and commit that too.
@@ -29,3 +29,7 @@ Checklist, answer one line per item in your final report (done + evidence, or no
     'we tested / measured' statement is SKIPPED (reason: owner rule), unless the page itself shows it cannot be a PromptQuorum test
     (e.g. it cites another source's numbers); in that case report it for the owner instead of changing it.
 Final report: at most 40 lines: per F-number verdict, files changed, what you could not verify.
+
+Commit messages: no AI attribution lines (CLAUDE.md "Do NOT").
+17. Risk gate on every file you change, in your FIRST round: fix all CRITICAL and HIGH items in it, also older sentences no finding names (same wording in all 9 languages). A packet cannot merge while a changed file is BLOCK or REVIEW.
+18. Parse-check every changed .ts file before committing (TypeScript parser or esbuild). Temporary helper scripts go in your own subfolder of the scratchpad; it is shared with other helpers.

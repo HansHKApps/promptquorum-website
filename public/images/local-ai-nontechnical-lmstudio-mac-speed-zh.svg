@@ -26,8 +26,8 @@
   <text x="520" y="139" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#1C1B1F">日常聊天，经济</text>
   <line x1="18" y1="151" x2="782" y2="151" stroke="#F7F2FA" stroke-width="1"/>
   <!-- Row 3 -->
-  <text x="52" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" fill="#1C1B1F">Gemma 3 4B</text>
-  <text x="240" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#1C1B1F">~2.5–3 GB</text>
+  <text x="52" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" fill="#1C1B1F">Gemma 4 E2B</text>
+  <text x="240" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#1C1B1F">~4.4 GB</text>
   <text x="315" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#1C1B1F">8 GB</text>
   <text x="480" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#1C1B1F"></text>
   <text x="520" y="173" font-family="system-ui,-apple-system,sans-serif" font-size="12" fill="#1C1B1F">写作、摘要</text>

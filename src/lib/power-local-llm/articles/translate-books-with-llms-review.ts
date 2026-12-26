@@ -1,6 +1,7 @@
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
+import { starsFor } from '@/lib/power-local-llm/app-facts'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
@@ -24,7 +25,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local LLM book translator',
       'translate books with Ollama',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs (TBL) is a free, open-source application that translates full-length books, subtitles, and documents — EPUB, DOCX, TXT, and SRT — using either a locally hosted model through [Ollama](https://ollama.com) or a cloud LLM provider such as OpenAI, Gemini, Mistral, DeepSeek, Poe, or OpenRouter.** It ships as a packaged desktop app for Windows and macOS (Intel and Apple Silicon), a self-hosted web interface, and a command-line tool, with no file-size limit thanks to an intelligent chunking system that preserves formatting and can resume an interrupted translation from a checkpoint. It is licensed under the AGPL-3.0, a copyleft license, and has over 2,400 GitHub stars as of this review.',
+    leadAnswerBlock: `**TranslateBooksWithLLMs (TBL) is a free, open-source application that translates full-length books, subtitles, and documents — EPUB, DOCX, TXT, and SRT — using either a locally hosted model through [Ollama](https://ollama.com) or a cloud LLM provider such as OpenAI, Gemini, Mistral, DeepSeek, Poe, or OpenRouter.** It ships as a packaged desktop app for Windows and macOS (Intel and Apple Silicon), a self-hosted web interface, and a command-line tool, with no file-size limit thanks to an intelligent chunking system that preserves formatting and can resume an interrupted translation from a checkpoint. It is licensed under the AGPL-3.0, a copyleft license, and has over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars as of this review.`,
     quickAnswerTop: {
       en: {
         question: 'What is TranslateBooksWithLLMs and how much does it cost?',
@@ -34,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Built by a developer using the GitHub handle hydropix; no company or funding round found for this review',
           'Translates EPUB, DOCX, TXT, and SRT files with no file-size limit, via chunked, resumable processing that preserves formatting and subtitle timecodes',
           'Works with a local Ollama model for free, or with cloud providers (OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM) and any OpenAI-compatible local server (llama.cpp, LM Studio, vLLM, LocalAI)',
-          'Over 2,400 GitHub stars and 319 forks as of this review; the repository was created May 22, 2025',
+          `Over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars and 380 forks as of this review; the repository was created May 22, 2025`,
           'Includes optional glossary extraction, reusable writing-style presets, and text-to-speech output via Edge-TTS',
         ],
         updatedDate: '2026-09',
@@ -70,7 +71,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Supports EPUB, DOCX, TXT, and SRT formats, with no file-size limit via intelligent, token-based chunking that preserves formatting and subtitle timecodes',
           'Works with a local Ollama model for free, or cloud providers — OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM — plus any OpenAI-compatible local server such as llama.cpp, LM Studio, or vLLM',
           'Ships a checkpoint/resume system, optional glossary and writing-style extraction for consistent terminology and tone across a whole book, and optional text-to-speech output via Edge-TTS',
-          'Over 2,400 GitHub stars and 319 forks as of this review; the repository was created May 22, 2025',
+          `Over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars and 380 forks as of this review; the repository was created May 22, 2025`,
         ],
         callouts: [
           { type: 'note', text: 'This review is based on TranslateBooksWithLLMs\'s own GitHub repository, README, and documentation, not on independent PromptQuorum translation-quality testing. The project links its own community-maintained translation-quality benchmarks on its GitHub wiki — treat those as self-published, first-party data rather than an independently audited benchmark.' },
@@ -85,7 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creator: a developer using the GitHub handle hydropix; no legal or company name is published in the repository as of this review',
           'License: AGPL-3.0, a copyleft open-source license, confirmed via the GitHub repository\'s license metadata',
           'Repository: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs), created May 22, 2025',
-          'Scale: over 2,400 GitHub stars, 319 forks, 11 contributors, and 25 open issues as of this review',
+          `Scale: over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars, 380 forks as of this review`,
           'Core engine: a Python translation pipeline that chunks input text, sends each chunk to whichever LLM provider you configure, and reassembles the output while preserving structure',
         ],
         note: 'Disambiguation: this review found at least one fork of this project republished under a different GitHub username with the same name and description (for example, a fork by the user "Paracehll"). This review treats [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs) as the original, canonical, and actively maintained repository — it has the earliest creation date, the largest star count, and the active release history described below.',
@@ -99,9 +100,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'v1.4.x series — May–August 2026', whyItMatters: 'A long run of minor releases (v1.4.1 through v1.4.11) through mid-2026, per the GitHub releases list, indicating steady incremental feature and fix delivery.' },
           { title: 'v1.5.0 — August 2, 2026', whyItMatters: 'A new minor version line begins, per the GitHub releases list; check the specific release notes on GitHub for what changed.' },
           { title: 'v1.5.6–v1.5.9 — August 9–24, 2026', whyItMatters: 'Continued patch-level iteration through August 2026, per the GitHub releases list.' },
-          { title: 'v1.5.10 — September 6, 2026: most recent tagged release as of this review', whyItMatters: 'The current release at the time of this review; the desktop app, checkpoint/resume system, glossary and style extraction, and multi-provider support described in this review are all present by this version.' },
+          { title: 'v1.5.10 — September 6, 2026', whyItMatters: 'The desktop app, checkpoint/resume system, glossary and style extraction, and multi-provider support described in this review are all present by this version.' },
+          { title: 'v1.7.0–v1.7.2 — November 25–27, 2026', whyItMatters: 'A further minor version line, per the GitHub releases list; check the release notes on GitHub for what changed.' },
+          { title: 'v1.8.0–v1.8.6 — December 20–23, 2026: latest releases at the last check', whyItMatters: 'Version 1.8.6 was the newest tagged release when the GitHub releases list was checked on December 26, 2026. PromptQuorum has not tested it.' },
         ],
-        note: 'This review does not summarize every one of the roughly 40 tagged releases individually — check the [official releases page](https://github.com/hydropix/TranslateBooksWithLLMs/releases) in the repository for line-by-line changes between versions.',
+        note: 'This review does not summarize every tagged release individually — check the [official releases page](https://github.com/hydropix/TranslateBooksWithLLMs/releases) in the repository for line-by-line changes between versions.',
       },
       features: {
         id: 'what-tbl-does',
@@ -128,11 +131,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Translate an EPUB novel fully offline with Ollama',
-            content: 'Install [Ollama](https://ollama.com) and pull a model (the documentation\'s own example uses `ollama pull qwen3:14b`), download and run the TranslateBooksWithLLMs desktop app, open `localhost:5000` in your browser, drop in an EPUB file, choose source and target language, and start the job. Since Ollama serializes requests, translation runs one chunk at a time — no book or document text is sent off your machine during translation, and there is no per-token cost.',
+            content: 'Install [Ollama](https://ollama.com) and pull a model (the documentation\'s own example uses `ollama pull qwen3:14b`), download and run the TranslateBooksWithLLMs desktop app, open `localhost:5000` in your browser, drop in an EPUB file, choose source and target language, and start the job. Because TBL sends Ollama the chunks one at a time, translation proceeds chunk by chunk — no book or document text is sent off your machine during translation, and there is no per-token cost.',
           },
           {
             title: 'Batch-translate subtitle files from the command line with a cloud provider',
-            content: 'From a source install, run `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Cloud providers support concurrent chunk translation via `--parallel`, so a subtitle file translates faster than the same job run against a local, single-request-at-a-time Ollama server.',
+            content: 'From a source install, run `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Cloud providers support concurrent chunk translation via `--parallel`, so a subtitle file translates faster than the same job run through local Ollama, where TBL sends the chunks one at a time.',
           },
           {
             title: 'Extract a writing-style preset from a favorite translation and reuse it',
@@ -212,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: 'Competitors and Alternatives',
-        content: '**Dedicated, document-length LLM book-translation tools are a narrow niche on PromptQuorum\'s current review catalog — TranslateBooksWithLLMs does not have a close, feature-matched rival among the site\'s existing FeatureAppPost reviews.** The closest available comparisons are other local-LLM-powered document and knowledge tools that share TranslateBooksWithLLMs\'s emphasis on processing whole documents locally, even though neither is a translation-specific tool.',
+        content: '**Dedicated, document-length LLM book-translation tools are a narrow niche on PromptQuorum\'s current review catalog — TranslateBooksWithLLMs does not have a close, feature-matched rival among the site\'s existing reviews.** The closest available comparisons are other local-LLM-powered document and knowledge tools that share TranslateBooksWithLLMs\'s emphasis on processing whole documents locally, even though neither is a translation-specific tool.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'Self-hostable bookmark-and-notes app with AI-based tagging, summarization, and search over saved documents', 'Link': '[Karakeep review](/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': 'Self-hostable, open-source personal AI "second brain" answering questions over your own documents', 'Link': '[Khoj review](/power-local-llm/khoj-ai-second-brain-review)' },
@@ -235,10 +238,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Mistake 3: Expecting the same speed from local and cloud translation',
-            content: 'Local translation through Ollama is serialized — one chunk at a time — regardless of the `PARALLEL_TRANSLATIONS` setting, since a single Ollama instance processes requests sequentially. Cloud providers support concurrent chunk translation via `--parallel`, subject to that provider\'s own rate limits.',
+            content: 'Local translation through Ollama is serialized — one chunk at a time — regardless of the `PARALLEL_TRANSLATIONS` setting, since TBL sends Ollama the chunks one at a time. Cloud providers support concurrent chunk translation via `--parallel`, subject to that provider\'s own rate limits.',
           },
           {
-            title: 'Mistake 4: Assuming little-coder-style small-model tuning applies here',
+            title: 'Mistake 4: Assuming the app is tuned for small local models',
             content: 'TranslateBooksWithLLMs is a general translation pipeline around whichever model you connect, not a tool specifically tuned or benchmarked for small local models — translation quality depends on the capabilities of the model you choose for a given language pair, which the project\'s own wiki benchmarks address per target language.',
           },
           {
@@ -261,7 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Which cloud providers does TranslateBooksWithLLMs support?', a: 'OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, and NVIDIA NIM, plus any OpenAI-compatible local server such as llama.cpp, LM Studio, or vLLM, per the project\'s own README.' },
           { q: 'What license does TranslateBooksWithLLMs use?', a: 'AGPL-3.0, a copyleft open-source license with a network-use clause. If you modify the code and run it as a hosted service for other users, you are generally required to release your modified source too — read the [license text](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE) directly if that applies to your planned use.' },
           { q: 'Who created TranslateBooksWithLLMs?', a: 'A developer using the GitHub handle hydropix, per the repository\'s ownership. This review found no published legal or company name, and no evidence of a funding round behind the project.' },
-          { q: "What is the latest version of TranslateBooksWithLLMs?", a: "The latest release of TranslateBooksWithLLMs on GitHub is 1.7.2, published on 27 November 2026, according to the [project Releases page](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: "What is the latest version of TranslateBooksWithLLMs?", a: "The latest release of TranslateBooksWithLLMs on GitHub is 1.8.6, published on 23 December 2026, according to the [project Releases page](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (checked 26 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       sources: {
@@ -309,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lokaler LLM-Buchübersetzer',
       'Bücher mit Ollama übersetzen',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs (TBL) ist eine kostenlose Open-Source-Anwendung, die ganze Bücher, Untertitel und Dokumente – EPUB, DOCX, TXT und SRT – mit einem lokal gehosteten Modell über [Ollama](https://ollama.com) oder einem Cloud-LLM-Anbieter wie OpenAI, Gemini, Mistral, DeepSeek, Poe oder OpenRouter übersetzt.** Sie ist als fertige Desktop-App für Windows und macOS (Intel und Apple Silicon), als selbst gehostete Web-Oberfläche und als Kommandozeilen-Tool verfügbar, ohne Dateigrößenbegrenzung dank eines intelligenten Chunking-Systems, das die Formatierung erhält und eine unterbrochene Übersetzung von einem Checkpoint aus fortsetzen kann. Sie steht unter der AGPL-3.0, einer Copyleft-Lizenz, und hat zum Zeitpunkt dieser Rezension über 2.400 GitHub-Sterne.',
+    leadAnswerBlock: `**TranslateBooksWithLLMs (TBL) ist eine kostenlose Open-Source-Anwendung, die ganze Bücher, Untertitel und Dokumente – EPUB, DOCX, TXT und SRT – mit einem lokal gehosteten Modell über [Ollama](https://ollama.com) oder einem Cloud-LLM-Anbieter wie OpenAI, Gemini, Mistral, DeepSeek, Poe oder OpenRouter übersetzt.** Sie ist als fertige Desktop-App für Windows und macOS (Intel und Apple Silicon), als selbst gehostete Web-Oberfläche und als Kommandozeilen-Tool verfügbar, ohne Dateigrößenbegrenzung dank eines intelligenten Chunking-Systems, das die Formatierung erhält und eine unterbrochene Übersetzung von einem Checkpoint aus fortsetzen kann. Sie steht unter der AGPL-3.0, einer Copyleft-Lizenz, und hat zum Zeitpunkt dieser Rezension über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne.`,
     quickAnswerTop: {
       de: {
         question: 'Was ist TranslateBooksWithLLMs und wie viel kostet es?',
@@ -319,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Entwickelt von jemandem mit dem GitHub-Handle hydropix; für diese Rezension wurde kein Unternehmen und keine Finanzierungsrunde hinter dem Projekt gefunden',
           'Übersetzt EPUB-, DOCX-, TXT- und SRT-Dateien ohne Dateigrößenbegrenzung, durch segmentierte, fortsetzbare Verarbeitung, die Formatierung und Untertitel-Timecodes erhält',
           'Funktioniert kostenlos mit einem lokalen Ollama-Modell oder mit Cloud-Anbietern (OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM) sowie jedem OpenAI-kompatiblen lokalen Server (llama.cpp, LM Studio, vLLM, LocalAI)',
-          'Zum Zeitpunkt dieser Rezension über 2.400 GitHub-Sterne und 319 Forks; das Repository wurde am 22. Mai 2025 angelegt',
+          `Zum Zeitpunkt dieser Rezension über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne und 380 Forks; das Repository wurde am 22. Mai 2025 angelegt`,
           'Enthält optionale Glossar-Extraktion, wiederverwendbare Schreibstil-Presets und eine Text-zu-Sprache-Ausgabe über Edge-TTS',
         ],
         updatedDate: '2026-09',
@@ -355,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unterstützt die Formate EPUB, DOCX, TXT und SRT, ohne Dateigrößenbegrenzung durch intelligentes, tokenbasiertes Chunking, das Formatierung und Untertitel-Timecodes erhält',
           'Funktioniert kostenlos mit einem lokalen Ollama-Modell oder mit Cloud-Anbietern – OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM – sowie jedem OpenAI-kompatiblen lokalen Server wie llama.cpp, LM Studio oder vLLM',
           'Bietet ein Checkpoint-/Fortsetzungssystem, optionale Glossar- und Schreibstil-Extraktion für konsistente Terminologie und Tonalität über ein ganzes Buch hinweg sowie optionale Text-zu-Sprache-Ausgabe über Edge-TTS',
-          'Zum Zeitpunkt dieser Rezension über 2.400 GitHub-Sterne und 319 Forks; das Repository wurde am 22. Mai 2025 angelegt',
+          `Zum Zeitpunkt dieser Rezension über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne und 380 Forks; das Repository wurde am 22. Mai 2025 angelegt`,
         ],
         callouts: [
           { type: 'note', text: 'Diese Rezension basiert auf dem eigenen GitHub-Repository, der README und der Dokumentation von TranslateBooksWithLLMs, nicht auf unabhängigen Übersetzungsqualitätstests von PromptQuorum. Das Projekt verlinkt eigene, community-gepflegte Übersetzungsqualitäts-Benchmarks auf seinem GitHub-Wiki – diese sind als selbst veröffentlichte Erstanbieter-Daten zu behandeln, nicht als unabhängig geprüfter Benchmark.' },
@@ -370,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ersteller: eine Person mit dem GitHub-Handle hydropix; im Repository ist zum Zeitpunkt dieser Rezension kein rechtlicher Name oder Firmenname veröffentlicht',
           'Lizenz: AGPL-3.0, eine Copyleft-Open-Source-Lizenz, bestätigt über die Lizenz-Metadaten des GitHub-Repositorys',
           'Repository: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs), angelegt am 22. Mai 2025',
-          'Umfang: über 2.400 GitHub-Sterne, 319 Forks, 11 Mitwirkende und 25 offene Issues zum Zeitpunkt dieser Rezension',
+          `Umfang: über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne, 380 Forks zum Zeitpunkt dieser Rezension`,
           'Kern-Engine: eine Python-Übersetzungspipeline, die Eingabetext in Abschnitte zerlegt, jeden Abschnitt an den konfigurierten LLM-Anbieter sendet und die Ausgabe unter Erhalt der Struktur wieder zusammensetzt',
         ],
         note: 'Klarstellung: Diese Rezension fand mindestens einen Fork dieses Projekts, der unter einem anderen GitHub-Benutzernamen mit demselben Namen und derselben Beschreibung neu veröffentlicht wurde (zum Beispiel ein Fork des Nutzers „Paracehll"). Diese Rezension behandelt [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs) als das Original-, kanonische und aktiv gepflegte Repository – es hat das früheste Erstellungsdatum, die meisten Sterne und die unten beschriebene aktive Release-Historie.',
@@ -384,9 +387,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'v1.4.x-Serie – Mai–August 2026', whyItMatters: 'Laut GitHub-Releases-Liste eine lange Reihe kleinerer Releases (v1.4.1 bis v1.4.11) bis Mitte 2026, die auf eine stetige, inkrementelle Feature- und Fehlerbehebungs-Lieferung hindeutet.' },
           { title: 'v1.5.0 – 2. August 2026', whyItMatters: 'Laut GitHub-Releases-Liste beginnt eine neue Nebenversionslinie; die konkreten Release-Notes auf GitHub geben Auskunft über die Änderungen.' },
           { title: 'v1.5.6–v1.5.9 – 9.–24. August 2026', whyItMatters: 'Laut GitHub-Releases-Liste fortgesetzte Patch-Iterationen im gesamten August 2026.' },
-          { title: 'v1.5.10 – 6. September 2026: aktuellster getaggter Release zum Zeitpunkt dieser Rezension', whyItMatters: 'Der aktuelle Release zum Zeitpunkt dieser Rezension; die Desktop-App, das Checkpoint-/Fortsetzungssystem, die Glossar- und Stil-Extraktion sowie die Multi-Provider-Unterstützung, die in dieser Rezension beschrieben werden, sind alle in dieser Version bereits vorhanden.' },
+          { title: 'v1.5.10 – 6. September 2026', whyItMatters: 'Die in dieser Rezension beschriebene Desktop-App, das Checkpoint-/Fortsetzungssystem, die Glossar- und Stil-Extraktion sowie die Multi-Provider-Unterstützung sind in dieser Version bereits vorhanden.' },
+          { title: 'v1.7.0–v1.7.2 – 25.–27. November 2026', whyItMatters: 'Laut GitHub-Releases-Liste eine weitere Nebenversionslinie; die Änderungen stehen in den Release-Notes auf GitHub.' },
+          { title: 'v1.8.0–v1.8.6 – 20.–23. Dezember 2026: neueste Releases bei der letzten Prüfung', whyItMatters: 'Version 1.8.6 war beim Abruf der GitHub-Releases-Liste am 26. Dezember 2026 der neueste getaggte Release. PromptQuorum hat ihn nicht getestet.' },
         ],
-        note: 'Diese Rezension fasst nicht jeden der rund 40 getaggten Releases einzeln zusammen – für zeilengenaue Änderungen zwischen Versionen die [offizielle Releases-Seite](https://github.com/hydropix/TranslateBooksWithLLMs/releases) im Repository prüfen.',
+        note: 'Diese Rezension fasst nicht jeden getaggten Release einzeln zusammen – für zeilengenaue Änderungen zwischen Versionen die [offizielle Releases-Seite](https://github.com/hydropix/TranslateBooksWithLLMs/releases) im Repository prüfen.',
       },
       features: {
         id: 'what-tbl-does',
@@ -413,11 +418,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Einen EPUB-Roman vollständig offline mit Ollama übersetzen',
-            content: '[Ollama](https://ollama.com) installieren und ein Modell laden (das Dokumentationsbeispiel nutzt `ollama pull qwen3:14b`), die TranslateBooksWithLLMs-Desktop-App herunterladen und starten, `localhost:5000` im Browser öffnen, eine EPUB-Datei hineinziehen, Quell- und Zielsprache wählen und den Auftrag starten. Da Ollama Anfragen serialisiert, läuft die Übersetzung Abschnitt für Abschnitt — während der Übersetzung wird kein Buch- oder Dokumenttext vom eigenen Rechner gesendet, und es entstehen keine Kosten pro Token.',
+            content: '[Ollama](https://ollama.com) installieren und ein Modell laden (das Dokumentationsbeispiel nutzt `ollama pull qwen3:14b`), die TranslateBooksWithLLMs-Desktop-App herunterladen und starten, `localhost:5000` im Browser öffnen, eine EPUB-Datei hineinziehen, Quell- und Zielsprache wählen und den Auftrag starten. Da TBL die Abschnitte einzeln nacheinander an Ollama sendet, läuft die Übersetzung Abschnitt für Abschnitt — während der Übersetzung wird kein Buch- oder Dokumenttext vom eigenen Rechner gesendet, und es entstehen keine Kosten pro Token.',
           },
           {
             title: 'Untertiteldateien per Kommandozeile mit einem Cloud-Anbieter im Batch übersetzen',
-            content: 'Aus einer Quellcode-Installation heraus `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4` ausführen. Cloud-Anbieter unterstützen über `--parallel` die gleichzeitige Übersetzung mehrerer Abschnitte, sodass eine Untertiteldatei schneller fertig wird als derselbe Auftrag gegen einen lokalen, jeweils nur eine Anfrage gleichzeitig verarbeitenden Ollama-Server.',
+            content: 'Aus einer Quellcode-Installation heraus `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4` ausführen. Cloud-Anbieter unterstützen über `--parallel` die gleichzeitige Übersetzung mehrerer Abschnitte, sodass eine Untertiteldatei schneller fertig wird als derselbe Auftrag über das lokale Ollama, wo TBL die Abschnitte einzeln nacheinander sendet.',
           },
           {
             title: 'Ein Schreibstil-Preset aus einer Lieblingsübersetzung extrahieren und wiederverwenden',
@@ -497,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: 'Konkurrenten und Alternativen',
-        content: '**Dedizierte LLM-Werkzeuge zur Übersetzung ganzer Bücher sind im aktuellen Testkatalog von PromptQuorum eine schmale Nische – TranslateBooksWithLLMs hat unter den bestehenden FeatureAppPost-Tests der Seite keinen unmittelbaren, funktionsgleichen Rivalen.** Die nächstliegenden verfügbaren Vergleiche sind andere lokal-LLM-gestützte Dokumenten- und Wissenswerkzeuge, die TranslateBooksWithLLMs\' Schwerpunkt auf lokaler Verarbeitung ganzer Dokumente teilen, auch wenn keines davon ein übersetzungsspezifisches Werkzeug ist.',
+        content: '**Dedizierte LLM-Werkzeuge zur Übersetzung ganzer Bücher sind im aktuellen Testkatalog von PromptQuorum eine schmale Nische – TranslateBooksWithLLMs hat unter den bestehenden Tests der Seite keinen unmittelbaren, funktionsgleichen Rivalen.** Die nächstliegenden verfügbaren Vergleiche sind andere lokal-LLM-gestützte Dokumenten- und Wissenswerkzeuge, die TranslateBooksWithLLMs\' Schwerpunkt auf lokaler Verarbeitung ganzer Dokumente teilen, auch wenn keines davon ein übersetzungsspezifisches Werkzeug ist.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'Selbst hostbare Lesezeichen- und Notiz-App mit KI-gestützter Verschlagwortung, Zusammenfassung und Suche über gespeicherte Dokumente', 'Link': '[Karakeep-Rezension](/de/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': 'Selbst hostbares, quelloffenes persönliches KI-„zweites Gehirn", das Fragen über die eigenen Dokumente beantwortet', 'Link': '[Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review)' },
@@ -520,10 +525,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Fehler 3: Dieselbe Geschwindigkeit von lokaler und Cloud-Übersetzung erwarten',
-            content: 'Die lokale Übersetzung über Ollama ist serialisiert – ein Abschnitt nach dem anderen –, unabhängig von der Einstellung `PARALLEL_TRANSLATIONS`, da eine einzelne Ollama-Instanz Anfragen sequenziell verarbeitet. Cloud-Anbieter unterstützen über `--parallel` die gleichzeitige Übersetzung mehrerer Abschnitte, abhängig von den Rate-Limits des jeweiligen Anbieters.',
+            content: 'Die lokale Übersetzung über Ollama ist serialisiert – ein Abschnitt nach dem anderen –, unabhängig von der Einstellung `PARALLEL_TRANSLATIONS`, da TBL die Abschnitte einzeln nacheinander an Ollama sendet. Cloud-Anbieter unterstützen über `--parallel` die gleichzeitige Übersetzung mehrerer Abschnitte, abhängig von den Rate-Limits des jeweiligen Anbieters.',
           },
           {
-            title: 'Fehler 4: Annehmen, dass Feinabstimmung für kleine Modelle wie bei little-coder-artigen Tools hier gilt',
+            title: 'Fehler 4: Annehmen, die App sei auf kleine lokale Modelle abgestimmt',
             content: 'TranslateBooksWithLLMs ist eine allgemeine Übersetzungspipeline rund um das jeweils angebundene Modell, kein Werkzeug, das speziell auf kleine lokale Modelle abgestimmt oder dafür benchmarkt ist – die Übersetzungsqualität hängt von den Fähigkeiten des für ein bestimmtes Sprachpaar gewählten Modells ab, was die eigenen Wiki-Benchmarks des Projekts je Zielsprache behandeln.',
           },
           {
@@ -546,7 +551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welche Cloud-Anbieter unterstützt TranslateBooksWithLLMs?', a: 'OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter und NVIDIA NIM sowie jeden OpenAI-kompatiblen lokalen Server wie llama.cpp, LM Studio oder vLLM, laut der eigenen README des Projekts.' },
           { q: 'Unter welcher Lizenz steht TranslateBooksWithLLMs?', a: 'AGPL-3.0, eine quelloffene Copyleft-Lizenz mit einer Network-Use-Klausel. Wer den Code verändert und als gehosteten Dienst für andere Nutzer betreibt, ist in der Regel verpflichtet, auch den veränderten Quellcode zu veröffentlichen – bei einer geplanten Nutzung, die dies betrifft, den [Lizenztext](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE) direkt lesen.' },
           { q: 'Wer hat TranslateBooksWithLLMs entwickelt?', a: 'Eine Person mit dem GitHub-Handle hydropix, laut der Eigentümerschaft des Repositorys. Diese Rezension fand keinen veröffentlichten rechtlichen Namen oder Firmennamen und keine Hinweise auf eine Finanzierungsrunde hinter dem Projekt.' },
-          { q: "Was ist die neueste Version von TranslateBooksWithLLMs?", a: "Die neueste Version von TranslateBooksWithLLMs auf GitHub ist 1.7.2, veröffentlicht am 27. November 2026, laut der [Releases-Seite des Projekts](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: "Was ist die neueste Version von TranslateBooksWithLLMs?", a: "Die neueste Version von TranslateBooksWithLLMs auf GitHub ist 1.8.6, veröffentlicht am 23. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (geprüft am 26. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       sources: {
@@ -594,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'traducteur de livres LLM local',
       'traduire des livres avec Ollama',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs (TBL) est une application open source gratuite qui traduit des livres entiers, des sous-titres et des documents — EPUB, DOCX, TXT et SRT — avec un modèle hébergé localement via [Ollama](https://ollama.com) ou un fournisseur de LLM cloud comme OpenAI, Gemini, Mistral, DeepSeek, Poe ou OpenRouter.** Elle est disponible sous forme d\'application de bureau packagée pour Windows et macOS (Intel et Apple Silicon), d\'interface web auto-hébergée, et d\'outil en ligne de commande, sans limite de taille de fichier grâce à un système de découpage intelligent qui préserve la mise en forme et peut reprendre une traduction interrompue à partir d\'un point de contrôle. Elle est distribuée sous licence AGPL-3.0, une licence copyleft, et compte plus de 2 400 étoiles GitHub au moment de cet avis.',
+    leadAnswerBlock: `**TranslateBooksWithLLMs (TBL) est une application open source gratuite qui traduit des livres entiers, des sous-titres et des documents — EPUB, DOCX, TXT et SRT — avec un modèle hébergé localement via [Ollama](https://ollama.com) ou un fournisseur de LLM cloud comme OpenAI, Gemini, Mistral, DeepSeek, Poe ou OpenRouter.** Elle est disponible sous forme d'application de bureau packagée pour Windows et macOS (Intel et Apple Silicon), d'interface web auto-hébergée, et d'outil en ligne de commande, sans limite de taille de fichier grâce à un système de découpage intelligent qui préserve la mise en forme et peut reprendre une traduction interrompue à partir d'un point de contrôle. Elle est distribuée sous licence AGPL-3.0, une licence copyleft, et compte plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub au moment de cet avis.`,
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que TranslateBooksWithLLMs et combien ça coûte ?',
@@ -604,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Développé par une personne utilisant le pseudonyme GitHub hydropix ; aucune entreprise ni levée de fonds trouvée derrière ce projet pour cet avis',
           'Traduit les fichiers EPUB, DOCX, TXT et SRT sans limite de taille de fichier, via un traitement découpé et reprenable qui préserve la mise en forme et les codes temporels des sous-titres',
           'Fonctionne gratuitement avec un modèle Ollama local, ou avec des fournisseurs cloud (OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM) et tout serveur local compatible OpenAI (llama.cpp, LM Studio, vLLM, LocalAI)',
-          'Plus de 2 400 étoiles GitHub et 319 forks au moment de cet avis ; le dépôt a été créé le 22 mai 2025',
+          `Plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub et 380 forks au moment de cet avis ; le dépôt a été créé le 22 mai 2025`,
           'Comprend une extraction de glossaire optionnelle, des préréglages de style d\'écriture réutilisables, et une sortie texte-vers-parole via Edge-TTS',
         ],
         updatedDate: '2026-09',
@@ -640,7 +645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prend en charge les formats EPUB, DOCX, TXT et SRT, sans limite de taille de fichier grâce à un découpage intelligent basé sur des tokens qui préserve la mise en forme et les codes temporels des sous-titres',
           'Fonctionne gratuitement avec un modèle Ollama local, ou avec des fournisseurs cloud — OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM — ainsi que tout serveur local compatible OpenAI comme llama.cpp, LM Studio ou vLLM',
           'Propose un système de point de contrôle/reprise, une extraction optionnelle de glossaire et de style d\'écriture pour une terminologie et un ton cohérents sur tout un livre, ainsi qu\'une sortie texte-vers-parole optionnelle via Edge-TTS',
-          'Plus de 2 400 étoiles GitHub et 319 forks au moment de cet avis ; le dépôt a été créé le 22 mai 2025',
+          `Plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub et 380 forks au moment de cet avis ; le dépôt a été créé le 22 mai 2025`,
         ],
         callouts: [
           { type: 'note', text: 'Cet avis se base sur le propre dépôt GitHub, le README et la documentation de TranslateBooksWithLLMs, et non sur des tests indépendants de qualité de traduction menés par PromptQuorum. Le projet renvoie vers ses propres benchmarks communautaires de qualité de traduction sur son wiki GitHub — à considérer comme des données auto-publiées de première partie, et non comme un benchmark audité de façon indépendante.' },
@@ -655,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Créateur : une personne utilisant le pseudonyme GitHub hydropix ; aucun nom légal ou de société n\'est publié dans le dépôt au moment de cet avis',
           'Licence : AGPL-3.0, une licence open source copyleft, confirmée via les métadonnées de licence du dépôt GitHub',
           'Dépôt : [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs), créé le 22 mai 2025',
-          'Ampleur : plus de 2 400 étoiles GitHub, 319 forks, 11 contributeurs et 25 tickets ouverts au moment de cet avis',
+          `Ampleur : plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub, 380 forks au moment de cet avis`,
           'Moteur principal : un pipeline de traduction en Python qui découpe le texte d\'entrée, envoie chaque morceau au fournisseur de LLM configuré, et réassemble la sortie en préservant la structure',
         ],
         note: 'Désambiguïsation : cet avis a trouvé au moins un fork de ce projet republié sous un autre pseudonyme GitHub avec le même nom et la même description (par exemple, un fork de l\'utilisateur « Paracehll »). Cet avis considère [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs) comme le dépôt original, canonique et activement maintenu — il a la date de création la plus ancienne, le plus grand nombre d\'étoiles, et l\'historique de versions actif décrit ci-dessous.',
@@ -669,9 +674,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Série v1.4.x — mai–août 2026', whyItMatters: 'Une longue série de versions mineures (v1.4.1 à v1.4.11) jusqu\'à mi-2026, selon la liste des versions GitHub, indiquant une livraison régulière et incrémentale de fonctionnalités et de correctifs.' },
           { title: 'v1.5.0 — 2 août 2026', whyItMatters: 'Une nouvelle série de versions mineures commence, selon la liste des versions GitHub ; consultez les notes de version spécifiques sur GitHub pour connaître les changements.' },
           { title: 'v1.5.6–v1.5.9 — 9–24 août 2026', whyItMatters: 'Itération continue au niveau des correctifs tout au long du mois d\'août 2026, selon la liste des versions GitHub.' },
-          { title: 'v1.5.10 — 6 septembre 2026 : version la plus récente au moment de cet avis', whyItMatters: 'La version actuelle au moment de cet avis ; l\'application de bureau, le système de point de contrôle/reprise, l\'extraction de glossaire et de style, et la prise en charge multi-fournisseurs décrits dans cet avis sont tous présents dès cette version.' },
+          { title: 'v1.5.10 — 6 septembre 2026', whyItMatters: 'L\'application de bureau, le système de point de contrôle/reprise, l\'extraction de glossaire et de style et la prise en charge multi-fournisseurs décrits dans cet avis sont présents dès cette version.' },
+          { title: 'v1.7.0–v1.7.2 — 25–27 novembre 2026', whyItMatters: 'Une nouvelle série de versions mineures, selon la liste des versions GitHub ; les changements figurent dans les notes de version sur GitHub.' },
+          { title: 'v1.8.0–v1.8.6 — 20–23 décembre 2026 : dernières versions lors de la vérification', whyItMatters: 'La version 1.8.6 était la plus récente lors de la consultation de la liste des versions GitHub le 26 décembre 2026. PromptQuorum ne l\'a pas testée.' },
         ],
-        note: 'Cet avis ne résume pas individuellement chacune des quelque 40 versions étiquetées — consultez la [page officielle des versions](https://github.com/hydropix/TranslateBooksWithLLMs/releases) du dépôt pour les changements détaillés entre versions.',
+        note: 'Cet avis ne résume pas individuellement chacune des versions étiquetées — consultez la [page officielle des versions](https://github.com/hydropix/TranslateBooksWithLLMs/releases) du dépôt pour les changements détaillés entre versions.',
       },
       features: {
         id: 'what-tbl-does',
@@ -698,11 +705,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Traduire un roman EPUB entièrement hors ligne avec Ollama',
-            content: 'Installez [Ollama](https://ollama.com) et récupérez un modèle (l\'exemple de la documentation utilise `ollama pull qwen3:14b`), téléchargez et lancez l\'application de bureau TranslateBooksWithLLMs, ouvrez `localhost:5000` dans votre navigateur, déposez un fichier EPUB, choisissez la langue source et cible, et lancez la tâche. Comme Ollama sérialise les requêtes, la traduction s\'exécute un morceau à la fois — aucun texte de livre ou de document n\'est envoyé hors de votre machine pendant la traduction, et il n\'y a aucun coût par token.',
+            content: 'Installez [Ollama](https://ollama.com) et récupérez un modèle (l\'exemple de la documentation utilise `ollama pull qwen3:14b`), téléchargez et lancez l\'application de bureau TranslateBooksWithLLMs, ouvrez `localhost:5000` dans votre navigateur, déposez un fichier EPUB, choisissez la langue source et cible, et lancez la tâche. Comme TBL envoie les morceaux à Ollama un par un, la traduction s\'exécute un morceau à la fois — aucun texte de livre ou de document n\'est envoyé hors de votre machine pendant la traduction, et il n\'y a aucun coût par token.',
           },
           {
             title: 'Traduire par lots des fichiers de sous-titres en ligne de commande avec un fournisseur cloud',
-            content: 'Depuis une installation source, exécutez `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Les fournisseurs cloud prennent en charge la traduction simultanée de plusieurs morceaux via `--parallel`, si bien qu\'un fichier de sous-titres se traduit plus vite que la même tâche exécutée sur un serveur Ollama local, qui ne traite qu\'une requête à la fois.',
+            content: 'Depuis une installation source, exécutez `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Les fournisseurs cloud prennent en charge la traduction simultanée de plusieurs morceaux via `--parallel`, si bien qu\'un fichier de sous-titres se traduit plus vite que la même tâche exécutée avec Ollama en local, où TBL envoie les morceaux un par un.',
           },
           {
             title: 'Extraire un préréglage de style d\'écriture d\'une traduction préférée et le réutiliser',
@@ -782,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: 'Concurrents et alternatives',
-        content: '**Les outils LLM dédiés à la traduction de livres à l\'échelle d\'un document entier constituent une niche étroite dans le catalogue actuel des avis de PromptQuorum — TranslateBooksWithLLMs n\'a pas de rival proche et équivalent en fonctionnalités parmi les avis FeatureAppPost existants du site.** Les comparaisons disponibles les plus proches sont d\'autres outils de documents et de connaissances propulsés par un LLM local qui partagent l\'accent mis par TranslateBooksWithLLMs sur le traitement local de documents entiers, même si aucun des deux n\'est un outil spécifique à la traduction.',
+        content: '**Les outils LLM dédiés à la traduction de livres à l\'échelle d\'un document entier constituent une niche étroite dans le catalogue actuel des avis de PromptQuorum — TranslateBooksWithLLMs n\'a pas de rival proche et équivalent en fonctionnalités parmi les avis existants du site.** Les comparaisons disponibles les plus proches sont d\'autres outils de documents et de connaissances propulsés par un LLM local qui partagent l\'accent mis par TranslateBooksWithLLMs sur le traitement local de documents entiers, même si aucun des deux n\'est un outil spécifique à la traduction.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'Application de favoris et notes auto-hébergeable avec étiquetage, résumé et recherche par IA sur des documents enregistrés', 'Link': '[Avis Karakeep](/fr/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': 'Assistant IA personnel « second cerveau » auto-hébergeable et open source qui répond aux questions sur vos propres documents', 'Link': '[Avis Khoj](/fr/power-local-llm/khoj-ai-second-brain-review)' },
@@ -805,10 +812,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erreur 3 : s\'attendre à la même vitesse pour la traduction locale et cloud',
-            content: 'La traduction locale via Ollama est sérialisée — un morceau à la fois — indépendamment du paramètre `PARALLEL_TRANSLATIONS`, car une seule instance Ollama traite les requêtes de façon séquentielle. Les fournisseurs cloud prennent en charge la traduction simultanée de morceaux via `--parallel`, selon les propres limites de débit du fournisseur.',
+            content: 'La traduction locale via Ollama est sérialisée — un morceau à la fois — indépendamment du paramètre `PARALLEL_TRANSLATIONS`, car TBL envoie les morceaux à Ollama un par un. Les fournisseurs cloud prennent en charge la traduction simultanée de morceaux via `--parallel`, selon les propres limites de débit du fournisseur.',
           },
           {
-            title: 'Erreur 4 : supposer que l\'ajustement pour petits modèles façon little-coder s\'applique ici',
+            title: 'Erreur 4 : supposer que l\'application est ajustée pour de petits modèles locaux',
             content: 'TranslateBooksWithLLMs est un pipeline de traduction généraliste autour du modèle connecté, pas un outil spécifiquement ajusté ou benchmarké pour de petits modèles locaux — la qualité de traduction dépend des capacités du modèle choisi pour une paire de langues donnée, ce que les propres benchmarks du wiki du projet traitent par langue cible.',
           },
           {
@@ -831,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quels fournisseurs cloud TranslateBooksWithLLMs prend-il en charge ?', a: 'OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter et NVIDIA NIM, ainsi que tout serveur local compatible OpenAI comme llama.cpp, LM Studio ou vLLM, selon le propre README du projet.' },
           { q: 'Sous quelle licence TranslateBooksWithLLMs est-il distribué ?', a: 'AGPL-3.0, une licence open source copyleft avec une clause d\'usage réseau. Si vous modifiez le code et l\'exécutez comme service hébergé pour d\'autres utilisateurs, vous êtes généralement tenu de publier également votre code source modifié — lisez directement le [texte de la licence](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE) si cela s\'applique à votre usage prévu.' },
           { q: 'Qui a créé TranslateBooksWithLLMs ?', a: 'Une personne utilisant le pseudonyme GitHub hydropix, selon la propriété du dépôt. Cet avis n\'a trouvé aucun nom légal ou de société publié, ni aucune preuve de levée de fonds derrière le projet.' },
-          { q: "Quelle est la dernière version de TranslateBooksWithLLMs ?", a: "La dernière version de TranslateBooksWithLLMs sur GitHub est la 1.7.2, publiée le 27 novembre 2026, selon la [page des Releases du projet](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: "Quelle est la dernière version de TranslateBooksWithLLMs ?", a: "La dernière version de TranslateBooksWithLLMs sur GitHub est la 1.8.6, publiée le 23 décembre 2026, selon la [page des Releases du projet](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (vérifié le 26 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       sources: {
@@ -879,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ローカルLLM 書籍翻訳',
       'Ollama 書籍翻訳',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs(TBL)は、[Ollama](https://ollama.com)経由でローカルにホストされたモデル、またはOpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouterなどのクラウドLLMプロバイダーを使って、書籍全体、字幕、文書(EPUB、DOCX、TXT、SRT)を翻訳できる無料のオープンソースアプリケーションです。** Windows・macOS(Intel・Apple Silicon)向けのパッケージ化されたデスクトップアプリ、セルフホスト型のWebインターフェース、コマンドラインツールとして提供され、書式を保持しつつ中断した翻訳をチェックポイントから再開できるインテリジェントなチャンク分割システムにより、ファイルサイズの上限はありません。AGPL-3.0というコピーレフトライセンスの下で公開されており、本レビュー時点でGitHubスター数は2,400を超えています。',
+    leadAnswerBlock: `**TranslateBooksWithLLMs(TBL)は、[Ollama](https://ollama.com)経由でローカルにホストされたモデル、またはOpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouterなどのクラウドLLMプロバイダーを使って、書籍全体、字幕、文書(EPUB、DOCX、TXT、SRT)を翻訳できる無料のオープンソースアプリケーションです。** Windows・macOS(Intel・Apple Silicon)向けのパッケージ化されたデスクトップアプリ、セルフホスト型のWebインターフェース、コマンドラインツールとして提供され、書式を保持しつつ中断した翻訳をチェックポイントから再開できるインテリジェントなチャンク分割システムにより、ファイルサイズの上限はありません。AGPL-3.0というコピーレフトライセンスの下で公開されており、本レビュー時点でGitHubスター数は${starsFor('ja')('translate-books-with-llms', 'bare')}を超えています。`,
     quickAnswerTop: {
       ja: {
         question: 'TranslateBooksWithLLMsとは何で、費用はいくらですか?',
@@ -889,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GitHubハンドル名hydropixを使う開発者によって構築されており、本レビューではこのプロジェクトの背後に企業や資金調達ラウンドは見つからなかった',
           'ファイルサイズの上限なしにEPUB、DOCX、TXT、SRTファイルを翻訳でき、書式と字幕のタイムコードを保持するチャンク分割・再開可能な処理を採用',
           'ローカルのOllamaモデルなら無料で動作し、クラウドプロバイダー(OpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouter、NVIDIA NIM)やOpenAI互換のローカルサーバー(llama.cpp、LM Studio、vLLM、LocalAI)でも動作',
-          '本レビュー時点でGitHubスター数2,400超、フォーク数319件。リポジトリは2025年5月22日に作成された',
+          `本レビュー時点でGitHubスター数${starsFor('ja')('translate-books-with-llms', 'bare')}超、フォーク数380件。リポジトリは2025年5月22日に作成された`,
           'オプションの用語集抽出、再利用可能な文体プリセット、Edge-TTS経由のテキスト読み上げ出力を搭載',
         ],
         updatedDate: '2026-09',
@@ -925,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EPUB、DOCX、TXT、SRT形式に対応し、書式と字幕のタイムコードを保持するインテリジェントなトークンベースのチャンク分割によりファイルサイズの上限がない',
           'ローカルのOllamaモデルなら無料で動作するほか、OpenAI、Google Gemini、Mistral、DeepSeek、Poe、OpenRouter、NVIDIA NIMといったクラウドプロバイダーや、llama.cpp、LM Studio、vLLMなどOpenAI互換のローカルサーバーにも対応',
           'チェックポイント/再開システムを搭載し、本一冊を通じて用語とトーンの一貫性を保つためのオプションの用語集・文体抽出機能、Edge-TTS経由のオプションのテキスト読み上げ出力も備える',
-          '本レビュー時点でGitHubスター数2,400超、フォーク数319件。リポジトリは2025年5月22日に作成された',
+          `本レビュー時点でGitHubスター数${starsFor('ja')('translate-books-with-llms', 'bare')}超、フォーク数380件。リポジトリは2025年5月22日に作成された`,
         ],
         callouts: [
           { type: 'note', text: '本レビューはTranslateBooksWithLLMs自身のGitHubリポジトリ、README、ドキュメントに基づいており、PromptQuorumによる独立した翻訳品質テストに基づくものではない。プロジェクトはGitHub Wiki上で独自のコミュニティ管理の翻訳品質ベンチマークをリンクしているが、これは独立監査されたベンチマークではなく、自己公開された一次データとして扱うべきである。' },
@@ -940,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '開発者: GitHubハンドル名hydropixを使う開発者。本レビュー時点でリポジトリ上に法人名や会社名は公開されていない',
           'ライセンス: コピーレフト型オープンソースライセンスであるAGPL-3.0。GitHubリポジトリのライセンスメタデータで確認',
           'リポジトリ: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs)、2025年5月22日作成',
-          '規模: 本レビュー時点でGitHubスター数2,400超、フォーク319件、コントリビューター11名、未解決のissue25件',
+          `規模: 本レビュー時点でGitHubスター数${starsFor('ja')('translate-books-with-llms', 'bare')}超、フォーク380件`,
           'コアエンジン: 入力テキストをチャンクに分割し、各チャンクを設定されたLLMプロバイダーに送信し、構造を保ちながら出力を再構成するPython製の翻訳パイプライン',
         ],
         note: '注記: 本レビューでは、このプロジェクトが同じ名前と説明のまま別のGitHubユーザー名の下でリパブリッシュされているフォークが少なくとも1件見つかった(例: ユーザー「Paracehll」によるフォーク)。本レビューでは、[github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs)を、作成日が最も古く、スター数が最も多く、以下で説明する活発なリリース履歴を持つ、オリジナルかつ正規の、積極的にメンテナンスされているリポジトリとして扱う。',
@@ -954,9 +961,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'v1.4.xシリーズ — 2026年5月〜8月', whyItMatters: 'GitHubリリース一覧によると、2026年半ばにかけてマイナーリリース(v1.4.1からv1.4.11)が長期間続き、着実な機能追加・修正が行われていることを示す。' },
           { title: 'v1.5.0 — 2026年8月2日', whyItMatters: 'GitHubリリース一覧によると新しいマイナーバージョン系列が始まる。変更内容についてはGitHub上の該当リリースノートを確認すること。' },
           { title: 'v1.5.6〜v1.5.9 — 2026年8月9日〜24日', whyItMatters: 'GitHubリリース一覧によると2026年8月を通じてパッチレベルの継続的な反復が行われた。' },
-          { title: 'v1.5.10 — 2026年9月6日: 本レビュー時点で最新のタグ付きリリース', whyItMatters: '本レビュー時点での最新リリース。本レビューで説明するデスクトップアプリ、チェックポイント/再開システム、用語集・文体抽出、マルチプロバイダー対応はすべてこのバージョンまでに実装済み。' },
+          { title: 'v1.5.10 — 2026年9月6日', whyItMatters: '本レビューで説明するデスクトップアプリ、チェックポイント/再開システム、用語集・文体抽出、マルチプロバイダー対応は、このバージョンまでに実装されています。' },
+          { title: 'v1.7.0〜v1.7.2 — 2026年11月25日〜27日', whyItMatters: 'GitHubリリース一覧にある次のマイナーバージョン系列です。変更点はGitHubのリリースノートで確認してください。' },
+          { title: 'v1.8.0〜v1.8.6 — 2026年12月20日〜23日：確認時点の最新リリース', whyItMatters: '2026年12月26日にGitHubリリース一覧を確認した時点で、1.8.6が最新のタグ付きリリースでした。PromptQuorumはこのバージョンをテストしていません。' },
         ],
-        note: '本レビューでは、約40件あるタグ付きリリースの1つ1つを個別に要約してはいない。バージョン間の詳細な変更点は、リポジトリ内の[公式リリースページ](https://github.com/hydropix/TranslateBooksWithLLMs/releases)で確認すること。',
+        note: '本レビューでは、タグ付きリリースの1つ1つを個別に要約してはいない。バージョン間の詳細な変更点は、リポジトリ内の[公式リリースページ](https://github.com/hydropix/TranslateBooksWithLLMs/releases)で確認すること。',
       },
       features: {
         id: 'what-tbl-does',
@@ -983,11 +992,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Ollamaを使ってEPUB小説を完全にオフラインで翻訳する',
-            content: '[Ollama](https://ollama.com)をインストールしてモデルを取得する(ドキュメント自身の例では`ollama pull qwen3:14b`を使用)。TranslateBooksWithLLMsのデスクトップアプリをダウンロードして起動し、ブラウザで`localhost:5000`を開き、EPUBファイルをドロップし、原文と翻訳先の言語を選択してジョブを開始する。Ollamaはリクエストを直列化するため翻訳は1チャンクずつ進む——翻訳中に書籍や文書のテキストが自分のマシンの外へ送信されることはなく、トークンあたりの費用も発生しない。',
+            content: '[Ollama](https://ollama.com)をインストールしてモデルを取得する(ドキュメント自身の例では`ollama pull qwen3:14b`を使用)。TranslateBooksWithLLMsのデスクトップアプリをダウンロードして起動し、ブラウザで`localhost:5000`を開き、EPUBファイルをドロップし、原文と翻訳先の言語を選択してジョブを開始する。TBLはチャンクを1つずつOllamaに送るため、翻訳は1チャンクずつ進む——翻訳中に書籍や文書のテキストが自分のマシンの外へ送信されることはなく、トークンあたりの費用も発生しない。',
           },
           {
             title: 'クラウドプロバイダーを使ってコマンドラインから字幕ファイルを一括翻訳する',
-            content: 'ソースからのインストールで、`python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`を実行する。クラウドプロバイダーは`--parallel`による並列チャンク翻訳に対応しているため、字幕ファイルは、1度に1リクエストしか処理しないローカルのOllamaサーバーで同じジョブを実行するより速く翻訳される。',
+            content: 'ソースからのインストールで、`python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`を実行する。クラウドプロバイダーは`--parallel`による並列チャンク翻訳に対応しているため、字幕ファイルは、TBLがチャンクを1つずつ送るローカルのOllamaで同じジョブを実行するより速く翻訳される。',
           },
           {
             title: 'お気に入りの翻訳から文体プリセットを抽出して再利用する',
@@ -1067,7 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: '競合とその他の選択肢',
-        content: '**書籍全体規模を対象とした専用のLLM書籍翻訳ツールは、PromptQuorumの現在のレビューカタログの中でも狭いニッチであり、TranslateBooksWithLLMsには、サイトの既存のFeatureAppPostレビューの中に機能面で近い直接の競合は存在しません。** 現時点で入手できる最も近い比較対象は、書籍全体をローカルで処理するというTranslateBooksWithLLMsの重点を共有する、他のローカルLLM搭載の文書・ナレッジツールですが、どちらも翻訳専用のツールではありません。',
+        content: '**書籍全体規模を対象とした専用のLLM書籍翻訳ツールは、PromptQuorumの現在のレビューカタログの中でも狭いニッチであり、TranslateBooksWithLLMsには、サイトの既存のレビューの中に機能面で近い直接の競合は存在しません。** 現時点で入手できる最も近い比較対象は、書籍全体をローカルで処理するというTranslateBooksWithLLMsの重点を共有する、他のローカルLLM搭載の文書・ナレッジツールですが、どちらも翻訳専用のツールではありません。',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'AIによるタグ付け、要約、保存した文書の検索機能を備えたセルフホスト可能なブックマーク・メモアプリ', 'Link': '[Karakeepレビュー](/ja/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': '自分の文書について質問に答える、セルフホスト可能でオープンソースの「セカンドブレイン」型AIパーソナルアシスタント', 'Link': '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review)' },
@@ -1090,10 +1099,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '誤解3: ローカル翻訳とクラウド翻訳が同じ速度だと期待する',
-            content: 'Ollamaを介したローカル翻訳は`PARALLEL_TRANSLATIONS`の設定に関わらず直列処理、つまり1チャンクずつ処理されます。これは単一のOllamaインスタンスがリクエストを逐次処理するためです。クラウドプロバイダーは、そのプロバイダー自身のレート制限に従いつつ、`--parallel`による並列チャンク翻訳に対応しています。',
+            content: 'Ollamaを介したローカル翻訳は`PARALLEL_TRANSLATIONS`の設定に関わらず直列処理、つまり1チャンクずつ処理されます。これはTBLがOllamaにチャンクを1つずつ送るためです。クラウドプロバイダーは、そのプロバイダー自身のレート制限に従いつつ、`--parallel`による並列チャンク翻訳に対応しています。',
           },
           {
-            title: '誤解4: little-coder的な小型モデル向けのチューニングがここにも当てはまると想定する',
+            title: '誤解4: このアプリが小型ローカルモデル向けに調整されていると想定する',
             content: 'TranslateBooksWithLLMsは、接続したモデルを取り巻く汎用の翻訳パイプラインであり、小型のローカルモデル向けに特別にチューニングまたはベンチマークされたツールではありません。翻訳品質は、特定の言語ペアに選んだモデルの性能に依存し、これはプロジェクト自身のWikiベンチマークが対象言語ごとに扱っています。',
           },
           {
@@ -1116,7 +1125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'TranslateBooksWithLLMsはどのクラウドプロバイダーに対応していますか?', a: 'プロジェクト自身のREADMEによると、OpenAI、Google Gemini、Mistral、DeepSeek、Poe、OpenRouter、NVIDIA NIM、さらにllama.cpp、LM Studio、vLLMなどOpenAI互換のローカルサーバーにも対応しています。' },
           { q: 'TranslateBooksWithLLMsはどのライセンスを採用していますか?', a: 'ネットワーク利用条項を含むコピーレフト型オープンソースライセンスであるAGPL-3.0です。コードを改変して他のユーザー向けのホスト型サービスとして実行する場合、一般に改変後のソースコードも公開することが求められます。予定している用途に該当する場合は、[ライセンス本文](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE)を直接読んでください。' },
           { q: 'TranslateBooksWithLLMsを作ったのは誰ですか?', a: 'リポジトリの所有者情報によると、GitHubハンドル名hydropixを使う開発者です。本レビューでは、公開されている法人名や会社名、およびこのプロジェクトの背後にある資金調達ラウンドの証拠は見つかりませんでした。' },
-          { q: "TranslateBooksWithLLMsの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2)によれば、GitHub上のTranslateBooksWithLLMsの最新リリースは1.7.2で、2026年11月27日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: "TranslateBooksWithLLMsの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6)によれば、GitHub上のTranslateBooksWithLLMsの最新リリースは1.8.6で、2026年12月23日に公開されています（2026年12月26日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       sources: {
@@ -1164,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地LLM图书翻译工具',
       '用Ollama翻译书籍',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs(TBL)是一款免费开源应用，可通过[Ollama](https://ollama.com)本地托管的模型，或OpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouter等云端LLM提供商，翻译整本书、字幕和文档——包括EPUB、DOCX、TXT和SRT。** 它提供适用于Windows和macOS(Intel与Apple Silicon)的打包桌面应用、自托管的Web界面，以及命令行工具，得益于智能分块系统对格式的保留以及从检查点恢复中断翻译的能力，文件大小没有上限。它采用AGPL-3.0这一著佐权（copyleft）许可证发布，截至本评测撰写时GitHub星标数已超过2,400。',
+    leadAnswerBlock: `**TranslateBooksWithLLMs(TBL)是一款免费开源应用，可通过[Ollama](https://ollama.com)本地托管的模型，或OpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouter等云端LLM提供商，翻译整本书、字幕和文档——包括EPUB、DOCX、TXT和SRT。** 它提供适用于Windows和macOS(Intel与Apple Silicon)的打包桌面应用、自托管的Web界面，以及命令行工具，得益于智能分块系统对格式的保留以及从检查点恢复中断翻译的能力，文件大小没有上限。它采用AGPL-3.0这一著佐权（copyleft）许可证发布，截至本评测撰写时GitHub星标数已超过${starsFor('zh')('translate-books-with-llms', 'bare')}。`,
     quickAnswerTop: {
       zh: {
         question: 'TranslateBooksWithLLMs是什么，多少钱？',
@@ -1174,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '由使用GitHub用户名hydropix的开发者构建；本评测未发现该项目背后有任何公司或融资记录',
           '可无文件大小限制地翻译EPUB、DOCX、TXT和SRT文件，通过分块、可续传的处理方式保留格式和字幕时间码',
           '可免费搭配本地Ollama模型使用，也可搭配云端提供商(OpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouter、NVIDIA NIM)以及任何兼容OpenAI的本地服务器(llama.cpp、LM Studio、vLLM、LocalAI)使用',
-          '截至本评测撰写时GitHub星标数超过2,400，fork数319；代码仓库创建于2025年5月22日',
+          `截至本评测撰写时GitHub星标数超过${starsFor('zh')('translate-books-with-llms', 'bare')}，fork数380；代码仓库创建于2025年5月22日`,
           '包含可选的术语表提取、可复用的写作风格预设，以及通过Edge-TTS实现的文本转语音输出',
         ],
         updatedDate: '2026-09',
@@ -1210,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '支持EPUB、DOCX、TXT和SRT格式，通过智能的、基于token的分块方式保留格式和字幕时间码，因而没有文件大小限制',
           '可免费搭配本地Ollama模型使用，也可搭配云端提供商——OpenAI、Google Gemini、Mistral、DeepSeek、Poe、OpenRouter、NVIDIA NIM——以及llama.cpp、LM Studio、vLLM等任何兼容OpenAI的本地服务器',
           '配有检查点/续传系统，以及可选的术语表和写作风格提取功能，以在整本书中保持术语和语气一致；还提供通过Edge-TTS实现的可选文本转语音输出',
-          '截至本评测撰写时GitHub星标数超过2,400，fork数319；代码仓库创建于2025年5月22日',
+          `截至本评测撰写时GitHub星标数超过${starsFor('zh')('translate-books-with-llms', 'bare')}，fork数380；代码仓库创建于2025年5月22日`,
         ],
         callouts: [
           { type: 'note', text: '本评测基于TranslateBooksWithLLMs自身的GitHub代码仓库、README和文档，而非PromptQuorum独立进行的翻译质量测试。该项目在其GitHub Wiki上链接了自有的、由社区维护的翻译质量基准测试——应将其视为自行发布的一手数据，而非经独立审核的基准测试。' },
@@ -1225,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '开发者：使用GitHub用户名hydropix的开发者；截至本评测撰写时，代码仓库中未公开任何法律名称或公司名称',
           '许可证：AGPL-3.0，一种著佐权开源许可证，已通过GitHub代码仓库的许可证元数据核实',
           '代码仓库：[github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs)，创建于2025年5月22日',
-          '规模：截至本评测撰写时，GitHub星标数超过2,400，fork数319，贡献者11位，未解决issue25个',
+          `规模：截至本评测撰写时，GitHub星标数超过${starsFor('zh')('translate-books-with-llms', 'bare')}，fork数380`,
           '核心引擎：一条Python翻译流水线，将输入文本分块，把每个块发送到你配置的LLM提供商，并在保留结构的同时重新组装输出',
         ],
         note: '消歧说明：本评测发现，至少有一个该项目的fork以相同的名称和描述在另一个GitHub用户名下重新发布(例如用户"Paracehll"的fork)。本评测将[github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs)视为原始、规范且积极维护的代码仓库——它拥有最早的创建日期、最多的星标数，以及下文描述的活跃发布历史。',
@@ -1239,9 +1248,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'v1.4.x系列——2026年5月至8月', whyItMatters: '根据GitHub发布列表，截至2026年年中，一系列小版本发布(v1.4.1至v1.4.11)持续推出，表明功能和修复正在稳定、渐进地交付。' },
           { title: 'v1.5.0——2026年8月2日', whyItMatters: '根据GitHub发布列表，新的次版本系列开始；具体改动请查看GitHub上对应的发布说明。' },
           { title: 'v1.5.6至v1.5.9——2026年8月9日至24日', whyItMatters: '根据GitHub发布列表，2026年8月期间持续进行补丁级别的迭代。' },
-          { title: 'v1.5.10——2026年9月6日：本评测撰写时最新的标记版本', whyItMatters: '本评测撰写时的当前版本；本评测中描述的桌面应用、检查点/续传系统、术语表和风格提取功能，以及多提供商支持，均已在此版本中具备。' },
+          { title: 'v1.5.10——2026年9月6日', whyItMatters: '本评测中描述的桌面应用、检查点/续传系统、术语表和风格提取功能以及多提供商支持，在此版本中均已具备。' },
+          { title: 'v1.7.0–v1.7.2——2026年11月25日至27日', whyItMatters: '根据GitHub发布列表，这是又一个次版本系列；具体改动请查看GitHub上的发布说明。' },
+          { title: 'v1.8.0–v1.8.6——2026年12月20日至23日：核对时的最新版本', whyItMatters: '2026年12月26日核对GitHub发布列表时，1.8.6是最新的标记版本。PromptQuorum未测试此版本。' },
         ],
-        note: '本评测未逐一总结约40个标记版本中的每一个——版本之间的逐行改动请查看代码仓库中的[官方发布页面](https://github.com/hydropix/TranslateBooksWithLLMs/releases)。',
+        note: '本评测未逐一总结每一个标记版本——版本之间的逐行改动请查看代码仓库中的[官方发布页面](https://github.com/hydropix/TranslateBooksWithLLMs/releases)。',
       },
       features: {
         id: 'what-tbl-does',
@@ -1268,11 +1279,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '用Ollama完全离线翻译一本EPUB小说',
-            content: '安装[Ollama](https://ollama.com)并拉取一个模型(文档自身的示例使用`ollama pull qwen3:14b`)，下载并运行TranslateBooksWithLLMs桌面应用，在浏览器中打开`localhost:5000`，拖入一个EPUB文件，选择源语言和目标语言，然后开始任务。由于Ollama会串行处理请求，翻译会逐块进行——翻译过程中不会有书籍或文档文本发送出你的机器，也不产生按token计费的费用。',
+            content: '安装[Ollama](https://ollama.com)并拉取一个模型(文档自身的示例使用`ollama pull qwen3:14b`)，下载并运行TranslateBooksWithLLMs桌面应用，在浏览器中打开`localhost:5000`，拖入一个EPUB文件，选择源语言和目标语言，然后开始任务。由于TBL把分块逐个发送给Ollama，翻译会逐块进行——翻译过程中不会有书籍或文档文本发送出你的机器，也不产生按token计费的费用。',
           },
           {
             title: '用云端提供商通过命令行批量翻译字幕文件',
-            content: '在源码安装环境下，运行`python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`。云端提供商通过`--parallel`支持并发翻译多个块，因此字幕文件的翻译速度会比在本地、每次只处理一个请求的Ollama服务器上运行同一任务更快。',
+            content: '在源码安装环境下，运行`python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`。云端提供商通过`--parallel`支持并发翻译多个块，因此字幕文件的翻译速度会比通过本地Ollama运行同一任务更快，因为在本地TBL是逐个发送分块的。',
           },
           {
             title: '从喜爱的译本中提取写作风格预设并重复使用',
@@ -1352,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: '竞品与替代方案',
-        content: '**在PromptQuorum当前的评测目录中，专门面向整本书篇幅的LLM图书翻译工具是一个很小的细分领域——在本站现有的FeatureAppPost评测中，TranslateBooksWithLLMs没有功能相匹配的近似竞品。** 目前可用的最接近的比较对象，是其他同样强调在本地处理整篇文档的本地LLM驱动的文档与知识工具，尽管它们都不是专门的翻译工具。',
+        content: '**在PromptQuorum当前的评测目录中，专门面向整本书篇幅的LLM图书翻译工具是一个很小的细分领域——在本站现有的评测中，TranslateBooksWithLLMs没有功能相匹配的近似竞品。** 目前可用的最接近的比较对象，是其他同样强调在本地处理整篇文档的本地LLM驱动的文档与知识工具，尽管它们都不是专门的翻译工具。',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': '一款可自托管的书签与笔记应用，具备基于AI的标签、摘要生成，以及对已保存文档的搜索功能', 'Link': '[Karakeep评测](/zh/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': '一款可自托管、开源的个人AI"第二大脑"，能就你自己的文档回答问题', 'Link': '[Khoj评测](/zh/power-local-llm/khoj-ai-second-brain-review)' },
@@ -1375,10 +1386,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '误区3：期望本地翻译和云端翻译速度相同',
-            content: '无论`PARALLEL_TRANSLATIONS`设置为何，通过Ollama进行的本地翻译都是串行的——一次一块，因为单个Ollama实例是按顺序处理请求的。云端提供商通过`--parallel`支持并发翻译多个块，具体受限于该提供商自身的速率限制。',
+            content: '无论`PARALLEL_TRANSLATIONS`设置为何，通过Ollama进行的本地翻译都是串行的——一次一块，因为TBL把分块逐个发送给Ollama。云端提供商通过`--parallel`支持并发翻译多个块，具体受限于该提供商自身的速率限制。',
           },
           {
-            title: '误区4：以为类似little-coder式的小模型调优在这里也适用',
+            title: '误区4：以为该应用专门针对小型本地模型做过调优',
             content: 'TranslateBooksWithLLMs是围绕你所连接模型的通用翻译流水线，而不是一款专门针对小型本地模型调优或基准测试的工具——翻译质量取决于你为特定语言对所选模型的能力，这一点由项目自身的Wiki基准测试按目标语言分别说明。',
           },
           {
@@ -1401,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'TranslateBooksWithLLMs支持哪些云端提供商？', a: '根据项目自身的README，支持OpenAI、Google Gemini、Mistral、DeepSeek、Poe、OpenRouter和NVIDIA NIM，以及llama.cpp、LM Studio、vLLM等任何兼容OpenAI的本地服务器。' },
           { q: 'TranslateBooksWithLLMs采用什么许可证？', a: 'AGPL-3.0，一种带有网络使用条款的著佐权开源许可证。如果你修改代码并将其作为面向其他用户的托管服务运行，通常需要同时公开你修改后的源代码——如果这适用于你计划的用途，请直接阅读[许可证文本](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE)。' },
           { q: 'TranslateBooksWithLLMs是谁开发的？', a: '根据代码仓库的所有权信息，是一位使用GitHub用户名hydropix的开发者。本评测未发现任何已公开的法律名称或公司名称，也没有发现该项目背后存在融资记录的证据。' },
-          { q: "TranslateBooksWithLLMs的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2)，TranslateBooksWithLLMs在GitHub上的最新版本为1.7.2，发布于2026年11月27日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
+          { q: "TranslateBooksWithLLMs的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6)，TranslateBooksWithLLMs在GitHub上的最新版本为1.8.6，发布于2026年12月23日（2026年12月26日核对）。PromptQuorum未测试此版本。" },
         ],
       },
       sources: {
@@ -1449,7 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'traductor de libros LLM local',
       'traducir libros con Ollama',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs (TBL) es una aplicación gratuita y de código abierto que traduce libros completos, subtítulos y documentos — EPUB, DOCX, TXT y SRT — usando un modelo alojado localmente a través de [Ollama](https://ollama.com) o un proveedor de LLM en la nube como OpenAI, Gemini, Mistral, DeepSeek, Poe u OpenRouter.** Está disponible como aplicación de escritorio empaquetada para Windows y macOS (Intel y Apple Silicon), como interfaz web autoalojada y como herramienta de línea de comandos, sin límite de tamaño de archivo gracias a un sistema de fragmentación inteligente que preserva el formato y puede reanudar una traducción interrumpida desde un punto de control. Está licenciada bajo AGPL-3.0, una licencia copyleft, y cuenta con más de 2.400 estrellas en GitHub en el momento de este análisis.',
+    leadAnswerBlock: `**TranslateBooksWithLLMs (TBL) es una aplicación gratuita y de código abierto que traduce libros completos, subtítulos y documentos — EPUB, DOCX, TXT y SRT — usando un modelo alojado localmente a través de [Ollama](https://ollama.com) o un proveedor de LLM en la nube como OpenAI, Gemini, Mistral, DeepSeek, Poe u OpenRouter.** Está disponible como aplicación de escritorio empaquetada para Windows y macOS (Intel y Apple Silicon), como interfaz web autoalojada y como herramienta de línea de comandos, sin límite de tamaño de archivo gracias a un sistema de fragmentación inteligente que preserva el formato y puede reanudar una traducción interrumpida desde un punto de control. Está licenciada bajo AGPL-3.0, una licencia copyleft, y cuenta con más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub en el momento de este análisis.`,
     quickAnswerTop: {
       es: {
         question: '¿Qué es TranslateBooksWithLLMs y cuánto cuesta?',
@@ -1459,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creada por un desarrollador que usa el nombre de usuario de GitHub hydropix; este análisis no encontró ninguna empresa ni ronda de financiación detrás del proyecto',
           'Traduce archivos EPUB, DOCX, TXT y SRT sin límite de tamaño de archivo, mediante un procesamiento fragmentado y reanudable que preserva el formato y los códigos de tiempo de los subtítulos',
           'Funciona de forma gratuita con un modelo Ollama local, o con proveedores en la nube (OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM) y cualquier servidor local compatible con OpenAI (llama.cpp, LM Studio, vLLM, LocalAI)',
-          'Más de 2.400 estrellas en GitHub y 319 forks en el momento de este análisis; el repositorio se creó el 22 de mayo de 2025',
+          `Más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub y 380 forks en el momento de este análisis; el repositorio se creó el 22 de mayo de 2025`,
           'Incluye extracción opcional de glosario, presets reutilizables de estilo de escritura, y salida de texto a voz mediante Edge-TTS',
         ],
         updatedDate: '2026-09',
@@ -1495,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Es compatible con los formatos EPUB, DOCX, TXT y SRT, sin límite de tamaño de archivo gracias a una fragmentación inteligente basada en tokens que preserva el formato y los códigos de tiempo de los subtítulos',
           'Funciona de forma gratuita con un modelo Ollama local, o con proveedores en la nube — OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM — además de cualquier servidor local compatible con OpenAI como llama.cpp, LM Studio o vLLM',
           'Incluye un sistema de puntos de control/reanudación, extracción opcional de glosario y estilo de escritura para mantener terminología y tono consistentes en todo un libro, y salida opcional de texto a voz mediante Edge-TTS',
-          'Más de 2.400 estrellas en GitHub y 319 forks en el momento de este análisis; el repositorio se creó el 22 de mayo de 2025',
+          `Más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub y 380 forks en el momento de este análisis; el repositorio se creó el 22 de mayo de 2025`,
         ],
         callouts: [
           { type: 'note', text: 'Este análisis se basa en el propio repositorio de GitHub, el README y la documentación de TranslateBooksWithLLMs, no en pruebas independientes de calidad de traducción realizadas por PromptQuorum. El proyecto enlaza sus propios benchmarks de calidad de traducción mantenidos por la comunidad en su wiki de GitHub — trátalos como datos de origen propio autopublicados, no como un benchmark auditado de forma independiente.' },
@@ -1510,7 +1521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Creador: un desarrollador que usa el nombre de usuario de GitHub hydropix; no se publica ningún nombre legal o de empresa en el repositorio en el momento de este análisis',
           'Licencia: AGPL-3.0, una licencia de código abierto copyleft, confirmada mediante los metadatos de licencia del repositorio de GitHub',
           'Repositorio: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs), creado el 22 de mayo de 2025',
-          'Escala: más de 2.400 estrellas en GitHub, 319 forks, 11 colaboradores y 25 issues abiertos en el momento de este análisis',
+          `Escala: más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub, 380 forks en el momento de este análisis`,
           'Motor principal: un pipeline de traducción en Python que fragmenta el texto de entrada, envía cada fragmento al proveedor de LLM que configures, y reensambla la salida preservando la estructura',
         ],
         note: 'Nota de desambiguación: este análisis encontró al menos un fork de este proyecto republicado bajo un nombre de usuario de GitHub diferente con el mismo nombre y descripción (por ejemplo, un fork del usuario "Paracehll"). Este análisis trata [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs) como el repositorio original, canónico y mantenido activamente — tiene la fecha de creación más antigua, el mayor número de estrellas, y el historial de lanzamientos activo descrito a continuación.',
@@ -1524,9 +1535,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Serie v1.4.x — mayo–agosto de 2026', whyItMatters: 'Una larga serie de lanzamientos menores (de v1.4.1 a v1.4.11) hasta mediados de 2026, según la lista de lanzamientos de GitHub, lo que indica una entrega constante e incremental de funciones y correcciones.' },
           { title: 'v1.5.0 — 2 de agosto de 2026', whyItMatters: 'Comienza una nueva línea de versión menor, según la lista de lanzamientos de GitHub; consulta las notas de la versión específica en GitHub para ver qué cambió.' },
           { title: 'v1.5.6–v1.5.9 — 9–24 de agosto de 2026', whyItMatters: 'Iteración continua a nivel de parche durante agosto de 2026, según la lista de lanzamientos de GitHub.' },
-          { title: 'v1.5.10 — 6 de septiembre de 2026: lanzamiento etiquetado más reciente en el momento de este análisis', whyItMatters: 'El lanzamiento actual en el momento de este análisis; la aplicación de escritorio, el sistema de puntos de control/reanudación, la extracción de glosario y estilo, y el soporte multiproveedor descritos en este análisis están todos presentes desde esta versión.' },
+          { title: 'v1.5.10 — 6 de septiembre de 2026', whyItMatters: 'La aplicación de escritorio, el sistema de puntos de control/reanudación, la extracción de glosario y estilo y el soporte multiproveedor descritos en este análisis ya están presentes en esta versión.' },
+          { title: 'v1.7.0–v1.7.2 — 25–27 de noviembre de 2026', whyItMatters: 'Otra línea de versión menor, según la lista de lanzamientos de GitHub; los cambios figuran en las notas de versión en GitHub.' },
+          { title: 'v1.8.0–v1.8.6 — 20–23 de diciembre de 2026: últimos lanzamientos en la última comprobación', whyItMatters: 'La versión 1.8.6 era el lanzamiento etiquetado más reciente al consultar la lista de GitHub el 26 de diciembre de 2026. PromptQuorum no la ha probado.' },
         ],
-        note: 'Este análisis no resume individualmente cada uno de los aproximadamente 40 lanzamientos etiquetados — consulta la [página oficial de lanzamientos](https://github.com/hydropix/TranslateBooksWithLLMs/releases) en el repositorio para ver los cambios línea por línea entre versiones.',
+        note: 'Este análisis no resume individualmente cada uno de los lanzamientos etiquetados — consulta la [página oficial de lanzamientos](https://github.com/hydropix/TranslateBooksWithLLMs/releases) en el repositorio para ver los cambios línea por línea entre versiones.',
       },
       features: {
         id: 'what-tbl-does',
@@ -1553,11 +1566,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Traducir una novela EPUB completamente sin conexión con Ollama',
-            content: 'Instala [Ollama](https://ollama.com) y descarga un modelo (el propio ejemplo de la documentación usa `ollama pull qwen3:14b`), descarga y ejecuta la aplicación de escritorio TranslateBooksWithLLMs, abre `localhost:5000` en tu navegador, arrastra un archivo EPUB, elige el idioma de origen y destino, e inicia la tarea. Como Ollama serializa las solicitudes, la traducción se ejecuta un fragmento a la vez — durante la traducción no se envía texto del libro o documento fuera de tu máquina, y no hay coste por token.',
+            content: 'Instala [Ollama](https://ollama.com) y descarga un modelo (el propio ejemplo de la documentación usa `ollama pull qwen3:14b`), descarga y ejecuta la aplicación de escritorio TranslateBooksWithLLMs, abre `localhost:5000` en tu navegador, arrastra un archivo EPUB, elige el idioma de origen y destino, e inicia la tarea. Como TBL envía los fragmentos a Ollama de uno en uno, la traducción se ejecuta un fragmento a la vez — durante la traducción no se envía texto del libro o documento fuera de tu máquina, y no hay coste por token.',
           },
           {
             title: 'Traducir por lotes archivos de subtítulos desde la línea de comandos con un proveedor en la nube',
-            content: 'Desde una instalación de código fuente, ejecuta `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Los proveedores en la nube admiten traducción concurrente de fragmentos mediante `--parallel`, por lo que un archivo de subtítulos se traduce más rápido que la misma tarea ejecutada contra un servidor Ollama local que procesa una solicitud a la vez.',
+            content: 'Desde una instalación de código fuente, ejecuta `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Los proveedores en la nube admiten traducción concurrente de fragmentos mediante `--parallel`, por lo que un archivo de subtítulos se traduce más rápido que la misma tarea ejecutada con Ollama en local, donde TBL envía los fragmentos de uno en uno.',
           },
           {
             title: 'Extraer un preset de estilo de escritura de una traducción favorita y reutilizarlo',
@@ -1637,7 +1650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: 'Competidores y alternativas',
-        content: '**Las herramientas de LLM dedicadas a la traducción de libros a escala de documento completo son un nicho reducido en el catálogo actual de análisis de PromptQuorum — TranslateBooksWithLLMs no tiene un rival cercano y equivalente en funciones entre los análisis FeatureAppPost existentes del sitio.** Las comparaciones disponibles más cercanas son otras herramientas de documentos y conocimiento impulsadas por LLM local que comparten el énfasis de TranslateBooksWithLLMs en procesar documentos completos localmente, aunque ninguna de las dos es una herramienta específica de traducción.',
+        content: '**Las herramientas de LLM dedicadas a la traducción de libros a escala de documento completo son un nicho reducido en el catálogo actual de análisis de PromptQuorum — TranslateBooksWithLLMs no tiene un rival cercano y equivalente en funciones entre los análisis existentes del sitio.** Las comparaciones disponibles más cercanas son otras herramientas de documentos y conocimiento impulsadas por LLM local que comparten el énfasis de TranslateBooksWithLLMs en procesar documentos completos localmente, aunque ninguna de las dos es una herramienta específica de traducción.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'App de marcadores y notas autoalojable con etiquetado, resumen y búsqueda basados en IA sobre documentos guardados', 'Link': '[Análisis de Karakeep](/es/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': 'Asistente de IA personal "segundo cerebro" autoalojable y de código abierto que responde preguntas sobre tus propios documentos', 'Link': '[Análisis de Khoj](/es/power-local-llm/khoj-ai-second-brain-review)' },
@@ -1660,10 +1673,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Error 3: esperar la misma velocidad en la traducción local y en la nube',
-            content: 'La traducción local a través de Ollama está serializada — un fragmento a la vez — independientemente del ajuste `PARALLEL_TRANSLATIONS`, ya que una sola instancia de Ollama procesa las solicitudes de forma secuencial. Los proveedores en la nube admiten traducción concurrente de fragmentos mediante `--parallel`, sujeto a los propios límites de tasa de ese proveedor.',
+            content: 'La traducción local a través de Ollama está serializada — un fragmento a la vez — independientemente del ajuste `PARALLEL_TRANSLATIONS`, ya que TBL envía los fragmentos a Ollama de uno en uno. Los proveedores en la nube admiten traducción concurrente de fragmentos mediante `--parallel`, sujeto a los propios límites de tasa de ese proveedor.',
           },
           {
-            title: 'Error 4: suponer que el ajuste fino de modelos pequeños al estilo little-coder aplica aquí',
+            title: 'Error 4: suponer que la aplicación está ajustada para modelos locales pequeños',
             content: 'TranslateBooksWithLLMs es un pipeline de traducción general alrededor del modelo que conectes, no una herramienta específicamente ajustada o evaluada para modelos locales pequeños — la calidad de la traducción depende de las capacidades del modelo que elijas para un par de idiomas dado, algo que los propios benchmarks del wiki del proyecto abordan por idioma de destino.',
           },
           {
@@ -1686,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué proveedores en la nube admite TranslateBooksWithLLMs?', a: 'OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter y NVIDIA NIM, además de cualquier servidor local compatible con OpenAI como llama.cpp, LM Studio o vLLM, según el propio README del proyecto.' },
           { q: '¿Qué licencia usa TranslateBooksWithLLMs?', a: 'AGPL-3.0, una licencia de código abierto copyleft con una cláusula de uso en red. Si modificas el código y lo ejecutas como servicio alojado para otros usuarios, generalmente estás obligado a publicar también tu código fuente modificado — lee directamente el [texto de la licencia](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE) si esto aplica a tu uso previsto.' },
           { q: '¿Quién creó TranslateBooksWithLLMs?', a: 'Un desarrollador que usa el nombre de usuario de GitHub hydropix, según la propiedad del repositorio. Este análisis no encontró ningún nombre legal o de empresa publicado, ni evidencia de una ronda de financiación detrás del proyecto.' },
-          { q: "¿Cuál es la última versión de TranslateBooksWithLLMs?", a: "La última versión de TranslateBooksWithLLMs en GitHub es la 1.7.2, publicada el 27 de noviembre de 2026, según la [página de Releases del proyecto](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: "¿Cuál es la última versión de TranslateBooksWithLLMs?", a: "La última versión de TranslateBooksWithLLMs en GitHub es la 1.8.6, publicada el 23 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (comprobado el 26 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       sources: {
@@ -1734,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'tradutor de livros LLM local',
       'traduzir livros com Ollama',
     ],
-    leadAnswerBlock: '**O TranslateBooksWithLLMs (TBL) é um aplicativo gratuito e de código aberto que traduz livros completos, legendas e documentos — EPUB, DOCX, TXT e SRT — usando um modelo hospedado localmente via [Ollama](https://ollama.com) ou um provedor de LLM na nuvem, como OpenAI, Gemini, Mistral, DeepSeek, Poe ou OpenRouter.** Ele está disponível como aplicativo de desktop empacotado para Windows e macOS (Intel e Apple Silicon), como interface web auto-hospedada e como ferramenta de linha de comando, sem limite de tamanho de arquivo graças a um sistema inteligente de divisão em blocos que preserva a formatação e pode retomar uma tradução interrompida a partir de um checkpoint. É licenciado sob a AGPL-3.0, uma licença copyleft, e tem mais de 2.400 estrelas no GitHub no momento desta análise.',
+    leadAnswerBlock: `**O TranslateBooksWithLLMs (TBL) é um aplicativo gratuito e de código aberto que traduz livros completos, legendas e documentos — EPUB, DOCX, TXT e SRT — usando um modelo hospedado localmente via [Ollama](https://ollama.com) ou um provedor de LLM na nuvem, como OpenAI, Gemini, Mistral, DeepSeek, Poe ou OpenRouter.** Ele está disponível como aplicativo de desktop empacotado para Windows e macOS (Intel e Apple Silicon), como interface web auto-hospedada e como ferramenta de linha de comando, sem limite de tamanho de arquivo graças a um sistema inteligente de divisão em blocos que preserva a formatação e pode retomar uma tradução interrompida a partir de um checkpoint. É licenciado sob a AGPL-3.0, uma licença copyleft, e tem mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub no momento desta análise.`,
     quickAnswerTop: {
       pt: {
         question: 'O que é o TranslateBooksWithLLMs e quanto custa?',
@@ -1744,7 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Criado por um desenvolvedor que usa o nome de usuário hydropix no GitHub; esta análise não encontrou nenhuma empresa ou rodada de investimento por trás do projeto',
           'Traduz arquivos EPUB, DOCX, TXT e SRT sem limite de tamanho de arquivo, por meio de processamento em blocos e retomável que preserva a formatação e os códigos de tempo das legendas',
           'Funciona gratuitamente com um modelo Ollama local, ou com provedores na nuvem (OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM) e qualquer servidor local compatível com OpenAI (llama.cpp, LM Studio, vLLM, LocalAI)',
-          'Mais de 2.400 estrelas no GitHub e 319 forks no momento desta análise; o repositório foi criado em 22 de maio de 2025',
+          `Mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub e 380 forks no momento desta análise; o repositório foi criado em 22 de maio de 2025`,
           'Inclui extração opcional de glossário, predefinições reutilizáveis de estilo de escrita, e saída de texto para voz via Edge-TTS',
         ],
         updatedDate: '2026-09',
@@ -1780,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Compatível com os formatos EPUB, DOCX, TXT e SRT, sem limite de tamanho de arquivo graças a uma divisão inteligente em blocos baseada em tokens que preserva a formatação e os códigos de tempo das legendas',
           'Funciona gratuitamente com um modelo Ollama local, ou com provedores na nuvem — OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM — além de qualquer servidor local compatível com OpenAI, como llama.cpp, LM Studio ou vLLM',
           'Oferece um sistema de checkpoint/retomada, extração opcional de glossário e estilo de escrita para terminologia e tom consistentes em um livro inteiro, e saída opcional de texto para voz via Edge-TTS',
-          'Mais de 2.400 estrelas no GitHub e 319 forks no momento desta análise; o repositório foi criado em 22 de maio de 2025',
+          `Mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub e 380 forks no momento desta análise; o repositório foi criado em 22 de maio de 2025`,
         ],
         callouts: [
           { type: 'note', text: 'Esta análise se baseia no próprio repositório GitHub, README e documentação do TranslateBooksWithLLMs, não em testes independentes de qualidade de tradução realizados pela PromptQuorum. O projeto vincula seus próprios benchmarks de qualidade de tradução mantidos pela comunidade em seu wiki do GitHub — trate-os como dados de primeira parte autopublicados, não como um benchmark auditado de forma independente.' },
@@ -1795,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Criador: um desenvolvedor que usa o nome de usuário hydropix no GitHub; nenhum nome legal ou de empresa é publicado no repositório no momento desta análise',
           'Licença: AGPL-3.0, uma licença de código aberto copyleft, confirmada pelos metadados de licença do repositório do GitHub',
           'Repositório: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs), criado em 22 de maio de 2025',
-          'Escala: mais de 2.400 estrelas no GitHub, 319 forks, 11 contribuidores e 25 issues abertas no momento desta análise',
+          `Escala: mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub, 380 forks no momento desta análise`,
           'Motor principal: um pipeline de tradução em Python que divide o texto de entrada em blocos, envia cada bloco ao provedor de LLM que você configurar, e remonta a saída preservando a estrutura',
         ],
         note: 'Nota de desambiguação: esta análise encontrou pelo menos um fork deste projeto republicado sob um nome de usuário diferente no GitHub, com o mesmo nome e descrição (por exemplo, um fork do usuário "Paracehll"). Esta análise trata [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs) como o repositório original, canônico e ativamente mantido — ele tem a data de criação mais antiga, o maior número de estrelas e o histórico de lançamentos ativo descrito abaixo.',
@@ -1809,9 +1822,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Série v1.4.x — maio–agosto de 2026', whyItMatters: 'Uma longa sequência de lançamentos menores (v1.4.1 a v1.4.11) até meados de 2026, segundo a lista de lançamentos do GitHub, indicando entrega constante e incremental de recursos e correções.' },
           { title: 'v1.5.0 — 2 de agosto de 2026', whyItMatters: 'Uma nova linha de versão menor começa, segundo a lista de lançamentos do GitHub; confira as notas de lançamento específicas no GitHub para saber o que mudou.' },
           { title: 'v1.5.6–v1.5.9 — 9–24 de agosto de 2026', whyItMatters: 'Iteração contínua em nível de patch ao longo de agosto de 2026, segundo a lista de lançamentos do GitHub.' },
-          { title: 'v1.5.10 — 6 de setembro de 2026: lançamento com tag mais recente no momento desta análise', whyItMatters: 'O lançamento atual no momento desta análise; o aplicativo de desktop, o sistema de checkpoint/retomada, a extração de glossário e estilo, e o suporte a múltiplos provedores descritos nesta análise já estão todos presentes nesta versão.' },
+          { title: 'v1.5.10 — 6 de setembro de 2026', whyItMatters: 'O aplicativo de desktop, o sistema de checkpoint/retomada, a extração de glossário e estilo e o suporte a múltiplos provedores descritos nesta análise já estão presentes nesta versão.' },
+          { title: 'v1.7.0–v1.7.2 — 25–27 de novembro de 2026', whyItMatters: 'Mais uma linha de versão menor, segundo a lista de lançamentos do GitHub; as mudanças estão nas notas de lançamento no GitHub.' },
+          { title: 'v1.8.0–v1.8.6 — 20–23 de dezembro de 2026: lançamentos mais recentes na última verificação', whyItMatters: 'A versão 1.8.6 era o lançamento com tag mais recente quando a lista do GitHub foi consultada em 26 de dezembro de 2026. A PromptQuorum não a testou.' },
         ],
-        note: 'Esta análise não resume individualmente cada um dos aproximadamente 40 lançamentos com tag — confira a [página oficial de lançamentos](https://github.com/hydropix/TranslateBooksWithLLMs/releases) no repositório para mudanças linha a linha entre versões.',
+        note: 'Esta análise não resume individualmente cada um dos lançamentos com tag — confira a [página oficial de lançamentos](https://github.com/hydropix/TranslateBooksWithLLMs/releases) no repositório para mudanças linha a linha entre versões.',
       },
       features: {
         id: 'what-tbl-does',
@@ -1838,11 +1853,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Traduzir um romance EPUB totalmente offline com o Ollama',
-            content: 'Instale o [Ollama](https://ollama.com) e baixe um modelo (o próprio exemplo da documentação usa `ollama pull qwen3:14b`), baixe e execute o aplicativo de desktop TranslateBooksWithLLMs, abra `localhost:5000` no seu navegador, arraste um arquivo EPUB, escolha o idioma de origem e destino, e inicie a tarefa. Como o Ollama serializa as solicitações, a tradução é executada um bloco por vez — nenhum texto do livro ou documento é enviado para fora da sua máquina durante a tradução, e não há custo por token.',
+            content: 'Instale o [Ollama](https://ollama.com) e baixe um modelo (o próprio exemplo da documentação usa `ollama pull qwen3:14b`), baixe e execute o aplicativo de desktop TranslateBooksWithLLMs, abra `localhost:5000` no seu navegador, arraste um arquivo EPUB, escolha o idioma de origem e destino, e inicie a tarefa. Como o TBL envia os blocos ao Ollama um de cada vez, a tradução é executada um bloco por vez — nenhum texto do livro ou documento é enviado para fora da sua máquina durante a tradução, e não há custo por token.',
           },
           {
             title: 'Traduzir em lote arquivos de legenda pela linha de comando com um provedor na nuvem',
-            content: 'A partir de uma instalação a partir do código-fonte, execute `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Provedores na nuvem suportam tradução simultânea de blocos via `--parallel`, então um arquivo de legendas é traduzido mais rápido do que a mesma tarefa executada em um servidor Ollama local, que processa apenas uma solicitação por vez.',
+            content: 'A partir de uma instalação a partir do código-fonte, execute `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Provedores na nuvem suportam tradução simultânea de blocos via `--parallel`, então um arquivo de legendas é traduzido mais rápido do que a mesma tarefa executada no Ollama local, onde o TBL envia os blocos um de cada vez.',
           },
           {
             title: 'Extrair uma predefinição de estilo de escrita de uma tradução favorita e reutilizá-la',
@@ -1922,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: 'Concorrentes e alternativas',
-        content: '**Ferramentas de LLM dedicadas à tradução de livros em escala de documento completo são um nicho estreito no catálogo atual de análises da PromptQuorum — o TranslateBooksWithLLMs não tem um rival próximo e equivalente em recursos entre as análises FeatureAppPost existentes do site.** As comparações disponíveis mais próximas são outras ferramentas de documentos e conhecimento com tecnologia de LLM local que compartilham a ênfase do TranslateBooksWithLLMs em processar documentos inteiros localmente, mesmo que nenhuma das duas seja uma ferramenta específica de tradução.',
+        content: '**Ferramentas de LLM dedicadas à tradução de livros em escala de documento completo são um nicho estreito no catálogo atual de análises da PromptQuorum — o TranslateBooksWithLLMs não tem um rival próximo e equivalente em recursos entre as análises existentes do site.** As comparações disponíveis mais próximas são outras ferramentas de documentos e conhecimento com tecnologia de LLM local que compartilham a ênfase do TranslateBooksWithLLMs em processar documentos inteiros localmente, mesmo que nenhuma das duas seja uma ferramenta específica de tradução.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'App de favoritos e notas auto-hospedável com marcação, resumo e busca baseados em IA sobre documentos salvos', 'Link': '[Análise do Karakeep](/pt/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': 'Assistente de IA pessoal "segundo cérebro" auto-hospedável e de código aberto que responde perguntas sobre seus próprios documentos', 'Link': '[Análise do Khoj](/pt/power-local-llm/khoj-ai-second-brain-review)' },
@@ -1945,10 +1960,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erro 3: esperar a mesma velocidade na tradução local e na nuvem',
-            content: 'A tradução local via Ollama é serializada — um bloco de cada vez — independentemente da configuração `PARALLEL_TRANSLATIONS`, já que uma única instância do Ollama processa solicitações sequencialmente. Provedores na nuvem suportam tradução simultânea de blocos via `--parallel`, sujeito aos próprios limites de taxa desse provedor.',
+            content: 'A tradução local via Ollama é serializada — um bloco de cada vez — independentemente da configuração `PARALLEL_TRANSLATIONS`, já que o TBL envia os blocos ao Ollama um de cada vez. Provedores na nuvem suportam tradução simultânea de blocos via `--parallel`, sujeito aos próprios limites de taxa desse provedor.',
           },
           {
-            title: 'Erro 4: supor que o ajuste fino para modelos pequenos ao estilo little-coder se aplica aqui',
+            title: 'Erro 4: supor que o aplicativo é ajustado para modelos locais pequenos',
             content: 'O TranslateBooksWithLLMs é um pipeline de tradução geral em torno do modelo que você conecta, não uma ferramenta especificamente ajustada ou avaliada para modelos locais pequenos — a qualidade da tradução depende das capacidades do modelo escolhido para um determinado par de idiomas, algo que os próprios benchmarks do wiki do projeto tratam por idioma de destino.',
           },
           {
@@ -1971,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quais provedores na nuvem o TranslateBooksWithLLMs suporta?', a: 'OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter e NVIDIA NIM, além de qualquer servidor local compatível com OpenAI, como llama.cpp, LM Studio ou vLLM, segundo o próprio README do projeto.' },
           { q: 'Qual licença o TranslateBooksWithLLMs usa?', a: 'AGPL-3.0, uma licença de código aberto copyleft com uma cláusula de uso em rede. Se você modificar o código e executá-lo como um serviço hospedado para outros usuários, geralmente é obrigado a publicar também o seu código-fonte modificado — leia diretamente o [texto da licença](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE) se isso se aplicar ao seu uso planejado.' },
           { q: 'Quem criou o TranslateBooksWithLLMs?', a: 'Um desenvolvedor que usa o nome de usuário hydropix no GitHub, segundo a propriedade do repositório. Esta análise não encontrou nenhum nome legal ou de empresa publicado, nem evidência de uma rodada de investimento por trás do projeto.' },
-          { q: "Qual é a versão mais recente do TranslateBooksWithLLMs?", a: "A versão mais recente do TranslateBooksWithLLMs no GitHub é a 1.7.2, publicada em 27 de novembro de 2026, segundo a [página de Releases do projeto](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: "Qual é a versão mais recente do TranslateBooksWithLLMs?", a: "A versão mais recente do TranslateBooksWithLLMs no GitHub é a 1.8.6, publicada em 23 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (verificado em 26 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       sources: {
@@ -2019,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'مترجم كتب بنموذج لغوي محلي',
       'ترجمة الكتب باستخدام Ollama',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs (TBL) هو تطبيق مجاني ومفتوح المصدر يترجم كتبًا كاملة وترجمات مصاحبة ومستندات — EPUB وDOCX وTXT وSRT — باستخدام نموذج مستضاف محليًا عبر [Ollama](https://ollama.com) أو موفر نموذج لغوي كبير سحابي مثل OpenAI أو Gemini أو Mistral أو DeepSeek أو Poe أو OpenRouter.** يتوفر كتطبيق سطح مكتب معبأ لأنظمة Windows وmacOS (معالجات Intel وApple Silicon)، وواجهة ويب مستضافة ذاتيًا، وأداة سطر أوامر، دون حد لحجم الملف بفضل نظام تقسيم ذكي يحافظ على التنسيق ويمكنه استئناف ترجمة متوقفة من نقطة تفتيش. يُرخَّص بموجب AGPL-3.0، وهو ترخيص من نوع "الحقوق المتروكة" (copyleft)، ويتجاوز عدد نجومه على GitHub 2,400 نجمة وقت إعداد هذه المراجعة.',
+    leadAnswerBlock: `**TranslateBooksWithLLMs (TBL) هو تطبيق مجاني ومفتوح المصدر يترجم كتبًا كاملة وترجمات مصاحبة ومستندات — EPUB وDOCX وTXT وSRT — باستخدام نموذج مستضاف محليًا عبر [Ollama](https://ollama.com) أو موفر نموذج لغوي كبير سحابي مثل OpenAI أو Gemini أو Mistral أو DeepSeek أو Poe أو OpenRouter.** يتوفر كتطبيق سطح مكتب معبأ لأنظمة Windows وmacOS (معالجات Intel وApple Silicon)، وواجهة ويب مستضافة ذاتيًا، وأداة سطر أوامر، دون حد لحجم الملف بفضل نظام تقسيم ذكي يحافظ على التنسيق ويمكنه استئناف ترجمة متوقفة من نقطة تفتيش. يُرخَّص بموجب AGPL-3.0، وهو ترخيص من نوع "الحقوق المتروكة" (copyleft)، ويتجاوز عدد نجومه على GitHub ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة وقت إعداد هذه المراجعة.`,
     quickAnswerTop: {
       ar: {
         question: 'ما هو TranslateBooksWithLLMs وكم تكلفته؟',
@@ -2029,7 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'من تطوير مطوّر يستخدم اسم المستخدم hydropix على GitHub؛ لم تجد هذه المراجعة أي شركة أو جولة تمويل خلف المشروع',
           'يترجم ملفات EPUB وDOCX وTXT وSRT دون حد لحجم الملف، عبر معالجة مقسّمة قابلة للاستئناف تحافظ على التنسيق والأكواد الزمنية للترجمات المصاحبة',
           'يعمل مجانًا مع نموذج Ollama محلي، أو مع موفرين سحابيين (OpenAI وGemini وMistral وDeepSeek وPoe وOpenRouter وNVIDIA NIM) وأي خادم محلي متوافق مع OpenAI (llama.cpp وLM Studio وvLLM وLocalAI)',
-          'أكثر من 2,400 نجمة على GitHub و319 عملية نسخ (fork) وقت إعداد هذه المراجعة؛ أُنشئ المستودع في 22 مايو 2025',
+          `أكثر من ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة على GitHub و380 عملية نسخ (fork) وقت إعداد هذه المراجعة؛ أُنشئ المستودع في 22 مايو 2025`,
           'يشمل استخراجًا اختياريًا لمسرد المصطلحات، وإعدادات مسبقة قابلة لإعادة الاستخدام لأسلوب الكتابة، ومخرجات تحويل نص إلى كلام عبر Edge-TTS',
         ],
         updatedDate: '2026-09',
@@ -2065,7 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يدعم صيغ EPUB وDOCX وTXT وSRT، دون حد لحجم الملف بفضل تقسيم ذكي قائم على الرموز (tokens) يحافظ على التنسيق والأكواد الزمنية للترجمات المصاحبة',
           'يعمل مجانًا مع نموذج Ollama محلي، أو مع موفرين سحابيين — OpenAI وGoogle Gemini وMistral وDeepSeek وPoe وOpenRouter وNVIDIA NIM — بالإضافة إلى أي خادم محلي متوافق مع OpenAI مثل llama.cpp أو LM Studio أو vLLM',
           'يوفر نظام نقاط تفتيش/استئناف، واستخراجًا اختياريًا لمسرد المصطلحات وأسلوب الكتابة للحفاظ على مصطلحات ونبرة متسقة عبر كتاب كامل، ومخرجات اختيارية لتحويل النص إلى كلام عبر Edge-TTS',
-          'أكثر من 2,400 نجمة على GitHub و319 عملية نسخ (fork) وقت إعداد هذه المراجعة؛ أُنشئ المستودع في 22 مايو 2025',
+          `أكثر من ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة على GitHub و380 عملية نسخ (fork) وقت إعداد هذه المراجعة؛ أُنشئ المستودع في 22 مايو 2025`,
         ],
         callouts: [
           { type: 'note', text: 'تستند هذه المراجعة إلى مستودع GitHub الخاص بـ TranslateBooksWithLLMs وملف README والوثائق، وليس إلى اختبارات مستقلة لجودة الترجمة أجرتها PromptQuorum. يربط المشروع بمعايير قياس جودة ترجمة خاصة به يديرها المجتمع على ويكي GitHub الخاص به — يجب التعامل معها كبيانات أولية منشورة ذاتيًا، وليس كمعيار مدقَّق بشكل مستقل.' },
@@ -2080,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المطوّر: شخص يستخدم اسم المستخدم hydropix على GitHub؛ لم يُنشر أي اسم قانوني أو اسم شركة في المستودع وقت إعداد هذه المراجعة',
           'الترخيص: AGPL-3.0، وهو ترخيص مفتوح المصدر من نوع "الحقوق المتروكة" (copyleft)، تم التأكد منه عبر بيانات الترخيص الوصفية لمستودع GitHub',
           'المستودع: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs)، أُنشئ في 22 مايو 2025',
-          'الحجم: أكثر من 2,400 نجمة على GitHub، و319 عملية نسخ (fork)، و11 مساهمًا، و25 مشكلة (issue) مفتوحة وقت إعداد هذه المراجعة',
+          `الحجم: أكثر من ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة على GitHub، و380 عملية نسخ (fork) وقت إعداد هذه المراجعة`,
           'المحرك الأساسي: خط أنابيب ترجمة مبني بلغة Python يقسّم النص المُدخل، ويرسل كل جزء إلى موفر النموذج اللغوي الذي تُعِدّه، ويعيد تجميع المخرجات مع الحفاظ على البنية',
         ],
         note: 'ملاحظة لإزالة اللبس: وجدت هذه المراجعة نسخة (fork) واحدة على الأقل من هذا المشروع أُعيد نشرها تحت اسم مستخدم مختلف على GitHub بنفس الاسم والوصف (على سبيل المثال، نسخة من المستخدم "Paracehll"). تتعامل هذه المراجعة مع [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs) باعتباره المستودع الأصلي والمرجعي والمُصان بنشاط — فهو يمتلك أقدم تاريخ إنشاء، وأكبر عدد من النجوم، وسجل الإصدارات النشط الموصوف أدناه.',
@@ -2094,9 +2109,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'سلسلة v1.4.x — مايو–أغسطس 2026', whyItMatters: 'وفقًا لقائمة إصدارات GitHub، سلسلة طويلة من الإصدارات الفرعية الصغيرة (من v1.4.1 إلى v1.4.11) حتى منتصف 2026، مما يشير إلى تسليم ثابت وتدريجي للميزات والإصلاحات.' },
           { title: 'v1.5.0 — 2 أغسطس 2026', whyItMatters: 'وفقًا لقائمة إصدارات GitHub، تبدأ سلسلة إصدار فرعي جديدة؛ راجع ملاحظات الإصدار المحددة على GitHub لمعرفة ما تغيّر.' },
           { title: 'v1.5.6–v1.5.9 — 9–24 أغسطس 2026', whyItMatters: 'وفقًا لقائمة إصدارات GitHub، تكرار مستمر على مستوى الإصلاحات الطفيفة طوال شهر أغسطس 2026.' },
-          { title: 'v1.5.10 — 6 سبتمبر 2026: أحدث إصدار موسوم وقت إعداد هذه المراجعة', whyItMatters: 'الإصدار الحالي وقت إعداد هذه المراجعة؛ تطبيق سطح المكتب، ونظام نقاط التفتيش/الاستئناف، واستخراج مسرد المصطلحات والأسلوب، ودعم الموفرين المتعددين الموصوفة في هذه المراجعة، كلها موجودة بحلول هذا الإصدار.' },
+          { title: 'v1.5.10 — 6 سبتمبر 2026', whyItMatters: 'تطبيق سطح المكتب، ونظام نقاط التفتيش/الاستئناف، واستخراج مسرد المصطلحات والأسلوب، ودعم الموفرين المتعددين الموصوفة في هذه المراجعة، كلها موجودة بحلول هذا الإصدار.' },
+          { title: 'v1.7.0–v1.7.2 — 25–27 نوفمبر 2026', whyItMatters: 'سلسلة إصدار فرعي أخرى وفق قائمة إصدارات GitHub؛ راجع ملاحظات الإصدار على GitHub لمعرفة ما تغيّر.' },
+          { title: 'v1.8.0–v1.8.6 — 20–23 ديسمبر 2026: أحدث الإصدارات وقت التحقق', whyItMatters: 'كان الإصدار 1.8.6 أحدث إصدار موسوم عند الاطلاع على قائمة إصدارات GitHub في 26 ديسمبر 2026. لم تختبره PromptQuorum.' },
         ],
-        note: 'لا تلخص هذه المراجعة كل إصدار من الإصدارات الموسومة البالغ عددها نحو 40 إصدارًا على حدة — تحقق من [صفحة الإصدارات الرسمية](https://github.com/hydropix/TranslateBooksWithLLMs/releases) في المستودع لمعرفة التغييرات التفصيلية بين الإصدارات.',
+        note: 'لا تلخص هذه المراجعة كل إصدار من الإصدارات الموسومة على حدة — تحقق من [صفحة الإصدارات الرسمية](https://github.com/hydropix/TranslateBooksWithLLMs/releases) في المستودع لمعرفة التغييرات التفصيلية بين الإصدارات.',
       },
       features: {
         id: 'what-tbl-does',
@@ -2123,11 +2140,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'ترجمة رواية بصيغة EPUB دون اتصال بالإنترنت باستخدام Ollama',
-            content: 'ثبّت [Ollama](https://ollama.com) واسحب نموذجًا (يستخدم المثال الخاص بالوثائق `ollama pull qwen3:14b`)، ثم نزّل تطبيق سطح مكتب TranslateBooksWithLLMs وشغّله، وافتح `localhost:5000` في متصفحك، وأسقط ملف EPUB، واختر لغة المصدر واللغة الهدف، وابدأ المهمة. بما أن Ollama يعالج الطلبات بشكل متسلسل، تسير الترجمة جزءًا تلو الآخر — ولا يُرسَل أي نص من الكتاب أو المستند خارج جهازك أثناء الترجمة، ولا توجد أي تكلفة لكل رمز (token).',
+            content: 'ثبّت [Ollama](https://ollama.com) واسحب نموذجًا (يستخدم المثال الخاص بالوثائق `ollama pull qwen3:14b`)، ثم نزّل تطبيق سطح مكتب TranslateBooksWithLLMs وشغّله، وافتح `localhost:5000` في متصفحك، وأسقط ملف EPUB، واختر لغة المصدر واللغة الهدف، وابدأ المهمة. بما أن TBL يرسل الأجزاء إلى Ollama واحدًا تلو الآخر، تسير الترجمة جزءًا تلو الآخر — ولا يُرسَل أي نص من الكتاب أو المستند خارج جهازك أثناء الترجمة، ولا توجد أي تكلفة لكل رمز (token).',
           },
           {
             title: 'ترجمة دُفعية لملفات ترجمة مصاحبة من سطر الأوامر باستخدام موفر سحابي',
-            content: 'من تثبيت مبني من الكود المصدري، شغّل `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. يدعم الموفرون السحابيون ترجمة الأجزاء المتزامنة عبر `--parallel`، لذا تُترجَم ملفات الترجمة المصاحبة بسرعة أكبر مقارنة بتشغيل المهمة نفسها على خادم Ollama محلي يعالج طلبًا واحدًا في كل مرة.',
+            content: 'من تثبيت مبني من الكود المصدري، شغّل `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. يدعم الموفرون السحابيون ترجمة الأجزاء المتزامنة عبر `--parallel`، لذا تُترجَم ملفات الترجمة المصاحبة بسرعة أكبر مقارنة بتشغيل المهمة نفسها عبر Ollama محليًا، حيث يرسل TBL الأجزاء واحدًا تلو الآخر.',
           },
           {
             title: 'استخراج إعداد مسبق لأسلوب الكتابة من ترجمة مفضّلة وإعادة استخدامه',
@@ -2207,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: 'المنافسون والبدائل',
-        content: '**أدوات ترجمة الكتب المخصصة القائمة على نماذج لغوية كبيرة والعاملة بحجم مستند كامل تمثّل مجالًا ضيقًا ضمن كتالوج مراجعات PromptQuorum الحالي — لا يمتلك TranslateBooksWithLLMs منافسًا قريبًا ومكافئًا من حيث الميزات بين مراجعات FeatureAppPost الحالية على الموقع.** أقرب المقارنات المتاحة هي أدوات أخرى للمستندات والمعرفة تعمل بنماذج لغوية كبيرة محلية وتشترك مع TranslateBooksWithLLMs في التركيز على معالجة مستندات كاملة محليًا، رغم أن أيًا منهما ليس أداة مخصصة للترجمة.',
+        content: '**أدوات ترجمة الكتب المخصصة القائمة على نماذج لغوية كبيرة والعاملة بحجم مستند كامل تمثّل مجالًا ضيقًا ضمن كتالوج مراجعات PromptQuorum الحالي — لا يمتلك TranslateBooksWithLLMs منافسًا قريبًا ومكافئًا من حيث الميزات بين المراجعات الحالية على الموقع.** أقرب المقارنات المتاحة هي أدوات أخرى للمستندات والمعرفة تعمل بنماذج لغوية كبيرة محلية وتشترك مع TranslateBooksWithLLMs في التركيز على معالجة مستندات كاملة محليًا، رغم أن أيًا منهما ليس أداة مخصصة للترجمة.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'تطبيق إشارات مرجعية وملاحظات قابل للاستضافة الذاتية مع وسم وتلخيص وبحث مدعومين بالذكاء الاصطناعي على المستندات المحفوظة', 'Link': '[مراجعة Karakeep](/ar/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': 'مساعد ذكاء اصطناعي شخصي "دماغ ثانٍ" قابل للاستضافة الذاتية ومفتوح المصدر يجيب عن أسئلة حول مستنداتك الخاصة', 'Link': '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review)' },
@@ -2230,10 +2247,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'الخطأ 3: توقّع نفس السرعة من الترجمة المحلية والسحابية',
-            content: 'الترجمة المحلية عبر Ollama تُعالَج بشكل متسلسل — جزء واحد في كل مرة — بغض النظر عن إعداد `PARALLEL_TRANSLATIONS`، لأن نسخة Ollama واحدة تعالج الطلبات بالتسلسل. يدعم الموفرون السحابيون ترجمة الأجزاء المتزامنة عبر `--parallel`، بحسب حدود معدل الطلبات الخاصة بذلك الموفر.',
+            content: 'الترجمة المحلية عبر Ollama تُعالَج بشكل متسلسل — جزء واحد في كل مرة — بغض النظر عن إعداد `PARALLEL_TRANSLATIONS`، لأن TBL يرسل الأجزاء إلى Ollama واحدًا تلو الآخر. يدعم الموفرون السحابيون ترجمة الأجزاء المتزامنة عبر `--parallel`، بحسب حدود معدل الطلبات الخاصة بذلك الموفر.',
           },
           {
-            title: 'الخطأ 4: افتراض أن ضبط النماذج الصغيرة على غرار little-coder ينطبق هنا',
+            title: 'الخطأ 4: افتراض أن التطبيق مضبوط للنماذج المحلية الصغيرة',
             content: 'TranslateBooksWithLLMs خط أنابيب ترجمة عام حول النموذج الذي تصله، وليس أداة مضبوطة أو مُقيَّمة تحديدًا للنماذج المحلية الصغيرة — تعتمد جودة الترجمة على قدرات النموذج الذي تختاره لزوج لغوي معيّن، وهو ما تتناوله معايير قياس ويكي المشروع نفسها حسب اللغة الهدف.',
           },
           {
@@ -2256,7 +2273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما هي موفّرات الخدمة السحابية التي يدعمها TranslateBooksWithLLMs؟', a: 'OpenAI وGoogle Gemini وMistral وDeepSeek وPoe وOpenRouter وNVIDIA NIM، بالإضافة إلى أي خادم محلي متوافق مع OpenAI مثل llama.cpp أو LM Studio أو vLLM، وفقًا لملف README الخاص بالمشروع.' },
           { q: 'ما الترخيص الذي يستخدمه TranslateBooksWithLLMs؟', a: 'AGPL-3.0، وهو ترخيص مفتوح المصدر من نوع "الحقوق المتروكة" (copyleft) يتضمن بندًا خاصًا باستخدام الشبكة. إذا عدّلت الكود وشغّلته كخدمة مستضافة لمستخدمين آخرين، فأنت مُلزَم عمومًا بنشر الكود المصدري المعدَّل الخاص بك أيضًا — اقرأ [نص الترخيص](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE) مباشرة إذا كان هذا ينطبق على استخدامك المخطط له.' },
           { q: 'من طوّر TranslateBooksWithLLMs؟', a: 'مطوّر يستخدم اسم المستخدم hydropix على GitHub، وفقًا لملكية المستودع. لم تجد هذه المراجعة أي اسم قانوني أو اسم شركة منشور، ولا أي دليل على جولة تمويل خلف المشروع.' },
-          { q: "ما أحدث إصدار من TranslateBooksWithLLMs؟", a: "أحدث إصدار من TranslateBooksWithLLMs على GitHub هو 1.7.2، نُشر في 27 نوفمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: "ما أحدث إصدار من TranslateBooksWithLLMs؟", a: "أحدث إصدار من TranslateBooksWithLLMs على GitHub هو 1.8.6، نُشر في 23 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (تم التحقق في 26 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       sources: {
@@ -2304,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 LLM 도서 번역기',
       'Ollama로 책 번역하기',
     ],
-    leadAnswerBlock: '**TranslateBooksWithLLMs(TBL)는 [Ollama](https://ollama.com)를 통해 로컬에서 호스팅되는 모델이나 OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter 같은 클라우드 LLM 제공업체를 사용해 책 전체, 자막, 문서(EPUB, DOCX, TXT, SRT)를 번역하는 무료 오픈소스 애플리케이션입니다.** Windows와 macOS(Intel 및 Apple Silicon)용으로 패키징된 데스크톱 앱, 자체 호스팅 웹 인터페이스, 명령줄 도구로 제공되며, 형식을 보존하면서 중단된 번역을 체크포인트에서 재개할 수 있는 지능형 청크 분할 시스템 덕분에 파일 크기 제한이 없습니다. 저작권 공유(copyleft) 라이선스인 AGPL-3.0 하에 배포되며, 이 리뷰 작성 시점 기준 GitHub 스타 수가 2,400개를 넘습니다.',
+    leadAnswerBlock: `**TranslateBooksWithLLMs(TBL)는 [Ollama](https://ollama.com)를 통해 로컬에서 호스팅되는 모델이나 OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter 같은 클라우드 LLM 제공업체를 사용해 책 전체, 자막, 문서(EPUB, DOCX, TXT, SRT)를 번역하는 무료 오픈소스 애플리케이션입니다.** Windows와 macOS(Intel 및 Apple Silicon)용으로 패키징된 데스크톱 앱, 자체 호스팅 웹 인터페이스, 명령줄 도구로 제공되며, 형식을 보존하면서 중단된 번역을 체크포인트에서 재개할 수 있는 지능형 청크 분할 시스템 덕분에 파일 크기 제한이 없습니다. 저작권 공유(copyleft) 라이선스인 AGPL-3.0 하에 배포되며, 이 리뷰 작성 시점 기준 GitHub 스타 수가 ${starsFor('ko')('translate-books-with-llms', 'bare')}개를 넘습니다.`,
     quickAnswerTop: {
       ko: {
         question: 'TranslateBooksWithLLMs란 무엇이고 비용은 얼마인가요?',
@@ -2314,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GitHub 사용자 이름 hydropix를 사용하는 개발자가 제작했으며, 이 리뷰에서는 프로젝트 뒤에 회사나 투자 유치 사실을 찾지 못했다',
           '파일 크기 제한 없이 EPUB, DOCX, TXT, SRT 파일을 번역하며, 형식과 자막 타임코드를 보존하는 청크 분할 및 재개 가능한 처리 방식을 사용',
           '무료로 로컬 Ollama 모델과 함께 작동하거나, 클라우드 제공업체(OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM) 및 OpenAI 호환 로컬 서버(llama.cpp, LM Studio, vLLM, LocalAI)와도 작동',
-          '이 리뷰 작성 시점 기준 GitHub 스타 2,400개 이상, 포크 319개; 저장소는 2025년 5월 22일에 생성됨',
+          `이 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('translate-books-with-llms', 'bare')}개 이상, 포크 380개; 저장소는 2025년 5월 22일에 생성됨`,
           '선택적 용어집 추출, 재사용 가능한 문체 프리셋, Edge-TTS를 통한 텍스트 음성 변환 출력 포함',
         ],
         updatedDate: '2026-09',
@@ -2350,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EPUB, DOCX, TXT, SRT 형식을 지원하며, 형식과 자막 타임코드를 보존하는 지능적인 토큰 기반 청크 분할 덕분에 파일 크기 제한이 없음',
           '무료로 로컬 Ollama 모델과 함께 작동하거나, OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM 같은 클라우드 제공업체, 그리고 llama.cpp, LM Studio, vLLM 같은 OpenAI 호환 로컬 서버와도 작동',
           '체크포인트/재개 시스템을 갖추고 있으며, 책 한 권 전체에 걸쳐 일관된 용어와 어조를 유지하기 위한 선택적 용어집·문체 추출 기능, Edge-TTS를 통한 선택적 텍스트 음성 변환 출력도 제공',
-          '이 리뷰 작성 시점 기준 GitHub 스타 2,400개 이상, 포크 319개; 저장소는 2025년 5월 22일에 생성됨',
+          `이 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('translate-books-with-llms', 'bare')}개 이상, 포크 380개; 저장소는 2025년 5월 22일에 생성됨`,
         ],
         callouts: [
           { type: 'note', text: '이 리뷰는 TranslateBooksWithLLMs 자체의 GitHub 저장소, README, 문서를 바탕으로 작성되었으며, PromptQuorum이 독립적으로 수행한 번역 품질 테스트에 근거한 것이 아닙니다. 이 프로젝트는 GitHub 위키에 커뮤니티가 관리하는 자체 번역 품질 벤치마크를 링크로 제공하는데, 이는 독립적으로 검증된 벤치마크가 아니라 자체 게시한 1차 데이터로 취급해야 합니다.' },
@@ -2365,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '제작자: GitHub 사용자 이름 hydropix를 사용하는 개발자; 이 리뷰 작성 시점 기준 저장소에 법인명이나 회사명이 공개되어 있지 않음',
           '라이선스: 저작권 공유(copyleft) 오픈소스 라이선스인 AGPL-3.0, GitHub 저장소의 라이선스 메타데이터로 확인됨',
           '저장소: [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs), 2025년 5월 22일 생성',
-          '규모: 이 리뷰 작성 시점 기준 GitHub 스타 2,400개 이상, 포크 319개, 기여자 11명, 미해결 이슈 25개',
+          `규모: 이 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('translate-books-with-llms', 'bare')}개 이상, 포크 380개`,
           '핵심 엔진: 입력 텍스트를 청크로 분할하고, 각 청크를 설정된 LLM 제공업체로 전송한 뒤, 구조를 보존하며 출력을 재조립하는 Python 기반 번역 파이프라인',
         ],
         note: '동명이인 관련 참고 사항: 이 리뷰에서는 동일한 이름과 설명으로 다른 GitHub 사용자 이름 아래 재게시된 이 프로젝트의 포크를 최소 하나 발견했습니다(예: 사용자 "Paracehll"의 포크). 이 리뷰에서는 [github.com/hydropix/TranslateBooksWithLLMs](https://github.com/hydropix/TranslateBooksWithLLMs)를 원본이자 정식이며 적극적으로 유지 관리되는 저장소로 취급합니다. 가장 이른 생성일, 가장 많은 스타 수, 아래에서 설명하는 활발한 릴리스 이력을 갖추고 있기 때문입니다.',
@@ -2379,9 +2396,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'v1.4.x 시리즈 — 2026년 5월~8월', whyItMatters: 'GitHub 릴리스 목록에 따르면 2026년 중반까지 이어진 일련의 마이너 릴리스(v1.4.1~v1.4.11)로, 기능과 수정 사항이 꾸준히 점진적으로 제공되었음을 보여준다.' },
           { title: 'v1.5.0 — 2026년 8월 2일', whyItMatters: 'GitHub 릴리스 목록에 따르면 새로운 마이너 버전 계열이 시작된다. 구체적으로 무엇이 바뀌었는지는 GitHub의 해당 릴리스 노트를 확인할 것.' },
           { title: 'v1.5.6~v1.5.9 — 2026년 8월 9일~24일', whyItMatters: 'GitHub 릴리스 목록에 따르면 2026년 8월 내내 패치 수준의 반복 업데이트가 계속되었다.' },
-          { title: 'v1.5.10 — 2026년 9월 6일: 이 리뷰 작성 시점 기준 가장 최근의 태그된 릴리스', whyItMatters: '이 리뷰 작성 시점의 현재 릴리스로, 이 리뷰에서 설명하는 데스크톱 앱, 체크포인트/재개 시스템, 용어집·문체 추출, 다중 제공업체 지원이 모두 이 버전까지 구현되어 있다.' },
+          { title: 'v1.5.10 — 2026년 9월 6일', whyItMatters: '이 리뷰에서 설명하는 데스크톱 앱, 체크포인트/재개 시스템, 용어집·문체 추출, 다중 제공업체 지원은 이 버전까지 모두 구현되어 있다.' },
+          { title: 'v1.7.0–v1.7.2 — 2026년 11월 25–27일', whyItMatters: 'GitHub 릴리스 목록에 있는 또 하나의 마이너 버전 계열이다. 변경 사항은 GitHub의 릴리스 노트를 확인할 것.' },
+          { title: 'v1.8.0–v1.8.6 — 2026년 12월 20–23일: 확인 시점의 최신 릴리스', whyItMatters: '2026년 12월 26일 GitHub 릴리스 목록을 확인했을 때 1.8.6이 가장 최근의 태그된 릴리스였다. PromptQuorum은 이 버전을 테스트하지 않았다.' },
         ],
-        note: '이 리뷰는 약 40개에 달하는 태그된 릴리스 각각을 개별적으로 요약하지 않습니다. 버전 간의 세부 변경 사항은 저장소의 [공식 릴리스 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases)에서 확인하세요.',
+        note: '이 리뷰는 태그된 릴리스 각각을 개별적으로 요약하지 않습니다. 버전 간의 세부 변경 사항은 저장소의 [공식 릴리스 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases)에서 확인하세요.',
       },
       features: {
         id: 'what-tbl-does',
@@ -2408,11 +2427,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Ollama로 EPUB 소설을 완전히 오프라인에서 번역하기',
-            content: '[Ollama](https://ollama.com)를 설치하고 모델을 내려받습니다(문서 자체 예시는 `ollama pull qwen3:14b`를 사용). TranslateBooksWithLLMs 데스크톱 앱을 다운로드해 실행한 뒤, 브라우저에서 `localhost:5000`을 열고, EPUB 파일을 끌어다 놓고, 원본 언어와 대상 언어를 선택한 뒤 작업을 시작합니다. Ollama가 요청을 직렬 처리하므로 번역은 한 번에 한 청크씩 진행됩니다 — 번역 중에는 책이나 문서 텍스트가 컴퓨터 밖으로 전송되지 않으며, 토큰당 비용도 발생하지 않습니다.',
+            content: '[Ollama](https://ollama.com)를 설치하고 모델을 내려받습니다(문서 자체 예시는 `ollama pull qwen3:14b`를 사용). TranslateBooksWithLLMs 데스크톱 앱을 다운로드해 실행한 뒤, 브라우저에서 `localhost:5000`을 열고, EPUB 파일을 끌어다 놓고, 원본 언어와 대상 언어를 선택한 뒤 작업을 시작합니다. TBL이 청크를 하나씩 Ollama에 보내므로 번역은 한 번에 한 청크씩 진행됩니다 — 번역 중에는 책이나 문서 텍스트가 컴퓨터 밖으로 전송되지 않으며, 토큰당 비용도 발생하지 않습니다.',
           },
           {
             title: '클라우드 제공업체로 명령줄에서 자막 파일을 일괄 번역하기',
-            content: '소스에서 설치한 환경에서 `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`를 실행합니다. 클라우드 제공업체는 `--parallel`을 통한 동시 청크 번역을 지원하므로, 한 번에 하나의 요청만 처리하는 로컬 Ollama 서버에서 동일한 작업을 실행하는 것보다 자막 파일이 더 빠르게 번역됩니다.',
+            content: '소스에서 설치한 환경에서 `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`를 실행합니다. 클라우드 제공업체는 `--parallel`을 통한 동시 청크 번역을 지원하므로, TBL이 청크를 하나씩 보내는 로컬 Ollama에서 동일한 작업을 실행하는 것보다 자막 파일이 더 빠르게 번역됩니다.',
           },
           {
             title: '좋아하는 번역본에서 문체 프리셋을 추출해 재사용하기',
@@ -2492,7 +2511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'competitors',
         itemHeadings: true,
         title: '경쟁 제품과 대안',
-        content: '**문서 전체 규모를 대상으로 한 전용 LLM 도서 번역 도구는 PromptQuorum의 현재 리뷰 카탈로그에서 매우 좁은 틈새 영역이며, 사이트의 기존 FeatureAppPost 리뷰 중 TranslateBooksWithLLMs와 기능적으로 근접한 직접적인 경쟁 상대는 없습니다.** 현재 이용 가능한 가장 가까운 비교 대상은 문서 전체를 로컬에서 처리한다는 TranslateBooksWithLLMs의 강조점을 공유하는 다른 로컬 LLM 기반 문서·지식 도구들이지만, 둘 다 번역 전용 도구는 아닙니다.',
+        content: '**문서 전체 규모를 대상으로 한 전용 LLM 도서 번역 도구는 PromptQuorum의 현재 리뷰 카탈로그에서 매우 좁은 틈새 영역이며, 사이트의 기존 리뷰 중 TranslateBooksWithLLMs와 기능적으로 근접한 직접적인 경쟁 상대는 없습니다.** 현재 이용 가능한 가장 가까운 비교 대상은 문서 전체를 로컬에서 처리한다는 TranslateBooksWithLLMs의 강조점을 공유하는 다른 로컬 LLM 기반 문서·지식 도구들이지만, 둘 다 번역 전용 도구는 아닙니다.',
         rows: [
           { 'Tool': 'Karakeep', 'Best known for': 'AI 기반 태그 지정, 요약, 저장된 문서 검색 기능을 갖춘 자체 호스팅 가능한 북마크·메모 앱', 'Link': '[Karakeep 리뷰](/ko/power-local-llm/karakeep-review)' },
           { 'Tool': 'Khoj', 'Best known for': '자신의 문서에 대한 질문에 답하는 자체 호스팅 가능한 오픈소스 개인 AI "제2의 두뇌"', 'Link': '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review)' },
@@ -2515,10 +2534,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '오해 3: 로컬 번역과 클라우드 번역이 같은 속도일 것이라고 기대하기',
-            content: 'Ollama를 통한 로컬 번역은 `PARALLEL_TRANSLATIONS` 설정과 무관하게 직렬 처리됩니다. 즉 한 번에 한 청크씩 진행되는데, 이는 단일 Ollama 인스턴스가 요청을 순차적으로 처리하기 때문입니다. 클라우드 제공업체는 해당 제공업체 자체의 요청 제한에 따라 `--parallel`을 통한 동시 청크 번역을 지원합니다.',
+            content: 'Ollama를 통한 로컬 번역은 `PARALLEL_TRANSLATIONS` 설정과 무관하게 직렬 처리됩니다. 즉 한 번에 한 청크씩 진행되는데, 이는 TBL이 Ollama에 청크를 하나씩 보내기 때문입니다. 클라우드 제공업체는 해당 제공업체 자체의 요청 제한에 따라 `--parallel`을 통한 동시 청크 번역을 지원합니다.',
           },
           {
-            title: '오해 4: little-coder 방식의 소형 모델 튜닝이 여기에도 적용된다고 가정하기',
+            title: '오해 4: 앱이 소형 로컬 모델에 맞춰 튜닝되었다고 가정하기',
             content: 'TranslateBooksWithLLMs는 연결한 모델을 둘러싼 범용 번역 파이프라인이지, 소형 로컬 모델에 특화되어 튜닝되거나 벤치마크된 도구가 아닙니다. 번역 품질은 특정 언어 쌍에 대해 선택한 모델의 성능에 좌우되며, 이는 프로젝트 자체 위키 벤치마크가 대상 언어별로 다루는 내용입니다.',
           },
           {
@@ -2541,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'TranslateBooksWithLLMs는 어떤 클라우드 제공업체를 지원하나요?', a: '프로젝트 자체 README에 따르면 OpenAI, Google Gemini, Mistral, DeepSeek, Poe, OpenRouter, NVIDIA NIM, 그리고 llama.cpp, LM Studio, vLLM 같은 OpenAI 호환 로컬 서버를 지원합니다.' },
           { q: 'TranslateBooksWithLLMs는 어떤 라이선스를 사용하나요?', a: '네트워크 사용 조항을 포함한 저작권 공유(copyleft) 오픈소스 라이선스인 AGPL-3.0입니다. 코드를 수정해 다른 사용자를 위한 호스팅 서비스로 실행하면 일반적으로 수정된 소스 코드도 함께 공개해야 합니다. 계획 중인 용도에 해당한다면 [라이선스 원문](https://github.com/hydropix/TranslateBooksWithLLMs/blob/main/LICENSE)을 직접 읽어 보세요.' },
           { q: 'TranslateBooksWithLLMs는 누가 만들었나요?', a: '저장소의 소유권 정보에 따르면 GitHub 사용자 이름 hydropix를 사용하는 개발자입니다. 이 리뷰에서는 공개된 법인명이나 회사명, 그리고 이 프로젝트 뒤에 투자 유치가 있었다는 증거를 찾지 못했습니다.' },
-          { q: "TranslateBooksWithLLMs의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2)에 따르면 GitHub의 TranslateBooksWithLLMs 최신 릴리스는 2026년 11월 27일에 공개된 1.7.2입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: "TranslateBooksWithLLMs의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6)에 따르면 GitHub의 TranslateBooksWithLLMs 최신 릴리스는 2026년 12월 23일에 공개된 1.8.6입니다(2026년 12월 26일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       sources: {

@@ -545,3 +545,32 @@
 - [Hugging Face의 FLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B): Apache 2.0 라이선스.
 - [ComfyUI 리뷰](/ko/power-local-llm/comfyui-review): Stable Diffusion 등 이미지 모델용 노드 기반 UI.
 - [로컬 AI 이미지·영상 도구 비교](/ko/power-local-llm/local-llm-images-video-compared): 로컬 생성 앱 개요.
+
+## 2026-12-26 (vs HEAD)
+- SD 3.5 and SDXL weights are on [Hugging Face](https://huggingface.co/stabilityai) under the stabilityai organization. SD 1.5 is available from the community-maintained [stable-diffusion-v1-5 repository](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Stability AI no longer lists
+- [stability-ai/sd3.5 on GitHub](https://github.com/Stability-AI/sd3.5) — Stability AI’s inference code for SD 3.5 and SD 3.
+- [stability-ai/generative-models on GitHub](https://github.com/Stability-AI/generative-models) — Stability AI’s code base for SDXL and its video models.
+- Die Gewichte für SD 3.5 und SDXL liegen auf [Hugging Face](https://huggingface.co/stabilityai) unter stabilityai. SD 1.5 gibt es im von der Community gepflegten [Repository stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5). Öffentliche SD-2.x-Repositories füh
+- [stability-ai/sd3.5 auf GitHub](https://github.com/Stability-AI/sd3.5) — Inferenz-Code von Stability AI für SD 3.5 und SD 3.
+- [stability-ai/generative-models auf GitHub](https://github.com/Stability-AI/generative-models) — Codebasis von Stability AI für SDXL und die Videomodelle.
+- Los pesos de SD 3.5 y SDXL están en [Hugging Face](https://huggingface.co/stabilityai) bajo stabilityai. SD 1.5 está en el [repositorio stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantenido por la comunidad. Stability AI ya no lista repositorios público
+- [stability-ai/sd3.5 en GitHub](https://github.com/Stability-AI/sd3.5) — código de inferencia de Stability AI para SD 3.5 y SD 3.
+- [stability-ai/generative-models en GitHub](https://github.com/Stability-AI/generative-models) — base de código de Stability AI para SDXL y sus modelos de vídeo.
+- Les poids de SD 3.5 et SDXL sont sur [Hugging Face](https://huggingface.co/stabilityai) sous stabilityai. SD 1.5 est disponible dans le [dépôt stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) maintenu par la communauté. Stability AI ne liste plus de dépôts S
+- [stability-ai/sd3.5 sur GitHub](https://github.com/Stability-AI/sd3.5) — code d’inférence de Stability AI pour SD 3.5 et SD 3.
+- [stability-ai/generative-models sur GitHub](https://github.com/Stability-AI/generative-models) — base de code de Stability AI pour SDXL et ses modèles vidéo.
+- SD 3.5とSDXLの重みは[Hugging Face](https://huggingface.co/stabilityai)のstabilityaiにあります。SD 1.5はコミュニティ管理の[stable-diffusion-v1-5リポジトリ](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)から入手できます。Stability AIのSD 2.x公開リポジトリは現在Hugging Faceにありません。推論コードはGitHubにあり、SD 3とSD 3.5は[Stability-AI/sd3.5]
+- [GitHub上のstability-ai/sd3.5](https://github.com/Stability-AI/sd3.5) — SD 3.5とSD 3向けのStability AIの推論コード。
+- [GitHub上のstability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SDXLと動画モデル向けのStability AIのコードベース。
+- Os pesos do SD 3.5 e do SDXL estão no [Hugging Face](https://huggingface.co/stabilityai) em stabilityai. O SD 1.5 está no [repositório stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) mantido pela comunidade. A Stability AI não lista mais repositórios públic
+- [stability-ai/sd3.5 no GitHub](https://github.com/Stability-AI/sd3.5) — código de inferência da Stability AI para SD 3.5 e SD 3.
+- [stability-ai/generative-models no GitHub](https://github.com/Stability-AI/generative-models) — base de código da Stability AI para o SDXL e os modelos de vídeo.
+- أوزان SD 3.5 وSDXL متاحة على [Hugging Face](https://huggingface.co/stabilityai) تحت stabilityai. ويتوفر SD 1.5 في [مستودع stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) الذي يديره المجتمع. لم تعد Stability AI تعرض مستودعات عامة لـ SD 2.x على Hugging Face. 
+- [stability-ai/sd3.5 على GitHub](https://github.com/Stability-AI/sd3.5) — شيفرة الاستدلال من Stability AI لـ SD 3.5 وSD 3.
+- [stability-ai/generative-models على GitHub](https://github.com/Stability-AI/generative-models) — قاعدة شيفرة Stability AI لـ SDXL ونماذج الفيديو.
+- SD 3.5 和 SDXL 权重在 [Hugging Face](https://huggingface.co/stabilityai) 的 stabilityai 下。SD 1.5 可从社区维护的 [stable-diffusion-v1-5 仓库](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)获取。Stability AI 在 Hugging Face 上已不再列出公开的 SD 2.x 仓库。推理代码在 GitHub 上：SD 3 和 SD 3.5 见 [Stability-AI/sd3.5](htt
+- [GitHub上的stability-ai/sd3.5](https://github.com/Stability-AI/sd3.5) — Stability AI面向SD 3.5和SD 3的推理代码。
+- [GitHub上的stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — Stability AI面向SDXL及视频模型的代码库。
+- SD 3.5와 SDXL 가중치는 [Hugging Face](https://huggingface.co/stabilityai)의 stabilityai에 있습니다. SD 1.5는 커뮤니티가 관리하는 [stable-diffusion-v1-5 저장소](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)에서 받을 수 있습니다. Stability AI는 Hugging Face에 SD 2.x 공개 저장소를 더 이상 두고 있지 않습니다. 추론 코드는 GitHub에 있습니다. SD
+- [GitHub의 stability-ai/sd3.5](https://github.com/Stability-AI/sd3.5) — SD 3.5와 SD 3용 Stability AI 추론 코드.
+- [GitHub의 stability-ai/generative-models](https://github.com/Stability-AI/generative-models) — SDXL과 비디오 모델용 Stability AI 코드베이스.

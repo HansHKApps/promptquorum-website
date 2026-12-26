@@ -222,8 +222,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefit': 'Frequent updates',
-            'What it means in real use': 'The version history shows 25 releases from April 2 to October 23.',
-            'Limitation / caveat': 'Only the two latest releases list specific changes; the others read "Bug fixes and performance improvements".',
+            'What it means in real use': 'The version history shows frequent releases from April to December 24, 2026.',
+            'Limitation / caveat': 'Versions 1.32.0 and 1.33.0 listed specific changes; the other recent releases read "Bug fixes and performance improvements".',
           },
         ],
       },
@@ -321,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the latest version of Swerve and when was it updated?',
-            a: 'The iTunes lookup data for the App Store listing showed version 1.36.0, released on December 24, 2026, with the release note "Bug fixes and performance improvements." That was read on December 24, 2026, and it is the version this review covers. The last upstream update is under a month old, so the app is actively maintained.',
+            a: 'The iTunes lookup data for the App Store listing showed version 1.36.0, released on December 24, 2026, with the release note "Bug fixes and performance improvements." That was read on December 24, 2026, and it is the version this review covers. The latest update is recent, so the app is actively maintained.',
           },
           {
             q: 'Has the Swerve privacy notice changed recently?',
@@ -576,8 +576,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vorteil': 'Häufige Updates',
-            'Was das im Alltag bedeutet': 'Die Versionshistorie zeigt 25 Releases vom 2. April bis 23. Oktober.',
-            'Einschränkung / Hinweis': 'Nur die beiden neuesten Releases nennen konkrete Änderungen; die übrigen enthalten nur „Bug fixes and performance improvements“.',
+            'Was das im Alltag bedeutet': 'Die Versionshistorie zeigt häufige Releases von April bis zum 24. Dezember 2026.',
+            'Einschränkung / Hinweis': 'Die Versionen 1.32.0 und 1.33.0 nannten konkrete Änderungen; die übrigen neueren Releases enthalten nur „Bug fixes and performance improvements“.',
           },
         ],
       },
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist die neueste Version von Swerve und wann wurde sie aktualisiert?',
-            a: 'Die iTunes-Lookup-Daten zum App-Store-Eintrag zeigten Version 1.36.0, veröffentlicht am 24. Dezember 2026, mit der Versionsnotiz „Bug fixes and performance improvements“. Das wurde am 24. Dezember 2026 abgerufen; diese Rezension bezieht sich auf diese Version. Das letzte Update des Herstellers ist weniger als einen Monat alt, die App wird also aktiv gepflegt.',
+            a: 'Die iTunes-Lookup-Daten zum App-Store-Eintrag zeigten Version 1.36.0, veröffentlicht am 24. Dezember 2026, mit der Versionsnotiz „Bug fixes and performance improvements“. Das wurde am 24. Dezember 2026 abgerufen; diese Rezension bezieht sich auf diese Version. Das neueste Update ist aktuell, die App wird also aktiv gepflegt.',
           },
           {
             q: 'Hat sich der Datenschutzhinweis von Swerve kürzlich geändert?',
@@ -933,8 +933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Avantage': 'Mises à jour fréquentes',
-            'Ce que cela donne en pratique': 'L’historique montre 25 versions du 2 avril au 23 octobre.',
-            'Limite / réserve': 'Seules les deux dernières versions détaillent des changements ; les autres indiquent seulement « Bug fixes and performance improvements ».',
+            'Ce que cela donne en pratique': 'L’historique montre des versions fréquentes d’avril au 24 décembre 2026.',
+            'Limite / réserve': 'Les versions 1.32.0 et 1.33.0 détaillaient des changements ; les autres versions récentes indiquent seulement « Bug fixes and performance improvements ».',
           },
         ],
       },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle est la dernière version de Swerve et quand a-t-elle été mise à jour ?',
-            a: 'Les données de recherche iTunes de la fiche App Store indiquaient la version 1.36.0, publiée le 24 décembre 2026, avec la note de version « Bug fixes and performance improvements ». Elles ont été lues le 24 décembre 2026, et c’est la version couverte par ce test. La dernière mise à jour de l’éditeur date de moins d’un mois : l’appli est donc activement maintenue.',
+            a: 'Les données de recherche iTunes de la fiche App Store indiquaient la version 1.36.0, publiée le 24 décembre 2026, avec la note de version « Bug fixes and performance improvements ». Elles ont été lues le 24 décembre 2026, et c’est la version couverte par ce test. La dernière mise à jour est récente : l’appli est donc activement maintenue.',
           },
           {
             q: 'L’avis de confidentialité de Swerve a-t-il changé récemment ?',
@@ -1287,8 +1287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '頻繁なアップデート',
-            '実際の使い勝手': 'バージョン履歴には4月2日から10月23日までに25回のリリースがあります。',
-            '制約・注意点': '具体的な変更点が書かれているのは最新2件のみで、それ以外は「Bug fixes and performance improvements」とのみ記載されています。',
+            '実際の使い勝手': 'バージョン履歴には4月から2026年12月24日まで頻繁なリリースがあります。',
+            '制約・注意点': '具体的な変更点が書かれていたのはバージョン1.32.0と1.33.0で、ほかの最近のリリースは「Bug fixes and performance improvements」とのみ記載されています。',
           },
         ],
       },
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerveの最新バージョンはいつ更新されましたか？',
-            a: 'App Store掲載情報のiTunes検索データでは、バージョン1.36.0が2026年12月24日にリリースされており、リリースノートは「Bug fixes and performance improvements」でした。2026年12月24日に確認したもので、このレビューが対象とするバージョンです。開発元の最終更新から1か月たっていないため、アプリは活発に保守されています。',
+            a: 'App Store掲載情報のiTunes検索データでは、バージョン1.36.0が2026年12月24日にリリースされており、リリースノートは「Bug fixes and performance improvements」でした。2026年12月24日に確認したもので、このレビューが対象とするバージョンです。最新の更新は直近のものなので、アプリは活発に保守されています。',
           },
           {
             q: 'Swerveのプライバシー通知は最近変わりましたか？',
@@ -1641,8 +1641,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '更新频繁',
-            '实际使用中的意义': '版本历史显示4月2日至10月23日共有25次发布。',
-            '局限 / 注意事项': '仅最新的两个版本写明了具体改动，其余仅写“Bug fixes and performance improvements”。',
+            '实际使用中的意义': '版本历史显示从4月到2026年12月24日发布频繁。',
+            '局限 / 注意事项': '1.32.0 和 1.33.0 版本写明了具体改动，其他近期版本仅写“Bug fixes and performance improvements”。',
           },
         ],
       },
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve的最新版本是什么，何时更新的？',
-            a: 'App Store页面的iTunes查询数据显示版本为1.36.0，发布于2026年12月24日，更新说明为“Bug fixes and performance improvements”。该数据读取于2026年12月24日，也是本评测对应的版本。开发者最近一次更新距今不到一个月，说明应用仍在积极维护。',
+            a: 'App Store页面的iTunes查询数据显示版本为1.36.0，发布于2026年12月24日，更新说明为“Bug fixes and performance improvements”。该数据读取于2026年12月24日，也是本评测对应的版本。最新一次更新就在近期，说明应用仍在积极维护。',
           },
           {
             q: 'Swerve的隐私声明最近有变化吗？',
@@ -1998,8 +1998,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Ventaja': 'Actualizaciones frecuentes',
-            'Qué significa en el uso real': 'El historial muestra 25 versiones del 2 de abril al 23 de octubre.',
-            'Limitación / salvedad': 'Solo las dos últimas versiones detallan cambios concretos; las demás indican solo «Bug fixes and performance improvements».',
+            'Qué significa en el uso real': 'El historial muestra versiones frecuentes desde abril hasta el 24 de diciembre de 2026.',
+            'Limitación / salvedad': 'Las versiones 1.32.0 y 1.33.0 detallaban cambios concretos; las demás versiones recientes indican solo «Bug fixes and performance improvements».',
           },
         ],
       },
@@ -2097,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la última versión de Swerve y cuándo se actualizó?',
-            a: 'Los datos de consulta de iTunes de la ficha de la App Store mostraban la versión 1.36.0, publicada el 24 de diciembre de 2026, con la nota de versión «Bug fixes and performance improvements». Se leyeron el 24 de diciembre de 2026 y es la versión que cubre esta reseña. La última actualización del desarrollador tiene menos de un mes, así que la app se mantiene activamente.',
+            a: 'Los datos de consulta de iTunes de la ficha de la App Store mostraban la versión 1.36.0, publicada el 24 de diciembre de 2026, con la nota de versión «Bug fixes and performance improvements». Se leyeron el 24 de diciembre de 2026 y es la versión que cubre esta reseña. La última actualización es reciente, así que la app se mantiene activamente.',
           },
           {
             q: '¿Ha cambiado el aviso de privacidad de Swerve recientemente?',
@@ -2352,8 +2352,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Vantagem': 'Atualizações frequentes',
-            'O que significa no uso real': 'O histórico mostra 25 versões de 2 de abril a 23 de outubro.',
-            'Limitação / ressalva': 'Só as duas versões mais recentes detalham mudanças; as demais trazem só «Bug fixes and performance improvements».',
+            'O que significa no uso real': 'O histórico mostra versões frequentes de abril a 24 de dezembro de 2026.',
+            'Limitação / ressalva': 'As versões 1.32.0 e 1.33.0 detalhavam mudanças; as demais versões recentes trazem só «Bug fixes and performance improvements».',
           },
         ],
       },
@@ -2451,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a versão mais recente do Swerve e quando foi atualizada?',
-            a: 'Os dados de consulta do iTunes da página da App Store mostravam a versão 1.36.0, lançada em 24 de dezembro de 2026, com a nota de versão "Bug fixes and performance improvements". Foram lidos em 24 de dezembro de 2026 e é a versão coberta por esta análise. A última atualização do desenvolvedor tem menos de um mês, então o app é mantido ativamente.',
+            a: 'Os dados de consulta do iTunes da página da App Store mostravam a versão 1.36.0, lançada em 24 de dezembro de 2026, com a nota de versão "Bug fixes and performance improvements". Foram lidos em 24 de dezembro de 2026 e é a versão coberta por esta análise. A atualização mais recente é nova, então o app é mantido ativamente.',
           },
           {
             q: 'O aviso de privacidade do Swerve mudou recentemente?',
@@ -2706,8 +2706,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'تحديثات متكررة',
-            'ما تعنيه في الاستخدام الفعلي': 'يُظهر سجل الإصدارات 25 إصدارًا من 2 أبريل إلى 23 أكتوبر.',
-            'القيد / التحفظ': 'الإصداران الأحدث فقط يذكران تغييرات محددة؛ أما البقية فتكتفي بعبارة «Bug fixes and performance improvements».',
+            'ما تعنيه في الاستخدام الفعلي': 'يُظهر سجل الإصدارات إصدارات متكررة من أبريل حتى 24 ديسمبر 2026.',
+            'القيد / التحفظ': 'ذكر الإصداران 1.32.0 و1.33.0 تغييرات محددة؛ أما بقية الإصدارات الأخيرة فتكتفي بعبارة «Bug fixes and performance improvements».',
           },
         ],
       },
@@ -2805,7 +2805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أحدث إصدار من Swerve ومتى جرى تحديثه؟',
-            a: 'أظهرت بيانات بحث iTunes الخاصة بصفحة App Store الإصدار 1.36.0 الذي صدر في 24 ديسمبر 2026، مع ملاحظة الإصدار "Bug fixes and performance improvements". قُرئت هذه البيانات في 24 ديسمبر 2026، وهذا هو الإصدار الذي تغطيه المراجعة. آخر تحديث من المطوّر عمره أقل من شهر، أي أن التطبيق يُصان بنشاط.',
+            a: 'أظهرت بيانات بحث iTunes الخاصة بصفحة App Store الإصدار 1.36.0 الذي صدر في 24 ديسمبر 2026، مع ملاحظة الإصدار "Bug fixes and performance improvements". قُرئت هذه البيانات في 24 ديسمبر 2026، وهذا هو الإصدار الذي تغطيه المراجعة. أحدث تحديث حديث العهد، أي أن التطبيق يُصان بنشاط.',
           },
           {
             q: 'هل تغيّر إشعار الخصوصية في Swerve مؤخرًا؟',
@@ -3060,8 +3060,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '잦은 업데이트',
-            '실제 사용에서의 의미': '버전 기록에 4월 2일부터 10월 23일까지 25번의 릴리스가 있습니다.',
-            '한계 / 주의점': '구체적인 변경 내용이 적힌 것은 최신 두 버전뿐이고, 나머지는 "Bug fixes and performance improvements"만 적혀 있습니다.',
+            '실제 사용에서의 의미': '버전 기록에는 4월부터 2026년 12월 24일까지 릴리스가 자주 있습니다.',
+            '한계 / 주의점': '구체적인 변경 내용이 적힌 것은 1.32.0과 1.33.0 버전이고, 다른 최근 버전은 "Bug fixes and performance improvements"만 적혀 있습니다.',
           },
         ],
       },
@@ -3159,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve의 최신 버전은 무엇이며 언제 업데이트되었습니까?',
-            a: 'App Store 페이지의 iTunes 조회 데이터에는 2026년 12월 24일에 출시된 버전 1.36.0이 표시되었고, 릴리스 노트는 "Bug fixes and performance improvements"였습니다. 2026년 12월 24일에 확인한 값이며 이 리뷰가 다루는 버전입니다. 개발사의 마지막 업데이트가 한 달이 지나지 않았으므로 앱은 활발히 관리되고 있습니다.',
+            a: 'App Store 페이지의 iTunes 조회 데이터에는 2026년 12월 24일에 출시된 버전 1.36.0이 표시되었고, 릴리스 노트는 "Bug fixes and performance improvements"였습니다. 2026년 12월 24일에 확인한 값이며 이 리뷰가 다루는 버전입니다. 최신 업데이트가 최근의 것이므로 앱은 활발히 관리되고 있습니다.',
           },
           {
             q: 'Swerve의 개인정보 고지가 최근 바뀌었습니까?',

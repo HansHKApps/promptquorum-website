@@ -345,7 +345,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B (~8.4 GB), or 7-8B at Q5/Q8 for higher quality', gpu: 'RTX 3060 12 GB, RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14B at Q5/Q8, or 22B-class (~13 GB)', gpu: 'RTX 4060 Ti 16 GB, RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B (~18 GB, our top pick for 24 GB cards)', gpu: 'RTX 4090, RTX 3090' },
-    { vram: '32 GB', model: '22-32B at full precision, or one card in a dual-GPU 70B rig', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22-27B at Q8, or one card in a dual-GPU 70B rig', gpu: 'RTX 5090' },
     { vram: '48 GB', model: '70B models at Q4 (~42 GB); Q5 (~50 GB) does not fit', gpu: '2x RTX 4090, RTX 6000 Ada' },
   ],
   de: [
@@ -354,7 +354,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B (~8,4 GB), oder 7-8B bei Q5/Q8 für höhere Qualität', gpu: 'RTX 3060 12 GB, RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14B bei Q5/Q8, oder 22B-Klasse (~13 GB)', gpu: 'RTX 4060 Ti 16 GB, RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B (~18 GB, unsere Top-Empfehlung für 24-GB-Karten)', gpu: 'RTX 4090, RTX 3090' },
-    { vram: '32 GB', model: '22-32B in voller Präzision, oder 1 Karte im Dual-GPU-70B-Rig', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22-27B in Q8, oder 1 Karte im Dual-GPU-70B-Rig', gpu: 'RTX 5090' },
     { vram: '48 GB', model: '70B-Modelle bei Q4 (~42 GB); Q5 (~50 GB) passt nicht', gpu: '2x RTX 4090, RTX 6000 Ada' },
   ],
   fr: [
@@ -363,7 +363,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 Go', model: 'Qwen3 14B (~8,4 Go), ou 7-8B en Q5/Q8 pour + de qualité', gpu: 'RTX 3060 12 Go, RTX 4070' },
     { vram: '16 Go', model: 'Qwen3 14B en Q5/Q8, ou classe 22B (~13 Go)', gpu: 'RTX 4060 Ti 16 Go, RTX 4080' },
     { vram: '24 Go', model: 'Qwen3.8-27B (~18 Go, notre premier choix pour les cartes de 24 Go)', gpu: 'RTX 4090, RTX 3090' },
-    { vram: '32 Go', model: '22-32B pleine précision, ou 1 carte d\'un rig double-GPU 70B', gpu: 'RTX 5090' },
+    { vram: '32 Go', model: '22-27B en Q8, ou 1 carte d\'un rig double-GPU 70B', gpu: 'RTX 5090' },
     { vram: '48 Go', model: 'Modèles 70B en Q4 (~42 Go) ; le Q5 (~50 Go) ne tient pas', gpu: '2x RTX 4090, RTX 6000 Ada' },
   ],
   ja: [
@@ -372,7 +372,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B（約8.4 GB）、または高品質重視なら7〜8BをQ5/Q8で', gpu: 'RTX 3060 12GB、RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14BをQ5/Q8で、または22Bクラス（約13 GB）', gpu: 'RTX 4060 Ti 16GB、RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B（約18 GB、24 GBカードの第一候補）', gpu: 'RTX 4090、RTX 3090' },
-    { vram: '32 GB', model: '22〜32Bをフル精度で、または70B用デュアルGPU構成の1枚として', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22〜27BをQ8で、または70B用デュアルGPU構成の1枚として', gpu: 'RTX 5090' },
     { vram: '48 GB', model: '70BモデルをQ4で（約42 GB）、Q5（約50 GB）は収まりません', gpu: '2枚のRTX 4090、RTX 6000 Ada' },
   ],
   zh: [
@@ -381,7 +381,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B（约8.4 GB），或追求更高质量选7-8B的Q5/Q8', gpu: 'RTX 3060 12GB、RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14B用Q5/Q8，或22B级别（约13 GB）', gpu: 'RTX 4060 Ti 16GB、RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B（约18 GB，24 GB显卡的首选）', gpu: 'RTX 4090、RTX 3090' },
-    { vram: '32 GB', model: '22-32B全精度运行，或作为双卡70B方案中的一张显卡', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22-27B以Q8运行，或作为双卡70B方案中的一张显卡', gpu: 'RTX 5090' },
     { vram: '48 GB', model: '70B模型用Q4（约42 GB），Q5（约50 GB）放不下', gpu: '2张RTX 4090、RTX 6000 Ada' },
   ],
   es: [
@@ -390,7 +390,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B (~8.4 GB), o 7-8B en Q5/Q8 para mayor calidad', gpu: 'RTX 3060 12 GB, RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14B en Q5/Q8, o clase 22B (~13 GB)', gpu: 'RTX 4060 Ti 16 GB, RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B (~18 GB, nuestra primera opción para tarjetas de 24 GB)', gpu: 'RTX 4090, RTX 3090' },
-    { vram: '32 GB', model: '22-32B a máx. precisión, o 1 tarjeta de equipo doble-GPU 70B', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22-27B en Q8, o 1 tarjeta de equipo doble-GPU 70B', gpu: 'RTX 5090' },
     { vram: '48 GB', model: 'Modelos 70B en Q4 (~42 GB); Q5 (~50 GB) no cabe', gpu: '2x RTX 4090, RTX 6000 Ada' },
   ],
   pt: [
@@ -399,7 +399,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B (~8,4 GB), ou 7-8B em Q5/Q8 para mais qualidade', gpu: 'RTX 3060 12 GB, RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14B em Q5/Q8, ou classe 22B (~13 GB)', gpu: 'RTX 4060 Ti 16 GB, RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B (~18 GB, nossa primeira escolha para placas de 24 GB)', gpu: 'RTX 4090, RTX 3090' },
-    { vram: '32 GB', model: '22-32B em precisão total, ou 1 placa de setup dual-GPU 70B', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22-27B em Q8, ou 1 placa de setup dual-GPU 70B', gpu: 'RTX 5090' },
     { vram: '48 GB', model: 'Modelos 70B em Q4 (~42 GB); Q5 (~50 GB) não cabe', gpu: '2x RTX 4090, RTX 6000 Ada' },
   ],
   ko: [
@@ -408,7 +408,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '12 GB', model: 'Qwen3 14B (~8.4 GB), 또는 고품질을 원하면 7-8B를 Q5/Q8로', gpu: 'RTX 3060 12GB, RTX 4070' },
     { vram: '16 GB', model: 'Qwen3 14B를 Q5/Q8로, 또는 22B급 (~13 GB)', gpu: 'RTX 4060 Ti 16GB, RTX 4080' },
     { vram: '24 GB', model: 'Qwen3.8-27B (~18 GB, 24 GB 카드의 1순위)', gpu: 'RTX 4090, RTX 3090' },
-    { vram: '32 GB', model: '22-32B를 완전한 정밀도로, 또는 듀얼 GPU 70B 구성의 카드 한 장으로', gpu: 'RTX 5090' },
+    { vram: '32 GB', model: '22-27B를 Q8로, 또는 듀얼 GPU 70B 구성의 카드 한 장으로', gpu: 'RTX 5090' },
     { vram: '48 GB', model: '70B 모델을 Q4로 (~42 GB), Q5(~50 GB)는 들어가지 않음', gpu: '2x RTX 4090, RTX 6000 Ada' },
   ],
   ar: [
@@ -417,7 +417,7 @@ export const HUB_VRAM_TIER_ROWS: Record<string, { vram: string; model: string; g
     { vram: '⁨12 GB⁩', model: 'Qwen3 14B (⁨~8.4 GB⁩)، أو 7-8B بجودة ⁨Q5/Q8⁩ لأداء أعلى', gpu: '⁨RTX 3060 12GB, RTX 4070⁩' },
     { vram: '⁨16 GB⁩', model: 'Qwen3 14B بجودة ⁨Q5/Q8⁩، أو فئة 22B (⁨~13 GB⁩)', gpu: '⁨RTX 4060 Ti 16GB, RTX 4080⁩' },
     { vram: '⁨24 GB⁩', model: '⁨Qwen3.8-27B⁩ (~⁨18 GB⁩، خيارنا الأول لبطاقات ⁨24 GB⁩)', gpu: '⁨RTX 4090, RTX 3090⁩' },
-    { vram: '⁨32 GB⁩', model: '22-32B بدقة كاملة، أو بطاقة واحدة في نظام مزدوج ⁨GPU⁩ لـ70B', gpu: '⁨RTX 5090⁩' },
+    { vram: '⁨32 GB⁩', model: '22-27B بتكميم ⁨Q8⁩، أو بطاقة واحدة في نظام مزدوج ⁨GPU⁩ لـ70B', gpu: '⁨RTX 5090⁩' },
     { vram: '⁨48 GB⁩', model: 'نماذج ⁨70B⁩ بتكميم ⁨Q4⁩ (~⁨42 GB⁩)؛ لا يتسع ⁨Q5⁩ (~⁨50 GB⁩)', gpu: '⁨2x RTX 4090, RTX 6000 Ada⁩' },
   ],
 }
@@ -1146,7 +1146,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'How much VRAM do I need for a local LLM?',
-      a: '8 GB of VRAM runs 7–8B models at Q4 quantization (about 5 GB of weights). 16 GB handles 13–14B models comfortably. A 70B model needs about 42 GB for its Q4 weights, so a 48 GB setup (for example two RTX 4090s) is the practical minimum. Apple Silicon unified memory counts as VRAM, minus the 8 GB macOS keeps for itself.'
+      a: '8 GB of VRAM runs 7–8B models at Q4 quantization (about 5 GB of weights). 16 GB handles 13–14B models comfortably. A 70B model needs about 42 GB for its Q4 weights, so a 48 GB setup (for example two RTX 4090s) is the practical minimum. On Apple Silicon, macOS lets the GPU use roughly two-thirds to three-quarters of unified memory by default (estimate).'
     },
     {
       q: 'What is the difference between Ollama and LM Studio?',
@@ -1204,7 +1204,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'Wie viel VRAM benötige ich für ein lokales LLM?',
-      a: '8 GB VRAM führen 7–8B-Modelle bei Q4-Quantisierung aus (etwa 5 GB Gewichte). 16 GB verarbeiten 13–14B-Modelle komfortabel. Ein 70B-Modell braucht für seine Q4-Gewichte etwa 42 GB; ein Aufbau mit 48 GB (z. B. zwei RTX 4090) ist daher das praktische Minimum. Apple-Silicon-Unified-Memory zählt als VRAM, abzüglich der 8 GB, die macOS für sich behält.'
+      a: '8 GB VRAM führen 7–8B-Modelle bei Q4-Quantisierung aus (etwa 5 GB Gewichte). 16 GB verarbeiten 13–14B-Modelle komfortabel. Ein 70B-Modell braucht für seine Q4-Gewichte etwa 42 GB; ein Aufbau mit 48 GB (z. B. zwei RTX 4090) ist daher das praktische Minimum. Auf Apple Silicon darf die GPU unter macOS standardmäßig etwa zwei Drittel bis drei Viertel des Unified Memory nutzen (Schätzung).'
     },
     {
       q: 'Was ist der Unterschied zwischen Ollama und LM Studio?',
@@ -1270,7 +1270,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'De combien de VRAM ai-je besoin pour un LLM local ?',
-      a: '8 GB de VRAM exécutent des modèles 7–8B en quantification Q4 (environ 5 GB de poids). 16 GB gèrent confortablement les modèles 13–14B. Un modèle 70B demande environ 42 GB pour ses poids Q4 ; une configuration de 48 GB (par exemple deux RTX 4090) est donc le minimum pratique. La mémoire unifiée Apple Silicon compte comme VRAM, moins les 8 Go que macOS garde pour lui.'
+      a: '8 GB de VRAM exécutent des modèles 7–8B en quantification Q4 (environ 5 GB de poids). 16 GB gèrent confortablement les modèles 13–14B. Un modèle 70B demande environ 42 GB pour ses poids Q4 ; une configuration de 48 GB (par exemple deux RTX 4090) est donc le minimum pratique. Sur Apple Silicon, macOS laisse le GPU utiliser par défaut environ deux tiers à trois quarts de la mémoire unifiée (estimation).'
     },
     {
       q: 'Quelle est la différence entre Ollama et LM Studio ?',
@@ -1328,7 +1328,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'ローカルLLMにはどの程度のVRAMが必要ですか？',
-      a: '8 GB VRAMでQ4量子化の7〜8Bモデル（重みは約5 GB）を実行できます。16 GBなら13〜14Bモデルを快適に動かせます。70BモデルはQ4の重みだけで約42 GBが必要なため、48 GB構成（例：RTX 4090を2枚）が現実的な最小ラインです。Apple SiliconのUnified MemoryはVRAMとして数えられますが、macOSが確保する8 GBは差し引きます。'
+      a: '8 GB VRAMでQ4量子化の7〜8Bモデル（重みは約5 GB）を実行できます。16 GBなら13〜14Bモデルを快適に動かせます。70BモデルはQ4の重みだけで約42 GBが必要なため、48 GB構成（例：RTX 4090を2枚）が現実的な最小ラインです。Apple Siliconでは、macOSが既定でGPUに割り当てるのはユニファイドメモリの約3分の2～4分の3です（推定）。'
     },
     {
       q: 'OllamaとLM Studioの違いは何ですか？',
@@ -1386,7 +1386,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '本地LLM需要多少VRAM？',
-      a: '8 GB VRAM可运行Q4量化的7–8B模型（权重约5 GB）。16 GB可流畅运行13–14B模型。70B模型的Q4权重约需42 GB，因此48 GB配置（例如两张RTX 4090）是实际可行的最低要求。Apple Silicon统一内存可计为VRAM，但需扣除macOS自身保留的8 GB。'
+      a: '8 GB VRAM可运行Q4量化的7–8B模型（权重约5 GB）。16 GB可流畅运行13–14B模型。70B模型的Q4权重约需42 GB，因此48 GB配置（例如两张RTX 4090）是实际可行的最低要求。在Apple Silicon上，macOS默认允许GPU使用约三分之二到四分之三的统一内存（估算）。'
     },
     {
       q: 'Ollama和LM Studio有什么区别？',
@@ -1444,7 +1444,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '¿Cuánta VRAM necesito para un LLM local?',
-      a: '8 GB de VRAM ejecutan modelos 7–8B con cuantización Q4 (unos 5 GB de pesos). 16 GB gestionan modelos 13–14B cómodamente. Un modelo 70B necesita unos 42 GB para sus pesos Q4, así que una configuración de 48 GB (por ejemplo, dos RTX 4090) es el mínimo práctico. La memoria unificada de Apple Silicon cuenta como VRAM, menos los 8 GB que macOS se reserva.'
+      a: '8 GB de VRAM ejecutan modelos 7–8B con cuantización Q4 (unos 5 GB de pesos). 16 GB gestionan modelos 13–14B cómodamente. Un modelo 70B necesita unos 42 GB para sus pesos Q4, así que una configuración de 48 GB (por ejemplo, dos RTX 4090) es el mínimo práctico. En Apple Silicon, macOS deja que la GPU use por defecto entre dos tercios y tres cuartos de la memoria unificada (estimación).'
     },
     {
       q: '¿Cuál es la diferencia entre Ollama y LM Studio?',
@@ -1502,7 +1502,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'Quanta VRAM eu preciso para um LLM local?',
-      a: '8 GB de VRAM rodam modelos 7–8B com quantização Q4 (cerca de 5 GB de pesos). 16 GB lidam com modelos 13–14B confortavelmente. Um modelo 70B precisa de cerca de 42 GB para os pesos Q4, então uma configuração de 48 GB (por exemplo, duas RTX 4090) é o mínimo prático. A memória unificada do Apple Silicon conta como VRAM, menos os 8 GB que o macOS reserva para si.'
+      a: '8 GB de VRAM rodam modelos 7–8B com quantização Q4 (cerca de 5 GB de pesos). 16 GB lidam com modelos 13–14B confortavelmente. Um modelo 70B precisa de cerca de 42 GB para os pesos Q4, então uma configuração de 48 GB (por exemplo, duas RTX 4090) é o mínimo prático. No Apple Silicon, o macOS deixa a GPU usar por padrão cerca de dois terços a três quartos da memória unificada (estimativa).'
     },
     {
       q: 'Qual é a diferença entre Ollama e LM Studio?',
@@ -1560,7 +1560,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '로컬 LLM에는 VRAM이 얼마나 필요합니까?',
-      a: '8 GB VRAM으로 Q4 양자화의 7~8B 모델(가중치 약 5 GB)을 실행할 수 있습니다. 16 GB면 13~14B 모델을 여유 있게 처리합니다. 70B 모델은 Q4 가중치만 약 42 GB가 필요하므로 48 GB 구성(예: RTX 4090 두 장)이 현실적인 최소 사양입니다. Apple Silicon의 통합 메모리는 VRAM으로 계산되지만, macOS가 자체적으로 확보하는 8 GB는 제외해야 합니다.'
+      a: '8 GB VRAM으로 Q4 양자화의 7~8B 모델(가중치 약 5 GB)을 실행할 수 있습니다. 16 GB면 13~14B 모델을 여유 있게 처리합니다. 70B 모델은 Q4 가중치만 약 42 GB가 필요하므로 48 GB 구성(예: RTX 4090 두 장)이 현실적인 최소 사양입니다. Apple Silicon에서는 macOS가 기본적으로 통합 메모리의 약 3분의 2~4분의 3을 GPU에 할당합니다(추정).'
     },
     {
       q: 'Ollama와 LM Studio의 차이는 무엇입니까?',
@@ -1618,7 +1618,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'كم ⁨VRAM⁩ أحتاج للنموذج اللغوي المحلي؟',
-      a: 'تشغّل ⁨8 GB VRAM⁩ نماذج 7-⁨8B⁩ بتكميم ⁨Q4⁩ (نحو ⁨5 GB⁩ للأوزان). وتتعامل ⁨16 GB⁩ مع نماذج 13-⁨14B⁩ بسهولة. ويحتاج نموذج ⁨70B⁩ إلى نحو ⁨42 GB⁩ لأوزانه بتكميم ⁨Q4⁩، لذا فإن إعدادًا بذاكرة ⁨48 GB⁩ (مثل بطاقتَي ⁨RTX 4090⁩) هو الحد الأدنى العملي. الذاكرة الموحّدة في ⁨Apple Silicon⁩ تُحتسب كـ⁨VRAM⁩ بعد خصم ⁨8 GB⁩ يحتفظ بها ⁨macOS⁩ لنفسه.'
+      a: 'تشغّل ⁨8 GB VRAM⁩ نماذج 7-⁨8B⁩ بتكميم ⁨Q4⁩ (نحو ⁨5 GB⁩ للأوزان). وتتعامل ⁨16 GB⁩ مع نماذج 13-⁨14B⁩ بسهولة. ويحتاج نموذج ⁨70B⁩ إلى نحو ⁨42 GB⁩ لأوزانه بتكميم ⁨Q4⁩، لذا فإن إعدادًا بذاكرة ⁨48 GB⁩ (مثل بطاقتَي ⁨RTX 4090⁩) هو الحد الأدنى العملي. وفي ⁨Apple Silicon⁩ يتيح ⁨macOS⁩ افتراضيًا للمعالج الرسومي استخدام نحو الثلثين إلى ثلاثة أرباع الذاكرة الموحّدة (تقدير).'
     },
     {
       q: 'ما الفرق بين ⁨Ollama⁩ و⁨LM Studio⁩؟',
@@ -1908,7 +1908,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'How much RAM do I need to run a local LLM?',
-      a: 'Minimum: 8 GB RAM to run a 7B model at Q4 quantization. Recommended: 16 GB for 13B models and about 48 GB for 70B models (about 42 GB of Q4 weights plus headroom). On a Mac, unified memory is shared with macOS, which needs at least 8 GB, so subtract 8 GB from the total — a Mac with 24 GB has about 16 GB usable and runs a 13B model well, and a 70B model at Q4 needs a 64 GB Mac. GPU VRAM is equivalent to RAM for GPU inference.'
+      a: 'Minimum: 8 GB RAM to run a 7B model at Q4 quantization. Recommended: 16 GB for 13B models and about 48 GB for 70B models (about 42 GB of Q4 weights plus headroom). On a Mac, macOS lets the GPU use roughly two-thirds to three-quarters of unified memory by default (estimate) — a Mac with 24 GB has about 16–18 GB usable and runs a 13B model well, and a 70B model at Q4 needs a 64 GB Mac. GPU VRAM is equivalent to RAM for GPU inference.'
     },
     {
       q: 'How do I run a local LLM?',
@@ -1934,7 +1934,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'Wie viel RAM benötige ich für ein lokales LLM?',
-      a: 'Minimum: 8 GB RAM für ein 7B-Modell in Q4-Quantisierung. Empfohlen: 16 GB für 13B-Modelle und etwa 48 GB für 70B-Modelle (rund 42 GB Q4-Gewichte plus Reserve). Beim Mac teilen sich macOS und Modell den Unified Memory, und macOS braucht mindestens 8 GB: Ziehen Sie daher pauschal 8 GB vom Gesamtspeicher ab — ein Mac mit 24 GB hat etwa 16 GB nutzbar und führt ein 13B-Modell gut aus, ein 70B-Modell in Q4 braucht einen Mac mit 64 GB. Bei GPU-Inferenz entspricht der VRAM dem RAM.'
+      a: 'Minimum: 8 GB RAM für ein 7B-Modell in Q4-Quantisierung. Empfohlen: 16 GB für 13B-Modelle und etwa 48 GB für 70B-Modelle (rund 42 GB Q4-Gewichte plus Reserve). Beim Mac darf die GPU unter macOS standardmäßig etwa zwei Drittel bis drei Viertel des Unified Memory nutzen (Schätzung) — ein Mac mit 24 GB hat etwa 16–18 GB nutzbar und führt ein 13B-Modell gut aus, ein 70B-Modell in Q4 braucht einen Mac mit 64 GB. Bei GPU-Inferenz entspricht der VRAM dem RAM.'
     },
     {
       q: 'Wie führe ich ein lokales LLM aus?',
@@ -1960,7 +1960,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'Combien de RAM faut-il pour exécuter un LLM local ?',
-      a: 'Minimum : 8 Go de RAM pour un modèle 7B en quantification Q4. Recommandé : 16 Go pour les modèles 13B et environ 48 Go pour les modèles 70B (environ 42 Go de poids Q4 plus une marge). Sur un Mac, la mémoire unifiée est partagée avec macOS, qui en réclame au moins 8 Go : retranchez donc 8 Go du total — un Mac avec 24 Go offre environ 16 Go utilisables et exécute bien un modèle 13B, tandis qu\'un modèle 70B en Q4 exige un Mac de 64 Go. Le VRAM du GPU équivaut à la RAM pour l\'inférence GPU.'
+      a: 'Minimum : 8 Go de RAM pour un modèle 7B en quantification Q4. Recommandé : 16 Go pour les modèles 13B et environ 48 Go pour les modèles 70B (environ 42 Go de poids Q4 plus une marge). Sur un Mac, macOS laisse le GPU utiliser par défaut environ deux tiers à trois quarts de la mémoire unifiée (estimation) — un Mac avec 24 Go offre environ 16 à 18 Go utilisables et exécute bien un modèle 13B, tandis qu\'un modèle 70B en Q4 exige un Mac de 64 Go. Le VRAM du GPU équivaut à la RAM pour l\'inférence GPU.'
     },
     {
       q: 'Comment exécuter un LLM local ?',
@@ -1986,7 +1986,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'ローカルLLMの実行にはどれくらいのRAMが必要ですか?',
-      a: '最低: 7BモデルをQ4量子化で実行するには8GB RAM。推奨: 13Bモデルには16GB、70Bモデルには約48GB（Q4の重み約42GBに余裕分を加えた量）。Macではユニファイドメモリを macOS と共有し、macOS には最低 8GB が必要なため、合計から 8GB を差し引いて考えます — 24GBのMacなら使用可能は約16GBで13Bモデルを問題なく実行でき、70BモデルをQ4で動かすには64GBのMacが必要です。GPU推論の場合、GPU VRAMはRAMと同等です。'
+      a: '最低: 7BモデルをQ4量子化で実行するには8GB RAM。推奨: 13Bモデルには16GB、70Bモデルには約48GB（Q4の重み約42GBに余裕分を加えた量）。MacではmacOSが既定でユニファイドメモリの約3分の2～4分の3をGPUに割り当てます（推定） — 24GBのMacなら使用可能は約16～18GBで13Bモデルを問題なく実行でき、70BモデルをQ4で動かすには64GBのMacが必要です。GPU推論の場合、GPU VRAMはRAMと同等です。'
     },
     {
       q: 'ローカルLLMはどうやって実行しますか?',
@@ -2012,7 +2012,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: '运行本地LLM需要多少RAM?',
-      a: '最低要求:8 GB RAM可运行Q4量化的7B模型。推荐配置:13B模型需16 GB,70B模型需约48 GB(Q4权重约42 GB再加余量)。Mac的统一内存与macOS共享，而macOS至少需要8 GB，因此应从总内存中扣除8 GB——配备24 GB内存的Mac约有16 GB可用，可流畅运行13B模型；70B模型的Q4量化需要64 GB的Mac。对于GPU推理,GPU VRAM相当于RAM。'
+      a: '最低要求:8 GB RAM可运行Q4量化的7B模型。推荐配置:13B模型需16 GB,70B模型需约48 GB(Q4权重约42 GB再加余量)。在Mac上，macOS默认允许GPU使用约三分之二到四分之三的统一内存（估算）——配备24 GB内存的Mac约有16–18 GB可用，可流畅运行13B模型；70B模型的Q4量化需要64 GB的Mac。对于GPU推理,GPU VRAM相当于RAM。'
     },
     {
       q: '如何运行本地LLM?',
@@ -2038,7 +2038,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: '¿Cuánta RAM necesito para ejecutar un LLM local?',
-      a: 'Mínimo: 8 GB de RAM para un modelo 7B con cuantización Q4. Recomendado: 16 GB para modelos 13B y unos 48 GB para modelos 70B (unos 42 GB de pesos Q4 más margen). En un Mac, la memoria unificada se comparte con macOS, que necesita al menos 8 GB: resta 8 GB del total — un Mac con 24 GB tiene unos 16 GB utilizables y ejecuta bien un modelo 13B, y un modelo 70B en Q4 necesita un Mac de 64 GB. La VRAM de la GPU equivale a la RAM en inferencia por GPU.'
+      a: 'Mínimo: 8 GB de RAM para un modelo 7B con cuantización Q4. Recomendado: 16 GB para modelos 13B y unos 48 GB para modelos 70B (unos 42 GB de pesos Q4 más margen). En un Mac, macOS deja que la GPU use por defecto entre dos tercios y tres cuartos de la memoria unificada (estimación) — un Mac con 24 GB tiene unos 16–18 GB utilizables y ejecuta bien un modelo 13B, y un modelo 70B en Q4 necesita un Mac de 64 GB. La VRAM de la GPU equivale a la RAM en inferencia por GPU.'
     },
     {
       q: '¿Cómo ejecuto un LLM local?',
@@ -2064,7 +2064,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'Quanta RAM eu preciso para rodar um LLM local?',
-      a: 'Mínimo: 8 GB de RAM para um modelo 7B com quantização Q4. Recomendado: 16 GB para modelos 13B e cerca de 48 GB para modelos 70B (cerca de 42 GB de pesos Q4 mais margem). No Mac, a memória unificada é compartilhada com o macOS, que precisa de pelo menos 8 GB: subtraia 8 GB do total — um Mac com 24 GB tem cerca de 16 GB utilizáveis e roda bem um modelo 13B, e um modelo 70B em Q4 exige um Mac de 64 GB. A VRAM da GPU equivale à RAM na inferência por GPU.'
+      a: 'Mínimo: 8 GB de RAM para um modelo 7B com quantização Q4. Recomendado: 16 GB para modelos 13B e cerca de 48 GB para modelos 70B (cerca de 42 GB de pesos Q4 mais margem). No Mac, o macOS deixa a GPU usar por padrão cerca de dois terços a três quartos da memória unificada (estimativa) — um Mac com 24 GB tem cerca de 16–18 GB utilizáveis e roda bem um modelo 13B, e um modelo 70B em Q4 exige um Mac de 64 GB. A VRAM da GPU equivale à RAM na inferência por GPU.'
     },
     {
       q: 'Como eu rodo um LLM local?',
@@ -2090,7 +2090,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: '로컬 LLM을 실행하려면 RAM이 얼마나 필요합니까?',
-      a: '최소: Q4 양자화의 7B 모델에 8 GB RAM. 권장: 13B 모델에 16 GB, 70B 모델에 약 48 GB(Q4 가중치 약 42 GB에 여유분 추가). Mac의 통합 메모리는 macOS와 공유되며 macOS에는 최소 8 GB가 필요하므로 전체에서 8 GB를 뺍니다 — 24 GB Mac은 약 16 GB를 쓸 수 있어 13B 모델을 잘 실행하고, Q4 70B 모델에는 64 GB Mac이 필요합니다. GPU 추론에서는 VRAM이 RAM과 같은 역할을 합니다.'
+      a: '최소: Q4 양자화의 7B 모델에 8 GB RAM. 권장: 13B 모델에 16 GB, 70B 모델에 약 48 GB(Q4 가중치 약 42 GB에 여유분 추가). Mac에서는 macOS가 기본적으로 통합 메모리의 약 3분의 2~4분의 3을 GPU에 할당합니다(추정) — 24 GB Mac은 약 16~18 GB를 쓸 수 있어 13B 모델을 잘 실행하고, Q4 70B 모델에는 64 GB Mac이 필요합니다. GPU 추론에서는 VRAM이 RAM과 같은 역할을 합니다.'
     },
     {
       q: '로컬 LLM은 어떻게 실행합니까?',
@@ -2116,7 +2116,7 @@ export const HUB_FAQS_BOTTOM: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'كم ذاكرة ⁨RAM⁩ أحتاج لتشغيل نموذج لغوي محلي؟',
-      a: 'الحد الأدنى: ⁨8 GB RAM⁩ لتشغيل نموذج ⁨7B⁩ بتكميم ⁨Q4.⁩ الموصى به: ⁨16 GB⁩ لنماذج ⁨13B⁩، ونحو ⁨48 GB⁩ لنماذج ⁨70B⁩ (نحو ⁨42 GB⁩ لأوزان ⁨Q4⁩ مع هامش إضافي). في جهاز ⁨Mac⁩ تُشارَك الذاكرة الموحّدة مع ⁨macOS⁩ الذي يحتاج إلى ⁨8 GB⁩ على الأقل، لذا اطرح ⁨8 GB⁩ من الإجمالي — جهاز ⁨Mac⁩ بذاكرة ⁨24 GB⁩ يتوفر له نحو ⁨16 GB⁩ قابلة للاستخدام ويشغّل نموذج ⁨13B⁩ بشكل جيد، ويحتاج نموذج ⁨70B⁩ بتكميم ⁨Q4⁩ إلى جهاز ⁨Mac⁩ بذاكرة ⁨64 GB⁩. ذاكرة ⁨VRAM⁩ تعادل ذاكرة ⁨RAM⁩ في استدلال ⁨GPU.⁩'
+      a: 'الحد الأدنى: ⁨8 GB RAM⁩ لتشغيل نموذج ⁨7B⁩ بتكميم ⁨Q4.⁩ الموصى به: ⁨16 GB⁩ لنماذج ⁨13B⁩، ونحو ⁨48 GB⁩ لنماذج ⁨70B⁩ (نحو ⁨42 GB⁩ لأوزان ⁨Q4⁩ مع هامش إضافي). في جهاز ⁨Mac⁩ يتيح ⁨macOS⁩ افتراضيًا للمعالج الرسومي استخدام نحو الثلثين إلى ثلاثة أرباع الذاكرة الموحّدة (تقدير) — جهاز ⁨Mac⁩ بذاكرة ⁨24 GB⁩ يتوفر له نحو ⁨16-18 GB⁩ قابلة للاستخدام ويشغّل نموذج ⁨13B⁩ بشكل جيد، ويحتاج نموذج ⁨70B⁩ بتكميم ⁨Q4⁩ إلى جهاز ⁨Mac⁩ بذاكرة ⁨64 GB⁩. ذاكرة ⁨VRAM⁩ تعادل ذاكرة ⁨RAM⁩ في استدلال ⁨GPU.⁩'
     },
     {
       q: 'كيف أشغّل نموذجًا لغويًا محليًا؟',

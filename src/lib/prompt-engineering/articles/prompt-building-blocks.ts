@@ -15,13 +15,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'The 5 Building Blocks Every Prompt Needs',
       seoTitle: '5 Prompt Building Blocks You Need (2026 Template)',
-      intro: '**Every effective AI prompt needs five building blocks: Role & Context, Task / Instruction, Input & Examples, Constraints, and Output Format — miss any one and outputs become inconsistent, off-format, or hallucinated.**',
-      metaDescription: 'Role, Task, Input, Constraints, Output Format — the 5 prompt building blocks that work on every LLM. Miss one and quality drops. Template included.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-en.webp',
-      ogTitle: 'Miss One of These 5 Prompt Blocks and AI Output Goes Off-Track',
-      ogDescription: 'Role, Task, Input, Constraints, Output Format. One template that works on every model. Copy-paste ready.',
+      intro: '**A complete AI prompt uses five building blocks: Role & Context, Task / Instruction, Input & Examples, Constraints, and Output Format. Simple tasks need fewer, but leaving out one the task depends on can make outputs inconsistent, off-format, or made up.**',
+      metaDescription: 'Role, Task, Input, Constraints, Output Format — the 5 building blocks of a complete prompt for any LLM. Simple tasks need fewer. Template included.',
+      ogTitle: 'The 5 Prompt Blocks That Help Keep AI Output on Track',
+      ogDescription: 'Role, Task, Input, Constraints, Output Format. One template to adapt to your model. Copy-paste ready.',
       twitterTitle: '5 Building Blocks Every AI Prompt Needs',
-      twitterDescription: 'Vague prompts waste tokens and revision time. Structured 5-block prompts produce usable output in one pass. Template works on all major language models.',
+      twitterDescription: 'Vague prompts waste tokens and revision time. Structured 5-block prompts can cut down on rework. Adapt the template to your model.',
       publishDate: '2026-03-01',
       readTime: '8 min read',
       educationalLevel: 'Beginner',
@@ -49,7 +48,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'The 5 Building Blocks Every Prompt Needs',
-        description: 'Master the 5 building blocks every prompt needs: Role & Context, Task, Input & Examples, Constraints, and Output Format. With these five components, any AI prompt becomes reliable and repeatable.',
+        description: 'Master the 5 building blocks every prompt needs: Role & Context, Task, Input & Examples, Constraints, and Output Format. Together, these five components make prompts more reliable and repeatable.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -130,7 +129,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'en',
         name: '5 Building Blocks Every AI Prompt Needs',
-        description: 'The five structural components that every reliable AI prompt contains: Role, Task, Input & Examples, Constraints, and Output Format.',
+        description: 'The five structural components of a complete AI prompt: Role, Task, Input & Examples, Constraints, and Output Format.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Block 1: Role & Context', description: 'Tells the model who it is and who it is working for. Sets domain expertise and audience awareness.' },
@@ -146,15 +145,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-are-the-5-building-blocks',
           title: 'What Are the 5 Building Blocks of a Prompt?',
           snippets: [
-            { type: 'in-one-sentence', text: 'A reliable prompt is built from five parts — role, task, context, constraints and output format — and most weak results trace back to one of them being missing rather than to the wording.' },
-            { type: 'in-plain-terms', text: 'Think of it as a work brief. Who should the model be, what exactly should it do, what does it need to know, what are the limits, and what should the answer look like? Leave one out and you get the vague answer you would get from a colleague handed the same half-brief.' },
+            { type: 'in-one-sentence', text: 'A reliable prompt is built from five parts — role, task, context, constraints and output format — and weak results often trace back to a needed part being missing rather than to the wording.' },
+            { type: 'in-plain-terms', text: 'Think of it as a work brief. Who should the model be, what exactly should it do, what does it need to know, what are the limits, and what should the answer look like? Leave out something the task needs and you get the vague answer a colleague would give with half a brief.' },
           ],
           content: [
-            '**The 5 building blocks every prompt needs are: Role & Context, Task / Instruction, Input & Examples, Constraints, and Output Format.** These five components are the minimum structure that separates a reliable, repeatable prompt from a vague question that produces inconsistent results.',
-            'Each block solves a different failure mode. Role & Context tells the model who it is and what situation it is in. Task / Instruction tells it exactly what to do. Input & Examples give it the raw material and teaching signal. Constraints set the rules. Output Format specifies the shape of the answer. Together, they leave the model with nothing left to guess.',
+            '**A complete prompt uses five building blocks: Role & Context, Task / Instruction, Input & Examples, Constraints, and Output Format.** Simple tasks often need only some of them; the more a task depends on domain, data or format, the more of the five it needs.',
+            'Each block solves a different failure mode. Role & Context tells the model who it is and what situation it is in. Task / Instruction tells it exactly what to do. Input & Examples give it the raw material and teaching signal. Constraints set the rules. Output Format specifies the shape of the answer. Together, they leave the model much less to guess.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-en.webp',
-          imageCaption: 'The 5 Building Blocks of a Prompt -- What each block does',
         },
 
         badVsGood: {
@@ -264,7 +261,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'What Are Constraints and Why Do Prompts Need Them?',
           content: [
             '**Constraints are the rules the model must follow: what it must do and what it must not do.** They include length limits, forbidden topics or phrases, required sources, brand voice rules, safety boundaries, and format restrictions. Constraints are often omitted, and without them invented facts, off-brand language, and wrongly formatted output become more likely.',
-            'Adding one well-scoped constraint is often a very useful change to an existing prompt. "Do not make up statistics" cuts hallucination risk sharply. "Never exceed 100 words" forces concision. "Only use information from the text provided" grounds the output in the source material and reduces the risk of fabrication for that task, though you should still check the output.',
+            'Adding one well-scoped constraint is often a very useful change to an existing prompt. "Do not make up statistics" can lower hallucination risk. "Never exceed 100 words" forces concision. "Only use information from the text provided" grounds the output in the source material and reduces the risk of fabrication for that task, though you should still check the output.',
           ],
           items: [
             '**Length constraints:** "Maximum 150 words", "No more than 5 bullet points"',
@@ -324,7 +321,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         templateLocalLLMLinks: {
           id: 'local-llm-cross-links',
-          content: 'For prompt techniques optimized specifically for local models with smaller context windows, see [Prompt Engineering for Local LLMs](/local-llms/prompt-engineering-for-local-models). For a comparison of which local model follows the 5-block structure most reliably, see Comparing Open-Source Models.',
+          content: 'For prompt techniques optimized specifically for local models with smaller context windows, see [Prompt Engineering for Local LLMs](/local-llms/prompt-engineering-for-local-models).',
         },
 
         systemVsUser: {
@@ -355,7 +352,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Building Block': 'Role & Context', 'CRAFT': 'Context / Role', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { 'Building Block': 'Task / Instruction', 'CRAFT': 'Action', 'CO-STAR': 'Objective', 'SPECS': 'Problem / Task' },
-            { 'Building Block': 'Input & Examples', 'CRAFT': 'Facts / Examples', 'CO-STAR': 'Examples (optional)', 'SPECS': 'Examples' },
+            { 'Building Block': 'Input & Examples', 'CRAFT': 'Facts / Examples', 'CO-STAR': 'No dedicated field', 'SPECS': 'Examples' },
             { 'Building Block': 'Constraints', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone + Style', 'SPECS': 'Constraints' },
             { 'Building Block': 'Output Format', 'CRAFT': 'Format', 'CO-STAR': 'Response format', 'SPECS': 'Style' },
           ],
@@ -399,7 +396,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Write the Task / Instruction:** State exactly what you want produced — specific and testable. "Summarise the key VAT obligations in 200 words" is better than "tell me about VAT."',
             '**Add Input & Examples:** Provide the raw data and at least one example of the correct output format. A single well-chosen example can noticeably reduce inconsistency.',
             '**Define Constraints:** List what the model must not do, the length limit, and the tone rules. Example: "Do not give advice for jurisdictions outside Germany. Maximum 200 words. Formal tone."',
-            '**Specify Output Format:** State the exact shape of the answer — JSON object, 3-bullet summary, table, or prose paragraph. Omitting this often makes AI output unusable. Test your completed 5-block prompt in [Anthropic\'s Console](https://docs.anthropic.com/) or [OpenAI\'s Playground](https://platform.openai.com/playground) before deploying to production.',
+            '**Specify Output Format:** State the exact shape of the answer — JSON object, 3-bullet summary, table, or prose paragraph. Omitting this often makes AI output unusable. Test your completed 5-block prompt in [Anthropic\'s Console](https://platform.claude.com/) or [OpenAI\'s Playground](https://platform.openai.com/playground) before deploying to production.',
           ],
         },
 
@@ -473,13 +470,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'Die 5 Bausteine eines jeden Prompts',
       seoTitle: '5 Bausteine für jeden KI-Prompt mit Vorlage',
-      intro: '**Jeder effektive KI-Prompt benötigt fünf Bausteine: Rolle & Kontext, Aufgabe / Anweisung, Eingabe & Beispiele, Einschränkungen und Ausgabeformat — fehlt einer, werden Ergebnisse inkonsistent, falsch formatiert oder halluziniert.**',
-      metaDescription: 'Jeder gute KI-Prompt braucht 5 Teile: Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Fehlt einer, sinkt die Qualität. Mit kopierfertiger Vorlage.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-de.webp',
-      ogTitle: 'Fehlt einer dieser 5 Prompt-Bausteine, wird die KI-Antwort unbrauchbar',
-      ogDescription: 'Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Eine Vorlage für alle Modelle. Sofort einsetzbar.',
+      intro: '**Ein vollständiger KI-Prompt nutzt fünf Bausteine: Rolle & Kontext, Aufgabe / Anweisung, Eingabe & Beispiele, Einschränkungen und Ausgabeformat. Einfache Aufgaben kommen mit weniger aus, doch fehlt ein für die Aufgabe nötiger Baustein, können Ergebnisse inkonsistent, falsch formatiert oder erfunden sein.**',
+      metaDescription: 'Ein vollständiger KI-Prompt hat 5 Teile: Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Einfache Aufgaben brauchen weniger. Mit Vorlage.',
+      ogTitle: 'Die 5 Prompt-Bausteine für verlässlichere KI-Antworten',
+      ogDescription: 'Rolle, Aufgabe, Input, Einschränkungen, Ausgabeformat. Eine Vorlage zum Anpassen an Ihr Modell. Sofort einsetzbar.',
       twitterTitle: '5 Bausteine für jeden KI-Prompt',
-      twitterDescription: 'Vage Prompts verschwenden Tokens und Überarbeitungszeit. Strukturierte 5-Block-Prompts liefern im ersten Anlauf brauchbare Ergebnisse.',
+      twitterDescription: 'Vage Prompts verschwenden Tokens und Überarbeitungszeit. Strukturierte 5-Block-Prompts können die Nacharbeit verringern.',
       publishDate: '2026-03-01',
       readTime: '8 Min. Lesezeit',
       educationalLevel: 'Beginner',
@@ -507,7 +503,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Die 5 Bausteine eines jeden Prompts',
-        description: 'Die 5 Bausteine eines jeden Prompts: Rolle & Kontext, Aufgabe, Eingabe & Beispiele, Einschränkungen und Ausgabeformat. Mit diesen fünf Komponenten wird jeder KI-Prompt zuverlässig und wiederholbar.',
+        description: 'Die 5 Bausteine eines jeden Prompts: Rolle & Kontext, Aufgabe, Eingabe & Beispiele, Einschränkungen und Ausgabeformat. Zusammen machen diese fünf Komponenten Prompts zuverlässiger und besser wiederholbar.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/de/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -588,7 +584,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'de',
         name: '5 Bausteine, die jeder KI-Prompt braucht',
-        description: 'Die fünf Strukturkomponenten, die jeder zuverlässige KI-Prompt enthält: Rolle, Aufgabe, Eingabe & Beispiele, Einschränkungen und Ausgabeformat.',
+        description: 'Die fünf Strukturkomponenten eines vollständigen KI-Prompts: Rolle, Aufgabe, Eingabe & Beispiele, Einschränkungen und Ausgabeformat.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Baustein 1: Rolle & Kontext', description: 'Teilt dem Modell mit, wer es ist und wer es unterstützt. Setzt Domänen-Expertise und Publikums-Bewusstsein.' },
@@ -604,15 +600,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-are-the-5-building-blocks',
           title: 'Was sind die 5 Bausteine eines Prompts?',
           snippets: [
-            { type: 'in-one-sentence', text: 'Ein verlässlicher Prompt besteht aus fünf Teilen — Rolle, Aufgabe, Kontext, Einschränkungen und Ausgabeformat — und schwache Ergebnisse gehen meist darauf zurück, dass einer davon fehlt, nicht auf die Formulierung.' },
-            { type: 'in-plain-terms', text: 'Stellen Sie es sich wie ein Briefing vor. Wer soll das Modell sein, was genau soll es tun, was muss es wissen, wo sind die Grenzen, und wie soll die Antwort aussehen? Fehlt ein Punkt, bekommen Sie genau die vage Antwort, die auch eine Kollegin mit halbem Briefing liefern würde.' },
+            { type: 'in-one-sentence', text: 'Ein verlässlicher Prompt besteht aus fünf Teilen — Rolle, Aufgabe, Kontext, Einschränkungen und Ausgabeformat — und schwache Ergebnisse gehen oft darauf zurück, dass ein nötiger Teil fehlt, nicht auf die Formulierung.' },
+            { type: 'in-plain-terms', text: 'Stellen Sie es sich wie ein Briefing vor. Wer soll das Modell sein, was genau soll es tun, was muss es wissen, wo sind die Grenzen, und wie soll die Antwort aussehen? Fehlt etwas, das die Aufgabe braucht, bekommen Sie genau die vage Antwort, die auch eine Kollegin mit halbem Briefing liefern würde.' },
           ],
           content: [
-            '**Die 5 Bausteine, die jeder Prompt benötigt, sind: Rolle & Kontext, Aufgabe / Anweisung, Eingabe & Beispiele, Einschränkungen und Ausgabeformat.** Diese fünf Komponenten sind die Mindeststruktur, die einen zuverlässigen, wiederholbaren Prompt von einer vagen Frage unterscheidet, die inkonsistente Ergebnisse liefert.',
-            'Jeder Baustein löst einen anderen Fehlertyp. Rolle & Kontext sagt dem Modell, wer es ist und in welcher Situation es sich befindet. Aufgabe / Anweisung sagt ihm genau, was zu tun ist. Eingabe & Beispiele geben ihm das Rohmaterial und das Lernmuster. Einschränkungen setzen die Regeln. Ausgabeformat legt die Form der Antwort fest. Zusammen lassen sie dem Modell nichts mehr zum Raten übrig.',
+            '**Ein vollständiger Prompt nutzt fünf Bausteine: Rolle & Kontext, Aufgabe / Anweisung, Eingabe & Beispiele, Einschränkungen und Ausgabeformat.** Einfache Aufgaben brauchen oft nur einige davon; je stärker eine Aufgabe von Fachgebiet, Daten oder Format abhängt, desto mehr der fünf sind nötig.',
+            'Jeder Baustein löst einen anderen Fehlertyp. Rolle & Kontext sagt dem Modell, wer es ist und in welcher Situation es sich befindet. Aufgabe / Anweisung sagt ihm genau, was zu tun ist. Eingabe & Beispiele geben ihm das Rohmaterial und das Lernmuster. Einschränkungen setzen die Regeln. Ausgabeformat legt die Form der Antwort fest. Zusammen lassen sie dem Modell deutlich weniger zum Raten übrig.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-de.webp',
-          imageCaption: 'Die 5 Bausteine eines Prompts -- Was jeder Baustein bewirkt',
         },
 
         badVsGood: {
@@ -722,7 +716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Was sind Einschränkungen und warum brauchen Prompts sie?',
           content: [
             '**Einschränkungen sind die Regeln, die das Modell befolgen muss: was es tun muss und was nicht.** Sie umfassen Längenbeschränkungen, verbotene Themen oder Formulierungen, erforderliche Quellen, Marken-Ton-Regeln, Sicherheitsgrenzen und Formatrestriktionen. Einschränkungen werden oft weggelassen – ohne sie werden erfundene Fakten, markenfremde Sprache und Ausgaben im falschen Format wahrscheinlicher.',
-            'Das Hinzufügen einer gut abgegrenzten Einschränkung ist oft eine sehr nützliche Änderung an einem bestehenden Prompt. „Erfinde keine Statistiken" senkt das Halluzinationsrisiko erheblich. „Überschreite nie 100 Wörter" erzwingt Knappheit. „Verwende nur Informationen aus dem bereitgestellten Text" verankert die Ausgabe im Quellmaterial und verringert das Risiko erfundener Angaben bei dieser Aufgabe; prüfen Sie die Ausgabe trotzdem.',
+            'Das Hinzufügen einer gut abgegrenzten Einschränkung ist oft eine sehr nützliche Änderung an einem bestehenden Prompt. „Erfinde keine Statistiken" kann das Halluzinationsrisiko senken. „Überschreite nie 100 Wörter" erzwingt Knappheit. „Verwende nur Informationen aus dem bereitgestellten Text" verankert die Ausgabe im Quellmaterial und verringert das Risiko erfundener Angaben bei dieser Aufgabe; prüfen Sie die Ausgabe trotzdem.',
           ],
           items: [
             '**Längenbeschränkungen:** „Maximal 150 Wörter", „Nicht mehr als 5 Aufzählungspunkte"',
@@ -782,7 +776,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         templateLocalLLMLinks: {
           id: 'local-llm-cross-links',
-          content: 'Für Prompt-Techniken, die speziell für lokale Modelle mit kleineren Kontextfenstern optimiert sind, siehe [Prompt Engineering for Local LLMs](/de/local-llms/prompt-engineering-for-local-models). Um zu vergleichen, welches lokale Modell der 5-Block-Struktur am zuverlässigsten folgt, siehe Comparing Open-Source Models.',
+          content: 'Für Prompt-Techniken, die speziell für lokale Modelle mit kleineren Kontextfenstern optimiert sind, siehe [Prompt Engineering for Local LLMs](/de/local-llms/prompt-engineering-for-local-models).',
         },
 
         systemVsUser: {
@@ -813,7 +807,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Baustein': 'Rolle & Kontext', 'CRAFT': 'Context / Role', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { 'Baustein': 'Aufgabe / Anweisung', 'CRAFT': 'Action', 'CO-STAR': 'Objective', 'SPECS': 'Problem / Task' },
-            { 'Baustein': 'Eingabe & Beispiele', 'CRAFT': 'Facts / Examples', 'CO-STAR': 'Examples (optional)', 'SPECS': 'Examples' },
+            { 'Baustein': 'Eingabe & Beispiele', 'CRAFT': 'Facts / Examples', 'CO-STAR': 'Kein eigenes Feld', 'SPECS': 'Examples' },
             { 'Baustein': 'Einschränkungen', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone + Style', 'SPECS': 'Constraints' },
             { 'Baustein': 'Ausgabeformat', 'CRAFT': 'Format', 'CO-STAR': 'Response format', 'SPECS': 'Style' },
           ],
@@ -853,7 +847,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'how-to-build-a-prompt',
           title: 'Wie man einen Prompt erstellt (Schritt für Schritt)',
           numberedItems: [
-            '**Rolle & Kontext setzen:** Öffnen Sie mit wer das Modell ist und die Domäne, in der es tätig ist. Beispiel: „Du bist ein erfahrener Steuerberater, der einen kleinen Geschätsinhaber in Deutschland unterstützt." Ohne dies antwortet das Modell aus einer generischen Perspektive.',
+            '**Rolle & Kontext setzen:** Öffnen Sie mit wer das Modell ist und die Domäne, in der es tätig ist. Beispiel: „Du bist ein erfahrener Steuerberater, der einen kleinen Geschäftsinhaber in Deutschland unterstützt." Ohne dies antwortet das Modell aus einer generischen Perspektive.',
             '**Schreiben Sie die Aufgabe / Anweisung:** Sagen Sie genau, was produziert werden soll — spezifisch und überprüfbar. „Fasse die wichtigsten Umsatzsteuerpflichten in 200 Wörtern zusammen" ist besser als „erzähle mir von Umsatzsteuer."',
             '**Fügen Sie Eingabe & Beispiele hinzu:** Geben Sie die Rohdaten an und mindestens ein Beispiel des korrekten Ausgabeformats. Ein gut gewähltes Beispiel kann Inkonsistenz spürbar verringern.',
             '**Definieren Sie Einschränkungen:** Listen Sie auf, was das Modell nicht tun darf, die Längenbegrenzung und die Tonregeln. Beispiel: „Geben Sie keinen Rat für Jurisdiktionen außerhalb Deutschlands. Maximum 200 Wörter. Formaler Ton."',
@@ -930,9 +924,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'Los 5 bloques de construcción que todo prompt necesita',
       seoTitle: '5 bloques de construcción para cada prompt de IA',
-      intro: '**Todo prompt de IA efectivo necesita cinco bloques de construcción: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output — si falta uno, los resultados serán inconsistentes, mal formateados o alucinados.**',
-      metaDescription: 'Todo buen prompt de IA necesita 5 partes: rol, tarea, input, restricciones y formato. Si falta una, la calidad cae. Plantilla lista para copiar.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-es.webp',
+      intro: '**Un prompt de IA completo usa cinco bloques de construcción: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output. Las tareas simples necesitan menos, pero si falta uno del que depende la tarea, los resultados pueden ser inconsistentes, mal formateados o inventados.**',
+      metaDescription: 'Un prompt de IA completo tiene 5 partes: rol, tarea, input, restricciones y formato. Las tareas simples necesitan menos. Plantilla lista para copiar.',
       publishDate: '2026-03-01',
       readTime: '8 min de lectura',
       educationalLevel: 'Beginner',
@@ -942,7 +935,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Los 5 bloques de construcción que todo prompt necesita',
-        description: 'Los 5 bloques de construcción de todo prompt: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output. Con estos cinco componentes, cada prompt de IA se vuelve fiable y repetible.',
+        description: 'Los 5 bloques de construcción de todo prompt: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output. Juntos, estos cinco componentes hacen los prompts más fiables y repetibles.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/es/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -1023,7 +1016,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'es',
         name: '5 bloques de construcción que todo prompt de IA necesita',
-        description: 'Los cinco componentes estructurales que contiene todo prompt de IA fiable: rol, tarea, input y ejemplos, restricciones y formato de output.',
+        description: 'Los cinco componentes estructurales de un prompt de IA completo: rol, tarea, input y ejemplos, restricciones y formato de output.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Bloque 1: Rol y contexto', description: 'Le dice al modelo quién es y a quién ayuda. Establece la experiencia de dominio y la conciencia de la audiencia.' },
@@ -1038,11 +1031,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: '¿Cuáles son los 5 bloques de construcción de un prompt?',
           snippets: [
-            { type: 'in-one-sentence', text: 'Un prompt fiable se compone de cinco partes — rol, tarea, contexto, restricciones y formato de salida — y los resultados flojos suelen deberse a que falta una de ellas, no a cómo está redactado.' },
-            { type: 'in-plain-terms', text: 'Piénsalo como un encargo de trabajo. Quién debe ser el modelo, qué tiene que hacer exactamente, qué necesita saber, cuáles son los límites y qué aspecto debe tener la respuesta. Si omites uno, obtienes la respuesta vaga que te daría un compañero con medio encargo.' },
+            { type: 'in-one-sentence', text: 'Un prompt fiable se compone de cinco partes — rol, tarea, contexto, restricciones y formato de salida — y los resultados flojos a menudo se deben a que falta una parte necesaria, no a cómo está redactado.' },
+            { type: 'in-plain-terms', text: 'Piénsalo como un encargo de trabajo. Quién debe ser el modelo, qué tiene que hacer exactamente, qué necesita saber, cuáles son los límites y qué aspecto debe tener la respuesta. Si omites algo que la tarea necesita, obtienes la respuesta vaga que te daría un compañero con medio encargo.' },
           ],
           content: [
-            '**Los 5 bloques de construcción que todo prompt necesita son: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output.** Estos cinco componentes son la estructura mínima que distingue un prompt fiable y repetible de una pregunta vaga que produce resultados inconsistentes.',
+            '**Un prompt completo usa cinco bloques de construcción: rol y contexto, tarea/instrucción, input y ejemplos, restricciones y formato de output.** Las tareas simples suelen necesitar solo algunos; cuanto más depende una tarea del dominio, los datos o el formato, más de los cinco necesita.',
             'Cada bloque resuelve un tipo de error diferente. Rol y contexto le dice al modelo quién es y en qué situación está. Tarea/instrucción le dice exactamente qué hacer. Input y ejemplos le dan el material en bruto y el patrón de aprendizaje. Las restricciones establecen las reglas. El formato de output fija la forma de la respuesta. Juntos, no dejan nada al azar para el modelo.',
           ],
         },
@@ -1182,7 +1175,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Bloque de construcción': 'Rol y contexto', 'CRAFT': 'Context', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { 'Bloque de construcción': 'Tarea/instrucción', 'CRAFT': 'Role + Action', 'CO-STAR': 'Objective', 'SPECS': 'Purpose' },
-            { 'Bloque de construcción': 'Input y ejemplos', 'CRAFT': 'Format (ejemplos implícitos)', 'CO-STAR': 'Style (ejemplos como parte del contexto)', 'SPECS': 'Examples' },
+            { 'Bloque de construcción': 'Input y ejemplos', 'CRAFT': 'Format (ejemplos implícitos)', 'CO-STAR': 'Sin campo propio', 'SPECS': 'Examples' },
             { 'Bloque de construcción': 'Restricciones', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone + Style', 'SPECS': 'Constraints' },
             { 'Bloque de construcción': 'Formato de output', 'CRAFT': 'Tone + Format', 'CO-STAR': 'Response', 'SPECS': 'Style + Format' },
           ],
@@ -1280,9 +1273,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'المكونات الخمسة التي يحتاجها كل برومبت',
       seoTitle: '⁨5⁩ مكونات البرومبت الأساسية لكل نموذج ⁨LLM⁩',
-      intro: '**كل برومبت ذكاء اصطناعي فعّال يحتاج إلى خمسة مكونات: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات — إذا غاب أحدها، ستكون النتائج غير متسقة أو منسّقة بشكل سيئ أو مُهلوسة.**',
-      metaDescription: 'كل برومبت فعّال يحتاج ⁨5⁩ أجزاء: الدور، المهمة، المدخلات، القيود، وتنسيق المخرجات. غياب أي منها يخفض الجودة. قالب جاهز للنسخ على أي ⁨LLM⁩.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-ar.webp',
+      intro: '**يستخدم البرومبت المكتمل خمسة مكونات: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات. المهام البسيطة تحتاج إلى أقل، لكن غياب مكوّن تعتمد عليه المهمة قد يجعل النتائج غير متسقة أو سيئة التنسيق أو مختلقة.**',
+      metaDescription: 'للبرومبت المكتمل ⁨5⁩ أجزاء: الدور، المهمة، المدخلات، القيود، وتنسيق المخرجات. المهام البسيطة تحتاج إلى أقل. قالب جاهز للنسخ على أي ⁨LLM⁩.',
       publishDate: '2026-03-01',
       readTime: '٨ دقائق للقراءة',
       educationalLevel: 'مبتدئ',
@@ -1291,7 +1283,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'المكونات الخمسة التي يحتاجها كل برومبت',
-        description: 'المكونات الخمسة لكل برومبت: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات. بهذه المكونات الخمسة، يصبح كل برومبت ذكاء اصطناعي موثوقًا وقابلًا للتكرار.',
+        description: 'المكونات الخمسة لكل برومبت: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات. وتجعل هذه المكونات الخمسة معًا البرومبتات أكثر موثوقية وقابلية للتكرار.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/ar/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -1372,7 +1364,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'ar',
         name: '5 مكونات يحتاجها كل برومبت ذكاء اصطناعي',
-        description: 'المكونات الهيكلية الخمسة لكل برومبت ذكاء اصطناعي موثوق: الدور والمهمة والمدخلات والأمثلة والقيود وتنسيق المخرجات.',
+        description: 'المكونات الهيكلية الخمسة للبرومبت المكتمل: الدور والمهمة والمدخلات والأمثلة والقيود وتنسيق المخرجات.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'المكوّن 1: الدور والسياق', description: 'يخبر النموذج من هو ومن يساعد. يرسّخ خبرة المجال والوعي بالجمهور.' },
@@ -1387,11 +1379,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'ما هي المكونات الخمسة لبرومبت؟',
           snippets: [
-            { type: 'in-one-sentence', text: 'يتكوّن البرومبت الموثوق من خمسة أجزاء — الدور، والمهمة، والسياق، والقيود، وصيغة المخرجات — وغالباً ما تعود النتائج الضعيفة إلى غياب أحدها لا إلى الصياغة.' },
-            { type: 'in-plain-terms', text: 'تخيّله تكليفاً بعمل. من ينبغي أن يكون النموذج، وما المطلوب منه بالضبط، وما الذي يحتاج معرفته، وما الحدود، وكيف ينبغي أن تبدو الإجابة؟ إن أسقطت عنصراً حصلت على الإجابة المبهمة نفسها التي سيقدّمها زميل تسلّم تكليفاً ناقصاً.' },
+            { type: 'in-one-sentence', text: 'يتكوّن البرومبت الموثوق من خمسة أجزاء — الدور، والمهمة، والسياق، والقيود، وصيغة المخرجات — وكثيراً ما تعود النتائج الضعيفة إلى غياب جزء لازم لا إلى الصياغة.' },
+            { type: 'in-plain-terms', text: 'تخيّله تكليفاً بعمل. من ينبغي أن يكون النموذج، وما المطلوب منه بالضبط، وما الذي يحتاج معرفته، وما الحدود، وكيف ينبغي أن تبدو الإجابة؟ إن أسقطت عنصراً تحتاجه المهمة حصلت على الإجابة المبهمة نفسها التي سيقدّمها زميل تسلّم تكليفاً ناقصاً.' },
           ],
           content: [
-            '**المكونات الخمسة التي يحتاجها كل برومبت هي: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات.** هذه المكونات الخمسة هي الهيكل الأدنى الذي يميّز برومبتًا موثوقًا وقابلًا للتكرار عن سؤال مبهم ينتج نتائج غير متسقة.',
+            '**يستخدم البرومبت المكتمل خمسة مكونات: الدور والسياق، والمهمة/التعليمات، والمدخلات والأمثلة، والقيود، وتنسيق المخرجات.** كثيراً ما تحتاج المهام البسيطة إلى بعضها فقط؛ وكلما اعتمدت المهمة على المجال أو البيانات أو التنسيق، احتاجت إلى المزيد منها.',
             'كل مكوّن يحل نوعًا مختلفًا من الأخطاء. الدور والسياق يخبران النموذج من هو وفي أي موقف يوجد. المهمة/التعليمات تخبره بالضبط ما يجب فعله. المدخلات والأمثلة تمنحانه المادة الخام ونمط التعلم. القيود تضع القواعد. تنسيق المخرجات يثبّت شكل الاستجابة. معًا، لا يتركان شيئًا للنموذج يخمّنه.',
           ],
         },
@@ -1531,7 +1523,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'المكوّن': 'الدور والسياق', 'CRAFT': 'Context', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { 'المكوّن': 'المهمة/التعليمات', 'CRAFT': 'Role + Action', 'CO-STAR': 'Objective', 'SPECS': 'Purpose' },
-            { 'المكوّن': 'المدخلات والأمثلة', 'CRAFT': 'Format (أمثلة ضمنية)', 'CO-STAR': 'Style (أمثلة كجزء من السياق)', 'SPECS': 'Examples' },
+            { 'المكوّن': 'المدخلات والأمثلة', 'CRAFT': 'Format (أمثلة ضمنية)', 'CO-STAR': 'لا يوجد حقل مخصص', 'SPECS': 'Examples' },
             { 'المكوّن': 'القيود', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone + Style', 'SPECS': 'Constraints' },
             { 'المكوّن': 'تنسيق المخرجات', 'CRAFT': 'Tone + Format', 'CO-STAR': 'Response', 'SPECS': 'Style + Format' },
           ],
@@ -1628,9 +1620,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'Os 5 blocos de construção que todo prompt precisa',
       seoTitle: '5 blocos de construção para cada prompt de IA',
-      intro: '**Todo prompt de IA eficaz precisa de cinco blocos de construção: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída — se um faltar, os resultados serão inconsistentes, mal formatados ou alucinados.**',
-      metaDescription: 'Todo bom prompt de IA precisa de 5 partes: papel, tarefa, entrada, restrições e formato. Se faltar um, a qualidade cai. Modelo pronto para copiar.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-pt.webp',
+      intro: '**Um prompt de IA completo usa cinco blocos de construção: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída. Tarefas simples precisam de menos, mas se faltar um do qual a tarefa depende, os resultados podem sair inconsistentes, mal formatados ou inventados.**',
+      metaDescription: 'Um prompt de IA completo tem 5 partes: papel, tarefa, entrada, restrições e formato. Tarefas simples precisam de menos. Modelo pronto para copiar.',
       publishDate: '2026-03-01',
       readTime: '8 min de leitura',
       educationalLevel: 'Beginner',
@@ -1639,7 +1630,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Os 5 blocos de construção que todo prompt precisa',
-        description: 'Os 5 blocos de construção de todo prompt: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída. Com esses cinco componentes, cada prompt de IA se torna confiável e repetível.',
+        description: 'Os 5 blocos de construção de todo prompt: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída. Juntos, esses cinco componentes tornam os prompts mais confiáveis e repetíveis.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/pt/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -1720,7 +1711,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'pt-BR',
         name: '5 blocos de construção que todo prompt de IA precisa',
-        description: 'Os cinco componentes estruturais que todo prompt de IA confiável contém: papel, tarefa, entrada e exemplos, restrições e formato de saída.',
+        description: 'Os cinco componentes estruturais de um prompt de IA completo: papel, tarefa, entrada e exemplos, restrições e formato de saída.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Bloco 1: Papel e contexto', description: 'Diz ao modelo quem ele é e a quem ajuda. Estabelece a expertise do domínio e a consciência da audiência.' },
@@ -1734,11 +1725,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'Quais são os 5 blocos de construção de um prompt?',
           snippets: [
-            { type: 'in-one-sentence', text: 'Um prompt confiável é formado por cinco partes — papel, tarefa, contexto, restrições e formato de saída — e resultados fracos costumam vir da ausência de uma delas, não da redação.' },
-            { type: 'in-plain-terms', text: 'Pense nisso como um briefing de trabalho. Quem o modelo deve ser, o que exatamente deve fazer, o que precisa saber, quais são os limites e qual deve ser a cara da resposta. Deixe um de fora e você recebe a resposta vaga que um colega daria com meio briefing.' },
+            { type: 'in-one-sentence', text: 'Um prompt confiável é formado por cinco partes — papel, tarefa, contexto, restrições e formato de saída — e resultados fracos muitas vezes vêm da ausência de uma parte necessária, não da redação.' },
+            { type: 'in-plain-terms', text: 'Pense nisso como um briefing de trabalho. Quem o modelo deve ser, o que exatamente deve fazer, o que precisa saber, quais são os limites e qual deve ser a cara da resposta. Deixe de fora algo que a tarefa exige e você recebe a resposta vaga que um colega daria com meio briefing.' },
           ],
           content: [
-            '**Os 5 blocos de construção que todo prompt precisa são: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída.** Esses cinco componentes são a estrutura mínima que distingue um prompt confiável e repetível de uma pergunta vaga que produz resultados inconsistentes.',
+            '**Um prompt completo usa cinco blocos de construção: papel e contexto, tarefa/instrução, entrada e exemplos, restrições e formato de saída.** Tarefas simples costumam precisar só de alguns; quanto mais a tarefa depende de domínio, dados ou formato, mais dos cinco ela precisa.',
             'Cada bloco resolve um tipo diferente de erro. Papel e contexto diz ao modelo quem ele é e em que situação está. Tarefa/instrução diz exatamente o que fazer. Entrada e exemplos dão o material bruto e o padrão de aprendizado. As restrições estabelecem as regras. O formato de saída fixa a forma da resposta. Juntos, não deixam nada ao acaso para o modelo.',
           ],
         },
@@ -1866,7 +1857,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Bloco de construção': 'Papel e contexto', 'CRAFT': 'Context', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { 'Bloco de construção': 'Tarefa/instrução', 'CRAFT': 'Role + Action', 'CO-STAR': 'Objective', 'SPECS': 'Purpose' },
-            { 'Bloco de construção': 'Entrada e exemplos', 'CRAFT': 'Format (exemplos implícitos)', 'CO-STAR': 'Style (exemplos como parte do contexto)', 'SPECS': 'Examples' },
+            { 'Bloco de construção': 'Entrada e exemplos', 'CRAFT': 'Format (exemplos implícitos)', 'CO-STAR': 'Sem campo próprio', 'SPECS': 'Examples' },
             { 'Bloco de construção': 'Restrições', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone + Style', 'SPECS': 'Constraints' },
             { 'Bloco de construção': 'Formato de saída', 'CRAFT': 'Tone + Format', 'CO-STAR': 'Response', 'SPECS': 'Style + Format' },
           ],
@@ -1957,13 +1948,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'Les 5 éléments fondamentaux de tout prompt',
       seoTitle: '5 éléments essentiels de tout prompt IA',
-      intro: '**Tout prompt IA efficace nécessite cinq éléments : Rôle & Contexte, Tâche / Instruction, Entrée & Exemples, Contraintes et Format de sortie — en oublier un seul, et les résultats deviennent incohérents, mal formatés ou hallucinations.**',
-      metaDescription: 'Tout bon prompt IA compte 5 parties : Rôle, Tâche, Input, Contraintes, Format de sortie. En oublier un dégrade la réponse. Modèle prêt à copier pour tous.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-fr.webp',
-      ogTitle: 'Oubliez un seul de ces 5 blocs et la réponse IA déraille',
-      ogDescription: 'Rôle, Tâche, Input, Contraintes, Format de sortie. Un modèle universel, prêt à copier-coller.',
+      intro: '**Un prompt IA complet utilise cinq éléments : Rôle & Contexte, Tâche / Instruction, Entrée & Exemples, Contraintes et Format de sortie. Les tâches simples en demandent moins, mais s\'il en manque un dont la tâche dépend, les résultats peuvent être incohérents, mal formatés ou inventés.**',
+      metaDescription: 'Un prompt IA complet compte 5 parties : Rôle, Tâche, Input, Contraintes, Format de sortie. Les tâches simples en demandent moins. Modèle prêt à copier.',
+      ogTitle: 'Les 5 blocs de prompt pour des réponses IA plus fiables',
+      ogDescription: 'Rôle, Tâche, Input, Contraintes, Format de sortie. Un gabarit à adapter à votre modèle, prêt à copier-coller.',
       twitterTitle: '5 éléments essentiels de tout prompt IA',
-      twitterDescription: 'Les prompts vagues gaspillent des tokens et du temps de révision. Un prompt structuré en 5 blocs produit un résultat exploitable dès le premier essai.',
+      twitterDescription: 'Les prompts vagues gaspillent des tokens et du temps de révision. Un prompt structuré en 5 blocs peut réduire les retouches.',
       publishDate: '2026-03-01',
       readTime: '8 min de lecture',
       educationalLevel: 'Beginner',
@@ -1991,7 +1981,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Les 5 éléments fondamentaux de tout prompt',
-        description: 'Maîtrisez les 5 éléments fondamentaux de tout prompt : Rôle & Contexte, Tâche, Entrée & Exemples, Contraintes et Format de sortie. Avec ces cinq composantes, tout prompt IA devient fiable et reproductible.',
+        description: 'Maîtrisez les 5 éléments fondamentaux de tout prompt : Rôle & Contexte, Tâche, Entrée & Exemples, Contraintes et Format de sortie. Ensemble, ces cinq composantes rendent les prompts plus fiables et reproductibles.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/fr/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -2082,7 +2072,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'fr',
         name: '5 éléments que tout prompt IA a besoin',
-        description: 'Les cinq composantes structurelles que contient tout prompt IA fiable : Rôle, Tâche, Entrée & Exemples, Contraintes et Format de sortie.',
+        description: 'Les cinq composantes structurelles d\'un prompt IA complet : Rôle, Tâche, Entrée & Exemples, Contraintes et Format de sortie.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Élément 1 : Rôle & Contexte', description: 'Dit au modèle qui il est et pour qui il travaille. Établit l\'expertise du domaine et la conscience du public.' },
@@ -2098,15 +2088,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-are-the-5-building-blocks',
           title: 'Qu\'est-ce que les 5 éléments fondamentaux d\'un prompt ?',
           snippets: [
-            { type: 'in-one-sentence', text: 'Un prompt fiable repose sur cinq éléments — rôle, tâche, contexte, contraintes et format de sortie — et les résultats médiocres viennent le plus souvent de l\'absence de l\'un d\'eux, non de la formulation.' },
-            { type: 'in-plain-terms', text: 'Voyez cela comme un brief de mission. Qui le modèle doit-il être, que doit-il faire précisément, que doit-il savoir, quelles sont les limites, à quoi doit ressembler la réponse ? Omettez-en un et vous obtenez la réponse vague que donnerait un collègue avec un demi-brief.' },
+            { type: 'in-one-sentence', text: 'Un prompt fiable repose sur cinq éléments — rôle, tâche, contexte, contraintes et format de sortie — et les résultats médiocres viennent souvent de l\'absence d\'un élément nécessaire, non de la formulation.' },
+            { type: 'in-plain-terms', text: 'Voyez cela comme un brief de mission. Qui le modèle doit-il être, que doit-il faire précisément, que doit-il savoir, quelles sont les limites, à quoi doit ressembler la réponse ? Omettez un élément dont la tâche a besoin et vous obtenez la réponse vague que donnerait un collègue avec un demi-brief.' },
           ],
           content: [
-            '**Les 5 éléments que chaque prompt nécessite sont : Rôle & Contexte, Tâche / Instruction, Entrée & Exemples, Contraintes et Format de sortie.** Ces cinq composantes constituent la structure minimale qui distingue un prompt fiable et reproductible d\'une question vague qui produit des résultats incohérents.',
-            'Chaque élément résout un type d\'erreur différent. Rôle & Contexte dit au modèle qui il est et dans quelle situation il se trouve. Tâche / Instruction lui dit exactement ce qu\'il faut faire. Entrée & Exemples lui donnent la matière première et le motif d\'apprentissage. Contraintes fixent les règles. Format de sortie définit la forme de la réponse. Ensemble, ils ne laissent plus rien au hasard pour le modèle.',
+            '**Un prompt complet utilise cinq éléments : Rôle & Contexte, Tâche / Instruction, Entrée & Exemples, Contraintes et Format de sortie.** Les tâches simples n\'en demandent souvent que quelques-uns ; plus une tâche dépend du domaine, des données ou du format, plus il en faut.',
+            'Chaque élément résout un type d\'erreur différent. Rôle & Contexte dit au modèle qui il est et dans quelle situation il se trouve. Tâche / Instruction lui dit exactement ce qu\'il faut faire. Entrée & Exemples lui donnent la matière première et le motif d\'apprentissage. Contraintes fixent les règles. Format de sortie définit la forme de la réponse. Ensemble, ils laissent bien moins de place au hasard.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-fr.webp',
-          imageCaption: 'Les 5 Blocs d\'un Prompt -- Ce que fait chaque bloc',
         },
 
         badVsGood: {
@@ -2216,7 +2204,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Qu\'est-ce que l\'élément Contraintes et pourquoi les prompts en ont-ils besoin ?',
           content: [
             '**Les Contraintes sont les règles que le modèle doit suivre : ce qu\'il doit et ne doit pas faire.** Elles incluent les limites de longueur, les sujets ou formulations interdits, les sources requises, les règles de ton de marque, les limites de sécurité et les restrictions de format. Les Contraintes sont souvent omises ; sans elles, les faits inventés, le langage hors marque et les sorties au mauvais format deviennent plus probables.',
-            'Ajouter une contrainte bien définie est souvent un changement très utile à un prompt existant. « N\'invente pas de statistiques » réduit significativement le risque d\'hallucination. « Ne dépasse jamais 100 mots » force la concision. « Utilise seulement l\'information du texte fourni » ancre la sortie dans le matériau source et réduit le risque d\'invention pour cette tâche, mais la sortie reste à vérifier.',
+            'Ajouter une contrainte bien définie est souvent un changement très utile à un prompt existant. « N\'invente pas de statistiques » peut réduire le risque d\'hallucination. « Ne dépasse jamais 100 mots » force la concision. « Utilise seulement l\'information du texte fourni » ancre la sortie dans le matériau source et réduit le risque d\'invention pour cette tâche, mais la sortie reste à vérifier.',
           ],
           items: [
             '**Limites de longueur :** « Maximum 150 mots », « Pas plus de 5 points »',
@@ -2279,7 +2267,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Élément': 'Rôle & Contexte', 'CRAFT': 'Contexte / Rôle', 'CO-STAR': 'Contexte + Public', 'SPECS': 'Situation' },
             { 'Élément': 'Tâche / Instruction', 'CRAFT': 'Action', 'CO-STAR': 'Objectif', 'SPECS': 'Problème / Tâche' },
-            { 'Élément': 'Entrée & Exemples', 'CRAFT': 'Faits / Exemples', 'CO-STAR': 'Exemples (optionnel)', 'SPECS': 'Exemples' },
+            { 'Élément': 'Entrée & Exemples', 'CRAFT': 'Faits / Exemples', 'CO-STAR': 'Pas de champ dédié', 'SPECS': 'Exemples' },
             { 'Élément': 'Contraintes', 'CRAFT': 'Restrictions', 'CO-STAR': 'Ton + Style', 'SPECS': 'Contraintes' },
             { 'Élément': 'Format de sortie', 'CRAFT': 'Format', 'CO-STAR': 'Format de réponse', 'SPECS': 'Style' },
           ],
@@ -2386,13 +2374,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: 'すべてのプロンプトに必要な5つの構成要素',
       seoTitle: 'AIプロンプトに必要な5つの基本要素と実装テンプレート',
-      intro: '**効果的なAIプロンプトには5つの構成要素が必須です：役割とコンテキスト、タスク/指示、入力と例、制約、出力形式。これらのいずれかを欠くと、AIの出力は一貫性を失い、形式が崩れ、幻覚が発生します。**',
-      metaDescription: '効果的なAIプロンプトには5つの要素が必須です：役割、タスク、入力、制約、出力形式。1つ欠けるだけで出力品質が低下します。すべてのモデルに対応したテンプレート付き。',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-ja.webp',
-      ogTitle: 'この5要素のうち1つでも欠けるとAIの出力が不安定に',
-      ogDescription: '役割、タスク、入力、制約、出力形式。全モデル対応のテンプレート。すぐにコピペで使える。',
+      intro: '**完全なAIプロンプトは5つの構成要素で成り立ちます：役割とコンテキスト、タスク/指示、入力と例、制約、出力形式。簡単なタスクはより少ない要素で足りますが、タスクに必要な要素を欠くと、出力が不安定になったり、形式が崩れたり、事実でない内容が含まれたりすることがあります。**',
+      metaDescription: '完全なAIプロンプトは5つの要素で成り立ちます：役割、タスク、入力、制約、出力形式。簡単なタスクはより少ない要素で足ります。コピーして使えるテンプレート付き。',
+      ogTitle: 'AIの出力を安定させやすくする5つの要素',
+      ogDescription: '役割、タスク、入力、制約、出力形式。使うモデルに合わせて調整できるテンプレート。すぐにコピペで使える。',
       twitterTitle: 'AIプロンプトに必要な5つの構成要素',
-      twitterDescription: '曖昧なプロンプトはトークンと修正時間の無駄。5ブロック構造なら一発で使える出力が得られる。すべてのモデルとローカルLLM対応。',
+      twitterDescription: '曖昧なプロンプトはトークンと修正時間の無駄。5ブロック構造にすると手直しを減らしやすくなる。',
       publishDate: '2026-03-01',
       readTime: '8分で読める',
       educationalLevel: 'Beginner',
@@ -2559,7 +2546,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'ja',
         name: 'AI プロンプトに必要な5つの構成要素',
-        description: '信頼性の高い AI プロンプトに含まれる5つの構造コンポーネント：役割、タスク、入力と例、制約、出力形式。',
+        description: '完全な AI プロンプトを構成する5つの構造コンポーネント：役割、タスク、入力と例、制約、出力形式。',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: '要素1：役割とコンテキスト', description: 'モデルに何であるか、誰のために働いているかを伝えます。ドメイン専門知識とオーディエンス認識を設定します。' },
@@ -2575,15 +2562,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-are-the-5-building-blocks',
           title: 'プロンプトの5つの構成要素とは',
           snippets: [
-            { type: 'in-one-sentence', text: '信頼できるプロンプトは、役割・タスク・文脈・制約・出力形式という5つの要素で構成されており、結果が振るわない原因は言い回しよりも、このいずれかが欠けていることにあります。' },
-            { type: 'in-plain-terms', text: '仕事の依頼書だと考えてください。モデルは誰として振る舞うのか、何をするのか、何を知っておくべきか、どこまでが許容範囲か、答えはどんな形であるべきか。ひとつ欠ければ、中途半端な依頼を受けた同僚と同じく曖昧な答えが返ってきます。' },
+            { type: 'in-one-sentence', text: '信頼できるプロンプトは、役割・タスク・文脈・制約・出力形式という5つの要素で構成されており、結果が振るわない原因は、言い回しよりも必要な要素の欠落であることがよくあります。' },
+            { type: 'in-plain-terms', text: '仕事の依頼書だと考えてください。モデルは誰として振る舞うのか、何をするのか、何を知っておくべきか、どこまでが許容範囲か、答えはどんな形であるべきか。タスクに必要な項目が欠ければ、中途半端な依頼を受けた同僚と同じく曖昧な答えが返ってきます。' },
           ],
           content: [
-            '**すべてのプロンプトに必要な5つの構成要素は、役割とコンテキスト、タスク/指示、入力と例、制約、出力形式です。** この5つのコンポーネントは、信頼性が高く再現可能なプロンプトと、一貫性を欠く結果を生むぼんやりした質問を区別する最小限の構造です。',
-            '各要素は異なる障害モードを解決します。役割とコンテキストはモデルに自分が何であるか、どんな状況にあるかを伝えます。タスク/指示は正確に何をすべきかを伝えます。入力と例は素材と学習シグナルを提供します。制約はルールを設定します。出力形式は答えの形を指定します。合わせることで、モデルが推測すべきことを残しません。',
+            '**完全なプロンプトを構成する5つの要素は、役割とコンテキスト、タスク/指示、入力と例、制約、出力形式です。** 簡単なタスクはその一部だけで足りることが多く、専門領域・データ・形式への依存が大きいほど、5つの多くが必要になります。',
+            '各要素は異なる障害モードを解決します。役割とコンテキストはモデルに自分が何であるか、どんな状況にあるかを伝えます。タスク/指示は正確に何をすべきかを伝えます。入力と例は素材と学習シグナルを提供します。制約はルールを設定します。出力形式は答えの形を指定します。合わせることで、モデルが推測すべきことが大幅に減ります。',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-ja.webp',
-          imageCaption: 'プロンプトの5つの構成要素 -- 各要素の役割',
         },
 
         badVsGood: {
@@ -2678,7 +2663,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '制約要素とは、なぜプロンプトに必要か',
           content: [
             '**制約はモデルが従うべきルールです：何をすべきか、何をしてはいけないか。** 長さの制限、禁止トピックまたはフレーズ、必要なソース、ブランドボイスルール、安全性の境界、フォーマット制限を含みます。制約はよく省略される要素です。欠けていると、捏造された事実、ブランド外の言語、誤った形式の出力が起こりやすくなります。',
-            '明確に定義された1つの制約を追加することはしばしば既存のプロンプトを改善する非常に有用な変更になります。「統計を作成しないでください」はハルシネーションリスクを大幅に削減します。「100語を決して超えないでください」は簡潔さを強制します。「提供されたテキストからの情報だけを使用してください」はソースマテリアルに出力を根付かせ、そのタスクでの捏造リスクを下げます（出力の確認は引き続き必要です）。',
+            '明確に定義された1つの制約を追加することはしばしば既存のプロンプトを改善する非常に有用な変更になります。「統計を作成しないでください」はハルシネーションリスクを下げられます。「100語を決して超えないでください」は簡潔さを強制します。「提供されたテキストからの情報だけを使用してください」はソースマテリアルに出力を根付かせ、そのタスクでの捏造リスクを下げます（出力の確認は引き続き必要です）。',
           ],
           items: [
             '**長さ制約：** 「最大150語」「5つ以上の箇条書きなし」',
@@ -2740,7 +2725,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { '構成要素': '役割とコンテキスト', 'CRAFT': 'Context / Role', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { '構成要素': 'タスク/指示', 'CRAFT': 'Action', 'CO-STAR': 'Objective', 'SPECS': 'Problem / Task' },
-            { '構成要素': '入力と例', 'CRAFT': 'Facts / Examples', 'CO-STAR': 'Examples (optional)', 'SPECS': 'Examples' },
+            { '構成要素': '入力と例', 'CRAFT': 'Facts / Examples', 'CO-STAR': '専用の項目なし', 'SPECS': 'Examples' },
             { '構成要素': '制約', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone & Style', 'SPECS': 'Constraints' },
             { '構成要素': '出力形式', 'CRAFT': 'Format', 'CO-STAR': 'Response Format', 'SPECS': 'Style' },
           ],
@@ -2826,13 +2811,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: '每个提示词必需的5个构建模块',
       seoTitle: '每个AI提示词需要的5个构建模块（附模板）',
-      intro: '每个提示词必需的5个构建模块：角色与上下文、任务、输入与示例、约束条件和输出格式。',
-      metaDescription: '高效的AI提示词需要5个部分：角色、任务、输入、约束条件和输出格式。了解每个部分如何提升输出结果质量，并获取适用于不同AI模型的可复制模板。',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-zh.webp',
-      ogTitle: '缺少这5个提示词构建块中的任何一个，AI输出就会跑偏',
-      ogDescription: '角色、任务、输入、约束、输出格式。一套模板适用所有模型。直接复制使用。',
+      intro: '完整的提示词由5个构建模块组成：角色与上下文、任务、输入与示例、约束条件和输出格式。简单任务只需其中一部分。',
+      metaDescription: '完整的AI提示词包含5个部分：角色、任务、输入、约束条件和输出格式。简单任务只需其中一部分。了解每个部分如何提升输出结果质量，并获取适用于不同AI模型的可复制模板。',
+      ogTitle: '让AI输出更稳定的5个提示词构建块',
+      ogDescription: '角色、任务、输入、约束、输出格式。一套可按模型调整的模板。直接复制使用。',
       twitterTitle: '每个AI提示词必备的5个构建块',
-      twitterDescription: '模糊的提示词浪费Token和修改时间。结构化5模块提示词一次生成可用输出。适用于所有模型和本地LLM。',
+      twitterDescription: '模糊的提示词浪费Token和修改时间。结构化5模块提示词有助于减少返工。',
       publishDate: '2026-03-01',
       readTime: '阅读约8分钟',
       educationalLevel: 'Beginner',
@@ -2843,7 +2827,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: '每个提示词必需的5个构建模块',
-        description: '每个提示词必需的5个构建模块：角色与上下文、任务、输入与示例、约束条件和输出格式。这5个组成部分确保了AI提示词的可靠性和可重复性。',
+        description: '完整提示词的5个构建模块：角色与上下文、任务、输入与示例、约束条件和输出格式。这5个部分有助于提高提示词的可靠性和可重复性。',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/zh/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -2857,7 +2841,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'zh',
         name: '每个AI提示词必需的5个构建模块',
-        description: '每个可靠的AI提示词都包含的5个结构组成部分：角色、任务、输入与示例、约束条件和输出格式。',
+        description: '完整AI提示词的5个结构组成部分：角色、任务、输入与示例、约束条件和输出格式。',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: '模块一：角色与上下文', description: '告诉模型它是谁、为谁工作。设定领域专业性和受众意识。' },
@@ -2871,11 +2855,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: '提示词的5个构建模块是什么？',
           snippets: [
-            { type: 'in-one-sentence', text: '可靠的提示词由五个部分构成——角色、任务、上下文、约束和输出格式——效果不佳往往源自其中某一项缺失，而不是措辞不好。' },
-            { type: 'in-plain-terms', text: '可以把它当成一份工作交办单。模型该以什么身份出现、具体要做什么、需要知道哪些信息、边界在哪里、答案应该长什么样。少写一项，你得到的就是同事拿到半份交办单时给出的那种含糊回答。' },
+            { type: 'in-one-sentence', text: '可靠的提示词由五个部分构成——角色、任务、上下文、约束和输出格式——效果不佳常常源自某个必要部分缺失，而不是措辞不好。' },
+            { type: 'in-plain-terms', text: '可以把它当成一份工作交办单。模型该以什么身份出现、具体要做什么、需要知道哪些信息、边界在哪里、答案应该长什么样。漏掉任务需要的信息，你得到的就是同事拿到半份交办单时给出的那种含糊回答。' },
           ],
           content: [
-            '**每个提示词必需的5个构建模块是：角色与上下文、任务/指令、输入与示例、约束条件和输出格式。** 这五个组成部分是将可靠、可重复的提示词与产出不一致结果的模糊问题区分开来的最低结构要求。',
+            '**完整提示词的5个构建模块是：角色与上下文、任务/指令、输入与示例、约束条件和输出格式。** 简单任务往往只需要其中几个；任务越依赖专业领域、数据或格式，需要的模块越多。',
             '每个模块解决一种不同的失效模式。角色与上下文告诉模型它是谁以及所处的情境。任务/指令告诉它确切要做什么。输入与示例为其提供原始材料和教学信号。约束条件设定规则。输出格式指定答案的形态。五者合一，让模型无需再猜测任何内容。',
           ],
         },
@@ -2958,7 +2942,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '模块四：约束条件',
           content: [
             '**约束条件是模型必须遵守的规则：它必须做什么，以及不能做什么。** 它们包括长度限制、禁止的话题或词语、必须引用的来源、品牌声音规范、安全边界和格式限制。约束条件经常被遗漏——缺少它时，虚构事实、偏离品牌的语言和格式错误的输出更容易出现。',
-            '在现有提示词中添加一个范围明确的约束条件，往往是一项非常有用的改变。"不要编造统计数据"能大幅降低幻觉风险。"绝不超过100字"强制要求简洁。"仅使用所提供文本中的信息"将输出锚定在源材料中，并降低该任务中出现捏造的风险（仍需核对输出）。',
+            '在现有提示词中添加一个范围明确的约束条件，往往是一项非常有用的改变。"不要编造统计数据"可以降低幻觉风险。"绝不超过100字"强制要求简洁。"仅使用所提供文本中的信息"将输出锚定在源材料中，并降低该任务中出现捏造的风险（仍需核对输出）。',
           ],
           items: [
             '**长度约束：** "最多150字"、"不超过5个要点"',
@@ -3017,7 +3001,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { '构建模块': '角色与上下文', 'CRAFT': '上下文 / 角色', 'CO-STAR': '上下文 + 受众', 'SPECS': '情境' },
             { '构建模块': '任务/指令', 'CRAFT': '行动', 'CO-STAR': '目标', 'SPECS': '问题 / 任务' },
-            { '构建模块': '输入与示例', 'CRAFT': '事实 / 示例', 'CO-STAR': '示例（可选）', 'SPECS': '示例' },
+            { '构建模块': '输入与示例', 'CRAFT': '事实 / 示例', 'CO-STAR': '无专门字段', 'SPECS': '示例' },
             { '构建模块': '约束条件', 'CRAFT': '限制', 'CO-STAR': '语气 + 风格', 'SPECS': '约束' },
             { '构建模块': '输出格式', 'CRAFT': '格式', 'CO-STAR': '响应格式', 'SPECS': '风格' },
           ],
@@ -3048,7 +3032,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**编写任务/指令：** 明确陈述你希望产出的内容——具体且可验证。"用200字总结主要增值税义务"优于"告诉我关于增值税的事"。',
             '**添加输入与示例：** 提供原始数据，以及至少一个正确输出格式的示例。一个精心选择的示例能明显减少不一致。',
             '**定义约束条件：** 列出模型不能做的事、长度限制和语气规则。例如："不要为德国以外的司法管辖区提供建议。最多200字。正式语气。"',
-            '**指定输出格式：** 说明答案必须采用的确切形态——JSON对象、3点摘要、表格或散文段落。省略这一步常常导致AI输出无法直接使用。在部署到生产环境之前，先在 [Anthropic 控制台](https://docs.anthropic.com/) 或 [OpenAI Playground](https://platform.openai.com/playground) 中测试你完成的5模块提示词。',
+            '**指定输出格式：** 说明答案必须采用的确切形态——JSON对象、3点摘要、表格或散文段落。省略这一步常常导致AI输出无法直接使用。在部署到生产环境之前，先在 [Anthropic 控制台](https://platform.claude.com/) 或 [OpenAI Playground](https://platform.openai.com/playground) 中测试你完成的5模块提示词。',
           ],
         },
 
@@ -3090,13 +3074,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       title: '모든 프롬프트에 필요한 5가지 구성 요소',
       seoTitle: 'AI 프롬프트의 5가지 핵심 구성 요소 (템플릿 포함)',
-      intro: '**효과적인 AI 프롬프트에는 다섯 가지 구성 요소가 필요합니다: 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식 — 하나라도 빠지면 결과가 일관성을 잃거나 형식에서 벗어나거나 환각이 발생합니다.**',
-      metaDescription: '역할, 작업, 입력, 제약 조건, 출력 형식 — 모든 LLM에서 통하는 5가지 프롬프트 구성 요소. 하나라도 빠지면 품질이 저하됩니다. 복사·붙여넣기용 템플릿 포함.',
-      heroImage: '/images/prompt-building-blocks-5-blocks-overview-hero-ko.webp',
-      ogTitle: '이 5가지 프롬프트 블록 중 하나를 빠뜨리면 AI 결과가 엉망이 됩니다',
-      ogDescription: '역할, 작업, 입력, 제약 조건, 출력 형식. 모든 모델에서 통하는 하나의 템플릿. 바로 사용할 수 있습니다.',
+      intro: '**완전한 AI 프롬프트는 다섯 가지 구성 요소를 사용합니다: 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식. 간단한 작업은 더 적은 요소로도 충분하지만, 작업에 필요한 요소가 빠지면 결과가 일관성을 잃거나 형식에서 벗어나거나 지어낸 내용이 나올 수 있습니다.**',
+      metaDescription: '역할, 작업, 입력, 제약 조건, 출력 형식 — 모든 LLM에서 쓰는 완전한 프롬프트의 5가지 구성 요소. 간단한 작업은 더 적어도 됩니다. 복사·붙여넣기용 템플릿 포함.',
+      ogTitle: 'AI 결과를 더 안정적으로 만드는 5가지 프롬프트 블록',
+      ogDescription: '역할, 작업, 입력, 제약 조건, 출력 형식. 사용하는 모델에 맞게 조정할 수 있는 템플릿. 바로 사용할 수 있습니다.',
       twitterTitle: 'AI 프롬프트에 필요한 5가지 구성 요소',
-      twitterDescription: '모호한 프롬프트는 토큰과 수정 시간을 낭비합니다. 구조화된 5블록 프롬프트는 한 번에 사용 가능한 결과물을 생성합니다. 모든 주요 언어 모델에서 사용 가능한 템플릿.',
+      twitterDescription: '모호한 프롬프트는 토큰과 수정 시간을 낭비합니다. 구조화된 5블록 프롬프트는 재작업을 줄이는 데 도움이 될 수 있습니다.',
       publishDate: '2026-03-01',
       readTime: '8분 분량',
       educationalLevel: 'Beginner',
@@ -3104,7 +3087,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       audience: 'AI 프롬프트를 작성하는 개발자 및 비기술 사용자',
       dateModified: '2026-11-27',
       lastFactChecked: '2026-08-29',
-      leadAnswerBlock: '모든 프롬프트에 필요한 5가지 구성 요소는 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식입니다. 이 다섯 가지 구성 요소는 신뢰할 수 있고 반복 가능한 프롬프트를 모호한 질문과 구별하는 최소한의 구조입니다.',
+      leadAnswerBlock: '완전한 프롬프트의 5가지 구성 요소는 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식입니다. 간단한 작업은 이 중 일부만으로도 충분한 경우가 많습니다.',
       toc: [
         { label: '핵심 요점', anchor: '#key-takeaways' },
         { label: '5가지 구성 요소란 무엇인가?', anchor: '#what-are-the-5-building-blocks' },
@@ -3125,7 +3108,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: '모든 프롬프트에 필요한 5가지 구성 요소',
-        description: '프롬프트에 필요한 5가지 구성 요소를 마스터하십시오: 역할 및 맥락, 작업, 입력 및 예시, 제약 조건, 출력 형식. 이 다섯 가지 요소를 갖추면 모든 AI 프롬프트가 신뢰할 수 있고 반복 가능해집니다.',
+        description: '프롬프트에 필요한 5가지 구성 요소를 마스터하십시오: 역할 및 맥락, 작업, 입력 및 예시, 제약 조건, 출력 형식. 이 다섯 가지 요소는 함께 AI 프롬프트의 신뢰성과 재현성을 높여 줍니다.',
         datePublished: '2026-03-01',
         dateModified: '2026-11-27',
         url: 'https://www.promptquorum.com/prompt-engineering/5-building-blocks-every-prompt-needs',
@@ -3206,7 +3189,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'ItemList',
         inLanguage: 'ko',
         name: 'AI 프롬프트에 필요한 5가지 구성 요소',
-        description: '신뢰할 수 있는 모든 AI 프롬프트가 포함하는 다섯 가지 구조적 구성 요소: 역할, 작업, 입력 및 예시, 제약 조건, 출력 형식.',
+        description: '완전한 AI 프롬프트를 이루는 다섯 가지 구조적 구성 요소: 역할, 작업, 입력 및 예시, 제약 조건, 출력 형식.',
         numberOfItems: 5,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: '블록 1: 역할 및 맥락', description: '모델에게 자신이 누구이고 누구를 위해 작업하는지를 알립니다. 도메인 전문성과 대상 인식을 설정합니다.' },
@@ -3222,15 +3205,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-are-the-5-building-blocks',
           title: '프롬프트의 5가지 구성 요소란 무엇입니까?',
           snippets: [
-            { type: 'in-one-sentence', text: '신뢰할 수 있는 프롬프트는 역할, 과업, 맥락, 제약, 출력 형식이라는 다섯 가지 요소로 구성되며, 결과가 부실한 원인은 표현보다 이 중 하나가 빠진 데 있는 경우가 많습니다.' },
-            { type: 'in-plain-terms', text: '업무 지시서라고 생각하시면 됩니다. 모델이 누구여야 하는지, 정확히 무엇을 해야 하는지, 무엇을 알아야 하는지, 한계는 어디까지인지, 답변은 어떤 모습이어야 하는지입니다. 하나라도 빠지면 반쪽짜리 지시를 받은 동료가 내놓을 법한 모호한 답이 돌아옵니다.' },
+            { type: 'in-one-sentence', text: '신뢰할 수 있는 프롬프트는 역할, 과업, 맥락, 제약, 출력 형식이라는 다섯 가지 요소로 구성되며, 결과가 부실한 원인은 표현보다 필요한 요소가 빠진 데 있는 경우가 많습니다.' },
+            { type: 'in-plain-terms', text: '업무 지시서라고 생각하시면 됩니다. 모델이 누구여야 하는지, 정확히 무엇을 해야 하는지, 무엇을 알아야 하는지, 한계는 어디까지인지, 답변은 어떤 모습이어야 하는지입니다. 작업에 필요한 것이 빠지면 반쪽짜리 지시를 받은 동료가 내놓을 법한 모호한 답이 돌아옵니다.' },
           ],
           content: [
-            '**프롬프트에 필요한 5가지 구성 요소는 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식입니다.** 이 다섯 가지 구성 요소는 신뢰할 수 있고 반복 가능한 프롬프트를 일관성 없는 결과를 생성하는 모호한 질문과 구별하는 최소한의 구조입니다.',
-            '각 블록은 서로 다른 실패 원인을 해결합니다. 역할 및 맥락은 모델에게 자신이 누구이고 어떤 상황에 있는지를 알립니다. 작업/지시는 정확히 무엇을 해야 하는지를 알립니다. 입력 및 예시는 원자재와 학습 신호를 제공합니다. 제약 조건은 규칙을 설정합니다. 출력 형식은 답변의 형태를 지정합니다. 이 다섯 가지를 함께 사용하면 모델이 추측해야 할 것이 없어집니다.',
+            '**완전한 프롬프트의 5가지 구성 요소는 역할 및 맥락, 작업/지시, 입력 및 예시, 제약 조건, 출력 형식입니다.** 간단한 작업은 일부만으로 충분한 경우가 많고, 작업이 분야·데이터·형식에 크게 의존할수록 더 많은 요소가 필요합니다.',
+            '각 블록은 서로 다른 실패 원인을 해결합니다. 역할 및 맥락은 모델에게 자신이 누구이고 어떤 상황에 있는지를 알립니다. 작업/지시는 정확히 무엇을 해야 하는지를 알립니다. 입력 및 예시는 원자재와 학습 신호를 제공합니다. 제약 조건은 규칙을 설정합니다. 출력 형식은 답변의 형태를 지정합니다. 이 다섯 가지를 함께 사용하면 모델이 추측해야 할 것이 크게 줄어듭니다.',
           ],
-          image: '/images/prompt-building-blocks-5-blocks-overview-hero-ko.webp',
-          imageCaption: '프롬프트의 5가지 구성 요소 -- 각 요소가 하는 일',
         },
 
         badVsGood: {
@@ -3340,7 +3321,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '제약 조건이란 무엇이며 프롬프트에 왜 필요합니까?',
           content: [
             '**제약 조건은 모델이 따라야 할 규칙입니다: 해야 할 것과 하지 말아야 할 것입니다.** 여기에는 길이 제한, 금지 주제나 구문, 필수 출처, 브랜드 보이스 규칙, 안전 경계, 형식 제한이 포함됩니다. 제약 조건은 자주 생략되는 블록이며, 이 블록이 없으면 지어낸 사실, 브랜드에 맞지 않는 언어, 잘못된 형식의 결과물이 나오기 쉽습니다.',
-            '잘 설계된 제약 조건 하나를 추가하는 것이 기존 프롬프트에 매우 유용한 변경인 경우가 많습니다. "통계를 만들어내지 마십시오"는 환각 위험을 크게 줄입니다. "100자를 절대 초과하지 마십시오"는 간결함을 강요합니다. "제공된 텍스트의 정보만 사용하십시오"는 결과물을 원본 자료에 근거하게 하여 해당 작업에서 조작 위험을 줄입니다(결과 확인은 여전히 필요합니다).',
+            '잘 설계된 제약 조건 하나를 추가하는 것이 기존 프롬프트에 매우 유용한 변경인 경우가 많습니다. "통계를 만들어내지 마십시오"는 환각 위험을 낮출 수 있습니다. "100자를 절대 초과하지 마십시오"는 간결함을 강요합니다. "제공된 텍스트의 정보만 사용하십시오"는 결과물을 원본 자료에 근거하게 하여 해당 작업에서 조작 위험을 줄입니다(결과 확인은 여전히 필요합니다).',
           ],
           items: [
             '**길이 제약:** "최대 150자", "불릿 포인트 5개 이하"',
@@ -3400,7 +3381,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         templateLocalLLMLinks: {
           id: 'local-llm-cross-links',
-          content: '더 작은 컨텍스트 창을 가진 로컬 모델에 특별히 최적화된 프롬프트 기법은 [로컬 LLM을 위한 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models)을 참조하십시오. 5블록 구조를 가장 안정적으로 따르는 로컬 모델 비교는 오픈 소스 모델 비교를 참조하십시오.',
+          content: '더 작은 컨텍스트 창을 가진 로컬 모델에 특별히 최적화된 프롬프트 기법은 [로컬 LLM을 위한 프롬프트 엔지니어링](/ko/local-llms/prompt-engineering-for-local-models)을 참조하십시오.',
         },
 
         systemVsUser: {
@@ -3431,7 +3412,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { '구성 요소': '역할 및 맥락', 'CRAFT': 'Context / Role', 'CO-STAR': 'Context + Audience', 'SPECS': 'Situation' },
             { '구성 요소': '작업/지시', 'CRAFT': 'Action', 'CO-STAR': 'Objective', 'SPECS': 'Problem / Task' },
-            { '구성 요소': '입력 및 예시', 'CRAFT': 'Facts / Examples', 'CO-STAR': 'Examples (optional)', 'SPECS': 'Examples' },
+            { '구성 요소': '입력 및 예시', 'CRAFT': 'Facts / Examples', 'CO-STAR': '전용 필드 없음', 'SPECS': 'Examples' },
             { '구성 요소': '제약 조건', 'CRAFT': 'Restrictions', 'CO-STAR': 'Tone + Style', 'SPECS': 'Constraints' },
             { '구성 요소': '출력 형식', 'CRAFT': 'Format', 'CO-STAR': 'Response format', 'SPECS': 'Style' },
           ],
@@ -3475,7 +3456,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**작업/지시 작성:** 생성해야 할 것을 정확하게 명시하십시오 — 구체적이고 테스트 가능하게. "200자로 주요 VAT 의무를 요약하십시오"가 "VAT에 대해 알려주십시오"보다 낫습니다.',
             '**입력 및 예시 추가:** 원자재와 올바른 출력 형식의 예시를 최소 하나 제공하십시오. 잘 선택된 예시 하나로 불일치를 눈에 띄게 줄일 수 있습니다.',
             '**제약 조건 정의:** 모델이 하지 말아야 할 것, 길이 제한, 어조 규칙을 나열하십시오. 예시: "독일 외 관할 지역에 대한 조언을 제공하지 마십시오. 최대 200자. 공식적인 어조."',
-            '**출력 형식 지정:** 답변의 정확한 형태를 명시하십시오 — JSON 객체, 3개 불릿 요약, 표, 또는 산문 단락. 이것을 생략하면 AI 결과물을 사용하기 어려운 경우가 많습니다. 프로덕션 배포 전에 완성된 5블록 프롬프트를 [Anthropic\'s Console](https://docs.anthropic.com/) 또는 [OpenAI\'s Playground](https://platform.openai.com/playground)에서 테스트하십시오.',
+            '**출력 형식 지정:** 답변의 정확한 형태를 명시하십시오 — JSON 객체, 3개 불릿 요약, 표, 또는 산문 단락. 이것을 생략하면 AI 결과물을 사용하기 어려운 경우가 많습니다. 프로덕션 배포 전에 완성된 5블록 프롬프트를 [Anthropic\'s Console](https://platform.claude.com/) 또는 [OpenAI\'s Playground](https://platform.openai.com/playground)에서 테스트하십시오.',
           ],
         },
 

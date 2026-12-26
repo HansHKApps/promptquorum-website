@@ -644,26 +644,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/ai-coding-assistant-comparison-chart-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 1200,
-    "height": 600
-  },
-  "/images/ai-coding-assistant-decision-tree-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 1200,
-    "height": 700
-  },
-  "/images/ai-coding-assistant-integration-depth-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 1000,
-    "height": 600
-  },
-  "/images/ai-coding-assistant-privacy-flow-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 1000,
-    "height": 600
-  },
   "/images/ai-cutoutwerk-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -4194,51 +4174,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/backyard-ai-review-local-roleplay-2026-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/balcony-solar-battery-storage-standard-2027-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -5719,136 +5654,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/best-ai-coding-assistant-local-llm-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-comparison-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 600
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 600
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ai-coding-assistant-local-llm-integration-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/best-ai-coding-assistant-local-llm-integration-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/best-ai-coding-assistant-local-llm-privacy-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 500
-  },
-  "/images/best-ai-coding-assistant-local-llm-privacy-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 500
-  },
   "/images/best-ai-coding-tools-comparison-2026-comparison-table-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -6669,47 +6474,12 @@
     "width": 800,
     "height": 358
   },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/best-budget-ai-laptop-under-1000-overview-hero-ja.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
   },
   "/images/best-budget-ai-laptop-under-1000-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-budget-ai-laptop-under-1000-overview-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -8315,141 +8085,6 @@
     "height": 675
   },
   "/images/best-intel-arc-gpu-local-llm-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-model-comparison-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-japanese-language-models-local-task-mapping-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-korean-language-models-local-overview-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -14294,51 +13929,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/best-ssd-fast-model-loading-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-ssd-fast-model-loading-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/best-structured-json-output-local-llm-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -14425,51 +14015,6 @@
     "height": 675
   },
   "/images/best-tools-structured-output-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/best-tts-for-ollama-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -20769,96 +20314,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 360
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/deepseek-vs-qwen-local-comparison-2026-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/deepseek-vs-qwen-local-comparison-2026-use-case-decision-ar.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -23514,51 +22969,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/exo-review-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/exo-review-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/exprism-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -24520,51 +23930,6 @@
     "height": 675
   },
   "/images/fluidvoice-review-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/fooocus-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -26723,136 +26088,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 900,
-    "height": 520
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 900,
-    "height": 500
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 900,
-    "height": 500
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 900,
-    "height": 520
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 900,
-    "height": 500
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
   },
   "/images/gpustack-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -35084,51 +34319,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/local-ai-app-non-technical-users-which-app-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-ai-app-non-technical-users-which-app-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/local-ai-app-with-built-in-rag-capacity-scorecard-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -35715,21 +34905,6 @@
     "height": 295
   },
   "/images/local-ai-nontechnical-atomicchat-crossdevice-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-atomicchat-feature-matrix-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-atomicchat-install-flow-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 295
-  },
-  "/images/local-ai-nontechnical-atomicchat-privacy-hub-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 295
@@ -40009,141 +39184,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-best-coding-models-table-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 340
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-continue-setup-flow-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 320
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-llms-with-vscode-cursor-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/local-multimodal-pipeline-voice-vision-text-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -41154,51 +40194,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
-  "/images/local-vision-models-llava-ollama-2026-vram-comparison-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 420
-  },
   "/images/local-voice-assistant-smart-home-architecture-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -41818,96 +40813,6 @@
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-ar.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 1000,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-ko.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-pt.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/local-whisper-stt-comparison-2026-platform-winner-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
   },
   "/images/localai-apexcreator-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -54134,51 +53039,6 @@
     "width": 800,
     "height": 400
   },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/prompt-building-blocks-5-blocks-overview-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/prompt-building-blocks-quick-reference-hero-de.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -56684,51 +55544,6 @@
     "width": 800,
     "height": 360
   },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-fr.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-hero-zh.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/qwen-vs-llama-vs-mistral-benchmark-comparison-ja.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -56789,47 +55604,12 @@
     "width": 800,
     "height": 310
   },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-ar.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-de.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-en.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-es.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/qwen-vs-llama-vs-mistral-overview-hero-fr.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
   },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-ja.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-ko.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
   "/images/qwen-vs-llama-vs-mistral-overview-hero-pt.webp": {
-    "encodingFormat": "image/webp",
-    "width": 1200,
-    "height": 675
-  },
-  "/images/qwen-vs-llama-vs-mistral-overview-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675

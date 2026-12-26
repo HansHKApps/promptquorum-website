@@ -18,3 +18,154 @@
 - أحدث إصدار من TranslateBooksWithLLMs على GitHub هو 1.7.2، نُشر في 27 نوفمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
 - TranslateBooksWithLLMs의 최신 버전은 무엇인가요?
 - 프로젝트의 [Releases 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.7.2)에 따르면 GitHub의 TranslateBooksWithLLMs 최신 릴리스는 2026년 11월 27일에 공개된 1.7.2입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.
+
+## 2026-12-26 (vs 5d0e047e4)
+- @/lib/power-local-llm/app-facts
+- **TranslateBooksWithLLMs (TBL) is a free, open-source application that translates full-length books, subtitles, and documents — EPUB, DOCX, TXT, and SRT — using either a locally hosted model through [Ollama](https://ollama.com) or a cloud LLM provider such as OpenAI, Gemini, Mistral, DeepSeek, Poe, 
+- Over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars and 380 forks as of this review; the repository was created May 22, 2025
+- Over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars and 380 forks as of this review; the repository was created May 22, 2025
+- Scale: over ${starsFor('en')('translate-books-with-llms', 'bare')} GitHub stars, 380 forks as of this review
+- v1.5.10 — September 6, 2026
+- The desktop app, checkpoint/resume system, glossary and style extraction, and multi-provider support described in this review are all present by this version.
+- v1.7.0–v1.7.2 — November 25–27, 2026
+- A further minor version line, per the GitHub releases list; check the release notes on GitHub for what changed.
+- v1.8.0–v1.8.6 — December 20–23, 2026: latest releases at the last check
+- Version 1.8.6 was the newest tagged release when the GitHub releases list was checked on December 26, 2026. PromptQuorum has not tested it.
+- This review does not summarize every tagged release individually — check the [official releases page](https://github.com/hydropix/TranslateBooksWithLLMs/releases) in the repository for line-by-line changes between versions.
+- Install [Ollama](https://ollama.com) and pull a model (the documentation\'s own example uses `ollama pull qwen3:14b`), download and run the TranslateBooksWithLLMs desktop app, open `localhost:5000` in your browser, drop in an EPUB file, choose source and target language, and start the job. Because T
+- From a source install, run `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Cloud providers support concurrent chunk translation via `--parallel`, so a subtitle file translates faster than the same job run th
+- **Dedicated, document-length LLM book-translation tools are a narrow niche on PromptQuorum\'s current review catalog — TranslateBooksWithLLMs does not have a close, feature-matched rival among the site\'s existing reviews.** The closest available comparisons are other local-LLM-powered document and 
+- Local translation through Ollama is serialized — one chunk at a time — regardless of the `PARALLEL_TRANSLATIONS` setting, since TBL sends Ollama the chunks one at a time. Cloud providers support concurrent chunk translation via `--parallel`, subject to that provider\'s own rate limits.
+- Mistake 4: Assuming the app is tuned for small local models
+- The latest release of TranslateBooksWithLLMs on GitHub is 1.8.6, published on 23 December 2026, according to the [project Releases page](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (checked 26 December 2026). PromptQuorum has not tested this version.
+- **TranslateBooksWithLLMs (TBL) ist eine kostenlose Open-Source-Anwendung, die ganze Bücher, Untertitel und Dokumente – EPUB, DOCX, TXT und SRT – mit einem lokal gehosteten Modell über [Ollama](https://ollama.com) oder einem Cloud-LLM-Anbieter wie OpenAI, Gemini, Mistral, DeepSeek, Poe oder OpenRoute
+- Zum Zeitpunkt dieser Rezension über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne und 380 Forks; das Repository wurde am 22. Mai 2025 angelegt
+- Zum Zeitpunkt dieser Rezension über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne und 380 Forks; das Repository wurde am 22. Mai 2025 angelegt
+- Umfang: über ${starsFor('de')('translate-books-with-llms', 'bare')} GitHub-Sterne, 380 Forks zum Zeitpunkt dieser Rezension
+- v1.5.10 – 6. September 2026
+- Die in dieser Rezension beschriebene Desktop-App, das Checkpoint-/Fortsetzungssystem, die Glossar- und Stil-Extraktion sowie die Multi-Provider-Unterstützung sind in dieser Version bereits vorhanden.
+- v1.7.0–v1.7.2 – 25.–27. November 2026
+- Laut GitHub-Releases-Liste eine weitere Nebenversionslinie; die Änderungen stehen in den Release-Notes auf GitHub.
+- v1.8.0–v1.8.6 – 20.–23. Dezember 2026: neueste Releases bei der letzten Prüfung
+- Version 1.8.6 war beim Abruf der GitHub-Releases-Liste am 26. Dezember 2026 der neueste getaggte Release. PromptQuorum hat ihn nicht getestet.
+- Diese Rezension fasst nicht jeden getaggten Release einzeln zusammen – für zeilengenaue Änderungen zwischen Versionen die [offizielle Releases-Seite](https://github.com/hydropix/TranslateBooksWithLLMs/releases) im Repository prüfen.
+- [Ollama](https://ollama.com) installieren und ein Modell laden (das Dokumentationsbeispiel nutzt `ollama pull qwen3:14b`), die TranslateBooksWithLLMs-Desktop-App herunterladen und starten, `localhost:5000` im Browser öffnen, eine EPUB-Datei hineinziehen, Quell- und Zielsprache wählen und den Auftrag
+- Aus einer Quellcode-Installation heraus `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4` ausführen. Cloud-Anbieter unterstützen über `--parallel` die gleichzeitige Übersetzung mehrerer Abschnitte, sodass eine 
+- **Dedizierte LLM-Werkzeuge zur Übersetzung ganzer Bücher sind im aktuellen Testkatalog von PromptQuorum eine schmale Nische – TranslateBooksWithLLMs hat unter den bestehenden Tests der Seite keinen unmittelbaren, funktionsgleichen Rivalen.** Die nächstliegenden verfügbaren Vergleiche sind andere lok
+- Die lokale Übersetzung über Ollama ist serialisiert – ein Abschnitt nach dem anderen –, unabhängig von der Einstellung `PARALLEL_TRANSLATIONS`, da TBL die Abschnitte einzeln nacheinander an Ollama sendet. Cloud-Anbieter unterstützen über `--parallel` die gleichzeitige Übersetzung mehrerer Abschnitte
+- Fehler 4: Annehmen, die App sei auf kleine lokale Modelle abgestimmt
+- Die neueste Version von TranslateBooksWithLLMs auf GitHub ist 1.8.6, veröffentlicht am 23. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (geprüft am 26. Dezember 2026). PromptQuorum hat diese Version nicht getestet.
+- **TranslateBooksWithLLMs (TBL) est une application open source gratuite qui traduit des livres entiers, des sous-titres et des documents — EPUB, DOCX, TXT et SRT — avec un modèle hébergé localement via [Ollama](https://ollama.com) ou un fournisseur de LLM cloud comme OpenAI, Gemini, Mistral, DeepSee
+- Plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub et 380 forks au moment de cet avis ; le dépôt a été créé le 22 mai 2025
+- Plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub et 380 forks au moment de cet avis ; le dépôt a été créé le 22 mai 2025
+- Ampleur : plus de ${starsFor('fr')('translate-books-with-llms', 'bare')} étoiles GitHub, 380 forks au moment de cet avis
+- v1.5.10 — 6 septembre 2026
+- L\'application de bureau, le système de point de contrôle/reprise, l\'extraction de glossaire et de style et la prise en charge multi-fournisseurs décrits dans cet avis sont présents dès cette version.
+- v1.7.0–v1.7.2 — 25–27 novembre 2026
+- Une nouvelle série de versions mineures, selon la liste des versions GitHub ; les changements figurent dans les notes de version sur GitHub.
+- v1.8.0–v1.8.6 — 20–23 décembre 2026 : dernières versions lors de la vérification
+- La version 1.8.6 était la plus récente lors de la consultation de la liste des versions GitHub le 26 décembre 2026. PromptQuorum ne l\'a pas testée.
+- Cet avis ne résume pas individuellement chacune des versions étiquetées — consultez la [page officielle des versions](https://github.com/hydropix/TranslateBooksWithLLMs/releases) du dépôt pour les changements détaillés entre versions.
+- Installez [Ollama](https://ollama.com) et récupérez un modèle (l\'exemple de la documentation utilise `ollama pull qwen3:14b`), téléchargez et lancez l\'application de bureau TranslateBooksWithLLMs, ouvrez `localhost:5000` dans votre navigateur, déposez un fichier EPUB, choisissez la langue source e
+- Depuis une installation source, exécutez `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Les fournisseurs cloud prennent en charge la traduction simultanée de plusieurs morceaux via `--parallel`, si bien qu\
+- **Les outils LLM dédiés à la traduction de livres à l\'échelle d\'un document entier constituent une niche étroite dans le catalogue actuel des avis de PromptQuorum — TranslateBooksWithLLMs n\'a pas de rival proche et équivalent en fonctionnalités parmi les avis existants du site.** Les comparaisons
+- La traduction locale via Ollama est sérialisée — un morceau à la fois — indépendamment du paramètre `PARALLEL_TRANSLATIONS`, car TBL envoie les morceaux à Ollama un par un. Les fournisseurs cloud prennent en charge la traduction simultanée de morceaux via `--parallel`, selon les propres limites de d
+- Erreur 4 : supposer que l\'application est ajustée pour de petits modèles locaux
+- La dernière version de TranslateBooksWithLLMs sur GitHub est la 1.8.6, publiée le 23 décembre 2026, selon la [page des Releases du projet](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (vérifié le 26 décembre 2026). PromptQuorum n'a pas testé cette version.
+- **TranslateBooksWithLLMs(TBL)は、[Ollama](https://ollama.com)経由でローカルにホストされたモデル、またはOpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouterなどのクラウドLLMプロバイダーを使って、書籍全体、字幕、文書(EPUB、DOCX、TXT、SRT)を翻訳できる無料のオープンソースアプリケーションです。** Windows・macOS(Intel・Apple Silicon)向けのパッケージ化されたデスクトップアプリ、セルフホスト型のWebインターフェース、コマンドラインツールとして提供され、書
+- 本レビュー時点でGitHubスター数${starsFor('ja')('translate-books-with-llms', 'bare')}超、フォーク数380件。リポジトリは2025年5月22日に作成された
+- 本レビュー時点でGitHubスター数${starsFor('ja')('translate-books-with-llms', 'bare')}超、フォーク数380件。リポジトリは2025年5月22日に作成された
+- 規模: 本レビュー時点でGitHubスター数${starsFor('ja')('translate-books-with-llms', 'bare')}超、フォーク380件
+- 本レビューで説明するデスクトップアプリ、チェックポイント/再開システム、用語集・文体抽出、マルチプロバイダー対応は、このバージョンまでに実装されています。
+- v1.7.0〜v1.7.2 — 2026年11月25日〜27日
+- GitHubリリース一覧にある次のマイナーバージョン系列です。変更点はGitHubのリリースノートで確認してください。
+- v1.8.0〜v1.8.6 — 2026年12月20日〜23日：確認時点の最新リリース
+- 2026年12月26日にGitHubリリース一覧を確認した時点で、1.8.6が最新のタグ付きリリースでした。PromptQuorumはこのバージョンをテストしていません。
+- 本レビューでは、タグ付きリリースの1つ1つを個別に要約してはいない。バージョン間の詳細な変更点は、リポジトリ内の[公式リリースページ](https://github.com/hydropix/TranslateBooksWithLLMs/releases)で確認すること。
+- [Ollama](https://ollama.com)をインストールしてモデルを取得する(ドキュメント自身の例では`ollama pull qwen3:14b`を使用)。TranslateBooksWithLLMsのデスクトップアプリをダウンロードして起動し、ブラウザで`localhost:5000`を開き、EPUBファイルをドロップし、原文と翻訳先の言語を選択してジョブを開始する。TBLはチャンクを1つずつOllamaに送るため、翻訳は1チャンクずつ進む——翻訳中に書籍や文書のテキストが自分のマシンの外へ送信されることはなく、トークンあたりの費用も発生しない。
+- ソースからのインストールで、`python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`を実行する。クラウドプロバイダーは`--parallel`による並列チャンク翻訳に対応しているため、字幕ファイルは、TBLがチャンクを1つずつ送るローカルのOllamaで同じジョブを実行するより速く翻訳される。
+- **書籍全体規模を対象とした専用のLLM書籍翻訳ツールは、PromptQuorumの現在のレビューカタログの中でも狭いニッチであり、TranslateBooksWithLLMsには、サイトの既存のレビューの中に機能面で近い直接の競合は存在しません。** 現時点で入手できる最も近い比較対象は、書籍全体をローカルで処理するというTranslateBooksWithLLMsの重点を共有する、他のローカルLLM搭載の文書・ナレッジツールですが、どちらも翻訳専用のツールではありません。
+- Ollamaを介したローカル翻訳は`PARALLEL_TRANSLATIONS`の設定に関わらず直列処理、つまり1チャンクずつ処理されます。これはTBLがOllamaにチャンクを1つずつ送るためです。クラウドプロバイダーは、そのプロバイダー自身のレート制限に従いつつ、`--parallel`による並列チャンク翻訳に対応しています。
+- 誤解4: このアプリが小型ローカルモデル向けに調整されていると想定する
+- プロジェクトの[Releasesページ](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6)によれば、GitHub上のTranslateBooksWithLLMsの最新リリースは1.8.6で、2026年12月23日に公開されています（2026年12月26日確認）。PromptQuorumはこのバージョンをテストしていません。
+- **TranslateBooksWithLLMs(TBL)是一款免费开源应用，可通过[Ollama](https://ollama.com)本地托管的模型，或OpenAI、Gemini、Mistral、DeepSeek、Poe、OpenRouter等云端LLM提供商，翻译整本书、字幕和文档——包括EPUB、DOCX、TXT和SRT。** 它提供适用于Windows和macOS(Intel与Apple Silicon)的打包桌面应用、自托管的Web界面，以及命令行工具，得益于智能分块系统对格式的保留以及从检查点恢复中断翻译的能力，文件大小没有上限。它采用AGPL-3.0这一著佐权（copylef
+- 截至本评测撰写时GitHub星标数超过${starsFor('zh')('translate-books-with-llms', 'bare')}，fork数380；代码仓库创建于2025年5月22日
+- 截至本评测撰写时GitHub星标数超过${starsFor('zh')('translate-books-with-llms', 'bare')}，fork数380；代码仓库创建于2025年5月22日
+- 规模：截至本评测撰写时，GitHub星标数超过${starsFor('zh')('translate-books-with-llms', 'bare')}，fork数380
+- 本评测中描述的桌面应用、检查点/续传系统、术语表和风格提取功能以及多提供商支持，在此版本中均已具备。
+- v1.7.0–v1.7.2——2026年11月25日至27日
+- 根据GitHub发布列表，这是又一个次版本系列；具体改动请查看GitHub上的发布说明。
+- v1.8.0–v1.8.6——2026年12月20日至23日：核对时的最新版本
+- 2026年12月26日核对GitHub发布列表时，1.8.6是最新的标记版本。PromptQuorum未测试此版本。
+- 本评测未逐一总结每一个标记版本——版本之间的逐行改动请查看代码仓库中的[官方发布页面](https://github.com/hydropix/TranslateBooksWithLLMs/releases)。
+- 安装[Ollama](https://ollama.com)并拉取一个模型(文档自身的示例使用`ollama pull qwen3:14b`)，下载并运行TranslateBooksWithLLMs桌面应用，在浏览器中打开`localhost:5000`，拖入一个EPUB文件，选择源语言和目标语言，然后开始任务。由于TBL把分块逐个发送给Ollama，翻译会逐块进行——翻译过程中不会有书籍或文档文本发送出你的机器，也不产生按token计费的费用。
+- 在源码安装环境下，运行`python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`。云端提供商通过`--parallel`支持并发翻译多个块，因此字幕文件的翻译速度会比通过本地Ollama运行同一任务更快，因为在本地TBL是逐个发送分块的。
+- **在PromptQuorum当前的评测目录中，专门面向整本书篇幅的LLM图书翻译工具是一个很小的细分领域——在本站现有的评测中，TranslateBooksWithLLMs没有功能相匹配的近似竞品。** 目前可用的最接近的比较对象，是其他同样强调在本地处理整篇文档的本地LLM驱动的文档与知识工具，尽管它们都不是专门的翻译工具。
+- 无论`PARALLEL_TRANSLATIONS`设置为何，通过Ollama进行的本地翻译都是串行的——一次一块，因为TBL把分块逐个发送给Ollama。云端提供商通过`--parallel`支持并发翻译多个块，具体受限于该提供商自身的速率限制。
+- 根据项目的[Releases页面](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6)，TranslateBooksWithLLMs在GitHub上的最新版本为1.8.6，发布于2026年12月23日（2026年12月26日核对）。PromptQuorum未测试此版本。
+- **TranslateBooksWithLLMs (TBL) es una aplicación gratuita y de código abierto que traduce libros completos, subtítulos y documentos — EPUB, DOCX, TXT y SRT — usando un modelo alojado localmente a través de [Ollama](https://ollama.com) o un proveedor de LLM en la nube como OpenAI, Gemini, Mistral, De
+- Más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub y 380 forks en el momento de este análisis; el repositorio se creó el 22 de mayo de 2025
+- Más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub y 380 forks en el momento de este análisis; el repositorio se creó el 22 de mayo de 2025
+- Escala: más de ${starsFor('es')('translate-books-with-llms', 'bare')} estrellas en GitHub, 380 forks en el momento de este análisis
+- v1.5.10 — 6 de septiembre de 2026
+- La aplicación de escritorio, el sistema de puntos de control/reanudación, la extracción de glosario y estilo y el soporte multiproveedor descritos en este análisis ya están presentes en esta versión.
+- v1.7.0–v1.7.2 — 25–27 de noviembre de 2026
+- Otra línea de versión menor, según la lista de lanzamientos de GitHub; los cambios figuran en las notas de versión en GitHub.
+- v1.8.0–v1.8.6 — 20–23 de diciembre de 2026: últimos lanzamientos en la última comprobación
+- La versión 1.8.6 era el lanzamiento etiquetado más reciente al consultar la lista de GitHub el 26 de diciembre de 2026. PromptQuorum no la ha probado.
+- Este análisis no resume individualmente cada uno de los lanzamientos etiquetados — consulta la [página oficial de lanzamientos](https://github.com/hydropix/TranslateBooksWithLLMs/releases) en el repositorio para ver los cambios línea por línea entre versiones.
+- Instala [Ollama](https://ollama.com) y descarga un modelo (el propio ejemplo de la documentación usa `ollama pull qwen3:14b`), descarga y ejecuta la aplicación de escritorio TranslateBooksWithLLMs, abre `localhost:5000` en tu navegador, arrastra un archivo EPUB, elige el idioma de origen y destino, 
+- Desde una instalación de código fuente, ejecuta `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Los proveedores en la nube admiten traducción concurrente de fragmentos mediante `--parallel`, por lo que un ar
+- **Las herramientas de LLM dedicadas a la traducción de libros a escala de documento completo son un nicho reducido en el catálogo actual de análisis de PromptQuorum — TranslateBooksWithLLMs no tiene un rival cercano y equivalente en funciones entre los análisis existentes del sitio.** Las comparacio
+- La traducción local a través de Ollama está serializada — un fragmento a la vez — independientemente del ajuste `PARALLEL_TRANSLATIONS`, ya que TBL envía los fragmentos a Ollama de uno en uno. Los proveedores en la nube admiten traducción concurrente de fragmentos mediante `--parallel`, sujeto a los
+- Error 4: suponer que la aplicación está ajustada para modelos locales pequeños
+- La última versión de TranslateBooksWithLLMs en GitHub es la 1.8.6, publicada el 23 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (comprobado el 26 de diciembre de 2026). PromptQuorum no ha probado esta versión
+- **O TranslateBooksWithLLMs (TBL) é um aplicativo gratuito e de código aberto que traduz livros completos, legendas e documentos — EPUB, DOCX, TXT e SRT — usando um modelo hospedado localmente via [Ollama](https://ollama.com) ou um provedor de LLM na nuvem, como OpenAI, Gemini, Mistral, DeepSeek, Poe
+- Mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub e 380 forks no momento desta análise; o repositório foi criado em 22 de maio de 2025
+- Mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub e 380 forks no momento desta análise; o repositório foi criado em 22 de maio de 2025
+- Escala: mais de ${starsFor('pt')('translate-books-with-llms', 'bare')} estrelas no GitHub, 380 forks no momento desta análise
+- v1.5.10 — 6 de setembro de 2026
+- O aplicativo de desktop, o sistema de checkpoint/retomada, a extração de glossário e estilo e o suporte a múltiplos provedores descritos nesta análise já estão presentes nesta versão.
+- v1.7.0–v1.7.2 — 25–27 de novembro de 2026
+- Mais uma linha de versão menor, segundo a lista de lançamentos do GitHub; as mudanças estão nas notas de lançamento no GitHub.
+- v1.8.0–v1.8.6 — 20–23 de dezembro de 2026: lançamentos mais recentes na última verificação
+- A versão 1.8.6 era o lançamento com tag mais recente quando a lista do GitHub foi consultada em 26 de dezembro de 2026. A PromptQuorum não a testou.
+- Esta análise não resume individualmente cada um dos lançamentos com tag — confira a [página oficial de lançamentos](https://github.com/hydropix/TranslateBooksWithLLMs/releases) no repositório para mudanças linha a linha entre versões.
+- Instale o [Ollama](https://ollama.com) e baixe um modelo (o próprio exemplo da documentação usa `ollama pull qwen3:14b`), baixe e execute o aplicativo de desktop TranslateBooksWithLLMs, abra `localhost:5000` no seu navegador, arraste um arquivo EPUB, escolha o idioma de origem e destino, e inicie a 
+- A partir de uma instalação a partir do código-fonte, execute `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. Provedores na nuvem suportam tradução simultânea de blocos via `--parallel`, então um arquivo de l
+- **Ferramentas de LLM dedicadas à tradução de livros em escala de documento completo são um nicho estreito no catálogo atual de análises da PromptQuorum — o TranslateBooksWithLLMs não tem um rival próximo e equivalente em recursos entre as análises existentes do site.** As comparações disponíveis mai
+- A tradução local via Ollama é serializada — um bloco de cada vez — independentemente da configuração `PARALLEL_TRANSLATIONS`, já que o TBL envia os blocos ao Ollama um de cada vez. Provedores na nuvem suportam tradução simultânea de blocos via `--parallel`, sujeito aos próprios limites de taxa desse
+- Erro 4: supor que o aplicativo é ajustado para modelos locais pequenos
+- A versão mais recente do TranslateBooksWithLLMs no GitHub é a 1.8.6, publicada em 23 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (verificado em 26 de dezembro de 2026). A PromptQuorum não testou esta versão.
+- **TranslateBooksWithLLMs (TBL) هو تطبيق مجاني ومفتوح المصدر يترجم كتبًا كاملة وترجمات مصاحبة ومستندات — EPUB وDOCX وTXT وSRT — باستخدام نموذج مستضاف محليًا عبر [Ollama](https://ollama.com) أو موفر نموذج لغوي كبير سحابي مثل OpenAI أو Gemini أو Mistral أو DeepSeek أو Poe أو OpenRouter.** يتوفر كتطبيق 
+- أكثر من ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة على GitHub و380 عملية نسخ (fork) وقت إعداد هذه المراجعة؛ أُنشئ المستودع في 22 مايو 2025
+- أكثر من ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة على GitHub و380 عملية نسخ (fork) وقت إعداد هذه المراجعة؛ أُنشئ المستودع في 22 مايو 2025
+- الحجم: أكثر من ${starsFor('ar')('translate-books-with-llms', 'bare')} نجمة على GitHub، و380 عملية نسخ (fork) وقت إعداد هذه المراجعة
+- تطبيق سطح المكتب، ونظام نقاط التفتيش/الاستئناف، واستخراج مسرد المصطلحات والأسلوب، ودعم الموفرين المتعددين الموصوفة في هذه المراجعة، كلها موجودة بحلول هذا الإصدار.
+- v1.7.0–v1.7.2 — 25–27 نوفمبر 2026
+- سلسلة إصدار فرعي أخرى وفق قائمة إصدارات GitHub؛ راجع ملاحظات الإصدار على GitHub لمعرفة ما تغيّر.
+- v1.8.0–v1.8.6 — 20–23 ديسمبر 2026: أحدث الإصدارات وقت التحقق
+- كان الإصدار 1.8.6 أحدث إصدار موسوم عند الاطلاع على قائمة إصدارات GitHub في 26 ديسمبر 2026. لم تختبره PromptQuorum.
+- لا تلخص هذه المراجعة كل إصدار من الإصدارات الموسومة على حدة — تحقق من [صفحة الإصدارات الرسمية](https://github.com/hydropix/TranslateBooksWithLLMs/releases) في المستودع لمعرفة التغييرات التفصيلية بين الإصدارات.
+- ثبّت [Ollama](https://ollama.com) واسحب نموذجًا (يستخدم المثال الخاص بالوثائق `ollama pull qwen3:14b`)، ثم نزّل تطبيق سطح مكتب TranslateBooksWithLLMs وشغّله، وافتح `localhost:5000` في متصفحك، وأسقط ملف EPUB، واختر لغة المصدر واللغة الهدف، وابدأ المهمة. بما أن TBL يرسل الأجزاء إلى Ollama واحدًا تلو ا
+- من تثبيت مبني من الكود المصدري، شغّل `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`. يدعم الموفرون السحابيون ترجمة الأجزاء المتزامنة عبر `--parallel`، لذا تُترجَم ملفات الترجمة المصاحبة بسرعة أكبر مقارنة بتش
+- **أدوات ترجمة الكتب المخصصة القائمة على نماذج لغوية كبيرة والعاملة بحجم مستند كامل تمثّل مجالًا ضيقًا ضمن كتالوج مراجعات PromptQuorum الحالي — لا يمتلك TranslateBooksWithLLMs منافسًا قريبًا ومكافئًا من حيث الميزات بين المراجعات الحالية على الموقع.** أقرب المقارنات المتاحة هي أدوات أخرى للمستندات وال
+- الترجمة المحلية عبر Ollama تُعالَج بشكل متسلسل — جزء واحد في كل مرة — بغض النظر عن إعداد `PARALLEL_TRANSLATIONS`، لأن TBL يرسل الأجزاء إلى Ollama واحدًا تلو الآخر. يدعم الموفرون السحابيون ترجمة الأجزاء المتزامنة عبر `--parallel`، بحسب حدود معدل الطلبات الخاصة بذلك الموفر.
+- الخطأ 4: افتراض أن التطبيق مضبوط للنماذج المحلية الصغيرة
+- أحدث إصدار من TranslateBooksWithLLMs على GitHub هو 1.8.6، نُشر في 23 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6) (تم التحقق في 26 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار.
+- **TranslateBooksWithLLMs(TBL)는 [Ollama](https://ollama.com)를 통해 로컬에서 호스팅되는 모델이나 OpenAI, Gemini, Mistral, DeepSeek, Poe, OpenRouter 같은 클라우드 LLM 제공업체를 사용해 책 전체, 자막, 문서(EPUB, DOCX, TXT, SRT)를 번역하는 무료 오픈소스 애플리케이션입니다.** Windows와 macOS(Intel 및 Apple Silicon)용으로 패키징된 데스크톱 앱, 자체 호스팅 웹 인터페이스, 명령줄 도구로 제공되며, 형
+- 이 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('translate-books-with-llms', 'bare')}개 이상, 포크 380개; 저장소는 2025년 5월 22일에 생성됨
+- 이 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('translate-books-with-llms', 'bare')}개 이상, 포크 380개; 저장소는 2025년 5월 22일에 생성됨
+- 규모: 이 리뷰 작성 시점 기준 GitHub 스타 ${starsFor('ko')('translate-books-with-llms', 'bare')}개 이상, 포크 380개
+- 이 리뷰에서 설명하는 데스크톱 앱, 체크포인트/재개 시스템, 용어집·문체 추출, 다중 제공업체 지원은 이 버전까지 모두 구현되어 있다.
+- v1.7.0–v1.7.2 — 2026년 11월 25–27일
+- GitHub 릴리스 목록에 있는 또 하나의 마이너 버전 계열이다. 변경 사항은 GitHub의 릴리스 노트를 확인할 것.
+- v1.8.0–v1.8.6 — 2026년 12월 20–23일: 확인 시점의 최신 릴리스
+- 2026년 12월 26일 GitHub 릴리스 목록을 확인했을 때 1.8.6이 가장 최근의 태그된 릴리스였다. PromptQuorum은 이 버전을 테스트하지 않았다.
+- 이 리뷰는 태그된 릴리스 각각을 개별적으로 요약하지 않습니다. 버전 간의 세부 변경 사항은 저장소의 [공식 릴리스 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases)에서 확인하세요.
+- [Ollama](https://ollama.com)를 설치하고 모델을 내려받습니다(문서 자체 예시는 `ollama pull qwen3:14b`를 사용). TranslateBooksWithLLMs 데스크톱 앱을 다운로드해 실행한 뒤, 브라우저에서 `localhost:5000`을 열고, EPUB 파일을 끌어다 놓고, 원본 언어와 대상 언어를 선택한 뒤 작업을 시작합니다. TBL이 청크를 하나씩 Ollama에 보내므로 번역은 한 번에 한 청크씩 진행됩니다 — 번역 중에는 책이나 문서 텍스트가 컴퓨터 밖으로 전송되지 않으며, 토큰당 비용도
+- 소스에서 설치한 환경에서 `python translate.py -i movie.srt --provider openrouter --openrouter_api_key YOUR_KEY -m anthropic/claude-sonnet-4 -tl French --parallel 4`를 실행합니다. 클라우드 제공업체는 `--parallel`을 통한 동시 청크 번역을 지원하므로, TBL이 청크를 하나씩 보내는 로컬 Ollama에서 동일한 작업을 실행하는 것보다 자막 파일이 더 빠르게 번역됩니다.
+- **문서 전체 규모를 대상으로 한 전용 LLM 도서 번역 도구는 PromptQuorum의 현재 리뷰 카탈로그에서 매우 좁은 틈새 영역이며, 사이트의 기존 리뷰 중 TranslateBooksWithLLMs와 기능적으로 근접한 직접적인 경쟁 상대는 없습니다.** 현재 이용 가능한 가장 가까운 비교 대상은 문서 전체를 로컬에서 처리한다는 TranslateBooksWithLLMs의 강조점을 공유하는 다른 로컬 LLM 기반 문서·지식 도구들이지만, 둘 다 번역 전용 도구는 아닙니다.
+- Ollama를 통한 로컬 번역은 `PARALLEL_TRANSLATIONS` 설정과 무관하게 직렬 처리됩니다. 즉 한 번에 한 청크씩 진행되는데, 이는 TBL이 Ollama에 청크를 하나씩 보내기 때문입니다. 클라우드 제공업체는 해당 제공업체 자체의 요청 제한에 따라 `--parallel`을 통한 동시 청크 번역을 지원합니다.
+- 오해 4: 앱이 소형 로컬 모델에 맞춰 튜닝되었다고 가정하기
+- 프로젝트의 [Releases 페이지](https://github.com/hydropix/TranslateBooksWithLLMs/releases/tag/v1.8.6)에 따르면 GitHub의 TranslateBooksWithLLMs 최신 릴리스는 2026년 12월 23일에 공개된 1.8.6입니다(2026년 12월 26일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다.

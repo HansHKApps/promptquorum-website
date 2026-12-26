@@ -234,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Privacy in practice.** The no-tracking and no-sharing statements are unaudited, and which upstream engines see your queries depends on the engines you leave enabled.',
           '**Result quality for LLMs.** PromptQuorum did not compare SearXNG results with other search providers or measure whether a model answers better with them.',
           '**Resistance to blocking.** The default settings suspend an engine after an error: one hour after a CAPTCHA, three minutes after an access-denied or too-many-requests reply, and up to 15 days for some Cloudflare challenges. Engines can therefore drop out of the results; how often that happens was not measured.',
-          '**Hardware and operating systems.** The documentation states no RAM or CPU requirement; the Windows and macOS entries on the directory tile are inferred from the container route.',
+          '**Hardware and operating systems.** The documentation states no RAM or CPU requirement; on Windows and macOS, plan on running it in a container.',
         ],
       },
       vsAlternatives: {
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Datenschutz in der Praxis.** Die Aussagen zu Tracking und Weitergabe sind ungeprüft, und welche Suchmaschinen Ihre Anfragen sehen, hängt von den aktivierten Engines ab.',
           '**Ergebnisqualität für LLMs.** PromptQuorum hat die SearXNG-Ergebnisse nicht mit anderen Suchanbietern verglichen und nicht gemessen, ob ein Modell damit besser antwortet.',
           '**Robustheit gegen Sperren.** Die Standardeinstellungen setzen eine Engine nach einem Fehler aus: eine Stunde nach einem CAPTCHA, drei Minuten nach einer Zugriffsverweigerung oder zu vielen Anfragen und bei manchen Cloudflare-Abfragen bis zu 15 Tage. Engines können daher aus den Ergebnissen verschwinden; wie oft das vorkommt, wurde nicht gemessen.',
-          '**Hardware und Betriebssysteme.** Die Dokumentation nennt keine RAM- oder CPU-Anforderung; die Einträge für Windows und macOS im Verzeichnis sind aus dem Container-Weg abgeleitet.',
+          '**Hardware und Betriebssysteme.** Die Dokumentation nennt keine RAM- oder CPU-Anforderung; unter Windows und macOS sollten Sie den Betrieb im Container einplanen.',
         ],
       },
       vsAlternatives: {
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La privacidad en la práctica.** Las declaraciones de no rastreo y no compartición no están auditadas, y qué motores de origen ven tus consultas depende de los que dejes activados.',
           '**La calidad de los resultados para LLM.** PromptQuorum no comparó los resultados de SearXNG con los de otros proveedores ni midió si un modelo responde mejor con ellos.',
           '**Resistencia a los bloqueos.** La configuración predeterminada suspende un motor tras un error: una hora después de un CAPTCHA, tres minutos después de un acceso denegado o de demasiadas peticiones y hasta 15 días ante algunos retos de Cloudflare. Por eso pueden faltar motores en los resultados; no se ha medido con qué frecuencia ocurre.',
-          '**Hardware y sistemas operativos.** La documentación no indica requisitos de RAM ni de CPU; Windows y macOS en la ficha del directorio se deducen de la vía de contenedor.',
+          '**Hardware y sistemas operativos.** La documentación no indica requisitos de RAM ni de CPU; en Windows y macOS, prevé ejecutarlo en un contenedor.',
         ],
       },
       vsAlternatives: {
@@ -1326,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La confidentialité en pratique.** Les déclarations d\'absence de suivi et de partage ne sont pas auditées, et les moteurs en amont qui voient vos requêtes dépendent de ceux que vous laissez activés.',
           '**La qualité des résultats pour les LLM.** PromptQuorum n\'a pas comparé les résultats de SearXNG à ceux d\'autres fournisseurs ni mesuré si un modèle répond mieux avec eux.',
           '**Résistance aux blocages.** Les réglages par défaut suspendent un moteur après une erreur : une heure après un CAPTCHA, trois minutes après un accès refusé ou un excès de requêtes, et jusqu\'à 15 jours pour certains défis Cloudflare. Des moteurs peuvent donc disparaître des résultats ; la fréquence n\'a pas été mesurée.',
-          '**Matériel et systèmes d\'exploitation.** La documentation n\'indique aucun besoin en RAM ou en CPU ; Windows et macOS sur la fiche de l\'annuaire sont déduits de la voie conteneur.',
+          '**Matériel et systèmes d\'exploitation.** La documentation n\'indique aucun besoin en RAM ou en CPU ; sous Windows et macOS, prévoyez de l’exécuter dans un conteneur.',
         ],
       },
       vsAlternatives: {
@@ -1666,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**実際のプライバシー。** 追跡なし・共有なしという記述は監査されておらず、どの集約元エンジンにクエリが見えるかは有効にしたエンジン次第です。',
           '**LLM向けの結果品質。** SearXNGの結果を他の検索プロバイダーと比較しておらず、モデルの回答が良くなるかも測定していません。',
           '**ブロックへの耐性。** 初期設定では、エラーが起きた検索エンジンを一時停止します。CAPTCHAの後は1時間、アクセス拒否やリクエスト過多の後は3分、Cloudflareの一部の認証では最長15日です。そのため結果からエンジンが抜けることがあります。頻度は測定していません。',
-          '**ハードウェアとOS。** ドキュメントにRAMやCPUの要件はありません。ディレクトリ掲載のWindowsとmacOSは、コンテナで導入できることからの推定です。',
+          '**ハードウェアとOS。** ドキュメントにRAMやCPUの要件はありません。WindowsとmacOSでは、コンテナで動かすことを想定してください。',
         ],
       },
       vsAlternatives: {
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Privacidade na prática.** As declarações de não rastreamento e não compartilhamento não foram auditadas, e quais mecanismos de origem veem as suas consultas depende dos que você deixar ativados.',
           '**Qualidade dos resultados para LLMs.** A PromptQuorum não comparou os resultados do SearXNG com os de outros provedores nem mediu se um modelo responde melhor com eles.',
           '**Resistência a bloqueios.** A configuração padrão suspende um mecanismo após um erro: uma hora depois de um CAPTCHA, três minutos depois de acesso negado ou excesso de requisições e até 15 dias em alguns desafios do Cloudflare. Por isso, mecanismos podem sumir dos resultados; a frequência não foi medida.',
-          '**Hardware e sistemas operacionais.** A documentação não informa requisitos de RAM ou CPU; Windows e macOS na ficha do diretório são inferidos da via por contêiner.',
+          '**Hardware e sistemas operacionais.** A documentação não informa requisitos de RAM ou CPU; no Windows e no macOS, planeje executá-lo em um contêiner.',
         ],
       },
       vsAlternatives: {
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الخصوصية عمليًا.** تصريحات عدم التتبع وعدم المشاركة لم تخضع لتدقيق، وتعتمد المحركات المصدرية التي ترى استعلاماتك على ما تتركه مفعّلًا منها.',
           '**جودة النتائج لنماذج LLM.** لم تقارن PromptQuorum نتائج SearXNG بنتائج مزوّدي بحث آخرين ولم تقِس هل يجيب النموذج بشكل أفضل معها.',
           '**مقاومة الحظر.** توقف الإعدادات الافتراضية المحرك مؤقتًا بعد الخطأ: ساعة بعد CAPTCHA، وثلاث دقائق بعد رفض الوصول أو كثرة الطلبات، وحتى 15 يومًا في بعض تحديات Cloudflare. لذلك قد تغيب محركات عن النتائج، ولم نقِس مدى تكرار ذلك.',
-          '**العتاد وأنظمة التشغيل.** لا يذكر التوثيق متطلبات للذاكرة أو المعالج؛ أما ذكر Windows وmacOS في بطاقة الدليل فمستنتج من مسار الحاوية.',
+          '**العتاد وأنظمة التشغيل.** لا يذكر التوثيق متطلبات للذاكرة أو المعالج؛ وعلى Windows وmacOS خطّط لتشغيله داخل حاوية.',
         ],
       },
       vsAlternatives: {
@@ -2686,7 +2686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**实际隐私表现。** “不跟踪、不共享”的说法未经审计，哪些上游引擎能看到你的查询取决于你保持启用的引擎。',
           '**对 LLM 的结果质量。** PromptQuorum 没有把 SearXNG 的结果与其他搜索服务比较，也没有测量模型使用它们后是否回答得更好。',
           '**抗封锁能力。** 默认设置会在出错后暂停相应引擎：出现 CAPTCHA 后暂停 1 小时，访问被拒或请求过多后暂停 3 分钟，部分 Cloudflare 验证最长暂停 15 天。因此结果中可能缺少某些引擎；本文未测量其发生频率。',
-          '**硬件与操作系统。** 文档没有给出内存或 CPU 要求；目录条目中的 Windows 和 macOS 是根据容器部署方式推断的。',
+          '**硬件与操作系统。** 文档没有给出内存或 CPU 要求；在 Windows 和 macOS 上，请按在容器中运行来规划。',
         ],
       },
       vsAlternatives: {
@@ -3026,7 +3026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**실제 개인정보 보호 수준.** 추적·공유 없음이라는 설명은 감사되지 않았으며, 어떤 상위 엔진이 쿼리를 보는지는 켜 둔 엔진에 달려 있습니다.',
           '**LLM용 결과 품질.** PromptQuorum은 SearXNG 결과를 다른 검색 제공자와 비교하지 않았고, 모델이 더 잘 답하는지도 측정하지 않았습니다.',
           '**차단에 대한 내성.** 기본 설정은 오류가 난 검색 엔진을 일시 중지합니다. CAPTCHA 후에는 1시간, 접근 거부나 요청 과다 후에는 3분, 일부 Cloudflare 검증에서는 최대 15일입니다. 따라서 결과에서 일부 엔진이 빠질 수 있으며, 발생 빈도는 측정하지 않았습니다.',
-          '**하드웨어와 운영체제.** 문서에는 RAM이나 CPU 요구 사항이 없습니다. 디렉터리 항목의 Windows와 macOS는 컨테이너 방식에서 추정한 것입니다.',
+          '**하드웨어와 운영체제.** 문서에는 RAM이나 CPU 요구 사항이 없습니다. Windows와 macOS에서는 컨테이너로 실행하는 것을 전제로 하세요.',
         ],
       },
       vsAlternatives: {

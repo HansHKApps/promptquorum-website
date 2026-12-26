@@ -40,7 +40,7 @@ export const app: ToolRecord = {
     ko: '만화와 이미지 속 글자를 찾아 읽고 지운 뒤 번역을 넣는 도구. 오프라인 모델 지원',
   },
   reviewSlug: 'manga-image-translator-review',
-  pqReview: { date: '2026-12-25', version: 'main 35bb0de', versionSourceUrl: 'https://github.com/zyddnys/manga-image-translator/commit/35bb0de' },
+  pqReview: { date: '2026-12-25', version: '35bb0de', versionSourceUrl: 'https://github.com/zyddnys/manga-image-translator/commit/35bb0de' },
   compare: { localEngine: true, ollama: true, apiServer: true },
   verdict: 'For people comfortable with Python or Docker who want a configurable, offline-capable pipeline for text in images; set the target language yourself and keep the web server local.',
   lastVerifiedDate: '2026-12-25',

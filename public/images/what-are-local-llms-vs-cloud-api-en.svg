@@ -14,7 +14,7 @@
   <text x="60" y="178" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">$0 per token after hardware</text>
 
   <text x="60" y="208" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Speed:</text>
-  <text x="60" y="226" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">10-120 tok/sec on consumer hardware</text>
+  <text x="60" y="226" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">10-120 tok/sec with 7B-class models</text>
 
   <text x="60" y="256" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#79747E">Offline use:</text>
   <text x="60" y="274" font-family="'SF Mono', Monaco, monospace" font-size="12" font-weight="600" fill="#1C1B1F">Yes — works without internet</text>

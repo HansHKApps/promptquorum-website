@@ -13,3 +13,5 @@ Read: CLAUDE.md, docs/geo-translation.md, docs/audit-2026-12-26/product-status.m
 Owner HARD rule: real testing claims are never changed or removed; a finding skipped for that reason counts as SKIPPED WITH GOOD REASON.
 Final report: PASS or FAIL for the unit, then only the open items with file:line and the exact correction needed. Max 40 lines.
 PASS requires: no NOT FIXED/PARTLY, no new error, risk gate not BLOCK and no open HIGH risk finding.
+
+Commit messages: no AI attribution lines (CLAUDE.md "Do NOT").
