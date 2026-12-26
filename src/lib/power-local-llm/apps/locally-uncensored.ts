@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   // particular is an LLM-fine-tuning concept (GGUF/Ollama) that doesn't apply to this image LoRA trainer.
   compare: { localLlm: true, ollama: true, mcp: true, fileChat: true, memory: true, videoGeneration: true, nodeWorkflow: false, loraQlora: true, webUi: true },
   lastVerifiedDate: '2026-12-11',
-  lastUpstreamUpdate: '2026-12-08', // GitHub release v3.1.6, read 2026-12-11
+  lastUpstreamUpdate: '2026-12-26', // GitHub last push 2026-12-26 (latest release v3.1.9, 2026-12-23), read 2026-12-26
   lastUpstreamUpdateSource: 'https://github.com/PurpleDoubleD/locally-uncensored/releases',
   reviewSlug: 'locally-uncensored-review', // dedicated PromptQuorum review
   pqReview: {
