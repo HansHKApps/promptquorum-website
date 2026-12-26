@@ -50,7 +50,8 @@ All 8 TEST pages are finished (24 December 2026). tgpt was merged first; the oth
 
 ## Corrections on CONTROL pages
 
-None.
+- 26 December 2026, atomic-chat-review: privacy statement (anonymous usage statistics per the vendor policy) and GPT4All cloud models cell corrected.
+- 26 December 2026, lm-studio-review: Ollama document chat cell corrected.
 
 ## Measurement
 

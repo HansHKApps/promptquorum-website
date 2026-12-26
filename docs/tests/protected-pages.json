@@ -17,7 +17,12 @@
       "path": "/power-local-llm/lm-studio-review",
       "until": "2027-01-22",
       "reason": "CONTROL page of docs/tests/name-search-titles.md",
-      "corrections": []
+      "corrections": [
+        {
+          "date": "2026-12-26",
+          "note": "Audit F0377: Ollama document chat cell corrected, the Ollama app accepts PDF and text files (ollama.com/blog/new-app). All 9 locales."
+        }
+      ]
     },
     {
       "path": "/power-local-llm/openshorts-review",
@@ -29,7 +34,12 @@
       "path": "/power-local-llm/atomic-chat-review",
       "until": "2027-01-22",
       "reason": "CONTROL page of docs/tests/name-search-titles.md",
-      "corrections": []
+      "corrections": [
+        {
+          "date": "2026-12-26",
+          "note": "Audit F0367/F0368: privacy text now states the anonymous usage statistics named in atomic.chat/privacy; GPT4All cloud models cell corrected to Optional (GPT4All docs). All 9 locales."
+        }
+      ]
     },
     {
       "path": "/power-local-llm/draw-things-review",

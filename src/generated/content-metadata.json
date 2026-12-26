@@ -200,10 +200,6 @@
         {
           "url": "/images/best-beginner-local-llm-models-3b-vs-7b-hero-en.webp",
           "title": "3B vs 7B parameter tradeoff -- 3B models use 2-3 GB RAM at 25-60 tok/s; 7B models use 4.5-5 GB RAM at 10-20 tok/s with significantly better quality on complex reasoning and long documents."
-        },
-        {
-          "url": "/images/best-beginner-local-llm-models-comparison-table-hero-en.webp",
-          "title": "Five beginner local LLM models compared by RAM, CPU inference speed, context window, and use case -- specs from model cards and Ollama's library; speeds are rough estimates, not PromptQuorum measurements. Llama 3.2 3B is the recommended first model; Gemma 4 E2B is among the faster options at ~5 GB RAM."
         }
       ]
     },
@@ -2116,24 +2112,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-comparison-hero-en.webp",
-          "title": "AI coding assistants comparison: Cline (free, actively maintained), Cursor (from $8/mo, best UX), Sourcegraph Cody ($59/user/mo, enterprise-only), Tabnine ($39/mo, now owned by Tricentis), Devin Desktop formerly Windsurf (free/$20/mo). Continue.dev is read-only. All support local LLMs with varying setup complexity."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-integration-en.svg",
-          "title": "Local LLM integration depth chart (setup ease vs feature completeness) from the original comparison. Continue.dev is now read-only; Cline is the maintained reference."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-decision-tree-hero-en.webp",
-          "title": "Decision tree flowchart for choosing AI coding assistants: Start → Budget (Free/Paid) → Free path: Local support? (Yes=Continue.dev, No=Windsurf) → Paid path: Solo/Team? (Solo=Cursor, Team=Cody/Tabnine). Recommendations show advantages of each choice."
-        },
-        {
-          "url": "/images/best-ai-coding-assistant-local-llm-privacy-en.svg",
-          "title": "Data flow comparison: local-model setups such as Cline or Continue.dev (inference stays on machine), Cursor hybrid (queries to Cursor), Sourcegraph Cody cloud (code context to Sourcegraph), Tabnine self-hosted (your infrastructure), GitHub Copilot (code to Microsoft), Windsurf hybrid (optional). Local or self-hosted setups limit what leaves your machine, but do not by themselves establish GDPR or HIPAA compliance."
-        }
-      ]
+      "images": []
     },
     "best-local-llms-code-review": {
       "dateModified": "2026-12-11",
@@ -6912,12 +6891,8 @@
       ],
       "images": [
         {
-          "url": "/images/local-vision-models-llava-ollama-2026-vram-comparison-en.svg",
-          "title": "Local vision models compared by VRAM and OCR quality: Moondream 2 at 2 GB up to Gemma 4 at 24 GB."
-        },
-        {
           "url": "/images/local-vision-models-llava-ollama-2026-ollama-setup-flow-en.svg",
-          "title": "Ollama vision setup: install, pull gemma4:e4b, run via CLI or API at localhost:11434, receive text."
+          "title": "Ollama vision setup: install, pull gemma4:e4b-it-q4_K_M, run via CLI or API at localhost:11434, receive text."
         }
       ]
     },
@@ -31142,16 +31117,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-japanese-language-models-local-model-comparison-hero-en.webp",
-          "title": "Best Local LLMs for Japanese -- Model size vs minimum RAM"
-        },
-        {
-          "url": "/images/best-japanese-language-models-local-task-mapping-hero-en.webp",
-          "title": "Which Japanese Model for Which Task -- Task-to-model mapping"
-        }
-      ]
+      "images": []
     },
     "runLocalLlmOnXperiaJapan": {
       "dateModified": "2026-12-18",
