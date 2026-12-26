@@ -46,3 +46,51 @@ EN and DE read sentence by sentence for all 8 changed article files (repeated JS
 - test:article-skin: OK. validate-month-drift: OK. validate-localized-titles --changed --strict: OK.
 - check:page-updater: protected pages OK, claim re-check 0 required; validate-local-currency reports missing local prices (apple, open-webui, ecc, egpu; USD prices not introduced by this packet as far as seen) and warns that the eGPU page is held out.
 - Not run: build, check:refresh-integrity.
+
+## Round 2 check (commit 874078ec3; net diff origin/main...HEAD)
+
+Result: **FAIL** on one open HIGH risk finding that predates this packet (deck, below). All 11 round-1 items are closed and round 2 introduced nothing wrong.
+
+### Round-1 items
+1. CLOSED. eGPU file is not in the net diff; F0341-F0345 recorded SKIPPED (held).
+2. CLOSED. Deck compliance claims replaced in en, de, fr, ja, zh, ar (the deck has no other languages); deck script passes node --check.
+3. CLOSED. DE M5/M3 Ultra sentence; no "M2 Ultra" left in any locale.
+4. CLOSED. 24 GB row in en, es, ar, pt, de, ko (fr, ja, zh have no such table).
+5. CLOSED. DE faqSchema equals the visible answer.
+6. CLOSED. qwen3.6:27b in all 9; tag confirmed at https://ollama.com/library/qwen3.6/tags (18-19 GB, checked 2026-12-26).
+7. CLOSED. Newer-models sentence in quality note and FAQ, 9 languages.
+8. CLOSED. "Yes (Docker version)" in the multi-user column, 9 languages.
+9. CLOSED. About 85 GB, 9 languages.
+10. CLOSED. "slightly" removed; "(up to 13B)" added.
+11. CLOSED. 27 pictures deleted; no reference to them at HEAD or in the merge tree with origin/main.
+
+### Held pages
+No held page file, picture or deck is in the net diff. The regenerated data files change no held-page entry. content-metadata.json also drops stale image entries for best-ai-coding-assistant-local-llm (not held; its source already has no pictures); `generate-content-metadata.mjs --check` is up to date.
+
+### Open
+- HIGH (R6, pre-existing, not an audit finding), public/presentations/llm-quantization-explained-static.html: the deck gives the loss ranges as MMLU benchmark results with no source ("1-3% on MMLU benchmarks", "73% -> 71-72% for a 7B model"), while the article on the same page calls them rules of thumb, not a sourced benchmark, not measured by PromptQuorum.
+  - Loss bullet (463, 612, 761, 910, 1059, 1207): "Quality loss at Q4_K_M is roughly 1-3% vs FP16 (rule of thumb)."
+  - Slide intro (526, 675, 824, 973, 1122, 1270): "These ranges are rules of thumb, not a sourced benchmark; results vary by model and task."
+  - First loss item (528, 677, 826, 975, 1124, 1272): "Q4_K_M vs FP16: roughly 1-3% loss." Drop "MMLU" and "73% -> 71-72%".
+  - Same language per slide. JA lines 910, 973, 975 also misspell MMLU as "MMUL" (removed by the fix).
+
+### LOW (not blocking, pre-existing)
+- llm-quantization-explained.ts:333 and twins: "24+ GB: Download Q8_0 or FP16" needs a size limit (13B FP16 is about 26 GB).
+- Deck and article give "5-8% better" (K_M vs Q4_0) and the deck "2-4% better" (imatrix) without a source.
+- EN :421 "Cross-border AI data transfers" should say personal data.
+
+### Risk gate (risk-checker skill; Refresh integrity: N/A, audit-fix run)
+EN and DE of the files below and the deck EN+DE read; other languages changed passages.
+| file | gate | score | C/H |
+|---|---|---|---|
+| llm-quantization-explained.ts | PASS | 10/10 | 0/0 |
+| llm-quantization-explained-static.html | REVIEW | 9/10 | 0/1 (R6, all 6 deck languages) |
+| best-models-apple-silicon-2026.ts | PASS | 10/10 | 0/0 |
+| open-webui-review.ts | PASS | 10/10 | 0/0 |
+
+Pattern audit, not legal advice.
+
+### Checks
+- TypeScript parser: 0 errors on the 7 changed .ts files. tsc --noEmit: 2 errors, both missing modules in scripts/test-mcp-spec.ts (not changed here).
+- validate-image-schema, validate-internal-links, validate-month-drift, validate-localized-titles --strict, test:article-skin: OK. Merge with origin/main: no conflict.
+- Not run: build.
