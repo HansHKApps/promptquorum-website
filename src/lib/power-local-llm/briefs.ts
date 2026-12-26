@@ -74,45 +74,6 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'OS-shoppers research on phone, install on desktop. Anchor links to each OS section so mobile readers jump straight to their OS.',
   },
 
-  'local-ai-app-with-built-in-rag': {
-    title: 'Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)',
-    meta: '3 apps that let you drop a PDF and chat with it. No vector DB setup. No Python. Tested on 1000-page documents.',
-    articleType: 'Decision (use-case-specific)',
-    serpIntent: 'Mixed — guide and comparison hybrid; Google shows tutorials and "best for" lists',
-    ctrRule: 'Specific outcome (chat with files) + objection handler (no setup) + proof (tested on 1000-page documents)',
-    writingBrief:
-      'Decision page covering the 3 apps with the best out-of-the-box document chat: LM Studio (RAG mode), Jan with Documents extension, AnythingLLM. Test each by dropping in identical document sets (research papers, contracts, technical manuals) and measuring retrieval quality, answer accuracy, citation rendering, and large-file handling. Score on: file format support (PDF, DOCX, MD, TXT), max document size, embedding model included, chunk size control, source attribution. Position as the easiest RAG entry point — leads readers to deeper RAG category. Lead with verdict in first 200 words. Include sample queries with expected answers.',
-    internalLinks: [
-      { ref: 'anythingllm-vs-privategpt-vs-openwebui-rag', reasoning: 'escalation path for users who outgrow built-in RAG' },
-      { ref: 'local-rag-on-your-pdfs-step-by-step', reasoning: 'for users who want to go custom' },
-      { ref: 'best-embedding-models-local-rag-2026', reasoning: 'for users tweaking RAG quality' },
-    ],
-    externalLinks: [{ url: '/prompt-engineering/rag-explained', reasoning: 'concept authority' }],
-    structure: {
-      label: 'Comparison table structure',
-      headers: ['App', 'File formats', 'Max size', 'Embedding model', 'Citations', 'Verdict'],
-      rows: [
-        ['LM Studio', '', '', '', '', ''],
-        ['Jan + Documents', '', '', '', '', ''],
-        ['AnythingLLM', '', '', '', '', ''],
-      ],
-    },
-    faqSeeds: [
-      'Can I chat with 1000+ PDFs in these apps?',
-      'Do these apps support DOCX and Excel?',
-      'Where are my documents stored?',
-      "Can I delete documents from the app's memory?",
-      'How accurate are the citations?',
-      'Does built-in RAG work offline?',
-      'Can I share a document database between devices?',
-      'Does built-in RAG handle scanned PDFs (OCR)?',
-      "What's the max document size before it slows down?",
-      'Can I use these for sensitive legal or medical documents?',
-    ],
-    mobileAngle:
-      'Document-chat users often work on a different device than they research from. Phone research → desktop install pattern. Lead with verdict, include screenshots of interfaces.',
-  },
-
   // ─── CATEGORY 2 — RAG & Document Chat ──────────────────────────────────
 
   'anythingllm-vs-privategpt-vs-openwebui-rag': {

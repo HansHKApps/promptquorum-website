@@ -169,7 +169,7 @@ export const copy: ListCopy = {
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokales Wissen und Abruf im Vergleich](/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der RAG-Werkzeuge, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche nebeneinanderstellt.',
       '[Lokale KI: Chat mit Ihren Daten im Vergleich](/power-local-llm/local-ai-chat-with-data-compared): die Seite zum Chat mit wenigen Dokumenten.',
-      '[Lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag): Apps, mit denen Sie ohne Einrichtung mit Ihren Dateien chatten.',
+      '[Lokale KI-Apps mit eingebautem RAG](/power-local-llm/local-ai-app-with-built-in-rag): lokale KI-Apps mit eingebautem Dokumentenchat: AnythingLLM, LM Studio und Jan im Vergleich.',
       '[Persönliche Wissensdatenbank mit lokaler KI aufbauen](/power-local-llm/local-llm-personal-knowledge-base): ein Stack-Leitfaden für Notizen und Dokumente.',
       '[Lokale KI-Suchapps im Vergleich: Arten, Plattformen und Lizenzen](/power-local-llm/local-ai-search-apps-compared): der Leitfaden, der Arten, Plattformen und Lizenzen lokaler KI-Suchapps nebeneinanderstellt.',
       '[Beste lokale KI-Suchapps für den Mac](/power-local-llm/best-local-ai-search-apps-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',

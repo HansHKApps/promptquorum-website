@@ -169,7 +169,7 @@ export const copy: ListCopy = {
       '[本地 AI 应用目录](/directory)：浏览全部本地 AI 应用，并按类别筛选。',
       '[本地知识与检索工具对比](/power-local-llm/local-llm-knowledge-retrieval-compared)：把 RAG 工具、文档聊天、向量数据库、笔记和搜索放在一起比较的指南。',
       '[本地 AI 与数据聊天：应用对比](/power-local-llm/local-ai-chat-with-data-compared)：与少量文档聊天的页面。',
-      '[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)：无需配置就能与自己的文件聊天的应用。',
+      '[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)：内置文档聊天功能的本地 AI 应用：对比 AnythingLLM、LM Studio 和 Jan。',
       '[用本地 AI 搭建个人知识库](/power-local-llm/local-llm-personal-knowledge-base)：面向笔记和文档的技术栈指南。',
       '[本地 AI 搜索应用对比：类型、平台与许可证](/power-local-llm/local-ai-search-apps-compared)：并排比较本地 AI 搜索应用的类型、平台和许可证的指南。',
       '[Mac 本地 AI 搜索应用推荐](/power-local-llm/best-local-ai-search-apps-for-mac)：单独的 Mac 列表，有各自的推荐。',

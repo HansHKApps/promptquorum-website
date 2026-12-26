@@ -179,7 +179,7 @@ export const en: ListCopy = {
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares RAG tools, document chat, vector databases, notes and search side by side.',
       '[Local AI Chat With Your Data: Apps Compared](/power-local-llm/local-ai-chat-with-data-compared): the page for chatting with a few documents.',
-      '[Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag): apps that let you chat with your files with no setup.',
+      '[Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag): local AI apps with built-in document chat: AnythingLLM, LM Studio and Jan compared.',
       '[Build a Personal Knowledge Base With Local AI](/power-local-llm/local-llm-personal-knowledge-base): a stack guide for notes and documents.',
       '[Local AI Search Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-search-apps-compared): the topic guide that compares the kinds, platforms and licences of local AI search apps side by side.',
       '[Best Local AI Search Apps for Mac](/power-local-llm/best-local-ai-search-apps-for-mac): a separate list for Mac with its own picks.',

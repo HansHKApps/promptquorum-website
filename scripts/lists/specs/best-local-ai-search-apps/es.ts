@@ -169,7 +169,7 @@ export const copy: ListCopy = {
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
       '[Herramientas locales de conocimiento y recuperación comparadas](/power-local-llm/local-llm-knowledge-retrieval-compared): la guía que compara herramientas RAG, chat de documentos, bases de datos vectoriales, notas y búsqueda.',
       '[IA local para chatear con tus datos: apps comparadas](/power-local-llm/local-ai-chat-with-data-compared): la página para charlar con unos pocos documentos.',
-      '[Apps de IA local con RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag): apps para chatear con tus archivos sin configuración.',
+      '[Apps de IA local con RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag): apps de IA local con chat integrado con documentos: AnythingLLM, LM Studio y Jan comparados.',
       '[Crea una base de conocimiento personal con IA local](/power-local-llm/local-llm-personal-knowledge-base): una guía de herramientas para notas y documentos.',
       '[Apps de búsqueda con IA local comparadas: tipos, plataformas y licencias](/power-local-llm/local-ai-search-apps-compared): la guía que compara lado a lado los tipos, las plataformas y las licencias de las apps de búsqueda con IA local.',
       '[Mejores apps de búsqueda con IA local para Mac](/power-local-llm/best-local-ai-search-apps-for-mac): una lista aparte para Mac, con sus propias opciones.',
