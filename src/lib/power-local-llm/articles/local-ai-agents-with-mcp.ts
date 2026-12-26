@@ -64,10 +64,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Can I run AI agents locally with MCP and Ollama?',
         answer:
-          'Yes. Run Ollama with a tool-calling model (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 or Llama 3.3 70B), install an MCP-aware client (Goose is a direct CLI route; Cline, Continue.dev and LM Studio are MCP clients too), and add MCP servers for the capabilities you want: `filesystem` for files, a Postgres server for databases, Playwright MCP for browser automation, GitHub\'s official server for repositories. Ollama has no built-in MCP client (PromptQuorum found no MCP page or setting in the Ollama docs it read on 23 December 2026), so you add servers in the client. Give the model at least 64000 tokens of context, sandbox the filesystem server to one directory, keep the database server read-only, and never auto-approve write or shell tools.',
+          'Yes. Run Ollama with a tool-calling model (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 or Llama 3.3 70B), install an MCP-aware client (Goose is a direct CLI route; Cline and LM Studio are MCP clients too), and add MCP servers for the capabilities you want: `filesystem` for files, a Postgres server for databases, Playwright MCP for browser automation, GitHub\'s official server for repositories. Ollama has no built-in MCP client (PromptQuorum found no MCP page or setting in the Ollama docs it read on 23 December 2026), so you add servers in the client. Give the model at least 64000 tokens of context, sandbox the filesystem server to one directory, keep the database server read-only, and never auto-approve write or shell tools.',
         bullets: [
           'MCP is open and works fully local — no Claude Desktop, no Anthropic account, no cloud calls required.',
-          'Ollama provides the model; an MCP client (Goose, Cline, Continue.dev, LM Studio) bridges Ollama to MCP servers via JSON-RPC.',
+          'Ollama provides the model; an MCP client (Goose, Cline, LM Studio) bridges Ollama to MCP servers via JSON-RPC.',
           'Four kinds of server cover most real workflows: filesystem, a database (Postgres), a browser (Playwright MCP), and GitHub. The old reference servers for SQLite, PostgreSQL, Puppeteer and GitHub are archived and no longer maintained.',
           'Tool-call reliability is a model property. Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B and Llama 3.3 70B all carry the `tools` tag in the Ollama library; PromptQuorum has not tested each of them with every server. Third-party guides report malformed calls from very small models, so start with a larger one.',
           'Security model: scope filesystem access to one directory, run database servers read-only, and gate every write or shell tool behind explicit approval.',
@@ -106,8 +106,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MCP is a JSON-RPC 2.0 protocol for tools.** A model (via a client) connects to one or more MCP servers; each server exposes Tools (callable functions), Resources (readable data), and Prompts (templates). The wire format is identical whether the client is Claude Desktop, Goose, Cline, Continue.dev, or LM Studio.',
-          '**Ollama has no built-in MCP client — an MCP client wraps Ollama.** PromptQuorum found no MCP page or setting in the Ollama docs it read on 23 December 2026. Goose (open source, repo `aaif-goose/goose`) is a CLI and desktop agent with native Ollama support; Cline, Continue.dev, LM Studio and ollmcp are MCP clients too. You add servers in the client, not in Ollama.',
+          '**MCP is a JSON-RPC 2.0 protocol for tools.** A model (via a client) connects to one or more MCP servers; each server exposes Tools (callable functions), Resources (readable data), and Prompts (templates). The wire format is identical whether the client is Claude Desktop, Goose, Cline, or LM Studio.',
+          '**Ollama has no built-in MCP client — an MCP client wraps Ollama.** PromptQuorum found no MCP page or setting in the Ollama docs it read on 23 December 2026. Goose (open source, repo `aaif-goose/goose`) is a CLI and desktop agent with native Ollama support; Cline, LM Studio and ollmcp are MCP clients too. You add servers in the client, not in Ollama.',
           '**Four kinds of server cover most use cases:** `filesystem` (read/write a sandboxed directory, still a maintained reference server), a database server (Postgres in restricted mode), `@playwright/mcp` (drive a browser), and GitHub\'s official `github-mcp-server` (repo and PR management with a personal access token). The reference servers for SQLite, PostgreSQL, Puppeteer and GitHub have been archived and receive no fixes.',
           '**Tool-call reliability depends on the model.** Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B and Llama 3.3 70B all carry the `tools` tag in the Ollama library. Third-party guides report malformed tool calls from very small models, so test your model on a simple task first.',
           '**The security model assumes the model is untrusted.** Sandbox the filesystem server to a single directory, run the database server with a read-only role, never auto-approve `execute_command` or `write_file` tools, and review your client\'s log after long sessions.',
@@ -121,12 +121,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Protocol:** JSON-RPC 2.0 over stdio (local subprocess) or Streamable HTTP (remote). The older HTTP+SSE transport is deprecated. Local agents use stdio almost exclusively. The current specification revision is 2026-07-28, which removed the `initialize` handshake; see [MCP 2026-07-28: What Changed and What It Means for Local AI Users](/power-local-llm/mcp-spec-changes-local-ai).',
           '**Origin:** created by Anthropic as an open specification (modelcontextprotocol.io). Only a few reference servers are still maintained in `modelcontextprotocol/servers` (filesystem, git, fetch, memory, and others); SQLite, PostgreSQL, Puppeteer and GitHub moved to `servers-archived`. Vendors now ship their own servers.',
-          '**Local clients:** Goose (open source, repo `aaif-goose/goose`, CLI and desktop app), Cline (VS Code extension), Continue.dev (VS Code/JetBrains), LM Studio (desktop app, MCP host since version 0.3.17), ollmcp (terminal client for Ollama), plus several CLI tools.',
+          '**Local clients:** Goose (open source, repo `aaif-goose/goose`, CLI and desktop app), Cline (VS Code extension), LM Studio (desktop app, MCP host since version 0.3.17), ollmcp (terminal client for Ollama), plus several CLI tools.',
           '**Compatible Ollama models:** models with the `tools` tag in the Ollama library, for example Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B.',
           '**Ollama and MCP:** no MCP page or setting appears in the Ollama docs PromptQuorum read on 23 December 2026 (latest Ollama release read: v0.40.25, 19 December 2026). The Ollama docs recommend at least 64000 tokens of context for agents and tools.',
-          '**Node.js:** the current filesystem server (2.5.0, 18 December 2026) declares Node 24 or newer in its npm `engines` field; Playwright MCP (0.0.88, 17 December 2026) declares Node 20 or newer.',
+          '**Node.js:** the current filesystem server (2.6.0, 25 December 2026) declares Node 24 or newer in its npm `engines` field; Playwright MCP (0.0.88, 17 December 2026) declares Node 20 or newer.',
           '**Server transport defaults:** stdio for local processes; Streamable HTTP only when you need to share a server across machines or agents.',
-          '**Configuration lives in the client:** Goose reads an `extensions` block in `~/.config/goose/config.yaml` (or `goose configure`); Cline and Continue.dev have their own MCP settings. The fields are the same idea everywhere: server name, command, args, env vars.',
+          '**Configuration lives in the client:** Goose reads an `extensions` block in `~/.config/goose/config.yaml` (or `goose configure`); Cline has its own MCP settings. The fields are the same idea everywhere: server name, command, args, env vars.',
           '**No Claude Desktop required.** The protocol is open and independent of Claude Desktop; the servers used here are open source (check each licence) and run against any compliant client.',
         ],
       },
@@ -182,7 +182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Three processes, one shared protocol.** The model lives in Ollama, the client speaks MCP, and each server exposes a small set of tools. Every tool call hops client → server, runs locally, and returns JSON.',
         items: [
           '**Ollama** runs as a background service on `127.0.0.1:11434` and serves the model through an OpenAI-compatible API. It has no built-in MCP client: it answers chat requests and returns tool calls when the model asks for them.',
-          '**MCP client** (Goose, Cline, Continue.dev, LM Studio) is the bridge. It talks to Ollama for the model and to MCP servers for tools. When the model emits a tool call, the client routes it to the right server, gets the result, and feeds it back into the conversation.',
+          '**MCP client** (Goose, Cline, LM Studio) is the bridge. It talks to Ollama for the model and to MCP servers for tools. When the model emits a tool call, the client routes it to the right server, gets the result, and feeds it back into the conversation.',
           '**MCP servers** are independent subprocesses, one per capability. They speak JSON-RPC 2.0 over stdio. Each server advertises a list of Tools, Resources, and Prompts; the client merges them into the tool surface presented to the model.',
           '**Stdio transport keeps everything local.** A server is launched by the client, communicates over its stdin/stdout, and exits when the client exits. Nothing routes through the network unless the server itself opens a connection (the browser server does; filesystem and database servers do not).',
           '**The model sees one flat tool list.** From the model\'s perspective there are no servers — just a list of tool names like `filesystem.read_text_file`, `playwright.browser_navigate`, `github.create_pull_request`. The client handles routing.',
@@ -190,18 +190,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'The architecture is identical to Claude Desktop\'s. The differences are the model (a local Ollama model instead of Claude) and the client (Goose/Cline/Continue.dev/LM Studio instead of Claude Desktop). The MCP servers are the same servers — you can run the filesystem server underneath Claude Desktop today and it will still run unchanged underneath Goose tomorrow.',
+            text: 'The architecture is identical to Claude Desktop\'s. The differences are the model (a local Ollama model instead of Claude) and the client (Goose/Cline/LM Studio instead of Claude Desktop). The MCP servers are the same servers — you can run the filesystem server underneath Claude Desktop today and it will still run unchanged underneath Goose tomorrow.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-en.svg',
         imageCaption:
-          'MCP architecture diagram: Ollama serves the local model, an MCP client (Goose, Cline, Continue.dev, or LM Studio) bridges to MCP servers over stdio using JSON-RPC 2.0, and four kinds of server — filesystem, database, browser, and GitHub — expose the actual tools.',
+          'MCP architecture diagram: Ollama serves the local model, an MCP client (Goose, Cline, or LM Studio) bridges to MCP servers over stdio using JSON-RPC 2.0, and four kinds of server — filesystem, database, browser, and GitHub — expose the actual tools.',
       },
       setup: {
         id: 'setup',
         title: 'Setup: Ollama + Goose Step by Step',
         content:
-          '**Goose is one direct path to a working local MCP agent.** It is an open-source agent (originally from Block, now developed at `aaif-goose/goose`) with a CLI, a desktop app (the Ollama docs list both Goose Desktop and Goose CLI) and native [Ollama](https://ollama.com/) support, an interactive chat surface, and one config file for all your [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) servers. Continue.dev, Cline and LM Studio work too; see the section on other clients below.',
+          '**Goose is one direct path to a working local MCP agent.** It is an open-source agent (originally from Block, now developed at `aaif-goose/goose`) with a CLI, a desktop app (the Ollama docs list both Goose Desktop and Goose CLI) and native [Ollama](https://ollama.com/) support, an interactive chat surface, and one config file for all your [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) servers. Cline and LM Studio work too; see the section on other clients below.',
         items: [
           '**Step 1 — install Ollama.** Download from [ollama.com/download](https://ollama.com/) (macOS/Windows/Linux). Confirm the service is running with `curl http://127.0.0.1:11434/api/tags`.',
           '**Step 2 — pull a tool-calling model.** Pick one with the `tools` tag from Gemma 4 31B (`gemma4:31b`), GLM-4.7 Flash (`glm-4.7-flash`), Qwen3.6 27B (`qwen3.6:27b`), Qwen3 32B (`qwen3:32b`), gpt-oss 20B (`gpt-oss:20b`) or Llama 3.3 70B (`llama3.3:70b`). The 27B–32B downloads are about 18–20 GB, which leaves little room for a long context on a 24 GB GPU or a 32 GB Mac, so check `ollama ps` after the first run.',
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'If you already use Cline or Continue.dev, skip Goose and use those — both are MCP clients. Each has its own MCP settings (check its docs for the exact file); the model and the servers are the same, only the host application and its config format change.',
+            text: 'If you already use Cline, you can use it instead of Goose: it is an MCP client with its own MCP settings (check its docs for the exact file). The model and the servers are the same, only the host application and its config format change.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-en.svg',
@@ -233,6 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp** ([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama), MIT licence) is a terminal client built for Ollama. Install it through uv (`uv tool install --upgrade ollmcp`) or pip (`pip install --upgrade ollmcp`). Servers over stdio, SSE or Streamable HTTP all work, and it asks you to confirm each tool call (human-in-the-loop, on by default, toggle with `/hil`). Its latest release on the repository was 0.35.1 (30 September 2026).',
           '**Coding agents started with `ollama launch`.** The [Ollama integrations page](https://docs.ollama.com/integrations) lists agents that Ollama can set up for you, among them Claude Code, OpenCode, Cline CLI, Codex CLI and Goose. MCP servers are configured in each agent, not in Ollama.',
           '**MCPHost** (`mark3labs/mcphost`), a Go command-line client that older Ollama MCP tutorials use, is archived on GitHub. Prefer a maintained client.',
+          '**Continue.dev** is no longer maintained: its [repository](https://github.com/continuedev/continue) says it is read-only and that version 2.0.0 was the final release (June 2026), so do not pick it for a new setup.',
           '**Ollama web search as an MCP server.** The [Ollama web-search docs](https://docs.ollama.com/capabilities/web-search) include an example MCP server (`web-search-mcp.py` in the `ollama-python` examples) that works with Cline, Codex and Goose. It calls `https://ollama.com/api/web_search` with an `OLLAMA_API_KEY`, so every search leaves your machine; it is not a local tool.',
         ],
       },
@@ -240,9 +241,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Filesystem Server: Read and Write a Sandboxed Directory',
         content:
-          '**The filesystem server is the first one to install and the easiest to scope safely.** Its current version (2.5.0, published 18 December 2026) exposes `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` and more, all restricted to one or more allow-listed paths.',
+          '**The filesystem server is the first one to install and the easiest to scope safely.** Its current version (2.6.0, published 25 December 2026) exposes `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` and more, all restricted to one or more allow-listed paths.',
         items: [
-          '**Install:** the reference server is `@modelcontextprotocol/server-filesystem`, run via `npx -y` (no global install needed). The current version declares Node.js 24 or newer in its npm `engines` field, so check `node --version` first. It is one of the reference servers that is still maintained, and on stdio it answers both 2026-07-28 clients and older clients that use `initialize`. Goose, Cline and Continue.dev all spawn it from their config.',
+          '**Install:** the reference server is `@modelcontextprotocol/server-filesystem`, run via `npx -y` (no global install needed). The current version declares Node.js 24 or newer in its npm `engines` field, so check `node --version` first. It is one of the reference servers that is still maintained, and on stdio it answers both 2026-07-28 clients and older clients that use `initialize`. Goose and Cline both spawn it from their config.',
           '**Allow-list paths:** the server takes one or more directory arguments and refuses operations outside them. Always pass an explicit, narrow path — never `~` or `/`.',
           '**Tools exposed (README, read 23 December 2026):** `read_text_file` (`read_file` is a deprecated alias), `read_media_file`, `read_multiple_files`, `write_file`, `append_file`, `edit_file`, `create_directory`, `list_directory`, `list_directory_with_sizes`, `directory_tree`, `search_files`, `move_file`, `copy_file`, `delete_file`, `delete_directory`, `get_file_info` and `list_allowed_directories`. The model sees them as `filesystem.read_text_file` and so on. The delete tools ask for user confirmation.',
           '**Read-only mode:** the server has `--read-only` and `--read-only-dir` flags (see the README for the syntax). Use them when the agent only needs to read. `directory_tree` returns a JSON tree that helps the model orient itself, and `search_files` does a recursive search.',
@@ -328,7 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Sandbox the filesystem server to one directory.** Never `~` or `/`. Pick a `agent-workspace/` folder and put copies of the files the agent needs to touch in there. If the agent goes wrong through this server, the damage stays in that folder; other servers you add have their own reach.',
           '**Run database servers read-only by default.** A dedicated `agent_ro` role with `SELECT`-only grants and a 30-second statement timeout rules out accidental writes through that role (it does not stop a leak of what the role can read).',
-          '**Gate every write or shell tool behind explicit approval.** The MCP specification says there SHOULD always be a human in the loop with the ability to deny tool invocations. Goose, Cline and Continue.dev each support per-tool approval rules. Allow read tools by default; require approval for `write_file`, `edit_file`, `execute_command`, `create_pull_request`, and any browser action that submits forms.',
+          '**Gate every write or shell tool behind explicit approval.** The MCP specification says there SHOULD always be a human in the loop with the ability to deny tool invocations. Goose and Cline each support per-tool approval rules. Allow read tools by default; require approval for `write_file`, `edit_file`, `execute_command`, `create_pull_request`, and any browser action that submits forms.',
           '**Check the logs.** The MCP specification says clients SHOULD log tool usage, but how much your client records varies, so check what yours writes before you rely on it. After a long session, scan the log for actions you did not expect.',
           '**Token-scope third-party access narrowly.** GitHub PATs scoped to two test repos. Postgres roles read-only. Browser sessions without credentials. The model will eventually try things you did not anticipate; the limits on what it can do should not depend on the model getting it right.',
           '**Treat everything the agent reads as untrusted input.** A web page, an issue or a file can contain instructions aimed at the model (prompt injection). You cannot limit what the agent reads, so limit what it can do: read-only flags, narrow tokens and approval for every write.',
@@ -350,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Layer', 'Claude Desktop', 'Local Ollama + Goose'],
         rows: [
           { 'Layer': 'Model', 'Claude Desktop': 'Claude (Anthropic, cloud) by default', 'Local Ollama + Goose': 'Gemma 4, GLM-4.7, Qwen3, or Llama 3.3 (local)' },
-          { 'Layer': 'Client', 'Claude Desktop': 'Claude Desktop app', 'Local Ollama + Goose': 'Goose, Cline, Continue.dev, or LM Studio' },
+          { 'Layer': 'Client', 'Claude Desktop': 'Claude Desktop app', 'Local Ollama + Goose': 'Goose, Cline, or LM Studio' },
           { 'Layer': 'Servers', 'Claude Desktop': 'Same MCP servers', 'Local Ollama + Goose': 'Same MCP servers' },
           { 'Layer': 'Protocol', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Local Ollama + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Layer': 'Cost per request', 'Claude Desktop': 'Per-token API spend', 'Local Ollama + Goose': '$0 API fees; hardware and power are yours' },
@@ -383,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Function calling** is the LLM-side capability: the model emits a structured JSON object describing the tool name and arguments. OpenAI tools, Anthropic tools, and Ollama\'s tool-call API all use the same idea with slightly different wire formats.',
           '**MCP** sits on top: it standardises how tools are described, discovered, invoked, and returned, across processes. A function-calling model on its own knows nothing about your filesystem; an MCP server makes filesystem operations available, the client maps them to the model\'s function-calling API, and the model can now call them.',
-          '**The benefit is interop.** Write the filesystem server once; Claude Desktop, Goose, Cline, Continue.dev, and LM Studio all use it unchanged. Switch the model from Claude to Gemma 4; the server does not change.',
+          '**The benefit is interop.** Write the filesystem server once; Claude Desktop, Goose, Cline, and LM Studio all use it unchanged. Switch the model from Claude to Gemma 4; the server does not change.',
           '**You can do agents with raw function calling.** You will reimplement filesystem, database, and browser handlers per project. With MCP, those are out-of-the-box dependencies.',
           '**For one-off scripts, raw function calling is simpler.** For anything you want to reuse across projects or models, MCP is usually the lower-effort path because the servers already exist.',
         ],
@@ -400,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mistake 6: assuming the agent has judgment.** It does not. The model has no concept of "this is the production database" or "this PR will deploy". Permissions are your only barrier.',
           '**Mistake 7: installing every reference server up front.** More tools = larger system prompt = slower and less reliable tool selection. Start with `filesystem`. Add the others only when you have a workflow that needs them.',
           '**Mistake 8: installing archived reference servers from old tutorials.** The npm packages `@modelcontextprotocol/server-postgres`, `-puppeteer` and `-github` are marked deprecated on npm ("Archived and unmaintained; no security guarantees", read 23 December 2026) and the SQLite server is archived. Some older guides also name npm packages (`server-sqlite`, `server-playwright`); a PromptQuorum npm registry lookup on 23 December 2026 returned 404 for the `@modelcontextprotocol/` names of both. Use the maintained servers named above.',
-          '**Mistake 9: putting MCP config into Ollama.** PromptQuorum found no MCP setting in the Ollama docs it read on 23 December 2026. Servers are configured in the client (Goose `extensions`, Cline or Continue.dev MCP settings).',
+          '**Mistake 9: putting MCP config into Ollama.** PromptQuorum found no MCP setting in the Ollama docs it read on 23 December 2026. Servers are configured in the client (Goose `extensions`, Cline MCP settings).',
           '**Mistake 10: no proof that the tool ran.** A model can answer from memory and look right. Put a value only in a file and ask for it (Step 6) before you trust a setup.',
         ],
       },
@@ -435,7 +436,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Goose Documentation](https://goose-docs.ai/docs/getting-started/installation) — CLI install, Ollama provider configuration, extension (MCP server) config syntax.',
           '[Ollama Model Library](https://ollama.com/library) — Available local models, tool-call support flags, and quantization levels referenced in this guide.',
           '[Cline GitHub Repository](https://github.com/cline/cline) — VS Code MCP client implementation, MCP servers panel.',
-          '[Continue.dev Documentation](https://docs.continue.dev/) — `mcpServers` config block reference for the Continue.dev client.',
         ],
       },
       faq: {
@@ -444,15 +444,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is MCP and why does it matter for local AI?',
-            a: 'Model Context Protocol (MCP) is an open JSON-RPC 2.0 protocol that lets a client (Goose, Cline, Continue.dev, LM Studio, Claude Desktop) connect a language model to tool servers in a uniform way. It matters for local AI because it standardises the layer that turns a chat model into an agent — write a tool server once, use it under any client and any model, including a local Ollama model. Without MCP, every project reinvents file/database/browser tooling against its own client.',
+            a: 'Model Context Protocol (MCP) is an open JSON-RPC 2.0 protocol that lets a client (Goose, Cline, LM Studio, Claude Desktop) connect a language model to tool servers in a uniform way. It matters for local AI because it standardises the layer that turns a chat model into an agent — write a tool server once, use it under any client and any model, including a local Ollama model. Without MCP, every project reinvents file/database/browser tooling against its own client.',
           },
           {
             q: 'Does MCP work without Claude Desktop?',
-            a: 'Yes. The protocol is open and entirely independent of Claude Desktop. Goose, Cline, Continue.dev, and LM Studio all ship MCP client implementations that work with local Ollama models. The maintained servers (filesystem, Postgres, Playwright, GitHub) run unchanged under any compliant client.',
+            a: 'Yes. The protocol is open and entirely independent of Claude Desktop. Goose, Cline, and LM Studio all ship MCP client implementations that work with local Ollama models. The maintained servers (filesystem, Postgres, Playwright, GitHub) run unchanged under any compliant client.',
           },
           {
             q: 'Which local models support MCP best?',
-            a: 'PromptQuorum has not run its own MCP benchmark across these models. The candidates that carry the `tools` tag in the Ollama library are Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B or Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B and Llama 3.3 70B. Third-party guides report malformed tool calls from very small models. For compared results see [Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling-2026).',
+            a: 'PromptQuorum has not run its own MCP benchmark across these models. The candidates that carry the `tools` tag in the Ollama library are Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B or Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B and Llama 3.3 70B. Third-party guides report malformed tool calls from very small models. For compared results see [Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling).',
           },
           {
             q: 'Is MCP safe — can the agent delete my files?',
@@ -464,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does MCP work on Windows?',
-            a: 'Yes. Ollama, Goose, Cline, Continue.dev, and LM Studio all run on Windows. MCP servers run as Node.js or Python subprocesses; Node.js lists Windows x64 as a Tier 1 platform (Node.js BUILDING.md, read 23 December 2026) and the Python docs have a guide for using Python on Windows. A common platform-specific edge is path handling — use forward slashes in config or escape backslashes properly. Individual servers can still behave differently on Windows, so test each one.',
+            a: 'Yes. Ollama, Goose, Cline, and LM Studio all run on Windows. MCP servers run as Node.js or Python subprocesses; Node.js lists Windows x64 as a Tier 1 platform (Node.js BUILDING.md, read 23 December 2026) and the Python docs have a guide for using Python on Windows. A common platform-specific edge is path handling — use forward slashes in config or escape backslashes properly. Individual servers can still behave differently on Windows, so test each one.',
           },
           {
             q: 'How do I sandbox MCP tool calls?',
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does MCP work with Ollama natively or do I need a wrapper?',
-            a: 'Not as far as PromptQuorum could find. The Ollama docs it read on 23 December 2026 have no MCP page or setting; Ollama serves a chat API with tool calling, and its tool-calling docs describe an agent loop that a client runs. You need an MCP client (Goose, Cline, Continue.dev, LM Studio) to bridge that API to MCP servers: it routes the model\'s tool calls to the right server and feeds the results back into the conversation. From your side the extra setup is installing the client and pointing it at Ollama.',
+            a: 'Not as far as PromptQuorum could find. The Ollama docs it read on 23 December 2026 have no MCP page or setting; Ollama serves a chat API with tool calling, and its tool-calling docs describe an agent loop that a client runs. You need an MCP client (Goose, Cline, LM Studio) to bridge that API to MCP servers: it routes the model\'s tool calls to the right server and feeds the results back into the conversation. From your side the extra setup is installing the client and pointing it at Ollama.',
           },
           {
             q: 'What is the difference between MCP and function calling?',
@@ -484,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How do I add an MCP server to Ollama?',
-            a: 'You do not add it to Ollama; PromptQuorum found no MCP setting in the Ollama docs it read on 23 December 2026. You add the server in the client that sits in front of Ollama. In Goose, run `goose configure`, choose Add Extension, then Command-line Extension, and enter the server command (for example `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); for a quick test use `goose session --with-extension "<command>"`. Cline and Continue.dev have their own MCP settings. Make sure Ollama runs a tool-calling model with a context window of at least 64000 tokens, which is the Ollama docs\' recommendation for agents and tools.',
+            a: 'You do not add it to Ollama; PromptQuorum found no MCP setting in the Ollama docs it read on 23 December 2026. You add the server in the client that sits in front of Ollama. In Goose, run `goose configure`, choose Add Extension, then Command-line Extension, and enter the server command (for example `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); for a quick test use `goose session --with-extension "<command>"`. Cline has its own MCP settings. Make sure Ollama runs a tool-calling model with a context window of at least 64000 tokens, which is the Ollama docs\' recommendation for agents and tools.',
           },
           {
             q: 'How do I connect a local AI to my files with MCP?',
@@ -500,7 +500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use Claude Desktop with Ollama models?',
-            a: 'On macOS, according to the Ollama docs read on 23 December 2026: the Ollama app (Settings, then Apps) can connect Claude Desktop to Ollama models, and Windows support is listed as coming soon. PromptQuorum did not test that route and cannot say how MCP servers behave through it. By default Claude Desktop talks to Anthropic\'s cloud models. What carries over either way is the MCP server ecosystem: the same servers work with a client that supports Ollama, such as Goose, Cline, Continue.dev or LM Studio, which is the setup this guide describes.',
+            a: 'On macOS, according to the Ollama docs read on 23 December 2026: the Ollama app (Settings, then Apps) can connect Claude Desktop to Ollama models, and Windows support is listed as coming soon. PromptQuorum did not test that route and cannot say how MCP servers behave through it. By default Claude Desktop talks to Anthropic\'s cloud models. What carries over either way is the MCP server ecosystem: the same servers work with a client that supports Ollama, such as Goose, Cline or LM Studio, which is the setup this guide describes.',
           },
           {
             q: 'Which official MCP servers are archived, and what replaces them?',
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28: What Changed and What It Means for Local AI Users](/power-local-llm/mcp-spec-changes-local-ai)',
           '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling) — head-to-head benchmarks for the models recommended above (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Autonomous Local Agents Actually Work](/power-local-llm/autonomous-local-agents-actually-work) — a reality check on what a local MCP agent can and cannot reliably do over a long-running task.',
-          '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — adjacent agent context for coding-shaped work; Cline and Continue.dev are also MCP clients.',
+          '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — adjacent agent context for coding-shaped work; Cline is also an MCP client; Continue.dev is no longer maintained.',
           '[Best Local LLMs in 2026](/local-llms/best-local-llms) — model authority for the broader open-weights landscape.',
           '[Replace Zapier With Local AI Agents](/power-local-llm/replace-zapier-with-local-ai-agents) — workflow-automation framing for the same MCP stack.',
           '[Power Local LLM Hub](/power-local-llm) — full guide library.',
@@ -586,10 +586,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Kann ich KI-Agenten lokal mit MCP und Ollama betreiben?',
         answer:
-          'Ja. Starten Sie Ollama mit einem Tool-Calling-Modell (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 oder Llama 3.3 70B), installieren Sie einen MCP-fähigen Client (Goose, Cline, Continue.dev oder LM Studio) und ergänzen Sie MCP-Server für die gewünschten Fähigkeiten: `filesystem` für Dateien, einen Postgres-Server für Datenbanken, Playwright MCP für Browser-Automatisierung, den offiziellen GitHub-Server für Repositories. Ollama hat keinen eingebauten MCP-Client (Ollama-Dokumentation, gelesen am 23. Dezember 2026); fügen Sie die Server im Client hinzu. Geben Sie dem Modell mindestens 64.000 Tokens Kontext, beschränken Sie den Filesystem-Server auf ein Verzeichnis, halten Sie den Datenbankserver read-only und genehmigen Sie Schreib- oder Shell-Tools niemals automatisch.',
+          'Ja. Starten Sie Ollama mit einem Tool-Calling-Modell (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 oder Llama 3.3 70B), installieren Sie einen MCP-fähigen Client (Goose, Cline oder LM Studio) und ergänzen Sie MCP-Server für die gewünschten Fähigkeiten: `filesystem` für Dateien, einen Postgres-Server für Datenbanken, Playwright MCP für Browser-Automatisierung, den offiziellen GitHub-Server für Repositories. Ollama hat keinen eingebauten MCP-Client (Ollama-Dokumentation, gelesen am 23. Dezember 2026); fügen Sie die Server im Client hinzu. Geben Sie dem Modell mindestens 64.000 Tokens Kontext, beschränken Sie den Filesystem-Server auf ein Verzeichnis, halten Sie den Datenbankserver read-only und genehmigen Sie Schreib- oder Shell-Tools niemals automatisch.',
         bullets: [
           'MCP ist offen und funktioniert vollständig lokal — kein Claude Desktop, kein Anthropic-Konto, keine Cloud-Aufrufe nötig.',
-          'Ollama liefert das Modell; ein MCP-Client (Goose, Cline, Continue.dev, LM Studio) verbindet Ollama mit MCP-Servern über JSON-RPC.',
+          'Ollama liefert das Modell; ein MCP-Client (Goose, Cline, LM Studio) verbindet Ollama mit MCP-Servern über JSON-RPC.',
           'Vier Arten von Servern decken die meisten realen Workflows ab: Filesystem, eine Datenbank (Postgres), ein Browser (Playwright MCP) und GitHub. Die alten Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub sind archiviert und werden nicht mehr gepflegt.',
           'Tool-Call-Zuverlässigkeit ist eine Eigenschaft des Modells. Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B und Llama 3.3 70B tragen in der Ollama-Bibliothek alle das Tag `tools`; PromptQuorum hat sie nicht mit jedem Server getestet. Drittanbieter-Anleitungen berichten von fehlerhaften Aufrufen bei sehr kleinen Modellen, beginnen Sie daher mit einem größeren.',
           'Sicherheitsmodell: Filesystem-Zugriff auf ein Verzeichnis beschränken, Datenbankserver read-only laufen lassen und jeden Schreib- oder Shell-Tool-Aufruf hinter einer expliziten Freigabe halten.',
@@ -630,7 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**MCP ist ein JSON-RPC-2.0-Protokoll für Tools.** Ein Modell (über einen Client) verbindet sich mit einem oder mehreren MCP-Servern; jeder Server stellt Tools (aufrufbare Funktionen), Resources (lesbare Daten) und Prompts (Templates) bereit.',
-          '**Ollama hat keinen eingebauten MCP-Client — ein MCP-Client umhüllt Ollama.** PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Seite und keine MCP-Einstellung. Goose (Open Source, Repo `aaif-goose/goose`) ist ein CLI- und Desktop-Agent mit nativer Ollama-Unterstützung; Cline, Continue.dev, LM Studio und ollmcp sind ebenfalls MCP-Clients. Die Server fügen Sie im Client hinzu, nicht in Ollama.',
+          '**Ollama hat keinen eingebauten MCP-Client — ein MCP-Client umhüllt Ollama.** PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Seite und keine MCP-Einstellung. Goose (Open Source, Repo `aaif-goose/goose`) ist ein CLI- und Desktop-Agent mit nativer Ollama-Unterstützung; Cline, LM Studio und ollmcp sind ebenfalls MCP-Clients. Die Server fügen Sie im Client hinzu, nicht in Ollama.',
           '**Vier Arten von Servern decken die meisten Anwendungsfälle ab:** `filesystem` (Lesen/Schreiben in einem isolierten Verzeichnis, weiterhin ein gepflegter Referenz-Server), ein Datenbank-Server (Postgres im Restricted-Modus), `@playwright/mcp` (steuert einen Browser) und der offizielle GitHub-`github-mcp-server` (Repo- und PR-Verwaltung mit einem Personal Access Token). Die Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub wurden archiviert und erhalten keine Korrekturen mehr.',
           '**Tool-Call-Zuverlässigkeit hängt vom Modell ab.** Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B und Llama 3.3 70B tragen in der Ollama-Bibliothek alle das Tag `tools`. Drittanbieter-Anleitungen berichten von fehlerhaften Tool-Calls bei sehr kleinen Modellen; testen Sie Ihr Modell zuerst an einer einfachen Aufgabe.',
           '**Das Sicherheitsmodell setzt voraus, dass das Modell nicht vertrauenswürdig ist.** Beschränken Sie den Filesystem-Server auf ein einziges Verzeichnis, betreiben Sie den Datenbankserver mit einer read-only-Rolle, genehmigen Sie `execute_command` oder `write_file` niemals automatisch und prüfen Sie nach langen Sessions das Log Ihres Clients.',
@@ -644,12 +644,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Protokoll:** JSON-RPC 2.0 über stdio (lokaler Subprozess) oder Streamable HTTP (remote). Der ältere HTTP+SSE-Transport ist veraltet. Lokale Agenten nutzen fast ausschließlich stdio. Die aktuelle Spezifikationsrevision ist 2026-07-28; sie hat den `initialize`-Handshake entfernt, siehe [MCP 2026-07-28: Was sich ändert und was das für lokale KI bedeutet](/de/power-local-llm/mcp-spec-changes-local-ai).',
           '**Ursprung:** von Anthropic als offene Spezifikation geschaffen (modelcontextprotocol.io). In `modelcontextprotocol/servers` werden nur noch wenige Referenz-Server gepflegt (filesystem, git, fetch, memory und weitere); SQLite, PostgreSQL, Puppeteer und GitHub wurden nach `servers-archived` verschoben. Anbieter liefern mittlerweile eigene Server.',
-          '**Lokale Clients:** Goose (Open Source, Repo `aaif-goose/goose`, CLI und Desktop-App), Cline (VS-Code-Erweiterung), Continue.dev (VS Code/JetBrains), LM Studio (Desktop-App, MCP-Host seit Version 0.3.17), ollmcp (Terminal-Client für Ollama), plus mehrere CLI-Tools.',
+          '**Lokale Clients:** Goose (Open Source, Repo `aaif-goose/goose`, CLI und Desktop-App), Cline (VS-Code-Erweiterung), LM Studio (Desktop-App, MCP-Host seit Version 0.3.17), ollmcp (Terminal-Client für Ollama), plus mehrere CLI-Tools.',
           '**Kompatible Ollama-Modelle:** Modelle mit dem Tag `tools` in der Ollama-Bibliothek, zum Beispiel Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B.',
           '**Ollama und MCP:** In den Ollama-Dokumenten, die PromptQuorum am 23. Dezember 2026 gelesen hat, erscheint keine MCP-Seite und keine MCP-Einstellung (zuletzt gelesene Ollama-Version: v0.40.25 vom 19. Dezember 2026). Die Ollama-Dokumente empfehlen mindestens 64.000 Tokens Kontext für Agenten und Tools.',
-          '**Node.js:** Der aktuelle Filesystem-Server (2.5.0, 18. Dezember 2026) verlangt im npm-Feld `engines` Node 24 oder neuer; Playwright MCP (0.0.88, 17. Dezember 2026) verlangt Node 20 oder neuer.',
+          '**Node.js:** Der aktuelle Filesystem-Server (2.6.0, 25. Dezember 2026) verlangt im npm-Feld `engines` Node 24 oder neuer; Playwright MCP (0.0.88, 17. Dezember 2026) verlangt Node 20 oder neuer.',
           '**Standard-Transports:** stdio für lokale Prozesse; Streamable HTTP nur, wenn ein Server über Maschinen oder Agenten hinweg geteilt werden muss.',
-          '**Die Konfiguration liegt im Client:** Goose liest einen `extensions`-Block in `~/.config/goose/config.yaml` (oder `goose configure`); Cline und Continue.dev haben eigene MCP-Einstellungen. Die Felder folgen überall derselben Idee: Servername, Command, Args, Env-Vars.',
+          '**Die Konfiguration liegt im Client:** Goose liest einen `extensions`-Block in `~/.config/goose/config.yaml` (oder `goose configure`); Cline hat eigene MCP-Einstellungen. Die Felder folgen überall derselben Idee: Servername, Command, Args, Env-Vars.',
           '**Kein Claude Desktop nötig.** Das Protokoll ist offen und unabhängig von Claude Desktop; die hier verwendeten Server sind Open Source (prüfen Sie jeweils die Lizenz) und laufen gegen jeden konformen Client.',
         ],
       },
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Drei Prozesse, ein gemeinsames Protokoll.** Das Modell lebt in Ollama, der Client spricht MCP, und jeder Server stellt eine kleine Menge an Tools bereit. Jeder Tool-Call hopst Client → Server, läuft lokal und liefert JSON zurück.',
         items: [
           '**Ollama** läuft als Hintergrunddienst auf `127.0.0.1:11434` und liefert das Modell über eine OpenAI-kompatible API. Es hat keinen eingebauten MCP-Client: Es beantwortet Chat-Anfragen und gibt Tool-Calls aus, wenn das Modell sie anfordert.',
-          '**MCP-Client** (Goose, Cline, Continue.dev, LM Studio) ist die Brücke. Er spricht mit Ollama für das Modell und mit MCP-Servern für die Tools. Wenn das Modell einen Tool-Call ausgibt, leitet der Client ihn an den richtigen Server, holt das Ergebnis und füttert es zurück in das Gespräch.',
+          '**MCP-Client** (Goose, Cline, LM Studio) ist die Brücke. Er spricht mit Ollama für das Modell und mit MCP-Servern für die Tools. Wenn das Modell einen Tool-Call ausgibt, leitet der Client ihn an den richtigen Server, holt das Ergebnis und füttert es zurück in das Gespräch.',
           '**MCP-Server** sind unabhängige Subprozesse, einer pro Fähigkeit. Sie sprechen JSON-RPC 2.0 über stdio. Jeder Server bewirbt eine Liste von Tools, Resources und Prompts; der Client führt sie zur Tool-Oberfläche zusammen, die dem Modell präsentiert wird.',
           '**Stdio-Transport hält alles lokal.** Ein Server wird vom Client gestartet, kommuniziert über seine stdin/stdout und beendet sich, wenn der Client beendet wird. Nichts geht über das Netzwerk, sofern der Server nicht selbst eine Verbindung öffnet (der Browser-Server tut das; Filesystem- und Datenbankserver nicht).',
           '**Das Modell sieht eine flache Tool-Liste.** Aus Sicht des Modells gibt es keine Server — nur eine Liste von Tool-Namen wie `filesystem.read_text_file`, `playwright.browser_navigate`, `github.create_pull_request`. Der Client übernimmt das Routing.',
@@ -713,18 +713,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Die Architektur ist identisch zu der von Claude Desktop. Die Unterschiede sind das Modell (ein lokales Ollama-Modell statt Claude) und der Client (Goose/Cline/Continue.dev/LM Studio statt Claude Desktop). Die MCP-Server sind dieselben Server — Sie können den Filesystem-Server heute unter Claude Desktop laufen lassen und er wird morgen unverändert unter Goose laufen.',
+            text: 'Die Architektur ist identisch zu der von Claude Desktop. Die Unterschiede sind das Modell (ein lokales Ollama-Modell statt Claude) und der Client (Goose/Cline/LM Studio statt Claude Desktop). Die MCP-Server sind dieselben Server — Sie können den Filesystem-Server heute unter Claude Desktop laufen lassen und er wird morgen unverändert unter Goose laufen.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-de.svg',
         imageCaption:
-          'MCP-Architekturdiagramm: Ollama liefert das lokale Modell, ein MCP-Client (Goose, Cline, Continue.dev oder LM Studio) verbindet sich über stdio per JSON-RPC 2.0 mit MCP-Servern, und vier Arten von Servern — Dateisystem, Datenbank, Browser und GitHub — stellen die eigentlichen Tools bereit.',
+          'MCP-Architekturdiagramm: Ollama liefert das lokale Modell, ein MCP-Client (Goose, Cline oder LM Studio) verbindet sich über stdio per JSON-RPC 2.0 mit MCP-Servern, und vier Arten von Servern — Dateisystem, Datenbank, Browser und GitHub — stellen die eigentlichen Tools bereit.',
       },
       setup: {
         id: 'setup',
         title: 'Setup: Ollama + Goose Schritt für Schritt',
         content:
-          '**Goose ist ein direkter Weg zu einem funktionierenden lokalen MCP-Agenten.** Es ist ein Open-Source-Agent (ursprünglich von Block, heute unter `aaif-goose/goose` entwickelt) mit CLI, Desktop-App (die Ollama-Dokumente nennen Goose Desktop und Goose CLI) und nativer [Ollama](https://ollama.com/)-Unterstützung, einer interaktiven Chat-Oberfläche und einer einzigen Konfigurationsdatei für alle Ihre [Model-Context-Protocol-(MCP)](https://modelcontextprotocol.io/)-Server. Continue.dev, Cline und LM Studio funktionieren ebenfalls; siehe den Abschnitt zu weiteren Clients unten.',
+          '**Goose ist ein direkter Weg zu einem funktionierenden lokalen MCP-Agenten.** Es ist ein Open-Source-Agent (ursprünglich von Block, heute unter `aaif-goose/goose` entwickelt) mit CLI, Desktop-App (die Ollama-Dokumente nennen Goose Desktop und Goose CLI) und nativer [Ollama](https://ollama.com/)-Unterstützung, einer interaktiven Chat-Oberfläche und einer einzigen Konfigurationsdatei für alle Ihre [Model-Context-Protocol-(MCP)](https://modelcontextprotocol.io/)-Server. Cline und LM Studio funktionieren ebenfalls; siehe den Abschnitt zu weiteren Clients unten.',
         items: [
           '**Schritt 1 — Ollama installieren.** Download von [ollama.com/download](https://ollama.com/) (macOS/Windows/Linux). Bestätigen Sie, dass der Dienst läuft, mit `curl http://127.0.0.1:11434/api/tags`.',
           '**Schritt 2 — ein Tool-Calling-Modell ziehen.** Wählen Sie eines mit dem Tag `tools`: Gemma 4 31B (`gemma4:31b`), GLM-4.7 Flash (`glm-4.7-flash`), Qwen3.6 27B (`qwen3.6:27b`), Qwen3 32B (`qwen3:32b`), gpt-oss 20B (`gpt-oss:20b`) oder Llama 3.3 70B (`llama3.3:70b`). Die Downloads der 27B–32B-Modelle liegen bei etwa 18–20 GB; das lässt auf einer 24-GB-GPU oder einem 32-GB-Mac wenig Platz für einen langen Kontext, prüfen Sie daher nach dem ersten Lauf `ollama ps`.',
@@ -739,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Wenn Sie bereits Cline oder Continue.dev nutzen, überspringen Sie Goose und verwenden Sie diese — beide sind MCP-Clients. Jeder hat eigene MCP-Einstellungen (die genaue Datei finden Sie in der jeweiligen Dokumentation); Modell und Server sind dieselben, nur die Host-Anwendung und ihr Konfigurationsformat ändern sich.',
+            text: 'Wenn Sie bereits Cline nutzen, können Sie es statt Goose verwenden: Es ist ein MCP-Client mit eigenen MCP-Einstellungen (die genaue Datei finden Sie in der Dokumentation). Modell und Server sind dieselben, nur die Host-Anwendung und ihr Konfigurationsformat ändern sich.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-de.svg',
@@ -756,6 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp** ([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama), MIT-Lizenz) ist ein Terminal-Client für Ollama. Installation mit `uv tool install --upgrade ollmcp` oder `pip install --upgrade ollmcp`. Er unterstützt stdio-, SSE- und Streamable-HTTP-Server und fragt vor jedem Tool-Aufruf nach Bestätigung (Human-in-the-Loop, standardmäßig an, umschaltbar mit `/hil`). Die letzte Version im Repository war 0.35.1 (30. September 2026).',
           '**Coding-Agenten mit `ollama launch`.** Die [Integrationsseite von Ollama](https://docs.ollama.com/integrations) listet Agenten, die Ollama für Sie einrichten kann, darunter Claude Code, OpenCode, Cline CLI, Codex CLI und Goose. MCP-Server werden im jeweiligen Agenten konfiguriert, nicht in Ollama.',
           '**MCPHost** (`mark3labs/mcphost`), ein Go-Kommandozeilen-Client, den ältere Ollama-MCP-Tutorials nutzen, ist auf GitHub archiviert. Bevorzugen Sie einen gepflegten Client.',
+          '**Continue.dev** wird nicht mehr gepflegt: Laut seinem [Repository](https://github.com/continuedev/continue) ist es schreibgeschützt und Version 2.0.0 (Juni 2026) war das letzte Release. Wählen Sie es nicht für ein neues Setup.',
           '**Ollama Web Search als MCP-Server.** Die [Ollama-Web-Search-Dokumentation](https://docs.ollama.com/capabilities/web-search) enthält einen Beispiel-MCP-Server (`web-search-mcp.py` in den `ollama-python`-Beispielen), der mit Cline, Codex und Goose funktioniert. Er ruft `https://ollama.com/api/web_search` mit einem `OLLAMA_API_KEY` auf, daher verlässt jede Suche Ihre Maschine; es ist kein lokales Tool.',
         ],
       },
@@ -763,9 +764,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Filesystem-Server: Lesen und Schreiben in einem isolierten Verzeichnis',
         content:
-          '**Der Filesystem-Server ist der erste, den Sie installieren, und der einfachste, sicher zu beschränken.** Seine aktuelle Version (2.5.0, veröffentlicht am 18. Dezember 2026) stellt `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` und mehr bereit — alle auf einen oder mehrere allow-listed Pfade beschränkt.',
+          '**Der Filesystem-Server ist der erste, den Sie installieren, und der einfachste, sicher zu beschränken.** Seine aktuelle Version (2.6.0, veröffentlicht am 25. Dezember 2026) stellt `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` und mehr bereit — alle auf einen oder mehrere allow-listed Pfade beschränkt.',
         items: [
-          '**Installation:** Der Referenz-Server ist `@modelcontextprotocol/server-filesystem`, ausgeführt über `npx -y` (keine globale Installation nötig). Die aktuelle Version verlangt im npm-Feld `engines` Node.js 24 oder neuer; prüfen Sie zuerst `node --version`. Er gehört zu den Referenz-Servern, die weiterhin gepflegt werden, und beantwortet über stdio sowohl Clients der Revision 2026-07-28 als auch ältere Clients mit `initialize`. Goose, Cline und Continue.dev starten ihn alle automatisch aus ihrer Konfiguration heraus.',
+          '**Installation:** Der Referenz-Server ist `@modelcontextprotocol/server-filesystem`, ausgeführt über `npx -y` (keine globale Installation nötig). Die aktuelle Version verlangt im npm-Feld `engines` Node.js 24 oder neuer; prüfen Sie zuerst `node --version`. Er gehört zu den Referenz-Servern, die weiterhin gepflegt werden, und beantwortet über stdio sowohl Clients der Revision 2026-07-28 als auch ältere Clients mit `initialize`. Goose und Cline starten ihn beide automatisch aus ihrer Konfiguration heraus.',
           '**Pfade allow-listen:** Der Server akzeptiert ein oder mehrere Verzeichnis-Argumente und verweigert Operationen außerhalb davon. Geben Sie immer einen expliziten, schmalen Pfad an — niemals `~` oder `/`.',
           '**Bereitgestellte Tools (README, gelesen am 23. Dezember 2026):** `read_text_file` (`read_file` ist ein veralteter Alias), `read_media_file`, `read_multiple_files`, `write_file`, `append_file`, `edit_file`, `create_directory`, `list_directory`, `list_directory_with_sizes`, `directory_tree`, `search_files`, `move_file`, `copy_file`, `delete_file`, `delete_directory`, `get_file_info` und `list_allowed_directories`. Das Modell sieht sie als `filesystem.read_text_file` und so weiter. Die Löschwerkzeuge verlangen eine Bestätigung durch Sie.',
           '**Read-only-Modus:** Der Server hat die Flags `--read-only` und `--read-only-dir` (Syntax siehe README). Nutzen Sie sie, wenn der Agent nur lesen soll. `directory_tree` liefert einen JSON-Baum, mit dem sich das Modell orientiert, und `search_files` macht eine rekursive Suche.',
@@ -851,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Filesystem-Server auf ein Verzeichnis beschränken.** Niemals `~` oder `/`. Wählen Sie einen `agent-workspace/`-Ordner und legen Sie Kopien der Dateien hinein, die der Agent berühren muss. Wenn der Agent über diesen Server etwas falsch macht, bleibt der Schaden in diesem Ordner; andere Server haben ihre eigene Reichweite.',
           '**Datenbankserver standardmäßig read-only betreiben.** Eine dedizierte `agent_ro`-Rolle mit `SELECT`-only-Grants und einem 30-Sekunden-Statement-Timeout schließt versehentliche Schreibzugriffe über diese Rolle aus (nicht aber das Abfließen dessen, was die Rolle lesen kann).',
-          '**Jeden Schreib- oder Shell-Tool-Aufruf hinter eine explizite Freigabe stellen.** Die MCP-Spezifikation sagt, dass immer ein Mensch die Möglichkeit haben SOLLTE, Tool-Aufrufe abzulehnen. Goose, Cline und Continue.dev unterstützen jeweils Per-Tool-Freigaberegeln. Lese-Tools standardmäßig erlauben; Freigabe verlangen für `write_file`, `edit_file`, `execute_command`, `create_pull_request` und jede Browser-Aktion, die Formulare absendet.',
+          '**Jeden Schreib- oder Shell-Tool-Aufruf hinter eine explizite Freigabe stellen.** Die MCP-Spezifikation sagt, dass immer ein Mensch die Möglichkeit haben SOLLTE, Tool-Aufrufe abzulehnen. Goose und Cline unterstützen jeweils Per-Tool-Freigaberegeln. Lese-Tools standardmäßig erlauben; Freigabe verlangen für `write_file`, `edit_file`, `execute_command`, `create_pull_request` und jede Browser-Aktion, die Formulare absendet.',
           '**Logs prüfen.** Die MCP-Spezifikation sagt, dass Clients die Tool-Nutzung protokollieren SOLLTEN; wie viel Ihr Client tatsächlich aufzeichnet, ist unterschiedlich. Prüfen Sie daher, was er schreibt, bevor Sie sich darauf verlassen. Scannen Sie das Log nach einer langen Session auf Aktionen, die Sie nicht erwartet haben.',
           '**Token-Zugriff für Drittanbieter eng beschränken.** GitHub-PATs auf zwei Test-Repos gescopet. Postgres-Rollen read-only. Browser-Sessions ohne Anmeldedaten. Das Modell wird irgendwann Dinge versuchen, die Sie nicht antizipiert haben; die Grenzen dessen, was es tun kann, sollten nicht davon abhängen, dass das Modell es richtig macht.',
           '**Alles, was der Agent liest, ist nicht vertrauenswürdige Eingabe.** Eine Webseite, ein Issue oder eine Datei kann Anweisungen enthalten, die sich an das Modell richten (Prompt Injection). Sie können nicht begrenzen, was der Agent liest, also begrenzen Sie, was er tun kann: Read-only-Flags, enge Tokens und Freigabe für jeden Schreibzugriff.',
@@ -873,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Schicht', 'Claude Desktop', 'Lokales Ollama + Goose'],
         rows: [
           { 'Schicht': 'Modell', 'Claude Desktop': 'Claude (Anthropic, Cloud) standardmäßig', 'Lokales Ollama + Goose': 'Gemma 4, GLM-4.7, Qwen3 oder Llama 3.3 (lokal)' },
-          { 'Schicht': 'Client', 'Claude Desktop': 'Claude-Desktop-App', 'Lokales Ollama + Goose': 'Goose, Cline, Continue.dev oder LM Studio' },
+          { 'Schicht': 'Client', 'Claude Desktop': 'Claude-Desktop-App', 'Lokales Ollama + Goose': 'Goose, Cline oder LM Studio' },
           { 'Schicht': 'Server', 'Claude Desktop': 'Gleiche MCP-Server', 'Lokales Ollama + Goose': 'Gleiche MCP-Server' },
           { 'Schicht': 'Protokoll', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Lokales Ollama + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Schicht': 'Kosten pro Anfrage', 'Claude Desktop': 'Token-basierte API-Kosten', 'Lokales Ollama + Goose': '0 € API-Gebühren; Hardware und Strom zahlen Sie' },
@@ -906,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Function Calling** ist die LLM-seitige Fähigkeit: Das Modell gibt ein strukturiertes JSON-Objekt aus, das Tool-Namen und Argumente beschreibt. OpenAI Tools, Anthropic Tools und die Tool-Call-API von Ollama nutzen alle dieselbe Idee mit leicht unterschiedlichen Wire-Formaten.',
           '**MCP** sitzt darüber: Es standardisiert, wie Tools beschrieben, entdeckt, aufgerufen und zurückgegeben werden, prozessübergreifend. Ein Function-Calling-Modell allein weiß nichts über Ihr Filesystem; ein MCP-Server stellt Filesystem-Operationen bereit, der Client mappt sie auf die Function-Calling-API des Modells, und das Modell kann sie aufrufen.',
-          '**Der Vorteil ist Interop.** Schreiben Sie den Filesystem-Server einmal; Claude Desktop, Goose, Cline, Continue.dev und LM Studio nutzen ihn alle unverändert. Wechseln Sie das Modell von Claude zu Gemma 4; der Server ändert sich nicht.',
+          '**Der Vorteil ist Interop.** Schreiben Sie den Filesystem-Server einmal; Claude Desktop, Goose, Cline und LM Studio nutzen ihn alle unverändert. Wechseln Sie das Modell von Claude zu Gemma 4; der Server ändert sich nicht.',
           '**Sie können Agenten mit reinem Function Calling bauen.** Sie reimplementieren Filesystem-, Datenbank- und Browser-Handler pro Projekt. Mit MCP sind das Out-of-the-Box-Abhängigkeiten.',
           '**Für One-off-Skripte ist reines Function Calling einfacher.** Für alles, was Sie über Projekte oder Modelle hinweg wiederverwenden möchten, ist MCP meist der aufwandsärmere Weg, weil die Server schon existieren.',
         ],
@@ -921,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**BSI-Grundschutz-Kataloge:** Für Behörden und IT-Sicherheits-zertifizierte Organisationen lässt sich der lokale Stack den Bausteinen SYS.1.1 (Allgemeiner Server), SYS.1.5 (Virtualisierung) und APP.3.1 (Webanwendungen und Webservices) zuordnen; welche Bausteine tatsächlich gelten, legt das Sicherheitskonzept der jeweiligen Organisation fest. Der Browser-Server ist hier der heikelste Baustein — separater User, eigener Network-Namespace, kein Zugriff auf Produktiv-Credentials.',
           '**Mittelstand-Use Cases:** Steuerberatung, Notariat, Arztpraxis, Maschinenbau-Konstruktion, Personalakten — überall dort, wo Mandanten- oder Patientendaten nicht an OpenAI, Anthropic oder Google gehen dürfen. Ein Mac mit Apple-Silicon-Chip und genug Unified Memory oder ein Workstation-PC mit RTX 4090 reicht für ein 27B–32B-Modell, das beim Zusammenfassen von Akten, bei der Vorprüfung von Verträgen und beim Testen von Code-Snippets gegen interne Datenbanken unterstützen kann (Ergebnisse stets prüfen).',
           '**Schweiz und Österreich:** revDSG (Schweiz, in Kraft seit September 2023) und das österreichische DSG verfolgen eine vergleichbare Logik bei Datenübermittlungen. Lokale Inferenz kann die Übermittlung an US-Anbieter für die LLM-Schicht vermeiden; ob revDSG/DSG insgesamt erfüllt sind, hängt von Rechtsgrundlage, TOMs und Ihrer Organisation ab (keine Rechtsberatung).',
-          '**Audit-Trail-Pflichten:** Das Log Ihres MCP-Clients (Goose, Cline, Continue.dev), soweit er eines schreibt, ist Ihr primärer Nachweis, dass der Agent nichts Unerwartetes getan hat; prüfen Sie vorher, was er aufzeichnet. Sichern Sie es revisionssicher auf einem WORM-Speicher oder zumindest in einem Git-Repository, das Sie nicht aus dem Agenten heraus überschreiben können.',
+          '**Audit-Trail-Pflichten:** Das Log Ihres MCP-Clients (Goose, Cline), soweit er eines schreibt, ist Ihr primärer Nachweis, dass der Agent nichts Unerwartetes getan hat; prüfen Sie vorher, was er aufzeichnet. Sichern Sie es revisionssicher auf einem WORM-Speicher oder zumindest in einem Git-Repository, das Sie nicht aus dem Agenten heraus überschreiben können.',
           '**Drittanbieter-Server prüfen.** Behandeln Sie jeden nicht-offiziellen MCP-Server wie jede andere Open-Source-Dependency: Code-Review vor dem Einsatz, keine geheimen Credentials in nicht geprüften Servern, keine Verbindung zu Produktivsystemen ohne Sandbox.',
         ],
         callouts: [
@@ -943,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fehler 6: Annahme, dass der Agent Urteilsvermögen hat.** Hat er nicht. Das Modell hat kein Konzept von „das ist die Produktionsdatenbank" oder „dieser PR wird deployen". Berechtigungen sind Ihre einzige Barriere.',
           '**Fehler 7: Alle Referenz-Server vorab installieren.** Mehr Tools = größerer System-Prompt = langsamere und unzuverlässigere Tool-Auswahl. Beginnen Sie mit `filesystem`. Fügen Sie die anderen erst hinzu, wenn Sie einen Workflow haben, der sie braucht.',
           '**Fehler 8: archivierte Referenz-Server aus alten Tutorials installieren.** Die npm-Pakete `@modelcontextprotocol/server-postgres`, `-puppeteer` und `-github` sind auf npm als veraltet markiert („Archived and unmaintained; no security guarantees“, gelesen am 23. Dezember 2026), und der SQLite-Server ist archiviert. Manche ältere Anleitungen nennen außerdem npm-Pakete (`server-sqlite`, `server-playwright`); eine Abfrage der npm-Registry durch PromptQuorum am 23. Dezember 2026 lieferte für die `@modelcontextprotocol/`-Namen beider einen 404. Nutzen Sie die oben genannten gepflegten Server.',
-          '**Fehler 9: MCP-Konfiguration in Ollama eintragen.** PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Einstellung. Server werden im Client konfiguriert (Goose-`extensions`, MCP-Einstellungen von Cline oder Continue.dev).',
+          '**Fehler 9: MCP-Konfiguration in Ollama eintragen.** PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Einstellung. Server werden im Client konfiguriert (Goose-`extensions`, MCP-Einstellungen von Cline).',
           '**Fehler 10: kein Beweis, dass das Tool lief.** Ein Modell kann aus dem Gedächtnis antworten und richtig aussehen. Legen Sie einen Wert nur in einer Datei ab und fragen Sie danach (Schritt 6), bevor Sie einem Setup vertrauen.',
         ],
       },
@@ -978,7 +979,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Goose-Dokumentation](https://goose-docs.ai/docs/getting-started/installation) — CLI-Installation, Ollama-Provider-Konfiguration, Syntax der Extension-Konfiguration (MCP-Server).',
           '[Ollama Model Library](https://ollama.com/library) — Verfügbare lokale Modelle, Tool-Call-Support-Flags und in diesem Leitfaden referenzierte Quantisierungsstufen.',
           '[Cline GitHub-Repository](https://github.com/cline/cline) — VS-Code-MCP-Client-Implementierung, MCP-Server-Panel.',
-          '[Continue.dev-Dokumentation](https://docs.continue.dev/) — `mcpServers`-Config-Block-Referenz für den Continue.dev-Client.',
         ],
       },
       faq: {
@@ -987,15 +987,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Was ist MCP und warum ist es für lokale KI wichtig?',
-            a: 'Model Context Protocol (MCP) ist ein offenes JSON-RPC-2.0-Protokoll, mit dem ein Client (Goose, Cline, Continue.dev, LM Studio, Claude Desktop) ein Sprachmodell auf einheitliche Weise mit Tool-Servern verbindet. Es ist für lokale KI wichtig, weil es die Schicht standardisiert, die ein Chat-Modell zu einem Agenten macht — schreiben Sie einen Tool-Server einmal, nutzen Sie ihn unter jedem Client und jedem Modell, einschließlich eines lokalen Ollama-Modells. Ohne MCP erfindet jedes Projekt Datei-/Datenbank-/Browser-Tooling gegen seinen eigenen Client neu.',
+            a: 'Model Context Protocol (MCP) ist ein offenes JSON-RPC-2.0-Protokoll, mit dem ein Client (Goose, Cline, LM Studio, Claude Desktop) ein Sprachmodell auf einheitliche Weise mit Tool-Servern verbindet. Es ist für lokale KI wichtig, weil es die Schicht standardisiert, die ein Chat-Modell zu einem Agenten macht — schreiben Sie einen Tool-Server einmal, nutzen Sie ihn unter jedem Client und jedem Modell, einschließlich eines lokalen Ollama-Modells. Ohne MCP erfindet jedes Projekt Datei-/Datenbank-/Browser-Tooling gegen seinen eigenen Client neu.',
           },
           {
             q: 'Funktioniert MCP ohne Claude Desktop?',
-            a: 'Ja. Das Protokoll ist offen und vollständig unabhängig von Claude Desktop. Goose, Cline, Continue.dev und LM Studio liefern alle MCP-Client-Implementierungen, die mit lokalen Ollama-Modellen funktionieren. Die gepflegten Server (Filesystem, Postgres, Playwright, GitHub) laufen unter jedem konformen Client unverändert.',
+            a: 'Ja. Das Protokoll ist offen und vollständig unabhängig von Claude Desktop. Goose, Cline und LM Studio liefern alle MCP-Client-Implementierungen, die mit lokalen Ollama-Modellen funktionieren. Die gepflegten Server (Filesystem, Postgres, Playwright, GitHub) laufen unter jedem konformen Client unverändert.',
           },
           {
             q: 'Welche lokalen Modelle unterstützen MCP am besten?',
-            a: 'PromptQuorum hat keinen eigenen MCP-Benchmark über diese Modelle gefahren. Kandidaten mit dem Tag `tools` in der Ollama-Bibliothek sind Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B oder Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B und Llama 3.3 70B. Drittanbieter-Anleitungen berichten von fehlerhaften Tool-Calls bei sehr kleinen Modellen. Verglichene Ergebnisse finden Sie unter [Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling-2026).',
+            a: 'PromptQuorum hat keinen eigenen MCP-Benchmark über diese Modelle gefahren. Kandidaten mit dem Tag `tools` in der Ollama-Bibliothek sind Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B oder Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B und Llama 3.3 70B. Drittanbieter-Anleitungen berichten von fehlerhaften Tool-Calls bei sehr kleinen Modellen. Verglichene Ergebnisse finden Sie unter [Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling).',
           },
           {
             q: 'Ist MCP sicher — kann der Agent meine Dateien löschen?',
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert MCP unter Windows?',
-            a: 'Ja. Ollama, Goose, Cline, Continue.dev und LM Studio laufen alle unter Windows. MCP-Server laufen als Node.js- oder Python-Subprozesse; Node.js führt Windows x64 als Tier-1-Plattform (Node.js BUILDING.md, gelesen am 23. Dezember 2026), und die Python-Dokumentation hat eine Anleitung zur Nutzung von Python unter Windows. Ein häufiger plattformspezifischer Stolperstein ist Pfad-Handling — verwenden Sie Forward-Slashes in der Config oder escapen Sie Backslashes korrekt. Einzelne Server können sich unter Windows dennoch anders verhalten; testen Sie jeden einzeln.',
+            a: 'Ja. Ollama, Goose, Cline und LM Studio laufen alle unter Windows. MCP-Server laufen als Node.js- oder Python-Subprozesse; Node.js führt Windows x64 als Tier-1-Plattform (Node.js BUILDING.md, gelesen am 23. Dezember 2026), und die Python-Dokumentation hat eine Anleitung zur Nutzung von Python unter Windows. Ein häufiger plattformspezifischer Stolperstein ist Pfad-Handling — verwenden Sie Forward-Slashes in der Config oder escapen Sie Backslashes korrekt. Einzelne Server können sich unter Windows dennoch anders verhalten; testen Sie jeden einzeln.',
           },
           {
             q: 'Wie sandboxe ich MCP-Tool-Calls?',
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert MCP nativ mit Ollama oder brauche ich einen Wrapper?',
-            a: 'Soweit PromptQuorum feststellen konnte, nicht. Die Ollama-Dokumente, die PromptQuorum am 23. Dezember 2026 gelesen hat, enthalten keine MCP-Seite und keine MCP-Einstellung; Ollama liefert eine Chat-API mit Tool Calling, und seine Tool-Calling-Dokumentation beschreibt eine Agent-Schleife, die ein Client ausführt. Sie brauchen einen MCP-Client (Goose, Cline, Continue.dev, LM Studio), der diese API mit MCP-Servern verbindet: Er routet die Tool-Calls des Modells an den richtigen Server und füttert die Ergebnisse zurück in die Konversation. Aus Ihrer Sicht bleibt als Zusatzaufwand die Installation des Clients und das Verbinden mit Ollama.',
+            a: 'Soweit PromptQuorum feststellen konnte, nicht. Die Ollama-Dokumente, die PromptQuorum am 23. Dezember 2026 gelesen hat, enthalten keine MCP-Seite und keine MCP-Einstellung; Ollama liefert eine Chat-API mit Tool Calling, und seine Tool-Calling-Dokumentation beschreibt eine Agent-Schleife, die ein Client ausführt. Sie brauchen einen MCP-Client (Goose, Cline, LM Studio), der diese API mit MCP-Servern verbindet: Er routet die Tool-Calls des Modells an den richtigen Server und füttert die Ergebnisse zurück in die Konversation. Aus Ihrer Sicht bleibt als Zusatzaufwand die Installation des Clients und das Verbinden mit Ollama.',
           },
           {
             q: 'Was ist der Unterschied zwischen MCP und Function Calling?',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie füge ich einen MCP-Server zu Ollama hinzu?',
-            a: 'Sie fügen ihn nicht zu Ollama hinzu; PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Einstellung. Sie fügen den Server in dem Client hinzu, der vor Ollama sitzt. In Goose führen Sie `goose configure` aus, wählen Add Extension, dann Command-line Extension und geben den Server-Befehl ein (zum Beispiel `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); für einen schnellen Test nutzen Sie `goose session --with-extension "<command>"`. Cline und Continue.dev haben eigene MCP-Einstellungen. Stellen Sie sicher, dass Ollama ein Tool-Calling-Modell mit einem Kontextfenster von mindestens 64.000 Tokens ausführt, wie es die Ollama-Dokumente für Agenten und Tools empfehlen.',
+            a: 'Sie fügen ihn nicht zu Ollama hinzu; PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Einstellung. Sie fügen den Server in dem Client hinzu, der vor Ollama sitzt. In Goose führen Sie `goose configure` aus, wählen Add Extension, dann Command-line Extension und geben den Server-Befehl ein (zum Beispiel `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); für einen schnellen Test nutzen Sie `goose session --with-extension "<command>"`. Cline hat eigene MCP-Einstellungen. Stellen Sie sicher, dass Ollama ein Tool-Calling-Modell mit einem Kontextfenster von mindestens 64.000 Tokens ausführt, wie es die Ollama-Dokumente für Agenten und Tools empfehlen.',
           },
           {
             q: 'Wie verbinde ich eine lokale KI per MCP mit meinen Dateien?',
@@ -1043,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich Claude Desktop mit Ollama-Modellen verwenden?',
-            a: 'Auf macOS laut den Ollama-Dokumenten, gelesen am 23. Dezember 2026: Die Ollama-App (Einstellungen, dann Apps) kann Claude Desktop mit Ollama-Modellen verbinden; Windows-Unterstützung wird als demnächst verfügbar genannt. PromptQuorum hat diesen Weg nicht getestet und kann nicht sagen, wie sich MCP-Server darüber verhalten. Standardmäßig spricht Claude Desktop mit den Cloud-Modellen von Anthropic. In beiden Fällen übertragbar ist das MCP-Server-Ökosystem: Dieselben Server funktionieren mit einem Client, der Ollama unterstützt, etwa Goose, Cline, Continue.dev oder LM Studio; das ist das Setup, das dieser Leitfaden beschreibt.',
+            a: 'Auf macOS laut den Ollama-Dokumenten, gelesen am 23. Dezember 2026: Die Ollama-App (Einstellungen, dann Apps) kann Claude Desktop mit Ollama-Modellen verbinden; Windows-Unterstützung wird als demnächst verfügbar genannt. PromptQuorum hat diesen Weg nicht getestet und kann nicht sagen, wie sich MCP-Server darüber verhalten. Standardmäßig spricht Claude Desktop mit den Cloud-Modellen von Anthropic. In beiden Fällen übertragbar ist das MCP-Server-Ökosystem: Dieselben Server funktionieren mit einem Client, der Ollama unterstützt, etwa Goose, Cline oder LM Studio; das ist das Setup, das dieser Leitfaden beschreibt.',
           },
           {
             q: 'Welche offiziellen MCP-Server sind archiviert, und was ersetzt sie?',
@@ -1066,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28: Was sich ändert und was das für lokale KI bedeutet](/de/power-local-llm/mcp-spec-changes-local-ai)',
           '[Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling) — Head-to-Head-Benchmarks für die oben empfohlenen Modelle (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Autonome lokale Agenten funktionieren wirklich](/de/power-local-llm/autonomous-local-agents-actually-work) — ein Realitätscheck, was ein lokaler MCP-Agent über eine langlaufende Aufgabe zuverlässig kann und was nicht.',
-          '[Continue.dev vs. Cline vs. Aider: Bester lokaler Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — angrenzender Agent-Kontext für codeförmige Arbeit; Cline und Continue.dev sind ebenfalls MCP-Clients.',
+          '[Continue.dev vs. Cline vs. Aider: Bester lokaler Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — angrenzender Agent-Kontext für codeförmige Arbeit; Cline ist ebenfalls ein MCP-Client; Continue.dev wird nicht mehr gepflegt.',
           '[Beste lokale LLMs in 2026](/de/local-llms/best-local-llms) — Modell-Autorität für die breitere Open-Weights-Landschaft.',
           '[Zapier durch lokale KI-Agenten ersetzen](/de/power-local-llm/replace-zapier-with-local-ai-agents) — Workflow-Automatisierungs-Framing für denselben MCP-Stack.',
           '[Power Local LLM Hub](/de/power-local-llm) — vollständige Leitfaden-Bibliothek.',
@@ -1138,10 +1138,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Comment connecter Ollama à MCP et faire tourner des agents IA en local ?',
         answer:
-          "Voici la marche à suivre. Lancez Ollama avec un modèle compatible tool calling (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 ou Llama 3.3 70B), installez un client MCP (Goose, Cline, Continue.dev ou LM Studio) et ajoutez les serveurs MCP correspondant à vos besoins : `filesystem` pour les fichiers, un serveur Postgres pour les bases, Playwright MCP pour l'automatisation du navigateur, le serveur officiel de GitHub pour les dépôts. Ollama n'a pas de client MCP intégré (documentation d'Ollama lue le 23 décembre 2026) : ajoutez les serveurs dans le client. Donnez au modèle au moins 64 000 tokens de contexte, limitez le serveur filesystem à un répertoire dédié, gardez le serveur de base en lecture seule et n'auto-approuvez jamais les outils d'écriture ou de shell.",
+          "Voici la marche à suivre. Lancez Ollama avec un modèle compatible tool calling (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 ou Llama 3.3 70B), installez un client MCP (Goose, Cline ou LM Studio) et ajoutez les serveurs MCP correspondant à vos besoins : `filesystem` pour les fichiers, un serveur Postgres pour les bases, Playwright MCP pour l'automatisation du navigateur, le serveur officiel de GitHub pour les dépôts. Ollama n'a pas de client MCP intégré (documentation d'Ollama lue le 23 décembre 2026) : ajoutez les serveurs dans le client. Donnez au modèle au moins 64 000 tokens de contexte, limitez le serveur filesystem à un répertoire dédié, gardez le serveur de base en lecture seule et n'auto-approuvez jamais les outils d'écriture ou de shell.",
         bullets: [
           "MCP est ouvert et fonctionne entièrement en local — pas de Claude Desktop, pas de compte Anthropic, pas d'appel cloud.",
-          'Ollama fournit le modèle ; un client MCP (Goose, Cline, Continue.dev, LM Studio) relie Ollama aux serveurs MCP via JSON-RPC.',
+          'Ollama fournit le modèle ; un client MCP (Goose, Cline, LM Studio) relie Ollama aux serveurs MCP via JSON-RPC.',
           "Quatre types de serveurs couvrent la plupart des workflows : filesystem, une base de données (Postgres), un navigateur (Playwright MCP) et GitHub. Les anciens serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub sont archivés et ne sont plus maintenus.",
           "La fiabilité des appels d'outils dépend du modèle. Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B et Llama 3.3 70B portent tous le tag `tools` dans la bibliothèque Ollama ; PromptQuorum ne les a pas testés avec chaque serveur. Des guides tiers signalent des appels malformés avec de très petits modèles : commencez par un modèle plus grand.",
           "Modèle de sécurité : limitez l'accès filesystem à un répertoire, faites tourner les serveurs de base en lecture seule et exigez une validation explicite pour chaque outil d'écriture ou de shell.",
@@ -1182,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           "**MCP est un protocole JSON-RPC 2.0 pour les outils.** Un modèle (via un client) se connecte à un ou plusieurs serveurs MCP ; chaque serveur expose des Tools (fonctions appelables), des Resources (données lisibles) et des Prompts (templates).",
-          "**Ollama n'a pas de client MCP intégré — un client MCP enveloppe Ollama.** PromptQuorum n'a trouvé ni page ni réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Goose (open source, dépôt `aaif-goose/goose`) est un agent CLI et desktop avec support natif d'Ollama ; Cline, Continue.dev, LM Studio et ollmcp sont aussi des clients MCP. Vous ajoutez les serveurs dans le client, pas dans Ollama.",
+          "**Ollama n'a pas de client MCP intégré — un client MCP enveloppe Ollama.** PromptQuorum n'a trouvé ni page ni réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Goose (open source, dépôt `aaif-goose/goose`) est un agent CLI et desktop avec support natif d'Ollama ; Cline, LM Studio et ollmcp sont aussi des clients MCP. Vous ajoutez les serveurs dans le client, pas dans Ollama.",
           "**Quatre types de serveurs couvrent la plupart des cas d'usage :** `filesystem` (lecture/écriture dans un répertoire isolé, serveur de référence toujours maintenu), un serveur de base de données (Postgres en mode restreint), `@playwright/mcp` (pilotage d'un navigateur) et `github-mcp-server`, le serveur officiel de GitHub (gestion de dépôts et de PRs avec un Personal Access Token). Les serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub ont été archivés et ne reçoivent plus de correctifs.",
           "**La fiabilité des appels d'outils dépend du modèle.** Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B et Llama 3.3 70B portent tous le tag `tools` dans la bibliothèque Ollama. Des guides tiers signalent des appels malformés avec de très petits modèles ; testez d'abord votre modèle sur une tâche simple.",
           "**Le modèle de sécurité considère le LLM comme non fiable.** Limitez le serveur filesystem à un seul répertoire, faites tourner le serveur de base avec un rôle en lecture seule, n'auto-approuvez jamais `execute_command` ni `write_file`, et relisez le journal de votre client après les sessions longues.",
@@ -1196,12 +1196,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Protocole :** JSON-RPC 2.0 sur stdio (sous-processus local) ou Streamable HTTP (distant). L'ancien transport HTTP+SSE est déprécié. Les agents locaux utilisent presque exclusivement stdio. La révision actuelle de la spécification est 2026-07-28 ; elle a supprimé la poignée de main `initialize`, voir [MCP 2026-07-28 : ce qui change pour l’IA locale](/fr/power-local-llm/mcp-spec-changes-local-ai).",
           '**Origine :** créé par Anthropic comme spécification ouverte (modelcontextprotocol.io). Seuls quelques serveurs de référence sont encore maintenus dans `modelcontextprotocol/servers` (filesystem, git, fetch, memory et d\'autres) ; SQLite, PostgreSQL, Puppeteer et GitHub ont été déplacés vers `servers-archived`. Les éditeurs publient désormais leurs propres serveurs.',
-          "**Clients locaux :** Goose (open source, dépôt `aaif-goose/goose`, CLI et application desktop), Cline (extension VS Code), Continue.dev (VS Code/JetBrains), LM Studio (application desktop, hôte MCP depuis la version 0.3.17), ollmcp (client terminal pour Ollama), plus plusieurs CLIs.",
+          "**Clients locaux :** Goose (open source, dépôt `aaif-goose/goose`, CLI et application desktop), Cline (extension VS Code), LM Studio (application desktop, hôte MCP depuis la version 0.3.17), ollmcp (client terminal pour Ollama), plus plusieurs CLIs.",
           "**Modèles Ollama compatibles :** les modèles portant le tag `tools` dans la bibliothèque Ollama, par exemple Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B.",
           "**Ollama et MCP :** la documentation d'Ollama lue par PromptQuorum le 23 décembre 2026 ne contient ni page ni réglage MCP (dernière version d'Ollama lue : v0.40.25, 19 décembre 2026). Elle recommande au moins 64 000 tokens de contexte pour les agents et les outils.",
-          "**Node.js :** le serveur filesystem actuel (2.5.0, 18 décembre 2026) déclare Node 24 ou plus récent dans le champ npm `engines` ; Playwright MCP (0.0.88, 17 décembre 2026) déclare Node 20 ou plus récent.",
+          "**Node.js :** le serveur filesystem actuel (2.6.0, 25 décembre 2026) déclare Node 24 ou plus récent dans le champ npm `engines` ; Playwright MCP (0.0.88, 17 décembre 2026) déclare Node 20 ou plus récent.",
           '**Transports par défaut :** stdio pour les processus locaux ; Streamable HTTP uniquement pour partager un serveur entre plusieurs machines ou agents.',
-          "**La configuration vit dans le client :** Goose lit un bloc `extensions` dans `~/.config/goose/config.yaml` (ou `goose configure`) ; Cline et Continue.dev ont leurs propres réglages MCP. Les champs suivent la même idée partout : nom du serveur, command, args, variables d'environnement.",
+          "**La configuration vit dans le client :** Goose lit un bloc `extensions` dans `~/.config/goose/config.yaml` (ou `goose configure`) ; Cline a ses propres réglages MCP. Les champs suivent la même idée partout : nom du serveur, command, args, variables d'environnement.",
           "**Pas besoin de Claude Desktop.** Le protocole est ouvert et indépendant de Claude Desktop ; les serveurs utilisés ici sont open source (vérifiez chaque licence) et tournent contre n'importe quel client conforme.",
         ],
       },
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Trois processus, un protocole partagé.** Le modèle vit dans Ollama, le client parle MCP, et chaque serveur expose un petit ensemble d'outils. Chaque appel d'outil fait le saut client → serveur, s'exécute en local et retourne du JSON.",
         items: [
           "**Ollama** tourne en service en arrière-plan sur `127.0.0.1:11434` et sert le modèle via une API compatible OpenAI. Il n'a pas de client MCP intégré : il répond aux requêtes de chat et renvoie des appels d'outils quand le modèle les demande.",
-          "**Le client MCP** (Goose, Cline, Continue.dev, LM Studio) est le pont. Il parle à Ollama pour le modèle et aux serveurs MCP pour les outils. Quand le modèle émet un appel d'outil, le client le route vers le bon serveur, récupère le résultat et le réinjecte dans la conversation.",
+          "**Le client MCP** (Goose, Cline, LM Studio) est le pont. Il parle à Ollama pour le modèle et aux serveurs MCP pour les outils. Quand le modèle émet un appel d'outil, le client le route vers le bon serveur, récupère le résultat et le réinjecte dans la conversation.",
           "**Les serveurs MCP** sont des sous-processus indépendants, un par capacité. Ils parlent JSON-RPC 2.0 sur stdio. Chaque serveur déclare une liste de Tools, Resources et Prompts ; le client fusionne tout en une surface d'outils unique présentée au modèle.",
           "**Le transport stdio garde tout en local.** Le serveur est lancé par le client, communique via stdin/stdout et se termine quand le client se termine. Rien ne passe par le réseau sauf si le serveur ouvre lui-même une connexion (le serveur navigateur le fait ; les serveurs filesystem et base de données ne le font pas).",
           "**Le modèle voit une liste d'outils plate.** Du point de vue du modèle, il n'y a pas de serveurs — juste une liste de noms comme `filesystem.read_text_file`, `playwright.browser_navigate`, `github.create_pull_request`. Le client gère le routage.",
@@ -1265,18 +1265,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: "L'architecture est identique à celle de Claude Desktop. Les différences sont le modèle (un modèle Ollama local au lieu de Claude) et le client (Goose/Cline/Continue.dev/LM Studio au lieu de Claude Desktop). Les serveurs MCP sont les mêmes — vous pouvez faire tourner le serveur filesystem sous Claude Desktop aujourd'hui et il fonctionnera demain sans modification sous Goose.",
+            text: "L'architecture est identique à celle de Claude Desktop. Les différences sont le modèle (un modèle Ollama local au lieu de Claude) et le client (Goose/Cline/LM Studio au lieu de Claude Desktop). Les serveurs MCP sont les mêmes — vous pouvez faire tourner le serveur filesystem sous Claude Desktop aujourd'hui et il fonctionnera demain sans modification sous Goose.",
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-fr.svg',
         imageCaption:
-          'Diagramme d\'architecture MCP : Ollama fournit le modèle local, un client MCP (Goose, Cline, Continue.dev ou LM Studio) fait le pont vers des serveurs MCP via stdio en JSON-RPC 2.0, et quatre types de serveurs — système de fichiers, base de données, navigateur et GitHub — exposent les outils réels.',
+          'Diagramme d\'architecture MCP : Ollama fournit le modèle local, un client MCP (Goose, Cline ou LM Studio) fait le pont vers des serveurs MCP via stdio en JSON-RPC 2.0, et quatre types de serveurs — système de fichiers, base de données, navigateur et GitHub — exposent les outils réels.',
       },
       setup: {
         id: 'setup',
         title: 'Comment configurer Ollama avec MCP : Ollama + Goose, étape par étape',
         content:
-          "**Goose est une voie directe vers un agent MCP local fonctionnel.** C'est un agent open source (issu à l'origine de Block, développé désormais sur `aaif-goose/goose`) avec une CLI, une application desktop (la documentation d'Ollama cite Goose Desktop et Goose CLI) et un support natif d'[Ollama](https://ollama.com/), une interface de chat interactive et un seul fichier de configuration pour tous vos serveurs [Model Context Protocol (MCP)](https://modelcontextprotocol.io/). Continue.dev, Cline et LM Studio fonctionnent aussi ; voir la section sur les autres clients plus bas.",
+          "**Goose est une voie directe vers un agent MCP local fonctionnel.** C'est un agent open source (issu à l'origine de Block, développé désormais sur `aaif-goose/goose`) avec une CLI, une application desktop (la documentation d'Ollama cite Goose Desktop et Goose CLI) et un support natif d'[Ollama](https://ollama.com/), une interface de chat interactive et un seul fichier de configuration pour tous vos serveurs [Model Context Protocol (MCP)](https://modelcontextprotocol.io/). Cline et LM Studio fonctionnent aussi ; voir la section sur les autres clients plus bas.",
         items: [
           '**Étape 1 — installer Ollama.** Téléchargez depuis [ollama.com/download](https://ollama.com/) (macOS/Windows/Linux). Vérifiez que le service tourne avec `curl http://127.0.0.1:11434/api/tags`.',
           "**Étape 2 — récupérer un modèle compatible tool calling.** Choisissez un modèle portant le tag `tools` : Gemma 4 31B (`gemma4:31b`), GLM-4.7 Flash (`glm-4.7-flash`), Qwen3.6 27B (`qwen3.6:27b`), Qwen3 32B (`qwen3:32b`), gpt-oss 20B (`gpt-oss:20b`) ou Llama 3.3 70B (`llama3.3:70b`). Les téléchargements des modèles 27B–32B font environ 18 à 20 Go, ce qui laisse peu de place à un long contexte sur un GPU de 24 Go ou un Mac de 32 Go : vérifiez `ollama ps` après le premier lancement.",
@@ -1291,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: "Si vous utilisez déjà Cline ou Continue.dev, sautez Goose et utilisez-les — les deux sont des clients MCP. Chacun a ses propres réglages MCP (consultez sa documentation pour le fichier exact) ; le modèle et les serveurs sont les mêmes, seuls l'application hôte et son format de configuration changent.",
+            text: 'Si vous utilisez déjà Cline, vous pouvez l’utiliser à la place de Goose : c’est un client MCP avec ses propres réglages MCP (consultez sa documentation pour le fichier exact). Le modèle et les serveurs sont les mêmes, seuls l’application hôte et son format de configuration changent.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-fr.svg',
@@ -1308,6 +1308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**ollmcp** ([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama), licence MIT) est un client terminal conçu pour Ollama. Installation avec `uv tool install --upgrade ollmcp` ou `pip install --upgrade ollmcp`. Il gère les serveurs stdio, SSE et Streamable HTTP et demande une confirmation avant chaque appel d'outil (human-in-the-loop, activé par défaut, bascule avec `/hil`). Sa dernière version sur le dépôt était 0.35.1 (30 septembre 2026).",
           "**Agents de code lancés avec `ollama launch`.** La [page d'intégrations d'Ollama](https://docs.ollama.com/integrations) liste des agents qu'Ollama peut configurer pour vous, dont Claude Code, OpenCode, Cline CLI, Codex CLI et Goose. Les serveurs MCP se configurent dans chaque agent, pas dans Ollama.",
           "**MCPHost** (`mark3labs/mcphost`), un client en ligne de commande en Go que d'anciens tutoriels Ollama MCP utilisent, est archivé sur GitHub. Préférez un client maintenu.",
+          '**Continue.dev** n’est plus maintenu : son [dépôt](https://github.com/continuedev/continue) indique qu’il est en lecture seule et que la version 2.0.0 (juin 2026) était la dernière ; ne le choisissez pas pour une nouvelle installation.',
           "**La recherche web d'Ollama comme serveur MCP.** La [documentation de recherche web d'Ollama](https://docs.ollama.com/capabilities/web-search) inclut un serveur MCP d'exemple (`web-search-mcp.py` dans les exemples `ollama-python`) qui fonctionne avec Cline, Codex et Goose. Il appelle `https://ollama.com/api/web_search` avec une `OLLAMA_API_KEY` : chaque recherche quitte donc votre machine ; ce n'est pas un outil local.",
         ],
       },
@@ -1315,9 +1316,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Serveur filesystem : lire et écrire dans un répertoire isolé',
         content:
-          "**Le serveur filesystem est le premier à installer et le plus simple à restreindre proprement.** Sa version actuelle (2.5.0, publiée le 18 décembre 2026) expose `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` et d'autres — tous limités à un ou plusieurs chemins allow-listés.",
+          "**Le serveur filesystem est le premier à installer et le plus simple à restreindre proprement.** Sa version actuelle (2.6.0, publiée le 25 décembre 2026) expose `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` et d'autres — tous limités à un ou plusieurs chemins allow-listés.",
         items: [
-          "**Installation :** le serveur de référence est `@modelcontextprotocol/server-filesystem`, exécuté via `npx -y` (pas besoin d'install globale). La version actuelle déclare Node.js 24 ou plus récent dans le champ npm `engines` : vérifiez d'abord `node --version`. C'est l'un des serveurs de référence encore maintenus ; sur stdio, il répond aussi bien aux clients de la révision 2026-07-28 qu'aux anciens clients qui utilisent `initialize`. Goose, Cline et Continue.dev le lancent depuis leur configuration.",
+          "**Installation :** le serveur de référence est `@modelcontextprotocol/server-filesystem`, exécuté via `npx -y` (pas besoin d'install globale). La version actuelle déclare Node.js 24 ou plus récent dans le champ npm `engines` : vérifiez d'abord `node --version`. C'est l'un des serveurs de référence encore maintenus ; sur stdio, il répond aussi bien aux clients de la révision 2026-07-28 qu'aux anciens clients qui utilisent `initialize`. Goose et Cline le lancent depuis leur configuration.",
           "**Allow-lister les chemins :** le serveur prend un ou plusieurs arguments de répertoire et refuse toute opération en dehors. Donnez toujours un chemin explicite et étroit — jamais `~` ni `/`.",
           "**Outils exposés (README, lu le 23 décembre 2026) :** `read_text_file` (`read_file` est un alias obsolète), `read_media_file`, `read_multiple_files`, `write_file`, `append_file`, `edit_file`, `create_directory`, `list_directory`, `list_directory_with_sizes`, `directory_tree`, `search_files`, `move_file`, `copy_file`, `delete_file`, `delete_directory`, `get_file_info` et `list_allowed_directories`. Le modèle les voit comme `filesystem.read_text_file` et ainsi de suite. Les outils de suppression demandent une confirmation de votre part.",
           "**Mode lecture seule :** le serveur a les options `--read-only` et `--read-only-dir` (syntaxe dans le README). Utilisez-les quand l'agent n'a besoin que de lire. `directory_tree` retourne un arbre JSON qui aide le modèle à s'orienter, et `search_files` fait une recherche récursive.",
@@ -1403,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Limitez le serveur filesystem à un répertoire.** Jamais `~` ni `/`. Choisissez un dossier `agent-workspace/` et mettez-y des copies des fichiers que l'agent doit toucher. Si l'agent dérape via ce serveur, les dégâts restent dans ce dossier ; les autres serveurs ont leur propre portée.",
           '**Faites tourner les serveurs de base de données en lecture seule par défaut.** Un rôle dédié `agent_ro` avec uniquement des grants `SELECT` et un statement timeout de 30 secondes écarte les écritures accidentelles via ce rôle (sans empêcher la fuite de ce que le rôle peut lire).',
-          "**Mettez chaque outil d'écriture ou de shell derrière une approbation explicite.** La spécification MCP dit qu'un humain DEVRAIT toujours pouvoir refuser les appels d'outils. Goose, Cline et Continue.dev supportent tous des règles d'approbation par outil. Auto-approuvez les outils de lecture par défaut ; exigez une approbation pour `write_file`, `edit_file`, `execute_command`, `create_pull_request` et toute action navigateur qui soumet un formulaire.",
+          "**Mettez chaque outil d'écriture ou de shell derrière une approbation explicite.** La spécification MCP dit qu'un humain DEVRAIT toujours pouvoir refuser les appels d'outils. Goose et Cline supportent tous deux des règles d'approbation par outil. Auto-approuvez les outils de lecture par défaut ; exigez une approbation pour `write_file`, `edit_file`, `execute_command`, `create_pull_request` et toute action navigateur qui soumet un formulaire.",
           "**Vérifiez les journaux.** La spécification MCP dit que les clients DEVRAIENT journaliser l'usage des outils, mais ce que votre client enregistre varie : vérifiez ce qu'il écrit avant de vous y fier. Après une session longue, parcourez le log à la recherche d'actions inattendues.",
           "**Restreignez étroitement l'accès aux services tiers.** PATs GitHub limités à deux dépôts de test. Rôles Postgres en lecture seule. Sessions navigateur sans identifiants. Le modèle finira par essayer des choses que vous n'avez pas anticipées ; les limites de ce qu'il peut faire ne doivent pas dépendre de sa bonne volonté.",
           "**Tout ce que l'agent lit est une entrée non fiable.** Une page web, une issue ou un fichier peut contenir des instructions destinées au modèle (injection de prompt). Vous ne pouvez pas limiter ce que l'agent lit : limitez donc ce qu'il peut faire, avec des options lecture seule, des tokens étroits et une approbation pour chaque écriture.",
@@ -1425,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Couche', 'Claude Desktop', 'Ollama local + Goose'],
         rows: [
           { 'Couche': 'Modèle', 'Claude Desktop': 'Claude (Anthropic, cloud) par défaut', 'Ollama local + Goose': 'Gemma 4, GLM-4.7, Qwen3 ou Llama 3.3 (local)' },
-          { 'Couche': 'Client', 'Claude Desktop': 'Application Claude Desktop', 'Ollama local + Goose': 'Goose, Cline, Continue.dev ou LM Studio' },
+          { 'Couche': 'Client', 'Claude Desktop': 'Application Claude Desktop', 'Ollama local + Goose': 'Goose, Cline ou LM Studio' },
           { 'Couche': 'Serveurs', 'Claude Desktop': 'Mêmes serveurs MCP', 'Ollama local + Goose': 'Mêmes serveurs MCP' },
           { 'Couche': 'Protocole', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama local + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Couche': 'Coût par requête', 'Claude Desktop': 'Coût API par token', 'Ollama local + Goose': '0 € d\'API ; matériel et électricité à votre charge' },
@@ -1458,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Le function calling** est la capacité côté LLM : le modèle émet un objet JSON structuré décrivant le nom de l'outil et ses arguments. Les Tools OpenAI, les Tools Anthropic et l'API tool call d'Ollama partagent la même idée avec des formats wire légèrement différents.",
           "**MCP** s'ajoute au-dessus : il standardise la façon dont les outils sont décrits, découverts, invoqués et retournés, à travers les processus. Un modèle function calling seul ne sait rien de votre filesystem ; un serveur MCP rend les opérations filesystem disponibles, le client les mappe à l'API function calling du modèle, et le modèle peut alors les appeler.",
-          "**Le bénéfice est l'interop.** Écrivez le serveur filesystem une fois ; Claude Desktop, Goose, Cline, Continue.dev et LM Studio l'utilisent tous sans modification. Changez de modèle Claude vers Gemma 4 ; le serveur ne change pas.",
+          "**Le bénéfice est l'interop.** Écrivez le serveur filesystem une fois ; Claude Desktop, Goose, Cline et LM Studio l'utilisent tous sans modification. Changez de modèle Claude vers Gemma 4 ; le serveur ne change pas.",
           "**Vous pouvez faire des agents avec du function calling brut.** Vous réimplémenterez les handlers filesystem, base et navigateur par projet. Avec MCP, ce sont des dépendances out-of-the-box.",
           "**Pour des scripts ponctuels, le function calling brut est plus simple.** Pour tout ce que vous voulez réutiliser entre projets ou modèles, MCP est généralement le chemin le moins coûteux, parce que les serveurs existent déjà.",
         ],
@@ -1474,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Cabinets et PME francophones :** expertise comptable, notariat, cabinets médicaux, ingénierie, RH — partout où des données client, patient ou salarié ne peuvent pas partir vers OpenAI, Anthropic ou Google. Un Mac Apple Silicon avec assez de mémoire unifiée ou un PC workstation avec RTX 4090 fait tourner un modèle 27B–32B qui peut aider à résumer des dossiers, à pré-vérifier des contrats et à tester du code contre des bases internes (vérifiez toujours les résultats).",
           "**Belgique et Suisse :** la loi belge de mise en œuvre du RGPD et la nLPD suisse (en vigueur depuis septembre 2023) suivent une logique comparable en matière de transferts. L'inférence locale peut éviter un transfert vers des fournisseurs américains pour la couche LLM ; le respect de la nLPD ou du RGPD dépend de la base légale et des mesures de l'organisation (ceci ne constitue pas un conseil juridique).",
           "**Québec (Loi 25) :** la Loi modernisant les dispositions législatives en matière de protection des renseignements personnels impose une évaluation de facteurs relatifs à la vie privée pour tout transfert hors province. Une pile MCP locale peut éviter ce transfert pour la couche LLM, si aucun serveur d'outils n'envoie de renseignements personnels hors du Québec.",
-          "**Audit et journalisation :** le journal de votre client MCP (Goose, Cline, Continue.dev), s'il en écrit un, est votre preuve principale que l'agent n'a fait que ce qui était attendu ; vérifiez d'abord ce qu'il enregistre. Conservez-le sur un stockage WORM ou au minimum dans un dépôt Git que l'agent ne peut pas écraser depuis ses propres outils.",
+          "**Audit et journalisation :** le journal de votre client MCP (Goose, Cline), s'il en écrit un, est votre preuve principale que l'agent n'a fait que ce qui était attendu ; vérifiez d'abord ce qu'il enregistre. Conservez-le sur un stockage WORM ou au minimum dans un dépôt Git que l'agent ne peut pas écraser depuis ses propres outils.",
         ],
         callouts: [
           {
@@ -1495,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Erreur 6 : supposer que l'agent a du jugement.** Il n'en a pas. Le modèle n'a aucun concept de « c'est la base de production » ou « ce PR va déployer ». Les permissions sont votre seule barrière.",
           "**Erreur 7 : installer tous les serveurs de référence dès le départ.** Plus d'outils = plus gros system prompt = sélection d'outil plus lente et moins fiable. Commencez par `filesystem`. Ajoutez les autres seulement quand vous avez un workflow qui les justifie.",
           "**Erreur 8 : installer des serveurs de référence archivés issus de vieux tutoriels.** Les paquets npm `@modelcontextprotocol/server-postgres`, `-puppeteer` et `-github` sont marqués comme obsolètes sur npm (« Archived and unmaintained; no security guarantees », lu le 23 décembre 2026) et le serveur SQLite est archivé. Certains anciens guides citent aussi des paquets npm (`server-sqlite`, `server-playwright`) ; une requête de PromptQuorum au registre npm le 23 décembre 2026 a renvoyé une erreur 404 pour les noms `@modelcontextprotocol/` des deux. Utilisez les serveurs maintenus cités plus haut.",
-          "**Erreur 9 : mettre la configuration MCP dans Ollama.** PromptQuorum n'a trouvé aucun réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Les serveurs se configurent dans le client (`extensions` de Goose, réglages MCP de Cline ou de Continue.dev).",
+          "**Erreur 9 : mettre la configuration MCP dans Ollama.** PromptQuorum n'a trouvé aucun réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Les serveurs se configurent dans le client (`extensions` de Goose, réglages MCP de Cline).",
           "**Erreur 10 : aucune preuve que l'outil a tourné.** Un modèle peut répondre de mémoire et avoir l'air juste. Mettez une valeur uniquement dans un fichier et demandez-la (étape 6) avant de faire confiance à une installation.",
         ],
       },
@@ -1530,7 +1531,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Documentation de Goose](https://goose-docs.ai/docs/getting-started/installation) — Installation CLI, configuration du provider Ollama, syntaxe de configuration des extensions (serveurs MCP).",
           "[Bibliothèque de modèles Ollama](https://ollama.com/library) — Modèles locaux disponibles, indicateurs de support tool calling et niveaux de quantification référencés dans ce guide.",
           '[Dépôt GitHub Cline](https://github.com/cline/cline) — Implémentation du client MCP pour VS Code, panneau MCP servers.',
-          '[Documentation Continue.dev](https://docs.continue.dev/) — Référence du bloc de configuration `mcpServers` pour le client Continue.dev.',
         ],
       },
       faq: {
@@ -1539,15 +1539,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qu\'est-ce que MCP et pourquoi est-ce important pour l\'IA locale ?',
-            a: "Model Context Protocol (MCP) est un protocole ouvert JSON-RPC 2.0 qui permet à un client (Goose, Cline, Continue.dev, LM Studio, Claude Desktop) de connecter un modèle de langage à des serveurs d'outils de manière uniforme. C'est important pour l'IA locale parce que cela standardise la couche qui transforme un modèle de chat en agent — écrivez un serveur d'outils une fois, utilisez-le sous n'importe quel client et n'importe quel modèle, y compris un modèle Ollama local. Sans MCP, chaque projet réinvente le tooling fichier/base/navigateur contre son propre client.",
+            a: "Model Context Protocol (MCP) est un protocole ouvert JSON-RPC 2.0 qui permet à un client (Goose, Cline, LM Studio, Claude Desktop) de connecter un modèle de langage à des serveurs d'outils de manière uniforme. C'est important pour l'IA locale parce que cela standardise la couche qui transforme un modèle de chat en agent — écrivez un serveur d'outils une fois, utilisez-le sous n'importe quel client et n'importe quel modèle, y compris un modèle Ollama local. Sans MCP, chaque projet réinvente le tooling fichier/base/navigateur contre son propre client.",
           },
           {
             q: 'MCP fonctionne-t-il sans Claude Desktop ?',
-            a: "Oui. Le protocole est ouvert et entièrement indépendant de Claude Desktop. Goose, Cline, Continue.dev et LM Studio livrent tous des implémentations client MCP qui fonctionnent avec des modèles Ollama locaux. Les serveurs maintenus (filesystem, Postgres, Playwright, GitHub) tournent sans modification sous n'importe quel client conforme.",
+            a: "Oui. Le protocole est ouvert et entièrement indépendant de Claude Desktop. Goose, Cline et LM Studio livrent tous des implémentations client MCP qui fonctionnent avec des modèles Ollama locaux. Les serveurs maintenus (filesystem, Postgres, Playwright, GitHub) tournent sans modification sous n'importe quel client conforme.",
           },
           {
             q: 'Quels modèles locaux supportent MCP le mieux ?',
-            a: "PromptQuorum n'a pas mené de benchmark MCP propre sur ces modèles. Les candidats portant le tag `tools` dans la bibliothèque Ollama sont Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B ou Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B et Llama 3.3 70B. Des guides tiers signalent des appels malformés avec de très petits modèles. Pour des résultats comparés, voir [Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling-2026).",
+            a: "PromptQuorum n'a pas mené de benchmark MCP propre sur ces modèles. Les candidats portant le tag `tools` dans la bibliothèque Ollama sont Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B ou Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B et Llama 3.3 70B. Des guides tiers signalent des appels malformés avec de très petits modèles. Pour des résultats comparés, voir [Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling).",
           },
           {
             q: 'MCP est-il sûr — l\'agent peut-il supprimer mes fichiers ?',
@@ -1559,7 +1559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP fonctionne-t-il sous Windows ?',
-            a: "Oui. Ollama, Goose, Cline, Continue.dev et LM Studio tournent tous sous Windows. Les serveurs MCP tournent comme sous-processus Node.js ou Python ; Node.js classe Windows x64 en plateforme de niveau 1 (Node.js BUILDING.md, lu le 23 décembre 2026) et la documentation Python comporte un guide d'utilisation sous Windows. Un piège courant est la gestion des chemins — utilisez des forward slashes en config ou échappez correctement les backslashes. Certains serveurs peuvent quand même se comporter différemment sous Windows : testez chacun.",
+            a: "Oui. Ollama, Goose, Cline et LM Studio tournent tous sous Windows. Les serveurs MCP tournent comme sous-processus Node.js ou Python ; Node.js classe Windows x64 en plateforme de niveau 1 (Node.js BUILDING.md, lu le 23 décembre 2026) et la documentation Python comporte un guide d'utilisation sous Windows. Un piège courant est la gestion des chemins — utilisez des forward slashes en config ou échappez correctement les backslashes. Certains serveurs peuvent quand même se comporter différemment sous Windows : testez chacun.",
           },
           {
             q: 'Comment sandboxer les appels d\'outils MCP ?',
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP fonctionne-t-il nativement avec Ollama ou ai-je besoin d\'un wrapper ?',
-            a: "Pas à notre connaissance. La documentation d'Ollama lue par PromptQuorum le 23 décembre 2026 ne contient ni page ni réglage MCP ; Ollama sert une API de chat avec tool calling, et sa documentation décrit une boucle d'agent que fait tourner un client. Vous avez besoin d'un client MCP (Goose, Cline, Continue.dev, LM Studio) pour relier cette API aux serveurs MCP : il route les appels d'outils du modèle vers le bon serveur et réinjecte les résultats dans la conversation. De votre côté, le seul surcoût est d'installer le client et de le pointer vers Ollama.",
+            a: "Pas à notre connaissance. La documentation d'Ollama lue par PromptQuorum le 23 décembre 2026 ne contient ni page ni réglage MCP ; Ollama sert une API de chat avec tool calling, et sa documentation décrit une boucle d'agent que fait tourner un client. Vous avez besoin d'un client MCP (Goose, Cline, LM Studio) pour relier cette API aux serveurs MCP : il route les appels d'outils du modèle vers le bon serveur et réinjecte les résultats dans la conversation. De votre côté, le seul surcoût est d'installer le client et de le pointer vers Ollama.",
           },
           {
             q: 'Quelle est la différence entre MCP et function calling ?',
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment ajouter un serveur MCP à Ollama ?',
-            a: "Vous ne l'ajoutez pas à Ollama : PromptQuorum n'a trouvé aucun réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Vous ajoutez le serveur dans le client placé devant Ollama. Dans Goose, lancez `goose configure`, choisissez Add Extension, puis Command-line Extension, et saisissez la commande du serveur (par exemple `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`) ; pour un test rapide, utilisez `goose session --with-extension \"<command>\"`. Cline et Continue.dev ont leurs propres réglages MCP. Assurez-vous qu'Ollama exécute un modèle compatible tool calling avec une fenêtre de contexte d'au moins 64 000 tokens, ce que recommande la documentation d'Ollama pour les agents et les outils.",
+            a: "Vous ne l'ajoutez pas à Ollama : PromptQuorum n'a trouvé aucun réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Vous ajoutez le serveur dans le client placé devant Ollama. Dans Goose, lancez `goose configure`, choisissez Add Extension, puis Command-line Extension, et saisissez la commande du serveur (par exemple `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`) ; pour un test rapide, utilisez `goose session --with-extension \"<command>\"`. Cline a ses propres réglages MCP. Assurez-vous qu'Ollama exécute un modèle compatible tool calling avec une fenêtre de contexte d'au moins 64 000 tokens, ce que recommande la documentation d'Ollama pour les agents et les outils.",
           },
           {
             q: 'Comment connecter une IA locale à mes fichiers avec MCP ?',
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Peut-on utiliser Claude Desktop avec des modèles Ollama ?',
-            a: "Sur macOS, selon la documentation d'Ollama lue le 23 décembre 2026 : l'application Ollama (Réglages, puis Apps) peut connecter Claude Desktop à des modèles Ollama ; la prise en charge de Windows est annoncée comme à venir. PromptQuorum n'a pas testé cette voie et ne peut pas dire comment les serveurs MCP s'y comportent. Par défaut, Claude Desktop s'adresse aux modèles cloud d'Anthropic. Dans les deux cas, l'écosystème de serveurs MCP se transpose : les mêmes serveurs fonctionnent avec un client qui supporte Ollama, comme Goose, Cline, Continue.dev ou LM Studio, ce qui est le montage décrit dans ce guide.",
+            a: "Sur macOS, selon la documentation d'Ollama lue le 23 décembre 2026 : l'application Ollama (Réglages, puis Apps) peut connecter Claude Desktop à des modèles Ollama ; la prise en charge de Windows est annoncée comme à venir. PromptQuorum n'a pas testé cette voie et ne peut pas dire comment les serveurs MCP s'y comportent. Par défaut, Claude Desktop s'adresse aux modèles cloud d'Anthropic. Dans les deux cas, l'écosystème de serveurs MCP se transpose : les mêmes serveurs fonctionnent avec un client qui supporte Ollama, comme Goose, Cline ou LM Studio, ce qui est le montage décrit dans ce guide.",
           },
           {
             q: 'Quels serveurs MCP officiels sont archivés, et par quoi les remplacer ?',
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28 : ce qui change pour l’IA locale](/fr/power-local-llm/mcp-spec-changes-local-ai)',
           "[Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling) — benchmarks tête-à-tête pour les modèles recommandés ci-dessus (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).",
           "[Les agents locaux autonomes fonctionnent vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) — un retour terrain sur ce qu'un agent MCP local peut et ne peut pas faire de manière fiable sur une tâche longue.",
-          "[Continue.dev vs Cline vs Aider : meilleur agent de code local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexte agent adjacent pour le travail orienté code ; Cline et Continue.dev sont aussi des clients MCP.",
+          "[Continue.dev vs Cline vs Aider : meilleur agent de code local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexte agent adjacent pour le travail orienté code ; Cline est aussi un client MCP ; Continue.dev n’est plus maintenu.",
           '[Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms) — autorité modèle pour le paysage open-weights plus large.',
           '[Remplacer Zapier par des agents IA locaux](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — cadrage automatisation de workflows pour la même pile MCP.',
           '[Hub Power Local LLM](/fr/power-local-llm) — bibliothèque complète des guides.',
@@ -1680,10 +1680,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'MCP と Ollama でローカル AI エージェントは動かせますか？',
         answer:
-          'はい。tool calling 対応モデル（Gemma 4、GLM-4.7、Qwen3.6、Qwen3 または Llama 3.3 70B）で Ollama を起動し、MCP 対応クライアントを入れます（Goose は直接的な CLI の選択肢で、Cline、Continue.dev、LM Studio も MCP クライアントです）。そのうえで必要な機能に応じて MCPサーバーを追加します — ファイル用に `filesystem`、データベース用に Postgres サーバー、ブラウザ自動化用に Playwright MCP、リポジトリ管理用に GitHub 公式サーバー。Ollama には MCP クライアントが組み込まれていません（PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP のページも設定項目も見当たりませんでした）。そのためサーバーはクライアント側で追加します。モデルには 64,000 トークン以上のコンテキストを与え、filesystem サーバーは単一ディレクトリに限定し、データベースサーバーは read-only にし、書き込みやシェルツールは決して自動承認しないでください。',
+          'はい。tool calling 対応モデル（Gemma 4、GLM-4.7、Qwen3.6、Qwen3 または Llama 3.3 70B）で Ollama を起動し、MCP 対応クライアントを入れます（Goose は直接的な CLI の選択肢で、Cline、LM Studio も MCP クライアントです）。そのうえで必要な機能に応じて MCPサーバーを追加します — ファイル用に `filesystem`、データベース用に Postgres サーバー、ブラウザ自動化用に Playwright MCP、リポジトリ管理用に GitHub 公式サーバー。Ollama には MCP クライアントが組み込まれていません（PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP のページも設定項目も見当たりませんでした）。そのためサーバーはクライアント側で追加します。モデルには 64,000 トークン以上のコンテキストを与え、filesystem サーバーは単一ディレクトリに限定し、データベースサーバーは read-only にし、書き込みやシェルツールは決して自動承認しないでください。',
         bullets: [
           'MCP はオープンで完全にローカル動作 — Claude Desktop も Anthropic アカウントもクラウド呼び出しも不要です。',
-          'Ollama がモデルを提供し、MCP クライアント（Goose、Cline、Continue.dev、LM Studio）が JSON-RPC 経由で Ollama と MCPサーバーを橋渡しします。',
+          'Ollama がモデルを提供し、MCP クライアント（Goose、Cline、LM Studio）が JSON-RPC 経由で Ollama と MCPサーバーを橋渡しします。',
           '4 種類のサーバーで実用ワークフローのほぼすべてに対応：filesystem、データベース（Postgres）、ブラウザ（Playwright MCP）、GitHub。SQLite、PostgreSQL、Puppeteer、GitHub の旧リファレンスサーバーはアーカイブ済みで、メンテナンスされていません。',
           'tool call の信頼性はモデル特性です。Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B は、いずれも Ollama ライブラリで `tools` タグが付いています。PromptQuorum はすべてのサーバーで試したわけではありません。サードパーティーのガイドでは、ごく小さいモデルで形式不正な呼び出しが報告されているため、より大きいモデルから始めてください。',
           'セキュリティモデル：filesystem は 1 ディレクトリ、データベースサーバーは read-only、書き込みやシェルツールは明示的承認の後ろに。',
@@ -1723,8 +1723,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MCP はツール用の JSON-RPC 2.0 プロトコルです。** モデルは（クライアント経由で）1 つ以上の MCPサーバーに接続します。各サーバーは Tools（呼び出せる関数）、Resources（読み取り可能なデータ）、Prompts（テンプレート）を公開します。クライアントが Claude Desktop、Goose、Cline、Continue.dev、LM Studio のいずれであっても wire format は同一です。',
-          '**Ollama には MCP クライアントが組み込まれていません — MCP クライアントが Ollama をラップします。** PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには、MCP のページも設定項目も見当たりませんでした。Goose（オープンソース、リポジトリは `aaif-goose/goose`）はネイティブ Ollama 対応の CLI／デスクトップエージェントで、Cline、Continue.dev、LM Studio、ollmcp も MCP クライアントです。サーバーは Ollama ではなくクライアント側で追加します。',
+          '**MCP はツール用の JSON-RPC 2.0 プロトコルです。** モデルは（クライアント経由で）1 つ以上の MCPサーバーに接続します。各サーバーは Tools（呼び出せる関数）、Resources（読み取り可能なデータ）、Prompts（テンプレート）を公開します。クライアントが Claude Desktop、Goose、Cline、LM Studio のいずれであっても wire format は同一です。',
+          '**Ollama には MCP クライアントが組み込まれていません — MCP クライアントが Ollama をラップします。** PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには、MCP のページも設定項目も見当たりませんでした。Goose（オープンソース、リポジトリは `aaif-goose/goose`）はネイティブ Ollama 対応の CLI／デスクトップエージェントで、Cline、LM Studio、ollmcp も MCP クライアントです。サーバーは Ollama ではなくクライアント側で追加します。',
           '**4 種類のサーバーが大半のユースケースを網羅：** `filesystem`（サンドボックス化されたディレクトリの読み書き、今もメンテナンスされているリファレンスサーバー）、データベースサーバー（制限モードの Postgres）、`@playwright/mcp`（ブラウザ操作）、GitHub 公式の `github-mcp-server`（personal access token を使った repo と PR の管理）。SQLite、PostgreSQL、Puppeteer、GitHub のリファレンスサーバーはアーカイブ済みで、修正は提供されません。',
           '**tool call の信頼性はモデルに左右されます。** Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B は、いずれも Ollama ライブラリで `tools` タグが付いています。サードパーティーのガイドでは、ごく小さいモデルで形式不正な tool call が報告されています。まず簡単なタスクで自分のモデルを試してください。',
           '**セキュリティモデルはモデルを信頼しない前提です。** filesystem サーバーは単一ディレクトリに限定、データベースサーバーは read-only ロールで運用、`execute_command` や `write_file` は決して自動承認しない、長時間セッション後はクライアントのログを確認する。',
@@ -1738,12 +1738,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**プロトコル：** JSON-RPC 2.0 を stdio（ローカルサブプロセス）または Streamable HTTP（リモート）で通信。従来の HTTP+SSE transport は非推奨です。ローカルエージェントはほぼ stdio のみ使用します。現行の仕様リビジョンは 2026-07-28 で、`initialize` ハンドシェイクが廃止されました。詳しくは [MCP 2026-07-28：変更点とローカルAIユーザーへの影響](/ja/power-local-llm/mcp-spec-changes-local-ai) を参照してください。',
           '**起源：** Anthropic がオープン仕様として作成（modelcontextprotocol.io）。`modelcontextprotocol/servers` で今もメンテナンスされているリファレンスサーバーはごく一部（filesystem、git、fetch、memory など）で、SQLite、PostgreSQL、Puppeteer、GitHub は `servers-archived` に移されました。現在は各ベンダーが自社のサーバーを提供しています。',
-          '**ローカルクライアント：** Goose（オープンソース、リポジトリは `aaif-goose/goose`、CLI とデスクトップアプリ）、Cline（VS Code 拡張）、Continue.dev（VS Code/JetBrains）、LM Studio（デスクトップアプリ、バージョン 0.3.17 以降は MCP ホスト）、ollmcp（Ollama 向けターミナルクライアント）、加えて複数の CLI ツール。',
+          '**ローカルクライアント：** Goose（オープンソース、リポジトリは `aaif-goose/goose`、CLI とデスクトップアプリ）、Cline（VS Code 拡張）、LM Studio（デスクトップアプリ、バージョン 0.3.17 以降は MCP ホスト）、ollmcp（Ollama 向けターミナルクライアント）、加えて複数の CLI ツール。',
           '**互換 Ollama モデル：** Ollama ライブラリで `tools` タグが付いたモデル。例：Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Qwen3-Coder 30B、gpt-oss 20B、Llama 3.3 70B。',
           '**Ollama と MCP：** PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには、MCP のページも設定項目も見当たりません（読み取った最新の Ollama は 2026年12月19日の v0.40.25）。Ollama のドキュメントは、エージェントやツール用に 64,000 トークン以上のコンテキストを推奨しています。',
-          '**Node.js：** 現行の filesystem サーバー（2.5.0、2026年12月18日）は npm の `engines` に Node 24 以上を宣言しています。Playwright MCP（0.0.88、2026年12月17日）は Node 20 以上です。',
+          '**Node.js：** 現行の filesystem サーバー（2.6.0、2026年12月25日）は npm の `engines` に Node 24 以上を宣言しています。Playwright MCP（0.0.88、2026年12月17日）は Node 20 以上です。',
           '**サーバー transport の既定：** ローカルプロセスは stdio；複数マシンや複数エージェント間でサーバーを共有する場合のみ Streamable HTTP。',
-          '**設定はクライアント側にあります：** Goose は `~/.config/goose/config.yaml` の `extensions` ブロック（または `goose configure`）を読み、Cline と Continue.dev はそれぞれ独自の MCP 設定を持ちます。考え方はどれも同じ：サーバー名、command、args、env vars。',
+          '**設定はクライアント側にあります：** Goose は `~/.config/goose/config.yaml` の `extensions` ブロック（または `goose configure`）を読み、Cline は独自の MCP 設定を持ちます。考え方はどれも同じ：サーバー名、command、args、env vars。',
           '**Claude Desktop 不要。** プロトコルはオープンで Claude Desktop から独立しており、ここで使うサーバーはオープンソース（ライセンスは各自確認してください）で、準拠する任意のクライアントで動作します。',
         ],
       },
@@ -1799,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**3 つのプロセス、共有プロトコル 1 つ。** モデルは Ollama 内、クライアントが MCP を話し、各サーバーが小さなツールセットを公開します。tool call はクライアント → サーバーに飛び、ローカル実行され、JSON が返ります。',
         items: [
           '**Ollama** はバックグラウンドサービスとして `127.0.0.1:11434` で動作し、OpenAI 互換 API でモデルを提供します。MCP クライアントは組み込まれておらず、chat リクエストに応答し、モデルが要求すれば tool call を返すだけです。',
-          '**MCP クライアント**（Goose、Cline、Continue.dev、LM Studio）が橋渡し役です。モデルについては Ollama と、ツールについては MCPサーバーと話します。モデルが tool call を出すと、クライアントが正しいサーバーへルーティングし、結果を取得し、会話に戻します。',
+          '**MCP クライアント**（Goose、Cline、LM Studio）が橋渡し役です。モデルについては Ollama と、ツールについては MCPサーバーと話します。モデルが tool call を出すと、クライアントが正しいサーバーへルーティングし、結果を取得し、会話に戻します。',
           '**MCPサーバー** は機能ごとに独立したサブプロセスです。stdio で JSON-RPC 2.0 を話します。各サーバーが Tools、Resources、Prompts を公開し、クライアントがそれらを統合してモデルに見せます。',
           '**stdio transport ですべてがローカルに留まります。** サーバーはクライアントによって起動され、stdin/stdout で通信し、クライアント終了時に終了します。サーバー自身が接続を開かない限り（ブラウザサーバーは開きます、filesystem とデータベースサーバーは開きません）、ネットワーク経由になりません。',
           '**モデルはフラットなツールリストを見ます。** モデル視点ではサーバーは存在せず、`filesystem.read_text_file`、`playwright.browser_navigate`、`github.create_pull_request` のようなツール名のリストがあるだけです。クライアントがルーティングを処理します。',
@@ -1807,18 +1807,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'アーキテクチャは Claude Desktop と同一です。違いはモデル（Claude の代わりにローカル Ollama モデル）とクライアント（Claude Desktop の代わりに Goose/Cline/Continue.dev/LM Studio）です。MCPサーバーは同じサーバー — 今日 Claude Desktop で動かしている filesystem サーバーは、明日 Goose 配下で変更なく動作します。',
+            text: 'アーキテクチャは Claude Desktop と同一です。違いはモデル（Claude の代わりにローカル Ollama モデル）とクライアント（Claude Desktop の代わりに Goose/Cline/LM Studio）です。MCPサーバーは同じサーバー — 今日 Claude Desktop で動かしている filesystem サーバーは、明日 Goose 配下で変更なく動作します。',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-ja.svg',
         imageCaption:
-          'MCPアーキテクチャ図：Ollamaがローカルモデルを提供し、MCPクライアント（Goose、Cline、Continue.dev、LM Studio）がstdio経由のJSON-RPC 2.0でMCPサーバーに接続し、ファイルシステム・データベース・ブラウザ・GitHubの4種類のサーバーが実際のツールを公開する。',
+          'MCPアーキテクチャ図：Ollamaがローカルモデルを提供し、MCPクライアント（Goose、Cline、LM Studio）がstdio経由のJSON-RPC 2.0でMCPサーバーに接続し、ファイルシステム・データベース・ブラウザ・GitHubの4種類のサーバーが実際のツールを公開する。',
       },
       setup: {
         id: 'setup',
         title: 'MCP 設定：Ollama + Goose を順番に',
         content:
-          '**Goose は動作するローカル MCP エージェントへの直接的なルートの 1 つです。** オープンソースのエージェント（元は Block 発、現在は `aaif-goose/goose` で開発）で、CLI、デスクトップアプリ（Ollama のドキュメントには Goose Desktop と Goose CLI が載っています）、ネイティブな [Ollama](https://ollama.com/) 対応、対話型チャットインターフェース、すべての [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) サーバー設定を 1 ファイルに集約する仕組みを備えています。Continue.dev、Cline、LM Studio でも動作します。後述の「ほかの MCP クライアント」も参照してください。',
+          '**Goose は動作するローカル MCP エージェントへの直接的なルートの 1 つです。** オープンソースのエージェント（元は Block 発、現在は `aaif-goose/goose` で開発）で、CLI、デスクトップアプリ（Ollama のドキュメントには Goose Desktop と Goose CLI が載っています）、ネイティブな [Ollama](https://ollama.com/) 対応、対話型チャットインターフェース、すべての [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) サーバー設定を 1 ファイルに集約する仕組みを備えています。Cline、LM Studio でも動作します。後述の「ほかの MCP クライアント」も参照してください。',
         items: [
           '**Step 1 — Ollama をインストール。** [ollama.com/download](https://ollama.com/)（macOS/Windows/Linux）からダウンロード。`curl http://127.0.0.1:11434/api/tags` でサービスが動作していることを確認してください。',
           '**Step 2 — tool calling モデルを pull。** `tools` タグのあるモデルを選びます：Gemma 4 31B（`gemma4:31b`）、GLM-4.7 Flash（`glm-4.7-flash`）、Qwen3.6 27B（`qwen3.6:27b`）、Qwen3 32B（`qwen3:32b`）、gpt-oss 20B（`gpt-oss:20b`）、Llama 3.3 70B（`llama3.3:70b`）。27B–32B のダウンロードサイズは約 18–20 GB で、24 GB GPU や 32 GB の Mac では長いコンテキストに回せる余裕が小さくなります。初回の後に `ollama ps` で確認してください。',
@@ -1833,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'すでに Cline や Continue.dev を使っているなら Goose をスキップしてそちらを使ってください — どちらも MCP クライアントです。それぞれ独自の MCP 設定を持つので（正確なファイルは各ドキュメントで確認してください）、モデルとサーバーは同じで、変わるのはホストアプリとその設定形式だけです。',
+            text: 'すでに Cline を使っているなら、Goose の代わりに使えます。Cline は独自の MCP 設定を持つ MCP クライアントです（正確なファイルはドキュメントで確認してください）。モデルとサーバーは同じで、変わるのはホストアプリとその設定形式だけです。',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-ja.svg',
@@ -1850,6 +1850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp**（[jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama)、MIT ライセンス）は Ollama 向けのターミナルクライアントです。`uv tool install --upgrade ollmcp` または `pip install --upgrade ollmcp` でインストールします。stdio、SSE、Streamable HTTP のサーバーに対応し、各 tool call の前に確認を求めます（human-in-the-loop、既定で有効、`/hil` で切り替え）。リポジトリ上の最新リリースは 0.35.1（2026年9月30日）でした。',
           '**`ollama launch` で起動するコーディングエージェント。** [Ollama の連携ページ](https://docs.ollama.com/integrations) には、Ollama が設定を肩代わりできるエージェントとして Claude Code、OpenCode、Cline CLI、Codex CLI、Goose などが載っています。MCPサーバーは Ollama ではなく各エージェント側で設定します。',
           '**MCPHost**（`mark3labs/mcphost`）は、古い Ollama の MCP 解説でよく使われる Go 製 CLI クライアントですが、GitHub 上でアーカイブされています。メンテナンスされているクライアントを選んでください。',
+          '**Continue.dev** はメンテナンスが終了しています。[リポジトリ](https://github.com/continuedev/continue)には読み取り専用であること、バージョン 2.0.0（2026年6月）が最終リリースであることが記載されています。新規構築には選ばないでください。',
           '**Ollama の Web 検索を MCPサーバーとして使う。** [Ollama の Web 検索ドキュメント](https://docs.ollama.com/capabilities/web-search) には、Cline、Codex、Goose で使えるサンプル MCPサーバー（`ollama-python` の examples にある `web-search-mcp.py`）があります。`OLLAMA_API_KEY` を付けて `https://ollama.com/api/web_search` を呼ぶため、検索のたびにデータがマシンの外へ出ます。ローカルのツールではありません。',
         ],
       },
@@ -1857,9 +1858,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Filesystem サーバー：サンドボックス化されたディレクトリの読み書き',
         content:
-          '**filesystem サーバーは最初に入れるべきサーバーで、安全に範囲を絞るのも最も簡単です。** 現行バージョン（2.5.0、2026年12月18日公開）は `read_text_file`、`write_file`、`edit_file`、`list_directory`、`search_files`、`move_file`、`create_directory` などを公開し、すべて allow-list された 1 つ以上のパスに制限されます。',
+          '**filesystem サーバーは最初に入れるべきサーバーで、安全に範囲を絞るのも最も簡単です。** 現行バージョン（2.6.0、2026年12月25日公開）は `read_text_file`、`write_file`、`edit_file`、`list_directory`、`search_files`、`move_file`、`create_directory` などを公開し、すべて allow-list された 1 つ以上のパスに制限されます。',
         items: [
-          '**インストール：** リファレンスサーバーは `@modelcontextprotocol/server-filesystem`、`npx -y` 経由で実行（グローバルインストール不要）。現行バージョンは npm の `engines` に Node.js 24 以上を宣言しているので、先に `node --version` を確認してください。今もメンテナンスされているリファレンスサーバーの 1 つで、stdio では 2026-07-28 のクライアントと `initialize` を使う従来のクライアントの両方に応答します。Goose、Cline、Continue.dev はすべて設定ブロックから自動起動します。',
+          '**インストール：** リファレンスサーバーは `@modelcontextprotocol/server-filesystem`、`npx -y` 経由で実行（グローバルインストール不要）。現行バージョンは npm の `engines` に Node.js 24 以上を宣言しているので、先に `node --version` を確認してください。今もメンテナンスされているリファレンスサーバーの 1 つで、stdio では 2026-07-28 のクライアントと `initialize` を使う従来のクライアントの両方に応答します。Goose、Cline はすべて設定ブロックから自動起動します。',
           '**パスを allow-list：** サーバーは 1 つ以上のディレクトリ引数を受け取り、それ以外の場所での操作を拒否します。常に明示的で範囲の狭いパスを渡してください — `~` や `/` は絶対に避けてください。',
           '**公開ツール（README、2026年12月23日に読み取り）：** `read_text_file`（`read_file` は非推奨の別名）、`read_media_file`、`read_multiple_files`、`write_file`、`append_file`、`edit_file`、`create_directory`、`list_directory`、`list_directory_with_sizes`、`directory_tree`、`search_files`、`move_file`、`copy_file`、`delete_file`、`delete_directory`、`get_file_info`、`list_allowed_directories`。モデルからは `filesystem.read_text_file` のように見えます。削除系ツールはユーザーの確認を求めます。',
           '**read-only モード：** サーバーには `--read-only` と `--read-only-dir` のフラグがあります（書式は README を参照）。エージェントに読ませるだけなら使ってください。`directory_tree` は JSON ツリーを返してモデルが構造を把握するのを助け、`search_files` は再帰検索を行います。',
@@ -1945,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**filesystem サーバーを 1 ディレクトリに限定。** `~` や `/` は絶対に使わないでください。`agent-workspace/` フォルダを選び、エージェントに触らせたいファイルのコピーを置きます。このサーバー経由でエージェントが暴走しても、被害はそのフォルダ内にとどまります。他のサーバーには別の到達範囲があります。',
           '**データベースサーバーは既定で read-only 運用。** 専用の `agent_ro` ロールを `SELECT` のみの権限と 30 秒の statement timeout で作成すれば、このロール経由の誤書き込みを防げます（ロールが読める内容の漏えいまでは防げません）。',
-          '**書き込みやシェル系ツールはすべて明示的承認の後ろに。** MCP 仕様は、ツール呼び出しを拒否できる人間が常にいることが望ましい（SHOULD）としています。Goose、Cline、Continue.dev はそれぞれツール単位の承認ルールをサポートしています。読み取りツールは既定で許可、`write_file`、`edit_file`、`execute_command`、`create_pull_request`、フォーム送信を行うブラウザアクションには承認を要求してください。',
+          '**書き込みやシェル系ツールはすべて明示的承認の後ろに。** MCP 仕様は、ツール呼び出しを拒否できる人間が常にいることが望ましい（SHOULD）としています。Goose、Cline はそれぞれツール単位の承認ルールをサポートしています。読み取りツールは既定で許可、`write_file`、`edit_file`、`execute_command`、`create_pull_request`、フォーム送信を行うブラウザアクションには承認を要求してください。',
           '**ログを確認してください。** MCP 仕様はクライアントがツール使用を記録することが望ましい（SHOULD）としていますが、実際にどこまで記録するかはクライアントごとに違います。頼る前に、自分のクライアントが何を書くか確かめてください。長時間セッション後はログを見て、想定外の操作がないか確認します。',
           '**サードパーティーアクセスはトークンスコープを狭く。** GitHub PAT は 2 つのテスト repo に絞る。Postgres ロールは read-only。ブラウザセッションは認証情報なし。モデルはいずれあなたが想定しなかった操作を試みます；できることの限界は、モデルが正しく振る舞うことに依存させてはいけません。',
           '**エージェントが読むものはすべて信頼できない入力として扱ってください。** Web ページ、issue、ファイルには、モデルに向けた指示が仕込まれていることがあります（プロンプトインジェクション）。読ませるものは制限できないので、できることを制限します：read-only フラグ、狭いトークン、書き込みごとの承認。',
@@ -1967,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['レイヤー', 'Claude Desktop', 'ローカル Ollama + Goose'],
         rows: [
           { 'レイヤー': 'モデル', 'Claude Desktop': '既定は Claude（Anthropic、クラウド）', 'ローカル Ollama + Goose': 'Gemma 4、GLM-4.7、Qwen3、または Llama 3.3（ローカル）' },
-          { 'レイヤー': 'クライアント', 'Claude Desktop': 'Claude Desktop アプリ', 'ローカル Ollama + Goose': 'Goose、Cline、Continue.dev、または LM Studio' },
+          { 'レイヤー': 'クライアント', 'Claude Desktop': 'Claude Desktop アプリ', 'ローカル Ollama + Goose': 'Goose、Cline、または LM Studio' },
           { 'レイヤー': 'サーバー', 'Claude Desktop': '同じ MCPサーバー', 'ローカル Ollama + Goose': '同じ MCPサーバー' },
           { 'レイヤー': 'プロトコル', 'Claude Desktop': 'MCP（JSON-RPC 2.0）', 'ローカル Ollama + Goose': 'MCP（JSON-RPC 2.0）' },
           { 'レイヤー': 'リクエストコスト', 'Claude Desktop': 'トークン課金 API', 'ローカル Ollama + Goose': 'API 費用 0 円、ハードと電気代は自己負担' },
@@ -2000,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Function calling** は LLM 側の能力です：モデルがツール名と引数を記述する構造化 JSON を出力します。OpenAI Tools、Anthropic Tools、Ollama の tool call API はすべて同じ考え方を、わずかに異なる wire format で使います。',
           '**MCP** はその上に乗ります：ツールがどう記述、発見、呼び出し、返却されるかを、プロセス間で標準化します。Function calling モデル単体ではあなたの filesystem を知りませんが、MCPサーバーが filesystem 操作を提供し、クライアントがモデルの function calling API にマッピングし、モデルがそれを呼び出せるようになります。',
-          '**メリットは interop です。** filesystem サーバーを一度書けば、Claude Desktop、Goose、Cline、Continue.dev、LM Studio が変更なしで使います。モデルを Claude から Gemma 4 に変えても、サーバーは変わりません。',
+          '**メリットは interop です。** filesystem サーバーを一度書けば、Claude Desktop、Goose、Cline、LM Studio が変更なしで使います。モデルを Claude から Gemma 4 に変えても、サーバーは変わりません。',
           '**Function calling だけでエージェントは作れます。** プロジェクトごとに filesystem、データベース、ブラウザのハンドラを再実装することになります。MCP ならそれらは out-of-the-box の依存関係です。',
           '**1 回限りのスクリプトには素の function calling のほうが簡単です。** プロジェクトやモデルをまたいで再利用したいものなら、サーバーがすでに存在するため、たいてい MCP のほうが手間が少なくなります。',
         ],
@@ -2017,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**国内の MCP サーバーの例：** 国土交通省は令和8年2月26日の報道発表で「地理空間MCP Server（α版）」を公開しました。不動産情報ライブラリ API が提供する 35 種類のデータのうち 25 種類を取得できるとされています。MCP が国内の公的データにも広がっている例です。ただしこれは外部の公開 API を呼ぶサーバーで、ローカルで完結するものではありません。出典は [国土交通省の報道発表](https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00076.html)（2026年12月23日に読み取り）。',
           '**東アジアのデータ越境：** 日本、シンガポール、マレーシア、韓国はそれぞれ独自のデータ越境の規律を持つ場合があり、APAC 全域へのクロスボーダー転送には個別の評価が必要です。ローカル推論は LLM 層でのこの転送を避けられますが、ブラウザや GitHub などのサーバーは通信するため、multi-region 展開でも個別の評価は引き続き必要です。',
           '**日本の中堅企業（中小企業）：** 大企業向けに作られたクラウド AI 契約は、中小企業にとってはコスト・契約レビュー両面でハードルが高いケースが多く、PoC が頓挫しがちです。ローカル MCP スタックは設備投資が中心で API の月額課金は発生せず（電気代や運用コストは別）、LLM 層の外部契約を不要にできます。',
-          '**監査と説明責任：** MCP クライアントのログ（Goose、Cline、Continue.dev。ログを書くクライアントの場合）は「エージェントが想定外の操作をしていないこと」を示す主たる証拠になります。先に何が記録されるか確認してください。WORM ストレージや、エージェント自身からは上書き不可能な Git リポジトリに保存してください。',
+          '**監査と説明責任：** MCP クライアントのログ（Goose、Cline。ログを書くクライアントの場合）は「エージェントが想定外の操作をしていないこと」を示す主たる証拠になります。先に何が記録されるか確認してください。WORM ストレージや、エージェント自身からは上書き不可能な Git リポジトリに保存してください。',
         ],
         callouts: [
           {
@@ -2038,7 +2039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**間違い 6：エージェントに判断力があると仮定。** ありません。モデルは「これは本番データベース」「この PR はデプロイされる」という概念を持ちません。権限が唯一のバリアです。',
           '**間違い 7：リファレンスサーバーを最初に全部入れる。** ツールが多い = system prompt が大きい = ツール選択が遅く不正確になります。`filesystem` から始めて、必要になったら他を追加してください。',
           '**間違い 8：古いチュートリアルのアーカイブ済みリファレンスサーバーを入れる。** npm パッケージ `@modelcontextprotocol/server-postgres`、`-puppeteer`、`-github` はnpm 上で非推奨（「Archived and unmaintained; no security guarantees」、2026年12月23日に読み取り）と表示されており、SQLite サーバーもアーカイブ済みです。古いガイドには npm パッケージ（`server-sqlite`、`server-playwright`）を挙げているものもあり、PromptQuorum が 2026年12月23日に npm レジストリへ問い合わせたところ、両方の `@modelcontextprotocol/` 名で 404 が返りました。上で挙げたメンテナンスされているサーバーを使ってください。',
-          '**間違い 9：MCP の設定を Ollama に書こうとする。** PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP の設定項目が見当たりませんでした。サーバーはクライアント側で設定します（Goose の `extensions`、Cline や Continue.dev の MCP 設定）。',
+          '**間違い 9：MCP の設定を Ollama に書こうとする。** PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP の設定項目が見当たりませんでした。サーバーはクライアント側で設定します（Goose の `extensions`、Cline の MCP 設定）。',
           '**間違い 10：ツールが動いた証拠がない。** モデルは記憶から答えても正しそうに見えます。値をファイルの中だけに置いて尋ね（Step 6）、構成を信頼する前に確かめてください。',
         ],
       },
@@ -2074,7 +2075,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Goose ドキュメント](https://goose-docs.ai/docs/getting-started/installation) — CLI インストール、Ollama プロバイダー設定、extension（MCPサーバー）の設定構文。',
           '[Ollama モデルライブラリ](https://ollama.com/library) — 利用可能なローカルモデル、tool call サポートフラグ、本ガイドで参照する量子化レベル。',
           '[Cline GitHub リポジトリ](https://github.com/cline/cline) — VS Code MCP クライアント実装、MCP サーバーパネル。',
-          '[Continue.dev ドキュメント](https://docs.continue.dev/) — Continue.dev クライアント用 `mcpServers` 設定ブロックリファレンス。',
         ],
       },
       faq: {
@@ -2083,15 +2083,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MCP とは何で、ローカル AI にとってなぜ重要ですか？',
-            a: 'Model Context Protocol（MCP）はオープンな JSON-RPC 2.0 プロトコルで、クライアント（Goose、Cline、Continue.dev、LM Studio、Claude Desktop）が言語モデルとツールサーバーを統一的に接続できるようにします。ローカル AI にとって重要な理由は、chat モデルをエージェントに変える層を標準化することです — ツールサーバーを 1 度書けば、ローカル Ollama モデルを含む任意のクライアントとモデルで使えます。MCP がなければ、各プロジェクトが自前のクライアントに対してファイル/データベース/ブラウザのツールを再発明することになります。',
+            a: 'Model Context Protocol（MCP）はオープンな JSON-RPC 2.0 プロトコルで、クライアント（Goose、Cline、LM Studio、Claude Desktop）が言語モデルとツールサーバーを統一的に接続できるようにします。ローカル AI にとって重要な理由は、chat モデルをエージェントに変える層を標準化することです — ツールサーバーを 1 度書けば、ローカル Ollama モデルを含む任意のクライアントとモデルで使えます。MCP がなければ、各プロジェクトが自前のクライアントに対してファイル/データベース/ブラウザのツールを再発明することになります。',
           },
           {
             q: 'MCP は Claude Desktop なしで動きますか？',
-            a: 'はい。プロトコルはオープンで Claude Desktop からは完全に独立しています。Goose、Cline、Continue.dev、LM Studio はすべてローカル Ollama モデルで動作する MCP クライアント実装を提供しています。メンテナンスされているサーバー（filesystem、Postgres、Playwright、GitHub）は準拠する任意のクライアント配下で変更なしに動きます。',
+            a: 'はい。プロトコルはオープンで Claude Desktop からは完全に独立しています。Goose、Cline、LM Studio はすべてローカル Ollama モデルで動作する MCP クライアント実装を提供しています。メンテナンスされているサーバー（filesystem、Postgres、Playwright、GitHub）は準拠する任意のクライアント配下で変更なしに動きます。',
           },
           {
             q: 'MCP に最も適したローカルモデルは何ですか？',
-            a: 'PromptQuorum は、これらのモデルで独自の MCP ベンチマークを取ったわけではありません。Ollama ライブラリで `tools` タグが付いている候補は、Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B または Qwen3.8 27B、Qwen3 32B、Qwen3-Coder 30B、gpt-oss 20B、Llama 3.3 70B です。サードパーティーのガイドでは、ごく小さいモデルで形式不正な tool call が報告されています。比較結果は [2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling-2026) を参照してください。',
+            a: 'PromptQuorum は、これらのモデルで独自の MCP ベンチマークを取ったわけではありません。Ollama ライブラリで `tools` タグが付いている候補は、Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B または Qwen3.8 27B、Qwen3 32B、Qwen3-Coder 30B、gpt-oss 20B、Llama 3.3 70B です。サードパーティーのガイドでは、ごく小さいモデルで形式不正な tool call が報告されています。比較結果は [2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling) を参照してください。',
           },
           {
             q: 'MCP は安全ですか — エージェントがファイルを削除できますか？',
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP は Windows で動きますか？',
-            a: 'はい。Ollama、Goose、Cline、Continue.dev、LM Studio はすべて Windows で動きます。MCPサーバーは Node.js または Python のサブプロセスとして動作し、Node.js は Windows x64 を Tier 1 プラットフォームとして挙げており（Node.js BUILDING.md、2026年12月23日に読み取り）、Python のドキュメントにも Windows での利用ガイドがあります。プラットフォーム固有のつまずきやすい点はパス処理 — 設定でフォワードスラッシュを使うか、バックスラッシュを正しくエスケープしてください。個々のサーバーは Windows で挙動が異なる場合があるので、1 つずつ試してください。',
+            a: 'はい。Ollama、Goose、Cline、LM Studio はすべて Windows で動きます。MCPサーバーは Node.js または Python のサブプロセスとして動作し、Node.js は Windows x64 を Tier 1 プラットフォームとして挙げており（Node.js BUILDING.md、2026年12月23日に読み取り）、Python のドキュメントにも Windows での利用ガイドがあります。プラットフォーム固有のつまずきやすい点はパス処理 — 設定でフォワードスラッシュを使うか、バックスラッシュを正しくエスケープしてください。個々のサーバーは Windows で挙動が異なる場合があるので、1 つずつ試してください。',
           },
           {
             q: 'MCP の tool call をサンドボックスする方法は？',
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama 単体で MCP は使えますか、それともラッパーが必要ですか？',
-            a: '確認できた範囲では、いいえ。PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP のページも設定項目もなく、Ollama は tool calling に対応した chat API を提供し、tool calling のドキュメントはクライアントが回すエージェントループを説明しています。その API と MCPサーバーを橋渡しする MCP クライアント（Goose、Cline、Continue.dev、LM Studio）が必要です。クライアントがモデルの tool call を正しいサーバーへルーティングし、結果を会話に戻します。利用者側の追加作業は、クライアントをインストールして Ollama に向けることだけです。',
+            a: '確認できた範囲では、いいえ。PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP のページも設定項目もなく、Ollama は tool calling に対応した chat API を提供し、tool calling のドキュメントはクライアントが回すエージェントループを説明しています。その API と MCPサーバーを橋渡しする MCP クライアント（Goose、Cline、LM Studio）が必要です。クライアントがモデルの tool call を正しいサーバーへルーティングし、結果を会話に戻します。利用者側の追加作業は、クライアントをインストールして Ollama に向けることだけです。',
           },
           {
             q: 'MCP と function calling の違いは何ですか？',
@@ -2123,7 +2123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama に MCPサーバーを追加（設定）するにはどうすればよいですか？',
-            a: 'Ollama には追加しません。PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP の設定項目が見当たりませんでした。Ollama の前段にあるクライアント側でサーバーを追加します。Goose では `goose configure` を実行して Add Extension、続いて Command-line Extension を選び、サーバーのコマンド（例：`npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`）を入力します。手早く試すなら `goose session --with-extension "<command>"` が使えます。Cline と Continue.dev には独自の MCP 設定があります。Ollama では、Ollama のドキュメントが推奨する 64,000 トークン以上のコンテキストで tool calling モデルを動かしてください。',
+            a: 'Ollama には追加しません。PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP の設定項目が見当たりませんでした。Ollama の前段にあるクライアント側でサーバーを追加します。Goose では `goose configure` を実行して Add Extension、続いて Command-line Extension を選び、サーバーのコマンド（例：`npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`）を入力します。手早く試すなら `goose session --with-extension "<command>"` が使えます。Cline には独自の MCP 設定があります。Ollama では、Ollama のドキュメントが推奨する 64,000 トークン以上のコンテキストで tool calling モデルを動かしてください。',
           },
           {
             q: 'ローカル AI を MCP で自分のファイルにつなぐには？',
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Claude Desktop で Ollama のモデルは使えますか？',
-            a: 'macOS では、2026年12月23日に読み取った Ollama のドキュメントによると、Ollama アプリ（Settings の Apps）から Claude Desktop を Ollama のモデルにつなげます。Windows 対応は近日対応とされています。PromptQuorum はこの経路を試しておらず、MCPサーバーがその経路でどう動くかは言えません。既定では Claude Desktop は Anthropic のクラウドモデルと通信します。どちらの場合も引き継げるのは MCPサーバーのエコシステムで、同じサーバーが Ollama に対応した MCP クライアント（Goose、Cline、Continue.dev、LM Studio など）でも動きます。それが本ガイドで説明している構成です。',
+            a: 'macOS では、2026年12月23日に読み取った Ollama のドキュメントによると、Ollama アプリ（Settings の Apps）から Claude Desktop を Ollama のモデルにつなげます。Windows 対応は近日対応とされています。PromptQuorum はこの経路を試しておらず、MCPサーバーがその経路でどう動くかは言えません。既定では Claude Desktop は Anthropic のクラウドモデルと通信します。どちらの場合も引き継げるのは MCPサーバーのエコシステムで、同じサーバーが Ollama に対応した MCP クライアント（Goose、Cline、LM Studio など）でも動きます。それが本ガイドで説明している構成です。',
           },
           {
             q: 'アーカイブされた公式 MCPサーバーはどれで、代わりに何を使えばよいですか？',
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカル MCP エージェントは社内の AI 利用ルールの説明にどう役立ちますか？',
-            a: 'ローカル MCP 構成は、「何が起きうるか」「何が記録されるか」を説明しやすくする材料になります。第一に、サーバーごとの権限設定（filesystem は 1 ディレクトリ、データベースは read-only ロール、GitHub は fine-grained PAT）が、エージェントにできることの境界を明確にします。第二に、MCP クライアントのログ（Goose、Cline、Continue.dev。記録内容はクライアントによって異なるので事前に確認してください）が tool call と結果を時系列で残せれば、追跡の材料になります。第三に、ブラウザや GitHub などネットワークに接続するサーバーを除けば、データを外部に送らない構成にでき、APPI 上の第三者提供の論点を減らせる可能性があります。経済産業省などが公表する AI 関連のガイドラインや社内規程への対応は、各社の担当部門または専門家に確認してください（法的助言ではありません）。',
+            a: 'ローカル MCP 構成は、「何が起きうるか」「何が記録されるか」を説明しやすくする材料になります。第一に、サーバーごとの権限設定（filesystem は 1 ディレクトリ、データベースは read-only ロール、GitHub は fine-grained PAT）が、エージェントにできることの境界を明確にします。第二に、MCP クライアントのログ（Goose、Cline。記録内容はクライアントによって異なるので事前に確認してください）が tool call と結果を時系列で残せれば、追跡の材料になります。第三に、ブラウザや GitHub などネットワークに接続するサーバーを除けば、データを外部に送らない構成にでき、APPI 上の第三者提供の論点を減らせる可能性があります。経済産業省などが公表する AI 関連のガイドラインや社内規程への対応は、各社の担当部門または専門家に確認してください（法的助言ではありません）。',
           },
           {
             q: 'ローカル MCP エージェントで日本企業のセキュリティ要件を満たせますか？',
@@ -2162,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28：変更点とローカルAIユーザーへの影響](/ja/power-local-llm/mcp-spec-changes-local-ai)',
           '[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling) — 上記推奨モデル（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）の頭ごなしベンチマーク。',
           '[自律ローカルエージェントは実際に動く](/ja/power-local-llm/autonomous-local-agents-actually-work) — 長時間タスクでローカル MCP エージェントが何を確実にこなし何ができないかの現実チェック。',
-          '[Continue.dev vs Cline vs Aider：2026 年最強のローカルコーディングエージェント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — コード形態作業のための隣接エージェント文脈；Cline と Continue.dev も MCP クライアント。',
+          '[Continue.dev vs Cline vs Aider：2026 年最強のローカルコーディングエージェント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — コード形態作業のための隣接エージェント文脈；Cline も MCP クライアントです。Continue.dev はメンテナンスが終了しています。',
           '[2026 年の最強ローカル LLM](/ja/local-llms/best-local-llms) — より広い open-weights ランドスケープのモデル権威。',
           '[ローカル AI エージェントで Zapier を置き換える](/ja/power-local-llm/replace-zapier-with-local-ai-agents) — 同じ MCP スタックのワークフロー自動化フレーミング。',
           '[Power Local LLM ハブ](/ja/power-local-llm) — ガイド全集。',
@@ -2230,10 +2230,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '能否在本地用 MCP 和 Ollama 运行 AI 智能体？',
         answer:
-          '可以。用支持 tool calling 的模型（Gemma 4、GLM-4.7、Qwen3.6、Qwen3 或 Llama 3.3 70B）启动 Ollama，安装一个支持 MCP 的客户端（Goose 是一条直接的 CLI 路线；Cline、Continue.dev、LM Studio 也是 MCP 客户端），然后按需加入 MCP 服务器——文件用 `filesystem`，数据库用 Postgres 服务器，浏览器自动化用 Playwright MCP，仓库管理用 GitHub 官方服务器。Ollama 没有内置 MCP 客户端（PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项），因此服务器要在客户端中添加。给模型至少 64000 token 的上下文，将 filesystem 服务器限定为单一目录，数据库保持只读，永不自动批准写入或 shell 工具。',
+          '可以。用支持 tool calling 的模型（Gemma 4、GLM-4.7、Qwen3.6、Qwen3 或 Llama 3.3 70B）启动 Ollama，安装一个支持 MCP 的客户端（Goose 是一条直接的 CLI 路线；Cline、LM Studio 也是 MCP 客户端），然后按需加入 MCP 服务器——文件用 `filesystem`，数据库用 Postgres 服务器，浏览器自动化用 Playwright MCP，仓库管理用 GitHub 官方服务器。Ollama 没有内置 MCP 客户端（PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项），因此服务器要在客户端中添加。给模型至少 64000 token 的上下文，将 filesystem 服务器限定为单一目录，数据库保持只读，永不自动批准写入或 shell 工具。',
         bullets: [
           'MCP 协议开放且完全本地运行——不需要 Claude Desktop、不需要 Anthropic 账号、不需要任何云调用。',
-          'Ollama 提供模型；MCP 客户端（Goose、Cline、Continue.dev、LM Studio）通过 JSON-RPC 在 Ollama 与 MCP 服务器之间架设桥梁。',
+          'Ollama 提供模型；MCP 客户端（Goose、Cline、LM Studio）通过 JSON-RPC 在 Ollama 与 MCP 服务器之间架设桥梁。',
           '四类服务器覆盖大多数实际工作流：filesystem、数据库（Postgres）、浏览器（Playwright MCP）、GitHub。SQLite、PostgreSQL、Puppeteer 和 GitHub 的旧参考服务器已归档，不再维护。',
           'tool call 可靠性是模型属性。Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Qwen3-Coder 30B 与 Llama 3.3 70B 在 Ollama 模型库中都带有 `tools` 标签；PromptQuorum 没有在每个服务器上逐一测试。第三方指南报告很小的模型会输出格式错误的调用，因此建议从更大的模型开始。',
           '安全模型：filesystem 限定到一个目录、数据库服务器以只读运行、所有写入或 shell 工具都置于明确授权之后。',
@@ -2273,8 +2273,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MCP 是面向工具的 JSON-RPC 2.0 协议。** 模型（通过客户端）连接一个或多个 MCP 服务器；每个服务器暴露 Tools（可调用函数）、Resources（可读数据）和 Prompts（模板）。无论客户端是 Claude Desktop、Goose、Cline、Continue.dev 还是 LM Studio，wire format 完全相同。',
-          '**Ollama 没有内置 MCP 客户端——MCP 客户端封装 Ollama。** PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项。Goose（开源，仓库 `aaif-goose/goose`）是原生支持 Ollama 的 CLI 与桌面智能体；Cline、Continue.dev、LM Studio 和 ollmcp 也是 MCP 客户端。服务器要在客户端中添加，而不是在 Ollama 中。',
+          '**MCP 是面向工具的 JSON-RPC 2.0 协议。** 模型（通过客户端）连接一个或多个 MCP 服务器；每个服务器暴露 Tools（可调用函数）、Resources（可读数据）和 Prompts（模板）。无论客户端是 Claude Desktop、Goose、Cline 还是 LM Studio，wire format 完全相同。',
+          '**Ollama 没有内置 MCP 客户端——MCP 客户端封装 Ollama。** PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项。Goose（开源，仓库 `aaif-goose/goose`）是原生支持 Ollama 的 CLI 与桌面智能体；Cline、LM Studio 和 ollmcp 也是 MCP 客户端。服务器要在客户端中添加，而不是在 Ollama 中。',
           '**四类服务器覆盖大部分使用场景：** `filesystem`（在沙箱目录中读写，仍是维护中的参考服务器）、数据库服务器（受限模式下的 Postgres）、`@playwright/mcp`（驱动浏览器）、GitHub 官方的 `github-mcp-server`（用 personal access token 管理仓库与 PR）。SQLite、PostgreSQL、Puppeteer 和 GitHub 的参考服务器已归档，不再有修复。',
           '**tool call 可靠性取决于模型。** Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B 在 Ollama 模型库中都带有 `tools` 标签。第三方指南报告很小的模型会输出格式错误的 tool call；请先用一个简单任务测试你的模型。',
           '**安全模型假设模型不可信。** 将 filesystem 服务器限定到单一目录、用只读角色运行数据库服务器、永不自动批准 `execute_command` 或 `write_file`、长时间会话后查看客户端的日志。',
@@ -2288,12 +2288,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**协议：** JSON-RPC 2.0 通过 stdio（本地子进程）或 Streamable HTTP（远程）传输。较早的 HTTP+SSE transport 已弃用。本地智能体几乎只用 stdio。当前规范版本为 2026-07-28，已取消 `initialize` 握手，详见 [MCP 2026-07-28：有哪些变化，对本地 AI 用户意味着什么](/zh/power-local-llm/mcp-spec-changes-local-ai)。',
           '**来源：** 由 Anthropic 作为开放规范创建（modelcontextprotocol.io）。`modelcontextprotocol/servers` 中仍在维护的参考服务器只有少数几个（filesystem、git、fetch、memory 等）；SQLite、PostgreSQL、Puppeteer 和 GitHub 已移至 `servers-archived`。现在由各厂商发布自己的服务器。',
-          '**本地客户端：** Goose（开源，仓库 `aaif-goose/goose`，CLI 与桌面应用）、Cline（VS Code 扩展）、Continue.dev（VS Code/JetBrains）、LM Studio（桌面应用，0.3.17 版起可作 MCP 宿主）、ollmcp（面向 Ollama 的终端客户端），以及多个 CLI 工具。',
+          '**本地客户端：** Goose（开源，仓库 `aaif-goose/goose`，CLI 与桌面应用）、Cline（VS Code 扩展）、LM Studio（桌面应用，0.3.17 版起可作 MCP 宿主）、ollmcp（面向 Ollama 的终端客户端），以及多个 CLI 工具。',
           '**兼容的 Ollama 模型：** 在 Ollama 模型库中带有 `tools` 标签的模型，例如 Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B、Qwen3 32B、Qwen3-Coder 30B、gpt-oss 20B、Llama 3.3 70B。',
           '**Ollama 与 MCP：** PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项（读取到的最新 Ollama 版本：2026年12月19日的 v0.40.25）。Ollama 文档建议为智能体和工具配置至少 64000 token 的上下文。',
-          '**Node.js：** 当前 filesystem 服务器（2.5.0，2026年12月18日）在 npm 的 `engines` 中声明需要 Node 24 或更高；Playwright MCP（0.0.88，2026年12月17日）需要 Node 20 或更高。',
+          '**Node.js：** 当前 filesystem 服务器（2.6.0，2026年12月25日）在 npm 的 `engines` 中声明需要 Node 24 或更高；Playwright MCP（0.0.88，2026年12月17日）需要 Node 20 或更高。',
           '**默认 transport：** 本地进程用 stdio；只有需要跨机器或跨智能体共享服务器时才用 Streamable HTTP。',
-          '**配置在客户端中：** Goose 读取 `~/.config/goose/config.yaml` 中的 `extensions` 块（或运行 `goose configure`）；Cline 和 Continue.dev 有各自的 MCP 设置。字段含义在各处相同：服务器名、command、args、env vars。',
+          '**配置在客户端中：** Goose 读取 `~/.config/goose/config.yaml` 中的 `extensions` 块（或运行 `goose configure`）；Cline 有自己的 MCP 设置。字段含义在各处相同：服务器名、command、args、env vars。',
           '**无需 Claude Desktop。** 协议开放，独立于 Claude Desktop；这里用到的服务器均为开源（请自行查看各自许可证），可在任何符合规范的客户端下运行。',
         ],
       },
@@ -2349,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**三个进程，一套共享协议。** 模型在 Ollama 中，客户端说 MCP，每个服务器暴露一组小工具。每次 tool call 在客户端 → 服务器之间跳转，本地执行，返回 JSON。',
         items: [
           '**Ollama** 作为后台服务运行在 `127.0.0.1:11434`，通过 OpenAI 兼容 API 提供模型。它没有内置 MCP 客户端：只是回应 chat 请求，并在模型请求时返回 tool call。',
-          '**MCP 客户端**（Goose、Cline、Continue.dev、LM Studio）是桥梁。它与 Ollama 沟通模型部分，与 MCP 服务器沟通工具部分。模型发出 tool call 时，客户端将其路由到正确的服务器，获取结果，然后把结果送回对话。',
+          '**MCP 客户端**（Goose、Cline、LM Studio）是桥梁。它与 Ollama 沟通模型部分，与 MCP 服务器沟通工具部分。模型发出 tool call 时，客户端将其路由到正确的服务器，获取结果，然后把结果送回对话。',
           '**MCP 服务器** 是相互独立的子进程，每种能力一个。它们通过 stdio 说 JSON-RPC 2.0。每个服务器声明一组 Tools、Resources 和 Prompts；客户端将其合并为对模型呈现的工具表面。',
           '**stdio transport 让一切保持本地。** 服务器由客户端启动，通过 stdin/stdout 通信，并在客户端退出时退出。除非服务器自身打开网络连接（浏览器服务器会，filesystem 与数据库服务器不会），否则不走网络。',
           '**模型看到的是扁平工具列表。** 在模型视角中没有服务器——只有 `filesystem.read_text_file`、`playwright.browser_navigate`、`github.create_pull_request` 这样的工具名。客户端处理路由。',
@@ -2357,18 +2357,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '架构与 Claude Desktop 完全相同。区别在于模型（本地 Ollama 模型替代 Claude）与客户端（Goose/Cline/Continue.dev/LM Studio 替代 Claude Desktop）。MCP 服务器是同一套——你今天在 Claude Desktop 下跑的 filesystem 服务器，明天在 Goose 下也能不加修改地继续跑。',
+            text: '架构与 Claude Desktop 完全相同。区别在于模型（本地 Ollama 模型替代 Claude）与客户端（Goose/Cline/LM Studio 替代 Claude Desktop）。MCP 服务器是同一套——你今天在 Claude Desktop 下跑的 filesystem 服务器，明天在 Goose 下也能不加修改地继续跑。',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-zh.svg',
         imageCaption:
-          'MCP 架构图：Ollama 提供本地模型，MCP 客户端（Goose、Cline、Continue.dev 或 LM Studio）通过 stdio 上的 JSON-RPC 2.0 与 MCP 服务器桥接，文件系统、数据库、浏览器和 GitHub 四类服务器负责暴露实际工具。',
+          'MCP 架构图：Ollama 提供本地模型，MCP 客户端（Goose、Cline 或 LM Studio）通过 stdio 上的 JSON-RPC 2.0 与 MCP 服务器桥接，文件系统、数据库、浏览器和 GitHub 四类服务器负责暴露实际工具。',
       },
       setup: {
         id: 'setup',
         title: '配置：Ollama + Goose 分步搭建',
         content:
-          '**Goose 是通往可工作的本地 MCP 智能体的一条直接路径。** 这是一个开源智能体（最初来自 Block，现在在 `aaif-goose/goose` 开发），提供 CLI、桌面应用（Ollama 文档列出了 Goose Desktop 和 Goose CLI）并原生支持 [Ollama](https://ollama.com/)，有交互式聊天界面，并将所有 [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) 服务器配置集中到一个文件。Continue.dev、Cline、LM Studio 也能用，见下文「其他 MCP 客户端」。',
+          '**Goose 是通往可工作的本地 MCP 智能体的一条直接路径。** 这是一个开源智能体（最初来自 Block，现在在 `aaif-goose/goose` 开发），提供 CLI、桌面应用（Ollama 文档列出了 Goose Desktop 和 Goose CLI）并原生支持 [Ollama](https://ollama.com/)，有交互式聊天界面，并将所有 [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) 服务器配置集中到一个文件。Cline、LM Studio 也能用，见下文「其他 MCP 客户端」。',
         items: [
           '**Step 1 —— 安装 Ollama。** 从 [ollama.com/download](https://ollama.com/) 下载（macOS/Windows/Linux）。用 `curl http://127.0.0.1:11434/api/tags` 确认服务运行。',
           '**Step 2 —— 拉取支持 tool calling 的模型。** 选一个带 `tools` 标签的模型：Gemma 4 31B (`gemma4:31b`)、GLM-4.7 Flash (`glm-4.7-flash`)、Qwen3.6 27B (`qwen3.6:27b`)、Qwen3 32B (`qwen3:32b`)、gpt-oss 20B (`gpt-oss:20b`) 或 Llama 3.3 70B (`llama3.3:70b`)。27B–32B 的下载大小约 18–20 GB，在 24 GB GPU 或 32 GB Mac 上留给长上下文的余量很小，首次运行后请用 `ollama ps` 检查。',
@@ -2383,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '若你已使用 Cline 或 Continue.dev，可跳过 Goose 直接使用——两者都是 MCP 客户端。各自有自己的 MCP 设置（具体文件请查看其文档）；模型与服务器都相同，变化的只是宿主应用及其配置格式。',
+            text: '若你已使用 Cline，可以用它代替 Goose：它是 MCP 客户端，有自己的 MCP 设置（具体文件请查看其文档）。模型与服务器都相同，变化的只是宿主应用及其配置格式。',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-zh.svg',
@@ -2400,6 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp**（[jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama)，MIT 许可证）是为 Ollama 设计的终端客户端。用 `uv tool install --upgrade ollmcp` 或 `pip install --upgrade ollmcp` 安装。它支持 stdio、SSE 和 Streamable HTTP 服务器，并在每次 tool call 之前请求确认（human-in-the-loop，默认开启，用 `/hil` 切换）。仓库上的最新版本为 0.35.1（2026年9月30日）。',
           '**用 `ollama launch` 启动的编码智能体。** [Ollama 集成页面](https://docs.ollama.com/integrations) 列出了 Ollama 可为你配置的智能体，包括 Claude Code、OpenCode、Cline CLI、Codex CLI 和 Goose。MCP 服务器在各个智能体中配置，而不是在 Ollama 中。',
           '**MCPHost**（`mark3labs/mcphost`）是较早的 Ollama MCP 教程常用的 Go 命令行客户端，已在 GitHub 上归档。请优先选择仍在维护的客户端。',
+          '**Continue.dev** 已停止维护：其[代码仓库](https://github.com/continuedev/continue)说明仓库为只读，2.0.0 版（2026年6月）是最后一个版本。新环境请不要选用。',
           '**把 Ollama 网络搜索当作 MCP 服务器。** [Ollama 网络搜索文档](https://docs.ollama.com/capabilities/web-search) 包含一个示例 MCP 服务器（`ollama-python` 示例中的 `web-search-mcp.py`），可配合 Cline、Codex 和 Goose 使用。它带着 `OLLAMA_API_KEY` 调用 `https://ollama.com/api/web_search`，因此每次搜索都会离开你的机器；它不是本地工具。',
         ],
       },
@@ -2407,9 +2408,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Filesystem 服务器：在沙箱目录中读写',
         content:
-          '**filesystem 服务器是首个安装的服务器，也是最容易安全限定范围的。** 其当前版本（2.5.0，2026年12月18日发布）暴露 `read_text_file`、`write_file`、`edit_file`、`list_directory`、`search_files`、`move_file`、`create_directory` 等工具，全部限定在一个或多个 allow-list 路径内。',
+          '**filesystem 服务器是首个安装的服务器，也是最容易安全限定范围的。** 其当前版本（2.6.0，2026年12月25日发布）暴露 `read_text_file`、`write_file`、`edit_file`、`list_directory`、`search_files`、`move_file`、`create_directory` 等工具，全部限定在一个或多个 allow-list 路径内。',
         items: [
-          '**安装：** 参考服务器为 `@modelcontextprotocol/server-filesystem`，通过 `npx -y` 运行（无需全局安装）。当前版本在 npm 的 `engines` 中声明需要 Node.js 24 或更高，请先检查 `node --version`。它是仍在维护的参考服务器之一，在 stdio 上同时应答 2026-07-28 的客户端和使用 `initialize` 的旧客户端。Goose、Cline、Continue.dev 都从配置中启动它。',
+          '**安装：** 参考服务器为 `@modelcontextprotocol/server-filesystem`，通过 `npx -y` 运行（无需全局安装）。当前版本在 npm 的 `engines` 中声明需要 Node.js 24 或更高，请先检查 `node --version`。它是仍在维护的参考服务器之一，在 stdio 上同时应答 2026-07-28 的客户端和使用 `initialize` 的旧客户端。Goose、Cline 都从配置中启动它。',
           '**Allow-list 路径：** 服务器接受一个或多个目录参数，并拒绝在其外的操作。务必传入显式的、范围窄的路径——绝不要 `~` 或 `/`。',
           '**暴露的工具（README，2026年12月23日读取）：** `read_text_file`（`read_file` 是已弃用的别名）、`read_media_file`、`read_multiple_files`、`write_file`、`append_file`、`edit_file`、`create_directory`、`list_directory`、`list_directory_with_sizes`、`directory_tree`、`search_files`、`move_file`、`copy_file`、`delete_file`、`delete_directory`、`get_file_info`、`list_allowed_directories`。模型看到的形式是 `filesystem.read_text_file` 等。删除类工具会要求用户确认。',
           '**只读模式：** 服务器提供 `--read-only` 和 `--read-only-dir` 标志（语法见 README）。当智能体只需要读取时请使用。`directory_tree` 返回 JSON 树状结构，帮助模型先了解结构，`search_files` 提供递归搜索。',
@@ -2495,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**将 filesystem 服务器限定到一个目录。** 永不 `~` 或 `/`。选定 `agent-workspace/` 文件夹，把智能体需要接触的文件副本放进去。即便智能体通过该服务器出错，影响也限于该文件夹；其他服务器各有自己的访问范围。',
           '**数据库服务器默认只读运行。** 用仅 `SELECT` 授权且 statement timeout 为 30 秒的专用 `agent_ro` 角色，可以避免经由该角色的误写入（但无法阻止该角色可读内容的泄露）。',
-          '**所有写入或 shell 工具都置于明确授权之后。** MCP 规范指出，应当始终有一个人能够拒绝工具调用（SHOULD）。Goose、Cline、Continue.dev 都支持按工具的授权规则。读取工具默认放行；`write_file`、`edit_file`、`execute_command`、`create_pull_request` 以及任何提交表单的浏览器动作都需要授权。',
+          '**所有写入或 shell 工具都置于明确授权之后。** MCP 规范指出，应当始终有一个人能够拒绝工具调用（SHOULD）。Goose、Cline 都支持按工具的授权规则。读取工具默认放行；`write_file`、`edit_file`、`execute_command`、`create_pull_request` 以及任何提交表单的浏览器动作都需要授权。',
           '**检查日志。** MCP 规范指出客户端应当记录工具使用情况（SHOULD），但不同客户端实际记录多少并不一样，依赖之前请先确认你的客户端写了什么。长会话之后扫一眼日志，看有没有你未预期的操作。',
           '**第三方访问的 token 范围要紧。** GitHub PAT 限定到两个测试仓库。Postgres 角色只读。浏览器会话不带凭据。模型迟早会尝试你未预期的事；它能做什么的边界，不能依赖模型的「自觉」。',
           '**把智能体读到的一切都当作不可信输入。** 网页、issue 或文件里可能藏着针对模型的指令（提示注入）。你无法限制智能体读什么，所以要限制它能做什么：只读标志、范围窄的 token，以及对每次写入的授权。',
@@ -2517,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['层级', 'Claude Desktop', '本地 Ollama + Goose'],
         rows: [
           { '层级': '模型', 'Claude Desktop': '默认是 Claude（Anthropic，云端）', '本地 Ollama + Goose': 'Gemma 4、GLM-4.7、Qwen3 或 Llama 3.3（本地）' },
-          { '层级': '客户端', 'Claude Desktop': 'Claude Desktop 应用', '本地 Ollama + Goose': 'Goose、Cline、Continue.dev 或 LM Studio' },
+          { '层级': '客户端', 'Claude Desktop': 'Claude Desktop 应用', '本地 Ollama + Goose': 'Goose、Cline 或 LM Studio' },
           { '层级': '服务器', 'Claude Desktop': '同一套 MCP 服务器', '本地 Ollama + Goose': '同一套 MCP 服务器' },
           { '层级': '协议', 'Claude Desktop': 'MCP（JSON-RPC 2.0）', '本地 Ollama + Goose': 'MCP（JSON-RPC 2.0）' },
           { '层级': '单次请求成本', 'Claude Desktop': '按 token 计费的 API', '本地 Ollama + Goose': 'API 费用 0 元；硬件和电费自付' },
@@ -2550,7 +2551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Function calling** 是 LLM 端的能力：模型输出一段描述工具名与参数的结构化 JSON。OpenAI Tools、Anthropic Tools、Ollama 的 tool call API 都是同一思路，只是 wire format 略有差异。',
           '**MCP** 在其上：它跨进程标准化工具如何被描述、发现、调用、返回。单凭 function calling 的模型并不知道你的 filesystem；MCP 服务器把 filesystem 操作暴露出来，客户端将其映射到模型的 function calling API，模型于是可以调用。',
-          '**收益是 interop。** filesystem 服务器只写一次；Claude Desktop、Goose、Cline、Continue.dev、LM Studio 都不加修改地复用。模型从 Claude 换成 Gemma 4，服务器不变。',
+          '**收益是 interop。** filesystem 服务器只写一次；Claude Desktop、Goose、Cline、LM Studio 都不加修改地复用。模型从 Claude 换成 Gemma 4，服务器不变。',
           '**用纯 function calling 也能做智能体。** 但你会按项目重写 filesystem、数据库、浏览器 handler。有了 MCP，它们是开箱依赖。',
           '**一次性脚本，纯 function calling 更简单。** 但凡你想在项目或模型间复用，MCP 通常是更省力的路径，因为服务器已经存在。',
         ],
@@ -2563,7 +2564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**《数据安全法》(2021)：** 数据分级分类与重要数据出境评估是云端 AI 部署中常见的合规关注点。本地 MCP 栈在 LLM 层可以不产生数据出境行为，数据可留在企业内网；是否触发出境评估，须由企业的安全负责人或律师判断。',
           '**《个人信息保护法》(PIPL)：** PIPL 对个人信息的委托处理、向其他处理者提供以及跨境提供设有专门要求（具体条款请对照法条原文）。本地推理可以避免 LLM 层的第三方处理关系，减少与 OpenAI、Anthropic、Google 等境外 AI 服务商相关的合规环节。',
-          '**《网络安全法》与等保（MLPS 2.0）：** 关键信息基础设施运营者与较高等级系统通常面临数据本地化与日志可审计要求。本地 MCP 客户端的日志（Goose、Cline、Continue.dev；是否记录以及记录多少取决于客户端）可以作为 tool call 行为的证据存档，是否满足等保审计要求应由你的安全负责人判断。',
+          '**《网络安全法》与等保（MLPS 2.0）：** 关键信息基础设施运营者与较高等级系统通常面临数据本地化与日志可审计要求。本地 MCP 客户端的日志（Goose、Cline；是否记录以及记录多少取决于客户端）可以作为 tool call 行为的证据存档，是否满足等保审计要求应由你的安全负责人判断。',
           '**中国企业实际应用场景：** 银行（信贷材料分析）、医院（病历摘要）、律师事务所（合同审阅）、制造业（图纸辅助设计）、政府机关（公文助理）——这类「客户/患者/公民数据不能出企业」的场景都可以考虑采用。内存充足的 Apple 芯片 Mac 或搭载 RTX 4090 的工作站可运行 27B–32B 模型，可辅助完成摘要、合同初筛、内部数据库代码片段验证等工作（结果须人工核对）。',
           '**注意事项：** 浏览器服务器是合规上最敏感的组件，建议为其单独建立网络隔离环境并禁止访问支付/办公等高影响系统；GitHub PAT 须改为企业内部 Git（GitLab/Gitea）的等价 token 并按仓库限定权限；审计日志建议落入 WORM 存储或不可被智能体覆写的内部 Git 仓库，以便对照等保留存要求。',
         ],
@@ -2586,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**错误 6：假设智能体有判断力。** 它没有。模型并不理解「这是生产数据库」或「该 PR 会触发部署」。权限是你唯一的屏障。',
           '**错误 7：一次性安装所有参考服务器。** 工具越多 = system prompt 越大 = 工具选择越慢越不可靠。从 `filesystem` 开始，只在出现需要的工作流时再添加其他。',
           '**错误 8：照着旧教程安装已归档的参考服务器。** npm 包 `@modelcontextprotocol/server-postgres`、`-puppeteer` 和 `-github` 已被 npm 标记为已弃用（「Archived and unmaintained; no security guarantees」，2026年12月23日读取），SQLite 服务器也已归档。一些较早的指南还会提到 npm 包（`server-sqlite`、`server-playwright`）；PromptQuorum 于 2026年12月23日向 npm 注册表发起查询，这两个包的 `@modelcontextprotocol/` 名称均返回 404。请使用上文列出的仍在维护的服务器。',
-          '**错误 9：把 MCP 配置写进 Ollama。** PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 设置项。服务器在客户端中配置（Goose 的 `extensions`，Cline 或 Continue.dev 的 MCP 设置）。',
+          '**错误 9：把 MCP 配置写进 Ollama。** PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 设置项。服务器在客户端中配置（Goose 的 `extensions`，Cline 的 MCP 设置）。',
           '**错误 10：没有证据表明工具真的运行了。** 模型可以凭记忆作答，看起来也对。把一个值只放在文件里再去问它（Step 6），确认之后再信任这套配置。',
         ],
       },
@@ -2621,7 +2622,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Goose 项目文档](https://goose-docs.ai/docs/getting-started/installation) —— CLI 安装、Ollama provider 配置、扩展（MCP 服务器）配置语法。',
           '[Ollama 模型库](https://ollama.com/library) —— 可用本地模型、tool call 支持标记，以及本指南引用的量化级别。',
           '[Cline GitHub 仓库](https://github.com/cline/cline) —— VS Code 端 MCP 客户端实现，MCP 服务器面板。',
-          '[Continue.dev 文档](https://docs.continue.dev/) —— Continue.dev 客户端 `mcpServers` 配置块参考。',
         ],
       },
       faq: {
@@ -2630,15 +2630,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MCP 是什么？为什么对本地 AI 重要？',
-            a: 'Model Context Protocol (MCP) 是开放的 JSON-RPC 2.0 协议，允许客户端（Goose、Cline、Continue.dev、LM Studio、Claude Desktop）以统一方式将语言模型连接到工具服务器。它对本地 AI 重要的原因是：标准化了把聊天模型变成智能体的那一层——工具服务器只写一次，可在任意客户端、任意模型（包括本地 Ollama 模型）下使用。没有 MCP，每个项目都要在自己客户端里重新实现文件/数据库/浏览器工具。',
+            a: 'Model Context Protocol (MCP) 是开放的 JSON-RPC 2.0 协议，允许客户端（Goose、Cline、LM Studio、Claude Desktop）以统一方式将语言模型连接到工具服务器。它对本地 AI 重要的原因是：标准化了把聊天模型变成智能体的那一层——工具服务器只写一次，可在任意客户端、任意模型（包括本地 Ollama 模型）下使用。没有 MCP，每个项目都要在自己客户端里重新实现文件/数据库/浏览器工具。',
           },
           {
             q: 'MCP 不需要 Claude Desktop 也能用吗？',
-            a: '可以。协议开放，且与 Claude Desktop 完全独立。Goose、Cline、Continue.dev、LM Studio 都提供了能与本地 Ollama 模型协作的 MCP 客户端实现。仍在维护的服务器（filesystem、Postgres、Playwright、GitHub）在任何符合规范的客户端下都不需修改即可运行。',
+            a: '可以。协议开放，且与 Claude Desktop 完全独立。Goose、Cline、LM Studio 都提供了能与本地 Ollama 模型协作的 MCP 客户端实现。仍在维护的服务器（filesystem、Postgres、Playwright、GitHub）在任何符合规范的客户端下都不需修改即可运行。',
           },
           {
             q: '哪些本地模型对 MCP 支持最好？',
-            a: 'PromptQuorum 没有针对这些模型做过自己的 MCP 基准测试。在 Ollama 模型库中带有 `tools` 标签的候选包括 Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B 或 Qwen3.8 27B、Qwen3 32B、Qwen3-Coder 30B、gpt-oss 20B 和 Llama 3.3 70B。第三方指南报告很小的模型会产生格式错误的 tool call。对比结果见 [2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling-2026)。',
+            a: 'PromptQuorum 没有针对这些模型做过自己的 MCP 基准测试。在 Ollama 模型库中带有 `tools` 标签的候选包括 Gemma 4 31B、GLM-4.7 Flash、Qwen3.6 27B 或 Qwen3.8 27B、Qwen3 32B、Qwen3-Coder 30B、gpt-oss 20B 和 Llama 3.3 70B。第三方指南报告很小的模型会产生格式错误的 tool call。对比结果见 [2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling)。',
           },
           {
             q: 'MCP 安全吗？智能体会不会删除我的文件？',
@@ -2650,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP 在 Windows 下能用吗？',
-            a: '能。Ollama、Goose、Cline、Continue.dev、LM Studio 都能在 Windows 上运行。MCP 服务器作为 Node.js 或 Python 子进程运行；Node.js 把 Windows x64 列为 Tier 1 平台（Node.js BUILDING.md，2026年12月23日读取），Python 文档也有在 Windows 上使用 Python 的指南。常见的平台相关注意点是路径处理——配置中使用正斜杠或正确转义反斜杠。个别服务器在 Windows 上的表现仍可能不同，请逐个测试。',
+            a: '能。Ollama、Goose、Cline、LM Studio 都能在 Windows 上运行。MCP 服务器作为 Node.js 或 Python 子进程运行；Node.js 把 Windows x64 列为 Tier 1 平台（Node.js BUILDING.md，2026年12月23日读取），Python 文档也有在 Windows 上使用 Python 的指南。常见的平台相关注意点是路径处理——配置中使用正斜杠或正确转义反斜杠。个别服务器在 Windows 上的表现仍可能不同，请逐个测试。',
           },
           {
             q: '如何对 MCP tool call 做沙箱？',
@@ -2662,7 +2662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP 与 Ollama 原生协作还是需要 wrapper？',
-            a: '据 PromptQuorum 所查，不能。PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项；Ollama 提供支持 tool calling 的 chat API，其 tool calling 文档描述的是由客户端运行的智能体循环。你需要 MCP 客户端（Goose、Cline、Continue.dev、LM Studio）把这套 API 与 MCP 服务器连接起来：客户端把模型的 tool call 路由到正确的服务器，并把结果送回对话。对你来说，额外的工作只是安装客户端并指向 Ollama。',
+            a: '据 PromptQuorum 所查，不能。PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项；Ollama 提供支持 tool calling 的 chat API，其 tool calling 文档描述的是由客户端运行的智能体循环。你需要 MCP 客户端（Goose、Cline、LM Studio）把这套 API 与 MCP 服务器连接起来：客户端把模型的 tool call 路由到正确的服务器，并把结果送回对话。对你来说，额外的工作只是安装客户端并指向 Ollama。',
           },
           {
             q: 'MCP 与 function calling 的区别是什么？',
@@ -2670,7 +2670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '怎样给 Ollama 添加 MCP 服务器？',
-            a: '不是添加到 Ollama；PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 设置项。你要在 Ollama 前面的客户端里添加服务器。在 Goose 中，运行 `goose configure`，选择 Add Extension，再选 Command-line Extension，然后输入服务器命令（例如 `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`）；快速测试可用 `goose session --with-extension "<command>"`。Cline 和 Continue.dev 有各自的 MCP 设置。请确保 Ollama 运行的是支持 tool calling 的模型，且上下文窗口至少为 64000 token（Ollama 文档对智能体和工具的建议）。',
+            a: '不是添加到 Ollama；PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 设置项。你要在 Ollama 前面的客户端里添加服务器。在 Goose 中，运行 `goose configure`，选择 Add Extension，再选 Command-line Extension，然后输入服务器命令（例如 `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`）；快速测试可用 `goose session --with-extension "<command>"`。Cline 有自己的 MCP 设置。请确保 Ollama 运行的是支持 tool calling 的模型，且上下文窗口至少为 64000 token（Ollama 文档对智能体和工具的建议）。',
           },
           {
             q: '如何用 MCP 让本地 AI 访问我的文件？',
@@ -2686,7 +2686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Claude Desktop 可以配合 Ollama 模型使用吗？',
-            a: '在 macOS 上，据 2026年12月23日读取的 Ollama 文档：Ollama 应用（Settings 中的 Apps）可以把 Claude Desktop 连接到 Ollama 模型，Windows 支持标注为即将推出。PromptQuorum 没有测试这条路线，也无法说明 MCP 服务器在其中的表现。默认情况下，Claude Desktop 连接的是 Anthropic 的云端模型。无论哪种情况，可沿用的都是 MCP 服务器生态：同样的服务器可以配合支持 Ollama 的客户端使用，例如 Goose、Cline、Continue.dev 或 LM Studio，这正是本指南介绍的方案。',
+            a: '在 macOS 上，据 2026年12月23日读取的 Ollama 文档：Ollama 应用（Settings 中的 Apps）可以把 Claude Desktop 连接到 Ollama 模型，Windows 支持标注为即将推出。PromptQuorum 没有测试这条路线，也无法说明 MCP 服务器在其中的表现。默认情况下，Claude Desktop 连接的是 Anthropic 的云端模型。无论哪种情况，可沿用的都是 MCP 服务器生态：同样的服务器可以配合支持 Ollama 的客户端使用，例如 Goose、Cline 或 LM Studio，这正是本指南介绍的方案。',
           },
           {
             q: '哪些官方 MCP 服务器已归档，用什么替代？',
@@ -2694,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '使用本地 MCP 智能体需要遵守《数据安全法》吗？',
-            a: '需要——本地 MCP 可以减少部分合规环节，但不能替代合规评估（不构成法律建议）。《数据安全法》(2021) 对数据分级分类、重要数据出境评估、数据处理者义务有明确要求。云端 LLM 智能体涉及向境外服务商发送数据（涉及数据出境相关的合规评估）、处理活动留痕和安全风险监测与审计。本地 MCP 栈中模型、客户端、所有工具服务器都在企业自有机器运行：第一，LLM 层没有数据出境行为，通常不涉及出境安全评估（浏览器、GitHub 等联网服务器除外）；第二，MCP 客户端的日志（Goose、Cline、Continue.dev；记录内容取决于客户端，请先确认）可作为处理活动留痕的材料；第三，工具权限的分级配置（filesystem 单目录、数据库只读角色、GitHub fine-grained PAT）可作为对照等保 2.0 访问控制要求的材料。但仍需履行：数据本身的合规义务（合法性、目的限定、最短保留）、内部 DPO 或安全负责人审批、定期安全评估。',
+            a: '需要——本地 MCP 可以减少部分合规环节，但不能替代合规评估（不构成法律建议）。《数据安全法》(2021) 对数据分级分类、重要数据出境评估、数据处理者义务有明确要求。云端 LLM 智能体涉及向境外服务商发送数据（涉及数据出境相关的合规评估）、处理活动留痕和安全风险监测与审计。本地 MCP 栈中模型、客户端、所有工具服务器都在企业自有机器运行：第一，LLM 层没有数据出境行为，通常不涉及出境安全评估（浏览器、GitHub 等联网服务器除外）；第二，MCP 客户端的日志（Goose、Cline；记录内容取决于客户端，请先确认）可作为处理活动留痕的材料；第三，工具权限的分级配置（filesystem 单目录、数据库只读角色、GitHub fine-grained PAT）可作为对照等保 2.0 访问控制要求的材料。但仍需履行：数据本身的合规义务（合法性、目的限定、最短保留）、内部 DPO 或安全负责人审批、定期安全评估。',
           },
           {
             q: '本地 MCP 智能体如何满足中国企业的合规要求？',
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28：有哪些变化，对本地 AI 用户意味着什么](/zh/power-local-llm/mcp-spec-changes-local-ai)',
           '[2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling) —— 上面推荐模型（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）的逐项对比基准。',
           '[自治本地智能体确实可用](/zh/power-local-llm/autonomous-local-agents-actually-work) —— 本地 MCP 智能体在长任务上能可靠完成什么、不能做什么的现实检查。',
-          '[Continue.dev vs Cline vs Aider：2026 年最佳本地编码智能体](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) —— 代码形态工作的相邻智能体语境；Cline 与 Continue.dev 也是 MCP 客户端。',
+          '[Continue.dev vs Cline vs Aider：2026 年最佳本地编码智能体](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) —— 代码形态工作的相邻智能体语境；Cline 也是 MCP 客户端；Continue.dev 已停止维护。',
           '[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms) —— 更广 open-weights 生态的模型权威。',
           '[用本地 AI 智能体替代 Zapier](/zh/power-local-llm/replace-zapier-with-local-ai-agents) —— 同一 MCP 栈的工作流自动化框架。',
           '[Power Local LLM 中心](/zh/power-local-llm) —— 完整指南库。',
@@ -2778,10 +2778,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Puedo ejecutar agentes de IA locales con MCP y Ollama?',
         answer:
-          'Sí. Ejecuta Ollama con un modelo con tool calling (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 o Llama 3.3 70B), instala un cliente compatible con MCP (Goose es un CLI directo; Cline, Continue.dev y LM Studio también son clientes MCP) y agrega servidores MCP para las capacidades que necesitas — `filesystem` para archivos, un servidor de Postgres para bases de datos, Playwright MCP para automatización del navegador, el servidor oficial de GitHub para gestionar repositorios. Ollama no tiene un cliente MCP integrado (documentación de Ollama, leída el 23 de diciembre de 2026); añade los servidores en el cliente. Dale al modelo al menos 64 000 tokens de contexto, limita el servidor filesystem a un único directorio, mantén la base de datos en solo lectura por defecto y nunca apruebes automáticamente herramientas de escritura o shell.',
+          'Sí. Ejecuta Ollama con un modelo con tool calling (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 o Llama 3.3 70B), instala un cliente compatible con MCP (Goose es un CLI directo; Cline y LM Studio también son clientes MCP) y agrega servidores MCP para las capacidades que necesitas — `filesystem` para archivos, un servidor de Postgres para bases de datos, Playwright MCP para automatización del navegador, el servidor oficial de GitHub para gestionar repositorios. Ollama no tiene un cliente MCP integrado (documentación de Ollama, leída el 23 de diciembre de 2026); añade los servidores en el cliente. Dale al modelo al menos 64 000 tokens de contexto, limita el servidor filesystem a un único directorio, mantén la base de datos en solo lectura por defecto y nunca apruebes automáticamente herramientas de escritura o shell.',
         bullets: [
           'MCP es abierto y funciona completamente en local — no se necesita Claude Desktop, cuenta de Anthropic ni llamadas a la nube.',
-          'Ollama proporciona el modelo; un cliente MCP (Goose, Cline, Continue.dev, LM Studio) conecta Ollama con los servidores MCP mediante JSON-RPC.',
+          'Ollama proporciona el modelo; un cliente MCP (Goose, Cline, LM Studio) conecta Ollama con los servidores MCP mediante JSON-RPC.',
           'Cuatro tipos de servidor cubren la mayoría de flujos de trabajo reales: filesystem, una base de datos (Postgres), un navegador (Playwright MCP) y GitHub. Los antiguos servidores de referencia de SQLite, PostgreSQL, Puppeteer y GitHub están archivados y ya no se mantienen.',
           'La fiabilidad del tool calling depende del modelo: Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B y Llama 3.3 70B llevan todos la etiqueta `tools` en la biblioteca de Ollama. Guías de terceros informan de tool calls malformados en modelos muy pequeños.',
           'Modelo de seguridad: limita el acceso al filesystem a un directorio, ejecuta los servidores de base de datos en solo lectura y coloca cada herramienta de escritura o shell detrás de una aprobación explícita.',
@@ -2821,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**MCP es un protocolo JSON-RPC 2.0 para herramientas.** Un modelo (a través de un cliente) se conecta a uno o más servidores MCP; cada servidor expone Tools (funciones invocables), Resources (datos legibles) y Prompts (plantillas).',
-          '**Ollama no tiene un cliente MCP integrado — un cliente MCP envuelve Ollama.** PromptQuorum no encontró ninguna página ni ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. Goose (código abierto, repositorio `aaif-goose/goose`) es un agente de CLI y escritorio con soporte nativo de Ollama; Cline, Continue.dev, LM Studio y ollmcp también son clientes MCP. Los servidores se añaden en el cliente, no en Ollama.',
+          '**Ollama no tiene un cliente MCP integrado — un cliente MCP envuelve Ollama.** PromptQuorum no encontró ninguna página ni ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. Goose (código abierto, repositorio `aaif-goose/goose`) es un agente de CLI y escritorio con soporte nativo de Ollama; Cline, LM Studio y ollmcp también son clientes MCP. Los servidores se añaden en el cliente, no en Ollama.',
           '**Cuatro tipos de servidor cubren la mayoría de casos de uso:** `filesystem` (leer/escribir en un directorio aislado, sigue siendo un servidor de referencia mantenido), un servidor de base de datos (Postgres en modo restringido), `@playwright/mcp` (controlar un navegador) y el `github-mcp-server` oficial de GitHub (gestión de repositorios y PRs con un personal access token). Los servidores de referencia de SQLite, PostgreSQL, Puppeteer y GitHub se han archivado y no reciben correcciones.',
           '**La fiabilidad del tool calling depende del modelo.** Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B y Llama 3.3 70B llevan todos la etiqueta `tools` en la biblioteca de Ollama. Guías de terceros informan de tool calls malformados en modelos muy pequeños; prueba tu modelo primero con una tarea sencilla.',
           '**El modelo de seguridad asume que el modelo no es de confianza.** Limita el servidor filesystem a un único directorio, ejecuta el servidor de base de datos con un rol de solo lectura, nunca apruebes automáticamente `execute_command` ni `write_file` y revisa el registro de tu cliente después de sesiones largas.',
@@ -2835,12 +2835,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Protocolo:** JSON-RPC 2.0 sobre stdio (subproceso local) o Streamable HTTP (remoto). El antiguo transporte HTTP+SSE está obsoleto. Los agentes locales usan casi exclusivamente stdio. La revisión actual de la especificación es la 2026-07-28; eliminó el handshake `initialize`, consulta [MCP 2026-07-28: qué cambió y qué significa para la IA local](/es/power-local-llm/mcp-spec-changes-local-ai).',
           '**Origen:** creado por Anthropic como especificación abierta (modelcontextprotocol.io). En `modelcontextprotocol/servers` solo se mantienen unos pocos servidores de referencia (filesystem, git, fetch, memory y otros); SQLite, PostgreSQL, Puppeteer y GitHub pasaron a `servers-archived`. Ahora cada proveedor publica sus propios servidores.',
-          '**Clientes locales:** Goose (código abierto, repositorio `aaif-goose/goose`, CLI y aplicación de escritorio), Cline (extensión de VS Code), Continue.dev (VS Code/JetBrains), LM Studio (aplicación de escritorio, host MCP desde la versión 0.3.17), ollmcp (cliente de terminal para Ollama), más varias herramientas CLI.',
+          '**Clientes locales:** Goose (código abierto, repositorio `aaif-goose/goose`, CLI y aplicación de escritorio), Cline (extensión de VS Code), LM Studio (aplicación de escritorio, host MCP desde la versión 0.3.17), ollmcp (cliente de terminal para Ollama), más varias herramientas CLI.',
           '**Modelos Ollama compatibles:** modelos con la etiqueta `tools` en la biblioteca de Ollama, por ejemplo Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B.',
           '**Ollama y MCP:** en la documentación de Ollama que PromptQuorum leyó el 23 de diciembre de 2026 no aparece ninguna página ni ajuste de MCP (última versión de Ollama leída: v0.40.25, del 19 de diciembre de 2026). La documentación de Ollama recomienda al menos 64 000 tokens de contexto para agentes y herramientas.',
-          '**Node.js:** el servidor filesystem actual (2.5.0, 18 de diciembre de 2026) exige Node 24 o superior en el campo `engines` de npm; Playwright MCP (0.0.88, 17 de diciembre de 2026) exige Node 20 o superior.',
+          '**Node.js:** el servidor filesystem actual (2.6.0, 25 de diciembre de 2026) exige Node 24 o superior en el campo `engines` de npm; Playwright MCP (0.0.88, 17 de diciembre de 2026) exige Node 20 o superior.',
           '**Transporte por defecto de los servidores:** stdio para procesos locales; Streamable HTTP solo cuando necesitas compartir un servidor entre máquinas o agentes.',
-          '**La configuración vive en el cliente:** Goose lee un bloque `extensions` en `~/.config/goose/config.yaml` (o `goose configure`); Cline y Continue.dev tienen sus propios ajustes de MCP. Los campos son la misma idea en todos: nombre del servidor, comando, args, variables de entorno.',
+          '**La configuración vive en el cliente:** Goose lee un bloque `extensions` en `~/.config/goose/config.yaml` (o `goose configure`); Cline tiene sus propios ajustes de MCP. Los campos son la misma idea en todos: nombre del servidor, comando, args, variables de entorno.',
           '**No se necesita Claude Desktop.** El protocolo es abierto e independiente de Claude Desktop; los servidores usados aquí son de código abierto (revisa cada licencia) y funcionan con cualquier cliente compatible.',
         ],
       },
@@ -2896,7 +2896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tres procesos, un protocolo compartido.** El modelo vive en Ollama, el cliente habla MCP y cada servidor expone un pequeño conjunto de herramientas. Cada tool call salta del cliente al servidor, se ejecuta localmente y devuelve JSON.',
         items: [
           '**Ollama** se ejecuta como servicio en segundo plano en `127.0.0.1:11434` y sirve el modelo a través de una API compatible con OpenAI. No tiene un cliente MCP integrado: responde a las completaciones de chat y emite tool calls cuando el modelo los solicita.',
-          '**El cliente MCP** (Goose, Cline, Continue.dev, LM Studio) es el puente. Habla con Ollama para el modelo y con los servidores MCP para las herramientas. Cuando el modelo emite un tool call, el cliente lo enruta al servidor correcto, obtiene el resultado y lo devuelve a la conversación.',
+          '**El cliente MCP** (Goose, Cline, LM Studio) es el puente. Habla con Ollama para el modelo y con los servidores MCP para las herramientas. Cuando el modelo emite un tool call, el cliente lo enruta al servidor correcto, obtiene el resultado y lo devuelve a la conversación.',
           '**Los servidores MCP** son subprocesos independientes, uno por capacidad. Hablan JSON-RPC 2.0 sobre stdio. Cada servidor anuncia una lista de Tools, Resources y Prompts; el cliente los combina en la superficie de herramientas que se presenta al modelo.',
           '**El transporte stdio mantiene todo en local.** El servidor es iniciado por el cliente, se comunica a través de su stdin/stdout y termina cuando el cliente termina. Nada va por la red a menos que el servidor mismo abra una conexión (el servidor de navegador sí lo hace; los servidores de filesystem y base de datos no).',
           '**El modelo ve una lista plana de herramientas.** Desde la perspectiva del modelo no hay servidores — solo una lista de nombres de herramientas como `filesystem.read_text_file`, `playwright.browser_navigate`, `github.create_pull_request`. El cliente gestiona el enrutamiento.',
@@ -2904,18 +2904,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'La arquitectura es idéntica a la de Claude Desktop. Las diferencias son el modelo (un modelo Ollama local en lugar de Claude) y el cliente (Goose/Cline/Continue.dev/LM Studio en lugar de Claude Desktop). Los servidores MCP son los mismos servidores — puedes ejecutar el servidor filesystem bajo Claude Desktop hoy y seguirá funcionando sin cambios bajo Goose mañana.',
+            text: 'La arquitectura es idéntica a la de Claude Desktop. Las diferencias son el modelo (un modelo Ollama local en lugar de Claude) y el cliente (Goose/Cline/LM Studio en lugar de Claude Desktop). Los servidores MCP son los mismos servidores — puedes ejecutar el servidor filesystem bajo Claude Desktop hoy y seguirá funcionando sin cambios bajo Goose mañana.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-es.svg',
         imageCaption:
-          'Diagrama de arquitectura MCP: Ollama sirve el modelo local, un cliente MCP (Goose, Cline, Continue.dev o LM Studio) conecta con servidores MCP vía stdio usando JSON-RPC 2.0, y cuatro tipos de servidor — sistema de archivos, base de datos, navegador y GitHub — exponen las herramientas reales.',
+          'Diagrama de arquitectura MCP: Ollama sirve el modelo local, un cliente MCP (Goose, Cline o LM Studio) conecta con servidores MCP vía stdio usando JSON-RPC 2.0, y cuatro tipos de servidor — sistema de archivos, base de datos, navegador y GitHub — exponen las herramientas reales.',
       },
       setup: {
         id: 'setup',
         title: 'Configuración: Ollama + Goose paso a paso',
         content:
-          '**Goose es un camino directo hacia un agente MCP local funcional.** Es un agente de código abierto (originario de Block, hoy desarrollado en `aaif-goose/goose`) con un CLI, una aplicación de escritorio (la documentación de Ollama menciona Goose Desktop y Goose CLI) y soporte nativo de [Ollama](https://ollama.com/), una interfaz de chat interactiva y un único archivo de configuración para todos tus servidores [Model Context Protocol (MCP)](https://modelcontextprotocol.io/). Continue.dev, Cline y LM Studio también funcionan; consulta la sección de otros clientes más abajo.',
+          '**Goose es un camino directo hacia un agente MCP local funcional.** Es un agente de código abierto (originario de Block, hoy desarrollado en `aaif-goose/goose`) con un CLI, una aplicación de escritorio (la documentación de Ollama menciona Goose Desktop y Goose CLI) y soporte nativo de [Ollama](https://ollama.com/), una interfaz de chat interactiva y un único archivo de configuración para todos tus servidores [Model Context Protocol (MCP)](https://modelcontextprotocol.io/). Cline y LM Studio también funcionan; consulta la sección de otros clientes más abajo.',
         items: [
           '**Paso 1 — instala Ollama.** Descárgalo desde [ollama.com/download](https://ollama.com/) (macOS/Windows/Linux). Confirma que el servicio está corriendo con `curl http://127.0.0.1:11434/api/tags`.',
           '**Paso 2 — descarga un modelo con tool calling.** Elige uno con la etiqueta `tools`: Gemma 4 31B (`gemma4:31b`), GLM-4.7 Flash (`glm-4.7-flash`), Qwen3.6 27B (`qwen3.6:27b`), Qwen3 32B (`qwen3:32b`), gpt-oss 20B (`gpt-oss:20b`) o Llama 3.3 70B (`llama3.3:70b`). Las descargas de 27B–32B rondan los 18–20 GB; eso deja poco margen para un contexto largo en una GPU de 24 GB o un Mac de 32 GB, así que comprueba `ollama ps` tras la primera ejecución.',
@@ -2930,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Si ya usas Cline o Continue.dev, omite Goose y úsalos — ambos son clientes MCP. Cada uno tiene sus propios ajustes de MCP (consulta su documentación para el archivo exacto); el modelo y los servidores son los mismos, solo cambian la aplicación host y el formato de su configuración.',
+            text: 'Si ya usas Cline, puedes usarlo en lugar de Goose: es un cliente MCP con sus propios ajustes de MCP (consulta su documentación para el archivo exacto). El modelo y los servidores son los mismos, solo cambian la aplicación host y el formato de su configuración.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-es.svg',
@@ -2947,6 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp** ([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama), licencia MIT) es un cliente de terminal para Ollama. Se instala con `uv tool install --upgrade ollmcp` o `pip install --upgrade ollmcp`. Admite servidores stdio, SSE y Streamable HTTP y pide confirmación antes de cada llamada a una herramienta (human-in-the-loop, activado por defecto, se alterna con `/hil`). La última versión del repositorio era la 0.35.1 (30 de septiembre de 2026).',
           '**Agentes de código con `ollama launch`.** La [página de integraciones de Ollama](https://docs.ollama.com/integrations) lista agentes que Ollama puede configurar por ti, entre ellos Claude Code, OpenCode, Cline CLI, Codex CLI y Goose. Los servidores MCP se configuran en cada agente, no en Ollama.',
           '**MCPHost** (`mark3labs/mcphost`), un cliente de línea de comandos en Go que usan tutoriales antiguos de Ollama con MCP, está archivado en GitHub. Prefiere un cliente mantenido.',
+          '**Continue.dev** ya no se mantiene: su [repositorio](https://github.com/continuedev/continue) indica que es de solo lectura y que la versión 2.0.0 (junio de 2026) fue la última; no lo elijas para una instalación nueva.',
           '**Ollama Web Search como servidor MCP.** La [documentación de Ollama Web Search](https://docs.ollama.com/capabilities/web-search) incluye un servidor MCP de ejemplo (`web-search-mcp.py` en los ejemplos de `ollama-python`) que funciona con Cline, Codex y Goose. Llama a `https://ollama.com/api/web_search` con un `OLLAMA_API_KEY`, así que cada búsqueda sale de tu máquina; no es una herramienta local.',
         ],
       },
@@ -2954,9 +2955,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Servidor Filesystem: leer y escribir en un directorio aislado',
         content:
-          '**El servidor filesystem es el primero en instalar y el más fácil de limitar de forma segura.** Su versión actual (2.5.0, publicada el 18 de diciembre de 2026) expone `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` y más — todo restringido a una o más rutas en la allow-list.',
+          '**El servidor filesystem es el primero en instalar y el más fácil de limitar de forma segura.** Su versión actual (2.6.0, publicada el 25 de diciembre de 2026) expone `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` y más — todo restringido a una o más rutas en la allow-list.',
         items: [
-          '**Instalación:** el servidor de referencia es `@modelcontextprotocol/server-filesystem`, ejecutado mediante `npx -y` (sin instalación global). La versión actual exige Node.js 24 o superior en el campo `engines` de npm; comprueba antes `node --version`. Es uno de los servidores de referencia que siguen mantenidos y responde por stdio tanto a clientes de la revisión 2026-07-28 como a clientes antiguos con `initialize`. Goose, Cline y Continue.dev lo inician desde su configuración.',
+          '**Instalación:** el servidor de referencia es `@modelcontextprotocol/server-filesystem`, ejecutado mediante `npx -y` (sin instalación global). La versión actual exige Node.js 24 o superior en el campo `engines` de npm; comprueba antes `node --version`. Es uno de los servidores de referencia que siguen mantenidos y responde por stdio tanto a clientes de la revisión 2026-07-28 como a clientes antiguos con `initialize`. Goose y Cline lo inician desde su configuración.',
           '**Rutas en la allow-list:** el servidor acepta uno o más argumentos de directorio y rechaza operaciones fuera de ellos. Siempre pasa una ruta explícita y estrecha — nunca `~` ni `/`.',
           '**Herramientas expuestas (README, leído el 23 de diciembre de 2026):** `read_text_file` (`read_file` es un alias obsoleto), `read_media_file`, `read_multiple_files`, `write_file`, `append_file`, `edit_file`, `create_directory`, `list_directory`, `list_directory_with_sizes`, `directory_tree`, `search_files`, `move_file`, `copy_file`, `delete_file`, `delete_directory`, `get_file_info` y `list_allowed_directories`. El modelo las ve como `filesystem.read_text_file` y así sucesivamente. Las herramientas de borrado piden tu confirmación.',
           '**Modo de solo lectura:** el servidor tiene los flags `--read-only` y `--read-only-dir` (sintaxis en el README). Úsalos cuando el agente solo deba leer. `directory_tree` devuelve un árbol JSON para que el modelo se oriente, y `search_files` hace una búsqueda recursiva.',
@@ -3042,7 +3043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Limita el servidor filesystem a un directorio.** Nunca `~` ni `/`. Elige una carpeta `agent-workspace/` y pon copias de los archivos que el agente necesita tocar. Si el agente falla a través de este servidor, el daño queda en esa carpeta; otros servidores tienen su propio alcance.',
           '**Ejecuta los servidores de base de datos en solo lectura por defecto.** Un rol `agent_ro` dedicado con permisos solo de `SELECT` y un statement timeout de 30 segundos evita escrituras accidentales con ese rol (no impide la fuga de lo que el rol puede leer).',
-          '**Coloca cada herramienta de escritura o shell detrás de una aprobación explícita.** La especificación de MCP dice que siempre DEBERÍA haber una persona con la posibilidad de denegar las llamadas a herramientas. Goose, Cline y Continue.dev admiten reglas de aprobación por herramienta. Permite las herramientas de lectura por defecto; requiere aprobación para `write_file`, `edit_file`, `execute_command`, `create_pull_request` y cualquier acción del navegador que envíe formularios.',
+          '**Coloca cada herramienta de escritura o shell detrás de una aprobación explícita.** La especificación de MCP dice que siempre DEBERÍA haber una persona con la posibilidad de denegar las llamadas a herramientas. Goose y Cline admiten reglas de aprobación por herramienta. Permite las herramientas de lectura por defecto; requiere aprobación para `write_file`, `edit_file`, `execute_command`, `create_pull_request` y cualquier acción del navegador que envíe formularios.',
           '**Revisa los registros.** La especificación de MCP dice que los clientes DEBERÍAN registrar el uso de herramientas; lo que registra realmente tu cliente varía, así que comprueba qué escribe antes de fiarte de ello. Tras una sesión larga, busca en el registro acciones que no esperabas.',
           '**Limita el acceso de terceros con tokens de alcance estrecho.** PATs de GitHub limitados a dos repositorios de prueba. Roles de Postgres de solo lectura. Sesiones de navegador sin credenciales. El modelo eventualmente intentará cosas que no anticipaste; los límites de lo que puede hacer no deben depender de que el modelo lo haga bien.',
           '**Todo lo que lee el agente es una entrada no confiable.** Una página web, un issue o un archivo puede contener instrucciones dirigidas al modelo (inyección de prompts). No puedes limitar lo que el agente lee, así que limita lo que puede hacer: flags de solo lectura, tokens estrechos y aprobación para cada escritura.',
@@ -3064,7 +3065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Capa', 'Claude Desktop', 'Ollama local + Goose'],
         rows: [
           { 'Capa': 'Modelo', 'Claude Desktop': 'Claude (Anthropic, en la nube) por defecto', 'Ollama local + Goose': 'Gemma 4, GLM-4.7, Qwen3 o Llama 3.3 (local)' },
-          { 'Capa': 'Cliente', 'Claude Desktop': 'Aplicación Claude Desktop', 'Ollama local + Goose': 'Goose, Cline, Continue.dev o LM Studio' },
+          { 'Capa': 'Cliente', 'Claude Desktop': 'Aplicación Claude Desktop', 'Ollama local + Goose': 'Goose, Cline o LM Studio' },
           { 'Capa': 'Servidores', 'Claude Desktop': 'Los mismos servidores MCP', 'Ollama local + Goose': 'Los mismos servidores MCP' },
           { 'Capa': 'Protocolo', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama local + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Capa': 'Costo por solicitud', 'Claude Desktop': 'Gasto de API por token', 'Ollama local + Goose': '0 € de API; hardware y electricidad por tu cuenta' },
@@ -3097,7 +3098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**El function calling** es la capacidad del lado del LLM: el modelo emite un objeto JSON estructurado que describe el nombre de la herramienta y los argumentos. Las herramientas de OpenAI, las de Anthropic y la API de tool call de Ollama usan la misma idea con formatos de wire ligeramente diferentes.',
           '**MCP** se sitúa por encima: estandariza cómo se describen, descubren, invocan y devuelven las herramientas entre procesos. Un modelo con function calling por sí solo no sabe nada de tu filesystem; un servidor MCP hace disponibles las operaciones de filesystem, el cliente las mapea a la API de function calling del modelo y el modelo puede llamarlas.',
-          '**El beneficio es la interoperabilidad.** Escribe el servidor filesystem una vez; Claude Desktop, Goose, Cline, Continue.dev y LM Studio lo usan todos sin cambios. Cambia el modelo de Claude a Gemma 4; el servidor no cambia.',
+          '**El beneficio es la interoperabilidad.** Escribe el servidor filesystem una vez; Claude Desktop, Goose, Cline y LM Studio lo usan todos sin cambios. Cambia el modelo de Claude a Gemma 4; el servidor no cambia.',
           '**Puedes hacer agentes con function calling puro.** Reimplementarás manejadores de filesystem, base de datos y navegador por proyecto. Con MCP, esas son dependencias listas para usar.',
           '**Para scripts puntuales, el function calling puro es más sencillo.** Para cualquier cosa que quieras reutilizar entre proyectos o modelos, MCP suele ser el camino de menor esfuerzo, porque los servidores ya existen.',
         ],
@@ -3114,7 +3115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Error 6: asumir que el agente tiene criterio.** No lo tiene. El modelo no tiene concepto de "esta es la base de datos de producción" o "este PR va a desplegarse". Los permisos son tu única barrera.',
           '**Error 7: instalar todos los servidores de referencia desde el principio.** Más herramientas = prompt de sistema más grande = selección de herramientas más lenta y menos fiable. Empieza con `filesystem`. Añade los demás solo cuando tengas un flujo de trabajo que los necesite.',
           '**Error 8: instalar servidores de referencia archivados de tutoriales antiguos.** Los paquetes npm `@modelcontextprotocol/server-postgres`, `-puppeteer` y `-github` figuran como obsoletos en npm ("Archived and unmaintained; no security guarantees", leído el 23 de diciembre de 2026) y el servidor de SQLite está archivado. Algunas guías antiguas también nombran paquetes npm (`server-sqlite`, `server-playwright`); una consulta de PromptQuorum al registro de npm el 23 de diciembre de 2026 devolvió un 404 para los nombres `@modelcontextprotocol/` de ambos. Usa los servidores mantenidos indicados arriba.',
-          '**Error 9: poner la configuración de MCP en Ollama.** PromptQuorum no encontró ningún ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. Los servidores se configuran en el cliente (`extensions` en Goose, los ajustes de MCP de Cline o Continue.dev).',
+          '**Error 9: poner la configuración de MCP en Ollama.** PromptQuorum no encontró ningún ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. Los servidores se configuran en el cliente (`extensions` en Goose, los ajustes de MCP de Cline).',
           '**Error 10: no comprobar que la herramienta se ejecutó.** Un modelo puede responder de memoria y parecer correcto. Guarda un valor solo en un archivo y pregunta por él (paso 6) antes de fiarte de una configuración.',
         ],
       },
@@ -3149,7 +3150,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Documentación de Goose](https://goose-docs.ai/docs/getting-started/installation) — Instalación del CLI, configuración del proveedor Ollama, sintaxis de configuración de extensiones (servidores MCP).',
           '[Biblioteca de modelos Ollama](https://ollama.com/library) — Modelos locales disponibles, indicadores de soporte de tool calling y niveles de cuantización referenciados en esta guía.',
           '[Repositorio GitHub de Cline](https://github.com/cline/cline) — Implementación del cliente MCP para VS Code, panel de servidores MCP.',
-          '[Documentación de Continue.dev](https://docs.continue.dev/) — Referencia del bloque de configuración `mcpServers` para el cliente Continue.dev.',
         ],
       },
       faq: {
@@ -3158,15 +3158,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Qué es MCP y por qué importa para la IA local?',
-            a: 'Model Context Protocol (MCP) es un protocolo abierto JSON-RPC 2.0 que permite que un cliente (Goose, Cline, Continue.dev, LM Studio, Claude Desktop) conecte un modelo de lenguaje a servidores de herramientas de manera uniforme. Importa para la IA local porque estandariza la capa que convierte un modelo de chat en un agente — escribe un servidor de herramientas una vez y úsalo bajo cualquier cliente y cualquier modelo, incluido un modelo Ollama local. Sin MCP, cada proyecto reinventa las herramientas de archivo/base de datos/navegador contra su propio cliente.',
+            a: 'Model Context Protocol (MCP) es un protocolo abierto JSON-RPC 2.0 que permite que un cliente (Goose, Cline, LM Studio, Claude Desktop) conecte un modelo de lenguaje a servidores de herramientas de manera uniforme. Importa para la IA local porque estandariza la capa que convierte un modelo de chat en un agente — escribe un servidor de herramientas una vez y úsalo bajo cualquier cliente y cualquier modelo, incluido un modelo Ollama local. Sin MCP, cada proyecto reinventa las herramientas de archivo/base de datos/navegador contra su propio cliente.',
           },
           {
             q: '¿MCP funciona sin Claude Desktop?',
-            a: 'Sí. El protocolo es abierto y completamente independiente de Claude Desktop. Goose, Cline, Continue.dev y LM Studio ofrecen implementaciones de cliente MCP que funcionan con modelos Ollama locales. Los servidores mantenidos (filesystem, Postgres, Playwright, GitHub) funcionan sin cambios bajo cualquier cliente compatible.',
+            a: 'Sí. El protocolo es abierto y completamente independiente de Claude Desktop. Goose, Cline y LM Studio ofrecen implementaciones de cliente MCP que funcionan con modelos Ollama locales. Los servidores mantenidos (filesystem, Postgres, Playwright, GitHub) funcionan sin cambios bajo cualquier cliente compatible.',
           },
           {
             q: '¿Qué modelos locales soportan MCP mejor?',
-            a: 'PromptQuorum no ha ejecutado un benchmark propio de MCP con estos modelos. Los candidatos con la etiqueta `tools` en la biblioteca de Ollama son Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B o Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B y Llama 3.3 70B. Guías de terceros informan de tool calls malformados en modelos muy pequeños. Para resultados comparados, consulta [Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling-2026).',
+            a: 'PromptQuorum no ha ejecutado un benchmark propio de MCP con estos modelos. Los candidatos con la etiqueta `tools` en la biblioteca de Ollama son Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B o Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B y Llama 3.3 70B. Guías de terceros informan de tool calls malformados en modelos muy pequeños. Para resultados comparados, consulta [Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling).',
           },
           {
             q: '¿Es seguro MCP? ¿Puede el agente borrar mis archivos?',
@@ -3178,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Funciona MCP en Windows?',
-            a: 'Sí. Ollama, Goose, Cline, Continue.dev y LM Studio todos funcionan en Windows. Los servidores MCP se ejecutan como subprocesos de Node.js o Python; Node.js incluye Windows x64 como plataforma de nivel 1 (Node.js BUILDING.md, leído el 23 de diciembre de 2026) y la documentación de Python tiene una guía para usar Python en Windows. Un detalle habitual específico de la plataforma es el manejo de rutas — usa barras inclinadas hacia adelante en la configuración o escapa correctamente las barras invertidas. Algunos servidores pueden comportarse distinto en Windows, así que prueba cada uno.',
+            a: 'Sí. Ollama, Goose, Cline y LM Studio todos funcionan en Windows. Los servidores MCP se ejecutan como subprocesos de Node.js o Python; Node.js incluye Windows x64 como plataforma de nivel 1 (Node.js BUILDING.md, leído el 23 de diciembre de 2026) y la documentación de Python tiene una guía para usar Python en Windows. Un detalle habitual específico de la plataforma es el manejo de rutas — usa barras inclinadas hacia adelante en la configuración o escapa correctamente las barras invertidas. Algunos servidores pueden comportarse distinto en Windows, así que prueba cada uno.',
           },
           {
             q: '¿Cómo pongo en sandbox las tool calls de MCP?',
@@ -3190,7 +3190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿MCP funciona con Ollama de forma nativa o necesito un wrapper?',
-            a: 'Hasta donde PromptQuorum pudo comprobar, no. La documentación de Ollama que PromptQuorum leyó el 23 de diciembre de 2026 no contiene ninguna página ni ajuste de MCP; Ollama sirve una API de chat con tool calling, y su documentación de tool calling describe un bucle de agente que ejecuta un cliente. Necesitas un cliente MCP (Goose, Cline, Continue.dev, LM Studio) que conecte esa API con los servidores MCP: enruta los tool calls del modelo al servidor correcto y devuelve los resultados a la conversación. Desde tu perspectiva, el trabajo adicional se reduce a instalar el cliente y apuntarlo a Ollama.',
+            a: 'Hasta donde PromptQuorum pudo comprobar, no. La documentación de Ollama que PromptQuorum leyó el 23 de diciembre de 2026 no contiene ninguna página ni ajuste de MCP; Ollama sirve una API de chat con tool calling, y su documentación de tool calling describe un bucle de agente que ejecuta un cliente. Necesitas un cliente MCP (Goose, Cline, LM Studio) que conecte esa API con los servidores MCP: enruta los tool calls del modelo al servidor correcto y devuelve los resultados a la conversación. Desde tu perspectiva, el trabajo adicional se reduce a instalar el cliente y apuntarlo a Ollama.',
           },
           {
             q: '¿Cuál es la diferencia entre MCP y function calling?',
@@ -3198,7 +3198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo añado un servidor MCP a Ollama?',
-            a: 'No se añade a Ollama; PromptQuorum no encontró ningún ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. El servidor se añade en el cliente que se sitúa delante de Ollama. En Goose, ejecuta `goose configure`, elige Add Extension y luego Command-line Extension, e introduce el comando del servidor (por ejemplo `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); para una prueba rápida usa `goose session --with-extension "<command>"`. Cline y Continue.dev tienen sus propios ajustes de MCP. Asegúrate de que Ollama ejecute un modelo con tool calling y una ventana de contexto de al menos 64 000 tokens, como recomienda la documentación de Ollama para agentes y herramientas.',
+            a: 'No se añade a Ollama; PromptQuorum no encontró ningún ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. El servidor se añade en el cliente que se sitúa delante de Ollama. En Goose, ejecuta `goose configure`, elige Add Extension y luego Command-line Extension, e introduce el comando del servidor (por ejemplo `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); para una prueba rápida usa `goose session --with-extension "<command>"`. Cline tiene sus propios ajustes de MCP. Asegúrate de que Ollama ejecute un modelo con tool calling y una ventana de contexto de al menos 64 000 tokens, como recomienda la documentación de Ollama para agentes y herramientas.',
           },
           {
             q: '¿Cómo conecto una IA local a mis archivos con MCP?',
@@ -3214,7 +3214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar Claude Desktop con modelos de Ollama?',
-            a: 'En macOS, según la documentación de Ollama leída el 23 de diciembre de 2026: la app de Ollama (Ajustes, luego Apps) puede conectar Claude Desktop con modelos de Ollama; la compatibilidad con Windows figura como próxima. PromptQuorum no ha probado esa vía y no puede decir cómo se comportan los servidores MCP a través de ella. Por defecto, Claude Desktop habla con los modelos en la nube de Anthropic. En ambos casos se traslada el ecosistema de servidores MCP: los mismos servidores funcionan con un cliente que admita Ollama, como Goose, Cline, Continue.dev o LM Studio, que es la configuración que describe esta guía.',
+            a: 'En macOS, según la documentación de Ollama leída el 23 de diciembre de 2026: la app de Ollama (Ajustes, luego Apps) puede conectar Claude Desktop con modelos de Ollama; la compatibilidad con Windows figura como próxima. PromptQuorum no ha probado esa vía y no puede decir cómo se comportan los servidores MCP a través de ella. Por defecto, Claude Desktop habla con los modelos en la nube de Anthropic. En ambos casos se traslada el ecosistema de servidores MCP: los mismos servidores funcionan con un cliente que admita Ollama, como Goose, Cline o LM Studio, que es la configuración que describe esta guía.',
           },
           {
             q: '¿Qué servidores MCP oficiales están archivados y qué los sustituye?',
@@ -3229,7 +3229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28: qué cambió y qué significa para la IA local](/es/power-local-llm/mcp-spec-changes-local-ai)',
           '[Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling) — benchmarks comparativos para los modelos recomendados arriba (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Los agentes locales autónomos realmente funcionan](/es/power-local-llm/autonomous-local-agents-actually-work) — una verificación de la realidad sobre lo que un agente MCP local puede y no puede hacer de forma fiable en una tarea de larga duración.',
-          '[Continue.dev vs Cline vs Aider: el mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adyacente para trabajo orientado al código; Cline y Continue.dev también son clientes MCP.',
+          '[Continue.dev vs Cline vs Aider: el mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adyacente para trabajo orientado al código; Cline también es un cliente MCP; Continue.dev ya no se mantiene.',
           '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms) — referencia de modelos para el panorama más amplio de pesos abiertos.',
           '[Reemplaza Zapier con agentes de IA locales](/es/power-local-llm/replace-zapier-with-local-ai-agents) — marco de automatización de flujos de trabajo para el mismo stack MCP.',
           '[Hub de Power Local LLM](/es/power-local-llm) — biblioteca completa de guías.',
@@ -3311,10 +3311,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Posso executar agentes de IA locais com MCP e Ollama?',
         answer:
-          'Sim. Execute o Ollama com um modelo com tool calling (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 ou Llama 3.3 70B), instale um cliente compatível com MCP (o Goose é um CLI direto; Cline, Continue.dev e LM Studio também são clientes MCP) e adicione servidores MCP para as capacidades que você precisa — `filesystem` para arquivos, um servidor Postgres para bancos de dados, o Playwright MCP para automação de navegador e o servidor oficial do GitHub para gestão de repositórios. O Ollama não tem um cliente MCP integrado (documentação do Ollama, lida em 23 de dezembro de 2026); adicione os servidores no cliente. Dê ao modelo pelo menos 64 000 tokens de contexto, limite o servidor filesystem a um único diretório, mantenha o banco de dados em somente leitura por padrão e nunca aprove automaticamente ferramentas de escrita ou shell.',
+          'Sim. Execute o Ollama com um modelo com tool calling (Gemma 4, GLM-4.7, Qwen3.6, Qwen3 ou Llama 3.3 70B), instale um cliente compatível com MCP (o Goose é um CLI direto; Cline e LM Studio também são clientes MCP) e adicione servidores MCP para as capacidades que você precisa — `filesystem` para arquivos, um servidor Postgres para bancos de dados, o Playwright MCP para automação de navegador e o servidor oficial do GitHub para gestão de repositórios. O Ollama não tem um cliente MCP integrado (documentação do Ollama, lida em 23 de dezembro de 2026); adicione os servidores no cliente. Dê ao modelo pelo menos 64 000 tokens de contexto, limite o servidor filesystem a um único diretório, mantenha o banco de dados em somente leitura por padrão e nunca aprove automaticamente ferramentas de escrita ou shell.',
         bullets: [
           'MCP é aberto e funciona completamente em local — não é necessário Claude Desktop, conta Anthropic nem chamadas à nuvem.',
-          'Ollama fornece o modelo; um cliente MCP (Goose, Cline, Continue.dev, LM Studio) conecta o Ollama com os servidores MCP via JSON-RPC.',
+          'Ollama fornece o modelo; um cliente MCP (Goose, Cline, LM Studio) conecta o Ollama com os servidores MCP via JSON-RPC.',
           'Quatro tipos de servidor cobrem a maioria dos fluxos de trabalho reais: filesystem, um banco de dados (Postgres), um navegador (Playwright MCP) e GitHub. Os antigos servidores de referência de SQLite, PostgreSQL, Puppeteer e GitHub estão arquivados e não são mais mantidos.',
           'A confiabilidade do tool calling depende do modelo: Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B e Llama 3.3 70B têm todos a tag `tools` na biblioteca do Ollama. Guias de terceiros relatam tool calls malformados em modelos muito pequenos.',
           'Modelo de segurança: limite o acesso ao filesystem a um diretório, execute os servidores de banco de dados em somente leitura e coloque cada ferramenta de escrita ou shell atrás de uma aprovação explícita.',
@@ -3354,7 +3354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**MCP é um protocolo JSON-RPC 2.0 para ferramentas.** Um modelo (via um cliente) se conecta a um ou mais servidores MCP; cada servidor expõe Tools (funções invocáveis), Resources (dados legíveis) e Prompts (templates).',
-          '**O Ollama não tem um cliente MCP integrado — um cliente MCP envolve o Ollama.** A PromptQuorum não encontrou nenhuma página nem configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. O Goose (open source, repositório `aaif-goose/goose`) é um agente de CLI e desktop com suporte nativo ao Ollama; Cline, Continue.dev, LM Studio e ollmcp também são clientes MCP. Você adiciona os servidores no cliente, não no Ollama.',
+          '**O Ollama não tem um cliente MCP integrado — um cliente MCP envolve o Ollama.** A PromptQuorum não encontrou nenhuma página nem configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. O Goose (open source, repositório `aaif-goose/goose`) é um agente de CLI e desktop com suporte nativo ao Ollama; Cline, LM Studio e ollmcp também são clientes MCP. Você adiciona os servidores no cliente, não no Ollama.',
           '**Quatro tipos de servidor cobrem a maioria dos casos de uso:** `filesystem` (ler/escrever em um diretório isolado, ainda um servidor de referência mantido), um servidor de banco de dados (Postgres em modo restrito), `@playwright/mcp` (controlar um navegador) e o `github-mcp-server` oficial do GitHub (gestão de repositórios e PRs com um personal access token). Os servidores de referência de SQLite, PostgreSQL, Puppeteer e GitHub foram arquivados e não recebem correções.',
           '**A confiabilidade do tool calling depende do modelo.** Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B e Llama 3.3 70B têm todos a tag `tools` na biblioteca do Ollama. Guias de terceiros relatam tool calls malformados em modelos muito pequenos; teste seu modelo primeiro com uma tarefa simples.',
           '**O modelo de segurança assume que o modelo não é confiável.** Limite o servidor filesystem a um único diretório, execute o servidor de banco de dados com um role de somente leitura, nunca aprove automaticamente ferramentas como `execute_command` ou `write_file` e revise o log do seu cliente após sessões longas.',
@@ -3368,12 +3368,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Protocolo:** JSON-RPC 2.0 sobre stdio (subprocesso local) ou Streamable HTTP (remoto). O antigo transporte HTTP+SSE está obsoleto. Os agentes locais usam quase exclusivamente stdio. A revisão atual da especificação é 2026-07-28; ela removeu o handshake `initialize`, veja [MCP 2026-07-28: o que mudou e o que isso significa para IA local](/pt/power-local-llm/mcp-spec-changes-local-ai).',
           '**Origem:** criado pela Anthropic como especificação aberta (modelcontextprotocol.io). Apenas alguns servidores de referência ainda são mantidos em `modelcontextprotocol/servers` (filesystem, git, fetch, memory e outros); SQLite, PostgreSQL, Puppeteer e GitHub foram movidos para `servers-archived`. Hoje os fornecedores publicam seus próprios servidores.',
-          '**Clientes locais:** Goose (open source, repositório `aaif-goose/goose`, CLI e aplicativo de desktop), Cline (extensão do VS Code), Continue.dev (VS Code/JetBrains), LM Studio (aplicativo de desktop, host MCP desde a versão 0.3.17), ollmcp (cliente de terminal para o Ollama), mais várias ferramentas CLI.',
+          '**Clientes locais:** Goose (open source, repositório `aaif-goose/goose`, CLI e aplicativo de desktop), Cline (extensão do VS Code), LM Studio (aplicativo de desktop, host MCP desde a versão 0.3.17), ollmcp (cliente de terminal para o Ollama), mais várias ferramentas CLI.',
           '**Modelos Ollama compatíveis:** modelos com a tag `tools` na biblioteca do Ollama, por exemplo Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B.',
           '**Ollama e MCP:** na documentação do Ollama que a PromptQuorum leu em 23 de dezembro de 2026 não aparece nenhuma página nem configuração de MCP (última versão do Ollama lida: v0.40.25, de 19 de dezembro de 2026). A documentação do Ollama recomenda pelo menos 64 000 tokens de contexto para agentes e ferramentas.',
-          '**Node.js:** o servidor filesystem atual (2.5.0, 18 de dezembro de 2026) exige Node 24 ou superior no campo `engines` do npm; o Playwright MCP (0.0.88, 17 de dezembro de 2026) exige Node 20 ou superior.',
+          '**Node.js:** o servidor filesystem atual (2.6.0, 25 de dezembro de 2026) exige Node 24 ou superior no campo `engines` do npm; o Playwright MCP (0.0.88, 17 de dezembro de 2026) exige Node 20 ou superior.',
           '**Transporte padrão dos servidores:** stdio para processos locais; Streamable HTTP apenas quando você precisa compartilhar um servidor entre máquinas ou agentes.',
-          '**A configuração vive no cliente:** o Goose lê um bloco `extensions` em `~/.config/goose/config.yaml` (ou `goose configure`); Cline e Continue.dev têm suas próprias configurações de MCP. Os campos têm a mesma ideia em todos: nome do servidor, comando, args, variáveis de ambiente.',
+          '**A configuração vive no cliente:** o Goose lê um bloco `extensions` em `~/.config/goose/config.yaml` (ou `goose configure`); Cline tem suas próprias configurações de MCP. Os campos têm a mesma ideia em todos: nome do servidor, comando, args, variáveis de ambiente.',
           '**Claude Desktop não é necessário.** O protocolo é aberto e independente do Claude Desktop; os servidores usados aqui são open source (confira a licença de cada um) e funcionam com qualquer cliente compatível.',
         ],
       },
@@ -3429,7 +3429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Três processos, um protocolo compartilhado.** O modelo vive no Ollama, o cliente fala MCP e cada servidor expõe um pequeno conjunto de ferramentas. Cada tool call salta do cliente para o servidor, é executado localmente e retorna JSON.',
         items: [
           '**Ollama** roda como serviço em segundo plano em `127.0.0.1:11434` e serve o modelo via uma API compatível com OpenAI. Não tem um cliente MCP integrado: responde às completações de chat e emite tool calls quando o modelo os solicita.',
-          '**O cliente MCP** (Goose, Cline, Continue.dev, LM Studio) é a ponte. Fala com o Ollama para o modelo e com os servidores MCP para as ferramentas. Quando o modelo emite um tool call, o cliente o roteia para o servidor correto, obtém o resultado e o retorna à conversa.',
+          '**O cliente MCP** (Goose, Cline, LM Studio) é a ponte. Fala com o Ollama para o modelo e com os servidores MCP para as ferramentas. Quando o modelo emite um tool call, o cliente o roteia para o servidor correto, obtém o resultado e o retorna à conversa.',
           '**Os servidores MCP** são subprocessos independentes, um por capacidade. Falam JSON-RPC 2.0 sobre stdio. Cada servidor anuncia uma lista de Tools, Resources e Prompts; o cliente os combina na superfície de ferramentas que é apresentada ao modelo.',
           '**O transporte stdio mantém tudo local.** O servidor é iniciado pelo cliente, se comunica via seu stdin/stdout e termina quando o cliente termina. Nada vai pela rede a menos que o servidor em si abra uma conexão (o servidor de navegador o faz; os servidores de filesystem e banco de dados não).',
           '**O modelo vê uma lista plana de ferramentas.** Da perspectiva do modelo não há servidores — apenas uma lista de nomes de ferramentas como `filesystem.read_text_file`, `playwright.browser_navigate`, `github.create_pull_request`. O cliente gerencia o roteamento.',
@@ -3437,18 +3437,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'A arquitetura é idêntica à do Claude Desktop. As diferenças são o modelo (um modelo Ollama local em vez do Claude) e o cliente (Goose/Cline/Continue.dev/LM Studio em vez do Claude Desktop). Os servidores MCP são os mesmos — você pode rodar o servidor filesystem sob o Claude Desktop hoje e ele continuará rodando sem mudanças sob o Goose amanhã.',
+            text: 'A arquitetura é idêntica à do Claude Desktop. As diferenças são o modelo (um modelo Ollama local em vez do Claude) e o cliente (Goose/Cline/LM Studio em vez do Claude Desktop). Os servidores MCP são os mesmos — você pode rodar o servidor filesystem sob o Claude Desktop hoje e ele continuará rodando sem mudanças sob o Goose amanhã.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-pt.svg',
         imageCaption:
-          'Diagrama de arquitetura MCP: o Ollama fornece o modelo local, um cliente MCP (Goose, Cline, Continue.dev ou LM Studio) faz a ponte com servidores MCP via stdio usando JSON-RPC 2.0, e quatro tipos de servidor — filesystem, banco de dados, navegador e GitHub — expõem as ferramentas reais.',
+          'Diagrama de arquitetura MCP: o Ollama fornece o modelo local, um cliente MCP (Goose, Cline ou LM Studio) faz a ponte com servidores MCP via stdio usando JSON-RPC 2.0, e quatro tipos de servidor — filesystem, banco de dados, navegador e GitHub — expõem as ferramentas reais.',
       },
       setup: {
         id: 'setup',
         title: 'Configuração: Ollama + Goose passo a passo',
         content:
-          '**O Goose é um caminho direto para um agente MCP local funcional.** É um agente open source (originalmente do Block, hoje desenvolvido em `aaif-goose/goose`) com um CLI, um aplicativo de desktop (a documentação do Ollama cita o Goose Desktop e o Goose CLI) e suporte nativo ao [Ollama](https://ollama.com/), uma interface de chat interativa e um único arquivo de configuração para todos os seus servidores do [Model Context Protocol (MCP)](https://modelcontextprotocol.io/). Continue.dev, Cline e LM Studio também funcionam; veja a seção sobre outros clientes abaixo.',
+          '**O Goose é um caminho direto para um agente MCP local funcional.** É um agente open source (originalmente do Block, hoje desenvolvido em `aaif-goose/goose`) com um CLI, um aplicativo de desktop (a documentação do Ollama cita o Goose Desktop e o Goose CLI) e suporte nativo ao [Ollama](https://ollama.com/), uma interface de chat interativa e um único arquivo de configuração para todos os seus servidores do [Model Context Protocol (MCP)](https://modelcontextprotocol.io/). Cline e LM Studio também funcionam; veja a seção sobre outros clientes abaixo.',
         items: [
           '**Passo 1 — instale o Ollama.** Baixe em [ollama.com/download](https://ollama.com/) (macOS/Windows/Linux). Confirme que o serviço está rodando com `curl http://127.0.0.1:11434/api/tags`.',
           '**Passo 2 — baixe um modelo com tool calling.** Escolha um com a tag `tools`: Gemma 4 31B (`gemma4:31b`), GLM-4.7 Flash (`glm-4.7-flash`), Qwen3.6 27B (`qwen3.6:27b`), Qwen3 32B (`qwen3:32b`), gpt-oss 20B (`gpt-oss:20b`) ou Llama 3.3 70B (`llama3.3:70b`). Os downloads de 27B–32B ficam em torno de 18–20 GB; isso deixa pouca folga para um contexto longo em uma GPU de 24 GB ou em um Mac de 32 GB, então confira `ollama ps` após a primeira execução.',
@@ -3463,7 +3463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Se você já usa Cline ou Continue.dev, pule o Goose e use-os — ambos são clientes MCP. Cada um tem suas próprias configurações de MCP (consulte a documentação para saber o arquivo exato); o modelo e os servidores são os mesmos, só mudam o aplicativo host e o formato de configuração.',
+            text: 'Se você já usa o Cline, pode usá-lo no lugar do Goose: ele é um cliente MCP com suas próprias configurações de MCP (consulte a documentação para saber o arquivo exato). O modelo e os servidores são os mesmos, só mudam o aplicativo host e o formato de configuração.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-pt.svg',
@@ -3480,6 +3480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp** ([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama), licença MIT) é um cliente de terminal para o Ollama. Instala-se com `uv tool install --upgrade ollmcp` ou `pip install --upgrade ollmcp`. Suporta servidores stdio, SSE e Streamable HTTP e pede confirmação antes de cada chamada de ferramenta (human-in-the-loop, ativado por padrão, alterna-se com `/hil`). A última versão no repositório era a 0.35.1 (30 de setembro de 2026).',
           '**Agentes de código com `ollama launch`.** A [página de integrações do Ollama](https://docs.ollama.com/integrations) lista agentes que o Ollama pode configurar para você, entre eles Claude Code, OpenCode, Cline CLI, Codex CLI e Goose. Os servidores MCP são configurados em cada agente, não no Ollama.',
           '**MCPHost** (`mark3labs/mcphost`), um cliente de linha de comando em Go usado por tutoriais antigos de Ollama com MCP, está arquivado no GitHub. Prefira um cliente mantido.',
+          '**Continue.dev** não é mais mantido: o [repositório](https://github.com/continuedev/continue) informa que está somente para leitura e que a versão 2.0.0 (junho de 2026) foi a última; não o escolha para uma instalação nova.',
           '**Ollama Web Search como servidor MCP.** A [documentação do Ollama Web Search](https://docs.ollama.com/capabilities/web-search) inclui um servidor MCP de exemplo (`web-search-mcp.py` nos exemplos do `ollama-python`) que funciona com Cline, Codex e Goose. Ele chama `https://ollama.com/api/web_search` com uma `OLLAMA_API_KEY`, então cada busca sai da sua máquina; não é uma ferramenta local.',
         ],
       },
@@ -3487,9 +3488,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Servidor Filesystem: ler e escrever em um diretório isolado',
         content:
-          '**O servidor filesystem é o primeiro a instalar e o mais fácil de limitar com segurança.** Sua versão atual (2.5.0, publicada em 18 de dezembro de 2026) expõe `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` e mais — tudo restrito a um ou mais caminhos na allowlist.',
+          '**O servidor filesystem é o primeiro a instalar e o mais fácil de limitar com segurança.** Sua versão atual (2.6.0, publicada em 25 de dezembro de 2026) expõe `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` e mais — tudo restrito a um ou mais caminhos na allowlist.',
         items: [
-          '**Instalação:** o servidor de referência é `@modelcontextprotocol/server-filesystem`, executado via `npx -y` (sem instalação global). A versão atual exige Node.js 24 ou superior no campo `engines` do npm; confira antes com `node --version`. É um dos servidores de referência que ainda são mantidos e responde por stdio tanto a clientes da revisão 2026-07-28 quanto a clientes antigos com `initialize`. Goose, Cline e Continue.dev o iniciam a partir da configuração.',
+          '**Instalação:** o servidor de referência é `@modelcontextprotocol/server-filesystem`, executado via `npx -y` (sem instalação global). A versão atual exige Node.js 24 ou superior no campo `engines` do npm; confira antes com `node --version`. É um dos servidores de referência que ainda são mantidos e responde por stdio tanto a clientes da revisão 2026-07-28 quanto a clientes antigos com `initialize`. Goose e Cline o iniciam a partir da configuração.',
           '**Caminhos na allowlist:** o servidor aceita um ou mais argumentos de diretório e rejeita operações fora deles. Sempre passe um caminho explícito e estreito — nunca `~` nem `/`.',
           '**Ferramentas expostas (README, lido em 23 de dezembro de 2026):** `read_text_file` (`read_file` é um alias obsoleto), `read_media_file`, `read_multiple_files`, `write_file`, `append_file`, `edit_file`, `create_directory`, `list_directory`, `list_directory_with_sizes`, `directory_tree`, `search_files`, `move_file`, `copy_file`, `delete_file`, `delete_directory`, `get_file_info` e `list_allowed_directories`. O modelo as vê como `filesystem.read_text_file` e assim por diante. As ferramentas de exclusão pedem a sua confirmação.',
           '**Modo somente leitura:** o servidor tem os flags `--read-only` e `--read-only-dir` (sintaxe no README). Use-os quando o agente só precisar ler. `directory_tree` retorna uma árvore JSON para o modelo se orientar, e `search_files` faz uma busca recursiva.',
@@ -3575,7 +3576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Limite o servidor filesystem a um diretório.** Nunca `~` nem `/`. Escolha uma pasta `agent-workspace/` e coloque cópias dos arquivos que o agente precisa tocar. Se o agente falhar por este servidor, o dano fica nessa pasta; outros servidores têm alcance próprio.',
           '**Execute os servidores de banco de dados em somente leitura por padrão.** Um role `agent_ro` dedicado com permissões apenas de `SELECT` e um statement timeout de 30 segundos evita gravações acidentais por esse role (não impede o vazamento do que o role pode ler).',
-          '**Coloque cada ferramenta de escrita ou shell atrás de uma aprovação explícita.** A especificação do MCP diz que uma pessoa DEVERIA sempre poder negar as chamadas de ferramentas. Goose, Cline e Continue.dev admitem regras de aprovação por ferramenta. Permita as ferramentas de leitura por padrão; exija aprovação para `write_file`, `edit_file`, `execute_command`, `create_pull_request` e qualquer ação do navegador que envie formulários.',
+          '**Coloque cada ferramenta de escrita ou shell atrás de uma aprovação explícita.** A especificação do MCP diz que uma pessoa DEVERIA sempre poder negar as chamadas de ferramentas. Goose e Cline admitem regras de aprovação por ferramenta. Permita as ferramentas de leitura por padrão; exija aprovação para `write_file`, `edit_file`, `execute_command`, `create_pull_request` e qualquer ação do navegador que envie formulários.',
           '**Revise os logs.** A especificação do MCP diz que os clientes DEVERIAM registrar o uso de ferramentas; o que o seu cliente registra de fato varia, então confira o que ele grava antes de confiar nisso. Após uma sessão longa, procure no log ações que você não esperava.',
           '**Limite o acesso de terceiros com tokens de escopo estreito.** PATs do GitHub limitados a dois repositórios de teste. Roles de Postgres de somente leitura. Sessões de navegador sem credenciais. O modelo acabará tentando coisas que você não previu; os limites do que ele pode fazer não devem depender de ele acertar.',
           '**Tudo que o agente lê é entrada não confiável.** Uma página web, um issue ou um arquivo pode conter instruções dirigidas ao modelo (injeção de prompt). Você não consegue limitar o que o agente lê, então limite o que ele pode fazer: flags somente leitura, tokens estreitos e aprovação para toda escrita.',
@@ -3597,7 +3598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Camada', 'Claude Desktop', 'Ollama local + Goose'],
         rows: [
           { 'Camada': 'Modelo', 'Claude Desktop': 'Claude (Anthropic, na nuvem) por padrão', 'Ollama local + Goose': 'Gemma 4, GLM-4.7, Qwen3 ou Llama 3.3 (local)' },
-          { 'Camada': 'Cliente', 'Claude Desktop': 'Aplicativo Claude Desktop', 'Ollama local + Goose': 'Goose, Cline, Continue.dev ou LM Studio' },
+          { 'Camada': 'Cliente', 'Claude Desktop': 'Aplicativo Claude Desktop', 'Ollama local + Goose': 'Goose, Cline ou LM Studio' },
           { 'Camada': 'Servidores', 'Claude Desktop': 'Os mesmos servidores MCP', 'Ollama local + Goose': 'Os mesmos servidores MCP' },
           { 'Camada': 'Protocolo', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama local + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Camada': 'Custo por solicitação', 'Claude Desktop': 'Gasto de API por token', 'Ollama local + Goose': 'R$ 0 de API; hardware e energia por sua conta' },
@@ -3630,7 +3631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**O function calling** é a capacidade do lado do LLM: o modelo emite um objeto JSON estruturado descrevendo o nome da ferramenta e os argumentos. As tools da OpenAI, as tools da Anthropic e a API de tool calls do Ollama usam a mesma ideia, com formatos de wire ligeiramente diferentes.',
           '**O MCP** fica acima: padroniza como as ferramentas são descritas, descobertas, invocadas e retornadas entre processos. Um modelo com function calling, por si só, não sabe nada sobre o seu filesystem; um servidor MCP disponibiliza as operações de arquivo, o cliente as mapeia para a API de function calling do modelo, e o modelo passa a poder chamá-las.',
-          '**O benefício é a interoperabilidade.** Escreva o servidor filesystem uma vez; Claude Desktop, Goose, Cline, Continue.dev e LM Studio todos o usam sem mudanças. Troque o modelo de Claude para Gemma 4; o servidor não muda.',
+          '**O benefício é a interoperabilidade.** Escreva o servidor filesystem uma vez; Claude Desktop, Goose, Cline e LM Studio todos o usam sem mudanças. Troque o modelo de Claude para Gemma 4; o servidor não muda.',
           '**Você pode fazer agentes com function calling puro.** Você reimplementará handlers de filesystem, banco de dados e navegador por projeto. Com MCP, essas são dependências prontas para uso.',
           '**Para scripts pontuais, o function calling puro é mais simples.** Para qualquer coisa que queira reutilizar entre projetos ou modelos, o MCP costuma ser o caminho de menor esforço, porque os servidores já existem.',
         ],
@@ -3647,7 +3648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Erro 6: assumir que o agente tem julgamento.** Não tem. O modelo não tem conceito de "este é o banco de dados de produção" ou "este PR vai ser implantado". As permissões são sua única barreira.',
           '**Erro 7: instalar todos os servidores de referência desde o início.** Mais ferramentas = prompt de sistema maior = seleção de ferramentas mais lenta e menos confiável. Comece com `filesystem`. Adicione os demais apenas quando tiver um fluxo de trabalho que os precise.',
           '**Erro 8: instalar servidores de referência arquivados a partir de tutoriais antigos.** Os pacotes npm `@modelcontextprotocol/server-postgres`, `-puppeteer` e `-github` estão marcados como obsoletos no npm ("Archived and unmaintained; no security guarantees", lido em 23 de dezembro de 2026) e o servidor SQLite está arquivado. Alguns guias antigos também citam pacotes npm (`server-sqlite`, `server-playwright`); uma consulta do PromptQuorum ao registro do npm em 23 de dezembro de 2026 retornou 404 para os nomes `@modelcontextprotocol/` de ambos. Use os servidores mantidos citados acima.',
-          '**Erro 9: colocar a configuração de MCP no Ollama.** A PromptQuorum não encontrou nenhuma configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. Os servidores são configurados no cliente (`extensions` do Goose, configurações de MCP do Cline ou do Continue.dev).',
+          '**Erro 9: colocar a configuração de MCP no Ollama.** A PromptQuorum não encontrou nenhuma configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. Os servidores são configurados no cliente (`extensions` do Goose, configurações de MCP do Cline).',
           '**Erro 10: não verificar se a ferramenta rodou.** Um modelo pode responder de memória e parecer correto. Guarde um valor apenas em um arquivo e pergunte por ele (passo 6) antes de confiar em uma configuração.',
         ],
       },
@@ -3682,7 +3683,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Documentação do Goose](https://goose-docs.ai/docs/getting-started/installation) — Instalação do CLI, configuração do provedor Ollama, sintaxe de configuração de extensões (servidores MCP).',
           '[Biblioteca de modelos Ollama](https://ollama.com/library) — Modelos locais disponíveis, indicadores de suporte de tool calling e níveis de quantização referenciados neste guia.',
           '[Repositório GitHub do Cline](https://github.com/cline/cline) — Implementação do cliente MCP para VS Code, painel de servidores MCP.',
-          '[Documentação do Continue.dev](https://docs.continue.dev/) — Referência do bloco de configuração `mcpServers` para o cliente Continue.dev.',
         ],
       },
       faq: {
@@ -3691,15 +3691,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O que é MCP e por que importa para a IA local?',
-            a: 'O Model Context Protocol (MCP) é um protocolo aberto JSON-RPC 2.0 que permite que um cliente (Goose, Cline, Continue.dev, LM Studio, Claude Desktop) conecte um modelo de linguagem a servidores de ferramentas de forma uniforme. Importa para a IA local porque padroniza a camada que converte um modelo de chat em um agente — escreva um servidor de ferramentas uma vez e use-o sob qualquer cliente e qualquer modelo, incluindo um modelo Ollama local. Sem o MCP, cada projeto reinventa as ferramentas de arquivo/banco de dados/navegador para o seu próprio cliente.',
+            a: 'O Model Context Protocol (MCP) é um protocolo aberto JSON-RPC 2.0 que permite que um cliente (Goose, Cline, LM Studio, Claude Desktop) conecte um modelo de linguagem a servidores de ferramentas de forma uniforme. Importa para a IA local porque padroniza a camada que converte um modelo de chat em um agente — escreva um servidor de ferramentas uma vez e use-o sob qualquer cliente e qualquer modelo, incluindo um modelo Ollama local. Sem o MCP, cada projeto reinventa as ferramentas de arquivo/banco de dados/navegador para o seu próprio cliente.',
           },
           {
             q: 'O MCP funciona sem Claude Desktop?',
-            a: 'Sim. O protocolo é aberto e completamente independente do Claude Desktop. Goose, Cline, Continue.dev e LM Studio oferecem implementações de cliente MCP que funcionam com modelos Ollama locais. Os servidores mantidos (filesystem, Postgres, Playwright, GitHub) funcionam sem mudanças sob qualquer cliente compatível.',
+            a: 'Sim. O protocolo é aberto e completamente independente do Claude Desktop. Goose, Cline e LM Studio oferecem implementações de cliente MCP que funcionam com modelos Ollama locais. Os servidores mantidos (filesystem, Postgres, Playwright, GitHub) funcionam sem mudanças sob qualquer cliente compatível.',
           },
           {
             q: 'Quais modelos locais suportam MCP melhor?',
-            a: 'A PromptQuorum não executou um benchmark próprio de MCP com esses modelos. Os candidatos com a tag `tools` na biblioteca do Ollama são Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B ou Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B e Llama 3.3 70B. Guias de terceiros relatam tool calls malformados em modelos muito pequenos. Para resultados comparados, veja [Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling-2026).',
+            a: 'A PromptQuorum não executou um benchmark próprio de MCP com esses modelos. Os candidatos com a tag `tools` na biblioteca do Ollama são Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B ou Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B e Llama 3.3 70B. Guias de terceiros relatam tool calls malformados em modelos muito pequenos. Para resultados comparados, veja [Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling).',
           },
           {
             q: 'O MCP é seguro? O agente pode excluir meus arquivos?',
@@ -3711,7 +3711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O MCP funciona no Windows?',
-            a: 'Sim. Ollama, Goose, Cline, Continue.dev e LM Studio todos funcionam no Windows. Os servidores MCP rodam como subprocessos de Node.js ou Python; o Node.js lista o Windows x64 como plataforma de nível 1 (Node.js BUILDING.md, lido em 23 de dezembro de 2026) e a documentação do Python tem um guia de uso do Python no Windows. Um detalhe comum específico da plataforma é o tratamento de caminhos — use barras para frente na configuração ou escape corretamente as barras invertidas. Alguns servidores podem se comportar de forma diferente no Windows, então teste cada um.',
+            a: 'Sim. Ollama, Goose, Cline e LM Studio todos funcionam no Windows. Os servidores MCP rodam como subprocessos de Node.js ou Python; o Node.js lista o Windows x64 como plataforma de nível 1 (Node.js BUILDING.md, lido em 23 de dezembro de 2026) e a documentação do Python tem um guia de uso do Python no Windows. Um detalhe comum específico da plataforma é o tratamento de caminhos — use barras para frente na configuração ou escape corretamente as barras invertidas. Alguns servidores podem se comportar de forma diferente no Windows, então teste cada um.',
           },
           {
             q: 'Como faço sandbox das tool calls do MCP?',
@@ -3723,7 +3723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O MCP funciona com o Ollama nativamente ou precisa de um wrapper?',
-            a: 'Até onde a PromptQuorum conseguiu verificar, não. A documentação do Ollama que a PromptQuorum leu em 23 de dezembro de 2026 não tem nenhuma página nem configuração de MCP; o Ollama serve uma API de chat com tool calling, e a sua documentação de tool calling descreve um loop de agente que um cliente executa. Você precisa de um cliente MCP (Goose, Cline, Continue.dev, LM Studio) que conecte essa API aos servidores MCP: ele roteia os tool calls do modelo para o servidor correto e devolve os resultados à conversa. Do seu lado, o trabalho extra se resume a instalar o cliente e apontá-lo para o Ollama.',
+            a: 'Até onde a PromptQuorum conseguiu verificar, não. A documentação do Ollama que a PromptQuorum leu em 23 de dezembro de 2026 não tem nenhuma página nem configuração de MCP; o Ollama serve uma API de chat com tool calling, e a sua documentação de tool calling descreve um loop de agente que um cliente executa. Você precisa de um cliente MCP (Goose, Cline, LM Studio) que conecte essa API aos servidores MCP: ele roteia os tool calls do modelo para o servidor correto e devolve os resultados à conversa. Do seu lado, o trabalho extra se resume a instalar o cliente e apontá-lo para o Ollama.',
           },
           {
             q: 'Qual é a diferença entre MCP e function calling?',
@@ -3731,7 +3731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como adicionar um servidor MCP ao Ollama?',
-            a: 'Você não o adiciona ao Ollama; a PromptQuorum não encontrou nenhuma configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. Você adiciona o servidor no cliente que fica na frente do Ollama. No Goose, execute `goose configure`, escolha Add Extension e depois Command-line Extension, e informe o comando do servidor (por exemplo `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); para um teste rápido, use `goose session --with-extension "<command>"`. Cline e Continue.dev têm suas próprias configurações de MCP. Garanta que o Ollama execute um modelo com tool calling e uma janela de contexto de pelo menos 64 000 tokens, como a documentação do Ollama recomenda para agentes e ferramentas.',
+            a: 'Você não o adiciona ao Ollama; a PromptQuorum não encontrou nenhuma configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. Você adiciona o servidor no cliente que fica na frente do Ollama. No Goose, execute `goose configure`, escolha Add Extension e depois Command-line Extension, e informe o comando do servidor (por exemplo `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`); para um teste rápido, use `goose session --with-extension "<command>"`. Cline tem suas próprias configurações de MCP. Garanta que o Ollama execute um modelo com tool calling e uma janela de contexto de pelo menos 64 000 tokens, como a documentação do Ollama recomenda para agentes e ferramentas.',
           },
           {
             q: 'Como conecto uma IA local aos meus arquivos com MCP?',
@@ -3747,7 +3747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usar o Claude Desktop com modelos do Ollama?',
-            a: 'No macOS, segundo a documentação do Ollama lida em 23 de dezembro de 2026: o app do Ollama (Configurações, depois Apps) pode conectar o Claude Desktop a modelos do Ollama; o suporte ao Windows aparece como em breve. A PromptQuorum não testou esse caminho e não sabe dizer como os servidores MCP se comportam por ele. Por padrão, o Claude Desktop conversa com os modelos na nuvem da Anthropic. Nos dois casos, o que se aproveita é o ecossistema de servidores MCP: os mesmos servidores funcionam com um cliente que suporte o Ollama, como Goose, Cline, Continue.dev ou LM Studio, que é a configuração descrita neste guia.',
+            a: 'No macOS, segundo a documentação do Ollama lida em 23 de dezembro de 2026: o app do Ollama (Configurações, depois Apps) pode conectar o Claude Desktop a modelos do Ollama; o suporte ao Windows aparece como em breve. A PromptQuorum não testou esse caminho e não sabe dizer como os servidores MCP se comportam por ele. Por padrão, o Claude Desktop conversa com os modelos na nuvem da Anthropic. Nos dois casos, o que se aproveita é o ecossistema de servidores MCP: os mesmos servidores funcionam com um cliente que suporte o Ollama, como Goose, Cline ou LM Studio, que é a configuração descrita neste guia.',
           },
           {
             q: 'Quais servidores MCP oficiais foram arquivados e o que os substitui?',
@@ -3762,7 +3762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28: o que mudou e o que isso significa para IA local](/pt/power-local-llm/mcp-spec-changes-local-ai)',
           '[Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling) — benchmarks comparativos para os modelos recomendados acima (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Os agentes locais autônomos realmente funcionam](/pt/power-local-llm/autonomous-local-agents-actually-work) — uma verificação da realidade sobre o que um agente MCP local pode e não pode fazer de forma confiável em uma tarefa de longa duração.',
-          '[Continue.dev vs Cline vs Aider: o melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adjacente para trabalho orientado a código; Cline e Continue.dev também são clientes MCP.',
+          '[Continue.dev vs Cline vs Aider: o melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adjacente para trabalho orientado a código; Cline também é um cliente MCP; o Continue.dev não é mais mantido.',
           '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — referência de modelos para o panorama mais amplo de pesos abertos.',
           '[Substitua o Zapier com agentes de IA locais](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — framework de automação de fluxos de trabalho para o mesmo stack MCP.',
           '[Hub de Power Local LLM](/pt/power-local-llm) — biblioteca completa de guias.',
@@ -3845,10 +3845,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يمكنني تشغيل وكلاء ذكاء اصطناعي محلياً مع MCP وOllama؟',
         answer:
-          'نعم. شغّل Ollama مع نموذج يدعم استدعاء الأدوات (Gemma 4 أو GLM-4.7 أو Qwen3.6 أو Qwen3 أو Llama 3.3 70B)، وثبّت عميلاً يدعم MCP (Goose أداة سطر أوامر مباشرة؛ وCline وContinue.dev وLM Studio عملاء MCP أيضاً)، وأضف خوادم MCP للقدرات التي تريدها — `filesystem` للملفات، وخادم Postgres لقواعد البيانات، وPlaywright MCP لأتمتة المتصفح، والخادم الرسمي من GitHub لإدارة المستودعات. Ollama لا يملك عميل MCP مدمجاً (لم تجد PromptQuorum أي صفحة أو إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026)؛ لذا تضيف الخوادم في العميل. امنح النموذج سياقاً لا يقل عن 64,000 توكن، واعزل خادم الملفات في دليل واحد، وأبقِ خادم قاعدة البيانات في وضع القراءة فقط افتراضياً، ولا توافق تلقائياً على أدوات الكتابة أو shell.',
+          'نعم. شغّل Ollama مع نموذج يدعم استدعاء الأدوات (Gemma 4 أو GLM-4.7 أو Qwen3.6 أو Qwen3 أو Llama 3.3 70B)، وثبّت عميلاً يدعم MCP (Goose أداة سطر أوامر مباشرة؛ وCline وLM Studio عملاء MCP أيضاً)، وأضف خوادم MCP للقدرات التي تريدها — `filesystem` للملفات، وخادم Postgres لقواعد البيانات، وPlaywright MCP لأتمتة المتصفح، والخادم الرسمي من GitHub لإدارة المستودعات. Ollama لا يملك عميل MCP مدمجاً (لم تجد PromptQuorum أي صفحة أو إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026)؛ لذا تضيف الخوادم في العميل. امنح النموذج سياقاً لا يقل عن 64,000 توكن، واعزل خادم الملفات في دليل واحد، وأبقِ خادم قاعدة البيانات في وضع القراءة فقط افتراضياً، ولا توافق تلقائياً على أدوات الكتابة أو shell.',
         bullets: [
           'MCP مفتوح ويعمل بالكامل محلياً — لا Claude Desktop، لا حساب Anthropic، لا استدعاءات سحابية مطلوبة.',
-          'Ollama يوفر النموذج؛ وعميل MCP (Goose أو Cline أو Continue.dev أو LM Studio) يربط Ollama بخوادم MCP عبر JSON-RPC.',
+          'Ollama يوفر النموذج؛ وعميل MCP (Goose أو Cline أو LM Studio) يربط Ollama بخوادم MCP عبر JSON-RPC.',
           'أربعة أنواع من الخوادم تغطي معظم سير العمل الحقيقية: filesystem، وقاعدة بيانات (Postgres)، ومتصفح (Playwright MCP)، وGitHub. أما الخوادم المرجعية القديمة لـSQLite وPostgreSQL وPuppeteer وGitHub فقد أُرشفت ولم تعد مُصانة.',
           'موثوقية استدعاء الأدوات تعتمد على النموذج: Gemma 4 31B وGLM-4.7 Flash وQwen3.6 27B وQwen3 32B وQwen3-Coder 30B وLlama 3.3 70B تحمل جميعها وسم `tools` في مكتبة Ollama. وتفيد أدلة من أطراف ثالثة بوجود tool calls مشوّهة في النماذج الصغيرة جداً.',
           'نموذج الأمان: قيّد وصول filesystem بدليل واحد، وشغّل خوادم قاعدة البيانات في وضع القراءة فقط، وضع كل أداة كتابة أو shell خلف موافقة صريحة.',
@@ -3887,8 +3887,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MCP بروتوكول JSON-RPC 2.0 للأدوات.** يتصل النموذج (عبر عميل) بخادم MCP واحد أو أكثر؛ يعرض كل خادم Tools (دوال قابلة للاستدعاء) وResources (بيانات قابلة للقراءة) وPrompts (قوالب). صيغة النقل واحدة سواء كان العميل Claude Desktop أو Goose أو Cline أو Continue.dev أو LM Studio.',
-          '**Ollama لا يملك عميل MCP مدمجاً — عميل MCP هو الذي يحيط بـOllama.** لم تجد PromptQuorum أي صفحة أو إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. Goose (مفتوح المصدر، المستودع `aaif-goose/goose`) وكيل سطر أوامر وسطح مكتب بدعم أصلي لـOllama؛ وCline وContinue.dev وLM Studio وollmcp عملاء MCP أيضاً. تضيف الخوادم في العميل، لا في Ollama.',
+          '**MCP بروتوكول JSON-RPC 2.0 للأدوات.** يتصل النموذج (عبر عميل) بخادم MCP واحد أو أكثر؛ يعرض كل خادم Tools (دوال قابلة للاستدعاء) وResources (بيانات قابلة للقراءة) وPrompts (قوالب). صيغة النقل واحدة سواء كان العميل Claude Desktop أو Goose أو Cline أو LM Studio.',
+          '**Ollama لا يملك عميل MCP مدمجاً — عميل MCP هو الذي يحيط بـOllama.** لم تجد PromptQuorum أي صفحة أو إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. Goose (مفتوح المصدر، المستودع `aaif-goose/goose`) وكيل سطر أوامر وسطح مكتب بدعم أصلي لـOllama؛ وCline وLM Studio وollmcp عملاء MCP أيضاً. تضيف الخوادم في العميل، لا في Ollama.',
           '**أربعة أنواع من الخوادم تغطي معظم الحالات:** `filesystem` (قراءة/كتابة دليل معزول، وما زال خادماً مرجعياً مُصاناً)، وخادم قاعدة بيانات (Postgres في الوضع المقيَّد)، و`@playwright/mcp` (للتحكم في المتصفح)، و`github-mcp-server` الرسمي من GitHub (إدارة المستودعات وPRs بتوكن وصول شخصي). أما الخوادم المرجعية لـSQLite وPostgreSQL وPuppeteer وGitHub فقد أُرشفت ولا تتلقى أي إصلاحات.',
           '**موثوقية استدعاء الأدوات تعتمد على النموذج.** Gemma 4 31B وGLM-4.7 Flash وQwen3.6 27B وQwen3 32B وQwen3-Coder 30B وLlama 3.3 70B تحمل جميعها وسم `tools` في مكتبة Ollama. وتفيد أدلة من أطراف ثالثة بوجود tool calls مشوّهة في النماذج الصغيرة جداً؛ لذا اختبر نموذجك أولاً بمهمة بسيطة.',
           '**نموذج الأمان يفترض أن النموذج غير موثوق.** اعزل خادم filesystem في دليل واحد، وشغّل خادم قاعدة البيانات بدور للقراءة فقط، ولا توافق تلقائياً على أدوات `execute_command` أو `write_file`، وراجع سجل عميلك بعد الجلسات الطويلة.',
@@ -3902,12 +3902,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**البروتوكول:** JSON-RPC 2.0 عبر stdio (عملية فرعية محلية) أو Streamable HTTP (عن بُعد). نقل HTTP+SSE الأقدم مهجور. يستخدم الوكلاء المحليون stdio تقريباً حصراً. المراجعة الحالية للمواصفة هي 2026-07-28؛ وقد أزالت مصافحة `initialize`، راجع [MCP 2026-07-28: ما الذي تغيّر وماذا يعني لمستخدمي الذكاء الاصطناعي المحلي](/ar/power-local-llm/mcp-spec-changes-local-ai).',
           '**الأصل:** أنشأته Anthropic كمواصفة مفتوحة (modelcontextprotocol.io). لا يزال عدد قليل فقط من الخوادم المرجعية مُصاناً في `modelcontextprotocol/servers` (filesystem وgit وfetch وmemory وغيرها)؛ أما SQLite وPostgreSQL وPuppeteer وGitHub فقد انتقلت إلى `servers-archived`. والموردون يشحنون الآن خوادمهم الخاصة.',
-          '**العملاء المحليون:** Goose (مفتوح المصدر، المستودع `aaif-goose/goose`، سطر أوامر وتطبيق سطح مكتب)، وCline (امتداد VS Code)، وContinue.dev (VS Code/JetBrains)، وLM Studio (تطبيق سطح مكتب، مضيف MCP منذ الإصدار 0.3.17)، وollmcp (عميل طرفية لـOllama)، إضافة إلى عدة أدوات سطر أوامر.',
+          '**العملاء المحليون:** Goose (مفتوح المصدر، المستودع `aaif-goose/goose`، سطر أوامر وتطبيق سطح مكتب)، وCline (امتداد VS Code)، وLM Studio (تطبيق سطح مكتب، مضيف MCP منذ الإصدار 0.3.17)، وollmcp (عميل طرفية لـOllama)، إضافة إلى عدة أدوات سطر أوامر.',
           '**نماذج Ollama المتوافقة:** النماذج الحاملة وسم `tools` في مكتبة Ollama، مثل Gemma 4 31B وGLM-4.7 Flash وQwen3.6 27B وQwen3 32B وQwen3-Coder 30B وgpt-oss 20B وLlama 3.3 70B.',
           '**Ollama وMCP:** في وثائق Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026 لا تظهر أي صفحة أو إعداد لـMCP (آخر إصدار من Ollama قُرئ: v0.40.25 بتاريخ 19 ديسمبر 2026). توصي وثائق Ollama بسياق لا يقل عن 64,000 توكن للوكلاء والأدوات.',
-          '**Node.js:** يشترط خادم filesystem الحالي (2.5.0، 18 ديسمبر 2026) Node 24 أو أحدث في حقل `engines` في npm؛ ويشترط Playwright MCP (0.0.88، 17 ديسمبر 2026) Node 20 أو أحدث.',
+          '**Node.js:** يشترط خادم filesystem الحالي (2.6.0، 25 ديسمبر 2026) Node 24 أو أحدث في حقل `engines` في npm؛ ويشترط Playwright MCP (0.0.88، 17 ديسمبر 2026) Node 20 أو أحدث.',
           '**النقل الافتراضي للخوادم:** stdio للعمليات المحلية؛ وStreamable HTTP فقط عندما تحتاج إلى مشاركة خادم بين أجهزة أو وكلاء.',
-          '**الإعداد يقع في العميل:** يقرأ Goose كتلة `extensions` في `~/.config/goose/config.yaml` (أو عبر `goose configure`)؛ وCline وContinue.dev لهما إعدادات MCP خاصة بهما. الحقول هي الفكرة نفسها في كل مكان: اسم الخادم، والأمر، والمعطيات، ومتغيرات البيئة.',
+          '**الإعداد يقع في العميل:** يقرأ Goose كتلة `extensions` في `~/.config/goose/config.yaml` (أو عبر `goose configure`)؛ وCline له إعدادات MCP خاصة به. الحقول هي الفكرة نفسها في كل مكان: اسم الخادم، والأمر، والمعطيات، ومتغيرات البيئة.',
           '**لا يلزم Claude Desktop.** البروتوكول مفتوح ومستقل عن Claude Desktop؛ والخوادم المستخدمة هنا مفتوحة المصدر (تحقق من ترخيص كل منها) وتعمل مع أي عميل متوافق.',
         ],
       },
@@ -3963,7 +3963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ثلاث عمليات وبروتوكول مشترك واحد.** يعيش النموذج في Ollama، ويتحدث العميل MCP، ويعرض كل خادم مجموعة صغيرة من الأدوات. كل استدعاء أداة ينتقل من العميل إلى الخادم، وينفَّذ محلياً، ويعيد JSON.',
         items: [
           '**Ollama** يعمل كخدمة في الخلفية على `127.0.0.1:11434` ويقدّم النموذج عبر API متوافق مع OpenAI. لا يملك عميل MCP مدمجاً — يجيب فقط على chat completions ويُصدر tool calls حين يطلبها النموذج.',
-          '**عميل MCP** (Goose أو Cline أو Continue.dev أو LM Studio) هو الجسر. يتحدث مع Ollama للنموذج ومع خوادم MCP للأدوات. حين يُصدر النموذج tool call، يوجّهها العميل إلى الخادم المناسب، ويستلم النتيجة، ويعيدها إلى المحادثة.',
+          '**عميل MCP** (Goose أو Cline أو LM Studio) هو الجسر. يتحدث مع Ollama للنموذج ومع خوادم MCP للأدوات. حين يُصدر النموذج tool call، يوجّهها العميل إلى الخادم المناسب، ويستلم النتيجة، ويعيدها إلى المحادثة.',
           '**خوادم MCP** عمليات فرعية مستقلة، واحدة لكل قدرة. تتحدث JSON-RPC 2.0 عبر stdio. يعلن كل خادم قائمة Tools وResources وPrompts؛ ويدمجها العميل في سطح الأدوات المعروض على النموذج.',
           '**نقل stdio يُبقي كل شيء محلياً.** يطلق العميل الخادم، ويتواصل معه عبر stdin/stdout، وينتهي الخادم حين ينتهي العميل. لا شيء يمر عبر الشبكة ما لم يفتح الخادم نفسه اتصالاً (خادم المتصفح يفعل؛ أما خادما filesystem وقاعدة البيانات فلا).',
           '**يرى النموذج قائمة أدوات مسطحة واحدة.** من منظور النموذج لا توجد خوادم — فقط قائمة بأسماء أدوات مثل `filesystem.read_text_file` و`playwright.browser_navigate` و`github.create_pull_request`. والعميل يتولى التوجيه.',
@@ -3971,18 +3971,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'البنية مطابقة لبنية Claude Desktop. الاختلافات هي النموذج (نموذج Ollama محلي بدل Claude) والعميل (Goose/Cline/Continue.dev/LM Studio بدل Claude Desktop). خوادم MCP هي نفسها — يمكنك تشغيل خادم filesystem تحت Claude Desktop اليوم وسيعمل دون تغيير تحت Goose غداً.',
+            text: 'البنية مطابقة لبنية Claude Desktop. الاختلافات هي النموذج (نموذج Ollama محلي بدل Claude) والعميل (Goose/Cline/LM Studio بدل Claude Desktop). خوادم MCP هي نفسها — يمكنك تشغيل خادم filesystem تحت Claude Desktop اليوم وسيعمل دون تغيير تحت Goose غداً.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-ar.svg',
         imageCaption:
-          'مخطط معمارية MCP: يوفر Ollama النموذج المحلي، ويربط عميل MCP (Goose أو Cline أو Continue.dev أو LM Studio) بخوادم MCP عبر stdio باستخدام JSON-RPC 2.0، وتعرض أربعة أنواع من الخوادم — الملفات وقاعدة البيانات والمتصفح وGitHub — الأدوات الفعلية.',
+          'مخطط معمارية MCP: يوفر Ollama النموذج المحلي، ويربط عميل MCP (Goose أو Cline أو LM Studio) بخوادم MCP عبر stdio باستخدام JSON-RPC 2.0، وتعرض أربعة أنواع من الخوادم — الملفات وقاعدة البيانات والمتصفح وGitHub — الأدوات الفعلية.',
       },
       setup: {
         id: 'setup',
         title: 'الإعداد: Ollama + Goose خطوة بخطوة',
         content:
-          '**Goose طريق مباشر إلى وكيل MCP محلي يعمل.** وكيل مفتوح المصدر (أصله من Block ويُطوَّر الآن في `aaif-goose/goose`) بواجهة سطر أوامر وتطبيق سطح مكتب (تذكر وثائق Ollama كلاً من Goose Desktop وGoose CLI) ودعم أصلي لـ[Ollama](https://ollama.com/)، وسطح محادثة تفاعلي، وملف إعداد واحد لجميع خوادم [بروتوكول سياق النموذج (MCP)](https://modelcontextprotocol.io/). Continue.dev وCline وLM Studio تعمل أيضاً؛ راجع قسم عملاء MCP الآخرين أدناه.',
+          '**Goose طريق مباشر إلى وكيل MCP محلي يعمل.** وكيل مفتوح المصدر (أصله من Block ويُطوَّر الآن في `aaif-goose/goose`) بواجهة سطر أوامر وتطبيق سطح مكتب (تذكر وثائق Ollama كلاً من Goose Desktop وGoose CLI) ودعم أصلي لـ[Ollama](https://ollama.com/)، وسطح محادثة تفاعلي، وملف إعداد واحد لجميع خوادم [بروتوكول سياق النموذج (MCP)](https://modelcontextprotocol.io/). Cline وLM Studio يعملان أيضاً؛ راجع قسم عملاء MCP الآخرين أدناه.',
         items: [
           '**الخطوة 1 — ثبّت Ollama.** نزّله من [ollama.com/download](https://ollama.com/) (macOS/Windows/Linux). تأكد أن الخدمة تعمل بالأمر `curl http://127.0.0.1:11434/api/tags`.',
           '**الخطوة 2 — نزّل نموذجاً يدعم استدعاء الأدوات.** اختر نموذجاً يحمل وسم `tools`: Gemma 4 31B (`gemma4:31b`) أو GLM-4.7 Flash (`glm-4.7-flash`) أو Qwen3.6 27B (`qwen3.6:27b`) أو Qwen3 32B (`qwen3:32b`) أو gpt-oss 20B (`gpt-oss:20b`) أو Llama 3.3 70B (`llama3.3:70b`). تبلغ تنزيلات 27B–32B نحو 18–20 GB؛ وهذا يترك هامشاً ضيقاً لسياق طويل على بطاقة 24 GB أو جهاز Mac بذاكرة 32 GB، لذا تحقق من `ollama ps` بعد أول تشغيل.',
@@ -3996,7 +3996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'إذا كنت تستخدم Cline أو Continue.dev بالفعل، فتجاوز Goose واستخدمهما — كلاهما عميل MCP. لكل منهما إعدادات MCP خاصة به (راجع وثائقه لمعرفة الملف بالضبط)؛ النموذج والخوادم هي نفسها، ولا يتغير سوى التطبيق المضيف وصيغة إعداده.',
+            text: 'إذا كنت تستخدم Cline بالفعل، فيمكنك استخدامه بدلًا من Goose: فهو عميل MCP له إعدادات MCP خاصة به (راجع وثائقه لمعرفة الملف بالضبط). النموذج والخوادم هي نفسها، ولا يتغير سوى التطبيق المضيف وصيغة إعداده.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-ar.svg',
@@ -4013,6 +4013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp** ([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama)، ترخيص MIT) عميل طرفية لـOllama. يُثبَّت بالأمر `uv tool install --upgrade ollmcp` أو `pip install --upgrade ollmcp`. يدعم خوادم stdio وSSE وStreamable HTTP، ويطلب تأكيدك قبل كل استدعاء أداة (human-in-the-loop، مفعّل افتراضياً ويُبدَّل بـ`/hil`). كان آخر إصدار في المستودع 0.35.1 (30 سبتمبر 2026).',
           '**وكلاء البرمجة عبر `ollama launch`.** تسرد [صفحة تكاملات Ollama](https://docs.ollama.com/integrations) وكلاء يستطيع Ollama إعدادهم لك، منهم Claude Code وOpenCode وCline CLI وCodex CLI وGoose. تُضبط خوادم MCP في كل وكيل، لا في Ollama.',
           '**MCPHost** (`mark3labs/mcphost`)، وهو عميل سطر أوامر بلغة Go تستخدمه شروحات Ollama وMCP القديمة، مؤرشف على GitHub. فضّل عميلاً مُصاناً.',
+          '**Continue.dev** لم يعد يُصان: يذكر [مستودعه](https://github.com/continuedev/continue) أنه للقراءة فقط وأن الإصدار 2.0.0 (يونيو 2026) كان الأخير، فلا تختره لإعداد جديد.',
           '**Ollama Web Search كخادم MCP.** تتضمن [وثائق Ollama Web Search](https://docs.ollama.com/capabilities/web-search) خادم MCP تجريبياً (`web-search-mcp.py` في أمثلة `ollama-python`) يعمل مع Cline وCodex وGoose. يستدعي `https://ollama.com/api/web_search` بمفتاح `OLLAMA_API_KEY`، فكل عملية بحث تغادر جهازك؛ وليست أداة محلية.',
         ],
       },
@@ -4020,9 +4021,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'خادم Filesystem: قراءة دليل معزول وكتابته',
         content:
-          '**خادم الملفات هو أول ما يُثبَّت وأسهل ما يُقيَّد بأمان.** يعرض إصداره الحالي (2.5.0، نُشر في 18 ديسمبر 2026) `read_text_file` و`write_file` و`edit_file` و`list_directory` و`search_files` و`move_file` و`create_directory` وغيرها — كلها مقيّدة بمسار واحد أو أكثر في قائمة السماح.',
+          '**خادم الملفات هو أول ما يُثبَّت وأسهل ما يُقيَّد بأمان.** يعرض إصداره الحالي (2.6.0، نُشر في 25 ديسمبر 2026) `read_text_file` و`write_file` و`edit_file` و`list_directory` و`search_files` و`move_file` و`create_directory` وغيرها — كلها مقيّدة بمسار واحد أو أكثر في قائمة السماح.',
         items: [
-          '**التثبيت:** الخادم المرجعي هو `@modelcontextprotocol/server-filesystem`، يُشغَّل عبر `npx -y` (لا حاجة لتثبيت عام). يشترط الإصدار الحالي Node.js 24 أو أحدث في حقل `engines` في npm؛ تحقق أولاً بالأمر `node --version`. وهو أحد الخوادم المرجعية التي ما زالت مُصانة، ويرد عبر stdio على عملاء المراجعة 2026-07-28 وعلى العملاء الأقدم الذين يستخدمون `initialize`. يطلقه Goose وCline وContinue.dev من إعداداتها.',
+          '**التثبيت:** الخادم المرجعي هو `@modelcontextprotocol/server-filesystem`، يُشغَّل عبر `npx -y` (لا حاجة لتثبيت عام). يشترط الإصدار الحالي Node.js 24 أو أحدث في حقل `engines` في npm؛ تحقق أولاً بالأمر `node --version`. وهو أحد الخوادم المرجعية التي ما زالت مُصانة، ويرد عبر stdio على عملاء المراجعة 2026-07-28 وعلى العملاء الأقدم الذين يستخدمون `initialize`. يطلقه Goose وCline من إعداداتهما.',
           '**مسارات السماح:** يقبل الخادم وسيطاً واحداً أو أكثر لأدلة ويرفض أي عملية خارجها. مرّر دائماً مساراً صريحاً وضيقاً — لا `~` ولا `/` أبداً.',
           '**الأدوات المعروضة (README، قُرئ في 23 ديسمبر 2026):** `read_text_file` (و`read_file` اسم بديل مهجور) و`read_media_file` و`read_multiple_files` و`write_file` و`append_file` و`edit_file` و`create_directory` و`list_directory` و`list_directory_with_sizes` و`directory_tree` و`search_files` و`move_file` و`copy_file` و`delete_file` و`delete_directory` و`get_file_info` و`list_allowed_directories`. يراها النموذج باسم `filesystem.read_text_file` وهكذا. تطلب أدوات الحذف تأكيدك.',
           '**وضع القراءة فقط:** للخادم العلمان `--read-only` و`--read-only-dir` (الصيغة في README). استخدمهما حين يلزم الوكيل أن يقرأ فقط. يعيد `directory_tree` شجرة JSON ليتعرّف النموذج على البنية، ويجري `search_files` بحثاً تكرارياً.',
@@ -4104,7 +4105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**اعزل خادم filesystem في دليل واحد.** لا `~` ولا `/` أبداً. اختر مجلد `agent-workspace/` وضع فيه نسخاً من الملفات التي يحتاج الوكيل لمسها. إذا حدث خطأ عبر هذا الخادم، يبقى الضرر داخل ذلك المجلد؛ وللخوادم الأخرى نطاق وصول خاص بها.',
           '**شغّل خوادم قواعد البيانات للقراءة فقط افتراضياً.** دور `agent_ro` مخصص بصلاحيات `SELECT` فقط ومهلة استعلام 30 ثانية يمنع الكتابة العرضية عبر ذلك الدور (لكنه لا يمنع تسرب ما يستطيع الدور قراءته).',
-          '**ضع كل أداة كتابة أو shell خلف موافقة صريحة.** تقول مواصفة MCP إنه ينبغي دائماً أن يملك إنسان القدرة على رفض استدعاءات الأدوات. يدعم Goose وCline وContinue.dev جميعاً قواعد موافقة لكل أداة. اسمح بأدوات القراءة افتراضياً؛ واشترط الموافقة لـ`write_file` و`edit_file` و`execute_command` و`create_pull_request` وأي إجراء متصفح يرسل نماذج.',
+          '**ضع كل أداة كتابة أو shell خلف موافقة صريحة.** تقول مواصفة MCP إنه ينبغي دائماً أن يملك إنسان القدرة على رفض استدعاءات الأدوات. يدعم كل من Goose وCline قواعد موافقة لكل أداة. اسمح بأدوات القراءة افتراضياً؛ واشترط الموافقة لـ`write_file` و`edit_file` و`execute_command` و`create_pull_request` وأي إجراء متصفح يرسل نماذج.',
           '**راجع السجلات.** تقول مواصفة MCP إنه ينبغي للعملاء تسجيل استخدام الأدوات؛ وما يسجله عميلك فعلاً يختلف، لذا تحقق مما يكتبه قبل الاعتماد عليه. بعد جلسة طويلة، ابحث في السجل عن إجراءات لم تتوقعها.',
           '**قيّد وصول الأطراف الثالثة بالتوكن بدقة.** PATs في GitHub مقيّدة بمستودعي اختبار. أدوار Postgres للقراءة فقط. جلسات متصفح بلا بيانات اعتماد. سيحاول النموذج في النهاية أشياء لم تتوقعها؛ ويجب ألا تعتمد حدود ما يستطيع فعله على إصابته الصواب.',
           '**كل ما يقرؤه الوكيل مدخل غير موثوق.** قد تحتوي صفحة ويب أو issue أو ملف على تعليمات موجّهة إلى النموذج (حقن الموجّهات). لا تستطيع تقييد ما يقرؤه الوكيل، فقيّد ما يستطيع فعله: أعلام القراءة فقط، وتوكنات ضيقة، وموافقة على كل كتابة.',
@@ -4126,7 +4127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الطبقة', 'Claude Desktop', 'Ollama المحلي + Goose'],
         rows: [
           { 'الطبقة': 'النموذج', 'Claude Desktop': 'Claude (من Anthropic، سحابي) افتراضياً', 'Ollama المحلي + Goose': 'Gemma 4 أو GLM-4.7 أو Qwen3 أو Llama 3.3 (محلي)' },
-          { 'الطبقة': 'العميل', 'Claude Desktop': 'تطبيق Claude Desktop', 'Ollama المحلي + Goose': 'Goose أو Cline أو Continue.dev أو LM Studio' },
+          { 'الطبقة': 'العميل', 'Claude Desktop': 'تطبيق Claude Desktop', 'Ollama المحلي + Goose': 'Goose أو Cline أو LM Studio' },
           { 'الطبقة': 'الخوادم', 'Claude Desktop': 'خوادم MCP نفسها', 'Ollama المحلي + Goose': 'خوادم MCP نفسها' },
           { 'الطبقة': 'البروتوكول', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama المحلي + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'الطبقة': 'التكلفة لكل طلب', 'Claude Desktop': 'إنفاق API لكل توكن', 'Ollama المحلي + Goose': 'صفر رسوم API؛ العتاد والكهرباء عليك' },
@@ -4159,7 +4160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Function calling** قدرة في جانب النموذج: يُصدر النموذج كائن JSON منظماً يصف اسم الأداة ومعطياتها. أدوات OpenAI وAnthropic وواجهة tool-call في Ollama تستخدم الفكرة نفسها بصيغ نقل مختلفة قليلاً.',
           '**MCP** يقع فوقه: يوحّد طريقة وصف الأدوات واكتشافها واستدعائها وإعادة نتائجها عبر العمليات. نموذج function calling وحده لا يعرف شيئاً عن نظام ملفاتك؛ خادم MCP يتيح عمليات الملفات، ويربطها العميل بواجهة function calling الخاصة بالنموذج، فيستطيع النموذج استدعاءها.',
-          '**الفائدة هي قابلية التشغيل البيني.** اكتب خادم الملفات مرة واحدة؛ فيستخدمه Claude Desktop وGoose وCline وContinue.dev وLM Studio دون تغيير. بدّل النموذج من Claude إلى Gemma 4؛ ولا يتغير الخادم.',
+          '**الفائدة هي قابلية التشغيل البيني.** اكتب خادم الملفات مرة واحدة؛ فيستخدمه Claude Desktop وGoose وCline وLM Studio دون تغيير. بدّل النموذج من Claude إلى Gemma 4؛ ولا يتغير الخادم.',
           '**يمكنك بناء وكلاء بـfunction calling الخام.** لكنك ستعيد تنفيذ معالجات الملفات وقواعد البيانات والمتصفح في كل مشروع. أما مع MCP فهي اعتماديات جاهزة.',
           '**للسكربتات لمرة واحدة، function calling الخام أبسط.** أما لكل ما تريد إعادة استخدامه عبر المشاريع أو النماذج، فغالباً ما يكون MCP الطريق الأقل جهداً، لأن الخوادم موجودة أصلاً.',
         ],
@@ -4176,7 +4177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الخطأ 6: افتراض أن الوكيل يملك حكماً.** لا يملكه. النموذج لا يعرف أن "هذه قاعدة بيانات الإنتاج" أو أن "هذا الـPR سيُنشَر". الأذونات هي حاجزك الوحيد.',
           '**الخطأ 7: تثبيت كل خادم مرجعي منذ البداية.** أدوات أكثر = موجّه نظام أكبر = اختيار أدوات أبطأ وأقل موثوقية. ابدأ بـ`filesystem`. وأضف الباقي فقط حين يكون لديك سير عمل يحتاجها.',
           '**الخطأ 8: تثبيت خوادم مرجعية مؤرشفة من شروحات قديمة.** حزم npm ‏`@modelcontextprotocol/server-postgres` و`-puppeteer` و`-github` موسومة في npm بأنها مهجورة ("Archived and unmaintained; no security guarantees"، قُرئت في 23 ديسمبر 2026)، وخادم SQLite مؤرشف. وبعض الشروحات القديمة تذكر أيضاً حزم npm (`server-sqlite` و`server-playwright`)؛ وقد أعاد استعلام PromptQuorum عن سجل npm في 23 ديسمبر 2026 الخطأ 404 لاسمَي `@modelcontextprotocol/` الخاصين بهما. استخدم الخوادم المُصانة المذكورة أعلاه.',
-          '**الخطأ 9: وضع إعداد MCP في Ollama.** لم تجد PromptQuorum أي إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. الخوادم تُضبط في العميل (`extensions` في Goose، أو إعدادات MCP في Cline أو Continue.dev).',
+          '**الخطأ 9: وضع إعداد MCP في Ollama.** لم تجد PromptQuorum أي إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. الخوادم تُضبط في العميل (`extensions` في Goose، أو إعدادات MCP في Cline).',
           '**الخطأ 10: عدم التحقق من أن الأداة عملت.** قد يجيب النموذج من الذاكرة فيبدو صحيحاً. ضع قيمة في ملف فقط واسأل عنها (الخطوة 6) قبل أن تثق بأي إعداد.',
         ],
       },
@@ -4211,7 +4212,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[وثائق Goose](https://goose-docs.ai/docs/getting-started/installation) — تثبيت أداة سطر الأوامر، وإعداد مزوّد Ollama، وصيغة إعداد الإضافات (خوادم MCP).',
           '[مكتبة نماذج Ollama](https://ollama.com/library) — النماذج المحلية المتاحة، وأعلام دعم استدعاء الأدوات، ومستويات التكميم المذكورة في هذا الدليل.',
           '[مستودع Cline على GitHub](https://github.com/cline/cline) — تنفيذ عميل MCP لـVS Code، ولوحة خوادم MCP.',
-          '[وثائق Continue.dev](https://docs.continue.dev/) — مرجع كتلة الإعداد `mcpServers` لعميل Continue.dev.',
         ],
       },
       faq: {
@@ -4220,15 +4220,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما هو MCP ولماذا يهم الذكاء الاصطناعي المحلي؟',
-            a: 'MCP (بروتوكول سياق النموذج) هو بروتوكول JSON-RPC 2.0 مفتوح يتيح لعميل (Goose أو Cline أو Continue.dev أو LM Studio أو Claude Desktop) ربط نموذج لغوي بخوادم أدوات بطريقة موحّدة. يهم الذكاء الاصطناعي المحلي لأنه يوحّد الطبقة التي تحوّل نموذج المحادثة إلى وكيل — اكتب خادم أدوات مرةً واحدة واستخدمه تحت أي عميل وأي نموذج، بما في ذلك نموذج Ollama المحلي. بدون MCP، يعيد كل مشروع اختراع أدوات الملفات وقواعد البيانات والمتصفح مقابل عميله الخاص.',
+            a: 'MCP (بروتوكول سياق النموذج) هو بروتوكول JSON-RPC 2.0 مفتوح يتيح لعميل (Goose أو Cline أو LM Studio أو Claude Desktop) ربط نموذج لغوي بخوادم أدوات بطريقة موحّدة. يهم الذكاء الاصطناعي المحلي لأنه يوحّد الطبقة التي تحوّل نموذج المحادثة إلى وكيل — اكتب خادم أدوات مرةً واحدة واستخدمه تحت أي عميل وأي نموذج، بما في ذلك نموذج Ollama المحلي. بدون MCP، يعيد كل مشروع اختراع أدوات الملفات وقواعد البيانات والمتصفح مقابل عميله الخاص.',
           },
           {
             q: 'هل يعمل MCP بدون Claude Desktop؟',
-            a: 'نعم. البروتوكول مفتوح ومستقل تماماً عن Claude Desktop. Goose وCline وContinue.dev وLM Studio كلها توفر تطبيقات عميل MCP تعمل مع نماذج Ollama المحلية. الخوادم المُصانة (filesystem وPostgres وPlaywright وGitHub) تعمل دون تعديل تحت أي عميل متوافق.',
+            a: 'نعم. البروتوكول مفتوح ومستقل تماماً عن Claude Desktop. Goose وCline وLM Studio كلها توفر تطبيقات عميل MCP تعمل مع نماذج Ollama المحلية. الخوادم المُصانة (filesystem وPostgres وPlaywright وGitHub) تعمل دون تعديل تحت أي عميل متوافق.',
           },
           {
             q: 'ما النماذج المحلية الأفضل دعماً لـMCP؟',
-            a: 'لم تُجرِ PromptQuorum معياراً خاصاً بها لـMCP على هذه النماذج. المرشحون الحاملون وسم `tools` في مكتبة Ollama هم Gemma 4 31B وGLM-4.7 Flash وQwen3.6 27B أو Qwen3.8 27B وQwen3 32B وQwen3-Coder 30B وgpt-oss 20B وLlama 3.3 70B. وتفيد أدلة من أطراف ثالثة بوجود tool calls مشوّهة في النماذج الصغيرة جداً. للنتائج المقارنة راجع [أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling-2026).',
+            a: 'لم تُجرِ PromptQuorum معياراً خاصاً بها لـMCP على هذه النماذج. المرشحون الحاملون وسم `tools` في مكتبة Ollama هم Gemma 4 31B وGLM-4.7 Flash وQwen3.6 27B أو Qwen3.8 27B وQwen3 32B وQwen3-Coder 30B وgpt-oss 20B وLlama 3.3 70B. وتفيد أدلة من أطراف ثالثة بوجود tool calls مشوّهة في النماذج الصغيرة جداً. للنتائج المقارنة راجع [أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling).',
           },
           {
             q: 'هل MCP آمن؟ هل يستطيع الوكيل حذف ملفاتي؟',
@@ -4240,7 +4240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يعمل MCP على Windows؟',
-            a: 'نعم. Ollama وGoose وCline وContinue.dev وLM Studio كلها تعمل على Windows. خوادم MCP تعمل كعمليات فرعية من Node.js أو Python؛ ويدرج Node.js نظام Windows x64 ضمن منصات المستوى الأول (Node.js BUILDING.md، قُرئ في 23 ديسمبر 2026)، ولدى وثائق Python دليل لاستخدام Python على Windows. من التفاصيل الشائعة الخاصة بالمنصة التعامل مع المسارات — استخدم الشرطة المائلة للأمام في الإعداد أو اهرب الشرطات المائلة للخلف بشكل صحيح. وقد تتصرف بعض الخوادم بشكل مختلف على Windows، لذا اختبر كل خادم.',
+            a: 'نعم. Ollama وGoose وCline وLM Studio كلها تعمل على Windows. خوادم MCP تعمل كعمليات فرعية من Node.js أو Python؛ ويدرج Node.js نظام Windows x64 ضمن منصات المستوى الأول (Node.js BUILDING.md، قُرئ في 23 ديسمبر 2026)، ولدى وثائق Python دليل لاستخدام Python على Windows. من التفاصيل الشائعة الخاصة بالمنصة التعامل مع المسارات — استخدم الشرطة المائلة للأمام في الإعداد أو اهرب الشرطات المائلة للخلف بشكل صحيح. وقد تتصرف بعض الخوادم بشكل مختلف على Windows، لذا اختبر كل خادم.',
           },
           {
             q: 'كيف أضع استدعاءات أدوات MCP في sandbox؟',
@@ -4252,7 +4252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يعمل MCP مع Ollama أصلياً أم أحتاج إلى غلاف؟',
-            a: 'بحسب ما استطاعت PromptQuorum التحقق منه، لا. وثائق Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026 لا تتضمن أي صفحة أو إعداد لـMCP؛ يقدّم Ollama API دردشة مع استدعاء الأدوات، وتصف وثائقه لاستدعاء الأدوات حلقة وكيل ينفّذها عميل. تحتاج إلى عميل MCP (Goose أو Cline أو Continue.dev أو LM Studio) يربط هذا الـAPI بخوادم MCP: يوجّه tool calls الصادرة عن النموذج إلى الخادم المناسب ويعيد النتائج إلى المحادثة. من جانبك، يقتصر الجهد الإضافي على تثبيت العميل وتوجيهه إلى Ollama.',
+            a: 'بحسب ما استطاعت PromptQuorum التحقق منه، لا. وثائق Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026 لا تتضمن أي صفحة أو إعداد لـMCP؛ يقدّم Ollama API دردشة مع استدعاء الأدوات، وتصف وثائقه لاستدعاء الأدوات حلقة وكيل ينفّذها عميل. تحتاج إلى عميل MCP (Goose أو Cline أو LM Studio) يربط هذا الـAPI بخوادم MCP: يوجّه tool calls الصادرة عن النموذج إلى الخادم المناسب ويعيد النتائج إلى المحادثة. من جانبك، يقتصر الجهد الإضافي على تثبيت العميل وتوجيهه إلى Ollama.',
           },
           {
             q: 'ما الفرق بين MCP وFunction Calling؟',
@@ -4260,7 +4260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف أضيف خادم MCP إلى Ollama؟',
-            a: 'لا تضيفه إلى Ollama؛ فلم تجد PromptQuorum أي إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. تضيف الخادم في العميل الذي يقف أمام Ollama. في Goose، شغّل `goose configure`، واختر Add Extension، ثم Command-line Extension، وأدخل أمر الخادم (مثلاً `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`)؛ وللتجربة السريعة استخدم `goose session --with-extension "<command>"`. لدى Cline وContinue.dev إعدادات MCP خاصة بهما. تأكد أن Ollama يشغّل نموذجاً يدعم استدعاء الأدوات بنافذة سياق لا تقل عن 64,000 توكن، كما توصي وثائق Ollama للوكلاء والأدوات.',
+            a: 'لا تضيفه إلى Ollama؛ فلم تجد PromptQuorum أي إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. تضيف الخادم في العميل الذي يقف أمام Ollama. في Goose، شغّل `goose configure`، واختر Add Extension، ثم Command-line Extension، وأدخل أمر الخادم (مثلاً `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`)؛ وللتجربة السريعة استخدم `goose session --with-extension "<command>"`. لدى Cline إعدادات MCP خاصة به. تأكد أن Ollama يشغّل نموذجاً يدعم استدعاء الأدوات بنافذة سياق لا تقل عن 64,000 توكن، كما توصي وثائق Ollama للوكلاء والأدوات.',
           },
           {
             q: 'كيف أربط ذكاءً اصطناعياً محلياً بملفاتي عبر MCP؟',
@@ -4276,7 +4276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام Claude Desktop مع نماذج Ollama؟',
-            a: 'على macOS، بحسب وثائق Ollama التي قُرئت في 23 ديسمبر 2026: يستطيع تطبيق Ollama (الإعدادات ثم Apps) ربط Claude Desktop بنماذج Ollama؛ ودعم Windows مذكور على أنه قادم قريباً. لم تختبر PromptQuorum هذا الطريق ولا تستطيع القول كيف تتصرف خوادم MCP عبره. افتراضياً يتحدث Claude Desktop إلى نماذج Anthropic السحابية. وفي الحالتين تنتقل منظومة خوادم MCP: الخوادم نفسها تعمل مع عميل يدعم Ollama، مثل Goose أو Cline أو Continue.dev أو LM Studio، وهذا هو الإعداد الذي يصفه هذا الدليل.',
+            a: 'على macOS، بحسب وثائق Ollama التي قُرئت في 23 ديسمبر 2026: يستطيع تطبيق Ollama (الإعدادات ثم Apps) ربط Claude Desktop بنماذج Ollama؛ ودعم Windows مذكور على أنه قادم قريباً. لم تختبر PromptQuorum هذا الطريق ولا تستطيع القول كيف تتصرف خوادم MCP عبره. افتراضياً يتحدث Claude Desktop إلى نماذج Anthropic السحابية. وفي الحالتين تنتقل منظومة خوادم MCP: الخوادم نفسها تعمل مع عميل يدعم Ollama، مثل Goose أو Cline أو LM Studio، وهذا هو الإعداد الذي يصفه هذا الدليل.',
           },
           {
             q: 'أي خوادم MCP الرسمية مؤرشفة، وما بديلها؟',
@@ -4291,7 +4291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28: ما الذي تغيّر وماذا يعني لمستخدمي الذكاء الاصطناعي المحلي](/ar/power-local-llm/mcp-spec-changes-local-ai)',
           '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling) — معايير مقارنة مباشرة للنماذج الموصى بها أعلاه (Gemma 4 وGLM-4.7 وQwen3 وLlama 3.3).',
           '[وكلاء الذكاء الاصطناعي المحلي الذاتيون يعملون فعلاً](/ar/power-local-llm/autonomous-local-agents-actually-work) — تحقق من الواقع حول ما يستطيع وكيل MCP المحلي وما لا يستطيع فعله بشكل موثوق في مهمة طويلة الأمد.',
-          '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل برمجة محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — سياق وكيل مجاور للعمل المرتكز على الكود؛ Cline وContinue.dev أيضاً عملاء MCP.',
+          '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل برمجة محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — سياق وكيل مجاور للعمل المرتكز على الكود؛ Cline عميل MCP أيضاً؛ أما Continue.dev فلم يعد يُصان.',
           '[أفضل نماذج لغوية محلية في 2026](/ar/local-llms/best-local-llms) — مرجع النماذج لمشهد الأوزان المفتوحة الأشمل.',
           '[استبدال Zapier بوكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — إطار أتمتة سير العمل لنفس مكدس MCP.',
           '[مركز Power Local LLM](/ar/power-local-llm) — مكتبة كاملة من الأدلة.',
@@ -4374,10 +4374,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: 'Ollama와 MCP를 연결해 로컬 AI 에이전트를 실행할 수 있습니까?',
         answer:
-          '네. tool calling 모델(Gemma 4, GLM-4.7, Qwen3.6, Qwen3 또는 Llama 3.3 70B)로 Ollama를 실행하고, MCP 호환 클라이언트를 설치하고(Goose가 직접적인 CLI이며, Cline, Continue.dev, LM Studio도 MCP 클라이언트입니다), 필요한 기능에 맞는 MCP 서버를 추가하십시오. 파일에는 `filesystem`, 데이터베이스에는 Postgres 서버, 브라우저 자동화에는 Playwright MCP, 저장소 관리에는 GitHub 공식 서버를 사용합니다. Ollama에는 MCP 클라이언트가 내장되어 있지 않으며(PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서 MCP 페이지나 설정을 찾지 못했습니다), 서버는 클라이언트에서 추가합니다. 모델에 64,000토큰 이상의 컨텍스트를 주고, filesystem 서버를 단일 디렉터리로 제한하고, 데이터베이스 서버를 기본적으로 읽기 전용으로 유지하고, 쓰기 또는 셸 도구를 절대로 자동 승인하지 마십시오.',
+          '네. tool calling 모델(Gemma 4, GLM-4.7, Qwen3.6, Qwen3 또는 Llama 3.3 70B)로 Ollama를 실행하고, MCP 호환 클라이언트를 설치하고(Goose가 직접적인 CLI이며, Cline, LM Studio도 MCP 클라이언트입니다), 필요한 기능에 맞는 MCP 서버를 추가하십시오. 파일에는 `filesystem`, 데이터베이스에는 Postgres 서버, 브라우저 자동화에는 Playwright MCP, 저장소 관리에는 GitHub 공식 서버를 사용합니다. Ollama에는 MCP 클라이언트가 내장되어 있지 않으며(PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서 MCP 페이지나 설정을 찾지 못했습니다), 서버는 클라이언트에서 추가합니다. 모델에 64,000토큰 이상의 컨텍스트를 주고, filesystem 서버를 단일 디렉터리로 제한하고, 데이터베이스 서버를 기본적으로 읽기 전용으로 유지하고, 쓰기 또는 셸 도구를 절대로 자동 승인하지 마십시오.',
         bullets: [
           'MCP는 오픈 프로토콜이며 완전히 로컬에서 작동합니다. Claude Desktop, Anthropic 계정, 클라우드 호출이 필요하지 않습니다.',
-          'Ollama가 모델을 제공하고, MCP 클라이언트(Goose, Cline, Continue.dev, LM Studio)가 JSON-RPC로 Ollama와 MCP 서버를 연결합니다.',
+          'Ollama가 모델을 제공하고, MCP 클라이언트(Goose, Cline, LM Studio)가 JSON-RPC로 Ollama와 MCP 서버를 연결합니다.',
           '네 가지 서버가 대부분의 실제 워크플로를 커버합니다: filesystem, 데이터베이스(Postgres), 브라우저(Playwright MCP), GitHub. SQLite, PostgreSQL, Puppeteer, GitHub용 기존 참조 서버는 보관(archived)되어 더 이상 유지 관리되지 않습니다.',
           'tool calling 신뢰성은 모델에 달려 있습니다. Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B는 모두 Ollama 라이브러리에서 `tools` 태그가 붙어 있습니다. 서드파티 가이드는 아주 작은 모델에서 잘못된 형식의 tool call이 나온다고 보고합니다.',
           '보안 모델: filesystem 접근을 하나의 디렉터리로 제한하고, 데이터베이스 서버를 읽기 전용으로 실행하고, 모든 쓰기 또는 셸 도구를 명시적 승인 뒤에 두십시오.',
@@ -4416,8 +4416,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**MCP는 도구를 위한 JSON-RPC 2.0 프로토콜입니다.** 모델(클라이언트를 통해)이 하나 이상의 MCP 서버에 연결하며, 각 서버는 Tools(호출 가능한 함수), Resources(읽을 수 있는 데이터), Prompts(템플릿)를 노출합니다. 클라이언트가 Claude Desktop, Goose, Cline, Continue.dev, LM Studio 중 무엇이든 wire 형식은 동일합니다.',
-          '**Ollama에는 MCP 클라이언트가 내장되어 있지 않습니다. MCP 클라이언트가 Ollama를 감쌉니다.** PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 페이지나 설정을 찾지 못했습니다. Goose(오픈 소스, 저장소 `aaif-goose/goose`)는 Ollama를 기본 지원하는 CLI·데스크톱 에이전트이며, Cline, Continue.dev, LM Studio, ollmcp도 MCP 클라이언트입니다. 서버는 Ollama가 아니라 클라이언트에서 추가합니다.',
+          '**MCP는 도구를 위한 JSON-RPC 2.0 프로토콜입니다.** 모델(클라이언트를 통해)이 하나 이상의 MCP 서버에 연결하며, 각 서버는 Tools(호출 가능한 함수), Resources(읽을 수 있는 데이터), Prompts(템플릿)를 노출합니다. 클라이언트가 Claude Desktop, Goose, Cline, LM Studio 중 무엇이든 wire 형식은 동일합니다.',
+          '**Ollama에는 MCP 클라이언트가 내장되어 있지 않습니다. MCP 클라이언트가 Ollama를 감쌉니다.** PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 페이지나 설정을 찾지 못했습니다. Goose(오픈 소스, 저장소 `aaif-goose/goose`)는 Ollama를 기본 지원하는 CLI·데스크톱 에이전트이며, Cline, LM Studio, ollmcp도 MCP 클라이언트입니다. 서버는 Ollama가 아니라 클라이언트에서 추가합니다.',
           '**네 가지 서버가 대부분의 사용 사례를 커버합니다:** `filesystem`(격리된 디렉터리에서 읽기/쓰기, 지금도 유지되는 참조 서버), 데이터베이스 서버(제한 모드의 Postgres), `@playwright/mcp`(브라우저 제어), GitHub 공식 `github-mcp-server`(personal access token으로 저장소 및 PR 관리). SQLite, PostgreSQL, Puppeteer, GitHub용 참조 서버는 보관되어 수정이 제공되지 않습니다.',
           '**tool calling 신뢰성은 모델에 달려 있습니다.** Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B는 모두 Ollama 라이브러리에서 `tools` 태그가 붙어 있습니다. 서드파티 가이드는 아주 작은 모델에서 잘못된 형식의 tool call이 나온다고 보고하므로, 먼저 간단한 작업으로 모델을 시험하십시오.',
           '**보안 모델은 모델을 신뢰하지 않는다고 가정합니다.** filesystem 서버를 단일 디렉터리로 제한하고, 읽기 전용 역할로 데이터베이스 서버를 실행하고, `execute_command`나 `write_file` 도구를 절대로 자동 승인하지 말고, 긴 세션 후에는 사용 중인 클라이언트의 로그를 검토하십시오.',
@@ -4431,12 +4431,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**프로토콜:** stdio(로컬 하위 프로세스) 또는 Streamable HTTP(원격)를 통한 JSON-RPC 2.0. 기존 HTTP+SSE 전송은 더 이상 권장되지 않습니다(deprecated). 로컬 에이전트는 거의 stdio만 사용합니다. 현재 사양 개정판은 2026-07-28이며 `initialize` 핸드셰이크를 없앴습니다. [MCP 2026-07-28: 변경 사항과 로컬 AI 사용자에게 미치는 영향](/ko/power-local-llm/mcp-spec-changes-local-ai)을 참조하십시오.',
           '**기원:** Anthropic이 오픈 사양(modelcontextprotocol.io)으로 만들었습니다. `modelcontextprotocol/servers`에서는 일부 참조 서버(filesystem, git, fetch, memory 등)만 계속 유지 관리되며, SQLite, PostgreSQL, Puppeteer, GitHub는 `servers-archived`로 옮겨졌습니다. 이제는 각 벤더가 자체 서버를 제공합니다.',
-          '**로컬 클라이언트:** Goose(오픈 소스, 저장소 `aaif-goose/goose`, CLI와 데스크톱 앱), Cline(VS Code 확장), Continue.dev(VS Code/JetBrains), LM Studio(데스크톱 앱, 버전 0.3.17부터 MCP 호스트), ollmcp(Ollama용 터미널 클라이언트), 그리고 여러 CLI 도구.',
+          '**로컬 클라이언트:** Goose(오픈 소스, 저장소 `aaif-goose/goose`, CLI와 데스크톱 앱), Cline(VS Code 확장), LM Studio(데스크톱 앱, 버전 0.3.17부터 MCP 호스트), ollmcp(Ollama용 터미널 클라이언트), 그리고 여러 CLI 도구.',
           '**호환되는 Ollama 모델:** Ollama 라이브러리에서 `tools` 태그가 붙은 모델. 예: Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B.',
           '**Ollama와 MCP:** PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에는 MCP 페이지나 설정이 없습니다(마지막으로 읽은 Ollama 버전: 2026년 12월 19일의 v0.40.25). Ollama 문서는 에이전트와 도구에 64,000토큰 이상의 컨텍스트를 권장합니다.',
-          '**Node.js:** 현재 filesystem 서버(2.5.0, 2026년 12월 18일)는 npm `engines` 필드에서 Node 24 이상을 요구하고, Playwright MCP(0.0.88, 2026년 12월 17일)는 Node 20 이상을 요구합니다.',
+          '**Node.js:** 현재 filesystem 서버(2.6.0, 2026년 12월 25일)는 npm `engines` 필드에서 Node 24 이상을 요구하고, Playwright MCP(0.0.88, 2026년 12월 17일)는 Node 20 이상을 요구합니다.',
           '**서버 전송 기본값:** 로컬 프로세스에는 stdio. 서버를 여러 기기나 에이전트가 공유해야 할 때만 Streamable HTTP를 사용합니다.',
-          '**설정은 클라이언트에 있습니다:** Goose는 `~/.config/goose/config.yaml`의 `extensions` 블록(또는 `goose configure`)을 읽고, Cline과 Continue.dev에는 각자의 MCP 설정이 있습니다. 필드의 개념은 어디서나 같습니다: 서버 이름, 명령, args, 환경 변수.',
+          '**설정은 클라이언트에 있습니다:** Goose는 `~/.config/goose/config.yaml`의 `extensions` 블록(또는 `goose configure`)을 읽고, Cline에는 자체 MCP 설정이 있습니다. 필드의 개념은 어디서나 같습니다: 서버 이름, 명령, args, 환경 변수.',
           '**Claude Desktop이 필요하지 않습니다.** 프로토콜은 오픈되어 있고 Claude Desktop과 독립적입니다. 여기서 사용하는 서버는 오픈 소스(라이선스는 각각 확인하십시오)이며 모든 호환 클라이언트에서 작동합니다.',
         ],
       },
@@ -4493,7 +4493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**세 가지 프로세스, 하나의 공유 프로토콜.** 모델은 Ollama에 있고, 클라이언트는 MCP를 말하며, 각 서버는 소규모 도구 집합을 노출합니다. 모든 tool call은 클라이언트에서 서버로 이동하고, 로컬에서 실행되고, JSON을 반환합니다.',
         items: [
           '**Ollama**는 `127.0.0.1:11434`에서 백그라운드 서비스로 실행되며 OpenAI 호환 API로 모델을 제공합니다. MCP 클라이언트가 내장되어 있지 않습니다. 채팅 완성에 응답하고, 모델이 요청할 때 tool call을 생성할 뿐입니다.',
-          '**MCP 클라이언트**(Goose, Cline, Continue.dev, LM Studio)가 다리 역할을 합니다. 모델을 위해 Ollama와, 도구를 위해 MCP 서버와 통신합니다. 모델이 tool call을 생성하면 클라이언트가 올바른 서버로 라우팅하고, 결과를 받아 대화에 되돌려 줍니다.',
+          '**MCP 클라이언트**(Goose, Cline, LM Studio)가 다리 역할을 합니다. 모델을 위해 Ollama와, 도구를 위해 MCP 서버와 통신합니다. 모델이 tool call을 생성하면 클라이언트가 올바른 서버로 라우팅하고, 결과를 받아 대화에 되돌려 줍니다.',
           '**MCP 서버**는 기능마다 하나씩 있는 독립적인 하위 프로세스입니다. stdio를 통해 JSON-RPC 2.0을 사용합니다. 각 서버는 Tools, Resources, Prompts 목록을 공개하며, 클라이언트는 이를 합쳐 모델에 제시되는 도구 표면을 만듭니다.',
           '**stdio 전송은 모든 것을 로컬에 유지합니다.** 서버는 클라이언트가 시작하고, stdin/stdout으로 통신하며, 클라이언트가 종료되면 함께 종료됩니다. 서버 자체가 연결을 여는 경우를 제외하면 네트워크로 나가는 것이 없습니다(브라우저 서버는 연결을 열지만 filesystem과 데이터베이스 서버는 열지 않습니다).',
           '**모델은 평평한 도구 목록 하나를 봅니다.** 모델의 관점에서 서버는 없습니다. `filesystem.read_text_file`, `playwright.browser_navigate`, `github.create_pull_request` 같은 도구 이름의 목록만 있습니다. 라우팅은 클라이언트가 처리합니다.',
@@ -4501,18 +4501,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '아키텍처는 Claude Desktop과 동일합니다. 차이는 모델(Claude 대신 로컬 Ollama 모델)과 클라이언트(Claude Desktop 대신 Goose/Cline/Continue.dev/LM Studio)입니다. MCP 서버는 같은 서버입니다. 오늘 Claude Desktop에서 filesystem 서버를 실행하고 있다면, 내일 Goose에서도 변경 없이 그대로 실행됩니다.',
+            text: '아키텍처는 Claude Desktop과 동일합니다. 차이는 모델(Claude 대신 로컬 Ollama 모델)과 클라이언트(Claude Desktop 대신 Goose/Cline/LM Studio)입니다. MCP 서버는 같은 서버입니다. 오늘 Claude Desktop에서 filesystem 서버를 실행하고 있다면, 내일 Goose에서도 변경 없이 그대로 실행됩니다.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-mcp-architecture-ko.svg',
         imageCaption:
-          'MCP 아키텍처 다이어그램: Ollama가 로컬 모델을 제공하고, MCP 클라이언트(Goose, Cline, Continue.dev, LM Studio)가 stdio 기반 JSON-RPC 2.0으로 MCP 서버와 연결되며, 파일 시스템·데이터베이스·브라우저·GitHub 네 종류의 서버가 실제 도구를 제공한다.',
+          'MCP 아키텍처 다이어그램: Ollama가 로컬 모델을 제공하고, MCP 클라이언트(Goose, Cline, LM Studio)가 stdio 기반 JSON-RPC 2.0으로 MCP 서버와 연결되며, 파일 시스템·데이터베이스·브라우저·GitHub 네 종류의 서버가 실제 도구를 제공한다.',
       },
       setup: {
         id: 'setup',
         title: '설정: Ollama + Goose 단계별 연결하기',
         content:
-          '**Goose는 작동하는 로컬 MCP 에이전트로 가는 직접적인 경로입니다.** 오픈 소스 에이전트(원래 Block에서 시작, 현재는 `aaif-goose/goose`에서 개발)로, CLI와 데스크톱 앱(Ollama 문서는 Goose Desktop과 Goose CLI를 언급합니다), [Ollama](https://ollama.com/) 기본 지원, 대화형 채팅 인터페이스, 모든 [Model Context Protocol(MCP)](https://modelcontextprotocol.io/) 서버를 위한 단일 설정 파일을 갖추고 있습니다. Continue.dev, Cline, LM Studio도 작동합니다. 아래 다른 MCP 클라이언트 섹션을 참조하십시오.',
+          '**Goose는 작동하는 로컬 MCP 에이전트로 가는 직접적인 경로입니다.** 오픈 소스 에이전트(원래 Block에서 시작, 현재는 `aaif-goose/goose`에서 개발)로, CLI와 데스크톱 앱(Ollama 문서는 Goose Desktop과 Goose CLI를 언급합니다), [Ollama](https://ollama.com/) 기본 지원, 대화형 채팅 인터페이스, 모든 [Model Context Protocol(MCP)](https://modelcontextprotocol.io/) 서버를 위한 단일 설정 파일을 갖추고 있습니다. Cline, LM Studio도 작동합니다. 아래 다른 MCP 클라이언트 섹션을 참조하십시오.',
         items: [
           '**1단계 — Ollama 설치.** [ollama.com/download](https://ollama.com/)(macOS/Windows/Linux)에서 다운로드하십시오. `curl http://127.0.0.1:11434/api/tags`로 서비스가 실행 중인지 확인하십시오.',
           '**2단계 — tool calling 모델 다운로드.** `tools` 태그가 붙은 모델을 고르십시오: Gemma 4 31B(`gemma4:31b`), GLM-4.7 Flash(`glm-4.7-flash`), Qwen3.6 27B(`qwen3.6:27b`), Qwen3 32B(`qwen3:32b`), gpt-oss 20B(`gpt-oss:20b`), Llama 3.3 70B(`llama3.3:70b`). 27B~32B 모델의 다운로드는 약 18~20GB이며, 24GB GPU나 32GB Mac에서는 긴 컨텍스트에 남는 공간이 적으므로 첫 실행 후 `ollama ps`를 확인하십시오.',
@@ -4526,7 +4526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '이미 Cline이나 Continue.dev를 사용하고 있다면 Goose를 건너뛰고 그것들을 사용하십시오. 둘 다 MCP 클라이언트입니다. 각각 자체 MCP 설정이 있으므로(정확한 파일은 해당 문서를 확인하십시오), 모델과 서버는 같고 호스트 애플리케이션과 설정 형식만 바뀝니다.',
+            text: '이미 Cline을 사용하고 있다면 Goose 대신 사용할 수 있습니다. Cline은 자체 MCP 설정이 있는 MCP 클라이언트입니다(정확한 파일은 해당 문서를 확인하십시오). 모델과 서버는 같고 호스트 애플리케이션과 설정 형식만 바뀝니다.',
           },
         ],
         image: '/images/local-ai-agents-with-mcp-2026-setup-flow-ko.svg',
@@ -4543,6 +4543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ollmcp**([jonigl/mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama), MIT 라이선스)는 Ollama용 터미널 클라이언트입니다. `uv tool install --upgrade ollmcp` 또는 `pip install --upgrade ollmcp`로 설치합니다. stdio, SSE, Streamable HTTP 서버를 지원하고 도구를 호출하기 전에 사용자에게 확인을 요청합니다(human-in-the-loop, 기본 켜짐, `/hil`로 전환). 저장소의 마지막 릴리스는 0.35.1(2026년 9월 30일)이었습니다.',
           '**`ollama launch`로 쓰는 코딩 에이전트.** [Ollama 통합 페이지](https://docs.ollama.com/integrations)는 Ollama가 대신 설정해 주는 에이전트를 나열하며, Claude Code, OpenCode, Cline CLI, Codex CLI, Goose가 포함됩니다. MCP 서버는 Ollama가 아니라 각 에이전트에서 구성합니다.',
           '**MCPHost**(`mark3labs/mcphost`)는 오래된 Ollama MCP 튜토리얼이 쓰는 Go 커맨드라인 클라이언트이며 GitHub에서 보관(archived)되었습니다. 유지 관리되는 클라이언트를 쓰십시오.',
+          '**Continue.dev**는 더 이상 유지 관리되지 않습니다. [저장소](https://github.com/continuedev/continue)에는 읽기 전용이며 2.0.0 버전(2026년 6월)이 마지막 릴리스라고 적혀 있으므로, 새 구성에는 선택하지 마십시오.',
           '**MCP 서버로 쓰는 Ollama 웹 검색.** [Ollama 웹 검색 문서](https://docs.ollama.com/capabilities/web-search)에는 Cline, Codex, Goose에서 작동하는 예제 MCP 서버(`ollama-python` 예제의 `web-search-mcp.py`)가 있습니다. `OLLAMA_API_KEY`로 `https://ollama.com/api/web_search`를 호출하므로 모든 검색이 기기 밖으로 나갑니다. 로컬 도구가 아닙니다.',
         ],
       },
@@ -4550,9 +4551,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'filesystem-server',
         title: 'Filesystem 서버: 격리된 디렉터리에서 읽기 및 쓰기',
         content:
-          '**filesystem 서버는 가장 먼저 설치하기 좋고, 안전하게 제한하기도 가장 쉽습니다.** 현재 버전(2.5.0, 2026년 12월 18일 공개)은 `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` 등을 노출하며, 모두 하나 이상의 허용 목록 경로로 제한됩니다.',
+          '**filesystem 서버는 가장 먼저 설치하기 좋고, 안전하게 제한하기도 가장 쉽습니다.** 현재 버전(2.6.0, 2026년 12월 25일 공개)은 `read_text_file`, `write_file`, `edit_file`, `list_directory`, `search_files`, `move_file`, `create_directory` 등을 노출하며, 모두 하나 이상의 허용 목록 경로로 제한됩니다.',
         items: [
-          '**설치:** 참조 서버는 `@modelcontextprotocol/server-filesystem`이며 `npx -y`로 실행합니다(전역 설치 불필요). 현재 버전은 npm `engines` 필드에서 Node.js 24 이상을 요구하므로 먼저 `node --version`을 확인하십시오. 지금도 유지 관리되는 참조 서버 중 하나이며, stdio로 2026-07-28 개정판 클라이언트와 `initialize`를 쓰는 이전 클라이언트 모두에 응답합니다. Goose, Cline, Continue.dev가 설정에서 이 서버를 시작합니다.',
+          '**설치:** 참조 서버는 `@modelcontextprotocol/server-filesystem`이며 `npx -y`로 실행합니다(전역 설치 불필요). 현재 버전은 npm `engines` 필드에서 Node.js 24 이상을 요구하므로 먼저 `node --version`을 확인하십시오. 지금도 유지 관리되는 참조 서버 중 하나이며, stdio로 2026-07-28 개정판 클라이언트와 `initialize`를 쓰는 이전 클라이언트 모두에 응답합니다. Goose와 Cline이 설정에서 이 서버를 시작합니다.',
           '**허용 목록 경로:** 서버는 하나 이상의 디렉터리 인수를 받아 그 밖의 작업을 거부합니다. 항상 명시적이고 좁은 경로를 전달하십시오. `~`나 `/`는 절대 사용하지 마십시오.',
           '**노출되는 도구(README, 2026년 12월 23일에 읽음):** `read_text_file`(`read_file`은 더 이상 권장되지 않는 별칭), `read_media_file`, `read_multiple_files`, `write_file`, `append_file`, `edit_file`, `create_directory`, `list_directory`, `list_directory_with_sizes`, `directory_tree`, `search_files`, `move_file`, `copy_file`, `delete_file`, `delete_directory`, `get_file_info`, `list_allowed_directories`. 모델은 이것들을 `filesystem.read_text_file` 등으로 봅니다. 삭제 도구는 사용자의 확인을 요청합니다.',
           '**읽기 전용 모드:** 서버에는 `--read-only`와 `--read-only-dir` 플래그가 있습니다(구문은 README 참조). 에이전트가 읽기만 하면 될 때 사용하십시오. `directory_tree`는 모델이 방향을 잡도록 JSON 트리를 반환하고, `search_files`는 재귀 검색을 수행합니다.',
@@ -4634,7 +4635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**filesystem 서버를 하나의 디렉터리로 제한하십시오.** `~`나 `/`는 절대 안 됩니다. `agent-workspace/` 폴더를 정하고 에이전트가 다룰 파일의 사본을 그 안에 넣으십시오. 이 서버를 통해 에이전트가 잘못되더라도 피해는 그 폴더 안에 머뭅니다. 다른 서버에는 각자의 접근 범위가 있습니다.',
           '**데이터베이스 서버를 기본적으로 읽기 전용으로 실행하십시오.** `SELECT` 권한만 있고 30초 statement timeout이 설정된 전용 `agent_ro` 역할이 그 역할을 통한 우발적인 쓰기를 막아 줍니다(역할이 읽을 수 있는 내용의 유출까지 막지는 못합니다).',
-          '**모든 쓰기 또는 셸 도구를 명시적 승인 뒤에 두십시오.** MCP 사양은 사람이 항상 도구 호출을 거부할 수 있어야 한다고 권고합니다(SHOULD). Goose, Cline, Continue.dev는 모두 도구별 승인 규칙을 지원합니다. 읽기 도구는 기본적으로 허용하고, `write_file`, `edit_file`, `execute_command`, `create_pull_request`, 양식을 제출하는 모든 브라우저 동작에는 승인을 요구하십시오.',
+          '**모든 쓰기 또는 셸 도구를 명시적 승인 뒤에 두십시오.** MCP 사양은 사람이 항상 도구 호출을 거부할 수 있어야 한다고 권고합니다(SHOULD). Goose와 Cline은 모두 도구별 승인 규칙을 지원합니다. 읽기 도구는 기본적으로 허용하고, `write_file`, `edit_file`, `execute_command`, `create_pull_request`, 양식을 제출하는 모든 브라우저 동작에는 승인을 요구하십시오.',
           '**로그를 확인하십시오.** MCP 사양은 클라이언트가 도구 사용을 기록해야 한다고 권고하지만(SHOULD), 실제로 얼마나 기록하는지는 클라이언트마다 다릅니다. 의존하기 전에 무엇을 기록하는지 확인하십시오. 긴 세션이 끝나면 로그에서 예상하지 못한 동작을 찾으십시오.',
           '**타사 접근은 토큰 범위를 좁게 제한하십시오.** GitHub PAT는 테스트 저장소 두 개로, Postgres 역할은 읽기 전용으로, 브라우저 세션은 자격 증명 없이. 모델은 결국 예상하지 못한 것을 시도합니다. 할 수 있는 일의 한계가 모델이 올바르게 행동하는지에 달려 있으면 안 됩니다.',
           '**에이전트가 읽는 모든 것은 신뢰할 수 없는 입력입니다.** 웹 페이지, 이슈, 파일에 모델을 겨냥한 지시가 들어 있을 수 있습니다(프롬프트 인젝션). 에이전트가 읽는 것을 제한할 수는 없으므로, 할 수 있는 일을 제한하십시오: 읽기 전용 플래그, 좁은 토큰, 모든 쓰기에 대한 승인.',
@@ -4656,7 +4657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['레이어', 'Claude Desktop', 'Ollama 로컬 + Goose'],
         rows: [
           { '레이어': '모델', 'Claude Desktop': 'Claude(Anthropic, 클라우드) 기본', 'Ollama 로컬 + Goose': 'Gemma 4, GLM-4.7, Qwen3 또는 Llama 3.3(로컬)' },
-          { '레이어': '클라이언트', 'Claude Desktop': 'Claude Desktop 앱', 'Ollama 로컬 + Goose': 'Goose, Cline, Continue.dev 또는 LM Studio' },
+          { '레이어': '클라이언트', 'Claude Desktop': 'Claude Desktop 앱', 'Ollama 로컬 + Goose': 'Goose, Cline 또는 LM Studio' },
           { '레이어': '서버', 'Claude Desktop': '동일한 MCP 서버', 'Ollama 로컬 + Goose': '동일한 MCP 서버' },
           { '레이어': '프로토콜', 'Claude Desktop': 'MCP(JSON-RPC 2.0)', 'Ollama 로컬 + Goose': 'MCP(JSON-RPC 2.0)' },
           { '레이어': '요청당 비용', 'Claude Desktop': '토큰당 API 지출', 'Ollama 로컬 + Goose': 'API 0원; 하드웨어·전기는 본인 부담' },
@@ -4689,7 +4690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Function calling**은 LLM 측의 기능입니다. 모델이 도구 이름과 인수를 설명하는 구조화된 JSON 객체를 생성합니다. OpenAI의 도구, Anthropic의 도구, Ollama의 tool call API는 wire 형식만 조금씩 다를 뿐 같은 아이디어를 사용합니다.',
           '**MCP**는 그 위에 위치합니다. 도구가 프로세스 간에 설명, 발견, 호출, 반환되는 방식을 표준화합니다. function calling만 있는 모델은 filesystem에 대해 아무것도 모릅니다. MCP 서버가 filesystem 작업을 사용할 수 있게 만들고, 클라이언트가 이를 모델의 function calling API에 매핑하면, 모델이 그것을 호출할 수 있게 됩니다.',
-          '**이점은 상호 운용성입니다.** filesystem 서버를 한 번 작성하면 Claude Desktop, Goose, Cline, Continue.dev, LM Studio 모두 변경 없이 사용합니다. 모델을 Claude에서 Gemma 4로 바꿔도 서버는 바뀌지 않습니다.',
+          '**이점은 상호 운용성입니다.** filesystem 서버를 한 번 작성하면 Claude Desktop, Goose, Cline, LM Studio 모두 변경 없이 사용합니다. 모델을 Claude에서 Gemma 4로 바꿔도 서버는 바뀌지 않습니다.',
           '**순수한 function calling으로도 에이전트를 만들 수 있습니다.** 다만 프로젝트마다 filesystem, 데이터베이스, 브라우저 핸들러를 다시 구현하게 됩니다. MCP를 쓰면 이것들이 바로 가져다 쓰는 의존성이 됩니다.',
           '**일회성 스크립트라면 순수한 function calling이 더 간단합니다.** 프로젝트나 모델을 넘나들며 재사용하고 싶은 것이라면, 서버가 이미 있으므로 대개 MCP 쪽이 더 적은 노력으로 끝납니다.',
         ],
@@ -4706,7 +4707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**실수 6: 에이전트에게 판단력이 있다고 가정하기.** 판단력은 없습니다. 모델에게는 "이것은 프로덕션 데이터베이스다"나 "이 PR은 배포된다"라는 개념이 없습니다. 권한이 유일한 장벽입니다.',
           '**실수 7: 처음부터 모든 참조 서버 설치.** 도구가 많아지면 시스템 프롬프트가 커지고 도구 선택이 느려지고 덜 안정적이 됩니다. `filesystem`으로 시작하고, 필요한 워크플로가 생겼을 때만 다른 서버를 추가하십시오.',
           '**실수 8: 오래된 튜토리얼의 보관된 참조 서버 설치.** npm 패키지 `@modelcontextprotocol/server-postgres`, `-puppeteer`, `-github`에는 npm에 사용 중단 표시("Archived and unmaintained; no security guarantees", 2026년 12월 23일에 읽음)가 있고 SQLite 서버는 보관되었습니다. 일부 오래된 가이드는 npm 패키지(`server-sqlite`, `server-playwright`)를 언급하기도 하는데, PromptQuorum이 2026년 12월 23일에 npm 레지스트리를 조회했을 때 두 패키지의 `@modelcontextprotocol/` 이름 모두 404를 반환했습니다. 위에서 소개한 유지 관리되는 서버를 사용하십시오.',
-          '**실수 9: Ollama에 MCP 설정 넣기.** PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 설정을 찾지 못했습니다. 서버는 클라이언트에서 구성합니다(Goose `extensions`, Cline 또는 Continue.dev의 MCP 설정).',
+          '**실수 9: Ollama에 MCP 설정 넣기.** PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 설정을 찾지 못했습니다. 서버는 클라이언트에서 구성합니다(Goose `extensions`, Cline의 MCP 설정).',
           '**실수 10: 도구가 실행되었는지 확인하지 않기.** 모델은 기억에서 답하고도 맞는 것처럼 보일 수 있습니다. 파일에만 있는 값을 두고 그것을 물어본 뒤(6단계) 설정을 신뢰하십시오.',
         ],
       },
@@ -4742,7 +4743,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Goose 문서](https://goose-docs.ai/docs/getting-started/installation) — CLI 설치, Ollama 제공자 설정, extension(MCP 서버) 설정 구문.',
           '[Ollama 모델 라이브러리](https://ollama.com/library) — 이 가이드에서 참조하는 사용 가능한 로컬 모델, tool calling 지원 표시, 양자화 수준.',
           '[Cline GitHub 저장소](https://github.com/cline/cline) — VS Code용 MCP 클라이언트 구현, MCP 서버 패널.',
-          '[Continue.dev 문서](https://docs.continue.dev/) — Continue.dev 클라이언트의 `mcpServers` 설정 블록 참조.',
         ],
       },
       faq: {
@@ -4751,15 +4751,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'MCP란 무엇이며 로컬 AI에 왜 중요합니까?',
-            a: 'Model Context Protocol(MCP)은 클라이언트(Goose, Cline, Continue.dev, LM Studio, Claude Desktop)가 언어 모델을 도구 서버에 일관된 방식으로 연결할 수 있게 하는 오픈 JSON-RPC 2.0 프로토콜입니다. 로컬 AI에 중요한 이유는 채팅 모델을 에이전트로 바꾸는 계층을 표준화하기 때문입니다. 도구 서버를 한 번 작성하면 로컬 Ollama 모델을 포함한 모든 클라이언트와 모든 모델에서 사용할 수 있습니다. MCP가 없으면 프로젝트마다 자체 클라이언트에 맞춰 파일/데이터베이스/브라우저 도구를 새로 만들어야 합니다.',
+            a: 'Model Context Protocol(MCP)은 클라이언트(Goose, Cline, LM Studio, Claude Desktop)가 언어 모델을 도구 서버에 일관된 방식으로 연결할 수 있게 하는 오픈 JSON-RPC 2.0 프로토콜입니다. 로컬 AI에 중요한 이유는 채팅 모델을 에이전트로 바꾸는 계층을 표준화하기 때문입니다. 도구 서버를 한 번 작성하면 로컬 Ollama 모델을 포함한 모든 클라이언트와 모든 모델에서 사용할 수 있습니다. MCP가 없으면 프로젝트마다 자체 클라이언트에 맞춰 파일/데이터베이스/브라우저 도구를 새로 만들어야 합니다.',
           },
           {
             q: 'MCP는 Claude Desktop 없이 작동합니까?',
-            a: '네. 프로토콜은 오픈되어 있으며 Claude Desktop과 완전히 독립적입니다. Goose, Cline, Continue.dev, LM Studio는 모두 로컬 Ollama 모델과 작동하는 MCP 클라이언트 구현을 제공합니다. 유지 관리되는 서버(filesystem, Postgres, Playwright, GitHub)는 모든 호환 클라이언트에서 변경 없이 실행됩니다.',
+            a: '네. 프로토콜은 오픈되어 있으며 Claude Desktop과 완전히 독립적입니다. Goose, Cline, LM Studio는 모두 로컬 Ollama 모델과 작동하는 MCP 클라이언트 구현을 제공합니다. 유지 관리되는 서버(filesystem, Postgres, Playwright, GitHub)는 모든 호환 클라이언트에서 변경 없이 실행됩니다.',
           },
           {
             q: '어떤 로컬 모델이 MCP를 가장 잘 지원합니까?',
-            a: 'PromptQuorum은 이 모델들로 자체 MCP 벤치마크를 실행하지 않았습니다. Ollama 라이브러리에서 `tools` 태그가 붙은 후보는 Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B 또는 Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B입니다. 서드파티 가이드는 아주 작은 모델에서 잘못된 형식의 tool call이 나온다고 보고합니다. 비교 결과는 [2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026)을 참조하십시오.',
+            a: 'PromptQuorum은 이 모델들로 자체 MCP 벤치마크를 실행하지 않았습니다. Ollama 라이브러리에서 `tools` 태그가 붙은 후보는 Gemma 4 31B, GLM-4.7 Flash, Qwen3.6 27B 또는 Qwen3.8 27B, Qwen3 32B, Qwen3-Coder 30B, gpt-oss 20B, Llama 3.3 70B입니다. 서드파티 가이드는 아주 작은 모델에서 잘못된 형식의 tool call이 나온다고 보고합니다. 비교 결과는 [2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling)을 참조하십시오.',
           },
           {
             q: 'MCP는 안전합니까? 에이전트가 내 파일을 삭제할 수 있습니까?',
@@ -4771,7 +4771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP는 Windows에서 작동합니까?',
-            a: '네. Ollama, Goose, Cline, Continue.dev, LM Studio 모두 Windows에서 실행됩니다. MCP 서버는 Node.js 또는 Python 하위 프로세스로 실행되며, Node.js는 Windows x64를 Tier 1 플랫폼으로 나열하고(Node.js BUILDING.md, 2026년 12월 23일에 읽음) Python 문서에도 Windows에서 Python을 사용하는 가이드가 있습니다. 플랫폼에 따라 흔히 달라지는 부분은 경로 처리입니다. 설정에서 슬래시를 사용하거나 백슬래시를 올바르게 이스케이프하십시오. 일부 서버는 Windows에서 동작이 다를 수 있으므로 하나씩 시험하십시오.',
+            a: '네. Ollama, Goose, Cline, LM Studio 모두 Windows에서 실행됩니다. MCP 서버는 Node.js 또는 Python 하위 프로세스로 실행되며, Node.js는 Windows x64를 Tier 1 플랫폼으로 나열하고(Node.js BUILDING.md, 2026년 12월 23일에 읽음) Python 문서에도 Windows에서 Python을 사용하는 가이드가 있습니다. 플랫폼에 따라 흔히 달라지는 부분은 경로 처리입니다. 설정에서 슬래시를 사용하거나 백슬래시를 올바르게 이스케이프하십시오. 일부 서버는 Windows에서 동작이 다를 수 있으므로 하나씩 시험하십시오.',
           },
           {
             q: 'MCP tool call을 어떻게 샌드박싱합니까?',
@@ -4783,7 +4783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP가 Ollama와 기본적으로 작동합니까, 아니면 래퍼가 필요합니까?',
-            a: 'PromptQuorum이 확인한 바로는 아닙니다. PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에는 MCP 페이지나 설정이 없으며, Ollama는 tool calling을 지원하는 채팅 API를 제공하고 tool calling 문서는 클라이언트가 실행하는 에이전트 루프를 설명합니다. 이 API를 MCP 서버에 연결하려면 MCP 클라이언트(Goose, Cline, Continue.dev, LM Studio)가 필요합니다. 클라이언트가 모델의 tool call을 올바른 서버로 라우팅하고 결과를 대화에 되돌려 줍니다. 사용자 입장에서는 클라이언트를 설치하고 Ollama를 가리키는 일이 추가 작업의 전부입니다.',
+            a: 'PromptQuorum이 확인한 바로는 아닙니다. PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에는 MCP 페이지나 설정이 없으며, Ollama는 tool calling을 지원하는 채팅 API를 제공하고 tool calling 문서는 클라이언트가 실행하는 에이전트 루프를 설명합니다. 이 API를 MCP 서버에 연결하려면 MCP 클라이언트(Goose, Cline, LM Studio)가 필요합니다. 클라이언트가 모델의 tool call을 올바른 서버로 라우팅하고 결과를 대화에 되돌려 줍니다. 사용자 입장에서는 클라이언트를 설치하고 Ollama를 가리키는 일이 추가 작업의 전부입니다.',
           },
           {
             q: 'MCP와 function calling의 차이점은 무엇입니까?',
@@ -4791,7 +4791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ollama에 MCP 서버를 연결(연동)하려면 어떻게 합니까?',
-            a: 'Ollama에 추가하는 것이 아닙니다. PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 설정을 찾지 못했습니다. Ollama 앞에 있는 클라이언트에서 서버를 추가합니다. Goose에서는 `goose configure`를 실행하고 Add Extension, Command-line Extension을 차례로 선택한 다음 서버 명령을 입력하십시오(예: `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`). 빠른 테스트에는 `goose session --with-extension "<command>"`를 사용합니다. Cline과 Continue.dev에는 각자의 MCP 설정이 있습니다. Ollama 문서가 에이전트와 도구에 권장하는 대로, Ollama가 64,000토큰 이상의 컨텍스트 창으로 tool calling 모델을 실행 중인지 확인하십시오.',
+            a: 'Ollama에 추가하는 것이 아닙니다. PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 설정을 찾지 못했습니다. Ollama 앞에 있는 클라이언트에서 서버를 추가합니다. Goose에서는 `goose configure`를 실행하고 Add Extension, Command-line Extension을 차례로 선택한 다음 서버 명령을 입력하십시오(예: `npx -y @modelcontextprotocol/server-filesystem /path/to/workspace`). 빠른 테스트에는 `goose session --with-extension "<command>"`를 사용합니다. Cline에는 자체 MCP 설정이 있습니다. Ollama 문서가 에이전트와 도구에 권장하는 대로, Ollama가 64,000토큰 이상의 컨텍스트 창으로 tool calling 모델을 실행 중인지 확인하십시오.',
           },
           {
             q: '로컬 AI를 MCP로 내 파일에 연결하려면 어떻게 합니까?',
@@ -4807,7 +4807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Claude Desktop을 Ollama 모델과 함께 사용할 수 있습니까?',
-            a: 'macOS에서는 Ollama 문서가 그런 경로를 설명합니다. 2026년 12월 23일에 읽은 문서에 따르면 Ollama 앱(설정, Apps)이 Claude Desktop을 Ollama 모델에 연결할 수 있으며, Windows 지원은 곧 제공될 예정이라고 되어 있습니다. PromptQuorum은 이 경로를 시험하지 않았으므로 그 경로에서 MCP 서버가 어떻게 동작하는지는 말할 수 없습니다. 기본적으로 Claude Desktop은 Anthropic의 클라우드 모델과 통신합니다. 두 경우 모두 이어지는 것은 MCP 서버 생태계입니다. 같은 서버를 Ollama를 지원하는 클라이언트(Goose, Cline, Continue.dev, LM Studio 등)에서 사용할 수 있으며, 이 가이드가 설명하는 것이 바로 그 구성입니다.',
+            a: 'macOS에서는 Ollama 문서가 그런 경로를 설명합니다. 2026년 12월 23일에 읽은 문서에 따르면 Ollama 앱(설정, Apps)이 Claude Desktop을 Ollama 모델에 연결할 수 있으며, Windows 지원은 곧 제공될 예정이라고 되어 있습니다. PromptQuorum은 이 경로를 시험하지 않았으므로 그 경로에서 MCP 서버가 어떻게 동작하는지는 말할 수 없습니다. 기본적으로 Claude Desktop은 Anthropic의 클라우드 모델과 통신합니다. 두 경우 모두 이어지는 것은 MCP 서버 생태계입니다. 같은 서버를 Ollama를 지원하는 클라이언트(Goose, Cline, LM Studio 등)에서 사용할 수 있으며, 이 가이드가 설명하는 것이 바로 그 구성입니다.',
           },
           {
             q: '어떤 공식 MCP 서버가 보관(archived)되었으며, 무엇으로 대체합니까?',
@@ -4822,7 +4822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP 2026-07-28: 변경 사항과 로컬 AI 사용자에게 미치는 영향](/ko/power-local-llm/mcp-spec-changes-local-ai)',
           '[2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling) — 위에서 권장한 모델(Gemma 4, GLM-4.7, Qwen3, Llama 3.3)에 대한 비교 벤치마크.',
           '[로컬 자율 에이전트가 실제로 작동합니다](/ko/power-local-llm/autonomous-local-agents-actually-work) — 장시간 작업에서 로컬 MCP 에이전트가 안정적으로 할 수 있는 것과 없는 것에 대한 현실 점검.',
-          '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 코드 중심 작업을 위한 인접 에이전트 맥락. Cline과 Continue.dev도 MCP 클라이언트입니다.',
+          '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 코드 중심 작업을 위한 인접 에이전트 맥락. Cline도 MCP 클라이언트입니다. Continue.dev는 더 이상 유지 관리되지 않습니다.',
           '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 더 넓은 오픈 웨이트 환경을 위한 모델 참조.',
           '[로컬 AI 에이전트로 Zapier 대체하기](/ko/power-local-llm/replace-zapier-with-local-ai-agents) — 같은 MCP 스택을 위한 워크플로 자동화 관점.',
           '[Power Local LLM 허브](/ko/power-local-llm) — 전체 가이드 라이브러리.',
