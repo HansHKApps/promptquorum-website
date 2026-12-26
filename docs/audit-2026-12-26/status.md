@@ -33,3 +33,23 @@ Unit 0 round 2: Cody end of life 2027-01-31 applied, related-link locale prefixe
 Unit 0 (coding assistant page, section 0 + F0405-F0417): PASS round 2, merged bfcc3c839. F0408 skipped (owner testing rule).
   Open for owner: Cody past-tense wording (9 lines); "Ollama 0.30.8 (latest stable)" in restored testing list; June 2026 timing block removed per F0413.
 Packet 1: started (fixers in two halves: pages ranked 1-5, then 6-10).
+F0001 FIXED
+F0002 FIXED
+F0003 FIXED
+F0004 FIXED
+F0005 FIXED
+F0006 FIXED
+F0007 FIXED
+F0008 FIXED
+F0009 FIXED
+F0010 FIXED
+F0011 FIXED
+F0012 FIXED
+F0013 FIXED
+F0014 FIXED
+F0015 FIXED
+F0016 FIXED
+F0017 FIXED
+F0018 FIXED
+F0019 FIXED
+Packet 1 half 1 note (F0001-F0019): section F Qwen3-30B-A3B flag on best-cpu-only-llm SKIPPED (model-registry marks it current). dateModified/updatedDate NOT moved on these pages (check:claims not completed). Full risk-checker file review NOT run (5 files, 2.2 MB); only scan hits on changed lines checked (MEDIUM only).
