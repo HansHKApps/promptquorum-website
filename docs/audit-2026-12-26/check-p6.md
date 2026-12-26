@@ -123,3 +123,12 @@ Pattern audit, not legal advice.
 
 ### Checks
 TypeScript parse of the changed .ts file: 0 errors. Deck script passes node --check. No held or protected page in git diff origin/main...HEAD; merge with origin/main has no conflict.
+
+## Round 4 check (commit 83275d6c5)
+
+Result: **PASS**
+
+- Deck: the six "Quality trade-off" bullets match the requested wording in all 6 deck languages. The extracted deck script passes node --check. No "imperceptible" or benchmark-result loss wording left; the only "benchmark" mentions are the intros saying the ranges are not a sourced benchmark. Table and RAM-tier labels ("Negligible", "Quasi verlustfrei" and similar) are unchanged and not blocking.
+- ecc-review.ts: not byte-identical to origin/main, and should not be. origin/main's version was taken in the 9 conflicted hunks only (all the platforms note line, "Cursor (now Grok Build)" instead of "Grok Build (formerly Cursor)", same meaning). Packet 6's own changes from 5491fdfde are all kept (Memory Vault storage, Grok Build in the adapter row, removed "website does not say" item, Cline/Replit mentions). No fix lost. TypeScript parse: 0 errors.
+- Held and protected pages: none touched in git diff origin/main...HEAD (seo-holdout pairs[].hold and protected-pages.json).
+- Not run: build, full tsc.
