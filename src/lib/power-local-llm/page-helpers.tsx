@@ -912,6 +912,8 @@ const HUB_THEMES: Array<{
       'pooled-review',
       'askimo-review',
       'local-llm-run-serve-compared',
+      'best-local-inference-engines-for-windows',
+      'best-local-inference-engines-for-mac',
       'best-local-inference-engines',
       'local-llm-train-operate-compared',
       'amd-gaia-review',
