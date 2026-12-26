@@ -72,3 +72,1065 @@
 - **개인정보:** 처리방침에 따르면 로컬 채팅은 내 기기에 남고, 휴대폰과 컴퓨터 사이에 중계되는 메시지는 제작사 서버를 거쳐 전달 후 늦어도 3시간 안에 삭제됩니다.
 - **설치 경로:** Google Play. 등록 정보에 2026년 12월 16일 업데이트가 표시됩니다.
 - 위 내용은 Play 등록 정보와 제작사 웹사이트, 개인정보 처리방침에 근거합니다. 테스트 휴대폰에서 Zero1LLM을 열어 보지는 않았습니다. 자세한 내용: [Zero1LLM 리뷰](/ko/power-local-llm/zero1llm-review).
+
+## 2026-12-26 (vs 239bc5c68)
+- Best Local LLM Apps for Android: 6 Private Apps Compared
+- Private Local LLM on Android: 6 Apps and How to Choose
+- **PromptQuorum did not run these apps for this page; the picks follow each app\'s store listing, README or documentation. ⚠️ MLC Chat runs models on the phone\'s GPU according to MLC\'s Android docs, but its Android APK has had no update since 26 September 2024 (over two years), so it may be unmaint
+- Run a private local LLM on Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat and Ollama via Termux, six apps compared from their documentation.
+- Android local AI: PocketPal AI for most users, Maid for GGUF, Ollama via Termux for power users, MLC Chat on the GPU (no app update since 2024).
+- **PocketPal AI is our pick for most Android users: any GGUF model, polished interface, Hugging Face downloads. ⚠️ MLC Chat, the GPU-based option, has had no update since 26 September 2024 and may be unmaintained: check before relying on it.**
+- PocketPal AI is our pick for most users: broad GGUF support, a polished UI and Hugging Face downloads. MLC Chat runs models on the phone\'s GPU according to MLC\'s Android docs, but its Android APK has had no update since 26 September 2024, so it may be unmaintained. Ollama via Termux gives the full
+- MLC Chat — runs on the phone\'s GPU, per MLC\'s Android docs. APK only, no app update since 26 September 2024 (may be unmaintained).
+- PocketPal AI — our pick for most users: GGUF support, polished UI, Hugging Face integration.
+- Ollama via Termux — for power users: full Ollama ecosystem, tool use, OpenAI-compatible API on device.
+- Maid — the open-source pick: F-Droid distribution, no Google Play dependency, direct GGUF import via file manager.
+- Layla — for beginners: curated model downloads, simple onboarding, no terminal required.
+- The slide deck below covers: 6 Android local LLM apps compared, chipset families (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), app selection guide by use case, Android background-kill workarounds, and 6 common mistakes to avoid. Download the PDF as an Android local AI reference card.
+- **MLC Chat runs models on the phone\'s GPU, per MLC\'s Android docs.** The app itself has had no update since 26 September 2024, so it may be unmaintained: check before relying on it.
+- **In our editorial view, PocketPal AI is the pick for most Android users.** It supports the full GGUF ecosystem, integrates with Hugging Face for model downloads and has a polished mobile-native UI.
+- **Maid is the F-Droid / de-Googled pick.** No Play Store dependency, no Google account required, and direct GGUF import from the file manager. Suited to Android users who avoid Google services.
+- **MemoryAI is the pick for documents, a memory you can edit, or a child using the phone.** It is free and offline, adds a PIN-locked Kid Mode and GGUF import, and Google Play lists build 1.0.94.
+- **Laria is the paid pick for local models and cloud endpoints in one app.** It costs $3.99 on the US store (December 26, 2026), and the developer\'s page shows explicit sample content.
+- **Mobile LM Server is the pick for an OpenAI- or Ollama-style API on the phone.** It is a free install with ads and in-app purchases, and its privacy policy and Data safety card differ on location.
+- **Android background limits are the biggest usability issue.** Android is widely reported to kill background processes aggressively on most OEM ROMs (especially Samsung, OnePlus, and Xiaomi). Apps doing active inference need to be locked in the recent apps tray or configured in battery optimization 
+- **Suggested model for 12 GB Android:** Phi-4 Mini (3.8B, ~2.5 GB at Q4_K_M)
+- **Suggested model for 8 GB Android:** Qwen3 1.7B or SmolLM2 1.7B; Gemma 3 1B for very constrained devices.
+- **Play Store vs F-Droid:** Layla, PocketPal AI, and Private AI are on Google Play. MLC Chat is an APK download linked in MLC\'s Android docs. Maid is on Google Play, GitHub and F-Droid. Ollama via Termux works best with Termux from F-Droid or GitHub.
+- **Just want a quick "which app to install" answer?** See the [Android local LLM quick picks](/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal, and Termux + Ollama in short.
+- **This comparison follows each app\'s store listing, README or documentation; PromptQuorum did not run the apps or measure their speed.** MLC\'s Android docs describe GPU execution for MLC Chat; PocketPal AI\'s README lists CPU, GPU (OpenCL on Qualcomm Adreno for Android) and NPU (Qualcomm Hexagon) 
+- MLC Chat runs on the phone\'s GPU according to MLC\'s Android docs, but its Android APK has had no update since 26 September 2024.
+- GPU-based chat (sideloaded APK)
+- Google Play, GitHub, F-Droid
+- Most users — polished UI + full GGUF ecosystem
+- Choose MLC Chat if you want GPU execution on the phone and accept a sideloaded APK with no update since September 2024. Choose PocketPal AI if you want an all-round app with broad GGUF model support and a polished UI. Choose Ollama via Termux if you want a full local AI API on your phone and are com
+- **Snapdragon phone:** MLC\'s Android docs say the demo APK is built for the Samsung S23 (Snapdragon 8 Gen 2). Start with MLC Chat only if you accept a sideloaded APK with no update since September 2024; otherwise start with PocketPal AI. If you need models not in MLC Chat\'s library, add PocketPal A
+- **Any Android, customization-first:** Ollama via Termux + a chat front-end that connects to the local Ollama server is a capable setup. Requires ~30 minutes of terminal work but gives OpenAI-compatible API, tool use, and access to the full Ollama model library.
+- **De-Googled / privacy phone:** Maid from F-Droid. No Play Services dependency.
+- **8 GB RAM phone:** PocketPal AI or Maid with Qwen3 1.7B or SmolLM2 1.7B.
+- If you have a Snapdragon phone and primarily want offline chat, run both MLC Chat and PocketPal AI (for longer-form work with models not available in MLC Chat\'s library). They are separate apps, so you can install both.
+- **Your phone\'s chipset decides which GPU and NPU paths an app can use.** Snapdragon, MediaTek Dimensity and Google Tensor use different GPU and AI-engine software, so check an app\'s README or store listing for the chips it names. PromptQuorum did not measure any chipset for this page.
+- MLC\'s Android docs say the demo APK is built for the Samsung S23 (Snapdragon 8 Gen 2) and needs a physical phone with a mobile GPU.
+- Oppo Find X8 Pro, Vivo X200 Pro
+- Galaxy S24 Ultra, OnePlus 12
+- **⚠️ Warning: the MLC Chat app has had no update since 26 September 2024 (over two years ago), so it may be unmaintained; check before relying on it. It is not offered through Google Play in MLC\'s docs, only as an APK.** **MLC Chat (Machine Learning Compilation Chat) is the Android app of the MLC L
+- **Model library:** Curated — MLC Chat ships a set of pre-compiled models optimized for mobile. Custom model import is available but requires the MLC compile toolchain — not a casual one-tap process.
+- **Install path:** APK from MLC\'s Android docs ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), not Google Play. The demo APK is dated September 2024 and the docs say it is built for the Samsung S23 with Snapdragon 8 Gen 2. Source code at [github.com/mlc-ai/mlc-l
+- MLC Chat\'s models are converted to MLC\'s own format and built into the app. For a model outside its library (e.g., a fine-tuned Mistral Small or a domain-specific model), MLC\'s Android docs describe converting the model and building your own app; PocketPal AI and Maid load a GGUF file directly.
+- **Maid is the fully open-source Android local LLM app — built with React Native, using llama.cpp as its inference backend, and installable without Google Play from GitHub or F-Droid.** It supports direct GGUF import from the file manager.
+- **Model library:** Any GGUF model file can be loaded from local storage, per the README.
+- **UI quality:** System prompt editor, temperature controls, and basic chat history management are present.
+- **Offline reliability:** Background limits from OEM ROMs (Samsung, OnePlus) still apply.
+- **Storage:** Loads GGUF files from local storage, per the README.
+- **Install path:** Google Play (listing updated 2 September 2026), GitHub releases (version 3.0.0, 10 March 2026) and F-Droid, whose listing still shows the older version 2.0.4 from April 2025. Source code at [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intell
+- If you are on GrapheneOS or a de-Googled Android build, Maid has no Google Play Services dependency. Download the current APK from the GitHub releases page and sideload it with ADB, or use the F-Droid client (its listing still shows the older version 2.0.4).
+- **Layla is a beginner-friendly Android local LLM app: during setup you pick a use case (Basic, Assistant, Friend, Roleplay, Image generation, Cloud or Expert) and Layla sets itself up for it, according to its download page.**
+- **Model library:** Layla suggests models during setup; its website describes loading your own GGUF file and running GGUF, LiteRT-LM and ExecuTorch models with control over quantisations and samplers.
+- **Storage:** Layla manages model storage internally.
+- **Install path:** Google Play Store, as a one-time purchase (not a subscription); the developer\'s [download page](https://www.layla-network.ai/download) also offers a free direct APK with limited features.
+- Install Termux from F-Droid or GitHub rather than Google Play: Termux calls its Google Play build experimental, with missing functionality and bugs compared with the F-Droid build.
+- **Model library:** The full Ollama model library is available via `ollama pull [model-name]`.
+- **GPU use:** The Termux `ollama` package is built with a Vulkan backend ([build script](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)); whether it uses your phone\'s GPU depends on chip and driver, and PromptQuorum has not tested that.
+- **Tool use and function calling:** Supported through the Ollama API, per Ollama\'s documentation. Connect any tool-use-capable frontend to localhost:11434.
+- Ollama via Termux on a phone is likely to be slower than Ollama on a desktop with a dedicated GPU, since a phone has far less memory and compute. Use it for convenience (offline pocket API, quick queries away from the desk) not for performance. For large-model quality on mobile, remote connection to
+- **Model library:** Curated set of models.
+- If your use case involves sensitive professional text — legal drafts, medical notes, confidential business content — read Private AI\'s Data safety card and permission list first and follow your organisation\'s rules. For general productivity use, PocketPal AI is, in our editorial view, the better f
+- **In our editorial view, PocketPal AI is the pick for most Android users in 2026.** It combines the full GGUF model ecosystem (any model from Hugging Face), GPU acceleration and a polished native mobile UI.
+- **GPU and NPU use:** The README lists CPU, GPU (OpenCL on Qualcomm Adreno for Android) and NPU (Qualcomm Hexagon) paths with fallback; which path runs depends on the phone and the model.
+- **UI quality:** Gesture navigation, conversation management, system prompt editor, model benchmarking, and a per-model settings panel. Built with React Native + llama.rn.
+- **Storage:** Models are downloaded inside the app or added from local storage, per the README.
+- **Privacy and licence:** Per the developer, chat, documents and memories stay on the device after the model download. The app sends usage events and crash reports (no chat content, per the developer).
+- **Install path:** Google Play Store (5K+ downloads). First released on 30 March 2026, so it is a young app. Google Play lists build 1.0.94 (updated 24 December 2026).
+- The details above come from the store listings, the privacy policy and the developer, who reviewed our write-up; PromptQuorum did not test MemoryAI on a phone. Full notes: [MemoryAI review](/power-local-llm/memoryai-review).
+- **Features:** Chat with image input and voice. The model scores on the developer\'s page come from its own benchmark runs, not ours.
+- **Price and update:** Paid install ($3.99 on the US Play store on December 26, 2026; other storefronts price it locally). Last updated 24 December 2026, 1K+ downloads. No version number is published.
+- **Privacy and content:** The developer\'s privacy notice says nothing is collected when a local model is used, but the Play Data safety card also lists location as possibly shared. Sample replies on the developer\'s model page include sexually explicit companion-style text, and Play shows a Teen rat
+- The details above come from the Play listing and the developer\'s pages; PromptQuorum did not test Laria on a phone. Full notes: [Laria review](/power-local-llm/laria-review).
+- **Mobile LM Server (Play title "Mobile LM Server: LM Studio AI") runs models on the phone and offers an OpenAI- and Ollama-compatible API server.**
+- **Update and reach:** Version 1.2.2, updated 25 December 2026, Android 8.0+, 1K+ downloads, rated 3.5 from 54 ratings.
+- **Privacy and licence:** The privacy policy says prompts and replies are never uploaded, but lists launch and model events, crash logs and approximate location for ad serving; the Data safety card says "No data collected" yet lists location as possibly shared. The developer page links no source repo
+- The details above come from the Play listing and the developer\'s privacy policy; PromptQuorum did not test Mobile LM Server on a phone. Full notes: [Mobile LM Server review](/power-local-llm/chaterminal-review).
+- **Price and update:** Free install, no ads per the description. Version 1.0, updated 11 September 2026 (106 days before 26 December 2026, so it may be unmaintained), Android 7.0+ (64-bit), 1K+ installs.
+- The details above come from the Play listing and the developer\'s pages; PromptQuorum did not test On Device LLM on a phone. Full notes: [On Device LLM review](/power-local-llm/on-device-llm-review).
+- **Install path:** Google Play, or the APK on GitHub Releases. Version 4.3.5 was released on 21 December 2026; the Play listing shows 50K+ downloads.
+- The details above come from the Play listing, the developer\'s website, privacy policy and GitHub repository; PromptQuorum did not test Conduit on a phone. Full notes: [Conduit review](/power-local-llm/conduit-review).
+- **Requirements and price:** Android 10+ per the maker. Skales is free for private use, education and businesses of up to two people; the Google Play listing (read on 26 December 2026) shows the mobile app as free to install, with 1K+ downloads.
+- **Install path:** Google Play. The mobile app was last updated on Google Play on 24 November 2026 (mobile version 2.9.70); the desktop version 12.9.70 was released on 24 November 2026.
+- The details above come from the developer\'s website, privacy notice, licence and GitHub repository; PromptQuorum did not test Skales on a phone. Full notes: [Skales review](/power-local-llm/skales-review).
+- **Install path:** Signed APK from [prefy.com/download/android](https://prefy.com/download/android) or the web app at [cloud.prefy.com](https://cloud.prefy.com); the download page links no Google Play listing. The newest changelog entry is dated 13 December 2026.
+- The details above come from the maker\'s website, privacy policy and changelog; PromptQuorum did not test Prefy on a phone. Full notes: [Prefy review](/power-local-llm/prefy-review).
+- **Install path:** Google Play; the listing shows an update on 23 December 2026.
+- The details above come from the Play listing and the maker\'s website and privacy policy; PromptQuorum did not test Zero1LLM on a phone. Full notes: [Zero1LLM review](/power-local-llm/zero1llm-review).
+- **Requirements and price:** Android 7.0+ per the README. Free; the APK comes from GitHub Releases, and PromptQuorum found no Google Play listing on 26 December 2026.
+- **Safety:** The [security model](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md) says `python_exec` is not a sandbox, prompt injection is not solved and API keys are stored in plain text.
+- **Licence and operator:** We found no public source repository. Each model has its own licence. Neither the privacy policy nor the [terms](https://llm.chinesepowered.com/terms.html) name a company; Google Play lists the developer as Chinese Powered Labs.
+- Android fragmentation means a local LLM app can run fine on one phone and be stopped mid-inference on another, because each maker\'s background-kill policy terminates processes to save battery. Each Android OEM customizes these policies differently — Pixel follows AOSP standards most closely; Samsun
+- **RAM allocation:** Android does not give third-party apps a guaranteed memory allocation. If the system needs RAM, it kills background processes — including inference processes. On phones with 12 GB RAM there is more headroom. On 8 GB RAM phones, launching any other app during inference can interru
+- **OnePlus OxygenOS background kill:** Also widely reported as aggressive ([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). Go to Settings → Battery → Battery Optimization, find the LLM app, and set it to "Don\'t optimize". Additionally, lock the app in the recent apps overview.
+- **Pixel (AOSP-nearest):** Background behavior is usually easier to predict than on the other makers listed here. Battery optimizer exclusion is still recommended for very long sessions.
+- Do not rely on Android\'s default background behavior for any local LLM app. On Samsung and OnePlus devices, the default policy can interrupt long inference sessions unless you explicitly whitelist the app in battery optimization settings. This is a common reason for an app stopping mid-response, fo
+- **Android\'s sideloading and Termux ecosystem give Android users access to local AI tools that do not exist on iOS.** This is a practical difference between Android and iPhone for local AI use in 2026.
+- **ADB sideloading:** Advanced users can sideload APKs directly via Android Debug Bridge (`adb install [app.apk]`). This allows installing apps whose Play Store listing is region-restricted or has been removed. Only install APKs from the official release page of the project, and check the developer n
+- **Custom ROM advantage:** LineageOS, GrapheneOS, and CalyxOS users can disable Google Play entirely and use F-Droid + ADB as their sole app install paths. No iOS equivalent exists.
+- **Installing Termux from Google Play.** Termux describes its Google Play build as experimental, with missing functionality and bugs compared with the F-Droid build, and recommends F-Droid or GitHub for most users. Install Termux from F-Droid or GitHub before you run `pkg install ollama`.
+- **Skipping battery optimization whitelist on Samsung.** Galaxy phones are widely reported to kill background processes aggressively ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). A long generation can be interrupted by the background-kill policy unless Termux or the LLM app is explicitly 
+- **Downloading models too large for the device.** A 7B Q4_K_M model (~4.7 GB) requires ~6 GB of available RAM. On a 12 GB phone with system overhead, this is tight. On an 8 GB phone, it will OOM-kill the app mid-generation. Use Phi-4 Mini (3.8B, ~2.5 GB) on 10–12 GB devices; on 8 GB it is tight, so u
+- Yes, the Pixel 9 Pro has 16 GB RAM — enough headroom to hold a 7B Q4_K_M model (~4.7 GB model weight) with system RAM still available. Use PocketPal AI or Maid with a 7B GGUF for this use case. Expect slower replies than with smaller models; for quicker answers, pick Phi-4 Mini (3.8B).
+- It depends on the app. MLC\'s Android docs describe GPU execution for MLC Chat, and PocketPal AI\'s README lists Qualcomm Hexagon NPU paths. The other listings in this guide do not describe NPU use, so check each app\'s documentation for your chip.
+- Yes, on 8 GB RAM variants. The Galaxy S22 runs Snapdragon 8 Gen 1 (or Exynos 2200 in some regions). PocketPal AI and Maid with Qwen3 1.7B or SmolLM2 1.7B are the sensible starting point. Phi-4 Mini (3.8B) is feasible but tight on 8 GB RAM — close all other apps first. MLC\'s demo APK is built for th
+- Background limits are the biggest reliability issue for Android local LLM apps. Ollama via Termux is vulnerable to Samsung and OnePlus background-kill policies unless Termux is explicitly whitelisted in battery optimization settings. On Pixel, background behavior is usually easier to predict. On Sam
+- Yes, from any app — copy the AI response and paste it anywhere.
+- In our editorial view, PocketPal AI is the simplest to start with: its README describes searching and downloading GGUF models from Hugging Face inside the app, or adding one from local storage. Maid suits users who want to manage GGUF files manually via the file system. MLC Chat uses its own compile
+- Only if your device has enough RAM for both models plus the Android OS overhead. On a 16 GB Pixel 9 Pro: two Phi-4 Mini models (2.5 GB each) leave about 10 GB for Android and other apps, so they fit, although Android may still stop background apps. Closing one app before opening the other is the saf
+- Some do. PocketPal AI, MLC Chat and Layla also ship iOS builds, but Maid is Android-only, and Termux-style local API servers (Ollama via Termux) are not possible on iOS because of Apple\'s app sandboxing. If you are on iPhone, see the [Best Local LLM Apps for iPhone](/power-local-llm/best-local-llm-
+- Is there a Private LLM app for Android?
+- The maker\'s site names no Android version: [Private LLM](https://privatellm.app) is offered for iPhone, iPad and Mac (site read on 26 December 2026), and our [Private LLM review](/power-local-llm/private-llm-review) lists the same platforms. On an Android phone, use one of the apps in this guide, s
+- Which of these Android apps are open source, and where is the code?
+- These projects publish their source code on GitHub, with the licence shown on each repository on 26 December 2026: [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/mlc-llm), the
+- [Best Offline Dictation Apps for Android](/power-local-llm/best-offline-dictation-apps-for-android) — speech-to-text and voice-typing apps that work offline on a phone.
+- [Best Local AI Personal Assistants for Android](/power-local-llm/best-local-ai-personal-assistants-for-android) — local AI apps for tasks and messages on a phone.
+- [Best Local Chat With Documents Apps for Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) — apps for asking questions about your own files on a phone.
+- [Best Local LLM Apps for Android: Quick Picks](/prompt-bites/best-local-llm-apps-android) — just want to know which app to install? Quick comparison of MLC Chat, Pocketpal, and Termux + Ollama.
+- Best Local LLM Apps for Android: 6 Private Apps Compared
+- Beste lokale LLM-Apps für Android: 6 private Apps im Vergleich
+- Lokale LLMs auf Android: 6 private Apps im Vergleich
+- **PromptQuorum hat diese Apps für diese Seite nicht ausgeführt; die Empfehlungen folgen dem Store-Eintrag, der README oder der Dokumentation der jeweiligen App. ⚠️ Laut der Android-Dokumentation von MLC führt MLC Chat Modelle auf der GPU des Telefons aus, doch das Android-APK hat seit dem 26. Septem
+- Lokales LLM privat auf Android nutzen: PocketPal AI, Maid, Layla, Private AI, MLC Chat und Ollama via Termux, sechs Apps laut Dokumentation verglichen.
+- Lokale KI auf Android: PocketPal AI für die meisten, Maid für GGUF, Ollama via Termux für Power-User, MLC Chat auf der GPU (seit 2024 kein App-Update).
+- **PocketPal AI ist unsere Empfehlung für die meisten Android-Nutzer: jedes GGUF-Modell, ausgereifte Oberfläche, Hugging-Face-Downloads. ⚠️ MLC Chat, die GPU-basierte Option, hat seit dem 26. September 2024 kein Update erhalten und wird womöglich nicht mehr gepflegt: Prüfen Sie das vorher.**
+- PocketPal AI ist unsere Empfehlung für die meisten: breite GGUF-Unterstützung, ausgereifte Oberfläche und Hugging-Face-Downloads. MLC Chat führt Modelle laut der Android-Dokumentation von MLC auf der GPU des Telefons aus, doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten und 
+- MLC Chat — läuft laut Android-Dokumentation von MLC auf der GPU des Telefons. Nur als APK, seit dem 26. September 2024 kein App-Update (womöglich nicht mehr gepflegt).
+- PocketPal AI — unsere Wahl für die meisten Nutzer: GGUF-Support, poliertes UI, Hugging Face Integration.
+- Ollama via Termux — für Power-User: vollständiges Ollama-Ökosystem, Tool Use, OpenAI-kompatibler API auf dem Gerät.
+- Maid — die Open-Source-Wahl: F-Droid-Verbreitung, keine Google Play-Abhängigkeit, direkter GGUF-Import via Dateimanager.
+- Layla — für Anfänger: kuratierte Modelldownloads, einfaches Onboarding, kein Terminal erforderlich.
+- Das Folien-Deck behandelt: 6 Android-Apps für lokale LLMs im Vergleich, Chipsatz-Familien (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), Auswahlhilfe nach Anwendungsfall, Workarounds gegen das Beenden im Hintergrund und 6 häufige Fehler. Laden Sie das PDF als Android-Referenzkarte für
+- **MLC Chat führt Modelle laut der Android-Dokumentation von MLC auf der GPU des Telefons aus.** Die App selbst hat seit dem 26. September 2024 kein Update erhalten und wird möglicherweise nicht mehr gepflegt: Prüfen Sie das, bevor Sie sich darauf verlassen.
+- **Nach unserer redaktionellen Einschätzung ist PocketPal AI die Wahl für die meisten Android-Nutzer.** Sie unterstützt das vollständige GGUF-Ökosystem, integriert sich mit Hugging Face für Modelldownloads und hat ein poliertes mobile-natives UI.
+- **Maid ist die F-Droid / De-Googled-Wahl.** Keine Play Store-Abhängigkeit, kein Google-Konto erforderlich und direkter GGUF-Import aus dem Dateimanager. Geeignet für Android-Nutzer, die Google-Dienste vermeiden.
+- **MemoryAI ist die Wahl für Dokumente, ein editierbares Gedächtnis oder ein Kind am Telefon.** Die App ist kostenlos und offline, bringt einen PIN-geschützten Kindermodus und GGUF-Import mit, und Google Play listet Build 1.0.94.
+- **Laria ist die kostenpflichtige Wahl für lokale Modelle und Cloud-Endpunkte in einer App.** Sie kostet im US-Store 3,99 $ (26. Dezember 2026), und die Seite des Entwicklers zeigt explizite Beispielinhalte.
+- **Mobile LM Server ist die Wahl für eine API im OpenAI- oder Ollama-Stil auf dem Telefon.** Er ist kostenlos installierbar, mit Werbung und In-App-Käufen; Datenschutzerklärung und Data-Safety-Karte weichen beim Standort voneinander ab.
+- **Android-Hintergrundlimits sind das größte Usability-Problem.** Android beendet Hintergrundprozesse Berichten zufolge aggressiv auf den meisten OEM-ROMs (besonders Samsung, OnePlus und Xiaomi). Apps, die aktive Inferenz durchführen, müssen in der Übersicht der aktuellen Apps fixiert oder in den Bat
+- **Empfohlenes Modell für 12 GB Android:** Phi-4 Mini (3,8B, ~2,5 GB bei Q4_K_M).
+- **Empfohlenes Modell für 8 GB Android:** Qwen3 1,7B oder SmolLM2 1,7B; Gemma 3 1B für sehr begrenzte Geräte.
+- **Play Store vs. F-Droid:** Layla, PocketPal AI und Private AI sind im Google Play Store. MLC Chat ist ein APK-Download aus der Android-Dokumentation von MLC. Maid gibt es bei Google Play, GitHub und F-Droid. Ollama via Termux läuft am besten mit Termux von F-Droid oder GitHub.
+- **Nur eine schnelle Antwort, welche App Sie installieren sollten?** Siehe die [Schnellauswahl für Android-LLM-Apps](/de/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal und Termux + Ollama in Kürze.
+- **Dieser Vergleich folgt dem Store-Eintrag, der README oder der Dokumentation der jeweiligen App; PromptQuorum hat die Apps nicht ausgeführt und ihre Geschwindigkeit nicht gemessen.** Die Android-Dokumentation von MLC beschreibt für MLC Chat die Ausführung auf der GPU; die README von PocketPal AI ne
+- MLC Chat läuft laut der Android-Dokumentation von MLC auf der GPU des Telefons, doch das Android-APK hat seit dem 26. September 2024 kein Update erhalten.
+- GPU-basierter Chat (manuell installiertes APK)
+- Google Play, GitHub, F-Droid
+- Die meisten Nutzer — poliertes UI + vollständiges GGUF-Ökosystem
+- Wählen Sie MLC Chat, wenn Sie GPU-Ausführung auf dem Telefon wünschen und ein manuell installiertes APK ohne Update seit September 2024 in Kauf nehmen. Wählen Sie PocketPal AI, wenn Sie eine Allround-App mit breiter GGUF-Modellunterstützung und poliertem UI wünschen. Wählen Sie Ollama via Termux, we
+- **Snapdragon-Telefon:** Laut der Android-Dokumentation von MLC ist das Demo-APK für das Samsung S23 (Snapdragon 8 Gen 2) gebaut. Beginnen Sie mit MLC Chat nur, wenn Sie ein manuell installiertes APK ohne Update seit September 2024 akzeptieren; sonst beginnen Sie mit PocketPal AI. Wenn Sie Modelle be
+- **Jedes Android, Anpassung an erster Stelle:** Ollama via Termux + ein Chat-Frontend, das sich mit dem lokalen Ollama-Server verbindet, ist ein leistungsfähiges Setup. Erfordert ~30 Minuten Terminal-Arbeit, bietet aber OpenAI-kompatiblen API, Tool Use und Zugriff auf die vollständige Ollama-Modellbi
+- **De-Googled / Privacy-Telefon:** Maid von F-Droid. Keine Play Services-Abhängigkeit.
+- **8 GB RAM-Telefon:** PocketPal AI oder Maid mit Qwen3 1,7B oder SmolLM2 1,7B.
+- Wenn Sie ein Snapdragon-Telefon haben und hauptsächlich Offline-Chat wünschen, führen Sie sowohl MLC Chat als auch PocketPal AI (für längere Arbeiten mit Modellen, die nicht in MLCs Bibliothek verfügbar sind) aus. Es sind getrennte Apps, Sie können also beide installieren.
+- **Der Chipsatz Ihres Telefons bestimmt, welche GPU- und NPU-Pfade eine App nutzen kann.** Snapdragon, MediaTek Dimensity und Google Tensor setzen auf unterschiedliche GPU- und KI-Engine-Software; prüfen Sie daher in der README oder im Store-Eintrag einer App, welche Chips genannt werden. PromptQuoru
+- Laut der Android-Dokumentation von MLC ist das Demo-APK für das Samsung S23 (Snapdragon 8 Gen 2) gebaut und braucht ein echtes Telefon mit mobiler GPU.
+- Oppo Find X8 Pro, Vivo X200 Pro
+- Galaxy S24 Ultra, OnePlus 12
+- **⚠️ Warnung: Die App MLC Chat hat seit dem 26. September 2024 (vor über zwei Jahren) kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen. Die MLC-Dokumentation bietet sie nicht über Google Play an, sondern nur als APK.** **MLC Chat (Mach
+- **Modellbibliothek:** Kuriert — MLC Chat wird mit einem Satz vorkompilierter Modelle ausgeliefert, optimiert für Mobilgeräte. Der Import von benutzerdefinierten Modellen ist verfügbar, erfordert aber die MLC-Compile-Toolchain — nicht einfach ein Eintipper-Prozess.
+- **Installationspfad:** APK aus der Android-Dokumentation von MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), nicht Google Play. Das Demo-APK stammt von September 2024 und ist laut Dokumentation für das Samsung S23 mit Snapdragon 8 Gen 2 gebaut. Quellcode unt
+- MLC Chat nutzt Modelle im MLC-eigenen Format, die in die App eingebaut sind. Für ein Modell außerhalb der Bibliothek (z. B. ein feinabgestimmtes Mistral Small oder ein domänenspezifisches Modell) beschreibt die Android-Dokumentation von MLC, das Modell zu konvertieren und eine eigene App zu bauen; P
+- **Maid ist die vollständig quelloffene Android-App für lokale LLMs — gebaut mit React Native, nutzt llama.cpp als Inferenz-Backend und lässt sich ohne Google Play über GitHub oder F-Droid installieren.** Sie unterstützt direkten GGUF-Import aus dem Dateimanager.
+- **Modellbibliothek:** Laut README lässt sich jede GGUF-Modelldatei aus dem lokalen Speicher laden.
+- **UI-Qualität:** Systemprompt-Editor, Temperatur-Steuerelemente und grundlegende Chat-Historien-Verwaltung sind vorhanden.
+- **Offline-Zuverlässigkeit:** Hintergrundlimits von OEM-ROMs (Samsung, OnePlus) gelten immer noch.
+- **Speicher:** Lädt GGUF-Dateien laut README aus dem lokalen Speicher.
+- **Installationspfad:** Google Play (Eintrag aktualisiert am 2. September 2026), GitHub-Releases (Version 3.0.0 vom 10. März 2026) und F-Droid, dessen Eintrag noch die ältere Version 2.0.4 vom April 2025 zeigt. Quellcode unter [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile
+- Wenn Sie auf GrapheneOS oder einem De-Googled Android-Build sind, hat Maid keine Google Play Services-Abhängigkeit. Laden Sie die aktuelle APK von der GitHub-Release-Seite herunter und installieren Sie sie per ADB, oder nutzen Sie den F-Droid-Client (dessen Eintrag zeigt noch die ältere Version 2.0.
+- **Layla ist eine anfängerfreundliche Android-App für lokale LLMs: Bei der Einrichtung wählen Sie einen Anwendungsfall (Basic, Assistant, Friend, Roleplay, Image generation, Cloud oder Expert), und Layla richtet sich laut Download-Seite entsprechend ein.**
+- **Modellbibliothek:** Layla schlägt bei der Einrichtung Modelle vor; laut Website lässt sich eine eigene GGUF-Datei laden, und GGUF-, LiteRT-LM- und ExecuTorch-Modelle laufen mit Kontrolle über Quantisierungen und Sampler.
+- **Speicher:** Layla verwaltet Modellspeicher intern.
+- **Installationspfad:** Google Play Store als Einmalkauf (kein Abo); auf der [Download-Seite](https://www.layla-network.ai/download) des Entwicklers gibt es außerdem ein kostenloses Direkt-APK mit eingeschränktem Funktionsumfang.
+- Installieren Sie Termux von F-Droid oder GitHub statt aus Google Play: Termux bezeichnet seinen Google-Play-Build als experimentell, mit fehlenden Funktionen und Fehlern gegenüber dem F-Droid-Build.
+- **Modellbibliothek:** Die vollständige Ollama-Modellbibliothek ist via `ollama pull [modell-name]` verfügbar.
+- **GPU-Nutzung:** Das Termux-Paket `ollama` wird mit Vulkan-Backend gebaut ([Build-Skript](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)); ob es die GPU Ihres Handys nutzt, hängt von Chip und Treiber ab, und PromptQuorum hat das nicht getestet.
+- **Tool Use und Function Calling:** Unterstützt über die Ollama-API, laut Ollama-Dokumentation. Verbinden Sie ein Tool-Use-fähiges Frontend mit localhost:11434.
+- Ollama via Termux auf einem Telefon dürfte langsamer sein als Ollama auf einem Desktop mit dedizierter GPU, da ein Telefon weit weniger Speicher und Rechenleistung hat. Verwenden Sie es aus Bequemlichkeit (Offline Pocket API, schnelle Anfragen weg vom Schreibtisch), nicht um Leistung. Für große-Mode
+- **Modellbibliothek:** Kuratierte Modellauswahl.
+- Wenn Ihr Anwendungsfall sensible berufliche Texte umfasst — Rechtsentwürfe, medizinische Notizen, vertrauliche Geschäftsinhalte — lesen Sie zuerst die Data-Safety-Karte und die Berechtigungsliste von Private AI und halten Sie die Regeln Ihrer Organisation ein. Für allgemeine Produktivität ist Pocket
+- **Nach unserer redaktionellen Einschätzung ist PocketPal AI die Wahl für die meisten Android-Nutzer 2026.** Sie kombiniert das vollständige GGUF-Modellökosystem (jedes Modell von Hugging Face), GPU-Beschleunigung und ein poliertes natives Mobile UI.
+- **GPU- und NPU-Nutzung:** Die README nennt CPU-, GPU- (OpenCL auf Qualcomm Adreno unter Android) und NPU-Pfade (Qualcomm Hexagon) mit Fallback; welcher Pfad läuft, hängt vom Telefon und vom Modell ab.
+- **UI-Qualität:** Gesten-Navigation, Gesprächsverwaltung, System-Prompt-Editor, Modell-Benchmarking und ein Pro-Modell-Einstellungs-Panel. Gebaut mit React Native + llama.rn.
+- **Speicher:** Modelle werden laut README in der App heruntergeladen oder aus dem lokalen Speicher hinzugefügt.
+- **Datenschutz und Lizenz:** Laut Entwickler bleiben Chats, Dokumente und Erinnerungen nach dem Modell-Download auf dem Gerät. Die App sendet Nutzungsereignisse und Absturzberichte (laut Entwickler ohne Chat-Inhalte).
+- **Installation:** Google Play Store (über 5.000 Downloads). Erstveröffentlichung am 30. März 2026, die App ist also noch jung. Google Play listet Build 1.0.94 (aktualisiert am 24. Dezember 2026).
+- Die Angaben stammen aus den Store-Einträgen, der Datenschutzerklärung und vom Entwickler, der unseren Text geprüft hat; PromptQuorum hat MemoryAI nicht auf einem Telefon getestet. Alle Details: [MemoryAI-Review](/de/power-local-llm/memoryai-review).
+- **Funktionen:** Chat mit Bildeingabe und Sprache. Die Modellbewertungen auf der Seite des Entwicklers stammen aus dessen eigenen Benchmark-Läufen, nicht von uns.
+- **Preis und Update:** Kostenpflichtige Installation (3,99 $ im US-Play-Store am 26. Dezember 2026; Preise in Deutschland können abweichen; andere Länder haben lokale Preise). Zuletzt aktualisiert am 24. Dezember 2026, über 1.000 Downloads. Eine Versionsnummer wird nicht veröffentlicht.
+- **Datenschutz und Inhalte:** Laut Datenschutzhinweis des Entwicklers wird bei lokalen Modellen nichts erhoben, die Data-Safety-Karte in Play nennt jedoch den Standort als möglicherweise geteilt. Beispielantworten auf der Modellseite des Entwicklers enthalten sexuell explizite Begleiter-Texte, und Pl
+- Die Angaben stammen aus dem Play-Eintrag und den Seiten des Entwicklers; PromptQuorum hat Laria nicht auf einem Telefon getestet. Alle Details: [Laria-Review](/de/power-local-llm/laria-review).
+- **Mobile LM Server (Play-Titel „Mobile LM Server: LM Studio AI“) führt Modelle auf dem Telefon aus und bietet einen OpenAI- und Ollama-kompatiblen API-Server.**
+- **Update und Reichweite:** Version 1.2.2, aktualisiert am 25. Dezember 2026, Android 8.0+, über 1.000 Downloads, Bewertung 3,5 aus 54 Bewertungen.
+- **Datenschutz und Lizenz:** Die Datenschutzerklärung sagt, Prompts und Antworten würden nie hochgeladen, nennt aber Start- und Modellereignisse, Absturzprotokolle und den ungefähren Standort für die Werbeauslieferung; die Data-Safety-Karte sagt „Keine Daten erhoben“, nennt den Standort aber als mögl
+- Die Angaben stammen aus dem Play-Eintrag und der Datenschutzerklärung des Entwicklers; PromptQuorum hat Mobile LM Server nicht auf einem Telefon getestet. Alle Details: [Mobile-LM-Server-Review](/de/power-local-llm/chaterminal-review).
+- **Preis und Update:** Kostenlos installierbar, laut Beschreibung ohne Werbung. Version 1.0, aktualisiert am 11. September 2026 (106 Tage vor dem 26. Dezember 2026, daher möglicherweise nicht mehr gepflegt), Android 7.0+ (64 Bit), über 1.000 Installationen.
+- Die Angaben stammen aus dem Play-Eintrag und den Seiten des Entwicklers; PromptQuorum hat On Device LLM nicht auf einem Telefon getestet. Alle Details: [On-Device-LLM-Review](/de/power-local-llm/on-device-llm-review).
+- **Installationsweg:** Google Play oder das APK bei den GitHub-Releases. Version 4.3.5 erschien am 21. Dezember 2026; der Play-Eintrag zeigt über 50.000 Downloads.
+- Die Angaben stammen aus dem Play-Eintrag sowie der Website, der Datenschutzerklärung und dem GitHub-Repository des Entwicklers; PromptQuorum hat Conduit nicht auf einem Telefon getestet. Alle Details: [Conduit-Rezension](/de/power-local-llm/conduit-review).
+- **Anforderungen und Preis:** Android 10 oder neuer laut Hersteller. Skales ist für private Nutzung, Bildung und Unternehmen mit bis zu zwei Personen kostenlos; der Google-Play-Eintrag (gelesen am 26. Dezember 2026) zeigt die mobile App als kostenlos installierbar, mit über 1.000 Downloads.
+- **Installationsweg:** Google Play. Die mobile App wurde zuletzt am 24. November 2026 auf Google Play aktualisiert (mobile Version 2.9.70); die Desktop-Version 12.9.70 erschien am 24. November 2026.
+- Die Angaben stammen aus der Website, der Datenschutzerklärung, der Lizenz und dem GitHub-Repository des Entwicklers; PromptQuorum hat Skales nicht auf einem Telefon getestet. Alle Details: [Skales-Rezension](/de/power-local-llm/skales-review).
+- **Installationsweg:** Signierte APK von [prefy.com/download/android](https://prefy.com/download/android) oder die Web-App unter [cloud.prefy.com](https://cloud.prefy.com); die Download-Seite verlinkt keinen Google-Play-Eintrag. Der neueste Changelog-Eintrag stammt vom 13. Dezember 2026.
+- Die Angaben stammen von Website, Datenschutzerklärung und Changelog des Herstellers; PromptQuorum hat Prefy nicht auf einem Telefon getestet. Ausführliche Hinweise: [Prefy im Test](/de/power-local-llm/prefy-review).
+- **Installation:** Google Play; der Eintrag zeigt eine Aktualisierung am 23. Dezember 2026.
+- Die Angaben stammen aus dem Play-Eintrag, der Website und der Datenschutzerklärung des Anbieters; PromptQuorum hat Zero1LLM nicht auf einem Telefon getestet. Alle Details: [Zero1LLM-Rezension](/de/power-local-llm/zero1llm-review).
+- **Anforderungen und Preis:** Android 7.0 oder neuer laut README. Kostenlos; das APK stammt von den GitHub-Releases, und PromptQuorum fand am 26. Dezember 2026 keinen Google-Play-Eintrag.
+- **Sicherheit:** Laut [Sicherheitsmodell](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md) ist `python_exec` keine Sandbox, Prompt Injection ist nicht gelöst und API-Schlüssel liegen im Klartext.
+- **Lizenz und Anbieter:** Wir fanden kein öffentliches Quellcode-Repository. Jedes Modell hat seine eigene Lizenz. Weder die Datenschutzerklärung noch die [Nutzungsbedingungen](https://llm.chinesepowered.com/terms.html) nennen ein Unternehmen; Google Play führt Chinese Powered Labs als Entwickler.
+- Android-Fragmentierung bedeutet, dass eine lokale LLM-App auf einem Telefon problemlos laufen und auf einem anderen mitten in der Inferenz gestoppt werden kann, weil die Hintergrund-Kill-Richtlinie des jeweiligen Herstellers Prozesse beendet, um Akku zu sparen. Jeder Android-OEM passt diese Richtlin
+- **RAM-Zuteilung:** Android gibt Drittanbieter-Apps keine garantierte Speicherzuteilung. Wenn das System RAM benötigt, beendet es Hintergrundprozesse — einschließlich Inferenzprozesse. Auf Telefonen mit 12 GB RAM gibt es mehr Spielraum. Auf 8 GB RAM-Telefonen kann das Starten einer anderen beliebigen
+- **OnePlus OxygenOS Hintergrund-Kill:** Wird ebenfalls vielfach als aggressiv beschrieben ([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). Gehen Sie zu Einstellungen → Batterie → Batterieoptimierung, finden Sie die LLM-App und setzen Sie sie auf "Nicht optimieren". Sperren Sie zusätzlich die
+- **Pixel (AOSP-nächster):** Das Hintergrundverhalten ist meist leichter vorhersagbar als bei den anderen hier genannten Herstellern. Batterie-Optimierer-Ausschluss wird immer noch für sehr lange Sessions empfohlen.
+- Verlassen Sie sich nicht auf das Standard-Android-Hintergrund-Verhalten für eine beliebige lokale LLM-App. Auf Samsung- und OnePlus-Geräten kann die Standard-Richtlinie lange Inferenz-Sessions unterbrechen, sofern Sie nicht explizit die App in den Batterieoptimierungs-Einstellungen whitelist. Dies i
+- **Androids Sideloading und Termux-Ökosystem geben Android-Nutzern Zugang zu lokalen KI-Tools, die auf iOS nicht existieren.** Dies ist ein praktischer Unterschied zwischen Android und iPhone für lokale KI-Nutzung in 2026.
+- **ADB Sideloading:** Fortgeschrittene Nutzer können APKs direkt via Android Debug Bridge sideload (`adb install [app.apk]`). Dies ermöglicht das Installieren von Apps, deren Play Store-Listing regional eingeschränkt ist oder entfernt wurde. Installieren Sie APKs nur von der offiziellen Release-Seite
+- **Custom ROM Vorteil:** LineageOS, GrapheneOS und CalyxOS-Nutzer können Google Play komplett deaktivieren und F-Droid + ADB als ihre einzigen App-Installationspfade verwenden. Kein iOS-Äquivalent existiert.
+- Das Termux + Ollama Setup funktioniert auch als lokaler API-Server für andere Apps auf demselben Telefon. Zum Beispiel können Apps wie ein Obsidian-Community-KI-Plugin mit Ollama-Unterstützung oder benutzerdefinierte Shortcuts-artige Automatisierung `localhost:11434/api/generate` abfragen, um KI-Auf
+- **Installation von Termux aus Google Play.** Termux bezeichnet seinen Google-Play-Build als experimentell, mit fehlenden Funktionen und Fehlern gegenüber dem F-Droid-Build, und empfiehlt den meisten Nutzern F-Droid oder GitHub. Installieren Sie Termux von F-Droid oder GitHub, bevor Sie `pkg install 
+- **Überspringen der Batterieoptimierungs-Whitelist auf Samsung.** Galaxy-Telefone beenden Hintergrundprozesse Berichten zufolge aggressiv ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Eine lange Generierung kann durch die Hintergrund-Kill-Richtlinie unterbrochen werden, sofern Termux oder
+- **Herunterladen von Modellen, die zu groß für das Gerät sind.** Ein 7B Q4_K_M Modell (~4,7 GB) benötigt ~6 GB verfügbaren RAM. Auf einem 12 GB Telefon mit System-Overhead ist dies eng. Auf einem 8 GB Telefon, wird es OOM-kill die App mitten in der Generierung. Verwenden Sie Phi-4 Mini (3,8B, ~2,5 GB
+- Ja, der Pixel 9 Pro hat 16 GB RAM — genug Spielraum, um ein 7B-Q4_K_M-Modell (~4,7 GB Modellgewicht) zu halten, ohne dass das System-RAM ausgeht. Verwenden Sie PocketPal AI oder Maid mit einem 7B-GGUF für diesen Anwendungsfall. Rechnen Sie mit langsameren Antworten als bei kleineren Modellen; für sc
+- Das hängt von der App ab. Die Android-Dokumentation von MLC beschreibt für MLC Chat die Ausführung auf der GPU, und die README von PocketPal AI nennt Qualcomm-Hexagon-NPU-Pfade. Die übrigen Einträge in diesem Leitfaden beschreiben keine NPU-Nutzung; prüfen Sie daher die Dokumentation der jeweiligen 
+- Ja, auf 8 GB RAM Varianten. Das Galaxy S22 läuft Snapdragon 8 Gen 1 (oder Exynos 2200 in einigen Regionen). PocketPal AI und Maid mit Qwen3 1,7B oder SmolLM2 1,7B sind der sinnvolle Einstieg. Phi-4 Mini (3,8B) ist machbar aber eng auf 8 GB RAM — schließen Sie alle anderen Apps zunächst. Das Demo-APK
+- Muss ich mein Telefon rooten, um lokale KI zu nutzen?
+- Wie gehen diese Apps mit Android-Hintergrundlimits um?
+- Hintergrundlimits sind das größte Zuverlässigkeitsproblem für Android lokale LLM-Apps. Ollama via Termux ist anfällig für Samsung und OnePlus Hintergrund-Kill-Richtlinien, sofern Termux nicht explizit in den Batterieoptimierungs-Einstellungen whitelist ist. Auf Pixel ist das Hintergrundverhalten mei
+- Ja, von beliebigen Apps — kopieren Sie die KI-Antwort und fügen Sie sie überall ein.
+- Nach unserer redaktionellen Einschätzung ist PocketPal AI der einfachste Einstieg: Laut README lassen sich GGUF-Modelle in der App bei Hugging Face suchen und herunterladen oder aus dem lokalen Speicher hinzufügen. Maid eignet sich für Nutzer, die GGUF-Dateien manuell über das Dateisystem verwalten 
+- Nur wenn Ihr Gerät genug RAM für beide Modelle plus Android OS Overhead hat. Auf einem 16 GB Pixel 9 Pro: zwei Phi-4 Mini Modelle (2,5 GB jeweils) lassen etwa 10 GB für Android und andere Apps: Das passt, auch wenn Android Hintergrund-Apps noch beenden kann. In der Praxis schließen Sie eine App, bev
+- Teilweise. PocketPal AI, MLC Chat und Layla gibt es auch für iOS, Maid dagegen nur für Android, und ein lokaler API-Server über Termux (Ollama via Termux) ist unter iOS wegen des App-Sandboxings von Apple nicht möglich. Falls Sie ein iPhone nutzen, siehe den Leitfaden [Beste lokale LLM-Apps für iPho
+- Gibt es eine Private-LLM-App für Android?
+- Auf der Seite des Herstellers wird keine Android-Version genannt: [Private LLM](https://privatellm.app) wird für iPhone, iPad und Mac angeboten (Seite gelesen am 26. Dezember 2026), und unser [Private-LLM-Testbericht](/de/power-local-llm/private-llm-review) nennt dieselben Plattformen. Nutzen Sie au
+- Welche dieser Android-Apps sind Open Source, und wo liegt der Code?
+- Diese Projekte veröffentlichen ihren Quellcode auf GitHub; die Lizenz ist jeweils die im Repository angezeigte (Stand 26. Dezember 2026): [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.c
+- **Empfohlene Apps für DACH-Unternehmenseinsatz:** Maid (F-Droid, kein Google-Konto nötig, GGUF-Import) für Datenschutz-Puristen. PocketPal AI (Play Store, Hugging Face-Integration) für eine komfortable GGUF-Auswahl. Ollama via Termux für IT-Teams, die lokale API-Integration in bestehende Prozesse be
+- **Modelle für deutsche Texte:** Welche Sprachen ein Modell unterstützt, steht auf seiner Modellkarte (zum Beispiel bei Qwen3 auf Hugging Face); PromptQuorum hat die Deutschkenntnisse der Modelle nicht gemessen. Testen Sie ein Modell vor dem Einsatz mit eigenen Texten.
+- **Samsung-Geräte:** Bei Samsung-Geräten sollte die Batterieoptimierung in der Gerätewartung für lokale KI-Apps angepasst werden (siehe den Abschnitt zu Android-Hintergrundlimits oben).
+- **Play Store vs. F-Droid:** Maid und Termux lassen sich über F-Droid ohne Google-Konto installieren. Die Installation von Termux beschreibt das offizielle Termux-Wiki ([wiki.termux.com](https://wiki.termux.com/)).
+- [Beste Offline-Diktier-Apps für Android](/de/power-local-llm/best-offline-dictation-apps-for-android) — Sprache-zu-Text- und Spracheingabe-Apps, die auf dem Telefon offline funktionieren.
+- [Beste lokale KI-Assistenten für Android](/de/power-local-llm/best-local-ai-personal-assistants-for-android) — lokale KI-Apps für Aufgaben und Nachrichten auf dem Telefon.
+- [Beste lokale Chat-mit-Dokumenten-Apps für Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android) — Apps, mit denen Sie Fragen zu Ihren eigenen Dateien auf dem Telefon stellen.
+- [Android LLM-Apps: Schnelle Empfehlungen](/de/prompt-bites/best-local-llm-apps-android) — nur wissen, welche App installieren? Schneller Vergleich: MLC Chat, Pocketpal, Termux + Ollama.
+- Beste lokale LLM-Apps für Android: 6 private Apps im Vergleich
+- Meilleures applications LLM locales pour Android : 6 applications privées comparées
+- IA locale sur Android : 6 applis LLM privées comparées
+- **PromptQuorum n’a pas exécuté ces applications pour cette page ; les choix suivent la fiche du store, le README ou la documentation de chaque application. ⚠️ D’après la documentation Android de MLC, MLC Chat exécute les modèles sur le GPU du téléphone, mais son APK Android n’a reçu aucune mise à jo
+- IA locale privée sur Android : 6 applications dont PocketPal AI, Maid, Layla, MLC Chat et Ollama via Termux, comparées d’après leur documentation.
+- IA locale sur Android : PocketPal AI pour la plupart, Maid pour GGUF, Ollama via Termux pour les experts, MLC Chat sur le GPU (pas de mise à jour depuis 2024).
+- **PocketPal AI est notre choix pour la plupart des utilisateurs Android : modèles GGUF, interface soignée, téléchargements Hugging Face. ⚠️ MLC Chat, l’option basée sur le GPU, n’a reçu aucune mise à jour depuis le 26 septembre 2024 et n’est peut-être plus maintenue : vérifiez.**
+- PocketPal AI est notre choix pour la plupart des utilisateurs : large prise en charge GGUF, interface soignée et téléchargements Hugging Face. D’après la documentation Android de MLC, MLC Chat exécute les modèles sur le GPU du téléphone, mais son APK Android n’a reçu aucune mise à jour depuis le 26 
+- MLC Chat — s’exécute sur le GPU du téléphone, selon la documentation Android de MLC. APK uniquement, aucune mise à jour de l’application depuis le 26 septembre 2024 (peut-être plus maintenue).
+- PocketPal AI — notre choix pour la plupart des utilisateurs : support GGUF, interface soignée, intégration Hugging Face.
+- Ollama via Termux — pour utilisateurs avancés : écosystème Ollama complet, utilisation d\'outils, API compatible OpenAI sur l\'appareil.
+- Maid — le choix open-source : distribution F-Droid, pas de dépendance Google Play, importation GGUF directe via gestionnaire de fichiers.
+- Layla — pour débutants : téléchargements de modèles curés, configuration simple, pas de terminal requis.
+- Le diaporama couvre : 6 applications Android LLM locales comparées, familles de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guide de choix par usage, contournements du blocage en arrière-plan Android et 6 erreurs courantes à éviter. Téléchargez le PDF comme fiche de référe
+- **D’après la documentation Android de MLC, MLC Chat exécute les modèles sur le GPU du téléphone.** L’application elle-même n’a reçu aucune mise à jour depuis le 26 septembre 2024 et n’est peut-être plus maintenue : vérifiez avant de vous y fier.
+- **Selon notre évaluation éditoriale, PocketPal AI est le choix pour la plupart des utilisateurs Android.** Il supporte l\'écosystème GGUF complet, s\'intègre avec Hugging Face pour les téléchargements de modèles et possède une interface utilisateur native soignée.
+- **Maid est le choix F-Droid / dé-googlifié.** Pas de dépendance Play Store, pas de compte Google requis et importation GGUF directe depuis le gestionnaire de fichiers. Adapté aux utilisateurs Android qui évitent les services Google.
+- **MemoryAI est le choix pour les documents, une mémoire modifiable ou un enfant qui utilise le téléphone.** Elle est gratuite et hors ligne, apporte un Kid Mode protégé par PIN et l\'import GGUF, et Google Play affiche la version 1.0.94.
+- **Laria est le choix payant pour réunir modèles locaux et points d\'accès cloud dans une seule appli.** Elle coûte 3,99 $ sur le store américain (26 décembre 2026) et la page du développeur montre des exemples de contenu explicite.
+- **Mobile LM Server est le choix pour une API de type OpenAI ou Ollama sur le téléphone.** L\'installation est gratuite, avec publicités et achats intégrés, et sa politique de confidentialité et sa fiche Sécurité des données divergent sur la position.
+- **Les limites d\'arrière-plan d\'Android sont le plus grand problème d\'utilisabilité.** Android tue, selon de nombreux retours, agressivement les processus d\'arrière-plan sur la plupart des ROM OEM (particulièrement Samsung, OnePlus et Xiaomi). Les applications effectuant une inférence active doiv
+- **Modèle conseillé pour Android 12 GB :** Phi-4 Mini (3.8B, ~2.5 GB à Q4_K_M).
+- **Modèle conseillé pour Android 8 GB :** Qwen3 1.7B ou SmolLM2 1.7B; Gemma 3 1B pour les appareils très contraints.
+- **Play Store vs. F-Droid :** Layla, PocketPal AI et Private AI sont sur Google Play. MLC Chat se télécharge en APK depuis la documentation Android de MLC. Maid est disponible sur Google Play, GitHub et F-Droid. Ollama via Termux fonctionne mieux avec Termux depuis F-Droid ou GitHub.
+- **Besoin juste d\'une réponse rapide sur l\'app à installer ?** Voir la [sélection rapide d\'apps LLM Android](/fr/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal et Termux + Ollama en bref.
+- **Cette comparaison suit la fiche du store, le README ou la documentation de chaque application ; PromptQuorum n’a pas exécuté les applications ni mesuré leur vitesse.** La documentation Android de MLC décrit l’exécution sur le GPU pour MLC Chat ; le README de PocketPal AI mentionne des chemins CPU,
+- D’après la documentation Android de MLC, MLC Chat s’exécute sur le GPU du téléphone, mais son APK Android n’a reçu aucune mise à jour depuis le 26 septembre 2024.
+- Chat sur le GPU (APK installé manuellement)
+- Google Play, GitHub, F-Droid
+- La plupart des utilisateurs — interface soignée + écosystème GGUF complet
+- Choisissez MLC Chat si vous voulez une exécution sur le GPU du téléphone en acceptant un APK installé manuellement, sans mise à jour depuis septembre 2024. Choisissez PocketPal AI si vous voulez une application polyvalente avec un large support des modèles GGUF et une interface soignée. Choisissez O
+- **Téléphone Snapdragon :** d’après la documentation Android de MLC, l’APK de démonstration est compilé pour le Samsung S23 (Snapdragon 8 Gen 2). Commencez avec MLC Chat seulement si vous acceptez un APK installé manuellement, sans mise à jour depuis septembre 2024 ; sinon, commencez avec PocketPal A
+- **N\'importe quel Android, personnalisation en premier :** Ollama via Termux + un frontend de chat connecté au serveur Ollama local est une configuration capable. Requiert ~30 minutes de travail terminal mais offre une API compatible OpenAI, utilisation d\'outils et accès à la bibliothèque de modèle
+- **Téléphone dé-googlifié / confidentialité :** Maid depuis F-Droid. Pas de dépendance Play Services.
+- **Téléphone 8 GB RAM :** PocketPal AI ou Maid avec Qwen3 1.7B ou SmolLM2 1.7B.
+- Si vous avez un téléphone Snapdragon et souhaitez principalement un chat hors ligne, exécutez à la fois MLC Chat et PocketPal AI (pour les travaux plus longs avec des modèles non disponibles dans la bibliothèque MLC). Ce sont deux applications distinctes : vous pouvez installer les deux.
+- **Le chipset de votre téléphone détermine les chemins GPU et NPU qu’une application peut utiliser.** Snapdragon, MediaTek Dimensity et Google Tensor reposent sur des logiciels GPU et moteurs d’IA différents ; consultez le README ou la fiche du store d’une application pour connaître les puces citées.
+- D’après la documentation Android de MLC, l’APK de démonstration est compilé pour le Samsung S23 (Snapdragon 8 Gen 2) et exige un vrai téléphone avec un GPU mobile.
+- Oppo Find X8 Pro, Vivo X200 Pro
+- Galaxy S24 Ultra, OnePlus 12
+- **⚠️ Avertissement : l’application MLC Chat n’a reçu aucune mise à jour depuis le 26 septembre 2024 (il y a plus de deux ans) et n’est peut-être plus maintenue ; vérifiez avant de vous y fier. La documentation de MLC ne la propose pas sur Google Play, seulement en APK.** **MLC Chat (Machine Learning
+- **Bibliothèque de modèles :** Curée — MLC Chat est livré avec un ensemble de modèles pré-compilés optimisés pour mobile. L\'importation de modèles personnalisés est disponible mais requiert la toolchain de compilation MLC — pas un processus simple d\'un clic.
+- **Chemin d\'installation :** APK depuis la documentation Android de MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), pas Google Play. L’APK de démonstration date de septembre 2024 et la documentation indique qu’il est compilé pour le Samsung S23 avec Snapdrag
+- Les modèles de MLC Chat sont convertis au format propre à MLC et intégrés à l\'application. Pour un modèle hors de sa bibliothèque (par exemple un Mistral Small affiné ou un modèle spécifique à un domaine), la documentation Android de MLC décrit la conversion du modèle et la création de sa propre ap
+- **Maid est l\'application IA locale entièrement open-source pour Android — construite avec React Native, utilisant llama.cpp comme backend d\'inférence et installable sans Google Play depuis GitHub ou F-Droid.** Elle supporte l’importation GGUF directe depuis le gestionnaire de fichiers.
+- **Bibliothèque de modèles :** Selon le README, n\'importe quel fichier de modèle GGUF peut être chargé depuis le stockage local.
+- **Qualité de l\'interface :** L\'éditeur de prompt système, les contrôles de température et la gestion basique de l\'historique de chat sont présents.
+- **Fiabilité hors ligne :** Les limites d\'arrière-plan des ROM OEM (Samsung, OnePlus) s\'appliquent toujours.
+- **Stockage :** Charge les fichiers GGUF depuis le stockage local, selon le README.
+- **Chemin d\'installation :** Google Play (fiche mise à jour le 2 septembre 2026), versions GitHub (version 3.0.0 du 10 mars 2026) et F-Droid, dont la fiche affiche encore l\'ancienne version 2.0.4 d\'avril 2025. Code source à [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile
+- Si vous êtes sur GrapheneOS ou un build Android dé-googlifié, Maid n\'a pas de dépendance Google Play Services. Téléchargez l\'APK actuel depuis la page des versions GitHub et installez-le avec ADB, ou utilisez le client F-Droid (dont la fiche affiche encore l\'ancienne version 2.0.4).
+- **Layla est une application Android de LLM locaux adaptée aux débutants : lors de la configuration, vous choisissez un usage (Basic, Assistant, Friend, Roleplay, Image generation, Cloud ou Expert) et Layla s\'y adapte, selon sa page de téléchargement.**
+- **Bibliothèque de modèles :** Layla propose des modèles lors de la configuration ; son site décrit le chargement de votre propre fichier GGUF et l\'exécution de modèles GGUF, LiteRT-LM et ExecuTorch avec un contrôle des quantifications et des samplers.
+- **Stockage :** Layla gère le stockage de modèles en interne.
+- **Chemin d\'installation :** Google Play Store, en achat unique (sans abonnement) ; la [page de téléchargement](https://www.layla-network.ai/download) du développeur propose aussi un APK direct gratuit aux fonctions limitées.
+- Installez Termux depuis F-Droid ou GitHub plutôt que depuis Google Play : Termux qualifie son build Google Play d\'expérimental, avec des fonctionnalités manquantes et des bugs par rapport au build F-Droid.
+- **Bibliothèque de modèles :** La bibliothèque de modèles Ollama complète est disponible via `ollama pull [nom-de-modèle]`.
+- **Utilisation du GPU :** Le paquet Termux `ollama` est compilé avec un backend Vulkan ([script de compilation](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)) ; l’utilisation du GPU de votre téléphone dépend de la puce et du pilote, et PromptQuorum ne l’a pas testée.
+- **Utilisation d\'outils et appel de fonction :** Supporté via l\'API d\'Ollama, selon la documentation d\'Ollama. Connectez n\'importe quel frontend capable d\'utilisation d\'outils à localhost:11434.
+- Ollama via Termux sur un téléphone sera probablement plus lent qu’Ollama sur un ordinateur avec GPU dédié, car un téléphone dispose de bien moins de mémoire et de puissance de calcul. Utilisez-le pour la commodité (API de poche hors ligne, requêtes rapides loin du bureau), pas pour la performance. P
+- **Bibliothèque de modèles :** Sélection de modèles curée.
+- Si vous traitez des textes professionnels sensibles — brouillons juridiques, notes médicales, contenu commercial confidentiel — lisez d\'abord la fiche Sécurité des données et la liste des autorisations de Private AI et respectez les règles de votre organisation. Pour la productivité générale, Pocke
+- **Selon notre évaluation éditoriale, PocketPal AI est le choix pour la plupart des utilisateurs Android en 2026.** Elle combine l\'écosystème de modèles GGUF complet (n\'importe quel modèle depuis Hugging Face), l’accélération GPU et une interface utilisateur native mobile soignée.
+- **Utilisation du GPU et du NPU :** Le README mentionne des chemins CPU, GPU (OpenCL sur Qualcomm Adreno pour Android) et NPU (Qualcomm Hexagon) avec repli ; le chemin utilisé dépend du téléphone et du modèle.
+- **Qualité de l\'interface :** Navigation par gestes, gestion de conversation, éditeur de prompt système, benchmarking de modèles et un panneau d\'paramètres par modèle. Construit avec React Native + llama.rn.
+- **Stockage :** Les modèles sont téléchargés dans l\'application ou ajoutés depuis le stockage local, selon le README.
+- **Confidentialité et licence :** selon le développeur, les conversations, documents et souvenirs restent sur l\'appareil après le téléchargement du modèle. L\'application envoie des événements d\'usage et des rapports de plantage (sans contenu des conversations, selon le développeur).
+- **Installation :** Google Play Store (plus de 5 000 téléchargements). Première version publiée le 30 mars 2026 : c\'est donc une application jeune. Google Play affiche la version 1.0.94 (mise à jour le 24 décembre 2026).
+- Les informations ci-dessus proviennent des fiches des stores, de la politique de confidentialité et du développeur, qui a relu notre texte ; PromptQuorum n’a pas testé MemoryAI sur un téléphone. Notes complètes : [test de MemoryAI](/fr/power-local-llm/memoryai-review).
+- **Fonctions :** chat avec saisie d\'images et voix. Les scores de modèles de la page du développeur viennent de ses propres benchmarks, pas des nôtres.
+- **Prix et mise à jour :** installation payante (3,99 $ sur le Play Store américain le 26 décembre 2026 ; les prix en France peuvent varier ; les autres pays ont un prix local). Dernière mise à jour le 24 décembre 2026, plus de 1 000 téléchargements. Aucun numéro de version n\'est publié.
+- **Confidentialité et contenu :** la notice de confidentialité du développeur indique que rien n\'est collecté avec un modèle local, mais la fiche Sécurité des données de Play mentionne aussi la position comme pouvant être partagée. Des exemples de réponses sur la page des modèles du développeur cont
+- Les informations ci-dessus proviennent de la fiche Play et des pages du développeur ; PromptQuorum n’a pas testé Laria sur un téléphone. Notes complètes : [test de Laria](/fr/power-local-llm/laria-review).
+- **Mobile LM Server (titre Play « Mobile LM Server: LM Studio AI ») exécute des modèles sur le téléphone et propose un serveur API compatible OpenAI et Ollama.**
+- **Mise à jour et audience :** version 1.2.2, mise à jour le 25 décembre 2026, Android 8.0+, plus de 1 000 téléchargements, note de 3,5 sur 54 avis.
+- **Confidentialité et licence :** la politique de confidentialité dit que les prompts et réponses ne sont jamais envoyés, mais cite des événements de lancement et de modèle, des journaux de plantage et la position approximative pour la publicité ; la fiche Sécurité des données dit « Aucune donnée col
+- Les informations ci-dessus proviennent de la fiche Play et de la politique de confidentialité du développeur ; PromptQuorum n’a pas testé Mobile LM Server sur un téléphone. Notes complètes : [test de Mobile LM Server](/fr/power-local-llm/chaterminal-review).
+- **Prix et mise à jour :** installation gratuite, sans publicité selon la description. Version 1.0, mise à jour le 11 septembre 2026 (106 jours avant le 26 décembre 2026, donc peut-être plus maintenue), Android 7.0+ (64 bits), plus de 1 000 installations.
+- Les informations ci-dessus proviennent de la fiche Play et des pages du développeur ; PromptQuorum n’a pas testé On Device LLM sur un téléphone. Notes complètes : [test d\'On Device LLM](/fr/power-local-llm/on-device-llm-review).
+- **Voie d’installation :** Google Play ou l’APK des publications GitHub. La version 4.3.5 est sortie le 21 décembre 2026 ; la fiche Play affiche plus de 50 000 téléchargements.
+- Les informations ci-dessus proviennent de la fiche Play, du site web, de la politique de confidentialité et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Conduit sur un téléphone. Notes complètes : [test de Conduit](/fr/power-local-llm/conduit-review).
+- **Configuration et prix :** Android 10 ou ultérieur selon l’éditeur. Skales est gratuit pour un usage privé, l’éducation et les entreprises de deux personnes au plus ; la fiche Google Play (lue le 26 décembre 2026) présente l’application mobile comme gratuite à installer, avec plus de 1 000 téléchar
+- **Voie d’installation :** Google Play. L’application mobile a été mise à jour pour la dernière fois sur Google Play le 24 novembre 2026 (version mobile 2.9.70) ; la version de bureau 12.9.70 a été publiée le 24 novembre 2026.
+- Les informations ci-dessus proviennent du site web, de l’avis de confidentialité, de la licence et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Skales sur un téléphone. Notes complètes : [test de Skales](/fr/power-local-llm/skales-review).
+- **Installation :** APK signé depuis [prefy.com/download/android](https://prefy.com/download/android) ou appli web sur [cloud.prefy.com](https://cloud.prefy.com) ; la page de téléchargement ne renvoie à aucune fiche Google Play. La dernière entrée du journal des modifications date du 13 décembre 2026
+- Les informations ci-dessus proviennent du site, de la politique de confidentialité et du journal des modifications de l’éditeur ; PromptQuorum n’a pas testé Prefy sur un téléphone. Notes complètes : [avis Prefy](/fr/power-local-llm/prefy-review).
+- **Installation :** Google Play ; la fiche indique une mise à jour le 23 décembre 2026.
+- Ces informations viennent de la fiche Play, du site et de la politique de confidentialité de l’éditeur ; PromptQuorum n’a pas testé Zero1LLM sur un téléphone. Notes complètes : [test de Zero1LLM](/fr/power-local-llm/zero1llm-review).
+- **Configuration et prix :** Android 7.0 ou ultérieur selon le README. Gratuit ; l’APK vient des publications GitHub, et PromptQuorum n’a trouvé aucune fiche Google Play le 26 décembre 2026.
+- **Sécurité :** Le [modèle de sécurité](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md) précise que `python_exec` n’est pas un bac à sable, que l’injection de prompt n’est pas résolue et que les clés API sont stockées en clair.
+- **Licence et éditeur :** nous n’avons trouvé aucun dépôt public de code source. Chaque modèle a sa propre licence. Ni la politique de confidentialité ni les [conditions d’utilisation](https://llm.chinesepowered.com/terms.html) ne nomment d’entreprise ; Google Play indique Chinese Powered Labs comme 
+- La fragmentation Android signifie qu’une application IA locale peut fonctionner sur un téléphone et être arrêtée en pleine inférence sur un autre, parce que la politique d’arrière-plan de chaque fabricant termine les processus pour économiser la batterie. Chaque OEM Android personnalise ces politiqu
+- **Allocation RAM :** Android ne donne pas aux applications tierces une allocation mémoire garantie. Si le système a besoin de RAM, il tue les processus d\'arrière-plan — incluant les processus d\'inférence. Sur les téléphones avec 12 GB de RAM, il y a plus de marge. Sur les téléphones 8 GB RAM, lanc
+- **OnePlus OxygenOS tueur d\'arrière-plan :** Également décrit comme agressif dans de nombreux retours ([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). Aller à Paramètres → Batterie → Optimisation de batterie, trouver l\'application IA et la définir à "Ne pas optimiser". Aussi verrouillez l\
+- **Pixel (AOSP-plus-proche) :** Le comportement d\'arrière-plan est en général plus facile à prévoir que chez les autres fabricants cités ici. L\'exclusion de l\'optimiseur de batterie est toujours recommandée pour les très longues sessions.
+- Ne vous fiez pas au comportement d\'arrière-plan Android par défaut pour n\'importe quelle application IA locale. Sur les appareils Samsung et OnePlus, la politique par défaut peut interrompre les longues sessions d\'inférence à moins que vous ne whitelist explicitement l\'application dans les param
+- **Le sideloading d\'Android et l\'écosystème Termux donnent aux utilisateurs Android un accès aux outils IA locaux qui n\'existent pas sur iOS.** C\'est une différence pratique entre Android et iPhone pour l\'utilisation d\'IA locale en 2026.
+- **Sideloading ADB :** Les utilisateurs avancés peuvent sideload les APK directement via Android Debug Bridge (`adb install [app.apk]`). Cela permet d\'installer les applications dont la liste Play Store est restreinte régionalement ou supprimée. N\'installez des APK que depuis la page de versions of
+- **Avantage ROM personnalisée :** Les utilisateurs LineageOS, GrapheneOS et CalyxOS peuvent désactiver complètement Google Play et utiliser F-Droid + ADB comme leurs seuls chemins d\'installation d\'application. Aucun équivalent iOS n\'existe.
+- **Installation de Termux depuis Google Play.** Termux qualifie son build Google Play d\'expérimental, avec des fonctionnalités manquantes et des bugs par rapport au build F-Droid, et recommande F-Droid ou GitHub à la plupart des utilisateurs. Installez Termux depuis F-Droid ou GitHub avant d\'exécut
+- **Ignorer la whitelist d\'optimisation de batterie sur Samsung.** Les téléphones Galaxy terminent, selon de nombreux retours, les processus d\'arrière-plan de façon agressive ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Une longue génération peut être interrompue par la politique de tue
+- **Télécharger des modèles trop volumineux pour l\'appareil.** Un modèle 7B Q4_K_M (~4.7 GB) requiert ~6 GB de RAM disponible. Sur un téléphone 12 GB avec surcharge système, c\'est serré. Sur un téléphone 8 GB, cela va OOM-kill l\'application au milieu de la génération. Utilisez Phi-4 Mini (3.8B, ~2.
+- Questions fréquemment posées
+- Oui, le Pixel 9 Pro a 16 GB RAM — assez de marge pour contenir un modèle 7B Q4_K_M (~4.7 GB de poids de modèle) avec encore de la RAM système disponible. Utilisez PocketPal AI ou Maid avec un GGUF 7B pour ce cas d’usage. Attendez-vous à des réponses plus lentes qu’avec des modèles plus petits ; pour
+- Cela dépend de l’application. La documentation Android de MLC décrit l’exécution sur le GPU pour MLC Chat, et le README de PocketPal AI mentionne des chemins NPU Qualcomm Hexagon. Les autres fiches de ce guide ne décrivent aucune utilisation du NPU ; consultez donc la documentation de chaque applica
+- Oui, sur les variantes 8 GB RAM. Le Galaxy S22 exécute Snapdragon 8 Gen 1 (ou Exynos 2200 dans certaines régions). PocketPal AI et Maid avec Qwen3 1.7B ou SmolLM2 1.7B sont le point de départ raisonnable. Phi-4 Mini (3.8B) est possible mais serré sur 8 GB RAM — fermez d\'abord les autres application
+- Les limites d\'arrière-plan sont le plus grand problème de fiabilité pour les applications IA locales Android. Ollama via Termux est susceptible aux politiques de tueur d\'arrière-plan de Samsung et OnePlus à moins que Termux ne soit explicitement whitelisté dans les paramètres d\'optimisation de ba
+- Oui, à partir de n\'importe quelle application — copiez la réponse IA et collez-la n\'importe où.
+- Selon notre évaluation éditoriale, PocketPal AI est le plus simple pour démarrer : son README décrit la recherche et le téléchargement de modèles GGUF depuis Hugging Face dans l\'application, ou l\'ajout d\'un modèle depuis le stockage local. Maid convient aux utilisateurs qui souhaitent gérer manue
+- Uniquement si votre appareil a assez de RAM pour les deux modèles plus le surcharge Android. Sur un Pixel 9 Pro 16 GB : deux modèles Phi-4 Mini (2.5 GB chacun) laissent environ 10 GB pour Android et les autres applications : cela tient, même si Android peut encore arrêter des applications en arrière
+- En partie. PocketPal AI, MLC Chat et Layla existent aussi sur iOS, mais Maid est réservé à Android, et un serveur d\'API local via Termux (Ollama via Termux) n\'est pas possible sous iOS à cause du sandboxing des applications d\'Apple. Si vous êtes sur iPhone, consultez le guide [Meilleures applicat
+- Existe-t-il une appli Private LLM pour Android ?
+- Le site de l’éditeur ne mentionne aucune version Android : [Private LLM](https://privatellm.app) est proposée pour iPhone, iPad et Mac (site lu le 26 décembre 2026), et notre [test de Private LLM](/fr/power-local-llm/private-llm-review) indique les mêmes plateformes. Sur un téléphone Android, utilis
+- Quelles applications Android de ce guide sont open source, et où se trouve le code ?
+- Ces projets publient leur code source sur GitHub ; la licence est celle affichée dans chaque dépôt au 26 décembre 2026 : [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/mlc-llm
+- [Meilleures applications de dictée hors ligne pour Android](/fr/power-local-llm/best-offline-dictation-apps-for-android) — applications de reconnaissance vocale et de saisie vocale qui fonctionnent hors ligne sur un téléphone.
+- [Meilleurs assistants personnels IA locaux pour Android](/fr/power-local-llm/best-local-ai-personal-assistants-for-android) — applications d’IA locale pour les tâches et les messages sur un téléphone.
+- [Meilleures applications locales de discussion avec vos documents pour Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android) — applications pour poser des questions sur vos propres fichiers depuis un téléphone.
+- Meilleures applications LLM locales pour Android : 6 applications privées comparées
+- AndroidのローカルLLMアプリおすすめ：プライベートな6アプリを比較
+- スマホでローカルLLM：Androidアプリ6本の比較
+- **PromptQuorumはこのページのためにこれらのアプリを実行していません。選び方は各アプリのストア掲載情報、README、ドキュメントに基づいています。 ⚠️ MLC の Android ドキュメントによると MLC Chat はスマホの GPU でモデルを実行しますが、Android 用 APK は2024年9月26日以降（2年以上）更新されておらず、メンテナンスされていない可能性があります。利用前に確認してください。当サイトの編集上の見解では、PocketPal AI はほとんどのユーザーにとってバランスの取れたアプリです：すべての GGUF モデルをサポートし、Hugging F
+- AndroidでローカルLLMを動かすアプリ6本を各アプリの資料から比較。PocketPal AI、Maid、Layla、Private AI、MLC Chat、Termux上のOllamaを解説。
+- AndroidのローカルAI：多くの人にはPocketPal AI、GGUFならMaid、上級者向けはTermux上のOllama、GPUで動くMLC Chat（2024年以降アプリ更新なし）。
+- **ほとんどの Android ユーザーには、当サイトでは PocketPal AI をおすすめします。任意の GGUF モデルを使え、UI が洗練され、Hugging Face からモデルをダウンロードできます。⚠️ GPU で動く選択肢の MLC Chat は、2024年9月26日以降（2年以上）更新がなく、メンテナンスされていない可能性があります。利用前に確認してください。**
+- PocketPal AI はほとんどのユーザーに当サイトがおすすめするアプリです：広い GGUF サポート、洗練された UI、Hugging Face からのダウンロード。MLC の Android ドキュメントによると MLC Chat はスマホの GPU でモデルを実行しますが、Android 用 APK は2024年9月26日以降更新されておらず、メンテナンスされていない可能性があります。Ollama via Termux はツール利用を含むすべての Ollama エコシステムと OpenAI 互換 API を提供します。PromptQuorumはこのページのためにこれらのアプリを実行し
+- MLC Chat — MLC の Android ドキュメントによるとスマホの GPU で動作。APK のみで、2024年9月26日以降アプリ更新なし（メンテナンスされていない可能性）。
+- PocketPal AI — 多くのユーザー向けの当サイトの選択：GGUF サポート、洗練された UI、Hugging Face 統合。
+- Ollama via Termux — パワーユーザー向け：完全な Ollama エコシステム、ツール利用、デバイス上の OpenAI 互換 API。
+- Maid — open-source の選択肢：F-Droid 配布、Google Play 依存なし、ファイルマネージャーからの GGUF 直接インポート。
+- Layla — 初心者向け：キュレーションされたモデルダウンロード、シンプルなオンボーディング、端末不要。
+- このスライドデッキは、6つのAndroidローカルLLMアプリの比較、チップセット比較（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400）、ユースケース別アプリ選択ガイド、Androidバックグラウンド制限の回避策、6つのよくある間違いをカバーしています。PDFをAndroidローカルAIリファレンスカードとしてダウンロードしてください。
+- **MLC の Android ドキュメントによると、MLC Chat はスマホの GPU でモデルを実行します。** アプリ自体は2024年9月26日以降更新がなく、メンテナンスされていない可能性があります。利用前に確認してください。
+- **当サイトの編集上の見解では、PocketPal AI はほとんどの Android ユーザー向けの選択肢です。** 完全な GGUF エコシステムをサポートし、Hugging Face 統合、洗練されたモバイルネイティブ UI を持ちます。
+- **Maid は F-Droid / 脱 Google 選択肢です。** Play Store 依存なし、Google アカウント不要、ファイルマネージャーから GGUF 直接インポート。Google サービスを避ける Android ユーザーに向いています。
+- **MemoryAIは、文書、編集できるメモリ、またはお子さまがスマホを使う場合の選択肢です。** 無料でオフライン動作し、PIN付きキッズモードとGGUF取り込みを備えます。Google Playには1.0.94が掲載されています。
+- **Lariaは、ローカルモデルとクラウドエンドポイントを1つのアプリで使いたい人向けの有料の選択肢です。** 米国ストアでは3.99ドル(2026年12月26日時点)です。開発者のページには露骨なサンプルが掲載されています。
+- **Mobile LM Serverは、スマホでOpenAIやOllama風のAPIを使いたい人向けの選択肢です。** インストールは無料ですが、広告とアプリ内課金があり、プライバシーポリシーとデータセーフティの記載は位置情報について食い違っています。
+- **Android バックグラウンド制限は最大の使いやすさの問題です。** Android はほとんどの OEM ROM（特に Samsung、OnePlus、Xiaomi）上でバックグラウンドプロセスを積極的に終了すると広く報告されています。アクティブな推論を行うアプリは最近のアプリトレイにロックするか、バッテリー最適化設定で構成する必要があります。
+- **12 GB Android 向けのおすすめモデル：** Phi-4 Mini（3.8B、Q4_K_M で ~2.5 GB）。
+- **8 GB Android 向けのおすすめモデル：** Qwen3 1.7B または SmolLM2 1.7B；非常に制約されたデバイス向け Gemma 3 1B。
+- **Play Store vs. F-Droid：** Layla、PocketPal AI、Private AI は Google Play。MLC Chat は MLC の Android ドキュメントから APK をダウンロードします。Maid は Google Play、GitHub、F-Droid にあります。Ollama via Termux は F-Droid または GitHub の Termux との組み合わせが最適です。
+- **インストールするアプリだけすぐ知りたい方へ。** [Android LLM アプリのクイックおすすめ](/ja/prompt-bites/best-local-llm-apps-android)で MLC Chat、Pocketpal、Termux + Ollama を簡潔に紹介しています。
+- **この比較は各アプリのストア掲載情報、README、ドキュメントに基づいています。PromptQuorumはアプリを実行しておらず、速度も測定していません。** MLC の Android ドキュメントでは MLC Chat は GPU で実行すると説明されています。PocketPal AI の README には CPU、GPU（Android では Qualcomm Adreno 上の OpenCL）、NPU（Qualcomm Hexagon）の各パスが記載されています。
+- MLC の Android ドキュメントによると MLC Chat はスマホの GPU で動作しますが、Android 用 APK は2024年9月26日以降更新されていません。
+- Google Play、GitHub、F-Droid
+- ほとんどのユーザー—洗練された UI + 完全 GGUF エコシステム
+- **正しいアプリはあなたのデバイスチップセットとシンプルさよりカスタマイズをどのくらい価値付けるかに依ります。** Android ユーザーは洗練されたネイティブ体験を望む人（PocketPal AI、Layla）と最大制御を望む人（Ollama via Termux、Maid）で鋭く分割します。iPhone と異なり、Android は両方を許可します。
+- スマホの GPU での実行を望み、2024年9月以降更新のないAPKを手動で入れることを受け入れるなら MLC Chat を選ぶ。幅広い GGUF モデルのサポートと洗練された UI を備えたバランス型のアプリを望むなら PocketPal AI を選ぶ。フォン上で完全なローカル AI API を望み、端末に慣れているなら Ollama via Termux を選ぶ。Google 依存性なし完全に open-source、F-Droid 配布オプションを望むなら Maid を選ぶ。ローカル AI に新しく、キュレーション済みモデルダウンロードを望むなら Layla を選ぶ。データプライバシーと
+- **Snapdragon フォン：** MLC の Android ドキュメントによると、デモ APK は Samsung S23（Snapdragon 8 Gen 2）向けにビルドされています。2024年9月以降更新のないAPKを手動で入れることを受け入れる場合にのみ MLC Chat から始め、そうでなければ PocketPal AI から始めてください。MLC Chat ライブラリにないモデルが必要なら、2 番目のアプリとして PocketPal AI を追加してください。完全な GGUF エコシステムをカバーします。
+- **任意の Android、カスタマイズ優先：** Ollama via Termux + ローカルの Ollama サーバーに接続するチャットフロントエンドは高機能なセットアップです。~30 分の端末作業を要求しますが、OpenAI 互換 API、ツール利用、完全 Ollama モデルライブラリアクセス提供。
+- **脱 Google / プライバシーフォン：** F-Droid から Maid。Play Services 依存なし。
+- **8 GB RAM フォン：** PocketPal AI または Maid で Qwen3 1.7B または SmolLM2 1.7B。
+- Snapdragon フォンを持ち、主に短時間セッションのためにオフラインチャットを望むなら、MLC Chat と PocketPal AI（MLC ライブラリで利用できないモデル付きより長期作業）の両方を実行。別々のアプリなので、両方をインストールできます。
+- **スマホのチップセットによって、アプリが使える GPU と NPU のパスが決まります。** Snapdragon、MediaTek Dimensity、Google Tensor は GPU と AI エンジン用のソフトウェアが異なるため、アプリの README やストア掲載情報で名前が挙がっているチップを確認してください。PromptQuorumはこのページのためにチップセットを測定していません。
+- MLC の Android ドキュメントによると、デモ APK は Samsung S23（Snapdragon 8 Gen 2）向けにビルドされており、モバイル GPU を搭載した実際のスマホが必要です。
+- Oppo Find X8 Pro、Vivo X200 Pro
+- Galaxy S24 Ultra、OnePlus 12
+- **⚠️ 警告：MLC Chatアプリは2024年9月26日以降（2年以上前）更新がなく、メンテナンスされていない可能性があります。利用前にご確認ください。MLCのドキュメントはGoogle Playではなく、APKのみを提供しています。** **MLC Chat（Machine Learning Compilation Chat）は、MLC LLM プロジェクトの Android アプリです。** MLC AI チームにより開発、MLC LLM フレームワークを使用してモデルをコンパイル—スマートフォンの GPU で実行します。Android ドキュメントに NPU 利用の記載はありません。
+- **モデルライブラリ：** キュレーション済み—MLC Chat はモバイル向けに最適化された事前編集モデルセットでシップされます。カスタムモデルインポートは可能ですが MLC コンパイルツールチェーンが必要—単純なワンクリックプロセスではありません。
+- **インストールパス：** Google Play ではなく、MLC の Android ドキュメント（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)）からの APK。デモ APK は 2024年9月のもので、ドキュメントによると Snapdragon 8 Gen 2 搭載の Samsung S23 向けにビルドされています。ソースコード [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)。 MLC の[
+- MLC Chat のモデルは MLC 独自形式に変換されてアプリに組み込まれます。ライブラリにないモデル（例：ファインチューニングした Mistral Small やドメイン特化モデル）については、MLC の Android ドキュメントがモデルの変換と独自アプリのビルド方法を説明しています。PocketPal AI と Maid は GGUF ファイルを直接読み込めます。
+- **Maid は完全に open-source の Android ローカル LLM アプリです—React Native で構築され、llama.cpp を推論バックエンドとして使用し、GitHub または F-Droid から Google Play なしでインストールできます。** ファイルマネージャーから GGUF を直接インポートできます。
+- **モデルライブラリ：** README によると、任意の GGUF モデルファイルをローカルストレージから読み込めます。
+- **UI 品質：** システムプロンプトエディター、温度コントロール、基本的なチャット履歴管理は存在。
+- **オフライン信頼性：** OEM ROM（Samsung、OnePlus）からのバックグラウンド制限はまだ適用。
+- **ストレージ：** README によると、GGUF ファイルをローカルストレージから読み込みます。
+- **インストールパス：** Google Play（掲載情報の更新日は2026年9月2日）、GitHub リリース（バージョン 3.0.0、2026年3月10日）、F-Droid（掲載されているのは2025年4月の古いバージョン 2.0.4 のままです）。ソースコード [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid)。最後のコミットは2026年10月29日です。
+- GrapheneOS または脱 Google Android ビルド上にいるなら、Maid は Google Play Services に依存しません。GitHub リリースページから現行の APK をダウンロードして ADB でサイドロードするか、F-Droid クライアントを使います（掲載されているのは古いバージョン 2.0.4 のままです）。
+- **Layla は初心者向けの Android ローカル LLM アプリです。セットアップ時に用途（Basic、Assistant、Friend、Roleplay、Image generation、Cloud、Expert）を選ぶと、ダウンロードページによれば Layla がそれに合わせて自動設定します。**
+- **モデルライブラリ：** Layla はセットアップ時にモデルを提案します。公式サイトには、自分の GGUF ファイルの読み込みと、GGUF、LiteRT-LM、ExecuTorch のモデルを量子化とサンプラーを制御して実行できることが説明されています。
+- **ストレージ：** Layla はモデルストレージを内部管理。
+- **インストールパス：** Google Play Store（買い切り、サブスクリプションではありません）。開発元の[ダウンロードページ](https://www.layla-network.ai/download)では、機能が制限された無料の直接 APK も提供されています。
+- Termux は Google Play ではなく F-Droid または GitHub からインストールします。Termux は Google Play 版を実験的なビルドとしており、F-Droid 版に比べて機能が足りず不具合もあるとしています。
+- **モデルライブラリ：** Ollama のモデルライブラリ全体は `ollama pull [モデル名]` 経由で利用可能。
+- **GPU の利用：** Termux の `ollama` パッケージは Vulkan バックエンド付きでビルドされています（[ビルドスクリプト](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)）。スマホの GPU が使われるかどうかはチップとドライバーによるため、PromptQuorumでは検証していません。
+- **ツール利用と機能呼び出し：** サポート—Ollama の API 経由で、Ollama のドキュメントによります。localhost:11434 にツール利用可能フロントエンドを接続。
+- フォン上の Ollama via Termux は、専用 GPU を持つデスクトップ上の Ollama よりおそらく遅くなります。スマホはメモリと計算能力がはるかに少ないためです。便利さ（オフラインのポケット API、デスクから離れた迅速クエリ）のために使用し、パフォーマンスのためではありません。モバイルで大型モデルの品質を求める場合は、Open WebUI 経由で Chrome からホームマシン上の Ollama にリモート接続するほうがより良い選択肢です。
+- **モデルライブラリ：** キュレーションされたモデル群。
+- 法的文書の下書き、医療メモ、社外秘の業務内容などを扱う場合は、まず Private AI のデータ セーフティ欄と権限一覧を確認し、所属組織のルールに従ってください。一般的な用途では、当サイトの編集上の見解では PocketPal AI のほうが適しています。
+- **当サイトの編集上の見解では、PocketPal AI は 2026 年のほとんどの Android ユーザー向けの選択肢です。** 完全 GGUF モデルエコシステム（Hugging Face からの任意モデル）、GPU 加速、そして洗練されたネイティブモバイル UI を兼ね備えています。
+- **GPU と NPU の利用：** README には CPU、GPU（Android では Qualcomm Adreno 上の OpenCL）、NPU（Qualcomm Hexagon）の各パスがフォールバック付きで記載されています。どのパスが使われるかはスマホとモデルによります。
+- **UI 品質：** ジェスチャーナビゲーション、会話管理、システムプロンプトエディター、モデルベンチマーク、モデル別設定パネル。React Native + llama.rn で構築。
+- **ストレージ：** README によると、モデルはアプリ内でダウンロードするか、ローカルストレージから追加します。
+- **プライバシーとライセンス:** 開発者によれば、モデルのダウンロード後、チャット、文書、メモリは端末内にとどまります。アプリは利用イベントとクラッシュレポートを送信し(開発者によればチャット内容は含まれません)。
+- **入手方法:** Google Playストア(5,000回以上ダウンロード)。初回リリースは2026年3月30日で、新しいアプリです。Google Playには1.0.94(2026年12月24日更新)が掲載されています。
+- 上記はストアの掲載情報、プライバシーポリシー、そして当サイトの記事を確認した開発者の情報に基づいています。PromptQuorumはMemoryAIをスマホでテストしていません。詳しくは[MemoryAIレビュー](/ja/power-local-llm/memoryai-review)をご覧ください。
+- **機能:** 画像入力と音声に対応したチャット。開発者のページにあるモデルのスコアは、当サイトではなく開発者自身のベンチマークによるものです。
+- **価格と更新:** 有料(2026年12月26日時点で米国のPlayストアで3.99ドル。価格は地域や為替で異なります。他の国ではその国の価格)。最終更新は2026年12月24日、1,000回以上ダウンロード。バージョン番号は公開されていません。
+- **プライバシーとコンテンツ:** 開発者のプライバシー通知では、ローカルモデル使用時は何も収集しないとされていますが、Playのデータセーフティには位置情報が共有される可能性があるとも記載されています。開発者のモデルページのサンプル返信にはコンパニオン風の性的に露骨な文面が含まれ、Playの年齢区分はTeenです。
+- 上記はPlayの掲載情報と開発者のページに基づいています。PromptQuorumはLariaをスマホでテストしていません。詳しくは[Lariaレビュー](/ja/power-local-llm/laria-review)をご覧ください。
+- **Mobile LM Server(Playでの名称は「Mobile LM Server: LM Studio AI」)は、端末上でモデルを動かし、OpenAI・Ollama互換のAPIサーバーを提供します。**
+- **更新と利用状況:** バージョン1.2.2、2026年12月25日更新、Android 8.0以降、1,000回以上ダウンロード、評価は54件で3.5。
+- **プライバシーとライセンス:** プライバシーポリシーではプロンプトと返信はアップロードされないとされていますが、起動・モデルのイベント、クラッシュログ、広告配信のためのおおよその位置情報が挙げられています。データセーフティは「データは収集されません」としつつ、位置情報が共有される可能性も記載しています。開発者のページにはソースコードのリポジトリへのリンクもライセンスの記載もありません。「Chaterminal」は開発者名にすぎず、同名のGitHubのターミナルツールとは無関係です。
+- 上記はPlayの掲載情報と開発者のプライバシーポリシーに基づいています。PromptQuorumはMobile LM Serverをスマホでテストしていません。詳しくは[Mobile LM Serverレビュー](/ja/power-local-llm/chaterminal-review)をご覧ください。
+- **価格と更新:** インストールは無料で、説明によれば広告なし。バージョン1.0、2026年9月11日更新(2026年12月26日の106日前で、メンテナンスが終了している可能性があります)、Android 7.0以降(64ビット)、1,000回以上インストール。
+- 上記はPlayの掲載情報と開発者のページに基づいています。PromptQuorumはOn Device LLMをスマホでテストしていません。詳しくは[On Device LLMレビュー](/ja/power-local-llm/on-device-llm-review)をご覧ください。
+- **入手経路：**Google Play、またはGitHubリリースのAPK。バージョン4.3.5は2026年12月21日に公開され、Playの掲載では5万回以上のダウンロードと表示されています。
+- 上記の内容は、Google Playの掲載情報、開発者の公式サイト、プライバシーポリシー、GitHubリポジトリに基づきます。PromptQuorumはConduitをスマホでテストしていません。詳細：[Conduitレビュー](/ja/power-local-llm/conduit-review)。
+- **動作要件と価格：**開発元によるとAndroid 10以降。Skalesは個人利用、教育、2人までの事業者なら無料です。Google Playの掲載ページ（2026年12月26日に確認）では、モバイルアプリは無料でインストールでき、ダウンロードは1,000回以上と表示されています。
+- **入手経路：**Google Play。モバイルアプリは2026年11月24日にGoogle Playで最後に更新されました（モバイル版2.9.70）。デスクトップ版12.9.70は2026年11月24日に公開されています。
+- 上記の内容は、開発者の公式サイト、プライバシー通知、ライセンス、GitHubリポジトリに基づきます。PromptQuorumはSkalesをスマホでテストしていません。詳細：[Skalesレビュー](/ja/power-local-llm/skales-review)。
+- **入手方法：**[prefy.com/download/android](https://prefy.com/download/android)の署名済みAPK、または[cloud.prefy.com](https://cloud.prefy.com)のWebアプリ。ダウンロードページにGoogle Playのページへのリンクはありません。更新履歴の最新エントリは2026年12月13日付です。
+- 上記の内容は、開発元の公式サイト、プライバシーポリシー、更新履歴に基づきます。PromptQuorumはPrefyをスマホでテストしていません。詳細：[Prefyレビュー](/ja/power-local-llm/prefy-review)。
+- **導入方法：** Google Play。掲載情報には2026年12月23日の更新があります。
+- 上記はPlayの掲載情報と開発元のサイト、プライバシーポリシーに基づきます。PromptQuorumはZero1LLMをスマホでテストしていません。詳細：[Zero1LLMレビュー](/ja/power-local-llm/zero1llm-review)。
+- **動作要件と価格：**READMEによればAndroid 7.0以降。無料で、APKはGitHubのリリースから入手します。PromptQuorumは2026年12月26日時点でGoogle Playの掲載を見つけられませんでした。
+- **安全面：**[セキュリティモデル](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md)によると、`python_exec`はサンドボックスではなく、プロンプトインジェクションは未解決で、APIキーは平文で保存されます。
+- **ライセンスと運営者:** 公開のソースコードリポジトリは確認できませんでした。モデルごとにライセンスが異なります。プライバシーポリシーにも[利用規約](https://llm.chinesepowered.com/terms.html)にも会社名の記載はありません。Google Playの開発者名はChinese Powered Labsです。
+- Android の断片化により、あるスマホでは問題なく動くローカル LLM アプリが、別のスマホでは推論の途中で止まることがあります—アプリやモデルのせいではなく、各メーカーのバックグラウンド・キルポリシーがバッテリー節約のためにプロセスを終了するためです。各 Android OEM はこれらのポリシーを異なる方法でカスタマイズしています—Pixel は AOSP 標準に最も近く、Samsung、OnePlus、Xiaomi はデフォルトでより積極的にバックグラウンドを終了すると広く報告されています。
+- **RAM 割り当て：** Android はサードパーティアプリに保証メモリ割り当てを提供しません。システムが RAM を必要とする場合、バックグラウンドプロセス—推論プロセス含む—を終了。12 GB RAM のスマホでは余裕が大きくなります。8 GB RAM フォンでは、推論中に他のアプリを起動はそれを中断できます。
+- **OnePlus OxygenOS バックグラウンド・キル：** こちらも積極的だと広く報告されています（[dontkillmyapp.com](https://dontkillmyapp.com/oneplus)）。設定 → バッテリー → バッテリー最適化へ移動、LLM アプリを見つけ、「最適化しない」に設定。また、最近のアプリ概要でアプリをロック。
+- **Pixel（AOSP に最も近い）：** バックグラウンド動作は、ここで挙げた他のメーカーより予測しやすい傾向があります。バッテリー最適化ツール除外は非常に長いセッション向けに推奨。
+- デフォルト Android バックグラウンド動作を任意のローカル LLM アプリで信頼しないでください。Samsung と OnePlus デバイス上、デフォルトポリシーはバッテリー最適化設定でアプリを明示的にホワイトリストしない限り長い推論セッション（>2 分）を中断することがあります。これは、このガイド内のどのアプリでも、応答の途中でアプリが止まる一般的な原因です。
+- **Android のサイドローディングと Termux エコシステムは iOS では存在しないローカル AI ツールへ Android ユーザーアクセスを提供。** これは 2026 年のローカル AI 利用における Android と iPhone の実用的な違いの一つです。
+- **ADB サイドローディング：** 高度なユーザーが Android Debug Bridge 経由で直接 APK をサイドロード可能（`adb install [app.apk]`）。これにより地域的に制限またはリスト削除された Play Store リストを持つアプリをインストール可能に。APK はプロジェクトの公式リリースページからのみ入手し、事前に開発元の名前を確認してください。
+- **カスタム ROM 利点：** LineageOS、GrapheneOS、CalyxOS ユーザーは Google Play を完全に無効化でき、F-Droid + ADB を唯一のアプリインストールパスとして使用可能。iOS 相当物は存在しません。
+- **Google Play から Termux をインストールする。** Termux は Google Play 版を実験的なビルドとしており、F-Droid 版に比べて機能が足りず不具合もあると説明し、ほとんどのユーザーには F-Droid または GitHub を勧めています。`pkg install ollama` を実行する前に、F-Droid または GitHub から Termux をインストールしてください。
+- **Samsung 上でバッテリー最適化ホワイトリストをスキップ。** Galaxy フォンはバックグラウンドプロセスを積極的に終了すると広く報告されています（[dontkillmyapp.com](https://dontkillmyapp.com/samsung)）。長い生成は、Termux または LLM アプリが明示的にホワイトリストされない限り、バックグラウンド・キルポリシーによって中断される可能性があります。
+- **デバイスに対して大き過ぎるモデルをダウンロード。** 7B Q4_K_M モデル（~4.7 GB）は ~6 GB の利用可能 RAM を要求。12 GB フォンでシステムオーバーヘッド付きではタイト。8 GB フォンでは、アプリを生成中央で OOM-kill。10–12 GB のデバイスには Phi-4 Mini（3.8B、~2.5 GB）を使用します。8 GB では余裕がないため、8 GB 以下では Qwen3 1.7B（~1.1 GB）を使ってください。
+- はい、Pixel 9 Pro は 16 GB RAM を持ち—7B Q4_K_M モデル（~4.7 GB モデルウェイト）を保持するのに十分な余裕があり、システム RAM もまだ利用できます。このユースケースでは PocketPal AI または Maid と 7B GGUF を使用してください。小さいモデルより応答は遅くなることが予想されます。より速い応答には Phi-4 Mini（3.8B）を選んでください。
+- アプリによります。MLC の Android ドキュメントでは MLC Chat は GPU での実行が説明されており、PocketPal AI の README には Qualcomm Hexagon の NPU パスが記載されています。このガイドの他のアプリの掲載情報には NPU の利用が記載されていないため、お使いのチップについては各アプリのドキュメントで確認してください。
+- はい、8 GB RAM バリアント上。Galaxy S22 は Snapdragon 8 Gen 1（またはいくつかの地域で Exynos 2200）を実行。PocketPal AI と Maid で Qwen3 1.7B または SmolLM2 1.7B を使うのが妥当な出発点です。Phi-4 Mini（3.8B）は 8 GB RAM では可能ですが タイト—最初に他のアプリを閉じてください。MLC のデモ APK は Snapdragon 8 Gen 2 向けのため、MLC Chat は Snapdragon 8 Gen 1 では未検証です。
+- Ollama via Termux はその独自の完全セットアップ—Termux 内部に Ollama をインストール、Termux ターミナル経由で相互作用。他の 5 つのアプリ（MLC Chat、Maid、Layla、Private AI、PocketPal AI）は Termux と相互作用しない自立 Android アプリ。パワーユーザーは両方を実行：API アクセス向けに Termux 内 Ollama、洗練されたチャット UI 向けに PocketPal AI。
+- バックグラウンド制限はローカル LLM Android アプリに対する最大の信頼性問題。Ollama via Termux は Samsung と OnePlus バックグラウンド・キルポリシーに影響可能、Termux がバッテリー最適化設定で明示的にホワイトリストされない限り。Pixel 上でバックグラウンド動作はより予測可能。Samsung One UI 上でバッテリー最適化 → スリープアプリ内でローカル LLM アプリを手動でホワイトリスト。
+- はい、任意のアプリから—AI 応答をコピー、どこにでも ペースト。
+- 当サイトの編集上の見解では、PocketPal AI が最も始めやすいです。README には、アプリ内で Hugging Face から GGUF モデルを検索してダウンロードするか、ローカルストレージから追加できると説明されています。Maid は、ファイルシステム経由で GGUF ファイルを手動管理したいユーザーに向いています。MLC Chat は独自のコンパイル済みモデルフォーマット（MLC LLM で作成）を使い、他のアプリへ移植できません。
+- デバイスが両方のモデル + Android OS オーバーヘッド向けに十分 RAM を持つ場合のみ。16 GB Pixel 9 Pro 上：2 つの Phi-4 Mini モデル（各 2.5 GB）はAndroid と他のアプリ向けに約10 GB が残るため収まりますが、バックグラウンドのアプリが終了されることはあります。実際、1 つを閉じてから他を開いてください。Ollama via Termux は単一の `ollama serve` プロセスでモデル切り替えサポート、各モデルを一度にロード。
+- 一部は対応しています。PocketPal AI、MLC Chat、Layla は iOS 版もありますが、Maid は Android 専用で、Termux 経由のローカル API サーバー（Ollama via Termux）は Apple のアプリサンドボックスにより iOS 上では実現できません。iPhone をお使いの場合は、PocketPal AI、Private LLM、Locally AI、MLC Chat、そして App Store から削除された LLM Farm をまとめた[iPhone向けベストローカルLLMアプリ](/ja/power-local-llm/best-lo
+- 多くの人には PocketPal AI がおすすめです。扱いやすく、使い方も簡単で、対応モデルの幅が広いためバランスが取れています。MLC Chat は MLC の Android ドキュメントによるとスマホの GPU で動作しますが、Android 用 APK は2024年9月26日以降更新されておらず、メンテナンスされていない可能性があります。どちらもスマホ内で完結し、通信を切っても動作します。スマホのローカル AI とローカル LLM は同じものを指します。
+- Private LLM の Android 版はありますか？
+- 開発元のサイトに Android 版の記載はありません。[Private LLM](https://privatellm.app) は iPhone、iPad、Mac 向けに提供されており（サイトの確認日は2026年12月26日）、当サイトの[Private LLM のレビュー](/ja/power-local-llm/private-llm-review)でも同じプラットフォームを挙げています。Android スマホでは、このガイドの PocketPal AI、Maid、Layla、Private AI（名前が似た別のアプリ）などを使ってください。
+- この一覧の Android アプリのうちオープンソースはどれで、コードはどこにありますか？
+- 次のプロジェクトは GitHub でソースコードを公開しており、ライセンスは2026年12月26日時点で各リポジトリに表示されているものです：[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/mlc-llm), MLC Chat のエンジン (Apache-2.0), [Conduit](https://
+- **日本のPlayストア対応状況：** PocketPal AI、Layla、Private AIはすべて日本のGoogle Play Storeで利用可能。MLC ChatはMLCのドキュメントからAPKを入手。MaidはGoogle Playにもあり、F-Droidも日本からアクセスできます。Termuxは日本のPlayストアでも検索可能（F-Droid版推奨）。
+- **日本語入力とモデル選択：** Qwen3 1.7Bは日本語入出力に優れ、4GB RAM端末でも動作可能。日本語でのコード補完用途には7Bモデル（Pixel 9 Pro 16GB等）が推奨。
+- **PocketPal AIの日本語ワークフロー：** Hugging Face連携でQwen3モデルを直接ダウンロード可能。日本語システムプロンプト（「日本語で答えてください」）をアプリ内設定で保存できる。
+- [Android 向けオフライン音声入力アプリのおすすめ](/ja/power-local-llm/best-offline-dictation-apps-for-android) — スマホ上でオフライン動作する音声認識・音声入力アプリ。
+- [Android 向けローカルAIパーソナルアシスタントのおすすめ](/ja/power-local-llm/best-local-ai-personal-assistants-for-android) — スマホでタスクやメッセージを扱うローカルAIアプリ。
+- [Android 向けローカル文書チャットアプリのおすすめ](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android) — 自分のファイルについてスマホから質問できるアプリ。
+- AndroidのローカルLLMアプリおすすめ：プライベートな6アプリを比較
+- 安卓本地 LLM 应用推荐：6 款应用对比与选择指南
+- **PromptQuorum 没有为本页运行这些应用；推荐依据各应用的应用商店页面、README 或文档。 ⚠️ 据 MLC 的安卓文档，MLC Chat 在手机 GPU 上运行模型，但它的安卓 APK 自2024年9月26日起（已超过两年）未更新，可能已无人维护：使用前请先确认。按我们的编辑判断，PocketPal AI 是多数用户较为均衡的选择：支持任意 GGUF 模型，可从 Hugging Face 下载模型，原生界面完善。Ollama via Termux 是高级用户路线——在手机上获得完整的 Ollama 生态（全部模型、兼容 OpenAI 的 API、工具调用），代价是需要终端配置
+- 在安卓手机上离线运行私密本地 LLM：PocketPal AI、Maid、Layla、Private AI、MLC Chat、Termux 上的 Ollama，依据各应用文档对比。
+- 安卓本地AI：多数用户选 PocketPal AI，GGUF 选 Maid，高级用户用 Termux 上的 Ollama，MLC Chat 在 GPU 上运行（2024 年以来无应用更新）。
+- **对大多数安卓用户，我们推荐 PocketPal AI：支持任意 GGUF 模型、界面精致、可从 Hugging Face 下载模型。⚠️ 以 GPU 运行的 MLC Chat 自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认。**
+- PocketPal AI 是我们对多数用户的推荐：GGUF 支持广泛、界面完善，并支持从 Hugging Face 下载模型。据 MLC 的安卓文档，MLC Chat 在手机 GPU 上运行模型，但它的安卓 APK 自2024年9月26日起未更新，可能已无人维护。Ollama via Termux 提供完整的 Ollama 生态，包括工具调用和兼容 OpenAI 的 API。PromptQuorum 没有为本页运行这些应用；推荐依据各应用的应用商店页面、README 或文档。
+- MLC Chat——据 MLC 安卓文档在手机 GPU 上运行。仅提供 APK，自2024年9月26日起无应用更新（可能已无人维护）。
+- PocketPal AI——我们为多数用户推荐：支持 GGUF、界面完善、集成 Hugging Face。
+- Ollama via Termux——适合高级用户：完整 Ollama 生态、工具调用、设备端兼容 OpenAI 的 API。
+- Maid——开源之选：通过 F-Droid 分发、不依赖 Google Play、可通过文件管理器直接导入 GGUF。
+- Layla——适合初学者：精选模型下载、上手简单、无需终端。
+- 幻灯片涵盖：6款安卓本地LLM应用对比，芯片组对比（Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400），按使用场景划分的应用选择指南，安卓后台查杀的应对办法，以及6个需要避开的常见错误。可将 PDF 下载为安卓本地AI参考卡。
+- **据 MLC 的安卓文档，MLC Chat 在手机 GPU 上运行模型。** 该应用本身自2024年9月26日起未更新，可能已无人维护，依赖它之前请先确认。
+- **按我们的编辑判断，PocketPal AI 是多数安卓用户的选择。** 它支持完整的 GGUF 生态，集成 Hugging Face 下载模型，并拥有精致的移动原生界面。
+- **Maid 是 F-Droid / 去 Google 化的首选。** 不依赖 Play Store，无需 Google 账户，可从文件管理器直接导入 GGUF。适合避开 Google 服务的安卓用户。
+- **MemoryAI 适合文档、可编辑记忆,或孩子使用手机的场景。** 它免费且可离线使用,带 PIN 锁定的儿童模式和 GGUF 导入,Google Play 列出的版本为 1.0.94。
+- **Laria 是想在一款应用里同时使用本地模型和云端接口时的付费选择。** 2026 年 12 月 26 日美国商店定价 3.99 美元,开发者页面上有露骨的示例内容。
+- **Mobile LM Server 适合想在手机上使用 OpenAI 或 Ollama 风格 API 的人。** 免费安装,但含广告和应用内购买,隐私政策与数据安全卡片在位置信息上说法不一致。
+- **安卓后台限制是最大的可用性问题。** 据广泛报道，在大多数 OEM 定制 ROM 上（尤其是 Samsung、OnePlus 和 Xiaomi），安卓会积极结束后台进程。正在推理的应用需要在最近任务列表中锁定，或在电池优化设置中单独配置，以免生成过程中被中断。
+- **12 GB 安卓的推荐模型：** Phi-4 Mini（3.8B，Q4_K_M 约2.5 GB）。
+- **8 GB 安卓的推荐模型：** Qwen3 1.7B 或 SmolLM2 1.7B；内存非常受限的设备用 Gemma 3 1B。
+- **Play Store vs F-Droid：** Layla、PocketPal AI 和 Private AI 在 Google Play 上架。MLC Chat 需从 MLC 的 Android 文档下载 APK。Maid 在 Google Play、GitHub 和 F-Droid 上都有。Ollama via Termux 搭配来自 F-Droid 或 GitHub 的 Termux 效果最佳。
+- **本对比依据各应用的应用商店页面、README 或文档；PromptQuorum 没有运行这些应用，也没有测量它们的速度。** MLC 的安卓文档说明 MLC Chat 在 GPU 上运行；PocketPal AI 的 README 列出 CPU、GPU（安卓上为 Qualcomm Adreno 上的 OpenCL）和 NPU（Qualcomm Hexagon）路径。
+- 据 MLC 的安卓文档，MLC Chat 在手机 GPU 上运行，但其安卓 APK 自2024年9月26日起未更新。
+- Google Play、GitHub、F-Droid
+- 如果您想在手机 GPU 上运行，并能接受手动安装自2024年9月起未更新的 APK，选 MLC Chat。想要支持多种 GGUF 模型、界面精致的均衡型应用，选 PocketPal AI。想在手机上拥有完整的本地 AI API 且习惯使用终端，选 Ollama via Termux。想要完全开源、通过 F-Droid 分发且不依赖 Google 的方案，选 Maid。刚接触本地AI、想要精选模型下载，选 Layla。把数据隐私和最少权限放在首位，选 Private AI。
+- **Snapdragon 手机：** 据 MLC 的安卓文档，演示 APK 是为 Samsung S23（Snapdragon 8 Gen 2）构建的。只有在接受手动安装自2024年9月起未更新的 APK 时才从 MLC Chat 开始，否则从 PocketPal AI 开始。如果您需要 MLC Chat 模型库中没有的模型，再加装 PocketPal AI 作为第二款应用——它涵盖完整的 GGUF 生态。
+- **任意安卓手机，定制优先：** Ollama via Termux + 可连接本地 Ollama 服务器的聊天前端是功能丰富的组合。需要约30分钟的终端操作，但可获得兼容 OpenAI 的 API、工具调用，以及完整的 Ollama 模型库。
+- **去 Google 化 / 隐私手机：** 从 F-Droid 安装 Maid。不依赖 Play Services。
+- **8 GB RAM 手机：** PocketPal AI 或 Maid，搭配 Qwen3 1.7B 或 SmolLM2 1.7B。
+- 如果您有 Snapdragon 手机，主要用于离线聊天，可以同时安装 MLC Chat 和 PocketPal AI（使用 MLC Chat 模型库没有的模型做较长内容的工作）。两者是各自独立的应用，可以同时安装。
+- **手机的芯片组决定应用可以使用哪些 GPU 和 NPU 路径。** Snapdragon、MediaTek Dimensity 和 Google Tensor 使用不同的 GPU 与 AI 引擎软件，因此请查看应用的 README 或应用商店页面，了解它列出的芯片。PromptQuorum 没有为本页测量任何芯片组。
+- 据 MLC 的安卓文档，演示 APK 是为 Samsung S23（Snapdragon 8 Gen 2）构建的，需要带移动 GPU 的实体手机。
+- Oppo Find X8 Pro、Vivo X200 Pro
+- Galaxy S24 Ultra、OnePlus 12
+- **⚠️ 警告：MLC Chat 应用自2024年9月26日起（已超过两年）没有更新，可能已无人维护，依赖它之前请先确认。MLC 文档不通过 Google Play 提供该应用，只提供 APK。** **MLC Chat（Machine Learning Compilation Chat）是 MLC LLM 项目的安卓应用。** 它由 MLC AI 团队开发，使用 MLC LLM 框架编译模型，并在手机 GPU 上运行；其安卓文档未提及使用 NPU。
+- **模型库：** 精选——MLC Chat 自带一组为移动端优化的预编译模型。可以导入自定义模型，但需要 MLC 编译工具链——不是随手一点就能完成的过程。
+- **安装途径：** MLC 的 Android 文档（[llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)）提供的 APK，而非 Google Play。演示 APK 发布于2024年9月，文档称它是为搭载 Snapdragon 8 Gen 2 的 Samsung S23 构建的。源代码见 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)。 MLC 的[二进制发布仓库](https://github.com/
+- MLC Chat 的模型需要转换为 MLC 自有格式并内置于应用。若要使用其模型库之外的模型（例如微调过的 Mistral Small 或特定领域模型），MLC 的 Android 文档介绍了转换模型并自行构建应用的方法；PocketPal AI 和 Maid 可直接加载 GGUF 文件。
+- **Maid 是完全开源的安卓本地LLM应用——基于 React Native 构建，以 llama.cpp 作为推理后端，可通过 GitHub 或 F-Droid 安装，无需 Google Play。** 它支持从文件管理器直接导入 GGUF。
+- **模型库：** 据 README，任何 GGUF 模型文件都可以从本地存储加载。
+- **界面质量：** 具备系统提示词编辑器、温度控制和基础的聊天记录管理。
+- **离线可靠性：** OEM 系统（Samsung、OnePlus）的后台限制依然适用。
+- **存储：** 据 README，可从本地存储加载 GGUF 文件。
+- **安装途径：** Google Play（商店页面更新于2026年9月2日）、GitHub Releases（3.0.0 版，2026年3月10日）和 F-Droid（其收录的仍是2025年4月的旧版本 2.0.4）。源代码见 [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid)。最后一次提交时间为2026年10月29日。
+- 如果您使用 GrapheneOS 或去 Google 化的安卓系统，Maid 不依赖 Google Play Services。可从 GitHub Releases 页面下载当前 APK，再用 ADB 侧载，也可使用 F-Droid 客户端（其收录的仍是较旧的 2.0.4 版）。
+- **Layla 是一款对新手友好的安卓本地 LLM 应用：设置时选择一种用途（Basic、Assistant、Friend、Roleplay、Image generation、Cloud 或 Expert），据其下载页面，Layla 会据此自行配置。**
+- **模型库：** Layla 在设置时会推荐模型；其官网介绍了加载您自己的 GGUF 文件，以及运行 GGUF、LiteRT-LM 和 ExecuTorch 模型并控制量化和采样器。
+- **安装途径：** Google Play 商店（一次性购买，非订阅）；开发者的[下载页面](https://www.layla-network.ai/download)还提供功能受限的免费直装 APK。
+- 请从 F-Droid 或 GitHub 安装 Termux，而不是 Google Play：Termux 称其 Google Play 版本为实验性构建，与 F-Droid 版本相比功能不全且存在缺陷。
+- **模型库：** 完整的 Ollama 模型库可通过 `ollama pull [model-name]` 获取。
+- **GPU 使用：** Termux 的 `ollama` 软件包是带 Vulkan 后端构建的（[构建脚本](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)）；它是否会使用手机的 GPU 取决于芯片和驱动，PromptQuorum 没有测试过。
+- **工具调用与函数调用：** 支持——通过 Ollama API，依据 Ollama 官方文档。可将任何支持工具调用的前端连接到 localhost:11434。
+- 手机上的 Ollama via Termux 很可能慢于配有独立显卡的桌面端 Ollama，因为手机的内存和算力要少得多。请把它用于便利场景（离线的口袋 API、离开办公桌时的快速查询），而不是追求性能。如果想在手机上获得大模型的质量，更好的办法仍然是在 Chrome 中通过 Open WebUI 远程连接家中运行 Ollama 的主机。
+- 如果您处理敏感的专业文本——法律草稿、医疗笔记、机密商业内容——请先查看 Private AI 的数据安全信息和权限列表，并遵守所在单位的规定。对一般的生产力用途，按我们的编辑判断，PocketPal AI 更合适。
+- **按我们的编辑判断，PocketPal AI 是2026年多数安卓用户的选择。** 它兼具完整的 GGUF 模型生态（Hugging Face 上的任何模型）、GPU 加速，以及精致的原生移动界面。
+- **GPU 和 NPU 使用：** README 列出 CPU、GPU（安卓上为 Qualcomm Adreno 上的 OpenCL）和 NPU（Qualcomm Hexagon）路径并带回退；实际走哪条路径取决于手机和模型。
+- **界面质量：** 手势导航、对话管理、系统提示词编辑器、模型基准测试，以及按模型划分的设置面板。基于 React Native + llama.rn 构建。
+- **存储：** 据 README，模型可在应用内下载，或从本地存储添加。
+- **隐私与许可:** 据开发者称,模型下载完成后,聊天、文档和记忆都留在设备上。应用会发送使用事件和崩溃报告(据开发者称不含聊天内容)。
+- **安装方式:** Google Play 商店(下载量 5000+)。2026 年 3 月 30 日首次发布,所以还是一款较新的应用。Google Play 列出的版本为 1.0.94(2026 年 12 月 24 日更新)。
+- 以上信息来自应用商店页面、隐私政策以及审阅过我们文章的开发者;PromptQuorum 没有在手机上测试 MemoryAI。完整说明见[MemoryAI 评测](/zh/power-local-llm/memoryai-review)。
+- **功能:** 支持图片输入和语音的聊天。开发者页面上的模型评分来自其自己的基准测试,而非我们的测试。
+- **价格与更新:** 付费安装(2026 年 12 月 26 日美国 Play 商店 3.99 美元;其他地区按当地定价)。最近更新于 2026 年 12 月 24 日,下载量 1000+。未公布版本号。
+- **隐私与内容:** 开发者的隐私声明称使用本地模型时不收集任何数据,但 Play 的数据安全卡片同时把位置列为可能共享。开发者模型页面上的示例回复包含带有性暗示的陪伴式文字,Play 显示的年龄分级为 Teen。
+- 以上信息来自 Play 页面和开发者的页面;PromptQuorum 没有在手机上测试 Laria。完整说明见[Laria 评测](/zh/power-local-llm/laria-review)。
+- **Mobile LM Server(Play 标题为“Mobile LM Server: LM Studio AI”)在手机上运行模型,并提供兼容 OpenAI 和 Ollama 的 API 服务器。**
+- **更新与使用情况:** 版本 1.2.2,2026 年 12 月 25 日更新,需要 Android 8.0 及以上,下载量 1000+,54 条评分平均 3.5。
+- **隐私与许可:** 隐私政策称提示词和回复从不上传,但列出了启动和模型事件、崩溃日志以及用于投放广告的大致位置;数据安全卡片写着“未收集数据”,同时又把位置列为可能共享。开发者页面没有链接源代码仓库,也未注明许可证。“Chaterminal”只是开发者名称,与同名的 GitHub 终端工具无关。
+- 以上信息来自 Play 页面和开发者的隐私政策;PromptQuorum 没有在手机上测试 Mobile LM Server。完整说明见[Mobile LM Server 评测](/zh/power-local-llm/chaterminal-review)。
+- **价格与更新:** 免费安装,据描述无广告。版本 1.0,2026 年 9 月 11 日更新(距 2026 年 12 月 26 日已 106 天,可能已无人维护),需要 Android 7.0 及以上(64 位),安装量 1K+。
+- 以上信息来自 Play 页面和开发者的页面;PromptQuorum 没有在手机上测试 On Device LLM。完整说明见[On Device LLM 评测](/zh/power-local-llm/on-device-llm-review)。
+- **安装途径：**Google Play，或 GitHub 发布页上的 APK。4.3.5 版发布于 2026 年 12 月 21 日；Play 页面显示下载量超过 5 万。
+- 以上内容来自 Play 页面、开发者官网、隐私政策和 GitHub 仓库；PromptQuorum 没有在手机上测试 Conduit。完整说明：[Conduit 评测](/zh/power-local-llm/conduit-review)。
+- **要求与价格：**据开发者称需要 Android 10 或更高。Skales 对个人使用、教育和不超过两人的企业免费；Google Play 页面（2026 年 12 月 26 日查看）显示手机应用可免费安装，下载量 1000+。
+- **安装途径：**Google Play。手机应用最近一次在 Google Play 更新于 2026 年 11 月 24 日（手机版 2.9.70）；桌面版 12.9.70 发布于 2026 年 11 月 24 日。
+- 以上内容来自开发者官网、隐私声明、许可文本和 GitHub 仓库；PromptQuorum 没有在手机上测试 Skales。完整说明：[Skales 评测](/zh/power-local-llm/skales-review)。
+- **安装途径：**从[prefy.com/download/android](https://prefy.com/download/android)下载已签名APK，或使用[cloud.prefy.com](https://cloud.prefy.com)的网页版；下载页没有链接Google Play商店页面。更新日志的最新条目日期为2026年12月13日。
+- 以上内容来自开发方的官网、隐私政策和更新日志；PromptQuorum 没有在手机上测试 Prefy。完整说明：[Prefy评测](/zh/power-local-llm/prefy-review)。
+- **安装方式：** Google Play；页面显示 2026 年 12 月 23 日更新。
+- 以上信息来自 Play 页面以及开发商网站和隐私政策；PromptQuorum 没有在手机上测试 Zero1LLM。完整说明：[Zero1LLM 评测](/zh/power-local-llm/zero1llm-review)。
+- **要求与价格：**据 README 为 Android 7.0 或更高。免费；APK 来自 GitHub 发布页，PromptQuorum 在 2026年12月26日 没有找到 Google Play 页面。
+- **安全：**[安全模型](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md)称 `python_exec` 不是沙箱，提示注入问题尚未解决，API 密钥以明文存储。
+- **许可与运营方：** 我们未找到公开的源代码仓库。每个模型有各自的许可协议。隐私政策和[使用条款](https://llm.chinesepowered.com/terms.html)均未注明公司名称；Google Play 显示的开发者为 Chinese Powered Labs。
+- 安卓碎片化意味着，一款本地LLM应用可能在某部手机上运行正常，却在另一部手机上推理到一半被结束——原因不在应用或模型，而是各厂商的后台查杀策略为了省电而终止了进程。每家安卓 OEM 对这些策略的定制各不相同——Pixel 最接近 AOSP 标准；据广泛报道，Samsung、OnePlus 和 Xiaomi 默认的后台查杀都更激进。
+- **RAM 分配：** 安卓不会给第三方应用保证的内存配额。系统需要内存时，会结束后台进程——包括推理进程。12 GB RAM 的手机余量更大。在8 GB RAM 的手机上，推理期间启动任何其他应用都可能将其打断。
+- **OnePlus OxygenOS 后台查杀：** 同样被广泛报道为后台限制严格（[dontkillmyapp.com](https://dontkillmyapp.com/oneplus)）。进入“设置 → 电池 → 电池优化”，找到该LLM应用并设为“不优化”。另外，在最近任务概览中锁定该应用。
+- **Pixel（最接近 AOSP）：** 后台行为通常比这里列出的其他厂商更容易预测。对于很长的会话，仍建议将其排除在电池优化之外。
+- 不要依赖安卓的默认后台行为来运行任何本地LLM应用。在 Samsung 和 OnePlus 设备上，除非您在电池优化设置中明确将应用加入白名单，否则默认策略可能会打断长时间的推理会话。这是本指南中任何一款应用在回答中途停止的常见原因。
+- **安卓的侧载和 Termux 生态让安卓用户能用到 iOS 上不存在的本地AI工具。** 这是2026年安卓与 iPhone 在本地AI使用上的一项实际差异。
+- **ADB 侧载：** 高级用户可通过安卓调试桥（`adb install [app.apk]`）直接侧载 APK。这样可以安装在 Play Store 上有地区限制或已被下架的应用。只从项目官方发布页面安装 APK，并先核对开发者名称。
+- **自定义 ROM 的优势：** LineageOS、GrapheneOS 和 CalyxOS 用户可以完全停用 Google Play，把 F-Droid + ADB 作为唯一的应用安装途径。iOS 上没有对应物。
+- **从 Google Play 安装 Termux。** Termux 称其 Google Play 版本为实验性构建，与 F-Droid 版本相比功能不全且存在缺陷，并建议大多数用户使用 F-Droid 或 GitHub 版本。运行 `pkg install ollama` 之前，请先从 F-Droid 或 GitHub 安装 Termux。
+- **在 Samsung 上跳过电池优化白名单。** 据广泛报道，Galaxy 手机会积极结束后台进程（[dontkillmyapp.com](https://dontkillmyapp.com/samsung)）。除非明确将 Termux 或LLM应用加入白名单，否则较长的生成可能被后台查杀策略打断。
+- **下载对设备来说过大的模型。** 7B Q4_K_M 模型（约4.7 GB）需要约6 GB 可用 RAM。在12 GB 手机上，再加上系统开销，已经很紧张。在8 GB 手机上，应用会在生成中途因内存不足被结束。10–12 GB 的设备请使用 Phi-4 Mini（3.8B，约2.5 GB）；8 GB 会很吃紧，因此 8 GB 及以下请使用 Qwen3 1.7B（约1.1 GB）。
+- 可以，Pixel 9 Pro 有16 GB RAM——足以运行 7B Q4_K_M 模型（模型权重约4.7 GB），且系统内存仍有余量。这种用法请用 PocketPal AI 或 Maid 搭配 7B GGUF。预计响应会比小模型慢；若想要更快的响应，请选择 Phi-4 Mini（3.8B）。
+- 取决于应用。MLC 的安卓文档描述了 MLC Chat 在 GPU 上运行，PocketPal AI 的 README 列出了 Qualcomm Hexagon 的 NPU 路径。本指南中的其他应用页面没有描述 NPU 的使用，请根据您的芯片查看各应用的文档。
+- 可以，8 GB RAM 版本即可。Galaxy S22 搭载 Snapdragon 8 Gen 1（部分地区为 Exynos 2200）。PocketPal AI 和 Maid 搭配 Qwen3 1.7B 或 SmolLM2 1.7B 是合理的起点。Phi-4 Mini（3.8B）可行，但在 8 GB RAM 上比较吃紧——请先关闭所有其他应用。MLC 的演示 APK 是为 Snapdragon 8 Gen 2 构建的，因此 MLC Chat 在 Snapdragon 8 Gen 1 上未经验证。
+- 后台限制是安卓本地LLM应用最大的可靠性问题。除非在电池优化设置中明确将 Termux 加入白名单，否则 Ollama via Termux 容易受到 Samsung 和 OnePlus 后台查杀策略的影响。在 Pixel 上，后台行为通常更容易预测。在 Samsung One UI 上，请在“设备维护 → 电池 → 休眠应用”中手动将任何LLM应用加入白名单。
+- 可以，任何应用都行——复制 AI 的回复，粘贴到任何地方。
+- 按我们的编辑判断，PocketPal AI 最容易上手：其 README 介绍了在应用内从 Hugging Face 搜索并下载 GGUF 模型，或从本地存储添加模型。想通过文件系统手动管理 GGUF 文件的用户，Maid 更合适。MLC Chat 使用自有的编译模型格式（由 MLC LLM 构建），无法移植到其他应用。
+- 只有当您的设备有足够的 RAM 同时容纳两个模型和安卓系统开销时才行。在16 GB 的 Pixel 9 Pro 上：两个 Phi-4 Mini 模型（每个2.5 GB）给安卓和其他应用留下约10 GB，可以容纳，但安卓仍可能结束后台应用。实际使用中，请先关闭一个应用再启动另一个。Ollama via Termux 通过单个 `ollama serve` 进程支持模型切换，一次加载一个模型。
+- 部分可以。PocketPal AI、MLC Chat 和 Layla 也有 iOS 版本，但 Maid 仅支持安卓；通过 Termux 运行的本地 API 服务器（Ollama via Termux）由于苹果的应用沙盒机制，在 iOS 上无法实现。如果您使用 iPhone，请参阅[2026年苹果最佳本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone)，其中介绍了 PocketPal AI、Private LLM、Locally AI、MLC Chat 以及已从 App Store 下架的 LLM Farm。
+- 开发者网站没有提到安卓版本：[Private LLM](https://privatellm.app) 面向 iPhone、iPad 和 Mac 提供（网站查看于 2026 年 12 月 26 日），我们的 [Private LLM 评测](/zh/power-local-llm/private-llm-review)列出的平台也相同。在安卓手机上，请使用本指南中的应用，例如 PocketPal AI、Maid、Layla 或 Private AI（名称相近的另一款应用）。
+- 这些项目在 GitHub 上公开源代码，许可证以 2026 年 12 月 26 日各仓库显示的为准：[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/mlc-llm), MLC Chat 背后的引擎 (Apache-2.0), [Conduit](https://github.com/cogwheel0/
+- [安卓最佳离线听写应用](/zh/power-local-llm/best-offline-dictation-apps-for-android) — 可在手机上离线使用的语音转文字和语音输入应用。
+- [安卓最佳本地 AI 个人助理](/zh/power-local-llm/best-local-ai-personal-assistants-for-android) — 在手机上处理任务和消息的本地 AI 应用。
+- [安卓最佳本地文档对话应用](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android) — 在手机上针对自己的文件提问的应用。
+- Las mejores apps de LLM local para Android: 6 apps privadas comparadas
+- LLM local en Android: 6 apps privadas comparadas
+- **PromptQuorum no ejecutó estas apps para esta página; las recomendaciones siguen la ficha de la tienda, el README o la documentación de cada app. ⚠️ Según la documentación de Android de MLC, MLC Chat ejecuta los modelos en la GPU del teléfono, pero su APK de Android no recibe actualizaciones desde 
+- Ejecuta un LLM local y privado en Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat y Ollama con Termux, comparados según su documentación.
+- IA local en Android: PocketPal AI para la mayoría, Maid para GGUF, Ollama con Termux para expertos, MLC Chat en la GPU (sin actualización desde 2024).
+- **PocketPal AI es nuestra elección para la mayoría de usuarios Android: cualquier modelo GGUF, interfaz pulida, descargas desde Hugging Face. ⚠️ MLC Chat, la opción basada en la GPU, no recibe actualizaciones desde el 26 de septiembre de 2024 y puede estar sin mantenimiento: compruébalo.**
+- PocketPal AI es nuestra elección para la mayoría de usuarios: amplio soporte GGUF, interfaz pulida y descargas desde Hugging Face. Según la documentación de Android de MLC, MLC Chat ejecuta los modelos en la GPU del teléfono, pero su APK de Android no recibe actualizaciones desde el 26 de septiembre
+- MLC Chat — se ejecuta en la GPU del teléfono, según la documentación de Android de MLC. Solo APK, sin actualización de la app desde el 26 de septiembre de 2024 (puede estar sin mantenimiento).
+- PocketPal AI — nuestra elección para la mayoría: soporte GGUF, interfaz pulida, integración con Hugging Face.
+- Ollama via Termux — para usuarios avanzados: ecosistema Ollama completo, uso de herramientas, API compatible con OpenAI en el dispositivo.
+- Maid — la opción de código abierto: distribución F-Droid, sin dependencia de Google Play, importación GGUF directa via gestor de archivos.
+- Layla — para principiantes: descargas de modelos curados, incorporación sencilla, sin terminal requerido.
+- La presentación cubre: 6 apps de LLM local para Android comparadas, comparativa de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guía de selección de app por caso de uso, soluciones a los límites en segundo plano de Android y 6 errores comunes a evitar. Descarga el PDF como 
+- **Según la documentación de Android de MLC, MLC Chat ejecuta los modelos en la GPU del teléfono.** La propia app no recibe actualizaciones desde el 26 de septiembre de 2024 y puede estar sin mantenimiento: compruébalo antes de depender de ella.
+- **En nuestra opinión editorial, PocketPal AI es la opción para la mayoría de usuarios de Android.** Soporta el ecosistema GGUF completo, se integra con Hugging Face para descargar modelos y tiene una interfaz nativa móvil pulida.
+- **Maid es la opción F-Droid / sin Google.** Sin dependencia de Play Store, sin cuenta de Google requerida e importación GGUF directa desde el gestor de archivos. Adecuada para usuarios de Android que evitan los servicios de Google.
+- **MemoryAI es la opción para documentos, una memoria editable o un niño que usa el teléfono.** Es gratuita y offline, añade un Kid Mode con PIN e importación GGUF y Google Play lista la compilación 1.0.94.
+- **Laria es la opción de pago para tener modelos locales y endpoints en la nube en una sola app.** Cuesta 3,99 $ en la tienda de EE. UU. (26 de diciembre de 2026) y la página del desarrollador muestra contenido de ejemplo explícito.
+- **Mobile LM Server es la opción para una API estilo OpenAI u Ollama en el teléfono.** Se instala gratis, con anuncios y compras integradas, y su política de privacidad y su ficha de seguridad de los datos difieren en la ubicación.
+- **Los límites en segundo plano de Android son el mayor problema de usabilidad.** Según numerosos informes, Android elimina agresivamente los procesos en segundo plano en la mayoría de ROMs de fabricantes (especialmente Samsung, OnePlus y Xiaomi). Las apps que realizan inferencia activa necesitan est
+- **Modelo recomendado para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.5 GB en Q4_K_M).
+- **Modelo recomendado para Android de 8 GB:** Qwen3 1.7B o SmolLM2 1.7B; Gemma 3 1B para dispositivos muy limitados.
+- **Play Store vs F-Droid:** Layla, PocketPal AI y Private AI están en Google Play. MLC Chat se descarga como APK desde la documentación de Android de MLC. Maid está en Google Play, GitHub y F-Droid. Ollama via Termux funciona mejor con Termux de F-Droid o GitHub.
+- **¿Solo quieres una respuesta rápida sobre qué app instalar?** Consulta los [picks rápidos de apps LLM para Android](/es/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal y Termux + Ollama en breve.
+- **Esta comparación sigue la ficha de la tienda, el README o la documentación de cada app; PromptQuorum no ejecutó las apps ni midió su velocidad.** La documentación de Android de MLC describe la ejecución en GPU para MLC Chat; el README de PocketPal AI menciona rutas CPU, GPU (OpenCL en Qualcomm Adr
+- Según la documentación de Android de MLC, MLC Chat se ejecuta en la GPU del teléfono, pero su APK de Android no recibe actualizaciones desde el 26 de septiembre de 2024.
+- Chat en la GPU (APK instalado a mano)
+- Google Play, GitHub, F-Droid
+- La mayoría de usuarios — interfaz pulida + ecosistema GGUF completo
+- Elige MLC Chat si quieres ejecución en la GPU del teléfono y aceptas instalar a mano un APK sin actualizaciones desde septiembre de 2024. Elige PocketPal AI si quieres una app versátil con amplio soporte de modelos GGUF y una interfaz pulida. Elige Ollama via Termux si quieres una API de IA local co
+- **Teléfono Snapdragon:** Según la documentación de Android de MLC, el APK de demostración está compilado para el Samsung S23 (Snapdragon 8 Gen 2). Empieza con MLC Chat solo si aceptas instalar a mano un APK sin actualizaciones desde septiembre de 2024; si no, empieza con PocketPal AI. Si necesitas m
+- **Cualquier Android, personalización primero:** Ollama via Termux + un front-end de chat conectado al servidor Ollama local es una configuración capaz. Requiere ~30 minutos de trabajo en terminal pero da acceso a API compatible con OpenAI, uso de herramientas y toda la biblioteca de modelos de Ollam
+- **Teléfono sin Google / privacidad:** Maid desde F-Droid. Sin dependencia de Play Services.
+- **Teléfono con 8 GB de RAM:** PocketPal AI o Maid con Qwen3 1.7B o SmolLM2 1.7B.
+- Si tienes un teléfono Snapdragon y principalmente quieres chat sin conexión, ejecuta tanto MLC Chat como PocketPal AI (para trabajo más extenso con modelos no disponibles en la biblioteca de MLC Chat). Son apps independientes, así que puedes instalar ambas.
+- **El chipset de tu teléfono determina qué rutas de GPU y NPU puede usar una app.** Snapdragon, MediaTek Dimensity y Google Tensor usan software de GPU y de motor de IA distinto, así que consulta el README o la ficha de la tienda de una app para ver los chips que menciona. PromptQuorum no midió ningú
+- Según la documentación de Android de MLC, el APK de demostración está compilado para el Samsung S23 (Snapdragon 8 Gen 2) y requiere un teléfono físico con GPU móvil.
+- Oppo Find X8 Pro, Vivo X200 Pro
+- Galaxy S24 Ultra, OnePlus 12
+- **⚠️ Aviso: la app MLC Chat no recibe actualizaciones desde el 26 de septiembre de 2024 (hace más de dos años), por lo que puede estar sin mantenimiento; compruébalo antes de depender de ella. La documentación de MLC no la ofrece en Google Play, solo como APK.** **MLC Chat (Machine Learning Compilat
+- **Biblioteca de modelos:** Curada — MLC Chat incluye un conjunto de modelos precompilados optimizados para móvil. La importación de modelos personalizados está disponible pero requiere la cadena de herramientas de compilación de MLC — no es un proceso de un solo toque.
+- **Ruta de instalación:** APK desde la documentación de Android de MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), no Google Play. El APK de demostración es de septiembre de 2024 y la documentación indica que está compilado para el Samsung S23 con Snapdragon 
+- Los modelos de MLC Chat se convierten al formato propio de MLC y se integran en la app. Para un modelo fuera de su biblioteca (por ejemplo, un Mistral Small ajustado o un modelo específico de dominio), la documentación de Android de MLC describe cómo convertir el modelo y compilar tu propia app; Poc
+- **Maid es la app de LLM local para Android completamente de código abierto — construida con React Native, usando llama.cpp como backend de inferencia e instalable sin Google Play desde GitHub o F-Droid.** Soporta importación directa de GGUF desde el gestor de archivos.
+- **Biblioteca de modelos:** Según el README, cualquier archivo de modelo GGUF puede cargarse desde el almacenamiento local.
+- **Calidad de interfaz:** Editor de prompts del sistema, controles de temperatura y gestión básica del historial de chat presentes.
+- **Fiabilidad sin conexión:** Los límites en segundo plano de ROMs de fabricantes (Samsung, OnePlus) siguen aplicando.
+- **Almacenamiento:** Carga archivos GGUF desde el almacenamiento local, según el README.
+- **Ruta de instalación:** Google Play (ficha actualizada el 2 de septiembre de 2026), releases de GitHub (versión 3.0.0, 10 de marzo de 2026) y F-Droid, cuya ficha aún muestra la versión anterior 2.0.4 de abril de 2025. Código fuente en [github.com/Mobile-Artificial-Intelligence/maid](https://github.
+- Si estás en GrapheneOS o una versión de Android sin Google, Maid no tiene dependencia de Google Play Services. Descarga el APK actual desde la página de releases de GitHub y haz sideload con ADB, o usa el cliente F-Droid (su ficha aún muestra la versión anterior 2.0.4).
+- **Layla es una app de LLM local para Android pensada para principiantes: durante la configuración eliges un uso (Basic, Assistant, Friend, Roleplay, Image generation, Cloud o Expert) y Layla se configura para él, según su página de descarga.**
+- **Biblioteca de modelos:** Layla sugiere modelos durante la configuración; su web describe cargar tu propio archivo GGUF y ejecutar modelos GGUF, LiteRT-LM y ExecuTorch con control sobre las cuantizaciones y los samplers.
+- **Almacenamiento:** Layla gestiona el almacenamiento de modelos internamente.
+- **Ruta de instalación:** Google Play Store, como compra única (sin suscripción); la [página de descargas](https://www.layla-network.ai/download) del desarrollador también ofrece un APK directo gratuito con funciones limitadas.
+- Instala Termux desde F-Droid o GitHub en lugar de Google Play: Termux describe su compilación de Google Play como experimental, con funciones que faltan y errores en comparación con la compilación de F-Droid.
+- **Biblioteca de modelos:** La biblioteca completa de modelos de Ollama está disponible via `ollama pull [nombre-del-modelo]`.
+- **Uso de la GPU:** El paquete `ollama` de Termux se compila con un backend Vulkan ([script de compilación](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)); que use la GPU de tu teléfono depende del chip y del controlador, y PromptQuorum no lo ha probado.
+- **Uso de herramientas y llamadas a funciones:** Soportado a través de la API de Ollama, según la documentación de Ollama. Conecta cualquier frontend capaz de uso de herramientas a localhost:11434.
+- Ollama via Termux en un teléfono probablemente será más lento que Ollama en un escritorio con GPU dedicada, porque un teléfono tiene mucha menos memoria y capacidad de cálculo. Úsalo por conveniencia (API de bolsillo sin conexión, consultas rápidas lejos del escritorio) no por rendimiento. Para cali
+- **Biblioteca de modelos:** Conjunto curado de modelos.
+- Si trabajas con texto profesional sensible — borradores legales, notas médicas, contenido empresarial confidencial — lee primero la ficha de Seguridad de los datos y los permisos de Private AI y sigue las normas de tu organización. Para productividad general, en nuestra opinión editorial, PocketPal 
+- **En nuestra opinión editorial, PocketPal AI es la opción para la mayoría de usuarios de Android en 2026.** Combina el ecosistema completo de modelos GGUF (cualquier modelo de Hugging Face), aceleración GPU y una interfaz nativa móvil pulida.
+- **Uso de la GPU y del NPU:** El README menciona rutas CPU, GPU (OpenCL en Qualcomm Adreno para Android) y NPU (Qualcomm Hexagon) con respaldo; la ruta que se usa depende del teléfono y del modelo.
+- **Calidad de interfaz:** Navegación por gestos, gestión de conversaciones, editor de prompts del sistema, benchmarking de modelos y un panel de ajustes por modelo. Construida con React Native + llama.rn.
+- **Almacenamiento:** Los modelos se descargan dentro de la app o se añaden desde el almacenamiento local, según el README.
+- **Privacidad y licencia:** según el desarrollador, el chat, los documentos y los recuerdos se quedan en el dispositivo tras la descarga del modelo. La app envía eventos de uso e informes de fallos (sin contenido del chat, según el desarrollador).
+- **Instalación:** Google Play Store (más de 5000 descargas). Se lanzó por primera vez el 30 de marzo de 2026, así que es una app joven. Google Play lista la versión 1.0.94 (actualizada el 24 de diciembre de 2026).
+- Los datos anteriores proceden de las fichas de las tiendas, la política de privacidad y el desarrollador, que revisó nuestro texto; PromptQuorum no ha probado MemoryAI en un teléfono. Notas completas: [análisis de MemoryAI](/es/power-local-llm/memoryai-review).
+- **Funciones:** chat con entrada de imagen y voz. Las puntuaciones de modelos de la página del desarrollador salen de sus propias pruebas, no de las nuestras.
+- **Precio y actualización:** instalación de pago (3,99 $ en la Play Store de EE. UU. el 26 de diciembre de 2026; los precios en tu país pueden variar; otros países tienen precio local). Última actualización el 24 de diciembre de 2026, más de 1000 descargas. No se publica número de versión.
+- **Privacidad y contenido:** el aviso de privacidad del desarrollador dice que no se recopila nada con un modelo local, pero la ficha de seguridad de los datos de Play también indica la ubicación como posiblemente compartida. Las respuestas de ejemplo de la página de modelos del desarrollador incluye
+- Los datos anteriores proceden de la ficha de Play y de las páginas del desarrollador; PromptQuorum no ha probado Laria en un teléfono. Notas completas: [análisis de Laria](/es/power-local-llm/laria-review).
+- **Mobile LM Server (título en Play «Mobile LM Server: LM Studio AI») ejecuta modelos en el teléfono y ofrece un servidor API compatible con OpenAI y Ollama.**
+- **Actualización y alcance:** versión 1.2.2, actualizada el 25 de diciembre de 2026, Android 8.0+, más de 1000 descargas, valoración de 3,5 con 54 opiniones.
+- **Privacidad y licencia:** la política de privacidad dice que los prompts y las respuestas nunca se suben, pero cita eventos de inicio y de modelo, registros de fallos y la ubicación aproximada para mostrar anuncios; la ficha de seguridad de los datos dice «No se recopilan datos», aunque indica la u
+- Los datos anteriores proceden de la ficha de Play y de la política de privacidad del desarrollador; PromptQuorum no ha probado Mobile LM Server en un teléfono. Notas completas: [análisis de Mobile LM Server](/es/power-local-llm/chaterminal-review).
+- **Precio y actualización:** instalación gratuita, sin anuncios según la descripción. Versión 1.0, actualizada el 11 de septiembre de 2026 (106 días antes del 26 de diciembre de 2026, por lo que podría estar sin mantenimiento), Android 7.0+ (64 bits), más de 1000 instalaciones.
+- Los datos anteriores proceden de la ficha de Play y de las páginas del desarrollador; PromptQuorum no ha probado On Device LLM en un teléfono. Notas completas: [análisis de On Device LLM](/es/power-local-llm/on-device-llm-review).
+- **Vía de instalación:** Google Play o el APK de las versiones de GitHub. La versión 4.3.5 se publicó el 21 de diciembre de 2026; la ficha de Play muestra más de 50 000 descargas.
+- Los datos anteriores proceden de la ficha de Play y del sitio web, la política de privacidad y el repositorio de GitHub del desarrollador; PromptQuorum no ha probado Conduit en un teléfono. Notas completas: [reseña de Conduit](/es/power-local-llm/conduit-review).
+- **Requisitos y precio:** Android 10 o posterior según el desarrollador. Skales es gratis para uso privado, educación y empresas de hasta dos personas; la ficha de Google Play (leída el 26 de diciembre de 2026) muestra la app móvil como gratuita de instalar, con más de 1000 descargas.
+- **Vía de instalación:** Google Play. La app móvil se actualizó por última vez en Google Play el 24 de noviembre de 2026 (versión móvil 2.9.70); la versión de escritorio 12.9.70 se publicó el 24 de noviembre de 2026.
+- Los datos anteriores proceden del sitio web, el aviso de privacidad, la licencia y el repositorio de GitHub del desarrollador; PromptQuorum no ha probado Skales en un teléfono. Notas completas: [reseña de Skales](/es/power-local-llm/skales-review).
+- **Instalación:** APK firmado desde [prefy.com/download/android](https://prefy.com/download/android) o la app web en [cloud.prefy.com](https://cloud.prefy.com); la página de descarga no enlaza ninguna ficha de Google Play. La entrada más reciente del registro de cambios es del 13 de diciembre de 2026
+- Los datos anteriores proceden del sitio web, la política de privacidad y el registro de cambios del fabricante; PromptQuorum no ha probado Prefy en un teléfono. Notas completas: [reseña de Prefy](/es/power-local-llm/prefy-review).
+- **Instalación:** Google Play; la ficha muestra una actualización el 23 de diciembre de 2026.
+- Los datos proceden de la ficha de Play, la web y la política de privacidad del fabricante; PromptQuorum no ha probado Zero1LLM en un teléfono. Notas completas: [reseña de Zero1LLM](/es/power-local-llm/zero1llm-review).
+- **Requisitos y precio:** Android 7.0 o posterior según el README. Gratis; el APK viene de las versiones de GitHub, y PromptQuorum no encontró ficha en Google Play el 26 de diciembre de 2026.
+- **Seguridad:** El [modelo de seguridad](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md) indica que `python_exec` no es un entorno aislado, que la inyección de prompts no está resuelta y que las claves de API se guardan en texto plano.
+- **Licencia y responsable:** no hemos encontrado un repositorio público de código fuente. Cada modelo tiene su propia licencia. Ni la política de privacidad ni las [condiciones de uso](https://llm.chinesepowered.com/terms.html) nombran una empresa; Google Play indica Chinese Powered Labs como desarro
+- La fragmentación de Android significa que una app de LLM local puede funcionar bien en un teléfono y bloquearse a mitad de la inferencia en otro, no por la app o el modelo, sino porque la política de eliminación en segundo plano de cada fabricante termina el proceso para ahorrar batería. Cada fabric
+- **Asignación de RAM:** Android no garantiza una asignación de memoria a las apps de terceros. Si el sistema necesita RAM, elimina procesos en segundo plano — incluidos los procesos de inferencia. Con 12 GB de RAM hay más margen. En teléfonos con 8 GB de RAM, lanzar cualquier otra app durante la infe
+- **Eliminación en segundo plano de OnePlus OxygenOS:** También se informa ampliamente de que es agresiva ([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). Ve a Ajustes → Batería → Optimización de batería, encuentra la app de LLM y ponla en "No optimizar". Adicionalmente, fija la app en la vis
+- **Pixel (más cercano a AOSP):** El comportamiento en segundo plano suele ser más fácil de predecir que en los otros fabricantes citados aquí. Aun así se recomienda la exclusión del optimizador de batería para sesiones muy largas.
+- No dependas del comportamiento en segundo plano predeterminado de Android para ninguna app de LLM local. En dispositivos Samsung y OnePlus, la política predeterminada puede interrumpir las sesiones de inferencia largas a menos que explícitamente añadas la app a la lista blanca en los ajustes de opti
+- **El ecosistema de sideloading y Termux de Android da a los usuarios de Android acceso a herramientas de IA local que no existen en iOS.** Esta es una diferencia práctica entre Android e iPhone para el uso de IA local en 2026.
+- **Sideloading con ADB:** Los usuarios avanzados pueden hacer sideload de APKs directamente via Android Debug Bridge (`adb install [app.apk]`). Esto permite instalar apps cuya ficha de Play Store está restringida por región o ha sido eliminada. Instala APK solo desde la página oficial de versiones de
+- **Ventaja de las ROM personalizadas:** Los usuarios de LineageOS, GrapheneOS y CalyxOS pueden desactivar Google Play completamente y usar F-Droid + ADB como sus únicas rutas de instalación de apps. No existe equivalente en iOS.
+- **Instalar Termux desde Google Play.** Termux describe su compilación de Google Play como experimental, con funciones que faltan y errores en comparación con la compilación de F-Droid, y recomienda F-Droid o GitHub a la mayoría de los usuarios. Instala Termux desde F-Droid o GitHub antes de ejecutar
+- **Omitir la lista blanca de optimización de batería en Samsung.** Según numerosos informes, los teléfonos Galaxy eliminan los procesos en segundo plano de forma agresiva ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Una generación larga puede ser interrumpida por la política de eliminaci
+- **Descargar modelos demasiado grandes para el dispositivo.** Un modelo 7B Q4_K_M (~4.7 GB) requiere ~6 GB de RAM disponible. En un teléfono de 12 GB con la sobrecarga del sistema, esto es ajustado. En un teléfono de 8 GB, hará que la app falle por OOM a mitad de la generación. Usa Phi-4 Mini (3.8B, 
+- Sí, el Pixel 9 Pro tiene 16 GB de RAM — margen suficiente para ejecutar un modelo 7B Q4_K_M (~4.7 GB de peso del modelo) con RAM del sistema aún disponible. Usa PocketPal AI o Maid con un GGUF de 7B para este caso de uso. Espera respuestas más lentas que con modelos más pequeños; para respuestas más
+- Depende de la app. La documentación de Android de MLC describe la ejecución en GPU para MLC Chat, y el README de PocketPal AI menciona rutas NPU Qualcomm Hexagon. Las demás fichas de esta guía no describen uso del NPU, así que consulta la documentación de cada app para tu chip.
+- Sí, en variantes con 8 GB de RAM. El Galaxy S22 ejecuta Snapdragon 8 Gen 1 (o Exynos 2200 en algunas regiones). PocketPal AI y Maid con Qwen3 1.7B o SmolLM2 1.7B son el punto de partida sensato. Phi-4 Mini (3.8B) es factible pero ajustado con 8 GB de RAM — cierra todas las demás apps primero. El APK
+- Los límites en segundo plano son el mayor problema de fiabilidad para las apps de LLM local en Android. Ollama via Termux es vulnerable a las políticas de eliminación en segundo plano de Samsung y OnePlus a menos que Termux esté explícitamente en la lista blanca en los ajustes de optimización de bat
+- Sí, desde cualquier app — copia la respuesta de IA y pégala en cualquier lugar.
+- En nuestra opinión editorial, PocketPal AI es la más sencilla para empezar: su README describe cómo buscar y descargar modelos GGUF de Hugging Face dentro de la app, o añadir uno desde el almacenamiento local. Maid encaja con usuarios que quieren gestionar archivos GGUF manualmente a través del sist
+- Solo si tu dispositivo tiene suficiente RAM para ambos modelos más la sobrecarga del sistema operativo Android. En un Pixel 9 Pro de 16 GB: dos modelos Phi-4 Mini (2.5 GB cada uno) dejan unos 10 GB para Android y las demás apps: caben, aunque Android aún puede cerrar apps en segundo plano. En la prá
+- En parte. PocketPal AI, MLC Chat y Layla también tienen versión para iOS, pero Maid es solo para Android, y un servidor de API local vía Termux (Ollama vía Termux) no es posible en iOS debido al sandboxing de aplicaciones de Apple. Si tienes iPhone, consulta la guía [Mejores apps de LLM local para i
+- ¿Existe una app Private LLM para Android?
+- La web del fabricante no menciona ninguna versión para Android: [Private LLM](https://privatellm.app) se ofrece para iPhone, iPad y Mac (web leída el 26 de diciembre de 2026), y nuestra [reseña de Private LLM](/es/power-local-llm/private-llm-review) indica las mismas plataformas. En un teléfono Andr
+- ¿Qué apps de Android de esta guía son de código abierto y dónde está el código?
+- Estos proyectos publican su código fuente en GitHub; la licencia es la que muestra cada repositorio el 26 de diciembre de 2026: [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/
+- [Mejores apps de dictado sin conexión para Android](/es/power-local-llm/best-offline-dictation-apps-for-android) — apps de voz a texto y dictado que funcionan sin conexión en un teléfono.
+- [Mejores asistentes personales de IA local para Android](/es/power-local-llm/best-local-ai-personal-assistants-for-android) — apps de IA local para tareas y mensajes en un teléfono.
+- [Mejores apps locales de chat con documentos para Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android) — apps para hacer preguntas sobre tus propios archivos desde un teléfono.
+- Las mejores apps de LLM local para Android: 6 apps privadas comparadas
+- Os melhores apps de LLM local para Android: 6 apps privados comparados
+- LLM local no Android: 6 apps privados comparados
+- **A PromptQuorum não executou estes apps para esta página; as recomendações seguem a ficha da loja, o README ou a documentação de cada app. ⚠️ Segundo a documentação Android da MLC, o MLC Chat executa os modelos na GPU do celular, mas o APK dele para Android não recebe atualização desde 26 de setemb
+- Rode um LLM local e privado no Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat e Ollama via Termux, comparados pela documentação de cada app.
+- IA local no Android: PocketPal AI para a maioria, Maid para GGUF, Ollama via Termux para avançados, MLC Chat na GPU (sem atualização desde 2024).
+- **O PocketPal AI é a nossa escolha para a maioria dos usuários Android: qualquer modelo GGUF, interface refinada, downloads do Hugging Face. ⚠️ O MLC Chat, a opção baseada em GPU, não recebe atualização desde 26 de setembro de 2024 e pode estar sem manutenção: confira.**
+- O PocketPal AI é a nossa escolha para a maioria dos usuários: amplo suporte a GGUF, interface refinada e downloads do Hugging Face. Segundo a documentação Android da MLC, o MLC Chat executa os modelos na GPU do celular, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024 
+- MLC Chat — roda na GPU do celular, segundo a documentação Android da MLC. Só APK, sem atualização do app desde 26 de setembro de 2024 (pode estar sem manutenção).
+- PocketPal AI — nossa escolha para a maioria: suporte a GGUF, interface refinada, integração com Hugging Face.
+- Ollama via Termux — para usuários avançados: ecossistema Ollama completo, uso de ferramentas, API compatível com OpenAI no dispositivo.
+- Maid — a escolha de código aberto: distribuição F-Droid, sem dependência do Google Play, importação GGUF direta via gerenciador de arquivos.
+- Layla — para iniciantes: downloads de modelos curados, integração simples, sem terminal necessário.
+- A apresentação cobre: 6 apps de LLM local para Android comparados, comparativo de chipsets (Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), guia de seleção de app por caso de uso, soluções para os limites em segundo plano do Android e 6 erros comuns a evitar. Baixe o PDF como cartão de 
+- **Segundo a documentação Android da MLC, o MLC Chat executa os modelos na GPU do celular.** O próprio app não recebe atualização desde 26 de setembro de 2024 e pode estar sem manutenção: confira antes de depender dele.
+- **Na nossa avaliação editorial, o PocketPal AI é a escolha para a maioria dos usuários de Android.** Ele suporta o ecossistema GGUF completo, integra-se com o Hugging Face para downloads de modelos e tem uma interface nativa móvel refinada.
+- **Maid é a escolha F-Droid / sem Google.** Sem dependência da Play Store, sem conta Google necessária e com importação GGUF direta do gerenciador de arquivos. Adequada para usuários de Android que evitam os serviços do Google.
+- **O MemoryAI é a escolha para documentos, uma memória editável ou uma criança usando o celular.** É gratuito e offline, traz Modo Criança com PIN e importação de GGUF e o Google Play lista a versão 1.0.94.
+- **O Laria é a opção paga para ter modelos locais e endpoints na nuvem em um só app.** Custa US$ 3,99 na loja dos EUA (26 de dezembro de 2026), e a página do desenvolvedor mostra conteúdo de exemplo explícito.
+- **O Mobile LM Server é a opção para uma API no estilo OpenAI ou Ollama no celular.** Instala de graça, com anúncios e compras no app, e a política de privacidade e o cartão de segurança dos dados divergem sobre a localização.
+- **Os limites em segundo plano do Android são o maior problema de usabilidade.** Segundo muitos relatos, o Android encerra agressivamente os processos em segundo plano na maioria das ROMs de fabricantes (especialmente Samsung, OnePlus e Xiaomi). Os apps que fazem inferência ativa precisam estar fixad
+- **Modelo recomendado para Android de 12 GB:** Phi-4 Mini (3.8B, ~2.5 GB em Q4_K_M).
+- **Modelo recomendado para Android de 8 GB:** Qwen3 1.7B ou SmolLM2 1.7B; Gemma 3 1B para dispositivos muito limitados.
+- **Play Store vs F-Droid:** Layla, PocketPal AI e Private AI estão no Google Play. O MLC Chat é baixado como APK pela documentação Android da MLC. Maid está no Google Play, no GitHub e no F-Droid. Ollama via Termux funciona melhor com o Termux do F-Droid ou do GitHub.
+- **Só quer uma resposta rápida sobre qual app instalar?** Veja as [escolhas rápidas de apps LLM para Android](/pt/prompt-bites/best-local-llm-apps-android) — MLC Chat, Pocketpal e Termux + Ollama em resumo.
+- **Esta comparação segue a ficha da loja, o README ou a documentação de cada app; a PromptQuorum não executou os apps nem mediu sua velocidade.** A documentação Android da MLC descreve execução em GPU para o MLC Chat; o README do PocketPal AI cita caminhos CPU, GPU (OpenCL na Qualcomm Adreno para And
+- Segundo a documentação Android da MLC, o MLC Chat roda na GPU do celular, mas o APK dele para Android não recebe atualização desde 26 de setembro de 2024.
+- Chat na GPU (APK instalado manualmente)
+- Google Play, GitHub, F-Droid
+- A maioria dos usuários — interface refinada + ecossistema GGUF completo
+- Escolha o MLC Chat se você quer execução na GPU do celular e aceita instalar manualmente um APK sem atualização desde setembro de 2024. Escolha o PocketPal AI se você quer um app versátil com amplo suporte a modelos GGUF e uma interface refinada. Escolha Ollama via Termux se você quer uma API de IA 
+- **Celular Snapdragon:** Segundo a documentação Android da MLC, o APK de demonstração é compilado para o Samsung S23 (Snapdragon 8 Gen 2). Comece com o MLC Chat somente se aceitar instalar manualmente um APK sem atualização desde setembro de 2024; caso contrário, comece com o PocketPal AI. Se você pr
+- **Qualquer Android, personalização em primeiro lugar:** Ollama via Termux + um front-end de chat conectado ao servidor Ollama local é uma configuração capaz. Requer ~30 minutos de trabalho no terminal, mas dá acesso a API compatível com OpenAI, uso de ferramentas e toda a biblioteca de modelos do Ol
+- **Celular sem Google / privacidade:** Maid pelo F-Droid. Sem dependência do Play Services.
+- **Celular com 8 GB de RAM:** PocketPal AI ou Maid com Qwen3 1.7B ou SmolLM2 1.7B.
+- Se você tem um celular Snapdragon e quer principalmente chat offline, execute tanto o MLC Chat quanto o PocketPal AI (para trabalho mais extenso com modelos não disponíveis na biblioteca do MLC Chat). São apps independentes, então você pode instalar os dois.
+- **O chipset do seu celular determina quais caminhos de GPU e NPU um app pode usar.** Snapdragon, MediaTek Dimensity e Google Tensor usam software de GPU e de mecanismo de IA diferentes, então confira o README ou a ficha da loja de um app para ver os chips que ele cita. A PromptQuorum não mediu nenhu
+- Segundo a documentação Android da MLC, o APK de demonstração é compilado para o Samsung S23 (Snapdragon 8 Gen 2) e exige um celular físico com GPU móvel.
+- Oppo Find X8 Pro, Vivo X200 Pro
+- Galaxy S24 Ultra, OnePlus 12
+- **⚠️ Aviso: o app MLC Chat não recebe atualizações desde 26 de setembro de 2024 (há mais de dois anos) e pode estar sem manutenção; verifique antes de depender dele. A documentação da MLC não o oferece no Google Play, apenas como APK.** **O MLC Chat (Machine Learning Compilation Chat) é o app Androi
+- **Biblioteca de modelos:** Curada — o MLC Chat inclui um conjunto de modelos pré-compilados otimizados para celular. A importação de modelos personalizados está disponível, mas requer a cadeia de ferramentas de compilação do MLC — não é um processo de um único toque.
+- **Caminho de instalação:** APK pela documentação Android da MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html)), não pelo Google Play. O APK de demonstração é de setembro de 2024 e a documentação diz que ele é compilado para o Samsung S23 com Snapdragon 8 Gen 2. 
+- Os modelos do MLC Chat são convertidos para o formato próprio do MLC e incluídos no app. Para um modelo fora da sua biblioteca (por exemplo, um Mistral Small com fine-tuning ou um modelo específico de domínio), a documentação Android do MLC descreve como converter o modelo e compilar o seu próprio a
+- **Maid é o app de LLM local para Android totalmente de código aberto — construído com React Native, usando llama.cpp como backend de inferência e instalável sem o Google Play a partir do GitHub ou do F-Droid.** Ele suporta importação direta de GGUF do gerenciador de arquivos.
+- **Biblioteca de modelos:** Segundo o README, qualquer arquivo de modelo GGUF pode ser carregado do armazenamento local.
+- **Qualidade da interface:** Editor de prompt do sistema, controles de temperatura e gerenciamento básico do histórico de chat estão presentes.
+- **Confiabilidade offline:** Os limites em segundo plano de ROMs de fabricantes (Samsung, OnePlus) ainda se aplicam.
+- **Armazenamento:** Carrega arquivos GGUF do armazenamento local, segundo o README.
+- **Caminho de instalação:** Google Play (página atualizada em 2 de setembro de 2026), releases do GitHub (versão 3.0.0, 10 de março de 2026) e F-Droid, cuja página ainda mostra a versão anterior 2.0.4 de abril de 2025. Código-fonte em [github.com/Mobile-Artificial-Intelligence/maid](https://github.co
+- Se você está no GrapheneOS ou em uma versão de Android sem Google, o Maid não tem dependência do Google Play Services. Baixe o APK atual da página de releases do GitHub e faça sideload com ADB, ou use o cliente F-Droid (a página dele ainda mostra a versão anterior 2.0.4).
+- **O Layla é um app de LLM local para Android amigável para iniciantes: durante a configuração você escolhe um uso (Basic, Assistant, Friend, Roleplay, Image generation, Cloud ou Expert) e o Layla se configura para ele, segundo a página de download.**
+- **Biblioteca de modelos:** O Layla sugere modelos durante a configuração; o site dele descreve carregar seu próprio arquivo GGUF e executar modelos GGUF, LiteRT-LM e ExecuTorch com controle sobre quantizações e samplers.
+- **Armazenamento:** A Layla gerencia o armazenamento de modelos internamente.
+- **Caminho de instalação:** Google Play Store, como compra única (sem assinatura); a [página de download](https://www.layla-network.ai/download) do desenvolvedor também oferece um APK direto gratuito com recursos limitados.
+- Instale o Termux pelo F-Droid ou pelo GitHub em vez do Google Play: o Termux descreve a compilação do Google Play como experimental, com funções ausentes e erros em comparação com a compilação do F-Droid.
+- **Biblioteca de modelos:** A biblioteca completa de modelos do Ollama está disponível via `ollama pull [nome-do-modelo]`.
+- **Uso da GPU:** O pacote `ollama` do Termux é compilado com um backend Vulkan ([script de compilação](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)); se ele usa a GPU do seu celular depende do chip e do driver, e a PromptQuorum não testou isso.
+- **Uso de ferramentas e chamadas de funções:** Suportado pela API do Ollama, segundo a documentação do Ollama. Conecte qualquer frontend capaz de uso de ferramentas a localhost:11434.
+- Ollama via Termux em um celular provavelmente será mais lento que o Ollama em um desktop com GPU dedicada, já que um celular tem muito menos memória e poder de processamento. Use-o pela conveniência (API de bolso offline, consultas rápidas longe da mesa), não pelo desempenho. Para qualidade de model
+- **Biblioteca de modelos:** Conjunto curado de modelos.
+- Se você lida com textos profissionais sensíveis — minutas jurídicas, anotações médicas, conteúdo empresarial confidencial — leia primeiro a seção Segurança dos dados e as permissões do Private AI e siga as regras da sua organização. Para produtividade geral, na nossa avaliação editorial, o PocketPal
+- **Na nossa avaliação editorial, o PocketPal AI é a escolha para a maioria dos usuários de Android em 2026.** Ele combina o ecossistema completo de modelos GGUF (qualquer modelo do Hugging Face), aceleração GPU e uma interface nativa móvel refinada.
+- **Uso da GPU e do NPU:** O README cita caminhos CPU, GPU (OpenCL na Qualcomm Adreno para Android) e NPU (Qualcomm Hexagon) com alternativa de reserva; o caminho usado depende do celular e do modelo.
+- **Qualidade da interface:** Navegação por gestos, gerenciamento de conversas, editor de prompt do sistema, benchmarking de modelos e um painel de configurações por modelo. Construído com React Native + llama.rn.
+- **Armazenamento:** Os modelos são baixados dentro do app ou adicionados a partir do armazenamento local, segundo o README.
+- **Privacidade e licença:** segundo o desenvolvedor, conversas, documentos e memórias ficam no dispositivo depois do download do modelo. O app envia eventos de uso e relatórios de falhas (sem conteúdo das conversas, segundo o desenvolvedor).
+- **Instalação:** Google Play Store (mais de 5 mil downloads). Lançado em 30 de março de 2026, portanto é um app jovem. O Google Play lista a versão 1.0.94 (atualizada em 24 de dezembro de 2026).
+- Os dados acima vêm das páginas das lojas, da política de privacidade e do desenvolvedor, que revisou o nosso texto; a PromptQuorum não testou o MemoryAI em um celular. Notas completas: [análise do MemoryAI](/pt/power-local-llm/memoryai-review).
+- **Recursos:** chat com entrada de imagem e voz. As pontuações de modelos na página do desenvolvedor vêm de seus próprios benchmarks, não dos nossos.
+- **Preço e atualização:** instalação paga (US$ 3,99 na Play Store dos EUA em 26 de dezembro de 2026; os preços no Brasil podem variar; outros países têm preço local). Última atualização em 24 de dezembro de 2026, mais de 1 mil downloads. Nenhum número de versão é divulgado.
+- **Privacidade e conteúdo:** o aviso de privacidade do desenvolvedor diz que nada é coletado com um modelo local, mas o cartão de segurança dos dados do Play também lista a localização como possivelmente compartilhada. Respostas de exemplo na página de modelos do desenvolvedor incluem textos de compa
+- Os dados acima vêm da ficha do Play e das páginas do desenvolvedor; a PromptQuorum não testou o Laria em um celular. Notas completas: [análise do Laria](/pt/power-local-llm/laria-review).
+- **O Mobile LM Server (título no Play “Mobile LM Server: LM Studio AI”) executa modelos no celular e oferece um servidor de API compatível com OpenAI e Ollama.**
+- **Atualização e alcance:** versão 1.2.2, atualizada em 25 de dezembro de 2026, Android 8.0+, mais de 1 mil downloads, nota 3,5 em 54 avaliações.
+- **Privacidade e licença:** a política de privacidade diz que prompts e respostas nunca são enviados, mas lista eventos de abertura e de modelo, registros de falhas e localização aproximada para exibição de anúncios; o cartão de segurança dos dados diz “Nenhum dado coletado”, mas lista a localização 
+- Os dados acima vêm da ficha do Play e da política de privacidade do desenvolvedor; a PromptQuorum não testou o Mobile LM Server em um celular. Notas completas: [análise do Mobile LM Server](/pt/power-local-llm/chaterminal-review).
+- **Preço e atualização:** instalação gratuita, sem anúncios segundo a descrição. Versão 1.0, atualizada em 11 de setembro de 2026 (106 dias antes de 26 de dezembro de 2026, então pode estar sem manutenção), Android 7.0+ (64 bits), mais de 1.000 instalações.
+- Os dados acima vêm da ficha do Play e das páginas do desenvolvedor; a PromptQuorum não testou o On Device LLM em um celular. Notas completas: [análise do On Device LLM](/pt/power-local-llm/on-device-llm-review).
+- **Caminho de instalação:** Google Play ou o APK das versões do GitHub. A versão 4.3.5 foi lançada em 21 de dezembro de 2026; a página do Play mostra mais de 50 mil downloads.
+- Os dados acima vêm da página do Play e do site, da política de privacidade e do repositório do GitHub do desenvolvedor; a PromptQuorum não testou o Conduit em um celular. Notas completas: [análise do Conduit](/pt/power-local-llm/conduit-review).
+- **Requisitos e preço:** Android 10 ou superior segundo o desenvolvedor. O Skales é gratuito para uso privado, educação e empresas de até duas pessoas; a página do Google Play (lida em 26 de dezembro de 2026) mostra o app para celular como gratuito para instalar, com mais de 1 mil downloads.
+- **Caminho de instalação:** Google Play. O app para celular foi atualizado pela última vez no Google Play em 24 de novembro de 2026 (versão móvel 2.9.70); a versão para desktop 12.9.70 foi lançada em 24 de novembro de 2026.
+- Os dados acima vêm do site, do aviso de privacidade, da licença e do repositório do GitHub do desenvolvedor; a PromptQuorum não testou o Skales em um celular. Notas completas: [análise do Skales](/pt/power-local-llm/skales-review).
+- **Instalação:** APK assinado em [prefy.com/download/android](https://prefy.com/download/android) ou o app web em [cloud.prefy.com](https://cloud.prefy.com); a página de download não traz link para uma página no Google Play. A entrada mais recente do registro de mudanças é de 13 de dezembro de 2026.
+- Os dados acima vêm do site, da política de privacidade e do registro de mudanças do fabricante; a PromptQuorum não testou o Prefy em um celular. Notas completas: [análise do Prefy](/pt/power-local-llm/prefy-review).
+- **Instalação:** Google Play; a ficha mostra atualização em 23 de dezembro de 2026.
+- Os dados vêm da ficha do Play, do site e da política de privacidade do fabricante; a PromptQuorum não testou o Zero1LLM em um celular. Notas completas: [análise do Zero1LLM](/pt/power-local-llm/zero1llm-review).
+- **Requisitos e preço:** Android 7.0 ou superior segundo o README. Grátis; o APK vem das versões do GitHub, e a PromptQuorum não encontrou página no Google Play em 26 de dezembro de 2026.
+- **Segurança:** O [modelo de segurança](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md) diz que `python_exec` não é um sandbox, que a injeção de prompt não está resolvida e que as chaves de API são armazenadas em texto puro.
+- **Licença e responsável:** não encontramos repositório público de código-fonte. Cada modelo tem sua própria licença. Nem a política de privacidade nem os [termos de uso](https://llm.chinesepowered.com/terms.html) citam uma empresa; o Google Play indica Chinese Powered Labs como desenvolvedor.
+- A fragmentação do Android significa que um app de LLM local pode funcionar bem em um celular e travar no meio da inferência em outro, não por causa do app ou do modelo, mas porque a política de encerramento em segundo plano de cada fabricante termina o processo para economizar bateria. Cada fabrican
+- **Alocação de RAM:** O Android não garante uma alocação de memória aos apps de terceiros. Se o sistema precisa de RAM, ele encerra processos em segundo plano — incluindo os processos de inferência. Com 12 GB de RAM há mais margem. Em celulares com 8 GB de RAM, abrir qualquer outro app durante a infe
+- **Encerramento em segundo plano do OnePlus OxygenOS:** Também é amplamente relatada como agressiva ([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). Vá até Configurações → Bateria → Otimização de bateria, encontre o app de LLM e defina-o como "Não otimizar". Adicionalmente, fixe o app na vis
+- **Pixel (mais próximo do AOSP):** O comportamento em segundo plano costuma ser mais fácil de prever do que nos outros fabricantes citados aqui. Ainda assim, a exclusão do otimizador de bateria é recomendada para sessões muito longas.
+- Não dependa do comportamento em segundo plano padrão do Android para nenhum app de LLM local. Em dispositivos Samsung e OnePlus, a política padrão pode interromper as sessões de inferência longas a menos que você adicione explicitamente o app à lista de exceções nas configurações de otimização de ba
+- **O ecossistema de sideloading e Termux do Android dá aos usuários de Android acesso a ferramentas de IA local que não existem no iOS.** Esta é uma diferença prática entre Android e iPhone para o uso de IA local em 2026.
+- **Sideloading com ADB:** Usuários avançados podem fazer sideload de APKs diretamente via Android Debug Bridge (`adb install [app.apk]`). Isso permite instalar apps cuja listagem na Play Store é restrita por região ou foi removida. Instale APKs apenas da página oficial de versões do projeto e confira
+- **Vantagem das ROMs personalizadas:** Os usuários de LineageOS, GrapheneOS e CalyxOS podem desativar o Google Play completamente e usar F-Droid + ADB como seus únicos caminhos de instalação de apps. Não existe equivalente no iOS.
+- **Instalar o Termux pelo Google Play.** O Termux descreve a compilação do Google Play como experimental, com funções ausentes e erros em comparação com a compilação do F-Droid, e recomenda o F-Droid ou o GitHub para a maioria dos usuários. Instale o Termux pelo F-Droid ou pelo GitHub antes de execut
+- **Pular a lista de exceções de otimização de bateria na Samsung.** Segundo muitos relatos, os celulares Galaxy encerram os processos em segundo plano de forma agressiva ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). Uma geração longa pode ser interrompida pela política de encerramento em 
+- **Baixar modelos grandes demais para o dispositivo.** Um modelo 7B Q4_K_M (~4.7 GB) requer ~6 GB de RAM disponível. Em um celular de 12 GB com a sobrecarga do sistema, isso é apertado. Em um celular de 8 GB, ele encerrará o app por OOM no meio da geração. Use o Phi-4 Mini (3.8B, ~2.5 GB) em disposit
+- Sim, o Pixel 9 Pro tem 16 GB de RAM — margem suficiente para executar um modelo 7B Q4_K_M (~4.7 GB de peso do modelo) com RAM do sistema ainda disponível. Use o PocketPal AI ou o Maid com um GGUF de 7B para este caso de uso. Espere respostas mais lentas que com modelos menores; para respostas mais r
+- Depende do app. A documentação Android da MLC descreve execução em GPU para o MLC Chat, e o README do PocketPal AI cita caminhos NPU Qualcomm Hexagon. As demais fichas deste guia não descrevem uso do NPU, então confira a documentação de cada app para o seu chip.
+- Sim, em variantes com 8 GB de RAM. O Galaxy S22 roda o Snapdragon 8 Gen 1 (ou Exynos 2200 em algumas regiões). PocketPal AI e Maid com Qwen3 1.7B ou SmolLM2 1.7B são o ponto de partida sensato. O Phi-4 Mini (3.8B) é viável, mas apertado com 8 GB de RAM — feche todos os outros apps primeiro. O APK de
+- Os limites em segundo plano são o maior problema de confiabilidade para os apps de LLM local no Android. Ollama via Termux é vulnerável às políticas de encerramento em segundo plano da Samsung e da OnePlus a menos que o Termux esteja explicitamente na lista de exceções nas configurações de otimizaçã
+- Sim, a partir de qualquer app — copie a resposta da IA e cole em qualquer lugar.
+- Na nossa avaliação editorial, o PocketPal AI é o mais simples para começar: o README dele descreve como buscar e baixar modelos GGUF do Hugging Face dentro do app, ou adicionar um do armazenamento local. O Maid combina com usuários que querem gerenciar arquivos GGUF manualmente pelo sistema de arqui
+- Só se o seu dispositivo tiver RAM suficiente para ambos os modelos mais a sobrecarga do sistema operacional Android. Em um Pixel 9 Pro de 16 GB: dois modelos Phi-4 Mini (2.5 GB cada) deixam cerca de 10 GB para o Android e os demais apps: cabe, embora o Android ainda possa encerrar apps em segundo pl
+- Em parte. PocketPal AI, MLC Chat e Layla também têm versão para iOS, mas o Maid é só para Android, e um servidor de API local via Termux (Ollama via Termux) não é possível no iOS por causa do sandboxing de apps da Apple. Se você usa iPhone, veja o guia [Melhores Apps de LLM Local para iPhone](/pt/po
+- Existe um app Private LLM para Android?
+- O site do fabricante não cita nenhuma versão para Android: o [Private LLM](https://privatellm.app) é oferecido para iPhone, iPad e Mac (site lido em 26 de dezembro de 2026), e a nossa [análise do Private LLM](/pt/power-local-llm/private-llm-review) lista as mesmas plataformas. Em um celular Android,
+- Quais apps de Android deste guia são de código aberto e onde está o código?
+- Estes projetos publicam o código-fonte no GitHub; a licença é a exibida em cada repositório em 26 de dezembro de 2026: [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/mlc-llm),
+- [Melhores apps de ditado offline para Android](/pt/power-local-llm/best-offline-dictation-apps-for-android) — apps de voz para texto e ditado que funcionam offline no celular.
+- [Melhores assistentes pessoais de IA local para Android](/pt/power-local-llm/best-local-ai-personal-assistants-for-android) — apps de IA local para tarefas e mensagens no celular.
+- [Melhores apps locais de chat com documentos para Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android) — apps para fazer perguntas sobre os seus próprios arquivos no celular.
+- Os melhores apps de LLM local para Android: 6 apps privados comparados
+- أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩: مقارنة ⁨6⁩ تطبيقات خاصة
+- ⁨LLM⁩ محلي على ⁨Android⁩: مقارنة ⁨6⁩ تطبيقات خاصة
+- **لم تُشغّل PromptQuorum هذه التطبيقات لأجل هذه الصفحة؛ تتبع الترشيحات صفحة المتجر أو ملف README أو وثائق كل تطبيق. ⚠️ بحسب وثائق Android من MLC يشغّل MLC Chat النماذج على GPU الهاتف، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024 (أكثر من عامين)، لذا قد يكون التطبيق متوقفا
+- شغّل نموذجاً لغوياً محلياً وخاصاً على Android: PocketPal AI وMaid وLayla وPrivate AI وMLC Chat وOllama عبر Termux، مقارنة بحسب وثائق كل تطبيق.
+- الذكاء الاصطناعي المحلي على Android: PocketPal AI لمعظم المستخدمين، وMaid لـ GGUF، وOllama عبر Termux للمتقدمين، وMLC Chat على GPU (دون تحديث للتطبيق منذ 2024).
+- **نرشّح PocketPal AI لمعظم مستخدمي Android: أي نموذج GGUF وواجهة مصقولة وتنزيلات من Hugging Face. ⚠️ MLC Chat، الخيار القائم على GPU، لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024 وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه.**
+- نرشّح PocketPal AI لمعظم المستخدمين: دعم واسع لـ GGUF وواجهة مصقولة وتنزيلات من Hugging Face. بحسب وثائق Android من MLC يشغّل MLC Chat النماذج على GPU الهاتف، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024 وقد يكون بلا صيانة. برنامج Ollama عبر Termux يوفر المنظومة الكاملة ل
+- MLC Chat — يعمل على GPU الهاتف بحسب وثائق Android من MLC. ملف APK فقط، ولا تحديث للتطبيق منذ 26 سبتمبر 2024 (قد يكون بلا صيانة).
+- PocketPal AI — اختيارنا لمعظم المستخدمين: دعم GGUF وواجهة مصقولة وتكامل مع Hugging Face.
+- Ollama عبر Termux — للمستخدمين المتقدمين: منظومة Ollama الكاملة واستخدام الأدوات وواجهة برمجية متوافقة مع OpenAI على الجهاز.
+- Maid — خيار المصدر المفتوح: توزيع F-Droid، بلا اعتماد على Google Play، استيراد GGUF مباشر عبر مدير الملفات.
+- Layla — للمبتدئين: تنزيل نماذج منتقاة وإعداد بسيط بلا طرفية.
+- يتناول عرض الشرائح أدناه: مقارنة 6 تطبيقات LLM محلية لنظام Android، ومقارنة الشرائح (Snapdragon 8 Elite مقابل Tensor G4 مقابل MediaTek Dimensity 9400)، ودليل اختيار التطبيق حسب حالة الاستخدام، وحلول لحدود الخلفية في Android، و6 أخطاء شائعة يجب تجنبها. نزّل ملف PDF كبطاقة مرجعية للذكاء الاصطناعي المح
+- **بحسب وثائق Android من MLC يشغّل MLC Chat النماذج على GPU الهاتف.** ولم يتلقَّ التطبيق نفسه أي تحديث منذ 26 سبتمبر 2024 وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه.
+- **في تقديرنا التحريري، PocketPal AI هو الخيار لمعظم مستخدمي Android.** يدعم منظومة GGUF الكاملة، ويتكامل مع Hugging Face لتنزيل النماذج، ويمتلك واجهة مستخدم أصلية مصقولة للهاتف.
+- **Maid هو الخيار المناسب لمستخدمي F-Droid / بلا Google.** لا اعتماد على Play Store، ولا حاجة لحساب Google، واستيراد GGUF مباشر من مدير الملفات. مناسب لمستخدمي Android الذين يتجنبون خدمات Google.
+- **MemoryAI خيار للمستندات أو لذاكرة قابلة للتعديل أو لطفل يستخدم الهاتف.** وهو مجاني ويعمل دون اتصال، ويضيف وضع أطفال برمز PIN واستيراد GGUF، وتُدرج Google Play الإصدار 1.0.94.
+- **Laria هو الخيار المدفوع لمن يريد نماذج محلية ونقاط نهاية سحابية في تطبيق واحد.** ويكلّف 3.99 دولار في المتجر الأمريكي (26 ديسمبر 2026)، وتعرض صفحة المطوّر محتوى نموذجياً صريحاً.
+- **Mobile LM Server خيار لمن يريد API بأسلوب OpenAI أو Ollama على الهاتف.** تثبيته مجاني مع إعلانات ومشتريات داخل التطبيق، وتختلف سياسة الخصوصية وبطاقة أمان البيانات في شأن الموقع.
+- **حدود الخلفية في Android هي المشكلة الأكبر في قابلية الاستخدام.** يُبلَّغ على نطاق واسع بأن Android يُنهي عمليات الخلفية بعدوانية في معظم نسخ المصنّعين (خاصة Samsung وOnePlus وXiaomi). التطبيقات التي تُجري استدلالاً نشطاً تحتاج إلى تثبيتها في درج التطبيقات الأخيرة أو إعدادها في إعدادات تحسين البطار
+- **نموذج مقترح لنظام Android بذاكرة 12 غيغابايت:** Phi-4 Mini (3.8B، ~2.5 غيغابايت بتكميم Q4_K_M).
+- **نموذج مقترح لنظام Android بذاكرة 8 غيغابايت:** Qwen3 1.7B أو SmolLM2 1.7B؛ Gemma 3 1B للأجهزة المحدودة جداً.
+- **Play Store مقابل F-Droid:** Layla وPocketPal AI وPrivate AI متاحة على Google Play. أما MLC Chat فيُنزَّل كملف APK من وثائق Android الخاصة بـ MLC. Maid متاح على Google Play وGitHub وF-Droid. برنامج Ollama عبر Termux يعمل بأفضل شكل مع Termux من F-Droid أو GitHub.
+- **تريد فقط جواباً سريعاً عن التطبيق الذي ستثبّته؟** راجع [اختيارات سريعة لتطبيقات LLM على Android](/ar/prompt-bites/best-local-llm-apps-android) — MLC Chat وPocketpal وTermux + Ollama باختصار.
+- **تتبع هذه المقارنة صفحة المتجر أو ملف README أو وثائق كل تطبيق؛ ولم تُشغّل PromptQuorum التطبيقات ولم تقِس سرعتها.** تصف وثائق Android من MLC تشغيل MLC Chat على GPU؛ ويذكر README الخاص بـ PocketPal AI مسارات CPU وGPU (OpenCL على Qualcomm Adreno في Android) وNPU (Qualcomm Hexagon).
+- بحسب وثائق Android من MLC يعمل MLC Chat على GPU الهاتف، لكن ملف APK الخاص به لنظام Android لم يتلقَّ أي تحديث منذ 26 سبتمبر 2024.
+- دردشة على GPU (ملف APK يُثبَّت يدوياً)
+- Google Play وGitHub وF-Droid
+- معظم المستخدمين — واجهة مصقولة + منظومة GGUF كاملة
+- اختر MLC Chat إن أردت التشغيل على GPU الهاتف وتقبل تثبيت ملف APK يدويًا لم يُحدَّث منذ سبتمبر 2024. اختر PocketPal AI إن أردت تطبيقاً شاملاً بدعم واسع لنماذج GGUF وواجهة مصقولة. اختر برنامج Ollama عبر Termux إن أردت واجهة برمجية ذكاء اصطناعي محلية كاملة على هاتفك وأنت مرتاح للطرفية. اختر Maid إن أرد
+- **هاتف Snapdragon:** بحسب وثائق Android من MLC فإن ملف APK التجريبي مبني لهاتف Samsung S23 (Snapdragon 8 Gen 2). لا تبدأ بـ MLC Chat إلا إذا قبلت تثبيت ملف APK يدويًا لم يُحدَّث منذ سبتمبر 2024، وإلا فابدأ بـ PocketPal AI. إن احتجت نماذج غير موجودة في مكتبة MLC Chat، أضف PocketPal AI تطبيقاً ثانياً 
+- **أي Android، التخصيص أولاً:** برنامج Ollama عبر Termux + واجهة دردشة أمامية تتصل بخادم Ollama المحلي هي إعداد قادر. تستغرق ~30 دقيقة عمل في الطرفية لكنها تتيح واجهة برمجية متوافقة مع OpenAI واستخدام الأدوات وكامل مكتبة نماذج Ollama.
+- **هاتف بلا Google / للخصوصية:** Maid من F-Droid. بلا اعتماد على Play Services.
+- **هاتف بذاكرة 8 غيغابايت:** PocketPal AI أو Maid مع Qwen3 1.7B أو SmolLM2 1.7B.
+- إن كنت تمتلك هاتف Snapdragon وتريد أساساً دردشة دون اتصال، شغّل MLC Chat وPocketPal AI معاً (للعمل الأوسع مع نماذج غير موجودة في مكتبة MLC Chat). هما تطبيقان منفصلان، لذا يمكنك تثبيتهما معاً.
+- **شريحة هاتفك تحدد مسارات GPU وNPU التي يستطيع التطبيق استخدامها.** تستخدم Snapdragon وMediaTek Dimensity وGoogle Tensor برمجيات مختلفة لـ GPU ومحرك الذكاء الاصطناعي، لذا راجع README التطبيق أو صفحة المتجر لمعرفة الشرائح التي يذكرها. لم تقِس PromptQuorum أي شريحة لأجل هذه الصفحة.
+- بحسب وثائق Android من MLC فإن ملف APK التجريبي مبني لهاتف Samsung S23 (Snapdragon 8 Gen 2) ويتطلب هاتفاً فعلياً بوحدة GPU للأجهزة المحمولة.
+- Oppo Find X8 Pro وVivo X200 Pro
+- Galaxy S24 Ultra وOnePlus 12
+- **⚠️ تحذير: لم يتلقَّ تطبيق MLC Chat أي تحديث منذ 26 سبتمبر 2024 (منذ أكثر من عامين)، وقد يكون بلا صيانة؛ تحقّق قبل الاعتماد عليه. ولا توفّره وثائق MLC عبر Google Play، بل كملف APK فقط.** **MLC Chat (Machine Learning Compilation Chat) هو تطبيق Android الخاص بمشروع MLC LLM.** طوّره فريق MLC AI، ويُجم
+- **مكتبة النماذج:** منتقاة — يتضمن MLC Chat مجموعة من النماذج المُجمَّعة مسبقاً والمُحسَّنة للهاتف المحمول. استيراد النماذج المخصصة متاح لكنه يتطلب سلسلة أدوات تجميع MLC — وليس عملية بنقرة واحدة.
+- **مسار التثبيت:** ملف APK من وثائق Android الخاصة بـ MLC ([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html))، وليس من Google Play. يعود ملف APK التجريبي إلى سبتمبر 2024، وتذكر الوثائق أنه مبني لهاتف Samsung S23 بمعالج Snapdragon 8 Gen 2. الكود المصدري على [github.com
+- تُحوَّل نماذج MLC Chat إلى صيغة MLC الخاصة وتُدمج في التطبيق. أما للنماذج خارج مكتبته (مثل Mistral Small المُضبَّط دقيقاً أو نموذج متخصص في مجال معين) فتشرح وثائق MLC لنظام Android كيفية تحويل النموذج وبناء تطبيقك الخاص؛ ويحمّل PocketPal AI وMaid ملف GGUF مباشرة.
+- **Maid هو تطبيق LLM المحلي لنظام Android مفتوح المصدر بالكامل — مبني بـ React Native مستخدماً llama.cpp كخلفية استدلال، ويمكن تثبيته دون Google Play من GitHub أو F-Droid.** يدعم الاستيراد المباشر لـ GGUF من مدير الملفات.
+- **مكتبة النماذج:** بحسب ملف README يمكن تحميل أي ملف نموذج GGUF من التخزين المحلي.
+- **جودة الواجهة:** محرر موجّه النظام وضوابط درجة الحرارة وإدارة أساسية لسجل الدردشة متوفرة.
+- **الموثوقية دون اتصال:** حدود الخلفية في نسخ المصنّعين (Samsung وOnePlus) لا تزال سارية.
+- **التخزين:** يحمّل ملفات GGUF من التخزين المحلي بحسب ملف README.
+- **مسار التثبيت:** Google Play (حُدِّثت صفحته في 2 سبتمبر 2026) والإصدارات على GitHub (الإصدار 3.0.0 في 10 مارس 2026) وF-Droid الذي لا تزال صفحته تعرض الإصدار الأقدم 2.0.4 من أبريل 2025. الكود المصدري على [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligen
+- إن كنت على GrapheneOS أو نسخة Android خالية من Google، فـ Maid بلا اعتماد على Google Play Services. نزّل APK الحالي من صفحة الإصدارات على GitHub وثبّته جانبياً بـ ADB، أو استخدم عميل F-Droid (لا تزال صفحة التطبيق فيه تعرض الإصدار الأقدم 2.0.4).
+- **Layla تطبيق Android لتشغيل النماذج اللغوية المحلية مناسب للمبتدئين: أثناء الإعداد تختار حالة استخدام (Basic وAssistant وFriend وRoleplay وImage generation وCloud وExpert) فيُعدّ Layla نفسه لها، بحسب صفحة التنزيل الخاصة به.**
+- **مكتبة النماذج:** يقترح Layla نماذج أثناء الإعداد؛ ويصف موقعه تحميل ملف GGUF خاص بك وتشغيل نماذج GGUF وLiteRT-LM وExecuTorch مع تحكم في التكميم والـ samplers.
+- **التخزين:** يدير Layla تخزين النماذج داخلياً.
+- **مسار التثبيت:** متجر Google Play بشراء لمرة واحدة (دون اشتراك)؛ وتوفّر [صفحة التنزيل](https://www.layla-network.ai/download) لدى المطوّر أيضاً ملف APK مباشراً مجانياً بميزات محدودة.
+- ثبّت Termux من F-Droid أو GitHub بدلاً من Google Play: يصف Termux بناءه على Google Play بأنه تجريبي، وتنقصه وظائف وفيه أخطاء مقارنةً ببناء F-Droid.
+- **مكتبة النماذج:** مكتبة نماذج Ollama الكاملة متاحة عبر `ollama pull [اسم-النموذج]`.
+- **استخدام GPU:** تُبنى حزمة `ollama` في Termux بخلفية Vulkan ([سكربت البناء](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh))؛ ويعتمد استخدامها لـ GPU الهاتف على الشريحة وبرنامج التشغيل، ولم تختبر PromptQuorum ذلك.
+- **استخدام الأدوات واستدعاء الدوال:** مدعوم عبر واجهة Ollama البرمجية بحسب وثائق Ollama. وصّل أي واجهة أمامية قادرة على استخدام الأدوات بـ localhost:11434.
+- برنامج Ollama عبر Termux على هاتف سيكون على الأرجح أبطأ من Ollama على سطح مكتب مزوّد بـ GPU مخصص، لأن الهاتف يملك ذاكرة وقدرة حوسبة أقل بكثير. استخدمه للراحة (واجهة برمجية جيبية دون اتصال واستفسارات سريعة بعيداً عن سطح المكتب) لا للأداء. لجودة النماذج الكبيرة على الهاتف، الاتصال عن بُعد بجهاز منزلي 
+- **مكتبة النماذج:** مجموعة منتقاة من النماذج.
+- إن كنت تتعامل مع نص مهني حساس — مسودات قانونية أو ملاحظات طبية أو محتوى أعمال سري — فاقرأ أولاً بطاقة أمان البيانات وقائمة الأذونات في Private AI والتزم بقواعد مؤسستك. وللإنتاجية العامة، يناسب PocketPal AI أكثر في تقديرنا التحريري.
+- **في تقديرنا التحريري، PocketPal AI هو الخيار لمعظم مستخدمي Android في 2026.** يجمع بين منظومة نماذج GGUF الكاملة (أي نموذج من Hugging Face) وتسريع GPU وواجهة مستخدم أصلية مصقولة للهاتف.
+- **استخدام GPU وNPU:** يذكر README مسارات CPU وGPU (OpenCL على Qualcomm Adreno في Android) وNPU (Qualcomm Hexagon) مع بدائل احتياطية؛ ويعتمد المسار المستخدم على الهاتف والنموذج.
+- **جودة الواجهة:** تنقل بالإيماءات وإدارة المحادثات ومحرر موجّه النظام ومعيارة النماذج ولوحة إعدادات لكل نموذج. مبني بـ React Native + llama.rn.
+- **التخزين:** تُنزَّل النماذج داخل التطبيق أو تُضاف من التخزين المحلي بحسب ملف README.
+- **الخصوصية والترخيص:** بحسب المطوّر، تبقى المحادثات والمستندات والذكريات على الجهاز بعد تنزيل النموذج. يرسل التطبيق أحداث استخدام وتقارير أعطال (دون محتوى المحادثات بحسب المطوّر).
+- **طريقة التثبيت:** متجر Google Play (أكثر من 5000 تنزيل). صدر لأول مرة في 30 مارس 2026، فهو تطبيق حديث. تُدرج Google Play الإصدار 1.0.94 (حُدّث في 24 ديسمبر 2026).
+- تأتي التفاصيل أعلاه من صفحات المتاجر وسياسة الخصوصية والمطوّر الذي راجع نصنا؛ لم تختبر PromptQuorum تطبيق MemoryAI على هاتف. الملاحظات الكاملة: [مراجعة MemoryAI](/ar/power-local-llm/memoryai-review).
+- **الميزات:** دردشة مع إدخال الصور والصوت. درجات النماذج في صفحة المطوّر مصدرها اختبارات الأداء الخاصة به لا اختباراتنا.
+- **السعر والتحديث:** تثبيت مدفوع (3.99 دولار في متجر Play الأمريكي في 26 ديسمبر 2026، وللدول الأخرى أسعار محلية). آخر تحديث في 24 ديسمبر 2026، وأكثر من 1000 تنزيل. لا يُنشر رقم إصدار.
+- **الخصوصية والمحتوى:** يقول إشعار الخصوصية لدى المطوّر إن شيئاً لا يُجمع عند استخدام نموذج محلي، لكن بطاقة أمان البيانات في Play تُدرج الموقع أيضاً على أنه قد يُشارك. تتضمن الردود النموذجية في صفحة نماذج المطوّر نصوصاً بأسلوب الرفيق ذات طابع جنسي صريح، ويعرض Play تصنيفاً عمرياً Teen.
+- تأتي التفاصيل أعلاه من صفحة Play وصفحات المطوّر؛ لم تختبر PromptQuorum تطبيق Laria على هاتف. الملاحظات الكاملة: [مراجعة Laria](/ar/power-local-llm/laria-review).
+- **Mobile LM Server (عنوانه في Play «Mobile LM Server: LM Studio AI») يشغّل النماذج على الهاتف ويوفّر خادم API متوافقاً مع OpenAI وOllama.**
+- **التحديث والانتشار:** الإصدار 1.2.2، حُدّث في 25 ديسمبر 2026، أندرويد 8.0 أو أحدث، وأكثر من 1000 تنزيل، وتقييم 3.5 من 54 تقييماً.
+- **الخصوصية والترخيص:** تقول سياسة الخصوصية إن الأوامر والردود لا تُرفع أبداً، لكنها تُدرج أحداث التشغيل والنموذج وسجلات الأعطال والموقع التقريبي لعرض الإعلانات؛ وتقول بطاقة أمان البيانات «لا تُجمع بيانات» مع إدراج الموقع على أنه قد يُشارك. صفحة المطوّر لا تربط بأي مستودع للشفرة المصدرية ولا تذكر أي 
+- تأتي التفاصيل أعلاه من صفحة Play وسياسة خصوصية المطوّر؛ لم تختبر PromptQuorum تطبيق Mobile LM Server على هاتف. الملاحظات الكاملة: [مراجعة Mobile LM Server](/ar/power-local-llm/chaterminal-review).
+- **السعر والتحديث:** تثبيت مجاني وبلا إعلانات بحسب الوصف. الإصدار 1.0، حُدّث في 11 سبتمبر 2026 (قبل 106 يوماً من 26 ديسمبر 2026، فقد يكون غير مدعوم)، أندرويد 7.0 أو أحدث (64 بت)، وأكثر من 1000 تثبيت.
+- تأتي التفاصيل أعلاه من صفحة Play وصفحات المطوّر؛ لم تختبر PromptQuorum تطبيق On Device LLM على هاتف. الملاحظات الكاملة: [مراجعة On Device LLM](/ar/power-local-llm/on-device-llm-review).
+- **طريقة التثبيت:** Google Play أو ملف APK من إصدارات GitHub. صدر الإصدار 4.3.5 في 21 ديسمبر 2026؛ وتعرض صفحة Play أكثر من 50K تنزيل.
+- التفاصيل أعلاه مصدرها صفحة Play وموقع المطوّر وسياسة الخصوصية ومستودع GitHub؛ ولم تختبر PromptQuorum تطبيق Conduit على هاتف. الملاحظات الكاملة: [مراجعة Conduit](/ar/power-local-llm/conduit-review).
+- **المتطلبات والسعر:** Android 10 أو أحدث بحسب المطوّر. Skales مجاني للاستخدام الخاص والتعليم والشركات حتى شخصين؛ وتُظهر صفحة Google Play (قُرئت في 26 ديسمبر 2026) أن تطبيق الهاتف مجاني التثبيت، مع أكثر من 1000 تنزيل.
+- **طريقة التثبيت:** Google Play. حُدّث تطبيق الهاتف آخر مرة على Google Play في 24 نوفمبر 2026 (إصدار الهاتف 2.9.70)؛ وصدر إصدار سطح المكتب 12.9.70 في 24 نوفمبر 2026.
+- التفاصيل أعلاه مصدرها موقع المطوّر وإشعار الخصوصية والترخيص ومستودع GitHub؛ ولم تختبر PromptQuorum تطبيق Skales على هاتف. الملاحظات الكاملة: [مراجعة Skales](/ar/power-local-llm/skales-review).
+- **طريقة التثبيت:** ملف APK موقّع من [prefy.com/download/android](https://prefy.com/download/android) أو تطبيق الويب على [cloud.prefy.com](https://cloud.prefy.com)؛ ولا تربط صفحة التنزيل بصفحة على Google Play. أحدث إدخال في سجل التغييرات بتاريخ 13 ديسمبر 2026.
+- التفاصيل أعلاه مصدرها موقع المطوّر وسياسة الخصوصية وسجل التغييرات؛ ولم تختبر PromptQuorum تطبيق Prefy على هاتف. الملاحظات الكاملة: [مراجعة Prefy](/ar/power-local-llm/prefy-review).
+- **طريقة التثبيت:** Google Play؛ وتُظهر الصفحة تحديثاً في 23 ديسمبر 2026.
+- المعلومات أعلاه من صفحة Play وموقع الشركة وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Zero1LLM على هاتف. الملاحظات الكاملة: [مراجعة Zero1LLM](/ar/power-local-llm/zero1llm-review).
+- **المتطلبات والسعر:** Android 7.0 أو أحدث بحسب README. مجاني؛ يأتي ملف APK من إصدارات GitHub، ولم تجد PromptQuorum صفحة في Google Play بتاريخ 26 ديسمبر 2026.
+- **الأمان:** يقول [نموذج الأمان](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md) إن `python_exec` ليس بيئة معزولة، وإن مشكلة prompt injection لم تُحل، وإن مفاتيح API تُخزَّن بنص صريح.
+- **الترخيص والمشغّل:** لم نعثر على مستودع عام للشفرة المصدرية. ولكل نموذج ترخيصه الخاص. لا تذكر سياسة الخصوصية ولا [شروط الاستخدام](https://llm.chinesepowered.com/terms.html) اسم شركة؛ ويعرض Google Play اسم المطوّر Chinese Powered Labs.
+- تشرذم Android يعني أن تطبيق LLM محلي قد يعمل بصورة جيدة على هاتف ويتعطل في منتصف الاستدلال على هاتف آخر، ليس بسبب التطبيق أو النموذج، بل لأن سياسة إنهاء الخلفية لدى كل مصنّع تُنهي العملية لتوفير البطارية. كل مصنّع Android يُخصّص هذه السياسات بشكل مختلف — يتبع Pixel معايير AOSP بصورة أوثق؛ يُبلَّغ عل
+- **تخصيص RAM:** Android لا يضمن تخصيص ذاكرة لتطبيقات الطرف الثالث. إن احتاج النظام ذاكرة، أنهى العمليات الخلفية — بما في ذلك عمليات الاستدلال. مع 12 غيغابايت RAM يكون الهامش أكبر. على الهواتف بـ 8 غيغابايت RAM، قد يقاطع فتح أي تطبيق آخر أثناء الاستدلال العملية.
+- **إنهاء خلفية OnePlus OxygenOS:** يُبلَّغ على نطاق واسع بأنها صارمة أيضاً ([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). اذهب إلى الإعدادات ← البطارية ← تحسين البطارية، ابحث عن تطبيق LLM واضبطه على "عدم التحسين". أضف أيضاً تثبيت التطبيق في نظرة عامة على التطبيقات الأخيرة.
+- **Pixel (الأقرب لـ AOSP):** السلوك الخلفي أسهل غالباً في التنبؤ مقارنةً بالمصنّعين الآخرين المذكورين هنا. لا يزال يُوصى باستثناء مُحسِّن البطارية للجلسات الطويلة جداً.
+- لا تعتمد على السلوك الخلفي الافتراضي لنظام Android لأي تطبيق LLM محلي. على أجهزة Samsung وOnePlus، قد تقاطع السياسة الافتراضية جلسات الاستدلال الطويلة ما لم تُضف التطبيق صراحةً إلى قائمة الاستثناءات في إعدادات تحسين البطارية. هذا سبب شائع لتوقف التطبيق في منتصف الاستجابة، لأي تطبيق في هذا الدليل.
+- **منظومة التحميل الجانبي وTermux في Android تمنح مستخدمي Android وصولاً لأدوات ذكاء اصطناعي محلية غير موجودة على iOS.** هذا فارق عملي بين Android وiPhone في استخدام الذكاء الاصطناعي المحلي في 2026.
+- **التحميل الجانبي عبر ADB:** يمكن للمستخدمين المتقدمين تحميل APKs جانبياً مباشرة عبر Android Debug Bridge (`adb install [app.apk]`). يتيح ذلك تثبيت تطبيقات قُيّدت صفحتها في Play Store بالمنطقة أو أُزيلت. ثبّت ملفات APK فقط من صفحة الإصدارات الرسمية للمشروع وتحقق أولاً من اسم المطوّر.
+- **ميزة نسخ Android المخصصة:** يستطيع مستخدمو LineageOS وGrapheneOS وCalyxOS تعطيل Google Play كلياً واستخدام F-Droid + ADB كمسارَي تثبيت تطبيقات وحيدَين. لا مكافئ لهذا على iOS.
+- **تثبيت Termux من Google Play.** يصف Termux بناءه على Google Play بأنه تجريبي، وتنقصه وظائف وفيه أخطاء مقارنةً ببناء F-Droid، ويوصي معظم المستخدمين بـ F-Droid أو GitHub. ثبّت Termux من F-Droid أو GitHub قبل تشغيل `pkg install ollama`.
+- **تخطي قائمة استثناءات تحسين البطارية على Samsung.** يُبلَّغ على نطاق واسع بأن هواتف Galaxy تُنهي عمليات الخلفية بعدوانية ([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). التوليد الطويل قد يُقطَع بسياسة إنهاء الخلفية ما لم يكن Termux أو تطبيق LLM في قائمة الاستثناءات صراحةً.
+- **تنزيل نماذج أكبر مما يتحمله الجهاز.** نموذج 7B Q4_K_M (~4.7 غيغابايت) يتطلب ~6 غيغابايت RAM متاحة. على هاتف 12 غيغابايت مع عبء النظام، هذا ضيّق. على هاتف 8 غيغابايت، سيُغلق التطبيق بسبب OOM في منتصف التوليد. استخدم Phi-4 Mini (3.8B، ~2.5 غيغابايت) على أجهزة 10–12 غيغابايت؛ أما على 8 غيغابايت فالها
+- نعم، يمتلك Pixel 9 Pro ذاكرة 16 غيغابايت RAM — هامش كافٍ لتشغيل نموذج 7B Q4_K_M (~4.7 غيغابايت من أوزان النموذج) مع بقاء RAM النظام متاحةً. استخدم PocketPal AI أو Maid مع GGUF بحجم 7B لهذه الحالة. توقّع استجابات أبطأ من النماذج الأصغر؛ وللحصول على استجابات أسرع اختر Phi-4 Mini (3.8B).
+- يعتمد ذلك على التطبيق. تصف وثائق Android من MLC تشغيل MLC Chat على GPU، ويذكر README الخاص بـ PocketPal AI مسارات NPU من Qualcomm Hexagon. ولا تصف صفحات التطبيقات الأخرى في هذا الدليل استخدام NPU، لذا راجع وثائق كل تطبيق لشريحتك.
+- نعم، على الطرازات بذاكرة 8 غيغابايت RAM. يعمل Galaxy S22 بـ Snapdragon 8 Gen 1 (أو Exynos 2200 في بعض المناطق). يُعدّ PocketPal AI وMaid مع Qwen3 1.7B أو SmolLM2 1.7B نقطة بداية معقولة. Phi-4 Mini (3.8B) ممكن لكن ضيّق بـ 8 غيغابايت RAM — أغلق جميع التطبيقات الأخرى أولاً. ملف APK التجريبي من MLC مبني
+- حدود الخلفية هي المشكلة الأكبر في موثوقية تطبيقات LLM المحلية على Android. برنامج Ollama عبر Termux عرضة لسياسات إنهاء الخلفية في Samsung وOnePlus ما لم يكن Termux في قائمة الاستثناءات صراحةً في إعدادات تحسين البطارية. على Pixel، السلوك الخلفي أكثر قابلية للتنبؤ. على Samsung One UI، أضف يدوياً أي تط
+- نعم، من أي تطبيق — انسخ رد الذكاء الاصطناعي والصقه في أي مكان.
+- في تقديرنا التحريري، PocketPal AI هو الأسهل للبدء: يصف README الخاص به البحث عن نماذج GGUF وتنزيلها من Hugging Face داخل التطبيق، أو إضافة نموذج من التخزين المحلي. يناسب Maid المستخدمين الراغبين في إدارة ملفات GGUF يدوياً عبر نظام الملفات. يستخدم MLC Chat تنسيق نموذج مُجمَّع خاصاً به (يُنشأ عبر MLC 
+- فقط إن كان جهازك يمتلك ذاكرة RAM كافية لكلا النموذجين مضافاً إليها عبء نظام تشغيل Android. على Pixel 9 Pro بـ 16 غيغابايت: نموذجا Phi-4 Mini (2.5 غيغابايت لكل منهما) يتركان نحو 10 غيغابايت لنظام Android والتطبيقات الأخرى، فيتسعان معاً، مع أن Android قد يُنهي تطبيقات الخلفية. إغلاق أحد التطبيقات قبل 
+- جزئيًا. تتوفر PocketPal AI وMLC Chat وLayla أيضًا بإصدارات لنظام iOS، أما Maid فمخصص لنظام Android فقط، وتشغيل خادم API محلي عبر Termux (Ollama عبر Termux) غير ممكن على iOS بسبب آلية العزل (sandboxing) الخاصة بتطبيقات Apple. إذا كنت تستخدم iPhone، راجع دليل [أفضل تطبيقات LLM المحلية لأجهزة iPhone](/
+- هل يوجد تطبيق Private LLM لنظام Android؟
+- لا يذكر موقع الجهة المطوّرة أي إصدار لنظام Android: يُقدَّم [Private LLM](https://privatellm.app) لأجهزة iPhone وiPad وMac (قُرئ الموقع في 26 ديسمبر 2026)، وتذكر [مراجعتنا لـ Private LLM](/ar/power-local-llm/private-llm-review) المنصات نفسها. على هاتف Android استخدم أحد التطبيقات في هذا الدليل مثل P
+- أيّ تطبيقات Android هذه مفتوحة المصدر، وأين الشيفرة؟
+- تنشر هذه المشاريع شيفرتها المصدرية على GitHub، والترخيص هو المعروض في كل مستودع في 26 ديسمبر 2026: [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT)، [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT)، [MLC LLM](https://github.com/mlc-ai/mlc-llm), المحرك الذي يقوم عل
+- [أفضل تطبيقات الإملاء دون اتصال لنظام Android](/ar/power-local-llm/best-offline-dictation-apps-for-android) — تطبيقات تحويل الكلام إلى نص والكتابة الصوتية التي تعمل دون اتصال على الهاتف.
+- [أفضل مساعدات الذكاء الاصطناعي المحلي الشخصية لنظام Android](/ar/power-local-llm/best-local-ai-personal-assistants-for-android) — تطبيقات ذكاء اصطناعي محلي للمهام والرسائل على الهاتف.
+- [أفضل تطبيقات الدردشة المحلية مع المستندات لنظام Android](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android) — تطبيقات لطرح أسئلة عن ملفاتك الخاصة من الهاتف.
+- أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩: مقارنة ⁨6⁩ تطبيقات خاصة
+- Android용 최고의 로컬 LLM 앱: 6가지 앱 비교
+- Android 로컬 LLM 앱 6종 비교: GPU·설치 가이드
+- **PromptQuorum은 이 페이지를 위해 이 앱들을 실행하지 않았습니다. 추천은 각 앱의 스토어 등록 정보, README, 문서에 따릅니다. ⚠️ MLC의 Android 문서에 따르면 MLC Chat은 휴대폰 GPU에서 모델을 실행하지만, Android용 APK는 2024년 9월 26일 이후(2년 넘게) 업데이트가 없어 유지보수가 중단되었을 수 있으므로 사용 전에 확인하십시오. 저희 편집 관점에서 PocketPal AI는 대부분의 사용자에게 균형 잡힌 선택입니다: 모든 GGUF 모델 지원, Hugging Face 모델 다운로드
+- Android 스마트폰용 로컬 LLM 앱 6개를 각 앱의 스토어 정보와 문서를 바탕으로 비교합니다. PocketPal AI, Maid, Layla, MLC Chat 등.
+- Android 로컬 AI: 대부분은 PocketPal AI, GGUF는 Maid, 고급 사용자는 Termux의 Ollama, GPU 실행은 MLC Chat(2024년 이후 앱 업데이트 없음).
+- **대부분의 Android 사용자에게는 저희가 PocketPal AI를 추천합니다. 모든 GGUF 모델을 지원하고 인터페이스가 세련되며 Hugging Face에서 모델을 내려받을 수 있습니다. ⚠️ GPU 기반 선택지인 MLC Chat은 2024년 9월 26일 이후(2년 이상) 업데이트가 없어 유지보수가 중단되었을 수 있으니 사용 전에 확인하십시오.**
+- PocketPal AI는 광범위한 GGUF 지원, 세련된 인터페이스, Hugging Face 다운로드로 대부분의 사용자에게 저희가 추천하는 앱입니다. MLC의 Android 문서에 따르면 MLC Chat은 휴대폰 GPU에서 모델을 실행하지만, Android용 APK는 2024년 9월 26일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. Ollama via Termux는 도구 사용과 OpenAI 호환 API를 포함한 완전한 Ollama 생태계를 제공합니다. PromptQuorum은 이 페이지를 위해 이 앱들을 실행하지 않았
+- MLC Chat — MLC의 Android 문서에 따르면 휴대폰 GPU에서 실행. APK로만 제공, 2024년 9월 26일 이후 앱 업데이트 없음(유지보수가 중단되었을 수 있음).
+- PocketPal AI — 대부분의 사용자에게 저희가 고른 선택: GGUF 지원, 세련된 인터페이스, Hugging Face 통합.
+- Ollama via Termux — 고급 사용자용: 완전한 Ollama 생태계, 도구 사용, 기기 내 OpenAI 호환 API.
+- Maid — 오픈소스 선택: F-Droid 배포, Google Play 의존 없음, 파일 관리자에서 직접 GGUF 가져오기.
+- Layla — 초보자용: 엄선된 모델 다운로드, 간단한 온보딩, 터미널 불필요.
+- 이 프레젠테이션은 다음을 다룹니다: Android용 로컬 LLM 앱 6종 비교, 칩셋 비교(Snapdragon 8 Elite vs Tensor G4 vs MediaTek Dimensity 9400), 사용 사례별 앱 선택 가이드, Android 백그라운드 제한 해결책, 피해야 할 6가지 흔한 실수. PDF를 Android 로컬 AI 참조 카드로 다운로드하십시오.
+- **MLC의 Android 문서에 따르면 MLC Chat은 휴대폰 GPU에서 모델을 실행합니다.** 앱 자체는 2024년 9월 26일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 사용 전에 확인하십시오.
+- **저희 편집 관점에서 PocketPal AI는 대부분의 Android 사용자를 위한 선택입니다.** 전체 GGUF 생태계를 지원하고, 모델 다운로드를 위한 Hugging Face 통합, 세련된 모바일 네이티브 인터페이스를 갖추고 있습니다.
+- **Maid는 F-Droid / Google 없는 선택입니다.** Play Store 의존 없음, Google 계정 불필요, 파일 관리자에서 직접 GGUF 가져오기. Google 서비스를 피하는 Android 사용자에게 적합합니다.
+- **MemoryAI는 문서, 편집 가능한 메모리, 또는 아이가 휴대폰을 쓰는 경우에 맞는 선택입니다.** 무료이며 오프라인으로 동작하고, PIN 잠금 키즈 모드와 GGUF 가져오기를 갖췄습니다. Google Play에는 1.0.94이 게재되어 있습니다.
+- **Laria는 로컬 모델과 클라우드 엔드포인트를 앱 하나에서 쓰고 싶을 때의 유료 선택지입니다.** 미국 스토어에서 3.99달러(2026년 12월 26일 기준)이며, 개발자 페이지에는 노골적인 예시 콘텐츠가 있습니다.
+- **Mobile LM Server는 휴대폰에서 OpenAI나 Ollama 방식의 API를 쓰고 싶을 때의 선택지입니다.** 설치는 무료이지만 광고와 인앱 구매가 있고, 개인정보 처리방침과 데이터 보안 카드가 위치에 대해 서로 다르게 말합니다.
+- **Android 백그라운드 제한이 가장 큰 사용성 문제입니다.** Android는 대부분의 제조사 ROM(특히 Samsung, OnePlus, Xiaomi)에서 백그라운드 프로세스를 적극적으로 종료한다고 널리 보고되어 있습니다. 활성 추론을 수행하는 앱은 최근 앱 트레이에 고정하거나 배터리 최적화 설정에서 예외로 설정해야 생성 중 중단을 피할 수 있습니다.
+- **12 GB Android 기기 추천 모델:** Phi-4 Mini(3.8B, Q4_K_M에서 ~2.5 GB).
+- **8 GB Android 기기 추천 모델:** Qwen3 1.7B 또는 SmolLM2 1.7B; 매우 제한된 기기에는 Gemma 3 1B.
+- **Play Store vs F-Droid:** Layla, PocketPal AI, Private AI는 Google Play에 있습니다. MLC Chat은 MLC의 Android 문서에서 APK로 내려받습니다. Maid는 Google Play, GitHub, F-Droid에 있습니다. Ollama via Termux는 F-Droid 또는 GitHub의 Termux와 가장 잘 작동합니다.
+- **어떤 앱을 설치할지만 빠르게 알고 싶으십니까?** [Android LLM 앱 빠른 추천](/ko/prompt-bites/best-local-llm-apps-android)에서 MLC Chat, Pocketpal, Termux + Ollama를 간단히 소개합니다.
+- **이 비교는 각 앱의 스토어 등록 정보, README, 문서에 근거합니다. PromptQuorum은 앱을 실행하지 않았고 속도도 측정하지 않았습니다.** MLC의 Android 문서는 MLC Chat이 GPU에서 실행된다고 설명합니다. PocketPal AI의 README에는 CPU, GPU(Android에서는 Qualcomm Adreno의 OpenCL), NPU(Qualcomm Hexagon) 경로가 나와 있습니다.
+- MLC의 Android 문서에 따르면 MLC Chat은 휴대폰 GPU에서 실행되지만, Android용 APK는 2024년 9월 26일 이후 업데이트가 없습니다.
+- 스마트폰 GPU에서 실행하길 원하고 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있다면 MLC Chat을 선택하십시오. 폭넓은 GGUF 모델 지원과 세련된 인터페이스를 갖춘 범용 앱을 원한다면 PocketPal AI를 선택하십시오. 스마트폰에서 완전한 로컬 AI API를 원하고 터미널이 익숙하다면 Ollama via Termux를 선택하십시오. Google 없이 완전히 오픈소스인 선택을 원한다면 Maid를 선택하십시오. 로컬 AI를 처음 접하고 엄선된 모델 다운로드를 원한다면 Layla를 선택하십시오. 데이터 프라
+- GPU에서 실행하는 채팅(직접 설치하는 APK)
+- Google Play, GitHub, F-Droid
+- 대부분의 사용자 — 세련된 인터페이스 + 전체 GGUF 생태계
+- 스마트폰 GPU에서 실행하길 원하고 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있다면 MLC Chat을 선택하십시오. 폭넓은 GGUF 모델 지원과 세련된 인터페이스를 갖춘 범용 앱을 원한다면 PocketPal AI를 선택하십시오. 스마트폰에서 완전한 로컬 AI API를 원하고 터미널이 익숙하다면 Ollama via Termux를 선택하십시오. Google 없이 완전히 오픈소스인 선택을 원한다면 Maid를 선택하십시오. 로컬 AI를 처음 접하고 엄선된 모델 다운로드를 원한다면 Layla를 선택하십시오. 데이터 프라
+- **Snapdragon 스마트폰:** MLC의 Android 문서에 따르면 데모 APK는 Samsung S23(Snapdragon 8 Gen 2)용으로 빌드되었습니다. 2024년 9월 이후 업데이트가 없는 APK를 직접 설치할 수 있는 경우에만 MLC Chat으로 시작하고, 그렇지 않으면 PocketPal AI로 시작하십시오. MLC Chat 라이브러리에 없는 모델이 필요하다면 PocketPal AI를 두 번째 앱으로 추가하십시오 — 전체 GGUF 생태계를 커버합니다.
+- **모든 Android, 커스터마이징 우선:** Ollama via Termux + 로컬 Ollama 서버에 연결하는 채팅 프론트엔드가 유능한 설정입니다. 약 30분의 터미널 작업이 필요하지만 OpenAI 호환 API 접근, 도구 사용, 전체 Ollama 모델 라이브러리를 제공합니다.
+- **Google 없는 스마트폰/프라이버시:** F-Droid의 Maid. Play Services 의존 없음.
+- **RAM 8 GB 스마트폰:** PocketPal AI 또는 Maid에서 Qwen3 1.7B 또는 SmolLM2 1.7B를 사용하십시오.
+- Snapdragon 스마트폰을 가지고 있고 주로 오프라인 채팅을 원한다면 MLC Chat과 PocketPal AI(MLC Chat 라이브러리에 없는 모델을 사용한 더 긴 작업) 모두 실행하십시오. 두 앱은 서로 별개의 앱이므로 둘 다 설치할 수 있습니다.
+- **스마트폰의 칩셋에 따라 앱이 쓸 수 있는 GPU와 NPU 경로가 정해집니다.** Snapdragon, MediaTek Dimensity, Google Tensor는 GPU와 AI 엔진용 소프트웨어가 서로 다르므로, 앱의 README나 스토어 정보에 이름이 나온 칩을 확인하십시오. PromptQuorum은 이 페이지를 위해 칩셋을 측정하지 않았습니다.
+- MLC의 Android 문서에 따르면 데모 APK는 Samsung S23(Snapdragon 8 Gen 2)용으로 빌드되었으며, 모바일 GPU를 갖춘 실제 스마트폰이 필요합니다.
+- Oppo Find X8 Pro, Vivo X200 Pro
+- Galaxy S24 Ultra, OnePlus 12
+- **⚠️ 경고: MLC Chat 앱은 2024년 9월 26일 이후(2년 이상 전) 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 확인하십시오. MLC 문서에서는 Google Play가 아니라 APK로만 제공됩니다.** **MLC Chat(Machine Learning Compilation Chat)은 MLC LLM 프로젝트의 Android 앱입니다.** MLC AI 팀이 개발했으며, MLC LLM 프레임워크를 사용하여 모델을 컴파일해 휴대폰 GPU에서 실행합니다. Android 문서에는 NPU 사용에 대한 설명이
+- **모델 라이브러리:** 엄선됨 — MLC Chat은 모바일 최적화 사전 컴파일 모델 세트를 포함합니다. 커스텀 모델 가져오기는 가능하지만 MLC 컴파일 도구 체인이 필요합니다 — 원클릭 프로세스가 아닙니다.
+- **설치 경로:** Google Play가 아닌 MLC의 Android 문서([llm.mlc.ai/docs/deploy/android.html](https://llm.mlc.ai/docs/deploy/android.html))에서 받는 APK. 데모 APK는 2024년 9월 버전이며, 문서에 따르면 Snapdragon 8 Gen 2를 탑재한 Samsung S23용으로 빌드되었습니다. 소스 코드: [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm). MLC의 [바이너리 릴리
+- MLC Chat의 모델은 MLC 고유 형식으로 변환되어 앱에 포함됩니다. 라이브러리에 없는 모델(예: 파인튜닝된 Mistral Small 또는 도메인별 모델)의 경우 MLC의 Android 문서가 모델을 변환해 자체 앱을 빌드하는 방법을 설명하며, PocketPal AI와 Maid는 GGUF 파일을 직접 불러옵니다.
+- **Maid는 완전한 오픈소스 Android 로컬 LLM 앱입니다 — React Native로 빌드되었으며, llama.cpp를 추론 백엔드로 사용하고, GitHub 또는 F-Droid에서 Google Play 없이 설치할 수 있습니다.** 파일 관리자에서 GGUF를 직접 가져올 수 있습니다.
+- **모델 라이브러리:** README에 따르면 모든 GGUF 모델 파일을 로컬 스토리지에서 불러올 수 있습니다.
+- **인터페이스 품질:** 시스템 프롬프트 편집기, 온도 조절, 기본 채팅 기록 관리 있음.
+- **오프라인 신뢰성:** 제조사 ROM(Samsung, OnePlus)의 백그라운드 제한은 여전히 적용됩니다.
+- **스토리지:** README에 따르면 로컬 스토리지에서 GGUF 파일을 불러옵니다.
+- **설치 경로:** Google Play(스토어 정보 업데이트일 2026년 9월 2일), GitHub 릴리스(버전 3.0.0, 2026년 3월 10일), F-Droid(여전히 2025년 4월의 이전 버전 2.0.4가 올라와 있습니다). 소스 코드: [github.com/Mobile-Artificial-Intelligence/maid](https://github.com/Mobile-Artificial-Intelligence/maid). 마지막 커밋은 2026년 10월 29일입니다.
+- GrapheneOS나 Google 없는 Android 버전을 사용한다면 Maid는 Google Play Services에 의존하지 않습니다. GitHub 릴리스 페이지에서 최신 APK를 다운로드하여 ADB로 사이드로드하거나 F-Droid 클라이언트를 사용하십시오(F-Droid에는 아직 이전 버전 2.0.4가 올라와 있습니다).
+- **Layla는 초보자 친화적인 Android 로컬 LLM 앱입니다. 설정할 때 용도(Basic, Assistant, Friend, Roleplay, Image generation, Cloud, Expert)를 고르면 Layla가 그에 맞게 설정된다고 다운로드 페이지에 안내되어 있습니다.**
+- **모델 라이브러리:** Layla는 설정 중에 모델을 제안합니다. 웹사이트는 직접 가진 GGUF 파일을 불러오는 것과 GGUF, LiteRT-LM, ExecuTorch 모델을 양자화와 샘플러를 제어하며 실행하는 것을 설명합니다.
+- **스토리지:** Layla가 모델 스토리지를 내부적으로 관리합니다.
+- **설치 경로:** Google Play 스토어에서 1회 구매(구독 아님). 개발사의 [다운로드 페이지](https://www.layla-network.ai/download)에서는 기능이 제한된 무료 직접 APK도 제공합니다.
+- Termux는 Google Play 대신 F-Droid 또는 GitHub에서 설치하십시오. Termux는 Google Play 빌드를 실험적이라고 설명하며, F-Droid 빌드에 비해 기능이 빠져 있고 버그가 있다고 밝힙니다.
+- **모델 라이브러리:** `ollama pull [모델명]`을 통해 전체 Ollama 모델 라이브러리를 사용할 수 있습니다.
+- **GPU 활용:** Termux의 `ollama` 패키지는 Vulkan 백엔드로 빌드됩니다([빌드 스크립트](https://github.com/termux/termux-packages/blob/master/packages/ollama/build.sh)). 스마트폰 GPU가 실제로 쓰이는지는 칩과 드라이버에 따라 다르므로 PromptQuorum은 이를 검증하지 않았습니다.
+- **도구 사용 및 함수 호출:** 지원됨 — Ollama API를 통해, Ollama 문서에 따릅니다. 도구 사용 가능 프론트엔드를 localhost:11434에 연결하십시오.
+- 스마트폰의 Ollama via Termux는 전용 GPU가 있는 데스크톱의 Ollama보다 아마 느릴 것입니다. 스마트폰은 메모리와 연산 능력이 훨씬 적기 때문입니다. 성능이 아닌 편의성(오프라인 주머니 API, 데스크톱에서 떨어진 곳에서의 빠른 쿼리)을 위해 사용하십시오. 모바일에서 대형 모델 품질을 원한다면 Chrome의 Open WebUI를 통해 Ollama를 실행하는 홈 머신에 원격으로 연결하는 것이 더 나은 선택입니다.
+- 법률 초안, 의료 메모, 기밀 업무 내용 같은 민감한 전문 텍스트를 다룬다면 먼저 Private AI의 데이터 보안 항목과 권한 목록을 확인하고 조직의 규정을 따르십시오. 일반적인 생산성 용도에는 저희 편집 관점에서 PocketPal AI가 더 적합합니다.
+- **저희 편집 관점에서 PocketPal AI는 2026년 대부분의 Android 사용자를 위한 선택입니다.** 전체 GGUF 모델 생태계(Hugging Face의 모든 모델), GPU 가속, 세련된 모바일 네이티브 인터페이스를 결합합니다.
+- **GPU와 NPU 활용:** README에는 CPU, GPU(Android에서는 Qualcomm Adreno의 OpenCL), NPU(Qualcomm Hexagon) 경로가 폴백과 함께 나와 있습니다. 어떤 경로가 쓰이는지는 스마트폰과 모델에 따라 다릅니다.
+- **인터페이스 품질:** 제스처 탐색, 대화 관리, 시스템 프롬프트 편집기, 모델 벤치마킹, 모델별 설정 패널. React Native + llama.rn으로 빌드됨.
+- **스토리지:** README에 따르면 모델은 앱 안에서 내려받거나 로컬 스토리지에서 추가합니다.
+- **개인정보와 라이선스:** 개발자에 따르면 모델을 내려받은 뒤에는 채팅, 문서, 메모리가 기기에 남습니다. 앱은 사용 이벤트와 충돌 보고서를 전송하며(개발자에 따르면 채팅 내용은 포함되지 않음).
+- **설치 경로:** Google Play 스토어(다운로드 5,000회 이상). 2026년 3월 30일에 처음 출시된 비교적 새로운 앱입니다. Google Play에는 1.0.94(2026년 12월 24일 업데이트)가 게재되어 있습니다.
+- 위 내용은 스토어 정보, 개인정보 처리방침, 그리고 저희 글을 검토한 개발자의 설명에 근거합니다. PromptQuorum은 휴대폰에서 MemoryAI를 테스트하지 않았습니다. 자세한 내용은 [MemoryAI 리뷰](/ko/power-local-llm/memoryai-review)를 참고하세요.
+- **기능:** 이미지 입력과 음성을 지원하는 채팅. 개발자 페이지의 모델 점수는 저희가 아니라 개발자 자신의 벤치마크 결과입니다.
+- **가격과 업데이트:** 유료 설치(2026년 12월 26일 미국 Play 스토어 기준 3.99달러, 한국에서의 가격은 다를 수 있습니다. 다른 나라는 현지 가격). 마지막 업데이트는 2026년 12월 24일, 다운로드 1,000회 이상. 버전 번호는 공개되어 있지 않습니다.
+- **개인정보와 콘텐츠:** 개발자의 개인정보 고지는 로컬 모델 사용 시 아무것도 수집하지 않는다고 하지만, Play의 데이터 보안 카드에는 위치가 공유될 수 있다고도 적혀 있습니다. 개발자의 모델 페이지 예시 답변에는 컴패니언 스타일의 성적으로 노골적인 문장이 포함되어 있으며, Play 등급은 Teen입니다.
+- 위 내용은 Play 게재 정보와 개발자의 페이지에 근거합니다. PromptQuorum은 휴대폰에서 Laria를 테스트하지 않았습니다. 자세한 내용은 [Laria 리뷰](/ko/power-local-llm/laria-review)를 참고하세요.
+- **Mobile LM Server(Play 표기 「Mobile LM Server: LM Studio AI」)는 휴대폰에서 모델을 실행하고 OpenAI·Ollama 호환 API 서버를 제공합니다.**
+- **업데이트와 이용 현황:** 버전 1.2.2, 2026년 12월 25일 업데이트, Android 8.0 이상, 다운로드 1,000회 이상, 평점 3.5(54건).
+- **개인정보와 라이선스:** 개인정보 처리방침은 프롬프트와 답변을 업로드하지 않는다고 하면서도 실행·모델 이벤트, 충돌 로그, 광고 게재를 위한 대략적인 위치를 명시합니다. 데이터 보안 카드는 「수집된 데이터 없음」이라고 하면서 위치가 공유될 수 있다고도 적습니다. 개발자 페이지에는 소스 코드 저장소 링크도 라이선스 표기도 없습니다. 「Chaterminal」은 개발자 이름일 뿐 같은 이름의 GitHub 터미널 도구와는 무관합니다.
+- 위 내용은 Play 게재 정보와 개발자의 개인정보 처리방침에 근거합니다. PromptQuorum은 휴대폰에서 Mobile LM Server를 테스트하지 않았습니다. 자세한 내용은 [Mobile LM Server 리뷰](/ko/power-local-llm/chaterminal-review)를 참고하세요.
+- **가격과 업데이트:** 설치는 무료이며 설명에 따르면 광고가 없습니다. 버전 1.0, 2026년 9월 11일 업데이트(2026년 12월 26일 기준 106일 전이라 유지보수가 중단되었을 수 있음), Android 7.0 이상(64비트), 설치 1,000회 이상.
+- 위 내용은 Play 게재 정보와 개발자의 페이지에 근거합니다. PromptQuorum은 휴대폰에서 On Device LLM을 테스트하지 않았습니다. 자세한 내용은 [On Device LLM 리뷰](/ko/power-local-llm/on-device-llm-review)를 참고하세요.
+- **설치 경로:** Google Play 또는 GitHub 릴리스의 APK. 버전 4.3.5는 2026년 12월 21일에 출시되었고, Play 등록 정보에는 다운로드 5만 회 이상이 표시됩니다.
+- 위 내용은 Play 등록 정보, 개발자 웹사이트, 개인정보 처리방침, GitHub 저장소에서 가져온 것이며, PromptQuorum은 휴대폰에서 Conduit을 테스트하지 않았습니다. 자세한 내용: [Conduit 리뷰](/ko/power-local-llm/conduit-review).
+- **요구 사항과 가격:** 개발사에 따르면 Android 10 이상. Skales는 개인 사용, 교육, 2인 이하 사업체에는 무료입니다. Google Play 등록 정보(2026년 12월 26일 확인)에는 모바일 앱이 무료로 설치할 수 있고 다운로드 1,000회 이상으로 표시됩니다.
+- **설치 경로:** Google Play. 모바일 앱은 2026년 11월 24일에 Google Play에서 마지막으로 업데이트되었습니다(모바일 버전 2.9.70). 데스크톱 버전 12.9.70은 2026년 11월 24일에 출시되었습니다.
+- 위 내용은 개발자 웹사이트, 개인정보 처리 안내, 라이선스, GitHub 저장소에서 가져온 것이며, PromptQuorum은 휴대폰에서 Skales를 테스트하지 않았습니다. 자세한 내용: [Skales 리뷰](/ko/power-local-llm/skales-review).
+- **설치 경로:** [prefy.com/download/android](https://prefy.com/download/android)의 서명된 APK 또는 [cloud.prefy.com](https://cloud.prefy.com)의 웹 앱. 다운로드 페이지에는 Google Play 등록 정보 링크가 없습니다. 변경 내역의 최신 항목은 2026년 12월 13일자입니다.
+- 위 내용은 개발사의 웹사이트, 개인정보 처리방침, 변경 내역에서 가져왔으며, PromptQuorum은 휴대폰에서 Prefy를 테스트하지 않았습니다. 자세한 내용: [Prefy 리뷰](/ko/power-local-llm/prefy-review).
+- **설치 경로:** Google Play. 등록 정보에 2026년 12월 23일 업데이트가 표시됩니다.
+- 위 내용은 Play 등록 정보와 제작사 웹사이트, 개인정보 처리방침에 근거합니다. PromptQuorum은 휴대폰에서 Zero1LLM을 테스트하지 않았습니다. 자세한 내용: [Zero1LLM 리뷰](/ko/power-local-llm/zero1llm-review).
+- **요구 사항과 가격:** README에 따르면 Android 7.0 이상. 무료이며 APK는 GitHub 릴리스에서 받습니다. PromptQuorum은 2026년 12월 26일 기준으로 Google Play 등록 정보를 찾지 못했습니다.
+- **보안:** [보안 모델 문서](https://github.com/flagdizero/jenny-android-ai-agent/blob/main/SECURITY.md)에 따르면 `python_exec`는 샌드박스가 아니고, 프롬프트 인젝션은 해결되지 않았으며, API 키는 평문으로 저장됩니다.
+- **라이선스와 운영자:** 공개 소스 코드 저장소를 찾지 못했습니다. 모델마다 라이선스가 다릅니다. 개인정보처리방침과 [이용약관](https://llm.chinesepowered.com/terms.html) 모두 회사명을 밝히지 않으며, Google Play의 개발자 표기는 Chinese Powered Labs입니다.
+- Android 파편화는 어떤 스마트폰에서는 문제없이 작동하는 로컬 LLM 앱이 다른 스마트폰에서는 추론 도중 멈출 수 있음을 의미합니다 — 앱이나 모델 때문이 아니라 각 제조사의 백그라운드 종료 정책이 배터리를 절약하기 위해 프로세스를 종료하기 때문입니다. 각 Android 제조사는 이러한 정책을 다르게 커스터마이징합니다 — Pixel은 AOSP 표준에 더 가깝고; Samsung, OnePlus, Xiaomi는 모두 기본적으로 더 공격적인 백그라운드 종료를 한다고 널리 보고되어 있습니다.
+- **RAM 할당:** Android는 타사 앱에 메모리 할당을 보장하지 않습니다. 시스템이 RAM이 필요하면 추론 프로세스를 포함한 백그라운드 프로세스를 종료합니다. RAM 12 GB 스마트폰은 여유가 더 큽니다. RAM 8 GB 스마트폰에서는 추론 중 다른 앱을 실행하면 중단될 수 있습니다.
+- **OnePlus OxygenOS 백그라운드 종료:** 이 역시 공격적이라고 널리 보고되어 있습니다([dontkillmyapp.com](https://dontkillmyapp.com/oneplus)). 설정 → 배터리 → 배터리 최적화로 이동하여 LLM 앱을 찾아 "최적화하지 않음"으로 설정하십시오. 추가로 최근 앱 개요에서 앱을 고정하십시오.
+- **Pixel(AOSP에 가장 가까움):** 백그라운드 동작이 여기 소개한 다른 제조사보다 대체로 예측하기 쉽습니다. 매우 긴 세션에는 배터리 최적화 제외를 권장합니다.
+- 어떤 로컬 LLM 앱에 대해서도 Android의 기본 백그라운드 동작에 의존하지 마십시오. Samsung과 OnePlus 기기에서는 기본 정책이 배터리 최적화 설정에서 앱을 명시적으로 화이트리스트에 추가하지 않는 한 긴 추론 세션을 중단시킬 수 있습니다. 이는 이 가이드의 어느 앱에서든 응답 도중 앱이 멈추는 흔한 원인입니다.
+- **Android의 사이드로딩 및 Termux 생태계는 iOS에서 존재하지 않는 로컬 AI 도구에 Android 사용자가 접근할 수 있게 합니다.** 이것은 2026년 로컬 AI 사용에서 Android와 iPhone 간의 실질적 차이입니다.
+- **ADB 사이드로딩:** 고급 사용자는 Android Debug Bridge를 통해 직접 APK를 사이드로드할 수 있습니다(`adb install [app.apk]`). 이를 통해 Play Store 목록이 지역에 따라 제한되거나 제거된 앱을 설치할 수 있습니다. APK는 프로젝트의 공식 릴리스 페이지에서만 설치하고, 먼저 개발자 이름을 확인하십시오.
+- **커스텀 ROM의 이점:** LineageOS, GrapheneOS, CalyxOS 사용자는 Google Play를 완전히 비활성화하고 F-Droid + ADB를 유일한 앱 설치 경로로 사용할 수 있습니다. iOS에는 동등한 것이 없습니다.
+- **Google Play에서 Termux 설치.** Termux는 Google Play 빌드를 실험적이라고 설명하며, F-Droid 빌드에 비해 기능이 빠져 있고 버그가 있다고 밝히면서 대부분의 사용자에게 F-Droid 또는 GitHub를 권합니다. `pkg install ollama`를 실행하기 전에 F-Droid 또는 GitHub에서 Termux를 설치하십시오.
+- **Samsung에서 배터리 최적화 화이트리스트 건너뜀.** Galaxy 스마트폰은 백그라운드 프로세스를 공격적으로 종료한다고 널리 보고되어 있습니다([dontkillmyapp.com](https://dontkillmyapp.com/samsung)). 긴 생성은 Termux나 LLM 앱이 명시적으로 화이트리스트에 없으면 백그라운드 종료 정책에 의해 중단될 수 있습니다.
+- **기기에 비해 너무 큰 모델 다운로드.** 7B Q4_K_M 모델(~4.7 GB)은 ~6 GB의 사용 가능 RAM이 필요합니다. 시스템 오버헤드가 있는 12 GB 스마트폰에서는 빡빡합니다. 8 GB 스마트폰에서는 생성 도중 OOM으로 앱이 충돌합니다. 10–12 GB 기기에는 Phi-4 Mini(3.8B, ~2.5 GB)를 사용하십시오. 8 GB에서는 빠듯하므로 8 GB 이하에서는 Qwen3 1.7B(~1.1 GB)를 사용하십시오.
+- 예, Pixel 9 Pro에는 16 GB RAM이 있습니다 — 7B Q4_K_M 모델(~4.7 GB 모델 가중치)을 시스템 RAM이 남은 상태로 실행하기에 충분합니다. 이 사용 사례에는 PocketPal AI나 Maid를 7B GGUF와 함께 사용하십시오. 작은 모델보다 응답이 느릴 것으로 예상됩니다. 더 빠른 응답을 원한다면 Phi-4 Mini(3.8B)를 선택하십시오.
+- 앱에 따라 다릅니다. MLC의 Android 문서는 MLC Chat이 GPU에서 실행된다고 설명하고, PocketPal AI의 README에는 Qualcomm Hexagon NPU 경로가 나와 있습니다. 이 가이드의 다른 앱 등록 정보에는 NPU 사용이 나와 있지 않으므로, 사용 중인 칩에 대해서는 각 앱의 문서를 확인하십시오.
+- 예, 8 GB RAM 변형에서 가능합니다. Galaxy S22는 Snapdragon 8 Gen 1(또는 일부 지역에서 Exynos 2200)을 실행합니다. PocketPal AI와 Maid에서 Qwen3 1.7B 또는 SmolLM2 1.7B를 쓰는 것이 합리적인 출발점입니다. Phi-4 Mini(3.8B)는 8 GB RAM에서 가능하지만 빡빡합니다 — 먼저 다른 모든 앱을 닫으십시오. MLC의 데모 APK는 Snapdragon 8 Gen 2용으로 빌드되어, MLC Chat은 Snapdragon 8 Gen 1에서 검증되지 않았습니다.
+- 백그라운드 제한은 Android 로컬 LLM 앱의 가장 큰 신뢰성 문제입니다. Ollama via Termux는 배터리 최적화 설정에서 Termux가 명시적으로 화이트리스트에 없으면 Samsung과 OnePlus의 백그라운드 종료 정책에 취약합니다. Pixel에서 백그라운드 동작이 더 예측 가능합니다. Samsung One UI에서는 기기 케어 → 배터리 → 절전 모드 앱에서 모든 LLM 앱을 수동으로 화이트리스트에 추가하십시오.
+- 예, 어떤 앱에서든 가능합니다 — AI 응답을 복사하고 어디든 붙여넣으십시오.
+- 저희 편집 관점에서 PocketPal AI가 시작하기 가장 쉽습니다. README는 앱 안에서 Hugging Face의 GGUF 모델을 검색해 내려받거나 로컬 저장소에서 모델을 추가하는 방법을 설명합니다. Maid는 파일 시스템으로 GGUF 파일을 직접 관리하려는 사용자에게 맞습니다. MLC Chat은 다른 앱으로 이식할 수 없는 자체 컴파일 모델 형식(MLC LLM으로 빌드)을 사용합니다.
+- 두 모델과 Android 운영 체제 오버헤드를 위한 충분한 RAM이 기기에 있는 경우에만 가능합니다. Pixel 9 Pro(16 GB)에서: 두 개의 Phi-4 Mini 모델(각 2.5 GB)은 Android와 다른 앱에 약 10 GB가 남으므로 들어가지만, Android가 백그라운드 앱을 종료할 수는 있습니다. 실제로는 다른 앱을 열기 전에 한 앱을 닫으십시오. Ollama via Termux는 단일 `ollama serve` 프로세스로 모델 전환을 지원하며, 한 번에 하나의 모델을 로드합니다.
+- 일부는 가능합니다. PocketPal AI, MLC Chat, Layla는 iOS 버전도 있지만 Maid는 Android 전용이며, Termux를 통한 로컬 API 서버(Ollama via Termux)는 Apple의 앱 샌드박싱 때문에 iOS에서 구현할 수 없습니다. iPhone을 사용 중이라면 PocketPal AI, Private LLM, Locally AI, MLC Chat, 그리고 App Store에서 삭제된 LLM Farm을 다루는 [iPhone용 최고의 로컬 LLM 앱](/ko/power-local-llm/best-lo
+- Private LLM의 Android 앱이 있나요?
+- 제작사 사이트에는 Android 버전이 언급되어 있지 않습니다. [Private LLM](https://privatellm.app)은 iPhone, iPad, Mac용으로 제공되며(사이트 확인일 2026년 12월 26일), 저희 [Private LLM 리뷰](/ko/power-local-llm/private-llm-review)에도 같은 플랫폼이 적혀 있습니다. Android 휴대폰에서는 이 가이드의 PocketPal AI, Maid, Layla, Private AI(이름이 비슷한 다른 앱) 등을 사용하십시오.
+- 이 목록의 Android 앱 중 오픈소스는 무엇이고, 코드는 어디에 있나요?
+- 다음 프로젝트는 GitHub에 소스 코드를 공개하며, 라이선스는 2026년 12월 26일 각 저장소에 표시된 내용입니다: [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) (MIT), [Maid](https://github.com/Mobile-Artificial-Intelligence/maid) (MIT), [MLC LLM](https://github.com/mlc-ai/mlc-llm), MLC Chat의 엔진 (Apache-2.0), [Conduit](https://githu
+- [Android용 최고의 오프라인 받아쓰기 앱](/ko/power-local-llm/best-offline-dictation-apps-for-android) — 휴대폰에서 오프라인으로 작동하는 음성 인식·음성 입력 앱.
+- [Android용 최고의 로컬 AI 개인 비서](/ko/power-local-llm/best-local-ai-personal-assistants-for-android) — 휴대폰에서 작업과 메시지를 처리하는 로컬 AI 앱.
+- [Android용 최고의 로컬 문서 대화 앱](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android) — 내 파일에 대해 휴대폰에서 질문할 수 있는 앱.
+- [Android LLM 앱 빠른 추천](/ko/prompt-bites/best-local-llm-apps-android) — 어떤 앱을 설치할지만 알고 싶다면? 빠른 비교.
+- Android용 최고의 로컬 LLM 앱: 6가지 앱 비교
