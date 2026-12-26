@@ -55,6 +55,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for Apple users who want one native, open-source app for on-device chat and their own Ollama, LM Studio or LiteLLM server; requires OS 26.6, on-device use needs supported hardware, and the project is under nine months old with a single maintainer.',
   lastVerifiedDate: '2026-12-18',
-  lastUpstreamUpdate: '2026-12-18', // App Store v1.8.0 current version date 2026-12-18T12:04Z (iTunes lookup); newest GitHub release v1.8.5 2026-12-15
+  lastUpstreamUpdate: '2026-12-23', // App Store v1.8.10 current version date 2026-12-23T17:31Z (iTunes lookup, read 2026-12-26); newest GitHub release v1.8.10 2026-12-21
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6761379499',
 }

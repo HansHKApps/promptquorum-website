@@ -67,6 +67,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who already self-host Open WebUI or run their own model endpoints and want a native, GPL-3.0 phone client that copes with reverse-proxy sign-in, if they accept that its performance and voice quality are untested, that the iOS version is a paid download, and that the maker is an individual.',
   lastVerifiedDate: '2026-12-13',
-  lastUpstreamUpdate: '2026-12-12', // GitHub pushed_at 2026-12-12 (API, 2026-12-13); latest app release v4.3.4 2026-12-08, desktop-v0.2.3 2026-12-09
-  lastUpstreamUpdateSource: 'https://github.com/cogwheel0/conduit (last push 2026-12-12; latest release v4.3.4 2026-12-08)',
+  lastUpstreamUpdate: '2026-12-26', // GitHub pushed_at 2026-12-26 (API, 2026-12-26); latest app release v4.3.5 2026-12-21 (App Store 4.3.5 2026-12-21)
+  lastUpstreamUpdateSource: 'https://github.com/cogwheel0/conduit (last push 2026-12-26; latest release v4.3.5 2026-12-21)',
 }

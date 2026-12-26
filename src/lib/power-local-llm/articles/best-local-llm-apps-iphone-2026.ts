@@ -82,7 +82,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — free, by the LM Studio team, v1.67.0 (4 Nov 2026). Apple MLX engine, Shortcuts support, Apple Foundation Models access.',
           'Google AI Edge Gallery — free, by Google, v1.0.19 (17 Dec 2026). Gemma 4, agent skills, thinking mode, image and audio input.',
           'MLC Chat — free, MLC LLM project. Metal-accelerated, but the iPhone app has had no update since v1.6 (27 Sep 2024) — treat as possibly unmaintained.',
-          'Apple Intelligence — system-integrated, not a separate app. On-device ~3B model behind system features such as writing help and notification summaries.',
+          'Apple Intelligence — system-integrated, not a separate app. Apple\'s on-device models (a 3B dense model and, on the most capable Apple silicon, a 20B sparse model; Apple, June 2026) power system features such as writing help and notification summaries.',
           'Recommended model for iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB). Newer options: Gemma 4 E2B/E4B, Qwen3.5 4B.',
           'Older iPhones (14 Pro): Qwen3 1.7B or SmolLM 2 1.7B — fits in 6 GB RAM.',
         ],
@@ -137,11 +137,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI is the recommended free default.** Open-source (MIT), App Store install, supports any GGUF model from Hugging Face. Local chat needs no account (README); premium Pals and "PocketPal Plus" are optional in-app purchases.',
           '**Private LLM is the paid option in this guide ($4.99 one-time, no subscription).** One purchase covers iPhone, iPad, and Mac, and Family Sharing extends to up to six people. Curated model library; per the developer it plugs into Siri and Shortcuts.',
           '**Locally AI is the free MLX-based alternative, developed by the LM Studio team.** Runs Llama, Gemma (incl. Gemma 4), Qwen, and DeepSeek models on Apple MLX, works with iOS Shortcuts, and can expose Apple\'s own on-device foundation model as a chat interface.',
-          '**Google AI Edge Gallery is Google\'s free Gemma 4 app for iPhone.** Thinking mode, agent skills, and image/audio input; models run in the LiteRT-LM format, not GGUF. Google still describes the app as in active development.',
+          '**Google AI Edge Gallery is Google\'s free Gemma 4 app for iPhone.** Thinking mode, agent skills, and image/audio input; models run in the LiteRT-LM format, not GGUF. Google\'s README calls the app an experimental Beta release.',
           '**MemoryAI is the free offline chat app with an editable memory and a PIN-locked Kid Mode (added after the main comparison).** It adds document Q&A, hands-free voice and GGUF import from Hugging Face; the App Store lists version 1.0.96, no public source code was found, and there is no PromptQuorum speed figure for it.',
           '**MLC Chat is Metal-accelerated but dormant on iPhone.** Its App Store build has not been updated since v1.6 on 27 September 2024, so its model library predates Phi-4 Mini and Gemma 3. The MLC LLM engine itself is still active on GitHub.',
           '**LLM Farm is currently not on the App Store or TestFlight.** Its own README calls it "temporarily unavailable". It remains open-source and build-from-source via Xcode, but its last release was 1.4.3 in January 2025 and its last code push was 30 January 2026.',
-          '**Apple Intelligence is on-device but not a separate app.** Apple\'s ~3B foundation model powers system features (Writing Tools, Notification Summaries). Since iOS 26, third-party apps can call it via the Foundation Models framework, and Shortcuts can prompt it with the "Use Model" action.',
+          '**Apple Intelligence is on-device but not a separate app.** Apple\'s on-device foundation models (a 3B dense model and, on the most capable Apple silicon, a 20B sparse model that activates 1 to 4B parameters per request, per Apple\'s June 2026 announcement) power system features (Writing Tools, Notification Summaries). Since iOS 26, third-party apps can call it via the Foundation Models framework, and Shortcuts can prompt it with the "Use Model" action.',
           '**Recommended model for iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB).** Gemma 4 E2B/E4B and Qwen3.5 4B are newer alternatives with no PromptQuorum speed figures yet. Older iPhones with 6 GB RAM (iPhone 14 Pro): Qwen3 1.7B or SmolLM 2 1.7B.',
         ],
       },
@@ -156,7 +156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Minimum iPhone by model size:** 1.7B: 6 GB (iPhone 14 Pro); 3B–4B: 8 GB+ iPhone (15 Pro, 16 series, 16e, 17 series, 18 Pro).',
           '**Recommended free app:** PocketPal AI — App Store, open-source, model flexibility.',
           '**Paid option:** Private LLM — $4.99 one-time (iPhone + iPad + Mac), Shortcuts + Siri support.',
-          '**Offline:** After the model is downloaded, on-device chat in all six works without WiFi; features that fetch live data (for example Google AI Edge Gallery\'s Wikipedia and maps skills, or Locally AI\'s optional LM Link) need a connection. Per the README or listing of PocketPal AI, Private LLM, Locally AI and Google AI Edge Gallery, on-device chat makes no cloud calls (not verified for MLC Chat or LLM Farm); Apple Intelligence can use Private Cloud Compute.',
+          '**Offline:** After the model is downloaded, on-device chat in all six works without WiFi; features that fetch live data (for example Google AI Edge Gallery\'s Wikipedia and maps skills, or Locally AI\'s optional LM Link) need a connection. Per the README or listing of PocketPal AI, Private LLM and Locally AI, on-device chat makes no cloud calls (not verified for MLC Chat or LLM Farm). Google AI Edge Gallery\'s README says no internet is required, but its App Store label lists device ID, usage and diagnostic data (some linked to you); Apple Intelligence can use Private Cloud Compute.',
         ],
       },
       whichApp: {
@@ -211,9 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'iPhone App Comparison Table',
         content:
-          '**The six main options differ on three axes that matter to most users: cost, model flexibility, and integration with iOS.** Prices and versions were read from the US App Store listings and project pages on 2026-12-26.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-en.webp',
-        imageCaption: 'iPhone local LLM app comparison table: cost, speed and integration for PocketPal AI, Private LLM, Locally AI and more',
+          '**The six main options differ on three axes that matter to most users: cost, model flexibility, and integration with iOS.** Prices and versions were read from the US App Store listings and project pages on 2026-12-26. The table also lists LLM Farm, which is not on the App Store at the moment, and three apps added later: MemoryAI, fullmoon and Polyaura Cloak.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -229,11 +227,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Cost': 'Free (MIT) + optional in-app purchases', 'Privacy': 'On-device chat, no account (README)', 'Best for': 'Free default for most users' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Cost': '$4.99 one-time', 'Privacy': 'On-device; no accounts or tracking (developer)', 'Best for': 'Shortcuts + Siri integration' },
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Cost': 'Free (LM Studio team)', 'Privacy': 'On-device; no data collection (listing)', 'Best for': 'MLX + Shortcuts, LM Studio link' },
-          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Cost': 'Free (Google)', 'Privacy': 'On-device after download; label lists diagnostics (listing)', 'Best for': 'Gemma 4, thinking mode, agent skills' },
+          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Cost': 'Free (Google)', 'Privacy': 'On-device after download; label lists device ID, diagnostics', 'Best for': 'Gemma 4, thinking mode, agent skills' },
           { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Cost': 'Free (open-source)', 'Privacy': 'Local inference (project docs; unverified)', 'Best for': 'MLC LLM toolchain users (iOS app dormant)' },
           { 'App': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', 'Cost': 'Free (build from source)', 'Privacy': 'Local inference (project docs; unverified)', 'Best for': 'Developers (not on App Store, stale)' },
           { 'App': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', 'Cost': 'Free (built into iOS)', 'Privacy': 'Local + Private Cloud Compute (Apple)', 'Best for': 'Writing help, notification summaries' },
-          { 'App': '[MemoryAI](/power-local-llm/memoryai-review)', 'Cost': 'Free; no ads or in-app purchases', 'Privacy': 'On-device after download; usage events and crash reports sent', 'Best for': 'Documents, editable memory, Kid Mode' },
+          { 'App': '[MemoryAI](/power-local-llm/memoryai-review)', 'Cost': 'Free; no ads or in-app purchases', 'Privacy': 'On-device by default; usage events and crash reports sent', 'Best for': 'Documents, editable memory, Kid Mode' },
           { 'App': '[fullmoon](/power-local-llm/fullmoon-review)', 'Cost': 'Free (MIT)', 'Privacy': 'On-device per maker; policy contradicts itself', 'Best for': 'Simple offline chat; no release since Jan 2025' },
           { 'App': '[Polyaura Cloak](/power-local-llm/cloak-local-ai-review)', 'Cost': 'Paid once ($19.99, US store); no subscription', 'Privacy': 'On-device after model download; optional survey and opt-in usage counts', 'Best for': 'Setup-free chat, Voice Memos, Recap' },
         ],
@@ -292,20 +290,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: LM Studio\'s Free MLX App',
         content:
-          '**Locally AI is a free chat app (its listing says it collects no data) developed by the LM Studio team (listed under Element Labs Inc), built on Apple\'s own MLX framework instead of llama.cpp.** Of the six compared apps, it is the only one that exposes Apple\'s on-device foundation model as a chat interface. Full review: [Locally AI Review](/power-local-llm/locally-ai-review).',
+          '**Locally AI is a free chat app (its listing says it collects no data) developed by the LM Studio team (listed under Element Labs Inc), built on Apple\'s own MLX framework instead of llama.cpp.** Of the six compared apps, it is the only one that exposes Apple\'s on-device foundation model as a chat interface (added apps further down, such as Reins, Vanta and OpenClient, also offer it). Full review: [Locally AI Review](/power-local-llm/locally-ai-review).',
         items: [
           '**What it is:** an iOS/iPadOS/macOS app using Apple MLX for inference, developed by the team behind the desktop LM Studio app.',
           '**Install:** App Store → "Locally AI". Free, no in-app purchases listed, no account required (per the listing), runs offline.',
           '**Version and last update:** v1.67.0, released 4 November 2026 (App Store version history); earlier releases were 1.66.0 (15 October) and 1.65.0 (14 September 2026) — under three months old, so no stale warning.',
-          '**Model library:** Llama 3.2, Gemma 2/3/4, Qwen 3 and 3.5, DeepSeek, LFM 2.5, Bonsai, and Apple Foundation Models — a broader and more current catalog than MLC Chat\'s.',
+          '**Model library:** Llama 3.2, Gemma 2/3/4, Qwen 3 and 3.5, DeepSeek, LFM (LFM 3 added in version 1.67.0), Bonsai, and Apple Foundation Models — a broader and more current catalog than MLC Chat\'s.',
           '**iOS Shortcuts:** exposes a Shortcuts action, matching Private LLM\'s automation support at zero cost.',
-          '**LM Link:** an optional feature that connects to LM Studio running on a Mac over what LM Studio describes as an end-to-end encrypted link, letting the iPhone app hand off to a larger model on a home machine when needed.',
+          '**LM Link:** an optional feature that connects to LM Studio running on your computer over what LM Studio describes as an end-to-end encrypted link, letting the iPhone app hand off to a larger model on a home machine when needed.',
           '**Requirements:** iOS/iPadOS 18.1 or later (macOS 26.0 or later for the Mac version).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Of the six compared apps, Locally AI is the only one that can put Apple\'s own on-device foundation model behind a normal chat window — useful if you want to test what Apple Intelligence\'s model can do without hunting through Writing Tools menus. For third-party GGUF-style flexibility, PocketPal AI still has the larger model catalog.',
+            text: 'Of the six compared apps, Locally AI is the only one that can put Apple\'s own on-device foundation model behind a normal chat window (added apps such as Reins, Vanta and OpenClient also offer it) — useful if you want to test what Apple Intelligence\'s model can do without hunting through Writing Tools menus. For third-party GGUF-style flexibility, PocketPal AI still has the larger model catalog.',
           },
         ],
       },
@@ -313,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery: Google\'s Free Gemma 4 App',
         content:
-          '**Google AI Edge Gallery is Google\'s free app for running its Gemma 4 models on the phone, and it is available on the iPhone App Store.** The listing shows AI Chat with a thinking mode, agent skills, image and audio input, and model benchmarking. Google says the app is in active development. Full review: [Google AI Edge Gallery Review](/power-local-llm/google-ai-edge-gallery-review).',
+          '**Google AI Edge Gallery is Google\'s free app for running its Gemma 4 models on the phone, and it is available on the iPhone App Store.** The listing shows AI Chat with a thinking mode, agent skills, image and audio input, and model benchmarking. Google\'s README calls it an experimental Beta release. Full review: [Google AI Edge Gallery Review](/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**What it is:** Google\'s on-device AI showcase app, built on Google\'s LiteRT-LM runtime. Free; no in-app purchases are listed.',
           '**Install:** App Store → "Google AI Edge Gallery". Requires iOS 17.0 or later. Models download separately inside the app.',
@@ -373,11 +371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence: System-Integrated On-Device AI',
         content:
-          '**Apple Intelligence runs Apple\'s own ~3B foundation model on-device on iPhone 15 Pro and newer (the iPhone 15 Pro generation, reported at 8 GB RAM; Apple does not state RAM).** It is not a chat app by default — Apple says the models behind it are tuned for writing and refining text, summarising notifications and in-app actions. Since iOS 26, Apple\'s Foundation Models framework lets third-party developers call that same on-device model directly, and apps like Locally AI now use it to expose a genuine chat interface on top of it. iOS 27 extends the framework: Apple\'s developer guide says apps can use any language model that conforms to its language-model protocol, including Apple\'s own models and cloud models.',
+          '**Apple Intelligence runs Apple\'s on-device foundation models (a 3-billion-parameter dense model and, on the most capable Apple silicon, a 20-billion-parameter sparse model that activates 1 to 4 billion parameters per request, per Apple\'s June 2026 announcement) on iPhone 15 Pro and newer (the iPhone 15 Pro generation, reported at 8 GB RAM; Apple does not state RAM).** Apple does not say which iPhones run the larger model. It is not a chat app by default — Apple says the models behind it are tuned for writing and refining text, summarising notifications and in-app actions. Since iOS 26, Apple\'s Foundation Models framework lets third-party developers call that same on-device model directly, and apps like Locally AI now use it to expose a genuine chat interface on top of it. iOS 27 extends the framework: Apple\'s developer guide says apps can use any language model that conforms to its language-model protocol, including Apple\'s own models and cloud models.',
         items: [
           '**Where it lives:** integrated into iOS 18+ (Foundation Models framework added in iOS 26). Enable in Settings → Apple Intelligence & Siri.',
           '**Hardware requirement:** iPhone 15 Pro / 15 Pro Max, iPhone 16 series, iPhone 16e, iPhone 17 series, and the 2026 iPhone 18 Pro, 18 Pro Max, and iPhone Duo (A20 Pro). Earlier iPhones (14 and below) do not support Apple Intelligence. Check Apple\'s current compatibility list for iOS 27 before buying.',
-          '**Siri AI (iOS 27):** Apple describes Siri AI as available in beta in iOS 27, rolling out in English first, not initially available in the EU on iOS, and subject to daily usage limits for some server-side features. It is separate from the on-device chat apps in this guide.',
+          '**Siri AI (iOS 27):** Apple describes Siri AI as available in beta in iOS 27 in a limited set of languages to start (Apple\'s footnote lists Chinese (Traditional), English, French, Japanese, Korean, Norwegian, Portuguese, Spanish, Turkish and Vietnamese), not initially available in the EU on iOS, and subject to daily usage limits for some server-side features. It is separate from the on-device chat apps in this guide.',
           '**System features:** Writing Tools (write, improve, summarise), Notification Summaries, Genmoji.',
           '**Foundation Models framework (iOS 26+):** a native Swift API giving developers direct access to the same on-device model with a few lines of code — this is how Locally AI surfaces it as a chat option, and how the Shortcuts "Use Model" action can route a prompt to it, to Private Cloud Compute, or to ChatGPT.',
           '**Private Cloud Compute:** for tasks beyond the on-device model\'s capability, Apple Intelligence can send the request to Private Cloud Compute (PCC) — Apple-operated servers running larger models which Apple states do not retain user data. See Apple\'s Apple Intelligence & Privacy documentation for the controls available on your device.',
@@ -399,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Model library:** Models download inside the app (the developer\'s model page lists a first download of about 0.8 GB, or about 2.6 GB on iPhones with 6 GB of RAM or more), and custom GGUF files can be imported from Hugging Face. It uses two inference engines: llama.cpp and Google\'s LiteRT.',
           '**Features:** Document Q&A, an Agent Memory you can open, edit and delete, hands-free voice (on-device speech input and read-aloud), image understanding with vision models, and a Kid Mode locked behind a parent PIN.',
           '**Requirements and price:** iOS 16.4+. Free, with no ads, subscriptions or in-app purchases.',
-          '**Privacy and licence:** Chat, documents and memories stay on the device after the model download. The app sends usage events and crash reports (no chat content, per the developer). No public source code was found.',
+          '**Privacy and licence:** Chat, documents and memories stay on the device after the model download unless you switch on optional features: web search (search words go to You.com or Wikipedia), a model on your own computer, or iCloud backup. The app sends usage events and crash reports (no chat content, per the developer). No public source code was found.',
           '**Install path:** App Store. First released on 30 March 2026, so it is a young app. The App Store lists version 1.0.96.',
         ],
         callouts: [
@@ -473,7 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky is a $0.99 iPhone, iPad and Mac assistant that carries a small local AI model inside its 4 GB download.** It was added after the main comparison, so it is not in the speed figures and PromptQuorum did not test it.',
         items: [
           '**Built in:** Qwen3 0.6B, a voice and an offline encyclopedia, per the maker, so it answers in airplane mode right after install. Larger models (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) are optional downloads, and a .gguf file you already have can be added.',
-          '**Features:** Voice questions and spoken answers, offline translation, camera identification of plants and animals, nearby messaging over Bluetooth, calendar, reminders and notes, and an Apple Watch app since version 1.2.',
+          '**Features:** Voice questions and spoken answers, offline translation, camera identification of plants and animals, nearby messaging over Bluetooth, calendar, reminders and notes, and an Apple Watch app since version 1.3.',
           '**Requirements and price:** iOS 17 or later. $0.99 once in the US, with Family Sharing and no subscription; about 4 GB, so install on Wi-Fi.',
           '**Privacy and licence:** The policy says questions, voice and files stay on the device, with optional internet features (weather, news, email, area chat) that can be switched off. No public source code was found.',
           '**Install path:** App Store. First released on 15 November 2026; the App Store lists version 1.3, updated on 13 December 2026, with 2 US ratings at the check.',
@@ -763,9 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
         content:
-          '**iPhone RAM determines the model size ceiling — not the chip generation.** A 6 GB iPhone (14 Pro, 15) can run 1.7B models; an 8 GB+ iPhone (15 Pro, 16 series, 16e, 17 series) can run 3B–4B models. Newer small models worth trying alongside Phi-4 Mini: Gemma 4 E2B and E4B (Google, April 2026; about 2.58 GB and 3.65 GB as LiteRT-LM files) and the Qwen3.5 small series (Alibaba, March 2026; 0.8B, 2B, 4B, and 9B, Apache 2.0 per the Artificial Analysis summary). PromptQuorum has no speed figures for them; Locally AI and Google AI Edge Gallery ship them directly. For the broader model landscape across all hardware (not just mobile), see [Best Local LLMs in 2026](/local-llms/best-local-llms).',
-        image: '/images/iphone-llm-apps-models-tier-en.svg',
-        imageCaption: 'Local LLM model recommendations by iPhone RAM tier, from 4 GB iPhones to the 12 GB iPhone 17 Pro',
+          '**iPhone RAM determines the model size ceiling — not the chip generation.** A 6 GB iPhone (14 Pro, 15) can run 1.7B models; an 8 GB+ iPhone (15 Pro, 16 series, 16e, 17 series) can run 3B–4B models. Newer small models worth trying alongside Phi-4 Mini: Gemma 4 E2B and E4B (Google, 31 March 2026; about 2.58 GB and 3.65 GB as LiteRT-LM files) and the Qwen3.5 small series (Alibaba, March 2026; 0.8B, 2B, 4B, and 9B, Apache 2.0 per the Artificial Analysis summary). PromptQuorum has no speed figures for them; Locally AI and Google AI Edge Gallery ship them directly. For the broader model landscape across all hardware (not just mobile), see [Best Local LLMs in 2026](/local-llms/best-local-llms).',
         columns: ['iPhone Tier (Year, RAM)', 'Recommended Model', 'Download Size'],
         rows: [
           { 'iPhone Tier (Year, RAM)': 'iPhone 18 Pro / Pro Max (2026, ~12 GB reported)', 'Recommended Model': 'Start as 17 Pro; RAM not published by Apple', 'Download Size': '~2.0–3.7 GB' },
@@ -779,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'For older 6 GB iPhones, Qwen3 1.7B or SmolLM 2 1.7B (HuggingFace) are sensible choices in 2026; Qwen3.5 2B is a newer option in the same size class. Models this small produce coherent short-form responses (1–3 paragraphs) but struggle with multi-step reasoning. Do not install Phi-4 Mini on a 6 GB iPhone — it nominally fits, but iOS ends an app that exceeds its device-dependent memory limit. Apple\'s product pages do not state iPhone RAM: the RAM figures here are widely reported specs, and the ~12 GB for the 18 Pro comes from press reports.',
+            text: 'For older 6 GB iPhones, Qwen3 1.7B or SmolLM 2 1.7B (HuggingFace) are sensible choices in 2026; Qwen3.5 2B is a newer option in the same size class. Models this small produce coherent short-form responses (1–3 paragraphs) but struggle with multi-step reasoning. Do not install Phi-4 Mini on a 6 GB iPhone — it nominally fits, but iOS ends an app that exceeds its device-dependent memory limit. Apple\'s product pages do not state iPhone RAM: the RAM figures here come from third-party specification listings (GSMArena), and the ~12 GB for the iPhone 18 Pro comes from a MacRumors report of 9 September 2026 that cites Xcode 27.',
           },
         ],
       },
@@ -788,8 +784,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Battery Drain and Thermal Throttling',
         content:
           '**On-device LLM inference on iPhone is CPU/GPU-intensive and produces heat.** Sustained generation can throttle the chip and drain the battery quickly; PromptQuorum has not measured the drain.',
-        image: '/images/iphone-llm-apps-battery-thermal-en.svg',
-        imageCaption: 'iPhone on-device LLM battery and thermal guide: power draw, thermal throttling and cooling tips',
         items: [
           '**Sustained generation can trigger thermal throttling.** When the chip gets hot, iOS reduces clock speeds and tokens/sec drop. When it starts and how much speed you lose depends on the phone, case, charging, and room temperature; PromptQuorum has not measured this. Letting the phone cool restores speed.',
           '**Mitigation:** keep the iPhone face-up on a hard surface (not in your hand or pocket) during long inference sessions to allow heat dissipation. A passive heat sink case helps but is rarely necessary for short interactions.',
@@ -808,8 +802,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Shortcuts, Siri, and Sideloading',
         content:
           '**iOS integration varies significantly by app.** Private LLM and Locally AI both support Shortcuts; PocketPal AI\'s App Store release notes mention Shortcuts (version 1.11.7), and Google AI Edge Gallery and MLC Chat are standalone chat apps with no Shortcuts or Siri integration mentioned in their README or App Store listing.',
-        image: '/images/iphone-llm-apps-ios-integration-en.svg',
-        imageCaption: 'iOS integration of iPhone local LLM apps: which support Shortcuts, Siri, open source and App Store install',
         items: [
           '**Private LLM** plugs into Shortcuts and Siri, per the developer, and can hand responses to apps that support x-callback-url. The most iOS-native of the chat apps here.',
           '**Locally AI** exposes a Shortcuts action for free, and can route a Shortcut to Apple\'s own on-device foundation model via its Foundation Models framework integration — Shortcuts automation without paying, and its website also lists Siri integration (Hey, Locally AI).',
@@ -823,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Private LLM Shortcut: summarise selected text',
-            text: '1. Input: the Share Sheet passes the text you selected to the shortcut as Shortcut Input.\n2. Action: Private LLM text generation (from the Private LLM app\'s Shortcuts actions) → Prompt: "Summarise the following text in three bullet points: [Shortcut Input]" → pick a model installed in the app.\n3. Action: "Show Result" or "Copy to Clipboard".\nTurn on Show in Share Sheet so you can run it on selected text from any app with a Share button, without WiFi once the model is downloaded. Action names follow the developer\'s description and may differ by app version.',
+            text: '1. Input: the Share Sheet passes the text you selected to the shortcut as Shortcut Input.\n2. Action: Private LLM text generation (from the Private LLM app\'s Shortcuts actions) → Prompt: "Summarise the following text in three bullet points: [Shortcut Input]" → pick a model installed in the app.\n3. Action: "Show Result" or "Copy to Clipboard".\nTurn on Show in Share Sheet so you can run it on selected text from any app with a Share button, without WiFi once the model is downloaded. Per the developer\'s FAQ, iOS does not let a Shortcut run the model fully in the background: Apple\'s background GPU access starts only after a direct tap or swipe inside the app, and without it the model is limited to the CPU, which the developer says is more than 10 times slower. Action names follow the developer\'s description and may differ by app version.',
           },
           {
             label: 'Apple Intelligence Shortcut: rewrite for tone',
@@ -833,7 +825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'For hands-free use while driving or cooking, Private LLM and Locally AI are the only two of the five third-party apps in the main comparison whose developers list Siri integration, which lets you use them without touching the phone. Apple Intelligence supports voice via Siri but only for system tasks (writing, summarising, app actions) — it does not expose general Q&A like the chat apps do.',
+            text: 'For hands-free use (for example while cooking), Private LLM and Locally AI are the only two of the five third-party apps in the main comparison whose developers list Siri integration, which lets you use them without touching the phone. Apple Intelligence supports voice via Siri but only for system tasks (writing, summarising, app actions) — it does not expose general Q&A like the chat apps do.',
           },
         ],
       },
@@ -867,8 +859,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [App Store listing](https://apps.apple.com/app/id6749645337) (v1.0.19, free, iOS 17.0+, Gemma 4, Agent Skills, Thinking Mode), [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) and Google\'s [LiteRT-LM Gemma 4 page](https://developers.google.com/edge/litert-lm/models/gemma-4) (E2B/E4B file sizes and memory, vendor figures). Read 2026-12-26.',
           'MLC Chat / MLC LLM project — [App Store listing](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6, 27 Sep 2024, version history), [llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) and [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (engine repository). Read 2026-12-26.',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: "temporarily unavailable" in TestFlight and App Store; release 1.4.3 of 27 Jan 2025; last push 30 Jan 2026; developer comment of 19 Nov 2025 in [issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) and the [PromptQuorum LLM Farm review](/power-local-llm/llm-farm-review). Read 2026-12-26.',
-          'Apple Intelligence and on-device foundation models — [Apple Machine Learning Research](https://machinelearning.apple.com), the [What\'s new in iOS 27 developer guide](https://developer.apple.com/wwdc26/guides/ios/) (Foundation Models framework), and the [iPhone 18 Pro page](https://www.apple.com/iphone-18-pro/) (A20 Pro, Dual 16-core Neural Engine, Siri AI beta, no RAM figure) and [iPhone Duo page](https://www.apple.com/iphone-duo/). Read 2026-12-26.',
+          'Apple Intelligence and on-device foundation models — [Apple Machine Learning Research, third-generation Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), the [What\'s new in iOS 27 developer guide](https://developer.apple.com/wwdc26/guides/ios/) (Foundation Models framework), and the [iPhone 18 Pro page](https://www.apple.com/iphone-18-pro/) (A20 Pro, Dual 16-core Neural Engine, Siri AI beta with its language footnote, no RAM figure) and [iPhone Duo page](https://www.apple.com/iphone-duo/). Read 2026-12-26.',
           'Qwen3.5 small series (0.8B–9B, March 2026) — [Artificial Analysis summary](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'Gemma 4 release date — Google DeepMind\'s [Gemma release log](https://ai.google.dev/gemma/docs/releases) (Gemma 4: 31 March 2026). iPhone 18 Pro RAM — [MacRumors, 9 September 2026](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (RAM found in Xcode 27). Read 2026-12-26. The other iPhone RAM figures are third-party data, not published by Apple: specification pages of [GSMArena](https://www.gsmarena.com).',
           'Shortcuts and LM Link — Apple\'s [Use Model action guide](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv) (on-device, Private Cloud Compute and ChatGPT model options) and LM Studio\'s [LM Link in Locally guide](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) (end-to-end encrypted link; needs an LM Studio account and an internet connection to set up). Read 2026-12-26.',
         ],
       },
@@ -894,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use Siri with a local model?',
-            a: 'Yes, with Private LLM ($4.99 one-time). The developer states it plugs directly into Siri and Shortcuts, so a prompt can be routed to the on-device model without an internet connection. Locally AI also lists Siri integration on its website (Hey, Locally AI) and supports Shortcuts automation; PocketPal AI, Google AI Edge Gallery, and MLC Chat do not mention Siri voice integration. Apple Intelligence integrates with Siri but only for system tasks (writing, summarising, app actions), not general Q&A; Siri AI is a separate iOS 27 beta feature, English first and not initially in the EU.',
+            a: 'Yes, with Private LLM ($4.99 one-time). The developer states it plugs directly into Siri and Shortcuts, so a prompt can be routed to the on-device model without an internet connection. Locally AI also lists Siri integration on its website (Hey, Locally AI) and supports Shortcuts automation; PocketPal AI, Google AI Edge Gallery, and MLC Chat do not mention Siri voice integration. Apple Intelligence integrates with Siri but only for system tasks (writing, summarising, app actions), not general Q&A; Siri AI is a separate iOS 27 beta feature, available in a limited set of languages to start and not initially in the EU.',
           },
           {
             q: 'Do these apps work on iPhone SE or older iPhones?',
@@ -914,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use local AI in iOS Shortcuts?',
-            a: 'Yes, via Private LLM (its Shortcuts actions), Locally AI (a free Shortcuts action), or Apple Intelligence (the "Use Model" action, available since iOS 26). PocketPal AI\'s App Store release notes mention Shortcuts (version 1.11.7); Google AI Edge Gallery and MLC Chat do not mention Shortcuts actions. Among the five third-party apps in the main comparison, Locally AI is the only free option that lists both Shortcuts support and access to Apple\'s own on-device model.',
+            a: 'Yes, via Private LLM (its Shortcuts actions), Locally AI (a free Shortcuts action), or Apple Intelligence (the "Use Model" action, available since iOS 26). PocketPal AI\'s App Store release notes mention Shortcuts (version 1.11.7); Google AI Edge Gallery and MLC Chat do not mention Shortcuts actions. Among the five third-party apps in the main comparison, Locally AI is the only free option that lists both Shortcuts support and access to Apple\'s own on-device model (added apps such as Reins, Vanta and OpenClient also offer the Apple model).',
           },
           {
             q: 'How does local AI compare to the ChatGPT app on iPhone?',
@@ -930,7 +923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can the iPhone Duo or iPhone 18 Pro run a local LLM offline?',
-            a: 'In principle yes: both use Apple\'s A20 Pro chip, and the apps in this guide run on any iPhone that meets their iOS minimum. What decides the model size is RAM, and Apple\'s iPhone 18 Pro and iPhone Duo pages do not state a RAM figure; press reports put the iPhone 18 Pro at 12 GB, which is unconfirmed. PromptQuorum has no measured speeds for either phone. Install PocketPal AI and run its built-in benchmark to see what your phone actually does.',
+            a: 'In principle yes: both use Apple\'s A20 Pro chip, and the apps in this guide run on any iPhone that meets their iOS minimum. What decides the model size is RAM, and Apple\'s iPhone 18 Pro and iPhone Duo pages do not state a RAM figure; MacRumors reported on 9 September 2026, citing Xcode 27, that the iPhone 18 Pro has 12 GB, but Apple has not confirmed it. PromptQuorum has no measured speeds for either phone. Install PocketPal AI and run its built-in benchmark to see what your phone actually does.',
           },
           {
             q: 'Do these apps work on iPad?',
@@ -942,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there an Ollama app for iPhone?',
-            a: 'Ollama\'s download page lists macOS, Windows, and Linux, and no iPhone app. To use Ollama or LM Studio models from an iPhone, run the server on a Mac or PC and connect from a client app; Locally AI offers LM Link, which LM Studio describes as an encrypted connection to LM Studio on a Mac. For models that run entirely on the phone, use the apps in this guide.',
+            a: 'Ollama\'s download page lists macOS, Windows, and Linux, and no iPhone app. To use Ollama or LM Studio models from an iPhone, run the server on a Mac or PC and connect from a client app; Locally AI offers LM Link, which LM Studio describes as an encrypted connection to LM Studio on your computer. For models that run entirely on the phone, use the apps in this guide.',
           },
           {
             q: 'Should I download Gemma 4 or Phi-4 Mini?',
@@ -971,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Best Local LLMs in 2026](/local-llms/best-local-llms) — broader model authority covering all hardware tiers, not just mobile.',
           '[Build a Local Voice Assistant on Your Phone: Whisper + Local LLM](/power-local-llm/voice-assistant-local-mobile-offline) — extends these apps with offline voice input/output.',
           '[Best Local AI App for Low-End PCs](/power-local-llm/best-local-ai-app-low-end-pc) — desktop alternative for users who want a more capable home machine to remote-connect to.',
-          '[Enclave AI Review 2026](/power-local-llm/enclave-ai-review) — a closer look at Enclave AI, an on-device AI assistant app for iPhone, iPad, and Mac with document interaction and Siri/Shortcuts automation.',
+          '[Enclave AI Review](/power-local-llm/enclave-ai-review) — a closer look at Enclave AI, an on-device AI assistant app for iPhone, iPad, and Mac with document interaction and Siri/Shortcuts automation. The App Store listing requires iOS 27.0 or later.',
           '[Local LLM Software Directory 2026](/directory) — directory of every local-LLM tool worth knowing across all platforms.',
         ],
       },
@@ -1044,7 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI – kostenlos, vom LM-Studio-Team, v1.67.0 (4. Nov. 2026). Apple-MLX-Engine, Kurzbefehle-Unterstützung, Zugriff auf Apple Foundation Models.',
           'Google AI Edge Gallery – kostenlos, von Google, v1.0.19 (17. Dez. 2026). Gemma 4, Agent Skills, Denkmodus, Bild- und Audioeingabe.',
           'MLC Chat – kostenlos, MLC-LLM-Projekt. Metal-beschleunigt, aber die iPhone-App hat seit v1.6 (27. Sep. 2024) kein Update erhalten – möglicherweise nicht mehr gepflegt.',
-          'Apple Intelligence – systemintegriert, keine eigenständige App. Das On-Device-Modell mit ~3B Parametern steht hinter Systemfunktionen wie Schreibhilfe und Benachrichtigungs-Zusammenfassungen.',
+          'Apple Intelligence – systemintegriert, keine eigenständige App. Apples On-Device-Modelle (ein dichtes 3B-Modell und auf den leistungsfähigsten Apple-Chips ein dünn besetztes 20B-Modell; Apple, Juni 2026) stehen hinter Systemfunktionen wie Schreibhilfe und Benachrichtigungs-Zusammenfassungen.',
           'Empfohlenes Modell für iPhone 16 Pro / 17 Pro: Phi-4 Mini (3,8B Q4_K_M, ~2,5 GB). Neuere Optionen: Gemma 4 E2B/E4B, Qwen3.5 4B.',
           'Ältere iPhones (14 Pro): Qwen3 1.7B oder SmolLM 2 1.7B – passt in 6 GB RAM.',
         ],
@@ -1089,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Häufige Fehler', anchor: '#common-mistakes' },
       { label: 'Quellen', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
-      { label: 'Weitere Apps und ausführliche Tests', anchor: '#related-reading' },
+      { label: 'Weitere Apps und ausführliche Rezensionen', anchor: '#related-reading' },
     ],
     sections: {
       tldr: {
@@ -1099,11 +1092,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI ist die empfohlene kostenlose Standard-App.** Quelloffen (MIT), Installation über den App Store, unterstützt jedes GGUF-Modell von Hugging Face. Der lokale Chat braucht kein Konto; Premium-Pals und „PocketPal Plus" sind optionale In-App-Käufe.',
           '**Private LLM ist die kostenpflichtige Option ($4.99 einmalig, kein Abo).** Ein Kauf deckt iPhone, iPad und Mac ab, und Family Sharing erstreckt sich auf bis zu sechs Personen. Kuratierte Modellbibliothek; laut Entwickler ist die App in Siri und Kurzbefehle eingebunden.',
           '**Locally AI ist die kostenlose MLX-basierte Alternative, entwickelt vom LM-Studio-Team.** Führt Llama-, Gemma- (inkl. Gemma 4), Qwen- und DeepSeek-Modelle auf Apple MLX aus, arbeitet mit iOS Kurzbefehlen zusammen und kann Apples eigenes On-Device-Foundation-Modell als Chat-Oberfläche bereitstellen.',
-          '**Google AI Edge Gallery ist Googles kostenlose Gemma-4-App für das iPhone.** Denkmodus, Agent Skills und Bild-/Audioeingabe; die Modelle laufen im LiteRT-LM-Format, nicht als GGUF. Google beschreibt die App weiterhin als in aktiver Entwicklung.',
+          '**Google AI Edge Gallery ist Googles kostenlose Gemma-4-App für das iPhone.** Denkmodus, Agent Skills und Bild-/Audioeingabe; die Modelle laufen im LiteRT-LM-Format, nicht als GGUF. Googles README nennt die App eine experimentelle Beta-Version.',
           '**MemoryAI ist die kostenlose Offline-Chat-App mit editierbarem Gedächtnis und PIN-geschütztem Kindermodus (nach dem Hauptvergleich ergänzt).** Sie bietet Dokumentenfragen, Freisprech-Sprachmodus und GGUF-Import von Hugging Face; der App Store listet Version 1.0.96, öffentlicher Quellcode wurde nicht gefunden, und es gibt dafür keine PromptQuorum-Geschwindigkeitsangabe.',
           '**MLC Chat ist Metal-beschleunigt, ruht aber auf dem iPhone.** Der App-Store-Build wurde seit v1.6 am 27. September 2024 nicht aktualisiert, daher liegt die Modellbibliothek vor Phi-4 Mini und Gemma 3. Die MLC-LLM-Engine selbst ist auf GitHub weiterhin aktiv.',
           '**LLM Farm ist derzeit weder im App Store noch über TestFlight verfügbar.** Die eigene README nennt die App „vorübergehend nicht verfügbar". Sie bleibt quelloffen und über Xcode aus dem Quellcode baubar, doch der letzte Release war 1.4.3 im Januar 2025 und der letzte Code-Push erfolgte am 30. Januar 2026.',
-          '**Apple Intelligence ist On-Device-KI, aber keine eigenständige App.** Apples ~3B-Foundation-Modell treibt Systemfunktionen an (Schreibwerkzeuge, Benachrichtigungs-Zusammenfassungen). Seit iOS 26 können Drittanbieter-Apps es über das Foundation-Models-Framework aufrufen, und Kurzbefehle können es über die Aktion „Modell verwenden" ansprechen.',
+          '**Apple Intelligence ist On-Device-KI, aber keine eigenständige App.** Apples On-Device-Foundation-Modelle (ein dichtes 3B-Modell und auf den leistungsfähigsten Apple-Chips ein dünn besetztes 20B-Modell, das pro Anfrage 1 bis 4 Mrd. Parameter aktiviert, laut Apples Ankündigung vom Juni 2026) treiben Systemfunktionen an (Schreibwerkzeuge, Benachrichtigungs-Zusammenfassungen). Seit iOS 26 können Drittanbieter-Apps es über das Foundation-Models-Framework aufrufen, und Kurzbefehle können es über die Aktion „Modell verwenden" ansprechen.',
           '**Empfohlenes Modell für iPhone 16 Pro / 17 Pro: Phi-4 Mini (3,8B Q4_K_M, ~2,5 GB).** Gemma 4 E2B/E4B und Qwen3.5 4B sind neuere Alternativen, zu denen PromptQuorum noch keine Geschwindigkeitswerte hat. Ältere iPhones mit 6 GB RAM (iPhone 14 Pro): Qwen3 1.7B oder SmolLM 2 1.7B.',
         ],
       },
@@ -1118,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mindest-iPhone je Modellgröße:** 1.7B: 6 GB (iPhone 14 Pro); 3B–4B: jedes 8-GB+-iPhone (15 Pro, 16er-Serie, 16e, 17er-Serie, 18 Pro).',
           '**Empfohlene kostenlose App:** PocketPal AI – App Store, quelloffen, Modellflexibilität.',
           '**Kostenpflichtige Option:** Private LLM – $4.99 einmalig (iPhone + iPad + Mac), Kurzbefehle- + Siri-Unterstützung.',
-          '**Offline:** Nach dem Download des Modells funktioniert der On-Device-Chat in allen sechs ohne WLAN; Funktionen, die Live-Daten abrufen (zum Beispiel die Wikipedia- und Karten-Skills der Google AI Edge Gallery oder das optionale LM Link von Locally AI), brauchen eine Verbindung. Laut README oder Eintrag von PocketPal AI, Private LLM, Locally AI und Google AI Edge Gallery gibt es für den On-Device-Chat keine Cloud-Aufrufe (für MLC Chat und LLM Farm nicht geprüft); Apple Intelligence kann Private Cloud Compute nutzen.',
+          '**Offline:** Nach dem Download des Modells funktioniert der On-Device-Chat in allen sechs ohne WLAN; Funktionen, die Live-Daten abrufen (zum Beispiel die Wikipedia- und Karten-Skills der Google AI Edge Gallery oder das optionale LM Link von Locally AI), brauchen eine Verbindung. Laut README oder Eintrag von PocketPal AI, Private LLM und Locally AI gibt es für den On-Device-Chat keine Cloud-Aufrufe (für MLC Chat und LLM Farm nicht geprüft). Die README der Google AI Edge Gallery nennt keine nötige Internetverbindung, doch ihr App-Store-Label führt Geräte-ID, Nutzungs- und Diagnosedaten auf (teils mit Ihnen verknüpft); Apple Intelligence kann Private Cloud Compute nutzen.',
         ],
       },
       whichApp: {
@@ -1173,9 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'iPhone-App-Vergleichstabelle',
         content:
-          '**Die sechs wichtigsten Optionen unterscheiden sich in drei Dimensionen, die für die meisten Nutzer entscheidend sind: Kosten, Modellflexibilität und iOS-Integration.** Preise und Versionen wurden am 26. Dezember 2026 aus den US-App-Store-Einträgen und Projektseiten gelesen.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-de.webp',
-        imageCaption: 'Vergleich lokaler LLM-Apps für das iPhone: Kosten, Geschwindigkeit und Integration von PocketPal AI, Private LLM und mehr',
+          '**Die sechs wichtigsten Optionen unterscheiden sich in drei Dimensionen, die für die meisten Nutzer entscheidend sind: Kosten, Modellflexibilität und iOS-Integration.** Preise und Versionen wurden am 26. Dezember 2026 aus den US-App-Store-Einträgen und Projektseiten gelesen. Die Tabelle führt außerdem LLM Farm auf, das derzeit nicht im App Store ist, sowie drei später ergänzte Apps: MemoryAI, fullmoon und Polyaura Cloak.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1191,11 +1182,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Preis': 'Kostenlos (MIT) + optionale In-App-Käufe', 'Datenschutz': 'On-Device-Chat, kein Konto (README)', 'Am besten geeignet für': 'Kostenlose Standard-App für die meisten' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Preis': '$4.99 einmalig', 'Datenschutz': 'On-Device; keine Konten oder Tracking (Entwickler)', 'Am besten geeignet für': 'Kurzbefehle + Siri-Integration' },
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Preis': 'Kostenlos (LM-Studio-Team)', 'Datenschutz': 'On-Device; keine Datenerhebung (Eintrag)', 'Am besten geeignet für': 'MLX + Kurzbefehle, LM-Studio-Anbindung' },
-          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Preis': 'Kostenlos (Google)', 'Datenschutz': 'On-Device nach Download; Label nennt Diagnosedaten (Eintrag)', 'Am besten geeignet für': 'Gemma 4, Denkmodus, Agent Skills' },
+          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Preis': 'Kostenlos (Google)', 'Datenschutz': 'On-Device nach Download; Label: Geräte-ID, Diagnosedaten', 'Am besten geeignet für': 'Gemma 4, Denkmodus, Agent Skills' },
           { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Preis': 'Kostenlos (Open Source)', 'Datenschutz': 'Lokale Inferenz (Projektdoku; ungeprüft)', 'Am besten geeignet für': 'MLC-LLM-Toolchain (iOS-App inaktiv)' },
           { 'App': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', 'Preis': 'Kostenlos (nur Quellcode)', 'Datenschutz': 'Lokale Inferenz (Projektdoku; ungeprüft)', 'Am besten geeignet für': 'Entwickler (nicht im App Store, veraltet)' },
           { 'App': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', 'Preis': 'Kostenlos (in iOS integriert)', 'Datenschutz': 'Lokal + Private Cloud Compute (Apple)', 'Am besten geeignet für': 'Schreibhilfe, Benachrichtigungs-Zusammenfassungen' },
-          { 'App': '[MemoryAI](/de/power-local-llm/memoryai-review)', 'Preis': 'Kostenlos; keine Werbung oder In-App-Käufe', 'Datenschutz': 'Auf dem Gerät nach Download; Nutzungs- und Absturzdaten werden gesendet', 'Am besten geeignet für': 'Dokumente, editierbares Gedächtnis, Kindermodus' },
+          { 'App': '[MemoryAI](/de/power-local-llm/memoryai-review)', 'Preis': 'Kostenlos; keine Werbung oder In-App-Käufe', 'Datenschutz': 'Standardmäßig lokal; Nutzungs- und Absturzdaten gesendet', 'Am besten geeignet für': 'Dokumente, editierbares Gedächtnis, Kindermodus' },
           { 'App': '[fullmoon](/de/power-local-llm/fullmoon-review)', 'Preis': 'Kostenlos (MIT)', 'Datenschutz': 'Auf dem Gerät laut Hersteller; Erklärung widersprüchlich', 'Am besten geeignet für': 'Einfacher Offline-Chat; kein Release seit Jan. 2025' },
           { 'App': '[Polyaura Cloak](/de/power-local-llm/cloak-local-ai-review)', 'Preis': 'Einmalkauf (22,99 €, deutscher Store); kein Abo', 'Datenschutz': 'Auf dem Gerät nach Modell-Download; optionale Umfrage und freiwillige Nutzungszähler', 'Am besten geeignet für': 'Chat ohne Einrichtung, Sprachmemos, Recap' },
         ],
@@ -1212,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-ai',
         title: 'PocketPal AI: Kostenlose Open-Source-Standardlösung',
         content:
-          '**PocketPal AI ist der empfohlene Einstiegspunkt für die meisten iPhone-Nutzer 2026.** Die App ist kostenlos nutzbar, quelloffen (MIT; GitHub: [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)), im App Store verfügbar und unterstützt jedes GGUF-Modell von Hugging Face. Unter der Haube verwendet sie llama.cpp mit Apple-Silicon-Optimierungen. Ausführlicher Test: [PocketPal AI Review](/de/power-local-llm/pocketpal-ai-review).',
+          '**PocketPal AI ist der empfohlene Einstiegspunkt für die meisten iPhone-Nutzer 2026.** Die App ist kostenlos nutzbar, quelloffen (MIT; GitHub: [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)), im App Store verfügbar und unterstützt jedes GGUF-Modell von Hugging Face. Unter der Haube verwendet sie llama.cpp mit Apple-Silicon-Optimierungen. Ausführliche Rezension: [Rezension zu PocketPal AI](/de/power-local-llm/pocketpal-ai-review).',
         items: [
           '**Was sie ist:** eine iOS-/iPadOS- und Android-App, die GGUF-Modelle lokal mit llama.cpp ausführt, veröffentlicht von Gooya UG. Laut README bleiben alle Prompts, Antworten und Dokumente auf dem Gerät, solange Sie keine Online-Funktion wie Websuche oder einen entfernten Server einschalten; der Chat braucht kein Konto.',
           '**Version und letztes Update:** v1.25.1, veröffentlicht am 2. Dezember 2026 ([GitHub-Release](https://github.com/a-ghorbani/pocketpal-ai/releases)); der App-Store-Eintrag zeigt dieselbe Version (aktualisiert am 5. Dezember 2026). Letzte App-Store-Releases: 1.23.0 (11. Nov.), 1.25.1 (5. Dez. 2026) – keine Veraltet-Warnung.',
@@ -1233,7 +1224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'private-llm',
         title: 'Private LLM: Kostenpflichtige Option mit iOS-Integration',
         content:
-          '**Private LLM ist in diesem Leitfaden die kostenpflichtige iPhone-Option ($4.99 einmalig, kein Abo).** Die App gibt es nur im App Store, sie wird mit einer kuratierten Bibliothek optimierter Modelle ausgeliefert. Ihr Unterscheidungsmerkmal in diesem Leitfaden ist die iOS-Integration: Laut Entwickler ist sie direkt in Siri und die Kurzbefehle-App eingebunden. Ausführlicher Test: [Private LLM Review](/de/power-local-llm/private-llm-review).',
+          '**Private LLM ist in diesem Leitfaden die kostenpflichtige iPhone-Option ($4.99 einmalig, kein Abo).** Die App gibt es nur im App Store, sie wird mit einer kuratierten Bibliothek optimierter Modelle ausgeliefert. Ihr Unterscheidungsmerkmal in diesem Leitfaden ist die iOS-Integration: Laut Entwickler ist sie direkt in Siri und die Kurzbefehle-App eingebunden. Ausführliche Rezension: [Rezension zu Private LLM](/de/power-local-llm/private-llm-review).',
         items: [
           '**Was sie ist:** eine kostenpflichtige iOS-App mit kuratierter Modellbibliothek und tiefer iOS-Integration. Laut App-Store-Eintrag nutzt sie eine schnellere, hoch optimierte, auf mlc-llm basierende Inferenz-Engine.',
           '**Installation:** App Store → „Private LLM - Local AI Chat" (Numen Technologies Limited). Einmalkauf $4.99 (US-App-Store-Preis, in Deutschland kann der Preis in € abweichen; kein Abo, der Eintrag nennt keine In-App-Käufe). Erfordert iOS/iPadOS 17.0 oder neuer auf einem A12-Bionic-Chip oder neuer.',
@@ -1254,20 +1245,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: Kostenlose MLX-App von LM Studio',
         content:
-          '**Locally AI ist eine kostenlose Chat-App (laut Eintrag werden keine Daten erhoben) des LM-Studio-Teams (gelistet unter Element Labs Inc), die auf Apples eigenem MLX-Framework statt auf llama.cpp aufbaut.** Unter den sechs verglichenen Apps ist es die einzige, die Apples On-Device-Foundation-Modell als Chat-Oberfläche bereitstellt. Ausführlicher Test: [Locally AI Review](/de/power-local-llm/locally-ai-review).',
+          '**Locally AI ist eine kostenlose Chat-App (laut Eintrag werden keine Daten erhoben) des LM-Studio-Teams (gelistet unter Element Labs Inc), die auf Apples eigenem MLX-Framework statt auf llama.cpp aufbaut.** Unter den sechs verglichenen Apps ist es die einzige, die Apples On-Device-Foundation-Modell als Chat-Oberfläche bereitstellt (weiter unten ergänzte Apps wie Reins, Vanta und OpenClient bieten es ebenfalls). Ausführliche Rezension: [Rezension zu Locally AI](/de/power-local-llm/locally-ai-review).',
         items: [
           '**Was sie ist:** eine iOS-/iPadOS-/macOS-App, die Apple MLX für die Inferenz nutzt, entwickelt vom Team hinter der Desktop-App LM Studio.',
           '**Installation:** App Store → „Locally AI". Kostenlos, keine In-App-Käufe aufgeführt, kein Konto erforderlich (laut Eintrag), läuft offline.',
           '**Version und letztes Update:** v1.67.0, veröffentlicht am 4. November 2026 (App-Store-Versionsverlauf); frühere Releases waren 1.66.0 (15. Oktober) und 1.65.0 (14. September 2026) – weniger als drei Monate alt, daher keine Veraltet-Warnung.',
-          '**Modellbibliothek:** Llama 3.2, Gemma 2/3/4, Qwen 3 und 3.5, DeepSeek, LFM 2.5, Bonsai und Apple Foundation Models – ein breiterer und aktuellerer Katalog als der von MLC Chat.',
+          '**Modellbibliothek:** Llama 3.2, Gemma 2/3/4, Qwen 3 und 3.5, DeepSeek, LFM (LFM 3 seit Version 1.67.0), Bonsai und Apple Foundation Models – ein breiterer und aktuellerer Katalog als der von MLC Chat.',
           '**iOS Kurzbefehle:** bietet eine Kurzbefehle-Aktion und entspricht damit der Automatisierungsunterstützung von Private LLM – zum Preis von null.',
-          '**LM Link:** eine optionale Funktion, die sich über eine laut LM Studio Ende-zu-Ende-verschlüsselte Verbindung mit LM Studio auf einem Mac verbindet, sodass die iPhone-App bei Bedarf an ein größeres Modell auf einem Heimrechner übergeben kann.',
+          '**LM Link:** eine optionale Funktion, die sich über eine laut LM Studio Ende-zu-Ende-verschlüsselte Verbindung mit LM Studio auf Ihrem Computer verbindet, sodass die iPhone-App bei Bedarf an ein größeres Modell auf einem Heimrechner übergeben kann.',
           '**Voraussetzungen:** iOS/iPadOS 18.1 oder neuer (macOS 26.0 oder neuer für die Mac-Version).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Unter den sechs verglichenen Apps ist Locally AI die einzige, die Apples eigenes On-Device-Foundation-Modell hinter ein normales Chat-Fenster setzt – nützlich, wenn Sie testen möchten, was das Modell von Apple Intelligence kann, ohne sich durch Menüs der Schreibwerkzeuge zu klicken. Für die GGUF-Flexibilität von Drittanbietern hat PocketPal AI weiterhin den größeren Modellkatalog.',
+            text: 'Unter den sechs verglichenen Apps ist Locally AI die einzige, die Apples eigenes On-Device-Foundation-Modell hinter ein normales Chat-Fenster setzt (ergänzte Apps wie Reins, Vanta und OpenClient bieten es ebenfalls) – nützlich, wenn Sie testen möchten, was das Modell von Apple Intelligence kann, ohne sich durch Menüs der Schreibwerkzeuge zu klicken. Für die GGUF-Flexibilität von Drittanbietern hat PocketPal AI weiterhin den größeren Modellkatalog.',
           },
         ],
       },
@@ -1275,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery: Googles kostenlose Gemma-4-App',
         content:
-          '**Google AI Edge Gallery ist Googles kostenlose App, um die Gemma-4-Modelle auf dem Telefon auszuführen, und sie ist im iPhone-App-Store erhältlich.** Der Eintrag zeigt KI-Chat mit Denkmodus, Agent Skills, Bild- und Audioeingabe und Modell-Benchmarking. Google gibt an, die App befinde sich in aktiver Entwicklung. Ausführlicher Test: [Google AI Edge Gallery Review](/de/power-local-llm/google-ai-edge-gallery-review).',
+          '**Google AI Edge Gallery ist Googles kostenlose App, um die Gemma-4-Modelle auf dem Telefon auszuführen, und sie ist im iPhone-App-Store erhältlich.** Der Eintrag zeigt KI-Chat mit Denkmodus, Agent Skills, Bild- und Audioeingabe und Modell-Benchmarking. Googles README nennt sie eine experimentelle Beta-Version. Ausführliche Rezension: [Rezension zu Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**Was sie ist:** Googles On-Device-KI-Showcase-App, aufgebaut auf Googles LiteRT-LM-Runtime. Kostenlos; es sind keine In-App-Käufe aufgeführt.',
           '**Installation:** App Store → „Google AI Edge Gallery". Erfordert iOS 17.0 oder neuer. Die Modelle werden separat in der App heruntergeladen.',
@@ -1296,7 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mlc-chat',
         title: 'MLC Chat: Apple-Silicon-Optimierung',
         content:
-          '**Veraltet-Warnung: Die iPhone-App MLC Chat hat seit Version 1.6 am 27. September 2024 kein Update erhalten (mehr als zwei Jahre) und wird möglicherweise nicht mehr gepflegt – prüfen Sie das, bevor Sie sich darauf verlassen.** Das Repository der MLC-LLM-Engine selbst ist auf GitHub weiterhin aktiv (letzte Aktivität am 12. Dezember 2026). MLC Chat ist kostenlos, quelloffen und führt Modelle aus, die mit der MLC-LLM-Toolchain kompiliert wurden, statt Standard-GGUF, und der Katalog hat nicht mit PocketPal AI oder Locally AI Schritt gehalten. Ausführlicher Test: [MLC Chat Review](/de/power-local-llm/mlc-chat-review).',
+          '**Veraltet-Warnung: Die iPhone-App MLC Chat hat seit Version 1.6 am 27. September 2024 kein Update erhalten (mehr als zwei Jahre) und wird möglicherweise nicht mehr gepflegt – prüfen Sie das, bevor Sie sich darauf verlassen.** Das Repository der MLC-LLM-Engine selbst ist auf GitHub weiterhin aktiv (letzte Aktivität am 12. Dezember 2026). MLC Chat ist kostenlos, quelloffen und führt Modelle aus, die mit der MLC-LLM-Toolchain kompiliert wurden, statt Standard-GGUF, und der Katalog hat nicht mit PocketPal AI oder Locally AI Schritt gehalten. Ausführliche Rezension: [Rezension zu MLC Chat](/de/power-local-llm/mlc-chat-review).',
         items: [
           '**Was sie ist:** die iOS-Referenz-App des MLC-LLM-Projekts, die die Metal-beschleunigte Inferenz von MLC LLM auf Apple Silicon demonstriert.',
           '**Installation:** App Store → „MLC Chat". Kostenlos. Erfordert iOS/iPadOS 17.0 oder neuer.',
@@ -1316,7 +1307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-farm',
         title: 'LLM Farm: Nicht im App Store, Quellcode weiterhin verfügbar',
         content:
-          '**Veraltet-Warnung: Der letzte Release von LLM Farm (1.4.3) erschien am 27. Januar 2025 und der letzte Code-Push am 30. Januar 2026 – seit Januar 2026 gibt es kein Update –, daher wird die App möglicherweise nicht mehr gepflegt.** In einem GitHub-Issue vom 19. November 2025 schrieb der Entwickler von Problemen mit dem Entwicklerkonto und kündigte an, die App erneut hochzuladen, sobald ein neues Konto besteht; die eigene GitHub-README beschreibt die App im App Store und auf TestFlight als „vorübergehend nicht verfügbar". Das Projekt (GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm)) ist weiterhin quelloffen und verzeichnete bis Dezember 2026 GitHub-Issue-Aktivität, doch neue Nutzer können es nicht mehr über den App Store installieren; es muss über Xcode aus dem Quellcode gebaut werden (README: macOS 13+ und iOS 16+). Ausführlicher Test: [LLM Farm Review](/de/power-local-llm/llm-farm-review).',
+          '**Veraltet-Warnung: Der letzte Release von LLM Farm (1.4.3) erschien am 27. Januar 2025 und der letzte Code-Push am 30. Januar 2026 – seit Januar 2026 gibt es kein Update –, daher wird die App möglicherweise nicht mehr gepflegt.** In einem GitHub-Issue vom 19. November 2025 schrieb der Entwickler von Problemen mit dem Entwicklerkonto und kündigte an, die App erneut hochzuladen, sobald ein neues Konto besteht; die eigene GitHub-README beschreibt die App im App Store und auf TestFlight als „vorübergehend nicht verfügbar". Das Projekt (GitHub: [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm)) ist weiterhin quelloffen und verzeichnete bis Dezember 2026 GitHub-Issue-Aktivität, doch neue Nutzer können es nicht mehr über den App Store installieren; es muss über Xcode aus dem Quellcode gebaut werden (README: macOS 13+ und iOS 16+). Ausführliche Rezension: [Rezension zu LLM Farm](/de/power-local-llm/llm-farm-review).',
         items: [
           '**Was sie ist:** eine iOS-App vom Maintainer des Projekts, die GGUF-Modelle mit umfangreichen Konfigurationsoptionen ausführt und früher über den App Store vertrieben wurde.',
           '**Aktuelle Verfügbarkeit:** Zum Zeitpunkt dieser Aktualisierung weder über den App Store noch über TestFlight installierbar. Der Quellcode bleibt öffentlich und baubar.',
@@ -1335,11 +1326,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence: Systemintegrierte On-Device-KI',
         content:
-          '**Apple Intelligence führt Apples eigenes ~3B-Foundation-Modell auf dem iPhone 15 Pro und neuer aus (die Generation des iPhone 15 Pro, gemeldet mit 8 GB RAM; Apple nennt keine RAM-Größe).** Es ist standardmäßig keine Chat-App – laut Apple sind die Modelle dahinter auf das Schreiben und Überarbeiten von Texten, das Zusammenfassen von Benachrichtigungen und Aktionen in Apps abgestimmt. Seit iOS 26 erlaubt Apples Foundation-Models-Framework Drittentwicklern, dasselbe On-Device-Modell direkt aufzurufen, und Apps wie Locally AI nutzen es, um darauf eine echte Chat-Oberfläche anzubieten. iOS 27 erweitert das Framework: Laut Apples Entwicklerleitfaden können Apps jedes Sprachmodell nutzen, das dessen Sprachmodell-Protokoll erfüllt, einschließlich Apples eigener Modelle und Cloud-Modelle.',
+          '**Apple Intelligence führt Apples On-Device-Foundation-Modelle (ein dichtes Modell mit 3 Milliarden Parametern und auf den leistungsfähigsten Apple-Chips ein dünn besetztes Modell mit 20 Milliarden Parametern, das pro Anfrage 1 bis 4 Milliarden aktiviert, laut Apples Ankündigung vom Juni 2026) auf dem iPhone 15 Pro und neuer aus (die Generation des iPhone 15 Pro, gemeldet mit 8 GB RAM; Apple nennt keine RAM-Größe).** Apple gibt nicht an, welche iPhones das größere Modell ausführen. Es ist standardmäßig keine Chat-App – laut Apple sind die Modelle dahinter auf das Schreiben und Überarbeiten von Texten, das Zusammenfassen von Benachrichtigungen und Aktionen in Apps abgestimmt. Seit iOS 26 erlaubt Apples Foundation-Models-Framework Drittentwicklern, dasselbe On-Device-Modell direkt aufzurufen, und Apps wie Locally AI nutzen es, um darauf eine echte Chat-Oberfläche anzubieten. iOS 27 erweitert das Framework: Laut Apples Entwicklerleitfaden können Apps jedes Sprachmodell nutzen, das dessen Sprachmodell-Protokoll erfüllt, einschließlich Apples eigener Modelle und Cloud-Modelle.',
         items: [
           '**Wo es steckt:** in iOS 18+ integriert (Foundation-Models-Framework seit iOS 26). Aktivieren unter Einstellungen → Apple Intelligence & Siri.',
           '**Hardware-Voraussetzung:** iPhone 15 Pro / 15 Pro Max, iPhone 16er-Serie, iPhone 16e, iPhone 17er-Serie sowie die iPhone 18 Pro, 18 Pro Max und iPhone Duo (A20 Pro) von 2026. Ältere iPhones (14 und früher) unterstützen Apple Intelligence nicht. Prüfen Sie vor dem Kauf Apples aktuelle Kompatibilitätsliste für iOS 27.',
-          '**Siri AI (iOS 27):** Apple beschreibt Siri AI als in iOS 27 in der Beta verfügbar, zuerst auf Englisch ausgerollt, unter iOS zunächst nicht in der EU verfügbar und für einige serverseitige Funktionen mit täglichen Nutzungslimits versehen. Es ist von den On-Device-Chat-Apps in diesem Leitfaden getrennt.',
+          '**Siri AI (iOS 27):** Apple beschreibt Siri AI als in iOS 27 in der Beta verfügbar, zunächst in einer begrenzten Auswahl von Sprachen (laut Apples Fußnote Traditionelles Chinesisch, Englisch, Französisch, Japanisch, Koreanisch, Norwegisch, Portugiesisch, Spanisch, Türkisch und Vietnamesisch), unter iOS zunächst nicht in der EU verfügbar und für einige serverseitige Funktionen mit täglichen Nutzungslimits versehen. Es ist von den On-Device-Chat-Apps in diesem Leitfaden getrennt.',
           '**Systemfunktionen:** Schreibwerkzeuge (schreiben, verbessern, zusammenfassen), Benachrichtigungs-Zusammenfassungen, Genmoji.',
           '**Foundation-Models-Framework (iOS 26+):** eine native Swift-API, die Entwicklern mit wenigen Codezeilen direkten Zugriff auf dasselbe On-Device-Modell gibt – so stellt Locally AI es als Chat-Option bereit, und so kann die Kurzbefehle-Aktion „Modell verwenden" einen Prompt dorthin, an Private Cloud Compute oder an ChatGPT leiten.',
           '**Private Cloud Compute:** Für Aufgaben jenseits der Fähigkeiten des On-Device-Modells kann Apple Intelligence die Anfrage an Private Cloud Compute (PCC) senden – von Apple betriebene Server mit größeren Modellen, die laut Apple keine Nutzerdaten speichern. Welche Einstellungen Ihnen zur Verfügung stehen, entnehmen Sie Apples aktueller Dokumentation zu Apple Intelligence und Datenschutz.',
@@ -1361,13 +1352,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modellbibliothek:** Modelle werden in der App heruntergeladen (laut Modellseite des Entwicklers beträgt der erste Download etwa 0,8 GB, auf iPhones mit mindestens 6 GB RAM etwa 2,6 GB), und eigene GGUF-Dateien lassen sich von Hugging Face importieren. Die App nutzt zwei Inferenz-Engines: llama.cpp und Googles LiteRT.',
           '**Funktionen:** Dokumentenfragen, ein Agent Memory, das Sie öffnen, bearbeiten und löschen können, Freisprech-Sprachmodus (Spracheingabe und Vorlesen auf dem Gerät), Bildverständnis mit Vision-Modellen und ein Kindermodus hinter einer Eltern-PIN.',
           '**Voraussetzungen und Preis:** iOS 16.4+. Kostenlos, ohne Werbung, Abos oder In-App-Käufe.',
-          '**Datenschutz und Lizenz:** Chats, Dokumente und Erinnerungen bleiben nach dem Modell-Download auf dem Gerät. Die App sendet Nutzungsereignisse und Absturzberichte (laut Entwickler ohne Chat-Inhalte). Öffentlicher Quellcode wurde nicht gefunden.',
+          '**Datenschutz und Lizenz:** Chats, Dokumente und Erinnerungen bleiben nach dem Modell-Download auf dem Gerät, sofern Sie keine optionalen Funktionen einschalten: die Websuche (Suchwörter gehen an You.com oder Wikipedia), ein Modell auf Ihrem eigenen Computer oder das iCloud-Backup. Die App sendet Nutzungsereignisse und Absturzberichte (laut Entwickler ohne Chat-Inhalte). Öffentlicher Quellcode wurde nicht gefunden.',
           '**Installation:** App Store. Erstveröffentlichung am 30. März 2026, die App ist also noch jung. Der App Store listet Version 1.0.96.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus den Store-Einträgen, der Datenschutzerklärung und vom Entwickler, der unseren Text geprüft hat; MemoryAI wurde von PromptQuorum nicht auf einem Telefon getestet. Alle Details: [MemoryAI-Review](/de/power-local-llm/memoryai-review).',
+            text: 'Die Angaben stammen aus den Store-Einträgen, der Datenschutzerklärung und vom Entwickler, der unseren Text geprüft hat; MemoryAI wurde von PromptQuorum nicht auf einem Telefon getestet. Alle Details: [MemoryAI-Rezension](/de/power-local-llm/memoryai-review).',
           },
         ],
       },
@@ -1405,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website von Polyaura und ihrer Datenschutzerklärung; der Entwickler wurde nicht kontaktiert, und Cloak wurde von PromptQuorum nicht auf einem Telefon getestet. Alle Details: [Polyaura Cloak im Test](/de/power-local-llm/cloak-local-ai-review).',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website von Polyaura und ihrer Datenschutzerklärung; der Entwickler wurde nicht kontaktiert, und Cloak wurde von PromptQuorum nicht auf einem Telefon getestet. Alle Details: [Polyaura-Cloak-Rezension](/de/power-local-llm/cloak-local-ai-review).',
           },
         ],
       },
@@ -1435,7 +1426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky ist ein Assistent für iPhone, iPad und Mac für 0,99 $, der ein kleines lokales KI-Modell im 4-GB-Download mitbringt.** Er wurde nach dem Hauptvergleich ergänzt, steckt daher nicht in den Geschwindigkeitswerten und wurde von PromptQuorum nicht getestet.',
         items: [
           '**Eingebaut:** laut Anbieter Qwen3 0.6B, eine Stimme und eine Offline-Enzyklopädie, sodass er gleich nach der Installation im Flugmodus antwortet. Größere Modelle (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) sind optionale Downloads, und eine vorhandene .gguf-Datei lässt sich hinzufügen.',
-          '**Funktionen:** Sprachfragen und gesprochene Antworten, Offline-Übersetzung, Pflanzen- und Tiererkennung mit der Kamera, Nachrichten an Personen in der Nähe per Bluetooth, Kalender, Erinnerungen und Notizen sowie seit Version 1.2 eine Apple-Watch-App.',
+          '**Funktionen:** Sprachfragen und gesprochene Antworten, Offline-Übersetzung, Pflanzen- und Tiererkennung mit der Kamera, Nachrichten an Personen in der Nähe per Bluetooth, Kalender, Erinnerungen und Notizen sowie seit Version 1.3 eine Apple-Watch-App.',
           '**Voraussetzungen und Preis:** iOS 17 oder neuer. Einmalig 0,99 $ in den USA, mit Familienfreigabe und ohne Abonnement; etwa 4 GB, also per WLAN installieren.',
           '**Datenschutz und Lizenz:** Laut Richtlinie bleiben Fragen, Stimme und Dateien auf dem Gerät, dazu kommen optionale Internetfunktionen (Wetter, Nachrichten, E-Mail, Gebietschat), die sich abschalten lassen. Öffentlicher Quellcode wurde nicht gefunden.',
           '**Installationsweg:** App Store. Erstveröffentlichung am 15. November 2026; der App Store nennt Version 1.3, aktualisiert am 13. Dezember 2026, mit 2 Bewertungen in den USA bei der Prüfung.',
@@ -1443,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website des Anbieters und seiner Datenschutzerklärung; der Anbieter hat PromptQuorum kontaktiert und sagt, die App sei sein eigenes Produkt, und PromptQuorum hat Chocky nicht auf einem Telefon getestet. Der Test mit sieben Modellen sind die eigenen Zahlen des Anbieters, nicht unsere. Ausführliche Notizen: [Chocky Rezension](/de/power-local-llm/chocky-review).',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der Website des Anbieters und seiner Datenschutzerklärung; der Anbieter hat PromptQuorum kontaktiert und sagt, die App sei sein eigenes Produkt, und PromptQuorum hat Chocky nicht auf einem Telefon getestet. Die Messwerte des Tests mit sieben Modellen stammen vom Anbieter, nicht von uns. Ausführliche Notizen: [Chocky Rezension](/de/power-local-llm/chocky-review).',
           },
         ],
       },
@@ -1597,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Datenschutzerklärung des Anbieters; PromptQuorum hat diese App nicht auf einem Telefon getestet. Ausführliche Notizen: [Test-Notizen zu On-Device AI Translator](/de/power-local-llm/on-device-ai-translator-review).',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Datenschutzerklärung des Anbieters; PromptQuorum hat diese App nicht auf einem Telefon getestet. Ausführliche Notizen: [Rezension zu On-Device AI Translator](/de/power-local-llm/on-device-ai-translator-review).',
           },
         ],
       },
@@ -1616,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der README und der Datenschutzerklärung; PromptQuorum hat Kelivo nicht auf einem Telefon getestet. Alle Details: [Kelivo-Test](/de/power-local-llm/kelivo-review).',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der README und der Datenschutzerklärung; PromptQuorum hat Kelivo nicht auf einem Telefon getestet. Alle Details: [Kelivo-Rezension](/de/power-local-llm/kelivo-review).',
           },
         ],
       },
@@ -1635,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem Store-Eintrag und der Dokumentation des Herstellers, gelesen am 26. Dezember 2026; PromptQuorum hat Synaplan nicht auf einem Smartphone getestet. Mehr dazu: [Synaplan im Check](/de/power-local-llm/synaplan-review).',
+            text: 'Die Angaben stammen aus dem Store-Eintrag und der Dokumentation des Herstellers, gelesen am 26. Dezember 2026; PromptQuorum hat Synaplan nicht auf einem Smartphone getestet. Mehr dazu: [Synaplan-Rezension](/de/power-local-llm/synaplan-review).',
           },
         ],
       },
@@ -1654,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Datenschutzerklärung; PromptQuorum hat Lekh AI nicht auf einem Telefon getestet. Alle Details: [Lekh-AI-Test](/de/power-local-llm/lekh-ai-review).',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Datenschutzerklärung; PromptQuorum hat Lekh AI nicht auf einem Telefon getestet. Alle Details: [Lekh-AI-Rezension](/de/power-local-llm/lekh-ai-review).',
           },
         ],
       },
@@ -1677,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Website des Herstellers; PromptQuorum hat Colloqio nicht auf einem Telefon getestet. Colloqio ist kein medizinischer Rat und keine medizinische Versorgung. Alle Details: [Colloqio-Test](/de/power-local-llm/colloqio-review).',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Website des Herstellers; PromptQuorum hat Colloqio nicht auf einem Telefon getestet. Colloqio ist kein medizinischer Rat und keine medizinische Versorgung. Alle Details: [Colloqio-Rezension](/de/power-local-llm/colloqio-review).',
           },
         ],
       },
@@ -1697,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Die Angaben stammen aus den Store-Einträgen, dem Repository, der Datenschutzerklärung und dem Beitrag des Anbieters, gelesen am 26. Dezember 2026; PromptQuorum hat NobodyWho Chat nicht auf einem Smartphone getestet. Mehr dazu: [NobodyWho Chat im Check](/de/power-local-llm/nobodywho-chat-review).',
+            text: 'Die Angaben stammen aus den Store-Einträgen, dem Repository, der Datenschutzerklärung und dem Beitrag des Anbieters, gelesen am 26. Dezember 2026; PromptQuorum hat NobodyWho Chat nicht auf einem Smartphone getestet. Mehr dazu: [NobodyWho-Chat-Rezension](/de/power-local-llm/nobodywho-chat-review).',
           },
         ],
       },
@@ -1725,9 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
         content:
-          '**Der iPhone-RAM bestimmt die maximale Modellgröße – nicht die Chip-Generation.** Ein iPhone mit 6 GB (14 Pro, 15) kann 1.7B-Modelle ausführen; ein iPhone mit 8 GB+ (15 Pro, 16er-Serie, 16e, 17er-Serie) kann 3B–4B-Modelle ausführen. Neuere kleine Modelle, die neben Phi-4 Mini einen Versuch wert sind: Gemma 4 E2B und E4B (Google, April 2026; etwa 2,58 GB und 3,65 GB als LiteRT-LM-Dateien) und die kleine Qwen3.5-Serie (Alibaba, März 2026; 0.8B, 2B, 4B und 9B, Apache 2.0 laut der Zusammenfassung von Artificial Analysis). PromptQuorum hat dafür keine Geschwindigkeitswerte; Locally AI und Google AI Edge Gallery liefern sie direkt mit. Den breiteren Modellüberblick für alle Hardware-Klassen (nicht nur mobil) finden Sie unter [Die besten lokalen LLMs 2026](/de/local-llms/best-local-llms).',
-        image: '/images/iphone-llm-apps-models-tier-de.svg',
-        imageCaption: 'Empfehlungen für lokale LLM-Modelle je iPhone-RAM-Stufe, vom iPhone mit 4 GB bis zum iPhone 17 Pro mit 12 GB',
+          '**Der iPhone-RAM bestimmt die maximale Modellgröße – nicht die Chip-Generation.** Ein iPhone mit 6 GB (14 Pro, 15) kann 1.7B-Modelle ausführen; ein iPhone mit 8 GB+ (15 Pro, 16er-Serie, 16e, 17er-Serie) kann 3B–4B-Modelle ausführen. Neuere kleine Modelle, die neben Phi-4 Mini einen Versuch wert sind: Gemma 4 E2B und E4B (Google, 31. März 2026; etwa 2,58 GB und 3,65 GB als LiteRT-LM-Dateien) und die kleine Qwen3.5-Serie (Alibaba, März 2026; 0.8B, 2B, 4B und 9B, Apache 2.0 laut der Zusammenfassung von Artificial Analysis). PromptQuorum hat dafür keine Geschwindigkeitswerte; Locally AI und Google AI Edge Gallery liefern sie direkt mit. Den breiteren Modellüberblick für alle Hardware-Klassen (nicht nur mobil) finden Sie unter [Die besten lokalen LLMs 2026](/de/local-llms/best-local-llms).',
         columns: ['iPhone-Modell (Jahr, RAM)', 'Empfohlenes Modell', 'Download-Größe'],
         rows: [
           { 'iPhone-Modell (Jahr, RAM)': 'iPhone 18 Pro / Pro Max (2026, ~12 GB gemeldet)', 'Empfohlenes Modell': 'Wie 17 Pro; RAM von Apple nicht angegeben', 'Download-Größe': '~2,0–3,7 GB' },
@@ -1741,7 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Für ältere iPhones mit 6 GB sind Qwen3 1.7B oder SmolLM 2 1.7B (Hugging Face) 2026 sinnvolle Wahlen; Qwen3.5 2B ist eine neuere Option derselben Größenklasse. So kleine Modelle liefern kohärente kurze Antworten (1–3 Absätze), tun sich aber mit mehrstufigem Schlussfolgern schwer. Installieren Sie Phi-4 Mini nicht auf einem iPhone mit 6 GB – es passt nominell, doch iOS beendet eine App, die ihr geräteabhängiges Speicherlimit überschreitet. Apples Produktseiten nennen keinen iPhone-RAM: Die RAM-Angaben hier sind allgemein berichtete Spezifikationen, und die ~12 GB beim 18 Pro stammen aus Pressemeldungen.',
+            text: 'Für ältere iPhones mit 6 GB sind Qwen3 1.7B oder SmolLM 2 1.7B (Hugging Face) 2026 sinnvolle Wahlen; Qwen3.5 2B ist eine neuere Option derselben Größenklasse. So kleine Modelle liefern kohärente kurze Antworten (1–3 Absätze), tun sich aber mit mehrstufigem Schlussfolgern schwer. Installieren Sie Phi-4 Mini nicht auf einem iPhone mit 6 GB – es passt nominell, doch iOS beendet eine App, die ihr geräteabhängiges Speicherlimit überschreitet. Apples Produktseiten nennen keinen iPhone-RAM: Die RAM-Angaben hier stammen aus Spezifikationslisten von Drittanbietern (GSMArena), und die ~12 GB beim iPhone 18 Pro aus einem MacRumors-Bericht vom 9. September 2026, der sich auf Xcode 27 beruft.',
           },
         ],
       },
@@ -1750,8 +1739,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Akkuverbrauch und thermisches Throttling',
         content:
           '**On-Device-LLM-Inferenz auf dem iPhone ist CPU-/GPU-intensiv und erzeugt Wärme.** Dauerhafte Generierung kann den Chip drosseln und den Akku schnell entladen; PromptQuorum hat den Verbrauch nicht gemessen.',
-        image: '/images/iphone-llm-apps-battery-thermal-de.svg',
-        imageCaption: 'Akku- und Hitze-Leitfaden für lokale LLMs auf dem iPhone: Leistungsaufnahme, thermisches Throttling und Kühltipps',
         items: [
           '**Dauerhafte Generierung kann thermisches Throttling auslösen.** Wird der Chip heiß, senkt iOS die Taktfrequenz, und die Tokens/Sek. sinken. Wann das beginnt und wie viel Geschwindigkeit verloren geht, hängt von Telefon, Hülle, Ladevorgang und Raumtemperatur ab; PromptQuorum hat das nicht gemessen. Lässt man das Telefon abkühlen, kehrt die Geschwindigkeit zurück.',
           '**Gegenmaßnahme:** Halten Sie das iPhone bei langen Inferenz-Sitzungen mit dem Display nach oben auf einer harten Oberfläche (nicht in der Hand oder Tasche), damit die Wärme abgeführt wird. Ein passives Kühlkörper-Case hilft, ist bei kurzen Interaktionen aber selten nötig.',
@@ -1770,8 +1757,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Kurzbefehle, Siri und Sideloading',
         content:
           '**Die iOS-Integration unterscheidet sich je nach App erheblich.** Private LLM und Locally AI unterstützen beide Kurzbefehle; in den App-Store-Versionshinweisen von PocketPal AI werden Kurzbefehle erwähnt (Version 1.11.7), und Google AI Edge Gallery und MLC Chat sind eigenständige Chat-Apps, bei denen in README oder App-Store-Eintrag weder Kurzbefehle noch Siri-Integration erwähnt werden.',
-        image: '/images/iphone-llm-apps-ios-integration-de.svg',
-        imageCaption: 'iOS-Integration lokaler LLM-Apps für das iPhone: Unterstützung für Shortcuts, Siri, Open Source und App-Store-Installation',
         items: [
           '**Private LLM** ist laut Entwickler in Kurzbefehle und Siri eingebunden und kann Antworten an Apps weiterreichen, die x-callback-url unterstützen. Die iOS-nativste der Chat-Apps hier.',
           '**Locally AI** bietet kostenlos eine Kurzbefehle-Aktion und kann einen Kurzbefehl über die Foundation-Models-Framework-Integration an Apples eigenes On-Device-Foundation-Modell leiten – Kurzbefehle-Automatisierung ohne Bezahlung, und die Website nennt auch eine Siri-Integration (Hey, Locally AI).',
@@ -1785,7 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Private-LLM-Kurzbefehl: Ausgewählten Text zusammenfassen',
-            text: '1. Eingabe: Das Share Sheet übergibt den ausgewählten Text als Kurzbefehl-Eingabe an den Kurzbefehl.\n2. Aktion: Private-LLM-Textgenerierung (aus den Kurzbefehle-Aktionen der Private-LLM-App) → Prompt: „Fasse den folgenden Text in drei Stichpunkten zusammen: [Kurzbefehl-Eingabe]" → ein in der App installiertes Modell wählen.\n3. Aktion: „Ergebnis anzeigen" oder „In Zwischenablage kopieren".\n„Im Share Sheet anzeigen" aktivieren, damit Sie den Kurzbefehl für ausgewählten Text in jeder App mit Teilen-Taste ausführen können, ohne Internetverbindung, sobald das Modell geladen ist. Die Aktionsnamen folgen der Beschreibung des Entwicklers und können je nach App-Version abweichen.',
+            text: '1. Eingabe: Das Share Sheet übergibt den ausgewählten Text als Kurzbefehl-Eingabe an den Kurzbefehl.\n2. Aktion: Private-LLM-Textgenerierung (aus den Kurzbefehle-Aktionen der Private-LLM-App) → Prompt: „Fasse den folgenden Text in drei Stichpunkten zusammen: [Kurzbefehl-Eingabe]" → ein in der App installiertes Modell wählen.\n3. Aktion: „Ergebnis anzeigen" oder „In Zwischenablage kopieren".\n„Im Share Sheet anzeigen" aktivieren, damit Sie den Kurzbefehl für ausgewählten Text in jeder App mit Teilen-Taste ausführen können, ohne Internetverbindung, sobald das Modell geladen ist. Laut FAQ des Entwicklers lässt iOS nicht zu, dass ein Kurzbefehl das Modell vollständig im Hintergrund ausführt: Apples Hintergrund-GPU-Zugriff beginnt erst nach einem direkten Tippen oder Wischen in der App; ohne ihn ist das Modell auf die CPU beschränkt, die laut Entwickler mehr als zehnmal langsamer ist. Die Aktionsnamen folgen der Beschreibung des Entwicklers und können je nach App-Version abweichen.',
           },
           {
             label: 'Apple-Intelligence-Kurzbefehl: Ton anpassen',
@@ -1795,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Für die freihändige Nutzung beim Fahren oder Kochen sind Private LLM und Locally AI unter den fünf Drittanbieter-Apps des Hauptvergleichs die einzigen, deren Entwickler eine Siri-Integration angeben, sodass sie sich ohne Berühren des Telefons nutzen lassen. Apple Intelligence unterstützt Sprache über Siri, aber nur für Systemaufgaben (Schreiben, Zusammenfassen, App-Aktionen) – allgemeine Fragen wie bei den Chat-Apps sind nicht möglich.',
+            text: 'Für die freihändige Nutzung (zum Beispiel beim Kochen) sind Private LLM und Locally AI unter den fünf Drittanbieter-Apps des Hauptvergleichs die einzigen, deren Entwickler eine Siri-Integration angeben, sodass sie sich ohne Berühren des Telefons nutzen lassen. Apple Intelligence unterstützt Sprache über Siri, aber nur für Systemaufgaben (Schreiben, Zusammenfassen, App-Aktionen) – allgemeine Fragen wie bei den Chat-Apps sind nicht möglich.',
           },
         ],
       },
@@ -1828,9 +1813,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — [App-Store-Eintrag](https://apps.apple.com/us/app/locally-ai/id6741426692) (v1.67.0, kostenlos, Element Labs Inc, iOS 18.1+; LM-Studio-Team) und [lmstudio.ai/locally](https://lmstudio.ai/locally) (LM Link). Gelesen am 26.12.2026.',
           'Google AI Edge Gallery — [App-Store-Eintrag](https://apps.apple.com/app/id6749645337) (v1.0.19, kostenlos, iOS 17.0+, Gemma 4, Agent Skills, Denkmodus), [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) und Googles [LiteRT-LM-Gemma-4-Seite](https://developers.google.com/edge/litert-lm/models/gemma-4) (Dateigrößen und Speicherbedarf von E2B/E4B, Herstellerangaben). Gelesen am 26.12.2026.',
           'MLC Chat / MLC-LLM-Projekt — [App-Store-Eintrag](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6, 27. Sep. 2024, Versionsverlauf), [llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) und [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (Engine-Repository). Gelesen am 26.12.2026.',
-          'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: in TestFlight und App Store „vorübergehend nicht verfügbar"; Release 1.4.3 vom 27. Jan. 2025; letzter Push 30. Jan. 2026; Entwicklerkommentar vom 19. Nov. 2025 in [Issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) und der [PromptQuorum-Test zu LLM Farm](/de/power-local-llm/llm-farm-review). Gelesen am 26.12.2026.',
-          'Apple Intelligence und On-Device-Foundation-Modelle — [Apple Machine Learning Research](https://machinelearning.apple.com), der Entwicklerleitfaden [What is new in iOS 27](https://developer.apple.com/wwdc26/guides/ios/) (Foundation-Models-Framework) sowie die [iPhone-18-Pro-Seite](https://www.apple.com/iphone-18-pro/) (A20 Pro, Dual-16-Core-Neural-Engine, Siri-AI-Beta, keine RAM-Angabe) und die [iPhone-Duo-Seite](https://www.apple.com/iphone-duo/). Gelesen am 26.12.2026.',
+          'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: in TestFlight und App Store „vorübergehend nicht verfügbar"; Release 1.4.3 vom 27. Jan. 2025; letzter Push 30. Jan. 2026; Entwicklerkommentar vom 19. Nov. 2025 in [Issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) und die [PromptQuorum-Rezension zu LLM Farm](/de/power-local-llm/llm-farm-review). Gelesen am 26.12.2026.',
+          'Apple Intelligence und On-Device-Foundation-Modelle — [Apple Machine Learning Research zu den Apple Foundation Models der dritten Generation](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), der Entwicklerleitfaden [What is new in iOS 27](https://developer.apple.com/wwdc26/guides/ios/) (Foundation-Models-Framework) sowie die [iPhone-18-Pro-Seite](https://www.apple.com/iphone-18-pro/) (A20 Pro, Dual-16-Core-Neural-Engine, Siri-AI-Beta samt Sprachfußnote, keine RAM-Angabe) und die [iPhone-Duo-Seite](https://www.apple.com/iphone-duo/). Gelesen am 26.12.2026.',
           'Kleine Qwen3.5-Serie (0.8B–9B, März 2026) — [Zusammenfassung von Artificial Analysis](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'Veröffentlichungsdatum von Gemma 4 — [Gemma-Release-Log](https://ai.google.dev/gemma/docs/releases) von Google DeepMind (Gemma 4: 31. März 2026). RAM des iPhone 18 Pro — [MacRumors, 9. September 2026](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (RAM in Xcode 27 gefunden). Gelesen am 26.12.2026. Die übrigen iPhone-RAM-Angaben sind Daten Dritter und nicht von Apple veröffentlicht: Spezifikationsseiten von [GSMArena](https://www.gsmarena.com).',
           'Kurzbefehle und LM Link — Apples [Anleitung zur Aktion „Modell verwenden“](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv) (Modelloptionen On-Device, Private Cloud Compute und ChatGPT) und LM Studios [Anleitung zu LM Link in Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) (Ende-zu-Ende-verschlüsselte Verbindung; erfordert zur Einrichtung ein LM-Studio-Konto und eine Internetverbindung). Gelesen am 26.12.2026.',
         ],
       },
@@ -1856,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich Siri mit einem lokalen Modell verwenden?',
-            a: 'Ja, mit Private LLM ($4.99 einmalig). Laut Entwickler ist die App direkt in Siri und Kurzbefehle eingebunden, sodass ein Prompt ohne Internetverbindung an das On-Device-Modell geleitet werden kann. Locally AI nennt auf seiner Website ebenfalls eine Siri-Integration (Hey, Locally AI) und unterstützt Kurzbefehle-Automatisierung; PocketPal AI, Google AI Edge Gallery und MLC Chat erwähnen keine Siri-Sprachintegration. Apple Intelligence integriert sich in Siri, aber nur für Systemaufgaben (Schreiben, Zusammenfassen, App-Aktionen), nicht für allgemeine Fragen; Siri AI ist eine separate Beta-Funktion von iOS 27, zuerst auf Englisch und zunächst nicht in der EU.',
+            a: 'Ja, mit Private LLM ($4.99 einmalig). Laut Entwickler ist die App direkt in Siri und Kurzbefehle eingebunden, sodass ein Prompt ohne Internetverbindung an das On-Device-Modell geleitet werden kann. Locally AI nennt auf seiner Website ebenfalls eine Siri-Integration (Hey, Locally AI) und unterstützt Kurzbefehle-Automatisierung; PocketPal AI, Google AI Edge Gallery und MLC Chat erwähnen keine Siri-Sprachintegration. Apple Intelligence integriert sich in Siri, aber nur für Systemaufgaben (Schreiben, Zusammenfassen, App-Aktionen), nicht für allgemeine Fragen; Siri AI ist eine separate Beta-Funktion von iOS 27, zum Start in einer begrenzten Auswahl von Sprachen und zunächst nicht in der EU.',
           },
           {
             q: 'Funktionieren diese Apps auf dem iPhone SE oder älteren iPhones?',
@@ -1876,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich lokale KI in iOS Kurzbefehlen verwenden?',
-            a: 'Ja, über Private LLM (seine Kurzbefehle-Aktionen), Locally AI (eine kostenlose Kurzbefehle-Aktion) oder Apple Intelligence (Aktion „Modell verwenden", seit iOS 26). In den App-Store-Versionshinweisen von PocketPal AI werden Kurzbefehle erwähnt (Version 1.11.7); Google AI Edge Gallery und MLC Chat erwähnen keine Kurzbefehle-Aktionen. Unter den fünf Drittanbieter-Apps des Hauptvergleichs ist Locally AI die einzige kostenlose Option, die sowohl Kurzbefehle-Unterstützung als auch Zugriff auf Apples eigenes On-Device-Modell aufführt.',
+            a: 'Ja, über Private LLM (seine Kurzbefehle-Aktionen), Locally AI (eine kostenlose Kurzbefehle-Aktion) oder Apple Intelligence (Aktion „Modell verwenden", seit iOS 26). In den App-Store-Versionshinweisen von PocketPal AI werden Kurzbefehle erwähnt (Version 1.11.7); Google AI Edge Gallery und MLC Chat erwähnen keine Kurzbefehle-Aktionen. Unter den fünf Drittanbieter-Apps des Hauptvergleichs ist Locally AI die einzige kostenlose Option, die sowohl Kurzbefehle-Unterstützung als auch Zugriff auf Apples eigenes On-Device-Modell aufführt (ergänzte Apps wie Reins, Vanta und OpenClient bieten das Apple-Modell ebenfalls).',
           },
           {
             q: 'Wie vergleicht sich lokale KI mit der ChatGPT-App auf dem iPhone?',
@@ -1892,7 +1878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann das iPhone Duo ein lokales LLM offline ausführen?',
-            a: 'Grundsätzlich ja: Das iPhone Duo und das iPhone 18 Pro nutzen beide Apples A20-Pro-Chip, und die Apps in diesem Leitfaden laufen auf jedem iPhone, das ihre iOS-Mindestversion erfüllt. Über die Modellgröße entscheidet der RAM, und die Seiten von Apple zum iPhone 18 Pro und zum iPhone Duo nennen keine RAM-Angabe; Pressemeldungen sprechen beim iPhone 18 Pro von 12 GB, was unbestätigt ist. PromptQuorum hat für keines der beiden Telefone gemessene Geschwindigkeiten. Installieren Sie PocketPal AI und führen Sie den eingebauten Benchmark aus, um zu sehen, was Ihr Telefon tatsächlich leistet.',
+            a: 'Grundsätzlich ja: Das iPhone Duo und das iPhone 18 Pro nutzen beide Apples A20-Pro-Chip, und die Apps in diesem Leitfaden laufen auf jedem iPhone, das ihre iOS-Mindestversion erfüllt. Über die Modellgröße entscheidet der RAM, und die Seiten von Apple zum iPhone 18 Pro und zum iPhone Duo nennen keine RAM-Angabe; MacRumors berichtete am 9. September 2026 unter Berufung auf Xcode 27, das iPhone 18 Pro habe 12 GB; Apple hat das nicht bestätigt. PromptQuorum hat für keines der beiden Telefone gemessene Geschwindigkeiten. Installieren Sie PocketPal AI und führen Sie den eingebauten Benchmark aus, um zu sehen, was Ihr Telefon tatsächlich leistet.',
           },
           {
             q: 'Funktionieren diese Apps auch auf dem iPad?',
@@ -1900,29 +1886,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Warum ist LLM Farm aus dem App Store verschwunden?',
-            a: 'Die README des Projekts sagt: „The app is temporarily unavailable in TestFlight and Appstore." In einem GitHub-Issue vom 19. November 2025 schrieb der Entwickler von Problemen mit dem Entwicklerkonto und kündigte an, die App erneut hochzuladen, sobald ein neues Konto besteht; PromptQuorum fand keinen weiteren öffentlichen Grund für die Entfernung, daher ist jede andere Erklärung, die Sie anderswo lesen, unbestätigt (siehe den [Test zu LLM Farm](/de/power-local-llm/llm-farm-review)). Der Quellcode ist weiterhin öffentlich, doch der letzte Release war 1.4.3 am 27. Januar 2025. Als kostenlose, über den App Store installierbare Alternative nutzen Sie PocketPal AI oder Locally AI.',
+            a: 'Die README des Projekts sagt: „The app is temporarily unavailable in TestFlight and Appstore." In einem GitHub-Issue vom 19. November 2025 schrieb der Entwickler von Problemen mit dem Entwicklerkonto und kündigte an, die App erneut hochzuladen, sobald ein neues Konto besteht; PromptQuorum fand keinen weiteren öffentlichen Grund für die Entfernung, daher ist jede andere Erklärung, die Sie anderswo lesen, unbestätigt (siehe die [Rezension zu LLM Farm](/de/power-local-llm/llm-farm-review)). Der Quellcode ist weiterhin öffentlich, doch der letzte Release war 1.4.3 am 27. Januar 2025. Als kostenlose, über den App Store installierbare Alternative nutzen Sie PocketPal AI oder Locally AI.',
           },
           {
             q: 'Gibt es eine Ollama-App für das iPhone?',
-            a: 'Die Download-Seite von Ollama listet macOS, Windows und Linux, aber keine iPhone-App. Um Modelle von Ollama oder LM Studio vom iPhone aus zu nutzen, betreiben Sie den Server auf einem Mac oder PC und verbinden sich über eine Client-App; Locally AI bietet mit LM Link eine Verbindung zu LM Studio auf einem Mac, die LM Studio als verschlüsselt beschreibt. Für Modelle, die komplett auf dem Telefon laufen, nutzen Sie die Apps in diesem Leitfaden.',
+            a: 'Die Download-Seite von Ollama listet macOS, Windows und Linux, aber keine iPhone-App. Um Modelle von Ollama oder LM Studio vom iPhone aus zu nutzen, betreiben Sie den Server auf einem Mac oder PC und verbinden sich über eine Client-App; Locally AI bietet mit LM Link eine Verbindung zu LM Studio auf Ihrem Computer, die LM Studio als verschlüsselt beschreibt. Für Modelle, die komplett auf dem Telefon laufen, nutzen Sie die Apps in diesem Leitfaden.',
           },
           {
             q: 'Sollte ich Gemma 4 oder Phi-4 Mini herunterladen?',
             a: 'PromptQuorum hat keinen direkten Benchmark der beiden auf dem iPhone. Hilfreiche Fakten: Gemma 4 E2B und E4B sind Googles Modelle in Telefongröße (etwa 2,58 GB und 3,65 GB als LiteRT-LM-Dateien in Google AI Edge Gallery; auch Locally AI listet Gemma 4), während Phi-4 Mini (3,8B Q4_K_M, ~2,5 GB) das vom Leitfaden für das iPhone 16 Pro und 17 Pro empfohlene Modell ist. Probieren Sie auf einem iPhone mit 8 GB beide mit Ihren eigenen Prompts aus und vergleichen Sie die Tokens/Sek. im Benchmark von PocketPal AI; auf einem iPhone mit 6 GB bleiben Sie bei Modellen der 1.7B-Klasse.',
           },
-          {
-            q: 'Muss ich bei der Verwendung dieser iPhone-LLM-Apps die DSGVO beachten?',
-            a: 'Für rein private Nutzung greift die DSGVO häufig nicht (Haushaltsausnahme, Art. 2 Abs. 2 lit. c DSGVO). Sobald Sie die Apps beruflich nutzen oder personenbezogene Daten Dritter eingeben, kann sie gelten. Für professionelle oder geschäftliche Nutzung – insbesondere wenn Sie Texte mit personenbezogenen Daten (Kundennamen, E-Mails, Vertragsinhalte) in das Modell eingeben – gilt Folgendes: Läuft die Verarbeitung laut Herstellerangaben vollständig auf dem Gerät, gelangen die Eingaben nach diesen Angaben nicht an einen externen Dienstleister; das kann die Anforderungen aus Artikel 28 DSGVO (Auftragsverarbeitung) und zur Datenminimierung in der Regel leichter erfüllbar machen als bei Cloud-KI-Diensten, ersetzt aber keine eigene Prüfung. Prüfen Sie dennoch App für App: PocketPal AI bietet optionale In-App-Käufe und eine optionale Anmeldung mit Apple (der Chat selbst braucht kein Konto), und der Entwickler von Private LLM gibt an, es gebe keine Konten und kein Tracking – das sind Herstellerangaben, keine von PromptQuorum geprüften Zusicherungen. Modell-Downloads benötigen eine Internetverbindung. Dies ist keine Rechtsberatung; klären Sie den konkreten Einsatz mit Ihrer oder Ihrem Datenschutzbeauftragten.',
-          },
-          {
-            q: 'Sind diese iPhone-LLM-Apps für den deutschen Mittelstand geeignet?',
-            a: 'Die Apps können sich für den Einsatz in kleinen und mittleren Unternehmen eignen, etwa zum Zusammenfassen von Texten ohne Internetverbindung oder zum Umformulieren von E-Mails. Denkbare Einsatzszenarien sind Vertriebsmitarbeitende, die offline Angebotszusammenfassungen erstellen, Servicetechniker, die im Feld Dokumentation zusammenfassen, und Büromitarbeitende, die Berichte umformulieren. Laut README bzw. Herstellerangaben bleiben Eingaben beim On-Device-Chat auf dem Gerät, sodass keine Übermittlung an einen externen KI-Dienst stattfindet; ob der Gesamtbetrieb den Datenschutzanforderungen genügt, hängt von Rechtsgrundlage, technisch-organisatorischen Maßnahmen und gegebenenfalls einer Datenschutz-Folgenabschätzung ab. Für regulierte Bereiche (Gesundheitswesen, Finanzdienstleistungen) klären Sie den Einsatz vorab mit Ihrer oder Ihrem Datenschutzbeauftragten. Dies ist keine Rechtsberatung.',
-          },
         ],
       },
       relatedReading: {
         id: 'related-reading',
-        title: 'Weitere Apps und ausführliche Tests',
+        title: 'Weitere Apps und ausführliche Rezensionen',
         items: [
           '[Lokale KI auf dem iPhone 2026: Was möglich ist, was nicht und welche iPhone-Apps wir behandeln](/de/power-local-llm/local-ai-on-iphone-guide) — der Plattform-Leitfaden hinter dieser Liste: Fähigkeitenübersicht, RAM- und Chip-Stufen sowie die Grenzen von Apple Intelligence und App Store.',
           '[Beste Offline-Transkriptions-Apps für das iPhone](/de/power-local-llm/best-offline-speech-to-text-apps-for-iphone) — Offline-Transkription für Aufnahmen und Live-Text.',
@@ -1930,18 +1908,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Beste lokale KI-Assistenten für das iPhone](/de/power-local-llm/best-local-ai-personal-assistants-for-iphone) — Apps für Aufgaben und Nachrichten auf dem Smartphone.',
           '[Beste lokale KI-Apps für Meeting-Notizen auf dem iPhone](/de/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) — Besprechungen mit lokaler KI aufnehmen und zusammenfassen.',
           '[Beste lokale KI-Apps für das iPad](/de/power-local-llm/best-local-ai-apps-for-ipad) — dieselbe Liste für das iPad: Chat, Sprache, Notizen, Bilder und Vorlesen.',
-          '[PocketPal AI Review](/de/power-local-llm/pocketpal-ai-review) — der ausführliche PromptQuorum-Test der kostenlosen Open-Source-Standard-App.',
-          '[Private LLM Review](/de/power-local-llm/private-llm-review) — die kostenpflichtige Option mit Siri und Kurzbefehlen.',
-          '[Locally AI Review](/de/power-local-llm/locally-ai-review) — die kostenlose MLX-App vom LM-Studio-Team.',
-          '[Google AI Edge Gallery Review](/de/power-local-llm/google-ai-edge-gallery-review) — Googles kostenlose Gemma-4-App.',
-          '[MLC Chat Review](/de/power-local-llm/mlc-chat-review) und [LLM Farm Review](/de/power-local-llm/llm-farm-review) — die beiden in diesem Leitfaden als veraltet markierten Apps.',
+          '[Rezension zu PocketPal AI](/de/power-local-llm/pocketpal-ai-review) — die ausführliche PromptQuorum-Rezension der kostenlosen Open-Source-Standard-App.',
+          '[Rezension zu Private LLM](/de/power-local-llm/private-llm-review) — die kostenpflichtige Option mit Siri und Kurzbefehlen.',
+          '[Rezension zu Locally AI](/de/power-local-llm/locally-ai-review) — die kostenlose MLX-App vom LM-Studio-Team.',
+          '[Rezension zu Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) — Googles kostenlose Gemma-4-App.',
+          '[Rezension zu MLC Chat](/de/power-local-llm/mlc-chat-review) und [Rezension zu LLM Farm](/de/power-local-llm/llm-farm-review) — die beiden in diesem Leitfaden als veraltet markierten Apps.',
           '[Die besten Local-LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android) — Schwesterartikel zu Android-Äquivalenten (Maid, Layla, MLC Chat, Termux + Ollama).',
           '[KI auf dem Tablet nutzen: iPad und Android (2026)](/de/power-local-llm/run-ai-on-tablet-ipad-android) — Plattformführer für Tablet-Nutzer.',
           '[Die besten mobilen LLM-Modelle 2026: Phi-4 Mini vs. Gemma 3 vs. SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Begleitartikel zur Modellwahl für diese Apps.',
           '[Die besten lokalen LLMs 2026](/de/local-llms/best-local-llms) — Umfassender Modellüberblick für alle Hardware-Klassen, nicht nur Mobilgeräte.',
           '[Lokalen Sprachassistenten auf dem Smartphone erstellen: Whisper + lokales LLM](/de/power-local-llm/voice-assistant-local-mobile-offline) — Erweitert diese Apps um Offline-Spracheingabe/-ausgabe.',
           '[Beste lokale KI-App für Einstiegs-PCs](/de/power-local-llm/best-local-ai-app-low-end-pc) — Desktop-Alternative für Nutzer, die sich remote mit einem leistungsfähigeren Heimrechner verbinden möchten.',
-          '[Enclave AI Review 2026](/de/power-local-llm/enclave-ai-review) — ein genauerer Blick auf Enclave AI, eine On-Device-KI-Assistenten-App für iPhone, iPad und Mac mit Dokumentinteraktion und Siri-/Kurzbefehle-Automatisierung.',
+          '[Rezension zu Enclave AI](/de/power-local-llm/enclave-ai-review) — ein genauerer Blick auf Enclave AI, eine On-Device-KI-Assistenten-App für iPhone, iPad und Mac mit Dokumentinteraktion und Siri-/Kurzbefehle-Automatisierung. Der App-Store-Eintrag verlangt iOS 27.0 oder neuer.',
           '[Verzeichnis lokaler LLM-Software 2026](/de/directory) — Verzeichnis aller erwähnenswerten Local-LLM-Tools auf allen Plattformen.',
         ],
       },
@@ -2014,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — 無料、LM Studioチーム製、v1.67.0（2026年11月4日）。Apple MLXエンジン、Shortcuts対応、Apple Foundation Modelsへのアクセス。',
           'Google AI Edge Gallery — 無料、Google製、v1.0.19（2026年12月17日）。Gemma 4、エージェントスキル、思考モード、画像・音声入力。',
           'MLC Chat — 無料、MLC LLMプロジェクト。Metal加速だが、iPhoneアプリはv1.6（2024年9月27日）以降更新なし。メンテナンスされていない可能性があります。',
-          'Apple Intelligence — システム統合型、独立したアプリではありません。文章作成の支援や通知の要約などのシステム機能を支えるオンデバイスの約3Bモデル。',
+          'Apple Intelligence — システム統合型、独立したアプリではありません。文章作成の支援や通知の要約などのシステム機能を、Appleのオンデバイスモデル（30億パラメータの密モデルと、最上位のAppleシリコンでは200億パラメータのスパースモデル。Apple、2026年6月）が支えます。',
           'iPhone 16 Pro / 17 Pro向けの推奨モデル：Phi-4 Mini（3.8B Q4_K_M、約2.5 GB）。新しい選択肢：Gemma 4 E2B/E4B、Qwen3.5 4B。',
           '旧世代iPhone（14 Pro）：Qwen3 1.7B または SmolLM 2 1.7B — 6 GB RAMに収まります。',
         ],
@@ -2069,11 +2047,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AIは推奨する無料の定番アプリです。** オープンソース（MIT）、App Storeからインストール可能で、Hugging FaceのあらゆるGGUFモデルに対応。ローカルチャットにアカウントは不要（README）で、プレミアムPalsと「PocketPal Plus」はアプリ内課金が任意です。多くのiPhoneユーザーに推奨のスタート地点です。',
           '**Private LLMは有料オプション（$4.99の買い切り、サブスクなし）です。** 1回の購入でiPhone・iPad・Macに対応し、ファミリー共有で最大6人まで利用できます。厳選モデルライブラリを備え、開発元によるとSiriとShortcutsに連携します。',
           '**Locally AIは、LM Studioチームが開発する無料のMLXベースの代替アプリです。** Apple MLX上でLlama、Gemma（Gemma 4を含む）、Qwen、DeepSeekのモデルを動かし、iOS Shortcutsに対応し、Apple独自のオンデバイスファウンデーションモデルをチャットインターフェースとして利用可能にします。',
-          '**Google AI Edge Galleryは、Google製のiPhone向け無料Gemma 4アプリです。** 思考モード、エージェントスキル、画像・音声入力に対応します。モデルはGGUFではなくLiteRT-LM形式で動作します。Googleは引き続き開発中のアプリと説明しています。',
+          '**Google AI Edge Galleryは、Google製のiPhone向け無料Gemma 4アプリです。** 思考モード、エージェントスキル、画像・音声入力に対応します。モデルはGGUFではなくLiteRT-LM形式で動作します。GoogleのREADMEは、このアプリを実験的なベータ版と説明しています。',
           '**MemoryAIは、編集できるメモリとPIN付きキッズモードを備えた無料のオフラインチャットアプリです(主な比較の後に追加)。** 文書Q&A、ハンズフリー音声、Hugging FaceからのGGUF取り込みに対応しています。App Storeには1.0.96が掲載されており、公開ソースコードは見つかりませんでした。また、PromptQuorumによる速度の数値はありません。',
           '**MLC ChatはMetal加速に対応していますが、iPhone版は動きが止まっています。** App Storeビルドは2024年9月27日のv1.6以降更新されておらず、モデルライブラリはPhi-4 MiniやGemma 3より前のものです。MLC LLMエンジン自体はGitHubで活発に開発が続いています。',
           '**LLM Farmは現在App StoreにもTestFlightにもありません。** 公式READMEは「一時的に利用不可」と説明しています。オープンソースのままXcodeでソースからビルド可能ですが、最後のリリースは2025年1月の1.4.3、最後のコードプッシュは2026年1月30日です。',
-          '**Apple Intelligenceはオンデバイス型ですが、独立したアプリではありません。** Appleの約3Bファウンデーションモデルがシステム機能（Writing Tools、通知サマリー）を担います。iOS 26以降、サードパーティアプリはFoundation Modelsフレームワーク経由で呼び出せ、Shortcutsも「モデルを使用」アクションで対応できます。',
+          '**Apple Intelligenceはオンデバイス型ですが、独立したアプリではありません。** Appleのオンデバイスファウンデーションモデル（30億パラメータの密モデルと、最上位のAppleシリコンでは1リクエストあたり10億〜40億パラメータを有効化する200億パラメータのスパースモデル。Appleの2026年6月の発表による）がシステム機能（Writing Tools、通知サマリー）を担います。iOS 26以降、サードパーティアプリはFoundation Modelsフレームワーク経由で呼び出せ、Shortcutsも「モデルを使用」アクションで対応できます。',
           '**iPhone 16 Pro / 17 Pro向けの推奨モデル：Phi-4 Mini（3.8B Q4_K_M、約2.5 GB）。** Gemma 4 E2B/E4BとQwen3.5 4Bは新しい選択肢ですが、PromptQuorumの速度データはまだありません。6 GB RAMの旧世代iPhone（iPhone 14 Pro）：Qwen3 1.7B または SmolLM 2 1.7B。',
         ],
       },
@@ -2088,7 +2066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**モデルサイズ別の最低iPhone：** 1.7B：6 GB（iPhone 14 Pro）；3B〜4B：8 GB以上のiPhone（15 Pro、16シリーズ、16e、17シリーズ、18 Pro）。',
           '**推奨の無料アプリ：** PocketPal AI — App Store、オープンソース、モデルの柔軟性。',
           '**有料の選択肢：** Private LLM — $4.99の買い切り（iPhone・iPad・Mac対応）、ShortcutsとSiriのサポート。',
-          '**オフライン動作：** モデルをダウンロードすれば、6つすべてでオンデバイスのチャットはWiFiなしで使えます。ライブデータを取得する機能（例：Google AI Edge GalleryのWikipediaや地図のスキル、Locally AIの任意のLM Link）には接続が必要です。PocketPal AI、Private LLM、Locally AI、Google AI Edge GalleryのREADMEまたは掲載情報によると、オンデバイスのチャットにクラウド通信はありません（MLC ChatとLLM Farmは未検証）。Apple IntelligenceはPrivate Cloud Computeを使用することがあります。',
+          '**オフライン動作：** モデルをダウンロードすれば、6つすべてでオンデバイスのチャットはWiFiなしで使えます。ライブデータを取得する機能（例：Google AI Edge GalleryのWikipediaや地図のスキル、Locally AIの任意のLM Link）には接続が必要です。PocketPal AI、Private LLM、Locally AIのREADMEまたは掲載情報によると、オンデバイスのチャットにクラウド通信はありません（MLC ChatとLLM Farmは未検証）。Google AI Edge GalleryのREADMEはインターネット接続は不要としていますが、App StoreのプライバシーラベルにはデバイスID、利用状況データ、診断データが記載されています（一部はユーザーに紐付けられます）。Apple IntelligenceはPrivate Cloud Computeを使用することがあります。',
         ],
       },
       whichApp: {
@@ -2143,9 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'iPhoneアプリ比較表',
         content:
-          '**主な6つの選択肢は、ほとんどのユーザーにとって重要な3つの軸で異なります：費用、モデルの柔軟性、iOS統合。** 価格とバージョンは、2026年12月26日に米国App Storeの掲載情報とプロジェクトページで確認しました。',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-ja.webp',
-        imageCaption: 'iPhoneローカルLLMアプリ比較：PocketPal AI、Private LLMなどの費用・速度・連携機能',
+          '**主な6つの選択肢は、ほとんどのユーザーにとって重要な3つの軸で異なります：費用、モデルの柔軟性、iOS統合。** 価格とバージョンは、2026年12月26日に米国App Storeの掲載情報とプロジェクトページで確認しました。表には、現在App StoreにないLLM Farmと、後から追加した3つのアプリ（MemoryAI、fullmoon、Polyaura Cloak）も載せています。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2161,11 +2137,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アプリ': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', '価格': '無料（MIT）＋任意のアプリ内課金', 'プライバシー': 'オンデバイスチャット、アカウント不要（README）', '最適な用途': 'ほとんどのユーザー向けの無料の定番' },
           { 'アプリ': '[Private LLM](https://privatellm.app)', '価格': '$4.99の買い切り', 'プライバシー': 'オンデバイス。アカウント・トラッキングなし（開発元）', '最適な用途': 'Shortcuts + Siri統合' },
           { 'アプリ': '[Locally AI](https://lmstudio.ai/locally)', '価格': '無料（LM Studioチーム）', 'プライバシー': 'オンデバイス。データ収集なし（掲載情報）', '最適な用途': 'MLX + Shortcuts、LM Studio連携' },
-          { 'アプリ': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', '価格': '無料（Google）', 'プライバシー': 'ダウンロード後はオンデバイス、ラベルに診断データ記載（掲載情報）', '最適な用途': 'Gemma 4、思考モード、エージェントスキル' },
+          { 'アプリ': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', '価格': '無料（Google）', 'プライバシー': 'ダウンロード後はオンデバイス、ラベルにデバイスIDと診断データ記載', '最適な用途': 'Gemma 4、思考モード、エージェントスキル' },
           { 'アプリ': '[MLC Chat](https://llm.mlc.ai)', '価格': '無料（オープンソース）', 'プライバシー': 'ローカル推論（プロジェクト文書。未検証）', '最適な用途': 'MLC LLMツールチェーン利用者（iOSアプリは停滞）' },
           { 'アプリ': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', '価格': '無料（ソースからビルド）', 'プライバシー': 'ローカル推論（プロジェクト文書。未検証）', '最適な用途': '開発者向け（App Store非掲載、更新停止）' },
           { 'アプリ': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', '価格': '無料（iOS内蔵）', 'プライバシー': 'ローカル + Private Cloud Compute（Apple）', '最適な用途': '文章作成の支援、通知の要約' },
-          { 'アプリ': '[MemoryAI](/ja/power-local-llm/memoryai-review)', '価格': '無料。広告・アプリ内課金なし', 'プライバシー': 'ダウンロード後は端末内で動作。利用イベントとクラッシュレポートを送信', '最適な用途': '文書、編集できるメモリ、キッズモード' },
+          { 'アプリ': '[MemoryAI](/ja/power-local-llm/memoryai-review)', '価格': '無料。広告・アプリ内課金なし', 'プライバシー': '標準では端末内で動作。利用イベントとクラッシュレポートを送信', '最適な用途': '文書、編集できるメモリ、キッズモード' },
           { 'アプリ': '[fullmoon](/ja/power-local-llm/fullmoon-review)', '価格': '無料（MIT）', 'プライバシー': '提供元によれば端末内。ポリシーは矛盾', '最適な用途': 'シンプルなオフラインチャット。2025年1月以降更新なし' },
           { 'アプリ': '[Polyaura Cloak](/ja/power-local-llm/cloak-local-ai-review)', '価格': '買い切り(¥3,000、日本のストア)、サブスクなし', 'プライバシー': 'モデルのダウンロード後は端末内で動作。任意のアンケートと任意の利用カウント', '最適な用途': '設定不要のチャット、ボイスメモ、Recap' },
         ],
@@ -2224,20 +2200,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI：LM Studio製の無料MLXアプリ',
         content:
-          '**Locally AIは、LM Studioチームが開発する（掲載上はElement Labs Inc名義）無料のチャットアプリ（掲載情報ではデータ収集なしとされています）で、llama.cppではなくApple独自のMLXフレームワークを基盤としています。** Appleのオンデバイスファウンデーションモデルをチャットインターフェースとして提供する、比較した6つのアプリの中で唯一のアプリです。詳しいレビュー：[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)。',
+          '**Locally AIは、LM Studioチームが開発する（掲載上はElement Labs Inc名義）無料のチャットアプリ（掲載情報ではデータ収集なしとされています）で、llama.cppではなくApple独自のMLXフレームワークを基盤としています。** Appleのオンデバイスファウンデーションモデルをチャットインターフェースとして提供する、比較した6つのアプリの中で唯一のアプリです（下で追加したReins、Vanta、OpenClientなども同モデルに対応しています）。詳しいレビュー：[Locally AIレビュー](/ja/power-local-llm/locally-ai-review)。',
         items: [
           '**概要：** Apple MLXで推論を行うiOS/iPadOS/macOSアプリ。デスクトップ版LM Studioの開発チームが手がけています。',
           '**インストール：** App Store → "Locally AI"。無料、アプリ内課金の記載なし、アカウント不要（掲載情報による）、オフラインで動作します。',
           '**バージョンと最終更新：** v1.67.0、2026年11月4日リリース（App Storeのバージョン履歴）。それ以前のリリースは1.66.0（10月15日）と1.65.0（2026年9月14日）です。3か月以内のため、古さの警告はありません。',
-          '**モデルライブラリ：** Llama 3.2、Gemma 2/3/4、Qwen 3と3.5、DeepSeek、LFM 2.5、Bonsai、Apple Foundation Models — MLC Chatより幅広く新しいカタログです。',
+          '**モデルライブラリ：** Llama 3.2、Gemma 2/3/4、Qwen 3と3.5、DeepSeek、LFM（バージョン1.67.0でLFM 3を追加）、Bonsai、Apple Foundation Models — MLC Chatより幅広く新しいカタログです。',
           '**iOS Shortcuts：** Shortcutsアクションを提供し、Private LLMの自動化サポートに無料で匹敵します。',
-          '**LM Link：** MacのLM Studioと、LM Studioがエンドツーエンド暗号化と説明する接続で連携する任意機能で、必要に応じて自宅マシン上のより大きなモデルにハンドオフできます。',
+          '**LM Link：** お使いのコンピューターのLM Studioと、LM Studioがエンドツーエンド暗号化と説明する接続で連携する任意機能で、必要に応じて自宅マシン上のより大きなモデルにハンドオフできます。',
           '**要件：** iOS/iPadOS 18.1以降（Mac版はmacOS 26.0以降）。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '比較した6つのアプリの中で、Locally AIは唯一、Apple独自のオンデバイスファウンデーションモデルを通常のチャットウィンドウの裏側に配置できるアプリです。Writing Toolsのメニューを探し回らずに、Apple Intelligenceのモデルが何をできるか試したい場合に便利です。サードパーティGGUFの柔軟性では、PocketPal AIが依然として大きなモデルカタログを持っています。',
+            text: '比較した6つのアプリの中で、Locally AIは唯一、Apple独自のオンデバイスファウンデーションモデルを通常のチャットウィンドウの裏側に配置できるアプリです（追加したReins、Vanta、OpenClientなども対応しています）。Writing Toolsのメニューを探し回らずに、Apple Intelligenceのモデルが何をできるか試したい場合に便利です。サードパーティGGUFの柔軟性では、PocketPal AIが依然として大きなモデルカタログを持っています。',
           },
         ],
       },
@@ -2245,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery：Google製の無料Gemma 4アプリ',
         content:
-          '**Google AI Edge Galleryは、GoogleのGemma 4モデルを端末上で動かす無料アプリで、iPhoneのApp Storeでも入手できます。** 掲載情報には、思考モード付きのAI Chat、エージェントスキル、画像・音声入力、モデルのベンチマークが記載されています。Googleはアプリを開発中と説明しています。詳しいレビュー：[Google AI Edge Galleryレビュー](/ja/power-local-llm/google-ai-edge-gallery-review)。',
+          '**Google AI Edge Galleryは、GoogleのGemma 4モデルを端末上で動かす無料アプリで、iPhoneのApp Storeでも入手できます。** 掲載情報には、思考モード付きのAI Chat、エージェントスキル、画像・音声入力、モデルのベンチマークが記載されています。GoogleのREADMEは、このアプリを実験的なベータ版と説明しています。詳しいレビュー：[Google AI Edge Galleryレビュー](/ja/power-local-llm/google-ai-edge-gallery-review)。',
         items: [
           '**概要：** GoogleのLiteRT-LMランタイムを基盤とする、GoogleのオンデバイスAI紹介アプリ。無料で、アプリ内課金の記載はありません。',
           '**インストール：** App Store → "Google AI Edge Gallery"。iOS 17.0以降が必要です。モデルはアプリ内で別途ダウンロードします。',
@@ -2305,11 +2281,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence：システム統合型オンデバイスAI',
         content:
-          '**Apple IntelligenceはiPhone 15 Pro以降（iPhone 15 Pro世代。報道では8 GB RAM、AppleはRAMを公表していません）でApple独自の約3Bファウンデーションモデルをオンデバイスで動作させます。** 標準ではチャットアプリではありません。Appleによると、その基盤となるモデルは文章の作成・推敲、通知の要約、アプリ内アクションに合わせて調整されています。iOS 26以降、Appleの Foundation Modelsフレームワークにより、サードパーティ開発者が同じオンデバイスモデルを直接呼び出せるようになり、Locally AIのようなアプリはこれを使って本格的なチャットインターフェースを提供しています。iOS 27ではこのフレームワークが拡張されます。Appleの開発者ガイドによると、アプリはApple自身のモデルやクラウドモデルを含め、言語モデルプロトコルに準拠する任意の言語モデルを使用できます。',
+          '**Apple IntelligenceはiPhone 15 Pro以降（iPhone 15 Pro世代。報道では8 GB RAM、AppleはRAMを公表していません）でAppleのオンデバイスファウンデーションモデルを動作させます。モデルは、30億パラメータの密モデルと、最上位のAppleシリコンではリクエストごとに10億〜40億パラメータを有効化する200億パラメータのスパースモデルです（Appleの2026年6月の発表による）。** Appleは、どのiPhoneが大きい方のモデルを動かすかを明らかにしていません。標準ではチャットアプリではありません。Appleによると、その基盤となるモデルは文章の作成・推敲、通知の要約、アプリ内アクションに合わせて調整されています。iOS 26以降、Appleの Foundation Modelsフレームワークにより、サードパーティ開発者が同じオンデバイスモデルを直接呼び出せるようになり、Locally AIのようなアプリはこれを使って本格的なチャットインターフェースを提供しています。iOS 27ではこのフレームワークが拡張されます。Appleの開発者ガイドによると、アプリはApple自身のモデルやクラウドモデルを含め、言語モデルプロトコルに準拠する任意の言語モデルを使用できます。',
         items: [
           '**場所：** iOS 18+に統合されています（Foundation ModelsフレームワークはiOS 26で追加）。「設定」→「Apple Intelligence & Siri」で有効化できます。',
           '**ハードウェア要件：** iPhone 15 Pro / 15 Pro Max、iPhone 16シリーズ、iPhone 16e、iPhone 17シリーズ、そして2026年のiPhone 18 Pro、18 Pro Max、iPhone Duo（A20 Pro）。旧モデル（14以前）はApple Intelligenceに非対応です。購入前に、iOS 27向けのAppleの最新の対応リストを確認してください。',
-          '**Siri AI（iOS 27）：** Appleは、Siri AIをiOS 27のベータ版として提供し、英語から先行して展開するとしています。iOSではEUで当初は利用できず、一部のサーバー側機能には1日あたりの利用上限があります。このガイドのオンデバイスのチャットアプリとは別の機能です。',
+          '**Siri AI（iOS 27）：** Appleは、Siri AIをiOS 27のベータ版として、当初は限られた言語で提供するとしています（Appleの脚注には中国語（繁体字）、英語、フランス語、日本語、韓国語、ノルウェー語、ポルトガル語、スペイン語、トルコ語、ベトナム語が挙げられています）。iOSではEUで当初は利用できず、一部のサーバー側機能には1日あたりの利用上限があります。このガイドのオンデバイスのチャットアプリとは別の機能です。',
           '**システム機能：** Writing Tools（作成・改善・要約）、通知サマリー、Genmoji。',
           '**Foundation Modelsフレームワーク（iOS 26以降）：** 開発者が数行のコードで同じオンデバイスモデルに直接アクセスできるネイティブSwift API。Locally AIはこれを使ってチャットオプションとして提供しており、Shortcutsの「モデルを使用」アクションもこれを通じて、プロンプトをオンデバイスモデル、Private Cloud Compute、またはChatGPTにルーティングできます。',
           '**Private Cloud Compute：** オンデバイスモデルの処理能力を超えるタスクの場合、Apple IntelligenceはリクエストをPrivate Cloud Compute（PCC）に送ることがあります。Appleが運営するより大型モデルのサーバーで、Appleはユーザーデータを保持しないと説明しています。利用できる設定は、Appleの最新のApple Intelligenceとプライバシーに関するドキュメントをご確認ください。',
@@ -2331,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**モデルライブラリ:** モデルはアプリ内でダウンロードし(開発元のモデルページによると、最初のダウンロードは約0.8GB、RAM 6GB以上のiPhoneでは約2.6GB)、独自のGGUFファイルをHugging Faceから取り込めます。推論エンジンはllama.cppとGoogleのLiteRTの2種類です。',
           '**機能:** 文書Q&A、開いて編集・削除できるエージェントメモリ、ハンズフリー音声(端末内の音声入力と読み上げ)、ビジョンモデルによる画像理解、保護者用PINでロックされるキッズモード。',
           '**要件と価格:** iOS 16.4以降。無料で、広告、サブスクリプション、アプリ内課金はありません。',
-          '**プライバシーとライセンス:** モデルのダウンロード後、チャット、文書、メモリは端末内にとどまります。アプリは利用イベントとクラッシュレポートを送信し(開発者によればチャット内容は含まれません)。公開ソースコードは見つかりませんでした。',
+          '**プライバシーとライセンス:** モデルのダウンロード後、チャット、文書、メモリは端末内にとどまります。ただし、任意機能（Web検索：検索語はYou.comまたはWikipediaに送られます。自分のコンピューター上のモデル。iCloudバックアップ）をオンにした場合は除きます。アプリは利用イベントとクラッシュレポートを送信します（開発者によればチャット内容は含まれません）。公開ソースコードは見つかりませんでした。',
           '**入手方法:** App Store。初回リリースは2026年3月30日で、新しいアプリです。App Storeには1.0.96が掲載されています。',
         ],
         callouts: [
@@ -2405,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chockyは、小さなローカルAIモデルを4 GBのダウンロードに内蔵した、0.99ドルのiPhone・iPad・Mac向けアシスタントです。**メインの比較の後に追加したため、速度の数値には含まれておらず、PromptQuorumはテストしていません。',
         items: [
           '**内蔵されているもの：**開発元によれば、Qwen3 0.6B、音声、オフライン百科事典で、インストール直後から機内モードでも答えます。より大きなモデル（Qwen3 1.7B、Qwen3.5 4B、Gemma 3n E2B、Qwen3 4B、Ministral 3 3B）は任意のダウンロードで、手元の.ggufファイルも追加できます。',
-          '**機能：**音声での質問と音声での回答、オフライン翻訳、カメラでの植物・動物の判別、Bluetoothでの近くの人へのメッセージ、カレンダー・リマインダー・メモ、そしてバージョン1.2からApple Watchアプリがあります。',
+          '**機能：**音声での質問と音声での回答、オフライン翻訳、カメラでの植物・動物の判別、Bluetoothでの近くの人へのメッセージ、カレンダー・リマインダー・メモ、そしてバージョン1.3からApple Watchアプリがあります。',
           '**要件と価格：**iOS 17以降です。米国で0.99ドルの買い切りで、ファミリー共有に対応し、定額課金はありません。約4 GBなのでWi-Fiでインストールしてください。',
           '**プライバシーとライセンス：**ポリシーによれば、質問・音声・ファイルは端末内に留まり、オフにできる任意のインターネット機能（天気、ニュース、メール、エリアチャット）があります。公開ソースコードは見つかりませんでした。',
           '**インストール方法：**App Store。2026年11月15日に初公開され、App StoreにはVersion 1.3（2026年12月13日更新）と表示され、確認時点の米国での評価は2件でした。',
@@ -2695,9 +2671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
         content:
-          '**iPhoneのRAMがモデルサイズの上限を決めます。チップの世代ではありません。** 6 GB iPhone（14 Pro、15）は1.7Bモデルを動かせます。8 GB以上のiPhone（15 Pro、16シリーズ、16e、17シリーズ）は3B〜4Bモデルを動かせます。Phi-4 Miniと並んで試す価値のある新しい小型モデルは、Gemma 4 E2BとE4B（Google、2026年4月。LiteRT-LMファイルで約2.58 GBと3.65 GB）、およびQwen3.5小型シリーズ（Alibaba、2026年3月。0.8B、2B、4B、9B、Apache 2.0。Artificial Analysisのまとめによる）です。PromptQuorumにはこれらの速度の数値がありません。Locally AIとGoogle AI Edge Galleryが直接提供しています。モバイル以外の全ハードウェアクラスを網羅した広範なモデルガイドは [2026年版ベストローカルLLM](/ja/local-llms/best-local-llms) をご参照ください。',
-        image: '/images/iphone-llm-apps-models-tier-ja.svg',
-        imageCaption: 'iPhoneのRAM容量別おすすめローカルLLMモデル：4 GB機種からiPhone 17 Pro（12 GB）まで',
+          '**iPhoneのRAMがモデルサイズの上限を決めます。チップの世代ではありません。** 6 GB iPhone（14 Pro、15）は1.7Bモデルを動かせます。8 GB以上のiPhone（15 Pro、16シリーズ、16e、17シリーズ）は3B〜4Bモデルを動かせます。Phi-4 Miniと並んで試す価値のある新しい小型モデルは、Gemma 4 E2BとE4B（Google、2026年3月31日。LiteRT-LMファイルで約2.58 GBと3.65 GB）、およびQwen3.5小型シリーズ（Alibaba、2026年3月。0.8B、2B、4B、9B、Apache 2.0。Artificial Analysisのまとめによる）です。PromptQuorumにはこれらの速度の数値がありません。Locally AIとGoogle AI Edge Galleryが直接提供しています。モバイル以外の全ハードウェアクラスを網羅した広範なモデルガイドは [2026年版ベストローカルLLM](/ja/local-llms/best-local-llms) をご参照ください。',
         columns: ['iPhoneモデル（年・RAM）', '推奨モデル', 'ダウンロードサイズ'],
         rows: [
           { 'iPhoneモデル（年・RAM）': 'iPhone 18 Pro / Pro Max（2026年、報道で約12 GB）', '推奨モデル': '17 Proと同様に開始。RAMはApple未公表', 'ダウンロードサイズ': '約2.0〜3.7 GB' },
@@ -2711,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '6 GB RAMの旧世代iPhoneでは、2026年においてQwen3 1.7BやSmolLM 2 1.7B（HuggingFace）が妥当な選択です。同じサイズクラスの新しい選択肢として、Qwen3.5 2Bがあります。これほど小さいモデルは短い回答（1〜3段落）は一貫して生成できますが、複数ステップの推論は苦手です。6 GB iPhoneにPhi-4 Miniをインストールしないでください。名目上は収まりますが、iOSは、デバイスごとに異なるメモリ上限を超えたアプリを終了させます。AppleのiPhone製品ページにはRAMの記載がありません。ここで挙げたRAMの数値は広く報じられている仕様で、18 Proの約12 GBは報道に基づく数値です。',
+            text: '6 GB RAMの旧世代iPhoneでは、2026年においてQwen3 1.7BやSmolLM 2 1.7B（HuggingFace）が妥当な選択です。同じサイズクラスの新しい選択肢として、Qwen3.5 2Bがあります。これほど小さいモデルは短い回答（1〜3段落）は一貫して生成できますが、複数ステップの推論は苦手です。6 GB iPhoneにPhi-4 Miniをインストールしないでください。名目上は収まりますが、iOSは、デバイスごとに異なるメモリ上限を超えたアプリを終了させます。AppleのiPhone製品ページにはRAMの記載がありません。ここで挙げたRAMの数値は第三者の仕様一覧（GSMArena）に基づき、iPhone 18 Proの約12 GBは、Xcode 27を根拠とする2026年9月9日のMacRumorsの報道に基づく数値です。',
           },
         ],
       },
@@ -2720,8 +2694,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'バッテリー消耗と熱スロットリング',
         content:
           '**iPhoneでのオンデバイスLLM推論はCPU/GPU負荷が高く、熱を発生させます。** 継続的な生成はチップをスロットリングさせ、バッテリーを速く消耗させることがあります。PromptQuorumは消耗量を計測していません。',
-        image: '/images/iphone-llm-apps-battery-thermal-ja.svg',
-        imageCaption: 'iPhoneでローカルLLMを動かす際のバッテリーと発熱ガイド：消費電力、熱スロットリング、冷却のコツ',
         items: [
           '**継続的な生成は熱スロットリングを引き起こすことがあります。** チップが高温になると、iOSがクロック速度を下げ、トークン/秒が低下します。いつ始まり、どれだけ遅くなるかは、端末、ケース、充電の有無、室温によって異なり、PromptQuorumは計測していません。冷却すれば速度が戻ります。',
           '**対策：** 長い推論セッション中は、iPhoneを画面を上にした状態で硬い平面に置いてください（手で持ったりポケットに入れないでください）。放熱が改善されます。パッシブヒートシンクケースは有効ですが、短時間のやりとりにはほぼ不要です。',
@@ -2740,8 +2712,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Shortcuts、Siri、サイドローディング',
         content:
           '**iOSとの統合度はアプリによって大きく異なります。** Private LLMとLocally AIはどちらもShortcutsに対応しています。PocketPal AIのApp Storeリリースノート（バージョン1.11.7）にはShortcutsの記載があり、Google AI Edge GalleryとMLC Chatはスタンドアロンのチャットアプリで、READMEやApp Storeの掲載情報にShortcutsやSiriの統合は記載されていません。',
-        image: '/images/iphone-llm-apps-ios-integration-ja.svg',
-        imageCaption: 'iPhoneローカルLLMアプリのiOS連携：ショートカット、Siri、オープンソース、App Store対応の有無',
         items: [
           '**Private LLM** は、開発元によるとShortcutsとSiriに連携し、x-callback-urlに対応するアプリへ応答を渡せます。ここで取り上げるチャットアプリの中で最もiOSネイティブです。',
           '**Locally AI** はShortcutsアクションを無料で提供し、Foundation Modelsフレームワーク連携によりShortcutをApple自身のオンデバイスモデルにルーティングできます。支払いなしでShortcuts自動化が可能で、公式サイトはSiri統合（Hey, Locally AI）も掲載しています。',
@@ -2755,7 +2725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Private LLMのShortcut：選択テキストを要約',
-            text: '1. 入力：Share Sheetが選択したテキストをショートカットの入力としてショートカットに渡します。\n2. アクション：Private LLMのテキスト生成（Private LLMアプリのShortcutsアクションから）→ プロンプト：「以下のテキストを3つの箇条書きで要約してください：[ショートカットの入力]」→ アプリにインストール済みのモデルを選択。\n3. アクション：「結果を表示」または「クリップボードにコピー」。\n「Share Sheetに表示」をオンにすると、共有ボタンのあるどのアプリでも選択したテキストに対して、モデルをダウンロード済みならWiFiなしで実行できます。アクション名は開発元の説明に基づくもので、アプリのバージョンによって異なる場合があります。',
+            text: '1. 入力：Share Sheetが選択したテキストをショートカットの入力としてショートカットに渡します。\n2. アクション：Private LLMのテキスト生成（Private LLMアプリのShortcutsアクションから）→ プロンプト：「以下のテキストを3つの箇条書きで要約してください：[ショートカットの入力]」→ アプリにインストール済みのモデルを選択。\n3. アクション：「結果を表示」または「クリップボードにコピー」。\n「Share Sheetに表示」をオンにすると、共有ボタンのあるどのアプリでも選択したテキストに対して、モデルをダウンロード済みならWiFiなしで実行できます。開発元のFAQによれば、iOSではショートカットでモデルを完全にバックグラウンドで実行することはできません。AppleのバックグラウンドGPUアクセスは、アプリ内での直接のタップやスワイプの後にのみ有効になり、それがない場合はCPUのみでの処理となり、開発元は10倍以上遅くなると説明しています。アクション名は開発元の説明に基づくもので、アプリのバージョンによって異なる場合があります。',
           },
           {
             label: 'Apple IntelligenceのShortcut：トーンを調整',
@@ -2765,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '運転中や料理中のハンズフリー利用には、メイン比較の5つのサードパーティ製アプリの中では、Private LLMとLocally AIが、開発元がSiri統合を掲げる唯一の2つのアプリで、端末に触れずに使えます。Apple IntelligenceはSiriを通じた音声操作に対応していますが、システムタスク（文章作成、要約、アプリ操作）のみで、チャットアプリのような一般的なQ&Aには対応していません。',
+            text: 'ハンズフリー利用（たとえば料理中）には、メイン比較の5つのサードパーティ製アプリの中では、Private LLMとLocally AIが、開発元がSiri統合を掲げる唯一の2つのアプリで、端末に触れずに使えます。Apple IntelligenceはSiriを通じた音声操作に対応していますが、システムタスク（文章作成、要約、アプリ操作）のみで、チャットアプリのような一般的なQ&Aには対応していません。',
           },
         ],
       },
@@ -2799,8 +2769,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [App Storeの掲載](https://apps.apple.com/app/id6749645337)（v1.0.19、無料、iOS 17.0以降、Gemma 4、Agent Skills、Thinking Mode）、[github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)、およびGoogleの[LiteRT-LM Gemma 4ページ](https://developers.google.com/edge/litert-lm/models/gemma-4)（E2B/E4Bのファイルサイズとメモリ、ベンダー値）。2026年12月26日に確認。',
           'MLC Chat / MLC LLMプロジェクト — [App Storeの掲載](https://apps.apple.com/us/app/mlc-chat/id6448482937)（v1.6、2024年9月27日、バージョン履歴）、[llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html)、[github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)（エンジンのリポジトリ）。2026年12月26日に確認。',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm)（README：TestFlightとApp Storeで「一時的に利用不可」。2025年1月27日のリリース1.4.3。最後のプッシュは2026年1月30日。開発者のコメントは2025年11月19日、[Issue 132](https://github.com/guinmoon/LLMFarm/issues/132)）、および[PromptQuorumのLLM Farmレビュー](/ja/power-local-llm/llm-farm-review)。2026年12月26日に確認。',
-          'Apple Intelligenceとオンデバイスファウンデーションモデル — [Apple Machine Learning Research](https://machinelearning.apple.com)、[What is new in iOS 27 開発者ガイド](https://developer.apple.com/wwdc26/guides/ios/)（Foundation Modelsフレームワーク）、[iPhone 18 Proのページ](https://www.apple.com/iphone-18-pro/)（A20 Pro、デュアル16コアNeural Engine、Siri AIベータ、RAMの記載なし）、[iPhone Duoのページ](https://www.apple.com/iphone-duo/)。2026年12月26日に確認。',
+          'Apple Intelligenceとオンデバイスファウンデーションモデル — [Apple Machine Learning Research（第3世代Apple Foundation Models）](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)、[What is new in iOS 27 開発者ガイド](https://developer.apple.com/wwdc26/guides/ios/)（Foundation Modelsフレームワーク）、[iPhone 18 Proのページ](https://www.apple.com/iphone-18-pro/)（A20 Pro、デュアル16コアNeural Engine、Siri AIベータとその言語の脚注、RAMの記載なし）、[iPhone Duoのページ](https://www.apple.com/iphone-duo/)。2026年12月26日に確認。',
           'Qwen3.5小型シリーズ（0.8B〜9B、2026年3月）— [Artificial Analysisのまとめ](https://artificialanalysis.ai/articles/qwen3-5-small-models)。',
+          'Gemma 4の公開日 — Google DeepMindの[Gemmaリリースログ](https://ai.google.dev/gemma/docs/releases)（Gemma 4：2026年3月31日）。iPhone 18 ProのRAM — [MacRumors、2026年9月9日](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/)（Xcode 27内で確認）。2026年12月26日に確認。その他のiPhoneのRAM数値はAppleの公表値ではなく第三者のデータで、[GSMArena](https://www.gsmarena.com)の仕様ページによります。',
           'ShortcutsとLM Link — Appleの[「モデルを使用」アクションのガイド](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv)（オンデバイス、Private Cloud Compute、ChatGPTのモデル選択肢）とLM Studioの[LocallyでのLM Linkガイド](https://lmstudio.ai/docs/lmlink/lmlink-in-locally)（エンドツーエンド暗号化された接続。設定にはLM Studioアカウントとインターネット接続が必要）。2026年12月26日に確認。',
         ],
       },
@@ -2826,7 +2797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルモデルでSiriを使えますか？',
-            a: 'はい、Private LLM（$4.99の買い切り）を使えば可能です。開発元によると、SiriとShortcutsに直接連携するため、プロンプトをインターネット接続なしでオンデバイスモデルに送れます。Locally AIも公式サイトでSiri統合（Hey, Locally AI）を掲載し、Shortcuts自動化に対応しています。PocketPal AI、Google AI Edge Gallery、MLC ChatにはSiriの音声統合の記載がありません。Apple IntelligenceはSiriに統合されていますが、システムタスク（文章作成、要約、アプリ操作）のみで、一般的なQ&Aには対応していません。Siri AIはiOS 27のベータ機能として別に提供され、英語が先行し、EUでは当初利用できません。',
+            a: 'はい、Private LLM（$4.99の買い切り）を使えば可能です。開発元によると、SiriとShortcutsに直接連携するため、プロンプトをインターネット接続なしでオンデバイスモデルに送れます。Locally AIも公式サイトでSiri統合（Hey, Locally AI）を掲載し、Shortcuts自動化に対応しています。PocketPal AI、Google AI Edge Gallery、MLC ChatにはSiriの音声統合の記載がありません。Apple IntelligenceはSiriに統合されていますが、システムタスク（文章作成、要約、アプリ操作）のみで、一般的なQ&Aには対応していません。Siri AIはiOS 27のベータ機能として別に提供され、当初は限られた言語での提供で、EUでは当初利用できません。',
           },
           {
             q: 'これらのアプリはiPhone SEや古いiPhoneでも動作しますか？',
@@ -2846,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iOS ShortcutsでローカルAIを使えますか？',
-            a: 'はい、Private LLM（Shortcutsアクション）、Locally AI（無料のShortcutsアクション）、Apple Intelligence（「モデルを使用」アクション、iOS 26以降）を通じて使えます。PocketPal AIのApp Storeリリースノート（バージョン1.11.7）にはShortcutsの記載があり、Google AI Edge GalleryとMLC ChatにはShortcutsアクションの記載がありません。メイン比較の5つのサードパーティ製アプリの中では、Locally AIが、Shortcuts対応とApple自身のオンデバイスモデルへのアクセスの両方を掲載する唯一の無料の選択肢です。',
+            a: 'はい、Private LLM（Shortcutsアクション）、Locally AI（無料のShortcutsアクション）、Apple Intelligence（「モデルを使用」アクション、iOS 26以降）を通じて使えます。PocketPal AIのApp Storeリリースノート（バージョン1.11.7）にはShortcutsの記載があり、Google AI Edge GalleryとMLC ChatにはShortcutsアクションの記載がありません。メイン比較の5つのサードパーティ製アプリの中では、Locally AIが、Shortcuts対応とApple自身のオンデバイスモデルへのアクセスの両方を掲載する唯一の無料の選択肢です（追加したReins、Vanta、OpenClientなどもAppleのモデルに対応しています）。',
           },
           {
             q: 'ローカルAIとiPhoneのChatGPTアプリを比べるとどうですか？',
@@ -2862,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iPhone DuoはオフラインでローカルのLLMを動かせますか？iPhone 18 Proはどうですか？',
-            a: '原則として可能です。どちらもAppleのA20 Proチップを搭載しており、このガイドのアプリはiOSの最低要件を満たすiPhoneで動作します。モデルサイズを決めるのはRAMですが、AppleのiPhone 18 ProとiPhone Duoのページには、RAMの数値が記載されていません。報道ではiPhone 18 Proは12 GBとされていますが、未確認です。PromptQuorumには、どちらの端末についても計測済みの速度データがありません。PocketPal AIをインストールし、内蔵ベンチマークでご自身の端末の実力を確認してください。',
+            a: '原則として可能です。どちらもAppleのA20 Proチップを搭載しており、このガイドのアプリはiOSの最低要件を満たすiPhoneで動作します。モデルサイズを決めるのはRAMですが、AppleのiPhone 18 ProとiPhone Duoのページには、RAMの数値が記載されていません。MacRumorsは2026年9月9日、Xcode 27を根拠にiPhone 18 Proを12 GBと報じましたが、Appleは確認していません。PromptQuorumには、どちらの端末についても計測済みの速度データがありません。PocketPal AIをインストールし、内蔵ベンチマークでご自身の端末の実力を確認してください。',
           },
           {
             q: 'iPadでもこれらのアプリは動きますか？',
@@ -2874,7 +2845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iPhone向けのOllamaアプリはありますか？',
-            a: 'Ollamaのダウンロードページに掲載されているのはmacOS、Windows、Linuxで、iPhoneアプリはありません。iPhoneからOllamaやLM Studioのモデルを使うには、MacやPCでサーバーを動かし、クライアントアプリから接続します。Locally AIには、MacのLM StudioへのLM Link（LM Studioが暗号化接続と説明する機能）があります。端末上だけで完結するモデルには、このガイドのアプリを使ってください。',
+            a: 'Ollamaのダウンロードページに掲載されているのはmacOS、Windows、Linuxで、iPhoneアプリはありません。iPhoneからOllamaやLM Studioのモデルを使うには、MacやPCでサーバーを動かし、クライアントアプリから接続します。Locally AIには、お使いのコンピューターのLM StudioへのLM Link（LM Studioが暗号化接続と説明する機能）があります。端末上だけで完結するモデルには、このガイドのアプリを使ってください。',
           },
           {
             q: 'Gemma 4とPhi-4 Mini、どちらをダウンロードすべきですか？',
@@ -2903,7 +2874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[2026年版 ベストローカルLLM](/ja/local-llms/best-local-llms) — モバイルだけでなく全ハードウェアクラスを網羅した包括的なモデルガイド。',
           '[スマートフォンでローカル音声アシスタントを構築：Whisper + ローカルLLM](/ja/power-local-llm/voice-assistant-local-mobile-offline) — これらのアプリにオフライン音声入出力を拡張。',
           '[低スペックPC向け最良のローカルAIアプリ](/ja/power-local-llm/best-local-ai-app-low-end-pc) — より高性能な自宅マシンにリモート接続したいユーザー向けのデスクトップ代替。',
-          '[Enclave AIレビュー 2026](/ja/power-local-llm/enclave-ai-review) — iPhone・iPad・Mac向けのオンデバイスAIアシスタントアプリEnclave AIの詳細。ドキュメント対話とSiri/Shortcuts自動化に対応。',
+          '[Enclave AIレビュー](/ja/power-local-llm/enclave-ai-review) — iPhone・iPad・Mac向けのオンデバイスAIアシスタントアプリEnclave AIの詳細。ドキュメント対話とSiri/Shortcuts自動化に対応。App Storeの掲載情報では、iOS 27.0以降が必要とされています。',
           '[2026年版 ローカルLLMソフトウェアディレクトリ](/ja/directory) — 全プラットフォームの注目ローカルLLMツール一覧。',
         ],
       },
@@ -2976,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — gratuit, par l\'équipe LM Studio, v1.67.0 (4 novembre 2026). Moteur Apple MLX, support Shortcuts, accès aux Apple Foundation Models.',
           'Google AI Edge Gallery — gratuit, par Google, v1.0.19 (17 décembre 2026). Gemma 4, agent skills, mode réflexion, entrée image et audio.',
           'MLC Chat — gratuit, projet MLC LLM. Accéléré par Metal, mais l\'app iPhone n\'a reçu aucune mise à jour depuis la v1.6 (27 septembre 2024) et n\'est peut-être plus maintenue.',
-          'Apple Intelligence — intégré au système, pas une application séparée. Modèle on-device d\'environ 3B derrière des fonctions système comme l\'aide à l\'écriture et les résumés de notifications.',
+          'Apple Intelligence — intégré au système, pas une application séparée. Les modèles on-device d\'Apple (un modèle dense de 3B et, sur le silicium Apple le plus performant, un modèle parcimonieux de 20B ; Apple, juin 2026) alimentent des fonctions système comme l\'aide à l\'écriture et les résumés de notifications.',
           'Modèle recommandé pour iPhone 16 Pro / 17 Pro : Phi-4 Mini (3.8B Q4_K_M, ~2.5 Go). Options plus récentes : Gemma 4 E2B/E4B, Qwen3.5 4B.',
           'Anciens iPhone (14 Pro) : Qwen3 1.7B ou SmolLM 2 1.7B — tient dans 6 Go de RAM.',
         ],
@@ -3031,11 +3002,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI est l\'option gratuite par défaut recommandée.** Open source (MIT), installation via l\'App Store, compatible avec tout modèle GGUF de Hugging Face. Le chat local ne demande aucun compte (README) ; les Pals premium et « PocketPal Plus » sont des achats intégrés optionnels.',
           '**Private LLM est l\'option payante de ce guide ($4.99 en achat unique, sans abonnement).** Un seul achat couvre iPhone, iPad et Mac, et le partage familial l\'étend à six personnes. Bibliothèque de modèles sélectionnés ; selon le développeur, il s\'intègre à Siri et à Shortcuts.',
           '**Locally AI est l\'alternative gratuite basée sur MLX, développée par l\'équipe LM Studio.** Fait tourner des modèles Llama, Gemma (dont Gemma 4), Qwen et DeepSeek sur Apple MLX, fonctionne avec iOS Shortcuts et peut exposer le propre modèle de fondation on-device d\'Apple comme interface de chat.',
-          '**Google AI Edge Gallery est l\'application Gemma 4 gratuite de Google pour iPhone.** Mode réflexion, agent skills et entrée image/audio ; les modèles tournent au format LiteRT-LM, pas GGUF. Google décrit toujours l\'application comme en développement actif.',
+          '**Google AI Edge Gallery est l\'application Gemma 4 gratuite de Google pour iPhone.** Mode réflexion, agent skills et entrée image/audio ; les modèles tournent au format LiteRT-LM, pas GGUF. Le README de Google qualifie l\'application de version bêta expérimentale.',
           '**MemoryAI est l\'application de chat gratuite et hors ligne avec une mémoire modifiable et un Kid Mode protégé par PIN (ajoutée après la comparaison principale).** Elle ajoute les questions sur documents, le mode vocal mains libres et l\'import GGUF depuis Hugging Face ; l\'App Store affiche la version 1.0.96, aucun code source public n\'a été trouvé et nous n\'avons aucune valeur de vitesse PromptQuorum pour elle.',
           '**MLC Chat est accéléré par Metal mais inactif sur iPhone.** Sa version App Store n\'a pas été mise à jour depuis la v1.6 du 27 septembre 2024 ; sa bibliothèque de modèles précède donc Phi-4 Mini et Gemma 3. Le moteur MLC LLM lui-même reste actif sur GitHub.',
           '**LLM Farm n\'est actuellement ni sur l\'App Store ni sur TestFlight.** Son propre README le décrit comme « temporairement indisponible ». Il reste open source et compilable via Xcode, mais sa dernière version est la 1.4.3 de janvier 2025 et son dernier push de code date du 30 janvier 2026.',
-          '**Apple Intelligence est on-device mais n\'est pas une application distincte.** Le modèle de fondation d\'environ 3B d\'Apple alimente des fonctions système (Outils d\'écriture, Résumés de notifications). Depuis iOS 26, les applications tierces peuvent l\'appeler via le framework Foundation Models, et Shortcuts peut l\'interroger avec l\'action « Utiliser le modèle ».',
+          '**Apple Intelligence est on-device mais n\'est pas une application distincte.** Les modèles de fondation on-device d\'Apple (un modèle dense de 3B et, sur le silicium Apple le plus performant, un modèle parcimonieux de 20B qui active de 1 à 4B de paramètres par requête, selon l\'annonce d\'Apple de juin 2026) alimentent des fonctions système (Outils d\'écriture, Résumés de notifications). Depuis iOS 26, les applications tierces peuvent l\'appeler via le framework Foundation Models, et Shortcuts peut l\'interroger avec l\'action « Utiliser le modèle ».',
           '**Modèle recommandé pour iPhone 16 Pro / 17 Pro : Phi-4 Mini (3.8B Q4_K_M, ~2.5 Go).** Gemma 4 E2B/E4B et Qwen3.5 4B sont des alternatives plus récentes, sans chiffres de vitesse PromptQuorum pour l\'instant. Anciens iPhone avec 6 Go de RAM (iPhone 14 Pro) : Qwen3 1.7B ou SmolLM 2 1.7B.',
         ],
       },
@@ -3050,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPhone minimum selon la taille du modèle :** 1.7B : 6 Go (iPhone 14 Pro) ; 3B–4B : tout iPhone 8 Go+ (15 Pro, série 16, 16e, série 17, 18 Pro).',
           '**Application gratuite recommandée :** PocketPal AI — App Store, open source, flexibilité des modèles.',
           '**Option payante :** Private LLM — $4.99 en achat unique (iPhone + iPad + Mac), support Shortcuts + Siri.',
-          '**Hors ligne :** une fois le modèle téléchargé, le chat on-device des six fonctionne sans WiFi ; les fonctions qui récupèrent des données en direct (par exemple les skills Wikipédia et cartes de Google AI Edge Gallery, ou le LM Link optionnel de Locally AI) nécessitent une connexion. Selon le README ou la fiche de PocketPal AI, Private LLM, Locally AI et Google AI Edge Gallery, le chat on-device n\'effectue aucun appel cloud (non vérifié pour MLC Chat et LLM Farm) ; Apple Intelligence peut utiliser Private Cloud Compute.',
+          '**Hors ligne :** une fois le modèle téléchargé, le chat on-device des six fonctionne sans WiFi ; les fonctions qui récupèrent des données en direct (par exemple les skills Wikipédia et cartes de Google AI Edge Gallery, ou le LM Link optionnel de Locally AI) nécessitent une connexion. Selon le README ou la fiche de PocketPal AI, Private LLM et Locally AI, le chat on-device n\'effectue aucun appel cloud (non vérifié pour MLC Chat et LLM Farm). Le README de Google AI Edge Gallery indique qu\'aucune connexion internet n\'est requise, mais son label App Store liste l\'identifiant de l\'appareil, des données d\'utilisation et de diagnostic (certaines liées à vous) ; Apple Intelligence peut utiliser Private Cloud Compute.',
         ],
       },
       whichApp: {
@@ -3105,9 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Tableau comparatif des applications iPhone',
         content:
-          '**Les six options principales se distinguent sur trois axes importants pour la plupart des utilisateurs : le coût, la flexibilité des modèles et l\'intégration avec iOS.** Prix et versions relevés sur les fiches App Store US et les pages des projets le 26 décembre 2026.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-fr.webp',
-        imageCaption: 'Comparatif des apps LLM locales sur iPhone : coût, vitesse et intégration de PocketPal AI, Private LLM et d\'autres',
+          '**Les six options principales se distinguent sur trois axes importants pour la plupart des utilisateurs : le coût, la flexibilité des modèles et l\'intégration avec iOS.** Prix et versions relevés sur les fiches App Store US et les pages des projets le 26 décembre 2026. Le tableau recense aussi LLM Farm, actuellement absent de l\'App Store, et trois applications ajoutées ensuite : MemoryAI, fullmoon et Polyaura Cloak.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3123,11 +3092,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Application': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Prix': 'Gratuit (MIT) + achats intégrés optionnels', 'Confidentialité': 'Chat on-device, sans compte (README)', 'Idéal pour': 'Défaut gratuit pour la plupart' },
           { 'Application': '[Private LLM](https://privatellm.app)', 'Prix': '$4.99 achat unique', 'Confidentialité': 'On-device ; sans compte ni suivi (développeur)', 'Idéal pour': 'Shortcuts + intégration Siri' },
           { 'Application': '[Locally AI](https://lmstudio.ai/locally)', 'Prix': 'Gratuit (équipe LM Studio)', 'Confidentialité': 'On-device ; aucune collecte (fiche)', 'Idéal pour': 'MLX + Shortcuts, lien LM Studio' },
-          { 'Application': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Prix': 'Gratuit (Google)', 'Confidentialité': 'On-device après téléchargement ; label : diagnostics (fiche)', 'Idéal pour': 'Gemma 4, mode réflexion, agent skills' },
+          { 'Application': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Prix': 'Gratuit (Google)', 'Confidentialité': 'Local une fois téléchargé ; label : ID appareil, diagnostics', 'Idéal pour': 'Gemma 4, mode réflexion, agent skills' },
           { 'Application': '[MLC Chat](https://llm.mlc.ai)', 'Prix': 'Gratuit (open source)', 'Confidentialité': 'Inférence locale (doc projet ; non vérifié)', 'Idéal pour': 'Utilisateurs MLC LLM (app iOS inactive)' },
           { 'Application': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', 'Prix': 'Gratuit (compilation depuis les sources)', 'Confidentialité': 'Inférence locale (doc projet ; non vérifié)', 'Idéal pour': 'Développeurs (hors App Store, obsolète)' },
           { 'Application': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', 'Prix': 'Gratuit (intégré à iOS)', 'Confidentialité': 'Local + Private Cloud Compute (Apple)', 'Idéal pour': 'Aide à l\'écriture, résumés de notifications' },
-          { 'Application': '[MemoryAI](/fr/power-local-llm/memoryai-review)', 'Prix': 'Gratuite ; sans publicité ni achat intégré', 'Confidentialité': 'Sur l\'appareil après téléchargement ; événements d\'usage et plantages envoyés', 'Idéal pour': 'Documents, mémoire modifiable, Kid Mode' },
+          { 'Application': '[MemoryAI](/fr/power-local-llm/memoryai-review)', 'Prix': 'Gratuite ; sans publicité ni achat intégré', 'Confidentialité': 'Local par défaut ; usage et plantages envoyés', 'Idéal pour': 'Documents, mémoire modifiable, Kid Mode' },
           { 'Application': '[fullmoon](/fr/power-local-llm/fullmoon-review)', 'Prix': 'Gratuite (MIT)', 'Confidentialité': 'Sur l’appareil selon l’éditeur ; politique contradictoire', 'Idéal pour': 'Chat hors ligne simple ; aucune version depuis janv. 2025' },
           { 'Application': '[Polyaura Cloak](/fr/power-local-llm/cloak-local-ai-review)', 'Prix': 'Achat unique (22,99 €, App Store français) ; sans abonnement', 'Confidentialité': 'Sur l’appareil après le téléchargement du modèle ; sondage facultatif et compteurs d’usage sur option', 'Idéal pour': 'Chat sans configuration, mémos vocaux, Recap' },
         ],
@@ -3144,7 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pocketpal-ai',
         title: 'PocketPal AI : option gratuite open source',
         content:
-          '**PocketPal AI est le point de départ recommandé pour la plupart des utilisateurs iPhone en 2026.** Gratuit, open source (MIT ; GitHub : [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)), disponible sur l\'App Store et compatible avec tout modèle GGUF de Hugging Face. L\'application utilise llama.cpp en coulisses avec des optimisations Apple Silicon. Test complet : [Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
+          '**PocketPal AI est le point de départ recommandé pour la plupart des utilisateurs iPhone en 2026.** Gratuit, open source (MIT ; GitHub : [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)), disponible sur l\'App Store et compatible avec tout modèle GGUF de Hugging Face. L\'application utilise llama.cpp en coulisses avec des optimisations Apple Silicon. Avis complet : [Avis sur PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).',
         items: [
           '**Qu\'est-ce que c\'est :** une application iOS/iPadOS et Android qui exécute des modèles GGUF en local avec llama.cpp, publiée par Gooya UG. Le README indique que chaque invite, réponse et document reste sur l\'appareil tant que vous n\'activez pas une fonction en ligne comme la recherche web ou un serveur distant ; le chat ne demande aucun compte.',
           '**Version et dernière mise à jour :** v1.25.1, publiée le 2 décembre 2026 ([release GitHub](https://github.com/a-ghorbani/pocketpal-ai/releases)) ; la fiche App Store affiche la même version (mise à jour le 5 décembre 2026). Dernières versions App Store : 1.23.0 (11 nov.), 1.25.1 (5 déc. 2026) — pas d\'avertissement d\'obsolescence.',
@@ -3165,7 +3134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'private-llm',
         title: 'Private LLM : option payante avec intégration iOS',
         content:
-          '**Private LLM est l\'option iPhone payante de ce guide ($4.99 en achat unique, sans abonnement).** Disponible uniquement sur l\'App Store, il propose une bibliothèque de modèles optimisés sélectionnés. Sa différence tient à l\'intégration iOS : le développeur indique qu\'il s\'intègre directement à Siri et à l\'application Shortcuts. Test complet : [Test de Private LLM](/fr/power-local-llm/private-llm-review).',
+          '**Private LLM est l\'option iPhone payante de ce guide ($4.99 en achat unique, sans abonnement).** Disponible uniquement sur l\'App Store, il propose une bibliothèque de modèles optimisés sélectionnés. Sa différence tient à l\'intégration iOS : le développeur indique qu\'il s\'intègre directement à Siri et à l\'application Shortcuts. Avis complet : [Avis sur Private LLM](/fr/power-local-llm/private-llm-review).',
         items: [
           '**Qu\'est-ce que c\'est :** une application iOS payante avec une bibliothèque de modèles sélectionnés et une intégration iOS poussée. Selon sa fiche App Store, elle utilise un moteur d\'inférence plus rapide et très optimisé, basé sur mlc-llm.',
           '**Installation :** App Store → « Private LLM - Local AI Chat » (Numen Technologies Limited). Achat unique $4.99 (sans abonnement ; la fiche n\'affiche aucun achat intégré). Requiert iOS/iPadOS 17.0 ou plus sur une puce A12 Bionic ou plus récente.',
@@ -3186,20 +3155,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI : application MLX gratuite de LM Studio',
         content:
-          '**Locally AI est une application de chat gratuite (sa fiche indique qu\'elle ne collecte aucune donnée), développée par l\'équipe LM Studio (listée sous Element Labs Inc) et construite sur le framework Apple MLX plutôt que sur llama.cpp.** Parmi les six applications comparées, c\'est la seule à exposer le modèle de fondation on-device d\'Apple comme interface de chat. Test complet : [Test de Locally AI](/fr/power-local-llm/locally-ai-review).',
+          '**Locally AI est une application de chat gratuite (sa fiche indique qu\'elle ne collecte aucune donnée), développée par l\'équipe LM Studio (listée sous Element Labs Inc) et construite sur le framework Apple MLX plutôt que sur llama.cpp.** Parmi les six applications comparées, c\'est la seule à exposer le modèle de fondation on-device d\'Apple comme interface de chat (les applications ajoutées plus bas, comme Reins, Vanta et OpenClient, le proposent aussi). Avis complet : [Avis sur Locally AI](/fr/power-local-llm/locally-ai-review).',
         items: [
           '**Qu\'est-ce que c\'est :** une application iOS/iPadOS/macOS utilisant Apple MLX pour l\'inférence, développée par l\'équipe derrière l\'application de bureau LM Studio.',
           '**Installation :** App Store → « Locally AI ». Gratuit, aucun achat intégré affiché, aucun compte requis (selon la fiche), fonctionne hors ligne.',
           '**Version et dernière mise à jour :** v1.67.0, publiée le 4 novembre 2026 (historique des versions App Store) ; les versions précédentes étaient la 1.66.0 (15 octobre) et la 1.65.0 (14 septembre 2026) — datant de moins de trois mois, donc pas d\'avertissement d\'obsolescence.',
-          '**Bibliothèque de modèles :** Llama 3.2, Gemma 2/3/4, Qwen 3 et 3.5, DeepSeek, LFM 2.5, Bonsai et Apple Foundation Models — un catalogue plus large et plus récent que celui de MLC Chat.',
+          '**Bibliothèque de modèles :** Llama 3.2, Gemma 2/3/4, Qwen 3 et 3.5, DeepSeek, LFM (LFM 3 ajouté dans la version 1.67.0), Bonsai et Apple Foundation Models — un catalogue plus large et plus récent que celui de MLC Chat.',
           '**iOS Shortcuts :** expose une action Shortcuts, à égalité avec l\'automatisation de Private LLM, mais gratuitement.',
-          '**LM Link :** une fonction optionnelle qui se connecte à LM Studio sur un Mac via ce que LM Studio décrit comme une liaison chiffrée de bout en bout, permettant à l\'application iPhone de basculer vers un modèle plus grand sur une machine domestique si nécessaire.',
+          '**LM Link :** une fonction optionnelle qui se connecte à LM Studio sur votre ordinateur via ce que LM Studio décrit comme une liaison chiffrée de bout en bout, permettant à l\'application iPhone de basculer vers un modèle plus grand sur une machine domestique si nécessaire.',
           '**Prérequis :** iOS/iPadOS 18.1 ou plus (macOS 26.0 ou plus pour la version Mac).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Parmi les six applications comparées, Locally AI est la seule capable de placer le propre modèle de fondation on-device d\'Apple derrière une fenêtre de chat classique — utile pour tester ce que peut faire le modèle d\'Apple Intelligence sans fouiller les menus des Outils d\'écriture. Pour la flexibilité GGUF tierce, PocketPal AI garde le plus grand catalogue de modèles.',
+            text: 'Parmi les six applications comparées, Locally AI est la seule capable de placer le propre modèle de fondation on-device d\'Apple derrière une fenêtre de chat classique (les applications ajoutées, comme Reins, Vanta et OpenClient, le proposent aussi) — utile pour tester ce que peut faire le modèle d\'Apple Intelligence sans fouiller les menus des Outils d\'écriture. Pour la flexibilité GGUF tierce, PocketPal AI garde le plus grand catalogue de modèles.',
           },
         ],
       },
@@ -3207,7 +3176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery : l\'application Gemma 4 gratuite de Google',
         content:
-          '**Google AI Edge Gallery est l\'application gratuite de Google pour exécuter ses modèles Gemma 4 sur téléphone, et elle est disponible sur l\'App Store iPhone.** La fiche mentionne un chat IA avec mode réflexion, des agent skills, l\'entrée image et audio et le benchmark de modèles. Google indique que l\'application est en développement actif. Test complet : [Test de Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review).',
+          '**Google AI Edge Gallery est l\'application gratuite de Google pour exécuter ses modèles Gemma 4 sur téléphone, et elle est disponible sur l\'App Store iPhone.** La fiche mentionne un chat IA avec mode réflexion, des agent skills, l\'entrée image et audio et le benchmark de modèles. Le README de Google la qualifie de version bêta expérimentale. Avis complet : [Avis sur Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**Qu\'est-ce que c\'est :** l\'application vitrine de Google pour l\'IA on-device, construite sur le runtime LiteRT-LM de Google. Gratuite ; aucun achat intégré affiché.',
           '**Installation :** App Store → « Google AI Edge Gallery ». Requiert iOS 17.0 ou plus. Les modèles se téléchargent séparément dans l\'application.',
@@ -3228,7 +3197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mlc-chat',
         title: 'MLC Chat : optimisé pour Apple Silicon',
         content:
-          '**Avertissement d\'obsolescence : l\'app iPhone MLC Chat n\'a reçu aucune mise à jour depuis la version 1.6 du 27 septembre 2024 (plus de deux ans), elle n\'est donc peut-être plus maintenue — vérifiez avant de vous y fier.** Le dépôt du moteur MLC LLM reste actif sur GitHub (dernière activité le 12 décembre 2026). MLC Chat est gratuit, open source, et exécute des modèles compilés par la chaîne d\'outils MLC LLM plutôt que des GGUF standard, et son catalogue n\'a pas suivi celui de PocketPal AI ou de Locally AI. Test complet : [Test de MLC Chat](/fr/power-local-llm/mlc-chat-review).',
+          '**Avertissement d\'obsolescence : l\'app iPhone MLC Chat n\'a reçu aucune mise à jour depuis la version 1.6 du 27 septembre 2024 (plus de deux ans), elle n\'est donc peut-être plus maintenue — vérifiez avant de vous y fier.** Le dépôt du moteur MLC LLM reste actif sur GitHub (dernière activité le 12 décembre 2026). MLC Chat est gratuit, open source, et exécute des modèles compilés par la chaîne d\'outils MLC LLM plutôt que des GGUF standard, et son catalogue n\'a pas suivi celui de PocketPal AI ou de Locally AI. Avis complet : [Avis sur MLC Chat](/fr/power-local-llm/mlc-chat-review).',
         items: [
           '**Qu\'est-ce que c\'est :** l\'application iOS de référence du projet MLC LLM, qui démontre l\'inférence accélérée par Metal de MLC LLM sur Apple Silicon.',
           '**Installation :** App Store → « MLC Chat ». Gratuit. Requiert iOS/iPadOS 17.0 ou plus.',
@@ -3248,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-farm',
         title: 'LLM Farm : absent de l\'App Store, sources toujours disponibles',
         content:
-          '**Avertissement d\'obsolescence : la dernière version de LLM Farm (1.4.3) date du 27 janvier 2025 et son dernier push de code du 30 janvier 2026 — aucune mise à jour depuis janvier 2026 — il n\'est donc peut-être plus maintenu.** Dans une issue GitHub du 19 novembre 2025, le développeur a évoqué des problèmes avec son compte développeur et annoncé qu\'il remettrait l\'application en ligne dès qu\'il en aurait créé un nouveau ; son propre README GitHub décrit l\'application comme « temporairement indisponible » sur l\'App Store et TestFlight. Le projet (GitHub : [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm)) reste open source et a connu une activité d\'issues GitHub jusqu\'en décembre 2026, mais les nouveaux utilisateurs ne peuvent plus l\'installer depuis l\'App Store ; il faut le compiler depuis les sources via Xcode (README : macOS 13+ et iOS 16+). Test complet : [Test de LLM Farm](/fr/power-local-llm/llm-farm-review).',
+          '**Avertissement d\'obsolescence : la dernière version de LLM Farm (1.4.3) date du 27 janvier 2025 et son dernier push de code du 30 janvier 2026 — aucune mise à jour depuis janvier 2026 — il n\'est donc peut-être plus maintenu.** Dans une issue GitHub du 19 novembre 2025, le développeur a évoqué des problèmes avec son compte développeur et annoncé qu\'il remettrait l\'application en ligne dès qu\'il en aurait créé un nouveau ; son propre README GitHub décrit l\'application comme « temporairement indisponible » sur l\'App Store et TestFlight. Le projet (GitHub : [guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm)) reste open source et a connu une activité d\'issues GitHub jusqu\'en décembre 2026, mais les nouveaux utilisateurs ne peuvent plus l\'installer depuis l\'App Store ; il faut le compiler depuis les sources via Xcode (README : macOS 13+ et iOS 16+). Avis complet : [Avis sur LLM Farm](/fr/power-local-llm/llm-farm-review).',
         items: [
           '**Qu\'est-ce que c\'est :** une application iOS du mainteneur du projet qui exécute des modèles GGUF avec de nombreuses options de configuration, auparavant distribuée sur l\'App Store.',
           '**Disponibilité actuelle :** non installable depuis l\'App Store ni TestFlight à la date de cette mise à jour. Le code source reste public et compilable.',
@@ -3267,11 +3236,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence : IA on-device intégrée au système',
         content:
-          '**Apple Intelligence exécute le propre modèle de fondation d\'environ 3B d\'Apple on-device sur iPhone 15 Pro et les modèles plus récents (génération iPhone 15 Pro, 8 Go de RAM selon la presse ; Apple ne communique pas la RAM).** Par défaut, ce n\'est pas une application de chat — selon Apple, les modèles qui le sous-tendent sont adaptés à la rédaction et à la reformulation de textes, au résumé des notifications et aux actions dans les apps. Depuis iOS 26, le framework Foundation Models d\'Apple permet aux développeurs tiers d\'appeler directement ce même modèle on-device, et des applications comme Locally AI l\'utilisent pour offrir une véritable interface de chat. iOS 27 étend le framework : selon le guide développeur d\'Apple, les applications peuvent utiliser tout modèle de langage conforme à son protocole de modèles de langage, y compris les modèles d\'Apple et des modèles cloud.',
+          '**Apple Intelligence exécute les modèles de fondation on-device d\'Apple (un modèle dense de 3 milliards de paramètres et, sur le silicium Apple le plus performant, un modèle parcimonieux de 20 milliards de paramètres qui active de 1 à 4 milliards de paramètres par requête, selon l\'annonce d\'Apple de juin 2026) sur iPhone 15 Pro et les modèles plus récents (génération iPhone 15 Pro, 8 Go de RAM selon la presse ; Apple ne communique pas la RAM).** Apple n\'indique pas quels iPhone exécutent le plus grand modèle. Par défaut, ce n\'est pas une application de chat — selon Apple, les modèles qui le sous-tendent sont adaptés à la rédaction et à la reformulation de textes, au résumé des notifications et aux actions dans les apps. Depuis iOS 26, le framework Foundation Models d\'Apple permet aux développeurs tiers d\'appeler directement ce même modèle on-device, et des applications comme Locally AI l\'utilisent pour offrir une véritable interface de chat. iOS 27 étend le framework : selon le guide développeur d\'Apple, les applications peuvent utiliser tout modèle de langage conforme à son protocole de modèles de langage, y compris les modèles d\'Apple et des modèles cloud.',
         items: [
           '**Où il se trouve :** intégré à iOS 18+ (framework Foundation Models ajouté avec iOS 26). À activer dans Réglages → Apple Intelligence et Siri.',
           '**Matériel requis :** iPhone 15 Pro / 15 Pro Max, série iPhone 16, iPhone 16e, série iPhone 17, et pour 2026 les iPhone 18 Pro, 18 Pro Max et iPhone Duo (A20 Pro). Les iPhone antérieurs (14 et inférieurs) ne prennent pas en charge Apple Intelligence. Consultez la liste de compatibilité actuelle d\'Apple pour iOS 27 avant d\'acheter.',
-          '**Siri AI (iOS 27) :** Apple décrit Siri AI comme disponible en bêta dans iOS 27, déployé d\'abord en anglais, non disponible initialement dans l\'UE sur iOS, et soumis à des limites d\'usage quotidiennes pour certaines fonctions côté serveur. Il est distinct des applications de chat on-device de ce guide.',
+          '**Siri AI (iOS 27) :** Apple décrit Siri AI comme disponible en bêta dans iOS 27 dans un nombre limité de langues au départ (la note d\'Apple cite le chinois traditionnel, l\'anglais, le français, le japonais, le coréen, le norvégien, le portugais, l\'espagnol, le turc et le vietnamien), non disponible initialement dans l\'UE sur iOS, et soumis à des limites d\'usage quotidiennes pour certaines fonctions côté serveur. Il est distinct des applications de chat on-device de ce guide.',
           '**Fonctions système :** Outils d\'écriture (rédiger, améliorer, résumer), Résumés de notifications, Genmoji.',
           '**Framework Foundation Models (iOS 26+) :** une API Swift native qui donne aux développeurs un accès direct au même modèle on-device en quelques lignes de code — c\'est ainsi que Locally AI l\'expose comme option de chat, et que l\'action Shortcuts « Utiliser le modèle » peut lui acheminer une invite, ou la diriger vers Private Cloud Compute ou ChatGPT.',
           '**Private Cloud Compute :** pour les tâches qui dépassent le modèle on-device, Apple Intelligence peut envoyer la requête à Private Cloud Compute (PCC) — des serveurs exploités par Apple qui exécutent des modèles plus grands dont Apple indique qu\'ils ne conservent aucune donnée utilisateur. Consultez la documentation d\'Apple sur Apple Intelligence et la confidentialité pour connaître les réglages disponibles sur votre appareil.',
@@ -3293,13 +3262,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bibliothèque de modèles :** les modèles se téléchargent dans l\'application (selon la page des modèles du développeur, le premier téléchargement est d\'environ 0,8 Go, ou d\'environ 2,6 Go sur les iPhone avec 6 Go de RAM ou plus) et des fichiers GGUF personnalisés peuvent être importés depuis Hugging Face. Elle utilise deux moteurs d\'inférence : llama.cpp et LiteRT de Google.',
           '**Fonctions :** questions sur vos documents, une mémoire d\'agent que vous pouvez ouvrir, modifier et supprimer, un mode vocal mains libres (saisie vocale et lecture à voix haute sur l\'appareil), la compréhension d\'images avec des modèles de vision et un Kid Mode verrouillé par un code PIN parental.',
           '**Prérequis et prix :** iOS 16.4+. Gratuite, sans publicité, abonnement ni achat intégré.',
-          '**Confidentialité et licence :** les conversations, documents et souvenirs restent sur l\'appareil après le téléchargement du modèle. L\'application envoie des événements d\'usage et des rapports de plantage (sans contenu des conversations, selon le développeur). Aucun code source public trouvé.',
+          '**Confidentialité et licence :** les conversations, documents et souvenirs restent sur l\'appareil après le téléchargement du modèle, sauf si vous activez des fonctions facultatives : la recherche web (les mots recherchés vont à You.com ou à Wikipédia), un modèle sur votre propre ordinateur ou la sauvegarde iCloud. L\'application envoie des événements d\'usage et des rapports de plantage (sans contenu des conversations, selon le développeur). Aucun code source public trouvé.',
           '**Installation :** App Store. Première version publiée le 30 mars 2026 : c\'est donc une application jeune. L\'App Store affiche la version 1.0.96.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent des fiches des stores, de la politique de confidentialité et du développeur, qui a relu notre texte ; PromptQuorum n\'a pas testé MemoryAI sur un téléphone. Notes complètes : [test de MemoryAI](/fr/power-local-llm/memoryai-review).',
+            text: 'Les informations ci-dessus proviennent des fiches des stores, de la politique de confidentialité et du développeur, qui a relu notre texte ; PromptQuorum n\'a pas testé MemoryAI sur un téléphone. Notes complètes : [avis sur MemoryAI](/fr/power-local-llm/memoryai-review).',
           },
         ],
       },
@@ -3318,7 +3287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent du site de l’éditeur, de la fiche App Store, de la politique de confidentialité et du dépôt public ; PromptQuorum n’a pas testé fullmoon sur un téléphone. Détails : [test de fullmoon](/fr/power-local-llm/fullmoon-review).',
+            text: 'Les informations ci-dessus proviennent du site de l’éditeur, de la fiche App Store, de la politique de confidentialité et du dépôt public ; PromptQuorum n’a pas testé fullmoon sur un téléphone. Détails : [avis sur fullmoon](/fr/power-local-llm/fullmoon-review).',
           },
         ],
       },
@@ -3337,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ces informations proviennent de la fiche de l’App Store, du site de Polyaura et de sa politique de confidentialité ; le développeur n’a pas été contacté et PromptQuorum n’a pas testé Cloak sur un téléphone. Notes complètes : [test de Polyaura Cloak](/fr/power-local-llm/cloak-local-ai-review).',
+            text: 'Ces informations proviennent de la fiche de l’App Store, du site de Polyaura et de sa politique de confidentialité ; le développeur n’a pas été contacté et PromptQuorum n’a pas testé Cloak sur un téléphone. Notes complètes : [avis sur Polyaura Cloak](/fr/power-local-llm/cloak-local-ai-review).',
           },
         ],
       },
@@ -3356,7 +3325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche App Store, du site de l’éditeur, de sa politique de confidentialité et de ses conditions ; le développeur n’a pas été contacté et PromptQuorum n’a pas testé Pocketbot sur un téléphone. Notes complètes : [test de Pocketbot](/fr/power-local-llm/pocketbot-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche App Store, du site de l’éditeur, de sa politique de confidentialité et de ses conditions ; le développeur n’a pas été contacté et PromptQuorum n’a pas testé Pocketbot sur un téléphone. Notes complètes : [avis sur Pocketbot](/fr/power-local-llm/pocketbot-review).',
           },
         ],
       },
@@ -3367,7 +3336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky est un assistant à 0,99 $ pour iPhone, iPad et Mac qui embarque un petit modèle d’IA locale dans son téléchargement de 4 Go.** Il a été ajouté après la comparaison principale ; il ne figure donc pas dans les chiffres de vitesse et PromptQuorum ne l’a pas testé.',
         items: [
           '**Intégré :** selon l’éditeur, Qwen3 0.6B, une voix et une encyclopédie hors ligne, de sorte qu’il répond en mode avion dès l’installation. Des modèles plus grands (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) sont des téléchargements optionnels, et un fichier .gguf que vous possédez déjà peut être ajouté.',
-          '**Fonctions :** questions vocales et réponses parlées, traduction hors ligne, identification de plantes et d’animaux avec l’appareil photo, messages aux personnes proches par Bluetooth, agenda, rappels et notes, et une app Apple Watch depuis la version 1.2.',
+          '**Fonctions :** questions vocales et réponses parlées, traduction hors ligne, identification de plantes et d’animaux avec l’appareil photo, messages aux personnes proches par Bluetooth, agenda, rappels et notes, et une app Apple Watch depuis la version 1.3.',
           '**Configuration et prix :** iOS 17 ou plus récent. 0,99 $ une fois aux États-Unis, avec partage familial et sans abonnement ; environ 4 Go, installez donc en Wi-Fi.',
           '**Vie privée et licence :** selon la politique, les questions, la voix et les fichiers restent sur l’appareil, avec des fonctions internet optionnelles (météo, actualité, messagerie, chat de zone) qui peuvent être désactivées. Aucun code source public trouvé.',
           '**Installation :** App Store. Première publication le 15 novembre 2026 ; l’App Store indique la version 1.3, mise à jour le 13 décembre 2026, avec 2 évaluations aux États-Unis lors de la vérification.',
@@ -3375,7 +3344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche App Store, du site de l’éditeur et de sa politique de confidentialité ; l’éditeur a contacté PromptQuorum et indique que l’application est son propre produit, et PromptQuorum n’a pas testé Chocky sur un téléphone. Le test de sept modèles est constitué des chiffres de l’éditeur, pas des nôtres. Notes complètes : [Test de Chocky](/fr/power-local-llm/chocky-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche App Store, du site de l’éditeur et de sa politique de confidentialité ; l’éditeur a contacté PromptQuorum et indique que l’application est son propre produit, et PromptQuorum n’a pas testé Chocky sur un téléphone. Les résultats du test de sept modèles sont les chiffres de l’éditeur, pas les nôtres. Notes complètes : [Avis sur Chocky](/fr/power-local-llm/chocky-review).',
           },
         ],
       },
@@ -3393,7 +3362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ces informations viennent de la fiche App Store, du site et de la politique de confidentialité ; le développeur a contacté PromptQuorum en précisant que l’appli est la sienne, et PromptQuorum ne l’a pas testée sur un téléphone. Détails : [Test de Vanta](/fr/power-local-llm/vanta-client-review).',
+            text: 'Ces informations viennent de la fiche App Store, du site et de la politique de confidentialité ; le développeur a contacté PromptQuorum en précisant que l’appli est la sienne, et PromptQuorum ne l’a pas testée sur un téléphone. Détails : [Avis sur Vanta](/fr/power-local-llm/vanta-client-review).',
           },
         ],
       },
@@ -3412,7 +3381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ces informations viennent de la fiche de l’App Store, du site et des politiques du développeur ; PromptQuorum n’a pas testé Reins sur un téléphone. Notes complètes : [test de Reins](/fr/power-local-llm/reins-review).',
+            text: 'Ces informations viennent de la fiche de l’App Store, du site et des politiques du développeur ; PromptQuorum n’a pas testé Reins sur un téléphone. Notes complètes : [avis sur Reins](/fr/power-local-llm/reins-review).',
           },
         ],
       },
@@ -3431,7 +3400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store, du site web, de la politique de confidentialité et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Conduit sur un téléphone. Notes complètes : [test de Conduit](/fr/power-local-llm/conduit-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store, du site web, de la politique de confidentialité et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Conduit sur un téléphone. Notes complètes : [avis sur Conduit](/fr/power-local-llm/conduit-review).',
           },
         ],
       },
@@ -3450,7 +3419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent du site web, de l’avis de confidentialité, de la licence et du dépôt GitHub du développeur, ainsi que de la fiche de l’App Store ; PromptQuorum n’a pas testé Skales sur un téléphone. Notes complètes : [test de Skales](/fr/power-local-llm/skales-review).',
+            text: 'Les informations ci-dessus proviennent du site web, de l’avis de confidentialité, de la licence et du dépôt GitHub du développeur, ainsi que de la fiche de l’App Store ; PromptQuorum n’a pas testé Skales sur un téléphone. Notes complètes : [avis sur Skales](/fr/power-local-llm/skales-review).',
           },
         ],
       },
@@ -3473,7 +3442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'tip',
-            text: 'Ces informations viennent de la fiche de l’App Store, du site, de la politique de confidentialité et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Phantasm sur un téléphone. Notes complètes : [test de Phantasm](/fr/power-local-llm/phantasm-review).',
+            text: 'Ces informations viennent de la fiche de l’App Store, du site, de la politique de confidentialité et du dépôt GitHub du développeur ; PromptQuorum n’a pas testé Phantasm sur un téléphone. Notes complètes : [avis sur Phantasm](/fr/power-local-llm/phantasm-review).',
           },
         ],
       },
@@ -3548,7 +3517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store, du README et de la politique de confidentialité ; PromptQuorum n’a pas testé Kelivo sur un téléphone. Notes complètes : [test de Kelivo](/fr/power-local-llm/kelivo-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store, du README et de la politique de confidentialité ; PromptQuorum n’a pas testé Kelivo sur un téléphone. Notes complètes : [avis sur Kelivo](/fr/power-local-llm/kelivo-review).',
           },
         ],
       },
@@ -3567,7 +3536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ces informations viennent de la fiche de la boutique et de la documentation de l’éditeur, consultées le 26 décembre 2026 ; PromptQuorum n’a pas testé Synaplan sur un téléphone. Détails : [test de Synaplan](/fr/power-local-llm/synaplan-review).',
+            text: 'Ces informations viennent de la fiche de la boutique et de la documentation de l’éditeur, consultées le 26 décembre 2026 ; PromptQuorum n’a pas testé Synaplan sur un téléphone. Détails : [avis sur Synaplan](/fr/power-local-llm/synaplan-review).',
           },
         ],
       },
@@ -3586,7 +3555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store et de la politique de confidentialité ; PromptQuorum n’a pas testé Lekh AI sur un téléphone. Notes complètes : [test de Lekh AI](/fr/power-local-llm/lekh-ai-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store et de la politique de confidentialité ; PromptQuorum n’a pas testé Lekh AI sur un téléphone. Notes complètes : [avis sur Lekh AI](/fr/power-local-llm/lekh-ai-review).',
           },
         ],
       },
@@ -3609,7 +3578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'tip',
-            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store et du site de l’éditeur ; PromptQuorum n’a pas testé Colloqio sur un téléphone. Colloqio n’est ni un avis médical ni un soin. Notes complètes : [test de Colloqio](/fr/power-local-llm/colloqio-review).',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store et du site de l’éditeur ; PromptQuorum n’a pas testé Colloqio sur un téléphone. Colloqio n’est ni un avis médical ni un soin. Notes complètes : [avis sur Colloqio](/fr/power-local-llm/colloqio-review).',
           },
         ],
       },
@@ -3629,7 +3598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Ces informations viennent des fiches des boutiques, du dépôt, de la politique de confidentialité et du billet de l’éditeur, consultés le 26 décembre 2026 ; PromptQuorum n’a pas testé NobodyWho Chat sur un téléphone. Détails : [test de NobodyWho Chat](/fr/power-local-llm/nobodywho-chat-review).',
+            text: 'Ces informations viennent des fiches des boutiques, du dépôt, de la politique de confidentialité et du billet de l’éditeur, consultés le 26 décembre 2026 ; PromptQuorum n’a pas testé NobodyWho Chat sur un téléphone. Détails : [avis sur NobodyWho Chat](/fr/power-local-llm/nobodywho-chat-review).',
           },
         ],
       },
@@ -3657,9 +3626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
         content:
-          '**La RAM de l\'iPhone fixe la taille maximale du modèle — pas la génération de puce.** Un iPhone 6 Go (14 Pro, 15) peut exécuter des modèles 1.7B ; un iPhone 8 Go+ (15 Pro, série 16, 16e, série 17) peut exécuter des modèles 3B–4B. Petits modèles récents à essayer en plus de Phi-4 Mini : Gemma 4 E2B et E4B (Google, avril 2026 ; environ 2.58 Go et 3.65 Go en fichiers LiteRT-LM) et la série Qwen3.5 (Alibaba, mars 2026 ; 0.8B, 2B, 4B et 9B, Apache 2.0 selon la synthèse Artificial Analysis). PromptQuorum n\'a pas de chiffres de vitesse pour eux ; Locally AI et Google AI Edge Gallery les proposent directement. Pour le panorama plus large des modèles sur tout le matériel (pas seulement mobile), voir [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms).',
-        image: '/images/iphone-llm-apps-models-tier-fr.svg',
-        imageCaption: 'Modèles LLM locaux recommandés par palier de RAM d\'iPhone, de 4 Go jusqu\'à l\'iPhone 17 Pro à 12 Go',
+          '**La RAM de l\'iPhone fixe la taille maximale du modèle — pas la génération de puce.** Un iPhone 6 Go (14 Pro, 15) peut exécuter des modèles 1.7B ; un iPhone 8 Go+ (15 Pro, série 16, 16e, série 17) peut exécuter des modèles 3B–4B. Petits modèles récents à essayer en plus de Phi-4 Mini : Gemma 4 E2B et E4B (Google, 31 mars 2026 ; environ 2.58 Go et 3.65 Go en fichiers LiteRT-LM) et la série Qwen3.5 (Alibaba, mars 2026 ; 0.8B, 2B, 4B et 9B, Apache 2.0 selon la synthèse Artificial Analysis). PromptQuorum n\'a pas de chiffres de vitesse pour eux ; Locally AI et Google AI Edge Gallery les proposent directement. Pour le panorama plus large des modèles sur tout le matériel (pas seulement mobile), voir [Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms).',
         columns: ['Niveau iPhone (Année, RAM)', 'Modèle recommandé', 'Taille de téléchargement'],
         rows: [
           { 'Niveau iPhone (Année, RAM)': 'iPhone 18 Pro / Pro Max (2026, ~12 Go selon la presse)', 'Modèle recommandé': 'Comme le 17 Pro ; RAM non publiée par Apple', 'Taille de téléchargement': '~2.0–3.7 Go' },
@@ -3673,7 +3640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Pour les anciens iPhone 6 Go, Qwen3 1.7B ou SmolLM 2 1.7B (HuggingFace) sont des choix raisonnables en 2026 ; Qwen3.5 2B est une option plus récente de même taille. Ces petits modèles produisent des réponses courtes cohérentes (1–3 paragraphes) mais peinent sur le raisonnement multi-étapes. N\'installez pas Phi-4 Mini sur un iPhone 6 Go — il tient nominalement, mais iOS arrête une application qui dépasse sa limite de mémoire, variable selon l\'appareil. Les pages produit d\'Apple n\'indiquent pas la RAM des iPhone : les chiffres de RAM ici sont des caractéristiques largement rapportées, et les ~12 Go de l\'iPhone 18 Pro viennent de la presse.',
+            text: 'Pour les anciens iPhone 6 Go, Qwen3 1.7B ou SmolLM 2 1.7B (HuggingFace) sont des choix raisonnables en 2026 ; Qwen3.5 2B est une option plus récente de même taille. Ces petits modèles produisent des réponses courtes cohérentes (1–3 paragraphes) mais peinent sur le raisonnement multi-étapes. N\'installez pas Phi-4 Mini sur un iPhone 6 Go — il tient nominalement, mais iOS arrête une application qui dépasse sa limite de mémoire, variable selon l\'appareil. Les pages produit d\'Apple n\'indiquent pas la RAM des iPhone : les chiffres de RAM ici proviennent de fiches techniques tierces (GSMArena), et les ~12 Go de l\'iPhone 18 Pro d\'un article de MacRumors du 9 septembre 2026 qui s\'appuie sur Xcode 27.',
           },
         ],
       },
@@ -3682,8 +3649,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Autonomie et surchauffe',
         content:
           '**L\'inférence LLM on-device sur iPhone sollicite fortement le CPU/GPU et produit de la chaleur.** Une génération soutenue peut faire ralentir la puce et vider rapidement la batterie ; PromptQuorum n\'a pas mesuré la consommation.',
-        image: '/images/iphone-llm-apps-battery-thermal-fr.svg',
-        imageCaption: 'Guide batterie et chaleur des LLM locaux sur iPhone : consommation, bridage thermique et refroidissement',
         items: [
           '**Une génération soutenue peut déclencher une limitation thermique.** Quand la puce chauffe, iOS réduit les fréquences d\'horloge et les tokens/sec baissent. Le moment où cela commence et la perte de vitesse dépendent du téléphone, de l\'étui, de la charge et de la température ambiante ; PromptQuorum ne l\'a pas mesuré. Laisser le téléphone refroidir restaure la vitesse.',
           '**Atténuation :** gardez l\'iPhone écran vers le haut sur une surface dure (pas dans la main ni la poche) pendant les longues sessions pour dissiper la chaleur. Un étui dissipateur passif aide mais est rarement nécessaire pour de courtes interactions.',
@@ -3702,8 +3667,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Raccourcis iOS, Siri et chargement latéral',
         content:
           '**L\'intégration iOS varie beaucoup selon les applications.** Private LLM et Locally AI prennent tous deux en charge Shortcuts ; les notes de version App Store de PocketPal AI mentionnent Shortcuts (version 1.11.7), et Google AI Edge Gallery et MLC Chat sont des applications de chat autonomes sans Shortcuts ni Siri mentionnés dans leur README ou leur fiche App Store.',
-        image: '/images/iphone-llm-apps-ios-integration-fr.svg',
-        imageCaption: 'Intégration iOS des apps LLM locales sur iPhone : prise en charge de Shortcuts, Siri, open source et installation App Store',
         items: [
           '**Private LLM** s\'intègre à Shortcuts et à Siri, selon le développeur, et peut transmettre ses réponses aux applications compatibles x-callback-url. L\'application de chat la plus native pour iOS ici.',
           '**Locally AI** expose gratuitement une action Shortcuts et peut acheminer un raccourci vers le propre modèle on-device d\'Apple via son intégration du framework Foundation Models — une automatisation Shortcuts sans payer, et son site web indique aussi une intégration Siri (Hey, Locally AI).',
@@ -3717,7 +3680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Raccourci Private LLM : résumer le texte sélectionné',
-            text: '1. Entrée : la Share Sheet transmet le texte sélectionné au raccourci comme entrée du raccourci.\n2. Action : génération de texte Private LLM (parmi les actions Shortcuts de l\'app Private LLM) → Invite : « Résume le texte suivant en trois points clés : [Entrée du raccourci] » → choisissez un modèle installé dans l\'app.\n3. Action : « Afficher le résultat » ou « Copier dans le presse-papiers ».\nActivez « Afficher dans la Share Sheet » pour l\'exécuter sur un texte sélectionné dans toute application dotée d\'un bouton Partager, sans WiFi une fois le modèle téléchargé. Les noms d\'action suivent la description du développeur et peuvent différer selon la version de l\'app.',
+            text: '1. Entrée : la Share Sheet transmet le texte sélectionné au raccourci comme entrée du raccourci.\n2. Action : génération de texte Private LLM (parmi les actions Shortcuts de l\'app Private LLM) → Invite : « Résume le texte suivant en trois points clés : [Entrée du raccourci] » → choisissez un modèle installé dans l\'app.\n3. Action : « Afficher le résultat » ou « Copier dans le presse-papiers ».\nActivez « Afficher dans la Share Sheet » pour l\'exécuter sur un texte sélectionné dans toute application dotée d\'un bouton Partager, sans WiFi une fois le modèle téléchargé. Selon la FAQ du développeur, iOS ne permet pas à un raccourci d\'exécuter le modèle entièrement en arrière-plan : l\'accès GPU en arrière-plan d\'Apple ne s\'active qu\'après une interaction directe (toucher, balayer) dans l\'application ; sans lui, le modèle est limité au CPU, plus de dix fois plus lent selon le développeur. Les noms d\'action suivent la description du développeur et peuvent différer selon la version de l\'app.',
           },
           {
             label: 'Raccourci Apple Intelligence : réécrire sur un ton professionnel',
@@ -3727,7 +3690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Pour une utilisation mains libres en conduisant ou en cuisinant, Private LLM et Locally AI sont, parmi les cinq applications tierces de la comparaison principale, les deux seules dont les développeurs indiquent une intégration Siri, ce qui permet de les utiliser sans toucher le téléphone. Apple Intelligence prend en charge la voix via Siri, mais uniquement pour les tâches système (écriture, synthèse, actions d\'application) — il n\'expose pas de Q&R général comme les applications de chat.',
+            text: 'Pour une utilisation mains libres (par exemple en cuisinant), Private LLM et Locally AI sont, parmi les cinq applications tierces de la comparaison principale, les deux seules dont les développeurs indiquent une intégration Siri, ce qui permet de les utiliser sans toucher le téléphone. Apple Intelligence prend en charge la voix via Siri, mais uniquement pour les tâches système (écriture, synthèse, actions d\'application) — il n\'expose pas de Q&R général comme les applications de chat.',
           },
         ],
       },
@@ -3760,9 +3723,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — [fiche App Store](https://apps.apple.com/us/app/locally-ai/id6741426692) (v1.67.0, gratuit, Element Labs Inc, iOS 18.1+ ; équipe LM Studio) et [lmstudio.ai/locally](https://lmstudio.ai/locally) (LM Link). Consulté le 26 décembre 2026.',
           'Google AI Edge Gallery — [fiche App Store](https://apps.apple.com/app/id6749645337) (v1.0.19, gratuit, iOS 17.0+, Gemma 4, Agent Skills, Thinking Mode), [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) et la [page LiteRT-LM Gemma 4](https://developers.google.com/edge/litert-lm/models/gemma-4) de Google (tailles de fichiers et mémoire E2B/E4B, chiffres du fournisseur). Consulté le 26 décembre 2026.',
           'MLC Chat / projet MLC LLM — [fiche App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6, 27 sept. 2024, historique des versions), [llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) et [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (dépôt du moteur). Consulté le 26 décembre 2026.',
-          'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README : « temporairement indisponible » sur TestFlight et App Store ; version 1.4.3 du 27 janv. 2025 ; dernier push le 30 janv. 2026 ; commentaire du développeur du 19 nov. 2025 dans l\'[issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) et le [test PromptQuorum de LLM Farm](/fr/power-local-llm/llm-farm-review). Consulté le 26 décembre 2026.',
-          'Apple Intelligence et modèles de fondation on-device — [Apple Machine Learning Research](https://machinelearning.apple.com), le [guide développeur Nouveautés d\'iOS 27](https://developer.apple.com/wwdc26/guides/ios/) (framework Foundation Models), la [page iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro, Neural Engine 16 cœurs double, bêta Siri AI, pas de chiffre de RAM) et la [page iPhone Duo](https://www.apple.com/iphone-duo/). Consulté le 26 décembre 2026.',
+          'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README : « temporairement indisponible » sur TestFlight et App Store ; version 1.4.3 du 27 janv. 2025 ; dernier push le 30 janv. 2026 ; commentaire du développeur du 19 nov. 2025 dans l\'[issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) et l\'[avis PromptQuorum sur LLM Farm](/fr/power-local-llm/llm-farm-review). Consulté le 26 décembre 2026.',
+          'Apple Intelligence et modèles de fondation on-device — [Apple Machine Learning Research sur la troisième génération des Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), le [guide développeur Nouveautés d\'iOS 27](https://developer.apple.com/wwdc26/guides/ios/) (framework Foundation Models), la [page iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro, Neural Engine 16 cœurs double, bêta Siri AI et sa note sur les langues, pas de chiffre de RAM) et la [page iPhone Duo](https://www.apple.com/iphone-duo/). Consulté le 26 décembre 2026.',
           'Série Qwen3.5 (0.8B–9B, mars 2026) — [synthèse Artificial Analysis](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'Date de sortie de Gemma 4 — [journal des versions Gemma](https://ai.google.dev/gemma/docs/releases) de Google DeepMind (Gemma 4 : 31 mars 2026). RAM de l\'iPhone 18 Pro — [MacRumors, 9 septembre 2026](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (RAM trouvée dans Xcode 27). Consulté le 26 décembre 2026. Les autres chiffres de RAM des iPhone sont des données tierces, non publiées par Apple : pages de caractéristiques de [GSMArena](https://www.gsmarena.com).',
           'Shortcuts et LM Link — le [guide de l’action « Utiliser le modèle »](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv) d’Apple (options de modèle : sur l’appareil, Private Cloud Compute et ChatGPT) et le [guide LM Link dans Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) de LM Studio (liaison chiffrée de bout en bout ; un compte LM Studio et une connexion internet sont nécessaires pour la configurer). Consulté le 26 décembre 2026.',
         ],
       },
@@ -3788,7 +3752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je utiliser Siri avec un modèle local ?',
-            a: 'Oui, avec Private LLM ($4.99 en achat unique). Le développeur indique qu\'il s\'intègre directement à Siri et à Shortcuts, de sorte qu\'une invite peut être acheminée vers le modèle on-device sans connexion internet. Locally AI indique aussi une intégration Siri sur son site web (Hey, Locally AI) et prend en charge l\'automatisation Shortcuts ; PocketPal AI, Google AI Edge Gallery et MLC Chat ne mentionnent pas d\'intégration vocale Siri. Apple Intelligence s\'intègre à Siri mais uniquement pour les tâches système (écriture, synthèse, actions d\'application), pas pour le Q&R général ; Siri AI est une fonction bêta distincte d\'iOS 27, d\'abord en anglais et non disponible initialement dans l\'UE.',
+            a: 'Oui, avec Private LLM ($4.99 en achat unique). Le développeur indique qu\'il s\'intègre directement à Siri et à Shortcuts, de sorte qu\'une invite peut être acheminée vers le modèle on-device sans connexion internet. Locally AI indique aussi une intégration Siri sur son site web (Hey, Locally AI) et prend en charge l\'automatisation Shortcuts ; PocketPal AI, Google AI Edge Gallery et MLC Chat ne mentionnent pas d\'intégration vocale Siri. Apple Intelligence s\'intègre à Siri mais uniquement pour les tâches système (écriture, synthèse, actions d\'application), pas pour le Q&R général ; Siri AI est une fonction bêta distincte d\'iOS 27, disponible au départ dans un nombre limité de langues et non disponible initialement dans l\'UE.',
           },
           {
             q: 'Ces applications fonctionnent-elles sur iPhone SE ou les anciens iPhone ?',
@@ -3808,7 +3772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je utiliser l\'IA locale dans iOS Shortcuts ?',
-            a: 'Oui, via Private LLM (ses actions Shortcuts), Locally AI (une action Shortcuts gratuite) ou Apple Intelligence (l\'action « Utiliser le modèle », depuis iOS 26). Les notes de version App Store de PocketPal AI mentionnent Shortcuts (version 1.11.7) ; Google AI Edge Gallery et MLC Chat ne mentionnent pas d\'actions Shortcuts. Parmi les cinq applications tierces de la comparaison principale, Locally AI est la seule option gratuite qui indique à la fois le support Shortcuts et l\'accès au propre modèle on-device d\'Apple.',
+            a: 'Oui, via Private LLM (ses actions Shortcuts), Locally AI (une action Shortcuts gratuite) ou Apple Intelligence (l\'action « Utiliser le modèle », depuis iOS 26). Les notes de version App Store de PocketPal AI mentionnent Shortcuts (version 1.11.7) ; Google AI Edge Gallery et MLC Chat ne mentionnent pas d\'actions Shortcuts. Parmi les cinq applications tierces de la comparaison principale, Locally AI est la seule option gratuite qui indique à la fois le support Shortcuts et l\'accès au propre modèle on-device d\'Apple (les applications ajoutées, comme Reins, Vanta et OpenClient, proposent aussi le modèle d\'Apple).',
           },
           {
             q: 'Comment l\'IA locale se compare-t-elle à l\'application ChatGPT sur iPhone ?',
@@ -3824,7 +3788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'L\'iPhone Duo ou l\'iPhone 18 Pro peuvent-ils faire tourner un LLM local hors ligne ?',
-            a: 'En principe oui : les deux utilisent la puce A20 Pro d\'Apple, et les applications de ce guide fonctionnent sur tout iPhone respectant leur version minimale d\'iOS. C\'est la RAM qui détermine la taille du modèle, et les pages iPhone 18 Pro et iPhone Duo d\'Apple n\'indiquent pas de RAM ; la presse évoque 12 Go pour l\'iPhone 18 Pro, ce qui n\'est pas confirmé. PromptQuorum n\'a pas de vitesses mesurées pour ces deux téléphones. Installez PocketPal AI et lancez son benchmark intégré pour voir ce que fait réellement votre téléphone.',
+            a: 'En principe oui : les deux utilisent la puce A20 Pro d\'Apple, et les applications de ce guide fonctionnent sur tout iPhone respectant leur version minimale d\'iOS. C\'est la RAM qui détermine la taille du modèle, et les pages iPhone 18 Pro et iPhone Duo d\'Apple n\'indiquent pas de RAM ; MacRumors a rapporté le 9 septembre 2026, en citant Xcode 27, que l\'iPhone 18 Pro a 12 Go, ce qu\'Apple n\'a pas confirmé. PromptQuorum n\'a pas de vitesses mesurées pour ces deux téléphones. Installez PocketPal AI et lancez son benchmark intégré pour voir ce que fait réellement votre téléphone.',
           },
           {
             q: 'Ces applications fonctionnent-elles sur iPad ?',
@@ -3832,11 +3796,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Pourquoi LLM Farm a-t-il disparu de l\'App Store ?',
-            a: 'Le README du projet indique : « The app is temporarily unavailable in TestFlight and Appstore. » Dans une issue GitHub du 19 novembre 2025, le développeur a évoqué des problèmes avec son compte développeur et annoncé qu\'il remettrait l\'application en ligne dès qu\'il en aurait créé un nouveau ; PromptQuorum n\'a pas trouvé d\'autre raison publique à ce retrait ; toute autre explication lue ailleurs n\'est donc pas confirmée (voir le [test de LLM Farm](/fr/power-local-llm/llm-farm-review)). Le code source reste public, mais la dernière version était la 1.4.3 du 27 janvier 2025. Pour une alternative gratuite installable depuis l\'App Store, utilisez PocketPal AI ou Locally AI.',
+            a: 'Le README du projet indique : « The app is temporarily unavailable in TestFlight and Appstore. » Dans une issue GitHub du 19 novembre 2025, le développeur a évoqué des problèmes avec son compte développeur et annoncé qu\'il remettrait l\'application en ligne dès qu\'il en aurait créé un nouveau ; PromptQuorum n\'a pas trouvé d\'autre raison publique à ce retrait ; toute autre explication lue ailleurs n\'est donc pas confirmée (voir [l\'avis sur LLM Farm](/fr/power-local-llm/llm-farm-review)). Le code source reste public, mais la dernière version était la 1.4.3 du 27 janvier 2025. Pour une alternative gratuite installable depuis l\'App Store, utilisez PocketPal AI ou Locally AI.',
           },
           {
             q: 'Existe-t-il une application Ollama pour iPhone ?',
-            a: 'La page de téléchargement d\'Ollama liste macOS, Windows et Linux, et aucune application iPhone. Pour utiliser des modèles Ollama ou LM Studio depuis un iPhone, exécutez le serveur sur un Mac ou un PC et connectez-vous depuis une application cliente ; Locally AI propose LM Link, que LM Studio décrit comme une connexion chiffrée vers LM Studio sur un Mac. Pour des modèles qui tournent entièrement sur le téléphone, utilisez les applications de ce guide.',
+            a: 'La page de téléchargement d\'Ollama liste macOS, Windows et Linux, et aucune application iPhone. Pour utiliser des modèles Ollama ou LM Studio depuis un iPhone, exécutez le serveur sur un Mac ou un PC et connectez-vous depuis une application cliente ; Locally AI propose LM Link, que LM Studio décrit comme une connexion chiffrée vers LM Studio sur votre ordinateur. Pour des modèles qui tournent entièrement sur le téléphone, utilisez les applications de ce guide.',
           },
           {
             q: 'Dois-je télécharger Gemma 4 ou Phi-4 Mini ?',
@@ -3854,18 +3818,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Meilleurs assistants personnels IA locaux pour iPhone](/fr/power-local-llm/best-local-ai-personal-assistants-for-iphone) — applications pour les tâches et les messages sur un téléphone.',
           '[Meilleures applications d’IA locale pour notes de réunion sur iPhone](/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) — enregistrer et résumer des réunions avec une IA locale.',
           '[Meilleures applications d’IA locale pour iPad](/fr/power-local-llm/best-local-ai-apps-for-ipad) — la même liste pour iPad : chat, voix, notes, images et lecture à voix haute.',
-          '[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — le test complet de PromptQuorum sur l\'option gratuite open source par défaut.',
-          '[Test de Private LLM](/fr/power-local-llm/private-llm-review) — l\'option payante avec Siri et Shortcuts.',
-          '[Test de Locally AI](/fr/power-local-llm/locally-ai-review) — l\'application MLX gratuite de l\'équipe LM Studio.',
-          '[Test de Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) — l\'application Gemma 4 gratuite de Google.',
-          '[Test de MLC Chat](/fr/power-local-llm/mlc-chat-review) et [Test de LLM Farm](/fr/power-local-llm/llm-farm-review) — les deux applications signalées comme obsolètes dans ce guide.',
+          '[Avis sur PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — l\'avis complet de PromptQuorum sur l\'option gratuite open source par défaut.',
+          '[Avis sur Private LLM](/fr/power-local-llm/private-llm-review) — l\'option payante avec Siri et Shortcuts.',
+          '[Avis sur Locally AI](/fr/power-local-llm/locally-ai-review) — l\'application MLX gratuite de l\'équipe LM Studio.',
+          '[Avis sur Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) — l\'application Gemma 4 gratuite de Google.',
+          '[Avis sur MLC Chat](/fr/power-local-llm/mlc-chat-review) et [Avis sur LLM Farm](/fr/power-local-llm/llm-farm-review) — les deux applications signalées comme obsolètes dans ce guide.',
           '[Meilleures applications LLM locales pour Android en 2026](/fr/power-local-llm/best-local-llm-apps-android) — article compagnon couvrant les équivalents Android (Maid, Layla, MLC Chat, Termux + Ollama).',
           '[Comment utiliser l\'IA sur une tablette : iPad et Android (2026)](/fr/power-local-llm/run-ai-on-tablet-ipad-android) — guide de plateforme adjacent pour les lecteurs sur tablette.',
           '[Meilleurs modèles LLM mobiles en 2026 : Phi-4 Mini vs Gemma 3 vs SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — article compagnon pour choisir le modèle à exécuter sur ces applications.',
           '[Meilleurs LLM locaux en 2026](/fr/local-llms/best-local-llms) — panorama plus large des modèles couvrant tous les niveaux de matériel, pas seulement mobile.',
           '[Créer un assistant vocal local sur votre téléphone : Whisper + LLM local](/fr/power-local-llm/voice-assistant-local-mobile-offline) — étend ces applications avec une entrée/sortie vocale hors ligne.',
           '[Meilleure application d\'IA locale pour PC d\'entrée de gamme](/fr/power-local-llm/best-local-ai-app-low-end-pc) — alternative bureau pour les utilisateurs souhaitant se connecter à distance à une machine domestique plus puissante.',
-          '[Test d\'Enclave AI 2026](/fr/power-local-llm/enclave-ai-review) — un regard détaillé sur Enclave AI, assistant d\'IA on-device pour iPhone, iPad et Mac avec interaction avec des documents et automatisation Siri/Shortcuts.',
+          '[Avis sur Enclave AI](/fr/power-local-llm/enclave-ai-review) — un regard détaillé sur Enclave AI, assistant d\'IA on-device pour iPhone, iPad et Mac avec interaction avec des documents et automatisation Siri/Shortcuts. La fiche App Store exige iOS 27.0 ou ultérieur.',
           '[Répertoire des logiciels LLM locaux 2026](/fr/directory) — répertoire de tous les outils LLM locaux notables sur toutes les plateformes.',
         ],
       },
@@ -3938,7 +3902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — 免费，LM Studio团队出品，v1.67.0（2026年11月4日）。Apple MLX引擎，支持快捷指令，可访问Apple Foundation Models。',
           'Google AI Edge Gallery — 免费，谷歌出品，v1.0.19（2026年12月17日）。Gemma 4、智能体技能、思考模式、图像和音频输入。',
           'MLC Chat — 免费，MLC LLM项目。Metal加速，但iPhone应用自v1.6（2024年9月27日）起再无更新——请视为可能已无人维护。',
-          'Apple Intelligence — 系统集成，非独立应用。支撑写作辅助和通知摘要等系统功能的设备端约3B模型。',
+          'Apple Intelligence — 系统集成，非独立应用。苹果的设备端模型（30亿参数的稠密模型，以及在最强苹果芯片上的200亿参数稀疏模型；苹果，2026年6月）支撑写作辅助和通知摘要等系统功能。',
           'iPhone 16 Pro / 17 Pro推荐模型：Phi-4 Mini（3.8B Q4_K_M，约2.5 GB）。较新选择：Gemma 4 E2B/E4B、Qwen3.5 4B。',
           '旧款iPhone（14 Pro）：Qwen3 1.7B或SmolLM 2 1.7B——适合6 GB内存。',
         ],
@@ -3993,11 +3957,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI是推荐的免费默认选择。** 开源（MIT）、App Store安装，支持Hugging Face上任意GGUF模型。本地对话无需账号（README）；高级Pals和“PocketPal Plus”为可选的应用内购买。适合大多数iPhone用户的推荐起点。',
           '**Private LLM是付费选项（$4.99买断，无需订阅）。** 一次购买即可覆盖iPhone、iPad和Mac，家庭共享最多可供六人使用。精选模型库；据开发者称，它可接入Siri和快捷指令。',
           '**Locally AI是免费的MLX替代方案，由LM Studio团队开发。** 基于Apple MLX运行Llama、Gemma（含Gemma 4）、Qwen和DeepSeek模型，支持iOS快捷指令，还能将苹果自家的设备端基础模型变为可对话的界面。',
-          '**Google AI Edge Gallery是谷歌面向iPhone的免费Gemma 4应用。** 提供思考模式、智能体技能以及图像/音频输入；模型采用LiteRT-LM格式，而非GGUF。谷歌仍称该应用处于积极开发中。',
+          '**Google AI Edge Gallery是谷歌面向iPhone的免费Gemma 4应用。** 提供思考模式、智能体技能以及图像/音频输入；模型采用LiteRT-LM格式，而非GGUF。谷歌的README称该应用为实验性测试版（Beta）。',
           '**MemoryAI 是一款免费的离线聊天应用,带可编辑的记忆和 PIN 锁定的儿童模式(在主要对比之后加入)。** 它支持文档问答、免提语音和从 Hugging Face 导入 GGUF;App Store 列出的版本为 1.0.96,未找到公开源代码,PromptQuorum 没有它的速度数据。',
           '**MLC Chat采用Metal加速，但iPhone版已停更。** 其App Store版本自2024年9月27日的v1.6起未再更新，模型库停留在Phi-4 Mini和Gemma 3之前。MLC LLM引擎本身在GitHub上仍然活跃。',
           '**LLM Farm目前不在App Store或TestFlight上。** 项目自己的README称其“暂时不可用”。它仍保持开源，可通过Xcode从源码编译，但最后一个发布版本是2025年1月的1.4.3，最后一次代码提交是2026年1月30日。',
-          '**Apple Intelligence在设备端运行，但非独立应用。** 苹果约3B的基础模型为写作工具、通知摘要等系统功能提供支持。自iOS 26起，第三方应用可通过Foundation Models框架调用它，快捷指令也可通过“使用模型”动作向它发送提示。',
+          '**Apple Intelligence在设备端运行，但非独立应用。** 苹果的设备端基础模型（30亿参数的稠密模型，以及在最强苹果芯片上、每次请求激活10亿至40亿参数的200亿参数稀疏模型，据苹果2026年6月的发布）为写作工具、通知摘要等系统功能提供支持。自iOS 26起，第三方应用可通过Foundation Models框架调用它，快捷指令也可通过“使用模型”动作向它发送提示。',
           '**iPhone 16 Pro / 17 Pro推荐模型：Phi-4 Mini（3.8B Q4_K_M，约2.5 GB）。** Gemma 4 E2B/E4B和Qwen3.5 4B是较新的备选，PromptQuorum暂无它们的速度数据。6 GB内存的旧款iPhone（iPhone 14 Pro）：推荐Qwen3 1.7B或SmolLM 2 1.7B。',
         ],
       },
@@ -4012,7 +3976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**各模型大小的最低iPhone要求：** 1.7B：6 GB（iPhone 14 Pro）；3B–4B：任意8 GB以上iPhone（15 Pro、16系列、16e、17系列、18 Pro）。',
           '**推荐的免费应用：** PocketPal AI——App Store、开源、模型灵活性（支持多种模型）。',
           '**付费选项：** Private LLM——$4.99买断（覆盖iPhone + iPad + Mac），支持快捷指令 + Siri。',
-          '**离线使用：** 模型下载后，六款方案的设备端对话均无需WiFi即可使用；需要获取实时数据的功能（例如Google AI Edge Gallery的维基百科和地图技能，或Locally AI可选的LM Link）需要联网。据PocketPal AI、Private LLM、Locally AI和Google AI Edge Gallery的README或商店页面，设备端对话不调用云端（MLC Chat和LLM Farm未核实）；Apple Intelligence可能使用Private Cloud Compute。',
+          '**离线使用：** 模型下载后，六款方案的设备端对话均无需WiFi即可使用；需要获取实时数据的功能（例如Google AI Edge Gallery的维基百科和地图技能，或Locally AI可选的LM Link）需要联网。据PocketPal AI、Private LLM和Locally AI的README或商店页面，设备端对话不调用云端（MLC Chat和LLM Farm未核实）。Google AI Edge Gallery的README称无需联网，但其App Store隐私标签列有设备ID、使用数据和诊断数据（部分与用户关联）；Apple Intelligence可能使用Private Cloud Compute。',
         ],
       },
       whichApp: {
@@ -4067,9 +4031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'iPhone应用对比表',
         content:
-          '**六种方案的差异主要体现在三个对大多数用户重要的维度：费用、模型灵活性和与iOS的集成。** 价格和版本号读取自2026-12-26的美国App Store页面和项目主页。',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-zh.webp',
-        imageCaption: 'iPhone 本地 LLM 应用对比：PocketPal AI、Private LLM 等的费用、速度与集成能力',
+          '**六种方案的差异主要体现在三个对大多数用户重要的维度：费用、模型灵活性和与iOS的集成。** 价格和版本号读取自2026-12-26的美国App Store页面和项目主页。表格中还列出了目前不在App Store的LLM Farm，以及后来加入的三款应用：MemoryAI、fullmoon和Polyaura Cloak。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4085,11 +4047,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', '费用': '免费（MIT）+ 可选应用内购买', '隐私': '设备端对话，无需账号（README）', '适合人群': '大多数用户的免费默认选择' },
           { '应用': '[Private LLM](https://privatellm.app)', '费用': '$4.99买断', '隐私': '设备端；无账号、无追踪（开发者称）', '适合人群': '快捷指令 + Siri集成' },
           { '应用': '[Locally AI](https://lmstudio.ai/locally)', '费用': '免费（LM Studio团队）', '隐私': '设备端；不收集数据（商店页面）', '适合人群': 'MLX + 快捷指令，LM Studio联动' },
-          { '应用': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', '费用': '免费（谷歌）', '隐私': '下载后在设备端运行；隐私标签列有诊断数据（商店页面）', '适合人群': 'Gemma 4、思考模式、智能体技能' },
+          { '应用': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', '费用': '免费（谷歌）', '隐私': '下载后在设备端运行；隐私标签列有设备ID和诊断数据', '适合人群': 'Gemma 4、思考模式、智能体技能' },
           { '应用': '[MLC Chat](https://llm.mlc.ai)', '费用': '免费（开源）', '隐私': '本地推理（项目文档；未核实）', '适合人群': 'MLC LLM工具链用户（iOS版已停更）' },
           { '应用': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', '费用': '免费（从源码编译）', '隐私': '本地推理（项目文档；未核实）', '适合人群': '开发者（不在App Store，已过时）' },
           { '应用': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', '费用': '免费（iOS内置）', '隐私': '本地 + Private Cloud Compute（苹果）', '适合人群': '写作辅助、通知摘要' },
-          { '应用': '[MemoryAI](/zh/power-local-llm/memoryai-review)', '费用': '免费;无广告、无应用内购买', '隐私': '下载后在设备端运行;会发送使用事件和崩溃报告', '适合人群': '文档、可编辑记忆、儿童模式' },
+          { '应用': '[MemoryAI](/zh/power-local-llm/memoryai-review)', '费用': '免费;无广告、无应用内购买', '隐私': '默认在设备端运行;会发送使用事件和崩溃报告', '适合人群': '文档、可编辑记忆、儿童模式' },
           { '应用': '[fullmoon](/zh/power-local-llm/fullmoon-review)', '费用': '免费（MIT）', '隐私': '据开发者在设备端运行；政策自相矛盾', '适合人群': '简单离线聊天；2025 年 1 月后无新版本' },
           { '应用': '[Polyaura Cloak](/zh/power-local-llm/cloak-local-ai-review)', '费用': '一次性付费（美国商店 $19.99）；无订阅', '隐私': '下载模型后在设备端运行；可选问卷和需手动开启的使用计数', '适合人群': '免设置聊天、语音备忘录、Recap' },
         ],
@@ -4148,20 +4110,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI：LM Studio出品的免费MLX应用',
         content:
-          '**Locally AI是由LM Studio团队开发（上架主体为Element Labs Inc）的免费对话应用（其商店页面称不收集数据），基于苹果自家的MLX框架而非llama.cpp构建。** 在对比的六款应用中，它是唯一将苹果设备端基础模型作为对话界面开放的应用。完整评测：[Locally AI评测](/zh/power-local-llm/locally-ai-review)。',
+          '**Locally AI是由LM Studio团队开发（上架主体为Element Labs Inc）的免费对话应用（其商店页面称不收集数据），基于苹果自家的MLX框架而非llama.cpp构建。** 在对比的六款应用中，它是唯一将苹果设备端基础模型作为对话界面开放的应用（下文新增的Reins、Vanta和OpenClient等应用也提供）。完整评测：[Locally AI评测](/zh/power-local-llm/locally-ai-review)。',
         items: [
           '**简介：** 一款使用Apple MLX推理的iOS/iPadOS/macOS应用，由桌面版LM Studio的开发团队出品。',
           '**安装：** App Store → “Locally AI”。免费，未列出应用内购买，无需账号（据商店页面），可离线运行。',
           '**版本与最近更新：** v1.67.0，2026年11月4日发布（App Store版本历史）；此前的版本为1.66.0（10月15日）和1.65.0（2026年9月14日）——距今不足三个月，无过时警告。',
-          '**模型库：** Llama 3.2、Gemma 2/3/4、Qwen 3和3.5、DeepSeek、LFM 2.5、Bonsai以及Apple Foundation Models——目录比MLC Chat更广、更新。',
+          '**模型库：** Llama 3.2、Gemma 2/3/4、Qwen 3和3.5、DeepSeek、LFM（1.67.0版本新增LFM 3）、Bonsai以及Apple Foundation Models——目录比MLC Chat更广、更新。',
           '**iOS快捷指令：** 提供快捷指令动作，以零成本匹配Private LLM的自动化支持。',
-          '**LM Link：** 一项可选功能，通过LM Studio所称的端到端加密链路连接运行在Mac上的LM Studio，让iPhone应用在需要时转交给家用机器上更大的模型。',
+          '**LM Link：** 一项可选功能，通过LM Studio所称的端到端加密链路连接运行在你的电脑上的LM Studio，让iPhone应用在需要时转交给家用机器上更大的模型。',
           '**系统要求：** iOS/iPadOS 18.1或更高版本（Mac版需macOS 26.0或更高版本）。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '在对比的六款应用中，Locally AI是唯一能把苹果自家设备端基础模型放到普通对话窗口后面的应用——如果想测试Apple Intelligence的模型能做什么，又不想在写作工具菜单里翻找，它很有用。若要第三方GGUF式的灵活性，PocketPal AI的模型目录仍更大。',
+            text: '在对比的六款应用中，Locally AI是唯一能把苹果自家设备端基础模型放到普通对话窗口后面的应用（新增的Reins、Vanta和OpenClient等应用也能做到）——如果想测试Apple Intelligence的模型能做什么，又不想在写作工具菜单里翻找，它很有用。若要第三方GGUF式的灵活性，PocketPal AI的模型目录仍更大。',
           },
         ],
       },
@@ -4169,7 +4131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery：谷歌免费的Gemma 4应用',
         content:
-          '**Google AI Edge Gallery是谷歌用于在手机上运行其Gemma 4模型的免费应用，可在iPhone App Store获取。** 商店页面列出了带思考模式的AI对话、智能体技能、图像和音频输入以及模型基准测试。谷歌称该应用处于积极开发中。完整评测：[Google AI Edge Gallery评测](/zh/power-local-llm/google-ai-edge-gallery-review)。',
+          '**Google AI Edge Gallery是谷歌用于在手机上运行其Gemma 4模型的免费应用，可在iPhone App Store获取。** 商店页面列出了带思考模式的AI对话、智能体技能、图像和音频输入以及模型基准测试。谷歌的README称该应用为实验性测试版（Beta）。完整评测：[Google AI Edge Gallery评测](/zh/power-local-llm/google-ai-edge-gallery-review)。',
         items: [
           '**简介：** 谷歌的设备端AI展示应用，基于谷歌的LiteRT-LM运行时构建。免费；未列出应用内购买。',
           '**安装：** App Store → “Google AI Edge Gallery”。需要iOS 17.0或更高版本。模型在应用内单独下载。',
@@ -4229,11 +4191,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence：系统级内置AI',
         content:
-          '**Apple Intelligence在iPhone 15 Pro及更新机型（即iPhone 15 Pro这一代，据报道为8 GB内存；苹果未公布内存）上，于设备端运行苹果自家约3B的基础模型。** 它默认不是对话应用——据苹果称，其背后的模型针对撰写与润色文本、通知摘要和应用内操作做了调整。自iOS 26起，苹果的Foundation Models框架允许第三方开发者直接调用同一个设备端模型，Locally AI等应用现已借此在其上提供真正的对话界面。iOS 27进一步扩展了该框架：苹果的开发者指南称，应用可以使用任何符合其语言模型协议的语言模型，包括苹果自家模型和云端模型。',
+          '**Apple Intelligence在iPhone 15 Pro及更新机型（即iPhone 15 Pro这一代，据报道为8 GB内存；苹果未公布内存）上，于设备端运行苹果的基础模型：一个30亿参数的稠密模型，以及在最强苹果芯片上、每次请求激活10亿至40亿参数的200亿参数稀疏模型（据苹果2026年6月的发布）。** 苹果未说明哪些iPhone运行较大的那个模型。它默认不是对话应用——据苹果称，其背后的模型针对撰写与润色文本、通知摘要和应用内操作做了调整。自iOS 26起，苹果的Foundation Models框架允许第三方开发者直接调用同一个设备端模型，Locally AI等应用现已借此在其上提供真正的对话界面。iOS 27进一步扩展了该框架：苹果的开发者指南称，应用可以使用任何符合其语言模型协议的语言模型，包括苹果自家模型和云端模型。',
         items: [
           '**所在位置：** 集成于iOS 18+（Foundation Models框架自iOS 26加入）。在“设置 → Apple智能与Siri”中启用。',
           '**硬件要求：** iPhone 15 Pro / 15 Pro Max、iPhone 16系列、iPhone 16e、iPhone 17系列，以及2026年的iPhone 18 Pro、18 Pro Max和iPhone Duo（A20 Pro）。更早的iPhone（14及以下）不支持Apple Intelligence。购买前请查看苹果针对iOS 27的最新兼容列表。',
-          '**Siri AI（iOS 27）：** 苹果称Siri AI在iOS 27中以测试版提供，先推出英语，iOS上初期不在欧盟提供，部分服务器端功能设有每日使用上限。它与本指南中的设备端对话应用是两回事。',
+          '**Siri AI（iOS 27）：** 苹果称Siri AI在iOS 27中以测试版提供，起步阶段仅支持有限的几种语言（苹果的脚注列出繁体中文、英语、法语、日语、韩语、挪威语、葡萄牙语、西班牙语、土耳其语和越南语），iOS上初期不在欧盟提供，部分服务器端功能设有每日使用上限。它与本指南中的设备端对话应用是两回事。',
           '**系统功能：** 写作工具（撰写、改进、摘要）、通知摘要、Genmoji。',
           '**Foundation Models框架（iOS 26+）：** 一个原生Swift API，只需几行代码即可让开发者直接访问同一设备端模型——Locally AI正是以此提供对话选项，快捷指令的“使用模型”动作也能将提示路由到它、Private Cloud Compute或ChatGPT。',
           '**Private Cloud Compute：** 对于超出设备端模型能力的任务，Apple Intelligence可能会将请求发送到Private Cloud Compute（PCC）——由苹果运营、运行更大模型的服务器，苹果称这些服务器不会保留用户数据。可用的设置请参阅苹果关于Apple Intelligence与隐私的最新文档。',
@@ -4255,7 +4217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**模型库:** 模型在应用内下载(开发者的模型页面列出的首次下载约为 0.8 GB，内存 6 GB 及以上的 iPhone 约为 2.6 GB),也可以从 Hugging Face 导入自定义 GGUF 文件。它使用两种推理引擎:llama.cpp 和 Google 的 LiteRT。',
           '**功能:** 文档问答、可打开、编辑和删除的智能体记忆、免提语音(设备端语音输入和朗读)、借助视觉模型的图像理解,以及锁在家长 PIN 之后的儿童模式。',
           '**要求与价格:** iOS 16.4 及以上。免费,无广告、无订阅、无应用内购买。',
-          '**隐私与许可:** 模型下载完成后,聊天、文档和记忆都留在设备上。应用会发送使用事件和崩溃报告(据开发者称不含聊天内容)。未找到公开源代码。',
+          '**隐私与许可:** 模型下载完成后,聊天、文档和记忆都留在设备上,除非你开启可选功能:网页搜索(搜索词会发送给You.com或Wikipedia)、你自己电脑上的模型,或iCloud备份。应用会发送使用事件和崩溃报告(据开发者称不含聊天内容)。未找到公开源代码。',
           '**安装方式:** App Store。2026 年 3 月 30 日首次发布,所以还是一款较新的应用。App Store 列出的版本为 1.0.96。',
         ],
         callouts: [
@@ -4329,7 +4291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky是一款0.99美元的iPhone、iPad和Mac助手，在4 GB的下载包中内置了小型本地AI模型。**它是在主要对比之后添加的，因此不在速度数据中，PromptQuorum 也没有测试它。',
         items: [
           '**内置内容：**据开发者称，包含Qwen3 0.6B、一个语音和离线百科，因此安装后即可在飞行模式下回答。更大的模型（Qwen3 1.7B、Qwen3.5 4B、Gemma 3n E2B、Qwen3 4B、Ministral 3 3B）为可选下载，也可以添加你已有的.gguf文件。',
-          '**功能：**语音提问和语音回答、离线翻译、用相机识别植物和动物、通过蓝牙向附近的人发消息、日历、提醒和笔记，以及自1.2版起的Apple Watch应用。',
+          '**功能：**语音提问和语音回答、离线翻译、用相机识别植物和动物、通过蓝牙向附近的人发消息、日历、提醒和笔记，以及自1.3版起的Apple Watch应用。',
           '**要求与价格：**iOS 17或更新版本。美国区一次性0.99美元，支持家人共享，无需订阅；约4 GB，请用Wi-Fi安装。',
           '**隐私与许可：**据其政策，问题、语音和文件留在设备上，另有可关闭的可选联网功能（天气、新闻、邮件、区域聊天）。未找到公开源代码。',
           '**安装方式：**App Store。2026年11月15日首次发布；App Store显示版本1.3，更新于2026年12月13日，核对时美国区有2条评分。',
@@ -4619,9 +4581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
         content:
-          '**决定模型大小上限的是iPhone的内存，而不是芯片代际。** 6 GB内存的iPhone（14 Pro、15）可运行1.7B模型；8 GB以上的iPhone（15 Pro、16系列、16e、17系列）可运行3B–4B模型。除Phi-4 Mini外值得一试的较新小模型有：Gemma 4 E2B和E4B（谷歌，2026年4月；LiteRT-LM文件分别约2.58 GB和3.65 GB），以及Qwen3.5小模型系列（阿里巴巴，2026年3月；0.8B、2B、4B和9B，据Artificial Analysis摘要为Apache 2.0）。PromptQuorum没有它们的速度数据；Locally AI和Google AI Edge Gallery直接内置了它们。关于覆盖所有硬件（不限移动端）的模型全景，请参阅[2026年最佳本地LLM](/zh/local-llms/best-local-llms)。',
-        image: '/images/iphone-llm-apps-models-tier-zh.svg',
-        imageCaption: '按 iPhone 内存档位推荐的本地 LLM 模型：从 4 GB 机型到 12 GB 的 iPhone 17 Pro',
+          '**决定模型大小上限的是iPhone的内存，而不是芯片代际。** 6 GB内存的iPhone（14 Pro、15）可运行1.7B模型；8 GB以上的iPhone（15 Pro、16系列、16e、17系列）可运行3B–4B模型。除Phi-4 Mini外值得一试的较新小模型有：Gemma 4 E2B和E4B（谷歌，2026年3月31日；LiteRT-LM文件分别约2.58 GB和3.65 GB），以及Qwen3.5小模型系列（阿里巴巴，2026年3月；0.8B、2B、4B和9B，据Artificial Analysis摘要为Apache 2.0）。PromptQuorum没有它们的速度数据；Locally AI和Google AI Edge Gallery直接内置了它们。关于覆盖所有硬件（不限移动端）的模型全景，请参阅[2026年最佳本地LLM](/zh/local-llms/best-local-llms)。',
         columns: ['iPhone档次（年份，内存）', '推荐模型', '下载大小'],
         rows: [
           { 'iPhone档次（年份，内存）': 'iPhone 18 Pro / Pro Max（2026，据报道约12 GB）', '推荐模型': '参照17 Pro起步；苹果未公布内存', '下载大小': '约2.0–3.7 GB' },
@@ -4635,7 +4595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '对于较旧的6 GB iPhone，Qwen3 1.7B或SmolLM 2 1.7B（HuggingFace）是2026年的合理选择；Qwen3.5 2B是同一体量下较新的选项。这么小的模型能给出连贯的短回复（1–3段），但不擅长多步推理。请勿在6 GB iPhone上安装Phi-4 Mini——它名义上放得下，但iOS会终止超出内存上限的应用，该上限因设备而异。苹果的产品页面并未标明iPhone内存：此处的内存数字为广泛流传的规格，iPhone 18 Pro的约12 GB来自媒体报道。',
+            text: '对于较旧的6 GB iPhone，Qwen3 1.7B或SmolLM 2 1.7B（HuggingFace）是2026年的合理选择；Qwen3.5 2B是同一体量下较新的选项。这么小的模型能给出连贯的短回复（1–3段），但不擅长多步推理。请勿在6 GB iPhone上安装Phi-4 Mini——它名义上放得下，但iOS会终止超出内存上限的应用，该上限因设备而异。苹果的产品页面并未标明iPhone内存：此处的内存数字来自第三方规格列表（GSMArena），iPhone 18 Pro的约12 GB来自MacRumors 2026年9月9日的报道，该报道依据Xcode 27。',
           },
         ],
       },
@@ -4644,8 +4604,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '电池消耗与过热问题',
         content:
           '**iPhone上的设备端LLM推理对CPU/GPU负载很高，并会产生热量。** 持续生成可能使芯片降频，并较快消耗电量；PromptQuorum没有测量过耗电量。',
-        image: '/images/iphone-llm-apps-battery-thermal-zh.svg',
-        imageCaption: 'iPhone 本地 LLM 耗电与散热指南：功耗、热降频以及降温建议',
         items: [
           '**持续生成可能触发热降频。** 芯片发热时，iOS会降低时钟频率，tokens/秒随之下降。何时开始、速度损失多少，取决于手机、保护壳、是否在充电以及室温；PromptQuorum并未测量过这一点。让手机降温即可恢复速度。',
           '**缓解办法：** 长时间推理时，请将iPhone屏幕朝上放在硬质表面上（不要拿在手里或放在口袋里）以利散热。被动散热片手机壳有帮助，但对短时间使用很少有必要。',
@@ -4664,8 +4622,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS快捷指令、Siri与侧载',
         content:
           '**各应用的iOS集成程度差异很大。** Private LLM和Locally AI都支持快捷指令；PocketPal AI的App Store更新说明提到了快捷指令（1.11.7版），Google AI Edge Gallery和MLC Chat是独立的对话应用，其README或App Store页面均未提及快捷指令或Siri集成。',
-        image: '/images/iphone-llm-apps-ios-integration-zh.svg',
-        imageCaption: 'iPhone 本地 LLM 应用的 iOS 集成：是否支持 Shortcuts、Siri、开源与 App Store 安装',
         items: [
           '**Private LLM**据开发者称可接入快捷指令和Siri，并可将回复交给支持x-callback-url的应用。是这里iOS集成最原生的对话应用。',
           '**Locally AI**免费提供快捷指令动作，并可通过其Foundation Models框架集成，将快捷指令路由到苹果自家的设备端基础模型——无需付费即可使用快捷指令自动化，其官网还列出了Siri集成（Hey, Locally AI）。',
@@ -4679,7 +4635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Private LLM快捷指令：总结选中文本',
-            text: '1. 输入：共享表单把所选文本作为快捷指令输入传给该快捷指令。\n2. 动作：Private LLM文本生成（来自Private LLM应用的快捷指令动作）→ 提示词：“用三个要点总结以下文本：[快捷指令输入]” → 选择应用中已安装的模型。\n3. 动作：“显示结果”或“拷贝到剪贴板”。\n打开“在共享表单中显示”后，即可在任何带有分享按钮的应用中对所选文本运行，模型下载完成后无需WiFi。动作名称依据开发者的说明，可能因应用版本而异。',
+            text: '1. 输入：共享表单把所选文本作为快捷指令输入传给该快捷指令。\n2. 动作：Private LLM文本生成（来自Private LLM应用的快捷指令动作）→ 提示词：“用三个要点总结以下文本：[快捷指令输入]” → 选择应用中已安装的模型。\n3. 动作：“显示结果”或“拷贝到剪贴板”。\n打开“在共享表单中显示”后，即可在任何带有分享按钮的应用中对所选文本运行，模型下载完成后无需WiFi。据开发者的FAQ，iOS不允许快捷指令让模型完全在后台运行：苹果的后台GPU权限只有在应用内发生直接操作（点按、滑动）之后才会启用，否则模型只能使用CPU，开发者称速度会慢十倍以上。动作名称依据开发者的说明，可能因应用版本而异。',
           },
           {
             label: 'Apple Intelligence快捷指令：调整语气改写',
@@ -4689,7 +4645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '开车或做饭时需要免提使用，在主对比的五款第三方应用中，只有Private LLM和Locally AI的开发者列出了Siri集成，因此无需触碰手机即可使用。Apple Intelligence通过Siri支持语音，但仅限系统任务（写作、摘要、应用操作）——它不像对话应用那样提供通用问答。',
+            text: '需要免提使用时（例如做饭时），在主对比的五款第三方应用中，只有Private LLM和Locally AI的开发者列出了Siri集成，因此无需触碰手机即可使用。Apple Intelligence通过Siri支持语音，但仅限系统任务（写作、摘要、应用操作）——它不像对话应用那样提供通用问答。',
           },
         ],
       },
@@ -4723,8 +4679,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [App Store页面](https://apps.apple.com/app/id6749645337)（v1.0.19、免费、iOS 17.0+、Gemma 4、智能体技能、思考模式）、[github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery)以及谷歌的[LiteRT-LM Gemma 4页面](https://developers.google.com/edge/litert-lm/models/gemma-4)（E2B/E4B文件大小与内存，厂商数据）。读取于2026-12-26。',
           'MLC Chat / MLC LLM项目 — [App Store页面](https://apps.apple.com/us/app/mlc-chat/id6448482937)（v1.6、2024年9月27日、版本历史）、[llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html)以及[github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm)（引擎仓库）。读取于2026-12-26。',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm)（README：TestFlight和App Store“暂时不可用”；2025年1月27日的1.4.3发布；2026年1月30日最后一次提交；开发者于2025年11月19日在[issue 132](https://github.com/guinmoon/LLMFarm/issues/132)中的评论）以及[PromptQuorum的LLM Farm评测](/zh/power-local-llm/llm-farm-review)。读取于2026-12-26。',
-          'Apple Intelligence与设备端基础模型 — [Apple Machine Learning Research](https://machinelearning.apple.com)、[What\'s new in iOS 27开发者指南](https://developer.apple.com/wwdc26/guides/ios/)（Foundation Models框架），以及[iPhone 18 Pro页面](https://www.apple.com/iphone-18-pro/)（A20 Pro、双16核神经网络引擎、Siri AI测试版、未标明内存）和[iPhone Duo页面](https://www.apple.com/iphone-duo/)。读取于2026-12-26。',
+          'Apple Intelligence与设备端基础模型 — [Apple Machine Learning Research（第三代Apple Foundation Models）](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)、[What\'s new in iOS 27开发者指南](https://developer.apple.com/wwdc26/guides/ios/)（Foundation Models框架），以及[iPhone 18 Pro页面](https://www.apple.com/iphone-18-pro/)（A20 Pro、双16核神经网络引擎、Siri AI测试版及其语言脚注、未标明内存）和[iPhone Duo页面](https://www.apple.com/iphone-duo/)。读取于2026-12-26。',
           'Qwen3.5小模型系列（0.8B–9B，2026年3月）— [Artificial Analysis摘要](https://artificialanalysis.ai/articles/qwen3-5-small-models)。',
+          'Gemma 4发布日期 — Google DeepMind的[Gemma发布日志](https://ai.google.dev/gemma/docs/releases)（Gemma 4：2026年3月31日）。iPhone 18 Pro内存 — [MacRumors，2026年9月9日](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/)（内存信息见于Xcode 27）。读取于2026-12-26。其他iPhone内存数字为第三方数据，并非苹果公布：[GSMArena](https://www.gsmarena.com)规格页面。',
           '快捷指令与 LM Link — 苹果的[“使用模型”动作指南](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv)（设备端、Private Cloud Compute 和 ChatGPT 三种模型选项）以及 LM Studio 的[Locally 中的 LM Link 指南](https://lmstudio.ai/docs/lmlink/lmlink-in-locally)（端到端加密连接；设置时需要 LM Studio 账号和网络连接）。读取于2026-12-26。',
         ],
       },
@@ -4750,7 +4707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '能用Siri调用本地模型吗？',
-            a: '可以，使用Private LLM（$4.99买断）。开发者称它可直接接入Siri和快捷指令，因此提示可在没有网络的情况下路由到设备端模型。Locally AI在其官网上也列出了Siri集成（Hey, Locally AI），并支持快捷指令自动化；PocketPal AI、Google AI Edge Gallery和MLC Chat均未提及Siri语音集成。Apple Intelligence与Siri集成，但仅限系统任务（写作、摘要、应用操作），而非通用问答；Siri AI是iOS 27中单独的测试版功能，先推出英语，初期不在欧盟提供。',
+            a: '可以，使用Private LLM（$4.99买断）。开发者称它可直接接入Siri和快捷指令，因此提示可在没有网络的情况下路由到设备端模型。Locally AI在其官网上也列出了Siri集成（Hey, Locally AI），并支持快捷指令自动化；PocketPal AI、Google AI Edge Gallery和MLC Chat均未提及Siri语音集成。Apple Intelligence与Siri集成，但仅限系统任务（写作、摘要、应用操作），而非通用问答；Siri AI是iOS 27中单独的测试版功能，起步阶段仅支持有限的几种语言，初期不在欧盟提供。',
           },
           {
             q: '这些应用能在iPhone SE或更旧的iPhone上使用吗？',
@@ -4770,7 +4727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '能在iOS快捷指令中使用本地AI吗？',
-            a: '可以，通过Private LLM（其快捷指令动作）、Locally AI（免费的快捷指令动作）或Apple Intelligence（“使用模型”动作，自iOS 26起）实现。PocketPal AI的App Store更新说明提到了快捷指令（1.11.7版）；Google AI Edge Gallery和MLC Chat未提及快捷指令动作。在主对比的五款第三方应用中，Locally AI是唯一同时列出快捷指令支持和苹果设备端模型访问的免费选项。',
+            a: '可以，通过Private LLM（其快捷指令动作）、Locally AI（免费的快捷指令动作）或Apple Intelligence（“使用模型”动作，自iOS 26起）实现。PocketPal AI的App Store更新说明提到了快捷指令（1.11.7版）；Google AI Edge Gallery和MLC Chat未提及快捷指令动作。在主对比的五款第三方应用中，Locally AI是唯一同时列出快捷指令支持和苹果设备端模型访问的免费选项（新增的Reins、Vanta和OpenClient等应用也提供苹果模型）。',
           },
           {
             q: '本地AI与iPhone上的ChatGPT应用相比如何？',
@@ -4786,7 +4743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iPhone Duo或iPhone 18 Pro能离线运行本地LLM吗？',
-            a: '原则上可以：两者都使用苹果的A20 Pro芯片，本指南中的应用可在任何满足其iOS最低版本要求的iPhone上运行。决定模型大小的是内存，而苹果的iPhone 18 Pro和iPhone Duo页面均未标明内存；媒体报道称iPhone 18 Pro为12 GB，尚未得到证实。PromptQuorum没有这两款手机的实测速度。请安装PocketPal AI并运行其内置基准测试，看看您的手机实际表现如何。',
+            a: '原则上可以：两者都使用苹果的A20 Pro芯片，本指南中的应用可在任何满足其iOS最低版本要求的iPhone上运行。决定模型大小的是内存，而苹果的iPhone 18 Pro和iPhone Duo页面均未标明内存；MacRumors于2026年9月9日依据Xcode 27报道称iPhone 18 Pro为12 GB，苹果尚未证实。PromptQuorum没有这两款手机的实测速度。请安装PocketPal AI并运行其内置基准测试，看看您的手机实际表现如何。',
           },
           {
             q: '这些应用能在iPad上使用吗？',
@@ -4798,7 +4755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iPhone上有Ollama应用吗？',
-            a: 'Ollama的下载页面列出了macOS、Windows和Linux，没有iPhone应用。要在iPhone上使用Ollama或LM Studio的模型，请在Mac或PC上运行服务器，再从客户端应用连接；Locally AI提供LM Link，即LM Studio所称的连接到Mac上LM Studio的加密链路。若要模型完全在手机上运行，请使用本指南中的应用。',
+            a: 'Ollama的下载页面列出了macOS、Windows和Linux，没有iPhone应用。要在iPhone上使用Ollama或LM Studio的模型，请在Mac或PC上运行服务器，再从客户端应用连接；Locally AI提供LM Link，即LM Studio所称的连接到你的电脑上LM Studio的加密链路。若要模型完全在手机上运行，请使用本指南中的应用。',
           },
           {
             q: '应该下载Gemma 4还是Phi-4 Mini？',
@@ -4827,7 +4784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[2026年最佳本地LLM](/zh/local-llms/best-local-llms) — 涵盖全硬件档次（不限移动端）的综合模型指南。',
           '[在手机上搭建本地语音助手：Whisper + 本地LLM](/zh/power-local-llm/voice-assistant-local-mobile-offline) — 为上述应用扩展离线语音输入/输出。',
           '[低配PC最佳本地AI应用](/zh/power-local-llm/best-local-ai-app-low-end-pc) — 适合希望远程连接家用高性能机器的用户的桌面端替代方案。',
-          '[2026年Enclave AI评测](/zh/power-local-llm/enclave-ai-review) — 深入了解Enclave AI，一款适用于iPhone、iPad和Mac的设备端AI助手应用，支持文档交互及Siri/快捷指令自动化。',
+          '[Enclave AI评测](/zh/power-local-llm/enclave-ai-review) — 深入了解Enclave AI，一款适用于iPhone、iPad和Mac的设备端AI助手应用，支持文档交互及Siri/快捷指令自动化。其App Store页面要求iOS 27.0或更高版本。',
           '[2026年本地LLM软件目录](/zh/directory) — 全平台值得关注的本地LLM工具汇总。',
         ],
       },
@@ -4900,7 +4857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — gratuita, del equipo de LM Studio, v1.67.0 (4 nov 2026). Motor Apple MLX, soporte de Shortcuts, acceso a Apple Foundation Models.',
           'Google AI Edge Gallery — gratuita, de Google, v1.0.19 (17 dic 2026). Gemma 4, habilidades de agente, modo de razonamiento, entrada de imagen y audio.',
           'MLC Chat — gratuita, proyecto MLC LLM. Con aceleración Metal, pero la app para iPhone no se actualiza desde la v1.6 (27 sep 2024): considérala posiblemente sin mantenimiento.',
-          'Apple Intelligence — integrada en el sistema, no es una app independiente. Modelo de ~3B en dispositivo detrás de funciones del sistema como la ayuda a la escritura y los resúmenes de notificaciones.',
+          'Apple Intelligence — integrada en el sistema, no es una app independiente. Los modelos en dispositivo de Apple (un modelo denso de 3B y, en el silicio de Apple más potente, un modelo disperso de 20B; Apple, junio de 2026) están detrás de funciones del sistema como la ayuda a la escritura y los resúmenes de notificaciones.',
           'Modelo recomendado para iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB). Opciones más nuevas: Gemma 4 E2B/E4B, Qwen3.5 4B.',
           'iPhones más antiguos (14 Pro): Qwen3 1.7B o SmolLM 2 1.7B — cabe en 6 GB de RAM.',
         ],
@@ -4955,11 +4912,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI es la opción gratuita recomendada por defecto.** Código abierto (MIT), instalación desde el App Store, compatible con cualquier modelo GGUF de Hugging Face. El chat local no requiere cuenta (README); los Pals premium y "PocketPal Plus" son compras integradas opcionales.',
           '**Private LLM es la opción de pago ($4.99 de pago único, sin suscripción).** Una sola compra cubre iPhone, iPad y Mac, y Compartir en familia lo extiende hasta seis personas. Biblioteca de modelos curada; según el desarrollador, se integra con Siri y Shortcuts.',
           '**Locally AI es la alternativa gratuita basada en MLX, desarrollada por el equipo de LM Studio.** Ejecuta modelos Llama, Gemma (incluido Gemma 4), Qwen y DeepSeek sobre Apple MLX, funciona con iOS Shortcuts y puede exponer el propio modelo de base en dispositivo de Apple como interfaz de chat.',
-          '**Google AI Edge Gallery es la app gratuita de Google con Gemma 4 para iPhone.** Modo de razonamiento, habilidades de agente y entrada de imagen/audio; los modelos se ejecutan en formato LiteRT-LM, no GGUF. Google sigue describiendo la app como en desarrollo activo.',
+          '**Google AI Edge Gallery es la app gratuita de Google con Gemma 4 para iPhone.** Modo de razonamiento, habilidades de agente y entrada de imagen/audio; los modelos se ejecutan en formato LiteRT-LM, no GGUF. El README de Google describe la app como una versión beta experimental.',
           '**MemoryAI es la app de chat gratuita y sin conexión con memoria editable y un Kid Mode protegido con PIN (añadida después de la comparación principal).** Aporta preguntas sobre documentos, voz manos libres e importación GGUF desde Hugging Face; la App Store lista la versión 1.0.96, no se encontró código fuente público y no hay una cifra de velocidad de PromptQuorum para ella.',
           '**MLC Chat tiene aceleración Metal, pero está inactiva en iPhone.** Su versión del App Store no se actualiza desde la v1.6 del 27 de septiembre de 2024, por lo que su biblioteca de modelos es anterior a Phi-4 Mini y Gemma 3. El motor MLC LLM en sí sigue activo en GitHub.',
           '**LLM Farm no está disponible actualmente en el App Store ni en TestFlight.** Su propio README la describe como "temporalmente no disponible". Sigue siendo de código abierto y se puede compilar desde el código fuente con Xcode, pero su última versión fue la 1.4.3 en enero de 2025 y su último cambio de código fue el 30 de enero de 2026.',
-          '**Apple Intelligence está en el dispositivo, pero no es una app independiente.** El modelo de base de ~3B de Apple potencia funciones del sistema (Herramientas de escritura, Resúmenes de notificaciones). Desde iOS 26, las apps de terceros pueden llamarlo mediante el framework Foundation Models, y Shortcuts puede invocarlo con la acción "Usar modelo".',
+          '**Apple Intelligence está en el dispositivo, pero no es una app independiente.** Los modelos de base en dispositivo de Apple (un modelo denso de 3B y, en el silicio de Apple más potente, un modelo disperso de 20B que activa de 1B a 4B parámetros por solicitud, según el anuncio de Apple de junio de 2026) potencian funciones del sistema (Herramientas de escritura, Resúmenes de notificaciones). Desde iOS 26, las apps de terceros pueden llamarlo mediante el framework Foundation Models, y Shortcuts puede invocarlo con la acción "Usar modelo".',
           '**Modelo recomendado para iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB).** Gemma 4 E2B/E4B y Qwen3.5 4B son alternativas más nuevas, aún sin cifras de velocidad de PromptQuorum. iPhones más antiguos con 6 GB de RAM (iPhone 14 Pro): Qwen3 1.7B o SmolLM 2 1.7B.',
         ],
       },
@@ -4974,7 +4931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPhone mínimo según el tamaño del modelo:** 1.7B: 6 GB (iPhone 14 Pro); 3B–4B: cualquier iPhone de 8 GB+ (15 Pro, serie 16, 16e, serie 17, 18 Pro).',
           '**App gratuita recomendada:** PocketPal AI — App Store, código abierto, flexibilidad de modelos.',
           '**Opción de pago:** Private LLM — $4.99 de pago único (iPhone + iPad + Mac), soporte de Shortcuts + Siri.',
-          '**Sin conexión:** una vez descargado el modelo, el chat en dispositivo de las seis funciona sin WiFi; las funciones que obtienen datos en vivo (por ejemplo, las habilidades de Wikipedia y mapas de Google AI Edge Gallery o el LM Link opcional de Locally AI) necesitan conexión. Según el README o la ficha de PocketPal AI, Private LLM, Locally AI y Google AI Edge Gallery, el chat en dispositivo no hace llamadas a la nube (sin verificar para MLC Chat y LLM Farm); Apple Intelligence puede usar Private Cloud Compute.',
+          '**Sin conexión:** una vez descargado el modelo, el chat en dispositivo de las seis funciona sin WiFi; las funciones que obtienen datos en vivo (por ejemplo, las habilidades de Wikipedia y mapas de Google AI Edge Gallery o el LM Link opcional de Locally AI) necesitan conexión. Según el README o la ficha de PocketPal AI, Private LLM y Locally AI, el chat en dispositivo no hace llamadas a la nube (sin verificar para MLC Chat y LLM Farm). El README de Google AI Edge Gallery dice que no hace falta internet, pero su etiqueta del App Store enumera el ID del dispositivo y datos de uso y de diagnóstico (algunos vinculados a ti); Apple Intelligence puede usar Private Cloud Compute.',
         ],
       },
       whichApp: {
@@ -5029,9 +4986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Tabla comparativa de apps para iPhone',
         content:
-          '**Las seis opciones principales se diferencian en tres ejes que importan a la mayoría de usuarios: coste, flexibilidad de modelos e integración con iOS.** Los precios y las versiones se leyeron en las fichas del App Store de EE. UU. y en las páginas de los proyectos el 2026-12-26.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-es.webp',
-        imageCaption: 'Comparativa de apps de LLM local para iPhone: coste, velocidad e integración de PocketPal AI, Private LLM y más',
+          '**Las seis opciones principales se diferencian en tres ejes que importan a la mayoría de usuarios: coste, flexibilidad de modelos e integración con iOS.** Los precios y las versiones se leyeron en las fichas del App Store de EE. UU. y en las páginas de los proyectos el 2026-12-26. La tabla incluye además LLM Farm, que ahora mismo no está en el App Store, y tres apps añadidas después: MemoryAI, fullmoon y Polyaura Cloak.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5047,11 +5002,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Precio': 'Gratis (MIT) + compras integradas opcionales', 'Privacidad': 'Chat en dispositivo, sin cuenta (README)', 'Ideal para': 'Opción gratuita por defecto para la mayoría' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Precio': '$4.99 pago único', 'Privacidad': 'En dispositivo; sin cuentas ni rastreo (según el desarrollador)', 'Ideal para': 'Shortcuts + integración con Siri' },
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Precio': 'Gratis (equipo LM Studio)', 'Privacidad': 'En dispositivo; sin recopilación de datos (según la ficha)', 'Ideal para': 'MLX + Shortcuts, enlace con LM Studio' },
-          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Precio': 'Gratis (Google)', 'Privacidad': 'En dispositivo tras descargar; etiqueta: diagnósticos (ficha)', 'Ideal para': 'Gemma 4, modo de razonamiento, habilidades de agente' },
+          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Precio': 'Gratis (Google)', 'Privacidad': 'Local tras descargar; etiqueta: ID de equipo, diagnóstico', 'Ideal para': 'Gemma 4, modo de razonamiento, habilidades de agente' },
           { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Precio': 'Gratis (código abierto)', 'Privacidad': 'Inferencia local (doc. del proyecto; sin verificar)', 'Ideal para': 'Usuarios de la cadena MLC LLM (app iOS inactiva)' },
           { 'App': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', 'Precio': 'Gratis (compilar desde el código)', 'Privacidad': 'Inferencia local (doc. del proyecto; sin verificar)', 'Ideal para': 'Desarrolladores (fuera del App Store, desactualizada)' },
           { 'App': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', 'Precio': 'Gratis (integrada en iOS)', 'Privacidad': 'Local + Private Cloud Compute (Apple)', 'Ideal para': 'Ayuda a la escritura, resúmenes de notificaciones' },
-          { 'App': '[MemoryAI](/es/power-local-llm/memoryai-review)', 'Precio': 'Gratuita; sin anuncios ni compras dentro de la app', 'Privacidad': 'En el dispositivo tras la descarga; envía eventos de uso y fallos', 'Ideal para': 'Documentos, memoria editable, Kid Mode' },
+          { 'App': '[MemoryAI](/es/power-local-llm/memoryai-review)', 'Precio': 'Gratuita; sin anuncios ni compras dentro de la app', 'Privacidad': 'En el dispositivo por defecto; envía eventos de uso y fallos', 'Ideal para': 'Documentos, memoria editable, Kid Mode' },
           { 'App': '[fullmoon](/es/power-local-llm/fullmoon-review)', 'Precio': 'Gratuita (MIT)', 'Privacidad': 'En el dispositivo según el fabricante; política contradictoria', 'Ideal para': 'Chat sin conexión sencillo; sin versiones desde ene. 2025' },
           { 'App': '[Polyaura Cloak](/es/power-local-llm/cloak-local-ai-review)', 'Precio': 'Pago único (22,99 €, tienda de España); sin suscripción', 'Privacidad': 'En el dispositivo tras la descarga del modelo; encuesta opcional y recuentos de uso si los activas', 'Ideal para': 'Chat sin configuración, notas de voz, Recap' },
         ],
@@ -5110,20 +5065,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: app MLX gratuita de LM Studio',
         content:
-          '**Locally AI es una app de chat gratuita (su ficha indica que no recopila datos), desarrollada por el equipo de LM Studio (figura bajo Element Labs Inc) y construida sobre el framework Apple MLX en lugar de llama.cpp.** De las seis apps comparadas, es la única que expone el modelo de base en dispositivo de Apple como interfaz de chat. Reseña completa: [Reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
+          '**Locally AI es una app de chat gratuita (su ficha indica que no recopila datos), desarrollada por el equipo de LM Studio (figura bajo Element Labs Inc) y construida sobre el framework Apple MLX en lugar de llama.cpp.** De las seis apps comparadas, es la única que expone el modelo de base en dispositivo de Apple como interfaz de chat (las apps añadidas más abajo, como Reins, Vanta y OpenClient, también lo ofrecen). Reseña completa: [Reseña de Locally AI](/es/power-local-llm/locally-ai-review).',
         items: [
           '**Qué es:** una app iOS/iPadOS/macOS que usa Apple MLX para la inferencia, desarrollada por el equipo detrás de la app de escritorio LM Studio.',
           '**Instalación:** App Store → "Locally AI". Gratis, sin compras integradas en la ficha, sin cuenta requerida (según la ficha), funciona sin conexión.',
           '**Versión y última actualización:** v1.67.0, publicada el 4 de noviembre de 2026 (historial de versiones del App Store); las versiones anteriores fueron la 1.66.0 (15 de octubre) y la 1.65.0 (14 de septiembre de 2026) — con menos de tres meses, sin aviso de falta de actualizaciones.',
-          '**Biblioteca de modelos:** Llama 3.2, Gemma 2/3/4, Qwen 3 y 3.5, DeepSeek, LFM 2.5, Bonsai y Apple Foundation Models — un catálogo más amplio y actual que el de MLC Chat.',
+          '**Biblioteca de modelos:** Llama 3.2, Gemma 2/3/4, Qwen 3 y 3.5, DeepSeek, LFM (LFM 3 añadido en la versión 1.67.0), Bonsai y Apple Foundation Models — un catálogo más amplio y actual que el de MLC Chat.',
           '**iOS Shortcuts:** expone una acción de Shortcuts, a la altura del soporte de automatización de Private LLM y sin coste.',
-          '**LM Link:** una función opcional que se conecta a LM Studio ejecutándose en un Mac mediante lo que LM Studio describe como un enlace cifrado de extremo a extremo, permitiendo que la app de iPhone recurra a un modelo más grande en una máquina doméstica cuando sea necesario.',
+          '**LM Link:** una función opcional que se conecta a LM Studio ejecutándose en tu equipo mediante lo que LM Studio describe como un enlace cifrado de extremo a extremo, permitiendo que la app de iPhone recurra a un modelo más grande en una máquina doméstica cuando sea necesario.',
           '**Requisitos:** iOS/iPadOS 18.1 o posterior (macOS 26.0 o posterior para la versión de Mac).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'De las seis apps comparadas, Locally AI es la única capaz de poner el propio modelo de base en dispositivo de Apple detrás de una ventana de chat normal — útil para probar qué puede hacer el modelo de Apple Intelligence sin navegar por los menús de Herramientas de escritura. Para flexibilidad GGUF de terceros, PocketPal AI sigue teniendo el catálogo de modelos más amplio.',
+            text: 'De las seis apps comparadas, Locally AI es la única capaz de poner el propio modelo de base en dispositivo de Apple detrás de una ventana de chat normal (las apps añadidas, como Reins, Vanta y OpenClient, también lo ofrecen) — útil para probar qué puede hacer el modelo de Apple Intelligence sin navegar por los menús de Herramientas de escritura. Para flexibilidad GGUF de terceros, PocketPal AI sigue teniendo el catálogo de modelos más amplio.',
           },
         ],
       },
@@ -5131,7 +5086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery: la app gratuita de Google con Gemma 4',
         content:
-          '**Google AI Edge Gallery es la app gratuita de Google para ejecutar sus modelos Gemma 4 en el teléfono, y está disponible en el App Store de iPhone.** La ficha muestra AI Chat con modo de razonamiento, habilidades de agente, entrada de imagen y audio y benchmarking de modelos. Google indica que la app está en desarrollo activo. Reseña completa: [Reseña de Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review).',
+          '**Google AI Edge Gallery es la app gratuita de Google para ejecutar sus modelos Gemma 4 en el teléfono, y está disponible en el App Store de iPhone.** La ficha muestra AI Chat con modo de razonamiento, habilidades de agente, entrada de imagen y audio y benchmarking de modelos. El README de Google describe la app como una versión beta experimental. Reseña completa: [Reseña de Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**Qué es:** la app de Google para mostrar la IA en dispositivo, construida sobre el runtime LiteRT-LM de Google. Gratis; la ficha no muestra compras integradas.',
           '**Instalación:** App Store → "Google AI Edge Gallery". Requiere iOS 17.0 o posterior. Los modelos se descargan por separado dentro de la app.',
@@ -5191,11 +5146,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence: IA en dispositivo integrada en el sistema',
         content:
-          '**Apple Intelligence ejecuta el modelo de base de ~3B propio de Apple en el dispositivo en iPhone 15 Pro y modelos más recientes (la generación del iPhone 15 Pro, con 8 GB de RAM según se informa; Apple no indica la RAM).** Por defecto no es una app de chat — según Apple, los modelos que hay detrás están ajustados para escribir y refinar textos, resumir notificaciones y realizar acciones dentro de las apps. Desde iOS 26, el framework Foundation Models de Apple permite a desarrolladores externos acceder directamente a ese mismo modelo en dispositivo, y apps como Locally AI ya lo aprovechan para ofrecer una interfaz de chat real. iOS 27 amplía el framework: la guía para desarrolladores de Apple indica que las apps pueden usar cualquier modelo de lenguaje que cumpla su protocolo de modelos de lenguaje, incluidos los modelos propios de Apple y modelos en la nube.',
+          '**Apple Intelligence ejecuta los modelos de base en dispositivo de Apple (un modelo denso de 3 mil millones de parámetros y, en el silicio de Apple más potente, un modelo disperso de 20 mil millones de parámetros que activa de 1 a 4 mil millones de parámetros por solicitud, según el anuncio de Apple de junio de 2026) en iPhone 15 Pro y modelos más recientes (la generación del iPhone 15 Pro, con 8 GB de RAM según se informa; Apple no indica la RAM).** Apple no indica qué iPhone ejecutan el modelo más grande. Por defecto no es una app de chat — según Apple, los modelos que hay detrás están ajustados para escribir y refinar textos, resumir notificaciones y realizar acciones dentro de las apps. Desde iOS 26, el framework Foundation Models de Apple permite a desarrolladores externos acceder directamente a ese mismo modelo en dispositivo, y apps como Locally AI ya lo aprovechan para ofrecer una interfaz de chat real. iOS 27 amplía el framework: la guía para desarrolladores de Apple indica que las apps pueden usar cualquier modelo de lenguaje que cumpla su protocolo de modelos de lenguaje, incluidos los modelos propios de Apple y modelos en la nube.',
         items: [
           '**Dónde está:** integrada en iOS 18+ (framework Foundation Models desde iOS 26). Actívala en Ajustes → Apple Intelligence y Siri.',
           '**Requisito de hardware:** iPhone 15 Pro / 15 Pro Max, serie iPhone 16, iPhone 16e, serie iPhone 17 y, en 2026, iPhone 18 Pro, 18 Pro Max e iPhone Duo (A20 Pro). Los iPhones más antiguos (14 e inferiores) no son compatibles con Apple Intelligence. Consulta la lista de compatibilidad actual de Apple para iOS 27 antes de comprar.',
-          '**Siri AI (iOS 27):** Apple describe Siri AI como disponible en beta en iOS 27, con despliegue primero en inglés, sin disponibilidad inicial en la UE en iOS y con límites diarios de uso en algunas funciones del lado del servidor. Es independiente de las apps de chat en dispositivo de esta guía.',
+          '**Siri AI (iOS 27):** Apple describe Siri AI como disponible en beta en iOS 27 en un conjunto limitado de idiomas al principio (la nota de Apple enumera chino tradicional, inglés, francés, japonés, coreano, noruego, portugués, español, turco y vietnamita), sin disponibilidad inicial en la UE en iOS y con límites diarios de uso en algunas funciones del lado del servidor. Es independiente de las apps de chat en dispositivo de esta guía.',
           '**Funciones del sistema:** Herramientas de escritura (escribir, mejorar, resumir), Resúmenes de notificaciones, Genmoji.',
           '**Framework Foundation Models (iOS 26+):** una API Swift nativa que da a los desarrolladores acceso directo al mismo modelo en dispositivo con unas pocas líneas de código — así es como Locally AI lo expone como opción de chat, y cómo la acción de Shortcuts "Usar modelo" puede enviar un prompt a ese modelo, a Private Cloud Compute o a ChatGPT.',
           '**Private Cloud Compute:** para tareas que superan la capacidad del modelo en dispositivo, Apple Intelligence puede enviar la solicitud a Private Cloud Compute (PCC) — servidores operados por Apple que ejecutan modelos más grandes y que, según Apple, no retienen datos del usuario. Consulta la documentación de Apple sobre Apple Intelligence y privacidad para ver los ajustes disponibles en tu dispositivo.',
@@ -5217,7 +5172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Biblioteca de modelos:** los modelos se descargan dentro de la app (según la página de modelos del desarrollador, la primera descarga es de unos 0,8 GB, o de unos 2,6 GB en iPhone con 6 GB de RAM o más) y se pueden importar archivos GGUF propios desde Hugging Face. Usa dos motores de inferencia: llama.cpp y LiteRT de Google.',
           '**Funciones:** preguntas sobre documentos, una memoria de agente que puedes abrir, editar y borrar, voz manos libres (entrada de voz y lectura en voz alta en el dispositivo), comprensión de imágenes con modelos de visión y un Kid Mode bloqueado tras un PIN de madre o padre.',
           '**Requisitos y precio:** iOS 16.4+. Gratuita, sin anuncios, suscripciones ni compras dentro de la app.',
-          '**Privacidad y licencia:** el chat, los documentos y los recuerdos se quedan en el dispositivo tras la descarga del modelo. La app envía eventos de uso e informes de fallos (sin contenido del chat, según el desarrollador). No se encontró código fuente público.',
+          '**Privacidad y licencia:** el chat, los documentos y los recuerdos se quedan en el dispositivo tras la descarga del modelo, salvo que actives funciones opcionales: la búsqueda web (las palabras de búsqueda van a You.com o Wikipedia), un modelo en tu propio equipo o la copia de seguridad en iCloud. La app envía eventos de uso e informes de fallos (sin contenido del chat, según el desarrollador). No se encontró código fuente público.',
           '**Instalación:** App Store. Se lanzó por primera vez el 30 de marzo de 2026, así que es una app joven. La App Store lista la versión 1.0.96.',
         ],
         callouts: [
@@ -5291,7 +5246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky es un asistente de 0,99 $ para iPhone, iPad y Mac que lleva un pequeño modelo de IA local dentro de su descarga de 4 GB.** Se añadió después de la comparación principal, por lo que no está en las cifras de velocidad y PromptQuorum no lo probó.',
         items: [
           '**Incluido:** según el fabricante, Qwen3 0.6B, una voz y una enciclopedia sin conexión, de modo que responde en modo avión nada más instalarse. Los modelos más grandes (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) son descargas opcionales, y se puede añadir un archivo .gguf que ya tengas.',
-          '**Funciones:** preguntas por voz y respuestas habladas, traducción sin conexión, identificación de plantas y animales con la cámara, mensajes a personas cercanas por Bluetooth, calendario, recordatorios y notas, y una app para Apple Watch desde la versión 1.2.',
+          '**Funciones:** preguntas por voz y respuestas habladas, traducción sin conexión, identificación de plantas y animales con la cámara, mensajes a personas cercanas por Bluetooth, calendario, recordatorios y notas, y una app para Apple Watch desde la versión 1.3.',
           '**Requisitos y precio:** iOS 17 o posterior. 0,99 $ una vez en Estados Unidos, con Compartir en familia y sin suscripción; unos 4 GB, así que instala con Wi-Fi.',
           '**Privacidad y licencia:** según la política, las preguntas, la voz y los archivos se quedan en el dispositivo, con funciones de internet opcionales (tiempo, noticias, correo, chat de zona) que se pueden desactivar. No se encontró código fuente público.',
           '**Instalación:** App Store. Publicada por primera vez el 15 de noviembre de 2026; la App Store indica la versión 1.3, actualizada el 13 de diciembre de 2026, con 2 valoraciones en Estados Unidos en la comprobación.',
@@ -5581,9 +5536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
         content:
-          '**La RAM del iPhone determina el límite de tamaño del modelo, no la generación del chip.** Un iPhone de 6 GB (14 Pro, 15) puede ejecutar modelos 1.7B; un iPhone de 8 GB+ (15 Pro, serie 16, 16e, serie 17) puede ejecutar modelos 3B–4B. Modelos pequeños más nuevos que merece la pena probar junto a Phi-4 Mini: Gemma 4 E2B y E4B (Google, abril de 2026; unos 2.58 GB y 3.65 GB como archivos LiteRT-LM) y la serie pequeña Qwen3.5 (Alibaba, marzo de 2026; 0.8B, 2B, 4B y 9B, Apache 2.0 según el resumen de Artificial Analysis). PromptQuorum no tiene cifras de velocidad para ellos; Locally AI y Google AI Edge Gallery los incluyen directamente. Para el panorama más amplio de modelos en todo el hardware (no solo móvil), consulta [Los mejores LLM locales en 2026](/es/local-llms/best-local-llms).',
-        image: '/images/iphone-llm-apps-models-tier-es.svg',
-        imageCaption: 'Modelos de LLM local recomendados por nivel de RAM del iPhone, desde 4 GB hasta el iPhone 17 Pro con 12 GB',
+          '**La RAM del iPhone determina el límite de tamaño del modelo, no la generación del chip.** Un iPhone de 6 GB (14 Pro, 15) puede ejecutar modelos 1.7B; un iPhone de 8 GB+ (15 Pro, serie 16, 16e, serie 17) puede ejecutar modelos 3B–4B. Modelos pequeños más nuevos que merece la pena probar junto a Phi-4 Mini: Gemma 4 E2B y E4B (Google, 31 de marzo de 2026; unos 2.58 GB y 3.65 GB como archivos LiteRT-LM) y la serie pequeña Qwen3.5 (Alibaba, marzo de 2026; 0.8B, 2B, 4B y 9B, Apache 2.0 según el resumen de Artificial Analysis). PromptQuorum no tiene cifras de velocidad para ellos; Locally AI y Google AI Edge Gallery los incluyen directamente. Para el panorama más amplio de modelos en todo el hardware (no solo móvil), consulta [Los mejores LLM locales en 2026](/es/local-llms/best-local-llms).',
         columns: ['Nivel de iPhone (Año, RAM)', 'Modelo recomendado', 'Tamaño de descarga'],
         rows: [
           { 'Nivel de iPhone (Año, RAM)': 'iPhone 18 Pro / Pro Max (2026, ~12 GB según prensa)', 'Modelo recomendado': 'Empieza como con el 17 Pro; Apple no publica la RAM', 'Tamaño de descarga': '~2.0–3.7 GB' },
@@ -5597,7 +5550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para iPhones más antiguos de 6 GB, Qwen3 1.7B o SmolLM 2 1.7B (HuggingFace) son opciones sensatas en 2026; Qwen3.5 2B es una opción más nueva de la misma clase de tamaño. Modelos tan pequeños producen respuestas cortas coherentes (1–3 párrafos), pero tienen dificultades con el razonamiento de múltiples pasos. No instales Phi-4 Mini en un iPhone de 6 GB — nominalmente cabe, pero iOS cierra una app que supera su límite de memoria, que depende del dispositivo. Las páginas de producto de Apple no indican la RAM del iPhone: las cifras de RAM de aquí son especificaciones ampliamente difundidas, y los ~12 GB del 18 Pro proceden de informaciones de prensa.',
+            text: 'Para iPhones más antiguos de 6 GB, Qwen3 1.7B o SmolLM 2 1.7B (HuggingFace) son opciones sensatas en 2026; Qwen3.5 2B es una opción más nueva de la misma clase de tamaño. Modelos tan pequeños producen respuestas cortas coherentes (1–3 párrafos), pero tienen dificultades con el razonamiento de múltiples pasos. No instales Phi-4 Mini en un iPhone de 6 GB — nominalmente cabe, pero iOS cierra una app que supera su límite de memoria, que depende del dispositivo. Las páginas de producto de Apple no indican la RAM del iPhone: las cifras de RAM de aquí proceden de fichas de especificaciones de terceros (GSMArena), y los ~12 GB del iPhone 18 Pro, de un artículo de MacRumors del 9 de septiembre de 2026 que cita Xcode 27.',
           },
         ],
       },
@@ -5606,8 +5559,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Consumo de batería y throttling térmico',
         content:
           '**La inferencia LLM en dispositivo en iPhone es intensiva en CPU/GPU y genera calor.** La generación sostenida puede limitar el chip y drenar la batería rápido; PromptQuorum no ha medido el consumo.',
-        image: '/images/iphone-llm-apps-battery-thermal-es.svg',
-        imageCaption: 'Guía de batería y calor para LLM locales en iPhone: consumo, limitación térmica y consejos de refrigeración',
         items: [
           '**La generación sostenida puede provocar throttling térmico.** Cuando el chip se calienta, iOS reduce las velocidades de reloj y bajan los tokens/seg. Cuándo empieza y cuánta velocidad se pierde depende del teléfono, la carcasa, la carga y la temperatura ambiente; PromptQuorum no lo ha medido. Dejar que el teléfono se enfríe restaura la velocidad.',
           '**Mitigación:** mantén el iPhone boca arriba sobre una superficie dura (no en la mano ni en el bolsillo) durante sesiones de inferencia largas para permitir la disipación de calor. Una carcasa con disipador pasivo ayuda, pero raramente es necesaria para interacciones cortas.',
@@ -5626,8 +5577,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Shortcuts, Siri y carga lateral',
         content:
           '**La integración con iOS varía significativamente según la app.** Private LLM y Locally AI ofrecen Shortcuts; las notas de versión de PocketPal AI en el App Store mencionan Shortcuts (versión 1.11.7), y Google AI Edge Gallery y MLC Chat son apps de chat independientes sin integración con Shortcuts ni Siri mencionada en su README o en su ficha del App Store.',
-        image: '/images/iphone-llm-apps-ios-integration-es.svg',
-        imageCaption: 'Integración con iOS de las apps de LLM local para iPhone: compatibilidad con Shortcuts, Siri, código abierto y App Store',
         items: [
           '**Private LLM** se integra con Shortcuts y Siri, según el desarrollador, y puede pasar respuestas a apps compatibles con x-callback-url. La más integrada de forma nativa con iOS de las apps de chat de esta guía.',
           '**Locally AI** expone una acción de Shortcuts de forma gratuita y puede enviar un shortcut al propio modelo en dispositivo de Apple mediante su integración con el framework Foundation Models — con automatización de Shortcuts sin pagar, y su sitio web también indica integración con Siri (Hey, Locally AI).',
@@ -5641,7 +5590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Shortcut de Private LLM: resumir texto seleccionado',
-            text: '1. Entrada: el Share Sheet pasa el texto seleccionado al atajo como entrada del atajo.\n2. Acción: generación de texto de Private LLM (de las acciones de Shortcuts de la app Private LLM) → Prompt: "Resume el siguiente texto en tres puntos clave: [Entrada del atajo]" → elige un modelo instalado en la app.\n3. Acción: "Mostrar resultado" o "Copiar al portapapeles".\nActiva "Mostrar en Share Sheet" para ejecutarlo sobre el texto seleccionado en cualquier app con botón de compartir, sin conexión una vez descargado el modelo. Los nombres de las acciones siguen la descripción del desarrollador y pueden variar según la versión de la app.',
+            text: '1. Entrada: el Share Sheet pasa el texto seleccionado al atajo como entrada del atajo.\n2. Acción: generación de texto de Private LLM (de las acciones de Shortcuts de la app Private LLM) → Prompt: "Resume el siguiente texto en tres puntos clave: [Entrada del atajo]" → elige un modelo instalado en la app.\n3. Acción: "Mostrar resultado" o "Copiar al portapapeles".\nActiva "Mostrar en Share Sheet" para ejecutarlo sobre el texto seleccionado en cualquier app con botón de compartir, sin conexión una vez descargado el modelo. Según las preguntas frecuentes del desarrollador, iOS no permite que un atajo ejecute el modelo por completo en segundo plano: el acceso a la GPU en segundo plano de Apple solo se activa tras una interacción directa (toque o deslizamiento) dentro de la app; sin él, el modelo se limita a la CPU, que según el desarrollador es más de diez veces más lenta. Los nombres de las acciones siguen la descripción del desarrollador y pueden variar según la versión de la app.',
           },
           {
             label: 'Shortcut de Apple Intelligence: reescribir el tono',
@@ -5651,7 +5600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para uso manos libres al conducir o cocinar, Private LLM y Locally AI son, de las cinco apps de terceros de la comparación principal, las únicas cuyos desarrolladores indican integración con Siri, lo que permite usarlas sin tocar el teléfono. Apple Intelligence admite voz mediante Siri, pero solo para tareas del sistema (escritura, resúmenes, acciones de app) — no expone preguntas y respuestas generales como las apps de chat.',
+            text: 'Para uso manos libres (por ejemplo, al cocinar), Private LLM y Locally AI son, de las cinco apps de terceros de la comparación principal, las únicas cuyos desarrolladores indican integración con Siri, lo que permite usarlas sin tocar el teléfono. Apple Intelligence admite voz mediante Siri, pero solo para tareas del sistema (escritura, resúmenes, acciones de app) — no expone preguntas y respuestas generales como las apps de chat.',
           },
         ],
       },
@@ -5685,8 +5634,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [ficha del App Store](https://apps.apple.com/app/id6749645337) (v1.0.19, gratis, iOS 17.0+, Gemma 4, habilidades de agente, modo de razonamiento), [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) y la [página de Google sobre LiteRT-LM y Gemma 4](https://developers.google.com/edge/litert-lm/models/gemma-4) (tamaños de archivo y memoria de E2B/E4B, cifras del fabricante). Consultado el 2026-12-26.',
           'MLC Chat / proyecto MLC LLM — [ficha del App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6, 27 sep 2024, historial de versiones), [llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) y [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (repositorio del motor). Consultado el 2026-12-26.',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: "temporalmente no disponible" en TestFlight y App Store; versión 1.4.3 del 27 ene 2025; último push el 30 ene 2026; comentario del desarrollador del 19 nov 2025 en el [issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) y la [reseña de LLM Farm de PromptQuorum](/es/power-local-llm/llm-farm-review). Consultado el 2026-12-26.',
-          'Apple Intelligence y modelos de base en dispositivo — [Apple Machine Learning Research](https://machinelearning.apple.com), la [guía para desarrolladores Novedades de iOS 27](https://developer.apple.com/wwdc26/guides/ios/) (framework Foundation Models) y la [página del iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro, Neural Engine de 16 núcleos dual, beta de Siri AI, sin cifra de RAM) y la [página del iPhone Duo](https://www.apple.com/iphone-duo/). Consultado el 2026-12-26.',
+          'Apple Intelligence y modelos de base en dispositivo — [Apple Machine Learning Research sobre la tercera generación de Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), la [guía para desarrolladores Novedades de iOS 27](https://developer.apple.com/wwdc26/guides/ios/) (framework Foundation Models) y la [página del iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro, Neural Engine de 16 núcleos dual, beta de Siri AI y su nota sobre idiomas, sin cifra de RAM) y la [página del iPhone Duo](https://www.apple.com/iphone-duo/). Consultado el 2026-12-26.',
           'Serie pequeña Qwen3.5 (0.8B–9B, marzo de 2026) — [resumen de Artificial Analysis](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'Fecha de lanzamiento de Gemma 4 — [registro de versiones de Gemma](https://ai.google.dev/gemma/docs/releases) de Google DeepMind (Gemma 4: 31 de marzo de 2026). RAM del iPhone 18 Pro — [MacRumors, 9 de septiembre de 2026](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (RAM hallada en Xcode 27). Consultado el 2026-12-26. Las demás cifras de RAM de iPhone son datos de terceros, no publicados por Apple: páginas de especificaciones de [GSMArena](https://www.gsmarena.com).',
           'Shortcuts y LM Link — la [guía de la acción «Usar modelo»](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv) de Apple (opciones de modelo: en dispositivo, Private Cloud Compute y ChatGPT) y la [guía de LM Link en Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) de LM Studio (enlace cifrado de extremo a extremo; requiere una cuenta de LM Studio y conexión a internet para configurarlo). Comprobado el 2026-12-26.',
         ],
       },
@@ -5712,7 +5662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar Siri con un modelo local?',
-            a: 'Sí, con Private LLM ($4.99 de pago único). El desarrollador afirma que se integra directamente con Siri y Shortcuts, de modo que un prompt puede enviarse al modelo en dispositivo sin conexión a internet. Locally AI también indica integración con Siri en su sitio web (Hey, Locally AI) y admite automatización con Shortcuts; PocketPal AI, Google AI Edge Gallery y MLC Chat no mencionan integración de voz con Siri. Apple Intelligence se integra con Siri, pero solo para tareas del sistema (escritura, resúmenes, acciones de app), no para preguntas y respuestas generales; Siri AI es una función beta independiente de iOS 27, primero en inglés y sin disponibilidad inicial en la UE.',
+            a: 'Sí, con Private LLM ($4.99 de pago único). El desarrollador afirma que se integra directamente con Siri y Shortcuts, de modo que un prompt puede enviarse al modelo en dispositivo sin conexión a internet. Locally AI también indica integración con Siri en su sitio web (Hey, Locally AI) y admite automatización con Shortcuts; PocketPal AI, Google AI Edge Gallery y MLC Chat no mencionan integración de voz con Siri. Apple Intelligence se integra con Siri, pero solo para tareas del sistema (escritura, resúmenes, acciones de app), no para preguntas y respuestas generales; Siri AI es una función beta independiente de iOS 27, con un conjunto limitado de idiomas al principio y sin disponibilidad inicial en la UE.',
           },
           {
             q: '¿Estas apps funcionan en iPhone SE o iPhones más antiguos?',
@@ -5732,7 +5682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar IA local en iOS Shortcuts?',
-            a: 'Sí, mediante Private LLM (sus acciones de Shortcuts), Locally AI (una acción de Shortcuts gratuita) o Apple Intelligence (acción "Usar modelo", desde iOS 26). Las notas de versión de PocketPal AI en el App Store mencionan Shortcuts (versión 1.11.7); Google AI Edge Gallery y MLC Chat no mencionan acciones de Shortcuts. De las cinco apps de terceros de la comparación principal, Locally AI es la única opción gratuita que indica tanto soporte de Shortcuts como acceso al propio modelo en dispositivo de Apple.',
+            a: 'Sí, mediante Private LLM (sus acciones de Shortcuts), Locally AI (una acción de Shortcuts gratuita) o Apple Intelligence (acción "Usar modelo", desde iOS 26). Las notas de versión de PocketPal AI en el App Store mencionan Shortcuts (versión 1.11.7); Google AI Edge Gallery y MLC Chat no mencionan acciones de Shortcuts. De las cinco apps de terceros de la comparación principal, Locally AI es la única opción gratuita que indica tanto soporte de Shortcuts como acceso al propio modelo en dispositivo de Apple (las apps añadidas, como Reins, Vanta y OpenClient, también ofrecen el modelo de Apple).',
           },
           {
             q: '¿Cómo se compara la IA local con la app de ChatGPT en iPhone?',
@@ -5748,7 +5698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puede el iPhone Duo o el iPhone 18 Pro ejecutar un LLM local sin conexión?',
-            a: 'En principio sí: ambos usan el chip A20 Pro de Apple, y las apps de esta guía funcionan en cualquier iPhone que cumpla su versión mínima de iOS. Lo que decide el tamaño del modelo es la RAM, y las páginas del iPhone 18 Pro y del iPhone Duo de Apple no indican una cifra de RAM; informaciones de prensa sitúan el iPhone 18 Pro en 12 GB, algo que no está confirmado. PromptQuorum no tiene velocidades medidas para ninguno de los dos teléfonos. Instala PocketPal AI y ejecuta su benchmark integrado para ver lo que realmente hace tu teléfono.',
+            a: 'En principio sí: ambos usan el chip A20 Pro de Apple, y las apps de esta guía funcionan en cualquier iPhone que cumpla su versión mínima de iOS. Lo que decide el tamaño del modelo es la RAM, y las páginas del iPhone 18 Pro y del iPhone Duo de Apple no indican una cifra de RAM; MacRumors informó el 9 de septiembre de 2026, citando Xcode 27, de que el iPhone 18 Pro tiene 12 GB, pero Apple no lo ha confirmado. PromptQuorum no tiene velocidades medidas para ninguno de los dos teléfonos. Instala PocketPal AI y ejecuta su benchmark integrado para ver lo que realmente hace tu teléfono.',
           },
           {
             q: '¿Funcionan estas apps en el iPad?',
@@ -5760,7 +5710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hay una app de Ollama para iPhone?',
-            a: 'La página de descargas de Ollama indica macOS, Windows y Linux, y ninguna app para iPhone. Para usar modelos de Ollama o LM Studio desde un iPhone, ejecuta el servidor en un Mac o PC y conéctate desde una app cliente; Locally AI ofrece LM Link, que LM Studio describe como una conexión cifrada con LM Studio en un Mac. Para modelos que se ejecutan por completo en el teléfono, usa las apps de esta guía.',
+            a: 'La página de descargas de Ollama indica macOS, Windows y Linux, y ninguna app para iPhone. Para usar modelos de Ollama o LM Studio desde un iPhone, ejecuta el servidor en un Mac o PC y conéctate desde una app cliente; Locally AI ofrece LM Link, que LM Studio describe como una conexión cifrada con LM Studio en tu equipo. Para modelos que se ejecutan por completo en el teléfono, usa las apps de esta guía.',
           },
           {
             q: '¿Debería descargar Gemma 4 o Phi-4 Mini?',
@@ -5789,7 +5739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Los mejores LLM locales en 2026](/es/local-llms/best-local-llms) — panorama más amplio de modelos que cubre todos los niveles de hardware, no solo móvil.',
           '[Crea un asistente de voz local en tu teléfono: Whisper + LLM local](/es/power-local-llm/voice-assistant-local-mobile-offline) — extiende estas apps con entrada/salida de voz sin conexión.',
           '[La mejor app de IA local para PCs de gama baja](/es/power-local-llm/best-local-ai-app-low-end-pc) — alternativa de escritorio para usuarios que quieren conectarse de forma remota a una máquina doméstica más potente.',
-          '[Reseña de Enclave AI 2026](/es/power-local-llm/enclave-ai-review) — un análisis más detallado de Enclave AI, una app de asistente de IA en dispositivo para iPhone, iPad y Mac con interacción con documentos y automatización con Siri/Shortcuts.',
+          '[Reseña de Enclave AI](/es/power-local-llm/enclave-ai-review) — un análisis más detallado de Enclave AI, una app de asistente de IA en dispositivo para iPhone, iPad y Mac con interacción con documentos y automatización con Siri/Shortcuts. La ficha de App Store exige iOS 27.0 o posterior.',
           '[Directorio de software LLM local 2026](/es/directory) — directorio de todas las herramientas LLM local que merece la pena conocer en todas las plataformas.',
         ],
       },
@@ -5862,7 +5812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — 무료, LM Studio 팀 제공, v1.67.0 (2026년 11월 4일). Apple MLX 엔진, Shortcuts 지원, Apple Foundation Models 접근.',
           'Google AI Edge Gallery — 무료, Google 제공, v1.0.19 (2026년 12월 17일). Gemma 4, 에이전트 스킬, 사고 모드, 이미지 및 오디오 입력.',
           'MLC Chat — 무료, MLC LLM 프로젝트. Metal 가속이지만 iPhone 앱은 v1.6 (2024년 9월 27일) 이후 업데이트가 없으므로 유지보수되지 않을 수 있다고 보십시오.',
-          'Apple Intelligence — 시스템 내장, 독립 앱 아님. 작문 지원과 알림 요약 같은 시스템 기능을 뒷받침하는 기기 내 ~3B 모델.',
+          'Apple Intelligence — 시스템 내장, 독립 앱 아님. 작문 지원과 알림 요약 같은 시스템 기능을 Apple의 기기 내 모델(30억 매개변수 밀집 모델과, 가장 강력한 Apple 실리콘에서는 200억 매개변수 희소 모델; Apple, 2026년 6월)이 뒷받침합니다.',
           'iPhone 16 Pro / 17 Pro 권장 모델: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB). 더 새로운 선택지: Gemma 4 E2B/E4B, Qwen3.5 4B.',
           '구형 iPhone (14 Pro): Qwen3 1.7B 또는 SmolLM 2 1.7B — 6 GB RAM에 맞습니다.',
         ],
@@ -5917,11 +5867,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI가 권장하는 무료 기본 선택입니다.** 오픈 소스(MIT), App Store 설치, Hugging Face의 모든 GGUF 모델 지원. 로컬 채팅에는 계정이 필요 없으며(README), 프리미엄 Pals와 "PocketPal Plus"는 선택적 인앱 구매입니다. 대부분의 iPhone 사용자에게 권장하는 출발점입니다.',
           '**Private LLM은 유료 선택입니다 ($4.99 일회 구매, 구독 없음).** 한 번 구매로 iPhone, iPad, Mac을 모두 사용할 수 있고 가족 공유는 최대 6명까지 확장됩니다. 큐레이션된 모델 라이브러리를 갖추었으며, 개발사에 따르면 Siri 및 Shortcuts와 연동됩니다.',
           '**Locally AI는 LM Studio 팀이 개발한 무료 MLX 기반 대안입니다.** Apple MLX에서 Llama, Gemma(Gemma 4 포함), Qwen, DeepSeek 모델을 실행하고, iOS Shortcuts와 함께 작동하며, Apple 자체의 기기 내 파운데이션 모델을 채팅 인터페이스로 노출할 수 있습니다.',
-          '**Google AI Edge Gallery는 iPhone용 Google의 무료 Gemma 4 앱입니다.** 사고 모드, 에이전트 스킬, 이미지·오디오 입력을 제공하며, 모델은 GGUF가 아닌 LiteRT-LM 형식으로 실행됩니다. Google은 이 앱을 여전히 활발히 개발 중이라고 설명합니다.',
+          '**Google AI Edge Gallery는 iPhone용 Google의 무료 Gemma 4 앱입니다.** 사고 모드, 에이전트 스킬, 이미지·오디오 입력을 제공하며, 모델은 GGUF가 아닌 LiteRT-LM 형식으로 실행됩니다. Google의 README는 이 앱을 실험적 베타 릴리스라고 설명합니다.',
           '**MemoryAI는 편집 가능한 메모리와 PIN 잠금 키즈 모드를 갖춘 무료 오프라인 채팅 앱입니다(주요 비교 이후 추가).** 문서 질의응답, 핸즈프리 음성, Hugging Face의 GGUF 가져오기를 지원합니다. App Store에는 1.0.96이 게재되어 있고, 공개 소스 코드는 찾지 못했으며, PromptQuorum의 속도 수치는 없습니다.',
           '**MLC Chat은 Metal 가속이지만 iPhone에서는 정체되어 있습니다.** App Store 빌드는 2024년 9월 27일의 v1.6 이후 업데이트되지 않았으므로 모델 라이브러리가 Phi-4 Mini와 Gemma 3 이전 수준입니다. MLC LLM 엔진 자체는 GitHub에서 여전히 활발합니다.',
           '**LLM Farm은 현재 App Store와 TestFlight에 없습니다.** 자체 README는 "일시적으로 이용 불가"라고 설명합니다. 여전히 오픈 소스이며 Xcode로 소스 코드에서 빌드할 수 있지만, 마지막 릴리스는 2025년 1월의 1.4.3이고 마지막 코드 푸시는 2026년 1월 30일입니다.',
-          '**Apple Intelligence는 기기 내에 있지만 독립 앱이 아닙니다.** Apple의 ~3B 파운데이션 모델이 시스템 기능(작문 도구, 알림 요약)을 지원합니다. iOS 26부터 서드파티 앱은 Foundation Models 프레임워크로 이를 호출할 수 있고, Shortcuts는 "모델 사용" 작업으로 프롬프트를 보낼 수 있습니다.',
+          '**Apple Intelligence는 기기 내에 있지만 독립 앱이 아닙니다.** Apple의 기기 내 파운데이션 모델(30억 매개변수 밀집 모델과, 가장 강력한 Apple 실리콘에서는 요청마다 10억~40억 매개변수를 활성화하는 200억 매개변수 희소 모델, Apple의 2026년 6월 발표 기준)이 시스템 기능(작문 도구, 알림 요약)을 지원합니다. iOS 26부터 서드파티 앱은 Foundation Models 프레임워크로 이를 호출할 수 있고, Shortcuts는 "모델 사용" 작업으로 프롬프트를 보낼 수 있습니다.',
           '**iPhone 16 Pro / 17 Pro 권장 모델: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB).** Gemma 4 E2B/E4B와 Qwen3.5 4B는 더 새로운 대안이지만 PromptQuorum의 속도 수치는 아직 없습니다. 6 GB RAM의 구형 iPhone(iPhone 14 Pro): Qwen3 1.7B 또는 SmolLM 2 1.7B.',
         ],
       },
@@ -5936,7 +5886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델 크기별 최소 iPhone:** 1.7B: 6 GB (iPhone 14 Pro); 3B–4B: 8 GB 이상의 모든 iPhone (15 Pro, 16 시리즈, 16e, 17 시리즈, 18 Pro).',
           '**권장 무료 앱:** PocketPal AI — App Store, 오픈 소스, 모델 유연성.',
           '**유료 선택:** Private LLM — $4.99 일회 구매 (iPhone + iPad + Mac), Shortcuts + Siri 지원.',
-          '**오프라인:** 모델을 다운로드하면 여섯 가지 모두 기기 내 채팅이 WiFi 없이 작동합니다. 실시간 데이터를 가져오는 기능(예: Google AI Edge Gallery의 Wikipedia 및 지도 스킬, Locally AI의 선택적 LM Link)은 연결이 필요합니다. PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery의 README 또는 목록에 따르면 기기 내 채팅에는 클라우드 호출이 없으며(MLC Chat과 LLM Farm은 미검증), Apple Intelligence는 Private Cloud Compute를 사용할 수 있습니다.',
+          '**오프라인:** 모델을 다운로드하면 여섯 가지 모두 기기 내 채팅이 WiFi 없이 작동합니다. 실시간 데이터를 가져오는 기능(예: Google AI Edge Gallery의 Wikipedia 및 지도 스킬, Locally AI의 선택적 LM Link)은 연결이 필요합니다. PocketPal AI, Private LLM, Locally AI의 README 또는 목록에 따르면 기기 내 채팅에는 클라우드 호출이 없습니다(MLC Chat과 LLM Farm은 미검증). Google AI Edge Gallery의 README는 인터넷이 필요하지 않다고 밝히지만, App Store 라벨에는 기기 ID, 사용 데이터, 진단 데이터가 나열되어 있습니다(일부는 사용자와 연결됨). Apple Intelligence는 Private Cloud Compute를 사용할 수 있습니다.',
         ],
       },
       whichApp: {
@@ -5992,10 +5942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'iPhone 앱 비교표',
         content:
-          '**주요 여섯 가지 선택지는 대부분의 사용자에게 중요한 세 가지 축에서 차이가 납니다: 비용, 모델 유연성, iOS 통합.** 가격과 버전은 2026-12-26에 미국 App Store 목록과 프로젝트 페이지에서 확인했습니다.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-ko.webp',
-        imageCaption:
-          'iPhone 로컬 LLM 앱 비교: PocketPal AI, Private LLM 등의 비용, 속도, 연동 기능',
+          '**주요 여섯 가지 선택지는 대부분의 사용자에게 중요한 세 가지 축에서 차이가 납니다: 비용, 모델 유연성, iOS 통합.** 가격과 버전은 2026-12-26에 미국 App Store 목록과 프로젝트 페이지에서 확인했습니다. 표에는 현재 App Store에 없는 LLM Farm과 나중에 추가한 앱 세 가지(MemoryAI, fullmoon, Polyaura Cloak)도 실려 있습니다.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6011,11 +5958,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '앱': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', '비용': '무료 (MIT) + 선택적 인앱 구매', '개인 정보 보호': '기기 내 채팅, 계정 불필요 (README)', '이상적인 대상': '대부분을 위한 무료 기본 선택' },
           { '앱': '[Private LLM](https://privatellm.app)', '비용': '$4.99 일회 구매', '개인 정보 보호': '기기 내 처리, 계정·추적 없음 (개발사)', '이상적인 대상': 'Shortcuts + Siri 통합' },
           { '앱': '[Locally AI](https://lmstudio.ai/locally)', '비용': '무료 (LM Studio 팀)', '개인 정보 보호': '기기 내 처리, 데이터 수집 없음 (스토어 목록)', '이상적인 대상': 'MLX + Shortcuts, LM Studio 연동' },
-          { '앱': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', '비용': '무료 (Google)', '개인 정보 보호': '다운로드 후 기기 내 처리, 라벨에 진단 데이터 (목록 기준)', '이상적인 대상': 'Gemma 4, 사고 모드, 에이전트 스킬' },
+          { '앱': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', '비용': '무료 (Google)', '개인 정보 보호': '다운로드 후 기기 내 처리, 라벨에 기기 ID와 진단 데이터', '이상적인 대상': 'Gemma 4, 사고 모드, 에이전트 스킬' },
           { '앱': '[MLC Chat](https://llm.mlc.ai)', '비용': '무료 (오픈 소스)', '개인 정보 보호': '로컬 추론 (프로젝트 문서, 미검증)', '이상적인 대상': 'MLC LLM 도구 체인 사용자 (iOS 앱 정체)' },
           { '앱': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', '비용': '무료 (소스 빌드)', '개인 정보 보호': '로컬 추론 (프로젝트 문서, 미검증)', '이상적인 대상': '개발자 (App Store 없음, 오래됨)' },
           { '앱': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', '비용': '무료 (iOS 내장)', '개인 정보 보호': '로컬 + Private Cloud Compute (Apple)', '이상적인 대상': '작문 지원, 알림 요약' },
-          { '앱': '[MemoryAI](/ko/power-local-llm/memoryai-review)', '비용': '무료; 광고와 인앱 구매 없음', '개인 정보 보호': '내려받은 뒤 기기 안에서 동작; 사용 이벤트와 충돌 보고서 전송', '이상적인 대상': '문서, 편집 가능한 메모리, 키즈 모드' },
+          { '앱': '[MemoryAI](/ko/power-local-llm/memoryai-review)', '비용': '무료; 광고와 인앱 구매 없음', '개인 정보 보호': '기본적으로 기기 안에서 동작; 사용 이벤트와 충돌 보고서 전송', '이상적인 대상': '문서, 편집 가능한 메모리, 키즈 모드' },
           { '앱': '[fullmoon](/ko/power-local-llm/fullmoon-review)', '비용': '무료(MIT)', '개인 정보 보호': '개발사 설명상 기기 내; 방침은 모순', '이상적인 대상': '간단한 오프라인 채팅; 2025년 1월 이후 릴리스 없음' },
           { '앱': '[Polyaura Cloak](/ko/power-local-llm/cloak-local-ai-review)', '비용': '1회 구매(₩33,000, 한국 스토어); 구독 없음', '개인 정보 보호': '모델을 내려받은 뒤 기기 안에서 동작; 선택 설문과 직접 켜는 사용 횟수', '이상적인 대상': '설정 없는 채팅, 음성 메모, Recap' },
         ],
@@ -6074,20 +6021,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: LM Studio의 무료 MLX 앱',
         content:
-          '**Locally AI는 LM Studio 팀이 개발한 (Element Labs Inc 명의로 등록) 무료 채팅 앱(목록에 따르면 데이터를 수집하지 않음)으로, llama.cpp 대신 Apple 자체의 MLX 프레임워크를 기반으로 합니다.** Apple의 기기 내 파운데이션 모델을 채팅 인터페이스로 노출하는 비교한 여섯 앱 가운데 유일한 앱입니다. 전체 리뷰: [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review).',
+          '**Locally AI는 LM Studio 팀이 개발한 (Element Labs Inc 명의로 등록) 무료 채팅 앱(목록에 따르면 데이터를 수집하지 않음)으로, llama.cpp 대신 Apple 자체의 MLX 프레임워크를 기반으로 합니다.** Apple의 기기 내 파운데이션 모델을 채팅 인터페이스로 노출하는 비교한 여섯 앱 가운데 유일한 앱입니다(아래에 추가한 Reins, Vanta, OpenClient 같은 앱도 제공합니다). 전체 리뷰: [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review).',
         items: [
           '**무엇인가:** 추론에 Apple MLX를 사용하는 iOS/iPadOS/macOS 앱으로, 데스크톱 LM Studio 앱을 만든 팀이 개발합니다.',
           '**설치:** App Store → "Locally AI". 무료, 인앱 구매 없음(목록 기준), 계정 불필요(목록 기준), 오프라인 실행.',
           '**버전과 마지막 업데이트:** v1.67.0, 2026년 11월 4일 릴리스 (App Store 버전 기록). 이전 릴리스는 1.66.0(10월 15일)과 1.65.0(2026년 9월 14일)이었으며, 3개월 이내이므로 오래됨 경고는 없습니다.',
-          '**모델 라이브러리:** Llama 3.2, Gemma 2/3/4, Qwen 3 및 3.5, DeepSeek, LFM 2.5, Bonsai, Apple Foundation Models — MLC Chat보다 더 넓고 최신인 카탈로그.',
+          '**모델 라이브러리:** Llama 3.2, Gemma 2/3/4, Qwen 3 및 3.5, DeepSeek, LFM (버전 1.67.0에서 LFM 3 추가), Bonsai, Apple Foundation Models — MLC Chat보다 더 넓고 최신인 카탈로그.',
           '**iOS Shortcuts:** Shortcuts 작업을 제공하며, Private LLM의 자동화 지원과 동등한 수준을 무료로 제공합니다.',
-          '**LM Link:** Mac에서 실행 중인 LM Studio가 종단 간 암호화 연결이라고 설명하는 방식으로 연동하는 선택적 기능으로, 필요할 때 iPhone 앱이 홈 머신의 더 큰 모델로 작업을 넘길 수 있게 합니다.',
+          '**LM Link:** 컴퓨터에서 실행 중인 LM Studio가 종단 간 암호화 연결이라고 설명하는 방식으로 연동하는 선택적 기능으로, 필요할 때 iPhone 앱이 홈 머신의 더 큰 모델로 작업을 넘길 수 있게 합니다.',
           '**요구 사항:** iOS/iPadOS 18.1 이상 (Mac 버전은 macOS 26.0 이상).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '비교한 여섯 앱 가운데 Locally AI는 Apple 자체의 기기 내 파운데이션 모델을 일반적인 채팅 창 뒤에 배치할 수 있는 유일한 앱입니다 — 작문 도구 메뉴를 뒤지지 않고 Apple Intelligence의 모델이 무엇을 할 수 있는지 테스트하고 싶을 때 유용합니다. 서드파티 GGUF 수준의 유연성이 필요하다면 PocketPal AI가 여전히 더 큰 모델 카탈로그를 보유하고 있습니다.',
+            text: '비교한 여섯 앱 가운데 Locally AI는 Apple 자체의 기기 내 파운데이션 모델을 일반적인 채팅 창 뒤에 배치할 수 있는 유일한 앱입니다(추가한 Reins, Vanta, OpenClient 같은 앱도 제공합니다) — 작문 도구 메뉴를 뒤지지 않고 Apple Intelligence의 모델이 무엇을 할 수 있는지 테스트하고 싶을 때 유용합니다. 서드파티 GGUF 수준의 유연성이 필요하다면 PocketPal AI가 여전히 더 큰 모델 카탈로그를 보유하고 있습니다.',
           },
         ],
       },
@@ -6095,7 +6042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery: Google의 무료 Gemma 4 앱',
         content:
-          '**Google AI Edge Gallery는 Gemma 4 모델을 폰에서 실행하기 위한 Google의 무료 앱이며, iPhone App Store에서 이용할 수 있습니다.** 스토어 목록에는 사고 모드를 갖춘 AI 채팅, 에이전트 스킬, 이미지 및 오디오 입력, 모델 벤치마킹이 표시됩니다. Google은 이 앱이 활발히 개발 중이라고 밝힙니다. 전체 리뷰: [Google AI Edge Gallery 리뷰](/ko/power-local-llm/google-ai-edge-gallery-review).',
+          '**Google AI Edge Gallery는 Gemma 4 모델을 폰에서 실행하기 위한 Google의 무료 앱이며, iPhone App Store에서 이용할 수 있습니다.** 스토어 목록에는 사고 모드를 갖춘 AI 채팅, 에이전트 스킬, 이미지 및 오디오 입력, 모델 벤치마킹이 표시됩니다. Google의 README는 이 앱을 실험적 베타 릴리스라고 설명합니다. 전체 리뷰: [Google AI Edge Gallery 리뷰](/ko/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**무엇인가:** Google의 LiteRT-LM 런타임 기반의 Google 기기 내 AI 쇼케이스 앱. 무료이며 인앱 구매는 목록에 없습니다.',
           '**설치:** App Store → "Google AI Edge Gallery". iOS 17.0 이상이 필요합니다. 모델은 앱 안에서 별도로 다운로드합니다.',
@@ -6155,11 +6102,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence: 시스템 내장 기기 내 AI',
         content:
-          '**Apple Intelligence는 iPhone 15 Pro 이상 (iPhone 15 Pro 세대, 보도상 8 GB RAM이며 Apple은 RAM을 공개하지 않음)에서 Apple 자체의 ~3B 파운데이션 모델을 기기 내에서 실행합니다.** 기본적으로 채팅 앱이 아니며, Apple에 따르면 그 바탕이 되는 모델은 글 작성과 다듬기, 알림 요약, 앱 내 동작에 맞게 조정되어 있습니다. iOS 26부터 Apple의 Foundation Models 프레임워크로 서드파티 개발자가 같은 기기 내 모델을 직접 호출할 수 있으며, Locally AI 같은 앱은 이를 이용해 그 위에 실제 채팅 인터페이스를 제공합니다. iOS 27은 프레임워크를 확장합니다: Apple의 개발자 가이드에 따르면 앱은 Apple 자체 모델과 클라우드 모델을 포함해 언어 모델 프로토콜을 따르는 모든 언어 모델을 사용할 수 있습니다.',
+          '**Apple Intelligence는 iPhone 15 Pro 이상 (iPhone 15 Pro 세대, 보도상 8 GB RAM이며 Apple은 RAM을 공개하지 않음)에서 Apple의 기기 내 파운데이션 모델을 실행합니다. 모델은 30억 매개변수 밀집 모델과, 가장 강력한 Apple 실리콘에서는 요청마다 10억~40억 매개변수를 활성화하는 200억 매개변수 희소 모델입니다(Apple의 2026년 6월 발표 기준).** Apple은 어떤 iPhone이 더 큰 모델을 실행하는지 밝히지 않았습니다. 기본적으로 채팅 앱이 아니며, Apple에 따르면 그 바탕이 되는 모델은 글 작성과 다듬기, 알림 요약, 앱 내 동작에 맞게 조정되어 있습니다. iOS 26부터 Apple의 Foundation Models 프레임워크로 서드파티 개발자가 같은 기기 내 모델을 직접 호출할 수 있으며, Locally AI 같은 앱은 이를 이용해 그 위에 실제 채팅 인터페이스를 제공합니다. iOS 27은 프레임워크를 확장합니다: Apple의 개발자 가이드에 따르면 앱은 Apple 자체 모델과 클라우드 모델을 포함해 언어 모델 프로토콜을 따르는 모든 언어 모델을 사용할 수 있습니다.',
         items: [
           '**위치:** iOS 18+에 통합 (Foundation Models 프레임워크는 iOS 26에서 추가). 설정 → Apple Intelligence 및 Siri에서 활성화합니다.',
           '**하드웨어 요구 사항:** iPhone 15 Pro / 15 Pro Max, iPhone 16 시리즈, iPhone 16e, iPhone 17 시리즈, 그리고 2026년 iPhone 18 Pro, 18 Pro Max, iPhone Duo (A20 Pro). 이전 iPhone (14 이하)은 Apple Intelligence를 지원하지 않습니다. 구매 전에 iOS 27의 Apple 최신 호환 목록을 확인하십시오.',
-          '**Siri AI (iOS 27):** Apple은 Siri AI가 iOS 27에서 베타로 제공되며, 영어를 먼저 지원하고, iOS에서는 처음에 EU에서 이용할 수 없으며, 일부 서버 측 기능에는 일일 사용 한도가 적용된다고 설명합니다. 이 가이드의 기기 내 채팅 앱과는 별개입니다.',
+          '**Siri AI (iOS 27):** Apple은 Siri AI가 iOS 27에서 베타로 제공되며, 초기에는 제한된 언어만 지원하고(Apple의 각주에는 중국어(번체), 영어, 프랑스어, 일본어, 한국어, 노르웨이어, 포르투갈어, 스페인어, 튀르키예어, 베트남어가 나열됨), iOS에서는 처음에 EU에서 이용할 수 없으며, 일부 서버 측 기능에는 일일 사용 한도가 적용된다고 설명합니다. 이 가이드의 기기 내 채팅 앱과는 별개입니다.',
           '**시스템 기능:** 작문 도구(작성, 개선, 요약), 알림 요약, Genmoji.',
           '**Foundation Models 프레임워크 (iOS 26+):** 몇 줄의 코드로 같은 기기 내 모델에 직접 접근하게 해 주는 네이티브 Swift API — Locally AI가 이를 채팅 옵션으로 제공하는 방식이며, Shortcuts의 "모델 사용" 작업이 프롬프트를 이 모델, Private Cloud Compute, 또는 ChatGPT로 보낼 수 있는 방식이기도 합니다.',
           '**Private Cloud Compute:** 기기 내 모델의 능력을 넘는 작업의 경우 Apple Intelligence는 요청을 Private Cloud Compute (PCC)로 보낼 수 있습니다 — Apple이 사용자 데이터를 보관하지 않는다고 밝히는 더 큰 모델을 실행하는 Apple 운영 서버입니다. 기기에서 사용할 수 있는 설정은 Apple의 Apple Intelligence 및 개인정보 보호 문서를 참고하십시오.',
@@ -6181,7 +6128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델 라이브러리:** 모델은 앱 안에서 내려받으며(개발사의 모델 페이지에 따르면 첫 다운로드는 약 0.8GB이며, RAM 6GB 이상의 iPhone에서는 약 2.6GB입니다), Hugging Face에서 직접 만든 GGUF 파일을 가져올 수 있습니다. 추론 엔진은 llama.cpp와 Google의 LiteRT 두 가지를 씁니다.',
           '**기능:** 문서 질의응답, 열어서 편집·삭제할 수 있는 에이전트 메모리, 핸즈프리 음성(기기 내 음성 입력과 읽어주기), 비전 모델을 이용한 이미지 이해, 부모 PIN으로 잠그는 키즈 모드.',
           '**요구 사항과 가격:** iOS 16.4 이상. 무료이며 광고, 구독, 인앱 구매가 없습니다.',
-          '**개인정보와 라이선스:** 모델을 내려받은 뒤에는 채팅, 문서, 메모리가 기기에 남습니다. 앱은 사용 이벤트와 충돌 보고서를 전송하며(개발자에 따르면 채팅 내용은 포함되지 않음). 공개 소스 코드는 찾지 못했습니다.',
+          '**개인정보와 라이선스:** 모델을 내려받은 뒤에는 채팅, 문서, 메모리가 기기에 남습니다. 다만 선택 기능을 켜면 예외입니다: 웹 검색(검색어가 You.com 또는 Wikipedia로 전송됨), 사용자 컴퓨터의 모델, iCloud 백업. 앱은 사용 이벤트와 충돌 보고서를 전송합니다(개발자에 따르면 채팅 내용은 포함되지 않음). 공개 소스 코드는 찾지 못했습니다.',
           '**설치 경로:** App Store. 2026년 3월 30일에 처음 출시된 비교적 새로운 앱입니다. App Store에는 1.0.96이 게재되어 있습니다.',
         ],
         callouts: [
@@ -6255,7 +6202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky는 작은 로컬 AI 모델을 4 GB 다운로드에 담은 0.99달러짜리 iPhone·iPad·Mac 어시스턴트입니다.** 주요 비교 이후에 추가되었으므로 속도 수치에 포함되어 있지 않으며 PromptQuorum도 테스트하지 않았습니다.',
         items: [
           '**내장된 것:** 개발사에 따르면 Qwen3 0.6B, 음성, 오프라인 백과사전이 들어 있어 설치 직후부터 비행기 모드에서도 답합니다. 더 큰 모델(Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B)은 선택 다운로드이며, 이미 가진 .gguf 파일도 추가할 수 있습니다.',
-          '**기능:** 음성 질문과 음성 답변, 오프라인 번역, 카메라로 식물·동물 식별, 블루투스로 주변 사람에게 메시지 보내기, 캘린더·미리 알림·메모, 그리고 버전 1.2부터 Apple Watch 앱이 있습니다.',
+          '**기능:** 음성 질문과 음성 답변, 오프라인 번역, 카메라로 식물·동물 식별, 블루투스로 주변 사람에게 메시지 보내기, 캘린더·미리 알림·메모, 그리고 버전 1.3부터 Apple Watch 앱이 있습니다.',
           '**요구 사항과 가격:** iOS 17 이상입니다. 미국에서 일회성 0.99달러이며 가족 공유를 지원하고 구독이 없습니다. 약 4 GB이므로 Wi-Fi로 설치하십시오.',
           '**개인정보와 라이선스:** 정책에 따르면 질문, 음성, 파일은 기기에 남으며, 끌 수 있는 선택적 인터넷 기능(날씨, 뉴스, 이메일, 지역 채팅)이 있습니다. 공개 소스 코드는 찾지 못했습니다.',
           '**설치 경로:** App Store. 2026년 11월 15일에 처음 출시되었으며, App Store에는 버전 1.3(2026년 12월 13일 업데이트)이 표시되고 확인 시점의 미국 평점은 2건이었습니다.',
@@ -6545,10 +6492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
         content:
-          '**모델 크기의 상한을 정하는 것은 칩 세대가 아니라 iPhone의 RAM입니다.** 6 GB iPhone (14 Pro, 15)은 1.7B 모델을 실행할 수 있고, 8 GB 이상 iPhone (15 Pro, 16 시리즈, 16e, 17 시리즈)은 3B–4B 모델을 실행할 수 있습니다. Phi-4 Mini와 함께 시도해 볼 만한 더 새로운 소형 모델: Gemma 4 E2B와 E4B (Google, 2026년 4월; LiteRT-LM 파일로 약 2.58 GB와 3.65 GB), 그리고 Qwen3.5 소형 시리즈 (Alibaba, 2026년 3월; 0.8B, 2B, 4B, 9B, Artificial Analysis 요약에 따르면 Apache 2.0). PromptQuorum에는 이 모델들의 속도 수치가 없으며, Locally AI와 Google AI Edge Gallery가 직접 제공합니다. 모바일에 국한되지 않은 모든 하드웨어의 모델 현황은 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms)을 참조하십시오.',
-        image: '/images/iphone-llm-apps-models-tier-en.svg',
-        imageCaption:
-          'iPhone RAM 구간별 추천 로컬 LLM 모델: 4 GB 기기부터 12 GB iPhone 17 Pro까지',
+          '**모델 크기의 상한을 정하는 것은 칩 세대가 아니라 iPhone의 RAM입니다.** 6 GB iPhone (14 Pro, 15)은 1.7B 모델을 실행할 수 있고, 8 GB 이상 iPhone (15 Pro, 16 시리즈, 16e, 17 시리즈)은 3B–4B 모델을 실행할 수 있습니다. Phi-4 Mini와 함께 시도해 볼 만한 더 새로운 소형 모델: Gemma 4 E2B와 E4B (Google, 2026년 3월 31일; LiteRT-LM 파일로 약 2.58 GB와 3.65 GB), 그리고 Qwen3.5 소형 시리즈 (Alibaba, 2026년 3월; 0.8B, 2B, 4B, 9B, Artificial Analysis 요약에 따르면 Apache 2.0). PromptQuorum에는 이 모델들의 속도 수치가 없으며, Locally AI와 Google AI Edge Gallery가 직접 제공합니다. 모바일에 국한되지 않은 모든 하드웨어의 모델 현황은 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms)을 참조하십시오.',
         columns: ['iPhone 등급 (연도, RAM)', '권장 모델', '다운로드 크기'],
         rows: [
           { 'iPhone 등급 (연도, RAM)': 'iPhone 18 Pro / Pro Max (2026, 보도상 ~12 GB)', '권장 모델': '17 Pro와 동일하게 시작. Apple이 RAM 미공개', '다운로드 크기': '~2.0–3.7 GB' },
@@ -6562,7 +6506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '6 GB의 구형 iPhone에는 Qwen3 1.7B 또는 SmolLM 2 1.7B (HuggingFace)가 2026년에 합리적인 선택이며, Qwen3.5 2B는 같은 크기 등급의 더 새로운 옵션입니다. 이 정도로 작은 모델은 일관성 있는 짧은 응답(1–3 단락)을 만들지만 다단계 추론에는 어려움을 겪습니다. 6 GB iPhone에는 Phi-4 Mini를 설치하지 마십시오 — 이론상 들어가지만 iOS는 기기마다 다른 메모리 한도를 넘는 앱을 종료합니다. Apple 제품 페이지에는 iPhone RAM이 명시되어 있지 않습니다. 여기의 RAM 수치는 널리 알려진 사양이며, 18 Pro의 ~12 GB는 언론 보도에서 가져온 수치입니다.',
+            text: '6 GB의 구형 iPhone에는 Qwen3 1.7B 또는 SmolLM 2 1.7B (HuggingFace)가 2026년에 합리적인 선택이며, Qwen3.5 2B는 같은 크기 등급의 더 새로운 옵션입니다. 이 정도로 작은 모델은 일관성 있는 짧은 응답(1–3 단락)을 만들지만 다단계 추론에는 어려움을 겪습니다. 6 GB iPhone에는 Phi-4 Mini를 설치하지 마십시오 — 이론상 들어가지만 iOS는 기기마다 다른 메모리 한도를 넘는 앱을 종료합니다. Apple 제품 페이지에는 iPhone RAM이 명시되어 있지 않습니다. 여기의 RAM 수치는 제3자 사양 목록(GSMArena)에서 가져왔고, iPhone 18 Pro의 ~12 GB는 Xcode 27을 근거로 한 2026년 9월 9일 MacRumors 보도에서 가져온 수치입니다.',
           },
         ],
       },
@@ -6571,9 +6515,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '배터리 소모와 열 제한',
         content:
           '**iPhone의 기기 내 LLM 추론은 CPU/GPU 부하가 크고 열을 발생시킵니다.** 지속적인 생성은 칩을 제한하고 배터리를 빠르게 소모할 수 있으며, PromptQuorum은 소모량을 측정하지 않았습니다.',
-        image: '/images/iphone-llm-apps-battery-thermal-en.svg',
-        imageCaption:
-          'iPhone 로컬 LLM 배터리·발열 가이드: 전력 소모, 열 제한, 냉각 팁',
         items: [
           '**지속적인 생성은 열 제한을 유발할 수 있습니다.** 칩이 뜨거워지면 iOS가 클록 속도를 낮추어 토큰/초가 떨어집니다. 시작 시점과 속도 저하 폭은 폰, 케이스, 충전 여부, 실내 온도에 따라 달라지며 PromptQuorum은 이를 측정하지 않았습니다. 폰을 식히면 속도가 복원됩니다.',
           '**완화 방법:** 긴 추론 세션 중에는 열 방출을 위해 iPhone을 (손이나 주머니가 아니라) 단단한 표면 위에 앞면을 위로 놓으십시오. 패시브 방열 케이스가 도움이 되지만 짧은 상호작용에는 거의 필요하지 않습니다.',
@@ -6592,9 +6533,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Shortcuts, Siri 및 사이드로딩',
         content:
           '**iOS 통합은 앱마다 크게 다릅니다.** Private LLM과 Locally AI는 모두 Shortcuts를 지원합니다. PocketPal AI의 App Store 릴리스 노트(버전 1.11.7)에는 Shortcuts가 언급되어 있고, Google AI Edge Gallery와 MLC Chat은 README나 App Store 목록에 Shortcuts나 Siri 통합이 언급되지 않은 독립형 채팅 앱입니다.',
-        image: '/images/iphone-llm-apps-ios-integration-en.svg',
-        imageCaption:
-          'iPhone 로컬 LLM 앱의 iOS 연동: Shortcuts, Siri, 오픈소스, App Store 지원 여부',
         items: [
           '**Private LLM**은 개발사에 따르면 Shortcuts 및 Siri와 연동되며 x-callback-url을 지원하는 앱으로 응답을 전달할 수 있습니다. 여기 있는 채팅 앱 중 가장 iOS 네이티브합니다.',
           '**Locally AI**는 무료로 Shortcuts 작업을 제공하며, Foundation Models 프레임워크 통합을 통해 Shortcut을 Apple 자체의 기기 내 파운데이션 모델로 보낼 수 있습니다 — 비용 없이 Shortcuts 자동화를 사용할 수 있으며, 웹사이트에는 Siri 통합(Hey, Locally AI)도 표시되어 있습니다.',
@@ -6608,7 +6546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Private LLM Shortcut: 선택한 텍스트 요약',
-            text: '1. 입력: 공유 시트가 선택한 텍스트를 단축어 입력으로 단축어에 전달합니다.\n2. 작업: Private LLM 텍스트 생성 (Private LLM 앱의 Shortcuts 작업에서) → 프롬프트: "다음 텍스트를 세 개의 글머리 기호로 요약해 줘: [단축어 입력]" → 앱에 설치된 모델을 선택.\n3. 작업: "결과 보기" 또는 "클립보드에 복사".\n"공유 시트에서 보기"를 켜면 공유 버튼이 있는 모든 앱에서 선택한 텍스트에 대해, 모델을 내려받은 뒤에는 WiFi 없이 실행할 수 있습니다. 작업 이름은 개발사의 설명을 따른 것이며 앱 버전에 따라 다를 수 있습니다.',
+            text: '1. 입력: 공유 시트가 선택한 텍스트를 단축어 입력으로 단축어에 전달합니다.\n2. 작업: Private LLM 텍스트 생성 (Private LLM 앱의 Shortcuts 작업에서) → 프롬프트: "다음 텍스트를 세 개의 글머리 기호로 요약해 줘: [단축어 입력]" → 앱에 설치된 모델을 선택.\n3. 작업: "결과 보기" 또는 "클립보드에 복사".\n"공유 시트에서 보기"를 켜면 공유 버튼이 있는 모든 앱에서 선택한 텍스트에 대해, 모델을 내려받은 뒤에는 WiFi 없이 실행할 수 있습니다. 개발자의 FAQ에 따르면 iOS에서는 단축어가 모델을 완전히 백그라운드에서 실행할 수 없습니다. Apple의 백그라운드 GPU 접근은 앱 안에서 직접 탭하거나 스와이프한 뒤에만 활성화되며, 그렇지 않으면 모델은 CPU만 사용하게 되고 개발자는 이것이 10배 넘게 느리다고 설명합니다. 작업 이름은 개발사의 설명을 따른 것이며 앱 버전에 따라 다를 수 있습니다.',
           },
           {
             label: 'Apple Intelligence Shortcut: 어조에 맞게 다시 쓰기',
@@ -6618,7 +6556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '운전이나 요리 중 핸즈프리로 사용하려면, 주요 비교의 서드파티 앱 다섯 개 가운데 개발사가 Siri 통합을 명시하는 것은 Private LLM과 Locally AI뿐이며, 이를 통해 폰을 만지지 않고 사용할 수 있습니다. Apple Intelligence는 Siri를 통한 음성을 지원하지만 시스템 작업 (작문, 요약, 앱 작업)에만 해당하며 채팅 앱처럼 일반 Q&A를 제공하지는 않습니다.',
+            text: '핸즈프리로 사용하려면(예: 요리 중), 주요 비교의 서드파티 앱 다섯 개 가운데 개발사가 Siri 통합을 명시하는 것은 Private LLM과 Locally AI뿐이며, 이를 통해 폰을 만지지 않고 사용할 수 있습니다. Apple Intelligence는 Siri를 통한 음성을 지원하지만 시스템 작업 (작문, 요약, 앱 작업)에만 해당하며 채팅 앱처럼 일반 Q&A를 제공하지는 않습니다.',
           },
         ],
       },
@@ -6652,8 +6590,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [App Store 목록](https://apps.apple.com/app/id6749645337) (v1.0.19, 무료, iOS 17.0+, Gemma 4, 에이전트 스킬, 사고 모드), [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) 및 Google의 [LiteRT-LM Gemma 4 페이지](https://developers.google.com/edge/litert-lm/models/gemma-4) (E2B/E4B 파일 크기와 메모리, 벤더 수치). 2026-12-26 확인.',
           'MLC Chat / MLC LLM 프로젝트 — [App Store 목록](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6, 2024년 9월 27일, 버전 기록), [llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) 및 [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (엔진 저장소). 2026-12-26 확인.',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: TestFlight와 App Store에서 "일시적으로 이용 불가"; 2025년 1월 27일 릴리스 1.4.3; 2026년 1월 30일 마지막 푸시; 2025년 11월 19일 개발자 댓글: [이슈 132](https://github.com/guinmoon/LLMFarm/issues/132)) 및 [PromptQuorum LLM Farm 리뷰](/ko/power-local-llm/llm-farm-review). 2026-12-26 확인.',
-          'Apple Intelligence 및 기기 내 파운데이션 모델 — [Apple Machine Learning Research](https://machinelearning.apple.com), [What\'s new in iOS 27 개발자 가이드](https://developer.apple.com/wwdc26/guides/ios/) (Foundation Models 프레임워크), [iPhone 18 Pro 페이지](https://www.apple.com/iphone-18-pro/) (A20 Pro, 듀얼 16코어 Neural Engine, Siri AI 베타, RAM 수치 없음) 및 [iPhone Duo 페이지](https://www.apple.com/iphone-duo/). 2026-12-26 확인.',
+          'Apple Intelligence 및 기기 내 파운데이션 모델 — [Apple Machine Learning Research(3세대 Apple Foundation Models)](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), [What\'s new in iOS 27 개발자 가이드](https://developer.apple.com/wwdc26/guides/ios/) (Foundation Models 프레임워크), [iPhone 18 Pro 페이지](https://www.apple.com/iphone-18-pro/) (A20 Pro, 듀얼 16코어 Neural Engine, Siri AI 베타와 지원 언어 각주, RAM 수치 없음) 및 [iPhone Duo 페이지](https://www.apple.com/iphone-duo/). 2026-12-26 확인.',
           'Qwen3.5 소형 시리즈 (0.8B–9B, 2026년 3월) — [Artificial Analysis 요약](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'Gemma 4 출시일 — Google DeepMind의 [Gemma 릴리스 로그](https://ai.google.dev/gemma/docs/releases) (Gemma 4: 2026년 3월 31일). iPhone 18 Pro RAM — [MacRumors, 2026년 9월 9일](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (Xcode 27에서 확인된 RAM). 2026-12-26 확인. 그 밖의 iPhone RAM 수치는 Apple이 공개한 값이 아니라 제3자 데이터이며, [GSMArena](https://www.gsmarena.com)의 사양 페이지를 따릅니다.',
           'Shortcuts와 LM Link — Apple의 [“모델 사용” 작업 안내](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv)(기기 내, Private Cloud Compute, ChatGPT 모델 옵션)와 LM Studio의 [Locally의 LM Link 안내](https://lmstudio.ai/docs/lmlink/lmlink-in-locally)(종단간 암호화 연결, 설정에 LM Studio 계정과 인터넷 연결 필요). 2026-12-26 확인.',
         ],
       },
@@ -6679,7 +6618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 모델과 Siri를 사용할 수 있습니까?',
-            a: '예, Private LLM ($4.99 일회 구매)을 사용하면 됩니다. 개발사에 따르면 Siri 및 Shortcuts와 직접 연동되어, 프롬프트를 인터넷 연결 없이 기기 내 모델로 보낼 수 있습니다. Locally AI도 웹사이트에 Siri 통합(Hey, Locally AI)을 표시하고 Shortcuts 자동화를 지원하며, PocketPal AI, Google AI Edge Gallery, MLC Chat은 Siri 음성 통합을 언급하지 않습니다. Apple Intelligence는 Siri와 통합되지만 시스템 작업 (작문, 요약, 앱 작업)에만 해당하며 일반 Q&A에는 해당하지 않습니다. Siri AI는 별도의 iOS 27 베타 기능으로, 영어를 먼저 지원하며 처음에는 EU에서 이용할 수 없습니다.',
+            a: '예, Private LLM ($4.99 일회 구매)을 사용하면 됩니다. 개발사에 따르면 Siri 및 Shortcuts와 직접 연동되어, 프롬프트를 인터넷 연결 없이 기기 내 모델로 보낼 수 있습니다. Locally AI도 웹사이트에 Siri 통합(Hey, Locally AI)을 표시하고 Shortcuts 자동화를 지원하며, PocketPal AI, Google AI Edge Gallery, MLC Chat은 Siri 음성 통합을 언급하지 않습니다. Apple Intelligence는 Siri와 통합되지만 시스템 작업 (작문, 요약, 앱 작업)에만 해당하며 일반 Q&A에는 해당하지 않습니다. Siri AI는 별도의 iOS 27 베타 기능으로, 초기에는 제한된 언어만 지원하며 처음에는 EU에서 이용할 수 없습니다.',
           },
           {
             q: '이 앱들이 iPhone SE나 구형 iPhone에서 작동합니까?',
@@ -6699,7 +6638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iOS Shortcuts에서 로컬 AI를 사용할 수 있습니까?',
-            a: '예, Private LLM (Shortcuts 작업), Locally AI (무료 Shortcuts 작업), 또는 Apple Intelligence ("모델 사용" 작업, iOS 26부터)를 통해 가능합니다. PocketPal AI의 App Store 릴리스 노트에는 Shortcuts가 언급되어 있으며(버전 1.11.7), Google AI Edge Gallery와 MLC Chat은 Shortcuts 작업을 언급하지 않습니다. 주요 비교의 서드파티 앱 다섯 개 가운데 Locally AI는 Shortcuts 지원과 Apple 자체 기기 내 모델 접근을 모두 명시하는 유일한 무료 옵션입니다.',
+            a: '예, Private LLM (Shortcuts 작업), Locally AI (무료 Shortcuts 작업), 또는 Apple Intelligence ("모델 사용" 작업, iOS 26부터)를 통해 가능합니다. PocketPal AI의 App Store 릴리스 노트에는 Shortcuts가 언급되어 있으며(버전 1.11.7), Google AI Edge Gallery와 MLC Chat은 Shortcuts 작업을 언급하지 않습니다. 주요 비교의 서드파티 앱 다섯 개 가운데 Locally AI는 Shortcuts 지원과 Apple 자체 기기 내 모델 접근을 모두 명시하는 유일한 무료 옵션입니다(추가한 Reins, Vanta, OpenClient 같은 앱도 Apple 모델을 제공합니다).',
           },
           {
             q: '로컬 AI는 iPhone의 ChatGPT 앱과 어떻게 비교됩니까?',
@@ -6715,7 +6654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iPhone Duo나 iPhone 18 Pro도 로컬 LLM을 오프라인으로 실행할 수 있습니까?',
-            a: '원칙적으로 가능합니다: 둘 다 Apple의 A20 Pro 칩을 사용하며, 이 가이드의 앱은 iOS 최소 요구 사항을 충족하는 모든 iPhone에서 실행됩니다. 모델 크기를 정하는 것은 RAM인데, Apple의 iPhone 18 Pro와 iPhone Duo 페이지에는 RAM 수치가 명시되어 있지 않으며, 언론 보도는 iPhone 18 Pro를 12 GB로 보지만 확인되지 않았습니다. PromptQuorum에는 두 폰 모두 측정된 속도가 없습니다. PocketPal AI를 설치하고 내장 벤치마크를 실행하면 사용 중인 폰이 실제로 어떻게 동작하는지 확인할 수 있습니다.',
+            a: '원칙적으로 가능합니다: 둘 다 Apple의 A20 Pro 칩을 사용하며, 이 가이드의 앱은 iOS 최소 요구 사항을 충족하는 모든 iPhone에서 실행됩니다. 모델 크기를 정하는 것은 RAM인데, Apple의 iPhone 18 Pro와 iPhone Duo 페이지에는 RAM 수치가 명시되어 있지 않으며, MacRumors는 2026년 9월 9일 Xcode 27을 근거로 iPhone 18 Pro가 12 GB라고 보도했지만, Apple은 이를 확인하지 않았습니다. PromptQuorum에는 두 폰 모두 측정된 속도가 없습니다. PocketPal AI를 설치하고 내장 벤치마크를 실행하면 사용 중인 폰이 실제로 어떻게 동작하는지 확인할 수 있습니다.',
           },
           {
             q: '이 앱들이 iPad에서도 작동합니까?',
@@ -6727,7 +6666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'iPhone용 Ollama 앱이 있습니까?',
-            a: 'Ollama의 다운로드 페이지에는 macOS, Windows, Linux가 나열되어 있고 iPhone 앱은 없습니다. iPhone에서 Ollama나 LM Studio 모델을 사용하려면 Mac이나 PC에서 서버를 실행하고 클라이언트 앱에서 연결하십시오. Locally AI는 LM Studio가 종단 간 암호화 연결이라고 설명하는 LM Link로 Mac의 LM Studio에 연결할 수 있습니다. 폰 안에서 완전히 실행되는 모델에는 이 가이드의 앱을 사용하십시오.',
+            a: 'Ollama의 다운로드 페이지에는 macOS, Windows, Linux가 나열되어 있고 iPhone 앱은 없습니다. iPhone에서 Ollama나 LM Studio 모델을 사용하려면 Mac이나 PC에서 서버를 실행하고 클라이언트 앱에서 연결하십시오. Locally AI는 LM Studio가 종단 간 암호화 연결이라고 설명하는 LM Link로 컴퓨터의 LM Studio에 연결할 수 있습니다. 폰 안에서 완전히 실행되는 모델에는 이 가이드의 앱을 사용하십시오.',
           },
           {
             q: 'Gemma 4와 Phi-4 Mini 중 무엇을 다운로드해야 합니까?',
@@ -6756,7 +6695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms) — 모바일뿐 아니라 모든 하드웨어 수준을 다루는 더 넓은 모델 가이드.',
           '[폰에서 로컬 음성 비서 만들기: Whisper + 로컬 LLM](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 오프라인 음성 입력/출력으로 이 앱들을 확장.',
           '[저사양 PC를 위한 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-ai-app-low-end-pc) — 더 강력한 홈 머신에 원격으로 연결하려는 사용자를 위한 데스크톱 대안.',
-          '[Enclave AI 리뷰 2026](/ko/power-local-llm/enclave-ai-review) — 문서 상호작용과 Siri/Shortcuts 자동화를 갖춘 iPhone, iPad, Mac용 기기 내 AI 비서 앱 Enclave AI를 자세히 살펴봅니다.',
+          '[Enclave AI 리뷰](/ko/power-local-llm/enclave-ai-review) — 문서 상호작용과 Siri/Shortcuts 자동화를 갖춘 iPhone, iPad, Mac용 기기 내 AI 비서 앱 Enclave AI를 자세히 살펴봅니다. App Store 목록에는 iOS 27.0 이상이 필요하다고 되어 있습니다.',
           '[2026년 로컬 LLM 소프트웨어 디렉토리](/ko/directory) — 모든 플랫폼에서 알 가치가 있는 모든 로컬 LLM 도구의 디렉토리.',
         ],
       },
@@ -6829,7 +6768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — gratuito, da equipe da LM Studio, v1.67.0 (4 nov 2026). Motor Apple MLX, suporte a Shortcuts, acesso aos Apple Foundation Models.',
           'Google AI Edge Gallery — gratuito, do Google, v1.0.19 (17 dez 2026). Gemma 4, agent skills, modo de raciocínio, entrada de imagem e áudio.',
           'MLC Chat — gratuito, projeto MLC LLM. Com aceleração Metal, mas o app para iPhone não recebe atualização desde a v1.6 (27 set 2024) — trate como possivelmente sem manutenção.',
-          'Apple Intelligence — integrado ao sistema, não é um app independente. Modelo de ~3B no aparelho por trás de funções do sistema como ajuda à escrita e resumos de notificações.',
+          'Apple Intelligence — integrado ao sistema, não é um app independente. Os modelos no aparelho da Apple (um modelo denso de 3B e, no silício da Apple mais potente, um modelo esparso de 20B; Apple, junho de 2026) ficam por trás de funções do sistema como ajuda à escrita e resumos de notificações.',
           'Modelo recomendado para iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB). Opções mais novas: Gemma 4 E2B/E4B, Qwen3.5 4B.',
           'iPhones mais antigos (14 Pro): Qwen3 1.7B ou SmolLM 2 1.7B — cabe em 6 GB de RAM.',
         ],
@@ -6884,11 +6823,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O PocketPal AI é a opção gratuita padrão recomendada.** Código aberto (MIT), instalação pela App Store, compatível com qualquer modelo GGUF do Hugging Face. O chat local não exige conta (README); os Pals premium e o "PocketPal Plus" são compras opcionais dentro do app.',
           '**O Private LLM é a opção paga deste guia ($4.99 pagamento único, sem assinatura).** Uma única compra cobre iPhone, iPad e Mac, e o Compartilhamento em Família se estende a até seis pessoas. Biblioteca de modelos curada; segundo o desenvolvedor, ele se integra à Siri e ao Shortcuts.',
           '**O Locally AI é a alternativa gratuita baseada em MLX, desenvolvida pela equipe da LM Studio.** Executa modelos Llama, Gemma (incluindo o Gemma 4), Qwen e DeepSeek em Apple MLX, funciona com o iOS Shortcuts e pode expor o próprio modelo de base no dispositivo da Apple como interface de chat.',
-          '**O Google AI Edge Gallery é o app gratuito do Google para o Gemma 4 no iPhone.** Modo de raciocínio, agent skills e entrada de imagem/áudio; os modelos rodam no formato LiteRT-LM, não em GGUF. O Google ainda descreve o app como em desenvolvimento ativo.',
+          '**O Google AI Edge Gallery é o app gratuito do Google para o Gemma 4 no iPhone.** Modo de raciocínio, agent skills e entrada de imagem/áudio; os modelos rodam no formato LiteRT-LM, não em GGUF. O README do Google descreve o app como uma versão beta experimental.',
           '**O MemoryAI é o app de chat gratuito e offline com memória editável e Modo Criança protegido por PIN (adicionado depois da comparação principal).** Traz perguntas sobre documentos, voz mãos livres e importação de GGUF do Hugging Face; a App Store lista a versão 1.0.96, nenhum código-fonte público foi encontrado e não há valor de velocidade do PromptQuorum para ele.',
           '**O MLC Chat tem aceleração Metal, mas está parado no iPhone.** A versão da App Store não é atualizada desde a v1.6, de 27 de setembro de 2024, então sua biblioteca de modelos é anterior ao Phi-4 Mini e ao Gemma 3. O motor MLC LLM em si continua ativo no GitHub.',
           '**O LLM Farm atualmente não está na App Store nem no TestFlight.** O próprio README o descreve como "temporariamente indisponível". Continua de código aberto e pode ser compilado pelo Xcode, mas a última versão foi a 1.4.3, em janeiro de 2025, e o último envio de código foi em 30 de janeiro de 2026.',
-          '**O Apple Intelligence está no aparelho, mas não é um app independente.** O modelo de base de ~3B da Apple alimenta funções do sistema (Ferramentas de Escrita, Resumos de Notificações). Desde o iOS 26, apps de terceiros podem chamá-lo pelo framework Foundation Models, e o Shortcuts pode acioná-lo com a ação "Usar Modelo".',
+          '**O Apple Intelligence está no aparelho, mas não é um app independente.** Os modelos de base no aparelho da Apple (um modelo denso de 3B e, no silício da Apple mais potente, um modelo esparso de 20B que ativa de 1B a 4B de parâmetros por solicitação, segundo o anúncio da Apple de junho de 2026) alimentam funções do sistema (Ferramentas de Escrita, Resumos de Notificações). Desde o iOS 26, apps de terceiros podem chamá-lo pelo framework Foundation Models, e o Shortcuts pode acioná-lo com a ação "Usar Modelo".',
           '**Modelo recomendado para iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M, ~2.5 GB).** Gemma 4 E2B/E4B e Qwen3.5 4B são alternativas mais novas, ainda sem números de velocidade do PromptQuorum. iPhones mais antigos com 6 GB de RAM (iPhone 14 Pro): Qwen3 1.7B ou SmolLM 2 1.7B.',
         ],
       },
@@ -6903,7 +6842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**iPhone mínimo por tamanho de modelo:** 1.7B: 6 GB (iPhone 14 Pro); 3B–4B: qualquer iPhone de 8 GB+ (15 Pro, série 16, 16e, série 17, 18 Pro).',
           '**App gratuito recomendado:** PocketPal AI — App Store, código aberto, flexibilidade de modelos.',
           '**Opção paga:** Private LLM — $4.99 pagamento único (iPhone + iPad + Mac), suporte a Shortcuts + Siri.',
-          '**Offline:** Depois que o modelo é baixado, o chat no aparelho dos seis funciona sem WiFi; recursos que buscam dados ao vivo (por exemplo, as skills de Wikipédia e mapas do Google AI Edge Gallery ou o LM Link opcional do Locally AI) precisam de conexão. Segundo o README ou a ficha do PocketPal AI, Private LLM, Locally AI e Google AI Edge Gallery, o chat no aparelho não faz chamadas à nuvem (não verificado para MLC Chat e LLM Farm); o Apple Intelligence pode usar o Private Cloud Compute.',
+          '**Offline:** Depois que o modelo é baixado, o chat no aparelho dos seis funciona sem WiFi; recursos que buscam dados ao vivo (por exemplo, as skills de Wikipédia e mapas do Google AI Edge Gallery ou o LM Link opcional do Locally AI) precisam de conexão. Segundo o README ou a ficha do PocketPal AI, Private LLM e Locally AI, o chat no aparelho não faz chamadas à nuvem (não verificado para MLC Chat e LLM Farm). O README do Google AI Edge Gallery diz que não é preciso internet, mas o rótulo da App Store lista ID do dispositivo e dados de uso e de diagnóstico (alguns vinculados a você); o Apple Intelligence pode usar o Private Cloud Compute.',
         ],
       },
       whichApp: {
@@ -6958,9 +6897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Tabela comparativa de apps para iPhone',
         content:
-          '**As seis opções principais se diferenciam em três eixos que importam à maioria dos usuários: custo, flexibilidade de modelos e integração com o iOS.** Preços e versões foram lidos nas fichas da App Store dos EUA e nas páginas dos projetos em 2026-12-26.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-pt.webp',
-        imageCaption: 'Comparação de apps de LLM local para iPhone: custo, velocidade e integração do PocketPal AI, Private LLM e outros',
+          '**As seis opções principais se diferenciam em três eixos que importam à maioria dos usuários: custo, flexibilidade de modelos e integração com o iOS.** Preços e versões foram lidos nas fichas da App Store dos EUA e nas páginas dos projetos em 2026-12-26. A tabela também lista o LLM Farm, que no momento não está na App Store, e três apps adicionados depois: MemoryAI, fullmoon e Polyaura Cloak.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6976,11 +6913,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'Preço': 'Grátis (MIT) + compras opcionais no app', 'Privacidade': 'Chat no aparelho, sem conta (README)', 'Ideal para': 'Opção gratuita padrão para a maioria' },
           { 'App': '[Private LLM](https://privatellm.app)', 'Preço': '$4.99 pagamento único', 'Privacidade': 'No aparelho; sem contas nem rastreamento (desenvolvedor)', 'Ideal para': 'Shortcuts + integração com a Siri' },
           { 'App': '[Locally AI](https://lmstudio.ai/locally)', 'Preço': 'Grátis (equipe LM Studio)', 'Privacidade': 'No aparelho; sem coleta de dados (ficha)', 'Ideal para': 'MLX + Shortcuts, vínculo com LM Studio' },
-          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Preço': 'Grátis (Google)', 'Privacidade': 'No aparelho após baixar; rótulo lista diagnósticos (ficha)', 'Ideal para': 'Gemma 4, modo de raciocínio, agent skills' },
+          { 'App': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'Preço': 'Grátis (Google)', 'Privacidade': 'Local após baixar; rótulo: ID do dispositivo, diagnósticos', 'Ideal para': 'Gemma 4, modo de raciocínio, agent skills' },
           { 'App': '[MLC Chat](https://llm.mlc.ai)', 'Preço': 'Grátis (código aberto)', 'Privacidade': 'Inferência local (doc. do projeto; não verificado)', 'Ideal para': 'Quem usa o MLC LLM (app iOS parado)' },
           { 'App': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', 'Preço': 'Grátis (compilar o código-fonte)', 'Privacidade': 'Inferência local (doc. do projeto; não verificado)', 'Ideal para': 'Desenvolvedores (fora da App Store, desatualizado)' },
           { 'App': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', 'Preço': 'Grátis (integrado ao iOS)', 'Privacidade': 'Local + Private Cloud Compute (Apple)', 'Ideal para': 'Ajuda à escrita, resumos de notificações' },
-          { 'App': '[MemoryAI](/pt/power-local-llm/memoryai-review)', 'Preço': 'Gratuito; sem anúncios nem compras no app', 'Privacidade': 'No dispositivo após o download; envia eventos de uso e falhas', 'Ideal para': 'Documentos, memória editável, Modo Criança' },
+          { 'App': '[MemoryAI](/pt/power-local-llm/memoryai-review)', 'Preço': 'Gratuito; sem anúncios nem compras no app', 'Privacidade': 'No dispositivo por padrão; envia eventos de uso e falhas', 'Ideal para': 'Documentos, memória editável, Modo Criança' },
           { 'App': '[fullmoon](/pt/power-local-llm/fullmoon-review)', 'Preço': 'Gratuito (MIT)', 'Privacidade': 'No dispositivo segundo o fabricante; política contraditória', 'Ideal para': 'Chat offline simples; sem versões desde jan. 2025' },
           { 'App': '[Polyaura Cloak](/pt/power-local-llm/cloak-local-ai-review)', 'Preço': 'Pagamento único (R$ 129,90, loja brasileira); sem assinatura', 'Privacidade': 'No aparelho após o download do modelo; pesquisa opcional e contagens de uso se você ativar', 'Ideal para': 'Chat sem configuração, Notas de Voz, Recap' },
         ],
@@ -7039,20 +6976,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: app MLX gratuito da LM Studio',
         content:
-          '**O Locally AI é um app de chat gratuito (a ficha diz que não coleta dados), desenvolvido pela equipe da LM Studio (listado em nome da Element Labs Inc) e construído sobre o framework MLX da própria Apple, em vez de llama.cpp.** Entre os seis apps comparados, é o único que expõe o modelo de base no dispositivo da Apple como interface de chat. Análise completa: [Análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
+          '**O Locally AI é um app de chat gratuito (a ficha diz que não coleta dados), desenvolvido pela equipe da LM Studio (listado em nome da Element Labs Inc) e construído sobre o framework MLX da própria Apple, em vez de llama.cpp.** Entre os seis apps comparados, é o único que expõe o modelo de base no dispositivo da Apple como interface de chat (os apps adicionados mais abaixo, como Reins, Vanta e OpenClient, também o oferecem). Análise completa: [Análise do Locally AI](/pt/power-local-llm/locally-ai-review).',
         items: [
           '**O que é:** um app iOS/iPadOS/macOS que usa o Apple MLX para a inferência, desenvolvido pela equipe por trás do app de desktop LM Studio.',
           '**Instalação:** App Store → "Locally AI". Grátis, sem compras dentro do app listadas, sem conta (segundo a ficha), funciona offline.',
           '**Versão e última atualização:** v1.67.0, lançada em 4 de novembro de 2026 (histórico de versões da App Store); as versões anteriores foram a 1.66.0 (15 de outubro) e a 1.65.0 (14 de setembro de 2026) — com menos de três meses, sem aviso de inatividade.',
-          '**Biblioteca de modelos:** Llama 3.2, Gemma 2/3/4, Qwen 3 e 3.5, DeepSeek, LFM 2.5, Bonsai e Apple Foundation Models — um catálogo mais amplo e atual que o do MLC Chat.',
+          '**Biblioteca de modelos:** Llama 3.2, Gemma 2/3/4, Qwen 3 e 3.5, DeepSeek, LFM (LFM 3 adicionado na versão 1.67.0), Bonsai e Apple Foundation Models — um catálogo mais amplo e atual que o do MLC Chat.',
           '**iOS Shortcuts:** expõe uma ação de Shortcuts, igualando de graça o suporte de automação do Private LLM.',
-          '**LM Link:** um recurso opcional que se conecta ao LM Studio rodando em um Mac pelo que a LM Studio descreve como um link criptografado de ponta a ponta, permitindo que o app do iPhone recorra a um modelo maior em uma máquina em casa quando necessário.',
+          '**LM Link:** um recurso opcional que se conecta ao LM Studio rodando no seu computador pelo que a LM Studio descreve como um link criptografado de ponta a ponta, permitindo que o app do iPhone recorra a um modelo maior em uma máquina em casa quando necessário.',
           '**Requisitos:** iOS/iPadOS 18.1 ou superior (macOS 26.0 ou superior para a versão de Mac).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Entre os seis apps comparados, o Locally AI é o único que consegue colocar o próprio modelo de base no dispositivo da Apple atrás de uma janela de chat comum — útil para testar o que o modelo do Apple Intelligence faz sem procurar nos menus das Ferramentas de Escrita. Para a flexibilidade de modelos de terceiros em GGUF, o PocketPal AI ainda tem o catálogo maior.',
+            text: 'Entre os seis apps comparados, o Locally AI é o único que consegue colocar o próprio modelo de base no dispositivo da Apple atrás de uma janela de chat comum (os apps adicionados, como Reins, Vanta e OpenClient, também o oferecem) — útil para testar o que o modelo do Apple Intelligence faz sem procurar nos menus das Ferramentas de Escrita. Para a flexibilidade de modelos de terceiros em GGUF, o PocketPal AI ainda tem o catálogo maior.',
           },
         ],
       },
@@ -7060,7 +6997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery: app gratuito do Google com Gemma 4',
         content:
-          '**O Google AI Edge Gallery é o app gratuito do Google para executar os modelos Gemma 4 no celular, e está disponível na App Store do iPhone.** A ficha mostra chat com IA com modo de raciocínio, agent skills, entrada de imagem e áudio e benchmark de modelos. O Google diz que o app está em desenvolvimento ativo. Análise completa: [Análise do Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review).',
+          '**O Google AI Edge Gallery é o app gratuito do Google para executar os modelos Gemma 4 no celular, e está disponível na App Store do iPhone.** A ficha mostra chat com IA com modo de raciocínio, agent skills, entrada de imagem e áudio e benchmark de modelos. O README do Google descreve o app como uma versão beta experimental. Análise completa: [Análise do Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**O que é:** o app de demonstração de IA no aparelho do Google, construído sobre o runtime LiteRT-LM do Google. Gratuito; sem compras dentro do app listadas.',
           '**Instalação:** App Store → "Google AI Edge Gallery". Exige iOS 17.0 ou superior. Os modelos são baixados separadamente dentro do app.',
@@ -7120,11 +7057,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence: IA no aparelho integrada ao sistema',
         content:
-          '**O Apple Intelligence executa o modelo de base de ~3B da própria Apple no aparelho, no iPhone 15 Pro e modelos mais recentes (a geração do iPhone 15 Pro, com 8 GB de RAM segundo a imprensa; a Apple não divulga a RAM).** Por padrão ele não é um app de chat — segundo a Apple, os modelos por trás dele são ajustados para escrever e refinar textos, resumir notificações e executar ações dentro dos apps. Desde o iOS 26, o framework Foundation Models da Apple permite que desenvolvedores terceiros chamem esse mesmo modelo no aparelho diretamente, e apps como o Locally AI o usam para oferecer uma interface de chat de verdade. O iOS 27 amplia o framework: o guia para desenvolvedores da Apple diz que os apps podem usar qualquer modelo de linguagem que siga o protocolo de modelos de linguagem do framework, incluindo os modelos da própria Apple e modelos na nuvem.',
+          '**O Apple Intelligence executa os modelos de base no aparelho da Apple (um modelo denso de 3 bilhões de parâmetros e, no silício da Apple mais potente, um modelo esparso de 20 bilhões de parâmetros que ativa de 1 a 4 bilhões de parâmetros por solicitação, segundo o anúncio da Apple de junho de 2026) no iPhone 15 Pro e modelos mais recentes (a geração do iPhone 15 Pro, com 8 GB de RAM segundo a imprensa; a Apple não divulga a RAM).** A Apple não informa quais iPhones executam o modelo maior. Por padrão ele não é um app de chat — segundo a Apple, os modelos por trás dele são ajustados para escrever e refinar textos, resumir notificações e executar ações dentro dos apps. Desde o iOS 26, o framework Foundation Models da Apple permite que desenvolvedores terceiros chamem esse mesmo modelo no aparelho diretamente, e apps como o Locally AI o usam para oferecer uma interface de chat de verdade. O iOS 27 amplia o framework: o guia para desenvolvedores da Apple diz que os apps podem usar qualquer modelo de linguagem que siga o protocolo de modelos de linguagem do framework, incluindo os modelos da própria Apple e modelos na nuvem.',
         items: [
           '**Onde está:** integrado ao iOS 18+ (framework Foundation Models adicionado no iOS 26). Ative em Ajustes → Apple Intelligence e Siri.',
           '**Requisito de hardware:** iPhone 15 Pro / 15 Pro Max, série iPhone 16, iPhone 16e, série iPhone 17 e, em 2026, iPhone 18 Pro, 18 Pro Max e iPhone Duo (A20 Pro). Os iPhones anteriores (14 e abaixo) não suportam o Apple Intelligence. Confira a lista de compatibilidade atual da Apple para o iOS 27 antes de comprar.',
-          '**Siri AI (iOS 27):** a Apple descreve a Siri AI como disponível em beta no iOS 27, com lançamento primeiro em inglês, inicialmente indisponível na UE no iOS e sujeita a limites diários de uso em alguns recursos que rodam em servidor. Ela é separada dos apps de chat no aparelho deste guia.',
+          '**Siri AI (iOS 27):** a Apple descreve a Siri AI como disponível em beta no iOS 27 em um conjunto limitado de idiomas no início (a nota de rodapé da Apple lista chinês tradicional, inglês, francês, japonês, coreano, norueguês, português, espanhol, turco e vietnamita), inicialmente indisponível na UE no iOS e sujeita a limites diários de uso em alguns recursos que rodam em servidor. Ela é separada dos apps de chat no aparelho deste guia.',
           '**Funções do sistema:** Ferramentas de Escrita (escrever, melhorar, resumir), Resumos de Notificações, Genmoji.',
           '**Framework Foundation Models (iOS 26+):** uma API Swift nativa que dá aos desenvolvedores acesso direto ao mesmo modelo no aparelho com poucas linhas de código — é assim que o Locally AI o oferece como opção de chat, e como a ação "Usar Modelo" do Shortcuts pode encaminhar um prompt a ele, ao Private Cloud Compute ou ao ChatGPT.',
           '**Private Cloud Compute:** para tarefas além da capacidade do modelo no aparelho, o Apple Intelligence pode enviar a solicitação ao Private Cloud Compute (PCC) — servidores operados pela Apple que executam modelos maiores, que, segundo a Apple, não retêm dados do usuário. Consulte a documentação da Apple sobre Apple Intelligence e privacidade para ver os ajustes disponíveis no seu aparelho.',
@@ -7146,7 +7083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Biblioteca de modelos:** os modelos são baixados dentro do app (segundo a página de modelos do desenvolvedor, o primeiro download tem cerca de 0,8 GB, ou cerca de 2,6 GB em iPhones com 6 GB de RAM ou mais) e arquivos GGUF próprios podem ser importados do Hugging Face. Usa dois motores de inferência: llama.cpp e o LiteRT do Google.',
           '**Recursos:** perguntas sobre documentos, uma memória de agente que você pode abrir, editar e apagar, voz mãos livres (entrada de voz e leitura em voz alta no dispositivo), compreensão de imagens com modelos de visão e um Modo Criança travado por um PIN dos responsáveis.',
           '**Requisitos e preço:** iOS 16.4+. Gratuito, sem anúncios, assinaturas ou compras no app.',
-          '**Privacidade e licença:** conversas, documentos e memórias ficam no dispositivo depois do download do modelo. O app envia eventos de uso e relatórios de falhas (sem conteúdo das conversas, segundo o desenvolvedor). Nenhum código-fonte público encontrado.',
+          '**Privacidade e licença:** conversas, documentos e memórias ficam no dispositivo depois do download do modelo, a menos que você ative recursos opcionais: a busca na web (as palavras da busca vão para o You.com ou a Wikipédia), um modelo no seu próprio computador ou o backup no iCloud. O app envia eventos de uso e relatórios de falhas (sem conteúdo das conversas, segundo o desenvolvedor). Nenhum código-fonte público encontrado.',
           '**Instalação:** App Store. Lançado em 30 de março de 2026, portanto é um app jovem. A App Store lista a versão 1.0.96.',
         ],
         callouts: [
@@ -7220,7 +7157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Chocky é um assistente de US$ 0,99 para iPhone, iPad e Mac que traz um pequeno modelo de IA local dentro do download de 4 GB.** Foi adicionado depois da comparação principal, por isso não está nos números de velocidade e a PromptQuorum não o testou.',
         items: [
           '**Incluído:** segundo o fabricante, o Qwen3 0.6B, uma voz e uma enciclopédia offline, de modo que responde no modo avião logo após a instalação. Modelos maiores (Qwen3 1.7B, Qwen3.5 4B, Gemma 3n E2B, Qwen3 4B, Ministral 3 3B) são downloads opcionais, e dá para adicionar um arquivo .gguf que você já tenha.',
-          '**Recursos:** perguntas por voz e respostas faladas, tradução offline, identificação de plantas e animais pela câmera, mensagens a pessoas próximas por Bluetooth, agenda, lembretes e notas, e um app para Apple Watch desde a versão 1.2.',
+          '**Recursos:** perguntas por voz e respostas faladas, tradução offline, identificação de plantas e animais pela câmera, mensagens a pessoas próximas por Bluetooth, agenda, lembretes e notas, e um app para Apple Watch desde a versão 1.3.',
           '**Requisitos e preço:** iOS 17 ou mais recente. US$ 0,99 uma vez nos Estados Unidos, com Compartilhamento Familiar e sem assinatura; cerca de 4 GB, então instale pelo Wi-Fi.',
           '**Privacidade e licença:** segundo a política, perguntas, voz e arquivos ficam no aparelho, com recursos de internet opcionais (clima, notícias, e-mail, chat da região) que podem ser desligados. Nenhum código-fonte público encontrado.',
           '**Instalação:** App Store. Lançado em 15 de novembro de 2026; a App Store mostra a versão 1.3, atualizada em 13 de dezembro de 2026, com 2 avaliações nos Estados Unidos na verificação.',
@@ -7510,9 +7447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
         content:
-          '**É a RAM do iPhone que define o limite de tamanho do modelo, e não a geração do chip.** Um iPhone de 6 GB (14 Pro, 15) pode executar modelos 1.7B; um iPhone de 8 GB+ (15 Pro, série 16, 16e, série 17) pode executar modelos 3B–4B. Modelos pequenos mais novos que valem o teste ao lado do Phi-4 Mini: Gemma 4 E2B e E4B (Google, abril de 2026; cerca de 2.58 GB e 3.65 GB como arquivos LiteRT-LM) e a série pequena Qwen3.5 (Alibaba, março de 2026; 0.8B, 2B, 4B e 9B, Apache 2.0 segundo o resumo da Artificial Analysis). O PromptQuorum não tem números de velocidade para eles; o Locally AI e o Google AI Edge Gallery já os trazem. Para o panorama mais amplo de modelos em todo tipo de hardware (não só celular), veja [Os melhores LLMs locais em 2026](/pt/local-llms/best-local-llms).',
-        image: '/images/iphone-llm-apps-models-tier-en.svg',
-        imageCaption: 'Modelos de LLM local recomendados por faixa de RAM do iPhone, de 4 GB até o iPhone 17 Pro com 12 GB',
+          '**É a RAM do iPhone que define o limite de tamanho do modelo, e não a geração do chip.** Um iPhone de 6 GB (14 Pro, 15) pode executar modelos 1.7B; um iPhone de 8 GB+ (15 Pro, série 16, 16e, série 17) pode executar modelos 3B–4B. Modelos pequenos mais novos que valem o teste ao lado do Phi-4 Mini: Gemma 4 E2B e E4B (Google, 31 de março de 2026; cerca de 2.58 GB e 3.65 GB como arquivos LiteRT-LM) e a série pequena Qwen3.5 (Alibaba, março de 2026; 0.8B, 2B, 4B e 9B, Apache 2.0 segundo o resumo da Artificial Analysis). O PromptQuorum não tem números de velocidade para eles; o Locally AI e o Google AI Edge Gallery já os trazem. Para o panorama mais amplo de modelos em todo tipo de hardware (não só celular), veja [Os melhores LLMs locais em 2026](/pt/local-llms/best-local-llms).',
         columns: ['Nível de iPhone (Ano, RAM)', 'Modelo recomendado', 'Tamanho de download'],
         rows: [
           { 'Nível de iPhone (Ano, RAM)': 'iPhone 18 Pro / Pro Max (2026, ~12 GB segundo a imprensa)', 'Modelo recomendado': 'Comece como no 17 Pro; RAM não divulgada pela Apple', 'Tamanho de download': '~2.0–3.7 GB' },
@@ -7526,7 +7461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para iPhones mais antigos de 6 GB, o Qwen3 1.7B ou o SmolLM 2 1.7B (HuggingFace) são escolhas sensatas em 2026; o Qwen3.5 2B é uma opção mais nova na mesma faixa de tamanho. Modelos tão pequenos geram respostas curtas coerentes (1–3 parágrafos), mas têm dificuldade com raciocínio em várias etapas. Não instale o Phi-4 Mini em um iPhone de 6 GB — nominalmente ele cabe, mas o iOS encerra um app que ultrapassa o limite de memória, que varia conforme o aparelho. As páginas de produto da Apple não informam a RAM dos iPhones: os valores de RAM aqui são especificações amplamente divulgadas, e os ~12 GB do 18 Pro vêm de reportagens da imprensa.',
+            text: 'Para iPhones mais antigos de 6 GB, o Qwen3 1.7B ou o SmolLM 2 1.7B (HuggingFace) são escolhas sensatas em 2026; o Qwen3.5 2B é uma opção mais nova na mesma faixa de tamanho. Modelos tão pequenos geram respostas curtas coerentes (1–3 parágrafos), mas têm dificuldade com raciocínio em várias etapas. Não instale o Phi-4 Mini em um iPhone de 6 GB — nominalmente ele cabe, mas o iOS encerra um app que ultrapassa o limite de memória, que varia conforme o aparelho. As páginas de produto da Apple não informam a RAM dos iPhones: os valores de RAM aqui vêm de fichas de especificações de terceiros (GSMArena), e os ~12 GB do iPhone 18 Pro, de uma reportagem da MacRumors de 9 de setembro de 2026 que cita o Xcode 27.',
           },
         ],
       },
@@ -7535,8 +7470,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Consumo de bateria e limitação térmica',
         content:
           '**A inferência de LLM no iPhone exige muito da CPU/GPU e gera calor.** A geração contínua pode limitar o desempenho do chip e esgotar a bateria rápido; o PromptQuorum não mediu o consumo.',
-        image: '/images/iphone-llm-apps-battery-thermal-en.svg',
-        imageCaption: 'Guia de bateria e calor para LLMs locais no iPhone: consumo, limitação térmica e dicas de resfriamento',
         items: [
           '**A geração contínua pode acionar a limitação térmica.** Quando o chip esquenta, o iOS reduz o clock e os tokens/seg caem. Quando isso começa e quanta velocidade você perde depende do aparelho, da capinha, do carregamento e da temperatura ambiente; o PromptQuorum não mediu isso. Deixar o celular esfriar restaura a velocidade.',
           '**Como reduzir:** deixe o iPhone com a tela para cima sobre uma superfície dura (não na mão nem no bolso) durante sessões longas de inferência para facilitar a dissipação do calor. Uma capinha com dissipador passivo ajuda, mas raramente é necessária em interações curtas.',
@@ -7555,8 +7488,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Shortcuts, Siri e sideloading',
         content:
           '**A integração com o iOS varia bastante conforme o app.** O Private LLM e o Locally AI suportam o Shortcuts; as notas de versão do PocketPal AI na App Store mencionam o Shortcuts (versão 1.11.7), e o Google AI Edge Gallery e o MLC Chat são apps de chat independentes, sem integração com Shortcuts ou Siri mencionada no README ou na ficha da App Store.',
-        image: '/images/iphone-llm-apps-ios-integration-en.svg',
-        imageCaption: 'Integração com o iOS dos apps de LLM local para iPhone: suporte a Shortcuts, Siri, código aberto e instalação pela App Store',
         items: [
           '**O Private LLM** se conecta ao Shortcuts e à Siri, segundo o desenvolvedor, e pode repassar respostas a apps que suportam x-callback-url. É o mais nativo do iOS entre os apps de chat aqui.',
           '**O Locally AI** expõe uma ação de Shortcuts de graça e pode encaminhar um atalho ao modelo de base no dispositivo da Apple por meio da integração com o framework Foundation Models — com automação por Shortcuts sem pagar, e o site também lista integração com a Siri (Hey, Locally AI).',
@@ -7570,7 +7501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'Atalho do Private LLM: resumir o texto selecionado',
-            text: '1. Entrada: a Folha de Compartilhamento passa o texto selecionado ao atalho como Entrada do Atalho.\n2. Ação: geração de texto do Private LLM (nas ações de Shortcuts do app Private LLM) → Prompt: "Resuma o texto a seguir em três tópicos: [Entrada do Atalho]" → escolha um modelo instalado no app.\n3. Ação: "Mostrar Resultado" ou "Copiar para a Área de Transferência".\nAtive "Mostrar na Folha de Compartilhamento" para rodar sobre o texto selecionado em qualquer app com botão de compartilhar, sem WiFi depois que o modelo estiver baixado. Os nomes das ações seguem a descrição do desenvolvedor e podem variar conforme a versão do app.',
+            text: '1. Entrada: a Folha de Compartilhamento passa o texto selecionado ao atalho como Entrada do Atalho.\n2. Ação: geração de texto do Private LLM (nas ações de Shortcuts do app Private LLM) → Prompt: "Resuma o texto a seguir em três tópicos: [Entrada do Atalho]" → escolha um modelo instalado no app.\n3. Ação: "Mostrar Resultado" ou "Copiar para a Área de Transferência".\nAtive "Mostrar na Folha de Compartilhamento" para rodar sobre o texto selecionado em qualquer app com botão de compartilhar, sem WiFi depois que o modelo estiver baixado. Segundo o FAQ do desenvolvedor, o iOS não permite que um atalho execute o modelo totalmente em segundo plano: o acesso à GPU em segundo plano da Apple só é ativado após uma interação direta (toque ou deslize) dentro do app; sem ele, o modelo fica limitado à CPU, que, segundo o desenvolvedor, é mais de dez vezes mais lenta. Os nomes das ações seguem a descrição do desenvolvedor e podem variar conforme a versão do app.',
           },
           {
             label: 'Atalho do Apple Intelligence: reescrever o tom',
@@ -7580,7 +7511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para uso com as mãos livres ao dirigir ou cozinhar, o Private LLM e o Locally AI são, entre os cinco apps de terceiros da comparação principal, os únicos cujos desenvolvedores listam integração com a Siri, o que permite usá-los sem tocar no celular. O Apple Intelligence suporta voz pela Siri, mas só para tarefas do sistema (escrever, resumir, ações de app) — ele não oferece perguntas e respostas gerais como os apps de chat.',
+            text: 'Para uso com as mãos livres (por exemplo, ao cozinhar), o Private LLM e o Locally AI são, entre os cinco apps de terceiros da comparação principal, os únicos cujos desenvolvedores listam integração com a Siri, o que permite usá-los sem tocar no celular. O Apple Intelligence suporta voz pela Siri, mas só para tarefas do sistema (escrever, resumir, ações de app) — ele não oferece perguntas e respostas gerais como os apps de chat.',
           },
         ],
       },
@@ -7614,8 +7545,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [ficha da App Store](https://apps.apple.com/app/id6749645337) (v1.0.19, grátis, iOS 17.0+, Gemma 4, Agent Skills, Modo de Raciocínio), [github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) e a [página do Google sobre o Gemma 4 no LiteRT-LM](https://developers.google.com/edge/litert-lm/models/gemma-4) (tamanhos de arquivo e memória do E2B/E4B, números do fabricante). Lido em 2026-12-26.',
           'MLC Chat / projeto MLC LLM — [ficha da App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6, 27 set 2024, histórico de versões), [llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) e [github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (repositório do motor). Lido em 2026-12-26.',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: "temporariamente indisponível" no TestFlight e na App Store; release 1.4.3 de 27 jan 2025; último envio em 30 jan 2026; comentário do desenvolvedor de 19 nov 2025 na [issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) e a [análise do LLM Farm pelo PromptQuorum](/pt/power-local-llm/llm-farm-review). Lido em 2026-12-26.',
-          'Apple Intelligence e modelos de base no aparelho — [Apple Machine Learning Research](https://machinelearning.apple.com), o [guia de novidades do iOS 27 para desenvolvedores](https://developer.apple.com/wwdc26/guides/ios/) (framework Foundation Models) e a [página do iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro, Neural Engine de 16 núcleos duplo, beta da Siri AI, sem valor de RAM) e a [página do iPhone Duo](https://www.apple.com/iphone-duo/). Lido em 2026-12-26.',
+          'Apple Intelligence e modelos de base no aparelho — [Apple Machine Learning Research sobre a terceira geração dos Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), o [guia de novidades do iOS 27 para desenvolvedores](https://developer.apple.com/wwdc26/guides/ios/) (framework Foundation Models) e a [página do iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro, Neural Engine de 16 núcleos duplo, beta da Siri AI e sua nota sobre idiomas, sem valor de RAM) e a [página do iPhone Duo](https://www.apple.com/iphone-duo/). Lido em 2026-12-26.',
           'Série pequena Qwen3.5 (0.8B–9B, março de 2026) — [resumo da Artificial Analysis](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'Data de lançamento do Gemma 4 — [registro de versões do Gemma](https://ai.google.dev/gemma/docs/releases) do Google DeepMind (Gemma 4: 31 de março de 2026). RAM do iPhone 18 Pro — [MacRumors, 9 de setembro de 2026](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (RAM encontrada no Xcode 27). Lido em 2026-12-26. Os demais valores de RAM de iPhone são dados de terceiros, não divulgados pela Apple: páginas de especificações do [GSMArena](https://www.gsmarena.com).',
           'Shortcuts e LM Link — o [guia da ação “Usar Modelo”](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv) da Apple (opções de modelo: no aparelho, Private Cloud Compute e ChatGPT) e o [guia do LM Link no Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) do LM Studio (conexão criptografada de ponta a ponta; exige uma conta LM Studio e conexão com a internet para configurar). Verificado em 2026-12-26.',
         ],
       },
@@ -7641,7 +7573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dá para usar a Siri com um modelo local?',
-            a: 'Sim, com o Private LLM ($4.99 pagamento único). O desenvolvedor afirma que ele se conecta diretamente à Siri e ao Shortcuts, então um prompt pode ser encaminhado ao modelo no aparelho sem conexão à internet. O Locally AI também lista integração com a Siri no site (Hey, Locally AI) e suporta automação por Shortcuts; PocketPal AI, Google AI Edge Gallery e MLC Chat não mencionam integração de voz com a Siri. O Apple Intelligence se integra à Siri, mas só para tarefas do sistema (escrever, resumir, ações de app), não para perguntas e respostas gerais; a Siri AI é um recurso beta separado do iOS 27, primeiro em inglês e inicialmente fora da UE.',
+            a: 'Sim, com o Private LLM ($4.99 pagamento único). O desenvolvedor afirma que ele se conecta diretamente à Siri e ao Shortcuts, então um prompt pode ser encaminhado ao modelo no aparelho sem conexão à internet. O Locally AI também lista integração com a Siri no site (Hey, Locally AI) e suporta automação por Shortcuts; PocketPal AI, Google AI Edge Gallery e MLC Chat não mencionam integração de voz com a Siri. O Apple Intelligence se integra à Siri, mas só para tarefas do sistema (escrever, resumir, ações de app), não para perguntas e respostas gerais; a Siri AI é um recurso beta separado do iOS 27, com um conjunto limitado de idiomas no início e inicialmente fora da UE.',
           },
           {
             q: 'Esses apps funcionam no iPhone SE ou em iPhones mais antigos?',
@@ -7661,7 +7593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Dá para usar IA local no iOS Shortcuts?',
-            a: 'Sim, pelo Private LLM (suas ações de Shortcuts), pelo Locally AI (uma ação de Shortcuts gratuita) ou pelo Apple Intelligence (a ação "Usar Modelo", desde o iOS 26). As notas de versão do PocketPal AI na App Store mencionam o Shortcuts (versão 1.11.7); Google AI Edge Gallery e MLC Chat não mencionam ações de Shortcuts. Entre os cinco apps de terceiros da comparação principal, o Locally AI é a única opção gratuita que lista suporte a Shortcuts e acesso ao modelo no aparelho da própria Apple.',
+            a: 'Sim, pelo Private LLM (suas ações de Shortcuts), pelo Locally AI (uma ação de Shortcuts gratuita) ou pelo Apple Intelligence (a ação "Usar Modelo", desde o iOS 26). As notas de versão do PocketPal AI na App Store mencionam o Shortcuts (versão 1.11.7); Google AI Edge Gallery e MLC Chat não mencionam ações de Shortcuts. Entre os cinco apps de terceiros da comparação principal, o Locally AI é a única opção gratuita que lista suporte a Shortcuts e acesso ao modelo no aparelho da própria Apple (os apps adicionados, como Reins, Vanta e OpenClient, também oferecem o modelo da Apple).',
           },
           {
             q: 'Como a IA local se compara ao app do ChatGPT no iPhone?',
@@ -7677,7 +7609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O iPhone Duo ou o iPhone 18 Pro roda um LLM local offline?',
-            a: 'Em princípio sim: os dois usam o chip A20 Pro da Apple, e os apps deste guia rodam em qualquer iPhone que atenda ao iOS mínimo deles. O que define o tamanho do modelo é a RAM, e as páginas do iPhone 18 Pro e do iPhone Duo da Apple não informam a RAM; reportagens da imprensa falam em 12 GB no iPhone 18 Pro, o que não está confirmado. O PromptQuorum não tem velocidades medidas para nenhum dos dois. Instale o PocketPal AI e rode o benchmark integrado para ver o que o seu aparelho realmente faz.',
+            a: 'Em princípio sim: os dois usam o chip A20 Pro da Apple, e os apps deste guia rodam em qualquer iPhone que atenda ao iOS mínimo deles. O que define o tamanho do modelo é a RAM, e as páginas do iPhone 18 Pro e do iPhone Duo da Apple não informam a RAM; a MacRumors informou em 9 de setembro de 2026, citando o Xcode 27, que o iPhone 18 Pro tem 12 GB, mas a Apple não confirmou. O PromptQuorum não tem velocidades medidas para nenhum dos dois. Instale o PocketPal AI e rode o benchmark integrado para ver o que o seu aparelho realmente faz.',
           },
           {
             q: 'Esses apps funcionam no iPad?',
@@ -7689,7 +7621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe um app do Ollama para iPhone?',
-            a: 'A página de download do Ollama lista macOS, Windows e Linux, e nenhum app para iPhone. Para usar modelos do Ollama ou do LM Studio a partir de um iPhone, rode o servidor em um Mac ou PC e conecte-se por um app cliente; o Locally AI oferece o LM Link, que a LM Studio descreve como uma conexão criptografada com o LM Studio em um Mac. Para modelos que rodam inteiramente no celular, use os apps deste guia.',
+            a: 'A página de download do Ollama lista macOS, Windows e Linux, e nenhum app para iPhone. Para usar modelos do Ollama ou do LM Studio a partir de um iPhone, rode o servidor em um Mac ou PC e conecte-se por um app cliente; o Locally AI oferece o LM Link, que a LM Studio descreve como uma conexão criptografada com o LM Studio no seu computador. Para modelos que rodam inteiramente no celular, use os apps deste guia.',
           },
           {
             q: 'Devo baixar o Gemma 4 ou o Phi-4 Mini?',
@@ -7718,7 +7650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Os melhores LLMs locais em 2026](/pt/local-llms/best-local-llms) — panorama mais amplo de modelos que cobre todos os níveis de hardware, não apenas móvel.',
           '[Crie um assistente de voz local no seu celular: Whisper + LLM local](/pt/power-local-llm/voice-assistant-local-mobile-offline) — estende esses apps com entrada/saída de voz sem conexão.',
           '[O melhor app de IA local para PCs de baixo desempenho](/pt/power-local-llm/best-local-ai-app-low-end-pc) — alternativa de desktop para usuários que querem se conectar remotamente a uma máquina mais potente em casa.',
-          '[Análise do Enclave AI 2026](/pt/power-local-llm/enclave-ai-review) — um olhar mais de perto sobre o Enclave AI, um assistente de IA no aparelho para iPhone, iPad e Mac, com interação com documentos e automação por Siri/Shortcuts.',
+          '[Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — um olhar mais de perto sobre o Enclave AI, um assistente de IA no aparelho para iPhone, iPad e Mac, com interação com documentos e automação por Siri/Shortcuts. A página da App Store exige iOS 27.0 ou posterior.',
           '[Diretório de software LLM local 2026](/pt/directory) — diretório de todas as ferramentas de LLM local que vale a pena conhecer em todas as plataformas.',
         ],
       },
@@ -7791,7 +7723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Locally AI — مجاني، من فريق LM Studio، الإصدار v1.67.0 (4 نوفمبر 2026). محرك Apple MLX، دعم Shortcuts، وصول إلى Apple Foundation Models.',
           'Google AI Edge Gallery — مجاني، من Google، الإصدار v1.0.19 (17 ديسمبر 2026). Gemma 4، مهارات الوكيل، وضع التفكير، إدخال الصور والصوت.',
           'MLC Chat — مجاني، مشروع MLC LLM. تسريع Metal، لكن تطبيق iPhone لم يتلقَّ أي تحديث منذ الإصدار v1.6 (27 سبتمبر 2024) — تعامل معه على أنه ربما غير مُصان.',
-          'Apple Intelligence — مدمج في النظام، ليس تطبيقاً مستقلاً. نموذج ~3B على الجهاز خلف ميزات النظام مثل المساعدة في الكتابة وملخصات الإشعارات.',
+          'Apple Intelligence — مدمج في النظام، ليس تطبيقاً مستقلاً. نماذج Apple على الجهاز (نموذج كثيف بحجم 3B، وعلى أقوى شرائح Apple نموذج متفرّق بحجم 20B؛ Apple، يونيو 2026) خلف ميزات النظام مثل المساعدة في الكتابة وملخصات الإشعارات.',
           'النموذج الموصى به لـ iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M، ~2.5 جيجابايت). خيارات أحدث: Gemma 4 E2B/E4B وQwen3.5 4B.',
           'أجهزة iPhone الأقدم (14 Pro): Qwen3 1.7B أو SmolLM 2 1.7B — يتناسب مع ذاكرة 6 جيجابايت.',
         ],
@@ -7846,11 +7778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PocketPal AI هو الخيار المجاني الافتراضي الموصى به.** مفتوح المصدر (MIT)، يُثبَّت من App Store، يدعم أي نموذج GGUF من Hugging Face. الدردشة المحلية لا تتطلب حساباً (README)؛ أما Pals المتقدمة و"PocketPal Plus" فهي مشتريات اختيارية داخل التطبيق. نقطة البداية الموصى بها لمعظم مستخدمي iPhone.',
           '**Private LLM هو الخيار المدفوع في هذا الدليل (4.99 دولار دفعة واحدة، بدون اشتراك).** يغطي شراء واحد iPhone وiPad وMac، وتمتد مشاركة العائلة إلى ستة أشخاص. مكتبة نماذج منتقاة؛ ووفق المطوّر يتكامل مع Siri وShortcuts.',
           '**Locally AI هو البديل المجاني المبني على MLX، ويُطوّره فريق LM Studio.** يُشغّل نماذج Llama وGemma (بما فيها Gemma 4) وQwen وDeepSeek على Apple MLX، يعمل مع iOS Shortcuts، ويمكنه إتاحة نموذج Apple الأساسي على الجهاز كواجهة دردشة.',
-          '**Google AI Edge Gallery هو تطبيق Google المجاني لنماذج Gemma 4 على iPhone.** وضع تفكير ومهارات وكيل وإدخال صور وصوت؛ وتعمل النماذج بصيغة LiteRT-LM لا GGUF. ولا تزال Google تصف التطبيق بأنه قيد التطوير النشط.',
+          '**Google AI Edge Gallery هو تطبيق Google المجاني لنماذج Gemma 4 على iPhone.** وضع تفكير ومهارات وكيل وإدخال صور وصوت؛ وتعمل النماذج بصيغة LiteRT-LM لا GGUF. ويصف README الخاص بـ Google التطبيق بأنه إصدار تجريبي (Beta).',
           '**MemoryAI تطبيق دردشة مجاني يعمل دون اتصال بذاكرة قابلة للتعديل ووضع أطفال برمز PIN (أُضيف بعد المقارنة الرئيسية).** يوفّر أسئلة عن المستندات ووضعاً صوتياً حر اليدين واستيراد ملفات GGUF من Hugging Face؛ ويُدرج App Store الإصدار 1.0.96، ولم نعثر على شيفرة مصدرية عامة، ولا توجد له قيمة سرعة من PromptQuorum.',
           '**MLC Chat يدعم تسريع Metal لكنه متوقف على iPhone.** لم يُحدَّث إصدار App Store منه منذ v1.6 في 27 سبتمبر 2024، لذا فإن مكتبة نماذجه سابقة لـ Phi-4 Mini وGemma 3. أما محرك MLC LLM نفسه فلا يزال نشطاً على GitHub.',
           '**LLM Farm غير متوفر حالياً على App Store أو TestFlight.** يصفه ملف README الخاص به بأنه "غير متاح مؤقتاً". يظل مفتوح المصدر ويمكن بناؤه من الكود المصدري عبر Xcode، لكن آخر إصدار له كان 1.4.3 في يناير 2025 وآخر دفعة كود في 30 يناير 2026.',
-          '**Apple Intelligence على الجهاز لكنه ليس تطبيقاً مستقلاً.** نموذج الأساس ~3B من Apple يُشغّل ميزات النظام (أدوات الكتابة، ملخصات الإشعارات). منذ iOS 26، تستطيع تطبيقات الجهات الخارجية استدعاءه عبر إطار عمل Foundation Models، ويمكن لـ Shortcuts استدعاؤه عبر إجراء "Use Model".',
+          '**Apple Intelligence على الجهاز لكنه ليس تطبيقاً مستقلاً.** نماذج الأساس على الجهاز من Apple (نموذج كثيف بحجم 3B، وعلى أقوى شرائح Apple نموذج متفرّق بحجم 20B يفعّل من 1 إلى 4B معامل لكل طلب، بحسب إعلان Apple في يونيو 2026) تُشغّل ميزات النظام (أدوات الكتابة، ملخصات الإشعارات). منذ iOS 26، تستطيع تطبيقات الجهات الخارجية استدعاءه عبر إطار عمل Foundation Models، ويمكن لـ Shortcuts استدعاؤه عبر إجراء "Use Model".',
           '**النموذج الموصى به لـ iPhone 16 Pro / 17 Pro: Phi-4 Mini (3.8B Q4_K_M، ~2.5 جيجابايت).** نموذجا Gemma 4 E2B/E4B وQwen3.5 4B بديلان أحدث ولا توجد لهما أرقام سرعة من PromptQuorum بعد. أجهزة iPhone الأقدم بذاكرة 6 جيجابايت (iPhone 14 Pro): Qwen3 1.7B أو SmolLM 2 1.7B.',
         ],
       },
@@ -7865,7 +7797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الحد الأدنى من iPhone حسب حجم النموذج:** 1.7B: 6 جيجابايت (iPhone 14 Pro)؛ 3B–4B: أي iPhone بذاكرة 8 جيجابايت فأكثر (15 Pro، سلسلة 16، 16e، سلسلة 17، 18 Pro).',
           '**التطبيق المجاني الموصى به:** PocketPal AI — App Store، مفتوح المصدر، مرونة في اختيار النماذج.',
           '**الخيار المدفوع:** Private LLM — 4.99 دولار دفعة واحدة (iPhone وiPad وMac)، دعم Shortcuts وSiri.',
-          '**بدون اتصال:** بعد تنزيل النموذج، تعمل الدردشة على الجهاز في التطبيقات الستة دون WiFi؛ أما الميزات التي تجلب بيانات حية (مثل مهارات ويكيبيديا والخرائط في Google AI Edge Gallery، أو LM Link الاختياري في Locally AI) فتحتاج إلى اتصال. وفق README أو صفحة PocketPal AI وPrivate LLM وLocally AI وGoogle AI Edge Gallery، لا تُجري الدردشة على الجهاز أي طلبات سحابية (غير متحقق منه لـ MLC Chat وLLM Farm)؛ ويمكن لـ Apple Intelligence استخدام Private Cloud Compute.',
+          '**بدون اتصال:** بعد تنزيل النموذج، تعمل الدردشة على الجهاز في التطبيقات الستة دون WiFi؛ أما الميزات التي تجلب بيانات حية (مثل مهارات ويكيبيديا والخرائط في Google AI Edge Gallery، أو LM Link الاختياري في Locally AI) فتحتاج إلى اتصال. وفق README أو صفحة PocketPal AI وPrivate LLM وLocally AI، لا تُجري الدردشة على الجهاز أي طلبات سحابية (غير متحقق منه لـ MLC Chat وLLM Farm). ويذكر README الخاص بـ Google AI Edge Gallery أن الاتصال بالإنترنت غير مطلوب، لكن بطاقة الخصوصية في App Store تُدرج معرّف الجهاز وبيانات الاستخدام وبيانات التشخيص (بعضها مرتبط بك)؛ ويمكن لـ Apple Intelligence استخدام Private Cloud Compute.',
         ],
       },
       whichApp: {
@@ -7920,9 +7852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'جدول مقارنة تطبيقات iPhone',
         content:
-          '**تتمايز الخيارات الستة في ثلاثة محاور تهم معظم المستخدمين: التكلفة، ومرونة النماذج، والتكامل مع iOS.** قُرئت الأسعار والإصدارات من صفحات App Store الأمريكية وصفحات المشاريع في 26 ديسمبر 2026.',
-        image: '/images/best-local-llm-apps-iphone-2026-comparison-hero-ar.webp',
-        imageCaption: 'مقارنة تطبيقات LLM المحلية على iPhone: التكلفة والسرعة والتكامل لـ PocketPal AI وPrivate LLM وغيرهما',
+          '**تتمايز الخيارات الستة في ثلاثة محاور تهم معظم المستخدمين: التكلفة، ومرونة النماذج، والتكامل مع iOS.** قُرئت الأسعار والإصدارات من صفحات App Store الأمريكية وصفحات المشاريع في 26 ديسمبر 2026. يضم الجدول أيضًا LLM Farm، وهو غير متوفر حاليًا في App Store، وثلاثة تطبيقات أُضيفت لاحقًا: MemoryAI وfullmoon وPolyaura Cloak.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -7938,11 +7868,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'التطبيق': '[PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai)', 'التكلفة': 'مجاني (MIT) + مشتريات اختيارية', 'الخصوصية': 'دردشة على الجهاز، بدون حساب (README)', 'الأنسب لـ': 'الخيار المجاني الافتراضي لمعظم المستخدمين' },
           { 'التطبيق': '[Private LLM](https://privatellm.app)', 'التكلفة': '4.99 دولار دفعة واحدة', 'الخصوصية': 'على الجهاز؛ بلا حسابات أو تتبع (المطوّر)', 'الأنسب لـ': 'تكامل Shortcuts وSiri' },
           { 'التطبيق': '[Locally AI](https://lmstudio.ai/locally)', 'التكلفة': 'مجاني (فريق LM Studio)', 'الخصوصية': 'على الجهاز؛ بلا جمع بيانات (الصفحة)', 'الأنسب لـ': 'MLX وShortcuts، ارتباط بـ LM Studio' },
-          { 'التطبيق': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'التكلفة': 'مجاني (Google)', 'الخصوصية': 'على الجهاز بعد التنزيل؛ البطاقة تذكر بيانات التشخيص (الصفحة)', 'الأنسب لـ': 'Gemma 4، وضع التفكير، مهارات الوكيل' },
+          { 'التطبيق': '[Google AI Edge Gallery](https://apps.apple.com/app/id6749645337)', 'التكلفة': 'مجاني (Google)', 'الخصوصية': 'محلي بعد التنزيل؛ البطاقة: معرّف الجهاز وبيانات التشخيص', 'الأنسب لـ': 'Gemma 4، وضع التفكير، مهارات الوكيل' },
           { 'التطبيق': '[MLC Chat](https://llm.mlc.ai)', 'التكلفة': 'مجاني (مفتوح المصدر)', 'الخصوصية': 'استدلال محلي (وثائق المشروع؛ غير متحقق منه)', 'الأنسب لـ': 'مستخدمو سلسلة MLC LLM (تطبيق iOS متوقف)' },
           { 'التطبيق': '[LLM Farm](https://github.com/guinmoon/LLMFarm)', 'التكلفة': 'مجاني (بناء من المصدر)', 'الخصوصية': 'استدلال محلي (وثائق المشروع؛ غير متحقق منه)', 'الأنسب لـ': 'المطورون (خارج App Store، قديم)' },
           { 'التطبيق': '[Apple Intelligence](https://www.apple.com/apple-intelligence/)', 'التكلفة': 'مجاني (مدمج في iOS)', 'الخصوصية': 'محلي + Private Cloud Compute (Apple)', 'الأنسب لـ': 'المساعدة في الكتابة، ملخصات الإشعارات' },
-          { 'التطبيق': '[MemoryAI](/ar/power-local-llm/memoryai-review)', 'التكلفة': 'مجاني؛ بلا إعلانات أو مشتريات داخل التطبيق', 'الخصوصية': 'على الجهاز بعد التنزيل؛ يرسل أحداث استخدام وتقارير أعطال', 'الأنسب لـ': 'المستندات، ذاكرة قابلة للتعديل، وضع الأطفال' },
+          { 'التطبيق': '[MemoryAI](/ar/power-local-llm/memoryai-review)', 'التكلفة': 'مجاني؛ بلا إعلانات أو مشتريات داخل التطبيق', 'الخصوصية': 'على الجهاز افتراضياً؛ يرسل أحداث استخدام وتقارير أعطال', 'الأنسب لـ': 'المستندات، ذاكرة قابلة للتعديل، وضع الأطفال' },
           { 'التطبيق': '[fullmoon](/ar/power-local-llm/fullmoon-review)', 'التكلفة': 'مجاني (MIT)', 'الخصوصية': 'على الجهاز بحسب المطوّر؛ السياسة متناقضة', 'الأنسب لـ': 'دردشة بسيطة دون اتصال؛ بلا إصدارات منذ يناير 2025' },
           { 'التطبيق': '[Polyaura Cloak](/ar/power-local-llm/cloak-local-ai-review)', 'التكلفة': 'شراء لمرة واحدة ($19.99، المتجر الأمريكي)؛ دون اشتراك', 'الخصوصية': 'على الجهاز بعد تنزيل النموذج؛ استبيان اختياري وعدّادات استخدام عند تفعيلها', 'الأنسب لـ': 'دردشة بلا إعداد، مذكرات صوتية، Recap' },
         ],
@@ -8001,20 +7931,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'locally-ai',
         title: 'Locally AI: تطبيق MLX مجاني من LM Studio',
         content:
-          '**Locally AI هو تطبيق دردشة مجاني (تذكر صفحته أنه لا يجمع بيانات)، يُطوّره فريق LM Studio (مدرج باسم Element Labs Inc)، ومبني على إطار Apple MLX الخاص بشركة Apple بدلاً من llama.cpp.** وهو الوحيد بين التطبيقات الستة المقارَنة الذي يُتيح نموذج Apple الأساسي على الجهاز كواجهة دردشة. المراجعة الكاملة: [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
+          '**Locally AI هو تطبيق دردشة مجاني (تذكر صفحته أنه لا يجمع بيانات)، يُطوّره فريق LM Studio (مدرج باسم Element Labs Inc)، ومبني على إطار Apple MLX الخاص بشركة Apple بدلاً من llama.cpp.** وهو الوحيد بين التطبيقات الستة المقارَنة الذي يُتيح نموذج Apple الأساسي على الجهاز كواجهة دردشة (والتطبيقات المضافة أدناه مثل Reins وVanta وOpenClient تتيحه أيضاً). المراجعة الكاملة: [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review).',
         items: [
           '**ما هو:** تطبيق iOS/iPadOS/macOS يستخدم Apple MLX للاستدلال، طوّره الفريق الذي يقف خلف تطبيق سطح المكتب LM Studio.',
           '**التثبيت:** App Store → "Locally AI". مجاني، بدون مشتريات داخل التطبيق في الصفحة، بدون حاجة لحساب (وفق الصفحة)، ويعمل دون اتصال.',
           '**الإصدار وآخر تحديث:** v1.67.0، صدر في 4 نوفمبر 2026 (سجل إصدارات App Store)؛ وكانت الإصدارات السابقة 1.66.0 (15 أكتوبر) و1.65.0 (14 سبتمبر 2026) — أي دون ثلاثة أشهر، فلا تحذير قِدم.',
-          '**مكتبة النماذج:** Llama 3.2 وGemma 2/3/4 وQwen 3 و3.5 وDeepSeek وLFM 2.5 وBonsai وApple Foundation Models — كتالوج أوسع وأحدث من كتالوج MLC Chat.',
+          '**مكتبة النماذج:** Llama 3.2 وGemma 2/3/4 وQwen 3 و3.5 وDeepSeek وLFM (أُضيف LFM 3 في الإصدار 1.67.0) وBonsai وApple Foundation Models — كتالوج أوسع وأحدث من كتالوج MLC Chat.',
           '**iOS Shortcuts:** يوفر إجراء Shortcuts، بما يوازي دعم الأتمتة في Private LLM بتكلفة صفر.',
-          '**LM Link:** ميزة اختيارية تتصل بـ LM Studio العامل على جهاز Mac عبر ما يصفه LM Studio بأنه اتصال مشفّر من طرف إلى طرف، تُتيح لتطبيق iPhone الانتقال إلى نموذج أكبر على جهاز منزلي عند الحاجة.',
+          '**LM Link:** ميزة اختيارية تتصل بـ LM Studio العامل على حاسوبك عبر ما يصفه LM Studio بأنه اتصال مشفّر من طرف إلى طرف، تُتيح لتطبيق iPhone الانتقال إلى نموذج أكبر على جهاز منزلي عند الحاجة.',
           '**المتطلبات:** iOS/iPadOS 18.1 أو أحدث (وmacOS 26.0 أو أحدث لنسخة Mac).',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Locally AI هو الوحيد بين التطبيقات الستة المقارَنة القادر على وضع نموذج Apple الأساسي على الجهاز خلف نافذة دردشة عادية — مفيد لاختبار ما يستطيع نموذج Apple Intelligence فعله دون التنقل في قوائم أدوات الكتابة. أما لمرونة نماذج GGUF من جهات خارجية، فلا يزال PocketPal AI يمتلك الكتالوج الأكبر من النماذج.',
+            text: 'Locally AI هو الوحيد بين التطبيقات الستة المقارَنة القادر على وضع نموذج Apple الأساسي على الجهاز خلف نافذة دردشة عادية (والتطبيقات المضافة مثل Reins وVanta وOpenClient تتيحه أيضاً) — مفيد لاختبار ما يستطيع نموذج Apple Intelligence فعله دون التنقل في قوائم أدوات الكتابة. أما لمرونة نماذج GGUF من جهات خارجية، فلا يزال PocketPal AI يمتلك الكتالوج الأكبر من النماذج.',
           },
         ],
       },
@@ -8022,7 +7952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'google-ai-edge-gallery',
         title: 'Google AI Edge Gallery: تطبيق Gemma 4 المجاني من Google',
         content:
-          '**Google AI Edge Gallery هو تطبيق Google المجاني لتشغيل نماذج Gemma 4 على الهاتف، وهو متاح في App Store لـ iPhone.** تعرض الصفحة دردشة ذكاء اصطناعي مع وضع تفكير، ومهارات الوكيل، وإدخال الصور والصوت، وقياس أداء النماذج. تقول Google إن التطبيق قيد التطوير النشط. المراجعة الكاملة: [مراجعة Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review).',
+          '**Google AI Edge Gallery هو تطبيق Google المجاني لتشغيل نماذج Gemma 4 على الهاتف، وهو متاح في App Store لـ iPhone.** تعرض الصفحة دردشة ذكاء اصطناعي مع وضع تفكير، ومهارات الوكيل، وإدخال الصور والصوت، وقياس أداء النماذج. يصف README الخاص بـ Google التطبيق بأنه إصدار تجريبي (Beta). المراجعة الكاملة: [مراجعة Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review).',
         items: [
           '**ما هو:** تطبيق Google لعرض الذكاء الاصطناعي على الجهاز، مبني على بيئة LiteRT-LM من Google. مجاني؛ ولا تُعرض مشتريات داخل التطبيق.',
           '**التثبيت:** App Store → "Google AI Edge Gallery". يتطلب iOS 17.0 أو أحدث. تُنزَّل النماذج بشكل منفصل داخل التطبيق.',
@@ -8082,11 +8012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'apple-intelligence',
         title: 'Apple Intelligence: ذكاء اصطناعي على الجهاز مدمج في النظام',
         content:
-          '**يُشغّل Apple Intelligence نموذج الأساس الخاص بـ Apple والبالغ ~3B معامل على الجهاز في iPhone 15 Pro والإصدارات الأحدث (جيل iPhone 15 Pro، وتفيد التقارير بذاكرة 8 جيجابايت؛ ولا تعلن Apple حجم الذاكرة).** ليس تطبيق دردشة افتراضياً — بل تقول Apple إن النماذج الكامنة وراءه مضبوطة لكتابة النصوص وتحسينها وتلخيص الإشعارات وتنفيذ الإجراءات داخل التطبيقات. منذ iOS 26، يُتيح إطار عمل Foundation Models الخاص بـ Apple لمطوّري الجهات الخارجية استدعاء هذا النموذج نفسه على الجهاز مباشرةً، وتطبيقات مثل Locally AI تستخدمه الآن لتقديم واجهة دردشة حقيقية فوقه. ويوسّع iOS 27 هذا الإطار: يذكر دليل المطورين من Apple أن التطبيقات تستطيع استخدام أي نموذج لغوي يتوافق مع بروتوكول النماذج اللغوية فيه، بما في ذلك نماذج Apple نفسها والنماذج السحابية.',
+          '**يُشغّل Apple Intelligence نماذج الأساس على الجهاز من Apple (نموذج كثيف بـ3 مليارات معامل، وعلى أقوى شرائح Apple نموذج متفرّق بـ20 مليار معامل يفعّل من 1 إلى 4 مليارات معامل لكل طلب، بحسب إعلان Apple في يونيو 2026) في iPhone 15 Pro والإصدارات الأحدث (جيل iPhone 15 Pro، وتفيد التقارير بذاكرة 8 جيجابايت؛ ولا تعلن Apple حجم الذاكرة).** لا تذكر Apple أي أجهزة iPhone تشغّل النموذج الأكبر. ليس تطبيق دردشة افتراضياً — بل تقول Apple إن النماذج الكامنة وراءه مضبوطة لكتابة النصوص وتحسينها وتلخيص الإشعارات وتنفيذ الإجراءات داخل التطبيقات. منذ iOS 26، يُتيح إطار عمل Foundation Models الخاص بـ Apple لمطوّري الجهات الخارجية استدعاء هذا النموذج نفسه على الجهاز مباشرةً، وتطبيقات مثل Locally AI تستخدمه الآن لتقديم واجهة دردشة حقيقية فوقه. ويوسّع iOS 27 هذا الإطار: يذكر دليل المطورين من Apple أن التطبيقات تستطيع استخدام أي نموذج لغوي يتوافق مع بروتوكول النماذج اللغوية فيه، بما في ذلك نماذج Apple نفسها والنماذج السحابية.',
         items: [
           '**أين يقع:** مدمج في iOS 18+ (أُضيف إطار عمل Foundation Models في iOS 26). يُفعَّل من الإعدادات → Apple Intelligence وSiri.',
           '**متطلبات الجهاز:** iPhone 15 Pro / 15 Pro Max، وسلسلة iPhone 16، وiPhone 16e، وسلسلة iPhone 17، وأجهزة 2026: iPhone 18 Pro وiPhone 18 Pro Max وiPhone Duo (A20 Pro). أجهزة iPhone الأقدم (14 وما قبله) لا تدعم Apple Intelligence. راجع قائمة التوافق الحالية من Apple لنظام iOS 27 قبل الشراء.',
-          '**Siri AI (iOS 27):** تصف Apple ميزة Siri AI بأنها متاحة بنسخة تجريبية في iOS 27، وتُطرح بالإنجليزية أولاً، وليست متاحة مبدئياً في الاتحاد الأوروبي على iOS، وتخضع لحدود استخدام يومية في بعض الميزات المعتمدة على الخوادم. وهي منفصلة عن تطبيقات الدردشة على الجهاز في هذا الدليل.',
+          '**Siri AI (iOS 27):** تصف Apple ميزة Siri AI بأنها متاحة بنسخة تجريبية في iOS 27 في مجموعة محدودة من اللغات عند الإطلاق (تذكر حاشية Apple: الصينية التقليدية والإنجليزية والفرنسية واليابانية والكورية والنرويجية والبرتغالية والإسبانية والتركية والفيتنامية)، وليست متاحة مبدئياً في الاتحاد الأوروبي على iOS، وتخضع لحدود استخدام يومية في بعض الميزات المعتمدة على الخوادم. وهي منفصلة عن تطبيقات الدردشة على الجهاز في هذا الدليل.',
           '**ميزات النظام:** أدوات الكتابة (الكتابة، التحسين، التلخيص)، ملخصات الإشعارات، Genmoji.',
           '**إطار عمل Foundation Models (iOS 26+):** واجهة برمجة Swift أصلية تُتيح للمطورين وصولاً مباشراً إلى النموذج نفسه على الجهاز بأسطر برمجية قليلة — بهذه الطريقة يُتيحه Locally AI كخيار دردشة، وبها يستطيع إجراء "Use Model" في Shortcuts توجيه المطالبة إليه أو إلى Private Cloud Compute أو إلى ChatGPT.',
           '**Private Cloud Compute:** للمهام التي تتجاوز قدرة النموذج على الجهاز، يمكن لـ Apple Intelligence إرسال الطلب إلى Private Cloud Compute (PCC) — خوادم تُشغّلها Apple بنماذج أكبر تذكر Apple أنها لا تحتفظ ببيانات المستخدمين. للاطلاع على الإعدادات المتاحة على جهازك، راجع وثائق Apple حول Apple Intelligence والخصوصية.',
@@ -8108,7 +8038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مكتبة النماذج:** تُنزَّل النماذج داخل التطبيق (وفق صفحة النماذج لدى المطوّر، يبلغ أول تنزيل نحو 0.8 جيجابايت، أو نحو 2.6 جيجابايت على أجهزة iPhone بذاكرة 6 جيجابايت أو أكثر)، ويمكن استيراد ملفات GGUF مخصصة من Hugging Face. يستخدم محرّكَي استدلال: llama.cpp وLiteRT من Google.',
           '**الميزات:** أسئلة عن المستندات، وذاكرة وكيل يمكنك فتحها وتعديلها وحذفها، ووضع صوتي حر اليدين (إدخال صوتي وقراءة بصوت عالٍ على الجهاز)، وفهم الصور بنماذج الرؤية، ووضع أطفال مقفل برمز PIN للوالدين.',
           '**المتطلبات والسعر:** iOS 16.4 أو أحدث. مجاني، بلا إعلانات أو اشتراكات أو مشتريات داخل التطبيق.',
-          '**الخصوصية والترخيص:** تبقى المحادثات والمستندات والذكريات على الجهاز بعد تنزيل النموذج. يرسل التطبيق أحداث استخدام وتقارير أعطال (دون محتوى المحادثات بحسب المطوّر). لم نعثر على شيفرة مصدرية عامة.',
+          '**الخصوصية والترخيص:** تبقى المحادثات والمستندات والذكريات على الجهاز بعد تنزيل النموذج ما لم تفعّل ميزات اختيارية: البحث على الويب (تُرسل كلمات البحث إلى You.com أو Wikipedia)، أو نموذج على حاسوبك الخاص، أو النسخ الاحتياطي في iCloud. يرسل التطبيق أحداث استخدام وتقارير أعطال (دون محتوى المحادثات بحسب المطوّر). لم نعثر على شيفرة مصدرية عامة.',
           '**طريقة التثبيت:** App Store. صدر لأول مرة في 30 مارس 2026، فهو تطبيق حديث. يُدرج App Store الإصدار 1.0.96.',
         ],
         callouts: [
@@ -8182,7 +8112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chocky مساعد بسعر 0.99 دولار لأجهزة iPhone وiPad وMac يحمل نموذج ذكاء اصطناعي محليًا صغيرًا داخل تنزيله البالغ 4 GB.** أُضيف بعد المقارنة الرئيسية، فليس ضمن أرقام السرعة ولم تختبره PromptQuorum.',
         items: [
           '**المدمج:** بحسب الجهة المطوّرة، نموذج Qwen3 0.6B وصوت وموسوعة دون اتصال، فيجيب في وضع الطيران بعد التثبيت مباشرة. أما النماذج الأكبر (Qwen3 1.7B وQwen3.5 4B وGemma 3n E2B وQwen3 4B وMinistral 3 3B) فتنزيلات اختيارية، ويمكن إضافة ملف .gguf لديك بالفعل.',
-          '**الميزات:** أسئلة صوتية وإجابات منطوقة، وترجمة دون اتصال، والتعرف على النباتات والحيوانات بالكاميرا، ومراسلة الأشخاص القريبين عبر Bluetooth، وتقويم وتذكيرات وملاحظات، وتطبيق لـ Apple Watch منذ الإصدار 1.2.',
+          '**الميزات:** أسئلة صوتية وإجابات منطوقة، وترجمة دون اتصال، والتعرف على النباتات والحيوانات بالكاميرا، ومراسلة الأشخاص القريبين عبر Bluetooth، وتقويم وتذكيرات وملاحظات، وتطبيق لـ Apple Watch منذ الإصدار 1.3.',
           '**المتطلبات والسعر:** iOS 17 أو أحدث. 0.99 دولار لمرة واحدة في الولايات المتحدة، مع المشاركة العائلية ودون اشتراك؛ ونحو 4 GB، فثبّته عبر Wi-Fi.',
           '**الخصوصية والترخيص:** بحسب السياسة تبقى الأسئلة والصوت والملفات على الجهاز، مع ميزات إنترنت اختيارية (الطقس والأخبار والبريد ودردشة المنطقة) يمكن إيقافها. لم نعثر على شيفرة مصدرية عامة.',
           '**طريقة التثبيت:** App Store. صدر أول مرة في 15 نوفمبر 2026؛ ويذكر App Store الإصدار 1.3 المحدَّث في 13 ديسمبر 2026، مع تقييمين في الولايات المتحدة وقت الفحص.',
@@ -8472,9 +8402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-by-tier',
         title: 'النماذج حسب فئة iPhone',
         content:
-          '**ذاكرة iPhone العشوائية هي التي تُحدد الحد الأقصى لحجم النموذج، لا جيل الشريحة.** يستطيع iPhone بذاكرة 6 جيجابايت (14 Pro، 15) تشغيل نماذج 1.7B؛ ويستطيع iPhone بذاكرة 8 جيجابايت فأكثر (15 Pro، سلسلة 16، 16e، سلسلة 17) تشغيل نماذج 3B–4B. نماذج صغيرة أحدث تستحق التجربة إلى جانب Phi-4 Mini: Gemma 4 E2B وE4B (من Google، أبريل 2026؛ نحو 2.58 جيجابايت و3.65 جيجابايت كملفات LiteRT-LM) وسلسلة Qwen3.5 الصغيرة (من Alibaba، مارس 2026؛ بأحجام 0.8B و2B و4B و9B، بترخيص Apache 2.0 وفق ملخص Artificial Analysis). لا توجد لدى PromptQuorum أرقام سرعة لها؛ ويوفرها Locally AI وGoogle AI Edge Gallery مباشرةً. للاطلاع على المشهد الأوسع للنماذج عبر جميع الأجهزة (ليس الأجهزة المحمولة فقط)، راجع [أفضل نماذج LLM المحلي في 2026](/ar/local-llms/best-local-llms).',
-        image: '/images/iphone-llm-apps-models-tier-en.svg',
-        imageCaption: 'نماذج LLM محلية موصى بها حسب فئة ذاكرة RAM في iPhone، من 4 GB حتى iPhone 17 Pro بذاكرة 12 GB',
+          '**ذاكرة iPhone العشوائية هي التي تُحدد الحد الأقصى لحجم النموذج، لا جيل الشريحة.** يستطيع iPhone بذاكرة 6 جيجابايت (14 Pro، 15) تشغيل نماذج 1.7B؛ ويستطيع iPhone بذاكرة 8 جيجابايت فأكثر (15 Pro، سلسلة 16، 16e، سلسلة 17) تشغيل نماذج 3B–4B. نماذج صغيرة أحدث تستحق التجربة إلى جانب Phi-4 Mini: Gemma 4 E2B وE4B (من Google، 31 مارس 2026؛ نحو 2.58 جيجابايت و3.65 جيجابايت كملفات LiteRT-LM) وسلسلة Qwen3.5 الصغيرة (من Alibaba، مارس 2026؛ بأحجام 0.8B و2B و4B و9B، بترخيص Apache 2.0 وفق ملخص Artificial Analysis). لا توجد لدى PromptQuorum أرقام سرعة لها؛ ويوفرها Locally AI وGoogle AI Edge Gallery مباشرةً. للاطلاع على المشهد الأوسع للنماذج عبر جميع الأجهزة (ليس الأجهزة المحمولة فقط)، راجع [أفضل نماذج LLM المحلي في 2026](/ar/local-llms/best-local-llms).',
         columns: ['الطراز (السنة، الذاكرة)', 'النموذج الموصى به', 'حجم التنزيل'],
         rows: [
           { 'الطراز (السنة، الذاكرة)': 'iPhone 18 Pro / Pro Max (2026، ~12 جيجابايت وفق تقارير)', 'النموذج الموصى به': 'ابدأ كما في 17 Pro؛ لم تنشر Apple حجم الذاكرة', 'حجم التنزيل': '~2.0–3.7 جيجابايت' },
@@ -8488,7 +8416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'لأجهزة iPhone الأقدم بذاكرة 6 جيجابايت، يُعدّ Qwen3 1.7B أو SmolLM 2 1.7B (Hugging Face) خيارين معقولين في 2026؛ ويُعدّ Qwen3.5 2B خياراً أحدث من الفئة الحجمية نفسها. تُنتج النماذج بهذا الحجم ردوداً قصيرة متماسكة (1–3 فقرات) لكنها تُعاني في الاستدلال متعدد الخطوات. لا تُثبّت Phi-4 Mini على iPhone بذاكرة 6 جيجابايت — فهو يتسع له نظرياً لكن iOS يُنهي التطبيق الذي يتجاوز حد الذاكرة المسموح به، وهو يختلف من جهاز لآخر. لا تذكر صفحات منتجات Apple حجم ذاكرة iPhone: أرقام الذاكرة هنا مواصفات متداولة على نطاق واسع، ورقم ~12 جيجابايت لـ iPhone 18 Pro مصدره تقارير صحفية.',
+            text: 'لأجهزة iPhone الأقدم بذاكرة 6 جيجابايت، يُعدّ Qwen3 1.7B أو SmolLM 2 1.7B (Hugging Face) خيارين معقولين في 2026؛ ويُعدّ Qwen3.5 2B خياراً أحدث من الفئة الحجمية نفسها. تُنتج النماذج بهذا الحجم ردوداً قصيرة متماسكة (1–3 فقرات) لكنها تُعاني في الاستدلال متعدد الخطوات. لا تُثبّت Phi-4 Mini على iPhone بذاكرة 6 جيجابايت — فهو يتسع له نظرياً لكن iOS يُنهي التطبيق الذي يتجاوز حد الذاكرة المسموح به، وهو يختلف من جهاز لآخر. لا تذكر صفحات منتجات Apple حجم ذاكرة iPhone: أرقام الذاكرة هنا مأخوذة من قوائم مواصفات لجهات خارجية (GSMArena)، ورقم ~12 جيجابايت لـ iPhone 18 Pro مصدره تقرير MacRumors في 9 سبتمبر 2026 الذي يستند إلى Xcode 27.',
           },
         ],
       },
@@ -8497,8 +8425,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'استنزاف البطارية والتباطؤ الحراري',
         content:
           '**الاستدلال بنماذج LLM على الجهاز في iPhone مُكثَّف على المعالج المركزي ووحدة الرسومات ويُولّد حرارة.** والتوليد المستمر قد يُبطّئ الشريحة ويستنزف البطارية بسرعة؛ ولم يقِس PromptQuorum هذا الاستنزاف.',
-        image: '/images/iphone-llm-apps-battery-thermal-en.svg',
-        imageCaption: 'دليل البطارية والحرارة لنماذج LLM المحلية على iPhone: استهلاك الطاقة والتقييد الحراري ونصائح التبريد',
         items: [
           '**قد يؤدي التوليد المستمر إلى التباطؤ الحراري.** حين تسخن الشريحة، يُقلّص iOS سرعات المعالجة فتنخفض الرموز في الثانية. ويتوقف موعد بدء ذلك ومقدار الانخفاض على الهاتف والغطاء والشحن ودرجة حرارة الغرفة؛ ولم يقس PromptQuorum ذلك. يستعيد الجهاز سرعته بعد التبريد.',
           '**التخفيف:** أبقِ iPhone بشاشته لأعلى على سطح صلب (لا في يدك أو جيبك) خلال جلسات الاستدلال الطويلة للسماح بتبديد الحرارة. غطاء التبريد السلبي مفيد لكنه نادراً ما يكون ضرورياً للتفاعلات القصيرة.',
@@ -8517,8 +8443,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'iOS Shortcuts وSiri والتحميل الجانبي',
         content:
           '**يتفاوت التكامل مع iOS تفاوتاً كبيراً بين التطبيقات.** يدعم Private LLM وLocally AI كلاهما Shortcuts؛ وتذكر ملاحظات إصدار PocketPal AI في App Store دعم Shortcuts (الإصدار 1.11.7)، أما Google AI Edge Gallery وMLC Chat فهما تطبيقا دردشة مستقلان ولا يُذكر فيهما تكامل مع Shortcuts أو Siri في ملف README أو صفحة App Store.',
-        image: '/images/iphone-llm-apps-ios-integration-en.svg',
-        imageCaption: 'تكامل iOS لتطبيقات LLM المحلية على iPhone: دعم Shortcuts وSiri والمصدر المفتوح والتثبيت من App Store',
         items: [
           '**Private LLM** يتصل بـ Shortcuts وSiri وفق المطوّر، ويمكنه تمرير الردود إلى تطبيقات تدعم x-callback-url. وهو الأكثر اندماجاً أصيلاً مع iOS بين تطبيقات الدردشة هنا.',
           '**Locally AI** يوفر إجراء Shortcuts مجاناً، ويستطيع توجيه اختصار إلى نموذج Apple الأساسي على الجهاز عبر تكامله مع إطار Foundation Models — مع أتمتة Shortcuts دون دفع، ويذكر موقعه أيضاً تكاملاً مع Siri (Hey, Locally AI).',
@@ -8532,7 +8456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         promptExamples: [
           {
             label: 'اختصار Private LLM: تلخيص النص المحدد',
-            text: '1. المدخل: تمرّر قائمة المشاركة النص المحدد إلى الاختصار بوصفه مدخل الاختصار (Shortcut Input).\n2. الإجراء: إجراء توليد النص في Private LLM (من إجراءات Shortcuts الخاصة بتطبيق Private LLM) → المطالبة: "لخّص النص التالي في ثلاث نقاط رئيسية: [مدخل الاختصار]" → اختر نموذجاً مثبتاً في التطبيق.\n3. الإجراء: "Show Result" أو "Copy to Clipboard".\nفعّل "Show in Share Sheet" لتشغيله على النص المحدد في أي تطبيق فيه زر مشاركة، دون اتصال بعد تنزيل النموذج. أسماء الإجراءات تتبع وصف المطوّر وقد تختلف باختلاف إصدار التطبيق.',
+            text: '1. المدخل: تمرّر قائمة المشاركة النص المحدد إلى الاختصار بوصفه مدخل الاختصار (Shortcut Input).\n2. الإجراء: إجراء توليد النص في Private LLM (من إجراءات Shortcuts الخاصة بتطبيق Private LLM) → المطالبة: "لخّص النص التالي في ثلاث نقاط رئيسية: [مدخل الاختصار]" → اختر نموذجاً مثبتاً في التطبيق.\n3. الإجراء: "Show Result" أو "Copy to Clipboard".\nفعّل "Show in Share Sheet" لتشغيله على النص المحدد في أي تطبيق فيه زر مشاركة، دون اتصال بعد تنزيل النموذج. وفق الأسئلة الشائعة للمطوّر، لا يتيح iOS لاختصار تشغيل النموذج بالكامل في الخلفية: لا يُفعَّل وصول Apple إلى وحدة المعالجة الرسومية في الخلفية إلا بعد تفاعل مباشر (نقر أو سحب) داخل التطبيق، وبدونه يقتصر النموذج على وحدة المعالجة المركزية التي يقول المطوّر إنها أبطأ بأكثر من عشرة أضعاف. أسماء الإجراءات تتبع وصف المطوّر وقد تختلف باختلاف إصدار التطبيق.',
           },
           {
             label: 'اختصار Apple Intelligence: إعادة كتابة النبرة',
@@ -8542,7 +8466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'للاستخدام بدون لمس الهاتف أثناء القيادة أو الطهي، يُعدّ Private LLM وLocally AI التطبيقين الوحيدين بين التطبيقات الخمسة من جهات خارجية في المقارنة الرئيسية اللذين يذكر مطوّراهما تكامل Siri، مما يتيح استخدامهما دون لمس الهاتف. يدعم Apple Intelligence الصوت عبر Siri لكن لمهام النظام فقط (الكتابة والتلخيص وإجراءات التطبيق) — ولا يتيح أسئلة وأجوبة عامة كما تفعل تطبيقات الدردشة.',
+            text: 'للاستخدام بدون لمس الهاتف (مثلًا أثناء الطهي)، يُعدّ Private LLM وLocally AI التطبيقين الوحيدين بين التطبيقات الخمسة من جهات خارجية في المقارنة الرئيسية اللذين يذكر مطوّراهما تكامل Siri، مما يتيح استخدامهما دون لمس الهاتف. يدعم Apple Intelligence الصوت عبر Siri لكن لمهام النظام فقط (الكتابة والتلخيص وإجراءات التطبيق) — ولا يتيح أسئلة وأجوبة عامة كما تفعل تطبيقات الدردشة.',
           },
         ],
       },
@@ -8576,8 +8500,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Google AI Edge Gallery — [صفحة App Store](https://apps.apple.com/app/id6749645337) (v1.0.19، مجاني، iOS 17.0+، Gemma 4، Agent Skills، Thinking Mode) و[github.com/google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) و[صفحة Gemma 4 في LiteRT-LM](https://developers.google.com/edge/litert-lm/models/gemma-4) من Google (أحجام ملفات E2B/E4B واستهلاك الذاكرة، أرقام الشركة المصنِّعة). قُرئت في 26 ديسمبر 2026.',
           'MLC Chat / مشروع MLC LLM — [صفحة App Store](https://apps.apple.com/us/app/mlc-chat/id6448482937) (v1.6، 27 سبتمبر 2024، سجل الإصدارات) و[llm.mlc.ai](https://llm.mlc.ai/docs/deploy/ios.html) و[github.com/mlc-ai/mlc-llm](https://github.com/mlc-ai/mlc-llm) (مستودع المحرك). قُرئت في 26 ديسمبر 2026.',
           'LLM Farm — [github.com/guinmoon/LLMFarm](https://github.com/guinmoon/LLMFarm) (README: "غير متاح مؤقتاً" في TestFlight وApp Store؛ الإصدار 1.4.3 في 27 يناير 2025؛ آخر دفعة كود في 30 يناير 2026؛ تعليق المطوّر بتاريخ 19 نوفمبر 2025 في [issue 132](https://github.com/guinmoon/LLMFarm/issues/132)) و[مراجعة LLM Farm من PromptQuorum](/ar/power-local-llm/llm-farm-review). قُرئت في 26 ديسمبر 2026.',
-          'Apple Intelligence والنماذج الأساسية على الجهاز — [Apple Machine Learning Research](https://machinelearning.apple.com) و[دليل ما الجديد في iOS 27 للمطورين](https://developer.apple.com/wwdc26/guides/ios/) (إطار عمل Foundation Models) و[صفحة iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro، Neural Engine مزدوج بـ16 نواة، Siri AI بنسخة تجريبية، بلا رقم للذاكرة) و[صفحة iPhone Duo](https://www.apple.com/iphone-duo/). قُرئت في 26 ديسمبر 2026.',
+          'Apple Intelligence والنماذج الأساسية على الجهاز — [Apple Machine Learning Research عن الجيل الثالث من Apple Foundation Models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models) و[دليل ما الجديد في iOS 27 للمطورين](https://developer.apple.com/wwdc26/guides/ios/) (إطار عمل Foundation Models) و[صفحة iPhone 18 Pro](https://www.apple.com/iphone-18-pro/) (A20 Pro، Neural Engine مزدوج بـ16 نواة، Siri AI بنسخة تجريبية مع الحاشية الخاصة باللغات، بلا رقم للذاكرة) و[صفحة iPhone Duo](https://www.apple.com/iphone-duo/). قُرئت في 26 ديسمبر 2026.',
           'سلسلة Qwen3.5 الصغيرة (0.8B–9B، مارس 2026) — [ملخص Artificial Analysis](https://artificialanalysis.ai/articles/qwen3-5-small-models).',
+          'تاريخ إصدار Gemma 4 — [سجل إصدارات Gemma](https://ai.google.dev/gemma/docs/releases) من Google DeepMind (Gemma 4: 31 مارس 2026). ذاكرة iPhone 18 Pro — [MacRumors، 9 سبتمبر 2026](https://macrumors.com/2026/09/09/iphone-18-pro-and-pro-max-ram/) (عُثر على الذاكرة في Xcode 27). قُرئت في 26 ديسمبر 2026. أما بقية أرقام ذاكرة iPhone فهي بيانات من جهات خارجية لا تنشرها Apple: صفحات مواصفات [GSMArena](https://www.gsmarena.com).',
           'Shortcuts وLM Link — [دليل إجراء “Use Model”](https://support.apple.com/guide/shortcuts/tpg3vrvwmclv) من Apple (خيارات النموذج: على الجهاز وPrivate Cloud Compute وChatGPT) و[دليل LM Link في Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) من LM Studio (اتصال مشفّر من طرف إلى طرف؛ يتطلب إعداده حساب LM Studio واتصالاً بالإنترنت). روجع في 26 ديسمبر 2026.',
         ],
       },
@@ -8603,7 +8528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام Siri مع نموذج محلي؟',
-            a: 'نعم، مع Private LLM (4.99 دولار دفعة واحدة). يذكر المطوّر أنه يتصل مباشرةً بـ Siri وShortcuts، بحيث يمكن توجيه المطالبة إلى النموذج على الجهاز دون اتصال بالإنترنت. ويذكر Locally AI على موقعه أيضاً تكامل Siri (Hey, Locally AI) ويدعم أتمتة Shortcuts؛ أما PocketPal AI وGoogle AI Edge Gallery وMLC Chat فلا تذكر تكاملاً صوتياً مع Siri. يتكامل Apple Intelligence مع Siri لكن لمهام النظام فقط (الكتابة والتلخيص وإجراءات التطبيق)، لا لأسئلة وأجوبة عامة؛ وSiri AI ميزة منفصلة بنسخة تجريبية في iOS 27، بالإنجليزية أولاً وغير متاحة مبدئياً في الاتحاد الأوروبي.',
+            a: 'نعم، مع Private LLM (4.99 دولار دفعة واحدة). يذكر المطوّر أنه يتصل مباشرةً بـ Siri وShortcuts، بحيث يمكن توجيه المطالبة إلى النموذج على الجهاز دون اتصال بالإنترنت. ويذكر Locally AI على موقعه أيضاً تكامل Siri (Hey, Locally AI) ويدعم أتمتة Shortcuts؛ أما PocketPal AI وGoogle AI Edge Gallery وMLC Chat فلا تذكر تكاملاً صوتياً مع Siri. يتكامل Apple Intelligence مع Siri لكن لمهام النظام فقط (الكتابة والتلخيص وإجراءات التطبيق)، لا لأسئلة وأجوبة عامة؛ وSiri AI ميزة منفصلة بنسخة تجريبية في iOS 27، بمجموعة محدودة من اللغات عند الإطلاق وغير متاحة مبدئياً في الاتحاد الأوروبي.',
           },
           {
             q: 'هل تعمل هذه التطبيقات على iPhone SE أو الأجهزة الأقدم؟',
@@ -8623,7 +8548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام الذكاء الاصطناعي المحلي في iOS Shortcuts؟',
-            a: 'نعم، عبر Private LLM (إجراءات Shortcuts الخاصة به)، أو Locally AI (إجراء Shortcuts مجاني)، أو Apple Intelligence (إجراء "Use Model"، منذ iOS 26). وتذكر ملاحظات إصدار PocketPal AI في App Store دعم Shortcuts (الإصدار 1.11.7)؛ أما Google AI Edge Gallery وMLC Chat فلا تذكران إجراءات Shortcuts. من بين التطبيقات الخمسة من جهات خارجية في المقارنة الرئيسية، يُعدّ Locally AI الخيار المجاني الوحيد الذي يذكر دعم Shortcuts والوصول إلى نموذج Apple ذاته على الجهاز معاً.',
+            a: 'نعم، عبر Private LLM (إجراءات Shortcuts الخاصة به)، أو Locally AI (إجراء Shortcuts مجاني)، أو Apple Intelligence (إجراء "Use Model"، منذ iOS 26). وتذكر ملاحظات إصدار PocketPal AI في App Store دعم Shortcuts (الإصدار 1.11.7)؛ أما Google AI Edge Gallery وMLC Chat فلا تذكران إجراءات Shortcuts. من بين التطبيقات الخمسة من جهات خارجية في المقارنة الرئيسية، يُعدّ Locally AI الخيار المجاني الوحيد الذي يذكر دعم Shortcuts والوصول إلى نموذج Apple ذاته على الجهاز معاً (والتطبيقات المضافة مثل Reins وVanta وOpenClient تتيح نموذج Apple أيضاً).',
           },
           {
             q: 'كيف يُقارن الذكاء الاصطناعي المحلي بتطبيق ChatGPT على iPhone؟',
@@ -8639,7 +8564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يستطيع iPhone Duo أو iPhone 18 Pro تشغيل نموذج لغوي محلي دون اتصال؟',
-            a: 'من حيث المبدأ نعم: كلاهما يستخدم شريحة A20 Pro من Apple، وتعمل التطبيقات في هذا الدليل على أي iPhone يستوفي الحد الأدنى لنظام iOS الخاص بها. ما يحدد حجم النموذج هو الذاكرة العشوائية، ولا تذكر صفحتا iPhone 18 Pro وiPhone Duo لدى Apple رقماً للذاكرة؛ وتضع تقارير صحفية iPhone 18 Pro عند 12 جيجابايت، وهو غير مؤكد. لا توجد لدى PromptQuorum سرعات مقاسة للهاتفين. ثبّت PocketPal AI وشغّل اختبار الأداء المدمج فيه لترى ما يفعله هاتفك فعلياً.',
+            a: 'من حيث المبدأ نعم: كلاهما يستخدم شريحة A20 Pro من Apple، وتعمل التطبيقات في هذا الدليل على أي iPhone يستوفي الحد الأدنى لنظام iOS الخاص بها. ما يحدد حجم النموذج هو الذاكرة العشوائية، ولا تذكر صفحتا iPhone 18 Pro وiPhone Duo لدى Apple رقماً للذاكرة؛ وذكر موقع MacRumors في 9 سبتمبر 2026، استنادًا إلى Xcode 27، أن iPhone 18 Pro يضم 12 جيجابايت، لكن Apple لم تؤكد ذلك. لا توجد لدى PromptQuorum سرعات مقاسة للهاتفين. ثبّت PocketPal AI وشغّل اختبار الأداء المدمج فيه لترى ما يفعله هاتفك فعلياً.',
           },
           {
             q: 'هل تعمل هذه التطبيقات على iPad؟',
@@ -8651,7 +8576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يوجد تطبيق Ollama لـ iPhone؟',
-            a: 'تدرج صفحة التنزيل الخاصة بـ Ollama أنظمة macOS وWindows وLinux، ولا تدرج تطبيق iPhone. لاستخدام نماذج Ollama أو LM Studio من iPhone، شغّل الخادم على Mac أو حاسوب واتصل من تطبيق عميل؛ ويوفر Locally AI ميزة LM Link، وهي اتصال بـ LM Studio على جهاز Mac يصفه LM Studio بأنه مشفّر. أما للنماذج التي تعمل بالكامل على الهاتف، فاستخدم التطبيقات في هذا الدليل.',
+            a: 'تدرج صفحة التنزيل الخاصة بـ Ollama أنظمة macOS وWindows وLinux، ولا تدرج تطبيق iPhone. لاستخدام نماذج Ollama أو LM Studio من iPhone، شغّل الخادم على Mac أو حاسوب واتصل من تطبيق عميل؛ ويوفر Locally AI ميزة LM Link، وهي اتصال بـ LM Studio على حاسوبك يصفه LM Studio بأنه مشفّر. أما للنماذج التي تعمل بالكامل على الهاتف، فاستخدم التطبيقات في هذا الدليل.',
           },
           {
             q: 'هل أنزّل Gemma 4 أم Phi-4 Mini؟',
@@ -8680,7 +8605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أفضل نماذج LLM المحلي في 2026](/ar/local-llms/best-local-llms) — مشهد أوسع للنماذج يُغطي جميع مستويات الأجهزة، لا الأجهزة المحمولة فقط.',
           '[بناء مساعد صوتي محلي على هاتفك: Whisper + LLM محلي](/ar/power-local-llm/voice-assistant-local-mobile-offline) — يُوسّع هذه التطبيقات بإدخال/إخراج صوتي بدون اتصال.',
           '[أفضل تطبيق ذكاء اصطناعي محلي للحواسيب الضعيفة](/ar/power-local-llm/best-local-ai-app-low-end-pc) — بديل سطح مكتب للمستخدمين الراغبين في الاتصال عن بُعد بجهاز منزلي أكثر قدرة.',
-          '[مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — نظرة أقرب على Enclave AI، وهو مساعد ذكاء اصطناعي على الجهاز لأجهزة iPhone وiPad وMac مع التفاعل مع المستندات وأتمتة Siri وShortcuts.',
+          '[مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — نظرة أقرب على Enclave AI، وهو مساعد ذكاء اصطناعي على الجهاز لأجهزة iPhone وiPad وMac مع التفاعل مع المستندات وأتمتة Siri وShortcuts. تشترط صفحة التطبيق في App Store نظام iOS 27.0 أو أحدث.',
           '[دليل برامج LLM المحلي 2026](/ar/directory) — دليل شامل بجميع أدوات LLM المحلي الجديرة بالاهتمام عبر جميع المنصات.',
         ],
       },

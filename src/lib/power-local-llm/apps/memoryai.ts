@@ -62,8 +62,8 @@ export const app: ToolRecord = {
   // with Vision AI models; importModels = custom GGUF import from Hugging Face.
   compare: { offline: true, importModels: true, modelDownloads: true, visionInput: true, voice: true },
   lastVerifiedDate: '2026-12-18',
-  lastUpstreamUpdate: '2026-12-16', // Google Play "Updated on Dec 16, 2026" (build 1.0.89); App Store v1.0.66 is older (2026-11-10); read 2026-12-18
-  lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.ts.memoryai',
+  lastUpstreamUpdate: '2026-12-26', // App Store: version 1.0.96, current version release date 2026-12-26 (iTunes lookup, read 2026-12-26); Google Play last read 2026-12-18 (Dec 16, 2026, build 1.0.89)
+  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/memoryai-offline-private-ai/id6758719586',
   founderReviewedDate: '2026-10-19', // Alessandro Facchini reviewed the draft and supplied technical corrections plus a maker note 2026-10-19; drives the amber Founder-reviewed banner + star
   founder: {
     who: {

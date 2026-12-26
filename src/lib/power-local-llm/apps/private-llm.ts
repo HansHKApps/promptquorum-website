@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true },
   lastVerifiedDate: '2026-12-11',
-  lastUpstreamUpdate: '2026-10-28', // App Store (iTunes lookup) v1.9.18 released 2026-10-28, read 2026-12-11
+  lastUpstreamUpdate: '2026-12-16', // App Store (iTunes lookup) v1.9.20 released 2026-12-16, read 2026-12-26
   lastUpstreamUpdateSource: 'https://apps.apple.com/app/apple-store/id6448106860',
 }
