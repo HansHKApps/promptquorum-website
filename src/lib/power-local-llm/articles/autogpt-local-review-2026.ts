@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[Hermes Agent Review 2026](/power-local-llm/hermes-agent-review) — Nous Research\'s MIT-licensed autonomous agent with persistent memory, a self-improving skill loop, and multi-platform messaging access.',
-          '[Do Autonomous Local Agents Actually Work?](/power-local-llm/autonomous-local-agents-actually-work) — a hands-on evaluation of scoped vs. autonomous local agent stacks, including where AutoGPT\'s planning-loop architecture fits.',
+          '[Do Autonomous Local Agents Actually Work?](/power-local-llm/autonomous-local-agents-actually-work) — a documentation-based guide to scoped vs. autonomous local agent stacks, including where AutoGPT\'s planning-loop architecture fits.',
           '[Msty Go Review 2026](/power-local-llm/msty-go-review) — a scoped, sandboxed task-automation agent from the makers of Msty, positioned between a chat client and a fully autonomous agent.',
           '[Continue.dev vs. Cline vs. Aider (Local)](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — scoped, supervised local coding agents as an alternative to unscoped autonomous agents.',
           '[Langflow Review 2026](/power-local-llm/langflow-visual-ai-orchestration-review) — a visual, node-based agent/workflow builder without the Polyform licensing restriction.',
@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Themen',
         items: [
-          '[Funktionieren autonome lokale Agenten wirklich?](/de/power-local-llm/autonomous-local-agents-actually-work) — eine praktische Bewertung begrenzter vs. autonomer lokaler Agenten-Stacks, einschließlich der Frage, wo die Planungsschleifen-Architektur von AutoGPT hineinpasst.',
+          '[Funktionieren autonome lokale Agenten wirklich?](/de/power-local-llm/autonomous-local-agents-actually-work) — ein dokumentationsbasierter Leitfaden zu begrenzten vs. autonomen lokalen Agenten-Stacks, einschließlich der Frage, wo die Planungsschleifen-Architektur von AutoGPT hineinpasst.',
           '[Continue.dev vs. Cline vs. Aider (lokal)](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — begrenzte, überwachte lokale Coding-Agenten als Alternative zu unbegrenzten autonomen Agenten.',
           '[Langflow Review 2026](/de/power-local-llm/langflow-visual-ai-orchestration-review) — ein visueller, node-basierter Agent-/Workflow-Builder ohne die Polyform-Lizenzeinschränkung.',
           '[Local LLM Software Directory 2026](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört.',
@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures connexes',
         items: [
-          '[Les agents locaux autonomes fonctionnent-ils vraiment ?](/fr/power-local-llm/autonomous-local-agents-actually-work) — une évaluation pratique des piles d\'agents locaux contraints vs autonomes, montrant où se situe l\'architecture en boucle de planification d\'AutoGPT.',
+          '[Les agents locaux autonomes fonctionnent-ils vraiment ?](/fr/power-local-llm/autonomous-local-agents-actually-work) — un guide, fondé sur la documentation, des piles d\'agents locaux contraints vs autonomes, montrant où se situe l\'architecture en boucle de planification d\'AutoGPT.',
           '[Continue.dev vs Cline vs Aider (local)](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — des agents de codage locaux contraints et supervisés comme alternative aux agents autonomes non contraints.',
           '[Langflow Review 2026](/fr/power-local-llm/langflow-visual-ai-orchestration-review) — un constructeur d\'agents/workflows visuel à base de nœuds sans la restriction de licence Polyform.',
           '[Répertoire des logiciels LLM locaux 2026](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article.',
@@ -1036,7 +1036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[¿Funcionan realmente los agentes locales autónomos?](/es/power-local-llm/autonomous-local-agents-actually-work) — una evaluación práctica de stacks de agentes locales acotados frente a autónomos, incluido dónde encaja la arquitectura de bucle de planificación de AutoGPT.',
+          '[¿Funcionan realmente los agentes locales autónomos?](/es/power-local-llm/autonomous-local-agents-actually-work) — una guía basada en la documentación sobre stacks de agentes locales acotados frente a autónomos, incluido dónde encaja la arquitectura de bucle de planificación de AutoGPT.',
           '[Continue.dev vs. Cline vs. Aider (local)](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — agentes de codificación locales acotados y supervisados como alternativa a los agentes autónomos sin acotar.',
           '[Reseña de Langflow 2026](/es/power-local-llm/langflow-visual-ai-orchestration-review) — un constructor visual de agentes/flujos de trabajo basado en nodos sin la restricción de licencia Polyform.',
           '[Directorio de software LLM local 2026](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo.',
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura Relacionada',
         items: [
-          '[Agentes Locais Autônomos Realmente Funcionam?](/pt/power-local-llm/autonomous-local-agents-actually-work) — uma avaliação prática de stacks de agentes locais com e sem escopo, incluindo onde a arquitetura de loop de planejamento do AutoGPT se encaixa.',
+          '[Agentes Locais Autônomos Realmente Funcionam?](/pt/power-local-llm/autonomous-local-agents-actually-work) — um guia baseado na documentação sobre stacks de agentes locais com e sem escopo, incluindo onde a arquitetura de loop de planejamento do AutoGPT se encaixa.',
           '[Continue.dev vs. Cline vs. Aider (Local)](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — agentes de código locais com escopo e supervisão como alternativa a agentes autônomos sem escopo.',
           '[Langflow Review 2026](/pt/power-local-llm/langflow-visual-ai-orchestration-review) — um construtor visual de agente/fluxo de trabalho baseado em nós, sem a restrição de licenciamento Polyform.',
           '[Diretório de Software de LLM Local 2026](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence.',
@@ -1552,7 +1552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[هل الوكلاء المحليون المستقلون يعملون فعليًا؟](/ar/power-local-llm/autonomous-local-agents-actually-work) — تقييم عملي لأكداس الوكلاء المحلية المقيّدة النطاق مقابل المستقلة، بما في ذلك موضع بنية حلقة التخطيط في AutoGPT.',
+          '[هل الوكلاء المحليون المستقلون يعملون فعليًا؟](/ar/power-local-llm/autonomous-local-agents-actually-work) — دليل يستند إلى الوثائق الرسمية لأكداس الوكلاء المحلية المقيّدة النطاق مقابل المستقلة، بما في ذلك موضع بنية حلقة التخطيط في AutoGPT.',
           '[Continue.dev مقابل Cline مقابل Aider (محليًا)](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — وكلاء برمجة محليون مقيّدون النطاق وخاضعون للإشراف كبديل عن الوكلاء المستقلين غير المقيّدين.',
           '[مراجعة Langflow 2026](/ar/power-local-llm/langflow-visual-ai-orchestration-review) — أداة بناء وكلاء/سير عمل بصرية قائمة على العُقد دون قيد ترخيص Polyform.',
           '[دليل برمجيات النماذج اللغوية المحلية 2026](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية التي تنتمي إليها هذه المقالة.',
@@ -1810,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[自律型ローカルエージェントは実際に機能するのか?](/ja/power-local-llm/autonomous-local-agents-actually-work) — スコープ限定型と自律型のローカルエージェントスタックをハンズオンで評価し、AutoGPTのプランニングループ型アーキテクチャがどこに位置づけられるかを含めて解説。',
+          '[自律型ローカルエージェントは実際に機能するのか?](/ja/power-local-llm/autonomous-local-agents-actually-work) — スコープ限定型と自律型のローカルエージェントスタックを公式ドキュメントに基づいて解説し、AutoGPTのプランニングループ型アーキテクチャがどこに位置づけられるかも扱う。',
           '[Continue.dev vs. Cline vs. Aider(ローカル)](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — スコープの定まっていない自律型エージェントに代わる、スコープ限定・監督付きのローカルコーディングエージェント。',
           '[Langflowレビュー2026](/ja/power-local-llm/langflow-visual-ai-orchestration-review) — Polyformのライセンス制約のない、ビジュアルでノードベースのエージェント/ワークフロービルダー。',
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — この記事が属する、ローカルAIツールの全カタログ。',
@@ -2068,7 +2068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[本地自主智能体真的好用吗？](/zh/power-local-llm/autonomous-local-agents-actually-work) —— 对范围受限与自主本地智能体技术栈的实测评估，包括 AutoGPT 规划循环架构的定位。',
+          '[本地自主智能体真的好用吗？](/zh/power-local-llm/autonomous-local-agents-actually-work) —— 对范围受限与自主本地智能体技术栈的文档梳理，包括 AutoGPT 规划循环架构的定位。',
           '[Continue.dev vs. Cline vs. Aider（本地版）](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) —— 范围受限、受监督的本地编程智能体，作为无范围限制自主智能体的替代方案。',
           '[Langflow 2026 评测](/zh/power-local-llm/langflow-visual-ai-orchestration-review) —— 一个没有 Polyform 许可限制的可视化、基于节点的智能体/工作流构建工具。',
           '[本地 LLM 软件目录 2026](/zh/directory) —— 本文所属的完整本地 AI 工具目录。',
@@ -2326,7 +2326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[자율 로컬 에이전트는 실제로 작동하는가?](/ko/power-local-llm/autonomous-local-agents-actually-work) — 범위 한정 에이전트와 자율 에이전트 로컬 스택을 직접 비교 평가한 글로, AutoGPT의 계획 루프 구조가 어디에 해당하는지도 다룬다.',
+          '[자율 로컬 에이전트는 실제로 작동하는가?](/ko/power-local-llm/autonomous-local-agents-actually-work) — 범위 한정 에이전트와 자율 에이전트 로컬 스택을 공식 문서를 바탕으로 정리한 글로, AutoGPT의 계획 루프 구조가 어디에 해당하는지도 다룬다.',
           '[Continue.dev vs. Cline vs. Aider (로컬)](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 범위가 정해지지 않은 자율 에이전트의 대안으로서 범위 한정 감독형 로컬 코딩 에이전트를 다룬다.',
           '[Langflow 리뷰 2026](/ko/power-local-llm/langflow-visual-ai-orchestration-review) — Polyform 라이선스 제약 없는 시각적 노드 기반 에이전트/워크플로 빌더.',
           '[로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그.',

@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "title": "¿Qué hardware necesitas para un LLM local?",
           "content": [
             "**La memoria es el principal límite de hardware de la IA local.** El modelo y su contexto deben caber en la VRAM (memoria unificada en Apple Silicon) para ir rápido. Más contexto exige más memoria. Mira la [guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide).",
-            "Un modelo 70B cuantizado en Q4 necesita unos 40–48 GB. El Mac Studio de agosto de 2026 ofrece hasta 128 GB con M5 Max (desde $2,499 el modelo base) y hasta 512 GB con M5 Ultra.",
+            "Un modelo 70B cuantizado en Q4 necesita unos 40–48 GB. El Mac Studio de agosto de 2026 ofrece hasta 128 GB con M5 Max (desde $2,499 el modelo base) y hasta 512 GB con M5 Ultra. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.",
             "Sin una GPU adecuada, quédate en modelos pequeños de unos 3B–8B. Los portátiles se frenan con cargas largas y el modelo compite por la memoria con otros programas."
           ],
           "columns": [
@@ -2368,7 +2368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "title": "Que hardware você precisa para rodar um LLM local?",
           "content": [
             "**A memória é o principal limite de hardware da IA local.** O modelo e o contexto precisam caber na VRAM (memória unificada no Apple Silicon) para rodar rápido. Mais contexto exige mais memória. Veja o [guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide).",
-            "Um modelo 70B quantizado em Q4 precisa de cerca de 40–48 GB. O Mac Studio de agosto de 2026 oferece até 128 GB com M5 Max (a partir de $2,499 no modelo básico) e até 512 GB com M5 Ultra.",
+            "Um modelo 70B quantizado em Q4 precisa de cerca de 40–48 GB. O Mac Studio de agosto de 2026 oferece até 128 GB com M5 Max (a partir de $2,499 no modelo básico) e até 512 GB com M5 Ultra. Preços em dólares; os preços no Brasil podem variar.",
             "Sem uma GPU adequada, fique em modelos pequenos de cerca de 3B–8B. Notebooks reduzem o desempenho sob carga longa, e o modelo disputa memória com outros programas."
           ],
           "columns": [
@@ -5799,7 +5799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "title": "로컬 LLM에는 어떤 하드웨어가 필요합니까?",
           "content": [
             "**로컬 AI의 가장 큰 하드웨어 한계는 메모리입니다.** 모델과 컨텍스트가 VRAM(Apple Silicon은 통합 메모리)에 들어가야 빠릅니다. 컨텍스트가 길수록 메모리가 더 필요합니다. [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.",
-            "Q4 양자화 70B 모델은 약 40–48 GB가 필요합니다. 2026년 8월 Mac Studio는 M5 Max에서 최대 128 GB(기본 모델 $2,499부터), M5 Ultra에서 최대 512 GB를 제공합니다.",
+            "Q4 양자화 70B 모델은 약 40–48 GB가 필요합니다. 2026년 8월 Mac Studio는 M5 Max에서 최대 128 GB(기본 모델 $2,499부터), M5 Ultra에서 최대 512 GB를 제공합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.",
             "적합한 GPU가 없다면 약 3B–8B의 소형 모델을 사용하십시오. 노트북은 장시간 부하에서 성능이 떨어지고, 모델은 다른 프로그램과 메모리를 나눠 씁니다."
           ],
           "columns": [

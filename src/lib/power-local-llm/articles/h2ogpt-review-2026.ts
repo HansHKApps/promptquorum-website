@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[AnythingLLM vs. PrivateGPT vs. Open WebUI for RAG](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — three actively maintained local RAG platforms benchmarked against each other.',
+          '[AnythingLLM vs. PrivateGPT vs. Open WebUI for RAG](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — three actively maintained local RAG platforms compared side by side.',
           '[Dify Review: Open-Source LLMOps Platform](/power-local-llm/dify-ai-workflow-builder-review) — a visual-builder RAG and agent platform still under active development.',
           '[Best RAG Tools for Business Documents](/power-local-llm/best-rag-tools-for-business-documents) — a buying guide covering RAG tools including Open WebUI and AnythingLLM.',
           '[Local LLM Software Directory](/directory) — the full catalog of local AI tools this article belongs to.',

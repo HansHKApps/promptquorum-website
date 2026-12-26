@@ -75,8 +75,8 @@ export const app: ToolRecord = {
   // a missing key means not stated there, never false.
   compare: { agentMode: true, desktopApp: true, cliTool: true, worktrees: true },
   pqReview: {
-    date: '2026-12-12',
-    version: '1.4.308',
+    date: '2026-12-26',
+    version: '1.4.323',
     versionSourceUrl: 'https://github.com/stablyai/orca/releases',
   },
   verdict: 'Best for developers who already pay for Claude Code, Codex or another CLI coding agent and want to run several in parallel on one repository, each in its own git worktree, with line-level diff review and a phone companion — weaker fit for anyone who wants models to run on their own hardware by default (Orca ships no model; local-model support depends on the connected agent) or who needs a long track record (the repository dates from March 2026 and ships near-daily releases).',

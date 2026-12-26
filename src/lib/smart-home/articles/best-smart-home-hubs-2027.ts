@@ -2369,7 +2369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'O Home Assistant Green (US$ 199/€179) é o melhor hub de casa inteligente no geral para controle local e potencial de IA local em 2026, com o Hubitat Elevation C-8 Pro (US$ 184,95) como alternativa mais simples sem trabalho manual e o Homey Pro (US$ 449) como opção premium tudo-em-um.' },
+      { type: 'one-sentence', content: 'O Home Assistant Green (US$ 199/€179) é o melhor hub de casa inteligente no geral para controle local e potencial de IA local em 2026, com o Hubitat Elevation C-8 Pro (US$ 184,95) como alternativa mais simples sem trabalho manual e o Homey Pro (US$ 449) como opção premium tudo-em-um. Preços em dólares; os preços no Brasil podem variar.' },
       { type: 'plain-terms', content: 'Um hub de casa inteligente é a caixa que conversa com seus dispositivos e executa suas automações sem precisar de internet. Este guia compara cinco modelos atuais — quais protocolos eles suportam de fábrica, quanto custam hoje e qual perfil de compra realmente combina com cada um — sem afirmar que a PromptQuorum testou algum deles.' },
     ],
     sections: {
@@ -3501,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: '2026年、ローカル制御とローカルAIの可能性において総合ベストのスマートホームハブはHome Assistant Green（$199/€179）であり、Hubitat Elevation C-8 Pro（$184.95）は手間のかからないよりシンプルな代替、Homey Pro（$449）はプレミアム・オールインワンの選択肢だ。' },
+      { type: 'one-sentence', content: '2026年、ローカル制御とローカルAIの可能性において総合ベストのスマートホームハブはHome Assistant Green（$199/€179）であり、Hubitat Elevation C-8 Pro（$184.95）は手間のかからないよりシンプルな代替、Homey Pro（$449）はプレミアム・オールインワンの選択肢だ。価格は米ドル表記です。価格は地域や販売店により異なります。' },
       { type: 'plain-terms', content: 'スマートホームハブとは、インターネットを必要とせずにあなたのデバイスと会話し、オートメーションを実行する箱のことだ。本ガイドは現行の5製品を比較する——標準でどのプロトコルに対応するか、今いくらするか、それぞれが実際にどの購入プロファイルに合うか——ただしPromptQuorumがそのいずれかをテストしたとは主張しない。' },
     ],
     sections: {
@@ -4067,7 +4067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant Green($199/€179)은 2026년 로컬 제어와 로컬 AI 잠재력 면에서 종합 최고의 스마트홈 허브이며, Hubitat Elevation C-8 Pro($184.95)는 수고가 적은 더 단순한 대안, Homey Pro($449)는 프리미엄 올인원 옵션이다.' },
+      { type: 'one-sentence', content: 'Home Assistant Green($199/€179)은 2026년 로컬 제어와 로컬 AI 잠재력 면에서 종합 최고의 스마트홈 허브이며, Hubitat Elevation C-8 Pro($184.95)는 수고가 적은 더 단순한 대안, Homey Pro($449)는 프리미엄 올인원 옵션이다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.' },
       { type: 'plain-terms', content: '스마트홈 허브는 인터넷 없이도 당신의 기기와 대화하고 자동화를 실행하는 상자다. 이 가이드는 현재 판매 중인 다섯 가지 제품을 비교한다 — 기본으로 어떤 프로토콜을 지원하는지, 지금 얼마인지, 각각 실제로 어떤 구매 프로필에 맞는지 — 다만 PromptQuorum이 그중 어느 것도 테스트했다고 주장하지는 않는다.' },
     ],
     sections: {

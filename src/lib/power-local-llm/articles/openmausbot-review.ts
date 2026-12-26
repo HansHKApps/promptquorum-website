@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
           '**Die Datenschutzerklärung sagt, die Desktop-App laufe auf Ihrem Rechner und Ihre Gespräche blieben dort, während die Website Analysen nutzt, die sich abschalten lassen.** Optionale Nutzungsanalysen in der App sind anonym und lassen sich in den Einstellungen ausschalten. Alles, was Sie an einen Cloud-Agenten, einen Cloud-Computer oder eine angebundene App senden, wird von diesem Dienst nach dessen eigenen Bedingungen verarbeitet.',
-          'Die App ist kostenlos unter Apache 2.0, mit einer separaten Lizenz mit einsehbarem Quellcode für den Enterprise-Ordner. Optionale MausBot-Cloud-Tarife kosten 15, 49 oder 99 $ pro Monat und enthalten keine KI-Nutzung; die Modelle bezahlt Ihr eigener Claude-, ChatGPT- oder API-Tarif. Schlüssel, die die gepackte Desktop-App speichert, werden vom Betriebssystem verschlüsselt, während die Einrichtung per Terminal API-Schlüssel laut README im Klartext in einer privaten Konfigurationsdatei ablegt.',
+          'Die App ist kostenlos unter Apache 2.0, mit einer separaten Lizenz mit einsehbarem Quellcode für den Enterprise-Ordner. Optionale MausBot-Cloud-Tarife kosten 15, 49 oder 99 $ pro Monat und enthalten keine KI-Nutzung; die Modelle bezahlt Ihr eigener Claude-, ChatGPT- oder API-Tarif. Schlüssel, die die gepackte Desktop-App speichert, werden vom Betriebssystem verschlüsselt, während die Einrichtung per Terminal API-Schlüssel laut README im Klartext in einer privaten Konfigurationsdatei ablegt. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         ],
       },
       tradeOffs: {
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité, licence et coût',
         content: [
           "**La politique de confidentialité indique que l'application de bureau s'exécute sur votre machine et que vos conversations y restent, tandis que le site web utilise des outils d'analyse que vous pouvez désactiver.** Les statistiques d'usage facultatives de l'application sont anonymes et peuvent être désactivées dans les réglages. Tout ce que vous envoyez à un agent cloud, à un ordinateur Cloud ou à une application connectée est traité par ce service selon ses propres conditions.",
-          "L'application est gratuite sous Apache 2.0, avec une licence distincte à code source disponible pour le dossier entreprise. Les offres MausBot Cloud facultatives coûtent 15, 49 ou 99 $ par mois et n'incluent pas l'usage de l'IA ; votre propre abonnement Claude, ChatGPT ou API paie les modèles. Selon le README, les clés enregistrées par l'application de bureau empaquetée sont chiffrées par le système d'exploitation, tandis que l'installation en terminal stocke les clés d'API en clair dans un fichier de configuration privé.",
+          "L'application est gratuite sous Apache 2.0, avec une licence distincte à code source disponible pour le dossier entreprise. Les offres MausBot Cloud facultatives coûtent 15, 49 ou 99 $ par mois et n'incluent pas l'usage de l'IA ; votre propre abonnement Claude, ChatGPT ou API paie les modèles. Selon le README, les clés enregistrées par l'application de bureau empaquetée sont chiffrées par le système d'exploitation, tandis que l'installation en terminal stocke les clés d'API en clair dans un fichier de configuration privé. Prix en dollars US ; les prix en France peuvent varier.",
         ],
       },
       tradeOffs: {
@@ -1494,7 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー・ライセンス・費用',
         content: [
           '**プライバシーポリシーには、デスクトップアプリはお使いのマシン上で動作し、会話はそこにとどまると記載されています。一方、ウェブサイトはオフにできる分析を使っています。** アプリの任意の利用分析は匿名で、設定からオフにできます。クラウドエージェント、Cloudコンピューター、連携アプリに送った内容は、そのサービスが自社の規約に従って扱います。',
-          'アプリはApache 2.0で無料で、enterpriseフォルダにはソース公開型の別ライセンスがあります。任意のMausBot Cloudプランは月$15、$49、$99で、AIの利用料は含まれません。モデルの料金は、ご自身のClaude、ChatGPT、またはAPIのプランが支払います。READMEによると、パッケージ版のデスクトップアプリが保存するキーはオペレーティングシステムによって暗号化されますが、ターミナルでのセットアップでは、APIキーが非公開の設定ファイルに平文で保存されます。',
+          'アプリはApache 2.0で無料で、enterpriseフォルダにはソース公開型の別ライセンスがあります。任意のMausBot Cloudプランは月$15、$49、$99で、AIの利用料は含まれません。モデルの料金は、ご自身のClaude、ChatGPT、またはAPIのプランが支払います。READMEによると、パッケージ版のデスクトップアプリが保存するキーはオペレーティングシステムによって暗号化されますが、ターミナルでのセットアップでは、APIキーが非公開の設定ファイルに平文で保存されます。価格は米ドル表記です。価格は地域や販売店により異なります。',
         ],
       },
       tradeOffs: {
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad, licencia y coste',
         content: [
           '**La política de privacidad dice que la app de escritorio se ejecuta en tu equipo y que tus conversaciones se quedan allí, mientras que el sitio web usa analítica que puedes desactivar.** La analítica de uso opcional de la app es anónima y se puede desactivar en los ajustes. Todo lo que envíes a un agente en la nube, a un ordenador Cloud o a una app conectada lo gestiona ese servicio con sus propios términos.',
-          'La app es gratuita con Apache 2.0, con una licencia de código disponible aparte para la carpeta enterprise. Los planes opcionales de MausBot Cloud cuestan 15, 49 o 99 $ al mes y no incluyen el uso de IA; tu propio plan de Claude, ChatGPT o de API paga los modelos. Según el README, las claves guardadas por la app de escritorio empaquetada las cifra el sistema operativo, mientras que la configuración por terminal guarda las claves de API en texto plano en un archivo de configuración privado.',
+          'La app es gratuita con Apache 2.0, con una licencia de código disponible aparte para la carpeta enterprise. Los planes opcionales de MausBot Cloud cuestan 15, 49 o 99 $ al mes y no incluyen el uso de IA; tu propio plan de Claude, ChatGPT o de API paga los modelos. Según el README, las claves guardadas por la app de escritorio empaquetada las cifra el sistema operativo, mientras que la configuración por terminal guarda las claves de API en texto plano en un archivo de configuración privado. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
       },
       tradeOffs: {
@@ -2730,7 +2730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade, licença e custo',
         content: [
           '**A política de privacidade diz que o app de desktop roda na sua máquina e que suas conversas ficam nela, enquanto o site usa análises que você pode desativar.** As análises de uso opcionais no app são anônimas e podem ser desativadas nas configurações. Tudo o que você envia a um agente na nuvem, a um computador Cloud ou a um app conectado é tratado por esse serviço sob os próprios termos.',
-          'O app é gratuito sob a Apache 2.0, com uma licença de código-fonte disponível separada para a pasta enterprise. Os planos MausBot Cloud opcionais custam $15, $49 ou $99 por mês e não incluem o uso de IA; o seu próprio plano do Claude, do ChatGPT ou de API paga pelos modelos. As chaves salvas pelo app de desktop empacotado são criptografadas pelo sistema operacional, enquanto a configuração pelo terminal guarda as chaves de API em texto simples em um arquivo de configuração privado, segundo o README.',
+          'O app é gratuito sob a Apache 2.0, com uma licença de código-fonte disponível separada para a pasta enterprise. Os planos MausBot Cloud opcionais custam $15, $49 ou $99 por mês e não incluem o uso de IA; o seu próprio plano do Claude, do ChatGPT ou de API paga pelos modelos. As chaves salvas pelo app de desktop empacotado são criptografadas pelo sistema operacional, enquanto a configuração pelo terminal guarda as chaves de API em texto simples em um arquivo de configuração privado, segundo o README. Preços em dólares; os preços no Brasil podem variar.',
         ],
       },
       tradeOffs: {
@@ -3554,7 +3554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호, 라이선스, 비용',
         content: [
           '**개인정보 처리방침에 따르면 데스크톱 앱은 사용자의 컴퓨터에서 실행되고 대화는 그곳에 머무르며, 웹사이트는 끌 수 있는 분석을 사용합니다.** 앱의 선택적 사용 분석은 익명이며 설정에서 끌 수 있습니다. 클라우드 에이전트, Cloud 컴퓨터, 연결된 앱으로 보낸 내용은 해당 서비스가 자체 약관에 따라 처리합니다.',
-          '앱은 Apache 2.0에 따라 무료이며, enterprise 폴더에는 별도의 소스 공개 라이선스가 있습니다. 선택 사항인 MausBot Cloud 요금제는 월 $15, $49 또는 $99이며 AI 사용량은 포함하지 않습니다. 모델 비용은 사용자의 Claude, ChatGPT 또는 API 요금제가 부담합니다. README에 따르면 패키지된 데스크톱 앱이 저장한 키는 운영 체제가 암호화하는 반면, 터미널 설정은 API 키를 비공개 설정 파일에 평문으로 저장합니다.',
+          '앱은 Apache 2.0에 따라 무료이며, enterprise 폴더에는 별도의 소스 공개 라이선스가 있습니다. 선택 사항인 MausBot Cloud 요금제는 월 $15, $49 또는 $99이며 AI 사용량은 포함하지 않습니다. 모델 비용은 사용자의 Claude, ChatGPT 또는 API 요금제가 부담합니다. README에 따르면 패키지된 데스크톱 앱이 저장한 키는 운영 체제가 암호화하는 반면, 터미널 설정은 API 키를 비공개 설정 파일에 평문으로 저장합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         ],
       },
       tradeOffs: {

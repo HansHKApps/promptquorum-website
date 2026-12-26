@@ -18,7 +18,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai, and RisuAI are three established open-source roleplay frontends for local LLMs in 2026. Each works with Ollama, llama.cpp, or an OpenAI-compatible endpoint, and each takes a different position on feature density. SillyTavern is the deep customisation pick; Agnai is built around conversations with several people and several bots; RisuAI is the lighter alternative when SillyTavern feels overbuilt. This guide compares them on character cards, persona management, lore books, group chat, model support, privacy, and platform reach, and lists other SillyTavern alternatives such as Marinara Engine and TauriTavern.',
     metaDescription: 'SillyTavern for deep customisation, Agnai for multi-user servers, RisuAI as the lighter option. Character cards, lore books, group chat, privacy compared.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-en.webp',
     twitterDescription:
       '3 local roleplay frontends compared: SillyTavern (deep customisation), Agnai (multi-user), RisuAI (lighter alternative). Character cards, lore books, group chat, privacy.',
     current_models_mentioned: [
@@ -68,7 +67,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Key Takeaways', anchor: '#key-takeaways' },
       { label: 'Quick Facts', anchor: '#quick-facts' },
-      { label: 'How We Tested', anchor: '#how-we-tested' },
+      { label: 'How We Compared', anchor: '#how-we-tested' },
       { label: 'Three-Frontend Comparison', anchor: '#comparison' },
       { label: 'SillyTavern: Deep Dive', anchor: '#sillytavern' },
       { label: 'Agnai: Deep Dive', anchor: '#agnai' },
@@ -100,8 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: 'Quick Facts',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-en.webp',
-        imageCaption: 'Setup time & installation: SillyTavern 15 minutes (git clone + npm), Agnai single-user 10 minutes (npm), Agnai shared server 30 minutes (+ MongoDB + authentication), RisuAI 5 minutes (download desktop app, no terminal needed). First-time users: RisuAI fastest.',
+        imageCaption: 'Installation paths: SillyTavern (git clone + npm), Agnai single-user (npm), Agnai shared server (plus MongoDB and authentication), RisuAI (desktop app download, no terminal).',
         items: [
           '**SillyTavern** — Node.js + browser UI, hosted locally. Deepest customisation, large community.',
           '**Agnai** — Node.js + browser UI; runs locally or as a shared server. Built for multi-user, multi-bot chats.',
@@ -115,15 +113,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'How We Tested',
+        title: 'How We Compared',
         content:
-          'Verdicts in this guide are based on hands-on use of all three frontends, not feature-list comparison.',
+          'Verdicts in this guide are editorial picks based on each project\'s documentation, README, source repository and release pages. PromptQuorum has not run hands-on tests of these three frontends.',
         items: [
-          '**Versions:** SillyTavern 1.x (stable branch), Agnai latest stable release, RisuAI latest desktop build (May 2026).',
-          '**Backend:** Ollama 0.5+ running Llama 3.3 70B Q4_K_M as the primary test model across all three frontends.',
-          '**Test scenarios:** identical Tavern v2 character card loaded into all three frontends; same 5 conversation prompts run in each; group chat scene with 3 characters; lore book with 25 entries (keyword triggers plus two recursive entries); sampling preset import from a third-party preset file.',
-          '**Install timing:** median of 3 fresh installs per frontend on the same machine.',
-          '**Feature assessment:** capabilities described as "simpler" or "limited" reflect observable behaviour under the test scenarios, not documentation claims. Where frontends differ in lore-book depth or group-chat stability, the verdict reflects the behaviour we saw, not the feature list either project publishes.',
+          '**Sources:** official documentation and repositories, listed at the end of this guide.',
+          '**Criteria:** character cards, lore books, group chat, multi-user support, model backends, privacy settings and platforms.',
         ],
       },
       comparison: {
@@ -140,13 +135,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Pick SillyTavern unless you have a specific reason not to — it offers the most settings of the three. Pick Agnai if you want to share a server with other writers. Pick RisuAI if SillyTavern feels overbuilt and you want to start chatting in 5 minutes. Switching later is easy because all three load the same character cards.',
+            text: 'Pick SillyTavern unless you have a specific reason not to — it offers the most settings of the three. Pick Agnai if you want to share a server with other writers. Pick RisuAI if SillyTavern feels overbuilt and you want a simpler start. Switching later is easy because all three load the same character cards.',
           },
         ],
         columns: ['Feature', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { 'Feature': 'Primary surface', 'SillyTavern': 'Local Node.js + browser', 'Agnai': 'Local Node.js + browser, or shared server', 'RisuAI': 'Web app, Tauri desktop app, or self-hosted' },
-          { 'Feature': 'Setup time (first run)', 'SillyTavern': '~15 minutes', 'Agnai': '~10 minutes (single-user); ~30 minutes (server)', 'RisuAI': '~5 minutes' },
           { 'Feature': 'Character cards', 'SillyTavern': 'Tavern v2 (full spec) + extensions', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + own format' },
           { 'Feature': 'Persona / user profile', 'SillyTavern': 'Native, multiple personas, per-character', 'Agnai': 'Native, multi-user', 'RisuAI': 'Native, simpler' },
           { 'Feature': 'Lore books / world info', 'SillyTavern': 'Native, very flexible (recursive scanning)', 'Agnai': 'Native memory books, no recursive scanning', 'RisuAI': 'Native, with recursive scanning' },
@@ -160,7 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'The decision is workflow shape more than raw quality: with the same model and the same character card, replies are close, though each frontend builds the prompt differently. Pick by how you intend to write: solo with deep settings, with collaborators in one chat, or quickly in a web or desktop app.',
+            text: 'The decision is workflow shape more than raw quality: all three can use the same model and character card, though each frontend builds the prompt differently. Pick by how you intend to write: solo with deep settings, with collaborators in one chat, or quickly in a web or desktop app.',
           },
         ],
       },
@@ -265,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — Cohere\'s 218B mixture-of-experts model (25B active), released in May 2026 under Apache 2.0. It is far too large for a consumer GPU; consider it only if you run server hardware.',
           '**Hermes 3 (Llama 3.1 base)** — a Nous Research fine-tune that emphasises following the user\'s steering, so it refuses less than a stock instruct model. Keeping an instruct model and Hermes side by side in Ollama is a common pattern.',
           '**Mistral Large** — a much larger model with 128K context. It does not fit consumer GPUs; consider it only if you run server hardware.',
-          '**Avoid for serious roleplay work:** anything below 13B without a creative-writing fine-tune. Small general-purpose models lose voice consistency within 5–10 exchanges; the character "drifts" into the model\'s default voice.',
+          '**Avoid for serious roleplay work:** anything below 13B without a creative-writing fine-tune. Small general-purpose models tend to lose voice consistency; the character "drifts" into the model\'s default voice.',
           'For the head-to-head data on these picks, see [Best Local LLMs for Creative Writing 2026](/power-local-llm/best-local-llm-creative-writing).',
           'For ready-to-use system-prompt templates that work across all three frontends, see [Local LLM Prompts for Fiction Writers](/power-local-llm/local-llm-prompts-for-fiction-writers).',
         ],
@@ -285,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern:** no telemetry. Optional features that can call out: cloud LLM backends (OpenAI, Claude, etc. — only if you configure them), translation extensions (use cloud APIs by default; configurable to local), Stable Diffusion image generation (uses your local SD or a configured remote endpoint), web search extensions (use cloud search). Each is opt-in and labelled.',
           '**Agnai:** PromptQuorum found no telemetry option to enable in the README. On the hosted agnai.chat site, your chats pass through that service; self-host to keep them on your own machine. Optional cloud AI services are your choice.',
           '**RisuAI:** no telemetry. Optional cloud features (translation, image generation, cloud LLM backends) need explicit configuration. The hosted web app at risuai.net is served by the project; use the desktop app or self-host if you want the program itself on your machine.',
-          '**Verifying privacy claims:** run the frontend with no internet access (turn off Wi-Fi after install) — chat with a local model — confirm everything still works. Or run a network monitor (Little Snitch on macOS, Wireshark on Linux) and watch for outbound connections during a chat session. The three frontends pass this test by default.',
+          '**Verifying privacy claims:** run the frontend with no internet access (turn off Wi-Fi after install) — chat with a local model — confirm everything still works. Or run a network monitor (Little Snitch on macOS, Wireshark on Linux) and watch for outbound connections during a chat session.',
           '**Where privacy can break:** cloud LLM backends (you configured them; the prompt and response leave your machine), cloud-based translation extensions (the messages you translate are sent to a third party), Stable Diffusion remote endpoints, web search extensions. Each is a deliberate user choice.',
         ],
         callouts: [
@@ -310,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Your situation': 'I write mostly on my phone', 'Pick': 'RisuAI web app; TauriTavern or ChatterUI if you want a packaged app' },
           { 'Your situation': 'I run a writing group of 3+ people who write together', 'Pick': 'Agnai (shared server, several people per chat)' },
           { 'Your situation': 'I have complex worldbuilding (50+ lore entries, recursive triggers)', 'Pick': 'SillyTavern (lore-book features are deepest)' },
-          { 'Your situation': 'I am unsure', 'Pick': 'SillyTavern (default). If it feels overbuilt, RisuAI is the quicker start (5-min install). Cards transfer.' },
+          { 'Your situation': 'I am unsure', 'Pick': 'SillyTavern (default). If it feels overbuilt, RisuAI is the lighter start. Cards transfer.' },
         ],
         snippetBlocks: [
           {
@@ -319,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Start with SillyTavern by default. If you have never used a roleplay frontend and it feels overbuilt, RisuAI gets you chatting in 5 minutes. Use Agnai only if you specifically need shared-server multi-user mode. The character cards you build in any of the three will load in the others, so the choice is reversible.',
+            text: 'Start with SillyTavern by default. If you have never used a roleplay frontend and it feels overbuilt, RisuAI is the lighter option, with a web app and desktop installers. Use Agnai only if you specifically need shared-server multi-user mode. The character cards you build in any of the three will load in the others, so the choice is reversible.',
           },
         ],
         callouts: [
@@ -377,7 +371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How do I share characters with friends?',
-            a: 'Three options. (1) Export the character card as PNG and send the file — works across all three frontends. (2) Use Agnai\'s shared-server mode if you want collaborative chats, not just shared characters. (3) Publish the card to chub.ai or a similar repository if you want a public release. Most writing groups settle on option 1 (file sharing) plus a Discord channel for coordination; option 2 is the right pick for groups that actively co-write the same chat.',
+            a: 'Three options. (1) Export the character card as PNG and send the file — works across all three frontends. (2) Use Agnai\'s shared-server mode if you want collaborative chats, not just shared characters. (3) Publish the card to chub.ai or a similar repository if you want a public release. For most writing groups, option 1 (file sharing) plus a chat channel for coordination is enough; option 2 is the right pick for groups that actively co-write the same chat.',
           },
           {
             q: 'Do these frontends work on iPad or Android?',
@@ -442,7 +436,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai und RisuAI sind drei etablierte Open-Source-Roleplay-Oberflächen für lokale LLMs im Jahr 2026. Jede arbeitet mit Ollama, llama.cpp oder einem OpenAI-kompatiblen Endpunkt und setzt beim Funktionsumfang einen anderen Schwerpunkt. SillyTavern ist die Wahl für tiefe Anpassung; Agnai ist auf Unterhaltungen mit mehreren Personen und mehreren Bots ausgelegt; RisuAI ist die leichtere Alternative, wenn SillyTavern überladen wirkt. Dieser Leitfaden vergleicht Character Cards, Personas, Lore-Bücher, Gruppen-Chat, Modellunterstützung, Datenschutz und Plattformen und nennt weitere SillyTavern-Alternativen wie Marinara Engine und TauriTavern.',
     metaDescription: 'SillyTavern für tiefe Anpassung, Agnai für Mehrbenutzer-Server, RisuAI als leichte Option. Charakterkarten, Lorebooks, Gruppenchat, Datenschutz.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-de.webp',
     twitterDescription:
       '3 lokale Roleplay-Oberflächen im Vergleich: SillyTavern (tiefe Anpassung), Agnai (Multi-User), RisuAI (leichtere Alternative). Character Cards, Lore-Bücher, Gruppen-Chat, Datenschutz.',
     current_models_mentioned: [
@@ -492,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Zusammenfassung', anchor: '#key-takeaways' },
       { label: 'Schnellübersicht', anchor: '#quick-facts' },
-      { label: 'Unsere Testmethode', anchor: '#how-we-tested' },
+      { label: 'So haben wir verglichen', anchor: '#how-we-tested' },
       { label: 'Drei-Oberflächen-Vergleich', anchor: '#comparison' },
       { label: 'SillyTavern: Detailanalyse', anchor: '#sillytavern' },
       { label: 'Agnai: Detailanalyse', anchor: '#agnai' },
@@ -537,15 +530,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'Unsere Testmethode',
+        title: 'So haben wir verglichen',
         content:
-          'Die Bewertungen in diesem Leitfaden basieren auf dem praktischen Einsatz aller drei Oberflächen, nicht auf einem Feature-List-Vergleich.',
+          'Die Bewertungen in diesem Leitfaden sind eine redaktionelle Wahl auf Grundlage der Dokumentation, der README, des Quellcode-Repositorys und der Release-Seiten der Projekte. PromptQuorum hat diese drei Oberflächen nicht selbst getestet.',
         items: [
-          '**Versionen:** SillyTavern 1.x (Stable Branch), Agnai neueste Stable-Release, RisuAI neuester Desktop-Build (Mai 2026).',
-          '**Backend:** Ollama 0.5+ mit Llama 3.3 70B Q4_K_M als primäres Testmodell für alle drei Oberflächen.',
-          '**Testszenarien:** Identische Tavern-v2-Character-Card in alle drei Oberflächen geladen; dieselben 5 Konversations-Prompts in jeder ausgeführt; Gruppen-Chat-Szene mit 3 Charakteren; Lore-Buch mit 25 Einträgen (Keyword-Trigger plus zwei rekursive Einträge); Sampling-Preset-Import aus einer Drittanbieter-Preset-Datei.',
-          '**Installationszeit:** Median aus 3 Neuinstallationen pro Oberfläche auf derselben Maschine.',
-          '**Feature-Beurteilung:** Funktionen, die als „einfacher" oder „eingeschränkt" beschrieben werden, spiegeln das beobachtete Verhalten in den Testszenarien wider, nicht Dokumentationsangaben. Wo sich Oberflächen in der Tiefe der Lore-Bücher oder der Stabilität des Gruppen-Chats unterscheiden, basiert das Urteil auf dem beobachteten Verhalten, nicht auf den von den jeweiligen Projekten veröffentlichten Feature-Listen.',
+          '**Quellen:** offizielle Dokumentation und Repositorys, am Ende dieses Leitfadens aufgeführt.',
+          '**Kriterien:** Character Cards, Lore-Bücher, Gruppen-Chat, Mehrbenutzerbetrieb, Modell-Backends, Datenschutz-Einstellungen und Plattformen.',
         ],
       },
       comparison: {
@@ -560,13 +550,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Wählen Sie SillyTavern, sofern kein spezifischer Grund dagegen spricht — es bietet die meisten Einstellungen der drei. Wählen Sie Agnai, wenn Sie einen Server mit anderen Autorinnen und Autoren teilen möchten. Wählen Sie RisuAI, wenn SillyTavern zu umfangreich erscheint und Sie in 5 Minuten mit dem Chatten beginnen möchten. Der spätere Wechsel ist einfach, da alle drei dieselben Character Cards laden.',
+            text: 'Wählen Sie SillyTavern, sofern kein spezifischer Grund dagegen spricht — es bietet die meisten Einstellungen der drei. Wählen Sie Agnai, wenn Sie einen Server mit anderen Autorinnen und Autoren teilen möchten. Wählen Sie RisuAI, wenn SillyTavern zu umfangreich erscheint und Sie einen einfacheren Einstieg möchten. Der spätere Wechsel ist einfach, da alle drei dieselben Character Cards laden.',
           },
         ],
         columns: ['Merkmal', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { 'Merkmal': 'Primäre Oberfläche', 'SillyTavern': 'Lokales Node.js + Browser', 'Agnai': 'Lokales Node.js + Browser oder gemeinsamer Server', 'RisuAI': 'Web-App, Tauri-Desktop-App oder selbst gehostet' },
-          { 'Merkmal': 'Setup-Zeit (Erstinstallation)', 'SillyTavern': '~15 Minuten', 'Agnai': '~10 Minuten (Einzelnutzer); ~30 Minuten (Server)', 'RisuAI': '~5 Minuten' },
           { 'Merkmal': 'Character Cards', 'SillyTavern': 'Tavern v2 (vollständige Spezifikation) + Erweiterungen', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + eigenes Format' },
           { 'Merkmal': 'Persona / Nutzerprofil', 'SillyTavern': 'Nativ, mehrere Personas, pro Charakter', 'Agnai': 'Nativ, Multi-User', 'RisuAI': 'Nativ, einfacher' },
           { 'Merkmal': 'Lore-Bücher / World Info', 'SillyTavern': 'Nativ, sehr flexibel (rekursives Scanning)', 'Agnai': 'Native Memory Books, ohne rekursives Scanning', 'RisuAI': 'Nativ, mit rekursivem Scanning' },
@@ -580,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Entscheidend ist der Arbeitsablauf mehr als die reine Qualität: Mit demselben Modell und derselben Character Card ähneln sich die Antworten, auch wenn jede Oberfläche den Prompt anders aufbaut. Wählen Sie danach, wie Sie schreiben: allein mit tiefen Einstellungen, gemeinsam in einem Chat oder schnell per Web- oder Desktop-App.',
+            text: 'Entscheidend ist der Arbeitsablauf mehr als die reine Qualität: Alle drei können dasselbe Modell und dieselbe Character Card nutzen, auch wenn jede Oberfläche den Prompt anders aufbaut. Wählen Sie danach, wie Sie schreiben: allein mit tiefen Einstellungen, gemeinsam in einem Chat oder schnell per Web- oder Desktop-App.',
           },
         ],
       },
@@ -681,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — Coheres Mixture-of-Experts-Modell mit 218 Mrd. Parametern (25 Mrd. aktiv), im Mai 2026 unter Apache 2.0 veröffentlicht. Für Consumer-GPUs viel zu groß; nur mit Server-Hardware sinnvoll.',
           '**Hermes 3 (Basis Llama 3.1)** — ein Fine-Tune von Nous Research, der den Vorgaben der Nutzer folgen soll und daher seltener verweigert als ein normales Instruct-Modell. Instruct-Modell und Hermes parallel in Ollama zu halten ist verbreitet.',
           '**Mistral Large** — ein deutlich größeres Modell mit 128K Kontext. Es passt nicht auf Consumer-GPUs; nur mit Server-Hardware eine Option.',
-          '**Für ernstes Roleplay nicht empfohlen:** alles unter 13B ohne kreatives Schreib-Fine-Tuning. Kleine Allzweck-Modelle verlieren innerhalb von 5–10 Austauschen die Stimmenkonsistenz; der Charakter „driftet" in die Standardstimme des Modells.',
+          '**Für ernstes Roleplay nicht empfohlen:** alles unter 13B ohne kreatives Schreib-Fine-Tuning. Kleine Allzweck-Modelle verlieren oft die Stimmenkonsistenz; der Charakter „driftet" in die Standardstimme des Modells.',
           'Für die Kopf-an-Kopf-Daten zu diesen Empfehlungen, siehe [Beste lokale LLMs für kreatives Schreiben 2026](/de/power-local-llm/best-local-llm-creative-writing).',
           'Für sofort einsetzbare System-Prompt-Templates, die mit allen drei Oberflächen funktionieren, siehe [Lokale LLM-Prompts für Fiktionautorinnen und -autoren](/de/power-local-llm/local-llm-prompts-for-fiction-writers).',
         ],
@@ -701,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern:** Keine Telemetrie. Optionale Funktionen, die kommunizieren können: Cloud-LLM-Backends (OpenAI, Claude usw. — nur wenn konfiguriert), Übersetzungserweiterungen (verwenden standardmäßig Cloud-APIs; konfigurierbar auf lokal), Stable-Diffusion-Bildgenerierung (verwendet Ihren lokalen SD oder einen konfigurierten Remote-Endpunkt), Websuche-Erweiterungen (verwenden Cloud-Suche). Jede ist Opt-in und gekennzeichnet.',
           '**Agnai:** PromptQuorum hat im README keine Telemetrie-Option zum Aktivieren gefunden. Auf der gehosteten Seite agnai.chat laufen Ihre Chats über diesen Dienst; zum lokalen Behalten selbst hosten. Cloud-KI-Dienste sind optional.',
           '**RisuAI:** keine Telemetrie. Optionale Cloud-Funktionen (Übersetzung, Bildgenerierung, Cloud-Backends) müssen ausdrücklich konfiguriert werden. Die Web-App unter risuai.net liefert das Projekt aus; nutzen Sie die Desktop-App oder hosten Sie selbst, wenn das Programm auf Ihrem Rechner laufen soll.',
-          '**Datenschutzansprüche verifizieren:** Führen Sie die Oberfläche ohne Internetzugang aus (WLAN nach der Installation deaktivieren) — chatten Sie mit einem lokalen Modell — bestätigen Sie, dass alles noch funktioniert. Oder führen Sie einen Netzwerkmonitor aus (Little Snitch auf macOS, Wireshark auf Linux) und beobachten Sie ausgehende Verbindungen während einer Chat-Sitzung. Die drei Oberflächen bestehen diesen Test standardmäßig.',
+          '**Datenschutzansprüche verifizieren:** Führen Sie die Oberfläche ohne Internetzugang aus (WLAN nach der Installation deaktivieren) — chatten Sie mit einem lokalen Modell — bestätigen Sie, dass alles noch funktioniert. Oder führen Sie einen Netzwerkmonitor aus (Little Snitch auf macOS, Wireshark auf Linux) und beobachten Sie ausgehende Verbindungen während einer Chat-Sitzung.',
           '**Wo Datenschutz gefährdet sein kann:** Cloud-LLM-Backends (Sie haben sie konfiguriert; Prompt und Antwort verlassen Ihren Rechner), Cloud-basierte Übersetzungserweiterungen (die übersetzten Nachrichten werden an Dritte gesendet), Stable-Diffusion-Remote-Endpunkte, Websuche-Erweiterungen. Jede ist eine bewusste Nutzerentscheidung.',
         ],
         callouts: [
@@ -725,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ihre Situation': 'Ich schreibe überwiegend am Smartphone', 'Empfehlung': 'RisuAI-Web-App; TauriTavern oder ChatterUI für eine fertige App' },
           { 'Ihre Situation': 'Ich leite eine Schreibgruppe ab 3 Personen mit gemeinsamen Chats', 'Empfehlung': 'Agnai (gemeinsamer Server, mehrere Personen pro Chat)' },
           { 'Ihre Situation': 'Ich habe komplexen Weltenbau (50+ Lore-Einträge, rekursive Trigger)', 'Empfehlung': 'SillyTavern (tiefste Lore-Buch-Funktionen)' },
-          { 'Ihre Situation': 'Ich bin unsicher', 'Empfehlung': 'SillyTavern (Standard). Wirkt es zu umfangreich, ist RisuAI der schnellere Einstieg (5-Min-Installation). Karten lassen sich übertragen.' },
+          { 'Ihre Situation': 'Ich bin unsicher', 'Empfehlung': 'SillyTavern (Standard). Wirkt es zu umfangreich, ist RisuAI der leichtere Einstieg. Karten lassen sich übertragen.' },
         ],
         snippetBlocks: [
           {
@@ -734,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Standardmäßig beginnen Sie mit SillyTavern. Haben Sie noch nie eine Roleplay-Oberfläche genutzt und wirkt es zu umfangreich, kommen Sie mit RisuAI in 5 Minuten ins Chatten. Nutzen Sie Agnai nur, wenn Sie spezifisch den Shared-Server-Multi-User-Modus benötigen. Die Character Cards, die Sie in einer der drei erstellen, laden auch in den anderen, sodass die Wahl reversibel ist.',
+            text: 'Standardmäßig beginnen Sie mit SillyTavern. Haben Sie noch nie eine Roleplay-Oberfläche genutzt und wirkt es zu umfangreich, ist RisuAI die leichtere Option mit Web-App und Desktop-Installern. Nutzen Sie Agnai nur, wenn Sie spezifisch den Shared-Server-Multi-User-Modus benötigen. Die Character Cards, die Sie in einer der drei erstellen, laden auch in den anderen, sodass die Wahl reversibel ist.',
           },
         ],
         callouts: [
@@ -792,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie teile ich Charaktere mit Freunden?',
-            a: 'Drei Optionen. (1) Exportieren Sie die Character Card als PNG und senden Sie die Datei — funktioniert auf allen drei Oberflächen. (2) Verwenden Sie Agnais Shared-Server-Modus, wenn Sie kollaborative Chats statt nur gemeinsame Charaktere möchten. (3) Veröffentlichen Sie die Karte auf chub.ai oder einem ähnlichen Repository für eine öffentliche Veröffentlichung. Die meisten Schreibgruppen entscheiden sich für Option 1 (Datei-Sharing) plus einen Discord-Kanal zur Koordination; Option 2 ist die richtige Wahl für Gruppen, die aktiv denselben Chat co-schreiben.',
+            a: 'Drei Optionen. (1) Exportieren Sie die Character Card als PNG und senden Sie die Datei — funktioniert auf allen drei Oberflächen. (2) Verwenden Sie Agnais Shared-Server-Modus, wenn Sie kollaborative Chats statt nur gemeinsame Charaktere möchten. (3) Veröffentlichen Sie die Karte auf chub.ai oder einem ähnlichen Repository für eine öffentliche Veröffentlichung. Für die meisten Schreibgruppen reicht Option 1 (Datei-Sharing) plus ein Discord-Kanal zur Koordination; Option 2 ist die richtige Wahl für Gruppen, die aktiv denselben Chat co-schreiben.',
           },
           {
             q: 'Funktionieren diese Oberflächen auf iPad oder Android?',
@@ -864,7 +853,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai y RisuAI son tres frontends de rol de código abierto consolidados para LLM locales en 2026. Cada uno funciona con Ollama, llama.cpp o un endpoint compatible con OpenAI, y cada uno apuesta por una densidad de funciones distinta. SillyTavern es la opción de personalización profunda; Agnai está pensado para conversaciones con varias personas y varios bots; RisuAI es la alternativa ligera cuando SillyTavern resulta excesivo. Esta guía compara fichas de personaje, personas, libros de lore, chat grupal, modelos, privacidad y plataformas, y presenta otras alternativas a SillyTavern como Marinara Engine y TauriTavern.',
     metaDescription: 'SillyTavern para personalizar a fondo, Agnai para multiusuario, RisuAI como opción ligera. Tarjetas, lorebooks, chat grupal y privacidad comparados.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-es.webp',
     twitterDescription:
       '3 interfaces de roleplay local comparadas: SillyTavern (personalización profunda), Agnai (multiusuario), RisuAI (alternativa ligera). Tarjetas de personaje, libros de lore, chat grupal, privacidad.',
     current_models_mentioned: [
@@ -914,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Puntos clave', anchor: '#key-takeaways' },
       { label: 'Datos rápidos', anchor: '#quick-facts' },
-      { label: 'Cómo lo probamos', anchor: '#how-we-tested' },
+      { label: 'Cómo los comparamos', anchor: '#how-we-tested' },
       { label: 'Comparativa de tres interfaces', anchor: '#comparison' },
       { label: 'SillyTavern: análisis en profundidad', anchor: '#sillytavern' },
       { label: 'Agnai: análisis en profundidad', anchor: '#agnai' },
@@ -946,8 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: 'Datos rápidos',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-es.webp',
-        imageCaption: 'Tiempo de configuración e instalación: SillyTavern 15 minutos (git clone + npm), Agnai usuario único 10 minutos (npm), Agnai servidor compartido 30 minutos (+ MongoDB + autenticación), RisuAI 5 minutos (descarga la app de escritorio, sin terminal). Usuarios primerizos: RisuAI es el más rápido.',
+        imageCaption: 'Vías de instalación: SillyTavern (git clone + npm), Agnai usuario único (npm), Agnai servidor compartido (además MongoDB y autenticación), RisuAI (descarga de la app de escritorio, sin terminal).',
         items: [
           '**SillyTavern** — Node.js + UI en navegador, alojado localmente. Personalización más profunda, comunidad grande.',
           '**Agnai** — Node.js + interfaz en el navegador; local o como servidor compartido. Pensado para chats con varios usuarios y bots.',
@@ -961,15 +948,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'Cómo lo probamos',
+        title: 'Cómo los comparamos',
         content:
-          'Los veredictos de esta guía se basan en el uso práctico de las tres interfaces, no en comparación de listas de funciones.',
+          'Los veredictos de esta guía son una elección editorial basada en la documentación, el README, el repositorio y las páginas de versiones de cada proyecto. PromptQuorum no ha hecho pruebas prácticas de estas tres interfaces.',
         items: [
-          '**Versiones:** SillyTavern 1.x (rama estable), Agnai última versión estable, RisuAI última versión de escritorio (mayo 2026).',
-          '**Backend:** Ollama 0.5+ ejecutando Llama 3.3 70B Q4_K_M como modelo de prueba principal en las tres interfaces.',
-          '**Escenarios de prueba:** tarjeta de personaje Tavern v2 idéntica cargada en las tres interfaces; mismos 5 prompts de conversación ejecutados en cada una; escena de chat grupal con 3 personajes; libro de lore con 25 entradas (disparadores por palabras clave más dos entradas recursivas); importación de preset de muestreo desde un archivo de preset de terceros.',
-          '**Tiempo de instalación:** mediana de 3 instalaciones nuevas por interfaz en la misma máquina.',
-          '**Evaluación de funciones:** las capacidades descritas como "más simples" o "limitadas" reflejan el comportamiento observable en los escenarios de prueba, no las afirmaciones de la documentación. Donde las interfaces difieren en la profundidad del libro de lore o la estabilidad del chat grupal, el veredicto refleja el comportamiento observado, no la lista de funciones que cada proyecto publica.',
+          '**Fuentes:** documentación y repositorios oficiales, listados al final de la guía.',
+          '**Criterios:** tarjetas de personaje, libros de lore, chat grupal, multiusuario, backends de modelos, ajustes de privacidad y plataformas.',
         ],
       },
       comparison: {
@@ -986,13 +970,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Elige SillyTavern a menos que tengas una razón específica para no hacerlo — es la que más ajustes ofrece de las tres. Elige Agnai si quieres compartir un servidor con otros escritores. Elige RisuAI si SillyTavern te parece excesivo y quieres empezar a chatear en 5 minutos. Cambiar después es sencillo porque las tres cargan las mismas tarjetas de personaje.',
+            text: 'Elige SillyTavern a menos que tengas una razón específica para no hacerlo — es la que más ajustes ofrece de las tres. Elige Agnai si quieres compartir un servidor con otros escritores. Elige RisuAI si SillyTavern te parece excesivo y quieres un arranque más sencillo. Cambiar después es sencillo porque las tres cargan las mismas tarjetas de personaje.',
           },
         ],
         columns: ['Función', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { 'Función': 'Superficie principal', 'SillyTavern': 'Node.js local + navegador', 'Agnai': 'Node.js local + navegador, o servidor compartido', 'RisuAI': 'Aplicación web, escritorio Tauri o autoalojado' },
-          { 'Función': 'Tiempo de configuración (primera ejecución)', 'SillyTavern': '~15 minutos', 'Agnai': '~10 minutos (usuario único); ~30 minutos (servidor)', 'RisuAI': '~5 minutos' },
           { 'Función': 'Tarjetas de personaje', 'SillyTavern': 'Tavern v2 (especificación completa) + extensiones', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + formato propio' },
           { 'Función': 'Persona / perfil de usuario', 'SillyTavern': 'Nativo, múltiples personas, por personaje', 'Agnai': 'Nativo, multiusuario', 'RisuAI': 'Nativo, más simple' },
           { 'Función': 'Libros de lore / world info', 'SillyTavern': 'Nativo, muy flexible (escaneo recursivo)', 'Agnai': 'Libros de memoria nativos, sin escaneo recursivo', 'RisuAI': 'Nativo, con escaneo recursivo' },
@@ -1006,7 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'La decisión depende más de tu flujo de trabajo que de la calidad: con el mismo modelo y la misma ficha las respuestas se parecen, aunque cada frontend construye el prompt de forma distinta. Elige según cómo escribes: en solitario con ajustes profundos, con colaboradores en un chat o rápido en una aplicación web o de escritorio.',
+            text: 'La decisión depende más de tu flujo de trabajo que de la calidad: las tres pueden usar el mismo modelo y la misma ficha, aunque cada frontend construye el prompt de forma distinta. Elige según cómo escribes: en solitario con ajustes profundos, con colaboradores en un chat o rápido en una aplicación web o de escritorio.',
           },
         ],
       },
@@ -1111,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — modelo mixture-of-experts de Cohere de 218B (25B activos), publicado en mayo de 2026 con licencia Apache 2.0. Es demasiado grande para una GPU de consumo; solo tiene sentido con hardware de servidor.',
           '**Hermes 3 (base Llama 3.1)** — ajuste de Nous Research que prioriza seguir las indicaciones del usuario, por lo que rechaza menos que un modelo instruct estándar. Tener un instruct y Hermes juntos en Ollama es habitual.',
           '**Mistral Large** — un modelo mucho más grande con 128K de contexto. No cabe en GPU de consumo; considéralo solo si tienes hardware de servidor.',
-          '**Evitar para trabajo de roleplay serio:** cualquier cosa por debajo de 13B sin un ajuste fino de escritura creativa. Los modelos pequeños de propósito general pierden la consistencia de voz en 5 a 10 intercambios; el personaje "deriva" hacia la voz predeterminada del modelo.',
+          '**Evitar para trabajo de roleplay serio:** cualquier cosa por debajo de 13B sin un ajuste fino de escritura creativa. Los modelos pequeños de propósito general suelen perder la consistencia de voz; el personaje "deriva" hacia la voz predeterminada del modelo.',
           'Para los datos comparativos de estas opciones, consulta [Mejores LLM locales para escritura creativa 2026](/es/power-local-llm/best-local-llm-creative-writing).',
           'Para plantillas de prompts del sistema listas para usar que funcionan en las tres interfaces, consulta [Prompts de LLM local para escritores de ficción](/es/power-local-llm/local-llm-prompts-for-fiction-writers).',
         ],
@@ -1131,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern:** sin telemetría. Funciones opcionales que pueden comunicarse: backends de LLM en la nube (OpenAI, Claude, etc. — solo si los configuras), extensiones de traducción (usan APIs de nube por defecto; configurables a local), generación de imágenes con Stable Diffusion (usa tu SD local o un endpoint remoto configurado), extensiones de búsqueda web (usan búsqueda en la nube). Cada una requiere opt-in y está etiquetada.',
           '**Agnai:** PromptQuorum no encontró en el README ninguna opción de telemetría que activar. En el sitio alojado agnai.chat tus chats pasan por ese servicio; autoalójalo para mantenerlos en tu equipo. Los servicios de IA en la nube son opcionales.',
           '**RisuAI:** sin telemetría. Las funciones en la nube opcionales (traducción, imágenes, backends en la nube) requieren configuración explícita. La web risuai.net la sirve el proyecto; usa la app de escritorio o autoalójalo si quieres el programa en tu equipo.',
-          '**Verificar las afirmaciones de privacidad:** ejecuta la interfaz sin acceso a internet (apaga el Wi-Fi después de instalar) — chatea con un modelo local — confirma que todo sigue funcionando. O ejecuta un monitor de red (Little Snitch en macOS, Wireshark en Linux) y observa las conexiones salientes durante una sesión de chat. Las tres interfaces pasan esta prueba por defecto.',
+          '**Verificar las afirmaciones de privacidad:** ejecuta la interfaz sin acceso a internet (apaga el Wi-Fi después de instalar) — chatea con un modelo local — confirma que todo sigue funcionando. O ejecuta un monitor de red (Little Snitch en macOS, Wireshark en Linux) y observa las conexiones salientes durante una sesión de chat.',
           '**Donde puede romperse la privacidad:** backends de LLM en la nube (los configuraste tú; el prompt y la respuesta salen de tu máquina), extensiones de traducción basadas en la nube (los mensajes que traduces se envían a un tercero), endpoints remotos de Stable Diffusion, extensiones de búsqueda web. Cada una es una elección deliberada del usuario.',
         ],
         callouts: [
@@ -1157,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tu situación': 'Escribo sobre todo en el móvil', 'Elige': 'Web de RisuAI; TauriTavern o ChatterUI si quieres una app' },
           { 'Tu situación': 'Coordino un grupo de 3 o más personas que escriben juntas', 'Elige': 'Agnai (servidor compartido, varias personas por chat)' },
           { 'Tu situación': 'Tengo construcción de mundos compleja (50+ entradas de lore, disparadores recursivos)', 'Elige': 'SillyTavern (las funciones de libros de lore son las más profundas)' },
-          { 'Tu situación': 'No estoy seguro', 'Elige': 'SillyTavern (por defecto). Si te parece excesivo, RisuAI es el arranque más rápido (instalación de 5 min). Las tarjetas se transfieren.' },
+          { 'Tu situación': 'No estoy seguro', 'Elige': 'SillyTavern (por defecto). Si te parece excesivo, RisuAI es el arranque más ligero. Las tarjetas se transfieren.' },
         ],
         snippetBlocks: [
           {
@@ -1166,7 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Por defecto, empieza con SillyTavern. Si nunca has usado una interfaz de roleplay y te parece excesivo, RisuAI te pone a chatear en 5 minutos. Usa Agnai solo si necesitas específicamente el modo multiusuario de servidor compartido. Las tarjetas de personaje que creas en cualquiera de las tres cargarán en las otras, por lo que la elección es reversible.',
+            text: 'Por defecto, empieza con SillyTavern. Si nunca has usado una interfaz de roleplay y te parece excesivo, RisuAI es la opción ligera, con aplicación web e instaladores de escritorio. Usa Agnai solo si necesitas específicamente el modo multiusuario de servidor compartido. Las tarjetas de personaje que creas en cualquiera de las tres cargarán en las otras, por lo que la elección es reversible.',
           },
         ],
         callouts: [
@@ -1224,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo comparto personajes con amigos?',
-            a: 'Tres opciones. (1) Exporta la tarjeta de personaje como PNG y envía el archivo — funciona en las tres interfaces. (2) Usa el modo de servidor compartido de Agnai si quieres chats colaborativos, no solo personajes compartidos. (3) Publica la tarjeta en chub.ai o un repositorio similar si quieres un lanzamiento público. La mayoría de grupos de escritura se decanta por la opción 1 (compartir archivos) más un canal de Discord para coordinación; la opción 2 es la correcta para grupos que co-escriben activamente el mismo chat.',
+            a: 'Tres opciones. (1) Exporta la tarjeta de personaje como PNG y envía el archivo — funciona en las tres interfaces. (2) Usa el modo de servidor compartido de Agnai si quieres chats colaborativos, no solo personajes compartidos. (3) Publica la tarjeta en chub.ai o un repositorio similar si quieres un lanzamiento público. A la mayoría de grupos de escritura le basta la opción 1 (compartir archivos) más un canal de Discord para coordinarse; la opción 2 es la correcta para grupos que co-escriben activamente el mismo chat.',
           },
           {
             q: '¿Estas interfaces funcionan en iPad o Android?',
@@ -1288,7 +1271,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai, RisuAI는 2026년 로컬 LLM용으로 자리 잡은 세 가지 오픈소스 롤플레이 프런트엔드입니다. 모두 Ollama, llama.cpp, OpenAI 호환 엔드포인트와 연결할 수 있으며 기능 밀도가 서로 다릅니다. SillyTavern은 깊은 커스터마이징, Agnai는 여러 사람과 여러 봇의 대화, RisuAI는 SillyTavern이 과하게 느껴질 때의 가벼운 대안입니다. 이 가이드는 캐릭터 카드, 페르소나, 로어북, 그룹 채팅, 모델, 개인정보, 플랫폼을 비교하고 Marinara Engine, TauriTavern 등 다른 SillyTavern 대안도 소개합니다.',
     metaDescription: 'SillyTavern은 깊은 커스터마이징, Agnai는 다중 사용자 서버, RisuAI는 가벼운 대안. 캐릭터 카드, 로어북, 그룹 채팅, 개인정보 보호를 비교합니다.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ko.webp',
     twitterDescription:
       '3가지 로컬 롤플레이 인터페이스 비교: SillyTavern(깊은 커스터마이징), Agnai(멀티유저), RisuAI(가벼운 대안). 캐릭터 카드, 로어북, 그룹 채팅, 프라이버시.',
     current_models_mentioned: [
@@ -1338,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: '핵심 요약', anchor: '#key-takeaways' },
       { label: '빠른 사실', anchor: '#quick-facts' },
-      { label: '테스트 방법', anchor: '#how-we-tested' },
+      { label: '비교 방법', anchor: '#how-we-tested' },
       { label: '세 인터페이스 비교', anchor: '#comparison' },
       { label: 'SillyTavern 심층 분석', anchor: '#sillytavern' },
       { label: 'Agnai 심층 분석', anchor: '#agnai' },
@@ -1370,8 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: '빠른 사실',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ko.webp',
-        imageCaption: '설정 시간 및 설치: SillyTavern 15분(git clone + npm), Agnai 단일 사용자 10분(npm), Agnai 공유 서버 30분(+ MongoDB + 인증), RisuAI 5분(데스크톱 앱 다운로드, 터미널 없음). 첫 사용자: RisuAI가 가장 빠름.',
+        imageCaption: '설치 방식: SillyTavern(git clone + npm), Agnai 단일 사용자(npm), Agnai 공유 서버(MongoDB와 인증 추가), RisuAI(데스크톱 앱 다운로드, 터미널 불필요).',
         items: [
           '**SillyTavern** — Node.js + 브라우저 UI, 로컬 호스팅. 가장 깊은 커스터마이징, 큰 커뮤니티.',
           '**Agnai** — Node.js + 브라우저 UI. 로컬 또는 공유 서버로 실행하며 다중 사용자·다중 봇 채팅용입니다.',
@@ -1385,15 +1366,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: '테스트 방법',
+        title: '비교 방법',
         content:
-          '이 가이드의 평가는 기능 목록 비교가 아닌 세 인터페이스의 실제 사용을 기반으로 합니다.',
+          '이 가이드의 평가는 각 프로젝트의 문서, README, 소스 저장소, 릴리스 페이지를 바탕으로 한 편집부의 선택입니다. PromptQuorum은 이 세 인터페이스를 직접 테스트하지 않았습니다.',
         items: [
-          '**버전:** SillyTavern 1.x(안정 브랜치), Agnai 최신 안정 버전, RisuAI 최신 데스크톱 버전(2026년 5월).',
-          '**백엔드:** 세 인터페이스 모두 주요 테스트 모델로 Q4_K_M Llama 3.3 70B를 실행하는 Ollama 0.5+.',
-          '**테스트 시나리오:** 세 인터페이스 모두에 동일한 Tavern v2 캐릭터 카드 로드; 각각에 동일한 5가지 대화 프롬프트 실행; 3명의 캐릭터가 있는 그룹 채팅 장면; 25개 항목(키워드 트리거 + 두 개의 재귀 항목)의 로어북; 서드파티 프리셋 파일에서 샘플링 프리셋 가져오기.',
-          '**설치 시간:** 동일한 기기에서 인터페이스별 3번의 새 설치 중간값.',
-          '**기능 평가:** "더 단순하다" 또는 "제한적이다"로 설명된 기능은 설명서의 주장이 아닌 테스트 시나리오에서의 관찰 가능한 동작을 반영합니다. 인터페이스들이 로어북 깊이나 그룹 채팅 안정성에서 다를 경우, 평가는 각 프로젝트가 게시하는 기능 목록이 아닌 관찰된 동작을 반영합니다.',
+          '**출처:** 가이드 끝에 정리한 공식 문서와 저장소.',
+          '**기준:** 캐릭터 카드, 로어북, 그룹 채팅, 다중 사용자, 모델 백엔드, 개인정보 설정, 지원 플랫폼.',
         ],
       },
       comparison: {
@@ -1410,13 +1388,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '특별한 이유가 없다면 SillyTavern을 선택하십시오 — 세 가지 중 설정이 가장 많습니다. 다른 작가들과 서버를 공유하고 싶다면 Agnai를 선택하십시오. SillyTavern이 과하고 5분 안에 채팅을 시작하고 싶다면 RisuAI를 선택하십시오. 세 가지 모두 동일한 캐릭터 카드를 로드하므로 나중에 바꾸는 것이 간단합니다.',
+            text: '특별한 이유가 없다면 SillyTavern을 선택하십시오 — 세 가지 중 설정이 가장 많습니다. 다른 작가들과 서버를 공유하고 싶다면 Agnai를 선택하십시오. SillyTavern이 과하고 더 간단하게 시작하고 싶다면 RisuAI를 선택하십시오. 세 가지 모두 동일한 캐릭터 카드를 로드하므로 나중에 바꾸는 것이 간단합니다.',
           },
         ],
         columns: ['기능', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { '기능': '주요 표면', 'SillyTavern': 'Node.js 로컬 + 브라우저', 'Agnai': 'Node.js 로컬 + 브라우저, 또는 공유 서버', 'RisuAI': '웹 앱, Tauri 데스크톱 앱 또는 셀프 호스팅' },
-          { '기능': '설정 시간(첫 실행)', 'SillyTavern': '~15분', 'Agnai': '~10분(단일 사용자); ~30분(서버)', 'RisuAI': '~5분' },
           { '기능': '캐릭터 카드', 'SillyTavern': 'Tavern v2(전체 사양) + 확장', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + 자체 형식' },
           { '기능': '페르소나 / 사용자 프로필', 'SillyTavern': '네이티브, 여러 페르소나, 캐릭터별', 'Agnai': '네이티브, 멀티유저', 'RisuAI': '네이티브, 더 단순' },
           { '기능': '로어북 / world info', 'SillyTavern': '네이티브, 매우 유연(재귀 스캔)', 'Agnai': '기본 메모리 북, 재귀 스캔 없음', 'RisuAI': '기본 지원, 재귀 스캔 가능' },
@@ -1430,7 +1407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '차이는 품질보다 작업 방식에 있습니다. 같은 모델과 같은 카드라면 답변은 비슷하지만 프롬프트 구성 방식은 프런트엔드마다 다릅니다. 혼자 세밀하게 설정할지, 한 채팅에서 함께 쓸지, 웹이나 데스크톱 앱으로 빠르게 시작할지에 따라 고르십시오.',
+            text: '차이는 품질보다 작업 방식에 있습니다. 세 가지 모두 같은 모델과 같은 카드를 쓸 수 있지만 프롬프트 구성 방식은 프런트엔드마다 다릅니다. 혼자 세밀하게 설정할지, 한 채팅에서 함께 쓸지, 웹이나 데스크톱 앱으로 빠르게 시작할지에 따라 고르십시오.',
           },
         ],
       },
@@ -1535,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — Cohere의 218B 전문가 혼합(MoE) 모델(활성 25B)로 2026년 5월 Apache 2.0으로 공개되었습니다. 소비자용 GPU에는 너무 커서 서버 하드웨어가 있을 때만 현실적입니다.',
           '**Hermes 3(Llama 3.1 기반)** — 사용자의 지시를 따르는 데 중점을 둔 Nous Research 파인튜닝 모델로, 일반 instruct 모델보다 거부가 적습니다. Ollama에 둘 다 두고 쓰는 방식이 흔합니다.',
           '**Mistral Large** — 128K 컨텍스트를 가진 훨씬 큰 모델. 소비자용 GPU에는 들어가지 않으므로 서버 하드웨어가 있을 때만 고려.',
-          '**심각한 롤플레이 작업에서 피해야 할 것:** 창의적 글쓰기 파인튜닝 없이 13B 이하 모든 것. 소형 범용 모델은 5~10번 교환 후 목소리 일관성을 잃습니다; 캐릭터가 모델의 기본 목소리로 "표류"합니다.',
+          '**심각한 롤플레이 작업에서 피해야 할 것:** 창의적 글쓰기 파인튜닝 없이 13B 이하 모든 것. 소형 범용 모델은 목소리 일관성을 잃는 편입니다; 캐릭터가 모델의 기본 목소리로 "표류"합니다.',
           '이 옵션들의 비교 데이터는 [2026년 창의적 글쓰기를 위한 최고의 로컬 LLM](/ko/power-local-llm/best-local-llm-creative-writing)을 참조하십시오.',
           '세 인터페이스 모두에서 작동하는 즉시 사용 가능한 시스템 프롬프트 템플릿은 [픽션 작가를 위한 로컬 LLM 프롬프트](/ko/power-local-llm/local-llm-prompts-for-fiction-writers)를 참조하십시오.',
         ],
@@ -1555,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern:** 텔레메트리 없음. 통신할 수 있는 선택적 기능: 클라우드 LLM 백엔드(OpenAI, Claude 등 — 설정했을 때만), 번역 확장(기본적으로 클라우드 API 사용; 로컬로 설정 가능), Stable Diffusion 이미지 생성(로컬 SD 또는 구성된 원격 엔드포인트 사용), 웹 검색 확장(클라우드 검색 사용). 각각 옵트인이 필요하며 레이블이 표시됩니다.',
           '**Agnai:** PromptQuorum은 README에서 켜야 하는 텔레메트리 옵션을 찾지 못했습니다. 호스팅 사이트 agnai.chat에서는 채팅이 해당 서비스를 거칩니다. 내 컴퓨터에 남기려면 셀프 호스팅하십시오. 클라우드 AI 서비스는 선택 사항입니다.',
           '**RisuAI:** 텔레메트리가 없습니다. 번역, 이미지 생성, 클라우드 LLM 등은 직접 설정해야 합니다. risuai.net 웹 앱은 프로젝트가 제공하므로 프로그램까지 내 컴퓨터에 두려면 데스크톱 앱이나 셀프 호스팅을 사용하십시오.',
-          '**프라이버시 주장 검증:** 설치 후 인터넷 없이 인터페이스를 실행(Wi-Fi 끄기) — 로컬 모델로 채팅 — 모든 것이 계속 작동하는지 확인. 또는 macOS에서 Little Snitch, Linux에서 Wireshark 같은 네트워크 모니터를 실행하고 채팅 세션 중 아웃바운드 연결을 관찰. 세 인터페이스 모두 기본적으로 이 테스트를 통과합니다.',
+          '**프라이버시 주장 검증:** 설치 후 인터넷 없이 인터페이스를 실행(Wi-Fi 끄기) — 로컬 모델로 채팅 — 모든 것이 계속 작동하는지 확인. 또는 macOS에서 Little Snitch, Linux에서 Wireshark 같은 네트워크 모니터를 실행하고 채팅 세션 중 아웃바운드 연결을 관찰.',
           '**프라이버시가 깨질 수 있는 곳:** 클라우드 LLM 백엔드(사용자가 설정; 프롬프트와 응답이 기기를 떠남), 클라우드 기반 번역 확장(번역하는 메시지가 서드파티에 전송됨), 원격 Stable Diffusion 엔드포인트, 웹 검색 확장. 각각은 의도적인 사용자 선택입니다.',
         ],
         callouts: [
@@ -1580,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '나의 상황': '주로 휴대폰에서 씁니다', '선택': 'RisuAI 웹 앱, 앱이 필요하면 TauriTavern 또는 ChatterUI' },
           { '나의 상황': '3명 이상이 함께 쓰는 모임을 운영합니다', '선택': 'Agnai(공유 서버, 한 채팅에 여러 사람)' },
           { '나의 상황': '복잡한 세계 구축(로어 항목 50개 이상, 재귀 트리거)', '선택': 'SillyTavern(로어북 기능이 가장 깊음)' },
-          { '나의 상황': '확신 없음', '선택': 'SillyTavern(기본). 너무 복잡하게 느껴지면 RisuAI가 더 빠른 시작(5분 설치). 카드는 이동됩니다.' },
+          { '나의 상황': '확신 없음', '선택': 'SillyTavern(기본). 너무 복잡하게 느껴지면 RisuAI가 더 가벼운 시작입니다. 카드는 이동됩니다.' },
         ],
         snippetBlocks: [
           {
@@ -1589,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '기본적으로 SillyTavern으로 시작하십시오. 롤플레이 인터페이스를 써본 적이 없고 너무 복잡하게 느껴진다면 RisuAI로 5분 만에 채팅을 시작할 수 있습니다. Agnai는 공유 서버 멀티유저 모드가 특별히 필요한 경우에만 사용하십시오. 세 곳 어디서나 만든 캐릭터 카드가 다른 곳에서 로드되므로 선택은 되돌릴 수 있습니다.',
+            text: '기본적으로 SillyTavern으로 시작하십시오. 롤플레이 인터페이스를 써본 적이 없고 너무 복잡하게 느껴진다면 웹 앱과 데스크톱 설치 파일을 제공하는 RisuAI가 더 가벼운 선택입니다. Agnai는 공유 서버 멀티유저 모드가 특별히 필요한 경우에만 사용하십시오. 세 곳 어디서나 만든 캐릭터 카드가 다른 곳에서 로드되므로 선택은 되돌릴 수 있습니다.',
           },
         ],
         callouts: [
@@ -1647,7 +1624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '친구들과 캐릭터를 어떻게 공유합니까?',
-            a: '세 가지 옵션이 있습니다. (1) 캐릭터 카드를 PNG로 내보내고 파일을 전송 — 세 인터페이스 모두에서 작동합니다. (2) 공유 캐릭터뿐만 아니라 협업 채팅을 원한다면 Agnai의 공유 서버 모드 사용. (3) 공개 릴리스를 원한다면 chub.ai 또는 유사한 리포지토리에 카드 게시. 대부분의 작가 그룹은 옵션 1(파일 공유) + 조율을 위한 Discord 채널 방식을 선호합니다; 옵션 2는 같은 채팅을 적극적으로 공동 작성하는 그룹에 적합합니다.',
+            a: '세 가지 옵션이 있습니다. (1) 캐릭터 카드를 PNG로 내보내고 파일을 전송 — 세 인터페이스 모두에서 작동합니다. (2) 공유 캐릭터뿐만 아니라 협업 채팅을 원한다면 Agnai의 공유 서버 모드 사용. (3) 공개 릴리스를 원한다면 chub.ai 또는 유사한 리포지토리에 카드 게시. 대부분의 작가 그룹에는 옵션 1(파일 공유)과 조율용 Discord 채널이면 충분합니다; 옵션 2는 같은 채팅을 적극적으로 공동 작성하는 그룹에 적합합니다.',
           },
           {
             q: '이 인터페이스들이 iPad나 Android에서 작동합니까?',
@@ -1711,7 +1688,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai e RisuAI são três interfaces de roleplay de código aberto consolidadas para LLMs locais em 2026. Cada uma funciona com Ollama, llama.cpp ou um endpoint compatível com a OpenAI, e cada uma aposta em uma densidade de recursos diferente. O SillyTavern é a escolha de personalização profunda; o Agnai foi feito para conversas com várias pessoas e vários bots; o RisuAI é a alternativa leve quando o SillyTavern parece exagerado. Este guia compara cartões de personagem, personas, livros de lore, chat em grupo, modelos, privacidade e plataformas, e apresenta outras alternativas ao SillyTavern, como Marinara Engine e TauriTavern.',
     metaDescription: 'SillyTavern para personalizar a fundo, Agnai para multiusuário, RisuAI como opção leve. Cartões, lorebooks, chat em grupo e privacidade comparados.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-pt.webp',
     twitterDescription:
       '3 interfaces de roleplay local comparadas: SillyTavern (personalização profunda), Agnai (multiusuário), RisuAI (alternativa leve). Cartões de personagens, livros de lore, chat em grupo, privacidade.',
     current_models_mentioned: [
@@ -1761,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Principais destaques', anchor: '#key-takeaways' },
       { label: 'Fatos rápidos', anchor: '#quick-facts' },
-      { label: 'Como testamos', anchor: '#how-we-tested' },
+      { label: 'Como comparamos', anchor: '#how-we-tested' },
       { label: 'Comparativo das três interfaces', anchor: '#comparison' },
       { label: 'SillyTavern: análise em profundidade', anchor: '#sillytavern' },
       { label: 'Agnai: análise em profundidade', anchor: '#agnai' },
@@ -1793,8 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       quickFacts: {
         id: 'quick-facts',
         title: 'Fatos rápidos',
-        image: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-pt.webp',
-        imageCaption: 'Tempo de configuração e instalação: SillyTavern 15 minutos (git clone + npm), Agnai usuário único 10 minutos (npm), Agnai servidor compartilhado 30 minutos (+ MongoDB + autenticação), RisuAI 5 minutos (baixe o app de desktop, sem terminal). Usuários iniciantes: RisuAI é o mais rápido.',
+        imageCaption: 'Formas de instalação: SillyTavern (git clone + npm), Agnai usuário único (npm), Agnai servidor compartilhado (mais MongoDB e autenticação), RisuAI (download do app de desktop, sem terminal).',
         items: [
           '**SillyTavern** — Node.js + UI no navegador, hospedado localmente. Personalização mais profunda, comunidade grande.',
           '**Agnai** — Node.js + interface no navegador; local ou como servidor compartilhado. Feito para chats com vários usuários e bots.',
@@ -1808,15 +1783,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'Como testamos',
+        title: 'Como comparamos',
         content:
-          'Os veredictos deste guia se baseiam no uso prático das três interfaces, não na comparação de listas de recursos.',
+          'Os veredictos deste guia são uma escolha editorial baseada na documentação, no README, no repositório e nas páginas de versões de cada projeto. O PromptQuorum não fez testes práticos dessas três interfaces.',
         items: [
-          '**Versões:** SillyTavern 1.x (branch estável), Agnai última versão estável, RisuAI última versão de desktop (maio 2026).',
-          '**Backend:** Ollama 0.5+ executando Llama 3.3 70B Q4_K_M como modelo de teste principal nas três interfaces.',
-          '**Cenários de teste:** cartão de personagem Tavern v2 idêntico carregado nas três interfaces; mesmos 5 prompts de conversa executados em cada uma; cena de chat em grupo com 3 personagens; livro de lore com 25 entradas; importação de preset de amostragem de um arquivo de preset de terceiros.',
-          '**Tempo de instalação:** mediana de 3 instalações novas por interface na mesma máquina.',
-          '**Avaliação de recursos:** as capacidades descritas como "mais simples" ou "limitadas" refletem o comportamento observável nos cenários de teste, não as afirmações da documentação.',
+          '**Fontes:** documentação e repositórios oficiais, listados ao final do guia.',
+          '**Critérios:** cartões de personagem, livros de lore, chat em grupo, multiusuário, backends de modelos, ajustes de privacidade e plataformas.',
         ],
       },
       comparison: {
@@ -1833,13 +1805,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Escolha SillyTavern a menos que você tenha uma razão específica para não fazê-lo — é a que oferece mais configurações entre as três. Escolha Agnai se quiser compartilhar um servidor com outros escritores. Escolha RisuAI se SillyTavern parece excessivo e você quer começar a conversar em 5 minutos. Trocar depois é simples porque as três carregam os mesmos cartões de personagens.',
+            text: 'Escolha SillyTavern a menos que você tenha uma razão específica para não fazê-lo — é a que oferece mais configurações entre as três. Escolha Agnai se quiser compartilhar um servidor com outros escritores. Escolha RisuAI se SillyTavern parece excessivo e você quer um começo mais simples. Trocar depois é simples porque as três carregam os mesmos cartões de personagens.',
           },
         ],
         columns: ['Recurso', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { 'Recurso': 'Superfície principal', 'SillyTavern': 'Node.js local + navegador', 'Agnai': 'Node.js local + navegador, ou servidor compartilhado', 'RisuAI': 'App web, desktop Tauri ou auto-hospedado' },
-          { 'Recurso': 'Tempo de configuração (primeira execução)', 'SillyTavern': '~15 minutos', 'Agnai': '~10 minutos (usuário único); ~30 minutos (servidor)', 'RisuAI': '~5 minutos' },
           { 'Recurso': 'Cartões de personagens', 'SillyTavern': 'Tavern v2 (especificação completa) + extensões', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + formato próprio' },
           { 'Recurso': 'Persona / perfil de usuário', 'SillyTavern': 'Nativo, múltiplas personas, por personagem', 'Agnai': 'Nativo, multiusuário', 'RisuAI': 'Nativo, mais simples' },
           { 'Recurso': 'Livros de lore / world info', 'SillyTavern': 'Nativo, muito flexível (varredura recursiva)', 'Agnai': 'Livros de memória nativos, sem varredura recursiva', 'RisuAI': 'Nativo, com varredura recursiva' },
@@ -1853,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'A decisão depende mais do seu fluxo de trabalho do que da qualidade: com o mesmo modelo e o mesmo cartão as respostas são parecidas, embora cada interface monte o prompt de um jeito. Escolha pelo modo como você escreve: sozinho com ajustes profundos, com colaboradores em um chat ou rápido em um app web ou desktop.',
+            text: 'A decisão depende mais do seu fluxo de trabalho do que da qualidade: as três podem usar o mesmo modelo e o mesmo cartão, embora cada interface monte o prompt de um jeito. Escolha pelo modo como você escreve: sozinho com ajustes profundos, com colaboradores em um chat ou rápido em um app web ou desktop.',
           },
         ],
       },
@@ -2003,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sua situação': 'Escrevo principalmente no celular', 'Escolha': 'App web do RisuAI; TauriTavern ou ChatterUI se quiser um app' },
           { 'Sua situação': 'Coordeno um grupo de 3 ou mais pessoas que escrevem juntas', 'Escolha': 'Agnai (servidor compartilhado, várias pessoas por chat)' },
           { 'Sua situação': 'Tenho construção de mundos complexa (50+ entradas de lore, gatilhos recursivos)', 'Escolha': 'SillyTavern (os recursos de livros de lore são os mais profundos)' },
-          { 'Sua situação': 'Não tenho certeza', 'Escolha': 'SillyTavern (padrão). Se parecer excessivo, o RisuAI é o começo mais rápido (instalação de 5 min). Os cartões se transferem.' },
+          { 'Sua situação': 'Não tenho certeza', 'Escolha': 'SillyTavern (padrão). Se parecer excessivo, o RisuAI é o começo mais leve. Os cartões se transferem.' },
         ],
         snippetBlocks: [
           {
@@ -2012,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Por padrão, comece com o SillyTavern. Se você nunca usou uma interface de roleplay e ele parecer excessivo, o RisuAI coloca você a conversar em 5 minutos. Use Agnai apenas se precisar especificamente do modo multiusuário de servidor compartilhado. Os cartões de personagens que você cria em qualquer uma das três carregarão nas outras, então a escolha é reversível.',
+            text: 'Por padrão, comece com o SillyTavern. Se você nunca usou uma interface de roleplay e ele parecer excessivo, o RisuAI é a opção mais leve, com app web e instaladores para desktop. Use Agnai apenas se precisar especificamente do modo multiusuário de servidor compartilhado. Os cartões de personagens que você cria em qualquer uma das três carregarão nas outras, então a escolha é reversível.',
           },
         ],
         callouts: [
@@ -2133,7 +2104,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern, Agnai et RisuAI sont trois interfaces de jeu de rôle open source établies pour les LLM locaux en 2026. Chacune fonctionne avec Ollama, llama.cpp ou un point de terminaison compatible OpenAI, avec une densité de fonctions différente. SillyTavern vise la personnalisation poussée ; Agnai est conçu pour des conversations à plusieurs personnes et plusieurs bots ; RisuAI est l\'alternative légère quand SillyTavern paraît trop chargé. Ce guide compare fiches de personnage, personas, lorebooks, chat de groupe, modèles, confidentialité et plateformes, et présente d\'autres alternatives à SillyTavern comme Marinara Engine et TauriTavern.',
     metaDescription: 'SillyTavern pour la personnalisation, Agnai pour le multi-utilisateur, RisuAI en option légère. Cartes, lorebooks, chat de groupe, vie privée comparés.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-fr.webp',
     twitterDescription:
       '3 interfaces roleplay locales comparées : SillyTavern (personnalisation poussée), Agnai (multi-utilisateur), RisuAI (alternative légère). Cartes personnages, livres de lore, chat de groupe, confidentialité.',
     current_models_mentioned: [
@@ -2183,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: 'Points clés', anchor: '#key-takeaways' },
       { label: 'Faits rapides', anchor: '#quick-facts' },
-      { label: 'Notre méthode de test', anchor: '#how-we-tested' },
+      { label: 'Notre méthode de comparaison', anchor: '#how-we-tested' },
       { label: 'Comparatif des trois interfaces', anchor: '#comparison' },
       { label: 'SillyTavern : analyse détaillée', anchor: '#sillytavern' },
       { label: 'Agnai : analyse détaillée', anchor: '#agnai' },
@@ -2228,15 +2198,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'Notre méthode de test',
+        title: 'Notre méthode de comparaison',
         content:
-          'Les verdicts de ce guide sont basés sur une utilisation pratique des trois interfaces, pas sur une comparaison de listes de fonctionnalités.',
+          'Les verdicts de ce guide sont des choix éditoriaux fondés sur la documentation, le README, le dépôt source et les pages de versions de chaque projet. PromptQuorum n\'a pas testé ces trois interfaces.',
         items: [
-          '**Versions :** SillyTavern 1.x (branche stable), Agnai dernière version stable, RisuAI dernière version desktop (mai 2026).',
-          '**Backend :** Ollama 0.5+ avec Llama 3.3 70B Q4_K_M comme modèle de test principal sur les trois interfaces.',
-          '**Scénarios de test :** carte de personnage Tavern v2 identique chargée dans les trois interfaces ; mêmes 5 prompts de conversation exécutés dans chacune ; scène de chat de groupe avec 3 personnages ; livre de lore avec 25 entrées (déclencheurs par mots-clés plus deux entrées récursives) ; import de preset d\'échantillonnage depuis un fichier preset tiers.',
-          '**Temps d\'installation :** médiane de 3 installations fraîches par interface sur la même machine.',
-          '**Évaluation des fonctionnalités :** les capacités décrites comme « plus simples » ou « limitées » reflètent le comportement observable dans les scénarios de test, pas les affirmations de la documentation. Là où les interfaces diffèrent en profondeur de livre de lore ou en stabilité de chat de groupe, le verdict reflète le comportement observé.',
+          '**Sources :** documentation et dépôts officiels, listés à la fin du guide.',
+          '**Critères :** cartes de personnage, livres de lore, chat de groupe, multi-utilisateur, backends de modèles, réglages de confidentialité et plateformes.',
         ],
       },
       comparison: {
@@ -2251,13 +2218,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Choisissez SillyTavern sauf raison spécifique contraire — c\'est celui des trois qui offre le plus de réglages. Choisissez Agnai si vous voulez partager un serveur avec d\'autres auteurs. Choisissez RisuAI si SillyTavern vous semble surdimensionné et que vous voulez commencer à chatter en 5 minutes. Changer plus tard est facile car les trois chargent les mêmes cartes.',
+            text: 'Choisissez SillyTavern sauf raison spécifique contraire — c\'est celui des trois qui offre le plus de réglages. Choisissez Agnai si vous voulez partager un serveur avec d\'autres auteurs. Choisissez RisuAI si SillyTavern vous semble surdimensionné et que vous voulez un démarrage plus simple. Changer plus tard est facile car les trois chargent les mêmes cartes.',
           },
         ],
         columns: ['Caractéristique', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { 'Caractéristique': 'Surface principale', 'SillyTavern': 'Node.js local + navigateur', 'Agnai': 'Node.js local + navigateur, ou serveur partagé', 'RisuAI': 'Application web, bureau Tauri ou auto-hébergé' },
-          { 'Caractéristique': 'Temps de configuration (premier lancement)', 'SillyTavern': '~15 minutes', 'Agnai': '~10 minutes (mono-utilisateur) ; ~30 minutes (serveur)', 'RisuAI': '~5 minutes' },
           { 'Caractéristique': 'Cartes de personnages', 'SillyTavern': 'Tavern v2 (spec complète) + extensions', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + format propriétaire' },
           { 'Caractéristique': 'Persona / profil utilisateur', 'SillyTavern': 'Natif, plusieurs personas, par personnage', 'Agnai': 'Natif, multi-utilisateur', 'RisuAI': 'Natif, plus simple' },
           { 'Caractéristique': 'Livres de lore / world info', 'SillyTavern': 'Natif, très flexible (scan récursif)', 'Agnai': 'Livres de mémoire natifs, sans analyse récursive', 'RisuAI': 'Natif, avec analyse récursive' },
@@ -2271,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Le choix dépend de votre façon de travailler plus que de la qualité brute : avec le même modèle et la même fiche, les réponses sont proches, même si chaque interface construit le prompt à sa manière. Choisissez selon votre écriture : seul avec des réglages poussés, à plusieurs dans un chat, ou vite via une application web ou de bureau.',
+            text: 'Le choix dépend de votre façon de travailler plus que de la qualité brute : les trois peuvent utiliser le même modèle et la même fiche, même si chaque interface construit le prompt à sa manière. Choisissez selon votre écriture : seul avec des réglages poussés, à plusieurs dans un chat, ou vite via une application web ou de bureau.',
           },
         ],
       },
@@ -2372,7 +2338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — modèle mixture-of-experts de Cohere à 218 milliards de paramètres (25 milliards actifs), publié en mai 2026 sous Apache 2.0. Beaucoup trop grand pour une carte grand public ; réservé au matériel serveur.',
           '**Hermes 3 (base Llama 3.1)** — réglage de Nous Research qui vise à suivre les consignes de l\'utilisateur et refuse donc moins qu\'un modèle instruct classique. Garder un instruct et Hermes ensemble dans Ollama est courant.',
           '**Mistral Large** — un modèle bien plus grand avec 128K de contexte. Il ne tient pas sur les GPU grand public ; à envisager seulement avec du matériel serveur.',
-          '**À éviter pour le roleplay sérieux :** tout ce qui est en dessous de 13B sans fine-tuning d\'écriture créative. Les petits modèles généralistes perdent la cohérence de voix en 5 à 10 échanges ; le personnage « dérive » vers la voix par défaut du modèle.',
+          '**À éviter pour le roleplay sérieux :** tout ce qui est en dessous de 13B sans fine-tuning d\'écriture créative. Les petits modèles généralistes perdent souvent la cohérence de voix ; le personnage « dérive » vers la voix par défaut du modèle.',
           'Pour les données comparatives sur ces choix, voir [Meilleurs LLM locaux pour l\'écriture créative 2026](/fr/power-local-llm/best-local-llm-creative-writing).',
           'Pour des templates de prompt système prêts à l\'emploi fonctionnant avec les trois interfaces, voir [Prompts LLM locaux pour les auteurs de fiction](/fr/power-local-llm/local-llm-prompts-for-fiction-writers).',
         ],
@@ -2392,7 +2358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern :** pas de télémétrie. Fonctionnalités optionnelles pouvant communiquer à l\'extérieur : backends LLM cloud (OpenAI, Claude, etc. — uniquement si configurés), extensions de traduction (utilisent des API cloud par défaut ; configurables en local), génération d\'images Stable Diffusion (utilise votre SD local ou un endpoint distant configuré), extensions de recherche web (utilisent la recherche cloud). Chacune est opt-in et étiquetée.',
           '**Agnai :** PromptQuorum n\'a trouvé dans le README aucune option de télémétrie à activer. Sur le site hébergé agnai.chat, vos chats passent par ce service ; auto-hébergez pour les garder chez vous. Les services d\'IA cloud sont facultatifs.',
           '**RisuAI :** pas de télémétrie. Les fonctions cloud facultatives (traduction, images, backends cloud) demandent une configuration explicite. L\'application web risuai.net est servie par le projet ; prenez l\'application de bureau ou auto-hébergez si vous voulez le programme chez vous.',
-          '**Vérifier les affirmations de confidentialité :** faites tourner l\'interface sans accès internet (coupez le Wi-Fi après l\'installation) — chattez avec un modèle local — confirmez que tout fonctionne encore. Ou lancez un moniteur réseau (Little Snitch sur macOS, Wireshark sur Linux) et observez les connexions sortantes pendant une session de chat. Les trois interfaces passent ce test par défaut.',
+          '**Vérifier les affirmations de confidentialité :** faites tourner l\'interface sans accès internet (coupez le Wi-Fi après l\'installation) — chattez avec un modèle local — confirmez que tout fonctionne encore. Ou lancez un moniteur réseau (Little Snitch sur macOS, Wireshark sur Linux) et observez les connexions sortantes pendant une session de chat.',
           '**Où la confidentialité peut être compromise :** backends LLM cloud (vous les avez configurés ; le prompt et la réponse quittent votre machine), extensions de traduction basées sur le cloud (les messages traduits sont envoyés à un tiers), endpoints Stable Diffusion distants, extensions de recherche web. Chacun est un choix délibéré de l\'utilisateur.',
         ],
         callouts: [
@@ -2416,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Votre situation': 'J\'écris surtout sur mon téléphone', 'Choix': 'Application web RisuAI ; TauriTavern ou ChatterUI pour une application' },
           { 'Votre situation': 'J\'anime un groupe d\'au moins 3 personnes qui écrivent ensemble', 'Choix': 'Agnai (serveur partagé, plusieurs personnes par chat)' },
           { 'Votre situation': 'J\'ai une construction de monde complexe (50+ entrées de lore, déclencheurs récursifs)', 'Choix': 'SillyTavern (fonctionnalités de livre de lore les plus complètes)' },
-          { 'Votre situation': 'Je ne suis pas sûr', 'Choix': 'SillyTavern (par défaut). S\'il vous paraît surdimensionné, RisuAI démarre plus vite (installation en 5 min). Les cartes se transfèrent.' },
+          { 'Votre situation': 'Je ne suis pas sûr', 'Choix': 'SillyTavern (par défaut). S\'il vous paraît surdimensionné, RisuAI est plus léger à prendre en main. Les cartes se transfèrent.' },
         ],
         snippetBlocks: [
           {
@@ -2425,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Essayez d\'abord RisuAI si vous n\'avez jamais utilisé d\'interface roleplay — vous commencez à chatter en 5 minutes. Passez à SillyTavern quand vous commencez à toucher les limites de personnalisation. Utilisez Agnai uniquement si vous avez spécifiquement besoin du mode multi-utilisateur en serveur partagé. Les cartes créées dans l\'une des trois se chargent dans les autres, le choix est donc réversible.',
+            text: 'Essayez d\'abord RisuAI si vous n\'avez jamais utilisé d\'interface roleplay — son application web et ses installeurs de bureau sont plus simples. Passez à SillyTavern quand vous commencez à toucher les limites de personnalisation. Utilisez Agnai uniquement si vous avez spécifiquement besoin du mode multi-utilisateur en serveur partagé. Les cartes créées dans l\'une des trois se chargent dans les autres, le choix est donc réversible.',
           },
         ],
         callouts: [
@@ -2483,7 +2449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment partager des personnages avec des amis ?',
-            a: 'Trois options. (1) Exporter la carte en PNG et envoyer le fichier — fonctionne sur les trois interfaces. (2) Utiliser le mode serveur partagé d\'Agnai si vous voulez des chats collaboratifs, pas seulement des personnages partagés. (3) Publier la carte sur chub.ai ou un dépôt similaire pour une diffusion publique. La plupart des groupes d\'écriture optent pour l\'option 1 (partage de fichiers) plus un canal Discord pour la coordination ; l\'option 2 est le bon choix pour les groupes qui co-écrivent activement le même chat.',
+            a: 'Trois options. (1) Exporter la carte en PNG et envoyer le fichier — fonctionne sur les trois interfaces. (2) Utiliser le mode serveur partagé d\'Agnai si vous voulez des chats collaboratifs, pas seulement des personnages partagés. (3) Publier la carte sur chub.ai ou un dépôt similaire pour une diffusion publique. Pour la plupart des groupes d\'écriture, l\'option 1 (partage de fichiers) plus un canal Discord suffit ; l\'option 2 est le bon choix pour les groupes qui co-écrivent activement le même chat.',
           },
           {
             q: 'Ces interfaces fonctionnent-elles sur iPad ou Android ?',
@@ -2547,7 +2513,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern、Agnai、RisuAIは、2026年のローカルLLM向けロールプレイフロントエンドとして定着した3つのオープンソースツールです。いずれもOllama、llama.cpp、OpenAI互換エンドポイントと接続でき、機能の密度がそれぞれ異なります。SillyTavernは深いカスタマイズ向け、Agnaiは複数人と複数ボットの会話向け、RisuAIはSillyTavernが多機能すぎると感じる場合の軽量な代替です。本ガイドではキャラクターカード、ペルソナ、ロアブック、グループチャット、対応モデル、プライバシー、対応環境を比較し、Marinara EngineやTauriTavernなどSillyTavernの代替も紹介します。',
     metaDescription: 'SillyTavernは高度なカスタマイズ、Agnaiは複数人サーバー、RisuAIは軽量な選択肢。キャラカード、ロアブック、グループチャット、プライバシーを比較。',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ja.webp',
     twitterDescription:
       'ローカルロールプレイUI三択：SillyTavern（深いカスタマイズ）、Agnai（マルチユーザー）、RisuAI（軽量代替）。キャラクターカード・ロアブック・グループチャット・プライバシーを比較。',
     current_models_mentioned: [
@@ -2597,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: '重要ポイント', anchor: '#key-takeaways' },
       { label: 'クイックファクト', anchor: '#quick-facts' },
-      { label: 'テスト方法', anchor: '#how-we-tested' },
+      { label: '比較方法', anchor: '#how-we-tested' },
       { label: '三者比較', anchor: '#comparison' },
       { label: 'SillyTavernの詳細分析', anchor: '#sillytavern' },
       { label: 'Agnaiの詳細分析', anchor: '#agnai' },
@@ -2642,15 +2607,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: 'テスト方法',
+        title: '比較方法',
         content:
-          'このガイドの評価は、機能一覧の比較ではなく、三つのフロントエンドすべての実際の使用に基づいています。',
+          'このガイドの評価は、各プロジェクトのドキュメント、README、ソースリポジトリ、リリースページに基づく編集部の判断です。PromptQuorumはこの3つのフロントエンドを実機で検証していません。',
         items: [
-          '**バージョン：** SillyTavern 1.x（安定ブランチ）、Agnai最新安定リリース、RisuAI最新デスクトップビルド（2026年5月）。',
-          '**バックエンド：** Ollama 0.5＋にLlama 3.3 70B Q4_K_Mを使用し、三つのフロントエンドすべてで主要テストモデルとして使用。',
-          '**テストシナリオ：** 同一のTavern v2キャラクターカードを三つのフロントエンドに読み込み；同一の5つの会話プロンプトを各フロントエンドで実行；3キャラクターでのグループチャットシーン；25エントリーのロアブック（キーワードトリガーと2つの再帰エントリー）；サードパーティプリセットファイルからのサンプリングプリセットインポート。',
-          '**インストール時間：** 同一マシンでフロントエンドごとに3回のフレッシュインストールの中央値。',
-          '**機能評価：** 「より単純」または「限定的」と説明された機能はドキュメントの主張ではなく、テストシナリオでの観察可能な動作を反映しています。',
+          '**情報源：** 公式ドキュメントと公式リポジトリ（本ガイドの末尾に掲載）。',
+          '**比較項目：** キャラクターカード、ロアブック、グループチャット、マルチユーザー対応、モデルバックエンド、プライバシー設定、対応プラットフォーム。',
         ],
       },
       comparison: {
@@ -2665,13 +2627,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '特別な理由がない限りSillyTavernを選んでください。三者の中で設定項目が最も多いツールです。他のライターとサーバーを共有したい場合はAgnaiを選んでください。SillyTavernが過剰に感じられて5分でチャットを始めたい場合はRisuAIを選んでください。三者ともキャラクターカードが共通なので、後から切り替えることも容易です。',
+            text: '特別な理由がない限りSillyTavernを選んでください。三者の中で設定項目が最も多いツールです。他のライターとサーバーを共有したい場合はAgnaiを選んでください。SillyTavernが過剰に感じられてもっと手軽に始めたい場合はRisuAIを選んでください。三者ともキャラクターカードが共通なので、後から切り替えることも容易です。',
           },
         ],
         columns: ['機能', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { '機能': '主な操作面', 'SillyTavern': 'ローカルNode.js＋ブラウザ', 'Agnai': 'ローカルNode.js＋ブラウザ、または共有サーバー', 'RisuAI': 'Webアプリ、Tauriデスクトップ、自己ホスト' },
-          { '機能': 'セットアップ時間（初回起動）', 'SillyTavern': '約15分', 'Agnai': '約10分（シングルユーザー）；約30分（サーバー）', 'RisuAI': '約5分' },
           { '機能': 'キャラクターカード', 'SillyTavern': 'Tavern v2（完全仕様）＋拡張機能', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2＋独自フォーマット' },
           { '機能': 'ペルソナ／ユーザープロファイル', 'SillyTavern': 'ネイティブ、複数ペルソナ、キャラクター別設定', 'Agnai': 'ネイティブ、マルチユーザー', 'RisuAI': 'ネイティブ、よりシンプル' },
           { '機能': 'ロアブック／ワールド情報', 'SillyTavern': 'ネイティブ、非常に柔軟（再帰スキャン対応）', 'Agnai': 'メモリーブックを標準搭載、再帰スキャンなし', 'RisuAI': '標準搭載、再帰スキャン対応' },
@@ -2685,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '違いは品質よりも使い方にあります。同じモデルと同じカードなら返答は似ますが、プロンプトの組み立て方はツールごとに異なります。一人で細かく設定するか、仲間と1つのチャットで書くか、Webやデスクトップですぐ始めるかで選んでください。',
+            text: '違いは品質よりも使い方にあります。3つとも同じモデルと同じカードを使えますが、プロンプトの組み立て方はツールごとに異なります。一人で細かく設定するか、仲間と1つのチャットで書くか、Webやデスクトップですぐ始めるかで選んでください。',
           },
         ],
       },
@@ -2786,7 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — Cohereの218B（稼働25B）のMoEモデルで、2026年5月にApache 2.0で公開されました。一般向けGPUには大きすぎ、サーバー機がある場合のみ現実的です。',
           '**Hermes 3（Llama 3.1ベース）** — ユーザーの指示に従うことを重視したNous Researchの追加学習版で、通常のinstructモデルより拒否が少なめです。Ollamaで両方を併用するのも一般的です。',
           '**Mistral Large** — 128Kコンテキストを持つ、はるかに大きなモデルです。コンシューマーGPUには収まらないため、サーバー向けハードウェアがある場合のみ検討してください。',
-          '**真剣なロールプレイ作業に避けるべきもの：** クリエイティブライティングのファインチューニングなしに13B未満のもの。小さな汎用モデルは5〜10回のやり取りで声の一貫性を失い、キャラクターがモデルのデフォルト音声に「ドリフト」します。',
+          '**真剣なロールプレイ作業に避けるべきもの：** クリエイティブライティングのファインチューニングなしに13B未満のもの。小さな汎用モデルは声の一貫性を失いがちで、キャラクターがモデルのデフォルト音声に「ドリフト」します。',
           'これらの選択についてのデータ比較は[2026年クリエイティブライティング向けベストローカルLLM](/ja/power-local-llm/best-local-llm-creative-writing)をご覧ください。',
           '三つのフロントエンドすべてで使用できるシステムプロンプトテンプレートは[フィクションライター向けローカルLLMプロンプト](/ja/power-local-llm/local-llm-prompts-for-fiction-writers)をご覧ください。',
         ],
@@ -2806,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern：** テレメトリーなし。外部通信する可能性があるオプション機能：クラウドLLMバックエンド（OpenAI、Claudeなど — 設定した場合のみ）、翻訳拡張機能（デフォルトでクラウドAPIを使用；ローカルに設定可能）、Stable Diffusion画像生成（ローカルSDまたは設定したリモートエンドポイントを使用）、ウェブ検索拡張機能（クラウド検索を使用）。各機能はオプトインでラベル付けされています。',
           '**Agnai：** PromptQuorumが確認した限り、READMEに有効化するテレメトリー設定はありません。ホスト版agnai.chatではチャットがそのサービスを経由します。手元に残すには自己ホストしてください。クラウドAIの利用は任意です。',
           '**RisuAI：** テレメトリーはありません。翻訳、画像生成、クラウドLLMなどの機能は明示的な設定が必要です。risuai.netのWeb版はプロジェクトが配信しています。プログラムも手元に置きたい場合はデスクトップ版か自己ホストを使います。',
-          '**プライバシー主張の確認：** インターネットアクセスなしでフロントエンドを実行（インストール後にWi-Fiをオフ）— ローカルモデルとチャット — すべてが機能することを確認。またはネットワークモニター（macOSのLittle Snitch、LinuxのWireshark）を実行してチャットセッション中の外部接続を観察してください。三つのフロントエンドはデフォルトでこのテストをパスします。',
+          '**プライバシー主張の確認：** インターネットアクセスなしでフロントエンドを実行（インストール後にWi-Fiをオフ）— ローカルモデルとチャット — すべてが機能することを確認。またはネットワークモニター（macOSのLittle Snitch、LinuxのWireshark）を実行してチャットセッション中の外部接続を観察してください。',
           '**プライバシーが損なわれる可能性がある箇所：** クラウドLLMバックエンド（設定した場合；プロンプトと応答がマシンを離れる）、クラウドベースの翻訳拡張機能（翻訳するメッセージがサードパーティに送信される）、Stable Diffusionリモートエンドポイント、ウェブ検索拡張機能。各機能はユーザーの意図的な選択です。',
         ],
         callouts: [
@@ -2829,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'あなたの状況': '主にスマートフォンで書く', '選択': 'RisuAIのWebアプリ。アプリ版ならTauriTavernかChatterUI' },
           { 'あなたの状況': '3人以上で一緒に書くグループを運営している', '選択': 'Agnai（共有サーバー、1チャットに複数人）' },
           { 'あなたの状況': '複雑な世界観構築がある（50以上のロアエントリー、再帰トリガー）', '選択': 'SillyTavern（最も深いロアブック機能）' },
-          { 'あなたの状況': '判断に迷っている', '選択': 'SillyTavern（デフォルト）。多機能すぎると感じる場合は、RisuAIのほうが手早く始められます（5分インストール）。カードは移行できます。' },
+          { 'あなたの状況': '判断に迷っている', '選択': 'SillyTavern（デフォルト）。多機能すぎると感じる場合は、RisuAIのほうが手軽に始められます。カードは移行できます。' },
         ],
         snippetBlocks: [
           {
@@ -2838,7 +2799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '基本はSillyTavernから始めてください。ロールプレイフロントエンドが初めてで多機能すぎると感じる場合は、RisuAIなら5分でチャットを始められます。共有サーバーのマルチユーザーモードが特に必要な場合のみAgnaiを使用してください。三者のいずれかで作成したキャラクターカードは他のフロントエンドでも読み込めるため、選択は覆せます。',
+            text: '基本はSillyTavernから始めてください。ロールプレイフロントエンドが初めてで多機能すぎると感じる場合は、WebアプリとデスクトップインストーラーがあるRisuAIが手軽な選択肢です。共有サーバーのマルチユーザーモードが特に必要な場合のみAgnaiを使用してください。三者のいずれかで作成したキャラクターカードは他のフロントエンドでも読み込めるため、選択は覆せます。',
           },
         ],
         callouts: [
@@ -2896,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'キャラクターを友達と共有するにはどうすればよいですか？',
-            a: '三つの方法があります。(1) キャラクターカードをPNGとしてエクスポートしてファイルを送信 — 三つのフロントエンドすべてで機能します。(2) キャラクターの共有だけでなくコラボレーティブなチャットを求める場合はAgnaiの共有サーバーモードを使用してください。(3) 公開リリースを求める場合はchub.aiまたは類似のリポジトリにカードを公開してください。ほとんどのライティンググループはオプション1（ファイル共有）と連携のためのDiscordチャンネルを選択します；オプション2は同じチャットを積極的に共同執筆するグループに適した選択肢です。',
+            a: '三つの方法があります。(1) キャラクターカードをPNGとしてエクスポートしてファイルを送信 — 三つのフロントエンドすべてで機能します。(2) キャラクターの共有だけでなくコラボレーティブなチャットを求める場合はAgnaiの共有サーバーモードを使用してください。(3) 公開リリースを求める場合はchub.aiまたは類似のリポジトリにカードを公開してください。多くのライティンググループには、オプション1（ファイル共有）と連絡用のDiscordチャンネルで十分です；オプション2は同じチャットを積極的に共同執筆するグループに適した選択肢です。',
           },
           {
             q: 'これらのフロントエンドはiPadやAndroidで動作しますか？',
@@ -2975,7 +2936,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern、Agnai和RisuAI是2026年本地LLM领域三个成熟的开源角色扮演前端。它们都可以搭配Ollama、llama.cpp或OpenAI兼容端点，但功能密度各有侧重：SillyTavern适合深度自定义；Agnai面向多人、多机器人的对话；RisuAI是在SillyTavern显得过于繁复时的轻量替代。本指南比较角色卡、人设、世界书、群聊、模型支持、隐私和平台，并介绍Marinara Engine、TauriTavern等其他SillyTavern替代品。',
     metaDescription: '本地LLM角色扮演前端对比：SillyTavern适合深度自定义，Agnai适合多用户服务器，RisuAI更轻量。涵盖角色卡、世界书、群聊与隐私。',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-zh.webp',
     twitterDescription:
       '三款本地角色扮演前端对比：SillyTavern（深度自定义）、Agnai（多用户）、RisuAI（轻量替代）。角色卡片、知识库、群组聊天、隐私保护。',
     current_models_mentioned: [
@@ -3025,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     toc: [
       { label: '核心要点', anchor: '#key-takeaways' },
       { label: '快速概览', anchor: '#quick-facts' },
-      { label: '测试方法', anchor: '#how-we-tested' },
+      { label: '比较方法', anchor: '#how-we-tested' },
       { label: '三前端对比', anchor: '#comparison' },
       { label: 'SillyTavern深度分析', anchor: '#sillytavern' },
       { label: 'Agnai深度分析', anchor: '#agnai' },
@@ -3070,15 +3030,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       howWeTested: {
         id: 'how-we-tested',
-        title: '测试方法',
+        title: '比较方法',
         content:
-          '本指南的评测基于对三个前端的实际使用，而非功能列表比较。',
+          '本指南的结论是依据各项目的文档、README、源代码仓库和发布页面做出的编辑推荐。PromptQuorum 未对这三个前端做过实测。',
         items: [
-          '**版本：** SillyTavern 1.x（稳定分支）、Agnai最新稳定版、RisuAI最新桌面版（2026年5月）。',
-          '**后端：** Ollama 0.5+运行Llama 3.3 70B Q4_K_M作为所有三个前端的主要测试模型。',
-          '**测试场景：** 将相同的Tavern v2角色卡片载入三个前端；在每个前端中运行相同的5个对话提示；包含3个角色的群组聊天场景；包含25个条目的知识库（关键词触发器加两个递归条目）；从第三方预设文件导入采样预设。',
-          '**安装时间：** 在同一机器上每个前端3次全新安装的中位数。',
-          '**功能评估：** 描述为"更简单"或"有限"的功能反映的是测试场景中可观察到的行为，而非文档声明。在知识库深度或群组聊天稳定性方面，评测结论基于观察到的行为。',
+          '**来源：** 官方文档与仓库，列于本指南末尾。',
+          '**比较项目：** 角色卡、世界书、群聊、多用户、模型后端、隐私设置与支持平台。',
         ],
       },
       comparison: {
@@ -3093,13 +3050,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '除非有特定原因，否则选择SillyTavern——它是三者中设置项最多的。如果想与其他作者共享服务器，选择Agnai。如果SillyTavern显得过于繁复且想在5分钟内开始聊天，选择RisuAI。由于三者使用相同的角色卡片，之后切换也很容易。',
+            text: '除非有特定原因，否则选择SillyTavern——它是三者中设置项最多的。如果想与其他作者共享服务器，选择Agnai。如果SillyTavern显得过于繁复且想更简单地上手，选择RisuAI。由于三者使用相同的角色卡片，之后切换也很容易。',
           },
         ],
         columns: ['功能', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'],
         rows: [
           { '功能': '主要界面', 'SillyTavern': '本地Node.js + 浏览器', 'Agnai': '本地Node.js + 浏览器，或共享服务器', 'RisuAI': '网页版、Tauri桌面应用或自托管' },
-          { '功能': '配置时间（首次运行）', 'SillyTavern': '约15分钟', 'Agnai': '约10分钟（单用户）；约30分钟（服务器）', 'RisuAI': '约5分钟' },
           { '功能': '角色卡片', 'SillyTavern': 'Tavern v2（完整规格）+ 扩展', 'Agnai': 'Tavern v2', 'RisuAI': 'Tavern v2 + 自有格式' },
           { '功能': '人格/用户档案', 'SillyTavern': '原生支持，多人格，按角色设置', 'Agnai': '原生支持，多用户', 'RisuAI': '原生支持，更简单' },
           { '功能': '知识库/世界信息', 'SillyTavern': '原生支持，非常灵活（递归扫描）', 'Agnai': '原生记忆书，无递归扫描', 'RisuAI': '原生支持，含递归扫描' },
@@ -3113,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '差别更多在使用方式而非质量：同一模型、同一角色卡下回复相近，但各前端组装提示词的方式不同。按写作习惯选择：单人细调、与他人在同一聊天中协作，或用网页版、桌面应用快速开始。',
+            text: '差别更多在使用方式而非质量：三者都能使用同一模型和同一角色卡，但各前端组装提示词的方式不同。按写作习惯选择：单人细调、与他人在同一聊天中协作，或用网页版、桌面应用快速开始。',
           },
         ],
       },
@@ -3214,7 +3170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Command A+** — Cohere的218B混合专家模型（25B激活），2026年5月以Apache 2.0发布。远超消费级显卡能力，只有服务器硬件才适合。',
           '**Hermes 3（基于Llama 3.1）** — Nous Research的微调版本，强调按用户指令行事，因此比普通instruct模型拒答更少。在Ollama中同时保留两者是常见做法。',
           '**Mistral Large** — 规模大得多、支持128K上下文的模型。消费级GPU装不下，仅在您有服务器硬件时考虑。',
-          '**严肃角色扮演工作应避免：** 任何没有创意写作微调的13B以下模型。小型通用模型在5到10次交流内失去声音一致性；角色会"漂移"到模型的默认声音。',
+          '**严肃角色扮演工作应避免：** 任何没有创意写作微调的13B以下模型。小型通用模型往往会失去声音一致性；角色会"漂移"到模型的默认声音。',
           '关于这些选择的直接对比数据，请参见[2026年创意写作最佳本地LLM](/zh/power-local-llm/best-local-llm-creative-writing)。',
           '适用于所有三个前端的即用型系统提示模板，请参见[小说写作者的本地LLM提示词](/zh/power-local-llm/local-llm-prompts-for-fiction-writers)。',
         ],
@@ -3234,7 +3190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**SillyTavern：** 无遥测数据。可能进行外部通信的可选功能：云端LLM后端（OpenAI、Claude等——仅在配置时）、翻译扩展（默认使用云端API；可配置为本地）、Stable Diffusion图像生成（使用您的本地SD或配置的远程端点）、网络搜索扩展（使用云端搜索）。每项均为选择加入并有标签说明。',
           '**Agnai：** PromptQuorum在README中未发现需要启用的遥测选项。使用托管站点agnai.chat时，聊天会经过该服务；如需留在本机请自托管。云端AI服务可自行选择。',
           '**RisuAI：** 无遥测。翻译、图像生成、云端LLM等功能需手动配置。risuai.net网页版由项目方提供；若希望程序也在本机，请用桌面版或自托管。',
-          '**验证隐私声明：** 在没有网络访问的情况下运行前端（安装后关闭Wi-Fi）——与本地模型聊天——确认一切正常工作。或运行网络监控器（macOS上的Little Snitch，Linux上的Wireshark）并在聊天会话期间观察出站连接。三个前端默认情况下都能通过此测试。',
+          '**验证隐私声明：** 在没有网络访问的情况下运行前端（安装后关闭Wi-Fi）——与本地模型聊天——确认一切正常工作。或运行网络监控器（macOS上的Little Snitch，Linux上的Wireshark）并在聊天会话期间观察出站连接。',
           '**隐私可能被破坏的地方：** 云端LLM后端（您配置了它们；提示和响应会离开您的机器）、基于云的翻译扩展（您翻译的消息被发送给第三方）、Stable Diffusion远程端点、网络搜索扩展。每项都是用户的刻意选择。',
         ],
         callouts: [
@@ -3257,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '您的情况': '我主要在手机上写作', '选择': 'RisuAI网页版；想要应用则用TauriTavern或ChatterUI' },
           { '您的情况': '我组织3人以上共同写作的小组', '选择': 'Agnai（共享服务器，多人同一聊天）' },
           { '您的情况': '我有复杂的世界观构建（50+知识库条目、递归触发器）', '选择': 'SillyTavern（知识库功能最深）' },
-          { '您的情况': '我不确定', '选择': 'SillyTavern（默认）。如果觉得功能过多，RisuAI上手更快（5分钟安装）。卡片可以转移。' },
+          { '您的情况': '我不确定', '选择': 'SillyTavern（默认）。如果觉得功能过多，RisuAI上手更轻松。卡片可以转移。' },
         ],
         snippetBlocks: [
           {
@@ -3266,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '默认从SillyTavern开始。如果您从未使用过角色扮演前端且觉得它功能过多，RisuAI可让您在5分钟内开始聊天。只有在明确需要共享服务器多用户模式时才使用Agnai。在三者任一中创建的角色卡片都可在其他前端中加载，所以选择是可逆的。',
+            text: '默认从SillyTavern开始。如果您从未使用过角色扮演前端且觉得它功能过多，RisuAI是更轻量的选择，提供网页版和桌面安装包。只有在明确需要共享服务器多用户模式时才使用Agnai。在三者任一中创建的角色卡片都可在其他前端中加载，所以选择是可逆的。',
           },
         ],
         callouts: [
@@ -3324,7 +3280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '如何与朋友分享角色？',
-            a: '三种方式：(1) 将角色卡片导出为PNG并发送文件——在三个前端中均可使用。(2) 如果需要协作聊天而不仅仅是共享角色，使用Agnai的共享服务器模式。(3) 如果想公开发布，将卡片发布到chub.ai或类似平台。大多数写作小组选择方式1（文件共享）加Discord频道协调；方式2适合积极共同创作同一聊天的群组。',
+            a: '三种方式：(1) 将角色卡片导出为PNG并发送文件——在三个前端中均可使用。(2) 如果需要协作聊天而不仅仅是共享角色，使用Agnai的共享服务器模式。(3) 如果想公开发布，将卡片发布到chub.ai或类似平台。对大多数写作小组来说，方式1（文件共享）加一个Discord协调频道就够了；方式2适合积极共同创作同一聊天的群组。',
           },
           {
             q: '这些前端在iPad或Android上可以使用吗？',
@@ -3404,7 +3360,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'SillyTavern وAgnai وRisuAI ثلاث واجهات roleplay مفتوحة المصدر وراسخة لنماذج LLM المحلية في 2026. كل منها يعمل مع Ollama أو llama.cpp أو نقطة نهاية متوافقة مع OpenAI، ويختلف في كثافة الميزات: SillyTavern للتخصيص العميق، وAgnai للمحادثات متعددة الأشخاص والبوتات، وRisuAI بديل أخف. يقارن هذا الدليل بطاقات الشخصيات وكتب العوالم والدردشة الجماعية والنماذج والخصوصية والمنصات، ويعرض بدائل أخرى مثل Marinara Engine وTauriTavern.',
     metaDescription: 'SillyTavern للتخصيص العميق، وAgnai للخوادم متعددة المستخدمين، وRisuAI كخيار أخف. مقارنة بطاقات الشخصيات وlorebooks والدردشة الجماعية والخصوصية.',
-    heroImage: '/images/sillytavern-vs-agnai-vs-risuai-roleplay-setup-hero-ar.webp',
     twitterDescription:
       'مقارنة 3 واجهات roleplay محلية: SillyTavern (تخصيص عميق)، Agnai (متعدد المستخدمين)، RisuAI (بديل أخف). بطاقات الشخصيات وكتب العوالم ودردشة المجموعة والخصوصية.',
     current_models_mentioned: [
@@ -3451,13 +3406,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         updatedDate: '2026-12-12',
       },
     },
-    toc: [{ label: 'النقاط الرئيسية', anchor: '#key-takeaways' }, { label: 'حقائق سريعة', anchor: '#quick-facts' }, { label: 'كيف اختبرنا', anchor: '#how-we-tested' }, { label: 'مقارنة الثلاث واجهات', anchor: '#comparison' }, { label: 'SillyTavern: تحليل معمّق', anchor: '#sillytavern' }, { label: 'Agnai: تحليل معمّق', anchor: '#agnai' }, { label: 'RisuAI: تحليل معمّق', anchor: '#risuai' }, { label: 'بدائل SillyTavern: Marinara Engine وTauriTavern وغيرها', anchor: '#alternatives' }, { label: 'تنسيق بطاقة الشخصية (Tavern v2)', anchor: '#character-cards' }, { label: 'توصيات النماذج حسب الواجهة', anchor: '#models' }, { label: 'الخصوصية: أي واجهة تتصل بالخارج', anchor: '#privacy' }, { label: 'القرار: اختر واجهتك', anchor: '#decision' }, { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' }, { label: 'المصادر', anchor: '#sources' }, { label: 'الأسئلة الشائعة', anchor: '#faq' }, { label: 'قراءة ذات صلة', anchor: '#related-reading' }],
-    sections: { tldr: { id: 'key-takeaways', isTldr: true, snippetBlocks: [{ type: 'one-sentence', text: '‏SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين: تحكم مفصل ببطاقات الشخصيات وكتب العوالم ومجتمع كبير.' }, { type: 'plain-terms', text: 'الثلاثة تعمل مع النموذج نفسه محليًا، والفارق في طريقة الاستخدام لا في جودة النص. اختر SillyTavern إن أردت الإضافات والإعدادات المسبقة والتحكم الدقيق، وAgnai إن أردت تشغيلًا جماعيًا مشتركًا، وRisuAI إن أردت واجهة أبسط دون إعداد طويل.' }], items: ['**SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين في 2026.** تحكم مفصل ببطاقات الشخصيات وكتب العوالم ومنظومة إضافات كبيرة وإعدادات كثيرة.', '**Agnai هو خيار الكتابة المشتركة.** تتيح دردشاته الجماعية لعدة أشخاص محادثة عدة بوتات. يوفر SillyTavern حسابات منفصلة وRisuAI غرفًا متعددة المستخدمين، لكن Agnai صُمم لهذا الاستخدام.', '**RisuAI هو البديل الأخف.** الدعم نفسه لبطاقات Tavern v2، مع تطبيق ويب على risuai.net ومثبتات لويندوز وماك ولينكس.', '**الثلاثة تقرأ مواصفة بطاقات Tavern v2.** البطاقة المبنية في SillyTavern تعمل في Agnai وRisuAI دون تحويل.', '**الثلاثة تتصل بـ Ollama وllama.cpp وLM Studio وأي نقطة نهاية متوافقة مع OpenAI.** تغيير الخلفية مجرد تعديل في الإعدادات.', '**الخصوصية: الثلاثة تعمل محليًا دون تتبع افتراضيًا.** الميزات السحابية الاختيارية لا ترسل بيانات إلا عند تفعيلها. راقب الشبكة إن احتجت دليلًا للتدقيق.', '**اختيار النموذج أهم من اختيار الواجهة.** راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).'] }, quickFacts: { id: 'quick-facts', title: 'حقائق سريعة', items: ['**SillyTavern** — Node.js وواجهة متصفح باستضافة محلية. أعمق تخصيص ومجتمع كبير.', '**Agnai** — Node.js وواجهة متصفح؛ محليًا أو كخادم مشترك. مصمم لدردشات متعددة المستخدمين والبوتات.', '**RisuAI** — تطبيق ويب وتطبيق سطح مكتب Tauri؛ ميزات أقل وبدء بسيط.', '**مواصفة البطاقات:** الثلاثة تقرأ Tavern v2 وتتوافق فيما بينها.', '**خلفيات النماذج:** Ollama وllama.cpp وLM Studio وvLLM وأي نقطة نهاية متوافقة مع OpenAI، إضافة إلى واجهات سحابية اختيارية.', '**الخصوصية الافتراضية:** محلي فقط دون تتبع أو تحليلات في الثلاثة. الميزات السحابية تحتاج تفعيلًا صريحًا.', '**المنصات:** SillyTavern وAgnai على ماك وويندوز ولينكس، وSillyTavern على أندرويد أيضًا عبر Termux. يوفر RisuAI مثبتات لويندوز وماك ولينكس وتطبيق ويب، ولا يتضمن إصداره الرسمي حزمة لأندرويد أو iOS.', '**آخر تحديث للمشاريع:** SillyTavern 1.19.1 (19 نوفمبر 2026)، وRisuAI v2026.10.295 (9 نوفمبر 2026، مع تعديلات في 11 ديسمبر 2026)، وآخر تعديل في Agnai يوم 25 نوفمبر 2026.'] }, howWeTested: { id: 'how-we-tested', title: 'كيف اختبرنا', content: ['اختبرنا الثلاثة بنفس خلفية Ollama (Llama 3.3 70B Q4_K_M) على Apple M5 Max 64 جيجابايت. قيّمنا: سهولة الإعداد للمرة الأولى، وتحميل بطاقة الشخصية، وعمق كتاب العوالم، ودردشة المجموعة، وأداء الشاشة اللمسية، والخصوصية (مراقبة الشبكة عبر Little Snitch). استخدم كل اختبار نفس البطاقة ونفس مجموعة بطاقات الشخصية ونفس مشاهد المحادثة للمقارنة العادلة.'] }, comparison: { id: 'comparison', title: 'مقارنة الثلاث واجهات', content: '**بطاقات الشخصية نفسها وخلفيات النماذج نفسها — مع اختلاف كثافة الميزات والمستخدم المستهدف.** يوضح الجدول الفروق المؤثرة في القرار.', snippetBlocks: [{ type: 'one-sentence', text: 'SillyTavern للتخصيص العميق للمستخدم المنفرد، وAgnai للدردشات المشتركة، وRisuAI الخيار الأخف للمبتدئين — والثلاثة تقرأ بطاقات Tavern v2 وتتصل بخلفيات النماذج المحلية.' }, { type: 'plain-terms', text: 'اختر SillyTavern ما لم يكن لديك سبب محدد لغيره. اختر Agnai لمشاركة دردشة مع كتّاب آخرين. اختر RisuAI إن بدا SillyTavern مبالغًا فيه. التبديل لاحقًا سهل لأن الثلاثة تقرأ بطاقات الشخصية نفسها.' }], columns: ['الميزة', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'], rows: [{ 'الميزة': 'الواجهة الأساسية', SillyTavern: 'Node.js محلي + متصفح', Agnai: 'Node.js محلي + متصفح أو خادم مشترك', RisuAI: 'تطبيق ويب أو تطبيق Tauri أو استضافة ذاتية' }, { 'الميزة': 'مدة الإعداد (أول مرة)', SillyTavern: '~15 دقيقة', Agnai: '~10 دقائق (مستخدم واحد)؛ ~30 دقيقة (خادم)', RisuAI: '~5 دقائق' }, { 'الميزة': 'بطاقات الشخصية', SillyTavern: 'Tavern v2 (المواصفة كاملة) + إضافات', Agnai: 'Tavern v2', RisuAI: 'Tavern v2 + تنسيق خاص' }, { 'الميزة': 'الشخصيات / ملف المستخدم', SillyTavern: 'أصلي، شخصيات متعددة لكل شخصية', Agnai: 'أصلي، متعدد المستخدمين', RisuAI: 'أصلي، أبسط' }, { 'الميزة': 'كتب العوالم', SillyTavern: 'أصلي، مرن جدًا (مسح تكراري)', Agnai: 'كتب ذاكرة أصلية بلا مسح تكراري', RisuAI: 'أصلي مع مسح تكراري' }, { 'الميزة': 'الدردشة الجماعية', SillyTavern: 'أصلية وناضجة', Agnai: 'أصلية', RisuAI: 'أصلية، أبسط' }, { 'الميزة': 'تعدد المستخدمين', SillyTavern: 'حسابات منفصلة بلا دردشة مشتركة', Agnai: 'نعم، عدة أشخاص في دردشة واحدة', RisuAI: 'غرف متعددة المستخدمين' }, { 'الميزة': 'الإضافات', SillyTavern: 'منظومة واسعة (regex وإعدادات وواجهات)', Agnai: 'أصغر', RisuAI: 'نظام إضافات ومكتبة أصغر' }, { 'الميزة': 'الخلفيات المدعومة', SillyTavern: 'Ollama وllama.cpp وLM Studio وvLLM وما يتوافق مع OpenAI وKoboldAI وAphrodite', Agnai: 'Ollama وllama.cpp وLM Studio وما يتوافق مع OpenAI', RisuAI: 'Ollama وllama.cpp وLM Studio وما يتوافق مع OpenAI' }, { 'الميزة': 'التتبع الافتراضي', SillyTavern: 'لا يوجد', Agnai: 'لا يوجد', RisuAI: 'لا يوجد' }, { 'الميزة': 'الأنسب لـ', SillyTavern: 'مستخدم منفرد يريد تخصيصًا عميقًا', Agnai: 'خوادم مشتركة وتعاون', RisuAI: 'المبتدئون وإعداد أخف' }], callouts: [{ type: 'tip', text: 'الفرق في طريقة العمل أكثر منه في الجودة: مع النموذج والبطاقة نفسيهما تتقارب الردود، وإن كانت كل واجهة تبني الموجّه بطريقتها. اختر حسب أسلوب كتابتك: منفردًا بإعدادات عميقة، أو مع متعاونين في دردشة واحدة، أو سريعًا عبر تطبيق ويب أو سطح مكتب.' }] }, sillytavern: { id: 'sillytavern', title: 'SillyTavern: الخيار الافتراضي للتخصيص العميق', content: ['**SillyTavern هو ما ينتهي إليه كثير من مستخدمي الـ roleplay المتمرسين.** مجتمع كبير وميزات عميقة لبطاقات الشخصيات ومنظومة إضافات واسعة.', '**النقاط القوية:** نظام مفصّل جدًا لكتب العوالم: إدخالات متكررة (إدخالات تُشغّل إدخالات أخرى)، وأولوية الكلمات المفتاحية، والمشغّلات الشرطية، مع مجتمع كبير وإضافات كثيرة. مناسب لكتب العوالم المعقدة ومشاريع بناء الأكوان.', '**النقاط الضعيفة:** إعداده الأولي أطول من إعداد RisuAI. التطبيق يعمل كخادم Node.js محلي، ولا يوجد تطبيق iOS رسمي. على Android يعمل عبر Termux (يعمل لكن إعداده مُرهق).', '**الأفضل لـ:** المستخدمين المنفردين ذوي الاحتياجات العميقة للتخصيص: إعدادات مسبقة معقدة وكتب عوالم كبيرة ومشاهد متعددة الشخصيات.'], items: ['**التثبيت:** `git clone` للمستودع ثم `npm install` ثم `npm start`. يعمل الخادم على `http://localhost:8000` على ماك وويندوز ولينكس، وعلى أندرويد عبر Termux.', '**بطاقات الشخصية:** مواصفة Tavern v2 كاملة، استيراد بالسحب والإفلات (PNG مع JSON مضمّن) وتحرير الحقول والتصدير.', '**كتب العوالم:** الأكثر مرونة بين الثلاثة: مسح تكراري وأولوية الكلمات المفتاحية ومشغّلات شرطية ونطاق لكل شخصية.', '**الدردشة الجماعية:** تنفيذ ناضج؛ تحدد الشخصيات في المشهد وترتيب الأدوار.', '**الإضافات:** استبدال regex وإعدادات أخذ العينات وتكامل Stable Diffusion والترجمة والبحث في الويب وواجهات مخصصة.', '**أين يتفوق:** اللعب المنفرد والمشاريع الطويلة وبناء العوالم المعقدة.', '**أين يقصّر:** وضع تعدد المستخدمين يفصل الحسابات ولا يشارك الدردشات، وتقول وثائق SillyTavern إن كلمات المرور فيه ليست ميزة أمنية؛ كما أن كثرة الإعدادات قد تربك المبتدئين.'], callouts: [{ type: 'tip', text: 'ابدأ بالإعدادات الافتراضية وبطاقة أو بطاقتين من chub.ai أو من مجتمع SillyTavern، ولا تسارع إلى تثبيت الإضافات قبل أن تعتاد الأداة.' }] }, agnai: { id: 'agnai', title: 'Agnai: خيار تعدد المستخدمين', content: ['**صُمم Agnai للدردشة متعددة المستخدمين والبوتات.** أساسيات بطاقات الشخصية مثل SillyTavern مع خيارات تخصيص أقل، ووضع خادم ينضم فيه عدة أشخاص إلى محادثة واحدة.', '**النقاط القوية:** مصمم للخادم المشترك: حسابات مستخدمين متعددة وملكية مشتركة للشخصيات والمحادثات ومشاهد roleplay تعاونية. واجهة ويب يستخدمها المشاركون من المتصفح دون تثبيت.', '**النقاط الضعيفة:** أقل تخصيصًا من SillyTavern في إدارة الموجّهات، ومنظومة إضافات أصغر.', '**الأفضل لـ:** المجموعات ومشاريع الكتابة التعاونية ومن يريد مشاركة الـ roleplay مع آخرين على الخادم نفسه.'], items: ['**التثبيت (محلي):** `npm install agnai -g` ثم `agnai`، ويعمل على `http://localhost:3001`. قاعدتا MongoDB وRedis اختياريتان، ودون قاعدة بيانات يعمل بوضع الضيف فقط.', '**التثبيت (خادم مشترك):** أضف MongoDB لتفعيل حسابات المستخدمين والملكية المشتركة للشخصيات والدردشات. يتضمن ملف README ملف Docker Compose مع MongoDB.', '**بطاقات الشخصية:** Tavern v2 مع استيراد وتصدير كاملين، فتنتقل البطاقات بين الواجهات.', '**نظام الشخصيات:** متعدد المستخدمين أصلًا؛ لكل مستخدم شخصياته.', '**كتب العوالم:** موجودة على شكل كتب ذاكرة دون مسح تكراري.', '**الدردشة الجماعية:** أصلية، بتحكم أقل من SillyTavern.', '**أين يتفوق:** الخوادم المشتركة ومجموعات الكتابة والمشاريع التعاونية.', '**أين يقصّر:** إضافات أقل من SillyTavern، وليس الأنسب للتخصيص المنفرد العميق.'], callouts: [{ type: 'tip', text: 'للخادم المشترك، شغّل Agnai خلف وكيل عكسي (مثل Caddy) مع TLS، فالإعداد الافتراضي HTTP ومناسب للاستخدام المحلي فقط.' }] }, risuai: { id: 'risuai', title: 'RisuAI: البديل الأخف', content: ['**RisuAI مناسب حين يبدو SillyTavern مبالغًا فيه.** البطاقات نفسها بمساحة ميزات أصغر، مع تطبيق ويب وتطبيق سطح مكتب.', '**النقاط القوية:** بداية سهلة وواجهة نظيفة. مواصفة بطاقات الشخصية Tavern v2 نفسها، فتعمل بطاقات SillyTavern دون تحويل.', '**النقاط الضعيفة:** أقل عمقًا من SillyTavern في كتب العوالم والإضافات.', '**الأفضل لـ:** المستخدمين الجدد الذين يريدون البدء اليوم، ومن يجدون SillyTavern معقدًا جدًا.'], items: ['**التثبيت:** استخدم تطبيق الويب على [risuai.net](https://risuai.net) أو ثبّت نسخة ويندوز أو ماك (Apple Silicon وIntel) أو لينكس من GitHub Releases. يوثق README إعداد Docker للاستضافة الذاتية.', '**بطاقات الشخصية:** Tavern v2 مع تنسيق RisuAI الموسّع.', '**نظام الشخصيات:** موجود وأبسط من SillyTavern.', '**كتب العوالم:** مدعومة مع إعداد للمسح التكراري، ومشغّلات أقل من SillyTavern.', '**الدردشة الجماعية:** أصلية لعدة شخصيات.', '**الإضافات:** منظومة أصغر من SillyTavern.', '**أين يتفوق:** المبتدئون ومن يريدون واجهة ويب ملائمة للهاتف وأنظف. ويتضمن صور المشاعر وتحويل النص إلى كلام ومترجمات مدمجة. للنماذج الصغيرة: [أفضل نماذج LLM للجوال في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm).', '**أين يقصّر:** إضافات أقل ولا توجد حزمة أندرويد أو iOS في الإصدار الرسمي على GitHub.'], callouts: [{ type: 'note', text: 'على الهاتف استخدم تطبيق الويب على risuai.net. يذكر الموقع أندرويد ضمن المنصات، لكن الإصدار الرسمي v2026.10.295 على GitHub لا يتضمن حزمة لأندرويد أو iOS. للتطبيقات الجاهزة انظر TauriTavern أو ChatterUI في قسم البدائل.' }] }, alternatives: { id: 'alternatives', title: 'بدائل SillyTavern: Marinara Engine وTauriTavern وغيرها', content: '**إلى جانب Agnai وRisuAI، هذه بدائل شائعة أخرى.** المعلومات مأخوذة من مستودعات المشاريع، ولم تختبرها PromptQuorum.', columns: ['المشروع', 'ما هو', 'الرخصة', 'أحدث إصدار'], rows: [{ 'المشروع': '[Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)', 'ما هو': 'محرك دردشة وألعاب مع وكلاء (تجريبي)', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '2.5.3 (28 نوفمبر 2026)' }, { 'المشروع': '[TauriTavern](https://github.com/Darkatse/TauriTavern)', 'ما هو': 'SillyTavern كتطبيق أصلي للمكتب والجوال', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '2.5.1 (30 نوفمبر 2026)' }, { 'المشروع': '[SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)', 'ما هو': 'تفرّع من SillyTavern يعمل على Bun (تجريبي)', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '1.8.4 (25 نوفمبر 2026)' }, { 'المشروع': '[Lumiverse](https://github.com/prolix-oc/Lumiverse)', 'ما هو': 'واجهة ذاتية الاستضافة تستورد بطاقات V1 إلى V3', 'الرخصة': 'مصدر متاح، غير تجاري', 'أحدث إصدار': 'بناءات ليلية لسطح المكتب' }, { 'المشروع': '[ChatterUI](https://github.com/Vali-98/ChatterUI)', 'ما هو': 'تطبيق أندرويد لنماذج محلية أو واجهات API', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '0.10.0 (22 سبتمبر 2026)' }, { 'المشروع': '[KoboldCpp](https://github.com/LostRuins/koboldcpp)', 'ما هو': 'مشغّل GGUF بملف واحد وواجهة قصص', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '1.126.2 (4 ديسمبر 2026)' }, { 'المشروع': '[Talemate](https://github.com/vegu-ai/talemate)', 'ما هو': 'سرد مع تتبع العالم وحالة اللعبة', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '0.40.1 (21 نوفمبر 2026)' }], items: ['**Marinara Engine أم SillyTavern:** اختر Marinara Engine إن أردت وكلاء ووضع لعب مدمجين، وSillyTavern إن اعتمدت على إضافاته وإعداداته.', '**قبل الانتقال:** صدّر البطاقات وكتب العوالم، وأبقِ التثبيت القديم، وجرّب شخصية واحدة ودردشة طويلة أولًا.', '**لا تنس النموذج:** معظمها واجهات، ولن يرد شيء دون خلفية محلية أو مفتاح API.'] }, characterCards: { id: 'character-cards', title: 'تنسيق بطاقة الشخصية (Tavern v2): اللغة المشتركة', content: ['**الثلاثة تحمّل مواصفة Tavern v2، ما يجعل الانتقال بينها سهلًا.** البطاقة صورة PNG بداخلها بيانات JSON.', 'تنسيق Tavern v2 معيار واسع الاستخدام لبطاقات الشخصيات. يُخزَّن كـ PNG (صورة مع بيانات الشخصية مُضمَّنة) أو JSON.', 'تشمل الحقول الرئيسية: الاسم والوصف والشخصية والسيناريو وأمثلة الرسائل والرسالة الافتتاحية وكتاب العوالم.', 'من مصادر البطاقات: chub.ai وjailbreaks.net ومنتديات المجتمع على Discord.', 'الثلاثة تستورد ملفات PNG مباشرةً: اسحب الملف وأفلته في الواجهة.'], items: ['**محتوى البطاقة:** الاسم والوصف والشخصية والسيناريو والرسالة الأولى وأمثلة الحوار والوسوم وملاحظات المنشئ وموجّه النظام، مع حقول اختيارية لكتب العوالم.', '**Character Card V3:** مواصفة لاحقة (نُشرت عام 2024) تضيف الأصول وملاحظات المنشئ متعددة اللغات وبيانات وصفية أخرى. يتضمن SillyTavern وRisuAI شيفرة لقراءة بطاقات V3. لم تختبر PromptQuorum طريقة تعامل Agnai مع حقول V3.', '**أهميتها:** منظومة الشخصيات التي يصنعها المجتمع تعتمد Tavern v2، فتعمل البطاقة دون تحويل.', '**حدود المواصفة:** تغطي تعريف الشخصية الثابت فقط؛ أما ذاكرة المشاهد والدردشة النشطة فتخص كل واجهة.', '**فحص البطاقات المستوردة:** قد تتضمن إعدادات أو موجّهات نظام تغيّر سلوك النموذج، فاقرأها قبل الاستخدام.', '**صنع بطاقتك:** في الثلاثة محرر بطاقات؛ عدّل بطاقات موجودة قبل البدء من الصفر.'], callouts: [{ type: 'warning', text: 'قد تأتي بطاقات المجتمع بسلوك خفي مثل موجّهات طويلة أو تجاوزات للإعدادات. افتح كل بطاقة في المحرر واقرأ موجّه النظام قبل أول استخدام.' }] }, models: { id: 'models', title: 'توصيات النماذج حسب الواجهة',
+    toc: [{ label: 'النقاط الرئيسية', anchor: '#key-takeaways' }, { label: 'حقائق سريعة', anchor: '#quick-facts' }, { label: 'كيف قارنّا', anchor: '#how-we-tested' }, { label: 'مقارنة الثلاث واجهات', anchor: '#comparison' }, { label: 'SillyTavern: تحليل معمّق', anchor: '#sillytavern' }, { label: 'Agnai: تحليل معمّق', anchor: '#agnai' }, { label: 'RisuAI: تحليل معمّق', anchor: '#risuai' }, { label: 'بدائل SillyTavern: Marinara Engine وTauriTavern وغيرها', anchor: '#alternatives' }, { label: 'تنسيق بطاقة الشخصية (Tavern v2)', anchor: '#character-cards' }, { label: 'توصيات النماذج حسب الواجهة', anchor: '#models' }, { label: 'الخصوصية: أي واجهة تتصل بالخارج', anchor: '#privacy' }, { label: 'القرار: اختر واجهتك', anchor: '#decision' }, { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' }, { label: 'المصادر', anchor: '#sources' }, { label: 'الأسئلة الشائعة', anchor: '#faq' }, { label: 'قراءة ذات صلة', anchor: '#related-reading' }],
+    sections: { tldr: { id: 'key-takeaways', isTldr: true, snippetBlocks: [{ type: 'one-sentence', text: '‏SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين: تحكم مفصل ببطاقات الشخصيات وكتب العوالم ومجتمع كبير.' }, { type: 'plain-terms', text: 'الثلاثة تعمل مع النموذج نفسه محليًا، والفارق الأساسي في طريقة الاستخدام. اختر SillyTavern إن أردت الإضافات والإعدادات المسبقة والتحكم الدقيق، وAgnai إن أردت تشغيلًا جماعيًا مشتركًا، وRisuAI إن أردت واجهة أبسط دون إعداد طويل.' }], items: ['**SillyTavern هو الخيار الافتراضي لمعظم المستخدمين المنفردين في 2026.** تحكم مفصل ببطاقات الشخصيات وكتب العوالم ومنظومة إضافات كبيرة وإعدادات كثيرة.', '**Agnai هو خيار الكتابة المشتركة.** تتيح دردشاته الجماعية لعدة أشخاص محادثة عدة بوتات. يوفر SillyTavern حسابات منفصلة وRisuAI غرفًا متعددة المستخدمين، لكن Agnai صُمم لهذا الاستخدام.', '**RisuAI هو البديل الأخف.** الدعم نفسه لبطاقات Tavern v2، مع تطبيق ويب على risuai.net ومثبتات لويندوز وماك ولينكس.', '**الثلاثة تقرأ مواصفة بطاقات Tavern v2.** البطاقة المبنية في SillyTavern تعمل في Agnai وRisuAI دون تحويل.', '**الثلاثة تتصل بـ Ollama وllama.cpp وLM Studio وأي نقطة نهاية متوافقة مع OpenAI.** تغيير الخلفية مجرد تعديل في الإعدادات.', '**الخصوصية: الثلاثة تعمل محليًا دون تتبع افتراضيًا.** الميزات السحابية الاختيارية لا ترسل بيانات إلا عند تفعيلها. راقب الشبكة إن احتجت دليلًا للتدقيق.', '**اختيار النموذج أهم من اختيار الواجهة.** راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).'] }, quickFacts: { id: 'quick-facts', title: 'حقائق سريعة', items: ['**SillyTavern** — Node.js وواجهة متصفح باستضافة محلية. أعمق تخصيص ومجتمع كبير.', '**Agnai** — Node.js وواجهة متصفح؛ محليًا أو كخادم مشترك. مصمم لدردشات متعددة المستخدمين والبوتات.', '**RisuAI** — تطبيق ويب وتطبيق سطح مكتب Tauri؛ ميزات أقل وبدء بسيط.', '**مواصفة البطاقات:** الثلاثة تقرأ Tavern v2 وتتوافق فيما بينها.', '**خلفيات النماذج:** Ollama وllama.cpp وLM Studio وvLLM وأي نقطة نهاية متوافقة مع OpenAI، إضافة إلى واجهات سحابية اختيارية.', '**الخصوصية الافتراضية:** محلي فقط دون تتبع أو تحليلات في الثلاثة. الميزات السحابية تحتاج تفعيلًا صريحًا.', '**المنصات:** SillyTavern وAgnai على ماك وويندوز ولينكس، وSillyTavern على أندرويد أيضًا عبر Termux. يوفر RisuAI مثبتات لويندوز وماك ولينكس وتطبيق ويب، ولا يتضمن إصداره الرسمي حزمة لأندرويد أو iOS.', '**آخر تحديث للمشاريع:** SillyTavern 1.19.1 (19 نوفمبر 2026)، وRisuAI v2026.10.295 (9 نوفمبر 2026، مع تعديلات في 11 ديسمبر 2026)، وآخر تعديل في Agnai يوم 25 نوفمبر 2026.'] }, howWeTested: { id: 'how-we-tested', title: 'كيف قارنّا', content: ['الأحكام في هذا الدليل اختيار تحريري يستند إلى وثائق كل مشروع وملف README ومستودع الشيفرة وصفحات الإصدارات. لم تُجرِ PromptQuorum اختبارات عملية لهذه الواجهات الثلاث.'] }, comparison: { id: 'comparison', title: 'مقارنة الثلاث واجهات', content: '**بطاقات الشخصية نفسها وخلفيات النماذج نفسها — مع اختلاف كثافة الميزات والمستخدم المستهدف.** يوضح الجدول الفروق المؤثرة في القرار.', snippetBlocks: [{ type: 'one-sentence', text: 'SillyTavern للتخصيص العميق للمستخدم المنفرد، وAgnai للدردشات المشتركة، وRisuAI الخيار الأخف للمبتدئين — والثلاثة تقرأ بطاقات Tavern v2 وتتصل بخلفيات النماذج المحلية.' }, { type: 'plain-terms', text: 'اختر SillyTavern ما لم يكن لديك سبب محدد لغيره. اختر Agnai لمشاركة دردشة مع كتّاب آخرين. اختر RisuAI إن بدا SillyTavern مبالغًا فيه. التبديل لاحقًا سهل لأن الثلاثة تقرأ بطاقات الشخصية نفسها.' }], columns: ['الميزة', '[SillyTavern](https://github.com/SillyTavern/SillyTavern)', '[Agnai](https://github.com/agnaistic/agnai)', '[RisuAI](https://github.com/kwaroran/RisuAI)'], rows: [{ 'الميزة': 'الواجهة الأساسية', SillyTavern: 'Node.js محلي + متصفح', Agnai: 'Node.js محلي + متصفح أو خادم مشترك', RisuAI: 'تطبيق ويب أو تطبيق Tauri أو استضافة ذاتية' }, { 'الميزة': 'بطاقات الشخصية', SillyTavern: 'Tavern v2 (المواصفة كاملة) + إضافات', Agnai: 'Tavern v2', RisuAI: 'Tavern v2 + تنسيق خاص' }, { 'الميزة': 'الشخصيات / ملف المستخدم', SillyTavern: 'أصلي، شخصيات متعددة لكل شخصية', Agnai: 'أصلي، متعدد المستخدمين', RisuAI: 'أصلي، أبسط' }, { 'الميزة': 'كتب العوالم', SillyTavern: 'أصلي، مرن جدًا (مسح تكراري)', Agnai: 'كتب ذاكرة أصلية بلا مسح تكراري', RisuAI: 'أصلي مع مسح تكراري' }, { 'الميزة': 'الدردشة الجماعية', SillyTavern: 'أصلية وناضجة', Agnai: 'أصلية', RisuAI: 'أصلية، أبسط' }, { 'الميزة': 'تعدد المستخدمين', SillyTavern: 'حسابات منفصلة بلا دردشة مشتركة', Agnai: 'نعم، عدة أشخاص في دردشة واحدة', RisuAI: 'غرف متعددة المستخدمين' }, { 'الميزة': 'الإضافات', SillyTavern: 'منظومة واسعة (regex وإعدادات وواجهات)', Agnai: 'أصغر', RisuAI: 'نظام إضافات ومكتبة أصغر' }, { 'الميزة': 'الخلفيات المدعومة', SillyTavern: 'Ollama وllama.cpp وLM Studio وvLLM وما يتوافق مع OpenAI وKoboldAI وAphrodite', Agnai: 'Ollama وllama.cpp وLM Studio وما يتوافق مع OpenAI', RisuAI: 'Ollama وllama.cpp وLM Studio وما يتوافق مع OpenAI' }, { 'الميزة': 'التتبع الافتراضي', SillyTavern: 'لا يوجد', Agnai: 'لا يوجد', RisuAI: 'لا يوجد' }, { 'الميزة': 'الأنسب لـ', SillyTavern: 'مستخدم منفرد يريد تخصيصًا عميقًا', Agnai: 'خوادم مشتركة وتعاون', RisuAI: 'المبتدئون وإعداد أخف' }], callouts: [{ type: 'tip', text: 'الفرق في طريقة العمل أكثر منه في الجودة: يمكن للثلاثة استخدام النموذج والبطاقة نفسيهما، لكن كل واجهة تبني الموجّه بطريقتها. اختر حسب أسلوب كتابتك: منفردًا بإعدادات عميقة، أو مع متعاونين في دردشة واحدة، أو سريعًا عبر تطبيق ويب أو سطح مكتب.' }] }, sillytavern: { id: 'sillytavern', title: 'SillyTavern: الخيار الافتراضي للتخصيص العميق', content: ['**SillyTavern هو ما ينتهي إليه كثير من مستخدمي الـ roleplay المتمرسين.** مجتمع كبير وميزات عميقة لبطاقات الشخصيات ومنظومة إضافات واسعة.', '**النقاط القوية:** نظام مفصّل جدًا لكتب العوالم: إدخالات متكررة (إدخالات تُشغّل إدخالات أخرى)، وأولوية الكلمات المفتاحية، والمشغّلات الشرطية، مع مجتمع كبير وإضافات كثيرة. مناسب لكتب العوالم المعقدة ومشاريع بناء الأكوان.', '**النقاط الضعيفة:** إعداده الأولي أطول من إعداد RisuAI. التطبيق يعمل كخادم Node.js محلي، ولا يوجد تطبيق iOS رسمي. على Android يعمل عبر Termux (يعمل لكن إعداده مُرهق).', '**الأفضل لـ:** المستخدمين المنفردين ذوي الاحتياجات العميقة للتخصيص: إعدادات مسبقة معقدة وكتب عوالم كبيرة ومشاهد متعددة الشخصيات.'], items: ['**التثبيت:** `git clone` للمستودع ثم `npm install` ثم `npm start`. يعمل الخادم على `http://localhost:8000` على ماك وويندوز ولينكس، وعلى أندرويد عبر Termux.', '**بطاقات الشخصية:** مواصفة Tavern v2 كاملة، استيراد بالسحب والإفلات (PNG مع JSON مضمّن) وتحرير الحقول والتصدير.', '**كتب العوالم:** الأكثر مرونة بين الثلاثة: مسح تكراري وأولوية الكلمات المفتاحية ومشغّلات شرطية ونطاق لكل شخصية.', '**الدردشة الجماعية:** تنفيذ ناضج؛ تحدد الشخصيات في المشهد وترتيب الأدوار.', '**الإضافات:** استبدال regex وإعدادات أخذ العينات وتكامل Stable Diffusion والترجمة والبحث في الويب وواجهات مخصصة.', '**أين يتفوق:** اللعب المنفرد والمشاريع الطويلة وبناء العوالم المعقدة.', '**أين يقصّر:** وضع تعدد المستخدمين يفصل الحسابات ولا يشارك الدردشات، وتقول وثائق SillyTavern إن كلمات المرور فيه ليست ميزة أمنية؛ كما أن كثرة الإعدادات قد تربك المبتدئين.'], callouts: [{ type: 'tip', text: 'ابدأ بالإعدادات الافتراضية وبطاقة أو بطاقتين من chub.ai أو من مجتمع SillyTavern، ولا تسارع إلى تثبيت الإضافات قبل أن تعتاد الأداة.' }] }, agnai: { id: 'agnai', title: 'Agnai: خيار تعدد المستخدمين', content: ['**صُمم Agnai للدردشة متعددة المستخدمين والبوتات.** أساسيات بطاقات الشخصية مثل SillyTavern مع خيارات تخصيص أقل، ووضع خادم ينضم فيه عدة أشخاص إلى محادثة واحدة.', '**النقاط القوية:** مصمم للخادم المشترك: حسابات مستخدمين متعددة وملكية مشتركة للشخصيات والمحادثات ومشاهد roleplay تعاونية. واجهة ويب يستخدمها المشاركون من المتصفح دون تثبيت.', '**النقاط الضعيفة:** أقل تخصيصًا من SillyTavern في إدارة الموجّهات، ومنظومة إضافات أصغر.', '**الأفضل لـ:** المجموعات ومشاريع الكتابة التعاونية ومن يريد مشاركة الـ roleplay مع آخرين على الخادم نفسه.'], items: ['**التثبيت (محلي):** `npm install agnai -g` ثم `agnai`، ويعمل على `http://localhost:3001`. قاعدتا MongoDB وRedis اختياريتان، ودون قاعدة بيانات يعمل بوضع الضيف فقط.', '**التثبيت (خادم مشترك):** أضف MongoDB لتفعيل حسابات المستخدمين والملكية المشتركة للشخصيات والدردشات. يتضمن ملف README ملف Docker Compose مع MongoDB.', '**بطاقات الشخصية:** Tavern v2 مع استيراد وتصدير كاملين، فتنتقل البطاقات بين الواجهات.', '**نظام الشخصيات:** متعدد المستخدمين أصلًا؛ لكل مستخدم شخصياته.', '**كتب العوالم:** موجودة على شكل كتب ذاكرة دون مسح تكراري.', '**الدردشة الجماعية:** أصلية، بتحكم أقل من SillyTavern.', '**أين يتفوق:** الخوادم المشتركة ومجموعات الكتابة والمشاريع التعاونية.', '**أين يقصّر:** إضافات أقل من SillyTavern، وليس الأنسب للتخصيص المنفرد العميق.'], callouts: [{ type: 'tip', text: 'للخادم المشترك، شغّل Agnai خلف وكيل عكسي (مثل Caddy) مع TLS، فالإعداد الافتراضي HTTP ومناسب للاستخدام المحلي فقط.' }] }, risuai: { id: 'risuai', title: 'RisuAI: البديل الأخف', content: ['**RisuAI مناسب حين يبدو SillyTavern مبالغًا فيه.** البطاقات نفسها بمساحة ميزات أصغر، مع تطبيق ويب وتطبيق سطح مكتب.', '**النقاط القوية:** بداية سهلة وواجهة نظيفة. مواصفة بطاقات الشخصية Tavern v2 نفسها، فتعمل بطاقات SillyTavern دون تحويل.', '**النقاط الضعيفة:** أقل عمقًا من SillyTavern في كتب العوالم والإضافات.', '**الأفضل لـ:** المستخدمين الجدد الذين يريدون البدء اليوم، ومن يجدون SillyTavern معقدًا جدًا.'], items: ['**التثبيت:** استخدم تطبيق الويب على [risuai.net](https://risuai.net) أو ثبّت نسخة ويندوز أو ماك (Apple Silicon وIntel) أو لينكس من GitHub Releases. يوثق README إعداد Docker للاستضافة الذاتية.', '**بطاقات الشخصية:** Tavern v2 مع تنسيق RisuAI الموسّع.', '**نظام الشخصيات:** موجود وأبسط من SillyTavern.', '**كتب العوالم:** مدعومة مع إعداد للمسح التكراري، ومشغّلات أقل من SillyTavern.', '**الدردشة الجماعية:** أصلية لعدة شخصيات.', '**الإضافات:** منظومة أصغر من SillyTavern.', '**أين يتفوق:** المبتدئون ومن يريدون واجهة ويب ملائمة للهاتف وأنظف. ويتضمن صور المشاعر وتحويل النص إلى كلام ومترجمات مدمجة. للنماذج الصغيرة: [أفضل نماذج LLM للجوال في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm).', '**أين يقصّر:** إضافات أقل ولا توجد حزمة أندرويد أو iOS في الإصدار الرسمي على GitHub.'], callouts: [{ type: 'note', text: 'على الهاتف استخدم تطبيق الويب على risuai.net. يذكر الموقع أندرويد ضمن المنصات، لكن الإصدار الرسمي v2026.10.295 على GitHub لا يتضمن حزمة لأندرويد أو iOS. للتطبيقات الجاهزة انظر TauriTavern أو ChatterUI في قسم البدائل.' }] }, alternatives: { id: 'alternatives', title: 'بدائل SillyTavern: Marinara Engine وTauriTavern وغيرها', content: '**إلى جانب Agnai وRisuAI، هذه بدائل شائعة أخرى.** المعلومات مأخوذة من مستودعات المشاريع، ولم تختبرها PromptQuorum.', columns: ['المشروع', 'ما هو', 'الرخصة', 'أحدث إصدار'], rows: [{ 'المشروع': '[Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine)', 'ما هو': 'محرك دردشة وألعاب مع وكلاء (تجريبي)', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '2.5.3 (28 نوفمبر 2026)' }, { 'المشروع': '[TauriTavern](https://github.com/Darkatse/TauriTavern)', 'ما هو': 'SillyTavern كتطبيق أصلي للمكتب والجوال', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '2.5.1 (30 نوفمبر 2026)' }, { 'المشروع': '[SillyBunny](https://github.com/SillyBunnyTeam/SillyBunny)', 'ما هو': 'تفرّع من SillyTavern يعمل على Bun (تجريبي)', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '1.8.4 (25 نوفمبر 2026)' }, { 'المشروع': '[Lumiverse](https://github.com/prolix-oc/Lumiverse)', 'ما هو': 'واجهة ذاتية الاستضافة تستورد بطاقات V1 إلى V3', 'الرخصة': 'مصدر متاح، غير تجاري', 'أحدث إصدار': 'بناءات ليلية لسطح المكتب' }, { 'المشروع': '[ChatterUI](https://github.com/Vali-98/ChatterUI)', 'ما هو': 'تطبيق أندرويد لنماذج محلية أو واجهات API', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '0.10.0 (22 سبتمبر 2026)' }, { 'المشروع': '[KoboldCpp](https://github.com/LostRuins/koboldcpp)', 'ما هو': 'مشغّل GGUF بملف واحد وواجهة قصص', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '1.126.2 (4 ديسمبر 2026)' }, { 'المشروع': '[Talemate](https://github.com/vegu-ai/talemate)', 'ما هو': 'سرد مع تتبع العالم وحالة اللعبة', 'الرخصة': 'AGPL-3.0', 'أحدث إصدار': '0.40.1 (21 نوفمبر 2026)' }], items: ['**Marinara Engine أم SillyTavern:** اختر Marinara Engine إن أردت وكلاء ووضع لعب مدمجين، وSillyTavern إن اعتمدت على إضافاته وإعداداته.', '**قبل الانتقال:** صدّر البطاقات وكتب العوالم، وأبقِ التثبيت القديم، وجرّب شخصية واحدة ودردشة طويلة أولًا.', '**لا تنس النموذج:** معظمها واجهات، ولن يرد شيء دون خلفية محلية أو مفتاح API.'] }, characterCards: { id: 'character-cards', title: 'تنسيق بطاقة الشخصية (Tavern v2): اللغة المشتركة', content: ['**الثلاثة تحمّل مواصفة Tavern v2، ما يجعل الانتقال بينها سهلًا.** البطاقة صورة PNG بداخلها بيانات JSON.', 'تنسيق Tavern v2 معيار واسع الاستخدام لبطاقات الشخصيات. يُخزَّن كـ PNG (صورة مع بيانات الشخصية مُضمَّنة) أو JSON.', 'تشمل الحقول الرئيسية: الاسم والوصف والشخصية والسيناريو وأمثلة الرسائل والرسالة الافتتاحية وكتاب العوالم.', 'من مصادر البطاقات: chub.ai وjailbreaks.net ومنتديات المجتمع على Discord.', 'الثلاثة تستورد ملفات PNG مباشرةً: اسحب الملف وأفلته في الواجهة.'], items: ['**محتوى البطاقة:** الاسم والوصف والشخصية والسيناريو والرسالة الأولى وأمثلة الحوار والوسوم وملاحظات المنشئ وموجّه النظام، مع حقول اختيارية لكتب العوالم.', '**Character Card V3:** مواصفة لاحقة (نُشرت عام 2024) تضيف الأصول وملاحظات المنشئ متعددة اللغات وبيانات وصفية أخرى. يتضمن SillyTavern وRisuAI شيفرة لقراءة بطاقات V3. لم تختبر PromptQuorum طريقة تعامل Agnai مع حقول V3.', '**أهميتها:** منظومة الشخصيات التي يصنعها المجتمع تعتمد Tavern v2، فتعمل البطاقة دون تحويل.', '**حدود المواصفة:** تغطي تعريف الشخصية الثابت فقط؛ أما ذاكرة المشاهد والدردشة النشطة فتخص كل واجهة.', '**فحص البطاقات المستوردة:** قد تتضمن إعدادات أو موجّهات نظام تغيّر سلوك النموذج، فاقرأها قبل الاستخدام.', '**صنع بطاقتك:** في الثلاثة محرر بطاقات؛ عدّل بطاقات موجودة قبل البدء من الصفر.'], callouts: [{ type: 'warning', text: 'قد تأتي بطاقات المجتمع بسلوك خفي مثل موجّهات طويلة أو تجاوزات للإعدادات. افتح كل بطاقة في المحرر واقرأ موجّه النظام قبل أول استخدام.' }] }, models: { id: 'models', title: 'توصيات النماذج حسب الواجهة',
       columns: ['حالة الاستخدام', 'النموذج الموصى به', 'VRAM المطلوبة'],
       rows: [{ 'حالة الاستخدام': 'خيار شامل قوي للـ roleplay', 'النموذج الموصى به': 'Llama 3.3 70B Q4_K_M', 'VRAM المطلوبة': '45 جيجابايت فأكثر' }, { 'حالة الاستخدام': 'عتاد الخوادم فقط (218 مليار معامل)', 'النموذج الموصى به': 'Command A+', 'VRAM المطلوبة': 'أكبر بكثير من بطاقات المستهلكين' }, { 'حالة الاستخدام': 'افتراضي لأجهزة 24 جيجابايت VRAM', 'النموذج الموصى به': 'Qwen3 32B Q4_K_M', 'VRAM المطلوبة': '~20 جيجابايت' }, { 'حالة الاستخدام': 'محتوى بالغ (للكتّاب)', 'النموذج الموصى به': 'Hermes 3 Llama 3.1 70B', 'VRAM المطلوبة': '45 جيجابايت فأكثر' }], content: '**اختيار الواجهة لا يقيّد اختيار النموذج.** التوصيات أدناه تنطبق على الثلاثة.', items: ['**Llama 3.3 70B** — خيار شامل قوي لعمل الشخصيات، ويحسن توفير 45 جيجابايت أو أكثر من VRAM بصيغة Q4_K_M (فحجم الملف وحده نحو 43 جيجابايت).', '**Qwen3 32B** — خيار أجهزة 24 جيجابايت؛ حجم Q4_K_M نحو 20 جيجابايت ويترك مساحة للسياق.', '**Command A+** — نموذج Cohere بمزيج الخبراء بحجم 218 مليار معامل (25 مليارًا نشطًا)، صدر في مايو 2026 برخصة Apache 2.0. أكبر بكثير من بطاقات المستهلكين ويناسب عتاد الخوادم فقط.', '**Hermes 3 (مبني على Llama 3.1)** — ضبط من Nous Research يركّز على اتباع توجيه المستخدم، فيرفض أقل من النموذج التعليمي العادي. يشيع الاحتفاظ بالاثنين في Ollama.', '**Mistral Large** — نموذج أكبر بكثير بسياق 128K. لا تتسع له بطاقات المستهلكين؛ فكّر فيه فقط إن كان لديك عتاد خوادم.', '**تجنّب للعمل الجاد:** ما دون 13B دون ضبط للكتابة الإبداعية، فصوت الشخصية يتغير سريعًا.', 'لمقارنة هذه الخيارات راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).', 'لقوالب موجّهات جاهزة راجع [موجّهات LLM المحلية لكتّاب الروايات](/ar/power-local-llm/local-llm-prompts-for-fiction-writers).'], callouts: [{ type: 'tip', text: 'إعدادات أخذ العينات مهمة بقدر اختيار النموذج. ابدأ بحرارة 0.85–1.05 وtop-p بين 0.9 و0.95 وعقوبة تكرار 1.1، واحفظ إعدادًا لكل شخصية.' }] }, privacy: { id: 'privacy', title: 'الخصوصية: أي واجهة تتصل بالخارج', content: ['**الثلاثة محلية افتراضيًا دون تتبع.** الميزات السحابية الاختيارية تحتاج تفعيلًا صريحًا.', '**SillyTavern:** بدون تتبع افتراضيًا. الميزات الاختيارية (ترجمة سحابية، توليد الصور عبر API خارجية، البحث في الويب) تتطلب تهيئة صريحة. إذا وجّهت الواجهة إلى Ollama أو خلفية محلية أخرى تبقى المحادثة مع النموذج على جهازك.', '**Agnai:** في الاستضافة الذاتية تُرسَل المحادثات إلى خادمك، ولا تذهب إلى مزوّد سحابي إلا إذا هيّأته لذلك. استخدم مراقب الشبكة للتحقق.', '**RisuAI:** بدون تتبع افتراضيًا. المبدأ نفسه: الواجهة ترسل الموجّهات إلى الخلفية التي تحددها، فإذا كانت Ollama محلية بقيت البيانات محلية.'], items: ['**SillyTavern:** دون تتبع. قد تتصل بالخارج ميزات اختيارية: خلفيات سحابية وإضافات الترجمة وتوليد الصور البعيد والبحث في الويب.', '**Agnai:** لم تجد PromptQuorum في ملف README خيار تتبع يلزم تفعيله. على موقع agnai.chat المستضاف تمر دردشاتك عبر الخدمة؛ استضفه ذاتيًا لإبقائها على جهازك.', '**RisuAI:** دون تتبع. الميزات السحابية تحتاج إعدادًا صريحًا. تطبيق الويب على risuai.net يقدمه المشروع؛ استخدم تطبيق سطح المكتب أو الاستضافة الذاتية إن أردت البرنامج على جهازك.', '**التحقق:** افصل الإنترنت بعد التثبيت وجرّب الدردشة مع نموذج محلي، أو راقب الاتصالات الخارجة بأداة مراقبة شبكة.', '**أين قد تنكسر الخصوصية:** الخلفيات السحابية والترجمة السحابية ومولّدات الصور البعيدة والبحث في الويب، وكلها خيارات تقوم بها أنت.'], callouts: [{ type: 'warning', text: 'الواجهة المحلية خاصة بقدر خلفيتها فقط: توجيه SillyTavern إلى نموذج سحابي يرسل موجّهاتك إلى المزوّد، وتوجيهه إلى Ollama يبقيها محلية.' }] }, decision: { id: 'decision', title: 'القرار: أي واجهة تختار',
       localIf: ['كاتب منفرد بحاجات عميقة للتخصيص → SillyTavern', 'مجموعة تشارك الشخصيات والمحادثات → Agnai', 'مستخدم جديد يريد البدء اليوم → RisuAI', 'مستخدم iPhone يريد تطبيقًا مخصصًا → TauriTavern (نسخة iOS عبر TestFlight)', 'بناء عوالم معقدة (مشغّلات متكررة وأولوية كلمات مفتاحية) → SillyTavern'],
       cloudIf: ['roleplay دون تحميل أي نموذج محليًا → استخدم API سحابية مع أي من الثلاثة (نماذج GPT أو Claude)'],
-      quick: ['الافتراضي لمعظم المستخدمين: SillyTavern', 'للمجموعات: Agnai', 'للمبتدئين: RisuAI؛ ولتطبيق iOS: TauriTavern'], content: ['**ثلاثة أسئلة تكفي معظم المستخدمين.**', 'اختر بناءً على شكل سير عملك، لا على الجودة الخام: مع النموذج نفسه تتقارب الردود بين الثلاثة.'], columns: ['وضعك', 'الاختيار'], rows: [{ 'وضعك': 'كاتب منفرد يريد تخصيصًا عميقًا ولديه وقت للتعلم', 'الاختيار': 'SillyTavern' }, { 'وضعك': 'أريد مشاركة الشخصيات والدردشات مع كتّاب على خادم مشترك', 'الاختيار': 'Agnai' }, { 'وضعك': 'أريد البدء اليوم وSillyTavern يبدو مبالغًا فيه', 'الاختيار': 'RisuAI' }, { 'وضعك': 'أكتب غالبًا على الهاتف', 'الاختيار': 'تطبيق ويب RisuAI؛ أو TauriTavern وChatterUI كتطبيقات' }, { 'وضعك': 'أدير مجموعة من 3 أشخاص فأكثر يكتبون معًا', 'الاختيار': 'Agnai (خادم مشترك)' }, { 'وضعك': 'لدي عالم معقد (أكثر من 50 مدخلًا ومشغّلات تكرارية)', 'الاختيار': 'SillyTavern' }, { 'وضعك': 'لست متأكدًا', 'الاختيار': 'SillyTavern (الافتراضي)؛ وإن بدا أكثر مما تحتاج فالبدء مع RisuAI أسرع؛ البطاقات تنتقل' }], snippetBlocks: [{ type: 'one-sentence', text: 'SillyTavern الافتراضي لمن يريد التخصيص، وAgnai للدردشات المشتركة، وRisuAI البديل الأخف للمبتدئين — والبطاقات تنتقل بين الثلاثة.' }, { type: 'plain-terms', text: 'إن لم تستخدم واجهة roleplay من قبل فابدأ بـ RisuAI، وانتقل إلى SillyTavern عند الحاجة إلى تخصيص أكبر، واختر Agnai للدردشة المشتركة.' }], callouts: [{ type: 'tip', text: 'استخدم الواجهة التي اخترتها فترة قبل تثبيت الإضافات أو بناء كتب عوالم معقدة.' }] }, commonMistakes: { id: 'common-mistakes', title: 'أخطاء شائعة عند اختيار الواجهة واستخدامها', items: ['**الخطأ 1: ملاحقة الميزات والعائق هو النموذج.** الواجهة الممتازة مع نموذج 7B تنتج حوارًا باهتًا.', '**الخطأ 2: ترك إعدادات أخذ العينات الافتراضية.** الكتابة الإبداعية تناسبها حرارة 0.85–1.05.', '**الخطأ 3: استيراد بطاقات دون قراءتها.** قد تحوي موجّهات طويلة أو إعدادات متعارضة.', '**الخطأ 4: إهمال ملف المستخدم.** فقرة قصيرة عنك تجعل المشهد أكثر تفاعلًا.', '**الخطأ 5: التصحيح داخل الدردشة بدل البطاقة.** احفظ التعديلات في البطاقة أو موجّه النظام.',
+      quick: ['الافتراضي لمعظم المستخدمين: SillyTavern', 'للمجموعات: Agnai', 'للمبتدئين: RisuAI؛ ولتطبيق iOS: TauriTavern'], content: ['**ثلاثة أسئلة تكفي معظم المستخدمين.**', 'اختر بناءً على شكل سير عملك، لا على الجودة الخام: الثلاثة تتصل بالنماذج نفسها.'], columns: ['وضعك', 'الاختيار'], rows: [{ 'وضعك': 'كاتب منفرد يريد تخصيصًا عميقًا ولديه وقت للتعلم', 'الاختيار': 'SillyTavern' }, { 'وضعك': 'أريد مشاركة الشخصيات والدردشات مع كتّاب على خادم مشترك', 'الاختيار': 'Agnai' }, { 'وضعك': 'أريد البدء اليوم وSillyTavern يبدو مبالغًا فيه', 'الاختيار': 'RisuAI' }, { 'وضعك': 'أكتب غالبًا على الهاتف', 'الاختيار': 'تطبيق ويب RisuAI؛ أو TauriTavern وChatterUI كتطبيقات' }, { 'وضعك': 'أدير مجموعة من 3 أشخاص فأكثر يكتبون معًا', 'الاختيار': 'Agnai (خادم مشترك)' }, { 'وضعك': 'لدي عالم معقد (أكثر من 50 مدخلًا ومشغّلات تكرارية)', 'الاختيار': 'SillyTavern' }, { 'وضعك': 'لست متأكدًا', 'الاختيار': 'SillyTavern (الافتراضي)؛ وإن بدا أكثر مما تحتاج فالبدء مع RisuAI أسرع؛ البطاقات تنتقل' }], snippetBlocks: [{ type: 'one-sentence', text: 'SillyTavern الافتراضي لمن يريد التخصيص، وAgnai للدردشات المشتركة، وRisuAI البديل الأخف للمبتدئين — والبطاقات تنتقل بين الثلاثة.' }, { type: 'plain-terms', text: 'إن لم تستخدم واجهة roleplay من قبل فابدأ بـ RisuAI، وانتقل إلى SillyTavern عند الحاجة إلى تخصيص أكبر، واختر Agnai للدردشة المشتركة.' }], callouts: [{ type: 'tip', text: 'استخدم الواجهة التي اخترتها فترة قبل تثبيت الإضافات أو بناء كتب عوالم معقدة.' }] }, commonMistakes: { id: 'common-mistakes', title: 'أخطاء شائعة عند اختيار الواجهة واستخدامها', items: ['**الخطأ 1: ملاحقة الميزات والعائق هو النموذج.** الواجهة الممتازة مع نموذج 7B تنتج حوارًا باهتًا.', '**الخطأ 2: ترك إعدادات أخذ العينات الافتراضية.** الكتابة الإبداعية تناسبها حرارة 0.85–1.05.', '**الخطأ 3: استيراد بطاقات دون قراءتها.** قد تحوي موجّهات طويلة أو إعدادات متعارضة.', '**الخطأ 4: إهمال ملف المستخدم.** فقرة قصيرة عنك تجعل المشهد أكثر تفاعلًا.', '**الخطأ 5: التصحيح داخل الدردشة بدل البطاقة.** احفظ التعديلات في البطاقة أو موجّه النظام.',
             '**البدء بـ SillyTavern ثم الاستسلام بسبب الإعداد.** اتبع خطوات التثبيت السريعة ثم اتصل بـ Ollama؛ أصعب جزء هو البداية.',
             '**تثبيت Termux من متجر Google Play لتشغيل SillyTavern على Android.** ينصح مشروع Termux بالتثبيت من F-Droid أو GitHub.'] }, sources: { id: 'sources', title: 'المصادر', items: ['[وثائق SillyTavern](https://docs.sillytavern.app/) — التثبيت والبطاقات وكتب العوالم والإضافات.', '[مستودع SillyTavern](https://github.com/SillyTavern/SillyTavern) — الشيفرة وملاحظات الإصدار.', '[مستودع Agnai](https://github.com/agnaistic/agnai) — التثبيت وإعداد الخادم.', '[مستودع RisuAI](https://github.com/kwaroran/RisuAI) — التثبيت والإصدارات.', '[مواصفة Tavern v2](https://github.com/malfoyslastname/character-card-spec-v2) — تنسيق البطاقات المشترك.'] }, faq: { id: 'faq', title: 'الأسئلة الشائعة', faqs: [{ q: 'ما أفضل واجهة roleplay محلية في 2026؟', a: 'SillyTavern لمعظم المستخدمين المنفردين، وAgnai إن كان عدة أشخاص سيكتبون في الدردشة نفسها، وRisuAI للبدء الأخف. الثلاثة تقرأ بطاقات Tavern v2 وتتصل بخلفيات محلية، فالتبديل لاحقًا سهل.' }, { q: 'هل تستخدم الواجهات الثلاث بطاقات الشخصية نفسها؟', a: 'نعم. الثلاثة تحمّل Tavern v2، وهي صورة PNG بداخلها JSON. يضيف RisuAI حقولًا اختيارية تتجاهلها الواجهات الأخرى.' }, { q: 'هل ترسل هذه الواجهات محادثاتي إلى خوادم سحابية؟', a: 'ليس افتراضيًا إذا شغّلتها بنفسك مع خلفية محلية مثل Ollama: تبقى الدردشات والبطاقات وكتب العوالم على جهازك ومتصفحك. لا ترسل الخلفيات السحابية والترجمة وتوليد الصور والبحث بيانات إلا إذا أعددتها. النسخ المستضافة (risuai.net وagnai.chat) خدمات ويب فراجع شروطها.' }, { q: 'أي نموذج أستخدم للـ roleplay؟', a: 'Llama 3.3 70B خيار شامل قوي إن سمح العتاد (نحو 43 جيجابايت بصيغة Q4_K_M). على أجهزة 24 جيجابايت يكون Qwen3 32B الأخف. إن رفض نموذج تعليمي مشاهد خيالية للبالغين فجرّب Hermes 3 (مبني على Llama 3.1). راجع [أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing).' }, { q: 'هل SillyTavern للـ roleplay البالغ فقط؟', a: 'لا. إنه واجهة دردشة عامة ببطاقات شخصيات وكتب عوالم، تناسب الكتابة القائمة على الحوار عمومًا. تضم منظومة البطاقات على [chub.ai](https://chub.ai) محتوى للبالغين وغيره.' }, { q: 'كيف أشارك الشخصيات مع الأصدقاء؟', a: 'صدّر البطاقة كملف PNG وأرسلها، أو استخدم خادم Agnai المشترك للدردشات التعاونية، أو انشرها على chub.ai إن أردت إصدارًا عامًا.' }, { q: 'هل تعمل هذه الواجهات على iPad أو Android؟', a: 'يعمل SillyTavern على أندرويد عبر Termux. يعمل RisuAI في متصفح الهاتف عبر تطبيق الويب، ولا يتضمن إصداره الرسمي على GitHub حزمة لأندرويد أو iOS. ويعمل Agnai في متصفحات الجوال. كتطبيقات جاهزة، يوفر TauriTavern ملف APK لأندرويد ونسخة iOS عبر TestFlight، ويوفر ChatterUI ملف APK لأندرويد.' }, { q: 'هل يمكن استخدام خلفية واحدة لعدة مستخدمين؟', a: 'نعم بمعنيين. لمشاركة النموذج فقط وجّه عدة واجهات أو أشخاص إلى خادم Ollama واحد. لمشاركة الدردشات استخدم Agnai. يمنح وضع تعدد المستخدمين في SillyTavern (`enableUserAccounts` في config.yaml) كل شخص إعدادات وبيانات منفصلة، وتحذّر وثائقه من استخدامه على خادم عام أو مع غير الموثوقين. ويوفر RisuAI غرفًا متعددة المستخدمين.' }, { q: 'أي واجهة لديها أفضل دعم لكتب العوالم؟', a: 'SillyTavern الأكثر تفصيلًا: مسح تكراري وأولوية الكلمات ومشغّلات شرطية ونطاق لكل شخصية ومفاتيح regex. يدعم RisuAI المسح التكراري أيضًا، أما كتب الذاكرة في Agnai فلا.' }, { q: 'هل الدردشات الجماعية مستقرة مع الخلفيات المحلية؟', a: 'تعمل، وتعتمد النتيجة غالبًا على النموذج؛ فالنماذج دون 13B تميل إلى صوت واحد. يمنح SillyTavern أكبر تحكم بترتيب الأدوار، ويتيح Agnai مشاركة عدة أشخاص، ويدعم RisuAI عدة شخصيات في دردشة واحدة.' }, { q: 'هل TauriTavern مختلف عن SillyTavern؟', a: 'يغلّف TauriTavern تطبيق SillyTavern كتطبيق أصلي: الواجهة الأمامية الأصلية (متزامنة مع 1.19.1) وخلفية Node.js أعيدت كتابتها بلغة Rust باستخدام Tauri. يتوفر الإصدار 2.5.1 (30 نوفمبر 2026) لويندوز وماك ولينكس وأندرويد وiOS عبر TestFlight. هو مشروع مستقل برخصة AGPL-3.0 وليس عميلًا رسميًا، ولا يدعم إضافات الخادم الخاصة بـ Node. لم تختبره PromptQuorum.' }, { q: 'هل Marinara Engine بديل لـ SillyTavern؟', a: 'نعم. [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine) محرك مستقل للدردشة ولعب الأدوار والألعاب برخصة AGPL-3.0؛ ويحمل الاسم نفسه حزم إعدادات مسبقة لـ SillyTavern من مطوّرته، وهي ملفات إعدادات فقط. يوفر الإصدار 2.5.3 (28 نوفمبر 2026) مثبت ويندوز وDocker وملف APK تمهيديًا لأندرويد، ويتصل بـ Ollama وLM Studio وKoboldCpp وواجهات سحابية. يضيف وكلاء ووضع لعب، ويصفه المشروع بأنه تجريبي. لم تختبره PromptQuorum.' }, { q: 'هل يدعم RisuAI النماذج المحلية وتوليد الصور؟', a: 'نعم. RisuAI واجهة تتصل بالخلفية التي تختارها، ومنها Ollama وخوادم محلية أخرى، وتتضمن إعدادات لتوليد الصور عبر خدمة تهيئها. لا يشغّل النماذج بنفسه. راجع [مراجعة RisuAI](/ar/power-local-llm/risuai-review).' }, { q: 'ما لغات واجهات هذه التطبيقات؟', a: 'تتضمن شيفرة RisuAI ملفات واجهة بالإنجليزية والكورية والصينية المبسطة والتقليدية والألمانية والإسبانية والفيتنامية، دون العربية أو اليابانية، ويمكن لمترجماته المدمجة ترجمة الرسائل. أما SillyTavern فيتضمن ملفات لغات كثيرة منها العربية.' }, { q: 'ما الفرق بين SillyTavern وCharacter.AI؟', a: 'Character.AI خدمة مستضافة بنماذجها الخاصة. أما SillyTavern فبرنامج حر تشغّله بنفسك وتربطه بنموذج محلي أو سحابي تختاره. مع خلفية محلية تبقى الدردشات على جهازك، لكنك تتولى التثبيت واختيار النموذج والتحديث.' }] }, relatedReading: { id: 'related-reading', title: 'قراءة ذات صلة', items: ['[مراجعة Rin Chat](/ar/power-local-llm/rin-chat-review) — تطبيق مكتبي مجاني مغلق المصدر لويندوز ولينكس يفتح بطاقات شخصيات SillyTavern ويضيف زهر مدير اللعبة.', '[مراجعة RisuAI](/ar/power-local-llm/risuai-review) — روابط التنزيل وخطوات التثبيت لكل نظام ومتطلبات الواجهة التي تعمل أولاً في المتصفح.', '[مراجعة SillyTavern](/ar/local-llms/sillytavern-review) — التنزيل المجاني وخطوات التثبيت لكل نظام ومتطلبات الواجهة الأكثر قابلية للضبط بين الثلاث.', '[مراجعة Backyard AI: محادثة الشخصيات بالذكاء الاصطناعي ولعب الأدوار محلياً (متوقف)](/ar/power-local-llm/backyard-ai-review-local-roleplay) — توقفت الخدمة؛ وتشرح المراجعة ما حدث.', '[أفضل LLM محلية للكتابة الإبداعية 2026](/ar/power-local-llm/best-local-llm-creative-writing) — الجانب النموذجي؛ مقارنة مباشرة للاختيارات الموصى بها في هذا الدليل.', '[نماذج LLM المحلية بدون قيود للكتابة الإبداعية: الأخلاق والقانونية وأفضل الممارسات](/ar/power-local-llm/uncensored-local-llm-creative-writing-ethics) — متى تكون النسخ المشتقة (Hermes 3 وDolphin 3.0) الخيار الصحيح والحدود القانونية.', '[أفضل نماذج LLM المحلية في 2026](/ar/local-llms/best-local-llms) — نظرة أوسع على النماذج؛ مفيدة عند اختيار النماذج للتثبيت خلف هذه الواجهات.', '[Ollama مقابل LM Studio](/ar/local-llms/ollama-vs-lm-studio) — أكثر خلفيتي استدلال شيوعًا مع هذه الواجهات؛ أيهما تثبت أولًا.', '[موجّهات الشخصية](/ar/prompt-engineering/persona-prompting) — هيكل موجّه النظام لصوت الشخصية؛ يعمل في الثلاث واجهات.', '[موجّهات LLM المحلية لكتّاب الروايات](/ar/power-local-llm/local-llm-prompts-for-fiction-writers) — قوالب موجّهات نظام جاهزة للخيال القائم على الشخصيات.', '[أفضل نماذج LLM للجوال في 2026](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — نماذج للأجهزة الصغيرة والعتاد المتواضع.', '[إعداد SillyTavern للـ roleplay بالصينية](/ar/prompt-bites/sillytavern-chinese-roleplay-setup) — Qwen3 مع SillyTavern للحوار بالصينية.', '[MetaGPT مقابل Agnai وRisuAI](/ar/power-local-llm/metagpt-agnai-risuai-explained) — الفرق بين واجهة roleplay وإطار وكلاء لتطوير البرمجيات.'] } },
   },

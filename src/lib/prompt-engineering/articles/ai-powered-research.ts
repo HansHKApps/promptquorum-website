@@ -119,7 +119,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '100 hallucinated citations found in papers accepted at NeurIPS 2025 (GPTZero, main-track acceptance rate 24.52%)',
             'GPT-6.3 Astra (1.05M tokens), Claude Opus 5.5 and Gemini 4 Carbon (1M each) can take several hundred academic pages at once',
             'Where temperature is supported: 0.0–0.1 for citation work, 0.7–0.9 only for brainstorming',
-            'Multi-model cross-checking detected hallucinations in 8 of 30 test citations in PromptQuorum testing',
           ],
         },
         definition: {
@@ -227,7 +226,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Multi-model cross-checking — running the same research question through GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon — surfaces disagreements that a single answer hides.**',
             'The logic is simple: when models disagree on an author, year, or journal, at least one is wrong and you know where to look. Agreement is only a weak positive signal. Models trained on overlapping data can repeat the same error, so agreed citations still need a database check.',
             'PromptQuorum is a multi-model AI dispatch tool that sends one prompt to multiple AI providers simultaneously and returns all responses side-by-side. For research workflows, you can send a citation or factual claim to models from OpenAI, Anthropic, and Google in one dispatch and review where they converge or conflict.',
-            '**Tested in PromptQuorum — 30 research citation prompts across three models:** All three models (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) agreed on the same citation format and DOI in 22 of 30 cases. In 8 cases, at least one model produced a different author name or journal volume — all 8 cases were confirmed hallucinations upon manual verification against Google Scholar.',
           ],
           items: [
             '**Generate** — Ask one model (e.g., Claude Opus 5.5) to produce a literature summary with citations',
@@ -571,7 +569,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '100 halluzinierte Zitate in Papieren, die für NeurIPS 2025 angenommen wurden (GPTZero, Annahmequote Main Track 24,52 %)',
             'GPT-6.3 Astra (1,05M Tokens), Claude Opus 5.5 und Gemini 4 Carbon (je 1M) fassen mehrere Hundert Seiten auf einmal',
             'Wo Temperature unterstützt wird: 0,0–0,1 für Zitatarbeit, 0,7–0,9 nur zum Brainstorming',
-            'Multi-Modell-Cross-Checking erkannte Halluzinationen in 8 von 30 Test-Zitationen in PromptQuorum Testing',
           ],
         },
         definition: {
@@ -677,7 +674,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Der Multi-Modell-Abgleich – dieselbe Forschungsfrage an GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon – zeigt Widersprüche, die eine einzelne Antwort verbirgt.**',
             'Die Logik ist einfach: Widersprechen sich die Modelle bei Autor, Jahr oder Journal, liegt mindestens eines falsch, und Sie wissen, wo Sie suchen müssen. Übereinstimmung ist nur ein schwaches positives Signal. Modelle mit überlappenden Trainingsdaten können denselben Fehler wiederholen, daher braucht auch ein übereinstimmendes Zitat die Datenbankprüfung.',
             'PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool, das einen Prompt gleichzeitig an mehrere KI-Anbieter sendet und alle Antworten nebeneinander zurückgibt. In der Forschung können Sie eine Zitat- oder Faktenfrage in einem Schritt an Modelle von OpenAI, Anthropic und Google senden und sehen, wo sie übereinstimmen oder abweichen.',
-            '**Getestet in PromptQuorum – 30 Forschungs-Zitations-Prompts über drei Modelle:** Alle drei Modelle (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) stimmten dem gleichen Zitationsformat und DOI in 22 von 30 Fällen zu. In 8 Fällen produzierte mindestens ein Modell einen anderen Autornamen oder Journal-Volume – alle 8 Fälle wurden auf manuelle Verifizierung gegen Google Scholar als Halluzinationen bestätigt.',
           ],
           items: [
             '**Generieren** – Lassen Sie ein Modell (z. B. Claude Opus 5.5) eine Literaturübersicht mit Zitaten erstellen',
@@ -1014,7 +1010,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '100 citas alucinadas en artículos aceptados en NeurIPS 2025 (GPTZero; tasa de aceptación de la vía principal 24,52 %)',
             'GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 y Gemini 4 Carbon (1M cada uno) admiten cientos de páginas a la vez',
             'Si se admite temperatura: 0,0–0,1 para citas y 0,7–0,9 solo para lluvia de ideas',
-            'La verificación cruzada multi-modelo detectó alucinaciones en 8 de 30 citas de prueba en las pruebas de PromptQuorum',
           ],
         },
         definition: {
@@ -1120,7 +1115,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**El contraste entre modelos (la misma pregunta a GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon) revela discrepancias que una sola respuesta oculta.**',
             'La lógica es sencilla: si los modelos discrepan en autor, año o revista, al menos uno se equivoca y sabes dónde mirar. La coincidencia es solo una señal débil. Modelos entrenados con datos solapados pueden repetir el mismo error, así que las citas coincidentes también se comprueban en una base de datos.',
             'PromptQuorum es una herramienta de envío multimodelo que manda un mismo prompt a varios proveedores de IA a la vez y devuelve las respuestas en paralelo. En investigación puedes enviar una cita o afirmación a modelos de OpenAI, Anthropic y Google de una vez y ver dónde coinciden o difieren.',
-            '**Probado en PromptQuorum — 30 prompts de citas de investigación en tres modelos:** Los tres modelos (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) coincidieron en el mismo formato de cita y DOI en 22 de 30 casos. En 8 casos, al menos un modelo produjo un nombre de autor o volumen de revista diferente — los 8 casos fueron confirmados como alucinaciones en la verificación manual contra Google Scholar.',
           ],
           items: [
             '**Genera**: pide a un modelo (p. ej., Claude Opus 5.5) una síntesis bibliográfica con citas',
@@ -1458,7 +1452,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '100 اقتباس مُهلوَس في أوراق قُبلت في NeurIPS 2025 (GPTZero؛ معدل القبول في المسار الرئيسي 24.52%)',
             'يستوعب GPT-6.3 Astra (1.05 مليون رمز) وClaude Opus 5.5 وGemini 4 Carbon (مليون لكل منهما) مئات الصفحات دفعة واحدة',
             'حيث تتوفر درجة الحرارة: 0.0–0.1 للاقتباسات، و0.7–0.9 للعصف الذهني فقط',
-            'اكتشف التحقق المتبادل متعدد النماذج هلوسة في 8 من 30 اقتباس اختباري في اختبارات PromptQuorum',
           ],
         },
         definition: {
@@ -1564,7 +1557,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**المقارنة بين النماذج (طرح السؤال البحثي نفسه على GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon) تكشف تعارضات تخفيها الإجابة الواحدة.**',
             'المنطق بسيط: إذا اختلفت النماذج في المؤلف أو السنة أو المجلة فأحدها على الأقل مخطئ وتعرف أين تبحث. أما الاتفاق فإشارة إيجابية ضعيفة فقط؛ فالنماذج المدربة على بيانات متداخلة قد تكرر الخطأ نفسه، لذا تحتاج الاقتباسات المتفق عليها أيضًا إلى فحص في قاعدة بيانات.',
             'PromptQuorum أداة إرسال متعددة النماذج ترسل موجهًا واحدًا إلى عدة مزودين للذكاء الاصطناعي في آن واحد وتعرض الإجابات جنبًا إلى جنب. في البحث يمكنك إرسال اقتباس أو ادعاء إلى نماذج من OpenAI وAnthropic وGoogle دفعة واحدة ومعرفة أين تتفق وأين تختلف.',
-            '**مُختبَر في PromptQuorum — 30 تعليمة اقتباس بحثية عبر ثلاثة نماذج:** اتفق النماذج الثلاثة (GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro) على نفس شكل الاقتباس ومعرِّف DOI في 22 من أصل 30 حالة. في 8 حالات، أنتج نموذج واحد على الأقل اسم مؤلف أو حجم مجلة مختلفًا — الـ 8 حالات أُكِّدت كهلوسة في التحقق اليدوي مقابل Google Scholar.',
           ],
           items: [
             '**التوليد** — اطلب من نموذج واحد (مثل Claude Opus 5.5) ملخص أدبيات مع اقتباسات',
@@ -1901,7 +1893,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '100 citações alucinadas em artigos aceitos na NeurIPS 2025 (GPTZero; taxa de aceitação da trilha principal 24,52%)',
             'GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 e Gemini 4 Carbon (1M cada) recebem centenas de páginas de uma vez',
             'Onde há temperatura: 0,0–0,1 para citações e 0,7–0,9 só para brainstorming',
-            'A verificação cruzada multi-modelo detectou alucinações em 8 de 30 citações de teste nos testes do PromptQuorum',
           ],
         },
         definition: {
@@ -2007,7 +1998,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Comparar modelos (a mesma pergunta para GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon) revela divergências que uma única resposta esconde.**',
             'A lógica é simples: se os modelos divergem sobre autor, ano ou periódico, ao menos um está errado e você sabe onde olhar. A concordância é apenas um sinal fraco. Modelos treinados com dados sobrepostos podem repetir o mesmo erro, então citações coincidentes também precisam ser conferidas em uma base.',
             'O PromptQuorum é uma ferramenta de envio multimodelo que manda um mesmo prompt a vários provedores de IA ao mesmo tempo e devolve as respostas lado a lado. Na pesquisa, você envia uma citação ou afirmação a modelos da OpenAI, Anthropic e Google de uma vez e vê onde convergem ou divergem.',
-            '**Testado no PromptQuorum — 30 prompts de citações de pesquisa em três modelos:** Os três modelos (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) concordaram no mesmo formato de citação e DOI em 22 de 30 casos. Em 8 casos, pelo menos um modelo produziu um nome de autor ou volume de revista diferente — os 8 casos foram confirmados como alucinações na verificação manual contra o Google Scholar.',
           ],
           items: [
             '**Gerar** – Peça a um modelo (ex.: Claude Opus 5.5) uma síntese de literatura com citações',
@@ -2345,7 +2335,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '100 citations hallucinées dans des articles acceptés à NeurIPS 2025 (GPTZero ; taux d\'acceptation de la piste principale 24,52 %)',
             'GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 et Gemini 4 Carbon (1M chacun) acceptent plusieurs centaines de pages à la fois',
             'Quand la température est disponible : 0,0–0,1 pour les citations, 0,7–0,9 seulement pour le brainstorming',
-            'Le cross-checking multi-modèles a détecté hallucinations dans 8 sur 30 citations de test en testing PromptQuorum',
           ],
         },
         definition: {
@@ -2451,7 +2440,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Le recoupement multi-modèles (la même question à GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon) révèle des désaccords qu\'une seule réponse masque.**',
             'La logique est simple : si les modèles divergent sur l\'auteur, l\'année ou la revue, au moins un se trompe et vous savez où chercher. La concordance n\'est qu\'un signal faible. Des modèles entraînés sur des données communes peuvent répéter la même erreur : les citations concordantes se vérifient aussi dans une base.',
             'PromptQuorum est un outil de diffusion multi-modèles qui envoie un même prompt à plusieurs fournisseurs d\'IA à la fois et affiche les réponses côte à côte. En recherche, vous soumettez une citation ou une affirmation à des modèles d\'OpenAI, d\'Anthropic et de Google en une seule fois et voyez où ils concordent ou divergent.',
-            '**Testé dans PromptQuorum — 30 prompts de citations de recherche sur trois modèles :** Les trois modèles (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) se sont accordés sur le même format de citation et DOI dans 22 cas sur 30. Dans 8 cas, au moins un modèle a produit un nom d\'auteur ou volume de revue différent — les 8 cas ont été confirmés comme hallucinations après vérification manuelle dans Google Scholar.',
           ],
           items: [
             '**Générer** – Demandez à un modèle (p. ex. Claude Opus 5.5) une synthèse bibliographique avec citations',
@@ -2770,7 +2758,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'NeurIPS 2025採択論文で架空引用100件（GPTZero。本会議の採択率24.52%）',
             'GPT-6.3 Astra（1.05Mトークン）、Claude Opus 5.5とGemini 4 Carbon（各1M）は数百ページを一度に扱えます',
             '温度に対応する場合：引用作業は0.0–0.1、0.7–0.9はアイデア出しのみ',
-            'マルチモデルクロスチェックはPromptQuantumテスト中の30テスト引用中8つの幻想を検出',
           ],
         },
         definition: {
@@ -2878,7 +2865,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**複数モデルの照合（同じ研究質問をGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonに投げる）で、1つの回答では見えない食い違いが分かります。**',
             '考え方は単純です。著者・年・雑誌名が食い違えば少なくとも1つは誤りで、確認すべき箇所が分かります。一致は弱い肯定材料にすぎません。学習データが重なるモデルは同じ誤りを繰り返すことがあるため、一致した引用もデータベースで確認が必要です。',
             'PromptQuorumは、1つのプロンプトを複数のAIプロバイダーに同時送信し、回答を並べて表示するマルチモデルディスパッチツールです。研究では、引用や事実の主張をOpenAI、Anthropic、Googleのモデルに一度に送り、一致点と相違点を確認できます。',
-            '**PromptQuorumでのテスト — 3モデルにわたる30件の研究引用プロンプト：** 3つのモデル（GPT-5.6、Claude Opus 5、Gemini 3.1 Pro）はすべて、30件中22件で同じ引用フォーマットとDOIに一致しました。8件では、少なくとも1つのモデルが異なる著者名またはジャーナルの巻号を生成しており、この8件すべてがGoogle Scholarでの手動検証により幻想と確認されました。',
           ],
           items: [
             '**生成** — 1つのモデル（例：Claude Opus 5.5）に引用付きの文献要約を作らせる',
@@ -3200,7 +3186,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'NeurIPS 2025录用论文中发现100条虚构引用（GPTZero；主会录用率24.52%）',
             'GPT-6.3 Astra（1.05M令牌）、Claude Opus 5.5和Gemini 4 Carbon（各1M）可一次处理数百页',
             '支持温度时：引用工作0.0–0.1，0.7–0.9仅用于头脑风暴',
-            '多模型交叉检查在PromptQuorum测试中的30个测试引用中检测到8个幻想',
           ],
         },
         definition: {
@@ -3308,7 +3293,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**多模型对照（把同一研究问题交给GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon）能发现单个回答掩盖的分歧。**',
             '道理很简单：若模型在作者、年份或期刊上不一致，至少有一个是错的，你也知道该查哪里。一致只是较弱的正面信号。训练数据重叠的模型可能重复同样的错误，因此一致的引用仍需在数据库中核实。',
             'PromptQuorum是一款多模型分派工具，可将同一提示词同时发给多家AI服务商，并排显示所有回答。做研究时，可把引用或事实陈述一次发给OpenAI、Anthropic和Google的模型，查看一致与分歧。',
-            '**在PromptQuorum中测试 — 三个模型的30条研究引用提示：** 三个模型（GPT-5.6、Claude Opus 5、Gemini 3.1 Pro）在30个案例中有22个案例就相同的引用格式和DOI达成一致。在8个案例中，至少有一个模型给出了不同的作者姓名或期刊卷号 — 经Google Scholar人工核实，这8个案例全部确认为幻想。',
           ],
           items: [
             '**生成** — 让一个模型（如Claude Opus 5.5）写带引用的文献综述',
@@ -3650,7 +3634,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'NeurIPS 2025 채택 논문의 환각 인용 100건(GPTZero, 본 트랙 채택률 24.52%)',
           'GPT-6.3 Astra(1.05M 토큰), Claude Opus 5.5와 Gemini 4 Carbon(각 1M)은 수백 페이지를 한 번에 처리합니다',
           '온도를 지원하는 경우: 인용 작업 0.0~0.1, 0.7~0.9는 브레인스토밍에만',
-          '다중 모델 교차 검증은 PromptQuorum 테스트에서 30개의 테스트 인용 중 8개의 환각을 감지했습니다',
         ],
       },
       definition: {
@@ -3756,7 +3739,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**다중 모델 대조(같은 연구 질문을 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon에 보내는 것)는 하나의 답변이 감추는 불일치를 드러냅니다.**',
           '원리는 간단합니다. 저자, 연도, 학술지가 서로 다르면 적어도 하나는 틀렸고 어디를 확인할지 알 수 있습니다. 일치는 약한 긍정 신호일 뿐입니다. 학습 데이터가 겹치는 모델은 같은 오류를 반복할 수 있으므로 일치한 인용도 데이터베이스에서 확인해야 합니다.',
           'PromptQuorum은 하나의 프롬프트를 여러 AI 제공업체에 동시에 보내고 답변을 나란히 보여주는 다중 모델 디스패치 도구입니다. 연구에서는 인용이나 사실 주장을 OpenAI, Anthropic, Google 모델에 한 번에 보내 일치점과 차이점을 확인할 수 있습니다.',
-          '**PromptQuorum에서 테스트됨 — 세 모델에서 30개의 연구 인용 프롬프트:** 세 모델(GPT-5.6, Claude Opus 5, Gemini 3.1 Pro)은 30개 중 22개의 경우에서 동일한 인용 형식과 DOI에 동의했습니다. 8개의 경우에서 최소 하나의 모델이 다른 저자 이름이나 학술지 권호를 생성했습니다 — 8개 모두 Google Scholar에 대한 수동 검증에서 환각으로 확인되었습니다.',
         ],
         items: [
           '**생성** — 한 모델(예: Claude Opus 5.5)에 인용이 포함된 문헌 요약을 요청하십시오',

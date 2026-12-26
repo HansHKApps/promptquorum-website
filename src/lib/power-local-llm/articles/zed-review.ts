@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Fehler 4: Den kostenlosen Personal-Plan mit einer begrenzten Testphase verwechseln',
-            content: `Der kostenlose Plan ist keine befristete Testversion: Der Editor bleibt kostenlos, auch mit lokalen Modellen und eigenen API-Schlüsseln. Nur die Pro-Testphase endet nach 14 Tagen oder wenn das enthaltene Guthaben von 5 $ verbraucht ist.`,
+            content: `Der kostenlose Plan ist keine befristete Testversion: Der Editor bleibt kostenlos, auch mit lokalen Modellen und eigenen API-Schlüsseln. Nur die Pro-Testphase endet nach 14 Tagen oder wenn das enthaltene Guthaben von 5 $ verbraucht ist. Preise in US-Dollar; die Preise in Deutschland können abweichen.`,
           },
         ],
       },
@@ -798,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erreur 4 : confondre l\'offre Personal gratuite avec un essai limité',
-            content: `L'offre gratuite n'est pas un essai limité dans le temps : l'éditeur reste gratuit, y compris avec des modèles locaux et vos propres clés API. Seul l'essai Pro se termine au bout de 14 jours ou une fois les 5 $ d'usage inclus consommés.`,
+            content: `L'offre gratuite n'est pas un essai limité dans le temps : l'éditeur reste gratuit, y compris avec des modèles locaux et vos propres clés API. Seul l'essai Pro se termine au bout de 14 jours ou une fois les 5 $ d'usage inclus consommés. Prix en dollars US ; les prix en France peuvent varier.`,
           },
         ],
       },
@@ -1076,7 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Error 4: confundir el plan Personal gratuito con una prueba limitada',
-            content: `El plan gratuito no es una prueba con fecha límite: el editor sigue siendo gratis, también con modelos locales y claves API propias. Solo la prueba de Pro termina a los 14 días o al gastar los 5 $ de uso incluidos.`,
+            content: `El plan gratuito no es una prueba con fecha límite: el editor sigue siendo gratis, también con modelos locales y claves API propias. Solo la prueba de Pro termina a los 14 días o al gastar los 5 $ de uso incluidos. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.`,
           },
         ],
       },
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erro 4: confundir o plano Personal gratuito com um teste limitado',
-            content: `O plano gratuito não é um teste com prazo: o editor continua grátis, inclusive com modelos locais e suas próprias chaves de API. Só o teste do Pro termina após 14 dias ou quando os US$ 5 de uso incluídos acabam.`,
+            content: `O plano gratuito não é um teste com prazo: o editor continua grátis, inclusive com modelos locais e suas próprias chaves de API. Só o teste do Pro termina após 14 dias ou quando os US$ 5 de uso incluídos acabam. Preços em dólares; os preços no Brasil podem variar.`,
           },
         ],
       },
@@ -1632,7 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '誤解4：無料のPersonalプランを期間限定の試用版と混同すること',
-            content: `無料プランは期限付きの試用版ではありません。ローカルモデルや自分のAPIキーを使う場合も含め、エディタは無料のままです。終了するのはProの試用だけで、14日経過するか、含まれる5ドル分を使い切ると終わります。`,
+            content: `無料プランは期限付きの試用版ではありません。ローカルモデルや自分のAPIキーを使う場合も含め、エディタは無料のままです。終了するのはProの試用だけで、14日経過するか、含まれる5ドル分を使い切ると終わります。価格は米ドル表記です。価格は地域や販売店により異なります。`,
           },
         ],
       },
@@ -2466,7 +2466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '실수 4: 무료 Personal 플랜을 제한된 체험판과 혼동하기',
-            content: `무료 플랜은 기간 제한 체험판이 아닙니다. 로컬 모델과 자체 API 키를 사용해도 에디터는 계속 무료입니다. Pro 체험만 14일이 지나거나 포함된 5달러를 다 쓰면 종료됩니다.`,
+            content: `무료 플랜은 기간 제한 체험판이 아닙니다. 로컬 모델과 자체 API 키를 사용해도 에디터는 계속 무료입니다. Pro 체험만 14일이 지나거나 포함된 5달러를 다 쓰면 종료됩니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.`,
           },
         ],
       },

@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini PC': 'GMKtec EVO-X2', 'Memoria': '64 GB o 128 GB', 'Precio (USD)': '$2.199,99 / $3.499,99–3.649,99', 'Fuente del precio': 'Tienda EE. UU. GMKtec, 2026-12-05 / 2026-11-14' },
           { 'Mini PC': 'AOOSTAR NEX', 'Memoria': '64 GB, SSD 1 TB', 'Precio (USD)': '$1.999', 'Fuente del precio': 'Banner de la tienda AOOSTAR, 2026-12-05' },
         ],
-        note: 'Los precios son de tiendas de EE. UU. en USD en las fechas indicadas, sin convertir a otros países; los impuestos y los costos de importación los cambian. El precio de Beelink es su precio de reserva de 2025; confirma el precio actual antes de comprar.',
+        note: 'Los precios son de tiendas de EE. UU. en USD en las fechas indicadas, sin convertir a otros países; los impuestos y los costos de importación los cambian. El precio de Beelink es su precio de reserva de 2025; confirma el precio actual antes de comprar. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini-PC': 'GMKtec EVO-X2', 'Speicher': '64 GB oder 128 GB', 'Preis (USD)': '2.199,99 $ / 3.499,99–3.649,99 $', 'Preisquelle': 'GMKtec-US-Shop, 2026-12-05 / 2026-11-14' },
           { 'Mini-PC': 'AOOSTAR NEX', 'Speicher': '64 GB, 1 TB SSD', 'Preis (USD)': '1.999 $', 'Preisquelle': 'Banner im AOOSTAR-Shop, 2026-12-05' },
         ],
-        note: 'Die Preise sind US-Shop-Preise in USD am genannten Abrufdatum und nicht in andere Währungen umgerechnet; Steuern und Einfuhrkosten verändern sie. Der Beelink-Preis ist der Vorbestellpreis von 2025; prüfen Sie den aktuellen Preis vor dem Kauf.',
+        note: 'Die Preise sind US-Shop-Preise in USD am genannten Abrufdatum und nicht in andere Währungen umgerechnet; Steuern und Einfuhrkosten verändern sie. Der Beelink-Preis ist der Vorbestellpreis von 2025; prüfen Sie den aktuellen Preis vor dem Kauf. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Mini PC': 'GMKtec EVO-X2', 'Mémoire': '64 Go ou 128 Go', 'Prix (USD)': '2 199,99 $ / 3 499,99–3 649,99 $', 'Source du prix': 'Boutique US GMKtec, 2026-12-05 / 2026-11-14' },
           { 'Mini PC': 'AOOSTAR NEX', 'Mémoire': '64 Go, SSD 1 To', 'Prix (USD)': '1 999 $', 'Source du prix': 'Bannière boutique AOOSTAR, 2026-12-05' },
         ],
-        note: 'Les prix sont ceux des boutiques américaines en USD aux dates indiquées, sans conversion pour d\'autres pays ; taxes et frais d\'importation les modifient. Le prix Beelink est son prix de précommande de 2025 ; vérifiez le prix actuel avant d\'acheter.',
+        note: 'Les prix sont ceux des boutiques américaines en USD aux dates indiquées, sans conversion pour d\'autres pays ; taxes et frais d\'importation les modifient. Le prix Beelink est son prix de précommande de 2025 ; vérifiez le prix actuel avant d\'acheter. Prix en dollars US ; les prix en France peuvent varier.',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ミニPC': 'GMKtec EVO-X2', 'メモリ': '64GBまたは128GB', '価格（USD）': '2,199.99ドル / 3,499.99〜3,649.99ドル', '価格の出典': 'GMKtec米国ストア、2026-12-05 / 2026-11-14' },
           { 'ミニPC': 'AOOSTAR NEX', 'メモリ': '64GB、SSD 1TB', '価格（USD）': '1,999ドル', '価格の出典': 'AOOSTARストアのバナー、2026-12-05' },
         ],
-        note: '価格は表示した日付に確認した米国ストアのUSD価格で、他国向けには換算していません。税や輸入費用で変わります。Beelinkの価格は2025年の予約価格です。購入前に最新価格を確認してください。',
+        note: '価格は表示した日付に確認した米国ストアのUSD価格で、他国向けには換算していません。税や輸入費用で変わります。Beelinkの価格は2025年の予約価格です。購入前に最新価格を確認してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       benchmarks: {
         id: 'benchmarks',
@@ -2595,7 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '미니 PC': 'GMKtec EVO-X2', '메모리': '64GB 또는 128GB', '가격(USD)': '$2,199.99 / $3,499.99–3,649.99', '가격 출처': 'GMKtec 미국 스토어, 2026-12-05 / 2026-11-14' },
           { '미니 PC': 'AOOSTAR NEX', '메모리': '64GB, SSD 1TB', '가격(USD)': '$1,999', '가격 출처': 'AOOSTAR 스토어 배너, 2026-12-05' },
         ],
-        note: '가격은 표시한 날짜에 확인한 미국 스토어의 USD 가격이며 다른 나라 기준으로 환산하지 않았습니다. 세금과 수입 비용에 따라 달라집니다. Beelink 가격은 2025년 예약 가격이므로 구매 전에 현재 가격을 확인하십시오.',
+        note: '가격은 표시한 날짜에 확인한 미국 스토어의 USD 가격이며 다른 나라 기준으로 환산하지 않았습니다. 세금과 수입 비용에 따라 달라집니다. Beelink 가격은 2025년 예약 가격이므로 구매 전에 현재 가격을 확인하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       },
       benchmarks: {
         id: 'benchmarks',
