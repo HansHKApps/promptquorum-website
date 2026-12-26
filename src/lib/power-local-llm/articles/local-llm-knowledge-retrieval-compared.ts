@@ -529,7 +529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Vergleichstabelle',
-        content: 'Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Rezension zu öffnen.',
+        content: 'Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um die vollständige PromptQuorum-Rezension zu öffnen.',
         component: 'CategoryCompareTable',
       },
       ragDifferences: {

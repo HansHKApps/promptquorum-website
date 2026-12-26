@@ -90,3 +90,18 @@
 - [로컬 음성 복제 앱 추천: 내 컴퓨터에서 목소리를 복제하는 8선](/ko/power-local-llm/best-local-voice-cloning-apps) — 내 컴퓨터에서 목소리를 복제하는 데 알맞은 추천 목록.
 - [로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 8선](/ko/power-local-llm/best-local-ai-music-audio-apps) — 작곡, 스템 분리, 음질 정리에 알맞은 추천 목록.
 - [로컬 자막·더빙 앱 추천: 내 컴퓨터에서 영상 자막과 번역 더빙 8선](/ko/power-local-llm/best-local-subtitle-dubbing-apps) — 영상 자막과 더빙에 알맞은 추천 목록.
+
+## 2026-12-26 (vs a32ab77f6)
+- Lokale Sprach-Werkzeuge erledigen drei verschiedene Aufgaben — Text in Sprache umwandeln, Sprache in Text umwandeln und ein gesprochenes Gespräch mit einer KI führen —, und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${VA_TOTAL} kostenlose, Freemium- und kostenpfli
+- **Die ${VA_TOTAL} lokalen Sprach-Werkzeuge im PromptQuorum-Verzeichnis teilen sich in drei Aufgaben, die getrennt verglichen werden sollten: Text-zu-Sprache (${VA_TEXT_TO_SPEECH} Werkzeuge), Sprache-zu-Text (${VA_SPEECH_TO_TEXT}) und Echtzeit-Sprachagenten (${VA_REALTIME_VOICE_AGENTS}).** Bei Text-z
+- Lokale Sprach-Werkzeuge sind drei verschiedene Aufgaben — Text-zu-Sprache, Sprache-zu-Text und Echtzeit-Sprachagenten —, daher werden die ${VA_TOTAL} Werkzeuge im PromptQuorum-Verzeichnis innerhalb jeder Aufgabe verglichen, mit einer Tabelle, die aus denselben Werkzeugdaten wie die jeweilige Rezensi
+- Jeder Werkzeugname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.
+- Die Fakten jedes Werkzeugs — Preis, Lizenz, Plattformen, Hardware-Anforderungen und aufgabenspezifische Merkmale — werden einmalig im Verzeichniseintrag des Werkzeugs gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Werkzeugs greift auf denselben Eint
+- Aufgabenspezifische Merkmale (zum Beispiel Stimmklonen oder Echtzeit-Transkription) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Angabe eingesch
+- Wählen Sie unten eine Aufgabe und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Werkzeugnamen, um die vollständige PromptQuorum-Rezension zu öffnen.
+- **Sprecherkennzeichnung.** ${WITH('speech-to-text', 'speakerLabels', 'de')} dokumentieren Sprecherkennzeichnung. [Meetily](/de/power-local-llm/meetily-review) bietet Sprechertrennung (Diarisierung) nur im bezahlten Pro-Tarif. Die Sprecherwechsel-Markierung von whisper.cpp ist experimentell und wird 
+- Werkzeuge ändern sich schnell. Die Rezension jedes Werkzeugs nennt die Version, gegen die geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Werkzeugs oder dessen Repository.
+- Sie sind dafür ausgelegt, auf Ihrer eigenen Hardware zu laufen, aber einige bieten optionale Cloud-Funktionen — etwa Parlors optionale Cloud-Recherche oder Voxas Cloud-Sprachanbieter —, und einige benötigen beim ersten Start Internet, um Modelle herunterzuladen. Die Rezension jedes Werkzeugs behande
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Die offizielle README oder Website jedes Werkzeugs, aufgeführt in der PromptQuorum-Rezension des Werkzeugs (in der Vergleichstabelle verlinkt).

@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${CA_TOTAL} Tools, fünf Arten: Desktop-Chat-Apps (${CA_DESKTOP}), mobile Chat-Apps (${CA_MOBILE}), Web- und CLI-Chat-Clients (${CA_WEB_CLI}), persönliche Assistenten (${CA_PERSONAL_ASSISTANTS}) sowie Rollenspiel- und Companion-Apps (${CA_ROLEPLAY}).`,
           'Die Tabelle wird aus dem Datensatz jedes Tools erzeugt und mit dessen offizieller README oder Website abgeglichen; ein Strich bedeutet „in der Dokumentation nicht angegeben“, niemals „nein“. Smartphone-Apps sind meist nur durch Store-Einträge dokumentiert, daher sind ihre Zellen am dünnsten besetzt.',
           `Unter den Desktop-Apps dokumentieren ${CATA['desktop-chat'].mcp} MCP-Unterstützung und ${CATA['desktop-chat'].ollama} Ollama; unter den Smartphone-Apps dokumentieren ${CATA['mobile-chat'].offline} die vollständige Offline-Nutzung; unter den Web-Clients dokumentieren ${CATA['web-chat'].dockerDeploy} die Docker-Bereitstellung.`,
-          'Jeder Tool-Name in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in dem Installationsschritte und Grenzen behandelt werden.',
+          'Jeder Tool-Name in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
         ],
       },
       howWeCompared: {

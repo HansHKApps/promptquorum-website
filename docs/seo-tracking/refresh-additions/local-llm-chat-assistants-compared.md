@@ -771,3 +771,6 @@
 - [로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드](/ko/power-local-llm/best-local-ai-chat-apps) — 데스크톱·스마트폰·브라우저 채팅에 알맞은 추천 목록.
 - [로컬 AI 글쓰기 앱 추천 8선: 교정, 문장 다듬기, 이메일 작성](/ko/power-local-llm/best-local-ai-writing-apps) — 문장 다듬기와 이메일 작성에 알맞은 추천 목록.
 - [로컬 AI 롤플레이·컴패니언 앱 추천 8선: 캐릭터 채팅에 알맞은 앱](/ko/power-local-llm/best-local-ai-roleplay-companion-apps) — 캐릭터 채팅에 알맞은 추천 목록.
+
+## 2026-12-26 (vs a32ab77f6)
+- Jeder Tool-Name in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.

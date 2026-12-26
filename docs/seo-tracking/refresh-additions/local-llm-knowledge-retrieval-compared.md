@@ -1288,3 +1288,6 @@
 - [로컬 AI 검색 앱 추천 8선: 파일·노트·웹 검색용](/ko/power-local-llm/best-local-ai-search-apps) — 파일·노트·웹 검색에 알맞은 추천 목록.
 - [로컬 AI 노트 앱과 플러그인 추천: Obsidian 등 8선](/ko/power-local-llm/best-local-ai-notes-apps) — Obsidian을 포함한 노트 앱과 플러그인에 알맞은 추천 목록.
 - [내장 RAG가 있는 로컬 AI 앱: 파일과 대화하기](/ko/power-local-llm/local-ai-app-with-built-in-rag) — 내장 RAG로 내 파일과 대화하는 앱.
+
+## 2026-12-26 (vs a32ab77f6)
+- Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um die vollständige PromptQuorum-Rezension zu öffnen.

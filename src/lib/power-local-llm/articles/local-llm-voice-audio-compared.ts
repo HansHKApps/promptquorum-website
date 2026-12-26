@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale Sprach- und Audio-Werkzeuge im Vergleich (2026): Text-zu-Sprache, Sprache-zu-Text und Sprachagenten',
     seoTitle: 'Lokale Sprach-Werkzeuge im Vergleich 2026',
     intro:
-      `Lokale Sprach-Werkzeuge erledigen drei verschiedene Aufgaben — Text in Sprache umwandeln, Sprache in Text umwandeln und ein gesprochenes Gespräch mit einer KI führen —, und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${VA_TOTAL} kostenlose, Freemium- und kostenpflichtige Werkzeuge, die auf Ihrer eigenen Hardware laufen, Aufgabe für Aufgabe. Die Vergleichstabelle wird aus denselben Daten erzeugt wie der jeweilige PromptQuorum-Test des Werkzeugs, sodass sich Tabelle und Tests nicht widersprechen können.`,
+      `Lokale Sprach-Werkzeuge erledigen drei verschiedene Aufgaben — Text in Sprache umwandeln, Sprache in Text umwandeln und ein gesprochenes Gespräch mit einer KI führen —, und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${VA_TOTAL} kostenlose, Freemium- und kostenpflichtige Werkzeuge, die auf Ihrer eigenen Hardware laufen, Aufgabe für Aufgabe. Die Vergleichstabelle wird aus denselben Daten erzeugt wie die jeweilige PromptQuorum-Rezension des Werkzeugs, sodass sich Tabelle und Rezensionen nicht widersprechen können.`,
     metaDescription:
       `Vergleich von ${VA_TOTAL} lokalen Sprach-Werkzeugen: Text-zu-Sprache, Sprache-zu-Text und Echtzeit-Sprachagenten. Lizenzen, Plattformen, CPU-Nutzung, API-Server, Stimmklonen und mehr.`,
     twitterDescription:
@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'XTTS-v2'],
     current_hardware_mentioned: ['CPU', 'NVIDIA GPU'],
     leadAnswerBlock:
-      `**Die ${VA_TOTAL} lokalen Sprach-Werkzeuge im PromptQuorum-Verzeichnis teilen sich in drei Aufgaben, die getrennt verglichen werden sollten: Text-zu-Sprache (${VA_TEXT_TO_SPEECH} Werkzeuge), Sprache-zu-Text (${VA_SPEECH_TO_TEXT}) und Echtzeit-Sprachagenten (${VA_REALTIME_VOICE_AGENTS}).** Bei Text-zu-Sprache wird Stimmklonen in der offiziellen Dokumentation von ${WITH('text-to-speech', 'voiceCloning', 'de', false)} genannt; bei Sprache-zu-Text dokumentieren ${WITH('speech-to-text', 'realtime', 'de', false)} Echtzeit-Transkription. Nutzen Sie die Vergleichstabelle unten und lesen Sie den Test des jeweiligen Werkzeugs, bevor Sie es installieren.`,
+      `**Die ${VA_TOTAL} lokalen Sprach-Werkzeuge im PromptQuorum-Verzeichnis teilen sich in drei Aufgaben, die getrennt verglichen werden sollten: Text-zu-Sprache (${VA_TEXT_TO_SPEECH} Werkzeuge), Sprache-zu-Text (${VA_SPEECH_TO_TEXT}) und Echtzeit-Sprachagenten (${VA_REALTIME_VOICE_AGENTS}).** Bei Text-zu-Sprache wird Stimmklonen in der offiziellen Dokumentation von ${WITH('text-to-speech', 'voiceCloning', 'de', false)} genannt; bei Sprache-zu-Text dokumentieren ${WITH('speech-to-text', 'realtime', 'de', false)} Echtzeit-Transkription. Nutzen Sie die Vergleichstabelle unten und lesen Sie die Rezension des jeweiligen Werkzeugs, bevor Sie es installieren.`,
     quickAnswerTop: {
       en: {
         question: 'Welches lokale Sprach-Werkzeug sollte ich verwenden?',
@@ -331,7 +331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `Lokale Sprach-Werkzeuge sind drei verschiedene Aufgaben — Text-zu-Sprache, Sprache-zu-Text und Echtzeit-Sprachagenten —, daher werden die ${VA_TOTAL} Werkzeuge im PromptQuorum-Verzeichnis innerhalb jeder Aufgabe verglichen, mit einer Tabelle, die aus denselben Werkzeugdaten wie der jeweilige Test erzeugt wird.`,
+            text: `Lokale Sprach-Werkzeuge sind drei verschiedene Aufgaben — Text-zu-Sprache, Sprache-zu-Text und Echtzeit-Sprachagenten —, daher werden die ${VA_TOTAL} Werkzeuge im PromptQuorum-Verzeichnis innerhalb jeder Aufgabe verglichen, mit einer Tabelle, die aus denselben Werkzeugdaten wie die jeweilige Rezension erzeugt wird.`,
           },
           {
             type: 'plain-terms',
@@ -342,15 +342,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${VA_TOTAL} Werkzeuge, drei Aufgaben: Text-zu-Sprache (${VA_TEXT_TO_SPEECH}), Sprache-zu-Text (${VA_SPEECH_TO_TEXT}), Echtzeit-Sprachagenten (${VA_REALTIME_VOICE_AGENTS}). ${BOTH('de')} leisten sowohl Text-zu-Sprache als auch Sprache-zu-Text und erscheinen daher in beiden Tabellen.`,
           'Die Tabelle wird aus dem Datensatz jedes Werkzeugs erzeugt und mit dessen offizieller README oder Website abgeglichen; ein Strich bedeutet „in der Dokumentation nicht angegeben“, niemals „nein“.',
           'Lizenzen unterscheiden sich auf relevante Weise: Piper und OpenAI Edge TTS stehen zum Beispiel unter GPL-3.0, Coqui TTS unter MPL-2.0, XTTS-v2 nutzt die Coqui Public Model License, und Bark, StyleTTS 2, whisper.cpp und faster-whisper stehen unter MIT.',
-          'Jeder Werkzeugname in der Tabelle verlinkt auf den eigenen PromptQuorum-Test, in dem Installationsschritte und Grenzen behandelt werden.',
+          'Jeder Werkzeugname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
         ],
       },
       howWeCompared: {
         id: 'how-we-compared',
         title: 'So haben wir verglichen',
         content: [
-          'Die Fakten jedes Werkzeugs — Preis, Lizenz, Plattformen, Hardware-Anforderungen und aufgabenspezifische Merkmale — werden einmalig im Verzeichniseintrag des Werkzeugs gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und der Test des Werkzeugs greift auf denselben Eintrag zurück, sodass beide keine unterschiedlichen Werte nennen können.',
-          'Aufgabenspezifische Merkmale (zum Beispiel Stimmklonen oder Echtzeit-Transkription) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Angabe eingeschränkt ist (experimentell, nur im bezahlten Tarif oder abhängig von einer GPU), wird das Merkmal aus der Tabelle weggelassen und stattdessen im Test des Werkzeugs behandelt.',
+          'Die Fakten jedes Werkzeugs — Preis, Lizenz, Plattformen, Hardware-Anforderungen und aufgabenspezifische Merkmale — werden einmalig im Verzeichniseintrag des Werkzeugs gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Werkzeugs greift auf denselben Eintrag zurück, sodass beide keine unterschiedlichen Werte nennen können.',
+          'Aufgabenspezifische Merkmale (zum Beispiel Stimmklonen oder Echtzeit-Transkription) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Angabe eingeschränkt ist (experimentell, nur im bezahlten Tarif oder abhängig von einer GPU), wird das Merkmal aus der Tabelle weggelassen und stattdessen in der Rezension des Werkzeugs behandelt.',
           'Der Vergleich listet Werkzeuge auf, die auf Ihrer eigenen Hardware laufen. Er erstellt keine Rangliste: Welches das richtige ist, hängt von Ihrer Anforderung ab, und die Abschnitte unten zeigen, wo die tatsächlichen Unterschiede liegen.',
         ],
       },
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Vergleichstabelle',
         content:
-          'Wählen Sie unten eine Aufgabe und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Werkzeugnamen, um den vollständigen PromptQuorum-Test zu öffnen.',
+          'Wählen Sie unten eine Aufgabe und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Werkzeugnamen, um die vollständige PromptQuorum-Rezension zu öffnen.',
         component: 'CategoryCompareTable',
       },
       ttsDifferences: {
@@ -376,7 +376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sprache-zu-Text: Was sich unterscheidet',
         items: [
           `**Echtzeit-Transkription.** ${WITH('speech-to-text', 'realtime', 'de')} dokumentieren Echtzeit-Nutzung. [faster-whisper](/de/power-local-llm/faster-whisper-review) ist eine Transkriptionsbibliothek; ihre eigene README dokumentiert keinen Echtzeitmodus.`,
-          `**Sprecherkennzeichnung.** ${WITH('speech-to-text', 'speakerLabels', 'de')} dokumentieren Sprecherkennzeichnung. [Meetily](/de/power-local-llm/meetily-review) bietet Sprechertrennung (Diarisierung) nur im bezahlten Pro-Tarif. Die Sprecherwechsel-Markierung von whisper.cpp ist experimentell und wird im zugehörigen Test statt in der Tabelle behandelt.`,
+          `**Sprecherkennzeichnung.** ${WITH('speech-to-text', 'speakerLabels', 'de')} dokumentieren Sprecherkennzeichnung. [Meetily](/de/power-local-llm/meetily-review) bietet Sprechertrennung (Diarisierung) nur im bezahlten Pro-Tarif. Die Sprecherwechsel-Markierung von whisper.cpp ist experimentell und wird in der zugehörigen Rezension statt in der Tabelle behandelt.`,
           '**Preis und Plattform.** [MacWhisper](/de/power-local-llm/macwhisper-review) ist eine proprietäre macOS-App mit kostenlosem Tarif und kostenpflichtigem Upgrade. Meetilys Community Edition ist kostenlos und steht unter MIT, mit einem bezahlten Pro-Tarif.',
           '**Untertitel und Einbrennen.** [Sablate](/de/power-local-llm/sablate-review) ist eine nicht quelloffene Windows- und Mac-App, die Whisper-Transkription, Offline-Übersetzung und das Einbrennen von Untertiteln vereint; laut Website wird Sprechererkennung nicht unterstützt.',
           '**Meetings und Interviews.** [Meetini](/de/power-local-llm/meetini-review) ist eine kostenpflichtige, nicht quelloffene App für Macs mit Apple Silicon mit Live-Untertiteln, Notizen und Interviewtraining; laut Datenschutzerklärung wird Live-Audio von OpenAI verarbeitet, es ist also kein vollständig lokales Werkzeug.',
@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Er vergleicht dokumentierte Fähigkeiten, nicht die Qualität. Er sagt nichts darüber, wie natürlich eine Stimme klingt oder wie genau ein Transkript ist — dafür brauchen Sie Ihr eigenes Audiomaterial und Ihre eigene Hardware.',
           'Er enthält keine Geschwindigkeits-Benchmarks: PromptQuorum hat diese für die Werkzeuge nicht gemessen.',
           'Striche sind Lücken in der Dokumentation der Projekte, keine negativen Befunde. Manche Werkzeuge unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.',
-          'Werkzeuge ändern sich schnell. Der Test jedes Werkzeugs nennt die Version, gegen die geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn ein Test aktualisiert wird.',
+          'Werkzeuge ändern sich schnell. Die Rezension jedes Werkzeugs nennt die Version, gegen die geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.',
         ],
       },
       faq: {
@@ -414,11 +414,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was bedeutet ein Strich in der Vergleichstabelle?',
-            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie den Test des Werkzeugs oder dessen Repository.',
+            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Werkzeugs oder dessen Repository.',
           },
           {
             q: 'Sind diese Werkzeuge wirklich lokal?',
-            a: 'Sie sind dafür ausgelegt, auf Ihrer eigenen Hardware zu laufen, aber einige bieten optionale Cloud-Funktionen — etwa Parlors optionale Cloud-Recherche oder Voxas Cloud-Sprachanbieter —, und einige benötigen beim ersten Start Internet, um Modelle herunterzuladen. Der Test jedes Werkzeugs behandelt das.',
+            a: 'Sie sind dafür ausgelegt, auf Ihrer eigenen Hardware zu laufen, aber einige bieten optionale Cloud-Funktionen — etwa Parlors optionale Cloud-Recherche oder Voxas Cloud-Sprachanbieter —, und einige benötigen beim ersten Start Internet, um Modelle herunterzuladen. Die Rezension jedes Werkzeugs behandelt das.',
           },
           {
             q: 'Hat eines dieser Werkzeuge einen Affiliate-Link?',
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie oft wird dieser Vergleich aktualisiert?',
-            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn der Test eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Tests erzeugt wird.',
+            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.',
           },
         ],
       },
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          'Die offizielle README oder Website jedes Werkzeugs, aufgeführt im PromptQuorum-Test des Werkzeugs (in der Vergleichstabelle verlinkt).',
+          'Die offizielle README oder Website jedes Werkzeugs, aufgeführt in der PromptQuorum-Rezension des Werkzeugs (in der Vergleichstabelle verlinkt).',
           '[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory) — der Datensatz, aus dem jede Zeile der Tabelle erzeugt wird.',
           '[KI-Werkzeug-Lizenzen erklärt](/de/power-local-llm/ai-tool-licenses-explained) — was die oben genannten Lizenzfamilien bedeuten.',
         ],
