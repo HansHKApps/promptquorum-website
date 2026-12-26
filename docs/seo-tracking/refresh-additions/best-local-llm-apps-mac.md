@@ -374,3 +374,2040 @@
 - إذا لم تحتج إلى نافذة دردشة فشغّل Ollama من الطرفية. أما Chatbox فهو عميل دردشة صغير يتصل بخادم Ollama أو LM Studio ولا يشغّل النماذج بنفسه. لم يقِس PromptQuorum استهلاك هذه التطبيقات للذاكرة.
 - هل يمكن لتطبيق على الهاتف استخدام النماذج الموجودة على Mac؟
 - يمكن لـ Ollama وLM Studio إتاحة واجهة API لأجهزة أخرى على الشبكة المحلية إذا فعّلت ذلك؛ وافتراضياً لا يستقبل Ollama الاتصالات إلا من الجهاز نفسه. ويذكر PocketPal AI خيار الخادم البعيد. لم يختبر PromptQuorum هذا الجمع. استخدمه على شبكة موثوقة فقط.
+
+## 2026-12-26 (vs cd7b1adec)
+- Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives
+- Local LLM for Mac 2026: LM Studio, Ollama and Alternatives
+- Compare local LLM apps for Mac: LM Studio, Ollama and alternatives like Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Cost, license, macOS needs.
+- Newer Apple Silicon Apps: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps compared:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; plus Loci and four newer Apple Silicon apps (Osaurus, MLX Studio, Nativ, Ekorbia), listed separately.
+- **Latest upstream releases:** LM Studio 0.4.32 (19 Dec 2026) · Ollama v0.40.26 (24 Dec 2026) · Jan v0.8.8 (28 Oct 2026) · Open WebUI v0.14.3 (18 Dec 2026) · oMLX v0.8.9 (23 Dec 2026) · AnythingLLM v1.21.0 (11 Dec 2026) · Msty Studio 3.0.3 (25 Dec 2026) · Chatbox v1.25.2 (25 Dec 2026).
+- Apple Silicon or Intel; min. macOS not listed
+- **Latest release:** 0.4.32, 19 Dec 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Latest release:** v0.40.26, 24 Dec 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Engine:** Ollama\'s v0.40.0 release notes (25 Sep 2026) say that on Apple Silicon, model architectures supported by the MLX runtime run on MLX automatically ([release notes](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Context length:** Ollama\'s docs set the default context length by available VRAM, 4k tokens below 24 GiB; see the [context-length docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) if long prompts are cut off.
+- **Cloud models:** Ollama can also run cloud models. To keep everything on your Mac, turn cloud features off with `OLLAMA_NO_CLOUD=1` or `disable_ollama_cloud` in `~/.ollama/server.json` ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Latest release:** Msty Studio 3.0.3, 25 Dec 2026 ([source](https://msty.ai/changelog)).
+- **Mac requirement:** the [install guide](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) offers a build for Apple Silicon and one for Intel Macs; it lists no minimum macOS version.
+- **Cost:** the Free plan is for personal, non-commercial use; professional use needs a paid plan ([pricing](https://msty.ai/pricing)).
+- **Latest release:** v0.14.3, 18 Dec 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Latest release:** v0.8.9, 23 Dec 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Mac requirement:** Apple Silicon (M1 to M5) and macOS 15.0 or later (project README).
+- **Latest release:** v1.25.2, 25 Dec 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Paid plans:** the maker also sells hosted Chatbox AI plans (Free, Lite, Pro and Pro+ on its [pricing page](https://chatboxai.app/en/pricing)). That page does not say whether local models or your own API keys need a plan; the GPL-3.0 Community Edition is open source.
+- **What it is:** a closed-source app from Loci AI, Inc. that runs models on the device and is free according to the maker. On Mac it downloads open models (the site lists Gemma, Qwen, Llama and Phi); Apple\'s system foundation model is unconfirmed. It is available on the Mac App Store and as a direct
+- **Latest release:** Mac App Store v2.1.9, 25 Nov 2026; direct download v2.3.6 (Homebrew cask updated 24 Dec 2026, [source](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 Nov 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- Newer Apple Silicon Mac apps: Osaurus, MLX Studio, Nativ and Ekorbia
+- **Four newer apps run models on Apple Silicon Macs: Osaurus, MLX Studio, Nativ and Ekorbia.** Each has a PromptQuorum review: [Osaurus review](/power-local-llm/osaurus-ai-review), [MLX Studio review](/power-local-llm/mlx-studio-review), [Nativ review](/power-local-llm/nativ-review), [Ekorbia review]
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Local MLX models, optional cloud
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- MLX models with a local API
+- [Nativ](https://runnativ.ai)
+- Offline chat with local MLX models
+- [Ekorbia](https://ekorbia.com)
+- Small models on an 8 GB Mac
+- Latest GitHub releases, read 26 Dec 2026: Osaurus 1.0.25 (22 Dec 2026), MLX Studio v1.6.105 (25 Dec 2026), Nativ v1.1.0 (16 Dec 2026), Ekorbia v0.9.0 (5 Dec 2026). Mac requirements come from each maker\'s README or site.
+- LM Studio\'s system requirements page recommends 16 GB of RAM or more on a Mac and says an 8 GB Mac may work with smaller models.
+- **For a specific job, open the Mac list for it.** Each list below covers one task on the Mac, from dictation and translation to coding agents and image generation.
+- [Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Best Local AI Code Assistants for Mac: 8 Picks for VS Code, JetBrains, Zed and More](/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS](/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac](/power-local-llm/best-local-ai-agents-for-mac)
+- [Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps](/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps](/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Best Local AI Notes Apps for Mac: 8 Picks for Notes, Vaults and Journals](/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Best Local AI Writing Apps for Mac: 8 Picks for Autocomplete and Email](/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Best Local AI Search Apps for Mac: 8 Picks for Finding Files, Notes and Mail on a Mac](/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App](/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions](/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon](/power-local-llm/best-local-tts-mac)
+- [Best Offline Translation Apps for Mac: 8 Picks for Any App, Safari and Books](/power-local-llm/best-offline-translation-apps-for-mac)
+- [Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs](/power-local-llm/best-local-ocr-apps-for-mac)
+- [Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version](/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Best Local AI Photo Library Apps for Mac: 8 Picks for Searching and Sorting Photos](/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon](/power-local-llm/best-local-inference-engines-for-mac)
+- [Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps](/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (latest release 0.4.32, 19 Dec 2026; [release notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (latest release v0.40.26, 24 Dec 2026; [release notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (latest release Msty Studio 3.0.3, 25 Dec 2026; [release notes](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (latest release v0.14.3, 18 Dec 2026; [release notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (latest release v0.8.9, 23 Dec 2026; [release notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (latest release v1.25.2, 25 Dec 2026; [release notes](https://github.com/chatboxai/chatbox/releases)).
+- Newer Apple Silicon apps — Osaurus ([osaurus.ai](https://osaurus.ai); [releases](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [releases](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [releases](https://githu
+- Ollama engine and settings — [v0.40.0 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX on Apple Silicon), [context-length docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (turning cloud
+- Pricing and install pages — [LM Studio: free for work](https://lmstudio.ai/blog/free-for-work), [Msty pricing](https://msty.ai/pricing), [Msty install guide](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox pricing](https://chatboxai.app/en/pricing).
+- What is the best local LLM for Mac?
+- It depends on your memory, not on the app. As a starting guide, Jan\'s README lists about 8 GB of RAM for 3B models, 16 GB for 7B models and 32 GB for 13B models. Install LM Studio or Ollama first, then pick a model that fits; the guide Best Ollama Models for Apple Silicon lists models by memory siz
+- What is the best way to run a local LLM on a Mac?
+- For most people, LM Studio: install the app, download a small model inside it and start chatting. If you prefer the terminal, install Ollama with `brew install ollama` or the disk image, then start a model with `ollama run` and a model name. LM Studio needs Apple Silicon; Ollama also runs on Intel M
+- Does Ollama use MLX on a Mac?
+- On Apple Silicon, yes, for supported models. Ollama\'s v0.40.0 release notes (25 Sep 2026) say that model architectures supported by the MLX runtime run on MLX automatically. PromptQuorum has not measured the speed difference. Intel Macs run Ollama on the CPU only.
+- Die besten lokalen LLM-Apps für den Mac 2026: LM Studio, Ollama und Alternativen
+- Lokale LLM für Mac 2026: LM Studio, Ollama, Alternativen
+- Lokale LLM auf dem Mac: LM Studio, Ollama und Alternativen wie Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox im Vergleich. Kosten, Lizenz, macOS.
+- Neuere Apple-Silicon-Apps: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Verglichene Apps:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; dazu Loci und vier neuere Apple-Silicon-Apps (Osaurus, MLX Studio, Nativ, Ekorbia), die separat geführt werden.
+- **Aktuelle Upstream-Releases:** LM Studio 0.4.32 (19 Dez. 2026) · Ollama v0.40.26 (24 Dez. 2026) · Jan v0.8.8 (28 Okt. 2026) · Open WebUI v0.14.3 (18 Dez. 2026) · oMLX v0.8.9 (23 Dez. 2026) · AnythingLLM v1.21.0 (11 Dez. 2026) · Msty Studio 3.0.3 (25 Dez. 2026) · Chatbox v1.25.2 (25 Dez. 2026).
+- Apple Silicon oder Intel; Mindest-macOS nicht genannt
+- **Aktuelle Version:** 0.4.32, 19 Dez. 2026 ([Quelle](https://lmstudio.ai/changelog/lmstudio)).
+- **Aktuelle Version:** v0.40.26, 24 Dez. 2026 ([Quelle](https://github.com/ollama/ollama/releases)).
+- **Engine:** Die Release Notes zu Ollama v0.40.0 (25 Sep. 2026) nennen: Auf Apple Silicon laufen Modellarchitekturen, die die MLX-Runtime unterstützt, automatisch auf MLX ([Release Notes](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Kontextlänge:** Die Ollama-Dokumentation legt die Standard-Kontextlänge nach verfügbarem VRAM fest, unter 24 GiB sind es 4k Token; bei abgeschnittenen langen Prompts hilft die [Dokumentation zur Kontextlänge](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx).
+- **Cloud-Modelle:** Ollama kann auch Cloud-Modelle ausführen. Damit alles auf Ihrem Mac bleibt, schalten Sie die Cloud-Funktionen mit `OLLAMA_NO_CLOUD=1` oder `disable_ollama_cloud` in `~/.ollama/server.json` ab ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Aktuelle Version:** Msty Studio 3.0.3, 25 Dez. 2026 ([Quelle](https://msty.ai/changelog)).
+- **Mac-Voraussetzung:** Die [Installationsanleitung](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) bietet je einen Build für Apple Silicon und für Intel-Macs; eine Mindestversion von macOS nennt sie nicht.
+- **Kosten:** Der Free-Tarif gilt für die private, nicht kommerzielle Nutzung; für die berufliche Nutzung ist ein kostenpflichtiger Tarif nötig ([Preise](https://msty.ai/pricing)).
+- **Aktuelle Version:** v0.14.3, 18 Dez. 2026 ([Quelle](https://github.com/open-webui/open-webui/releases)).
+- **Aktuelle Version:** v0.8.9, 23 Dez. 2026 ([Quelle](https://github.com/jundot/omlx/releases)).
+- **Mac-Voraussetzung:** Apple Silicon (M1 bis M5) und macOS 15.0 oder neuer (Projekt-README).
+- **Aktuelle Version:** v1.25.2, 25 Dez. 2026 ([Quelle](https://github.com/chatboxai/chatbox/releases)).
+- **Bezahlte Tarife:** Der Hersteller verkauft außerdem gehostete Chatbox-AI-Tarife (Free, Lite, Pro und Pro+ auf der [Preisseite](https://chatboxai.app/en/pricing)). Die Seite sagt nicht, ob lokale Modelle oder eigene API-Schlüssel einen Tarif brauchen; die Community Edition unter GPL-3.0 ist Open So
+- **Was es ist:** eine Closed-Source-App von Loci AI, Inc., die Modelle auf dem Gerät ausführt und laut Hersteller kostenlos ist. Auf dem Mac lädt sie offene Modelle herunter (die Website nennt Gemma, Qwen, Llama und Phi); ein Apple-Systemmodell ist nicht bestätigt. Sie ist im Mac App Store und als di
+- **Aktuelle Version:** Mac App Store v2.1.9, 25 Nov. 2026; Direktdownload v2.3.6 (Homebrew-Cask, aktualisiert 24 Dez. 2026, [Quelle](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 Nov. 2026 ([Quelle](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)
+- Neuere Apple-Silicon-Apps: Osaurus, MLX Studio, Nativ und Ekorbia
+- **Vier neuere Apps führen Modelle auf Macs mit Apple Silicon aus: Osaurus, MLX Studio, Nativ und Ekorbia.** Zu jeder gibt es einen PromptQuorum-Test: [Osaurus-Review](/de/power-local-llm/osaurus-ai-review), [MLX-Studio-Review](/de/power-local-llm/mlx-studio-review), [Nativ-Review](/de/power-local-ll
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Lokale MLX-Modelle, optional Cloud
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- MLX-Modelle mit lokaler API
+- [Nativ](https://runnativ.ai)
+- Offline-Chat mit lokalen MLX-Modellen
+- [Ekorbia](https://ekorbia.com)
+- Kleine Modelle auf einem 8-GB-Mac
+- Aktuelle GitHub-Releases, gelesen am 26 Dez. 2026: Osaurus 1.0.25 (22 Dez. 2026), MLX Studio v1.6.105 (25 Dez. 2026), Nativ v1.1.0 (16 Dez. 2026), Ekorbia v0.9.0 (5 Dez. 2026). Die Mac-Voraussetzungen stammen aus der README oder der Website des jeweiligen Herstellers.
+- Die Seite zu den LM-Studio-Systemanforderungen empfiehlt auf dem Mac 16 GB RAM oder mehr und nennt, dass ein Mac mit 8 GB mit kleineren Modellen funktionieren kann.
+- **Für eine bestimmte Aufgabe öffnen Sie die passende Mac-Liste.** Jede Liste unten behandelt eine Aufgabe auf dem Mac, von Diktat und Übersetzung bis zu Coding-Agenten und Bilderzeugung.
+- [Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 8 Empfehlungen, um eigene Dateien auf dem Mac zu befragen](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Beste lokale KI-Code-Assistenten für den Mac: 8 Empfehlungen für VS Code, JetBrains, Zed und mehr](/de/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Beste lokale Coding-Agents fürs Terminal auf dem Mac: 8 Empfehlungen für die Kommandozeile unter macOS](/de/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Beste lokale KI-Agenten für den Mac: 8 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac](/de/power-local-llm/best-local-ai-agents-for-mac)
+- [Beste lokale KI-Agenten für den Mac: 8 Empfehlungen, die in Mac-Apps sehen, klicken und tippen](/de/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Beste lokale KI-Assistenten für den Mac: 8 Empfehlungen für Apple Silicon und Apple-Apps](/de/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Beste lokale KI-Notiz-Apps für den Mac: 8 Empfehlungen für Notizen, Vaults und Tagebücher](/de/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Beste lokale KI-Schreib-Apps für den Mac: 8 Empfehlungen für Autovervollständigung und E-Mails](/de/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Beste lokale KI-Suchapps für den Mac: 8 Empfehlungen zum Finden von Dateien, Notizen und Mails auf dem Mac](/de/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Beste lokale KI-Workflow-Builder für den Mac: 8 Empfehlungen zum Automatisieren auf Ihrem Mac](/de/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 8 Empfehlungen für Gespräche und Zusammenfassungen](/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Beste Offline-Diktier-Apps für den Mac: 8 Empfehlungen zum Tippen per Sprache in jeder Mac-App](/de/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Beste Offline-Speech-to-Text-Apps für den Mac: 8 Empfehlungen für Dateien, Untertitel und Live-Untertitel](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Die beste lokale TTS-Engine für Mac (2026): Was wirklich Apple Silicon nutzt](/de/power-local-llm/best-local-tts-mac)
+- [Beste Offline-Übersetzungs-Apps für den Mac: 8 Empfehlungen für jede App, Safari und Bücher](/de/power-local-llm/best-offline-translation-apps-for-mac)
+- [Beste lokale OCR-Apps für den Mac: 8 Empfehlungen für Screenshots, Scans und PDFs](/de/power-local-llm/best-local-ocr-apps-for-mac)
+- [Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Empfehlungen nach Chip und macOS-Version](/de/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac: 8 Empfehlungen nach Chip und macOS-Version](/de/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Beste lokale Fotoverwaltung für den Mac: 8 Empfehlungen zum Suchen und Ordnen von Fotos](/de/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Beste lokale LLM-Inferenz-Engines für den Mac: 8 Empfehlungen für Apple Silicon](/de/power-local-llm/best-local-inference-engines-for-mac)
+- [Beste lokale MCP-Server für den Mac: 8 Empfehlungen für Mail, Notizen, Code und Mac-Apps](/de/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (aktuelle Version 0.4.32, 19 Dez. 2026; [Release Notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (aktuelle Version v0.40.26, 24 Dez. 2026; [Release Notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (aktuelle Version Msty Studio 3.0.3, 25 Dez. 2026; [Release Notes](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (aktuelle Version v0.14.3, 18 Dez. 2026; [Release Notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (aktuelle Version v0.8.9, 23 Dez. 2026; [Release Notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (aktuelle Version v1.25.2, 25 Dez. 2026; [Release Notes](https://github.com/chatboxai/chatbox/releases)).
+- Neuere Apple-Silicon-Apps — Osaurus ([osaurus.ai](https://osaurus.ai); [Releases](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [Releases](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [Releases](https://gith
+- Ollama-Engine und Einstellungen — [Release Notes v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX auf Apple Silicon), [Dokumentation zur Kontextlänge](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md
+- Preis- und Installationsseiten — [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work), [Msty-Preise](https://msty.ai/pricing), [Msty-Installationsanleitung](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox-Preise](https://chatboxai.app/en/pricing
+- Welches ist das beste lokale LLM für den Mac?
+- Das hängt vom Arbeitsspeicher ab, nicht von der App. Als Richtwert nennt die Jan-README etwa 8 GB RAM für 3B-Modelle, 16 GB für 7B-Modelle und 32 GB für 13B-Modelle. Installieren Sie zuerst LM Studio oder Ollama und wählen Sie dann ein passendes Modell; der Leitfaden „Beste Ollama-Modelle für Apple 
+- Wie führt man am besten ein lokales LLM auf dem Mac aus?
+- Für die meisten ist LM Studio der einfachste Weg: App installieren, darin ein kleines Modell herunterladen und losschreiben. Wer das Terminal bevorzugt, installiert Ollama mit `brew install ollama` oder über das Disk-Image und startet ein Modell mit `ollama run` und einem Modellnamen. LM Studio brau
+- Nutzt Ollama auf dem Mac MLX?
+- Auf Apple Silicon ja, für unterstützte Modelle. Laut den Release Notes zu Ollama v0.40.0 (25 Sep. 2026) laufen Modellarchitekturen, die die MLX-Runtime unterstützt, automatisch auf MLX. PromptQuorum hat den Geschwindigkeitsunterschied nicht gemessen. Intel-Macs führen Ollama nur auf der CPU aus.
+- Mac ローカルLLMおすすめアプリ2026年版：LM Studio、Ollamaと代替アプリを比較
+- Mac ローカルLLMおすすめ2026：LM Studio他
+- Mac向けローカルLLMアプリのおすすめを比較：LM Studio、Ollama、Jan、Msty、AnythingLLMほか。費用、ライセンス、macOS要件、おすすめの用途を整理します。
+- **ほとんどのMacユーザーには、LM Studio（無料のGUIアプリ、Apple Silicon、macOS 14以降）に小さなモデルを入れる方法がおすすめです。コマンドラインとローカルAPIが欲しいならOllama、オープンソースのチャットアプリならJanを選びましょう。** AnythingLLM、Open WebUI、Msty、oMLX、Chatboxは、文書、ブラウザ、複数モデル、Apple MLX、軽量クライアントの用途をカバーします。
+- Apple Silicon向けの新しめのアプリ：Osaurus、MLX Studio、Nativ、Ekorbia
+- **比較したアプリ：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox。これとは別に、Lociと新しめのApple Siliconアプリ4本（Osaurus、MLX Studio、Nativ、Ekorbia）も掲載。
+- **最新の上流リリース：** LM Studio 0.4.32（2026年12月19日）・Ollama v0.40.26（2026年12月24日）・Jan v0.8.8（2026年10月28日）・Open WebUI v0.14.3（2026年12月18日）・oMLX v0.8.9（2026年12月23日）・AnythingLLM v1.21.0（2026年12月11日）・Msty Studio 3.0.3（2026年12月25日）・Chatbox v1.25.2（2026年12月25日）。
+- Apple Silicon版・Intel版（最低macOS未記載）
+- **最新リリース：** 0.4.32、2026年12月19日（[出典](https://lmstudio.ai/changelog/lmstudio)）。
+- **最新リリース：** v0.40.26、2026年12月24日（[出典](https://github.com/ollama/ollama/releases)）。
+- **エンジン：** Ollama v0.40.0のリリースノート（2026年9月25日）によると、Apple Siliconでは、MLXランタイムが対応するモデルアーキテクチャは自動的にMLXで動作します（[リリースノート](https://github.com/ollama/ollama/releases/tag/v0.40.0)）。
+- **コンテキスト長：** Ollamaのドキュメントでは、既定のコンテキスト長を利用可能なVRAMで決めており、24 GiB未満では4kトークンです。長いプロンプトが切れる場合は[コンテキスト長のドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)を参照してください。
+- **クラウドモデル：** Ollamaはクラウドモデルも実行できます。すべてをMac上に留めるには、`OLLAMA_NO_CLOUD=1`または`~/.ollama/server.json`の`disable_ollama_cloud`でクラウド機能をオフにします（[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。
+- **最新リリース：** Msty Studio 3.0.3、2026年12月25日（[出典](https://msty.ai/changelog)）。
+- **Macの要件：** [インストールガイド](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)にはApple Silicon用とIntel Mac用のビルドがあり、最低限のmacOSバージョンは記載されていません。
+- **費用：** Freeプランは個人の非商用利用向けで、業務での利用には有料プランが必要です（[料金](https://msty.ai/pricing)）。
+- **最新リリース：** v0.14.3、2026年12月18日（[出典](https://github.com/open-webui/open-webui/releases)）。
+- **最新リリース：** v0.8.9、2026年12月23日（[出典](https://github.com/jundot/omlx/releases)）。
+- **Macの要件：** Apple Silicon（M1〜M5）とmacOS 15.0以降（プロジェクトのREADME）。
+- **最新リリース：** v1.25.2、2026年12月25日（[出典](https://github.com/chatboxai/chatbox/releases)）。
+- **有料プラン：** 開発元はホスト型のChatbox AIプラン（[料金ページ](https://chatboxai.app/en/pricing)にFree、Lite、Pro、Pro+）も販売しています。ローカルモデルや自分のAPIキーの利用にプランが必要かどうかは、このページに記載がありません。GPL-3.0のCommunity Editionはオープンソースです。
+- **概要：** Loci AI, Inc.のクローズドソースアプリで、モデルを端末上で実行し、開発元によれば無料です。Macではオープンモデルをダウンロードして使い（サイトにはGemma、Qwen、Llama、Phiが挙がっています）、Appleのシステム基盤モデルは未確認です。Mac App Storeと[askloci.ai](https://askloci.ai)からの直接ダウンロードで入手できます。
+- **最新リリース：** Mac App Store v2.1.9（2026年11月25日）、直接ダウンロード版v2.3.6（Homebrew Cask、2026年12月24日更新、[出典](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)）、iOS v1.3.45（2026年11月25日）（[出典](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- Apple Silicon向けの新しめのアプリ：Osaurus、MLX Studio、Nativ、Ekorbia
+- **Apple Silicon搭載Macでモデルを動かす新しめのアプリが4本あります：Osaurus、MLX Studio、Nativ、Ekorbia。** いずれもPromptQuorumのレビューがあります：[Osaurusレビュー](/ja/power-local-llm/osaurus-ai-review)、[MLX Studioレビュー](/ja/power-local-llm/mlx-studio-review)、[Nativレビュー](/ja/power-local-llm/nativ-review)、[Ekorbiaレビュー](/ja/power-local-llm/ekorb
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon、macOS 15.5以降
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon（M1〜M5）、macOS 14.5以降
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 最新のGitHubリリース（2026年12月26日確認）：Osaurus 1.0.25（2026年12月22日）、MLX Studio v1.6.105（2026年12月25日）、Nativ v1.1.0（2026年12月16日）、Ekorbia v0.9.0（2026年12月5日）。Macの要件は各開発元のREADMEまたはサイトによります。
+- LM Studioのシステム要件ページは、Macで16 GB以上のRAMを推奨しており、8 GBのMacでは小さめのモデルなら動く場合があると説明しています。
+- **特定の用途には、その用途のMac向けリストを開いてください。** 以下の各リストは、音声入力や翻訳からコーディングエージェント、画像生成まで、Macでの1つの作業を扱います。
+- [Mac向けローカルAIドキュメントチャットアプリおすすめ8選：Macで自分のPDFやファイルに質問](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Macで使えるローカルAIコードアシスタントおすすめ8選：VS Code・JetBrains・Zedなど](/ja/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Mac向けターミナル型コーディングエージェントおすすめ8選：ローカルモデルで使うコマンドライン](/ja/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac向けローカルAIエージェントおすすめ8選：Mac上で複数ステップの作業を任せる](/ja/power-local-llm/best-local-ai-agents-for-mac)
+- [ローカルAIでMacを操作するエージェントおすすめ8選：Macアプリの画面を見てクリック・入力](/ja/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac向けローカルAIパーソナルアシスタントおすすめ8選：AppleシリコンとAppleアプリに合うもの](/ja/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac向けローカルAIノートアプリおすすめ8選：メモ、Vault、日記で選ぶ](/ja/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac向けローカルAI文章作成アプリおすすめ8選｜入力補完・校正・メール](/ja/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac向けローカルAI検索アプリおすすめ8選：ファイル・メモ・メールをMacの中で探す](/ja/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac向けローカルAIワークフロー作成ツールおすすめ8選：Macでタスクを自動化する](/ja/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac向けローカルAI議事録アプリのおすすめ8選：通話の録音と要約](/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac向けオフライン音声入力アプリおすすめ8選：どのMacアプリにも声で入力できる](/ja/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac向けベストなローカルTTSエンジン(2026):実際にApple Siliconを使うのはどれか](/ja/power-local-llm/best-local-tts-mac)
+- [Mac向けオフライン翻訳アプリおすすめ8選：選択テキスト・Safari・書籍・音声](/ja/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac向けローカルOCRアプリおすすめ8選：スクリーンショット・スキャン・PDFを文字に](/ja/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ](/ja/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac向けローカルAI写真編集・高画質化アプリおすすめ8選：チップとmacOSのバージョンで選ぶ](/ja/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac向けローカルAI写真管理アプリおすすめ8選：写真の検索と整理](/ja/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac向けローカルLLM推論エンジンのおすすめ8選：Apple Siliconでの選び方](/ja/power-local-llm/best-local-inference-engines-for-mac)
+- [Mac向けローカルMCPサーバーおすすめ8選：メール・メモ・コード・Macアプリをつなぐ](/ja/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)（最新リリース0.4.32、2026年12月19日、[リリースノート](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama — [ollama.com](https://ollama.com)（最新リリースv0.40.26、2026年12月24日、[リリースノート](https://github.com/ollama/ollama/releases)）。
+- Msty — [msty.ai](https://msty.ai)（最新リリースMsty Studio 3.0.3、2026年12月25日、[リリースノート](https://msty.ai/changelog)）。
+- Open WebUI — [openwebui.com](https://openwebui.com)（最新リリースv0.14.3、2026年12月18日、[リリースノート](https://github.com/open-webui/open-webui/releases)）。
+- oMLX — [omlx.ai](https://omlx.ai)（最新リリースv0.8.9、2026年12月23日、[リリースノート](https://github.com/jundot/omlx/releases)）。
+- Chatbox — [chatboxai.app](https://chatboxai.app)（最新リリースv1.25.2、2026年12月25日、[リリースノート](https://github.com/chatboxai/chatbox/releases)）。
+- Apple Silicon向けの新しめのアプリ — Osaurus ([osaurus.ai](https://osaurus.ai); [リリース](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [リリース](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [リリース](https://github.com/Neywa-L
+- Ollamaのエンジンと設定 — [v0.40.0のリリースノート](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple SiliconでのMLX), [コンテキスト長のドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (クラウド機能のオフ).
+- 料金・インストールのページ — [LM Studio：業務利用も無料](https://lmstudio.ai/blog/free-for-work), [Mstyの料金](https://msty.ai/pricing), [Mstyのインストールガイド](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatboxの料金](https://chatboxai.app/en/pricing).
+- アプリではなくメモリで決まります。目安として、JanのREADMEは3Bモデルに約8 GB、7Bモデルに16 GB、13Bモデルに32 GBのRAMを挙げています。まずLM StudioかOllamaを入れ、メモリに収まるモデルを選んでください。「Apple Silicon向けOllamaモデルのおすすめ」のガイドに、メモリ別のモデルがあります。
+- ほとんどの人にはLM Studioが簡単です。アプリを入れ、その中で小さなモデルをダウンロードし、チャットを始めます。ターミナルを使うなら、`brew install ollama`またはディスクイメージでOllamaを入れ、`ollama run`にモデル名を続けてモデルを起動します。LM StudioはApple Siliconが必要で、OllamaはIntel Macでも動きますが、CPUのみです。
+- Apple Siliconでは、対応モデルについて使います。Ollama v0.40.0のリリースノート（2026年9月25日）によると、MLXランタイムが対応するモデルアーキテクチャは自動的にMLXで動作します。速度の差はPromptQuorumでは測定していません。Intel MacではOllamaはCPUのみで動作します。
+- Meilleures apps LLM locales pour Mac en 2026 : LM Studio, Ollama et alternatives
+- LLM local sur Mac 2026 : LM Studio, Ollama et alternatives
+- Comparez les apps LLM locales pour Mac : LM Studio, Ollama et alternatives (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coût, licence, macOS.
+- Apps Apple Silicon plus récentes : Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps comparées :** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox ; plus Loci et quatre apps Apple Silicon plus récentes (Osaurus, MLX Studio, Nativ, Ekorbia), présentées à part.
+- **Dernières versions amont :** LM Studio 0.4.32 (19 déc. 2026) · Ollama v0.40.26 (24 déc. 2026) · Jan v0.8.8 (28 oct. 2026) · Open WebUI v0.14.3 (18 déc. 2026) · oMLX v0.8.9 (23 déc. 2026) · AnythingLLM v1.21.0 (11 déc. 2026) · Msty Studio 3.0.3 (25 déc. 2026) · Chatbox v1.25.2 (25 déc. 2026).
+- Apple Silicon ou Intel ; macOS minimum non indiqué
+- **Dernière version :** 0.4.32, 19 déc. 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Dernière version :** v0.40.26, 24 déc. 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Moteur :** les notes de version d’Ollama v0.40.0 (25 sept. 2026) indiquent que, sur Apple Silicon, les architectures de modèles prises en charge par le runtime MLX s’exécutent automatiquement sur MLX ([notes de version](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Longueur de contexte :** la documentation d’Ollama fixe la longueur de contexte par défaut selon la VRAM disponible, 4k tokens en dessous de 24 GiB ; si de longs prompts sont tronqués, consultez la [documentation sur la longueur de contexte](https://github.com/ollama/ollama/blob/main/docs/context-
+- **Modèles cloud :** Ollama peut aussi exécuter des modèles cloud. Pour que tout reste sur votre Mac, désactivez les fonctions cloud avec `OLLAMA_NO_CLOUD=1` ou `disable_ollama_cloud` dans `~/.ollama/server.json` ([FAQ d’Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Dernière version :** Msty Studio 3.0.3, 25 déc. 2026 ([source](https://msty.ai/changelog)).
+- **Configuration Mac :** le [guide d’installation](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) propose une version pour Apple Silicon et une pour les Mac Intel ; il n’indique aucune version minimale de macOS.
+- **Coût :** l’offre Free est réservée à un usage personnel non commercial ; un usage professionnel demande une offre payante ([tarifs](https://msty.ai/pricing)).
+- **Dernière version :** v0.14.3, 18 déc. 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Dernière version :** v0.8.9, 23 déc. 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Configuration Mac :** Apple Silicon (M1 à M5) et macOS 15.0 ou plus récent (README du projet).
+- **Dernière version :** v1.25.2, 25 déc. 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Offres payantes :** l’éditeur vend aussi des offres Chatbox AI hébergées (Free, Lite, Pro et Pro+ sur sa [page de tarifs](https://chatboxai.app/en/pricing)). Cette page ne dit pas si les modèles locaux ou vos propres clés d’API nécessitent une offre ; la Community Edition sous GPL-3.0 est open sou
+- **Ce que c’est :** une app à code fermé de Loci AI, Inc. qui exécute les modèles sur l’appareil et qui est gratuite selon l’éditeur. Sur Mac, elle télécharge des modèles ouverts (le site cite Gemma, Qwen, Llama et Phi) ; le modèle système d’Apple n’est pas confirmé. Elle est disponible sur le Mac Ap
+- **Dernière version :** Mac App Store v2.1.9, 25 nov. 2026 ; téléchargement direct v2.3.6 (cask Homebrew mis à jour le 24 déc. 2026, [source](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)) ; iOS v1.3.45, 25 nov. 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6
+- Apps Apple Silicon plus récentes : Osaurus, MLX Studio, Nativ et Ekorbia
+- **Quatre apps plus récentes exécutent des modèles sur les Mac Apple Silicon : Osaurus, MLX Studio, Nativ et Ekorbia.** Chacune a un test PromptQuorum : [test d’Osaurus](/fr/power-local-llm/osaurus-ai-review), [test de MLX Studio](/fr/power-local-llm/mlx-studio-review), [test de Nativ](/fr/power-loca
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modèles MLX locaux, cloud en option
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modèles MLX avec API locale
+- [Nativ](https://runnativ.ai)
+- Chat hors ligne avec modèles MLX locaux
+- [Ekorbia](https://ekorbia.com)
+- Petits modèles sur un Mac de 8 Go
+- Dernières versions GitHub, lues le 26 déc. 2026 : Osaurus 1.0.25 (22 déc. 2026), MLX Studio v1.6.105 (25 déc. 2026), Nativ v1.1.0 (16 déc. 2026), Ekorbia v0.9.0 (5 déc. 2026). La configuration Mac vient du README ou du site de chaque éditeur.
+- La page des exigences système de LM Studio recommande 16 Go de RAM ou plus sur un Mac et indique qu’un Mac de 8 Go peut fonctionner avec des modèles plus petits.
+- **Pour un usage précis, ouvrez la liste Mac correspondante.** Chaque liste ci-dessous couvre une tâche sur Mac, de la dictée et de la traduction aux agents de code et à la génération d’images.
+- [Meilleures applis locales pour discuter avec ses documents sur Mac : 8 choix pour interroger ses fichiers sur un Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Meilleurs assistants de code IA locaux pour Mac : 8 choix pour VS Code, JetBrains, Zed et plus](/fr/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Meilleurs agents de codage locaux en terminal pour Mac : 8 choix pour la ligne de commande sous macOS](/fr/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Meilleurs agents IA locaux pour Mac : 8 choix pour des tâches en plusieurs étapes sur votre Mac](/fr/power-local-llm/best-local-ai-agents-for-mac)
+- [Meilleurs agents d’IA locale pour piloter un Mac : 8 choix qui voient, cliquent et tapent dans les apps Mac](/fr/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Meilleurs assistants personnels d’IA locale pour Mac : 8 choix pour Apple silicon et les apps Apple](/fr/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Meilleures applications de notes avec IA locale pour Mac : 8 choix pour notes, coffres et journaux](/fr/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Meilleures applications d’écriture avec IA locale pour Mac : 8 choix pour la saisie assistée et les e-mails](/fr/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Meilleures applications de recherche IA locale pour Mac : 8 choix pour retrouver fichiers, notes et e-mails sur un Mac](/fr/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Meilleurs outils de workflow IA locale pour Mac : 8 choix pour automatiser des tâches sur votre Mac](/fr/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Meilleures applications d’IA locale pour notes de réunion sur Mac : 8 choix pour les appels et les résumés](/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Meilleures applications de dictée vocale hors ligne pour Mac : 8 choix pour saisir à la voix dans n’importe quelle appli](/fr/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Meilleures applications de transcription hors ligne pour Mac : 8 choix pour fichiers, sous-titres et sous-titres en direct](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Meilleur moteur TTS local pour Mac (2026) : ce qui utilise vraiment Apple Silicon](/fr/power-local-llm/best-local-tts-mac)
+- [Meilleures applications de traduction hors ligne pour Mac : 8 choix pour toute application, Safari et les livres](/fr/power-local-llm/best-offline-translation-apps-for-mac)
+- [Meilleures applications OCR locales pour Mac : 8 choix pour captures d’écran, scans et PDF](/fr/power-local-llm/best-local-ocr-apps-for-mac)
+- [Meilleures applications locales de génération d’images pour Mac : 8 choix selon la puce et macOS](/fr/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Meilleures applications locales de retouche photo et d’upscaling pour Mac : 8 choix selon la puce et macOS](/fr/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Meilleures photothèques IA locales pour Mac : 8 choix pour rechercher et classer vos photos](/fr/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Meilleurs moteurs d’inférence LLM en local pour Mac : 8 choix pour Apple Silicon](/fr/power-local-llm/best-local-inference-engines-for-mac)
+- [Meilleurs serveurs MCP locaux pour Mac : 8 choix pour le courrier, les notes, le code et les apps Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (dernière version 0.4.32, 19 déc. 2026 ; [notes de version](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (dernière version v0.40.26, 24 déc. 2026 ; [notes de version](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (dernière version Msty Studio 3.0.3, 25 déc. 2026 ; [notes de version](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (dernière version v0.14.3, 18 déc. 2026 ; [notes de version](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (dernière version v0.8.9, 23 déc. 2026 ; [notes de version](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (dernière version v1.25.2, 25 déc. 2026 ; [notes de version](https://github.com/chatboxai/chatbox/releases)).
+- Apps Apple Silicon plus récentes — Osaurus ([osaurus.ai](https://osaurus.ai); [versions](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versions](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versions](https
+- Moteur et réglages d’Ollama — [notes de version v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX sur Apple Silicon), [documentation sur la longueur de contexte](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/d
+- Pages de tarifs et d’installation — [LM Studio : gratuit pour le travail](https://lmstudio.ai/blog/free-for-work), [tarifs Msty](https://msty.ai/pricing), [guide d’installation de Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [tarifs Chatbox](https://chatboxai.app/en/pri
+- Quel est le meilleur LLM local pour Mac ?
+- Cela dépend de votre mémoire, pas de l’app. Comme repère, le README de Jan indique environ 8 Go de RAM pour les modèles 3B, 16 Go pour les modèles 7B et 32 Go pour les modèles 13B. Installez d’abord LM Studio ou Ollama, puis choisissez un modèle adapté ; le guide « Meilleurs modèles Ollama pour Appl
+- Quelle est la meilleure façon d’exécuter un LLM local sur Mac ?
+- Pour la plupart des gens, LM Studio : installez l’app, téléchargez-y un petit modèle et commencez à discuter. Si vous préférez le terminal, installez Ollama avec `brew install ollama` ou l’image disque, puis lancez un modèle avec `ollama run` suivi du nom du modèle. LM Studio exige Apple Silicon ; O
+- Ollama utilise-t-il MLX sur Mac ?
+- Sur Apple Silicon, oui, pour les modèles pris en charge. Les notes de version d’Ollama v0.40.0 (25 sept. 2026) indiquent que les architectures prises en charge par le runtime MLX s’exécutent automatiquement sur MLX. PromptQuorum n’a pas mesuré la différence de vitesse. Les Mac Intel exécutent Ollama
+- 2026年Mac本地LLM应用推荐：LM Studio、Ollama及替代方案对比
+- Mac本地LLM推荐2026：LM Studio、Ollama
+- 对比Mac本地LLM应用：LM Studio、Ollama及Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox等替代方案。费用、许可证与macOS要求。
+- 较新的Apple Silicon应用：Osaurus、MLX Studio、Nativ、Ekorbia
+- **对比的应用：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox；另外单独列出Loci和四款较新的Apple Silicon应用（Osaurus、MLX Studio、Nativ、Ekorbia）。
+- **最新上游版本：** LM Studio 0.4.32（2026年12月19日）· Ollama v0.40.26（2026年12月24日）· Jan v0.8.8（2026年10月28日）· Open WebUI v0.14.3（2026年12月18日）· oMLX v0.8.9（2026年12月23日）· AnythingLLM v1.21.0（2026年12月11日）· Msty Studio 3.0.3（2026年12月25日）· Chatbox v1.25.2（2026年12月25日）。
+- Apple Silicon或Intel版；未列出最低macOS
+- **最新版本：** 0.4.32，2026年12月19日（[来源](https://lmstudio.ai/changelog/lmstudio)）。
+- **最新版本：** v0.40.26，2026年12月24日（[来源](https://github.com/ollama/ollama/releases)）。
+- **引擎：** Ollama v0.40.0发布说明（2026年9月25日）称，在Apple Silicon上，MLX运行时支持的模型架构会自动在MLX上运行（[发布说明](https://github.com/ollama/ollama/releases/tag/v0.40.0)）。
+- **上下文长度：** Ollama文档按可用显存（VRAM）设定默认上下文长度，低于24 GiB时为4k令牌；如果长提示词被截断，请查看[上下文长度文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)。
+- **云端模型：** Ollama也能运行云端模型。若要让一切都留在你的Mac上，请用`OLLAMA_NO_CLOUD=1`或`~/.ollama/server.json`中的`disable_ollama_cloud`关闭云功能（[Ollama常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。
+- **最新版本：** Msty Studio 3.0.3，2026年12月25日（[来源](https://msty.ai/changelog)）。
+- **Mac要求：** [安装指南](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)提供Apple Silicon版和Intel Mac版安装包，未列出最低macOS版本。
+- **费用：** Free方案仅限个人非商业使用；专业用途需要付费方案（[定价](https://msty.ai/pricing)）。
+- **最新版本：** v0.14.3，2026年12月18日（[来源](https://github.com/open-webui/open-webui/releases)）。
+- **最新版本：** v0.8.9，2026年12月23日（[来源](https://github.com/jundot/omlx/releases)）。
+- **Mac要求：** Apple Silicon（M1至M5）和macOS 15.0或更高版本（项目README）。
+- **最新版本：** v1.25.2，2026年12月25日（[来源](https://github.com/chatboxai/chatbox/releases)）。
+- **付费方案：** 开发者还销售托管的Chatbox AI方案（[定价页](https://chatboxai.app/en/pricing)列出Free、Lite、Pro和Pro+）。该页面没有说明使用本地模型或自己的API密钥是否需要方案；GPL-3.0的社区版是开源的。
+- **简介：** Loci AI, Inc.的闭源应用，在设备上运行模型，据开发者称免费。在Mac上下载使用开放模型（官网列出Gemma、Qwen、Llama和Phi），Apple系统基础模型尚未得到证实。可通过Mac App Store获取，也可从[askloci.ai](https://askloci.ai)直接下载。
+- **最新版本：** Mac App Store v2.1.9，2026年11月25日；直接下载版v2.3.6（Homebrew cask，2026年12月24日更新，[来源](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)）；iOS v1.3.45，2026年11月25日（[来源](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- 较新的Apple Silicon应用：Osaurus、MLX Studio、Nativ和Ekorbia
+- **有四款较新的应用可在Apple Silicon Mac上运行模型：Osaurus、MLX Studio、Nativ和Ekorbia。** 每款都有PromptQuorum评测：[Osaurus评测](/zh/power-local-llm/osaurus-ai-review)、[MLX Studio评测](/zh/power-local-llm/mlx-studio-review)、[Nativ评测](/zh/power-local-llm/nativ-review)、[Ekorbia评测](/zh/power-local-llm/ekorbia-review)。以下信息来自各开发者的官网
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon，macOS 15.5+
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon（M1–M5），macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 最新GitHub版本（2026年12月26日读取）：Osaurus 1.0.25（2026年12月22日）、MLX Studio v1.6.105（2026年12月25日）、Nativ v1.1.0（2026年12月16日）、Ekorbia v0.9.0（2026年12月5日）。Mac要求来自各开发者的README或官网。
+- LM Studio系统要求页面建议Mac配备16 GB或更多内存，并称8 GB的Mac搭配较小的模型可能可用。
+- **需要某项具体用途时，请打开对应的Mac榜单。** 下面每个榜单涵盖Mac上的一项任务，从听写和翻译到编程代理和图像生成。
+- [Mac 本地 AI 文档对话应用推荐：8 款可在 Mac 上向自己的 PDF 和文件提问的应用](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac 上最好的本地 AI 代码助手：适用于 VS Code、JetBrains、Zed 等的 8 款推荐](/zh/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [最佳 Mac 本地终端编程智能体：8款适合 macOS 命令行的推荐](/zh/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac 本地 AI 智能体推荐：8 款可在 Mac 上完成多步骤任务的应用](/zh/power-local-llm/best-local-ai-agents-for-mac)
+- [本地AI操控Mac的智能体推荐：8款能看屏幕、点击和输入的Mac智能体](/zh/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac 本地 AI 个人助手推荐：适配 Apple 芯片和苹果应用的 8 款精选](/zh/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac 本地 AI 笔记应用推荐：按笔记、Vault 和日记挑选的 8 款](/zh/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac 本地 AI 写作应用推荐：8 款适合输入补全与写邮件的选择](/zh/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac 本地 AI 搜索应用推荐 8 款：在 Mac 上找文件、笔记和邮件](/zh/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac 本地 AI 工作流构建工具推荐：8 款在 Mac 上自动化任务的选择](/zh/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac 本地 AI 会议纪要应用推荐：8 款通话录音与摘要应用](/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac 离线语音听写应用推荐：8 款可在任意 Mac 应用中语音输入的选择](/zh/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac 最佳本地 TTS 引擎(2026):哪个真正用上了 Apple Silicon](/zh/power-local-llm/best-local-tts-mac)
+- [Mac 离线翻译软件推荐：8 款适合划词、截图、Safari、书籍和实时语音的应用](/zh/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac 本地 OCR 应用推荐：截图、扫描件和 PDF 的 8 款选择](/zh/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择](/zh/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac 本地 AI 照片编辑与放大应用推荐：按芯片和 macOS 版本选出 8 款](/zh/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac本地AI照片管理应用推荐：8款整理与搜索照片的工具](/zh/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 8 款选择](/zh/power-local-llm/best-local-inference-engines-for-mac)
+- [Mac 本地 MCP 服务器推荐：8 款适合邮件、笔记、代码和 Mac 应用的选择](/zh/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio——[lmstudio.ai](https://lmstudio.ai)（最新版本0.4.32，2026年12月19日；[发布说明](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama——[ollama.com](https://ollama.com)（最新版本v0.40.26，2026年12月24日；[发布说明](https://github.com/ollama/ollama/releases)）。
+- Msty——[msty.ai](https://msty.ai)（最新版本Msty Studio 3.0.3，2026年12月25日；[发布说明](https://msty.ai/changelog)）。
+- Open WebUI——[openwebui.com](https://openwebui.com)（最新版本v0.14.3，2026年12月18日；[发布说明](https://github.com/open-webui/open-webui/releases)）。
+- oMLX——[omlx.ai](https://omlx.ai)（最新版本v0.8.9，2026年12月23日；[发布说明](https://github.com/jundot/omlx/releases)）。
+- Chatbox——[chatboxai.app](https://chatboxai.app)（最新版本v1.25.2，2026年12月25日；[发布说明](https://github.com/chatboxai/chatbox/releases)）。
+- 较新的Apple Silicon应用 — Osaurus ([osaurus.ai](https://osaurus.ai); [发布页](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [发布页](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [发布页](https://github.com/Neywa-Labs/nati
+- Ollama的引擎与设置 — [v0.40.0发布说明](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple Silicon上的MLX), [上下文长度文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (关闭云功能).
+- 定价与安装页面 — [LM Studio：工作使用免费](https://lmstudio.ai/blog/free-for-work), [Msty定价](https://msty.ai/pricing), [Msty安装指南](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox定价](https://chatboxai.app/en/pricing).
+- 取决于内存，而不是应用。作为起点，Jan的README列出：3B模型约需8 GB内存，7B模型需16 GB，13B模型需32 GB。先安装LM Studio或Ollama，再选一个装得下的模型；《Apple Silicon上最佳Ollama模型》指南按内存大小列出模型。
+- 对大多数人来说是LM Studio：安装应用，在其中下载一个小模型，然后开始聊天。如果你更喜欢终端，用`brew install ollama`或磁盘映像安装Ollama，再用`ollama run`加模型名启动模型。LM Studio需要Apple Silicon；Ollama也能在Intel Mac上运行，但仅使用CPU。
+- 在Apple Silicon上，受支持的模型会使用。Ollama v0.40.0发布说明（2026年9月25日）称，MLX运行时支持的模型架构会自动在MLX上运行。PromptQuorum没有测量速度差异。Intel Mac上的Ollama仅使用CPU。
+- Las mejores apps de LLM local para Mac en 2026: LM Studio, Ollama y alternativas
+- LLM local en Mac 2026: LM Studio, Ollama y alternativas
+- Compara apps de LLM local para Mac: LM Studio, Ollama y alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coste, licencia y macOS.
+- alternativas a ollama mac
+- Apps recientes para Apple Silicon: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps comparadas:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; además, Loci y cuatro apps recientes para Apple Silicon (Osaurus, MLX Studio, Nativ, Ekorbia), que se presentan aparte.
+- **Últimas versiones originales:** LM Studio 0.4.32 (19 dic 2026) · Ollama v0.40.26 (24 dic 2026) · Jan v0.8.8 (28 oct 2026) · Open WebUI v0.14.3 (18 dic 2026) · oMLX v0.8.9 (23 dic 2026) · AnythingLLM v1.21.0 (11 dic 2026) · Msty Studio 3.0.3 (25 dic 2026) · Chatbox v1.25.2 (25 dic 2026).
+- Apple Silicon o Intel; macOS mínimo no indicado
+- **Última versión:** 0.4.32, 19 dic 2026 ([fuente](https://lmstudio.ai/changelog/lmstudio)).
+- **Última versión:** v0.40.26, 24 dic 2026 ([fuente](https://github.com/ollama/ollama/releases)).
+- **Motor:** las notas de la versión v0.40.0 de Ollama (25 sep 2026) indican que, en Apple Silicon, las arquitecturas de modelo compatibles con el runtime MLX se ejecutan automáticamente en MLX ([notas de la versión](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Longitud de contexto:** la documentación de Ollama fija la longitud de contexto predeterminada según la VRAM disponible, 4k tokens por debajo de 24 GiB; si se cortan prompts largos, consulta la [documentación sobre longitud de contexto](https://github.com/ollama/ollama/blob/main/docs/context-lengt
+- **Modelos en la nube:** Ollama también puede ejecutar modelos en la nube. Para que todo quede en tu Mac, desactiva las funciones en la nube con `OLLAMA_NO_CLOUD=1` o `disable_ollama_cloud` en `~/.ollama/server.json` ([preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/fa
+- **Última versión:** Msty Studio 3.0.3, 25 dic 2026 ([fuente](https://msty.ai/changelog)).
+- **Requisito de Mac:** la [guía de instalación](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) ofrece una versión para Apple Silicon y otra para Mac Intel; no indica una versión mínima de macOS.
+- **Coste:** el plan Free es para uso personal no comercial; el uso profesional requiere un plan de pago ([precios](https://msty.ai/pricing)).
+- **Última versión:** v0.14.3, 18 dic 2026 ([fuente](https://github.com/open-webui/open-webui/releases)).
+- **Última versión:** v0.8.9, 23 dic 2026 ([fuente](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) y macOS 15.0 o posterior (README del proyecto).
+- **Última versión:** v1.25.2, 25 dic 2026 ([fuente](https://github.com/chatboxai/chatbox/releases)).
+- **Planes de pago:** el creador también vende planes alojados de Chatbox AI (Free, Lite, Pro y Pro+ en su [página de precios](https://chatboxai.app/en/pricing)). Esa página no indica si los modelos locales o tus propias claves de API necesitan un plan; la Community Edition bajo GPL-3.0 es de código a
+- **Qué es:** una app de código cerrado de Loci AI, Inc. que ejecuta los modelos en el dispositivo y es gratuita según el fabricante. En Mac descarga modelos abiertos (el sitio cita Gemma, Qwen, Llama y Phi); el modelo de sistema de Apple no está confirmado. Está disponible en el Mac App Store y como 
+- **Última versión:** Mac App Store v2.1.9, 25 nov 2026; descarga directa v2.3.6 (cask de Homebrew actualizado el 24 dic 2026, [fuente](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 nov 2026 ([fuente](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318
+- Apps recientes para Apple Silicon: Osaurus, MLX Studio, Nativ y Ekorbia
+- **Cuatro apps recientes ejecutan modelos en Mac con Apple Silicon: Osaurus, MLX Studio, Nativ y Ekorbia.** Cada una tiene una reseña de PromptQuorum: [reseña de Osaurus](/es/power-local-llm/osaurus-ai-review), [reseña de MLX Studio](/es/power-local-llm/mlx-studio-review), [reseña de Nativ](/es/power
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modelos MLX locales, nube opcional
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modelos MLX con API local
+- [Nativ](https://runnativ.ai)
+- Chat sin conexión con modelos MLX
+- [Ekorbia](https://ekorbia.com)
+- Modelos pequeños en un Mac de 8 GB
+- Últimas versiones de GitHub, leídas el 26 dic 2026: Osaurus 1.0.25 (22 dic 2026), MLX Studio v1.6.105 (25 dic 2026), Nativ v1.1.0 (16 dic 2026), Ekorbia v0.9.0 (5 dic 2026). Los requisitos de Mac proceden del README o del sitio de cada creador.
+- La página de requisitos del sistema de LM Studio recomienda 16 GB de RAM o más en un Mac y señala que un Mac de 8 GB puede funcionar con modelos más pequeños.
+- **Para una tarea concreta, abre la lista de Mac correspondiente.** Cada lista de abajo cubre una tarea en el Mac, desde el dictado y la traducción hasta los agentes de código y la generación de imágenes.
+- [Mejores apps locales para chatear con documentos en Mac: 8 opciones para consultar tus archivos en el Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mejores asistentes de código con IA local para Mac: 8 opciones para VS Code, JetBrains, Zed y más](/es/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Mejores agentes de programación locales para la terminal en Mac: 8 opciones para la línea de comandos en macOS](/es/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mejores agentes de IA local para Mac: 8 opciones para tareas de varios pasos en tu Mac](/es/power-local-llm/best-local-ai-agents-for-mac)
+- [Mejores agentes de IA local para controlar un Mac: 8 opciones que ven, hacen clic y escriben en las apps del Mac](/es/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mejores asistentes personales de IA local para Mac: 8 opciones para Apple silicon y apps de Apple](/es/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mejores apps de notas con IA local para Mac: 8 opciones para notas, vaults y diarios](/es/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mejores apps de escritura con IA local para Mac: 8 opciones para autocompletar y redactar correos](/es/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mejores apps de búsqueda con IA local para Mac: 8 opciones para encontrar archivos, notas y correo en tu Mac](/es/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mejores herramientas de flujos de trabajo con IA local para Mac: 8 opciones para automatizar tareas en tu Mac](/es/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mejores apps de IA local para notas de reuniones en Mac: 8 opciones para llamadas y resúmenes](/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mejores apps de dictado sin conexión para Mac: 8 opciones para escribir con la voz en cualquier app del Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mejores apps de voz a texto sin conexión para Mac: 8 opciones para archivos, subtítulos y subtítulos en vivo](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mejor motor TTS local para Mac (2026): qué usa realmente Apple Silicon](/es/power-local-llm/best-local-tts-mac)
+- [Mejores apps de traducción sin conexión para Mac: 8 opciones para cualquier app, Safari y libros](/es/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mejores apps de OCR locales para Mac: 8 opciones para capturas, escaneos y PDF](/es/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS](/es/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mejores apps locales de edición y ampliación de fotos con IA para Mac: 8 opciones según chip y versión de macOS](/es/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mejores apps de biblioteca de fotos con IA local para Mac: 8 opciones para buscar y ordenar fotos](/es/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mejores motores de inferencia de LLM locales para Mac: 8 opciones para Apple Silicon](/es/power-local-llm/best-local-inference-engines-for-mac)
+- [Mejores servidores MCP locales para Mac: 8 opciones para correo, notas, código y apps del Mac](/es/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versión 0.4.32, 19 dic 2026; [notas de la versión](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versión v0.40.26, 24 dic 2026; [notas de la versión](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versión Msty Studio 3.0.3, 25 dic 2026; [notas de la versión](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versión v0.14.3, 18 dic 2026; [notas de la versión](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versión v0.8.9, 23 dic 2026; [notas de la versión](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versión v1.25.2, 25 dic 2026; [notas de la versión](https://github.com/chatboxai/chatbox/releases)).
+- Apps recientes para Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [versiones](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versiones](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versiones](h
+- Motor y ajustes de Ollama — [notas de la versión v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX en Apple Silicon), [documentación sobre longitud de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [preguntas frecuentes](https://github.com/ollama/ol
+- Páginas de precios e instalación — [LM Studio: gratis para el trabajo](https://lmstudio.ai/blog/free-for-work), [precios de Msty](https://msty.ai/pricing), [guía de instalación de Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [precios de Chatbox](https://chatboxai.app/en
+- ¿Cuál es el mejor LLM local para Mac?
+- Depende de tu memoria, no de la app. Como guía inicial, el README de Jan indica unos 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B y 32 GB para modelos de 13B. Instala primero LM Studio u Ollama y elige después un modelo que quepa; la guía «Mejores modelos de Ollama para Apple Silicon» or
+- ¿Cuál es la mejor forma de ejecutar un LLM local en un Mac?
+- Para la mayoría, LM Studio: instala la app, descarga dentro de ella un modelo pequeño y empieza a chatear. Si prefieres la terminal, instala Ollama con `brew install ollama` o con la imagen de disco y lanza un modelo con `ollama run` y el nombre del modelo. LM Studio requiere Apple Silicon; Ollama t
+- ¿Ollama usa MLX en un Mac?
+- En Apple Silicon, sí, para los modelos compatibles. Las notas de la versión v0.40.0 de Ollama (25 sep 2026) indican que las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente en MLX. PromptQuorum no ha medido la diferencia de velocidad. Los Mac Intel ejecutan Ollama solo con CP
+- Mac(맥) 로컬 LLM 앱 추천 2026: LM Studio, Ollama와 대안 앱 비교
+- 맥 로컬 LLM 앱 추천 2026: LM Studio·Ollama
+- 맥(Mac)에서 쓰는 로컬 LLM 앱 비교: LM Studio, Ollama와 Jan, Msty, AnythingLLM 등 대안. 비용, 라이선스, macOS 요건, 추천 용도를 정리했습니다.
+- Apple Silicon용 신규 앱: Osaurus, MLX Studio, Nativ, Ekorbia
+- **비교한 앱:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. 별도로 Loci와 새로 나온 Apple Silicon 앱 4종(Osaurus, MLX Studio, Nativ, Ekorbia)도 소개합니다.
+- **최신 업스트림 릴리스:** LM Studio 0.4.32(2026년 12월 19일) · Ollama v0.40.26(2026년 12월 24일) · Jan v0.8.8(2026년 10월 28일) · Open WebUI v0.14.3(2026년 12월 18일) · oMLX v0.8.9(2026년 12월 23일) · AnythingLLM v1.21.0(2026년 12월 11일) · Msty Studio 3.0.3(2026년 12월 25일) · Chatbox v1.25.2(2026년 12월 25일).
+- Apple Silicon·Intel 빌드(최소 macOS 미표기)
+- **최신 릴리스:** 0.4.32, 2026년 12월 19일([출처](https://lmstudio.ai/changelog/lmstudio)).
+- **최신 릴리스:** v0.40.26, 2026년 12월 24일([출처](https://github.com/ollama/ollama/releases)).
+- **엔진:** Ollama v0.40.0 릴리스 노트(2026년 9월 25일)에 따르면 Apple Silicon에서는 MLX 런타임이 지원하는 모델 아키텍처가 자동으로 MLX에서 실행됩니다([릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **컨텍스트 길이:** Ollama 문서는 사용 가능한 VRAM에 따라 기본 컨텍스트 길이를 정하며 24 GiB 미만에서는 4k 토큰입니다. 긴 프롬프트가 잘리면 [컨텍스트 길이 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)를 확인하십시오.
+- **클라우드 모델:** Ollama는 클라우드 모델도 실행할 수 있습니다. 모든 것을 Mac 안에 두려면 `OLLAMA_NO_CLOUD=1` 또는 `~/.ollama/server.json`의 `disable_ollama_cloud`로 클라우드 기능을 끄십시오([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **최신 릴리스:** Msty Studio 3.0.3, 2026년 12월 25일([출처](https://msty.ai/changelog)).
+- **Mac 요구 사항:** [설치 안내](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)에는 Apple Silicon용과 Intel Mac용 빌드가 있으며 최소 macOS 버전은 적혀 있지 않습니다.
+- **비용:** Free 요금제는 개인 비상업적 용도이며, 업무용에는 유료 요금제가 필요합니다([요금](https://msty.ai/pricing)).
+- **최신 릴리스:** v0.14.3, 2026년 12월 18일([출처](https://github.com/open-webui/open-webui/releases)).
+- **최신 릴리스:** v0.8.9, 2026년 12월 23일([출처](https://github.com/jundot/omlx/releases)).
+- **Mac 요구 사항:** Apple Silicon(M1~M5)과 macOS 15.0 이상(프로젝트 README).
+- **최신 릴리스:** v1.25.2, 2026년 12월 25일([출처](https://github.com/chatboxai/chatbox/releases)).
+- **유료 요금제:** 개발사는 호스팅형 Chatbox AI 요금제(Free, Lite, Pro, Pro+, [요금 페이지](https://chatboxai.app/en/pricing))도 판매합니다. 이 페이지에는 로컬 모델이나 직접 입력한 API 키 사용에 요금제가 필요한지 나와 있지 않으며, GPL-3.0의 Community Edition은 오픈소스입니다.
+- **개요:** Loci AI, Inc.의 클로즈드 소스 앱으로, 모델을 기기에서 실행하며 개발사에 따르면 무료입니다. Mac에서는 오픈 모델을 내려받아 사용하며(사이트에는 Gemma, Qwen, Llama, Phi가 나열되어 있습니다) Apple 시스템 파운데이션 모델은 확인되지 않았습니다. Mac App Store와 [askloci.ai](https://askloci.ai)의 직접 다운로드로 받을 수 있습니다.
+- **최신 릴리스:** Mac App Store v2.1.9, 2026년 11월 25일, 직접 다운로드 v2.3.6(Homebrew cask, 2026년 12월 24일 갱신, [출처](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)), iOS v1.3.45, 2026년 11월 25일([출처](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- Apple Silicon용 신규 앱: Osaurus, MLX Studio, Nativ, Ekorbia
+- **새로 나온 앱 네 가지가 Apple Silicon Mac에서 모델을 실행합니다: Osaurus, MLX Studio, Nativ, Ekorbia.** 모두 PromptQuorum 리뷰가 있습니다: [Osaurus 리뷰](/ko/power-local-llm/osaurus-ai-review), [MLX Studio 리뷰](/ko/power-local-llm/mlx-studio-review), [Nativ 리뷰](/ko/power-local-llm/nativ-review), [Ekorbia 리뷰](/ko/power-local-llm/
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon(M1–M5), macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 최신 GitHub 릴리스(2026년 12월 26일 확인): Osaurus 1.0.25(2026년 12월 22일), MLX Studio v1.6.105(2026년 12월 25일), Nativ v1.1.0(2026년 12월 16일), Ekorbia v0.9.0(2026년 12월 5일). Mac 요구 사항은 각 개발사의 README 또는 사이트를 따랐습니다.
+- LM Studio 시스템 요구 사항 페이지는 Mac에서 RAM 16 GB 이상을 권장하며, 8 GB Mac은 더 작은 모델로 동작할 수 있다고 설명합니다.
+- **특정 용도에는 해당 용도의 Mac 목록을 여십시오.** 아래 각 목록은 받아쓰기와 번역부터 코딩 에이전트와 이미지 생성까지 Mac에서의 작업 하나를 다룹니다.
+- [Mac용 로컬 문서 채팅 앱 추천 8선: Mac에서 내 파일에 질문하기](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac용 로컬 AI 코드 어시스턴트 추천 8선: VS Code, JetBrains, Zed 등](/ko/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [맥용 로컬 터미널 코딩 에이전트 추천: macOS 명령줄에서 쓸 8가지](/ko/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac용 로컬 AI 에이전트 추천 8선: Mac에서 여러 단계 작업을 맡기는 방법](/ko/power-local-llm/best-local-ai-agents-for-mac)
+- [로컬 AI로 Mac을 조작하는 컴퓨터 사용 에이전트 추천 8선: Mac 앱 화면을 보고 클릭·입력](/ko/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac용 로컬 AI 개인 비서 추천 8선: Apple 실리콘과 애플 앱에 맞는 앱](/ko/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac용 로컬 AI 노트 앱 추천 8선: 메모, 볼트, 일기별 선택](/ko/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac용 로컬 AI 글쓰기 앱 추천 8선: 자동완성, 문장 다듬기, 이메일](/ko/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac용 로컬 AI 검색 앱 추천: 파일, 메모, 메일을 찾는 8가지 선택](/ko/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac용 로컬 AI 워크플로 빌더 추천: Mac에서 작업을 자동화하는 8가지](/ko/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac용 로컬 AI 회의록 앱 추천 8선: 통화 녹음과 요약](/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 8가지](/ko/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac용 최고의 로컬 TTS 엔진(2026): 실제로 Apple Silicon을 사용하는 것은 무엇인가](/ko/power-local-llm/best-local-tts-mac)
+- [Mac용 오프라인 번역 앱 추천 8선: 선택 텍스트, Safari, 책, 실시간 음성](/ko/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac용 로컬 OCR 앱 추천 8선: 스크린샷·스캔·PDF의 글자를 텍스트로](/ko/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지](/ko/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac용 로컬 AI 사진 편집·업스케일 앱 추천 8가지: 칩과 macOS 버전 기준](/ko/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac 로컬 AI 사진 관리 앱 추천: 사진 검색·정리 8선](/ko/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac용 로컬 LLM 추론 엔진 추천 8선: Apple 실리콘에서 고르는 법](/ko/power-local-llm/best-local-inference-engines-for-mac)
+- [맥용 로컬 MCP 서버 추천 8선: 메일·메모·코드·맥 앱에 연결하기](/ko/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)(최신 릴리스 0.4.32, 2026년 12월 19일, [릴리스 노트](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com)(최신 릴리스 v0.40.26, 2026년 12월 24일, [릴리스 노트](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai)(최신 릴리스 Msty Studio 3.0.3, 2026년 12월 25일, [릴리스 노트](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com)(최신 릴리스 v0.14.3, 2026년 12월 18일, [릴리스 노트](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai)(최신 릴리스 v0.8.9, 2026년 12월 23일, [릴리스 노트](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app)(최신 릴리스 v1.25.2, 2026년 12월 25일, [릴리스 노트](https://github.com/chatboxai/chatbox/releases)).
+- Apple Silicon용 신규 앱 — Osaurus ([osaurus.ai](https://osaurus.ai); [릴리스](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [릴리스](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [릴리스](https://github.com/Neywa-Labs/nat
+- Ollama 엔진과 설정 — [v0.40.0 릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple Silicon의 MLX), [컨텍스트 길이 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (클라우드 기능 끄기).
+- 요금 및 설치 페이지 — [LM Studio: 업무용도 무료](https://lmstudio.ai/blog/free-for-work), [Msty 요금](https://msty.ai/pricing), [Msty 설치 안내](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox 요금](https://chatboxai.app/en/pricing).
+- Mac에서 쓸 최고의 로컬 LLM은 무엇입니까?
+- 앱이 아니라 메모리에 따라 달라집니다. 시작 기준으로 Jan의 README는 3B 모델에 RAM 약 8 GB, 7B 모델에 16 GB, 13B 모델에 32 GB를 제시합니다. 먼저 LM Studio나 Ollama를 설치한 다음 메모리에 맞는 모델을 고르십시오. 「Apple Silicon용 최고의 Ollama 모델」 가이드에 메모리 크기별 모델이 있습니다.
+- Mac에서 로컬 LLM을 실행하는 가장 좋은 방법은 무엇입니까?
+- 대부분에게는 LM Studio가 가장 쉽습니다. 앱을 설치하고 그 안에서 작은 모델을 내려받아 대화를 시작하면 됩니다. 터미널을 선호하면 `brew install ollama` 또는 디스크 이미지로 Ollama를 설치하고 `ollama run` 뒤에 모델 이름을 붙여 모델을 시작합니다. LM Studio는 Apple Silicon이 필요하고, Ollama는 Intel Mac에서도 CPU로만 동작합니다.
+- Ollama는 Mac에서 MLX를 사용합니까?
+- Apple Silicon에서는 지원되는 모델에 한해 사용합니다. Ollama v0.40.0 릴리스 노트(2026년 9월 25일)에 따르면 MLX 런타임이 지원하는 모델 아키텍처는 자동으로 MLX에서 실행됩니다. PromptQuorum은 속도 차이를 측정하지 않았습니다. Intel Mac에서는 Ollama가 CPU로만 동작합니다.
+- Melhores apps de LLM local para Mac em 2026: LM Studio, Ollama e alternativas
+- LLM local no Mac 2026: LM Studio, Ollama e alternativas
+- Compare apps de LLM local para Mac: LM Studio, Ollama e alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Custo, licença e macOS.
+- alternativas ao ollama mac
+- Apps recentes para Apple Silicon: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps comparados:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; além do Loci e de quatro apps recentes para Apple Silicon (Osaurus, MLX Studio, Nativ, Ekorbia), listados à parte.
+- **Últimas versões originais:** LM Studio 0.4.32 (19 dez. 2026) · Ollama v0.40.26 (24 dez. 2026) · Jan v0.8.8 (28 out. 2026) · Open WebUI v0.14.3 (18 dez. 2026) · oMLX v0.8.9 (23 dez. 2026) · AnythingLLM v1.21.0 (11 dez. 2026) · Msty Studio 3.0.3 (25 dez. 2026) · Chatbox v1.25.2 (25 dez. 2026).
+- Apple Silicon ou Intel; macOS mínimo não indicado
+- **Última versão:** 0.4.32, 19 dez. 2026 ([fonte](https://lmstudio.ai/changelog/lmstudio)).
+- **Última versão:** v0.40.26, 24 dez. 2026 ([fonte](https://github.com/ollama/ollama/releases)).
+- **Motor:** as notas da versão v0.40.0 do Ollama (25 set. 2026) dizem que, no Apple Silicon, as arquiteturas de modelo compatíveis com o runtime MLX rodam automaticamente no MLX ([notas da versão](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Tamanho de contexto:** a documentação do Ollama define o contexto padrão conforme a VRAM disponível, 4k tokens abaixo de 24 GiB; se prompts longos forem cortados, veja a [documentação sobre tamanho de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx).
+- **Modelos na nuvem:** o Ollama também pode rodar modelos na nuvem. Para manter tudo no seu Mac, desative os recursos de nuvem com `OLLAMA_NO_CLOUD=1` ou `disable_ollama_cloud` em `~/.ollama/server.json` ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Última versão:** Msty Studio 3.0.3, 25 dez. 2026 ([fonte](https://msty.ai/changelog)).
+- **Requisito de Mac:** o [guia de instalação](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) oferece uma versão para Apple Silicon e outra para Macs Intel; ele não informa uma versão mínima do macOS.
+- **Custo:** o plano Free é para uso pessoal não comercial; o uso profissional exige um plano pago ([preços](https://msty.ai/pricing)).
+- **Última versão:** v0.14.3, 18 dez. 2026 ([fonte](https://github.com/open-webui/open-webui/releases)).
+- **Última versão:** v0.8.9, 23 dez. 2026 ([fonte](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) e macOS 15.0 ou posterior (README do projeto).
+- **Última versão:** v1.25.2, 25 dez. 2026 ([fonte](https://github.com/chatboxai/chatbox/releases)).
+- **Planos pagos:** o criador também vende planos hospedados do Chatbox AI (Free, Lite, Pro e Pro+ na [página de preços](https://chatboxai.app/en/pricing)). Essa página não diz se modelos locais ou suas próprias chaves de API exigem um plano; a Community Edition sob GPL-3.0 é código aberto.
+- **O que é:** um app de código fechado da Loci AI, Inc. que executa os modelos no próprio dispositivo e é gratuito segundo o fabricante. No Mac baixa modelos abertos (o site cita Gemma, Qwen, Llama e Phi); o modelo de sistema da Apple não está confirmado. Está disponível na Mac App Store e como downl
+- **Última versão:** Mac App Store v2.1.9, 25 nov. 2026; download direto v2.3.6 (cask do Homebrew atualizado em 24 dez. 2026, [fonte](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 nov. 2026 ([fonte](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318))
+- Apps recentes para Apple Silicon: Osaurus, MLX Studio, Nativ e Ekorbia
+- **Quatro apps recentes rodam modelos em Macs com Apple Silicon: Osaurus, MLX Studio, Nativ e Ekorbia.** Cada um tem uma análise da PromptQuorum: [análise do Osaurus](/pt/power-local-llm/osaurus-ai-review), [análise do MLX Studio](/pt/power-local-llm/mlx-studio-review), [análise do Nativ](/pt/power-l
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modelos MLX locais, nuvem opcional
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modelos MLX com API local
+- [Nativ](https://runnativ.ai)
+- Chat offline com modelos MLX locais
+- [Ekorbia](https://ekorbia.com)
+- Modelos pequenos em um Mac de 8 GB
+- Últimas versões do GitHub, lidas em 26 dez. 2026: Osaurus 1.0.25 (22 dez. 2026), MLX Studio v1.6.105 (25 dez. 2026), Nativ v1.1.0 (16 dez. 2026), Ekorbia v0.9.0 (5 dez. 2026). Os requisitos de Mac vêm do README ou do site de cada criador.
+- A página de requisitos de sistema do LM Studio recomenda 16 GB de RAM ou mais em um Mac e diz que um Mac de 8 GB pode funcionar com modelos menores.
+- **Para uma tarefa específica, abra a lista de Mac correspondente.** Cada lista abaixo cobre uma tarefa no Mac, de ditado e tradução a agentes de código e geração de imagens.
+- [Melhores apps locais para conversar com documentos no Mac: 8 opções para consultar seus arquivos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Melhores assistentes de código com IA local para Mac: 8 opções para VS Code, JetBrains, Zed e mais](/pt/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Melhores agentes de programação locais para o terminal no Mac: 8 opções para a linha de comando no macOS](/pt/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Melhores agentes de IA local para Mac: 8 opções para tarefas de vários passos no seu Mac](/pt/power-local-llm/best-local-ai-agents-for-mac)
+- [Melhores agentes de IA local para controlar um Mac: 8 opções que veem, clicam e digitam nos apps do Mac](/pt/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Melhores assistentes pessoais de IA local para Mac: 8 opções para Apple silicon e apps da Apple](/pt/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Melhores apps de notas com IA local para Mac: 8 opções para notas, vaults e diários](/pt/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Melhores apps de escrita com IA local para Mac: 8 opções para autocompletar e redigir e-mails](/pt/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Melhores apps de busca com IA local para Mac: 8 opções para achar arquivos, notas e e-mails no Mac](/pt/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Melhores ferramentas de workflow com IA local para Mac: 8 opções para automatizar tarefas no seu Mac](/pt/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Melhores apps de IA local para atas de reunião no Mac: 8 opções para chamadas e resumos](/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Melhores apps de ditado offline para Mac: 8 opções para digitar com a voz em qualquer app do Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Melhores apps de transcrição offline para Mac: 8 opções para arquivos, legendas e legendas ao vivo](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Melhor mecanismo de TTS local para Mac (2026): o que realmente usa o Apple Silicon](/pt/power-local-llm/best-local-tts-mac)
+- [Melhores apps de tradução offline para Mac: 8 opções para qualquer app, Safari e livros](/pt/power-local-llm/best-offline-translation-apps-for-mac)
+- [Melhores apps de OCR locais para Mac: 8 opções para capturas de tela, digitalizações e PDF](/pt/power-local-llm/best-local-ocr-apps-for-mac)
+- [Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS](/pt/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Melhores apps locais de edição e ampliação de fotos com IA para Mac: 8 opções por chip e versão do macOS](/pt/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Melhores apps de biblioteca de fotos com IA local para Mac: 8 opções para buscar e organizar fotos](/pt/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Melhores motores de inferência de LLM locais para Mac: 8 opções para Apple Silicon](/pt/power-local-llm/best-local-inference-engines-for-mac)
+- [Melhores servidores MCP locais para Mac: 8 opções para e-mail, notas, código e apps do Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versão 0.4.32, 19 dez. 2026; [notas da versão](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versão v0.40.26, 24 dez. 2026; [notas da versão](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versão Msty Studio 3.0.3, 25 dez. 2026; [notas da versão](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versão v0.14.3, 18 dez. 2026; [notas da versão](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versão v0.8.9, 23 dez. 2026; [notas da versão](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versão v1.25.2, 25 dez. 2026; [notas da versão](https://github.com/chatboxai/chatbox/releases)).
+- Apps recentes para Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [versões](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versões](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versões](https://
+- Motor e configurações do Ollama — [notas da versão v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX no Apple Silicon), [documentação sobre tamanho de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/do
+- Páginas de preços e instalação — [LM Studio: grátis para o trabalho](https://lmstudio.ai/blog/free-for-work), [preços do Msty](https://msty.ai/pricing), [guia de instalação do Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [preços do Chatbox](https://chatboxai.app/en/pric
+- Qual é o melhor LLM local para Mac?
+- Depende da sua memória, não do app. Como referência inicial, o README do Jan indica cerca de 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B e 32 GB para modelos de 13B. Instale primeiro o LM Studio ou o Ollama e depois escolha um modelo que caiba; o guia “Melhores modelos Ollama para Apple
+- Qual é a melhor forma de rodar um LLM local no Mac?
+- Para a maioria, o LM Studio: instale o app, baixe um modelo pequeno dentro dele e comece a conversar. Se preferir o terminal, instale o Ollama com `brew install ollama` ou pela imagem de disco e inicie um modelo com `ollama run` e o nome do modelo. O LM Studio exige Apple Silicon; o Ollama também ro
+- No Apple Silicon, sim, para modelos compatíveis. As notas da versão v0.40.0 do Ollama (25 set. 2026) dizem que as arquiteturas compatíveis com o runtime MLX rodam automaticamente no MLX. A PromptQuorum não mediu a diferença de velocidade. Macs Intel rodam o Ollama só na CPU.
+- أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac في 2026: LM Studio وOllama والبدائل
+- تطبيقات LLM المحلية على Mac 2026: LM Studio وOllama
+- قارن تطبيقات LLM المحلية لنظام Mac: LM Studio وOllama وبدائل مثل Jan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox. التكلفة والترخيص ومتطلبات macOS.
+- تطبيقات أحدث لشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia
+- **التطبيقات المقارَنة:** LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox، إضافة إلى Loci وأربعة تطبيقات أحدث لشرائح Apple Silicon (Osaurus وMLX Studio وNativ وEkorbia) مدرجة بشكل منفصل.
+- **أحدث الإصدارات من المصدر:** LM Studio 0.4.32 (19 ديسمبر 2026) · Ollama v0.40.26 (24 ديسمبر 2026) · Jan v0.8.8 (28 أكتوبر 2026) · Open WebUI v0.14.3 (18 ديسمبر 2026) · oMLX v0.8.9 (23 ديسمبر 2026) · AnythingLLM v1.21.0 (11 ديسمبر 2026) · Msty Studio 3.0.3 (25 ديسمبر 2026) · Chatbox v1.25.2 (25 ديسم
+- Apple Silicon أو Intel؛ الحد الأدنى لـ macOS غير مذكور
+- **أحدث إصدار:** 0.4.32، 19 ديسمبر 2026 ([المصدر](https://lmstudio.ai/changelog/lmstudio)).
+- **أحدث إصدار:** v0.40.26، 24 ديسمبر 2026 ([المصدر](https://github.com/ollama/ollama/releases)).
+- **المحرك:** تذكر ملاحظات إصدار Ollama v0.40.0 (25 سبتمبر 2026) أنه على أجهزة Apple Silicon تعمل معماريات النماذج التي يدعمها MLX تلقائياً على MLX ([ملاحظات الإصدار](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **طول السياق:** تحدد وثائق Ollama طول السياق الافتراضي بحسب ذاكرة VRAM المتاحة، وهو 4k رمز تحت 24 GiB؛ راجع [وثائق طول السياق](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) إذا قُطعت المطالبات الطويلة.
+- **النماذج السحابية:** يمكن لـ Ollama تشغيل نماذج سحابية أيضاً. لإبقاء كل شيء على جهاز Mac، أوقف الميزات السحابية عبر `OLLAMA_NO_CLOUD=1` أو `disable_ollama_cloud` في `~/.ollama/server.json` ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **أحدث إصدار:** Msty Studio 3.0.3، 25 ديسمبر 2026 ([المصدر](https://msty.ai/changelog)).
+- **متطلبات Mac:** يقدّم [دليل التثبيت](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) نسخة لـ Apple Silicon وأخرى لأجهزة Intel، ولا يذكر حداً أدنى لإصدار macOS.
+- **التكلفة:** الخطة المجانية للاستخدام الشخصي غير التجاري؛ أما الاستخدام المهني فيحتاج خطة مدفوعة ([الأسعار](https://msty.ai/pricing)).
+- **أحدث إصدار:** v0.14.3، 18 ديسمبر 2026 ([المصدر](https://github.com/open-webui/open-webui/releases)).
+- **أحدث إصدار:** v0.8.9، 23 ديسمبر 2026 ([المصدر](https://github.com/jundot/omlx/releases)).
+- **متطلبات Mac:** Apple Silicon (M1 إلى M5) وmacOS 15.0 أو أحدث (README المشروع).
+- **أحدث إصدار:** v1.25.2، 25 ديسمبر 2026 ([المصدر](https://github.com/chatboxai/chatbox/releases)).
+- **الخطط المدفوعة:** يبيع المطوّر أيضاً خطط Chatbox AI المستضافة (Free وLite وPro وPro+ في [صفحة الأسعار](https://chatboxai.app/en/pricing)). لا تذكر الصفحة ما إذا كانت النماذج المحلية أو مفاتيح API الخاصة بك تحتاج إلى خطة؛ والنسخة المجتمعية Community Edition بترخيص GPL-3.0 مفتوحة المصدر.
+- **ما هو:** تطبيق مغلق المصدر من Loci AI, Inc. يشغّل النماذج على الجهاز وهو مجاني بحسب المطوّر. على Mac ينزّل نماذج مفتوحة (يذكر الموقع Gemma وQwen وLlama وPhi)، أما نموذج النظام من Apple فغير مؤكد. ويتوفر في Mac App Store وكتنزيل مباشر من [askloci.ai](https://askloci.ai).
+- **أحدث إصدار:** Mac App Store v2.1.9، 25 نوفمبر 2026؛ تنزيل مباشر v2.3.6 (Homebrew cask حُدّث في 24 ديسمبر 2026، [المصدر](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb))؛ iOS v1.3.45، 25 نوفمبر 2026 ([المصدر](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- تطبيقات أحدث لشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia
+- **أربعة تطبيقات أحدث تشغّل النماذج على أجهزة Mac بشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia.** لكل منها مراجعة من PromptQuorum: [مراجعة Osaurus](/ar/power-local-llm/osaurus-ai-review)، [مراجعة MLX Studio](/ar/power-local-llm/mlx-studio-review)، [مراجعة Nativ](/ar/power-local-llm/nativ
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon، macOS 15.5+
+- نماذج MLX محلية وسحابة اختيارية
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5)، macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- دردشة دون اتصال بنماذج MLX محلية
+- [Ekorbia](https://ekorbia.com)
+- نماذج صغيرة على Mac بذاكرة 8 GB
+- أحدث إصدارات GitHub، قُرئت في 26 ديسمبر 2026: Osaurus 1.0.25 (22 ديسمبر 2026)، وMLX Studio v1.6.105 (25 ديسمبر 2026)، وNativ v1.1.0 (16 ديسمبر 2026)، وEkorbia v0.9.0 (5 ديسمبر 2026). متطلبات Mac مأخوذة من README أو موقع كل مطوّر.
+- توصي صفحة متطلبات النظام في LM Studio بذاكرة RAM بحجم 16 GB أو أكثر على جهاز Mac، وتذكر أن جهاز Mac بذاكرة 8 GB قد يعمل مع النماذج الأصغر.
+- **لمهمة محددة، افتح قائمة Mac الخاصة بها.** تغطي كل قائمة أدناه مهمة واحدة على Mac، من الإملاء والترجمة إلى وكلاء البرمجة وتوليد الصور.
+- [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 8 اختيارات للاستفسار عن ملفاتك على جهاز Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي لنظام Mac: 8 خيارات لـ VS Code وJetBrains وZed وغيرها](/ar/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [أفضل وكلاء البرمجة المحليين في الطرفية لجهاز Mac: 8 خيارات لسطر الأوامر في macOS](/ar/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 8 اختيارات للمهام متعددة الخطوات على جهازك](/ar/power-local-llm/best-local-ai-agents-for-mac)
+- [أفضل وكلاء الذكاء الاصطناعي المحلي للتحكم في ماك: 8 خيارات ترى الشاشة وتنقر وتكتب في تطبيقات ماك](/ar/power-local-llm/best-local-computer-use-agents-for-mac)
+- [أفضل المساعدين الشخصيين بالذكاء الاصطناعي المحلي على ماك: 8 خيارات لمعالجات Apple وتطبيقات آبل](/ar/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [أفضل تطبيقات الملاحظات بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للملاحظات والمخازن واليوميات](/ar/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للإكمال التلقائي والبريد الإلكتروني](/ar/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي لـ Mac: 8 خيارات للعثور على الملفات والملاحظات والبريد](/ar/power-local-llm/best-local-ai-search-apps-for-mac)
+- [أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات لأتمتة المهام على جهازك](/ar/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 8 اختيارات للمكالمات والملخصات](/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 8 خيارات للكتابة بالصوت في أي تطبيق](/ar/power-local-llm/best-offline-dictation-apps-for-mac)
+- [أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 8 خيارات للملفات والترجمات النصية والترجمة الفورية](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [أفضل محرك TTS محلي لأجهزة Mac (2026): ما الذي يستخدم Apple Silicon فعليًا](/ar/power-local-llm/best-local-tts-mac)
+- [أفضل تطبيقات الترجمة دون اتصال لجهاز Mac: 8 خيارات لأي تطبيق وSafari والكتب](/ar/power-local-llm/best-offline-translation-apps-for-mac)
+- [أفضل تطبيقات OCR المحلية لنظام Mac: 8 خيارات للقطات الشاشة والمسح الضوئي وملفات PDF](/ar/power-local-llm/best-local-ocr-apps-for-mac)
+- [أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS](/ar/power-local-llm/best-local-image-generation-apps-for-mac)
+- [أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac: 8 اختيارات حسب الشريحة وإصدار macOS](/ar/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Mac: 8 خيارات للبحث في الصور وتنظيمها](/ar/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon](/ar/power-local-llm/best-local-inference-engines-for-mac)
+- [أفضل خوادم MCP المحلية لنظام Mac: 8 خيارات للبريد والملاحظات والشيفرة وتطبيقات Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (أحدث إصدار 0.4.32، 19 ديسمبر 2026؛ [ملاحظات الإصدار](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (أحدث إصدار v0.40.26، 24 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (أحدث إصدار Msty Studio 3.0.3، 25 ديسمبر 2026؛ [ملاحظات الإصدار](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (أحدث إصدار v0.14.3، 18 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (أحدث إصدار v0.8.9، 23 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (أحدث إصدار v1.25.2، 25 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/chatboxai/chatbox/releases)).
+- تطبيقات أحدث لشرائح Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [الإصدارات](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [الإصدارات](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [الإصدارات](h
+- محرك Ollama وإعداداته — [ملاحظات إصدار v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX على Apple Silicon), [وثائق طول السياق](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [الأسئلة الشائعة](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (إيقاف ال
+- صفحات الأسعار والتثبيت — [LM Studio: مجاني للعمل](https://lmstudio.ai/blog/free-for-work), [أسعار Msty](https://msty.ai/pricing), [دليل تثبيت Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [أسعار Chatbox](https://chatboxai.app/en/pricing).
+- ما أفضل نموذج لغوي محلي لنظام Mac؟
+- يعتمد على الذاكرة لا على التطبيق. كنقطة بداية يذكر README الخاص بـ Jan نحو 8 GB من RAM للنماذج بحجم 3B و16 GB لنماذج 7B و32 GB لنماذج 13B. ثبّت LM Studio أو Ollama أولاً ثم اختر نموذجاً يناسب ذاكرتك؛ ويسرد دليل «أفضل نماذج Ollama لـ Apple Silicon» النماذج بحسب حجم الذاكرة.
+- ما أفضل طريقة لتشغيل نموذج لغوي محلي على Mac؟
+- لمعظم الناس هي LM Studio: ثبّت التطبيق ونزّل نموذجاً صغيراً من داخله وابدأ المحادثة. وإن كنت تفضّل الطرفية فثبّت Ollama بالأمر `brew install ollama` أو من صورة القرص، ثم شغّل نموذجاً بالأمر `ollama run` متبوعاً باسم النموذج. يحتاج LM Studio إلى Apple Silicon، بينما يعمل Ollama على أجهزة Intel أيضاً 
+- هل يستخدم Ollama إطار MLX على Mac؟
+- نعم على Apple Silicon للنماذج المدعومة. تذكر ملاحظات إصدار Ollama v0.40.0 (25 سبتمبر 2026) أن معماريات النماذج التي يدعمها MLX تعمل تلقائياً على MLX. لم تقس PromptQuorum فرق السرعة. وتشغّل أجهزة Mac بمعالج Intel برنامج Ollama بالمعالج المركزي فقط.
+
+## 2026-12-26 (vs cd7b1adec)
+- Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives
+- Local LLM for Mac 2026: LM Studio, Ollama and Alternatives
+- Compare local LLM apps for Mac: LM Studio, Ollama and alternatives like Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Cost, license, macOS needs.
+- Newer Apple Silicon Apps: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps compared:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; plus Loci and four newer Apple Silicon apps (Osaurus, MLX Studio, Nativ, Ekorbia), listed separately.
+- **Latest upstream releases:** LM Studio 0.4.32 (19 Dec 2026) · Ollama v0.40.26 (24 Dec 2026) · Jan v0.8.8 (28 Oct 2026) · Open WebUI v0.14.3 (18 Dec 2026) · oMLX v0.8.9 (23 Dec 2026) · AnythingLLM v1.21.0 (11 Dec 2026) · Msty Studio 3.0.3 (25 Dec 2026) · Chatbox v1.25.2 (25 Dec 2026).
+- Apple Silicon or Intel; min. macOS not listed
+- **Latest release:** 0.4.32, 19 Dec 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Latest release:** v0.40.26, 24 Dec 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Engine:** Ollama\'s v0.40.0 release notes (25 Sep 2026) say that on Apple Silicon, model architectures supported by the MLX runtime run on MLX automatically ([release notes](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Context length:** Ollama\'s docs set the default context length by available VRAM, 4k tokens below 24 GiB; see the [context-length docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) if long prompts are cut off.
+- **Cloud models:** Ollama can also run cloud models. To keep everything on your Mac, turn cloud features off with `OLLAMA_NO_CLOUD=1` or `disable_ollama_cloud` in `~/.ollama/server.json` ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Latest release:** Msty Studio 3.0.3, 25 Dec 2026 ([source](https://msty.ai/changelog)).
+- **Mac requirement:** the [install guide](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) offers a build for Apple Silicon and one for Intel Macs; it lists no minimum macOS version.
+- **Cost:** the Free plan is for personal, non-commercial use; professional use needs a paid plan ([pricing](https://msty.ai/pricing)).
+- **Latest release:** v0.14.3, 18 Dec 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Latest release:** v0.8.9, 23 Dec 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Mac requirement:** Apple Silicon (M1 to M5) and macOS 15.0 or later (project README).
+- **Latest release:** v1.25.2, 25 Dec 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Paid plans:** the maker also sells hosted Chatbox AI plans (Free, Lite, Pro and Pro+ on its [pricing page](https://chatboxai.app/en/pricing)). That page does not say whether local models or your own API keys need a plan; the GPL-3.0 Community Edition is open source.
+- **What it is:** a closed-source app from Loci AI, Inc. that runs models on the device and is free according to the maker. On Mac it downloads open models (the site lists Gemma, Qwen, Llama and Phi); Apple\'s system foundation model is unconfirmed. It is available on the Mac App Store and as a direct
+- **Latest release:** Mac App Store v2.1.9, 25 Nov 2026; direct download v2.3.6 (Homebrew cask updated 24 Dec 2026, [source](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 Nov 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- Newer Apple Silicon Mac apps: Osaurus, MLX Studio, Nativ and Ekorbia
+- **Four newer apps run models on Apple Silicon Macs: Osaurus, MLX Studio, Nativ and Ekorbia.** Each has a PromptQuorum review: [Osaurus review](/power-local-llm/osaurus-ai-review), [MLX Studio review](/power-local-llm/mlx-studio-review), [Nativ review](/power-local-llm/nativ-review), [Ekorbia review]
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Local MLX models, optional cloud
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- MLX models with a local API
+- [Nativ](https://runnativ.ai)
+- Offline chat with local MLX models
+- [Ekorbia](https://ekorbia.com)
+- Small models on an 8 GB Mac
+- Latest GitHub releases, read 26 Dec 2026: Osaurus 1.0.25 (22 Dec 2026), MLX Studio v1.6.105 (25 Dec 2026), Nativ v1.1.0 (16 Dec 2026), Ekorbia v0.9.0 (5 Dec 2026). Mac requirements come from each maker\'s README or site.
+- LM Studio\'s system requirements page recommends 16 GB of RAM or more on a Mac and says an 8 GB Mac may work with smaller models.
+- **For a specific job, open the Mac list for it.** Each list below covers one task on the Mac, from dictation and translation to coding agents and image generation.
+- [Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On](/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Best Local AI Code Assistants for Mac: 8 Picks for VS Code, JetBrains, Zed and More](/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS](/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac](/power-local-llm/best-local-ai-agents-for-mac)
+- [Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps](/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps](/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Best Local AI Notes Apps for Mac: 8 Picks for Notes, Vaults and Journals](/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Best Local AI Writing Apps for Mac: 8 Picks for Autocomplete and Email](/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Best Local AI Search Apps for Mac: 8 Picks for Finding Files, Notes and Mail on a Mac](/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App](/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions](/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon](/power-local-llm/best-local-tts-mac)
+- [Best Local Voice Cloning Apps for Mac: 8 Picks for Cloning a Voice on Your Own Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Best Local Subtitle and Dubbing Apps for Mac: 8 Picks for Apple Silicon and Intel](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Best Offline Translation Apps for Mac: 8 Picks for Any App, Safari and Books](/power-local-llm/best-offline-translation-apps-for-mac)
+- [Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs](/power-local-llm/best-local-ocr-apps-for-mac)
+- [Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version](/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Best Local AI Photo Library Apps for Mac: 8 Picks for Searching and Sorting Photos](/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling](/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Best Local AI Music and Audio Apps for Mac: 8 Picks for Songs, Stems and Plug-Ins](/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon](/power-local-llm/best-local-inference-engines-for-mac)
+- [Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps](/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (latest release 0.4.32, 19 Dec 2026; [release notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (latest release v0.40.26, 24 Dec 2026; [release notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (latest release Msty Studio 3.0.3, 25 Dec 2026; [release notes](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (latest release v0.14.3, 18 Dec 2026; [release notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (latest release v0.8.9, 23 Dec 2026; [release notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (latest release v1.25.2, 25 Dec 2026; [release notes](https://github.com/chatboxai/chatbox/releases)).
+- Newer Apple Silicon apps — Osaurus ([osaurus.ai](https://osaurus.ai); [releases](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [releases](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [releases](https://githu
+- Ollama engine and settings — [v0.40.0 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX on Apple Silicon), [context-length docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (turning cloud
+- Pricing and install pages — [LM Studio: free for work](https://lmstudio.ai/blog/free-for-work), [Msty pricing](https://msty.ai/pricing), [Msty install guide](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox pricing](https://chatboxai.app/en/pricing).
+- What is the best local LLM for Mac?
+- It depends on your memory, not on the app. As a starting guide, Jan\'s README lists about 8 GB of RAM for 3B models, 16 GB for 7B models and 32 GB for 13B models. Install LM Studio or Ollama first, then pick a model that fits; the guide Best Ollama Models for Apple Silicon lists models by memory siz
+- What is the best way to run a local LLM on a Mac?
+- For most people, LM Studio: install the app, download a small model inside it and start chatting. If you prefer the terminal, install Ollama with `brew install ollama` or the disk image, then start a model with `ollama run` and a model name. LM Studio needs Apple Silicon; Ollama also runs on Intel M
+- Does Ollama use MLX on a Mac?
+- On Apple Silicon, yes, for supported models. Ollama\'s v0.40.0 release notes (25 Sep 2026) say that model architectures supported by the MLX runtime run on MLX automatically. PromptQuorum has not measured the speed difference. Intel Macs run Ollama on the CPU only.
+- Die besten lokalen LLM-Apps für den Mac 2026: LM Studio, Ollama und Alternativen
+- Lokale LLM für Mac 2026: LM Studio, Ollama, Alternativen
+- Lokale LLM auf dem Mac: LM Studio, Ollama und Alternativen wie Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox im Vergleich. Kosten, Lizenz, macOS.
+- Neuere Apple-Silicon-Apps: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Verglichene Apps:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; dazu Loci und vier neuere Apple-Silicon-Apps (Osaurus, MLX Studio, Nativ, Ekorbia), die separat geführt werden.
+- **Aktuelle Upstream-Releases:** LM Studio 0.4.32 (19 Dez. 2026) · Ollama v0.40.26 (24 Dez. 2026) · Jan v0.8.8 (28 Okt. 2026) · Open WebUI v0.14.3 (18 Dez. 2026) · oMLX v0.8.9 (23 Dez. 2026) · AnythingLLM v1.21.0 (11 Dez. 2026) · Msty Studio 3.0.3 (25 Dez. 2026) · Chatbox v1.25.2 (25 Dez. 2026).
+- Apple Silicon oder Intel; Mindest-macOS nicht genannt
+- **Aktuelle Version:** 0.4.32, 19 Dez. 2026 ([Quelle](https://lmstudio.ai/changelog/lmstudio)).
+- **Aktuelle Version:** v0.40.26, 24 Dez. 2026 ([Quelle](https://github.com/ollama/ollama/releases)).
+- **Engine:** Die Release Notes zu Ollama v0.40.0 (25 Sep. 2026) nennen: Auf Apple Silicon laufen Modellarchitekturen, die die MLX-Runtime unterstützt, automatisch auf MLX ([Release Notes](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Kontextlänge:** Die Ollama-Dokumentation legt die Standard-Kontextlänge nach verfügbarem VRAM fest, unter 24 GiB sind es 4k Token; bei abgeschnittenen langen Prompts hilft die [Dokumentation zur Kontextlänge](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx).
+- **Cloud-Modelle:** Ollama kann auch Cloud-Modelle ausführen. Damit alles auf Ihrem Mac bleibt, schalten Sie die Cloud-Funktionen mit `OLLAMA_NO_CLOUD=1` oder `disable_ollama_cloud` in `~/.ollama/server.json` ab ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Aktuelle Version:** Msty Studio 3.0.3, 25 Dez. 2026 ([Quelle](https://msty.ai/changelog)).
+- **Mac-Voraussetzung:** Die [Installationsanleitung](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) bietet je einen Build für Apple Silicon und für Intel-Macs; eine Mindestversion von macOS nennt sie nicht.
+- **Kosten:** Der Free-Tarif gilt für die private, nicht kommerzielle Nutzung; für die berufliche Nutzung ist ein kostenpflichtiger Tarif nötig ([Preise](https://msty.ai/pricing)).
+- **Aktuelle Version:** v0.14.3, 18 Dez. 2026 ([Quelle](https://github.com/open-webui/open-webui/releases)).
+- **Aktuelle Version:** v0.8.9, 23 Dez. 2026 ([Quelle](https://github.com/jundot/omlx/releases)).
+- **Mac-Voraussetzung:** Apple Silicon (M1 bis M5) und macOS 15.0 oder neuer (Projekt-README).
+- **Aktuelle Version:** v1.25.2, 25 Dez. 2026 ([Quelle](https://github.com/chatboxai/chatbox/releases)).
+- **Bezahlte Tarife:** Der Hersteller verkauft außerdem gehostete Chatbox-AI-Tarife (Free, Lite, Pro und Pro+ auf der [Preisseite](https://chatboxai.app/en/pricing)). Die Seite sagt nicht, ob lokale Modelle oder eigene API-Schlüssel einen Tarif brauchen; die Community Edition unter GPL-3.0 ist Open So
+- **Was es ist:** eine Closed-Source-App von Loci AI, Inc., die Modelle auf dem Gerät ausführt und laut Hersteller kostenlos ist. Auf dem Mac lädt sie offene Modelle herunter (die Website nennt Gemma, Qwen, Llama und Phi); ein Apple-Systemmodell ist nicht bestätigt. Sie ist im Mac App Store und als di
+- **Aktuelle Version:** Mac App Store v2.1.9, 25 Nov. 2026; Direktdownload v2.3.6 (Homebrew-Cask, aktualisiert 24 Dez. 2026, [Quelle](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 Nov. 2026 ([Quelle](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)
+- Neuere Apple-Silicon-Apps: Osaurus, MLX Studio, Nativ und Ekorbia
+- **Vier neuere Apps führen Modelle auf Macs mit Apple Silicon aus: Osaurus, MLX Studio, Nativ und Ekorbia.** Zu jeder gibt es einen PromptQuorum-Test: [Osaurus-Review](/de/power-local-llm/osaurus-ai-review), [MLX-Studio-Review](/de/power-local-llm/mlx-studio-review), [Nativ-Review](/de/power-local-ll
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Lokale MLX-Modelle, optional Cloud
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- MLX-Modelle mit lokaler API
+- [Nativ](https://runnativ.ai)
+- Offline-Chat mit lokalen MLX-Modellen
+- [Ekorbia](https://ekorbia.com)
+- Kleine Modelle auf einem 8-GB-Mac
+- Aktuelle GitHub-Releases, gelesen am 26 Dez. 2026: Osaurus 1.0.25 (22 Dez. 2026), MLX Studio v1.6.105 (25 Dez. 2026), Nativ v1.1.0 (16 Dez. 2026), Ekorbia v0.9.0 (5 Dez. 2026). Die Mac-Voraussetzungen stammen aus der README oder der Website des jeweiligen Herstellers.
+- Die Seite zu den LM-Studio-Systemanforderungen empfiehlt auf dem Mac 16 GB RAM oder mehr und nennt, dass ein Mac mit 8 GB mit kleineren Modellen funktionieren kann.
+- **Für eine bestimmte Aufgabe öffnen Sie die passende Mac-Liste.** Jede Liste unten behandelt eine Aufgabe auf dem Mac, von Diktat und Übersetzung bis zu Coding-Agenten und Bilderzeugung.
+- [Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 8 Empfehlungen, um eigene Dateien auf dem Mac zu befragen](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Beste lokale RAG-Frameworks für den Mac: 8 Empfehlungen zum Installieren und Aufbauen](/de/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Beste lokale KI-Code-Assistenten für den Mac: 8 Empfehlungen für VS Code, JetBrains, Zed und mehr](/de/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Beste lokale Coding-Agents fürs Terminal auf dem Mac: 8 Empfehlungen für die Kommandozeile unter macOS](/de/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Beste lokale KI-Agenten für den Mac: 8 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac](/de/power-local-llm/best-local-ai-agents-for-mac)
+- [Beste lokale KI-Agenten für den Mac: 8 Empfehlungen, die in Mac-Apps sehen, klicken und tippen](/de/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Beste lokale KI-Assistenten für den Mac: 8 Empfehlungen für Apple Silicon und Apple-Apps](/de/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Beste lokale KI-Notiz-Apps für den Mac: 8 Empfehlungen für Notizen, Vaults und Tagebücher](/de/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Beste lokale KI-Schreib-Apps für den Mac: 8 Empfehlungen für Autovervollständigung und E-Mails](/de/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Beste lokale KI-Suchapps für den Mac: 8 Empfehlungen zum Finden von Dateien, Notizen und Mails auf dem Mac](/de/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Beste lokale KI-Workflow-Builder für den Mac: 8 Empfehlungen zum Automatisieren auf Ihrem Mac](/de/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 8 Empfehlungen für Gespräche und Zusammenfassungen](/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Beste Offline-Diktier-Apps für den Mac: 8 Empfehlungen zum Tippen per Sprache in jeder Mac-App](/de/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Beste Offline-Speech-to-Text-Apps für den Mac: 8 Empfehlungen für Dateien, Untertitel und Live-Untertitel](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Die beste lokale TTS-Engine für Mac (2026): Was wirklich Apple Silicon nutzt](/de/power-local-llm/best-local-tts-mac)
+- [Beste lokale Voice-Cloning-Apps für den Mac: 8 Empfehlungen zum Klonen einer Stimme auf dem eigenen Mac](/de/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Beste lokale Untertitel- und Dubbing-Apps für den Mac: 8 Empfehlungen für Apple Silicon und Intel](/de/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Beste Offline-Übersetzungs-Apps für den Mac: 8 Empfehlungen für jede App, Safari und Bücher](/de/power-local-llm/best-offline-translation-apps-for-mac)
+- [Beste lokale OCR-Apps für den Mac: 8 Empfehlungen für Screenshots, Scans und PDFs](/de/power-local-llm/best-local-ocr-apps-for-mac)
+- [Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Empfehlungen nach Chip und macOS-Version](/de/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac: 8 Empfehlungen nach Chip und macOS-Version](/de/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Beste lokale Fotoverwaltung für den Mac: 8 Empfehlungen zum Suchen und Ordnen von Fotos](/de/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Beste lokale KI-Videoschnitt-Apps für den Mac: 8 Empfehlungen für Untertitel, Clips und Hochskalierung](/de/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Beste lokale KI-Musik- und Audio-Apps für den Mac: 8 Empfehlungen für Songs, Stems und Plug-ins](/de/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Beste lokale LLM-Inferenz-Engines für den Mac: 8 Empfehlungen für Apple Silicon](/de/power-local-llm/best-local-inference-engines-for-mac)
+- [Beste lokale MCP-Server für den Mac: 8 Empfehlungen für Mail, Notizen, Code und Mac-Apps](/de/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (aktuelle Version 0.4.32, 19 Dez. 2026; [Release Notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (aktuelle Version v0.40.26, 24 Dez. 2026; [Release Notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (aktuelle Version Msty Studio 3.0.3, 25 Dez. 2026; [Release Notes](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (aktuelle Version v0.14.3, 18 Dez. 2026; [Release Notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (aktuelle Version v0.8.9, 23 Dez. 2026; [Release Notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (aktuelle Version v1.25.2, 25 Dez. 2026; [Release Notes](https://github.com/chatboxai/chatbox/releases)).
+- Neuere Apple-Silicon-Apps — Osaurus ([osaurus.ai](https://osaurus.ai); [Releases](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [Releases](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [Releases](https://gith
+- Ollama-Engine und Einstellungen — [Release Notes v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX auf Apple Silicon), [Dokumentation zur Kontextlänge](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md
+- Preis- und Installationsseiten — [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work), [Msty-Preise](https://msty.ai/pricing), [Msty-Installationsanleitung](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox-Preise](https://chatboxai.app/en/pricing
+- Welches ist das beste lokale LLM für den Mac?
+- Das hängt vom Arbeitsspeicher ab, nicht von der App. Als Richtwert nennt die Jan-README etwa 8 GB RAM für 3B-Modelle, 16 GB für 7B-Modelle und 32 GB für 13B-Modelle. Installieren Sie zuerst LM Studio oder Ollama und wählen Sie dann ein passendes Modell; der Leitfaden „Beste Ollama-Modelle für Apple 
+- Wie führt man am besten ein lokales LLM auf dem Mac aus?
+- Für die meisten ist LM Studio der einfachste Weg: App installieren, darin ein kleines Modell herunterladen und losschreiben. Wer das Terminal bevorzugt, installiert Ollama mit `brew install ollama` oder über das Disk-Image und startet ein Modell mit `ollama run` und einem Modellnamen. LM Studio brau
+- Nutzt Ollama auf dem Mac MLX?
+- Auf Apple Silicon ja, für unterstützte Modelle. Laut den Release Notes zu Ollama v0.40.0 (25 Sep. 2026) laufen Modellarchitekturen, die die MLX-Runtime unterstützt, automatisch auf MLX. PromptQuorum hat den Geschwindigkeitsunterschied nicht gemessen. Intel-Macs führen Ollama nur auf der CPU aus.
+- Mac ローカルLLMおすすめアプリ2026年版：LM Studio、Ollamaと代替アプリを比較
+- Mac ローカルLLMおすすめ2026：LM Studio他
+- Mac向けローカルLLMアプリのおすすめを比較：LM Studio、Ollama、Jan、Msty、AnythingLLMほか。費用、ライセンス、macOS要件、おすすめの用途を整理します。
+- **ほとんどのMacユーザーには、LM Studio（無料のGUIアプリ、Apple Silicon、macOS 14以降）に小さなモデルを入れる方法がおすすめです。コマンドラインとローカルAPIが欲しいならOllama、オープンソースのチャットアプリならJanを選びましょう。** AnythingLLM、Open WebUI、Msty、oMLX、Chatboxは、文書、ブラウザ、複数モデル、Apple MLX、軽量クライアントの用途をカバーします。
+- Apple Silicon向けの新しめのアプリ：Osaurus、MLX Studio、Nativ、Ekorbia
+- **比較したアプリ：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox。これとは別に、Lociと新しめのApple Siliconアプリ4本（Osaurus、MLX Studio、Nativ、Ekorbia）も掲載。
+- **最新の上流リリース：** LM Studio 0.4.32（2026年12月19日）・Ollama v0.40.26（2026年12月24日）・Jan v0.8.8（2026年10月28日）・Open WebUI v0.14.3（2026年12月18日）・oMLX v0.8.9（2026年12月23日）・AnythingLLM v1.21.0（2026年12月11日）・Msty Studio 3.0.3（2026年12月25日）・Chatbox v1.25.2（2026年12月25日）。
+- Apple Silicon版・Intel版（最低macOS未記載）
+- **最新リリース：** 0.4.32、2026年12月19日（[出典](https://lmstudio.ai/changelog/lmstudio)）。
+- **最新リリース：** v0.40.26、2026年12月24日（[出典](https://github.com/ollama/ollama/releases)）。
+- **エンジン：** Ollama v0.40.0のリリースノート（2026年9月25日）によると、Apple Siliconでは、MLXランタイムが対応するモデルアーキテクチャは自動的にMLXで動作します（[リリースノート](https://github.com/ollama/ollama/releases/tag/v0.40.0)）。
+- **コンテキスト長：** Ollamaのドキュメントでは、既定のコンテキスト長を利用可能なVRAMで決めており、24 GiB未満では4kトークンです。長いプロンプトが切れる場合は[コンテキスト長のドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)を参照してください。
+- **クラウドモデル：** Ollamaはクラウドモデルも実行できます。すべてをMac上に留めるには、`OLLAMA_NO_CLOUD=1`または`~/.ollama/server.json`の`disable_ollama_cloud`でクラウド機能をオフにします（[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。
+- **最新リリース：** Msty Studio 3.0.3、2026年12月25日（[出典](https://msty.ai/changelog)）。
+- **Macの要件：** [インストールガイド](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)にはApple Silicon用とIntel Mac用のビルドがあり、最低限のmacOSバージョンは記載されていません。
+- **費用：** Freeプランは個人の非商用利用向けで、業務での利用には有料プランが必要です（[料金](https://msty.ai/pricing)）。
+- **最新リリース：** v0.14.3、2026年12月18日（[出典](https://github.com/open-webui/open-webui/releases)）。
+- **最新リリース：** v0.8.9、2026年12月23日（[出典](https://github.com/jundot/omlx/releases)）。
+- **Macの要件：** Apple Silicon（M1〜M5）とmacOS 15.0以降（プロジェクトのREADME）。
+- **最新リリース：** v1.25.2、2026年12月25日（[出典](https://github.com/chatboxai/chatbox/releases)）。
+- **有料プラン：** 開発元はホスト型のChatbox AIプラン（[料金ページ](https://chatboxai.app/en/pricing)にFree、Lite、Pro、Pro+）も販売しています。ローカルモデルや自分のAPIキーの利用にプランが必要かどうかは、このページに記載がありません。GPL-3.0のCommunity Editionはオープンソースです。
+- **概要：** Loci AI, Inc.のクローズドソースアプリで、モデルを端末上で実行し、開発元によれば無料です。Macではオープンモデルをダウンロードして使い（サイトにはGemma、Qwen、Llama、Phiが挙がっています）、Appleのシステム基盤モデルは未確認です。Mac App Storeと[askloci.ai](https://askloci.ai)からの直接ダウンロードで入手できます。
+- **最新リリース：** Mac App Store v2.1.9（2026年11月25日）、直接ダウンロード版v2.3.6（Homebrew Cask、2026年12月24日更新、[出典](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)）、iOS v1.3.45（2026年11月25日）（[出典](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- Apple Silicon向けの新しめのアプリ：Osaurus、MLX Studio、Nativ、Ekorbia
+- **Apple Silicon搭載Macでモデルを動かす新しめのアプリが4本あります：Osaurus、MLX Studio、Nativ、Ekorbia。** いずれもPromptQuorumのレビューがあります：[Osaurusレビュー](/ja/power-local-llm/osaurus-ai-review)、[MLX Studioレビュー](/ja/power-local-llm/mlx-studio-review)、[Nativレビュー](/ja/power-local-llm/nativ-review)、[Ekorbiaレビュー](/ja/power-local-llm/ekorb
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon、macOS 15.5以降
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon（M1〜M5）、macOS 14.5以降
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 最新のGitHubリリース（2026年12月26日確認）：Osaurus 1.0.25（2026年12月22日）、MLX Studio v1.6.105（2026年12月25日）、Nativ v1.1.0（2026年12月16日）、Ekorbia v0.9.0（2026年12月5日）。Macの要件は各開発元のREADMEまたはサイトによります。
+- LM Studioのシステム要件ページは、Macで16 GB以上のRAMを推奨しており、8 GBのMacでは小さめのモデルなら動く場合があると説明しています。
+- **特定の用途には、その用途のMac向けリストを開いてください。** 以下の各リストは、音声入力や翻訳からコーディングエージェント、画像生成まで、Macでの1つの作業を扱います。
+- [Mac向けローカルAIドキュメントチャットアプリおすすめ8選：Macで自分のPDFやファイルに質問](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac向けローカルRAGフレームワークおすすめ8選：インストールして土台にできるもの](/ja/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Macで使えるローカルAIコードアシスタントおすすめ8選：VS Code・JetBrains・Zedなど](/ja/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Mac向けターミナル型コーディングエージェントおすすめ8選：ローカルモデルで使うコマンドライン](/ja/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac向けローカルAIエージェントおすすめ8選：Mac上で複数ステップの作業を任せる](/ja/power-local-llm/best-local-ai-agents-for-mac)
+- [ローカルAIでMacを操作するエージェントおすすめ8選：Macアプリの画面を見てクリック・入力](/ja/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac向けローカルAIパーソナルアシスタントおすすめ8選：AppleシリコンとAppleアプリに合うもの](/ja/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac向けローカルAIノートアプリおすすめ8選：メモ、Vault、日記で選ぶ](/ja/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac向けローカルAI文章作成アプリおすすめ8選｜入力補完・校正・メール](/ja/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac向けローカルAI検索アプリおすすめ8選：ファイル・メモ・メールをMacの中で探す](/ja/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac向けローカルAIワークフロー作成ツールおすすめ8選：Macでタスクを自動化する](/ja/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac向けローカルAI議事録アプリのおすすめ8選：通話の録音と要約](/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac向けオフライン音声入力アプリおすすめ8選：どのMacアプリにも声で入力できる](/ja/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac向けベストなローカルTTSエンジン(2026):実際にApple Siliconを使うのはどれか](/ja/power-local-llm/best-local-tts-mac)
+- [Mac向けローカル音声クローンアプリおすすめ8選：自分のMacで声をクローンする](/ja/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mac向け字幕・吹き替えアプリおすすめ8選｜Appleシリコン・Intel別に選ぶ動画翻訳](/ja/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mac向けオフライン翻訳アプリおすすめ8選：選択テキスト・Safari・書籍・音声](/ja/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac向けローカルOCRアプリおすすめ8選：スクリーンショット・スキャン・PDFを文字に](/ja/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ](/ja/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac向けローカルAI写真編集・高画質化アプリおすすめ8選：チップとmacOSのバージョンで選ぶ](/ja/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac向けローカルAI写真管理アプリおすすめ8選：写真の検索と整理](/ja/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac向けローカルAI動画編集アプリおすすめ8選：字幕・クリップ・アップスケール](/ja/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mac向けローカルAI音楽・オーディオアプリおすすめ8選｜作曲・ステム分離・プラグイン](/ja/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mac向けローカルLLM推論エンジンのおすすめ8選：Apple Siliconでの選び方](/ja/power-local-llm/best-local-inference-engines-for-mac)
+- [Mac向けローカルMCPサーバーおすすめ8選：メール・メモ・コード・Macアプリをつなぐ](/ja/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)（最新リリース0.4.32、2026年12月19日、[リリースノート](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama — [ollama.com](https://ollama.com)（最新リリースv0.40.26、2026年12月24日、[リリースノート](https://github.com/ollama/ollama/releases)）。
+- Msty — [msty.ai](https://msty.ai)（最新リリースMsty Studio 3.0.3、2026年12月25日、[リリースノート](https://msty.ai/changelog)）。
+- Open WebUI — [openwebui.com](https://openwebui.com)（最新リリースv0.14.3、2026年12月18日、[リリースノート](https://github.com/open-webui/open-webui/releases)）。
+- oMLX — [omlx.ai](https://omlx.ai)（最新リリースv0.8.9、2026年12月23日、[リリースノート](https://github.com/jundot/omlx/releases)）。
+- Chatbox — [chatboxai.app](https://chatboxai.app)（最新リリースv1.25.2、2026年12月25日、[リリースノート](https://github.com/chatboxai/chatbox/releases)）。
+- Apple Silicon向けの新しめのアプリ — Osaurus ([osaurus.ai](https://osaurus.ai); [リリース](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [リリース](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [リリース](https://github.com/Neywa-L
+- Ollamaのエンジンと設定 — [v0.40.0のリリースノート](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple SiliconでのMLX), [コンテキスト長のドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (クラウド機能のオフ).
+- 料金・インストールのページ — [LM Studio：業務利用も無料](https://lmstudio.ai/blog/free-for-work), [Mstyの料金](https://msty.ai/pricing), [Mstyのインストールガイド](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatboxの料金](https://chatboxai.app/en/pricing).
+- アプリではなくメモリで決まります。目安として、JanのREADMEは3Bモデルに約8 GB、7Bモデルに16 GB、13Bモデルに32 GBのRAMを挙げています。まずLM StudioかOllamaを入れ、メモリに収まるモデルを選んでください。「Apple Silicon向けOllamaモデルのおすすめ」のガイドに、メモリ別のモデルがあります。
+- ほとんどの人にはLM Studioが簡単です。アプリを入れ、その中で小さなモデルをダウンロードし、チャットを始めます。ターミナルを使うなら、`brew install ollama`またはディスクイメージでOllamaを入れ、`ollama run`にモデル名を続けてモデルを起動します。LM StudioはApple Siliconが必要で、OllamaはIntel Macでも動きますが、CPUのみです。
+- Apple Siliconでは、対応モデルについて使います。Ollama v0.40.0のリリースノート（2026年9月25日）によると、MLXランタイムが対応するモデルアーキテクチャは自動的にMLXで動作します。速度の差はPromptQuorumでは測定していません。Intel MacではOllamaはCPUのみで動作します。
+- Meilleures apps LLM locales pour Mac en 2026 : LM Studio, Ollama et alternatives
+- LLM local sur Mac 2026 : LM Studio, Ollama et alternatives
+- Comparez les apps LLM locales pour Mac : LM Studio, Ollama et alternatives (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coût, licence, macOS.
+- Apps Apple Silicon plus récentes : Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps comparées :** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox ; plus Loci et quatre apps Apple Silicon plus récentes (Osaurus, MLX Studio, Nativ, Ekorbia), présentées à part.
+- **Dernières versions amont :** LM Studio 0.4.32 (19 déc. 2026) · Ollama v0.40.26 (24 déc. 2026) · Jan v0.8.8 (28 oct. 2026) · Open WebUI v0.14.3 (18 déc. 2026) · oMLX v0.8.9 (23 déc. 2026) · AnythingLLM v1.21.0 (11 déc. 2026) · Msty Studio 3.0.3 (25 déc. 2026) · Chatbox v1.25.2 (25 déc. 2026).
+- Apple Silicon ou Intel ; macOS minimum non indiqué
+- **Dernière version :** 0.4.32, 19 déc. 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Dernière version :** v0.40.26, 24 déc. 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Moteur :** les notes de version d’Ollama v0.40.0 (25 sept. 2026) indiquent que, sur Apple Silicon, les architectures de modèles prises en charge par le runtime MLX s’exécutent automatiquement sur MLX ([notes de version](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Longueur de contexte :** la documentation d’Ollama fixe la longueur de contexte par défaut selon la VRAM disponible, 4k tokens en dessous de 24 GiB ; si de longs prompts sont tronqués, consultez la [documentation sur la longueur de contexte](https://github.com/ollama/ollama/blob/main/docs/context-
+- **Modèles cloud :** Ollama peut aussi exécuter des modèles cloud. Pour que tout reste sur votre Mac, désactivez les fonctions cloud avec `OLLAMA_NO_CLOUD=1` ou `disable_ollama_cloud` dans `~/.ollama/server.json` ([FAQ d’Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Dernière version :** Msty Studio 3.0.3, 25 déc. 2026 ([source](https://msty.ai/changelog)).
+- **Configuration Mac :** le [guide d’installation](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) propose une version pour Apple Silicon et une pour les Mac Intel ; il n’indique aucune version minimale de macOS.
+- **Coût :** l’offre Free est réservée à un usage personnel non commercial ; un usage professionnel demande une offre payante ([tarifs](https://msty.ai/pricing)).
+- **Dernière version :** v0.14.3, 18 déc. 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Dernière version :** v0.8.9, 23 déc. 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Configuration Mac :** Apple Silicon (M1 à M5) et macOS 15.0 ou plus récent (README du projet).
+- **Dernière version :** v1.25.2, 25 déc. 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Offres payantes :** l’éditeur vend aussi des offres Chatbox AI hébergées (Free, Lite, Pro et Pro+ sur sa [page de tarifs](https://chatboxai.app/en/pricing)). Cette page ne dit pas si les modèles locaux ou vos propres clés d’API nécessitent une offre ; la Community Edition sous GPL-3.0 est open sou
+- **Ce que c’est :** une app à code fermé de Loci AI, Inc. qui exécute les modèles sur l’appareil et qui est gratuite selon l’éditeur. Sur Mac, elle télécharge des modèles ouverts (le site cite Gemma, Qwen, Llama et Phi) ; le modèle système d’Apple n’est pas confirmé. Elle est disponible sur le Mac Ap
+- **Dernière version :** Mac App Store v2.1.9, 25 nov. 2026 ; téléchargement direct v2.3.6 (cask Homebrew mis à jour le 24 déc. 2026, [source](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)) ; iOS v1.3.45, 25 nov. 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6
+- Apps Apple Silicon plus récentes : Osaurus, MLX Studio, Nativ et Ekorbia
+- **Quatre apps plus récentes exécutent des modèles sur les Mac Apple Silicon : Osaurus, MLX Studio, Nativ et Ekorbia.** Chacune a un test PromptQuorum : [test d’Osaurus](/fr/power-local-llm/osaurus-ai-review), [test de MLX Studio](/fr/power-local-llm/mlx-studio-review), [test de Nativ](/fr/power-loca
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modèles MLX locaux, cloud en option
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modèles MLX avec API locale
+- [Nativ](https://runnativ.ai)
+- Chat hors ligne avec modèles MLX locaux
+- [Ekorbia](https://ekorbia.com)
+- Petits modèles sur un Mac de 8 Go
+- Dernières versions GitHub, lues le 26 déc. 2026 : Osaurus 1.0.25 (22 déc. 2026), MLX Studio v1.6.105 (25 déc. 2026), Nativ v1.1.0 (16 déc. 2026), Ekorbia v0.9.0 (5 déc. 2026). La configuration Mac vient du README ou du site de chaque éditeur.
+- La page des exigences système de LM Studio recommande 16 Go de RAM ou plus sur un Mac et indique qu’un Mac de 8 Go peut fonctionner avec des modèles plus petits.
+- **Pour un usage précis, ouvrez la liste Mac correspondante.** Chaque liste ci-dessous couvre une tâche sur Mac, de la dictée et de la traduction aux agents de code et à la génération d’images.
+- [Meilleures applis locales pour discuter avec ses documents sur Mac : 8 choix pour interroger ses fichiers sur un Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Meilleurs frameworks RAG locaux pour Mac : 8 choix à installer et sur lesquels construire](/fr/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Meilleurs assistants de code IA locaux pour Mac : 8 choix pour VS Code, JetBrains, Zed et plus](/fr/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Meilleurs agents de codage locaux en terminal pour Mac : 8 choix pour la ligne de commande sous macOS](/fr/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Meilleurs agents IA locaux pour Mac : 8 choix pour des tâches en plusieurs étapes sur votre Mac](/fr/power-local-llm/best-local-ai-agents-for-mac)
+- [Meilleurs agents d’IA locale pour piloter un Mac : 8 choix qui voient, cliquent et tapent dans les apps Mac](/fr/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Meilleurs assistants personnels d’IA locale pour Mac : 8 choix pour Apple silicon et les apps Apple](/fr/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Meilleures applications de notes avec IA locale pour Mac : 8 choix pour notes, coffres et journaux](/fr/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Meilleures applications d’écriture avec IA locale pour Mac : 8 choix pour la saisie assistée et les e-mails](/fr/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Meilleures applications de recherche IA locale pour Mac : 8 choix pour retrouver fichiers, notes et e-mails sur un Mac](/fr/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Meilleurs outils de workflow IA locale pour Mac : 8 choix pour automatiser des tâches sur votre Mac](/fr/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Meilleures applications d’IA locale pour notes de réunion sur Mac : 8 choix pour les appels et les résumés](/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Meilleures applications de dictée vocale hors ligne pour Mac : 8 choix pour saisir à la voix dans n’importe quelle appli](/fr/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Meilleures applications de transcription hors ligne pour Mac : 8 choix pour fichiers, sous-titres et sous-titres en direct](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Meilleur moteur TTS local pour Mac (2026) : ce qui utilise vraiment Apple Silicon](/fr/power-local-llm/best-local-tts-mac)
+- [Meilleures applications de clonage de voix pour Mac : 8 choix pour cloner une voix sur votre propre Mac](/fr/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Meilleures applications de sous-titrage et de doublage pour Mac : 8 choix pour Apple silicon et Intel](/fr/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Meilleures applications de traduction hors ligne pour Mac : 8 choix pour toute application, Safari et les livres](/fr/power-local-llm/best-offline-translation-apps-for-mac)
+- [Meilleures applications OCR locales pour Mac : 8 choix pour captures d’écran, scans et PDF](/fr/power-local-llm/best-local-ocr-apps-for-mac)
+- [Meilleures applications locales de génération d’images pour Mac : 8 choix selon la puce et macOS](/fr/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Meilleures applications locales de retouche photo et d’upscaling pour Mac : 8 choix selon la puce et macOS](/fr/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Meilleures photothèques IA locales pour Mac : 8 choix pour rechercher et classer vos photos](/fr/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Meilleures applications de montage vidéo avec IA locale pour Mac : 8 choix pour sous-titres, clips et agrandissement](/fr/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Meilleures applications de musique et d’audio en IA locale pour Mac : 8 choix pour chansons, stems et plug-ins](/fr/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Meilleurs moteurs d’inférence LLM en local pour Mac : 8 choix pour Apple Silicon](/fr/power-local-llm/best-local-inference-engines-for-mac)
+- [Meilleurs serveurs MCP locaux pour Mac : 8 choix pour le courrier, les notes, le code et les apps Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (dernière version 0.4.32, 19 déc. 2026 ; [notes de version](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (dernière version v0.40.26, 24 déc. 2026 ; [notes de version](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (dernière version Msty Studio 3.0.3, 25 déc. 2026 ; [notes de version](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (dernière version v0.14.3, 18 déc. 2026 ; [notes de version](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (dernière version v0.8.9, 23 déc. 2026 ; [notes de version](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (dernière version v1.25.2, 25 déc. 2026 ; [notes de version](https://github.com/chatboxai/chatbox/releases)).
+- Apps Apple Silicon plus récentes — Osaurus ([osaurus.ai](https://osaurus.ai); [versions](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versions](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versions](https
+- Moteur et réglages d’Ollama — [notes de version v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX sur Apple Silicon), [documentation sur la longueur de contexte](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/d
+- Pages de tarifs et d’installation — [LM Studio : gratuit pour le travail](https://lmstudio.ai/blog/free-for-work), [tarifs Msty](https://msty.ai/pricing), [guide d’installation de Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [tarifs Chatbox](https://chatboxai.app/en/pri
+- Quel est le meilleur LLM local pour Mac ?
+- Cela dépend de votre mémoire, pas de l’app. Comme repère, le README de Jan indique environ 8 Go de RAM pour les modèles 3B, 16 Go pour les modèles 7B et 32 Go pour les modèles 13B. Installez d’abord LM Studio ou Ollama, puis choisissez un modèle adapté ; le guide « Meilleurs modèles Ollama pour Appl
+- Quelle est la meilleure façon d’exécuter un LLM local sur Mac ?
+- Pour la plupart des gens, LM Studio : installez l’app, téléchargez-y un petit modèle et commencez à discuter. Si vous préférez le terminal, installez Ollama avec `brew install ollama` ou l’image disque, puis lancez un modèle avec `ollama run` suivi du nom du modèle. LM Studio exige Apple Silicon ; O
+- Ollama utilise-t-il MLX sur Mac ?
+- Sur Apple Silicon, oui, pour les modèles pris en charge. Les notes de version d’Ollama v0.40.0 (25 sept. 2026) indiquent que les architectures prises en charge par le runtime MLX s’exécutent automatiquement sur MLX. PromptQuorum n’a pas mesuré la différence de vitesse. Les Mac Intel exécutent Ollama
+- 2026年Mac本地LLM应用推荐：LM Studio、Ollama及替代方案对比
+- Mac本地LLM推荐2026：LM Studio、Ollama
+- 对比Mac本地LLM应用：LM Studio、Ollama及Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox等替代方案。费用、许可证与macOS要求。
+- 较新的Apple Silicon应用：Osaurus、MLX Studio、Nativ、Ekorbia
+- **对比的应用：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox；另外单独列出Loci和四款较新的Apple Silicon应用（Osaurus、MLX Studio、Nativ、Ekorbia）。
+- **最新上游版本：** LM Studio 0.4.32（2026年12月19日）· Ollama v0.40.26（2026年12月24日）· Jan v0.8.8（2026年10月28日）· Open WebUI v0.14.3（2026年12月18日）· oMLX v0.8.9（2026年12月23日）· AnythingLLM v1.21.0（2026年12月11日）· Msty Studio 3.0.3（2026年12月25日）· Chatbox v1.25.2（2026年12月25日）。
+- Apple Silicon或Intel版；未列出最低macOS
+- **最新版本：** 0.4.32，2026年12月19日（[来源](https://lmstudio.ai/changelog/lmstudio)）。
+- **最新版本：** v0.40.26，2026年12月24日（[来源](https://github.com/ollama/ollama/releases)）。
+- **引擎：** Ollama v0.40.0发布说明（2026年9月25日）称，在Apple Silicon上，MLX运行时支持的模型架构会自动在MLX上运行（[发布说明](https://github.com/ollama/ollama/releases/tag/v0.40.0)）。
+- **上下文长度：** Ollama文档按可用显存（VRAM）设定默认上下文长度，低于24 GiB时为4k令牌；如果长提示词被截断，请查看[上下文长度文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)。
+- **云端模型：** Ollama也能运行云端模型。若要让一切都留在你的Mac上，请用`OLLAMA_NO_CLOUD=1`或`~/.ollama/server.json`中的`disable_ollama_cloud`关闭云功能（[Ollama常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。
+- **最新版本：** Msty Studio 3.0.3，2026年12月25日（[来源](https://msty.ai/changelog)）。
+- **Mac要求：** [安装指南](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)提供Apple Silicon版和Intel Mac版安装包，未列出最低macOS版本。
+- **费用：** Free方案仅限个人非商业使用；专业用途需要付费方案（[定价](https://msty.ai/pricing)）。
+- **最新版本：** v0.14.3，2026年12月18日（[来源](https://github.com/open-webui/open-webui/releases)）。
+- **最新版本：** v0.8.9，2026年12月23日（[来源](https://github.com/jundot/omlx/releases)）。
+- **Mac要求：** Apple Silicon（M1至M5）和macOS 15.0或更高版本（项目README）。
+- **最新版本：** v1.25.2，2026年12月25日（[来源](https://github.com/chatboxai/chatbox/releases)）。
+- **付费方案：** 开发者还销售托管的Chatbox AI方案（[定价页](https://chatboxai.app/en/pricing)列出Free、Lite、Pro和Pro+）。该页面没有说明使用本地模型或自己的API密钥是否需要方案；GPL-3.0的社区版是开源的。
+- **简介：** Loci AI, Inc.的闭源应用，在设备上运行模型，据开发者称免费。在Mac上下载使用开放模型（官网列出Gemma、Qwen、Llama和Phi），Apple系统基础模型尚未得到证实。可通过Mac App Store获取，也可从[askloci.ai](https://askloci.ai)直接下载。
+- **最新版本：** Mac App Store v2.1.9，2026年11月25日；直接下载版v2.3.6（Homebrew cask，2026年12月24日更新，[来源](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)）；iOS v1.3.45，2026年11月25日（[来源](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- 较新的Apple Silicon应用：Osaurus、MLX Studio、Nativ和Ekorbia
+- **有四款较新的应用可在Apple Silicon Mac上运行模型：Osaurus、MLX Studio、Nativ和Ekorbia。** 每款都有PromptQuorum评测：[Osaurus评测](/zh/power-local-llm/osaurus-ai-review)、[MLX Studio评测](/zh/power-local-llm/mlx-studio-review)、[Nativ评测](/zh/power-local-llm/nativ-review)、[Ekorbia评测](/zh/power-local-llm/ekorbia-review)。以下信息来自各开发者的官网
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon，macOS 15.5+
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon（M1–M5），macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 最新GitHub版本（2026年12月26日读取）：Osaurus 1.0.25（2026年12月22日）、MLX Studio v1.6.105（2026年12月25日）、Nativ v1.1.0（2026年12月16日）、Ekorbia v0.9.0（2026年12月5日）。Mac要求来自各开发者的README或官网。
+- LM Studio系统要求页面建议Mac配备16 GB或更多内存，并称8 GB的Mac搭配较小的模型可能可用。
+- **需要某项具体用途时，请打开对应的Mac榜单。** 下面每个榜单涵盖Mac上的一项任务，从听写和翻译到编程代理和图像生成。
+- [Mac 本地 AI 文档对话应用推荐：8 款可在 Mac 上向自己的 PDF 和文件提问的应用](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac 本地 RAG 框架推荐：8 个可安装并在其上构建的选择](/zh/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Mac 上最好的本地 AI 代码助手：适用于 VS Code、JetBrains、Zed 等的 8 款推荐](/zh/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [最佳 Mac 本地终端编程智能体：8款适合 macOS 命令行的推荐](/zh/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac 本地 AI 智能体推荐：8 款可在 Mac 上完成多步骤任务的应用](/zh/power-local-llm/best-local-ai-agents-for-mac)
+- [本地AI操控Mac的智能体推荐：8款能看屏幕、点击和输入的Mac智能体](/zh/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac 本地 AI 个人助手推荐：适配 Apple 芯片和苹果应用的 8 款精选](/zh/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac 本地 AI 笔记应用推荐：按笔记、Vault 和日记挑选的 8 款](/zh/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac 本地 AI 写作应用推荐：8 款适合输入补全与写邮件的选择](/zh/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac 本地 AI 搜索应用推荐 8 款：在 Mac 上找文件、笔记和邮件](/zh/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac 本地 AI 工作流构建工具推荐：8 款在 Mac 上自动化任务的选择](/zh/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac 本地 AI 会议纪要应用推荐：8 款通话录音与摘要应用](/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac 离线语音听写应用推荐：8 款可在任意 Mac 应用中语音输入的选择](/zh/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac 最佳本地 TTS 引擎(2026):哪个真正用上了 Apple Silicon](/zh/power-local-llm/best-local-tts-mac)
+- [Mac 最佳本地声音克隆应用：在自己的 Mac 上克隆声音的 8 款推荐](/zh/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mac 最佳字幕与配音应用：8款适合 Apple 芯片和 Intel 的视频字幕、翻译配音工具](/zh/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mac 离线翻译软件推荐：8 款适合划词、截图、Safari、书籍和实时语音的应用](/zh/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac 本地 OCR 应用推荐：截图、扫描件和 PDF 的 8 款选择](/zh/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择](/zh/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac 本地 AI 照片编辑与放大应用推荐：按芯片和 macOS 版本选出 8 款](/zh/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac本地AI照片管理应用推荐：8款整理与搜索照片的工具](/zh/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac 本地 AI 视频剪辑应用推荐：8 款适合字幕、短片和画质放大的选择](/zh/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mac 本地AI音乐与音频应用推荐：8款适合作曲、分轨和插件的选择](/zh/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 8 款选择](/zh/power-local-llm/best-local-inference-engines-for-mac)
+- [Mac 本地 MCP 服务器推荐：8 款适合邮件、笔记、代码和 Mac 应用的选择](/zh/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio——[lmstudio.ai](https://lmstudio.ai)（最新版本0.4.32，2026年12月19日；[发布说明](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama——[ollama.com](https://ollama.com)（最新版本v0.40.26，2026年12月24日；[发布说明](https://github.com/ollama/ollama/releases)）。
+- Msty——[msty.ai](https://msty.ai)（最新版本Msty Studio 3.0.3，2026年12月25日；[发布说明](https://msty.ai/changelog)）。
+- Open WebUI——[openwebui.com](https://openwebui.com)（最新版本v0.14.3，2026年12月18日；[发布说明](https://github.com/open-webui/open-webui/releases)）。
+- oMLX——[omlx.ai](https://omlx.ai)（最新版本v0.8.9，2026年12月23日；[发布说明](https://github.com/jundot/omlx/releases)）。
+- Chatbox——[chatboxai.app](https://chatboxai.app)（最新版本v1.25.2，2026年12月25日；[发布说明](https://github.com/chatboxai/chatbox/releases)）。
+- 较新的Apple Silicon应用 — Osaurus ([osaurus.ai](https://osaurus.ai); [发布页](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [发布页](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [发布页](https://github.com/Neywa-Labs/nati
+- Ollama的引擎与设置 — [v0.40.0发布说明](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple Silicon上的MLX), [上下文长度文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (关闭云功能).
+- 定价与安装页面 — [LM Studio：工作使用免费](https://lmstudio.ai/blog/free-for-work), [Msty定价](https://msty.ai/pricing), [Msty安装指南](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox定价](https://chatboxai.app/en/pricing).
+- 取决于内存，而不是应用。作为起点，Jan的README列出：3B模型约需8 GB内存，7B模型需16 GB，13B模型需32 GB。先安装LM Studio或Ollama，再选一个装得下的模型；《Apple Silicon上最佳Ollama模型》指南按内存大小列出模型。
+- 对大多数人来说是LM Studio：安装应用，在其中下载一个小模型，然后开始聊天。如果你更喜欢终端，用`brew install ollama`或磁盘映像安装Ollama，再用`ollama run`加模型名启动模型。LM Studio需要Apple Silicon；Ollama也能在Intel Mac上运行，但仅使用CPU。
+- 在Apple Silicon上，受支持的模型会使用。Ollama v0.40.0发布说明（2026年9月25日）称，MLX运行时支持的模型架构会自动在MLX上运行。PromptQuorum没有测量速度差异。Intel Mac上的Ollama仅使用CPU。
+- Las mejores apps de LLM local para Mac en 2026: LM Studio, Ollama y alternativas
+- LLM local en Mac 2026: LM Studio, Ollama y alternativas
+- Compara apps de LLM local para Mac: LM Studio, Ollama y alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coste, licencia y macOS.
+- alternativas a ollama mac
+- Apps recientes para Apple Silicon: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps comparadas:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; además, Loci y cuatro apps recientes para Apple Silicon (Osaurus, MLX Studio, Nativ, Ekorbia), que se presentan aparte.
+- **Últimas versiones originales:** LM Studio 0.4.32 (19 dic 2026) · Ollama v0.40.26 (24 dic 2026) · Jan v0.8.8 (28 oct 2026) · Open WebUI v0.14.3 (18 dic 2026) · oMLX v0.8.9 (23 dic 2026) · AnythingLLM v1.21.0 (11 dic 2026) · Msty Studio 3.0.3 (25 dic 2026) · Chatbox v1.25.2 (25 dic 2026).
+- Apple Silicon o Intel; macOS mínimo no indicado
+- **Última versión:** 0.4.32, 19 dic 2026 ([fuente](https://lmstudio.ai/changelog/lmstudio)).
+- **Última versión:** v0.40.26, 24 dic 2026 ([fuente](https://github.com/ollama/ollama/releases)).
+- **Motor:** las notas de la versión v0.40.0 de Ollama (25 sep 2026) indican que, en Apple Silicon, las arquitecturas de modelo compatibles con el runtime MLX se ejecutan automáticamente en MLX ([notas de la versión](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Longitud de contexto:** la documentación de Ollama fija la longitud de contexto predeterminada según la VRAM disponible, 4k tokens por debajo de 24 GiB; si se cortan prompts largos, consulta la [documentación sobre longitud de contexto](https://github.com/ollama/ollama/blob/main/docs/context-lengt
+- **Modelos en la nube:** Ollama también puede ejecutar modelos en la nube. Para que todo quede en tu Mac, desactiva las funciones en la nube con `OLLAMA_NO_CLOUD=1` o `disable_ollama_cloud` en `~/.ollama/server.json` ([preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/fa
+- **Última versión:** Msty Studio 3.0.3, 25 dic 2026 ([fuente](https://msty.ai/changelog)).
+- **Requisito de Mac:** la [guía de instalación](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) ofrece una versión para Apple Silicon y otra para Mac Intel; no indica una versión mínima de macOS.
+- **Coste:** el plan Free es para uso personal no comercial; el uso profesional requiere un plan de pago ([precios](https://msty.ai/pricing)).
+- **Última versión:** v0.14.3, 18 dic 2026 ([fuente](https://github.com/open-webui/open-webui/releases)).
+- **Última versión:** v0.8.9, 23 dic 2026 ([fuente](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) y macOS 15.0 o posterior (README del proyecto).
+- **Última versión:** v1.25.2, 25 dic 2026 ([fuente](https://github.com/chatboxai/chatbox/releases)).
+- **Planes de pago:** el creador también vende planes alojados de Chatbox AI (Free, Lite, Pro y Pro+ en su [página de precios](https://chatboxai.app/en/pricing)). Esa página no indica si los modelos locales o tus propias claves de API necesitan un plan; la Community Edition bajo GPL-3.0 es de código a
+- **Qué es:** una app de código cerrado de Loci AI, Inc. que ejecuta los modelos en el dispositivo y es gratuita según el fabricante. En Mac descarga modelos abiertos (el sitio cita Gemma, Qwen, Llama y Phi); el modelo de sistema de Apple no está confirmado. Está disponible en el Mac App Store y como 
+- **Última versión:** Mac App Store v2.1.9, 25 nov 2026; descarga directa v2.3.6 (cask de Homebrew actualizado el 24 dic 2026, [fuente](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 nov 2026 ([fuente](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318
+- Apps recientes para Apple Silicon: Osaurus, MLX Studio, Nativ y Ekorbia
+- **Cuatro apps recientes ejecutan modelos en Mac con Apple Silicon: Osaurus, MLX Studio, Nativ y Ekorbia.** Cada una tiene una reseña de PromptQuorum: [reseña de Osaurus](/es/power-local-llm/osaurus-ai-review), [reseña de MLX Studio](/es/power-local-llm/mlx-studio-review), [reseña de Nativ](/es/power
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modelos MLX locales, nube opcional
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modelos MLX con API local
+- [Nativ](https://runnativ.ai)
+- Chat sin conexión con modelos MLX
+- [Ekorbia](https://ekorbia.com)
+- Modelos pequeños en un Mac de 8 GB
+- Últimas versiones de GitHub, leídas el 26 dic 2026: Osaurus 1.0.25 (22 dic 2026), MLX Studio v1.6.105 (25 dic 2026), Nativ v1.1.0 (16 dic 2026), Ekorbia v0.9.0 (5 dic 2026). Los requisitos de Mac proceden del README o del sitio de cada creador.
+- La página de requisitos del sistema de LM Studio recomienda 16 GB de RAM o más en un Mac y señala que un Mac de 8 GB puede funcionar con modelos más pequeños.
+- **Para una tarea concreta, abre la lista de Mac correspondiente.** Cada lista de abajo cubre una tarea en el Mac, desde el dictado y la traducción hasta los agentes de código y la generación de imágenes.
+- [Mejores apps locales para chatear con documentos en Mac: 8 opciones para consultar tus archivos en el Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mejores frameworks RAG locales para Mac: 8 opciones para instalar y construir](/es/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Mejores asistentes de código con IA local para Mac: 8 opciones para VS Code, JetBrains, Zed y más](/es/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Mejores agentes de programación locales para la terminal en Mac: 8 opciones para la línea de comandos en macOS](/es/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mejores agentes de IA local para Mac: 8 opciones para tareas de varios pasos en tu Mac](/es/power-local-llm/best-local-ai-agents-for-mac)
+- [Mejores agentes de IA local para controlar un Mac: 8 opciones que ven, hacen clic y escriben en las apps del Mac](/es/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mejores asistentes personales de IA local para Mac: 8 opciones para Apple silicon y apps de Apple](/es/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mejores apps de notas con IA local para Mac: 8 opciones para notas, vaults y diarios](/es/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mejores apps de escritura con IA local para Mac: 8 opciones para autocompletar y redactar correos](/es/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mejores apps de búsqueda con IA local para Mac: 8 opciones para encontrar archivos, notas y correo en tu Mac](/es/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mejores herramientas de flujos de trabajo con IA local para Mac: 8 opciones para automatizar tareas en tu Mac](/es/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mejores apps de IA local para notas de reuniones en Mac: 8 opciones para llamadas y resúmenes](/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mejores apps de dictado sin conexión para Mac: 8 opciones para escribir con la voz en cualquier app del Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mejores apps de voz a texto sin conexión para Mac: 8 opciones para archivos, subtítulos y subtítulos en vivo](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mejor motor TTS local para Mac (2026): qué usa realmente Apple Silicon](/es/power-local-llm/best-local-tts-mac)
+- [Mejores apps de clonación de voz para Mac: 8 opciones para clonar una voz en tu propio Mac](/es/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mejores apps de subtítulos y doblaje para Mac: 8 opciones para Apple silicon e Intel](/es/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mejores apps de traducción sin conexión para Mac: 8 opciones para cualquier app, Safari y libros](/es/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mejores apps de OCR locales para Mac: 8 opciones para capturas, escaneos y PDF](/es/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS](/es/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mejores apps locales de edición y ampliación de fotos con IA para Mac: 8 opciones según chip y versión de macOS](/es/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mejores apps de biblioteca de fotos con IA local para Mac: 8 opciones para buscar y ordenar fotos](/es/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mejores apps de edición de video con IA local para Mac: 8 opciones para subtítulos, clips y escalado](/es/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mejores apps de música y audio con IA local para Mac: 8 opciones para canciones, stems y plug-ins](/es/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mejores motores de inferencia de LLM locales para Mac: 8 opciones para Apple Silicon](/es/power-local-llm/best-local-inference-engines-for-mac)
+- [Mejores servidores MCP locales para Mac: 8 opciones para correo, notas, código y apps del Mac](/es/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versión 0.4.32, 19 dic 2026; [notas de la versión](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versión v0.40.26, 24 dic 2026; [notas de la versión](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versión Msty Studio 3.0.3, 25 dic 2026; [notas de la versión](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versión v0.14.3, 18 dic 2026; [notas de la versión](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versión v0.8.9, 23 dic 2026; [notas de la versión](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versión v1.25.2, 25 dic 2026; [notas de la versión](https://github.com/chatboxai/chatbox/releases)).
+- Apps recientes para Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [versiones](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versiones](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versiones](h
+- Motor y ajustes de Ollama — [notas de la versión v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX en Apple Silicon), [documentación sobre longitud de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [preguntas frecuentes](https://github.com/ollama/ol
+- Páginas de precios e instalación — [LM Studio: gratis para el trabajo](https://lmstudio.ai/blog/free-for-work), [precios de Msty](https://msty.ai/pricing), [guía de instalación de Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [precios de Chatbox](https://chatboxai.app/en
+- ¿Cuál es el mejor LLM local para Mac?
+- Depende de tu memoria, no de la app. Como guía inicial, el README de Jan indica unos 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B y 32 GB para modelos de 13B. Instala primero LM Studio u Ollama y elige después un modelo que quepa; la guía «Mejores modelos de Ollama para Apple Silicon» or
+- ¿Cuál es la mejor forma de ejecutar un LLM local en un Mac?
+- Para la mayoría, LM Studio: instala la app, descarga dentro de ella un modelo pequeño y empieza a chatear. Si prefieres la terminal, instala Ollama con `brew install ollama` o con la imagen de disco y lanza un modelo con `ollama run` y el nombre del modelo. LM Studio requiere Apple Silicon; Ollama t
+- ¿Ollama usa MLX en un Mac?
+- En Apple Silicon, sí, para los modelos compatibles. Las notas de la versión v0.40.0 de Ollama (25 sep 2026) indican que las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente en MLX. PromptQuorum no ha medido la diferencia de velocidad. Los Mac Intel ejecutan Ollama solo con CP
+- Mac(맥) 로컬 LLM 앱 추천 2026: LM Studio, Ollama와 대안 앱 비교
+- 맥 로컬 LLM 앱 추천 2026: LM Studio·Ollama
+- 맥(Mac)에서 쓰는 로컬 LLM 앱 비교: LM Studio, Ollama와 Jan, Msty, AnythingLLM 등 대안. 비용, 라이선스, macOS 요건, 추천 용도를 정리했습니다.
+- Apple Silicon용 신규 앱: Osaurus, MLX Studio, Nativ, Ekorbia
+- **비교한 앱:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. 별도로 Loci와 새로 나온 Apple Silicon 앱 4종(Osaurus, MLX Studio, Nativ, Ekorbia)도 소개합니다.
+- **최신 업스트림 릴리스:** LM Studio 0.4.32(2026년 12월 19일) · Ollama v0.40.26(2026년 12월 24일) · Jan v0.8.8(2026년 10월 28일) · Open WebUI v0.14.3(2026년 12월 18일) · oMLX v0.8.9(2026년 12월 23일) · AnythingLLM v1.21.0(2026년 12월 11일) · Msty Studio 3.0.3(2026년 12월 25일) · Chatbox v1.25.2(2026년 12월 25일).
+- Apple Silicon·Intel 빌드(최소 macOS 미표기)
+- **최신 릴리스:** 0.4.32, 2026년 12월 19일([출처](https://lmstudio.ai/changelog/lmstudio)).
+- **최신 릴리스:** v0.40.26, 2026년 12월 24일([출처](https://github.com/ollama/ollama/releases)).
+- **엔진:** Ollama v0.40.0 릴리스 노트(2026년 9월 25일)에 따르면 Apple Silicon에서는 MLX 런타임이 지원하는 모델 아키텍처가 자동으로 MLX에서 실행됩니다([릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **컨텍스트 길이:** Ollama 문서는 사용 가능한 VRAM에 따라 기본 컨텍스트 길이를 정하며 24 GiB 미만에서는 4k 토큰입니다. 긴 프롬프트가 잘리면 [컨텍스트 길이 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)를 확인하십시오.
+- **클라우드 모델:** Ollama는 클라우드 모델도 실행할 수 있습니다. 모든 것을 Mac 안에 두려면 `OLLAMA_NO_CLOUD=1` 또는 `~/.ollama/server.json`의 `disable_ollama_cloud`로 클라우드 기능을 끄십시오([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **최신 릴리스:** Msty Studio 3.0.3, 2026년 12월 25일([출처](https://msty.ai/changelog)).
+- **Mac 요구 사항:** [설치 안내](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)에는 Apple Silicon용과 Intel Mac용 빌드가 있으며 최소 macOS 버전은 적혀 있지 않습니다.
+- **비용:** Free 요금제는 개인 비상업적 용도이며, 업무용에는 유료 요금제가 필요합니다([요금](https://msty.ai/pricing)).
+- **최신 릴리스:** v0.14.3, 2026년 12월 18일([출처](https://github.com/open-webui/open-webui/releases)).
+- **최신 릴리스:** v0.8.9, 2026년 12월 23일([출처](https://github.com/jundot/omlx/releases)).
+- **Mac 요구 사항:** Apple Silicon(M1~M5)과 macOS 15.0 이상(프로젝트 README).
+- **최신 릴리스:** v1.25.2, 2026년 12월 25일([출처](https://github.com/chatboxai/chatbox/releases)).
+- **유료 요금제:** 개발사는 호스팅형 Chatbox AI 요금제(Free, Lite, Pro, Pro+, [요금 페이지](https://chatboxai.app/en/pricing))도 판매합니다. 이 페이지에는 로컬 모델이나 직접 입력한 API 키 사용에 요금제가 필요한지 나와 있지 않으며, GPL-3.0의 Community Edition은 오픈소스입니다.
+- **개요:** Loci AI, Inc.의 클로즈드 소스 앱으로, 모델을 기기에서 실행하며 개발사에 따르면 무료입니다. Mac에서는 오픈 모델을 내려받아 사용하며(사이트에는 Gemma, Qwen, Llama, Phi가 나열되어 있습니다) Apple 시스템 파운데이션 모델은 확인되지 않았습니다. Mac App Store와 [askloci.ai](https://askloci.ai)의 직접 다운로드로 받을 수 있습니다.
+- **최신 릴리스:** Mac App Store v2.1.9, 2026년 11월 25일, 직접 다운로드 v2.3.6(Homebrew cask, 2026년 12월 24일 갱신, [출처](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)), iOS v1.3.45, 2026년 11월 25일([출처](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- Apple Silicon용 신규 앱: Osaurus, MLX Studio, Nativ, Ekorbia
+- **새로 나온 앱 네 가지가 Apple Silicon Mac에서 모델을 실행합니다: Osaurus, MLX Studio, Nativ, Ekorbia.** 모두 PromptQuorum 리뷰가 있습니다: [Osaurus 리뷰](/ko/power-local-llm/osaurus-ai-review), [MLX Studio 리뷰](/ko/power-local-llm/mlx-studio-review), [Nativ 리뷰](/ko/power-local-llm/nativ-review), [Ekorbia 리뷰](/ko/power-local-llm/
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon(M1–M5), macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 최신 GitHub 릴리스(2026년 12월 26일 확인): Osaurus 1.0.25(2026년 12월 22일), MLX Studio v1.6.105(2026년 12월 25일), Nativ v1.1.0(2026년 12월 16일), Ekorbia v0.9.0(2026년 12월 5일). Mac 요구 사항은 각 개발사의 README 또는 사이트를 따랐습니다.
+- LM Studio 시스템 요구 사항 페이지는 Mac에서 RAM 16 GB 이상을 권장하며, 8 GB Mac은 더 작은 모델로 동작할 수 있다고 설명합니다.
+- **특정 용도에는 해당 용도의 Mac 목록을 여십시오.** 아래 각 목록은 받아쓰기와 번역부터 코딩 에이전트와 이미지 생성까지 Mac에서의 작업 하나를 다룹니다.
+- [Mac용 로컬 문서 채팅 앱 추천 8선: Mac에서 내 파일에 질문하기](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac용 로컬 RAG 프레임워크 추천: 설치해서 바탕으로 삼을 수 있는 8가지](/ko/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Mac용 로컬 AI 코드 어시스턴트 추천 8선: VS Code, JetBrains, Zed 등](/ko/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [맥용 로컬 터미널 코딩 에이전트 추천: macOS 명령줄에서 쓸 8가지](/ko/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac용 로컬 AI 에이전트 추천 8선: Mac에서 여러 단계 작업을 맡기는 방법](/ko/power-local-llm/best-local-ai-agents-for-mac)
+- [로컬 AI로 Mac을 조작하는 컴퓨터 사용 에이전트 추천 8선: Mac 앱 화면을 보고 클릭·입력](/ko/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac용 로컬 AI 개인 비서 추천 8선: Apple 실리콘과 애플 앱에 맞는 앱](/ko/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac용 로컬 AI 노트 앱 추천 8선: 메모, 볼트, 일기별 선택](/ko/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac용 로컬 AI 글쓰기 앱 추천 8선: 자동완성, 문장 다듬기, 이메일](/ko/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac용 로컬 AI 검색 앱 추천: 파일, 메모, 메일을 찾는 8가지 선택](/ko/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac용 로컬 AI 워크플로 빌더 추천: Mac에서 작업을 자동화하는 8가지](/ko/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac용 로컬 AI 회의록 앱 추천 8선: 통화 녹음과 요약](/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 8가지](/ko/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac용 최고의 로컬 TTS 엔진(2026): 실제로 Apple Silicon을 사용하는 것은 무엇인가](/ko/power-local-llm/best-local-tts-mac)
+- [Mac용 로컬 음성 복제 앱 추천: 내 Mac에서 목소리를 복제하는 8선](/ko/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mac 자막·더빙 앱 추천 8선: Apple 실리콘과 Intel에서 영상 자막 만들기](/ko/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mac용 오프라인 번역 앱 추천 8선: 선택 텍스트, Safari, 책, 실시간 음성](/ko/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac용 로컬 OCR 앱 추천 8선: 스크린샷·스캔·PDF의 글자를 텍스트로](/ko/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지](/ko/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac용 로컬 AI 사진 편집·업스케일 앱 추천 8가지: 칩과 macOS 버전 기준](/ko/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac 로컬 AI 사진 관리 앱 추천: 사진 검색·정리 8선](/ko/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac용 로컬 AI 동영상 편집 앱 추천 8선: 자막, 클립, 업스케일](/ko/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 8선](/ko/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mac용 로컬 LLM 추론 엔진 추천 8선: Apple 실리콘에서 고르는 법](/ko/power-local-llm/best-local-inference-engines-for-mac)
+- [맥용 로컬 MCP 서버 추천 8선: 메일·메모·코드·맥 앱에 연결하기](/ko/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)(최신 릴리스 0.4.32, 2026년 12월 19일, [릴리스 노트](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com)(최신 릴리스 v0.40.26, 2026년 12월 24일, [릴리스 노트](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai)(최신 릴리스 Msty Studio 3.0.3, 2026년 12월 25일, [릴리스 노트](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com)(최신 릴리스 v0.14.3, 2026년 12월 18일, [릴리스 노트](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai)(최신 릴리스 v0.8.9, 2026년 12월 23일, [릴리스 노트](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app)(최신 릴리스 v1.25.2, 2026년 12월 25일, [릴리스 노트](https://github.com/chatboxai/chatbox/releases)).
+- Apple Silicon용 신규 앱 — Osaurus ([osaurus.ai](https://osaurus.ai); [릴리스](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [릴리스](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [릴리스](https://github.com/Neywa-Labs/nat
+- Ollama 엔진과 설정 — [v0.40.0 릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple Silicon의 MLX), [컨텍스트 길이 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (클라우드 기능 끄기).
+- 요금 및 설치 페이지 — [LM Studio: 업무용도 무료](https://lmstudio.ai/blog/free-for-work), [Msty 요금](https://msty.ai/pricing), [Msty 설치 안내](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox 요금](https://chatboxai.app/en/pricing).
+- Mac에서 쓸 최고의 로컬 LLM은 무엇입니까?
+- 앱이 아니라 메모리에 따라 달라집니다. 시작 기준으로 Jan의 README는 3B 모델에 RAM 약 8 GB, 7B 모델에 16 GB, 13B 모델에 32 GB를 제시합니다. 먼저 LM Studio나 Ollama를 설치한 다음 메모리에 맞는 모델을 고르십시오. 「Apple Silicon용 최고의 Ollama 모델」 가이드에 메모리 크기별 모델이 있습니다.
+- Mac에서 로컬 LLM을 실행하는 가장 좋은 방법은 무엇입니까?
+- 대부분에게는 LM Studio가 가장 쉽습니다. 앱을 설치하고 그 안에서 작은 모델을 내려받아 대화를 시작하면 됩니다. 터미널을 선호하면 `brew install ollama` 또는 디스크 이미지로 Ollama를 설치하고 `ollama run` 뒤에 모델 이름을 붙여 모델을 시작합니다. LM Studio는 Apple Silicon이 필요하고, Ollama는 Intel Mac에서도 CPU로만 동작합니다.
+- Ollama는 Mac에서 MLX를 사용합니까?
+- Apple Silicon에서는 지원되는 모델에 한해 사용합니다. Ollama v0.40.0 릴리스 노트(2026년 9월 25일)에 따르면 MLX 런타임이 지원하는 모델 아키텍처는 자동으로 MLX에서 실행됩니다. PromptQuorum은 속도 차이를 측정하지 않았습니다. Intel Mac에서는 Ollama가 CPU로만 동작합니다.
+- Melhores apps de LLM local para Mac em 2026: LM Studio, Ollama e alternativas
+- LLM local no Mac 2026: LM Studio, Ollama e alternativas
+- Compare apps de LLM local para Mac: LM Studio, Ollama e alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Custo, licença e macOS.
+- alternativas ao ollama mac
+- Apps recentes para Apple Silicon: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Apps comparados:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; além do Loci e de quatro apps recentes para Apple Silicon (Osaurus, MLX Studio, Nativ, Ekorbia), listados à parte.
+- **Últimas versões originais:** LM Studio 0.4.32 (19 dez. 2026) · Ollama v0.40.26 (24 dez. 2026) · Jan v0.8.8 (28 out. 2026) · Open WebUI v0.14.3 (18 dez. 2026) · oMLX v0.8.9 (23 dez. 2026) · AnythingLLM v1.21.0 (11 dez. 2026) · Msty Studio 3.0.3 (25 dez. 2026) · Chatbox v1.25.2 (25 dez. 2026).
+- Apple Silicon ou Intel; macOS mínimo não indicado
+- **Última versão:** 0.4.32, 19 dez. 2026 ([fonte](https://lmstudio.ai/changelog/lmstudio)).
+- **Última versão:** v0.40.26, 24 dez. 2026 ([fonte](https://github.com/ollama/ollama/releases)).
+- **Motor:** as notas da versão v0.40.0 do Ollama (25 set. 2026) dizem que, no Apple Silicon, as arquiteturas de modelo compatíveis com o runtime MLX rodam automaticamente no MLX ([notas da versão](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Tamanho de contexto:** a documentação do Ollama define o contexto padrão conforme a VRAM disponível, 4k tokens abaixo de 24 GiB; se prompts longos forem cortados, veja a [documentação sobre tamanho de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx).
+- **Modelos na nuvem:** o Ollama também pode rodar modelos na nuvem. Para manter tudo no seu Mac, desative os recursos de nuvem com `OLLAMA_NO_CLOUD=1` ou `disable_ollama_cloud` em `~/.ollama/server.json` ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Última versão:** Msty Studio 3.0.3, 25 dez. 2026 ([fonte](https://msty.ai/changelog)).
+- **Requisito de Mac:** o [guia de instalação](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) oferece uma versão para Apple Silicon e outra para Macs Intel; ele não informa uma versão mínima do macOS.
+- **Custo:** o plano Free é para uso pessoal não comercial; o uso profissional exige um plano pago ([preços](https://msty.ai/pricing)).
+- **Última versão:** v0.14.3, 18 dez. 2026 ([fonte](https://github.com/open-webui/open-webui/releases)).
+- **Última versão:** v0.8.9, 23 dez. 2026 ([fonte](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) e macOS 15.0 ou posterior (README do projeto).
+- **Última versão:** v1.25.2, 25 dez. 2026 ([fonte](https://github.com/chatboxai/chatbox/releases)).
+- **Planos pagos:** o criador também vende planos hospedados do Chatbox AI (Free, Lite, Pro e Pro+ na [página de preços](https://chatboxai.app/en/pricing)). Essa página não diz se modelos locais ou suas próprias chaves de API exigem um plano; a Community Edition sob GPL-3.0 é código aberto.
+- **O que é:** um app de código fechado da Loci AI, Inc. que executa os modelos no próprio dispositivo e é gratuito segundo o fabricante. No Mac baixa modelos abertos (o site cita Gemma, Qwen, Llama e Phi); o modelo de sistema da Apple não está confirmado. Está disponível na Mac App Store e como downl
+- **Última versão:** Mac App Store v2.1.9, 25 nov. 2026; download direto v2.3.6 (cask do Homebrew atualizado em 24 dez. 2026, [fonte](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 nov. 2026 ([fonte](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318))
+- Apps recentes para Apple Silicon: Osaurus, MLX Studio, Nativ e Ekorbia
+- **Quatro apps recentes rodam modelos em Macs com Apple Silicon: Osaurus, MLX Studio, Nativ e Ekorbia.** Cada um tem uma análise da PromptQuorum: [análise do Osaurus](/pt/power-local-llm/osaurus-ai-review), [análise do MLX Studio](/pt/power-local-llm/mlx-studio-review), [análise do Nativ](/pt/power-l
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modelos MLX locais, nuvem opcional
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modelos MLX com API local
+- [Nativ](https://runnativ.ai)
+- Chat offline com modelos MLX locais
+- [Ekorbia](https://ekorbia.com)
+- Modelos pequenos em um Mac de 8 GB
+- Últimas versões do GitHub, lidas em 26 dez. 2026: Osaurus 1.0.25 (22 dez. 2026), MLX Studio v1.6.105 (25 dez. 2026), Nativ v1.1.0 (16 dez. 2026), Ekorbia v0.9.0 (5 dez. 2026). Os requisitos de Mac vêm do README ou do site de cada criador.
+- A página de requisitos de sistema do LM Studio recomenda 16 GB de RAM ou mais em um Mac e diz que um Mac de 8 GB pode funcionar com modelos menores.
+- **Para uma tarefa específica, abra a lista de Mac correspondente.** Cada lista abaixo cobre uma tarefa no Mac, de ditado e tradução a agentes de código e geração de imagens.
+- [Melhores apps locais para conversar com documentos no Mac: 8 opções para consultar seus arquivos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Melhores frameworks RAG locais para Mac: 8 opções para instalar e construir](/pt/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Melhores assistentes de código com IA local para Mac: 8 opções para VS Code, JetBrains, Zed e mais](/pt/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Melhores agentes de programação locais para o terminal no Mac: 8 opções para a linha de comando no macOS](/pt/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Melhores agentes de IA local para Mac: 8 opções para tarefas de vários passos no seu Mac](/pt/power-local-llm/best-local-ai-agents-for-mac)
+- [Melhores agentes de IA local para controlar um Mac: 8 opções que veem, clicam e digitam nos apps do Mac](/pt/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Melhores assistentes pessoais de IA local para Mac: 8 opções para Apple silicon e apps da Apple](/pt/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Melhores apps de notas com IA local para Mac: 8 opções para notas, vaults e diários](/pt/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Melhores apps de escrita com IA local para Mac: 8 opções para autocompletar e redigir e-mails](/pt/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Melhores apps de busca com IA local para Mac: 8 opções para achar arquivos, notas e e-mails no Mac](/pt/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Melhores ferramentas de workflow com IA local para Mac: 8 opções para automatizar tarefas no seu Mac](/pt/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Melhores apps de IA local para atas de reunião no Mac: 8 opções para chamadas e resumos](/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Melhores apps de ditado offline para Mac: 8 opções para digitar com a voz em qualquer app do Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Melhores apps de transcrição offline para Mac: 8 opções para arquivos, legendas e legendas ao vivo](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Melhor mecanismo de TTS local para Mac (2026): o que realmente usa o Apple Silicon](/pt/power-local-llm/best-local-tts-mac)
+- [Melhores apps de clonagem de voz para Mac: 8 opções para clonar uma voz no seu próprio Mac](/pt/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Melhores apps de legendas e dublagem para Mac: 8 opções para Apple silicon e Intel](/pt/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Melhores apps de tradução offline para Mac: 8 opções para qualquer app, Safari e livros](/pt/power-local-llm/best-offline-translation-apps-for-mac)
+- [Melhores apps de OCR locais para Mac: 8 opções para capturas de tela, digitalizações e PDF](/pt/power-local-llm/best-local-ocr-apps-for-mac)
+- [Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS](/pt/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Melhores apps locais de edição e ampliação de fotos com IA para Mac: 8 opções por chip e versão do macOS](/pt/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Melhores apps de biblioteca de fotos com IA local para Mac: 8 opções para buscar e organizar fotos](/pt/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Melhores apps de edição de vídeo com IA local para Mac: 8 opções para legendas, clipes e ampliação](/pt/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Melhores apps de música e áudio com IA local para Mac: 8 opções para músicas, stems e plug-ins](/pt/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Melhores motores de inferência de LLM locais para Mac: 8 opções para Apple Silicon](/pt/power-local-llm/best-local-inference-engines-for-mac)
+- [Melhores servidores MCP locais para Mac: 8 opções para e-mail, notas, código e apps do Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versão 0.4.32, 19 dez. 2026; [notas da versão](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versão v0.40.26, 24 dez. 2026; [notas da versão](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versão Msty Studio 3.0.3, 25 dez. 2026; [notas da versão](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versão v0.14.3, 18 dez. 2026; [notas da versão](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versão v0.8.9, 23 dez. 2026; [notas da versão](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versão v1.25.2, 25 dez. 2026; [notas da versão](https://github.com/chatboxai/chatbox/releases)).
+- Apps recentes para Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [versões](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versões](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versões](https://
+- Motor e configurações do Ollama — [notas da versão v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX no Apple Silicon), [documentação sobre tamanho de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/do
+- Páginas de preços e instalação — [LM Studio: grátis para o trabalho](https://lmstudio.ai/blog/free-for-work), [preços do Msty](https://msty.ai/pricing), [guia de instalação do Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [preços do Chatbox](https://chatboxai.app/en/pric
+- Qual é o melhor LLM local para Mac?
+- Depende da sua memória, não do app. Como referência inicial, o README do Jan indica cerca de 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B e 32 GB para modelos de 13B. Instale primeiro o LM Studio ou o Ollama e depois escolha um modelo que caiba; o guia “Melhores modelos Ollama para Apple
+- Qual é a melhor forma de rodar um LLM local no Mac?
+- Para a maioria, o LM Studio: instale o app, baixe um modelo pequeno dentro dele e comece a conversar. Se preferir o terminal, instale o Ollama com `brew install ollama` ou pela imagem de disco e inicie um modelo com `ollama run` e o nome do modelo. O LM Studio exige Apple Silicon; o Ollama também ro
+- No Apple Silicon, sim, para modelos compatíveis. As notas da versão v0.40.0 do Ollama (25 set. 2026) dizem que as arquiteturas compatíveis com o runtime MLX rodam automaticamente no MLX. A PromptQuorum não mediu a diferença de velocidade. Macs Intel rodam o Ollama só na CPU.
+- أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac في 2026: LM Studio وOllama والبدائل
+- تطبيقات LLM المحلية على Mac 2026: LM Studio وOllama
+- قارن تطبيقات LLM المحلية لنظام Mac: LM Studio وOllama وبدائل مثل Jan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox. التكلفة والترخيص ومتطلبات macOS.
+- تطبيقات أحدث لشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia
+- **التطبيقات المقارَنة:** LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox، إضافة إلى Loci وأربعة تطبيقات أحدث لشرائح Apple Silicon (Osaurus وMLX Studio وNativ وEkorbia) مدرجة بشكل منفصل.
+- **أحدث الإصدارات من المصدر:** LM Studio 0.4.32 (19 ديسمبر 2026) · Ollama v0.40.26 (24 ديسمبر 2026) · Jan v0.8.8 (28 أكتوبر 2026) · Open WebUI v0.14.3 (18 ديسمبر 2026) · oMLX v0.8.9 (23 ديسمبر 2026) · AnythingLLM v1.21.0 (11 ديسمبر 2026) · Msty Studio 3.0.3 (25 ديسمبر 2026) · Chatbox v1.25.2 (25 ديسم
+- Apple Silicon أو Intel؛ الحد الأدنى لـ macOS غير مذكور
+- **أحدث إصدار:** 0.4.32، 19 ديسمبر 2026 ([المصدر](https://lmstudio.ai/changelog/lmstudio)).
+- **أحدث إصدار:** v0.40.26، 24 ديسمبر 2026 ([المصدر](https://github.com/ollama/ollama/releases)).
+- **المحرك:** تذكر ملاحظات إصدار Ollama v0.40.0 (25 سبتمبر 2026) أنه على أجهزة Apple Silicon تعمل معماريات النماذج التي يدعمها MLX تلقائياً على MLX ([ملاحظات الإصدار](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **طول السياق:** تحدد وثائق Ollama طول السياق الافتراضي بحسب ذاكرة VRAM المتاحة، وهو 4k رمز تحت 24 GiB؛ راجع [وثائق طول السياق](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) إذا قُطعت المطالبات الطويلة.
+- **النماذج السحابية:** يمكن لـ Ollama تشغيل نماذج سحابية أيضاً. لإبقاء كل شيء على جهاز Mac، أوقف الميزات السحابية عبر `OLLAMA_NO_CLOUD=1` أو `disable_ollama_cloud` في `~/.ollama/server.json` ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **أحدث إصدار:** Msty Studio 3.0.3، 25 ديسمبر 2026 ([المصدر](https://msty.ai/changelog)).
+- **متطلبات Mac:** يقدّم [دليل التثبيت](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) نسخة لـ Apple Silicon وأخرى لأجهزة Intel، ولا يذكر حداً أدنى لإصدار macOS.
+- **التكلفة:** الخطة المجانية للاستخدام الشخصي غير التجاري؛ أما الاستخدام المهني فيحتاج خطة مدفوعة ([الأسعار](https://msty.ai/pricing)).
+- **أحدث إصدار:** v0.14.3، 18 ديسمبر 2026 ([المصدر](https://github.com/open-webui/open-webui/releases)).
+- **أحدث إصدار:** v0.8.9، 23 ديسمبر 2026 ([المصدر](https://github.com/jundot/omlx/releases)).
+- **متطلبات Mac:** Apple Silicon (M1 إلى M5) وmacOS 15.0 أو أحدث (README المشروع).
+- **أحدث إصدار:** v1.25.2، 25 ديسمبر 2026 ([المصدر](https://github.com/chatboxai/chatbox/releases)).
+- **الخطط المدفوعة:** يبيع المطوّر أيضاً خطط Chatbox AI المستضافة (Free وLite وPro وPro+ في [صفحة الأسعار](https://chatboxai.app/en/pricing)). لا تذكر الصفحة ما إذا كانت النماذج المحلية أو مفاتيح API الخاصة بك تحتاج إلى خطة؛ والنسخة المجتمعية Community Edition بترخيص GPL-3.0 مفتوحة المصدر.
+- **ما هو:** تطبيق مغلق المصدر من Loci AI, Inc. يشغّل النماذج على الجهاز وهو مجاني بحسب المطوّر. على Mac ينزّل نماذج مفتوحة (يذكر الموقع Gemma وQwen وLlama وPhi)، أما نموذج النظام من Apple فغير مؤكد. ويتوفر في Mac App Store وكتنزيل مباشر من [askloci.ai](https://askloci.ai).
+- **أحدث إصدار:** Mac App Store v2.1.9، 25 نوفمبر 2026؛ تنزيل مباشر v2.3.6 (Homebrew cask حُدّث في 24 ديسمبر 2026، [المصدر](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb))؛ iOS v1.3.45، 25 نوفمبر 2026 ([المصدر](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- تطبيقات أحدث لشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia
+- **أربعة تطبيقات أحدث تشغّل النماذج على أجهزة Mac بشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia.** لكل منها مراجعة من PromptQuorum: [مراجعة Osaurus](/ar/power-local-llm/osaurus-ai-review)، [مراجعة MLX Studio](/ar/power-local-llm/mlx-studio-review)، [مراجعة Nativ](/ar/power-local-llm/nativ
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon، macOS 15.5+
+- نماذج MLX محلية وسحابة اختيارية
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5)، macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- دردشة دون اتصال بنماذج MLX محلية
+- [Ekorbia](https://ekorbia.com)
+- نماذج صغيرة على Mac بذاكرة 8 GB
+- أحدث إصدارات GitHub، قُرئت في 26 ديسمبر 2026: Osaurus 1.0.25 (22 ديسمبر 2026)، وMLX Studio v1.6.105 (25 ديسمبر 2026)، وNativ v1.1.0 (16 ديسمبر 2026)، وEkorbia v0.9.0 (5 ديسمبر 2026). متطلبات Mac مأخوذة من README أو موقع كل مطوّر.
+- توصي صفحة متطلبات النظام في LM Studio بذاكرة RAM بحجم 16 GB أو أكثر على جهاز Mac، وتذكر أن جهاز Mac بذاكرة 8 GB قد يعمل مع النماذج الأصغر.
+- **لمهمة محددة، افتح قائمة Mac الخاصة بها.** تغطي كل قائمة أدناه مهمة واحدة على Mac، من الإملاء والترجمة إلى وكلاء البرمجة وتوليد الصور.
+- [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 8 اختيارات للاستفسار عن ملفاتك على جهاز Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [أفضل أطر RAG المحلية لجهاز Mac: 8 خيارات للتثبيت والبناء عليها](/ar/power-local-llm/best-local-rag-frameworks-for-mac)
+- [أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي لنظام Mac: 8 خيارات لـ VS Code وJetBrains وZed وغيرها](/ar/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [أفضل وكلاء البرمجة المحليين في الطرفية لجهاز Mac: 8 خيارات لسطر الأوامر في macOS](/ar/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 8 اختيارات للمهام متعددة الخطوات على جهازك](/ar/power-local-llm/best-local-ai-agents-for-mac)
+- [أفضل وكلاء الذكاء الاصطناعي المحلي للتحكم في ماك: 8 خيارات ترى الشاشة وتنقر وتكتب في تطبيقات ماك](/ar/power-local-llm/best-local-computer-use-agents-for-mac)
+- [أفضل المساعدين الشخصيين بالذكاء الاصطناعي المحلي على ماك: 8 خيارات لمعالجات Apple وتطبيقات آبل](/ar/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [أفضل تطبيقات الملاحظات بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للملاحظات والمخازن واليوميات](/ar/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للإكمال التلقائي والبريد الإلكتروني](/ar/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي لـ Mac: 8 خيارات للعثور على الملفات والملاحظات والبريد](/ar/power-local-llm/best-local-ai-search-apps-for-mac)
+- [أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات لأتمتة المهام على جهازك](/ar/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 8 اختيارات للمكالمات والملخصات](/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 8 خيارات للكتابة بالصوت في أي تطبيق](/ar/power-local-llm/best-offline-dictation-apps-for-mac)
+- [أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 8 خيارات للملفات والترجمات النصية والترجمة الفورية](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [أفضل محرك TTS محلي لأجهزة Mac (2026): ما الذي يستخدم Apple Silicon فعليًا](/ar/power-local-llm/best-local-tts-mac)
+- [أفضل تطبيقات استنساخ الصوت المحلية لجهاز Mac: 8 خيارات لاستنساخ صوت على جهاز Mac الخاص بك](/ar/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [أفضل تطبيقات الترجمة النصية والدبلجة لجهاز Mac: 8 خيارات لشرائح Apple silicon وIntel](/ar/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [أفضل تطبيقات الترجمة دون اتصال لجهاز Mac: 8 خيارات لأي تطبيق وSafari والكتب](/ar/power-local-llm/best-offline-translation-apps-for-mac)
+- [أفضل تطبيقات OCR المحلية لنظام Mac: 8 خيارات للقطات الشاشة والمسح الضوئي وملفات PDF](/ar/power-local-llm/best-local-ocr-apps-for-mac)
+- [أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS](/ar/power-local-llm/best-local-image-generation-apps-for-mac)
+- [أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac: 8 اختيارات حسب الشريحة وإصدار macOS](/ar/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Mac: 8 خيارات للبحث في الصور وتنظيمها](/ar/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي على Mac: 8 خيارات للترجمة المصاحبة والمقاطع ورفع الدقة](/ar/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للأغاني والمسارات والإضافات](/ar/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon](/ar/power-local-llm/best-local-inference-engines-for-mac)
+- [أفضل خوادم MCP المحلية لنظام Mac: 8 خيارات للبريد والملاحظات والشيفرة وتطبيقات Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (أحدث إصدار 0.4.32، 19 ديسمبر 2026؛ [ملاحظات الإصدار](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (أحدث إصدار v0.40.26، 24 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (أحدث إصدار Msty Studio 3.0.3، 25 ديسمبر 2026؛ [ملاحظات الإصدار](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (أحدث إصدار v0.14.3، 18 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (أحدث إصدار v0.8.9، 23 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (أحدث إصدار v1.25.2، 25 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/chatboxai/chatbox/releases)).
+- تطبيقات أحدث لشرائح Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [الإصدارات](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [الإصدارات](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [الإصدارات](h
+- محرك Ollama وإعداداته — [ملاحظات إصدار v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX على Apple Silicon), [وثائق طول السياق](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [الأسئلة الشائعة](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (إيقاف ال
+- صفحات الأسعار والتثبيت — [LM Studio: مجاني للعمل](https://lmstudio.ai/blog/free-for-work), [أسعار Msty](https://msty.ai/pricing), [دليل تثبيت Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [أسعار Chatbox](https://chatboxai.app/en/pricing).
+- ما أفضل نموذج لغوي محلي لنظام Mac؟
+- يعتمد على الذاكرة لا على التطبيق. كنقطة بداية يذكر README الخاص بـ Jan نحو 8 GB من RAM للنماذج بحجم 3B و16 GB لنماذج 7B و32 GB لنماذج 13B. ثبّت LM Studio أو Ollama أولاً ثم اختر نموذجاً يناسب ذاكرتك؛ ويسرد دليل «أفضل نماذج Ollama لـ Apple Silicon» النماذج بحسب حجم الذاكرة.
+- ما أفضل طريقة لتشغيل نموذج لغوي محلي على Mac؟
+- لمعظم الناس هي LM Studio: ثبّت التطبيق ونزّل نموذجاً صغيراً من داخله وابدأ المحادثة. وإن كنت تفضّل الطرفية فثبّت Ollama بالأمر `brew install ollama` أو من صورة القرص، ثم شغّل نموذجاً بالأمر `ollama run` متبوعاً باسم النموذج. يحتاج LM Studio إلى Apple Silicon، بينما يعمل Ollama على أجهزة Intel أيضاً 
+- هل يستخدم Ollama إطار MLX على Mac؟
+- نعم على Apple Silicon للنماذج المدعومة. تذكر ملاحظات إصدار Ollama v0.40.0 (25 سبتمبر 2026) أن معماريات النماذج التي يدعمها MLX تعمل تلقائياً على MLX. لم تقس PromptQuorum فرق السرعة. وتشغّل أجهزة Mac بمعالج Intel برنامج Ollama بالمعالج المركزي فقط.
+
+## 2026-12-26 (vs cd7b1adec)
+- Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives
+- Local LLM for Mac 2026: LM Studio, Ollama and Alternatives
+- Compare local LLM apps for Mac: LM Studio, Ollama and alternatives like Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Cost, license, macOS needs.
+- Newer Apple Silicon Apps: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Ollama is the pick for terminal users and developers.** MIT license, macOS 14+, runs on Apple M-series GPUs (Intel Macs are CPU-only), and installs with a disk image or `brew install ollama`.
+- **Apps compared:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; plus Loci and four newer Apple Silicon apps (Osaurus, MLX Studio, Nativ, Ekorbia), listed separately.
+- **Latest upstream releases:** LM Studio 0.4.32 (19 Dec 2026) · Ollama v0.40.26 (24 Dec 2026) · Jan v0.8.8 (28 Oct 2026) · Open WebUI v0.14.3 (18 Dec 2026) · oMLX v0.8.9 (23 Dec 2026) · AnythingLLM v1.21.0 (11 Dec 2026) · Msty Studio 3.0.3 (25 Dec 2026) · Chatbox v1.25.2 (25 Dec 2026).
+- Apple Silicon or Intel; min. macOS not listed
+- **Latest release:** 0.4.32, 19 Dec 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Ollama is the pick for terminal users and for anything that needs a local model API.** It runs as a background service with a command line, an HTTP API and a desktop app. Full review: [Ollama review](/power-local-llm/ollama-review). Setup guide: [Ollama on Mac](/local-llms/ollama-on-mac-apple-sili
+- **Latest release:** v0.40.26, 24 Dec 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Engine:** Ollama\'s v0.40.0 release notes (25 Sep 2026) say that on Apple Silicon, model architectures supported by the MLX runtime run on MLX automatically ([release notes](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Context length:** Ollama\'s docs set the default context length by available VRAM, 4k tokens below 24 GiB; see the [context-length docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) if long prompts are cut off.
+- **Cloud models:** Ollama can also run cloud models. To keep everything on your Mac, turn cloud features off with `OLLAMA_NO_CLOUD=1` or `disable_ollama_cloud` in `~/.ollama/server.json` ([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Latest release:** Msty Studio 3.0.3, 25 Dec 2026 ([source](https://msty.ai/changelog)).
+- **Mac requirement:** the [install guide](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) offers a build for Apple Silicon and one for Intel Macs; it lists no minimum macOS version.
+- **Cost:** the Free plan is for personal, non-commercial use; professional use needs a paid plan ([pricing](https://msty.ai/pricing)).
+- **Latest release:** v0.14.3, 18 Dec 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Latest release:** v0.8.9, 23 Dec 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Mac requirement:** Apple Silicon (M1 to M5) and macOS 15.0 or later (project README).
+- **Latest release:** v1.25.2, 25 Dec 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Paid plans:** the maker also sells hosted Chatbox AI plans (Free, Lite, Pro and Pro+ on its [pricing page](https://chatboxai.app/en/pricing)). That page does not say whether local models or your own API keys need a plan; the GPL-3.0 Community Edition is open source.
+- **What it is:** a closed-source app from Loci AI, Inc. that runs models on the device and is free according to the maker. The maker says typed chat keeps working offline once a model is downloaded; model downloads and optional web search need a connection. On Mac it downloads open models (the site l
+- **Latest release:** Mac App Store v2.1.9, 25 Nov 2026; direct download v2.3.6 (Homebrew cask updated 24 Dec 2026, [source](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 Nov 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- Newer Apple Silicon Mac apps: Osaurus, MLX Studio, Nativ and Ekorbia
+- **Four newer apps run models on Apple Silicon Macs: Osaurus, MLX Studio, Nativ and Ekorbia.** Each has a PromptQuorum review: [Osaurus review](/power-local-llm/osaurus-ai-review), [MLX Studio review](/power-local-llm/mlx-studio-review), [Nativ review](/power-local-llm/nativ-review), [Ekorbia review]
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Local MLX models, optional cloud
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- MLX models with a local API
+- [Nativ](https://runnativ.ai)
+- Offline chat with local MLX models
+- [Ekorbia](https://ekorbia.com)
+- Small models on an 8 GB Mac
+- Latest GitHub releases, read 26 Dec 2026: Osaurus 1.0.25 (22 Dec 2026), MLX Studio v1.6.105 (25 Dec 2026), Nativ v1.1.0 (16 Dec 2026), Ekorbia v0.9.0 (5 Dec 2026). Mac requirements come from each maker\'s README or site.
+- LM Studio\'s system requirements page recommends 16 GB of RAM or more on a Mac and says an 8 GB Mac may work with smaller models.
+- **For a specific job, open the Mac list for it.** Each list below covers one task on the Mac, from dictation and translation to coding agents and image generation.
+- [Best Local Chat With Documents Apps for Mac: 8 Picks for Asking Your Files on a Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On](/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Best Local AI Code Assistants for Mac: 8 Picks for VS Code, JetBrains, Zed and More](/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS](/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Best Local AI Agents for Mac: 8 Picks for Multi-Step Tasks on Your Mac](/power-local-llm/best-local-ai-agents-for-mac)
+- [Best Local AI Computer-Use Agents for Mac: 8 Picks to See, Click and Type in Mac Apps](/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Best Local AI Personal Assistants for Mac: 8 Picks for Apple Silicon and Apple Apps](/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Best Local AI Notes Apps for Mac: 8 Picks for Notes, Vaults and Journals](/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Best Local AI Writing Apps for Mac: 8 Picks for Autocomplete and Email](/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Best Local AI Search Apps for Mac: 8 Picks for Finding Files, Notes and Mail on a Mac](/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Best Local AI Meeting Notes Apps for Mac: 8 Picks for Calls and Summaries](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Best Offline Dictation Apps for Mac: 8 Picks for Typing by Voice in Any Mac App](/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions](/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon](/power-local-llm/best-local-tts-mac)
+- [Best Local Voice Cloning Apps for Mac: 8 Picks for Cloning a Voice on Your Own Mac](/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Best Local Subtitle and Dubbing Apps for Mac: 8 Picks for Apple Silicon and Intel](/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Best Offline Translation Apps for Mac: 8 Picks for Any App, Safari and Books](/power-local-llm/best-offline-translation-apps-for-mac)
+- [Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs](/power-local-llm/best-local-ocr-apps-for-mac)
+- [Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version](/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Best Local AI Photo Library Apps for Mac: 8 Picks for Searching and Sorting Photos](/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Best Local AI Video Editing Apps for Mac: 8 Picks for Captions, Clips and Upscaling](/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Best Local AI Music and Audio Apps for Mac: 8 Picks for Songs, Stems and Plug-Ins](/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon](/power-local-llm/best-local-inference-engines-for-mac)
+- [Best Local MCP Servers for Mac: 8 Picks for Mail, Notes, Code and Mac Apps](/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (latest release 0.4.32, 19 Dec 2026; [release notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (latest release v0.40.26, 24 Dec 2026; [release notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (latest release Msty Studio 3.0.3, 25 Dec 2026; [release notes](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (latest release v0.14.3, 18 Dec 2026; [release notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (latest release v0.8.9, 23 Dec 2026; [release notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (latest release v1.25.2, 25 Dec 2026; [release notes](https://github.com/chatboxai/chatbox/releases)).
+- Newer Apple Silicon apps — Osaurus ([osaurus.ai](https://osaurus.ai); [releases](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [releases](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [releases](https://githu
+- Ollama engine and settings — [v0.40.0 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX on Apple Silicon), [context-length docs](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (turning cloud
+- Pricing and install pages — [LM Studio: free for work](https://lmstudio.ai/blog/free-for-work), [Msty pricing](https://msty.ai/pricing), [Msty install guide](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox pricing](https://chatboxai.app/en/pricing).
+- What is the best local LLM for Mac?
+- It depends on your memory, not on the app. As a starting guide, Jan\'s README lists about 8 GB of RAM for 3B models, 16 GB for 7B models and 32 GB for 13B models. Install LM Studio or Ollama first, then pick a model that fits; the guide Best Ollama Models for Apple Silicon lists models by memory siz
+- What is the best way to run a local LLM on a Mac?
+- For most people, LM Studio: install the app, download a small model inside it and start chatting. If you prefer the terminal, install Ollama with `brew install ollama` or the disk image, then start a model with `ollama run` and a model name. LM Studio needs Apple Silicon; Ollama also runs on Intel M
+- Does Ollama use MLX on a Mac?
+- On Apple Silicon, yes, for supported models. Ollama\'s v0.40.0 release notes (25 Sep 2026) say that model architectures supported by the MLX runtime run on MLX automatically. PromptQuorum has not measured the speed difference. Intel Macs run Ollama on the CPU only.
+- Die besten lokalen LLM-Apps für den Mac 2026: LM Studio, Ollama und Alternativen
+- Lokale LLM für Mac 2026: LM Studio, Ollama, Alternativen
+- Lokale LLM auf dem Mac: LM Studio, Ollama und Alternativen wie Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox im Vergleich. Kosten, Lizenz, macOS.
+- **Für die meisten Mac-Nutzer ist LM Studio (kostenlose grafische App, Apple Silicon, macOS 14+) mit einem kleinen Modell ein guter Start; Ollama passt, wenn Sie Kommandozeile und lokale API möchten, Jan als Open-Source-Chat-App.** AnythingLLM, Open WebUI, Msty, oMLX und Chatbox decken Dokumente, Bro
+- Neuere Apple-Silicon-Apps: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Ollama ist die Wahl für Terminal-Nutzer und Entwickler.** MIT-Lizenz, macOS 14+, nutzt die GPU von Apple-M-Chips (Intel-Macs nur CPU) und lässt sich per Disk-Image oder `brew install ollama` installieren.
+- **Verglichene Apps:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; dazu Loci und vier neuere Apple-Silicon-Apps (Osaurus, MLX Studio, Nativ, Ekorbia), die separat geführt werden.
+- **Aktuelle Upstream-Releases:** LM Studio 0.4.32 (19 Dez. 2026) · Ollama v0.40.26 (24 Dez. 2026) · Jan v0.8.8 (28 Okt. 2026) · Open WebUI v0.14.3 (18 Dez. 2026) · oMLX v0.8.9 (23 Dez. 2026) · AnythingLLM v1.21.0 (11 Dez. 2026) · Msty Studio 3.0.3 (25 Dez. 2026) · Chatbox v1.25.2 (25 Dez. 2026).
+- Für die meisten Mac-Nutzer ist 2026 LM Studio (kostenlos, Apple Silicon, macOS 14+) mit einem kleinen Modell ein guter Start; Ollama passt, wenn Sie das Terminal bevorzugen oder eine lokale API brauchen.
+- Apple Silicon oder Intel; Mindest-macOS nicht genannt
+- **Aktuelle Version:** 0.4.32, 19 Dez. 2026 ([Quelle](https://lmstudio.ai/changelog/lmstudio)).
+- **Ollama ist die Wahl für Terminal-Nutzer und für alles, was eine lokale Modell-API braucht.** Es läuft als Hintergrunddienst mit Kommandozeile, HTTP-API und Desktop-App. Vollständiger Test: [Ollama-Review](/de/power-local-llm/ollama-review). Einrichtung: [Ollama auf dem Mac](/de/local-llms/ollama-o
+- **Aktuelle Version:** v0.40.26, 24 Dez. 2026 ([Quelle](https://github.com/ollama/ollama/releases)).
+- **Engine:** Die Release Notes zu Ollama v0.40.0 (25 Sep. 2026) nennen: Auf Apple Silicon laufen Modellarchitekturen, die die MLX-Runtime unterstützt, automatisch auf MLX ([Release Notes](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Kontextlänge:** Die Ollama-Dokumentation legt die Standard-Kontextlänge nach verfügbarem VRAM fest, unter 24 GiB sind es 4k Token; bei abgeschnittenen langen Prompts hilft die [Dokumentation zur Kontextlänge](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx).
+- **Cloud-Modelle:** Ollama kann auch Cloud-Modelle ausführen. Damit alles auf Ihrem Mac bleibt, schalten Sie die Cloud-Funktionen mit `OLLAMA_NO_CLOUD=1` oder `disable_ollama_cloud` in `~/.ollama/server.json` ab ([Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Aktuelle Version:** Msty Studio 3.0.3, 25 Dez. 2026 ([Quelle](https://msty.ai/changelog)).
+- **Mac-Voraussetzung:** Die [Installationsanleitung](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) bietet je einen Build für Apple Silicon und für Intel-Macs; eine Mindestversion von macOS nennt sie nicht.
+- **Kosten:** Der Free-Tarif gilt für die private, nicht kommerzielle Nutzung; für die berufliche Nutzung ist ein kostenpflichtiger Tarif nötig ([Preise](https://msty.ai/pricing)).
+- **Aktuelle Version:** v0.14.3, 18 Dez. 2026 ([Quelle](https://github.com/open-webui/open-webui/releases)).
+- **Aktuelle Version:** v0.8.9, 23 Dez. 2026 ([Quelle](https://github.com/jundot/omlx/releases)).
+- **Mac-Voraussetzung:** Apple Silicon (M1 bis M5) und macOS 15.0 oder neuer (Projekt-README).
+- **Aktuelle Version:** v1.25.2, 25 Dez. 2026 ([Quelle](https://github.com/chatboxai/chatbox/releases)).
+- **Bezahlte Tarife:** Der Hersteller verkauft außerdem gehostete Chatbox-AI-Tarife (Free, Lite, Pro und Pro+ auf der [Preisseite](https://chatboxai.app/en/pricing)). Die Seite sagt nicht, ob lokale Modelle oder eigene API-Schlüssel einen Tarif brauchen; die Community Edition unter GPL-3.0 ist Open So
+- **Was es ist:** eine Closed-Source-App von Loci AI, Inc., die Modelle auf dem Gerät ausführt und laut Hersteller kostenlos ist. Laut Hersteller funktioniert der getippte Chat offline, sobald ein Modell heruntergeladen ist; Modell-Downloads und die optionale Websuche brauchen eine Verbindung. Auf dem
+- **Aktuelle Version:** Mac App Store v2.1.9, 25 Nov. 2026; Direktdownload v2.3.6 (Homebrew-Cask, aktualisiert 24 Dez. 2026, [Quelle](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 Nov. 2026 ([Quelle](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)
+- Neuere Apple-Silicon-Apps: Osaurus, MLX Studio, Nativ und Ekorbia
+- **Vier neuere Apps führen Modelle auf Macs mit Apple Silicon aus: Osaurus, MLX Studio, Nativ und Ekorbia.** Zu jeder gibt es eine PromptQuorum-Rezension: [Osaurus-Review](/de/power-local-llm/osaurus-ai-review), [MLX-Studio-Review](/de/power-local-llm/mlx-studio-review), [Nativ-Review](/de/power-loca
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Lokale MLX-Modelle, optional Cloud
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- MLX-Modelle mit lokaler API
+- [Nativ](https://runnativ.ai)
+- Offline-Chat mit lokalen MLX-Modellen
+- [Ekorbia](https://ekorbia.com)
+- Kleine Modelle auf einem 8-GB-Mac
+- Aktuelle GitHub-Releases, gelesen am 26 Dez. 2026: Osaurus 1.0.25 (22 Dez. 2026), MLX Studio v1.6.105 (25 Dez. 2026), Nativ v1.1.0 (16 Dez. 2026), Ekorbia v0.9.0 (5 Dez. 2026). Die Mac-Voraussetzungen stammen aus der README oder der Website des jeweiligen Herstellers.
+- Die Seite zu den LM-Studio-Systemanforderungen empfiehlt auf dem Mac 16 GB RAM oder mehr und nennt, dass ein Mac mit 8 GB mit kleineren Modellen funktionieren kann.
+- **Für eine bestimmte Aufgabe öffnen Sie die passende Mac-Liste.** Jede Liste unten behandelt eine Aufgabe auf dem Mac, von Diktat und Übersetzung bis zu Coding-Agenten und Bilderzeugung.
+- [Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 8 Empfehlungen, um eigene Dateien auf dem Mac zu befragen](/de/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Beste lokale RAG-Frameworks für den Mac: 8 Empfehlungen zum Installieren und Aufbauen](/de/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Beste lokale KI-Code-Assistenten für den Mac: 8 Empfehlungen für VS Code, JetBrains, Zed und mehr](/de/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Beste lokale Coding-Agents fürs Terminal auf dem Mac: 8 Empfehlungen für die Kommandozeile unter macOS](/de/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Beste lokale KI-Agenten für den Mac: 8 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac](/de/power-local-llm/best-local-ai-agents-for-mac)
+- [Beste lokale KI-Agenten für den Mac: 8 Empfehlungen, die in Mac-Apps sehen, klicken und tippen](/de/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Beste lokale KI-Assistenten für den Mac: 8 Empfehlungen für Apple Silicon und Apple-Apps](/de/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Beste lokale KI-Notiz-Apps für den Mac: 8 Empfehlungen für Notizen, Vaults und Tagebücher](/de/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Beste lokale KI-Schreib-Apps für den Mac: 8 Empfehlungen für Autovervollständigung und E-Mails](/de/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Beste lokale KI-Suchapps für den Mac: 8 Empfehlungen zum Finden von Dateien, Notizen und Mails auf dem Mac](/de/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Beste lokale KI-Workflow-Builder für den Mac: 8 Empfehlungen zum Automatisieren auf Ihrem Mac](/de/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 8 Empfehlungen für Gespräche und Zusammenfassungen](/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Beste Offline-Diktier-Apps für den Mac: 8 Empfehlungen zum Tippen per Sprache in jeder Mac-App](/de/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Beste Offline-Speech-to-Text-Apps für den Mac: 8 Empfehlungen für Dateien, Untertitel und Live-Untertitel](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Die beste lokale TTS-Engine für Mac (2026): Was wirklich Apple Silicon nutzt](/de/power-local-llm/best-local-tts-mac)
+- [Beste lokale Voice-Cloning-Apps für den Mac: 8 Empfehlungen zum Klonen einer Stimme auf dem eigenen Mac](/de/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Beste lokale Untertitel- und Dubbing-Apps für den Mac: 8 Empfehlungen für Apple Silicon und Intel](/de/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Beste Offline-Übersetzungs-Apps für den Mac: 8 Empfehlungen für jede App, Safari und Bücher](/de/power-local-llm/best-offline-translation-apps-for-mac)
+- [Beste lokale OCR-Apps für den Mac: 8 Empfehlungen für Screenshots, Scans und PDFs](/de/power-local-llm/best-local-ocr-apps-for-mac)
+- [Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Empfehlungen nach Chip und macOS-Version](/de/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac: 8 Empfehlungen nach Chip und macOS-Version](/de/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Beste lokale Fotoverwaltung für den Mac: 8 Empfehlungen zum Suchen und Ordnen von Fotos](/de/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Beste lokale KI-Videoschnitt-Apps für den Mac: 8 Empfehlungen für Untertitel, Clips und Hochskalierung](/de/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Beste lokale KI-Musik- und Audio-Apps für den Mac: 8 Empfehlungen für Songs, Stems und Plug-ins](/de/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Beste lokale LLM-Inferenz-Engines für den Mac: 8 Empfehlungen für Apple Silicon](/de/power-local-llm/best-local-inference-engines-for-mac)
+- [Beste lokale MCP-Server für den Mac: 8 Empfehlungen für Mail, Notizen, Code und Mac-Apps](/de/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (aktuelle Version 0.4.32, 19 Dez. 2026; [Release Notes](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (aktuelle Version v0.40.26, 24 Dez. 2026; [Release Notes](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (aktuelle Version Msty Studio 3.0.3, 25 Dez. 2026; [Release Notes](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (aktuelle Version v0.14.3, 18 Dez. 2026; [Release Notes](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (aktuelle Version v0.8.9, 23 Dez. 2026; [Release Notes](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (aktuelle Version v1.25.2, 25 Dez. 2026; [Release Notes](https://github.com/chatboxai/chatbox/releases)).
+- Neuere Apple-Silicon-Apps — Osaurus ([osaurus.ai](https://osaurus.ai); [Releases](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [Releases](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [Releases](https://gith
+- Ollama-Engine und Einstellungen — [Release Notes v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX auf Apple Silicon), [Dokumentation zur Kontextlänge](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md
+- Preis- und Installationsseiten — [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work), [Msty-Preise](https://msty.ai/pricing), [Msty-Installationsanleitung](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox-Preise](https://chatboxai.app/en/pricing
+- Welches ist das beste lokale LLM für den Mac?
+- Das hängt vom Arbeitsspeicher ab, nicht von der App. Als Richtwert nennt die Jan-README etwa 8 GB RAM für 3B-Modelle, 16 GB für 7B-Modelle und 32 GB für 13B-Modelle. Installieren Sie zuerst LM Studio oder Ollama und wählen Sie dann ein passendes Modell; der Leitfaden „Beste Ollama-Modelle für Apple 
+- Wie führt man am besten ein lokales LLM auf dem Mac aus?
+- Für die meisten passt LM Studio: App installieren, darin ein kleines Modell herunterladen und losschreiben. Wer das Terminal bevorzugt, installiert Ollama mit `brew install ollama` oder über das Disk-Image und startet ein Modell mit `ollama run` und einem Modellnamen. LM Studio braucht Apple Silicon
+- Nutzt Ollama auf dem Mac MLX?
+- Auf Apple Silicon ja, für unterstützte Modelle. Laut den Release Notes zu Ollama v0.40.0 (25 Sep. 2026) laufen Modellarchitekturen, die die MLX-Runtime unterstützt, automatisch auf MLX. PromptQuorum hat den Geschwindigkeitsunterschied nicht gemessen. Intel-Macs führen Ollama nur auf der CPU aus.
+- Mac ローカルLLMおすすめアプリ2026年版：LM Studio、Ollamaと代替アプリを比較
+- Mac ローカルLLMおすすめ2026：LM Studio他
+- Mac向けローカルLLMアプリのおすすめを比較：LM Studio、Ollama、Jan、Msty、AnythingLLMほか。費用、ライセンス、macOS要件、おすすめの用途を整理します。
+- **ほとんどのMacユーザーには、LM Studio（無料のGUIアプリ、Apple Silicon、macOS 14以降）に小さなモデルを入れる方法がおすすめです。コマンドラインとローカルAPIが欲しいならOllama、オープンソースのチャットアプリならJanを選びましょう。** AnythingLLM、Open WebUI、Msty、oMLX、Chatboxは、文書、ブラウザ、複数モデル、Apple MLX、軽量クライアントの用途をカバーします。
+- Apple Silicon向けの新しめのアプリ：Osaurus、MLX Studio、Nativ、Ekorbia
+- **Ollamaはターミナル利用者と開発者に向いています。** MITライセンス、macOS 14以降、Apple MシリーズのGPUで動作し（IntelはCPUのみ）、ディスクイメージまたは`brew install ollama`で導入できます。
+- **比較したアプリ：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox。これとは別に、Lociと新しめのApple Siliconアプリ4本（Osaurus、MLX Studio、Nativ、Ekorbia）も掲載。
+- **最新の上流リリース：** LM Studio 0.4.32（2026年12月19日）・Ollama v0.40.26（2026年12月24日）・Jan v0.8.8（2026年10月28日）・Open WebUI v0.14.3（2026年12月18日）・oMLX v0.8.9（2026年12月23日）・AnythingLLM v1.21.0（2026年12月11日）・Msty Studio 3.0.3（2026年12月25日）・Chatbox v1.25.2（2026年12月25日）。
+- 2026年のほとんどのMacユーザーには、LM Studio（無料、Apple Silicon、macOS 14以降）に小さなモデルを入れる方法がおすすめで、ターミナル派やローカルAPIが必要ならOllamaが向いています。
+- Apple Silicon版・Intel版（最低macOS未記載）
+- **最新リリース：** 0.4.32、2026年12月19日（[出典](https://lmstudio.ai/changelog/lmstudio)）。
+- **Ollamaは、ターミナル利用者と、ローカルのモデルAPIが必要な用途に向いています。** コマンドライン、HTTP API、デスクトップアプリを備えたバックグラウンドサービスとして動作します。詳細レビュー：[Ollamaレビュー](/ja/power-local-llm/ollama-review)。導入ガイド：[MacでのOllama](/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026)。
+- **最新リリース：** v0.40.26、2026年12月24日（[出典](https://github.com/ollama/ollama/releases)）。
+- **エンジン：** Ollama v0.40.0のリリースノート（2026年9月25日）によると、Apple Siliconでは、MLXランタイムが対応するモデルアーキテクチャは自動的にMLXで動作します（[リリースノート](https://github.com/ollama/ollama/releases/tag/v0.40.0)）。
+- **コンテキスト長：** Ollamaのドキュメントでは、既定のコンテキスト長を利用可能なVRAMで決めており、24 GiB未満では4kトークンです。長いプロンプトが切れる場合は[コンテキスト長のドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)を参照してください。
+- **クラウドモデル：** Ollamaはクラウドモデルも実行できます。すべてをMac上に留めるには、`OLLAMA_NO_CLOUD=1`または`~/.ollama/server.json`の`disable_ollama_cloud`でクラウド機能をオフにします（[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。
+- **最新リリース：** Msty Studio 3.0.3、2026年12月25日（[出典](https://msty.ai/changelog)）。
+- **Macの要件：** [インストールガイド](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)にはApple Silicon用とIntel Mac用のビルドがあり、最低限のmacOSバージョンは記載されていません。
+- **費用：** Freeプランは個人の非商用利用向けで、業務での利用には有料プランが必要です（[料金](https://msty.ai/pricing)）。
+- **最新リリース：** v0.14.3、2026年12月18日（[出典](https://github.com/open-webui/open-webui/releases)）。
+- **最新リリース：** v0.8.9、2026年12月23日（[出典](https://github.com/jundot/omlx/releases)）。
+- **Macの要件：** Apple Silicon（M1〜M5）とmacOS 15.0以降（プロジェクトのREADME）。
+- **最新リリース：** v1.25.2、2026年12月25日（[出典](https://github.com/chatboxai/chatbox/releases)）。
+- **有料プラン：** 開発元はホスト型のChatbox AIプラン（[料金ページ](https://chatboxai.app/en/pricing)にFree、Lite、Pro、Pro+）も販売しています。ローカルモデルや自分のAPIキーの利用にプランが必要かどうかは、このページに記載がありません。GPL-3.0のCommunity Editionはオープンソースです。
+- **概要：** Loci AI, Inc.のクローズドソースアプリで、モデルを端末上で実行し、開発元によれば無料です。開発元によれば、モデルをダウンロードした後は、文字入力のチャットをオフラインで続けられます。モデルのダウンロードとオプションのウェブ検索には接続が必要です。Macではオープンモデルをダウンロードして使い（サイトにはGemma、Qwen、Llama、Phiが挙がっています）、Appleのシステム基盤モデルは未確認です。Mac App Storeと[askloci.ai](https://askloci.ai)からの直接ダウンロードで入手できます。
+- **最新リリース：** Mac App Store v2.1.9（2026年11月25日）、直接ダウンロード版v2.3.6（Homebrew Cask、2026年12月24日更新、[出典](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)）、iOS v1.3.45（2026年11月25日）（[出典](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- Apple Silicon向けの新しめのアプリ：Osaurus、MLX Studio、Nativ、Ekorbia
+- **Apple Silicon搭載Macでモデルを動かす新しめのアプリが4本あります：Osaurus、MLX Studio、Nativ、Ekorbia。** いずれもPromptQuorumのレビューがあります：[Osaurusレビュー](/ja/power-local-llm/osaurus-ai-review)、[MLX Studioレビュー](/ja/power-local-llm/mlx-studio-review)、[Nativレビュー](/ja/power-local-llm/nativ-review)、[Ekorbiaレビュー](/ja/power-local-llm/ekorb
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon、macOS 15.5以降
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon（M1〜M5）、macOS 14.5以降
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 最新のGitHubリリース（2026年12月26日確認）：Osaurus 1.0.25（2026年12月22日）、MLX Studio v1.6.105（2026年12月25日）、Nativ v1.1.0（2026年12月16日）、Ekorbia v0.9.0（2026年12月5日）。Macの要件は各開発元のREADMEまたはサイトによります。
+- LM Studioのシステム要件ページは、Macで16 GB以上のRAMを推奨しており、8 GBのMacでは小さめのモデルなら動く場合があると説明しています。
+- **特定の用途には、その用途のMac向けリストを開いてください。** 以下の各リストは、音声入力や翻訳からコーディングエージェント、画像生成まで、Macでの1つの作業を扱います。
+- [Mac向けローカルAIドキュメントチャットアプリおすすめ8選：Macで自分のPDFやファイルに質問](/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac向けローカルRAGフレームワークおすすめ8選：インストールして土台にできるもの](/ja/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Macで使えるローカルAIコードアシスタントおすすめ8選：VS Code・JetBrains・Zedなど](/ja/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Mac向けターミナル型コーディングエージェントおすすめ8選：ローカルモデルで使うコマンドライン](/ja/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac向けローカルAIエージェントおすすめ8選：Mac上で複数ステップの作業を任せる](/ja/power-local-llm/best-local-ai-agents-for-mac)
+- [ローカルAIでMacを操作するエージェントおすすめ8選：Macアプリの画面を見てクリック・入力](/ja/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac向けローカルAIパーソナルアシスタントおすすめ8選：AppleシリコンとAppleアプリに合うもの](/ja/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac向けローカルAIノートアプリおすすめ8選：メモ、Vault、日記で選ぶ](/ja/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac向けローカルAI文章作成アプリおすすめ8選｜入力補完・校正・メール](/ja/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac向けローカルAI検索アプリおすすめ8選：ファイル・メモ・メールをMacの中で探す](/ja/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac向けローカルAIワークフロー作成ツールおすすめ8選：Macでタスクを自動化する](/ja/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac向けローカルAI議事録アプリのおすすめ8選：通話の録音と要約](/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac向けオフライン音声入力アプリおすすめ8選：どのMacアプリにも声で入力できる](/ja/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac向けベストなローカルTTSエンジン(2026):実際にApple Siliconを使うのはどれか](/ja/power-local-llm/best-local-tts-mac)
+- [Mac向けローカル音声クローンアプリおすすめ8選：自分のMacで声をクローンする](/ja/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mac向け字幕・吹き替えアプリおすすめ8選｜Appleシリコン・Intel別に選ぶ動画翻訳](/ja/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mac向けオフライン翻訳アプリおすすめ8選：選択テキスト・Safari・書籍・音声](/ja/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac向けローカルOCRアプリおすすめ8選：スクリーンショット・スキャン・PDFを文字に](/ja/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ](/ja/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac向けローカルAI写真編集・高画質化アプリおすすめ8選：チップとmacOSのバージョンで選ぶ](/ja/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac向けローカルAI写真管理アプリおすすめ8選：写真の検索と整理](/ja/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac向けローカルAI動画編集アプリおすすめ8選：字幕・クリップ・アップスケール](/ja/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mac向けローカルAI音楽・オーディオアプリおすすめ8選｜作曲・ステム分離・プラグイン](/ja/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mac向けローカルLLM推論エンジンのおすすめ8選：Apple Siliconでの選び方](/ja/power-local-llm/best-local-inference-engines-for-mac)
+- [Mac向けローカルMCPサーバーおすすめ8選：メール・メモ・コード・Macアプリをつなぐ](/ja/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)（最新リリース0.4.32、2026年12月19日、[リリースノート](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama — [ollama.com](https://ollama.com)（最新リリースv0.40.26、2026年12月24日、[リリースノート](https://github.com/ollama/ollama/releases)）。
+- Msty — [msty.ai](https://msty.ai)（最新リリースMsty Studio 3.0.3、2026年12月25日、[リリースノート](https://msty.ai/changelog)）。
+- Open WebUI — [openwebui.com](https://openwebui.com)（最新リリースv0.14.3、2026年12月18日、[リリースノート](https://github.com/open-webui/open-webui/releases)）。
+- oMLX — [omlx.ai](https://omlx.ai)（最新リリースv0.8.9、2026年12月23日、[リリースノート](https://github.com/jundot/omlx/releases)）。
+- Chatbox — [chatboxai.app](https://chatboxai.app)（最新リリースv1.25.2、2026年12月25日、[リリースノート](https://github.com/chatboxai/chatbox/releases)）。
+- Apple Silicon向けの新しめのアプリ — Osaurus ([osaurus.ai](https://osaurus.ai); [リリース](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [リリース](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [リリース](https://github.com/Neywa-L
+- Ollamaのエンジンと設定 — [v0.40.0のリリースノート](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple SiliconでのMLX), [コンテキスト長のドキュメント](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (クラウド機能のオフ).
+- 料金・インストールのページ — [LM Studio：業務利用も無料](https://lmstudio.ai/blog/free-for-work), [Mstyの料金](https://msty.ai/pricing), [Mstyのインストールガイド](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatboxの料金](https://chatboxai.app/en/pricing).
+- アプリではなくメモリで決まります。目安として、JanのREADMEは3Bモデルに約8 GB、7Bモデルに16 GB、13Bモデルに32 GBのRAMを挙げています。まずLM StudioかOllamaを入れ、メモリに収まるモデルを選んでください。「Apple Silicon向けOllamaモデルのおすすめ」のガイドに、メモリ別のモデルがあります。
+- ほとんどの人にはLM Studioが簡単です。アプリを入れ、その中で小さなモデルをダウンロードし、チャットを始めます。ターミナルを使うなら、`brew install ollama`またはディスクイメージでOllamaを入れ、`ollama run`にモデル名を続けてモデルを起動します。LM StudioはApple Siliconが必要で、OllamaはIntel Macでも動きますが、CPUのみです。
+- Apple Siliconでは、対応モデルについて使います。Ollama v0.40.0のリリースノート（2026年9月25日）によると、MLXランタイムが対応するモデルアーキテクチャは自動的にMLXで動作します。速度の差はPromptQuorumでは測定していません。Intel MacではOllamaはCPUのみで動作します。
+- Meilleures apps LLM locales pour Mac en 2026 : LM Studio, Ollama et alternatives
+- LLM local sur Mac 2026 : LM Studio, Ollama et alternatives
+- Comparez les apps LLM locales pour Mac : LM Studio, Ollama et alternatives (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coût, licence, macOS.
+- Apps Apple Silicon plus récentes : Osaurus, MLX Studio, Nativ, Ekorbia
+- **Ollama convient aux utilisateurs du terminal et aux développeurs.** Licence MIT, macOS 14+, utilise le GPU des puces Apple M (Mac Intel : CPU seul) et s’installe via une image disque ou `brew install ollama`.
+- **Apps comparées :** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox ; plus Loci et quatre apps Apple Silicon plus récentes (Osaurus, MLX Studio, Nativ, Ekorbia), présentées à part.
+- **Dernières versions amont :** LM Studio 0.4.32 (19 déc. 2026) · Ollama v0.40.26 (24 déc. 2026) · Jan v0.8.8 (28 oct. 2026) · Open WebUI v0.14.3 (18 déc. 2026) · oMLX v0.8.9 (23 déc. 2026) · AnythingLLM v1.21.0 (11 déc. 2026) · Msty Studio 3.0.3 (25 déc. 2026) · Chatbox v1.25.2 (25 déc. 2026).
+- Apple Silicon ou Intel ; macOS minimum non indiqué
+- **Dernière version :** 0.4.32, 19 déc. 2026 ([source](https://lmstudio.ai/changelog/lmstudio)).
+- **Ollama est le choix des utilisateurs du terminal et de tout ce qui a besoin d’une API de modèles locale.** Il tourne comme service d’arrière-plan avec une ligne de commande, une API HTTP et une app de bureau. Test complet : [test d’Ollama](/fr/power-local-llm/ollama-review). Guide d’installation :
+- **Dernière version :** v0.40.26, 24 déc. 2026 ([source](https://github.com/ollama/ollama/releases)).
+- **Moteur :** les notes de version d’Ollama v0.40.0 (25 sept. 2026) indiquent que, sur Apple Silicon, les architectures de modèles prises en charge par le runtime MLX s’exécutent automatiquement sur MLX ([notes de version](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Longueur de contexte :** la documentation d’Ollama fixe la longueur de contexte par défaut selon la VRAM disponible, 4k tokens en dessous de 24 GiB ; si de longs prompts sont tronqués, consultez la [documentation sur la longueur de contexte](https://github.com/ollama/ollama/blob/main/docs/context-
+- **Modèles cloud :** Ollama peut aussi exécuter des modèles cloud. Pour que tout reste sur votre Mac, désactivez les fonctions cloud avec `OLLAMA_NO_CLOUD=1` ou `disable_ollama_cloud` dans `~/.ollama/server.json` ([FAQ d’Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Dernière version :** Msty Studio 3.0.3, 25 déc. 2026 ([source](https://msty.ai/changelog)).
+- **Configuration Mac :** le [guide d’installation](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) propose une version pour Apple Silicon et une pour les Mac Intel ; il n’indique aucune version minimale de macOS.
+- **Coût :** l’offre Free est réservée à un usage personnel non commercial ; un usage professionnel demande une offre payante ([tarifs](https://msty.ai/pricing)).
+- **Dernière version :** v0.14.3, 18 déc. 2026 ([source](https://github.com/open-webui/open-webui/releases)).
+- **Dernière version :** v0.8.9, 23 déc. 2026 ([source](https://github.com/jundot/omlx/releases)).
+- **Configuration Mac :** Apple Silicon (M1 à M5) et macOS 15.0 ou plus récent (README du projet).
+- **Dernière version :** v1.25.2, 25 déc. 2026 ([source](https://github.com/chatboxai/chatbox/releases)).
+- **Offres payantes :** l’éditeur vend aussi des offres Chatbox AI hébergées (Free, Lite, Pro et Pro+ sur sa [page de tarifs](https://chatboxai.app/en/pricing)). Cette page ne dit pas si les modèles locaux ou vos propres clés d’API nécessitent une offre ; la Community Edition sous GPL-3.0 est open sou
+- **Ce que c’est :** une app à code fermé de Loci AI, Inc. qui exécute les modèles sur l’appareil et qui est gratuite selon l’éditeur. Selon l’éditeur, le chat écrit continue de fonctionner hors ligne une fois un modèle téléchargé ; le téléchargement des modèles et la recherche web optionnelle exigent
+- **Dernière version :** Mac App Store v2.1.9, 25 nov. 2026 ; téléchargement direct v2.3.6 (cask Homebrew mis à jour le 24 déc. 2026, [source](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)) ; iOS v1.3.45, 25 nov. 2026 ([source](https://apps.apple.com/us/app/private-local-ai-loci/id6
+- Apps Apple Silicon plus récentes : Osaurus, MLX Studio, Nativ et Ekorbia
+- **Quatre apps plus récentes exécutent des modèles sur les Mac Apple Silicon : Osaurus, MLX Studio, Nativ et Ekorbia.** Chacune a une analyse PromptQuorum : [analyse d’Osaurus](/fr/power-local-llm/osaurus-ai-review), [analyse de MLX Studio](/fr/power-local-llm/mlx-studio-review), [analyse de Nativ](/
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modèles MLX locaux, cloud en option
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modèles MLX avec API locale
+- [Nativ](https://runnativ.ai)
+- Chat hors ligne avec modèles MLX locaux
+- [Ekorbia](https://ekorbia.com)
+- Petits modèles sur un Mac de 8 Go
+- Dernières versions GitHub, lues le 26 déc. 2026 : Osaurus 1.0.25 (22 déc. 2026), MLX Studio v1.6.105 (25 déc. 2026), Nativ v1.1.0 (16 déc. 2026), Ekorbia v0.9.0 (5 déc. 2026). La configuration Mac vient du README ou du site de chaque éditeur.
+- La page des exigences système de LM Studio recommande 16 Go de RAM ou plus sur un Mac et indique qu’un Mac de 8 Go peut fonctionner avec des modèles plus petits.
+- **Pour un usage précis, ouvrez la liste Mac correspondante.** Chaque liste ci-dessous couvre une tâche sur Mac, de la dictée et de la traduction aux agents de code et à la génération d’images.
+- [Meilleures applis locales pour discuter avec ses documents sur Mac : 8 choix pour interroger ses fichiers sur un Mac](/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Meilleurs frameworks RAG locaux pour Mac : 8 choix à installer et sur lesquels construire](/fr/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Meilleurs assistants de code IA locaux pour Mac : 8 choix pour VS Code, JetBrains, Zed et plus](/fr/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Meilleurs agents de codage locaux en terminal pour Mac : 8 choix pour la ligne de commande sous macOS](/fr/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Meilleurs agents IA locaux pour Mac : 8 choix pour des tâches en plusieurs étapes sur votre Mac](/fr/power-local-llm/best-local-ai-agents-for-mac)
+- [Meilleurs agents d’IA locale pour piloter un Mac : 8 choix qui voient, cliquent et tapent dans les apps Mac](/fr/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Meilleurs assistants personnels d’IA locale pour Mac : 8 choix pour Apple silicon et les apps Apple](/fr/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Meilleures applications de notes avec IA locale pour Mac : 8 choix pour notes, coffres et journaux](/fr/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Meilleures applications d’écriture avec IA locale pour Mac : 8 choix pour la saisie assistée et les e-mails](/fr/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Meilleures applications de recherche IA locale pour Mac : 8 choix pour retrouver fichiers, notes et e-mails sur un Mac](/fr/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Meilleurs outils de workflow IA locale pour Mac : 8 choix pour automatiser des tâches sur votre Mac](/fr/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Meilleures applications d’IA locale pour notes de réunion sur Mac : 8 choix pour les appels et les résumés](/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Meilleures applications de dictée vocale hors ligne pour Mac : 8 choix pour saisir à la voix dans n’importe quelle appli](/fr/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Meilleures applications de transcription hors ligne pour Mac : 8 choix pour fichiers, sous-titres et sous-titres en direct](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Meilleur moteur TTS local pour Mac (2026) : ce qui utilise vraiment Apple Silicon](/fr/power-local-llm/best-local-tts-mac)
+- [Meilleures applications de clonage de voix pour Mac : 8 choix pour cloner une voix sur votre propre Mac](/fr/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Meilleures applications de sous-titrage et de doublage pour Mac : 8 choix pour Apple silicon et Intel](/fr/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Meilleures applications de traduction hors ligne pour Mac : 8 choix pour toute application, Safari et les livres](/fr/power-local-llm/best-offline-translation-apps-for-mac)
+- [Meilleures applications OCR locales pour Mac : 8 choix pour captures d’écran, scans et PDF](/fr/power-local-llm/best-local-ocr-apps-for-mac)
+- [Meilleures applications locales de génération d’images pour Mac : 8 choix selon la puce et macOS](/fr/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Meilleures applications locales de retouche photo et d’upscaling pour Mac : 8 choix selon la puce et macOS](/fr/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Meilleures photothèques IA locales pour Mac : 8 choix pour rechercher et classer vos photos](/fr/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Meilleures applications de montage vidéo avec IA locale pour Mac : 8 choix pour sous-titres, clips et agrandissement](/fr/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Meilleures applications de musique et d’audio en IA locale pour Mac : 8 choix pour chansons, stems et plug-ins](/fr/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Meilleurs moteurs d’inférence LLM en local pour Mac : 8 choix pour Apple Silicon](/fr/power-local-llm/best-local-inference-engines-for-mac)
+- [Meilleurs serveurs MCP locaux pour Mac : 8 choix pour le courrier, les notes, le code et les apps Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (dernière version 0.4.32, 19 déc. 2026 ; [notes de version](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (dernière version v0.40.26, 24 déc. 2026 ; [notes de version](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (dernière version Msty Studio 3.0.3, 25 déc. 2026 ; [notes de version](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (dernière version v0.14.3, 18 déc. 2026 ; [notes de version](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (dernière version v0.8.9, 23 déc. 2026 ; [notes de version](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (dernière version v1.25.2, 25 déc. 2026 ; [notes de version](https://github.com/chatboxai/chatbox/releases)).
+- Apps Apple Silicon plus récentes — Osaurus ([osaurus.ai](https://osaurus.ai); [versions](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versions](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versions](https
+- Moteur et réglages d’Ollama — [notes de version v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX sur Apple Silicon), [documentation sur la longueur de contexte](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/d
+- Pages de tarifs et d’installation — [LM Studio : gratuit pour le travail](https://lmstudio.ai/blog/free-for-work), [tarifs Msty](https://msty.ai/pricing), [guide d’installation de Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [tarifs Chatbox](https://chatboxai.app/en/pri
+- Quel est le meilleur LLM local pour Mac ?
+- Cela dépend de votre mémoire, pas de l’app. Comme repère, le README de Jan indique environ 8 Go de RAM pour les modèles 3B, 16 Go pour les modèles 7B et 32 Go pour les modèles 13B. Installez d’abord LM Studio ou Ollama, puis choisissez un modèle adapté ; le guide « Meilleurs modèles Ollama pour Appl
+- Quelle est la meilleure façon d’exécuter un LLM local sur Mac ?
+- Pour la plupart des gens, LM Studio : installez l’app, téléchargez-y un petit modèle et commencez à discuter. Si vous préférez le terminal, installez Ollama avec `brew install ollama` ou l’image disque, puis lancez un modèle avec `ollama run` suivi du nom du modèle. LM Studio exige Apple Silicon ; O
+- Ollama utilise-t-il MLX sur Mac ?
+- Sur Apple Silicon, oui, pour les modèles pris en charge. Les notes de version d’Ollama v0.40.0 (25 sept. 2026) indiquent que les architectures prises en charge par le runtime MLX s’exécutent automatiquement sur MLX. PromptQuorum n’a pas mesuré la différence de vitesse. Les Mac Intel exécutent Ollama
+- 2026年Mac本地LLM应用推荐：LM Studio、Ollama及替代方案对比
+- Mac本地LLM推荐2026：LM Studio、Ollama
+- 对比Mac本地LLM应用：LM Studio、Ollama及Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox等替代方案。费用、许可证与macOS要求。
+- 较新的Apple Silicon应用：Osaurus、MLX Studio、Nativ、Ekorbia
+- **Ollama适合终端用户和开发者。** MIT许可证，macOS 14及以上，使用Apple M系列芯片的GPU（Intel Mac仅CPU），可通过磁盘映像或`brew install ollama`安装。
+- **对比的应用：** LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox；另外单独列出Loci和四款较新的Apple Silicon应用（Osaurus、MLX Studio、Nativ、Ekorbia）。
+- **最新上游版本：** LM Studio 0.4.32（2026年12月19日）· Ollama v0.40.26（2026年12月24日）· Jan v0.8.8（2026年10月28日）· Open WebUI v0.14.3（2026年12月18日）· oMLX v0.8.9（2026年12月23日）· AnythingLLM v1.21.0（2026年12月11日）· Msty Studio 3.0.3（2026年12月25日）· Chatbox v1.25.2（2026年12月25日）。
+- Apple Silicon或Intel版；未列出最低macOS
+- **最新版本：** 0.4.32，2026年12月19日（[来源](https://lmstudio.ai/changelog/lmstudio)）。
+- **Ollama适合终端用户和一切需要本地模型API的场景。** 它以后台服务运行，提供命令行、HTTP API和桌面应用。完整评测：[Ollama评测](/zh/power-local-llm/ollama-review)。安装指南：[在Mac上使用Ollama](/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026)。
+- **最新版本：** v0.40.26，2026年12月24日（[来源](https://github.com/ollama/ollama/releases)）。
+- **引擎：** Ollama v0.40.0发布说明（2026年9月25日）称，在Apple Silicon上，MLX运行时支持的模型架构会自动在MLX上运行（[发布说明](https://github.com/ollama/ollama/releases/tag/v0.40.0)）。
+- **上下文长度：** Ollama文档按可用显存（VRAM）设定默认上下文长度，低于24 GiB时为4k令牌；如果长提示词被截断，请查看[上下文长度文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)。
+- **云端模型：** Ollama也能运行云端模型。若要让一切都留在你的Mac上，请用`OLLAMA_NO_CLOUD=1`或`~/.ollama/server.json`中的`disable_ollama_cloud`关闭云功能（[Ollama常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)）。
+- **最新版本：** Msty Studio 3.0.3，2026年12月25日（[来源](https://msty.ai/changelog)）。
+- **Mac要求：** [安装指南](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)提供Apple Silicon版和Intel Mac版安装包，未列出最低macOS版本。
+- **费用：** Free方案仅限个人非商业使用；专业用途需要付费方案（[定价](https://msty.ai/pricing)）。
+- **最新版本：** v0.14.3，2026年12月18日（[来源](https://github.com/open-webui/open-webui/releases)）。
+- **最新版本：** v0.8.9，2026年12月23日（[来源](https://github.com/jundot/omlx/releases)）。
+- **Mac要求：** Apple Silicon（M1至M5）和macOS 15.0或更高版本（项目README）。
+- **最新版本：** v1.25.2，2026年12月25日（[来源](https://github.com/chatboxai/chatbox/releases)）。
+- **付费方案：** 开发者还销售托管的Chatbox AI方案（[定价页](https://chatboxai.app/en/pricing)列出Free、Lite、Pro和Pro+）。该页面没有说明使用本地模型或自己的API密钥是否需要方案；GPL-3.0的社区版是开源的。
+- **简介：** Loci AI, Inc.的闭源应用，在设备上运行模型，据开发者称免费。据开发者称，下载模型后，文字聊天可离线继续使用；下载模型和可选的网页搜索需要联网。在Mac上下载使用开放模型（官网列出Gemma、Qwen、Llama和Phi），Apple系统基础模型尚未得到证实。可通过Mac App Store获取，也可从[askloci.ai](https://askloci.ai)直接下载。
+- **最新版本：** Mac App Store v2.1.9，2026年11月25日；直接下载版v2.3.6（Homebrew cask，2026年12月24日更新，[来源](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)）；iOS v1.3.45，2026年11月25日（[来源](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)）。
+- 较新的Apple Silicon应用：Osaurus、MLX Studio、Nativ和Ekorbia
+- **有四款较新的应用可在Apple Silicon Mac上运行模型：Osaurus、MLX Studio、Nativ和Ekorbia。** 每款都有PromptQuorum评测：[Osaurus评测](/zh/power-local-llm/osaurus-ai-review)、[MLX Studio评测](/zh/power-local-llm/mlx-studio-review)、[Nativ评测](/zh/power-local-llm/nativ-review)、[Ekorbia评测](/zh/power-local-llm/ekorbia-review)。以下信息来自各开发者的官网
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon，macOS 15.5+
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon（M1–M5），macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 最新GitHub版本（2026年12月26日读取）：Osaurus 1.0.25（2026年12月22日）、MLX Studio v1.6.105（2026年12月25日）、Nativ v1.1.0（2026年12月16日）、Ekorbia v0.9.0（2026年12月5日）。Mac要求来自各开发者的README或官网。
+- LM Studio系统要求页面建议Mac配备16 GB或更多内存，并称8 GB的Mac搭配较小的模型可能可用。
+- **需要某项具体用途时，请打开对应的Mac榜单。** 下面每个榜单涵盖Mac上的一项任务，从听写和翻译到编程代理和图像生成。
+- [Mac 本地 AI 文档对话应用推荐：8 款可在 Mac 上向自己的 PDF 和文件提问的应用](/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac 本地 RAG 框架推荐：8 个可安装并在其上构建的选择](/zh/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Mac 上最好的本地 AI 代码助手：适用于 VS Code、JetBrains、Zed 等的 8 款推荐](/zh/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [最佳 Mac 本地终端编程智能体：8款适合 macOS 命令行的推荐](/zh/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac 本地 AI 智能体推荐：8 款可在 Mac 上完成多步骤任务的应用](/zh/power-local-llm/best-local-ai-agents-for-mac)
+- [本地AI操控Mac的智能体推荐：8款能看屏幕、点击和输入的Mac智能体](/zh/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac 本地 AI 个人助手推荐：适配 Apple 芯片和苹果应用的 8 款精选](/zh/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac 本地 AI 笔记应用推荐：按笔记、Vault 和日记挑选的 8 款](/zh/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac 本地 AI 写作应用推荐：8 款适合输入补全与写邮件的选择](/zh/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac 本地 AI 搜索应用推荐 8 款：在 Mac 上找文件、笔记和邮件](/zh/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac 本地 AI 工作流构建工具推荐：8 款在 Mac 上自动化任务的选择](/zh/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac 本地 AI 会议纪要应用推荐：8 款通话录音与摘要应用](/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac 离线语音听写应用推荐：8 款可在任意 Mac 应用中语音输入的选择](/zh/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac 最佳本地 TTS 引擎(2026):哪个真正用上了 Apple Silicon](/zh/power-local-llm/best-local-tts-mac)
+- [Mac 最佳本地声音克隆应用：在自己的 Mac 上克隆声音的 8 款推荐](/zh/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mac 最佳字幕与配音应用：8款适合 Apple 芯片和 Intel 的视频字幕、翻译配音工具](/zh/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mac 离线翻译软件推荐：8 款适合划词、截图、Safari、书籍和实时语音的应用](/zh/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac 本地 OCR 应用推荐：截图、扫描件和 PDF 的 8 款选择](/zh/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择](/zh/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac 本地 AI 照片编辑与放大应用推荐：按芯片和 macOS 版本选出 8 款](/zh/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac本地AI照片管理应用推荐：8款整理与搜索照片的工具](/zh/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac 本地 AI 视频剪辑应用推荐：8 款适合字幕、短片和画质放大的选择](/zh/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mac 本地AI音乐与音频应用推荐：8款适合作曲、分轨和插件的选择](/zh/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 8 款选择](/zh/power-local-llm/best-local-inference-engines-for-mac)
+- [Mac 本地 MCP 服务器推荐：8 款适合邮件、笔记、代码和 Mac 应用的选择](/zh/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio——[lmstudio.ai](https://lmstudio.ai)（最新版本0.4.32，2026年12月19日；[发布说明](https://lmstudio.ai/changelog/lmstudio)）。
+- Ollama——[ollama.com](https://ollama.com)（最新版本v0.40.26，2026年12月24日；[发布说明](https://github.com/ollama/ollama/releases)）。
+- Msty——[msty.ai](https://msty.ai)（最新版本Msty Studio 3.0.3，2026年12月25日；[发布说明](https://msty.ai/changelog)）。
+- Open WebUI——[openwebui.com](https://openwebui.com)（最新版本v0.14.3，2026年12月18日；[发布说明](https://github.com/open-webui/open-webui/releases)）。
+- oMLX——[omlx.ai](https://omlx.ai)（最新版本v0.8.9，2026年12月23日；[发布说明](https://github.com/jundot/omlx/releases)）。
+- Chatbox——[chatboxai.app](https://chatboxai.app)（最新版本v1.25.2，2026年12月25日；[发布说明](https://github.com/chatboxai/chatbox/releases)）。
+- 较新的Apple Silicon应用 — Osaurus ([osaurus.ai](https://osaurus.ai); [发布页](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [发布页](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [发布页](https://github.com/Neywa-Labs/nati
+- Ollama的引擎与设置 — [v0.40.0发布说明](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple Silicon上的MLX), [上下文长度文档](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [常见问题](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (关闭云功能).
+- 定价与安装页面 — [LM Studio：工作使用免费](https://lmstudio.ai/blog/free-for-work), [Msty定价](https://msty.ai/pricing), [Msty安装指南](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox定价](https://chatboxai.app/en/pricing).
+- 取决于内存，而不是应用。作为起点，Jan的README列出：3B模型约需8 GB内存，7B模型需16 GB，13B模型需32 GB。先安装LM Studio或Ollama，再选一个装得下的模型；《Apple Silicon上最佳Ollama模型》指南按内存大小列出模型。
+- 对大多数人来说是LM Studio：安装应用，在其中下载一个小模型，然后开始聊天。如果你更喜欢终端，用`brew install ollama`或磁盘映像安装Ollama，再用`ollama run`加模型名启动模型。LM Studio需要Apple Silicon；Ollama也能在Intel Mac上运行，但仅使用CPU。
+- 在Apple Silicon上，受支持的模型会使用。Ollama v0.40.0发布说明（2026年9月25日）称，MLX运行时支持的模型架构会自动在MLX上运行。PromptQuorum没有测量速度差异。Intel Mac上的Ollama仅使用CPU。
+- Las mejores apps de LLM local para Mac en 2026: LM Studio, Ollama y alternativas
+- LLM local en Mac 2026: LM Studio, Ollama y alternativas
+- Compara apps de LLM local para Mac: LM Studio, Ollama y alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coste, licencia y macOS.
+- alternativas a ollama mac
+- Apps recientes para Apple Silicon: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Ollama es la opción para usuarios de terminal y desarrolladores.** Licencia MIT, macOS 14+, usa la GPU de los chips Apple serie M (los Mac Intel solo CPU) y se instala con una imagen de disco o `brew install ollama`.
+- **Apps comparadas:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; además, Loci y cuatro apps recientes para Apple Silicon (Osaurus, MLX Studio, Nativ, Ekorbia), que se presentan aparte.
+- **Últimas versiones originales:** LM Studio 0.4.32 (19 dic 2026) · Ollama v0.40.26 (24 dic 2026) · Jan v0.8.8 (28 oct 2026) · Open WebUI v0.14.3 (18 dic 2026) · oMLX v0.8.9 (23 dic 2026) · AnythingLLM v1.21.0 (11 dic 2026) · Msty Studio 3.0.3 (25 dic 2026) · Chatbox v1.25.2 (25 dic 2026).
+- Apple Silicon o Intel; macOS mínimo no indicado
+- **Última versión:** 0.4.32, 19 dic 2026 ([fuente](https://lmstudio.ai/changelog/lmstudio)).
+- **Ollama es la opción para usuarios de terminal y para todo lo que necesite una API de modelos local.** Funciona como servicio en segundo plano con línea de comandos, API HTTP y app de escritorio. Análisis completo: [reseña de Ollama](/es/power-local-llm/ollama-review). Guía de instalación: [Ollama 
+- **Última versión:** v0.40.26, 24 dic 2026 ([fuente](https://github.com/ollama/ollama/releases)).
+- **Motor:** las notas de la versión v0.40.0 de Ollama (25 sep 2026) indican que, en Apple Silicon, las arquitecturas de modelo compatibles con el runtime MLX se ejecutan automáticamente en MLX ([notas de la versión](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Longitud de contexto:** la documentación de Ollama fija la longitud de contexto predeterminada según la VRAM disponible, 4k tokens por debajo de 24 GiB; si se cortan prompts largos, consulta la [documentación sobre longitud de contexto](https://github.com/ollama/ollama/blob/main/docs/context-lengt
+- **Modelos en la nube:** Ollama también puede ejecutar modelos en la nube. Para que todo quede en tu Mac, desactiva las funciones en la nube con `OLLAMA_NO_CLOUD=1` o `disable_ollama_cloud` en `~/.ollama/server.json` ([preguntas frecuentes de Ollama](https://github.com/ollama/ollama/blob/main/docs/fa
+- **Última versión:** Msty Studio 3.0.3, 25 dic 2026 ([fuente](https://msty.ai/changelog)).
+- **Requisito de Mac:** la [guía de instalación](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) ofrece una versión para Apple Silicon y otra para Mac Intel; no indica una versión mínima de macOS.
+- **Coste:** el plan Free es para uso personal no comercial; el uso profesional requiere un plan de pago ([precios](https://msty.ai/pricing)).
+- **Última versión:** v0.14.3, 18 dic 2026 ([fuente](https://github.com/open-webui/open-webui/releases)).
+- **Última versión:** v0.8.9, 23 dic 2026 ([fuente](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) y macOS 15.0 o posterior (README del proyecto).
+- **Última versión:** v1.25.2, 25 dic 2026 ([fuente](https://github.com/chatboxai/chatbox/releases)).
+- **Planes de pago:** el creador también vende planes alojados de Chatbox AI (Free, Lite, Pro y Pro+ en su [página de precios](https://chatboxai.app/en/pricing)). Esa página no indica si los modelos locales o tus propias claves de API necesitan un plan; la Community Edition bajo GPL-3.0 es de código a
+- **Qué es:** una app de código cerrado de Loci AI, Inc. que ejecuta los modelos en el dispositivo y es gratuita según el fabricante. Según el fabricante, el chat escrito sigue funcionando sin conexión una vez descargado un modelo; la descarga de modelos y la búsqueda web opcional necesitan conexión. 
+- **Última versión:** Mac App Store v2.1.9, 25 nov 2026; descarga directa v2.3.6 (cask de Homebrew actualizado el 24 dic 2026, [fuente](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 nov 2026 ([fuente](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318
+- Apps recientes para Apple Silicon: Osaurus, MLX Studio, Nativ y Ekorbia
+- **Cuatro apps recientes ejecutan modelos en Mac con Apple Silicon: Osaurus, MLX Studio, Nativ y Ekorbia.** Cada una tiene una reseña de PromptQuorum: [reseña de Osaurus](/es/power-local-llm/osaurus-ai-review), [reseña de MLX Studio](/es/power-local-llm/mlx-studio-review), [reseña de Nativ](/es/power
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modelos MLX locales, nube opcional
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modelos MLX con API local
+- [Nativ](https://runnativ.ai)
+- Chat sin conexión con modelos MLX
+- [Ekorbia](https://ekorbia.com)
+- Modelos pequeños en un Mac de 8 GB
+- Últimas versiones de GitHub, leídas el 26 dic 2026: Osaurus 1.0.25 (22 dic 2026), MLX Studio v1.6.105 (25 dic 2026), Nativ v1.1.0 (16 dic 2026), Ekorbia v0.9.0 (5 dic 2026). Los requisitos de Mac proceden del README o del sitio de cada creador.
+- La página de requisitos del sistema de LM Studio recomienda 16 GB de RAM o más en un Mac y señala que un Mac de 8 GB puede funcionar con modelos más pequeños.
+- **Para una tarea concreta, abre la lista de Mac correspondiente.** Cada lista de abajo cubre una tarea en el Mac, desde el dictado y la traducción hasta los agentes de código y la generación de imágenes.
+- [Mejores apps locales para chatear con documentos en Mac: 8 opciones para consultar tus archivos en el Mac](/es/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mejores frameworks RAG locales para Mac: 8 opciones para instalar y construir](/es/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Mejores asistentes de código con IA local para Mac: 8 opciones para VS Code, JetBrains, Zed y más](/es/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Mejores agentes de programación locales para la terminal en Mac: 8 opciones para la línea de comandos en macOS](/es/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mejores agentes de IA local para Mac: 8 opciones para tareas de varios pasos en tu Mac](/es/power-local-llm/best-local-ai-agents-for-mac)
+- [Mejores agentes de IA local para controlar un Mac: 8 opciones que ven, hacen clic y escriben en las apps del Mac](/es/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mejores asistentes personales de IA local para Mac: 8 opciones para Apple silicon y apps de Apple](/es/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mejores apps de notas con IA local para Mac: 8 opciones para notas, vaults y diarios](/es/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mejores apps de escritura con IA local para Mac: 8 opciones para autocompletar y redactar correos](/es/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mejores apps de búsqueda con IA local para Mac: 8 opciones para encontrar archivos, notas y correo en tu Mac](/es/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mejores herramientas de flujos de trabajo con IA local para Mac: 8 opciones para automatizar tareas en tu Mac](/es/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mejores apps de IA local para notas de reuniones en Mac: 8 opciones para llamadas y resúmenes](/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mejores apps de dictado sin conexión para Mac: 8 opciones para escribir con la voz en cualquier app del Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mejores apps de voz a texto sin conexión para Mac: 8 opciones para archivos, subtítulos y subtítulos en vivo](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mejor motor TTS local para Mac (2026): qué usa realmente Apple Silicon](/es/power-local-llm/best-local-tts-mac)
+- [Mejores apps de clonación de voz para Mac: 8 opciones para clonar una voz en tu propio Mac](/es/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mejores apps de subtítulos y doblaje para Mac: 8 opciones para Apple silicon e Intel](/es/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mejores apps de traducción sin conexión para Mac: 8 opciones para cualquier app, Safari y libros](/es/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mejores apps de OCR locales para Mac: 8 opciones para capturas, escaneos y PDF](/es/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS](/es/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mejores apps locales de edición y ampliación de fotos con IA para Mac: 8 opciones según chip y versión de macOS](/es/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mejores apps de biblioteca de fotos con IA local para Mac: 8 opciones para buscar y ordenar fotos](/es/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mejores apps de edición de video con IA local para Mac: 8 opciones para subtítulos, clips y escalado](/es/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mejores apps de música y audio con IA local para Mac: 8 opciones para canciones, stems y plug-ins](/es/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mejores motores de inferencia de LLM locales para Mac: 8 opciones para Apple Silicon](/es/power-local-llm/best-local-inference-engines-for-mac)
+- [Mejores servidores MCP locales para Mac: 8 opciones para correo, notas, código y apps del Mac](/es/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versión 0.4.32, 19 dic 2026; [notas de la versión](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versión v0.40.26, 24 dic 2026; [notas de la versión](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versión Msty Studio 3.0.3, 25 dic 2026; [notas de la versión](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versión v0.14.3, 18 dic 2026; [notas de la versión](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versión v0.8.9, 23 dic 2026; [notas de la versión](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versión v1.25.2, 25 dic 2026; [notas de la versión](https://github.com/chatboxai/chatbox/releases)).
+- Apps recientes para Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [versiones](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versiones](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versiones](h
+- Motor y ajustes de Ollama — [notas de la versión v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX en Apple Silicon), [documentación sobre longitud de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [preguntas frecuentes](https://github.com/ollama/ol
+- Páginas de precios e instalación — [LM Studio: gratis para el trabajo](https://lmstudio.ai/blog/free-for-work), [precios de Msty](https://msty.ai/pricing), [guía de instalación de Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [precios de Chatbox](https://chatboxai.app/en
+- ¿Cuál es el mejor LLM local para Mac?
+- Depende de tu memoria, no de la app. Como guía inicial, el README de Jan indica unos 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B y 32 GB para modelos de 13B. Instala primero LM Studio u Ollama y elige después un modelo que quepa; la guía «Mejores modelos de Ollama para Apple Silicon» or
+- ¿Cuál es la mejor forma de ejecutar un LLM local en un Mac?
+- Para la mayoría, LM Studio: instala la app, descarga dentro de ella un modelo pequeño y empieza a chatear. Si prefieres la terminal, instala Ollama con `brew install ollama` o con la imagen de disco y lanza un modelo con `ollama run` y el nombre del modelo. LM Studio requiere Apple Silicon; Ollama t
+- ¿Ollama usa MLX en un Mac?
+- En Apple Silicon, sí, para los modelos compatibles. Las notas de la versión v0.40.0 de Ollama (25 sep 2026) indican que las arquitecturas compatibles con el runtime MLX se ejecutan automáticamente en MLX. PromptQuorum no ha medido la diferencia de velocidad. Los Mac Intel ejecutan Ollama solo con CP
+- Mac(맥) 로컬 LLM 앱 추천 2026: LM Studio, Ollama와 대안 앱 비교
+- 맥 로컬 LLM 앱 추천 2026: LM Studio·Ollama
+- 맥(Mac)에서 쓰는 로컬 LLM 앱 비교: LM Studio, Ollama와 Jan, Msty, AnythingLLM 등 대안. 비용, 라이선스, macOS 요건, 추천 용도를 정리했습니다.
+- Apple Silicon용 신규 앱: Osaurus, MLX Studio, Nativ, Ekorbia
+- **Ollama는 터미널 사용자와 개발자에게 맞습니다.** MIT 라이선스, macOS 14 이상, Apple M 시리즈 GPU에서 동작하며(Intel Mac은 CPU만) 디스크 이미지 또는 `brew install ollama`로 설치합니다.
+- **비교한 앱:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. 별도로 Loci와 새로 나온 Apple Silicon 앱 4종(Osaurus, MLX Studio, Nativ, Ekorbia)도 소개합니다.
+- **최신 업스트림 릴리스:** LM Studio 0.4.32(2026년 12월 19일) · Ollama v0.40.26(2026년 12월 24일) · Jan v0.8.8(2026년 10월 28일) · Open WebUI v0.14.3(2026년 12월 18일) · oMLX v0.8.9(2026년 12월 23일) · AnythingLLM v1.21.0(2026년 12월 11일) · Msty Studio 3.0.3(2026년 12월 25일) · Chatbox v1.25.2(2026년 12월 25일).
+- Apple Silicon·Intel 빌드(최소 macOS 미표기)
+- **최신 릴리스:** 0.4.32, 2026년 12월 19일([출처](https://lmstudio.ai/changelog/lmstudio)).
+- **Ollama는 터미널 사용자와 로컬 모델 API가 필요한 용도에 맞습니다.** 명령줄, HTTP API, 데스크톱 앱을 갖춘 백그라운드 서비스로 동작합니다. 전체 리뷰: [Ollama 리뷰](/ko/power-local-llm/ollama-review). 설치 가이드: [Mac에서 Ollama 사용하기](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026).
+- **최신 릴리스:** v0.40.26, 2026년 12월 24일([출처](https://github.com/ollama/ollama/releases)).
+- **엔진:** Ollama v0.40.0 릴리스 노트(2026년 9월 25일)에 따르면 Apple Silicon에서는 MLX 런타임이 지원하는 모델 아키텍처가 자동으로 MLX에서 실행됩니다([릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **컨텍스트 길이:** Ollama 문서는 사용 가능한 VRAM에 따라 기본 컨텍스트 길이를 정하며 24 GiB 미만에서는 4k 토큰입니다. 긴 프롬프트가 잘리면 [컨텍스트 길이 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx)를 확인하십시오.
+- **클라우드 모델:** Ollama는 클라우드 모델도 실행할 수 있습니다. 모든 것을 Mac 안에 두려면 `OLLAMA_NO_CLOUD=1` 또는 `~/.ollama/server.json`의 `disable_ollama_cloud`로 클라우드 기능을 끄십시오([Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **최신 릴리스:** Msty Studio 3.0.3, 2026년 12월 25일([출처](https://msty.ai/changelog)).
+- **Mac 요구 사항:** [설치 안내](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade)에는 Apple Silicon용과 Intel Mac용 빌드가 있으며 최소 macOS 버전은 적혀 있지 않습니다.
+- **비용:** Free 요금제는 개인 비상업적 용도이며, 업무용에는 유료 요금제가 필요합니다([요금](https://msty.ai/pricing)).
+- **최신 릴리스:** v0.14.3, 2026년 12월 18일([출처](https://github.com/open-webui/open-webui/releases)).
+- **최신 릴리스:** v0.8.9, 2026년 12월 23일([출처](https://github.com/jundot/omlx/releases)).
+- **Mac 요구 사항:** Apple Silicon(M1~M5)과 macOS 15.0 이상(프로젝트 README).
+- **최신 릴리스:** v1.25.2, 2026년 12월 25일([출처](https://github.com/chatboxai/chatbox/releases)).
+- **유료 요금제:** 개발사는 호스팅형 Chatbox AI 요금제(Free, Lite, Pro, Pro+, [요금 페이지](https://chatboxai.app/en/pricing))도 판매합니다. 이 페이지에는 로컬 모델이나 직접 입력한 API 키 사용에 요금제가 필요한지 나와 있지 않으며, GPL-3.0의 Community Edition은 오픈소스입니다.
+- **개요:** Loci AI, Inc.의 클로즈드 소스 앱으로, 모델을 기기에서 실행하며 개발사에 따르면 무료입니다. 개발사에 따르면 모델을 내려받은 뒤에는 텍스트 채팅을 오프라인으로 계속 쓸 수 있으며, 모델 다운로드와 선택 기능인 웹 검색에는 연결이 필요합니다. Mac에서는 오픈 모델을 내려받아 사용하며(사이트에는 Gemma, Qwen, Llama, Phi가 나열되어 있습니다) Apple 시스템 파운데이션 모델은 확인되지 않았습니다. Mac App Store와 [askloci.ai](https://askloci.ai)의 직접 다
+- **최신 릴리스:** Mac App Store v2.1.9, 2026년 11월 25일, 직접 다운로드 v2.3.6(Homebrew cask, 2026년 12월 24일 갱신, [출처](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)), iOS v1.3.45, 2026년 11월 25일([출처](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- Apple Silicon용 신규 앱: Osaurus, MLX Studio, Nativ, Ekorbia
+- **새로 나온 앱 네 가지가 Apple Silicon Mac에서 모델을 실행합니다: Osaurus, MLX Studio, Nativ, Ekorbia.** 모두 PromptQuorum 리뷰가 있습니다: [Osaurus 리뷰](/ko/power-local-llm/osaurus-ai-review), [MLX Studio 리뷰](/ko/power-local-llm/mlx-studio-review), [Nativ 리뷰](/ko/power-local-llm/nativ-review), [Ekorbia 리뷰](/ko/power-local-llm/
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon(M1–M5), macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- [Ekorbia](https://ekorbia.com)
+- 최신 GitHub 릴리스(2026년 12월 26일 확인): Osaurus 1.0.25(2026년 12월 22일), MLX Studio v1.6.105(2026년 12월 25일), Nativ v1.1.0(2026년 12월 16일), Ekorbia v0.9.0(2026년 12월 5일). Mac 요구 사항은 각 개발사의 README 또는 사이트를 따랐습니다.
+- LM Studio 시스템 요구 사항 페이지는 Mac에서 RAM 16 GB 이상을 권장하며, 8 GB Mac은 더 작은 모델로 동작할 수 있다고 설명합니다.
+- **특정 용도에는 해당 용도의 Mac 목록을 여십시오.** 아래 각 목록은 받아쓰기와 번역부터 코딩 에이전트와 이미지 생성까지 Mac에서의 작업 하나를 다룹니다.
+- [Mac용 로컬 문서 채팅 앱 추천 8선: Mac에서 내 파일에 질문하기](/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Mac용 로컬 RAG 프레임워크 추천: 설치해서 바탕으로 삼을 수 있는 8가지](/ko/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Mac용 로컬 AI 코드 어시스턴트 추천 8선: VS Code, JetBrains, Zed 등](/ko/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [맥용 로컬 터미널 코딩 에이전트 추천: macOS 명령줄에서 쓸 8가지](/ko/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Mac용 로컬 AI 에이전트 추천 8선: Mac에서 여러 단계 작업을 맡기는 방법](/ko/power-local-llm/best-local-ai-agents-for-mac)
+- [로컬 AI로 Mac을 조작하는 컴퓨터 사용 에이전트 추천 8선: Mac 앱 화면을 보고 클릭·입력](/ko/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Mac용 로컬 AI 개인 비서 추천 8선: Apple 실리콘과 애플 앱에 맞는 앱](/ko/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Mac용 로컬 AI 노트 앱 추천 8선: 메모, 볼트, 일기별 선택](/ko/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Mac용 로컬 AI 글쓰기 앱 추천 8선: 자동완성, 문장 다듬기, 이메일](/ko/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Mac용 로컬 AI 검색 앱 추천: 파일, 메모, 메일을 찾는 8가지 선택](/ko/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Mac용 로컬 AI 워크플로 빌더 추천: Mac에서 작업을 자동화하는 8가지](/ko/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Mac용 로컬 AI 회의록 앱 추천 8선: 통화 녹음과 요약](/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 8가지](/ko/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Mac용 최고의 로컬 TTS 엔진(2026): 실제로 Apple Silicon을 사용하는 것은 무엇인가](/ko/power-local-llm/best-local-tts-mac)
+- [Mac용 로컬 음성 복제 앱 추천: 내 Mac에서 목소리를 복제하는 8선](/ko/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Mac 자막·더빙 앱 추천 8선: Apple 실리콘과 Intel에서 영상 자막 만들기](/ko/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Mac용 오프라인 번역 앱 추천 8선: 선택 텍스트, Safari, 책, 실시간 음성](/ko/power-local-llm/best-offline-translation-apps-for-mac)
+- [Mac용 로컬 OCR 앱 추천 8선: 스크린샷·스캔·PDF의 글자를 텍스트로](/ko/power-local-llm/best-local-ocr-apps-for-mac)
+- [Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지](/ko/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Mac용 로컬 AI 사진 편집·업스케일 앱 추천 8가지: 칩과 macOS 버전 기준](/ko/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Mac 로컬 AI 사진 관리 앱 추천: 사진 검색·정리 8선](/ko/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Mac용 로컬 AI 동영상 편집 앱 추천 8선: 자막, 클립, 업스케일](/ko/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Mac용 로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 플러그인 8선](/ko/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Mac용 로컬 LLM 추론 엔진 추천 8선: Apple 실리콘에서 고르는 법](/ko/power-local-llm/best-local-inference-engines-for-mac)
+- [맥용 로컬 MCP 서버 추천 8선: 메일·메모·코드·맥 앱에 연결하기](/ko/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai)(최신 릴리스 0.4.32, 2026년 12월 19일, [릴리스 노트](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com)(최신 릴리스 v0.40.26, 2026년 12월 24일, [릴리스 노트](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai)(최신 릴리스 Msty Studio 3.0.3, 2026년 12월 25일, [릴리스 노트](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com)(최신 릴리스 v0.14.3, 2026년 12월 18일, [릴리스 노트](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai)(최신 릴리스 v0.8.9, 2026년 12월 23일, [릴리스 노트](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app)(최신 릴리스 v1.25.2, 2026년 12월 25일, [릴리스 노트](https://github.com/chatboxai/chatbox/releases)).
+- Apple Silicon용 신규 앱 — Osaurus ([osaurus.ai](https://osaurus.ai); [릴리스](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [릴리스](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [릴리스](https://github.com/Neywa-Labs/nat
+- Ollama 엔진과 설정 — [v0.40.0 릴리스 노트](https://github.com/ollama/ollama/releases/tag/v0.40.0) (Apple Silicon의 MLX), [컨텍스트 길이 문서](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (클라우드 기능 끄기).
+- 요금 및 설치 페이지 — [LM Studio: 업무용도 무료](https://lmstudio.ai/blog/free-for-work), [Msty 요금](https://msty.ai/pricing), [Msty 설치 안내](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [Chatbox 요금](https://chatboxai.app/en/pricing).
+- Mac에서 쓸 최고의 로컬 LLM은 무엇입니까?
+- 앱이 아니라 메모리에 따라 달라집니다. 시작 기준으로 Jan의 README는 3B 모델에 RAM 약 8 GB, 7B 모델에 16 GB, 13B 모델에 32 GB를 제시합니다. 먼저 LM Studio나 Ollama를 설치한 다음 메모리에 맞는 모델을 고르십시오. 「Apple Silicon용 최고의 Ollama 모델」 가이드에 메모리 크기별 모델이 있습니다.
+- Mac에서 로컬 LLM을 실행하는 가장 좋은 방법은 무엇입니까?
+- 대부분에게는 LM Studio를 권합니다. 앱을 설치하고 그 안에서 작은 모델을 내려받아 대화를 시작하면 됩니다. 터미널을 선호하면 `brew install ollama` 또는 디스크 이미지로 Ollama를 설치하고 `ollama run` 뒤에 모델 이름을 붙여 모델을 시작합니다. LM Studio는 Apple Silicon이 필요하고, Ollama는 Intel Mac에서도 CPU로만 동작합니다.
+- Ollama는 Mac에서 MLX를 사용합니까?
+- Apple Silicon에서는 지원되는 모델에 한해 사용합니다. Ollama v0.40.0 릴리스 노트(2026년 9월 25일)에 따르면 MLX 런타임이 지원하는 모델 아키텍처는 자동으로 MLX에서 실행됩니다. PromptQuorum은 속도 차이를 측정하지 않았습니다. Intel Mac에서는 Ollama가 CPU로만 동작합니다.
+- Melhores apps de LLM local para Mac em 2026: LM Studio, Ollama e alternativas
+- LLM local no Mac 2026: LM Studio, Ollama e alternativas
+- Compare apps de LLM local para Mac: LM Studio, Ollama e alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Custo, licença e macOS.
+- alternativas ao ollama mac
+- Apps recentes para Apple Silicon: Osaurus, MLX Studio, Nativ, Ekorbia
+- **O Ollama é a escolha para quem usa o terminal e para desenvolvedores.** Licença MIT, macOS 14+, usa a GPU dos chips Apple série M (Macs Intel só CPU) e instala por imagem de disco ou `brew install ollama`.
+- **Apps comparados:** LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox; além do Loci e de quatro apps recentes para Apple Silicon (Osaurus, MLX Studio, Nativ, Ekorbia), listados à parte.
+- **Últimas versões originais:** LM Studio 0.4.32 (19 dez. 2026) · Ollama v0.40.26 (24 dez. 2026) · Jan v0.8.8 (28 out. 2026) · Open WebUI v0.14.3 (18 dez. 2026) · oMLX v0.8.9 (23 dez. 2026) · AnythingLLM v1.21.0 (11 dez. 2026) · Msty Studio 3.0.3 (25 dez. 2026) · Chatbox v1.25.2 (25 dez. 2026).
+- Apple Silicon ou Intel; macOS mínimo não indicado
+- **Última versão:** 0.4.32, 19 dez. 2026 ([fonte](https://lmstudio.ai/changelog/lmstudio)).
+- **O Ollama é a escolha de quem usa o terminal e de tudo que precisa de uma API de modelos local.** Roda como serviço em segundo plano com linha de comando, API HTTP e app de desktop. Análise completa: [análise do Ollama](/pt/power-local-llm/ollama-review). Guia de instalação: [Ollama no Mac](/pt/loc
+- **Última versão:** v0.40.26, 24 dez. 2026 ([fonte](https://github.com/ollama/ollama/releases)).
+- **Motor:** as notas da versão v0.40.0 do Ollama (25 set. 2026) dizem que, no Apple Silicon, as arquiteturas de modelo compatíveis com o runtime MLX rodam automaticamente no MLX ([notas da versão](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **Tamanho de contexto:** a documentação do Ollama define o contexto padrão conforme a VRAM disponível, 4k tokens abaixo de 24 GiB; se prompts longos forem cortados, veja a [documentação sobre tamanho de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx).
+- **Modelos na nuvem:** o Ollama também pode rodar modelos na nuvem. Para manter tudo no seu Mac, desative os recursos de nuvem com `OLLAMA_NO_CLOUD=1` ou `disable_ollama_cloud` em `~/.ollama/server.json` ([FAQ do Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **Última versão:** Msty Studio 3.0.3, 25 dez. 2026 ([fonte](https://msty.ai/changelog)).
+- **Requisito de Mac:** o [guia de instalação](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) oferece uma versão para Apple Silicon e outra para Macs Intel; ele não informa uma versão mínima do macOS.
+- **Custo:** o plano Free é para uso pessoal não comercial; o uso profissional exige um plano pago ([preços](https://msty.ai/pricing)).
+- **Última versão:** v0.14.3, 18 dez. 2026 ([fonte](https://github.com/open-webui/open-webui/releases)).
+- **Última versão:** v0.8.9, 23 dez. 2026 ([fonte](https://github.com/jundot/omlx/releases)).
+- **Requisito de Mac:** Apple Silicon (M1 a M5) e macOS 15.0 ou posterior (README do projeto).
+- **Última versão:** v1.25.2, 25 dez. 2026 ([fonte](https://github.com/chatboxai/chatbox/releases)).
+- **Planos pagos:** o criador também vende planos hospedados do Chatbox AI (Free, Lite, Pro e Pro+ na [página de preços](https://chatboxai.app/en/pricing)). Essa página não diz se modelos locais ou suas próprias chaves de API exigem um plano; a Community Edition sob GPL-3.0 é código aberto.
+- **O que é:** um app de código fechado da Loci AI, Inc. que executa os modelos no próprio dispositivo e é gratuito segundo o fabricante. Segundo o fabricante, o chat digitado continua funcionando offline depois de baixar um modelo; o download de modelos e a busca na web opcional precisam de conexão. 
+- **Última versão:** Mac App Store v2.1.9, 25 nov. 2026; download direto v2.3.6 (cask do Homebrew atualizado em 24 dez. 2026, [fonte](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)); iOS v1.3.45, 25 nov. 2026 ([fonte](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318))
+- Apps recentes para Apple Silicon: Osaurus, MLX Studio, Nativ e Ekorbia
+- **Quatro apps recentes rodam modelos em Macs com Apple Silicon: Osaurus, MLX Studio, Nativ e Ekorbia.** Cada um tem uma análise da PromptQuorum: [análise do Osaurus](/pt/power-local-llm/osaurus-ai-review), [análise do MLX Studio](/pt/power-local-llm/mlx-studio-review), [análise do Nativ](/pt/power-l
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon, macOS 15.5+
+- Modelos MLX locais, nuvem opcional
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5), macOS 14.5+
+- Modelos MLX com API local
+- [Nativ](https://runnativ.ai)
+- Chat offline com modelos MLX locais
+- [Ekorbia](https://ekorbia.com)
+- Modelos pequenos em um Mac de 8 GB
+- Últimas versões do GitHub, lidas em 26 dez. 2026: Osaurus 1.0.25 (22 dez. 2026), MLX Studio v1.6.105 (25 dez. 2026), Nativ v1.1.0 (16 dez. 2026), Ekorbia v0.9.0 (5 dez. 2026). Os requisitos de Mac vêm do README ou do site de cada criador.
+- A página de requisitos de sistema do LM Studio recomenda 16 GB de RAM ou mais em um Mac e diz que um Mac de 8 GB pode funcionar com modelos menores.
+- **Para uma tarefa específica, abra a lista de Mac correspondente.** Cada lista abaixo cobre uma tarefa no Mac, de ditado e tradução a agentes de código e geração de imagens.
+- [Melhores apps locais para conversar com documentos no Mac: 8 opções para consultar seus arquivos no Mac](/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [Melhores frameworks RAG locais para Mac: 8 opções para instalar e construir](/pt/power-local-llm/best-local-rag-frameworks-for-mac)
+- [Melhores assistentes de código com IA local para Mac: 8 opções para VS Code, JetBrains, Zed e mais](/pt/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [Melhores agentes de programação locais para o terminal no Mac: 8 opções para a linha de comando no macOS](/pt/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [Melhores agentes de IA local para Mac: 8 opções para tarefas de vários passos no seu Mac](/pt/power-local-llm/best-local-ai-agents-for-mac)
+- [Melhores agentes de IA local para controlar um Mac: 8 opções que veem, clicam e digitam nos apps do Mac](/pt/power-local-llm/best-local-computer-use-agents-for-mac)
+- [Melhores assistentes pessoais de IA local para Mac: 8 opções para Apple silicon e apps da Apple](/pt/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [Melhores apps de notas com IA local para Mac: 8 opções para notas, vaults e diários](/pt/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [Melhores apps de escrita com IA local para Mac: 8 opções para autocompletar e redigir e-mails](/pt/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [Melhores apps de busca com IA local para Mac: 8 opções para achar arquivos, notas e e-mails no Mac](/pt/power-local-llm/best-local-ai-search-apps-for-mac)
+- [Melhores ferramentas de workflow com IA local para Mac: 8 opções para automatizar tarefas no seu Mac](/pt/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [Melhores apps de IA local para atas de reunião no Mac: 8 opções para chamadas e resumos](/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [Melhores apps de ditado offline para Mac: 8 opções para digitar com a voz em qualquer app do Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac)
+- [Melhores apps de transcrição offline para Mac: 8 opções para arquivos, legendas e legendas ao vivo](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [Melhor mecanismo de TTS local para Mac (2026): o que realmente usa o Apple Silicon](/pt/power-local-llm/best-local-tts-mac)
+- [Melhores apps de clonagem de voz para Mac: 8 opções para clonar uma voz no seu próprio Mac](/pt/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [Melhores apps de legendas e dublagem para Mac: 8 opções para Apple silicon e Intel](/pt/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [Melhores apps de tradução offline para Mac: 8 opções para qualquer app, Safari e livros](/pt/power-local-llm/best-offline-translation-apps-for-mac)
+- [Melhores apps de OCR locais para Mac: 8 opções para capturas de tela, digitalizações e PDF](/pt/power-local-llm/best-local-ocr-apps-for-mac)
+- [Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS](/pt/power-local-llm/best-local-image-generation-apps-for-mac)
+- [Melhores apps locais de edição e ampliação de fotos com IA para Mac: 8 opções por chip e versão do macOS](/pt/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [Melhores apps de biblioteca de fotos com IA local para Mac: 8 opções para buscar e organizar fotos](/pt/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [Melhores apps de edição de vídeo com IA local para Mac: 8 opções para legendas, clipes e ampliação](/pt/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [Melhores apps de música e áudio com IA local para Mac: 8 opções para músicas, stems e plug-ins](/pt/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [Melhores motores de inferência de LLM locais para Mac: 8 opções para Apple Silicon](/pt/power-local-llm/best-local-inference-engines-for-mac)
+- [Melhores servidores MCP locais para Mac: 8 opções para e-mail, notas, código e apps do Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (última versão 0.4.32, 19 dez. 2026; [notas da versão](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (última versão v0.40.26, 24 dez. 2026; [notas da versão](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (última versão Msty Studio 3.0.3, 25 dez. 2026; [notas da versão](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (última versão v0.14.3, 18 dez. 2026; [notas da versão](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (última versão v0.8.9, 23 dez. 2026; [notas da versão](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (última versão v1.25.2, 25 dez. 2026; [notas da versão](https://github.com/chatboxai/chatbox/releases)).
+- Apps recentes para Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [versões](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [versões](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [versões](https://
+- Motor e configurações do Ollama — [notas da versão v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX no Apple Silicon), [documentação sobre tamanho de contexto](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [FAQ](https://github.com/ollama/ollama/blob/main/do
+- Páginas de preços e instalação — [LM Studio: grátis para o trabalho](https://lmstudio.ai/blog/free-for-work), [preços do Msty](https://msty.ai/pricing), [guia de instalação do Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [preços do Chatbox](https://chatboxai.app/en/pric
+- Qual é o melhor LLM local para Mac?
+- Depende da sua memória, não do app. Como referência inicial, o README do Jan indica cerca de 8 GB de RAM para modelos de 3B, 16 GB para modelos de 7B e 32 GB para modelos de 13B. Instale primeiro o LM Studio ou o Ollama e depois escolha um modelo que caiba; o guia “Melhores modelos Ollama para Apple
+- Qual é a melhor forma de rodar um LLM local no Mac?
+- Para a maioria, o LM Studio: instale o app, baixe um modelo pequeno dentro dele e comece a conversar. Se preferir o terminal, instale o Ollama com `brew install ollama` ou pela imagem de disco e inicie um modelo com `ollama run` e o nome do modelo. O LM Studio exige Apple Silicon; o Ollama também ro
+- No Apple Silicon, sim, para modelos compatíveis. As notas da versão v0.40.0 do Ollama (25 set. 2026) dizem que as arquiteturas compatíveis com o runtime MLX rodam automaticamente no MLX. A PromptQuorum não mediu a diferença de velocidade. Macs Intel rodam o Ollama só na CPU.
+- أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac في 2026: LM Studio وOllama والبدائل
+- تطبيقات LLM المحلية على Mac 2026: LM Studio وOllama
+- قارن تطبيقات LLM المحلية لنظام Mac: LM Studio وOllama وبدائل مثل Jan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox. التكلفة والترخيص ومتطلبات macOS.
+- تطبيقات أحدث لشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia
+- **Ollama هو خيار مستخدمي الطرفية والمطورين.** ترخيص MIT، macOS 14+، يستخدم GPU في شرائح Apple السلسلة M (أجهزة Intel بالمعالج المركزي فقط)، ويُثبَّت عبر صورة قرص أو `brew install ollama`.
+- **التطبيقات المقارَنة:** LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox، إضافة إلى Loci وأربعة تطبيقات أحدث لشرائح Apple Silicon (Osaurus وMLX Studio وNativ وEkorbia) مدرجة بشكل منفصل.
+- **أحدث الإصدارات من المصدر:** LM Studio 0.4.32 (19 ديسمبر 2026) · Ollama v0.40.26 (24 ديسمبر 2026) · Jan v0.8.8 (28 أكتوبر 2026) · Open WebUI v0.14.3 (18 ديسمبر 2026) · oMLX v0.8.9 (23 ديسمبر 2026) · AnythingLLM v1.21.0 (11 ديسمبر 2026) · Msty Studio 3.0.3 (25 ديسمبر 2026) · Chatbox v1.25.2 (25 ديسم
+- Apple Silicon أو Intel؛ الحد الأدنى لـ macOS غير مذكور
+- **أحدث إصدار:** 0.4.32، 19 ديسمبر 2026 ([المصدر](https://lmstudio.ai/changelog/lmstudio)).
+- **Ollama هو خيار مستخدمي الطرفية ولكل ما يحتاج إلى API محلية للنماذج.** يعمل خدمةً في الخلفية مع سطر أوامر وAPI عبر HTTP وتطبيق سطح مكتب. المراجعة الكاملة: [مراجعة Ollama](/ar/power-local-llm/ollama-review). دليل الإعداد: [Ollama على Mac](/ar/local-llms/ollama-on-mac-apple-silicon-setup-2026).
+- **أحدث إصدار:** v0.40.26، 24 ديسمبر 2026 ([المصدر](https://github.com/ollama/ollama/releases)).
+- **المحرك:** تذكر ملاحظات إصدار Ollama v0.40.0 (25 سبتمبر 2026) أنه على أجهزة Apple Silicon تعمل معماريات النماذج التي يدعمها MLX تلقائياً على MLX ([ملاحظات الإصدار](https://github.com/ollama/ollama/releases/tag/v0.40.0)).
+- **طول السياق:** تحدد وثائق Ollama طول السياق الافتراضي بحسب ذاكرة VRAM المتاحة، وهو 4k رمز تحت 24 GiB؛ راجع [وثائق طول السياق](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx) إذا قُطعت المطالبات الطويلة.
+- **النماذج السحابية:** يمكن لـ Ollama تشغيل نماذج سحابية أيضاً. لإبقاء كل شيء على جهاز Mac، أوقف الميزات السحابية عبر `OLLAMA_NO_CLOUD=1` أو `disable_ollama_cloud` في `~/.ollama/server.json` ([الأسئلة الشائعة لـ Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)).
+- **أحدث إصدار:** Msty Studio 3.0.3، 25 ديسمبر 2026 ([المصدر](https://msty.ai/changelog)).
+- **متطلبات Mac:** يقدّم [دليل التثبيت](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade) نسخة لـ Apple Silicon وأخرى لأجهزة Intel، ولا يذكر حداً أدنى لإصدار macOS.
+- **التكلفة:** الخطة المجانية للاستخدام الشخصي غير التجاري؛ أما الاستخدام المهني فيحتاج خطة مدفوعة ([الأسعار](https://msty.ai/pricing)).
+- **أحدث إصدار:** v0.14.3، 18 ديسمبر 2026 ([المصدر](https://github.com/open-webui/open-webui/releases)).
+- **أحدث إصدار:** v0.8.9، 23 ديسمبر 2026 ([المصدر](https://github.com/jundot/omlx/releases)).
+- **متطلبات Mac:** Apple Silicon (M1 إلى M5) وmacOS 15.0 أو أحدث (README المشروع).
+- **أحدث إصدار:** v1.25.2، 25 ديسمبر 2026 ([المصدر](https://github.com/chatboxai/chatbox/releases)).
+- **الخطط المدفوعة:** يبيع المطوّر أيضاً خطط Chatbox AI المستضافة (Free وLite وPro وPro+ في [صفحة الأسعار](https://chatboxai.app/en/pricing)). لا تذكر الصفحة ما إذا كانت النماذج المحلية أو مفاتيح API الخاصة بك تحتاج إلى خطة؛ والنسخة المجتمعية Community Edition بترخيص GPL-3.0 مفتوحة المصدر.
+- **ما هو:** تطبيق مغلق المصدر من Loci AI, Inc. يشغّل النماذج على الجهاز وهو مجاني بحسب المطوّر. وبحسب المطوّر، تستمر المحادثة المكتوبة دون اتصال بعد تنزيل نموذج؛ أما تنزيل النماذج والبحث الاختياري على الويب فيحتاجان إلى اتصال. على Mac ينزّل نماذج مفتوحة (يذكر الموقع Gemma وQwen وLlama وPhi)، أما نموذ
+- **أحدث إصدار:** Mac App Store v2.1.9، 25 نوفمبر 2026؛ تنزيل مباشر v2.3.6 (Homebrew cask حُدّث في 24 ديسمبر 2026، [المصدر](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb))؛ iOS v1.3.45، 25 نوفمبر 2026 ([المصدر](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)).
+- تطبيقات أحدث لشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia
+- **أربعة تطبيقات أحدث تشغّل النماذج على أجهزة Mac بشرائح Apple Silicon: Osaurus وMLX Studio وNativ وEkorbia.** لكل منها مراجعة من PromptQuorum: [مراجعة Osaurus](/ar/power-local-llm/osaurus-ai-review)، [مراجعة MLX Studio](/ar/power-local-llm/mlx-studio-review)، [مراجعة Nativ](/ar/power-local-llm/nativ
+- [Osaurus](https://osaurus.ai)
+- Apple Silicon، macOS 15.5+
+- نماذج MLX محلية وسحابة اختيارية
+- [MLX Studio](https://mlx.studio)
+- Apple Silicon (M1–M5)، macOS 14.5+
+- [Nativ](https://runnativ.ai)
+- دردشة دون اتصال بنماذج MLX محلية
+- [Ekorbia](https://ekorbia.com)
+- نماذج صغيرة على Mac بذاكرة 8 GB
+- أحدث إصدارات GitHub، قُرئت في 26 ديسمبر 2026: Osaurus 1.0.25 (22 ديسمبر 2026)، وMLX Studio v1.6.105 (25 ديسمبر 2026)، وNativ v1.1.0 (16 ديسمبر 2026)، وEkorbia v0.9.0 (5 ديسمبر 2026). متطلبات Mac مأخوذة من README أو موقع كل مطوّر.
+- توصي صفحة متطلبات النظام في LM Studio بذاكرة RAM بحجم 16 GB أو أكثر على جهاز Mac، وتذكر أن جهاز Mac بذاكرة 8 GB قد يعمل مع النماذج الأصغر.
+- **لمهمة محددة، افتح قائمة Mac الخاصة بها.** تغطي كل قائمة أدناه مهمة واحدة على Mac، من الإملاء والترجمة إلى وكلاء البرمجة وتوليد الصور.
+- [أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 8 اختيارات للاستفسار عن ملفاتك على جهاز Mac](/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac)
+- [أفضل أطر RAG المحلية لجهاز Mac: 8 خيارات للتثبيت والبناء عليها](/ar/power-local-llm/best-local-rag-frameworks-for-mac)
+- [أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي لنظام Mac: 8 خيارات لـ VS Code وJetBrains وZed وغيرها](/ar/power-local-llm/best-local-ai-code-assistants-for-mac)
+- [أفضل وكلاء البرمجة المحليين في الطرفية لجهاز Mac: 8 خيارات لسطر الأوامر في macOS](/ar/power-local-llm/best-local-terminal-coding-agents-for-mac)
+- [أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 8 اختيارات للمهام متعددة الخطوات على جهازك](/ar/power-local-llm/best-local-ai-agents-for-mac)
+- [أفضل وكلاء الذكاء الاصطناعي المحلي للتحكم في ماك: 8 خيارات ترى الشاشة وتنقر وتكتب في تطبيقات ماك](/ar/power-local-llm/best-local-computer-use-agents-for-mac)
+- [أفضل المساعدين الشخصيين بالذكاء الاصطناعي المحلي على ماك: 8 خيارات لمعالجات Apple وتطبيقات آبل](/ar/power-local-llm/best-local-ai-personal-assistants-for-mac)
+- [أفضل تطبيقات الملاحظات بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للملاحظات والمخازن واليوميات](/ar/power-local-llm/best-local-ai-notes-apps-for-mac)
+- [أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للإكمال التلقائي والبريد الإلكتروني](/ar/power-local-llm/best-local-ai-writing-apps-for-mac)
+- [أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي لـ Mac: 8 خيارات للعثور على الملفات والملاحظات والبريد](/ar/power-local-llm/best-local-ai-search-apps-for-mac)
+- [أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات لأتمتة المهام على جهازك](/ar/power-local-llm/best-local-ai-workflow-builders-for-mac)
+- [أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 8 اختيارات للمكالمات والملخصات](/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)
+- [أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 8 خيارات للكتابة بالصوت في أي تطبيق](/ar/power-local-llm/best-offline-dictation-apps-for-mac)
+- [أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 8 خيارات للملفات والترجمات النصية والترجمة الفورية](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac)
+- [أفضل محرك TTS محلي لأجهزة Mac (2026): ما الذي يستخدم Apple Silicon فعليًا](/ar/power-local-llm/best-local-tts-mac)
+- [أفضل تطبيقات استنساخ الصوت المحلية لجهاز Mac: 8 خيارات لاستنساخ صوت على جهاز Mac الخاص بك](/ar/power-local-llm/best-local-voice-cloning-apps-for-mac)
+- [أفضل تطبيقات الترجمة النصية والدبلجة لجهاز Mac: 8 خيارات لشرائح Apple silicon وIntel](/ar/power-local-llm/best-local-subtitle-dubbing-apps-for-mac)
+- [أفضل تطبيقات الترجمة دون اتصال لجهاز Mac: 8 خيارات لأي تطبيق وSafari والكتب](/ar/power-local-llm/best-offline-translation-apps-for-mac)
+- [أفضل تطبيقات OCR المحلية لنظام Mac: 8 خيارات للقطات الشاشة والمسح الضوئي وملفات PDF](/ar/power-local-llm/best-local-ocr-apps-for-mac)
+- [أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS](/ar/power-local-llm/best-local-image-generation-apps-for-mac)
+- [أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac: 8 اختيارات حسب الشريحة وإصدار macOS](/ar/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)
+- [أفضل تطبيقات مكتبة الصور المحلية بالذكاء الاصطناعي لنظام Mac: 8 خيارات للبحث في الصور وتنظيمها](/ar/power-local-llm/best-local-ai-photo-libraries-for-mac)
+- [أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي على Mac: 8 خيارات للترجمة المصاحبة والمقاطع ورفع الدقة](/ar/power-local-llm/best-local-ai-video-editing-apps-for-mac)
+- [أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات للأغاني والمسارات والإضافات](/ar/power-local-llm/best-local-ai-music-audio-apps-for-mac)
+- [أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon](/ar/power-local-llm/best-local-inference-engines-for-mac)
+- [أفضل خوادم MCP المحلية لنظام Mac: 8 خيارات للبريد والملاحظات والشيفرة وتطبيقات Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac)
+- LM Studio — [lmstudio.ai](https://lmstudio.ai) (أحدث إصدار 0.4.32، 19 ديسمبر 2026؛ [ملاحظات الإصدار](https://lmstudio.ai/changelog/lmstudio)).
+- Ollama — [ollama.com](https://ollama.com) (أحدث إصدار v0.40.26، 24 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/ollama/ollama/releases)).
+- Msty — [msty.ai](https://msty.ai) (أحدث إصدار Msty Studio 3.0.3، 25 ديسمبر 2026؛ [ملاحظات الإصدار](https://msty.ai/changelog)).
+- Open WebUI — [openwebui.com](https://openwebui.com) (أحدث إصدار v0.14.3، 18 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/open-webui/open-webui/releases)).
+- oMLX — [omlx.ai](https://omlx.ai) (أحدث إصدار v0.8.9، 23 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/jundot/omlx/releases)).
+- Chatbox — [chatboxai.app](https://chatboxai.app) (أحدث إصدار v1.25.2، 25 ديسمبر 2026؛ [ملاحظات الإصدار](https://github.com/chatboxai/chatbox/releases)).
+- تطبيقات أحدث لشرائح Apple Silicon — Osaurus ([osaurus.ai](https://osaurus.ai); [الإصدارات](https://github.com/osaurus-ai/osaurus/releases)), MLX Studio ([mlx.studio](https://mlx.studio); [الإصدارات](https://github.com/jjang-ai/vmlx/releases)), Nativ ([runnativ.ai](https://runnativ.ai); [الإصدارات](h
+- محرك Ollama وإعداداته — [ملاحظات إصدار v0.40.0](https://github.com/ollama/ollama/releases/tag/v0.40.0) (MLX على Apple Silicon), [وثائق طول السياق](https://github.com/ollama/ollama/blob/main/docs/context-length.mdx), [الأسئلة الشائعة](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) (إيقاف ال
+- صفحات الأسعار والتثبيت — [LM Studio: مجاني للعمل](https://lmstudio.ai/blog/free-for-work), [أسعار Msty](https://msty.ai/pricing), [دليل تثبيت Msty](https://docs.msty.ai/studio/v3/getting-started/install-and-upgrade), [أسعار Chatbox](https://chatboxai.app/en/pricing).
+- ما أفضل نموذج لغوي محلي لنظام Mac؟
+- يعتمد على الذاكرة لا على التطبيق. كنقطة بداية يذكر README الخاص بـ Jan نحو 8 GB من RAM للنماذج بحجم 3B و16 GB لنماذج 7B و32 GB لنماذج 13B. ثبّت LM Studio أو Ollama أولاً ثم اختر نموذجاً يناسب ذاكرتك؛ ويسرد دليل «أفضل نماذج Ollama لـ Apple Silicon» النماذج بحسب حجم الذاكرة.
+- ما أفضل طريقة لتشغيل نموذج لغوي محلي على Mac؟
+- لمعظم الناس هي LM Studio: ثبّت التطبيق ونزّل نموذجاً صغيراً من داخله وابدأ المحادثة. وإن كنت تفضّل الطرفية فثبّت Ollama بالأمر `brew install ollama` أو من صورة القرص، ثم شغّل نموذجاً بالأمر `ollama run` متبوعاً باسم النموذج. يحتاج LM Studio إلى Apple Silicon، بينما يعمل Ollama على أجهزة Intel أيضاً 
+- هل يستخدم Ollama إطار MLX على Mac؟
+- نعم على Apple Silicon للنماذج المدعومة. تذكر ملاحظات إصدار Ollama v0.40.0 (25 سبتمبر 2026) أن معماريات النماذج التي يدعمها MLX تعمل تلقائياً على MLX. لم تقس PromptQuorum فرق السرعة. وتشغّل أجهزة Mac بمعالج Intel برنامج Ollama بالمعالج المركزي فقط.
