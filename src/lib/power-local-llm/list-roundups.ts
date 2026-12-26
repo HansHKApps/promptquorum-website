@@ -132,4 +132,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-terminal-coding-agents-for-mac': { cats: ['terminal-coding-agents'], plat: 'mac', exclude: ['claude-command-center', 'cloud-cli', 'codeg', 'mindfs', 'munder-difflin', 'openchamber', 'valo', 'eca', 'loors'] },
   'best-local-terminal-coding-agents-for-windows': { cats: ['terminal-coding-agents'], plat: 'win', exclude: ['claude-command-center', 'cloud-cli', 'codeg', 'mindfs', 'munder-difflin', 'openchamber', 'valo', 'eca', 'loors'] },
   'best-local-terminal-coding-agents-open-source': { cats: ['terminal-coding-agents'], openSource: true, include: ['codex-cli', 'opencode', 'jcode'], exclude: ['codeg', 'mindfs', 'openchamber', 'eca'] },
+  'best-local-ai-workflow-builders-for-mac': { cats: ['workflow-node-builders'], plat: 'mac', include: ['langflow', 'dify', 'self-hosted-ai-starter-kit'], exclude: ['baserow', 'nocodb', 'comfyui', 'langbot', 'lonelynathan'] },
+  'best-local-ai-workflow-builders-for-windows': { cats: ['workflow-node-builders'], plat: 'win', include: ['langflow', 'dify', 'activepieces'], exclude: ['baserow', 'nocodb', 'comfyui', 'langbot', 'lonelynathan'] },
+  'best-local-ai-workflow-builders-open-source': { cats: ['workflow-node-builders'], openSource: true, include: ['sim', 'dagu', 'kestra', 'activepieces', 'windmill'], exclude: ['comfyui', 'lonelynathan'] },
 }
