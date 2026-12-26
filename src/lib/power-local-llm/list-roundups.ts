@@ -15,4 +15,8 @@ export interface ListRoundupFilter {
 
 export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-offline-speech-to-text-apps': { cats: ['speech-to-text'] },
+  'best-offline-dictation-apps': { cats: ['dictation'] },
+  'best-local-ai-personal-assistants': { cats: ['personal-assistants'] },
+  'best-local-ai-meeting-notes-apps': { cats: ['meeting-notes'] },
+  'best-local-inference-engines': { cats: ['inference-engines'] },
 }

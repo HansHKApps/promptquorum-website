@@ -105,7 +105,7 @@ export const copy: ListCopy = {
   ],
   table: {
     title: 'Comparaison des 8 choix',
-    text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son test PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
+    text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
     title: 'Comment choisir',
@@ -119,14 +119,14 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'Les {N} applications de reconnaissance vocale du répertoire',
-    text: 'Ce tableau recense chaque application dotée d’un test PromptQuorum et étiquetée reconnaissance vocale. Il contient aussi des applications de dictée et de notes de réunion dont l’usage principal est autre. Il se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.',
+    text: 'Ce tableau recense chaque application dotée d’un avis PromptQuorum et étiquetée reconnaissance vocale. Il contient aussi des applications de dictée et de notes de réunion dont l’usage principal est autre. Il se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.',
   },
   method: {
     title: 'Comment nous avons choisi',
     content: [
-      'Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire le test de l’application.',
+      'Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire l’avis sur l’application.',
       'Les choix s’appuient sur le site, le README ou la fiche de boutique de chaque éditeur. PromptQuorum n’a ni exécuté ni mesuré ces applications pour cette liste et ne se prononce donc ni sur la précision ni sur la vitesse.',
-      'Une application n’apparaît qu’avec son propre test PromptQuorum. Les applications sans mise à jour datée sont affichées sans date, jamais comme « sans mise à jour ».',
+      'Une application n’apparaît qu’avec son propre avis PromptQuorum. Les applications sans mise à jour datée sont affichées sans date, jamais comme « sans mise à jour ».',
     ],
   },
   mistakes: {
@@ -134,7 +134,7 @@ export const copy: ListCopy = {
     items: [
       '**Utiliser une application de dictée pour transcrire un enregistrement.** Les applications de dictée tapent ce que vous dites dans une autre application et sont en général conçues pour la parole en direct, pas pour de longs enregistrements.',
       '**Croire que « local » signifie que rien ne quitte l’appareil.** Vérifiez la colonne « Exécution » et le réglage du moteur : Buzz, par exemple, cite l’API OpenAI comme moteur optionnel.',
-      '**Payer avant de connaître les limites.** Certaines offres gratuites plafonnent l’usage par mois ou par enregistrement ; lisez d’abord le test de l’application.',
+      '**Payer avant de connaître les limites.** Certaines offres gratuites plafonnent l’usage par mois ou par enregistrement ; lisez d’abord l’avis sur l’application.',
       '**Lire le nombre de langues comme une note de qualité.** Il indique seulement les langues prises en charge.',
       '**Ignorer la date de mise à jour.** Une application inchangée depuis des mois n’est peut-être plus maintenue.',
     ],
@@ -143,11 +143,11 @@ export const copy: ListCopy = {
     title: 'Questions fréquentes',
     faqs: [
       { q: 'Quelle est la meilleure application de transcription hors ligne ?', a: 'Pour la plupart des gens sur ordinateur, Vibe : gratuite, sous licence MIT, disponible sur Windows, macOS et Linux. Sur iPhone, Aiko (payante, prix unique) ou Private Transcriber Offline (gratuite). Le bon choix dépend de votre appareil et de votre besoin : sous-titres, étiquettes de locuteurs ou accès par le code.' },
-      { q: 'Lesquelles de ces applications sont gratuites ?', a: 'Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Consultez chaque test pour connaître les limites et les éventuelles options payantes.' },
+      { q: 'Lesquelles de ces applications sont gratuites ?', a: 'Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes.' },
       { q: 'Lesquelles fonctionnent sur iPhone ?', a: 'Aiko et Private Transcriber Offline sont les deux choix pour iPhone de cette page. Le tableau final recense chaque application étiquetée qui indique iOS sous « Plateformes ».' },
       { q: 'Lesquelles distinguent les locuteurs ?', a: 'Vibe, Buzz, OpenASR, Transcribe Offline et WhisperX indiquent des étiquettes de locuteurs. Pour les autres choix, la fiche ne les mentionne pas, et celle d’Aiko précise qu’elle n’en a pas.' },
       { q: 'Quelle différence entre reconnaissance vocale et dictée ?', a: 'La reconnaissance vocale transforme un enregistrement existant ou un flux en direct en transcription. La dictée tape ce que vous dites dans l’application que vous utilisez. Beaucoup d’applications font les deux, mais chacune est conçue surtout pour l’une.' },
-      { q: 'La transcription locale envoie-t-elle mon audio quelque part ?', a: 'Pas par défaut dans les applications locales, mais cela peut arriver : la colonne « Exécution » indique Local ou Hybride, et certaines applications proposent des moteurs en ligne optionnels. Lisez la section sur les données du test avant de traiter des enregistrements sensibles.' },
+      { q: 'La transcription locale envoie-t-elle mon audio quelque part ?', a: 'Pas par défaut dans les applications locales, mais cela peut arriver : la colonne « Exécution » indique Local ou Hybride, et certaines applications proposent des moteurs en ligne optionnels. Lisez la section sur les données de l’avis avant de traiter des enregistrements sensibles.' },
       { q: 'Combien de langues ces applications prennent-elles en charge ?', a: 'Les fiches indiquent 100 langues pour Vibe et Aiko, 99 pour Private Transcriber Offline et 98 pour OpenASR. Ce sont les chiffres des éditeurs, pas une qualité mesurée.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'À la date de rédaction, PromptQuorum n’a aucun lien d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.' },
     ],
@@ -155,7 +155,7 @@ export const copy: ListCopy = {
   sources: {
     title: 'Sources',
     items: [
-      'Site officiel, README ou fiche de boutique de chaque application, liés depuis son test PromptQuorum.',
+      'Site officiel, README ou fiche de boutique de chaque application, liés depuis son avis PromptQuorum.',
       '[Répertoire PromptQuorum des applications d’IA locale](/directory) : les fiches que cette page lit.',
     ],
   },
@@ -177,7 +177,7 @@ export const copy: ListCopy = {
     runs: 'Exécution',
     lastUpdate: 'Dernière mise à jour',
     notDated: 'aucune mise à jour datée enregistrée',
-    readReview: 'Lire le test',
+    readReview: 'Lire l’avis',
     selfHosted: 'Auto-hébergé',
     quietWarning: 'Cette application n’a reçu aucune mise à jour depuis le {date} et n’est peut-être plus maintenue ; vérifiez avant de vous y fier.',
     colApp: 'Application',

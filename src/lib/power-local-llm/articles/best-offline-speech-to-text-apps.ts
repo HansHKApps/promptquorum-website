@@ -35,7 +35,7 @@ const LABELS: Record<Language, ListLabels> = {
     "runs": "Ausführung",
     "lastUpdate": "Letztes Update",
     "notDated": "kein datiertes Update erfasst",
-    "readReview": "Test lesen",
+    "readReview": "Rezension lesen",
     "selfHosted": "Selbst gehostet",
     "quietWarning": "Diese App hat seit dem {date} kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen.",
     "colApp": "App",
@@ -49,7 +49,7 @@ const LABELS: Record<Language, ListLabels> = {
     "runs": "Exécution",
     "lastUpdate": "Dernière mise à jour",
     "notDated": "aucune mise à jour datée enregistrée",
-    "readReview": "Lire le test",
+    "readReview": "Lire l’avis",
     "selfHosted": "Auto-hébergé",
     "quietWarning": "Cette application n’a reçu aucune mise à jour depuis le {date} et n’est peut-être plus maintenue ; vérifiez avant de vous y fier.",
     "colApp": "Application",
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       picksTable: {
         id: 'picks-table',
         title: `Vergleich der 8 Empfehlungen`,
-        content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet den PromptQuorum-Test. Alle Angaben stammen aus den Verzeichniseinträgen.`,
+        content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
       },
@@ -905,7 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Alle ${N} Speech-to-Text-Apps im Verzeichnis`,
-        content: `Diese Tabelle führt jede App mit PromptQuorum-Test auf, die als Speech-to-Text markiert ist. Sie enthält auch Diktier- und Meeting-Apps, deren Hauptaufgabe eine andere ist. Sie füllt sich aus dem Verzeichnis selbst; neue Apps erscheinen ohne manuelle Änderung.`,
+        content: `Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die als Speech-to-Text markiert ist. Sie enthält auch Diktier- und Meeting-Apps, deren Hauptaufgabe eine andere ist. Sie füllt sich aus dem Verzeichnis selbst; neue Apps erscheinen ohne manuelle Änderung.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
@@ -914,7 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Bewertung daher nicht widersprechen.`,
           `Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.`,
-          `Eine App erscheint nur mit eigenem PromptQuorum-Test. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
+          `Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
         ],
       },
       commonMistakes: {
@@ -923,7 +923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Eine Diktier-App für eine Aufnahme verwenden.** Diktier-Apps tippen, was Sie sagen, in eine andere App und sind meist auf Live-Sprache ausgelegt, nicht auf lange Aufnahmen.`,
           `**Annehmen, „lokal“ heiße, nichts verlasse das Gerät.** Prüfen Sie die Spalte „Ausführung“ und die Engine-Einstellung: Buzz führt etwa die OpenAI-API als optionale Engine auf.`,
-          `**Zahlen, bevor Sie die Grenzen kennen.** Manche kostenlosen Stufen begrenzen die Nutzung pro Monat oder pro Aufnahme; lesen Sie zuerst den Test der App.`,
+          `**Zahlen, bevor Sie die Grenzen kennen.** Manche kostenlosen Stufen begrenzen die Nutzung pro Monat oder pro Aufnahme; lesen Sie zuerst die Rezension der App.`,
           `**Die Sprachzahl als Qualitätswert lesen.** Sie sagt nur, welche Sprachen eine App unterstützt.`,
           `**Das Update-Datum ignorieren.** Eine App, die sich seit Monaten nicht geändert hat, wird womöglich nicht mehr gepflegt.`,
         ],
@@ -933,11 +933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche ist die beste Offline-Speech-to-Text-App?`, a: `Für die meisten Menschen am Computer ist es Vibe: kostenlos, MIT-lizenziert und für Windows, macOS und Linux verfügbar. Auf dem iPhone sind es Aiko (kostenpflichtig, Einmalpreis) oder Private Transcriber Offline (kostenlos). Die richtige Wahl hängt vom Gerät ab und davon, ob Sie Untertitel, Sprecherkennzeichnung oder Zugriff per Code brauchen.` },
-          { q: `Welche dieser Apps sind kostenlos?`, a: `Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Lesen Sie im jeweiligen Test nach, welche Grenzen und optionalen Bezahlteile es gibt.` },
+          { q: `Welche dieser Apps sind kostenlos?`, a: `Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt.` },
           { q: `Welche Apps laufen auf dem iPhone?`, a: `Aiko und Private Transcriber Offline sind die beiden iPhone-Empfehlungen dieser Seite. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS nennt.` },
           { q: `Welche Apps kennzeichnen verschiedene Sprecher?`, a: `Vibe, Buzz, OpenASR, Transcribe Offline und WhisperX nennen Sprecherkennzeichnung. Bei den übrigen Empfehlungen führt der Eintrag sie nicht auf, und bei Aiko steht ausdrücklich, dass sie fehlt.` },
           { q: `Was ist der Unterschied zwischen Speech-to-Text und Diktat?`, a: `Speech-to-Text verwandelt eine vorhandene Aufnahme oder einen Live-Strom in ein Transkript. Diktat tippt das Gesagte in die App, die Sie gerade benutzen. Viele Apps können beides, sind aber überwiegend auf eines ausgelegt.` },
-          { q: `Schickt lokale Transkription meine Audiodaten irgendwohin?`, a: `In den lokalen Apps standardmäßig nicht, es kann aber vorkommen: Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und manche Apps bieten optionale Online-Engines. Lesen Sie den Datenabschnitt im Test der App, bevor Sie vertrauliche Aufnahmen verarbeiten.` },
+          { q: `Schickt lokale Transkription meine Audiodaten irgendwohin?`, a: `In den lokalen Apps standardmäßig nicht, es kann aber vorkommen: Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und manche Apps bieten optionale Online-Engines. Lesen Sie den Datenabschnitt in der Rezension der App, bevor Sie vertrauliche Aufnahmen verarbeiten.` },
           { q: `Wie viele Sprachen unterstützen diese Apps?`, a: `Die Einträge nennen 100 Sprachen für Vibe und Aiko, 99 für Private Transcriber Offline und 98 für OpenASR. Das sind Herstellerangaben, keine gemessene Qualität.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
@@ -946,7 +946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: `Quellen`,
         items: [
-          `Website, README oder Store-Eintrag jeder App, verlinkt im jeweiligen PromptQuorum-Test.`,
+          `Website, README oder Store-Eintrag jeder App, verlinkt in der jeweiligen PromptQuorum-Rezension.`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
         ],
       },
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       picksTable: {
         id: 'picks-table',
         title: `Comparaison des 8 choix`,
-        content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son test PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
+        content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
       },
@@ -1172,16 +1172,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       allApps: {
         id: 'all-apps',
         title: `Les ${N} applications de reconnaissance vocale du répertoire`,
-        content: `Ce tableau recense chaque application dotée d’un test PromptQuorum et étiquetée reconnaissance vocale. Il contient aussi des applications de dictée et de notes de réunion dont l’usage principal est autre. Il se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.`,
+        content: `Ce tableau recense chaque application dotée d’un avis PromptQuorum et étiquetée reconnaissance vocale. Il contient aussi des applications de dictée et de notes de réunion dont l’usage principal est autre. Il se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.`,
         component: 'CategoryCompareTable',
       },
       howWeChose: {
         id: 'how-we-chose',
         title: `Comment nous avons choisi`,
         content: [
-          `Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire le test de l’application.`,
+          `Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire l’avis sur l’application.`,
           `Les choix s’appuient sur le site, le README ou la fiche de boutique de chaque éditeur. PromptQuorum n’a ni exécuté ni mesuré ces applications pour cette liste et ne se prononce donc ni sur la précision ni sur la vitesse.`,
-          `Une application n’apparaît qu’avec son propre test PromptQuorum. Les applications sans mise à jour datée sont affichées sans date, jamais comme « sans mise à jour ».`,
+          `Une application n’apparaît qu’avec son propre avis PromptQuorum. Les applications sans mise à jour datée sont affichées sans date, jamais comme « sans mise à jour ».`,
         ],
       },
       commonMistakes: {
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Utiliser une application de dictée pour transcrire un enregistrement.** Les applications de dictée tapent ce que vous dites dans une autre application et sont en général conçues pour la parole en direct, pas pour de longs enregistrements.`,
           `**Croire que « local » signifie que rien ne quitte l’appareil.** Vérifiez la colonne « Exécution » et le réglage du moteur : Buzz, par exemple, cite l’API OpenAI comme moteur optionnel.`,
-          `**Payer avant de connaître les limites.** Certaines offres gratuites plafonnent l’usage par mois ou par enregistrement ; lisez d’abord le test de l’application.`,
+          `**Payer avant de connaître les limites.** Certaines offres gratuites plafonnent l’usage par mois ou par enregistrement ; lisez d’abord l’avis sur l’application.`,
           `**Lire le nombre de langues comme une note de qualité.** Il indique seulement les langues prises en charge.`,
           `**Ignorer la date de mise à jour.** Une application inchangée depuis des mois n’est peut-être plus maintenue.`,
         ],
@@ -1200,11 +1200,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure application de transcription hors ligne ?`, a: `Pour la plupart des gens sur ordinateur, Vibe : gratuite, sous licence MIT, disponible sur Windows, macOS et Linux. Sur iPhone, Aiko (payante, prix unique) ou Private Transcriber Offline (gratuite). Le bon choix dépend de votre appareil et de votre besoin : sous-titres, étiquettes de locuteurs ou accès par le code.` },
-          { q: `Lesquelles de ces applications sont gratuites ?`, a: `Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Consultez chaque test pour connaître les limites et les éventuelles options payantes.` },
+          { q: `Lesquelles de ces applications sont gratuites ?`, a: `Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes.` },
           { q: `Lesquelles fonctionnent sur iPhone ?`, a: `Aiko et Private Transcriber Offline sont les deux choix pour iPhone de cette page. Le tableau final recense chaque application étiquetée qui indique iOS sous « Plateformes ».` },
           { q: `Lesquelles distinguent les locuteurs ?`, a: `Vibe, Buzz, OpenASR, Transcribe Offline et WhisperX indiquent des étiquettes de locuteurs. Pour les autres choix, la fiche ne les mentionne pas, et celle d’Aiko précise qu’elle n’en a pas.` },
           { q: `Quelle différence entre reconnaissance vocale et dictée ?`, a: `La reconnaissance vocale transforme un enregistrement existant ou un flux en direct en transcription. La dictée tape ce que vous dites dans l’application que vous utilisez. Beaucoup d’applications font les deux, mais chacune est conçue surtout pour l’une.` },
-          { q: `La transcription locale envoie-t-elle mon audio quelque part ?`, a: `Pas par défaut dans les applications locales, mais cela peut arriver : la colonne « Exécution » indique Local ou Hybride, et certaines applications proposent des moteurs en ligne optionnels. Lisez la section sur les données du test avant de traiter des enregistrements sensibles.` },
+          { q: `La transcription locale envoie-t-elle mon audio quelque part ?`, a: `Pas par défaut dans les applications locales, mais cela peut arriver : la colonne « Exécution » indique Local ou Hybride, et certaines applications proposent des moteurs en ligne optionnels. Lisez la section sur les données de l’avis avant de traiter des enregistrements sensibles.` },
           { q: `Combien de langues ces applications prennent-elles en charge ?`, a: `Les fiches indiquent 100 langues pour Vibe et Aiko, 99 pour Private Transcriber Offline et 98 pour OpenASR. Ce sont les chiffres des éditeurs, pas une qualité mesurée.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `À la date de rédaction, PromptQuorum n’a aucun lien d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
         ],
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: `Sources`,
         items: [
-          `Site officiel, README ou fiche de boutique de chaque application, liés depuis son test PromptQuorum.`,
+          `Site officiel, README ou fiche de boutique de chaque application, liés depuis son avis PromptQuorum.`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que cette page lit.`,
         ],
       },

@@ -377,6 +377,10 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-ai-translation-apps-compared',
   'local-ai-video-editing-compared',
   'best-offline-speech-to-text-apps',
+  'best-local-inference-engines',
+  'best-local-ai-meeting-notes-apps',
+  'best-local-ai-personal-assistants',
+  'best-offline-dictation-apps',
   'local-ai-photo-editing-upscaling-compared',
   // Category comparison guide for train-operate (all 9 locales) — generated table, see apps/compare-schema.ts
   'local-llm-train-operate-compared',

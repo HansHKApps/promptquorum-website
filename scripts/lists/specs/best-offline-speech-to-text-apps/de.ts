@@ -105,7 +105,7 @@ export const copy: ListCopy = {
   ],
   table: {
     title: 'Vergleich der 8 Empfehlungen',
-    text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet den PromptQuorum-Test. Alle Angaben stammen aus den Verzeichniseinträgen.',
+    text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'So wählen Sie',
@@ -119,14 +119,14 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'Alle {N} Speech-to-Text-Apps im Verzeichnis',
-    text: 'Diese Tabelle führt jede App mit PromptQuorum-Test auf, die als Speech-to-Text markiert ist. Sie enthält auch Diktier- und Meeting-Apps, deren Hauptaufgabe eine andere ist. Sie füllt sich aus dem Verzeichnis selbst; neue Apps erscheinen ohne manuelle Änderung.',
+    text: 'Diese Tabelle führt jede App mit PromptQuorum-Rezension auf, die als Speech-to-Text markiert ist. Sie enthält auch Diktier- und Meeting-Apps, deren Hauptaufgabe eine andere ist. Sie füllt sich aus dem Verzeichnis selbst; neue Apps erscheinen ohne manuelle Änderung.',
   },
   method: {
     title: 'So haben wir ausgewählt',
     content: [
       'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der App-Bewertung daher nicht widersprechen.',
       'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
-      'Eine App erscheint nur mit eigenem PromptQuorum-Test. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
+      'Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
     ],
   },
   mistakes: {
@@ -134,7 +134,7 @@ export const copy: ListCopy = {
     items: [
       '**Eine Diktier-App für eine Aufnahme verwenden.** Diktier-Apps tippen, was Sie sagen, in eine andere App und sind meist auf Live-Sprache ausgelegt, nicht auf lange Aufnahmen.',
       '**Annehmen, „lokal“ heiße, nichts verlasse das Gerät.** Prüfen Sie die Spalte „Ausführung“ und die Engine-Einstellung: Buzz führt etwa die OpenAI-API als optionale Engine auf.',
-      '**Zahlen, bevor Sie die Grenzen kennen.** Manche kostenlosen Stufen begrenzen die Nutzung pro Monat oder pro Aufnahme; lesen Sie zuerst den Test der App.',
+      '**Zahlen, bevor Sie die Grenzen kennen.** Manche kostenlosen Stufen begrenzen die Nutzung pro Monat oder pro Aufnahme; lesen Sie zuerst die Rezension der App.',
       '**Die Sprachzahl als Qualitätswert lesen.** Sie sagt nur, welche Sprachen eine App unterstützt.',
       '**Das Update-Datum ignorieren.** Eine App, die sich seit Monaten nicht geändert hat, wird womöglich nicht mehr gepflegt.',
     ],
@@ -143,11 +143,11 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welche ist die beste Offline-Speech-to-Text-App?', a: 'Für die meisten Menschen am Computer ist es Vibe: kostenlos, MIT-lizenziert und für Windows, macOS und Linux verfügbar. Auf dem iPhone sind es Aiko (kostenpflichtig, Einmalpreis) oder Private Transcriber Offline (kostenlos). Die richtige Wahl hängt vom Gerät ab und davon, ob Sie Untertitel, Sprecherkennzeichnung oder Zugriff per Code brauchen.' },
-      { q: 'Welche dieser Apps sind kostenlos?', a: 'Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Lesen Sie im jeweiligen Test nach, welche Grenzen und optionalen Bezahlteile es gibt.' },
+      { q: 'Welche dieser Apps sind kostenlos?', a: 'Vibe, Buzz, OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt.' },
       { q: 'Welche Apps laufen auf dem iPhone?', a: 'Aiko und Private Transcriber Offline sind die beiden iPhone-Empfehlungen dieser Seite. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS nennt.' },
       { q: 'Welche Apps kennzeichnen verschiedene Sprecher?', a: 'Vibe, Buzz, OpenASR, Transcribe Offline und WhisperX nennen Sprecherkennzeichnung. Bei den übrigen Empfehlungen führt der Eintrag sie nicht auf, und bei Aiko steht ausdrücklich, dass sie fehlt.' },
       { q: 'Was ist der Unterschied zwischen Speech-to-Text und Diktat?', a: 'Speech-to-Text verwandelt eine vorhandene Aufnahme oder einen Live-Strom in ein Transkript. Diktat tippt das Gesagte in die App, die Sie gerade benutzen. Viele Apps können beides, sind aber überwiegend auf eines ausgelegt.' },
-      { q: 'Schickt lokale Transkription meine Audiodaten irgendwohin?', a: 'In den lokalen Apps standardmäßig nicht, es kann aber vorkommen: Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und manche Apps bieten optionale Online-Engines. Lesen Sie den Datenabschnitt im Test der App, bevor Sie vertrauliche Aufnahmen verarbeiten.' },
+      { q: 'Schickt lokale Transkription meine Audiodaten irgendwohin?', a: 'In den lokalen Apps standardmäßig nicht, es kann aber vorkommen: Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und manche Apps bieten optionale Online-Engines. Lesen Sie den Datenabschnitt in der Rezension der App, bevor Sie vertrauliche Aufnahmen verarbeiten.' },
       { q: 'Wie viele Sprachen unterstützen diese Apps?', a: 'Die Einträge nennen 100 Sprachen für Vibe und Aiko, 99 für Private Transcriber Offline und 98 für OpenASR. Das sind Herstellerangaben, keine gemessene Qualität.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },
     ],
@@ -155,7 +155,7 @@ export const copy: ListCopy = {
   sources: {
     title: 'Quellen',
     items: [
-      'Website, README oder Store-Eintrag jeder App, verlinkt im jeweiligen PromptQuorum-Test.',
+      'Website, README oder Store-Eintrag jeder App, verlinkt in der jeweiligen PromptQuorum-Rezension.',
       '[PromptQuorum-Verzeichnis lokaler KI-Apps](/directory): die Einträge, die diese Seite liest.',
     ],
   },
@@ -177,7 +177,7 @@ export const copy: ListCopy = {
     runs: 'Ausführung',
     lastUpdate: 'Letztes Update',
     notDated: 'kein datiertes Update erfasst',
-    readReview: 'Test lesen',
+    readReview: 'Rezension lesen',
     selfHosted: 'Selbst gehostet',
     quietWarning: 'Diese App hat seit dem {date} kein Update erhalten und wird möglicherweise nicht mehr gepflegt; prüfen Sie das, bevor Sie sich darauf verlassen.',
     colApp: 'App',
