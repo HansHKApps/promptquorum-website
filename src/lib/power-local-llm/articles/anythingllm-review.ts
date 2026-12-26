@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'AnythingLLM Review: Open-Source RAG and Document Chat',
     seoTitle: 'AnythingLLM Review: Open-Source RAG Chat App',
-    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), source code at [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) is a free, open-source application for chatting with your own documents using a large language model, built around a retrieval-augmented generation (RAG) pipeline that can run locally or self-hosted. It ships as a signed desktop app for macOS, Windows, and Linux, and as a Docker image for self-hosted, multi-user deployments, with an optional hosted version called AnythingLLM Cloud for people who do not want to run their own server. This review covers what AnythingLLM actually does, how its "workspaces" and document pipeline work, how to download or self-host it, what it costs, and where it fits next to other local-first document-chat tools such as [PrivateGPT](/power-local-llm/privategpt-review) and [RAGFlow](/power-local-llm/ragflow-document-understanding-rag-review). It is the companion piece to AnythingLLM\'s entry in the [Local LLM Software Directory](https://www.promptquorum.com/directory), and to PromptQuorum\'s separate [AnythingLLM Mobile review](/power-local-llm/anythingllm-mobile-review) and hands-on [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), source code at [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) is a free, open-source application for chatting with your own documents using a large language model, built around a retrieval-augmented generation (RAG) pipeline that can run locally or self-hosted. It ships as a signed desktop app for macOS, Windows, and Linux, and as a Docker image for self-hosted, multi-user deployments, with an optional hosted version called AnythingLLM Cloud for people who do not want to run their own server. This review covers what AnythingLLM actually does, how its "workspaces" and document pipeline work, how to download or self-host it, what it costs, and where it fits next to other local-first document-chat tools such as [PrivateGPT](/power-local-llm/privategpt-review) and [RAGFlow](/power-local-llm/ragflow-document-understanding-rag-review). It is the companion piece to AnythingLLM\'s entry in the [Local LLM Software Directory](https://www.promptquorum.com/directory), and to PromptQuorum\'s separate [AnythingLLM Mobile review](/power-local-llm/anythingllm-mobile-review) and [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
     metaDescription: 'AnythingLLM is a free, open-source RAG app for chatting with your own documents — MIT-licensed, self-hostable via Docker, or a signed desktop app. Downloads and pricing.',
     readTime: '11 min read',
     targetKeywords: [
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'AnythingLLM\'s feature set centers on turning a folder of documents into a searchable, chattable knowledge base, with multi-user and agent features layered on top. Here is what each part does, per AnythingLLM\'s own [GitHub README](https://github.com/Mintplex-Labs/anything-llm) and [documentation](https://docs.anythingllm.com).',
         items: [
           '**Workspaces** — isolate documents, chat history, and LLM/vector-database settings per topic or project, so a workspace for legal contracts and one for internal wiki pages do not share context',
-          '**Document ingestion** — upload PDFs, Word documents, text files, web pages, and other formats; per PromptQuorum\'s own hands-on testing in the [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag), documents are parsed with LangChain.js loaders and embedded into a vector store',
+          '**Document ingestion** — upload PDFs, Word documents, text files, web pages, and other formats; documents are parsed with LangChain.js loaders and embedded into a vector store',
           '**Multiple LLM providers** — connect [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai), or LocalAI for fully local inference, or bring your own API key for OpenAI, Anthropic, Azure OpenAI, or Google Gemini',
           '**Multiple vector databases** — an embedded LanceDB store is enabled by default with no separate setup; Pinecone, Chroma, Weaviate, Milvus, and Qdrant are configurable alternatives for larger or shared deployments',
           '**Custom AI Agents** — a no-code agent builder for chaining tools and multi-step tasks, invoked in chat with an `@agent` command',
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Self-hosted / multi-user (Docker)', 'Get It': '[GitHub repository](https://github.com/Mintplex-Labs/anything-llm) — README covers the Docker deployment steps' },
           { 'Option': 'Hosted, no install (AnythingLLM Cloud)', 'Get It': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'The desktop installer is a signed build (~430 MB, per PromptQuorum\'s own hands-on testing in the [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)). AnythingLLM itself has no fixed hardware minimum beyond running its host OS — actual usability depends on which LLM and vector database you connect, and whether inference runs locally or against a cloud API.',
+        note: 'The desktop installer is a signed build. AnythingLLM itself has no fixed hardware minimum beyond running its host OS — actual usability depends on which LLM and vector database you connect, and whether inference runs locally or against a cloud API.',
       },
       pricing: {
         id: 'pricing',
@@ -186,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM vs. Other RAG and Document-Chat Tools',
-        content: 'AnythingLLM is one of several tools built specifically around retrieval-augmented generation and document chat. Here is how it sits next to other options in that same segment — see the [Local LLM Software Directory](https://www.promptquorum.com/directory) for the full catalog, and PromptQuorum\'s hands-on [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) for a direct, tested three-way comparison.',
+        content: 'AnythingLLM is one of several tools built specifically around retrieval-augmented generation and document chat. Here is how it sits next to other options in that same segment — see the [Local LLM Software Directory](https://www.promptquorum.com/directory) for the full catalog, and PromptQuorum\'s [AnythingLLM vs. PrivateGPT vs. Open WebUI RAG comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) for a direct three-way comparison.',
         items: [
           '**[PrivateGPT](/power-local-llm/privategpt-review)** — a Python-based, offline-by-design RAG server aimed at strict air-gapped deployments; see the dedicated [PrivateGPT review](/power-local-llm/privategpt-review) for install steps and trade-offs against AnythingLLM.',
           '**[Quivr](/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — an MIT-licensed, self-hosted engine for document search and alerts (formerly a "second brain" chat app). See the [Quivr review](/power-local-llm/quivr-self-hosted-knowledge-assistant-review).',
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](https://www.promptquorum.com/directory) — the full catalog of local AI tools this article belongs to, including AnythingLLM\'s directory entry.',
           '[AnythingLLM Mobile Review](/power-local-llm/anythingllm-mobile-review) — the separate Android companion app, covering on-device and connected modes.',
-          '[AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — PromptQuorum\'s hands-on, tested three-way comparison of RAG platforms.',
+          '[AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — A documentation-based three-way comparison of RAG platforms.',
           '[PrivateGPT Review](/power-local-llm/privategpt-review) — a stricter, offline-by-design alternative for air-gapped deployments.',
           '[RAGFlow Review](/power-local-llm/ragflow-document-understanding-rag-review) — a document-understanding RAG engine focused on citation-grade retrieval.',
         ],
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'AnythingLLM Review: Open-Source-RAG und Dokumenten-Chat',
     seoTitle: 'AnythingLLM Review: Open-Source-RAG-Chat-App',
-    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), Quellcode unter [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) ist eine kostenlose, quelloffene Anwendung, mit der Sie über ein großes Sprachmodell mit Ihren eigenen Dokumenten chatten können — aufgebaut auf einer Retrieval-Augmented-Generation-(RAG)-Pipeline, die lokal oder selbst gehostet laufen kann. Die App wird als signierte Desktop-Anwendung für macOS, Windows und Linux sowie als Docker-Image für selbst gehostete Multi-User-Deployments ausgeliefert, mit einer optionalen gehosteten Variante namens AnythingLLM Cloud für alle, die keinen eigenen Server betreiben möchten. Diese Review behandelt, was AnythingLLM tatsächlich kann, wie die "Workspaces" und die Dokumenten-Pipeline funktionieren, wie Sie es herunterladen oder selbst hosten, was es kostet, und wo es sich im Vergleich zu anderen lokal-first Dokumenten-Chat-Tools wie [PrivateGPT](/de/power-local-llm/privategpt-review) und [RAGFlow](/de/power-local-llm/ragflow-document-understanding-rag-review) einordnet. Sie ist das vertiefende Begleitstück zu AnythingLLMs Eintrag im [lokalen KI-Software-Verzeichnis](https://www.promptquorum.com/directory) sowie zu PromptQuorums separater [AnythingLLM-Mobile-Review](/de/power-local-llm/anythingllm-mobile-review) und dem praxisnahen [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), Quellcode unter [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) ist eine kostenlose, quelloffene Anwendung, mit der Sie über ein großes Sprachmodell mit Ihren eigenen Dokumenten chatten können — aufgebaut auf einer Retrieval-Augmented-Generation-(RAG)-Pipeline, die lokal oder selbst gehostet laufen kann. Die App wird als signierte Desktop-Anwendung für macOS, Windows und Linux sowie als Docker-Image für selbst gehostete Multi-User-Deployments ausgeliefert, mit einer optionalen gehosteten Variante namens AnythingLLM Cloud für alle, die keinen eigenen Server betreiben möchten. Diese Review behandelt, was AnythingLLM tatsächlich kann, wie die "Workspaces" und die Dokumenten-Pipeline funktionieren, wie Sie es herunterladen oder selbst hosten, was es kostet, und wo es sich im Vergleich zu anderen lokal-first Dokumenten-Chat-Tools wie [PrivateGPT](/de/power-local-llm/privategpt-review) und [RAGFlow](/de/power-local-llm/ragflow-document-understanding-rag-review) einordnet. Sie ist das vertiefende Begleitstück zu AnythingLLMs Eintrag im [lokalen KI-Software-Verzeichnis](https://www.promptquorum.com/directory) sowie zu PromptQuorums separater [AnythingLLM-Mobile-Review](/de/power-local-llm/anythingllm-mobile-review) und dem [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
     metaDescription: 'AnythingLLM ist eine kostenlose, quelloffene RAG-App zum Chatten mit eigenen Dokumenten — MIT-lizenziert, per Docker selbst hostbar oder als signierte Desktop-App. Downloads und Preise.',
     readTime: '11 Min. Lesezeit',
     targetKeywords: [
@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'AnythingLLMs Funktionsumfang dreht sich darum, einen Ordner voller Dokumente in eine durchsuchbare, chattbare Wissensdatenbank zu verwandeln, ergänzt um Multi-User- und Agenten-Funktionen. Hier ist, was jeder Teil tatsächlich tut, laut AnythingLLMs eigener [GitHub-README](https://github.com/Mintplex-Labs/anything-llm) und [Dokumentation](https://docs.anythingllm.com).',
         items: [
           '**Workspaces** — isolieren Dokumente, Chatverlauf und LLM-/Vektordatenbank-Einstellungen je Thema oder Projekt, sodass ein Workspace für Rechtsverträge und einer für interne Wiki-Seiten keinen Kontext teilen',
-          '**Dokumenten-Import** — laden Sie PDFs, Word-Dokumente, Textdateien, Webseiten und andere Formate hoch; laut PromptQuorums eigenem praktischen Test im [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) werden Dokumente mit LangChain.js-Loadern geparst und in einen Vektorspeicher eingebettet',
+          '**Dokumenten-Import** — laden Sie PDFs, Word-Dokumente, Textdateien, Webseiten und andere Formate hoch; Dokumente werden mit LangChain.js-Loadern geparst und in einen Vektorspeicher eingebettet',
           '**Mehrere LLM-Anbieter** — verbinden Sie [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai) oder LocalAI für vollständig lokale Inferenz, oder nutzen Sie Ihren eigenen API-Schlüssel für OpenAI, Anthropic, Azure OpenAI oder Google Gemini',
           '**Mehrere Vektordatenbanken** — ein eingebetteter LanceDB-Speicher ist standardmäßig aktiv, ohne separate Einrichtung; Pinecone, Chroma, Weaviate, Milvus und Qdrant sind konfigurierbare Alternativen für größere oder gemeinsam genutzte Deployments',
           '**Benutzerdefinierte KI-Agenten** — ein No-Code-Agenten-Builder zum Verketten von Werkzeugen und mehrstufigen Aufgaben, aufgerufen im Chat per `@agent`-Befehl',
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Selbst gehostet / Multi-User (Docker)', 'So bekommen Sie es': '[GitHub-Repository](https://github.com/Mintplex-Labs/anything-llm) — README beschreibt die Docker-Deployment-Schritte' },
           { 'Option': 'Gehostet, keine Installation (AnythingLLM Cloud)', 'So bekommen Sie es': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'Der Desktop-Installer ist ein signierter Build (~430 MB, laut PromptQuorums eigenem praktischen Test im [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)). AnythingLLM selbst hat keine feste Hardware-Mindestanforderung über den Betrieb seines Host-Betriebssystems hinaus — die tatsächliche Nutzbarkeit hängt davon ab, welches LLM und welche Vektordatenbank Sie verbinden und ob die Inferenz lokal oder über eine Cloud-API läuft.',
+        note: 'Der Desktop-Installer ist ein signierter Build. AnythingLLM selbst hat keine feste Hardware-Mindestanforderung über den Betrieb seines Host-Betriebssystems hinaus — die tatsächliche Nutzbarkeit hängt davon ab, welches LLM und welche Vektordatenbank Sie verbinden und ob die Inferenz lokal oder über eine Cloud-API läuft.',
       },
       pricing: {
         id: 'pricing',
@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM vs. andere RAG- und Dokumenten-Chat-Tools',
-        content: 'AnythingLLM ist eines von mehreren Tools, die speziell um Retrieval-Augmented Generation und Dokumenten-Chat herum gebaut sind. So schneidet es im Vergleich zu anderen Optionen in diesem Segment ab — siehe das [lokale KI-Software-Verzeichnis](https://www.promptquorum.com/directory) für den vollständigen Katalog, und PromptQuorums praxisnahen [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) für einen direkten, getesteten Dreier-Vergleich.',
+        content: 'AnythingLLM ist eines von mehreren Tools, die speziell um Retrieval-Augmented Generation und Dokumenten-Chat herum gebaut sind. So schneidet es im Vergleich zu anderen Optionen in diesem Segment ab — siehe das [lokale KI-Software-Verzeichnis](https://www.promptquorum.com/directory) für den vollständigen Katalog, und PromptQuorums [Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) für einen direkten Dreier-Vergleich.',
         items: [
           '**[PrivateGPT](/de/power-local-llm/privategpt-review)** — ein Python-basierter, von Grund auf offline konzipierter RAG-Server für strikt luftgekappte Deployments; siehe die eigene [PrivateGPT-Review](/de/power-local-llm/privategpt-review) für Installationsschritte und Trade-offs gegenüber AnythingLLM.',
           '**[Quivr](/de/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — eine selbst gehostete Engine mit MIT-Lizenz für Dokumentsuche und Alerts (früher eine „Second Brain“-Chat-App). Siehe die [Quivr-Rezension](/de/power-local-llm/quivr-self-hosted-knowledge-assistant-review).',
@@ -482,7 +482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Lokales KI-Software-Verzeichnis](https://www.promptquorum.com/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich AnythingLLMs Verzeichniseintrag.',
           '[AnythingLLM-Mobile-Review](/de/power-local-llm/anythingllm-mobile-review) — die separate Android-Begleit-App mit On-Device- und verbundenen Modi.',
-          '[AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — PromptQuorums praxisnaher, getesteter Dreier-Vergleich von RAG-Plattformen.',
+          '[AnythingLLM vs. PrivateGPT vs. Open WebUI RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — dokumentationsbasierter Dreier-Vergleich von RAG-Plattformen.',
           '[PrivateGPT-Review](/de/power-local-llm/privategpt-review) — eine strengere, von Grund auf offline konzipierte Alternative für luftgekappte Deployments.',
           '[RAGFlow-Review](/de/power-local-llm/ragflow-document-understanding-rag-review) — eine auf Dokumentenverständnis fokussierte RAG-Engine mit Fokus auf zitiergenaue Extraktion.',
         ],
@@ -502,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'Avis AnythingLLM : RAG et chat documentaire open source',
     seoTitle: 'Avis AnythingLLM : app de chat RAG open source',
-    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), code source sur [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) est une application gratuite et open source pour discuter avec ses propres documents via un grand modèle de langage, construite autour d\'un pipeline de génération augmentée par récupération (RAG) qui peut fonctionner localement ou en auto-hébergement. Elle est distribuée comme application de bureau signée pour macOS, Windows et Linux, et comme image Docker pour les déploiements auto-hébergés multi-utilisateurs, avec une version hébergée optionnelle appelée AnythingLLM Cloud pour ceux qui ne veulent pas gérer leur propre serveur. Cet avis couvre ce qu\'AnythingLLM fait réellement, comment fonctionnent ses "espaces de travail" et son pipeline documentaire, comment le télécharger ou l\'auto-héberger, son coût, et où il se situe par rapport à d\'autres outils de chat documentaire local-first comme [PrivateGPT](/fr/power-local-llm/privategpt-review) et [RAGFlow](/fr/power-local-llm/ragflow-document-understanding-rag-review). Il complète l\'entrée d\'AnythingLLM dans le [répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory), ainsi que l\'[avis AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) et la [comparaison pratique AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum.',
+    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), code source sur [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) est une application gratuite et open source pour discuter avec ses propres documents via un grand modèle de langage, construite autour d\'un pipeline de génération augmentée par récupération (RAG) qui peut fonctionner localement ou en auto-hébergement. Elle est distribuée comme application de bureau signée pour macOS, Windows et Linux, et comme image Docker pour les déploiements auto-hébergés multi-utilisateurs, avec une version hébergée optionnelle appelée AnythingLLM Cloud pour ceux qui ne veulent pas gérer leur propre serveur. Cet avis couvre ce qu\'AnythingLLM fait réellement, comment fonctionnent ses "espaces de travail" et son pipeline documentaire, comment le télécharger ou l\'auto-héberger, son coût, et où il se situe par rapport à d\'autres outils de chat documentaire local-first comme [PrivateGPT](/fr/power-local-llm/privategpt-review) et [RAGFlow](/fr/power-local-llm/ragflow-document-understanding-rag-review). Il complète l\'entrée d\'AnythingLLM dans le [répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory), ainsi que l\'[avis AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) et la [comparaison AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum.',
     metaDescription: 'AnythingLLM est une application RAG gratuite et open source pour discuter avec vos documents — licence MIT, auto-hébergeable via Docker, ou app de bureau signée. Téléchargements et prix.',
     readTime: '11 min de lecture',
     targetKeywords: [
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'L\'ensemble des fonctionnalités d\'AnythingLLM se concentre sur la transformation d\'un dossier de documents en base de connaissances interrogeable et discutable, avec des fonctions multi-utilisateurs et d\'agents en plus. Voici ce que fait chaque partie, selon le [README GitHub](https://github.com/Mintplex-Labs/anything-llm) et la [documentation](https://docs.anythingllm.com) officiels d\'AnythingLLM.',
         items: [
           '**Espaces de travail** — isolent documents, historique de chat et réglages LLM/base vectorielle par sujet ou projet, afin qu\'un espace de travail pour des contrats juridiques et un autre pour des pages de wiki interne ne partagent pas de contexte',
-          '**Ingestion de documents** — téléversez des PDF, documents Word, fichiers texte, pages web et autres formats ; selon les tests pratiques de PromptQuorum dans la [comparaison AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag), les documents sont analysés avec des chargeurs LangChain.js et vectorisés dans une base vectorielle',
+          '**Ingestion de documents** — téléversez des PDF, documents Word, fichiers texte, pages web et autres formats ; les documents sont analysés avec des chargeurs LangChain.js et vectorisés dans une base vectorielle',
           '**Plusieurs fournisseurs de LLM** — connectez [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai) ou LocalAI pour une inférence entièrement locale, ou apportez votre propre clé API pour OpenAI, Anthropic, Azure OpenAI ou Google Gemini',
           '**Plusieurs bases de données vectorielles** — un stockage LanceDB intégré est activé par défaut sans configuration séparée ; Pinecone, Chroma, Weaviate, Milvus et Qdrant sont des alternatives configurables pour des déploiements plus grands ou partagés',
           '**Agents IA personnalisés** — un constructeur d\'agents sans code pour enchaîner des outils et des tâches multi-étapes, invoqué dans le chat avec la commande `@agent`',
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Auto-hébergé / multi-utilisateurs (Docker)', 'Comment l\'obtenir': '[Dépôt GitHub](https://github.com/Mintplex-Labs/anything-llm) — le README détaille les étapes de déploiement Docker' },
           { 'Option': 'Hébergé, sans installation (AnythingLLM Cloud)', 'Comment l\'obtenir': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'L\'installateur de bureau est un build signé (~430 Mo, selon les tests pratiques de PromptQuorum dans la [comparaison AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)). AnythingLLM lui-même n\'a pas de configuration matérielle minimale fixe au-delà de faire fonctionner son système d\'exploitation hôte — l\'utilisabilité réelle dépend du LLM et de la base de données vectorielle que vous connectez, et du fait que l\'inférence s\'exécute localement ou via une API cloud.',
+        note: 'L\'installateur de bureau est un build signé. AnythingLLM lui-même n\'a pas de configuration matérielle minimale fixe au-delà de faire fonctionner son système d\'exploitation hôte — l\'utilisabilité réelle dépend du LLM et de la base de données vectorielle que vous connectez, et du fait que l\'inférence s\'exécute localement ou via une API cloud.',
       },
       pricing: {
         id: 'pricing',
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM face aux autres outils RAG et chat documentaire',
-        content: 'AnythingLLM est l\'un des nombreux outils construits spécifiquement autour de la génération augmentée par récupération et du chat documentaire. Voici comment il se positionne par rapport à d\'autres options de ce même segment — voir le [répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory) pour le catalogue complet, et la comparaison pratique [AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum pour une comparaison directe et testée à trois.',
+        content: 'AnythingLLM est l\'un des nombreux outils construits spécifiquement autour de la génération augmentée par récupération et du chat documentaire. Voici comment il se positionne par rapport à d\'autres options de ce même segment — voir le [répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory) pour le catalogue complet, et la comparaison [AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum pour une comparaison directe à trois.',
         items: [
           '**[PrivateGPT](/fr/power-local-llm/privategpt-review)** — un serveur RAG basé sur Python, conçu hors ligne dès le départ, destiné aux déploiements strictement air-gapped ; voir l\'[avis PrivateGPT](/fr/power-local-llm/privategpt-review) dédié pour les étapes d\'installation et les compromis face à AnythingLLM.',
           '**[Quivr](/fr/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — un moteur auto-hébergé sous licence MIT pour la recherche et les alertes documentaires (auparavant une appli de chat « second cerveau »). Voir l\'[avis Quivr](/fr/power-local-llm/quivr-self-hosted-knowledge-assistant-review).',
@@ -723,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Répertoire de logiciels LLM locaux](https://www.promptquorum.com/directory) — le catalogue complet d\'outils d\'IA locaux auquel appartient cet article, incluant l\'entrée d\'AnythingLLM dans le répertoire.',
           '[Avis AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) — l\'application Android compagne séparée, couvrant les modes sur l\'appareil et connecté.',
-          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — la comparaison pratique et testée à trois de PromptQuorum des plateformes RAG.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparaison à trois des plateformes RAG, fondée sur la documentation.',
           '[Avis PrivateGPT](/fr/power-local-llm/privategpt-review) — une alternative plus stricte, conçue hors ligne dès le départ, pour les déploiements air-gapped.',
           '[Avis RAGFlow](/fr/power-local-llm/ragflow-document-understanding-rag-review) — un moteur RAG de compréhension de documents axé sur une récupération de niveau citation.',
         ],
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'Reseña de AnythingLLM: RAG y chat documental de código abierto',
     seoTitle: 'Reseña de AnythingLLM: app de chat RAG open source',
-    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), código fuente en [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) es una aplicación gratuita y de código abierto para chatear con tus propios documentos usando un modelo de lenguaje grande, construida sobre un pipeline de generación aumentada por recuperación (RAG) que puede ejecutarse localmente o autoalojado. Se distribuye como aplicación de escritorio firmada para macOS, Windows y Linux, y como imagen Docker para despliegues autoalojados multiusuario, con una versión alojada opcional llamada AnythingLLM Cloud para quienes no quieren gestionar su propio servidor. Esta reseña cubre qué hace realmente AnythingLLM, cómo funcionan sus "espacios de trabajo" y su pipeline de documentos, cómo descargarlo o autoalojarlo, cuánto cuesta, y dónde se sitúa frente a otras herramientas de chat documental local-first como [PrivateGPT](/es/power-local-llm/privategpt-review) y [RAGFlow](/es/power-local-llm/ragflow-document-understanding-rag-review). Es el complemento en profundidad a la entrada de AnythingLLM en el [directorio de software LLM local](https://www.promptquorum.com/directory), y a la [reseña de AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review) y la [comparación práctica AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum.',
+    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com), código fuente en [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) es una aplicación gratuita y de código abierto para chatear con tus propios documentos usando un modelo de lenguaje grande, construida sobre un pipeline de generación aumentada por recuperación (RAG) que puede ejecutarse localmente o autoalojado. Se distribuye como aplicación de escritorio firmada para macOS, Windows y Linux, y como imagen Docker para despliegues autoalojados multiusuario, con una versión alojada opcional llamada AnythingLLM Cloud para quienes no quieren gestionar su propio servidor. Esta reseña cubre qué hace realmente AnythingLLM, cómo funcionan sus "espacios de trabajo" y su pipeline de documentos, cómo descargarlo o autoalojarlo, cuánto cuesta, y dónde se sitúa frente a otras herramientas de chat documental local-first como [PrivateGPT](/es/power-local-llm/privategpt-review) y [RAGFlow](/es/power-local-llm/ragflow-document-understanding-rag-review). Es el complemento en profundidad a la entrada de AnythingLLM en el [directorio de software LLM local](https://www.promptquorum.com/directory), y a la [reseña de AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review) y la [comparación AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum.',
     metaDescription: 'AnythingLLM es una app RAG gratuita y open source para chatear con tus documentos — licencia MIT, autoalojable vía Docker, o app de escritorio firmada. Descargas y precios.',
     readTime: '11 min de lectura',
     targetKeywords: [
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'El conjunto de funciones de AnythingLLM se centra en convertir una carpeta de documentos en una base de conocimiento buscable y conversable, con funciones multiusuario y de agentes añadidas encima. Esto es lo que hace cada parte, según el [README de GitHub](https://github.com/Mintplex-Labs/anything-llm) y la [documentación](https://docs.anythingllm.com) oficiales de AnythingLLM.',
         items: [
           '**Espacios de trabajo** — aíslan documentos, historial de chat y configuración de LLM/base vectorial por tema o proyecto, de modo que un espacio de trabajo para contratos legales y otro para páginas de wiki interno no comparten contexto',
-          '**Ingesta de documentos** — sube PDF, documentos de Word, archivos de texto, páginas web y otros formatos; según las pruebas prácticas propias de PromptQuorum en la [comparación AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag), los documentos se analizan con cargadores de LangChain.js y se incrustan en un almacén vectorial',
+          '**Ingesta de documentos** — sube PDF, documentos de Word, archivos de texto, páginas web y otros formatos; los documentos se analizan con cargadores de LangChain.js y se incrustan en un almacén vectorial',
           '**Múltiples proveedores de LLM** — conecta [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai) o LocalAI para inferencia totalmente local, o aporta tu propia clave API para OpenAI, Anthropic, Azure OpenAI o Google Gemini',
           '**Múltiples bases de datos vectoriales** — un almacén LanceDB integrado está activado por defecto sin configuración aparte; Pinecone, Chroma, Weaviate, Milvus y Qdrant son alternativas configurables para despliegues más grandes o compartidos',
           '**Agentes de IA personalizados** — un constructor de agentes sin código para encadenar herramientas y tareas multipaso, invocado en el chat con el comando `@agent`',
@@ -854,7 +854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opción': 'Autoalojado / multiusuario (Docker)', 'Cómo obtenerlo': '[Repositorio de GitHub](https://github.com/Mintplex-Labs/anything-llm) — el README cubre los pasos de despliegue con Docker' },
           { 'Opción': 'Alojado, sin instalación (AnythingLLM Cloud)', 'Cómo obtenerlo': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'El instalador de escritorio es una compilación firmada (~430 MB, según las pruebas prácticas propias de PromptQuorum en la [comparación AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)). AnythingLLM en sí no tiene un mínimo de hardware fijo más allá de ejecutar su sistema operativo anfitrión — la usabilidad real depende de qué LLM y base de datos vectorial conectes, y si la inferencia se ejecuta localmente o contra una API en la nube.',
+        note: 'El instalador de escritorio es una compilación firmada. AnythingLLM en sí no tiene un mínimo de hardware fijo más allá de ejecutar su sistema operativo anfitrión — la usabilidad real depende de qué LLM y base de datos vectorial conectes, y si la inferencia se ejecuta localmente o contra una API en la nube.',
       },
       pricing: {
         id: 'pricing',
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM frente a otras herramientas RAG y de chat documental',
-        content: 'AnythingLLM es una de varias herramientas construidas específicamente en torno a la generación aumentada por recuperación y el chat documental. Así se posiciona frente a otras opciones en ese mismo segmento — consulta el [directorio de software LLM local](https://www.promptquorum.com/directory) para el catálogo completo, y la comparación práctica [AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum para una comparación directa y probada a tres bandas.',
+        content: 'AnythingLLM es una de varias herramientas construidas específicamente en torno a la generación aumentada por recuperación y el chat documental. Así se posiciona frente a otras opciones en ese mismo segmento — consulta el [directorio de software LLM local](https://www.promptquorum.com/directory) para el catálogo completo, y la comparación [AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) de PromptQuorum para una comparación directa a tres bandas.',
         items: [
           '**[PrivateGPT](/es/power-local-llm/privategpt-review)** — un servidor RAG basado en Python, diseñado sin conexión desde el principio, orientado a despliegues estrictamente air-gapped; consulta la [reseña de PrivateGPT](/es/power-local-llm/privategpt-review) dedicada para pasos de instalación y compensaciones frente a AnythingLLM.',
           '**[Quivr](/es/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — un motor autoalojado con licencia MIT para búsqueda y alertas de documentos (antes una app de chat de tipo "segundo cerebro"). Consulta la [reseña de Quivr](/es/power-local-llm/quivr-self-hosted-knowledge-assistant-review).',
@@ -964,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Directorio de software LLM local](https://www.promptquorum.com/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluyendo la entrada de AnythingLLM en el directorio.',
           '[Reseña de AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review) — la app Android complementaria aparte, cubriendo los modos en el dispositivo y conectado.',
-          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — la comparación práctica y probada a tres bandas de PromptQuorum de plataformas RAG.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparación a tres bandas de plataformas RAG basada en documentación.',
           '[Reseña de PrivateGPT](/es/power-local-llm/privategpt-review) — una alternativa más estricta, diseñada sin conexión desde el principio, para despliegues air-gapped.',
           '[Reseña de RAGFlow](/es/power-local-llm/ragflow-document-understanding-rag-review) — un motor RAG de comprensión de documentos centrado en recuperación de nivel citación.',
         ],
@@ -984,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'Análise do AnythingLLM: RAG e chat de documentos open source',
     seoTitle: 'Análise do AnythingLLM: app de chat RAG open source',
-    intro: 'O AnythingLLM ([anythingllm.com](https://anythingllm.com), código-fonte em [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) é um aplicativo gratuito e de código aberto para conversar com seus próprios documentos usando um modelo de linguagem grande, construído em torno de um pipeline de geração aumentada por recuperação (RAG) que pode rodar localmente ou de forma autogerenciada. Ele é distribuído como aplicativo de desktop assinado para macOS, Windows e Linux, e como imagem Docker para implantações autogerenciadas multiusuário, com uma versão hospedada opcional chamada AnythingLLM Cloud para quem não quer administrar o próprio servidor. Esta análise cobre o que o AnythingLLM realmente faz, como funcionam seus "workspaces" (espaços de trabalho) e seu pipeline de documentos, como baixá-lo ou hospedá-lo, quanto custa, e como ele se posiciona em relação a outras ferramentas de chat de documentos local-first, como o [PrivateGPT](/pt/power-local-llm/privategpt-review) e o [RAGFlow](/pt/power-local-llm/ragflow-document-understanding-rag-review). É o complemento aprofundado da entrada do AnythingLLM no [diretório de software de LLM local](https://www.promptquorum.com/directory), e da [análise do AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review) e da [comparação prática AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) do PromptQuorum.',
+    intro: 'O AnythingLLM ([anythingllm.com](https://anythingllm.com), código-fonte em [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) é um aplicativo gratuito e de código aberto para conversar com seus próprios documentos usando um modelo de linguagem grande, construído em torno de um pipeline de geração aumentada por recuperação (RAG) que pode rodar localmente ou de forma autogerenciada. Ele é distribuído como aplicativo de desktop assinado para macOS, Windows e Linux, e como imagem Docker para implantações autogerenciadas multiusuário, com uma versão hospedada opcional chamada AnythingLLM Cloud para quem não quer administrar o próprio servidor. Esta análise cobre o que o AnythingLLM realmente faz, como funcionam seus "workspaces" (espaços de trabalho) e seu pipeline de documentos, como baixá-lo ou hospedá-lo, quanto custa, e como ele se posiciona em relação a outras ferramentas de chat de documentos local-first, como o [PrivateGPT](/pt/power-local-llm/privategpt-review) e o [RAGFlow](/pt/power-local-llm/ragflow-document-understanding-rag-review). É o complemento aprofundado da entrada do AnythingLLM no [diretório de software de LLM local](https://www.promptquorum.com/directory), e da [análise do AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review) e da [comparação AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) do PromptQuorum.',
     metaDescription: 'AnythingLLM é um app RAG gratuito e open source para conversar com seus documentos — licença MIT, hospedável via Docker, ou app de desktop assinado. Downloads e preços.',
     readTime: '11 min de leitura',
     targetKeywords: [
@@ -1074,7 +1074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'O conjunto de recursos do AnythingLLM se concentra em transformar uma pasta de documentos em uma base de conhecimento pesquisável e conversável, com recursos multiusuário e de agentes por cima. Aqui está o que cada parte faz, segundo o [README no GitHub](https://github.com/Mintplex-Labs/anything-llm) e a [documentação](https://docs.anythingllm.com) oficiais do AnythingLLM.',
         items: [
           '**Workspaces** — isolam documentos, histórico de chat e configurações de LLM/banco de dados vetorial por tema ou projeto, para que um workspace de contratos jurídicos e outro de páginas de wiki interno não compartilhem contexto',
-          '**Ingestão de documentos** — envie PDFs, documentos do Word, arquivos de texto, páginas da web e outros formatos; segundo os testes práticos do próprio PromptQuorum na [comparação AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag), os documentos são analisados com carregadores LangChain.js e incorporados em um armazenamento vetorial',
+          '**Ingestão de documentos** — envie PDFs, documentos do Word, arquivos de texto, páginas da web e outros formatos; os documentos são analisados com carregadores LangChain.js e incorporados em um armazenamento vetorial',
           '**Vários provedores de LLM** — conecte [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai) ou LocalAI para inferência totalmente local, ou use sua própria chave de API para OpenAI, Anthropic, Azure OpenAI ou Google Gemini',
           '**Vários bancos de dados vetoriais** — um armazenamento LanceDB embutido é ativado por padrão sem configuração separada; Pinecone, Chroma, Weaviate, Milvus e Qdrant são alternativas configuráveis para implantações maiores ou compartilhadas',
           '**Agentes de IA personalizados** — um construtor de agentes sem código para encadear ferramentas e tarefas de múltiplas etapas, chamado no chat com o comando `@agent`',
@@ -1095,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Autogerenciado / multiusuário (Docker)', 'Como obter': '[Repositório no GitHub](https://github.com/Mintplex-Labs/anything-llm) — o README cobre as etapas de implantação com Docker' },
           { 'Opção': 'Hospedado, sem instalação (AnythingLLM Cloud)', 'Como obter': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'O instalador de desktop é uma build assinada (~430 MB, segundo os testes práticos do próprio PromptQuorum na [comparação AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)). O AnythingLLM em si não tem um requisito mínimo de hardware fixo além de rodar seu sistema operacional hospedeiro — a usabilidade real depende de qual LLM e banco de dados vetorial você conecta, e se a inferência roda localmente ou contra uma API na nuvem.',
+        note: 'O instalador de desktop é uma build assinada. O AnythingLLM em si não tem um requisito mínimo de hardware fixo além de rodar seu sistema operacional hospedeiro — a usabilidade real depende de qual LLM e banco de dados vetorial você conecta, e se a inferência roda localmente ou contra uma API na nuvem.',
       },
       pricing: {
         id: 'pricing',
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM vs outras ferramentas de RAG e chat de documentos',
-        content: 'O AnythingLLM é uma de várias ferramentas construídas especificamente em torno da geração aumentada por recuperação e do chat de documentos. Veja como ele se posiciona em relação a outras opções nesse mesmo segmento — consulte o [diretório de software de LLM local](https://www.promptquorum.com/directory) para o catálogo completo, e a comparação prática [AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) do PromptQuorum para uma comparação direta e testada entre três plataformas.',
+        content: 'O AnythingLLM é uma de várias ferramentas construídas especificamente em torno da geração aumentada por recuperação e do chat de documentos. Veja como ele se posiciona em relação a outras opções nesse mesmo segmento — consulte o [diretório de software de LLM local](https://www.promptquorum.com/directory) para o catálogo completo, e a comparação [AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) do PromptQuorum para uma comparação direta entre três plataformas.',
         items: [
           '**[PrivateGPT](/pt/power-local-llm/privategpt-review)** — um servidor RAG baseado em Python, projetado para funcionar offline desde o início, voltado a implantações estritamente air-gapped; veja a [análise do PrivateGPT](/pt/power-local-llm/privategpt-review) dedicada para etapas de instalação e trade-offs em relação ao AnythingLLM.',
           '**[Quivr](/pt/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — um motor auto-hospedado, sob licença MIT, de busca e alertas de documentos (antes um app de chat do tipo "segundo cérebro"). Veja a [análise do Quivr](/pt/power-local-llm/quivr-self-hosted-knowledge-assistant-review).',
@@ -1205,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Diretório de software de LLM local](https://www.promptquorum.com/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada do AnythingLLM no diretório.',
           '[Análise do AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review) — o app Android complementar separado, cobrindo os modos no dispositivo e conectado.',
-          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — a comparação prática e testada entre três plataformas RAG do PromptQuorum.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — comparação entre três plataformas RAG baseada em documentação.',
           '[Análise do PrivateGPT](/pt/power-local-llm/privategpt-review) — uma alternativa mais rígida, projetada para funcionar offline desde o início, para implantações air-gapped.',
           '[Análise do RAGFlow](/pt/power-local-llm/ragflow-document-understanding-rag-review) — um mecanismo RAG de compreensão de documentos focado em recuperação com nível de citação.',
         ],
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'AnythingLLMレビュー：オープンソースのRAG・ドキュメントチャット',
     seoTitle: 'AnythingLLMレビュー：オープンソースRAGチャットアプリ',
-    intro: 'AnythingLLM（[anythingllm.com](https://anythingllm.com)、ソースコードは[github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)）は、大規模言語モデルを使って自分のドキュメントとチャットできる無料のオープンソースアプリケーションです。ローカルまたはセルフホストで動作するRetrieval-Augmented Generation（RAG）パイプラインを中心に構築されています。macOS、Windows、Linux向けの署名済みデスクトップアプリとして、またセルフホスト・マルチユーザー展開向けのDockerイメージとして配布されており、自分でサーバーを運用したくない人向けにAnythingLLM Cloudというオプションのホスト版もあります。このレビューでは、AnythingLLMが実際に何をするのか、「ワークスペース」とドキュメントパイプラインの仕組み、ダウンロードまたはセルフホストする方法、料金、そして[PrivateGPT](/ja/power-local-llm/privategpt-review)や[RAGFlow](/ja/power-local-llm/ragflow-document-understanding-rag-review)など他のローカルファーストなドキュメントチャットツールとの位置づけを解説します。本記事は、[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)にあるAnythingLLMの項目、およびPromptQuorumの[AnythingLLM Mobileレビュー](/ja/power-local-llm/anythingllm-mobile-review)と実機検証済みの[AnythingLLM対PrivateGPT対Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)の詳細な補完記事です。',
+    intro: 'AnythingLLM（[anythingllm.com](https://anythingllm.com)、ソースコードは[github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)）は、大規模言語モデルを使って自分のドキュメントとチャットできる無料のオープンソースアプリケーションです。ローカルまたはセルフホストで動作するRetrieval-Augmented Generation（RAG）パイプラインを中心に構築されています。macOS、Windows、Linux向けの署名済みデスクトップアプリとして、またセルフホスト・マルチユーザー展開向けのDockerイメージとして配布されており、自分でサーバーを運用したくない人向けにAnythingLLM Cloudというオプションのホスト版もあります。このレビューでは、AnythingLLMが実際に何をするのか、「ワークスペース」とドキュメントパイプラインの仕組み、ダウンロードまたはセルフホストする方法、料金、そして[PrivateGPT](/ja/power-local-llm/privategpt-review)や[RAGFlow](/ja/power-local-llm/ragflow-document-understanding-rag-review)など他のローカルファーストなドキュメントチャットツールとの位置づけを解説します。本記事は、[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)にあるAnythingLLMの項目、およびPromptQuorumの[AnythingLLM Mobileレビュー](/ja/power-local-llm/anythingllm-mobile-review)と[AnythingLLM対PrivateGPT対Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)の詳細な補完記事です。',
     metaDescription: 'AnythingLLMは自分のドキュメントとチャットできる無料のオープンソースRAGアプリ。MITライセンス、Docker経由でセルフホスト可能、または署名済みデスクトップアプリ。ダウンロードと料金。',
     readTime: '11分で読了',
     targetKeywords: [
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'AnythingLLMの機能セットは、ドキュメントのフォルダを検索可能でチャットできるナレッジベースに変えることを中心に据えつつ、マルチユーザーやエージェント機能を上乗せしています。AnythingLLM自身の[GitHub README](https://github.com/Mintplex-Labs/anything-llm)と[ドキュメント](https://docs.anythingllm.com)によると、各部分の機能は以下の通りです。',
         items: [
           '**ワークスペース** — ドキュメント、チャット履歴、LLM／ベクトルデータベース設定をトピックやプロジェクトごとに分離。法務契約用のワークスペースと社内Wiki用のワークスペースがコンテキストを共有しないようにする',
-          '**ドキュメント取り込み** — PDF、Word文書、テキストファイル、ウェブページなどをアップロード。PromptQuorum自身が[AnythingLLM対PrivateGPT対Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)で実機検証した結果によると、ドキュメントはLangChain.jsのローダーで解析され、ベクトルストアに埋め込まれる',
+          '**ドキュメント取り込み** — PDF、Word文書、テキストファイル、ウェブページなどをアップロード。ドキュメントはLangChain.jsのローダーで解析され、ベクトルストアに埋め込まれる',
           '**複数のLLMプロバイダー** — 完全にローカルな推論には[Ollama](https://ollama.com)、[LM Studio](https://lmstudio.ai)、LocalAIを接続、またはOpenAI、Anthropic、Azure OpenAI、Google Geminiに自分のAPIキーを使用',
           '**複数のベクトルデータベース** — 組み込みのLanceDBストアが別途設定なしでデフォルトで有効。Pinecone、Chroma、Weaviate、Milvus、Qdrantは、より大規模または共有の展開向けの設定可能な代替手段',
           '**カスタムAIエージェント** — ツールを連鎖させ複数ステップのタスクを実行するノーコードのエージェントビルダー。チャット内で`@agent`コマンドで呼び出す',
@@ -1336,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'オプション': 'セルフホスト／マルチユーザー（Docker）', '入手方法': '[GitHubリポジトリ](https://github.com/Mintplex-Labs/anything-llm) — READMEにDocker展開の手順が記載されている' },
           { 'オプション': 'ホスト型、インストール不要（AnythingLLM Cloud）', '入手方法': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'デスクトップインストーラーは署名済みビルドです（PromptQuorum自身が[AnythingLLM対PrivateGPT対Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)で実機検証した結果によると約430MB）。AnythingLLM自体には、ホストOSを実行できること以上の固定のハードウェア最小要件はありません — 実際の使い勝手は、接続するLLMとベクトルデータベース、そして推論がローカルで実行されるかクラウドAPI経由かによって決まります。',
+        note: 'デスクトップインストーラーは署名済みビルドです。AnythingLLM自体には、ホストOSを実行できること以上の固定のハードウェア最小要件はありません — 実際の使い勝手は、接続するLLMとベクトルデータベース、そして推論がローカルで実行されるかクラウドAPI経由かによって決まります。',
       },
       pricing: {
         id: 'pricing',
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM対 他のRAG・ドキュメントチャットツール',
-        content: 'AnythingLLMは、Retrieval-Augmented Generationとドキュメントチャットを中心に構築された複数のツールの1つです。同じセグメントの他の選択肢との位置づけは以下の通りです — 全カタログは[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)を、直接テストした3者比較はPromptQuorumの[AnythingLLM対PrivateGPT対Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)を参照してください。',
+        content: 'AnythingLLMは、Retrieval-Augmented Generationとドキュメントチャットを中心に構築された複数のツールの1つです。同じセグメントの他の選択肢との位置づけは以下の通りです — 全カタログは[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory)を、3者を直接比べるにはPromptQuorumの[AnythingLLM対PrivateGPT対Open WebUI RAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)を参照してください。',
         items: [
           '**[PrivateGPT](/ja/power-local-llm/privategpt-review)** — 厳格なエアギャップ展開を対象とした、Pythonベースで最初からオフライン設計のRAGサーバー。インストール手順とAnythingLLMとのトレードオフは専用の[PrivateGPTレビュー](/ja/power-local-llm/privategpt-review)を参照。',
           '**[Quivr](/ja/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — MITライセンスの自前ホスト型の文書検索・アラートエンジン（以前は「セカンドブレイン」型チャットアプリ）。詳細は[Quivrレビュー](/ja/power-local-llm/quivr-self-hosted-knowledge-assistant-review)を参照。',
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[ローカルLLMソフトウェアディレクトリ](https://www.promptquorum.com/directory) — この記事が属する、ローカルAIツールの完全なカタログ。AnythingLLMのディレクトリ項目を含む。',
           '[AnythingLLM Mobileレビュー](/ja/power-local-llm/anythingllm-mobile-review) — 別のAndroid併用アプリ。オンデバイスモードと接続モードを解説。',
-          '[AnythingLLM対PrivateGPT対Open WebUI RAG](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — PromptQuorumが実機検証したRAGプラットフォームの3者比較。',
+          '[AnythingLLM対PrivateGPT対Open WebUI RAG](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 文書に基づくRAGプラットフォームの3者比較。',
           '[PrivateGPTレビュー](/ja/power-local-llm/privategpt-review) — エアギャップ展開向けの、より厳格でオフライン設計の代替。',
           '[RAGFlowレビュー](/ja/power-local-llm/ragflow-document-understanding-rag-review) — 引用レベルのretrievalに重点を置いた文書理解RAGエンジン。',
         ],
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'AnythingLLM 评测：开源 RAG 与文档聊天',
     seoTitle: 'AnythingLLM 评测：开源 RAG 聊天应用',
-    intro: 'AnythingLLM（[anythingllm.com](https://anythingllm.com)，源代码见 [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)）是一款免费的开源应用程序，让你通过大语言模型与自己的文档聊天，其核心是一套可在本地或自托管环境运行的检索增强生成（RAG）管道。它以签名的桌面应用形式发布，支持 macOS、Windows 和 Linux，也提供用于自托管多用户部署的 Docker 镜像，另外还有一个名为 AnythingLLM Cloud 的可选托管版本，供不想自行运维服务器的用户使用。本评测将介绍 AnythingLLM 实际能做什么、其"工作区"与文档处理管道的工作方式、如何下载或自托管、费用是多少，以及它与 [PrivateGPT](/zh/power-local-llm/privategpt-review)、[RAGFlow](/zh/power-local-llm/ragflow-document-understanding-rag-review) 等其他本地优先文档聊天工具相比处于什么位置。本文是 AnythingLLM 在[本地 LLM 软件目录](https://www.promptquorum.com/directory)中条目的深度补充，也与 PromptQuorum 的[AnythingLLM Mobile 评测](/zh/power-local-llm/anythingllm-mobile-review)以及实测的[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)相互配套。',
+    intro: 'AnythingLLM（[anythingllm.com](https://anythingllm.com)，源代码见 [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)）是一款免费的开源应用程序，让你通过大语言模型与自己的文档聊天，其核心是一套可在本地或自托管环境运行的检索增强生成（RAG）管道。它以签名的桌面应用形式发布，支持 macOS、Windows 和 Linux，也提供用于自托管多用户部署的 Docker 镜像，另外还有一个名为 AnythingLLM Cloud 的可选托管版本，供不想自行运维服务器的用户使用。本评测将介绍 AnythingLLM 实际能做什么、其"工作区"与文档处理管道的工作方式、如何下载或自托管、费用是多少，以及它与 [PrivateGPT](/zh/power-local-llm/privategpt-review)、[RAGFlow](/zh/power-local-llm/ragflow-document-understanding-rag-review) 等其他本地优先文档聊天工具相比处于什么位置。本文是 AnythingLLM 在[本地 LLM 软件目录](https://www.promptquorum.com/directory)中条目的深度补充，也与 PromptQuorum 的[AnythingLLM Mobile 评测](/zh/power-local-llm/anythingllm-mobile-review)以及[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)相互配套。',
     metaDescription: 'AnythingLLM 是一款免费开源的 RAG 应用，可与你自己的文档聊天——MIT 许可、可通过 Docker 自托管，或作为签名桌面应用运行。下载与定价。',
     readTime: '11 分钟阅读',
     targetKeywords: [
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'AnythingLLM 的功能集重点在于把一个文档文件夹变成可搜索、可对话的知识库，同时叠加了多用户和智能体功能。根据 AnythingLLM 官方 [GitHub README](https://github.com/Mintplex-Labs/anything-llm) 和[文档](https://docs.anythingllm.com)，各部分功能如下。',
         items: [
           '**工作区** — 按主题或项目隔离文档、聊天记录以及 LLM／向量数据库设置，使法律合同工作区与内部维基页面工作区不会共享上下文',
-          '**文档导入** — 上传 PDF、Word 文档、文本文件、网页等格式；根据 PromptQuorum 自己在[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)中的实测，文档使用 LangChain.js 加载器解析，并嵌入到向量存储中',
+          '**文档导入** — 上传 PDF、Word 文档、文本文件、网页等格式；文档使用 LangChain.js 加载器解析，并嵌入到向量存储中',
           '**多种 LLM 提供商** — 连接 [Ollama](https://ollama.com)、[LM Studio](https://lmstudio.ai) 或 LocalAI 实现完全本地推理，或使用你自己的 API 密钥接入 OpenAI、Anthropic、Azure OpenAI 或 Google Gemini',
           '**多种向量数据库** — 内置的 LanceDB 存储默认启用，无需额外配置；Pinecone、Chroma、Weaviate、Milvus 和 Qdrant 是面向更大规模或共享部署的可配置替代方案',
           '**自定义 AI 智能体** — 一个无代码智能体构建器，用于串联工具并执行多步骤任务，在聊天中通过 `@agent` 命令调用',
@@ -1577,7 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '选项': '自托管／多用户（Docker）', '获取方式': '[GitHub 仓库](https://github.com/Mintplex-Labs/anything-llm) — README 中介绍了 Docker 部署步骤' },
           { '选项': '托管、无需安装（AnythingLLM Cloud）', '获取方式': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: '桌面安装程序是签名构建版本（根据 PromptQuorum 自己在[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)中的实测，约 430 MB）。AnythingLLM 本身除了能运行其主机操作系统外没有固定的硬件最低要求——实际可用性取决于你连接的 LLM 和向量数据库，以及推理是本地运行还是通过云端 API 运行。',
+        note: '桌面安装程序是签名构建版本。AnythingLLM 本身除了能运行其主机操作系统外没有固定的硬件最低要求——实际可用性取决于你连接的 LLM 和向量数据库，以及推理是本地运行还是通过云端 API 运行。',
       },
       pricing: {
         id: 'pricing',
@@ -1632,7 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM 对比其他 RAG 与文档聊天工具',
-        content: 'AnythingLLM 是众多专门围绕检索增强生成与文档聊天构建的工具之一。以下是它与同一细分领域其他选项的对比——完整目录请参阅[本地 LLM 软件目录](https://www.promptquorum.com/directory)，直接实测的三方对比请参阅 PromptQuorum 的[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)。',
+        content: 'AnythingLLM 是众多专门围绕检索增强生成与文档聊天构建的工具之一。以下是它与同一细分领域其他选项的对比——完整目录请参阅[本地 LLM 软件目录](https://www.promptquorum.com/directory)，直接的三方对比请参阅 PromptQuorum 的[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)。',
         items: [
           '**[PrivateGPT](/zh/power-local-llm/privategpt-review)** — 一款基于 Python、从设计之初就离线优先的 RAG 服务器，面向严格气隙部署；安装步骤及与 AnythingLLM 的权衡请参阅专门的[PrivateGPT 评测](/zh/power-local-llm/privategpt-review)。',
           '**[Quivr](/zh/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — MIT 许可的自托管文档搜索与提醒引擎（此前是“第二大脑”式聊天应用）。详见[Quivr评测](/zh/power-local-llm/quivr-self-hosted-knowledge-assistant-review)。',
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地 LLM 软件目录](https://www.promptquorum.com/directory) — 本文所属的完整本地 AI 工具目录，包含 AnythingLLM 的目录条目。',
           '[AnythingLLM Mobile 评测](/zh/power-local-llm/anythingllm-mobile-review) — 独立的 Android 配套应用，涵盖设备端模式与连接模式。',
-          '[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — PromptQuorum 实测的三方 RAG 平台对比。',
+          '[AnythingLLM 对比 PrivateGPT 对比 Open WebUI RAG](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 基于文档的三方 RAG 平台对比。',
           '[PrivateGPT 评测](/zh/power-local-llm/privategpt-review) — 一款更严格、从设计之初就离线优先的替代方案，适合气隙部署。',
           '[RAGFlow 评测](/zh/power-local-llm/ragflow-document-understanding-rag-review) — 一款专注于引用级检索的文档理解 RAG 引擎。',
         ],
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'مراجعة AnythingLLM: استرجاع معزز بالتوليد ودردشة مستندات مفتوحة المصدر',
     seoTitle: 'مراجعة AnythingLLM: تطبيق دردشة RAG مفتوح المصدر',
-    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com)، والكود المصدري على [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) هو تطبيق مجاني ومفتوح المصدر للدردشة مع مستنداتك الخاصة باستخدام نموذج لغوي كبير، مبني حول خط أنابيب للاسترجاع المعزز بالتوليد (RAG) يمكن تشغيله محليًا أو عبر استضافة ذاتية. يُوزَّع التطبيق كبرنامج سطح مكتب موقّع لأنظمة macOS وWindows وLinux، وكصورة Docker لعمليات النشر ذات الاستضافة الذاتية متعددة المستخدمين، مع نسخة استضافة اختيارية تُسمى AnythingLLM Cloud لمن لا يريد تشغيل خادمه الخاص. تغطي هذه المراجعة ما يفعله AnythingLLM فعليًا، وكيفية عمل "مساحات العمل" وخط أنابيب المستندات، وكيفية تنزيله أو استضافته ذاتيًا، وتكلفته، وموقعه مقارنة بأدوات دردشة المستندات المحلية الأخرى مثل [PrivateGPT](/ar/power-local-llm/privategpt-review) و[RAGFlow](/ar/power-local-llm/ragflow-document-understanding-rag-review). وهي المكمّل المتعمق لمدخل AnythingLLM في [دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory)، ولـ[مراجعة AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) و[مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) العملية من PromptQuorum.',
+    intro: 'AnythingLLM ([anythingllm.com](https://anythingllm.com)، والكود المصدري على [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm)) هو تطبيق مجاني ومفتوح المصدر للدردشة مع مستنداتك الخاصة باستخدام نموذج لغوي كبير، مبني حول خط أنابيب للاسترجاع المعزز بالتوليد (RAG) يمكن تشغيله محليًا أو عبر استضافة ذاتية. يُوزَّع التطبيق كبرنامج سطح مكتب موقّع لأنظمة macOS وWindows وLinux، وكصورة Docker لعمليات النشر ذات الاستضافة الذاتية متعددة المستخدمين، مع نسخة استضافة اختيارية تُسمى AnythingLLM Cloud لمن لا يريد تشغيل خادمه الخاص. تغطي هذه المراجعة ما يفعله AnythingLLM فعليًا، وكيفية عمل "مساحات العمل" وخط أنابيب المستندات، وكيفية تنزيله أو استضافته ذاتيًا، وتكلفته، وموقعه مقارنة بأدوات دردشة المستندات المحلية الأخرى مثل [PrivateGPT](/ar/power-local-llm/privategpt-review) و[RAGFlow](/ar/power-local-llm/ragflow-document-understanding-rag-review). وهي المكمّل المتعمق لمدخل AnythingLLM في [دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory)، ولـ[مراجعة AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) و[مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) من PromptQuorum.',
     metaDescription: 'AnythingLLM تطبيق RAG مجاني ومفتوح المصدر للدردشة مع مستنداتك الخاصة — برخصة MIT، قابل للاستضافة الذاتية عبر Docker، أو كتطبيق سطح مكتب موقّع. التنزيلات والأسعار.',
     readTime: '11 دقيقة قراءة',
     targetKeywords: [
@@ -1797,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'تتمحور مجموعة ميزات AnythingLLM حول تحويل مجلد من المستندات إلى قاعدة معرفة قابلة للبحث والدردشة، مع إضافة ميزات متعددة المستخدمين والوكلاء فوق ذلك. إليك ما يفعله كل جزء، وفقًا لـ[ملف README على GitHub](https://github.com/Mintplex-Labs/anything-llm) و[التوثيق](https://docs.anythingllm.com) الرسميين لـ AnythingLLM.',
         items: [
           '**مساحات العمل** — تعزل المستندات وسجل الدردشة وإعدادات نموذج اللغة/قاعدة البيانات المتجهية حسب الموضوع أو المشروع، بحيث لا تشترك مساحة عمل للعقود القانونية ومساحة أخرى لصفحات الويكي الداخلي في نفس السياق',
-          '**استيراد المستندات** — ارفع ملفات PDF ومستندات Word والملفات النصية وصفحات الويب وتنسيقات أخرى؛ وفقًا لاختبارات PromptQuorum العملية الخاصة في [مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)، تُحلَّل المستندات بواسطة محمّلات LangChain.js وتُضمَّن في مخزن متجهي',
+          '**استيراد المستندات** — ارفع ملفات PDF ومستندات Word والملفات النصية وصفحات الويب وتنسيقات أخرى؛ تُحلَّل المستندات بواسطة محمّلات LangChain.js وتُضمَّن في مخزن متجهي',
           '**موفرو نماذج لغة متعددون** — اتصل بـ [Ollama](https://ollama.com) أو [LM Studio](https://lmstudio.ai) أو LocalAI لاستدلال محلي بالكامل، أو استخدم مفتاح واجهة برمجة التطبيقات الخاص بك لـ OpenAI أو Anthropic أو Azure OpenAI أو Google Gemini',
           '**قواعد بيانات متجهية متعددة** — يُفعَّل مخزن LanceDB المدمج افتراضيًا دون إعداد منفصل؛ وتُعد Pinecone وChroma وWeaviate وMilvus وQdrant بدائل قابلة للتهيئة لعمليات النشر الأكبر أو المشتركة',
           '**وكلاء ذكاء اصطناعي مخصصون** — أداة بناء وكلاء دون كتابة كود لسلسلة الأدوات والمهام متعددة الخطوات، تُستدعى في الدردشة بأمر `@agent`',
@@ -1818,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخيار': 'استضافة ذاتية / متعدد المستخدمين (Docker)', 'طريقة الحصول عليه': '[مستودع GitHub](https://github.com/Mintplex-Labs/anything-llm) — يغطي ملف README خطوات نشر Docker' },
           { 'الخيار': 'مستضاف، دون تثبيت (AnythingLLM Cloud)', 'طريقة الحصول عليه': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: 'مثبّت سطح المكتب نسخة موقّعة (~430 ميغابايت، وفقًا لاختبارات PromptQuorum العملية الخاصة في [مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)). لا يمتلك AnythingLLM نفسه حدًا أدنى ثابتًا للأجهزة يتجاوز تشغيل نظام التشغيل المضيف — تعتمد سهولة الاستخدام الفعلية على نموذج اللغة وقاعدة البيانات المتجهية اللذين تتصل بهما، وما إذا كان الاستدلال يعمل محليًا أو عبر واجهة برمجة تطبيقات سحابية.',
+        note: 'مثبّت سطح المكتب نسخة موقّعة. لا يمتلك AnythingLLM نفسه حدًا أدنى ثابتًا للأجهزة يتجاوز تشغيل نظام التشغيل المضيف — تعتمد سهولة الاستخدام الفعلية على نموذج اللغة وقاعدة البيانات المتجهية اللذين تتصل بهما، وما إذا كان الاستدلال يعمل محليًا أو عبر واجهة برمجة تطبيقات سحابية.',
       },
       pricing: {
         id: 'pricing',
@@ -1873,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM مقابل أدوات RAG ودردشة المستندات الأخرى',
-        content: 'AnythingLLM واحدة من عدة أدوات مبنية خصيصًا حول الاسترجاع المعزز بالتوليد ودردشة المستندات. إليك موقعها مقارنة بخيارات أخرى في نفس هذا القطاع — راجع [دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory) للكتالوج الكامل، و[مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) العملية من PromptQuorum لمقارنة ثلاثية مباشرة ومختبرة.',
+        content: 'AnythingLLM واحدة من عدة أدوات مبنية خصيصًا حول الاسترجاع المعزز بالتوليد ودردشة المستندات. إليك موقعها مقارنة بخيارات أخرى في نفس هذا القطاع — راجع [دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory) للكتالوج الكامل، و[مقارنة AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) من PromptQuorum لمقارنة ثلاثية مباشرة.',
         items: [
           '**[PrivateGPT](/ar/power-local-llm/privategpt-review)** — خادم RAG مبني على Python ومصمم للعمل دون اتصال منذ البداية، موجه لعمليات النشر المعزولة تمامًا؛ راجع [مراجعة PrivateGPT](/ar/power-local-llm/privategpt-review) المخصصة لخطوات التثبيت والمقايضات مقارنة بـ AnythingLLM.',
           '**[Quivr](/ar/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — محرك مستضاف ذاتيًا برخصة MIT للبحث في المستندات والتنبيهات (كان سابقًا تطبيق دردشة من نوع «الدماغ الثاني»). راجع [مراجعة Quivr](/ar/power-local-llm/quivr-self-hosted-knowledge-assistant-review).',
@@ -1928,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[دليل برمجيات نماذج اللغة المحلية](https://www.promptquorum.com/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك مدخل AnythingLLM في الدليل.',
           '[مراجعة AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) — تطبيق أندرويد المصاحب المنفصل، يغطي وضعي الجهاز والاتصال.',
-          '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة PromptQuorum العملية والمختبرة بين ثلاث منصات RAG.',
+          '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة بين ثلاث منصات RAG مبنية على الوثائق.',
           '[مراجعة PrivateGPT](/ar/power-local-llm/privategpt-review) — بديل أكثر صرامة، مصمم للعمل دون اتصال منذ البداية، لعمليات النشر المعزولة.',
           '[مراجعة RAGFlow](/ar/power-local-llm/ragflow-document-understanding-rag-review) — محرك RAG لفهم المستندات يركز على استرجاع بمستوى الاستشهاد.',
         ],
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'AnythingLLM',
     title: 'AnythingLLM 리뷰: 오픈소스 RAG 및 문서 채팅',
     seoTitle: 'AnythingLLM 리뷰: 오픈소스 RAG 채팅 앱',
-    intro: 'AnythingLLM([anythingllm.com](https://anythingllm.com), 소스 코드는 [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm))은 대형 언어 모델을 사용해 자신의 문서와 대화할 수 있는 무료 오픈소스 애플리케이션으로, 로컬 또는 자체 호스팅 환경에서 실행할 수 있는 검색 증강 생성(RAG) 파이프라인을 중심으로 구축되었습니다. macOS, Windows, Linux용 서명된 데스크톱 앱으로 배포되며, 자체 호스팅 다중 사용자 배포용 Docker 이미지로도 제공되고, 직접 서버를 운영하고 싶지 않은 사람들을 위한 AnythingLLM Cloud라는 선택적 호스팅 버전도 있습니다. 이 리뷰에서는 AnythingLLM이 실제로 무엇을 하는지, "워크스페이스"와 문서 파이프라인이 어떻게 작동하는지, 다운로드하거나 자체 호스팅하는 방법, 비용, 그리고 [PrivateGPT](/ko/power-local-llm/privategpt-review), [RAGFlow](/ko/power-local-llm/ragflow-document-understanding-rag-review)와 같은 다른 로컬 우선 문서 채팅 도구와 비교했을 때 어떤 위치에 있는지 다룹니다. 이 글은 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory)에 있는 AnythingLLM 항목과, PromptQuorum의 [AnythingLLM Mobile 리뷰](/ko/power-local-llm/anythingllm-mobile-review) 및 실제 테스트를 거친 [AnythingLLM vs PrivateGPT vs Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)를 보완하는 심화 자료입니다.',
+    intro: 'AnythingLLM([anythingllm.com](https://anythingllm.com), 소스 코드는 [github.com/Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm))은 대형 언어 모델을 사용해 자신의 문서와 대화할 수 있는 무료 오픈소스 애플리케이션으로, 로컬 또는 자체 호스팅 환경에서 실행할 수 있는 검색 증강 생성(RAG) 파이프라인을 중심으로 구축되었습니다. macOS, Windows, Linux용 서명된 데스크톱 앱으로 배포되며, 자체 호스팅 다중 사용자 배포용 Docker 이미지로도 제공되고, 직접 서버를 운영하고 싶지 않은 사람들을 위한 AnythingLLM Cloud라는 선택적 호스팅 버전도 있습니다. 이 리뷰에서는 AnythingLLM이 실제로 무엇을 하는지, "워크스페이스"와 문서 파이프라인이 어떻게 작동하는지, 다운로드하거나 자체 호스팅하는 방법, 비용, 그리고 [PrivateGPT](/ko/power-local-llm/privategpt-review), [RAGFlow](/ko/power-local-llm/ragflow-document-understanding-rag-review)와 같은 다른 로컬 우선 문서 채팅 도구와 비교했을 때 어떤 위치에 있는지 다룹니다. 이 글은 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory)에 있는 AnythingLLM 항목과, PromptQuorum의 [AnythingLLM Mobile 리뷰](/ko/power-local-llm/anythingllm-mobile-review) 및 [AnythingLLM vs PrivateGPT vs Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)를 보완하는 심화 자료입니다.',
     metaDescription: 'AnythingLLM은 자신의 문서와 대화할 수 있는 무료 오픈소스 RAG 앱입니다 — MIT 라이선스, Docker로 자체 호스팅 가능, 또는 서명된 데스크톱 앱. 다운로드 및 가격.',
     readTime: '11분 분량',
     targetKeywords: [
@@ -2038,7 +2038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'AnythingLLM의 기능은 문서 폴더를 검색 가능하고 대화 가능한 지식 베이스로 바꾸는 데 중점을 두며, 그 위에 다중 사용자 및 에이전트 기능이 더해져 있습니다. AnythingLLM 자체의 [GitHub README](https://github.com/Mintplex-Labs/anything-llm)와 [문서](https://docs.anythingllm.com)에 따르면 각 부분은 다음과 같이 작동합니다.',
         items: [
           '**워크스페이스** — 주제나 프로젝트별로 문서, 채팅 기록, LLM/벡터 데이터베이스 설정을 분리해, 법률 계약용 워크스페이스와 사내 위키용 워크스페이스가 컨텍스트를 공유하지 않도록 함',
-          '**문서 수집** — PDF, Word 문서, 텍스트 파일, 웹페이지 등 다양한 형식을 업로드; PromptQuorum 자체가 [AnythingLLM vs PrivateGPT vs Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)에서 실제 테스트한 결과에 따르면, 문서는 LangChain.js 로더로 파싱되어 벡터 스토어에 임베딩됨',
+          '**문서 수집** — PDF, Word 문서, 텍스트 파일, 웹페이지 등 다양한 형식을 업로드; 문서는 LangChain.js 로더로 파싱되어 벡터 스토어에 임베딩됨',
           '**다양한 LLM 제공업체** — 완전한 로컬 추론을 위해 [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai), LocalAI를 연결하거나, 자신의 API 키로 OpenAI, Anthropic, Azure OpenAI, Google Gemini를 사용',
           '**다양한 벡터 데이터베이스** — 내장된 LanceDB 저장소가 별도 설정 없이 기본적으로 활성화되어 있으며, Pinecone, Chroma, Weaviate, Milvus, Qdrant는 더 큰 규모나 공유 배포를 위한 설정 가능한 대안',
           '**커스텀 AI 에이전트** — 도구를 연결하고 다단계 작업을 수행하는, 코드 작성 없이 만드는 에이전트 빌더로, 채팅에서 `@agent` 명령으로 호출',
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '옵션': '자체 호스팅 / 다중 사용자(Docker)', '받는 방법': '[GitHub 저장소](https://github.com/Mintplex-Labs/anything-llm) — README에 Docker 배포 단계가 설명되어 있음' },
           { '옵션': '호스팅, 설치 불필요(AnythingLLM Cloud)', '받는 방법': '[anythingllm.com/pricing](https://anythingllm.com/pricing)' },
         ],
-        note: '데스크톱 설치 프로그램은 서명된 빌드입니다(PromptQuorum 자체가 [AnythingLLM vs PrivateGPT vs Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)에서 실제 테스트한 결과에 따르면 약 430MB). AnythingLLM 자체는 호스트 OS를 실행하는 것 이상의 고정된 하드웨어 최소 요건이 없습니다 — 실제 사용성은 연결하는 LLM과 벡터 데이터베이스, 그리고 추론이 로컬에서 실행되는지 클라우드 API를 통해 실행되는지에 따라 달라집니다.',
+        note: '데스크톱 설치 프로그램은 서명된 빌드입니다. AnythingLLM 자체는 호스트 OS를 실행하는 것 이상의 고정된 하드웨어 최소 요건이 없습니다 — 실제 사용성은 연결하는 LLM과 벡터 데이터베이스, 그리고 추론이 로컬에서 실행되는지 클라우드 API를 통해 실행되는지에 따라 달라집니다.',
       },
       pricing: {
         id: 'pricing',
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'competitors',
         title: 'AnythingLLM vs 다른 RAG 및 문서 채팅 도구',
-        content: 'AnythingLLM은 검색 증강 생성과 문서 채팅을 중심으로 특별히 구축된 여러 도구 중 하나입니다. 같은 세그먼트의 다른 옵션과 비교했을 때의 위치는 다음과 같습니다 — 전체 카탈로그는 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory)를, 직접적이고 테스트를 거친 3자 비교는 PromptQuorum의 [AnythingLLM vs PrivateGPT vs Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)를 참조하세요.',
+        content: 'AnythingLLM은 검색 증강 생성과 문서 채팅을 중심으로 특별히 구축된 여러 도구 중 하나입니다. 같은 세그먼트의 다른 옵션과 비교했을 때의 위치는 다음과 같습니다 — 전체 카탈로그는 [로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory)를, 직접적인 3자 비교는 PromptQuorum의 [AnythingLLM vs PrivateGPT vs Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)를 참조하세요.',
         items: [
           '**[PrivateGPT](/ko/power-local-llm/privategpt-review)** — 엄격한 에어갭 배포를 대상으로 하는, 처음부터 오프라인 설계된 Python 기반 RAG 서버; 설치 단계와 AnythingLLM 대비 트레이드오프는 전용 [PrivateGPT 리뷰](/ko/power-local-llm/privategpt-review)를 참조하세요.',
           '**[Quivr](/ko/power-local-llm/quivr-self-hosted-knowledge-assistant-review)** — MIT 라이선스의 자체 호스팅 문서 검색·알림 엔진(이전에는 "세컨드 브레인" 채팅 앱). [Quivr 리뷰](/ko/power-local-llm/quivr-self-hosted-knowledge-assistant-review)를 참고하세요.',
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 LLM 소프트웨어 디렉터리](https://www.promptquorum.com/directory) — 이 글이 속한 로컬 AI 도구의 전체 카탈로그로, AnythingLLM의 디렉터리 항목을 포함합니다.',
           '[AnythingLLM Mobile 리뷰](/ko/power-local-llm/anythingllm-mobile-review) — 온디바이스 모드와 연결 모드를 다루는 별도의 Android 동반 앱.',
-          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — PromptQuorum이 실제로 테스트한 RAG 플랫폼 3자 비교.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI RAG](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 문서를 바탕으로 한 RAG 플랫폼 3자 비교.',
           '[PrivateGPT 리뷰](/ko/power-local-llm/privategpt-review) — 에어갭 배포를 위한, 처음부터 오프라인 설계된 더 엄격한 대안.',
           '[RAGFlow 리뷰](/ko/power-local-llm/ragflow-document-understanding-rag-review) — 인용 수준의 검색에 초점을 맞춘 문서 이해 RAG 엔진.',
         ],

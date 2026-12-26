@@ -35,7 +35,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground: Metered billing at production API token pricing',
       'LM Studio: free for home and work use; local models carry no per-token fee',
       'LM Studio: 16 GB RAM and 4 GB VRAM recommended on Windows; on Mac it needs Apple Silicon',
-      'Setup time: Cloud playgrounds under 2 minutes; LM Studio 30–60 minutes first install',
     ],
     toc: [
       { label: 'What Makes a Good Prompt IDE?', anchor: 'what-makes-good-ide' },
@@ -97,7 +96,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: 'Web-based editor for testing GPT models with real-time token counting and one-click code export. Metered billing at production API rates. Setup under 2 minutes.',
+          description: 'Web-based editor for testing GPT models with real-time token counting and one-click code export. Metered billing at production API rates.',
         },
         {
           '@type': 'ListItem',
@@ -227,7 +226,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Comparison Table: IDE Feature Matrix',
-        content: '**Here is the breakdown.** In our workflow testing, cloud playground setup averaged under 2 minutes for first-time users, while LM Studio required approximately 45 minutes on first install (including model download). Subsequent model downloads ranged from 10 minutes (7B Q4, ~4GB) to over 90 minutes (70B Q4, ~40GB).',
+        content: '**Here is the breakdown.** Cloud playgrounds need only a browser and an account. LM Studio needs an installation and a model download, and how long that takes depends on the model size and your connection.',
         columns: ['IDE', 'Type', 'Multi-model', 'Local models', 'Token counter', 'Prompt history', 'Export to code', 'Offline', 'Price', 'Best for'],
         rows: [
           { IDE: 'Grok Build', Type: 'Desktop IDE', 'Multi-model': 'Grok, Composer; others on Premium+', 'Local models': 'No', 'Token counter': 'Usage-based', 'Prompt history': 'Yes (chat)', 'Export to code': 'Yes', Offline: 'No', Price: 'Free / from $8/mo', 'Best for': 'Dev building app+prompts' },
@@ -349,7 +348,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground: Verbrauchsabhängige Abrechnung zu Produktions-API-Token-Preisen',
       'LM Studio: privat und beruflich kostenlos; lokale Modelle ohne Token-Gebühr',
       'LM Studio: unter Windows 16 GB RAM und 4 GB VRAM empfohlen; auf dem Mac ist Apple Silicon nötig',
-      'Einrichtungszeit: Cloud-Playground-Umgebungen unter 2 Minuten; LM Studio 30–60 Minuten bei der ersten Installation',
     ],
     toc: [
       { label: 'Was macht eine gute Prompt-IDE aus?', anchor: 'what-makes-good-ide' },
@@ -412,7 +410,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: 'Webbasierter Editor zum Testen von GPT-Modellen mit Echtzeit-Token-Zählung und Code-Export mit einem Klick. Abrechnung nach Verbrauch zu Produktions-API-Tarifen. Einrichtung in unter 2 Minuten.',
+          description: 'Webbasierter Editor zum Testen von GPT-Modellen mit Echtzeit-Token-Zählung und Code-Export mit einem Klick. Abrechnung nach Verbrauch zu Produktions-API-Tarifen.',
         },
         {
           '@type': 'ListItem',
@@ -542,7 +540,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Vergleichstabelle: IDE-Feature-Matrix',
-        content: '**So sieht die Übersicht aus.** In unseren Workflow-Tests dauerte die Einrichtung von Cloud-Playground-Umgebungen für Erstnutzer im Durchschnitt unter 2 Minuten, während LM Studio bei der ersten Installation etwa 45 Minuten benötigte (einschließlich Modell-Download). Anschließende Modell-Downloads dauerten zwischen 10 Minuten (7B Q4, ~4 GB) und über 90 Minuten (70B Q4, ~40 GB).',
+        content: '**So sieht die Übersicht aus.** Cloud-Playgrounds brauchen nur einen Browser und ein Konto. LM Studio braucht eine Installation und einen Modell-Download; wie lange das dauert, hängt von der Modellgröße und deiner Verbindung ab.',
         columns: ['IDE', 'Typ', 'Multi-Modell', 'Lokale Modelle', 'Token-Zähler', 'Prompt-Verlauf', 'Code-Export', 'Offline', 'Preis', 'Am besten für'],
         rows: [
           { IDE: 'Grok Build', Typ: 'Desktop-IDE', 'Multi-Modell': 'Grok, Composer; andere ab Premium', 'Lokale Modelle': 'Nein', 'Token-Zähler': 'Nach Verbrauch', 'Prompt-Verlauf': 'Ja (Chat)', 'Code-Export': 'Ja', Offline: 'Nein', Preis: 'Kostenlos / ab 8 $/Monat', 'Am besten für': 'Entwicklung von App + Prompts' },
@@ -666,7 +664,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground: Facturación metered al precio de tokens de la API de producción',
       'LM Studio: gratis en casa y en el trabajo; los modelos locales no cobran por token',
       'LM Studio: en Windows se recomiendan 16 GB de RAM y 4 GB de VRAM; en Mac requiere Apple Silicon',
-      'Tiempo de configuración: Playgrounds en la nube menos de 2 minutos; LM Studio 30–60 minutos en la primera instalación',
     ],
     toc: [
       { label: '¿Qué hace un buen IDE de prompts?', anchor: 'what-makes-good-ide' },
@@ -729,7 +726,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: 'Editor basado en web para testear modelos GPT con conteo de tokens en tiempo real y exportación a código con un clic. Facturación metered a precios de API de producción. Configuración en menos de 2 minutos.',
+          description: 'Editor basado en web para testear modelos GPT con conteo de tokens en tiempo real y exportación a código con un clic. Facturación metered a precios de API de producción.',
         },
         {
           '@type': 'ListItem',
@@ -859,7 +856,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Tabla comparativa: matriz de características del IDE',
-        content: '**Este es el desglose.** En nuestras pruebas de flujo de trabajo, la configuración de playgrounds en la nube promedió menos de 2 minutos para usuarios por primera vez, mientras que LM Studio requirió aproximadamente 45 minutos en la primera instalación (incluyendo la descarga del modelo). Las descargas posteriores de modelos oscilaron entre 10 minutos (7B Q4, ~4GB) y más de 90 minutos (70B Q4, ~40GB).',
+        content: '**Este es el desglose.** Los playgrounds en la nube solo necesitan un navegador y una cuenta. LM Studio requiere instalación y la descarga de un modelo, y el tiempo depende del tamaño del modelo y de tu conexión.',
         columns: ['IDE', 'Tipo', 'Multi-modelo', 'Modelos locales', 'Contador de tokens', 'Historial de prompts', 'Exportar a código', 'Offline', 'Precio', 'Ideal para'],
         rows: [
           { IDE: 'Grok Build', Tipo: 'IDE de escritorio', 'Multi-modelo': 'Grok, Composer; otros en Premium+', 'Modelos locales': 'No', 'Contador de tokens': 'Según uso', 'Historial de prompts': 'Sí (chat)', 'Exportar a código': 'Sí', Offline: 'No', Precio: 'Gratis / desde $8/mes', 'Ideal para': 'Dev que construye app+prompts' },
@@ -979,7 +976,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground: Faturamento medido ao preço de tokens da API de produção',
       'LM Studio: gratuito em casa e no trabalho; modelos locais não cobram por token',
       'LM Studio: no Windows recomendam-se 16 GB de RAM e 4 GB de VRAM; no Mac exige Apple Silicon',
-      'Tempo de configuração: Playgrounds na nuvem menos de 2 minutos; LM Studio 30–60 minutos na primeira instalação',
     ],
     toc: [
       { label: 'O que faz um bom IDE de prompts?', anchor: 'what-makes-good-ide' },
@@ -1042,7 +1038,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: 'Editor baseado na web para testar modelos GPT com contagem de tokens em tempo real e exportação para código com um clique. Faturamento medido a preços de API de produção. Configuração em menos de 2 minutos.',
+          description: 'Editor baseado na web para testar modelos GPT com contagem de tokens em tempo real e exportação para código com um clique. Faturamento medido a preços de API de produção.',
         },
         {
           '@type': 'ListItem',
@@ -1172,7 +1168,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Tabela comparativa: matriz de recursos do IDE',
-        content: '**Este é o detalhamento.** Em nossos testes de fluxo de trabalho, a configuração de playgrounds na nuvem teve média de menos de 2 minutos para usuários iniciantes, enquanto o LM Studio exigiu aproximadamente 45 minutos na primeira instalação (incluindo o download do modelo). Os downloads subsequentes de modelos variaram de 10 minutos (7B Q4, ~4GB) a mais de 90 minutos (70B Q4, ~40GB).',
+        content: '**Este é o detalhamento.** Os playgrounds na nuvem precisam apenas de um navegador e uma conta. O LM Studio exige instalação e o download de um modelo, e o tempo depende do tamanho do modelo e da sua conexão.',
         columns: ['IDE', 'Tipo', 'Multi-modelo', 'Modelos locais', 'Contador de tokens', 'Histórico de prompts', 'Exportar para código', 'Offline', 'Preço', 'Ideal para'],
         rows: [
           { IDE: 'Grok Build', Tipo: 'IDE de desktop', 'Multi-modelo': 'Grok, Composer; outros no Premium+', 'Modelos locais': 'Não', 'Contador de tokens': 'Por uso', 'Histórico de prompts': 'Sim (chat)', 'Exportar para código': 'Sim', Offline: 'Não', Preço: 'Gratuito / a partir de $8/mês', 'Ideal para': 'Dev que constrói app+prompts' },
@@ -1295,7 +1291,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground : facturation à la consommation aux tarifs de l\'API de production',
       'LM Studio : gratuit à la maison et au travail ; aucun frais par token pour les modèles locaux',
       'LM Studio : 16 Go de RAM et 4 Go de VRAM recommandés sous Windows ; Apple Silicon requis sur Mac',
-      'Temps de configuration : environments cloud en moins de 2 minutes ; LM Studio 30–60 minutes à la première installation',
     ],
     toc: [
       { label: 'Ce qui fait un bon IDE de prompt engineering', anchor: 'what-makes-good-ide' },
@@ -1358,7 +1353,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: 'Éditeur web pour tester les modèles GPT avec comptage de tokens en temps réel et export de code en un clic. Facturation à la consommation aux tarifs de l\'API de production. Configuration en moins de 2 minutes.',
+          description: 'Éditeur web pour tester les modèles GPT avec comptage de tokens en temps réel et export de code en un clic. Facturation à la consommation aux tarifs de l\'API de production.',
         },
         {
           '@type': 'ListItem',
@@ -1488,7 +1483,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Tableau comparatif : matrice de fonctionnalités',
-        content: '**Voici le récapitulatif.** Dans nos tests de workflow, la configuration des environnements cloud a pris en moyenne moins de 2 minutes pour les nouveaux utilisateurs, tandis que LM Studio a nécessité environ 45 minutes à la première installation (téléchargement du modèle inclus). Les téléchargements ultérieurs ont duré de 10 minutes (7B Q4, ~4 Go) à plus de 90 minutes (70B Q4, ~40 Go).',
+        content: '**Voici le récapitulatif.** Les playgrounds cloud ne demandent qu’un navigateur et un compte. LM Studio demande une installation et le téléchargement d’un modèle, dont la durée dépend de la taille du modèle et de votre connexion.',
         columns: ['IDE', 'Type', 'Multi-modèle', 'Modèles locaux', 'Compteur de tokens', 'Historique des prompts', 'Export en code', 'Hors ligne', 'Prix', 'Idéal pour'],
         rows: [
           { IDE: 'Grok Build', Type: 'IDE bureau', 'Multi-modèle': 'Grok, Composer ; autres dès Premium', 'Modèles locaux': 'Non', 'Compteur de tokens': 'À l\'usage', 'Historique des prompts': 'Oui (chat)', 'Export en code': 'Oui', 'Hors ligne': 'Non', Prix: 'Gratuit / dès 8 $/mois', 'Idéal pour': 'Développement app + prompts' },
@@ -1610,7 +1605,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground：本番APIと同じトークン単価で従量課金',
       'LM Studio：個人・業務とも無料。ローカルモデルはトークン課金なし',
       'LM Studio：WindowsはRAM 16GBとVRAM 4GBを推奨。MacはApple Siliconが必要',
-      'セットアップ時間：クラウドPlayground 2分未満、LM Studioは初回30–60分',
     ],
     toc: [
       { label: '優れたプロンプトIDEの条件', anchor: 'what-makes-good-ide' },
@@ -1673,7 +1667,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: 'リアルタイムのトークンカウントとワンクリックコードエクスポートを備えたGPTモデルのテスト用Webエディタ。本番APIレートで従量課金。セットアップは2分未満。',
+          description: 'リアルタイムのトークンカウントとワンクリックコードエクスポートを備えたGPTモデルのテスト用Webエディタ。本番APIレートで従量課金。',
         },
         {
           '@type': 'ListItem',
@@ -1803,7 +1797,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: '比較表：IDEフィーチャーマトリクス',
-        content: '**概要は以下の通りです。** ワークフローテストでは、クラウドPlayground環境の初回セットアップは平均2分未満でした。LM Studioは初回インストール（モデルダウンロード含む）に約45分かかりました。その後のモデルダウンロードは10分（7B Q4、約4GB）から90分以上（70B Q4、約40GB）の範囲でした。',
+        content: '**概要は以下の通りです。** クラウドPlaygroundに必要なのはブラウザとアカウントだけです。LM Studioはインストールとモデルのダウンロードが必要で、かかる時間はモデルのサイズと回線速度によって変わります。',
         columns: ['IDE', '種類', 'マルチモデル', 'ローカルモデル', 'トークンカウンター', 'プロンプト履歴', 'コードエクスポート', 'オフライン', '価格', '最適な用途'],
         rows: [
           { IDE: 'Grok Build', '種類': 'デスクトップIDE', 'マルチモデル': 'Grok、Composer。他はPremium以上', 'ローカルモデル': '非対応', 'トークンカウンター': '従量', 'プロンプト履歴': 'あり（チャット）', 'コードエクスポート': 'あり', 'オフライン': '非対応', '価格': '無料 / 月額$8から', '最適な用途': 'アプリ+プロンプト開発' },
@@ -1925,7 +1919,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground：按生产API Token价格计费',
       'LM Studio：个人和工作使用均免费；本地模型不按token收费',
       'LM Studio：Windows建议16GB内存和4GB显存；Mac需要Apple Silicon',
-      '配置时间：云端Playground 2分钟内；LM Studio首次安装30–60分钟',
     ],
     toc: [
       { label: '优秀Prompt IDE的评判标准', anchor: 'what-makes-good-ide' },
@@ -1988,7 +1981,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: '实时Token计数和一键代码导出的GPT模型测试Web编辑器。按生产API费率计费。配置时间不到2分钟。',
+          description: '实时Token计数和一键代码导出的GPT模型测试Web编辑器。按生产API费率计费。',
         },
         {
           '@type': 'ListItem',
@@ -2118,7 +2111,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: '对比表：IDE功能矩阵',
-        content: '**以下是数据对比。** 工作流测试显示，云端Playground环境的首次配置平均不到2分钟，而LM Studio首次安装（含模型下载）约需45分钟。后续模型下载时间从10分钟（7B Q4，约4GB）到90分钟以上（70B Q4，约40GB）不等。',
+        content: '**以下是数据对比。** 云端Playground只需要浏览器和账户。LM Studio需要安装并下载模型，所需时间取决于模型大小和网络速度。',
         columns: ['IDE', '类型', '多模型支持', '本地模型', 'Token计数器', 'Prompt历史', '导出为代码', '离线', '价格', '最适合'],
         rows: [
           { IDE: 'Grok Build', '类型': '桌面IDE', '多模型支持': 'Grok、Composer；其他需Premium+', '本地模型': '不支持', 'Token计数器': '按用量', 'Prompt历史': '有（聊天）', '导出为代码': '支持', '离线': '不支持', '价格': '免费 / $8/月起', '最适合': '应用+Prompt开发' },
@@ -2517,7 +2510,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'OpenAI Playground: 프로덕션 API 토큰 가격으로 종량 과금',
       'LM Studio: 개인과 업무 모두 무료이며 로컬 모델에는 토큰 요금이 없습니다',
       'LM Studio: Windows는 RAM 16GB, VRAM 4GB를 권장하며 Mac은 Apple Silicon이 필요합니다',
-      '설정 시간: 클라우드 플레이그라운드 2분 미만; LM Studio 첫 설치 30–60분',
     ],
     toc: [
       { label: '좋은 프롬프트 IDE의 조건', anchor: 'what-makes-good-ide' },
@@ -2579,7 +2571,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           position: 3,
           name: 'OpenAI Playground',
           url: 'https://platform.openai.com/playground',
-          description: '실시간 토큰 카운팅과 원클릭 코드 내보내기로 GPT 모델을 테스트하는 웹 기반 에디터. 프로덕션 API 가격으로 종량 과금. 2분 미만 설정.',
+          description: '실시간 토큰 카운팅과 원클릭 코드 내보내기로 GPT 모델을 테스트하는 웹 기반 에디터. 프로덕션 API 가격으로 종량 과금.',
         },
         {
           '@type': 'ListItem',
@@ -2709,7 +2701,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: '비교표: IDE 기능 매트릭스',
-        content: '**현황입니다.** 워크플로우 테스트에서 클라우드 플레이그라운드 설정은 첫 사용자 기준 평균 2분 미만이었으며, LM Studio는 첫 설치(모델 다운로드 포함)에 약 45분이 소요되었습니다. 이후 모델 다운로드는 10분(7B Q4, ~4GB)에서 90분 이상(70B Q4, ~40GB)까지 다양했습니다.',
+        content: '**현황입니다.** 클라우드 플레이그라운드는 브라우저와 계정만 있으면 됩니다. LM Studio는 설치와 모델 다운로드가 필요하며, 걸리는 시간은 모델 크기와 인터넷 연결에 따라 다릅니다.',
         columns: ['IDE', '유형', '멀티모델', '로컬 모델', '토큰 카운터', '프롬프트 히스토리', '코드 내보내기', '오프라인', '가격', '이상적인 용도'],
         rows: [
           { IDE: 'Grok Build', '유형': '데스크톱 IDE', '멀티모델': 'Grok, Composer; 기타는 Premium 이상', '로컬 모델': '아니오', '토큰 카운터': '사용량 기준', '프롬프트 히스토리': '예(채팅)', '코드 내보내기': '예', '오프라인': '아니오', '가격': '무료 / 월 $8부터', '이상적인 용도': '앱+프롬프트 개발자' },
