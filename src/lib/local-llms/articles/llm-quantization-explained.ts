@@ -19,7 +19,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       seoTitle: 'Q4_K_M Meaning: 4-Bit GGUF vs Q8_0 and Q4_0 (2026)',
       intro: '**Choose quantization by VRAM: 6–8 GB → Q4_K_M (~4.5 GB for 7B, a small quality loss), 16 GB → Q5_K_M, 24+ GB → Q8_0.** Head-to-head comparisons of Q4_0 vs Q4_K_M, Q8_0 vs Q8_K_XL, and advanced techniques including CPU offloading and multi-GPU layer splitting are covered below.',
       metaDescription: 'Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_K_XL, Q4_0, Q5_K_M and Q8_0 compare by VRAM.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-en.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -125,7 +124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Q4_K_M is the recommended default quantization: it cuts a 7B model from 14 GB to 4.5 GB with under 1% quality loss, and runs on any 6 GB+ GPU.' },
+            { type: 'one-sentence', text: 'Q4_K_M is the recommended default quantization: it cuts a 7B model from 14 GB to 4.5 GB with roughly 1–3% quality loss, and runs on any 6 GB+ GPU.' },
             { type: 'plain-terms', text: 'Quantization is like compressing an image — the AI model takes less memory and runs faster, with only a tiny drop in quality. Q4_K_M is the most common "compressed" format for local LLMs.' },
           ],
           items: [
@@ -170,8 +169,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Level': 'Q8_0', 'Bits': '8', 'RAM (7B)': '~7.7 GB', 'Quality Loss': 'Negligible', 'Use When': '16+ GB RAM, maximum quality' },
           ],
           columns: ['Level', 'Bits', 'RAM (7B)', 'Quality Loss', 'Use When'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-en.webp',
-          imageCaption: 'Quantization levels compared: from Q2_K (highest compression) to Q8_0 (highest quality). Q4_K_M is the recommended standard for most users.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -217,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S: Which Should You Choose?',
-          content: '**Q4_K_M and Q4_K_S are both 4-bit K-quants; the difference is how many layers stay at higher precision. Q4_K_M (Medium) keeps more sensitive layers at 6-bit, while Q4_K_S (Small) pushes more weights to 4-bit to save ~0.3–0.4 GB on a 7B model.** Measured on llama.cpp, Q4_K_S adds about +0.11 perplexity at 7B versus +0.05 for Q4_K_M — roughly 3–5% more quality loss. Pick Q4_K_S only when those few hundred megabytes decide whether the model fits in VRAM.',
+          content: '**Q4_K_M and Q4_K_S are both 4-bit K-quants; the difference is how many layers stay at higher precision. Q4_K_M (Medium) keeps more sensitive layers at 6-bit, while Q4_K_S (Small) pushes more weights to 4-bit to save ~0.3–0.4 GB on a 7B model.** Measured on llama.cpp, Q4_K_S adds about +0.11 perplexity at 7B versus +0.05 for Q4_K_M (rule of thumb: about 4–6% total loss, against 1–3% for Q4_K_M). Pick Q4_K_S only when those few hundred megabytes decide whether the model fits in VRAM.',
           rows: [
             { 'Format': 'Q4_K_S', 'Variant': 'Small', 'RAM (7B)': '~4.1 GB', 'Quality Loss': '~4–6% (small but real)', 'Pick When': 'Need ~0.4 GB to fit VRAM' },
             { 'Format': 'Q4_K_M', 'Variant': 'Medium', 'RAM (7B)': '~4.5 GB', 'Quality Loss': '1–3% (balanced)', 'Pick When': 'Default — better quality for ~0.4 GB more' },
@@ -273,13 +270,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ramSavings: {
           id: 'ram-savings',
           title: 'How Much RAM Does Quantization Save for Different Model Sizes?',
-          content: '**Quantization cuts RAM by 50–75%: a 7B model drops from ~14 GB at FP16 to ~4.5 GB at Q4_K_M, with under 1% quality loss on standard benchmarks.**',
+          content: '**Quantization cuts RAM by 50–75%: a 7B model drops from ~14 GB at FP16 to ~4.5 GB at Q4_K_M, with roughly 1–3% quality loss (rule of thumb).**',
           rows: [
             { 'Model Size': '3B', 'FP16': '~6 GB', 'Q8_0': '~3.8 GB', 'Q4_K_M': '~2 GB', 'Q3_K_S': '~1.6 GB' },
             { 'Model Size': '7B', 'FP16': '~14 GB', 'Q8_0': '~7.7 GB', 'Q4_K_M': '~4.5 GB', 'Q3_K_S': '~3.3 GB' },
             { 'Model Size': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8.5 GB', 'Q3_K_S': '~6 GB' },
             { 'Model Size': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { 'Model Size': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { 'Model Size': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['Model Size', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-en.svg',
@@ -312,9 +309,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Your VRAM': '4–6 GB', 'Best Quantization': 'Q3_K_S or Q4_K_M', 'Model Size': '3B, 7B (Q4) | 7B (Q3)', 'Quality': '5–10% loss (Q3) | 1–3% (Q4)' },
             { 'Your VRAM': '6–8 GB', 'Best Quantization': 'Q4_K_M (recommended)', 'Model Size': '7B native', 'Quality': '1–3% loss (imperceptible)' },
             { 'Your VRAM': '12–16 GB', 'Best Quantization': 'Q5_K_M', 'Model Size': '7B, 13B native', 'Quality': '<1% loss (minimal)' },
-            { 'Your VRAM': '24 GB (RTX 4090)', 'Best Quantization': 'Q5_K_M or Q6_K', 'Model Size': '13B, 32B native | Q4 + offload for 70B', 'Quality': 'Negligible <0.5%' },
-            { 'Your VRAM': '32 GB (RTX 5090)', 'Best Quantization': 'Q5_K_M, Q6_K, or Q8_0', 'Model Size': '70B at Q4 (35 GB), Q5 (43 GB)', 'Quality': '0–2% loss' },
-            { 'Your VRAM': '48+ GB (2× RTX 4090)', 'Best Quantization': 'Q5_K_M or Q8_0', 'Model Size': '70B native with layer splitting', 'Quality': 'Negligible <0.5%' },
+            { 'Your VRAM': '24 GB (RTX 4090)', 'Best Quantization': 'Q8_0 (up to 13B) or Q4/Q5 (32B)', 'Model Size': '13B, 32B at Q4/Q5 | 70B Q4 + offload', 'Quality': '<1% loss (minimal)' },
+            { 'Your VRAM': '32 GB (RTX 5090)', 'Best Quantization': 'Q8_0 (up to 13B) or Q5/Q6 (32B)', 'Model Size': '32B native | 70B Q4 (~43 GB) needs offload', 'Quality': '<1% loss (minimal)' },
+            { 'Your VRAM': '48+ GB (2× RTX 4090)', 'Best Quantization': 'Q4_K_M', 'Model Size': '70B Q4 (~43 GB) with layer splitting', 'Quality': '1–3% loss' },
           ],
           columns: ['Your VRAM', 'Best Quantization', 'Model Size', 'Quality'],
           items: [
@@ -342,10 +339,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'When Should You Use CPU RAM Offloading?',
           content: [
             '**When VRAM is full, models can offload (move) layers to system RAM.** Offloading trades speed for capacity.',
-            'Scenario: Running 70B Q4 model on RTX 4090 (24 GB). Model needs 35 GB. With offloading, run at ~5-10 tokens/sec (80% to RAM).',
+            'Scenario: running Llama 3.3 70B Q4 on an RTX 4090 (24 GB). The model file is about 43 GB, so about 19 GB or more (over 40%) goes to system RAM, and generation is far slower than GPU-only.',
             'Offloading is a last resort -- it makes inference impractical. Use only for offline batch processing or experimentation.',
           ],
-          codeBlock: '# Ollama: enable offloading\nexport OLLAMA_NUM_GPU=0  # Disable GPU (force CPU)\nollama run llama3.3:70b\n\n# vLLM: enable CPU offload (partial)\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --gpu-memory-utilization 0.7 \\\n  --cpu-offload-gb 10  # Offload 10GB to RAM',
+          codeBlock: '# Ollama splits a model between GPU and RAM automatically\nollama run llama3.3:70b\nollama ps   # the PROCESSOR column shows the CPU/GPU split\n\n# set the number of GPU layers yourself, inside "ollama run"\n/set parameter num_gpu 20\n\n# llama.cpp: -ngl sets how many layers go to the GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -358,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '- With splitting: Half the model weights on each GPU. Inference speed depends on the engine and interconnect; PromptQuorum has not tested this setup.',
             'Layer splitting is practical for production deployments and is transparent to the user.',
           ],
-          codeBlock: '# vLLM: automatic tensor parallelism\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2  # Split across 2 GPUs\n\n# llama.cpp: multi-GPU support\nollama run llama3.3:70b  # Auto-detects and splits across GPUs',
+          codeBlock: '# vLLM: split a 4-bit (AWQ) model across 2 GPUs\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: layers are split across all visible GPUs\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -380,12 +377,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**Best results come from combining all three techniques.** See [VRAM Requirements Guide](/local-llms/how-much-vram-local-llm) for specific hardware planning.',
             '**Scenario 1: 70B on single RTX 4090 (24 GB)**',
-            '- Quantize to Q4 (35 GB → 18 GB)',
-            '- Use offloading for remaining 6 GB (to system RAM)',
-            '- Result: ~8-10 tokens/sec (slow but works)',
+            '- Quantize to Q4 (about 43 GB)',
+            '- Offload about 19 GB or more to system RAM',
+            '- Result: works, but far slower than GPU-only (not measured by PromptQuorum)',
             '**Scenario 2: 70B on 2× RTX 4090**',
-            '- Quantize to Q5 (43.75 GB)',
-            '- Use layer splitting across 2 GPUs (22 GB each)',
+            '- Quantize to Q4 (about 43 GB)',
+            '- Use layer splitting across 2 GPUs (about 22 GB each, little room for context)',
             '- Result: speed not tested by PromptQuorum',
           ],
         },
@@ -394,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'What Are the Performance Trade-offs?',
           content: '**Each technique trades VRAM reduction for speed penalties.** Quantization has minimal impact; offloading causes 5–10× slowdown; layer splitting adds ~5% overhead.',
           rows: [
-            { 'Technique': 'Quantization (Q4)', 'VRAM Saved': '50%', 'Speed Impact': 'None (±5%)', 'Quality Impact': 'Minor' },
+            { 'Technique': 'Quantization (Q4)', 'VRAM Saved': '70-75%', 'Speed Impact': 'None (±5%)', 'Quality Impact': 'Minor' },
             { 'Technique': 'Offloading (CPU RAM)', 'VRAM Saved': '60-80%', 'Speed Impact': '5-10× slower', 'Quality Impact': 'None' },
             { 'Technique': 'Layer splitting (2 GPUs)', 'VRAM Saved': 'N/A (enables larger models)', 'Speed Impact': '5-10% slower', 'Quality Impact': 'None' },
             { 'Technique': 'Quantization + Offloading', 'VRAM Saved': '75-90%', 'Speed Impact': '3-5× slower', 'Quality Impact': 'Minor' },
@@ -406,13 +403,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Can Mac Studio M5 Ultra Run 70B Models Without Offloading?',
           content: [
             '**Mac Studio with M5 Ultra (from $5,499, 96 GB unified memory standard, up to 512 GB) runs Llama 3.3 70B at Q4 natively — no offloading, no layer splitting required.**',
-            'Apple refreshed the Mac Studio lineup on August 25, 2026 with two chips: M5 Max ($2,499, up to 128 GB unified memory, up to 614 GB/s bandwidth per Apple\'s published specs) and M5 Ultra ($5,499 starting at 96 GB, up to 512 GB, up to 1.2 TB/s bandwidth per Apple\'s published specs). Both replace the previous M2 Ultra generation (192 GB max, ~800 GB/s). DDR5 system RAM offloading is still capped at ~90 GB/s -- that bandwidth gap is why unified memory outperforms CPU-RAM offloading for 70B-class models.',
+            'Apple refreshed the Mac Studio lineup on August 25, 2026 with two chips: M5 Max ($2,499, up to 128 GB unified memory, up to 614 GB/s bandwidth per Apple\'s published specs) and M5 Ultra ($5,499 starting at 96 GB, up to 512 GB, up to 1.2 TB/s bandwidth per Apple\'s published specs). M5 Max replaces M4 Max and M5 Ultra replaces M3 Ultra (up to 512 GB). DDR5 system RAM offloading is still capped at ~90 GB/s -- that bandwidth gap is why unified memory outperforms CPU-RAM offloading for 70B-class models.',
             'Apple\'s announcement named September 22, 2026 as the ship date for most configurations and late October 2026 for the 512 GB M5 Ultra configuration. PromptQuorum has not tested this hardware, so tokens-per-second figures below are omitted for the new chips.',
           ],
           rows: [
-            { 'Setup': '1× RTX 4090 + offloading', 'Model': 'Llama 3.3 70B Q4', 'Speed': '5–10 tok/sec', 'Complexity': 'Medium' },
-            { 'Setup': '2× RTX 4090 layer split', 'Model': 'Llama 3.3 70B Q5', 'Speed': 'Not measured', 'Complexity': 'High' },
-            { 'Setup': '1× RTX 5090 (32 GB)', 'Model': 'Llama 3.3 70B Q4', 'Speed': '10–12 tok/sec', 'Complexity': 'Low' },
+            { 'Setup': '1× RTX 4090 + offloading', 'Model': 'Llama 3.3 70B Q4', 'Speed': 'Not measured', 'Complexity': 'Medium' },
+            { 'Setup': '2× RTX 4090 layer split', 'Model': 'Llama 3.3 70B Q4', 'Speed': 'Not measured', 'Complexity': 'High' },
+            { 'Setup': '1× RTX 5090 (32 GB) + offload', 'Model': 'Llama 3.3 70B Q4', 'Speed': 'Not measured', 'Complexity': 'Medium' },
             { 'Setup': 'Mac Studio M5 Ultra (96 GB+)', 'Model': 'Llama 3.3 70B Q4', 'Speed': 'Not yet benchmarked', 'Complexity': 'Low (plug & play)' },
           ],
           columns: ['Setup', 'Model', 'Speed', 'Complexity'],
@@ -523,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'What\'s the difference between Q4_K_M and Q4_K_S?',
-              a: 'Both are 4-bit quantization, but K_M (Medium) and K_S (Small) differ in memory allocation per quantization block. Q4_K_M uses more metadata for better quality reconstruction -- typically 4.5-5 GB for a 7B model. Q4_K_S is more aggressive -- saves 300-400 MB compared to K_M but with 3-5% quality loss. Use Q4_K_M unless you\'re on extremely constrained hardware (< 4 GB RAM).',
+              a: 'Both are 4-bit K-quants; K_M (Medium) keeps more sensitive layers at higher precision than K_S (Small). For a 7B model, Q4_K_M is about 4.5 GB and Q4_K_S about 4.1 GB. As a rule of thumb, total quality loss is about 4–6% for Q4_K_S against 1–3% for Q4_K_M. Use Q4_K_M unless those few hundred megabytes decide whether the model fits.',
             },
             {
               q: 'What is the difference between Q8_0 and Q8_K_XL?',
@@ -535,7 +532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'How does quantization affect inference speed?',
-              a: 'Quantization typically increases inference speed by 10-40% because loading and processing 4-bit weights is faster than 16-bit floats. A Q4_K_M 7B model runs at ~8-12 tok/s on a consumer CPU; the same model at FP16 runs at ~1-2 tok/s. GPU performance gain from quantization is smaller (5-15% faster) because GPUs are already optimized for float arithmetic.',
+              a: 'Quantized models usually run faster than FP16 because less data has to be read from memory for each token. How much faster depends on the hardware, the runtime and whether the model fits fully in GPU memory. PromptQuorum has not measured a speed comparison, so no figure is given.',
             },
             {
               q: 'What quantization level does Ollama use by default?',
@@ -543,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Can I run Llama 3.3 70B on a single RTX 4090?',
-              a: 'Yes, but slowly. Quantize to Q4 (35 GB), offload 11 GB to system RAM. Expect 5-10 tok/sec — too slow for real-time chat, fine for batch processing. For practical 70B inference: 2× RTX 4090 with layer splitting or Mac Studio with M5 Ultra, which fits the model natively in unified memory (PromptQuorum has not tested this chip, so no tok/sec figure is given).',
+              a: 'Yes, but slowly. The Llama 3.3 70B Q4_K_M file is about 43 GB, so at least about 19 GB has to sit in system RAM. Expect speeds far below GPU-only inference: fine for batch processing, not for real-time chat. Alternatives are 2× RTX 4090 with layer splitting (48 GB, a tight fit) or Mac Studio with M5 Ultra, which holds the model in unified memory (PromptQuorum has not tested this chip, so no tok/sec figure is given).',
             },
             {
               q: 'What is the difference between quantization and offloading?',
@@ -551,11 +548,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Does Mac Studio M5 Ultra need quantization for 70B models?',
-              a: 'Only mild quantization. Mac Studio with M5 Ultra starts at 96 GB unified memory (up to 512 GB) and holds Llama 3.3 70B at Q4 (35 GB) natively — no offloading or layer splitting. At Q5, 70B still fits (44 GB). FP16 70B (140 GB) also fits but runs slower. Q4 is the sweet spot for Mac Studio 70B workflows.',
+              a: 'Yes, but only mild quantization. Mac Studio with M5 Ultra starts at 96 GB unified memory (up to 512 GB) and holds Llama 3.3 70B at Q4_K_M (about 43 GB) natively, with no offloading or layer splitting. Q5_K_M (about 50 GB) also fits, and Q8_0 (about 75 GB) is tight on 96 GB. FP16 (about 141 GB) needs a larger memory configuration.',
             },
             {
               q: 'Which technique combination is best for my hardware?',
-              a: 'Single RTX 4090 (24 GB): Q4 + offloading for 70B (slow). Q5 native for 32B (fast). 2× RTX 4090 (48 GB): Q5 + layer splitting for 70B. RTX 5090 (32 GB): Q4 native for 70B (10-12 tok/sec). Mac Studio with M5 Ultra (96–512 GB): Q4 native for 70B with no offloading needed -- PromptQuorum has not tested this chip, so no tok/sec figure is given.',
+              a: 'Single RTX 4090 (24 GB): 32B at Q4 fits natively; 70B Q4 needs offloading and is slow. 2× RTX 4090 (48 GB): Q4 with layer splitting for 70B (tight). RTX 5090 (32 GB): 32B fits natively; 70B Q4 (about 43 GB) still needs offloading. Mac Studio with M5 Ultra (96–512 GB): Q4 70B natively with no offloading; PromptQuorum has not tested this chip, so no tok/sec figure is given.',
             },
             {
               q: 'Is IQ4_XS better than Q4_K_M?',
@@ -638,16 +635,6 @@ schema: {
         'image': [
           {
             '@type': 'ImageObject',
-            'url': 'https://www.promptquorum.com/images/llm-quantization-explained-quant-levels-hero-en.webp',
-            'name': 'Quantization levels compared: from Q2_K (highest compression) to Q8_0 (highest quality). Q4_K_M is the recommended standard for most users.',
-            'description': 'Quantization levels compared: from Q2_K (highest compression) to Q8_0 (highest quality). Q4_K_M is the recommended standard for most users.',
-            'creditText': 'PromptQuorum',
-            'copyrightNotice': '© 2026 PromptQuorum. All rights reserved.',
-            'creator': { '@type': 'Person', 'name': 'Hans Kuepper' },
-            'copyrightHolder': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
-          },
-          {
-            '@type': 'ImageObject',
             'url': 'https://www.promptquorum.com/images/gguf-format-structure-en.svg',
             'name': 'GGUF format contains quantized weights, model metadata (tokenizer, context length), and format version in a single self-contained file.',
             'description': 'GGUF format contains quantized weights, model metadata (tokenizer, context length), and format version in a single self-contained file.',
@@ -678,7 +665,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': '7B model', 'description': 'FP16: 14 GB RAM. Q4_K_M: 4.5 GB RAM. Saving: 68%. Runs on 8 GB RAM.' },
           { '@type': 'ListItem', 'position': 3, 'name': '13B model', 'description': 'FP16: 26 GB RAM. Q4_K_M: 8.5 GB RAM. Saving: 67%. Runs on 16 GB RAM.' },
           { '@type': 'ListItem', 'position': 4, 'name': '34B model', 'description': 'FP16: 68 GB RAM. Q4_K_M: 22 GB RAM. Saving: 68%. Runs on 32 GB RAM.' },
-          { '@type': 'ListItem', 'position': 5, 'name': '70B model', 'description': 'FP16: 140 GB RAM. Q4_K_M: 40 GB RAM. Saving: 71%. Runs on 48 GB RAM.' },
+          { '@type': 'ListItem', 'position': 5, 'name': '70B model', 'description': 'FP16: 140 GB RAM. Q4_K_M: 43 GB RAM. Saving: 69%. Runs on 64 GB RAM.' },
         ],
       },
       faqSchema: {
@@ -758,7 +745,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'What\'s the difference between Q4_K_M and Q4_K_S?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Both are 4-bit quantization, but K_M (Medium) and K_S (Small) differ in metadata per quantization block. Q4_K_M uses more metadata for better quality reconstruction -- typically 4.5-5 GB for a 7B model. Q4_K_S saves 300-400 MB but with 3-5% additional quality loss. Use Q4_K_M unless your RAM is below 4 GB.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Both are 4-bit K-quants; K_M (Medium) keeps more sensitive layers at higher precision than K_S (Small). For a 7B model, Q4_K_M is about 4.5 GB and Q4_K_S about 4.1 GB. As a rule of thumb, total quality loss is about 4–6% for Q4_K_S against 1–3% for Q4_K_M. Use Q4_K_M unless those few hundred megabytes decide whether the model fits.' },
           },
           {
             '@type': 'Question',
@@ -778,12 +765,12 @@ schema: {
           {
             '@type': 'Question',
             'name': 'How does quantization affect inference speed?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Quantization typically increases inference speed by 10-40% because loading and processing 4-bit weights is faster than 16-bit floats. A Q4_K_M 7B model runs at 8-12 tokens/s on a consumer CPU; the same model at FP16 runs at 1-2 tokens/s. GPU performance gains are smaller -- typically 5-15% -- as GPUs are already optimized for float arithmetic.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Quantized models usually run faster than FP16 because less data has to be read from memory for each token. How much faster depends on the hardware, the runtime and whether the model fits fully in GPU memory. PromptQuorum has not measured a speed comparison, so no figure is given.' },
           },
           {
             '@type': 'Question',
             'name': 'Can I run Llama 3.3 70B on a single RTX 4090?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes, but slowly. Quantize to Q4 (35 GB), offload 11 GB to system RAM. Expect 5-10 tok/sec — too slow for real-time chat, fine for batch processing. For practical 70B inference: 2× RTX 4090 with layer splitting or Mac Studio with M5 Ultra, which fits the model natively in unified memory (PromptQuorum has not tested this chip, so no tok/sec figure is given).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes, but slowly. The Llama 3.3 70B Q4_K_M file is about 43 GB, so at least about 19 GB has to sit in system RAM. Expect speeds far below GPU-only inference: fine for batch processing, not for real-time chat. Alternatives are 2× RTX 4090 with layer splitting (48 GB, a tight fit) or Mac Studio with M5 Ultra, which holds the model in unified memory (PromptQuorum has not tested this chip, so no tok/sec figure is given).' },
           },
           {
             '@type': 'Question',
@@ -793,12 +780,12 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Does Mac Studio M5 Ultra need quantization for 70B models?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Only mild quantization. Mac Studio with M5 Ultra starts at 96 GB unified memory (up to 512 GB) and holds Llama 3.3 70B at Q4 (35 GB) natively — no offloading or layer splitting. At Q5, 70B still fits (44 GB). FP16 70B (140 GB) also fits but runs slower. Q4 is the sweet spot for Mac Studio 70B workflows.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes, but only mild quantization. Mac Studio with M5 Ultra starts at 96 GB unified memory (up to 512 GB) and holds Llama 3.3 70B at Q4_K_M (about 43 GB) natively, with no offloading or layer splitting. Q5_K_M (about 50 GB) also fits, and Q8_0 (about 75 GB) is tight on 96 GB. FP16 (about 141 GB) needs a larger memory configuration.' },
           },
           {
             '@type': 'Question',
             'name': 'Which technique combination is best for my hardware?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Single RTX 4090 (24 GB): Q4 + offloading for 70B (slow). Q5 native for 32B (fast). 2× RTX 4090 (48 GB): Q5 + layer splitting for 70B. RTX 5090 (32 GB): Q4 native for 70B (10-12 tok/sec). Mac Studio with M5 Ultra (96–512 GB): Q4 native for 70B with no offloading needed -- PromptQuorum has not tested this chip, so no tok/sec figure is given.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Single RTX 4090 (24 GB): 32B at Q4 fits natively; 70B Q4 needs offloading and is slow. 2× RTX 4090 (48 GB): Q4 with layer splitting for 70B (tight). RTX 5090 (32 GB): 32B fits natively; 70B Q4 (about 43 GB) still needs offloading. Mac Studio with M5 Ultra (96–512 GB): Q4 70B natively with no offloading; PromptQuorum has not tested this chip, so no tok/sec figure is given.' },
           },
           {
             '@type': 'Question',
@@ -842,7 +829,6 @@ schema: {
       seoTitle: 'Q4_K_M vs Q4_0 vs Q8_0: cuantización de LLM (2026)',
       intro: 'Guía completa para elegir la cuantización de LLM adecuada para tu hardware: Q4_K_M para 6–8 GB de VRAM, Q5_K_M para 16 GB, Q8_0 para 24+ GB. Incluye el formato GGUF explicado, desglose de pérdida de calidad por nivel de cuantización y técnicas avanzadas (CPU offloading y layer splitting multi-GPU). Aprende a ejecutar Llama 3.3 70B en RTX 4090 mediante offloading, 2× RTX 4090 mediante layer splitting o Mac Studio con M5 Ultra de forma nativa. Ahora incluye comparaciones directas de Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M y Q8_0 vs Q8_K_XL. Actualizado en agosto de 2026.',
       metaDescription: 'Q4_K_M vs Q4_0, Q4_K_S, Q4_K_XL y Q8_0 vs Q8_K_XL: bits, VRAM por 7B, pérdida de calidad y qué cuantización GGUF elegir para tu VRAM en 2026.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-es.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -931,8 +917,6 @@ schema: {
             { 'Nivel': 'Q8_0', 'Bits': '8', 'RAM (7B)': '~7,7 GB', 'Pérdida de calidad': 'Insignificante', 'Cuándo usar': '16+ GB de RAM, máxima calidad' },
           ],
           columns: ['Nivel', 'Bits', 'RAM (7B)', 'Pérdida de calidad', 'Cuándo usar'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-es.webp',
-          imageCaption: 'Niveles de cuantización comparados: de Q2_K (mayor compresión) a Q8_0 (mayor calidad). Q4_K_M es el estándar recomendado para la mayoría de usuarios.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -978,7 +962,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S: K-quant medio vs pequeño',
-          content: '**Q4_K_M y Q4_K_S son ambos K-quants de 4 bits; la diferencia está en cuántas capas se mantienen a mayor precisión. Q4_K_M (Medium) conserva más capas sensibles a 6 bits, mientras que Q4_K_S (Small) empuja más pesos a 4 bits para ahorrar ~0,3–0,4 GB en un modelo 7B.** Medido en llama.cpp, Q4_K_S añade aproximadamente +0,11 de perplejidad a 7B frente a +0,05 de Q4_K_M — alrededor de un 3–5% más de pérdida de calidad. Elige Q4_K_S solo cuando esos pocos cientos de megabytes deciden si el modelo cabe en la VRAM.',
+          content: '**Q4_K_M y Q4_K_S son ambos K-quants de 4 bits; la diferencia está en cuántas capas se mantienen a mayor precisión. Q4_K_M (Medium) conserva más capas sensibles a 6 bits, mientras que Q4_K_S (Small) empuja más pesos a 4 bits para ahorrar ~0,3–0,4 GB en un modelo 7B.** Medido en llama.cpp, Q4_K_S añade aproximadamente +0,11 de perplejidad a 7B frente a +0,05 de Q4_K_M (como orientación: unos 4–6% de pérdida total frente al 1–3% de Q4_K_M). Elige Q4_K_S solo cuando esos pocos cientos de megabytes deciden si el modelo cabe en la VRAM.',
           rows: [
             { 'Formato': 'Q4_K_S', 'Variante': 'Small', 'RAM (7B)': '~4,1 GB', 'Pérdida de calidad': '~4–6% (pequeña pero real)', 'Elige cuando': 'Necesitas ~0,4 GB para caber en VRAM' },
             { 'Formato': 'Q4_K_M', 'Variante': 'Medium', 'RAM (7B)': '~4,5 GB', 'Pérdida de calidad': '1–3% (equilibrada)', 'Elige cuando': 'Predeterminado — mejor calidad por ~0,4 GB más' },
@@ -1039,7 +1023,7 @@ schema: {
             { 'Tamaño del modelo': '7B', 'FP16': '~14 GB', 'Q8_0': '~7,7 GB', 'Q4_K_M': '~4,5 GB', 'Q3_K_S': '~3,3 GB' },
             { 'Tamaño del modelo': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8,5 GB', 'Q3_K_S': '~6 GB' },
             { 'Tamaño del modelo': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { 'Tamaño del modelo': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { 'Tamaño del modelo': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['Tamaño del modelo', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-es.svg',
@@ -1068,9 +1052,9 @@ schema: {
             { 'Tu VRAM': '4–6 GB', 'Mejor cuantización': 'Q3_K_S o Q4_K_M', 'Tamaño de modelo': '3B, 7B (Q4) | 7B (Q3)', 'Calidad': 'Pérdida del 5–10% (Q3) | 1–3% (Q4)' },
             { 'Tu VRAM': '6–8 GB', 'Mejor cuantización': 'Q4_K_M (recomendado)', 'Tamaño de modelo': '7B nativo', 'Calidad': 'Pérdida del 1–3% (imperceptible)' },
             { 'Tu VRAM': '12–16 GB', 'Mejor cuantización': 'Q5_K_M', 'Tamaño de modelo': '7B, 13B nativo', 'Calidad': 'Pérdida <1% (mínima)' },
-            { 'Tu VRAM': '24 GB (RTX 4090)', 'Mejor cuantización': 'Q5_K_M o Q6_K', 'Tamaño de modelo': '13B, 32B nativo | Q4 + offload para 70B', 'Calidad': 'Insignificante <0,5%' },
-            { 'Tu VRAM': '32 GB (RTX 5090)', 'Mejor cuantización': 'Q5_K_M, Q6_K o Q8_0', 'Tamaño de modelo': '70B en Q4 (35 GB), Q5 (43 GB)', 'Calidad': 'Pérdida del 0–2%' },
-            { 'Tu VRAM': '48+ GB (2× RTX 4090)', 'Mejor cuantización': 'Q5_K_M o Q8_0', 'Tamaño de modelo': '70B nativo con layer splitting', 'Calidad': 'Insignificante <0,5%' },
+            { 'Tu VRAM': '24 GB (RTX 4090)', 'Mejor cuantización': 'Q8_0 (hasta 13B) o Q4/Q5 (32B)', 'Tamaño de modelo': '13B, 32B en Q4/Q5 | 70B Q4 + offload', 'Calidad': 'Pérdida <1% (mínima)' },
+            { 'Tu VRAM': '32 GB (RTX 5090)', 'Mejor cuantización': 'Q8_0 (hasta 13B) o Q5/Q6 (32B)', 'Tamaño de modelo': '32B nativo | 70B Q4 (~43 GB) requiere offload', 'Calidad': 'Pérdida <1% (mínima)' },
+            { 'Tu VRAM': '48+ GB (2× RTX 4090)', 'Mejor cuantización': 'Q4_K_M', 'Tamaño de modelo': '70B Q4 (~43 GB) con layer splitting', 'Calidad': 'Pérdida del 1–3%' },
           ],
           columns: ['Tu VRAM', 'Mejor cuantización', 'Tamaño de modelo', 'Calidad'],
           items: [
@@ -1098,10 +1082,10 @@ schema: {
           title: 'Offloading: RAM de CPU como desbordamiento',
           content: [
             '**Cuando la VRAM está llena, los modelos pueden descargar (mover) capas a la RAM del sistema.** El offloading cambia velocidad por capacidad.',
-            'Escenario: ejecutar el modelo 70B Q4 en RTX 4090 (24 GB). El modelo necesita 35 GB. Con offloading, ejecuta a ~5-10 tokens/seg (80% hacia la RAM).',
+            'Escenario: ejecutar Llama 3.3 70B Q4 en una RTX 4090 (24 GB). El archivo del modelo ocupa unos 43 GB, así que unos 19 GB o más (más del 40%) van a la RAM del sistema y la generación es mucho más lenta que solo en GPU.',
             'El offloading es un último recurso — hace que la inferencia sea poco práctica. Úsalo solo para procesamiento por lotes offline o experimentación.',
           ],
-          codeBlock: '# Ollama: enable offloading\nexport OLLAMA_NUM_GPU=0  # Disable GPU (force CPU)\nollama run llama3.3:70b\n\n# vLLM: enable CPU offload (partial)\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --gpu-memory-utilization 0.7 \\\n  --cpu-offload-gb 10  # Offload 10GB to RAM',
+          codeBlock: '# Ollama reparte el modelo entre GPU y RAM automáticamente\nollama run llama3.3:70b\nollama ps   # la columna PROCESSOR muestra el reparto CPU/GPU\n\n# fija tú el número de capas en GPU, dentro de "ollama run"\n/set parameter num_gpu 20\n\n# llama.cpp: -ngl define cuántas capas van a la GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -1114,7 +1098,7 @@ schema: {
             '- Con splitting: La mitad de los pesos del modelo en cada GPU. La velocidad de inferencia depende del motor y de la interconexión; PromptQuorum no ha probado esta configuración.',
             'El layer splitting es práctico para despliegues en producción y es transparente para el usuario.',
           ],
-          codeBlock: '# vLLM: automatic tensor parallelism\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2  # Split across 2 GPUs\n\n# llama.cpp: multi-GPU support\nollama run llama3.3:70b  # Auto-detects and splits across GPUs',
+          codeBlock: '# vLLM: reparte un modelo de 4 bits (AWQ) entre 2 GPUs\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: las capas se reparten entre todas las GPUs visibles\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -1136,12 +1120,12 @@ schema: {
           content: [
             '**Los mejores resultados vienen de combinar las tres técnicas.** Consulta la [guía de requisitos de VRAM](/es/local-llms/how-much-vram-local-llm) para planificación específica de hardware.',
             '**Escenario 1: 70B en una sola RTX 4090 (24 GB)**',
-            '- Cuantizar a Q4 (35 GB → 18 GB)',
-            '- Usar offloading para los 6 GB restantes (a la RAM del sistema)',
-            '- Resultado: ~8-10 tokens/seg (lento pero funciona)',
+            '- Cuantizar a Q4 (unos 43 GB)',
+            '- Offload de unos 19 GB o más a la RAM del sistema',
+            '- Resultado: funciona, pero mucho más lento que solo en GPU (no medido por PromptQuorum)',
             '**Escenario 2: 70B en 2× RTX 4090**',
-            '- Cuantizar a Q5 (43,75 GB)',
-            '- Usar layer splitting entre 2 GPUs (22 GB cada una)',
+            '- Cuantizar a Q4 (unos 43 GB)',
+            '- Usar layer splitting en 2 GPUs (unos 22 GB cada una, poco margen para el contexto)',
             '- Resultado: PromptQuorum no ha probado la velocidad',
           ],
         },
@@ -1150,7 +1134,7 @@ schema: {
           title: '¿Cuáles son los compromisos de rendimiento?',
           content: '**Cada técnica cambia reducción de VRAM por penalizaciones de velocidad.** La cuantización tiene un impacto mínimo; el offloading causa una ralentización de 5–10×; el layer splitting añade ~5% de overhead.',
           rows: [
-            { 'Técnica': 'Cuantización (Q4)', 'VRAM ahorrada': '50%', 'Impacto en velocidad': 'Ninguno (±5%)', 'Impacto en calidad': 'Menor' },
+            { 'Técnica': 'Cuantización (Q4)', 'VRAM ahorrada': '70-75%', 'Impacto en velocidad': 'Ninguno (±5%)', 'Impacto en calidad': 'Menor' },
             { 'Técnica': 'Offloading (RAM de CPU)', 'VRAM ahorrada': '60-80%', 'Impacto en velocidad': '5-10× más lento', 'Impacto en calidad': 'Ninguno' },
             { 'Técnica': 'Layer splitting (2 GPUs)', 'VRAM ahorrada': 'N/A (habilita modelos más grandes)', 'Impacto en velocidad': '5-10% más lento', 'Impacto en calidad': 'Ninguno' },
             { 'Técnica': 'Cuantización + Offloading', 'VRAM ahorrada': '75-90%', 'Impacto en velocidad': '3-5× más lento', 'Impacto en calidad': 'Menor' },
@@ -1162,13 +1146,13 @@ schema: {
           title: 'Mac Studio M5 Ultra: 70B nativo sin offloading',
           content: [
             '**Mac Studio con M5 Ultra (desde $5,499, 96 GB de memoria unificada de serie, hasta 512 GB) ejecuta Llama 3.3 70B en Q4 de forma nativa — sin offloading, sin layer splitting.**',
-            'Apple renovó la línea Mac Studio el 25 de agosto de 2026 con dos chips: M5 Max ($2,499, hasta 128 GB de memoria unificada, hasta 614 GB/s de ancho de banda según las especificaciones publicadas por Apple) y M5 Ultra ($5,499 desde 96 GB, hasta 512 GB, hasta 1.2 TB/s de ancho de banda según Apple). Ambos sustituyen a la generación anterior M2 Ultra (192 GB máx., ~800 GB/s). El offloading de RAM DDR5 del sistema sigue limitado a ~90 GB/s -- esa diferencia de ancho de banda es la razón por la que la memoria unificada supera al offloading en modelos de la escala de 70B.',
+            'Apple renovó la línea Mac Studio el 25 de agosto de 2026 con dos chips: M5 Max ($2,499, hasta 128 GB de memoria unificada, hasta 614 GB/s de ancho de banda según las especificaciones publicadas por Apple) y M5 Ultra ($5,499 desde 96 GB, hasta 512 GB, hasta 1.2 TB/s de ancho de banda según Apple). M5 Max sustituye a M4 Max y M5 Ultra sustituye a M3 Ultra (hasta 512 GB). El offloading de RAM DDR5 del sistema sigue limitado a ~90 GB/s -- esa diferencia de ancho de banda es la razón por la que la memoria unificada supera al offloading en modelos de la escala de 70B.',
             'El anuncio de Apple indicó el 22 de septiembre de 2026 como fecha de envío de la mayoría de las configuraciones y finales de octubre de 2026 para la configuración de 512 GB del M5 Ultra. PromptQuorum no ha probado este hardware, por lo que se omiten las cifras de tokens por segundo de los chips nuevos.',
           ],
           rows: [
-            { 'Configuración': '1× RTX 4090 + offloading', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': '5–10 tok/seg', 'Complejidad': 'Media' },
-            { 'Configuración': '2× RTX 4090 layer split', 'Modelo': 'Llama 3.3 70B Q5', 'Velocidad': 'No medido', 'Complejidad': 'Alta' },
-            { 'Configuración': '1× RTX 5090 (32 GB)', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': '10–12 tok/seg', 'Complejidad': 'Baja' },
+            { 'Configuración': '1× RTX 4090 + offloading', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': 'No medido', 'Complejidad': 'Media' },
+            { 'Configuración': '2× RTX 4090 layer split', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': 'No medido', 'Complejidad': 'Alta' },
+            { 'Configuración': '1× RTX 5090 (32 GB) + offloading', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': 'No medido', 'Complejidad': 'Media' },
             { 'Configuración': 'Mac Studio M5 Ultra (96 GB+)', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': 'Aún no evaluado', 'Complejidad': 'Baja (plug & play)' },
           ],
           columns: ['Configuración', 'Modelo', 'Velocidad', 'Complejidad'],
@@ -1271,7 +1255,7 @@ schema: {
             },
             {
               q: '¿Cuál es la diferencia entre Q4_K_M y Q4_K_S?',
-              a: 'Ambas son cuantización de 4 bits, pero K_M (Medium) y K_S (Small) difieren en la asignación de memoria por bloque de cuantización. Q4_K_M usa más metadatos para una mejor reconstrucción de calidad — típicamente 4,5-5 GB para un modelo 7B. Q4_K_S es más agresivo — ahorra 300-400 MB comparado con K_M pero con una pérdida de calidad del 3-5%. Usa Q4_K_M a menos que estés en hardware extremadamente limitado (< 4 GB de RAM).',
+              a: 'Ambas son K-quants de 4 bits; K_M (Medium) mantiene más capas sensibles a mayor precisión que K_S (Small). En un modelo 7B, Q4_K_M ocupa unos 4,5 GB y Q4_K_S unos 4,1 GB. Como orientación, la pérdida total de calidad es de un 4–6% en Q4_K_S frente al 1–3% en Q4_K_M. Usa Q4_K_M salvo que esos pocos cientos de megabytes decidan si el modelo cabe.',
             },
             {
               q: '¿Cuál es la diferencia entre Q8_0 y Q8_K_XL?',
@@ -1283,7 +1267,7 @@ schema: {
             },
             {
               q: '¿Cómo afecta la cuantización a la velocidad de inferencia?',
-              a: 'La cuantización típicamente aumenta la velocidad de inferencia entre un 10-40% porque cargar y procesar pesos de 4 bits es más rápido que los floats de 16 bits. Un modelo 7B Q4_K_M funciona a ~8-12 tok/s en una CPU de consumo; el mismo modelo en FP16 funciona a ~1-2 tok/s. La ganancia de rendimiento GPU por cuantización es menor (5-15% más rápido) porque las GPUs ya están optimizadas para aritmética de punto flotante.',
+              a: 'Los modelos cuantizados suelen ser más rápidos que FP16 porque hay que leer menos datos de la memoria por cada token. Cuánto más depende del hardware, del motor de inferencia y de si el modelo cabe entero en la memoria de la GPU. PromptQuorum no ha medido esta comparación, por lo que no se da ninguna cifra.',
             },
             {
               q: '¿Qué nivel de cuantización usa Ollama por defecto?',
@@ -1291,7 +1275,7 @@ schema: {
             },
             {
               q: '¿Puedo ejecutar Llama 3.3 70B en una sola RTX 4090?',
-              a: 'Sí, pero lento. Cuantiza a Q4 (35 GB), haz offload de 11 GB a la RAM del sistema. Espera 5-10 tok/seg — demasiado lento para chat en tiempo real, bien para procesamiento por lotes. Para inferencia práctica de 70B: 2× RTX 4090 con layer splitting o Mac Studio con M5 Ultra, que aloja el modelo de forma nativa en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).',
+              a: 'Sí, pero lento. El archivo Llama 3.3 70B Q4_K_M ocupa unos 43 GB, así que al menos unos 19 GB tienen que ir a la RAM del sistema. La velocidad queda muy por debajo de la inferencia solo en GPU: sirve para procesamiento por lotes, no para chat en tiempo real. Alternativas: 2× RTX 4090 con layer splitting (48 GB, muy justo) o Mac Studio con M5 Ultra, que aloja el modelo en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).',
             },
             {
               q: '¿Cuál es la diferencia entre cuantización y offloading?',
@@ -1299,11 +1283,11 @@ schema: {
             },
             {
               q: '¿Mac Studio M5 Ultra necesita cuantización para modelos de 70B?',
-              a: 'Solo cuantización leve. Mac Studio con M5 Ultra parte de 96 GB de memoria unificada (hasta 512 GB) y contiene Llama 3.3 70B en Q4 (35 GB) de forma nativa — sin offloading ni layer splitting. En Q5, 70B todavía cabe (44 GB). FP16 70B (140 GB) también cabe pero funciona más lento. Q4 es el punto óptimo para flujos de trabajo de 70B en Mac Studio.',
+              a: 'Sí, pero basta una cuantización ligera. Mac Studio con M5 Ultra parte de 96 GB de memoria unificada (hasta 512 GB) y contiene Llama 3.3 70B en Q4_K_M (unos 43 GB) de forma nativa, sin offloading ni layer splitting. Q5_K_M (unos 50 GB) también cabe y Q8_0 (unos 75 GB) va muy justo en 96 GB. FP16 (unos 141 GB) necesita una configuración con más memoria.',
             },
             {
               q: '¿Qué combinación de técnicas es mejor para mi hardware?',
-              a: 'RTX 4090 única (24 GB): Q4 + offloading para 70B (lento). Q5 nativo para 32B (rápido). 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B. RTX 5090 (32 GB): Q4 nativo para 70B (10-12 tok/seg). Mac Studio con M5 Ultra (96–512 GB): Q4 nativo para 70B sin necesidad de offloading -- PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg.',
+              a: 'RTX 4090 única (24 GB): 32B en Q4 cabe de forma nativa; 70B Q4 requiere offloading y va lento. 2× RTX 4090 (48 GB): Q4 con layer splitting para 70B (muy justo). RTX 5090 (32 GB): 32B cabe de forma nativa; 70B Q4 (unos 43 GB) sigue necesitando offloading. Mac Studio con M5 Ultra (96–512 GB): 70B Q4 nativo sin offloading; PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg.',
             },
             {
               q: '¿IQ4_XS es mejor que Q4_K_M?',
@@ -1390,7 +1374,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'Modelo 7B', 'description': 'FP16: 14 GB de RAM. Q4_K_M: 4,5 GB de RAM. Ahorro: 68%. Funciona con 8 GB de RAM.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Modelo 13B', 'description': 'FP16: 26 GB de RAM. Q4_K_M: 8,5 GB de RAM. Ahorro: 67%. Funciona con 16 GB de RAM.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Modelo 34B', 'description': 'FP16: 68 GB de RAM. Q4_K_M: 22 GB de RAM. Ahorro: 68%. Funciona con 32 GB de RAM.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Modelo 70B', 'description': 'FP16: 140 GB de RAM. Q4_K_M: 40 GB de RAM. Ahorro: 71%. Funciona con 48 GB de RAM.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Modelo 70B', 'description': 'FP16: 140 GB de RAM. Q4_K_M: 43 GB de RAM. Ahorro: 69%. Funciona con 64 GB de RAM.' },
         ],
       },
       faqSchema: {
@@ -1458,7 +1442,7 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿Cuál es la diferencia entre Q4_K_M y Q4_K_S?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ambas son cuantización de 4 bits, pero K_M (Medium) y K_S (Small) difieren en los metadatos por bloque de cuantización. Q4_K_M usa más metadatos para mejor reconstrucción de calidad — típicamente 4,5-5 GB para un modelo 7B. Q4_K_S ahorra 300-400 MB pero con una pérdida de calidad adicional del 3-5%. Usa Q4_K_M salvo que tu RAM sea inferior a 4 GB.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ambas son K-quants de 4 bits; K_M (Medium) mantiene más capas sensibles a mayor precisión que K_S (Small). En un modelo 7B, Q4_K_M ocupa unos 4,5 GB y Q4_K_S unos 4,1 GB. Como orientación, la pérdida total de calidad es de un 4–6% en Q4_K_S frente al 1–3% en Q4_K_M. Usa Q4_K_M salvo que esos pocos cientos de megabytes decidan si el modelo cabe.' },
           },
           {
             '@type': 'Question',
@@ -1478,12 +1462,12 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿Cómo afecta la cuantización a la velocidad de inferencia?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'La cuantización típicamente aumenta la velocidad de inferencia entre un 10-40% porque cargar y procesar pesos de 4 bits es más rápido que los floats de 16 bits. Un modelo 7B Q4_K_M funciona a 8-12 tokens/s en una CPU de consumo; el mismo modelo en FP16 funciona a 1-2 tokens/s. Las ganancias de GPU son menores — típicamente del 5-15% — ya que las GPUs ya están optimizadas para aritmética de punto flotante.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Los modelos cuantizados suelen ser más rápidos que FP16 porque hay que leer menos datos de la memoria por cada token. Cuánto más depende del hardware, del motor de inferencia y de si el modelo cabe entero en la memoria de la GPU. PromptQuorum no ha medido esta comparación, por lo que no se da ninguna cifra.' },
           },
           {
             '@type': 'Question',
             'name': '¿Puedo ejecutar Llama 3.3 70B en una sola RTX 4090?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, pero lento. Cuantiza a Q4 (35 GB), haz offload de 11 GB a la RAM del sistema. Espera 5-10 tok/seg — demasiado lento para chat en tiempo real, bien para procesamiento por lotes. Para inferencia práctica de 70B: 2× RTX 4090 con layer splitting o Mac Studio con M5 Ultra, que aloja el modelo de forma nativa en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, pero lento. El archivo Llama 3.3 70B Q4_K_M ocupa unos 43 GB, así que al menos unos 19 GB tienen que ir a la RAM del sistema. La velocidad queda muy por debajo de la inferencia solo en GPU: sirve para procesamiento por lotes, no para chat en tiempo real. Alternativas: 2× RTX 4090 con layer splitting (48 GB, muy justo) o Mac Studio con M5 Ultra, que aloja el modelo en memoria unificada (PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg).' },
           },
           {
             '@type': 'Question',
@@ -1493,12 +1477,12 @@ schema: {
           {
             '@type': 'Question',
             'name': '¿Mac Studio M5 Ultra necesita cuantización para modelos de 70B?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Solo cuantización leve. Mac Studio con M5 Ultra parte de 96 GB de memoria unificada (hasta 512 GB) y contiene Llama 3.3 70B en Q4 (35 GB) de forma nativa — sin offloading ni layer splitting. En Q5, 70B todavía cabe (44 GB). FP16 70B (140 GB) también cabe pero funciona más lento. Q4 es el punto óptimo para flujos de trabajo de 70B en Mac Studio.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sí, pero basta una cuantización ligera. Mac Studio con M5 Ultra parte de 96 GB de memoria unificada (hasta 512 GB) y contiene Llama 3.3 70B en Q4_K_M (unos 43 GB) de forma nativa, sin offloading ni layer splitting. Q5_K_M (unos 50 GB) también cabe y Q8_0 (unos 75 GB) va muy justo en 96 GB. FP16 (unos 141 GB) necesita una configuración con más memoria.' },
           },
           {
             '@type': 'Question',
             'name': '¿Qué combinación de técnicas es mejor para mi hardware?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 única (24 GB): Q4 + offloading para 70B (lento). Q5 nativo para 32B (rápido). 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B. RTX 5090 (32 GB): Q4 nativo para 70B (10-12 tok/seg). Mac Studio con M5 Ultra (96–512 GB): Q4 nativo para 70B sin necesidad de offloading -- PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 única (24 GB): 32B en Q4 cabe de forma nativa; 70B Q4 requiere offloading y va lento. 2× RTX 4090 (48 GB): Q4 con layer splitting para 70B (muy justo). RTX 5090 (32 GB): 32B cabe de forma nativa; 70B Q4 (unos 43 GB) sigue necesitando offloading. Mac Studio con M5 Ultra (96–512 GB): 70B Q4 nativo sin offloading; PromptQuorum no ha probado este chip, por lo que no se da ninguna cifra de tok/seg.' },
           },
           {
             '@type': 'Question',
@@ -1542,7 +1526,6 @@ schema: {
       seoTitle: '⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨0⁩ مقابل ⁨Q8⁩_⁨0⁩: شرح تكميم ⁨LLM⁩ (⁨2026⁩)',
       intro: 'دليل كامل لاختيار تكميم LLM المناسب لعتادك: Q4_K_M لـ 6–8 GB من VRAM، Q5_K_M لـ 16 GB، Q8_0 لـ 24+ GB. يشمل شرح صيغة GGUF، وتفصيل فقدان الجودة حسب مستوى التكميم، والتقنيات المتقدمة (التفريغ إلى CPU وتقسيم الطبقات متعدد GPU). تعلّم كيفية تشغيل Llama 3.3 70B على RTX 4090 عبر التفريغ، أو 2× RTX 4090 عبر تقسيم الطبقات، أو Mac Studio بمعالج M5 Ultra بشكل أصلي. يتضمن هذا الدليل الآن مقارنات مباشرة وجهاً لوجه: Q4_0 مقابل Q4_K_M، وQ4_K_M مقابل Q4_K_S، وQ8_0 مقابل Q4_K_M، وQ8_0 مقابل Q8_K_XL. محدّث أغسطس 2026.',
       metaDescription: 'مقارنة ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨K⁩_⁨S⁩ و⁨Q4⁩_⁨K⁩_⁨XL⁩ و⁨Q8⁩_⁨0⁩: البتات و⁨VRAM⁩ لكل ⁨7B⁩ وفقدان الجودة، وأي تكميم ⁨GGUF⁩ تختار لذاكرة ⁨VRAM⁩ لديك.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-ar.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -1631,8 +1614,6 @@ schema: {
             { 'المستوى': 'Q8_0', 'البتات': '8', 'RAM (7B)': '~7.7 GB', 'فقدان الجودة': 'لا يُذكر', 'متى تستخدم': '16+ GB من RAM، أقصى جودة' },
           ],
           columns: ['المستوى', 'البتات', 'RAM (7B)', 'فقدان الجودة', 'متى تستخدم'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-ar.webp',
-          imageCaption: 'مستويات التكميم مقارنةً: من Q2_K (أعلى ضغط) إلى Q8_0 (أعلى جودة). Q4_K_M هو المعيار الموصى به لمعظم المستخدمين.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -1678,7 +1659,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M مقابل Q4_K_S: K-Quant متوسط مقابل صغير',
-          content: '**Q4_K_M وQ4_K_S كلاهما K-Quant بـ 4 بت؛ يكمن الفرق في عدد الطبقات التي تبقى بدقة أعلى. تحافظ Q4_K_M (متوسط) على مزيد من الطبقات الحساسة بـ 6 بت، بينما تدفع Q4_K_S (صغير) مزيداً من الأوزان إلى 4 بت لتوفير ~0.3-0.4 GB في نموذج 7B.** عند قياسها على llama.cpp، تضيف Q4_K_S نحو +0.11 من الحيرة (perplexity) عند 7B مقابل +0.05 لـ Q4_K_M — أي نحو 3-5% فقدان جودة إضافي. اختر Q4_K_S فقط عندما تحدد تلك المئات القليلة من الميغابايت ما إذا كان النموذج يتسع في VRAM.',
+          content: '**Q4_K_M وQ4_K_S كلاهما K-Quant بـ 4 بت؛ يكمن الفرق في عدد الطبقات التي تبقى بدقة أعلى. تحافظ Q4_K_M (متوسط) على مزيد من الطبقات الحساسة بـ 6 بت، بينما تدفع Q4_K_S (صغير) مزيداً من الأوزان إلى 4 بت لتوفير ~0.3-0.4 GB في نموذج 7B.** عند قياسها على llama.cpp، تضيف Q4_K_S نحو +0.11 من الحيرة (perplexity) عند 7B مقابل +0.05 لـ Q4_K_M (كقاعدة تقريبية: فقدان إجمالي نحو 4–6% مقابل 1–3% لـ Q4_K_M). اختر Q4_K_S فقط عندما تحدد تلك المئات القليلة من الميغابايت ما إذا كان النموذج يتسع في VRAM.',
           rows: [
             { 'الصيغة': 'Q4_K_S', 'المتغير': 'صغير', 'RAM (7B)': '~4.1 GB', 'فقدان الجودة': '~4-6% (صغير لكنه حقيقي)', 'متى تختار': 'تحتاج ~0.4 GB ليتسع في VRAM' },
             { 'الصيغة': 'Q4_K_M', 'المتغير': 'متوسط', 'RAM (7B)': '~4.5 GB', 'فقدان الجودة': '1-3% (متوازن)', 'متى تختار': 'الافتراضي — جودة أفضل مقابل ~0.4 GB إضافية' },
@@ -1739,7 +1720,7 @@ schema: {
             { 'حجم النموذج': '7B', 'FP16': '~14 GB', 'Q8_0': '~7.7 GB', 'Q4_K_M': '~4.5 GB', 'Q3_K_S': '~3.3 GB' },
             { 'حجم النموذج': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8.5 GB', 'Q3_K_S': '~6 GB' },
             { 'حجم النموذج': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { 'حجم النموذج': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { 'حجم النموذج': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['حجم النموذج', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-es.svg',
@@ -1768,9 +1749,9 @@ schema: {
             { 'VRAM لديك': '4–6 GB', 'أفضل تكميم': 'Q3_K_S أو Q4_K_M', 'حجم النموذج': '3B، 7B (Q4) | 7B (Q3)', 'الجودة': 'فقدان 5–10% (Q3) | 1–3% (Q4)' },
             { 'VRAM لديك': '6–8 GB', 'أفضل تكميم': 'Q4_K_M (موصى به)', 'حجم النموذج': '7B أصلي', 'الجودة': 'فقدان 1–3% (غير محسوس)' },
             { 'VRAM لديك': '12–16 GB', 'أفضل تكميم': 'Q5_K_M', 'حجم النموذج': '7B، 13B أصلي', 'الجودة': 'فقدان <1% (ضئيل)' },
-            { 'VRAM لديك': '24 GB (RTX 4090)', 'أفضل تكميم': 'Q5_K_M أو Q6_K', 'حجم النموذج': '13B، 32B أصلي | Q4 + تفريغ لـ 70B', 'الجودة': 'لا يُذكر <0.5%' },
-            { 'VRAM لديك': '32 GB (RTX 5090)', 'أفضل تكميم': 'Q5_K_M، Q6_K أو Q8_0', 'حجم النموذج': '70B بصيغة Q4 (35 GB)، Q5 (43 GB)', 'الجودة': 'فقدان 0–2%' },
-            { 'VRAM لديك': '48+ GB (2× RTX 4090)', 'أفضل تكميم': 'Q5_K_M أو Q8_0', 'حجم النموذج': '70B أصلي بتقسيم الطبقات', 'الجودة': 'لا يُذكر <0.5%' },
+            { 'VRAM لديك': '24 GB (RTX 4090)', 'أفضل تكميم': 'Q8_0 (حتى 13B) أو Q4/Q5 (32B)', 'حجم النموذج': '13B، 32B بصيغة Q4/Q5 | 70B Q4 + تفريغ', 'الجودة': 'فقدان <1% (ضئيل)' },
+            { 'VRAM لديك': '32 GB (RTX 5090)', 'أفضل تكميم': 'Q8_0 (حتى 13B) أو Q5/Q6 (32B)', 'حجم النموذج': '32B أصلي | 70B Q4 (~43 GB) يحتاج تفريغاً', 'الجودة': 'فقدان <1% (ضئيل)' },
+            { 'VRAM لديك': '48+ GB (2× RTX 4090)', 'أفضل تكميم': 'Q4_K_M', 'حجم النموذج': '70B Q4 (~43 GB) بتقسيم الطبقات', 'الجودة': 'فقدان 1–3%' },
           ],
           columns: ['VRAM لديك', 'أفضل تكميم', 'حجم النموذج', 'الجودة'],
           items: [
@@ -1798,10 +1779,10 @@ schema: {
           title: 'التفريغ: RAM في CPU كفائض',
           content: [
             '**عندما تمتلئ VRAM، يمكن للنماذج تفريغ (نقل) الطبقات إلى RAM النظام.** يقايض التفريغ السرعة بالسعة.',
-            'السيناريو: تشغيل نموذج 70B Q4 على RTX 4090 (24 GB). يحتاج النموذج 35 GB. مع التفريغ، يعمل بسرعة ~5-10 رموز/ث (80% نحو RAM).',
+            'السيناريو: تشغيل Llama 3.3 70B Q4 على RTX 4090 (24 GB). يبلغ ملف النموذج نحو 43 GB، فيذهب نحو 19 GB أو أكثر (أكثر من 40%) إلى RAM النظام، ويكون التوليد أبطأ بكثير من العمل على GPU وحده.',
             'التفريغ ملاذ أخير — يجعل الاستدلال غير عملي. استخدمه فقط للمعالجة الدفعية دون اتصال أو للتجريب.',
           ],
-          codeBlock: '# Ollama: enable offloading\nexport OLLAMA_NUM_GPU=0  # Disable GPU (force CPU)\nollama run llama3.3:70b\n\n# vLLM: enable CPU offload (partial)\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --gpu-memory-utilization 0.7 \\\n  --cpu-offload-gb 10  # Offload 10GB to RAM',
+          codeBlock: '# يقسّم Ollama النموذج بين GPU وRAM تلقائياً\nollama run llama3.3:70b\nollama ps   # يعرض العمود PROCESSOR توزيع CPU/GPU\n\n# حدّد عدد طبقات GPU بنفسك داخل "ollama run"\n/set parameter num_gpu 20\n\n# llama.cpp: يحدد -ngl عدد الطبقات المحمّلة على GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -1814,7 +1795,7 @@ schema: {
             '- مع تقسيم: نصف أوزان النموذج في كل GPU. تعتمد سرعة الاستدلال على المحرك وعلى الربط بين البطاقتين؛ لم تختبر PromptQuorum هذا الإعداد.',
             'تقسيم الطبقات عملي لعمليات نشر الإنتاج وشفاف للمستخدم.',
           ],
-          codeBlock: '# vLLM: automatic tensor parallelism\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2  # Split across 2 GPUs\n\n# llama.cpp: multi-GPU support\nollama run llama3.3:70b  # Auto-detects and splits across GPUs',
+          codeBlock: '# vLLM: توزيع نموذج 4 بت (AWQ) على 2 GPU\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: تُوزَّع الطبقات على كل وحدات GPU الظاهرة\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -1836,12 +1817,12 @@ schema: {
           content: [
             '**تأتي أفضل النتائج من دمج التقنيات الثلاث.** راجع [دليل متطلبات VRAM](/ar/local-llms/how-much-vram-local-llm) للتخطيط الخاص بالعتاد.',
             '**السيناريو 1: 70B على RTX 4090 واحدة (24 GB)**',
-            '- كمّم إلى Q4 (35 GB ← 18 GB)',
-            '- استخدم التفريغ للـ 6 GB المتبقية (إلى RAM النظام)',
-            '- النتيجة: ~8-10 رموز/ث (بطيء لكنه يعمل)',
+            '- كمّم إلى Q4 (نحو 43 GB)',
+            '- فرّغ نحو 19 GB أو أكثر إلى RAM النظام',
+            '- النتيجة: يعمل، لكنه أبطأ بكثير من GPU وحده (لم تقسه PromptQuorum)',
             '**السيناريو 2: 70B على 2× RTX 4090**',
-            '- كمّم إلى Q5 (43.75 GB)',
-            '- استخدم تقسيم الطبقات عبر 2 GPU (22 GB لكل منها)',
+            '- كمّم إلى Q4 (نحو 43 GB)',
+            '- استخدم تقسيم الطبقات على 2 GPU (نحو 22 GB لكل منهما، مع هامش ضئيل للسياق)',
             '- النتيجة: لم تختبر PromptQuorum السرعة',
           ],
         },
@@ -1850,7 +1831,7 @@ schema: {
           title: 'ما هي مقايضات الأداء؟',
           content: '**تقايض كل تقنية تقليل VRAM بعقوبات السرعة.** للتكميم تأثير ضئيل؛ يسبب التفريغ تباطؤاً بـ 5–10×؛ ويضيف تقسيم الطبقات ~5% عبئاً.',
           rows: [
-            { 'التقنية': 'التكميم (Q4)', 'VRAM موفّرة': '50%', 'تأثير السرعة': 'لا يوجد (±5%)', 'تأثير الجودة': 'طفيف' },
+            { 'التقنية': 'التكميم (Q4)', 'VRAM موفّرة': '70-75%', 'تأثير السرعة': 'لا يوجد (±5%)', 'تأثير الجودة': 'طفيف' },
             { 'التقنية': 'التفريغ (RAM في CPU)', 'VRAM موفّرة': '60-80%', 'تأثير السرعة': 'أبطأ بـ 5-10×', 'تأثير الجودة': 'لا يوجد' },
             { 'التقنية': 'تقسيم الطبقات (2 GPU)', 'VRAM موفّرة': 'غير متاح (يتيح نماذج أكبر)', 'تأثير السرعة': 'أبطأ بـ 5-10%', 'تأثير الجودة': 'لا يوجد' },
             { 'التقنية': 'التكميم + التفريغ', 'VRAM موفّرة': '75-90%', 'تأثير السرعة': 'أبطأ بـ 3-5×', 'تأثير الجودة': 'طفيف' },
@@ -1862,13 +1843,13 @@ schema: {
           title: 'Mac Studio M5 Ultra: 70B أصلي دون تفريغ',
           content: [
             '**يشغّل Mac Studio بمعالج M5 Ultra (يبدأ من $5,499 مع 96 GB ذاكرة موحدة، ويصل إلى 512 GB) نموذج Llama 3.3 70B بصيغة Q4 بشكل أصلي — دون تفريغ، دون تقسيم طبقات.**',
-            'جدّدت Apple تشكيلة Mac Studio في 25 أغسطس 2026 بمعالجين: M5 Max ($2,499، حتى 128 GB ذاكرة موحدة، حتى 614 GB/ث وفق مواصفات Apple الرسمية) وM5 Ultra ($5,499 بدءاً من 96 GB وحتى 512 GB، بسرعة تصل إلى 1.2 TB/ث وفق مواصفات Apple). يحل الاثنان محل جيل M2 Ultra السابق (192 GB كحد أقصى، ~800 GB/ث). لا يزال التفريغ إلى RAM DDR5 النظام محدوداً بـ ~90 GB/ث -- وهذه الفجوة في عرض النطاق هي سبب تفوق الذاكرة الموحدة على التفريغ في نماذج بحجم 70B.',
+            'جدّدت Apple تشكيلة Mac Studio في 25 أغسطس 2026 بمعالجين: M5 Max ($2,499، حتى 128 GB ذاكرة موحدة، حتى 614 GB/ث وفق مواصفات Apple الرسمية) وM5 Ultra ($5,499 بدءاً من 96 GB وحتى 512 GB، بسرعة تصل إلى 1.2 TB/ث وفق مواصفات Apple). يحل M5 Max محل M4 Max، ويحل M5 Ultra محل M3 Ultra (حتى 512 GB). لا يزال التفريغ إلى RAM DDR5 النظام محدوداً بـ ~90 GB/ث -- وهذه الفجوة في عرض النطاق هي سبب تفوق الذاكرة الموحدة على التفريغ في نماذج بحجم 70B.',
             'حدّد إعلان Apple تاريخ 22 سبتمبر 2026 موعداً لشحن معظم التشكيلات وأواخر أكتوبر 2026 لتشكيلة M5 Ultra بسعة 512 GB. لم تختبر PromptQuorum هذا العتاد، لذلك تُحذف أرقام الرموز في الثانية للمعالجين الجديدين.',
           ],
           rows: [
-            { 'الإعداد': '1× RTX 4090 + تفريغ', 'النموذج': 'Llama 3.3 70B Q4', 'السرعة': '5–10 رموز/ث', 'التعقيد': 'متوسط' },
-            { 'الإعداد': '2× RTX 4090 تقسيم طبقات', 'النموذج': 'Llama 3.3 70B Q5', 'السرعة': 'غير مقيسة', 'التعقيد': 'مرتفع' },
-            { 'الإعداد': '1× RTX 5090 (32 GB)', 'النموذج': 'Llama 3.3 70B Q4', 'السرعة': '10–12 رمز/ث', 'التعقيد': 'منخفض' },
+            { 'الإعداد': '1× RTX 4090 + تفريغ', 'النموذج': 'Llama 3.3 70B Q4', 'السرعة': 'غير مقيسة', 'التعقيد': 'متوسط' },
+            { 'الإعداد': '2× RTX 4090 تقسيم طبقات', 'النموذج': 'Llama 3.3 70B Q4', 'السرعة': 'غير مقيسة', 'التعقيد': 'مرتفع' },
+            { 'الإعداد': '1× RTX 5090 (32 GB) + تفريغ', 'النموذج': 'Llama 3.3 70B Q4', 'السرعة': 'غير مقيسة', 'التعقيد': 'متوسط' },
             { 'الإعداد': 'Mac Studio M5 Ultra (96 GB+)', 'النموذج': 'Llama 3.3 70B Q4', 'السرعة': 'لم يُختبر بعد', 'التعقيد': 'منخفض (توصيل وتشغيل)' },
           ],
           columns: ['الإعداد', 'النموذج', 'السرعة', 'التعقيد'],
@@ -1970,7 +1951,7 @@ schema: {
             },
             {
               q: 'ما الفرق بين Q4_K_M وQ4_K_S؟',
-              a: 'كلاهما تكميم بـ 4 بت، لكن K_M (متوسط) وK_S (صغير) يختلفان في تخصيص الذاكرة لكل كتلة تكميم. تستخدم Q4_K_M بيانات وصفية أكثر لإعادة بناء جودة أفضل — عادةً 4.5-5 GB لنموذج 7B. Q4_K_S أكثر عنفاً — توفّر 300-400 MB مقارنةً بـ K_M لكن بفقدان جودة 3-5%. استخدم Q4_K_M ما لم تكن على عتاد محدود للغاية (< 4 GB من RAM).',
+              a: 'كلاهما K-quant بدقة 4 بت؛ يحافظ K_M (متوسط) على طبقات حساسة أكثر بدقة أعلى من K_S (صغير). لنموذج 7B يبلغ Q4_K_M نحو 4.5 GB وQ4_K_S نحو 4.1 GB. كقاعدة تقريبية، يبلغ فقدان الجودة الإجمالي نحو 4–6% لـ Q4_K_S مقابل 1–3% لـ Q4_K_M. استخدم Q4_K_M ما لم تكن تلك المئات القليلة من الميغابايت هي ما يحدد اتساع النموذج.',
             },
             {
               q: 'ما الفرق بين Q8_0 وQ8_K_XL؟',
@@ -1982,7 +1963,7 @@ schema: {
             },
             {
               q: 'كيف يؤثر التكميم على سرعة الاستدلال؟',
-              a: 'يزيد التكميم عادةً سرعة الاستدلال بنسبة 10-40% لأن تحميل ومعالجة أوزان 4 بت أسرع من الأعداد العشرية بـ 16 بت. يعمل نموذج 7B Q4_K_M بسرعة ~8-12 رمز/ث على CPU استهلاكي؛ نفس النموذج بـ FP16 يعمل بسرعة ~1-2 رمز/ث. مكاسب أداء GPU من التكميم أقل (أسرع بـ 5-15%) لأن وحدات GPU محسّنة بالفعل لحساب النقطة العائمة.',
+              a: 'تعمل النماذج المكمَّمة عادةً أسرع من FP16 لأن البيانات المطلوب قراءتها من الذاكرة لكل رمز أقل. مقدار الفرق يعتمد على العتاد ومحرك الاستدلال وعلى ما إذا كان النموذج يتسع بالكامل في ذاكرة GPU. لم تقس PromptQuorum هذه المقارنة، لذلك لا نذكر أي رقم.',
             },
             {
               q: 'أي مستوى تكميم يستخدمه Ollama افتراضياً؟',
@@ -1990,7 +1971,7 @@ schema: {
             },
             {
               q: 'هل يمكنني تشغيل Llama 3.3 70B على RTX 4090 واحدة؟',
-              a: 'نعم، لكن ببطء. كمّم إلى Q4 (35 GB)، فرّغ 11 GB إلى RAM النظام. توقع 5-10 رموز/ث — بطيء جداً للمحادثة في الوقت الفعلي، جيد للمعالجة الدفعية. للاستدلال العملي لـ 70B: 2× RTX 4090 بتقسيم الطبقات أو Mac Studio بمعالج M5 Ultra، الذي يستوعب النموذج بشكل أصلي في الذاكرة الموحدة (لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية).',
+              a: 'نعم، لكن ببطء. يبلغ ملف Llama 3.3 70B Q4_K_M نحو 43 GB، لذا يجب أن يبقى ما لا يقل عن 19 GB تقريباً في RAM النظام. تكون السرعة أقل بكثير من الاستدلال على GPU وحده: مناسبة للمعالجة الدفعية لا للمحادثة الفورية. البدائل: 2× RTX 4090 بتقسيم الطبقات (48 GB بهامش ضيق) أو Mac Studio بمعالج M5 Ultra الذي يستوعب النموذج في الذاكرة الموحدة (لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية).',
             },
             {
               q: 'ما الفرق بين التكميم والتفريغ؟',
@@ -1998,11 +1979,11 @@ schema: {
             },
             {
               q: 'هل يحتاج Mac Studio M5 Ultra إلى تكميم لنماذج 70B؟',
-              a: 'تكميم خفيف فقط. يبدأ Mac Studio بمعالج M5 Ultra من 96 GB ذاكرة موحدة (حتى 512 GB) ويستوعب Llama 3.3 70B بصيغة Q4 (35 GB) بشكل أصلي — دون تفريغ أو تقسيم طبقات. بصيغة Q5، لا يزال 70B يتسع (44 GB). FP16 70B (140 GB) يتسع أيضاً لكنه يعمل أبطأ. Q4 هو النقطة المثالية لسير عمل 70B على Mac Studio.',
+              a: 'نعم، لكن يكفي تكميم خفيف. يبدأ Mac Studio بمعالج M5 Ultra من 96 GB ذاكرة موحدة (حتى 512 GB) ويستوعب Llama 3.3 70B بصيغة Q4_K_M (نحو 43 GB) بشكل أصلي دون تفريغ أو تقسيم طبقات. تتسع أيضاً Q5_K_M (نحو 50 GB)، أما Q8_0 (نحو 75 GB) فهامشها ضيق على 96 GB. تحتاج FP16 (نحو 141 GB) إلى تهيئة بذاكرة أكبر.',
             },
             {
               q: 'أي مزيج من التقنيات أفضل لعتادي؟',
-              a: 'RTX 4090 واحدة (24 GB): Q4 + تفريغ لـ 70B (بطيء). Q5 أصلي لـ 32B (سريع). 2× RTX 4090 (48 GB): Q5 + تقسيم طبقات لـ 70B. RTX 5090 (32 GB): Q4 أصلي لـ 70B (10-12 رمز/ث). Mac Studio بمعالج M5 Ultra (96–512 GB): Q4 أصلي لـ 70B دون الحاجة إلى تفريغ -- لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية.',
+              a: 'RTX 4090 واحدة (24 GB): نماذج 32B بصيغة Q4 تعمل بشكل أصلي؛ أما 70B Q4 فتحتاج تفريغاً وتكون بطيئة. 2× RTX 4090 (48 GB): Q4 مع تقسيم الطبقات لـ 70B (بهامش ضيق). RTX 5090 (32 GB): تتسع 32B بشكل أصلي؛ و70B Q4 (نحو 43 GB) ما زالت تحتاج تفريغاً. Mac Studio بمعالج M5 Ultra (96–512 GB): ‏70B Q4 بشكل أصلي دون تفريغ؛ لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية.',
             },
             {
               q: 'هل IQ4_XS أفضل من Q4_K_M؟',
@@ -2089,7 +2070,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'نموذج 7B', 'description': 'FP16: 14 GB من RAM. Q4_K_M: 4.5 GB من RAM. التوفير: 68%. يعمل بـ 8 GB من RAM.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'نموذج 13B', 'description': 'FP16: 26 GB من RAM. Q4_K_M: 8.5 GB من RAM. التوفير: 67%. يعمل بـ 16 GB من RAM.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'نموذج 34B', 'description': 'FP16: 68 GB من RAM. Q4_K_M: 22 GB من RAM. التوفير: 68%. يعمل بـ 32 GB من RAM.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'نموذج 70B', 'description': 'FP16: 140 GB من RAM. Q4_K_M: 40 GB من RAM. التوفير: 71%. يعمل بـ 48 GB من RAM.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'نموذج 70B', 'description': 'FP16: 140 GB من RAM. Q4_K_M: 43 GB من RAM. التوفير: 69%. يعمل بـ 64 GB من RAM.' },
         ],
       },
       faqSchema: {
@@ -2157,7 +2138,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'ما الفرق بين Q4_K_M وQ4_K_S؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'كلاهما تكميم بـ 4 بت، لكن K_M (متوسط) وK_S (صغير) يختلفان في البيانات الوصفية لكل كتلة تكميم. تستخدم Q4_K_M بيانات وصفية أكثر لإعادة بناء جودة أفضل — عادةً 4.5-5 GB لنموذج 7B. توفّر Q4_K_S 300-400 MB لكن بفقدان جودة إضافي 3-5%. استخدم Q4_K_M ما لم تكن RAM لديك أقل من 4 GB.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'كلاهما K-quant بدقة 4 بت؛ يحافظ K_M (متوسط) على طبقات حساسة أكثر بدقة أعلى من K_S (صغير). لنموذج 7B يبلغ Q4_K_M نحو 4.5 GB وQ4_K_S نحو 4.1 GB. كقاعدة تقريبية، يبلغ فقدان الجودة الإجمالي نحو 4–6% لـ Q4_K_S مقابل 1–3% لـ Q4_K_M. استخدم Q4_K_M ما لم تكن تلك المئات القليلة من الميغابايت هي ما يحدد اتساع النموذج.' },
           },
           {
             '@type': 'Question',
@@ -2177,12 +2158,12 @@ schema: {
           {
             '@type': 'Question',
             'name': 'كيف يؤثر التكميم على سرعة الاستدلال؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'يزيد التكميم عادةً سرعة الاستدلال بنسبة 10-40% لأن تحميل ومعالجة أوزان 4 بت أسرع من الأعداد العشرية بـ 16 بت. يعمل نموذج 7B Q4_K_M بسرعة 8-12 رمز/ث على CPU استهلاكي؛ نفس النموذج بـ FP16 يعمل بسرعة 1-2 رمز/ث. مكاسب GPU أقل — عادةً 5-15% — إذ إن وحدات GPU محسّنة بالفعل لحساب النقطة العائمة.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'تعمل النماذج المكمَّمة عادةً أسرع من FP16 لأن البيانات المطلوب قراءتها من الذاكرة لكل رمز أقل. مقدار الفرق يعتمد على العتاد ومحرك الاستدلال وعلى ما إذا كان النموذج يتسع بالكامل في ذاكرة GPU. لم تقس PromptQuorum هذه المقارنة، لذلك لا نذكر أي رقم.' },
           },
           {
             '@type': 'Question',
             'name': 'هل يمكنني تشغيل Llama 3.3 70B على RTX 4090 واحدة؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم، لكن ببطء. كمّم إلى Q4 (35 GB)، فرّغ 11 GB إلى RAM النظام. توقع 5-10 رموز/ث — بطيء جداً للمحادثة في الوقت الفعلي، جيد للمعالجة الدفعية. للاستدلال العملي لـ 70B: 2× RTX 4090 بتقسيم الطبقات أو Mac Studio بمعالج M5 Ultra، الذي يستوعب النموذج بشكل أصلي في الذاكرة الموحدة (لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم، لكن ببطء. يبلغ ملف Llama 3.3 70B Q4_K_M نحو 43 GB، لذا يجب أن يبقى ما لا يقل عن 19 GB تقريباً في RAM النظام. تكون السرعة أقل بكثير من الاستدلال على GPU وحده: مناسبة للمعالجة الدفعية لا للمحادثة الفورية. البدائل: 2× RTX 4090 بتقسيم الطبقات (48 GB بهامش ضيق) أو Mac Studio بمعالج M5 Ultra الذي يستوعب النموذج في الذاكرة الموحدة (لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية).' },
           },
           {
             '@type': 'Question',
@@ -2192,12 +2173,12 @@ schema: {
           {
             '@type': 'Question',
             'name': 'هل يحتاج Mac Studio M5 Ultra إلى تكميم لنماذج 70B؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'تكميم خفيف فقط. تحتوي 192 GB من الذاكرة الموحدة على Llama 3.3 70B بصيغة Q4 (35 GB) بشكل أصلي — دون تفريغ أو تقسيم طبقات. بصيغة Q5، لا يزال 70B يتسع (44 GB). FP16 70B (140 GB) يتسع أيضاً لكنه يعمل أبطأ. Q4 هو النقطة المثالية لسير عمل 70B على Mac Studio.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'نعم، لكن يكفي تكميم خفيف. يبدأ Mac Studio بمعالج M5 Ultra من 96 GB ذاكرة موحدة (حتى 512 GB) ويستوعب Llama 3.3 70B بصيغة Q4_K_M (نحو 43 GB) بشكل أصلي دون تفريغ أو تقسيم طبقات. تتسع أيضاً Q5_K_M (نحو 50 GB)، أما Q8_0 (نحو 75 GB) فهامشها ضيق على 96 GB. تحتاج FP16 (نحو 141 GB) إلى تهيئة بذاكرة أكبر.' },
           },
           {
             '@type': 'Question',
             'name': 'أي مزيج من التقنيات أفضل لعتادي؟',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 واحدة (24 GB): Q4 + تفريغ لـ 70B (بطيء). Q5 أصلي لـ 32B (سريع). 2× RTX 4090 (48 GB): Q5 + تقسيم طبقات لـ 70B. RTX 5090 (32 GB): Q4 أصلي لـ 70B (10-12 رمز/ث). Mac Studio بمعالج M5 Ultra (96–512 GB): Q4 أصلي لـ 70B دون الحاجة إلى تفريغ -- لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 واحدة (24 GB): نماذج 32B بصيغة Q4 تعمل بشكل أصلي؛ أما 70B Q4 فتحتاج تفريغاً وتكون بطيئة. 2× RTX 4090 (48 GB): Q4 مع تقسيم الطبقات لـ 70B (بهامش ضيق). RTX 5090 (32 GB): تتسع 32B بشكل أصلي؛ و70B Q4 (نحو 43 GB) ما زالت تحتاج تفريغاً. Mac Studio بمعالج M5 Ultra (96–512 GB): ‏70B Q4 بشكل أصلي دون تفريغ؛ لم تختبر PromptQuorum هذا المعالج، لذلك لا نذكر أي رقم للرموز في الثانية.' },
           },
           {
             '@type': 'Question',
@@ -2241,7 +2222,6 @@ schema: {
       seoTitle: 'Q4_K_M vs Q4_0 vs Q8_0: quantização de LLM explicada (2026)',
       intro: 'Guia completo para escolher a quantização de LLM certa para seu hardware: Q4_K_M para 6–8 GB de VRAM, Q5_K_M para 16 GB, Q8_0 para 24+ GB. Inclui o formato GGUF explicado, detalhamento da perda de qualidade por nível de quantização e técnicas avançadas (CPU offloading e layer splitting multi-GPU). Aprenda a executar Llama 3.3 70B na RTX 4090 via offloading, 2× RTX 4090 via layer splitting ou Mac Studio com M5 Ultra nativamente. O guia agora inclui comparações diretas Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M e Q8_0 vs Q8_K_XL. Atualizado em agosto de 2026.',
       metaDescription: 'Q4_K_M vs Q4_0, Q4_K_S, Q4_K_XL e Q8_0 vs Q8_K_XL: bits, VRAM por 7B, perda de qualidade e qual quant GGUF escolher para a sua VRAM em 2026.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-pt.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -2327,7 +2307,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': 'Modelo 7B', 'description': 'FP16: 14 GB de RAM. Q4_K_M: 4,5 GB de RAM. Economia: 68%. Roda com 8 GB de RAM.' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Modelo 13B', 'description': 'FP16: 26 GB de RAM. Q4_K_M: 8,5 GB de RAM. Economia: 67%. Roda com 16 GB de RAM.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Modelo 34B', 'description': 'FP16: 68 GB de RAM. Q4_K_M: 22 GB de RAM. Economia: 68%. Roda com 32 GB de RAM.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'Modelo 70B', 'description': 'FP16: 140 GB de RAM. Q4_K_M: 40 GB de RAM. Economia: 71%. Roda com 48 GB de RAM.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'Modelo 70B', 'description': 'FP16: 140 GB de RAM. Q4_K_M: 43 GB de RAM. Economia: 69%. Roda com 64 GB de RAM.' },
         ],
       },
       faqSchema: {
@@ -2395,7 +2375,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Qual é a diferença entre Q4_K_M e Q4_K_S?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ambas são quantização de 4 bits, mas K_M (Medium) e K_S (Small) diferem nos metadados por bloco de quantização. Q4_K_M usa mais metadados para melhor reconstrução de qualidade — normalmente 4,5–5 GB para um modelo 7B. Q4_K_S economiza 300–400 MB, mas com 3–5% de perda de qualidade adicional. Use Q4_K_M a menos que sua RAM seja inferior a 4 GB.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ambos são K-quants de 4 bits; o K_M (Medium) mantém mais camadas sensíveis em precisão mais alta que o K_S (Small). Em um modelo 7B, o Q4_K_M tem cerca de 4,5 GB e o Q4_K_S cerca de 4,1 GB. Como regra prática, a perda total de qualidade é de cerca de 4–6% no Q4_K_S contra 1–3% no Q4_K_M. Use Q4_K_M, a menos que essas poucas centenas de megabytes decidam se o modelo cabe.' },
           },
           {
             '@type': 'Question',
@@ -2410,7 +2390,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Como a quantização afeta a velocidade de inferência?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'A quantização normalmente aumenta a velocidade de inferência em 10–40% porque carregar e processar pesos de 4 bits é mais rápido do que floats de 16 bits. Um modelo 7B Q4_K_M roda a 8–12 tokens/s em uma CPU de consumo; o mesmo modelo em FP16 roda a 1–2 tokens/s.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Modelos quantizados costumam ser mais rápidos que FP16 porque há menos dados para ler da memória a cada token. Quanto mais depende do hardware, do runtime e de o modelo caber inteiro na memória da GPU. A PromptQuorum não mediu essa comparação, por isso não há número.' },
           },
           {
             '@type': 'Question',
@@ -2420,7 +2400,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Posso executar Llama 3.3 70B em uma única RTX 4090?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim, mas lentamente. Quantize para Q4 (35 GB), faça offloading de 11 GB para RAM do sistema. Espere 5-10 tok/s. Para inferência prática de 70B: 2× RTX 4090 com layer splitting ou Mac Studio com M5 Ultra, que comporta o modelo nativamente em memória unificada (a PromptQuorum não testou esse chip, por isso não há número de tok/s).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim, mas lentamente. O arquivo do Llama 3.3 70B Q4_K_M tem cerca de 43 GB, então pelo menos uns 19 GB precisam ficar na RAM do sistema. A velocidade fica muito abaixo da inferência só na GPU: serve para processamento em lote, não para chat em tempo real. Alternativas: 2× RTX 4090 com layer splitting (48 GB, muito justo) ou Mac Studio com M5 Ultra, que comporta o modelo em memória unificada (a PromptQuorum não testou esse chip, por isso não há número de tok/s).' },
           },
           {
             '@type': 'Question',
@@ -2430,12 +2410,12 @@ schema: {
           {
             '@type': 'Question',
             'name': 'O Mac Studio M5 Ultra precisa de quantização para modelos de 70B?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Apenas quantização leve. O Mac Studio com M5 Ultra parte de 96 GB de memória unificada (até 512 GB) e comporta o Llama 3.3 70B em Q4 (35 GB) nativamente — sem offloading nem layer splitting. Q4 é o ponto ideal para workflows de 70B no Mac Studio.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Sim, mas basta uma quantização leve. O Mac Studio com M5 Ultra parte de 96 GB de memória unificada (até 512 GB) e comporta o Llama 3.3 70B em Q4_K_M (cerca de 43 GB) nativamente, sem offloading nem layer splitting. O Q5_K_M (cerca de 50 GB) também cabe, e o Q8_0 (cerca de 75 GB) fica apertado em 96 GB. O FP16 (cerca de 141 GB) precisa de uma configuração com mais memória.' },
           },
           {
             '@type': 'Question',
             'name': 'Qual combinação de técnicas é melhor para meu hardware?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 única (24 GB): Q4 + offloading para 70B (lento). Q5 nativo para 32B (rápido). 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B. RTX 5090 (32 GB): Q4 nativo para 70B (10-12 tok/s). Mac Studio com M5 Ultra (96–512 GB): Q4 nativo para 70B, sem necessidade de offloading -- a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'RTX 4090 única (24 GB): 32B em Q4 cabe nativamente; 70B Q4 exige offloading e fica lento. 2× RTX 4090 (48 GB): Q4 com layer splitting para 70B (muito justo). RTX 5090 (32 GB): 32B cabe nativamente; 70B Q4 (cerca de 43 GB) ainda precisa de offloading. Mac Studio com M5 Ultra (96–512 GB): 70B Q4 nativo sem offloading; a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
           },
           {
             '@type': 'Question',
@@ -2515,8 +2495,6 @@ schema: {
             { 'Nível': 'Q8_0', 'Bits': '8', 'RAM (7B)': '~7,7 GB', 'Perda de qualidade': 'Insignificante', 'Quando usar': '16+ GB de RAM, máxima qualidade' },
           ],
           columns: ['Nível', 'Bits', 'RAM (7B)', 'Perda de qualidade', 'Quando usar'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-pt.webp',
-          imageCaption: 'Níveis de quantização comparados: de Q2_K (maior compressão) a Q8_0 (maior qualidade). Q4_K_M é o padrão recomendado para a maioria dos usuários.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -2562,7 +2540,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S: K-quant Médio vs Pequeno',
-          content: '**Q4_K_M e Q4_K_S são ambos K-quants de 4 bits; a diferença é quantas camadas permanecem em precisão mais alta. Q4_K_M (Médio) mantém mais camadas sensíveis em 6 bits, enquanto Q4_K_S (Pequeno) empurra mais pesos para 4 bits para economizar ~0,3–0,4 GB em um modelo 7B.** Medido no llama.cpp, Q4_K_S adiciona cerca de +0,11 de perplexidade em 7B contra +0,05 do Q4_K_M — aproximadamente 3–5% a mais de perda de qualidade. Escolha Q4_K_S apenas quando esses poucos megabytes decidem se o modelo cabe na VRAM.',
+          content: '**Q4_K_M e Q4_K_S são ambos K-quants de 4 bits; a diferença é quantas camadas permanecem em precisão mais alta. Q4_K_M (Médio) mantém mais camadas sensíveis em 6 bits, enquanto Q4_K_S (Pequeno) empurra mais pesos para 4 bits para economizar ~0,3–0,4 GB em um modelo 7B.** Medido no llama.cpp, Q4_K_S adiciona cerca de +0,11 de perplexidade em 7B contra +0,05 do Q4_K_M (como regra prática: cerca de 4–6% de perda total contra 1–3% do Q4_K_M). Escolha Q4_K_S apenas quando esses poucos megabytes decidem se o modelo cabe na VRAM.',
           rows: [
             { 'Formato': 'Q4_K_S', 'Variante': 'Pequeno', 'RAM (7B)': '~4,1 GB', 'Perda de qualidade': '~4–6% (pequena mas real)', 'Quando usar': 'Precisa de ~0,4 GB para caber na VRAM' },
             { 'Formato': 'Q4_K_M', 'Variante': 'Médio', 'RAM (7B)': '~4,5 GB', 'Perda de qualidade': '1–3% (equilibrado)', 'Quando usar': 'Padrão — melhor qualidade por ~0,4 GB a mais' },
@@ -2620,7 +2598,7 @@ schema: {
             { 'Tamanho do modelo': '7B', 'FP16': '~14 GB', 'Q8_0': '~7,7 GB', 'Q4_K_M': '~4,5 GB', 'Q3_K_S': '~3,3 GB' },
             { 'Tamanho do modelo': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8,5 GB', 'Q3_K_S': '~6 GB' },
             { 'Tamanho do modelo': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { 'Tamanho do modelo': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { 'Tamanho do modelo': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['Tamanho do modelo', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
         },
@@ -2657,9 +2635,9 @@ schema: {
             { 'Sua VRAM': '4–6 GB', 'Melhor quantização': 'Q3_K_S ou Q4_K_M', 'Tamanho do modelo': '3B, 7B (Q4) | 7B (Q3)', 'Qualidade': '5–10% de perda (Q3) | 1–3% (Q4)' },
             { 'Sua VRAM': '6–8 GB', 'Melhor quantização': 'Q4_K_M (recomendado)', 'Tamanho do modelo': '7B nativo', 'Qualidade': '1–3% de perda (imperceptível)' },
             { 'Sua VRAM': '12–16 GB', 'Melhor quantização': 'Q5_K_M', 'Tamanho do modelo': '7B, 13B nativo', 'Qualidade': '<1% de perda (mínima)' },
-            { 'Sua VRAM': '24 GB (RTX 4090)', 'Melhor quantização': 'Q5_K_M ou Q6_K', 'Tamanho do modelo': '13B, 32B nativo | Q4 + offload para 70B', 'Qualidade': 'Insignificante <0,5%' },
-            { 'Sua VRAM': '32 GB (RTX 5090)', 'Melhor quantização': 'Q5_K_M, Q6_K ou Q8_0', 'Tamanho do modelo': '70B em Q4 (35 GB), Q5 (43 GB)', 'Qualidade': '0–2% de perda' },
-            { 'Sua VRAM': '48+ GB (2× RTX 4090)', 'Melhor quantização': 'Q5_K_M ou Q8_0', 'Tamanho do modelo': '70B nativo com layer splitting', 'Qualidade': 'Insignificante <0,5%' },
+            { 'Sua VRAM': '24 GB (RTX 4090)', 'Melhor quantização': 'Q8_0 (até 13B) ou Q4/Q5 (32B)', 'Tamanho do modelo': '13B, 32B em Q4/Q5 | 70B Q4 + offload', 'Qualidade': '<1% de perda (mínima)' },
+            { 'Sua VRAM': '32 GB (RTX 5090)', 'Melhor quantização': 'Q8_0 (até 13B) ou Q5/Q6 (32B)', 'Tamanho do modelo': '32B nativo | 70B Q4 (~43 GB) exige offload', 'Qualidade': '<1% de perda (mínima)' },
+            { 'Sua VRAM': '48+ GB (2× RTX 4090)', 'Melhor quantização': 'Q4_K_M', 'Tamanho do modelo': '70B Q4 (~43 GB) com layer splitting', 'Qualidade': '1–3% de perda' },
           ],
           columns: ['Sua VRAM', 'Melhor quantização', 'Tamanho do modelo', 'Qualidade'],
         },
@@ -2681,10 +2659,10 @@ schema: {
           title: 'Offloading: RAM da CPU como extravasamento',
           content: [
             '**Quando a VRAM está cheia, os modelos podem fazer offloading (mover) camadas para a RAM do sistema.** O offloading troca velocidade por capacidade.',
-            'Cenário: Executar modelo 70B Q4 na RTX 4090 (24 GB). O modelo precisa de 35 GB. Com offloading, execute a ~5-10 tokens/s (80% para RAM).',
+            'Cenário: executar o Llama 3.3 70B Q4 em uma RTX 4090 (24 GB). O arquivo do modelo tem cerca de 43 GB, então uns 19 GB ou mais (mais de 40%) vão para a RAM do sistema, e a geração fica muito mais lenta que só na GPU.',
             'O offloading é último recurso — torna a inferência impraticável. Use apenas para processamento em batch offline ou experimentação.',
           ],
-          codeBlock: '# Ollama: habilitar offloading\nexport OLLAMA_NUM_GPU=0  # Desabilitar GPU (forçar CPU)\nollama run llama3.3:70b\n\n# vLLM: habilitar offload de CPU (parcial)\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --gpu-memory-utilization 0.7 \\\n  --cpu-offload-gb 10  # Mover 10GB para RAM',
+          codeBlock: '# O Ollama divide o modelo entre GPU e RAM automaticamente\nollama run llama3.3:70b\nollama ps   # a coluna PROCESSOR mostra a divisão CPU/GPU\n\n# defina o número de camadas na GPU, dentro do "ollama run"\n/set parameter num_gpu 20\n\n# llama.cpp: -ngl define quantas camadas vão para a GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -2697,7 +2675,7 @@ schema: {
             '- Com splitting: Metade dos pesos do modelo em cada GPU. A velocidade de inferência depende do motor e da interconexão; a PromptQuorum não testou essa configuração.',
             'O layer splitting é prático para deploys em produção e é transparente para o usuário.',
           ],
-          codeBlock: '# vLLM: paralelismo tensor automático\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2  # Dividir entre 2 GPUs\n\n# llama.cpp: suporte multi-GPU\nollama run llama3.3:70b  # Detecta e divide automaticamente entre GPUs',
+          codeBlock: '# vLLM: divida um modelo de 4 bits (AWQ) entre 2 GPUs\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: as camadas são divididas entre todas as GPUs visíveis\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -2717,12 +2695,12 @@ schema: {
           content: [
             '**Os melhores resultados vêm da combinação das três técnicas.**',
             '**Cenário 1: 70B em uma única RTX 4090 (24 GB)**',
-            '- Quantize para Q4 (35 GB → 18 GB)',
-            '- Use offloading para os 6 GB restantes (para RAM do sistema)',
-            '- Resultado: ~8-10 tokens/s (lento, mas funciona)',
+            '- Quantize para Q4 (cerca de 43 GB)',
+            '- Faça offload de uns 19 GB ou mais para a RAM do sistema',
+            '- Resultado: funciona, mas muito mais lento que só na GPU (não medido pela PromptQuorum)',
             '**Cenário 2: 70B em 2× RTX 4090**',
-            '- Quantize para Q5 (43,75 GB)',
-            '- Use layer splitting entre 2 GPUs (22 GB cada)',
+            '- Quantize para Q4 (cerca de 43 GB)',
+            '- Use layer splitting entre 2 GPUs (cerca de 22 GB cada, pouca folga para o contexto)',
             '- Resultado: velocidade não testada pela PromptQuorum',
           ],
         },
@@ -2731,7 +2709,7 @@ schema: {
           title: 'Quais são os trade-offs de desempenho?',
           content: '**Cada técnica troca redução de VRAM por penalidades de velocidade.** A quantização tem impacto mínimo; o offloading causa lentidão de 5–10×; o layer splitting adiciona ~5% de overhead.',
           rows: [
-            { 'Técnica': 'Quantização (Q4)', 'VRAM economizada': '50%', 'Impacto na velocidade': 'Nenhum (±5%)', 'Impacto na qualidade': 'Menor' },
+            { 'Técnica': 'Quantização (Q4)', 'VRAM economizada': '70-75%', 'Impacto na velocidade': 'Nenhum (±5%)', 'Impacto na qualidade': 'Menor' },
             { 'Técnica': 'Offloading (RAM CPU)', 'VRAM economizada': '60-80%', 'Impacto na velocidade': '5-10× mais lento', 'Impacto na qualidade': 'Nenhum' },
             { 'Técnica': 'Layer splitting (2 GPUs)', 'VRAM economizada': 'N/A (permite modelos maiores)', 'Impacto na velocidade': '5-10% mais lento', 'Impacto na qualidade': 'Nenhum' },
             { 'Técnica': 'Quantização + Offloading', 'VRAM economizada': '75-90%', 'Impacto na velocidade': '3-5× mais lento', 'Impacto na qualidade': 'Menor' },
@@ -2743,13 +2721,13 @@ schema: {
           title: 'Mac Studio M5 Ultra: 70B nativo sem offloading',
           content: [
             '**O Mac Studio com M5 Ultra (a partir de $5.499, 96 GB de memória unificada de série, até 512 GB) executa Llama 3.3 70B em Q4 nativamente — sem offloading, sem layer splitting necessário.**',
-            'A Apple renovou a linha Mac Studio em 25 de agosto de 2026 com dois chips: M5 Max ($2.499, até 128 GB de memória unificada, até 614 GB/s de largura de banda segundo as especificações publicadas pela Apple) e M5 Ultra ($5.499 a partir de 96 GB, até 512 GB, até 1.2 TB/s de largura de banda segundo a Apple). Ambos substituem a geração anterior M2 Ultra (192 GB máx., ~800 GB/s). O offloading de RAM DDR5 do sistema continua limitado a ~90 GB/s -- essa diferença de largura de banda é o motivo pelo qual a memória unificada supera o offloading em modelos na escala de 70B.',
+            'A Apple renovou a linha Mac Studio em 25 de agosto de 2026 com dois chips: M5 Max ($2.499, até 128 GB de memória unificada, até 614 GB/s de largura de banda segundo as especificações publicadas pela Apple) e M5 Ultra ($5.499 a partir de 96 GB, até 512 GB, até 1.2 TB/s de largura de banda segundo a Apple). O M5 Max substitui o M4 Max, e o M5 Ultra substitui o M3 Ultra (até 512 GB). O offloading de RAM DDR5 do sistema continua limitado a ~90 GB/s -- essa diferença de largura de banda é o motivo pelo qual a memória unificada supera o offloading em modelos na escala de 70B.',
             'O anúncio da Apple indicou 22 de setembro de 2026 como data de envio da maioria das configurações e o final de outubro de 2026 para a configuração de 512 GB do M5 Ultra. A PromptQuorum não testou esse hardware, por isso os números de tokens por segundo são omitidos para os chips novos.',
           ],
           rows: [
-            { 'Setup': '1× RTX 4090 + offloading', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': '5–10 tok/s', 'Complexidade': 'Média' },
-            { 'Setup': '2× RTX 4090 layer split', 'Modelo': 'Llama 3.3 70B Q5', 'Velocidade': 'Não medido', 'Complexidade': 'Alta' },
-            { 'Setup': '1× RTX 5090 (32 GB)', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': '10–12 tok/s', 'Complexidade': 'Baixa' },
+            { 'Setup': '1× RTX 4090 + offloading', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': 'Não medido', 'Complexidade': 'Média' },
+            { 'Setup': '2× RTX 4090 layer split', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': 'Não medido', 'Complexidade': 'Alta' },
+            { 'Setup': '1× RTX 5090 (32 GB) + offloading', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': 'Não medido', 'Complexidade': 'Média' },
             { 'Setup': 'Mac Studio M5 Ultra (96 GB+)', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': 'Ainda não avaliado', 'Complexidade': 'Baixa (plug & play)' },
           ],
           columns: ['Setup', 'Modelo', 'Velocidade', 'Complexidade'],
@@ -2830,15 +2808,15 @@ schema: {
             { q: 'Qual é a diferença entre Q4_K_M e Q4_0?', a: 'Q4_K_M e Q4_0 são ambas quantização de 4 bits, mas usam algoritmos diferentes. Q4_0 é o formato uniforme de 4 bits original do llama.cpp inicial. Q4_K_M é um K-Quant introduzido em 2023 — agrupa os pesos em blocos e aplica precisão mista dentro de cada bloco, recuperando 5-8% de qualidade com o mesmo tamanho de RAM. Quando você vir ambos no Hugging Face, escolha sempre Q4_K_M. Q4_0 existe apenas por compatibilidade legada.' },
             { q: 'Há diferença de qualidade entre modelos Q4_K_M de diferentes provedores no Hugging Face?', a: 'O algoritmo de quantização é padronizado no llama.cpp, então quantizações Q4_K_M do mesmo modelo base devem ser quase idênticas independentemente de quem criou o arquivo GGUF. No entanto, alguns provedores aplicam ajustes adicionais (quantização imatrix) que melhoram a qualidade. Arquivos descritos como quantizados com "imat" ou "importance matrix" costumam ter qualidade maior no mesmo número de bits.' },
             { q: 'O que é quantização imatrix?', a: 'A quantização imatrix (matriz de importância) usa dados de calibração para atribuir níveis de precisão diferentes a pesos diferentes, com base na importância deles para a saída do modelo. Pesos que mais afetam as previsões são quantizados com mais bits; pesos menos importantes usam menos bits. Resultado: melhor qualidade no mesmo número de bits em comparação com a quantização uniforme. A documentação de quantização do llama.cpp indica que um arquivo imatrix adequado pode minimizar a perda de precisão da quantização.' },
-            { q: 'Qual é a diferença entre Q4_K_M e Q4_K_S?', a: 'Ambas são quantização de 4 bits, mas K_M (Medium) e K_S (Small) diferem na alocação de memória por bloco de quantização. Q4_K_M usa mais metadados para uma melhor reconstrução de qualidade — normalmente 4,5–5 GB para um modelo 7B. Q4_K_S é mais agressivo — economiza 300–400 MB comparado ao K_M, mas com 3–5% de perda de qualidade. Use Q4_K_M a menos que esteja em hardware extremamente limitado (< 4 GB de RAM).' },
+            { q: 'Qual é a diferença entre Q4_K_M e Q4_K_S?', a: 'Ambos são K-quants de 4 bits; o K_M (Medium) mantém mais camadas sensíveis em precisão mais alta que o K_S (Small). Em um modelo 7B, o Q4_K_M tem cerca de 4,5 GB e o Q4_K_S cerca de 4,1 GB. Como regra prática, a perda total de qualidade é de cerca de 4–6% no Q4_K_S contra 1–3% no Q4_K_M. Use Q4_K_M, a menos que essas poucas centenas de megabytes decidam se o modelo cabe.' },
             { q: 'Qual é a diferença entre Q8_0 e Q8_K_XL?', a: 'Q8_0 é a quantização de 8 bits padrão do llama.cpp — cada peso em 8 bits, cerca de 7,7 GB para um modelo 7B, menos de 0,5% de perda de qualidade em relação ao FP16. Q8_K_XL não é um tipo nativo do llama.cpp; é uma variante GGUF "Dynamic" da Unsloth que mantém uma base de 8 bits, mas faz upcast das camadas mais sensíveis (embeddings, atenção, saída) para 16 bits, aproximando a qualidade do FP16 completo com um tamanho de arquivo ligeiramente maior. O Q8_0 já é efetivamente sem perdas para a maioria dos usuários, então o Q8_K_XL só ajuda se você precisar da última fração de percentual de precisão e tiver VRAM de sobra. Os tamanhos de arquivo variam por modelo — verifique o tamanho no LM Studio ou no Hugging Face antes de baixar.' },
             { q: 'Posso alternar entre níveis de quantização sem baixar o modelo novamente?', a: 'Não — alternar entre níveis de quantização exige baixar um arquivo GGUF diferente ou re-quantizar o modelo base você mesmo. Uma vez que um modelo é quantizado para Q4_K_M, você não pode convertê-lo de volta para Q5_K_M sem o modelo FP16 original. A maioria dos usuários baixa arquivos GGUF pré-quantizados do Hugging Face para o nível de quantização desejado.' },
-            { q: 'Como a quantização afeta a velocidade de inferência?', a: 'A quantização normalmente aumenta a velocidade de inferência em 10–40% porque carregar e processar pesos de 4 bits é mais rápido do que floats de 16 bits. Um modelo 7B Q4_K_M roda a ~8–12 tok/s em uma CPU de consumo; o mesmo modelo em FP16 roda a ~1–2 tok/s. O ganho de desempenho na GPU com a quantização é menor (5–15% mais rápido) porque as GPUs já são otimizadas para aritmética de ponto flutuante.' },
+            { q: 'Como a quantização afeta a velocidade de inferência?', a: 'Modelos quantizados costumam ser mais rápidos que FP16 porque há menos dados para ler da memória a cada token. Quanto mais depende do hardware, do runtime e de o modelo caber inteiro na memória da GPU. A PromptQuorum não mediu essa comparação, por isso não há número.' },
             { q: 'Qual nível de quantização o Ollama usa por padrão?', a: 'A maioria dos modelos da biblioteca do Ollama usa Q4_K_M por padrão, mas nem todos: o padrão do `gpt-oss:20b`, por exemplo, usa MXFP4 e tem cerca de 14 GB. Quando você executa `ollama pull llama3.1:8b`, está baixando a variante Q4_K_M. Esse padrão equilibra bem qualidade e requisitos de RAM para a maioria dos usuários. Para baixar uma quantização diferente, adicione a tag: `ollama pull llama3.1:8b-instruct-q5_K_M` ou `ollama pull llama3.1:8b-instruct-q8_0`.' },
-            { q: 'Posso executar Llama 3.3 70B em uma única RTX 4090?', a: 'Sim, mas lentamente. Quantize para Q4 (35 GB), faça offloading de 11 GB para RAM do sistema. Espere 5-10 tok/s — lento demais para chat em tempo real, bom para processamento em batch. Para inferência prática de 70B: 2× RTX 4090 com layer splitting ou Mac Studio com M5 Ultra, que comporta o modelo nativamente em memória unificada (a PromptQuorum não testou esse chip, por isso não há número de tok/s).' },
+            { q: 'Posso executar Llama 3.3 70B em uma única RTX 4090?', a: 'Sim, mas lentamente. O arquivo do Llama 3.3 70B Q4_K_M tem cerca de 43 GB, então pelo menos uns 19 GB precisam ficar na RAM do sistema. A velocidade fica muito abaixo da inferência só na GPU: serve para processamento em lote, não para chat em tempo real. Alternativas: 2× RTX 4090 com layer splitting (48 GB, muito justo) ou Mac Studio com M5 Ultra, que comporta o modelo em memória unificada (a PromptQuorum não testou esse chip, por isso não há número de tok/s).' },
             { q: 'Qual é a diferença entre quantização e offloading?', a: 'A quantização reduz permanentemente a precisão dos pesos do modelo (FP16 → Q4), reduzindo o arquivo do modelo. O offloading move camadas do modelo da VRAM para a RAM do sistema em tempo de execução. A quantização tem impacto mínimo na qualidade (±5%); o offloading causa degradação de velocidade de 5–10×. Use a quantização primeiro, o offloading como último recurso.' },
-            { q: 'O Mac Studio M5 Ultra precisa de quantização para modelos de 70B?', a: 'Apenas quantização leve. O Mac Studio com M5 Ultra parte de 96 GB de memória unificada (até 512 GB) e comporta o Llama 3.3 70B em Q4 (35 GB) nativamente — sem offloading nem layer splitting. Em Q5, o 70B ainda cabe (44 GB). O FP16 70B (140 GB) também cabe, mas roda mais devagar. Q4 é o ponto ideal para workflows de 70B no Mac Studio.' },
-            { q: 'Qual combinação de técnicas é melhor para meu hardware?', a: 'RTX 4090 única (24 GB): Q4 + offloading para 70B (lento). Q5 nativo para 32B (rápido). 2× RTX 4090 (48 GB): Q5 + layer splitting para 70B. RTX 5090 (32 GB): Q4 nativo para 70B (10-12 tok/s). Mac Studio com M5 Ultra (96–512 GB): Q4 nativo para 70B, sem necessidade de offloading -- a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
+            { q: 'O Mac Studio M5 Ultra precisa de quantização para modelos de 70B?', a: 'Sim, mas basta uma quantização leve. O Mac Studio com M5 Ultra parte de 96 GB de memória unificada (até 512 GB) e comporta o Llama 3.3 70B em Q4_K_M (cerca de 43 GB) nativamente, sem offloading nem layer splitting. O Q5_K_M (cerca de 50 GB) também cabe, e o Q8_0 (cerca de 75 GB) fica apertado em 96 GB. O FP16 (cerca de 141 GB) precisa de uma configuração com mais memória.' },
+            { q: 'Qual combinação de técnicas é melhor para meu hardware?', a: 'RTX 4090 única (24 GB): 32B em Q4 cabe nativamente; 70B Q4 exige offloading e fica lento. 2× RTX 4090 (48 GB): Q4 com layer splitting para 70B (muito justo). RTX 5090 (32 GB): 32B cabe nativamente; 70B Q4 (cerca de 43 GB) ainda precisa de offloading. Mac Studio com M5 Ultra (96–512 GB): 70B Q4 nativo sem offloading; a PromptQuorum não testou esse chip, por isso não há número de tok/s.' },
             {
               q: 'O IQ4_XS é melhor que o Q4_K_M?',
               a: 'O IQ4_XS é menor, não necessariamente melhor: na tabela do Llama 3.1 8B do llama.cpp ele ocupa 4.17 GiB contra 4.58 GiB do Q4_K_M. Essa tabela traz tamanho e velocidade, mas nenhum número de qualidade; por isso meça perplexidade ou divergência KL no seu próprio modelo antes de trocar. Se o Q4_K_M cabe na sua VRAM, fique com ele. Fonte: [README do llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
@@ -2892,7 +2870,6 @@ schema: {
       seoTitle: 'LLM-Quantisierung: Q4_K_M, Q8_0 und Q4_0 erklärt',
       intro: 'Vollständiger Leitfaden zur Wahl der richtigen LLM-Quantisierung für Ihre Hardware: Q4_K_M für 6–8 GB VRAM, Q5_K_M für 16 GB, Q8_0 für 24+ GB. Umfasst GGUF-Format erklärt, Qualitätsverlust-Aufschlüsselung nach Quantisierungsstufe und erweiterte Techniken (CPU-Offloading und Multi-GPU-Layer-Splitting). Erfahren Sie, wie Sie Llama 3.3 70B auf RTX 4090 via Offloading, 2× RTX 4090 via Layer Splitting oder Mac Studio mit M5 Ultra nativ ausführen. Der Leitfaden enthält jetzt Direktvergleiche von Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M und Q8_0 vs Q8_K_XL. Aktualisiert im August 2026.',
       metaDescription: 'LLM-Quantisierung erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Qualitäts-Kompromiss und Vergleich von Q4_K_S, Q4_K_XL, Q5_K_M und Q8_0 nach VRAM.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-de.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -2980,8 +2957,6 @@ schema: {
             { 'Ebene': 'Q8_0', 'Bits': '8', 'RAM (7B)': '~7,7 GB', 'Qualitätsverlust': 'Vernachlässigbar', 'Verwendung': '16+ GB RAM, maximale Qualität' },
           ],
           columns: ['Ebene', 'Bits', 'RAM (7B)', 'Qualitätsverlust', 'Verwendung'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-de.webp',
-          imageCaption: 'Quantisierungsstufen im Vergleich: von Q2_K (höchste Komprimierung) bis Q8_0 (höchste Qualität). Q4_K_M ist der empfohlene Standard für die meisten Benutzer.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -3027,7 +3002,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S: Medium vs Small K-Quant',
-          content: '**Q4_K_M und Q4_K_S sind beide 4-Bit-K-Quants; der Unterschied liegt darin, wie viele Schichten mit höherer Präzision bleiben. Q4_K_M (Medium) behält mehr empfindliche Schichten mit 6 Bit, während Q4_K_S (Small) mehr Gewichte auf 4 Bit drückt, um bei einem 7B-Modell ~0,3–0,4 GB zu sparen.** Auf llama.cpp gemessen, fügt Q4_K_S bei 7B etwa +0,11 Perplexity hinzu, gegenüber +0,05 bei Q4_K_M — also rund 3–5% mehr Qualitätsverlust. Wählen Sie Q4_K_S nur, wenn diese wenigen hundert Megabyte darüber entscheiden, ob das Modell in den VRAM passt.',
+          content: '**Q4_K_M und Q4_K_S sind beide 4-Bit-K-Quants; der Unterschied liegt darin, wie viele Schichten mit höherer Präzision bleiben. Q4_K_M (Medium) behält mehr empfindliche Schichten mit 6 Bit, während Q4_K_S (Small) mehr Gewichte auf 4 Bit drückt, um bei einem 7B-Modell ~0,3–0,4 GB zu sparen.** Auf llama.cpp gemessen, fügt Q4_K_S bei 7B etwa +0,11 Perplexity hinzu, gegenüber +0,05 bei Q4_K_M (Faustregel: insgesamt etwa 4–6% Verlust gegenüber 1–3% bei Q4_K_M). Wählen Sie Q4_K_S nur, wenn diese wenigen hundert Megabyte darüber entscheiden, ob das Modell in den VRAM passt.',
           rows: [
             { 'Format': 'Q4_K_S', 'Variante': 'Small', 'RAM (7B)': '~4.1 GB', 'Qualitätsverlust': '~4–6% (klein, aber real)', 'Wählen wenn': '~0,4 GB nötig, um in VRAM zu passen' },
             { 'Format': 'Q4_K_M', 'Variante': 'Medium', 'RAM (7B)': '~4.5 GB', 'Qualitätsverlust': '1–3% (ausgewogen)', 'Wählen wenn': 'Standard — bessere Qualität für ~0,4 GB mehr' },
@@ -3088,7 +3063,7 @@ schema: {
             { 'Modellgröße': '7B', 'FP16': '~14 GB', 'Q8_0': '~7,7 GB', 'Q4_K_M': '~4,5 GB', 'Q3_K_S': '~3,3 GB' },
             { 'Modellgröße': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8,5 GB', 'Q3_K_S': '~6 GB' },
             { 'Modellgröße': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { 'Modellgröße': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { 'Modellgröße': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['Modellgröße', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-de.svg',
@@ -3117,9 +3092,9 @@ schema: {
             { 'Ihr VRAM': '4–6 GB', 'Beste Quantisierung': 'Q3_K_S oder Q4_K_M', 'Modellgröße': '3B, 7B (Q4) | 7B (Q3)', 'Qualität': '5–10% Verlust (Q3) | 1–3% (Q4)' },
             { 'Ihr VRAM': '6–8 GB', 'Beste Quantisierung': 'Q4_K_M (empfohlen)', 'Modellgröße': '7B nativ', 'Qualität': '1–3% Verlust (kaum wahrnehmbar)' },
             { 'Ihr VRAM': '12–16 GB', 'Beste Quantisierung': 'Q5_K_M', 'Modellgröße': '7B, 13B nativ', 'Qualität': '<1% Verlust (minimal)' },
-            { 'Ihr VRAM': '24 GB (RTX 4090)', 'Beste Quantisierung': 'Q5_K_M oder Q6_K', 'Modellgröße': '13B, 32B nativ | Q4 + Offload für 70B', 'Qualität': 'Vernachlässigbar <0,5%' },
-            { 'Ihr VRAM': '32 GB (RTX 5090)', 'Beste Quantisierung': 'Q5_K_M, Q6_K oder Q8_0', 'Modellgröße': '70B bei Q4 (35 GB), Q5 (43 GB)', 'Qualität': '0–2% Verlust' },
-            { 'Ihr VRAM': '48+ GB (2× RTX 4090)', 'Beste Quantisierung': 'Q5_K_M oder Q8_0', 'Modellgröße': '70B nativ mit Layer Splitting', 'Qualität': 'Vernachlässigbar <0,5%' },
+            { 'Ihr VRAM': '24 GB (RTX 4090)', 'Beste Quantisierung': 'Q8_0 (bis 13B) oder Q4/Q5 (32B)', 'Modellgröße': '13B, 32B bei Q4/Q5 | 70B Q4 + Offload', 'Qualität': '<1% Verlust (minimal)' },
+            { 'Ihr VRAM': '32 GB (RTX 5090)', 'Beste Quantisierung': 'Q8_0 (bis 13B) oder Q5/Q6 (32B)', 'Modellgröße': '32B nativ | 70B Q4 (~43 GB) braucht Offload', 'Qualität': '<1% Verlust (minimal)' },
+            { 'Ihr VRAM': '48+ GB (2× RTX 4090)', 'Beste Quantisierung': 'Q4_K_M', 'Modellgröße': '70B Q4 (~43 GB) mit Layer Splitting', 'Qualität': '1–3% Verlust' },
           ],
           columns: ['Ihr VRAM', 'Beste Quantisierung', 'Modellgröße', 'Qualität'],
           items: [
@@ -3147,9 +3122,9 @@ schema: {
           title: 'Offloading: CPU-RAM als VRAM-Erweiterung nutzen',
           content: [
             '**Offloading verschiebt einen Teil der Modellgewichte vom GPU-VRAM in den System-RAM, wenn das Modell nicht vollständig in den VRAM passt.** Die GPU berechnet weiterhin die aktivsten Schichten; der Prozessor übernimmt den Rest.',
-            'Auf einer RTX 4090 (24 GB VRAM) mit 64 GB System-RAM kann Llama 3.3 70B Q4_K_M (~40 GB) per Offloading ausgeführt werden: ca. 24 GB in VRAM, ca. 16 GB im System-RAM. Die Geschwindigkeit sinkt auf 5-10 Tokens/Sek. (gegenüber 40-50 Tokens/Sek. bei vollständiger GPU-Last), ist aber für viele Batch-Anwendungsfälle ausreichend.',
+            'Auf einer RTX 4090 (24 GB VRAM) mit 64 GB System-RAM lässt sich Llama 3.3 70B Q4_K_M (etwa 43 GB) per Offloading ausführen: bis zu 24 GB im VRAM, mindestens rund 19 GB im System-RAM. Die Geschwindigkeit liegt weit unter reiner GPU-Inferenz, reicht aber für manche Batch-Aufgaben.',
           ],
-          codeBlock: 'ollama run llama3.3:70b\n# Ollama verwaltet Offloading automatisch basierend auf verfügbarem VRAM\n\n# Explizites GPU-Layer-Offloading mit llama.cpp:\n./llama-server -m llama-3.3-70b-q4_k_m.gguf --n-gpu-layers 40 --port 8080\n# --n-gpu-layers steuert, wie viele Schichten in VRAM geladen werden\n# Restliche Schichten werden auf die CPU ausgelagert',
+          codeBlock: '# Ollama verteilt ein Modell automatisch auf GPU und RAM\nollama run llama3.3:70b\nollama ps   # die Spalte PROCESSOR zeigt die CPU/GPU-Aufteilung\n\n# Zahl der GPU-Schichten selbst setzen, innerhalb von "ollama run"\n/set parameter num_gpu 20\n\n# llama.cpp: -ngl legt fest, wie viele Schichten auf die GPU kommen\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -3157,9 +3132,9 @@ schema: {
           title: 'Layer Splitting: Modellgewichte auf mehrere GPUs aufteilen',
           content: [
             '**Layer Splitting verteilt Modellschichten über mehrere GPUs und ermöglicht so Inference mit Modellen, die den VRAM einer einzelnen GPU überschreiten.** Zwei RTX 4090 mit je 24 GB ergeben kombinierte 48 GB VRAM.',
-            'Für Llama 3.3 70B Q5_K_M (~47 GB) über zwei RTX 4090: Schichten 0-39 auf GPU 0, Schichten 40-79 auf GPU 1. Das ist schneller als Offloading (Tempo von PromptQuorum nicht getestet), erfordert aber NVLink oder PCIe-x16-Bandbreite zwischen den GPUs.',
+            'Für Llama 3.3 70B Q4_K_M (etwa 43 GB) über zwei RTX 4090: Die Schichten werden auf beide GPUs verteilt, für Kontext bleibt wenig Platz. Das ist schneller als Offloading (Tempo von PromptQuorum nicht getestet), braucht aber ausreichend PCIe-Bandbreite zwischen den GPUs.',
           ],
-          codeBlock: '# vLLM mit Tensor Parallelismus über 2 GPUs:\npython -m vllm.entrypoints.openai.api_server \\\n  --model meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2 \\\n  --port 8000\n\n# llama.cpp mit expliziter GPU-Schichtenverteilung:\n./llama-server \\\n  -m llama-3.3-70b-q5_k_m.gguf \\\n  --n-gpu-layers 80 \\\n  --split-mode row \\\n  --main-gpu 0',
+          codeBlock: '# vLLM: ein 4-Bit-Modell (AWQ) auf 2 GPUs verteilen\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: Schichten werden auf alle sichtbaren GPUs verteilt\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -3180,8 +3155,8 @@ schema: {
           title: 'Hybrider Ansatz: Quantisierung + Offloading + Layer Splitting kombinieren',
           content: 'Die stärkste Konfiguration kombiniert alle drei Techniken. Drei typische Szenarien:',
           items: [
-            '**Einzelne RTX 4090 + Offloading**: Llama 3.3 70B Q4_K_M läuft mit 24 GB VRAM + 16 GB System-RAM. Ideal für gelegentliche 70B-Nutzung ohne Multi-GPU-Aufwand. 5-10 Tokens/Sek.',
-            '**2× RTX 4090 Layer Split**: Llama 3.3 70B Q5_K_M passt vollständig in den VRAM (48 GB kombiniert). Keine Offloading-Verlangsamung. Tempo von PromptQuorum nicht getestet. Erfordert NVLink-Setup oder ausreichend PCIe-Bandbreite.',
+            '**Einzelne RTX 4090 + Offloading**: Llama 3.3 70B Q4_K_M (etwa 43 GB) läuft mit 24 GB VRAM plus mindestens rund 19 GB System-RAM. Für gelegentliche 70B-Nutzung ohne Multi-GPU-Aufwand, aber deutlich langsamer als reine GPU-Inferenz.',
+            '**2× RTX 4090 Layer Split**: Llama 3.3 70B Q4_K_M (etwa 43 GB) passt knapp in den VRAM (48 GB kombiniert), mit wenig Platz für Kontext. Tempo von PromptQuorum nicht getestet. Erfordert ausreichend PCIe-Bandbreite.',
             '**Mac Studio mit M5 Ultra**: Nativer 70B-Betrieb mit 96-512 GB Unified Memory -- kein Offloading erforderlich. PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben; die geringe Systemkomplexität bleibt.',
           ],
         },
@@ -3205,9 +3180,9 @@ schema: {
             'Apple nannte in der Ankündigung den 22. September 2026 als Liefertermin der meisten Konfigurationen und Ende Oktober 2026 für die 512-GB-Konfiguration des M5 Ultra. PromptQuorum hat diese Hardware nicht getestet, daher werden für die neuen Chips keine Tokens-pro-Sekunde-Werte angegeben.',
           ],
           rows: [
-            { 'Setup': '1× RTX 4090 + Offloading', 'Modell': 'Llama 3.3 70B Q4', 'Geschwindigkeit': '5-10 Tok/Sek', 'Komplexität': 'Mittel' },
-            { 'Setup': '2× RTX 4090 Layer Split', 'Modell': 'Llama 3.3 70B Q5', 'Geschwindigkeit': 'Nicht gemessen', 'Komplexität': 'Hoch' },
-            { 'Setup': '1× RTX 5090 (32 GB)', 'Modell': 'Llama 3.3 70B Q4', 'Geschwindigkeit': '10-12 Tok/Sek', 'Komplexität': 'Niedrig' },
+            { 'Setup': '1× RTX 4090 + Offloading', 'Modell': 'Llama 3.3 70B Q4', 'Geschwindigkeit': 'Nicht gemessen', 'Komplexität': 'Mittel' },
+            { 'Setup': '2× RTX 4090 Layer Split', 'Modell': 'Llama 3.3 70B Q4', 'Geschwindigkeit': 'Nicht gemessen', 'Komplexität': 'Hoch' },
+            { 'Setup': '1× RTX 5090 (32 GB) + Offloading', 'Modell': 'Llama 3.3 70B Q4', 'Geschwindigkeit': 'Nicht gemessen', 'Komplexität': 'Mittel' },
             { 'Setup': 'Mac Studio M5 Ultra (ab 96 GB)', 'Modell': 'Llama 3.3 70B Q4', 'Geschwindigkeit': 'Noch nicht getestet', 'Komplexität': 'Niedrig' },
           ],
           columns: ['Setup', 'Modell', 'Geschwindigkeit', 'Komplexität'],
@@ -3307,7 +3282,7 @@ schema: {
             },
             {
               q: 'Was ist der Unterschied zwischen Q4_K_M und Q4_K_S?',
-              a: 'Beide sind 4-Bit-Quantisierung, aber K_M (Medium) und K_S (Small) unterscheiden sich in der Speicherzuweisung pro Quantisierungsblock. Q4_K_M verwendet mehr Metadaten für bessere Qualitätsrekonstruktion -- typischerweise 4,5-5 GB für ein 7B-Modell. Q4_K_S ist aggressiver -- spart 300-400 MB im Vergleich zu K_M, aber mit 3-5% Qualitätsverlust. Verwenden Sie Q4_K_M, es sei denn, Sie befinden sich auf äußerst eingeschränkter Hardware (< 4 GB RAM).',
+              a: 'Beide sind 4-Bit-K-Quants; K_M (Medium) hält mehr empfindliche Schichten mit höherer Präzision als K_S (Small). Bei einem 7B-Modell ist Q4_K_M etwa 4,5 GB groß, Q4_K_S etwa 4,1 GB. Als Faustregel liegt der gesamte Qualitätsverlust bei Q4_K_S bei etwa 4–6%, bei Q4_K_M bei 1–3%. Nehmen Sie Q4_K_M, außer wenn diese wenigen hundert Megabyte darüber entscheiden, ob das Modell passt.',
             },
             {
               q: 'Was ist der Unterschied zwischen Q8_0 und Q8_K_XL?',
@@ -3319,7 +3294,7 @@ schema: {
             },
             {
               q: 'Wie beeinflusst Quantisierung die Inference-Geschwindigkeit?',
-              a: 'Quantisierung erhöht typischerweise die Inference-Geschwindigkeit um 10-40%, da das Laden und Verarbeiten von 4-Bit-Gewichten schneller ist als 16-Bit-Floats. Ein Q4_K_M 7B-Modell läuft mit ~8-12 tok/s auf einer Consumer-CPU; das gleiche Modell bei FP16 läuft mit ~1-2 tok/s. GPU-Leistungsgewinn durch Quantisierung ist kleiner (5-15% schneller), weil GPUs bereits für Float-Arithmetik optimiert sind.',
+              a: 'Quantisierte Modelle laufen meist schneller als FP16, weil pro Token weniger Daten aus dem Speicher gelesen werden müssen. Wie viel schneller, hängt von Hardware, Laufzeitumgebung und davon ab, ob das Modell ganz in den GPU-Speicher passt. PromptQuorum hat diesen Vergleich nicht gemessen und nennt daher keinen Wert.',
             },
             {
               q: 'Welche Quantisierungsstufe verwendet Ollama standardmäßig?',
@@ -3335,7 +3310,7 @@ schema: {
             },
             {
               q: 'Kann ich Llama 3.3 70B auf einer einzelnen RTX 4090 ausführen?',
-              a: 'Ja, aber langsam. Quantisieren Sie auf Q4 (35 GB) und lagern Sie 11 GB in den System-RAM aus. Rechnen Sie mit 5-10 Tokens/Sek. – zu langsam für Echtzeit-Chat, ausreichend für Stapelverarbeitung. Für praktikable 70B-Inferenz: 2× RTX 4090 mit Layer Splitting oder Mac Studio mit M5 Ultra, der das Modell nativ im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).',
+              a: 'Ja, aber langsam. Die Datei von Llama 3.3 70B Q4_K_M ist etwa 43 GB groß, mindestens rund 19 GB müssen also im System-RAM liegen. Die Geschwindigkeit liegt weit unter reiner GPU-Inferenz: ausreichend für Stapelverarbeitung, nicht für Echtzeit-Chat. Alternativen sind 2× RTX 4090 mit Layer Splitting (48 GB, sehr knapp) oder Mac Studio mit M5 Ultra, der das Modell im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).',
             },
             {
               q: 'Was ist der Unterschied zwischen Quantisierung und Offloading?',
@@ -3343,11 +3318,11 @@ schema: {
             },
             {
               q: 'Benötigt Mac Studio M5 Ultra Quantisierung für 70B-Modelle?',
-              a: 'Nein -- Mac Studio mit M5 Ultra bietet mindestens 96 GB Unified Memory (bis zu 512 GB) und läuft Llama 3.3 70B bei FP16 (140 GB) oder Q4_K_M nativ. Kein Offloading erforderlich, da das gesamte Modell in Unified Memory passt. Q4_K_M wird dennoch empfohlen, da die Speicherbandbreite der limitierende Faktor bleibt und Q4_K_M in früheren Mac-Studio-Generationen durchgängig schneller lief als FP16 bei gleicher Bandbreite.',
+              a: 'Ja, aber nur eine leichte. Mac Studio mit M5 Ultra bietet mindestens 96 GB Unified Memory (bis zu 512 GB) und führt Llama 3.3 70B bei Q4_K_M (etwa 43 GB) oder Q5_K_M (etwa 50 GB) ohne Offloading aus. Q8_0 (etwa 75 GB) wird auf 96 GB knapp, FP16 (etwa 141 GB) braucht eine größere Speicherkonfiguration.',
             },
             {
               q: 'Welche Technikkombination ist für meine Hardware am besten?',
-              a: 'Für 8 GB VRAM (RTX 4060 Ti): Q4_K_M für Modelle bis 7B, kein Offloading nötig. Für 16-24 GB VRAM (RTX 4090): Q4_K_M oder Q5_K_M für 7-13B nativ; für 70B Offloading mit 64 GB System-RAM. Für 2× 24 GB VRAM: Layer Splitting für 70B bei Q5_K_M Für Mac Apple Silicon: Nutzen Sie das Unified Memory direkt -- Q4_K_M für Geschwindigkeitsoptimierung.',
+              a: 'Für 8 GB VRAM (RTX 4060 Ti): Q4_K_M für Modelle bis 7B, kein Offloading nötig. Für 16-24 GB VRAM (RTX 4090): Q4_K_M oder Q5_K_M für 7-13B nativ; für 70B Offloading mit 64 GB System-RAM. Für 2× 24 GB VRAM: Layer Splitting für 70B bei Q4_K_M (knapp). Für Mac Apple Silicon: Nutzen Sie das Unified Memory direkt -- Q4_K_M für Geschwindigkeitsoptimierung.',
             },
             {
               q: 'Ist IQ4_XS besser als Q4_K_M?',
@@ -3544,7 +3519,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Wie beeinflusst Quantisierung die Inference-Geschwindigkeit?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Quantisierung erhöht typischerweise die Inference-Geschwindigkeit um 10-40%, weil 4-Bit-Gewichte schneller sind als 16-Bit-Floats.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Quantisierte Modelle laufen meist schneller als FP16, weil pro Token weniger Daten aus dem Speicher gelesen werden müssen. Wie viel schneller, hängt von Hardware, Laufzeitumgebung und davon ab, ob das Modell ganz in den GPU-Speicher passt. PromptQuorum hat diesen Vergleich nicht gemessen und nennt daher keinen Wert.' },
           },
           {
             '@type': 'Question',
@@ -3564,7 +3539,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Kann ich Llama 3.3 70B auf einer einzelnen RTX 4090 ausführen?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, aber langsam. Quantisieren Sie auf Q4 (35 GB) und lagern Sie 11 GB in den System-RAM aus. Rechnen Sie mit 5-10 Tokens/Sek. – zu langsam für Echtzeit-Chat, ausreichend für Stapelverarbeitung. Für praktikable 70B-Inferenz: 2× RTX 4090 mit Layer Splitting oder Mac Studio mit M5 Ultra, der das Modell nativ im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, aber langsam. Die Datei von Llama 3.3 70B Q4_K_M ist etwa 43 GB groß, mindestens rund 19 GB müssen also im System-RAM liegen. Die Geschwindigkeit liegt weit unter reiner GPU-Inferenz: ausreichend für Stapelverarbeitung, nicht für Echtzeit-Chat. Alternativen sind 2× RTX 4090 mit Layer Splitting (48 GB, sehr knapp) oder Mac Studio mit M5 Ultra, der das Modell im Unified Memory unterbringt (PromptQuorum hat diesen Chip nicht getestet, daher wird kein Tokens/Sek.-Wert angegeben).' },
           },
           {
             '@type': 'Question',
@@ -3574,7 +3549,7 @@ schema: {
           {
             '@type': 'Question',
             'name': 'Benötigt Mac Studio M5 Ultra Quantisierung für 70B-Modelle?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Nein -- Mac Studio mit M5 Ultra bietet mindestens 96 GB Unified Memory und führt Llama 3.3 70B nativ aus. Q4_K_M wird dennoch für bessere Geschwindigkeit empfohlen; unabhängige Tok/Sek.-Messwerte für den neuen Chip liegen noch nicht vor.' },
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja, aber nur eine leichte. Mac Studio mit M5 Ultra und 96 GB führt Llama 3.3 70B bei Q4_K_M oder Q5_K_M ohne Offloading aus; FP16 (etwa 141 GB) passt nicht in 96 GB.' },
           },
           {
             '@type': 'Question',
@@ -3624,7 +3599,6 @@ schema: {
       seoTitle: 'Q4_K_M : signification, taille et comparaison avec Q8_0',
       intro: 'Guide complet de la quantification LLM (Q4_K_M, Q5_K_M, Q8_0, GGUF) et des techniques avancées de réduction VRAM : offloading CPU et layer splitting multi-GPU. Ce guide inclut désormais des comparatifs directs Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M et Q8_0 vs Q8_K_XL. Apprenez à exécuter Llama 3.3 70B sur RTX 4090 via offloading, 2× RTX 4090 via layer splitting ou Mac Studio avec M5 Ultra nativement. La combinaison de ces techniques permet une inférence locale à l\'échelle entreprise. Mis à jour en août 2026.',
       metaDescription: 'Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif Q4_K_S, Q4_K_XL, Q5_K_M et Q8_0 selon la VRAM.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-fr.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -3714,8 +3688,6 @@ schema: {
             { 'Niveau': 'Q8_0', 'Bits': '8', 'RAM (7B)': '~7.7 GB', 'Perte de qualité': 'Négligeable', 'Utilisation': '16+ GB RAM, qualité maximale' },
           ],
           columns: ['Niveau', 'Bits', 'RAM (7B)', 'Perte de qualité', 'Utilisation'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-fr.webp',
-          imageCaption: 'Niveaux de quantification comparés : de Q2_K (compression maximale) à Q8_0 (qualité maximale). Q4_K_M est la norme recommandée pour la plupart des utilisateurs.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -3761,7 +3733,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S : K-quant moyen vs petit',
-          content: '**Q4_K_M et Q4_K_S sont deux K-quants 4 bits ; la différence tient au nombre de couches conservées en haute précision. Q4_K_M (Medium) garde davantage de couches sensibles en 6 bits, tandis que Q4_K_S (Small) pousse plus de poids en 4 bits pour économiser ~0.3–0.4 GB sur un modèle 7B.** Mesuré sur llama.cpp, Q4_K_S ajoute environ +0.11 de perplexité à 7B contre +0.05 pour Q4_K_M — soit environ 3 à 5% de perte de qualité supplémentaire. Ne choisissez Q4_K_S que lorsque ces quelques centaines de mégaoctets déterminent si le modèle tient en VRAM.',
+          content: '**Q4_K_M et Q4_K_S sont deux K-quants 4 bits ; la différence tient au nombre de couches conservées en haute précision. Q4_K_M (Medium) garde davantage de couches sensibles en 6 bits, tandis que Q4_K_S (Small) pousse plus de poids en 4 bits pour économiser ~0.3–0.4 GB sur un modèle 7B.** Mesuré sur llama.cpp, Q4_K_S ajoute environ +0.11 de perplexité à 7B contre +0.05 pour Q4_K_M (ordre de grandeur : environ 4–6% de perte totale contre 1–3% pour Q4_K_M). Ne choisissez Q4_K_S que lorsque ces quelques centaines de mégaoctets déterminent si le modèle tient en VRAM.',
           rows: [
             { 'Format': 'Q4_K_S', 'Variante': 'Small', 'RAM (7B)': '~4.1 GB', 'Perte de qualité': '~4–6% (faible mais réelle)', 'À choisir quand': 'Besoin de ~0.4 GB pour tenir en VRAM' },
             { 'Format': 'Q4_K_M', 'Variante': 'Medium', 'RAM (7B)': '~4.5 GB', 'Perte de qualité': '1–3% (équilibré)', 'À choisir quand': 'Par défaut — meilleure qualité pour ~0.4 GB de plus' },
@@ -3822,7 +3794,7 @@ schema: {
             { 'Taille du modèle': '7B', 'FP16': '~14 GB', 'Q8_0': '~7.7 GB', 'Q4_K_M': '~4.5 GB', 'Q3_K_S': '~3.3 GB' },
             { 'Taille du modèle': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8.5 GB', 'Q3_K_S': '~6 GB' },
             { 'Taille du modèle': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { 'Taille du modèle': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { 'Taille du modèle': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['Taille du modèle', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-fr.svg',
@@ -3875,9 +3847,9 @@ schema: {
           title: 'Offloading : utiliser la RAM CPU comme extension du VRAM',
           content: [
             '**L\'offloading déplace une partie des poids du modèle du VRAM GPU vers la RAM système lorsque le modèle ne tient pas entièrement en VRAM.** Le GPU continue de calculer les couches les plus actives ; le CPU prend en charge le reste.',
-            'Sur une RTX 4090 (24 GB VRAM) avec 64 GB de RAM système, Llama 3.3 70B Q4_K_M (~40 GB) peut s\'exécuter par offloading : ~24 GB en VRAM, ~16 GB en RAM système. La vitesse chute à 5-10 tokens/sec (contre 40-50 tokens/sec en charge GPU totale), suffisant pour de nombreux cas d\'usage batch.',
+            'Sur une RTX 4090 (24 GB de VRAM) avec 64 GB de RAM système, Llama 3.3 70B Q4_K_M (environ 43 GB) peut s\'exécuter par offloading : au plus 24 GB en VRAM, au moins 19 GB environ en RAM système. La vitesse reste très inférieure à une inférence entièrement sur GPU, mais suffit pour certains traitements par lots.',
           ],
-          codeBlock: 'ollama run llama3.3:70b\n# Ollama gère automatiquement l\'offloading selon le VRAM disponible\n\n# Offloading explicite avec llama.cpp :\n./llama-server -m llama-3.3-70b-q4_k_m.gguf --n-gpu-layers 40 --port 8080\n# --n-gpu-layers contrôle combien de couches sont chargées en VRAM\n# Les couches restantes sont déchargées vers le CPU',
+          codeBlock: '# Ollama répartit automatiquement le modèle entre GPU et RAM\nollama run llama3.3:70b\nollama ps   # la colonne PROCESSOR montre la répartition CPU/GPU\n\n# fixer soi-même le nombre de couches GPU, dans "ollama run"\n/set parameter num_gpu 20\n\n# llama.cpp : -ngl fixe le nombre de couches envoyées au GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -3885,9 +3857,9 @@ schema: {
           title: 'Layer splitting : répartir les poids du modèle sur plusieurs GPU',
           content: [
             '**Le layer splitting distribue les couches du modèle sur plusieurs GPU, permettant une inférence avec des modèles dépassant le VRAM d\'un seul GPU.** Deux RTX 4090 de 24 GB chacune donnent 48 GB de VRAM combinés.',
-            'Pour Llama 3.3 70B Q5_K_M (~47 GB) sur deux RTX 4090 : couches 0-39 sur GPU 0, couches 40-79 sur GPU 1. C\'est plus rapide que l\'offloading (vitesse non testée par PromptQuorum), mais nécessite NVLink ou une bande passante PCIe-x16 entre les GPU.',
+            'Pour Llama 3.3 70B Q4_K_M (environ 43 GB) sur deux RTX 4090 : les couches sont réparties entre les deux GPU, avec peu de place pour le contexte. C\'est plus rapide que l\'offloading (vitesse non testée par PromptQuorum), mais demande une bande passante PCIe suffisante entre les GPU.',
           ],
-          codeBlock: '# vLLM avec parallélisme tensoriel sur 2 GPU :\npython -m vllm.entrypoints.openai.api_server \\\n  --model meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2 \\\n  --port 8000\n\n# llama.cpp avec répartition explicite des couches GPU :\n./llama-server \\\n  -m llama-3.3-70b-q5_k_m.gguf \\\n  --n-gpu-layers 80 \\\n  --split-mode row \\\n  --main-gpu 0',
+          codeBlock: '# vLLM : répartir un modèle 4 bits (AWQ) sur 2 GPU\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp : les couches sont réparties sur tous les GPU visibles\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -3908,8 +3880,8 @@ schema: {
           title: 'Approche hybride : combiner quantification + offloading + layer splitting',
           content: 'La configuration la plus puissante combine les trois techniques. Trois scénarios typiques :',
           items: [
-            '**RTX 4090 unique + offloading** : Llama 3.3 70B Q4_K_M fonctionne avec 24 GB VRAM + 16 GB RAM système. Idéal pour une utilisation 70B occasionnelle sans configuration multi-GPU. 5-10 tokens/sec.',
-            '**2× RTX 4090 layer split** : Llama 3.3 70B Q5_K_M tient entièrement en VRAM (48 GB combinés). Pas de ralentissement par offloading. Vitesse non testée par PromptQuorum. Nécessite NVLink ou bande passante PCIe suffisante.',
+            '**RTX 4090 unique + offloading** : Llama 3.3 70B Q4_K_M (environ 43 GB) fonctionne avec 24 GB de VRAM et au moins 19 GB environ de RAM système. Pour un usage 70B occasionnel sans configuration multi-GPU, mais nettement plus lent qu\'entièrement sur GPU.',
+            '**2× RTX 4090 layer split** : Llama 3.3 70B Q4_K_M (environ 43 GB) tient de justesse en VRAM (48 GB combinés), avec peu de place pour le contexte. Vitesse non testée par PromptQuorum. Nécessite une bande passante PCIe suffisante.',
             '**Mac Studio avec M5 Ultra** : exécution native 70B avec 96-512 GB de mémoire unifiée -- pas d\'offloading requis. PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné ; la faible complexité système reste acquise.',
           ],
         },
@@ -3929,13 +3901,13 @@ schema: {
           title: 'Mac Studio M5 Ultra : 70B natif sans offloading',
           content: [
             '**Mac Studio avec M5 Ultra (à partir de 6 599 €, 96 GB de mémoire unifiée de série, jusqu\'à 512 GB) exécute Llama 3.3 70B en Q4 nativement -- aucun offloading, aucun layer splitting requis.**',
-            'Apple a renouvelé la gamme Mac Studio le 25 août 2026 avec deux puces : M5 Max (2 999 €, jusqu\'à 128 GB de mémoire unifiée, jusqu\'à 614 GB/s de bande passante selon les spécifications publiées par Apple) et M5 Ultra (à partir de 6 599 € avec 96 GB, jusqu\'à 512 GB, jusqu\'à 1,2 TB/s de bande passante selon Apple). Les deux remplacent la génération M2 Ultra précédente (192 GB max, ~800 GB/s). L\'offloading vers la RAM système DDR5 reste plafonné à ~90 GB/s -- cet écart de bande passante explique pourquoi la mémoire unifiée surpasse l\'offloading sur les modèles de la classe 70B.',
+            'Apple a renouvelé la gamme Mac Studio le 25 août 2026 avec deux puces : M5 Max (2 999 €, jusqu\'à 128 GB de mémoire unifiée, jusqu\'à 614 GB/s de bande passante selon les spécifications publiées par Apple) et M5 Ultra (à partir de 6 599 € avec 96 GB, jusqu\'à 512 GB, jusqu\'à 1,2 TB/s de bande passante selon Apple). La M5 Max remplace la M4 Max et la M5 Ultra remplace la M3 Ultra (jusqu\'à 512 GB). L\'offloading vers la RAM système DDR5 reste plafonné à ~90 GB/s -- cet écart de bande passante explique pourquoi la mémoire unifiée surpasse l\'offloading sur les modèles de la classe 70B.',
             'L\'annonce d\'Apple indiquait le 22 septembre 2026 comme date d\'expédition de la plupart des configurations et fin octobre 2026 pour la configuration 512 GB du M5 Ultra. PromptQuorum n\'a pas testé ce matériel ; les chiffres en tokens par seconde sont donc omis pour les nouvelles puces.',
           ],
           rows: [
-            { 'Configuration': '1× RTX 4090 + offloading', 'Modèle': 'Llama 3.3 70B Q4', 'Vitesse': '5-10 tok/sec', 'Complexité': 'Moyenne' },
-            { 'Configuration': '2× RTX 4090 layer split', 'Modèle': 'Llama 3.3 70B Q5', 'Vitesse': 'Non mesuré', 'Complexité': 'Élevée' },
-            { 'Configuration': '1× RTX 5090 (32 GB)', 'Modèle': 'Llama 3.3 70B Q4', 'Vitesse': '10-12 tok/sec', 'Complexité': 'Faible' },
+            { 'Configuration': '1× RTX 4090 + offloading', 'Modèle': 'Llama 3.3 70B Q4', 'Vitesse': 'Non mesuré', 'Complexité': 'Moyenne' },
+            { 'Configuration': '2× RTX 4090 layer split', 'Modèle': 'Llama 3.3 70B Q4', 'Vitesse': 'Non mesuré', 'Complexité': 'Élevée' },
+            { 'Configuration': '1× RTX 5090 (32 GB) + offloading', 'Modèle': 'Llama 3.3 70B Q4', 'Vitesse': 'Non mesuré', 'Complexité': 'Moyenne' },
             { 'Configuration': 'Mac Studio M5 Ultra (96 GB+)', 'Modèle': 'Llama 3.3 70B Q4', 'Vitesse': 'Pas encore testé', 'Complexité': 'Faible' },
           ],
           columns: ['Configuration', 'Modèle', 'Vitesse', 'Complexité'],
@@ -4003,15 +3975,15 @@ schema: {
             { q: 'Y a-t-il une différence de qualité entre les modèles Q4_K_M de différents fournisseurs sur Hugging Face ?', a: 'L\'algorithme de quantification est standardisé dans llama.cpp, donc les quantifications Q4_K_M du même modèle de base devraient être pratiquement identiques indépendamment du créateur du fichier GGUF. Cependant, certains fournisseurs appliquent des ajustements supplémentaires (quantification imatrix) qui améliorent la qualité.' },
             { q: 'Quelle est la différence entre Q4_K_M et Q4_0 ?', a: 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui récupère 5-8% de qualité à empreinte RAM égale. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' },
             { q: 'Qu\'est-ce que la quantification imatrix ?', a: 'La quantification imatrix (matrice d\'importance) utilise les données d\'étalonnage pour assigner différents niveaux de précision aux poids selon leur importance pour la sortie du modèle. Les poids qui affectent le plus les prédictions sont quantifiés avec plus de bits ; les poids moins importants utilisent moins de bits. Résultat : meilleure qualité au même nombre de bits par rapport à la quantification uniforme.' },
-            { q: 'Quelle est la différence entre Q4_K_M et Q4_K_S ?', a: 'Les deux sont une quantification 4 bits, mais K_M (Medium) et K_S (Small) diffèrent dans l\'allocation de mémoire par bloc de quantification. Q4_K_M utilise plus de métadonnées pour une meilleure reconstruction de qualité. Q4_K_S est plus agressif -- économise 300-400 MB comparé à K_M mais avec perte de qualité 3-5%.' },
+            { q: 'Quelle est la différence entre Q4_K_M et Q4_K_S ?', a: 'Les deux sont des K-quants 4 bits ; K_M (Medium) conserve plus de couches sensibles en précision supérieure que K_S (Small). Pour un modèle 7B, Q4_K_M pèse environ 4.5 GB et Q4_K_S environ 4.1 GB. En ordre de grandeur, la perte totale de qualité est d\'environ 4–6% pour Q4_K_S contre 1–3% pour Q4_K_M. Prenez Q4_K_M, sauf si ces quelques centaines de mégaoctets décident si le modèle tient.' },
             { q: 'Quelle est la différence entre Q8_0 et Q8_K_XL ?', a: 'Q8_0 est la quantification 8 bits standard de llama.cpp -- chaque poids en 8 bits, environ 7.7 GB pour un modèle 7B, moins de 0.5% de perte de qualité par rapport à FP16. Q8_K_XL n\'est pas un type natif de llama.cpp ; c\'est une variante GGUF "Dynamic" d\'Unsloth qui conserve une base 8 bits mais upcaste les couches les plus sensibles (embeddings, attention, sortie) en 16 bits, rapprochant la qualité du FP16 complet pour une taille de fichier légèrement supérieure. Q8_0 étant déjà pratiquement sans perte pour la plupart des utilisateurs, Q8_K_XL n\'aide que si vous avez besoin de la dernière fraction de pourcent de précision et disposez de VRAM en réserve. Les tailles de fichier varient selon le modèle -- vérifiez la taille dans LM Studio ou sur Hugging Face avant le téléchargement.' },
             { q: 'Puis-je basculer entre les niveaux de quantification sans retélécharger le modèle ?', a: 'Non -- basculer entre les niveaux de quantification nécessite de télécharger un fichier GGUF différent ou de re-quantifier le modèle de base vous-même. Une fois qu\'un modèle est quantifié en Q4_K_M, vous ne pouvez pas le reconvertir en Q5_K_M sans le modèle FP16 original.' },
-            { q: 'Comment la quantification affecte-t-elle la vitesse d\'inférence ?', a: 'La quantification augmente généralement la vitesse d\'inférence de 10-40% car charger et traiter les poids 4 bits est plus rapide que les flottants 16 bits. Un modèle 7B Q4_K_M s\'exécute à ~8-12 tok/s sur une CPU grand public ; le même modèle en FP16 s\'exécute à ~1-2 tok/s.' },
+            { q: 'Comment la quantification affecte-t-elle la vitesse d\'inférence ?', a: 'Les modèles quantifiés sont généralement plus rapides qu\'en FP16, car il y a moins de données à lire en mémoire pour chaque token. L\'écart dépend du matériel, du moteur d\'inférence et du fait que le modèle tienne ou non entièrement dans la mémoire du GPU. PromptQuorum n\'a pas mesuré cette comparaison, aucun chiffre n\'est donc donné.' },
             { q: 'Quel niveau de quantification Ollama utilise-t-il par défaut ?', a: 'La plupart des modèles de la bibliothèque d\'Ollama utilisent Q4_K_M par défaut, mais pas tous : la valeur par défaut de `gpt-oss:20b`, par exemple, utilise MXFP4 et pèse environ 14 GB. Lorsque vous exécutez `ollama pull llama3.1:8b`, vous téléchargez la variante Q4_K_M. Ce défaut équilibre bien la qualité et les exigences de RAM pour la plupart des utilisateurs. Pour télécharger une quantification différente, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M` ou `ollama pull llama3.1:8b-instruct-q8_0`.' },
-            { q: 'Puis-je exécuter Llama 3.3 70B sur une seule RTX 4090 ?', a: 'Oui, mais lentement. Quantifiez en Q4 (35 GB) et déchargez 11 GB dans la RAM système. Comptez 5-10 tokens/sec : trop lent pour le chat en temps réel, correct pour le traitement par lots. Pour une inférence 70B praticable : 2× RTX 4090 avec layer splitting ou Mac Studio avec M5 Ultra, qui héberge le modèle nativement en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).' },
+            { q: 'Puis-je exécuter Llama 3.3 70B sur une seule RTX 4090 ?', a: 'Oui, mais lentement. Le fichier Llama 3.3 70B Q4_K_M pèse environ 43 GB : au moins 19 GB environ doivent donc résider dans la RAM système. La vitesse reste très inférieure à une inférence entièrement sur GPU : correct pour le traitement par lots, pas pour le chat en temps réel. Alternatives : 2× RTX 4090 avec layer splitting (48 GB, très juste) ou Mac Studio avec M5 Ultra, qui héberge le modèle en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).' },
             { q: 'Quelle est la différence entre quantification et offloading ?', a: 'La quantification réduit la précision numérique des poids du modèle (FP16 → 4 bits), réduisant les besoins en mémoire de 50-75%. L\'offloading déplace des parties d\'un modèle vers la RAM système ou le CPU quand il ne tient pas en VRAM. La quantification réduit la taille totale ; l\'offloading permet d\'exécuter des modèles plus grands que le VRAM avec une perte de vitesse.' },
-            { q: 'Le Mac Studio M5 Ultra nécessite-t-il une quantification pour les modèles 70B ?', a: 'Non -- Mac Studio avec M5 Ultra, doté d\'au moins 96 GB de mémoire unifiée (jusqu\'à 512 GB), exécute Llama 3.3 70B en FP16 (140 GB) ou Q4_K_M nativement. Pas d\'offloading requis. Q4_K_M reste recommandé car la bande passante mémoire demeure le facteur limitant ; aucune mesure indépendante en tokens/sec n\'est encore disponible pour cette nouvelle puce.' },
-            { q: 'Quelle combinaison de techniques est la meilleure pour mon matériel ?', a: 'Pour 8 GB VRAM (RTX 4060 Ti) : Q4_K_M pour les modèles jusqu\'à 7B. Pour 24 GB VRAM (RTX 4090) : Q4_K_M nativement pour 7-13B ; pour 70B avec offloading et 64 GB RAM. Pour 2× 24 GB VRAM : layer splitting pour 70B en Q5_K_M. Pour Apple Silicon : utilisez la mémoire unifiée directement -- Q4_K_M pour l\'optimisation de la vitesse.' },
+            { q: 'Le Mac Studio M5 Ultra nécessite-t-il une quantification pour les modèles 70B ?', a: 'Oui, mais une quantification légère suffit. Mac Studio avec M5 Ultra, doté d\'au moins 96 GB de mémoire unifiée (jusqu\'à 512 GB), exécute Llama 3.3 70B en Q4_K_M (environ 43 GB) ou Q5_K_M (environ 50 GB) sans offloading. Q8_0 (environ 75 GB) est juste sur 96 GB et FP16 (environ 141 GB) demande une configuration avec plus de mémoire.' },
+            { q: 'Quelle combinaison de techniques est la meilleure pour mon matériel ?', a: 'Pour 8 GB de VRAM (RTX 4060 Ti) : Q4_K_M pour les modèles jusqu\'à 7B. Pour 24 GB (RTX 4090) : Q4_K_M nativement pour 7-13B et 32B ; 70B avec offloading et 64 GB de RAM. Pour 2× 24 GB : layer splitting pour 70B en Q4_K_M (très juste). Pour Apple Silicon : utilisez directement la mémoire unifiée ; Q4_K_M si vous privilégiez la vitesse.' },
             {
               q: 'IQ4_XS est-il meilleur que Q4_K_M ?',
               a: 'IQ4_XS est plus petit, pas forcément meilleur : dans le tableau Llama 3.1 8B de llama.cpp, il occupe 4.17 GiB contre 4.58 GiB pour Q4_K_M. Ce tableau donne la taille et la vitesse mais aucune mesure de qualité ; mesurez donc la perplexité ou la divergence KL sur votre propre modèle avant de changer. Si Q4_K_M tient dans votre VRAM, gardez-le. Source : [README de llama.cpp quantize](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
@@ -4224,7 +4196,7 @@ schema: {
             'name': 'Quelle est la différence entre Q4_K_M et Q4_K_S ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Les deux sont une quantification 4 bits, mais K_M (Medium) et K_S (Small) diffèrent dans l\'allocation de mémoire par bloc de quantification. Q4_K_M utilise plus de métadonnées pour une meilleure reconstruction de qualité. Q4_K_S est plus agressif -- économise 300-400 MB comparé à K_M mais avec perte de qualité 3-5%.',
+              'text': 'Les deux sont des K-quants 4 bits ; K_M (Medium) conserve plus de couches sensibles en précision supérieure que K_S (Small). Pour un modèle 7B, Q4_K_M pèse environ 4.5 GB et Q4_K_S environ 4.1 GB. En ordre de grandeur, la perte totale de qualité est d\'environ 4–6% pour Q4_K_S contre 1–3% pour Q4_K_M. Prenez Q4_K_M, sauf si ces quelques centaines de mégaoctets décident si le modèle tient.',
             },
           },
           {
@@ -4248,7 +4220,7 @@ schema: {
             'name': 'Comment la quantification affecte-t-elle la vitesse d\'inférence ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'La quantification augmente généralement la vitesse d\'inférence de 10-40% car charger et traiter les poids 4 bits est plus rapide que les flottants 16 bits. Un modèle 7B Q4_K_M s\'exécute à ~8-12 tok/s sur une CPU grand public ; le même modèle en FP16 s\'exécute à ~1-2 tok/s.',
+              'text': 'Les modèles quantifiés sont généralement plus rapides qu\'en FP16, car il y a moins de données à lire en mémoire pour chaque token. L\'écart dépend du matériel, du moteur d\'inférence et du fait que le modèle tienne ou non entièrement dans la mémoire du GPU. PromptQuorum n\'a pas mesuré cette comparaison, aucun chiffre n\'est donc donné.',
             },
           },
           {
@@ -4264,7 +4236,7 @@ schema: {
             'name': 'Puis-je exécuter Llama 3.3 70B sur une seule RTX 4090 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Oui, mais lentement. Quantifiez en Q4 (35 GB) et déchargez 11 GB dans la RAM système. Comptez 5-10 tokens/sec : trop lent pour le chat en temps réel, correct pour le traitement par lots. Pour une inférence 70B praticable : 2× RTX 4090 avec layer splitting ou Mac Studio avec M5 Ultra, qui héberge le modèle nativement en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).',
+              'text': 'Oui, mais lentement. Le fichier Llama 3.3 70B Q4_K_M pèse environ 43 GB : au moins 19 GB environ doivent donc résider dans la RAM système. La vitesse reste très inférieure à une inférence entièrement sur GPU : correct pour le traitement par lots, pas pour le chat en temps réel. Alternatives : 2× RTX 4090 avec layer splitting (48 GB, très juste) ou Mac Studio avec M5 Ultra, qui héberge le modèle en mémoire unifiée (PromptQuorum n\'a pas testé cette puce, aucun chiffre en tokens/sec n\'est donc donné).',
             },
           },
           {
@@ -4280,7 +4252,7 @@ schema: {
             'name': 'Le Mac Studio M5 Ultra nécessite-t-il une quantification pour les modèles 70B ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Non -- Mac Studio avec M5 Ultra, doté d\'au moins 96 GB de mémoire unifiée (jusqu\'à 512 GB), exécute Llama 3.3 70B en FP16 (140 GB) ou Q4_K_M nativement. Pas d\'offloading requis. Q4_K_M reste recommandé car la bande passante mémoire demeure le facteur limitant ; aucune mesure indépendante en tokens/sec n\'est encore disponible pour cette nouvelle puce.',
+              'text': 'Oui, mais une quantification légère suffit. Mac Studio avec M5 Ultra, doté d\'au moins 96 GB de mémoire unifiée (jusqu\'à 512 GB), exécute Llama 3.3 70B en Q4_K_M (environ 43 GB) ou Q5_K_M (environ 50 GB) sans offloading. Q8_0 (environ 75 GB) est juste sur 96 GB et FP16 (environ 141 GB) demande une configuration avec plus de mémoire.',
             },
           },
           {
@@ -4288,7 +4260,7 @@ schema: {
             'name': 'Quelle combinaison de techniques est la meilleure pour mon matériel ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Pour 8 GB VRAM (RTX 4060 Ti) : Q4_K_M pour les modèles jusqu\'à 7B. Pour 24 GB VRAM (RTX 4090) : Q4_K_M nativement pour 7-13B ; pour 70B avec offloading et 64 GB RAM. Pour 2× 24 GB VRAM : layer splitting pour 70B en Q5_K_M. Pour Apple Silicon : utilisez la mémoire unifiée directement -- Q4_K_M pour l\'optimisation de la vitesse.',
+              'text': 'Pour 8 GB de VRAM (RTX 4060 Ti) : Q4_K_M pour les modèles jusqu\'à 7B. Pour 24 GB (RTX 4090) : Q4_K_M nativement pour 7-13B et 32B ; 70B avec offloading et 64 GB de RAM. Pour 2× 24 GB : layer splitting pour 70B en Q4_K_M (très juste). Pour Apple Silicon : utilisez directement la mémoire unifiée ; Q4_K_M si vous privilégiez la vitesse.',
             },
           },
           {
@@ -4334,7 +4306,6 @@ schema: {
       seoTitle: 'LLM量子化とは：Q4_K_M・Q8_0の種類と選び方',
       intro: 'LLM量子化（Q4_K_M、Q5_K_M、Q8_0、GGUF）と、CPUオフロードおよびマルチGPUレイヤースプリッティングによる高度なVRAM削減技術の完全ガイド。RTX 4090でオフロードを使用したLlama 3.3 70Bの実行方法、2× RTX 4090でのレイヤースプリッティング、またはMac Studio（M5 Ultra搭載）でのネイティブ実行方法を学びます。本ガイドには直接比較（Q4_0 vs Q4_K_M、Q4_K_M vs Q4_K_S、Q8_0 vs Q4_K_M、Q8_0 vs Q8_K_XL）も含まれます。2026年8月更新。',
       metaDescription: 'LLMの量子化とは何かを解説。Q4_K_M、Q4_K_S、Q4_K_XL、Q5_K_M、Q8_0などを7BモデルのVRAM使用量と品質低下で比較し、選び方を紹介します。',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-ja.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -4424,8 +4395,6 @@ schema: {
             { 'レベル': 'Q8_0', 'ビット数': '8', 'RAM (7B)': '約7.7GB', '品質低下': '無視可能', '使用場面': 'RAM 16GB以上、最高品質を必要とする場合' },
           ],
           columns: ['レベル', 'ビット数', 'RAM (7B)', '品質低下', '使用場面'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-ja.webp',
-          imageCaption: '量子化レベルの比較：Q2_K（最高圧縮）からQ8_0（最高品質）まで。Q4_K_Mはほとんどのユーザーに推奨される標準です。',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -4471,7 +4440,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S：中（Medium）と小（Small）のK-quant',
-          content: '**Q4_K_MとQ4_K_Sはどちらも4ビットK-quantで、違いは高精度を保つレイヤー数です。Q4_K_M（Medium）は感度の高いレイヤーをより多く6ビットで保ち、Q4_K_S（Small）はより多くの重みを4ビットに寄せて7Bモデルで約0.3～0.4GB節約します。** llama.cppでの測定では、7BでQ4_K_Sは約+0.11のperplexity増加、Q4_K_Mは+0.05 — おおよそ3～5%多い品質低下です。Q4_K_Sは、その数百MBがモデルをVRAMに収められるかどうかを左右する場合にのみ選んでください。',
+          content: '**Q4_K_MとQ4_K_Sはどちらも4ビットK-quantで、違いは高精度を保つレイヤー数です。Q4_K_M（Medium）は感度の高いレイヤーをより多く6ビットで保ち、Q4_K_S（Small）はより多くの重みを4ビットに寄せて7Bモデルで約0.3～0.4GB節約します。** llama.cppでの測定では、7BでQ4_K_Sは約+0.11のperplexity増加、Q4_K_Mは+0.05（目安として、全体の品質低下はQ4_K_Mの1～3%に対して約4～6%）。Q4_K_Sは、その数百MBがモデルをVRAMに収められるかどうかを左右する場合にのみ選んでください。',
           rows: [
             { '形式': 'Q4_K_S', 'バリアント': 'Small（小）', 'RAM (7B)': '約4.1GB', '品質低下': '約4～6%（小さいが実在）', '選ぶ場面': 'VRAMに収めるため約0.4GB必要' },
             { '形式': 'Q4_K_M', 'バリアント': 'Medium（中）', 'RAM (7B)': '約4.5GB', '品質低下': '1～3%（バランス型）', '選ぶ場面': 'デフォルト — 約0.4GB増で品質向上' },
@@ -4532,7 +4501,7 @@ schema: {
             { 'モデルサイズ': '7B', 'FP16': '約14GB', 'Q8_0': '約7.7GB', 'Q4_K_M': '約4.5GB', 'Q3_K_S': '約3.3GB' },
             { 'モデルサイズ': '13B', 'FP16': '約26GB', 'Q8_0': '約14GB', 'Q4_K_M': '約8.5GB', 'Q3_K_S': '約6GB' },
             { 'モデルサイズ': '34B', 'FP16': '約68GB', 'Q8_0': '約36GB', 'Q4_K_M': '約22GB', 'Q3_K_S': '約16GB' },
-            { 'モデルサイズ': '70B', 'FP16': '約140GB', 'Q8_0': '約70GB', 'Q4_K_M': '約40GB', 'Q3_K_S': '約30GB' },
+            { 'モデルサイズ': '70B', 'FP16': '約140GB', 'Q8_0': '約75GB', 'Q4_K_M': '約43GB', 'Q3_K_S': '約31GB' },
           ],
           columns: ['モデルサイズ', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-ja.svg',
@@ -4585,9 +4554,9 @@ schema: {
           title: 'オフロード：CPU RAMをVRAM拡張として活用',
           content: [
             '**オフロードは、モデルがVRAMに収まらない場合、モデルの重みの一部をGPU VRAMからシステムRAMに移動します。** GPUは最もアクティブなレイヤーの計算を継続し、CPUが残りを処理します。',
-            'RTX 4090（24GB VRAM）と64GBシステムRAMを搭載したシステムでは、Llama 3.3 70B Q4_K_M（~40GB）をオフロードで実行できます：~24GBはVRAMに、~16GBはシステムRAMに。速度はフルGPU負荷時の40-50 tok/secに対して5-10 tok/secに低下しますが、多くのバッチ用途には十分です。',
+            'RTX 4090（24GB VRAM）と64GBシステムRAMの構成では、Llama 3.3 70B Q4_K_M（約43GB）をオフロードで実行できます。VRAMに載るのは最大24GBで、少なくとも約19GBはシステムRAMに置かれます。速度はGPUのみの推論を大きく下回りますが、一部のバッチ用途には使えます。',
           ],
-          codeBlock: 'ollama run llama3.3:70b\n# Ollamaは利用可能なVRAMに基づいてオフロードを自動管理\n\n# llama.cppで明示的なGPUレイヤーオフロード：\n./llama-server -m llama-3.3-70b-q4_k_m.gguf --n-gpu-layers 40 --port 8080\n# --n-gpu-layersはVRAMにロードするレイヤー数を制御\n# 残りのレイヤーはCPUにオフロード',
+          codeBlock: '# OllamaはモデルをGPUとRAMに自動で分割します\nollama run llama3.3:70b\nollama ps   # PROCESSOR列にCPU/GPUの割合が表示されます\n\n# GPUレイヤー数は"ollama run"内で指定できます\n/set parameter num_gpu 20\n\n# llama.cpp：-nglでGPUに載せるレイヤー数を指定\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -4595,9 +4564,9 @@ schema: {
           title: 'レイヤースプリッティング：モデルの重みを複数のGPUに分散',
           content: [
             '**レイヤースプリッティングは、モデルレイヤーを複数のGPUに分散させ、単一GPUのVRAMを超えるモデルでの推論を可能にします。** 2台のRTX 4090（各24GB）で合計48GBのVRAMが得られます。',
-            '2台のRTX 4090でLlama 3.3 70B Q5_K_M（~47GB）を実行する場合：レイヤー0-39はGPU 0、レイヤー40-79はGPU 1。オフロードより高速です（速度はPromptQuorum未検証）が、GPU間にNVLinkまたはPCIe-x16帯域幅が必要です。',
+            '2台のRTX 4090でLlama 3.3 70B Q4_K_M（約43GB）を実行する場合、レイヤーは両方のGPUに分割され、コンテキスト用の余裕はわずかです。オフロードより高速です（速度はPromptQuorum未検証）が、GPU間に十分なPCIe帯域幅が必要です。',
           ],
-          codeBlock: '# 2 GPUでのvLLMテンソル並列処理：\npython -m vllm.entrypoints.openai.api_server \\\n  --model meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2 \\\n  --port 8000\n\n# 明示的なGPUレイヤー分散でのllama.cpp：\n./llama-server \\\n  -m llama-3.3-70b-q5_k_m.gguf \\\n  --n-gpu-layers 80 \\\n  --split-mode row \\\n  --main-gpu 0',
+          codeBlock: '# vLLM：4ビット（AWQ）モデルを2基のGPUに分割\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp：レイヤーは認識された全GPUに分割されます\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -4618,8 +4587,8 @@ schema: {
           title: 'ハイブリッドアプローチ：量子化 + オフロード + レイヤースプリッティングの組み合わせ',
           content: '最も強力な構成は3つの技術を組み合わせます。3つの典型的なシナリオ：',
           items: [
-            '**シングルRTX 4090 + オフロード**：Llama 3.3 70B Q4_K_Mは24GB VRAM + 16GBシステムRAMで動作。マルチGPUセットアップなしで70Bを使用するのに最適。5-10 tok/sec。',
-            '**2× RTX 4090 レイヤースプリット**：Llama 3.3 70B Q5_K_MはVRAM（48GB合計）に完全に収まります。オフロードによる速度低下なし。速度はPromptQuorum未検証。NVLinkセットアップまたは十分なPCIe帯域幅が必要。',
+            '**シングルRTX 4090 + オフロード**：Llama 3.3 70B Q4_K_M（約43GB）は24GB VRAMと少なくとも約19GBのシステムRAMで動作します。マルチGPUなしで時々70Bを使う向けですが、GPUのみの推論よりかなり低速です。',
+            '**2× RTX 4090 レイヤースプリット**：Llama 3.3 70B Q4_K_M（約43GB）はVRAM（合計48GB）にぎりぎり収まり、コンテキスト用の余裕はわずかです。速度はPromptQuorum未検証。十分なPCIe帯域幅が必要です。',
             '**Mac Studio（M5 Ultra搭載）**：96〜512GBユニファイドメモリでネイティブ70B動作 -- オフロード不要。PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していませんが、システム構成の単純さは変わりません。',
           ],
         },
@@ -4639,13 +4608,13 @@ schema: {
           title: 'Mac Studio M5 Ultra：オフロードなしのネイティブ70B',
           content: [
 '**Mac Studio（M5 Ultra搭載、¥949,800から、96GBユニファイドメモリを標準搭載、最大512GBまで拡張可能）はLlama 3.3 70BをQ4でネイティブに実行します -- オフロードもレイヤースプリッティングも不要です。**',
-'Appleは2026年8月25日にMac Studioラインナップを刷新し、2つのチップを発表しました：M5 Max（¥419,800、最大128GBユニファイドメモリ、Apple公表値で最大614GB/sの帯域幅）とM5 Ultra（¥949,800から96GB、最大512GB、Apple公表値で最大1.2TB/sの帯域幅）です。両モデルとも従来のM2 Ultra世代（最大192GB、~800GB/s）を置き換えます。オフロード用のDDR5システムRAMは依然として~90GB/sに制限されており、この帯域幅の差が、70Bクラスのモデルでユニファイドメモリがオフロードを上回る理由です。',
+'Appleは2026年8月25日にMac Studioラインナップを刷新し、2つのチップを発表しました：M5 Max（¥419,800、最大128GBユニファイドメモリ、Apple公表値で最大614GB/sの帯域幅）とM5 Ultra（¥949,800から96GB、最大512GB、Apple公表値で最大1.2TB/sの帯域幅）です。M5 MaxはM4 Maxの後継、M5 UltraはM3 Ultra（最大512GB）の後継です。オフロード用のDDR5システムRAMは依然として~90GB/sに制限されており、この帯域幅の差が、70Bクラスのモデルでユニファイドメモリがオフロードを上回る理由です。',
 'Appleの発表では、ほとんどの構成の出荷日は2026年9月22日、M5 Ultraの512GB構成は2026年10月下旬とされています。PromptQuorumはこのハードウェアをテストしていないため、新チップのトークン/秒の数値は記載していません。',
 '参考価格（未検証の目安）：2× RTX 4090ワークステーション：~¥700,000。Mac Studio M5 Ultra（96 GB）：¥949,800から。'],
           rows: [
-            { 'セットアップ': '1× RTX 4090 + オフロード', 'モデル': 'Llama 3.3 70B Q4', '速度': '5-10 tok/sec', '複雑さ': '中' },
-            { 'セットアップ': '2× RTX 4090 レイヤースプリット', 'モデル': 'Llama 3.3 70B Q5', '速度': '未測定', '複雑さ': '高' },
-            { 'セットアップ': '1× RTX 5090 (32 GB)', 'モデル': 'Llama 3.3 70B Q4', '速度': '10-12 tok/sec', '複雑さ': '低' },
+            { 'セットアップ': '1× RTX 4090 + オフロード', 'モデル': 'Llama 3.3 70B Q4', '速度': '未測定', '複雑さ': '中' },
+            { 'セットアップ': '2× RTX 4090 レイヤースプリット', 'モデル': 'Llama 3.3 70B Q4', '速度': '未測定', '複雑さ': '高' },
+            { 'セットアップ': '1× RTX 5090 (32 GB) + オフロード', 'モデル': 'Llama 3.3 70B Q4', '速度': '未測定', '複雑さ': '中' },
             { 'セットアップ': 'Mac Studio M5 Ultra（96GB〜）', 'モデル': 'Llama 3.3 70B Q4', '速度': '未測定', '複雑さ': '低' },
           ],
           columns: ['セットアップ', 'モデル', '速度', '複雑さ'],
@@ -4712,15 +4681,15 @@ schema: {
             { q: 'Hugging Faceの異なるプロバイダーからのQ4_K_Mモデルには品質の違いがありますか？', a: '量子化アルゴリズムはllama.cppで標準化されているため、同じベースモデルのQ4_K_M量子化は、GGUFファイルを作成した人に関わらず、ほぼ同一である必要があります。ただし、一部のプロバイダーは追加の調整（imatrix量子化）を適用し、品質を向上させます。「imat」または「importance matrix」として説明されているファイルは、通常、同じビット数でより高い品質を持っています。' },
             { q: 'Q4_K_MとQ4_0の違いは何ですか？', a: 'どちらも4ビット量子化ですが、アルゴリズムが異なります。Q4_0は初期のllama.cppから使われている均一な4ビット形式です。Q4_K_Mは2023年に導入されたK-Quantで、重みをブロックにまとめて各ブロック内で混合精度を適用し、同じRAM使用量で5〜8%の品質を取り戻します。Hugging Faceで両方ある場合は常にQ4_K_Mを選んでください。Q4_0は旧環境との互換性のためだけに残っています。' },
             { q: 'imatrix量子化とは何ですか？', a: 'Imatrix（重要度行列）量子化は、キャリブレーションデータを使用して、異なる精度レベルを異なる重みに割り当てます。予測に最も影響する重みはより多くのビットで量子化され、あまり重要でない重みはより少ないビットを使用します。結果：均一量子化と比較して、同じビット数でより良い品質。llama.cppの量子化ドキュメントによると、適切なimatrixファイルを使うと量子化による精度低下を抑えられます。' },
-            { q: 'Q4_K_MとQ4_K_Sの違いは何ですか？', a: '両方とも4ビット量子化ですが、K_M（中）とK_S（小）は量子化ブロックごとのメモリ割り当てが異なります。Q4_K_Mはより良い品質再構築のためにより多くのメタデータを使用します -- 通常、7Bモデルで4.5～5GB。Q4_K_Sはより積極的です -- K_Mと比較して300～400MB節約しますが、3～5%の品質低下があります。極度に制限されたハードウェア（<4GB RAM）でない限り、Q4_K_Mを使用してください。' },
+            { q: 'Q4_K_MとQ4_K_Sの違いは何ですか？', a: 'どちらも4ビットのK-quantsで、K_M（中）はK_S（小）より多くの重要なレイヤーを高い精度で保持します。7Bモデルでは、Q4_K_Mは約4.5GB、Q4_K_Sは約4.1GBです。目安として、全体の品質低下はQ4_K_Sが約4～6%、Q4_K_Mが1～3%です。その数百MBでモデルが収まるかどうかが決まる場合を除き、Q4_K_Mを使ってください。' },
             { q: 'Q8_0とQ8_K_XLの違いは何ですか？', a: 'Q8_0は標準的なllama.cppの8ビット量子化です -- すべての重みを8ビットで保持し、7Bモデルで約7.7GB、FP16比の品質低下は0.5%未満です。Q8_K_XLは標準のllama.cppタイプではなく、Unslothの「Dynamic」GGUFバリアントです。8ビットのベースを保ちつつ最も感度の高いレイヤー（埋め込み、アテンション、出力）を16ビットにアップキャストし、ファイルサイズをやや大きくする代わりに品質をフルFP16に近づけます。Q8_0はすでにほとんどのユーザーにとって実質的にロスレスなので、Q8_K_XLは最後の数分の1パーセントの精度が必要で、VRAMに余裕がある場合にのみ役立ちます。ファイルサイズはモデルによって異なります -- ダウンロード前にLM StudioまたはHugging Faceでサイズを確認してください。' },
             { q: 'モデルを再ダウンロードせずに量子化レベルを切り替えることはできますか？', a: 'いいえ -- 量子化レベル間の切り替えには、異なるGGUFファイルをダウンロードするか、ベースモデル自体を再量子化する必要があります。モデルがQ4_K_Mに量子化されると、元のFP16モデルなしでQ5_K_Mに変換することはできません。ほとんどのユーザーは、希望する量子化レベルのHugging Faceから事前量子化GGUFファイルをダウンロードします。' },
-            { q: '量子化は推論速度にどのように影響しますか？', a: '量子化は通常、4ビット重みの読み込みと処理が16ビット浮動小数点数より高速であるため、推論速度を10～40%向上させます。Q4_K_M 7Bモデルはコンシューマーの CPU上で約8～12 tok/sで実行されます。同じモデルをFP16で実行すると約1～2 tok/sです。量子化によるGPU性能向上はより小さい（5～15%高速化）です。GPUはすでにフロート演算に最適化されているためです。' },
+            { q: '量子化は推論速度にどのように影響しますか？', a: '量子化モデルは、トークンごとにメモリから読み込むデータが少ないため、通常はFP16より高速です。どの程度速くなるかは、ハードウェア、推論ランタイム、モデルがGPUメモリに完全に収まるかどうかで変わります。PromptQuorumはこの比較を測定していないため、数値は記載していません。' },
             { q: 'Ollamaはデフォルトでどの量子化レベルを使用しますか？', a: 'OllamaライブラリのほとんどのモデルはデフォルトでQ4_K_Mを使いますが、すべてではありません。たとえば `gpt-oss:20b` のデフォルトはMXFP4で、サイズは約14GBです。`ollama pull llama3.1:8b`を実行すると、Q4_K_Mバリアントをダウンロードしています。このデフォルトは、ほとんどのユーザーの品質とRAM要件のバランスをよく取ります。別の量子化を取得するには、タグを追加してください：`ollama pull llama3.1:8b-instruct-q5_K_M`または`ollama pull llama3.1:8b-instruct-q8_0`。' },
-            { q: 'シングルRTX 4090でLlama 3.3 70Bを実行できますか？', a: 'はい、ただし低速です。Q4（35 GB）に量子化し、11 GBをシステムRAMにオフロードします。速度は5-10 tok/secの見込みで、リアルタイムのチャットには遅すぎますが、バッチ処理には使えます。実用的な70B推論には、2× RTX 4090のレイヤースプリッティングか、モデルをユニファイドメモリにそのまま収容できるMac Studio（M5 Ultra搭載）を使います（PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません）。' },
+            { q: 'シングルRTX 4090でLlama 3.3 70Bを実行できますか？', a: 'はい、ただし低速です。Llama 3.3 70B Q4_K_Mのファイルは約43GBのため、少なくとも約19GBはシステムRAMに置く必要があります。速度はGPUのみの推論を大きく下回ります。バッチ処理には使えますが、リアルタイムのチャットには向きません。代わりに、2× RTX 4090のレイヤースプリッティング（48GBでぎりぎり）か、モデルをユニファイドメモリに収容できるMac Studio（M5 Ultra搭載）があります（PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません）。' },
             { q: '量子化とオフロードの違いは何ですか？', a: '量子化はモデル重みの数値精度を削減します（FP16 → 4ビット）。メモリ要件を50-75%削減しますが、モデルアーキテクチャは変更しません。オフロードは、モデルがVRAMに収まらない場合にその一部をシステムRAMまたはCPUに移動します。量子化は総サイズを削減し、オフロードは速度低下を伴いながらVRAMより大きなモデルを実行可能にします。' },
-            { q: 'Mac Studio M5 Ultraは70Bモデルに量子化が必要ですか？', a: 'いいえ -- 最低96GB（最大512GB）のユニファイドメモリを搭載したMac Studio（M5 Ultra搭載）はLlama 3.3 70Bをネイティブに実行できます。オフロード不要。Q4_K_Mは依然として推奨されます。メモリ帯域幅が制限要因であることに変わりはなく、この新チップの独立した速度測定値はまだ存在しません。' },
-            { q: 'どの技術の組み合わせが自分のハードウェアに最適ですか？', a: '8GB VRAM（RTX 4060 Ti）：最大7BモデルにQ4_K_M。24GB VRAM（RTX 4090）：7-13BはQ4_K_Mでネイティブ；70Bは64GBシステムRAMでオフロード。2× 24GB VRAM：70BにQ5_K_Mでレイヤースプリッティング。Apple Silicon：ユニファイドメモリを直接使用 -- 速度最適化にQ4_K_M。' },
+            { q: 'Mac Studio M5 Ultraは70Bモデルに量子化が必要ですか？', a: 'はい、ただし軽い量子化で十分です。96GB（最大512GB）以上のユニファイドメモリを持つMac Studio（M5 Ultra搭載）は、Llama 3.3 70BのQ4_K_M（約43GB）やQ5_K_M（約50GB）をオフロードなしで実行できます。Q8_0（約75GB）は96GBでは余裕がわずかで、FP16（約141GB）はより大きなメモリ構成が必要です。' },
+            { q: 'どの技術の組み合わせが自分のハードウェアに最適ですか？', a: '8GB VRAM（RTX 4060 Ti）：最大7BモデルにQ4_K_M。24GB VRAM（RTX 4090）：7-13BはQ4_K_Mでネイティブ；70Bは64GBシステムRAMでオフロード。2× 24GB VRAM：70BにQ4_K_Mでレイヤースプリッティング（余裕はわずか）。Apple Silicon：ユニファイドメモリを直接使用 -- 速度最適化にQ4_K_M。' },
             {
               q: 'IQ4_XSはQ4_K_Mより優れていますか？',
               a: 'IQ4_XSはより小さいだけで、必ずしも優れているわけではありません。llama.cppのLlama 3.1 8Bの表では、Q4_K_Mの4.58 GiBに対してIQ4_XSは4.17 GiBです。この表にはサイズと速度は載っていますが品質の数値はないため、切り替える前にお使いのモデルでperplexityまたはKLダイバージェンスを測定してください。Q4_K_MがVRAMに収まるなら、そのまま使い続けてください。出典：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。',
@@ -4933,7 +4902,7 @@ schema: {
             'name': 'Q4_K_MとQ4_K_Sの違いは何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '両方とも4ビット量子化ですが、K_M（中）とK_S（小）は量子化ブロックごとのメモリ割り当てが異なります。Q4_K_Mはより良い品質再構築のためにより多くのメタデータを使用します -- 通常、7Bモデルで4.5～5GB。Q4_K_Sはより積極的です -- K_Mと比較して300～400MB節約しますが、3～5%の品質低下があります。極度に制限されたハードウェア（<4GB RAM）でない限り、Q4_K_Mを使用してください。',
+              'text': 'どちらも4ビットのK-quantsで、K_M（中）はK_S（小）より多くの重要なレイヤーを高い精度で保持します。7Bモデルでは、Q4_K_Mは約4.5GB、Q4_K_Sは約4.1GBです。目安として、全体の品質低下はQ4_K_Sが約4～6%、Q4_K_Mが1～3%です。その数百MBでモデルが収まるかどうかが決まる場合を除き、Q4_K_Mを使ってください。',
             },
           },
           {
@@ -4957,7 +4926,7 @@ schema: {
             'name': '量子化は推論速度にどのように影響しますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '量子化は通常、4ビット重みの読み込みと処理が16ビット浮動小数点数より高速であるため、推論速度を10～40%向上させます。Q4_K_M 7Bモデルはコンシューマーの CPU上で約8～12 tok/sで実行されます。同じモデルをFP16で実行すると約1～2 tok/sです。量子化によるGPU性能向上はより小さい（5～15%高速化）です。GPUはすでにフロート演算に最適化されているためです。',
+              'text': '量子化モデルは、トークンごとにメモリから読み込むデータが少ないため、通常はFP16より高速です。どの程度速くなるかは、ハードウェア、推論ランタイム、モデルがGPUメモリに完全に収まるかどうかで変わります。PromptQuorumはこの比較を測定していないため、数値は記載していません。',
             },
           },
           {
@@ -4973,7 +4942,7 @@ schema: {
             'name': 'シングルRTX 4090でLlama 3.3 70Bを実行できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい、ただし低速です。Q4（35 GB）に量子化し、11 GBをシステムRAMにオフロードします。速度は5-10 tok/secの見込みで、リアルタイムのチャットには遅すぎますが、バッチ処理には使えます。実用的な70B推論には、2× RTX 4090のレイヤースプリッティングか、モデルをユニファイドメモリにそのまま収容できるMac Studio（M5 Ultra搭載）を使います（PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません）。',
+              'text': 'はい、ただし低速です。Llama 3.3 70B Q4_K_Mのファイルは約43GBのため、少なくとも約19GBはシステムRAMに置く必要があります。速度はGPUのみの推論を大きく下回ります。バッチ処理には使えますが、リアルタイムのチャットには向きません。代わりに、2× RTX 4090のレイヤースプリッティング（48GBでぎりぎり）か、モデルをユニファイドメモリに収容できるMac Studio（M5 Ultra搭載）があります（PromptQuorumはこのチップをテストしていないため、tok/secの数値は記載していません）。',
             },
           },
           {
@@ -4989,7 +4958,7 @@ schema: {
             'name': 'Mac Studio M5 Ultraは70Bモデルに量子化が必要ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'いいえ -- 最低96GB（最大512GB）のユニファイドメモリを搭載したMac Studio（M5 Ultra搭載）はLlama 3.3 70Bをネイティブに実行できます。オフロード不要。Q4_K_Mは依然として推奨されます。メモリ帯域幅が制限要因であることに変わりはなく、この新チップの独立した速度測定値はまだ存在しません。',
+              'text': 'はい、ただし軽い量子化で十分です。96GB（最大512GB）以上のユニファイドメモリを持つMac Studio（M5 Ultra搭載）は、Llama 3.3 70BのQ4_K_M（約43GB）やQ5_K_M（約50GB）をオフロードなしで実行できます。Q8_0（約75GB）は96GBでは余裕がわずかで、FP16（約141GB）はより大きなメモリ構成が必要です。',
             },
           },
           {
@@ -4997,7 +4966,7 @@ schema: {
             'name': 'どの技術の組み合わせが自分のハードウェアに最適ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '8GB VRAM（RTX 4060 Ti）：最大7BモデルにQ4_K_M。24GB VRAM（RTX 4090）：7-13BはQ4_K_Mでネイティブ；70Bは64GBシステムRAMでオフロード。2× 24GB VRAM：70BにQ5_K_Mでレイヤースプリッティング。Apple Silicon：ユニファイドメモリを直接使用 -- 速度最適化にQ4_K_M。',
+              'text': '8GB VRAM（RTX 4060 Ti）：最大7BモデルにQ4_K_M。24GB VRAM（RTX 4090）：7-13BはQ4_K_Mでネイティブ；70Bは64GBシステムRAMでオフロード。2× 24GB VRAM：70BにQ4_K_Mでレイヤースプリッティング（余裕はわずか）。Apple Silicon：ユニファイドメモリを直接使用 -- 速度最適化にQ4_K_M。',
             },
           },
           {
@@ -5043,7 +5012,6 @@ schema: {
       seoTitle: 'Q4_K_M vs Q4_0 vs Q8_0：LLM量化详解（2026）',
       intro: 'LLM量化（Q4_K_M、Q5_K_M、Q8_0、GGUF）及高级VRAM减少技术的完整指南：CPU卸载和多GPU层分割。了解如何通过卸载在RTX 4090上运行Llama 3.3 70B，通过层分割使用2× RTX 4090，或在搭载M5 Ultra的Mac Studio上原生运行。本指南现已新增逐一对决比较（Q4_0 vs Q4_K_M、Q4_K_M vs Q4_K_S、Q8_0 vs Q4_K_M、Q8_0 vs Q8_K_XL）。2026年8月更新。',
       metaDescription: 'Q4_K_M、Q4_K_S、Q4_K_XL、Q8_0 与 Q8_K_XL 对比：位数、每7B的VRAM、质量损失，以及2026年应按VRAM选择哪种GGUF量化。',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-zh.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -5133,8 +5101,6 @@ schema: {
             { '级别': 'Q8_0', '位数': '8', 'RAM (7B)': '约7.7GB', '质量损失': '可忽略不计', '使用场景': '16GB+RAM，最高质量' },
           ],
           columns: ['级别', '位数', 'RAM (7B)', '质量损失', '使用场景'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-zh.webp',
-          imageCaption: '量化级别对比：从Q2_K（最高压缩）到Q8_0（最高质量）。Q4_K_M是大多数用户推荐的标准。',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -5180,7 +5146,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S：中等与小型K-quant',
-          content: '**Q4_K_M和Q4_K_S都是4位K-quants；区别在于有多少层保持更高精度。Q4_K_M（中等）将更多敏感层保持在6位，而Q4_K_S（小型）将更多权重压到4位，从而在7B模型上节省约0.3～0.4 GB。** 在llama.cpp上的实测中，Q4_K_S在7B上使困惑度增加约+0.11，而Q4_K_M为+0.05----大约多3～5%的质量损失。仅当那几百MB决定模型能否装入VRAM时，才选择Q4_K_S。',
+          content: '**Q4_K_M和Q4_K_S都是4位K-quants；区别在于有多少层保持更高精度。Q4_K_M（中等）将更多敏感层保持在6位，而Q4_K_S（小型）将更多权重压到4位，从而在7B模型上节省约0.3～0.4 GB。** 在llama.cpp上的实测中，Q4_K_S在7B上使困惑度增加约+0.11，而Q4_K_M为+0.05（经验值：总质量损失约4～6%，Q4_K_M为1～3%）。仅当那几百MB决定模型能否装入VRAM时，才选择Q4_K_S。',
           rows: [
             { '格式': 'Q4_K_S', '变体': '小型', 'RAM (7B)': '~4.1 GB', '质量损失': '~4～6%（小但确实存在）', '选择时机': '需要约0.4 GB以装入VRAM' },
             { '格式': 'Q4_K_M', '变体': '中等', 'RAM (7B)': '~4.5 GB', '质量损失': '1～3%（均衡）', '选择时机': '默认----多约0.4 GB换更好质量' },
@@ -5241,7 +5207,7 @@ schema: {
             { '模型大小': '7B', 'FP16': '约14GB', 'Q8_0': '约7.7GB', 'Q4_K_M': '约4.5GB', 'Q3_K_S': '约3.3GB' },
             { '模型大小': '13B', 'FP16': '约26GB', 'Q8_0': '约14GB', 'Q4_K_M': '约8.5GB', 'Q3_K_S': '约6GB' },
             { '模型大小': '34B', 'FP16': '约68GB', 'Q8_0': '约36GB', 'Q4_K_M': '约22GB', 'Q3_K_S': '约16GB' },
-            { '模型大小': '70B', 'FP16': '约140GB', 'Q8_0': '约70GB', 'Q4_K_M': '约40GB', 'Q3_K_S': '约30GB' },
+            { '模型大小': '70B', 'FP16': '约140GB', 'Q8_0': '约75GB', 'Q4_K_M': '约43GB', 'Q3_K_S': '约31GB' },
           ],
           columns: ['模型大小', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-zh.svg',
@@ -5294,9 +5260,9 @@ schema: {
           title: '卸载：将CPU RAM用作VRAM扩展',
           content: [
             '**卸载将部分模型权重从GPU VRAM移至系统RAM，当模型无法完全放入VRAM时使用。** GPU继续计算最活跃的层；CPU负责其余部分。',
-            '在配备64GB系统RAM的RTX 4090（24GB VRAM）上，Llama 3.3 70B Q4_K_M（~40GB）可以通过卸载运行：~24GB在VRAM中，~16GB在系统RAM中。速度降至5-10 token/秒（而完全GPU负载下为40-50 token/秒），对许多批处理用例已足够。',
+            '在配备64GB系统内存的RTX 4090（24GB显存）上，Llama 3.3 70B Q4_K_M（约43GB）可以通过卸载运行：显存中最多24GB，至少约19GB放在系统内存。速度远低于纯GPU推理，但可用于部分批处理任务。',
           ],
-          codeBlock: 'ollama run llama3.3:70b\n# Ollama根据可用VRAM自动管理卸载\n\n# 使用llama.cpp进行显式GPU层卸载：\n./llama-server -m llama-3.3-70b-q4_k_m.gguf --n-gpu-layers 40 --port 8080\n# --n-gpu-layers控制加载到VRAM的层数\n# 其余层将卸载到CPU',
+          codeBlock: '# Ollama会自动在GPU和内存之间分配模型\nollama run llama3.3:70b\nollama ps   # PROCESSOR列显示CPU/GPU分配比例\n\n# 在"ollama run"内自行设置GPU层数\n/set parameter num_gpu 20\n\n# llama.cpp：-ngl指定放到GPU上的层数\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -5304,9 +5270,9 @@ schema: {
           title: '层分割：跨多个GPU分布模型权重',
           content: [
             '**层分割将模型层分布到多个GPU，使推理可以使用超过单个GPU VRAM的模型。** 两块各24GB的RTX 4090组合起来有48GB VRAM。',
-            '在两块RTX 4090上运行Llama 3.3 70B Q5_K_M（~47GB）：层0-39在GPU 0上，层40-79在GPU 1上。这比卸载快（速度未经PromptQuorum测试），但需要GPU之间有NVLink或PCIe-x16带宽。',
+            '在两块RTX 4090上运行Llama 3.3 70B Q4_K_M（约43GB）时，层会分配到两块GPU上，留给上下文的空间很少。这比卸载快（速度未经PromptQuorum测试），但需要GPU之间有足够的PCIe带宽。',
           ],
-          codeBlock: '# vLLM在2个GPU上的张量并行：\npython -m vllm.entrypoints.openai.api_server \\\n  --model meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2 \\\n  --port 8000\n\n# llama.cpp显式GPU层分布：\n./llama-server \\\n  -m llama-3.3-70b-q5_k_m.gguf \\\n  --n-gpu-layers 80 \\\n  --split-mode row \\\n  --main-gpu 0',
+          codeBlock: '# vLLM：将4位（AWQ）模型分到2块GPU\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp：层会分配到所有可见的GPU\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -5327,8 +5293,8 @@ schema: {
           title: '混合方法：量化 + 卸载 + 层分割组合',
           content: '最强大的配置结合了三种技术。三种典型场景：',
           items: [
-            '**单RTX 4090 + 卸载**：Llama 3.3 70B Q4_K_M以24GB VRAM + 16GB系统RAM运行。无需多GPU设置即可使用70B的理想选择。5-10 token/秒。',
-            '**2× RTX 4090层分割**：Llama 3.3 70B Q5_K_M完全放入VRAM（48GB合计）。无卸载减速。速度未经PromptQuorum测试。需要NVLink设置或足够的PCIe带宽。',
+            '**单RTX 4090 + 卸载**：Llama 3.3 70B Q4_K_M（约43GB）使用24GB显存加至少约19GB系统内存运行。适合无需多GPU、偶尔使用70B的场景，但比纯GPU推理慢得多。',
+            '**2× RTX 4090层分割**：Llama 3.3 70B Q4_K_M（约43GB）勉强放入显存（48GB合计），留给上下文的空间很少。速度未经PromptQuorum测试。需要足够的PCIe带宽。',
             '**搭载M5 Ultra的Mac Studio**：96-512GB统一内存原生70B运行----无需卸载。PromptQuorum尚未测试过该芯片，因此不提供token/秒数据，但系统复杂度依然很低。',
           ],
         },
@@ -5348,13 +5314,13 @@ schema: {
           title: 'Mac Studio M5 Ultra：无需卸载的原生70B',
           content: [
 '**搭载M5 Ultra的Mac Studio（起售价$5,499，标配96GB统一内存，最高可配置512GB）以Q4原生运行Llama 3.3 70B----无需卸载，无需层分割。**',
-'苹果于2026年8月25日更新了Mac Studio产品线，推出两款芯片：M5 Max（$2,499起，最高128GB统一内存，据苹果官方公布的规格，带宽最高614 GB/s）和M5 Ultra（起售价$5,499配96GB，最高512GB，据苹果官方公布的规格，带宽最高1.2 TB/s）。两者均取代了上一代M2 Ultra（最高192GB，~800 GB/s）。DDR5系统RAM卸载的带宽上限仍为~90 GB/s----这一带宽差距正是统一内存在70B级模型上优于卸载方案的原因。',
+'苹果于2026年8月25日更新了Mac Studio产品线，推出两款芯片：M5 Max（$2,499起，最高128GB统一内存，据苹果官方公布的规格，带宽最高614 GB/s）和M5 Ultra（起售价$5,499配96GB，最高512GB，据苹果官方公布的规格，带宽最高1.2 TB/s）。M5 Max接替M4 Max，M5 Ultra接替M3 Ultra（最高512GB）。DDR5系统RAM卸载的带宽上限仍为~90 GB/s----这一带宽差距正是统一内存在70B级模型上优于卸载方案的原因。',
 'Apple在发布公告中将2026年9月22日列为大多数配置的发货日期，M5 Ultra的512GB配置则为2026年10月下旬。PromptQuorum尚未测试过这款硬件，因此新芯片的每秒token数暂不列出。',
 '参考价格（未经核实的估算）：2× RTX 4090工作站：约$4,500。Mac Studio M5 Ultra（96 GB）：$5,499起。'],
           rows: [
-            { '配置': '1× RTX 4090 + 卸载', '模型': 'Llama 3.3 70B Q4', '速度': '5-10 token/秒', '复杂度': '中' },
-            { '配置': '2× RTX 4090层分割', '模型': 'Llama 3.3 70B Q5', '速度': '未测量', '复杂度': '高' },
-            { '配置': '1× RTX 5090 (32 GB)', '模型': 'Llama 3.3 70B Q4', '速度': '10-12 token/秒', '复杂度': '低' },
+            { '配置': '1× RTX 4090 + 卸载', '模型': 'Llama 3.3 70B Q4', '速度': '未测量', '复杂度': '中' },
+            { '配置': '2× RTX 4090层分割', '模型': 'Llama 3.3 70B Q4', '速度': '未测量', '复杂度': '高' },
+            { '配置': '1× RTX 5090 (32 GB) + 卸载', '模型': 'Llama 3.3 70B Q4', '速度': '未测量', '复杂度': '中' },
             { '配置': 'Mac Studio M5 Ultra（96GB起）', '模型': 'Llama 3.3 70B Q4', '速度': '尚未测试', '复杂度': '低' },
           ],
           columns: ['配置', '模型', '速度', '复杂度'],
@@ -5421,15 +5387,15 @@ schema: {
             { q: 'Hugging Face上不同提供者的Q4_K_M模型质量有区别吗？', a: '量化算法在llama.cpp中是标准化的，所以同一基础模型的Q4_K_M量化无论谁创建GGUF文件都应该几乎相同。但是，一些提供者应用了额外的调整（imatrix量化）来改进质量。标记为"imat"或"importance matrix"量化的文件通常在相同比特数下质量更高。' },
             { q: 'Q4_K_M和Q4_0有什么区别？', a: '两者都是4位量化，但算法不同。Q4_0是早期llama.cpp的原始均匀4位格式。Q4_K_M是2023年引入的K-Quant：它把权重分块，并在每个块内使用混合精度，在相同内存占用下找回5-8%的质量。在Hugging Face上同时看到两者时，请始终选Q4_K_M。Q4_0只为兼容旧版本而保留。' },
             { q: '什么是imatrix量化？', a: 'Imatrix（重要性矩阵）量化使用校准数据为不同权重分配不同的精度级别，基于其对模型输出的重要性。最影响预测的权重用更多位量化；不太重要的权重使用更少的位。结果：与均匀量化相比，相同比特数的质量更好。llama.cpp的量化文档指出，合适的imatrix文件可以降低量化带来的精度损失。' },
-            { q: 'Q4_K_M和Q4_K_S有什么区别？', a: '两者都是4位量化，但K_M（中等）和K_S（小）在每个量化块的内存分配上有所不同。Q4_K_M使用更多元数据以获得更好的质量重构----通常对7B模型为4.5～5GB。Q4_K_S更激进----与K_M相比节省300～400MB，但有3～5%的质量损失。除非在极度受限硬件（<4GB RAM）上，否则使用Q4_K_M。' },
+            { q: 'Q4_K_M和Q4_K_S有什么区别？', a: '两者都是4位K-quant；K_M（中等）比K_S（小）让更多敏感层保持较高精度。对于7B模型，Q4_K_M约4.5 GB，Q4_K_S约4.1 GB。按经验值，Q4_K_S的总质量损失约4～6%，Q4_K_M为1～3%。除非这几百MB决定模型能否装下，否则使用Q4_K_M。' },
             { q: 'Q8_0和Q8_K_XL有什么区别？', a: 'Q8_0是标准的llama.cpp 8位量化----每个权重8位，7B模型约7.7 GB，相比FP16质量损失不足0.5%。Q8_K_XL不是llama.cpp的原生类型；它是Unsloth的"Dynamic"GGUF变体，保留8位基础，但将最敏感的层（嵌入层、注意力层、输出层）上采样到16位，以略大的文件大小将质量推向接近完整FP16。Q8_0对大多数用户而言已几乎无损，因此只有当您需要最后零点几个百分点的精度且有富余VRAM时，Q8_K_XL才有帮助。文件大小因模型而异----下载前请在LM Studio或Hugging Face上查看大小。' },
             { q: '我可以在不重新下载模型的情况下切换量化级别吗？', a: '不可以----切换量化级别需要下载不同的GGUF文件或自己重新量化基础模型。一旦模型被量化为Q4_K_M，如果没有原始FP16模型，您就无法将其转换回Q5_K_M。大多数用户从Hugging Face为其所需的量化级别下载预先量化的GGUF文件。' },
-            { q: '量化如何影响推理速度？', a: '量化通常增加推理速度10～40%，因为加载和处理4位权重比16位浮点数更快。Q4_K_M 7B模型在消费级CPU上以约8～12 tok/s运行；相同模型在FP16下以约1～2 tok/s运行。量化对GPU性能的提升较小（快5～15%），因为GPU已经为浮点运算优化。' },
+            { q: '量化如何影响推理速度？', a: '量化模型通常比FP16运行得更快，因为每个token需要从内存读取的数据更少。快多少取决于硬件、推理运行时以及模型能否完全放入显存。PromptQuorum尚未测量过这一对比，因此不提供数字。' },
             { q: 'Ollama默认使用哪种量化级别？', a: 'Ollama库中的大多数模型默认使用Q4_K_M，但并非全部：例如 `gpt-oss:20b` 的默认版本使用MXFP4，大小约14 GB。运行`ollama pull llama3.1:8b`时，您正在下载Q4_K_M变体。此默认为大多数用户很好地平衡了质量和RAM要求。要拉取不同的量化，请附加标签：`ollama pull llama3.1:8b-instruct-q5_K_M`或`ollama pull llama3.1:8b-instruct-q8_0`。' },
-            { q: '能在单块RTX 4090上运行Llama 3.3 70B吗？', a: '可以，但很慢。量化到Q4（35 GB），将11 GB卸载到系统内存。预计速度5-10 token/秒：实时聊天太慢，批量处理可以。若要实用的70B推理：2× RTX 4090层分割，或搭载M5 Ultra的Mac Studio，它能在统一内存中原生容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。' },
+            { q: '能在单块RTX 4090上运行Llama 3.3 70B吗？', a: '可以，但很慢。Llama 3.3 70B Q4_K_M文件约43 GB，因此至少约19 GB必须放在系统内存中。速度远低于纯GPU推理：适合批量处理，不适合实时聊天。替代方案是2× RTX 4090层分割（48 GB，很紧张），或搭载M5 Ultra的Mac Studio，它能在统一内存中容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。' },
             { q: '量化与卸载有什么区别？', a: '量化降低模型权重的数值精度（FP16 → 4位），减少50-75%的内存需求，不改变模型架构。卸载在模型无法放入VRAM时将其部分移至系统RAM或CPU。量化减小总体大小；卸载使运行大于VRAM的模型成为可能，但会降低速度。' },
-            { q: 'Mac Studio M5 Ultra运行70B模型需要量化吗？', a: '不需要----搭载M5 Ultra的Mac Studio最低配备96GB统一内存（最高512GB），可原生运行Llama 3.3 70B。无需卸载。仍推荐使用Q4_K_M，因为内存带宽而非内存容量是限制因素；这款新芯片目前尚无独立的速度测试数据。' },
-            { q: '哪种技术组合最适合我的硬件？', a: '8GB VRAM（RTX 4060 Ti）：Q4_K_M用于最多7B模型。24GB VRAM（RTX 4090）：7-13B原生Q4_K_M；70B需要64GB系统RAM卸载。2× 24GB VRAM：70B的Q5_K_M层分割。Apple Silicon：直接使用统一内存，Q4_K_M优化速度。' },
+            { q: 'Mac Studio M5 Ultra运行70B模型需要量化吗？', a: '需要，但轻度量化即可。搭载M5 Ultra的Mac Studio最低配备96GB统一内存（最高512GB），可无需卸载地运行Llama 3.3 70B的Q4_K_M（约43GB）或Q5_K_M（约50GB）。Q8_0（约75GB）在96GB上很紧张，FP16（约141GB）需要更大的内存配置。' },
+            { q: '哪种技术组合最适合我的硬件？', a: '8GB VRAM（RTX 4060 Ti）：Q4_K_M用于最多7B模型。24GB VRAM（RTX 4090）：7-13B原生Q4_K_M；70B需要64GB系统RAM卸载。2× 24GB VRAM：70B的Q4_K_M层分割（很紧张）。Apple Silicon：直接使用统一内存，Q4_K_M优化速度。' },
             {
               q: 'IQ4_XS比Q4_K_M更好吗？',
               a: 'IQ4_XS更小，但不一定更好：在llama.cpp的Llama 3.1 8B表中，它为4.17 GiB，而Q4_K_M为4.58 GiB。该表给出了大小和速度，但没有质量数据，因此切换前请在您自己的模型上测量困惑度或KL散度。如果Q4_K_M能装入您的显存，就继续使用它。来源：[llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)。',
@@ -5633,7 +5599,7 @@ schema: {
             'name': 'Q4_K_M和Q4_K_S有什么区别？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '两者都是4位量化，但K_M（中等）和K_S（小）在每个量化块的内存分配上有所不同。Q4_K_M使用更多元数据以获得更好的质量重构----通常对7B模型为4.5～5GB。Q4_K_S更激进----与K_M相比节省300～400MB，但有3～5%的质量损失。除非在极度受限硬件（<4GB RAM）上，否则使用Q4_K_M。',
+              'text': '两者都是4位K-quant；K_M（中等）比K_S（小）让更多敏感层保持较高精度。对于7B模型，Q4_K_M约4.5 GB，Q4_K_S约4.1 GB。按经验值，Q4_K_S的总质量损失约4～6%，Q4_K_M为1～3%。除非这几百MB决定模型能否装下，否则使用Q4_K_M。',
             },
           },
           {
@@ -5657,7 +5623,7 @@ schema: {
             'name': '量化如何影响推理速度？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '量化通常增加推理速度10～40%，因为加载和处理4位权重比16位浮点数更快。Q4_K_M 7B模型在消费级CPU上以约8～12 tok/s运行；相同模型在FP16下以约1～2 tok/s运行。量化对GPU性能的提升较小（快5～15%），因为GPU已经为浮点运算优化。',
+              'text': '量化模型通常比FP16运行得更快，因为每个token需要从内存读取的数据更少。快多少取决于硬件、推理运行时以及模型能否完全放入显存。PromptQuorum尚未测量过这一对比，因此不提供数字。',
             },
           },
           {
@@ -5673,7 +5639,7 @@ schema: {
             'name': '能在单块RTX 4090上运行Llama 3.3 70B吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '可以，但很慢。量化到Q4（35 GB），将11 GB卸载到系统内存。预计速度5-10 token/秒：实时聊天太慢，批量处理可以。若要实用的70B推理：2× RTX 4090层分割，或搭载M5 Ultra的Mac Studio，它能在统一内存中原生容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。',
+              'text': '可以，但很慢。Llama 3.3 70B Q4_K_M文件约43 GB，因此至少约19 GB必须放在系统内存中。速度远低于纯GPU推理：适合批量处理，不适合实时聊天。替代方案是2× RTX 4090层分割（48 GB，很紧张），或搭载M5 Ultra的Mac Studio，它能在统一内存中容纳该模型（PromptQuorum尚未测试过该芯片，因此不提供token/秒数据）。',
             },
           },
           {
@@ -5689,7 +5655,7 @@ schema: {
             'name': 'Mac Studio M5 Ultra运行70B模型需要量化吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '不需要----搭载M5 Ultra的Mac Studio最低配备96GB统一内存（最高512GB），可原生运行Llama 3.3 70B。无需卸载。仍推荐使用Q4_K_M，因为内存带宽而非内存容量是限制因素；这款新芯片目前尚无独立的速度测试数据。',
+              'text': '需要，但轻度量化即可。搭载M5 Ultra的Mac Studio最低配备96GB统一内存（最高512GB），可无需卸载地运行Llama 3.3 70B的Q4_K_M（约43GB）或Q5_K_M（约50GB）。Q8_0（约75GB）在96GB上很紧张，FP16（约141GB）需要更大的内存配置。',
             },
           },
           {
@@ -5697,7 +5663,7 @@ schema: {
             'name': '哪种技术组合最适合我的硬件？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '8GB VRAM（RTX 4060 Ti）：Q4_K_M用于最多7B模型。24GB VRAM（RTX 4090）：7-13B原生Q4_K_M；70B需要64GB系统RAM卸载。2× 24GB VRAM：70B的Q5_K_M层分割。Apple Silicon：直接使用统一内存，Q4_K_M优化速度。',
+              'text': '8GB VRAM（RTX 4060 Ti）：Q4_K_M用于最多7B模型。24GB VRAM（RTX 4090）：7-13B原生Q4_K_M；70B需要64GB系统RAM卸载。2× 24GB VRAM：70B的Q4_K_M层分割（很紧张）。Apple Silicon：直接使用统一内存，Q4_K_M优化速度。',
             },
           },
           {
@@ -5743,7 +5709,6 @@ schema: {
       seoTitle: 'LLM 양자화란? Q4_K_M·4비트·Q8_0 비교 (2026)',
       intro: 'LLM 양자화 선택 완전 가이드: 6–8 GB VRAM에는 Q4_K_M, 16 GB에는 Q5_K_M, 24+ GB에는 Q8_0을 권장합니다. GGUF 형식 해설, 양자화 수준별 품질 손실 분석, 그리고 CPU 오프로딩·멀티 GPU 레이어 분할 같은 고급 기법을 다룹니다. RTX 4090 단일 GPU(오프로딩), 2× RTX 4090(레이어 분할), M5 Ultra 탑재 Mac Studio(네이티브)로 Llama 3.3 70B를 실행하는 방법을 설명합니다. 이번 가이드에는 정면 비교도 포함됩니다: Q4_0 vs Q4_K_M, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M, Q8_0 vs Q8_K_XL. 2026년 8월 업데이트.',
       metaDescription: 'LLM 양자화란 무엇인지 정리합니다. Q4_K_M 뜻, Q4_K_S·Q4_K_XL·Q8_0 비교, 7B 모델별 VRAM과 품질 손실, 본인 VRAM에 맞는 GGUF 선택법.',
-      heroImage: '/images/llm-quantization-explained-vram-by-quant-hero-ko.webp',
       publishDate: '2026-04-04',
       dateModified: '2026-12-24',
       lastFactChecked: '2026-12-12',
@@ -5889,7 +5854,7 @@ schema: {
             'name': 'Q4_K_M과 Q4_K_S의 차이점은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '두 가지 모두 4비트 양자화이지만, K_M(미디엄)과 K_S(스몰)는 양자화 블록당 메모리 할당이 다릅니다. Q4_K_M은 더 나은 품질 복원을 위해 더 많은 메타데이터를 사용합니다 — 7B 모델 기준 일반적으로 4.5–5 GB. Q4_K_S는 K_M 대비 300–400 MB를 절약하지만 3–5% 품질 손실이 있습니다. RAM이 4 GB 미만으로 극도로 제한된 경우를 제외하고는 Q4_K_M을 사용하십시오.',
+              'text': '둘 다 4비트 K-quant이며, K_M(미디엄)은 K_S(스몰)보다 더 많은 민감한 레이어를 높은 정밀도로 유지합니다. 7B 모델 기준 Q4_K_M은 약 4.5 GB, Q4_K_S는 약 4.1 GB입니다. 대략적인 기준으로 총 품질 손실은 Q4_K_S가 약 4–6%, Q4_K_M이 1–3%입니다. 그 몇백 MB가 모델이 들어가는지를 좌우하는 경우가 아니라면 Q4_K_M을 사용하십시오.',
             },
           },
           {
@@ -5913,7 +5878,7 @@ schema: {
             'name': '양자화는 추론 속도에 어떤 영향을 줍니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '양자화는 일반적으로 추론 속도를 10–40% 향상시킵니다. 4비트 가중치를 로드하고 처리하는 것이 16비트 부동소수점보다 빠르기 때문입니다. Q4_K_M 7B 모델은 소비자용 CPU에서 약 8–12 토큰/초로 실행되며, 동일한 모델이 FP16에서는 약 1–2 토큰/초로 실행됩니다. GPU는 이미 부동소수점 연산에 최적화되어 있기 때문에 GPU에서의 양자화 성능 향상은 작습니다(5–15% 빠름).',
+              'text': '양자화 모델은 토큰마다 메모리에서 읽어야 하는 데이터가 적기 때문에 일반적으로 FP16보다 빠릅니다. 얼마나 빨라지는지는 하드웨어, 추론 런타임, 모델이 GPU 메모리에 전부 들어가는지에 따라 달라집니다. PromptQuorum은 이 비교를 측정하지 않았으므로 수치를 제시하지 않습니다.',
             },
           },
           {
@@ -5929,7 +5894,7 @@ schema: {
             'name': '단일 RTX 4090에서 Llama 3.3 70B를 실행할 수 있습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '그렇습니다, 하지만 느립니다. Q4로 양자화(35 GB)하고 11 GB를 시스템 RAM으로 오프로드합니다. 5–10 토큰/초를 예상하십시오 — 실시간 채팅에는 너무 느리지만 배치 처리에는 적합합니다. 실용적인 70B 추론을 위해서는: 레이어 분할로 2× RTX 4090 또는 통합 메모리에 모델을 네이티브로 담을 수 있는 M5 Ultra 탑재 Mac Studio를 사용하십시오(PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다).',
+              'text': '가능하지만 느립니다. Llama 3.3 70B Q4_K_M 파일은 약 43 GB이므로 최소 약 19 GB는 시스템 RAM에 올라가야 합니다. 속도는 GPU 전용 추론보다 크게 낮아 배치 처리에는 쓸 수 있지만 실시간 채팅에는 맞지 않습니다. 대안은 레이어 분할을 쓰는 2× RTX 4090(48 GB, 빠듯함) 또는 모델을 통합 메모리에 담는 M5 Ultra 탑재 Mac Studio입니다(PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다).',
             },
           },
           {
@@ -5945,7 +5910,7 @@ schema: {
             'name': 'Mac Studio M5 Ultra는 70B 모델에 양자화가 필요합니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '경미한 양자화만 필요합니다. M5 Ultra 탑재 Mac Studio는 최소 96 GB 통합 메모리(최대 512 GB)를 제공하며, Llama 3.3 70B를 Q4(35 GB)로 네이티브 실행할 수 있습니다 — 오프로딩이나 레이어 분할 없이도 가능합니다. Q5에서도 70B가 맞습니다(44 GB). FP16 70B(140 GB)도 맞지만 더 느리게 실행됩니다. Q4는 Mac Studio 70B 워크플로의 최적 선택입니다.',
+              'text': '필요하지만 가벼운 양자화면 충분합니다. M5 Ultra 탑재 Mac Studio는 96 GB 통합 메모리(최대 512 GB)부터 시작하며, Llama 3.3 70B를 Q4_K_M(약 43 GB)으로 오프로딩이나 레이어 분할 없이 네이티브 실행합니다. Q5_K_M(약 50 GB)도 들어가고, Q8_0(약 75 GB)은 96 GB에서 빠듯합니다. FP16(약 141 GB)은 더 큰 메모리 구성이 필요합니다.',
             },
           },
           {
@@ -5953,7 +5918,7 @@ schema: {
             'name': '내 하드웨어에 가장 적합한 기법 조합은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '단일 RTX 4090 (24 GB): Q4 + 오프로딩으로 70B (느림). Q5 네이티브로 32B (빠름). 2× RTX 4090 (48 GB): Q5 + 레이어 분할로 70B. RTX 5090 (32 GB): Q4 네이티브로 70B (10–12 토큰/초). Mac Studio M5 Ultra (96–512 GB): 오프로딩 없이 Q4 네이티브로 70B 실행 — PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다.',
+              'text': '단일 RTX 4090 (24 GB): 32B Q4는 네이티브로 들어가며, 70B Q4는 오프로딩이 필요해 느립니다. 2× RTX 4090 (48 GB): 레이어 분할로 70B Q4 (빠듯함). RTX 5090 (32 GB): 32B는 네이티브, 70B Q4(약 43 GB)는 여전히 오프로딩이 필요합니다. M5 Ultra 탑재 Mac Studio (96–512 GB): 오프로딩 없이 70B Q4 네이티브 실행. PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다.',
             },
           },
           {
@@ -5996,7 +5961,7 @@ schema: {
           { '@type': 'ListItem', 'position': 2, 'name': '7B 모델', 'description': 'FP16: 14 GB RAM. Q4_K_M: 4.5 GB RAM. 절감: 68%. 8 GB RAM에서 실행 가능.' },
           { '@type': 'ListItem', 'position': 3, 'name': '13B 모델', 'description': 'FP16: 26 GB RAM. Q4_K_M: 8.5 GB RAM. 절감: 67%. 16 GB RAM에서 실행 가능.' },
           { '@type': 'ListItem', 'position': 4, 'name': '34B 모델', 'description': 'FP16: 68 GB RAM. Q4_K_M: 22 GB RAM. 절감: 68%. 32 GB RAM에서 실행 가능.' },
-          { '@type': 'ListItem', 'position': 5, 'name': '70B 모델', 'description': 'FP16: 140 GB RAM. Q4_K_M: 40 GB RAM. 절감: 71%. 48 GB RAM에서 실행 가능.' },
+          { '@type': 'ListItem', 'position': 5, 'name': '70B 모델', 'description': 'FP16: 140 GB RAM. Q4_K_M: 43 GB RAM. 절감: 69%. 64 GB RAM에서 실행 가능.' },
         ],
       },
       primaryTerm: 'LLM 양자화 및 VRAM 최적화',
@@ -6092,8 +6057,6 @@ schema: {
             { '수준': 'Q8_0', '비트': '8', 'RAM (7B)': '~7.7 GB', '품질 손실': '무시 가능', '사용 시기': 'RAM 16+ GB, 최고 품질' },
           ],
           columns: ['수준', '비트', 'RAM (7B)', '품질 손실', '사용 시기'],
-          image: '/images/llm-quantization-explained-quant-levels-hero-ko.webp',
-          imageCaption: '양자화 수준 비교: Q2_K(최고 압축)부터 Q8_0(최고 품질)까지. Q4_K_M은 대부분의 사용자에게 권장되는 표준입니다.',
         },
         calculator: {
           id: 'interactive-calculator',
@@ -6139,7 +6102,7 @@ schema: {
         compareQ4KMQ4KS: {
           id: 'q4-k-m-vs-q4-k-s',
           title: 'Q4_K_M vs Q4_K_S: 중간형 vs 소형 K-퀀트',
-          content: '**Q4_K_M과 Q4_K_S는 둘 다 4비트 K-퀀트이며, 차이는 몇 개의 레이어가 더 높은 정밀도를 유지하는지에 있습니다. Q4_K_M(Medium)은 더 많은 민감한 레이어를 6비트로 유지하는 반면, Q4_K_S(Small)는 더 많은 가중치를 4비트로 밀어넣어 7B 모델 기준 약 0.3–0.4 GB를 절약합니다.** llama.cpp에서 측정한 결과, Q4_K_S는 7B에서 약 +0.11의 퍼플렉시티를 추가하는 반면 Q4_K_M은 +0.05입니다 — 약 3–5% 더 많은 품질 손실입니다. 그 몇백 메가바이트가 모델이 VRAM에 들어가는지 여부를 결정할 때만 Q4_K_S를 선택하십시오.',
+          content: '**Q4_K_M과 Q4_K_S는 둘 다 4비트 K-퀀트이며, 차이는 몇 개의 레이어가 더 높은 정밀도를 유지하는지에 있습니다. Q4_K_M(Medium)은 더 많은 민감한 레이어를 6비트로 유지하는 반면, Q4_K_S(Small)는 더 많은 가중치를 4비트로 밀어넣어 7B 모델 기준 약 0.3–0.4 GB를 절약합니다.** llama.cpp에서 측정한 결과, Q4_K_S는 7B에서 약 +0.11의 퍼플렉시티를 추가하는 반면 Q4_K_M은 +0.05입니다 (대략적인 기준으로 총 품질 손실은 약 4–6%, Q4_K_M은 1–3%입니다). 그 몇백 메가바이트가 모델이 VRAM에 들어가는지 여부를 결정할 때만 Q4_K_S를 선택하십시오.',
           rows: [
             { '형식': 'Q4_K_S', '변형': 'Small', 'RAM (7B)': '~4.1 GB', '품질 손실': '~4–6% (작지만 실재함)', '선택 시기': 'VRAM에 맞추려면 ~0.4 GB가 필요할 때' },
             { '형식': 'Q4_K_M', '변형': 'Medium', 'RAM (7B)': '~4.5 GB', '품질 손실': '1–3% (균형)', '선택 시기': '기본값 — 약 0.4 GB 더 사용해 더 나은 품질' },
@@ -6200,7 +6163,7 @@ schema: {
             { '모델 크기': '7B', 'FP16': '~14 GB', 'Q8_0': '~7.7 GB', 'Q4_K_M': '~4.5 GB', 'Q3_K_S': '~3.3 GB' },
             { '모델 크기': '13B', 'FP16': '~26 GB', 'Q8_0': '~14 GB', 'Q4_K_M': '~8.5 GB', 'Q3_K_S': '~6 GB' },
             { '모델 크기': '34B', 'FP16': '~68 GB', 'Q8_0': '~36 GB', 'Q4_K_M': '~22 GB', 'Q3_K_S': '~16 GB' },
-            { '모델 크기': '70B', 'FP16': '~140 GB', 'Q8_0': '~70 GB', 'Q4_K_M': '~40 GB', 'Q3_K_S': '~30 GB' },
+            { '모델 크기': '70B', 'FP16': '~140 GB', 'Q8_0': '~75 GB', 'Q4_K_M': '~43 GB', 'Q3_K_S': '~31 GB' },
           ],
           columns: ['모델 크기', 'FP16', 'Q8_0', 'Q4_K_M', 'Q3_K_S'],
           image: '/images/ram-savings-by-model-size-en.svg',
@@ -6229,9 +6192,9 @@ schema: {
             { 'VRAM 용량': '4–6 GB', '최적 양자화': 'Q3_K_S 또는 Q4_K_M', '모델 크기': '3B, 7B (Q4) | 7B (Q3)', '품질': 'Q3 기준 5–10% 손실 | Q4 기준 1–3%' },
             { 'VRAM 용량': '6–8 GB', '최적 양자화': 'Q4_K_M (권장)', '모델 크기': '7B 네이티브', '품질': '1–3% 손실 (체감 불가)' },
             { 'VRAM 용량': '12–16 GB', '최적 양자화': 'Q5_K_M', '모델 크기': '7B, 13B 네이티브', '품질': '<1% 손실 (최소)' },
-            { 'VRAM 용량': '24 GB (RTX 4090)', '최적 양자화': 'Q5_K_M 또는 Q6_K', '모델 크기': '13B, 32B 네이티브 | Q4 + 오프로드로 70B', '품질': '무시 가능 <0.5%' },
-            { 'VRAM 용량': '32 GB (RTX 5090)', '최적 양자화': 'Q5_K_M, Q6_K 또는 Q8_0', '모델 크기': '70B @ Q4 (35 GB), Q5 (43 GB)', '품질': '0–2% 손실' },
-            { 'VRAM 용량': '48+ GB (2× RTX 4090)', '최적 양자화': 'Q5_K_M 또는 Q8_0', '모델 크기': '레이어 분할로 70B 네이티브', '품질': '무시 가능 <0.5%' },
+            { 'VRAM 용량': '24 GB (RTX 4090)', '최적 양자화': 'Q8_0 (13B까지) 또는 Q4/Q5 (32B)', '모델 크기': '13B, 32B는 Q4/Q5 | 70B Q4 + 오프로드', '품질': '<1% 손실 (최소)' },
+            { 'VRAM 용량': '32 GB (RTX 5090)', '최적 양자화': 'Q8_0 (13B까지) 또는 Q5/Q6 (32B)', '모델 크기': '32B 네이티브 | 70B Q4 (~43 GB)는 오프로드 필요', '품질': '<1% 손실 (최소)' },
+            { 'VRAM 용량': '48+ GB (2× RTX 4090)', '최적 양자화': 'Q4_K_M', '모델 크기': '레이어 분할로 70B Q4 (~43 GB)', '품질': '1–3% 손실' },
           ],
           columns: ['VRAM 용량', '최적 양자화', '모델 크기', '품질'],
           items: [
@@ -6259,10 +6222,10 @@ schema: {
           title: '오프로딩: CPU RAM 활용',
           content: [
             '**VRAM이 가득 찼을 때 모델은 레이어를 시스템 RAM으로 오프로드(이동)할 수 있습니다.** 오프로딩은 속도를 희생하고 용량을 확보합니다.',
-            '시나리오: RTX 4090 (24 GB)에서 70B Q4 모델 실행. 모델에 35 GB가 필요한 경우, 오프로딩을 사용하면 약 5–10 토큰/초로 실행 가능합니다 (80%를 RAM으로 이동).',
+            '시나리오: RTX 4090 (24 GB)에서 Llama 3.3 70B Q4 실행. 모델 파일이 약 43 GB이므로 약 19 GB 이상(40% 넘게)이 시스템 RAM으로 가며, 생성 속도는 GPU 전용보다 훨씬 느립니다.',
             '오프로딩은 최후의 수단입니다 — 추론을 실용적이지 않게 만듭니다. 오프라인 배치 처리나 실험 목적으로만 사용하십시오.',
           ],
-          codeBlock: '# Ollama: 오프로딩 활성화\nexport OLLAMA_NUM_GPU=0  # GPU 비활성화 (CPU 강제)\nollama run llama3.3:70b\n\n# vLLM: CPU 오프로드 활성화 (부분)\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --gpu-memory-utilization 0.7 \\\n  --cpu-offload-gb 10  # RAM으로 10GB 오프로드',
+          codeBlock: '# Ollama는 모델을 GPU와 RAM에 자동으로 나눕니다\nollama run llama3.3:70b\nollama ps   # PROCESSOR 열에 CPU/GPU 비율이 표시됩니다\n\n# "ollama run" 안에서 GPU 레이어 수를 직접 설정\n/set parameter num_gpu 20\n\n# llama.cpp: -ngl로 GPU에 올릴 레이어 수 지정\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M -ngl 35',
           codeLanguage: 'bash',
         },
         layerSplitting: {
@@ -6275,7 +6238,7 @@ schema: {
             '- 분할 시: 각 GPU에 절반의 모델 가중치 할당. 추론 속도는 엔진과 연결 방식에 따라 다르며 PromptQuorum은 이 구성을 테스트하지 않았습니다.',
             '레이어 분할은 프로덕션 배포에 실용적이며 사용자에게 투명하게 작동합니다.',
           ],
-          codeBlock: '# vLLM: 자동 텐서 병렬 처리\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 2  # 2개의 GPU에 분산\n\n# llama.cpp: 멀티 GPU 지원\nollama run llama3.3:70b  # GPU를 자동 감지하여 분할',
+          codeBlock: '# vLLM: 4비트(AWQ) 모델을 GPU 2개에 분산\nvllm serve casperhansen/llama-3.3-70b-instruct-awq \\\n  --tensor-parallel-size 2 \\\n  --max-model-len 8192\n\n# llama.cpp: 레이어가 인식된 모든 GPU에 분산됩니다\nllama-server -hf bartowski/Llama-3.3-70B-Instruct-GGUF:Q4_K_M \\\n  -ngl all --split-mode layer -c 8192',
           codeLanguage: 'bash',
         },
         kvCacheQuantization: {
@@ -6297,12 +6260,12 @@ schema: {
           content: [
             '**세 가지 기법을 모두 결합하면 최상의 결과를 얻을 수 있습니다.** 구체적인 하드웨어 계획을 위해서는 [VRAM 요구 사항 가이드](/ko/local-llms/how-much-vram-local-llm)를 참고하십시오.',
             '**시나리오 1: 단일 RTX 4090 (24 GB)에서 70B 실행**',
-            '- Q4로 양자화 (35 GB → 18 GB)',
-            '- 나머지 6 GB 오프로딩 (시스템 RAM으로)',
-            '- 결과: 약 8–10 토큰/초 (느리지만 작동함)',
+            '- Q4로 양자화 (약 43 GB)',
+            '- 약 19 GB 이상을 시스템 RAM으로 오프로드',
+            '- 결과: 작동하지만 GPU 전용보다 훨씬 느림 (PromptQuorum 미측정)',
             '**시나리오 2: 2× RTX 4090에서 70B 실행**',
-            '- Q5로 양자화 (43.75 GB)',
-            '- 2개의 GPU에 레이어 분할 (각 22 GB)',
+            '- Q4로 양자화 (약 43 GB)',
+            '- 2개의 GPU에 레이어 분할 (각 약 22 GB, 컨텍스트 여유 적음)',
             '- 결과: PromptQuorum은 속도를 테스트하지 않았습니다',
           ],
         },
@@ -6311,7 +6274,7 @@ schema: {
           title: '성능 트레이드오프는 무엇입니까?',
           content: '**각 기법은 VRAM 절감을 속도 페널티와 교환합니다.** 양자화는 영향이 최소적이며, 오프로딩은 5–10배 속도 저하를 초래하고, 레이어 분할은 약 5% 오버헤드를 추가합니다.',
           rows: [
-            { '기법': '양자화 (Q4)', '절감된 VRAM': '50%', '속도 영향': '없음 (±5%)', '품질 영향': '미미' },
+            { '기법': '양자화 (Q4)', '절감된 VRAM': '70-75%', '속도 영향': '없음 (±5%)', '품질 영향': '미미' },
             { '기법': '오프로딩 (CPU RAM)', '절감된 VRAM': '60–80%', '속도 영향': '5–10배 느림', '품질 영향': '없음' },
             { '기법': '레이어 분할 (GPU 2개)', '절감된 VRAM': '해당 없음 (더 큰 모델 가능)', '속도 영향': '5–10% 느림', '품질 영향': '없음' },
             { '기법': '양자화 + 오프로딩', '절감된 VRAM': '75–90%', '속도 영향': '3–5배 느림', '품질 영향': '미미' },
@@ -6323,13 +6286,13 @@ schema: {
           title: 'Mac Studio M5 Ultra: 오프로딩 없이 70B 네이티브 실행',
           content: [
             '**M5 Ultra 탑재 Mac Studio($5,499부터, 96 GB 통합 메모리 기본 탑재, 최대 512 GB)는 Llama 3.3 70B를 Q4로 네이티브 실행할 수 있습니다 — 오프로딩도 레이어 분할도 필요하지 않습니다.**',
-            '애플은 2026년 8월 25일 두 가지 칩으로 Mac Studio 라인업을 새로 선보였습니다: M5 Max($2,499부터, 최대 128 GB 통합 메모리, 애플이 공개한 사양 기준 최대 614 GB/s 대역폭)와 M5 Ultra($5,499부터 96 GB, 최대 512 GB, 애플이 공개한 사양 기준 최대 1.2 TB/s 대역폭)입니다. 두 칩 모두 이전 M2 Ultra 세대(최대 192 GB, 약 800 GB/s)를 대체합니다. DDR5 시스템 RAM 오프로딩은 여전히 약 90 GB/s로 제한됩니다 — 이 대역폭 격차가 70B급 모델에서 통합 메모리가 오프로딩보다 우수한 이유입니다.',
+            '애플은 2026년 8월 25일 두 가지 칩으로 Mac Studio 라인업을 새로 선보였습니다: M5 Max($2,499부터, 최대 128 GB 통합 메모리, 애플이 공개한 사양 기준 최대 614 GB/s 대역폭)와 M5 Ultra($5,499부터 96 GB, 최대 512 GB, 애플이 공개한 사양 기준 최대 1.2 TB/s 대역폭)입니다. M5 Max는 M4 Max를, M5 Ultra는 M3 Ultra(최대 512 GB)를 대체합니다. DDR5 시스템 RAM 오프로딩은 여전히 약 90 GB/s로 제한됩니다 — 이 대역폭 격차가 70B급 모델에서 통합 메모리가 오프로딩보다 우수한 이유입니다.',
             'Apple의 발표에서는 대부분의 구성이 2026년 9월 22일에, M5 Ultra의 512 GB 구성이 2026년 10월 말에 출하되는 것으로 명시되었습니다. PromptQuorum은 이 하드웨어를 테스트하지 않았으므로 신규 칩의 초당 토큰 수치는 표기하지 않습니다.',
           ],
           rows: [
-            { '구성': '1× RTX 4090 + 오프로딩', '모델': 'Llama 3.3 70B Q4', '속도': '5–10 토큰/초', '복잡도': '보통' },
-            { '구성': '2× RTX 4090 레이어 분할', '모델': 'Llama 3.3 70B Q5', '속도': '미측정', '복잡도': '높음' },
-            { '구성': '1× RTX 5090 (32 GB)', '모델': 'Llama 3.3 70B Q4', '속도': '10–12 토큰/초', '복잡도': '낮음' },
+            { '구성': '1× RTX 4090 + 오프로딩', '모델': 'Llama 3.3 70B Q4', '속도': '미측정', '복잡도': '보통' },
+            { '구성': '2× RTX 4090 레이어 분할', '모델': 'Llama 3.3 70B Q4', '속도': '미측정', '복잡도': '높음' },
+            { '구성': '1× RTX 5090 (32 GB) + 오프로딩', '모델': 'Llama 3.3 70B Q4', '속도': '미측정', '복잡도': '보통' },
             { '구성': 'Mac Studio M5 Ultra (96 GB~)', '모델': 'Llama 3.3 70B Q4', '속도': '아직 미측정', '복잡도': '낮음 (플러그 앤 플레이)' },
           ],
           columns: ['구성', '모델', '속도', '복잡도'],
@@ -6397,15 +6360,15 @@ schema: {
             { q: 'Q4_K_M과 Q4_0의 차이점은 무엇입니까?', a: 'Q4_K_M과 Q4_0은 둘 다 4비트 양자화이지만 서로 다른 알고리즘을 사용합니다. Q4_0은 초기 llama.cpp의 원래 균일 4비트 형식입니다. Q4_K_M은 2023년에 도입된 K-퀀트로, 가중치를 블록으로 그룹화하고 각 블록 내에서 혼합 정밀도를 적용하여 동일한 RAM 사용량으로 5-8%의 품질을 회복합니다. Hugging Face에서 두 가지를 모두 볼 경우 항상 Q4_K_M을 선택하십시오. Q4_0은 레거시 호환성을 위해서만 존재합니다.' },
             { q: 'Hugging Face의 다른 제공자가 만든 Q4_K_M 모델 간에 품질 차이가 있습니까?', a: '양자화 알고리즘은 llama.cpp에서 표준화되어 있으므로, 동일한 기본 모델의 Q4_K_M 양자화는 GGUF 파일을 누가 만들었는지에 관계없이 거의 동일합니다. 그러나 일부 제공자는 imatrix 양자화를 적용하여 동일한 비트 수에서 품질을 향상시킵니다. "imat" 또는 "importance matrix"로 설명된 파일은 일반적으로 동일한 비트 수에서 더 높은 품질을 제공합니다.' },
             { q: '이매트릭스(imatrix) 양자화란 무엇입니까?', a: 'imatrix(중요도 행렬) 양자화는 교정 데이터를 사용하여 모델 출력에 미치는 중요도에 따라 가중치에 서로 다른 정밀도 수준을 할당합니다. 예측에 가장 큰 영향을 미치는 가중치는 더 많은 비트로 양자화되고, 덜 중요한 가중치는 더 적은 비트를 사용합니다. 결과: 균일 양자화 대비 동일한 비트 수에서 더 나은 품질. llama.cpp 양자화 문서에 따르면 적절한 imatrix 파일을 사용하면 양자화로 인한 정확도 손실을 줄일 수 있습니다.' },
-            { q: 'Q4_K_M과 Q4_K_S의 차이점은 무엇입니까?', a: '두 가지 모두 4비트 양자화이지만, K_M(미디엄)과 K_S(스몰)는 양자화 블록당 메모리 할당이 다릅니다. Q4_K_M은 더 나은 품질 복원을 위해 더 많은 메타데이터를 사용합니다 — 7B 모델 기준 일반적으로 4.5–5 GB. Q4_K_S는 K_M 대비 300–400 MB를 절약하지만 3–5% 품질 손실이 있습니다. RAM이 4 GB 미만으로 극도로 제한된 경우를 제외하고는 Q4_K_M을 사용하십시오.' },
+            { q: 'Q4_K_M과 Q4_K_S의 차이점은 무엇입니까?', a: '둘 다 4비트 K-quant이며, K_M(미디엄)은 K_S(스몰)보다 더 많은 민감한 레이어를 높은 정밀도로 유지합니다. 7B 모델 기준 Q4_K_M은 약 4.5 GB, Q4_K_S는 약 4.1 GB입니다. 대략적인 기준으로 총 품질 손실은 Q4_K_S가 약 4–6%, Q4_K_M이 1–3%입니다. 그 몇백 MB가 모델이 들어가는지를 좌우하는 경우가 아니라면 Q4_K_M을 사용하십시오.' },
             { q: 'Q8_0과 Q8_K_XL의 차이점은 무엇입니까?', a: 'Q8_0은 llama.cpp의 표준 8비트 양자화입니다 — 모든 가중치가 8비트이며, 7B 모델 기준 약 7.7 GB, FP16 대비 손실은 0.5% 미만입니다. Q8_K_XL은 표준 llama.cpp 유형이 아니라 Unsloth의 "Dynamic" GGUF 변형으로, 8비트 기반을 유지하면서 가장 민감한 레이어(임베딩, 어텐션, 출력)를 16비트로 업캐스트하여 품질을 완전한 FP16에 더 가깝게 만듭니다. Q8_0이 대부분의 사용자에게 이미 사실상 무손실이므로, Q8_K_XL은 마지막 몇 분의 1 퍼센트의 정밀도가 필요하고 여유 VRAM이 있을 때만 도움이 됩니다. 파일 크기는 모델마다 다르므로 다운로드 전에 LM Studio나 Hugging Face에서 크기를 확인하십시오.' },
             { q: '양자화 수준 간 전환 시 모델을 다시 다운로드해야 합니까?', a: '그렇습니다 — 양자화 수준 전환에는 다른 GGUF 파일을 다운로드하거나 직접 기본 모델을 재양자화해야 합니다. Q4_K_M으로 양자화된 모델은 원본 FP16 모델 없이는 Q5_K_M으로 다시 변환할 수 없습니다. 대부분의 사용자는 원하는 양자화 수준의 미리 양자화된 GGUF 파일을 Hugging Face에서 다운로드합니다.' },
-            { q: '양자화는 추론 속도에 어떤 영향을 줍니까?', a: '양자화는 일반적으로 추론 속도를 10–40% 향상시킵니다. 4비트 가중치를 로드하고 처리하는 것이 16비트 부동소수점보다 빠르기 때문입니다. Q4_K_M 7B 모델은 소비자용 CPU에서 약 8–12 토큰/초로 실행되며, 동일한 모델이 FP16에서는 약 1–2 토큰/초로 실행됩니다. GPU는 이미 부동소수점 연산에 최적화되어 있기 때문에 GPU에서의 양자화 성능 향상은 작습니다(5–15% 빠름).' },
+            { q: '양자화는 추론 속도에 어떤 영향을 줍니까?', a: '양자화 모델은 토큰마다 메모리에서 읽어야 하는 데이터가 적기 때문에 일반적으로 FP16보다 빠릅니다. 얼마나 빨라지는지는 하드웨어, 추론 런타임, 모델이 GPU 메모리에 전부 들어가는지에 따라 달라집니다. PromptQuorum은 이 비교를 측정하지 않았으므로 수치를 제시하지 않습니다.' },
             { q: 'Ollama는 기본적으로 어떤 양자화 수준을 사용합니까?', a: 'Ollama 라이브러리의 대부분 모델은 Q4_K_M을 기본값으로 사용하지만 전부는 아닙니다. 예를 들어 `gpt-oss:20b`의 기본값은 MXFP4를 사용하며 크기는 약 14 GB입니다. `ollama pull llama3.1:8b`를 실행하면 Q4_K_M 변형을 다운로드합니다. 이 기본값은 대부분의 사용자에게 품질과 RAM 요구 사항의 균형을 잘 맞춥니다. 다른 양자화를 가져오려면 태그를 추가하십시오: `ollama pull llama3.1:8b-instruct-q5_K_M` 또는 `ollama pull llama3.1:8b-instruct-q8_0`.' },
-            { q: '단일 RTX 4090에서 Llama 3.3 70B를 실행할 수 있습니까?', a: '그렇습니다, 하지만 느립니다. Q4로 양자화(35 GB)하고 11 GB를 시스템 RAM으로 오프로드합니다. 5–10 토큰/초를 예상하십시오 — 실시간 채팅에는 너무 느리지만 배치 처리에는 적합합니다. 실용적인 70B 추론을 위해서는: 레이어 분할로 2× RTX 4090 또는 통합 메모리에 모델을 네이티브로 담을 수 있는 M5 Ultra 탑재 Mac Studio를 사용하십시오(PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다).' },
+            { q: '단일 RTX 4090에서 Llama 3.3 70B를 실행할 수 있습니까?', a: '가능하지만 느립니다. Llama 3.3 70B Q4_K_M 파일은 약 43 GB이므로 최소 약 19 GB는 시스템 RAM에 올라가야 합니다. 속도는 GPU 전용 추론보다 크게 낮아 배치 처리에는 쓸 수 있지만 실시간 채팅에는 맞지 않습니다. 대안은 레이어 분할을 쓰는 2× RTX 4090(48 GB, 빠듯함) 또는 모델을 통합 메모리에 담는 M5 Ultra 탑재 Mac Studio입니다(PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다).' },
             { q: '양자화와 오프로딩의 차이점은 무엇입니까?', a: '양자화는 모델 가중치 정밀도를 영구적으로 줄입니다(FP16 → Q4). 모델 파일이 작아집니다. 오프로딩은 런타임에 모델 레이어를 VRAM에서 시스템 RAM으로 이동합니다. 양자화는 품질에 미치는 영향이 최소화되고(±5%), 오프로딩은 5–10배 속도 저하를 초래합니다. 양자화를 먼저 사용하고, 오프로딩은 최후의 수단으로 사용하십시오.' },
-            { q: 'Mac Studio M5 Ultra는 70B 모델에 양자화가 필요합니까?', a: '경미한 양자화만 필요합니다. M5 Ultra 탑재 Mac Studio는 최소 96 GB 통합 메모리(최대 512 GB)를 제공하며, Llama 3.3 70B를 Q4(35 GB)로 네이티브 실행할 수 있습니다 — 오프로딩이나 레이어 분할 없이도 가능합니다. Q5에서도 70B가 맞습니다(44 GB). FP16 70B(140 GB)도 맞지만 더 느리게 실행됩니다. Q4는 Mac Studio 70B 워크플로의 최적 선택입니다.' },
-            { q: '내 하드웨어에 가장 적합한 기법 조합은 무엇입니까?', a: '단일 RTX 4090 (24 GB): Q4 + 오프로딩으로 70B (느림). Q5 네이티브로 32B (빠름). 2× RTX 4090 (48 GB): Q5 + 레이어 분할로 70B. RTX 5090 (32 GB): Q4 네이티브로 70B (10–12 토큰/초). Mac Studio M5 Ultra (96–512 GB): 오프로딩 없이 Q4 네이티브로 70B 실행 — PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다.' },
+            { q: 'Mac Studio M5 Ultra는 70B 모델에 양자화가 필요합니까?', a: '필요하지만 가벼운 양자화면 충분합니다. M5 Ultra 탑재 Mac Studio는 96 GB 통합 메모리(최대 512 GB)부터 시작하며, Llama 3.3 70B를 Q4_K_M(약 43 GB)으로 오프로딩이나 레이어 분할 없이 네이티브 실행합니다. Q5_K_M(약 50 GB)도 들어가고, Q8_0(약 75 GB)은 96 GB에서 빠듯합니다. FP16(약 141 GB)은 더 큰 메모리 구성이 필요합니다.' },
+            { q: '내 하드웨어에 가장 적합한 기법 조합은 무엇입니까?', a: '단일 RTX 4090 (24 GB): 32B Q4는 네이티브로 들어가며, 70B Q4는 오프로딩이 필요해 느립니다. 2× RTX 4090 (48 GB): 레이어 분할로 70B Q4 (빠듯함). RTX 5090 (32 GB): 32B는 네이티브, 70B Q4(약 43 GB)는 여전히 오프로딩이 필요합니다. M5 Ultra 탑재 Mac Studio (96–512 GB): 오프로딩 없이 70B Q4 네이티브 실행. PromptQuorum은 이 칩을 테스트하지 않았으므로 토큰/초 수치는 제시하지 않습니다.' },
             {
               q: 'IQ4_XS가 Q4_K_M보다 더 좋습니까?',
               a: 'IQ4_XS는 더 작을 뿐 반드시 더 좋은 것은 아닙니다. llama.cpp의 Llama 3.1 8B 표에서 IQ4_XS는 4.17 GiB, Q4_K_M은 4.58 GiB입니다. 이 표에는 크기와 속도만 있고 품질 수치는 없으므로, 바꾸기 전에 사용하는 모델에서 퍼플렉시티나 KL 발산을 측정하십시오. Q4_K_M이 VRAM에 들어간다면 그대로 사용하십시오. 출처: [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md).',
