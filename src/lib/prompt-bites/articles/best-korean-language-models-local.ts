@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Korean-first pick: EXAONE 4.5 33B (LG AI Research) — but its license is non-commercial',
           'Commercial pick: Qwen3.8-27B (Apache 2.0) — test Korean quality on your own prompts, since its model card lists no Korean scores',
           'Mid-range hardware: HyperCLOVA X SEED Think 14B (Naver) — Korean-tuned, own license, check terms',
-          'Large workstations only: Solar Open 100B (Upstage, 12B active) and K-EXAONE 2.0 (750B, Apache 2.0, 16 H200 GPUs in the serving example)',
+          'Large workstations: Solar Open 100B (Upstage, 12B active). Servers only: K-EXAONE 2.0 (750B, Apache 2.0, 16 H200 GPUs in the serving example)',
         ],
       },
       bestPick: {
@@ -170,7 +170,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'الاختيار المتمحور حول الكورية: EXAONE 4.5 33B (LG AI Research) — لكن ترخيصه غير تجاري',
           'الاختيار التجاري: Qwen3.8-27B (Apache 2.0) — اختبر جودة الكورية بمطالباتك لأن بطاقته لا تذكر درجات كورية',
           'العتاد المتوسط: HyperCLOVA X SEED Think 14B (Naver) — مضبوط للكورية، بترخيص خاص، تحقق من الشروط',
-          'محطات العمل الكبيرة فقط: Solar Open 100B (Upstage، 12B نشط) وK-EXAONE 2.0 (750B، Apache 2.0، مثال التشغيل يستخدم 16 وحدة H200)',
+          'محطات العمل الكبيرة: Solar Open 100B (Upstage، 12B نشط). للخوادم فقط: K-EXAONE 2.0 (750B، Apache 2.0، مثال التشغيل يستخدم 16 وحدة H200)',
         ],
       },
       bestPick: {
@@ -293,7 +293,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Koreanisch-zentrierte Wahl: EXAONE 4.5 33B (LG AI Research) — aber nichtkommerzielle Lizenz',
           'Kommerzielle Wahl: Qwen3.8-27B (Apache 2.0) — Koreanisch-Qualität mit eigenen Prompts testen, da die Modellkarte keine koreanischen Werte nennt',
           'Mittelklasse-Hardware: HyperCLOVA X SEED Think 14B (Naver) — auf Koreanisch abgestimmt, eigene Lizenz, Bedingungen prüfen',
-          'Nur große Workstations: Solar Open 100B (Upstage, 12 Mrd. aktiv) und K-EXAONE 2.0 (750B, Apache 2.0, im Serving-Beispiel 16 H200-GPUs)',
+          'Große Workstations: Solar Open 100B (Upstage, 12 Mrd. aktiv). Nur Server: K-EXAONE 2.0 (750B, Apache 2.0, im Serving-Beispiel 16 H200-GPUs)',
         ],
       },
       bestPick: {
@@ -416,7 +416,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Opción centrada en coreano: EXAONE 4.5 33B (LG AI Research) — pero con licencia no comercial',
           'Opción comercial: Qwen3.8-27B (Apache 2.0) — pruebe la calidad en coreano con sus prompts, su ficha no lista puntuaciones en coreano',
           'Hardware de gama media: HyperCLOVA X SEED Think 14B (Naver) — ajustado al coreano, licencia propia, revise las condiciones',
-          'Solo estaciones grandes: Solar Open 100B (Upstage, 12B activos) y K-EXAONE 2.0 (750B, Apache 2.0, 16 GPU H200 en el ejemplo de servicio)',
+          'Estaciones grandes: Solar Open 100B (Upstage, 12B activos). Solo servidores: K-EXAONE 2.0 (750B, Apache 2.0, 16 GPU H200 en el ejemplo de servicio)',
         ],
       },
       bestPick: {
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Choix centré sur le coréen : EXAONE 4.5 33B (LG AI Research) — mais licence non commerciale',
           'Choix commercial : Qwen3.8-27B (Apache 2.0) — testez la qualité en coréen sur vos prompts, sa fiche n\'indique aucun score coréen',
           'Matériel milieu de gamme : HyperCLOVA X SEED Think 14B (Naver) — adapté au coréen, licence propre, vérifiez les conditions',
-          'Grosses stations uniquement : Solar Open 100B (Upstage, 12 Md actifs) et K-EXAONE 2.0 (750B, Apache 2.0, 16 GPU H200 dans l\'exemple de serving)',
+          'Grosses stations : Solar Open 100B (Upstage, 12 Md actifs). Serveurs uniquement : K-EXAONE 2.0 (750B, Apache 2.0, 16 GPU H200 dans l\'exemple de serving)',
         ],
       },
       bestPick: {
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '韓国語中心の選択:EXAONE 4.5 33B(LG AI Research)— ただしライセンスは非商用',
           '商用の選択:Qwen3.8-27B(Apache 2.0)— モデルカードに韓国語スコアがないため、自分のプロンプトで品質を確認',
           '中程度のハードウェア:HyperCLOVA X SEED Think 14B(Naver)— 韓国語向けに調整、独自ライセンスのため条件を確認',
-          '大型ワークステーション向け:Solar Open 100B(Upstage、アクティブ12B)とK-EXAONE 2.0(750B、Apache 2.0、サービング例はH200を16基)',
+          '大型ワークステーション向け:Solar Open 100B(Upstage、アクティブ12B)。サーバー専用:K-EXAONE 2.0(750B、Apache 2.0、サービング例はH200を16基)',
         ],
       },
       bestPick: {
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '한국어 중심 선택: EXAONE 4.5 33B(LG AI Research) — 단, 라이선스는 비상업용',
           '상업용 선택: Qwen3.8-27B(Apache 2.0) — 모델 카드에 한국어 점수가 없으므로 직접 프롬프트로 한국어 품질을 테스트',
           '중급 하드웨어: HyperCLOVA X SEED Think 14B(Naver) — 한국어에 맞춰 조정, 자체 라이선스이므로 조건 확인',
-          '대형 워크스테이션 전용: Solar Open 100B(Upstage, 활성 12B)와 K-EXAONE 2.0(750B, Apache 2.0, 서빙 예시는 H200 16장)',
+          '대형 워크스테이션: Solar Open 100B(Upstage, 활성 12B). 서버 전용: K-EXAONE 2.0(750B, Apache 2.0, 서빙 예시는 H200 16장)',
         ],
       },
       bestPick: {
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Escolha focada em coreano: EXAONE 4.5 33B (LG AI Research) — mas com licença não comercial',
           'Escolha comercial: Qwen3.8-27B (Apache 2.0) — teste a qualidade em coreano com seus prompts, pois sua ficha não lista pontuações em coreano',
           'Hardware intermediário: HyperCLOVA X SEED Think 14B (Naver) — ajustado ao coreano, licença própria, verifique os termos',
-          'Apenas estações grandes: Solar Open 100B (Upstage, 12B ativos) e K-EXAONE 2.0 (750B, Apache 2.0, 16 GPUs H200 no exemplo de serviço)',
+          'Estações grandes: Solar Open 100B (Upstage, 12B ativos). Apenas servidores: K-EXAONE 2.0 (750B, Apache 2.0, 16 GPUs H200 no exemplo de serviço)',
         ],
       },
       bestPick: {
@@ -1031,7 +1031,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '以韩语为核心的选择：EXAONE 4.5 33B（LG AI Research）——但许可证为非商业',
           '商业选择：Qwen3.8-27B（Apache 2.0）——模型卡未列出韩语分数，请用自己的提示词测试韩语质量',
           '中端硬件：HyperCLOVA X SEED Think 14B（Naver）——针对韩语调优，使用独立许可证，请核对条款',
-          '仅限大型工作站：Solar Open 100B（Upstage，激活 12B）和 K-EXAONE 2.0（750B，Apache 2.0，部署示例使用 16 块 H200）',
+          '大型工作站：Solar Open 100B（Upstage，激活 12B）。仅限服务器：K-EXAONE 2.0（750B，Apache 2.0，部署示例使用 16 块 H200）',
         ],
       },
       bestPick: {
