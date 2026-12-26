@@ -53,7 +53,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-12', version: '3.1.3', versionSourceUrl: 'https://apps.apple.com/us/app/id6758898098' },
   verdict: 'Best for iPhone and iPad owners on iOS 18 or later who want one paid-once chat app for their own Ollama or LM Studio server, offline GGUF or MLX models and their own API keys; limited by closed source, a price paid before trying, few store ratings, and privacy claims PromptQuorum could not verify.',
   lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-08',
+  lastUpstreamUpdate: '2026-12-17', // App Store: version 3.1.4, current version release date 2026-12-17 (iTunes lookup, read 2026-12-26)
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6758898098',
   founderReviewedDate: '2026-12-12', // Ezel Bayraktar read the review against the app, confirmed it and asked for it to be marked as reviewed. Single review, so no founderReviewDates.
   founder: {

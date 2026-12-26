@@ -57,6 +57,6 @@ export const app: ToolRecord = {
   lastVerifiedDate: '2026-12-05',
   hqCountry: 'CH', // privacy policy: Swiss FADP and Swiss Federal Data Protection and Information Commissioner; terms section 9: Swiss law, courts at the publisher's domicile in Switzerland
   hqCountrySource: 'https://pocketbotapp.com/terms',
-  lastUpstreamUpdate: '2026-11-26', // App Store: version 1.1, current version release date 2026-11-26 (iTunes lookup, read 2026-12-05)
+  lastUpstreamUpdate: '2026-12-08', // App Store: version 1.2, current version release date 2026-12-08 (iTunes lookup, read 2026-12-26)
   lastUpstreamUpdateSource: 'https://apps.apple.com/app/pocketbot-private-ai-chat/id6832368909',
 }

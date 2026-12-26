@@ -57,6 +57,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for iPhone, iPad and Mac owners on iOS 17 or later who want a local AI assistant that, per its maker, answers by voice or text with no internet right after install, for a one-time $0.99; limited by closed source, a large 3.8 GB download, a small built-in model that can be wrong, an app only weeks old with almost no store ratings, and privacy and test claims PromptQuorum could not verify.',
   lastVerifiedDate: '2026-12-07',
-  lastUpstreamUpdate: '2026-12-01', // App Store: version 1.2, current version release date 2026-12-01 (iTunes lookup, read 2026-12-07)
+  lastUpstreamUpdate: '2026-12-13', // App Store: version 1.3, current version release date 2026-12-13 (iTunes lookup, read 2026-12-26)
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/chocky-offline-ai-assistant/id6829019066',
 }
