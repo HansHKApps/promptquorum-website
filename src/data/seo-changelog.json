@@ -142203,7 +142203,11 @@
     ],
     "reason": "Audit fix F0405-F0417: discontinued tool removed from H1 and body, product status updated",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f08a0f32-9566-4d46-a656-5001ec84816b",
@@ -142218,7 +142222,11 @@
     ],
     "reason": "audit F0562: meta description promised best cameras the page does not name",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "270c2cf0-b598-47a5-bde7-82a555bfb770",
@@ -142233,7 +142241,11 @@
     ],
     "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "4fadc233-56ac-4aa1-82da-d851f2901ac8",
@@ -142248,7 +142260,11 @@
     ],
     "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "c902adfa-b3c5-43ba-a089-45bbda9d9782",
@@ -142263,7 +142279,11 @@
     ],
     "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "aa80760f-c00c-4f51-866e-53e080470497",
@@ -142278,7 +142298,11 @@
     ],
     "reason": "audit F0567: seoTitle narrower than H1 and content (all 9 locales)",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "ea62ed9b-07f5-4472-83b6-4701c481dc0a",
@@ -142293,7 +142317,11 @@
     ],
     "reason": "audit F0589: stray question mark in title",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "0f372c9d-4016-4baa-958a-0ccaa094e455",
@@ -142308,7 +142336,11 @@
     ],
     "reason": "audit fix: prices re-read 26 Dec 2026 (all languages)",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "a91b62d5-33f2-460c-b38d-acd2dcd12f16",
@@ -142345,7 +142377,11 @@
       "ctr": 0.016891891891891893,
       "period": "28d (pulled 2026-12-26)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d50b1f08-6317-43f8-b62c-29170b6a907e",
@@ -142376,7 +142412,11 @@
       "ctr": 0.04772831574116567,
       "period": "28d (pulled 2026-12-26)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "c9660a5a-b3fa-4a9d-9314-2735f5a1cf8e",
@@ -142401,7 +142441,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "ee886003-361f-45e8-9b75-fd3150d637f6",
@@ -142426,7 +142470,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d9e3a3d6-cf3a-4d86-8ea4-7548f0fdc2ec",
@@ -142451,7 +142499,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "cb583ca2-113d-4e91-bc9e-9cd7f5fad1f5",
@@ -142476,7 +142528,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "8fda5708-3150-48b8-8035-71bf0f39d22b",
@@ -142513,7 +142569,11 @@
       "ctr": 0.05691768826619965,
       "period": "28d (pulled 2026-12-26)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "c9f3e2a1-4a42-4887-be17-f73cef1799a7",
@@ -142538,7 +142598,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "efb34ad6-4e9e-4e49-8819-9a40744fe287",
@@ -142569,7 +142633,11 @@
       "ctr": 0.07295373665480427,
       "period": "28d (pulled 2026-12-26)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "bd09faf6-2d34-4792-b0ce-dce3959b641d",
@@ -142599,7 +142667,11 @@
       "best local llm for iphone"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d1c79270-add7-48ed-86a4-5f17651c292e",
@@ -142624,7 +142696,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "9aed254e-f408-4d3c-aa33-740326a833dc",
@@ -142649,7 +142725,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f5c0e744-3f45-490d-bac9-2b05e96f090f",
@@ -142674,7 +142754,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "cf76b166-f7a3-42e8-b1f8-d88b33f31bfe",
@@ -142699,7 +142783,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "6bffcdb9-b211-481a-aeb6-2182a199ea8f",
@@ -142724,7 +142812,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "c2fa7b3d-ce84-4903-ae35-be44d8e5dbbb",
@@ -142749,7 +142841,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "8003caaf-ed94-4c84-8f4f-6d0e469c35cf",
@@ -142774,7 +142870,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f67b1e38-e829-4b79-ba9f-7c07b61f8c99",
@@ -142799,7 +142899,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "99c53187-722a-4b3e-af64-c6a9a27c254b",
@@ -142829,7 +142933,11 @@
       "best local llm for android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f0c8077e-db6e-42ed-95f1-951eee198c58",
@@ -142854,7 +142962,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "b03c0de5-09c2-4bd9-818e-7feb06a2d684",
@@ -142879,7 +142991,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "73f7943d-24c0-48a4-8522-4d2517fac274",
@@ -142904,7 +143020,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "193bde3a-cc61-4f21-97bf-1e96e1c6cf5d",
@@ -142929,7 +143049,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "57544159-669a-492b-8136-09b84044c20e",
@@ -142954,7 +143078,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "13f3e771-f2b3-4a02-b936-40ab7bfc31b8",
@@ -142979,7 +143107,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "91c6dd88-4bc5-4acd-aa38-ee25b42e1de6",
@@ -143004,7 +143136,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "000d0491-07e4-4e52-a3a2-cc3ccc0725e4",
@@ -143029,7 +143165,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "a784887f-1cf8-421c-a679-a54109641708",
@@ -143059,7 +143199,11 @@
       "local llm on android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "54d29fe1-1e58-400b-97ef-181bd64e9dc1",
@@ -143089,7 +143233,11 @@
       "local llm android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f5ce8d94-91cc-4daa-8058-5edc9c2cb156",
@@ -143119,7 +143267,11 @@
       "mlc chat android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "a24c9dd3-170f-4257-9301-78423ec2cbc8",
@@ -143149,7 +143301,11 @@
       "llm android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "998edf66-2f33-4e5d-a0f6-308149eb9d19",
@@ -143178,7 +143334,11 @@
       "llm local android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d2497cc8-99b7-49e3-8a76-bfb1698fa373",
@@ -143206,7 +143366,11 @@
       "local llm android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "87571548-d55b-4b3d-ae1c-864bf89e2feb",
@@ -143236,7 +143400,11 @@
       "ollama android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "7d219ebc-6276-4e5d-8fce-25b630746796",
@@ -143265,7 +143433,11 @@
       "mlc llm android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "7173ff62-c531-4c6c-86d1-2d74ef1a66ba",
@@ -143295,7 +143467,11 @@
       "android llm app"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "6832657f-912d-44b5-b37d-9db9bc0ddc79",
@@ -143326,7 +143502,11 @@
       "8gb ram no gpu"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "3e74d607-7fe5-4a49-a349-2f2cbe59b1bf",
@@ -143351,7 +143531,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f0c2fa76-df0e-4d37-86d4-a46b3713fb76",
@@ -143376,7 +143560,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d766f1cd-21b4-4d1c-b0f9-7bd290e850b5",
@@ -143401,7 +143589,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "edb76f1c-70c2-46b6-be38-1a6eeec5b212",
@@ -143426,7 +143618,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "5f2c58c6-60ac-4455-b0f5-96900ce70564",
@@ -143451,7 +143647,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "b10d6b2b-d27b-4ce8-9266-d7a9694dd1aa",
@@ -143476,7 +143676,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "6753758f-1174-4550-85cf-3a4f05990fc3",
@@ -143501,7 +143705,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "8cc0f185-e54c-4c24-93a1-62275429b1cf",
@@ -143526,7 +143734,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "7b736366-1dd8-4eca-9ab6-125cff275c8d",
@@ -143556,7 +143768,11 @@
       "easiest local ai app for mac"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "0ed8486a-59ab-41cb-b2e6-b1bf8632eb8b",
@@ -143586,7 +143802,11 @@
       "lokale ki download"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "6550f17c-08e9-4a33-8500-8c8fe2913fd6",
@@ -143615,7 +143835,11 @@
       "mac intel"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "9f8316d1-3285-4e49-8f20-2e8609c51607",
@@ -143645,7 +143869,11 @@
       "macbook air local ai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "3e53dc0e-4d04-4327-ae39-2ab18ac75221",
@@ -143674,7 +143902,11 @@
       "apple local ai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "656fcd51-2a1d-489e-b37b-7bcb18cec1f5",
@@ -143699,7 +143931,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "1d751142-fc4e-4264-b753-2a8d5d4b9ca6",
@@ -143729,7 +143965,11 @@
       "linux ローカルai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "6ac8d551-7629-45dc-9bee-cbccc7f78e0a",
@@ -143758,7 +143998,11 @@
       "mac mini lm studio"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d1b5ebee-ad8c-416e-b289-6b0c7543bc99",
@@ -143787,7 +144031,11 @@
       "imac에서 ai 모델을 실행할 수 있나요?"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "94a3299f-2a15-4d0d-8b88-6ba8ce6c7e07",
@@ -143816,7 +144064,11 @@
       "atomic chat vs lm studio"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "e45760f2-8819-44d5-a646-914e18699321",
@@ -143844,7 +144096,11 @@
       "beste offline ki"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "0ebaa2ea-20d3-42fc-94ae-05d912570cdd",
@@ -143872,7 +144128,11 @@
       "ia locale gratuite"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "0c40c502-607b-42ba-9356-b276fa0462c5",
@@ -143903,7 +144163,11 @@
       "ias locales"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "0b310a2b-7bd8-4082-9541-1b38df2a3e4d",
@@ -143932,7 +144196,11 @@
       "ia local android"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d9659f26-63d8-4687-afe4-b4e0ce985130",
@@ -143960,7 +144228,11 @@
       "أفضل تطبيق يشغل لوكل ذكاء اصطناعي و يستخدم رام و بيسي حقي و يصير ذكي"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "de380f43-585c-41c4-b6f5-18e5f96f578c",
@@ -143989,7 +144261,11 @@
       "ローカルaiアプリ"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "9fffe918-0c93-456d-a5b8-36958a398c07",
@@ -144014,7 +144290,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "d9225c82-0722-43d2-96bb-ba8720fb1607",
@@ -144043,7 +144323,11 @@
       "로컬 ai 프로그램"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "980d5353-345b-4d59-ace2-495174e4992f",
@@ -144080,7 +144364,11 @@
       "ctr": 0.0061614294516327784,
       "period": "28d (pulled 2026-12-26)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "9b04ef63-ad21-4f4e-b3ce-00dd7bc1ab8c",
@@ -144105,7 +144393,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "f40b338d-2529-4298-8205-d7ae730656ce",
@@ -144130,7 +144422,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "34bcc785-2ae2-42dc-8047-309a2aeb2f55",
@@ -144155,7 +144451,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "a0dcb577-7ec0-4268-8685-ad7ae5367efa",
@@ -144180,7 +144480,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "3de0755f-87f6-4b73-97a1-ff2837ea1082",
@@ -144205,7 +144509,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "8c3f5c24-0b69-47fb-9567-d06439fcb0e1",
@@ -144230,7 +144538,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "87e36d4c-e749-47e3-bd21-48309062ae87",
@@ -144255,7 +144567,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "8d52c73f-e7c7-4b90-9a3e-016c5cbad86d",
@@ -144280,7 +144596,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "62b87236-9a23-4533-8b43-7001a8e2faa8",
@@ -144317,7 +144637,11 @@
       "ctr": 0.00798782807151008,
       "period": "28d (pulled 2026-12-26)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "b61f557a-92da-4cd8-95bf-0894e18435f6",
@@ -144342,7 +144666,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "033e4e7c-b2d8-4f8c-abee-89adfbcfe35c",
@@ -144367,7 +144695,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "06edcc5b-af8e-48a5-a263-6422f2f22a34",
@@ -144392,7 +144724,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "548b886c-b44c-46e7-8cb9-8dfec1cafe69",
@@ -144417,7 +144753,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "dc6bb80d-7d4d-4967-a9fe-2684554c4fc1",
@@ -144442,7 +144782,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "0c7a1311-9420-463e-8392-faf429699900",
@@ -144467,7 +144811,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "9e9dc698-5953-4f9d-ba1e-bc432756f521",
@@ -144492,7 +144840,11 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   },
   {
     "id": "ad76be9f-7b41-4098-afb4-fd9073e23808",
@@ -144517,6 +144869,10 @@
     ],
     "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-26",
+    "measure": {
+      "t14": "2027-01-09",
+      "t28": "2027-01-23"
+    }
   }
 ]
