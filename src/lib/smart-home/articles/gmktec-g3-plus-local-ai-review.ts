@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Signal', 'Guidance'],
         rows: [
           { Signal: 'Good deal', Guidance: 'At or below the official store price' },
-          { Signal: 'Fair price', Guidance: 'Slightly above list from an in-stock seller with clear return terms' },
+          { Signal: 'Fair price', Guidance: 'Slightly above the store price from an in-stock seller with clear return terms' },
           { Signal: 'Too expensive', Guidance: 'Well above the official store price — wait or compare the EQ14 ($389)' },
         ],
         items: [
@@ -714,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Signal', 'Einschätzung'],
         rows: [
           { Signal: 'Guter Preis', Einschätzung: 'Auf Höhe des offiziellen Shop-Preises oder darunter' },
-          { Signal: 'Fairer Preis', Einschätzung: 'Leicht über Liste bei einem Händler mit Lagerbestand und klaren Rückgabebedingungen' },
+          { Signal: 'Fairer Preis', Einschätzung: 'Leicht über dem Shop-Preis bei einem Händler mit Lagerbestand und klaren Rückgabebedingungen' },
           { Signal: 'Zu teuer', Einschätzung: 'Deutlich über dem offiziellen Shop-Preis — warten oder den EQ14 vergleichen (389 USD)' },
         ],
         items: [
@@ -1392,13 +1392,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qué configuración comprar',
         content:
           '**El 13 de diciembre de 2026, la tienda oficial de GMKtec en EE. UU. ofrecía una sola configuración del G3 Plus: 16 GB / 512 GB a 329,99 USD (precio normal 439,99 USD). No existe versión de fábrica con 32 GB; es una ampliación que instalas tú.** La ficha del producto marcaba la opción como agotada o no disponible, mientras que la página de colección mostraba el producto en stock. Es un precio de tienda de EE. UU.; en tu país puede variar y no se verificaron precios de terceros — confirma siempre el precio actual antes de comprar.',
-        columns: ['Configuración', 'Precio catálogo oficial', 'Mejor para'],
+        columns: ['Configuración', 'Precio de tienda oficial', 'Mejor para'],
         rows: [
-          { Configuración: 'Barebone (sin RAM/SSD/SO)', 'Precio catálogo oficial': 'No listado — consulta la oferta actual', 'Mejor para': 'Solo si ya tienes un SO-DIMM DDR4 y un SSD NVMe — si no, las versiones preconfiguradas salen más a cuenta' },
-          { Configuración: '8 GB / 256 GB', 'Precio catálogo oficial': 'No aparece en la tienda oficial', 'Mejor para': 'Solo Home Assistant, con muy poca carga de complementos; sáltatela si piensas probar algo de IA local' },
-          { Configuración: '16 GB / 512 GB', 'Precio catálogo oficial': '329,99 USD (precio normal 439,99 USD)', 'Mejor para': '**Recomendada para la mayoría** — Home Assistant, Docker, AdGuard, MQTT, Node-RED y un modelo local 1B–4B' },
-          { Configuración: '16 GB / 1 TB', 'Precio catálogo oficial': 'No verificado — consulta la oferta actual', 'Mejor para': 'Igual, con más margen de almacenamiento — útil si vas a grabar cámaras con Frigate' },
-          { Configuración: '32 GB (SO-DIMM DDR4 autoinstalado)', 'Precio catálogo oficial': 'Precio del módulo no verificado — consulta la oferta actual', 'Mejor para': 'Solo si te importa probar IA local — comprueba el precio de la RAM antes, cambia rápido' },
+          { Configuración: 'Barebone (sin RAM/SSD/SO)', 'Precio de tienda oficial': 'No listado — consulta la oferta actual', 'Mejor para': 'Solo si ya tienes un SO-DIMM DDR4 y un SSD NVMe — si no, las versiones preconfiguradas salen más a cuenta' },
+          { Configuración: '8 GB / 256 GB', 'Precio de tienda oficial': 'No aparece en la tienda oficial', 'Mejor para': 'Solo Home Assistant, con muy poca carga de complementos; sáltatela si piensas probar algo de IA local' },
+          { Configuración: '16 GB / 512 GB', 'Precio de tienda oficial': '329,99 USD (precio normal 439,99 USD)', 'Mejor para': '**Recomendada para la mayoría** — Home Assistant, Docker, AdGuard, MQTT, Node-RED y un modelo local 1B–4B' },
+          { Configuración: '16 GB / 1 TB', 'Precio de tienda oficial': 'No verificado — consulta la oferta actual', 'Mejor para': 'Igual, con más margen de almacenamiento — útil si vas a grabar cámaras con Frigate' },
+          { Configuración: '32 GB (SO-DIMM DDR4 autoinstalado)', 'Precio de tienda oficial': 'Precio del módulo no verificado — consulta la oferta actual', 'Mejor para': 'Solo si te importa probar IA local — comprueba el precio de la RAM antes, cambia rápido' },
         ],
         items: [
           '**Esta es la configuración que compraría PromptQuorum:** la versión preconfigurada de 16 GB / 512 GB — es el mejor equilibrio de margen para Home Assistant más un modelo local pequeño, sin tener que conseguir ni instalar la RAM tú mismo.',
@@ -1542,13 +1542,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Señal', 'Orientación'],
         rows: [
           { Señal: 'Buen precio', Orientación: 'Al precio de tienda oficial o por debajo' },
-          { Señal: 'Precio razonable', Orientación: 'Algo por encima del catálogo, en un vendedor con stock y condiciones de devolución claras' },
+          { Señal: 'Precio razonable', Orientación: 'Algo por encima del precio de tienda, en un vendedor con stock y condiciones de devolución claras' },
           { Señal: 'Demasiado caro', Orientación: 'Muy por encima del precio de tienda oficial — espera o compara con el EQ14 (389 USD)' },
         ],
         items: [
           'Confirma la RAM y la capacidad de almacenamiento de la referencia exacta — y que puedes ampliar el SO-DIMM a 32 GB si quieres ese margen.',
           'La disponibilidad en la tienda oficial no estaba clara, así que revisa bien cualquier anuncio con stock: vendedor, configuración exacta de RAM/SSD y condiciones de devolución.',
-          'Envío, impuestos y disponibilidad: el equipo se fabrica en China y las reglas de importación cambiaron en 2025–2026 (fin de la exención de minimis de EE. UU. bajo 800 $ y del umbral libre de aranceles de 150 € de la UE) — compara el precio final al pagar, no solo el de catálogo.',
+          'Envío, impuestos y disponibilidad: el equipo se fabrica en China y las reglas de importación cambiaron en 2025–2026 (fin de la exención de minimis de EE. UU. bajo 800 $ y del umbral libre de aranceles de 150 € de la UE) — compara el precio final al pagar, no solo el de la tienda.',
         ],
         affiliateLinks: [
           { label: 'Consulta el precio de hoy del G3 Plus →', url: 'https://www.gmktec.com/products/nucbox-g3-plus-enhanced-performance-mini-pc-with-intel-n150-processor', productName: 'GMKtec G3 Plus', productCategory: 'Mini PC', priceRange: '329,99 USD (precio oficial EE. UU., 16 GB / 512 GB)' },
@@ -2779,7 +2779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**가격은 변동합니다 — 고정된 숫자 대신 현재 가격을 확인하십시오.** 2026년 12월 13일 미국 공식 스토어 가격: 16 GB / 512 GB $329.99(정상가 $439.99).',
         columns: ['신호', '가이드'],
         rows: [
-          { '신호': '좋은 가격', '가이드': '공식 스토어 가격와 같거나 그 이하' },
+          { '신호': '좋은 가격', '가이드': '공식 스토어 가격과 같거나 그 이하' },
           { '신호': '적정 가격', '가이드': '재고가 있고 반품 조건이 명확한 판매처에서 스토어 가격보다 약간 높은 수준' },
           { '신호': '비쌈', '가이드': '공식 가격을 크게 웃돔 — 기다리거나 EQ14(스토어 가격 $389)와 비교하십시오' },
         ],
@@ -3193,7 +3193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Sinal', 'Orientação'],
         rows: [
           { Sinal: 'Bom negócio', Orientação: 'No preço da loja oficial ou abaixo' },
-          { Sinal: 'Preço justo', Orientação: 'Um pouco acima da tabela, em vendedor com estoque e política de devolução clara' },
+          { Sinal: 'Preço justo', Orientação: 'Um pouco acima do preço da loja, em vendedor com estoque e política de devolução clara' },
           { Sinal: 'Caro demais', Orientação: 'Bem acima do preço da loja oficial — espere ou compare com o EQ14 (US$ 389)' },
         ],
         items: [
@@ -3326,7 +3326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'جهاز GMKtec NucBox G3 Plus (بمعالج Intel N150، وذاكرة DDR4 بقناة واحدة قابلة للترقية إلى 32 GB) هو حاسوب mini PC من فئة المبتدئين مصمم لمنزل ذكي يعتمد المعالجة المحلية أولاً. في 13 ديسمبر 2026 كان متجر GMKtec الأمريكي الرسمي يعرض إعداد 16 GB / 512 GB بسعر $329.99 (السعر المعتاد $439.99)، وكانت صفحة المنتج تشير إلى أن هذا الخيار نافد أو غير متاح بينما أظهرته صفحة المجموعة في المتجر على أنه متوفر (سعر عرض أمريكي وقد تختلف الأسعار المحلية). يشغّل Home Assistant ونموذجاً محلياً صغيراً، مع ميزة حقيقية على بعض المنافسين: ذاكرته RAM عبارة عن SO-DIMM قابل للاستبدال وليست ملحومة. تتحقق هذه المراجعة من مواصفاته مقابل الشركة المصنّعة ومصادر مستقلة، وتضع توقعات صادقة لسرعة الـ LLM المحلي، وتمنحه درجة مباشرة مقابل Beelink EQ14 وأجهزة الترقية من فئة Ryzen.',
     metaDescription:
-      'مراجعة GMKtec G3 Plus N150 2026: أسعار القوائم الرسمية، بطاقة تقييم، دليل إعدادات، ومقارنة مباشرة مع EQ14. جهاز Home Assistant بذاكرة قابلة للترقية.',
+      'مراجعة GMKtec G3 Plus N150 2026: أسعار المتجر الرسمية، بطاقة تقييم، دليل إعدادات، ومقارنة مباشرة مع EQ14. جهاز Home Assistant بذاكرة قابلة للترقية.',
     twitterDescription:
       'GMKtec G3 Plus (2026): معالج Intel N150، وذاكرة DDR4 قابلة للترقية إلى 32 GB (غير ملحومة)، بسعر رسمي $329.99 لإعداد 16 GB / 512 GB. جدول التقييم، واختيار الإعداد، وأين يتفوق على Beelink EQ14 وأين يخسر.',
     readTime: '9 دقائق للقراءة',
@@ -3476,7 +3476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       vsEq14: {
         id: 'vs-eq14',
         title: 'G3 Plus مقابل Beelink EQ14 — أيهما تشتري؟',
-        content: '**كلاهما يستخدم معالج Intel N150 نفسه؛ وبأسعار القوائم الرسمية يكلّف G3 Plus ($329.99 لسعة 16 GB / 512 GB) أقل من EQ14 ($389 لسعة 16 GB / 500 GB) في التخفيض، وأغلى منه بسعره العادي $439.99 — يدور القرار بين سقف الذاكرة والسعر من جهة والشبكة من جهة أخرى.**',
+        content: '**كلاهما يستخدم معالج Intel N150 نفسه؛ وبأسعار المتجر الرسمية يكلّف G3 Plus ($329.99 لسعة 16 GB / 512 GB) أقل من EQ14 ($389 لسعة 16 GB / 500 GB) في التخفيض، وأغلى منه بسعره العادي $439.99 — يدور القرار بين سقف الذاكرة والسعر من جهة والشبكة من جهة أخرى.**',
         columns: ['الميزة', 'G3 Plus', 'Beelink EQ14', 'الفائز'],
         rows: [
           { 'الميزة': 'المعالج', 'G3 Plus': 'Intel N150', 'Beelink EQ14': 'Intel N150', 'الفائز': 'تعادل' },
@@ -3606,7 +3606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المؤشر', 'التوجيه'],
         rows: [
           { 'المؤشر': 'صفقة جيدة', 'التوجيه': 'عند السعر الرسمي أو أقل' },
-          { 'المؤشر': 'سعر عادل', 'التوجيه': 'أعلى قليلاً من القائمة لدى بائع لديه مخزون وسياسة إرجاع واضحة' },
+          { 'المؤشر': 'سعر عادل', 'التوجيه': 'أعلى قليلاً من سعر المتجر لدى بائع لديه مخزون وسياسة إرجاع واضحة' },
           { 'المؤشر': 'مرتفع جداً', 'التوجيه': 'أعلى بكثير من السعر الرسمي — انتظر أو قارن بـ EQ14 (سعر المتجر $389)' },
         ],
         items: [

@@ -161,7 +161,7 @@
             items: [
               '<strong>The skill the model needs:</strong> read a tool schema, decide whether the request maps to a tool call, emit a structured response the harness can parse without heuristics.',
               '<strong>The wire format varies; the skill does not.</strong> A model that tool-calls reliably on OpenAI JSON tools usually tool-calls reliably on Cline\'s XML and MCP JSON-RPC too.',
-              '<strong>Tool-call training is the cheapest highest-impact post-training pass.</strong> The Gemma 3→4, Qwen3→Qwen3, and Llama 3→3.3 step-changes all reflect explicit tool-call fine-tuning.',
+              '<strong>Tool-call training is the cheapest highest-impact post-training pass.</strong> The Gemma 3→4, Qwen2.5→Qwen3, and Llama 3→3.3 step-changes all reflect explicit tool-call fine-tuning.',
               '<strong>Compounding matters:</strong> eight steps at 95% per-call reliability = ~66% end-to-end success. Scoped harnesses with approval gates outperform autonomous agents on real tasks precisely because human approval recovers per-call failures.'
             ]
           },
@@ -331,8 +331,8 @@
             intro: 'Tool Calling ist das LLM, das strukturiertes JSON ausgibt, das ein Tool und seine Argumente benennt — die Fähigkeit, die ein Chat-Modell zum Agenten macht.',
             items: [
               '<strong>Die benötigte Fähigkeit:</strong> ein Tool-Schema lesen, entscheiden ob die Anfrage zu einem Tool-Aufruf passt, eine strukturierte Antwort ausgeben, die der Harness ohne Heuristiken parsen kann.',
-              '<strong>Das Wire-Format variiert; die Fähigkeit nicht.</strong> Ein Modell, das bei OpenAI-JSON-Tools zuverlässig ist, funktioniert auch bei Cline-XML und MCP-JSON-RPC.',
-              '<strong>Tool-Call-Training ist der günstigste und wirkungsvollste Post-Training-Schritt.</strong> Die Sprünge Gemma 3→4, Qwen3→Qwen3 und Llama 3→3.3 spiegeln alle explizites Tool-Call-Fine-Tuning wider.',
+              '<strong>Das Wire-Format variiert; die Fähigkeit nicht.</strong> Ein Modell, das bei OpenAI-JSON-Tools zuverlässig ist, funktioniert in der Regel auch bei Cline-XML und MCP-JSON-RPC.',
+              '<strong>Tool-Call-Training ist der günstigste und wirkungsvollste Post-Training-Schritt.</strong> Die Sprünge Gemma 3→4, Qwen2.5→Qwen3 und Llama 3→3.3 spiegeln alle explizites Tool-Call-Fine-Tuning wider.',
               '<strong>Kumulierung ist entscheidend:</strong> 8 Schritte bei 95% pro Aufruf = ~66% Ende-zu-Ende. Harnesses mit Freigabe-Gates schlagen autonome Agenten bei echten Aufgaben.'
             ]
           },
@@ -500,8 +500,8 @@
             intro: 'Le tool calling, c\'est le LLM émettant du JSON structuré nommant un outil et ses arguments — la compétence qui transforme un modèle de chat en agent.',
             items: [
               '<strong>La compétence requise :</strong> lire un schéma d\'outil, décider si la demande correspond à un appel d\'outil, émettre une réponse structurée que le harness peut analyser sans heuristiques.',
-              '<strong>Le format wire varie ; la compétence non.</strong> Un modèle fiable sur les outils JSON OpenAI l\'est aussi sur le XML de Cline et MCP JSON-RPC.',
-              '<strong>La formation tool-call est le post-training le moins cher et le plus impactant.</strong> Les sauts Gemma 3→4, Qwen3→Qwen3 et Llama 3→3.3 reflètent tous un fine-tuning tool-call explicite.',
+              '<strong>Le format wire varie ; la compétence non.</strong> Un modèle fiable sur les outils JSON OpenAI l\'est généralement aussi sur le XML de Cline et MCP JSON-RPC.',
+              '<strong>La formation tool-call est le post-training le moins cher et le plus impactant.</strong> Les sauts Gemma 3→4, Qwen2.5→Qwen3 et Llama 3→3.3 reflètent tous un fine-tuning tool-call explicite.',
               '<strong>La composition compte :</strong> 8 étapes à 95% par appel = ~66% de succès de bout en bout. Les harnesses avec gates d\'approbation surpassent les agents autonomes sur de vraies tâches.'
             ]
           },
@@ -670,7 +670,7 @@
             items: [
               '<strong>モデルに必要な能力：</strong>ツールスキーマを読み、リクエストがツール呼び出しに対応するか判断し、ハーネスがヒューリスティックなしで解析できる構造化レスポンスを出力する。',
               '<strong>ワイヤフォーマットは変わる；能力は変わらない。</strong>OpenAI JSONツールで信頼性があるモデルは通常、ClineのXMLとMCP JSON-RPCでも信頼性があります。',
-              '<strong>ツール呼び出しトレーニングは最も費用対効果の高いポストトレーニング。</strong>Gemma 3→4・Qwen3→Qwen3・Llama 3→3.3のジャンプはすべて明示的なツール呼び出しファインチューニングを反映。',
+              '<strong>ツール呼び出しトレーニングは最も費用対効果の高いポストトレーニング。</strong>Gemma 3→4・Qwen2.5→Qwen3・Llama 3→3.3のジャンプはすべて明示的なツール呼び出しファインチューニングを反映。',
               '<strong>累積が重要：</strong>8ステップ×95% = ~66%エンドツーエンド成功。承認ゲート付きのハーネスが自律エージェントを実タスクで上回る理由です。'
             ]
           },
@@ -839,7 +839,7 @@
             items: [
               '<strong>模型需要的能力：</strong>读取工具模式，判断请求是否映射到工具调用，输出框架无需启发式即可解析的结构化响应。',
               '<strong>线路格式变化；能力不变。</strong>在OpenAI JSON工具上可靠的模型通常在Cline XML和MCP JSON-RPC上也可靠。',
-              '<strong>工具调用训练是成本最低、影响最高的后训练步骤。</strong>Gemma 3→4、Qwen3→Qwen3、Llama 3→3.3的跨越都反映了显式工具调用微调。',
+              '<strong>工具调用训练是成本最低、影响最高的后训练步骤。</strong>Gemma 3→4、Qwen2.5→Qwen3、Llama 3→3.3的跨越都反映了显式工具调用微调。',
               '<strong>累积很重要：</strong>8步×95%每步 = ~66%端到端成功。有审批门控的框架在真实任务上优于自主智能体。'
             ]
           },
