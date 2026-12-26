@@ -100,4 +100,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'local-ai-meeting-notes-apps-compared': { cats: ['meeting-notes'], columns: ['interfaces'] },
   'best-local-ocr-apps-for-mac': { cats: ['vision-ocr', 'ocr-document-parsing'], plat: 'mac', exclude: ['ai-file-sorter', 'digikam', 'ente-photos', 'excire-foto', 'facet', 'home-gallery', 'idefics', 'librephotos', 'llava', 'local-lens', 'mylio-photos', 'orcah-studio', 'photoprism', 'pictaria-server', 'pictopy', 'pixlstash', 'roboflow-inference', 'tonfotos', 'trailsnap'] },
   'best-local-ocr-apps-for-windows': { cats: ['vision-ocr', 'ocr-document-parsing'], plat: 'win', exclude: ['acdsee-photo-studio-ultimate', 'ai-file-sorter', 'digikam', 'ente-photos', 'excire-foto', 'facet', 'home-gallery', 'idefics', 'librephotos', 'llava', 'local-lens', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'roboflow-inference', 'tonfotos', 'trailsnap'] },
+  'local-ai-agents-compared': { cats: ['autonomous-agents'], columns: ['interfaces'] },
 }
