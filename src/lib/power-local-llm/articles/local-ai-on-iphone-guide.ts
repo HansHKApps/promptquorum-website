@@ -301,9 +301,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quick Facts',
         items: [
           '**Scope:** iPhone first, iPad where the same apps run. Android is covered in the sister guide [Local AI on Android guide](/power-local-llm/local-ai-on-android-guide).',
-          '**Apple Intelligence-capable iPhones (Apple\'s list):** iPhone 15 Pro and 15 Pro Max, the iPhone 16 family including 16e, the iPhone 17 family including 17e and Air, and the 2026 iPhone 18 Pro, 18 Pro Max and iPhone Duo. iPhone 15 and older non-Pro models are not on the list.',
-          '**RAM tiers used in this guide (reported, not published by Apple):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, 16 series, 16e, 17), 12 GB (iPhone 17 Pro and Pro Max).',
-          '**Model sizes that fit:** about 1.1 GB for a 1.7B model at 4-bit, about 2.5-3.7 GB for 3-4B models; indicative speeds come from our iPhone roundup and are not new measurements.',
+          '**Apple Intelligence-capable iPhones (Apple\'s list):** iPhone 15 Pro and 15 Pro Max, the iPhone 16 family including 16e, the iPhone 17 family including 17e and Air, and the 2026 iPhone 18 Pro, 18 Pro Max and iPhone Duo. The iPhone 15, iPhone 14 Pro and older models are not on the list.',
+          '**RAM tiers used in this guide (reported, not published by Apple):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, 16 series, 16e, 17, 17e), 12 GB (iPhone 17 Pro, 17 Pro Max and Air).',
+          '**Model sizes that fit:** about 1.1 GB for a 1.7B model at 4-bit, about 2.2-3.7 GB for 3-4B models; indicative speeds come from our iPhone roundup and are not new measurements.',
           '**Engines inside iPhone apps:** llama.cpp (GGUF), Apple MLX, MLC LLM, Google LiteRT-LM, ExecuTorch, Core ML, Apple Foundation Models; a few apps combine several.',
           '**Apps linked in this guide:** the iOS and iPadOS apps in our directory that have a PromptQuorum review, plus iPhone companion apps for self-hosted tools.',
           '**What PromptQuorum did not do:** this guide did not re-test the apps. Facts come from our reviews, the store listings, the makers\' sites and Apple\'s documentation, and each review states what it tested.',
@@ -436,13 +436,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip and RAM Reality: Which iPhone Runs Which Model',
         content:
-          '**RAM sets the largest model an iPhone can hold; the chip sets how fast it answers.** A language model must sit in memory while it generates, so a 4-bit 3B model (about 2-2.7 GB on disk) needs roughly that much free RAM on top of what iOS and other apps use. iOS closes an app that asks for too much, and Apple does not publish iPhone RAM, so the numbers below are widely reported specs (also used in our [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone)) rather than Apple statements.',
+          '**RAM sets the largest model an iPhone can hold; the chip sets how fast it answers.** A language model must sit in memory while it generates, so a 4-bit 3B-4B model (about 2.2-3.7 GB on disk) needs roughly that much free RAM on top of what iOS and other apps use. iOS closes an app that asks for too much, and Apple does not publish iPhone RAM, so the numbers below are widely reported specs (also used in our [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone)) rather than Apple statements.',
         columns: ['iPhone tier', 'RAM (reported)', 'Realistic model size', 'Verdict'],
         rows: [
           {
             'iPhone tier': 'iPhone 12, 13, SE',
             'RAM (reported)': '4 GB',
-            'Realistic model size': 'Under 1B, if at all',
+            'Realistic model size': 'About 1B at most (Gemma 3 1B)',
             Verdict: 'Use remote mode instead',
           },
           {
@@ -452,13 +452,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Verdict: 'Basic chat and drafting',
           },
           {
-            'iPhone tier': 'iPhone 15 Pro, 16, 16e, 17',
+            'iPhone tier': 'iPhone 15 Pro, 16, 16e, 17, 17e',
             'RAM (reported)': '8 GB',
-            'Realistic model size': '3-4B (about 2.5-3.7 GB)',
+            'Realistic model size': '3-4B (about 2.2-3.7 GB)',
             Verdict: 'Typical 3-4B tier',
           },
           {
-            'iPhone tier': 'iPhone 17 Pro, 17 Pro Max',
+            'iPhone tier': 'iPhone 17 Pro, 17 Pro Max, iPhone Air',
             'RAM (reported)': '12 GB',
             'Realistic model size': '4B comfortably, 7-8B low-bit',
             Verdict: 'Highest RAM tier',
@@ -502,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Phone tier': '4 GB iPhone',
             'Start with': 'Remote client to a home server',
-            'Model size': 'None on phone',
+            'Model size': 'About 1B at most',
             Note: 'Reins, Enchanted, OpenClient',
           },
           {
@@ -514,7 +514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Phone tier': '8 GB iPhone',
             'Start with': 'PocketPal AI, Private LLM, Gallery',
-            'Model size': '3-4B (2.5-3.7 GB)',
+            'Model size': '3-4B (2.2-3.7 GB)',
             Note: 'Mid-price tier',
           },
           {
@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Minute 4-9: Download one model on Wi-Fi',
             whyItMatters:
-              'Pick the size for your tier, for example a Qwen3 1.7B class model on 6 GB or Phi-4 Mini or Gemma 4 E2B on 8 GB (see Models by Tier). The download is the only step that needs internet. Keep the app open and the screen on until it finishes.',
+              'Pick the size for your tier, for example a Qwen3 1.7B class model on 6 GB or Phi-4 Mini or Gemma 4 E2B on 8 GB (see Phone Tier, App and Model Size at a Glance). The download is the only step that needs internet. Keep the app open and the screen on until it finishes.',
           },
           {
             title: 'Minute 9-10: Switch on Airplane Mode',
@@ -610,9 +610,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Languages:** Apple Intelligence needs Siri and the device language set to a supported language. Apple\'s list includes Chinese (Simplified and Traditional), Danish, Dutch, English, French, German, Italian, Japanese, Korean, Norwegian, Portuguese, Spanish, Swedish, Turkish and Vietnamese. Apple adds that some features may not be available in all regions or languages.',
           '**Siri AI (iOS 27 beta):** Apple lists English, French, Japanese, Korean, Portuguese and Spanish to start, says it will not be initially available in the EU on iOS, and says some server-side features have daily usage limits. It is separate from the on-device chat apps in this guide.',
           '**What the framework offers (Apple, iOS 27 guide):** access to Apple Foundation Models and, through a Language Model protocol, cloud models such as Claude and Gemini or any provider that conforms to it; multimodal prompts that pass images with text; Vision tools such as OCR and barcode reading that a model can call on the device; and Dynamic Profiles for swapping models, tools and instructions in one session.',
-          '**iOS 26 baseline (not re-verified in this refresh):** the framework first shipped with iOS 26. Look up Apple\'s current documentation for the context limit and supported features before you design around it.',
+          '**iOS 26 baseline:** the framework first shipped with iOS 26. Look up Apple\'s current documentation for the context limit and supported features before you design around it.',
           '**Private Cloud Compute:** Apple Intelligence can hand bigger requests to Private Cloud Compute, which runs on Apple\'s servers and, for the most demanding tasks, on NVIDIA GPUs in Google Cloud. Apple says data is never stored and used only for your request. That is not on-device processing, so treat "Apple Intelligence" and "offline" as different claims.',
-          '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device. Compass was no longer found in the App Store on December 19, 2026.',
+          '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device.',
         ],
         callouts: [
           {
@@ -700,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Chat Assistants: The Main On-Device Apps',
         content:
-          '**For general chat on an iPhone, start with one of the five apps that our iPhone roundup compares, then look at the newer apps below.** Each line gives what the app does and its honest limit. Details come from the linked PromptQuorum reviews, store listings and makers\' pages; unless a review says it tested the app, treat speed and quality as unmeasured. For ranked picks and indicative speeds see [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone), and for the whole chat category see [Chat assistants compared](/power-local-llm/local-llm-chat-assistants-compared).',
+          '**For general chat on an iPhone, start with one of the five apps that our iPhone roundup compares (PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery and MLC Chat), then look at the newer apps below.** Each line gives what the app does and its honest limit. Details come from the linked PromptQuorum reviews, store listings and makers\' pages; unless a review says it tested the app, treat speed and quality as unmeasured. For ranked picks and indicative speeds see [Best Local AI Apps for iPhone in 2026](/power-local-llm/best-local-llm-apps-iphone), and for the whole chat category see [Chat assistants compared](/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/power-local-llm/fullmoon-review): free, MIT, runs small models on Apple MLX, with no release since 28 January 2025 and no code change since 5 May 2025.',
           '[Maid](/power-local-llm/maid-review): open-source chat app that is Android-first; its iOS build was a sideload and our review dates iOS releases to version 2.0.7 in April 2025, so it is not an App Store option.',
           '[Aiko](/power-local-llm/aiko-review): still sold and useful for transcription, but its last update was 27 June 2026, which is over three months ago.',
-          'Other apps flagged quiet in this guide: [Chapper](/power-local-llm/chapper-review) (6 August 2026), [Enchanted](/power-local-llm/enchanted-review) (7 July 2026), [AI CutoutWerk](/power-local-llm/ai-cutoutwerk-review) (16 February 2026) and [pcAI Photo Retouch](/power-local-llm/pcai-photo-retouch-review) (20 February 2026).',
+          'Other apps flagged quiet in this guide: [AI on Device](/power-local-llm/ai-on-device-review) (13 October 2025), [Oscilla](/power-local-llm/oscilla-review) (21 May 2026), [Local AI Chat - pocket](/power-local-llm/local-ai-chat-pocket-review) (27 May 2026), [Chapper](/power-local-llm/chapper-review) (6 August 2026), [Enchanted](/power-local-llm/enchanted-review) (7 July 2026), [AI CutoutWerk](/power-local-llm/ai-cutoutwerk-review) (16 February 2026) and [pcAI Photo Retouch](/power-local-llm/pcai-photo-retouch-review) (20 February 2026).',
         ],
         callouts: [
           {
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'Photo Libraries and Gallery Search',
         content:
-          '**AI photo search on iPhone is usually a client for a library that does the indexing elsewhere: either on the phone with an opt-in feature, or on a server you run.** The three libraries below take different approaches, and none of them adds a chat model. Face recognition processes biometric data, so check the rules where you and the people in your photos live before switching it on.',
+          '**AI photo search on iPhone is usually a client for a library that does the indexing elsewhere: either on the phone with an opt-in feature, or on a server you run.** The three libraries below take different approaches, and none of them is a chat app. Face recognition processes biometric data, so check the rules where you and the people in your photos live before switching it on.',
         items: [
           '[Ente Photos](/power-local-llm/ente-photos-review): open-source photo backup that, per Ente, is end-to-end encrypted; face recognition and natural-language magic search run on your device and stay off until you switch them on. Limit: photos are stored encrypted in Ente\'s cloud, and the first indexing run costs battery.',
           '[Immich](/power-local-llm/immich-review): self-hosted photo and video backup with iPhone and Android apps; smart search and face recognition run on a machine-learning container you host, installed with Docker. Limit: needs a server, the database holds only metadata so files need a separate backup, and there is no chat or LLM feature.',
@@ -1087,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Guideline 2.4.2:** Apple tells developers apps should not rapidly drain battery or generate excessive heat, so well-behaved apps cap length or pause long runs.',
           '**Memory:** a model sits in RAM while loaded. If iOS needs memory for another app, it can close the chat app and the conversation state may be lost; close other heavy apps before you load a model.',
           '**Charging while generating** adds heat; pause if the phone feels hot, and avoid direct sunlight or a hot car.',
-          '**Storage:** one 3-4B model is about 2.5-3.7 GB, so three apps with three models each use roughly 10 GB. Keep one app and one or two models.',
+          '**Storage:** one 3-4B model is about 2.2-3.7 GB, so three apps with one model each already use roughly 7-11 GB. Keep one app and one or two models.',
           '**Low Power Mode** may slow generation because iOS reduces performance to save battery; turn it off for long sessions.',
         ],
       },
@@ -1209,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Start here': 'Private LLM or Locally AI',
           },
           {
-            'If you have': '12 GB iPhone (17 Pro)',
+            'If you have': '12 GB iPhone (17 Pro, Air)',
             'And want': 'Biggest model on phone',
             'Start here': 'Noema or Gallery with Gemma 4',
           },
@@ -1682,9 +1682,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kurzübersicht',
         items: [
           '**Umfang:** zuerst das iPhone, das iPad, wo dieselben Apps laufen. Android behandelt der Schwesterleitfaden [Leitfaden Lokale KI auf Android](/de/power-local-llm/local-ai-on-android-guide).',
-          '**iPhones mit Apple Intelligence (laut Apples Liste):** iPhone 15 Pro und 15 Pro Max, die iPhone-16-Familie einschließlich 16e, die iPhone-17-Familie einschließlich 17e und Air sowie das iPhone 18 Pro, 18 Pro Max und iPhone Duo von 2026. Das iPhone 15 und ältere Nicht-Pro-Modelle stehen nicht auf der Liste.',
-          '**In diesem Leitfaden verwendete RAM-Stufen (berichtet, nicht von Apple veröffentlicht):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, 16-Serie, 16e, 17), 12 GB (iPhone 17 Pro und Pro Max).',
-          '**Modellgrößen, die passen:** etwa 1,1 GB für ein 1,7B-Modell bei 4 Bit, etwa 2,5–3,7 GB für Modelle mit 3–4B; die Richtwerte zur Geschwindigkeit stammen aus unserer iPhone-Bestenliste und sind keine neuen Messungen.',
+          '**iPhones mit Apple Intelligence (laut Apples Liste):** iPhone 15 Pro und 15 Pro Max, die iPhone-16-Familie einschließlich 16e, die iPhone-17-Familie einschließlich 17e und Air sowie das iPhone 18 Pro, 18 Pro Max und iPhone Duo von 2026. Das iPhone 15, das iPhone 14 Pro und ältere Modelle stehen nicht auf der Liste.',
+          '**In diesem Leitfaden verwendete RAM-Stufen (berichtet, nicht von Apple veröffentlicht):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, 16-Serie, 16e, 17, 17e), 12 GB (iPhone 17 Pro, 17 Pro Max und Air).',
+          '**Modellgrößen, die passen:** etwa 1,1 GB für ein 1,7B-Modell bei 4 Bit, etwa 2,2–3,7 GB für Modelle mit 3–4B; die Richtwerte zur Geschwindigkeit stammen aus unserer iPhone-Bestenliste und sind keine neuen Messungen.',
           '**Engines in iPhone-Apps:** llama.cpp (GGUF), Apple MLX, MLC LLM, Google LiteRT-LM, ExecuTorch, Core ML, Apple Foundation Models; einige Apps kombinieren mehrere.',
           '**In diesem Leitfaden verlinkte Apps:** die iOS- und iPadOS-Apps in unserem Verzeichnis, für die ein PromptQuorum-Review vorliegt, sowie iPhone-Begleit-Apps für selbst gehostete Werkzeuge.',
           '**Was PromptQuorum nicht getan hat:** Dieser Leitfaden hat die Apps nicht erneut getestet. Die Angaben stammen aus unseren Reviews, den Store-Einträgen, den Seiten der Hersteller und Apples Dokumentation, und jedes Review nennt, was getestet wurde.',
@@ -1817,13 +1817,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip und RAM in der Praxis: Welches iPhone welches Modell ausführt',
         content:
-          '**Der RAM bestimmt das größte Modell, das ein iPhone halten kann; der Chip bestimmt, wie schnell es antwortet.** Ein Sprachmodell muss beim Erzeugen im Speicher liegen, daher braucht ein 3B-Modell mit 4 Bit (etwa 2–2,7 GB auf dem Datenträger) ungefähr so viel freien RAM zusätzlich zu dem, was iOS und andere Apps belegen. iOS beendet eine App, die zu viel anfordert, und Apple veröffentlicht den iPhone-RAM nicht; die folgenden Zahlen sind daher weithin berichtete Spezifikationen (auch in unserem [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) verwendet) und keine Aussagen von Apple.',
+          '**Der RAM bestimmt das größte Modell, das ein iPhone halten kann; der Chip bestimmt, wie schnell es antwortet.** Ein Sprachmodell muss beim Erzeugen im Speicher liegen, daher braucht ein 3B-4B-Modell mit 4 Bit (etwa 2,2–3,7 GB auf dem Datenträger) ungefähr so viel freien RAM zusätzlich zu dem, was iOS und andere Apps belegen. iOS beendet eine App, die zu viel anfordert, und Apple veröffentlicht den iPhone-RAM nicht; die folgenden Zahlen sind daher weithin berichtete Spezifikationen (auch in unserem [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone) verwendet) und keine Aussagen von Apple.',
         columns: ['iPhone-Stufe', 'RAM (berichtet)', 'Realistische Modellgröße', 'Fazit'],
         rows: [
           {
             'iPhone-Stufe': 'iPhone 12, 13, SE',
             'RAM (berichtet)': '4 GB',
-            'Realistische Modellgröße': 'Unter 1B, wenn überhaupt',
+            'Realistische Modellgröße': 'Höchstens etwa 1B (Gemma 3 1B)',
             'Fazit': 'Stattdessen den Remote-Modus nutzen',
           },
           {
@@ -1833,13 +1833,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Fazit': 'Einfacher Chat und Entwürfe',
           },
           {
-            'iPhone-Stufe': 'iPhone 15 Pro, 16, 16e, 17',
+            'iPhone-Stufe': 'iPhone 15 Pro, 16, 16e, 17, 17e',
             'RAM (berichtet)': '8 GB',
-            'Realistische Modellgröße': '3–4B (etwa 2,5–3,7 GB)',
+            'Realistische Modellgröße': '3–4B (etwa 2,2–3,7 GB)',
             'Fazit': 'Typische 3–4B-Stufe',
           },
           {
-            'iPhone-Stufe': 'iPhone 17 Pro, 17 Pro Max',
+            'iPhone-Stufe': 'iPhone 17 Pro, 17 Pro Max, iPhone Air',
             'RAM (berichtet)': '12 GB',
             'Realistische Modellgröße': '4B komfortabel, 7–8B Low-Bit',
             'Fazit': 'Höchste RAM-Stufe',
@@ -1883,7 +1883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Telefonstufe': 'iPhone mit 4 GB',
             'Einstieg mit': 'Remote-Client für einen Heimserver',
-            'Modellgröße': 'Keines auf dem Telefon',
+            'Modellgröße': 'Höchstens etwa 1B',
             'Hinweis': 'Reins, Enchanted, OpenClient',
           },
           {
@@ -1895,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Telefonstufe': 'iPhone mit 8 GB',
             'Einstieg mit': 'PocketPal AI, Private LLM, Gallery',
-            'Modellgröße': '3–4B (2,5–3,7 GB)',
+            'Modellgröße': '3–4B (2,2–3,7 GB)',
             'Hinweis': 'Mittlere Preisklasse',
           },
           {
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Minute 4–9: Ein Modell per WLAN herunterladen',
             whyItMatters:
-              'Wählen Sie die Größe für Ihre Stufe, zum Beispiel ein Modell der Klasse Qwen3 1,7B bei 6 GB oder Phi-4 Mini oder Gemma 4 E2B bei 8 GB (siehe Modelle nach Stufe). Der Download ist der einzige Schritt, der Internet braucht. Lassen Sie die App geöffnet und den Bildschirm an, bis er abgeschlossen ist.',
+              'Wählen Sie die Größe für Ihre Stufe, zum Beispiel ein Modell der Klasse Qwen3 1,7B bei 6 GB oder Phi-4 Mini oder Gemma 4 E2B bei 8 GB (siehe „Telefonstufe, App und Modellgröße auf einen Blick“). Der Download ist der einzige Schritt, der Internet braucht. Lassen Sie die App geöffnet und den Bildschirm an, bis er abgeschlossen ist.',
           },
           {
             title: 'Minute 9–10: Flugmodus einschalten',
@@ -1991,9 +1991,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sprachen:** Apple Intelligence setzt voraus, dass Siri und die Gerätesprache auf eine unterstützte Sprache eingestellt sind. Apples Liste umfasst Chinesisch (vereinfacht und traditionell), Dänisch, Niederländisch, Englisch, Französisch, Deutsch, Italienisch, Japanisch, Koreanisch, Norwegisch, Portugiesisch, Spanisch, Schwedisch, Türkisch und Vietnamesisch. Apple ergänzt, dass einige Funktionen nicht in allen Regionen oder Sprachen verfügbar sein könnten.',
           '**Siri AI (iOS-27-Beta):** Apple nennt zum Start Englisch, Französisch, Japanisch, Koreanisch, Portugiesisch und Spanisch, gibt an, dass es unter iOS zunächst nicht in der EU verfügbar sein wird, und gibt an, dass einige serverseitige Funktionen tägliche Nutzungslimits haben. Es ist von den On-Device-Chat-Apps in diesem Leitfaden getrennt.',
           '**Was das Framework bietet (Apple, iOS-27-Leitfaden):** Zugriff auf Apple Foundation Models und, über ein Language-Model-Protokoll, auf Cloud-Modelle wie Claude und Gemini oder jeden Anbieter, der dem Protokoll entspricht; multimodale Prompts, die Bilder mit Text übergeben; Vision-Werkzeuge wie OCR und Barcode-Erkennung, die ein Modell auf dem Gerät aufrufen kann; und Dynamic Profiles zum Austausch von Modellen, Werkzeugen und Anweisungen innerhalb einer Sitzung.',
-          '**iOS-26-Basis (in dieser Aktualisierung nicht erneut geprüft):** Das Framework erschien erstmals mit iOS 26. Schlagen Sie in Apples aktueller Dokumentation das Kontextlimit und die unterstützten Funktionen nach, bevor Sie darauf aufbauen.',
+          '**iOS-26-Basis:** Das Framework erschien erstmals mit iOS 26. Schlagen Sie in Apples aktueller Dokumentation das Kontextlimit und die unterstützten Funktionen nach, bevor Sie darauf aufbauen.',
           '**Private Cloud Compute:** Apple Intelligence kann größere Anfragen an Private Cloud Compute weitergeben; das läuft auf Apples Servern und bei den anspruchsvollsten Aufgaben auf NVIDIA-GPUs in der Google Cloud. Apple gibt an, dass die Daten nie gespeichert und nur für Ihre Anfrage verwendet werden. Das ist keine Verarbeitung auf dem Gerät, behandeln Sie „Apple Intelligence“ und „offline“ daher als unterschiedliche Aussagen.',
-          '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt. Compass war am 19. Dezember 2026 nicht mehr im App Store zu finden.',
+          '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt.',
         ],
         callouts: [
           {
@@ -2081,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Chat-Assistenten: Die wichtigsten On-Device-Apps',
         content:
-          '**Für allgemeinen Chat auf einem iPhone beginnen Sie mit einer der fünf Apps, die unsere iPhone-Bestenliste vergleicht, und schauen Sie sich dann die neueren Apps unten an.** Jede Zeile nennt, was die App leistet, und ihre ehrliche Grenze. Die Angaben stammen aus den verlinkten PromptQuorum-Reviews, den Store-Einträgen und den Seiten der Hersteller; sofern ein Review nicht angibt, die App getestet zu haben, behandeln Sie Geschwindigkeit und Qualität als nicht gemessen. Für Ranglisten und Richtwerte zur Geschwindigkeit siehe [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone), für die gesamte Chat-Kategorie [Chat-Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Für allgemeinen Chat auf einem iPhone beginnen Sie mit einer der fünf Apps, die unsere iPhone-Bestenliste vergleicht (PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery und MLC Chat), und schauen Sie sich dann die neueren Apps unten an.** Jede Zeile nennt, was die App leistet, und ihre ehrliche Grenze. Die Angaben stammen aus den verlinkten PromptQuorum-Reviews, den Store-Einträgen und den Seiten der Hersteller; sofern ein Review nicht angibt, die App getestet zu haben, behandeln Sie Geschwindigkeit und Qualität als nicht gemessen. Für Ranglisten und Richtwerte zur Geschwindigkeit siehe [Beste lokale LLM-Apps für iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone), für die gesamte Chat-Kategorie [Chat-Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2146,7 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/de/power-local-llm/fullmoon-review): kostenlos, MIT, führt kleine Modelle auf Apple MLX aus, ohne Release seit dem 28. Januar 2025 und ohne Code-Änderung seit dem 5. Mai 2025.',
           '[Maid](/de/power-local-llm/maid-review): Open-Source-Chat-App, die Android zuerst bedient; ihr iOS-Build war ein Sideload, und unser Review datiert iOS-Releases bis Version 2.0.7 im April 2025, sie ist daher keine App-Store-Option.',
           '[Aiko](/de/power-local-llm/aiko-review): wird weiter verkauft und ist für Transkription nützlich, aber ihr letztes Update war am 27. Juni 2026, also vor mehr als drei Monaten.',
-          'Weitere in diesem Leitfaden als ruhend markierte Apps: [Chapper](/de/power-local-llm/chapper-review) (6. August 2026), [Enchanted](/de/power-local-llm/enchanted-review) (7. Juli 2026), [AI CutoutWerk](/de/power-local-llm/ai-cutoutwerk-review) (16. Februar 2026) und [pcAI Photo Retouch](/de/power-local-llm/pcai-photo-retouch-review) (20. Februar 2026).',
+          'Weitere in diesem Leitfaden als ruhend markierte Apps: [AI on Device](/de/power-local-llm/ai-on-device-review) (13. Oktober 2025), [Oscilla](/de/power-local-llm/oscilla-review) (21. Mai 2026), [Local AI Chat - pocket](/de/power-local-llm/local-ai-chat-pocket-review) (27. Mai 2026), [Chapper](/de/power-local-llm/chapper-review) (6. August 2026), [Enchanted](/de/power-local-llm/enchanted-review) (7. Juli 2026), [AI CutoutWerk](/de/power-local-llm/ai-cutoutwerk-review) (16. Februar 2026) und [pcAI Photo Retouch](/de/power-local-llm/pcai-photo-retouch-review) (20. Februar 2026).',
         ],
         callouts: [
           {
@@ -2259,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'Fotobibliotheken und Galeriesuche',
         content:
-          '**KI-Fotosuche auf dem iPhone ist meist ein Client für eine Bibliothek, die das Indexieren anderswo erledigt: entweder auf dem Telefon mit einer Opt-in-Funktion oder auf einem Server, den Sie betreiben.** Die drei Bibliotheken unten verfolgen unterschiedliche Ansätze, und keine ergänzt ein Chat-Modell. Gesichtserkennung verarbeitet biometrische Daten, prüfen Sie daher die Regeln dort, wo Sie und die Menschen auf Ihren Fotos leben, bevor Sie sie einschalten.',
+          '**KI-Fotosuche auf dem iPhone ist meist ein Client für eine Bibliothek, die das Indexieren anderswo erledigt: entweder auf dem Telefon mit einer Opt-in-Funktion oder auf einem Server, den Sie betreiben.** Die drei Bibliotheken unten verfolgen unterschiedliche Ansätze, und keine davon ist eine Chat-App. Gesichtserkennung verarbeitet biometrische Daten, prüfen Sie daher die Regeln dort, wo Sie und die Menschen auf Ihren Fotos leben, bevor Sie sie einschalten.',
         items: [
           '[Ente Photos](/de/power-local-llm/ente-photos-review): Open-Source-Fotosicherung, die laut Ente Ende-zu-Ende-verschlüsselt ist; Gesichtserkennung und die Magic-Suche in natürlicher Sprache laufen auf Ihrem Gerät und bleiben aus, bis Sie sie einschalten. Grenze: Fotos werden verschlüsselt in Entes Cloud gespeichert, und der erste Indexierungslauf kostet Akku.',
           '[Immich](/de/power-local-llm/immich-review): selbst gehostete Foto- und Videosicherung mit iPhone- und Android-Apps; die smarte Suche und die Gesichtserkennung laufen in einem Machine-Learning-Container, den Sie hosten und mit Docker installieren. Grenze: braucht einen Server, die Datenbank enthält nur Metadaten, die Dateien brauchen also eine eigene Sicherung, und es gibt keine Chat- oder LLM-Funktion.',
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Richtlinie 2.4.2:** Apple sagt Entwicklern, Apps sollten den Akku nicht schnell entleeren und keine übermäßige Wärme erzeugen, daher begrenzen gut programmierte Apps die Länge oder pausieren lange Läufe.',
           '**Speicher:** Ein Modell liegt im RAM, solange es geladen ist. Wenn iOS Speicher für eine andere App braucht, kann es die Chat-App beenden, und der Gesprächsstatus kann verloren gehen; schließen Sie andere speicherhungrige Apps, bevor Sie ein Modell laden.',
           '**Laden während des Erzeugens** erzeugt zusätzliche Wärme; pausieren Sie, wenn sich das Telefon heiß anfühlt, und meiden Sie direktes Sonnenlicht oder ein heißes Auto.',
-          '**Speicherplatz:** Ein Modell mit 3–4B belegt etwa 2,5–3,7 GB, drei Apps mit je drei Modellen belegen also grob 10 GB. Behalten Sie eine App und ein oder zwei Modelle.',
+          '**Speicherplatz:** Ein Modell mit 3–4B belegt etwa 2,2–3,7 GB, drei Apps mit je einem Modell belegen also schon grob 7–11 GB. Behalten Sie eine App und ein oder zwei Modelle.',
           '**Der Stromsparmodus** kann das Erzeugen verlangsamen, weil iOS die Leistung senkt, um Akku zu sparen; schalten Sie ihn für lange Sitzungen aus.',
         ],
       },
@@ -2590,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Starten Sie hier': 'Private LLM oder Locally AI',
           },
           {
-            'Wenn Sie haben': 'iPhone mit 12 GB (17 Pro)',
+            'Wenn Sie haben': 'iPhone mit 12 GB (17 Pro, Air)',
             'und möchten': 'Größtes Modell auf dem Telefon',
             'Starten Sie hier': 'Noema oder Gallery mit Gemma 4',
           },
@@ -3063,9 +3063,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Faits rapides',
         items: [
           '**Périmètre :** l\'iPhone d\'abord, l\'iPad lorsque les mêmes applications y fonctionnent. Android est traité dans le guide jumeau [Guide de l\'IA locale sur Android](/fr/power-local-llm/local-ai-on-android-guide).',
-          '**iPhone compatibles Apple Intelligence (liste d\'Apple) :** iPhone 15 Pro et 15 Pro Max, la famille iPhone 16 y compris le 16e, la famille iPhone 17 y compris le 17e et l\'Air, ainsi que les iPhone 18 Pro, 18 Pro Max et iPhone Duo de 2026. L\'iPhone 15 et les modèles non Pro plus anciens ne figurent pas dans la liste.',
-          '**Niveaux de RAM utilisés dans ce guide (rapportés, non publiés par Apple) :** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, série 16, 16e, 17), 12 GB (iPhone 17 Pro et Pro Max).',
-          '**Tailles de modèle qui tiennent :** environ 1.1 GB pour un modèle de 1.7B en 4 bits, environ 2.5-3.7 GB pour des modèles de 3-4B ; les vitesses indicatives viennent de notre comparatif iPhone et ne sont pas de nouvelles mesures.',
+          '**iPhone compatibles Apple Intelligence (liste d\'Apple) :** iPhone 15 Pro et 15 Pro Max, la famille iPhone 16 y compris le 16e, la famille iPhone 17 y compris le 17e et l\'Air, ainsi que les iPhone 18 Pro, 18 Pro Max et iPhone Duo de 2026. L\'iPhone 15, l\'iPhone 14 Pro et les modèles plus anciens ne figurent pas dans la liste.',
+          '**Niveaux de RAM utilisés dans ce guide (rapportés, non publiés par Apple) :** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, série 16, 16e, 17, 17e), 12 GB (iPhone 17 Pro, 17 Pro Max et Air).',
+          '**Tailles de modèle qui tiennent :** environ 1.1 GB pour un modèle de 1.7B en 4 bits, environ 2.2-3.7 GB pour des modèles de 3-4B ; les vitesses indicatives viennent de notre comparatif iPhone et ne sont pas de nouvelles mesures.',
           '**Moteurs présents dans les applications iPhone :** llama.cpp (GGUF), Apple MLX, MLC LLM, Google LiteRT-LM, ExecuTorch, Core ML, Apple Foundation Models ; quelques applications en combinent plusieurs.',
           '**Applications citées dans ce guide :** les applications iOS et iPadOS de notre répertoire qui ont une analyse PromptQuorum, ainsi que des applications iPhone compagnons pour des outils auto-hébergés.',
           '**Ce que PromptQuorum n\'a pas fait :** ce guide n\'a re-testé aucune application. Les informations proviennent de nos analyses, des fiches de store, des sites des éditeurs et de la documentation d\'Apple, et chaque analyse précise ce qui a été essayé.',
@@ -3198,13 +3198,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Puce et RAM en pratique : quel iPhone exécute quel modèle',
         content:
-          '**La RAM fixe le plus grand modèle qu\'un iPhone peut contenir ; la puce fixe la rapidité de ses réponses.** Un modèle de langage doit rester en mémoire pendant qu\'il génère : un modèle de 3B en 4 bits (environ 2-2.7 GB sur disque) demande donc à peu près autant de RAM libre, en plus de ce qu\'utilisent iOS et les autres applications. iOS ferme une application qui en demande trop, et Apple ne publie pas la RAM des iPhone ; les chiffres ci-dessous sont donc des caractéristiques largement rapportées (également utilisées dans notre [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone)) et non des déclarations d\'Apple.',
+          '**La RAM fixe le plus grand modèle qu\'un iPhone peut contenir ; la puce fixe la rapidité de ses réponses.** Un modèle de langage doit rester en mémoire pendant qu\'il génère : un modèle de 3B-4B en 4 bits (environ 2.2-3.7 GB sur disque) demande donc à peu près autant de RAM libre, en plus de ce qu\'utilisent iOS et les autres applications. iOS ferme une application qui en demande trop, et Apple ne publie pas la RAM des iPhone ; les chiffres ci-dessous sont donc des caractéristiques largement rapportées (également utilisées dans notre [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone)) et non des déclarations d\'Apple.',
         columns: ['Niveau d\'iPhone', 'RAM (rapportée)', 'Taille de modèle réaliste', 'Verdict'],
         rows: [
           {
             'Niveau d\'iPhone': 'iPhone 12, 13, SE',
             'RAM (rapportée)': '4 GB',
-            'Taille de modèle réaliste': 'Moins de 1B, si tant est que oui',
+            'Taille de modèle réaliste': 'Environ 1B au maximum (Gemma 3 1B)',
             'Verdict': 'Utilisez plutôt le mode distant',
           },
           {
@@ -3214,13 +3214,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Verdict': 'Conversation et rédaction de base',
           },
           {
-            'Niveau d\'iPhone': 'iPhone 15 Pro, 16, 16e, 17',
+            'Niveau d\'iPhone': 'iPhone 15 Pro, 16, 16e, 17, 17e',
             'RAM (rapportée)': '8 GB',
-            'Taille de modèle réaliste': '3-4B (environ 2.5-3.7 GB)',
+            'Taille de modèle réaliste': '3-4B (environ 2.2-3.7 GB)',
             'Verdict': 'Niveau 3-4B typique',
           },
           {
-            'Niveau d\'iPhone': 'iPhone 17 Pro, 17 Pro Max',
+            'Niveau d\'iPhone': 'iPhone 17 Pro, 17 Pro Max, iPhone Air',
             'RAM (rapportée)': '12 GB',
             'Taille de modèle réaliste': '4B confortablement, 7-8B en basse précision',
             'Verdict': 'Niveau de RAM le plus élevé',
@@ -3264,7 +3264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Niveau de téléphone': 'iPhone 4 GB',
             'Pour commencer': 'Client distant vers un serveur domestique',
-            'Taille de modèle': 'Aucun sur le téléphone',
+            'Taille de modèle': 'Environ 1B au maximum',
             'Remarque': 'Reins, Enchanted, OpenClient',
           },
           {
@@ -3276,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Niveau de téléphone': 'iPhone 8 GB',
             'Pour commencer': 'PocketPal AI, Private LLM, Gallery',
-            'Taille de modèle': '3-4B (2.5-3.7 GB)',
+            'Taille de modèle': '3-4B (2.2-3.7 GB)',
             'Remarque': 'Gamme de prix intermédiaire',
           },
           {
@@ -3324,7 +3324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Minute 4-9 : téléchargez un modèle en Wi-Fi',
             whyItMatters:
-              'Choisissez la taille de votre niveau, par exemple un modèle de classe Qwen3 1.7B avec 6 GB, ou Phi-4 Mini ou Gemma 4 E2B avec 8 GB (voir Modèles par niveau). Le téléchargement est la seule étape qui exige Internet. Gardez l\'application ouverte et l\'écran allumé jusqu\'à la fin.',
+              'Choisissez la taille de votre niveau, par exemple un modèle de classe Qwen3 1.7B avec 6 GB, ou Phi-4 Mini ou Gemma 4 E2B avec 8 GB (voir « Niveau de téléphone, application et taille de modèle en un coup d\'œil »). Le téléchargement est la seule étape qui exige Internet. Gardez l\'application ouverte et l\'écran allumé jusqu\'à la fin.',
           },
           {
             title: 'Minute 9-10 : activez le mode Avion',
@@ -3372,9 +3372,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Langues :** Apple Intelligence exige que Siri et la langue de l\'appareil soient réglés sur une langue prise en charge. La liste d\'Apple comprend le chinois (simplifié et traditionnel), le danois, le néerlandais, l\'anglais, le français, l\'allemand, l\'italien, le japonais, le coréen, le norvégien, le portugais, l\'espagnol, le suédois, le turc et le vietnamien. Apple précise que certaines fonctions peuvent ne pas être disponibles dans toutes les régions ou langues.',
           '**Siri AI (bêta iOS 27) :** Apple indique d\'abord l\'anglais, le français, le japonais, le coréen, le portugais et l\'espagnol, précise qu\'il ne sera pas disponible initialement dans l\'UE sur iOS, et que certaines fonctions côté serveur ont des limites d\'usage quotidiennes. Il est distinct des applications de conversation sur l\'appareil de ce guide.',
           '**Ce qu\'offre le framework (Apple, guide iOS 27) :** accès aux Apple Foundation Models et, via un protocole Language Model, à des modèles cloud comme Claude et Gemini ou à tout fournisseur qui s\'y conforme ; des invites multimodales qui transmettent des images avec du texte ; des outils Vision comme l\'OCR et la lecture de codes-barres qu\'un modèle peut appeler sur l\'appareil ; et des Dynamic Profiles pour changer de modèles, d\'outils et d\'instructions au sein d\'une même session.',
-          '**Référence iOS 26 (non re-vérifiée lors de cette mise à jour) :** le framework est apparu avec iOS 26. Consultez la documentation actuelle d\'Apple pour la limite de contexte et les fonctions prises en charge avant de concevoir quoi que ce soit autour.',
+          '**Référence iOS 26 :** le framework est apparu avec iOS 26. Consultez la documentation actuelle d\'Apple pour la limite de contexte et les fonctions prises en charge avant de concevoir quoi que ce soit autour.',
           '**Private Cloud Compute :** Apple Intelligence peut confier des requêtes plus lourdes à Private Cloud Compute, qui fonctionne sur les serveurs d\'Apple et, pour les tâches les plus exigeantes, sur des GPU NVIDIA dans Google Cloud. Apple indique que les données ne sont jamais conservées et servent uniquement à votre requête. Ce n\'est pas un traitement sur l\'appareil : considérez « Apple Intelligence » et « hors ligne » comme deux affirmations différentes.',
-          '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence. Compass était introuvable dans l\'App Store le 19 décembre 2026.',
+          '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence.',
         ],
         callouts: [
           {
@@ -3462,7 +3462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Assistants de conversation : les principales applications sur l\'appareil',
         content:
-          '**Pour une conversation générale sur iPhone, commencez par l\'une des cinq applications que compare notre comparatif iPhone, puis regardez les applications plus récentes ci-dessous.** Chaque ligne indique ce que fait l\'application et sa limite franche. Les détails proviennent des analyses PromptQuorum liées, des fiches de store et des pages des éditeurs ; sauf si une analyse indique avoir essayé l\'application, considérez la vitesse et la qualité comme non mesurées. Pour des choix classés et des vitesses indicatives, voir [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone), et pour toute la catégorie de la conversation, voir [Assistants de conversation comparés](/fr/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Pour une conversation générale sur iPhone, commencez par l\'une des cinq applications que compare notre comparatif iPhone (PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery et MLC Chat), puis regardez les applications plus récentes ci-dessous.** Chaque ligne indique ce que fait l\'application et sa limite franche. Les détails proviennent des analyses PromptQuorum liées, des fiches de store et des pages des éditeurs ; sauf si une analyse indique avoir essayé l\'application, considérez la vitesse et la qualité comme non mesurées. Pour des choix classés et des vitesses indicatives, voir [Meilleures applications d\'IA locale pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone), et pour toute la catégorie de la conversation, voir [Assistants de conversation comparés](/fr/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3527,7 +3527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/fr/power-local-llm/fullmoon-review) : gratuit, MIT, exécute de petits modèles sur Apple MLX, sans version depuis le 28 janvier 2025 et sans modification du code depuis le 5 mai 2025.',
           '[Maid](/fr/power-local-llm/maid-review) : application de conversation open source d\'abord pensée pour Android ; sa version iOS était à installer en sideload et notre analyse date les versions iOS jusqu\'à la 2.0.7 en avril 2025, ce n\'est donc pas une option App Store.',
           '[Aiko](/fr/power-local-llm/aiko-review) : toujours vendue et utile pour la transcription, mais sa dernière mise à jour date du 27 juin 2026, soit plus de trois mois.',
-          'Autres applications signalées comme peu actives dans ce guide : [Chapper](/fr/power-local-llm/chapper-review) (6 août 2026), [Enchanted](/fr/power-local-llm/enchanted-review) (7 juillet 2026), [AI CutoutWerk](/fr/power-local-llm/ai-cutoutwerk-review) (16 février 2026) et [pcAI Photo Retouch](/fr/power-local-llm/pcai-photo-retouch-review) (20 février 2026).',
+          'Autres applications signalées comme peu actives dans ce guide : [AI on Device](/fr/power-local-llm/ai-on-device-review) (13 octobre 2025), [Oscilla](/fr/power-local-llm/oscilla-review) (21 mai 2026), [Local AI Chat - pocket](/fr/power-local-llm/local-ai-chat-pocket-review) (27 mai 2026), [Chapper](/fr/power-local-llm/chapper-review) (6 août 2026), [Enchanted](/fr/power-local-llm/enchanted-review) (7 juillet 2026), [AI CutoutWerk](/fr/power-local-llm/ai-cutoutwerk-review) (16 février 2026) et [pcAI Photo Retouch](/fr/power-local-llm/pcai-photo-retouch-review) (20 février 2026).',
         ],
         callouts: [
           {
@@ -3640,7 +3640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'Photothèques et recherche dans la galerie',
         content:
-          '**La recherche de photos par IA sur iPhone est généralement un client pour une photothèque qui fait l\'indexation ailleurs : soit sur le téléphone via une fonction à activer, soit sur un serveur que vous gérez.** Les trois photothèques ci-dessous adoptent des approches différentes, et aucune n\'ajoute de modèle de conversation. La reconnaissance faciale traite des données biométriques ; vérifiez donc les règles du lieu où vous vivez et où vivent les personnes de vos photos avant de l\'activer.',
+          '**La recherche de photos par IA sur iPhone est généralement un client pour une photothèque qui fait l\'indexation ailleurs : soit sur le téléphone via une fonction à activer, soit sur un serveur que vous gérez.** Les trois photothèques ci-dessous adoptent des approches différentes, et aucune n\'est une application de conversation. La reconnaissance faciale traite des données biométriques ; vérifiez donc les règles du lieu où vous vivez et où vivent les personnes de vos photos avant de l\'activer.',
         items: [
           '[Ente Photos](/fr/power-local-llm/ente-photos-review) : sauvegarde de photos open source qui, selon Ente, est chiffrée de bout en bout ; la reconnaissance faciale et la recherche magique en langage naturel s\'exécutent sur votre appareil et restent désactivées tant que vous ne les activez pas. Limite : les photos sont stockées chiffrées dans le cloud d\'Ente, et la première indexation consomme de la batterie.',
           '[Immich](/fr/power-local-llm/immich-review) : sauvegarde de photos et de vidéos auto-hébergée avec des applications iPhone et Android ; la recherche intelligente et la reconnaissance faciale s\'exécutent dans un conteneur d\'apprentissage automatique que vous hébergez, installé avec Docker. Limite : exige un serveur, la base de données ne contient que des métadonnées, les fichiers demandent donc une sauvegarde distincte, et il n\'y a aucune fonction de conversation ou de LLM.',
@@ -3849,7 +3849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Directive 2.4.2 :** Apple indique aux développeurs que les applications ne doivent pas vider rapidement la batterie ni générer de chaleur excessive ; les applications bien conçues limitent donc la longueur ou mettent en pause les longues exécutions.',
           '**Mémoire :** un modèle reste en RAM tant qu\'il est chargé. Si iOS a besoin de mémoire pour une autre application, il peut fermer l\'application de conversation et l\'état de la conversation peut être perdu ; fermez les autres applications lourdes avant de charger un modèle.',
           '**Charger pendant la génération** ajoute de la chaleur ; mettez en pause si le téléphone semble chaud, et évitez le soleil direct ou une voiture chaude.',
-          '**Stockage :** un modèle de 3-4B pèse environ 2.5-3.7 GB, donc trois applications avec trois modèles chacune occupent environ 10 GB. Gardez une application et un ou deux modèles.',
+          '**Stockage :** un modèle de 3-4B pèse environ 2.2-3.7 GB, donc trois applications avec un modèle chacune occupent déjà environ 7 à 11 GB. Gardez une application et un ou deux modèles.',
           '**Le mode Économie d\'énergie** peut ralentir la génération car iOS réduit les performances pour économiser la batterie ; désactivez-le pour les longues sessions.',
         ],
       },
@@ -3971,7 +3971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Commencez ici': 'Private LLM ou Locally AI',
           },
           {
-            'Si vous avez': 'iPhone 12 GB (17 Pro)',
+            'Si vous avez': 'iPhone 12 GB (17 Pro, Air)',
             'Et voulez': 'Le plus gros modèle sur le téléphone',
             'Commencez ici': 'Noema ou Gallery avec Gemma 4',
           },
@@ -4444,9 +4444,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '重要な事実',
         items: [
           '**対象範囲：** まずiPhone、同じアプリが動く場合はiPadも含みます。Androidは姉妹ガイドの[Android向けローカルAIガイド](/ja/power-local-llm/local-ai-on-android-guide)で扱っています。',
-          '**Apple Intelligence対応のiPhone（Appleの一覧）：** iPhone 15 ProとiPhone 15 Pro Max、16eを含むiPhone 16シリーズ、17eとAirを含むiPhone 17シリーズ、そして2026年のiPhone 18 Pro、18 Pro Max、iPhone Duoです。iPhone 15と、それ以前のPro以外のモデルは一覧に含まれません。',
-          '**このガイドで使うRAMティア（Apple公表ではなく報じられた数値）：** 4 GB（iPhone 12、13、SE）、6 GB（iPhone 13 Pro、14、14 Pro、15）、8 GB（iPhone 15 Pro、16シリーズ、16e、17）、12 GB（iPhone 17 ProとPro Max）。',
-          '**収まるモデルサイズ：** 1.7Bモデルの4ビット版で約1.1 GB、3〜4Bモデルで約2.5〜3.7 GBです。目安の速度は当サイトのiPhoneランキング記事から引いたもので、新たな測定値ではありません。',
+          '**Apple Intelligence対応のiPhone（Appleの一覧）：** iPhone 15 ProとiPhone 15 Pro Max、16eを含むiPhone 16シリーズ、17eとAirを含むiPhone 17シリーズ、そして2026年のiPhone 18 Pro、18 Pro Max、iPhone Duoです。iPhone 15、iPhone 14 Pro、それ以前のモデルは一覧に含まれません。',
+          '**このガイドで使うRAMティア（Apple公表ではなく報じられた数値）：** 4 GB（iPhone 12、13、SE）、6 GB（iPhone 13 Pro、14、14 Pro、15）、8 GB（iPhone 15 Pro、16シリーズ、16e、17、17e）、12 GB（iPhone 17 Pro、17 Pro Max、Air）。',
+          '**収まるモデルサイズ：** 1.7Bモデルの4ビット版で約1.1 GB、3〜4Bモデルで約2.2〜3.7 GBです。目安の速度は当サイトのiPhoneランキング記事から引いたもので、新たな測定値ではありません。',
           '**iPhoneアプリ内のエンジン：** llama.cpp（GGUF）、Apple MLX、MLC LLM、Google LiteRT-LM、ExecuTorch、Core ML、Apple Foundation Models。複数を組み合わせるアプリも少数あります。',
           '**このガイドでリンクするアプリ：** 当サイトのディレクトリにあるiOS・iPadOSアプリのうちPromptQuorumのレビューがあるもの、およびセルフホスト型ツール向けのiPhoneコンパニオンアプリです。',
           '**PromptQuorumが行っていないこと：** このガイドではアプリを再テストしていません。事実は、当サイトのレビュー、ストアの掲載情報、開発元のサイト、Appleのドキュメントに基づいており、各レビューには何をテストしたかが明記されています。',
@@ -4579,13 +4579,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'チップとRAMの現実：どのiPhoneでどのモデルが動くか',
         content:
-          '**iPhoneが保持できる最大のモデルを決めるのはRAMで、回答の速さを決めるのはチップです。** 言語モデルは生成中ずっとメモリ上に置かれる必要があるため、4ビットの3Bモデル（ディスク上で約2〜2.7 GB）には、iOSや他のアプリが使う分に加えて、およそそれだけの空きRAMが必要です。要求が大きすぎるとiOSがアプリを終了させ、AppleはiPhoneのRAMを公表していません。そのため、以下の数値はAppleの公式見解ではなく、広く報じられているスペックです（当サイトの[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)でも使用しています）。',
+          '**iPhoneが保持できる最大のモデルを決めるのはRAMで、回答の速さを決めるのはチップです。** 言語モデルは生成中ずっとメモリ上に置かれる必要があるため、4ビットの3〜4Bモデル（ディスク上で約2.2〜3.7 GB）には、iOSや他のアプリが使う分に加えて、およそそれだけの空きRAMが必要です。要求が大きすぎるとiOSがアプリを終了させ、AppleはiPhoneのRAMを公表していません。そのため、以下の数値はAppleの公式見解ではなく、広く報じられているスペックです（当サイトの[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)でも使用しています）。',
         columns: ['iPhoneのティア', 'RAM（報じられた数値）', '現実的なモデルサイズ', '評価'],
         rows: [
           {
             'iPhoneのティア': 'iPhone 12、13、SE',
             'RAM（報じられた数値）': '4 GB',
-            '現実的なモデルサイズ': '1B未満、動くとしても',
+            '現実的なモデルサイズ': 'せいぜい1B程度（Gemma 3 1B）',
             '評価': '代わりにリモートモードを使う',
           },
           {
@@ -4595,13 +4595,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '評価': '基本的なチャットと下書き',
           },
           {
-            'iPhoneのティア': 'iPhone 15 Pro、16、16e、17',
+            'iPhoneのティア': 'iPhone 15 Pro、16、16e、17、17e',
             'RAM（報じられた数値）': '8 GB',
-            '現実的なモデルサイズ': '3〜4B（約2.5〜3.7 GB）',
+            '現実的なモデルサイズ': '3〜4B（約2.2〜3.7 GB）',
             '評価': '標準的な3〜4Bティア',
           },
           {
-            'iPhoneのティア': 'iPhone 17 Pro、17 Pro Max',
+            'iPhoneのティア': 'iPhone 17 Pro、17 Pro Max、iPhone Air',
             'RAM（報じられた数値）': '12 GB',
             '現実的なモデルサイズ': '4Bに余裕あり、7〜8Bは低ビット',
             '評価': '最大RAMのティア',
@@ -4657,7 +4657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '機種ティア': 'RAM 8 GBのiPhone',
             'まず試すもの': 'PocketPal AI、Private LLM、Gallery',
-            'モデルサイズ': '3〜4B（2.5〜3.7 GB）',
+            'モデルサイズ': '3〜4B（2.2〜3.7 GB）',
             '備考': '中位のティア',
           },
           {
@@ -4705,7 +4705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '4〜9分：Wi-Fiでモデルを1つダウンロードする',
             whyItMatters:
-              '自分のティアに合うサイズを選びます。たとえばRAM 6 GBならQwen3 1.7B級のモデル、8 GBならPhi-4 MiniやGemma 4 E2Bです（ティア別のモデルを参照）。ダウンロードは、インターネットが必要な唯一の手順です。完了するまで、アプリを開いたまま画面をつけておいてください。',
+              '自分のティアに合うサイズを選びます。たとえばRAM 6 GBならQwen3 1.7B級のモデル、8 GBならPhi-4 MiniやGemma 4 E2Bです（「機種ティア、アプリ、モデルサイズの早見表」を参照）。ダウンロードは、インターネットが必要な唯一の手順です。完了するまで、アプリを開いたまま画面をつけておいてください。',
           },
           {
             title: '9〜10分：機内モードにする',
@@ -4753,9 +4753,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**言語：** Apple Intelligenceでは、Siriとデバイスの言語を対応言語に設定する必要があります。Appleの一覧には、中国語（簡体字・繁体字）、デンマーク語、オランダ語、英語、フランス語、ドイツ語、イタリア語、日本語、韓国語、ノルウェー語、ポルトガル語、スペイン語、スウェーデン語、トルコ語、ベトナム語が含まれます。Appleは、一部の機能がすべての地域や言語で利用できるとは限らないとも述べています。',
           '**Siri AI（iOS 27ベータ）：** Appleは、当初の対応言語として英語、フランス語、日本語、韓国語、ポルトガル語、スペイン語を挙げ、iOSではEUで当初は利用できないとし、一部のサーバー側機能には1日あたりの利用上限があると述べています。このガイドで扱うオンデバイスのチャットアプリとは別物です。',
           '**フレームワークが提供するもの（Apple、iOS 27ガイド）：** Apple Foundation Modelsへのアクセスと、Language Modelプロトコルを通じたClaudeやGeminiなどのクラウドモデル（またはそれに準拠する任意のプロバイダ）。画像とテキストを一緒に渡すマルチモーダルなプロンプト。モデルがデバイス上で呼び出せる、OCRやバーコード読み取りなどのVisionツール。そして、1つのセッションでモデル、ツール、指示を切り替えるためのDynamic Profilesです。',
-          '**iOS 26のベースライン（今回の更新では再確認していません）：** このフレームワークは、iOS 26で最初に提供されました。これに合わせて設計する前に、コンテキスト上限と対応機能について、Appleの最新のドキュメントを確認してください。',
+          '**iOS 26のベースライン：** このフレームワークは、iOS 26で最初に提供されました。これに合わせて設計する前に、コンテキスト上限と対応機能について、Appleの最新のドキュメントを確認してください。',
           '**Private Cloud Compute：** Apple Intelligenceは、大きなリクエストをPrivate Cloud Computeに引き渡すことがあります。これはAppleのサーバー上で動き、最も負荷の高いタスクではGoogle Cloud上のNVIDIA GPUも使います。Appleは、データは保存されず、リクエストのためだけに使われると述べています。これはオンデバイス処理ではないため、「Apple Intelligence」と「オフライン」は別々の主張として扱ってください。',
-          '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。2026年12月19日の時点で、CompassはApp Storeに見つかりませんでした。',
+          '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。',
         ],
         callouts: [
           {
@@ -4843,7 +4843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'チャットアシスタント：主要なオンデバイスアプリ',
         content:
-          '**iPhoneで一般的なチャットをするなら、当サイトのiPhoneランキング記事が比較する5つのアプリのどれかから始め、そのあと下の新しいアプリを見てください。** 各行に、アプリの機能と正直な制限を書いています。詳細は、リンク先のPromptQuorumのレビュー、ストアの掲載情報、開発元のページに基づいています。レビューがアプリをテストしたと明記していない限り、速度と品質は未測定として扱ってください。ランキングと目安の速度は[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)、チャットカテゴリ全体は[チャットアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared)をご覧ください。',
+          '**iPhoneで一般的なチャットをするなら、当サイトのiPhoneランキング記事が比較する5つのアプリ（PocketPal AI、Private LLM、Locally AI、Google AI Edge Gallery、MLC Chat）のどれかから始め、そのあと下の新しいアプリを見てください。** 各行に、アプリの機能と正直な制限を書いています。詳細は、リンク先のPromptQuorumのレビュー、ストアの掲載情報、開発元のページに基づいています。レビューがアプリをテストしたと明記していない限り、速度と品質は未測定として扱ってください。ランキングと目安の速度は[2026年 iPhone向けベスト・ローカルAIアプリ](/ja/power-local-llm/best-local-llm-apps-iphone)、チャットカテゴリ全体は[チャットアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared)をご覧ください。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4908,7 +4908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/ja/power-local-llm/fullmoon-review)：無料、MITライセンスで、Apple MLX上で小型モデルを動かします。2025年1月28日以降リリースがなく、2025年5月5日以降コードの変更もありません。',
           '[Maid](/ja/power-local-llm/maid-review)：Android優先のオープンソースのチャットアプリで、iOS版はサイドロードでした。当サイトのレビューは、iOSのリリースを2025年4月のバージョン2.0.7としており、App Storeの選択肢ではありません。',
           '[Aiko](/ja/power-local-llm/aiko-review)：今も販売されていて文字起こしに役立ちますが、最後の更新は2026年6月27日で、3か月以上前です。',
-          'このガイドで更新が止まっているとフラグを付けた他のアプリ：[Chapper](/ja/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/ja/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/ja/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）、[pcAI Photo Retouch](/ja/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
+          'このガイドで更新が止まっているとフラグを付けた他のアプリ：[AI on Device](/ja/power-local-llm/ai-on-device-review)（2025年10月13日）、[Oscilla](/ja/power-local-llm/oscilla-review)（2026年5月21日）、[Local AI Chat - pocket](/ja/power-local-llm/local-ai-chat-pocket-review)（2026年5月27日）、[Chapper](/ja/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/ja/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/ja/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）、[pcAI Photo Retouch](/ja/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
         ],
         callouts: [
           {
@@ -5021,7 +5021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'フォトライブラリとギャラリー検索',
         content:
-          '**iPhoneのAI写真検索は、多くの場合、インデックス作成を別の場所で行うライブラリのクライアントです。スマホ上でオプトインの機能として行うか、自分で運用するサーバー上で行います。** 以下の3つのライブラリはそれぞれ方式が異なり、どれもチャットモデルは追加しません。顔認識は生体データを処理するため、オンにする前に、自分や写真に写る人々が住む地域のルールを確認してください。',
+          '**iPhoneのAI写真検索は、多くの場合、インデックス作成を別の場所で行うライブラリのクライアントです。スマホ上でオプトインの機能として行うか、自分で運用するサーバー上で行います。** 以下の3つのライブラリはそれぞれ方式が異なり、どれもチャットアプリではありません。顔認識は生体データを処理するため、オンにする前に、自分や写真に写る人々が住む地域のルールを確認してください。',
         items: [
           '[Ente Photos](/ja/power-local-llm/ente-photos-review)：オープンソースの写真バックアップで、Enteによるとエンドツーエンド暗号化されています。顔認識と自然言語のマジック検索はデバイス上で動き、オンにするまでは無効です。制限：写真は暗号化された状態でEnteのクラウドに保存され、最初のインデックス作成はバッテリーを消費します。',
           '[Immich](/ja/power-local-llm/immich-review)：iPhoneとAndroidのアプリを備えたセルフホスト型の写真・動画バックアップです。スマート検索と顔認識は、自分で運用する機械学習コンテナ上で動き、Dockerでインストールします。制限：サーバーが必要で、データベースが保持するのはメタデータだけなので、ファイルには別のバックアップが必要です。チャットやLLMの機能はありません。',
@@ -5230,7 +5230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ガイドライン2.4.2：** Appleは、アプリがバッテリーを急速に消耗させたり、過度の熱を発生させたりしてはならないと開発者に伝えているため、行儀のよいアプリは、長さに上限を設けたり、長い実行を一時停止したりします。',
           '**メモリ：** モデルは、読み込まれている間RAMに置かれます。iOSが別のアプリのためにメモリを必要とすると、チャットアプリが閉じられ、会話の状態が失われることがあります。モデルを読み込む前に、他の重いアプリを閉じてください。',
           '**生成中の充電**は発熱を増やします。スマホが熱く感じたら一時停止し、直射日光や高温になった車内を避けてください。',
-          '**ストレージ：** 3〜4Bモデル1つが約2.5〜3.7 GBなので、3つのアプリにそれぞれ3つのモデルを入れると、およそ10 GBを使います。アプリは1つ、モデルは1〜2個にとどめてください。',
+          '**ストレージ：** 3〜4Bモデル1つが約2.2〜3.7 GBなので、3つのアプリにそれぞれ1つのモデルを入れるだけでも、およそ7〜11 GBを使います。アプリは1つ、モデルは1〜2個にとどめてください。',
           '**低電力モード**では、iOSがバッテリー節約のために性能を下げるため、生成が遅くなることがあります。長時間のセッションでは、オフにしてください。',
         ],
       },
@@ -5352,7 +5352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'まず試すもの': 'Private LLMまたはLocally AI',
           },
           {
-            'お持ちの機種': 'RAM 12 GBのiPhone（17 Pro）',
+            'お持ちの機種': 'RAM 12 GBのiPhone（17 Pro、Air）',
             'やりたいこと': 'スマホ上で最大のモデル',
             'まず試すもの': 'NoemaまたはGemma 4を使うGallery',
           },
@@ -5719,9 +5719,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '快速事实',
         items: [
           '**范围：** 以iPhone为主，同样的应用能运行的iPad也包括在内。安卓部分见姊妹指南[安卓本地AI指南](/zh/power-local-llm/local-ai-on-android-guide)。',
-          '**支持Apple Intelligence的iPhone（Apple的名单）：** iPhone 15 Pro和15 Pro Max，包括16e在内的iPhone 16系列，包括17e和Air在内的iPhone 17系列，以及2026年的iPhone 18 Pro、18 Pro Max和iPhone Duo。iPhone 15和更早的非Pro机型不在名单上。',
-          '**本指南使用的内存档位（为报道所称，并非Apple公布）：** 4 GB（iPhone 12、13、SE），6 GB（iPhone 13 Pro、14、14 Pro、15），8 GB（iPhone 15 Pro、16系列、16e、17），12 GB（iPhone 17 Pro和Pro Max）。',
-          '**能放得下的模型大小：** 1.7B模型在4比特下约1.1 GB，3-4B模型约2.5-3.7 GB；参考速度来自我们的iPhone应用盘点，并非新的测量结果。',
+          '**支持Apple Intelligence的iPhone（Apple的名单）：** iPhone 15 Pro和15 Pro Max，包括16e在内的iPhone 16系列，包括17e和Air在内的iPhone 17系列，以及2026年的iPhone 18 Pro、18 Pro Max和iPhone Duo。iPhone 15、iPhone 14 Pro及更早的机型不在名单上。',
+          '**本指南使用的内存档位（为报道所称，并非Apple公布）：** 4 GB（iPhone 12、13、SE），6 GB（iPhone 13 Pro、14、14 Pro、15），8 GB（iPhone 15 Pro、16系列、16e、17、17e），12 GB（iPhone 17 Pro、17 Pro Max和Air）。',
+          '**能放得下的模型大小：** 1.7B模型在4比特下约1.1 GB，3-4B模型约2.2-3.7 GB；参考速度来自我们的iPhone应用盘点，并非新的测量结果。',
           '**iPhone应用内的引擎：** llama.cpp（GGUF）、Apple MLX、MLC LLM、Google LiteRT-LM、ExecuTorch、Core ML、Apple Foundation Models；少数应用同时整合了多种。',
           '**本指南链接的应用：** 我们目录中有PromptQuorum评测的iOS和iPadOS应用，以及自托管工具的iPhone配套应用。',
           '**PromptQuorum没有做的事：** 本指南没有重新测试这些应用。信息来自我们的评测、应用商店页面、开发者网站和Apple文档，每篇评测都会说明它测试了什么。',
@@ -5769,13 +5769,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: '芯片与内存的现实：哪款iPhone能运行哪种模型',
         content:
-          '**内存决定iPhone能容纳的最大模型，芯片决定它回答得有多快。** 语言模型在生成时必须驻留在内存中，所以一个4比特的3B模型（磁盘上约2-2.7 GB）除了iOS和其他应用占用的部分外，大约还需要同样多的可用内存。当应用申请的内存过多时，iOS会将其关闭；而Apple不公布iPhone的内存，因此下面的数字是广泛流传的规格（也用于我们的[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)），而不是Apple的官方说法。',
+          '**内存决定iPhone能容纳的最大模型，芯片决定它回答得有多快。** 语言模型在生成时必须驻留在内存中，所以一个4比特的3-4B模型（磁盘上约2.2-3.7 GB）除了iOS和其他应用占用的部分外，大约还需要同样多的可用内存。当应用申请的内存过多时，iOS会将其关闭；而Apple不公布iPhone的内存，因此下面的数字是广泛流传的规格（也用于我们的[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)），而不是Apple的官方说法。',
         columns: ['iPhone档位', '内存（报道所称）', '现实的模型大小', '结论'],
         rows: [
-          { 'iPhone档位': 'iPhone 12、13、SE', '内存（报道所称）': '4 GB', '现实的模型大小': '1B以下，甚至不行', '结论': '改用远程模式' },
+          { 'iPhone档位': 'iPhone 12、13、SE', '内存（报道所称）': '4 GB', '现实的模型大小': '最多约1B（Gemma 3 1B）', '结论': '改用远程模式' },
           { 'iPhone档位': 'iPhone 13 Pro、14、14 Pro、15', '内存（报道所称）': '6 GB', '现实的模型大小': '1-2B（文件约1.1 GB）', '结论': '基础聊天和起草' },
-          { 'iPhone档位': 'iPhone 15 Pro、16、16e、17', '内存（报道所称）': '8 GB', '现实的模型大小': '3-4B（约2.5-3.7 GB）', '结论': '典型的3-4B档' },
-          { 'iPhone档位': 'iPhone 17 Pro、17 Pro Max', '内存（报道所称）': '12 GB', '现实的模型大小': '4B从容，7-8B低比特', '结论': '最高内存档' },
+          { 'iPhone档位': 'iPhone 15 Pro、16、16e、17、17e', '内存（报道所称）': '8 GB', '现实的模型大小': '3-4B（约2.2-3.7 GB）', '结论': '典型的3-4B档' },
+          { 'iPhone档位': 'iPhone 17 Pro、17 Pro Max、iPhone Air', '内存（报道所称）': '12 GB', '现实的模型大小': '4B从容，7-8B低比特', '结论': '最高内存档' },
           { 'iPhone档位': 'iPhone 18 Pro、Pro Max、Duo', '内存（报道所称）': '未公布', '现实的模型大小': '在得到确认前按12 GB对待', '结论': 'PromptQuorum没有相关数据' },
         ],
         callouts: [
@@ -5807,9 +5807,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**先按内存档位选，再按需求选。** 下表根据我们的评测和盘点给出一个起点，并非基准测试。模型更新很快，当前的小模型推荐请查看[最佳移动端LLM模型：Phi-4 Mini、Gemma与SmolLM对比](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)。',
         columns: ['手机档位', '从这里开始', '模型大小', '备注'],
         rows: [
-          { '手机档位': '4 GB iPhone', '从这里开始': '连接家中服务器的远程客户端', '模型大小': '手机上无', '备注': 'Reins、Enchanted、OpenClient' },
+          { '手机档位': '4 GB iPhone', '从这里开始': '连接家中服务器的远程客户端', '模型大小': '最多约1B', '备注': 'Reins、Enchanted、OpenClient' },
           { '手机档位': '6 GB iPhone', '从这里开始': 'PocketPal AI或Locally AI', '模型大小': '1-2B（约1.1 GB）', '备注': '最小的模型' },
-          { '手机档位': '8 GB iPhone', '从这里开始': 'PocketPal AI、Private LLM、Gallery', '模型大小': '3-4B（2.5-3.7 GB）', '备注': '中档' },
+          { '手机档位': '8 GB iPhone', '从这里开始': 'PocketPal AI、Private LLM、Gallery', '模型大小': '3-4B（2.2-3.7 GB）', '备注': '中档' },
           { '手机档位': '12 GB iPhone', '从这里开始': 'Noema或Locally AI', '模型大小': '4B，或7-8B（较慢）', '备注': '可容纳更长的上下文' },
           { '手机档位': '支持Apple Intelligence的手机', '从这里开始': 'Locally AI', '模型大小': 'Apple模型，无需下载', '备注': '有语言限制' },
           { '手机档位': '任何手机，听写', '从这里开始': 'Whisper Notes或Aiko', '模型大小': 'Whisper级，小型', '备注': '一次性付费' },
@@ -5835,7 +5835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '第4-9分钟：在Wi-Fi下下载一个模型',
             whyItMatters:
-              '按你的档位选择大小，例如6 GB机型选Qwen3 1.7B级别的模型，8 GB机型选Phi-4 Mini或Gemma 4 E2B（见按档位选模型）。下载是唯一需要联网的步骤。下载完成前请保持应用打开、屏幕常亮。',
+              '按你的档位选择大小，例如6 GB机型选Qwen3 1.7B级别的模型，8 GB机型选Phi-4 Mini或Gemma 4 E2B（见“手机档位、应用与模型大小一览”）。下载是唯一需要联网的步骤。下载完成前请保持应用打开、屏幕常亮。',
           },
           {
             title: '第9-10分钟：开启飞行模式',
@@ -5883,9 +5883,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**语言：** Apple Intelligence要求Siri和设备语言设置为受支持的语言。Apple的名单包括中文（简体和繁体）、丹麦语、荷兰语、英语、法语、德语、意大利语、日语、韩语、挪威语、葡萄牙语、西班牙语、瑞典语、土耳其语和越南语。Apple补充说，部分功能可能并非在所有地区或语言中都可用。',
           '**Siri AI（iOS 27测试版）：** Apple列出的起步语言为英语、法语、日语、韩语、葡萄牙语和西班牙语，并表示在iOS上初期不会在欧盟提供，还表示部分服务器端功能设有每日使用上限。它与本指南中的设备端聊天应用是两回事。',
           '**框架提供什么（Apple，iOS 27指南）：** 可访问Apple Foundation Models，并通过Language Model协议访问Claude和Gemini等云端模型或任何符合该协议的提供方；可同时传入图像和文字的多模态提示；模型可在设备上调用的Vision工具，如OCR和条码识别；以及用于在同一会话中切换模型、工具和指令的Dynamic Profiles。',
-          '**iOS 26基线（本次更新未重新核实）：** 该框架最早随iOS 26发布。在围绕它做设计之前，请查阅Apple当前的文档，了解上下文限制和支持的功能。',
+          '**iOS 26基线：** 该框架最早随iOS 26发布。在围绕它做设计之前，请查阅Apple当前的文档，了解上下文限制和支持的功能。',
           '**Private Cloud Compute：** Apple Intelligence可以把较大的请求交给Private Cloud Compute处理，它运行在Apple的服务器上，要求最高的任务则运行在Google Cloud的NVIDIA GPU上。Apple表示数据不会被存储，仅用于你的请求。这不是设备端处理，因此请把“Apple Intelligence”和“离线”视为两种不同的说法。',
-          '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。截至2026年12月19日，App Store中已找不到Compass。',
+          '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。',
         ],
         callouts: [
           {
@@ -5941,7 +5941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: '聊天助手：主要的设备端应用',
         content:
-          '**要在iPhone上进行通用聊天，请先从我们的iPhone盘点所比较的五款应用中选一款，再去看下面较新的应用。** 每一行都写明了应用的功能和它的真实局限。详细信息来自所链接的PromptQuorum评测、应用商店页面和开发者页面；除非评测说明它测试过该应用，否则请把速度和质量视为未经测量。排名推荐和参考速度见[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)，整个聊天类别见[聊天助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared)。',
+          '**要在iPhone上进行通用聊天，请先从我们的iPhone盘点所比较的五款应用（PocketPal AI、Private LLM、Locally AI、Google AI Edge Gallery和MLC Chat）中选一款，再去看下面较新的应用。** 每一行都写明了应用的功能和它的真实局限。详细信息来自所链接的PromptQuorum评测、应用商店页面和开发者页面；除非评测说明它测试过该应用，否则请把速度和质量视为未经测量。排名推荐和参考速度见[2026年iPhone最佳本地AI应用](/zh/power-local-llm/best-local-llm-apps-iphone)，整个聊天类别见[聊天助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared)。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -6006,7 +6006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/zh/power-local-llm/fullmoon-review)：免费、MIT，在Apple MLX上运行小模型，自2025年1月28日起没有发布新版本，自2025年5月5日起没有代码变更。',
           '[Maid](/zh/power-local-llm/maid-review)：安卓优先的开源聊天应用；它的iOS版本需要侧载，而我们的评测把iOS版本的发布时间定为2025年4月的2.0.7版，因此它不是App Store上的选项。',
           '[Aiko](/zh/power-local-llm/aiko-review)：仍在销售，对转录很有用，但它最后一次更新是2026年6月27日，已超过三个月。',
-          '本指南中标记为久未更新的其他应用：[Chapper](/zh/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/zh/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/zh/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）和[pcAI Photo Retouch](/zh/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
+          '本指南中标记为久未更新的其他应用：[AI on Device](/zh/power-local-llm/ai-on-device-review)（2025年10月13日）、[Oscilla](/zh/power-local-llm/oscilla-review)（2026年5月21日）、[Local AI Chat - pocket](/zh/power-local-llm/local-ai-chat-pocket-review)（2026年5月27日）、[Chapper](/zh/power-local-llm/chapper-review)（2026年8月6日）、[Enchanted](/zh/power-local-llm/enchanted-review)（2026年7月7日）、[AI CutoutWerk](/zh/power-local-llm/ai-cutoutwerk-review)（2026年2月16日）和[pcAI Photo Retouch](/zh/power-local-llm/pcai-photo-retouch-review)（2026年2月20日）。',
         ],
         callouts: [
           {
@@ -6119,7 +6119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: '相册与图库搜索',
         content:
-          '**iPhone上的AI照片搜索通常是一个相册库的客户端，索引工作在别处完成：要么通过手机上的可选功能，要么在你自己运行的服务器上。** 下面三个相册库采取不同的做法，而且都没有加入聊天模型。人脸识别会处理生物识别数据，因此在开启之前，请查看你所在地以及照片中人物所在地的规定。',
+          '**iPhone上的AI照片搜索通常是一个相册库的客户端，索引工作在别处完成：要么通过手机上的可选功能，要么在你自己运行的服务器上。** 下面三个相册库采取不同的做法，而且都不是聊天应用。人脸识别会处理生物识别数据，因此在开启之前，请查看你所在地以及照片中人物所在地的规定。',
         items: [
           '[Ente Photos](/zh/power-local-llm/ente-photos-review)：开源的照片备份应用，据Ente称是端到端加密的；人脸识别和自然语言“魔法搜索”在你的设备上运行，开启之前保持关闭。局限：照片以加密形式存储在Ente的云端，首次建立索引会消耗电量。',
           '[Immich](/zh/power-local-llm/immich-review)：自托管的照片和视频备份，带iPhone和Android应用；智能搜索和人脸识别运行在你托管的机器学习容器上，用Docker安装。局限：需要服务器，数据库只保存元数据，因此文件需要另行备份，而且没有聊天或LLM功能。',
@@ -6280,7 +6280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**准则2.4.2：** Apple要求开发者的应用不应快速耗电或产生过多热量，因此表现良好的应用会限制生成长度或暂停长时间运行。',
           '**内存：** 模型加载后驻留在内存中。如果iOS需要把内存留给另一个应用，它可能会关闭聊天应用，对话状态可能丢失；加载模型前请关闭其他占用较大的应用。',
           '**边充电边生成**会增加发热；如果手机感觉很烫，请暂停，并避免阳光直射或放在高温的车里。',
-          '**存储：** 一个3-4B模型约为2.5-3.7 GB，所以三个应用各带三个模型大约会占用10 GB。请只保留一个应用和一两个模型。',
+          '**存储：** 一个3-4B模型约为2.2-3.7 GB，所以三个应用各带一个模型就大约会占用7-11 GB。请只保留一个应用和一两个模型。',
           '**低电量模式**可能会降低生成速度，因为iOS会降低性能以节省电量；进行长时间使用时请将其关闭。',
         ],
       },
@@ -6330,7 +6330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '如果你有': '6 GB iPhone（14、15）', '并且想要': '免费离线聊天', '从这里开始': 'PocketPal AI，使用1-2B模型' },
           { '如果你有': '8 GB iPhone（16、17）', '并且想要': '免费离线聊天', '从这里开始': 'PocketPal AI或Locally AI' },
           { '如果你有': '8 GB iPhone', '并且想要': 'Siri和Shortcuts', '从这里开始': 'Private LLM或Locally AI' },
-          { '如果你有': '12 GB iPhone（17 Pro）', '并且想要': '手机上最大的模型', '从这里开始': 'Noema或带Gemma 4的Gallery' },
+          { '如果你有': '12 GB iPhone（17 Pro, Air）', '并且想要': '手机上最大的模型', '从这里开始': 'Noema或带Gemma 4的Gallery' },
           { '如果你有': '支持Apple Intelligence的手机', '并且想要': '无需下载模型', '从这里开始': 'Locally AI（Apple模型）' },
           { '如果你有': '任何iPhone', '并且想要': '会议转录', '从这里开始': 'Whisper Notes或Lyonesse' },
           { '如果你有': '任何iPhone', '并且想要': '与少量PDF对话', '从这里开始': 'Private Mind或MemoryAI' },
@@ -6764,9 +6764,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datos rápidos',
         items: [
           '**Alcance:** primero el iPhone, y el iPad cuando las mismas apps funcionan en él. Android se trata en la guía hermana [Guía de IA local en Android](/es/power-local-llm/local-ai-on-android-guide).',
-          '**iPhone compatibles con Apple Intelligence (lista de Apple):** iPhone 15 Pro y 15 Pro Max, la familia iPhone 16 incluido el 16e, la familia iPhone 17 incluidos el 17e y el Air, y los iPhone 18 Pro, 18 Pro Max e iPhone Duo de 2026. El iPhone 15 y los modelos anteriores que no son Pro no figuran en la lista.',
-          '**Niveles de RAM usados en esta guía (informados, no publicados por Apple):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, serie 16, 16e, 17), 12 GB (iPhone 17 Pro y Pro Max).',
-          '**Tamaños de modelo que caben:** unos 1.1 GB para un modelo de 1.7B a 4 bits, unos 2.5-3.7 GB para modelos de 3-4B; las velocidades orientativas proceden de nuestro análisis de apps para iPhone y no son mediciones nuevas.',
+          '**iPhone compatibles con Apple Intelligence (lista de Apple):** iPhone 15 Pro y 15 Pro Max, la familia iPhone 16 incluido el 16e, la familia iPhone 17 incluidos el 17e y el Air, y los iPhone 18 Pro, 18 Pro Max e iPhone Duo de 2026. El iPhone 15, el iPhone 14 Pro y los modelos anteriores no figuran en la lista.',
+          '**Niveles de RAM usados en esta guía (informados, no publicados por Apple):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, serie 16, 16e, 17, 17e), 12 GB (iPhone 17 Pro, 17 Pro Max y Air).',
+          '**Tamaños de modelo que caben:** unos 1.1 GB para un modelo de 1.7B a 4 bits, unos 2.2-3.7 GB para modelos de 3-4B; las velocidades orientativas proceden de nuestro análisis de apps para iPhone y no son mediciones nuevas.',
           '**Motores dentro de las apps de iPhone:** llama.cpp (GGUF), Apple MLX, MLC LLM, Google LiteRT-LM, ExecuTorch, Core ML, Apple Foundation Models; algunas apps combinan varios.',
           '**Apps enlazadas en esta guía:** las apps de iOS y iPadOS de nuestro directorio que tienen una reseña de PromptQuorum, además de apps complementarias para iPhone de herramientas autoalojadas.',
           '**Lo que PromptQuorum no hizo:** esta guía no volvió a probar las apps. Los datos proceden de nuestras reseñas, las fichas de las tiendas, los sitios de los desarrolladores y la documentación de Apple, y cada reseña indica qué se probó.',
@@ -6899,13 +6899,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip y RAM en la práctica: qué modelo ejecuta cada iPhone',
         content:
-          '**La RAM fija el modelo más grande que puede alojar un iPhone; el chip fija la rapidez con la que responde.** Un modelo de lenguaje debe estar en memoria mientras genera, así que un modelo de 3B a 4 bits (unos 2-2.7 GB en disco) necesita aproximadamente esa cantidad de RAM libre, además de la que usan iOS y otras apps. iOS cierra una app que pide demasiado, y Apple no publica la RAM de los iPhone, así que las cifras siguientes son especificaciones ampliamente difundidas (también usadas en nuestro artículo [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone)) y no declaraciones de Apple.',
+          '**La RAM fija el modelo más grande que puede alojar un iPhone; el chip fija la rapidez con la que responde.** Un modelo de lenguaje debe estar en memoria mientras genera, así que un modelo de 3B-4B a 4 bits (unos 2.2-3.7 GB en disco) necesita aproximadamente esa cantidad de RAM libre, además de la que usan iOS y otras apps. iOS cierra una app que pide demasiado, y Apple no publica la RAM de los iPhone, así que las cifras siguientes son especificaciones ampliamente difundidas (también usadas en nuestro artículo [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone)) y no declaraciones de Apple.',
         columns: ['Nivel de iPhone', 'RAM (informada)', 'Tamaño de modelo realista', 'Veredicto'],
         rows: [
           {
             'Nivel de iPhone': 'iPhone 12, 13, SE',
             'RAM (informada)': '4 GB',
-            'Tamaño de modelo realista': 'Menos de 1B, si acaso',
+            'Tamaño de modelo realista': 'Como mucho unos 1B (Gemma 3 1B)',
             'Veredicto': 'Usa el modo remoto',
           },
           {
@@ -6915,13 +6915,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Veredicto': 'Chat básico y borradores',
           },
           {
-            'Nivel de iPhone': 'iPhone 15 Pro, 16, 16e, 17',
+            'Nivel de iPhone': 'iPhone 15 Pro, 16, 16e, 17, 17e',
             'RAM (informada)': '8 GB',
-            'Tamaño de modelo realista': '3-4B (unos 2.5-3.7 GB)',
+            'Tamaño de modelo realista': '3-4B (unos 2.2-3.7 GB)',
             'Veredicto': 'Nivel típico de 3-4B',
           },
           {
-            'Nivel de iPhone': 'iPhone 17 Pro, 17 Pro Max',
+            'Nivel de iPhone': 'iPhone 17 Pro, 17 Pro Max, iPhone Air',
             'RAM (informada)': '12 GB',
             'Tamaño de modelo realista': '4B con holgura, 7-8B de pocos bits',
             'Veredicto': 'Nivel de RAM más alto',
@@ -6965,7 +6965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Nivel de teléfono': 'iPhone de 4 GB',
             'Empieza con': 'Cliente remoto de un servidor doméstico',
-            'Tamaño de modelo': 'Ninguno en el teléfono',
+            'Tamaño de modelo': 'Como mucho unos 1B',
             'Nota': 'Reins, Enchanted, OpenClient',
           },
           {
@@ -6977,7 +6977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Nivel de teléfono': 'iPhone de 8 GB',
             'Empieza con': 'PocketPal AI, Private LLM, Gallery',
-            'Tamaño de modelo': '3-4B (2.5-3.7 GB)',
+            'Tamaño de modelo': '3-4B (2.2-3.7 GB)',
             'Nota': 'Nivel de precio medio',
           },
           {
@@ -7025,7 +7025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Minuto 4-9: descarga un modelo con Wi-Fi',
             whyItMatters:
-              'Elige el tamaño para tu nivel, por ejemplo un modelo de la clase Qwen3 1.7B en 6 GB o Phi-4 Mini o Gemma 4 E2B en 8 GB (consulta los modelos por nivel). La descarga es el único paso que necesita internet. Mantén la app abierta y la pantalla encendida hasta que termine.',
+              'Elige el tamaño para tu nivel, por ejemplo un modelo de la clase Qwen3 1.7B en 6 GB o Phi-4 Mini o Gemma 4 E2B en 8 GB (consulta «Nivel de teléfono, app y tamaño de modelo de un vistazo»). La descarga es el único paso que necesita internet. Mantén la app abierta y la pantalla encendida hasta que termine.',
           },
           {
             title: 'Minuto 9-10: activa el modo avión',
@@ -7073,9 +7073,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Idiomas:** Apple Intelligence requiere que Siri y el idioma del dispositivo estén en un idioma admitido. La lista de Apple incluye chino (simplificado y tradicional), danés, neerlandés, inglés, francés, alemán, italiano, japonés, coreano, noruego, portugués, español, sueco, turco y vietnamita. Apple añade que algunas funciones pueden no estar disponibles en todas las regiones o idiomas.',
           '**Siri AI (beta de iOS 27):** Apple indica inglés, francés, japonés, coreano, portugués y español para empezar, dice que al principio no estará disponible en la UE en iOS y que algunas funciones del lado del servidor tienen límites diarios de uso. Es independiente de las apps de chat en el dispositivo de esta guía.',
           '**Qué ofrece el framework (Apple, guía de iOS 27):** acceso a Apple Foundation Models y, mediante un protocolo Language Model, a modelos en la nube como Claude y Gemini o a cualquier proveedor que lo cumpla; prompts multimodales que pasan imágenes junto con texto; herramientas de Vision como OCR y lectura de códigos de barras que un modelo puede llamar en el dispositivo; y Dynamic Profiles para cambiar modelos, herramientas e instrucciones en una misma sesión.',
-          '**Base de iOS 26 (no se volvió a verificar en esta actualización):** el framework se lanzó por primera vez con iOS 26. Consulta la documentación actual de Apple sobre el límite de contexto y las funciones admitidas antes de diseñar en torno a él.',
+          '**Base de iOS 26:** el framework se lanzó por primera vez con iOS 26. Consulta la documentación actual de Apple sobre el límite de contexto y las funciones admitidas antes de diseñar en torno a él.',
           '**Private Cloud Compute:** Apple Intelligence puede pasar las solicitudes más grandes a Private Cloud Compute, que funciona en los servidores de Apple y, para las tareas más exigentes, en GPU NVIDIA en Google Cloud. Apple dice que los datos nunca se almacenan y se usan solo para tu solicitud. Eso no es procesamiento en el dispositivo, así que trata "Apple Intelligence" y "sin conexión" como afirmaciones distintas.',
-          '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence. El 19 de diciembre de 2026 Compass ya no aparecía en el App Store.',
+          '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence.',
         ],
         callouts: [
           {
@@ -7163,7 +7163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Asistentes de chat: las apps principales en el dispositivo',
         content:
-          '**Para el chat general en un iPhone, empieza con una de las cinco apps que compara nuestro análisis de apps para iPhone y después mira las apps más nuevas de abajo.** Cada línea indica qué hace la app y su límite sincero. Los detalles proceden de las reseñas de PromptQuorum enlazadas, las fichas de las tiendas y las páginas de los desarrolladores; salvo que una reseña diga que probó la app, considera que la velocidad y la calidad no están medidas. Para las opciones ordenadas y las velocidades orientativas consulta [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone), y para toda la categoría de chat consulta [Asistentes de chat comparados](/es/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Para el chat general en un iPhone, empieza con una de las cinco apps que compara nuestro análisis de apps para iPhone (PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery y MLC Chat) y después mira las apps más nuevas de abajo.** Cada línea indica qué hace la app y su límite sincero. Los detalles proceden de las reseñas de PromptQuorum enlazadas, las fichas de las tiendas y las páginas de los desarrolladores; salvo que una reseña diga que probó la app, considera que la velocidad y la calidad no están medidas. Para las opciones ordenadas y las velocidades orientativas consulta [Mejores apps de IA local para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone), y para toda la categoría de chat consulta [Asistentes de chat comparados](/es/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -7228,7 +7228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/es/power-local-llm/fullmoon-review): gratuita, MIT, ejecuta modelos pequeños con Apple MLX, sin versión nueva desde el 28 de enero de 2025 y sin cambios de código desde el 5 de mayo de 2025.',
           '[Maid](/es/power-local-llm/maid-review): app de chat de código abierto que prioriza Android; su versión para iOS era de sideload y nuestra reseña fecha las versiones de iOS en la 2.0.7 de abril de 2025, así que no es una opción de la App Store.',
           '[Aiko](/es/power-local-llm/aiko-review): sigue a la venta y es útil para transcribir, pero su última actualización fue el 27 de junio de 2026, hace más de tres meses.',
-          'Otras apps marcadas como inactivas en esta guía: [Chapper](/es/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/es/power-local-llm/enchanted-review) (7 de julio de 2026), [AI CutoutWerk](/es/power-local-llm/ai-cutoutwerk-review) (16 de febrero de 2026) y [pcAI Photo Retouch](/es/power-local-llm/pcai-photo-retouch-review) (20 de febrero de 2026).',
+          'Otras apps marcadas como inactivas en esta guía: [AI on Device](/es/power-local-llm/ai-on-device-review) (13 de octubre de 2025), [Oscilla](/es/power-local-llm/oscilla-review) (21 de mayo de 2026), [Local AI Chat - pocket](/es/power-local-llm/local-ai-chat-pocket-review) (27 de mayo de 2026), [Chapper](/es/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/es/power-local-llm/enchanted-review) (7 de julio de 2026), [AI CutoutWerk](/es/power-local-llm/ai-cutoutwerk-review) (16 de febrero de 2026) y [pcAI Photo Retouch](/es/power-local-llm/pcai-photo-retouch-review) (20 de febrero de 2026).',
         ],
         callouts: [
           {
@@ -7341,7 +7341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'Bibliotecas de fotos y búsqueda en la galería',
         content:
-          '**La búsqueda de fotos con IA en iPhone suele ser un cliente de una biblioteca que hace la indexación en otro lugar: en el teléfono con una función opcional, o en un servidor que ejecutas tú.** Las tres bibliotecas siguientes adoptan enfoques distintos, y ninguna añade un modelo de chat. El reconocimiento facial trata datos biométricos, así que comprueba las normas del lugar donde vives tú y las personas de tus fotos antes de activarlo.',
+          '**La búsqueda de fotos con IA en iPhone suele ser un cliente de una biblioteca que hace la indexación en otro lugar: en el teléfono con una función opcional, o en un servidor que ejecutas tú.** Las tres bibliotecas siguientes adoptan enfoques distintos, y ninguna es una app de chat. El reconocimiento facial trata datos biométricos, así que comprueba las normas del lugar donde vives tú y las personas de tus fotos antes de activarlo.',
         items: [
           '[Ente Photos](/es/power-local-llm/ente-photos-review): copia de seguridad de fotos de código abierto que, según Ente, tiene cifrado de extremo a extremo; el reconocimiento facial y la búsqueda mágica en lenguaje natural se ejecutan en tu dispositivo y siguen desactivados hasta que los activas. Límite: las fotos se almacenan cifradas en la nube de Ente, y la primera indexación consume batería.',
           '[Immich](/es/power-local-llm/immich-review): copia de seguridad autoalojada de fotos y vídeos con apps para iPhone y Android; la búsqueda inteligente y el reconocimiento facial se ejecutan en un contenedor de aprendizaje automático que alojas tú, instalado con Docker. Límite: necesita un servidor, la base de datos solo guarda metadatos, así que los archivos necesitan una copia de seguridad aparte, y no tiene función de chat ni de LLM.',
@@ -7550,7 +7550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Guía 2.4.2:** Apple dice a los desarrolladores que las apps no deben agotar rápidamente la batería ni generar calor excesivo, así que las apps bien diseñadas limitan la longitud o pausan las ejecuciones largas.',
           '**Memoria:** un modelo ocupa RAM mientras está cargado. Si iOS necesita memoria para otra app, puede cerrar la app de chat y el estado de la conversación puede perderse; cierra otras apps pesadas antes de cargar un modelo.',
           '**Cargar mientras generas** añade calor; haz una pausa si el teléfono se siente caliente y evita la luz solar directa o un coche caliente.',
-          '**Almacenamiento:** un modelo de 3-4B ocupa unos 2.5-3.7 GB, así que tres apps con tres modelos cada una usan aproximadamente 10 GB. Quédate con una app y uno o dos modelos.',
+          '**Almacenamiento:** un modelo de 3-4B ocupa unos 2.2-3.7 GB, así que tres apps con un modelo cada una ya usan aproximadamente 7-11 GB. Quédate con una app y uno o dos modelos.',
           '**El modo de bajo consumo** puede ralentizar la generación porque iOS reduce el rendimiento para ahorrar batería; desactívalo en las sesiones largas.',
         ],
       },
@@ -7672,7 +7672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Empieza aquí': 'Private LLM o Locally AI',
           },
           {
-            'Si tienes': 'iPhone de 12 GB (17 Pro)',
+            'Si tienes': 'iPhone de 12 GB (17 Pro, Air)',
             'Y quieres': 'El modelo más grande en el teléfono',
             'Empieza aquí': 'Noema o Gallery con Gemma 4',
           },
@@ -8145,9 +8145,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fatos rápidos',
         items: [
           '**Escopo:** primeiro o iPhone, e o iPad onde os mesmos apps rodam. O Android é coberto no guia irmão [guia de IA local no Android](/pt/power-local-llm/local-ai-on-android-guide).',
-          '**iPhones compatíveis com o Apple Intelligence (lista da Apple):** iPhone 15 Pro e 15 Pro Max, a família iPhone 16 incluindo o 16e, a família iPhone 17 incluindo o 17e e o Air, e os iPhone 18 Pro, 18 Pro Max e iPhone Duo de 2026. O iPhone 15 e os modelos não Pro mais antigos não estão na lista.',
-          '**Faixas de RAM usadas neste guia (relatadas, não divulgadas pela Apple):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, linha 16, 16e, 17), 12 GB (iPhone 17 Pro e Pro Max).',
-          '**Tamanhos de modelo que cabem:** cerca de 1.1 GB para um modelo de 1.7B em 4 bits, cerca de 2.5-3.7 GB para modelos de 3-4B; as velocidades indicativas vêm do nosso comparativo de apps para iPhone e não são medições novas.',
+          '**iPhones compatíveis com o Apple Intelligence (lista da Apple):** iPhone 15 Pro e 15 Pro Max, a família iPhone 16 incluindo o 16e, a família iPhone 17 incluindo o 17e e o Air, e os iPhone 18 Pro, 18 Pro Max e iPhone Duo de 2026. O iPhone 15, o iPhone 14 Pro e os modelos mais antigos não estão na lista.',
+          '**Faixas de RAM usadas neste guia (relatadas, não divulgadas pela Apple):** 4 GB (iPhone 12, 13, SE), 6 GB (iPhone 13 Pro, 14, 14 Pro, 15), 8 GB (iPhone 15 Pro, linha 16, 16e, 17, 17e), 12 GB (iPhone 17 Pro, 17 Pro Max e Air).',
+          '**Tamanhos de modelo que cabem:** cerca de 1.1 GB para um modelo de 1.7B em 4 bits, cerca de 2.2-3.7 GB para modelos de 3-4B; as velocidades indicativas vêm do nosso comparativo de apps para iPhone e não são medições novas.',
           '**Motores dentro dos apps de iPhone:** llama.cpp (GGUF), Apple MLX, MLC LLM, Google LiteRT-LM, ExecuTorch, Core ML, Apple Foundation Models; alguns apps combinam vários.',
           '**Apps ligados neste guia:** os apps de iOS e iPadOS do nosso diretório que têm uma análise do PromptQuorum, mais apps de iPhone complementares para ferramentas auto-hospedadas.',
           '**O que o PromptQuorum não fez:** este guia não voltou a testar os apps. Os fatos vêm das nossas análises, das fichas das lojas, dos sites dos desenvolvedores e da documentação da Apple, e cada análise informa o que testou.',
@@ -8280,13 +8280,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'Chip e RAM na prática: qual iPhone executa qual modelo',
         content:
-          '**A RAM define o maior modelo que um iPhone consegue manter; o chip define a rapidez da resposta.** Um modelo de linguagem precisa ficar na memória enquanto gera texto, então um modelo de 3B em 4 bits (cerca de 2-2.7 GB em disco) precisa de aproximadamente essa quantidade de RAM livre, além do que o iOS e outros apps usam. O iOS encerra um app que pede memória demais, e a Apple não divulga a RAM dos iPhones, então os números abaixo são especificações amplamente relatadas (também usadas em nosso [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone)) e não declarações da Apple.',
+          '**A RAM define o maior modelo que um iPhone consegue manter; o chip define a rapidez da resposta.** Um modelo de linguagem precisa ficar na memória enquanto gera texto, então um modelo de 3B-4B em 4 bits (cerca de 2.2-3.7 GB em disco) precisa de aproximadamente essa quantidade de RAM livre, além do que o iOS e outros apps usam. O iOS encerra um app que pede memória demais, e a Apple não divulga a RAM dos iPhones, então os números abaixo são especificações amplamente relatadas (também usadas em nosso [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone)) e não declarações da Apple.',
         columns: ['Faixa do iPhone', 'RAM (relatada)', 'Tamanho de modelo realista', 'Veredito'],
         rows: [
           {
             'Faixa do iPhone': 'iPhone 12, 13, SE',
             'RAM (relatada)': '4 GB',
-            'Tamanho de modelo realista': 'Abaixo de 1B, se tanto',
+            'Tamanho de modelo realista': 'No máximo cerca de 1B (Gemma 3 1B)',
             Veredito: 'Use o modo remoto',
           },
           {
@@ -8296,13 +8296,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Veredito: 'Chat básico e rascunhos',
           },
           {
-            'Faixa do iPhone': 'iPhone 15 Pro, 16, 16e, 17',
+            'Faixa do iPhone': 'iPhone 15 Pro, 16, 16e, 17, 17e',
             'RAM (relatada)': '8 GB',
-            'Tamanho de modelo realista': '3-4B (cerca de 2.5-3.7 GB)',
+            'Tamanho de modelo realista': '3-4B (cerca de 2.2-3.7 GB)',
             Veredito: 'Faixa típica de 3-4B',
           },
           {
-            'Faixa do iPhone': 'iPhone 17 Pro, 17 Pro Max',
+            'Faixa do iPhone': 'iPhone 17 Pro, 17 Pro Max, iPhone Air',
             'RAM (relatada)': '12 GB',
             'Tamanho de modelo realista': '4B com folga, 7-8B em poucos bits',
             Veredito: 'Maior faixa de RAM',
@@ -8346,7 +8346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Faixa do celular': 'iPhone de 4 GB',
             'Comece com': 'Cliente remoto para um servidor doméstico',
-            'Tamanho do modelo': 'Nenhum no celular',
+            'Tamanho do modelo': 'No máximo cerca de 1B',
             'Observação': 'Reins, Enchanted, OpenClient',
           },
           {
@@ -8358,7 +8358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Faixa do celular': 'iPhone de 8 GB',
             'Comece com': 'PocketPal AI, Private LLM, Gallery',
-            'Tamanho do modelo': '3-4B (2.5-3.7 GB)',
+            'Tamanho do modelo': '3-4B (2.2-3.7 GB)',
             'Observação': 'Faixa intermediária',
           },
           {
@@ -8406,7 +8406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Minuto 4-9: baixe um modelo no Wi-Fi',
             whyItMatters:
-              'Escolha o tamanho da sua faixa, por exemplo um modelo da classe Qwen3 1.7B com 6 GB ou Phi-4 Mini ou Gemma 4 E2B com 8 GB (veja Modelos por faixa). O download é a única etapa que precisa de internet. Mantenha o app aberto e a tela ligada até terminar.',
+              'Escolha o tamanho da sua faixa, por exemplo um modelo da classe Qwen3 1.7B com 6 GB ou Phi-4 Mini ou Gemma 4 E2B com 8 GB (veja “Faixa do celular, app e tamanho do modelo num relance”). O download é a única etapa que precisa de internet. Mantenha o app aberto e a tela ligada até terminar.',
           },
           {
             title: 'Minuto 9-10: ative o Modo Avião',
@@ -8454,9 +8454,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Idiomas:** o Apple Intelligence exige que a Siri e o idioma do dispositivo estejam em um idioma suportado. A lista da Apple inclui chinês (simplificado e tradicional), dinamarquês, holandês, inglês, francês, alemão, italiano, japonês, coreano, norueguês, português, espanhol, sueco, turco e vietnamita. A Apple acrescenta que alguns recursos podem não estar disponíveis em todas as regiões ou idiomas.',
           '**Siri AI (beta do iOS 27):** a Apple lista inglês, francês, japonês, coreano, português e espanhol para começar, diz que não estará inicialmente disponível na UE no iOS e diz que alguns recursos do lado do servidor têm limites diários de uso. Ela é separada dos apps de chat no dispositivo deste guia.',
           '**O que o framework oferece (Apple, guia do iOS 27):** acesso ao Apple Foundation Models e, por meio de um protocolo Language Model, a modelos de nuvem como Claude e Gemini ou a qualquer provedor que o implemente; prompts multimodais que enviam imagens junto com texto; ferramentas Vision, como OCR e leitura de código de barras, que um modelo pode chamar no dispositivo; e Dynamic Profiles para trocar modelos, ferramentas e instruções em uma mesma sessão.',
-          '**Base do iOS 26 (não reverificada nesta atualização):** o framework foi lançado com o iOS 26. Consulte a documentação atual da Apple sobre o limite de contexto e os recursos suportados antes de basear um projeto nele.',
+          '**Base do iOS 26:** o framework foi lançado com o iOS 26. Consulte a documentação atual da Apple sobre o limite de contexto e os recursos suportados antes de basear um projeto nele.',
           '**Private Cloud Compute:** o Apple Intelligence pode encaminhar pedidos maiores ao Private Cloud Compute, que roda nos servidores da Apple e, nas tarefas mais exigentes, em GPUs NVIDIA no Google Cloud. A Apple diz que os dados nunca são armazenados e são usados apenas para o seu pedido. Isso não é processamento no dispositivo, então trate "Apple Intelligence" e "offline" como afirmações diferentes.',
-          '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence. Em 19 de dezembro de 2026, o Compass já não aparecia na App Store.',
+          '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence.',
         ],
         callouts: [
           {
@@ -8544,7 +8544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'Assistentes de chat: os principais apps no dispositivo',
         content:
-          '**Para chat geral em um iPhone, comece por um dos cinco apps que o nosso comparativo de apps para iPhone compara e depois veja os apps mais novos abaixo.** Cada linha traz o que o app faz e o seu limite, com franqueza. Os detalhes vêm das análises do PromptQuorum ligadas, das fichas das lojas e das páginas dos desenvolvedores; a menos que uma análise diga que testou o app, trate velocidade e qualidade como não medidas. Para as escolhas ranqueadas e as velocidades indicativas, veja [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) e, para a categoria inteira de chat, [Assistentes de chat comparados](/pt/power-local-llm/local-llm-chat-assistants-compared).',
+          '**Para chat geral em um iPhone, comece por um dos cinco apps que o nosso comparativo de apps para iPhone compara (PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery e MLC Chat) e depois veja os apps mais novos abaixo.** Cada linha traz o que o app faz e o seu limite, com franqueza. Os detalhes vêm das análises do PromptQuorum ligadas, das fichas das lojas e das páginas dos desenvolvedores; a menos que uma análise diga que testou o app, trate velocidade e qualidade como não medidas. Para as escolhas ranqueadas e as velocidades indicativas, veja [Melhores apps de IA local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone) e, para a categoria inteira de chat, [Assistentes de chat comparados](/pt/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -8609,7 +8609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/pt/power-local-llm/fullmoon-review): gratuito, MIT, executa modelos pequenos no Apple MLX, sem versão desde 28 de janeiro de 2025 e sem alteração de código desde 5 de maio de 2025.',
           '[Maid](/pt/power-local-llm/maid-review): app de chat de código aberto que prioriza o Android; a versão para iOS era um sideload e a nossa análise data as versões para iOS até a 2.0.7, em abril de 2025, então não é uma opção da App Store.',
           '[Aiko](/pt/power-local-llm/aiko-review): ainda à venda e útil para transcrição, mas a última atualização foi em 27 de junho de 2026, há mais de três meses.',
-          'Outros apps sinalizados como parados neste guia: [Chapper](/pt/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/pt/power-local-llm/enchanted-review) (7 de julho de 2026), [AI CutoutWerk](/pt/power-local-llm/ai-cutoutwerk-review) (16 de fevereiro de 2026) e [pcAI Photo Retouch](/pt/power-local-llm/pcai-photo-retouch-review) (20 de fevereiro de 2026).',
+          'Outros apps sinalizados como parados neste guia: [AI on Device](/pt/power-local-llm/ai-on-device-review) (13 de outubro de 2025), [Oscilla](/pt/power-local-llm/oscilla-review) (21 de maio de 2026), [Local AI Chat - pocket](/pt/power-local-llm/local-ai-chat-pocket-review) (27 de maio de 2026), [Chapper](/pt/power-local-llm/chapper-review) (6 de agosto de 2026), [Enchanted](/pt/power-local-llm/enchanted-review) (7 de julho de 2026), [AI CutoutWerk](/pt/power-local-llm/ai-cutoutwerk-review) (16 de fevereiro de 2026) e [pcAI Photo Retouch](/pt/power-local-llm/pcai-photo-retouch-review) (20 de fevereiro de 2026).',
         ],
         callouts: [
           {
@@ -8722,7 +8722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'Bibliotecas de fotos e busca na galeria',
         content:
-          '**A busca de fotos com IA no iPhone costuma ser um cliente de uma biblioteca que faz a indexação em outro lugar: no celular, com um recurso opcional, ou em um servidor que você mantém.** As três bibliotecas abaixo adotam abordagens diferentes, e nenhuma delas adiciona um modelo de chat. O reconhecimento facial processa dados biométricos, então confira as regras do lugar onde você e as pessoas das suas fotos vivem antes de ativá-lo.',
+          '**A busca de fotos com IA no iPhone costuma ser um cliente de uma biblioteca que faz a indexação em outro lugar: no celular, com um recurso opcional, ou em um servidor que você mantém.** As três bibliotecas abaixo adotam abordagens diferentes, e nenhuma delas é um app de chat. O reconhecimento facial processa dados biométricos, então confira as regras do lugar onde você e as pessoas das suas fotos vivem antes de ativá-lo.',
         items: [
           '[Ente Photos](/pt/power-local-llm/ente-photos-review): backup de fotos de código aberto que, segundo a Ente, tem criptografia de ponta a ponta; o reconhecimento facial e a busca mágica em linguagem natural rodam no seu dispositivo e ficam desligados até você ativá-los. Limite: as fotos ficam armazenadas criptografadas na nuvem da Ente, e a primeira indexação consome bateria.',
           '[Immich](/pt/power-local-llm/immich-review): backup auto-hospedado de fotos e vídeos com apps para iPhone e Android; a busca inteligente e o reconhecimento facial rodam em um contêiner de aprendizado de máquina que você hospeda, instalado com Docker. Limite: exige um servidor, o banco de dados guarda apenas metadados, então os arquivos precisam de um backup separado, e não há recurso de chat nem de LLM.',
@@ -8931,7 +8931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Diretriz 2.4.2:** a Apple diz aos desenvolvedores que os apps não devem drenar a bateria rapidamente nem gerar calor excessivo, então apps bem comportados limitam o tamanho ou pausam execuções longas.',
           '**Memória:** um modelo fica na RAM enquanto está carregado. Se o iOS precisar de memória para outro app, ele pode encerrar o app de chat e o estado da conversa pode se perder; feche os outros apps pesados antes de carregar um modelo.',
           '**Carregar o celular enquanto gera** acrescenta calor; faça uma pausa se o celular estiver quente e evite luz solar direta ou um carro quente.',
-          '**Armazenamento:** um modelo de 3-4B ocupa cerca de 2.5-3.7 GB, então três apps com três modelos cada usam aproximadamente 10 GB. Fique com um app e um ou dois modelos.',
+          '**Armazenamento:** um modelo de 3-4B ocupa cerca de 2.2-3.7 GB, então três apps com um modelo cada já usam aproximadamente 7-11 GB. Fique com um app e um ou dois modelos.',
           '**O Modo de Pouca Energia** pode deixar a geração mais lenta porque o iOS reduz o desempenho para economizar bateria; desative-o em sessões longas.',
         ],
       },
@@ -9053,7 +9053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Comece por': 'Private LLM ou Locally AI',
           },
           {
-            'Se você tem': 'iPhone de 12 GB (17 Pro)',
+            'Se você tem': 'iPhone de 12 GB (17 Pro, Air)',
             'E quer': 'O maior modelo no celular',
             'Comece por': 'Noema ou Gallery com Gemma 4',
           },
@@ -9526,9 +9526,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'حقائق سريعة',
         items: [
           '**النطاق:** iPhone أولاً، وiPad حيث تعمل التطبيقات نفسها. يغطي الدليل الشقيق [دليل الذكاء الاصطناعي المحلي على Android](/ar/power-local-llm/local-ai-on-android-guide) نظام Android.',
-          '**هواتف iPhone المتوافقة مع Apple Intelligence (قائمة Apple):** iPhone 15 Pro وiPhone 15 Pro Max، وعائلة iPhone 16 بما فيها 16e، وعائلة iPhone 17 بما فيها 17e وAir، وiPhone 18 Pro وiPhone 18 Pro Max وiPhone Duo لعام 2026. أما iPhone 15 وطرازات iPhone الأقدم غير Pro فليست في القائمة.',
-          '**مستويات RAM المستخدمة في هذا الدليل (متداولة، لا تنشرها Apple):** 4 GB (iPhone 12 و13 وSE)، 6 GB (iPhone 13 Pro و14 و14 Pro و15)، 8 GB (iPhone 15 Pro وسلسلة 16 و16e و17)، 12 GB (iPhone 17 Pro وPro Max).',
-          '**أحجام النماذج التي تتسع:** نحو 1.1 غيغابايت لنموذج 1.7B بدقة 4 بت، ونحو 2.5-3.7 غيغابايت لنماذج 3-4B؛ والسرعات الإرشادية مأخوذة من ملخص iPhone لدينا وليست قياسات جديدة.',
+          '**هواتف iPhone المتوافقة مع Apple Intelligence (قائمة Apple):** iPhone 15 Pro وiPhone 15 Pro Max، وعائلة iPhone 16 بما فيها 16e، وعائلة iPhone 17 بما فيها 17e وAir، وiPhone 18 Pro وiPhone 18 Pro Max وiPhone Duo لعام 2026. أما iPhone 15 وiPhone 14 Pro والطرازات الأقدم فليست في القائمة.',
+          '**مستويات RAM المستخدمة في هذا الدليل (متداولة، لا تنشرها Apple):** 4 GB (iPhone 12 و13 وSE)، 6 GB (iPhone 13 Pro و14 و14 Pro و15)، 8 GB (iPhone 15 Pro وسلسلة 16 و16e و17 و17e)، 12 GB (iPhone 17 Pro وPro Max وAir).',
+          '**أحجام النماذج التي تتسع:** نحو 1.1 غيغابايت لنموذج 1.7B بدقة 4 بت، ونحو 2.2-3.7 غيغابايت لنماذج 3-4B؛ والسرعات الإرشادية مأخوذة من ملخص iPhone لدينا وليست قياسات جديدة.',
           '**المحركات داخل تطبيقات iPhone:** llama.cpp (GGUF) وApple MLX وMLC LLM وGoogle LiteRT-LM وExecuTorch وCore ML وApple Foundation Models؛ وبعض التطبيقات تجمع عدة محركات.',
           '**التطبيقات المرتبطة في هذا الدليل:** تطبيقات iOS وiPadOS في دليلنا التي لها مراجعة من PromptQuorum، إضافةً إلى تطبيقات iPhone المرافقة للأدوات المستضافة ذاتياً.',
           '**ما لم تفعله PromptQuorum:** لم يُعِد هذا الدليل اختبار التطبيقات. تأتي المعلومات من مراجعاتنا وصفحات المتاجر ومواقع الجهات المطوّرة ووثائق Apple، وتذكر كل مراجعة ما اختبرته.',
@@ -9661,13 +9661,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: 'واقع الشريحة وRAM: أي iPhone يشغّل أي نموذج',
         content:
-          '**تحدد ذاكرة RAM أكبر نموذج يستطيع iPhone استيعابه؛ وتحدد الشريحة سرعة الإجابة.** يجب أن يبقى النموذج اللغوي في الذاكرة أثناء التوليد، لذا يحتاج نموذج 3B بدقة 4 بت (نحو 2-2.7 غيغابايت على القرص) إلى قدر مماثل تقريباً من الذاكرة الحرة فوق ما يستهلكه iOS والتطبيقات الأخرى. يغلق iOS التطبيق الذي يطلب أكثر مما ينبغي، ولا تنشر Apple ذاكرة RAM في iPhone، لذا فالأرقام أدناه مواصفات متداولة على نطاق واسع (تُستخدم أيضاً في [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)) وليست تصريحات من Apple.',
+          '**تحدد ذاكرة RAM أكبر نموذج يستطيع iPhone استيعابه؛ وتحدد الشريحة سرعة الإجابة.** يجب أن يبقى النموذج اللغوي في الذاكرة أثناء التوليد، لذا يحتاج نموذج 3B-4B بدقة 4 بت (نحو 2.2-3.7 غيغابايت على القرص) إلى قدر مماثل تقريباً من الذاكرة الحرة فوق ما يستهلكه iOS والتطبيقات الأخرى. يغلق iOS التطبيق الذي يطلب أكثر مما ينبغي، ولا تنشر Apple ذاكرة RAM في iPhone، لذا فالأرقام أدناه مواصفات متداولة على نطاق واسع (تُستخدم أيضاً في [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)) وليست تصريحات من Apple.',
         columns: ['فئة iPhone', 'RAM (متداولة)', 'حجم النموذج الواقعي', 'الحكم'],
         rows: [
           {
             'فئة iPhone': 'iPhone 12 و13 وSE',
             'RAM (متداولة)': '4 GB',
-            'حجم النموذج الواقعي': 'أقل من 1B، إن أمكن أصلاً',
+            'حجم النموذج الواقعي': '1B تقريباً كحد أقصى (Gemma 3 1B)',
             'الحكم': 'استخدم وضع الاتصال عن بُعد بدلاً من ذلك',
           },
           {
@@ -9677,13 +9677,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الحكم': 'دردشة وصياغة أساسية',
           },
           {
-            'فئة iPhone': 'iPhone 15 Pro و16 و16e و17',
+            'فئة iPhone': 'iPhone 15 Pro و16 و16e و17 و17e',
             'RAM (متداولة)': '8 GB',
-            'حجم النموذج الواقعي': '3-4B (نحو 2.5-3.7 GB)',
+            'حجم النموذج الواقعي': '3-4B (نحو 2.2-3.7 GB)',
             'الحكم': 'فئة 3-4B المعتادة',
           },
           {
-            'فئة iPhone': 'iPhone 17 Pro وPro Max',
+            'فئة iPhone': 'iPhone 17 Pro وPro Max وiPhone Air',
             'RAM (متداولة)': '12 GB',
             'حجم النموذج الواقعي': '4B بسهولة، و7-8B بصيغة منخفضة البتات',
             'الحكم': 'أعلى فئة RAM',
@@ -9727,7 +9727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'فئة الهاتف': 'iPhone بذاكرة 4 GB',
             'ابدأ بـ': 'عميل عن بُعد لخادم منزلي',
-            'حجم النموذج': 'لا شيء على الهاتف',
+            'حجم النموذج': '1B تقريباً كحد أقصى',
             'ملاحظة': 'Reins وEnchanted وOpenClient',
           },
           {
@@ -9739,7 +9739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'فئة الهاتف': 'iPhone بذاكرة 8 GB',
             'ابدأ بـ': 'PocketPal AI وPrivate LLM وGallery',
-            'حجم النموذج': '3-4B (2.5-3.7 GB)',
+            'حجم النموذج': '3-4B (2.2-3.7 GB)',
             'ملاحظة': 'الفئة المتوسطة السعر',
           },
           {
@@ -9787,7 +9787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'الدقيقة 4-9: نزّل نموذجاً واحداً عبر Wi-Fi',
             whyItMatters:
-              'اختر الحجم المناسب لفئتك، مثل نموذج من فئة Qwen3 1.7B على 6 GB أو Phi-4 Mini أو Gemma 4 E2B على 8 GB (انظر النماذج حسب الفئة). التنزيل هو الخطوة الوحيدة التي تحتاج إلى الإنترنت. أبقِ التطبيق مفتوحاً والشاشة مضاءة حتى ينتهي.',
+              'اختر الحجم المناسب لفئتك، مثل نموذج من فئة Qwen3 1.7B على 6 GB أو Phi-4 Mini أو Gemma 4 E2B على 8 GB (انظر «فئة الهاتف والتطبيق وحجم النموذج في لمحة»). التنزيل هو الخطوة الوحيدة التي تحتاج إلى الإنترنت. أبقِ التطبيق مفتوحاً والشاشة مضاءة حتى ينتهي.',
           },
           {
             title: 'الدقيقة 9-10: فعّل وضع الطيران',
@@ -9835,9 +9835,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**اللغات:** يتطلب Apple Intelligence ضبط Siri ولغة الجهاز على لغة مدعومة. تشمل قائمة Apple الصينية (المبسطة والتقليدية) والدنماركية والهولندية والإنجليزية والفرنسية والألمانية والإيطالية واليابانية والكورية والنرويجية والبرتغالية والإسبانية والسويدية والتركية والفيتنامية. وتضيف Apple أن بعض الميزات قد لا تتوفر في جميع المناطق أو اللغات.',
           '**Siri AI (النسخة التجريبية من iOS 27):** تذكر Apple الإنجليزية والفرنسية واليابانية والكورية والبرتغالية والإسبانية للبداية، وتقول إنه لن يتوفر مبدئياً في الاتحاد الأوروبي على iOS، وإن لبعض الميزات من جهة الخادم حدوداً يومية للاستخدام. وهو منفصل عن تطبيقات الدردشة على الجهاز في هذا الدليل.',
           '**ما يقدّمه الإطار (Apple، دليل iOS 27):** الوصول إلى Apple Foundation Models، وعبر بروتوكول Language Model الوصول إلى نماذج سحابية مثل Claude وGemini أو أي مزوّد يتوافق معه؛ وطلبات متعددة الوسائط تمرّر الصور مع النص؛ وأدوات Vision مثل OCR وقراءة الباركود التي يستطيع النموذج استدعاءها على الجهاز؛ وDynamic Profiles لتبديل النماذج والأدوات والتعليمات داخل جلسة واحدة.',
-          '**الأساس في iOS 26 (لم يُعَد التحقق منه في هذا التحديث):** صدر الإطار أول مرة مع iOS 26. راجع وثائق Apple الحالية لمعرفة حد السياق والميزات المدعومة قبل أن تبني تصميمك عليه.',
+          '**الأساس في iOS 26:** صدر الإطار أول مرة مع iOS 26. راجع وثائق Apple الحالية لمعرفة حد السياق والميزات المدعومة قبل أن تبني تصميمك عليه.',
           '**Private Cloud Compute:** يمكن لـ Apple Intelligence تمرير الطلبات الأكبر إلى Private Cloud Compute، الذي يعمل على خوادم Apple، وعلى وحدات NVIDIA GPU في Google Cloud لأكثر المهام تطلباً. تقول Apple إن البيانات لا تُخزَّن أبداً وتُستخدم لطلبك فقط. وهذا ليس معالجة على الجهاز، لذا اعتبر "Apple Intelligence" و"دون اتصال" ادعاءين مختلفين.',
-          '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence. في 19 ديسمبر 2026 لم يعد Compass موجودًا في App Store.',
+          '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence.',
         ],
         callouts: [
           {
@@ -9925,7 +9925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: 'مساعدو الدردشة: التطبيقات الرئيسية على الجهاز',
         content:
-          '**للدردشة العامة على iPhone، ابدأ بأحد التطبيقات الخمسة التي يقارنها ملخص iPhone لدينا، ثم انظر إلى التطبيقات الأحدث أدناه.** يذكر كل سطر ما يفعله التطبيق وحدّه الصريح. تأتي التفاصيل من مراجعات PromptQuorum المرتبطة وصفحات المتاجر وصفحات الجهات المطوّرة؛ وما لم تذكر المراجعة أنها اختبرت التطبيق، فاعتبر السرعة والجودة غير مقيستين. وللاختيارات المرتّبة والسرعات الإرشادية انظر [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)، ولفئة الدردشة كاملة انظر [مقارنة مساعدي الدردشة](/ar/power-local-llm/local-llm-chat-assistants-compared).',
+          '**للدردشة العامة على iPhone، ابدأ بأحد التطبيقات الخمسة التي يقارنها ملخص iPhone لدينا (PocketPal AI وPrivate LLM وLocally AI وGoogle AI Edge Gallery وMLC Chat)، ثم انظر إلى التطبيقات الأحدث أدناه.** يذكر كل سطر ما يفعله التطبيق وحدّه الصريح. تأتي التفاصيل من مراجعات PromptQuorum المرتبطة وصفحات المتاجر وصفحات الجهات المطوّرة؛ وما لم تذكر المراجعة أنها اختبرت التطبيق، فاعتبر السرعة والجودة غير مقيستين. وللاختيارات المرتّبة والسرعات الإرشادية انظر [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone)، ولفئة الدردشة كاملة انظر [مقارنة مساعدي الدردشة](/ar/power-local-llm/local-llm-chat-assistants-compared).',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -9990,7 +9990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/ar/power-local-llm/fullmoon-review): مجاني، MIT، يشغّل نماذج صغيرة على Apple MLX، بلا إصدار منذ 28 يناير 2025 وبلا تغيير في الشيفرة منذ 5 مايو 2025.',
           '[Maid](/ar/power-local-llm/maid-review): تطبيق دردشة مفتوح المصدر يعطي الأولوية لـ Android؛ وكانت نسخة iOS منه تُثبَّت جانبياً وتؤرّخ مراجعتنا إصدارات iOS حتى الإصدار 2.0.7 في أبريل 2025، فهو ليس خياراً على App Store.',
           '[Aiko](/ar/power-local-llm/aiko-review): ما زال يُباع ومفيداً للتفريغ النصي، لكن آخر تحديث له كان في 27 يونيو 2026، أي قبل أكثر من ثلاثة أشهر.',
-          'تطبيقات أخرى مصنَّفة هادئة في هذا الدليل: [Chapper](/ar/power-local-llm/chapper-review) (6 أغسطس 2026)، و[Enchanted](/ar/power-local-llm/enchanted-review) (7 يوليو 2026)، و[AI CutoutWerk](/ar/power-local-llm/ai-cutoutwerk-review) (16 فبراير 2026)، و[pcAI Photo Retouch](/ar/power-local-llm/pcai-photo-retouch-review) (20 فبراير 2026).',
+          'تطبيقات أخرى مصنَّفة هادئة في هذا الدليل: [AI on Device](/ar/power-local-llm/ai-on-device-review) (13 أكتوبر 2025)، و[Oscilla](/ar/power-local-llm/oscilla-review) (21 مايو 2026)، و[Local AI Chat - pocket](/ar/power-local-llm/local-ai-chat-pocket-review) (27 مايو 2026)، و[Chapper](/ar/power-local-llm/chapper-review) (6 أغسطس 2026)، و[Enchanted](/ar/power-local-llm/enchanted-review) (7 يوليو 2026)، و[AI CutoutWerk](/ar/power-local-llm/ai-cutoutwerk-review) (16 فبراير 2026)، و[pcAI Photo Retouch](/ar/power-local-llm/pcai-photo-retouch-review) (20 فبراير 2026).',
         ],
         callouts: [
           {
@@ -10103,7 +10103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: 'مكتبات الصور والبحث في المعرض',
         content:
-          '**البحث في الصور بالذكاء الاصطناعي على iPhone هو عادةً عميل لمكتبة تتولى الفهرسة في مكان آخر: إما على الهاتف بميزة اختيارية، أو على خادم تديره.** تتبع المكتبات الثلاث أدناه مناهج مختلفة، ولا تضيف أي منها نموذج دردشة. يعالج التعرف على الوجوه بيانات بيومترية، فتحقق من القواعد المعمول بها حيث تقيم وحيث يقيم أصحاب الصور قبل تفعيله.',
+          '**البحث في الصور بالذكاء الاصطناعي على iPhone هو عادةً عميل لمكتبة تتولى الفهرسة في مكان آخر: إما على الهاتف بميزة اختيارية، أو على خادم تديره.** تتبع المكتبات الثلاث أدناه مناهج مختلفة، وليس أي منها تطبيق دردشة. يعالج التعرف على الوجوه بيانات بيومترية، فتحقق من القواعد المعمول بها حيث تقيم وحيث يقيم أصحاب الصور قبل تفعيله.',
         items: [
           '[Ente Photos](/ar/power-local-llm/ente-photos-review): نسخ احتياطي مفتوح المصدر للصور، مشفّر من طرف إلى طرف بحسب Ente؛ ويعمل التعرف على الوجوه والبحث السحري باللغة الطبيعية على جهازك ويبقيان مطفأين حتى تفعّلهما. القيد: تُخزَّن الصور مشفّرة في سحابة Ente، وتستهلك أول عملية فهرسة البطارية.',
           '[Immich](/ar/power-local-llm/immich-review): نسخ احتياطي مستضاف ذاتياً للصور والفيديو مع تطبيقي iPhone وAndroid؛ ويعمل البحث الذكي والتعرف على الوجوه على حاوية تعلّم آلي تستضيفها، تُثبَّت بـ Docker. القيد: يحتاج إلى خادم، وقاعدة البيانات تحمل البيانات الوصفية فقط فتحتاج الملفات إلى نسخ احتياطي منفصل، ولا توجد ميزة دردشة أو LLM.',
@@ -10312,7 +10312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الإرشاد 2.4.2:** تقول Apple للمطوّرين إن التطبيقات ينبغي ألا تستنزف البطارية بسرعة أو تولّد حرارة مفرطة، لذا تحدّ التطبيقات المنضبطة من الطول أو توقف الجلسات الطويلة مؤقتاً.',
           '**الذاكرة:** يبقى النموذج في RAM ما دام محمَّلاً. إن احتاج iOS إلى الذاكرة لتطبيق آخر فقد يغلق تطبيق الدردشة وقد تُفقد حالة المحادثة؛ أغلق التطبيقات الثقيلة الأخرى قبل أن تحمّل نموذجاً.',
           '**الشحن أثناء التوليد** يضيف حرارة؛ أوقف التوليد مؤقتاً إن بدا الهاتف ساخناً، وتجنب أشعة الشمس المباشرة أو السيارة الساخنة.',
-          '**التخزين:** نموذج 3-4B واحد نحو 2.5-3.7 غيغابايت، لذا فثلاثة تطبيقات بثلاثة نماذج لكل منها تستخدم نحو 10 غيغابايت. احتفظ بتطبيق واحد ونموذج أو اثنين.',
+          '**التخزين:** نموذج 3-4B واحد نحو 2.2-3.7 غيغابايت، لذا فثلاثة تطبيقات بنموذج واحد لكل منها تستخدم بالفعل نحو 7-11 غيغابايت. احتفظ بتطبيق واحد ونموذج أو اثنين.',
           '**وضع الطاقة المنخفضة** قد يبطئ التوليد لأن iOS يخفض الأداء لتوفير البطارية؛ أطفئه في الجلسات الطويلة.',
         ],
       },
@@ -10434,7 +10434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'ابدأ هنا': 'Private LLM أو Locally AI',
           },
           {
-            'إن كان لديك': 'iPhone بذاكرة 12 GB (17 Pro)',
+            'إن كان لديك': 'iPhone بذاكرة 12 GB (17 Pro, Air)',
             'وتريد': 'أكبر نموذج على الهاتف',
             'ابدأ هنا': 'Noema أو Gallery مع Gemma 4',
           },
@@ -10907,9 +10907,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '빠른 사실',
         items: [
           '**범위:** iPhone을 우선으로 하고, 같은 앱이 실행되는 경우 iPad도 포함합니다. Android는 자매 가이드 [Android 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-android-guide)에서 다룹니다.',
-          '**Apple Intelligence를 지원하는 iPhone(Apple 목록 기준):** iPhone 15 Pro와 15 Pro Max, 16e를 포함한 iPhone 16 계열, 17e와 Air를 포함한 iPhone 17 계열, 2026년 iPhone 18 Pro, 18 Pro Max, iPhone Duo. iPhone 15와 그 이전의 비Pro 모델은 목록에 없습니다.',
-          '**이 가이드에서 쓰는 RAM 등급(알려진 수치이며 Apple이 공개한 것이 아님):** 4 GB(iPhone 12, 13, SE), 6 GB(iPhone 13 Pro, 14, 14 Pro, 15), 8 GB(iPhone 15 Pro, 16 시리즈, 16e, 17), 12 GB(iPhone 17 Pro와 Pro Max).',
-          '**들어가는 모델 크기:** 4비트 1.7B 모델은 약 1.1 GB, 3-4B 모델은 약 2.5-3.7 GB입니다. 참고용 속도는 우리 iPhone 로드업에서 가져온 것이며 새로 측정한 값이 아닙니다.',
+          '**Apple Intelligence를 지원하는 iPhone(Apple 목록 기준):** iPhone 15 Pro와 15 Pro Max, 16e를 포함한 iPhone 16 계열, 17e와 Air를 포함한 iPhone 17 계열, 2026년 iPhone 18 Pro, 18 Pro Max, iPhone Duo. iPhone 15, iPhone 14 Pro 및 그 이전 모델은 목록에 없습니다.',
+          '**이 가이드에서 쓰는 RAM 등급(알려진 수치이며 Apple이 공개한 것이 아님):** 4 GB(iPhone 12, 13, SE), 6 GB(iPhone 13 Pro, 14, 14 Pro, 15), 8 GB(iPhone 15 Pro, 16 시리즈, 16e, 17, 17e), 12 GB(iPhone 17 Pro, 17 Pro Max, Air).',
+          '**들어가는 모델 크기:** 4비트 1.7B 모델은 약 1.1 GB, 3-4B 모델은 약 2.2-3.7 GB입니다. 참고용 속도는 우리 iPhone 로드업에서 가져온 것이며 새로 측정한 값이 아닙니다.',
           '**iPhone 앱 안의 엔진:** llama.cpp(GGUF), Apple MLX, MLC LLM, Google LiteRT-LM, ExecuTorch, Core ML, Apple Foundation Models. 일부 앱은 여러 엔진을 함께 씁니다.',
           '**이 가이드에서 연결한 앱:** PromptQuorum 리뷰가 있는 우리 디렉토리의 iOS·iPadOS 앱과, 셀프 호스팅 도구용 iPhone 컴패니언 앱입니다.',
           '**PromptQuorum이 하지 않은 일:** 이 가이드는 앱을 다시 테스트하지 않았습니다. 사실은 우리 리뷰, 스토어 목록, 제작사 사이트, Apple 문서에서 가져왔으며, 각 리뷰에 무엇을 테스트했는지 밝혀 두었습니다.',
@@ -11042,13 +11042,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'iphone-hardware',
         title: '칩과 RAM의 현실: 어떤 iPhone이 어떤 모델을 실행하는가',
         content:
-          '**RAM은 iPhone이 담을 수 있는 가장 큰 모델을 정하고, 칩은 답변 속도를 정합니다.** 언어 모델은 생성하는 동안 메모리에 올라가 있어야 하므로, 4비트 3B 모델(디스크에서 약 2-2.7 GB)은 iOS와 다른 앱이 쓰는 양에 더해 그 정도의 여유 RAM이 필요합니다. 앱이 너무 많이 요구하면 iOS가 그 앱을 종료하며, Apple은 iPhone RAM을 공개하지 않으므로 아래 수치는 Apple의 발표가 아니라 널리 알려진 사양입니다([2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)에서도 같은 수치를 씁니다).',
+          '**RAM은 iPhone이 담을 수 있는 가장 큰 모델을 정하고, 칩은 답변 속도를 정합니다.** 언어 모델은 생성하는 동안 메모리에 올라가 있어야 하므로, 4비트 3B-4B 모델(디스크에서 약 2.2-3.7 GB)은 iOS와 다른 앱이 쓰는 양에 더해 그 정도의 여유 RAM이 필요합니다. 앱이 너무 많이 요구하면 iOS가 그 앱을 종료하며, Apple은 iPhone RAM을 공개하지 않으므로 아래 수치는 Apple의 발표가 아니라 널리 알려진 사양입니다([2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)에서도 같은 수치를 씁니다).',
         columns: ['iPhone 등급', 'RAM(알려진 수치)', '현실적인 모델 크기', '평가'],
         rows: [
           {
             'iPhone 등급': 'iPhone 12, 13, SE',
             'RAM(알려진 수치)': '4 GB',
-            '현실적인 모델 크기': '1B 미만, 되더라도',
+            '현실적인 모델 크기': '최대 1B 정도(Gemma 3 1B)',
             '평가': '대신 원격 모드 사용',
           },
           {
@@ -11058,13 +11058,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '평가': '기본 채팅과 초안 작성',
           },
           {
-            'iPhone 등급': 'iPhone 15 Pro, 16, 16e, 17',
+            'iPhone 등급': 'iPhone 15 Pro, 16, 16e, 17, 17e',
             'RAM(알려진 수치)': '8 GB',
-            '현실적인 모델 크기': '3-4B(약 2.5-3.7 GB)',
+            '현실적인 모델 크기': '3-4B(약 2.2-3.7 GB)',
             '평가': '전형적인 3-4B 등급',
           },
           {
-            'iPhone 등급': 'iPhone 17 Pro, 17 Pro Max',
+            'iPhone 등급': 'iPhone 17 Pro, 17 Pro Max, iPhone Air',
             'RAM(알려진 수치)': '12 GB',
             '현실적인 모델 크기': '4B 여유 있게, 7-8B 저비트',
             '평가': '최고 RAM 등급',
@@ -11108,7 +11108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '폰 등급': 'RAM 4 GB iPhone',
             '시작할 앱': '집 서버용 원격 클라이언트',
-            '모델 크기': '휴대폰에는 없음',
+            '모델 크기': '최대 1B 정도',
             '비고': 'Reins, Enchanted, OpenClient',
           },
           {
@@ -11120,7 +11120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '폰 등급': 'RAM 8 GB iPhone',
             '시작할 앱': 'PocketPal AI, Private LLM, Gallery',
-            '모델 크기': '3-4B(2.5-3.7 GB)',
+            '모델 크기': '3-4B(2.2-3.7 GB)',
             '비고': '중간 가격대 등급',
           },
           {
@@ -11168,7 +11168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '4-9분: Wi-Fi에서 모델 하나 내려받기',
             whyItMatters:
-              '등급에 맞는 크기를 고르십시오. 예를 들어 6 GB에서는 Qwen3 1.7B급 모델, 8 GB에서는 Phi-4 Mini 또는 Gemma 4 E2B입니다(등급별 모델 참조). 다운로드는 인터넷이 필요한 유일한 단계입니다. 끝날 때까지 앱을 열어 두고 화면을 켜 두십시오.',
+              '등급에 맞는 크기를 고르십시오. 예를 들어 6 GB에서는 Qwen3 1.7B급 모델, 8 GB에서는 Phi-4 Mini 또는 Gemma 4 E2B입니다(「폰 등급, 앱, 모델 크기 한눈에 보기」 참조). 다운로드는 인터넷이 필요한 유일한 단계입니다. 끝날 때까지 앱을 열어 두고 화면을 켜 두십시오.',
           },
           {
             title: '9-10분: 에어플레인 모드 켜기',
@@ -11216,9 +11216,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**언어:** Apple Intelligence는 Siri와 기기 언어가 지원되는 언어로 설정되어 있어야 합니다. Apple의 목록에는 중국어(간체와 번체), 덴마크어, 네덜란드어, 영어, 프랑스어, 독일어, 이탈리아어, 일본어, 한국어, 노르웨이어, 포르투갈어, 스페인어, 스웨덴어, 튀르키예어, 베트남어가 포함됩니다. Apple은 일부 기능이 모든 지역이나 언어에서 제공되지 않을 수 있다고 덧붙입니다.',
           '**Siri AI(iOS 27 베타):** Apple은 시작 언어로 영어, 프랑스어, 일본어, 한국어, 포르투갈어, 스페인어를 들고, iOS에서는 처음에 EU에서 제공되지 않으며, 일부 서버 측 기능에는 일일 사용 한도가 있다고 밝힙니다. 이 가이드의 온디바이스 채팅 앱과는 별개입니다.',
           '**프레임워크가 제공하는 것(Apple, iOS 27 가이드):** Apple Foundation Models 접근, 그리고 Language Model 프로토콜을 통한 Claude, Gemini 같은 클라우드 모델이나 이 프로토콜을 따르는 모든 제공자 접근. 이미지를 텍스트와 함께 전달하는 멀티모달 프롬프트. 모델이 기기에서 호출할 수 있는 OCR, 바코드 읽기 같은 Vision 도구. 한 세션에서 모델, 도구, 지침을 바꿔 끼우는 Dynamic Profiles.',
-          '**iOS 26 기준(이번 갱신에서 다시 확인하지 않음):** 이 프레임워크는 iOS 26에서 처음 출시되었습니다. 이를 바탕으로 설계하기 전에 컨텍스트 한도와 지원 기능은 Apple의 최신 문서에서 확인하십시오.',
+          '**iOS 26 기준:** 이 프레임워크는 iOS 26에서 처음 출시되었습니다. 이를 바탕으로 설계하기 전에 컨텍스트 한도와 지원 기능은 Apple의 최신 문서에서 확인하십시오.',
           '**Private Cloud Compute:** Apple Intelligence는 더 큰 요청을 Private Cloud Compute로 넘길 수 있으며, 이는 Apple의 서버에서 실행되고 가장 까다로운 작업은 Google Cloud의 NVIDIA GPU에서 실행됩니다. Apple은 데이터가 저장되지 않고 요청 처리에만 사용된다고 밝힙니다. 이는 온디바이스 처리가 아니므로 "Apple Intelligence"와 "오프라인"은 서로 다른 주장으로 취급하십시오.',
-          '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review). 2026년 12월 19일 현재 Compass는 App Store에서 찾을 수 없었습니다.',
+          '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review).',
         ],
         callouts: [
           {
@@ -11306,7 +11306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'chat-assistants',
         title: '채팅 어시스턴트: 대표적인 온디바이스 앱',
         content:
-          '**iPhone에서 일반 채팅을 하려면 우리 iPhone 로드업이 비교하는 다섯 앱 중 하나로 시작한 뒤, 아래의 신규 앱을 살펴보십시오.** 각 줄은 앱이 하는 일과 솔직한 한계를 적었습니다. 세부 내용은 연결된 PromptQuorum 리뷰, 스토어 목록, 제작사 페이지에서 가져왔으며, 리뷰가 앱을 테스트했다고 밝히지 않는 한 속도와 품질은 측정되지 않은 것으로 보십시오. 순위가 매겨진 추천과 참고용 속도는 [2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)을, 채팅 카테고리 전체는 [채팅 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared)를 참조하십시오.',
+          '**iPhone에서 일반 채팅을 하려면 우리 iPhone 로드업이 비교하는 다섯 앱(PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery, MLC Chat) 중 하나로 시작한 뒤, 아래의 신규 앱을 살펴보십시오.** 각 줄은 앱이 하는 일과 솔직한 한계를 적었습니다. 세부 내용은 연결된 PromptQuorum 리뷰, 스토어 목록, 제작사 페이지에서 가져왔으며, 리뷰가 앱을 테스트했다고 밝히지 않는 한 속도와 품질은 측정되지 않은 것으로 보십시오. 순위가 매겨진 추천과 참고용 속도는 [2026년 iPhone용 최고의 로컬 AI 앱](/ko/power-local-llm/best-local-llm-apps-iphone)을, 채팅 카테고리 전체는 [채팅 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared)를 참조하십시오.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -11371,7 +11371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[fullmoon](/ko/power-local-llm/fullmoon-review): 무료, MIT, Apple MLX에서 소형 모델을 실행하며, 2025년 1월 28일 이후 릴리스가 없고 2025년 5월 5일 이후 코드 변경이 없습니다.',
           '[Maid](/ko/power-local-llm/maid-review): Android 우선인 오픈소스 채팅 앱으로, iOS 빌드는 사이드로드였고 우리 리뷰는 iOS 릴리스를 2025년 4월의 버전 2.0.7로 기록하므로 App Store 선택지가 아닙니다.',
           '[Aiko](/ko/power-local-llm/aiko-review): 여전히 판매 중이며 전사에 유용하지만, 마지막 업데이트가 2026년 6월 27일이라 석 달이 넘었습니다.',
-          '이 가이드에서 업데이트가 뜸하다고 표시한 다른 앱: [Chapper](/ko/power-local-llm/chapper-review)(2026년 8월 6일), [Enchanted](/ko/power-local-llm/enchanted-review)(2026년 7월 7일), [AI CutoutWerk](/ko/power-local-llm/ai-cutoutwerk-review)(2026년 2월 16일), [pcAI Photo Retouch](/ko/power-local-llm/pcai-photo-retouch-review)(2026년 2월 20일).',
+          '이 가이드에서 업데이트가 뜸하다고 표시한 다른 앱: [AI on Device](/ko/power-local-llm/ai-on-device-review)(2025년 10월 13일), [Oscilla](/ko/power-local-llm/oscilla-review)(2026년 5월 21일), [Local AI Chat - pocket](/ko/power-local-llm/local-ai-chat-pocket-review)(2026년 5월 27일), [Chapper](/ko/power-local-llm/chapper-review)(2026년 8월 6일), [Enchanted](/ko/power-local-llm/enchanted-review)(2026년 7월 7일), [AI CutoutWerk](/ko/power-local-llm/ai-cutoutwerk-review)(2026년 2월 16일), [pcAI Photo Retouch](/ko/power-local-llm/pcai-photo-retouch-review)(2026년 2월 20일).',
         ],
         callouts: [
           {
@@ -11484,7 +11484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'photos-gallery-search',
         title: '사진 라이브러리와 갤러리 검색',
         content:
-          '**iPhone의 AI 사진 검색은 대개 인덱싱을 다른 곳에서 처리하는 라이브러리의 클라이언트입니다. 폰에서 직접 켜는 기능이거나, 내가 운영하는 서버입니다.** 아래 세 라이브러리는 접근 방식이 다르며, 어느 것도 채팅 모델을 추가하지 않습니다. 얼굴 인식은 생체 정보를 처리하므로 켜기 전에 나와 사진 속 사람들이 사는 곳의 규정을 확인하십시오.',
+          '**iPhone의 AI 사진 검색은 대개 인덱싱을 다른 곳에서 처리하는 라이브러리의 클라이언트입니다. 폰에서 직접 켜는 기능이거나, 내가 운영하는 서버입니다.** 아래 세 라이브러리는 접근 방식이 다르며, 어느 것도 채팅 앱이 아닙니다. 얼굴 인식은 생체 정보를 처리하므로 켜기 전에 나와 사진 속 사람들이 사는 곳의 규정을 확인하십시오.',
         items: [
           '[Ente Photos](/ko/power-local-llm/ente-photos-review): Ente에 따르면 종단간 암호화되는 오픈소스 사진 백업으로, 얼굴 인식과 자연어 매직 검색은 기기에서 실행되며 켜기 전까지 꺼져 있습니다. 한계: 사진은 암호화된 상태로 Ente의 클라우드에 저장되며, 첫 인덱싱은 배터리를 소모합니다.',
           '[Immich](/ko/power-local-llm/immich-review): iPhone·Android 앱을 갖춘 셀프 호스팅 사진·영상 백업으로, 스마트 검색과 얼굴 인식은 Docker로 설치하는 내가 호스팅하는 머신러닝 컨테이너에서 실행됩니다. 한계: 서버가 필요하고, 데이터베이스는 메타데이터만 담으므로 파일은 별도로 백업해야 하며, 채팅이나 LLM 기능은 없습니다.',
@@ -11693,7 +11693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**가이드라인 2.4.2:** Apple은 개발자에게 앱이 배터리를 빠르게 소모하거나 과도한 열을 내서는 안 된다고 안내하므로, 잘 만든 앱은 길이를 제한하거나 긴 실행을 일시 중지합니다.',
           '**메모리:** 모델은 로드되어 있는 동안 RAM에 올라 있습니다. iOS가 다른 앱에 메모리가 필요하면 채팅 앱을 종료할 수 있고 대화 상태가 사라질 수 있으므로, 모델을 로드하기 전에 다른 무거운 앱을 닫으십시오.',
           '**생성 중 충전**은 열을 더하므로, 폰이 뜨거우면 멈추고 직사광선이나 뜨거운 차 안은 피하십시오.',
-          '**저장 공간:** 3-4B 모델 하나는 약 2.5-3.7 GB이므로 앱 세 개에 모델 세 개씩이면 대략 10 GB를 씁니다. 앱 하나와 모델 한두 개만 두십시오.',
+          '**저장 공간:** 3-4B 모델 하나는 약 2.2-3.7 GB이므로 앱 세 개에 모델 하나씩만 있어도 대략 7-11 GB를 씁니다. 앱 하나와 모델 한두 개만 두십시오.',
           '**저전력 모드**는 iOS가 배터리를 아끼려고 성능을 낮추므로 생성 속도를 늦출 수 있으니, 긴 세션에서는 끄십시오.',
         ],
       },
@@ -11815,7 +11815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '여기서 시작': 'Private LLM 또는 Locally AI',
           },
           {
-            '가지고 있는 기기': 'RAM 12 GB iPhone(17 Pro)',
+            '가지고 있는 기기': 'RAM 12 GB iPhone(17 Pro, Air)',
             '원하는 것': '폰에서 가장 큰 모델',
             '여기서 시작': 'Noema 또는 Gemma 4를 쓰는 Gallery',
           },

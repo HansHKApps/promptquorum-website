@@ -49,7 +49,7 @@
   <text x="172" y="196" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">1.7B</text>
   <text x="220" y="196" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#34A853">~26–32</text>
   <text x="315" y="196" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">~1.1 GB</text>
-  <text x="415" y="196" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#34A853">最速トークン/秒 · 軽快チャット ★</text>
+  <text x="415" y="196" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#34A853">高速な1.7B · 軽快チャット ★</text>
   <!-- Row 4 divider -->
   <line x1="16" y1="208" x2="784" y2="208" stroke="#F7F2FA" stroke-width="1"/>
 
@@ -72,5 +72,5 @@
   <line x1="16" y1="272" x2="784" y2="272" stroke="#E8DEF8" stroke-width="1.5"/>
 
   <!-- Footer -->
-  <text x="400" y="291" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">★ 最速トークン/秒 · 紫 = 最高精度モデル · 全Q4_K_M GGUF · promptquorum.com</text>
+  <text x="400" y="291" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E" text-anchor="middle">★ 高速な1.7B · 紫 = 最高精度モデル · 全Q4_K_M GGUF · promptquorum.com</text>
 </svg>
