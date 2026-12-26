@@ -142309,5 +142309,2214 @@
     "reason": "audit fix: prices re-read 26 Dec 2026 (all languages)",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "a91b62d5-33f2-460c-b38d-acd2dcd12f16",
+    "slug": "/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:33.630Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
+        "new": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLM Apps for Mac 2026: 8 Tools Compared",
+        "new": "Local LLM for Mac 2026: LM Studio, Ollama and Alternatives"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compare 8 local LLM apps for Mac: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX and Chatbox. Cost, license, Apple Silicon needs, best use.",
+        "new": "Compare local LLM apps for Mac: LM Studio, Ollama and alternatives like Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Cost, license, macOS needs."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "best local ai for mac",
+      "local llm apps mac",
+      "lm studio alternatives mac",
+      "ollama mac"
+    ],
+    "baseline": {
+      "position": 8,
+      "impressions": 6512,
+      "clicks": 110,
+      "ctr": 0.016891891891891893,
+      "period": "28d (pulled 2026-12-26)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d50b1f08-6317-43f8-b62c-29170b6a907e",
+    "slug": "/de/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:33.753Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Die besten lokalen LLM-Apps für den Mac 2026: LM Studio, Ollama, Jan und 5 weitere",
+        "new": "Die besten lokalen LLM-Apps für den Mac 2026: LM Studio, Ollama und Alternativen"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Beste lokale LLM-Apps für den Mac 2026: 8 im Vergleich",
+        "new": "Lokale LLM für Mac 2026: LM Studio, Ollama, Alternativen"
+      },
+      {
+        "field": "metaDescription",
+        "old": "8 lokale LLM-Apps für den Mac im Vergleich: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Kosten, Lizenz, Apple Silicon, Einsatz.",
+        "new": "Lokale LLM auf dem Mac: LM Studio, Ollama und Alternativen wie Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox im Vergleich. Kosten, Lizenz, macOS."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": {
+      "position": 4.95,
+      "impressions": 2179,
+      "clicks": 104,
+      "ctr": 0.04772831574116567,
+      "period": "28d (pulled 2026-12-26)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c9660a5a-b3fa-4a9d-9314-2735f5a1cf8e",
+    "slug": "/fr/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:33.873Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleures apps LLM locales pour Mac en 2026 : LM Studio, Ollama, Jan et 5 autres",
+        "new": "Meilleures apps LLM locales pour Mac en 2026 : LM Studio, Ollama et alternatives"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Meilleures apps LLM locales pour Mac 2026 : 8 comparées",
+        "new": "LLM local sur Mac 2026 : LM Studio, Ollama et alternatives"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Comparez 8 apps LLM locales pour Mac : LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Coût, licence, Apple Silicon, usages.",
+        "new": "Comparez les apps LLM locales pour Mac : LM Studio, Ollama et alternatives (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coût, licence, macOS."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ee886003-361f-45e8-9b75-fd3150d637f6",
+    "slug": "/es/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:33.992Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Las mejores apps de LLM local para Mac en 2026: LM Studio, Ollama, Jan y 5 más",
+        "new": "Las mejores apps de LLM local para Mac en 2026: LM Studio, Ollama y alternativas"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mejores apps de LLM local para Mac 2026: 8 comparadas",
+        "new": "LLM local en Mac 2026: LM Studio, Ollama y alternativas"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compara 8 apps de LLM local para Mac: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Coste, licencia, Apple Silicon y mejor uso.",
+        "new": "Compara apps de LLM local para Mac: LM Studio, Ollama y alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Coste, licencia y macOS."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d9e3a3d6-cf3a-4d86-8ea4-7548f0fdc2ec",
+    "slug": "/pt/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:34.112Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Melhores apps de LLM local para Mac em 2026: LM Studio, Ollama, Jan e mais 5",
+        "new": "Melhores apps de LLM local para Mac em 2026: LM Studio, Ollama e alternativas"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Melhores apps de LLM local para Mac 2026: 8 comparados",
+        "new": "LLM local no Mac 2026: LM Studio, Ollama e alternativas"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compare 8 apps de LLM local para Mac: LM Studio, Ollama, Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox. Custo, licença, Apple Silicon e melhor uso.",
+        "new": "Compare apps de LLM local para Mac: LM Studio, Ollama e alternativas (Jan, Msty, AnythingLLM, Open WebUI, oMLX, Chatbox). Custo, licença e macOS."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "cb583ca2-113d-4e91-bc9e-9cd7f5fad1f5",
+    "slug": "/ar/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:34.234Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac في 2026: LM Studio وOllama وJan و5 غيرها",
+        "new": "أفضل تطبيقات النماذج اللغوية المحلية لنظام Mac في 2026: LM Studio وOllama والبدائل"
+      },
+      {
+        "field": "seoTitle",
+        "old": "أفضل تطبيقات LLM المحلية لنظام Mac 2026: مقارنة 8",
+        "new": "تطبيقات LLM المحلية على Mac 2026: LM Studio وOllama"
+      },
+      {
+        "field": "metaDescription",
+        "old": "قارن 8 تطبيقات LLM محلية لنظام Mac: LM Studio وOllama وJan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox. التكلفة والترخيص ومتطلبات Apple Silicon.",
+        "new": "قارن تطبيقات LLM المحلية لنظام Mac: LM Studio وOllama وبدائل مثل Jan وMsty وAnythingLLM وOpen WebUI وoMLX وChatbox. التكلفة والترخيص ومتطلبات macOS."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8fda5708-3150-48b8-8035-71bf0f39d22b",
+    "slug": "/ja/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:34.355Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Mac向けローカルLLMアプリ2026年版：LM Studio、Ollama、Janほか全8本を比較",
+        "new": "Mac ローカルLLMおすすめアプリ2026年版：LM Studio、Ollamaと代替アプリを比較"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mac向けローカルLLMおすすめアプリ2026：8本比較",
+        "new": "Mac ローカルLLMおすすめ2026：LM Studio他"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Mac向けローカルLLMアプリ8本を比較：LM Studio、Ollama、Jan、Msty、AnythingLLMほか。費用、ライセンス、Apple Silicon要件、おすすめの用途を整理。",
+        "new": "Mac向けローカルLLMアプリのおすすめを比較：LM Studio、Ollama、Jan、Msty、AnythingLLMほか。費用、ライセンス、macOS要件、おすすめの用途を整理します。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "mac ローカルllm おすすめ",
+      "mac llm",
+      "mac ローカルai おすすめ",
+      "apple local llm"
+    ],
+    "baseline": {
+      "position": 5.9,
+      "impressions": 1142,
+      "clicks": 65,
+      "ctr": 0.05691768826619965,
+      "period": "28d (pulled 2026-12-26)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c9f3e2a1-4a42-4887-be17-f73cef1799a7",
+    "slug": "/zh/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:34.475Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年Mac最佳本地LLM应用：LM Studio、Ollama、Jan等8款对比",
+        "new": "2026年Mac本地LLM应用推荐：LM Studio、Ollama及替代方案对比"
+      },
+      {
+        "field": "seoTitle",
+        "old": "2026年Mac本地LLM应用对比：LM Studio等8款",
+        "new": "Mac本地LLM推荐2026：LM Studio、Ollama"
+      },
+      {
+        "field": "metaDescription",
+        "old": "对比8款Mac本地LLM应用：LM Studio、Ollama、Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox。费用、许可证、Apple Silicon要求与适用场景。",
+        "new": "对比Mac本地LLM应用：LM Studio、Ollama及Jan、Msty、AnythingLLM、Open WebUI、oMLX、Chatbox等替代方案。费用、许可证与macOS要求。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "efb34ad6-4e9e-4e49-8819-9a40744fe287",
+    "slug": "/ko/power-local-llm/best-local-llm-apps-mac",
+    "date": "2026-12-26T20:27:34.596Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026년 Mac용 로컬 LLM 앱 추천: LM Studio, Ollama, Jan 등 8종 비교",
+        "new": "Mac(맥) 로컬 LLM 앱 추천 2026: LM Studio, Ollama와 대안 앱 비교"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mac용 로컬 LLM 앱 추천 2026: 8종 비교",
+        "new": "맥 로컬 LLM 앱 추천 2026: LM Studio·Ollama"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Mac용 로컬 LLM 앱 8종 비교: LM Studio, Ollama, Jan, Msty 등. 비용, 라이선스, Apple Silicon 요건, 추천 용도를 정리했습니다.",
+        "new": "맥(Mac)에서 쓰는 로컬 LLM 앱 비교: LM Studio, Ollama와 Jan, Msty, AnythingLLM 등 대안. 비용, 라이선스, macOS 요건, 추천 용도를 정리했습니다."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Mac list aimed at its top searches (local LLM for Mac, LM Studio, Ollama); new title, seoTitle and meta in 9 locales",
+    "baseline": {
+      "position": 6.6,
+      "impressions": 562,
+      "clicks": 41,
+      "ctr": 0.07295373665480427,
+      "period": "28d (pulled 2026-12-26)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bd09faf6-2d34-4792-b0ce-dce3959b641d",
+    "slug": "/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:34.720Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "new": "Best Local AI Apps for iPhone: Run Local LLMs Offline on iOS"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local AI Apps for iPhone 2026 (Run LLMs Offline)",
+        "new": "Local AI on iPhone: Best Local LLM Apps for iOS (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Six ways to run LLMs on iPhone in 2026: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery, MLC Chat. Cost, privacy and RAM guide per iPhone.",
+        "new": "Run local AI on iPhone and iOS with no WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery and more, compared by cost, privacy and RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "iphone local llm",
+      "ios local llm",
+      "best local llm for iphone"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d1c79270-add7-48ed-86a4-5f17651c292e",
+    "slug": "/de/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:34.842Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Lokale KI auf dem iPhone: Die besten Local-LLM-Apps 2026 (ohne WLAN)",
+        "new": "Lokale KI auf dem iPhone: Die besten Apps für Local LLMs 2026 (ohne WLAN)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Lokale KI auf dem iPhone: Die besten LLM-Apps 2026",
+        "new": "Lokale KI auf dem iPhone: Die besten Apps ohne WLAN 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Lokale KI auf dem iPhone 2026: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery und MLC Chat im Vergleich. Kosten, Datenschutz, RAM je iPhone.",
+        "new": "Lokale KI auf dem iPhone ohne WLAN: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery und Apple Intelligence im Vergleich. Kosten und RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "9aed254e-f408-4d3c-aa33-740326a833dc",
+    "slug": "/fr/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:34.965Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleures applications d'IA locale pour iPhone en 2026 (LLM sans WiFi)",
+        "new": "IA locale sur iPhone : les meilleures applications de LLM sans WiFi (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Meilleures applications d'IA locale pour iPhone 2026",
+        "new": "IA locale sur iPhone : les meilleures applications (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Six façons de faire tourner des LLM sur iPhone en 2026 : PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery, MLC Chat. Coût, vie privée et RAM.",
+        "new": "IA locale sur iPhone sans WiFi : PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery et Apple Intelligence comparés. Coût, vie privée et RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f5c0e744-3f45-490d-bac9-2b05e96f090f",
+    "slug": "/es/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:35.088Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Las mejores apps de IA local para iPhone en 2026 (ejecuta LLMs sin WiFi)",
+        "new": "IA local en iPhone: las mejores apps para ejecutar LLM sin conexión (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mejores apps de IA local para iPhone 2026 (sin conexión)",
+        "new": "IA local en iPhone: las mejores apps sin conexión (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Seis formas de ejecutar LLMs en iPhone en 2026: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery y MLC Chat. Coste, privacidad y guía de RAM.",
+        "new": "IA local en iPhone sin WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery y Apple Intelligence comparados. Coste, privacidad y RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "cf76b166-f7a3-42e8-b1f8-d88b33f31bfe",
+    "slug": "/pt/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:35.209Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Os melhores apps de IA local para iPhone em 2026 (execute LLMs sem WiFi)",
+        "new": "IA local no iPhone: os melhores apps para rodar LLMs sem WiFi (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Melhores apps de IA local para iPhone em 2026 (offline)",
+        "new": "IA local no iPhone: os melhores apps sem WiFi (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Seis jeitos de rodar LLMs no iPhone em 2026: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery e MLC Chat. Custo, privacidade e guia de RAM.",
+        "new": "IA local no iPhone sem WiFi: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery e Apple Intelligence comparados. Custo, privacidade e RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6bffcdb9-b211-481a-aeb6-2182a199ea8f",
+    "slug": "/ar/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:35.331Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "أفضل تطبيقات الذكاء الاصطناعي المحلي لـ iPhone في 2026 (شغّل النماذج اللغوية بدون واي فاي)",
+        "new": "الذكاء الاصطناعي المحلي على iPhone: أفضل التطبيقات لتشغيل النماذج اللغوية بدون واي فاي (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "أفضل تطبيقات الذكاء الاصطناعي المحلي لـ iPhone 2026",
+        "new": "الذكاء الاصطناعي المحلي على iPhone: أفضل التطبيقات 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ست طرق لتشغيل LLMs على iPhone في 2026: PocketPal AI وPrivate LLM وLocally AI وGoogle AI Edge Gallery وMLC Chat. التكلفة والخصوصية ودليل الذاكرة.",
+        "new": "شغّل الذكاء الاصطناعي المحلي على iPhone دون واي فاي: مقارنة PocketPal AI وPrivate LLM وLocally AI وGoogle AI Edge Gallery من حيث التكلفة والذاكرة."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c2fa7b3d-ce84-4903-ae35-be44d8e5dbbb",
+    "slug": "/ja/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:35.452Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年iPhoneで使えるLocal LLMアプリ比較（WiFi不要でAI利用）",
+        "new": "iPhoneローカルLLMアプリのおすすめ比較：ローカルAIをWiFiなしで動かす（2026年）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "iPhoneローカルLLMアプリ6選｜2026年版オフライン比較",
+        "new": "iPhoneローカルLLM・ローカルAIアプリ比較【2026年】"
+      },
+      {
+        "field": "metaDescription",
+        "old": "iPhoneでLLMをWiFiなしで動かす6つの方法を2026年版で比較。PocketPal AI、Private LLM、Locally AI、Google AI Edge Galleryほか。費用・RAM別ガイド。",
+        "new": "iPhoneでローカルLLM・ローカルAIをWiFiなしで動かすアプリを比較。PocketPal AI、Private LLM、Locally AI、Google AI Edge Galleryほか。費用・RAM別。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8003caaf-ed94-4c84-8f4f-6d0e469c35cf",
+    "slug": "/zh/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:35.573Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年最佳iPhone本地AI应用（无需WiFi运行LLM）",
+        "new": "iPhone本地AI应用推荐：离线运行本地LLM的最佳应用（2026年）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "2026年iPhone本地AI应用推荐（离线运行LLM）",
+        "new": "iPhone本地AI与本地LLM应用推荐：离线运行（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "2026年在iPhone上运行LLM的六种方式：PocketPal AI、Private LLM、Locally AI、Google AI Edge Gallery、MLC Chat。含费用、隐私对比与内存选型指南。",
+        "new": "在iPhone上无需WiFi运行本地AI和本地LLM：对比PocketPal AI、Private LLM、Locally AI、Google AI Edge Gallery的费用与内存需求。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f67b1e38-e829-4b79-ba9f-7c07b61f8c99",
+    "slug": "/ko/power-local-llm/best-local-llm-apps-iphone",
+    "date": "2026-12-26T20:27:35.693Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026년 iPhone용 최고의 로컬 AI 앱 (WiFi 없이 LLM 실행)",
+        "new": "아이폰 로컬 AI·로컬 LLM 앱 추천: WiFi 없이 오프라인으로 실행 (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "2026년 iPhone 로컬 AI 앱 비교 (오프라인 LLM)",
+        "new": "아이폰 로컬 LLM·로컬 AI 앱 비교 추천 (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "2026년 iPhone 로컬 LLM 앱 6종: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery, MLC Chat 비교.",
+        "new": "아이폰에서 WiFi 없이 로컬 LLM·로컬 AI를 실행하는 앱 비교: PocketPal AI, Private LLM, Locally AI, Google AI Edge Gallery 등 비용·RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: iPhone list aimed at its existing searches (local AI on iPhone, local LLM on iOS); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "99c53187-722a-4b3e-af64-c6a9a27c254b",
+    "slug": "/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:35.817Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "new": "Best Local LLM Apps for Android: 6 Private Apps Compared"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Android Local LLM Apps 2026: Speed, NPU & Setup Tested",
+        "new": "Private Local LLM on Android: 6 Apps and How to Choose"
+      },
+      {
+        "field": "metaDescription",
+        "old": "How local LLMs run on Android in 2026 — real benchmarks on S25 Ultra, Pixel 9 Pro, and OnePlus 13. NPU speeds, GGUF support, RAM limits. 6 apps compared.",
+        "new": "Run a private local LLM on Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat and Ollama via Termux, six apps compared from their documentation."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "android local llm",
+      "local llm on android",
+      "best local llm for android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f0c8077e-db6e-42ed-95f1-951eee198c58",
+    "slug": "/de/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:35.939Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Beste lokale LLM-Apps für Android 2026: 6 Apps im Vergleich auf echten Telefonen",
+        "new": "Beste lokale LLM-Apps für Android: 6 private Apps im Vergleich"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Lokale LLMs auf Android 2026: NPU-Speed, GGUF & Setup-Leitfaden",
+        "new": "Lokale LLMs auf Android: 6 private Apps im Vergleich"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Wie lokale LLMs wirklich auf Android laufen — Benchmarks auf S25 Ultra, Pixel 9 Pro, OnePlus 13. NPU-Geschwindigkeit, GGUF-Support, RAM-Limits. 6 Apps verglichen.",
+        "new": "Lokales LLM privat auf Android nutzen: PocketPal AI, Maid, Layla, Private AI, MLC Chat und Ollama via Termux, sechs Apps laut Dokumentation verglichen."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b03c0de5-09c2-4bd9-818e-7feb06a2d684",
+    "slug": "/fr/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.060Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleures applications LLM locales pour Android en 2026 : 6 applications testées sur de vrais téléphones",
+        "new": "Meilleures applications LLM locales pour Android : 6 applications privées comparées"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LLMs Locaux sur Android 2026 : Performance NPU & Configuration",
+        "new": "IA locale sur Android : 6 applis LLM privées comparées"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Comment les LLMs locaux fonctionnent sur Android 2026 — benchmarks sur S25 Ultra, Pixel 9 Pro, OnePlus 13. Vitesses NPU, support GGUF, limites RAM. 6 apps comparées.",
+        "new": "IA locale privée sur Android : 6 applications dont PocketPal AI, Maid, Layla, MLC Chat et Ollama via Termux, comparées d’après leur documentation."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "73f7943d-24c0-48a4-8522-4d2517fac274",
+    "slug": "/es/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.180Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Las mejores apps de LLM local para Android en 2026: 6 apps comparadas en teléfonos reales",
+        "new": "Las mejores apps de LLM local para Android: 6 apps privadas comparadas"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LLMs Locales en Android 2026: Velocidad, NPU y Configuración",
+        "new": "LLM local en Android: 6 apps privadas comparadas"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cómo funcionan los LLMs locales en Android 2026 — benchmarks en S25 Ultra, Pixel 9 Pro y OnePlus 13. Velocidades NPU, soporte GGUF, límites RAM. 6 apps comparadas.",
+        "new": "Ejecuta un LLM local y privado en Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat y Ollama con Termux, comparados según su documentación."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "193bde3a-cc61-4f21-97bf-1e96e1c6cf5d",
+    "slug": "/pt/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.302Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Os melhores apps de LLM local para Android em 2026: 6 apps comparados em celulares reais",
+        "new": "Os melhores apps de LLM local para Android: 6 apps privados comparados"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LLMs Locais no Android 2026: Velocidade, NPU e Configuração",
+        "new": "LLM local no Android: 6 apps privados comparados"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Como os LLMs locais rodam no Android 2026 — benchmarks no S25 Ultra, Pixel 9 Pro e OnePlus 13. Velocidades NPU, suporte GGUF, limites de RAM. 6 apps comparados.",
+        "new": "Rode um LLM local e privado no Android: PocketPal AI, Maid, Layla, Private AI, MLC Chat e Ollama via Termux, comparados pela documentação de cada app."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "57544159-669a-492b-8136-09b84044c20e",
+    "slug": "/ar/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.423Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩ في ⁨2026⁩: مقارنة ⁨6⁩ تطبيقات على هواتف حقيقية",
+        "new": "أفضل تطبيقات النماذج اللغوية المحلية لنظام ⁨Android⁩: مقارنة ⁨6⁩ تطبيقات خاصة"
+      },
+      {
+        "field": "seoTitle",
+        "old": "⁨LLMs⁩ محلية على ⁨Android 2026⁩: الأداء و⁨NPU⁩ والإعداد",
+        "new": "⁨LLM⁩ محلي على ⁨Android⁩: مقارنة ⁨6⁩ تطبيقات خاصة"
+      },
+      {
+        "field": "metaDescription",
+        "old": "أداء النماذج اللغوية المحلية فعلياً على Android 2026: قياسات على S25 Ultra وPixel 9 Pro. سرعات NPU ودعم GGUF وحدود RAM. 6 تطبيقات.",
+        "new": "شغّل نموذجاً لغوياً محلياً وخاصاً على Android: PocketPal AI وMaid وLayla وPrivate AI وMLC Chat وOllama عبر Termux، مقارنة بحسب وثائق كل تطبيق."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "13f3e771-f2b3-4a02-b936-40ab7bfc31b8",
+    "slug": "/ja/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.545Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年 Android用ローカルLLMアプリの最良 : 6つのアプリ実機比較",
+        "new": "AndroidのローカルLLMアプリおすすめ：プライベートな6アプリを比較"
+      },
+      {
+        "field": "seoTitle",
+        "old": "スマホでローカルLLM 2026年：Android最速アプリ",
+        "new": "スマホでローカルLLM：Androidアプリ6本の比較"
+      },
+      {
+        "field": "metaDescription",
+        "old": "スマホでローカル LLM を動かす 2026年 — S25 Ultra、Pixel 9 Pro、OnePlus 13 の実機ベンチマーク。NPU 速度、GGUF 対応、RAM 制限、おすすめアプリ 6 本と使い方を比較。",
+        "new": "AndroidでローカルLLMを動かすアプリ6本を各アプリの資料から比較。PocketPal AI、Maid、Layla、Private AI、MLC Chat、Termux上のOllamaを解説。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "91c6dd88-4bc5-4acd-aa38-ee25b42e1de6",
+    "slug": "/zh/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.664Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年安卓最佳本地LLM应用：6款应用真机对比",
+        "new": "安卓最佳本地LLM应用：6款私密应用对比"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Android 本地 LLM 运行 2026：速度、NPU 与配置深度指南",
+        "new": "安卓本地 LLM 应用推荐：6 款应用对比与选择指南"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Android 上本地 LLM 的实际运行情况 2026 — S25 Ultra、Pixel 9 Pro、OnePlus 13 真机基准测试。NPU 速度、GGUF 支持、RAM 限制。6 款应用对比。",
+        "new": "在安卓手机上离线运行私密本地 LLM：PocketPal AI、Maid、Layla、Private AI、MLC Chat、Termux 上的 Ollama，依据各应用文档对比。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "000d0491-07e4-4e52-a3a2-cc3ccc0725e4",
+    "slug": "/ko/power-local-llm/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.785Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026년 Android용 최고의 로컬 LLM 앱: 실제 스마트폰으로 비교한 6가지 앱",
+        "new": "Android용 최고의 로컬 LLM 앱: 6가지 앱 비교"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Android 로컬 LLM 실행 2026: 속도, NPU 및 설정 가이드",
+        "new": "Android 로컬 LLM 앱 6종 비교: GPU·설치 가이드"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Android에서 로컬 LLM이 실제로 작동하는 방식 2026 — S25 Ultra, Pixel 9 Pro, OnePlus 13에서 실제 벤치마크. NPU 속도, GGUF 지원, RAM 한계. 6개 앱 비교.",
+        "new": "Android 스마트폰용 로컬 LLM 앱 6개를 각 앱의 스토어 정보와 문서를 바탕으로 비교합니다. PocketPal AI, Maid, Layla, MLC Chat 등."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android list aimed at its existing searches (private local LLM on Android); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "a784887f-1cf8-421c-a679-a54109641708",
+    "slug": "/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:36.907Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local LLM Apps for Android?",
+        "new": "Which Local LLM App Should You Install on Android?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local LLM Apps for Android 2026: 3 Top Picks",
+        "new": "Which Local LLM App to Install on Android: 3 Quick Picks"
+      },
+      {
+        "field": "metaDescription",
+        "old": "MLC Chat, Pocketpal, or Termux + Ollama — which local LLM app fits your Android phone? Compare setup, RAM needs, and GGUF support. Fully offline.",
+        "new": "Quick answer: start with PocketPal AI. Termux + Ollama is for the command line; MLC Chat is an APK with no app update since 2024. Setup, RAM, updates."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "local llm android",
+      "android local llm",
+      "local llm on android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "54d29fe1-1e58-400b-97ef-181bd64e9dc1",
+    "slug": "/de/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.027Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Die besten lokalen LLM-Apps für Android?",
+        "new": "Welche lokale LLM-App sollten Sie auf Android installieren?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Beste LLM-Apps für Android 2026: Schnelle Empfehlungen",
+        "new": "Lokale LLM-App für Android: Welche zuerst installieren?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PocketPal AI, Termux + Ollama oder MLC Chat? Lokale LLM-Apps für Android im Vergleich: Installation, RAM-Bedarf, GGUF-Modelle und Stand der Updates.",
+        "new": "Kurz gesagt: Starten Sie mit PocketPal AI. Termux + Ollama ist für die Kommandozeile, MLC Chat ein APK ohne Update seit 2024. Setup, RAM und Aktualität."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "mlc chat android",
+      "offline llm android",
+      "local llm android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f5ce8d94-91cc-4daa-8058-5edc9c2cb156",
+    "slug": "/fr/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.146Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleures applications LLM locales pour Android ?",
+        "new": "Quelle appli LLM locale installer sur Android ?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Apps LLM Offline Android 2026 : Sélection Rapide",
+        "new": "Appli LLM locale sur Android : laquelle installer ?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PocketPal AI, Termux + Ollama ou MLC Chat : applications LLM locales pour Android comparées : installation, RAM, modèles GGUF et dernières mises à jour.",
+        "new": "Réponse courte : commencez par PocketPal AI. Termux + Ollama pour la console ; MLC Chat, un APK sans mise à jour depuis 2024. Installation et RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "llm android",
+      "local llm android",
+      "mlc chat android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "a24c9dd3-170f-4257-9301-78423ec2cbc8",
+    "slug": "/es/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.268Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "¿Las mejores apps de LLM local para Android?",
+        "new": "¿Qué app de LLM local instalar en Android?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mejores Apps LLM Offline Android 2026: Picks Rápidos",
+        "new": "App de LLM local en Android: ¿cuál instalar primero?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PocketPal AI, Termux + Ollama o MLC Chat: apps de LLM local para Android comparadas: instalación, RAM, modelos GGUF y fecha de actualización.",
+        "new": "Respuesta corta: empieza por PocketPal AI. Termux + Ollama es para la consola; MLC Chat, un APK sin actualizar desde 2024. Instalación, RAM y novedades."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "local llm android",
+      "ia local android sin censura",
+      "llm android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "998edf66-2f33-4e5d-a0f6-308149eb9d19",
+    "slug": "/pt/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.388Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Quais são os melhores apps de LLM local para Android?",
+        "new": "Qual app de LLM local instalar no Android?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Melhores Apps LLM Offline Android 2026: Escolhas Rápidas",
+        "new": "App de LLM local no Android: qual instalar primeiro?"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PocketPal AI, Termux + Ollama ou MLC Chat: apps de LLM local para Android comparados: instalação, memória RAM, modelos GGUF e data da última atualização.",
+        "new": "Resposta curta: comece pelo PocketPal AI. Termux + Ollama é para o terminal; o MLC Chat é um APK sem atualização desde 2024. Instalação e RAM."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "llm offline android",
+      "llm local android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d2497cc8-99b7-49e3-8a76-bfb1698fa373",
+    "slug": "/ar/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.508Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ما أفضل تطبيقات النماذج اللغوية الكبيرة المحلية لنظام ⁨Android⁩؟",
+        "new": "أي تطبيق ⁨LLM⁩ محلي تثبّته أولاً على ⁨Android⁩؟"
+      },
+      {
+        "field": "seoTitle",
+        "old": "أفضل تطبيقات ⁨AI⁩ بلا إنترنت على ⁨Android 2026⁩",
+        "new": "⁨LLM⁩ محلي على ⁨Android⁩: أي تطبيق تثبّته أولاً؟"
+      },
+      {
+        "field": "metaDescription",
+        "old": "مقارنة PocketPal AI وTermux + Ollama وMLC Chat: تطبيقات النماذج المحلية على Android، التثبيت والذاكرة ونماذج GGUF وآخر التحديثات.",
+        "new": "إجابة قصيرة: ابدأ بـ PocketPal AI. يناسب Termux + Ollama سطر الأوامر، وMLC Chat ملف APK دون تحديث للتطبيق منذ 2024. التثبيت والذاكرة والتحديثات."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "local llm android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "87571548-d55b-4b3d-ae1c-864bf89e2feb",
+    "slug": "/ja/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.627Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Androidで最良のローカルLLMアプリは？",
+        "new": "Androidで最初に入れるローカルLLMアプリはどれ？"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Androidローカル AI アプリ 2026年：おすすめ 3 選クイックガイド",
+        "new": "AndroidのローカルLLMアプリ：最初に入れる3選"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PocketPal AI、Termux + Ollama、MLC Chatを比較。AndroidのローカルLLMアプリの導入方法、必要RAM、GGUFモデル、更新状況。",
+        "new": "最初に入れるならPocketPal AI。Termux + Ollamaはコマンドライン向け、MLC Chatは2024年以降アプリ更新のないAPKです。導入手順、必要RAM、更新状況を比較。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "mlc chat android",
+      "mlc chat",
+      "ollama android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7d219ebc-6276-4e5d-8fce-25b630746796",
+    "slug": "/zh/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.746Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Android 上最好的本地 LLM 应用？",
+        "new": "在安卓上先安装哪款本地 LLM 应用？"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Android 本地 LLM 应用 2026：精选快速推荐",
+        "new": "安卓本地 LLM 应用：先装哪款？3 个快速推荐"
+      },
+      {
+        "field": "metaDescription",
+        "old": "对比 PocketPal AI、Termux + Ollama 和 MLC Chat：Android 本地 LLM 应用的安装方式、内存需求、GGUF 模型与更新情况。",
+        "new": "简短回答：先装 PocketPal AI。Termux + Ollama 适合命令行，MLC Chat 是自 2024 年起无应用更新的 APK。附安装方式、内存需求与更新情况。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "mlc chat android",
+      "mlc llm android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7173ff62-c531-4c6c-86d1-2d74ef1a66ba",
+    "slug": "/ko/prompt-bites/best-local-llm-apps-android",
+    "date": "2026-12-26T20:27:37.864Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Android용 최고의 로컬 LLM 앱은 무엇입니까?",
+        "new": "Android에서 어떤 로컬 LLM 앱을 먼저 설치할까요?"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Android 오프라인 AI 앱 2026: 빠른 추천 3선",
+        "new": "Android 로컬 LLM 앱: 무엇을 먼저 설치할까"
+      },
+      {
+        "field": "metaDescription",
+        "old": "PocketPal AI, Termux + Ollama, MLC Chat 비교. Android 로컬 LLM 앱의 설치 방법, 필요 RAM, GGUF 모델, 업데이트 현황을 정리했습니다.",
+        "new": "짧은 답: PocketPal AI부터 시작하세요. Termux + Ollama는 명령줄용, MLC Chat은 2024년 이후 앱 업데이트가 없는 APK입니다. 설치, RAM, 업데이트 현황."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: Android quick-answer page re-aimed at the question which app to install first; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "llm 앱 추천",
+      "android local llm",
+      "android llm app"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6832657f-912d-44b5-b37d-9db9bc0ddc79",
+    "slug": "/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:37.987Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local AI Apps for Low-End PCs in 2026 (8GB RAM, No GPU)",
+        "new": "Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local AI for Low-End PCs: 8GB RAM, CPU-Only (2026)",
+        "new": "Best Local AI for Low-End PCs: 8 GB RAM, No GPU (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama, Jan, llama.cpp and GPT4All compared on 8 GB RAM, no GPU: community-reported tokens/sec, best model per app and CPU-only speed settings.",
+        "new": "Local AI for a low-end PC: apps and models that fit 8 GB RAM, how to run with no GPU, install routes, file sizes and CPU settings from maker docs."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "local ai for low end pc",
+      "low end local ai",
+      "local ai cpu only",
+      "8gb ram no gpu"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3e74d607-7fe5-4a49-a349-2f2cbe59b1bf",
+    "slug": "/de/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.107Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Beste lokale KI-Apps für leistungsschwache PCs in 2026 (8 GB RAM, ohne GPU)",
+        "new": "Beste lokale KI für leistungsschwache PCs: 8 GB RAM und ohne GPU (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Beste lokale KI für schwache PCs: 8 GB RAM, ohne GPU",
+        "new": "Lokale KI ohne GPU: Beste Apps für PCs mit 8 GB RAM (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama, Jan, llama.cpp und GPT4All im Vergleich auf 8 GB RAM ohne GPU: von der Community gemeldete Tokens/Sek., bestes Modell pro App, CPU-Einstellungen.",
+        "new": "Lokale KI auf einem schwachen PC: Apps und Modelle für 8 GB RAM, Betrieb ohne GPU, Installation, Dateigrößen und CPU-Einstellungen laut Herstellerangaben."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f0c2fa76-df0e-4d37-86d4-a46b3713fb76",
+    "slug": "/fr/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.227Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleures applications d'IA locale pour PC modestes en 2026 (8 Go RAM, sans GPU)",
+        "new": "Meilleure IA locale pour PC modeste : 8 Go de RAM et sans GPU (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Meilleure IA locale sur PC modeste : 8 Go, sans GPU (2026)",
+        "new": "IA locale sur PC modeste : 8 Go de RAM, sans GPU (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama, Jan, llama.cpp et GPT4All comparés sur PC 8 Go RAM sans carte graphique : tokens/s rapportés par la communauté, meilleur modèle, réglages CPU.",
+        "new": "IA locale sur un PC modeste : applications et modèles pour 8 Go de RAM, fonctionnement sans GPU, installation, tailles de fichiers et réglages CPU."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d766f1cd-21b4-4d1c-b0f9-7bd290e850b5",
+    "slug": "/es/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.348Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Mejores apps de IA local para PCs de gama baja en 2026 (8 GB RAM, sin GPU)",
+        "new": "Mejor IA local para PC de pocos recursos: 8 GB de RAM y sin GPU (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mejor IA local para PC de pocos recursos: 8 GB sin GPU",
+        "new": "IA local sin GPU en PC de pocos recursos: 8 GB RAM (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama, Jan, llama.cpp y GPT4All comparados en PC con 8 GB de RAM sin GPU: tokens/s de la comunidad, mejor modelo por app y ajustes para CPU.",
+        "new": "IA local en un PC de bajos recursos: apps y modelos para 8 GB de RAM, uso sin GPU, instalación, tamaños de archivo y ajustes de CPU según el desarrollador."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "edb76f1c-70c2-46b6-be38-1a6eeec5b212",
+    "slug": "/pt/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.468Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Melhores apps de IA local para PCs de baixo desempenho em 2026 (8 GB RAM, sem GPU)",
+        "new": "Melhor IA local para PC fraco: 8 GB de RAM e sem GPU (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Melhor IA local para PC fraco: 8 GB de RAM, sem GPU (2026)",
+        "new": "IA local para PC fraco: 8 GB de RAM e sem GPU (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama, Jan, llama.cpp e GPT4All comparados em PCs com 8 GB de RAM sem GPU: tokens/s relatados pela comunidade, melhor modelo por app e ajustes de CPU.",
+        "new": "IA local em um PC fraco: apps e modelos para 8 GB de RAM, uso sem GPU, instalação, tamanhos de arquivo e ajustes de CPU segundo os desenvolvedores."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5f2c58c6-60ac-4455-b0f5-96900ce70564",
+    "slug": "/ar/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.589Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "أفضل تطبيقات الذكاء الاصطناعي المحلي للأجهزة الضعيفة ⁨2026⁩ (⁨8 GB RAM⁩ بدون ⁨GPU⁩)",
+        "new": "أفضل ذكاء اصطناعي محلي للأجهزة الضعيفة: ⁨8 GB RAM⁩ وبدون ⁨GPU⁩ ⁨(2026)⁩"
+      },
+      {
+        "field": "seoTitle",
+        "old": "ذكاء اصطناعي محلي للأجهزة الضعيفة: 8 GB RAM بدون ⁨GPU⁩",
+        "new": "ذكاء اصطناعي محلي لأجهزة ضعيفة: ⁨8 GB RAM⁩ بدون ⁨GPU⁩"
+      },
+      {
+        "field": "metaDescription",
+        "old": "مقارنة Ollama وJan وllama.cpp وGPT4All على 8 GB RAM بدون GPU: سرعات رموز من تقارير المجتمع، أفضل نموذج لكل تطبيق وإعدادات CPU.",
+        "new": "كيف تشغّل الذكاء الاصطناعي المحلي على جهاز ضعيف: تطبيقات ونماذج تناسب 8 GB RAM، والتشغيل بدون GPU، وأحجام الملفات وإعدادات CPU وفق وثائق المطورين."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b10d6b2b-d27b-4ce8-9266-d7a9694dd1aa",
+    "slug": "/ja/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.707Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ロースペックPC向けベストローカルAIアプリ 2026年版（8GB RAM・GPUなし）",
+        "new": "低スペックPC向けローカルAI：8GB RAM・GPUなしで動くアプリとモデル（2026年）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "低スペックPC向けローカルAIアプリ：8GB・GPUなし2026",
+        "new": "低スペックPC向けローカルAI｜8GB・GPUなし（2026年）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama、Jan、llama.cpp、GPT4Allを8GB RAM・GPUなしで比較。コミュニティ報告のtok/秒、アプリ別の推奨モデル、CPU専用の速度設定を紹介します。",
+        "new": "低スペックPCでローカルAIを動かす方法。8GB RAMに収まるアプリとモデル、GPUなしでの使い方、ファイルサイズ、CPU向け設定を提供元の資料で整理しました。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6753758f-1174-4550-85cf-3a4f05990fc3",
+    "slug": "/zh/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.827Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年低配PC最佳本地AI应用（8GB内存，无独立GPU）",
+        "new": "低配PC本地AI推荐：8GB内存、无GPU可用的应用与模型（2026）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "低配PC本地AI应用：8GB内存无GPU（2026）",
+        "new": "低配PC本地AI：8GB内存无GPU的应用与模型（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama、Jan、llama.cpp和GPT4All在8GB内存无GPU下的对比：社区报告的tokens/秒、各应用推荐模型、纯CPU提速设置。",
+        "new": "低配PC如何运行本地AI：适合8GB内存的Ollama、Jan等应用与模型、无GPU的使用方法、安装途径、文件大小和CPU设置，均依据各开发方的官方文档整理。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8cc0f185-e54c-4c24-93a1-62275429b1cf",
+    "slug": "/ko/power-local-llm/best-local-ai-app-low-end-pc",
+    "date": "2026-12-26T20:27:38.947Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "저사양 PC를 위한 최고의 로컬 AI 앱 2026 (8 GB RAM, GPU 없음)",
+        "new": "저사양 PC용 로컬 AI: 8 GB RAM과 GPU 없이 쓰는 앱과 모델 (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "저사양 PC 로컬 AI 앱: 8 GB, GPU 없음 2026",
+        "new": "저사양 PC 로컬 AI: 8 GB RAM, GPU 없음 (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Ollama, Jan, llama.cpp, GPT4All을 8 GB RAM·GPU 없는 PC에서 비교합니다. 커뮤니티 보고 토큰/초, 앱별 추천 모델, CPU 속도 설정을 정리했습니다.",
+        "new": "저사양 PC에서 로컬 AI를 쓰는 방법입니다. 8 GB RAM에 맞는 앱과 모델, GPU 없이 실행하는 법, 파일 크기와 CPU 설정을 공식 문서 기준으로 정리했습니다."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: low-end PC list restructured around 8 GB RAM and no-GPU questions; new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7b736366-1dd8-4eca-9ab6-125cff275c8d",
+    "slug": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.069Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Easiest Local AI App for Windows, Mac, and Linux (2026)",
+        "new": "Easiest Local AI App for Mac, Windows and Linux (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio on Apple Silicon: Easiest Local AI App 2026",
+        "new": "Easiest Local AI App for Mac, Windows and Linux (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio on Apple Silicon, Windows, and Linux: supported models, system requirements, and setup time. No terminal. Ranked vs Jan and GPT4All, 2026.",
+        "new": "LM Studio and Jan are among the easiest local AI apps on Apple Silicon Macs, Windows and Linux. Pick by computer, install with no terminal, start small."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "local ai for mac",
+      "run ai locally on mac",
+      "easiest local ai app for mac"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0ed8486a-59ab-41cb-b2e6-b1bf8632eb8b",
+    "slug": "/de/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.189Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Die einfachste lokale AI-App für Windows, Mac und Linux (2026)",
+        "new": "Lokale KI installieren: die einfachsten Apps für Windows, Mac und Linux (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Einfachste lokale KI-App 2026: Windows, Mac, Linux",
+        "new": "Lokale KI einfach installieren: Windows, Mac, Linux (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Einfachste lokale KI-App 2026 im Vergleich: LM Studio, Jan und GPT4All für Windows, Mac und Linux -- Systemanforderungen und Einrichtungszeit ohne Terminal.",
+        "new": "Lokale KI ohne Terminal installieren: LM Studio und Jan zählen zu den einfachsten Apps für Windows, Linux und Apple-Silicon-Macs. Auswahl nach Rechner."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "lokale ki installieren",
+      "lokale ki linux",
+      "lokale ki download"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6550f17c-08e9-4a33-8500-8c8fe2913fd6",
+    "slug": "/fr/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.313Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Application IA locale la plus facile pour Windows, Mac et Linux (2026)",
+        "new": "Application IA locale la plus facile pour Mac, Windows et Linux (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio sur Apple Silicon : IA locale la plus facile 2026",
+        "new": "IA locale la plus facile : Mac, Windows, Linux (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio sur Apple Silicon, Windows et Linux : modèles, configuration requise et installation sans terminal. Comparé à Jan et GPT4All, 2026.",
+        "new": "LM Studio ou Jan : parmi les apps d'IA locale les plus faciles sur Mac Apple Silicon, Windows et Linux. Choix selon votre ordinateur, sans terminal."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "lm studio",
+      "mac intel"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "9f8316d1-3285-4e49-8f20-2e8609c51607",
+    "slug": "/es/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.434Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "La aplicación de IA local más fácil para Windows, Mac y Linux (2026)",
+        "new": "La aplicación de IA local más fácil para Mac, Windows y Linux (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio en Apple Silicon: la IA local más fácil 2026",
+        "new": "La app de IA local más fácil: Mac, Windows y Linux (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio en Apple Silicon, Windows y Linux: modelos compatibles, requisitos del sistema y tiempo de configuración. Sin terminal. Comparado con Jan y GPT4All, 2026.",
+        "new": "LM Studio y Jan están entre las apps de IA local más fáciles en Mac con Apple Silicon, Windows y Linux. Elige según tu ordenador, sin terminal."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "lm studio local ai",
+      "lm studio apple silicon",
+      "macbook air local ai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3e53dc0e-4d04-4327-ae39-2ab18ac75221",
+    "slug": "/pt/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.556Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "O aplicativo de IA local mais fácil para Windows, Mac e Linux (2026)",
+        "new": "O aplicativo de IA local mais fácil para Mac, Windows e Linux (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio no Apple Silicon: IA local mais fácil 2026",
+        "new": "App de IA local mais fácil: Mac, Windows e Linux (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio no Apple Silicon, Windows e Linux: modelos compatíveis, requisitos de sistema e tempo de configuração. Sem terminal. Comparado com Jan e GPT4All, 2026.",
+        "new": "LM Studio e Jan estão entre os apps de IA local mais fáceis no Mac com Apple Silicon, Windows e Linux. Escolha pelo seu computador, sem terminal."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "lm studio apple silicon",
+      "apple local ai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "656fcd51-2a1d-489e-b37b-7bcb18cec1f5",
+    "slug": "/ar/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.677Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "أسهل تطبيق ذكاء اصطناعي محلي لنظامي ⁨Windows⁩ و⁨Mac⁩ و⁨Linux⁩ (⁨2026⁩)",
+        "new": "أسهل تطبيق ذكاء اصطناعي محلي لأنظمة Mac وWindows وLinux (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio على Apple Silicon: أسهل ذكاء اصطناعي محلي ⁨2026⁩",
+        "new": "أسهل تطبيق ذكاء اصطناعي محلي: Mac وWindows وLinux"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio على Apple Silicon وWindows وLinux: النماذج المدعومة ومتطلبات النظام والإعداد. بلا طرفية. مقارنةً بـJan وGPT4All، 2026.",
+        "new": "LM Studio وJan من أسهل تطبيقات الذكاء الاصطناعي المحلي على Mac بمعالج Apple Silicon وWindows وLinux. اختر حسب جهازك وثبّته بلا طرفية."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "1d751142-fc4e-4264-b753-2a8d5d4b9ca6",
+    "slug": "/ja/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.796Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "最も簡単なローカルAIアプリ Windows、Mac、Linux (2026)",
+        "new": "最も簡単なローカルAIアプリ：Linux・Mac・Windows対応（2026）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio × Apple Silicon：最も簡単なローカルAI 2026",
+        "new": "ローカルAIアプリ簡単導入：Linux・Mac・Windows"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM StudioのApple Silicon・Windows・Linux対応：モデル、システム要件、導入手順。ターミナル不要。Jan・GPT4Allと比較、2026年版。",
+        "new": "Linux・Apple Silicon搭載Mac・Windowsで無料で使える、簡単なローカルAIアプリ。LM StudioとJanを、お使いのPCに合わせた選び方と導入手順で紹介します。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "linux ai 無料",
+      "ローカルai linux",
+      "linux ローカルai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6ac8d551-7629-45dc-9bee-cbccc7f78e0a",
+    "slug": "/zh/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:39.917Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "最简单的本地AI应用 Windows、Mac、Linux (2026)",
+        "new": "最简单的本地AI应用：Mac、Windows、Linux 选择指南（2026）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio × Apple Silicon：2026年最简单本地AI应用",
+        "new": "最简单的本地AI应用：Mac、Windows、Linux"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio在Apple Silicon、Windows和Linux上的支持模型、系统要求与安装方法，无需终端。对比Jan和GPT4All，2026年版。",
+        "new": "LM Studio 和 Jan 是 Apple Silicon Mac、Windows 和 Linux 上较简单的本地 AI 应用。按你的电脑选择，无需终端即可安装，从小模型开始。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "mac lm studio",
+      "mac mini lm studio"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d1b5ebee-ad8c-416e-b289-6b0c7543bc99",
+    "slug": "/ko/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T20:27:40.039Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Windows, Mac, Linux에서 가장 쉬운 로컬 AI 앱 (2026)",
+        "new": "Mac, Windows, Linux에서 가장 쉬운 로컬 AI 앱 (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LM Studio × Apple Silicon: 가장 쉬운 로컬 AI 2026",
+        "new": "쉬운 로컬 AI 앱: Mac, Windows, Linux (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "LM Studio의 Apple Silicon, Windows, Linux 지원 모델과 시스템 요구 사항, 설정 방법. 터미널 불필요. Jan, GPT4All과 비교, 2026년.",
+        "new": "Apple Silicon Mac, Windows, Linux에서 쉽게 쓰는 로컬 AI 앱 LM Studio와 Jan을 소개합니다. 컴퓨터에 맞게 고르고 터미널 없이 설치하는 방법을 정리했습니다."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: easiest local AI app page re-aimed at Mac, Windows and Linux searches (pick-by-computer section); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "ai 모델 실행에 가장 적합한 macbook air 모델은 무엇인가요?",
+      "imac에서 ai 모델을 실행할 수 있나요?"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "94a3299f-2a15-4d0d-8b88-6ba8ce6c7e07",
+    "slug": "/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.162Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local AI App for Non-Technical Users (2026)",
+        "new": "Best Local AI App for Beginners and Non-Technical Users (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "6 Local AI Apps That Just Work (No Terminal, 2026)",
+        "new": "Best Local AI App for Beginners: 6 Easy Picks (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Zero terminal commands. No Python. No Docker. 6 local AI apps a non-technical user can install in 10 minutes. Tested with real beginners in 2026.",
+        "new": "6 local AI apps that need no terminal, Python or Docker, picked by who you are, plus Atomic Chat vs LM Studio. Based on the makers' docs, read 2026-12-26."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "best local ai app",
+      "atomic chat vs lm studio"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "e45760f2-8819-44d5-a646-914e18699321",
+    "slug": "/de/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.281Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "6 lokale KI-Apps für nicht-technische Nutzer: Keine Terminal-Befehle, funktionieren sofort",
+        "new": "Beste lokale KI-App für Einsteiger: 6 Apps ohne Terminal (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "6 lokale KI-Apps ohne Terminal 2026: Einsteiger getestet",
+        "new": "Lokale KI für Einsteiger: 6 einfache Apps ohne Terminal"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Lokale KI-App für nicht-technische Nutzer 2026: einfache Installation, keine Befehlszeile. Die besten benutzerfreundlichen Apps für private KI ohne Vorwissen.",
+        "new": "Lokale KI für Einsteiger ohne Terminal: 6 einfache Apps im Vergleich, mit Jan, Atomic Chat und LM Studio. Nach Herstellerdokus, gelesen 2026-12-26."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "beste offline ki"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0ebaa2ea-20d3-42fc-94ae-05d912570cdd",
+    "slug": "/fr/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.403Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "6 apps d'IA locale pour débutants : zéro terminal, fonctionnent immédiatement",
+        "new": "Meilleure application d'IA locale pour débutants : 6 apps sans terminal (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "6 apps d'IA locale pour débutants (sans terminal, 2026)",
+        "new": "IA locale gratuite pour débutants : 6 apps sans terminal"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Application IA locale pour non-techniciens 2026 : installation simple, sans ligne de commande. Les meilleures apps conviviales pour une IA privée accessible.",
+        "new": "IA locale gratuite pour débutants : 6 apps sans terminal ni Python, classées par profil, avec Atomic Chat et LM Studio. D'après les docs, lues 2026-12-26."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "ia locale gratuite"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0c40c502-607b-42ba-9356-b276fa0462c5",
+    "slug": "/es/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.524Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "IA local para usuarios sin conocimientos técnicos: 6 apps que simplemente funcionan (sin terminal)",
+        "new": "Mejor IA local para principiantes: 6 apps para descargar y usar sin terminal (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "6 apps de IA local que funcionan sin terminal (2026)",
+        "new": "Descargar IA local: 6 apps para principiantes (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Cero terminal, sin Python ni Docker: 6 apps de IA local que cualquier usuario no técnico instala en 10 minutos. Probadas con principiantes reales en 2026.",
+        "new": "Descarga IA local sin terminal, Python ni Docker: 6 apps para principiantes, de Jan a LM Studio, comparadas. Según su documentación, leída 2026-12-26."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "ia local sin restricciones",
+      "descargar ia local",
+      "mejor ia local",
+      "ias locales"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0b310a2b-7bd8-4082-9541-1b38df2a3e4d",
+    "slug": "/pt/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.644Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "IA local para usuários não técnicos: 6 apps que simplesmente funcionam (sem terminal)",
+        "new": "IA local gratuita para iniciantes: 6 apps para baixar, sem terminal (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "6 apps de IA local que funcionam sem terminal (2026)",
+        "new": "IA local gratuita: 6 apps para baixar, sem terminal"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Zero comandos de terminal. Sem Python. Sem Docker. 6 apps de IA local que um usuário não técnico instala em 10 minutos. Testados com iniciantes reais em 2026.",
+        "new": "Baixe IA local sem terminal, Python ou Docker: 6 apps com versão gratuita para iniciantes, de Jan a LM Studio. Segundo a documentação, lida em 2026-12-26."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "melhor ia local para fazer web app",
+      "ia local android"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d9659f26-63d8-4687-afe4-b4e0ce985130",
+    "slug": "/ar/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.764Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "الذكاء الاصطناعي المحلي للمستخدمين غير التقنيين: ⁨6⁩ تطبيقات تعمل ببساطة (بدون سطر أوامر)",
+        "new": "أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين: 6 تطبيقات بلا سطر أوامر (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "⁨GPT4All⁩ و⁨Jan⁩ و⁨Msty⁩: ⁨6⁩ تطبيقات ذكاء اصطناعي للمبتدئين",
+        "new": "أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين: 6 خيارات"
+      },
+      {
+        "field": "metaDescription",
+        "old": "10 دقائق كافية لتثبيت أي من هذه التطبيقات الستة بدون Python أو Docker. GPT4All وJan وAtomic Chat وMsty وAnythingLLM وLM Studio — مُختبَرة في 2026.",
+        "new": "6 تطبيقات ذكاء اصطناعي محلي بدون سطر أوامر أو Python أو Docker، مع مقارنة Atomic Chat وLM Studio — بحسب وثائق كل مطوّر، اطُّلع عليها في 2026-12-26."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "أفضل تطبيق يشغل لوكل ذكاء اصطناعي و يستخدم رام و بيسي حقي و يصير ذكي"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "de380f43-585c-41c4-b6f5-18e5f96f578c",
+    "slug": "/ja/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:40.887Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "初心者向けローカルAIアプリ6つ：ターミナルなし、すぐに使える",
+        "new": "ローカルAIアプリ初心者向け6選：ターミナル不要でダウンロードしてすぐ使える（2026）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "ターミナル不要でローカルAIを始める方法（2026年版）：初心者が実際に10分で使えた6アプリ完全レビュー",
+        "new": "ローカルAIアプリ初心者向け6選：ターミナル不要（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ターミナルコマンドなし、Pythonなし、Dockerなし。初心者が10分以内で導入できるローカルAIアプリを6つ厳選。実際の非技術ユーザーで動作検証。Windows・Mac・Linux対応。",
+        "new": "ターミナル・Python・Docker不要のローカルAIアプリを6つ厳選。Windows・Mac・Linux対応。各開発元のドキュメントに基づく（2026-12-26確認）。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "ローカルai アプリ",
+      "ローカルaiアプリ"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "9fffe918-0c93-456d-a5b8-36958a398c07",
+    "slug": "/zh/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:41.008Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "初学者本地AI应用6个：零终端，立即可用",
+        "new": "适合初学者的本地AI应用：6款无需终端即可使用（2026）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "无需终端的本地AI 2026：初学者零基础安装指南，精选6款应用实测，10分钟完成安装不接触命令行",
+        "new": "初学者本地AI应用：6款无需终端即可使用（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "零终端命令，无需Python，无需Docker。精选6款本地AI应用，零基础初学者可在10分钟内完成安装。已通过真实用户测试验证，兼容Windows、Mac和Linux。",
+        "new": "无需终端、Python和Docker，精选6款本地AI应用，兼容Windows、Mac和Linux。依据各开发者官方文档整理（2026-12-26查阅）。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d9225c82-0722-43d2-96bb-ba8720fb1607",
+    "slug": "/ko/power-local-llm/local-ai-app-non-technical-users",
+    "date": "2026-12-26T20:27:41.129Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "비전문가를 위한 로컬 AI: 터미널 없이 바로 작동하는 앱 6가지",
+        "new": "로컬 AI 프로그램 추천: 터미널 없이 쓰는 앱 6가지 (2026)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "터미널 없이 작동하는 로컬 AI 앱 6가지 (2026)",
+        "new": "로컬 AI 앱 추천: 터미널 없이 쓰는 쉬운 앱 6가지"
+      },
+      {
+        "field": "metaDescription",
+        "old": "터미널 없음, Python 없음, Docker 없음: 비전문가도 10분 안에 설치할 수 있는 로컬 AI 앱 6가지. 2026년 실제 초보자와 함께 테스트 완료.",
+        "new": "터미널·Python·Docker 없이 쓰는 로컬 AI 프로그램 6가지: 비전문가를 위한 추천, 각 개발사 문서를 기준으로 했습니다(2026-12-26 확인)."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: non-technical users page re-aimed at beginner searches; new title, seoTitle and meta in 9 locales; EN meta no longer claims a test with real beginners",
+    "queries": [
+      "오프라인 ai 추천",
+      "로컬 ai 프로그램"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "980d5353-345b-4d59-ace2-495174e4992f",
+    "slug": "/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.252Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local AI Apps With Built-In RAG: Chat With Your Files (No Setup)",
+        "new": "Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Built-In RAG Apps 2026: Chat With PDFs Locally, No Setup",
+        "new": "Best Built-In RAG Apps: Chat With PDFs Locally, No Python"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chat with PDFs and spreadsheets on your own computer: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. No Python needed.",
+        "new": "Best local AI apps with built-in RAG: AnythingLLM, LM Studio and Jan compared on file types, OCR, privacy and licenses. Chat with your PDFs, no Python."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "local ai chat with pdf",
+      "built-in rag app",
+      "lm studio rag",
+      "jan ai rag"
+    ],
+    "baseline": {
+      "position": 8.8,
+      "impressions": 1623,
+      "clicks": 10,
+      "ctr": 0.0061614294516327784,
+      "period": "28d (pulled 2026-12-26)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9b04ef63-ad21-4f4e-b3ce-00dd7bc1ab8c",
+    "slug": "/de/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.375Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Lokale KI-Apps mit integriertem RAG: Chat mit Ihren Dateien (ohne Setup)",
+        "new": "Beste lokale KI-Apps mit integriertem RAG: 3 Empfehlungen zum Chatten mit Ihren Dateien"
+      },
+      {
+        "field": "seoTitle",
+        "old": "PDFs lokal chatten 2026: Integriertes RAG, keine Vektor-DB",
+        "new": "Beste RAG-Apps: PDFs lokal chatten, ohne Vektor-DB"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Mit PDFs und Tabellen auf dem eigenen Rechner chatten: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz.",
+        "new": "Beste lokale KI-Apps mit integriertem RAG: AnythingLLM, LM Studio und Jan im Vergleich bei Dateiformaten, OCR, Datenschutz und Lizenz. Ohne Python."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f40b338d-2529-4298-8205-d7ae730656ce",
+    "slug": "/fr/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.495Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Applications IA locales avec RAG intégré : Discutez avec vos fichiers (sans configuration)",
+        "new": "Meilleures applications d’IA locale avec RAG intégré : 3 choix pour discuter avec vos fichiers"
+      },
+      {
+        "field": "seoTitle",
+        "old": "RAG intégré 2026 : chat PDF local sans base vectorielle",
+        "new": "Meilleures applis avec RAG intégré : chat PDF en local"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Discutez avec vos PDF et tableurs sur votre ordinateur : AnythingLLM, LM Studio et Jan comparés sur les formats, l’OCR, la confidentialité et les licences.",
+        "new": "Meilleures applications d’IA locale avec RAG intégré : AnythingLLM, LM Studio et Jan comparés (formats, OCR, confidentialité, licences). Sans Python."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "34bcc785-2ae2-42dc-8047-309a2aeb2f55",
+    "slug": "/es/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.616Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Apps de IA local con RAG integrado: Chatea con tus archivos (sin configuración)",
+        "new": "Mejores apps de IA local con RAG integrado: 3 opciones para chatear con tus archivos"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Apps con RAG integrado 2026: chat con PDFs sin BD vectorial",
+        "new": "Mejores apps con RAG integrado: chatea con tus PDFs"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Chatea con PDFs y hojas de cálculo en tu equipo: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Sin Python.",
+        "new": "Mejores apps de IA local con RAG integrado: AnythingLLM, LM Studio y Jan comparados en formatos, OCR, privacidad y licencias. Chatea con PDFs sin Python."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "a0dcb577-7ec0-4268-8685-ad7ae5367efa",
+    "slug": "/pt/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.740Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Apps de IA local com RAG integrado: Converse com seus arquivos (sem configuração)",
+        "new": "Melhores apps de IA local com RAG integrado: 3 opções para conversar com seus arquivos"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Apps com RAG integrado 2026: chat com PDFs sem BD vetorial",
+        "new": "Melhores apps com RAG integrado: converse com seus PDFs"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Converse com PDFs e planilhas no seu computador: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Sem Python.",
+        "new": "Melhores apps de IA local com RAG integrado: AnythingLLM, LM Studio e Jan comparados em formatos, OCR, privacidade e licenças. Chat com PDFs sem Python."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3de0755f-87f6-4b73-97a1-ff2837ea1082",
+    "slug": "/ar/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.861Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: تحدّث مع ملفاتك (بدون إعداد)",
+        "new": "أفضل تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: 3 اختيارات للدردشة مع ملفاتك (بلا Python)"
+      },
+      {
+        "field": "seoTitle",
+        "old": "RAG مدمج 2026: دردشة مع PDF محلياً بدون إعداد",
+        "new": "أفضل تطبيقات RAG المدمج: دردشة مع PDF محليًا بلا Python"
+      },
+      {
+        "field": "metaDescription",
+        "old": "تحدّث مع ملفات PDF والجداول على جهازك: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص.",
+        "new": "أفضل تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج: مقارنة AnythingLLM وLM Studio وJan في صيغ الملفات والتعرف الضوئي والخصوصية والتراخيص. بلا Python."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8c3f5c24-0b69-47fb-9567-d06439fcb0e1",
+    "slug": "/ja/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:41.980Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカルAIアプリ（内蔵RAG対応）：ファイルとチャット（セットアップ不要）",
+        "new": "内蔵RAG対応のローカルAIアプリおすすめ3選：ファイルとチャット（ベクトルDB不要）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "RAG内蔵アプリ2026：AnythingLLM・Jan・LM Studio比較",
+        "new": "内蔵RAGアプリおすすめ3選：ローカルでPDFチャット"
+      },
+      {
+        "field": "metaDescription",
+        "old": "無料で始めるローカルRAG。AnythingLLMデスクトップ版、Jan、LM Studioを対応ファイル形式・OCR・プライバシー・ライセンスで比較。Python不要です。",
+        "new": "内蔵RAG対応のローカルAIアプリおすすめ3選。AnythingLLM、Jan、LM Studioを対応形式・OCR・プライバシー・ライセンスで比較。PDFとチャット、Python不要です。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "87e36d4c-e749-47e3-bd21-48309062ae87",
+    "slug": "/zh/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:42.100Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "内置RAG的本地AI应用：与文件聊天（无需配置）",
+        "new": "内置RAG的本地AI应用推荐：3款可与文件聊天的应用（无需向量数据库）"
+      },
+      {
+        "field": "seoTitle",
+        "old": "内置RAG应用2026：AnythingLLM、LM Studio、Jan对比",
+        "new": "内置RAG应用推荐3款：本地与PDF对话，无需向量数据库"
+      },
+      {
+        "field": "metaDescription",
+        "old": "在自己的电脑上与PDF和表格对话：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。无需向量数据库和Python。",
+        "new": "推荐3款内置RAG的本地AI应用：从文件格式、OCR、隐私和许可证对比AnythingLLM、LM Studio与Jan。在自己的电脑上与PDF对话，无需Python。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "8d52c73f-e7c7-4b90-9a3e-016c5cbad86d",
+    "slug": "/ko/power-local-llm/local-ai-app-with-built-in-rag",
+    "date": "2026-12-26T20:27:42.221Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "내장 RAG가 있는 로컬 AI 앱: 설정 없이 파일과 대화하기",
+        "new": "내장 RAG 로컬 AI 앱 추천 3선: 벡터 DB 없이 파일과 대화하기"
+      },
+      {
+        "field": "seoTitle",
+        "old": "내장 RAG 앱 2026: 벡터 DB 없이 PDF 채팅",
+        "new": "내장 RAG 앱 추천 3선: 벡터 DB 없이 PDF 채팅"
+      },
+      {
+        "field": "metaDescription",
+        "old": "내 PC에서 PDF·스프레드시트와 대화하기: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python이 필요 없습니다.",
+        "new": "내장 RAG 로컬 AI 앱 3선: AnythingLLM, LM Studio, Jan의 지원 형식, OCR, 개인정보, 라이선스를 비교합니다. Python 없이 PDF와 대화합니다."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: built-in RAG list retitled as a Best list with 3 picks, 'No Setup' removed from titles (downloads are needed); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "62b87236-9a23-4533-8b43-7001a8e2faa8",
+    "slug": "/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:42.344Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
+        "new": "Best Local RAG Tools: 10 Picks for Chat Apps, Frameworks and Vector Databases"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local RAG Tools 2026: 10 Open-Source Options",
+        "new": "Best Local RAG Tools: 10 Picks, Licences and Setup Code"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compare 10 open-source local RAG tools: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain and vector databases, with licences and setup code.",
+        "new": "Best local RAG tools: 10 picks compared, from Open WebUI and AnythingLLM to LlamaIndex, LangChain, Haystack and vector databases, with licences and code."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "queries": [
+      "best local rag",
+      "rag tools",
+      "local rag",
+      "local llm rag"
+    ],
+    "baseline": {
+      "position": 10.1,
+      "impressions": 2629,
+      "clicks": 21,
+      "ctr": 0.00798782807151008,
+      "period": "28d (pulled 2026-12-26)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b61f557a-92da-4cd8-95bf-0894e18435f6",
+    "slug": "/de/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:42.464Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Die besten lokalen RAG-Tools 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken",
+        "new": "Beste lokale RAG-Tools: 10 Empfehlungen für Chat-Apps, Frameworks und Vektordatenbanken"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Beste lokale RAG-Tools 2026: 10 Open-Source-Optionen",
+        "new": "Beste lokale RAG-Tools: 10 Empfehlungen, Lizenzen, Code"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Zehn Open-Source-Tools für lokales RAG im Vergleich: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain und Vektordatenbanken mit Lizenzen und Code.",
+        "new": "Beste lokale RAG-Tools: 10 Empfehlungen im Vergleich, von Open WebUI und AnythingLLM bis LlamaIndex, Haystack und Vektordatenbanken, mit Lizenzen."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "033e4e7c-b2d8-4f8c-abee-89adfbcfe35c",
+    "slug": "/fr/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:42.587Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleurs outils RAG locaux en 2026 : Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles",
+        "new": "Meilleurs outils de RAG local : 10 choix pour applis de chat, frameworks et bases vectorielles"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Meilleurs outils RAG locaux 2026 : 10 options open source",
+        "new": "Meilleurs outils de RAG local : 10 choix, licences, code"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Comparez 10 outils RAG locaux open source : Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain et bases vectorielles, avec licences et code.",
+        "new": "Meilleurs outils de RAG local : 10 choix comparés, d’Open WebUI et AnythingLLM à LlamaIndex, Haystack et aux bases vectorielles, avec licences et code."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "06edcc5b-af8e-48a5-a263-6422f2f22a34",
+    "slug": "/es/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:42.708Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Mejores herramientas RAG locales en 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain y bases de datos vectoriales",
+        "new": "Mejores herramientas de RAG local: 10 opciones para apps de chat, frameworks y bases vectoriales"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Mejores herramientas RAG locales 2026: 10 opciones",
+        "new": "Mejores herramientas de RAG local: 10 opciones y licencias"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compara 10 herramientas RAG locales de código abierto: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain y bases vectoriales, con licencias y código.",
+        "new": "Mejores herramientas de RAG local: 10 opciones comparadas, de Open WebUI y AnythingLLM a LlamaIndex, Haystack y bases vectoriales, con licencias."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "548b886c-b44c-46e7-8cb9-8dfec1cafe69",
+    "slug": "/pt/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:42.828Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Melhores ferramentas de RAG local em 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain e bancos de dados vetoriais",
+        "new": "Melhores ferramentas de RAG local: 10 opções para apps de chat, frameworks e bancos vetoriais"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Melhores ferramentas de RAG local 2026: 10 opções",
+        "new": "Melhores ferramentas de RAG local: 10 opções e licenças"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compare 10 ferramentas de RAG local de código aberto: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain e bancos vetoriais, com licenças e código.",
+        "new": "Melhores ferramentas de RAG local: 10 opções comparadas, do Open WebUI e AnythingLLM ao LlamaIndex, LangChain, Haystack e bancos vetoriais, com licenças."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "dc6bb80d-7d4d-4967-a9fe-2684554c4fc1",
+    "slug": "/ar/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:42.948Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "أفضل أدوات RAG المحلية في 2026: Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية",
+        "new": "أفضل أدوات RAG المحلية: 10 اختيارات لتطبيقات الدردشة والأطر وقواعد البيانات المتجهية"
+      },
+      {
+        "field": "seoTitle",
+        "old": "أدوات RAG المحلية 2026: 10 خيارات مفتوحة المصدر",
+        "new": "أفضل أدوات RAG المحلية: 10 اختيارات مع التراخيص"
+      },
+      {
+        "field": "metaDescription",
+        "old": "قارن 10 أدوات RAG محلية مفتوحة المصدر: Open WebUI وAnythingLLM وRAGFlow وLlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص وشيفرة الإعداد.",
+        "new": "أفضل أدوات RAG المحلية: مقارنة 10 اختيارات من Open WebUI وAnythingLLM إلى LlamaIndex وLangChain وقواعد البيانات المتجهية مع التراخيص والأكواد."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0c7a1311-9420-463e-8392-faf429699900",
+    "slug": "/ja/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:43.068Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年版ローカルRAGツール比較：Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルDB",
+        "new": "ローカルRAGツールおすすめ10選：チャットアプリ・フレームワーク・ベクトルDBを比較"
+      },
+      {
+        "field": "seoTitle",
+        "old": "ローカルRAGツール比較2026：OSS 10選",
+        "new": "ローカルRAGツール比較・おすすめ10選：ライセンスとコード"
+      },
+      {
+        "field": "metaDescription",
+        "old": "オープンソースのローカルRAGツール10種を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。",
+        "new": "ローカルRAGツールのおすすめ10選を比較：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、ベクトルDB。ライセンスとセットアップコード付き。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "9e9dc698-5953-4f9d-ba1e-bc432756f521",
+    "slug": "/zh/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:43.188Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年本地RAG工具对比：Open WebUI、AnythingLLM、LlamaIndex、LangChain与向量数据库",
+        "new": "本地RAG工具推荐：10款聊天应用、框架与向量数据库对比"
+      },
+      {
+        "field": "seoTitle",
+        "old": "本地RAG工具对比2026：10个开源方案与许可证",
+        "new": "本地RAG工具推荐：10个方案、许可证与部署代码"
+      },
+      {
+        "field": "metaDescription",
+        "old": "对比10个开源本地RAG工具：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain与向量数据库，含许可证与部署代码。",
+        "new": "本地RAG工具推荐，对比10个方案：Open WebUI、AnythingLLM、RAGFlow、LlamaIndex、LangChain、Haystack与向量数据库，含许可证与部署代码。"
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ad76be9f-7b41-4098-afb4-fd9073e23808",
+    "slug": "/ko/local-llms/best-local-rag-tools",
+    "date": "2026-12-26T20:27:43.309Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026년 로컬 RAG 도구 비교: Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 DB",
+        "new": "로컬 RAG 도구 추천 10선: 채팅 앱, 프레임워크, 벡터 DB 비교"
+      },
+      {
+        "field": "seoTitle",
+        "old": "로컬 RAG 도구 비교 2026: 오픈소스 10선 정리",
+        "new": "로컬 RAG 도구 추천 10선: 라이선스와 설정 코드"
+      },
+      {
+        "field": "metaDescription",
+        "old": "오픈소스 로컬 RAG 도구 10종 비교: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드 포함.",
+        "new": "로컬 RAG 도구 추천 10선 비교: Open WebUI, AnythingLLM, RAGFlow, LlamaIndex, LangChain, 벡터 DB. 라이선스와 설정 코드를 함께 정리했습니다."
+      }
+    ],
+    "reason": "Lists fix-first 2026-12-26: RAG tools list retitled as a Best list (10 picks); new title, seoTitle and meta in 9 locales",
+    "baseline": null,
+    "deployedAt": null
   }
 ]
