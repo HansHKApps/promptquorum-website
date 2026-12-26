@@ -246,7 +246,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: 'Use Case 2: Private RAG Document Q&A Server',
         content: 'Stack: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. All running on Mac Mini, accessible via LAN. Use cases: family documents, legal contracts, technical manuals, recipe library, medical records, research papers. Inference and search run on the Mac mini on your own network; individual tools can still check for updates.',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Index documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
@@ -638,7 +638,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: 'Anwendungsfall 2: Privater RAG-Dokumenten-Q&A-Server',
         content: 'Stack: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. Alles auf dem Mac Mini, über das Heimnetz erreichbar. Anwendungsfälle: Familiendokumente, Verträge, technische Handbücher, Rezeptbibliothek, medizinische Unterlagen, wissenschaftliche Arbeiten. Inferenz und Suche laufen auf dem Mac Mini in Ihrem eigenen Netzwerk; einzelne Tools können weiterhin nach Updates suchen.',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Dokumente indizieren (Python)
 from langchain_community.embeddings import OllamaEmbeddings
@@ -1032,7 +1032,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: 'Cas d\'usage 2 : Serveur RAG pour documents privés',
         content: 'Stack : Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. Tout fonctionne sur le Mac Mini, accessible via le réseau local. Cas d\'usage : documents familiaux, contrats, manuels techniques, recettes, dossiers médicaux, articles de recherche. L\'inférence et la recherche s\'exécutent sur le Mac Mini, dans votre propre réseau ; certains outils peuvent tout de même rechercher des mises à jour.',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Indexer des documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
@@ -1424,7 +1424,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: 'ユースケース2：プライベートRAGドキュメントQ&Aサーバー',
         content: 'スタック：Ollama（Llama 3.1 8B）+ nomic-embed-text + ChromaDB。すべてMac Mini上で動作し、LAN経由でアクセス可能。用途：家族の書類、法的契約書、技術マニュアル、レシピライブラリ、医療記録、研究論文。推論と検索はMac Mini上で自分のネットワーク内で実行されます。ただし、個々のツールがアップデートを確認する場合があります。',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # ドキュメントのインデックス作成（Python）
 from langchain_community.embeddings import OllamaEmbeddings
@@ -1816,7 +1816,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: '场景二：私有RAG文档问答服务器',
         content: '技术栈：Ollama（Llama 3.1 8B）+ nomic-embed-text + ChromaDB。全部运行在Mac Mini上，通过LAN访问。用途：家庭文档、法律合同、技术手册、食谱库、医疗记录、研究论文。推理和搜索在你自己网络内的Mac Mini上运行；个别工具仍可能检查更新。',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # 索引文档（Python）
 from langchain_community.embeddings import OllamaEmbeddings
@@ -2210,7 +2210,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: 'Caso de uso 2: Servidor privado de preguntas y respuestas sobre documentos con RAG',
         content: 'Pila: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. Todo ejecutándose en el Mac Mini, accesible desde la LAN. Casos de uso: documentos familiares, contratos legales, manuales técnicos, biblioteca de recetas, historial médico, artículos de investigación. La inferencia y la búsqueda se ejecutan en el Mac Mini dentro de tu propia red; algunas herramientas aún pueden buscar actualizaciones.',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Index documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
@@ -2617,7 +2617,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: 'حالة الاستخدام 2: خادم خاص للأسئلة والأجوبة على المستندات باستخدام RAG',
         content: 'المنظومة: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. كل شيء يعمل على Mac Mini، يمكن الوصول إليه من الشبكة المحلية LAN. حالات الاستخدام: مستندات عائلية، عقود قانونية، أدلة تقنية، مكتبة وصفات، سجلات طبية، أوراق بحثية. يعمل الاستدلال والبحث على Mac Mini داخل شبكتك الخاصة؛ وقد تتحقق بعض الأدوات من التحديثات مع ذلك.',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # Index documents (Python)
 from langchain_community.embeddings import OllamaEmbeddings
@@ -3234,7 +3234,7 @@ cloudflared tunnel run ai-server
         id: 'usecases-rag',
         title: '사용 사례 2: 개인 정보 보호 RAG 문서 Q&A 서버',
         content: '스택: Ollama (Llama 3.1 8B) + nomic-embed-text + ChromaDB. 모두 Mac Mini에서 실행되며 LAN을 통해 접근 가능합니다. 사용 사례: 가족 문서, 법률 계약서, 기술 매뉴얼, 레시피 라이브러리, 의료 기록, 연구 논문. 추론과 검색은 사용자의 네트워크 안에 있는 Mac Mini에서 실행되며, 일부 도구는 여전히 업데이트를 확인할 수 있습니다.',
-# pip install langchain-community langchain-text-splitters chromadb pypdf
+        codeBlock: `# pip install langchain-community langchain-text-splitters chromadb pypdf
 
 # 문서 인덱싱 (Python)
 from langchain_community.embeddings import OllamaEmbeddings

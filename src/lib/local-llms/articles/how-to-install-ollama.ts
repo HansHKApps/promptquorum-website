@@ -258,9 +258,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'Troubleshooting Common Ollama Installation Issues',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-en.webp',
-          imageAlt: 'Table of five common Ollama installation errors and the fix command for each',
-          imageCaption: 'Reference table of 5 common Ollama installation errors -- service not running, stalled 2-47 GB downloads, out-of-memory errors, undetected GPUs, and prompts truncated at 4096 tokens -- each mapped to its fix command.',
           faqs: [
             { q: 'Ollama says "could not connect to ollama app, is it running?"', a: 'Ollama is not running as a background service. On macOS: open the Ollama app from Applications. On Linux: run `systemctl start ollama` or `ollama serve` in a terminal. On Windows: launch Ollama from the Start menu.' },
             { q: 'The model download is very slow or stalled', a: 'Model downloads are large (2-47 GB). If the download stalls, press Ctrl+C and re-run `ollama pull <model>` -- Ollama resumes partial downloads. For faster downloads, use a wired connection instead of Wi-Fi.' },
@@ -601,9 +598,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'Solución de problemas comunes de instalación de Ollama',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-es.webp',
-          imageAlt: 'Tabla de cinco errores comunes al instalar Ollama y el comando que corrige cada uno',
-          imageCaption: 'Tabla de referencia de 5 errores comunes al instalar Ollama -- servicio inactivo, descargas de 2-47 GB detenidas, errores de memoria insuficiente, GPUs no detectadas y prompts truncados a 4096 tokens -- cada uno con su comando de solución.',
           faqs: [
             { q: 'Ollama dice "could not connect to ollama app, is it running?"', a: 'Ollama no se está ejecutando como servicio en segundo plano. En macOS: abre la app de Ollama desde Aplicaciones. En Linux: ejecuta `systemctl start ollama` o `ollama serve` en un terminal. En Windows: abre Ollama desde el menú Inicio.' },
             { q: 'La descarga del modelo es muy lenta o se ha detenido', a: 'Las descargas de modelos son grandes (2-47 GB). Si la descarga se detiene, pulsa Ctrl+C y vuelve a ejecutar `ollama pull <model>` -- Ollama reanuda las descargas parciales. Para descargas más rápidas, usa una conexión por cable en lugar de Wi-Fi.' },
@@ -951,9 +945,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'حل مشكلات تثبيت Ollama الشائعة',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-ar.webp',
-          imageAlt: 'جدول بخمسة أخطاء شائعة عند تثبيت Ollama وأمر الإصلاح لكل منها',
-          imageCaption: 'جدول مرجعي لـ 5 أخطاء شائعة عند تثبيت Ollama -- خدمة غير نشطة، توقف تنزيلات 2-47 جيجابايت، أخطاء نفاد الذاكرة، عدم اكتشاف GPU، واقتطاع الطلبات عند 4096 رمزاً -- مع أمر الحل لكل منها.',
           faqs: [
             { q: 'يقول Ollama "could not connect to ollama app, is it running?"', a: 'لا يعمل Ollama كخدمة في الخلفية. على macOS: افتح تطبيق Ollama من التطبيقات. على Linux: شغّل `systemctl start ollama` أو `ollama serve` في طرفية. على Windows: افتح Ollama من قائمة ابدأ.' },
             { q: 'تنزيل النموذج بطيء جدًا أو توقّف', a: 'تنزيلات النماذج كبيرة (2-47 GB). إذا توقّف التنزيل، اضغط Ctrl+C وأعد تشغيل `ollama pull <model>` -- يستأنف Ollama التنزيلات الجزئية. وللتنزيلات الأسرع، استخدم اتصالًا سلكيًا بدلًا من Wi-Fi.' },
@@ -1299,9 +1290,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'Solução de problemas comuns na instalação do Ollama',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-pt.webp',
-          imageAlt: 'Tabela com cinco erros comuns de instalação do Ollama e o comando que corrige cada um',
-          imageCaption: 'Tabela de referência com 5 erros comuns na instalação do Ollama -- serviço parado, downloads de 2-47 GB travados, erros de memória insuficiente, GPUs não detectadas e prompts truncados em 4096 tokens -- cada um com o comando de solução.',
           faqs: [
             {
               q: 'O Ollama mostra "could not connect to ollama app, is it running?"',
@@ -1674,9 +1662,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'Wie behebe ich häufige Probleme bei der Installation von Ollama?',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-de.webp',
-          imageAlt: 'Tabelle mit fünf häufigen Fehlern bei der Ollama-Installation und dem jeweiligen Befehl',
-          imageCaption: 'Referenztabelle mit 5 häufigen Ollama-Installationsfehlern -- Dienst läuft nicht, gestoppte 2-47 GB Downloads, Speicherfehler, nicht erkannte GPUs und bei 4096 Tokens abgeschnittene Prompts -- jeweils mit passendem Fix-Befehl.',
           faqs: [
             {
               q: 'Ollama sagt „could not connect to ollama app, is it running?" (Fehler: Keine Verbindung zur Ollama-App möglich. Läuft sie?)',
@@ -2118,9 +2103,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'Comment résoudre les problèmes courants d\'installation d\'Ollama ?',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-fr.webp',
-          imageAlt: 'Tableau de cinq erreurs courantes d\'installation d\'Ollama et la commande qui corrige chacune',
-          imageCaption: 'Tableau de référence de 5 erreurs courantes d\'installation d\'Ollama -- service inactif, téléchargements de 2-47 Go bloqués, erreurs de mémoire insuffisante, GPU non détectés et prompts tronqués à 4096 tokens -- chacune avec sa commande de correction.',
           faqs: [
             {
               q: 'Ollama dit « could not connect to ollama app, is it running? » (impossible de se connecter à l\'application Ollama, fonctionne-t-elle ?)',
@@ -2531,9 +2513,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: 'Ollama インストール時の一般的な問題をトラブルシューティングするにはどうすればよいですか？',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-ja.webp',
-          imageAlt: 'Ollamaのインストールでよくある5つのエラーと修正コマンドの表',
-          imageCaption: 'Ollama インストールでよくある5つのエラーのリファレンステーブル -- サービス未起動、2〜47GBのダウンロード停止、メモリ不足エラー、GPU未検出、4096トークンでのプロンプト切り捨て -- それぞれに対応する修正コマンド付き。',
           faqs: [
             {
               q: 'Ollama が「could not connect to ollama app, is it running?」（Ollama アプリに接続できません。実行していますか？）と表示',
@@ -2976,9 +2955,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: '如何解决 Ollama 安装中的常见问题？',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-zh.webp',
-          imageAlt: 'Ollama安装中五个常见错误及其修复命令对照表',
-          imageCaption: '5 个常见 Ollama 安装错误参考表 -- 服务未运行、2-47GB 下载停滞、内存不足错误、GPU 未检测到、提示词在 4096 tokens 处被截断 -- 每项均附带修复命令。',
           faqs: [
             {
               q: 'Ollama 说"could not connect to ollama app, is it running?"（无法连接到 ollama 应用程序，是否正在运行？）',
@@ -3409,9 +3385,6 @@ schema: {
         troubleshooting: {
           id: 'troubleshooting',
           title: '일반적인 Ollama 설치 문제 해결',
-          image: '/images/how-to-install-ollama-troubleshooting-table-hero-ko.webp',
-          imageAlt: 'Ollama 설치 시 흔한 오류 5가지와 수정 명령어 표',
-          imageCaption: 'Ollama 설치 시 흔한 5가지 오류 참조표 -- 서비스 미실행, 2-47GB 다운로드 멈춤, 메모리 부족 오류, GPU 미감지, 4096 토큰에서 프롬프트 잘림 -- 각각의 해결 명령 포함.',
           faqs: [
             { q: 'Ollama에서 "could not connect to ollama app, is it running?"이라고 표시됩니다', a: 'Ollama가 백그라운드 서비스로 실행되고 있지 않습니다. macOS에서는 응용 프로그램에서 Ollama 앱을 여십시오. Linux에서는 `systemctl start ollama` 또는 터미널에서 `ollama serve`를 실행하십시오. Windows에서는 시작 메뉴에서 Ollama를 실행하십시오.' },
             { q: '모델 다운로드가 매우 느리거나 멈춥니다', a: '모델 다운로드 크기가 큽니다(2~47 GB). 다운로드가 멈추면 Ctrl+C를 누르고 `ollama pull <model>`을 다시 실행하십시오 -- Ollama가 부분 다운로드를 재개합니다. 더 빠른 다운로드를 위해 Wi-Fi 대신 유선 연결을 사용하십시오.' },

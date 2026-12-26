@@ -65,3 +65,10 @@ F0318 SKIPPED: held page (only HIGH findings fixed)
 
 /power-local-llm/best-local-llm-ide-plugins-2026: page is dropped from the refresh test (HIGH findings F0308-F0311 were edited).
 dateModified was not moved on any page of this packet (check:claims not completed).
+
+## Round 2 (2026-12-26, after check-p5.md)
+
+- Fixed: mac-mini parse break (8 codeBlock openings), F0289 library links (ko/ar included), F0302 gemma2 wording (9 locales), F0309/F0310 and the other wrong picture references (references removed, files kept).
+- Also fixed in top-open-source-models-ollama: Kimi K2.6 line said or implied it runs on consumer hardware (ES/DE/KO/AR); now says cloud tag only in all locales.
+- Correction: the round 1 "0 type errors" note was wrong. tsc had run out of memory. With an 8 GB heap the only errors are two old ones in scripts/test-mcp-spec.ts.
+- dateModified unchanged.
