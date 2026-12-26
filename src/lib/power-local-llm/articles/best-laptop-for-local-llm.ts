@@ -389,8 +389,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32 GB+ — 13B with heavy multitasking, or larger models:** comfortable for 13B alongside other apps, and the entry point for stepping beyond 13B.',
           '**Large MacBook Pro unified memory — biggest portable models:** because the GPU shares the full memory pool, a high-memory MacBook Pro fits models well beyond a 16 GB Windows laptop.',
           '**Use 8 GB if** 7B models cover your work; **choose 16 GB+ if** you want 13B models or run a browser and editor alongside inference.',
-          '**6 GB VRAM (e.g. RTX 3050 laptop):** fits 7B models at Q4_K_M (~4.5 GB needed) — barely. System RAM (DDR4) does not extend VRAM; CUDA cannot use it for model weights. 13B models (need ~9 GB VRAM) will not load at any quantization.',
-          '**8 GB VRAM (RTX 5070 laptop, earlier RTX 4060 laptop):** fits any 7B model comfortably. 13B at Q4_K_M needs ~9 GB and will not fit. The practical VRAM floor for a no-frustration Windows gaming laptop AI setup.',
+          '**6 GB VRAM (e.g. RTX 3050 laptop):** fits 7B models at Q4_K_M (~4.5 GB needed) — barely. System RAM (DDR4) does not add VRAM. 13B models (about 9 GB at Q4_K_M) will not fit fully in 6 GB VRAM; Ollama and llama.cpp can spill the rest to system RAM, but they then run much slower.',
+          '**8 GB VRAM (RTX 5070 laptop, earlier RTX 4060 laptop):** fits any 7B model comfortably. 13B at Q4_K_M needs ~9 GB and will not fit fully; the overflow runs from system RAM and is much slower. The practical VRAM floor for a no-frustration Windows gaming laptop AI setup.',
           '**12–16 GB VRAM (RTX 5070 Ti 12 GB, RTX 5080 16 GB):** 13B models fit comfortably; roughly 30B is possible at aggressive quantization.',
           '**24 GB VRAM (RTX 5090 laptop):** the largest VRAM on any laptop GPU — fits models up to roughly 32B at Q4_K_M, but the whole laptop is heavy, expensive and still loses a large share of its speed on battery.',
           '**Mixture-of-experts models (about 21-22 GB at Q4):** a model such as Qwen3.6-35B-A3B has a Q4_K_M file of roughly 21-22 GB, so plan for 24 GB of VRAM or unified memory at a short context and about 32 GB for headroom (third-party calculators; estimates, not Qwen figures). That is too much for a 16 GB laptop; a 24 GB RTX 5090 laptop is borderline, and a Mac or RTX Spark laptop with 48 GB or more of unified memory fits it comfortably (32 GB is tight once the context grows).',
@@ -408,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'If you already own a gaming laptop: your GPU\'s VRAM is the binding limit, not your system RAM. An RTX 3050 laptop almost always has 6 GB VRAM — enough for 7B models, not 13B. Open Task Manager → Performance → GPU to see your VRAM. System RAM (DDR4) cannot be used as VRAM for CUDA inference.',
+            text: 'If you already own a gaming laptop: your GPU\'s VRAM is the binding limit, not your system RAM. An RTX 3050 laptop almost always has 6 GB VRAM — enough for 7B models, not 13B. Open Task Manager → Performance → GPU to see your VRAM. A model that does not fit in VRAM can spill into system RAM (DDR4), but it then runs much slower.',
           },
         ],
       },
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What limits tokens per second on a laptop?',
-            a: 'Mostly memory bandwidth. Generating each token reads the active model weights from memory once, so the speed is capped at roughly the memory bandwidth divided by the model file size. As arithmetic, a 40 GB model file tops out near 15 tok/s on 614 GB/s (M5 Max) and near 4 tok/s on 170 GB/s (M6); real speeds are lower. That is why high-bandwidth memory and mixture-of-experts models, which read only their active experts per token, matter more than raw GPU compute.',
+            a: 'Mostly memory bandwidth. Generating each token reads the active model weights from memory once, so the speed is capped at roughly the memory bandwidth divided by the model file size. As arithmetic, a 20 GB model file tops out near 31 tok/s on 614 GB/s (M5 Max) and near 8.5 tok/s on 170 GB/s (M6); real speeds are lower. That is why high-bandwidth memory and mixture-of-experts models, which read only their active experts per token, matter more than raw GPU compute.',
           },
           {
             q: 'Does a longer context window use more memory on a laptop?',
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was begrenzt die Tokens pro Sekunde bei einem Laptop?',
-            a: 'Vor allem die Speicherbandbreite. Für jedes erzeugte Token werden die aktiven Modellgewichte einmal aus dem Speicher gelesen, daher ist die Geschwindigkeit grob auf die Speicherbandbreite geteilt durch die Modelldateigröße begrenzt. Rechnerisch erreicht eine 40-GB-Modelldatei höchstens etwa 15 Tok/s bei 614 GB/s (M5 Max) und etwa 4 Tok/s bei 170 GB/s (M6); reale Werte liegen darunter. Deshalb zählen Speicher mit hoher Bandbreite und Mixture-of-Experts-Modelle, die pro Token nur ihre aktiven Experten lesen, mehr als reine GPU-Rechenleistung.',
+            a: 'Vor allem die Speicherbandbreite. Für jedes erzeugte Token werden die aktiven Modellgewichte einmal aus dem Speicher gelesen, daher ist die Geschwindigkeit grob auf die Speicherbandbreite geteilt durch die Modelldateigröße begrenzt. Rechnerisch erreicht eine 20-GB-Modelldatei höchstens etwa 31 Tok/s bei 614 GB/s (M5 Max) und etwa 8,5 Tok/s bei 170 GB/s (M6); reale Werte liegen darunter. Deshalb zählen Speicher mit hoher Bandbreite und Mixture-of-Experts-Modelle, die pro Token nur ihre aktiven Experten lesen, mehr als reine GPU-Rechenleistung.',
           },
           {
             q: 'Braucht ein längeres Kontextfenster auf dem Laptop mehr Speicher?',
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qu\'est-ce qui limite les tokens par seconde sur un portable ?',
-            a: 'Surtout la bande passante mémoire. Pour chaque token généré, les poids actifs du modèle sont lus une fois en mémoire ; la vitesse est donc plafonnée à peu près à la bande passante divisée par la taille du fichier du modèle. En calcul, un fichier de 40 Go plafonne vers 15 tok/s à 614 Go/s (M5 Max) et vers 4 tok/s à 170 Go/s (M6) ; les vitesses réelles sont inférieures. C\'est pourquoi une mémoire à forte bande passante et les modèles à mélange d\'experts, qui ne lisent que leurs experts actifs par token, comptent plus que la puissance de calcul brute du GPU.',
+            a: 'Surtout la bande passante mémoire. Pour chaque token généré, les poids actifs du modèle sont lus une fois en mémoire ; la vitesse est donc plafonnée à peu près à la bande passante divisée par la taille du fichier du modèle. En calcul, un fichier de 20 Go plafonne vers 31 tok/s à 614 Go/s (M5 Max) et vers 8,5 tok/s à 170 Go/s (M6) ; les vitesses réelles sont inférieures. C\'est pourquoi une mémoire à forte bande passante et les modèles à mélange d\'experts, qui ne lisent que leurs experts actifs par token, comptent plus que la puissance de calcul brute du GPU.',
           },
           {
             q: 'Une fenêtre de contexte plus longue consomme-t-elle plus de mémoire sur un portable ?',
@@ -2328,7 +2328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ノートPCで1秒あたりのトークン数を決めるものは何ですか？',
-            a: '主にメモリ帯域幅です。1トークンを生成するたびに、アクティブなモデルの重みをメモリから1回読み込むため、速度はおおむねメモリ帯域幅÷モデルのファイルサイズで頭打ちになります。計算上、40 GBのモデルファイルは614 GB/s（M5 Max）で約15 tok/s、170 GB/s（M6）で約4 tok/sが上限で、実際の速度はそれより低くなります。そのため、GPUの演算性能そのものよりも、高帯域のメモリや、トークンごとにアクティブなエキスパートだけを読むMixture-of-Expertsモデルのほうが重要です。',
+            a: '主にメモリ帯域幅です。1トークンを生成するたびに、アクティブなモデルの重みをメモリから1回読み込むため、速度はおおむねメモリ帯域幅÷モデルのファイルサイズで頭打ちになります。計算上、20 GBのモデルファイルは614 GB/s（M5 Max）で約31 tok/s、170 GB/s（M6）で約8.5 tok/sが上限で、実際の速度はそれより低くなります。そのため、GPUの演算性能そのものよりも、高帯域のメモリや、トークンごとにアクティブなエキスパートだけを読むMixture-of-Expertsモデルのほうが重要です。',
           },
           {
             q: 'コンテキストを長くすると、ノートPCではメモリをより多く使いますか？',
@@ -2900,7 +2900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '笔记本上每秒生成多少 token，主要受什么限制？',
-            a: '主要受内存带宽限制。每生成一个 token，都要从内存读取一次活跃的模型权重，所以速度上限大致是内存带宽除以模型文件大小。按算术计算，40 GB 的模型文件在 614 GB/s（M5 Max）下上限约 15 tok/s，在 170 GB/s（M6）下约 4 tok/s；实际速度更低。因此，高带宽内存，以及每个 token 只读取活跃专家的混合专家模型，比单纯的 GPU 算力更重要。',
+            a: '主要受内存带宽限制。每生成一个 token，都要从内存读取一次活跃的模型权重，所以速度上限大致是内存带宽除以模型文件大小。按算术计算，20 GB 的模型文件在 614 GB/s（M5 Max）下上限约 31 tok/s，在 170 GB/s（M6）下约 8.5 tok/s；实际速度更低。因此，高带宽内存，以及每个 token 只读取活跃专家的混合专家模型，比单纯的 GPU 算力更重要。',
           },
           {
             q: '更长的上下文窗口在笔记本上会占用更多内存吗？',
@@ -3468,7 +3468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué limita los tokens por segundo en un portátil?',
-            a: 'Sobre todo el ancho de banda de memoria. Para generar cada token se leen una vez los pesos activos del modelo, así que la velocidad queda limitada aproximadamente por el ancho de banda dividido entre el tamaño del archivo del modelo. Como cálculo, un archivo de 40 GB llega como máximo a unos 15 tok/s con 614 GB/s (M5 Max) y a unos 4 tok/s con 170 GB/s (M6); las velocidades reales son menores. Por eso la memoria de alto ancho de banda y los modelos de mezcla de expertos, que solo leen sus expertos activos por token, importan más que la potencia bruta de la GPU.',
+            a: 'Sobre todo el ancho de banda de memoria. Para generar cada token se leen una vez los pesos activos del modelo, así que la velocidad queda limitada aproximadamente por el ancho de banda dividido entre el tamaño del archivo del modelo. Como cálculo, un archivo de 20 GB llega como máximo a unos 31 tok/s con 614 GB/s (M5 Max) y a unos 8,5 tok/s con 170 GB/s (M6); las velocidades reales son menores. Por eso la memoria de alto ancho de banda y los modelos de mezcla de expertos, que solo leen sus expertos activos por token, importan más que la potencia bruta de la GPU.',
           },
           {
             q: '¿Una ventana de contexto más larga usa más memoria en un portátil?',
@@ -4049,7 +4049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O que limita os tokens por segundo em um notebook?',
-            a: 'Principalmente a largura de banda da memória. Para gerar cada token, os pesos ativos do modelo são lidos uma vez da memória, então a velocidade fica limitada aproximadamente à largura de banda dividida pelo tamanho do arquivo do modelo. Em conta, um arquivo de 40 GB chega no máximo a cerca de 15 tok/s com 614 GB/s (M5 Max) e a cerca de 4 tok/s com 170 GB/s (M6); as velocidades reais são menores. Por isso memória de alta largura de banda e modelos de mistura de especialistas, que leem só seus especialistas ativos por token, importam mais que o poder bruto da GPU.',
+            a: 'Principalmente a largura de banda da memória. Para gerar cada token, os pesos ativos do modelo são lidos uma vez da memória, então a velocidade fica limitada aproximadamente à largura de banda dividida pelo tamanho do arquivo do modelo. Em conta, um arquivo de 20 GB chega no máximo a cerca de 31 tok/s com 614 GB/s (M5 Max) e a cerca de 8,5 tok/s com 170 GB/s (M6); as velocidades reais são menores. Por isso memória de alta largura de banda e modelos de mistura de especialistas, que leem só seus especialistas ativos por token, importam mais que o poder bruto da GPU.',
           },
           {
             q: 'Uma janela de contexto maior usa mais memória em um notebook?',
@@ -4630,7 +4630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الذي يحدّ من عدد الرموز في الثانية على اللابتوب؟',
-            a: 'في الغالب عرض نطاق الذاكرة. يُقرأ أثناء توليد كل رمز وزن النموذج النشط من الذاكرة مرة واحدة، فتكون السرعة محدودة تقريبًا بعرض نطاق الذاكرة مقسومًا على حجم ملف النموذج. حسابيًا، يبلغ سقف ملف نموذج بحجم 40 GB نحو 15 tok/s عند 614 GB/s (M5 Max) ونحو 4 tok/s عند 170 GB/s (M6)؛ والسرعات الفعلية أقل. لذلك تهم الذاكرة عالية النطاق ونماذج خليط الخبراء، التي تقرأ خبراءها النشطين فقط لكل رمز، أكثر من قوة معالجة GPU الخام.',
+            a: 'في الغالب عرض نطاق الذاكرة. يُقرأ أثناء توليد كل رمز وزن النموذج النشط من الذاكرة مرة واحدة، فتكون السرعة محدودة تقريبًا بعرض نطاق الذاكرة مقسومًا على حجم ملف النموذج. حسابيًا، يبلغ سقف ملف نموذج بحجم 20 GB نحو 31 tok/s عند 614 GB/s (M5 Max) ونحو 8.5 tok/s عند 170 GB/s (M6)؛ والسرعات الفعلية أقل. لذلك تهم الذاكرة عالية النطاق ونماذج خليط الخبراء، التي تقرأ خبراءها النشطين فقط لكل رمز، أكثر من قوة معالجة GPU الخام.',
           },
           {
             q: 'هل تستهلك نافذة السياق الأطول ذاكرة أكثر على اللابتوب؟',
@@ -5064,7 +5064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**32GB 이상 — 집중적인 멀티태스킹과 함께 13B, 또는 더 큰 모델:** 다른 애플리케이션과 함께 13B에 편안하며, 13B를 넘어가기 위한 진입점입니다.',
           '**대용량 통합 메모리를 갖춘 MacBook Pro — 가장 큰 휴대용 모델:** GPU가 전체 메모리 풀을 공유하므로, 대용량 메모리 MacBook Pro는 16GB Windows 노트북보다 훨씬 더 큰 모델을 수용합니다.',
           '**8GB를 사용하는 경우:** 7B 모델이 작업을 충분히 처리하는 경우; **16GB 이상을 선택하는 경우:** 13B 모델을 원하거나 추론과 함께 브라우저와 편집기를 실행하는 경우.',
-          '**8GB VRAM (RTX 5070 노트북, 이전 세대 RTX 4060 노트북):** 모든 7B 모델이 여유 있게 들어갑니다. Q4_K_M의 13B는 약 9GB가 필요해 들어가지 않습니다. 불편 없는 Windows 게이밍 노트북 AI 환경을 위한 실질적인 VRAM 최소 기준입니다.',
+          '**8GB VRAM (RTX 5070 노트북, 이전 세대 RTX 4060 노트북):** 모든 7B 모델이 여유 있게 들어갑니다. Q4_K_M의 13B는 약 9GB가 필요해 VRAM에 전부 들어가지 않으며, 넘치는 부분은 시스템 RAM에서 실행되어 훨씬 느려집니다. 불편 없는 Windows 게이밍 노트북 AI 환경을 위한 실질적인 VRAM 최소 기준입니다.',
           '**12~16GB VRAM (RTX 5070 Ti 12GB, RTX 5080 16GB):** 13B 모델이 편안하게 들어가며, 공격적인 양자화를 쓰면 약 30B까지 가능합니다.',
           '**24GB VRAM (RTX 5090 노트북):** 노트북 GPU 중 가장 큰 VRAM으로, Q4_K_M 기준 약 32B까지의 모델이 들어갑니다. 다만 기기 전체가 무겁고 비싸며 배터리 사용 시에는 여전히 속도가 크게 떨어집니다.',
           '**전문가 혼합(MoE) 모델(Q4에서 약 21-22 GB):** Qwen3.6-35B-A3B 같은 모델은 Q4_K_M 파일이 약 21-22 GB입니다. 짧은 컨텍스트에서는 24 GB의 VRAM 또는 통합 메모리를, 여유를 두려면 약 32 GB를 계획하십시오(서드파티 계산기의 추정치이며 Qwen 공식 수치가 아닙니다). 16 GB 노트북에는 너무 크고, 24 GB RTX 5090 노트북은 아슬아슬하며, 통합 메모리 48 GB 이상의 Mac이나 RTX Spark 노트북이라면 여유 있게 들어갑니다(컨텍스트가 길어지면 32 GB는 빠듯합니다).',
@@ -5249,7 +5249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '노트북에서 초당 토큰 수를 제한하는 것은 무엇인가요?',
-            a: '주로 메모리 대역폭입니다. 토큰 하나를 생성할 때마다 활성 모델 가중치를 메모리에서 한 번 읽으므로, 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이 상한입니다. 계산상 40 GB 모델 파일은 614 GB/s(M5 Max)에서 약 15 tok/s, 170 GB/s(M6)에서 약 4 tok/s가 상한이며 실제 속도는 이보다 낮습니다. 그래서 순수 GPU 연산 성능보다 고대역폭 메모리와, 토큰마다 활성 전문가만 읽는 전문가 혼합(MoE) 모델이 더 중요합니다.',
+            a: '주로 메모리 대역폭입니다. 토큰 하나를 생성할 때마다 활성 모델 가중치를 메모리에서 한 번 읽으므로, 속도는 대략 메모리 대역폭을 모델 파일 크기로 나눈 값이 상한입니다. 계산상 20 GB 모델 파일은 614 GB/s(M5 Max)에서 약 31 tok/s, 170 GB/s(M6)에서 약 8.5 tok/s가 상한이며 실제 속도는 이보다 낮습니다. 그래서 순수 GPU 연산 성능보다 고대역폭 메모리와, 토큰마다 활성 전문가만 읽는 전문가 혼합(MoE) 모델이 더 중요합니다.',
           },
           {
             q: '컨텍스트 창이 길어지면 노트북에서 메모리를 더 쓰나요?',
