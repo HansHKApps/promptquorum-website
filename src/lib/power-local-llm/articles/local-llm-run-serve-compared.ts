@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'The tools listed below had no upstream update in the three months before this guide\'s last update, so they may be unmaintained — check the project before relying on one. LoRAX\'s GitHub address, github.com/predibase/lorax, also returned a not-found page. The directory records of the other tools in the table show a more recent update.',
+            text: `The tools listed below had no upstream update in the three months before this guide's last update, so they may be unmaintained — check the project before relying on one. As checked on ${formatDisplayDate('2026-12-26', 'en')}, LoRAX's GitHub address, [github.com/predibase/lorax](https://github.com/predibase/lorax), also returned a not-found page (HTTP 404). The directory records of the other tools in the table show a more recent update.`,
           },
         ],
         items: staleItems('en'),
@@ -263,6 +263,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Local Software Directory](/directory) — browse all ${TOTAL_APP_COUNT} local AI apps and filter by category.`,
           '[Local Voice & Speech Tools Compared](/power-local-llm/local-llm-voice-audio-compared) — the same comparison for text-to-speech, speech-to-text and voice agents.',
           '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared) — the same comparison for image generation and vision models.',
+          `[Local LLM Routers and Gateways Compared: Kinds, Platforms and Licences](/power-local-llm/local-llm-routers-gateways-compared) — a closer look at routers and gateways, sorted into kinds.`,
+          `[Best Local LLM Inference Engines: 8 Picks by Hardware and Need](/power-local-llm/best-local-inference-engines) — a separate list with its own picks for choosing an inference engine.`,
         ],
       },
     },
@@ -315,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale Inferenz-Engines, Runtimes & Gateways im Vergleich (2026): Modelle ausführen und bereitstellen',
     seoTitle: 'Lokale Inferenz-Engines & Runtimes im Vergleich 2026',
     intro:
-      `Ein Modell auf eigener Hardware zu betreiben, umfasst drei verschiedene Arten von Werkzeugen — Inferenz-Engines, die das Modell ausführen, Runtimes und Manager, die Modelle für Sie herunterladen und starten, sowie Router und Gateways, die davor geschaltet werden — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${RUN_SERVE_TOTAL} kostenlose und Freemium-Werkzeuge, jeweils innerhalb einer Werkzeugart, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie der jeweilige PromptQuorum-Test des Werkzeugs, sodass sich Tabelle und Tests nicht widersprechen können.`,
+      `Ein Modell auf eigener Hardware zu betreiben, umfasst drei verschiedene Arten von Werkzeugen — Inferenz-Engines, die das Modell ausführen, Runtimes und Manager, die Modelle für Sie herunterladen und starten, sowie Router und Gateways, die davor geschaltet werden — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${RUN_SERVE_TOTAL} kostenlose und Freemium-Werkzeuge, jeweils innerhalb einer Werkzeugart, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie die jeweilige PromptQuorum-Rezension des Werkzeugs, sodass sich Tabelle und Rezensionen nicht widersprechen können.`,
     metaDescription:
       `Vergleich von ${RUN_SERVE_TOTAL} Werkzeugen für den lokalen Modellbetrieb: Inferenz-Engines (llama.cpp, vLLM, SGLang, MLX u. a.), Runtimes und Manager (Ollama, LM Studio, Jan) sowie Gateways. Lizenzen, GPU-Unterstützung, OpenAI-kompatible APIs laut offizieller Dokumentation.`,
     twitterDescription:
@@ -336,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['NVIDIA GPU', 'Apple Silicon', 'AMD GPU', 'CPU'],
     leadAnswerBlock:
-      `**Die ${RUN_SERVE_TOTAL} lokalen Run-and-Serve-Werkzeuge im PromptQuorum-Verzeichnis lassen sich in drei Arten einteilen, die getrennt verglichen werden sollten: Inferenz-Engines (${RUN_SERVE_INFERENCE_ENGINES} Werkzeuge), Runtimes und Manager (${RUN_SERVE_RUNTIMES_MANAGERS}) sowie Router und Gateways (${RUN_SERVE_ROUTERS_GATEWAYS}).** Bei den Engines dokumentieren ${EA.nvidiaGpu} die Unterstützung von NVIDIA-GPUs, ${EA.appleSilicon} die Unterstützung von Apple Silicon und ${EA.openaiApi} eine OpenAI-kompatible API; bei den Runtimes dokumentieren ${RA.openaiApi} eine OpenAI-kompatible API. Nutzen Sie die Vergleichstabelle unten und lesen Sie den jeweiligen Test eines Werkzeugs, bevor Sie es installieren.`,
+      `**Die ${RUN_SERVE_TOTAL} lokalen Run-and-Serve-Werkzeuge im PromptQuorum-Verzeichnis lassen sich in drei Arten einteilen, die getrennt verglichen werden sollten: Inferenz-Engines (${RUN_SERVE_INFERENCE_ENGINES} Werkzeuge), Runtimes und Manager (${RUN_SERVE_RUNTIMES_MANAGERS}) sowie Router und Gateways (${RUN_SERVE_ROUTERS_GATEWAYS}).** Bei den Engines dokumentieren ${EA.nvidiaGpu} die Unterstützung von NVIDIA-GPUs, ${EA.appleSilicon} die Unterstützung von Apple Silicon und ${EA.openaiApi} eine OpenAI-kompatible API; bei den Runtimes dokumentieren ${RA.openaiApi} eine OpenAI-kompatible API. Nutzen Sie die Vergleichstabelle unten und lesen Sie die jeweilige Rezension eines Werkzeugs, bevor Sie es installieren.`,
     quickAnswerTop: {
       en: {
         question: 'Welches lokale Inferenz-Werkzeug sollte ich verwenden?',
@@ -370,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `Der lokale Modellbetrieb umfasst drei Arten von Werkzeugen — Inferenz-Engines, Runtimes und Manager sowie Router und Gateways —, daher werden die ${RUN_SERVE_TOTAL} Werkzeuge im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen, anhand einer Tabelle, die aus denselben Werkzeugdaten erzeugt wird wie der jeweilige Test des Werkzeugs.`,
+            text: `Der lokale Modellbetrieb umfasst drei Arten von Werkzeugen — Inferenz-Engines, Runtimes und Manager sowie Router und Gateways —, daher werden die ${RUN_SERVE_TOTAL} Werkzeuge im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen, anhand einer Tabelle, die aus denselben Werkzeugdaten erzeugt wird wie die jeweilige Rezension des Werkzeugs.`,
           },
           {
             type: 'plain-terms',
@@ -380,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${RUN_SERVE_TOTAL} Werkzeuge, drei Arten: Inferenz-Engines (${RUN_SERVE_INFERENCE_ENGINES}), Runtimes und Manager (${RUN_SERVE_RUNTIMES_MANAGERS}), Router und Gateways (${RUN_SERVE_ROUTERS_GATEWAYS}). Werkzeuge, die zugleich Engine und Runtime sind (${compareToolsInBothSegments('run-serve', 'inference-engines', 'runtimes-managers', 'de')}), erscheinen in beiden Gruppen.`,
           'Die Tabelle wird aus dem Datensatz jedes Werkzeugs erzeugt und anhand seiner offiziellen README oder Website geprüft; ein Strich bedeutet „in der Dokumentation nicht angegeben“, niemals „nein“. Bei einigen bekannten Werkzeugen schweigt die hier zitierte Dokumentation zu einer bestimmten Funktion, weshalb ihre Zellen einen Strich zeigen.',
-          'Jeder Werkzeugname in der Tabelle verlinkt auf den eigenen PromptQuorum-Test, in dem Installationsschritte und Grenzen behandelt werden.',
+          'Jeder Werkzeugname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
         ],
       },
       updateActivity: {
@@ -389,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Die unten genannten Werkzeuge haben in den drei Monaten vor der letzten Aktualisierung dieses Leitfadens kein Upstream-Update erhalten und werden möglicherweise nicht mehr gepflegt — prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Außerdem lieferte die GitHub-Adresse von LoRAX, github.com/predibase/lorax, eine Fehlerseite (nicht gefunden). Die Verzeichniseinträge der übrigen Werkzeuge in der Tabelle zeigen ein neueres Update.',
+            text: `Die unten genannten Werkzeuge haben in den drei Monaten vor der letzten Aktualisierung dieses Leitfadens kein Upstream-Update erhalten und werden möglicherweise nicht mehr gepflegt — prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Bei einer Prüfung am ${formatDisplayDate('2026-12-26', 'de')} lieferte außerdem die GitHub-Adresse von LoRAX, [github.com/predibase/lorax](https://github.com/predibase/lorax), eine Fehlerseite (nicht gefunden, HTTP 404). Die Verzeichniseinträge der übrigen Werkzeuge in der Tabelle zeigen ein neueres Update.`,
           },
         ],
         items: staleItems('de'),
@@ -398,15 +400,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'So haben wir verglichen',
         content: [
-          'Die Fakten jedes Werkzeugs — Preis, Lizenz, Plattformen, Hardware-Anforderungen und kategoriespezifische Merkmale — werden einmal im Verzeichniseintrag des Werkzeugs gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und der Test des Werkzeugs stützt sich auf denselben Eintrag, sodass beide keine unterschiedlichen Werte nennen können.',
-          'Kategoriespezifische Merkmale (zum Beispiel OpenAI-kompatible API oder AMD-GPU-Unterstützung) wurden der offiziellen README oder Website jedes Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt einer Vermutung; wo eine Aussage eingeschränkt ist (experimentell, geplant oder nur über ein separates Projekt verfügbar), wird das Merkmal aus der Tabelle weggelassen und stattdessen im Test des Werkzeugs behandelt.',
-          'In der Tabelle stehen nur Werkzeuge mit eigenem PromptQuorum-Test. Werkzeuge, die nur als API-Server aufgeführt sind (h2oGPT, Tabby und OpenAI Edge TTS), werden in ihren eigenen Kategorien verglichen. Der Vergleich listet Werkzeuge auf, die auf Ihrer eigenen Hardware laufen; er erstellt keine Rangfolge, weil das passende Werkzeug von Ihrer Anforderung abhängt.',
+          'Die Fakten jedes Werkzeugs — Preis, Lizenz, Plattformen, Hardware-Anforderungen und kategoriespezifische Merkmale — werden einmal im Verzeichniseintrag des Werkzeugs gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Werkzeugs stützt sich auf denselben Eintrag, sodass beide keine unterschiedlichen Werte nennen können.',
+          'Kategoriespezifische Merkmale (zum Beispiel OpenAI-kompatible API oder AMD-GPU-Unterstützung) wurden der offiziellen README oder Website jedes Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt einer Vermutung; wo eine Aussage eingeschränkt ist (experimentell, geplant oder nur über ein separates Projekt verfügbar), wird das Merkmal aus der Tabelle weggelassen und stattdessen in der Rezension des Werkzeugs behandelt.',
+          'In der Tabelle stehen nur Werkzeuge mit eigener PromptQuorum-Rezension. Werkzeuge, die nur als API-Server aufgeführt sind (h2oGPT, Tabby und OpenAI Edge TTS), werden in ihren eigenen Kategorien verglichen. Der Vergleich listet Werkzeuge auf, die auf Ihrer eigenen Hardware laufen; er erstellt keine Rangfolge, weil das passende Werkzeug von Ihrer Anforderung abhängt.',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: 'Vergleichstabelle',
-        content: 'Wählen Sie unten eine Werkzeugart und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Werkzeugnamen, um den vollständigen PromptQuorum-Test zu öffnen.',
+        content: 'Wählen Sie unten eine Werkzeugart und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Werkzeugnamen, um die vollständige PromptQuorum-Rezension zu öffnen.',
         component: 'CategoryCompareTable',
       },
       engineDifferences: {
@@ -430,7 +432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Desktop-App.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'desktopApp', 'de')} dokumentieren eine installierbare Desktop-App.`,
           `**Integrierte Modellbibliothek.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'modelLibrary', 'de')} dokumentieren eine integrierte Möglichkeit, Modelle zu finden und herunterzuladen.`,
           `**Headless- oder Servermodus.** ${compareToolsByAttr('run-serve', 'runtimes-managers', 'headless', 'de')} dokumentieren den Betrieb als Hintergrunddienst oder Server ohne grafische Oberfläche.`,
-          `**Lizenz und Preis.** ${RUNTIMES.license['Apache-2.0'] ?? 0} Runtimes hier stehen unter Apache-2.0 und ${RUNTIMES.license['MIT'] ?? 0} unter MIT. LM Studio und Outlier sind proprietär, das Repository von Docker Model Runner steht unter Apache-2.0 und das Werkzeug ist auch in Docker Desktop enthalten, Msty ist Closed Source mit kostenloser Stufe, und RunAnywhere und YPipe verwenden eigene oder nicht dokumentierte Bedingungen — prüfen Sie den jeweiligen Test.`,
+          `**Lizenz und Preis.** ${RUNTIMES.license['Apache-2.0'] ?? 0} Runtimes hier stehen unter Apache-2.0 und ${RUNTIMES.license['MIT'] ?? 0} unter MIT. LM Studio und Outlier sind proprietär, das Repository von Docker Model Runner steht unter Apache-2.0 und das Werkzeug ist auch in Docker Desktop enthalten, Msty ist Closed Source mit kostenloser Stufe, und RunAnywhere und YPipe verwenden eigene oder nicht dokumentierte Bedingungen — prüfen Sie die jeweilige Rezension.`,
         ],
       },
       gatewayDifferences: {
@@ -449,8 +451,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Er vergleicht dokumentierte Fähigkeiten, nicht die Leistung. Er sagt nichts über Token pro Sekunde, Speicherverbrauch oder Latenz — PromptQuorum hat sie für diese Werkzeuge nicht gemessen, und sie hängen stark von Ihrer Hardware und Ihrem Modell ab.',
           'Striche sind Lücken in der von uns geprüften Dokumentation, keine negativen Befunde. Manche Werkzeuge unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt; das zeigt sich besonders bei einigen weit verbreiteten Werkzeugen mit kurzen READMEs, die wenig aussagen (zum Beispiel die Engine-Funktionen von Ollama).',
-          'Die Hardware-Unterstützung entspricht den Angaben der Dokumentation und ist keine Garantie für ein gutes Nutzungserlebnis auf dieser Hardware; die tatsächlichen Anforderungen finden Sie im Test des Werkzeugs.',
-          'Werkzeuge ändern sich schnell. Der Test jedes Werkzeugs nennt die Version, gegen die er geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn ein Test aktualisiert wird.',
+          'Die Hardware-Unterstützung entspricht den Angaben der Dokumentation und ist keine Garantie für ein gutes Nutzungserlebnis auf dieser Hardware; die tatsächlichen Anforderungen finden Sie in der Rezension des Werkzeugs.',
+          'Werkzeuge ändern sich schnell. Die Rezension jedes Werkzeugs nennt die Version, gegen die sie geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.',
         ],
       },
       faq: {
@@ -463,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was bedeutet ein Strich in der Vergleichstabelle?',
-            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie den Test des Werkzeugs oder sein Repository.',
+            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Werkzeugs oder sein Repository.',
           },
           {
             q: 'Warum steht Ollama in zwei Gruppen?',
@@ -475,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie oft wird dieser Vergleich aktualisiert?',
-            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn der Test eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Tests erzeugt wird.',
+            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.',
           },
           {
             q: 'Was ist lokale Inferenz?',
@@ -500,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[vLLM-Dokumentation](https://docs.vllm.ai/en/latest/) — unterstützte Hardware und Serving-Funktionen.',
-          'Die offizielle README oder Website jedes Werkzeugs, aufgeführt im jeweiligen PromptQuorum-Test (verlinkt in der Vergleichstabelle).',
+          'Die offizielle README oder Website jedes Werkzeugs, aufgeführt in der jeweiligen PromptQuorum-Rezension (verlinkt in der Vergleichstabelle).',
           '[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory) — der Datensatz, aus dem jede Zeile der Tabelle erzeugt wird.',
           '[KI-Tool-Lizenzen erklärt](/de/power-local-llm/ai-tool-licenses-explained) — was die oben genannten Lizenzfamilien bedeuten.',
         ],
@@ -512,6 +514,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Verzeichnis lokaler Software](/de/directory) — alle ${TOTAL_APP_COUNT} lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           '[Lokale Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) — derselbe Vergleich für Text-zu-Sprache, Sprache-zu-Text und Sprachagenten.',
           '[Lokale Bild-, Video- und Vision-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-images-video-compared) — derselbe Vergleich für Bildgenerierung und Vision-Modelle.',
+          `[Lokale LLM-Router und Gateways im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-llm-routers-gateways-compared) — ein genauerer Blick auf Router und Gateways, nach Arten sortiert.`,
+          `[Beste lokale LLM-Inferenz-Engines: 8 Empfehlungen nach Hardware und Bedarf](/de/power-local-llm/best-local-inference-engines) — eine eigene Liste mit eigenen Empfehlungen für die Wahl einer Inferenz-Engine.`,
         ],
       },
     },
@@ -638,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Les outils ci-dessous n\'ont reçu aucune mise à jour en amont dans les trois mois précédant la dernière actualisation de ce guide : ils ne sont peut-être plus maintenus — vérifiez le projet avant de vous y fier. L\'adresse GitHub de LoRAX, github.com/predibase/lorax, a par ailleurs renvoyé une page introuvable. Les fiches d\'annuaire des autres outils du tableau indiquent une mise à jour plus récente.',
+            text: `Les outils ci-dessous n'ont reçu aucune mise à jour en amont dans les trois mois précédant la dernière actualisation de ce guide : ils ne sont peut-être plus maintenus — vérifiez le projet avant de vous y fier. Lors de la vérification du ${formatDisplayDate('2026-12-26', 'fr')}, l'adresse GitHub de LoRAX, [github.com/predibase/lorax](https://github.com/predibase/lorax), a par ailleurs renvoyé une page introuvable (HTTP 404). Les fiches d'annuaire des autres outils du tableau indiquent une mise à jour plus récente.`,
           },
         ],
         items: staleItems('fr'),
@@ -761,6 +765,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Répertoire de logiciels locaux](/fr/directory) — parcourez ${TOTAL_APP_COUNT} applications d'IA locales et filtrez par catégorie.`,
           '[Outils vocaux et audio locaux : comparatif](/fr/power-local-llm/local-llm-voice-audio-compared) — la même comparaison pour la synthèse vocale, la reconnaissance vocale et les agents vocaux.',
           '[Outils locaux d\'image, de vidéo et de vision : comparatif](/fr/power-local-llm/local-llm-images-video-compared) — la même comparaison pour la génération d\'images et les modèles de vision.',
+          `[Routeurs et passerelles LLM locaux comparés : types, plateformes et licences](/fr/power-local-llm/local-llm-routers-gateways-compared) — un regard plus détaillé sur les routeurs et les passerelles, classés par type.`,
+          `[Meilleurs moteurs d’inférence LLM en local : 8 choix selon le matériel et le besoin](/fr/power-local-llm/best-local-inference-engines) — une liste distincte avec ses propres choix pour le choix d'un moteur d'inférence.`,
         ],
       },
     },
@@ -887,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Las herramientas siguientes no recibieron ninguna actualización en el proyecto original durante los tres meses anteriores a la última actualización de esta guía, así que podrían estar sin mantenimiento: revisa el proyecto antes de depender de ellas. Además, la dirección de LoRAX en GitHub, github.com/predibase/lorax, devolvió una página no encontrada. Las fichas del directorio de las demás herramientas de la tabla muestran una actualización más reciente.',
+            text: `Las herramientas siguientes no recibieron ninguna actualización en el proyecto original durante los tres meses anteriores a la última actualización de esta guía, así que podrían estar sin mantenimiento: revisa el proyecto antes de depender de ellas. Según la comprobación del ${formatDisplayDate('2026-12-26', 'es')}, la dirección de LoRAX en GitHub, [github.com/predibase/lorax](https://github.com/predibase/lorax), también devolvió una página no encontrada (HTTP 404). Las fichas del directorio de las demás herramientas de la tabla muestran una actualización más reciente.`,
           },
         ],
         items: staleItems('es'),
@@ -1010,6 +1016,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Directorio de software local](/es/directory) — explora todas las ${TOTAL_APP_COUNT} apps de IA local y filtra por categoría.`,
           '[Herramientas locales de voz y audio: comparativa](/es/power-local-llm/local-llm-voice-audio-compared) — la misma comparación para síntesis de voz, reconocimiento de voz y agentes de voz.',
           '[Herramientas locales de imagen, vídeo y visión: comparativa](/es/power-local-llm/local-llm-images-video-compared) — la misma comparación para generación de imágenes y modelos de visión.',
+          `[Routers y pasarelas de LLM locales comparados: tipos, plataformas y licencias](/es/power-local-llm/local-llm-routers-gateways-compared) — una mirada más detallada a los routers y las pasarelas, ordenados por tipo.`,
+          `[Mejores motores de inferencia de LLM locales: 8 opciones según tu hardware y necesidad](/es/power-local-llm/best-local-inference-engines) — una lista aparte con sus propias opciones para elegir un motor de inferencia.`,
         ],
       },
     },
@@ -1136,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '以下のツールは、このガイドの最終更新日より前の3か月間にアップストリームの更新がありません。メンテナンスされていない可能性があるため、利用する前にプロジェクトを確認してください。また、LoRAXのGitHubアドレス github.com/predibase/lorax は「ページが見つかりません」を返しました。表にあるその他のツールは、ディレクトリの記録上、より新しい更新があります。',
+            text: `以下のツールは、このガイドの最終更新日より前の3か月間にアップストリームの更新がありません。メンテナンスされていない可能性があるため、利用する前にプロジェクトを確認してください。また、${formatDisplayDate('2026-12-26', 'ja')}に確認したところ、LoRAXのGitHubアドレス [github.com/predibase/lorax](https://github.com/predibase/lorax) は「ページが見つかりません」（HTTP 404）を返しました。表にあるその他のツールは、ディレクトリの記録上、より新しい更新があります。`,
           },
         ],
         items: staleItems('ja'),
@@ -1259,6 +1267,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ローカルソフトウェアディレクトリ](/ja/directory) — ${TOTAL_APP_COUNT}件のローカルAIアプリを一覧し、カテゴリで絞り込めます。`,
           '[ローカル音声・スピーチツール比較](/ja/power-local-llm/local-llm-voice-audio-compared) — 音声合成、音声認識、音声エージェントについての同様の比較です。',
           '[ローカル画像・動画・ビジョンツール比較](/ja/power-local-llm/local-llm-images-video-compared) — 画像生成とビジョンモデルについての同様の比較です。',
+          `[ローカルLLMルーターとゲートウェイ比較：種類・対応環境・ライセンス](/ja/power-local-llm/local-llm-routers-gateways-compared) — ルーターとゲートウェイを種類別に整理した、より詳しい比較です。`,
+          `[ローカルLLM推論エンジンのおすすめ8選：ハードウェア別・用途別の選び方](/ja/power-local-llm/best-local-inference-engines) — 推論エンジンの選び方について、独自のおすすめを載せた別のリストです。`,
         ],
       },
     },
@@ -1385,7 +1395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '下列工具在本指南最后更新日期之前的三个月内没有上游更新,可能已无人维护,依赖它之前请先查看项目状态。另外,LoRAX 的 GitHub 地址 github.com/predibase/lorax 返回了“页面未找到”。表中其他工具的目录记录显示有更近期的更新。',
+            text: `下列工具在本指南最后更新日期之前的三个月内没有上游更新,可能已无人维护,依赖它之前请先查看项目状态。另外,在${formatDisplayDate('2026-12-26', 'zh')}的检查中,LoRAX 的 GitHub 地址 [github.com/predibase/lorax](https://github.com/predibase/lorax) 返回了“页面未找到”(HTTP 404)。表中其他工具的目录记录显示有更近期的更新。`,
           },
         ],
         items: staleItems('zh'),
@@ -1508,6 +1518,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[本地软件目录](/zh/directory)——浏览全部${TOTAL_APP_COUNT}款本地AI应用,并按类别筛选。`,
           '[本地语音工具对比](/zh/power-local-llm/local-llm-voice-audio-compared)——针对文本转语音、语音转文本和语音代理的同类对比。',
           '[本地图像、视频与视觉工具对比](/zh/power-local-llm/local-llm-images-video-compared)——针对图像生成和视觉模型的同类对比。',
+          `[本地LLM路由器与网关对比：类型、平台与许可证](/zh/power-local-llm/local-llm-routers-gateways-compared)——按类型整理路由器与网关的更详细对比。`,
+          `[本地大模型推理引擎推荐：按硬件和需求挑选的8款](/zh/power-local-llm/best-local-inference-engines)——一份单独的清单，针对推理引擎的选择给出独立推荐。`,
         ],
       },
     },
@@ -1634,7 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'As ferramentas abaixo não receberam nenhuma atualização no projeto original nos três meses anteriores à última atualização deste guia, portanto podem estar sem manutenção — verifique o projeto antes de depender delas. Além disso, o endereço do LoRAX no GitHub, github.com/predibase/lorax, retornou uma página não encontrada. Os registros do diretório das demais ferramentas da tabela mostram uma atualização mais recente.',
+            text: `As ferramentas abaixo não receberam nenhuma atualização no projeto original nos três meses anteriores à última atualização deste guia, portanto podem estar sem manutenção — verifique o projeto antes de depender delas. Na verificação de ${formatDisplayDate('2026-12-26', 'pt')}, o endereço do LoRAX no GitHub, [github.com/predibase/lorax](https://github.com/predibase/lorax), também retornou uma página não encontrada (HTTP 404). Os registros do diretório das demais ferramentas da tabela mostram uma atualização mais recente.`,
           },
         ],
         items: staleItems('pt'),
@@ -1757,6 +1769,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Diretório de software local](/pt/directory) — navegue por ${TOTAL_APP_COUNT} apps de IA local e filtre por categoria.`,
           '[Ferramentas locais de voz e fala comparadas](/pt/power-local-llm/local-llm-voice-audio-compared) — a mesma comparação para texto para fala, fala para texto e agentes de voz.',
           '[Ferramentas locais de imagem, vídeo e visão comparadas](/pt/power-local-llm/local-llm-images-video-compared) — a mesma comparação para geração de imagens e modelos de visão.',
+          `[Roteadores e gateways de LLM locais comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-llm-routers-gateways-compared) — um olhar mais detalhado sobre roteadores e gateways, organizados por tipo.`,
+          `[Melhores motores de inferência de LLM locais: 8 opções por hardware e necessidade](/pt/power-local-llm/best-local-inference-engines) — uma lista à parte com opções próprias para escolher um motor de inferência.`,
         ],
       },
     },
@@ -1883,7 +1897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'لم تتلقَّ الأدوات المدرجة أدناه أي تحديث من مشروعها الأصلي خلال الأشهر الثلاثة السابقة لآخر تحديث لهذا الدليل، لذا قد تكون بلا صيانة — تحقّق من المشروع قبل الاعتماد عليها. كما أعاد عنوان LoRAX على GitHub، وهو github.com/predibase/lorax، صفحة «غير موجود». وتُظهر سجلات الدليل لبقية الأدوات في الجدول تحديثًا أحدث.',
+            text: `لم تتلقَّ الأدوات المدرجة أدناه أي تحديث من مشروعها الأصلي خلال الأشهر الثلاثة السابقة لآخر تحديث لهذا الدليل، لذا قد تكون بلا صيانة — تحقّق من المشروع قبل الاعتماد عليها. وفي الفحص الذي أُجري بتاريخ ${formatDisplayDate('2026-12-26', 'ar')} أعاد عنوان LoRAX على GitHub، وهو [github.com/predibase/lorax](https://github.com/predibase/lorax)، صفحة «غير موجود» (HTTP 404). وتُظهر سجلات الدليل لبقية الأدوات في الجدول تحديثًا أحدث.`,
           },
         ],
         items: staleItems('ar'),
@@ -2006,6 +2020,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[دليل البرامج المحلية](/ar/directory) — تصفّح ${TOTAL_APP_COUNT} تطبيق ذكاء اصطناعي محلي وصفّها حسب الفئة.`,
           '[مقارنة أدوات الصوت والكلام المحلية](/ar/power-local-llm/local-llm-voice-audio-compared) — المقارنة نفسها لتحويل النص إلى كلام والكلام إلى نص والوكلاء الصوتيين.',
           '[مقارنة أدوات الصور والفيديو والرؤية المحلية](/ar/power-local-llm/local-llm-images-video-compared) — المقارنة نفسها لتوليد الصور ونماذج الرؤية.',
+          `[مقارنة الموجّهات والبوابات المحلية للنماذج اللغوية: الأنواع والمنصات والتراخيص](/ar/power-local-llm/local-llm-routers-gateways-compared) — نظرة أقرب على الموجّهات والبوابات مصنّفةً حسب النوع.`,
+          `[أفضل محركات الاستدلال المحلية للنماذج اللغوية: 8 اختيارات حسب العتاد والحاجة](/ar/power-local-llm/best-local-inference-engines) — قائمة منفصلة بخياراتها الخاصة لاختيار محرك استدلال.`,
         ],
       },
     },
@@ -2132,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '아래 도구들은 이 가이드의 최종 업데이트일 이전 3개월 동안 업스트림 업데이트가 없었으므로 유지보수가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하십시오. 또한 LoRAX의 GitHub 주소인 github.com/predibase/lorax는 \'페이지를 찾을 수 없음\'을 반환했습니다. 표의 나머지 도구는 디렉터리 기록상 더 최근의 업데이트가 있습니다.',
+            text: `아래 도구들은 이 가이드의 최종 업데이트일 이전 3개월 동안 업스트림 업데이트가 없었으므로 유지보수가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하십시오. 또한 ${formatDisplayDate('2026-12-26', 'ko')} 확인 시점에 LoRAX의 GitHub 주소인 [github.com/predibase/lorax](https://github.com/predibase/lorax)는 '페이지를 찾을 수 없음'(HTTP 404)을 반환했습니다. 표의 나머지 도구는 디렉터리 기록상 더 최근의 업데이트가 있습니다.`,
           },
         ],
         items: staleItems('ko'),
@@ -2255,6 +2271,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[로컬 소프트웨어 디렉터리](/ko/directory) — ${TOTAL_APP_COUNT}개의 로컬 AI 앱을 둘러보고 카테고리별로 필터링하세요.`,
           '[로컬 음성·스피치 도구 비교](/ko/power-local-llm/local-llm-voice-audio-compared) — 음성 합성, 음성 인식, 음성 에이전트에 대한 같은 방식의 비교.',
           '[로컬 이미지·비디오·비전 도구 비교](/ko/power-local-llm/local-llm-images-video-compared) — 이미지 생성과 비전 모델에 대한 같은 방식의 비교.',
+          `[로컬 LLM 라우터와 게이트웨이 비교: 종류, 플랫폼, 라이선스](/ko/power-local-llm/local-llm-routers-gateways-compared) — 라우터와 게이트웨이를 종류별로 정리한 더 자세한 비교.`,
+          `[로컬 LLM 추론 엔진 추천 8선: 하드웨어와 용도에 맞는 선택](/ko/power-local-llm/best-local-inference-engines) — 추론 엔진 선택을 위한 자체 추천이 담긴 별도 목록.`,
         ],
       },
     },

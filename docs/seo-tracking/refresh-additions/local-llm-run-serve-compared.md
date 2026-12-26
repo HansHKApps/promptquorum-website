@@ -1,0 +1,63 @@
+
+## 2026-12-26 (vs d80767b259eb0293a1d19513acab6b855d33b416)
+- [Local LLM Routers and Gateways Compared: Kinds, Platforms and Licences](/power-local-llm/local-llm-routers-gateways-compared) — a closer look at routers and gateways, sorted into kinds.
+- [Best Local LLM Inference Engines: 8 Picks by Hardware and Need](/power-local-llm/best-local-inference-engines) — a separate list with its own picks for choosing an inference engine.
+- [Lokale LLM-Router und Gateways im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-llm-routers-gateways-compared) — ein genauerer Blick auf Router und Gateways, nach Arten sortiert.
+- [Beste lokale LLM-Inferenz-Engines: 8 Empfehlungen nach Hardware und Bedarf](/de/power-local-llm/best-local-inference-engines) — eine eigene Liste mit eigenen Empfehlungen für die Wahl einer Inferenz-Engine.
+- [Routeurs et passerelles LLM locaux comparés : types, plateformes et licences](/fr/power-local-llm/local-llm-routers-gateways-compared) — un regard plus détaillé sur les routeurs et les passerelles, classés par type.
+- [Meilleurs moteurs d’inférence LLM en local : 8 choix selon le matériel et le besoin](/fr/power-local-llm/best-local-inference-engines) — une liste distincte avec ses propres choix pour le choix d'un moteur d'inférence.
+- [Routers y pasarelas de LLM locales comparados: tipos, plataformas y licencias](/es/power-local-llm/local-llm-routers-gateways-compared) — una mirada más detallada a los routers y las pasarelas, ordenados por tipo.
+- [Mejores motores de inferencia de LLM locales: 8 opciones según tu hardware y necesidad](/es/power-local-llm/best-local-inference-engines) — una lista aparte con sus propias opciones para elegir un motor de inferencia.
+- [ローカルLLMルーターとゲートウェイ比較：種類・対応環境・ライセンス](/ja/power-local-llm/local-llm-routers-gateways-compared) — ルーターとゲートウェイを種類別に整理した、より詳しい比較です。
+- [ローカルLLM推論エンジンのおすすめ8選：ハードウェア別・用途別の選び方](/ja/power-local-llm/best-local-inference-engines) — 推論エンジンの選び方について、独自のおすすめを載せた別のリストです。
+- [本地LLM路由器与网关对比：类型、平台与许可证](/zh/power-local-llm/local-llm-routers-gateways-compared)——按类型整理路由器与网关的更详细对比。
+- [本地大模型推理引擎推荐：按硬件和需求挑选的8款](/zh/power-local-llm/best-local-inference-engines)——一份单独的清单，针对推理引擎的选择给出独立推荐。
+- [Roteadores e gateways de LLM locais comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-llm-routers-gateways-compared) — um olhar mais detalhado sobre roteadores e gateways, organizados por tipo.
+- [Melhores motores de inferência de LLM locais: 8 opções por hardware e necessidade](/pt/power-local-llm/best-local-inference-engines) — uma lista à parte com opções próprias para escolher um motor de inferência.
+- [مقارنة الموجّهات والبوابات المحلية للنماذج اللغوية: الأنواع والمنصات والتراخيص](/ar/power-local-llm/local-llm-routers-gateways-compared) — نظرة أقرب على الموجّهات والبوابات مصنّفةً حسب النوع.
+- [أفضل محركات الاستدلال المحلية للنماذج اللغوية: 8 اختيارات حسب العتاد والحاجة](/ar/power-local-llm/best-local-inference-engines) — قائمة منفصلة بخياراتها الخاصة لاختيار محرك استدلال.
+- [로컬 LLM 라우터와 게이트웨이 비교: 종류, 플랫폼, 라이선스](/ko/power-local-llm/local-llm-routers-gateways-compared) — 라우터와 게이트웨이를 종류별로 정리한 더 자세한 비교.
+- [로컬 LLM 추론 엔진 추천 8선: 하드웨어와 용도에 맞는 선택](/ko/power-local-llm/best-local-inference-engines) — 추론 엔진 선택을 위한 자체 추천이 담긴 별도 목록.
+
+## 2026-12-26 (vs d80767b259eb0293a1d19513acab6b855d33b416)
+- The tools listed below had no upstream update in the three months before this guide's last update, so they may be unmaintained — check the project before relying on one. As checked on ${formatDisplayDate('2026-12-26', 'en')}, LoRAX's GitHub address, [github.com/predibase/lorax](https://github.com/pr
+- [Local LLM Routers and Gateways Compared: Kinds, Platforms and Licences](/power-local-llm/local-llm-routers-gateways-compared) — a closer look at routers and gateways, sorted into kinds.
+- [Best Local LLM Inference Engines: 8 Picks by Hardware and Need](/power-local-llm/best-local-inference-engines) — a separate list with its own picks for choosing an inference engine.
+- Ein Modell auf eigener Hardware zu betreiben, umfasst drei verschiedene Arten von Werkzeugen — Inferenz-Engines, die das Modell ausführen, Runtimes und Manager, die Modelle für Sie herunterladen und starten, sowie Router und Gateways, die davor geschaltet werden — und keine einzelne Funktionsliste v
+- **Die ${RUN_SERVE_TOTAL} lokalen Run-and-Serve-Werkzeuge im PromptQuorum-Verzeichnis lassen sich in drei Arten einteilen, die getrennt verglichen werden sollten: Inferenz-Engines (${RUN_SERVE_INFERENCE_ENGINES} Werkzeuge), Runtimes und Manager (${RUN_SERVE_RUNTIMES_MANAGERS}) sowie Router und Gatewa
+- Der lokale Modellbetrieb umfasst drei Arten von Werkzeugen — Inferenz-Engines, Runtimes und Manager sowie Router und Gateways —, daher werden die ${RUN_SERVE_TOTAL} Werkzeuge im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen, anhand einer Tabelle, die aus denselben Werkzeugdaten erz
+- Jeder Werkzeugname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.
+- Die unten genannten Werkzeuge haben in den drei Monaten vor der letzten Aktualisierung dieses Leitfadens kein Upstream-Update erhalten und werden möglicherweise nicht mehr gepflegt — prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Bei einer Prüfung am ${formatDisplayDate('2026-12-26', 'de')
+- Die Fakten jedes Werkzeugs — Preis, Lizenz, Plattformen, Hardware-Anforderungen und kategoriespezifische Merkmale — werden einmal im Verzeichniseintrag des Werkzeugs gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Werkzeugs stützt sich auf denselben 
+- Kategoriespezifische Merkmale (zum Beispiel OpenAI-kompatible API oder AMD-GPU-Unterstützung) wurden der offiziellen README oder Website jedes Projekts entnommen und am genauen Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt einer Vermutung; wo eine Aussage
+- In der Tabelle stehen nur Werkzeuge mit eigener PromptQuorum-Rezension. Werkzeuge, die nur als API-Server aufgeführt sind (h2oGPT, Tabby und OpenAI Edge TTS), werden in ihren eigenen Kategorien verglichen. Der Vergleich listet Werkzeuge auf, die auf Ihrer eigenen Hardware laufen; er erstellt keine R
+- Wählen Sie unten eine Werkzeugart und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Werkzeugnamen, um die vollständige PromptQuorum-Rezension zu öffnen.
+- **Lizenz und Preis.** ${RUNTIMES.license['Apache-2.0'] ?? 0} Runtimes hier stehen unter Apache-2.0 und ${RUNTIMES.license['MIT'] ?? 0} unter MIT. LM Studio und Outlier sind proprietär, das Repository von Docker Model Runner steht unter Apache-2.0 und das Werkzeug ist auch in Docker Desktop enthalten
+- Die Hardware-Unterstützung entspricht den Angaben der Dokumentation und ist keine Garantie für ein gutes Nutzungserlebnis auf dieser Hardware; die tatsächlichen Anforderungen finden Sie in der Rezension des Werkzeugs.
+- Werkzeuge ändern sich schnell. Die Rezension jedes Werkzeugs nennt die Version, gegen die sie geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Werkzeugs oder sein Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Werkzeuge aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Die offizielle README oder Website jedes Werkzeugs, aufgeführt in der jeweiligen PromptQuorum-Rezension (verlinkt in der Vergleichstabelle).
+- [Lokale LLM-Router und Gateways im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-llm-routers-gateways-compared) — ein genauerer Blick auf Router und Gateways, nach Arten sortiert.
+- [Beste lokale LLM-Inferenz-Engines: 8 Empfehlungen nach Hardware und Bedarf](/de/power-local-llm/best-local-inference-engines) — eine eigene Liste mit eigenen Empfehlungen für die Wahl einer Inferenz-Engine.
+- Les outils ci-dessous n'ont reçu aucune mise à jour en amont dans les trois mois précédant la dernière actualisation de ce guide : ils ne sont peut-être plus maintenus — vérifiez le projet avant de vous y fier. Lors de la vérification du ${formatDisplayDate('2026-12-26', 'fr')}, l'adresse GitHub de 
+- [Routeurs et passerelles LLM locaux comparés : types, plateformes et licences](/fr/power-local-llm/local-llm-routers-gateways-compared) — un regard plus détaillé sur les routeurs et les passerelles, classés par type.
+- [Meilleurs moteurs d’inférence LLM en local : 8 choix selon le matériel et le besoin](/fr/power-local-llm/best-local-inference-engines) — une liste distincte avec ses propres choix pour le choix d'un moteur d'inférence.
+- Las herramientas siguientes no recibieron ninguna actualización en el proyecto original durante los tres meses anteriores a la última actualización de esta guía, así que podrían estar sin mantenimiento: revisa el proyecto antes de depender de ellas. Según la comprobación del ${formatDisplayDate('202
+- [Routers y pasarelas de LLM locales comparados: tipos, plataformas y licencias](/es/power-local-llm/local-llm-routers-gateways-compared) — una mirada más detallada a los routers y las pasarelas, ordenados por tipo.
+- [Mejores motores de inferencia de LLM locales: 8 opciones según tu hardware y necesidad](/es/power-local-llm/best-local-inference-engines) — una lista aparte con sus propias opciones para elegir un motor de inferencia.
+- 以下のツールは、このガイドの最終更新日より前の3か月間にアップストリームの更新がありません。メンテナンスされていない可能性があるため、利用する前にプロジェクトを確認してください。また、${formatDisplayDate('2026-12-26', 'ja')}に確認したところ、LoRAXのGitHubアドレス [github.com/predibase/lorax](https://github.com/predibase/lorax) は「ページが見つかりません」（HTTP 404）を返しました。表にあるその他のツールは、ディレクトリの記録上、より新しい更新があります。
+- [ローカルLLMルーターとゲートウェイ比較：種類・対応環境・ライセンス](/ja/power-local-llm/local-llm-routers-gateways-compared) — ルーターとゲートウェイを種類別に整理した、より詳しい比較です。
+- [ローカルLLM推論エンジンのおすすめ8選：ハードウェア別・用途別の選び方](/ja/power-local-llm/best-local-inference-engines) — 推論エンジンの選び方について、独自のおすすめを載せた別のリストです。
+- 下列工具在本指南最后更新日期之前的三个月内没有上游更新,可能已无人维护,依赖它之前请先查看项目状态。另外,在${formatDisplayDate('2026-12-26', 'zh')}的检查中,LoRAX 的 GitHub 地址 [github.com/predibase/lorax](https://github.com/predibase/lorax) 返回了“页面未找到”(HTTP 404)。表中其他工具的目录记录显示有更近期的更新。
+- [本地LLM路由器与网关对比：类型、平台与许可证](/zh/power-local-llm/local-llm-routers-gateways-compared)——按类型整理路由器与网关的更详细对比。
+- [本地大模型推理引擎推荐：按硬件和需求挑选的8款](/zh/power-local-llm/best-local-inference-engines)——一份单独的清单，针对推理引擎的选择给出独立推荐。
+- As ferramentas abaixo não receberam nenhuma atualização no projeto original nos três meses anteriores à última atualização deste guia, portanto podem estar sem manutenção — verifique o projeto antes de depender delas. Na verificação de ${formatDisplayDate('2026-12-26', 'pt')}, o endereço do LoRAX no
+- [Roteadores e gateways de LLM locais comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-llm-routers-gateways-compared) — um olhar mais detalhado sobre roteadores e gateways, organizados por tipo.
+- [Melhores motores de inferência de LLM locais: 8 opções por hardware e necessidade](/pt/power-local-llm/best-local-inference-engines) — uma lista à parte com opções próprias para escolher um motor de inferência.
+- لم تتلقَّ الأدوات المدرجة أدناه أي تحديث من مشروعها الأصلي خلال الأشهر الثلاثة السابقة لآخر تحديث لهذا الدليل، لذا قد تكون بلا صيانة — تحقّق من المشروع قبل الاعتماد عليها. وفي الفحص الذي أُجري بتاريخ ${formatDisplayDate('2026-12-26', 'ar')} أعاد عنوان LoRAX على GitHub، وهو [github.com/predibase/lora
+- [مقارنة الموجّهات والبوابات المحلية للنماذج اللغوية: الأنواع والمنصات والتراخيص](/ar/power-local-llm/local-llm-routers-gateways-compared) — نظرة أقرب على الموجّهات والبوابات مصنّفةً حسب النوع.
+- [أفضل محركات الاستدلال المحلية للنماذج اللغوية: 8 اختيارات حسب العتاد والحاجة](/ar/power-local-llm/best-local-inference-engines) — قائمة منفصلة بخياراتها الخاصة لاختيار محرك استدلال.
+- 아래 도구들은 이 가이드의 최종 업데이트일 이전 3개월 동안 업스트림 업데이트가 없었으므로 유지보수가 중단되었을 수 있습니다. 사용하기 전에 프로젝트 상태를 확인하십시오. 또한 ${formatDisplayDate('2026-12-26', 'ko')} 확인 시점에 LoRAX의 GitHub 주소인 [github.com/predibase/lorax](https://github.com/predibase/lorax)는 '페이지를 찾을 수 없음'(HTTP 404)을 반환했습니다. 표의 나머지 도구는 디렉터리 기록상 더 최근의 업데이트가 있습니
+- [로컬 LLM 라우터와 게이트웨이 비교: 종류, 플랫폼, 라이선스](/ko/power-local-llm/local-llm-routers-gateways-compared) — 라우터와 게이트웨이를 종류별로 정리한 더 자세한 비교.
+- [로컬 LLM 추론 엔진 추천 8선: 하드웨어와 용도에 맞는 선택](/ko/power-local-llm/best-local-inference-engines) — 추론 엔진 선택을 위한 자체 추천이 담긴 별도 목록.
