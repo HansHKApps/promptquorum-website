@@ -110,4 +110,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-photo-editing-upscaling-apps-for-mac': { cats: ['editing-upscaling'], plat: 'mac', exclude: ['davinci-resolve-studio', 'topaz-video', 'vapourkit', 'videoproc-converter-ai', 'frameshift', 'alh-pro', 'funclip', 'subtitle-edit', 'koharu', 'manga-image-translator'] },
   'best-local-photo-editing-upscaling-apps-for-windows': { cats: ['editing-upscaling'], plat: 'win', exclude: ['davinci-resolve-studio', 'topaz-video', 'vapourkit', 'videoproc-converter-ai', 'frameshift', 'alh-pro', 'funclip', 'subtitle-edit', 'koharu', 'manga-image-translator'] },
   'best-local-ai-photo-libraries-for-windows': { cats: ['photo-libraries'], plat: 'win', exclude: ['pixafind'] },
+  'best-local-text-to-speech-apps-for-windows': { cats: ['text-to-speech'], plat: 'win', exclude: ['baocut', 'applio', 'willow-inference-server', 'openai-edge-tts'] },
+  'best-local-text-to-speech-apps-open-source': { cats: ['text-to-speech'], openSource: true, include: ['mirli', 'localtext2voice'], exclude: ['applio', 'willow-inference-server', 'openai-edge-tts', 'speechbrain'] },
+  'best-local-ai-roleplay-companion-apps-for-windows': { cats: ['roleplay-companions'], plat: 'win', exclude: ['backyard-ai', 'synfu'] },
 }
